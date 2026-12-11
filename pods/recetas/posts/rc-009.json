@@ -29,7 +29,7 @@
   "titre": "club.bichota_",
   "url": "https://www.tiktok.com/music/club-7671215508712360711"
  },
- "notes": "Remake de son 2e post le plus vu (@recetassaludables_3, 1,3 M vues, 27/08, 7 slides : une assiette par jour, du lundi au dimanche), SANS IA : ses 7 photos au pixel près, ses jours (TikTok blanc cerné de noir) effacés par la retouche « lettres » et réécrits dans les 7 langues. Sa semaine a déjà un dimanche : la slide Calyra AJOUTÉE à la fin est « Mi truco » (une assiette de saumon de la banque, la vraie capture, libellés traduits), dans son style TikTok. ÉTAT 06/12 : PAS LIVRÉ. Ses jours sont effacés proprement partout sauf « Miércoles » (slide 3), posé sur le bord moucheté d'une assiette bleu foncé : la retouche y laisse deux plaques lisses aux bouts du mot (sans le grain de l'assiette) ; la recopie est impossible (bois au-dessus, saucisse en dessous). À refaire avec une retouche qui garde le grain.",
+ "notes": "Remake de son 2e post le plus vu (@recetassaludables_3, 1,3 M vues, 27/08, 7 slides : une assiette par jour, du lundi au dimanche), SANS IA : ses 7 photos au pixel près, ses jours (TikTok blanc cerné de noir) effacés par la retouche « lettres » et réécrits dans les 7 langues. Sa semaine a déjà un dimanche : la slide Calyra AJOUTÉE à la fin est « Mi truco » (une assiette de saumon de la banque, la vraie capture, libellés traduits), dans son style TikTok. ÉTAT 06/12 : PAS LIVRÉ. Ses jours sont effacés proprement partout sauf « Miércoles » (slide 3), posé sur le bord moucheté d'une assiette bleu foncé : la retouche y laisse deux plaques lisses aux bouts du mot (sans le grain de l'assiette) ; la recopie est impossible (bois au-dessus, saucisse en dessous). À refaire avec une retouche qui garde le grain. 09/12 : ses jours passent en étiquette blanche de TikTok (la zone `etiquette` couvre toute la leur : plus de plaque au mercredi), la slide Calyra aussi ; LIVRÉ.",
  "images": {
   "images/source/7678719572928630023/1.jpg": {
    "source": "sa slide",
@@ -77,21 +77,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       330,
       95,
       420,
       100
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true
+     "taille": 58
     }
    ],
    "es": {
@@ -121,21 +114,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       330,
       105,
       420,
       105
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true
+     "taille": 58
     }
    ],
    "es": {
@@ -165,23 +151,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       300,
       42,
       480,
       100
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true,
-     "grain": 1,
-     "noir": 60
+     "taille": 58
     }
    ],
    "es": {
@@ -211,21 +188,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       340,
       95,
       400,
       95
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true
+     "taille": 58
     }
    ],
    "es": {
@@ -255,21 +225,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       340,
       70,
       400,
       100
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true
+     "taille": 58
     }
    ],
    "es": {
@@ -299,21 +262,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       340,
       30,
       400,
       100
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true
+     "taille": 58
     }
    ],
    "es": {
@@ -343,21 +299,14 @@
    "zones": [
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       310,
       45,
       460,
       100
      ],
-     "taille": 70,
-     "coupes": [
-      1080,
-      3000
-     ],
-     "efface": "masque",
-     "couleur": "lettres",
-     "gras": true
+     "taille": 58
     }
    ],
    "es": {
@@ -402,14 +351,13 @@
     },
     {
      "id": "j",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
-      370,
-      56,
       340,
-      86
-     ],
-     "taille": 70
+      40,
+      400,
+      90
+     ]
     },
     {
      "id": "app",
@@ -424,12 +372,12 @@
     },
     {
      "id": "s",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
-      40,
-      1210,
-      1000,
-      190
+      90,
+      1160,
+      900,
+      240
      ],
      "taille": 46
     }

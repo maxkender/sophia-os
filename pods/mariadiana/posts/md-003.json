@@ -17,7 +17,8 @@
   "hr": "Slike koje žive u mojoj glavi",
   "lv": "Gleznas, kas dzīvo manā galvā",
   "ro": "Tablouri care trăiesc în mintea mea",
-  "pt-BR": "Pinturas que vivem na minha cabeça"
+  "pt-BR": "Pinturas que vivem na minha cabeça",
+  "cs": "Obrazy, které mi žijí v hlavě"
  },
  "legendes": {
   "en": "#arthistory #painting #vermeer #georgesdelatour #museum",
@@ -30,7 +31,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vermeer #georgesdelatour #muzej",
   "lv": "#mākslasvēsture #glezniecība #vermeer #georgesdelatour #muzejs",
   "ro": "#istoriaartei #pictura #vermeer #georgesdelatour #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vermeer #georgesdelatour #museu"
+  "pt-BR": "#históriadaarte #pintura #vermeer #georgesdelatour #museu",
+  "cs": "#dejinyumeni #malirstvi #vermeer #georgesdelatour #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -107,6 +109,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que vivem na minha cabeça"
+   },
+   "cs": {
+    "titre": "Obrazy, které mi žijí v hlavě"
    }
   },
   {
@@ -165,6 +170,11 @@
    "pt-BR": {
     "titre": "A cartomante",
     "texte": "parece uma cena simples até você olhar as mãos. Enquanto uma velha lê a sorte de um rapaz, as moças ao redor cortam a medalha da corrente dele e enfiam a mão no seu bolso. Sua venda ao Met, em 1960, causou um escândalo na França.",
+    "artiste": "Georges de La Tour"
+   },
+   "cs": {
+    "titre": "Věštkyně",
+    "texte": "vypadá jako jednoduchá scéna, dokud nezačneš sledovat ruce. Zatímco stará žena čte mladému muži z ruky, dívky kolem něj mu odřezávají medaili z řetězu a šoupají ruku do kapsy. Prodej obrazu Metu v roce 1960 vyvolal ve Francii pozdvižení.",
     "artiste": "Georges de La Tour"
    }
   },
@@ -225,6 +235,11 @@
     "titre": "Uma criada adormecida",
     "texte": "aparece numa venda de 1696 como \"uma criada bêbada dormindo à mesa\". Os raios X mostram que Vermeer pintou primeiro um homem na porta e um cachorro, e depois apagou os dois. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
     "artiste": "Johannes Vermeer"
+   },
+   "cs": {
+    "titre": "Spící služka",
+    "texte": "byla v soupisu aukce z roku 1696 uvedena jako „opilá, spící služka u stolu“. Rentgen ukazuje, že Vermeer nejdřív namaloval muže ve dveřích a psa, a pak je oba vymazal. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Johannes Vermeer"
    }
   },
   {
@@ -284,6 +299,11 @@
     "titre": "Autorretrato com duas alunas",
     "texte": "foi a resposta de Labille-Guiard a uma Academia que só admitia quatro mulheres por vez. Ela se pintou trabalhando ao lado de duas alunas para o Salão de 1785. Uma delas, Marie-Marguerite Carreaux de Rosemond, morreu três anos depois, aos 23.",
     "artiste": "Adélaïde Labille-Guiard"
+   },
+   "cs": {
+    "titre": "Autoportrét se dvěma žačkami",
+    "texte": "byl odpovědí Labille-Guiardové na Akademii, která přijímala jen čtyři ženy najednou. Pro Salon 1785 se namalovala při práci vedle dvou svých žaček. Jedna z nich, Marie-Marguerite Carreaux de Rosemond, zemřela o tři roky později, ve 23 letech.",
+    "artiste": "Adélaïde Labille-Guiard"
    }
   },
   {
@@ -342,6 +362,11 @@
    "pt-BR": {
     "titre": "Madame Grand",
     "texte": "foi pintada em 1783, o ano em que Vigée Le Brun e sua rival Labille-Guiard entraram na Academia no mesmo dia. A modelo, nascida na Índia, já tinha causado um escândalo de divórcio em Calcutá. Mais tarde, casou-se com Talleyrand, ministro das Relações Exteriores de Napoleão.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "cs": {
+    "titre": "Madame Grandová",
+    "texte": "byla namalována roku 1783, v roce, kdy Vigée Le Brunová a její rivalka Labille-Guiardová vstoupily do Akademie ve stejný den. Modelka, narozená v Indii, už vyvolala rozvodový skandál v Kalkatě. Později se provdala za Talleyranda, Napoleonova ministra zahraničí.",
     "artiste": "Élisabeth Vigée Le Brun"
    }
   }

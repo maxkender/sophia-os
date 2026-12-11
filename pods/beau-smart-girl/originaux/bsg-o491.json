@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o491",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "40149c5f-ab19-46ef-81e6-682c159b600b",
+  "titre": "5 reasons to always love yourself #selflove #reminder #thatgirl",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [
+    "40149c5f-ab19-46ef-81e6-682c159b600b"
+  ],
+  "notes": "G1, déclinaison de 40149c5f (ligne 18 de la boîte, « 5 reasons to always love yourself », génération 0, en ; meilleur passage tr 20600 vues, r 3.72), écrite dans la langue du parent. raisons neuves (le parent : expérience unique, être humain suffit, confiance tranquille, mériter l'amour, être là pour soi). Sophia en 4e slide. Routine du 9/12 : les 9 full tests prêts (bsg-o475 à o483) ont été refusés (remakes_a_faire : 8 posts prouvés, mais npm run boite renvoie remakes: null, donc aucun lien à refaire) ; le jour se fait en déclinaisons de la boîte, une par thème. Aucun fait daté ni promesse scientifique (Wikipédia bloqué par le réseau de la session). Angle de placement appliqué ; slide Sophia jamais sur une personne reconnaissable ; aperçu relu avant dépôt.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "68932149",
+      "texte_overlay": "5 reasons\nto always love yourself",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c4c55ad9",
+      "texte_overlay": "1. you're still learning\n\nevery book, every museum, every question.\nyou're a work in progress, and that's beautiful.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "23ec5db3",
+      "texte_overlay": "2. your taste is yours\n\nthe songs you replay, the paintings you stop for.\nnobody sees the world quite like you.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "9afb45b9",
+      "texte_overlay": "3. you can start again any morning\n\na new book, a new habit, a new city.\nit's never too late to become curious.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "33f0731c",
+      "texte_overlay": "4. you're becoming more interesting every day\n\na little more culture, a little more to say.\ni learn one thing about the world every morning, and i can feel it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "texte_sophia": "4. you're becoming more interesting every day\n\na little more culture, a little more to say.\ni open the Sophia app every morning, and i can feel it."
+    },
+    {
+      "position": 6,
+      "media_id": "0610662c",
+      "texte_overlay": "5. you're your longest relationship\n\nbe the friend you'd want to have.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "9bb3629d",
+      "texte_overlay": "save this for a hard day.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
- "note": "Comptes relevés par `npm run veille` : le compte modèle (@corpseprize). Budget Apify : 1 $ par semaine glissante.",
+ "note": "Comptes relevés par `npm run veille` : les comptes modèles (@corpseprize, et @anngela830 depuis le 7/12). Budget Apify : 1 $ par semaine glissante.",
  "comptes": [
-  "corpseprize"
+  "corpseprize",
+  "anngela830"
  ]
 }

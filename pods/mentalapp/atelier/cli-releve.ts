@@ -1,10 +1,14 @@
-// Usage : npm run releve [-- --posts 30] [--depuis-fichier <apify.json>] [--hors-budget]
+// Usage : npm run releve [-- --posts 30] [--compte <handle>] [--urls <lien1>,<lien2>] [--depuis-fichier <apify.json>] [--hors-budget]
 //
 // Relève en direct (Apify, clockworks~tiktok-scraper ; la clé est posée par le
 // proxy de la session) les posts de @mentalapp depuis le 16/09. Met à jour
 // sources/manifeste.json (vues, enregistrements, partages…) et télécharge les
 // slides des nouveaux posts dans sources/<id>/<n>.jpg.
 //
+// --compte : un autre compte modèle du podz, au même format (@motivationwithbasalt
+// depuis le 8/12) ; ses posts entrent dans le même manifeste, sous leur lien.
+// --urls : seulement ces posts (les posts prouvés plus anciens de « Posts prouvés à
+// refaire », de n'importe lequel des comptes modèles), au prix de quelques items.
 // --depuis-fichier : relit un jeu de données Apify déjà téléchargé (gratuit).
 // Budget : 1 $ par semaine glissante (journal donnees/depenses_apify.json).
 
@@ -20,6 +24,8 @@ const args = process.argv.slice(2);
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const nbPosts = Number(opt("--posts") ?? 30);
 const fichier = opt("--depuis-fichier");
+const compte = (opt("--compte") ?? COMPTE_SOURCE).trim().replace(/^@/, "");
+const urls = opt("--urls")?.split(",").map((u) => u.trim()).filter(Boolean) ?? [];
 
 type Item = {
   id?: string;
@@ -57,12 +63,12 @@ async function releverApify(): Promise<Item[]> {
   type Run = { id: string; status: string; defaultDatasetId: string; usageTotalUsd?: number };
   let run = (
     await appel<{ data: Run }>(`${API}/acts/clockworks~tiktok-scraper/runs`, {
-      profiles: [COMPTE_SOURCE],
-      resultsPerPage: nbPosts,
-      profileScrapeSections: ["videos"],
-      profileSorting: "latest",
-      oldestPostDateUnified: DEPUIS,
-      shouldDownloadSlideshowImages: false,
+      ...(urls.length
+        ? { postURLs: urls, resultsPerPage: urls.length }
+        : { profiles: [compte], resultsPerPage: nbPosts, profileScrapeSections: ["videos"], profileSorting: "latest", oldestPostDateUnified: DEPUIS }),
+      // true : Apify garde les slides dans son stockage (api.apify.com), lisible
+      // par le proxy de la session ; le CDN de TikTok y est refusé (403, 09/12).
+      shouldDownloadSlideshowImages: true,
       shouldDownloadVideos: false,
       shouldDownloadCovers: false,
       proxyCountryCode: "None",
@@ -77,7 +83,7 @@ async function releverApify(): Promise<Item[]> {
   if (run.status !== "SUCCEEDED") throw new Error(`run Apify ${run.id} : ${run.status}`);
   const items = await appel<Item[]>(`${API}/datasets/${run.defaultDatasetId}/items?clean=true&format=json`);
   const usd = Number(run.usageTotalUsd ?? 0);
-  journal.push({ le: new Date().toISOString(), mode: `profil @${COMPTE_SOURCE}`, usd, items: items.length });
+  journal.push({ le: new Date().toISOString(), mode: urls.length ? `${urls.length} post(s) par lien` : `profil @${compte}`, usd, items: items.length });
   writeFileSync(JOURNAL, JSON.stringify(journal, null, 1));
   console.log(`Apify : ${items.length} posts, ${usd.toFixed(3)} $ (semaine : ${(semaine + usd).toFixed(2)} $ sur ${BUDGET_SEMAINE} $)`);
   return items;
@@ -112,7 +118,7 @@ for (const i of items) {
   const avant = manifeste.posts.find((p) => p.id === i.id);
   const post: PostSource = {
     id: i.id,
-    url: i.webVideoUrl ?? `https://www.tiktok.com/@${COMPTE_SOURCE}/photo/${i.id}`,
+    url: i.webVideoUrl ?? `https://www.tiktok.com/@${compte}/photo/${i.id}`,
     publie_le: publie,
     vues: Number(i.playCount ?? 0),
     enregistrements: Number(i.collectCount ?? 0),

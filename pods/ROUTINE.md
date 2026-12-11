@@ -25,6 +25,17 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > ce fichier prime, il n'y en a plus. Si `npm run boite` affichait « pas
 > encore » (retour arrière), suis `pods/ROUTINE-avant-bleo.md`.
 
+> **Un podz refait TOUS les posts qu'il a en remake (Adrien, 09/12).** Dans l'ordre de la boîte, sans en sauter ni en faire écarter : un post à marques, à célébrités ou d'un format que ton atelier ne sait pas encore faire (schémas, tableaux, carrousels) se refait aussi : tu ajoutes à ton atelier ce qu'il faut. Seuls les diaporamas comptent : les vidéos de tes comptes modèles ne sont jamais à refaire (la base les retire, 1032).
+
+> **Les célébrités sont permises depuis le 08/12 (Adrien).** Une photo de
+> célébrité (un sportif, un acteur, un entrepreneur…) de ton compte modèle se
+> reprend telle quelle, et un post n'est plus écarté parce qu'il en montre une.
+> Ce paragraphe prime sur ton `AGENT.md`, ton `SKILL.md` et les migrations qui
+> disent « sans célébrité » ou « ses célébrités remplacées ». Une seule
+> exception : jamais de célébrité sur la slide d'appli (la star aurait l'air de
+> recommander l'appli). Le reste ne change pas : ni marque lisible, ni pseudo
+> d'un autre compte, ni image générée là où ton podz est SANS IA.
+
 > **La règle du 6/12 (Max, 0986) : d'abord refaire ce qui a marché.** Reposter un
 > post récent qui a marché chez ton compte modèle est ce qui rapporte le plus de
 > vues. Chaque jour, dans cet ordre :
@@ -32,7 +43,7 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > 2. voie 2 : la récolte, le rattrapage de `npm run boite` (un post gagnant
 >    livré dans les langues de ton label qui ne l'ont pas encore) ;
 > 3. **les remakes des posts prouvés de tes comptes modèles** (10 k vues ou plus
->    chez eux), dans l'ordre de la liste « Posts prouvés à refaire » de `npm run
+>    chez eux, puis 5 k, puis 3 k quand il n'y en a plus : 1014, 1016), dans l'ordre de la liste « Posts prouvés à refaire » de `npm run
 >    boite` : les récents qui ont marché d'abord, rangés par vues par jour (0992 :
 >    un post à 20 k vues en un jour passe devant un post à 50 k vues en trois
 >    semaines) ;
@@ -154,8 +165,9 @@ largement dans toute la banque.
 - **le besoin du label** (0986) : pourquoi tu livres aujourd'hui, et combien ;
 - **la jauge** : combien de full tests déposer aujourd'hui sur tes
   `par_jour`, et ce que tu as déjà déposé aujourd'hui ;
-- **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
-  10 k vues ou plus que ni toi ni le label n'avez encore, les récents d'abord
+- **les posts prouvés à refaire** (0986, 1014, 1016) : les posts de tes comptes modèles à
+  10 k vues ou plus que ni toi ni le label n'avez encore, puis, quand il n'y en a
+  plus, ceux à 5 k ou plus, puis ceux à 3 k ou plus ; dans chaque palier, les récents d'abord
   (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
   quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
@@ -219,7 +231,8 @@ angle, autres images, autre CTA. Deux posts ne sont jamais identiques.
 ### 4.4 Écrire un remake, puis un full test
 
 **Un remake (0986, la règle du 6/12)** : un post prouvé d'un de tes comptes
-modèles (10 k vues ou plus chez lui), pris dans la liste « Posts prouvés à
+modèles (10 k vues ou plus chez lui, puis 5 k, puis 3 k quand il n'y en a plus :
+1014, 1016), pris dans la liste « Posts prouvés à
 refaire » de `npm run boite`, dans l'ordre (les récents qui ont marché d'abord).
 - Refais-le dans ton format (ton `AGENT.md`) : son accroche et sa promesse, sa
   structure, son nombre de slides ; tes images, tes mots, ta slide d'appli.
@@ -271,7 +284,7 @@ prends la ligne suivante de la boîte.
 | `famille_close`, `famille_non_gagnante` | La famille n'est plus dans la boîte | Relance `npm run boite`, la ligne suivante |
 | `famille_inconnue` | Le parent vient d'être validé, pas encore rattaché | Le décliner demain |
 | `remakes_a_faire` | 0986 : il reste des posts prouvés de tes comptes modèles à refaire : pas de full test avant | Un remake de la liste « Posts prouvés à refaire » (4.4, `"remake_de"`), ou une déclinaison |
-| `remake_inconnu` | 0986 : `remake_de` n'est pas un post prouvé (10 k ou plus) d'un de tes comptes modèles | Copie le lien depuis `npm run boite` |
+| `remake_inconnu` | 0986 : `remake_de` n'est pas un post à refaire d'un de tes comptes modèles (3 k vues ou plus depuis 1016) | Copie le lien depuis `npm run boite` |
 | `remake_deja_fait` | 0986 : ce post est déjà refait, déjà dans le label (importé) ou écarté | Le post suivant de la liste |
 | `quota_full_tests` | BLEO V2 : le quota de full tests du jour de ton label est fait (les imports remplissent la file à juger, ou tes derniers full tests n'ont pas fait 10 k) | Une déclinaison de la boîte à la place ; boîte vide : arrête-toi pour le jour |
 | `famille_sans_10k`, `parent_sans_10k` | BLEO V2 : dans un label mixte, on ne décline que les familles qui ont fait 10 k, et une G2 part d'une G1 qui a fait 10 k | La ligne suivante de la boîte (relance `npm run boite`) |
@@ -300,10 +313,19 @@ posts neufs de ton compte modèle.
 - **la jauge** : combien de full tests déposer aujourd'hui sur tes
   `par_jour`, et ce que tu as déjà déposé aujourd'hui (rattrapages, remakes du
   compte modèle, déclinaisons, full tests) ;
-- **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
-  10 k vues ou plus que tu n'as pas encore refaits, les récents d'abord
+- **les posts prouvés à refaire** (0986, 1014, 1016) : les posts de tes comptes modèles à
+  10 k vues ou plus que tu n'as pas encore refaits, puis, quand il n'y en a plus,
+  ceux à 5 k ou plus, puis ceux à 3 k ou plus ; dans chaque palier, les récents d'abord
   (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
   quand il en reste peu ;
+- **un compte modèle ajouté** depuis la page du label (Adrien ou Max) compte
+  comme le premier : ses posts sont dans cette liste et se refont de la même
+  façon. Ses slides : `npm run veille -- --urls <lien1>,<lien2> --jours 2000`
+  relève exactement ceux de la liste (la veille par défaut ne voit que les
+  derniers posts), puis `npm run source` ; `npm run livrer` accepte tous tes
+  comptes modèles depuis le 8/12. Son format peut différer du premier : un post
+  que ton rendu ne sait pas refaire au niveau, passe au suivant et dis-le dans
+  ton compte rendu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte (G1 ou G2), son parent (son id chez toi, `fa-014`, `yp-003`,
   `original-002`…, pour retrouver ses fichiers, et son `parent_contenu_id`),
@@ -378,9 +400,13 @@ prouvés à refaire » est vide ; avant, le guichet le refuse : `remakes_a_faire
 
 Quand ton label a des comptes dans une langue où manquent ses posts gagnants
 (un compte neuf dans une langue neuve, un post ancien livré avant que la
-langue s'ouvre), l'OS te commande ces posts chaque nuit : les meilleurs
-d'abord, un par famille gagnante, puis les autres. Une commande se ferme
-toute seule quand ses langues sont validées.
+langue s'ouvre), l'OS te commande ces posts chaque nuit : un par famille
+gagnante d'abord, puis les autres. Les familles sont rangées par leurs vues
+pondérées par l'âge (1045) : un passage perd la moitié de son poids en
+20 jours, si bien qu'un gagnant frais à 40 k passe devant un gagnant à 137 k
+d'il y a 7 semaines, mais reste derrière un gagnant à 137 k de la semaine.
+Fais-les dans l'ordre de `npm run boite`. Une commande se ferme toute seule
+quand ses langues sont validées.
 
 - Ne livre que les langues de la commande, pour un post déjà en ligne :
   - podz 10, 11 et 13 : écris le contenu de ces langues dans `posts/<id>.json`

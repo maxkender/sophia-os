@@ -24,7 +24,7 @@ for (const langue of langues) {
   mkdirSync(dossier, { recursive: true });
   for (const s of t.slides) {
     try {
-      const r = await rendreSlide(`sources/${id}/${s.position}.jpg`, t, s.position, langue, icone);
+      const r = await rendreSlide(`sources/${id}/${s.source ?? s.position}.jpg`, t, s.position, langue, icone);
       writeFileSync(`${dossier}/${s.position}.jpg`, r.jpeg);
       bilan.push(...r.avertissements.map((a) => `  ⚠ ${a}`));
     } catch (e) {

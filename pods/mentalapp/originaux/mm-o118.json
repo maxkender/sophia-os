@@ -15,7 +15,14 @@
   "sr": "stvari koje traće tvoje 20-e, rangirano #dvadesete #mentalmaxxing #tierlist #samorazvoj",
   "tr": "20'lerini harcayan şeyler, sıralı #20ler #mentalmaxxing #tierlist #kisiselgelisim",
   "hr": "stvari koje troše tvoje 20-e, rangirano #dvadesete #mentalmaxxing #tierlist #samorazvoj",
-  "de": "dinge, die deine 20er verschwenden, gerankt #20er #mentalmaxxing #tierlist #selbstverbesserung"
+  "de": "dinge, die deine 20er verschwenden, gerankt #20er #mentalmaxxing #tierlist #selbstverbesserung",
+  "bg": "неща, които пропиляват 20-те ти, класирани #20те #mentalmaxxing #tierlist #саморазвитие",
+  "nl": "dingen die je twintiger jaren verspillen, gerankt #twintigers #mentalmaxxing #tierlist #zelfontwikkeling",
+  "cs": "věci, které promrhají tvoje dvacítky, seřazeno #dvacitky #mentalmaxxing #tierlist #seberozvoj",
+  "lt": "dalykai, kurie iššvaisto tavo 20-uosius, reitingas #20 #mentalmaxxing #tierlist #saviugda",
+  "el": "πράγματα που σπαταλούν τα 20 σου, σε κατάταξη #20 #mentalmaxxing #tierlist #αυτοβελτίωση",
+  "fi": "asiat, jotka tuhlaavat 20-vuotiaana, järjestyksessä #parikymppiset #mentalmaxxing #tierlist #itsensäkehittäminen",
+  "lv": "lietas, kas izšķiež tavus 20 gadus, reitingā #20 #mentalmaxxing #tierlist #pašattīstība"
  },
  "couverture": {
   "mise": "classique",
@@ -40,7 +47,14 @@
    "sr": "stvari koje",
    "tr": "20'lerini",
    "hr": "stvari koje",
-   "de": "dinge, die"
+   "de": "dinge, die",
+   "bg": "неща, които",
+   "nl": "dingen die je",
+   "cs": "věci, které",
+   "lt": "dalykai, kurie",
+   "el": "πράγματα που",
+   "fi": "asiat, jotka",
+   "lv": "lietas, kas"
   },
   "gros": {
    "en": "waste",
@@ -54,7 +68,14 @@
    "sr": "traće",
    "tr": "çöpe atan",
    "hr": "troše",
-   "de": "verschwenden"
+   "de": "verschwenden",
+   "bg": "пропиляват",
+   "nl": "twintigers",
+   "cs": "promrhají",
+   "lt": "iššvaisto",
+   "el": "σπαταλούν",
+   "fi": "tuhlaavat",
+   "lv": "izšķiež"
   },
   "bas": {
    "en": "your 20s",
@@ -68,7 +89,14 @@
    "sr": "tvoje 20-e",
    "tr": "şeyler",
    "hr": "tvoje 20-e",
-   "de": "deine 20er"
+   "de": "deine 20er",
+   "bg": "20-те ти",
+   "nl": "verspillen",
+   "cs": "tvoje dvacítky",
+   "lt": "tavo 20-uosius",
+   "el": "τα 20 σου",
+   "fi": "parikymppisi",
+   "lv": "tavus 20 gadus"
   },
   "edition": {
    "en": "no regrets edition",
@@ -82,7 +110,14 @@
    "sr": "izdanje: bez kajanja",
    "tr": "pişmanlık yok serisi",
    "hr": "izdanje: bez žaljenja",
-   "de": "keine-reue-edition"
+   "de": "keine-reue-edition",
+   "bg": "издание: без съжаления",
+   "nl": "geen spijt editie",
+   "cs": "edice: bez lítosti",
+   "lt": "be gailesčio leidimas",
+   "el": "έκδοση: χωρίς τύψεις",
+   "fi": "ei kadu -painos",
+   "lv": "bez nožēlas izdevums"
   },
   "par_langue": {
    "fr": {
@@ -216,6 +251,90 @@
      ]
     },
     "mise": "collage"
+   },
+   "bg": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "cs": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "lt": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "el": {
+    "image": {
+     "src": "7688926567183027474/1",
+     "boite": [
+      328,
+      300,
+      424,
+      490
+     ]
+    },
+    "mise": "collage"
+   },
+   "fi": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "classique"
+   },
+   "lv": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -231,7 +350,14 @@
   "sr": "dokaži da grešim",
   "tr": "aksini kanıtla",
   "hr": "dokaži da griješim",
-  "de": "beweis mir das gegenteil"
+  "de": "beweis mir das gegenteil",
+  "bg": "докажи, че греша",
+  "nl": "bewijs maar dat ik fout zit",
+  "cs": "dokaž, že se mýlím",
+  "lt": "įrodyk, kad klystu",
+  "el": "απόδειξέ μου ότι κάνω λάθος",
+  "fi": "todista, että olen väärässä",
+  "lv": "pierādi, ka kļūdos"
  },
  "pied": {
   "en": "what are you doing with your 20s?",
@@ -245,7 +371,14 @@
   "sr": "šta radiš sa svojim 20-im?",
   "tr": "20'lerinle ne yapıyorsun?",
   "hr": "što radiš sa svojim 20-ima?",
-  "de": "was machst du mit deinen 20ern?"
+  "de": "was machst du mit deinen 20ern?",
+  "bg": "какво правиш с 20-те си?",
+  "nl": "wat doe jij met je twintigers?",
+  "cs": "co děláš se svými dvacítkami?",
+  "lt": "ką darai su savo 20-aisiais?",
+  "el": "τι κάνεις με τα 20 σου;",
+  "fi": "mitä teet parikymppisenä?",
+  "lv": "ko tu dari savos 20 gados?"
  },
  "rangs": [
   {
@@ -264,7 +397,14 @@
     "sr": "najbolja investicija",
     "tr": "en iyi yatırım",
     "hr": "najbolja investicija",
-    "de": "beste investition"
+    "de": "beste investition",
+    "bg": "най-добра инвестиция",
+    "nl": "beste investering",
+    "cs": "nejlepší investice",
+    "lt": "geriausia investicija",
+    "el": "η καλύτερη επένδυση",
+    "fi": "paras sijoitus",
+    "lv": "labākā investīcija"
    },
    "cases": [
     {
@@ -287,7 +427,14 @@
       "sr": "učenje|veštine",
       "tr": "bir beceri|öğrenmek",
       "hr": "učenje|vještine",
-      "de": "einen skill|lernen"
+      "de": "einen skill|lernen",
+      "bg": "да учиш|умение",
+      "nl": "een skill|leren",
+      "cs": "učit se|dovednost",
+      "lt": "mokytis|įgūdžio",
+      "el": "να μάθεις|μια δεξιότητα",
+      "fi": "uuden taidon|oppiminen",
+      "lv": "apgūt|prasmi"
      }
     },
     {
@@ -313,7 +460,14 @@
       "sr": "road trip",
       "tr": "yol tripi",
       "hr": "road trip",
-      "de": "roadtrip"
+      "de": "roadtrip",
+      "bg": "пътешествие",
+      "nl": "roadtrip",
+      "cs": "road trip",
+      "lt": "kelionė|automobiliu",
+      "el": "road trip",
+      "fi": "road trip",
+      "lv": "ceļojums|ar auto"
      }
     },
     {
@@ -336,7 +490,14 @@
       "sr": "teretana",
       "tr": "ağırlık",
       "hr": "teretana",
-      "de": "pumpen"
+      "de": "pumpen",
+      "bg": "тежести",
+      "nl": "krachttraining",
+      "cs": "posilování",
+      "lt": "sporto salė",
+      "el": "βάρη",
+      "fi": "salitreeni",
+      "lv": "trenažieru zāle"
      }
     }
    ]
@@ -357,7 +518,14 @@
     "sr": "pametno",
     "tr": "akıllıca",
     "hr": "pametno",
-    "de": "smart"
+    "de": "smart",
+    "bg": "умно",
+    "nl": "slim",
+    "cs": "chytré",
+    "lt": "protinga",
+    "el": "έξυπνο",
+    "fi": "fiksua",
+    "lv": "gudri"
    },
    "cases": [
     {
@@ -380,7 +548,14 @@
       "sr": "čitanje",
       "tr": "okumak",
       "hr": "čitanje",
-      "de": "lesen"
+      "de": "lesen",
+      "bg": "четене",
+      "nl": "lezen",
+      "cs": "čtení",
+      "lt": "skaitymas",
+      "el": "διάβασμα",
+      "fi": "lukeminen",
+      "lv": "lasīšana"
      }
     },
     {
@@ -403,7 +578,14 @@
       "sr": "kuvanje",
       "tr": "yemek yapmak",
       "hr": "kuhanje",
-      "de": "kochen"
+      "de": "kochen",
+      "bg": "готвене",
+      "nl": "koken",
+      "cs": "vaření",
+      "lt": "gaminimas",
+      "el": "μαγείρεμα",
+      "fi": "ruoanlaitto",
+      "lv": "gatavošana"
      }
     },
     {
@@ -426,7 +608,14 @@
       "sr": "planinarenje",
       "tr": "doğa yürüyüşü",
       "hr": "planinarenje",
-      "de": "wandern"
+      "de": "wandern",
+      "bg": "преходи",
+      "nl": "hiken",
+      "cs": "turistika",
+      "lt": "žygiai",
+      "el": "πεζοπορία",
+      "fi": "vaellus",
+      "lv": "pārgājieni"
      }
     },
     {
@@ -449,7 +638,14 @@
       "sr": "držanje|reči",
       "tr": "sözünü|tutmak",
       "hr": "držanje|riječi",
-      "de": "sein wort|halten"
+      "de": "sein wort|halten",
+      "bg": "да държиш|на думата си",
+      "nl": "je woord|houden",
+      "cs": "dodržet|slovo",
+      "lt": "tesėti|žodį",
+      "el": "να κρατάς|τον λόγο σου",
+      "fi": "sanansa|pitäminen",
+      "lv": "turēt|vārdu"
      }
     }
    ]
@@ -470,7 +666,14 @@
     "sr": "okej",
     "tr": "idare eder",
     "hr": "okej",
-    "de": "okay"
+    "de": "okay",
+    "bg": "окей",
+    "nl": "prima",
+    "cs": "v pohodě",
+    "lt": "normaliai",
+    "el": "οκ",
+    "fi": "ok",
+    "lv": "normāli"
    },
    "cases": [
     {
@@ -493,7 +696,14 @@
       "sr": "šah",
       "tr": "satranç",
       "hr": "šah",
-      "de": "schach"
+      "de": "schach",
+      "bg": "шах",
+      "nl": "schaken",
+      "cs": "šachy",
+      "lt": "šachmatai",
+      "el": "σκάκι",
+      "fi": "shakki",
+      "lv": "šahs"
      }
     },
     {
@@ -516,7 +726,14 @@
       "sr": "sklapanje pc-ja",
       "tr": "pc toplamak",
       "hr": "sklapanje pc-ja",
-      "de": "pc bauen"
+      "de": "pc bauen",
+      "bg": "сглобяване на pc",
+      "nl": "pc bouwen",
+      "cs": "stavění PC",
+      "lt": "PC surinkimas",
+      "el": "φτιάχνω PC",
+      "fi": "PC:n kasaus",
+      "lv": "datora salikšana"
      }
     },
     {
@@ -539,7 +756,14 @@
       "sr": "podkast",
       "tr": "bir podcast",
       "hr": "podcast",
-      "de": "ein podcast"
+      "de": "ein podcast",
+      "bg": "подкаст",
+      "nl": "een podcast",
+      "cs": "podcast",
+      "lt": "podkastas",
+      "el": "ένα podcast",
+      "fi": "podcast",
+      "lv": "podkāsts"
      }
     },
     {
@@ -562,7 +786,14 @@
       "sr": "joga",
       "tr": "yoga",
       "hr": "joga",
-      "de": "yoga"
+      "de": "yoga",
+      "bg": "йога",
+      "nl": "yoga",
+      "cs": "jóga",
+      "lt": "joga",
+      "el": "γιόγκα",
+      "fi": "jooga",
+      "lv": "joga"
      }
     }
    ]
@@ -583,7 +814,14 @@
     "sr": "meh",
     "tr": "meh",
     "hr": "meh",
-    "de": "meh"
+    "de": "meh",
+    "bg": "мда",
+    "nl": "meh",
+    "cs": "nic moc",
+    "lt": "meh",
+    "el": "μεχ",
+    "fi": "meh",
+    "lv": "tā nekas"
    },
    "cases": [
     {
@@ -606,7 +844,14 @@
       "sr": "serija",
       "tr": "bir dizi",
       "hr": "serija",
-      "de": "eine serie"
+      "de": "eine serie",
+      "bg": "сериал",
+      "nl": "een serie",
+      "cs": "seriál",
+      "lt": "serialas",
+      "el": "μια σειρά",
+      "fi": "sarja",
+      "lv": "seriāls"
      }
     },
     {
@@ -629,7 +874,14 @@
       "sr": "kafa",
       "tr": "kahve",
       "hr": "kava",
-      "de": "kaffee"
+      "de": "kaffee",
+      "bg": "кафе",
+      "nl": "koffie",
+      "cs": "káva",
+      "lt": "kava",
+      "el": "καφές",
+      "fi": "kahvi",
+      "lv": "kafija"
      }
     },
     {
@@ -652,7 +904,14 @@
       "sr": "nova garderoba",
       "tr": "yeni kombin",
       "hr": "nova odjeća",
-      "de": "neues outfit"
+      "de": "neues outfit",
+      "bg": "нов тоалет",
+      "nl": "nieuwe outfit",
+      "cs": "nový outfit",
+      "lt": "nauja apranga",
+      "el": "νέο outfit",
+      "fi": "uusi asu",
+      "lv": "jauns tērps"
      }
     },
     {
@@ -675,7 +934,14 @@
       "sr": "prodavnica ploča",
       "tr": "plakçı",
       "hr": "trgovina ploča",
-      "de": "plattenladen"
+      "de": "plattenladen",
+      "bg": "магазин за плочи",
+      "nl": "platenzaak",
+      "cs": "obchod|s deskami",
+      "lt": "plokštelių|parduotuvė",
+      "el": "δισκάδικο",
+      "fi": "levykauppa",
+      "lv": "plašu veikals"
      }
     }
    ]
@@ -696,7 +962,14 @@
     "sr": "bačeno vreme",
     "tr": "boşa zaman",
     "hr": "bačeno vrijeme",
-    "de": "verschwendete zeit"
+    "de": "verschwendete zeit",
+    "bg": "загубено време",
+    "nl": "verspilde tijd",
+    "cs": "ztracený čas",
+    "lt": "iššvaistytas laikas",
+    "el": "χαμένος χρόνος",
+    "fi": "hukkaaika",
+    "lv": "izšķiests laiks"
    },
    "cases": [
     {
@@ -719,7 +992,14 @@
       "sr": "gejming|ceo dan",
       "tr": "bütün gün|oyun",
       "hr": "gaming|cijeli dan",
-      "de": "zocken|den ganzen tag"
+      "de": "zocken|den ganzen tag",
+      "bg": "игри|цял ден",
+      "nl": "de hele dag|gamen",
+      "cs": "hraní|celý den",
+      "lt": "žaidimai|visą dieną",
+      "el": "gaming|όλη μέρα",
+      "fi": "pelaamista|koko päivä",
+      "lv": "spēlēšana|visu dienu"
      }
     },
     {
@@ -742,7 +1022,14 @@
       "sr": "provera lajkova",
       "tr": "beğeni kontrolü",
       "hr": "provjera lajkova",
-      "de": "likes checken"
+      "de": "likes checken",
+      "bg": "проверка на лайкове",
+      "nl": "likes checken",
+      "cs": "kontrola lajků",
+      "lt": "laikų tikrinimas",
+      "el": "έλεγχος για likes",
+      "fi": "tykkäysten|tarkistelu",
+      "lv": "laiku pārbaude"
      }
     },
     {
@@ -765,7 +1052,14 @@
       "sr": "spavanje do podne",
       "tr": "öğlene kadar uyku",
       "hr": "spavanje do podne",
-      "de": "ausschlafen"
+      "de": "ausschlafen",
+      "bg": "излежаване",
+      "nl": "uitslapen",
+      "cs": "vyspávání",
+      "lt": "ilgas miegas",
+      "el": "ξύπνημα αργά",
+      "fi": "myöhään|nukkuminen",
+      "lv": "ilga gulēšana"
      }
     },
     {
@@ -788,7 +1082,14 @@
       "sr": "youtube|maraton",
       "tr": "youtube|maratonu",
       "hr": "youtube|maraton",
-      "de": "youtube-|marathon"
+      "de": "youtube-|marathon",
+      "bg": "youtube|маратон",
+      "nl": "youtube-|marathon",
+      "cs": "youtube|maraton",
+      "lt": "youtube|maratonas",
+      "el": "youtube|μαραθώνιος",
+      "fi": "youtube-|maraton",
+      "lv": "youtube|maratons"
      }
     }
    ]
@@ -810,7 +1111,14 @@
    "sr": "bačena decenija",
    "tr": "kayıp on yıl",
    "hr": "bačeno desetljeće",
-   "de": "verlorenes jahrzehnt"
+   "de": "verlorenes jahrzehnt",
+   "bg": "пропиляно десетилетие",
+   "nl": "verspild decennium",
+   "cs": "promarněná dekáda",
+   "lt": "iššvaistytas dešimtmetis",
+   "el": "χαμένη δεκαετία",
+   "fi": "hukattu vuosikymmen",
+   "lv": "izšķiesta desmitgade"
   },
   "cases": [
    {
@@ -833,7 +1141,14 @@
      "sr": "doomscrolling",
      "tr": "doomscrolling",
      "hr": "doomscrolling",
-     "de": "doomscrolling"
+     "de": "doomscrolling",
+     "bg": "думскролинг",
+     "nl": "doomscrollen",
+     "cs": "doomscrolling",
+     "lt": "doomscrolling",
+     "el": "doomscrolling",
+     "fi": "doomscrollaus",
+     "lv": "doomscrolling"
     }
    },
    {
@@ -856,7 +1171,14 @@
      "sr": "aplikacije za klađenje",
      "tr": "bahis uygulamaları",
      "hr": "kladionice",
-     "de": "wett-apps"
+     "de": "wett-apps",
+     "bg": "апове за залози",
+     "nl": "gok-apps",
+     "cs": "sázkové appky",
+     "lt": "lažybų|programėlės",
+     "el": "εφαρμογές|στοιχημάτων",
+     "fi": "vedonlyönti-|sovellukset",
+     "lv": "derību|aplikācijas"
     }
    },
    {
@@ -879,7 +1201,14 @@
      "sr": "beskrajni rilsi",
      "tr": "bitmeyen reels",
      "hr": "beskrajni reelsi",
-     "de": "endlose reels"
+     "de": "endlose reels",
+     "bg": "безкрайни рийлс",
+     "nl": "eindeloze reels",
+     "cs": "nekonečné reels",
+     "lt": "begaliniai reels",
+     "el": "ατελείωτα reels",
+     "fi": "loputtomat reelsit",
+     "lv": "bezgalīgi reels"
     }
    },
    {
@@ -902,7 +1231,14 @@
      "sr": "tvoj izbor|(komentar)",
      "tr": "senin seçimin|(yorum yap)",
      "hr": "tvoj izbor|(komentar)",
-     "de": "deine option|(kommentar)"
+     "de": "deine option|(kommentar)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)",
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentuok)",
+     "el": "η επιλογή σου|(σχόλιο)",
+     "fi": "sinun vaihtoehto|(kommentoi)",
+     "lv": "tavs variants|(komentē)"
     }
    }
   ]

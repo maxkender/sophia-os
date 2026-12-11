@@ -20,6 +20,10 @@
 // Ses posts « exercices » sur fond blanc (« MAKE LEGS & GLUTES YOUR NEXT FOCUS », 06/12) :
 // Anton (ses titres), Roboto Condensed 600 et 700 (ses annotations, ses pastilles).
 // Ses repas « by your goal » (07/12) : Archivo 900 étroit (ses titres), Nunito 900 (ses étiquettes).
+// Ses exercices sur fond rose pâle (« LOWER-BELLY POOCH », 08/12) : Barlow Condensed Black (ses titres),
+// ExtraBold (ses pastilles), Black Italic et ExtraBold Italic (ses étiquettes au pinceau, ses chiffres) ;
+// licence dans polices/OFL-Barlow.txt. Sa slide d'appli : Outfit 900 (son titre ; polices/OFL-Outfit.txt),
+// DM Sans Medium Italic (sa phrase du bas).
 
 import { GlobalFonts } from "@napi-rs/canvas";
 import { join } from "node:path";
@@ -48,6 +52,16 @@ export const POLICE = {
   condDemi: "FG Roboto Condensed SemiBold",
   archivo: "FG Archivo Black Condensed",
   nunito9: "FG Nunito Black",
+  barlow: "FG Barlow Condensed Black",
+  barlowGras: "FG Barlow Condensed ExtraBold",
+  barlowDemi: "FG Barlow Condensed Bold",
+  barlowI: "FG Barlow Condensed Black Italic",
+  barlowGrasI: "FG Barlow Condensed ExtraBold Italic",
+  outfit: "FG Outfit Black",
+  notesI: "FG DM Sans Medium Italic",
+  mont: "FG Montserrat",
+  montDemi: "FG Montserrat SemiBold",
+  montGras: "FG Montserrat Bold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -70,3 +84,14 @@ GlobalFonts.registerFromPath(join(DOSSIER, "RobotoCondensed-700.ttf"), POLICE.co
 GlobalFonts.registerFromPath(join(DOSSIER, "RobotoCondensed-600.ttf"), POLICE.condDemi);
 GlobalFonts.registerFromPath(join(DOSSIER, "Archivo-900-66.ttf"), POLICE.archivo);
 GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-900.ttf"), POLICE.nunito9);
+GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-Black.ttf"), POLICE.barlow);
+GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-ExtraBold.ttf"), POLICE.barlowGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-Bold.ttf"), POLICE.barlowDemi);
+GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-BlackItalic.ttf"), POLICE.barlowI);
+GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-ExtraBoldItalic.ttf"), POLICE.barlowGrasI);
+GlobalFonts.registerFromPath(join(DOSSIER, "Outfit-900.ttf"), POLICE.outfit);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-Italic-500.ttf"), POLICE.notesI);
+// Ses slides à cartes lavande (fg-010, « Every part of your BACK matters ») : Montserrat (OFL, copiée du podz charl).
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Regular.ttf"), POLICE.mont);
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-SemiBold.ttf"), POLICE.montDemi);
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Bold.ttf"), POLICE.montGras);

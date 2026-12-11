@@ -15,7 +15,13 @@
     "de": "so wirst du interessanter (laut neurowissenschaft)",
     "ro": "cum să fii mai interesant (după neuroștiință)",
     "hu": "hogyan legyél érdekesebb (az idegtudomány szerint)",
-    "es-419": "cómo ser más interesante (según la neurociencia)"
+    "es-419": "cómo ser más interesante (según la neurociencia)",
+    "en": "how to be more interesting (according to neuroscience)",
+    "cs": "jak být víc zajímavý (podle neurovědy)",
+    "pl": "jak być ciekawszym (według neuronauki)",
+    "sr": "kako da budeš zanimljiviji (prema neuronauci)",
+    "el": "πώς να γίνεις πιο ενδιαφέρων (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "daha ilginç olmanın yolu (sinirbilime göre)"
   },
   "legendes": {
     "es": "#conversacion #carisma #confianza #habitos #exito",
@@ -25,7 +31,13 @@
     "de": "#gespraech #charisma #selbstvertrauen #gewohnheiten #erfolg",
     "ro": "#conversatie #carisma #incredere #obiceiuri #succes",
     "hu": "#beszelgetes #karizma #onbizalom #szokasok #siker",
-    "es-419": "#conversacion #carisma #confianza #habitos #exito"
+    "es-419": "#conversacion #carisma #confianza #habitos #exito",
+    "en": "#conversation #charisma #confidence #habits #success",
+    "cs": "#konverzace #charisma #sebevedomi #navyky #uspech",
+    "pl": "#rozmowa #charyzma #pewnosc #nawyki #sukces",
+    "sr": "#razgovor #karizma #samopouzdanje #navike #uspeh",
+    "el": "#συζήτηση #χάρισμα #αυτοπεποίθηση #συνήθειες #επιτυχία",
+    "tr": "#sohbet #karizma #ozguven #aliskanlik #basari"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -94,6 +106,36 @@
         "haut": "cómo ser más",
         "mot": "INTERESANTE",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to be more",
+        "mot": "INTERESTING",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak být víc",
+        "mot": "ZAJÍMAVÝ",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak być",
+        "mot": "CIEKAWSZYM",
+        "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da budeš",
+        "mot": "ZANIMLJIVIJI",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να γίνεις πιο",
+        "mot": "ΕΝΔΙΑΦΈΡΩΝ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "daha ilginç olmanın",
+        "mot": "YOLU",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -170,6 +212,54 @@
           "en harvard analizaron miles de conversaciones y citas rápidas: quien hacía **más preguntas**, sobre todo **de seguimiento**, caía mejor.",
           "lo interesante es **interesarse**."
         ]
+      },
+      "en": {
+        "titre": "not what you say.",
+        "paragraphes": [
+          "you think to be liked you have to **have impressive things to say**.",
+          "at harvard they analyzed thousands of conversations and speed dates: people who asked **more questions**, especially **follow-up ones**, were liked more.",
+          "being interesting means **being interested**."
+        ]
+      },
+      "cs": {
+        "titre": "není to o vyprávění.",
+        "paragraphes": [
+          "myslíš si, že aby tě měli rádi, musíš **vyprávět skvělé věci**.",
+          "na harvardu analyzovali tisíce rozhovorů a speed datingů: kdo kladl **víc otázek**, hlavně **doplňujících**, byl oblíbenější.",
+          "být zajímavý znamená **zajímat se**."
+        ]
+      },
+      "pl": {
+        "titre": "nie o to, co mówisz.",
+        "paragraphes": [
+          "myślisz, że żeby cię lubiano, musisz **mieć błyskotliwe historie**.",
+          "na harvardzie przeanalizowano tysiące rozmów i speed datingów: kto zadawał **więcej pytań**, zwłaszcza **dopytujących**, był bardziej lubiany.",
+          "być ciekawym to **interesować się**."
+        ]
+      },
+      "sr": {
+        "titre": "nije u priči.",
+        "paragraphes": [
+          "misliš da, da bi se dopao, moraš da **pričaš sjajne stvari**.",
+          "na harvardu su analizirali hiljade razgovora i brzih sastanaka: ko je postavljao **više pitanja**, naročito **potpitanja**, više se dopadao.",
+          "biti zanimljiv znači **zanimati se**."
+        ]
+      },
+      "el": {
+        "titre": "όχι αυτά που λες.",
+        "paragraphes": [
+          "νομίζεις ότι για να σε συμπαθούν πρέπει να **έχεις εντυπωσιακά πράγματα να πεις**.",
+          "στο χάρβαρντ ανέλυσαν χιλιάδες συζητήσεις και speed dating: όποιος έκανε **περισσότερες ερωτήσεις**, ειδικά **συνέχειας**, συμπαθιόταν περισσότερο.",
+          "το να είσαι ενδιαφέρων σημαίνει **να ενδιαφέρεσαι**."
+        ]
+      },
+      "tr": {
+        "titre": "anlattıklarında değil.",
+        "paragraphes": [
+          "sevilmek için **harika şeyler anlatman** gerektiğini sanıyorsun.",
+          "harvard'da binlerce sohbeti ve hızlı tanışmayı incelediler: **daha çok soru** soran, özellikle **devam soruları** soran daha çok sevildi.",
+          "ilginç olmak, **ilgilenmek** demek."
+        ]
       }
     },
     {
@@ -245,6 +335,54 @@
           "algunos incluso **renunciaban a un poco de dinero** a cambio de hablar de sí mismos.",
           "deja hablar al otro: **le estás dando un premio**."
         ]
+      },
+      "en": {
+        "titre": "everyone loves it",
+        "paragraphes": [
+          "in another harvard study, talking about yourself activated **the reward circuit**, like food or money.",
+          "some even **gave up a little money** in exchange for talking about themselves.",
+          "let the other person talk: **you're giving them a prize**."
+        ]
+      },
+      "cs": {
+        "titre": "všichni to milují",
+        "paragraphes": [
+          "v další harvardské studii mluvení o sobě aktivovalo **okruh odměny**, jako jídlo nebo peníze.",
+          "někteří se dokonce **vzdali trochy peněz**, jen aby mohli mluvit o sobě.",
+          "nech mluvit druhého: **dáváš mu odměnu**."
+        ]
+      },
+      "pl": {
+        "titre": "wszyscy to kochają",
+        "paragraphes": [
+          "w innym badaniu z harvardu mówienie o sobie aktywowało **układ nagrody**, jak jedzenie czy pieniądze.",
+          "niektórzy nawet **rezygnowali z odrobiny pieniędzy**, by móc mówić o sobie.",
+          "pozwól mówić drugiej osobie: **dajesz jej nagrodę**."
+        ]
+      },
+      "sr": {
+        "titre": "svi to vole",
+        "paragraphes": [
+          "u drugoj harvardskoj studiji, pričanje o sebi aktiviralo je **sistem nagrade**, kao hrana ili novac.",
+          "neki su se čak **odricali malo novca** da bi mogli da pričaju o sebi.",
+          "pusti drugoga da priča: **daješ mu nagradu**."
+        ]
+      },
+      "el": {
+        "titre": "όλοι το λατρεύουν",
+        "paragraphes": [
+          "σε άλλη μελέτη του χάρβαρντ, το να μιλάς για τον εαυτό σου ενεργοποιούσε **το κύκλωμα ανταμοιβής**, όπως το φαγητό ή τα χρήματα.",
+          "κάποιοι μάλιστα **παραιτούνταν από λίγα χρήματα** για να μιλήσουν για τον εαυτό τους.",
+          "άφησε τον άλλον να μιλήσει: **του κάνεις δώρο**."
+        ]
+      },
+      "tr": {
+        "titre": "herkes buna bayılıyor",
+        "paragraphes": [
+          "başka bir harvard çalışmasında kendinden bahsetmek yemek ya da para gibi **ödül devresini** harekete geçirdi.",
+          "bazıları kendinden bahsedebilmek için **biraz paradan bile vazgeçti**.",
+          "karşındakinin konuşmasına izin ver: **ona bir ödül veriyorsun**."
+        ]
       }
     },
     {
@@ -316,6 +454,54 @@
           "y cuando te toca hablar, ayuda **saber de muchas cosas**.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
           "así siempre tengo **una historia nueva** para la próxima conversación."
+        ]
+      },
+      "en": {
+        "titre": "have something to say",
+        "paragraphes": [
+          "and when it's your turn, it helps to **know about many things**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: history, philosophy, science or economics.",
+          "that way i always have **a new story** for the next conversation."
+        ]
+      },
+      "cs": {
+        "titre": "měj, co říct",
+        "paragraphes": [
+          "a když jsi na řadě, pomáhá **znát hodně věcí**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: historie, filozofie, věda nebo ekonomie.",
+          "díky tomu mám vždy **nový příběh** na další rozhovor."
+        ]
+      },
+      "pl": {
+        "titre": "miej co opowiadać",
+        "paragraphes": [
+          "a gdy przychodzi twoja kolej, pomaga **wiedzieć dużo o różnych rzeczach**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: historia, filozofia, nauka albo ekonomia.",
+          "dzięki temu zawsze mam **nową historię** na kolejną rozmowę."
+        ]
+      },
+      "sr": {
+        "titre": "imaj šta da kažeš",
+        "paragraphes": [
+          "a kad dođeš na red, pomaže **znati o mnogo čemu**.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: istorija, filozofija, nauka ili ekonomija.",
+          "tako uvek imam **novu priču** za sledeći razgovor."
+        ]
+      },
+      "el": {
+        "titre": "έχε κάτι να πεις",
+        "paragraphes": [
+          "κι όταν έρθει η σειρά σου, βοηθά **το να ξέρεις πολλά πράγματα**.",
+          "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
+          "έτσι έχω πάντα **μια νέα ιστορία** για την επόμενη συζήτηση."
+        ]
+      },
+      "tr": {
+        "titre": "söyleyecek bir şeyin olsun",
+        "paragraphes": [
+          "sıra sana geldiğinde **çok şey bilmek** yardımcı olur.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
+          "böylece sonraki sohbet için hep **yeni bir hikâyem** var."
         ]
       }
     },
@@ -392,6 +578,54 @@
           "en 1997, en nueva york, unas parejas de desconocidos se hicieron **36 preguntas** cada vez más personales, por turnos, durante 45 minutos.",
           "acabaron sintiéndose **mucho más cerca** que los que solo hablaron de cosas superficiales.",
           "cambia «¿qué tal?» por **«¿qué es lo mejor de tu semana?»**."
+        ]
+      },
+      "en": {
+        "titre": "ask deeper questions.",
+        "paragraphes": [
+          "in 1997, in new york, pairs of strangers asked each other **36 increasingly personal questions**, in turns, for 45 minutes.",
+          "they ended up feeling **much closer** than those who only talked about superficial things.",
+          "swap \"how are you?\" for **\"what's the best part of your week?\"**."
+        ]
+      },
+      "cs": {
+        "titre": "ptej se hlouběji.",
+        "paragraphes": [
+          "v roce 1997 si v new yorku dvojice cizích lidí střídavě kladly **36 stále osobnějších otázek** po dobu 45 minut.",
+          "skončili pocitem, že jsou si **mnohem blíž** než ti, kdo mluvili jen o povrchních věcech.",
+          "vyměň „jak se máš?“ za **„co bylo nejlepší na tvém týdnu?“**."
+        ]
+      },
+      "pl": {
+        "titre": "pytaj głębiej.",
+        "paragraphes": [
+          "w 1997 roku w nowym jorku pary nieznajomych zadawały sobie na zmianę **36 coraz bardziej osobistych pytań** przez 45 minut.",
+          "poczuli się **dużo bliżej** niż ci, którzy rozmawiali tylko o rzeczach powierzchownych.",
+          "zamień „co słychać?” na **„co było najlepsze w twoim tygodniu?”**."
+        ]
+      },
+      "sr": {
+        "titre": "pitaj dublje.",
+        "paragraphes": [
+          "1997. u njujorku su parovi nepoznatih ljudi naizmenično postavljali **36 sve ličnijih pitanja** tokom 45 minuta.",
+          "završili su osećajući se **mnogo bliže** od onih koji su pričali samo o površnim stvarima.",
+          "zameni „kako si?“ sa **„šta je bilo najbolje u tvojoj nedelji?“**."
+        ]
+      },
+      "el": {
+        "titre": "ρώτα πιο βαθιά.",
+        "paragraphes": [
+          "το 1997, στη νέα υόρκη, ζευγάρια αγνώστων έκαναν εναλλάξ **36 ολοένα πιο προσωπικές ερωτήσεις** για 45 λεπτά.",
+          "ένιωσαν **πολύ πιο κοντά** από όσους μίλησαν μόνο για επιφανειακά πράγματα.",
+          "άλλαξε το «τι κάνεις;» σε **«ποιο ήταν το καλύτερο της εβδομάδας σου;»**."
+        ]
+      },
+      "tr": {
+        "titre": "daha derin sor.",
+        "paragraphes": [
+          "1997'de new york'ta yabancı çiftler 45 dakika boyunca sırayla **giderek kişiselleşen 36 soru** sordu.",
+          "yalnızca yüzeysel şeylerden konuşanlara göre **çok daha yakın** hissettiler.",
+          "«nasılsın?» yerine **«haftanın en güzel yanı neydi?»** diye sor."
         ]
       }
     },
@@ -472,6 +706,60 @@
           "haz una pregunta más, y **deja que te cuenten**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para **tu próxima conversación**."
+        ]
+      },
+      "en": {
+        "titre": "ask and listen.",
+        "paragraphes": [
+          "people don't remember what you said: **they remember how you listened**.",
+          "ask one more question, and **let them tell you**.",
+          "which one will you try first? comment the number.",
+          "save it for **your next conversation**."
+        ]
+      },
+      "cs": {
+        "titre": "ptej se a poslouchej.",
+        "paragraphes": [
+          "lidé si nepamatují slova: **pamatují si, jak je někdo poslouchal**.",
+          "polož ještě jednu otázku a **nech je vyprávět**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to na **svůj další rozhovor**."
+        ]
+      },
+      "pl": {
+        "titre": "pytaj i słuchaj.",
+        "paragraphes": [
+          "ludzie nie pamiętają słów: **pamiętają, jak byli słuchani**.",
+          "zadaj jeszcze jedno pytanie i **pozwól im opowiadać**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na **następną rozmowę**."
+        ]
+      },
+      "sr": {
+        "titre": "pitaj i slušaj.",
+        "paragraphes": [
+          "ljudi ne pamte reči: **pamte kako su bili saslušani**.",
+          "postavi još jedno pitanje i **pusti ih da pričaju**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za **svoj sledeći razgovor**."
+        ]
+      },
+      "el": {
+        "titre": "ρώτα και άκου.",
+        "paragraphes": [
+          "οι άνθρωποι δεν θυμούνται τι είπες: **θυμούνται πώς τους άκουσες**.",
+          "κάνε μία ερώτηση ακόμα και **άσε τους να σου πουν**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το για **την επόμενη συζήτησή σου**."
+        ]
+      },
+      "tr": {
+        "titre": "sor ve dinle.",
+        "paragraphes": [
+          "insanlar söylediklerini hatırlamaz: **nasıl dinlendiklerini hatırlar**.",
+          "bir soru daha sor ve **anlatmalarına izin ver**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet, **bir sonraki sohbetin için**."
         ]
       }
     }

@@ -26,14 +26,17 @@
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, GitMerge, Info, Pencil, Plus, RotateCcw, Rocket, Search, Sparkles, Star, Tags, Trash2, Undo2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, GitMerge, Info, Link2, Pencil, Plus, RotateCcw, Rocket, Search, Sparkles, Star, Tags, Trash2, Undo2, X } from "lucide-react";
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-import { lireLabelsCentPodz, lireModelesPodz } from "./api";
+import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
+import { DialogueACocher } from "./DialogueACocher";
+import { DialogueImportPost } from "./DialogueImportPost";
+import { CLE_A_COCHER, lireACocher } from "./finApp";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
   type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
@@ -84,6 +87,12 @@ export function PageBible() {
   const [section, setSection] = React.useState<Section | "sans" | "">("");
   const [podzer, setPodzer] = React.useState(false);
   const [ajout, setAjout] = React.useState(false);
+  /** 08/12 : « Importer un post » (un post seul, avec une note). */
+  const [importPost, setImportPost] = React.useState(false);
+  /** 10/12 : « À cocher », la slide de fin de l'application, post par post avant l'import (1078). */
+  const [aCocherOuvert, setACocherOuvert] = React.useState(false);
+  const aCocher = useQuery({ queryKey: CLE_A_COCHER, queryFn: () => lireACocher(), refetchInterval: 60_000, retry: false });
+  const nACocher = aCocher.data?.total ?? 0;
   const [aRanger, setARanger] = React.useState<CompteBible | null>(null);
   const [lancement, setLancement] = React.useState<ComptePret[] | null>(null);
   const [blocAModifier, setBlocAModifier] = React.useState<CarteLabel | null>(null);
@@ -232,7 +241,9 @@ export function PageBible() {
         const [r] = await lancerBatch([{ id: c.id, langue: c.langue ?? "", podz_seulement: true }]);
         void qc.invalidateQueries({ queryKey: ["pods"] });
         if (r?.statut !== "modele") throw new Error(`@${c.handle} : pas ajouté au podz (${r?.raison ?? "erreur"})`);
-        setInfo(`@${c.handle} est maintenant un compte modèle du podz « ${r.pod_nom ?? pod.nom} ». Rien n'est importé ; ses posts qui ont marché entrent dans la liste du podz au prochain relevé (lundi et jeudi).`);
+        // 1020 : la base a mis le compte dans la file des relevés ; on le lance sans attendre le cron.
+        void lancerRelevesModeles();
+        setInfo(`@${c.handle} est maintenant un compte modèle du podz « ${r.pod_nom ?? pod.nom} ». Rien n'est importé ; ses posts qui ont marché entrent dans la liste du podz dans quelques minutes (relevé lancé).`);
       });
       return;
     }
@@ -403,8 +414,16 @@ export function PageBible() {
         description="Le chemin d'un compte, du repérage à sa mise à jour de chaque lundi."
         actions={(
           <>
+            {nACocher > 0 && (
+              <Button onClick={() => setACocherOuvert(true)} title="Des posts importés attendent le choix de leur slide de fin avant l'import." className="bg-amber-500 text-white hover:bg-amber-600">
+                <Check className="size-4" /> À cocher <span className="tabular-nums">{nACocher}</span>
+              </Button>
+            )}
             <Button variant="outline" onClick={() => setModelesOuverts(true)} title="Les comptes TikTok dont chaque podz refait les posts qui ont marché.">
               <Star className="size-4" /> Comptes modèles
+            </Button>
+            <Button variant="outline" onClick={() => setImportPost(true)} title="Un post TikTok seul, avec une note : ses slides sont lues et gardées.">
+              <Link2 className="size-4" /> Importer un post
             </Button>
             <Button onClick={() => setAjout(true)}><Plus className="size-4" /> Ajouter des comptes</Button>
           </>
@@ -674,6 +693,8 @@ export function PageBible() {
         onChoisir={async (carte) => { if (carte) await agirGroupe((ids) => changerCarte(ids, carte), `${nComptes(choisis.length)} rangé(s) sous « ${nomCarte(carte)} ».`); }}
       />
       <DialogueLabel compte={aRanger} cartes={toutes} labels={labelsOs} onFermer={() => setARanger(null)} onChoisir={async (carte) => { if (aRanger) await agir(aRanger, () => changerCarte(aRanger.id, carte)); }} />
+      <DialogueImportPost ouvert={importPost} labels={labelsOs} onFermer={() => setImportPost(false)} />
+      <DialogueACocher ouvert={aCocherOuvert} onFermer={() => { setACocherOuvert(false); void qc.invalidateQueries({ queryKey: ["bible", "sources"] }); }} />
       <DialogueAjout
         ouvert={ajout} cartes={toutes} labels={labelsOs} onFermer={() => setAjout(false)} onFini={rafraichir}
         ouEstLaSource={(h) => {

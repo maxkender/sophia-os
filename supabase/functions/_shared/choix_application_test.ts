@@ -23,6 +23,7 @@ import {
   lireCibleApplications,
   type MarcheApplications,
   partsPourApplication,
+  premiereApplicationAvecPlacePodz,
 } from "./choix_application.ts";
 
 const SLUG_SOPHIA = "sophia";
@@ -231,4 +232,43 @@ Deno.test("gelOuvert : commencé, sans fin ou fin à venir", () => {
   assertEquals(gelOuvert({ debut: "2026-11-20T15:26:01Z", fin: "2026-11-25T09:00:00Z" }, maintenant), false);
   assertEquals(gelOuvert({ debut: "2026-11-27T00:00:00Z", fin: null }, maintenant), false);
   assertEquals(gelOuvert({ debut: null, fin: null }, maintenant), false);
+});
+
+// ── Podz d'abord (08/12, Max) ─────────────────────────────────────────────
+
+const CLASSEMENT = [
+  { application_id: "calyra", slug: "calyra" },
+  { application_id: "sophia", slug: "sophia" },
+  { application_id: "artura", slug: "artura" },
+];
+
+Deno.test("podz d'abord : la première appli du classement qui a une place de podz prend le compte", async () => {
+  // Calyra (la plus en retard) n'a pas de place ; Sophia et Artura en ont : Sophia, deuxième du classement.
+  const places = new Set(["sophia", "artura"]);
+  const demandes: string[] = [];
+  const gagnant = await premiereApplicationAvecPlacePodz(CLASSEMENT, (id) => {
+    demandes.push(id);
+    return Promise.resolve(places.has(id));
+  });
+  assertEquals(gagnant?.slug, "sophia");
+  // On s'arrête à la première : Artura n'est pas interrogée.
+  assertEquals(demandes, ["calyra", "sophia"]);
+});
+
+Deno.test("podz d'abord : la plus en retard passe d'abord quand plusieurs ont une place", async () => {
+  const gagnant = await premiereApplicationAvecPlacePodz(CLASSEMENT, () => Promise.resolve(true));
+  assertEquals(gagnant?.slug, "calyra");
+});
+
+Deno.test("podz d'abord : aucune place, null (le classement décide seul)", async () => {
+  assertStrictEquals(await premiereApplicationAvecPlacePodz(CLASSEMENT, () => Promise.resolve(false)), null);
+  assertStrictEquals(await premiereApplicationAvecPlacePodz([], () => Promise.resolve(true)), null);
+});
+
+Deno.test("podz d'abord : une lecture ratée vaut « pas de place », jamais un blocage", async () => {
+  const gagnant = await premiereApplicationAvecPlacePodz(CLASSEMENT, (id) => {
+    if (id === "calyra") return Promise.reject(new Error("panne"));
+    return Promise.resolve(id === "artura");
+  });
+  assertEquals(gagnant?.slug, "artura");
 });

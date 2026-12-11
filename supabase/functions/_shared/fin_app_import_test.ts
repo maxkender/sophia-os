@@ -1,0 +1,61 @@
+/**
+ * 1078 : un post importé dans un label dont la slide de fin est allumée naît « à cocher » (le pipeline l'attend) ;
+ * sinon, comme avant. Décidé AVANT l'insertion (un contenu inséré `pending` pourrait être pris par un worker).
+ */
+import { assertEquals, assertRejects } from "jsr:@std/assert@1";
+
+import { CHOIX_FIN_EFFACE, finAppACocher, statutImportInitial } from "./import_contenu.ts";
+
+Deno.test("statut d'un contenu qui (re)naît : trop court → done ; slide de fin → a_cocher ; sinon pending", () => {
+  assertEquals(statutImportInitial(true, true), "done");
+  assertEquals(statutImportInitial(true, false), "done");
+  assertEquals(statutImportInitial(false, true), "a_cocher");
+  assertEquals(statutImportInitial(false, false), "pending");
+});
+
+function client(lignes: Array<{ label_id: string; fin_app: boolean }>, panne = false) {
+  const appels: string[][] = [];
+  return {
+    appels,
+    // deno-lint-ignore no-explicit-any
+    supabase: {
+      from: (table: string) => {
+        assertEquals(table, "label_applications");
+        let ids: string[] = [];
+        let fin: boolean | null = null;
+        const m = {
+          select: () => m,
+          in: (_c: string, v: string[]) => { ids = v; appels.push(v); return m; },
+          eq: (_c: string, v: boolean) => { fin = v; return m; },
+          limit: () => m,
+          then: (ok: (r: unknown) => unknown) =>
+            Promise.resolve(
+              panne
+                ? { data: null, error: { message: "connexion perdue" } }
+                : { data: lignes.filter((l) => ids.includes(l.label_id) && l.fin_app === fin), error: null },
+            ).then(ok),
+        };
+        return m;
+      },
+    } as any,
+  };
+}
+
+Deno.test("finAppACocher : vrai dès qu'un label du contenu a la slide de fin allumée", async () => {
+  const c = client([{ label_id: "louaannee", fin_app: true }, { label_id: "autre", fin_app: false }]);
+  assertEquals(await finAppACocher(c.supabase, ["autre"]), false);
+  assertEquals(await finAppACocher(c.supabase, new Set(["autre", "louaannee"])), true);
+  // Sans label : aucune lecture.
+  assertEquals(await finAppACocher(c.supabase, []), false);
+  assertEquals(c.appels.length, 2);
+});
+
+Deno.test("finAppACocher : lecture en panne → lève (l'import est retenté), jamais « pas à cocher »", async () => {
+  await assertRejects(() => finAppACocher(client([], true).supabase, ["louaannee"]), Error, "Slide de fin des labels");
+});
+
+Deno.test("réimport : le choix de fin est effacé (ses slides reviennent toutes)", () => {
+  assertEquals(CHOIX_FIN_EFFACE, {
+    fin_app_choix: null, fin_app_choisi_le: null, fin_app_choisi_par: null, fin_app_retiree: null, fin_app_modele: null,
+  });
+});

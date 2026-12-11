@@ -66,7 +66,13 @@ if (post.format === "programme") {
   if (post.slides.slice(1).some((s) => s.type !== "liste" && s.type !== "calyra")) throw new Error(`${id} : liste : après la couverture, des listes et la slide Calyra`);
   if (post.slides.length < 4 || post.slides.length > 6) throw new Error(`${id} : liste : 4 à 6 slides, comme elle (trouvé ${post.slides.length})`);
   for (const [i, s] of post.slides.entries()) if (s.type === "liste" && ((s.items?.length ?? 0) < 3 || (s.items?.length ?? 0) > 4)) throw new Error(`${id} slide ${i + 1} : une liste a 3 ou 4 items`);
-} else throw new Error(`${id} : le format (programme ou liste)`);
+} else if (post.format === "collage") {
+  // Ses collages « Eux cet hiver… / OU / Nous cet hiver… » : 4 photos par slide, une slide noire, la carte Calyra sur une tuile.
+  if (!post.slides[0].photos) throw new Error(`${id} : collage : la couverture est un collage de 4 photos`);
+  if (post.slides.slice(1).some((s) => s.type !== "collage" && s.type !== "noir" && s.type !== "calyra")) throw new Error(`${id} : collage : des collages, une slide noire et la slide Calyra`);
+  if (post.slides.length < 3 || post.slides.length > 6) throw new Error(`${id} : collage : 3 à 6 slides (trouvé ${post.slides.length})`);
+  for (const [i, s] of post.slides.entries()) if ((s.type === "collage" || s.photos) && s.photos?.length !== 4) throw new Error(`${id} slide ${i + 1} : un collage a 4 photos`);
+} else throw new Error(`${id} : le format (programme, liste ou collage)`);
 // Chaque image : dans images/, jamais deux fois, avec son origine (`images` du post : générée, modèle et prompt).
 const images = post.slides.flatMap(photosSlide);
 for (const [i, s] of post.slides.entries()) {

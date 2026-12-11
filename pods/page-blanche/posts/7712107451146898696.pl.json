@@ -1,0 +1,616 @@
+{
+ "post_id": "7712107451146898696",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 710,
+      "l": 1080,
+      "h": 640,
+      "source": "sources/os_019f847d.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1043
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 19,
+      "y": 555,
+      "l": 1040,
+      "taille": 60,
+      "texte": "jeśli boisz się zacząć coś w 2027, zrób to",
+      "interligne": 1.08
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "krok 1: zapisz to, czego się boisz, jako pytanie"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "a co, jeśli założę własną firmę?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "krok 2: pod spodem zapisz 3 najgorsze rzeczy, które naprawdę mogą się stać"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 440,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "a co, jeśli założę własną firmę?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "najgorszy scenariusz",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "nie przynosi pieniędzy",
+        "",
+        ""
+       ],
+       [
+        "tracę oszczędności",
+        "",
+        ""
+       ],
+       [
+        "ludzie myślą, że mi nie wyszło",
+        "",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "krok 3: obok każdej zapisz, jak byś jej zapobiegła"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "a co, jeśli założę własną firmę?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "najgorszy scenariusz",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "zapobiec",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "nie przynosi pieniędzy",
+        "najpierw przetestować po godzinach",
+        ""
+       ],
+       [
+        "tracę oszczędności",
+        "ustalić limit: 2000 zł",
+        ""
+       ],
+       [
+        "ludzie myślą, że mi nie wyszło",
+        "nikomu nie mówić, dopóki nie zadziała",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "krok 4: potem jak to naprawisz, jeśli i tak się stanie"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "a co, jeśli założę własną firmę?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "najgorszy scenariusz",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "zapobiec",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "naprawić",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "nie przynosi pieniędzy",
+        "najpierw przetestować po godzinach",
+        "wrócić na etat"
+       ],
+       [
+        "tracę oszczędności",
+        "ustalić limit: 2000 zł",
+        "odłożyć je znowu w 6 miesięcy"
+       ],
+       [
+        "ludzie myślą, że mi nie wyszło",
+        "nikomu nie mówić, dopóki nie zadziała",
+        "za rok nikt nie pamięta"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "krok 5: zapisz, co zyskasz, jeśli się uda, nawet w połowie"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       147
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "jeśli się uda",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "własny dochód",
+         "align": "centre"
+        },
+        {
+         "texte": "nowa umiejętność",
+         "align": "centre"
+        },
+        {
+         "texte": "dowód, że potrafię",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "krok 6: zapisz, ile kosztuje cię nicnierobienie"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 430,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       102,
+       120,
+       120,
+       120
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "jeśli nic nie zrobię",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 miesięcy",
+         "couleur": "#d63b38"
+        },
+        "ta sama praca, te same narzekania"
+       ],
+       [
+        {
+         "texte": "1 rok",
+         "couleur": "#d63b38"
+        },
+        "ktoś inny zrealizuje mój pomysł"
+       ],
+       [
+        {
+         "texte": "3 lata",
+         "couleur": "#d63b38"
+        },
+        "nadal „planuję”"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 250,
+      "l": 860,
+      "taille": 38,
+      "texte": "i tyle: twój strach, plan na każdy najgorszy scenariusz i prawdziwa cena czekania"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 360,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       86,
+       50,
+       108,
+       108,
+       108
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "a co, jeśli założę własną firmę?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "najgorszy scenariusz",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "zapobiec",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "naprawić",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "nie przynosi pieniędzy",
+        "najpierw przetestować po godzinach",
+        "wrócić na etat"
+       ],
+       [
+        "tracę oszczędności",
+        "ustalić limit: 2000 zł",
+        "odłożyć je znowu w 6 miesięcy"
+       ],
+       [
+        "ludzie myślą, że mi nie wyszło",
+        "nikomu nie mówić, dopóki nie zadziała",
+        "za rok nikt nie pamięta"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 858,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       100
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "jeśli się uda",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "własny dochód",
+         "align": "centre"
+        },
+        {
+         "texte": "nowa umiejętność",
+         "align": "centre"
+        },
+        {
+         "texte": "dowód, że potrafię",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 980,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       56,
+       72,
+       72,
+       72
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "jeśli nic nie zrobię",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 miesięcy",
+         "couleur": "#d63b38"
+        },
+        "ta sama praca, te same narzekania"
+       ],
+       [
+        {
+         "texte": "1 rok",
+         "couleur": "#d63b38"
+        },
+        "ktoś inny zrealizuje mój pomysł"
+       ],
+       [
+        {
+         "texte": "3 lata",
+         "couleur": "#d63b38"
+        },
+        "nadal „planuję”"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "mój strach to był powrót do nauki. scrollowanie zastąpiły mi: książka, długie spacery i [[aplikacja Sophia]], kiedy i tak biorę telefon do ręki"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

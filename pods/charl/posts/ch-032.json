@@ -16,7 +16,13 @@
     "de": "so bist du nicht mehr schüchtern (laut wissenschaft)",
     "ro": "cum să nu mai fii timid (după știință)",
     "hu": "hogyan ne légy többé félénk (a tudomány szerint)",
-    "es-419": "cómo dejar de ser tímido (según la ciencia)"
+    "es-419": "cómo dejar de ser tímido (según la ciencia)",
+    "en": "how to stop being shy (according to science)",
+    "cs": "jak přestat být plachý (podle vědy)",
+    "pl": "jak przestać być nieśmiały (według nauki)",
+    "sr": "kako da prestaneš da budeš stidljiv (prema nauci)",
+    "el": "πώς να σταματήσεις να είσαι ντροπαλός (σύμφωνα με την επιστήμη)",
+    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)"
   },
   "legendes": {
     "es": "#timido #timidez #confianza #conversacion #habitos",
@@ -26,7 +32,13 @@
     "de": "#schuechtern #schuechternheit #selbstvertrauen #gespraech #gewohnheiten",
     "ro": "#timid #timiditate #incredere #conversatie #obiceiuri",
     "hu": "#felenk #felenkseg #onbizalom #beszelgetes #szokasok",
-    "es-419": "#timido #timidez #confianza #conversacion #habitos"
+    "es-419": "#timido #timidez #confianza #conversacion #habitos",
+    "en": "#shy #shyness #confidence #conversation #habits",
+    "cs": "#plachost #sebevedomi #konverzace #navyky #odvaha",
+    "pl": "#niesmialosc #pewnosc #rozmowa #nawyki #odwaga",
+    "sr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
+    "el": "#ντροπαλότητα #αυτοπεποίθηση #συζήτηση #συνήθειες #θάρρος",
+    "tr": "#utangaclik #ozguven #sohbet #aliskanlik #cesaret"
   },
   "musique": {
     "titre": "original sound",
@@ -95,6 +107,36 @@
         "haut": "cómo dejar de ser",
         "mot": "TÍMIDO",
         "note": "(según la ciencia)"
+      },
+      "en": {
+        "haut": "how to stop being",
+        "mot": "SHY",
+        "note": "(according to science)"
+      },
+      "cs": {
+        "haut": "jak přestat být",
+        "mot": "PLACHÝ",
+        "note": "(podle vědy)"
+      },
+      "pl": {
+        "haut": "jak przestać być",
+        "mot": "NIEŚMIAŁY",
+        "note": "(według nauki)"
+      },
+      "sr": {
+        "haut": "kako da prestaneš da budeš",
+        "mot": "STIDLJIV",
+        "note": "(prema nauci)"
+      },
+      "el": {
+        "haut": "πώς να σταματήσεις να είσαι",
+        "mot": "ΝΤΡΟΠΑΛΌΣ",
+        "note": "(σύμφωνα με την επιστήμη)"
+      },
+      "tr": {
+        "haut": "utangaçlığı nasıl",
+        "mot": "YENERSİN",
+        "note": "(bilime göre)"
       }
     },
     {
@@ -171,6 +213,54 @@
           "en cornell, unas personas dieron un discurso improvisado. creían que se les notaban mucho los nervios, pero **el público apenas lo vio**.",
           "a los que se lo explicaron antes **les salió mejor el discurso**."
         ]
+      },
+      "en": {
+        "titre": "they can't tell.",
+        "paragraphes": [
+          "you think everyone **can see how nervous you are**.",
+          "at cornell, people gave an improvised speech. they thought their nerves showed a lot, but **the audience barely noticed**.",
+          "those who were told this beforehand **gave a better speech**."
+        ]
+      },
+      "cs": {
+        "titre": "není to vidět.",
+        "paragraphes": [
+          "myslíš si, že všichni **vidí, jak jsi nervózní**.",
+          "na cornellu lidé měli improvizovaný proslov. mysleli si, že je jejich nervozita hodně vidět, ale **publikum si toho skoro nevšimlo**.",
+          "ti, kterým to předem vysvětlili, **měli lepší proslov**."
+        ]
+      },
+      "pl": {
+        "titre": "nie widać tego.",
+        "paragraphes": [
+          "myślisz, że wszyscy **widzą, jak bardzo się denerwujesz**.",
+          "na cornellu ludzie wygłaszali improwizowane przemówienie. sądzili, że stres bardzo widać, ale **publiczność ledwo to zauważyła**.",
+          "ci, którym wcześniej to wyjaśniono, **wygłosili lepsze przemówienie**."
+        ]
+      },
+      "sr": {
+        "titre": "ne vidi se.",
+        "paragraphes": [
+          "misliš da svi **vide koliko si nervozan**.",
+          "na kornelu su ljudi držali improvizovan govor. mislili su da se njihova nervoza mnogo vidi, ali **publika je jedva primetila**.",
+          "oni kojima je to unapred objašnjeno **držali su bolji govor**."
+        ]
+      },
+      "el": {
+        "titre": "δεν φαίνεται.",
+        "paragraphes": [
+          "νομίζεις ότι όλοι **βλέπουν πόσο νευρικός είσαι**.",
+          "στο κόρνελ, άνθρωποι έβγαλαν έναν αυτοσχέδιο λόγο. νόμιζαν ότι η νευρικότητά τους φαινόταν πολύ, αλλά **το κοινό μόλις το πρόσεξε**.",
+          "όσοι το έμαθαν από πριν **έβγαλαν καλύτερο λόγο**."
+        ]
+      },
+      "tr": {
+        "titre": "belli olmuyor.",
+        "paragraphes": [
+          "herkesin **ne kadar gergin olduğunu gördüğünü** sanıyorsun.",
+          "cornell'de insanlar hazırlıksız bir konuşma yaptı. gerginliklerinin çok belli olduğunu düşündüler ama **dinleyiciler neredeyse fark etmedi**.",
+          "bunu önceden öğrenenler **daha iyi konuştu**."
+        ]
       }
     },
     {
@@ -246,6 +336,54 @@
           "en chicago, unos investigadores pusieron a desconocidos a hablar de **temas personales**: fue **menos incómodo** y **los unió más** de lo que esperaban.",
           "atrévete con **una pregunta de verdad**."
         ]
+      },
+      "en": {
+        "titre": "talk for real",
+        "paragraphes": [
+          "we avoid deep conversations with strangers because we think **they'll be awkward**.",
+          "in chicago, researchers had strangers talk about **personal topics**: it was **less awkward** and **brought them closer** than expected.",
+          "dare to ask **one real question**."
+        ]
+      },
+      "cs": {
+        "titre": "mluv doopravdy",
+        "paragraphes": [
+          "hlubokým rozhovorům s cizími lidmi se vyhýbáme, protože si myslíme, že **budou trapné**.",
+          "v chicagu vědci nechali cizí lidi mluvit o **osobních tématech**: bylo to **méně trapné** a **víc je to sblížilo**, než čekali.",
+          "odvaž se na **jednu opravdovou otázku**."
+        ]
+      },
+      "pl": {
+        "titre": "rozmawiaj naprawdę",
+        "paragraphes": [
+          "unikamy głębokich rozmów z nieznajomymi, bo myślimy, że **będą niezręczne**.",
+          "w chicago naukowcy kazali nieznajomym rozmawiać o **osobistych sprawach**: było **mniej niezręcznie** i **bardziej ich to zbliżyło**, niż się spodziewali.",
+          "odważ się zadać **jedno prawdziwe pytanie**."
+        ]
+      },
+      "sr": {
+        "titre": "pričaj iskreno",
+        "paragraphes": [
+          "izbegavamo dubinske razgovore sa nepoznatima jer mislimo da će **biti nezgodni**.",
+          "u čikagu su istraživači nepoznate ljude naterali da pričaju o **ličnim temama**: bilo je **manje nezgodno** i **više ih je zbližilo** nego što su očekivali.",
+          "usudi se da postaviš **jedno pravo pitanje**."
+        ]
+      },
+      "el": {
+        "titre": "μίλα αληθινά",
+        "paragraphes": [
+          "αποφεύγουμε τις βαθιές συζητήσεις με αγνώστους γιατί νομίζουμε ότι **θα είναι αμήχανες**.",
+          "στο σικάγο, ερευνητές έβαλαν αγνώστους να μιλήσουν για **προσωπικά θέματα**: ήταν **λιγότερο αμήχανο** και **τους έφερε πιο κοντά** απ' όσο περίμεναν.",
+          "τόλμησε **μια αληθινή ερώτηση**."
+        ]
+      },
+      "tr": {
+        "titre": "içten konuş",
+        "paragraphes": [
+          "yabancılarla derin sohbetlerden kaçıyoruz çünkü **garip olacağını** sanıyoruz.",
+          "chicago'da araştırmacılar yabancıları **kişisel konularda** konuşturdu: beklediklerinden **daha az garipti** ve onları **daha çok yakınlaştırdı**.",
+          "**gerçek bir soru** sormaya cesaret et."
+        ]
       }
     },
     {
@@ -317,6 +455,54 @@
           "cuando no sabes qué decir, **el silencio pesa más**.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
           "y en la siguiente charla tengo **algo de qué hablar**."
+        ]
+      },
+      "en": {
+        "titre": "have something to say",
+        "paragraphes": [
+          "when you don't know what to say, **the silence weighs more**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: history, philosophy, science or economics.",
+          "and in the next chat i have **something to talk about**."
+        ]
+      },
+      "cs": {
+        "titre": "měj, o čem mluvit",
+        "paragraphes": [
+          "když nevíš, co říct, **ticho tíží víc**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: historie, filozofie, věda nebo ekonomie.",
+          "a v dalším rozhovoru mám **o čem mluvit**."
+        ]
+      },
+      "pl": {
+        "titre": "miej o czym mówić",
+        "paragraphes": [
+          "gdy nie wiesz, co powiedzieć, **cisza ciąży bardziej**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: historia, filozofia, nauka albo ekonomia.",
+          "a w następnej rozmowie mam **o czym mówić**."
+        ]
+      },
+      "sr": {
+        "titre": "imaj šta da kažeš",
+        "paragraphes": [
+          "kad ne znaš šta da kažeš, **tišina teži više**.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: istorija, filozofija, nauka ili ekonomija.",
+          "i u sledećem razgovoru imam **o čemu da pričam**."
+        ]
+      },
+      "el": {
+        "titre": "έχε κάτι να πεις",
+        "paragraphes": [
+          "όταν δεν ξέρεις τι να πεις, **η σιωπή βαραίνει περισσότερο**.",
+          "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
+          "και στην επόμενη κουβέντα έχω **κάτι να πω**."
+        ]
+      },
+      "tr": {
+        "titre": "söyleyecek bir şeyin olsun",
+        "paragraphes": [
+          "ne diyeceğini bilmediğinde **sessizlik daha ağır gelir**.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
+          "sonraki sohbette **konuşacak bir şeyim** oluyor."
         ]
       }
     },
@@ -393,6 +579,54 @@
           "en un estudio de 2022, unas personas pasaron **una semana hablando con desconocidos**, como un juego de misiones.",
           "al final tenían **menos miedo al rechazo** y las charlas les salían **mejor de lo que esperaban**.",
           "ponte el reto: **un desconocido al día**, siete días."
+        ]
+      },
+      "en": {
+        "titre": "practice for a week.",
+        "paragraphes": [
+          "in a 2022 study, people spent **a week talking to strangers**, like a quest game.",
+          "at the end they had **less fear of rejection** and chats went **better than expected**.",
+          "take the challenge: **one stranger a day**, seven days."
+        ]
+      },
+      "cs": {
+        "titre": "týden tréninku.",
+        "paragraphes": [
+          "ve studii z roku 2022 lidé strávili **týden oslovováním cizích lidí**, jako úkolovou hru.",
+          "na konci se **méně báli odmítnutí** a rozhovory šly **líp, než čekali**.",
+          "dej si výzvu: **jeden cizí člověk denně**, sedm dní."
+        ]
+      },
+      "pl": {
+        "titre": "ćwicz tydzień.",
+        "paragraphes": [
+          "w badaniu z 2022 roku ludzie spędzili **tydzień na rozmowach z nieznajomymi**, jak w grze z misjami.",
+          "na koniec **mniej bali się odrzucenia**, a rozmowy szły **lepiej, niż się spodziewali**.",
+          "podejmij wyzwanie: **jeden nieznajomy dziennie**, siedem dni."
+        ]
+      },
+      "sr": {
+        "titre": "nedelju vežbe.",
+        "paragraphes": [
+          "u studiji iz 2022. ljudi su proveli **nedelju dana pričajući sa nepoznatima**, kao u igri sa misijama.",
+          "na kraju su **manje strahovali od odbijanja** i razgovori su išli **bolje nego što su očekivali**.",
+          "postavi sebi izazov: **jedan nepoznat dnevno**, sedam dana."
+        ]
+      },
+      "el": {
+        "titre": "εξάσκηση 7 ημέρες.",
+        "paragraphes": [
+          "σε μια μελέτη του 2022, άνθρωποι πέρασαν **μία εβδομάδα μιλώντας σε αγνώστους**, σαν παιχνίδι αποστολών.",
+          "στο τέλος **φοβούνταν λιγότερο την απόρριψη** και οι κουβέντες πήγαιναν **καλύτερα απ' όσο περίμεναν**.",
+          "βάλε στον εαυτό σου πρόκληση: **ένας άγνωστος τη μέρα**, επτά μέρες."
+        ]
+      },
+      "tr": {
+        "titre": "bir hafta alıştırma.",
+        "paragraphes": [
+          "2022'de yapılan bir çalışmada insanlar **bir hafta boyunca yabancılarla konuştu**, görev oyunu gibi.",
+          "sonunda **reddedilmekten daha az korktular** ve sohbetler **beklediklerinden iyi geçti**.",
+          "kendine meydan oku: **günde bir yabancı**, yedi gün."
         ]
       }
     },
@@ -473,6 +707,60 @@
           "recuerda que no se te nota, **pregunta de verdad** y practica una semana.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **empieza hoy el reto**."
+        ]
+      },
+      "en": {
+        "titre": "shyness goes away.",
+        "paragraphes": [
+          "it goes away **every time you speak**.",
+          "remember it doesn't show, **ask a real question** and practice for a week.",
+          "which one will you try first? comment the number.",
+          "save it and **start the challenge today**."
+        ]
+      },
+      "cs": {
+        "titre": "plachost odchází.",
+        "paragraphes": [
+          "odchází **pokaždé, když promluvíš**.",
+          "pamatuj, že to není vidět, **ptej se doopravdy** a týden trénuj.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **začni výzvu ještě dnes**."
+        ]
+      },
+      "pl": {
+        "titre": "nieśmiałość mija.",
+        "paragraphes": [
+          "mija **za każdym razem, gdy się odezwiesz**.",
+          "pamiętaj, że tego nie widać, **pytaj naprawdę** i ćwicz przez tydzień.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **zacznij wyzwanie już dziś**."
+        ]
+      },
+      "sr": {
+        "titre": "stidljivost prolazi.",
+        "paragraphes": [
+          "prolazi **svaki put kad progovoriš**.",
+          "zapamti da se ne vidi, **pitaj iskreno** i vežbaj nedelju dana.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **započni izazov već danas**."
+        ]
+      },
+      "el": {
+        "titre": "η ντροπή περνάει.",
+        "paragraphes": [
+          "περνάει **κάθε φορά που μιλάς**.",
+          "θυμήσου ότι δεν φαίνεται, **ρώτα αληθινά** και εξασκήσου μία εβδομάδα.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **ξεκίνα την πρόκληση σήμερα**."
+        ]
+      },
+      "tr": {
+        "titre": "utangaçlık geçer.",
+        "paragraphes": [
+          "**her konuştuğunda** geçer.",
+          "belli olmadığını hatırla, **içtenlikle sor** ve bir hafta alıştırma yap.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **meydan okumaya bugün başla**."
         ]
       }
     }

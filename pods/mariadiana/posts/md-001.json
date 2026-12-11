@@ -17,7 +17,8 @@
   "hr": "Slike koje mi proždiru dušu",
   "lv": "Gleznas, kas aprij manu dvēseli",
   "ro": "Tablouri care îmi devorează sufletul",
-  "pt-BR": "Pinturas que devoram minha alma"
+  "pt-BR": "Pinturas que devoram minha alma",
+  "cs": "Obrazy, které mi pohlcují duši"
  },
  "legendes": {
   "en": "#arthistory #painting #vangogh #sargent #museum",
@@ -30,7 +31,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vangogh #sargent #muzej",
   "lv": "#mākslasvēsture #glezniecība #vangogh #sargent #muzejs",
   "ro": "#istoriaartei #pictura #vangogh #sargent #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vangogh #sargent #museu"
+  "pt-BR": "#históriadaarte #pintura #vangogh #sargent #museu",
+  "cs": "#dejinyumeni #malirstvi #vangogh #sargent #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -107,6 +109,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que devoram minha alma"
+   },
+   "cs": {
+    "titre": "Obrazy, které mi pohlcují duši"
    }
   },
   {
@@ -165,6 +170,11 @@
    "pt-BR": {
     "titre": "Madame X",
     "texte": "deveria tornar Sargent famoso e quase acabou com a carreira dele em Paris. No Salão de 1884, a pele pálida, o vestido preto e a alça escorregando do ombro causaram escândalo. Ele repintou a alça, guardou o retrato por mais de trinta anos e se mudou para Londres.",
+    "artiste": "John Singer Sargent"
+   },
+   "cs": {
+    "titre": "Madame X",
+    "texte": "měla Sargenta proslavit a málem ukončila jeho kariéru v Paříži. Na Salonu roku 1884 způsobila skandál její bledá pleť, černé šaty a ramínko sklouzávající z ramene. Ramínko přemaloval, portrét si nechal přes třicet let a odstěhoval se do Londýna.",
     "artiste": "John Singer Sargent"
    }
   },
@@ -225,6 +235,11 @@
     "titre": "Pigmalião e Galateia",
     "texte": "é a história de um escultor que se apaixona pela mulher que esculpiu. Gérôme pinta o segundo exato em que a deusa atende à sua prece: as costas dela já são carne quente, enquanto as pernas ainda são mármore branco. Arte e vida se tocam num beijo.",
     "artiste": "Jean-Léon Gérôme"
+   },
+   "cs": {
+    "titre": "Pygmalion a Galatea",
+    "texte": "je příběh sochaře, který se zamiloval do ženy, kterou vytesal. Gérôme maluje přesnou vteřinu, kdy bohyně vyslyší jeho modlitbu: její záda jsou už teplé tělo, zatímco nohy jsou ještě bílý mramor. Umění a život se dotýkají v jediném polibku.",
+    "artiste": "Jean-Léon Gérôme"
    }
   },
   {
@@ -284,6 +299,11 @@
     "titre": "Campo de trigo com ciprestes",
     "texte": "foi pintado no verão de 1889, quando Van Gogh estava no asilo de Saint-Rémy. Ele escreveu ao irmão que os ciprestes eram belos como um obelisco egípcio. Aprendi a ver como cada nuvem e cada galho se movem no mesmo redemoinho no app Artura, uma obra por dia com a sua história.",
     "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Pšeničné pole s cypřiši",
+    "texte": "bylo namalováno v létě 1889, když byl Van Gogh v ústavu v Saint-Rémy. Bratrovi napsal, že cypřiše jsou stejně krásné jako egyptský obelisk. V aplikaci Artura jsem se naučila vidět, jak se každý oblak i větev pohybují ve stejném víru, jedno dílo denně s jeho příběhem.",
+    "artiste": "Vincent van Gogh"
    }
   },
   {
@@ -342,6 +362,11 @@
    "pt-BR": {
     "titre": "A morte de Sócrates",
     "texte": "mostra um homem que escolhe suas ideias em vez da vida. Condenado à morte em Atenas, Sócrates continua ensinando enquanto pega a taça de cicuta, e os amigos desabam ao redor. David a pintou em 1787, dois anos antes da Revolução Francesa.",
+    "artiste": "Jacques-Louis David"
+   },
+   "cs": {
+    "titre": "Smrt Sókrata",
+    "texte": "ukazuje muže, který volí své myšlenky místo života. Odsouzený k smrti v Athénách, Sókratés dál učí, zatímco sahá po poháru s bolehlavem, a jeho přátelé se kolem hroutí. David ho namaloval roku 1787, dva roky před Velkou francouzskou revolucí.",
     "artiste": "Jacques-Louis David"
    }
   }

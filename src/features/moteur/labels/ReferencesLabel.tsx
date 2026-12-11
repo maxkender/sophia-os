@@ -5,6 +5,19 @@
  *
  * 30/11 (0888) : un label sans source mais nourri par un podz (les « 100 % podz ») montre le contenu de ce podz :
  * la 1re slide de ses slideshows validés les plus vus chez nous, et ses comptes modèles à la place des sources.
+ *
+ * 8/12 (1020) : ces comptes modèles s'ajoutent et se retirent ici (`ModelesPodzLabel`) ; un compte ajouté est relevé
+ * tout de suite.
+ *
+ * 8/12 : les comptes modèles des podz du label s'affichent aussi quand il a des sources (corpse : sa source
+ * @anngela830, arrêtée, cachait @corpseprize, d'où viennent ses remakes à faire), en violet, « modèle du podz ».
+ * Un compte à la fois source et modèle n'apparaît qu'une fois, avec son étape.
+ *
+ * 10/12 (Adrien, sur corpse_sophia_art : « impossible d'ajouter un compte et y'a marqué arrêté ») : un label qui a
+ * un podz ET une source (même arrêtée, comme @anngela830) n'avait que des pastilles en lecture seule, donc pas de
+ * champ pour ajouter un compte modèle. Dès que le label a un podz, ses comptes modèles passent par
+ * `ModelesPodzLabel` (ajout, ✕, état du relevé), et les pastilles ne montrent plus que les sources qui ne sont pas
+ * des comptes modèles, avec leur étape.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -16,7 +29,8 @@ import { abrege } from "@/components/charts/echelle";
 import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 
-import { type ContenuPodz, lireApercuPodz } from "./apercuPodz";
+import { type ContenuPodz, lireApercuPodz, modelesDesPodz } from "./apercuPodz";
+import { ModelesPodzLabel } from "./ModelesPodzLabel";
 
 /** Miniatures de la DA : assez pour voir le style, pas plus. */
 const MAX_MINIATURES = 8;
@@ -79,12 +93,18 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
   const sources = React.useMemo(() => sourcesDuLabel(donnees.data?.sources ?? [], labelId), [donnees.data, labelId]);
   const da = cartes.data?.find((c) => c.label_id === labelId)?.description_da ?? null;
   const miniatures = miniaturesDA(sources);
-  // Sans source : le contenu du podz du label, s'il en a un. Lecture à part, tolérante (un échec laisse l'ancien vide).
+  // Les podz du label : leurs comptes modèles toujours (8/12), leur contenu seulement sans source. Lecture à part,
+  // tolérante (un échec laisse l'ancien affichage).
   const sansSource = donnees.isSuccess && sources.length === 0;
-  const podz = useQuery({ queryKey: ["label-podz-apercu", labelId], queryFn: () => lireApercuPodz(labelId), enabled: sansSource, staleTime: 5 * 60_000 });
+  const podz = useQuery({ queryKey: ["label-podz-apercu", labelId], queryFn: () => lireApercuPodz(labelId), enabled: donnees.isSuccess, staleTime: 5 * 60_000 });
   const apercu = sansSource ? podz.data : undefined;
   const duPodz = Boolean(apercu && apercu.podz.length > 0);
-  const modeles = [...new Set((apercu?.podz ?? []).flatMap((p) => p.modeles))];
+  const modeles = React.useMemo(() => modelesDesPodz(podz.data?.podz ?? []), [podz.data]);
+  // 10/12 : le label a un podz : ses comptes modèles s'ajoutent ici, même s'il a aussi des sources.
+  const podzDuLabel = podz.data?.podz ?? [];
+  const avecAjout = podzDuLabel.length > 0;
+  const handlesModeles = new Set(modeles.map((m) => m.handle.toLowerCase()));
+  const sourcesSeules = sources.filter((s) => !handlesModeles.has(s.handle.toLowerCase()));
   const [ouvert, setOuvert] = React.useState<ContenuPodz | null>(null);
 
   if (donnees.isError) return <p className="text-xs text-destructive">{(donnees.error as Error).message}</p>;
@@ -138,34 +158,22 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
             {t("labelsPage.podzTitre", { noms: apercu!.podz.map((p) => p.nom).join(", ") })}
             {apercu!.contenus.length > 0 && ` · ${t("labelsPage.podzPlusVus", { count: apercu!.contenus.length })}`}
           </p>
-          {modeles.length === 0 ? (
-            <p className="text-xs text-muted-foreground">{t("labelsPage.podzSansModele")}</p>
-          ) : (
-            <ul className="flex flex-wrap gap-1.5">
-              {modeles.map((h) => (
-                <li key={h}>
-                  <a
-                    href={`https://www.tiktok.com/@${h}`}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-full border bg-background px-2 py-0.5 text-xs hover:border-foreground/40"
-                  >
-                    @{h}
-                    <span className="text-[10px] text-muted-foreground">{t("labelsPage.podzModele")}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
+          {/* 8/12 (1020) : ajouter un compte modèle depuis la page du label le relève tout de suite. */}
+          <ModelesPodzLabel labelId={labelId} podz={apercu!.podz} />
         </div>
       ) : (
       <div className="space-y-1">
-        <p className="text-[11px] font-medium text-muted-foreground">{t("labelsPage.referencesTitre", { count: sources.length })}</p>
-        {sources.length === 0 ? (
+        <p className="text-[11px] font-medium text-muted-foreground">
+          {t("labelsPage.referencesTitre", { count: sources.length })}
+          {modeles.length > 0 && ` · ${t("labelsPage.modelesTitre", { count: modeles.length })}`}
+        </p>
+        {sources.length === 0 && modeles.length === 0 ? (
           <p className="text-xs text-muted-foreground">{t("labelsPage.referencesAucune")}</p>
         ) : (
+          <>
+          {sourcesSeules.length > 0 && (
           <ul className="flex flex-wrap gap-1.5">
-            {sources.map((s) => (
+            {sourcesSeules.map((s) => (
               <li key={s.id}>
                 <a
                   href={`https://www.tiktok.com/@${s.handle}`}
@@ -183,6 +191,9 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
               </li>
             ))}
           </ul>
+          )}
+          {avecAjout && <ModelesPodzLabel labelId={labelId} podz={podzDuLabel} />}
+          </>
         )}
       </div>
       )}

@@ -1,0 +1,550 @@
+{
+ "id": "at-053",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7705440592377007393",
+  "vues": 34900,
+  "publie_le": "2026-11-07",
+  "accroche": "courir selon / ton cycle"
+ },
+ "titre": {
+  "en": "running with your cycle do and don’ts",
+  "fr": "courir selon ton cycle : les do & don’ts",
+  "de": "laufen mit dem zyklus: die do & don’ts",
+  "it": "correre col tuo ciclo: i do & don’ts",
+  "es-419": "correr según tu ciclo: los do & don’ts",
+  "hu": "futás a ciklusoddal: a do & don’ts",
+  "ro": "alergatul și ciclul: do & don’ts",
+  "tr": "döngüne göre koşu: do & don’ts",
+  "el": "τρέξιμο με τον κύκλο σου: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#girlswhorun #running #menstrualcycle #runningtips #runnergirl",
+  "fr": "#girlswhorun #courseapied #running #cyclemenstruel #runningtips",
+  "de": "#laufen #running #zyklus #girlswhorun #lauftipps",
+  "it": "#corsa #running #ciclo #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #ciclomenstrual #girlswhorun #tipsderunning",
+  "hu": "#futás #running #ciklus #girlswhorun #futótippek",
+  "ro": "#alergare #running #ciclu #girlswhorun #sfaturi",
+  "tr": "#koşu #running #döngü #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #κύκλος #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « courir selon ton cycle » (@hannah.run5, 34,9 k, 07/11), post prouvé pas encore refait : même structure (couverture puis 4 moments du cycle dans son ordre), sa page Pacewell retirée, aucune marque. La liste « Posts prouvés à refaire » de npm run boite est revenue vide le 09/12 alors que le guichet en compte 53 : post relevé avec Apify (0,01 $) pour lire ses slides. Conseils prudents (« si tu es fatiguée »), rien de médical. Carte Calyra au milieu des « Do » de la slide 4 (l'ovulation, à la place de sa gourde), ni la couverture ni la dernière. Vignette : la carte calories et macros et le logo en pastille. Pas d'angle de placement (relevé du 09/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "running with your cycle\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir selon ton cycle :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufen mit dem zyklus:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre col tuo ciclo:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr según tu ciclo:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futás a ciklusoddal:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergatul și ciclul:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "döngüne göre koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο με τον κύκλο σου:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chocolat-noir.png",
+    "images/objets/banane.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/bonbons.png"
+   ],
+   "en": {
+    "titre": "before your period",
+    "do": [
+     "dark choc\nand nuts",
+     "a banana\nfor energy",
+     "easier runs\nwhen tired"
+    ],
+    "dont": [
+     "very salty\nmeals",
+     "sweets as\na meal"
+    ]
+   },
+   "fr": {
+    "titre": "avant tes règles",
+    "do": [
+     "chocolat noir\net amandes",
+     "une banane\npour l’énergie",
+     "des sorties\nplus douces"
+    ],
+    "dont": [
+     "les plats\ntrès salés",
+     "des bonbons\npour repas"
+    ]
+   },
+   "de": {
+    "titre": "vor der periode",
+    "do": [
+     "zartbitter\nund nüsse",
+     "eine banane\nfür energie",
+     "lockere läufe\nbei müdigkeit"
+    ],
+    "dont": [
+     "sehr salziges\nessen",
+     "süßes statt\nessen"
+    ]
+   },
+   "it": {
+    "titre": "prima del ciclo",
+    "do": [
+     "fondente\ne mandorle",
+     "una banana\nper l’energia",
+     "corse leggere\nse sei stanca"
+    ],
+    "dont": [
+     "piatti\nmolto salati",
+     "dolci come\npasto"
+    ]
+   },
+   "es-419": {
+    "titre": "antes de tu periodo",
+    "do": [
+     "chocolate\ny nueces",
+     "un plátano\nde energía",
+     "suave si\nestás cansada"
+    ],
+    "dont": [
+     "comida\nmuy salada",
+     "dulces en vez\nde comida"
+    ]
+   },
+   "hu": {
+    "titre": "menzesz előtt",
+    "do": [
+     "étcsoki\nés dió",
+     "egy banán\nenergiának",
+     "laza futás,\nha fáradt vagy"
+    ],
+    "dont": [
+     "nagyon sós\nételek",
+     "édesség\nétel helyett"
+    ]
+   },
+   "ro": {
+    "titre": "înainte de ciclu",
+    "do": [
+     "ciocolată\nneagră, nuci",
+     "o banană\npentru energie",
+     "ușor când\nești obosită"
+    ],
+    "dont": [
+     "mâncare\nfoarte sărată",
+     "dulciuri în\nloc de masă"
+    ]
+   },
+   "tr": {
+    "titre": "regl öncesi",
+    "do": [
+     "bitter ve\nkuruyemiş",
+     "enerji için\nbir muz",
+     "yorgunsan\nhafif koşu"
+    ],
+    "dont": [
+     "çok tuzlu\nyemekler",
+     "yemek yerine\ntatlı"
+    ]
+   },
+   "el": {
+    "titre": "πριν την περίοδο",
+    "do": [
+     "σοκολάτα\nκαι καρύδια",
+     "μπανάνα\nγια ενέργεια",
+     "χαλαρό τρέξιμο\nαν κουράζεσαι"
+    ],
+    "dont": [
+     "πολύ αλμυρό\nφαγητό",
+     "γλυκά αντί\nγια φαγητό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/bouillotte.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "your period",
+    "do": [
+     "a 20 min\nwalk",
+     "a hot water\nbottle",
+     "gentle yoga"
+    ],
+    "dont": [
+     "forcing\nintervals",
+     "a pre-workout\nboost"
+    ]
+   },
+   "fr": {
+    "titre": "tes règles",
+    "do": [
+     "20 min de\nmarche",
+     "une\nbouillotte",
+     "du yoga doux"
+    ],
+    "dont": [
+     "forcer ton\nfractionné",
+     "un booster\npré-training"
+    ]
+   },
+   "de": {
+    "titre": "die periode",
+    "do": [
+     "20 min\nspazieren",
+     "eine wärm-\nflasche",
+     "sanftes yoga"
+    ],
+    "dont": [
+     "intervalle\nerzwingen",
+     "pre-workout-\nbooster"
+    ]
+   },
+   "it": {
+    "titre": "il ciclo",
+    "do": [
+     "20 min di\ncamminata",
+     "una borsa\ncalda",
+     "yoga dolce"
+    ],
+    "dont": [
+     "forzare le\nripetute",
+     "un pre-workout"
+    ]
+   },
+   "es-419": {
+    "titre": "tu periodo",
+    "do": [
+     "20 min de\ncaminata",
+     "una bolsa de\nagua caliente",
+     "yoga suave"
+    ],
+    "dont": [
+     "forzar las\nseries",
+     "un\npre-entreno"
+    ]
+   },
+   "hu": {
+    "titre": "a menzesz",
+    "do": [
+     "20 perc\nséta",
+     "egy\nmelegítőpárna",
+     "lágy jóga"
+    ],
+    "dont": [
+     "erőltetett\nintervallum",
+     "pre-workout\nital"
+    ]
+   },
+   "ro": {
+    "titre": "ciclul",
+    "do": [
+     "20 min\nde mers",
+     "o pernă\ncaldă",
+     "yoga blândă"
+    ],
+    "dont": [
+     "intervale\nforțate",
+     "un\npre-workout"
+    ]
+   },
+   "tr": {
+    "titre": "regl dönemi",
+    "do": [
+     "20 dk\nyürüyüş",
+     "sıcak su\ntorbası",
+     "hafif yoga"
+    ],
+    "dont": [
+     "zorla\ninterval",
+     "pre-workout\niçeceği"
+    ]
+   },
+   "el": {
+    "titre": "η περίοδος",
+    "do": [
+     "20 λεπτά\nπερπάτημα",
+     "θερμοφόρα",
+     "ήπια γιόγκα"
+    ],
+    "dont": [
+     "ζόρι στα\nδιαλειμματικά",
+     "pre-workout\nροφήματα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/maillot.png",
+    "images/objets/fruits-rouges.png",
+    "calyra"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "ovulation",
+    "do": [
+     "a run club\nsession",
+     "berries",
+     "your macros in\nthe calyra app"
+    ],
+    "dont": [
+     "big nights\nout",
+     "comparing\nyourself"
+    ]
+   },
+   "fr": {
+    "titre": "l’ovulation",
+    "do": [
+     "un run club",
+     "des fruits\nrouges",
+     "tes macros via\nl’appli calyra"
+    ],
+    "dont": [
+     "les soirées\narrosées",
+     "te comparer"
+    ]
+   },
+   "de": {
+    "titre": "der eisprung",
+    "do": [
+     "ein lauftreff",
+     "beeren",
+     "makros in der\ncalyra-app"
+    ],
+    "dont": [
+     "lange party-\nnächte",
+     "dich\nvergleichen"
+    ]
+   },
+   "it": {
+    "titre": "l’ovulazione",
+    "do": [
+     "un run club",
+     "frutti\nrossi",
+     "i tuoi macro\nnell’app calyra"
+    ],
+    "dont": [
+     "serate\nalcoliche",
+     "confrontarti\ncon le altre"
+    ]
+   },
+   "es-419": {
+    "titre": "la ovulación",
+    "do": [
+     "un run club",
+     "frutos\nrojos",
+     "tus macros en\nla app calyra"
+    ],
+    "dont": [
+     "noches de\nfiesta",
+     "compararte"
+    ]
+   },
+   "hu": {
+    "titre": "az ovuláció",
+    "do": [
+     "egy futóklub",
+     "bogyós\ngyümölcs",
+     "makrók a\ncalyra\nalkalmazásban"
+    ],
+    "dont": [
+     "bulizós\nesték",
+     "mások\nméricskélése"
+    ]
+   },
+   "ro": {
+    "titre": "ovulația",
+    "do": [
+     "un club\nde alergare",
+     "fructe\nde pădure",
+     "macro-urile în\naplicația\ncalyra"
+    ],
+    "dont": [
+     "seri cu\nmult alcool",
+     "să te\ncompari"
+    ]
+   },
+   "tr": {
+    "titre": "yumurtlama",
+    "do": [
+     "bir koşu\nkulübü",
+     "orman\nmeyveleri",
+     "makrolar\ncalyra\nuygulamasında"
+    ],
+    "dont": [
+     "alkollü\ngeceler",
+     "kendini\nkıyaslamak"
+    ]
+   },
+   "el": {
+    "titre": "η ωορρηξία",
+    "do": [
+     "ένα run club",
+     "μούρα",
+     "τα macros σου\nστην εφαρμογή\ncalyra"
+    ],
+    "dont": [
+     "βραδιές\nμε ποτό",
+     "να συγκρίνεσαι"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/kettlebell.png",
+    "images/objets/chaussures-trail.png",
+    "images/objets/oeufs.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "after your period",
+    "do": [
+     "strength\nwork",
+     "your long\nrun",
+     "protein at\nevery meal"
+    ],
+    "dont": [
+     "doubling\nyour runs",
+     "skipping runs\nall week"
+    ]
+   },
+   "fr": {
+    "titre": "après tes règles",
+    "do": [
+     "du renfo",
+     "ta sortie\nlongue",
+     "des protéines\nà chaque repas"
+    ],
+    "dont": [
+     "doubler\ntes sorties",
+     "rester sur\nle canapé"
+    ]
+   },
+   "de": {
+    "titre": "nach der periode",
+    "do": [
+     "kraft-\ntraining",
+     "dein langer\nlauf",
+     "protein zu\njeder mahlzeit"
+    ],
+    "dont": [
+     "läufe\nverdoppeln",
+     "die ganze\nwoche ruhen"
+    ]
+   },
+   "it": {
+    "titre": "dopo il ciclo",
+    "do": [
+     "rinforzo\nmuscolare",
+     "il tuo\nlungo",
+     "proteine a\nogni pasto"
+    ],
+    "dont": [
+     "raddoppiare\nle corse",
+     "stare sul\ndivano"
+    ]
+   },
+   "es-419": {
+    "titre": "después de tu periodo",
+    "do": [
+     "fuerza",
+     "tu salida\nlarga",
+     "proteína en\ncada comida"
+    ],
+    "dont": [
+     "duplicar\ntus salidas",
+     "quedarte en\nel sillón"
+    ]
+   },
+   "hu": {
+    "titre": "menzesz után",
+    "do": [
+     "erősítés",
+     "a hosszú\nfutásod",
+     "fehérje\nminden ételhez"
+    ],
+    "dont": [
+     "dupla annyi\nfutás",
+     "egész héten\nkanapén"
+    ]
+   },
+   "ro": {
+    "titre": "după ciclu",
+    "do": [
+     "forță",
+     "tura ta\nlungă",
+     "proteine la\nfiecare masă"
+    ],
+    "dont": [
+     "să dublezi\nalergările",
+     "să stai pe\ncanapea"
+    ]
+   },
+   "tr": {
+    "titre": "regl sonrası",
+    "do": [
+     "kuvvet\nantrenmanı",
+     "uzun\nkoşun",
+     "her öğünde\nprotein"
+    ],
+    "dont": [
+     "koşuları\nikiye katlamak",
+     "bütün hafta\nkanepede"
+    ]
+   },
+   "el": {
+    "titre": "μετά την περίοδο",
+    "do": [
+     "ενδυνάμωση",
+     "το μεγάλο\nτρέξιμο",
+     "πρωτεΐνη σε\nκάθε γεύμα"
+    ],
+    "dont": [
+     "διπλάσιο\nτρέξιμο",
+     "όλη μέρα\nστον καναπέ"
+    ]
+   }
+  }
+ ]
+}

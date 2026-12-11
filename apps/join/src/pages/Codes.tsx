@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import { appeler } from "../api";
 import type { T } from "../i18n";
+import { contextePixel, pixelLead } from "../pixel";
 import type { Envoi } from "./Candidature";
 
 type Canal = "email" | "whatsapp";
@@ -19,8 +20,14 @@ function LigneCode({ t, canal, codeTest, fait, onVerifie }: {
 
   async function verifier() {
     setMsg("");
-    const r = await appeler<{ email_verifie: boolean; whatsapp_verifie: boolean; essais_restants?: number }>("verifier", { canal, code });
-    if (r.ok) return onVerifie(r);
+    const r = await appeler<{
+      email_verifie: boolean; whatsapp_verifie: boolean; essais_restants?: number; lead?: { event_id: string; pays: string };
+    }>("verifier", { canal, code, ...contextePixel() });
+    if (r.ok) {
+      // 09/12 : le Lead Meta, seulement quand le serveur le dit (code email vérifié, pays ouvert).
+      if (r.lead?.event_id) pixelLead(r.lead.pays, r.lead.event_id);
+      return onVerifie(r);
+    }
     if (r.error === "wrong_code") setMsg(t("codes.wrong", { n: r.essais_restants ?? 0 }));
     else if (r.error === "expire") setMsg(t("codes.expired"));
     else if (r.error === "trop_essais") setMsg(t("codes.tooMany"));

@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o687",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "6c20631b-34e3-4c85-85e7-be69296907a9",
+ "titre": "5 ways to kill social anxiety #socialskills #confidence #men #conversation #people",
+ "musique_titre": "let it happen",
+ "musique_url": "https://www.tiktok.com/music/let-it-happen-6866025847988554502",
+ "inspirations": [
+  "6c20631b-34e3-4c85-85e7-be69296907a9"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Déclinaison G1 de la ligne 30 de la boîte (parent 6c20631b) : accroche du parent mot pour mot, items neufs. Le guichet refuse les full tests (remakes_a_faire, 234 posts prouvés) alors que la boîte ne liste aucun remake : déclinaisons à la place. Images reprises du deck am-o675 (non déposé), relues sur planche ; slide Sophia sans personne. Angle de placement (node ../angle.mjs, 09/12).",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "3871d5dc",
+   "texte_overlay": "5 ways to kill social anxiety",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "0092d872",
+   "texte_overlay": "1. Arrive early\n\nWalking into a small room is easier than a full one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "0c12bfe7",
+   "texte_overlay": "2. Ask questions\n\nPeople love talking about themselves.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "00a1615b",
+   "texte_overlay": "3. Have 3 stories ready\n\nSomething you read, saw, or learned this week.",
+   "texte_sophia": "3. Have 3 stories ready\n\nI find mine on the Sophia app. Something new to say every week.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "90a76f6b",
+   "texte_overlay": "4. Focus outward\n\nNotice them, not yourself.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "2eb14c80",
+   "texte_overlay": "5. Go anyway\n\nIt gets easier every single time.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/6.jpg"
+  }
+ ]
+}

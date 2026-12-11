@@ -182,6 +182,46 @@ function Telecharger({ t, url, nom }: { t: T; url: string; nom: string }) {
   return <button type="button" className="btn btn--xs btn--ghost" onClick={() => void telecharger()}>{t("chk.tiktok.download")}</button>;
 }
 
+/** 09/12 : l'application TikTok dans les magasins d'applications (l'inscription web reste `liens.tiktok`). */
+const LIENS_STORES = {
+  ios: "https://apps.apple.com/app/tiktok/id835599320",
+  android: "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+};
+
+/**
+ * 09/12 (Max) : comment créer le compte TikTok, dès le jour de la signature : 4 étapes courtes (télécharger ou
+ * s'inscrire, son téléphone et sa carte SIM sans VPN, le @ exact avec « Copier », puis « I created it » et
+ * « Start warmup » sur le dashboard, inchangé).
+ */
+function EtapesTiktok({ t, handle }: { t: T; handle: string }) {
+  return (
+    <div className="sous-etapes sous-etapes--numeros">
+      <p className="discret">{t("step.tiktok.how")}</p>
+      <ol>
+        <li data-etape="telecharger">
+          <span aria-hidden="true">1</span>
+          <div>
+            <p>{t("step.tiktok.s1")}</p>
+            <div className="rangee">
+              <Lien href={LIENS_STORES.ios} discret>App Store</Lien>
+              <Lien href={LIENS_STORES.android} discret>Google Play</Lien>
+            </div>
+          </div>
+        </li>
+        <li data-etape="telephone"><span aria-hidden="true">2</span>{t("step.tiktok.s2")}</li>
+        <li data-etape="handle">
+          <span aria-hidden="true">3</span>
+          <div>
+            <p>{t("step.tiktok.s3", { handle })}</p>
+            <Copier t={t} texte={handle} />
+          </div>
+        </li>
+        <li data-etape="cree"><span aria-hidden="true">4</span>{t("step.tiktok.s4")}</li>
+      </ol>
+    </div>
+  );
+}
+
 /** Un bouton qui ouvre un lien (Ruul, TikTok, dashboard, Slack) dans un nouvel onglet. */
 function Lien({ href, children, discret }: { href: string; children: ReactNode; discret?: boolean }) {
   return <a className={`btn btn--sm${discret ? " btn--ghost" : ""}`} href={href} target="_blank" rel="noopener noreferrer">{children}</a>;
@@ -278,6 +318,7 @@ export default function Dashboard({ t, langue, moi, onMaj }: { t: T; langue: str
                 {profil.bio && <LigneProfil t={t} libelle={t("step.profil.bio")} valeur={profil.bio} copier={profil.bio} />}
               </dl>
               <p className="discret">{t("chk.tiktok.same")}</p>
+              <EtapesTiktok t={t} handle={handle} />
               {st === "introuvable" && <p className="erreur">{t("chk.tiktok.notFound", { handle })}</p>}
               {st === "illisible" && <p className="erreur">{t("step.tiktok.unreadable")}</p>}
               <div className="rangee" style={{ width: "100%" }}>

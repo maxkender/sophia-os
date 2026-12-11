@@ -1,0 +1,596 @@
+// Le rendu des remakes de @ascentialism (Sophia + Artura).
+//
+// Sans IA : on part de SES slides (`npm run source`), au pixel près. Seul son
+// TEXTE est effacé puis réécrit dans la langue du compte, à sa place, à sa
+// taille : ses titres en Instrument Serif (son italique corail : `*mot*`),
+// son texte en Fira Sans Condensed (Light ; `**…**` en Regular), en grec la
+// Noto Serif Display Condensed pour ses titres (Instrument Serif n'a pas de
+// grec).
+//
+// Effacer :
+//   - sur ses fonds unis (noir ou papier crème), `efface` : la zone refaite de
+//     SON fond (son éclairage, puis son grain recopié de ses zones sans texte de
+//     la même slide), sans aucun modèle ; ses fonds noirs sont reconnus seuls
+//     (son texte y est clair) ;
+//   - sur une photo (sa couverture), `npm run fond` (OpenCV FSR, du traitement
+//     du signal, aucun modèle appris) écrit la slide sans son titre et pose
+//     `fond` : le rendu part de ce fond (la provenance reste `image`).
+//     Une affiche ou une couverture lisible sur sa photo : `flouter` (npm run fond).
+//
+// Le texte (`bloc`) : des paragraphes séparés par une ligne vide ; « \n »
+// force un retour à la ligne ; « ## » au début d'un paragraphe : sa police et
+// sa taille de titre ; « • » en début de ligne : une puce (`puce` : son
+// caractère, « · » par défaut) ; aligné à gauche à son `x`, coupé à sa
+// `largeur`, en haut à son `y` (`ancre: "haut"`) ou centré sur le sien.
+//
+// La slide d'appli (`app: true`) : une seule, au milieu, en deux variantes à
+// la même position : Sophia (son texte dans la langue, `en`, `hu`…) et Artura
+// (`artura: { en, hu, … }`). SANS LOGO ni capture (Adrien, 10/12) : la phrase
+// vraie seule nomme l'appli.
+
+import { createCanvas, loadImage, type Image } from "@napi-rs/canvas";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { retirerMetadonnees } from "./metadonnees.ts";
+import { POLICE } from "./polices.ts";
+
+export const RACINE = join(import.meta.dirname, "..");
+/** La largeur de ses slides (sa hauteur varie d'une slide à l'autre : 1020 à 1350). */
+export const L = 1080;
+/** Repère des planches (une slide en 4:5). */
+export const H = 1350;
+
+type Box = [number, number, number, number];
+
+export type Bloc = {
+  /** Le bord gauche de son texte. */
+  x: number;
+  /** Le haut de sa première ligne (le haut des capitales et des « l »). */
+  y: number;
+  /** Sa dernière ligne (bas), pour centrer le nôtre sur le sien (`ancre: "centre"`). */
+  bas?: number;
+  largeur: number;
+  /** Taille de son texte courant (px). */
+  taille: number;
+  /** Taille de ses titres (« ## »). */
+  tailleTitre?: number;
+  /** Interligne (multiple de la taille). */
+  pas: number;
+  /** Interligne de ses titres (« ## » sur deux lignes : un peu plus aéré). */
+  pasTitre?: number;
+  /** Espace ajouté entre deux paragraphes (px). */
+  para: number;
+  ancre?: "haut" | "centre" | "bas";
+  /** Lignes centrées sur la largeur du bloc (sa couverture centrée, 09/12) ; à gauche par défaut. */
+  align?: "gauche" | "centre";
+  /** Rien ne s'écrit sous cette ligne (le logo de Sophia, le bas de la page). */
+  limite?: number;
+  /** Puces (« • » en début de ligne) : leur décalage et le retrait de leur texte, en multiples de la taille. */
+  decalagePuce?: number;
+  retraitPuce?: number;
+  /** Espace ajouté entre deux puces d'un même paragraphe (px). */
+  ecartPuce?: number;
+  couleur?: string;
+  /** La couleur de ses titres (« ## »), si elle n'est pas celle du texte. */
+  couleurTitre?: string;
+  /** La couleur de ses mots en italique (`*mot*` : son corail). */
+  accent?: string;
+  /** Le caractère de ses puces (« · » par défaut). */
+  puce?: string;
+  /** Son titre de couverture : réduit (jusqu'à 60 %) tant qu'un mot dépasse sa largeur. */
+  ajuste?: boolean;
+  /** Une ombre douce sous le texte (son titre blanc sur sa photo de couverture). */
+  ombre?: boolean;
+};
+export type Slide = {
+  image: string;
+  /** Les zones rendues à son papier (le cadre de son texte élargi, son icône d'appli). */
+  efface: Box[];
+  /** Une autre de SES pages du même papier, où prendre le grain quand la sienne est presque toute écrite (10/12). */
+  papier?: string;
+  bloc: Bloc;
+  /** Sa slide sans son texte, écrite par `npm run fond` (sa couverture sur photo). */
+  fond?: string;
+  /** La slide d'appli : Sophia dans la langue (`en`…), Artura dans `artura`. */
+  app?: true;
+  artura?: Record<string, string>;
+  [langue: string]: unknown;
+};
+export type Source = { source: string; url?: string; slide?: number };
+export type Post = {
+  id: string;
+  format: "remake";
+  source: { url: string; vues: number; publie_le?: string; accroche: string };
+  titre: Record<string, string>;
+  legendes: Record<string, string>;
+  musique: { titre: string; url: string };
+  notes?: string;
+  images?: Record<string, Source>;
+  slides: Slide[];
+  type_bleo?: "full_test" | "declinaison";
+  parent_contenu_id?: string;
+};
+
+export function lirePost(id: string): Post {
+  return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
+}
+export const APPS_SLIDE = ["sophia", "artura"] as const;
+export type AppSlide = (typeof APPS_SLIDE)[number];
+export const texte = (s: Slide, langue: string, app: AppSlide = "sophia") =>
+  app === "artura" && s.app ? s.artura?.[langue] : typeof s[langue] === "string" ? (s[langue] as string) : undefined;
+/** Une langue est complète quand le titre, la légende et chaque slide ont le leur. */
+export function languesCompletes(post: Post): string[] {
+  return Object.keys(post.titre).filter((l) => post.legendes[l] && post.slides.every((s) => (texte(s, l) ?? "").trim() !== "" && (!s.app || (texte(s, l, "artura") ?? "").trim() !== "")));
+}
+/** La slide d'appli (Sophia dans le deck, Artura dans sa variante). */
+export const estSlideApp = (s: Slide) => !!s.app;
+/** Le texte brut d'une slide (sans « ** » ni « ## »), pour les contrôles et la note de pertinence. */
+export function textesSlide(s: Slide, langue: string, app: AppSlide = "sophia"): string {
+  return (texte(s, langue, app) ?? "").replace(/\*\*/g, "").replace(/^## /gm, "").replace(/\s*\n+\s*/g, " ").trim();
+}
+
+// ---------------------------------------------------------------------------
+
+type Ctx = ReturnType<ReturnType<typeof createCanvas>["getContext"]>;
+
+const cache = new Map<string, Image>();
+async function image(chemin: string): Promise<Image> {
+  const f = join(RACINE, chemin);
+  if (!existsSync(f)) throw new Error(`image introuvable : ${chemin}`);
+  if (!cache.has(f)) cache.set(f, await loadImage(f));
+  return cache.get(f)!;
+}
+
+// --- Effacer : son papier, sans aucun modèle ----------------------------------
+
+function alea(graine: number) {
+  let a = graine >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function graineDe(s: string) {
+  let h = 2166136261;
+  for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return h >>> 0;
+}
+
+const fonds = new Map<string, Uint8ClampedArray>();
+
+/** Sa slide, chaque zone `efface` rendue à son papier (même résultat dans chaque langue). */
+async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: number; h: number }> {
+  const src = await image(s.fond ?? s.image);
+  const W = src.width;
+  const H = src.height;
+  const cle = `${s.fond ?? s.image}|${JSON.stringify(s.efface)}|${s.papier ?? ""}`;
+  if (fonds.has(cle)) return { data: fonds.get(cle)!, l: W, h: H };
+  const c = createCanvas(W, H);
+  const ctx = c.getContext("2d");
+  ctx.drawImage(src, 0, 0);
+  const img = ctx.getImageData(0, 0, W, H);
+  const d = img.data;
+  const N = W * H;
+  // Le trou (toutes les zones) et ses pixels sombres hors zones (à ne pas prendre comme papier).
+  const trou = new Uint8Array(N);
+  for (const [x, y, l, h] of s.efface) {
+    if (x < 0 || y < 0 || x + l > W || y + h > H) throw new Error(`${s.image} : la zone efface [${x}, ${y}, ${l}, ${h}] sort de la slide (${W} × ${H})`);
+    for (let yy = y; yy < y + h; yy++) trou.fill(1, yy * W + x, yy * W + x + l);
+  }
+  const valide = new Uint8Array(N);
+  const lum = new Float32Array(N);
+  for (let i = 0; i < N; i++) lum[i] = 0.299 * d[i * 4] + 0.587 * d[i * 4 + 1] + 0.114 * d[i * 4 + 2];
+  // Son fond noir : son texte est CLAIR. Ce qui n'est pas son fond : plus clair que sa médiane + 45 (fond
+  // noir) ou plus sombre que sa médiane − 70 (papier crème).
+  const tri = Float32Array.from(lum).sort();
+  const med = tri[Math.floor(N / 2)];
+  const sombre = med < 100;
+  const horsFond = (v: number) => (sombre ? v > med + 45 : v < Math.min(80, med - 70));
+  for (let i = 0; i < N; i++) valide[i] = trou[i] ? 0 : 1;
+  // Ses pixels très sombres hors zones (un reste de texte, un trait) : exclus, élargis de 3 px.
+  for (let y = 0; y < H; y++)
+    for (let x = 0; x < W; x++)
+      if (horsFond(lum[y * W + x]))
+        for (let dy = -3; dy <= 3; dy++)
+          for (let dx = -3; dx <= 3; dx++) {
+            const X = x + dx;
+            const Y = y + dy;
+            if (X >= 0 && Y >= 0 && X < W && Y < H) valide[Y * W + X] = 0;
+          }
+
+  // 1. L'éclairage : moyennes par cases de K px sur le papier valide, diffusées dans le trou.
+  const K = 8;
+  const gw = Math.ceil(W / K);
+  const gh = Math.ceil(H / K);
+  const g = [new Float32Array(gw * gh), new Float32Array(gw * gh), new Float32Array(gw * gh)];
+  const n = new Float32Array(gw * gh);
+  for (let y = 0; y < H; y++)
+    for (let x = 0; x < W; x++) {
+      const i = y * W + x;
+      if (!valide[i]) continue;
+      const k = Math.floor(y / K) * gw + Math.floor(x / K);
+      g[0][k] += d[i * 4];
+      g[1][k] += d[i * 4 + 1];
+      g[2][k] += d[i * 4 + 2];
+      n[k]++;
+    }
+  const connu = new Uint8Array(gw * gh);
+  for (let k = 0; k < gw * gh; k++)
+    if (n[k] >= K * K * 0.4) {
+      connu[k] = 1;
+      for (const c of g) c[k] /= n[k];
+    }
+  // Diffusion (Laplace) dans les cases inconnues, les connues fixes.
+  for (const c of g) {
+    let moy = 0;
+    let m = 0;
+    for (let k = 0; k < gw * gh; k++)
+      if (connu[k]) {
+        moy += c[k];
+        m++;
+      }
+    moy /= Math.max(1, m);
+    for (let k = 0; k < gw * gh; k++) if (!connu[k]) c[k] = moy;
+    for (let it = 0; it < 1500; it++) {
+      let delta = 0;
+      for (let y = 0; y < gh; y++)
+        for (let x = 0; x < gw; x++) {
+          const k = y * gw + x;
+          if (connu[k]) continue;
+          let s = 0;
+          let q = 0;
+          if (x > 0) (s += c[k - 1]), q++;
+          if (x < gw - 1) (s += c[k + 1]), q++;
+          if (y > 0) (s += c[k - gw]), q++;
+          if (y < gh - 1) (s += c[k + gw]), q++;
+          const v = s / q;
+          delta = Math.max(delta, Math.abs(v - c[k]));
+          c[k] = v;
+        }
+      if (delta < 0.02) break;
+    }
+    // Lissage léger (deux passes 3 × 3) : l'éclairage, pas son grain.
+    for (let p = 0; p < 2; p++) {
+      const t = Float32Array.from(c);
+      for (let y = 0; y < gh; y++)
+        for (let x = 0; x < gw; x++) {
+          let s = 0;
+          let q = 0;
+          for (let dy = -1; dy <= 1; dy++)
+            for (let dx = -1; dx <= 1; dx++) {
+              const X = x + dx;
+              const Y = y + dy;
+              if (X < 0 || Y < 0 || X >= gw || Y >= gh) continue;
+              s += t[Y * gw + X];
+              q++;
+            }
+          c[y * gw + x] = s / q;
+        }
+    }
+  }
+  const eclairage = (canal: number, x: number, y: number) => {
+    const fx = Math.min(gw - 1.001, Math.max(0, (x + 0.5) / K - 0.5));
+    const fy = Math.min(gh - 1.001, Math.max(0, (y + 0.5) / K - 0.5));
+    const x0 = Math.floor(fx);
+    const y0 = Math.floor(fy);
+    const ax = fx - x0;
+    const ay = fy - y0;
+    const c = g[canal];
+    return (
+      c[y0 * gw + x0] * (1 - ax) * (1 - ay) + c[y0 * gw + x0 + 1] * ax * (1 - ay) + c[(y0 + 1) * gw + x0] * (1 - ax) * ay + c[(y0 + 1) * gw + x0 + 1] * ax * ay
+    );
+  };
+
+  // 2. Son grain : des carreaux de P px pris sur son papier valide (le plus près possible de la zone).
+  // 96 px d'abord ; une page presque toute écrite (sa fin de 628 px de haut, 10/12) : des carreaux plus petits.
+  const TAILLES = [96, 64, 48, 32];
+  // Image intégrale du papier valide, pour trouver vite un carreau tout valide.
+  const integ = new Uint32Array((W + 1) * (H + 1));
+  for (let y = 0; y < H; y++) {
+    let ligne = 0;
+    for (let x = 0; x < W; x++) {
+      ligne += valide[y * W + x];
+      integ[(y + 1) * (W + 1) + x + 1] = integ[y * (W + 1) + x + 1] + ligne;
+    }
+  }
+  const plein = (x: number, y: number, P: number) =>
+    integ[(y + P) * (W + 1) + x + P] - integ[y * (W + 1) + x + P] - integ[(y + P) * (W + 1) + x] + integ[y * (W + 1) + x] === P * P;
+  const rnd = alea(graineDe(cle));
+  // Le grain vient de sa page, ou d'une autre de ses pages du même papier (`papier`).
+  let gD: Uint8ClampedArray = d;
+  let gW = W;
+  let gH = H;
+  let gEcl = eclairage;
+  let gPlein = plein;
+  if (s.papier) {
+    const pim = await image(s.papier);
+    gW = pim.width;
+    gH = pim.height;
+    const pc = createCanvas(gW, gH).getContext("2d");
+    pc.drawImage(pim, 0, 0);
+    gD = pc.getImageData(0, 0, gW, gH).data;
+    const pv = new Uint8Array(gW * gH).fill(1);
+    for (let y = 0; y < gH; y++)
+      for (let x = 0; x < gW; x++) {
+        const i = y * gW + x;
+        if (horsFond(0.299 * gD[i * 4] + 0.587 * gD[i * 4 + 1] + 0.114 * gD[i * 4 + 2]))
+          for (let dy = -6; dy <= 6; dy++)
+            for (let dx = -6; dx <= 6; dx++) {
+              const X = x + dx;
+              const Y = y + dy;
+              if (X >= 0 && Y >= 0 && X < gW && Y < gH) pv[Y * gW + X] = 0;
+            }
+      }
+    const pgw = Math.ceil(gW / K);
+    const pgh = Math.ceil(gH / K);
+    const pg = [new Float32Array(pgw * pgh), new Float32Array(pgw * pgh), new Float32Array(pgw * pgh)];
+    const pn = new Float32Array(pgw * pgh);
+    for (let y = 0; y < gH; y++)
+      for (let x = 0; x < gW; x++) {
+        const i = y * gW + x;
+        if (!pv[i]) continue;
+        const kk = Math.floor(y / K) * pgw + Math.floor(x / K);
+        for (let cc = 0; cc < 3; cc++) pg[cc][kk] += gD[i * 4 + cc];
+        pn[kk]++;
+      }
+    for (let cc = 0; cc < 3; cc++) for (let kk = 0; kk < pgw * pgh; kk++) pg[cc][kk] = pn[kk] ? pg[cc][kk] / pn[kk] : 0;
+    gEcl = (canal: number, x: number, y: number) => {
+      // Moyenne locale 5 × 5 cases (le grain seul, sans l'éclairage de cette page-là).
+      const cx = Math.floor(x / K);
+      const cy = Math.floor(y / K);
+      let t = 0;
+      let q = 0;
+      for (let dy = -2; dy <= 2; dy++)
+        for (let dx = -2; dx <= 2; dx++) {
+          const X = cx + dx;
+          const Y = cy + dy;
+          if (X < 0 || Y < 0 || X >= pgw || Y >= pgh || !pn[Y * pgw + X]) continue;
+          t += pg[canal][Y * pgw + X];
+          q++;
+        }
+      return q ? t / q : 0;
+    };
+    const pinteg = new Uint32Array((gW + 1) * (gH + 1));
+    for (let y = 0; y < gH; y++) {
+      let ligne = 0;
+      for (let x = 0; x < gW; x++) {
+        ligne += pv[y * gW + x];
+        pinteg[(y + 1) * (gW + 1) + x + 1] = pinteg[y * (gW + 1) + x + 1] + ligne;
+      }
+    }
+    gPlein = (x: number, y: number, P: number) =>
+      pinteg[(y + P) * (gW + 1) + x + P] - pinteg[y * (gW + 1) + x + P] - pinteg[(y + P) * (gW + 1) + x] + pinteg[y * (gW + 1) + x] === P * P;
+  }
+  const sortie = new Uint8ClampedArray(d);
+  for (const [bx, by, bl, bh] of s.efface) {
+    // Les carreaux candidats : tout valides, triés par distance à la zone.
+    const cx = bx + bl / 2;
+    const cy = by + bh / 2;
+    let cands: [number, number, number][] = [];
+    let P = TAILLES[0];
+    for (const t of TAILLES) {
+      P = t;
+      cands = [];
+      for (let essai = 0; essai < 6000 && cands.length < 400; essai++) {
+        const x = Math.floor(rnd() * (gW - P));
+        const y = Math.floor(rnd() * (gH - P));
+        if (gPlein(x, y, P)) cands.push([x, y, s.papier ? rnd() : Math.hypot(x + P / 2 - cx, y + P / 2 - cy)]);
+      }
+      if (cands.length >= 8) break;
+    }
+    const O = P / 3;
+    const S = P - O;
+    const rampe = (u: number) => (u < O ? Math.sin((Math.PI / 2) * ((u + 0.5) / O)) : u >= P - O ? Math.cos((Math.PI / 2) * ((u - (P - O) + 0.5) / O)) : 1);
+    if (cands.length < 8) throw new Error(`${s.image} : trop peu de papier sans texte pour refaire la zone [${bx}, ${by}, ${bl}, ${bh}]`);
+    cands.sort((a, b) => a[2] - b[2]);
+    const proches = cands.slice(0, Math.max(24, Math.round(cands.length / 3)));
+    const grain = [new Float32Array(bl * bh), new Float32Array(bl * bh), new Float32Array(bl * bh)];
+    for (let ty = by - O; ty < by + bh; ty += S)
+      for (let tx = bx - O; tx < bx + bl; tx += S) {
+        const [sx, sy] = proches[Math.floor(rnd() * proches.length)];
+        for (let v = 0; v < P; v++) {
+          const y = ty + v;
+          if (y < by || y >= by + bh) continue;
+          const wy = rampe(v);
+          for (let u = 0; u < P; u++) {
+            const x = tx + u;
+            if (x < bx || x >= bx + bl) continue;
+            const w = wy * rampe(u);
+            const si = (sy + v) * gW + sx + u;
+            const k = (y - by) * bl + (x - bx);
+            for (let c = 0; c < 3; c++) grain[c][k] += w * (gD[si * 4 + c] - gEcl(c, sx + u, sy + v));
+          }
+        }
+      }
+    // 3. Le fond de la zone : éclairage + grain, fondu sur F px avec sa page.
+    const F = 14;
+    for (let y = by; y < by + bh; y++)
+      for (let x = bx; x < bx + bl; x++) {
+        const bord = Math.min(x - bx, bx + bl - 1 - x, y - by, by + bh - 1 - y);
+        const a = bord >= F ? 1 : Math.sin((Math.PI / 2) * ((bord + 0.5) / F));
+        const b = Math.sqrt(Math.max(0, 1 - a * a));
+        const i = y * W + x;
+        const k = (y - by) * bl + (x - bx);
+        for (let c = 0; c < 3; c++) {
+          const e = eclairage(c, x, y);
+          const neuf = e + grain[c][k];
+          const ancien = d[i * 4 + c];
+          // Au bord : le grain de sa page et le nôtre, fondus sans perdre leur force.
+          sortie[i * 4 + c] = a >= 1 ? neuf : e + a * grain[c][k] + b * (ancien - e);
+        }
+      }
+  }
+  fonds.set(cle, sortie);
+  return { data: sortie, l: W, h: H };
+}
+
+// --- Le texte ---------------------------------------------------------------
+
+type Mot = { mot: string; gras: boolean; italique: boolean; colle?: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean };
+
+// Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
+let grec = false;
+function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  if (titre) {
+    const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
+    return `${taille}px "${nom}"`;
+  }
+  return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
+}
+
+function mots(paragraphe: string): Mot[][] {
+  // Chaque ligne forcée (« \n ») ; « ** » bascule le gras, « * » l'italique (son corail).
+  let gras = false;
+  let italique = false;
+  return paragraphe.split("\n").map((ligne) => {
+    const out: Mot[] = [];
+    const morceaux = ligne.split(/(\*\*|\*)/);
+    let colleAvant = false;
+    for (const m of morceaux) {
+      if (m === "**") {
+        gras = !gras;
+        continue;
+      }
+      if (m === "*") {
+        italique = !italique;
+        continue;
+      }
+      if (!m) continue;
+      // Un mot collé au changement de style (« *Falling*, ») : la ponctuation suit sans espace.
+      if (out.length && !m.startsWith(" ") && colleAvant) out[out.length - 1].colle = true;
+      for (const w of m.split(" ").filter(Boolean)) out.push({ mot: w, gras, italique });
+      colleAvant = !m.endsWith(" ");
+    }
+    return out;
+  });
+}
+function largeurMots(ctx: Ctx, ms: Mot[], taille: number, titre: boolean): number {
+  let w = 0;
+  for (const [i, m] of ms.entries()) {
+    ctx.font = fonte(m, titre, taille);
+    if (i > 0 && !ms[i - 1].colle) w += ctx.measureText(" ").width;
+    w += ctx.measureText(m.mot).width;
+  }
+  return w;
+}
+function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): Ligne[] {
+  const lignes: Ligne[] = [];
+  const paras = t.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+  for (const p of paras) {
+    const titre = p.startsWith("## ");
+    const taille = (titre ? (bloc.tailleTitre ?? bloc.taille) : bloc.taille) * k;
+    const forcees = mots(titre ? p.slice(3) : p);
+    for (const [fi, ms0] of forcees.entries()) {
+      // Une ligne qui commence par « • » : une puce, ses lignes suivantes en retrait (comme les siennes).
+      const puce = ms0[0]?.mot === "•";
+      const ms = puce ? ms0.slice(1) : ms0;
+      const retrait = puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
+      const largeur = bloc.largeur - retrait;
+      const coupees: Mot[][] = [];
+      let cur: Mot[] = [];
+      for (const m of ms) {
+        const essai = [...cur, m];
+        if (cur.length && largeurMots(ctx, essai, taille, titre) > largeur) {
+          coupees.push(cur);
+          cur = [m];
+        } else cur = essai;
+      }
+      coupees.push(cur);
+      // Jamais un mot seul en dernière ligne : il emmène le mot d'avant.
+      const n = coupees.length;
+      if (n > 1 && coupees[n - 1].length === 1 && coupees[n - 2].length >= 3) {
+        const essai = [coupees[n - 2][coupees[n - 2].length - 1], ...coupees[n - 1]];
+        if (largeurMots(ctx, essai, taille, titre) <= largeur) {
+          coupees[n - 1] = essai;
+          coupees[n - 2] = coupees[n - 2].slice(0, -1);
+        }
+      }
+      for (const [ci, c] of coupees.entries()) {
+        if (largeurMots(ctx, c, taille, titre) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0 });
+      }
+    }
+  }
+  return lignes;
+}
+
+// ---------------------------------------------------------------------------
+
+export async function rendreSlide(post: Post, s: Slide, langue: string, app: AppSlide = "sophia"): Promise<Buffer> {
+  const n = post.slides.indexOf(s) + 1;
+  const ou = `${post.id} ${langue}${s.app ? ` ${app}` : ""} #${n}`;
+  const t = texte(s, langue, app);
+  if (!t?.trim()) throw new Error(`${ou} : texte manquant`);
+  grec = langue === "el";
+  const { data, l: W, h: H } = await fondPropre(s);
+  const c = createCanvas(W, H);
+  const ctx = c.getContext("2d");
+  const im = ctx.createImageData(W, H);
+  im.data.set(data);
+  ctx.putImageData(im, 0, 0);
+  const b = s.bloc;
+  const couleur = b.couleur ?? "rgb(236,232,226)";
+  const limite = b.limite ?? H - 16;
+  // Le bloc à sa taille, réduit jusqu'à 85 % s'il dépasse sa limite.
+  const kMin = b.ajuste ? 0.6 : 0.849;
+  for (let k = 1; k >= kMin; k -= 0.01) {
+    let lignes: Ligne[];
+    try {
+      lignes = mettreEnPage(ctx, t, b, k, ou);
+    } catch (e) {
+      if (b.ajuste && k > 0.61) continue;
+      throw e;
+    }
+    // Les lignes : interligne `pas` (`pasTitre` entre deux lignes d'un titre), un paragraphe ajoute `para`.
+    const pos: number[] = [];
+    let base = 0;
+    for (const [i, li] of lignes.entries()) {
+      if (i > 0) base += li.taille * (li.titre && !lignes[i - 1].finPara ? (b.pasTitre ?? b.pas) : b.pas) + (lignes[i - 1].finPara ? b.para * k : li.puce ? (b.ecartPuce ?? 0) * k : 0);
+      pos.push(base);
+    }
+    ctx.font = fonte(lignes[0].mots[0] ?? { gras: false, italique: false }, lignes[0].titre, lignes[0].taille);
+    const asc0 = ctx.measureText("lH").actualBoundingBoxAscent;
+    const der = lignes[lignes.length - 1];
+    const hauteur = asc0 + pos[pos.length - 1] + der.taille * 0.05;
+    let haut = b.y;
+    if (b.ancre === "centre" && b.bas !== undefined) haut = (b.y + b.bas) / 2 - hauteur / 2;
+    if (b.ancre === "bas" && b.bas !== undefined) haut = b.bas - hauteur - der.taille * 0.17;
+    const basBloc = haut + hauteur + der.taille * 0.22;
+    if (basBloc > limite || haut < 24) {
+      if (k > kMin + 0.011) continue;
+      throw new Error(`${ou} : le texte ne tient pas (de ${Math.round(haut)} à ${Math.round(basBloc)}, limite ${limite}), même réduit à 85 %`);
+    }
+    if (k < 0.995 && !b.ajuste) console.warn(`  ${ou} : texte réduit à ${Math.round(k * 100)} %`);
+    for (const [i, li] of lignes.entries()) {
+      let x = b.x + (li.retrait ?? 0);
+      if (b.align === "centre") x = b.x + (b.largeur - largeurMots(ctx, li.mots, li.taille, li.titre)) / 2;
+      const y = haut + asc0 + pos[i];
+      const coul = li.titre ? (b.couleurTitre ?? couleur) : couleur;
+      if (li.puce) {
+        ctx.font = fonte({ gras: false, italique: false }, false, li.taille);
+        ctx.fillStyle = coul;
+        ctx.fillText(b.puce ?? "·", b.x + (b.decalagePuce ?? 0.25) * li.taille, y);
+      }
+      for (const [j, m] of li.mots.entries()) {
+        ctx.font = fonte(m, li.titre, li.taille);
+        if (j > 0 && !li.mots[j - 1].colle) x += ctx.measureText(" ").width;
+        ctx.fillStyle = m.italique && b.accent ? b.accent : coul;
+        if (b.ombre) {
+          ctx.save();
+          ctx.shadowColor = "rgba(0,0,0,0.55)";
+          ctx.shadowBlur = li.taille * 0.25;
+          ctx.fillText(m.mot, x, y);
+          ctx.restore();
+        } else ctx.fillText(m.mot, x, y);
+        x += ctx.measureText(m.mot).width;
+      }
+    }
+    // SANS LOGO (Adrien, 10/12 : « sans montrer les logos ») : seule la phrase vraie nomme l'appli.
+    return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
+  }
+  throw new Error(`${ou} : le texte ne tient pas`);
+}

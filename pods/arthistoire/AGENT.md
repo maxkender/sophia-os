@@ -25,6 +25,15 @@ rejette est validée toute seule 5 h après son dépôt.
   sources depuis la fusion (@encantre en allemand, @noctorya en anglais, et
   celles ajoutées ensuite) : ta boîte peut te proposer leurs familles. Tu
   écris toujours **en français**, aux formats de @glacis1.
+- **Ses posts qui ont marché sont À REFAIRE, d'abord** (la règle du 6/12,
+  `pods/ROUTINE.md` §4, « Un remake ») : c'est à ça que sert un compte
+  modèle. Ce sont ceux de la liste « Posts prouvés à refaire » de
+  `npm run boite` (13 le 8/12), que le label n'a pas déjà importés. Refais
+  chacun avec `"remake_de"` : son accroche, son tableau et son histoire,
+  racontés avec tes mots, aux règles d'un original (en français, de vrais
+  tableaux, des faits vérifiés, aucune appli). Tant qu'il en reste, le
+  guichet refuse les full tests (`remakes_a_faire`). Avant le 8/12, ce
+  dossier disait de ne jamais refaire son histoire : c'est fini.
 - **Des originaux en TEXTE** : tu écris le texte de chaque slide en
   **français**, comme lui, et tu poses chaque slide sur une image de la
   **banque propre du label**. **L'OS traduit** pour chaque compte et y
@@ -35,13 +44,13 @@ rejette est validée toute seule 5 h après son dépôt.
   le Metropolitan Museum of Art (Open Access, CC0), recadrés en détails
   verticaux 9:16 et ajoutés à la banque du label. **Jamais une image
   générée**, jamais un tableau pris sur un site qui n'en a pas les droits.
-  La banque a aussi ses 621 images (les tableaux de ses posts) : tu peux t'en
-  servir pour un angle neuf sur un de ses tableaux, jamais pour refaire son
-  histoire.
+  La banque a aussi ses 621 images (les tableaux de ses posts) : elles
+  servent à refaire ses posts et à des angles neufs sur ses tableaux.
 - **BLEO, voie 1** (`pods/ROUTINE.md` §4) : chaque original déclare
-  `"type_bleo"` (`"full_test"`, ou `"declinaison"` avec `"parent_contenu_id"`).
-  `npm run boite` dit combien de full tests et quelles familles décliner.
-  Pas de preuve à joindre.
+  `"type_bleo"` (`"full_test"`, ou `"declinaison"` avec `"parent_contenu_id"`) ;
+  un remake est un `"full_test"` avec `"remake_de"` (le lien de son post).
+  `npm run boite` dit quels posts refaire, combien de full tests et quelles
+  familles décliner. Pas de preuve à joindre.
 
 ## Ses deux formats
 
@@ -101,7 +110,7 @@ Lance `npm install` une fois par session. Toutes les commandes, sauf
 
 | Commande | Effet |
 | --- | --- |
-| `npm run boite` | La journée BLEO : jauge, full tests, familles à décliner. |
+| `npm run boite` | La journée BLEO : posts prouvés à refaire, jauge, full tests, familles à décliner. |
 | `npm run label -- --top 20 --texte` | Les contenus du label classés par r chez nous ; `--slides <id8>` : les slides d'un contenu (media_id, reference_url). |
 | `npm run tableau …` | Un tableau du Met, ses détails 9:16, leur ajout à la banque (ci-dessus). |
 | `npm run images [-- --cherche "mots"]` | Planches de la banque propre du label. |
@@ -128,7 +137,9 @@ ids : `ah-001`, `ah-002`… (jamais réutilisés).
 
 ## L'ordre de travail
 
-1. `npm run boite` : les déclinaisons et les full tests du jour (§4).
+1. `npm run boite` : d'abord les posts prouvés à refaire de @glacis1 (ci-dessus),
+   puis les déclinaisons ; les full tests seulement quand il n'y a plus de post
+   à refaire (§4).
 2. Puis ses deux formats, en alternance : surtout « un tableau, une histoire »
    (ses meilleurs chiffres).
 3. `npm run apercu`, relecture (les faits, la langue), `npm run deposer`.

@@ -1,0 +1,180 @@
+{
+  "id": "ak-004",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+    "vues": 225000,
+    "publie_le": "2026-11-29",
+    "accroche": "love & inspiration"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+  "titre": {
+    "en": "love & inspiration",
+    "sr": "ljubav i inspiracija",
+    "hu": "szeretet és inspiráció",
+    "it": "amore e ispirazione",
+    "pt-BR": "amor e inspiração",
+    "ro": "iubire și inspirație",
+    "el": "αγάπη και έμπνευση"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #bugatti",
+    "sr": "#niche #targetaudience #ferrari #nyc #bugatti",
+    "hu": "#niche #targetaudience #ferrari #nyc #bugatti",
+    "it": "#niche #targetaudience #ferrari #nyc #bugatti",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #bugatti",
+    "ro": "#niche #targetaudience #ferrari #nyc #bugatti",
+    "el": "#niche #targetaudience #ferrari #nyc #bugatti"
+  },
+  "musique": {
+    "titre": "original sound - 𝖄𝖎𝖝𝖟𝖎꧂",
+    "url": "https://www.tiktok.com/music/original-sound-7700598235190004502"
+  },
+  "images": {
+    "images/source/7713690593494453518/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 1
+    },
+    "images/source/7713690593494453518/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 2
+    },
+    "images/source/7713690593494453518/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 3
+    },
+    "images/source/7713690593494453518/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 4
+    },
+    "images/source/7713690593494453518/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 5
+    },
+    "images/source/7713690593494453518/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 6
+    },
+    "images/source/7713690593494453518/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 7
+    },
+    "images/source/7713690593494453518/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7713690593494453518",
+      "slide": 8
+    },
+    "images/tableaux/lane-golden-state-new-york.jpg": {
+      "source": "The Golden State Entering New York Harbor, Fitz Henry Lane (formerly Fitz Hugh Lane) (1854), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11395"
+    }
+  },
+  "notes": "Remake de son post à 225 k vues (29/11), ses 8 slides au pixel près. Son sous-titre de film (slide 1, Scarface, célébrité permise) retiré sans IA (npm run fond) et réécrit dans chaque langue. Son tweet noir (slide 5) devient une carte de citation : nom, @, date et avatar retirés par un aplat noir, la phrase réécrite en Arimo blanc. Sa slide 3 (la valise de matériel sur le lit) devient la slide Artura : « The Golden State Entering New York Harbor » de Fitz Henry Lane (le Met, domaine public) avec « My daily dose of inspiration: one painting on Artura. ». Federer en 8.",
+  "slides": [
+    {
+      "image": "images/source/7713690593494453518/1.jpg",
+      "effacer": {
+        "zone": [
+          385,
+          1255,
+          312,
+          66
+        ],
+        "seuil": 165,
+        "dilate": 2
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 27,
+        "y": 1309,
+        "textes": {
+          "en": "Sometimes It's not ego,\nIt's self respect.",
+          "sr": "Ponekad to nije ego,\nto je samopoštovanje.",
+          "hu": "Néha ez nem ego,\nhanem önbecsülés.",
+          "it": "A volte non è ego,\nè rispetto per se stessi.",
+          "pt-BR": "Às vezes não é ego,\né amor-próprio.",
+          "ro": "Uneori nu e orgoliu,\ne respect de sine.",
+          "el": "Μερικές φορές δεν είναι εγωισμός,\nείναι αυτοσεβασμός."
+        }
+      },
+      "fond": "images/fond/7713690593494453518/1.jpg"
+    },
+    {
+      "image": "images/source/7713690593494453518/2.jpg"
+    },
+    {
+      "image": "images/source/7713690593494453518/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/lane-golden-state-new-york.jpg",
+        "cadre": [
+          0.6,
+          0.5,
+          0.7
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "My daily dose of inspiration: one painting on Artura.",
+          "sr": "Moja dnevna doza inspiracije: jedna slika na Arturi.",
+          "hu": "Napi adag inspirációm: egy festmény az Arturán.",
+          "it": "La mia dose quotidiana di ispirazione: un quadro su Artura.",
+          "pt-BR": "Minha dose diária de inspiração: uma pintura no Artura.",
+          "ro": "Doza mea zilnică de inspirație: un tablou pe Artura.",
+          "el": "Η καθημερινή μου δόση έμπνευσης: ένας πίνακας στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7713690593494453518/4.jpg"
+    },
+    {
+      "image": "images/source/7713690593494453518/5.jpg",
+      "aplat": {
+        "couleur": "#000000",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#ffffff",
+        "x": 51,
+        "taille": 60,
+        "largeur": 979,
+        "interligne": 1.3,
+        "textes": {
+          "en": "we need to be overwhelmed with love and inspiration",
+          "sr": "treba da budemo preplavljeni ljubavlju i inspiracijom",
+          "hu": "el kell, hogy árasszon minket a szeretet és az inspiráció",
+          "it": "abbiamo bisogno di essere travolti dall’amore e dall’ispirazione",
+          "pt-BR": "a gente precisa ser inundado de amor e inspiração",
+          "ro": "trebuie să fim copleșiți de iubire și inspirație",
+          "el": "πρέπει να πλημμυρίζουμε από αγάπη και έμπνευση"
+        }
+      }
+    },
+    {
+      "image": "images/source/7713690593494453518/6.jpg"
+    },
+    {
+      "image": "images/source/7713690593494453518/7.jpg"
+    },
+    {
+      "image": "images/source/7713690593494453518/8.jpg"
+    }
+  ]
+}

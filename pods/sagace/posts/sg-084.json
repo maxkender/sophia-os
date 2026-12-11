@@ -1,0 +1,2213 @@
+{
+ "id": "sg-084",
+ "source": {
+  "url": "https://www.tiktok.com/@sagace.fr/video/7689104304279473441",
+  "vues": 7279,
+  "publie_le": "2026-09-24",
+  "accroche": "10/10 compétence inutile mais qui te rendent 10x plus cool"
+ },
+ "titre": {
+  "fr": "10/10 compétences inutiles mais qui te rendent 10x plus cool",
+  "en": "10/10 skills that are useless but make you 10x cooler",
+  "de": "10/10 Fähigkeiten: nutzlos, aber sie machen dich 10x cooler",
+  "it": "10/10 abilità inutili ma che ti rendono 10x più cool",
+  "pt-BR": "10/10 habilidades inúteis mas que te deixam 10x mais legal",
+  "tr": "İşe yaramayan ama seni 10 kat daha havalı yapan 10/10 beceriler",
+  "ro": "10/10 abilități inutile, dar care te fac de 10x mai cool",
+  "cs": "10/10 zbytečných dovedností, díky kterým budeš 10x víc cool",
+  "hu": "10/10 haszontalan készség, amitől 10x menőbb leszel",
+  "es": "10/10 habilidades inútiles pero que te hacen 10x más cool",
+  "pl": "10/10 bezużytecznych umiejętności, dzięki którym będziesz 10x bardziej cool",
+  "fi": "10/10-taidot: hyödyttömiä, mutta tekevät sinusta 10x siistimmän",
+  "nl": "10/10 skills die nutteloos zijn maar je 10x cooler maken"
+ },
+ "legendes": {
+  "fr": "10/10 compétences inutiles mais qui te rendent 10x plus cool #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills that are useless but make you 10x cooler #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Fähigkeiten: nutzlos, aber sie machen dich 10x cooler #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "10/10 abilità inutili ma che ti rendono 10x più cool #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "10/10 habilidades inúteis mas que te deixam 10x mais legal #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "İşe yaramayan ama seni 10 kat daha havalı yapan 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "10/10 abilități inutile, dar care te fac de 10x mai cool #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "10/10 zbytečných dovedností, díky kterým budeš 10x víc cool #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 haszontalan készség, amitől 10x menőbb leszel #tanuljtiktokon #önfejlesztés #készségek",
+  "es": "10/10 habilidades inútiles pero que te hacen 10x más cool #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "10/10 bezużytecznych umiejętności, dzięki którym będziesz 10x bardziej cool #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "fi": "10/10-taidot: hyödyttömiä, mutta tekevät sinusta 10x siistimmän #opitiktokissa #itsensäkehittäminen #taidot",
+  "nl": "10/10 skills die nutteloos zijn maar je 10x cooler maken #leerioptiktok #persoonlijkegroei #vaardigheden"
+ },
+ "musique": {
+  "titre": "still love you - GLM-RST",
+  "url": "https://www.tiktok.com/music/still-love-you-7673789150877779985"
+ },
+ "notes": "Remake de son post du 24/09 (7,3 k vues, le dernier post prouvé de la liste) : sa couverture à l'identique (4 lignes, brun 2 et 4, caps relevés 111/197/92/145), sa faute corrigée (« INUTILE » → « INUTILES »), ses 5 compétences dans son ordre (un bon café, faire tourner un ballon sur son doigt, 3 tours de magie, un origami dragon, faire du feu en forêt), d'autres vidéos que les siennes ; sa slide « ABONNE-TOI » (5e) devient l'étape Sophia, cta C, « BRILLER / EN SOIRÉE » ; sa slide « e-books » disparaît. Ses temps gardés (« 15 min à apprendre » écrit « pour apprendre »). Langues : fr et 12 autres (en, de, it, pt-BR, tr, ro, cs, hu, es, pl, fi, nl) ; faute de vraies vidéos natives, le ballon devient les embaixadinhas (pt-BR), les toques (es) ou les jongles (ro), et l'origami dragon l'avion en papier (de, ro, cs, hu, fi). el, sk, hr, lv, bg, lt, et : pas de vidéo native pour deux de ses compétences, non livrées (le rattrapage les commandera si le post gagne).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 111
+     },
+     {
+      "t": "INUTILES",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "MAIS TE RENDENT",
+      "cap": 93
+     },
+     {
+      "t": "10x PLUS COOL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS THAT ARE",
+      "cap": 111
+     },
+     {
+      "t": "USELESS",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "BUT MAKE YOU",
+      "cap": 93
+     },
+     {
+      "t": "10x COOLER",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "FÄHIGKEITEN",
+      "cap": 111
+     },
+     {
+      "t": "NUTZLOS",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "ABER SIE MACHEN DICH",
+      "cap": 93
+     },
+     {
+      "t": "10x COOLER",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "ABILITÀ",
+      "cap": 111
+     },
+     {
+      "t": "INUTILI",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "MA CHE TI RENDONO",
+      "cap": 93
+     },
+     {
+      "t": "10x PIÙ COOL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "t": "INÚTEIS",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "MAS QUE TE DEIXAM",
+      "cap": 93
+     },
+     {
+      "t": "10x MAIS LEGAL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "İŞE YARAMAYAN",
+      "cap": 111
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "AMA SENİ 10X DAHA",
+      "cap": 93
+     },
+     {
+      "t": "HAVALI YAPAR",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 111
+     },
+     {
+      "t": "INUTILE",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "DAR CARE TE FAC",
+      "cap": 93
+     },
+     {
+      "t": "DE 10X MAI COOL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "cap": 111
+     },
+     {
+      "t": "ZBYTEČNÉ",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "ALE DÍKY NIM BUDEŠ",
+      "cap": 93
+     },
+     {
+      "t": "10X VÍC COOL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "HASZONTALAN",
+      "cap": 111
+     },
+     {
+      "t": "KÉSZSÉGEK, AMIKTŐL",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "10X MENŐBB",
+      "cap": 93
+     },
+     {
+      "t": "LESZEL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "t": "INÚTILES",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "PERO QUE TE HACEN",
+      "cap": 93
+     },
+     {
+      "t": "10x MÁS COOL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "cap": 111
+     },
+     {
+      "t": "BEZUŻYTECZNE",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "ALE DZIĘKI NIM JESTEŚ",
+      "cap": 93
+     },
+     {
+      "t": "10x BARDZIEJ COOL",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT",
+      "cap": 111
+     },
+     {
+      "t": "HYÖDYTTÖMIÄ",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "MUTTA TEKEVÄT SINUSTA",
+      "cap": 93
+     },
+     {
+      "t": "10X SIISTIMMÄN",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS DIE",
+      "cap": 111
+     },
+     {
+      "t": "NUTTELOOS ZIJN",
+      "cap": 198,
+      "couleur": "brun"
+     },
+     {
+      "t": "MAAR JE",
+      "cap": 93
+     },
+     {
+      "t": "10x COOLER MAKEN",
+      "cap": 146,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE",
+     [
+      {
+       "t": "UN BON CAFÉ",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RQRNXuRrtS4",
+     "titre": "Cafetière italienne : Guide pour un café réussi ! Utilisation, entretien...",
+     "chaine": "Rachel Matcha",
+     "vues": "167 k vues",
+     "date": "il y a 5 ans",
+     "duree": "10:53",
+     "avatar": "https://yt3.ggpht.com/yLeZ36j3JoAbcFOcFTVoOOt_rvSyYXXB1cq4Wvi88Srgmz_kmwIRPr7_I0qmNgP2tqYUIUHq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE",
+     [
+      {
+       "t": "GREAT COFFEE",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rpyBYuu-wJI",
+     "titre": "Make Great Coffee with a Moka Pot",
+     "chaine": "ChefSteps",
+     "vues": "9.4M views",
+     "date": "11 years ago",
+     "duree": "3:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l5EwDzwIrO8oudjkpu-4F5MplG1MTJ9LYtdiIrVPyFYX4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "GUTEN KAFFEE",
+       "couleur": "#f2c618"
+      }
+     ],
+     "KOCHEN"
+    ],
+    "video": {
+     "id": "-AsD2iWRI4k",
+     "titre": "Espressokocher Kurzanleitung | So holst du alles aus der Herdkanne von Bialetti heraus!",
+     "chaine": "coffeeness",
+     "vues": "481.290 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "6:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mz71J2bkzaXl9aDG-TbItLwFoKd7EBMsPvXpLi4GhAE84=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "UN BUON CAFFÈ",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yTMW9QWSvAE",
+     "titre": "Come preparare una moka a regola d'arte",
+     "chaine": "illy",
+     "vues": "366K visualizzazioni",
+     "date": "16 anni fa",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klZYWi5LVFtPbfgpn1VHJIBWcsLKnVEixsNWuTmwObFto=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "UM BOM CAFÉ",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nw69J4K6aAI",
+     "titre": "CAFETEIRA ITALIANA COMO USAR CORRETAMENTE A CAFETEIRA MOKA",
+     "chaine": "Van Bora Viver",
+     "vues": "4,1 mi visualizações",
+     "date": "há 6 anos",
+     "duree": "5:20",
+     "avatar": "https://yt3.ggpht.com/uAclk7FF9l84av8FybSEFKTiRDTNhZOTdEYtg-eoSE8BusqwDSOhaE4Y17n6K7n_700jxax3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "GÜZEL KAHVE",
+       "couleur": "#f2c618"
+      }
+     ],
+     "YAPMAK"
+    ],
+    "video": {
+     "id": "Tnsg8cYF-pM",
+     "titre": "Moka Pot ile Kahve Nasıl Yapılır? | FoodFellas Mutfakta | Bölüm 1",
+     "chaine": "FoodFellas",
+     "vues": "399 B görüntüleme",
+     "date": "10 yıl önce",
+     "duree": "4:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0J5QICeY43yjqx8b8ezbvHJ8n1SqCOJCJCv3uAQfQGA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 15 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "O CAFEA BUNĂ",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wR-aAujprtk",
+     "titre": "Cum se face cafea la Bialetti Moka Express",
+     "chaine": "cafegiu",
+     "vues": "170 K vizionări",
+     "date": "acum 16 ani",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kfIvuw-UAGgqgqMNSqeiN-MCjPfDJc-BFS2cM0SSMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UVAŘIT",
+     [
+      {
+       "t": "DOBROU KÁVU",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VUbXI8pgyyE",
+     "titre": "Jak udělat SKVĚLOU KÁVU v MOKA KONVICI? | Jednoduchý návod | Moka Konvička",
+     "chaine": "Online Učitel",
+     "vues": "45 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lomBPoDuFytvH-HNBT4T5715ImHOJfVPw7byOYbu0OxA4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "JÓ KÁVÉT",
+       "couleur": "#f2c618"
+      }
+     ],
+     "FŐZNI"
+    ],
+    "video": {
+     "id": "Z38kn0sXM9I",
+     "titre": "Hogyan főzzünk jó kotyogós kávét?",
+     "chaine": "Kávégépszalon",
+     "vues": "14 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGImzzEa0Z28_gwqg2AtiXiaz1w9aC8_1KbWrrcu3f-qM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "UN BUEN CAFÉ",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iszR7yQ7j78",
+     "titre": "Cómo usar la CAFETERA ITALIANA CORRECTAMENTE | Guía básica para PREPARAR CAFÉ",
+     "chaine": "Fuego Loco",
+     "vues": "763 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "4:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyzsIkeTiAbodPxws1jYltIZ2vITC2RihSRrRmOVtmUOs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "DOBRĄ KAWĘ",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DypbMiHQi28",
+     "titre": "Jak zaparzyć dobrą kawę w kawiarce? Poradnik krok po kroku",
+     "chaine": "Jak to? Tak to!",
+     "vues": "317 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ltgk8tBTgag4J-WQKA6A5emSkD7v4VCZwOShV1eR12_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KEITTÄÄ",
+     [
+      {
+       "t": "HYVÄÄ KAHVIA",
+       "couleur": "#f2c618"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9MEhQOYL-yI",
+     "titre": "Näin keität kahvit mutteripannulla",
+     "chaine": "Caffi",
+     "vues": "9,4 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nu_bSPedaM90dIgvl9ewpedLXl3vWx07ciTk-oF_dCwoE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "LEKKERE KOFFIE",
+       "couleur": "#f2c618"
+      }
+     ],
+     "ZETTEN"
+    ],
+    "video": {
+     "id": "vR5Eaz5t2x4",
+     "titre": "Hoe werkt een Percolator? | Cookinglife",
+     "chaine": "Cookinglife",
+     "vues": "97K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "4:00",
+     "avatar": "https://yt3.ggpht.com/s4DECeWsSQfHwnKQfywQ-fZK25uNaFqkgxNwT3cKr8xmsCRP6z-R5UTQyWq3zK0TykESwJsI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE TOURNER",
+     [
+      {
+       "t": "UN BALLON",
+       "couleur": "#d9261c"
+      }
+     ],
+     "SUR SON DOIGT"
+    ],
+    "video": {
+     "id": "_EC2bxBaJn0",
+     "titre": "Apprendre le SPIN sans expérience (faire tourner un ballon de Basket sur le doigt) 🏀 | PMP |",
+     "chaine": "Tristan",
+     "vues": "230 k vues",
+     "date": "il y a 5 ans",
+     "duree": "17:50",
+     "avatar": "https://yt3.ggpht.com/IYFLHlts6otgttBODD3tzjJwA-17QGATTvKEUCth1G1Du_cADiVYbFbbb8KqSDZNUPY5SItamYU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SPIN",
+     [
+      {
+       "t": "A BALL",
+       "couleur": "#d9261c"
+      }
+     ],
+     "ON YOUR FINGER"
+    ],
+    "video": {
+     "id": "cctoNkvNMqc",
+     "titre": "How to Spin a Basketball on your Finger | Master in 3 EASY Steps ✅",
+     "chaine": "ShotMechanics",
+     "vues": "807K views",
+     "date": "4 years ago",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZFbc6eX978cmJyHgSaVNMuAqbhZ0xGNdt693QS9kwBFE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "DEN BALL",
+       "couleur": "#d9261c"
+      }
+     ],
+     "AUF DEM FINGER",
+     "DREHEN"
+    ],
+    "video": {
+     "id": "aAIXo7ldsng",
+     "titre": "Ball aufm Finger drehen lernen in 7 TAGEN🏀😎  |  Skymeny",
+     "chaine": "skymeny",
+     "vues": "884 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/Rsjyt2ufyQoCDp4r2Ll6Gi7YH7RxMco3UzBg34wUfQY97G7fu1xbMIHZ4lo44_r4Ac5z-Fuk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FAR GIRARE",
+     [
+      {
+       "t": "LA PALLA",
+       "couleur": "#d9261c"
+      }
+     ],
+     "SUL DITO"
+    ],
+    "video": {
+     "id": "S8BpSK6946Q",
+     "titre": "Come far girare una palla sul dito in 3 passaggi",
+     "chaine": "Gameday",
+     "vues": "4,3K visualizzazioni",
+     "date": "3 mesi fa",
+     "duree": "2:47",
+     "avatar": "https://yt3.ggpht.com/o0vrIxIJnpsk-MQKSRPJthn2nAVZ0JXOTVFQVHelm9MWSo4G0FPaQgeCqDULjsJjiILNNd7DWqs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "EMBAIXADINHAS",
+       "couleur": "#d9261c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qyo9hNcfQEs",
+     "titre": "COMO FAZER EMBAIXADINHAS ? APRENDA",
+     "chaine": "Dida footz",
+     "vues": "363 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "7:41",
+     "avatar": "https://yt3.ggpht.com/jw24kdJ940BNYETTL2G0E2HNzFUmTXZryoBYarB-aJh9z2bf9DC52tWbZp9qN05Mki9hAC8y6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "TOPU",
+       "couleur": "#d9261c"
+      }
+     ],
+     "PARMAKTA",
+     "ÇEVİRMEK"
+    ],
+    "video": {
+     "id": "BJtjqou7wHY",
+     "titre": "Parmakta top çevirme nasıl yapılır#16",
+     "chaine": "Aslı Bebek",
+     "vues": "48 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJzSzTmzouNIrVU3_EEg0pEMkibXA6LURAXQOZWklf2jq6=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 30 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "SCHEME",
+       "couleur": "#d9261c"
+      }
+     ],
+     "CU MINGEA"
+    ],
+    "video": {
+     "id": "R-7t6Qrmf0U",
+     "titre": "TOP 5 SCHEME DE FOTBAL | CUM SA FACI ATW (around the world) | IMPROVED FOOTBALL | IN JURUL LUMII",
+     "chaine": "Improved Football",
+     "vues": "135 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/aQwdRFzCiHpDvTN0GHzj1StLi8lD0J8-GnwpJgsYkQ3cu8tczchn9Ip1fQekqGUZiMaAgSq45g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "TOČIT",
+     [
+      {
+       "t": "MÍČEM",
+       "couleur": "#d9261c"
+      }
+     ],
+     "NA PRSTU"
+    ],
+    "video": {
+     "id": "rUUFncnRTGY",
+     "titre": "NAUČIL JSEM SE TOČIT MÍČ NA PRSTU",
+     "chaine": "PedrosGame",
+     "vues": "96 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "7:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mj7JiX-Zr7xMF7Tz9gbf0IVYABfdRHG3lxWR9G8wua4Gk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "LABDÁT",
+       "couleur": "#d9261c"
+      }
+     ],
+     "PÖRGETNI",
+     "AZ UJJADON"
+    ],
+    "video": {
+     "id": "bOSxe8HJEoI",
+     "titre": "Hogyan kell labdát pörgetni | Tutorial",
+     "chaine": "Face Team Vlogs",
+     "vues": "59 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "13:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMP95t3y9FgaI9R4GbW2AT1BX8Det_s-NE_c0BiZSBmFY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "TOQUES",
+       "couleur": "#d9261c"
+      }
+     ],
+     "CON EL BALÓN"
+    ],
+    "video": {
+     "id": "qcAjTOpaJPY",
+     "titre": "CÓMO DOMINAR  / HACER TOQUES CON LA PELOTA CORRECTAMENTE - TUTORIAL DE FÚTBOL FREESTYLE",
+     "chaine": "Nico Agustinoy",
+     "vues": "217 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "3:12",
+     "avatar": "https://yt3.ggpht.com/6NEw1kl5kzPW3Hrr8fBT08ufE_RcXSEkQmkB33ST8VNu2MejDD83qSLy-cMflEQkyFoXt6y8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "KRĘCIĆ",
+     [
+      {
+       "t": "PIŁKĄ",
+       "couleur": "#d9261c"
+      }
+     ],
+     "NA PALCU"
+    ],
+    "video": {
+     "id": "bWPtHJyite8",
+     "titre": "Poradnik - Jak kręcić piłką na palcu ?",
+     "chaine": "Daniu  ♪",
+     "vues": "68 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "3:50",
+     "avatar": "https://yt3.ggpht.com/AIcqoCpmLRXWI0OGCo13oI188t488EGSlZmaUsgqGqG95mCZR-yZyXkjpWDmahnU31zGxtlUFpg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PYÖRITTÄÄ",
+     [
+      {
+       "t": "PALLOA",
+       "couleur": "#d9261c"
+      }
+     ],
+     "SORMELLA"
+    ],
+    "video": {
+     "id": "V34Bthl2lcM",
+     "titre": "Pallon pyöritys sormella - Tutoriaali",
+     "chaine": "Herra Koskinen",
+     "vues": "3,7 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "12:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbu_wDMcdNttl1LUMm9RvD7EzQ_JDStyrbJ3zYr8msyYM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "EEN BAL",
+       "couleur": "#d9261c"
+      }
+     ],
+     "DRAAIEN",
+     "OP JE VINGER"
+    ],
+    "video": {
+     "id": "9u1BNGfOOqg",
+     "titre": "Hoe spin je een bal op je vinger? | Tutorial | Circus-expert.nl | Spinning Ball",
+     "chaine": "Circus-expert.nl",
+     "vues": "4,4K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k58rZ6XzYqbnby6liyVbNz1lQiIvHZIF_t2NdMBujJGA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     [
+      {
+       "t": "3 TOURS",
+       "couleur": "#b5655f"
+      }
+     ],
+     "DE MAGIE",
+     [
+      {
+       "t": "SUPER FACILES",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3e0Xf04EnOk",
+     "titre": "3 TOURS FACILES ET IMPRESSIONNANTS AVEC UNE PIÈCE EXPLIQUÉS",
+     "chaine": "Abracademie",
+     "vues": "210 k vues",
+     "date": "il y a 5 ans",
+     "duree": "11:33",
+     "avatar": "https://yt3.ggpht.com/boPGJAWw0UP9Llt6wkANwXph0QlUtU2Jbf4Jqv1un7eAzpe6gMBv9Zspx8lBEWAe1bf9Y01AsEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "3 SUPER EASY",
+       "couleur": "#b5655f"
+      }
+     ],
+     "MAGIC",
+     [
+      {
+       "t": "TRICKS",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9Y33eeJhyRM",
+     "titre": "3 EASY Card Tricks YOU Can LEARN In 5 MINUTES! part 3 - day 111",
+     "chaine": "Jason Maher",
+     "vues": "3.4M views",
+     "date": "3 years ago",
+     "duree": "8:56",
+     "avatar": "https://yt3.ggpht.com/VOUeuKOzdy6oWnZ-4e9NwG5QrAVut3h3FfyZ_WgGshb6755VA185SpYlLP6mvVsX_yNwqQ4KwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "3 SUPER-",
+       "couleur": "#b5655f"
+      }
+     ],
+     "EINFACHE",
+     [
+      {
+       "t": "ZAUBERTRICKS",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DlNbeC2E7J4",
+     "titre": "3 Zaubertricks die nur 5 Minuten Übung brauchen",
+     "chaine": "Matthias Berger",
+     "vues": "574.847 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "15:23",
+     "avatar": "https://yt3.ggpht.com/kQ1QDzYwam75I7aPqT1kqee57mKx2YZW66KIytbSeZGjfTYeNHyAPCbRWeExtNf2n5efu7HQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     [
+      {
+       "t": "3 MAGIE",
+       "couleur": "#b5655f"
+      }
+     ],
+     "SUPER",
+     [
+      {
+       "t": "FACILI",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aDuABPfUIYY",
+     "titre": "3 TRUCCHI DI MAGIA FACILI DA FARE AGLI AMICI!",
+     "chaine": "Jack Nobile",
+     "vues": "893K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "10:53",
+     "avatar": "https://yt3.ggpht.com/SUyrlrFnx2vnJ0YZvqpZv74Hiyx0ueS1n7Us3KBXvpUoqk3O-B0BdSPCHExzthxt0n1QZH7Svw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     [
+      {
+       "t": "3 TRUQUES",
+       "couleur": "#b5655f"
+      }
+     ],
+     "DE MÁGICA",
+     [
+      {
+       "t": "SUPER FÁCEIS",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LA2RoZLf_2Q",
+     "titre": "3 TRUQUES COM PAPEL PARA FAZER EM CASA OU NA ESCOLA // MÁGICAS COM PAPEL",
+     "chaine": "Felipe Barbieri",
+     "vues": "1,3 mi visualizações",
+     "date": "há 7 anos",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/hiKeUuhODZtLDpaRg_3sV4M9JkiJjPH4OP3p0AKDiHb46Cm1KcfNb-XbO8RXxJJumRWLWxOn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "3 SÜPER KOLAY",
+       "couleur": "#b5655f"
+      }
+     ],
+     "SİHİRBAZLIK",
+     [
+      {
+       "t": "NUMARASI",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "z7287vWZUU0",
+     "titre": "KOLAY VE ETKİLİ 3 SİHİRBAZLIK NUMARASI !!",
+     "chaine": "Doruk Sayar",
+     "vues": "211 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "18:45",
+     "avatar": "https://yt3.ggpht.com/i1uu4lwltMS2PO3_PUEkuB7pX25bnX8QzSSoMiFjpk2i5lBS7bhDM8SuiDgu_d-qFwMzr-9z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 30 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     [
+      {
+       "t": "3 TRUCURI",
+       "couleur": "#b5655f"
+      }
+     ],
+     "DE MAGIE",
+     [
+      {
+       "t": "SUPER UȘOARE",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EQIKCdd_EfY",
+     "titre": "3 Trucuri magice simplu de facut !",
+     "chaine": "Bogdan IBMFamily",
+     "vues": "621 K vizionări",
+     "date": "acum 9 ani",
+     "duree": "4:45",
+     "avatar": "https://yt3.ggpht.com/TFqONnryagBn-jbSCa8os5dkpxKgi5FEX1IfWKHvJiHBVV2lYW_dbt1GzyIwjP7EP7zSeLLUlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "3 KOUZLA",
+       "couleur": "#b5655f"
+      }
+     ],
+     "SUPER",
+     [
+      {
+       "t": "SNADNÁ",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BoSeIgubNJI",
+     "titre": "TOP 3: NEJLEPŠÍ KOUZLA, která se naučíte za 5 minut!",
+     "chaine": "Exit8472",
+     "vues": "476 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "16:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kEghG64tYjWfI7Hx0zD_In8vanBCx--wWhLq067wFfTrY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "3 SZUPER",
+       "couleur": "#b5655f"
+      }
+     ],
+     "EGYSZERŰ",
+     [
+      {
+       "t": "BŰVÉSZTRÜKK",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hL_ZD4eXDhE",
+     "titre": "A Létező Legjobb Kártyatrükk? | Kártyatrükkök Magyarázattal Kezdőknek",
+     "chaine": "Forzor",
+     "vues": "17 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/gFTryDUpX83d5T_bjr3NaIPskyCxBa3DbrVkZ2jHuNm1yKD7iOse7c6wOa_c1ivoWoFjuy0JwA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "3 TRUCOS",
+       "couleur": "#b5655f"
+      }
+     ],
+     "DE MAGIA",
+     [
+      {
+       "t": "SÚPER FÁCILES",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-fqA2croG6g",
+     "titre": "3 TRUCOS DE MAGIA FÁCILES DE HACER",
+     "chaine": "Sr. Mago",
+     "vues": "6,3 M de visualizaciones",
+     "date": "hace 6 años",
+     "duree": "5:31",
+     "avatar": "https://yt3.ggpht.com/msQPZoczuqjOJXu6OwIVLBgwdytxFGhInkwF1HFhq0m-MR7XcaiaqZWp-Ugm_UomKyHNIzLGBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "3 SUPER",
+       "couleur": "#b5655f"
+      }
+     ],
+     "PROSTE",
+     [
+      {
+       "t": "SZTUCZKI",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LHcTYUtj760",
+     "titre": "5 PROSTYCH SZTUCZEK, KTÓRYMI ZASKOCZYSZ ZNAJOMYCH!",
+     "chaine": "Sitr0x",
+     "vues": "895 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "7:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_leJPr497ub-T64WEu4O-VGsqeM9rd8QPOIN3cM6y1u-oo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "3 SUPERHELPPOA",
+       "couleur": "#b5655f"
+      }
+     ],
+     "TAIKA-",
+     [
+      {
+       "t": "TEMPPUA",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9Z97OXCrBKc",
+     "titre": "Helppo korttitemppu # 2",
+     "chaine": "Jokeri Pokeri Box/Simon Taikakoulu",
+     "vues": "143 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "3:50",
+     "avatar": "https://yt3.ggpht.com/79fwuZ1tdAASZrcL2CxdPsvWGR776zwnGgrazafivL9jHFnLTAwZBluxBIL4KV2xOFegDegxlZ4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "3 SUPERMAKKELIJKE",
+       "couleur": "#b5655f"
+      }
+     ],
+     "GOOCHEL-",
+     [
+      {
+       "t": "TRUCS",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "20aobulEqSU",
+     "titre": "💥3 GOOCHELTRUCS DIE JE MAKKELIJK KUNT LEREN💥",
+     "chaine": "Steven Kazàn",
+     "vues": "214K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "2:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lRRrWOTOMNJqzbLZO18l0JTVzW2ktVljLzZYUD-4za7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "BRILLER",
+     [
+      {
+       "t": "EN SOIRÉE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SHINE",
+     [
+      {
+       "t": "AT PARTIES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "AUF PARTYS",
+     [
+      {
+       "t": "GLÄNZEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "BRILLARE",
+     [
+      {
+       "t": "ALLE FESTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "BRILHAR",
+     [
+      {
+       "t": "NAS FESTAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PARTİLERDE",
+     [
+      {
+       "t": "PARLAMAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ STRĂLUCEȘTI",
+     [
+      {
+       "t": "LA PETRECERI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZAZÁŘIT",
+     [
+      {
+       "t": "NA PÁRTY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TÁRSASÁGBAN",
+     [
+      {
+       "t": "RAGYOGNI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "es": {
+    "titre": [
+     "BRILLAR",
+     [
+      {
+       "t": "EN LAS FIESTAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "BŁYSZCZEĆ",
+     [
+      {
+       "t": "NA IMPREZACH",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LOISTAA",
+     [
+      {
+       "t": "JUHLISSA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "SCHITTEREN",
+     [
+      {
+       "t": "OP FEESTJES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "UN ORIGAMI",
+     [
+      {
+       "t": "DRAGON",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "j1imn1TJ4_E",
+     "titre": "Origami Dragon - facile",
+     "chaine": "La TÉLÉ des KIDS",
+     "vues": "1 M de vues",
+     "date": "il y a 7 ans",
+     "duree": "26:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mDp1D6VjtAxAz9C3FYiF8GVVCy4xUO0965GPABzIWIwg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "AN ORIGAMI",
+     [
+      {
+       "t": "DRAGON",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LKAnoyxzafo",
+     "titre": "EASY Origami Dragon Tutorial (Step-by-Step)",
+     "chaine": "Easy Origami and Crafts",
+     "vues": "424K views",
+     "date": "6 years ago",
+     "duree": "15:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM0wY9PB-BaZsJmPTPMbE0SE8AhqnUOvexfz5HHY2zAw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN",
+     [
+      {
+       "t": "PAPIERFLIEGER",
+       "couleur": "#b8232f"
+      }
+     ],
+     "DER WEIT FLIEGT"
+    ],
+    "video": {
+     "id": "zdfiy0DTtBg",
+     "titre": "Einfacher Papierflieger falten der weit fliegt -  Anleitung / Tutorial",
+     "chaine": "Allerlei Channel",
+     "vues": "739.974 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/dRgU2CBKUvC-0mvpZzvsTbX9HJXgrlTpYujjY6shXGMImIr0UJBsMHXwC_mF3D8NQjpMLdrvVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "UN ORIGAMI",
+     [
+      {
+       "t": "DRAGO",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-PjYm5-1H5U",
+     "titre": "Drago Origami | Come fare un Drago di Carta | Animali di Origami",
+     "chaine": "Sig. Origami facili : Mestieri di carta",
+     "vues": "46K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "10:30",
+     "avatar": "https://yt3.ggpht.com/W5XCYwDR4_CHB3xN1UfwrK3x47Te6nIgO1qpIDRKhJdpQ6pwz6gsf6P1_XIWMJsWauJEJPQewA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "UM ORIGAMI",
+     [
+      {
+       "t": "DRAGÃO",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0RtLy-uC-xc",
+     "titre": "Origami: Dragão",
+     "chaine": "Senhorita X",
+     "vues": "67 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "2:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knCyVSNNyQwh180xtDZGXKzVFCVw88iUaDy9Ui7yOUX-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ORİGAMİ",
+     [
+      {
+       "t": "EJDERHA",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PGEeS5QOjcE",
+     "titre": "Uçan Kağıt Ejderha Yapımı-Origami Ejderha-Origami Dragon-Bölüm 118",
+     "chaine": "Bilge Flaming",
+     "vues": "128 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "10:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lm46JzzoW268hjTFScL8el-vicVLmX2j2cPNr6DNO0Nt0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 1 saat"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "UN AVION",
+     [
+      {
+       "t": "DE HÂRTIE",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hFlInH2Nl_I",
+     "titre": "Avion de Lupta Blackbird din Hartie. Avion Origami Blackbird",
+     "chaine": "Lucruri din Hartie Pas cu Pas",
+     "vues": "20 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "9:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mkNX45qfCfLyWKTDqDUEFU5TC40WV771IrRIGs0q6R7Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PAPÍROVÁ",
+     [
+      {
+       "t": "VLAŠTOVKA",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nlw7h1iARQM",
+     "titre": "Klasická vlaštovka - Jak složit vlaštovku z papíru - ORIGAMI",
+     "chaine": "Řeknijak",
+     "vues": "255 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "3:01",
+     "avatar": "https://yt3.ggpht.com/Lm4WbCzJcPfTTLClSP1_7IO3Tx8KAkPjWvflkoRPkOAYZBacCKmhEdn3xFW1KaMlzGiPdBfSTLY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "PAPÍRREPÜLŐ",
+       "couleur": "#b8232f"
+      }
+     ],
+     "AMI MESSZE SZÁLL"
+    ],
+    "video": {
+     "id": "5LqjmYzbN8M",
+     "titre": "Papírrepülő hajtogatás füzetlapból - A 3 legjobb papírrepülő",
+     "chaine": "Nekem - A kreatív idő",
+     "vues": "11 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/cHgnh3hQLG8qEgmaGH6Tsf9Sn4cS-xyl4f9KNNtPzMLgUlyJqS_xUT_Erp4O2SUJ8y-CYO6-GA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "UN DRAGÓN",
+     [
+      {
+       "t": "DE ORIGAMI",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kaPSHFEM1zo",
+     "titre": "Como hacer un dragón de papel | origami",
+     "chaine": "Origami Papel",
+     "vues": "2,6 M de visualizaciones",
+     "date": "hace 10 años",
+     "duree": "8:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lhj_oabBEIQ794obx7No4zFf5LdBse6dImBJDk17Y28A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SMOK",
+     [
+      {
+       "t": "ORIGAMI",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dHcSV1qO3Ag",
+     "titre": "Origami - Smok Nargacuga",
+     "chaine": "Vinci",
+     "vues": "27 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "1:07:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l79072PjdBUDs2ZluMwdO-yHLdrSg9x_v019ZpaEqEyqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TAITTAA",
+     [
+      {
+       "t": "PAPERILENNOKKI",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "14fHU68BL8o",
+     "titre": "Helppo Paperilennokki. (Ohje)",
+     "chaine": "Aviation Corner",
+     "vues": "56 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "2:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXWY3k9GLj1diHc-RylSoK7hUJ6hhIa5KPc7yFwq-NOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN PAPIEREN",
+     [
+      {
+       "t": "VLIEGTUIGJE",
+       "couleur": "#b8232f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rRknbWmcvf8",
+     "titre": "Beste vliegtuigje ooit!! |papieren vliegtuigjes vouwen #9",
+     "chaine": "Niels Oste",
+     "vues": "18K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "5:02",
+     "avatar": "https://yt3.ggpht.com/FIROo85TvCPX7Y0_CJTQrbyO7nK0QbrHKDff9Uga39m2vp93iyB-9XCOomoLci6uFF91ZR6RakQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE DU FEU",
+     [
+      {
+       "t": "EN FORÊT",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kgjXlEi5A8I",
+     "titre": "6 MANIÈRES D'ALLUMER UN FEU FACILEMENT ! | Mike Horn's Advices #6",
+     "chaine": "Mike Horn",
+     "vues": "1,4 M de vues",
+     "date": "il y a 6 ans",
+     "duree": "10:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kwBn-B7PK1diHVrgMcrkufrSZJaFgXwqgxpVrCp8-z590=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "START A FIRE",
+     [
+      {
+       "t": "IN THE WOODS",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0O3Bj8JFcTc",
+     "titre": "How to Build a Fire || REI",
+     "chaine": "REI",
+     "vues": "1.5M views",
+     "date": "9 years ago",
+     "duree": "3:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUHsFlWaQfLNKhYHZLgGcKJi5KSUr85H6SVO7smUbsrng=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "FEUER MACHEN",
+     [
+      {
+       "t": "IM WALD",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3Jj8UKGVY-E",
+     "titre": "Feuer machen für Anfänger ohne Feuerzeug",
+     "chaine": "World Wide Outdoor",
+     "vues": "7757 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "3:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nle93gPQhAm7ZmVzt31NDYrjH5vqtQ70ttfCQ0RqFukVk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ACCENDERE UN FUOCO",
+     [
+      {
+       "t": "NEL BOSCO",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VRU-0f-plMA",
+     "titre": "Come Accendere un Fuoco Bowdrill - SENZA FALLIRE",
+     "chaine": "Konrad Bossi",
+     "vues": "3,4K visualizzazioni",
+     "date": "10 mesi fa",
+     "duree": "19:11",
+     "avatar": "https://yt3.ggpht.com/-5xCF5zmWdQ4e1k7smohrBST5UXEyoZutcft3m1S_Xkb4kkxV4F1qxNNQnIGyGufXvrZjq3Jxg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER FOGO",
+     [
+      {
+       "t": "NA MATA",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "43JgNmkOF34",
+     "titre": "Conseguimos fazer fogo com pauzinhos! ft. Celso Cavallini",
+     "chaine": "Manual do Mundo",
+     "vues": "1,8 mi visualizações",
+     "date": "há 7 anos",
+     "duree": "16:28",
+     "avatar": "https://yt3.ggpht.com/eeXFm7_mIItuMYmrE9HRFjtwjXEG6Qvs7yJTZBdHmNyFwbi1v28gDd3tQ9JjzsjE1lSTOtb_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ORMANDA",
+     [
+      {
+       "t": "ATEŞ YAKMAK",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Dlwg4wkNL-o",
+     "titre": "KAMP ATEŞİ NASIL YAKILIR ? Piramit Yöntemi",
+     "chaine": "Paflagon",
+     "vues": "2,6 B görüntüleme",
+     "date": "9 ay önce",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/8RUQcILKiKoqm6_6qTwBqYPOjCkTU5m1Q0iBuyTKkiN50n_7CrQ8S0ufWAsJgdhUVVlJndzFxw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 30 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI FOC",
+     [
+      {
+       "t": "ÎN PĂDURE",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oVPHCK8W24A",
+     "titre": "#LHTS Ep. 4 - Cum faci focul în natură",
+     "chaine": "Costin Miu",
+     "vues": "10 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "9:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ly7umpHjxlggx7kduFD_vH57R5ZPMvHsiubRFr1UhUc3o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ROZDĚLAT OHEŇ",
+     [
+      {
+       "t": "V PŘÍRODĚ",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O3LX2m8ay6M",
+     "titre": "Jak rozdělat oheň - Bowdrill krok za krokem",
+     "chaine": "Kraken - Bushcraft & Military",
+     "vues": "68 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "23:38",
+     "avatar": "https://yt3.ggpht.com/7LLpQobvBS523TLqrXWmiHbJodkdTHitmltDhFS0LWtetuLi_jsovbmv-OA-ZTg5WLBUrSH6iZM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TÜZET GYÚJTANI",
+     [
+      {
+       "t": "A TERMÉSZETBEN",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wORpXKIMsQY",
+     "titre": "TŰZGYÚJTÁS PUSZTA KÉZZEL!",
+     "chaine": "UborCraft",
+     "vues": "739 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "11:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lW_fxm_wlGh4OXRsf3fj6qTLWfbKfHHTJU9567sFu-4M8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER FUEGO",
+     [
+      {
+       "t": "EN EL BOSQUE",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hffe-ky1p5M",
+     "titre": "¡Enciende Fuego FÁCIL! 🔥 3 Trucos de Supervivencia que TODO el Mundo Necesita Saber",
+     "chaine": "Nada que Hacer",
+     "vues": "251 K visualizaciones",
+     "date": "hace 11 años",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/oVfoD2sOHQzW37M6FdH5vynIS6cFPSWIIshcybGB3fmPo_3BxkgES0ed3XyTK7Jo1yVVivPi6Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROZPALIĆ OGNISKO",
+     [
+      {
+       "t": "W LESIE",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jedqw3cKBt8",
+     "titre": "Jak rozpalić szybkie ognisko w zimowych warunkach - las iglasty. Bushcraft i survival",
+     "chaine": "Bushcraftowy",
+     "vues": "150 tys. wyświetleń",
+     "date": "11 lat temu",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZEWydJRhbNuzEAEvKDTITi4GgeVAqrF1O7BJlwPb6qus=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SYTYTTÄÄ",
+     [
+      {
+       "t": "NUOTIO",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SvstZ-HrhQM",
+     "titre": "Nuotion sytyttäminen tuluksilla",
+     "chaine": "Retki-lehti Outdoor Media Oy",
+     "vues": "54 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "3:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGDfeLzatLDJ3MOlJG-lVtC5su02fy-2EEc2jpzmz5Th4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "VUUR MAKEN",
+     [
+      {
+       "t": "IN HET BOS",
+       "couleur": "#0f7a3c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n9h4v-5aCcY",
+     "titre": "5 - Vuur maken met een vuurboog",
+     "chaine": "Hunebedcentrum",
+     "vues": "29K weergaven",
+     "date": "13 jaar geleden",
+     "duree": "2:15",
+     "avatar": "https://yt3.ggpht.com/BZKYv8VGckoD9Z2APD11UQfoqbVBMthyL-iRowHFmfB64g6CaLeqtkQcdH1rMYJ-kRnJrLzx=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
+   }
+  }
+ ]
+}

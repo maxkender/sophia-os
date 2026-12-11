@@ -31,7 +31,17 @@
     "sr": "Kako da flertuješ a da ne budeš napadan.",
     "pt-BR": "Como paquerar sem ser inconveniente.",
     "es": "Cómo coquetear sin incomodar.",
-    "sk": "Ako flirtovať a nebyť dotierny."
+    "sk": "Ako flirtovať a nebyť dotierny.",
+    "de": "Wie du flirtest, ohne aufdringlich zu sein.",
+    "cs": "Jak flirtovat a nebýt dotěrný.",
+    "lv": "Kā flirtēt, neesot uzmācīgam.",
+    "pl": "Jak flirtować, nie będąc natrętnym.",
+    "hr": "Kako flirtati, a ne biti naporan.",
+    "lt": "Kaip flirtuoti nebūnant nemaloniam.",
+    "fr": "Comment flirter sans être lourd.",
+    "fi": "Näin flirttailet olematta tyrkky.",
+    "bg": "Как да флиртуваш, без да си назойлив.",
+    "sv": "Så flirtar du utan att vara påträngande."
   },
   "legendes": {
     "en": "#flirtingtips #datingadvice #tipsformen ",
@@ -42,7 +52,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
-    "sk": "#vztahy #radyprechlapov #randenie "
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -73,6 +93,36 @@
       },
       "sk": {
         "titre": "AKO FLIRTOVAŤ\nA NEBYŤ\nDOTIERNY."
+      },
+      "de": {
+        "titre": "WIE DU FLIRTEST,\nOHNE AUFDRINGLICH\nZU SEIN."
+      },
+      "cs": {
+        "titre": "JAK FLIRTOVAT\nA NEBÝT\nDOTĚRNÝ."
+      },
+      "lv": {
+        "titre": "KĀ FLIRTĒT,\nNEESOT\nUZMĀCĪGAM."
+      },
+      "pl": {
+        "titre": "JAK FLIRTOWAĆ,\nNIE BĘDĄC\nNATRĘTNYM."
+      },
+      "hr": {
+        "titre": "KAKO FLIRTATI\nA NE BITI\nNAPORAN."
+      },
+      "lt": {
+        "titre": "KAIP FLIRTUOTI\nNEBŪNANT\nNEMALONIAM."
+      },
+      "fr": {
+        "titre": "COMMENT FLIRTER\nSANS ÊTRE\nLOURD."
+      },
+      "fi": {
+        "titre": "NÄIN FLIRTTAILET\nOLEMATTA\nTYRKKY."
+      },
+      "bg": {
+        "titre": "КАК ДА ФЛИРТУВАШ,\nБЕЗ ДА СИ\nНАЗОЙЛИВ."
+      },
+      "sv": {
+        "titre": "SÅ FLIRTAR DU\nUTAN ATT VARA\nPÅTRÄNGANDE."
       }
     },
     {
@@ -129,6 +179,66 @@
         "titre": "Chváľ jej voľby, nie telo.",
         "paragraphes": [
           "„Máš skvelý vkus na hudbu“ prekoná akúkoľvek poznámku o jej výzore."
+        ]
+      },
+      "de": {
+        "titre": "Lobe Entscheidungen, keine Körper.",
+        "paragraphes": [
+          "„Du hast einen tollen Musikgeschmack“ schlägt jeden Kommentar zu ihrem Aussehen."
+        ]
+      },
+      "cs": {
+        "titre": "Chval volby, ne těla.",
+        "paragraphes": [
+          "„Máš skvělý vkus na hudbu“ poráží každou poznámku o jejím vzhledu."
+        ]
+      },
+      "lv": {
+        "titre": "Slavē izvēles, nevis ķermeni.",
+        "paragraphes": [
+          "„Tev ir lieliska mūzikas gaume” pārspēj jebkuru komentāru par viņas izskatu."
+        ]
+      },
+      "pl": {
+        "titre": "Komplementuj wybory, nie ciało.",
+        "paragraphes": [
+          "„Masz świetny gust muzyczny” bije każdy komentarz o jej wyglądzie."
+        ]
+      },
+      "hr": {
+        "titre": "Pohvali odluke, ne tijelo.",
+        "paragraphes": [
+          "„Imaš odličan glazbeni ukus” pobjeđuje svaki komentar o njezinu izgledu."
+        ]
+      },
+      "lt": {
+        "titre": "Girk pasirinkimus, o ne kūną.",
+        "paragraphes": [
+          "„Turi puikų muzikos skonį” pranoksta bet kokį komentarą apie jos išvaizdą."
+        ]
+      },
+      "fr": {
+        "titre": "Complimente ses choix, pas son corps.",
+        "paragraphes": [
+          "« Tu as très bon goût en musique » vaut mieux que tout commentaire sur son physique."
+        ]
+      },
+      "fi": {
+        "titre": "Kehu valintoja, älä vartaloa.",
+        "paragraphes": [
+          "„Sinulla on loistava musiikkimaku” voittaa kaikki kommentit hänen ulkonäöstään."
+        ]
+      },
+      "bg": {
+        "titre": "Хвали изборите ѝ, не тялото.",
+        "paragraphes": [
+          "„Имаш страхотен музикален вкус” бие всеки коментар за външния ѝ вид."
+        ]
+      },
+      "sv": {
+        "titre": "Beröm val, inte kroppar.",
+        "paragraphes": [
+          "”Du har en bra musiksmak”\nslår varje kommentar om hennes utseende."
         ]
       }
     },
@@ -196,6 +306,76 @@
           "Krátke odpovede, mobil v ruke, telo otočené preč: nemá záujem.",
           "Usmej sa, rozlúč sa, choď ďalej."
         ]
+      },
+      "de": {
+        "titre": "Lies die Stimmung.",
+        "paragraphes": [
+          "Kurze Antworten, Handy in der Hand, Körper abgewandt: Sie hat kein Interesse.",
+          "Lächle, verabschiede dich, geh weiter."
+        ]
+      },
+      "cs": {
+        "titre": "Čti situaci.",
+        "paragraphes": [
+          "Krátké odpovědi, mobil v ruce, tělo otočené pryč: nemá zájem.",
+          "Usmej se, rozluč se a jdi dál."
+        ]
+      },
+      "lv": {
+        "titre": "Nolasi situāciju.",
+        "paragraphes": [
+          "Īsas atbildes, telefons rokā, ķermenis nogriezts: viņu tas neinteresē.",
+          "Pasmaidi, atvadies, ej tālāk."
+        ]
+      },
+      "pl": {
+        "titre": "Czytaj sytuację.",
+        "paragraphes": [
+          "Krótkie odpowiedzi, telefon w ręku, ciało odwrócone: nie jest zainteresowana.",
+          "Uśmiechnij się, pożegnaj i idź dalej."
+        ]
+      },
+      "hr": {
+        "titre": "Čitaj situaciju.",
+        "paragraphes": [
+          "Kratki odgovori, mobitel u ruci, tijelo okrenuto: nije zainteresirana.",
+          "Nasmiješi se, pozdravi i idi dalje."
+        ]
+      },
+      "lt": {
+        "titre": "Skaityk situaciją.",
+        "paragraphes": [
+          "Trumpi atsakymai, telefonas rankoje, kūnas nusukamas: ji nesidomi.",
+          "Nusišypsok, atsisveikink ir eik toliau."
+        ]
+      },
+      "fr": {
+        "titre": "Lis la situation.",
+        "paragraphes": [
+          "Réponses courtes, téléphone en main, corps tourné : elle n'est pas intéressée.",
+          "Souris, dis au revoir, passe à autre chose."
+        ]
+      },
+      "fi": {
+        "titre": "Lue tilanne.",
+        "paragraphes": [
+          "Lyhyet vastaukset, puhelin kädessä, vartalo poispäin: hän ei ole kiinnostunut.",
+          "Hymyile, hyvästele ja jatka eteenpäin."
+        ]
+      },
+      "bg": {
+        "titre": "Усещай ситуацията.",
+        "paragraphes": [
+          "Кратки отговори, телефон в ръка, тяло обърнато встрани: не се интересува.",
+          "Усмихни се, сбогувай се и продължи."
+        ]
+      },
+      "sv": {
+        "titre": "Läs av situationen.",
+        "paragraphes": [
+          "Korta svar, mobilen framme,\nkroppen bortvänd:\nhon är inte intresserad.",
+          "Le, säg hejdå och gå vidare."
+        ]
       }
     },
     {
@@ -261,6 +441,76 @@
         "paragraphes": [
           "Flirt je hra, nie predajná prezentácia.",
           "Ak to pôsobí ťažko, tlačíš."
+        ]
+      },
+      "de": {
+        "titre": "Bleib locker.",
+        "paragraphes": [
+          "Flirten ist ein Spiel, kein Verkaufsgespräch.",
+          "Wenn es sich schwer anfühlt, drängst du."
+        ]
+      },
+      "cs": {
+        "titre": "Drž to lehké.",
+        "paragraphes": [
+          "Flirt je hra, ne prodejní nabídka.",
+          "Když to působí těžce, tlačíš."
+        ]
+      },
+      "lv": {
+        "titre": "Turi to vieglu.",
+        "paragraphes": [
+          "Flirts ir spēle, nevis pārdošanas runa.",
+          "Ja jūties smagi, tu spied."
+        ]
+      },
+      "pl": {
+        "titre": "Zachowaj lekkość.",
+        "paragraphes": [
+          "Flirt to gra, nie prezentacja sprzedażowa.",
+          "Jeśli robi się ciężko, naciskasz."
+        ]
+      },
+      "hr": {
+        "titre": "Neka bude lagano.",
+        "paragraphes": [
+          "Flert je igra, a ne prodajna ponuda.",
+          "Ako djeluje teško, forsiraš."
+        ]
+      },
+      "lt": {
+        "titre": "Laikykis lengvai.",
+        "paragraphes": [
+          "Flirtas yra žaidimas, o ne pardavimo kalba.",
+          "Jei jaučiasi sunku, tu spaudi."
+        ]
+      },
+      "fr": {
+        "titre": "Reste léger.",
+        "paragraphes": [
+          "Flirter, c'est un jeu, pas un argumentaire.",
+          "Si c'est pesant, tu forces."
+        ]
+      },
+      "fi": {
+        "titre": "Pidä se kevyenä.",
+        "paragraphes": [
+          "Flirttailu on peliä, ei myyntipuhetta.",
+          "Jos tuntuu raskaalta, painostat."
+        ]
+      },
+      "bg": {
+        "titre": "Пази го леко.",
+        "paragraphes": [
+          "Флиртът е игра, не презентация за продажба.",
+          "Ако се усеща тежко, ти натискаш."
+        ]
+      },
+      "sv": {
+        "titre": "Håll det lätt.",
+        "paragraphes": [
+          "Flirt är en lek, inte ett säljsnack.",
+          "Om det känns tungt, pressar du."
         ]
       }
     },
@@ -347,6 +597,96 @@
         "apres": [
           "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
         ]
+      },
+      "de": {
+        "titre": "Sprich über Kunst, nicht über sie.",
+        "avant": [
+          "Vermeers Lautenspielerin schaut aus dem Fenster. Frag sie: „Auf wen wartet sie?“"
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Mluv o umění, ne o ní.",
+        "avant": [
+          "Vermeerova loutnistka se dívá z okna. Zeptej se jí: „Na koho čeká?“"
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Runā par mākslu, nevis par viņu.",
+        "avant": [
+          "Vermēra lautas spēlētāja skatās pa logu. Pajautā viņai: „Ko viņa gaida?”"
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "Mów o sztuce, nie o niej.",
+        "avant": [
+          "Lutnistka Vermeera patrzy przez okno. Zapytaj ją: „Na kogo czeka?”"
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Pričaj o umjetnosti, ne o njoj.",
+        "avant": [
+          "Vermeerova lutnistica gleda kroz prozor. Pitaj je: „Koga čeka?”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Kalbėk apie meną, o ne apie ją.",
+        "avant": [
+          "Vermerio liutnininkė žvelgia pro langą. Paklausk jos: „Ko ji laukia?”"
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Parle d'art, pas d'elle.",
+        "avant": [
+          "La joueuse de luth de Vermeer regarde par la fenêtre. Demande-lui : « Qui attend-elle ? »"
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Puhu taiteesta, älä hänestä.",
+        "avant": [
+          "Vermeerin luuttua soittava nainen katsoo ulos ikkunasta. Kysy häneltä: ”Ketä hän odottaa?”"
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Говори за изкуство, не за нея.",
+        "avant": [
+          "Лютнистката на Вермеер гледа през прозореца. Попитай я: „Кого чака?”"
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Prata om konst, inte om henne.",
+        "avant": [
+          "Vermeers lutspelerska tittar ut genom fönstret. Fråga henne: ”Vem väntar hon på?”"
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -412,6 +752,76 @@
         "paragraphes": [
           "Nezmenšuj vzdialenosť ty. Nech to chce ona.",
           "Záujem rastie, keď je priestor."
+        ]
+      },
+      "de": {
+        "titre": "Lass sie auf dich zukommen.",
+        "paragraphes": [
+          "Schließ die Distanz nicht selbst. Sie soll es wollen.",
+          "Interesse wächst, wenn Raum da ist."
+        ]
+      },
+      "cs": {
+        "titre": "Nech ji, ať se přiblíží.",
+        "paragraphes": [
+          "Nezkracuj vzdálenost ty. Ať to chce ona.",
+          "Zájem roste, když má prostor."
+        ]
+      },
+      "lv": {
+        "titre": "Ļauj viņai pienākt.",
+        "paragraphes": [
+          "Nesamazini attālumu pats. Ļauj viņai to gribēt.",
+          "Interese aug, kad ir vieta."
+        ]
+      },
+      "pl": {
+        "titre": "Pozwól jej się zbliżyć.",
+        "paragraphes": [
+          "Nie skracaj dystansu sam. Niech ona tego zechce.",
+          "Zainteresowanie rośnie, gdy jest przestrzeń."
+        ]
+      },
+      "hr": {
+        "titre": "Pusti da ona priđe.",
+        "paragraphes": [
+          "Ne smanjuj razmak sam. Neka ona to poželi.",
+          "Zanimanje raste kad ima prostora."
+        ]
+      },
+      "lt": {
+        "titre": "Leisk jai prisiartinti.",
+        "paragraphes": [
+          "Nemažink atstumo pats. Tegu ji to panori.",
+          "Susidomėjimas auga, kai yra erdvės."
+        ]
+      },
+      "fr": {
+        "titre": "Laisse-la venir à toi.",
+        "paragraphes": [
+          "Ne comble pas la distance. Donne-lui envie de le faire.",
+          "L'intérêt grandit quand il y a de l'espace."
+        ]
+      },
+      "fi": {
+        "titre": "Anna hänen tulla luoksesi.",
+        "paragraphes": [
+          "Älä lyhennä etäisyyttä itse. Anna hänen haluta sitä.",
+          "Kiinnostus kasvaa, kun on tilaa."
+        ]
+      },
+      "bg": {
+        "titre": "Остави я да се приближи.",
+        "paragraphes": [
+          "Не скъсявай разстоянието сам. Накарай я да го поиска.",
+          "Интересът расте, когато има пространство."
+        ]
+      },
+      "sv": {
+        "titre": "Låt henne komma närmare.",
+        "paragraphes": [
+          "Stäng inte avståndet själv.\nFå henne att vilja det.",
+          "Intresset växer när det finns utrymme."
         ]
       }
     },
@@ -479,6 +889,76 @@
           "Flirt znamená, že sa cíti dobre, nie sledovaná.",
           "**Chlapec tlačí.**\n**Muž pozýva.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Flirten heißt, dass sie sich gut fühlt, nicht beobachtet.",
+          "**Ein Junge drängt.**\n**Ein Mann lädt ein.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Flirt je, když se cítí dobře, ne sledovaná.",
+          "**Kluk tlačí.**\n**Chlap zve.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Flirts ir tas, ka viņa jūtas labi, nevis novērota.",
+          "**Puika spiež.**\n**Vīrietis aicina.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Flirt to sprawianie, że czuje się dobrze, a nie obserwowana.",
+          "**Chłopiec naciska.**\n**Mężczyzna zaprasza.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Flert znači da se ona osjeća dobro, a ne promatrano.",
+          "**Dječak forsira.**\n**Muškarac poziva.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Flirtas – kad ji jaustųsi gerai, o ne stebima.",
+          "**Berniukas spaudžia.**\n**Vyras kviečia.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Flirter, c'est faire en sorte qu'elle se sente bien, pas observée.",
+          "**Un garçon force.**\n**Un homme invite.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Flirttailu on sitä, että hän tuntee olonsa hyväksi, ei tarkkailluksi.",
+          "**Poika painostaa.**\n**Mies kutsuu.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Флиртът е да се чувства добре, а не наблюдавана.",
+          "**Момчето натиска.**\n**Мъжът кани.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Flirt är att få henne att må bra,\ninte att få henne att känna sig bevakad.",
+          "**En pojke pressar.**\n**En man bjuder in.**"
+        ]
       }
     },
     {
@@ -526,6 +1006,56 @@
         "gras": "Sleduj ma,",
         "milieu": " nech ti neujde",
         "suite": "ďalšia časť."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

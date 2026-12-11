@@ -1,0 +1,367 @@
+{
+  "source_id": "fb-002",
+  "compte": "filbateman",
+  "source": {
+    "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+    "vues": 121200,
+    "publie_le": "2026-11-21",
+    "accroche": "Day 22 Lock-in maxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+  "titre": "Day 22 #lockin #productivity #studentlife #finance #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7705057075977554710",
+  "inspirations": [],
+  "notes": "Son Day 22 (121,2 k, 21/11, 9 slides), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune). Sa couverture (Bradley Cooper au café) et sa fin (Robert Downey Jr.) sont reprises (célébrités permises depuis le 08/12) ; le petit logo de la veste et celui de la télé (Relax, un film à l'écran) sont floutés. Ses slides 6 (bureau : calculatrice Casio, dock d'applis et un chat IA à l'écran) et 7 (dos de American Psycho : texte, éditeur, prix lisibles) : sur l'image propre seulement, une photo de la banque (03374b2e ; 08c69162), la référence garde sa slide. Ne sont pas reprises : sa capture Zetamac (le nom du site) et sa slide d'échecs (chess.com, son pseudo et son avatar). Sa ligne « DM for any questions… » n'est pas reprise (un appel vers son compte). Slide 4, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur un bol saumon, riz, brocoli de la banque (9480e99a), SANS logo ni capture ; son texte pont « Tracked my macros! » est réécrit par l'OS dans chaque langue avec l'angle actif du label. Sa référence est sa propre image.",
+  "images": {
+    "images/source/7710718456655514913/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 1
+    },
+    "images/source/7710718456655514913/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 2
+    },
+    "images/source/7710718456655514913/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 3
+    },
+    "images/source/7710718456655514913/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 6
+    },
+    "images/source/7710718456655514913/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 7
+    },
+    "images/source/7710718456655514913/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 8
+    },
+    "images/source/7710718456655514913/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7710718456655514913",
+      "slide": 9
+    },
+    "images/banque/bol-saumon-riz-brocoli.jpg": {
+      "source": "banque",
+      "banque": "9480e99a-20b0-499d-aeee-5aebed383e80"
+    },
+    "images/banque/bureau-notes-surligneurs.jpg": {
+      "source": "banque",
+      "banque": "03374b2e-ed56-48b3-9593-a2a107eafbc9"
+    },
+    "images/banque/main-livre-ouvert.jpg": {
+      "source": "banque",
+      "banque": "08c69162-abb3-458d-8175-52a5d0df8290"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7710718456655514913/1.jpg",
+      "zones": [
+        {
+          "id": "jour",
+          "type": "masque",
+          "box": [
+            190,
+            255,
+            250,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            55,
+            345,
+            960,
+            160
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            200,
+            505,
+            745,
+            80
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "jour-semaine",
+          "type": "masque",
+          "box": [
+            80,
+            1365,
+            270,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "logo-veste",
+          "type": "flou",
+          "box": [
+            790,
+            1225,
+            120,
+            60
+          ],
+          "doux": 3
+        }
+      ],
+      "texte_overlay": "Day 22\nLock-in maxxing\nAs a 19 yo student targeting finance\nSaturday",
+      "legende_banque": "a man with swept-back hair in a dark bomber jacket sipping an espresso at a grey table in an old cafe",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/1.jpg",
+      "media_id": "b0755690-65a7-41bf-a081-58ef4bff7285"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7710718456655514913/2.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            0,
+            410,
+            620,
+            240
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Microeconomics\nGame theory exercises\n+ 1.15 hrs",
+      "legende_banque": "a laptop keyboard above an open spiral notebook full of handwritten economics exercises on a desk",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/2.jpg",
+      "media_id": "cf5d886f-3833-4cad-8e63-f584dbb6b1fd"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7710718456655514913/3.jpg",
+      "zones": [
+        {
+          "id": "gym",
+          "type": "masque",
+          "box": [
+            400,
+            420,
+            260,
+            120
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "seance",
+          "type": "masque",
+          "box": [
+            200,
+            545,
+            670,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            390,
+            705,
+            290,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Gym\nArms + core + cardio\n+ 1.20 hrs",
+      "legende_banque": "a green exercise mat on a wooden gym floor below wall bars and a purple resistance band, sneakers at the bottom",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/3.jpg",
+      "media_id": "8be48c39-b6a2-4467-8a6d-0ab2c1f87a29"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/bol-saumon-riz-brocoli.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a hand holding a white bowl of white rice, steamed broccoli and a seared salmon fillet above a beige sofa",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/4.jpg",
+      "media_id": "6fa56b40-9769-4b8a-9dce-3c01b09bd161"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7710718456655514913/6.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bureau-notes-surligneurs.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Microeconomics\nReviewed some theory\n+ 30 mins",
+      "legende_banque": "a messy study desk with printed textbook pages, colour-coded handwritten notes, a green pen and an open laptop",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/5.jpg",
+      "media_id": "de63d610-e4b2-40f3-890e-6fe175d510f5"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7710718456655514913/7.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/main-livre-ouvert.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Read a chapter\n+ 15 mins",
+      "legende_banque": "a hand holding an open novel on the lap in warm low evening light",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/6.jpg",
+      "media_id": "dc52450c-2f36-4f91-bd6a-dd52d65efce0"
+    },
+    {
+      "position": 7,
+      "image": "images/source/7710718456655514913/8.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            400,
+            365,
+            280,
+            100
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "logo-tele",
+          "type": "flou",
+          "box": [
+            525,
+            1350,
+            70,
+            45
+          ],
+          "doux": 3
+        }
+      ],
+      "texte_overlay": "Relax...",
+      "legende_banque": "a TV on a living room shelf showing a film close-up of a tense man in a suit, lanterns and a plant above",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/7.jpg",
+      "media_id": "9f8b7514-250e-4b3c-8ee4-5f41d0e4c567"
+    },
+    {
+      "position": 8,
+      "image": "images/source/7710718456655514913/9.jpg",
+      "zones": [
+        {
+          "id": "fin",
+          "type": "masque",
+          "box": [
+            50,
+            300,
+            800,
+            110
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "dm",
+          "type": "masque",
+          "box": [
+            0,
+            1225,
+            910,
+            170
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "points",
+          "type": "efface",
+          "box": [
+            0,
+            1220,
+            40,
+            80
+          ],
+          "efface": "motif",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "See y'all tomorrow!",
+      "legende_banque": "an actor with tinted glasses sipping a takeaway coffee in a cafe, holding his phone",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-002/8.jpg",
+      "media_id": "b62001f8-ea14-4204-840d-ee2f1680e936"
+    }
+  ]
+}

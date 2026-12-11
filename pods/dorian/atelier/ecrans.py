@@ -6,8 +6,17 @@ import os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 D=os.path.join(R,'assets','sophia')+'/'
 F={w:os.path.join(R,'polices',f'PlusJakartaSans-{w}.ttf') for w in (400,500,600,700)}
-def font(w,s): return ImageFont.truetype(F[w],s)
+# Plus Jakarta Sans n'a pas le cyrillique ni le grec : Inter (SIL OFL) pour ces langues.
+FI={400:'Inter-Regular.otf',500:'Inter-Medium.otf',600:'Inter-SemiBold.otf',700:'Inter-Bold.otf'}
+FI={w:os.path.join(R,'polices',f) for w,f in FI.items()}
+NONLATIN={'bg','el'}
+COURANTE=['en']
+def font(w,s): return ImageFont.truetype((FI if COURANTE[0] in NONLATIN else F)[w],s)
 def fit(en,w,width):
+    c=COURANTE[0]; COURANTE[0]='en'
+    try: return _fit(en,w,width)
+    finally: COURANTE[0]=c
+def _fit(en,w,width):
     # taille dont la largeur d'encre de `en` vaut `width`
     best=None
     for s10 in range(100,500):
@@ -23,13 +32,13 @@ class E:
         if ancre=='c': x=x-(b[2]-b[0])/2-b[0]
         else: x=x-b[0]
         # y = haut de la capitale : aligne sur le haut de 'H'
-        hb=f.getbbox('H'); xx=x; esp=f.getlength(' ')+size*0.09
+        hb=f.getbbox('H'); xx=x; esp=f.getlength(' ')+(0 if COURANTE[0] in NONLATIN else size*0.09)
         for i,m in enumerate(t.split(' ')):
             s.d.text((xx,y-hb[1]),m,font=f,fill=c); xx+=f.getlength(m)+esp
         return x+b[0], x+b[0]+s.largeur(t,w,size)
     def largeur(s,t,w,size):
         f=font(w,size); ms=t.split(' ')
-        return sum(f.getlength(m) for m in ms)+(len(ms)-1)*(f.getlength(' ')+size*0.09)-f.getbbox(t)[0]
+        return sum(f.getlength(m) for m in ms)+(len(ms)-1)*(f.getlength(' ')+(0 if COURANTE[0] in NONLATIN else size*0.09))-f.getbbox(t)[0]
 
 T={
  'en':dict(foryou='For you',following='Following',science='Science',titre='Why do we dream?',sous=['You spend about six years of your life','dreaming. And you forget nearly all of it.'],team='The Sophia team',
@@ -71,6 +80,27 @@ T={
 'cs':dict(foryou='Pro tebe',following='Sledované',science='Věda',titre='Proč sníme?',sous='Sněním strávíš asi šest let života. A skoro všechno zapomeneš.',team='Tým Sophia',
    cat='VĚDA · OTÁZKA 6 Z 8',q=['Který prvek, hromadící se','v jádru hmotné hvězdy,','ohlašuje její kolaps?'],opts=['Uhlík','Vodík','Helium','Železo'],
    fini='Kurz dokončen!',sci='Věda',xp='· 62 do LVL 5',earned='+10 XP získáno',like='Líbí se mi',follow='Sledovat Muhamm...'),
+'pl':dict(foryou='Dla ciebie',following='Obserwowani',science='Nauka',titre='Dlaczego śnimy?',sous='Śnisz przez około sześć lat życia. I prawie wszystko zapominasz.',team='Zespół Sophia',
+   cat='NAUKA · PYTANIE 6 Z 8',q=['Który pierwiastek, gromadząc się','w jądrze masywnej gwiazdy,','zapowiada jej zapadnięcie?'],opts=['Węgiel','Wodór','Hel','Żelazo'],
+   fini='Kurs ukończony!',sci='Nauka',xp='· 62 do LVL 5',earned='+10 XP zdobyte',like='Lubię to',follow='Obserwuj Muhamm...'),
+'bg':dict(foryou='За теб',following='Следвани',science='Наука',titre='Защо сънуваме?',sous='Прекарваш около шест години от живота си в сънища. И забравяш почти всичко.',team='Екипът на Sophia',
+   cat='НАУКА · ВЪПРОС 6 ОТ 8',q=['Кой елемент, натрупващ се','в ядрото на масивна звезда,','предвещава нейния колапс?'],opts=['Въглерод','Водород','Хелий','Желязо'],
+   fini='Курсът е завършен!',sci='Наука',xp='· 62 до LVL 5',earned='+10 XP спечелени',like='Харесва ми',follow='Следвай Muhamm...'),
+'lt':dict(foryou='Tau',following='Sekami',science='Mokslas',titre='Kodėl sapnuojame?',sous='Sapnuodamas praleidi apie šešerius gyvenimo metus. Ir beveik viską pamiršti.',team='Sophia komanda',
+   cat='MOKSLAS · 6 KLAUSIMAS IŠ 8',q=['Kuris elementas, kaupdamasis','masyvios žvaigždės branduolyje,','praneša apie jos griūtį?'],opts=['Anglis','Vandenilis','Helis','Geležis'],
+   fini='Kursas baigtas!',sci='Mokslas',xp='· 62 iki LVL 5',earned='+10 XP uždirbta',like='Patinka',follow='Sekti Muhamm...'),
+'el':dict(foryou='Για σένα',following='Ακολουθείς',science='Επιστήμη',titre='Γιατί ονειρευόμαστε;',sous='Περνάς περίπου έξι χρόνια της ζωής σου ονειρευόμενος. Και τα ξεχνάς σχεδόν όλα.',team='Η ομάδα της Sophia',
+   cat='ΕΠΙΣΤΗΜΗ · ΕΡΩΤΗΣΗ 6 ΑΠΟ 8',q=['Ποιο στοιχείο, καθώς συσσωρεύεται','στον πυρήνα ενός τεράστιου άστρου,','προαναγγέλλει την κατάρρευσή του;'],opts=['Άνθρακας','Υδρογόνο','Ήλιο','Σίδηρος'],
+   fini='Το μάθημα ολοκληρώθηκε!',sci='Επιστήμη',xp='· 62 ως το LVL 5',earned='+10 XP κέρδισες',like='Μου αρέσει',follow='Ακολούθα Muhamm...'),
+'hr':dict(foryou='Za tebe',following='Pratiš',science='Znanost',titre='Zašto sanjamo?',sous='Oko šest godina života provedeš sanjajući. I skoro sve zaboraviš.',team='Sophia tim',
+   cat='ZNANOST · PITANJE 6 OD 8',q=['Koji element, nakupljen u','jezgri masivne zvijezde,','najavljuje njezin kolaps?'],opts=['Ugljik','Vodik','Helij','Željezo'],
+   fini='Tečaj završen!',sci='Znanost',xp='· 62 do LVL 5',earned='+10 XP osvojeno',like='Sviđa mi se',follow='Prati Muhamm...'),
+'fr':dict(foryou='Pour toi',following='Abonnements',science='Sciences',titre='Pourquoi rêve-t-on ?',sous='Tu passes environ six ans de ta vie à rêver. Et tu oublies presque tout.',team="L'équipe Sophia",
+   cat='SCIENCES · QUESTION 6 SUR 8',q=["Quel élément, en s'accumulant",'au cœur d\'une étoile massive,','annonce son effondrement ?'],opts=['Carbone','Hydrogène','Hélium','Fer'],
+   fini='Cours terminé !',sci='Sciences',xp='· 62 avant LVL 5',earned='+10 XP gagnés',like="J'aime ce cours",follow='Suivre Muhamm...'),
+'fi':dict(foryou='Sinulle',following='Seuratut',science='Tiede',titre='Miksi näemme unia?',sous='Näet unia noin kuusi vuotta elämästäsi. Ja unohdat lähes kaiken.',team='Sophia-tiimi',
+   cat='TIEDE · KYSYMYS 6/8',q=['Mikä alkuaine, kertyessään','massiivisen tähden ytimeen,','ennustaa sen romahdusta?'],opts=['Hiili','Vety','Helium','Rauta'],
+   fini='Kurssi suoritettu!',sci='Tiede',xp='· 62 tasoon LVL 5',earned='+10 XP ansaittu',like='Tykkää',follow='Seuraa Muhamm...'),
 }
 EN=T['en']
 def accueil(l):
@@ -138,6 +168,7 @@ def coupe(e,t,w,s,larg):
     return li+[cur]
 import os
 for l in sys.argv[1:]:
+    COURANTE[0]=l
     out=D+('' if l=='en' else l+'/'); os.makedirs(out,exist_ok=True)
     suf='-test' if l=='en' else ''
     for n,fn in [('accueil',accueil),('quiz',quiz),('cours',cours)]:

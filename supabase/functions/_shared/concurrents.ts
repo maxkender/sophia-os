@@ -239,6 +239,7 @@ export const MOTIF_CONCURRENT_ARTURA = new RegExp(
  * sur le stock : « Buffro » (suivi de séances), « Ora-Calorie », « Micron »,
  * « Nutrikado », « Countr ». À compléter à chaque nouvelle source : ces
  * comptes sont presque tous la vitrine d'une appli.
+ * Et les pubs de @ryqz.mp4 (manga_tok, 09/12) : « Journey », « Upshift » et son guide.
  * PAS Yuka ni Open Food Facts (ils notent un produit, ils ne comptent rien),
  * ni les montres et Apple Santé / Health : des outils cités dans le conseil.
  */
@@ -278,6 +279,17 @@ export const MOTIF_CONCURRENT_CALYRA = new RegExp(
       "micron",
       "nutrikado",
       String.raw`countr(?:\s+ia)?`,
+      // @ryqz.mp4 (manga_tok, 09/12) : sa slide de pub pousse « Journey » (« I use Journey to block
+      // distracting apps », avec la carte App Store « Journey: Screen Time Control »), « Upshift »
+      // (« Use the app Upshift… », « Use Upshift, the #1 productivity app ») ou son guide
+      // (« Get the guide → Link in bio », « Full guide in my bio »). « journey » seul est un mot
+      // courant (« my fitness journey ») : seulement après « use / using / try / with » ou
+      // devant « app » ou « : screen ».
+      String.raw`(?<=\b(?:use|using|used|try|with)\s+)journey`,
+      String.raw`journey(?:[\s-]?app|\s*:\s*screen)`,
+      String.raw`(?<=\b(?:use|using|used|try|app)\s+)upshift`,
+      String.raw`upshift[\s-]?app`,
+      String.raw`(?:get\s+the|full)\s+guide\b[^\n]*?\bbio`,
     ].map(motEntier),
   ].join("|"),
   "iu",

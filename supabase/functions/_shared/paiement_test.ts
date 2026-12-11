@@ -5,7 +5,11 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  avecJours,
   avecSemainesFixees,
+  estJalonJours,
+  nomJalonJours,
+  periodeJalonJours,
   semaineDe,
   centimes,
   dollarsUpwork,
@@ -296,4 +300,44 @@ Deno.test("21/11 : nom standard des milestones et doublement accepté après le 
   assertEquals(nomJalonSemaine("2026-11-23", 2), "Week 48 · 23/11–29/11 · 2 accounts");
   assertEquals(nomJalonComplement("2026-11-23"), "Week 48 · 23/11–29/11 · 2nd account top-up");
   assertEquals(semaineDuNom(nomJalonSemaine("2026-11-30", 2)), 49);
+});
+
+Deno.test("09/12 : Calyra sur MK : milestone « Days » au prorata, payé avec la 1re semaine, jamais pris pour une semaine", () => {
+  assertEquals(nomJalonJours("2026-12-06", "2026-12-13"), "Days 06–13/12");
+  assertEquals(nomJalonJours("2026-11-28", "2026-12-06"), "Days 28/11–06/12");
+  assert(estJalonJours("Days 06–13/12"));
+  assert(!estJalonJours("Week 51 · 14/12–20/12 · 1 account"));
+  assertEquals(semaineDuNom("Days 06–13/12"), null);
+  // Semaine payée : lundi 14/12 (Week 51), suivante 52. Days financé à côté de la Week 51.
+  const s = "2026-12-14";
+  const js = [
+    j("w51", nomJalonSemaine(s, 1), "Active", 1, 17),
+    j("d", "Days 06–13/12", "Active", 2, 20),
+  ];
+  const l = ligne({ tarif: 17, montant: 17, montant_calcule: 17, suivante_montant: 17, jours: { nom: "Days 06–13/12", montant: 20 } });
+  const base = planPaiement(l, js, s, R);
+  assertEquals(base.statut, "pret");
+  assertEquals(base.approuver?.jalon_id, "w51");
+  const p = avecJours(base, l.jours, R);
+  assertEquals(p.jours, { nom: "Days 06–13/12", montant: 20 });
+  assertEquals(p.total, base.total + 20);
+  // Rien ne part : les jours ne partent pas seuls.
+  const rien = planPaiement(ligne({ action: "rien", faits: 0, montant: 0 }), js, s, R);
+  assertEquals(avecJours(rien, l.jours, R), rien);
+  // Au-dessus du plafond par ligne : à vérifier, rien ne part.
+  const trop = avecJours(base, { nom: "Days 01–13/12", montant: 31 }, R);
+  assertEquals(trop.statut, "refuse");
+  assertEquals(trop.jours, undefined);
+  // Sans jours : le plan est inchangé.
+  assertEquals(avecJours(base, null, R), base);
+});
+
+Deno.test("09/12 : la période d'un « Days » lue dans son nom", () => {
+  assertEquals(periodeJalonJours("Days 04–13/12", "2026-12-09"), { debut: "2026-12-04", fin: "2026-12-13" });
+  assertEquals(periodeJalonJours("Days 21/11–13/12", "2026-12-09"), { debut: "2026-11-21", fin: "2026-12-13" });
+  assertEquals(periodeJalonJours("Days 28/12–03/01", "2026-12-20"), { debut: "2026-12-28", fin: "2027-01-03" });
+  assertEquals(periodeJalonJours("Days 28/12–03/01", "2027-01-05"), { debut: "2026-12-28", fin: "2027-01-03" });
+  assertEquals(periodeJalonJours(nomJalonJours("2026-12-16", "2026-12-20"), "2026-12-21"), { debut: "2026-12-16", fin: "2026-12-20" });
+  assertEquals(periodeJalonJours("Week 51 · 14/12–20/12 · 1 account", "2026-12-09"), null);
+  assertEquals(periodeJalonJours("Days 31/02–03/03", "2026-12-09"), null);
 });

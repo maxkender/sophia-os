@@ -19,6 +19,10 @@
     "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
     "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
     "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
-    "oeuvre": "NODE_USE_ENV_PROXY=1 node atelier/cli-oeuvre.ts"
+    "oeuvre": "NODE_USE_ENV_PROXY=1 node atelier/cli-oeuvre.ts",
+    "source": "NODE_USE_ENV_PROXY=1 node atelier/cli-source.ts",
+    "zones": "NODE_USE_ENV_PROXY=1 node atelier/cli-zones.ts",
+    "remake-rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-remake-rendu.ts",
+    "remake-livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-remake-livrer.ts"
   }
 }

@@ -106,7 +106,7 @@ describe("la phrase au posteur", () => {
     });
     const e = etatSemaine(c, LUNDI, "2026-10-31");
     expect(e.retard).toBe("exigences");
-    expect(phrasePosteur(e, { prenom: "Anna", handle: "a" })).toContain("follow at least 5 accounts (you have 3).");
+    expect(phrasePosteur(e, { prenom: "Anna", handle: "a" })).toContain("follow 5 accounts (you have 3).");
     expect(phrasePosteur(e, { prenom: "Anna", handle: "a" })).not.toContain("repost");
   });
 

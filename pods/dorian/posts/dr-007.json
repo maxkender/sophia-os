@@ -16,7 +16,17 @@
   "sv": "10/10-färdigheter att lära sig om du lätt blir uttråkad",
   "nl": "10/10 skills om te leren als je je snel verveelt",
   "hu": "10/10 készség, amit tanulj meg, ha hamar unatkozol",
-  "sr": "10/10 veštine za one kojima brzo dosadi"
+  "sr": "10/10 veštine za one kojima brzo dosadi",
+  "pl": "10/10 umiejętności do nauki, jeśli szybko się nudzisz",
+  "cs": "10/10 dovedností, které se naučit, když se rychle nudíš",
+  "sk": "10/10 zručností, ktoré sa naučiť, keď sa rýchlo nudíš",
+  "bg": "10/10 умения за учене, ако бързо ти доскучава",
+  "el": "10/10 δεξιότητες να μάθεις αν βαριέσαι εύκολα",
+  "fi": "10/10 taitoa opittavaksi, jos tylsistyt helposti",
+  "fr": "10/10 compétences à apprendre si tu t'ennuies vite",
+  "hr": "10/10 vještina za naučiti ako ti brzo dosadi",
+  "lt": "10/10 įgūdžių išmokti, jei greitai nuobodžiauji",
+  "lv": "10/10 prasmes, ko apgūt, ja tev ātri kļūst garlaicīgi"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -27,7 +37,17 @@
   "sv": "#färdigheter #lärande #självutveckling #nisch",
   "nl": "#skills #leren #zelfontwikkeling #niche",
   "hu": "#készségek #tanulás #önfejlesztés #niche",
-  "sr": "#veštine #samorazvoj #učenje #hobi"
+  "sr": "#veštine #samorazvoj #učenje #hobi",
+  "pl": "#umiejętności #rozwój #nauka #nisza",
+  "cs": "#dovednosti #seberozvoj #učení #nika",
+  "sk": "#zručnosti #sebarozvoj #učenie #nika",
+  "bg": "#умения #развитие #учене #знание",
+  "el": "#δεξιότητες #αυτοβελτίωση #γνώση #niche",
+  "fi": "#taidot #itsensäkehittäminen #tieto #niche",
+  "fr": "#compétences #developpementpersonnel #niche #culturegénérale",
+  "hr": "#vještine #samorazvoj #znanje #niša",
+  "lt": "#įgūdžiai #savitobulėjimas #žinios #nišinis",
+  "lv": "#prasmes #pašattīstība #zināšanas #niša"
  },
  "musique": {
   "titre": "nhạc nền - Gia Đình Huấn Hoa Hồng",
@@ -81,6 +101,56 @@
     "titre": "10/10 veštine za one kojima brzo dosadi",
     "image": "images/cerveau-13.jpg",
     "legende": "(talenat nije potreban)"
+   },
+   "pl": {
+    "titre": "10/10 umiejętności do nauki, jeśli szybko się nudzisz",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(talent niepotrzebny)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností, které se naučit, když se rychle nudíš",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(talent netřeba)"
+   },
+   "sk": {
+    "titre": "10/10 zručností, ktoré sa naučiť, keď sa rýchlo nudíš",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(talent netreba)"
+   },
+   "bg": {
+    "titre": "10/10 умения за учене, ако бързо ти доскучава",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(не трябва талант)"
+   },
+   "el": {
+    "titre": "10/10 δεξιότητες να μάθεις αν βαριέσαι εύκολα",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(δεν χρειάζεται ταλέντο)"
+   },
+   "fi": {
+    "titre": "10/10 taitoa opittavaksi, jos tylsistyt helposti",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(lahjakkuutta ei tarvita)"
+   },
+   "fr": {
+    "titre": "10/10 compétences à apprendre si tu t'ennuies vite",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(pas besoin de talent)"
+   },
+   "hr": {
+    "titre": "10/10 vještina za naučiti ako ti brzo dosadi",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(talent nije potreban)"
+   },
+   "lt": {
+    "titre": "10/10 įgūdžių išmokti, jei greitai nuobodžiauji",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(talento nereikia)"
+   },
+   "lv": {
+    "titre": "10/10 prasmes, ko apgūt, ja tev ātri kļūst garlaicīgi",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(talants nav vajadzīgs)"
    }
   },
   {
@@ -129,6 +199,56 @@
     "titre": "Žongliranje",
     "texte": "tri loptice, deset minuta dnevno. većina ljudi savlada osnovnu kaskadu za nekoliko dana, i to je najbolja pauza za mozak",
     "image": "images/jonglage.jpg"
+   },
+   "pl": {
+    "titre": "Żonglowanie",
+    "texte": "trzy piłki, dziesięć minut dziennie. większość ludzi opanowuje podstawową kaskadę w kilka dni, a to najlepsza przerwa, jaką może dostać twój mózg",
+    "image": "images/jonglage.jpg"
+   },
+   "cs": {
+    "titre": "Žonglování",
+    "texte": "tři míčky, deset minut denně. většina lidí zvládne základní kaskádu za pár dní a je to ta nejlepší pauza, jakou kdy tvůj mozek dostane",
+    "image": "images/jonglage.jpg"
+   },
+   "sk": {
+    "titre": "Žonglovanie",
+    "texte": "tri loptičky, desať minút denne. väčšina ľudí zvládne základnú kaskádu za pár dní a je to najlepšia pauza, akú kedy tvoj mozog dostane",
+    "image": "images/jonglage.jpg"
+   },
+   "bg": {
+    "titre": "Жонглиране",
+    "texte": "три топки, десет минути на ден. повечето хора овладяват основната каскада за няколко дни и това е най-добрата почивка за мозъка ти",
+    "image": "images/jonglage.jpg"
+   },
+   "el": {
+    "titre": "Ζογκλέρ",
+    "texte": "τρία μπαλάκια, δέκα λεπτά τη μέρα. οι περισσότεροι μαθαίνουν τον βασικό καταρράκτη μέσα σε λίγες μέρες, και είναι το καλύτερο διάλειμμα για τον εγκέφαλό σου",
+    "image": "images/jonglage.jpg"
+   },
+   "fi": {
+    "titre": "Jongleeraus",
+    "texte": "kolme palloa, kymmenen minuuttia päivässä. useimmat oppivat perusjongleerauksen muutamassa päivässä, ja se on paras tauko, jonka aivosi koskaan saavat",
+    "image": "images/jonglage.jpg"
+   },
+   "fr": {
+    "titre": "Le jonglage",
+    "texte": "trois balles, dix minutes par jour. la plupart des gens tiennent une cascade de base en quelques jours, et c'est la meilleure pause pour ton cerveau",
+    "image": "images/jonglage.jpg"
+   },
+   "hr": {
+    "titre": "Žongliranje",
+    "texte": "tri loptice, deset minuta dnevno. većina ljudi svlada osnovnu kaskadu za nekoliko dana, a to je najbolja pauza koju će ti mozak ikad dobiti",
+    "image": "images/jonglage.jpg"
+   },
+   "lt": {
+    "titre": "Žongliravimas",
+    "texte": "trys kamuoliukai, dešimt minučių per dieną. dauguma išmoksta bazinį kaskados triuką per kelias dienas, ir tai geriausia pertrauka tavo smegenims",
+    "image": "images/jonglage.jpg"
+   },
+   "lv": {
+    "titre": "Žonglēšana",
+    "texte": "trīs bumbiņas, desmit minūtes dienā. lielākā daļa apgūst pamata kaskādi dažās dienās, un tā ir labākā atpūta tavām smadzenēm",
+    "image": "images/jonglage.jpg"
    }
   },
   {
@@ -176,6 +296,56 @@
    "sr": {
     "titre": "Morzeova azbuka",
     "texte": "uči je po zvuku, ne po tačkama i crticama. sos je tri kratka, tri duga, tri kratka. kad je naučiš, čuješ je svuda",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "pl": {
+    "titre": "Alfabet Morse'a",
+    "texte": "ucz się go ze słuchu, nie z kropek i kresek. sos to trzy krótkie, trzy długie, trzy krótkie. kiedy go znasz, słyszysz go wszędzie",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "cs": {
+    "titre": "Morseovka",
+    "texte": "uč se ji podle zvuku, ne podle teček a čárek. sos jsou tři krátké, tři dlouhé, tři krátké. jakmile ji znáš, slyšíš ji všude",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "sk": {
+    "titre": "Morseovka",
+    "texte": "uč sa ju podľa zvuku, nie podľa bodiek a čiarok. sos sú tri krátke, tri dlhé, tri krátke. keď ju vieš, počuješ ju všade",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "bg": {
+    "titre": "Морзовата азбука",
+    "texte": "учи я на слух, не по точки и тирета. sos е три къси, три дълги, три къси. щом я научиш, я чуваш навсякъде",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "el": {
+    "titre": "Κώδικας μορς",
+    "texte": "μάθε τον από τον ήχο, όχι από τελείες και παύλες. το sos είναι τρία σύντομα, τρία μακριά, τρία σύντομα. μόλις τον μάθεις, τον ακούς παντού",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "fi": {
+    "titre": "Morseaakkoset",
+    "texte": "opettele ne korvalla, ei pisteinä ja viivoina. sos on kolme lyhyttä, kolme pitkää, kolme lyhyttä. kun osaat ne, kuulet ne kaikkialla",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "fr": {
+    "titre": "Le morse",
+    "texte": "apprends-le à l'oreille, pas avec des points et des traits. sos, c'est trois courts, trois longs, trois courts. une fois appris, tu l'entends partout",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "hr": {
+    "titre": "Morseov kod",
+    "texte": "uči ga po zvuku, ne po točkama i crticama. sos je tri kratka, tri duga, tri kratka. kad ga jednom naučiš, čuješ ga posvuda",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "lt": {
+    "titre": "Morzės abėcėlė",
+    "texte": "mokykis iš klausos, ne iš taškų ir brūkšnių. sos yra trys trumpi, trys ilgi, trys trumpi. kai išmoksti, girdi ją visur",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "lv": {
+    "titre": "Morzes ābece",
+    "texte": "mācies to pēc skaņas, nevis pēc punktiem un svītrām. sos ir trīs īsi, trīs gari, trīs īsi. kad to zini, dzirdi to visur",
     "image": "images/objets/manipulateur-morse.png"
    }
   },
@@ -226,6 +396,56 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. svaki dan nova tema, pa ti nikad ne dosadi",
     "telephone": "accueil"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało w głowie. codziennie nowy temat, więc nigdy się nie nudzisz",
+    "telephone": "accueil"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. každý den nové téma, takže se nikdy nenudíš",
+    "telephone": "accueil"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. každý deň nová téma, takže sa nikdy nenudíš",
+    "telephone": "accueil"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. всеки ден нова тема, така че никога не ти доскучава",
+    "telephone": "accueil"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. κάθε μέρα νέο θέμα, οπότε δεν βαριέσαι ποτέ",
+    "telephone": "accueil"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. joka päivä uusi aihe, joten et ikinä tylsisty",
+    "telephone": "accueil"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes, une leçon écrite par un vrai prof, puis un quiz pour que ça reste. un nouveau sujet chaque jour, donc tu ne t'ennuies jamais",
+    "telephone": "accueil"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. svaki dan nova tema, pa ti nikad ne dosadi",
+    "telephone": "accueil"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada testas, kad įsimintų. kasdien nauja tema, todėl niekada nenuobodu",
+    "telephone": "accueil"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, pēc tam tests, lai paliek atmiņā. katru dienu jauna tēma, tāpēc nekad nav garlaicīgi",
+    "telephone": "accueil"
    }
   },
   {
@@ -274,6 +494,56 @@
     "titre": "Računanje napamet",
     "texte": "počni s trikom za 11: saberi dve cifre i stavi zbir u sredinu. 34 × 11 = 374. onda nauči kvadrate do 25",
     "image": "images/heraclite-sphere.jpg"
+   },
+   "pl": {
+    "titre": "Liczenie w pamięci",
+    "texte": "zacznij od triku z 11: dodaj dwie cyfry i wstaw sumę w środek. 34 × 11 = 374. potem naucz się kwadratów do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "cs": {
+    "titre": "Počítání z hlavy",
+    "texte": "začni trikem s 11: sečti obě číslice a součet dej doprostřed. 34 × 11 = 374. pak se nauč druhé mocniny do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "sk": {
+    "titre": "Počítanie z hlavy",
+    "texte": "začni trikom s 11: sčítaj obe číslice a súčet daj doprostred. 34 × 11 = 374. potom sa nauč druhé mocniny do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "bg": {
+    "titre": "Смятане наум",
+    "texte": "започни с трика с 11: събери двете цифри и сложи сбора по средата. 34 × 11 = 374. после научи квадратите до 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "el": {
+    "titre": "Νοερές πράξεις",
+    "texte": "ξεκίνα με το κόλπο του 11: πρόσθεσε τα δύο ψηφία και βάλε το άθροισμα στη μέση. 34 × 11 = 374. μετά μάθε τα τετράγωνα ως το 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "fi": {
+    "titre": "Päässälasku",
+    "texte": "aloita 11:n tempulla: laske kaksi numeroa yhteen ja laita summa keskelle. 34 × 11 = 374. opettele sitten neliöt 25:een asti",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "fr": {
+    "titre": "Le calcul mental",
+    "texte": "commence par l'astuce du 11 : additionne les deux chiffres et mets la somme au milieu. 34 × 11 = 374. puis apprends les carrés jusqu'à 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "hr": {
+    "titre": "Računanje napamet",
+    "texte": "počni s trikom za 11: zbroji dvije znamenke i stavi zbroj u sredinu. 34 × 11 = 374. onda nauči kvadrate do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "lt": {
+    "titre": "Skaičiavimas mintyse",
+    "texte": "pradėk nuo 11 triuko: sudėk du skaitmenis ir sumą įrašyk per vidurį. 34 × 11 = 374. tada išmok kvadratus iki 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "lv": {
+    "titre": "Rēķināšana galvā",
+    "texte": "sāc ar 11 triku: saskaiti abus ciparus un summu ieliec vidū. 34 × 11 = 374. pēc tam iemācies kvadrātus līdz 25",
+    "image": "images/heraclite-sphere.jpg"
    }
   },
   {
@@ -321,6 +591,56 @@
    "sr": {
     "titre": "Kucanje bez gledanja",
     "texte": "ne gledaj u tastaturu. 15 minuta dnevno nekoliko nedelja i zauvek prestaješ da kucaš sa dva prsta",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "pl": {
+    "titre": "Pisanie bezwzrokowe",
+    "texte": "nigdy nie patrz na klawiaturę. 15 minut dziennie przez kilka tygodni i na zawsze przestaniesz pisać dwoma palcami",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "cs": {
+    "titre": "Psaní všemi deseti",
+    "texte": "nikdy se nedívej na klávesnici. 15 minut denně po pár týdnů a už nikdy nebudeš psát dvěma prsty",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "sk": {
+    "titre": "Písanie všetkými desiatimi",
+    "texte": "nikdy sa nepozeraj na klávesnicu. 15 minút denne počas pár týždňov a už nikdy nebudeš písať dvoma prstami",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "bg": {
+    "titre": "Писане без гледане",
+    "texte": "никога не гледай клавиатурата. 15 минути на ден за няколко седмици и завинаги спираш да пишеш с два пръста",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "el": {
+    "titre": "Τυφλό πληκτρολόγιο",
+    "texte": "μην κοιτάς ποτέ το πληκτρολόγιο. 15 λεπτά τη μέρα για λίγες εβδομάδες και σταματάς για πάντα να γράφεις με δύο δάχτυλα",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "fi": {
+    "titre": "Kymmensormijärjestelmä",
+    "texte": "älä ikinä katso näppäimistöä. 15 minuuttia päivässä muutaman viikon ajan, niin lopetat kahdella sormella näpyttelyn lopullisesti",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "fr": {
+    "titre": "La frappe à l'aveugle",
+    "texte": "ne regarde jamais le clavier. 15 minutes par jour pendant quelques semaines, et tu arrêtes pour toujours de taper à deux doigts",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "hr": {
+    "titre": "Tipkanje naslijepo",
+    "texte": "nikad ne gledaj tipkovnicu. 15 minuta dnevno nekoliko tjedana i zauvijek prestaješ tipkati s dva prsta",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "lt": {
+    "titre": "Aklasis spausdinimas",
+    "texte": "niekada nežiūrėk į klaviatūrą. 15 minučių per dieną kelias savaites, ir visam laikui nustosi spausdinti dviem pirštais",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "lv": {
+    "titre": "Aklā rakstīšana",
+    "texte": "nekad neskaties uz tastatūru. 15 minūtes dienā dažas nedēļas, un uz visiem laikiem beigsi rakstīt ar diviem pirkstiem",
     "image": "images/machine-ecrire-scene.jpg"
    }
   }

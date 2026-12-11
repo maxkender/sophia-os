@@ -1,0 +1,597 @@
+{
+  "id": "hl-065",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7689099516720532758",
+    "vues": 347900,
+    "publie_le": "2026-09-24",
+    "accroche": "CUTE TEXTS TO SEND HER BEFORE SHE SLEEPS"
+  },
+  "musique": {
+    "titre": "suara asli - mhmd_ilhm",
+    "url": "https://www.tiktok.com/music/suara-asli-mhmd_ilhm-7423640439712680709"
+  },
+  "notes": "Remake du post prouvé (347,9 k vues, 24/09). Même accroche, un texto par carte (le texto en titre, pourquoi il marche dessous). Carte Artura (4) : Van Gogh, The Flowering Orchard (The Met 436527), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Van Gogh a peint les vergers en fleurs d'Arles au printemps 1888. Routine du 08/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-verger.jpg": {
+      "musee": "The Met",
+      "id": "436527",
+      "titre": "The Flowering Orchard",
+      "artiste": "Vincent van Gogh",
+      "date": "1888",
+      "url": "https://www.metmuseum.org/art/collection/search/436527"
+    }
+  },
+  "titre": {
+    "en": "Cute texts to send her before she sleeps.",
+    "el": "Γλυκά μηνύματα να της στείλεις πριν κοιμηθεί.",
+    "es-419": "Mensajes lindos para mandarle antes de dormir.",
+    "it": "Messaggi dolci da mandarle prima che dorma.",
+    "hu": "Aranyos üzenetek elalvás előtt.",
+    "sr": "Slatke poruke pre nego što zaspi.",
+    "pt-BR": "Mensagens fofas pra mandar antes dela dormir.",
+    "sk": "Milé správy, ktoré jej pošleš pred spaním.",
+    "es": "Mensajes lindos para mandarle antes de dormir."
+  },
+  "legendes": {
+    "en": "#texting #goodnight #relationshipgoals #adviceformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "CUTE TEXTS TO\nSEND HER BEFORE\nSHE SLEEPS."
+      },
+      "el": {
+        "titre": "ΓΛΥΚΑ ΜΗΝΥΜΑΤΑ\nΝΑ ΤΗΣ ΣΤΕΙΛΕΙΣ\nΠΡΙΝ ΚΟΙΜΗΘΕΙ."
+      },
+      "es-419": {
+        "titre": "MENSAJES LINDOS\nPARA MANDARLE\nANTES DE DORMIR."
+      },
+      "it": {
+        "titre": "MESSAGGI DOLCI\nDA MANDARLE\nPRIMA CHE DORMA."
+      },
+      "hu": {
+        "titre": "ARANYOS\nÜZENETEK\nELALVÁS ELŐTT."
+      },
+      "sr": {
+        "titre": "SLATKE PORUKE\nPRE NEGO ŠTO\nZASPI."
+      },
+      "pt-BR": {
+        "titre": "MENSAGENS FOFAS\nPRA MANDAR\nANTES DELA\nDORMIR."
+      },
+      "sk": {
+        "titre": "MILÉ SPRÁVY,\nKTORÉ JEJ POŠLEŠ\nPRED SPANÍM."
+      },
+      "es": {
+        "titre": "MENSAJES LINDOS\nPARA MANDARLE\nANTES DE DORMIR."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "“Sleep well, trouble.”",
+        "paragraphes": [
+          "Short. Warm. A little playful.",
+          "**Less is more at night.**"
+        ]
+      },
+      "el": {
+        "titre": "«Καληνύχτα, μπελά μου.»",
+        "paragraphes": [
+          "Σύντομο. Ζεστό. Λίγο παιχνιδιάρικο.",
+          "**Το λίγο είναι πολύ τη νύχτα.**"
+        ]
+      },
+      "es-419": {
+        "titre": "“Que descanses, problema.”",
+        "paragraphes": [
+          "Corto. Cálido. Un poco juguetón.",
+          "**De noche, menos es más.**"
+        ]
+      },
+      "it": {
+        "titre": "“Dormi bene, guaio.”",
+        "paragraphes": [
+          "Breve. Caldo. Un po' giocoso.",
+          "**Di notte, meno è meglio.**"
+        ]
+      },
+      "hu": {
+        "titre": "„Aludj jól, bajkeverő.”",
+        "paragraphes": [
+          "Rövid. Meleg. Kicsit játékos.",
+          "**Este a kevesebb több.**"
+        ]
+      },
+      "sr": {
+        "titre": "„Lepo spavaj, nevaljalice.”",
+        "paragraphes": [
+          "Kratko. Toplo. Malo razigrano.",
+          "**Noću je manje više.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "“Dorme bem, encrenca.”",
+        "paragraphes": [
+          "Curto. Carinhoso. Um pouco brincalhão.",
+          "**À noite, menos é mais.**"
+        ]
+      },
+      "sk": {
+        "titre": "„Dobrú noc, problém.“",
+        "paragraphes": [
+          "Krátke. Vrúcne. Trochu hravé.",
+          "**V noci platí: menej je viac.**"
+        ]
+      },
+      "es": {
+        "titre": "“Que descanses, problema.”",
+        "paragraphes": [
+          "Corto. Cálido. Un poco juguetón.",
+          "**De noche, menos es más.**"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "“Today was better with you.”",
+        "paragraphes": [
+          "Only if you saw her.\nHonest, not a line."
+        ]
+      },
+      "el": {
+        "titre": "«Η μέρα ήταν καλύτερη μαζί σου.»",
+        "paragraphes": [
+          "Μόνο αν την είδες. Ειλικρινές, όχι ατάκα."
+        ]
+      },
+      "es-419": {
+        "titre": "“Hoy fue mejor contigo.”",
+        "paragraphes": [
+          "Solo si la viste. Honesto, no una frase hecha."
+        ]
+      },
+      "it": {
+        "titre": "“Oggi è stato meglio con te.”",
+        "paragraphes": [
+          "Solo se l'hai vista. Sincero, non una frase fatta."
+        ]
+      },
+      "hu": {
+        "titre": "„Veled jobb volt a mai nap.”",
+        "paragraphes": [
+          "Csak ha találkoztatok. Őszinte, nem duma."
+        ]
+      },
+      "sr": {
+        "titre": "„Danas je bilo lepše s tobom.”",
+        "paragraphes": [
+          "Samo ako ste se videli. Iskreno, ne fraza."
+        ]
+      },
+      "pt-BR": {
+        "titre": "“Hoje foi melhor com você.”",
+        "paragraphes": [
+          "Só se vocês se viram. Sincero, não cantada."
+        ]
+      },
+      "sk": {
+        "titre": "„Dnes to bolo s tebou lepšie.“",
+        "paragraphes": [
+          "Len ak ste sa videli. Úprimne, nie fráza."
+        ]
+      },
+      "es": {
+        "titre": "“Hoy ha sido mejor contigo.”",
+        "paragraphes": [
+          "Solo si la has visto. Honesto, no una frase hecha."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "“Tell me about tomorrow.”",
+        "paragraphes": [
+          "You care about her life,\nnot just her attention.",
+          "**Interest is attractive.**"
+        ]
+      },
+      "el": {
+        "titre": "«Πες μου για αύριο.»",
+        "paragraphes": [
+          "Σε νοιάζει η ζωή της, όχι μόνο η προσοχή της.",
+          "**Το ενδιαφέρον είναι ελκυστικό.**"
+        ]
+      },
+      "es-419": {
+        "titre": "“Cuéntame de mañana.”",
+        "paragraphes": [
+          "Te importa su vida, no solo su atención.",
+          "**El interés atrae.**"
+        ]
+      },
+      "it": {
+        "titre": "“Raccontami di domani.”",
+        "paragraphes": [
+          "Ti interessa la sua vita, non solo la sua attenzione.",
+          "**L'interesse attrae.**"
+        ]
+      },
+      "hu": {
+        "titre": "„Mesélj a holnapról.”",
+        "paragraphes": [
+          "Az élete érdekel, nem csak a figyelme.",
+          "**Az érdeklődés vonzó.**"
+        ]
+      },
+      "sr": {
+        "titre": "„Pričaj mi o sutra.”",
+        "paragraphes": [
+          "Stalo ti je do njenog života, ne samo pažnje.",
+          "**Interesovanje privlači.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "“Me conta de amanhã.”",
+        "paragraphes": [
+          "Você liga pra vida dela, não só pra atenção.",
+          "**Interesse atrai.**"
+        ]
+      },
+      "sk": {
+        "titre": "„Povedz mi o zajtrajšku.“",
+        "paragraphes": [
+          "Zaujíma ťa jej život, nie len jej pozornosť.",
+          "**Záujem je príťažlivý.**"
+        ]
+      },
+      "es": {
+        "titre": "“Cuéntame de mañana.”",
+        "paragraphes": [
+          "Te importa su vida, no solo su atención.",
+          "**El interés atrae.**"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-verger.jpg",
+      "en": {
+        "titre": "“Saw this and thought of you.”",
+        "avant": [
+          "Van Gogh painted orchards in bloom\nin Arles, spring 1888.\nSend her one."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "«Το είδα και σε σκέφτηκα.»",
+        "avant": [
+          "Ο Βαν Γκογκ ζωγράφισε ανθισμένους οπωρώνες στην Αρλ, την άνοιξη του 1888. Στείλε της έναν."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "“Vi esto y pensé en ti.”",
+        "avant": [
+          "Van Gogh pintó huertos en flor en Arlés, en la primavera de 1888. Mándale uno."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "“Ho visto questo e ho pensato a te.”",
+        "avant": [
+          "Van Gogh dipinse frutteti in fiore ad Arles, nella primavera del 1888. Mandagliene uno."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "„Ezt láttam, és rád gondoltam.”",
+        "avant": [
+          "Van Gogh virágzó gyümölcsösöket festett Arles-ban, 1888 tavaszán. Küldj neki egyet."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "„Video sam ovo i setio se tebe.”",
+        "avant": [
+          "Van Gog je u proleće 1888. u Arlu slikao voćnjake u cvatu. Pošalji joj jedan."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "“Vi isso e lembrei de você.”",
+        "avant": [
+          "Van Gogh pintou pomares em flor em Arles, na primavera de 1888. Mande um pra ela."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "„Videl som toto a spomenul si na teba.“",
+        "avant": [
+          "Van Gogh maľoval rozkvitnuté sady v Arles na jar 1888. Pošli jej jeden."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "“He visto esto y he pensado en ti.”",
+        "avant": [
+          "Van Gogh pintó huertos en flor en Arlés, en la primavera de 1888. Mándale uno."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "“Night. Thinking of you.”",
+        "paragraphes": [
+          "No emoji storm. No follow-up.\nSend it and put the phone down.",
+          "**Calm is attractive.**"
+        ]
+      },
+      "el": {
+        "titre": "«Καληνύχτα. Σε σκέφτομαι.»",
+        "paragraphes": [
+          "Χωρίς βροχή από emoji. Χωρίς συνέχεια. Στείλ' το και άσε το κινητό.",
+          "**Η ηρεμία είναι ελκυστική.**"
+        ]
+      },
+      "es-419": {
+        "titre": "“Buenas noches. Pienso en ti.”",
+        "paragraphes": [
+          "Sin lluvia de emojis. Sin otra pregunta. Mándalo y suelta el celular.",
+          "**La calma atrae.**"
+        ]
+      },
+      "it": {
+        "titre": "“Notte. Ti penso.”",
+        "paragraphes": [
+          "Niente pioggia di emoji. Niente seguito. Mandalo e posa il telefono.",
+          "**La calma attrae.**"
+        ]
+      },
+      "hu": {
+        "titre": "„Jó éjt. Rád gondolok.”",
+        "paragraphes": [
+          "Nincs emojiözön. Nincs folytatás. Küldd el, és tedd le a telefont.",
+          "**A nyugalom vonzó.**"
+        ]
+      },
+      "sr": {
+        "titre": "„Laku noć. Mislim na tebe.”",
+        "paragraphes": [
+          "Bez bujice emodžija. Bez dodatnog pitanja. Pošalji i ostavi telefon.",
+          "**Mir privlači.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "“Boa noite. Pensando em você.”",
+        "paragraphes": [
+          "Sem chuva de emoji. Sem pergunta depois. Manda e larga o celular.",
+          "**Calma atrai.**"
+        ]
+      },
+      "sk": {
+        "titre": "„Dobrú noc. Myslím na teba.“",
+        "paragraphes": [
+          "Žiadna smršť emoji. Žiadna ďalšia otázka. Pošli to a polož mobil.",
+          "**Pokoj je príťažlivý.**"
+        ]
+      },
+      "es": {
+        "titre": "“Buenas noches. Pienso en ti.”",
+        "paragraphes": [
+          "Sin lluvia de emojis. Sin otra pregunta. Mándalo y suelta el móvil.",
+          "**La calma atrae.**"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "“Proud of you today.”",
+        "paragraphes": [
+          "Only after a big or hard day.",
+          "**Support is attractive too.**"
+        ]
+      },
+      "el": {
+        "titre": "«Είμαι περήφανος για σένα σήμερα.»",
+        "paragraphes": [
+          "Μόνο μετά από μια μεγάλη ή δύσκολη μέρα.",
+          "**Και η στήριξη είναι ελκυστική.**"
+        ]
+      },
+      "es-419": {
+        "titre": "“Hoy estoy orgulloso de ti.”",
+        "paragraphes": [
+          "Solo después de un día importante o difícil.",
+          "**Apoyar también atrae.**"
+        ]
+      },
+      "it": {
+        "titre": "“Oggi sono fiero di te.”",
+        "paragraphes": [
+          "Solo dopo una giornata importante o difficile.",
+          "**Anche il sostegno attrae.**"
+        ]
+      },
+      "hu": {
+        "titre": "„Ma büszke vagyok rád.”",
+        "paragraphes": [
+          "Csak egy fontos vagy nehéz nap után.",
+          "**A támogatás is vonzó.**"
+        ]
+      },
+      "sr": {
+        "titre": "„Danas sam ponosan na tebe.”",
+        "paragraphes": [
+          "Samo posle velikog ili teškog dana.",
+          "**I podrška privlači.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "“Tenho orgulho de você hoje.”",
+        "paragraphes": [
+          "Só depois de um dia grande ou difícil.",
+          "**Apoio também atrai.**"
+        ]
+      },
+      "sk": {
+        "titre": "„Dnes som na teba hrdý.“",
+        "paragraphes": [
+          "Len po veľkom alebo ťažkom dni.",
+          "**Aj podpora je príťažlivá.**"
+        ]
+      },
+      "es": {
+        "titre": "“Hoy estoy orgulloso de ti.”",
+        "paragraphes": [
+          "Solo después de un día importante o difícil.",
+          "**Apoyar también atrae.**"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Night texts aren't for starting\nconversations. They're for\nending them well.",
+          "**The last text she reads**\n**is the one she remembers.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Τα βραδινά μηνύματα δεν ξεκινούν κουβέντες. Τις κλείνουν όμορφα.",
+          "**Το τελευταίο μήνυμα που διαβάζει είναι αυτό που θυμάται.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Los mensajes de la noche no son para empezar conversaciones. Son para cerrarlas bien.",
+          "**El último mensaje que lee es el que recuerda.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "I messaggi della sera non servono a iniziare conversazioni. Servono a chiuderle bene.",
+          "**L'ultimo messaggio che legge è quello che ricorda.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Az esti üzenetek nem beszélgetést kezdenek. Szépen lezárják.",
+          "**Az utolsó üzenetre emlékszik.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Noćne poruke nisu za početak razgovora. One ga lepo završavaju.",
+          "**Poslednje poruke koju pročita se seća.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Mensagem de noite não é pra começar conversa. É pra terminar bem.",
+          "**A última mensagem que ela lê é a que ela lembra.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Večerné správy nie sú na začatie rozhovoru. Sú na jeho pekné ukončenie.",
+          "**Poslednú správu, ktorú si prečíta, si zapamätá.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Los mensajes de la noche no son para empezar conversaciones. Son para cerrarlas bien.",
+          "**El último mensaje que lee es el que recuerda.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

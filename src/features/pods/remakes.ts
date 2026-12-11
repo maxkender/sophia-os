@@ -1,6 +1,8 @@
 // Les remakes d'abord (0986), dits en clair : l'état d'un podz, ses posts prouvés à refaire, son besoin du jour.
 import { useQuery } from "@tanstack/react-query";
 
+import { lireRemakesLabels } from "@/features/moteur/labels/pageLabel";
+
 import { listerRemakes, type EtatRemakes, type RemakesPod } from "./api";
 
 /** Le ton d'une étiquette de remakes : la couleur accompagne toujours le texte, jamais seule. */
@@ -56,4 +58,14 @@ export function besoinDuJour(
  */
 export function useRemakes() {
   return useQuery({ queryKey: ["pods", "remakes"], queryFn: () => listerRemakes(), staleTime: 60_000, retry: false });
+}
+
+/**
+ * 1017 (Adrien, 08/12) : les podz « à agir », qui n'ont plus assez de remakes à faire ni de gagnants à décliner
+ * (`labels_remakes`, la même lecture que la page des labels). Par podz : sa raison, la phrase de l'OS. Sans la
+ * fonction, ou pour un non-admin, rien.
+ */
+export function useAAgir() {
+  const q = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
+  return new Map((q.data ?? []).filter((r) => r.aAgir).map((r) => [r.pod, r.aAgirRaison ?? ""]));
 }

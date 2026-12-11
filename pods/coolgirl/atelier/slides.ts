@@ -42,7 +42,7 @@ const STYLE: Record<"titre" | "texte" | "legende", Style> = {
   legende: { police: POLICE.legende, taille: 36, espace: 0, pas: 1.33, min: 0.7, lignes: 5 },
 };
 
-export type Effacement = "masque" | "rangs" | "lignes" | [number, number];
+export type Effacement = "masque" | "rangs" | "lignes" | "rien" | [number, number];
 export type Zone = {
   id: string;
   type: "carte" | "carteC" | "titre" | "texte" | "legende" | "artura" | "masque" | "image" | "efface" | "flou";
@@ -65,12 +65,18 @@ export type Zone = {
   aligne?: "gauche";
   /** `legende` : en Open Sans Bold Italic (ses catégories « cultural hobbies »). */
   italique?: boolean;
+  /** Son contour sombre autour des lettres (« 8 psychology concepts », cg-013) : l'épaisseur du trait en px. */
+  contour?: number;
+  /** Son texte barré (« Change the way you talk », cg-017) : un trait blanc à mi-hauteur des minuscules. */
+  barre?: boolean;
+  /** Une autre de ses polices (cg-014) : `spartan`, `nunito` ou `caslon` (atelier/polices.ts). */
+  police?: "spartan" | "nunito" | "caslon" | "oran" | "quest" | "corm" | "cormi";
   /** `titre` : en Playfair Display Bold (ses titres en gras). */
   gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
   src?: string;
 };
-export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
+export type Slide = { image: string; fond?: string; zones: Zone[]; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number; banque?: string };
 export type Post = {
   id: string;
@@ -520,7 +526,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
-  ctx.drawImage(src, 0, 0);
+  // `fond` : sa slide, ses textes déjà retirés par `npm run fond` (reconstruction FSR d'OpenCV, sans IA) ;
+  // les zones de texte n'effacent alors plus rien, elles écrivent seulement.
+  const fond = typeof s.fond === "string" ? await image(s.fond) : null;
+  ctx.drawImage(fond ?? src, 0, 0);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
     const [x, y, l, h] = z.box;
@@ -565,14 +574,16 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-    if (methode === "masque") retoucher(ctx, z.box, z.seuil);
+    if ((fond && !z.efface) || methode === "rien") {
+      // déjà effacée sur le fond, ou `efface: "rien"` (une zone qui écrit seulement ; des zones `masque` serrées effacent son texte)
+    } else if (methode === "masque") retoucher(ctx, z.box, z.seuil);
     else if (methode === "rangs") rangs(ctx, z.box);
     else if (methode === "lignes") lignes(ctx, z.box);
     else rapiecer(ctx, src, z.box, methode);
     if (z.type === "masque" || z.type === "efface") continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.italique && z.type === "legende" ? { police: POLICE.legendeItalique } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}) };
+    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.italique && z.type === "legende" ? { police: POLICE.legendeItalique } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.police ? { police: POLICE[z.police] } : {}) };
     const lm = Math.min(L - 40, z.largeur ?? l);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, lm, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
@@ -587,11 +598,22 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.shadowOffsetY = 1;
       ctx.fillStyle = "#FFFFFF";
       const gauche = z.aligne === "gauche" ? x + (l - lm) / 2 : x + (l - w) / 2;
-      ctx.fillText(ln, Math.max(20, Math.min(L - 20 - w, gauche)), base0 + i * pasL);
+      const gx = Math.max(20, Math.min(L - 20 - w, gauche));
+      if (z.contour) {
+        ctx.save();
+        ctx.shadowColor = "transparent";
+        ctx.strokeStyle = "rgba(20,20,20,0.9)";
+        ctx.lineWidth = z.contour * 2;
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, gx, base0 + i * pasL);
+        ctx.restore();
+      }
+      ctx.fillText(ln, gx, base0 + i * pasL);
+      if (z.barre) ctx.fillRect(gx - r.taille * 0.03, base0 + i * pasL - r.taille * 0.3, w + r.taille * 0.06, Math.max(2, r.taille * 0.055));
       ctx.restore();
     }
     ctx.letterSpacing = "0px";
   }
-  // Qualité 84 : 7 langues × 8 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 84));
+  // Qualité 84 (QUALITE_JPEG=76 pour un post de 14 slides, cg-010) : 7 langues × 8 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE_JPEG ?? 84)));
 }

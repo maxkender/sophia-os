@@ -1,0 +1,296 @@
+{
+  "source_id": "lo-011",
+  "compte": "thatgirlvaultco",
+  "remake_de": "https://www.tiktok.com/@thatgirlvaultco/photo/7709636294682381575",
+  "source": {
+    "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7709636294682381575",
+    "vues": 14300,
+    "publie_le": "2026-11-18",
+    "accroche": "healthy drinks to add to your daily routine"
+  },
+  "type_bleo": "full_test",
+  "titre": "healthy drinks to add to your daily routine 🍋\n\n#healthyfood #healthydrinks #smoothie #wellness #hydration",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-6933365127787382785",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @thatgirlvaultco « healthy drinks to add to your daily routine » : deux boissons par slide, chacune son nom et une phrase « Classique » de TikTok. Images PROPRES sans IA. Couverture : sa photo du haut (un comptoir de jus de marque) remplacée sur les deux rendus par la banque (kiwis), sa photo du milieu (une femme, son texte) sur l'image propre (bol fraises-kiwi). Slide 6 : sa photo du bas (eau de coco et tisane de marque) remplacée par la banque (smoothies). Notre texte : seulement le nom des boissons, sans ses phrases de santé (« help prevent UTIs »). Slide 7, la DERNIÈRE : la slide Calyra (slide_app). Ses slides 2 et 3 ne sont pas reprises : la retouche laissait des restes de lettres. Sa slide 6 : ses deux photos remplacées sur l'image propre (le texte du kéfir ne se recalait pas ; la photo du bas portait des marques).",
+  "images": {
+    "images/source/7709636294682381575/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7709636294682381575",
+      "slide": 1
+    },
+    "images/source/7709636294682381575/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7709636294682381575",
+      "slide": 4
+    },
+    "images/source/7709636294682381575/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7709636294682381575",
+      "slide": 5
+    },
+    "images/source/7709636294682381575/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7709636294682381575",
+      "slide": 6
+    },
+    "images/banque/kiwis.jpg": {
+      "source": "banque",
+      "banque": "1ba3c9c0-842e-4864-bcd5-fd9969777dca"
+    },
+    "images/banque/bol-fraises-kiwi.jpg": {
+      "source": "banque",
+      "banque": "30a522d5-d3f4-489f-90bb-ba1f859913e3"
+    },
+    "images/banque/smoothies-trois.jpg": {
+      "source": "banque",
+      "banque": "b2e2f80b-a747-45ba-90c5-ee8742d54630"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    },
+    "images/banque/smoothie-banane.jpg": {
+      "source": "banque",
+      "banque": "4b9cbc71-0315-4d56-8bba-77833994752f"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7709636294682381575/1.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            640
+          ],
+          "src": "images/banque/kiwis.jpg"
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            640,
+            1080,
+            640
+          ],
+          "src": "images/banque/bol-fraises-kiwi.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "healthy drinks to add to your daily routine",
+      "legende_banque": "collage of three photos: a white bowl of sliced kiwi, a white bowl of strawberries and kiwi, a cutting board with grapefruit, apple and kiwi pieces",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-011/1.jpg",
+      "media_id": "9d17f29e-c63d-4750-b8ac-c2165532dcae"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7709636294682381575/4.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            352,
+            548,
+            376,
+            104
+          ],
+          "ancien": "carrot juice"
+        },
+        {
+          "id": "as",
+          "type": "tiktok",
+          "box": [
+            184,
+            700,
+            712,
+            72
+          ],
+          "ancien": "supports immune function + healthy vision"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            288,
+            1004,
+            504,
+            104
+          ],
+          "ancien": "green smoothie"
+        },
+        {
+          "id": "bs1",
+          "type": "tiktok",
+          "box": [
+            96,
+            1108,
+            896,
+            60
+          ],
+          "ancien": "spinach provides vitamin k + good way to add veggies"
+        },
+        {
+          "id": "bs2",
+          "type": "tiktok",
+          "box": [
+            424,
+            1152,
+            232,
+            68
+          ],
+          "ancien": "to your diet"
+        }
+      ],
+      "texte_overlay": "carrot juice\ngreen smoothie",
+      "legende_banque": "two glasses of carrot juice with glass straws above a glass of green smoothie on a coaster",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-011/2.jpg",
+      "media_id": "ad2a74ca-090f-427e-a75d-1a917644b58e"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7709636294682381575/5.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            336,
+            316,
+            408,
+            104
+          ],
+          "ancien": "orange juice"
+        },
+        {
+          "id": "as",
+          "type": "tiktok",
+          "box": [
+            96,
+            444,
+            888,
+            72
+          ],
+          "ancien": "helps body absorb iron + excellent source of vitamin c"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            296,
+            1268,
+            472,
+            96
+          ],
+          "ancien": "cranberry juice"
+        },
+        {
+          "id": "bs",
+          "type": "tiktok",
+          "box": [
+            192,
+            1372,
+            696,
+            72
+          ],
+          "ancien": "help prevent UTIs + contains antioxidants"
+        }
+      ],
+      "texte_overlay": "orange juice\ncranberry juice",
+      "legende_banque": "a glass of orange juice above a glass of cranberry juice with ice",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-011/3.jpg",
+      "media_id": "4569c665-1817-40d6-9d3d-350bcd8662db"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7709636294682381575/6.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            960
+          ],
+          "src": "images/banque/smoothie-banane.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/smoothies-trois.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "banana smoothie\nfruit smoothies",
+      "legende_banque": "a blender cup with a chocolate banana smoothie topped with banana slices and seeds above three glasses of mango, green and berry smoothies",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-011/4.jpg",
+      "media_id": "952cacb9-6bb6-4124-bf57-8a4e217c8395"
+    },
+    {
+      "position": 5,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: know what's in your meals too",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-011/5.jpg",
+      "media_id": "7d9002a2-2acb-47f9-aef3-6c09ad9e2f63"
+    }
+  ]
+}

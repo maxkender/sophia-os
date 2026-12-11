@@ -1,0 +1,720 @@
+{
+  "id": "ch-041",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "700c09f9-9b43-4f24-a4d0-9701945f96d5",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706258701463653664",
+    "vues": 254300,
+    "publie_le": "2026-11-09",
+    "accroche": "cómo dejar de PROCRASTINAR (de verdad)"
+  },
+  "titre": {
+    "es": "cómo recuperar tu energía (de verdad)",
+    "fr": "comment retrouver ton énergie (pour de vrai)",
+    "it": "come ritrovare la tua energia (sul serio)",
+    "pt-BR": "como recuperar sua energia (de verdade)",
+    "de": "so holst du dir deine energie (wirklich zurück)",
+    "ro": "cum să-ți recapeți energia (pe bune)",
+    "hu": "hogyan szerezd vissza az energiád (igazán)",
+    "en": "how to get your energy (back, for real)",
+    "pl": "jak odzyskać energię (naprawdę)",
+    "cs": "jak získat zpět energii (doopravdy)",
+    "sr": "kako da povratiš energiju (zaista)",
+    "tr": "enerjini nasıl toparlarsın (gerçekten)",
+    "es-419": "cómo recuperar tu energía (de verdad)"
+  },
+  "legendes": {
+    "es": "#energia #descanso #habitos #productividad #bienestar",
+    "fr": "#energie #repos #habitudes #productivite #bienetre",
+    "it": "#energia #riposo #abitudini #produttivita #benessere",
+    "pt-BR": "#energia #descanso #habitos #produtividade #bemestar",
+    "de": "#energie #erholung #gewohnheiten #produktivitaet #wohlbefinden",
+    "ro": "#energie #odihna #obiceiuri #productivitate #bunastare",
+    "hu": "#energia #pihenes #szokasok #produktivitas #jollet",
+    "en": "#energy #rest #habits #productivity #wellbeing",
+    "pl": "#energia #odpoczynek #nawyki #produktywnosc #samopoczucie",
+    "cs": "#energie #odpocinek #navyky #produktivita #pohoda",
+    "sr": "#energija #odmor #navike #produktivnost #dobrobit",
+    "tr": "#enerji #dinlenme #aliskanliklar #verimlilik #iyilik",
+    "es-419": "#energia #descanso #habitos #productividad #bienestar"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7010138448015280901"
+  },
+  "notes": "Déclinaison G2 de ch-016 (boîte du 09/12 : famille gagnante, « cómo recargar tu energía (según la neurociencia) », 5,3 k vues en pt-BR chez @nicole.aprende860) : même promesse (retrouver de l'énergie), autres mots (« recuperar » au lieu de « recargar », « de verdad » au lieu de « según la neurociencia ») ; tout le reste change (autres points, faits, images, musique, cta). Faits vérifiés : Albulescu, Rusu, Hintze et al. (2022, PLOS ONE) : méta-analyse de 22 études sur les micro-pauses (10 minutes ou moins), elles augmentent la vigueur et réduisent la fatigue ; Ryan, Weinstein, Bernstein, Brown, Mistretta et Gagné (2010, Journal of Environmental Psychology, université de Rochester) : être dehors, surtout dans la nature, augmente la vitalité ressentie, une vingtaine de minutes suffisent ; Thayer (1987, Journal of Personality and Social Psychology, California State University Long Beach) : une marche rapide de 10 minutes donne plus d'énergie qu'un snack sucré, jusqu'à deux heures, le sucre donnant un pic court puis plus de fatigue. Rien de médical. Angle de placement (angles.json, 02/12, appliqué dès aujourd'hui) : « une petite chose finie (un court cours) comme première victoire de la journée », « the Sophia app » traduit. Slide Sophia (4) : LOGO, cta A. Images : 11 Seedream (IRM, silhouettes, objets) et 4 de la banque ; la slide Sophia sans personne (un carnet fermé).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s41-irm.jpg"
+        },
+        {
+          "image": "images/photos/s41-zapatillas.jpg"
+        },
+        {
+          "image": "images/photos/s41-bateria.jpg"
+        },
+        {
+          "image": "images/photos/s17-irm.jpg"
+        },
+        {
+          "image": "images/photos/s41-amanecer.jpg"
+        },
+        {
+          "image": "images/photos/s14-coupes.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo recuperar tu",
+        "mot": "ENERGÍA",
+        "note": "(de verdad)"
+      },
+      "fr": {
+        "haut": "comment retrouver ton",
+        "mot": "ÉNERGIE",
+        "note": "(pour de vrai)"
+      },
+      "it": {
+        "haut": "come ritrovare la tua",
+        "mot": "ENERGIA",
+        "note": "(sul serio)"
+      },
+      "pt-BR": {
+        "haut": "como recuperar sua",
+        "mot": "ENERGIA",
+        "note": "(de verdade)"
+      },
+      "de": {
+        "haut": "so holst du dir deine",
+        "mot": "ENERGIE",
+        "note": "(wirklich zurück)"
+      },
+      "ro": {
+        "haut": "cum să-ți recapeți",
+        "mot": "ENERGIA",
+        "note": "(pe bune)"
+      },
+      "hu": {
+        "haut": "hogyan szerezd vissza az",
+        "mot": "ENERGIÁD",
+        "note": "(igazán)"
+      },
+      "en": {
+        "haut": "how to get your",
+        "mot": "ENERGY",
+        "note": "(back, for real)"
+      },
+      "pl": {
+        "haut": "jak odzyskać",
+        "mot": "ENERGIĘ",
+        "note": "(naprawdę)"
+      },
+      "cs": {
+        "haut": "jak získat zpět",
+        "mot": "ENERGII",
+        "note": "(doopravdy)"
+      },
+      "sr": {
+        "haut": "kako da povratiš",
+        "mot": "ENERGIJU",
+        "note": "(zaista)"
+      },
+      "tr": {
+        "haut": "enerjini nasıl",
+        "mot": "TOPARLARSIN",
+        "note": "(gerçekten)"
+      },
+      "es-419": {
+        "haut": "cómo recuperar tu",
+        "mot": "ENERGÍA",
+        "note": "(de verdad)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s41-taza.jpg"
+        },
+        {
+          "image": "images/photos/s41-estirar.jpg"
+        }
+      ],
+      "es": {
+        "titre": "una pausa corta basta.",
+        "paragraphes": [
+          "crees que necesitas **una hora libre** para recuperarte. no hace falta.",
+          "un análisis de **22 estudios** encontró que las pausas de **diez minutos o menos** durante el trabajo aumentan **el vigor** y reducen **el cansancio**.",
+          "no esperes a estar agotado: **para antes**."
+        ]
+      },
+      "fr": {
+        "titre": "une pause suffit.",
+        "paragraphes": [
+          "tu crois qu'il te faut **une heure libre** pour récupérer. pas besoin.",
+          "une analyse de **22 études** a montré que les pauses de **dix minutes ou moins** au travail augmentent **la vigueur** et réduisent **la fatigue**.",
+          "n'attends pas d'être épuisé: **arrête-toi avant**."
+        ]
+      },
+      "it": {
+        "titre": "basta una pausa.",
+        "paragraphes": [
+          "pensi che ti serva **un'ora libera** per recuperare. non serve.",
+          "un'analisi di **22 studi** ha visto che le pause di **dieci minuti o meno** durante il lavoro aumentano **il vigore** e riducono **la stanchezza**.",
+          "non aspettare di essere esausto: **fermati prima**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pausa curta basta.",
+        "paragraphes": [
+          "você acha que precisa de **uma hora livre** pra se recuperar. não precisa.",
+          "uma análise de **22 estudos** mostrou que pausas de **dez minutos ou menos** no trabalho aumentam **o vigor** e reduzem **o cansaço**.",
+          "não espera ficar exausto: **para antes**."
+        ]
+      },
+      "de": {
+        "titre": "eine pause reicht.",
+        "paragraphes": [
+          "du glaubst, du brauchst **eine freie stunde**, um dich zu erholen. brauchst du nicht.",
+          "eine auswertung von **22 studien** zeigte: pausen von **zehn minuten oder weniger** bei der arbeit steigern **die vitalität** und senken **die müdigkeit**.",
+          "warte nicht, bis du erschöpft bist: **mach früher pause**."
+        ]
+      },
+      "ro": {
+        "titre": "ajunge o pauză scurtă.",
+        "paragraphes": [
+          "crezi că ai nevoie de **o oră liberă** ca să te refaci. nu e nevoie.",
+          "o analiză a **22 de studii** a arătat că pauzele de **zece minute sau mai puțin** la muncă cresc **vigoarea** și scad **oboseala**.",
+          "nu aștepta să fii epuizat: **oprește-te mai devreme**."
+        ]
+      },
+      "hu": {
+        "titre": "elég egy rövid szünet.",
+        "paragraphes": [
+          "azt hiszed, **egy szabad óra** kell a regenerálódáshoz. nem kell.",
+          "**22 kutatás** elemzése szerint a munka közbeni **tíz perces vagy rövidebb** szünetek növelik **az életerőt** és csökkentik **a fáradtságot**.",
+          "ne várd meg, míg kimerülsz: **állj meg korábban**."
+        ]
+      },
+      "en": {
+        "titre": "short breaks work.",
+        "paragraphes": [
+          "you think you need **a free hour** to recover. you don't.",
+          "an analysis of **22 studies** found that breaks of **ten minutes or less** during work raise **vigor** and lower **fatigue**.",
+          "don't wait until you're exhausted: **stop earlier**."
+        ]
+      },
+      "pl": {
+        "titre": "przerwa wystarczy.",
+        "paragraphes": [
+          "myślisz, że potrzebujesz **wolnej godziny**, żeby odpocząć. nie potrzebujesz.",
+          "analiza **22 badań** wykazała, że przerwy trwające **dziesięć minut lub krócej** podczas pracy zwiększają **witalność** i zmniejszają **zmęczenie**.",
+          "nie czekaj, aż opadniesz z sił: **zrób przerwę wcześniej**."
+        ]
+      },
+      "cs": {
+        "titre": "stačí krátká pauza.",
+        "paragraphes": [
+          "myslíš si, že potřebuješ **volnou hodinu**, aby ses zregeneroval. nepotřebuješ.",
+          "analýza **22 studií** zjistila, že pauzy **do deseti minut** během práce zvyšují **vitalitu** a snižují **únavu**.",
+          "nečekej, až budeš vyčerpaný: **zastav se dřív**."
+        ]
+      },
+      "sr": {
+        "titre": "dovoljna je pauza.",
+        "paragraphes": [
+          "misliš da ti treba **slobodan sat** da se oporaviš. ne treba.",
+          "analiza **22 studije** pokazala je da pauze od **deset minuta ili manje** tokom rada povećavaju **vitalnost** i smanjuju **umor**.",
+          "ne čekaj da se iscrpiš: **stani ranije**."
+        ]
+      },
+      "tr": {
+        "titre": "kısa bir mola yeter.",
+        "paragraphes": [
+          "toparlanmak için **boş bir saate** ihtiyacın olduğunu düşünüyorsun. gerek yok.",
+          "**22 çalışmanın** analizi, iş sırasında **on dakika veya daha kısa** molaların **canlılığı** artırdığını ve **yorgunluğu** azalttığını gösterdi.",
+          "tükenmeyi bekleme: **daha erken mola ver**."
+        ]
+      },
+      "es-419": {
+        "titre": "una pausa corta basta.",
+        "paragraphes": [
+          "crees que necesitas **una hora libre** para recuperarte. no hace falta.",
+          "un análisis de **22 estudios** encontró que las pausas de **diez minutos o menos** durante el trabajo aumentan **el vigor** y reducen **el cansancio**.",
+          "no esperes a estar agotado: **para antes**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s41-banco.jpg"
+        },
+        {
+          "image": "images/photos/s41-hojas.jpg"
+        }
+      ],
+      "es": {
+        "titre": "sal a la calle",
+        "paragraphes": [
+          "estar fuera **ya carga** algo: no hace falta hacer deporte.",
+          "en rochester, unos estudios con estudiantes encontraron que quienes **pasaban unos 20 minutos al aire libre** se sentían **con más vitalidad**.",
+          "con verde, mejor, pero **el aire libre ya vale**: sal sin móvil."
+        ]
+      },
+      "fr": {
+        "titre": "sors dehors",
+        "paragraphes": [
+          "être dehors **recharge déjà** quelque chose: pas besoin de faire du sport.",
+          "à rochester, des études avec des étudiants ont montré que ceux qui **passaient environ 20 minutes dehors** se sentaient **plus vivants**.",
+          "avec du vert, c'est mieux, mais **le plein air suffit**: sors sans tel."
+        ]
+      },
+      "it": {
+        "titre": "esci fuori",
+        "paragraphes": [
+          "stare fuori **ricarica già** qualcosa: non serve fare sport.",
+          "a rochester, alcuni studi con studenti videro che chi **passava circa 20 minuti all'aperto** si sentiva **più vitale**.",
+          "col verde è meglio, ma **l'aria aperta basta**: esci senza telefono."
+        ]
+      },
+      "pt-BR": {
+        "titre": "sai de casa",
+        "paragraphes": [
+          "estar fora **já recarrega** algo: não precisa fazer esporte.",
+          "em rochester, estudos com universitários mostraram que quem **passava uns 20 minutos ao ar livre** se sentia **com mais vitalidade**.",
+          "com verde é melhor, mas **o ar livre já vale**: sai sem celular."
+        ]
+      },
+      "de": {
+        "titre": "geh raus",
+        "paragraphes": [
+          "draußen sein **lädt schon etwas auf**: du musst keinen sport machen.",
+          "in rochester zeigten studien mit studierenden: wer **etwa 20 minuten draußen verbrachte**, fühlte sich **vitaler**.",
+          "mit grün ist es besser, aber **frische luft genügt**: geh ohne handy raus."
+        ]
+      },
+      "ro": {
+        "titre": "ieși afară",
+        "paragraphes": [
+          "să fii afară **încarcă deja** ceva: nu trebuie să faci sport.",
+          "la rochester, niște studii cu studenți au arătat că cei care **petreceau cam 20 de minute afară** se simțeau **mai plini de viață**.",
+          "cu verdeață e mai bine, dar **aerul liber ajunge**: ieși fără telefon."
+        ]
+      },
+      "hu": {
+        "titre": "menj ki",
+        "paragraphes": [
+          "a szabadban lenni **már tölt valamit**: nem kell sportolni.",
+          "rochesterben egyetemistákkal végzett kutatások szerint akik **nagyjából 20 percet töltöttek a szabadban**, **életerősebbnek** érezték magukat.",
+          "zölddel jobb, de **a friss levegő is elég**: menj ki telefon nélkül."
+        ]
+      },
+      "en": {
+        "titre": "go outside",
+        "paragraphes": [
+          "being outside **already recharges** something: you don't need to work out.",
+          "in rochester, studies with students found that people who **spent about 20 minutes outdoors** felt **more vital**.",
+          "with green it's better, but **fresh air is enough**: go out without your phone."
+        ]
+      },
+      "pl": {
+        "titre": "wyjdź na zewnątrz",
+        "paragraphes": [
+          "przebywanie na dworze **już coś ładuje**: nie musisz uprawiać sportu.",
+          "w rochester badania ze studentami wykazały, że ci, którzy **spędzali około 20 minut na świeżym powietrzu**, czuli się **bardziej żywotni**.",
+          "z zielenią jest lepiej, ale **świeże powietrze wystarczy**: wyjdź bez telefonu."
+        ]
+      },
+      "cs": {
+        "titre": "vyjdi ven",
+        "paragraphes": [
+          "být venku **už něco dobíjí**: nemusíš sportovat.",
+          "v rochesteru studie se studenty zjistily, že ti, kdo **trávili asi 20 minut venku**, se cítili **plnější života**.",
+          "se zelení je to lepší, ale **čerstvý vzduch stačí**: vyjdi bez mobilu."
+        ]
+      },
+      "sr": {
+        "titre": "izađi napolje",
+        "paragraphes": [
+          "boravak napolju **već nešto puni**: ne moraš da treniraš.",
+          "u ročesteru su studije sa studentima pokazale da su se oni koji su **proveli oko 20 minuta napolju** osećali **vitalnije**.",
+          "uz zelenilo je bolje, ali **dovoljan je i svež vazduh**: izađi bez telefona."
+        ]
+      },
+      "tr": {
+        "titre": "dışarı çık",
+        "paragraphes": [
+          "dışarıda olmak **zaten bir şeyleri doldurur**: spor yapman gerekmez.",
+          "rochester'da öğrencilerle yapılan çalışmalar, **yaklaşık 20 dakika dışarıda geçirenlerin** kendilerini **daha canlı** hissettiğini gösterdi.",
+          "yeşil varsa daha iyi, ama **açık hava da yeter**: telefonsuz çık."
+        ]
+      },
+      "es-419": {
+        "titre": "sal a la calle",
+        "paragraphes": [
+          "estar fuera **ya carga** algo: no hace falta hacer deporte.",
+          "en rochester, unos estudios con estudiantes encontraron que quienes **pasaban unos 20 minutos al aire libre** se sentían **con más vitalidad**.",
+          "con verde, mejor, pero **el aire libre ya vale**: sal sin celular."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s41-libreta.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la primera victoria",
+        "paragraphes": [
+          "la energía también viene de **sentir que avanzas**.",
+          "yo empiezo el día con **una lección corta en la app Sophia**: 10 minutos y un quiz, **mi primera victoria del día**.",
+          "después **me pesa menos** empezar todo lo demás."
+        ]
+      },
+      "fr": {
+        "titre": "la première victoire",
+        "paragraphes": [
+          "l'énergie vient aussi de **sentir que tu avances**.",
+          "je commence la journée par **une courte leçon sur l'app Sophia**: 10 minutes et un quiz, **ma première victoire du jour**.",
+          "ensuite, **c'est moins lourd** de commencer tout le reste."
+        ]
+      },
+      "it": {
+        "titre": "la prima vittoria",
+        "paragraphes": [
+          "l'energia viene anche dal **sentire di andare avanti**.",
+          "io inizio la giornata con **una lezione breve sull'app Sophia**: 10 minuti e un quiz, **la mia prima vittoria del giorno**.",
+          "dopo **mi pesa meno** iniziare tutto il resto."
+        ]
+      },
+      "pt-BR": {
+        "titre": "a primeira vitória",
+        "paragraphes": [
+          "a energia também vem de **sentir que você avança**.",
+          "eu começo o dia com **uma lição curta no app Sophia**: 10 minutos e um quiz, **minha primeira vitória do dia**.",
+          "depois **pesa menos** começar todo o resto."
+        ]
+      },
+      "de": {
+        "titre": "der erste sieg",
+        "paragraphes": [
+          "energie kommt auch vom gefühl, **voranzukommen**.",
+          "ich starte den tag mit **einer kurzen lektion in der app Sophia**: 10 minuten und ein quiz, **mein erster sieg des tages**.",
+          "danach **fällt mir** alles andere **leichter**."
+        ]
+      },
+      "ro": {
+        "titre": "prima victorie",
+        "paragraphes": [
+          "energia vine și din **a simți că avansezi**.",
+          "încep ziua cu **o lecție scurtă în aplicația Sophia**: 10 minute și un quiz, **prima mea victorie a zilei**.",
+          "după aceea **mi-e mai ușor** să încep restul."
+        ]
+      },
+      "hu": {
+        "titre": "az első győzelem",
+        "paragraphes": [
+          "az energia abból is jön, hogy **érzed, haladsz**.",
+          "a napot **egy rövid leckével kezdem a Sophia appban**: 10 perc és egy kvíz, **a nap első győzelme**.",
+          "utána **könnyebb** belekezdeni a többibe."
+        ]
+      },
+      "en": {
+        "titre": "the first win",
+        "paragraphes": [
+          "energy also comes from **feeling you're moving forward**.",
+          "i start the day with **a short lesson in the Sophia app**: 10 minutes and a quiz, **my first win of the day**.",
+          "after that, **everything else feels lighter** to start."
+        ]
+      },
+      "pl": {
+        "titre": "pierwsza wygrana",
+        "paragraphes": [
+          "energia bierze się też z **poczucia, że idziesz do przodu**.",
+          "dzień zaczynam od **krótkiej lekcji w aplikacji Sophia**: 10 minut i quiz, **moja pierwsza wygrana dnia**.",
+          "potem **łatwiej mi zacząć** resztę."
+        ]
+      },
+      "cs": {
+        "titre": "první vítězství",
+        "paragraphes": [
+          "energie přichází i z **pocitu, že postupuješ**.",
+          "den začínám **krátkou lekcí v aplikaci Sophia**: 10 minut a kvíz, **moje první vítězství dne**.",
+          "potom **se mi lépe začíná** všechno ostatní."
+        ]
+      },
+      "sr": {
+        "titre": "prva pobeda",
+        "paragraphes": [
+          "energija dolazi i iz **osećaja da napreduješ**.",
+          "dan počinjem **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz, **moja prva pobeda dana**.",
+          "posle toga **lakše mi je** da počnem sve ostalo."
+        ]
+      },
+      "tr": {
+        "titre": "ilk galibiyet",
+        "paragraphes": [
+          "enerji aynı zamanda **ilerlediğini hissetmekten** gelir.",
+          "güne **Sophia uygulamasında kısa bir dersle** başlıyorum: 10 dakika ve bir test, **günün ilk galibiyeti**.",
+          "sonrasında geri kalan her şeye başlamak **daha kolay**."
+        ]
+      },
+      "es-419": {
+        "titre": "la primera victoria",
+        "paragraphes": [
+          "la energía también viene de **sentir que avanzas**.",
+          "yo empiezo el día con **una lección corta en la app Sophia**: 10 minutos y un quiz, **mi primera victoria del día**.",
+          "después **me pesa menos** empezar todo lo demás."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s41-caminar.jpg"
+        },
+        {
+          "image": "images/photos/s20-correr.jpg"
+        }
+      ],
+      "es": {
+        "titre": "camina deprisa.",
+        "paragraphes": [
+          "en 1987, en california, unas personas dieron **un paseo rápido de 10 minutos** o tomaron un snack dulce.",
+          "el paseo les dio **más energía**, y **les duró hasta dos horas**. el dulce dio un subidón corto y **luego más cansancio**.",
+          "cuando estés bajo de energía, **mueve las piernas** antes de coger algo dulce."
+        ]
+      },
+      "fr": {
+        "titre": "marche vite.",
+        "paragraphes": [
+          "en 1987, en californie, des gens ont fait **une marche rapide de 10 minutes** ou mangé un snack sucré.",
+          "la marche leur a donné **plus d'énergie**, et **ça a duré jusqu'à deux heures**. le sucré a donné un petit pic, puis **plus de fatigue**.",
+          "quand tu manques d'énergie, **bouge les jambes** avant de prendre un truc sucré."
+        ]
+      },
+      "it": {
+        "titre": "cammina veloce.",
+        "paragraphes": [
+          "nel 1987, in california, alcune persone fecero **una camminata veloce di 10 minuti** o mangiarono uno snack dolce.",
+          "la camminata diede **più energia**, e **durò fino a due ore**. il dolce diede un picco breve e **poi più stanchezza**.",
+          "quando sei scarico, **muovi le gambe** prima di prendere qualcosa di dolce."
+        ]
+      },
+      "pt-BR": {
+        "titre": "anda rápido.",
+        "paragraphes": [
+          "em 1987, na califórnia, pessoas fizeram **uma caminhada rápida de 10 minutos** ou comeram um lanche doce.",
+          "a caminhada deu **mais energia**, e **durou até duas horas**. o doce deu um pico curto e **depois mais cansaço**.",
+          "quando estiver sem energia, **mexe as pernas** antes de pegar algo doce."
+        ]
+      },
+      "de": {
+        "titre": "geh zügig.",
+        "paragraphes": [
+          "1987 machten menschen in kalifornien **einen zügigen 10-minuten-spaziergang** oder aßen einen süßen snack.",
+          "der spaziergang gab **mehr energie**, und **sie hielt bis zu zwei stunden**. das süße gab einen kurzen schub und **danach mehr müdigkeit**.",
+          "wenn dir die energie fehlt, **beweg die beine**, bevor du zu etwas süßem greifst."
+        ]
+      },
+      "ro": {
+        "titre": "mergi repede.",
+        "paragraphes": [
+          "în 1987, în california, niște oameni au făcut **o plimbare rapidă de 10 minute** sau au mâncat o gustare dulce.",
+          "plimbarea le-a dat **mai multă energie**, și **a ținut până la două ore**. dulcele a dat un vârf scurt și **apoi mai multă oboseală**.",
+          "când ai puțină energie, **mișcă-ți picioarele** înainte să iei ceva dulce."
+        ]
+      },
+      "hu": {
+        "titre": "sétálj gyorsan.",
+        "paragraphes": [
+          "1987-ben kaliforniában emberek **tíz perc gyors sétát** tettek, vagy ettek egy édes snacket.",
+          "a séta **több energiát** adott, és **akár két óráig kitartott**. az édes rövid löketet adott, **utána még több fáradtságot**.",
+          "ha lemerültél, **mozgasd a lábad**, mielőtt édesért nyúlsz."
+        ]
+      },
+      "en": {
+        "titre": "walk fast.",
+        "paragraphes": [
+          "in 1987, in california, people took **a brisk 10-minute walk** or ate a sweet snack.",
+          "the walk gave them **more energy**, and **it lasted up to two hours**. the sweet gave a short boost and **then more tiredness**.",
+          "when you're low on energy, **move your legs** before reaching for something sweet."
+        ]
+      },
+      "pl": {
+        "titre": "chodź szybko.",
+        "paragraphes": [
+          "w 1987 roku w kalifornii ludzie odbyli **szybki 10-minutowy spacer** albo zjedli słodką przekąskę.",
+          "spacer dał im **więcej energii**, i **utrzymała się do dwóch godzin**. słodycz dała krótki zastrzyk, a **potem więcej zmęczenia**.",
+          "gdy brakuje ci energii, **rusz nogami**, zanim sięgniesz po coś słodkiego."
+        ]
+      },
+      "cs": {
+        "titre": "choď svižně.",
+        "paragraphes": [
+          "v roce 1987 v kalifornii lidé šli **svižnou desetiminutovou procházku** nebo snědli sladkou svačinu.",
+          "procházka jim dala **víc energie** a **vydržela až dvě hodiny**. sladké dalo krátký nával a **pak víc únavy**.",
+          "když ti dochází energie, **rozhýbej nohy**, než sáhneš po něčem sladkém."
+        ]
+      },
+      "sr": {
+        "titre": "hodaj brzo.",
+        "paragraphes": [
+          "1987. u kaliforniji ljudi su **brzo hodali 10 minuta** ili jeli slatku užinu.",
+          "šetnja im je dala **više energije**, i **trajala je do dva sata**. slatko je dalo kratak nalet, a **posle više umora**.",
+          "kad ti nedostaje energije, **pomeri noge** pre nego što posegneš za nečim slatkim."
+        ]
+      },
+      "tr": {
+        "titre": "hızlı yürü.",
+        "paragraphes": [
+          "1987'de kaliforniya'da insanlar **10 dakika tempolu yürüdü** ya da tatlı bir atıştırmalık yedi.",
+          "yürüyüş onlara **daha fazla enerji** verdi ve **iki saate kadar sürdü**. tatlı kısa bir hız verdi, **sonra daha fazla yorgunluk**.",
+          "enerjin düşükken, tatlıya uzanmadan önce **bacaklarını hareket ettir**."
+        ]
+      },
+      "es-419": {
+        "titre": "camina deprisa.",
+        "paragraphes": [
+          "en 1987, en california, unas personas dieron **un paseo rápido de 10 minutos** o tomaron un snack dulce.",
+          "el paseo les dio **más energía**, y **les duró hasta dos horas**. el dulce dio un subidón corto y **luego más cansancio**.",
+          "cuando estés bajo de energía, **mueve las piernas** antes de coger algo dulce."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s38-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la energía se recupera.",
+        "paragraphes": [
+          "no es cuestión de **aguantar más**: es **parar mejor**.",
+          "pausa corta, **sal a la calle** y camina deprisa.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **sal diez minutos hoy**."
+        ]
+      },
+      "fr": {
+        "titre": "l'énergie se retrouve.",
+        "paragraphes": [
+          "ce n'est pas **tenir plus longtemps**: c'est **mieux s'arrêter**.",
+          "courte pause, **sors dehors** et marche vite.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **sors dix minutes aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "l'energia si recupera.",
+        "paragraphes": [
+          "non si tratta di **resistere di più**: è **fermarsi meglio**.",
+          "pausa breve, **esci fuori** e cammina veloce.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **esci dieci minuti oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "energia se recupera.",
+        "paragraphes": [
+          "não é **aguentar mais**: é **parar melhor**.",
+          "pausa curta, **sai de casa** e anda rápido.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **sai dez minutos hoje**."
+        ]
+      },
+      "de": {
+        "titre": "energie holt man sich.",
+        "paragraphes": [
+          "es geht nicht darum, **mehr auszuhalten**: sondern **besser zu pausieren**.",
+          "kurze pause, **geh raus** und geh zügig.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **geh heute zehn minuten raus**."
+        ]
+      },
+      "ro": {
+        "titre": "energia se recapătă.",
+        "paragraphes": [
+          "nu e vorba să **reziști mai mult**: ci să **te oprești mai bine**.",
+          "pauză scurtă, **ieși afară** și mergi repede.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **ieși azi zece minute**."
+        ]
+      },
+      "hu": {
+        "titre": "az energia visszajön.",
+        "paragraphes": [
+          "nem **kitartani** kell jobban: hanem **jobban megállni**.",
+          "rövid szünet, **menj ki**, és sétálj gyorsan.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **menj ki ma tíz percre**."
+        ]
+      },
+      "en": {
+        "titre": "energy comes back.",
+        "paragraphes": [
+          "it's not about **holding on longer**: it's about **stopping better**.",
+          "short break, **go outside** and walk fast.",
+          "which one will you try first? comment the number.",
+          "save it and **go out for ten minutes today**."
+        ]
+      },
+      "pl": {
+        "titre": "energia wraca.",
+        "paragraphes": [
+          "nie chodzi o to, by **wytrzymać dłużej**: tylko by **lepiej się zatrzymać**.",
+          "krótka przerwa, **wyjdź na zewnątrz** i chodź szybko.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **wyjdź dziś na dziesięć minut**."
+        ]
+      },
+      "cs": {
+        "titre": "energie se vrací.",
+        "paragraphes": [
+          "nejde o to **vydržet déle**: jde o to **lépe se zastavit**.",
+          "krátká pauza, **vyjdi ven** a choď svižně.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **vyjdi dnes na deset minut**."
+        ]
+      },
+      "sr": {
+        "titre": "energija se vraća.",
+        "paragraphes": [
+          "nije stvar u tome da **izdržiš duže**: nego da **bolje staneš**.",
+          "kratka pauza, **izađi napolje** i hodaj brzo.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **izađi danas na deset minuta**."
+        ]
+      },
+      "tr": {
+        "titre": "enerji geri gelir.",
+        "paragraphes": [
+          "mesele **daha çok dayanmak** değil: **daha iyi durmak**.",
+          "kısa mola, **dışarı çık** ve hızlı yürü.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün on dakika dışarı çık**."
+        ]
+      },
+      "es-419": {
+        "titre": "la energía se recupera.",
+        "paragraphes": [
+          "no es cuestión de **aguantar más**: es **parar mejor**.",
+          "pausa corta, **sal a la calle** y camina deprisa.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **sal diez minutos hoy**."
+        ]
+      }
+    }
+  ]
+}

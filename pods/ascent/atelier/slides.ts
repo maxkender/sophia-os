@@ -75,7 +75,8 @@ export type Bloc = {
   couleurTitre?: string;
   /** La couleur de ses mots en italique (`*mot*` : son corail). */
   accent?: string;
-  /** Le caractère de ses puces (« · » par défaut). */
+  /** Le caractère de ses puces (« · » par défaut). « numéro » : sa liste numérotée (« • 1. Appearance… ») :
+   *  le premier mot après « • » (« 1. ») sert de puce, ses lignes suivantes alignées sur son texte (Sherlock, 11/12). */
   puce?: string;
   /** Son titre de couverture : réduit (jusqu'à 60 %) tant qu'un mot dépasse sa largeur. */
   ajuste?: boolean;
@@ -435,7 +436,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; italique: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string };
 
 // Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
 let grec = false;
@@ -496,7 +497,9 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
     for (const [fi, ms0] of forcees.entries()) {
       // Une ligne qui commence par « • » : une puce, ses lignes suivantes en retrait (comme les siennes).
       const puce = ms0[0]?.mot === "•";
-      const ms = puce ? ms0.slice(1) : ms0;
+      const numero = puce && bloc.puce === "numéro";
+      const etiquette = numero ? ms0[1]?.mot : undefined;
+      const ms = puce ? ms0.slice(numero ? 2 : 1) : ms0;
       const retrait = puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
       const largeur = bloc.largeur - retrait;
       const coupees: Mot[][] = [];
@@ -520,7 +523,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       }
       for (const [ci, c] of coupees.entries()) {
         if (largeurMots(ctx, c, taille, titre) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0 });
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined });
       }
     }
   }
@@ -584,7 +587,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
       if (li.puce) {
         ctx.font = fonte({ gras: false, italique: false }, false, li.taille);
         ctx.fillStyle = coul;
-        ctx.fillText(b.puce ?? "·", b.x + (b.decalagePuce ?? 0.25) * li.taille, y);
+        ctx.fillText(li.etiquette ?? b.puce ?? "·", b.x + (b.decalagePuce ?? 0.25) * li.taille, y);
       }
       for (const [j, m] of li.mots.entries()) {
         ctx.font = fonte(m, li.titre, li.taille);

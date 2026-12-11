@@ -1,0 +1,926 @@
+{
+ "id": "pa-027",
+ "format": "remake",
+ "qualite": 76,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+  "vues": 1000000,
+  "publie_le": "2026-11-13",
+  "accroche": "Ranking of the best exercises to develop your ABS"
+ },
+ "titre": {
+  "fr": "Classement des meilleurs exos pour tes ABDOS",
+  "en": "Ranking of the best exercises to develop your ABS",
+  "hu": "A legjobb hasizom-gyakorlatok rangsora",
+  "sr": "Rang lista najboljih vežbi za TRBUŠNJAKE",
+  "it": "Classifica dei migliori esercizi per gli ADDOMINALI",
+  "ro": "Topul celor mai bune exerciții pentru ABDOMEN",
+  "pt-BR": "Ranking dos melhores exercícios pro ABDÔMEN"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance abdos 🔥\n\n#abdos #muscu #gymgirl #taillefine #pourtoi",
+  "en": "save it for your next ab day 🔥\n\n#girlswholift #absworkout #gymgirl #smallwaist #abs",
+  "hu": "mentsd el a következő hasizomedzésedre 🔥\n\n#hasizom #edzés #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening stomaka 🔥\n\n#trbušnjaci #trening #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento addominali 🔥\n\n#addominali #palestra #gymgirl #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de abdomen 🔥\n\n#abdomen #sala #gymgirl #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de abdômen 🔥\n\n#abdomen #academia #gymgirl #fitness #fyp"
+ },
+ "musique": {
+  "titre": "suara asli - HTS Plenger",
+  "url": "https://www.tiktok.com/music/suara-asli-hts-plenger-7653074929780296449"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle ajouté au podz), son post le plus vu : « Ranking of the best exercises to develop your ABS » (1 M vues, 39,3 k enregistrements, 13/11/2026). SANS IA : ses 6 premières slides au pixel près (images/source/7707698115989572878), ses textes TikTok blancs effacés par retouche et réécrits dans les 7 langues du palier 1 ; ses autocollants d’anatomie gardés ; les marques floutées (le tapis, un disque, une impression du pantalon). Sa 7e slide (la pub d’une autre appli, son téléphone) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style (fond noir, texte blanc) : son conseil de suivre ses macros, sans son « 80 % » ; l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7707698115989572878/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+   "slide": 1
+  },
+  "images/source/7707698115989572878/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+   "slide": 2
+  },
+  "images/source/7707698115989572878/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+   "slide": 3
+  },
+  "images/source/7707698115989572878/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+   "slide": 4
+  },
+  "images/source/7707698115989572878/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+   "slide": 5
+  },
+  "images/source/7707698115989572878/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7707698115989572878",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7707698115989572878/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      690,
+      556,
+      100,
+      36
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      478,
+      668,
+      132,
+      38
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      776,
+      776,
+      86,
+      36
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      818,
+      1020,
+      100,
+      32
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      300,
+      1155,
+      480,
+      335
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      690,
+      556,
+      100,
+      36
+     ],
+     "taille": 26
+    },
+    {
+     "id": "o",
+     "type": "couverture",
+     "box": [
+      478,
+      668,
+      132,
+      38
+     ],
+     "taille": 26
+    },
+    {
+     "id": "d",
+     "type": "couverture",
+     "box": [
+      776,
+      776,
+      86,
+      36
+     ],
+     "taille": 26
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      818,
+      1020,
+      100,
+      32
+     ],
+     "taille": 26
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      200,
+      1150,
+      680,
+      345
+     ],
+     "taille": 63
+    }
+   ],
+   "retouche": "images/retouche/7707698115989572878/1.jpg",
+   "fr": {
+    "u": "Haut",
+    "o": "Obliques",
+    "d": "Profonds",
+    "w": "Bas",
+    "q": "Classement des meilleurs exos pour tes ABDOS"
+   },
+   "en": {
+    "u": "Upper",
+    "o": "Obliques",
+    "d": "Deep",
+    "w": "Lower",
+    "q": "Ranking of the best exercises to develop your ABS"
+   },
+   "hu": {
+    "u": "Felső",
+    "o": "Ferde",
+    "d": "Mély",
+    "w": "Alsó",
+    "q": "A legjobb hasizom-gyakorlatok rangsora"
+   },
+   "sr": {
+    "u": "Gornji",
+    "o": "Kosi",
+    "d": "Duboki",
+    "w": "Donji",
+    "q": "Rang lista najboljih vežbi za TRBUŠNJAKE"
+   },
+   "it": {
+    "u": "Alti",
+    "o": "Obliqui",
+    "d": "Profondi",
+    "w": "Bassi",
+    "q": "Classifica dei migliori esercizi per gli ADDOMINALI"
+   },
+   "ro": {
+    "u": "Superiori",
+    "o": "Oblici",
+    "d": "Profunzi",
+    "w": "Inferiori",
+    "q": "Topul celor mai bune exerciții pentru ABDOMEN"
+   },
+   "pt-BR": {
+    "u": "Superior",
+    "o": "Oblíquos",
+    "d": "Profundo",
+    "w": "Inferior",
+    "q": "Ranking dos melhores exercícios pro ABDÔMEN"
+   }
+  },
+  {
+   "image": "images/source/7707698115989572878/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      700,
+      690,
+      260,
+      155
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      250,
+      950,
+      590,
+      235
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      470,
+      1235,
+      180,
+      90
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      690,
+      680,
+      280,
+      170
+     ],
+     "taille": 62
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      230,
+      945,
+      620,
+      245
+     ],
+     "taille": 44
+    }
+   ],
+   "retouche": "images/retouche/7707698115989572878/2.jpg",
+   "fr": {
+    "t": "5. Gainage\n-1/10",
+    "c": "Travaille tout ton tronc, tes bras et tes jambes, mais ne développe pas directement tes abdos."
+   },
+   "en": {
+    "t": "5. Plank\n-1/10",
+    "c": "Trains your entire core, your arms and legs, but doesn’t develop your abs directly."
+   },
+   "hu": {
+    "t": "5. Plank\n-1/10",
+    "c": "Az egész törzsedet, a karodat és a lábadat edzi, de a hasizmodat nem fejleszti közvetlenül."
+   },
+   "sr": {
+    "t": "5. Plank\n-1/10",
+    "c": "Radi ceo trup, ruke i noge, ali ne razvija direktno trbušnjake."
+   },
+   "it": {
+    "t": "5. Plank\n-1/10",
+    "c": "Allena tutto il core, braccia e gambe, ma non sviluppa direttamente gli addominali."
+   },
+   "ro": {
+    "t": "5. Planșă\n-1/10",
+    "c": "Lucrează tot trunchiul, brațele și picioarele, dar nu-ți dezvoltă direct abdomenul."
+   },
+   "pt-BR": {
+    "t": "5. Prancha\n-1/10",
+    "c": "Trabalha todo o core, braços e pernas, mas não desenvolve o abdômen diretamente."
+   }
+  },
+  {
+   "image": "images/source/7707698115989572878/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      190,
+      645,
+      500,
+      155
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      225,
+      970,
+      750,
+      215
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      900,
+      1690,
+      150,
+      85
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      60,
+      985,
+      150,
+      80
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      150,
+      640,
+      530,
+      165
+     ],
+     "taille": 60
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      200,
+      965,
+      800,
+      230
+     ],
+     "taille": 44
+    }
+   ],
+   "retouche": "images/retouche/7707698115989572878/3.jpg",
+   "fr": {
+    "t": "4. Russian twists\n6/10",
+    "c": "Bon exercice si tu le fais correctement, mais n’attends pas des résultats incroyables en le faisant seul."
+   },
+   "en": {
+    "t": "4. Russian Twists\n6/10",
+    "c": "Good exercise if you do it correctly, but don’t expect incredible results by doing it alone."
+   },
+   "hu": {
+    "t": "4. Orosz csavarás\n6/10",
+    "c": "Jó gyakorlat, ha helyesen csinálod, de ne várj tőle egymagában csodát."
+   },
+   "sr": {
+    "t": "4. Ruski tvist\n6/10",
+    "c": "Dobra vežba ako je radiš pravilno, ali ne očekuj neverovatne rezultate samo od nje."
+   },
+   "it": {
+    "t": "4. Russian twist\n6/10",
+    "c": "Buon esercizio se lo fai bene, ma non aspettarti risultati incredibili facendo solo questo."
+   },
+   "ro": {
+    "t": "4. Russian twists\n6/10",
+    "c": "Exercițiu bun dacă îl faci corect, dar nu te aștepta la rezultate incredibile doar din el."
+   },
+   "pt-BR": {
+    "t": "4. Russian twist\n6/10",
+    "c": "Bom exercício se feito do jeito certo, mas não espere resultados incríveis fazendo só ele."
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et surtout : suis tes macros",
+    "c": "j’aurais aimé m’y mettre plus tôt : je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Above all: track your macros",
+    "c": "I wish I had started earlier: I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És főleg: kövesd a makróidat",
+    "c": "bárcsak korábban kezdtem volna: lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Iznad svega: prati makroe",
+    "c": "volela bih da sam ranije počela: slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Soprattutto: tieni traccia dei macro",
+    "c": "vorrei aver iniziato prima: fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Mai ales: urmărește-ți macro-urile",
+    "c": "aș fi vrut să încep mai devreme: îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "Acima de tudo: acompanhe seus macros",
+    "c": "queria ter começado antes: tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7707698115989572878/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      265,
+      685,
+      560,
+      160
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      295,
+      980,
+      550,
+      245
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      250,
+      680,
+      600,
+      175
+     ],
+     "taille": 62
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      260,
+      975,
+      700,
+      255
+     ],
+     "taille": 46
+    }
+   ],
+   "retouche": "images/retouche/7707698115989572878/4.jpg",
+   "fr": {
+    "t": "3. Coconut passes\n7/10",
+    "c": "Peu de gens connaissent cet exercice, mais il est très bon pour avoir des abdos visibles."
+   },
+   "en": {
+    "t": "3. Coconut Passes\n7/10",
+    "c": "Not many people know this exercise, but it’s very good for getting visible abs."
+   },
+   "hu": {
+    "t": "3. Coconut passes\n7/10",
+    "c": "Kevesen ismerik ezt a gyakorlatot, de nagyon jó a látható hasizmokhoz."
+   },
+   "sr": {
+    "t": "3. Coconut passes\n7/10",
+    "c": "Malo ko zna ovu vežbu, ali je odlična za vidljive trbušnjake."
+   },
+   "it": {
+    "t": "3. Coconut passes\n7/10",
+    "c": "Pochi conoscono questo esercizio, ma è ottimo per avere addominali visibili."
+   },
+   "ro": {
+    "t": "3. Coconut passes\n7/10",
+    "c": "Puțini știu exercițiul ăsta, dar e foarte bun pentru abdomene vizibile."
+   },
+   "pt-BR": {
+    "t": "3. Coconut passes\n7/10",
+    "c": "Pouca gente conhece esse exercício, mas ele é ótimo pra ter abdômen aparente."
+   }
+  },
+  {
+   "image": "images/source/7707698115989572878/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      570,
+      465,
+      320,
+      165
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      235,
+      968,
+      620,
+      135
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      20,
+      310,
+      200,
+      250
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      470,
+      1205,
+      100,
+      160
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      560,
+      460,
+      360,
+      175
+     ],
+     "taille": 62
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      200,
+      965,
+      690,
+      145
+     ],
+     "taille": 48
+    }
+   ],
+   "retouche": "images/retouche/7707698115989572878/5.jpg",
+   "fr": {
+    "t": "2. V-ups\n9/10",
+    "c": "Pas besoin d’explication, entraîne-toi dur."
+   },
+   "en": {
+    "t": "2. V-Ups\n9/10",
+    "c": "No explanation needed, just train hard."
+   },
+   "hu": {
+    "t": "2. V-ülés\n9/10",
+    "c": "Nem kell magyarázat, csak eddz keményen."
+   },
+   "sr": {
+    "t": "2. V-trbušnjaci\n9/10",
+    "c": "Ne treba objašnjenje, samo treniraj jako."
+   },
+   "it": {
+    "t": "2. V-up\n9/10",
+    "c": "Non serve spiegazione, allenati duro."
+   },
+   "ro": {
+    "t": "2. V-ups\n9/10",
+    "c": "Nu e nevoie de explicații, antrenează-te din greu."
+   },
+   "pt-BR": {
+    "t": "2. Canivete\n9/10",
+    "c": "Não precisa explicar, só treina pesado."
+   }
+  },
+  {
+   "image": "images/source/7707698115989572878/6.jpg",
+   "effacer": [
+    {
+     "zone": [
+      120,
+      422,
+      565,
+      68
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      225,
+      555,
+      610,
+      165
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      205,
+      790,
+      690,
+      220
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      250,
+      1042,
+      585,
+      103
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      110,
+      420,
+      600,
+      75
+     ],
+     "taille": 58
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      220,
+      555,
+      620,
+      170
+     ],
+     "taille": 62
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      190,
+      785,
+      720,
+      230
+     ],
+     "taille": 44
+    },
+    {
+     "id": "p",
+     "type": "couverture",
+     "box": [
+      230,
+      1040,
+      640,
+      110
+     ],
+     "taille": 44
+    }
+   ],
+   "retouche": "images/retouche/7707698115989572878/6.jpg",
+   "fr": {
+    "l": "J’adore !!!!",
+    "t": "1. Crunchs à la poulie\n10/10",
+    "c": "Un des meilleurs exos pour tes abdos, facile à charger progressivement pour faire grossir le muscle.",
+    "p": "(bien plus efficace que les crunchs classiques au sol)"
+   },
+   "en": {
+    "l": "I love it!!!!",
+    "t": "1. Cable Crunches\n10/10",
+    "c": "One of the best exercises to work your abs, easy to apply progressive overload and build muscle.",
+    "p": "(much more effective than traditional floor crunches)"
+   },
+   "hu": {
+    "l": "Imádom!!!!",
+    "t": "1. Csigás hasprés\n10/10",
+    "c": "Az egyik legjobb hasizom-gyakorlat, könnyű fokozatosan nehezíteni, és épül tőle az izom.",
+    "p": "(sokkal hatékonyabb a sima földi hasprésnél)"
+   },
+   "sr": {
+    "l": "Obožavam je!!!!",
+    "t": "1. Krunč na sajli\n10/10",
+    "c": "Jedna od najboljih vežbi za trbušnjake, lako je postepeno povećavati opterećenje i graditi mišić.",
+    "p": "(mnogo efikasnije od klasičnih trbušnjaka na podu)"
+   },
+   "it": {
+    "l": "La adoro!!!!",
+    "t": "1. Crunch al cavo\n10/10",
+    "c": "Uno dei migliori esercizi per gli addominali, facile aumentare il carico e far crescere il muscolo.",
+    "p": "(molto più efficace dei classici crunch a terra)"
+   },
+   "ro": {
+    "l": "Îl ador!!!!",
+    "t": "1. Abdomene la helcometru\n10/10",
+    "c": "Unul dintre cele mai bune exerciții pentru abdomen, ușor de îngreunat treptat ca să crească mușchiul.",
+    "p": "(mult mai eficient decât abdomenele clasice pe jos)"
+   },
+   "pt-BR": {
+    "l": "Eu amo!!!!",
+    "t": "1. Abdominal na polia\n10/10",
+    "c": "Um dos melhores exercícios pro abdômen, fácil de aumentar a carga e ganhar músculo.",
+    "p": "(bem mais eficaz que o abdominal comum no chão)"
+   }
+  }
+ ]
+}

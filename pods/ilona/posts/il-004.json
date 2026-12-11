@@ -1,0 +1,625 @@
+{
+ "id": "il-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+  "vues": 75500,
+  "publie_le": "2026-11-02",
+  "accroche": "los sacrificios de belleza que me imponía mi abuela de pequeña"
+ },
+ "titre": {
+  "es": "los sacrificios de belleza que me imponía mi abuela de pequeña",
+  "en": "the beauty sacrifices my grandma made me do as a little girl",
+  "hu": "a szépségáldozatok, amiket a nagymamám kislánykoromban megkövetelt",
+  "sr": "žrtve za lepotu koje mi je baka nametala kad sam bila mala",
+  "it": "i sacrifici di bellezza che mi imponeva mia nonna da piccola",
+  "pt-BR": "os sacrifícios de beleza que minha avó me impunha quando eu era pequena",
+  "ro": "sacrificiile de frumusețe pe care mi le impunea bunica de mică"
+ },
+ "legendes": {
+  "es": "#glowup #belleza #abuela #habitos",
+  "en": "#glowup #beauty #grandma #habits",
+  "hu": "#glowup #szépség #nagymama #szokások",
+  "sr": "#glowup #lepota #baka #navike",
+  "it": "#glowup #bellezza #nonna #abitudini",
+  "pt-BR": "#glowup #beleza #vovo #habitos",
+  "ro": "#glowup #frumusete #bunica #obiceiuri"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 76 k vues (02/11). Sa couverture (son visage) remplacée par une photo de la banque (une fille qui lit à une table fleurie, de profil) ; la marque de la hotte de sa slide 2 floutée ; sa slide 5 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : un bol de saumon, riz et concombre de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7703609239054437665/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+   "slide": 1
+  },
+  "images/banque/fille-lecture-fleurs.jpg": {
+   "source": "banque",
+   "banque": "07321e82-afcd-4dca-bdf1-2163885fcde5"
+  },
+  "images/source/7703609239054437665/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+   "slide": 2
+  },
+  "images/source/7703609239054437665/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+   "slide": 3
+  },
+  "images/source/7703609239054437665/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+   "slide": 4
+  },
+  "images/source/7703609239054437665/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+   "slide": 6
+  },
+  "images/source/7703609239054437665/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7703609239054437665",
+   "slide": 7
+  },
+  "images/banque/saumon-riz-concombre.jpg": {
+   "source": "banque",
+   "banque": "ce6e4dd3-5396-45ec-89ea-b138668b8122"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7703609239054437665/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-lecture-fleurs.jpg",
+     "cadrage": 0.6
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      203,
+      1009,
+      674,
+      218
+     ],
+     "ecrire": [
+      169,
+      1025,
+      742,
+      446
+     ],
+     "taille": 51.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "los sacrificios de belleza que me imponía mi abuela de pequeña:"
+   },
+   "en": {
+    "t": "the beauty sacrifices my grandma made me do as a little girl:"
+   },
+   "hu": {
+    "t": "a szépségáldozatok, amiket a nagymamám kislánykoromban megkövetelt:"
+   },
+   "sr": {
+    "t": "žrtve za lepotu koje mi je baka nametala kad sam bila mala:"
+   },
+   "it": {
+    "t": "i sacrifici di bellezza che mi imponeva mia nonna da piccola:"
+   },
+   "pt-BR": {
+    "t": "os sacrifícios de beleza que minha avó me impunha quando eu era pequena:"
+   },
+   "ro": {
+    "t": "sacrificiile de frumusețe pe care mi le impunea bunica de mică:"
+   }
+  },
+  {
+   "image": "images/source/7703609239054437665/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      370,
+      250,
+      140,
+      60
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      100,
+      735,
+      880,
+      162
+     ],
+     "ecrire": [
+      66,
+      751,
+      948,
+      390
+     ],
+     "taille": 55.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "un chupito de vinagre cada mañana para tener la piel limpia"
+   },
+   "en": {
+    "t": "a shot of vinegar every morning for clear skin"
+   },
+   "hu": {
+    "t": "egy kupica ecet minden reggel a tiszta bőrért"
+   },
+   "sr": {
+    "t": "čašica sirćeta svako jutro za čistu kožu"
+   },
+   "it": {
+    "t": "un shottino di aceto ogni mattina per avere la pelle pulita"
+   },
+   "pt-BR": {
+    "t": "uma dose de vinagre toda manhã pra ter a pele limpa"
+   },
+   "ro": {
+    "t": "un shot de oțet în fiecare dimineață pentru un ten curat"
+   }
+  },
+  {
+   "image": "images/source/7703609239054437665/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      149,
+      587,
+      784,
+      162
+     ],
+     "ecrire": [
+      115,
+      603,
+      852,
+      390
+     ],
+     "taille": 56.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "dormir con gorro de satén y sérum en las puntas"
+   },
+   "en": {
+    "t": "sleeping in a satin bonnet with serum on my ends"
+   },
+   "hu": {
+    "t": "szatén hajsapkában alszom, szérummal a hajvégeken"
+   },
+   "sr": {
+    "t": "spavam sa satenskom kapom i serumom na krajevima"
+   },
+   "it": {
+    "t": "dormire con la cuffia di raso e il siero sulle punte"
+   },
+   "pt-BR": {
+    "t": "dormir com touca de cetim e sérum nas pontas"
+   },
+   "ro": {
+    "t": "dorm cu bonetă de satin și ser pe vârfuri"
+   }
+  },
+  {
+   "image": "images/source/7703609239054437665/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      209,
+      885,
+      663,
+      146
+     ],
+     "ecrire": [
+      175,
+      901,
+      730,
+      374
+     ],
+     "taille": 49.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "dormir boca arriba para no despertar hinchada"
+   },
+   "en": {
+    "t": "sleeping on my back so i don't wake up puffy"
+   },
+   "hu": {
+    "t": "a hátamon alszom, hogy ne ébredjek puffadtan"
+   },
+   "sr": {
+    "t": "spavam na leđima da se ne probudim natečena"
+   },
+   "it": {
+    "t": "dormire a pancia in su per non svegliarmi gonfia"
+   },
+   "pt-BR": {
+    "t": "dormir de barriga pra cima pra não acordar inchada"
+   },
+   "ro": {
+    "t": "dorm pe spate ca să nu mă trezesc umflată"
+   }
+  },
+  {
+   "image": "images/source/7703609239054437665/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      150,
+      878,
+      821,
+      158
+     ],
+     "ecrire": [
+      116,
+      894,
+      888,
+      386
+     ],
+     "taille": 57.0,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      325,
+      1435,
+      430,
+      61
+     ],
+     "ecrire": [
+      291,
+      1451,
+      498,
+      289
+     ],
+     "taille": 29.6,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "comer dulces solo una vez al mes para evitar granitos",
+    "s": "y no engancharme al azúcar"
+   },
+   "en": {
+    "t": "sweets only once a month to avoid breakouts",
+    "s": "and not get hooked on sugar"
+   },
+   "hu": {
+    "t": "édességet csak havonta egyszer, hogy ne pattanásosodjak",
+    "s": "és hogy ne szokjak rá a cukorra"
+   },
+   "sr": {
+    "t": "slatkiše jedem samo jednom mesečno da izbegnem bubuljice",
+    "s": "i da se ne navučem na šećer"
+   },
+   "it": {
+    "t": "dolci solo una volta al mese per evitare i brufoletti",
+    "s": "e non diventare dipendente dallo zucchero"
+   },
+   "pt-BR": {
+    "t": "doce só uma vez por mês pra evitar espinhas",
+    "s": "e não ficar viciada em açúcar"
+   },
+   "ro": {
+    "t": "dulciuri doar o dată pe lună ca să evit coșurile",
+    "s": "și să nu devin dependentă de zahăr"
+   }
+  },
+  {
+   "image": "images/source/7703609239054437665/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      128,
+      881,
+      826,
+      152
+     ],
+     "ecrire": [
+      94,
+      897,
+      894,
+      380
+     ],
+     "taille": 51.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      287,
+      1448,
+      506,
+      61
+     ],
+     "ecrire": [
+      253,
+      1464,
+      574,
+      289
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "ensalada de zanahoria todos los días después de comer",
+    "s": "mi piel se ve mucho más luminosa"
+   },
+   "en": {
+    "t": "carrot salad every day after lunch",
+    "s": "my skin looks so much more glowy"
+   },
+   "hu": {
+    "t": "répasaláta minden nap ebéd után",
+    "s": "sokkal ragyogóbb a bőröm"
+   },
+   "sr": {
+    "t": "salata od šargarepe svaki dan posle ručka",
+    "s": "koža mi izgleda mnogo blistavije"
+   },
+   "it": {
+    "t": "insalata di carote tutti i giorni dopo pranzo",
+    "s": "la mia pelle sembra molto più luminosa"
+   },
+   "pt-BR": {
+    "t": "salada de cenoura todo dia depois do almoço",
+    "s": "minha pele tá muito mais luminosa"
+   },
+   "ro": {
+    "t": "salată de morcovi în fiecare zi după prânz",
+    "s": "pielea mea arată mult mai luminoasă"
+   }
+  },
+  {
+   "image": "images/banque/saumon-riz-concombre.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

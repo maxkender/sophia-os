@@ -98,7 +98,7 @@ export type Texte =
   | Liste
   | { style: "blocs"; blocs: Bloc[] }
   | { style: "couverture"; haut?: number; bas?: number; titre: ParLangue; sous_titre?: ParLangue; mise?: MiseCouverture }
-  | { style: "point"; haut: number; bas: number; numero: string; titre: ParLangue; phrase: ParLangue; mise?: MisePoint };
+  | { style: "point"; haut: number; bas: number; numero: string; titre: ParLangue; /** Absente quand son point n'a qu'un titre (« Signs your Belly isn't Fat »). */ phrase?: ParLangue; mise?: MisePoint };
 /** Les libellés de la carte Calyra, dans la langue du compte. */
 export type Carte = { calories: string; proteines: string; lipides: string; glucides: string };
 export type Slide = {
@@ -138,7 +138,7 @@ export function textesSlide(s: Slide, langue: string): string {
   if (t.style === "liste") return [...t.lignes.map((l) => l.texte[langue] ?? ""), ...(t.blocs ?? []).map((b) => b.texte[langue] ?? "")].filter(Boolean).join("\n");
   return t.style === "couverture"
     ? [t.titre[langue], t.sous_titre?.[langue]].filter(Boolean).join("\n")
-    : [t.titre[langue], t.phrase[langue]].filter(Boolean).join("\n");
+    : [t.titre[langue], t.phrase?.[langue]].filter(Boolean).join("\n");
 }
 function slideComplete(s: Slide, l: string): boolean {
   const t = s.texte;
@@ -146,7 +146,7 @@ function slideComplete(s: Slide, l: string): boolean {
   if (t?.style === "liste") return t.lignes.every((x) => !!x.texte[l]?.trim()) && (t.blocs ?? []).every((b) => !!b.texte[l]?.trim()) && (!s.calyra || !!s.calyra.carte[l]);
   if (t && !t.titre[l]?.trim()) return false;
   if (t?.style === "couverture" && t.sous_titre && !t.sous_titre[l]?.trim()) return false;
-  if (t?.style === "point" && !t.phrase[l]?.trim()) return false;
+  if (t?.style === "point" && t.phrase && !t.phrase[l]?.trim()) return false;
   if (s.calyra && !s.calyra.carte[l]) return false;
   return true;
 }
@@ -231,7 +231,7 @@ function couverture(ctx: SKRSContext2D, t: Extract<Texte, { style: "couverture" 
 /** Un point : le numéro espacé, le titre en capitales grasses, la phrase en serif espacé. */
 function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue: string) {
   const titre = capitales(t.titre[langue], langue);
-  const phrase = t.phrase[langue];
+  const phrase = t.phrase?.[langue] ?? "";
   const m = t.mise ?? {};
   const sans = m.police === "sans";
   const policeP = sans ? "PhraseSans" : "Phrase";
@@ -254,7 +254,7 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
     const yTitre = t.haut + 54 + ((m.titre_haut ?? 138) - 54) + tt * 0.75;
     const yPhrase = yTitre + (lt.length - 1) * pasT + (m.ecart_phrase !== undefined ? m.ecart_phrase * k : 61 * k + tp * 0.95);
     const nb = lp.length + puces.length;
-    const fin = yPhrase + (nb - 1) * pasP + tp * 0.3;
+    const fin = nb ? yPhrase + (nb - 1) * pasP + tp * 0.3 : yTitre + (lt.length - 1) * pasT + tt * 0.05;
     if (fin > t.bas) continue;
     ctx.textAlign = "center";
     ctx.fillStyle = NOIR;

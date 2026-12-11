@@ -32,12 +32,19 @@
     "sr": "Kako da joj nedostaješ.",
     "pt-BR": "Como fazer ela sentir sua falta.",
     "ro": "Cum să-i lipsești.",
-    "de": "Wie du ihr fehlst.",
+    "de": "So lässt du sie dich vermissen.",
     "tr": "Ona kendini nasıl özletirsin.",
-    "lv": "Kā likt viņai tevi pietrūkt.",
-    "cs": "Jak jí začít chybět.",
+    "lv": "Kā panākt, lai viņai tevis trūkst.",
+    "cs": "Jak zařídit, aby se jí po tobě stýskalo.",
     "sk": "Ako jej začať chýbať.",
-    "es": "Cómo hacer que te extrañe."
+    "es": "Cómo hacer que te extrañe.",
+    "pl": "Jak sprawić, by za tobą tęskniła.",
+    "hr": "Kako napraviti da joj nedostaješ.",
+    "lt": "Kaip padaryti, kad jai tavęs pasigestų.",
+    "fr": "Comment faire que tu lui manques.",
+    "fi": "Näin saat hänet kaipaamaan sinua.",
+    "bg": "Как да накараш да ѝ липсваш.",
+    "sv": "Så får du henne att sakna dig."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #attraction ",
@@ -53,7 +60,14 @@
     "lv": "#attiecības #padomivīriešiem #randiņi ",
     "cs": "#vztahy #radyprochlapy #randění ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -83,22 +97,43 @@
         "titre": "CUM SĂ-I\nLIPSEȘTI."
       },
       "de": {
-        "titre": "WIE DU IHR\nFEHLST."
+        "titre": "SO LÄSST DU\nSIE DICH\nVERMISSEN."
       },
       "tr": {
         "titre": "ONA NASIL\nÖZLETİRSİN."
       },
       "lv": {
-        "titre": "KĀ LIKT\nVIŅAI TEVI\nPIETRŪKT."
+        "titre": "KĀ PANĀKT,\nLAI VIŅAI\nTEVIS TRŪKST."
       },
       "cs": {
-        "titre": "JAK JÍ\nZAČÍT CHYBĚT."
+        "titre": "JAK ZAŘÍDIT,\nABY SE JÍ\nPO TOBĚ STÝSKALO."
       },
       "sk": {
         "titre": "AKO JEJ\nZAČAŤ CHÝBAŤ."
       },
       "es": {
         "titre": "CÓMO HACER\nQUE TE EXTRAÑE."
+      },
+      "pl": {
+        "titre": "JAK SPRAWIĆ,\nBY ZA TOBĄ\nTĘSKNIŁA."
+      },
+      "hr": {
+        "titre": "KAKO NAPRAVITI\nDA JOJ\nNEDOSTAJEŠ."
+      },
+      "lt": {
+        "titre": "KAIP PADARYTI,\nKAD JAI TAVĘS\nPASIGESTŲ."
+      },
+      "fr": {
+        "titre": "COMMENT FAIRE\nQUE TU\nLUI MANQUES."
+      },
+      "fi": {
+        "titre": "NÄIN SAAT HÄNET\nKAIPAAMAAN\nSINUA."
+      },
+      "bg": {
+        "titre": "КАК ДА НАКАРАШ\nДА ТИ ЛИПСВА."
+      },
+      "sv": {
+        "titre": "SÅ FÅR DU HENNE\nATT SAKNA DIG."
       }
     },
     {
@@ -162,8 +197,8 @@
       "de": {
         "titre": "Hab ein Leben, von dem sie hören will.",
         "paragraphes": [
-          "Deine Freunde, dein Training, woran du arbeitest.",
-          "Ein volles Leben zieht an."
+          "Deine Freunde, dein Training,\nwas du aufbaust.",
+          "Ein erfülltes Leben ist magnetisch."
         ]
       },
       "tr": {
@@ -174,16 +209,16 @@
         ]
       },
       "lv": {
-        "titre": "Dzīvo dzīvi, par kuru gribas dzirdēt.",
+        "titre": "Ir dzīve, par ko viņa grib dzirdēt.",
         "paragraphes": [
-          "Tavi draugi, treniņi, tas, ko tu būvē.",
-          "Piepildīta dzīve pievelk."
+          "Tavi draugi, tavi treniņi,\nko tu būvē.",
+          "Pilnvērtīga dzīve ir magnētiska."
         ]
       },
       "cs": {
         "titre": "Měj život, o kterém chce slyšet.",
         "paragraphes": [
-          "Tvoji kamarádi, trénink, to, co buduješ.",
+          "Tvoji přátelé, tvůj trénink,\nco budujete.",
           "Plný život přitahuje."
         ]
       },
@@ -199,6 +234,55 @@
         "paragraphes": [
           "Tus amigos, tu entrenamiento, lo que estás construyendo.",
           "Una vida llena atrae."
+        ]
+      },
+      "pl": {
+        "titre": "Miej życie, o którym chce słuchać.",
+        "paragraphes": [
+          "Twoi przyjaciele, twój trening,\nto, co budujesz.",
+          "Pełne życie przyciąga."
+        ]
+      },
+      "hr": {
+        "titre": "Imaj život o kojem želi slušati.",
+        "paragraphes": [
+          "Tvoji prijatelji, tvoji treninzi,\nono što gradiš.",
+          "Ispunjen život privlači."
+        ]
+      },
+      "lt": {
+        "titre": "Turėk gyvenimą, apie kurį verta girdėti.",
+        "paragraphes": [
+          "Tavo draugai, tavo treniruotės,\nką tu kuri.",
+          "Pilnas gyvenimas traukia."
+        ]
+      },
+      "fr": {
+        "titre": "Aie une vie qu'elle veut connaître.",
+        "paragraphes": [
+          "Tes amis, ton entraînement,\nce que tu construis.",
+          "Une vie remplie est magnétique."
+        ]
+      },
+      "fi": {
+        "titre": "Elä elämää, josta hän haluaa kuulla.",
+        "paragraphes": [
+          "Ystäväsi, treenisi,\nmitä rakennat.",
+          "Täysi elämä on magneettinen."
+        ]
+      },
+      "bg": {
+        "titre": "Имай живот, за който тя иска да чува.",
+        "paragraphes": [
+          "Приятелите ти, тренировките ти,\nкакво изграждаш.",
+          "Пълноценният живот привлича."
+        ]
+      },
+      "sv": {
+        "titre": "Ha ett liv hon vill höra om.",
+        "paragraphes": [
+          "Dina vänner, din träning,\nvad du bygger.",
+          "Ett fullt liv är magnetiskt."
         ]
       }
     },
@@ -261,10 +345,10 @@
         ]
       },
       "de": {
-        "titre": "Geh, solange es noch schön ist.",
+        "titre": "Geh, solange es noch Spaß macht.",
         "paragraphes": [
-          "Beende das Date im besten Moment, nicht wenn euch der Gesprächsstoff ausgeht.",
-          "Sie wird das nächste wollen."
+          "Beende das Date im besten Moment,\nnicht wenn dir der Stoff ausgeht.",
+          "Sie will das nächste."
         ]
       },
       "tr": {
@@ -275,16 +359,16 @@
         ]
       },
       "lv": {
-        "titre": "Ej, kamēr vēl ir jautri.",
+        "titre": "Ej projām, kamēr vēl ir jautri.",
         "paragraphes": [
-          "Beidz randiņu labākajā brīdī, nevis kad pietrūkst sarunu.",
+          "Beidz randiņu labākajā brīdī,\nnevis kad vairs nav ko teikt.",
           "Viņa gribēs nākamo."
         ]
       },
       "cs": {
-        "titre": "Odejdi, dokud je to ještě fajn.",
+        "titre": "Odejdi, dokud je to zábava.",
         "paragraphes": [
-          "Ukonči rande v nejlepší chvíli, ne až vám dojdou témata.",
+          "Ukonči rande v nejlepším okamžiku,\nne když ti dojdou slova.",
           "Bude chtít další."
         ]
       },
@@ -300,6 +384,55 @@
         "paragraphes": [
           "Termina la cita en su mejor momento, no cuando ya no hay de qué hablar.",
           "Querrá la siguiente."
+        ]
+      },
+      "pl": {
+        "titre": "Wyjdź, póki jest fajnie.",
+        "paragraphes": [
+          "Zakończ randkę w najlepszym momencie,\nnie gdy kończą ci się tematy.",
+          "Będzie chciała następnej."
+        ]
+      },
+      "hr": {
+        "titre": "Idi dok je još zabavno.",
+        "paragraphes": [
+          "Završi spoj u najboljem trenutku,\nne kad ostaneš bez tema.",
+          "Htjet će sljedeći."
+        ]
+      },
+      "lt": {
+        "titre": "Išeik, kol dar smagu.",
+        "paragraphes": [
+          "Baik pasimatymą geriausią akimirką,\nne tada, kai baigiasi temos.",
+          "Ji norės kito."
+        ]
+      },
+      "fr": {
+        "titre": "Pars tant que c'est agréable.",
+        "paragraphes": [
+          "Termine le rendez-vous à son meilleur moment,\npas quand tu n'as plus rien à dire.",
+          "Elle voudra le suivant."
+        ]
+      },
+      "fi": {
+        "titre": "Lähde, kun on vielä hauskaa.",
+        "paragraphes": [
+          "Lopeta treffit parhaalla hetkellä,\nei kun sanottavaa loppuu.",
+          "Hän haluaa seuraavat."
+        ]
+      },
+      "bg": {
+        "titre": "Тръгни, докато е още забавно.",
+        "paragraphes": [
+          "Приключи срещата в най-хубавия момент,\nне когато свършат темите.",
+          "Тя ще иска следващата."
+        ]
+      },
+      "sv": {
+        "titre": "Gå medan det fortfarande är kul.",
+        "paragraphes": [
+          "Avsluta dejten i dess bästa ögonblick,\ninte när du får slut på saker att säga.",
+          "Hon vill ha nästa."
         ]
       }
     },
@@ -379,9 +512,9 @@
         ]
       },
       "de": {
-        "titre": "Lass ihr eine Geschichte da.",
+        "titre": "Hinterlasse ihr eine Geschichte.",
         "avant": [
-          "Van Gogh malte das auf die Rückseite eines älteren Bildes. Eine neue Leinwand konnte er sich nicht leisten."
+          "Van Gogh malte das auf die Rückseite\neines älteren Bildes.\nEr konnte sich keine neue Leinwand leisten."
         ],
         "apres": [
           "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
@@ -399,7 +532,7 @@
       "lv": {
         "titre": "Atstāj viņai stāstu.",
         "avant": [
-          "Van Gogs to uzgleznoja uz vecākas gleznas otras puses. Jaunam audeklam viņam nepietika naudas."
+          "Van Gogs to uzgleznoja uz vecākas\ngleznas otras puses.\nViņš nevarēja atļauties jaunu audeklu."
         ],
         "apres": [
           "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
@@ -408,7 +541,7 @@
       "cs": {
         "titre": "Nech jí příběh.",
         "avant": [
-          "Van Gogh to namaloval na rub staršího obrazu. Na nové plátno neměl peníze."
+          "Van Gogh to namaloval na rub\nstaršího obrazu.\nNa nové plátno neměl peníze."
         ],
         "apres": [
           "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
@@ -430,6 +563,69 @@
         ],
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "pl": {
+        "titre": "Zostaw jej historię.",
+        "avant": [
+          "Van Gogh namalował to na odwrocie\nstarszego obrazu.\nNie było go stać na nowe płótno."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Ostavi joj priču.",
+        "avant": [
+          "Van Gogh je ovo naslikao na poleđini\nstarije slike.\nNije si mogao priuštiti novo platno."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Palik jai istoriją.",
+        "avant": [
+          "Van Gogas tai nutapė ant senesnio\npaveikslo nugarėlės.\nNeturėjo pinigų naujam audeklui."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Laisse-lui une histoire.",
+        "avant": [
+          "Van Gogh a peint ça au dos\nd'un tableau plus ancien.\nIl n'avait pas les moyens d'une nouvelle toile."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Jätä hänelle tarina.",
+        "avant": [
+          "Van Gogh maalasi tämän vanhemman\nmaalauksen taakse.\nHänellä ei ollut varaa uuteen kankaaseen."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Остави ѝ история.",
+        "avant": [
+          "Ван Гог е нарисувал това на гърба\nна по-стара картина.\nНе е могъл да си позволи ново платно."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Lämna henne med en historia.",
+        "avant": [
+          "Van Gogh målade den här på baksidan\nav en äldre målning.\nHan hade inte råd med en ny duk."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
         ]
       }
     },
@@ -492,9 +688,9 @@
         ]
       },
       "de": {
-        "titre": "Schreib weniger, sag mehr.",
+        "titre": "Schreib weniger, meine mehr.",
         "paragraphes": [
-          "Eine gute Nachricht schlägt zwanzig „Hey“.",
+          "Eine gute Nachricht schlägt\nzwanzig „Hey“.",
           "Mach jede lesenswert."
         ]
       },
@@ -506,16 +702,16 @@
         ]
       },
       "lv": {
-        "titre": "Raksti mazāk, saki vairāk.",
+        "titre": "Raksti mazāk, nozīmē vairāk.",
         "paragraphes": [
-          "Viena laba ziņa pārspēj divdesmit „čau”.",
-          "Lai katra ir lasīšanas vērta."
+          "Viena laba ziņa uzvar\ndivdesmit „čau”.",
+          "Padari katru vērtu lasīšanas."
         ]
       },
       "cs": {
-        "titre": "Piš míň, řekni víc.",
+        "titre": "Piš méně, říkej víc.",
         "paragraphes": [
-          "Jedna dobrá zpráva vydá za dvacet „ahoj“.",
+          "Jedna dobrá zpráva přebije\ndvacet „ahoj“.",
           "Ať stojí každá za přečtení."
         ]
       },
@@ -531,6 +727,55 @@
         "paragraphes": [
           "Un buen mensaje vale más que veinte “hola”.",
           "Que cada uno valga la pena."
+        ]
+      },
+      "pl": {
+        "titre": "Pisz mniej, znaczy więcej.",
+        "paragraphes": [
+          "Jedna dobra wiadomość bije\ndwadzieścia „hej”.",
+          "Niech każda będzie warta przeczytania."
+        ]
+      },
+      "hr": {
+        "titre": "Piši manje, znači više.",
+        "paragraphes": [
+          "Jedna dobra poruka pobjeđuje\ndvadeset „hej”.",
+          "Neka svaka bude vrijedna čitanja."
+        ]
+      },
+      "lt": {
+        "titre": "Rašyk mažiau, reikšk daugiau.",
+        "paragraphes": [
+          "Viena gera žinutė nugali\ndvidešimt „labas”.",
+          "Padaryk kiekvieną vertą skaityti."
+        ]
+      },
+      "fr": {
+        "titre": "Écris moins, dis plus.",
+        "paragraphes": [
+          "Un bon message vaut mieux\nque vingt « salut ».",
+          "Fais que chacun vaille la peine d'être lu."
+        ]
+      },
+      "fi": {
+        "titre": "Kirjoita vähemmän, tarkoita enemmän.",
+        "paragraphes": [
+          "Yksi hyvä viesti voittaa\nkaksikymmentä ”moi”.",
+          "Tee jokaisesta lukemisen arvoinen."
+        ]
+      },
+      "bg": {
+        "titre": "Пиши по-малко, значи повече.",
+        "paragraphes": [
+          "Едно хубаво съобщение бие\nдвайсет „здрасти”.",
+          "Направи всяко достойно за четене."
+        ]
+      },
+      "sv": {
+        "titre": "Skriv mindre, mena mer.",
+        "paragraphes": [
+          "Ett bra meddelande slår\ntjugo ”hej”.",
+          "Gör varje värt att läsa."
         ]
       }
     },
@@ -593,10 +838,10 @@
         ]
       },
       "de": {
-        "titre": "Gib ihr Raum, auf dich zuzugehen.",
+        "titre": "Gib ihr Raum, zu dir zu kommen.",
         "paragraphes": [
-          "Lauf nicht jeder Stille hinterher.",
-          "Interesse wächst, wenn es Raum hat."
+          "Jag nicht jedem Schweigen hinterher.",
+          "Interesse wächst, wenn es Platz hat."
         ]
       },
       "tr": {
@@ -607,14 +852,14 @@
         ]
       },
       "lv": {
-        "titre": "Dod viņai vietu nākt pie tevis.",
+        "titre": "Dod viņai vietu pienākt pie tevis.",
         "paragraphes": [
           "Nedzenies pakaļ katram klusumam.",
-          "Interese aug, kad tai ir vieta."
+          "Interese aug, kad ir vieta."
         ]
       },
       "cs": {
-        "titre": "Dej jí prostor, ať přijde sama.",
+        "titre": "Dej jí prostor přijít k tobě.",
         "paragraphes": [
           "Nehoň každé ticho.",
           "Zájem roste, když má prostor."
@@ -632,6 +877,55 @@
         "paragraphes": [
           "No persigas cada silencio.",
           "El interés crece cuando tiene espacio."
+        ]
+      },
+      "pl": {
+        "titre": "Daj jej przestrzeń, by przyszła do ciebie.",
+        "paragraphes": [
+          "Nie ścigaj każdej ciszy.",
+          "Zainteresowanie rośnie, gdy ma miejsce."
+        ]
+      },
+      "hr": {
+        "titre": "Daj joj prostor da dođe k tebi.",
+        "paragraphes": [
+          "Ne juri svaku tišinu.",
+          "Zanimanje raste kad ima prostora."
+        ]
+      },
+      "lt": {
+        "titre": "Duok jai erdvės ateiti pas tave.",
+        "paragraphes": [
+          "Negaudyk kiekvienos tylos.",
+          "Susidomėjimas auga, kai yra erdvės."
+        ]
+      },
+      "fr": {
+        "titre": "Laisse-lui la place de venir à toi.",
+        "paragraphes": [
+          "Ne poursuis pas chaque silence.",
+          "L'intérêt grandit quand il a de la place."
+        ]
+      },
+      "fi": {
+        "titre": "Anna hänelle tilaa tulla luoksesi.",
+        "paragraphes": [
+          "Älä jahtaa jokaista hiljaisuutta.",
+          "Kiinnostus kasvaa, kun sille on tilaa."
+        ]
+      },
+      "bg": {
+        "titre": "Дай ѝ място да дойде при теб.",
+        "paragraphes": [
+          "Не гони всяко мълчание.",
+          "Интересът расте, когато има място."
+        ]
+      },
+      "sv": {
+        "titre": "Ge henne utrymme att komma till dig.",
+        "paragraphes": [
+          "Jaga inte varje tystnad.",
+          "Intresse växer när det får plats."
         ]
       }
     },
@@ -696,7 +990,7 @@
       "de": {
         "titre": "Die Regel hinter allem",
         "paragraphes": [
-          "Jemanden vermissen beginnt damit, die Zeit mit ihm zu genießen.",
+          "Jemanden zu vermissen beginnt damit,\nihn zu genießen.",
           "**Ein Junge klammert.**\n**Ein Mann lässt sie mehr wollen.**"
         ]
       },
@@ -710,15 +1004,15 @@
       "lv": {
         "titre": "Noteikums aiz visa",
         "paragraphes": [
-          "Ilgas sākas ar prieku būt kopā.",
-          "**Puika pieķeras.**\n**Vīrietis atstāj viņu, gribot vēl.**"
+          "Pietrūkšana sākas ar to,\nka ar tevi ir labi.",
+          "**Zēns pieķeras.**\n**Vīrs atstāj vēlmi pēc vairāk.**"
         ]
       },
       "cs": {
         "titre": "Pravidlo za tím vším",
         "paragraphes": [
-          "Chybět někomu začíná tím, že je s tebou dobře.",
-          "**Kluk se lepí.**\n**Chlap ji nechá chtít víc.**"
+          "Stýskání začíná tím,\nže je s tebou dobře.",
+          "**Kluk se drží.**\n**Muž v ní nechá touhu po víc.**"
         ]
       },
       "sk": {
@@ -733,6 +1027,55 @@
         "paragraphes": [
           "Extrañar a alguien empieza por disfrutarlo.",
           "**Un niño se aferra.**\n**Un hombre la deja con ganas de más.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Tęsknota zaczyna się od tego,\nże dobrze jej z tobą.",
+          "**Chłopiec się czepia.**\n**Mężczyzna zostawia niedosyt.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Nedostajanje počinje\nuživanjem u tebi.",
+          "**Dječak se lijepi.**\n**Muškarac ostavlja žudnju za više.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Pasiilgimas prasideda nuo to,\nkad su tavimi gera.",
+          "**Berniukas kabinasi.**\n**Vyras palieka norą daugiau.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Manquer à quelqu'un commence\npar lui faire plaisir.",
+          "**Un garçon s'accroche.**\n**Un homme lui laisse en vouloir plus.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Kaipaus alkaa siitä,\nettä hänellä on sinun kanssasi hyvä.",
+          "**Poika roikkuu.**\n**Mies jättää hänet haluamaan lisää.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Липсата започва с това,\nче ѝ е приятно с теб.",
+          "**Момчето се лепи.**\n**Мъжът оставя желание за още.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Att sakna någon börjar med\natt njuta av dem.",
+          "**En pojke klamrar sig fast.**\n**En man får henne att vilja ha mer.**"
         ]
       }
     },
@@ -806,6 +1149,41 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

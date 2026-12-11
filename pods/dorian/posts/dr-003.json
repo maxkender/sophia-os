@@ -16,7 +16,17 @@
   "sv": "5 böcker som är sjukt jävla svåra",
   "nl": "5 boeken die echt verdomd moeilijk zijn",
   "hu": "5 könyv, ami tényleg k*rva nehéz",
-  "sr": "5 knjiga koje su stvarno j*beno teške"
+  "sr": "5 knjiga koje su stvarno j*beno teške",
+  "bg": "5 книги, които са наистина ш*бано трудни",
+  "cs": "5 knih, které jsou fakt k*revsky těžké",
+  "el": "5 βιβλία που είναι πραγματικά γ*μημένα δύσκολα",
+  "fi": "5 kirjaa, jotka ovat oikeasti v*tun vaikeita",
+  "fr": "5 livres vraiment p*tain de difficiles",
+  "hr": "5 knjiga koje su stvarno j*beno teške",
+  "lt": "5 knygos, kurios tikrai prakeiktai sunkios",
+  "lv": "5 grāmatas, kas tiešām ir sasodīti grūtas",
+  "pl": "5 książek, które są naprawdę k*rewsko trudne",
+  "sk": "5 kníh, ktoré sú fakt k*rva ťažké"
  },
  "legendes": {
   "en": "#niche #booktok #books #lockedin #selfimprovement",
@@ -27,7 +37,17 @@
   "sv": "#booktok #böcker #klassiker #läsning",
   "nl": "#booktok #boeken #klassiekers #lezen",
   "hu": "#booktok #könyvek #klasszikusok #olvasás",
-  "sr": "#knjige #klasici #čitanje #znanje"
+  "sr": "#knjige #klasici #čitanje #znanje",
+  "bg": "#книги #четене #класика #знание",
+  "cs": "#knihy #čtení #klasika #nika",
+  "el": "#βιβλία #διάβασμα #κλασικά #γνώση",
+  "fi": "#kirjat #lukeminen #klassikot #tieto",
+  "fr": "#livres #lecture #classiques #niche",
+  "hr": "#knjige #čitanje #klasici #znanje",
+  "lt": "#knygos #skaitymas #klasika #žinios",
+  "lv": "#grāmatas #lasīšana #klasika #zināšanas",
+  "pl": "#książki #czytanie #klasyka #wiedza",
+  "sk": "#knihy #čítanie #klasika #nika"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -81,6 +101,56 @@
     "titre": "5 knjiga koje su stvarno j*beno teške",
     "image": "images/bibliotheque.jpg",
     "legende": "(srećno)"
+   },
+   "bg": {
+    "titre": "5 книги, които са наистина ш*бано трудни",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(успех)"
+   },
+   "cs": {
+    "titre": "5 knih, které jsou fakt k*revsky těžké",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(hodně štěstí)"
+   },
+   "el": {
+    "titre": "5 βιβλία που είναι πραγματικά γ*μημένα δύσκολα",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(καλή τύχη)"
+   },
+   "fi": {
+    "titre": "5 kirjaa, jotka ovat oikeasti v*tun vaikeita",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(onnea)"
+   },
+   "fr": {
+    "titre": "5 livres vraiment p*tain de difficiles",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(bon courage)"
+   },
+   "hr": {
+    "titre": "5 knjiga koje su stvarno j*beno teške",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(sretno)"
+   },
+   "lt": {
+    "titre": "5 knygos, kurios tikrai prakeiktai sunkios",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(sėkmės)"
+   },
+   "lv": {
+    "titre": "5 grāmatas, kas tiešām ir sasodīti grūtas",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(veiksmi)"
+   },
+   "pl": {
+    "titre": "5 książek, które są naprawdę k*rewsko trudne",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(powodzenia)"
+   },
+   "sk": {
+    "titre": "5 kníh, ktoré sú fakt k*rva ťažké",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(veľa šťastia)"
    }
   },
   {
@@ -147,6 +217,76 @@
     "citation": "preko 500 likova. većina ima po tri imena.",
     "texte": "tolstoj prati pet porodica kroz napoleonovu invaziju na rusiju. više od 1.200 strana, a svaki lik ima ime, ime po ocu i nadimak. vodi spisak",
     "image": "images/champ-bataille.jpg"
+   },
+   "bg": {
+    "titre": "Война и мир",
+    "difficulte": "22/50",
+    "citation": "500+ героя. повечето имат три имена.",
+    "texte": "толстой проследява пет семейства по време на нахлуването на наполеон в русия. над 1200 страници и всеки герой има име, бащино име и прякор. води си списък",
+    "image": "images/champ-bataille.jpg"
+   },
+   "cs": {
+    "titre": "Vojna a mír",
+    "difficulte": "22/50",
+    "citation": "500+ postav. většina má tři jména.",
+    "texte": "tolstoj sleduje pět rodin během napoleonova tažení do ruska. přes 1 200 stran a každá postava má jméno, otčestvo a přezdívku. dělej si seznam",
+    "image": "images/champ-bataille.jpg"
+   },
+   "el": {
+    "titre": "Πόλεμος και ειρήνη",
+    "difficulte": "22/50",
+    "citation": "500+ χαρακτήρες. οι περισσότεροι έχουν τρία ονόματα.",
+    "texte": "ο τολστόι ακολουθεί πέντε οικογένειες στην εισβολή του ναπολέοντα στη ρωσία. πάνω από 1.200 σελίδες και κάθε ήρωας έχει όνομα, πατρώνυμο και παρατσούκλι. κράτα λίστα",
+    "image": "images/champ-bataille.jpg"
+   },
+   "fi": {
+    "titre": "Sota ja rauha",
+    "difficulte": "22/50",
+    "citation": "500+ henkilöä. useimmilla kolme nimeä.",
+    "texte": "tolstoi seuraa viittä perhettä napoleonin hyökätessä venäjälle. yli 1 200 sivua, ja jokaisella hahmolla on etunimi, isännimi ja lempinimi. pidä listaa",
+    "image": "images/champ-bataille.jpg"
+   },
+   "fr": {
+    "titre": "Guerre et Paix",
+    "difficulte": "22/50",
+    "citation": "500+ personnages. la plupart ont trois noms.",
+    "texte": "tolstoï suit cinq familles pendant l'invasion de la russie par napoléon. plus de 1 200 pages, et chaque personnage a un prénom, un patronyme et un surnom. fais-toi une liste",
+    "image": "images/champ-bataille.jpg"
+   },
+   "hr": {
+    "titre": "Rat i mir",
+    "difficulte": "22/50",
+    "citation": "500+ likova. većina ima tri imena.",
+    "texte": "tolstoj prati pet obitelji tijekom napoleonove invazije na rusiju. preko 1200 stranica i svaki lik ima ime, očinsko ime i nadimak. vodi popis",
+    "image": "images/champ-bataille.jpg"
+   },
+   "lt": {
+    "titre": "Karas ir taika",
+    "difficulte": "22/50",
+    "citation": "500+ veikėjų. dauguma turi tris vardus.",
+    "texte": "tolstojus seka penkias šeimas napoleono įsiveržimo į rusiją metu. daugiau nei 1 200 puslapių, ir kiekvienas veikėjas turi vardą, tėvavardį ir pravardę. vesk sąrašą",
+    "image": "images/champ-bataille.jpg"
+   },
+   "lv": {
+    "titre": "Karš un miers",
+    "difficulte": "22/50",
+    "citation": "500+ tēlu. lielākajai daļai ir trīs vārdi.",
+    "texte": "tolstojs seko piecām ģimenēm napoleona iebrukuma krievijā laikā. vairāk nekā 1200 lappušu, un katram tēlam ir vārds, tēvvārds un iesauka. veido sarakstu",
+    "image": "images/champ-bataille.jpg"
+   },
+   "pl": {
+    "titre": "Wojna i pokój",
+    "difficulte": "22/50",
+    "citation": "500+ postaci. większość ma trzy imiona.",
+    "texte": "tołstoj śledzi pięć rodzin w czasie najazdu napoleona na rosję. ponad 1200 stron, a każda postać ma imię, imię odojcowskie i przezwisko. rób listę",
+    "image": "images/champ-bataille.jpg"
+   },
+   "sk": {
+    "titre": "Vojna a mier",
+    "difficulte": "22/50",
+    "citation": "500+ postáv. väčšina má tri mená.",
+    "texte": "tolstoj sleduje päť rodín počas napoleonovho vpádu do ruska. vyše 1 200 strán a každá postava má meno, otcovské meno a prezývku. rob si zoznam",
+    "image": "images/champ-bataille.jpg"
    }
   },
   {
@@ -212,6 +352,76 @@
     "difficulte": "27/50",
     "citation": "nedelju dana ćeš se svađati s izmišljenim monahom.",
     "texte": "poslednji dostojevskijev roman: ubistvo, tri brata i pitanje da li bog postoji. samo poglavlje \"veliki inkvizitor\" je ceo kurs filozofije",
+    "image": "images/deux-moines.jpg"
+   },
+   "bg": {
+    "titre": "Братя Карамазови",
+    "difficulte": "27/50",
+    "citation": "цяла седмица ще спориш с измислен монах.",
+    "texte": "последният роман на достоевски: убийство, трима братя и въпросът дали бог съществува. само главата „великият инквизитор“ е цял курс по философия",
+    "image": "images/deux-moines.jpg"
+   },
+   "cs": {
+    "titre": "Bratři Karamazovi",
+    "difficulte": "27/50",
+    "citation": "týden se budeš hádat s vymyšleným mnichem.",
+    "texte": "dostojevského poslední román: vražda, tři bratři a otázka, jestli existuje bůh. samotná kapitola „velký inkvizitor“ je celý kurz filozofie",
+    "image": "images/deux-moines.jpg"
+   },
+   "el": {
+    "titre": "Αδελφοί Καραμαζόφ",
+    "difficulte": "27/50",
+    "citation": "θα μαλώνεις με έναν φανταστικό μοναχό μια βδομάδα.",
+    "texte": "το τελευταίο μυθιστόρημα του ντοστογιέφσκι: ένας φόνος, τρία αδέλφια και το ερώτημα αν υπάρχει θεός. μόνο το κεφάλαιο «ο μέγας ιεροεξεταστής» είναι ολόκληρο μάθημα φιλοσοφίας",
+    "image": "images/deux-moines.jpg"
+   },
+   "fi": {
+    "titre": "Karamazovin veljekset",
+    "difficulte": "27/50",
+    "citation": "väittelet viikon keksityn munkin kanssa.",
+    "texte": "dostojevskin viimeinen romaani: murha, kolme veljestä ja kysymys siitä, onko jumalaa. pelkkä luku ”suurinkvisiittori” on kokonainen filosofian kurssi",
+    "image": "images/deux-moines.jpg"
+   },
+   "fr": {
+    "titre": "Les Frères Karamazov",
+    "difficulte": "27/50",
+    "citation": "tu vas débattre avec un moine fictif pendant une semaine.",
+    "texte": "le dernier roman de dostoïevski : un meurtre, trois frères et la question de l'existence de dieu. le chapitre « le grand inquisiteur » est à lui seul un cours de philo",
+    "image": "images/deux-moines.jpg"
+   },
+   "hr": {
+    "titre": "Braća Karamazovi",
+    "difficulte": "27/50",
+    "citation": "tjedan dana prepirat ćeš se s izmišljenim redovnikom.",
+    "texte": "dostojevskijev posljednji roman: ubojstvo, tri brata i pitanje postoji li bog. samo poglavlje „veliki inkvizitor“ cijeli je tečaj filozofije",
+    "image": "images/deux-moines.jpg"
+   },
+   "lt": {
+    "titre": "Broliai Karamazovai",
+    "difficulte": "27/50",
+    "citation": "savaitę ginčysiesi su išgalvotu vienuoliu.",
+    "texte": "paskutinis dostojevskio romanas: žmogžudystė, trys broliai ir klausimas, ar dievas egzistuoja. vien skyrius „didysis inkvizitorius“ yra visas filosofijos kursas",
+    "image": "images/deux-moines.jpg"
+   },
+   "lv": {
+    "titre": "Brāļi Karamazovi",
+    "difficulte": "27/50",
+    "citation": "nedēļu strīdēsies ar izdomātu mūku.",
+    "texte": "dostojevska pēdējais romāns: slepkavība, trīs brāļi un jautājums, vai dievs eksistē. tikai nodaļa “lielais inkvizitors” jau ir vesels filozofijas kurss",
+    "image": "images/deux-moines.jpg"
+   },
+   "pl": {
+    "titre": "Bracia Karamazow",
+    "difficulte": "27/50",
+    "citation": "przez tydzień będziesz się kłócić z fikcyjnym mnichem.",
+    "texte": "ostatnia powieść dostojewskiego: morderstwo, trzech braci i pytanie, czy bóg istnieje. sam rozdział „wielki inkwizytor” to cały kurs filozofii",
+    "image": "images/deux-moines.jpg"
+   },
+   "sk": {
+    "titre": "Bratia Karamazovovci",
+    "difficulte": "27/50",
+    "citation": "týždeň sa budeš hádať s vymysleným mníchom.",
+    "texte": "posledný dostojevského román: vražda, traja bratia a otázka, či existuje boh. samotná kapitola „veľký inkvizítor“ je celý kurz filozofie",
     "image": "images/deux-moines.jpg"
    }
   },
@@ -280,6 +490,76 @@
     "citation": "moje zagrevanje pre svake od ovih.",
     "texte": "10 minuta dnevno. kao malo predavanje svako jutro: istorija, filozofija, nauka, ekonomija, pa kviz",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "difficulte": "4/50",
+    "citation": "моята загрявка преди всяка от тях.",
+    "texte": "10 минути на ден. като малка лекция всяка сутрин: история, философия, наука, икономика, после куиз",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "difficulte": "4/50",
+    "citation": "moje rozcvička před každou z nich.",
+    "texte": "10 minut denně. jako malá přednáška každé ráno: dějiny, filozofie, věda, ekonomie, pak kvíz",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "difficulte": "4/50",
+    "citation": "το ζέσταμά μου πριν από οποιοδήποτε από αυτά.",
+    "texte": "10 λεπτά τη μέρα. σαν μια μικρή διάλεξη κάθε πρωί: ιστορία, φιλοσοφία, επιστήμη, οικονομία, μετά ένα κουίζ",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "difficulte": "4/50",
+    "citation": "minun lämmittelyni ennen mitä tahansa näistä.",
+    "texte": "10 minuuttia päivässä. kuin pieni luento joka aamu: historiaa, filosofiaa, tiedettä, taloutta, sitten visa",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "difficulte": "4/50",
+    "citation": "mon échauffement avant n'importe lequel de ces livres.",
+    "texte": "10 minutes par jour. comme un mini-cours chaque matin : histoire, philo, sciences, économie, puis un quiz",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "citation": "moje zagrijavanje prije bilo koje od ovih.",
+    "texte": "10 minuta dnevno. kao malo predavanje svako jutro: povijest, filozofija, znanost, ekonomija, pa kviz",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "4/50",
+    "citation": "mano apšilimas prieš bet kurią iš jų.",
+    "texte": "10 minučių per dieną. kaip maža paskaita kiekvieną rytą: istorija, filosofija, mokslas, ekonomika, tada testas",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "4/50",
+    "citation": "mana iesildīšanās pirms jebkuras no tām.",
+    "texte": "10 minūtes dienā. kā maza lekcija katru rītu: vēsture, filozofija, zinātne, ekonomika, pēc tam tests",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "difficulte": "4/50",
+    "citation": "moja rozgrzewka przed każdą z nich.",
+    "texte": "10 minut dziennie. jak mały wykład każdego ranka: historia, filozofia, nauka, ekonomia, potem quiz",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "difficulte": "4/50",
+    "citation": "moja rozcvička pred ktoroukoľvek z nich.",
+    "texte": "10 minút denne. ako malá prednáška každé ráno: dejiny, filozofia, veda, ekonómia, potom kvíz",
+    "telephone": "cours"
    }
   },
   {
@@ -345,6 +625,76 @@
     "difficulte": "38/50",
     "citation": "istu rečenicu čitaćeš pet puta.",
     "texte": "kant, 1781. pita šta možemo da znamo pre bilo kakvog iskustva. ogromne rečenice, rečnik samo njegov. prvo pročitaj sažetak, pa knjigu",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "bg": {
+    "titre": "Критика на чистия разум",
+    "difficulte": "38/50",
+    "citation": "ще четеш едно изречение по пет пъти.",
+    "texte": "кант, 1781. той пита какво можем да знаем преди всякакъв опит. огромни изречения, собствен речник. първо прочети резюме, после книгата",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "cs": {
+    "titre": "Kritika čistého rozumu",
+    "difficulte": "38/50",
+    "citation": "jednu větu budeš číst pětkrát.",
+    "texte": "kant, 1781. ptá se, co můžeme vědět ještě před jakoukoli zkušeností. obří věty, vlastní slovník. nejdřív si přečti shrnutí, pak knihu",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "el": {
+    "titre": "Κριτική του καθαρού λόγου",
+    "difficulte": "38/50",
+    "citation": "θα διαβάζεις την ίδια πρόταση πέντε φορές.",
+    "texte": "καντ, 1781. ρωτά τι μπορούμε να ξέρουμε πριν από κάθε εμπειρία. τεράστιες προτάσεις, δικό του λεξιλόγιο. διάβασε πρώτα μια περίληψη, μετά το βιβλίο",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "fi": {
+    "titre": "Puhtaan järjen kritiikki",
+    "difficulte": "38/50",
+    "citation": "luet saman virkkeen viisi kertaa.",
+    "texte": "kant, 1781. hän kysyy, mitä voimme tietää ennen mitään kokemusta. valtavia virkkeitä, oma sanasto. lue ensin tiivistelmä, sitten kirja",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "fr": {
+    "titre": "Critique de la raison pure",
+    "difficulte": "38/50",
+    "citation": "tu liras la même phrase cinq fois.",
+    "texte": "kant, 1781. il se demande ce qu'on peut savoir avant toute expérience. des phrases immenses, un vocabulaire à lui. lis d'abord un résumé, puis le livre",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "hr": {
+    "titre": "Kritika čistog uma",
+    "difficulte": "38/50",
+    "citation": "istu rečenicu čitat ćeš pet puta.",
+    "texte": "kant, 1781. pita što možemo znati prije ikakvog iskustva. goleme rečenice, vlastiti rječnik. prvo pročitaj sažetak, onda knjigu",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "lt": {
+    "titre": "Grynojo proto kritika",
+    "difficulte": "38/50",
+    "citation": "tą patį sakinį skaitysi penkis kartus.",
+    "texte": "kantas, 1781. jis klausia, ką galime žinoti dar prieš bet kokią patirtį. milžiniški sakiniai, savas žodynas. pirma perskaityk santrauką, tada knygą",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "lv": {
+    "titre": "Tīrā prāta kritika",
+    "difficulte": "38/50",
+    "citation": "to pašu teikumu lasīsi piecas reizes.",
+    "texte": "kants, 1781. viņš jautā, ko varam zināt pirms jebkādas pieredzes. milzīgi teikumi, paša vārdnīca. vispirms izlasi kopsavilkumu, tad grāmatu",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "pl": {
+    "titre": "Krytyka czystego rozumu",
+    "difficulte": "38/50",
+    "citation": "to samo zdanie przeczytasz pięć razy.",
+    "texte": "kant, 1781. pyta, co możemy wiedzieć przed jakimkolwiek doświadczeniem. ogromne zdania, własny słownik. najpierw przeczytaj streszczenie, potem książkę",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "sk": {
+    "titre": "Kritika čistého rozumu",
+    "difficulte": "38/50",
+    "citation": "jednu vetu budeš čítať päťkrát.",
+    "texte": "kant, 1781. pýta sa, čo môžeme vedieť ešte pred akoukoľvek skúsenosťou. obrovské vety, vlastný slovník. najprv si prečítaj zhrnutie, potom knihu",
     "image": "images/philosophe-manet.jpg"
    }
   },
@@ -412,6 +762,76 @@
     "citation": "dobila je pulicera. tema: rekurzija.",
     "texte": "hofštater spaja matematiku, umetnost i muziku u jedno pitanje: kako značenje nastaje iz besmislenih simbola? više od 700 strana zagonetki, dijaloga i kornjače koja priča",
     "image": "images/escalier-infini.jpg"
+   },
+   "bg": {
+    "titre": "Гьодел, Ешер, Бах",
+    "difficulte": "41/50",
+    "citation": "спечели пулицър. за рекурсията е.",
+    "texte": "хофстатър вплита математика, изкуство и музика в един въпрос: как смисълът се ражда от безсмислени символи? над 700 страници загадки, диалози и говореща костенурка",
+    "image": "images/escalier-infini.jpg"
+   },
+   "cs": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "dostala pulitzera. je o rekurzi.",
+    "texte": "hofstadter splétá matematiku, umění a hudbu do jedné otázky: jak vzniká smysl z nesmyslných symbolů? přes 700 stran hádanek, dialogů a mluvící želvy",
+    "image": "images/escalier-infini.jpg"
+   },
+   "el": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "πήρε pulitzer. είναι για την αναδρομή.",
+    "texte": "ο hofstadter πλέκει μαθηματικά, τέχνη και μουσική σε ένα ερώτημα: πώς βγαίνει νόημα από σύμβολα χωρίς νόημα; πάνω από 700 σελίδες γρίφους, διαλόγους και μια χελώνα που μιλάει",
+    "image": "images/escalier-infini.jpg"
+   },
+   "fi": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "voitti pulitzerin. se kertoo rekursiosta.",
+    "texte": "hofstadter punoo matematiikan, taiteen ja musiikin yhdeksi kysymykseksi: miten merkitys syntyy merkityksettömistä symboleista? yli 700 sivua arvoituksia, dialogeja ja puhuva kilpikonna",
+    "image": "images/escalier-infini.jpg"
+   },
+   "fr": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "prix pulitzer. ça parle de récursivité.",
+    "texte": "hofstadter tisse maths, art et musique autour d'une question : comment le sens naît-il de symboles qui n'en ont pas ? plus de 700 pages d'énigmes, de dialogues et une tortue qui parle",
+    "image": "images/escalier-infini.jpg"
+   },
+   "hr": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "dobila je pulitzera. o rekurziji je.",
+    "texte": "hofstadter isprepliće matematiku, umjetnost i glazbu u jedno pitanje: kako smisao nastaje iz besmislenih simbola? preko 700 stranica zagonetki, dijaloga i kornjača koja govori",
+    "image": "images/escalier-infini.jpg"
+   },
+   "lt": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "laimėjo pulitzerį. ji apie rekursiją.",
+    "texte": "hofstadteris supina matematiką, meną ir muziką į vieną klausimą: kaip prasmė gimsta iš beprasmių simbolių? daugiau nei 700 puslapių galvosūkių, dialogų ir kalbantis vėžlys",
+    "image": "images/escalier-infini.jpg"
+   },
+   "lv": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "ieguva pulicera balvu. tā ir par rekursiju.",
+    "texte": "hofstedters sapin matemātiku, mākslu un mūziku vienā jautājumā: kā jēga rodas no bezjēdzīgiem simboliem? vairāk nekā 700 lappušu mīklu, dialogu un runājošs bruņurupucis",
+    "image": "images/escalier-infini.jpg"
+   },
+   "pl": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "dostała pulitzera. jest o rekurencji.",
+    "texte": "hofstadter splata matematykę, sztukę i muzykę w jedno pytanie: jak sens powstaje z pozbawionych sensu symboli? ponad 700 stron zagadek, dialogów i gadający żółw",
+    "image": "images/escalier-infini.jpg"
+   },
+   "sk": {
+    "titre": "Gödel, Escher, Bach",
+    "difficulte": "41/50",
+    "citation": "dostala pulitzera. je o rekurzii.",
+    "texte": "hofstadter spája matematiku, umenie a hudbu do jednej otázky: ako vzniká zmysel z nezmyselných symbolov? vyše 700 strán hádaniek, dialógov a hovoriaca korytnačka",
+    "image": "images/escalier-infini.jpg"
    }
   },
   {
@@ -477,6 +897,76 @@
     "difficulte": "48/50",
     "citation": "poslednje poglavlje je praktično osam rečenica.",
     "texte": "džojs, 1922. jedan običan dan u dablinu, 16. jun 1904, svako poglavlje u novom stilu. ljudi taj datum slave svake godine. trebaće ti vodič",
+    "image": "images/vague-renoir.jpg"
+   },
+   "bg": {
+    "titre": "Одисей",
+    "difficulte": "48/50",
+    "citation": "последната глава е почти осем изречения.",
+    "texte": "джойс, 1922. един обикновен ден в дъблин, 16 юни 1904, разказан във всяка глава с нов стил. хората празнуват тази дата всяка година. ще ти трябва пътеводител",
+    "image": "images/vague-renoir.jpg"
+   },
+   "cs": {
+    "titre": "Odysseus",
+    "difficulte": "48/50",
+    "citation": "poslední kapitola je skoro jen osm vět.",
+    "texte": "joyce, 1922. jeden obyčejný den v dublinu, 16. června 1904, každá kapitola jiným stylem. lidi ten den slaví každý rok. budeš potřebovat průvodce",
+    "image": "images/vague-renoir.jpg"
+   },
+   "el": {
+    "titre": "Οδυσσέας",
+    "difficulte": "48/50",
+    "citation": "το τελευταίο κεφάλαιο είναι σχεδόν οκτώ προτάσεις.",
+    "texte": "τζόις, 1922. μια συνηθισμένη μέρα στο δουβλίνο, 16 ιουνίου 1904, με νέο ύφος σε κάθε κεφάλαιο. ο κόσμος γιορτάζει αυτή την ημερομηνία κάθε χρόνο. θα χρειαστείς οδηγό",
+    "image": "images/vague-renoir.jpg"
+   },
+   "fi": {
+    "titre": "Odysseus",
+    "difficulte": "48/50",
+    "citation": "viimeinen luku on käytännössä kahdeksan virkettä.",
+    "texte": "joyce, 1922. yksi tavallinen päivä dublinissa, 16. kesäkuuta 1904, jokainen luku eri tyylillä. päivää juhlitaan joka vuosi. tarvitset oppaan",
+    "image": "images/vague-renoir.jpg"
+   },
+   "fr": {
+    "titre": "Ulysse",
+    "difficulte": "48/50",
+    "citation": "le dernier chapitre tient presque en huit phrases.",
+    "texte": "joyce, 1922. une journée ordinaire à dublin, le 16 juin 1904, racontée dans un style différent à chaque chapitre. on fête cette date chaque année. il te faudra un guide",
+    "image": "images/vague-renoir.jpg"
+   },
+   "hr": {
+    "titre": "Uliks",
+    "difficulte": "48/50",
+    "citation": "zadnje poglavlje je praktički osam rečenica.",
+    "texte": "joyce, 1922. jedan običan dan u dublinu, 16. lipnja 1904., svako poglavlje u novom stilu. ljudi taj datum slave svake godine. trebat će ti vodič",
+    "image": "images/vague-renoir.jpg"
+   },
+   "lt": {
+    "titre": "Ulisas",
+    "difficulte": "48/50",
+    "citation": "paskutinis skyrius beveik vien aštuoni sakiniai.",
+    "texte": "joyce'as, 1922. viena paprasta diena dubline, 1904 m. birželio 16-oji, kiekvienas skyrius vis kitu stiliumi. šią datą žmonės švenčia kasmet. prireiks vadovo",
+    "image": "images/vague-renoir.jpg"
+   },
+   "lv": {
+    "titre": "Uliss",
+    "difficulte": "48/50",
+    "citation": "pēdējā nodaļa ir gandrīz tikai astoņi teikumi.",
+    "texte": "džoiss, 1922. viena parasta diena dublinā, 1904. gada 16. jūnijs, katra nodaļa citā stilā. šo datumu cilvēki svin katru gadu. tev vajadzēs ceļvedi",
+    "image": "images/vague-renoir.jpg"
+   },
+   "pl": {
+    "titre": "Ulisses",
+    "difficulte": "48/50",
+    "citation": "ostatni rozdział to właściwie osiem zdań.",
+    "texte": "joyce, 1922. jeden zwykły dzień w dublinie, 16 czerwca 1904, każdy rozdział innym stylem. ludzie świętują tę datę co roku. będziesz potrzebować przewodnika",
+    "image": "images/vague-renoir.jpg"
+   },
+   "sk": {
+    "titre": "Odysseus",
+    "difficulte": "48/50",
+    "citation": "posledná kapitola je skoro len osem viet.",
+    "texte": "joyce, 1922. jeden obyčajný deň v dubline, 16. júna 1904, každá kapitola iným štýlom. ľudia ten dátum oslavujú každý rok. budeš potrebovať sprievodcu",
     "image": "images/vague-renoir.jpg"
    }
   }

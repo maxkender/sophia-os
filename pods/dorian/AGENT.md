@@ -88,7 +88,7 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 - 2 slides : `tier_couverture` `{ haut: "tier list of", image: "images/objets/….png", titre: "Linux", sous: "distros", coins: [objet, objet], variante }` (fond gris clair, la variante change le fond et met le décor en miroir), puis `tier` (`"app": "sophia"`) `{ entete, rangs: [{ r: "S+", items: [4 noms] }, …, { r: "F", … }], sophia: "<1 phrase pourquoi + 1 recommandation>" }`.
 - Des noms dans les cases, jamais de logos ; la recommandation de Sophia avec son icône sous le F (l'angle « OTHERWISE »).
-- dr-107 (Linux) et dr-108 (langages de programmation) sont déposés le 10/12. Le post de code suivant est « 5 niche ways to become a disgustingly bad coder » (48 k, sa slide d'appli en 4e).
+- dr-107 (Linux) et dr-108 (langages de programmation) sont déposés le 10/12. dr-109 (« 5 niche ways to become a disgustingly bad coder ») est déposé le 11/12.
 
 ## Écrire un original (`posts/<id>.json`)
 
@@ -127,3 +127,4 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - **dr-102** (« 5 ancient cities that were genuinely ahead of their time », full test, en, hu, pt-BR, cs) est prêt mais refusé (`remakes_a_faire`) : à déposer tel quel quand il n'y a plus de post prouvé à refaire.
 - **09/12, après le déblocage** (PR #2860 et #2881) : la boîte liste de nouveau les posts prouvés, et la veille lit les slides par Apify. Remakes : dr-104 (« 7 niche ways to become terrifyingly intelligent »), dr-105 (« 10/10 traits of highly successful billionaires » : ses photos de milliardaires remplacées par des images sans visage) et dr-106 (« 5 toxic (and dumb) things people do when arguing »). Ses tier lists de code étaient laissées de côté ; consigne d'Adrien du 09/12 (relayée par le chef) : **on refait tous les posts prouvés, dans l'ordre de la boîte, on n'écarte rien**, code compris, avec l'élément Sophia dedans. `npm run boite` tombe parfois en timeout (`bleo_boite_posts … 57014`) : relance-le.
 - **10/12** : remakes dr-107 et dr-108 (tier lists), rattrapages dr-057, dr-018, dr-074, dr-084 et dr-087 dans les 4 langues neuves (el, fi, fr, hr) plus lt, lv, sv (et bg, cs, pl, sk pour dr-087). Une couverture dont le titre passe sur 3 lignes cache sa légende derrière la grenouille : raccourcis le titre (Read sur la couverture de chaque langue).
+- **11/12** : remakes dr-109 (« 5 niche ways to become a disgustingly bad coder ») et dr-110 (« 5 debate techniques that make you hard to argue with ») ; rattrapages dr-003, dr-007, dr-050 (iceberg), dr-065, dr-071 dans les langues neuves. Iceberg : en français, les étiquettes longues dépassent vite deux lignes (« sophia chaque jour », « maquettes »).

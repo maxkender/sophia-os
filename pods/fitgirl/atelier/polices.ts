@@ -64,6 +64,8 @@ export const POLICE = {
   montGras: "FG Montserrat Bold",
   montNoir: "FG Montserrat ExtraBold",
   montMoyen: "FG Montserrat Medium",
+  oswald: "FG Oswald SemiBold",
+  oswaldGras: "FG Oswald Bold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -95,8 +97,11 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Outfit-900.ttf"), POLICE.outfit);
 GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-Italic-500.ttf"), POLICE.notesI);
 // Ses slides à cartes lavande (fg-010, « Every part of your BACK matters ») : Montserrat (OFL, copiée du podz charl).
 // Ses « 75 exercises » (fg-011) : Montserrat ExtraBold (ses titres, ses noms d’exercices), Medium (ses sous-titres, ses notes).
+// Son planning de la semaine (fg-012) : Oswald SemiBold (ses légendes), Bold (ses jours) ; polices/OFL-Oswald.txt.
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Regular.ttf"), POLICE.mont);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-SemiBold.ttf"), POLICE.montDemi);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Bold.ttf"), POLICE.montGras);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-ExtraBold.ttf"), POLICE.montNoir);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Medium.ttf"), POLICE.montMoyen);
+GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-600.ttf"), POLICE.oswald);
+GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-700.ttf"), POLICE.oswaldGras);

@@ -114,6 +114,32 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - **La clé de fal s'appelle `FAL_KEY`** dans cet environnement, alors que `cli-image.ts` et `detourage.ts` lisent `FAL_API` : passe `FAL_API="$FAL_KEY"` dans la commande.
 - **Le 10/12**, faute d'atelier prêt, les remakes du jour sont pris parmi les posts de @thebiomechanic qui restent dans la liste. Le chantier collage est à faire avant de reprendre la liste dans l'ordre.
 
+## Les remakes des autres comptes modèles (appris le 11/12)
+
+- **Le 11/12, 373 posts à refaire** de quatre comptes : @thebiomechanic, @evofaceprime, @testo.cat et @katana_959 (relevé `npm run veille -- --comptes katana_959,testo.cat`, planches dans `sortie/veille/2026-12-11/`).
+- **Leur thème se refait au gabarit de @thebiomechanic** (fond blanc, couverture CORTISOL, F→S, deux paragraphes et une photo), le lien du post modèle en source et sans `type_bleo`. Le guichet l'accepte comme remake. Exemples :
+  - bm-030 Posture, refait du collage « profil voûté / profil droit » de @evofaceprime (32,4 k) ;
+  - bm-029 Bones, refait du collage « squelette faible / squelette fort » (241,9 k) ;
+  - bm-031 Sleep Food, refait de la moitié « Deep Sleep Diet » d'un post de @katana_959 (81,6 k).
+- **On écarte** :
+  - les posts de testostérone et d'hormones de @katana_959 et @testo.cat (rien de médical) ;
+  - le « sapin de traits du visage » de @evofaceprime (136 k), du looksmaxxing qui n'est pas de la santé.
+
+  Dis-le dans le compte rendu.
+- **`livrer` refuse** :
+  - le mot `mg` (dosage), même pour le calcium ou la caféine d'un aliment : écris « un tiers du calcium du jour », « autant qu'une tasse de thé vert » ;
+  - `free` (« caffeine-free ») ;
+  - `strava`, même caché dans un mot (« mo**strava**no » en italien).
+
+  Le chiffre exact va dans `notes`.
+- **Photos refusées le 11/12** :
+  - marques lisibles : canette poppi, Coca-Cola, briques Oatly, logo Apple sur un portable ;
+  - une console qui montre Spider-Man ;
+  - une silhouette qui fume (possible scène de série).
+
+  Introuvables : un joueur de jeu vidéo sans écran de jeu protégé, camomille seule, lait chaud seul. Les photos `os-*`, `po-*` et `so-*` ne reviennent pas avant le 25/12.
+- **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
+
 ## L'ordre de travail
 
 1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.

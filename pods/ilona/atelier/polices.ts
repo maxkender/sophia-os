@@ -27,6 +27,7 @@ export const POLICE = {
   couverture: "RN TikTok Sans",
   appli: "RN TikTok Sans SemiBold",
   appliTexte: "RN TikTok Sans",
+  montserrat: "RN Montserrat SemiBold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-800.ttf"), POLICE.gras);
@@ -35,3 +36,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-700.ttf"), POLICE.bold);
 GlobalFonts.registerFromPath(join(DOSSIER, "Arrondie-700.ttf"), POLICE.arrondie);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.couverture);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.appli);
+// Montserrat SemiBold (OFL, polices/OFL-Montserrat.txt ; zone `police: "montserrat"`) : la police blanche ombrée de certains de ses posts (« Cómo tuve un glow up en 21 días », 10/12).
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-SemiBold.ttf"), POLICE.montserrat);

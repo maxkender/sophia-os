@@ -19,7 +19,10 @@
   "bg": "неща, които изцеждат енергията ти, класирани #енергия #mentalmaxxing #tierlist #прегаряне",
   "cs": "věci, které ti vysávají energii, seřazeno #energie #mentalmaxxing #tierlist #vyhoreni",
   "lt": "dalykai, kurie išsunkia tavo energiją, reitingas #energija #mentalmaxxing #tierlist #perdegimas",
-  "nl": "dingen die je energie opslurpen, gerankt #energie #mentalmaxxing #tierlist #burnout"
+  "nl": "dingen die je energie opslurpen, gerankt #energie #mentalmaxxing #tierlist #burnout",
+  "el": "πράγματα που σου ρουφάνε την ενέργεια, σε κατάταξη #ενέργεια #mentalmaxxing #tierlist #burnout",
+  "fi": "asiat, jotka vievät energiasi, järjestyksessä #energia #mentalmaxxing #tierlist #uupumus",
+  "lv": "lietas, kas iztukšo tavu enerģiju, reitingā #enerģija #mentalmaxxing #tierlist #izdegšana"
  },
  "couverture": {
   "mise": "classique",
@@ -48,7 +51,10 @@
    "bg": "неща, които",
    "cs": "věci, které",
    "lt": "dalykai, kurie",
-   "nl": "dingen die je"
+   "nl": "dingen die je",
+   "el": "πράγματα που",
+   "fi": "asiat, jotka",
+   "lv": "lietas, kas"
   },
   "gros": {
    "en": "drain",
@@ -66,7 +72,10 @@
    "bg": "изцеждат",
    "cs": "vysávají",
    "lt": "išsunkia",
-   "nl": "energie"
+   "nl": "energie",
+   "el": "ρουφάνε",
+   "fi": "vievät",
+   "lv": "iztukšo"
   },
   "bas": {
    "en": "your energy",
@@ -84,7 +93,10 @@
    "bg": "енергията ти",
    "cs": "tvoji energii",
    "lt": "tavo energiją",
-   "nl": "opslurpen"
+   "nl": "opslurpen",
+   "el": "την ενέργειά σου",
+   "fi": "energiasi",
+   "lv": "tavu enerģiju"
   },
   "edition": {
    "en": "low battery edition",
@@ -102,7 +114,10 @@
    "bg": "издание: изтощена батерия",
    "cs": "edice: vybitá baterka",
    "lt": "išsikrovusios baterijos leidimas",
-   "nl": "lege batterij editie"
+   "nl": "lege batterij editie",
+   "el": "έκδοση: χαμηλή μπαταρία",
+   "fi": "tyhjän akun painos",
+   "lv": "tukšas baterijas izdevums"
   },
   "par_langue": {
    "fr": {
@@ -284,6 +299,42 @@
      ]
     },
     "mise": "collage"
+   },
+   "el": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fi": {
+    "image": {
+     "src": "7688926567183027474/1",
+     "boite": [
+      328,
+      300,
+      424,
+      490
+     ]
+    },
+    "mise": "collage"
+   },
+   "lv": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -303,7 +354,10 @@
   "bg": "докажи, че греша",
   "cs": "dokaž, že se mýlím",
   "lt": "įrodyk, kad klystu",
-  "nl": "bewijs maar dat ik fout zit"
+  "nl": "bewijs maar dat ik fout zit",
+  "el": "απόδειξέ μου ότι κάνω λάθος",
+  "fi": "todista, että olen väärässä",
+  "lv": "pierādi, ka kļūdos"
  },
  "pied": {
   "en": "what drained you today?",
@@ -321,7 +375,10 @@
   "bg": "какво те изцеди днес?",
   "cs": "co tě dnes vysálo?",
   "lt": "kas tave šiandien išsunkė?",
-  "nl": "wat slurpte jou vandaag leeg?"
+  "nl": "wat slurpte jou vandaag leeg?",
+  "el": "τι σε στράγγιξε σήμερα;",
+  "fi": "mikä vei energiasi tänään?",
+  "lv": "kas tevi šodien iztukšoja?"
  },
  "rangs": [
   {
@@ -344,7 +401,10 @@
     "bg": "зарежда те",
     "cs": "dobije tě",
     "lt": "pakrauna",
-    "nl": "laadt je op"
+    "nl": "laadt je op",
+    "el": "σε φορτίζει",
+    "fi": "lataa",
+    "lv": "uzlādē"
    },
    "cases": [
     {
@@ -371,7 +431,10 @@
       "bg": "8 ч. сън",
       "cs": "8 h spánku",
       "lt": "8 val. miego",
-      "nl": "8u slaap"
+      "nl": "8u slaap",
+      "el": "8 ώρες ύπνος",
+      "fi": "8 h unta",
+      "lv": "8 h miega"
      }
     },
     {
@@ -401,7 +464,10 @@
       "bg": "дълга разходка|навън",
       "cs": "dlouhá procházka|venku",
       "lt": "ilgas pasivaikščiojimas|lauke",
-      "nl": "lange wandeling|buiten"
+      "nl": "lange wandeling|buiten",
+      "el": "μεγάλη βόλτα|έξω",
+      "fi": "pitkä kävely|ulkona",
+      "lv": "gara pastaiga|ārā"
      }
     },
     {
@@ -428,7 +494,10 @@
       "bg": "истинска храна",
       "cs": "skutečné jídlo",
       "lt": "tikras maistas",
-      "nl": "echt eten"
+      "nl": "echt eten",
+      "el": "αληθινό φαγητό",
+      "fi": "oikea ruoka",
+      "lv": "īsts ēdiens"
      }
     }
    ]
@@ -453,7 +522,10 @@
     "bg": "дава енергия",
     "cs": "dodá energii",
     "lt": "suteikia energijos",
-    "nl": "geeft energie"
+    "nl": "geeft energie",
+    "el": "δίνει ενέργεια",
+    "fi": "antaa energiaa",
+    "lv": "dod enerģiju"
    },
    "cases": [
     {
@@ -480,7 +552,10 @@
       "bg": "студен душ",
       "cs": "studená sprcha",
       "lt": "šaltas dušas",
-      "nl": "koude douche"
+      "nl": "koude douche",
+      "el": "κρύο ντους",
+      "fi": "kylmä suihku",
+      "lv": "auksta duša"
      }
     },
     {
@@ -507,7 +582,10 @@
       "bg": "слънце",
       "cs": "slunce",
       "lt": "saulės šviesa",
-      "nl": "zonlicht"
+      "nl": "zonlicht",
+      "el": "ήλιος",
+      "fi": "auringonvalo",
+      "lv": "saule"
      }
     },
     {
@@ -534,7 +612,10 @@
       "bg": "вода",
       "cs": "voda",
       "lt": "vanduo",
-      "nl": "water"
+      "nl": "water",
+      "el": "νερό",
+      "fi": "vesi",
+      "lv": "ūdens"
      }
     },
     {
@@ -561,7 +642,10 @@
       "bg": "тежести",
       "cs": "posilování",
       "lt": "sporto salė",
-      "nl": "krachttraining"
+      "nl": "krachttraining",
+      "el": "βάρη",
+      "fi": "salitreeni",
+      "lv": "trenažieru zāle"
      }
     }
    ]
@@ -586,7 +670,10 @@
     "bg": "неутрално",
     "cs": "neutrální",
     "lt": "neutralu",
-    "nl": "neutraal"
+    "nl": "neutraal",
+    "el": "ουδέτερο",
+    "fi": "neutraali",
+    "lv": "neitrāli"
    },
    "cases": [
     {
@@ -613,7 +700,10 @@
       "bg": "музика",
       "cs": "hudba",
       "lt": "muzika",
-      "nl": "muziek"
+      "nl": "muziek",
+      "el": "μουσική",
+      "fi": "musiikki",
+      "lv": "mūzika"
      }
     },
     {
@@ -640,7 +730,10 @@
       "bg": "готвене",
       "cs": "vaření",
       "lt": "gaminimas",
-      "nl": "koken"
+      "nl": "koken",
+      "el": "μαγείρεμα",
+      "fi": "ruoanlaitto",
+      "lv": "gatavošana"
      }
     },
     {
@@ -667,7 +760,10 @@
       "bg": "подкаст",
       "cs": "podcast",
       "lt": "podkastas",
-      "nl": "een podcast"
+      "nl": "een podcast",
+      "el": "ένα podcast",
+      "fi": "podcast",
+      "lv": "podkāsts"
      }
     },
     {
@@ -694,7 +790,10 @@
       "bg": "подреждане",
       "cs": "uklízení",
       "lt": "tvarkymasis",
-      "nl": "opruimen"
+      "nl": "opruimen",
+      "el": "τακτοποίηση",
+      "fi": "siivoaminen",
+      "lv": "kārtošana"
      }
     }
    ]
@@ -719,7 +818,10 @@
     "bg": "бавно изцежда",
     "cs": "pomalu vysává",
     "lt": "lėtai sekina",
-    "nl": "traag lek"
+    "nl": "traag lek",
+    "el": "αργή διαρροή",
+    "fi": "hidas vuoto",
+    "lv": "lēni iztukšo"
    },
    "cases": [
     {
@@ -746,7 +848,10 @@
       "bg": "кафе",
       "cs": "káva",
       "lt": "kava",
-      "nl": "koffie"
+      "nl": "koffie",
+      "el": "καφές",
+      "fi": "kahvi",
+      "lv": "kafija"
      }
     },
     {
@@ -773,7 +878,10 @@
       "bg": "групови чатове",
       "cs": "skupinové chaty",
       "lt": "grupiniai|pokalbiai",
-      "nl": "groepschats"
+      "nl": "groepschats",
+      "el": "ομαδικά chat",
+      "fi": "ryhmächatit",
+      "lv": "grupu čati"
      }
     },
     {
@@ -800,7 +908,10 @@
       "bg": "онлайн|пазаруване",
       "cs": "nakupování|online",
       "lt": "apsipirkimas|internetu",
-      "nl": "online|shoppen"
+      "nl": "online|shoppen",
+      "el": "online|ψώνια",
+      "fi": "netti-|shoppailu",
+      "lv": "iepirkšanās|internetā"
      }
     },
     {
@@ -827,7 +938,10 @@
       "bg": "сериал",
       "cs": "seriál",
       "lt": "serialas",
-      "nl": "een serie"
+      "nl": "een serie",
+      "el": "μια σειρά",
+      "fi": "sarja",
+      "lv": "seriāls"
      }
     }
    ]
@@ -852,7 +966,10 @@
     "bg": "изцежда бързо",
     "cs": "vysává rychle",
     "lt": "išsunkia greitai",
-    "nl": "slurpt snel leeg"
+    "nl": "slurpt snel leeg",
+    "el": "σε αδειάζει γρήγορα",
+    "fi": "vie nopeasti",
+    "lv": "iztukšo ātri"
    },
    "cases": [
     {
@@ -879,7 +996,10 @@
       "bg": "захар",
       "cs": "cukr",
       "lt": "cukrus",
-      "nl": "suiker"
+      "nl": "suiker",
+      "el": "ζάχαρη",
+      "fi": "sokeri",
+      "lv": "cukurs"
      }
     },
     {
@@ -906,7 +1026,10 @@
       "bg": "игри|цяла нощ",
       "cs": "hraní|celou noc",
       "lt": "žaidimai|visą naktį",
-      "nl": "de hele nacht|gamen"
+      "nl": "de hele nacht|gamen",
+      "el": "gaming|όλη νύχτα",
+      "fi": "pelaamista|koko yön",
+      "lv": "spēlēšana|visu nakti"
      }
     },
     {
@@ -933,7 +1056,10 @@
       "bg": "проверка|на лайкове",
       "cs": "kontrola lajků",
       "lt": "laikų tikrinimas",
-      "nl": "likes checken"
+      "nl": "likes checken",
+      "el": "έλεγχος για likes",
+      "fi": "tykkäysten|tarkistelu",
+      "lv": "laiku pārbaude"
      }
     },
     {
@@ -960,7 +1086,10 @@
       "bg": "късна закуска",
       "cs": "pozdní svačina",
       "lt": "vėlyvas užkandis",
-      "nl": "late snack"
+      "nl": "late snack",
+      "el": "βραδινό σνακ",
+      "fi": "iltanapostelu",
+      "lv": "vēla uzkoda"
      }
     }
    ]
@@ -986,7 +1115,10 @@
    "bg": "празна батерия",
    "cs": "vybitá baterka",
    "lt": "išsikrovusi baterija",
-   "nl": "lege batterij"
+   "nl": "lege batterij",
+   "el": "άδεια μπαταρία",
+   "fi": "tyhjä akku",
+   "lv": "tukša baterija"
   },
   "cases": [
    {
@@ -1013,7 +1145,10 @@
      "bg": "думскролинг",
      "cs": "doomscrolling",
      "lt": "doomscrolling",
-     "nl": "doomscrollen"
+     "nl": "doomscrollen",
+     "el": "doomscrolling",
+     "fi": "doomscrollaus",
+     "lv": "doomscrolling"
     }
    },
    {
@@ -1040,7 +1175,10 @@
      "bg": "безкрайни рийлс",
      "cs": "nekonečné reels",
      "lt": "begaliniai reels",
-     "nl": "eindeloze reels"
+     "nl": "eindeloze reels",
+     "el": "ατελείωτα reels",
+     "fi": "loputtomat reelsit",
+     "lv": "bezgalīgi reels"
     }
    },
    {
@@ -1067,7 +1205,10 @@
      "bg": "апове за залози",
      "cs": "sázkové appky",
      "lt": "lažybų|programėlės",
-     "nl": "gok-apps"
+     "nl": "gok-apps",
+     "el": "εφαρμογές|στοιχημάτων",
+     "fi": "vedonlyönti-|sovellukset",
+     "lv": "derību|aplikācijas"
     }
    },
    {
@@ -1094,7 +1235,10 @@
      "bg": "твоят вариант|(коментар)",
      "cs": "tvoje volba|(komentář)",
      "lt": "tavo variantas|(komentuok)",
-     "nl": "jouw optie|(comment)"
+     "nl": "jouw optie|(comment)",
+     "el": "η επιλογή σου|(σχόλιο)",
+     "fi": "sinun vaihtoehto|(kommentoi)",
+     "lv": "tavs variants|(komentē)"
     }
    }
   ]

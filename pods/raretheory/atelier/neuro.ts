@@ -20,6 +20,10 @@ const RACINE = join(import.meta.dirname, "..");
 const DOSSIER = join(RACINE, "polices");
 GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-Regular.ttf"), "NE Texte");
 GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-SemiBold.ttf"), "NE Gras");
+// Cormorant n'a pas de grec : le grec (el) prend Liberation Serif (licence SIL OFL / GPL exception, métriques de Times).
+GlobalFonts.registerFromPath(join(DOSSIER, "LiberationSerif-Regular.ttf"), "NE Texte el");
+GlobalFonts.registerFromPath(join(DOSSIER, "LiberationSerif-Bold.ttf"), "NE Gras el");
+let SUFFIXE = "";
 
 export const NL = 1080;
 export const NH = 1920;
@@ -37,7 +41,7 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
-const police = (px: number, gras: boolean) => `${px}px "${gras ? "NE Gras" : "NE Texte"}"`;
+const police = (px: number, gras: boolean) => `${px}px "${gras ? "NE Gras" : "NE Texte"}${SUFFIXE}"`;
 function larg(ctx: Ctx, t: string, px: number, gras: boolean) {
   ctx.font = police(px, gras);
   return ctx.measureText(t).width;
@@ -161,6 +165,7 @@ async function page(ctx: Ctx, s: Slide, c: PageNeuro, sophia: boolean) {
 }
 
 export async function rendreNeuro(post: Post & { fond?: string }, s: Slide, langue: string): Promise<Buffer> {
+  SUFFIXE = langue === "el" ? " el" : "";
   const canvas = createCanvas(NL, NH);
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = post.fond ?? "#FE0000";

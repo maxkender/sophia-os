@@ -334,3 +334,14 @@ Deno.test("partVentreMou : le seuil isole les 35 % les plus faibles des comptes 
   // Trop peu de comptes : le ratio fixe reste.
   assertEquals(partVentreMou(entrees.slice(0, 5), s), s.ventre_mou_part);
 });
+
+Deno.test("absent : kill seulement sous 4 posts depuis le lundi (Max 11/12)", () => {
+  const base = {
+    faits_semaine: 4, echus_semaine: 8, prevus_semaine: 8, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" },
+  };
+  const apify = { statut: "poste" as const, verifie_at: "2026-12-11T10:00:00Z", definitive: false, posts_semaine: 4, posts_lus: 10, dernier_post: "2026-12-10" };
+  const quatre = classerCompte(entree(base), apify, { lundi: "2026-12-07" });
+  assert(quatre.categorie !== "regle_ckd", quatre.raison);
+  const trois = classerCompte(entree({ ...base, faits_semaine: 3 }), { ...apify, posts_semaine: 3 }, { lundi: "2026-12-07" });
+  assertEquals(trois.decision, "kill_pay");
+});

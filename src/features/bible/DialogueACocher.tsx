@@ -4,6 +4,9 @@
  * on choisit pour les 3 ; si c'est le même choix, un bouton l'applique à tous les posts à cocher du compte et en fait
  * sa règle (ses prochains posts se cochent seuls). Si les 3 diffèrent, tous les posts du compte s'affichent et on
  * choisit post par post, puis on valide d'un coup. Les règles se retirent en bas. Voir `finApp.ts`.
+ * 1080 : la vision propose la fin de chaque post ; sa proposition est pré-sélectionnée (et sa raison écrite sous le
+ * post), un clic la change. « Voir les N posts » montre tout le compte ; « Valider les N posts choisis » coche
+ * chacun selon son choix.
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
@@ -15,9 +18,9 @@ import { nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
 
 import {
-  CHOIX_FIN, type ChoixFin, choixPourPost, CLE_A_COCHER, CLE_REGLES_FIN, cocherCompte, cocherLot, type CompteACocher,
-  exemplesDuCompte, grouperParCompte, libelleChoix, lireACocher, lireReglesFin, oublierRegleFin, type PostACocher,
-  remplacementPossible, verdictExemples,
+  CHOIX_FIN, type ChoixFin, choixEffectifs, choixPourPost, CLE_A_COCHER, CLE_REGLES_FIN, cocherCompte, cocherLot,
+  type CompteACocher, exemplesDuCompte, grouperParCompte, libelleChoix, lireACocher, lireReglesFin, oublierRegleFin,
+  type PostACocher, remplacementPossible, resumeVision, verdictExemples,
 } from "./finApp";
 import { vuesCourtes } from "./moodboard";
 
@@ -125,17 +128,24 @@ export function DialogueACocher({ ouvert, onFermer }: { ouvert: boolean; onFerme
 
 function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: boolean, texte: string) => void }) {
   const exemples = React.useMemo(() => exemplesDuCompte(compte.posts), [compte.posts]);
+  /** Les clics de Max ; sans clic, le choix d'un post est celui de la vision. */
   const [choix, setChoix] = React.useState<Record<string, ChoixFin>>({});
+  const [tout, setTout] = React.useState(false);
   const [occupe, setOccupe] = React.useState(false);
-  const verdict = verdictExemples(exemples, choix);
+  const effectifs = choixEffectifs(compte.posts, choix);
+  const verdict = verdictExemples(exemples, effectifs);
   const nom = compte.handle ? `@${compte.handle}` : "Sans compte";
   const n = compte.posts.length;
   const choisir = (id: string, c: ChoixFin) => setChoix((x) => ({ ...x, [id]: c }));
+  const vision = resumeVision(compte.posts);
+  const sansVision = compte.posts.filter((p) => !p.suggestion).length;
 
-  // Les 3 exemples diffèrent : tous les posts du compte, chacun son choix.
-  const parPost = verdict.etat === "partage";
+  // Les exemples diffèrent, ou Max veut tout voir : tous les posts du compte, chacun son choix.
+  const parPost = verdict.etat === "partage" || tout;
   const autres = parPost ? compte.posts.filter((p) => !exemples.includes(p)) : [];
-  const choisis = compte.posts.filter((p) => choix[p.id]);
+  const choisis = compte.posts.filter((p) => effectifs[p.id]);
+  // Le même choix sur les exemples, mais d'autres posts du compte en ont un autre (la vision, ou un clic).
+  const divergents = verdict.etat === "unanime" ? choisis.filter((p) => effectifs[p.id] !== verdict.choix).length : 0;
 
   const appliquer = async (c: ChoixFin) => {
     setOccupe(true);
@@ -154,12 +164,12 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
     }
   };
 
-  const validerPostParPost = async () => {
+  const validerChoisis = async () => {
     setOccupe(true);
     try {
-      const r = await cocherLot(choisis.map((p) => ({ id: p.id, choix: choix[p.id]! })));
+      const r = await cocherLot(choisis.map((p) => ({ id: p.id, choix: choixPourPost(p, effectifs[p.id]!) })));
       const echec = r.echecs ? `, ${r.echecs} en échec` : "";
-      onFait(r.echecs === 0, `${nom} : ${r.faits} posts cochés un par un${echec}.`);
+      onFait(r.echecs === 0, `${nom} : ${r.faits} posts cochés, chacun son choix${echec}.`);
       setChoix({});
     } catch (e) {
       onFait(false, `${nom} : ${(e as Error).message}`);
@@ -180,19 +190,24 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
       </header>
 
       <p className="text-xs text-stone-500">
-        {parPost
-          ? "Les exemples ne vont pas dans le même sens : choisis post par post."
-          : exemples.length < 3
-            ? `Choisis pour ${exemples.length > 1 ? `ses ${exemples.length} posts` : "son post"}.`
-            : "3 exemples de ce compte : choisis pour chacun."}
+        {vision.length > 0 && (
+          <span className="font-medium text-stone-700 dark:text-stone-200">
+            Vision : {vision.map((v) => `${v.nombre} ${libelleChoix(v.choix)}`).join(" · ")}
+            {sansVision > 0 ? ` · ${sansVision} pas encore vus` : ""}.{" "}
+          </span>
+        )}
+        {verdict.etat === "partage"
+          ? "Les exemples ne vont pas dans le même sens : vérifie post par post."
+          : parPost
+            ? "Tous les posts du compte."
+            : exemples.length < 3
+              ? `Choisis pour ${exemples.length > 1 ? `ses ${exemples.length} posts` : "son post"}.`
+              : "3 exemples de ce compte."}
       </p>
 
       <div className="space-y-3">
-        {exemples.map((p) => (
-          <LignePost key={p.id} post={p} choix={choix[p.id] ?? null} onChoisir={(c) => choisir(p.id, c)} occupe={occupe} />
-        ))}
-        {autres.map((p) => (
-          <LignePost key={p.id} post={p} choix={choix[p.id] ?? null} onChoisir={(c) => choisir(p.id, c)} occupe={occupe} />
+        {[...exemples, ...autres].map((p) => (
+          <LignePost key={p.id} post={p} choix={effectifs[p.id] ?? null} onChoisir={(c) => choisir(p.id, c)} occupe={occupe} />
         ))}
       </div>
 
@@ -200,13 +215,23 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
         {verdict.etat === "incomplet" && (
           <span className="text-xs text-stone-500">Encore {verdict.restants} à choisir.</span>
         )}
+        {divergents > 0 && (
+          <span className="text-xs text-amber-700 dark:text-amber-400">
+            {divergents} autre{divergents > 1 ? "s" : ""} post{divergents > 1 ? "s" : ""} du compte : un autre choix.
+          </span>
+        )}
+        {n > exemples.length && verdict.etat !== "partage" && (
+          <Button variant="outline" disabled={occupe} onClick={() => setTout((t) => !t)}>
+            {tout ? "Masquer les autres posts" : `Voir les ${n} posts`}
+          </Button>
+        )}
         {verdict.etat === "unanime" && (
-          <Button disabled={occupe} onClick={() => void appliquer(verdict.choix)}>
+          <Button variant={divergents > 0 || parPost ? "outline" : "default"} disabled={occupe} onClick={() => void appliquer(verdict.choix)}>
             Appliquer « {libelleChoix(verdict.choix)} » {n > 1 ? `aux ${n} posts` : "au post"} de {nom}
           </Button>
         )}
-        {parPost && (
-          <Button disabled={occupe || choisis.length === 0} onClick={() => void validerPostParPost()}>
+        {(parPost || divergents > 0) && (
+          <Button disabled={occupe || choisis.length === 0} onClick={() => void validerChoisis()}>
             Valider les {choisis.length} posts choisis
           </Button>
         )}
@@ -253,6 +278,13 @@ function LignePost({ post, choix, onChoisir, occupe }: {
           );
         })}
       </div>
+      {post.suggestion && (
+        <p className="text-xs text-stone-500">
+          <span className="font-medium">Vision : {libelleChoix(post.suggestion)}</span>
+          {post.suggestion_raison ? ` — ${post.suggestion_raison}` : ""}
+          {choix && choix !== post.suggestion ? " (tu as changé)" : ""}
+        </p>
+      )}
       <div className="grid gap-1.5 sm:grid-cols-4" role="group" aria-label="Slide de fin">
         {CHOIX_FIN.map((c) => {
           const impossible = c.cle === "remplacer" && !remplacementPossible(post.slides.length);

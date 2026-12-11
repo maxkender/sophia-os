@@ -76,6 +76,20 @@ export function imageConcurrenteA(slides: unknown, position: number): boolean {
 }
 
 /**
+ * Slide de fin d'appli à cette position (`fin_app`, assemblage des fins) : elle
+ * remplace ou suit la dernière slide du contenu, ce n'est plus la photo de
+ * cette position. Un nouveau propre de la position ne la remplace pas.
+ */
+export function slideFinAppA(slides: unknown, position: number): boolean {
+  if (!Array.isArray(slides)) return false;
+  return slides.some((s) =>
+    Boolean(s) && typeof s === "object" &&
+    Number((s as { position?: unknown }).position) === position &&
+    (s as { fin_app?: unknown }).fin_app === true
+  );
+}
+
+/**
  * Propager un nouveau propre vers les `post_slides` des posts déjà matérialisés
  * pour ce contenu (passages.post_id). Texte overlay inchangé — media_id seul.
  * Les futurs assignements lisent déjà `structure_slides` à la matérialisation.
@@ -100,6 +114,7 @@ export async function propagerMediaAuxPostsAssignes(
         // concurrent (deck_application.ts) : le post a reçu une autre image,
         // le nouveau propre de CETTE position ne la remplace pas.
         .filter((p) => !imageConcurrenteA(p.slides, position))
+        .filter((p) => !slideFinAppA(p.slides, position))
         .map((p) => p.post_id as string | null)
         .filter((id): id is string => Boolean(id)),
     ),

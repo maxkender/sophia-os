@@ -1,0 +1,113 @@
+{
+ "id": "tg-086",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d4add4a4-5be3-490e-a2e4-cef5e794a234",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-020 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-086). Slide Calyra (repas 76d6c136, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-chevalet). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 hobbies that make you smarter if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-086.jpg": "76d6c136-1b1a-4122-b60c-dd37e1160e7c",
+  "images/banque/a-chevalet.jpg": "5f54b7a9-13ac-4449-8dce-41e9c8ad602d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-086.jpg",
+   "en": {
+    "titre": "10/10 hobbies that make you\nsmarter if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/langue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning a language",
+    "accroche": "_ten minutes_ a day, _new words_",
+    "colonne": [
+     "learning words gives your brain quick wins and constant novelty, which an adhd brain tends to enjoy"
+    ],
+    "chute": "five new words a day"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-086.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning to cook",
+    "accroche": "a recipe is a _puzzle_ you _eat_",
+    "colonne": [
+     "cooking trains planning, timing and memory in one go, and you get a reward at the end",
+     "i check each dish's nutrients with the calyra app to learn what's in what"
+    ],
+    "chute": "a soup you can make in 30 minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/echecs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "chess",
+    "accroche": "think _three moves_ ahead",
+    "colonne": [
+     "chess rewards patience and planning, and a short game fits a short attention span"
+    ],
+    "chute": "ten minute games online or in a club"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-chevalet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning about one painter",
+    "accroche": "a _life_ in _a few minutes_",
+    "colonne": [
+     "reading one painter's story, and then looking at their work, trains attention and memory at once",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painter a week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jonglage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "juggling",
+    "accroche": "three balls, _two hands_, one brain",
+    "colonne": [
+     "juggling builds coordination, and every catch is instant feedback"
+    ],
+    "chute": "start with one scarf"
+   }
+  }
+ ]
+}

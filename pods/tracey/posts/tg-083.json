@@ -1,0 +1,113 @@
+{
+ "id": "tg-083",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c60d2f7b-d380-421a-ad04-bc2d40fb4773",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-049 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-083). Slide Calyra (repas 41800364, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-motifs). Les autres : images existantes.",
+ "titre": {
+  "en": "5 small habits that help an adhd brain stay on task"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-083.jpg": "41800364-e997-4fd9-bf60-6ed8f9cea40e",
+  "images/banque/a-motifs.jpg": "38e7350c-d54f-4e6e-9451-12b65b781abd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-083.jpg",
+   "en": {
+    "titre": "5 small habits that help an\nadhd brain stay on task",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/minuteur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a visible timer",
+    "accroche": "time you can _see_ is time you _use_",
+    "colonne": [
+     "a timer on the desk turns a vague afternoon into a short sprint, and starting feels easier"
+    ],
+    "chute": "25 minutes on, 5 minutes off"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-083.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a lunch that lasts",
+    "accroche": "a _steady_ lunch, a _steady_ afternoon",
+    "colonne": [
+     "a plate with protein and fibre keeps the afternoon slump away longer than a sugary snack",
+     "i check my plate with the calyra app to see what's actually in it before i sit down to work"
+    ],
+    "chute": "chicken, rice and greens before the long task"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tel-autre-piece.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "phone in another room",
+    "accroche": "out of _sight_, out of _mind_",
+    "colonne": [
+     "a phone you can't see can't pull your attention, and the urge to check it fades within minutes"
+    ],
+    "chute": "charge it in the hallway while you work"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-motifs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting break",
+    "accroche": "rest your _eyes_ on _something slow_",
+    "colonne": [
+     "a two minute look at one painting rests your brain more than a scroll does, and you come back to the work calmer",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting between two tasks"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/post-it.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one sticky note",
+    "accroche": "the _one thing_ on _your desk_",
+    "colonne": [
+     "writing the single next step on a note keeps your eyes on it, so you don't drift into ten other tasks"
+    ],
+    "chute": "tear it off when it's done"
+   }
+  }
+ ]
+}

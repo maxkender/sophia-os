@@ -1,0 +1,113 @@
+{
+ "id": "tg-084",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3acbfb24-733d-4e69-a8d8-5c9ad18df9d5",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-045 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-084). Slide Calyra (repas 15f414b1, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-montagne). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 morning habits that really get an adhd brain going"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-084.jpg": "15f414b1-7931-4f55-b87a-796a6fe9aadf",
+  "images/banque/a-montagne.jpg": "0bf8db12-e5c7-45ff-99ed-70eed4686002"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-084.jpg",
+   "en": {
+    "titre": "10/10 morning habits that\nreally get an adhd brain going",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/verre-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "water by the bed",
+    "accroche": "drink _before_ you _stand up_",
+    "colonne": [
+     "a glass first thing wakes you up gently, and having it ready the night before removes one morning decision"
+    ],
+    "chute": "fill it before you sleep"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-084.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a breakfast you like",
+    "accroche": "a breakfast you _look forward_ to",
+    "colonne": [
+     "when breakfast is something you enjoy, getting out of bed comes with a reward at the end",
+     "i look at what's on my plate with the calyra app, and it makes me want to build a better one tomorrow"
+    ],
+    "chute": "toast, eggs and avocado, ready in ten minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etirement-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "two minutes of stretching",
+    "accroche": "_slow_ moves for a _slow_ start",
+    "colonne": [
+     "stretching before your phone gives your body the first move of the day, and your mind tends to follow"
+    ],
+    "chute": "reach up, bend down, hold for ten breaths"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-montagne.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting before the news",
+    "accroche": "start with _one calm picture_",
+    "colonne": [
+     "opening one painting before the news gives you a quiet minute that's yours, and the day starts on your terms",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting, one minute"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/vetements-prets.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "clothes ready the night before",
+    "accroche": "one _less_ choice at _7 am_",
+    "colonne": [
+     "picking an outfit the night before saves your morning attention for things that matter"
+    ],
+    "chute": "put it on the chair before bed"
+   }
+  }
+ ]
+}

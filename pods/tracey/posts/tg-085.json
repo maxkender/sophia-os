@@ -1,0 +1,113 @@
+{
+ "id": "tg-085",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3764251b-cd12-4b89-94ec-442ebaa19c61",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-044 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-085). Slide Calyra (repas 9e3d1c34, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-glacier). Les autres : images existantes.",
+ "titre": {
+  "en": "5 tiny wins for days your brain won't start"
+ },
+ "legendes": {
+  "en": "#adhd #brain #motivation #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-085.jpg": "9e3d1c34-cdd7-4574-986d-c140a75ee30c",
+  "images/banque/a-glacier.jpg": "2413117d-c91a-4553-acc7-3e1d02addcaf"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-085.jpg",
+   "en": {
+    "titre": "5 tiny wins for days your\nbrain won't start",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/douche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a warm shower",
+    "accroche": "_hot water_ is a _reset_",
+    "colonne": [
+     "a shower is a small start that takes no decisions, and you often come out ready for the next thing"
+    ],
+    "chute": "just step in, nothing else yet"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-085.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a snack you can eat standing",
+    "accroche": "_any_ food beats _none_",
+    "colonne": [
+     "on days nothing starts, a small snack is a win in itself, and it gives your brain fuel to try the next thing",
+     "i check what's in it with the calyra app, so i know a sandwich and fruit is a real start"
+    ],
+    "chute": "something simple, and a glass of water"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/pause-marche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "step outside for a minute",
+    "accroche": "_one minute_ of _fresh air_",
+    "colonne": [
+     "a minute outside changes the room your brain is in, and that is often enough to unstick the morning"
+    ],
+    "chute": "no destination needed"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-glacier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting while the kettle boils",
+    "accroche": "_two minutes_ while the _kettle boils_",
+    "colonne": [
+     "one painting on your screen for two minutes is a calm thing to do when nothing else starts, and it counts as a win",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting, then the kettle"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cafe-duo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "message one friend",
+    "accroche": "a _small_ message counts as _showing up_",
+    "colonne": [
+     "sending one line to someone you like makes you feel connected, and that tiny push can get the day moving"
+    ],
+    "chute": "just \"thinking of you\""
+   }
+  }
+ ]
+}

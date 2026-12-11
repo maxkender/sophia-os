@@ -1,0 +1,113 @@
+{
+ "id": "tg-087",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "105cf8e3-0ed6-4aa3-91eb-0e808abe6d7e",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-046 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-087). Slide Calyra (repas 24777677, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-cosmos). Les autres : images existantes.",
+ "titre": {
+  "en": "5 things that make studying less painful with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #studying #brain #studytips #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-087.jpg": "24777677-dbf0-40c3-9044-9b67d908c320",
+  "images/banque/a-cosmos.jpg": "338985cb-4828-4bbf-8d45-e64a5527552d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-087.jpg",
+   "en": {
+    "titre": "5 things that make studying\nless painful with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/enceinte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "music without lyrics",
+    "accroche": "_sound_ without _words_",
+    "colonne": [
+     "instrumental music covers background noise without competing with what you're reading"
+    ],
+    "chute": "one long playlist, set once"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-087.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a proper lunch break",
+    "accroche": "a _real_ lunch beats _a snack at the desk_",
+    "colonne": [
+     "stepping away to eat properly gives your brain a reset, and the afternoon session goes better",
+     "i look at my plate with the calyra app to make sure lunch has some protein in it"
+    ],
+    "chute": "chicken, rice and something green"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bureau-vide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a clear desk",
+    "accroche": "an _empty_ desk, an _easier_ start",
+    "colonne": [
+     "with only today's book on the table there's nothing else to wander off to"
+    ],
+    "chute": "clear it before you sit down"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cosmos.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "art as a reward",
+    "accroche": "a _small_ reward after _each block_",
+    "colonne": [
+     "finishing a block and then looking at one painting gives your brain something to look forward to",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting after every session"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/explique-voix.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "explain it out loud",
+    "accroche": "teach it to _an empty room_",
+    "colonne": [
+     "saying a topic out loud shows you what you don't know yet, and keeps you awake"
+    ],
+    "chute": "two minutes, no notes"
+   }
+  }
+ ]
+}

@@ -113,6 +113,14 @@ export function PageVendredi({ maintenant }: { maintenant?: Date }) {
   );
 }
 
+const LIBELLE_SIGNAL: Record<string, string> = {
+  ticket: "Ticket / message non résolu",
+  absence: "Absence déclarée",
+  pause: "En pause",
+  whatsapp: "WhatsApp sans réponse",
+  contestation: "Contestation de paie ouverte",
+};
+
 function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () => void }) {
   const [erreur, setErreur] = React.useState<string | null>(null);
   const decider = useMutation({
@@ -145,6 +153,17 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
             {(l.drapeaux ?? []).map((d) => <Badge key={d} variant="warning">{LIBELLE_DRAPEAU[d] ?? d}</Badge>)}
           </p>
           <p>{l.raison}</p>
+          {(l.signaux ?? []).length > 0 && (
+            <div className="rounded-md border-2 border-destructive bg-destructive/5 p-2 text-xs" data-testid="signaux">
+              <p className="font-semibold text-destructive">⚠️ À lire avant de décider</p>
+              {(l.signaux ?? []).map((x, i) => (
+                <p key={i}>
+                  <span className="font-medium">{LIBELLE_SIGNAL[x.type] ?? x.type}{x.source ? ` (${x.source})` : ""}</span>
+                  {x.quand ? ` · ${x.quand.slice(0, 10)}` : ""}{x.texte ? ` : « ${x.texte} »` : ""}
+                </p>
+              ))}
+            </div>
+          )}
           {(l.origines ?? []).map((o, i) => (
             <p key={i} className={cn("text-xs font-medium", o.type === "stop" ? "text-destructive" : "text-warning")} data-testid="origine">
               {o.type === "stop" ? "STOP demandé par le posteur" : o.type === "fiche" ? "Arrêt décidé sur sa fiche" : "Kill sans paie décidé"}

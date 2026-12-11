@@ -25,6 +25,15 @@ export interface OrigineVendredi {
   par: string | null;
 }
 
+/** 11/12 (1089) : ce que le posteur a dit ou demandé et qui attend (ticket, absence, pause, WhatsApp, contestation). */
+export interface SignalVendredi {
+  poster_id: string;
+  type: "ticket" | "absence" | "pause" | "whatsapp" | "contestation";
+  source: string | null;
+  quand: string | null;
+  texte: string | null;
+}
+
 export interface LigneVendredi {
   id: string;
   lundi: string;
@@ -69,6 +78,7 @@ export interface LigneVendredi {
   reponse: { texte: string; classe: string | null; cree_at: string } | null;
   /** 11/12 (1088) : d'où vient l'arrêt, s'il ne vient pas du moteur : STOP du posteur, fiche, kill sans paie. */
   origines?: OrigineVendredi[];
+  signaux?: SignalVendredi[];
   calcule_at: string;
   execution_statut: string | null;
   execution_detail: string | null;
@@ -90,7 +100,11 @@ export async function lireVendredi(lundi: string): Promise<LigneVendredi[]> {
   if (eOrig) throw eOrig;
   const parPosteur = new Map<string, OrigineVendredi[]>();
   for (const o of (orig ?? []) as OrigineVendredi[]) parPosteur.set(o.poster_id, [...(parPosteur.get(o.poster_id) ?? []), o]);
-  return montrees.map((l) => ({ ...l, origines: parPosteur.get(l.poster_id) ?? [] }));
+  const { data: sig, error: eSig } = await supabase.rpc("vendredi_signaux", { p_lundi: lundi });
+  if (eSig) throw eSig;
+  const signaux = new Map<string, SignalVendredi[]>();
+  for (const x of (sig ?? []) as SignalVendredi[]) signaux.set(x.poster_id, [...(signaux.get(x.poster_id) ?? []), x]);
+  return montrees.map((l) => ({ ...l, origines: parPosteur.get(l.poster_id) ?? [], signaux: signaux.get(l.poster_id) ?? [] }));
 }
 
 /** null : revenir à la proposition du moteur. */

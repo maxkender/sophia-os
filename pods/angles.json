@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-09",
+ "maj": "2026-12-11",
  "podz": {
   "originaux_adhd": [
    {
@@ -66,14 +66,6 @@
     "texte": "IF the deck ranks or scores items: the Sophia placement is one item of the ranking, with its own score like the others (8/10 to 10/10). Example: \"Reading 10 min a day on the Sophia app – 9/10 / You understand people and the news way faster. Short courses by real university professors, honestly worth it.\"\nIF the deck is a list of tips, habits or things to do: the placement is one numbered tip titled like \"Knowing more\" / \"Read new things\". Example: \"4. Knowing more / Knowledge is what makes you understand others. There isn't any magical solution, but reading a few courses on the general knowledge app Sophia can help.\"\nOTHERWISE (story, facts, opinion, anything else): replace the final CTA, or add it to the last slide, with one plain recommendation. Example: \"If you want to know more things like this, I recommend the Sophia app, short courses written by real university professors.\"\nIn every case: 1 sentence on why knowing more matters for the deck's topic + 1 plain recommendation. Max 3 short sentences, same length and tone as the other slides, no metaphors, no abstract words (depth, substance, quiet, noise, flex). Exception to the placement rules: \"the general knowledge app Sophia\" / \"the Sophia app\" allowed here."
    }
   ],
-  "originaux_ivy": [
-   {
-    "label": "ivy_art",
-    "application": "artura",
-    "maj": "2026-11-30",
-    "texte": "ALWAYS name it as an app, with the word \"app\" right next to the name, so the reader knows it's an app to download: \"the Artura app\" (en), \"la app Artura\" (es), \"l'appli Artura\" (fr), \"die Artura-App\" (de), \"l'app Artura\" (it), \"o app Artura\" (pt). Never \"Artura\" alone, never \"on Artura\" without the word app.\nIF the deck is about memory or studying (memory palace, learning with images, Pomodoro blocks, \"do you forget everything you study?\"): keep the method and its slide title; Artura fits on the \"learn with images\" idea: with the Artura app she looks at one painting a day and its story, and an image with a story stays in memory. Never replace a study method.\nIF it's \"hobbies that make you more interesting\" or \"skills that change your conversations\": one item in the exact same format (title + \"what you learn\" lines): art history with the Artura app, one painting a day and the hidden details behind it.\nIF it's about curiosity or doomscrolling: swap a scroll for one painting and its story in the Artura app.\nOTHERWISE: knowing the story behind a painting makes you the most interesting person in the room.\nTone: simple, curious, never snobbish. Always in the deck's language."
-   }
-  ],
   "originaux_polytay": [
    {
     "label": "polytay",
@@ -112,14 +104,6 @@
     "application": "calyra",
     "maj": "2026-12-08",
     "texte": "The Calyra slide is ONE ACTIVITY of his \"Day N\" lock-in log, in the middle of the day (its image: a healthy plate, no app screen, no logo). Write it exactly like his other activities, first person, short: \"tracked my macros!\" then, on the next line, an honest aside in brackets: \"(i use the Calyra app but there are other ones for it!!)\". Name Calyra with the word for \"app\" in the language. Casual and honest, never a pitch: no download, no link, no price, never a guaranteed result, no other app named. Persona: a 19 year old male uni student, use masculine agreements."
-   }
-  ],
-  "remakes_louaannee": [
-   {
-    "label": "louaannee_calyra",
-    "application": "calyra",
-    "maj": "2026-12-01",
-    "texte": "The Calyra slide is the LAST slide (its image: a healthy plate and the real app screen). Make it a bonus tip after the healthy swaps: track what you eat too, one photo of your plate is enough and the app estimates the calories and macros. Lowercase, same casual tone, never a guaranteed result."
    }
   ],
   "remakes_saxum": [

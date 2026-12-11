@@ -104,7 +104,13 @@ export async function lireVendredi(lundi: string): Promise<LigneVendredi[]> {
   if (eSig) throw eSig;
   const signaux = new Map<string, SignalVendredi[]>();
   for (const x of (sig ?? []) as SignalVendredi[]) signaux.set(x.poster_id, [...(signaux.get(x.poster_id) ?? []), x]);
-  return montrees.map((l) => ({ ...l, origines: parPosteur.get(l.poster_id) ?? [], signaux: signaux.get(l.poster_id) ?? [] }));
+  // 11/12 (Max) : « quand je change le bouton, ça ne doit pas bouger mon écran » : l'ordre suit la proposition du moteur,
+  // jamais le choix de Max, pour qu'une carte reste à sa place quand il décide.
+  const rang: Record<DecisionVendredi, number> = { kill_np: 1, kill_pay: 2, recreate: 3, keep: 4 };
+  return montrees
+    .map((l) => ({ ...l, origines: parPosteur.get(l.poster_id) ?? [], signaux: signaux.get(l.poster_id) ?? [] }))
+    .sort((a, b) => (rang[a.decision_proposee] ?? 9) - (rang[b.decision_proposee] ?? 9)
+      || (a.handle ?? "").localeCompare(b.handle ?? "") || a.id.localeCompare(b.id));
 }
 
 /** null : revenir à la proposition du moteur. */

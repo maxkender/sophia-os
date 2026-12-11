@@ -45,6 +45,13 @@ import {
 import { decisionStickerImport } from "./nettoyage_stickers.ts";
 import { chargerImagesObligatoires } from "./images_obligatoires.ts";
 import {
+  DEPS_VISION_PUB,
+  photoDuType,
+  reperageFait,
+  reperagerSlidePub,
+  typePhotoCompte,
+} from "./fin_app_slide_pub.ts";
+import {
   incrementerTentativeSlide,
   patchSlideMediaId,
   trouverPropreExistant,
@@ -506,7 +513,8 @@ export async function attacherLabels(
 
 /**
  * 1078 : un des labels du contenu a-t-il la slide de fin allumée pour une application
- * (`label_applications.fin_app`) ? Le contenu naît alors `a_cocher` : on coche, juste avant
+ * (`label_applications.fin_app`), ou (1084) son compte a-t-il une règle de fin
+ * (`comptes_reference.fin_app_choix`) ? Le contenu naît alors `a_cocher` : on coche, juste avant
  * le pipeline, s'il faut remplacer sa dernière slide par celle de l'application, l'ajouter,
  * rien, ou ne pas l'importer. Lecture en panne : on lève (l'import est retenté), plutôt que
  * de laisser passer sans cocher un post dont la dernière slide fait la pub d'un concurrent.
@@ -514,7 +522,18 @@ export async function attacherLabels(
 export async function finAppACocher(
   supabase: Supabase,
   labelIds: Iterable<string>,
+  compteReferenceId: string | null = null,
 ): Promise<boolean> {
+  // 1084 : une règle de compte suffit (« remplacer la slide pub » sur un label sans l'interrupteur).
+  if (compteReferenceId) {
+    const { data: compte, error: errCompte } = await supabase
+      .from("comptes_reference")
+      .select("fin_app_choix")
+      .eq("id", compteReferenceId)
+      .maybeSingle();
+    if (errCompte) throw new Error(`Règle de fin du compte : ${messageErreur(errCompte)}`);
+    if (compte?.fin_app_choix) return true;
+  }
   const ids = [...labelIds];
   if (ids.length === 0) return false;
   const { data, error } = await supabase
@@ -635,6 +654,8 @@ export const CHOIX_FIN_EFFACE = {
   fin_app_choisi_par: null,
   fin_app_retiree: null,
   fin_app_modele: null,
+  fin_app_position: null,
+  fin_app_vision: null,
 } as const;
 
 /**
@@ -655,7 +676,11 @@ async function reouvrirContenuPourReimport(
   // (la source a retiré des photos) ne doit pas se rouvrir au tirage.
   const tropCourt = deckTropCourt(slides);
   // 1078 : ses slides reviennent toutes, l'ancien choix de fin ne tient plus : on recoche.
-  const aCocher = await finAppACocher(supabase, await labelsDuContenu(supabase, compteReferenceId, labelIds));
+  const aCocher = await finAppACocher(
+    supabase,
+    await labelsDuContenu(supabase, compteReferenceId, labelIds),
+    compteReferenceId,
+  );
   const { error } = await supabase
     .from("contenus")
     .update({
@@ -728,7 +753,7 @@ export async function creerContenuDepuisPost(
   // 1078 : décidé AVANT l'insertion — inséré `pending`, il pourrait être pris par un worker
   // avant d'être mis en attente.
   const labels = await labelsDuContenu(supabase, compteReferenceId, labelIds);
-  const aCocher = !tropCourt && (await finAppACocher(supabase, labels));
+  const aCocher = !tropCourt && (await finAppACocher(supabase, labels, compteReferenceId));
 
   const { data: contenu, error } = await supabase
     .from("contenus")
@@ -1490,18 +1515,22 @@ async function reglesStickers(supabase: Supabase): Promise<{ rejet: boolean; rem
  */
 async function lireSlideImport(
   supabase: Supabase,
-  contenu: { pod?: string | null; compte_reference_id?: string | null },
+  contenu: { pod?: string | null; compte_reference_id?: string | null; fin_app_choix?: string | null },
   slide: SlideBrut,
   slides: SlideBrut[],
 ): Promise<{ texte: string; stickerPub: boolean } | null> {
   const regles = contenu.pod ? null : await reglesStickers(supabase);
   if (!regles?.rejet) return { texte: await ocrFrame(slide.raw_url), stickerPub: false };
   const lecture = await ocrSlideImport(slide.raw_url);
+  // 1084 : « remplacer la slide pub » remplace la slide promo et l'image de toute slide qui montre une appli :
+  // une deuxième slide promo n'est plus une raison de rejeter.
+  const slidePub = contenu.fin_app_choix === "remplacer_pub";
   const decision = decisionStickerImport({
     sticker: lecture.sticker,
-    remplacable: Boolean(contenu.compte_reference_id) && regles.remplacer.includes(contenu.compte_reference_id!),
+    remplacable: slidePub ||
+      (Boolean(contenu.compte_reference_id) && regles.remplacer.includes(contenu.compte_reference_id!)),
     couverture: slide.position === slides[0]?.position,
-    dejaUne: slides.some((s) => s.sticker_pub && s.position !== slide.position),
+    dejaUne: !slidePub && slides.some((s) => s.sticker_pub && s.position !== slide.position),
   });
   if (decision === "rejeter") return null;
   if (decision === "garder") return { texte: lecture.texte, stickerPub: false };
@@ -1856,6 +1885,28 @@ async function executerPasImport(
       let progres = false;
       // Label où l'image est le sujet : jamais d'image d'un autre post, jamais de slide brute.
       const imagesOrigine = await chargerImagesObligatoires(supabase, contenu);
+
+      // 5° — 1084 : « remplacer la slide pub ». Avant tout nettoyage : la slide pub (texte, sinon vision) est notée
+      // pour le deck, et l'image de chaque slide qui montre une appli est remplacée par une photo du label.
+      if (contenu.fin_app_choix === "remplacer_pub" && !reperageFait(contenu.fin_app_vision)) {
+        const reperage = await reperagerSlidePub(supabase, contenu, slides, { imagesOrigine }, {
+          vision: DEPS_VISION_PUB,
+          poserMedia: (position, mediaId) => patchSlideMediaId(supabase, contenu.id, position, mediaId),
+        });
+        contenu.fin_app_vision = reperage;
+        if (!reperage.fait) {
+          await marquer(supabase, contenu.id, { import_etape: "nettoyage" });
+          return { etape: "nettoyage", progres: true };
+        }
+        const lignes = [
+          `slide pub : ${reperage.pub ?? "aucune"}${reperage.source ? ` (${reperage.source})` : ""} · ${reperage.raison}`,
+          ...(reperage.remplacees ?? []).map((r) =>
+            `slide #${r.position} → ${r.media_id ? `photo ${r.type} ${r.media_id}` : "aucune photo du label"}`
+          ),
+        ];
+        rapports.push({ position: reperage.pub ?? 0, ok: true, motif: "repérage de la slide pub", lignes });
+        progres = true;
+      }
 
       // 5· — Slide promo d'une source autorisée : sa carte App Store ou sa
       // capture d'appli ne se nettoie pas. Son image est remplacée par une
@@ -2813,7 +2864,10 @@ async function tenterRemplacementLabel(
   const exclus = slides
     .map((s) => s.media_id)
     .filter((id): id is string => Boolean(id));
-  const alt = await mediaPropreMemeLabel(supabase, {
+  // 1084 : le compte a choisi un type de photo (repas, salle…) : la slide prend une photo de ce type d'abord.
+  const type = await typePhotoCompte(supabase, contenu.compte_reference_id).catch(() => "label" as const);
+  const typee = type === "label" ? null : await photoDuType(supabase, contenu.id, type, exclus).catch(() => null);
+  const alt = typee ?? await mediaPropreMemeLabel(supabase, {
     contenuId: contenu.id,
     excludeMediaIds: exclus,
     compteReferenceId: contenu.compte_reference_id,

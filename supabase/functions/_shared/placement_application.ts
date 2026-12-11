@@ -57,8 +57,11 @@ export interface PlacementApplicationEntree {
    * 1078 : la slide de fin de l'application, AJOUTÉE après la dernière slide (sans texte) ; c'est elle la position
    * imposée (`positionImposee`). `visuel` dit au modèle ce que montre son image (un plat et l'écran de l'appli) : il
    * écrit son texte au lieu d'en remplacer un. Absente : prompt identique à celui d'avant.
+   *
+   * 1084 : `remplace` — la slide de l'application prend SUR PLACE la slide qui faisait la pub d'une autre appli
+   * (`remplacer_pub`) : le modèle voit son texte d'origine, le remplace entièrement et garde son préfixe.
    */
-  slideFin?: { position: number; visuel: string };
+  slideFin?: { position: number; visuel: string; remplace?: boolean };
 }
 
 export interface OptionsPlacementApplication {
@@ -117,15 +120,38 @@ const REGLES_SLIDE_FIN = `- ne PAS porter de numéro de liste : c'est la conclus
 - faire entre 60 et 140 caractères, une ou deux phrases courtes : le texte se
   pose sur l'image, il ne doit pas la couvrir.`;
 
+/**
+ * 1084 : la slide pub remplacée sur place n'avait presque pas de texte (« 5. » sur un écran verrouillé) : on garde
+ * son préfixe, mais sa longueur ne sert pas de mesure.
+ */
+const REGLES_SLIDE_PUB_COURTE = `- reprendre EXACTEMENT le préfixe de la slide remplacée s'il en a un : si son
+  texte commence par un numéro ("5.", "3)"), une puce ou un emoji, la variante
+  commence par le MÊME. Ne change jamais le numéro. Sans préfixe, n'en invente pas.
+- faire entre 50 et 130 caractères : son texte d'origine n'était qu'un numéro
+  ou presque, écris un vrai point du slideshow.`;
+
+/** Le texte d'une slide, sans son préfixe (numéro, puce, emoji) : presque rien ? */
+export function texteQuasiVide(texte: string | null | undefined): boolean {
+  const reste = (texte ?? "")
+    .replace(/^\s*(?:\d{1,2}\s*[.)\-:]?|[-•*·]|\p{Extended_Pictographic})\s*/u, "")
+    .replace(/[\s\p{P}]/gu, "");
+  return reste.length < 12;
+}
+
 /** Le prompt envoyé au modèle. Pur : testé sans réseau. */
 export function construirePromptPlacementApplication(input: PlacementApplicationEntree): string {
   const imposee = imposeeValable(input.slides, input.positionImposee);
   const autoriseesTxt = positionsAutorisees(input.slides, input.positionImposee).join(", ");
   const fin = input.slideFin && imposee != null && input.slideFin.position === imposee ? input.slideFin : null;
+  const ajoutee = fin && !fin.remplace ? fin : null;
+  const surPlace = fin && fin.remplace ? fin : null;
+  const texteSurPlace = surPlace ? input.slides.find((s) => s.position === surPlace.position)?.text ?? "" : "";
   const slideList = input.slides
     .map((s) =>
-      fin && s.position === fin.position
-        ? `Slide ${s.position} : (slide ajoutée à la fin, sans texte ; son image : ${fin.visuel})`
+      ajoutee && s.position === ajoutee.position
+        ? `Slide ${s.position} : (slide ajoutée à la fin, sans texte ; son image : ${ajoutee.visuel})`
+        : surPlace && s.position === surPlace.position
+        ? `Slide ${s.position} : "${s.text || "(vide)"}" (slide pub d'une autre appli ; sa nouvelle image : ${surPlace.visuel})`
         : `Slide ${s.position} : "${s.text || "(vide)"}"`
     )
     .join("\n");
@@ -136,11 +162,16 @@ export function construirePromptPlacementApplication(input: PlacementApplication
 
   // Slide concurrente : le choix est fait par le code, le modèle n'a plus qu'à
   // la réécrire en entier (la laisser publiait la pub d'un concurrent).
-  const consignePosition = fin
-    ? `Ne remplace jamais la slide 1 (couverture). La slide ${fin.position} est une slide AJOUTÉE après la dernière :
-son image montre ${fin.visuel}. Elle n'a pas encore de texte : écris-le. C'est la pub ${nom}, qui
+  const consignePosition = ajoutee
+    ? `Ne remplace jamais la slide 1 (couverture). La slide ${ajoutee.position} est une slide AJOUTÉE après la dernière :
+son image montre ${ajoutee.visuel}. Elle n'a pas encore de texte : écris-le. C'est la pub ${nom}, qui
 conclut le slideshow dans la continuité des slides précédentes.
-Position imposée : choisis la slide ${fin.position} UNIQUEMENT. Écris 3 variantes de son texte.`
+Position imposée : choisis la slide ${ajoutee.position} UNIQUEMENT. Écris 3 variantes de son texte.`
+    : surPlace
+    ? `Ne remplace jamais la slide 1 (couverture). La slide ${surPlace.position} faisait la pub d'une autre appli :
+remplace-la ENTIÈREMENT par la pub ${nom}, aucune trace de l'autre appli ne doit rester. Son image
+devient ${surPlace.visuel} : le texte doit aller avec, à sa place dans le slideshow.
+Position imposée : choisis la slide ${surPlace.position} UNIQUEMENT. Écris 3 variantes qui remplacent son texte.`
     : imposee != null
     ? `Ne remplace jamais la slide 1 (couverture). La slide ${imposee} cite une appli concurrente :
 remplace-la ENTIÈREMENT par la pub ${nom}, aucune trace du concurrent ne doit rester.
@@ -181,7 +212,9 @@ Chaque variante DOIT :
   « l'appli » dans une slide qui n'est pas en français.
 - ne citer AUCUNE autre application ni marque que ${nom} : jamais Sophia, jamais
   un concurrent.
-${fin ? REGLES_SLIDE_FIN : REGLES_SLIDE_REMPLACEE}
+${
+    ajoutee ? REGLES_SLIDE_FIN : surPlace && texteQuasiVide(texteSurPlace) ? REGLES_SLIDE_PUB_COURTE : REGLES_SLIDE_REMPLACEE
+  }
 - COPIER la mise en forme des slides voisines : la MÊME casse (si elles sont
   tout en minuscules, reste tout en minuscules ; pas de majuscule d'emphase ni
   de Title Case qu'elles n'ont pas), la même ponctuation, les mêmes emojis ou

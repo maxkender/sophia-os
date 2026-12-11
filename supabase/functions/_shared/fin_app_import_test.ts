@@ -13,13 +13,31 @@ Deno.test("statut d'un contenu qui (re)naît : trop court → done ; slide de fi
   assertEquals(statutImportInitial(false, false), "pending");
 });
 
-function client(lignes: Array<{ label_id: string; fin_app: boolean }>, panne = false) {
+function client(
+  lignes: Array<{ label_id: string; fin_app: boolean }>,
+  panne = false,
+  regles: Record<string, string | null> = {},
+) {
   const appels: string[][] = [];
   return {
     appels,
     // deno-lint-ignore no-explicit-any
     supabase: {
       from: (table: string) => {
+        if (table === "comptes_reference") {
+          let id = "";
+          const c = {
+            select: () => c,
+            eq: (_c: string, v: string) => { id = v; appels.push([`compte:${v}`]); return c; },
+            maybeSingle: () =>
+              Promise.resolve(
+                panne
+                  ? { data: null, error: { message: "connexion perdue" } }
+                  : { data: id in regles ? { fin_app_choix: regles[id] } : null, error: null },
+              ),
+          };
+          return c;
+        }
         assertEquals(table, "label_applications");
         let ids: string[] = [];
         let fin: boolean | null = null;
@@ -54,8 +72,20 @@ Deno.test("finAppACocher : lecture en panne → lève (l'import est retenté), j
   await assertRejects(() => finAppACocher(client([], true).supabase, ["louaannee"]), Error, "Slide de fin des labels");
 });
 
-Deno.test("réimport : le choix de fin est effacé (ses slides reviennent toutes)", () => {
+Deno.test("finAppACocher (1084) : une règle de compte suffit, même sans label à l'interrupteur allumé", async () => {
+  const c = client([{ label_id: "male_fit", fin_app: false }], false, { gymtips: "remplacer_pub", autre: null });
+  assertEquals(await finAppACocher(c.supabase, ["male_fit"], "gymtips"), true);
+  assertEquals(await finAppACocher(c.supabase, [], "gymtips"), true);
+  assertEquals(await finAppACocher(c.supabase, ["male_fit"], "autre"), false);
+  assertEquals(await finAppACocher(c.supabase, ["male_fit"], "inconnu"), false);
+  // Règle posée : les labels ne sont pas relus.
+  assertEquals(c.appels.filter((a) => !a[0].startsWith("compte:")).length, 2);
+  await assertRejects(() => finAppACocher(client([], true).supabase, ["male_fit"], "gymtips"), Error, "Règle de fin du compte");
+});
+
+Deno.test("réimport : le choix de fin est effacé (ses slides reviennent toutes), et le repérage de la slide pub", () => {
   assertEquals(CHOIX_FIN_EFFACE, {
     fin_app_choix: null, fin_app_choisi_le: null, fin_app_choisi_par: null, fin_app_retiree: null, fin_app_modele: null,
+    fin_app_position: null, fin_app_vision: null,
   });
 });

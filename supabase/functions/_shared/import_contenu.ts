@@ -42,9 +42,10 @@ import {
   slidesEpuisees,
   tentativesSlide,
 } from "./nettoyage_file.ts";
-import { decisionStickerImport } from "./nettoyage_stickers.ts";
+import { decisionStickerImport, motifRejetSticker, positionSlidePromo } from "./nettoyage_stickers.ts";
 import { chargerImagesObligatoires } from "./images_obligatoires.ts";
 import {
+  CHOIX_REPERAGE,
   DEPS_VISION_PUB,
   photoDuType,
   reperageFait,
@@ -160,8 +161,9 @@ export interface SlideBrut {
   texte_original?: string | null;
   tentatives?: number;
   /**
-   * Slide promo d'une source autorisée (`reglages.stickers.remplacer_slide_sources`) :
-   * son image est remplacée par une photo propre du label au nettoyage.
+   * Slide promo (sticker pub lu à l'import, toutes les sources depuis le 11/12) : son image est
+   * remplacée par une photo propre du label au nettoyage, son texte reste, et c'est elle que le
+   * placement réécrit pour l'appli (`positionSlidePromo`).
    */
   sticker_pub?: boolean;
 }
@@ -1484,75 +1486,82 @@ export async function avancerImport(
 }
 
 /**
- * Règle stickers : `reglages.stickers.rejet_import` (éteinte par défaut : on
- * la vérifie d'abord à blanc, page Tests → « Stickers à l'import ») et
- * `remplacer_slide_sources`, les sources dont la slide promo est remplacée au
- * lieu de rejeter le TikTok (21/10). Ligne absente ou lecture ratée → éteinte,
- * l'import reste celui d'avant.
+ * Règle stickers : `reglages.stickers.rejet_import` allumée = l'OCR d'import lit les
+ * stickers pub (page Tests → « Stickers à l'import »). Ligne absente ou lecture ratée →
+ * éteinte, l'import reste celui d'avant (aucun sticker lu). Le nom de la clé est resté
+ * celui du 21/10 : depuis le 11/12, un sticker pub ne rejette plus, il remplace.
  */
-async function reglesStickers(supabase: Supabase): Promise<{ rejet: boolean; remplacer: string[] }> {
+async function reglesStickers(supabase: Supabase): Promise<{ actif: boolean }> {
   const { data } = await supabase
     .from("reglages")
     .select("valeur")
     .eq("cle", "stickers")
     .maybeSingle();
-  const v = (data?.valeur ?? null) as { rejet_import?: unknown; remplacer_slide_sources?: unknown } | null;
-  const remplacer = Array.isArray(v?.remplacer_slide_sources)
-    ? v.remplacer_slide_sources.filter((x): x is string => typeof x === "string")
-    : [];
-  return { rejet: v?.rejet_import === true, remplacer };
+  const v = (data?.valeur ?? null) as { rejet_import?: unknown } | null;
+  return { actif: v?.rejet_import === true };
 }
 
 /**
- * OCR d'une slide à l'import : `null` = sticker PUB (règle allumée seulement),
- * le TikTok est rejeté. Un sticker de contenu (livre, vidéo, article) est
- * importé avec son texte. Pour une source de `remplacer_slide_sources`, la
- * slide promo (pas la couverture, une seule par TikTok) revient avec son texte
- * et `stickerPub` : son image sera remplacée au nettoyage
- * (`decisionStickerImport`). Les contenus d'un pod (`contenus.pod`) ont un
- * passe-droit : jamais rejetés pour sticker, même s'ils repassent par ici
- * (reprise d'un deck sans texte).
+ * Le cas d'une slide à sticker pub (`decisionStickerImport`) : sur la couverture, ou une deuxième
+ * slide promo, le TikTok est rejeté. Une slide promo de plus que la dernière slide retirée au cochage
+ * (« remplacer » : elle faisait la pub) en est une deuxième. « Remplacer la slide pub » (1084) garde
+ * le passe-droit de son compte : chaque slide qui montre l'appli concurrente y perd son image.
+ */
+export function casStickerImport(
+  contenu: { fin_app_choix?: string | null },
+  slide: { position: number },
+  slides: ReadonlyArray<{ position: number; sticker_pub?: boolean }>,
+): { couverture: boolean; dejaUne: boolean } {
+  const premiere = Math.min(...slides.map((s) => s.position));
+  const slidePub = contenu.fin_app_choix === "remplacer_pub";
+  const derniereRetiree = contenu.fin_app_choix === "remplacer";
+  return {
+    couverture: slide.position === premiere,
+    dejaUne: !slidePub &&
+      (derniereRetiree || slides.some((s) => s.sticker_pub && s.position !== slide.position)),
+  };
+}
+
+/**
+ * OCR d'une slide à l'import. Un sticker de contenu (livre, vidéo, article) est
+ * importé avec son texte. Une slide promo (sticker PUB, règle allumée) revient
+ * avec son texte et `stickerPub` : son image sera remplacée au nettoyage, et le
+ * placement y mettra l'appli. Sur la couverture, ou deuxième slide promo :
+ * `refus`, le TikTok est rejeté (`decisionStickerImport`). Les contenus d'un pod
+ * (`contenus.pod`) ont un passe-droit : jamais rejetés pour sticker, même s'ils
+ * repassent par ici (reprise d'un deck sans texte).
  */
 async function lireSlideImport(
   supabase: Supabase,
   contenu: { pod?: string | null; compte_reference_id?: string | null; fin_app_choix?: string | null },
   slide: SlideBrut,
   slides: SlideBrut[],
-): Promise<{ texte: string; stickerPub: boolean } | null> {
+): Promise<{ texte: string; stickerPub: boolean } | { refus: string }> {
   const regles = contenu.pod ? null : await reglesStickers(supabase);
-  if (!regles?.rejet) return { texte: await ocrFrame(slide.raw_url), stickerPub: false };
+  if (!regles?.actif) return { texte: await ocrFrame(slide.raw_url), stickerPub: false };
   const lecture = await ocrSlideImport(slide.raw_url);
-  // 1084 : « remplacer la slide pub » remplace la slide promo et l'image de toute slide qui montre une appli :
-  // une deuxième slide promo n'est plus une raison de rejeter.
-  const slidePub = contenu.fin_app_choix === "remplacer_pub";
-  const decision = decisionStickerImport({
-    sticker: lecture.sticker,
-    remplacable: slidePub ||
-      (Boolean(contenu.compte_reference_id) && regles.remplacer.includes(contenu.compte_reference_id!)),
-    couverture: slide.position === slides[0]?.position,
-    dejaUne: !slidePub && slides.some((s) => s.sticker_pub && s.position !== slide.position),
-  });
-  if (decision === "rejeter") return null;
+  const cas = casStickerImport(contenu, slide, slides);
+  const decision = decisionStickerImport({ sticker: lecture.sticker, ...cas });
+  if (decision === "rejeter") return { refus: motifRejetSticker(slide.position, cas.couverture ? "couverture" : "deux") };
   if (decision === "garder") return { texte: lecture.texte, stickerPub: false };
   // L'OCR d'import ne rend pas le texte d'une slide pub : on le relit.
   return { texte: await ocrFrame(slide.raw_url), stickerPub: true };
 }
 
 /**
- * Sticker PUB collé sur une slide (carte App Store, icône ou logo d'app, carte
- * d'un site…) : le TikTok n'est pas importé. Décidé à l'OCR, avant pertinence
- * et nettoyage.
+ * Sticker PUB qu'on ne peut pas remplacer (sur la couverture, deuxième slide promo, aucune
+ * photo du label) : le TikTok n'est pas importé.
  */
 async function rejeterSticker(
   supabase: Supabase,
   contenuId: string,
-  position: number,
+  motif: string,
 ): Promise<AvancerImportResultat> {
   await marquer(supabase, contenuId, {
     statut: "rejete",
     import_statut: "done",
     import_etape: "sticker",
-    import_erreur: `Sticker pub (app, marque) collé sur la slide ${position} — TikTok non importé`,
+    import_erreur: motif,
   });
   return { etape: "sticker", progres: true };
 }
@@ -1622,7 +1631,7 @@ async function executerPasImport(
     // 1 — OCR du hook
     if (slides[0] && (slides[0].texte_original === null || slides[0].texte_original === undefined)) {
       const lecture = await lireSlideImport(supabase, contenu, slides[0], slides);
-      if (lecture === null) return await rejeterSticker(supabase, contenu.id, slides[0].position);
+      if ("refus" in lecture) return await rejeterSticker(supabase, contenu.id, lecture.refus);
       slides[0].texte_original = lecture.texte;
       await marquer(supabase, contenu.id, {
         structure_slides: slides,
@@ -1680,7 +1689,7 @@ async function executerPasImport(
     if (aOcr.length > 0) {
       for (const slide of aOcr.slice(0, SLIDES_PAR_PASSAGE)) {
         const lecture = await lireSlideImport(supabase, contenu, slide, slides);
-        if (lecture === null) return await rejeterSticker(supabase, contenu.id, slide.position);
+        if ("refus" in lecture) return await rejeterSticker(supabase, contenu.id, lecture.refus);
         slide.texte_original = lecture.texte;
         if (lecture.stickerPub) slide.sticker_pub = true;
       }
@@ -1886,9 +1895,12 @@ async function executerPasImport(
       // Label où l'image est le sujet : jamais d'image d'un autre post, jamais de slide brute.
       const imagesOrigine = await chargerImagesObligatoires(supabase, contenu);
 
-      // 5° — 1084 : « remplacer la slide pub ». Avant tout nettoyage : la slide pub (texte, sinon vision) est notée
-      // pour le deck, et l'image de chaque slide qui montre une appli est remplacée par une photo du label.
-      if (contenu.fin_app_choix === "remplacer_pub" && !reperageFait(contenu.fin_app_vision)) {
+      // 5° — 1084 : la slide de fin de l'application (« remplacer la slide pub », et depuis le 11/12 « remplacer »
+      // et « ajouter »). Avant tout nettoyage : la slide pub (texte, slide promo, sinon vision) est notée pour le
+      // deck, et l'image de chaque slide qui montre une appli est remplacée par une photo du label. Un post
+      // « ajouter » dont une slide fait la pub d'une autre appli passe en « remplacer la slide pub » : la slide
+      // de la banque prend sa place.
+      if (CHOIX_REPERAGE.has(contenu.fin_app_choix ?? "") && !reperageFait(contenu.fin_app_vision)) {
         const reperage = await reperagerSlidePub(supabase, contenu, slides, { imagesOrigine }, {
           vision: DEPS_VISION_PUB,
           poserMedia: (position, mediaId) => patchSlideMediaId(supabase, contenu.id, position, mediaId),
@@ -1898,8 +1910,12 @@ async function executerPasImport(
           await marquer(supabase, contenu.id, { import_etape: "nettoyage" });
           return { etape: "nettoyage", progres: true };
         }
+        if (reperage.converti) contenu.fin_app_choix = "remplacer_pub";
         const lignes = [
           `slide pub : ${reperage.pub ?? "aucune"}${reperage.source ? ` (${reperage.source})` : ""} · ${reperage.raison}`,
+          ...(reperage.converti
+            ? [`« ${reperage.converti} » → « remplacer la slide pub » : la slide de la banque prend la place de la slide ${reperage.pub}`]
+            : []),
           ...(reperage.remplacees ?? []).map((r) =>
             `slide #${r.position} → ${r.media_id ? `photo ${r.type} ${r.media_id}` : "aucune photo du label"}`
           ),
@@ -1908,17 +1924,24 @@ async function executerPasImport(
         progres = true;
       }
 
-      // 5· — Slide promo d'une source autorisée : sa carte App Store ou sa
-      // capture d'appli ne se nettoie pas. Son image est remplacée par une
-      // photo propre du même label ; sans remplaçant, rejet comme avant.
+      // 5· — Slide promo (sticker pub, toutes les sources depuis le 11/12) : sa
+      // carte App Store ou sa capture d'appli ne se nettoie pas. Son image est
+      // remplacée par une photo propre du même label (du type choisi pour le
+      // compte d'abord) ; son texte reste, le placement y mettra l'appli. Sans
+      // remplaçant, ou dans un label où l'image est le sujet : rejet.
       for (const slide of slides.filter((s) => s.sticker_pub && !s.media_id)) {
         const rapport: NettoyageSlideRapport = {
           position: slide.position,
           ok: false,
           lignes: [`slide #${slide.position} · slide promo (sticker pub)`],
         };
-        const remplacant = imagesOrigine ? null : await tenterRemplacementLabel(supabase, contenu, slides, rapport);
-        if (!remplacant) return await rejeterSticker(supabase, contenu.id, slide.position);
+        if (imagesOrigine) {
+          return await rejeterSticker(supabase, contenu.id, motifRejetSticker(slide.position, "image_sujet"));
+        }
+        const remplacant = await tenterRemplacementLabel(supabase, contenu, slides, rapport);
+        if (!remplacant) {
+          return await rejeterSticker(supabase, contenu.id, motifRejetSticker(slide.position, "sans_photo"));
+        }
         rapport.motif = "slide promo : image remplacée (biblio même label)";
         slide.media_id = remplacant;
         await patchSlideMediaId(supabase, contenu.id, slide.position, remplacant);
@@ -2536,7 +2559,10 @@ export async function assurerDeckPourLangue(
 
   // Slide qui recommande une appli concurrente : cible imposée du placement
   // (lue sur la base ET sur le deck traduit), puis plus aucune mention ne part.
-  const cibleConcurrent = positionConcurrent(deck) ?? positionConcurrent(deckSource);
+  // Sinon la slide promo lue à l'import (sticker pub, 11/12) : son texte est
+  // resté, c'est là que Sophia prend la place.
+  const cibleConcurrent = positionConcurrent(deck) ?? positionConcurrent(deckSource) ??
+    positionSlidePromo(contenu.structure_slides);
   const propre = sansConcurrent(deck);
   if (propre.modifie) {
     deck = propre.slides;

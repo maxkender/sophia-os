@@ -4,7 +4,7 @@
  */
 import { assertEquals, assertRejects } from "jsr:@std/assert@1";
 
-import { CHOIX_FIN_EFFACE, finAppACocher, statutImportInitial } from "./import_contenu.ts";
+import { casStickerImport, CHOIX_FIN_EFFACE, finAppACocher, statutImportInitial } from "./import_contenu.ts";
 
 Deno.test("statut d'un contenu qui (re)naît : trop court → done ; slide de fin → a_cocher ; sinon pending", () => {
   assertEquals(statutImportInitial(true, true), "done");
@@ -87,5 +87,29 @@ Deno.test("réimport : le choix de fin est effacé (ses slides reviennent toutes
   assertEquals(CHOIX_FIN_EFFACE, {
     fin_app_choix: null, fin_app_choisi_le: null, fin_app_choisi_par: null, fin_app_retiree: null, fin_app_modele: null,
     fin_app_position: null, fin_app_vision: null,
+  });
+});
+
+Deno.test("sticker à l'import (11/12) : couverture, et deuxième slide promo selon le choix de fin", () => {
+  const slides = [{ position: 1 }, { position: 2 }, { position: 3, sticker_pub: true }, { position: 4 }];
+  // La couverture.
+  assertEquals(casStickerImport({}, { position: 1 }, slides), { couverture: true, dejaUne: true });
+  // Une autre slide est déjà la slide promo : deuxième.
+  assertEquals(casStickerImport({}, { position: 4 }, slides), { couverture: false, dejaUne: true });
+  // La première slide promo du post.
+  assertEquals(casStickerImport({}, { position: 3 }, slides), { couverture: false, dejaUne: false });
+  assertEquals(casStickerImport({ fin_app_choix: "ajouter" }, { position: 2 }, [{ position: 1 }, { position: 2 }]), {
+    couverture: false,
+    dejaUne: false,
+  });
+  // « remplacer » : la dernière slide, retirée au cochage, faisait déjà la pub.
+  assertEquals(casStickerImport({ fin_app_choix: "remplacer" }, { position: 2 }, [{ position: 1 }, { position: 2 }]), {
+    couverture: false,
+    dejaUne: true,
+  });
+  // « remplacer la slide pub » (1084) : chaque slide qui montre l'appli concurrente perd son image, aucune n'est de trop.
+  assertEquals(casStickerImport({ fin_app_choix: "remplacer_pub" }, { position: 4 }, slides), {
+    couverture: false,
+    dejaUne: false,
   });
 });

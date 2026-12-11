@@ -53,25 +53,69 @@ export interface SlideAnalysee {
 }
 
 /**
- * Sticker lu à l'import sur une slide (21/10). Par défaut un sticker pub rejette
- * le TikTok. Pour une source listée dans `reglages.stickers.remplacer_slide_sources`
- * (des comptes qui font la promo d'une appli sur UNE slide de chaque post), la
- * slide promo est gardée : son texte part au placement (c'est là que notre appli
- * prend la place du concurrent) et son image est remplacée par une photo propre
- * du label. Jamais la couverture, et une seule slide par TikTok : au-delà, rejet.
+ * Sticker lu à l'import sur une slide. Du 21/10 au 11/12, un sticker pub rejetait le
+ * TikTok, sauf pour 6 sources listées (`reglages.stickers.remplacer_slide_sources`).
+ * Depuis le 11/12 (Max : « c'est exactement la règle qu'il faut »), pour TOUTES les
+ * sources : la slide promo est gardée avec son texte, son image est remplacée par une
+ * photo propre du label, et c'est elle que le placement de minuit réécrit pour notre
+ * appli (`positionSlidePromo`, position imposée du placement). Rejet seulement si le
+ * sticker est sur la couverture (elle porte l'accroche) ou s'il y a deux slides promo.
  */
 export function decisionStickerImport(args: {
   sticker: "pub" | "contenu" | null;
-  /** La source du contenu est dans `remplacer_slide_sources`. */
-  remplacable: boolean;
   /** Slide de couverture (le hook). */
   couverture: boolean;
-  /** Une autre slide du TikTok est déjà une slide promo remplacée. */
+  /** Le TikTok a déjà une slide promo : une deuxième le rejette. */
   dejaUne: boolean;
 }): "garder" | "remplacer" | "rejeter" {
   if (args.sticker !== "pub") return "garder";
-  if (!args.remplacable || args.couverture || args.dejaUne) return "rejeter";
+  if (args.couverture || args.dejaUne) return "rejeter";
   return "remplacer";
+}
+
+/** Motif écrit sur le TikTok rejeté pour sticker (`import_erreur`). */
+export function motifRejetSticker(
+  position: number,
+  cas: "couverture" | "deux" | "sans_photo" | "image_sujet",
+): string {
+  if (cas === "couverture") return `Sticker pub (app, marque) sur la couverture (slide ${position}) — TikTok non importé`;
+  if (cas === "deux") return `Deuxième slide promo (sticker pub sur la slide ${position}) — TikTok non importé`;
+  if (cas === "image_sujet") {
+    return `Slide promo ${position} dans un label où l'image est le sujet : rien pour la remplacer — TikTok non importé`;
+  }
+  return `Slide promo ${position} : aucune photo du label pour remplacer son image — TikTok non importé`;
+}
+
+/**
+ * Verdict de l'import sur les stickers lus de TOUTES les slides (page Tests, à blanc) : rejeté si une pub est sur
+ * la couverture ou s'il y en a deux ; une seule ailleurs : importé, slide promo remplacée (`promo`).
+ */
+export function verdictStickersImport(
+  slides: ReadonlyArray<{ position: number; sticker: "pub" | "contenu" | null }>,
+): { rejete: boolean; promo: number | null } {
+  const pubs = slides.filter((s) => s.sticker === "pub").map((s) => s.position).sort((a, b) => a - b);
+  if (pubs.length === 0) return { rejete: false, promo: null };
+  const premiere = Math.min(...slides.map((s) => s.position));
+  if (pubs.length > 1 || pubs[0] === premiere) return { rejete: true, promo: null };
+  return { rejete: false, promo: pubs[0] };
+}
+
+/**
+ * La slide promo d'un contenu (`structure_slides[].sticker_pub`, posé à l'import) : la
+ * première hors couverture, ou `undefined`. C'est la position imposée du placement quand
+ * aucun texte ne cite de concurrent : on garde son texte à l'import, le placement de
+ * minuit y met l'appli.
+ */
+export function positionSlidePromo(structure: unknown): number | undefined {
+  const slides = (Array.isArray(structure) ? structure : []) as Array<{ position?: unknown; sticker_pub?: unknown }>;
+  const positions = slides.map((s) => Number(s?.position)).filter(Number.isFinite);
+  if (positions.length === 0) return undefined;
+  const premiere = Math.min(...positions);
+  return slides
+    .filter((s) => s?.sticker_pub === true)
+    .map((s) => Number(s.position))
+    .filter((p) => Number.isFinite(p) && p >= 2 && p !== premiere)
+    .sort((a, b) => a - b)[0];
 }
 
 /** Passages du drain sur un slideshow dont une slide n'a pas pu être lue. */

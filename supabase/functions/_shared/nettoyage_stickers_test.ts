@@ -5,8 +5,11 @@ import {
   avecReprise,
   enParallele,
   ligneScan,
+  motifRejetSticker,
   motifRetrait,
+  positionSlidePromo,
   slidesAvecImage,
+  verdictStickersImport,
   statutApresAnalyse,
   tierProtege,
   titreCourt,
@@ -99,14 +102,40 @@ Deno.test("en parallèle : résultats dans l'ordre, concurrence bornée", async 
   assertEquals(max, 2);
 });
 
-Deno.test("sticker à l'import : rejet par défaut ; slide promo remplacée seulement pour une source autorisée", () => {
-  const base = { remplacable: true, couverture: false, dejaUne: false };
+Deno.test("sticker à l'import : la slide promo est remplacée pour toutes les sources, jamais la couverture ni deux", () => {
+  const base = { couverture: false, dejaUne: false };
   assertEquals(decisionStickerImport({ ...base, sticker: null }), "garder");
   assertEquals(decisionStickerImport({ ...base, sticker: "contenu" }), "garder");
   assertEquals(decisionStickerImport({ ...base, sticker: "pub" }), "remplacer");
-  // Source pas dans la liste : rejet, comme avant.
-  assertEquals(decisionStickerImport({ ...base, sticker: "pub", remplacable: false }), "rejeter");
   // Jamais la couverture, et une seule slide promo par TikTok.
   assertEquals(decisionStickerImport({ ...base, sticker: "pub", couverture: true }), "rejeter");
   assertEquals(decisionStickerImport({ ...base, sticker: "pub", dejaUne: true }), "rejeter");
+});
+
+Deno.test("slide promo d'un contenu : la première marquée hors couverture", () => {
+  assertEquals(positionSlidePromo(null), undefined);
+  assertEquals(positionSlidePromo([{ position: 1 }, { position: 2 }]), undefined);
+  assertEquals(positionSlidePromo([{ position: 1 }, { position: 2 }, { position: 3, sticker_pub: true }]), 3);
+  assertEquals(
+    positionSlidePromo([{ position: 1 }, { position: 4, sticker_pub: true }, { position: 2, sticker_pub: true }]),
+    2,
+  );
+  // La couverture n'est jamais la slide promo.
+  assertEquals(positionSlidePromo([{ position: 1, sticker_pub: true }, { position: 2 }]), undefined);
+  assertEquals(positionSlidePromo([{ position: 1, sticker_pub: "oui" }, { position: 2 }]), undefined);
+});
+
+Deno.test("verdict à blanc : une slide promo hors couverture est remplacée ; couverture ou deux : rejet", () => {
+  const s = (p: number, sticker: "pub" | "contenu" | null = null) => ({ position: p, sticker });
+  assertEquals(verdictStickersImport([s(1), s(2, "contenu")]), { rejete: false, promo: null });
+  assertEquals(verdictStickersImport([s(1), s(2), s(3, "pub")]), { rejete: false, promo: 3 });
+  assertEquals(verdictStickersImport([s(1, "pub"), s(2)]), { rejete: true, promo: null });
+  assertEquals(verdictStickersImport([s(1), s(2, "pub"), s(3, "pub")]), { rejete: true, promo: null });
+});
+
+Deno.test("motif d'un rejet pour sticker", () => {
+  assertEquals(motifRejetSticker(1, "couverture"), "Sticker pub (app, marque) sur la couverture (slide 1) — TikTok non importé");
+  assertEquals(motifRejetSticker(4, "deux"), "Deuxième slide promo (sticker pub sur la slide 4) — TikTok non importé");
+  assert(motifRejetSticker(3, "sans_photo").startsWith("Slide promo 3 : aucune photo du label"));
+  assert(motifRejetSticker(5, "image_sujet").includes("l'image est le sujet"));
 });

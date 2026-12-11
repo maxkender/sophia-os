@@ -66,6 +66,11 @@ export const POLICE = {
   montMoyen: "FG Montserrat Medium",
   oswald: "FG Oswald SemiBold",
   oswaldGras: "FG Oswald Bold",
+  oswaldFin: "FG Oswald Regular",
+  playfair: "FG Playfair Display Black",
+  playfairI: "FG Playfair Display Bold Italic",
+  serifEtroit: "FG Noto Serif Condensed ExtraBold",
+  serifTexte: "FG Noto Serif SemiCondensed",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -98,6 +103,8 @@ GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-Italic-500.ttf"), POLICE.note
 // Ses slides à cartes lavande (fg-010, « Every part of your BACK matters ») : Montserrat (OFL, copiée du podz charl).
 // Ses « 75 exercises » (fg-011) : Montserrat ExtraBold (ses titres, ses noms d’exercices), Medium (ses sous-titres, ses notes).
 // Son planning de la semaine (fg-012) : Oswald SemiBold (ses légendes), Bold (ses jours) ; polices/OFL-Oswald.txt.
+// Ses planches « GYM / HOME » (fg-013) : Playfair Display Black et Bold Italic (ses titres, sa phrase du bas),
+// Noto Serif Condensed ExtraBold (ses noms d’exercices), Oswald Regular (ses séries) ; OFL-Playfair.txt, OFL-NotoSerif.txt.
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Regular.ttf"), POLICE.mont);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-SemiBold.ttf"), POLICE.montDemi);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Bold.ttf"), POLICE.montGras);
@@ -105,3 +112,8 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-ExtraBold.ttf"), POLICE.m
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Medium.ttf"), POLICE.montMoyen);
 GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-600.ttf"), POLICE.oswald);
 GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-700.ttf"), POLICE.oswaldGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-400.ttf"), POLICE.oswaldFin);
+GlobalFonts.registerFromPath(join(DOSSIER, "PlayfairDisplay-900.ttf"), POLICE.playfair);
+GlobalFonts.registerFromPath(join(DOSSIER, "PlayfairDisplay-Italic-700.ttf"), POLICE.playfairI);
+GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerif-Condensed-800.ttf"), POLICE.serifEtroit);
+GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerif-SemiCondensed-400.ttf"), POLICE.serifTexte);

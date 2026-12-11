@@ -73,7 +73,7 @@
    "slide": 8
   }
  },
- "notes": "Sa séance maison du haut du corps (2,1 M vues, 15/08/2025), 8 slides 9:16 : couverture et fin sur fond crème, les exercices dans sa chambre. Ses slides au pixel près ; sur la chambre, son texte repéré à ses couleurs (noir, corail, vert et leur ombre) et retiré sans IA (FSR), réécrit en Anton à ses tailles. La slide Calyra (5 sur 9) sur son fond crème (sa slide de fin vidée) : la chambre ne se vide pas sans inventer ce qu’il y a derrière l’athlète. « LE MUSCLE SE CONSTRUIT AUSSI DANS L’ASSIETTE » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (11/12).",
+ "notes": "NON LIVRÉ (11/12) : sur sa chambre, la retouche FSR étale le rideau, aplatit les cheveux sous « 10 REPS » et laisse l’ombre de « 4 ROUNDS » ; pas au niveau de ses slides. À reprendre avec un meilleur retrait de texte sur la chambre. Sa séance maison du haut du corps (2,1 M vues, 15/08/2025), 8 slides 9:16 : couverture et fin sur fond crème, les exercices dans sa chambre. Ses slides au pixel près ; sur la chambre, son texte repéré à ses couleurs (noir, corail, vert et leur ombre) et retiré sans IA (FSR), réécrit en Anton à ses tailles. La slide Calyra (5 sur 9) sur son fond crème (sa slide de fin vidée) : la chambre ne se vide pas sans inventer ce qu’il y a derrière l’athlète. « LE MUSCLE SE CONSTRUIT AUSSI DANS L’ASSIETTE » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (11/12).",
  "slides": [
   {
    "image": "images/source/7538908148896206102/1.jpg",
@@ -138,7 +138,8 @@
       "el": "στο σπίτι"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/1.jpg"
   },
   {
    "image": "images/source/7538908148896206102/2.jpg",
@@ -194,7 +195,8 @@
       "el": "12 επαναλήψεις"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/2.jpg"
   },
   {
    "image": "images/source/7538908148896206102/3.jpg",
@@ -250,7 +252,8 @@
       "el": "8 επαναλήψεις"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/3.jpg"
   },
   {
    "image": "images/source/7538908148896206102/4.jpg",
@@ -306,7 +309,8 @@
       "el": "10 επαναλήψεις"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/4.jpg"
   },
   {
    "image": "images/source/7538908148896206102/8.jpg",
@@ -405,7 +409,8 @@
       "glucides": "Υδατάνθρακες"
      }
     }
-   }
+   },
+   "fond": "images/fond/7538908148896206102/8-vide.jpg"
   },
   {
    "image": "images/source/7538908148896206102/5.jpg",
@@ -461,7 +466,8 @@
       "el": "8 επαναλήψεις"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/5.jpg"
   },
   {
    "image": "images/source/7538908148896206102/6.jpg",
@@ -517,7 +523,8 @@
       "el": "20 επαναλήψεις"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/6.jpg"
   },
   {
    "image": "images/source/7538908148896206102/7.jpg",
@@ -576,7 +583,8 @@
       "el": "45 δευτ. ξεκούραση ανάμεσα στους γύρους"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/7.jpg"
   },
   {
    "image": "images/source/7538908148896206102/8.jpg",
@@ -626,7 +634,8 @@
       "el": "προπονήσεις"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7538908148896206102/8.jpg"
   }
  ]
 }

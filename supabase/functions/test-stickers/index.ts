@@ -17,12 +17,13 @@ import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared
  *   { action: "analyser", contenuId }
  *     → { id, rejete, promo, contenu, slides: [{ position, url, sticker, texte, erreur? }] }
  *     l'OCR d'import sur chaque slide, en parallèle ; `sticker` vaut "pub",
- *     "contenu" ou null. Depuis le 11/12 (`verdictStickersImport`) : `rejete`
- *     si une pub est sur la couverture ou s'il y en a deux (le TikTok ne serait
- *     pas importé) ; une seule ailleurs : `promo`, sa position (importé, son
- *     image remplacée par une photo du label) ; `contenu` : au moins un sticker
- *     de contenu (importé quand même). Ici toutes les slides sont lues, pour
- *     montrer lesquelles.
+ *     "contenu" ou null, et pour une pub sa `forme`. Depuis le 11/12
+ *     (`verdictStickersImport`) : `rejete` si une pub est sur la couverture ou
+ *     s'il reste deux slides promo gardées (le TikTok ne serait pas importé) ;
+ *     `retirees` : les slides qui ne sont que de la pub, retirées du post ;
+ *     `promo` : la slide promo gardée (son sticker effacé, ou son image
+ *     remplacée) ; `contenu` : au moins un sticker de contenu (importé quand
+ *     même). Ici toutes les slides sont lues, pour montrer lesquelles.
  *
  * Une slide dont l'image n'a pas pu être téléchargée est rejouée
  * (`avecReprise`) ; si elle échoue encore, elle porte `erreur`.
@@ -96,8 +97,8 @@ async function analyser(contenuId: string) {
   const slides = await Promise.all(
     slidesAvecImage(data.structure_slides).map(async ({ position, url }) => {
       try {
-        const { texte, sticker } = await avecReprise(() => ocrSlideImport(url));
-        return { position, url, sticker, texte };
+        const { texte, sticker, forme } = await avecReprise(() => ocrSlideImport(url));
+        return { position, url, sticker, ...(forme ? { forme } : {}), texte };
       } catch (error) {
         return { position, url, sticker: null, texte: "", erreur: messageErreur(error) };
       }

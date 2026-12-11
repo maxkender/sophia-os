@@ -9,6 +9,7 @@ import {
   motifRetrait,
   positionSlidePromo,
   slidesAvecImage,
+  sansSlidesRetirees,
   verdictStickersImport,
   statutApresAnalyse,
   tierProtege,
@@ -102,14 +103,40 @@ Deno.test("en parallèle : résultats dans l'ordre, concurrence bornée", async 
   assertEquals(max, 2);
 });
 
-Deno.test("sticker à l'import : la slide promo est remplacée pour toutes les sources, jamais la couverture ni deux", () => {
+Deno.test("sticker à l'import (11/12) : slide de pub retirée, sticker effacé, écran remplacé ; jamais la couverture ni deux", () => {
   const base = { couverture: false, dejaUne: false };
   assertEquals(decisionStickerImport({ ...base, sticker: null }), "garder");
   assertEquals(decisionStickerImport({ ...base, sticker: "contenu" }), "garder");
-  assertEquals(decisionStickerImport({ ...base, sticker: "pub" }), "remplacer");
-  // Jamais la couverture, et une seule slide promo par TikTok.
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "slide" }), "retirer");
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "sticker" }), "effacer");
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "ecran" }), "remplacer");
+  // Lecture sans forme (avant le 11/12) : un sticker collé.
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub" }), "effacer");
+  // Jamais la couverture, même une slide de pub entière.
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "slide", couverture: true }), "rejeter");
   assertEquals(decisionStickerImport({ ...base, sticker: "pub", couverture: true }), "rejeter");
-  assertEquals(decisionStickerImport({ ...base, sticker: "pub", dejaUne: true }), "rejeter");
+  // Une seule slide promo GARDÉE par TikTok ; les slides de pub entières partent toutes.
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "sticker", dejaUne: true }), "rejeter");
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "ecran", dejaUne: true }), "rejeter");
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "slide", dejaUne: true }), "retirer");
+  // « Remplacer la slide pub » : la slide de pub entière reste, la slide de la banque prend sa place.
+  assertEquals(decisionStickerImport({ ...base, sticker: "pub", forme: "slide", slidePubBanque: true }), "remplacer");
+});
+
+Deno.test("slides retirées : les autres renumérotées de 1 à n, dans l'ordre, images inchangées", () => {
+  const slides = [
+    { position: 3, raw_url: "c" },
+    { position: 1, raw_url: "a" },
+    { position: 2, raw_url: "b" },
+    { position: 4, raw_url: "d" },
+    { position: 5, raw_url: "e" },
+  ];
+  assertEquals(sansSlidesRetirees(slides, new Set([2, 4])), [
+    { position: 1, raw_url: "a" },
+    { position: 2, raw_url: "c" },
+    { position: 3, raw_url: "e" },
+  ]);
+  assertEquals(sansSlidesRetirees(slides, new Set()).map((s) => s.raw_url), ["a", "b", "c", "d", "e"]);
 });
 
 Deno.test("slide promo d'un contenu : la première marquée hors couverture", () => {
@@ -125,12 +152,28 @@ Deno.test("slide promo d'un contenu : la première marquée hors couverture", ()
   assertEquals(positionSlidePromo([{ position: 1, sticker_pub: "oui" }, { position: 2 }]), undefined);
 });
 
-Deno.test("verdict à blanc : une slide promo hors couverture est remplacée ; couverture ou deux : rejet", () => {
-  const s = (p: number, sticker: "pub" | "contenu" | null = null) => ({ position: p, sticker });
-  assertEquals(verdictStickersImport([s(1), s(2, "contenu")]), { rejete: false, promo: null });
-  assertEquals(verdictStickersImport([s(1), s(2), s(3, "pub")]), { rejete: false, promo: 3 });
-  assertEquals(verdictStickersImport([s(1, "pub"), s(2)]), { rejete: true, promo: null });
-  assertEquals(verdictStickersImport([s(1), s(2, "pub"), s(3, "pub")]), { rejete: true, promo: null });
+Deno.test("verdict à blanc : slides de pub retirées, une slide promo gardée ; couverture ou deux gardées : rejet", () => {
+  type S = { position: number; sticker: "pub" | "contenu" | null; forme?: "slide" | "sticker" | "ecran" };
+  const s = (p: number, sticker: S["sticker"] = null, forme?: S["forme"]): S => ({ position: p, sticker, ...(forme ? { forme } : {}) });
+  assertEquals(verdictStickersImport([s(1), s(2, "contenu")]), { rejete: false, promo: null, retirees: [] });
+  assertEquals(verdictStickersImport([s(1), s(2), s(3, "pub", "sticker")]), { rejete: false, promo: 3, retirees: [] });
+  assertEquals(verdictStickersImport([s(1, "pub", "slide"), s(2)]), { rejete: true, promo: null, retirees: [] });
+  assertEquals(verdictStickersImport([s(1), s(2, "pub", "sticker"), s(3, "pub", "ecran")]), {
+    rejete: true,
+    promo: null,
+    retirees: [],
+  });
+  // @zihin.felsefesi : deux slides de pub ajoutées (3 et 9) → retirées, le post est importé.
+  assertEquals(verdictStickersImport([s(1), s(3, "pub", "slide"), s(9, "pub", "slide"), s(10)]), {
+    rejete: false,
+    promo: null,
+    retirees: [3, 9],
+  });
+  assertEquals(verdictStickersImport([s(1), s(3, "pub", "slide"), s(5, "pub", "sticker")]), {
+    rejete: false,
+    promo: 5,
+    retirees: [3],
+  });
 });
 
 Deno.test("motif d'un rejet pour sticker", () => {

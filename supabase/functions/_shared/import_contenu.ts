@@ -19,6 +19,7 @@ import {
 } from "./deck_langue.ts";
 import {
   cleanImage,
+  effacerStickerPub,
   genererHashtagsSlideshow,
   integrateSophia,
   mimeDepuisBase64,
@@ -35,6 +36,7 @@ import {
 import {
   attacherLabelsAuMedia,
   mediaPropreMemeLabel,
+  photoMemeCompte,
 } from "./media_labels.ts";
 import {
   MAX_TENTATIVES_NETTOYAGE,
@@ -42,11 +44,12 @@ import {
   slidesEpuisees,
   tentativesSlide,
 } from "./nettoyage_file.ts";
-import { decisionStickerImport, motifRejetSticker, positionSlidePromo } from "./nettoyage_stickers.ts";
+import { decisionStickerImport, motifRejetSticker, positionSlidePromo, sansSlidesRetirees } from "./nettoyage_stickers.ts";
 import { chargerImagesObligatoires } from "./images_obligatoires.ts";
 import {
   CHOIX_REPERAGE,
   DEPS_VISION_PUB,
+  imageAEffacer,
   photoDuType,
   reperageFait,
   reperagerSlidePub,
@@ -55,6 +58,7 @@ import {
 import {
   incrementerTentativeSlide,
   patchSlideMediaId,
+  patchSlideSansSticker,
   trouverPropreExistant,
 } from "./slide_media.ts";
 import {
@@ -161,11 +165,25 @@ export interface SlideBrut {
   texte_original?: string | null;
   tentatives?: number;
   /**
-   * Slide promo (sticker pub lu à l'import, toutes les sources depuis le 11/12) : son image est
-   * remplacée par une photo propre du label au nettoyage, son texte reste, et c'est elle que le
-   * placement réécrit pour l'appli (`positionSlidePromo`).
+   * Slide promo (sticker pub lu à l'import, toutes les sources depuis le 11/12) : son texte reste, et
+   * c'est elle que le placement réécrit pour l'appli (`positionSlidePromo`). Son image : voir `forme_pub`.
    */
   sticker_pub?: boolean;
+  /**
+   * La forme de sa pub (11/12 au soir) : `sticker` (collé sur la slide) est effacé au nettoyage, la photo
+   * reste ; `ecran` (l'appli prend presque toute l'image) ou `slide` (slide de pub entière gardée pour la
+   * banque) : l'image est remplacée par une autre photo. Absente (lu avant) : remplacée, comme avant.
+   */
+  forme_pub?: "slide" | "sticker" | "ecran";
+  /** Son sticker est effacé : `raw_url` est l'image sans sticker, l'originale reste dans `reference_url`. */
+  sticker_efface?: boolean;
+}
+
+/** Une slide sortie du post à l'import (`contenus.slides_retirees`, 11/12) : sa place au retrait, son image, pourquoi. */
+export interface SlideRetiree {
+  position: number;
+  raw_url: string;
+  motif: string;
 }
 
 export interface SlideLangue {
@@ -1511,7 +1529,7 @@ export function casStickerImport(
   contenu: { fin_app_choix?: string | null },
   slide: { position: number },
   slides: ReadonlyArray<{ position: number; sticker_pub?: boolean }>,
-): { couverture: boolean; dejaUne: boolean } {
+): { couverture: boolean; dejaUne: boolean; slidePubBanque: boolean } {
   const premiere = Math.min(...slides.map((s) => s.position));
   const slidePub = contenu.fin_app_choix === "remplacer_pub";
   const derniereRetiree = contenu.fin_app_choix === "remplacer";
@@ -1519,33 +1537,41 @@ export function casStickerImport(
     couverture: slide.position === premiere,
     dejaUne: !slidePub &&
       (derniereRetiree || slides.some((s) => s.sticker_pub && s.position !== slide.position)),
+    slidePubBanque: slidePub,
   };
 }
 
 /**
  * OCR d'une slide à l'import. Un sticker de contenu (livre, vidéo, article) est
- * importé avec son texte. Une slide promo (sticker PUB, règle allumée) revient
- * avec son texte et `stickerPub` : son image sera remplacée au nettoyage, et le
- * placement y mettra l'appli. Sur la couverture, ou deuxième slide promo :
- * `refus`, le TikTok est rejeté (`decisionStickerImport`). Les contenus d'un pod
- * (`contenus.pod`) ont un passe-droit : jamais rejetés pour sticker, même s'ils
- * repassent par ici (reprise d'un deck sans texte).
+ * importé avec son texte. Une slide qui n'est que de la pub (`slide pub`) revient
+ * `retirer` : elle sort du post. Une slide promo gardée (sticker PUB collé, ou écran
+ * d'appli, règle allumée) revient avec son texte, `stickerPub` et la forme de sa pub :
+ * son sticker sera effacé (ou son image remplacée) au nettoyage, et le placement y
+ * mettra l'appli. Sur la couverture, ou deuxième slide promo gardée : `refus`, le
+ * TikTok est rejeté (`decisionStickerImport`). Les contenus d'un pod (`contenus.pod`)
+ * ont un passe-droit : jamais rejetés pour sticker, même s'ils repassent par ici
+ * (reprise d'un deck sans texte).
  */
 async function lireSlideImport(
   supabase: Supabase,
   contenu: { pod?: string | null; compte_reference_id?: string | null; fin_app_choix?: string | null },
   slide: SlideBrut,
   slides: SlideBrut[],
-): Promise<{ texte: string; stickerPub: boolean } | { refus: string }> {
+): Promise<
+  | { texte: string; stickerPub: boolean; forme?: "slide" | "sticker" | "ecran" }
+  | { refus: string }
+  | { retirer: true }
+> {
   const regles = contenu.pod ? null : await reglesStickers(supabase);
   if (!regles?.actif) return { texte: await ocrFrame(slide.raw_url), stickerPub: false };
   const lecture = await ocrSlideImport(slide.raw_url);
   const cas = casStickerImport(contenu, slide, slides);
-  const decision = decisionStickerImport({ sticker: lecture.sticker, ...cas });
+  const decision = decisionStickerImport({ sticker: lecture.sticker, forme: lecture.forme, ...cas });
   if (decision === "rejeter") return { refus: motifRejetSticker(slide.position, cas.couverture ? "couverture" : "deux") };
+  if (decision === "retirer") return { retirer: true };
   if (decision === "garder") return { texte: lecture.texte, stickerPub: false };
   // L'OCR d'import ne rend pas le texte d'une slide pub : on le relit.
-  return { texte: await ocrFrame(slide.raw_url), stickerPub: true };
+  return { texte: await ocrFrame(slide.raw_url), stickerPub: true, forme: lecture.forme ?? "sticker" };
 }
 
 /**
@@ -1632,6 +1658,8 @@ async function executerPasImport(
     if (slides[0] && (slides[0].texte_original === null || slides[0].texte_original === undefined)) {
       const lecture = await lireSlideImport(supabase, contenu, slides[0], slides);
       if ("refus" in lecture) return await rejeterSticker(supabase, contenu.id, lecture.refus);
+      // La couverture n'est jamais retirée : une pub y est un refus (`decisionStickerImport`).
+      if ("retirer" in lecture) throw new Error("couverture à retirer : cas impossible");
       slides[0].texte_original = lecture.texte;
       await marquer(supabase, contenu.id, {
         structure_slides: slides,
@@ -1687,11 +1715,54 @@ async function executerPasImport(
     // 3 — OCR du reste
     const aOcr = slides.filter((s) => s.texte_original === null || s.texte_original === undefined);
     if (aOcr.length > 0) {
+      // 11/12 : une slide qui n'est que de la pub (ajoutée au post) en sort ; les autres sont renumérotées.
+      const retirees = new Set<number>();
       for (const slide of aOcr.slice(0, SLIDES_PAR_PASSAGE)) {
-        const lecture = await lireSlideImport(supabase, contenu, slide, slides);
+        const lecture = await lireSlideImport(
+          supabase,
+          contenu,
+          slide,
+          slides.filter((s) => !retirees.has(s.position)),
+        );
         if ("refus" in lecture) return await rejeterSticker(supabase, contenu.id, lecture.refus);
+        if ("retirer" in lecture) {
+          retirees.add(slide.position);
+          continue;
+        }
         slide.texte_original = lecture.texte;
-        if (lecture.stickerPub) slide.sticker_pub = true;
+        if (lecture.stickerPub) {
+          slide.sticker_pub = true;
+          slide.forme_pub = lecture.forme;
+        }
+      }
+      if (retirees.size > 0) {
+        const restantes = sansSlidesRetirees(slides, retirees);
+        const notees = [
+          ...((contenu.slides_retirees ?? []) as SlideRetiree[]),
+          ...slides.filter((s) => retirees.has(s.position)).map((s) => ({
+            position: s.position,
+            raw_url: s.raw_url,
+            motif: "slide de pub ajoutée au post",
+          })),
+        ];
+        if (deckTropCourt(restantes)) {
+          await marquer(supabase, contenu.id, {
+            statut: "rejete",
+            import_statut: "done",
+            import_etape: "trop_court",
+            import_erreur: `${motifDeckTropCourt(restantes.length)} (slides de pub retirées : ${
+              [...retirees].sort((a, b) => a - b).join(", ")
+            })`,
+            slides_retirees: notees,
+          });
+          return { etape: "trop_court", progres: true };
+        }
+        await marquer(supabase, contenu.id, {
+          structure_slides: restantes,
+          slides_retirees: notees,
+          import_etape: "ocr",
+        });
+        return { etape: "ocr", progres: true };
       }
       await marquer(supabase, contenu.id, {
         structure_slides: slides,
@@ -1892,6 +1963,8 @@ async function executerPasImport(
     if (slides.some((s) => !s.media_id)) {
       const rapports: NettoyageSlideRapport[] = [];
       let progres = false;
+      let reperageCePassage = false;
+      let effacementCePassage = false;
       // Label où l'image est le sujet : jamais d'image d'un autre post, jamais de slide brute.
       const imagesOrigine = await chargerImagesObligatoires(supabase, contenu);
 
@@ -1901,7 +1974,7 @@ async function executerPasImport(
       // « ajouter » dont une slide fait la pub d'une autre appli passe en « remplacer la slide pub » : la slide
       // de la banque prend sa place.
       if (CHOIX_REPERAGE.has(contenu.fin_app_choix ?? "") && !reperageFait(contenu.fin_app_vision)) {
-        const reperage = await reperagerSlidePub(supabase, contenu, slides, { imagesOrigine }, {
+        const reperage = await reperagerSlidePub(supabase, contenu, slides, { imagesOrigine, effacer: true }, {
           vision: DEPS_VISION_PUB,
           poserMedia: (position, mediaId) => patchSlideMediaId(supabase, contenu.id, position, mediaId),
         });
@@ -1919,33 +1992,68 @@ async function executerPasImport(
           ...(reperage.remplacees ?? []).map((r) =>
             `slide #${r.position} → ${r.media_id ? `photo ${r.type} ${r.media_id}` : "aucune photo du label"}`
           ),
+          ...(reperage.a_effacer ?? []).map((p) => `slide #${p} → son appli sera effacée`),
         ];
         rapports.push({ position: reperage.pub ?? 0, ok: true, motif: "repérage de la slide pub", lignes });
         progres = true;
+        reperageCePassage = true;
       }
 
-      // 5· — Slide promo (sticker pub, toutes les sources depuis le 11/12) : sa
-      // carte App Store ou sa capture d'appli ne se nettoie pas. Son image est
-      // remplacée par une photo propre du même label (du type choisi pour le
-      // compte d'abord) ; son texte reste, le placement y mettra l'appli. Sans
-      // remplaçant, ou dans un label où l'image est le sujet : rejet.
-      for (const slide of slides.filter((s) => s.sticker_pub && !s.media_id)) {
+      // 5· — Slide promo (sticker pub, toutes les sources depuis le 11/12), et en banque les slides où la vision a vu
+      // une appli. 11/12 au soir (Max : « pas possible de juste enlever le sticker + texte ? worst case si sticker
+      // trop gros piocher un autre truc ») : un sticker collé est EFFACÉ, la photo du post reste, puis la slide passe
+      // au nettoyage habituel ; si l'effacement rate, ou si l'écran de l'appli prend toute l'image, une autre photo
+      // prend sa place (du même compte d'abord). Le texte reste, le placement y mettra l'appli. Un effacement par
+      // passage, jamais après le repérage du même passage : un effacement tient jusqu'à deux appels d'image.
+      const aEffacerVision = new Set<number>(
+        reperageFait(contenu.fin_app_vision) ? (contenu.fin_app_vision.a_effacer ?? []) : [],
+      );
+      const promos = slides.filter((s) =>
+        !s.media_id && !s.sticker_efface && (s.sticker_pub || aEffacerVision.has(s.position))
+      );
+      for (const slide of promos) {
         const rapport: NettoyageSlideRapport = {
           position: slide.position,
           ok: false,
-          lignes: [`slide #${slide.position} · slide promo (sticker pub)`],
+          lignes: [`slide #${slide.position} · ${slide.sticker_pub ? `slide promo (${slide.forme_pub ?? "sticker pub"})` : "appli vue par la vision"}`],
         };
+        if (imageAEffacer(slide) && tentativesSlide(slide) < ESSAIS_EFFACEMENT) {
+          if (reperageCePassage || effacementCePassage) {
+            // Le repérage, ou un autre effacement, a déjà pris ce passage : celui-ci attend le suivant (jamais le
+            // nettoyage habituel avant).
+            await marquer(supabase, contenu.id, { import_etape: "nettoyage" });
+            return { etape: "nettoyage", nettoyage: rapportNettoyage(rapports), progres: true };
+          }
+          const efface = await effacerStickerSlide(supabase, contenu, slide, rapport);
+          rapports.push(rapport);
+          progres = true;
+          effacementCePassage = true;
+          if (efface) {
+            slide.raw_url = efface;
+            slide.sticker_efface = true;
+            slide.tentatives = undefined;
+            await marquer(supabase, contenu.id, { import_etape: "nettoyage" });
+            return { etape: "nettoyage", nettoyage: rapportNettoyage(rapports), progres };
+          }
+          slide.tentatives = tentativesSlide(slide) + 1;
+          // Effacement raté : une autre photo, ci-dessous.
+        }
+        // Une slide où seule la vision a vu une appli n'est jamais une raison d'écarter le post : sans autre photo,
+        // elle passe au nettoyage habituel, comme avant.
+        const promo = Boolean(slide.sticker_pub);
         if (imagesOrigine) {
+          if (!promo) continue;
           return await rejeterSticker(supabase, contenu.id, motifRejetSticker(slide.position, "image_sujet"));
         }
         const remplacant = await tenterRemplacementLabel(supabase, contenu, slides, rapport);
         if (!remplacant) {
+          if (!promo) continue;
           return await rejeterSticker(supabase, contenu.id, motifRejetSticker(slide.position, "sans_photo"));
         }
-        rapport.motif = "slide promo : image remplacée (biblio même label)";
+        rapport.motif = `${promo ? "slide promo" : "appli vue"} : image ${(rapport.motif ?? "remplacé").replace("remplacé", "remplacée")}`;
         slide.media_id = remplacant;
         await patchSlideMediaId(supabase, contenu.id, slide.position, remplacant);
-        rapports.push(rapport);
+        if (!rapports.includes(rapport)) rapports.push(rapport);
         progres = true;
       }
 
@@ -2035,26 +2143,7 @@ async function executerPasImport(
       // le travail d'un worker parallèle (la boucle d'origine).
       await marquer(supabase, contenu.id, { import_etape: "nettoyage" });
 
-      const nettoyage: NettoyageRapport = {
-        slides: rapports,
-        texte: rapports
-          .map((s) => {
-            const moteurLabel =
-              s.moteur === "text_removal"
-                ? "Fal"
-                : s.moteur === "replicate_text_removal"
-                  ? "FALLBACK Replicate"
-                  : s.moteur === "effaceur_lama"
-                  ? "Effaceur (Gemini + LaMa)"
-                  : s.moteur ?? "—";
-            const head =
-              `══ slide #${s.position} · ${s.ok ? "OK" : "ÉCHEC"} · moteur=${moteurLabel}` +
-              (s.motif ? ` · ${s.motif}` : "");
-            return [head, ...s.lignes.map((l) => `  ${l}`)].join("\n");
-          })
-          .join("\n"),
-      };
-      return { etape: "nettoyage", nettoyage, progres };
+      return { etape: "nettoyage", nettoyage: rapportNettoyage(rapports), progres };
     }
 
     // 6 — Caption visuelle (Florence → Moondream → aucune) + Hook 1ʳᵉ slide
@@ -2887,7 +2976,9 @@ async function tenterRemplacementLabel(
   // 1084 : le compte a choisi un type de photo (repas, salle…) : la slide prend une photo de ce type d'abord.
   const type = await typePhotoCompte(supabase, contenu.compte_reference_id).catch(() => "label" as const);
   const typee = type === "label" ? null : await photoDuType(supabase, contenu.id, type, exclus).catch(() => null);
-  const alt = typee ?? await mediaPropreMemeLabel(supabase, {
+  // 11/12 : sinon une photo d'un autre post du même compte (même style), puis une du label.
+  const memeCompte = typee ? null : await photoMemeCompte(supabase, contenu.id, exclus).catch(() => null);
+  const alt = typee ?? memeCompte ?? await mediaPropreMemeLabel(supabase, {
     contenuId: contenu.id,
     excludeMediaIds: exclus,
     compteReferenceId: contenu.compte_reference_id,
@@ -2898,15 +2989,94 @@ async function tenterRemplacementLabel(
     );
     return null;
   }
+  const origine = typee ? `photo ${type}` : memeCompte ? "photo du même compte" : "biblio même label";
   rapport.ok = true;
-  rapport.motif = "remplacé (texte résiduel → biblio même label)";
+  rapport.motif = `remplacé (${origine})`;
   rapport.lignes.push(
-    `⑥ verifyClean KO → remplacement biblio même label → media_id=${alt.id}`,
+    `⑥ remplacement → ${origine} → media_id=${alt.id}`,
   );
   console.log(
     `[import nettoyage] contenu=${contenu.id} slide=#${rapport.position} remplacé par ${alt.id}`,
   );
   return alt.id;
+}
+
+/** Un seul passage d'effacement par slide (deux modèles d'image) : raté, une autre photo prend sa place. */
+const ESSAIS_EFFACEMENT = 1;
+
+/**
+ * Efface le sticker pub d'une slide (`effacerStickerPub`) et la fait pointer sur l'image sans sticker
+ * (`sans_sticker/{contenu}/{position}`), l'originale gardée en `reference_url`. Le nettoyage habituel la reprend
+ * ensuite (texte, agrandissement, métadonnées). L'essai est compté AVANT l'appel : un worker tué au mur Edge laisse
+ * sa trace, la slide prend alors une autre photo. Renvoie la nouvelle adresse, ou null si l'effacement a raté.
+ */
+async function effacerStickerSlide(
+  supabase: Supabase,
+  // deno-lint-ignore no-explicit-any
+  contenu: any,
+  slide: SlideBrut,
+  rapport: NettoyageSlideRapport,
+): Promise<string | null> {
+  await prolongerLease(supabase, contenu.id);
+  try {
+    await incrementerTentativeSlide(supabase, contenu.id, slide.position);
+  } catch (e) {
+    rapport.lignes.push(`warn compteur tentatives: ${messageErreur(e)}`);
+  }
+  const journal: string[] = [];
+  let efface: Awaited<ReturnType<typeof effacerStickerPub>> = null;
+  try {
+    efface = await effacerStickerPub(slide.raw_url, journal);
+  } catch (e) {
+    journal.push(`exception : ${messageErreur(e)}`);
+  }
+  rapport.lignes.push(...journal.map((l) => `effacement · ${l}`));
+  if (!efface) {
+    rapport.motif = "effacement du sticker raté";
+    return null;
+  }
+  await prolongerLease(supabase, contenu.id);
+  try {
+    const { mime, ext } = mimeDepuisBase64(efface.base64, efface.mime);
+    const path = `sans_sticker/${contenu.id}/${slide.position}.${ext}`;
+    const { error: upErr } = await supabase.storage
+      .from(BUCKET)
+      .upload(path, octetsDepuisBase64(efface.base64), { contentType: mime, upsert: true, cacheControl: "0" });
+    if (upErr) throw upErr;
+    const url = `${supabase.storage.from(BUCKET).getPublicUrl(path).data.publicUrl}?v=${Date.now()}`;
+    await patchSlideSansSticker(supabase, contenu.id, slide.position, url);
+    rapport.ok = true;
+    rapport.moteur = efface.modele;
+    rapport.motif = "sticker pub effacé, la photo du post reste";
+    rapport.lignes.push(`→ ${path} : la slide passe au nettoyage habituel`);
+    return url;
+  } catch (e) {
+    rapport.motif = `effacement : stockage KO (${messageErreur(e)})`;
+    return null;
+  }
+}
+
+/** Le rapport d'un passage de nettoyage, slide par slide. */
+function rapportNettoyage(rapports: NettoyageSlideRapport[]): NettoyageRapport {
+  return {
+    slides: rapports,
+    texte: rapports
+      .map((s) => {
+        const moteurLabel =
+          s.moteur === "text_removal"
+            ? "Fal"
+            : s.moteur === "replicate_text_removal"
+              ? "FALLBACK Replicate"
+              : s.moteur === "effaceur_lama"
+              ? "Effaceur (Gemini + LaMa)"
+              : s.moteur ?? "—";
+        const head =
+          `══ slide #${s.position} · ${s.ok ? "OK" : "ÉCHEC"} · moteur=${moteurLabel}` +
+          (s.motif ? ` · ${s.motif}` : "");
+        return [head, ...s.lignes.map((l) => `  ${l}`)].join("\n");
+      })
+      .join("\n"),
+  };
 }
 
 /**

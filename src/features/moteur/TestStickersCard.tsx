@@ -200,7 +200,7 @@ function LigneSlideshow({ slideshow, etat }: { slideshow: SlideshowStickerTest; 
           const titre =
             r?.erreur ??
             (r?.sticker === "pub"
-              ? t("tests.stickersSlidePub")
+              ? t(r.forme === "slide" ? "tests.stickersSlideRetiree" : "tests.stickersSlidePub")
               : [r?.sticker === "contenu" ? t("tests.stickersSlideContenu") : "", r?.texte ?? ""]
                   .filter(Boolean)
                   .join(" — ") || undefined);
@@ -233,7 +233,13 @@ function LigneSlideshow({ slideshow, etat }: { slideshow: SlideshowStickerTest; 
                     r.sticker === "pub" ? "bg-destructive" : "bg-info",
                   )}
                 >
-                  {r.sticker === "pub" ? "PUB" : "CONTENU"}
+                  {r.sticker === "pub"
+                    ? r.forme === "slide"
+                      ? "RETIRÉE"
+                      : r.forme === "ecran"
+                        ? "ÉCRAN"
+                        : "PUB"
+                    : "CONTENU"}
                 </span>
               )}
             </a>

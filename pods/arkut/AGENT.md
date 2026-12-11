@@ -138,7 +138,16 @@ sortie affichée.
    remplacée par son tweet en carte), **ak-003** « make it big », **ak-004**
    « love & inspiration », **ak-005** « everytime I close my eyes » (sa carte
    aux lettres déchiquetées sautée), **ak-006** « believe in u ».
+   Faits le 11/12 : **ak-007** « everything is a win » (@aleo.g, compte
+   modèle ajouté), **ak-008** « don't trade your authenticity », **ak-009**
+   « inspired by the fear of being average », **ak-010** « create it » (sa
+   couverture lettrée remplacée par son tweet en carte).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Un texte foncé sur fond clair (sa carte manuscrite) : `effacer` avec
+   `sombre: true` ; plusieurs zones ou plusieurs textes sur une slide (ses deux
+   sous-titres de Suits, une carte et son tampon) : des tableaux. Ses
+   sous-titres gras : `police: "InterGras"` ; sa carte grasse en dégradé :
+   `police: "InterTresGras"`, `degrade: [haut, bas]` (Inter, SIL OFL 1.1).
    Ses cartes bleues et ses tweets : `aplat` (son bleu, son blanc ou son noir
    exact sur la bande) puis `texte: { style: "libre", … }` (Arimo, `etroit`,
    `alignement` gauche / centre / justifie, `couleur`, `x`, `taille`,

@@ -342,6 +342,8 @@ export async function listerExemplesNatifs(): Promise<ExempleNatif[]> {
   const { data, error } = await supabase
     .from("exemples_natifs")
     .select("id, langue, source_url, handle, label_id, slides, vues, statut, erreur, pris_le, created_at, updated_at")
+    // 08/12 : les posts importés depuis la Bible ont leur propre liste.
+    .eq("origine", "natif")
     .order("created_at", { ascending: false })
     .limit(2000);
   if (error) throw error;

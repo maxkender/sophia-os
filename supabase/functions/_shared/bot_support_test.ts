@@ -3,6 +3,7 @@ import { assert, assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
 import {
   accuseReception, ACTIONS, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, promptBot, questionGeneraleMellow, renvoieVersSlack, sansRenvoiSlack, signer, testOk,
   TEXTE_ON_VERIFIE, TEXTE_REPONDRE_ICI, texteBugMax, texteListeAdrien, texteTop10, troisPhrases,
+  onVerifieDejaEnvoye, seulementOnVerifie, taireOnVerifieRepete,
 } from "./bot_support.ts";
 
 const base: DecisionBot = {
@@ -220,4 +221,53 @@ Deno.test("05/12 (0969) : les réponses de Max à des questions proches entrent 
   assertStringIncludes(avec, "QUESTIONS PROCHES");
   assertStringIncludes(avec, "It was sent on Monday, it can take 2 days.");
   assert(avec.indexOf("QUESTIONS PROCHES") < avec.lastIndexOf("SA FICHE"));
+});
+
+// ---- 08/12 (Max) : « We're checking » une seule fois, la phrase sur l'autre plateforme retirée seule ----
+
+Deno.test("08/12 : posteur Mellow : seule la phrase qui cite Ruul est retirée, les deux autres restent", () => {
+  const m = { ...o, plateforme: "mellow" as const };
+  const r = appliquerGardeFous({ ...base, reponse: "You're paid every Monday via Mellow. Your old Ruul invoices are closed. The money lands on your Mellow balance." }, m);
+  assertEquals(r.reponse, "You're paid every Monday via Mellow. The money lands on your Mellow balance.");
+  assertEquals(r.niveau, "bot");
+  // Il ne reste qu'une politesse : « We're checking », la demande va à Adrien (comme avant).
+  const p = appliquerGardeFous({ ...base, reponse: "Hi Anna! Finish your Ruul account." }, m);
+  assertEquals(p.reponse, TEXTE_ON_VERIFIE);
+  assertEquals(p.niveau, "adrien");
+});
+
+Deno.test("08/12 : « We're checking » déjà envoyé : pas de 2e, rien au posteur, la demande reste à l'équipe", () => {
+  const m = { ...o, plateforme: "mellow" as const };
+  const premier = appliquerGardeFous({ ...base, reponse: "Finish your Ruul account." }, m);
+  assertEquals(premier.reponse, TEXTE_ON_VERIFIE);
+  const second = appliquerGardeFous({ ...base, reponse: "Finish your Ruul account." }, { ...m, onVerifieDeja: true });
+  assertEquals(second.reponse, "");
+  assertEquals(second.niveau, "adrien");
+  assertStringIncludes(second.raison, "déjà envoyé");
+  // Une vraie réponse part quand même.
+  assertEquals(appliquerGardeFous({ ...base, reponse: "You're paid every Monday via Mellow." }, { ...m, onVerifieDeja: true }).reponse, "You're paid every Monday via Mellow.");
+  // Traduit ou signé, c'est le même message.
+  assert(seulementOnVerifie("Wir prüfen das, du bekommst heute eine Antwort."));
+  assert(seulementOnVerifie("We're checking, you'll get an answer today.\n\n— the Vik Studios team"));
+  assert(!seulementOnVerifie("We couldn't read your screenshot. Your payment was sent on Monday. We're checking the rest."));
+  const d = { ...base, niveau: "max" as const, reponse: TEXTE_ON_VERIFIE };
+  assert(taireOnVerifieRepete(d, true));
+  assertEquals(d.reponse, "");
+  assertEquals(d.niveau, "max");
+});
+
+Deno.test("08/12 : « déjà envoyé » = la même demande, ou ce posteur depuis moins de 24 h", () => {
+  const maintenant = new Date("2026-12-08T12:00:00Z");
+  const envoi = (texte: string, cree_at: string, demande_id = "d1") => ({ texte, cree_at, demande_id });
+  assert(onVerifieDejaEnvoye([envoi("We're checking, you'll get an answer today.\n\n— the Vik Studios team", "2026-12-08T10:00:00Z", "d0")], { maintenant }));
+  assert(!onVerifieDejaEnvoye([envoi("We're checking, you'll get an answer today.", "2026-12-06T10:00:00Z", "d0")], { maintenant }));
+  assert(onVerifieDejaEnvoye([envoi("We're checking, you'll get an answer today.", "2026-12-06T10:00:00Z", "d1")], { demande: "d1", maintenant }));
+  assert(!onVerifieDejaEnvoye([envoi("As long as you posted, it's fine. We have people checking that you posted.", "2026-12-08T10:00:00Z")], { maintenant }));
+});
+
+Deno.test("08/12 : merci, ok, une réaction ou un emoji seuls : vus, sans réponse (plus de message « flou »)", () => {
+  for (const m of ["Ok thanks 🙏", "Ok thanks 🙏🏻", "[reaction]", "Rendben", "👍", "_Thanks_", "Köszönöm", "Teşekkürler", "Obrigado", "Danke schön", "Dziękuję", "Hvala", "Grazie mille", "OK, that makes sense. Thank you"]) {
+    assert(accuseReception(m), m);
+  }
+  for (const m of ["ok but when do I get paid?", "Thanks, I can't log in", "payment this week?", "card already added"]) assert(!accuseReception(m), m);
 });

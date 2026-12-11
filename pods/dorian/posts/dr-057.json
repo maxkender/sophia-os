@@ -4,12 +4,44 @@
  "titre": {
   "en": "5 numbers that genuinely sound fake",
   "pt-BR": "5 números que parecem mentira",
-  "hu": "5 szám, ami tényleg kamunak hangzik"
+  "hu": "5 szám, ami tényleg kamunak hangzik",
+  "de": "5 zahlen, die echt ausgedacht klingen",
+  "it": "5 numeri che sembrano davvero inventati",
+  "nl": "5 getallen die echt verzonnen klinken",
+  "sr": "5 brojeva koji stvarno zvuče izmišljeno",
+  "tr": "gerçekten uydurma gibi duran 5 sayı",
+  "pl": "5 liczb, które naprawdę brzmią jak zmyślone",
+  "cs": "5 čísel, která fakt zní vymyšleně",
+  "sk": "5 čísel, ktoré fakt znejú vymyslene",
+  "bg": "5 числа, които наистина звучат измислено",
+  "el": "5 αριθμοί που ακούγονται πραγματικά ψεύτικοι",
+  "fi": "5 lukua, jotka kuulostavat oikeasti keksityiltä",
+  "fr": "5 nombres qui ont vraiment l'air inventés",
+  "hr": "5 brojeva koji stvarno zvuče izmišljeno",
+  "lt": "5 skaičiai, kurie tikrai skamba išgalvotai",
+  "lv": "5 skaitļi, kas tiešām izklausās izdomāti",
+  "sv": "5 tal som faktiskt låter påhittade"
  },
  "legendes": {
   "en": "#math #facts #smarttok #lockedin",
   "pt-BR": "#matemática #curiosidades #conhecimento #aprender",
-  "hu": "#matek #érdekességek #tudás #tanulás"
+  "hu": "#matek #érdekességek #tudás #tanulás",
+  "de": "#mathe #fakten #wissen #lernen",
+  "it": "#matematica #curiosità #scienza #imparare",
+  "nl": "#wiskunde #feitjes #wetenschap #leren",
+  "sr": "#matematika #činjenice #nauka #znanje",
+  "tr": "#matematik #bilgi #bilim #öğrenmek",
+  "pl": "#matematyka #ciekawostki #nauka #wiedza",
+  "cs": "#matematika #fakta #věda #učení",
+  "sk": "#matematika #fakty #veda #učenie",
+  "bg": "#математика #факти #наука #знание",
+  "el": "#μαθηματικά #γνώση #επιστήμη #γεγονότα",
+  "fi": "#matematiikka #faktat #tiede #tieto",
+  "fr": "#maths #culturegénérale #science #niche",
+  "hr": "#matematika #činjenice #znanost #znanje",
+  "lt": "#matematika #faktai #mokslas #žinios",
+  "lv": "#matemātika #fakti #zinātne #zināšanas",
+  "sv": "#matte #fakta #vetenskap #kunskap"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -33,6 +65,86 @@
     "titre": "5 szám, ami tényleg kamunak hangzik",
     "image": "images/cerveau-11.jpg",
     "legende": "(pedig igazak)"
+   },
+   "de": {
+    "titre": "5 zahlen, die echt ausgedacht klingen",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(sie sind echt)"
+   },
+   "it": {
+    "titre": "5 numeri che sembrano davvero inventati",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(sono veri)"
+   },
+   "nl": {
+    "titre": "5 getallen die echt verzonnen klinken",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(ze zijn echt)"
+   },
+   "sr": {
+    "titre": "5 brojeva koji stvarno zvuče izmišljeno",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(stvarni su)"
+   },
+   "tr": {
+    "titre": "gerçekten uydurma gibi duran 5 sayı",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(hepsi gerçek)"
+   },
+   "pl": {
+    "titre": "5 liczb, które naprawdę brzmią jak zmyślone",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(są prawdziwe)"
+   },
+   "cs": {
+    "titre": "5 čísel, která fakt zní vymyšleně",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(jsou skutečná)"
+   },
+   "sk": {
+    "titre": "5 čísel, ktoré fakt znejú vymyslene",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(sú skutočné)"
+   },
+   "bg": {
+    "titre": "5 числа, които наистина звучат измислено",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(истински са)"
+   },
+   "el": {
+    "titre": "5 αριθμοί που ακούγονται πραγματικά ψεύτικοι",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(είναι αληθινοί)"
+   },
+   "fi": {
+    "titre": "5 lukua, jotka kuulostavat oikeasti keksityiltä",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(ne ovat totta)"
+   },
+   "fr": {
+    "titre": "5 nombres qui ont vraiment l'air inventés",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(ils sont vrais)"
+   },
+   "hr": {
+    "titre": "5 brojeva koji stvarno zvuče izmišljeno",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(stvarni su)"
+   },
+   "lt": {
+    "titre": "5 skaičiai, kurie tikrai skamba išgalvotai",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(jie tikri)"
+   },
+   "lv": {
+    "titre": "5 skaitļi, kas tiešām izklausās izdomāti",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(tie ir patiesi)"
+   },
+   "sv": {
+    "titre": "5 tal som faktiskt låter påhittade",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(de är sanna)"
    }
   },
   {
@@ -51,6 +163,86 @@
     "titre": "Több sakkjátszma, mint atom",
     "texte": "claude shannon kb. 10¹²⁰ lehetséges sakkjátszmát becsült. a megfigyelhető univerzumban nagyjából 10⁸⁰ atom van",
     "image": "images/echiquier.jpg"
+   },
+   "de": {
+    "titre": "Mehr Schachpartien als Atome",
+    "texte": "claude shannon schätzte etwa 10¹²⁰ mögliche schachpartien. das beobachtbare universum hat rund 10⁸⁰ atome",
+    "image": "images/echiquier.jpg"
+   },
+   "it": {
+    "titre": "Più partite a scacchi che atomi",
+    "texte": "claude shannon stimò circa 10¹²⁰ partite a scacchi possibili. l'universo osservabile ha circa 10⁸⁰ atomi",
+    "image": "images/echiquier.jpg"
+   },
+   "nl": {
+    "titre": "Meer schaakpartijen dan atomen",
+    "texte": "claude shannon schatte zo'n 10¹²⁰ mogelijke schaakpartijen. het waarneembare heelal heeft ongeveer 10⁸⁰ atomen",
+    "image": "images/echiquier.jpg"
+   },
+   "sr": {
+    "titre": "Više partija šaha nego atoma",
+    "texte": "klod šenon je procenio oko 10¹²⁰ mogućih partija šaha. vidljivi svemir ima oko 10⁸⁰ atoma",
+    "image": "images/echiquier.jpg"
+   },
+   "tr": {
+    "titre": "Atomdan fazla satranç oyunu",
+    "texte": "claude shannon yaklaşık 10¹²⁰ olası satranç oyunu olduğunu hesapladı. gözlemlenebilir evrende yaklaşık 10⁸⁰ atom var",
+    "image": "images/echiquier.jpg"
+   },
+   "pl": {
+    "titre": "Więcej partii szachów niż atomów",
+    "texte": "claude shannon oszacował ok. 10¹²⁰ możliwych partii szachów. obserwowalny wszechświat ma ok. 10⁸⁰ atomów",
+    "image": "images/echiquier.jpg"
+   },
+   "cs": {
+    "titre": "Víc šachových partií než atomů",
+    "texte": "claude shannon odhadl asi 10¹²⁰ možných šachových partií. pozorovatelný vesmír má kolem 10⁸⁰ atomů",
+    "image": "images/echiquier.jpg"
+   },
+   "sk": {
+    "titre": "Viac šachových partií ako atómov",
+    "texte": "claude shannon odhadol asi 10¹²⁰ možných šachových partií. pozorovateľný vesmír má okolo 10⁸⁰ atómov",
+    "image": "images/echiquier.jpg"
+   },
+   "bg": {
+    "titre": "Повече шахматни партии от атоми",
+    "texte": "клод шанън изчислява около 10¹²⁰ възможни шахматни партии. наблюдаемата вселена има около 10⁸⁰ атома",
+    "image": "images/echiquier.jpg"
+   },
+   "el": {
+    "titre": "Περισσότερες παρτίδες σκάκι από άτομα",
+    "texte": "ο claude shannon υπολόγισε περίπου 10¹²⁰ πιθανές παρτίδες σκάκι. το παρατηρήσιμο σύμπαν έχει γύρω στα 10⁸⁰ άτομα",
+    "image": "images/echiquier.jpg"
+   },
+   "fi": {
+    "titre": "Enemmän shakkipelejä kuin atomeja",
+    "texte": "claude shannon arvioi mahdollisia shakkipelejä olevan noin 10¹²⁰. havaittavassa maailmankaikkeudessa on noin 10⁸⁰ atomia",
+    "image": "images/echiquier.jpg"
+   },
+   "fr": {
+    "titre": "Plus de parties d'échecs que d'atomes",
+    "texte": "claude shannon a estimé à environ 10¹²⁰ le nombre de parties d'échecs possibles. l'univers observable compte environ 10⁸⁰ atomes",
+    "image": "images/echiquier.jpg"
+   },
+   "hr": {
+    "titre": "Više partija šaha nego atoma",
+    "texte": "claude shannon procijenio je oko 10¹²⁰ mogućih partija šaha. svemir koji vidimo ima oko 10⁸⁰ atoma",
+    "image": "images/echiquier.jpg"
+   },
+   "lt": {
+    "titre": "Daugiau šachmatų partijų nei atomų",
+    "texte": "claude'as shannonas apskaičiavo apie 10¹²⁰ galimų šachmatų partijų. stebimoje visatoje yra apie 10⁸⁰ atomų",
+    "image": "images/echiquier.jpg"
+   },
+   "lv": {
+    "titre": "Vairāk šaha partiju nekā atomu",
+    "texte": "klods šenons aprēķināja ap 10¹²⁰ iespējamu šaha partiju. novērojamajā visumā ir ap 10⁸⁰ atomu",
+    "image": "images/echiquier.jpg"
+   },
+   "sv": {
+    "titre": "Fler schackpartier än atomer",
+    "texte": "claude shannon uppskattade att det finns ungefär 10¹²⁰ möjliga schackpartier. det observerbara universum har runt 10⁸⁰ atomer",
+    "image": "images/echiquier.jpg"
    }
   },
   {
@@ -68,6 +260,86 @@
    "hu": {
     "titre": "Minden keverés új",
     "texte": "egy 52 lapos pakli kb. 8 × 10⁶⁷-féleképpen rendezhető. egy jól megkevert pakli szinte biztosan sosem létezett még",
+    "image": "images/objets/cartes.png"
+   },
+   "de": {
+    "titre": "Jedes Mischen ist neu",
+    "texte": "52 karten lassen sich auf etwa 8 × 10⁶⁷ arten anordnen. ein gut gemischtes deck gab es mit ziemlicher sicherheit noch nie",
+    "image": "images/objets/cartes.png"
+   },
+   "it": {
+    "titre": "Ogni mescolata è nuova",
+    "texte": "un mazzo da 52 carte si può ordinare in circa 8 × 10⁶⁷ modi. un mazzo mescolato bene quasi certamente non è mai esistito prima",
+    "image": "images/objets/cartes.png"
+   },
+   "nl": {
+    "titre": "Elke schudbeurt is nieuw",
+    "texte": "52 kaarten kun je op zo'n 8 × 10⁶⁷ manieren ordenen. een goed geschud spel heeft vrijwel zeker nog nooit eerder bestaan",
+    "image": "images/objets/cartes.png"
+   },
+   "sr": {
+    "titre": "Svako mešanje je novo",
+    "texte": "špil od 52 karte može da se složi na oko 8 × 10⁶⁷ načina. dobro promešan špil skoro sigurno nikad ranije nije postojao",
+    "image": "images/objets/cartes.png"
+   },
+   "tr": {
+    "titre": "Her karıştırma yeni",
+    "texte": "52 kartlık bir deste yaklaşık 8 × 10⁶⁷ şekilde dizilebilir. iyi karıştırılmış bir deste büyük ihtimalle daha önce hiç var olmadı",
+    "image": "images/objets/cartes.png"
+   },
+   "pl": {
+    "titre": "Każde tasowanie jest nowe",
+    "texte": "talię 52 kart można ułożyć na ok. 8 × 10⁶⁷ sposobów. dobrze potasowana talia niemal na pewno nigdy wcześniej nie istniała",
+    "image": "images/objets/cartes.png"
+   },
+   "cs": {
+    "titre": "Každé zamíchání je nové",
+    "texte": "balíček 52 karet se dá seřadit asi 8 × 10⁶⁷ způsoby. dobře zamíchaný balíček skoro jistě ještě nikdy neexistoval",
+    "image": "images/objets/cartes.png"
+   },
+   "sk": {
+    "titre": "Každé zamiešanie je nové",
+    "texte": "balíček 52 kariet sa dá zoradiť asi 8 × 10⁶⁷ spôsobmi. dobre zamiešaný balíček takmer isto ešte nikdy neexistoval",
+    "image": "images/objets/cartes.png"
+   },
+   "bg": {
+    "titre": "Всяко разбъркване е ново",
+    "texte": "тесте от 52 карти може да се подреди по около 8 × 10⁶⁷ начина. добре разбърканото тесте почти сигурно никога не е съществувало преди",
+    "image": "images/objets/cartes.png"
+   },
+   "el": {
+    "titre": "Κάθε ανακάτεμα είναι καινούργιο",
+    "texte": "μια τράπουλα 52 φύλλων μπορεί να μπει σε σειρά με περίπου 8 × 10⁶⁷ τρόπους. μια καλά ανακατεμένη τράπουλα σχεδόν σίγουρα δεν έχει υπάρξει ποτέ ξανά",
+    "image": "images/objets/cartes.png"
+   },
+   "fi": {
+    "titre": "Jokainen sekoitus on uusi",
+    "texte": "52 kortin pakan voi järjestää noin 8 × 10⁶⁷ tavalla. hyvin sekoitettua pakkaa ei ole lähes varmasti koskaan ennen ollut",
+    "image": "images/objets/cartes.png"
+   },
+   "fr": {
+    "titre": "Chaque mélange est inédit",
+    "texte": "un jeu de 52 cartes peut être rangé d'environ 8 × 10⁶⁷ façons. un jeu bien mélangé n'a presque sûrement jamais existé avant",
+    "image": "images/objets/cartes.png"
+   },
+   "hr": {
+    "titre": "Svako miješanje je novo",
+    "texte": "špil od 52 karte može se poredati na oko 8 × 10⁶⁷ načina. dobro promiješan špil gotovo sigurno nikad prije nije postojao",
+    "image": "images/objets/cartes.png"
+   },
+   "lt": {
+    "titre": "Kiekvienas sumaišymas naujas",
+    "texte": "52 kortų kaladę galima sudėlioti maždaug 8 × 10⁶⁷ būdais. gerai sumaišytos kaladės beveik tikrai dar niekada nebuvo",
+    "image": "images/objets/cartes.png"
+   },
+   "lv": {
+    "titre": "Katra sajaukšana ir jauna",
+    "texte": "52 kāršu kavu var sakārtot aptuveni 8 × 10⁶⁷ veidos. labi sajaukta kava gandrīz noteikti nekad agrāk nav bijusi",
+    "image": "images/objets/cartes.png"
+   },
+   "sv": {
+    "titre": "Varje blandning är ny",
+    "texte": "en kortlek med 52 kort kan ordnas på ungefär 8 × 10⁶⁷ sätt. en väl blandad kortlek har nästan säkert aldrig funnits förut",
     "image": "images/objets/cartes.png"
    }
   },
@@ -88,6 +360,86 @@
     "titre": "Napi egy lecke a Sophián",
     "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. ilyen tények, minden nap",
     "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. jeden tag solche fakten",
+    "telephone": "quiz"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "cosa apro invece di scrollare: una lezione, un quiz, fatto. fatti così, ogni giorno",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. elke dag zulke feitjes",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "šta otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. ovakve činjenice, svaki dan",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. her gün böyle bilgiler",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "co otwieram zamiast scrollowania: jedna lekcja, jeden quiz, gotowe. takie fakty, codziennie",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. takové fakty, každý den",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. takéto fakty, každý deň",
+    "telephone": "quiz"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "какво отварям вместо да скролвам: един урок, един куиз, готово. такива факти, всеки ден",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. τέτοια γεγονότα, κάθε μέρα",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "tämän avaan selaamisen sijaan: yksi oppitunti, yksi visa, valmis. tällaisia faktoja joka päivä",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. des faits comme ça, tous les jours",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "što otvorim umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. ovakve činjenice, svaki dan",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "ką atsidarau vietoj naršymo: viena pamoka, vienas testas, ir viskas. tokie faktai kasdien",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "ko atveru ritināšanas vietā: viena nodarbība, viens tests, gatavs. šādi fakti katru dienu",
+    "telephone": "quiz"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. sådana fakta, varje dag",
+    "telephone": "quiz"
    }
   },
   {
@@ -105,6 +457,86 @@
    "hu": {
     "titre": "23 ember, egy születésnap",
     "texte": "egy 23 fős szobában kb. 50% az esély, hogy kettőnek ugyanakkor van a születésnapja. 70 főnél több mint 99%",
+    "image": "images/gateau.jpg"
+   },
+   "de": {
+    "titre": "23 Leute, ein Geburtstag",
+    "texte": "in einem raum mit 23 leuten haben mit etwa 50 % wahrscheinlichkeit zwei am selben tag geburtstag. bei 70 sind es über 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "it": {
+    "titre": "23 persone, un compleanno",
+    "texte": "in una stanza con 23 persone c'è circa il 50% di probabilità che due compiano gli anni lo stesso giorno. con 70 si supera il 99%",
+    "image": "images/gateau.jpg"
+   },
+   "nl": {
+    "titre": "23 mensen, één verjaardag",
+    "texte": "in een kamer met 23 mensen is er zo'n 50% kans dat twee op dezelfde dag jarig zijn. bij 70 is het meer dan 99%",
+    "image": "images/gateau.jpg"
+   },
+   "sr": {
+    "titre": "23 ljudi, jedan rođendan",
+    "texte": "u sobi sa 23 ljudi šansa da dvoje imaju rođendan istog dana je oko 50%. sa 70 je preko 99%",
+    "image": "images/gateau.jpg"
+   },
+   "tr": {
+    "titre": "23 kişi, bir doğum günü",
+    "texte": "23 kişilik bir odada ikisinin aynı gün doğmuş olma ihtimali yaklaşık %50. 70 kişide %99'u geçiyor",
+    "image": "images/gateau.jpg"
+   },
+   "pl": {
+    "titre": "23 osoby, jedne urodziny",
+    "texte": "w pokoju z 23 osobami jest ok. 50% szans, że dwie mają urodziny tego samego dnia. przy 70 to ponad 99%",
+    "image": "images/gateau.jpg"
+   },
+   "cs": {
+    "titre": "23 lidí, jedny narozeniny",
+    "texte": "v místnosti s 23 lidmi je asi 50% šance, že dva mají narozeniny ve stejný den. při 70 je to přes 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "sk": {
+    "titre": "23 ľudí, jedny narodeniny",
+    "texte": "v miestnosti s 23 ľuďmi je asi 50 % šanca, že dvaja majú narodeniny v ten istý deň. pri 70 je to cez 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "bg": {
+    "titre": "23 души, един рожден ден",
+    "texte": "в стая с 23 души има около 50% шанс двама да имат рожден ден в един и същи ден. при 70 е над 99%",
+    "image": "images/gateau.jpg"
+   },
+   "el": {
+    "titre": "23 άνθρωποι, ένα γενέθλιο",
+    "texte": "σε ένα δωμάτιο με 23 άτομα υπάρχει περίπου 50% πιθανότητα δύο να έχουν γενέθλια την ίδια μέρα. με 70, πάνω από 99%",
+    "image": "images/gateau.jpg"
+   },
+   "fi": {
+    "titre": "23 ihmistä, yhdet synttärit",
+    "texte": "23 hengen huoneessa on noin 50 % todennäköisyys, että kahdella on sama syntymäpäivä. 70 hengellä yli 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "fr": {
+    "titre": "23 personnes, un anniversaire",
+    "texte": "dans une pièce de 23 personnes, il y a environ 50 % de chances que deux soient nées le même jour. à 70, c'est plus de 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "hr": {
+    "titre": "23 ljudi, jedan rođendan",
+    "texte": "u sobi s 23 ljudi šansa da dvoje imaju rođendan isti dan je oko 50 %. sa 70 je preko 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "lt": {
+    "titre": "23 žmonės, vienas gimtadienis",
+    "texte": "kambaryje su 23 žmonėmis yra apie 50 % tikimybė, kad du gimė tą pačią dieną. kai žmonių 70, ji viršija 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "lv": {
+    "titre": "23 cilvēki, viena dzimšanas diena",
+    "texte": "telpā ar 23 cilvēkiem ir ap 50 % iespēja, ka divi dzimuši vienā dienā. ar 70 cilvēkiem tā pārsniedz 99 %",
+    "image": "images/gateau.jpg"
+   },
+   "sv": {
+    "titre": "23 personer, en födelsedag",
+    "texte": "i ett rum med 23 personer är chansen ungefär 50 % att två fyller år samma dag. med 70 är den över 99 %",
     "image": "images/gateau.jpg"
    }
   },
@@ -124,6 +556,86 @@
     "titre": "42 hajtás a holdig",
     "texte": "elméletben egy 0,1 mm-es papírlap 42-szer félbehajtva kb. 440 000 km vastag lenne. a hold kb. 384 000 km-re van",
     "image": "images/papier-lune.jpg"
+   },
+   "de": {
+    "titre": "42-mal falten bis zum Mond",
+    "texte": "theoretisch wäre ein 0,1 mm dünnes blatt papier nach 42-mal falten etwa 440.000 km dick. der mond ist etwa 384.000 km entfernt",
+    "image": "images/papier-lune.jpg"
+   },
+   "it": {
+    "titre": "42 pieghe fino alla luna",
+    "texte": "in teoria, un foglio da 0,1 mm piegato a metà 42 volte sarebbe spesso circa 440.000 km. la luna è a circa 384.000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "nl": {
+    "titre": "42 keer vouwen tot de maan",
+    "texte": "in theorie is een vel papier van 0,1 mm dat je 42 keer dubbelvouwt zo'n 440.000 km dik. de maan staat zo'n 384.000 km ver",
+    "image": "images/papier-lune.jpg"
+   },
+   "sr": {
+    "titre": "42 savijanja do meseca",
+    "texte": "u teoriji, list papira od 0,1 mm presavijen napola 42 puta bio bi debeo oko 440.000 km. mesec je udaljen oko 384.000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "tr": {
+    "titre": "Aya 42 katlama",
+    "texte": "teoride 0,1 mm'lik bir kâğıt 42 kez ikiye katlanırsa yaklaşık 440.000 km kalınlığında olur. ay yaklaşık 384.000 km uzakta",
+    "image": "images/papier-lune.jpg"
+   },
+   "pl": {
+    "titre": "42 złożenia do księżyca",
+    "texte": "w teorii kartka o grubości 0,1 mm złożona na pół 42 razy miałaby ok. 440 000 km grubości. księżyc jest ok. 384 000 km od nas",
+    "image": "images/papier-lune.jpg"
+   },
+   "cs": {
+    "titre": "42 přeložení k měsíci",
+    "texte": "papír o tloušťce 0,1 mm přeložený napůl 42krát by teoreticky byl tlustý asi 440 000 km. měsíc je vzdálený asi 384 000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "sk": {
+    "titre": "42 preložení k mesiacu",
+    "texte": "papier s hrúbkou 0,1 mm preložený napoly 42-krát by bol teoreticky hrubý asi 440 000 km. mesiac je vzdialený asi 384 000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "bg": {
+    "titre": "42 сгъвания до луната",
+    "texte": "на теория лист хартия от 0,1 мм, сгънат на две 42 пъти, би бил дебел около 440 000 км. луната е на около 384 000 км",
+    "image": "images/papier-lune.jpg"
+   },
+   "el": {
+    "titre": "42 διπλώματα ως το φεγγάρι",
+    "texte": "θεωρητικά, ένα φύλλο χαρτί 0,1 mm διπλωμένο στα δύο 42 φορές θα είχε πάχος περίπου 440.000 km. το φεγγάρι απέχει περίπου 384.000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "fi": {
+    "titre": "42 taitosta kuuhun",
+    "texte": "teoriassa 0,1 mm paksu paperi, joka taitetaan kahtia 42 kertaa, olisi noin 440 000 km paksu. kuu on noin 384 000 km:n päässä",
+    "image": "images/papier-lune.jpg"
+   },
+   "fr": {
+    "titre": "42 pliages jusqu'à la lune",
+    "texte": "en théorie, une feuille de 0,1 mm pliée en deux 42 fois ferait environ 440 000 km d'épaisseur. la lune est à environ 384 000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "hr": {
+    "titre": "42 presavijanja do mjeseca",
+    "texte": "u teoriji bi list papira od 0,1 mm presavijen napola 42 puta bio debeo oko 440.000 km. mjesec je udaljen oko 384.000 km",
+    "image": "images/papier-lune.jpg"
+   },
+   "lt": {
+    "titre": "42 lenkimai iki mėnulio",
+    "texte": "teoriškai 0,1 mm storio popieriaus lapas, perlenktas pusiau 42 kartus, būtų apie 440 000 km storio. mėnulis yra apie 384 000 km nuo mūsų",
+    "image": "images/papier-lune.jpg"
+   },
+   "lv": {
+    "titre": "42 salocījumi līdz mēnesim",
+    "texte": "teorētiski 0,1 mm bieza papīra lapa, 42 reizes salocīta uz pusēm, būtu ap 440 000 km bieza. mēness ir ap 384 000 km attālumā",
+    "image": "images/papier-lune.jpg"
+   },
+   "sv": {
+    "titre": "42 vikningar till månen",
+    "texte": "i teorin skulle ett papper på 0,1 mm som viks på mitten 42 gånger bli ungefär 440 000 km tjockt. månen ligger ungefär 384 000 km bort",
+    "image": "images/papier-lune.jpg"
    }
   },
   {
@@ -141,6 +653,86 @@
    "hu": {
     "titre": "Egy nap, ami hosszabb egy évnél",
     "texte": "a vénusz kb. 243 földi nap alatt fordul meg egyszer a tengelye körül, de csak kb. 225 alatt kerüli meg a napot",
+    "image": "images/venus.jpg"
+   },
+   "de": {
+    "titre": "Ein Tag länger als ein Jahr",
+    "texte": "die venus braucht etwa 243 erdtage für eine drehung, aber nur etwa 225 für eine runde um die sonne",
+    "image": "images/venus.jpg"
+   },
+   "it": {
+    "titre": "Un giorno più lungo di un anno",
+    "texte": "venere impiega circa 243 giorni terrestri per ruotare su sé stessa, ma solo circa 225 per girare intorno al sole",
+    "image": "images/venus.jpg"
+   },
+   "nl": {
+    "titre": "Een dag langer dan een jaar",
+    "texte": "venus doet zo'n 243 aardse dagen over één draai om haar as, maar maar zo'n 225 over een rondje om de zon",
+    "image": "images/venus.jpg"
+   },
+   "sr": {
+    "titre": "Dan duži od godine",
+    "texte": "veneri treba oko 243 zemaljska dana da se jednom okrene oko sebe, a samo oko 225 da obiđe sunce",
+    "image": "images/venus.jpg"
+   },
+   "tr": {
+    "titre": "Yıldan uzun bir gün",
+    "texte": "venüs kendi etrafında bir kez dönmek için yaklaşık 243 dünya günü harcar, güneşin etrafını ise yaklaşık 225 günde dolaşır",
+    "image": "images/venus.jpg"
+   },
+   "pl": {
+    "titre": "Dzień dłuższy niż rok",
+    "texte": "wenus obraca się wokół własnej osi przez ok. 243 dni ziemskie, a okrąża słońce w ok. 225",
+    "image": "images/venus.jpg"
+   },
+   "cs": {
+    "titre": "Den delší než rok",
+    "texte": "venuši trvá jedna otočka kolem osy asi 243 pozemských dní, ale oběh kolem slunce jen asi 225",
+    "image": "images/venus.jpg"
+   },
+   "sk": {
+    "titre": "Deň dlhší ako rok",
+    "texte": "venuši trvá jedna otočka okolo osi asi 243 pozemských dní, ale obeh okolo slnka len asi 225",
+    "image": "images/venus.jpg"
+   },
+   "bg": {
+    "titre": "Ден, по-дълъг от година",
+    "texte": "на венера ѝ трябват около 243 земни дни, за да се завърти веднъж, но само около 225, за да обиколи слънцето",
+    "image": "images/venus.jpg"
+   },
+   "el": {
+    "titre": "Μια μέρα μεγαλύτερη από έναν χρόνο",
+    "texte": "η αφροδίτη χρειάζεται περίπου 243 γήινες μέρες για να γυρίσει μία φορά γύρω από τον εαυτό της, αλλά μόνο περίπου 225 για να γυρίσει γύρω από τον ήλιο",
+    "image": "images/venus.jpg"
+   },
+   "fi": {
+    "titre": "Päivä, joka on vuotta pidempi",
+    "texte": "venukselta kuluu noin 243 maan vuorokautta yhteen kierrokseen akselinsa ympäri, mutta vain noin 225 kierrokseen auringon ympäri",
+    "image": "images/venus.jpg"
+   },
+   "fr": {
+    "titre": "Un jour plus long qu'une année",
+    "texte": "vénus met environ 243 jours terrestres à tourner sur elle-même, mais seulement environ 225 à faire le tour du soleil",
+    "image": "images/venus.jpg"
+   },
+   "hr": {
+    "titre": "Dan dulji od godine",
+    "texte": "veneri treba oko 243 zemaljska dana da se jednom okrene oko sebe, a samo oko 225 da obiđe sunce",
+    "image": "images/venus.jpg"
+   },
+   "lt": {
+    "titre": "Diena ilgesnė už metus",
+    "texte": "veneros apsisukimas apie savo ašį trunka apie 243 žemės paras, o apskrieti saulę jai užtenka apie 225",
+    "image": "images/venus.jpg"
+   },
+   "lv": {
+    "titre": "Diena, garāka par gadu",
+    "texte": "venērai apgriezties ap savu asi vajag ap 243 zemes diennaktīm, bet apriņķot sauli tikai ap 225",
+    "image": "images/venus.jpg"
+   },
+   "sv": {
+    "titre": "En dag längre än ett år",
+    "texte": "venus behöver ungefär 243 jorddygn för att snurra ett varv runt sig själv, men bara ungefär 225 för att gå runt solen",
     "image": "images/venus.jpg"
    }
   }

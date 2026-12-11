@@ -24,8 +24,10 @@ import {
   lireReglagesChoixLabel,
   normaliserStatLabel,
   palierPlein,
+  partDixKLissee,
   partsPlafonnees,
   placeLibrePod,
+  PODZ_PART_10K_MOYENNE,
   poidsLabel,
   REGLAGES_CHOIX_LABEL_DEFAUT,
   scoreEquilibre,
@@ -698,6 +700,53 @@ Deno.test("place libre : deux podz avec une place se départagent comme d'habitu
   const ordre = classerLabels([stat({ label_id: "alpha_male" }), a, b], R).map((c) => c.label_id);
   assertEquals(ordre[2], "alpha_male");
   assertEquals(new Set(ordre.slice(0, 2)), new Set(["milly", "polytay"]));
+});
+
+const EQUILIBRE_PODZ = reglages({ decroissanceLangue: 0.5, perfMin: 0.5, perfMax: 2, reserveCibleJours: 30 });
+
+// ── Podz d'abord (08/12, Max) : entre deux places de podz, le plus performant ──
+
+Deno.test("part à 10 k lissée : la moyenne sans posts, 30 posts fictifs à la moyenne", () => {
+  assertAlmostEquals(partDixKLissee(0, 0), PODZ_PART_10K_MOYENNE, 1e-12);
+  // highlevel_art (24 sur 123) bat inkform_calyra (2 sur 2) : un petit échantillon ne gagne pas seul.
+  assertAlmostEquals(partDixKLissee(123, 24), (24 + 0.023 * 30) / 153, 1e-12);
+  assert(partDixKLissee(123, 24) > partDixKLissee(2, 2));
+  // dorian_art (0 sur 56) passe sous un label neuf (la moyenne).
+  assert(partDixKLissee(56, 0) < partDixKLissee(0, 0));
+  // Valeurs folles : plus de 10 k que de posts, négatifs, NaN.
+  assertAlmostEquals(partDixKLissee(2, 5), partDixKLissee(2, 2), 1e-12);
+  assertAlmostEquals(partDixKLissee(-3, Number.NaN), PODZ_PART_10K_MOYENNE, 1e-12);
+  // Moyenne et lissage se règlent.
+  assertAlmostEquals(partDixKLissee(10, 1, 0.05, 10), (1 + 0.5) / 20, 1e-12);
+});
+
+Deno.test("podz d'abord : deux places de podz, la plus performante prend le compte", () => {
+  const faible = stat({ ...FATHOMLY, label_id: "dorian_art", langue_ouverte: true, palier_podz: 2, cible_langue: 1, perf_podz: 0.008 });
+  const fort = stat({ ...FATHOMLY, label_id: "highlevel_art", langue_ouverte: true, palier_podz: 1, cible_langue: 1, perf_podz: 0.16 });
+  // Le plus fort gagne même s'il a moins de comptes, un palier plus bas et l'anti-rafale contre lui.
+  const fortRafale = { ...fort, comptes_total: 30, recents_langue: 2 };
+  assertEquals(classerLabels([faible, fortRafale], R).map((c) => c.label_id), ["highlevel_art", "dorian_art"]);
+  assertEquals(classerLabels([fortRafale, faible], R).map((c) => c.label_id), ["highlevel_art", "dorian_art"]);
+  // Même sous l'équilibre par langue (score).
+  assertEquals(choisirLabel([faible, fortRafale, ...FR_24_10], EQUILIBRE_PODZ), "highlevel_art");
+});
+
+Deno.test("podz d'abord : à performance égale, le palier le plus haut ; sans chiffre, la moyenne", () => {
+  const p1 = stat({ ...FATHOMLY, label_id: "msclzz", langue_ouverte: true, palier_podz: 1, cible_langue: 1 });
+  const p3 = stat({ ...FATHOMLY, label_id: "thinkuke_art", langue_ouverte: true, palier_podz: 3, cible_langue: 1 });
+  assertEquals(classerLabels([p1, p3], R).map((c) => c.label_id), ["thinkuke_art", "msclzz"]);
+  // Sans chiffre : la moyenne. Un podz mesuré au-dessus passe devant, un podz mesuré en dessous derrière.
+  const dessus = { ...p1, label_id: "dorian", perf_podz: 0.1 };
+  const dessous = { ...p1, label_id: "dorian_art", perf_podz: 0.005 };
+  assertEquals(classerLabels([dessous, p3, dessus], R).map((c) => c.label_id), ["dorian", "thinkuke_art", "dorian_art"]);
+});
+
+Deno.test("podz d'abord : une place passe toujours devant un label sans place, même bien plus performant", () => {
+  const place = stat({ ...FATHOMLY, label_id: "dorian_art", langue_ouverte: true, palier_podz: 2, cible_langue: 1, perf_podz: 0.001 });
+  const sansPlace = stat({ label_id: "alpha_male", perf_label: 3, passages: 500, perf_podz: 0.5 });
+  assertEquals(classerLabels([sansPlace, place], R)[0].label_id, "dorian_art");
+  // Une seule place : la performance n'a rien à départager.
+  assertEquals(classerLabels([place], R)[0].perfPodz, 0.001);
 });
 
 // ── Paliers des labels 100 % podz (0874) : 7 langues × 1, 14 × 1, 14 × 2, sans test ──

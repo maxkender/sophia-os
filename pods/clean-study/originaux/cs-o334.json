@@ -1,0 +1,49 @@
+{
+  "source_id": "cs-o334",
+  "type_bleo": "full_test",
+  "titre": "matching every subject to the right study method #studytok #studytips #studymethod",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @studyy.hackz (61,6 k vues, RÉCENT, 11/11, légende « How to get straight A’s this coming school year! »), premier de la liste « Posts prouvés à refaire » du 10/12, règle du 6/12. Ses slides ne sont pas lisibles depuis la session (tiktok.com refusé par le réseau) : sa légende est celle de ses posts au format « méthode par matière » (déjà refaits en cs-o329 à cs-o332), dont je reprends la structure : la plainte entre guillemets, une transition, trois méthodes avec « best for » et les matières, puis la slide Sophia. Accroches écrites : « \"my study methods don't work for every subject\" » (retenue : la plainte du modèle, jamais faite chez nous), « the right study method for every subject » (écartée : trop proche de cs-o330), « stop studying every subject the same way » (écartée : ton donneur de leçon). Méthodes neuves, jamais prises dans le label : dual coding, elaborative interrogation, worked examples (toutes trois reconnues par la recherche en sciences de l'éducation). Slide Sophia en 6, angle « oublier ce qu'on étudie » : le même sujet raconté comme une histoire, sur une photo sans personne. Images de toute la banque, jamais utilisées. Son alterné (ghostin après white mustang).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "013fa660",
+      "texte_overlay": "\"my study methods don't work\nfor every subject\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0777402d",
+      "texte_overlay": "same. until i matched the method to the subject.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0088e5f9",
+      "texte_overlay": "dual coding\nbest for:\nbiology\ngeography\nphysics",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "039f892a",
+      "texte_overlay": "asking \"why?\" after every fact\nbest for:\nhistory\neconomics\npolitics",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "00c7db08",
+      "texte_overlay": "worked examples\nbest for:\nmaths\nchemistry\naccounting",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "00b5c38b",
+      "texte_overlay": "the story behind the topic\nbest for:\nhistory\nliterature\nremembering it all",
+      "texte_sophia": "the story behind the topic, from a micro-learning app like the Sophia app\nbest for:\nhistory\nliterature\nremembering it all",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    }
+  ],
+  "remake_de": "https://www.tiktok.com/@studyy.hackz/photo/7706771347044601108"
+}

@@ -1,0 +1,115 @@
+{
+ "id": "fa-099",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/video/7683823094930181398",
+  "vues": 16700,
+  "accroche": "10/10 Skills To Build Peak Intelligence"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "90b71f47-131c-47ee-a99e-9632a9ec2d03",
+ "titre": {
+  "en": "10/10 Skills To Build Peak Intelligence"
+ },
+ "legendes": {
+  "en": "10/10 Skills To Build Peak Intelligence #learnontiktok #selfmastery #curiosity"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7325536799944690474"
+ },
+ "notes": "cta C, Sophia en 3e étape. Déclinaison G1 de fa-042, titre mot pour mot. Étapes neuves (code, statistiques, go), aucune commune avec fa-042, fa-010 ou fa-024. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS TO BUILD",
+     [
+      {
+       "t": "PEAK INTELLIGENCE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "TO CODE"
+    ],
+    "video": {
+     "id": "q-_ezD9Swz4",
+     "titre": "Learn To Code Like a GENIUS and Not Waste Time",
+     "chaine": "The Coding Sloth",
+     "vues": "3.5M views",
+     "date": "2 years ago",
+     "duree": "9:41",
+     "avatar": "https://yt3.ggpht.com/vyiVx6-37LFcgsj8vB9ml-LK3PoiedhdVnkSFhPmp9V6EZqLketITjJ8mm2-0WCzjoQc0TOgLw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "STATISTICS"
+    ],
+    "video": {
+     "id": "sxQaBpKfDRk",
+     "titre": "What Is Statistics: Crash Course Statistics #1",
+     "chaine": "CrashCourse",
+     "vues": "2.2M views",
+     "date": "8 years ago",
+     "duree": "13:00",
+     "avatar": "https://yt3.ggpht.com/E454zI2spNFZsN_wgJPTHjMsqs1fFqb_qp4PYanWuyaXQJp98wKEV1kIQYlR57epaweO5P8v=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A BIT OF",
+     "EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PLAY",
+     "GO"
+    ],
+    "video": {
+     "id": "oZTdT8MQexk",
+     "titre": "How to Play Go: Rules Explained | Beginner Tutorial on Go Game, Baduk, Weiqi",
+     "chaine": "Go Magic",
+     "vues": "2.2M views",
+     "date": "4 years ago",
+     "duree": "7:59",
+     "avatar": "https://yt3.ggpht.com/WOvKh-osTOrH3svIApuKMEUzpPgh9RolpC_0nyTx5pGmOvgoedgbROtU--dei8o-6dL0-8qCcT8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

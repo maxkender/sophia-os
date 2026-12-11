@@ -10,6 +10,8 @@
  *        etat              les secrets présents (oui/non, jamais leur valeur), le numéro, le mode
  *        modeles_sync      les modèles et leur statut d'approbation chez Meta → whatsapp_modeles
  *        modele_ruul_setup soumet le modèle ruul_setup (Utility, anglais) s'il n'existe pas
+ *        soumettre_modele_mellow_nouveau (10/12, Max) soumet mellow_setup_new_poster (nouveaux posteurs Mellow), 24 langues,
+ *                          UTILITY seulement ;
  *        soumettre_modele_mellow (03/12, Max) soumet à Meta le seul modèle mellow_payment_setup ;
  *        soumettre_modeles_relances_v2 (04/12) soumet à Meta les 4 modèles des relances v2 (start_tomorrow,
  *                          start_today_first_post, post_not_done_today, next_step_reminder) ; ne change rien aux envois
@@ -28,6 +30,11 @@
  *                          part ; { simuler: true, comme_live: true } : comme si le mode était live. Mode test : numéros autorisés seuls ; live : seulement si whatsapp_relances.live est vrai.
  *                          25/11 : modèles v2 (repli sur l'ancien tant que le v2 n'est pas APPROVED), dans la langue
  *                          du posteur (celle de ses emails) si le modèle y est APPROVED, sinon en anglais.
+ *        relance_mellow    (08/12, Max) la relance « étape bloquante » des posteurs Mellow jamais postés, J+1 à J+14 de
+ *                          leur cohorte (whatsapp_relance_mellow.ts) : une étape, dans leur langue, une fois par étape.
+ *                          Simulation par défaut ; { simuler: false } n'envoie que si le réglage whatsapp_relance_mellow
+ *                          vaut { "mode": "on" } (éteint) et que mellow_next_step est APPROVED dans la langue ;
+ *                          { comme_live: true } : simulation comme si le mode était live (tous les numéros).
  *        04/12 (Max) : la conversation WhatsApp directe Max ↔ OS (max.ts), réglage support_whatsapp_max éteint par défaut :
  *        max_problemes     (cron toutes les 15 min, 0960) les vrais problèmes (audit, support niveau max), un message par
  *                          problème avec un code court (P12), dédoublonnés ; { simuler: true } : la liste seulement.
@@ -40,6 +47,11 @@
  *                          support_metriques_max éteint par défaut ; { simuler: true } : le texte seulement ; { forcer: true } :
  *                          hors de l'heure ; { jour: "AAAA-MM-JJ" } : un autre jour que la veille.
  *        soumettre_modele_max soumet à Meta le modèle os_new_issue (hors fenêtre de 24 h) ; ne change rien aux envois.
+ *        soumettre_modeles_utility (10/12, Max) soumet à Meta en UTILITY warmup_start_u, warmup_reminder_u et
+ *                          start_posting_today_u dans leurs 12 langues (whatsapp_relances_utility.ts) ; { simuler: true }
+ *        soumettre_modele_bienvenue_courte (09/12, OK de Max) soumet à Meta welcome_start_short dans ses 12 langues
+ *                          (whatsapp_bienvenue_courte.ts) ; ce qui existe déjà chez Meta est sauté ; { simuler: true } :
+ *                          rien n'est soumis. Rien n'est envoyé à personne ; les bienvenues y passent une fois APPROVED.
  *        Webhook : une réponse de Max (son numéro seulement) qui cite un problème ou commence par son code est traitée
  *        là (réponse au posteur, « règle: », analyse) ; tout autre message suit son chemin habituel.
  *
@@ -58,10 +70,17 @@ import { relancesBloquees } from "../_shared/stop.ts";
 import { ligneCaptureWhatsApp } from "../_shared/support_captures.ts";
 import { analyseRepondre, maxMetriques, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
 import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
+import { LANGUES_BIENVENUE_COURTE, modeleBienvenueCourte } from "../_shared/whatsapp_bienvenue_courte.ts";
+import { LANGUES_UTILITY, modeleUtility, NOMS_UTILITY } from "../_shared/whatsapp_relances_utility.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
+import {
+  dansLaFenetreMellow, deciderRelanceMellow, type FaitsMellow, LANGUES_MELLOW, langueMellow, modeleMellowEtape, NOM_MODELE_MELLOW_ETAPE,
+  relanceMellowAllumee, rienAPoster,
+} from "../_shared/whatsapp_relance_mellow.ts";
 import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
+import { LANGUES_MELLOW_NOUVEAU, modeleMellowNouveau } from "../_shared/mellow_nouveaux.ts";
 import { MODELE_MELLOW_SETUP, MODELES_RELANCES_V2, MODELES_SLACK_V3, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
 import {
   aSoumettre, categorieImposeeParMeta, choisirLangueEnvoi, cleModeleLangue, LANGUES_MODELES, langueMeta, limiteMeta, modeleDepuisComposants,
@@ -104,10 +123,20 @@ Deno.serve(async (request) => {
       // 05/12 (Max, 0975) : les métriques du support de la veille, derrière support_metriques_max (éteint par défaut).
       case "max_metriques": return json(await maxMetriques(db, { simuler: body.simuler === true, forcer: body.forcer === true, jour: body.jour }));
       case "soumettre_modele_max": return json(await soumettreModelesV2(db, [MODELE_MAX_PROBLEME]));
+      // 09/12 (OK de Max) : la bienvenue courte (erreur 132005 de welcome_start traduit), dans ses 12 langues.
+      case "soumettre_modele_bienvenue_courte": return json(await soumettreBienvenueCourte(db, body.simuler === true));
+      case "soumettre_modeles_utility": return json(await soumettreModelesUtility(db, body.simuler === true));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));
       case "test_modeles": return json(await testModeles(db));
       case "relances": return json(await relances(db, body.simuler === true, body.simuler === true && body.comme_live === true));
+      // 08/12 (Max) : la relance « étape bloquante » des posteurs Mellow, derrière whatsapp_relance_mellow (éteint).
+      case "relance_mellow": return json(await relanceMellow(db, body.simuler !== false, body.comme_live === true));
+      // 08/12 (OK de Max) : soumet à Meta le modèle mellow_next_step dans ses 24 langues (rien n'est envoyé à personne).
+      case "soumettre_modele_mellow_etape": return json(await soumettreModeleMellowEtape(db, body.simuler === true, body.categorie === "MARKETING" ? "MARKETING" : "UTILITY"));
+      // 10/12 (Max, cohorte du 14/12) : la mise en place Mellow des NOUVEAUX posteurs (mellow_setup_new_poster), UTILITY
+      // seulement, dans les 24 langues. Rien n'est envoyé à personne.
+      case "soumettre_modele_mellow_nouveau": return json(await soumettreModeleMellowNouveau(db, body.simuler === true));
       case "envoyer": {
         const numero = e164(String(body.e164 ?? ""));
         if (!numero) return json({ ok: false, error: "e164 invalide" }, 400);
@@ -510,6 +539,154 @@ async function soumettreModelesV2(db: Db, liste: ModeleV2[] = MODELES_V2) {
   return { ok: true, resultats };
 }
 
+/**
+ * 08/12 (OK de Max) : le modèle mellow_next_step (relance « étape bloquante » des posteurs Mellow), traduit à la main
+ * dans whatsapp_relance_mellow.ts, soumis à Meta dans chaque langue (UTILITY). Ce qui existe déjà chez Meta (même nom,
+ * même langue, quel que soit son statut) est sauté ; arrêt à la première erreur de limite. Rien n'est envoyé à personne.
+ */
+async function soumettreModeleMellowEtape(db: Db, simuler: boolean, categorieVoulue: "UTILITY" | "MARKETING" = "UTILITY") {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const langue of LANGUES_MELLOW) {
+    const m = modeleMellowEtape(langue);
+    const p = problemesModele(m);
+    if (p.length) { resultats.push({ langue, soumis: false, erreur: p.join(", ") }); continue; }
+    if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
+    if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
+    if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+    // 08/12 : Meta a reclassé une langue en MARKETING ; les langues suivantes doivent avoir la même catégorie.
+    const requete = requeteModele(m, langue, categorieVoulue);
+    const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+    if (limiteMeta(r.erreur)) limite = true;
+    await db.from("whatsapp_modeles_soumissions").insert({
+      nom: m.nom, langue, categorie: categorieVoulue, requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+    }).then(() => null, () => null);
+    resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? null, erreur: r.erreur });
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
+}
+
+/**
+ * 09/12 (OK de Max) : welcome_start_short, traduit à la main (whatsapp_bienvenue_courte.ts), soumis à Meta dans chaque
+ * langue (UTILITY), l'anglais d'abord. Ce qui existe déjà chez Meta (même nom, même langue, quel que soit son statut)
+ * est sauté ; arrêt à la première erreur de limite ; si Meta impose une autre catégorie (il a reclassé une langue), un
+ * nouvel essai dans celle-là. Chaque soumission est gardée dans whatsapp_modeles_soumissions. Rien n'est envoyé.
+ */
+async function soumettreBienvenueCourte(db: Db, simuler: boolean) {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const langue of LANGUES_BIENVENUE_COURTE) {
+    const m = modeleBienvenueCourte(langue);
+    const p = problemesModele(m);
+    if (p.length) { resultats.push({ langue, soumis: false, erreur: p.join(", ") }); continue; }
+    if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
+    if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
+    if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+    const soumettre = async (categorie: string) => {
+      const requete = requeteModele(m, langue, categorie);
+      const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+      if (limiteMeta(r.erreur)) limite = true;
+      await db.from("whatsapp_modeles_soumissions").insert({
+        nom: m.nom, langue, categorie, requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+      }).then(() => null, () => null);
+      return r;
+    };
+    let categorie = "UTILITY";
+    let r = await soumettre(categorie);
+    const imposee = !r.ok && !limite ? categorieImposeeParMeta(r.erreur, categorie) : null;
+    if (imposee) {
+      categorie = imposee;
+      r = await soumettre(categorie);
+    }
+    resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? categorie, erreur: r.erreur });
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
+}
+
+/**
+ * 10/12 (Max, cohorte du 14/12) : warmup_start_u, warmup_reminder_u et start_posting_today_u (whatsapp_relances_utility.ts),
+ * traduits à la main, soumis à Meta en UTILITY dans leurs 12 langues. Comme soumettreBienvenueCourte : ce qui existe
+ * déjà chez Meta est sauté, arrêt à la limite de Meta, chaque essai noté dans whatsapp_modeles_soumissions. Jamais
+ * resoumis dans une autre catégorie : tout l'intérêt est UTILITY (la catégorie rendue par Meta est notée).
+ */
+async function soumettreModelesUtility(db: Db, simuler: boolean) {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  // 10/12 : un nom que Meta a déjà classé hors UTILITY (warmup_start_u : MARKETING) n'est plus soumis (Meta refuse
+  // toute autre langue en UTILITY : 2388026).
+  const horsUtility = new Set((sync.modeles ?? []).filter((m) => m.categorie && m.categorie.toUpperCase() !== "UTILITY").map((m) => m.nom));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const nom of NOMS_UTILITY) {
+    if (horsUtility.has(nom)) { resultats.push({ nom, soumis: false, erreur: "classé hors UTILITY par Meta : pas soumis" }); continue; }
+    for (const langue of LANGUES_UTILITY) {
+      const m = modeleUtility(nom, langue);
+      const p = problemesModele(m);
+      if (p.length) { resultats.push({ nom, langue, soumis: false, erreur: p.join(", ") }); continue; }
+      if (existants.has(cleModeleLangue(nom, langue))) { resultats.push({ nom, langue, soumis: false, deja: true }); continue; }
+      if (simuler) { resultats.push({ nom, langue, soumis: false, simule: true, caracteres: m.corps.length }); continue; }
+      if (limite) { resultats.push({ nom, langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+      const requete = requeteModele(m, langue, "UTILITY");
+      const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+      if (limiteMeta(r.erreur)) limite = true;
+      await db.from("whatsapp_modeles_soumissions").insert({
+        nom, langue, categorie: "UTILITY", requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+      }).then(() => null, () => null);
+      resultats.push({ nom, langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? null, erreur: r.erreur });
+    }
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
+}
+
+/**
+ * 10/12 (Max, cohorte du 14/12) : mellow_setup_new_poster (mellow_nouveaux.ts), la mise en place Mellow des nouveaux
+ * posteurs, traduit à la main, soumis à Meta dans ses 24 langues en UTILITY (l'anglais d'abord). Jamais en MARKETING
+ * (131049 : non livré) : une langue que Meta refuse en UTILITY reste refusée, notée dans le résultat. Ce qui existe déjà
+ * chez Meta (même nom, même langue) est sauté ; arrêt à la première erreur de limite. Rien n'est envoyé à personne.
+ */
+async function soumettreModeleMellowNouveau(db: Db, simuler: boolean) {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const langue of LANGUES_MELLOW_NOUVEAU) {
+    const m = modeleMellowNouveau(langue);
+    const p = problemesModele(m);
+    if (p.length) { resultats.push({ langue, soumis: false, erreur: p.join(", ") }); continue; }
+    if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
+    if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
+    if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+    const requete = requeteModele(m, langue, "UTILITY");
+    const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+    if (limiteMeta(r.erreur)) limite = true;
+    await db.from("whatsapp_modeles_soumissions").insert({
+      nom: m.nom, langue, categorie: "UTILITY", requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+    }).then(() => null, () => null);
+    resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? "UTILITY", erreur: r.erreur });
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
+}
+
 /** N à la fois, dans l'ordre. */
 async function parLots<T, R>(liste: T[], n: number, f: (x: T) => Promise<R>): Promise<R[]> {
   const sortie: R[] = [];
@@ -773,6 +950,155 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
     if (r.ok) bilan.envoyees++;
     else bilan.erreurs++;
     bilan.detail.push({ ...ligne, statut: r.statut, erreur: r.erreur ?? null });
+  }
+  return bilan;
+}
+
+// ------------------------------------------------------------------------------------------------------------------
+// 08/12 (Max) : la relance « étape bloquante » des posteurs Mellow (whatsapp_relance_mellow.ts)
+// ------------------------------------------------------------------------------------------------------------------
+
+/** Les posteurs qui ont une ligne dans mellow_posteurs (lecture par paquets de 150). */
+async function posteursMellow(db: Db, ids: readonly string[]): Promise<Set<string>> {
+  const res = new Set<string>();
+  const uniques = [...new Set(ids.filter(Boolean))];
+  for (let i = 0; i < uniques.length; i += 150) {
+    const { data, error } = await db.from("mellow_posteurs").select("poster_id").in("poster_id", uniques.slice(i, i + 150));
+    if (error) throw new Error(`mellow_posteurs : ${error.message}`);
+    for (const x of (data ?? []) as { poster_id: string }[]) res.add(x.poster_id);
+  }
+  return res;
+}
+
+/**
+ * Les posteurs Mellow jamais postés, J+1 à J+14 de leur cohorte : leur étape bloquante, une fois par étape, dans leur
+ * langue. Mêmes garde-fous que les relances (mode test, accord, arrêt / « ne plus contacter », injoignable, relances
+ * bloquées, 1 par jour, 4 par semaine, 9 h – 21 h, règle globale des relances v2 si elle est allumée). N'écrit rien
+ * dans les fiches des posteurs. Un vrai envoi seulement si whatsapp_relance_mellow vaut { "mode": "on" }, sans
+ * simulation demandée, et si le modèle mellow_next_step est APPROVED dans la langue choisie (jamais d'autre modèle,
+ * jamais de repli en anglais d'un texte traduit).
+ */
+async function relanceMellow(db: Db, simulerDemande: boolean, commeLive: boolean) {
+  const { data: reglage } = await db.from("reglages").select("valeur").eq("cle", "whatsapp_relance_mellow").maybeSingle();
+  const mode = await lireModeWhatsApp(db);
+  const { data: reglageRelances } = await db.from("reglages").select("valeur").eq("cle", "whatsapp_relances").maybeSingle();
+  const pourquoiSimulation: string[] = [];
+  if (simulerDemande) pourquoiSimulation.push("simulation demandée");
+  if (!relanceMellowAllumee(reglage?.valeur)) pourquoiSimulation.push("réglage whatsapp_relance_mellow éteint");
+  if (modeLive(mode) && (reglageRelances?.valeur as { live?: unknown } | null)?.live !== true) {
+    pourquoiSimulation.push("live : réglage whatsapp_relances.live éteint");
+  }
+  const simuler = pourquoiSimulation.length > 0;
+  const commeLiveEffectif = simuler && commeLive;
+
+  const { data, error } = await db.rpc("whatsapp_relances_faits");
+  if (error) return { ok: false, error: error.message };
+  const maintenant = new Date();
+  const faits = (data ?? []) as FaitsMellow[];
+  const mellow = await posteursMellow(db, faits.map((f) => f.poster_id).filter((x): x is string => !!x));
+  for (const f of faits) f.mellow = !!f.poster_id && mellow.has(f.poster_id);
+  const candidats = faits.filter((f) => dansLaFenetreMellow(f, maintenant));
+  await completerComptes(db, candidats);
+  const approuvesLangues = await modelesApprouvesLangues(db);
+  const langueDe = langueDuPosteur(db);
+  const v2 = await lireRelancesV2(db);
+  const v2On = v2Actif(v2);
+  const injoignables = await injoignablesWhatsApp(db, {
+    e164s: candidats.map((f) => f.e164), posterIds: candidats.map((f) => f.poster_id).filter((x): x is string => !!x),
+  });
+
+  type Compte = { dues: number; partiraient: number; envoyees: number; refus: Record<string, number> };
+  const bilan = {
+    ok: true,
+    simulation: simuler,
+    pourquoi_simulation: pourquoiSimulation,
+    comme_live: commeLiveEffectif,
+    modele: NOM_MODELE_MELLOW_ETAPE,
+    posteurs_mellow_dans_la_fenetre: 0,
+    dues: 0, partiraient: 0, envoyees: 0, refusees: 0, erreurs: 0,
+    /** Partiraient sans le modèle : pas encore APPROVED chez Meta dans leur langue (soumission sur l'OK de Max). */
+    en_attente_meta: 0,
+    /** Dans la fenêtre mais rien à envoyer : warm-up en cours, étape déjà relancée. */
+    sans_relance: { warmup_en_cours: 0, etape_deja_relancee: 0 },
+    par_etape: {} as Record<string, Compte>,
+    par_langue: {} as Record<string, Compte>,
+    /** Qui recevrait quoi (simulation) ou qui a reçu (envoi), le texte dans sa langue et en anglais. */
+    destinataires: [] as Record<string, unknown>[],
+    refus: [] as Record<string, unknown>[],
+    /** Warm-up fini, jamais posté, aucun post prévu cette semaine : notre problème, pas une relance. */
+    rien_a_poster: [] as Record<string, unknown>[],
+  };
+  const compte = (o: Record<string, Compte>, k: string) => (o[k] ??= { dues: 0, partiraient: 0, envoyees: 0, refus: {} });
+  const vus = new Set<string>();
+
+  for (const f of candidats) {
+    const posterId = f.poster_id as string;
+    // Un posteur à plusieurs numéros : un seul message (le premier numéro).
+    if (vus.has(posterId)) continue;
+    vus.add(posterId);
+    bilan.posteurs_mellow_dans_la_fenetre++;
+    if (rienAPoster(f)) {
+      bilan.rien_a_poster.push({ poster_id: posterId, prenom: f.prenom, cohorte_lundi: f.cohorte_lundi, handle: f.handle ?? null });
+      continue;
+    }
+    f.injoignable = injoignables.has(f.e164) || injoignables.has(posterId);
+    const modeAutorise = commeLiveEffectif || numeroAutorise(mode, f.e164);
+    const sansLangue = deciderRelanceMellow(f, { modeAutorise, maintenant });
+    if (!sansLangue) {
+      if (f.premiere_connexion_at && f.warmup_started_at && f.warmup_fini !== true) bilan.sans_relance.warmup_en_cours++;
+      else bilan.sans_relance.etape_deja_relancee++;
+      continue;
+    }
+    f.langue = await langueDe(f);
+    let d = deciderRelanceMellow(f, { modeAutorise, maintenant, langue: f.langue })!;
+    // Relu seulement pour une relance qui partirait (désactivé, contrat terminé, STOP ouvert, accès retiré).
+    if (!d.refus) {
+      f.bloque = await relancesBloquees(db, posterId);
+      if (f.bloque) d = deciderRelanceMellow(f, { modeAutorise, maintenant, langue: f.langue }) ?? d;
+    }
+    // Relances v2 allumées : la règle commune (une relance par jour tous canaux, heures, 3 sans réaction). Éteintes : rien.
+    if (!d.refus && v2On) {
+      const refusV2 = await gardeGlobaleV2(db, { posterId, categorie: "relance", maintenant, reglage: v2 });
+      if (refusV2) d = { ...d, refus: refusV2.startsWith("relances v2") ? refusV2 : `relances v2 : ${refusV2}` };
+    }
+    const langue = d.message?.langue ?? langueMellow(f.langue);
+    const approuve = approuvesLangues.has(cleModeleLangue(NOM_MODELE_MELLOW_ETAPE, langue));
+    if (!d.refus && !approuve && !simuler) d = { ...d, refus: `modèle pas approuvé chez Meta (${langue})` };
+    bilan.dues++;
+    const pe = compte(bilan.par_etape, d.etape);
+    const pl = compte(bilan.par_langue, langue);
+    pe.dues++;
+    pl.dues++;
+    const ligne: Record<string, unknown> = {
+      poster_id: posterId, prenom: f.prenom, etape: d.etape, cohorte_lundi: f.cohorte_lundi, langue_posteur: f.langue ?? null, langue,
+      statut_site: f.statut_site, handle: f.handle ?? null, texte: d.message?.texte ?? null, texte_en: d.message?.texte_en ?? null,
+    };
+    if (d.refus || !d.message) {
+      const raison = d.refus ?? "pas de message";
+      bilan.refusees++;
+      pe.refus[raison] = (pe.refus[raison] ?? 0) + 1;
+      pl.refus[raison] = (pl.refus[raison] ?? 0) + 1;
+      bilan.refus.push({ ...ligne, refus: raison });
+      continue;
+    }
+    if (simuler) {
+      bilan.partiraient++;
+      pe.partiraient++;
+      pl.partiraient++;
+      if (!approuve) bilan.en_attente_meta++;
+      bilan.destinataires.push({ ...ligne, modele_approuve: approuve, variables: d.message.variables });
+      continue;
+    }
+    const r = await envoyerWhatsApp(db, {
+      e164: f.e164, posterId, motif: d.motif, cle: d.cle, sauterSiInjoignable: true, sansRepliAnglais: true,
+      modele: { nom: NOM_MODELE_MELLOW_ETAPE, langue, variables: d.message.variables },
+    });
+    if (r.ok) {
+      bilan.envoyees++;
+      pe.envoyees++;
+      pl.envoyees++;
+    } else bilan.erreurs++;
+    bilan.destinataires.push({ ...ligne, statut: r.statut, erreur: r.erreur ?? null });
   }
   return bilan;
 }

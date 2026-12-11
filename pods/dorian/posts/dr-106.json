@@ -1,0 +1,191 @@
+{
+ "id": "dr-106",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7701099928365387028",
+  "vues": 34800,
+  "publie_le": "2026-10-26",
+  "accroche": "5 toxic (and dumb) things people do when arguing"
+ },
+ "titre": {
+  "en": "5 toxic (and dumb) things people do when arguing",
+  "lt": "5 toksiški (ir kvaili) dalykai, kuriuos žmonės daro ginčydamiesi",
+  "cs": "5 toxických (a hloupých) věcí, které lidi dělají při hádce",
+  "pl": "5 toksycznych (i głupich) rzeczy, które ludzie robią w kłótni"
+ },
+ "legendes": {
+  "en": "#debate #logic #selfimprovement #lockedin",
+  "lt": "#ginčas #logika #savitobulėjimas #mąstymas",
+  "cs": "#hádka #logika #seberozvoj #myšlení",
+  "pl": "#kłótnia #logika #rozwój #myślenie"
+ },
+ "musique": {
+  "titre": "Retake (Slowed) - gabriawll",
+  "url": "https://www.tiktok.com/music/original-sound-7626391140129589249"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 toxic (and dumb) things people do when arguing », 34,8 k vues, 26/10) : même accroche et mêmes cinq travers, réécrits ; ses images (personnages de films, mème) remplacées par des images Seedream sans visage ; item Sophia « Knowing more » en 3e (téléphone « quiz »), angle « tips ». En, lt, cs, pl.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 toxic (and dumb) things people do when arguing",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(watch out for these)"
+   },
+   "lt": {
+    "titre": "5 toksiški (ir kvaili) dalykai, kuriuos žmonės daro ginčydamiesi",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(saugokis jų)"
+   },
+   "cs": {
+    "titre": "5 toxických (a hloupých) věcí, které lidi dělají při hádce",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(dej si pozor)"
+   },
+   "pl": {
+    "titre": "5 toksycznych (i głupich) rzeczy, które ludzie robią w kłótni",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(uważaj na nie)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "attacking the person instead of the argument",
+    "texte": "someone makes a bad point, so they get called an idiot instead of being told why the point is wrong. nothing was explained, nobody changed their mind",
+    "image": "images/gants-boxe.jpg"
+   },
+   "lt": {
+    "titre": "pulti žmogų, o ne argumentą",
+    "texte": "kažkas pasako silpną mintį, ir jį išvadina idiotu, užuot paaiškinus, kodėl mintis klaidinga. niekas nepaaiškinta, niekas nepakeitė nuomonės",
+    "image": "images/gants-boxe.jpg"
+   },
+   "cs": {
+    "titre": "útočit na člověka místo na argument",
+    "texte": "někdo řekne slabý argument a místo vysvětlení, proč je špatně, ho označí za idiota. nic se nevysvětlilo, nikdo nezměnil názor",
+    "image": "images/gants-boxe.jpg"
+   },
+   "pl": {
+    "titre": "atakowanie osoby zamiast argumentu",
+    "texte": "ktoś mówi słaby argument, więc słyszy, że jest idiotą, zamiast dowiedzieć się, dlaczego się myli. nic nie zostało wyjaśnione, nikt nie zmienił zdania",
+    "image": "images/gants-boxe.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "moving the goalposts",
+    "texte": "you bring the evidence they asked for, and suddenly that's not what they meant. the bar keeps moving because being right matters more to them than being accurate",
+    "image": "images/cage-foot.jpg"
+   },
+   "lt": {
+    "titre": "vartų perkėlimas",
+    "texte": "atneši įrodymus, kurių jie prašė, ir staiga jie turėjo omeny ką kita. kartelė vis juda, nes jiems svarbiau būti teisiems nei tiksliems",
+    "image": "images/cage-foot.jpg"
+   },
+   "cs": {
+    "titre": "posouvání branek",
+    "texte": "doneseš důkaz, který chtěli, a najednou to prý nemysleli. laťka se pořád posouvá, protože mít pravdu je pro ně důležitější než mít to správně",
+    "image": "images/cage-foot.jpg"
+   },
+   "pl": {
+    "titre": "przesuwanie bramek",
+    "texte": "przynosisz dowody, o które prosili, a nagle chodziło im o coś innego. poprzeczka ciągle się przesuwa, bo mieć rację jest dla nich ważniejsze niż mieć ją naprawdę",
+    "image": "images/cage-foot.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "the easiest way to spot these is to actually know the topic. i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Žinoti daugiau",
+    "texte": "lengviausia tai pastebėti, kai iš tikrųjų išmanai temą. kasdien perskaitau vieną trumpą kursą programėlėje sophia, parašytą tikrų universiteto profesorių",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Vědět víc",
+    "texte": "nejlíp to poznáš, když tématu opravdu rozumíš. každý den si přečtu jeden krátký kurz v aplikaci sophia, napsaný skutečnými univerzitními profesory",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Wiedzieć więcej",
+    "texte": "najłatwiej to wyłapać, kiedy naprawdę znasz temat. codziennie czytam jeden krótki kurs w aplikacji sophia, napisany przez prawdziwych profesorów uniwersyteckich",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "confusing confidence with evidence",
+    "texte": "saying something loudly and without hesitation doesn't make it true. their source: “trust me bro.”",
+    "image": "images/megaphone.jpg"
+   },
+   "lt": {
+    "titre": "painioti pasitikėjimą su įrodymais",
+    "texte": "garsiai ir be dvejonių pasakytas dalykas netampa tiesa. jų šaltinis: „patikėk manim, broli.“",
+    "image": "images/megaphone.jpg"
+   },
+   "cs": {
+    "titre": "plést si sebejistotu s důkazem",
+    "texte": "když něco řekneš nahlas a bez zaváhání, ještě to není pravda. jejich zdroj: „věř mi, kámo.“",
+    "image": "images/megaphone.jpg"
+   },
+   "pl": {
+    "titre": "mylenie pewności siebie z dowodem",
+    "texte": "coś powiedziane głośno i bez wahania nie staje się prawdą. ich źródło: „zaufaj mi, stary.”",
+    "image": "images/megaphone.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "refusing to admit a small mistake",
+    "texte": "they get one detail wrong and spend the next 40 minutes defending it. now there are two problems: the mistake, and the growing pile of excuses around it",
+    "image": "images/ballon-epingle.jpg"
+   },
+   "lt": {
+    "titre": "nepripažinti mažos klaidos",
+    "texte": "jie suklysta dėl vienos smulkmenos ir kitas 40 minučių ją gina. dabar yra dvi problemos: klaida ir vis didėjanti krūva pasiteisinimų aplink ją",
+    "image": "images/ballon-epingle.jpg"
+   },
+   "cs": {
+    "titre": "nepřiznat malou chybu",
+    "texte": "spletou si jeden detail a dalších 40 minut ho obhajují. teď jsou tu dva problémy: chyba a rostoucí hromada výmluv kolem ní",
+    "image": "images/ballon-epingle.jpg"
+   },
+   "pl": {
+    "titre": "nieprzyznawanie się do małego błędu",
+    "texte": "mylą jeden szczegół i przez kolejne 40 minut go bronią. teraz są dwa problemy: błąd i rosnąca sterta wymówek wokół niego",
+    "image": "images/ballon-epingle.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "arguing to win, not to understand",
+    "texte": "they don't want to get your point, they want to beat it. you agree on 95% and they'll spend an hour fighting over the last 5%",
+    "image": "images/roi-echecs.jpg"
+   },
+   "lt": {
+    "titre": "ginčytis, kad laimėtum, o ne suprastum",
+    "texte": "jie nenori suprasti tavo minties, jie nori ją sutriuškinti. sutariate dėl 95 %, o jie valandą kovos dėl likusių 5 %",
+    "image": "images/roi-echecs.jpg"
+   },
+   "cs": {
+    "titre": "hádat se, aby vyhráli, ne aby pochopili",
+    "texte": "nechtějí pochopit tvůj názor, chtějí ho porazit. shodnete se na 95 % a oni hodinu bojují o zbylých 5 %",
+    "image": "images/roi-echecs.jpg"
+   },
+   "pl": {
+    "titre": "kłótnia, żeby wygrać, a nie zrozumieć",
+    "texte": "nie chcą zrozumieć twojego zdania, chcą je pokonać. zgadzacie się w 95%, a oni godzinę walczą o pozostałe 5%",
+    "image": "images/roi-echecs.jpg"
+   }
+  }
+ ]
+}

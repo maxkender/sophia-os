@@ -1,0 +1,26 @@
+{
+  "name": "pod-arkut",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 62 — remakes des moodboards d'ambition de @arkutstudios pour Artura, au palier 1 (7 langues) : SES photos au pixel près, ses cartes de citation et ses sous-titres réécrits dans chaque langue, une de ses photos remplacée au milieu par un tableau du Met avec une phrase naturelle qui nomme Artura.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts",
+    "tableau": "NODE_USE_ENV_PROXY=1 node atelier/cli-tableau.ts",
+    "source": "node atelier/cli-source.ts",
+    "fond": "python3 atelier/fond.py"
+  }
+}

@@ -1,8 +1,10 @@
-# Posts prouvés de @theyesmethod : lesquels on ne refait pas (relevé du 07/12)
+# Posts prouvés de @theyesmethod : revue (relevé du 07/12)
+
+> **Depuis le 9/12 (Adrien, `pods/ROUTINE.md`), plus aucun post n'est écarté** : tous se refont dans l'ordre de la boîte, les marques floutées et retirées du texte (`AGENT.md`, « Ses posts à marques »). Les raisons ci-dessous disent seulement ce qu'il faut flouter. Refaits le 10/12 : 7701276829671230743 (ym-014), 7699481012006423831 (ym-015), 7701402300014710038 (ym-016), 7696864314866568470 (ym-017), 7698786956133567766 (ym-018).
 
 La boîte (règle du 6/12, 0986) liste 116 de ses posts à 10 k vues ou plus. Presque tous montrent des produits de marque ou une enseigne (Aldi, Tesco, Greggs, M&S, McDonald's…), sa méthode, ou du médical : ce podz ne les refait pas (`AGENT.md`, `pods/CALYRA.md`). À écarter par un admin (`podz_ecarter('yesmethod', '<lien>', '<raison>')`), sinon la boîte les propose chaque jour et bloque les full tests.
 
-Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de texte, 07/12).
+Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de texte, 07/12), ym-007, ym-008 (slides de texte en Glacial, 08/12), ym-009 à ym-013 (paliers 5 k et 3 k, slides de texte, 09/12).
 
 | Vues | Post | Raison |
 | --- | --- | --- |
@@ -103,7 +105,7 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 | 12 k | https://www.tiktok.com/@theyesmethod/photo/7507571937846103318 | produits de marque |
 | 12 k | https://www.tiktok.com/@theyesmethod/photo/7512530603867114774 | produits de marque ou enseigne (légende : « An easy non ultra-processed snack idea for you! Quick, easy, a source ») |
 | 12 k | https://www.tiktok.com/@theyesmethod/photo/7473221416951794966 | Tesco + slide de sa méthode (The Yes Diet) (planche vue) |
-| 11 k | https://www.tiktok.com/@theyesmethod/photo/7579349808066907414 | slides de texte, police Glacial (pas la nôtre) : faisable si on ajoute la police |
+| 11 k | https://www.tiktok.com/@theyesmethod/photo/7579349808066907414 | REFAIT : ym-007 (Glacial ajoutée) |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7484983901249899778 | produits de marque ou enseigne (légende : « Low calorie lunch options from Starbucks. If using The Yes Diet - thes ») |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7565527127144189187 | produits de marque ou enseigne (légende : « Easy and quick snacks to help reduce your food noise. I know I’ve been ») |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7531288320224152854 | produits de marque ou enseigne (légende : « How to find out the correct calories in your Chinese takeaway this wee ») |
@@ -114,7 +116,7 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7439801441260260640 | paquets de marque (air-fryer) |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7488780426614459670 | échanges de produits de marque |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7683254160237530390 | paquets Tesco, chips de marque |
-| 10 k | https://www.tiktok.com/@theyesmethod/photo/7589766474735193367 | slides de texte, police Glacial : faisable fin décembre si on ajoute la police |
+| 10 k | https://www.tiktok.com/@theyesmethod/photo/7589766474735193367 | REFAIT : ym-008 |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7509198400273894678 | sa méthode ou son appli (légende : « GLP-1 is a gut hormone that regulates appetite, satiety and blood suga ») |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7416373933307464992 | paquets de marque (Pizza Express, McCain) (planche vue) |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7563924161580633366 | photos d'elle (avant/après, perte chiffrée « 77lb ») |
@@ -122,3 +124,24 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7517278938230639894 | « malnourished », « depression » : médical (CALYRA.md) |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7375121029535894817 | paquets de marque (Heinz, Heck, Tesco) (planche vue) |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7687681888789548310 | Domino's, McDonald's, Greggs, Subway, Cadbury |
+
+## Paliers 5 k et 3 k (1014, 1016) : revue du 09/12
+
+La boîte n'affiche que 15 posts (tous ci-dessus, à écarter). La liste complète vient de `npm run veille -- --posts 400 --jours 3000 --top 400` (0,68 $ le 09/12, `donnees/veille/2026-12-09.json`, 140 diaporamas à 3 k ou plus hors de ce tableau). Le CDN de TikTok est fermé au réseau des podz : `npm run veille -- --urls …` fait passer les slides par Apify (depuis #2881).
+
+Refaits le 09/12 : 7623701564095515926 (ym-009), 7625580173139643670 (ym-010), 7634236687261961494 (ym-011, étiquette Tesco retirée), 7565059891962858755 (ym-012), 7572301857482329347 (ym-013).
+
+| Vues | Post | Raison |
+| --- | --- | --- |
+| 8,9 k | https://www.tiktok.com/@theyesmethod/photo/7671365478614338838 | Domino's (The Big Dip) |
+| 8,8 k | https://www.tiktok.com/@theyesmethod/photo/7696975236738223383 | slides 2 à 6 vides (son texte est en surimpression TikTok, pas dans l'image) |
+| 8,5 k | https://www.tiktok.com/@theyesmethod/photo/7531667162067635479 | ses photos avant/après (son visage, promesse de résultat) |
+| 7,2 k | https://www.tiktok.com/@theyesmethod/photo/7575856867348319510 | McCafé sur chaque slide |
+| 6,9 k | https://www.tiktok.com/@theyesmethod/photo/7601460886108114198 | « January was your trial run » : hors saison, à refaire fin janvier |
+| 6,2 k | https://www.tiktok.com/@theyesmethod/photo/7570308215825501462 | Tesco, Slimming World |
+| 5,9 k | https://www.tiktok.com/@theyesmethod/photo/7543314687065132310 | Domino's |
+| 4,4 k | https://www.tiktok.com/@theyesmethod/photo/7569335619034352918 | produits de marque, sa méthode (Masterplan) |
+| 3,8 k | https://www.tiktok.com/@theyesmethod/photo/7495698277082533143 | « binge-restrict cycle » (trouble alimentaire, CALYRA.md) |
+| 3,6 k | https://www.tiktok.com/@theyesmethod/photo/7566718135441591574 | Wetherspoon, McDonald's |
+
+À regarder ensuite (légendes sans marque, slides de texte probables) : 7656103970334805250, 7565065397657996566, 7540330772322979094, 7574154916994813206, 7565985690387877142, 7517352291834285334, 7569892393789443350, 7538130608057355542, 7537379191243672854, 7535167944305872151.

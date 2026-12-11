@@ -81,8 +81,12 @@ export type Zone = {
   box: Boite;
   /** La zone d'écriture (voir plus haut) ; sinon `box`. */
   ecrire?: Boite;
-  /** Graisse : 700 = Figtree Bold (ses plats sous « Breakfast: », ses étiquettes plus fines) ; sinon celle du type. */
-  graisse?: 700;
+  /** Graisse : 700 = Figtree Bold (ses plats sous « Breakfast: », ses étiquettes plus fines), TikTok Sans SemiBold sur une couverture ; 500 = Figtree Medium (avec `trait`, son demi-gras) ; sinon celle du type. */
+  graisse?: 700 | 500;
+  /** Espacement des lettres propre à la zone (en em), quand sa police est plus serrée que le style. */
+  espace?: number;
+  /** Contour de la couleur du texte (en em) pour l'épaissir : sa graisse tombe entre deux fichiers de police. */
+  trait?: number;
   /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
   police?: "arrondie";
   /** Taille de départ ; sinon celle du type. */
@@ -126,6 +130,8 @@ export type Post = {
   images?: Record<string, Source>;
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
+  /** Qualité JPEG du rendu (82 par défaut) : à baisser pour un post de vraies photos refusé en HTTP 546. */
+  qualite?: number;
   parent_contenu_id?: string;
 };
 
@@ -646,7 +652,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     if (z.type === "masque" || z.type === "efface" || (effaceSeul && s.image !== PAGE)) continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: POLICE.bold } : STYLE[z.type];
+    const st0 = z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: z.type === "couverture" ? POLICE.appli : POLICE.bold } : z.graisse === 500 ? { ...STYLE[z.type], police: POLICE.texte } : STYLE[z.type];
+    const st = z.espace !== undefined ? { ...st0, espace: z.espace } : st0;
     const [ex, ey, el, eh] = z.ecrire ?? z.box;
     if (ex < 0 || ey < 0 || ex + el > L || ey + eh > H) throw new Error(`${ou} : la zone d'écriture ${z.id} sort de la slide`);
     const pas = z.pas ?? st.pas;
@@ -660,10 +667,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       // Centré sur l'encre, comme ses textes ; à gauche, le bord de l'encre sur x.
       const lx = align === "centre" ? ex + (el - (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + m.actualBoundingBoxLeft : ex + m.actualBoundingBoxLeft;
       ctx.fillText(ln, lx, base0 + i * r.taille * pas);
-      // Sa police arrondie est épaissie (gras simulé) : un contour de la même couleur.
-      if (z.police === "arrondie") {
+      // Sa police arrondie est épaissie (gras simulé) : un contour de la même couleur ; `trait` fait de même ailleurs.
+      if (z.police === "arrondie" || z.trait) {
         ctx.strokeStyle = st.couleur;
-        ctx.lineWidth = r.taille * 0.045;
+        ctx.lineWidth = r.taille * (z.trait ?? 0.045);
         ctx.lineJoin = "round";
         ctx.strokeText(ln, lx, base0 + i * r.taille * pas);
       }
@@ -671,6 +678,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     ctx.letterSpacing = "0px";
   }
   // Qualité 82 : 7 langues × 6 slides plein format doivent tenir dans un dépôt (la fonction `pods`
-  // refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 82));
+  // refuse un corps trop lourd : HTTP 546). Un post de vraies photos (ses repas en photo, @jessicas_tt)
+  // pèse plus : `qualite` du post la baisse (10/12).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", post.qualite ?? 82));
 }

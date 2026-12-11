@@ -1,0 +1,1265 @@
+{
+ "id": "cg-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+  "vues": 2600000,
+  "publie_le": "2026-02-20",
+  "accroche": "if you start playing tennis at 28"
+ },
+ "titre": {
+  "en": "if you start playing tennis at 28",
+  "hu": "ha 28 évesen kezdesz teniszezni",
+  "sr": "ako počneš da igraš tenis sa 28",
+  "it": "se inizi a giocare a tennis a 28 anni",
+  "ro": "dacă te apuci de tenis la 28 de ani",
+  "pt-BR": "se você começar a jogar tênis aos 28",
+  "tr": "28 yaşında tenise başlarsan"
+ },
+ "legendes": {
+  "en": "You can’t stop time but you can decide what you do with it 🌸\n\n#hobbies #coolgirl #itgirl #time #selfimprovement",
+  "hu": "az időt nem állíthatod meg, de eldöntheted, mit kezdesz vele 🌸\n\n#hobbik #itgirl #idő #önfejlesztés #motiváció",
+  "sr": "vreme ne možeš zaustaviti, ali možeš odlučiti šta ćeš s njim 🌸\n\n#hobiji #itgirl #vreme #samorazvoj #motivacija",
+  "it": "non puoi fermare il tempo, ma puoi decidere cosa farne 🌸\n\n#hobby #itgirl #tempo #crescitapersonale #motivazione",
+  "ro": "nu poți opri timpul, dar poți decide ce faci cu el 🌸\n\n#hobby #itgirl #timp #dezvoltarepersonala #motivatie",
+  "pt-BR": "você não pode parar o tempo, mas pode decidir o que fazer com ele 🌸\n\n#hobbies #itgirl #tempo #autoconhecimento #motivacao",
+  "tr": "zamanı durduramazsın ama onunla ne yapacağına sen karar verirsin 🌸\n\n#hobiler #itgirl #zaman #kişiselgelişim #motivasyon"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7564767206178442006"
+ },
+ "notes": "Remake du post prouvé le plus vu de la liste (20/02, 2,6 M vues, 14 slides de deux photos, une légende Open Sans Bold sur chacune) refait SANS IA : ses photos au pixel près, ses légendes retirées par `npm run fond` (reconstruction FSR d'OpenCV, sans modèle appris) et réécrites dans les 7 langues (Open Sans Bold 39,6 px, mesurée ; `efface: \"rien\"` pour qu'une traduction longue passe sur deux lignes sans effacer plus large que son texte). Slide 4 (au milieu) : son point « if you start painting at 25 » devient le conseil Artura (« if you start learning about art at 25 / you’ll know 3,650 masterpieces by 35, one a day with an app like Artura » : 10 ans × 365), le LOGO d'Artura sous le tableau du cygne ; jamais une capture. Slide 6 : sa coquille « catering » corrigée en « cantering » (le galop).",
+ "images": {
+  "images/source/7608909221005921559/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 1
+  },
+  "images/source/7608909221005921559/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 2
+  },
+  "images/source/7608909221005921559/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 3
+  },
+  "images/source/7608909221005921559/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 4
+  },
+  "images/source/7608909221005921559/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 5
+  },
+  "images/source/7608909221005921559/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 6
+  },
+  "images/source/7608909221005921559/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 7
+  },
+  "images/source/7608909221005921559/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 8
+  },
+  "images/source/7608909221005921559/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 9
+  },
+  "images/source/7608909221005921559/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 10
+  },
+  "images/source/7608909221005921559/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 11
+  },
+  "images/source/7608909221005921559/12.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 12
+  },
+  "images/source/7608909221005921559/13.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 13
+  },
+  "images/source/7608909221005921559/14.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7608909221005921559",
+   "slide": 14
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7608909221005921559/1.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      219,
+      442,
+      641,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      181,
+      962,
+      716,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      403,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      923,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start playing tennis at 28",
+    "b": "you’ll have played for 5 years by 33"
+   },
+   "hu": {
+    "a": "ha 28 évesen kezdesz teniszezni",
+    "b": "33 évesen már 5 éve játszol"
+   },
+   "sr": {
+    "a": "ako počneš da igraš tenis sa 28",
+    "b": "sa 33 ćeš igrati već 5 godina"
+   },
+   "it": {
+    "a": "se inizi a giocare a tennis a 28 anni",
+    "b": "a 33 avrai giocato per 5 anni"
+   },
+   "ro": {
+    "a": "dacă te apuci de tenis la 28 de ani",
+    "b": "la 33 vei juca deja de 5 ani"
+   },
+   "pt-BR": {
+    "a": "se você começar a jogar tênis aos 28",
+    "b": "aos 33 vai jogar há 5 anos"
+   },
+   "tr": {
+    "a": "28 yaşında tenise başlarsan",
+    "b": "33’ünde 5 yıldır oynuyor olacaksın"
+   },
+   "fond": "images/fond/7608909221005921559/1.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/2.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      97,
+      442,
+      887,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      225,
+      962,
+      639,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      403,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      923,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start reading one book a month at 24",
+    "b": "you’ll have read 72 books by 30"
+   },
+   "hu": {
+    "a": "ha 24 évesen havonta egy könyvet kezdesz olvasni",
+    "b": "30 évesen már 72 könyvet olvastál"
+   },
+   "sr": {
+    "a": "ako sa 24 počneš da čitaš jednu knjigu mesečno",
+    "b": "do 30. ćeš pročitati 72 knjige"
+   },
+   "it": {
+    "a": "se a 24 anni inizi a leggere un libro al mese",
+    "b": "a 30 avrai letto 72 libri"
+   },
+   "ro": {
+    "a": "dacă la 24 de ani începi să citești o carte pe lună",
+    "b": "la 30 vei fi citit 72 de cărți"
+   },
+   "pt-BR": {
+    "a": "se aos 24 você começar a ler um livro por mês",
+    "b": "aos 30 vai ter lido 72 livros"
+   },
+   "tr": {
+    "a": "24 yaşında ayda bir kitap okumaya başlarsan",
+    "b": "30’unda 72 kitap okumuş olacaksın"
+   },
+   "fond": "images/fond/7608909221005921559/2.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/3.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      170,
+      313,
+      740,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      167,
+      984,
+      803,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      274,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      945,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start building a business at 27",
+    "b": "you’ll have 10 years of experience at 37"
+   },
+   "hu": {
+    "a": "ha 27 évesen kezdesz vállalkozást építeni",
+    "b": "37 évesen 10 év tapasztalatod lesz"
+   },
+   "sr": {
+    "a": "ako sa 27 počneš da gradiš posao",
+    "b": "sa 37 ćeš imati 10 godina iskustva"
+   },
+   "it": {
+    "a": "se a 27 anni inizi a costruire un’attività",
+    "b": "a 37 avrai 10 anni di esperienza"
+   },
+   "ro": {
+    "a": "dacă la 27 de ani începi să construiești o afacere",
+    "b": "la 37 vei avea 10 ani de experiență"
+   },
+   "pt-BR": {
+    "a": "se aos 27 você começar a construir um negócio",
+    "b": "aos 37 vai ter 10 anos de experiência"
+   },
+   "tr": {
+    "a": "27 yaşında bir iş kurmaya başlarsan",
+    "b": "37’nde 10 yıllık deneyimin olacak"
+   },
+   "fond": "images/fond/7608909221005921559/3.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/4.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      278,
+      354,
+      525,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      128,
+      987,
+      820,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      315,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      948,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      480,
+      1150,
+      120,
+      120
+     ]
+    }
+   ],
+   "en": {
+    "a": "if you start learning about art at 25",
+    "b": "you’ll know 3,650 masterpieces by 35, one a day with an app like Artura"
+   },
+   "hu": {
+    "a": "ha 25 évesen kezdesz művészettel foglalkozni",
+    "b": "35 évesen 3650 remekművet ismersz, napi egyet egy olyan appal, mint az Artura"
+   },
+   "sr": {
+    "a": "ako sa 25 počneš da učiš o umetnosti",
+    "b": "do 35. ćeš znati 3.650 remek-dela, jedno dnevno uz aplikaciju kao što je Artura"
+   },
+   "it": {
+    "a": "se a 25 anni inizi a scoprire l’arte",
+    "b": "a 35 conoscerai 3.650 capolavori, uno al giorno con un’app come Artura"
+   },
+   "ro": {
+    "a": "dacă la 25 de ani începi să înveți despre artă",
+    "b": "la 35 vei cunoaște 3.650 de capodopere, câte una pe zi cu o aplicație ca Artura"
+   },
+   "pt-BR": {
+    "a": "se aos 25 você começar a aprender sobre arte",
+    "b": "aos 35 vai conhecer 3.650 obras-primas, uma por dia com um app como o Artura"
+   },
+   "tr": {
+    "a": "25 yaşında sanatı öğrenmeye başlarsan",
+    "b": "35’inde 3.650 başyapıt tanıyacaksın, Artura gibi bir uygulamayla günde bir tane"
+   },
+   "fond": "images/fond/7608909221005921559/4.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/5.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      218,
+      321,
+      644,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      194,
+      1022,
+      691,
+      79
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      282,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      990,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start lifting weights at 40",
+    "b": "you’ll be stronger at 50 than at 35"
+   },
+   "hu": {
+    "a": "ha 40 évesen kezdesz súlyzózni",
+    "b": "50 évesen erősebb leszel, mint 35 évesen"
+   },
+   "sr": {
+    "a": "ako sa 40 počneš da dižeš tegove",
+    "b": "sa 50 ćeš biti jača nego sa 35"
+   },
+   "it": {
+    "a": "se a 40 anni inizi a sollevare pesi",
+    "b": "a 50 sarai più forte che a 35"
+   },
+   "ro": {
+    "a": "dacă la 40 de ani te apuci de ridicat greutăți",
+    "b": "la 50 vei fi mai puternică decât la 35"
+   },
+   "pt-BR": {
+    "a": "se aos 40 você começar a fazer musculação",
+    "b": "aos 50 vai estar mais forte do que aos 35"
+   },
+   "tr": {
+    "a": "40 yaşında ağırlık kaldırmaya başlarsan",
+    "b": "50’nde 35’indekinden daha güçlü olacaksın"
+   },
+   "fond": "images/fond/7608909221005921559/5.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/6.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      241,
+      343,
+      599,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      132,
+      950,
+      814,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      304,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      911,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start horse riding at 32",
+    "b": "you could be confidently cantering by 35"
+   },
+   "hu": {
+    "a": "ha 32 évesen kezdesz lovagolni",
+    "b": "35 évesen magabiztosan vágtázhatsz"
+   },
+   "sr": {
+    "a": "ako sa 32 počneš da jašeš",
+    "b": "do 35. ćeš sigurno jahati u galopu"
+   },
+   "it": {
+    "a": "se a 32 anni inizi ad andare a cavallo",
+    "b": "a 35 potrai galoppare con sicurezza"
+   },
+   "ro": {
+    "a": "dacă la 32 de ani te apuci de călărie",
+    "b": "la 35 vei putea galopa cu încredere"
+   },
+   "pt-BR": {
+    "a": "se aos 32 você começar a andar a cavalo",
+    "b": "aos 35 vai galopar com confiança"
+   },
+   "tr": {
+    "a": "32 yaşında ata binmeye başlarsan",
+    "b": "35’inde güvenle dörtnala gidebileceksin"
+   },
+   "fond": "images/fond/7608909221005921559/6.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/7.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      266,
+      389,
+      585,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      212,
+      908,
+      696,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      350,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      869,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start networking at 31",
+    "b": "you’ll have a powerful circle by 40"
+   },
+   "hu": {
+    "a": "ha 31 évesen kezdesz kapcsolatokat építeni",
+    "b": "40 évesen erős kapcsolati hálód lesz"
+   },
+   "sr": {
+    "a": "ako sa 31 počneš da gradiš kontakte",
+    "b": "do 40. ćeš imati moćan krug ljudi"
+   },
+   "it": {
+    "a": "se a 31 anni inizi a fare networking",
+    "b": "a 40 avrai una cerchia potente"
+   },
+   "ro": {
+    "a": "dacă la 31 de ani începi să-ți faci relații",
+    "b": "la 40 vei avea un cerc puternic"
+   },
+   "pt-BR": {
+    "a": "se aos 31 você começar a fazer networking",
+    "b": "aos 40 vai ter um círculo poderoso"
+   },
+   "tr": {
+    "a": "31 yaşında çevre edinmeye başlarsan",
+    "b": "40’ında güçlü bir çevren olacak"
+   },
+   "fond": "images/fond/7608909221005921559/7.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/8.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      165,
+      432,
+      752,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      67,
+      962,
+      944,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      393,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      923,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start learning a language at 30",
+    "b": "you’ll be conversational by 32 and fluent by 35"
+   },
+   "hu": {
+    "a": "ha 30 évesen kezdesz nyelvet tanulni",
+    "b": "32 évesen már beszélgetsz, 35 évesen folyékonyan beszélsz"
+   },
+   "sr": {
+    "a": "ako sa 30 počneš da učiš jezik",
+    "b": "sa 32 ćeš ga govoriti, a sa 35 tečno"
+   },
+   "it": {
+    "a": "se a 30 anni inizi a imparare una lingua",
+    "b": "a 32 la parlerai e a 35 sarai fluente"
+   },
+   "ro": {
+    "a": "dacă la 30 de ani începi să înveți o limbă",
+    "b": "la 32 o vei vorbi, iar la 35 fluent"
+   },
+   "pt-BR": {
+    "a": "se aos 30 você começar a aprender um idioma",
+    "b": "aos 32 vai conversar e aos 35 vai ser fluente"
+   },
+   "tr": {
+    "a": "30 yaşında bir dil öğrenmeye başlarsan",
+    "b": "32’nde konuşabilecek, 35’inde akıcı olacaksın"
+   },
+   "fond": "images/fond/7608909221005921559/8.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/9.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      203,
+      404,
+      674,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      207,
+      956,
+      695,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      365,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      917,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start posting content at 29",
+    "b": "you can have 100k followers by 31"
+   },
+   "hu": {
+    "a": "ha 29 évesen kezdesz tartalmat posztolni",
+    "b": "31 évesen 100 ezer követőd lehet"
+   },
+   "sr": {
+    "a": "ako sa 29 počneš da objavljuješ sadržaj",
+    "b": "do 31. možeš imati 100 hiljada pratilaca"
+   },
+   "it": {
+    "a": "se a 29 anni inizi a pubblicare contenuti",
+    "b": "a 31 potresti avere 100k follower"
+   },
+   "ro": {
+    "a": "dacă la 29 de ani începi să postezi conținut",
+    "b": "la 31 poți avea 100k de urmăritori"
+   },
+   "pt-BR": {
+    "a": "se aos 29 você começar a postar conteúdo",
+    "b": "aos 31 pode ter 100 mil seguidores"
+   },
+   "tr": {
+    "a": "29 yaşında içerik paylaşmaya başlarsan",
+    "b": "31’inde 100 bin takipçin olabilir"
+   },
+   "fond": "images/fond/7608909221005921559/9.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/10.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      80,
+      442,
+      920,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      93,
+      930,
+      893,
+      120
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      403,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      919,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start hosting small dinner parties at 29",
+    "b": "by 39, you’ll be the friend with the beautiful table and the interesting conversations"
+   },
+   "hu": {
+    "a": "ha 29 évesen kezdesz kis vacsorákat rendezni",
+    "b": "39 évesen te leszel a barátnő a gyönyörű asztallal és az érdekes beszélgetésekkel"
+   },
+   "sr": {
+    "a": "ako sa 29 počneš da organizuješ male večere",
+    "b": "sa 39 ćeš biti ona drugarica sa lepim stolom i zanimljivim razgovorima"
+   },
+   "it": {
+    "a": "se a 29 anni inizi a organizzare piccole cene",
+    "b": "a 39 sarai l’amica con la tavola più bella e le conversazioni più interessanti"
+   },
+   "ro": {
+    "a": "dacă la 29 de ani începi să organizezi cine mici",
+    "b": "la 39 vei fi prietena cu masa frumoasă și conversațiile interesante"
+   },
+   "pt-BR": {
+    "a": "se aos 29 você começar a receber para jantares",
+    "b": "aos 39 vai ser a amiga da mesa linda e das conversas interessantes"
+   },
+   "tr": {
+    "a": "29 yaşında küçük akşam yemekleri vermeye başlarsan",
+    "b": "39’unda güzel sofrası ve ilginç sohbetleriyle bilinen arkadaş sen olacaksın"
+   },
+   "fond": "images/fond/7608909221005921559/10.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/11.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      303,
+      449,
+      470,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      245,
+      933,
+      587,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      410,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      894,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start ballet at 31",
+    "b": "you’ll move with grace by 36"
+   },
+   "hu": {
+    "a": "ha 31 évesen kezdesz balettozni",
+    "b": "36 évesen kecsesen fogsz mozogni"
+   },
+   "sr": {
+    "a": "ako sa 31 počneš balet",
+    "b": "do 36. ćeš se kretati graciozno"
+   },
+   "it": {
+    "a": "se a 31 anni inizi danza classica",
+    "b": "a 36 ti muoverai con grazia"
+   },
+   "ro": {
+    "a": "dacă te apuci de balet la 31 de ani",
+    "b": "la 36 te vei mișca grațios"
+   },
+   "pt-BR": {
+    "a": "se você começar balé aos 31",
+    "b": "aos 36 vai se mover com graça"
+   },
+   "tr": {
+    "a": "31 yaşında baleye başlarsan",
+    "b": "36’nda zarafetle hareket edeceksin"
+   },
+   "fond": "images/fond/7608909221005921559/11.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/12.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      246,
+      308,
+      548,
+      71
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      150,
+      981,
+      768,
+      122
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      272,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      971,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start pottery at 33",
+    "b": "you’ll have shelves full of handmade pieces by 40"
+   },
+   "hu": {
+    "a": "ha 33 évesen kezdesz fazekaskodni",
+    "b": "40 évesen polcokat töltenek meg a saját kézzel készült darabjaid"
+   },
+   "sr": {
+    "a": "ako sa 33 počneš sa grnčarstvom",
+    "b": "do 40. ćeš imati police pune ručno pravljenih komada"
+   },
+   "it": {
+    "a": "se a 33 anni inizi con la ceramica",
+    "b": "a 40 avrai mensole piene di pezzi fatti a mano"
+   },
+   "ro": {
+    "a": "dacă te apuci de olărit la 33 de ani",
+    "b": "la 40 vei avea rafturi pline de piese făcute de mână"
+   },
+   "pt-BR": {
+    "a": "se você começar cerâmica aos 33",
+    "b": "aos 40 vai ter prateleiras cheias de peças feitas à mão"
+   },
+   "tr": {
+    "a": "33 yaşında seramiğe başlarsan",
+    "b": "40’ında raflarını el yapımı parçalar dolduracak"
+   },
+   "fond": "images/fond/7608909221005921559/12.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/13.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      217,
+      356,
+      646,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      158,
+      959,
+      736,
+      64
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      317,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      920,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "if you start learning chess at 28",
+    "b": "you’ll think more strategically by 33"
+   },
+   "hu": {
+    "a": "ha 28 évesen kezdesz sakkozni",
+    "b": "33 évesen stratégiaibban fogsz gondolkodni"
+   },
+   "sr": {
+    "a": "ako sa 28 počneš da učiš šah",
+    "b": "do 33. ćeš razmišljati strateškije"
+   },
+   "it": {
+    "a": "se a 28 anni inizi a imparare gli scacchi",
+    "b": "a 33 penserai in modo più strategico"
+   },
+   "ro": {
+    "a": "dacă la 28 de ani începi să înveți șah",
+    "b": "la 33 vei gândi mai strategic"
+   },
+   "pt-BR": {
+    "a": "se aos 28 você começar a aprender xadrez",
+    "b": "aos 33 vai pensar de forma mais estratégica"
+   },
+   "tr": {
+    "a": "28 yaşında satranç öğrenmeye başlarsan",
+    "b": "33’ünde daha stratejik düşüneceksin"
+   },
+   "fond": "images/fond/7608909221005921559/13.jpg"
+  },
+  {
+   "image": "images/source/7608909221005921559/14.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      308,
+      442,
+      462,
+      64
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      121,
+      930,
+      796,
+      119
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      403,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      918,
+      1000,
+      140
+     ],
+     "taille": 39.6,
+     "pas": 1.36,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "a": "time will pass anyway",
+    "b": "you have to decide if you want to grow with it or stay the same"
+   },
+   "hu": {
+    "a": "az idő úgyis eltelik",
+    "b": "neked kell eldöntened, hogy fejlődsz vele, vagy ugyanaz maradsz"
+   },
+   "sr": {
+    "a": "vreme će svakako proći",
+    "b": "ti odlučuješ da li ćeš rasti s njim ili ostati ista"
+   },
+   "it": {
+    "a": "il tempo passerà comunque",
+    "b": "devi decidere se crescere con lui o restare la stessa"
+   },
+   "ro": {
+    "a": "timpul oricum va trece",
+    "b": "tu decizi dacă crești odată cu el sau rămâi la fel"
+   },
+   "pt-BR": {
+    "a": "o tempo vai passar de qualquer jeito",
+    "b": "você decide se cresce com ele ou continua a mesma"
+   },
+   "tr": {
+    "a": "zaman nasılsa geçecek",
+    "b": "onunla birlikte büyümeye mi yoksa aynı kalmaya mı karar vermek sana kalmış"
+   },
+   "fond": "images/fond/7608909221005921559/14.jpg"
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import { messageErreur, type serviceClient } from "./supabase.ts";
 import { corpsModele, corpsTexte, coutEstime, e164, fenetreOuverte, GRAPH, numeroAutorise, paysDuNumero } from "./whatsapp.ts";
 import { avecPiedWhatsApp, banniereActive } from "./whatsapp_relances.ts";
 import { choisirLangueEnvoi, cleModeleLangue, langueMeta } from "./whatsapp_traductions.ts";
+import { choisirVersionEnvoi, versionsUtility } from "./whatsapp_relances_utility.ts";
 import { ERREURS_WHATSAPP_DEFINITIVES, erreurWhatsAppDefinitive } from "./garde_relances.ts";
 
 type Db = ReturnType<typeof serviceClient>;
@@ -91,6 +92,11 @@ export interface EnvoiWhatsApp {
   sauterSiInjoignable?: boolean;
   /** 04/12 : texte libre envoyé en réponse à ce message (wamid cité), dans le même fil. */
   repondreA?: string | null;
+  /**
+   * 08/12 : pas de nouvel essai en anglais sur l'erreur 132005 (relance Mellow : la ligne {{2}} est déjà traduite, un
+   * corps anglais avec une ligne traduite serait illisible). Absent : comme avant.
+   */
+  sansRepliAnglais?: boolean;
 }
 
 /**
@@ -141,14 +147,38 @@ export async function langueModeleEnvoi(db: Db, nom: string, langueCible: string
 }
 
 /**
+ * 10/12 : le modèle, la langue et les variables d'un envoi qui a une version UTILITY (choisirVersionEnvoi), lus sur
+ * les modèles APPROVED de whatsapp_modeles ; null : pas de version UTILITY pour ce modèle (rien n'est lu).
+ */
+export async function versionUtilityEnvoi(
+  db: Db, modele: { nom: string; variables: string[] }, langueCible: string | null | undefined,
+): Promise<{ nom: string; langue: string; variables: string[] } | null> {
+  const us = versionsUtility(modele.nom, modele.variables);
+  if (!us.length) return null;
+  const l = langueMeta(langueCible);
+  const { data, error } = await db.from("whatsapp_modeles").select("nom, langue, categorie")
+    .in("nom", [modele.nom, ...us.map((u) => u.nom)]).in("langue", [...new Set([l, "en"])]).eq("statut", "APPROVED");
+  if (error) return null;
+  // Une version _u ne compte que si Meta l'a gardée en UTILITY (10/12 : warmup_start_u classé MARKETING).
+  const approuves = new Set(((data ?? []) as { nom: string; langue: string; categorie: string | null }[])
+    .filter((m) => m.nom === modele.nom || String(m.categorie ?? "").toUpperCase() === "UTILITY")
+    .map((m) => cleModeleLangue(m.nom, m.langue)));
+  return choisirVersionEnvoi(modele, l, approuves);
+}
+
+/**
  * Un envoi WhatsApp. En mode test, seuls les numéros autorisés reçoivent (les autres : « bloque », rien ne part).
  * Un texte libre n'est possible que dans la fenêtre de 24 h (dernier message reçu du numéro).
  */
 export async function envoyerWhatsApp(db: Db, envoi: EnvoiWhatsApp): Promise<{ ok: boolean; id?: string; wamid?: string; statut: string; erreur?: string }> {
   const numero = e164(envoi.e164);
   if (!numero) return { ok: false, statut: "bloque", erreur: "numéro invalide" };
-  // 25/11 : la langue du posteur si le modèle y est APPROVED, sinon l'anglais.
-  const o: EnvoiWhatsApp = envoi.modele && envoi.langueCible
+  // 10/12 : la version UTILITY (_u) de warmup_start, warmup_reminder et start_posting_today quand elle est APPROVED
+  // (whatsapp_relances_utility.ts) ; sinon (25/11) la langue du posteur si le modèle y est APPROVED, sinon l'anglais.
+  const utility = envoi.modele && envoi.motif !== "test_modeles" ? await versionUtilityEnvoi(db, envoi.modele, envoi.langueCible ?? envoi.modele.langue) : null;
+  const o: EnvoiWhatsApp = utility
+    ? { ...envoi, modele: utility }
+    : envoi.modele && envoi.langueCible
     ? { ...envoi, modele: { ...envoi.modele, langue: await langueModeleEnvoi(db, envoi.modele.nom, envoi.langueCible) } }
     : envoi;
   const type = o.modele ? "modele" : "texte";
@@ -187,7 +217,7 @@ export async function envoyerWhatsApp(db: Db, envoi: EnvoiWhatsApp): Promise<{ o
   let r = await graph(`${phoneId}/messages`, { method: "POST", body: corps });
   // 30/11 : Meta refuse la version traduite quand le texte rempli dépasse sa limite (132005) : le même modèle part
   // en anglais, sur la même ligne (même clé, compté une seule fois), et la langue notée devient l'anglais.
-  if (o.modele && repliAnglais(o.modele.langue, r.ok, r.erreur)) {
+  if (o.modele && !o.sansRepliAnglais && repliAnglais(o.modele.langue, r.ok, r.erreur)) {
     r = await graph(`${phoneId}/messages`, { method: "POST", body: corpsModele(numero, o.modele.nom, "en", o.modele.variables) });
     await db.from("whatsapp_envois").update({ langue: "en" }).eq("id", id);
   }

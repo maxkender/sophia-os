@@ -57,6 +57,13 @@ if (sophia[0] <= 1 || sophia[0] >= post.slides.length - 2) throw new Error(`${id
 if (post.slides.length < 6 || post.slides.length > 9) throw new Error(`${id} : 6 à 9 slides (trouvé ${post.slides.length})`);
 // Les éléments sont numérotés dans l'ordre : « 1. … », « 2. … ».
 for (const l of langues) {
+  // Les listes de 50 (mise « liste ») sont numérotées dans leurs points, pas la slide Sophia.
+  if (post.slides.some((s) => s.type === "liste")) {
+    const nums = post.slides.filter((s) => s.type === "liste").flatMap((s) => ((s[l] as { points?: { t: string }[] } | undefined)?.points ?? []).map((p) => p.t));
+    const malL = nums.filter((t, i) => !t.startsWith(`${i + 1}. `));
+    if (malL.length) throw new Error(`${id} (${l}) : les points des listes sont numérotés de 1 à ${nums.length} (à revoir : ${malL.join(" | ")})`);
+    continue;
+  }
   const titres = post.slides.filter((s) => s.type === "element" || s.type === "sophia").map((s) => (s[l] as { titre?: string } | undefined)?.titre ?? "");
   const mal = titres.filter((t, i) => !t.startsWith(`${i + 1}. `));
   if (mal.length) throw new Error(`${id} (${l}) : les éléments sont numérotés « 1. … », « 2. … » (à revoir : ${mal.join(" | ")})`);

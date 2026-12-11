@@ -1,0 +1,636 @@
+{
+ "id": "cg-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
+  "vues": 4880,
+  "publie_le": "2026-04-06",
+  "accroche": "hobbies for mysterious women"
+ },
+ "titre": {
+  "en": "hobbies for mysterious women",
+  "hu": "hobbik titokzatos nőknek",
+  "sr": "hobiji za misteriozne žene",
+  "it": "hobby per donne misteriose",
+  "ro": "hobby-uri pentru femei misterioase",
+  "pt-BR": "hobbies para mulheres misteriosas",
+  "tr": "gizemli kadınlar için hobiler"
+ },
+ "legendes": {
+  "en": "hobbies for the quietly intriguing 🖤\n\n#itgirl #mysterious #hobbies #darkacademia #richgirl",
+  "hu": "hobbik a csendesen titokzatosaknak 🖤\n\n#itgirl #hobbik #darkacademia #önfejlesztés #kultúra",
+  "sr": "hobiji za tiho misteriozne 🖤\n\n#itgirl #hobiji #darkacademia #samorazvoj #kultura",
+  "it": "hobby per chi è misteriosa in silenzio 🖤\n\n#itgirl #hobby #darkacademia #crescitapersonale #cultura",
+  "ro": "hobby-uri pentru cele discret misterioase 🖤\n\n#itgirl #hobby #darkacademia #dezvoltarepersonala #cultura",
+  "pt-BR": "hobbies para as discretamente misteriosas 🖤\n\n#itgirl #hobbies #darkacademia #autoconhecimento #cultura",
+  "tr": "sessizce gizemli olanlar için hobiler 🖤\n\n#itgirl #hobiler #darkacademia #kişiselgelişim #kültür"
+ },
+ "musique": {
+  "titre": "Cinnamon Girl",
+  "url": "https://www.tiktok.com/music/Cinnamon-Girl-6750949092106438658"
+ },
+ "notes": "Remake d'un post à 4,9 k vues (post à refaire depuis 1016 : 3 k ou plus ; refusé en full test le 06/12, livré le 09/12). Son post « hobbies for mysterious women » (6/04, 4,9 k vues, 5 slides : la couverture et quatre grilles de quatre photos légendées) refait SANS IA : ses photos au pixel près (images/source/7625710184270269718), son titre (Playfair Display), ses légendes (Open Sans Bold) et ses catégories (Open Sans Bold Italic, ajoutée à l'atelier : Fontsource 5.0.28, OFL) effacées par retouche et réécrites dans les 7 langues. Slide 3 (au milieu) : sa légende « studying art history » devient le conseil Artura (« studying art history with an app like Artura »), le LOGO d'Artura posé dessous ; jamais une capture. Slide 4 : l'écran du téléphone (une appli de poker) et l'étiquette d'une bouteille de vin (une marque) pixellisés.",
+ "images": {
+  "images/source/7625710184270269718/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
+   "slide": 1
+  },
+  "images/source/7625710184270269718/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
+   "slide": 2
+  },
+  "images/source/7625710184270269718/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
+   "slide": 3
+  },
+  "images/source/7625710184270269718/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
+   "slide": 4
+  },
+  "images/source/7625710184270269718/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7625710184270269718/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      130,
+      595,
+      850,
+      215
+     ],
+     "taille": 93,
+     "pas": 0.98,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "t": "hobbies for\nmysterious women"
+   },
+   "hu": {
+    "t": "hobbik titokzatos\nnőknek"
+   },
+   "sr": {
+    "t": "hobiji za\nmisteriozne žene"
+   },
+   "it": {
+    "t": "hobby per donne\nmisteriose"
+   },
+   "ro": {
+    "t": "hobby-uri pentru\nfemei misterioase"
+   },
+   "pt-BR": {
+    "t": "hobbies para mulheres\nmisteriosas"
+   },
+   "tr": {
+    "t": "gizemli kadınlar\niçin hobiler"
+   },
+   "fond": "images/fond/7625710184270269718/1.jpg"
+  },
+  {
+   "image": "images/source/7625710184270269718/2.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      40,
+      415,
+      470,
+      90
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      560,
+      395,
+      480,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      60,
+      1080,
+      440,
+      95
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      560,
+      1080,
+      480,
+      95
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      300,
+      630,
+      510,
+      85
+     ],
+     "taille": 52,
+     "pas": 1.2,
+     "largeur": 720,
+     "seuil": 238
+    }
+   ],
+   "en": {
+    "tl": "learning about wine",
+    "tr": "attending classical concerts",
+    "bl": "long solo walks",
+    "br": "watching theatre",
+    "cat": "cultural hobbies"
+   },
+   "hu": {
+    "tl": "ismerkedés a borokkal",
+    "tr": "klasszikus koncertek",
+    "bl": "hosszú, magányos séták",
+    "br": "színházba járás",
+    "cat": "kulturális hobbik"
+   },
+   "sr": {
+    "tl": "učenje o vinu",
+    "tr": "koncerti klasične muzike",
+    "bl": "duge šetnje u samoći",
+    "br": "odlazak u pozorište",
+    "cat": "kulturni hobiji"
+   },
+   "it": {
+    "tl": "scoprire il vino",
+    "tr": "concerti di musica classica",
+    "bl": "lunghe passeggiate da sola",
+    "br": "andare a teatro",
+    "cat": "hobby culturali"
+   },
+   "ro": {
+    "tl": "să înveți despre vin",
+    "tr": "concerte de muzică clasică",
+    "bl": "plimbări lungi de una singură",
+    "br": "mersul la teatru",
+    "cat": "hobby-uri culturale"
+   },
+   "pt-BR": {
+    "tl": "aprender sobre vinho",
+    "tr": "concertos de música clássica",
+    "bl": "longas caminhadas sozinha",
+    "br": "ir ao teatro",
+    "cat": "hobbies culturais"
+   },
+   "tr": {
+    "tl": "şarabı tanımak",
+    "tr": "klasik müzik konserleri",
+    "bl": "uzun yalnız yürüyüşler",
+    "br": "tiyatroya gitmek",
+    "cat": "kültürel hobiler"
+   },
+   "fond": "images/fond/7625710184270269718/2.jpg"
+  },
+  {
+   "image": "images/source/7625710184270269718/3.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      40,
+      385,
+      470,
+      195
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      580,
+      415,
+      460,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      74,
+      995,
+      446,
+      165
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      580,
+      1000,
+      460,
+      150
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      270,
+      628,
+      560,
+      85
+     ],
+     "taille": 52,
+     "pas": 1.2,
+     "largeur": 720,
+     "seuil": 238
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      225,
+      1185,
+      90,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "tl": "reading philosophy or classical literature",
+    "tr": "learning a new language quietly",
+    "bl": "studying art history with an app like Artura",
+    "br": "writing poetry or essays",
+    "cat": "intellectual hobbies"
+   },
+   "hu": {
+    "tl": "filozófia vagy klasszikus irodalom olvasása",
+    "tr": "csendes nyelvtanulás",
+    "bl": "művészettörténet egy olyan appal, mint az Artura",
+    "br": "vers- vagy esszéírás",
+    "cat": "intellektuális hobbik"
+   },
+   "sr": {
+    "tl": "čitanje filozofije ili klasične književnosti",
+    "tr": "tiho učenje novog jezika",
+    "bl": "istorija umetnosti uz aplikaciju kao što je Artura",
+    "br": "pisanje poezije ili eseja",
+    "cat": "intelektualni hobiji"
+   },
+   "it": {
+    "tl": "leggere filosofia o letteratura classica",
+    "tr": "imparare una lingua in silenzio",
+    "bl": "studiare storia dell’arte con un’app come Artura",
+    "br": "scrivere poesie o saggi",
+    "cat": "hobby intellettuali"
+   },
+   "ro": {
+    "tl": "filozofie sau literatură clasică",
+    "tr": "o limbă nouă, învățată în liniște",
+    "bl": "istoria artei cu o aplicație ca Artura",
+    "br": "poezie sau eseuri",
+    "cat": "hobby-uri intelectuale"
+   },
+   "pt-BR": {
+    "tl": "ler filosofia ou literatura clássica",
+    "tr": "aprender um idioma em silêncio",
+    "bl": "estudar história da arte com um app como o Artura",
+    "br": "escrever poesia ou ensaios",
+    "cat": "hobbies intelectuais"
+   },
+   "tr": {
+    "tl": "felsefe ya da klasik edebiyat okumak",
+    "tr": "sessizce yeni bir dil öğrenmek",
+    "bl": "Artura gibi bir uygulamayla sanat tarihi çalışmak",
+    "br": "şiir ya da deneme yazmak",
+    "cat": "entelektüel hobiler"
+   },
+   "fond": "images/fond/7625710184270269718/3.jpg"
+  },
+  {
+   "image": "images/source/7625710184270269718/4.jpg",
+   "zones": [
+    {
+     "id": "poker",
+     "type": "flou",
+     "box": [
+      600,
+      290,
+      150,
+      180
+     ]
+    },
+    {
+     "id": "vin",
+     "type": "flou",
+     "box": [
+      175,
+      880,
+      70,
+      80
+     ]
+    },
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      90,
+      440,
+      370,
+      95
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      600,
+      440,
+      450,
+      145
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      100,
+      1048,
+      410,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      620,
+      1055,
+      360,
+      90
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      290,
+      628,
+      530,
+      90
+     ],
+     "taille": 52,
+     "pas": 1.2,
+     "largeur": 720,
+     "seuil": 238
+    }
+   ],
+   "en": {
+    "tl": "playing chess",
+    "tr": "learning poker strategy",
+    "bl": "solving logic puzzles",
+    "br": "debate clubs",
+    "cat": "strategic hobbies"
+   },
+   "hu": {
+    "tl": "sakkozás",
+    "tr": "pókerstratégia tanulása",
+    "bl": "logikai feladványok",
+    "br": "vitaklubok",
+    "cat": "stratégiai hobbik"
+   },
+   "sr": {
+    "tl": "igranje šaha",
+    "tr": "učenje pokerske strategije",
+    "bl": "rešavanje logičkih zagonetki",
+    "br": "debatni klubovi",
+    "cat": "strateški hobiji"
+   },
+   "it": {
+    "tl": "giocare a scacchi",
+    "tr": "imparare la strategia del poker",
+    "bl": "risolvere enigmi logici",
+    "br": "club di dibattito",
+    "cat": "hobby strategici"
+   },
+   "ro": {
+    "tl": "jocul de șah",
+    "tr": "strategia de poker",
+    "bl": "enigme de logică",
+    "br": "cluburi de dezbateri",
+    "cat": "hobby-uri strategice"
+   },
+   "pt-BR": {
+    "tl": "jogar xadrez",
+    "tr": "aprender estratégia de pôquer",
+    "bl": "resolver enigmas de lógica",
+    "br": "clubes de debate",
+    "cat": "hobbies estratégicos"
+   },
+   "tr": {
+    "tl": "satranç oynamak",
+    "tr": "poker stratejisi öğrenmek",
+    "bl": "mantık bulmacaları çözmek",
+    "br": "münazara kulüpleri",
+    "cat": "stratejik hobiler"
+   },
+   "fond": "images/fond/7625710184270269718/4.jpg"
+  },
+  {
+   "image": "images/source/7625710184270269718/5.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      60,
+      288,
+      430,
+      145
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      650,
+      295,
+      320,
+      95
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      60,
+      1048,
+      430,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      580,
+      1055,
+      410,
+      95
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400,
+     "seuil": 238
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      300,
+      628,
+      500,
+      90
+     ],
+     "taille": 52,
+     "pas": 1.2,
+     "largeur": 720,
+     "seuil": 238
+    }
+   ],
+   "en": {
+    "tl": "visiting museums alone",
+    "tr": "stargazing",
+    "bl": "people watching in cafes",
+    "br": "long solo walks",
+    "cat": "solitary hobbies"
+   },
+   "hu": {
+    "tl": "egyedül múzeumba járni",
+    "tr": "csillagnézés",
+    "bl": "emberfigyelés kávézókban",
+    "br": "hosszú, magányos séták",
+    "cat": "magányos hobbik"
+   },
+   "sr": {
+    "tl": "muzeji u samoći",
+    "tr": "posmatranje zvezda",
+    "bl": "posmatranje ljudi u kafićima",
+    "br": "duge šetnje u samoći",
+    "cat": "hobiji u samoći"
+   },
+   "it": {
+    "tl": "visitare musei da sola",
+    "tr": "guardare le stelle",
+    "bl": "osservare la gente nei caffè",
+    "br": "lunghe passeggiate da sola",
+    "cat": "hobby solitari"
+   },
+   "ro": {
+    "tl": "muzee vizitate de una singură",
+    "tr": "privitul stelelor",
+    "bl": "oameni priviți din cafenele",
+    "br": "plimbări lungi de una singură",
+    "cat": "hobby-uri solitare"
+   },
+   "pt-BR": {
+    "tl": "visitar museus sozinha",
+    "tr": "observar as estrelas",
+    "bl": "observar pessoas em cafés",
+    "br": "longas caminhadas sozinha",
+    "cat": "hobbies solitários"
+   },
+   "tr": {
+    "tl": "müzeleri tek başına gezmek",
+    "tr": "yıldızları izlemek",
+    "bl": "kafelerde insanları izlemek",
+    "br": "uzun yalnız yürüyüşler",
+    "cat": "yalnız hobiler"
+   },
+   "fond": "images/fond/7625710184270269718/5.jpg"
+  }
+ ]
+}

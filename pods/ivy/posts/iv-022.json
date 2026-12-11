@@ -1,0 +1,514 @@
+{
+ "id": "iv-022",
+ "theme": "amarillo",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7688908110521502982",
+  "vues": 927600,
+  "publie_le": "2026-09-24",
+  "accroche": "3 Hobbies que te harán más interesante"
+ },
+ "titre": {
+  "es": "3 Hobbies para hacer con tus amigas",
+  "en": "3 Hobbies to do with your friends",
+  "sr": "3 hobija za tebe i drugarice",
+  "hu": "3 hobbi, amit a barátnőiddel csinálhatsz",
+  "it": "3 hobby da fare con le amiche",
+  "ro": "3 hobby-uri de făcut cu prietenele",
+  "de": "3 Hobbys für dich und deine Freundinnen"
+ },
+ "legendes": {
+  "es": "Planes con tus amigas que no son mirar el móvil juntas 💛📚 #hobbies #amigas #planes #aprender #fyp",
+  "en": "Plans with your friends that aren't scrolling together 💛📚 #hobbies #friends #plans #learning #fyp",
+  "sr": "Planovi sa drugaricama koji nisu skrolovanje 💛📚 #hobiji #drugarice #planovi #učenje #fyp",
+  "hu": "Programok a barátnőiddel, amik nem közös görgetés 💛📚 #hobbi #barátnők #programok #tanulás #fyp",
+  "it": "Piani con le amiche che non sono scrollare insieme 💛📚 #hobby #amiche #idee #imparare #fyp",
+  "ro": "Planuri cu prietenele care nu înseamnă scroll împreună 💛📚 #hobby #prietene #planuri #invatare #fyp",
+  "de": "Pläne mit Freundinnen, die nicht gemeinsames Scrollen sind 💛📚 #hobbys #freundinnen #pläne #lernen #fyp"
+ },
+ "musique": {
+  "titre": "Stray.wav",
+  "url": "https://www.tiktok.com/music/Stray.wav-7446781768647247873"
+ },
+ "notes": "Full test : accroche neuve « 3 Hobbies para hacer con tus amigas », au format amarillo de sa famille « 3 Hobbies… ». Hobbies à nous (club de lecture, l’art à plusieurs, la danse), jamais les siens. Artura au point 2, logo au rendu. Fait : Irises de Van Gogh (Met 436528) a été peint en mai 1890 à Saint-Rémy, peu avant son départ de l’asile (notice du Met). 7 langues traduites à la main (8/12). Images : Book cover (Met 198007), The Dance Class de Degas (Met 438817, 1874).",
+ "oeuvres": {
+  "images/oeuvres/iris.jpg": {
+   "musee": "The Met",
+   "id": "436528",
+   "titre": "Irises",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436528"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/oeuvres/classe-danse.jpg": {
+   "musee": "The Met",
+   "id": "438817",
+   "titre": "The Dance Class",
+   "artiste": "Edgar Degas",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/438817"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "para hacer",
+     "con tus",
+     "{amigas}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "to do with",
+     "your",
+     "{friends}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija",
+     "za tebe i",
+     "{drugarice}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi, amit a",
+     "{barátnőiddel}",
+     "csinálhatsz"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby da",
+     "{fare}",
+     "con le",
+     "{amiche}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri",
+     "de {făcut}",
+     "cu",
+     "{prietenele}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys für",
+     "dich und deine",
+     "{Freundinnen}"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 750,
+     "y": 1010,
+     "l": 280,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 960,
+     "y": 80,
+     "taille": 0.55
+    }
+   ],
+   "largeur": {
+    "liste": 560
+   },
+   "es": {
+    "surtitre": "Organiza",
+    "titre": "Un club de lectura",
+    "texte": "¿Y si cada mes leyerais **el mismo libro** y lo comentarais con un café?",
+    "liste_titre": "Empieza con",
+    "liste": [
+     "Un libro corto",
+     "Una fecha al mes",
+     "Tres preguntas",
+     "Un café o un té"
+    ]
+   },
+   "en": {
+    "surtitre": "Start",
+    "titre": "A book club",
+    "texte": "What if every month you all read **the same book** and talked about it over coffee?",
+    "liste_titre": "Start with",
+    "liste": [
+     "A short book",
+     "One date a month",
+     "Three questions",
+     "Coffee or tea"
+    ]
+   },
+   "sr": {
+    "surtitre": "Osnujte",
+    "titre": "Klub čitalaca",
+    "texte": "Šta ako biste svakog meseca čitale **istu knjigu** i pričale o njoj uz kafu?",
+    "liste_titre": "Za početak",
+    "liste": [
+     "Kratka knjiga",
+     "Jedan datum mesečno",
+     "Tri pitanja",
+     "Kafa ili čaj"
+    ]
+   },
+   "hu": {
+    "surtitre": "Indítsatok",
+    "titre": "Olvasóklubot",
+    "texte": "Mi lenne, ha minden hónapban **ugyanazt a könyvet** olvasnátok, és kávé mellett megbeszélnétek?",
+    "liste_titre": "Kezdjétek ezzel",
+    "liste": [
+     "Egy rövid könyv",
+     "Havi egy alkalom",
+     "Három kérdés",
+     "Kávé vagy tea"
+    ]
+   },
+   "it": {
+    "surtitre": "Create",
+    "titre": "Un club del libro",
+    "texte": "E se ogni mese leggeste **lo stesso libro** e ne parlaste davanti a un caffè?",
+    "liste_titre": "Iniziate con",
+    "liste": [
+     "Un libro breve",
+     "Una data al mese",
+     "Tre domande",
+     "Un caffè o un tè"
+    ]
+   },
+   "ro": {
+    "surtitre": "Porniți",
+    "titre": "Un club de carte",
+    "texte": "Ce-ar fi ca în fiecare lună să citiți **aceeași carte** și să vorbiți despre ea la o cafea?",
+    "liste_titre": "Începeți cu",
+    "liste": [
+     "O carte scurtă",
+     "O dată pe lună",
+     "Trei întrebări",
+     "Cafea sau ceai"
+    ]
+   },
+   "de": {
+    "surtitre": "Gründet",
+    "titre": "einen Buchclub",
+    "texte": "Wie wäre es, jeden Monat **dasselbe Buch** zu lesen und beim Kaffee darüber zu reden?",
+    "liste_titre": "Fangt damit an",
+    "liste": [
+     "Ein kurzes Buch",
+     "Ein Termin im Monat",
+     "Drei Fragen",
+     "Kaffee oder Tee"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    },
+    {
+     "image": "images/oeuvres/iris.jpg",
+     "x": 720,
+     "y": 990,
+     "l": 300,
+     "rot": 3
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Descubrid",
+    "titre": "Arte juntas",
+    "texte": "¿Sabías que **Van Gogh** pintó estos **lirios** en Saint-Rémy, justo antes de marcharse en 1890?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Comentarla juntas",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Discover",
+    "titre": "Art together",
+    "texte": "Did you know **Van Gogh** painted these **irises** in Saint-Rémy, just before leaving in 1890?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "Talking it over",
+     "Its story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Otkrijte",
+    "titre": "Umetnost zajedno",
+    "texte": "Da li si znala da je **Van Gog** naslikao ove **perunike** u Sen Remiju, pred odlazak 1890?",
+    "liste_titre": "Za početak upoznajte",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Razgovor o njemu",
+     "Njegovu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Fedezzétek fel",
+    "titre": "A művészetet",
+    "texte": "Tudtad, hogy **Van Gogh** ezeket az **íriszeket** Saint-Rémyben festette, épp az 1890-es távozása előtt?",
+    "liste_titre": "Kezdjétek ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "Közös beszélgetés",
+     "A története"
+    ]
+   },
+   "it": {
+    "surtitre": "Scoprite",
+    "titre": "L'arte insieme",
+    "texte": "Sapevi che **Van Gogh** dipinse questi **iris** a Saint-Rémy, poco prima di partire nel 1890?",
+    "liste_titre": "Iniziate imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Parlarne insieme",
+     "La sua storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Descoperiți",
+    "titre": "Arta împreună",
+    "texte": "Știai că **Van Gogh** a pictat acești **stânjenei** la Saint-Rémy, chiar înainte să plece, în 1890?",
+    "liste_titre": "Începeți cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Discuția împreună",
+     "Povestea ei"
+    ]
+   },
+   "de": {
+    "surtitre": "Entdeckt",
+    "titre": "Kunst zusammen",
+    "texte": "Wusstest du, dass **Van Gogh** diese **Schwertlilien** in Saint-Rémy malte, kurz vor seiner Abreise 1890?",
+    "liste_titre": "Fangt damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Gemeinsam reden",
+     "Seine Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/oeuvres/classe-danse.jpg",
+     "x": 750,
+     "y": 1010,
+     "l": 280,
+     "rot": -3
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 960,
+     "y": 80,
+     "taille": 0.55
+    }
+   ],
+   "largeur": {
+    "liste": 560
+   },
+   "es": {
+    "surtitre": "Probad",
+    "titre": "Bailar",
+    "texte": "¿Y si aprendierais juntas un **baile** nuevo, del swing al flamenco?",
+    "liste_titre": "Empieza con",
+    "liste": [
+     "Los pasos básicos",
+     "Una canción",
+     "Un vídeo por semana",
+     "Bailar en una fiesta"
+    ]
+   },
+   "en": {
+    "surtitre": "Try",
+    "titre": "Dancing",
+    "texte": "What if you learned a new **dance** together, from swing to flamenco?",
+    "liste_titre": "Start with",
+    "liste": [
+     "The basic steps",
+     "One song",
+     "A video a week",
+     "Dancing at a party"
+    ]
+   },
+   "sr": {
+    "surtitre": "Probajte",
+    "titre": "Ples",
+    "texte": "Šta ako biste zajedno naučile novi **ples**, od svinga do flamenka?",
+    "liste_titre": "Za početak",
+    "liste": [
+     "Osnovni koraci",
+     "Jedna pesma",
+     "Jedan video nedeljno",
+     "Ples na žurci"
+    ]
+   },
+   "hu": {
+    "surtitre": "Próbáljátok ki",
+    "titre": "A táncot",
+    "texte": "Mi lenne, ha együtt tanulnátok egy új **táncot**, a swingtől a flamencóig?",
+    "liste_titre": "Kezdjétek ezzel",
+    "liste": [
+     "Alaplépések",
+     "Egy dal",
+     "Heti egy videó",
+     "Tánc egy buliban"
+    ]
+   },
+   "it": {
+    "surtitre": "Provate",
+    "titre": "Il ballo",
+    "texte": "E se imparaste insieme un nuovo **ballo**, dallo swing al flamenco?",
+    "liste_titre": "Iniziate con",
+    "liste": [
+     "I passi base",
+     "Una canzone",
+     "Un video a settimana",
+     "Ballare a una festa"
+    ]
+   },
+   "ro": {
+    "surtitre": "Încercați",
+    "titre": "Dansul",
+    "texte": "Ce-ar fi să învățați împreună un **dans** nou, de la swing la flamenco?",
+    "liste_titre": "Începeți cu",
+    "liste": [
+     "Pașii de bază",
+     "O melodie",
+     "Un video pe săptămână",
+     "Dans la o petrecere"
+    ]
+   },
+   "de": {
+    "surtitre": "Probiert",
+    "titre": "Tanzen",
+    "texte": "Wie wäre es, zusammen einen neuen **Tanz** zu lernen, von Swing bis Flamenco?",
+    "liste_titre": "Fangt damit an",
+    "liste": [
+     "Grundschritte",
+     "Ein Lied",
+     "Ein Video pro Woche",
+     "Tanzen auf einer Party"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Los mejores planes son los que te hacen {aprender} con quien {quieres}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "The best plans are the ones where you {learn} with people you {love}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Najbolji planovi su oni u kojima {učiš} sa onima koje {voliš}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A legjobb tervek azok, ahol azokkal {tanulsz}, akiket {szeretsz}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "I piani migliori sono quelli in cui {impari} con chi {ami}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Cele mai bune planuri sunt cele în care {înveți} cu cei pe care îi {iubești}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Die besten Pläne sind die, bei denen du mit Menschen {lernst}, die du {magst}"
+    ]
+   }
+  }
+ ]
+}

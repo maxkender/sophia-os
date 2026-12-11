@@ -1,0 +1,863 @@
+{
+ "id": "zn-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7715232490251734305",
+  "vues": 27200,
+  "publie_le": "2026-12-04",
+  "accroche": "How to Learn a Handstand"
+ },
+ "titre": {
+  "en": "How to Learn a Handstand",
+  "hu": "Kézenállás lépésről lépésre",
+  "sr": "Kako da naučiš stoj na rukama",
+  "it": "Come fare la verticale",
+  "ro": "Cum se face verticala",
+  "pt-BR": "Como fazer a parada de mão",
+  "tr": "Amut nasıl yapılır"
+ },
+ "legendes": {
+  "en": "Balance first, then strength: the handstand progressions step by step 🤸 #calisthenics #handstand #balance #strength #bodyweight",
+  "hu": "Előbb egyensúly, aztán erő: a kézenállás lépései sorban 🤸 #kalisztenika #kezenallas #egyensuly #ero #sajattestsuly",
+  "sr": "Prvo ravnoteža, pa snaga: stoj na rukama korak po korak 🤸 #kalistenika #stojnarukama #ravnoteza #snaga #trening",
+  "it": "Prima l'equilibrio, poi la forza: la verticale passo passo 🤸 #calisthenics #verticale #handstand #equilibrio #forza",
+  "ro": "Întâi echilibrul, apoi forța: verticala pas cu pas 🤸 #calistenie #verticala #handstand #echilibru #forta",
+  "pt-BR": "Primeiro o equilíbrio, depois a força: a parada de mão passo a passo 🤸 #calistenia #paradademao #handstand #equilibrio #forca",
+  "tr": "Önce denge, sonra güç: adım adım amut 🤸 #kalistenik #amut #handstand #denge #guc"
+ },
+ "musique": {
+  "titre": "nhạc nền - hien.haysuyy",
+  "url": "https://www.tiktok.com/music/nha-c-ne-n-hien-haysuyy-7505366849497697040"
+ },
+ "notes": "Son diaporama « How to Learn a Handstand » (04/12, 27 k vues), SANS IA : ses slides 1 à 3 au pixel près, son personnage compris ; sa couverture, ses titres (Inter Black), son sous-titre allemand et ses noms d'exercices effacés et réécrits, les zones gardées dans ses cases et au-dessus des pieds. Sa slide 4 (une capture brute d'une autre appli, en dernière) est retirée ; la page Calyra est sa slide « USE ABMAXX » (zn-002), placée 3e sur 4. Traduit à la main dans les 7 langues du palier 1.",
+ "images": {
+  "images/source/7715232490251734305/1.jpg": {
+   "source": "sa slide 1 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7715232490251734305",
+   "slide": 1
+  },
+  "images/source/7715232490251734305/2.jpg": {
+   "source": "sa slide 2 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7715232490251734305",
+   "slide": 2
+  },
+  "images/source/7715232490251734305/3.jpg": {
+   "source": "sa slide 3 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7715232490251734305",
+   "slide": 3
+  },
+  "images/source/7702959750517919008/6.jpg": {
+   "source": "sa slide 6 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7702959750517919008",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7715232490251734305/1.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      201,
+      2,
+      703,
+      198
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "c1",
+     "type": "titre",
+     "box": [
+      40,
+      6,
+      1000,
+      96
+     ],
+     "taille": 96,
+     "efface": "aucun"
+    },
+    {
+     "id": "c2",
+     "type": "titre",
+     "box": [
+      30,
+      93,
+      1020,
+      129
+     ],
+     "taille": 129,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "c1": "How to Learn a",
+    "c2": "Handstand"
+   },
+   "hu": {
+    "c1": "Kézenállás",
+    "c2": "lépésről lépésre"
+   },
+   "sr": {
+    "c1": "Kako da naučiš",
+    "c2": "stoj na rukama"
+   },
+   "it": {
+    "c1": "Come fare la",
+    "c2": "verticale"
+   },
+   "ro": {
+    "c1": "Cum se face",
+    "c2": "verticala"
+   },
+   "pt-BR": {
+    "c1": "Como fazer a",
+    "c2": "parada de mão"
+   },
+   "tr": {
+    "c1": "Amut nasıl",
+    "c2": "yapılır"
+   }
+  },
+  {
+   "image": "images/source/7715232490251734305/2.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      243,
+      126,
+      611,
+      146
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n1",
+     "type": "efface",
+     "box": [
+      157,
+      392,
+      273,
+      70
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n2",
+     "type": "efface",
+     "box": [
+      649,
+      392,
+      310,
+      70
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n3",
+     "type": "efface",
+     "box": [
+      138,
+      926,
+      316,
+      66
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n4",
+     "type": "efface",
+     "box": [
+      596,
+      926,
+      428,
+      66
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      129,
+      1000,
+      172
+     ],
+     "taille": 172,
+     "efface": "aucun"
+    },
+    {
+     "id": "n1",
+     "type": "gras",
+     "box": [
+      60,
+      408,
+      442,
+      56
+     ],
+     "taille": 56,
+     "efface": "aucun"
+    },
+    {
+     "id": "n2",
+     "type": "gras",
+     "box": [
+      584,
+      408,
+      436,
+      56
+     ],
+     "taille": 56,
+     "efface": "aucun"
+    },
+    {
+     "id": "n3",
+     "type": "gras",
+     "box": [
+      60,
+      938,
+      442,
+      56
+     ],
+     "taille": 56,
+     "efface": "aucun"
+    },
+    {
+     "id": "n4",
+     "type": "gras",
+     "box": [
+      584,
+      937,
+      436,
+      56
+     ],
+     "taille": 56,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Balance",
+    "n1": "Pike Hold",
+    "n2": "Plank Hold",
+    "n3": "Wall Walks",
+    "n4": "Wall Handstand"
+   },
+   "hu": {
+    "t": "Egyensúly",
+    "n1": "Pike tartás",
+    "n2": "Plank tartás",
+    "n3": "Falra sétálás",
+    "n4": "Kézenállás falnál"
+   },
+   "sr": {
+    "t": "Ravnoteža",
+    "n1": "Pike izdržaj",
+    "n2": "Plank izdržaj",
+    "n3": "Hodanje uz zid",
+    "n4": "Stoj uz zid"
+   },
+   "it": {
+    "t": "Equilibrio",
+    "n1": "Pike hold",
+    "n2": "Plank",
+    "n3": "Camminata al muro",
+    "n4": "Verticale al muro"
+   },
+   "ro": {
+    "t": "Echilibru",
+    "n1": "Pike hold",
+    "n2": "Planșă",
+    "n3": "Urcare pe perete",
+    "n4": "Verticală la perete"
+   },
+   "pt-BR": {
+    "t": "Equilíbrio",
+    "n1": "Pike hold",
+    "n2": "Prancha",
+    "n3": "Subida na parede",
+    "n4": "Parada na parede"
+   },
+   "tr": {
+    "t": "Denge",
+    "n1": "Pike tutuş",
+    "n2": "Plank tutuş",
+    "n3": "Duvar yürüyüşü",
+    "n4": "Duvarda amut"
+   }
+  },
+  {
+   "image": "images/source/7702959750517919008/6.jpg",
+   "zones": [
+    {
+     "id": "x_titre",
+     "type": "efface",
+     "box": [
+      66,
+      22,
+      668,
+      342
+     ]
+    },
+    {
+     "id": "x_logo",
+     "type": "efface",
+     "box": [
+      770,
+      66,
+      270,
+      316
+     ]
+    },
+    {
+     "id": "x_lien",
+     "type": "efface",
+     "box": [
+      200,
+      370,
+      420,
+      62
+     ]
+    },
+    {
+     "id": "x_tel",
+     "type": "efface",
+     "box": [
+      352,
+      430,
+      614,
+      1194
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "grand",
+     "box": [
+      70,
+      45,
+      660,
+      128
+     ],
+     "efface": "aucun",
+     "taille": 130
+    },
+    {
+     "id": "t2",
+     "type": "grand",
+     "box": [
+      70,
+      180,
+      660,
+      175
+     ],
+     "couleur": "bleu",
+     "efface": "aucun",
+     "taille": 185
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      790,
+      77,
+      232,
+      232
+     ]
+    },
+    {
+     "id": "nom",
+     "type": "grand",
+     "box": [
+      770,
+      322,
+      268,
+      56
+     ],
+     "taille": 54,
+     "efface": "aucun"
+    },
+    {
+     "id": "avec",
+     "type": "grand",
+     "box": [
+      120,
+      372,
+      600,
+      60
+     ],
+     "taille": 56,
+     "efface": "aucun"
+    },
+    {
+     "id": "x_i1",
+     "type": "efface",
+     "box": [
+      44,
+      733,
+      288,
+      114
+     ]
+    },
+    {
+     "id": "x_i2",
+     "type": "efface",
+     "box": [
+      44,
+      1104,
+      270,
+      106
+     ]
+    },
+    {
+     "id": "x_i3",
+     "type": "efface",
+     "box": [
+      44,
+      1460,
+      286,
+      104
+     ]
+    },
+    {
+     "id": "i1",
+     "type": "grand",
+     "box": [
+      10,
+      736,
+      332,
+      112
+     ],
+     "taille": 48,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i2",
+     "type": "grand",
+     "box": [
+      10,
+      1106,
+      332,
+      106
+     ],
+     "taille": 48,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i3",
+     "type": "grand",
+     "box": [
+      10,
+      1460,
+      332,
+      106
+     ],
+     "taille": 48,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      378,
+      425,
+      560,
+      1185
+     ]
+    }
+   ],
+   "en": {
+    "t1": "TRACK",
+    "t2": "YOUR MEALS",
+    "nom": "CALYRA",
+    "avec": "WITH THE CALYRA APP",
+    "i1": "SNAP YOUR\nPLATE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "DAILY\nMEAL LOG",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "KÖVESD",
+    "t2": "AZ ÉTKEZÉSEID",
+    "nom": "CALYRA",
+    "avec": "A CALYRA ALKALMAZÁSSAL",
+    "i1": "FOTÓZD LE\nA TÁNYÉRT",
+    "i2": "KALÓRIA\nÉS MAKRÓK",
+    "i3": "NAPI\nÉTKEZÉSNAPLÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "PRATI",
+    "t2": "SVOJE OBROKE",
+    "nom": "CALYRA",
+    "avec": "SA APLIKACIJOM CALYRA",
+    "i1": "SLIKAJ\nTANJIR",
+    "i2": "KALORIJE\nI MAKROI",
+    "i3": "DNEVNIK\nOBROKA",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "TIENI TRACCIA",
+    "t2": "DEI TUOI PASTI",
+    "nom": "CALYRA",
+    "avec": "CON L'APP CALYRA",
+    "i1": "FOTOGRAFA\nIL PIATTO",
+    "i2": "CALORIE\nE MACRO",
+    "i3": "DIARIO\nDEI PASTI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "URMĂREȘTE",
+    "t2": "CE MĂNÂNCI",
+    "nom": "CALYRA",
+    "avec": "CU APLICAȚIA CALYRA",
+    "i1": "FOTOGRAFIAZĂ\nFARFURIA",
+    "i2": "CALORII\nȘI MACRO",
+    "i3": "JURNAL\nDE MESE",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "ACOMPANHE",
+    "t2": "SUAS REFEIÇÕES",
+    "nom": "CALYRA",
+    "avec": "COM O APP CALYRA",
+    "i1": "FOTOGRAFE\nO PRATO",
+    "i2": "CALORIAS\nE MACROS",
+    "i3": "DIÁRIO DE\nREFEIÇÕES",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "ÖĞÜNLERİNİ",
+    "t2": "TAKİP ET",
+    "nom": "CALYRA",
+    "avec": "CALYRA UYGULAMASIYLA",
+    "i1": "TABAĞININ\nFOTOĞRAFINI ÇEK",
+    "i2": "KALORİ\nVE MAKROLAR",
+    "i3": "GÜNLÜK\nÖĞÜN KAYDI",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7715232490251734305/3.jpg",
+   "zones": [
+    {
+     "id": "x_tu",
+     "type": "efface",
+     "box": [
+      107,
+      90,
+      866,
+      230
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n1",
+     "type": "efface",
+     "box": [
+      108,
+      387,
+      366,
+      71
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n2",
+     "type": "efface",
+     "box": [
+      572,
+      387,
+      464,
+      113
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n3",
+     "type": "efface",
+     "box": [
+      108,
+      938,
+      366,
+      118
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_n4",
+     "type": "efface",
+     "box": [
+      636,
+      938,
+      342,
+      65
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      93,
+      1000,
+      169
+     ],
+     "taille": 169,
+     "efface": "aucun"
+    },
+    {
+     "id": "u",
+     "type": "fin",
+     "box": [
+      40,
+      261,
+      1000,
+      50
+     ],
+     "taille": 50,
+     "efface": "aucun"
+    },
+    {
+     "id": "n1",
+     "type": "gras",
+     "box": [
+      60,
+      398,
+      442,
+      52
+     ],
+     "taille": 52,
+     "efface": "aucun"
+    },
+    {
+     "id": "n2",
+     "type": "gras",
+     "box": [
+      580,
+      392,
+      444,
+      102
+     ],
+     "taille": 50,
+     "efface": "aucun",
+     "pas": 1.04
+    },
+    {
+     "id": "n3",
+     "type": "gras",
+     "box": [
+      56,
+      946,
+      450,
+      103
+     ],
+     "taille": 50,
+     "efface": "aucun",
+     "pas": 1.06
+    },
+    {
+     "id": "n4",
+     "type": "gras",
+     "box": [
+      584,
+      948,
+      436,
+      57
+     ],
+     "taille": 57,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Strength",
+    "u": "Strength exercises for the handstand",
+    "n1": "Pike Push-Ups",
+    "n2": "Wall Handstand\nPush-Ups",
+    "n3": "Handstand\nShoulder Taps",
+    "n4": "Hollow Hold"
+   },
+   "hu": {
+    "t": "Erő",
+    "u": "Erősítő gyakorlatok a kézenálláshoz",
+    "n1": "Pike fekvőtámasz",
+    "n2": "Kézenálló fekvő-\ntámasz falnál",
+    "n3": "Vállérintés\nkézenállásban",
+    "n4": "Hollow tartás"
+   },
+   "sr": {
+    "t": "Snaga",
+    "u": "Vežbe snage za stoj na rukama",
+    "n1": "Pike sklekovi",
+    "n2": "Sklekovi u stoju\nuz zid",
+    "n3": "Dodir ramena\nu stoju na rukama",
+    "n4": "Hollow izdržaj"
+   },
+   "it": {
+    "t": "Forza",
+    "u": "Esercizi di forza per la verticale",
+    "n1": "Pike push-up",
+    "n2": "Push-up in\nverticale al muro",
+    "n3": "Tocchi di spalla\nin verticale",
+    "n4": "Hollow hold"
+   },
+   "ro": {
+    "t": "Putere",
+    "u": "Exerciții de forță pentru verticală",
+    "n1": "Flotări pike",
+    "n2": "Flotări în verticală\nla perete",
+    "n3": "Atingeri de umăr\nîn verticală",
+    "n4": "Hollow hold"
+   },
+   "pt-BR": {
+    "t": "Força",
+    "u": "Exercícios de força para a parada de mão",
+    "n1": "Flexão pike",
+    "n2": "Flexão em parada\nna parede",
+    "n3": "Toque no ombro\nna parada de mão",
+    "n4": "Hollow hold"
+   },
+   "tr": {
+    "t": "Güç",
+    "u": "Amut için kuvvet egzersizleri",
+    "n1": "Pike şınav",
+    "n2": "Duvarda amut\nşınavı",
+    "n3": "Amutta omuz\ndokunuşu",
+    "n4": "Hollow tutuş"
+   }
+  }
+ ]
+}

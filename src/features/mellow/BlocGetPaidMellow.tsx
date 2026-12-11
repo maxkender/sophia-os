@@ -7,7 +7,7 @@
  * 03/12 : comme le bloc Ruul, les textes viennent du serveur, traduits dans la langue du posteur (lireTextesMellow) ;
  * pas traduits (anglais, erreur) : les textes du dashboard (EN / FR).
  */
-import { useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery } from "@tanstack/react-query";
 import { Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
@@ -24,6 +24,7 @@ import {
   lireTextesMellow,
   type MonMellow,
   numeroFiscal,
+  renvoyerMonInvitationMellow,
   type TextesMellowSetup,
   useMonMellow,
 } from "./setup";
@@ -78,8 +79,16 @@ export function VueGetPaidMellow({ m, maintenant, textes: tr = null }: { m: MonM
             <div className={cn("min-w-0 flex-1 space-y-1", f[e] && "text-muted-foreground line-through")}>
               <p>{textes[e]}</p>
               {e === "invitation" && !f[e] && <p className="text-xs text-muted-foreground no-underline">{t("mellow.bloc.pasDEmail")}</p>}
+              {/* 10/12 (Max, cohorte du 14/12) : le renvoi de l'invitation en un clic (une fois par heure). */}
+              {e === "invitation" && !f[e] && <BoutonRenvoiMellow />}
               {e === "profil" && !f[e] && fiscal && (
                 <p className="text-xs font-medium" data-testid="mellow-fiscal">{t("mellow.bloc.fiscalPays", { ligne: fiscal })}</p>
+              )}
+              {/* 10/12 : un nouveau posteur (jamais passé par Ruul) : ce que Mellow demande, en clair (Hongrie à part). */}
+              {e === "profil" && !f[e] && !m.ancienRuul && (
+                <p className="text-xs" data-testid="mellow-demande">
+                  {ti(String(m.pays ?? "").toUpperCase() === "HU" ? "mellow.bloc.fiscalNouveauHU" : "mellow.bloc.fiscalNouveau")}
+                </p>
               )}
             </div>
           </li>
@@ -89,11 +98,31 @@ export function VueGetPaidMellow({ m, maintenant, textes: tr = null }: { m: MonM
         <a href={lien} target="_blank" rel="noreferrer" data-testid="ouvrir-mellow">{t("mellow.bloc.ouvrir")}</a>
       </Button>
       <p className="text-sm">{t("mellow.bloc.paie")}</p>
-      <p className="text-sm font-medium">{t("mellow.bloc.limite")}</p>
-      <p className="text-xs text-muted-foreground" data-testid="mellow-support">{t("mellow.bloc.support")}</p>
+      {/* 10/12 (Max) : un nouveau posteur n'a jamais été payé ailleurs (pas de « semaines déjà faites ») et n'a qu'une
+          consigne de contact : Help (le lien ci-dessous). Les anciens posteurs gardent ces deux lignes. */}
+      {m.ancienRuul && <p className="text-sm font-medium">{t("mellow.bloc.limite")}</p>}
+      {m.ancienRuul && <p className="text-xs text-muted-foreground" data-testid="mellow-support">{t("mellow.bloc.support")}</p>}
       <Link className="text-xs text-primary underline" to={`/createur/help?mellow=${bloquee}`} data-testid="probleme-mellow">
         {t("mellow.bloc.probleme")}
       </Link>
     </section>
+  );
+}
+
+/** 10/12 (Max, cohorte du 14/12) : « Resend my Mellow invitation » : un clic, puis la réponse (une fois par heure). */
+export function BoutonRenvoiMellow({ renvoyer = renvoyerMonInvitationMellow }: { renvoyer?: typeof renvoyerMonInvitationMellow }) {
+  const { t } = useTranslation();
+  const m = useMutation({ mutationFn: renvoyer });
+  return (
+    <div className="space-y-1 no-underline" data-testid="renvoi-mellow">
+      <Button type="button" size="sm" variant="outline" className="h-8" disabled={m.isPending || !!m.data} onClick={() => m.mutate()} data-testid="renvoyer-invitation-mellow">
+        {m.isPending ? t("mellow.bloc.renvoi.envoi") : t("mellow.bloc.renvoi.bouton")}
+      </Button>
+      {m.data && (
+        <p className="text-xs" data-testid="renvoi-mellow-resultat" data-etat={m.data.etat}>
+          {t(`mellow.bloc.renvoi.${m.data.etat}`, { email: m.data.email ?? "" })}
+        </p>
+      )}
+    </div>
   );
 }

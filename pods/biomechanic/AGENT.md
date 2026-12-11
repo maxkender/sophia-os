@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du podz 24 — Originaux @thebiomechanic (Calyra, avant : Atala)
 
 Tu es l'agent du podz « Originaux @thebiomechanic » (Calyra depuis le 01/12, Atala avant). Tu travailles
@@ -95,6 +97,48 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 	- `couverture` : `{ "type": "couverture", "icone": "images/dessins/tete.png", "dessin": "images/dessins/coureurs.jpg", "en": { "lignes": ["Running Tierlist", "For *Optimal* Health"], "note": "(Science based)" } }` ;
 	- un tier : `{ "type": "tier", "photo": "images/banque/…", "cadrage": { "y": 0.5 }, "en": { "tier": "F", "nom": "…", "paragraphes": ["…", "…"] } }` ;
 	- la slide Calyra : `"type": "calyra"`, une photo de repas (`cy-0XX`), `"format": "carre"`.
+
+## Les remakes à faire (appris le 09/12)
+
+- **`npm run boite` peut ne montrer aucun post à refaire alors que le guichet en compte encore** (le 09/12 : la boîte disait « 0 remake », `livrer` a refusé le full test avec `remakes_a_faire : 20 posts`). Ne te fie pas à la boîte : liste toi-même les posts du manifeste (`sources/manifeste.json`) dont aucun de nos posts n'est le **remake**.
+- **Un full test qui cite son post en `source` ne compte pas comme remake.** Seul compte un post déposé **sans `type_bleo`**, son lien en source (bm-021 Job, bm-022 Sleep, bm-023 Sports, bm-024 Morning, bm-025 Recovery). La même accroche que nos anciens full tests passe (« sleep tierlist… », « morning tierlist… »).
+- **Ses posts restant à refaire au 09/12**, du plus vu au moins vu : Job (2e version, 316 k), Job (1re version, 163 k), Longevity (97,7 k), Hobbies (83,7 k), puis ses posts sans accroche relevée (72,8 k « #food », 48,8 k « #job »…). Ses tier lists de compléments, de nicotine et de skincare ne se refont jamais chez nous (rien de médical) : si le guichet les compte, dis-le dans le compte rendu.
+- **Photos** : la recherche de la banque prend une à deux minutes par mot. Lance-les en fond, plusieurs mots à la suite, et écris les textes pendant ce temps. Introuvables le 09/12 : badminton, padel, compression, méditation, boisson énergisante sans marque (toutes montrent Monster ou Red Bull). Une photo gardée et livrée ne revient pas avant 14 jours : `sp-*`, `mo-*`, `rc-alcool`, `rc-glace`, `rc-sauna`, `rc-rouleau`, `rc-massage`, `rc-actif`, `rc-sieste` et `rx-*` (09/12) ne se reprennent pas avant le 23/12. **Vérifie qu’un nom est libre avant `--garder`** (`ls images/banque/<nom>.jpg`) : `--garder` écrase sans prévenir (le 09/12, trois photos de bmc-005 écrasées, restaurées).
+- **Couverture** : une ligne de plus de 1000 px est refusée. Raccourcis : « Tierlist Dimineață », « Toparlanma Tierlist ».
+
+## @evofaceprime, 2e compte modèle (ajouté avant le 10/12)
+
+- **233 posts à refaire** dans `npm run boite` le 10/12, ses récents d'abord (32 k, 242 k, 136 k vues…), et la règle d'Adrien du 09/12 : on refait tout, quitte à ajouter à l'atelier ce qu'il faut.
+- **Son format n'a rien de celui de @thebiomechanic** (relevé `npm run veille -- --comptes evofaceprime`, planches dans `sortie/veille/2026-12-10/`) : fond bleu ciel uni, 1 à 2 slides **sans texte**. Ce sont des collages d'objets détourés autour d'un crâne ou d'un squelette : « mauvaises » habitudes en slide 1 (fast-food, soda, canapé, jeux vidéo), « bonnes » en slide 2 (viande, poisson, œufs, haltères, eau, fruits, nature). Il y a aussi des pictogrammes noirs et des marques visibles (KFC, Coca-Cola, Alpro, McDonald's).
+- **Ce qu'il faut ajouter à l'atelier** : un type de slide « collage » (fond uni, objets PNG posés à des positions relevées sur ses slides), le détourage (`detourage.ts`, BiRefNet sur fal), et des marques remplacées par des objets sans logo. Il faut aussi décider où va la slide Calyra dans un post de 1 à 2 slides sans texte (une slide ajoutée au milieu, ni la couverture ni la dernière) et adapter les contrôles de `livrer` (tiers F→S, Calyra en A ou S).
+- **La clé de fal s'appelle `FAL_KEY`** dans cet environnement, alors que `cli-image.ts` et `detourage.ts` lisent `FAL_API` : passe `FAL_API="$FAL_KEY"` dans la commande.
+- **Le 10/12**, faute d'atelier prêt, les remakes du jour sont pris parmi les posts de @thebiomechanic qui restent dans la liste. Le chantier collage est à faire avant de reprendre la liste dans l'ordre.
+
+## Les remakes des autres comptes modèles (appris le 11/12)
+
+- **Le 11/12, 373 posts à refaire** de quatre comptes : @thebiomechanic, @evofaceprime, @testo.cat et @katana_959 (relevé `npm run veille -- --comptes katana_959,testo.cat`, planches dans `sortie/veille/2026-12-11/`).
+- **Leur thème se refait au gabarit de @thebiomechanic** (fond blanc, couverture CORTISOL, F→S, deux paragraphes et une photo), le lien du post modèle en source et sans `type_bleo`. Le guichet l'accepte comme remake. Exemples :
+  - bm-030 Posture, refait du collage « profil voûté / profil droit » de @evofaceprime (32,4 k) ;
+  - bm-029 Bones, refait du collage « squelette faible / squelette fort » (241,9 k) ;
+  - bm-031 Sleep Food, refait de la moitié « Deep Sleep Diet » d'un post de @katana_959 (81,6 k).
+- **On écarte** :
+  - les posts de testostérone et d'hormones de @katana_959 et @testo.cat (rien de médical) ;
+  - le « sapin de traits du visage » de @evofaceprime (136 k), du looksmaxxing qui n'est pas de la santé.
+
+  Dis-le dans le compte rendu.
+- **`livrer` refuse** :
+  - le mot `mg` (dosage), même pour le calcium ou la caféine d'un aliment : écris « un tiers du calcium du jour », « autant qu'une tasse de thé vert » ;
+  - `free` (« caffeine-free ») ;
+  - `strava`, même caché dans un mot (« mo**strava**no » en italien).
+
+  Le chiffre exact va dans `notes`.
+- **Photos refusées le 11/12** :
+  - marques lisibles : canette poppi, Coca-Cola, briques Oatly, logo Apple sur un portable ;
+  - une console qui montre Spider-Man ;
+  - une silhouette qui fume (possible scène de série).
+
+  Introuvables : un joueur de jeu vidéo sans écran de jeu protégé, camomille seule, lait chaud seul. Les photos `os-*`, `po-*` et `so-*` ne reviennent pas avant le 25/12.
+- **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail
 

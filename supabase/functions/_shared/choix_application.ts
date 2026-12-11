@@ -176,6 +176,42 @@ export function choisirApplication(
 }
 
 /**
+ * PODZ D'ABORD (08/12, décision de Max) : « remplir les podz doit passer en
+ * priorité dans l'allocation avant le choix des applis, et ensuite priorité à
+ * l'appli si une langue est vacante dans plusieurs podz ».
+ *
+ * Rend la première application du classement (la plus en retard sur sa cible
+ * d'abord) qui a une PLACE DE PODZ libre dans la langue du compte, ou `null`
+ * s'il n'y en a aucune : le classement décide alors seul, comme avant.
+ * `aUnePlace` est interrogée dans l'ordre et l'on s'arrête à la première qui
+ * répond oui ; une erreur vaut « pas de place » (une recrue n'est jamais
+ * bloquée par cette étape).
+ *
+ * Ce qui passe encore AVANT (choix de Max) : une appli imposée à la main à la
+ * création, et une entrée de la File des créateurs. Aucune limite de part :
+ * une appli peut dépasser sa cible le temps de remplir ses podz.
+ */
+export async function premiereApplicationAvecPlacePodz<T extends { application_id: string }>(
+  classement: readonly T[],
+  aUnePlace: (applicationId: string) => Promise<boolean>,
+): Promise<T | null> {
+  for (const candidat of classement) {
+    let place = false;
+    try {
+      place = await aUnePlace(candidat.application_id);
+    } catch (e) {
+      console.warn(
+        `[choix application] places de podz illisibles (${candidat.application_id}) : ${
+          e instanceof Error ? e.message : String(e)
+        }`,
+      );
+    }
+    if (place) return candidat;
+  }
+  return null;
+}
+
+/**
  * La valeur à écrire dans `comptes.parts_applications` pour cette application.
  *
  * Sophia rend `null`, et ce n'est pas un oubli : c'est le chemin historique,

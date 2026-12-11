@@ -1,0 +1,285 @@
+{
+ "post_id": "7712951496018644276",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 113,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_459f1fb0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 113,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_0d107af2.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 113,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_03abcb19.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 52,
+      "texte": "10/10 façons de devenir étonnamment fort en esprit critique",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 26,
+      "texte": "(validé par les neurosciences)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 736,
+      "l": 562,
+      "h": 614,
+      "source": "sources/os_03b7033e.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play devil's advocate"
+     ],
+     "texte": "joue l'avocat du diable"
+    },
+    "T2": {
+     "en": [
+      "Take something you",
+      "strongly believe and argue",
+      "against it. Look for the",
+      "strongest reasons you",
+      "might be wrong, not the",
+      "weak ones. You'll start",
+      "examining your beliefs",
+      "instead of defending them",
+      "on autopilot."
+     ],
+     "texte": "prends un truc auquel tu crois dur comme fer et argumente contre. cherche les meilleures raisons d'avoir tort, pas les plus faibles. tu vas examiner tes convictions au lieu de les défendre en pilote automatique."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_06734908.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Learn basic statistics"
+     ],
+     "texte": "apprends les bases des stats"
+    },
+    "T2": {
+     "en": [
+      "Get comfortable with",
+      "probability, averages,",
+      "sample sizes, standard",
+      "deviation and correlation.",
+      "You'll spot misleading",
+      "numbers a lot faster, and",
+      "make more sense of"
+     ],
+     "texte": "familiarise-toi avec les probabilités, les moyennes, la taille d'échantillon, l'écart-type et la corrélation. tu repéreras bien plus vite les chiffres trompeurs, et tu comprendras mieux les études."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_03c1b034.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play strategy games"
+     ],
+     "texte": "joue à des jeux de stratégie"
+    },
+    "T2": {
+     "en": [
+      "Play chess, Go or anything that makes you think",
+      "several moves ahead. They teach you to anticipate",
+      "consequences and decide with limited information.",
+      "It counts as studying, sort of."
+     ],
+     "texte": "échecs, go, tout ce qui te fait penser plusieurs coups à l'avance. ça t'apprend à anticiper les conséquences et à décider avec peu d'infos. ça compte comme réviser, en quelque sorte."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_013ce982.jpg",
+      "boite": [
+       0,
+       0,
+       1664,
+       2496
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Learn Bayesian reasoning"
+     ],
+     "texte": "apprends le raisonnement bayésien"
+    },
+    "T2": {
+     "en": [
+      "Stop treating things as completely true or",
+      "completely false. Ask how likely something is given",
+      "what you know, then shift that number when new"
+     ],
+     "texte": "arrête de voir les choses comme totalement vraies ou totalement fausses. demande-toi à quel point c'est probable vu ce que tu sais, puis ajuste quand de nouvelles preuves arrivent."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0192fd8d.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Practice the Socratic",
+      "method"
+     ],
+     "texte": "pratique la méthode socratique"
+    },
+    "T2": {
+     "en": [
+      "Whenever you hear an interesting claim, keep asking",
+      "questions. Why is it true, what evidence supports it,",
+      "and what assumptions does it depend on? Then ask",
+      "what happens if those assumptions are wrong."
+     ],
+     "texte": "dès que t'entends une affirmation intéressante, pose des questions. pourquoi c'est vrai, quelles preuves la soutiennent, sur quelles hypothèses elle repose ? puis demande ce qui se passe si elles sont fausses."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_22018e2c.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 215,
+      "l": 960,
+      "taille": 60,
+      "texte": "étudie les biais cognitifs",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 59,
+      "y": 402,
+      "l": 540,
+      "taille": 29,
+      "texte": "ton cerveau prend des raccourcis, et certains faussent ton jugement en douce. apprends le biais de confirmation, l'ancrage, l'heuristique de disponibilité et le coût irrécupérable pour les repérer en pleine réflexion."
+     },
+     {
+      "t": "texte",
+      "x": 59,
+      "y": 800,
+      "l": 540,
+      "taille": 29,
+      "texte": "lire une liste de 20 biais, c'est le meilleur moyen d'en retenir 2. moi, j'apprends un truc par jour en 5 min sur [[l'appli Sophia]]. aujourd'hui : pourquoi camus imagine sisyphe heureux"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 420,
+      "l": 360,
+      "h": 700,
+      "source": "assets/sophia/fr/lecon.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1150,
+      "l": 360,
+      "h": 150,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

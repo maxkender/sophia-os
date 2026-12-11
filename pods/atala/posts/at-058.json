@@ -1,0 +1,550 @@
+{
+ "id": "at-058",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@runwithella60/photo/7703313099377413406",
+  "vues": 63300,
+  "publie_le": "2026-11-01",
+  "accroche": "beginner runner / do and don’ts / part 2"
+ },
+ "titre": {
+  "en": "beginner runner do and don’ts",
+  "fr": "débutante en running : les do & don’ts",
+  "de": "laufanfängerin: die do & don’ts",
+  "it": "principiante nella corsa: i do & don’ts",
+  "es-419": "corredora principiante: los do & don’ts",
+  "hu": "kezdő futó: a do & don’ts",
+  "ro": "alergătoare începătoare: do & don’ts",
+  "tr": "yeni başlayan koşucu: do & don’ts",
+  "el": "αρχάρια δρομέας: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningtips #girlswhorun #beginnerrunner #wellness",
+  "fr": "#courseapied #running #debutante #girlswhorun #conseil",
+  "de": "#laufen #running #laufanfänger #girlswhorun #lauftipps",
+  "it": "#corsa #running #principiante #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #principiante #girlswhorun #tipsderunning",
+  "hu": "#futás #running #kezdőfutó #girlswhorun #futótippek",
+  "ro": "#alergare #running #incepator #girlswhorun #sfaturi",
+  "tr": "#koşu #running #yenibaşlayan #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #αρχάριοι #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « beginner runner do and don’ts part 2 » (@runwithella60, 63 k, 01/11), 2e de la liste du 11/12, slides relevées avec Apify : ses 4 moments (warm up, after your run, hydration, rest days) et leurs conseils, sa page Pacewell retirée, aucune marque (les siennes : Adidas, Red Bull, Coca-Cola). Carte Calyra au milieu des « Do » de « after your run » (slide 3), à côté de son « protein + carbs ». Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "beginner runner\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "débutante en running :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufanfängerin:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "principiante nella corsa:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "corredora principiante:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "kezdő futó:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergătoare începătoare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "yeni başlayan koşucu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "αρχάρια δρομέας:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/montre.png",
+    "images/objets/tortue.png"
+   ],
+   "dont": [
+    "images/objets/tapis-yoga.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "warm up",
+    "do": [
+     "5 min\nbrisk walk",
+     "start slower\nthan you want",
+     "an easy\nfirst km"
+    ],
+    "dont": [
+     "deep stretches\ncold",
+     "sprinting\nthe start"
+    ]
+   },
+   "fr": {
+    "titre": "l’échauffement",
+    "do": [
+     "5 min de\nmarche active",
+     "partir plus\nlentement",
+     "un 1er km\ntranquille"
+    ],
+    "dont": [
+     "des étirements\nà froid",
+     "sprinter\nau départ"
+    ]
+   },
+   "de": {
+    "titre": "aufwärmen",
+    "do": [
+     "5 min zügig\ngehen",
+     "langsamer\nstarten",
+     "ein lockerer\nerster km"
+    ],
+    "dont": [
+     "tiefes dehnen\nim kalten",
+     "den start\nsprinten"
+    ]
+   },
+   "it": {
+    "titre": "riscaldamento",
+    "do": [
+     "5 min di\npasso svelto",
+     "partire più\npiano",
+     "un primo km\nfacile"
+    ],
+    "dont": [
+     "allungamenti\na freddo",
+     "scattare\nalla partenza"
+    ]
+   },
+   "es-419": {
+    "titre": "calentamiento",
+    "do": [
+     "5 min de\ncaminar rápido",
+     "empezar más\nlento",
+     "un primer km\nsuave"
+    ],
+    "dont": [
+     "estirar\nen frío",
+     "esprintar\nal inicio"
+    ]
+   },
+   "hu": {
+    "titre": "bemelegítés",
+    "do": [
+     "5 perc\ngyors séta",
+     "lassabban\nindulni",
+     "laza első\nkilométer"
+    ],
+    "dont": [
+     "hideg\nnyújtás",
+     "sprintelni\naz elején"
+    ]
+   },
+   "ro": {
+    "titre": "încălzirea",
+    "do": [
+     "5 min de\nmers alert",
+     "pornește\nmai încet",
+     "un prim km\nușor"
+    ],
+    "dont": [
+     "stretching\nla rece",
+     "sprint\nla început"
+    ]
+   },
+   "tr": {
+    "titre": "ısınma",
+    "do": [
+     "5 dk tempolu\nyürüyüş",
+     "istediğinden\nyavaş başla",
+     "rahat bir\nilk km"
+    ],
+    "dont": [
+     "soğukken\nderin esneme",
+     "başta\ndepar atmak"
+    ]
+   },
+   "el": {
+    "titre": "ζέσταμα",
+    "do": [
+     "5 λεπτά\nγρήγορα βήματα",
+     "ξεκίνα πιο\nαργά",
+     "εύκολο\nπρώτο χλμ"
+    ],
+    "dont": [
+     "διατάσεις\nκρύα",
+     "σπριντ\nστην αρχή"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/elastique.png",
+    "calyra",
+    "images/objets/bol-riz-poulet.png"
+   ],
+   "dont": [
+    "images/objets/cafes.png",
+    "images/objets/bonbons.png"
+   ],
+   "en": {
+    "titre": "after your run",
+    "do": [
+     "stretch\n5 min",
+     "your macros in\nthe calyra app",
+     "protein +\ncarbs"
+    ],
+    "dont": [
+     "coffee instead\nof food",
+     "sweets as\na meal"
+    ]
+   },
+   "fr": {
+    "titre": "après ta sortie",
+    "do": [
+     "5 min\nd’étirements",
+     "tes macros via\nl’appli calyra",
+     "protéines +\nglucides"
+    ],
+    "dont": [
+     "un café au\nlieu de manger",
+     "des bonbons\npour repas"
+    ]
+   },
+   "de": {
+    "titre": "nach dem lauf",
+    "do": [
+     "5 min\ndehnen",
+     "makros in der\ncalyra-app",
+     "protein +\ncarbs"
+    ],
+    "dont": [
+     "kaffee statt\nessen",
+     "süßes statt\nessen"
+    ]
+   },
+   "it": {
+    "titre": "dopo la corsa",
+    "do": [
+     "5 min di\nstretching",
+     "i tuoi macro\nnell’app calyra",
+     "proteine +\ncarboidrati"
+    ],
+    "dont": [
+     "caffè invece\ndel cibo",
+     "dolci come\npasto"
+    ]
+   },
+   "es-419": {
+    "titre": "después de correr",
+    "do": [
+     "estira\n5 min",
+     "tus macros en\nla app calyra",
+     "proteína +\ncarbos"
+    ],
+    "dont": [
+     "café en vez\nde comida",
+     "dulces como\ncomida"
+    ]
+   },
+   "hu": {
+    "titre": "futás után",
+    "do": [
+     "5 perc\nnyújtás",
+     "makrók a\ncalyra\nalkalmazásban",
+     "fehérje +\nszénhidrát"
+    ],
+    "dont": [
+     "kávé étel\nhelyett",
+     "édesség\nétel helyett"
+    ]
+   },
+   "ro": {
+    "titre": "după alergare",
+    "do": [
+     "5 min de\nstretching",
+     "macro-urile în\naplicația\ncalyra",
+     "proteine +\ncarbohidrați"
+    ],
+    "dont": [
+     "cafea în loc\nde mâncare",
+     "dulciuri în\nloc de masă"
+    ]
+   },
+   "tr": {
+    "titre": "koşudan sonra",
+    "do": [
+     "5 dk\nesneme",
+     "makrolar\ncalyra\nuygulamasında",
+     "protein +\nkarbonhidrat"
+    ],
+    "dont": [
+     "yemek yerine\nkahve",
+     "yemek yerine\ntatlı"
+    ]
+   },
+   "el": {
+    "titre": "μετά το τρέξιμο",
+    "do": [
+     "5 λεπτά\nδιατάσεις",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "πρωτεΐνη +\nυδατάνθρακες"
+    ],
+    "dont": [
+     "καφές αντί\nγια φαγητό",
+     "γλυκά αντί\nγια φαγητό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/gourde.png",
+    "images/objets/verre-eau.png",
+    "images/objets/gobelet.png"
+   ],
+   "dont": [
+    "images/objets/the.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "hydration",
+    "do": [
+     "sip all day",
+     "water 1 h\nbefore",
+     "electrolytes\nwhen it’s hot"
+    ],
+    "dont": [
+     "chugging right\nbefore",
+     "soda before\nyou run"
+    ]
+   },
+   "fr": {
+    "titre": "l’hydratation",
+    "do": [
+     "boire toute\nla journée",
+     "de l’eau\n1 h avant",
+     "électrolytes\nsi chaleur"
+    ],
+    "dont": [
+     "tout boire\njuste avant",
+     "un soda\navant le run"
+    ]
+   },
+   "de": {
+    "titre": "trinken",
+    "do": [
+     "über den tag\ntrinken",
+     "wasser\n1 std vorher",
+     "elektrolyte\nbei hitze"
+    ],
+    "dont": [
+     "kurz vorher\nalles trinken",
+     "limo vor\ndem laufen"
+    ]
+   },
+   "it": {
+    "titre": "idratazione",
+    "do": [
+     "sorseggia\ntutto il dì",
+     "acqua\n1 h prima",
+     "elettroliti\ncol caldo"
+    ],
+    "dont": [
+     "bere tutto\nappena prima",
+     "bibite prima\ndi correre"
+    ]
+   },
+   "es-419": {
+    "titre": "hidratación",
+    "do": [
+     "toma agua\ntodo el día",
+     "agua\n1 h antes",
+     "electrolitos\nsi hace calor"
+    ],
+    "dont": [
+     "tomar todo\njusto antes",
+     "refresco\nantes de salir"
+    ]
+   },
+   "hu": {
+    "titre": "folyadék",
+    "do": [
+     "kortyolj\negész nap",
+     "víz 1 órával\nelőtte",
+     "elektrolit\nmelegben"
+    ],
+    "dont": [
+     "hirtelen\nsokat inni",
+     "üdítő\nfutás előtt"
+    ]
+   },
+   "ro": {
+    "titre": "hidratarea",
+    "do": [
+     "bea toată\nziua",
+     "apă cu\n1 h înainte",
+     "electroliți\npe căldură"
+    ],
+    "dont": [
+     "să bei mult\nchiar înainte",
+     "suc acidulat\nînainte"
+    ]
+   },
+   "tr": {
+    "titre": "su içmek",
+    "do": [
+     "gün boyu\nyudumla",
+     "1 saat önce\nsu",
+     "sıcakta\nelektrolit"
+    ],
+    "dont": [
+     "hemen önce\nbir dikişte",
+     "koşudan önce\ngazlı içecek"
+    ]
+   },
+   "el": {
+    "titre": "ενυδάτωση",
+    "do": [
+     "γουλιές\nόλη μέρα",
+     "νερό\n1 ώρα πριν",
+     "ηλεκτρολύτες\nστη ζέστη"
+    ],
+    "dont": [
+     "όλο το νερό\nλίγο πριν",
+     "αναψυκτικό\nπριν τρέξεις"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/masque.png",
+    "images/objets/casquette.png",
+    "images/objets/rouleau.png"
+   ],
+   "dont": [
+    "images/objets/reveil.png",
+    "images/objets/kettlebell.png"
+   ],
+   "en": {
+    "titre": "rest days",
+    "do": [
+     "sleep in",
+     "a gentle\nwalk",
+     "foam roll\n5 min"
+    ],
+    "dont": [
+     "running\nevery day",
+     "a hard workout\ninstead"
+    ]
+   },
+   "fr": {
+    "titre": "les jours off",
+    "do": [
+     "faire une\ngrasse mat’",
+     "une balade\ntranquille",
+     "5 min de\nrouleau"
+    ],
+    "dont": [
+     "courir tous\nles jours",
+     "une séance\ndure en plus"
+    ]
+   },
+   "de": {
+    "titre": "ruhetage",
+    "do": [
+     "ausschlafen",
+     "ein ruhiger\nspaziergang",
+     "5 min\nrollen"
+    ],
+    "dont": [
+     "jeden tag\nlaufen",
+     "ein hartes\nworkout"
+    ]
+   },
+   "it": {
+    "titre": "giorni di riposo",
+    "do": [
+     "dormire\ndi più",
+     "una camminata\nleggera",
+     "5 min di\nrullo"
+    ],
+    "dont": [
+     "correre ogni\ngiorno",
+     "un allenamento\nduro"
+    ]
+   },
+   "es-419": {
+    "titre": "días de descanso",
+    "do": [
+     "dormir\nde más",
+     "una caminata\ntranquila",
+     "5 min de\nrodillo"
+    ],
+    "dont": [
+     "correr todos\nlos días",
+     "un entreno\nduro igual"
+    ]
+   },
+   "hu": {
+    "titre": "pihenőnapok",
+    "do": [
+     "aludj sokáig",
+     "egy laza\nséta",
+     "5 perc\nhenger"
+    ],
+    "dont": [
+     "futás minden\nnap",
+     "kemény edzés\nhelyette"
+    ]
+   },
+   "ro": {
+    "titre": "zile libere",
+    "do": [
+     "dormi\nmai mult",
+     "o plimbare\nușoară",
+     "5 min de\nrulou"
+    ],
+    "dont": [
+     "alergat\nzilnic",
+     "un antrenament\ngreu"
+    ]
+   },
+   "tr": {
+    "titre": "dinlenme günü",
+    "do": [
+     "geç kalk",
+     "hafif bir\nyürüyüş",
+     "5 dk\nrulo"
+    ],
+    "dont": [
+     "her gün\nkoşmak",
+     "yerine zor\nantrenman"
+    ]
+   },
+   "el": {
+    "titre": "μέρες ξεκούρασης",
+    "do": [
+     "ξύπνα\nαργά",
+     "ένας ήπιος\nπερίπατος",
+     "5 λεπτά\nρολό"
+    ],
+    "dont": [
+     "τρέξιμο\nκάθε μέρα",
+     "σκληρή\nπροπόνηση"
+    ]
+   }
+  }
+ ]
+}

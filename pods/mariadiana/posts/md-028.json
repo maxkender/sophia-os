@@ -18,7 +18,8 @@
   "hr": "Slike koje nalikuju tuzi",
   "lv": "Gleznas, kas atgādina sēras",
   "ro": "Tablouri care seamănă cu doliul",
-  "pt-BR": "Pinturas que parecem luto"
+  "pt-BR": "Pinturas que parecem luto",
+  "cs": "Obrazy jako smutek"
  },
  "legendes": {
   "en": "#arthistory #painting #rembrandt #daumier #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #rembrandt #daumier #muzej",
   "lv": "#mākslasvēsture #glezniecība #rembrandt #daumier #muzejs",
   "ro": "#istoriaartei #pictura #rembrandt #daumier #muzeu",
-  "pt-BR": "#históriadaarte #pintura #rembrandt #daumier #museu"
+  "pt-BR": "#históriadaarte #pintura #rembrandt #daumier #museu",
+  "cs": "#dejinyumeni #malirstvi #rembrandt #daumier #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -103,6 +105,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem luto"
+   },
+   "cs": {
+    "titre": "Obrazy jako smutek"
    }
   },
   {
@@ -161,6 +166,11 @@
    "pt-BR": {
     "titre": "Titus, filho de Rembrandt",
     "texte": "mostra o único dos quatro filhos de Rembrandt com Saskia que sobreviveu à infância. Titus morreu em 1668, aos 26. Rembrandt morreu no ano seguinte, sozinho.",
+    "artiste": "Rembrandt"
+   },
+   "cs": {
+    "titre": "Rembrandtův syn Titus",
+    "texte": "ukazuje jediné ze čtyř Rembrandtových dětí se Saskií, které přežilo dětství. Titus zemřel roku 1668, v 26 letech. Rembrandt zemřel následujícího roku, sám.",
     "artiste": "Rembrandt"
    }
   },
@@ -221,6 +231,11 @@
     "titre": "Dom Quixote e a mula morta",
     "texte": "encontra o velho cavaleiro parado numa ravina escura diante de um animal morto. Daumier pintou Dom Quixote várias vezes no fim da vida, enquanto ficava cego. Seu amigo Corot comprou uma casa para ele não perder o lar.",
     "artiste": "Honoré Daumier"
+   },
+   "cs": {
+    "titre": "Don Quijote a mrtvá mula",
+    "texte": "ukazuje starého rytíře zastaveného v temné rokli před mrtvým zvířetem. Daumier maloval Dona Quijota znovu a znovu na konci života, když slepl. Jeho přítel Corot mu koupil dům, aby nepřišel o domov.",
+    "artiste": "Honoré Daumier"
    }
   },
   {
@@ -279,6 +294,11 @@
    "pt-BR": {
     "titre": "A rainha Charlotte",
     "texte": "foi casada com Jorge III por cinquenta e sete anos e o viu perder a razão aos poucos. Aprendi a ver como Gainsborough construiu a renda dela com poucas pinceladas rápidas no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Thomas Gainsborough"
+   },
+   "cs": {
+    "titre": "Královna Charlotte",
+    "texte": "byla vdaná za Jiřího III. padesát sedm let a sledovala, jak pomalu ztrácí rozum. V aplikaci Artura jsem se naučila vidět, jak Gainsborough vytvořil její krajku z několika rychlých tahů, jedno dílo denně s jeho příběhem.",
     "artiste": "Thomas Gainsborough"
    }
   }

@@ -1,0 +1,674 @@
+{
+  "id": "pe-009",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+    "vues": 10800,
+    "publie_le": "2026-11-07",
+    "accroche": "quiet ways to protect your emotional sobriety (for people who feel everything too deeply)"
+  },
+  "titre": {
+    "en": "quiet ways to protect your emotional sobriety",
+    "hu": "csendes módok, hogy megóvd az érzelmi józanságod",
+    "sr": "tihi načini da sačuvaš emotivnu treznost",
+    "it": "modi silenziosi per proteggere la tua sobrietà emotiva",
+    "pt-BR": "jeitos silenciosos de proteger sua sobriedade emocional",
+    "ro": "moduri liniștite să-ți protejezi sobrietatea emoțională",
+    "el": "πώς να μένεις συναισθηματικά νηφάλια"
+  },
+  "legendes": {
+    "en": "for people who feel everything too deeply #anxiety #tips #detachment #love #letgo",
+    "hu": "azoknak, akik mindent túl mélyen éreznek\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "za one koji sve osećaju preduboko\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "per chi sente tutto troppo profondamente\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "para quem sente tudo fundo demais\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "pentru cei care simt totul prea profund\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "για όσους νιώθουν τα πάντα πολύ βαθιά\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7679226445285165845"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7705465766409260301/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 1
+    },
+    "images/source/7705465766409260301/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 2
+    },
+    "images/source/7705465766409260301/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 3
+    },
+    "images/source/7705465766409260301/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 4
+    },
+    "images/source/7705465766409260301/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 5
+    },
+    "images/source/7705465766409260301/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 6
+    },
+    "images/source/7705465766409260301/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705465766409260301",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/sisley-moret.jpg": {
+      "musee": "The Met",
+      "id": "437686",
+      "titre": "Rue Eugène Moussoir at Moret: Winter",
+      "artiste": "Alfred Sisley",
+      "date": "1891",
+      "url": "https://www.metmuseum.org/art/collection/search/437686"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          110,
+          225,
+          860,
+          480
+        ]
+      ],
+      "obstacles": [
+        [
+          36,
+          762,
+          744,
+          588
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 541,
+          "base": 303.9,
+          "taille": 90.7,
+          "pas": 117,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 46.4,
+          "pas": 59,
+          "largeur": 1000,
+          "approche": -0.05,
+          "min": 0.72,
+          "base": 627.2,
+          "align": "centre",
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7705465766409260301/1.jpg",
+      "en": {
+        "t": "quiet ways to protect\nyour emotional\nsobriety",
+        "s": "(for people who feel everything\ntoo deeply)"
+      },
+      "hu": {
+        "t": "csendes módok, hogy\nmegóvd az érzelmi\njózanságod",
+        "s": "(azoknak, akik mindent\ntúl mélyen éreznek)"
+      },
+      "sr": {
+        "t": "tihi načini da\nsačuvaš emotivnu\ntreznost",
+        "s": "(za one koji sve osećaju\npreduboko)"
+      },
+      "it": {
+        "t": "modi silenziosi per\nproteggere la tua\nsobrietà emotiva",
+        "s": "(per chi sente tutto\ntroppo profondamente)"
+      },
+      "pt-BR": {
+        "t": "jeitos silenciosos de\nproteger sua\nsobriedade emocional",
+        "s": "(para quem sente tudo\nfundo demais)"
+      },
+      "ro": {
+        "t": "moduri liniștite să-ți\nprotejezi sobrietatea\nemoțională",
+        "s": "(pentru cei care simt totul\nprea profund)"
+      },
+      "el": {
+        "t": "πώς να μένεις\nσυναισθηματικά\nνηφάλια",
+        "s": "(για όσους νιώθουν τα πάντα\nπολύ βαθιά)"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          195,
+          840,
+          565
+        ],
+        [
+          20,
+          760,
+          180,
+          35
+        ]
+      ],
+      "obstacles": [
+        [
+          216,
+          774,
+          492,
+          276
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 243.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 715,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 327.3
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 164,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7705465766409260301/2.jpg",
+      "en": {
+        "t": "stop filling in their side of the silence",
+        "c": "when a message stays unanswered, your instinct is to make up reasonable excuses for them. you wonder if they are stressed, tired, or overwhelmed, and you offer easy outs before they even ask. loving someone does not mean carrying both ends of the conversation. someone's lack of effort is information, not an accident, and translating their indifference into exhaustion only keeps you trapped in waiting rooms. allow the quiet to remain completely empty until they decide",
+        "m": "to step in."
+      },
+      "hu": {
+        "t": "ne töltsd ki az ő oldalát a csendben",
+        "c": "ha egy üzenet megválaszolatlan marad, ösztönösen ésszerű kifogásokat gyártasz neki. azon gondolkodsz, hogy stresszes, fáradt vagy túlterhelt-e, és kiutat kínálsz, mielőtt kérné. szeretni valakit nem jelenti, hogy a beszélgetés mindkét végét te viszed. az erőfeszítés hiánya információ, nem véletlen, és ha a közönyét kimerültségre fordítod, csak a váróteremben ragadsz. hagyd a csendet teljesen üresen, amíg ő nem",
+        "m": "lép be."
+      },
+      "sr": {
+        "t": "prestani da popunjavaš njegovu stranu tišine",
+        "c": "kad poruka ostane bez odgovora, instinkt ti je da mu smisliš razumne izgovore. pitaš se da li je pod stresom, umoran ili preopterećen, i nudiš lake izlaze pre nego što ih i zatraži. voleti nekoga ne znači nositi oba kraja razgovora. nečiji manjak truda je informacija, ne slučajnost, a prevođenje njegove ravnodušnosti u iscrpljenost samo te drži zarobljenom u čekaonici. pusti da tišina ostane potpuno prazna dok on ne odluči",
+        "m": "da uđe."
+      },
+      "it": {
+        "t": "smetti di riempire la sua parte di silenzio",
+        "c": "quando un messaggio resta senza risposta, il tuo istinto è inventare scuse ragionevoli per lui. ti chiedi se è stressato, stanco o sopraffatto, e offri vie d'uscita prima ancora che le chieda. amare qualcuno non significa portare entrambi i capi della conversazione. la mancanza di impegno è un'informazione, non un caso, e tradurre la sua indifferenza in stanchezza ti tiene solo chiusa in sala d'attesa. lascia il silenzio vuoto fino a quando non decide di",
+        "m": "entrare."
+      },
+      "pt-BR": {
+        "t": "pare de preencher o lado dele do silêncio",
+        "c": "quando uma mensagem fica sem resposta, seu instinto é inventar desculpas razoáveis para ele. você se pergunta se ele está estressado, cansado ou sobrecarregado, e oferece saídas fáceis antes mesmo que ele peça. amar alguém não é carregar as duas pontas da conversa. a falta de esforço é informação, não acidente, e traduzir a indiferença dele em exaustão só te prende em salas de espera. deixe o silêncio vazio até ele decidir",
+        "m": "entrar."
+      },
+      "ro": {
+        "t": "nu mai umple partea lui de tăcere",
+        "c": "când un mesaj rămâne fără răspuns, instinctul tău e să-i găsești scuze rezonabile. te întrebi dacă e stresat, obosit sau copleșit și îi oferi ieșiri ușoare înainte să ceară. să iubești pe cineva nu înseamnă să duci ambele capete ale conversației. lipsa de efort e o informație, nu un accident, iar să-i traduci indiferența în epuizare te ține doar blocată în săli de așteptare. lasă liniștea complet goală până decide",
+        "m": "să intre."
+      },
+      "el": {
+        "t": "σταμάτα να γεμίζεις τη δική του πλευρά της σιωπής",
+        "c": "όταν ένα μήνυμα μένει αναπάντητο, το ένστικτό σου είναι να του βρίσκεις λογικές δικαιολογίες. αναρωτιέσαι αν είναι αγχωμένος, κουρασμένος ή πνιγμένος, και του δίνεις εύκολες διεξόδους πριν καν ζητήσει. το να αγαπάς κάποιον δεν σημαίνει να κρατάς και τις δύο άκρες της κουβέντας. η έλλειψη προσπάθειας είναι πληροφορία, όχι τυχαίο, και αν μεταφράζεις την αδιαφορία του σε εξάντληση, μένεις κλεισμένη σε αίθουσες αναμονής. άφησε τη σιωπή άδεια μέχρι να αποφασίσει",
+        "m": "να μπει."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          565,
+          800,
+          410
+        ],
+        [
+          20,
+          975,
+          670,
+          210
+        ]
+      ],
+      "obstacles": [
+        [
+          138,
+          162,
+          480,
+          348
+        ],
+        [
+          702,
+          978,
+          282,
+          282
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 614.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 650,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 762.3
+        }
+      ],
+      "image": "images/source/7705465766409260301/3.jpg",
+      "en": {
+        "t": "let their coldness belong entirely to\nthem",
+        "c": "the moment someone withdraws, your first thought is to replay every interaction to see what you ruined. you soften your tone and shrink your presence just to make them comfortable again, but their distance is rarely about your worth. your presence is a shared gift, not an emotional sponge, and trying to regulate another adult always leaves you completely depleted. allow people to experience their own inner friction without turning yourself into the buffer."
+      },
+      "hu": {
+        "t": "hagyd, hogy a hidegsége teljesen\naz övé maradjon",
+        "c": "abban a pillanatban, amikor valaki visszahúzódik, az első gondolatod, hogy újrajátszol minden interakciót, hol rontottad el. lágyítod a hangod és kicsinyíted a jelenléted, csak hogy újra kényelmes legyen neki, pedig a távolsága ritkán szól az értékedről. a jelenléted közös ajándék, nem érzelmi szivacs, és ha egy másik felnőttet próbálsz szabályozni, az mindig teljesen kimerít. hagyd, hogy az emberek megéljék a saját belső súrlódásukat, és ne válj ütközővé."
+      },
+      "sr": {
+        "t": "neka njegova hladnoća u potpunosti\npripada njemu",
+        "c": "onog trenutka kad se neko povuče, prva misao ti je da premotaš svaku interakciju da vidiš šta si pokvarila. smekšaš ton i smanjiš svoje prisustvo samo da bi mu opet bilo prijatno, ali njegova distanca retko ima veze s tvojom vrednošću. tvoje prisustvo je zajednički dar, ne emotivni sunđer, a pokušaj da regulišeš drugu odraslu osobu uvek te potpuno isprazni. pusti ljude da prožive sopstveno unutrašnje trenje, a da ti ne postaneš tampon."
+      },
+      "it": {
+        "t": "lascia che la sua freddezza appartenga\ntutta a lui",
+        "c": "nel momento in cui qualcuno si ritira, il tuo primo pensiero è ripercorrere ogni interazione per capire cosa hai rovinato. ammorbidisci il tono e rimpicciolisci la tua presenza solo per farlo stare di nuovo comodo, ma la sua distanza raramente riguarda il tuo valore. la tua presenza è un dono condiviso, non una spugna emotiva, e cercare di regolare un altro adulto ti lascia sempre del tutto svuotata. lascia che le persone vivano il proprio attrito interiore senza trasformarti nel cuscinetto."
+      },
+      "pt-BR": {
+        "t": "deixe a frieza dele pertencer\nsó a ele",
+        "c": "no momento em que alguém se afasta, seu primeiro pensamento é repassar cada interação para ver o que você estragou. você suaviza o tom e diminui sua presença só para deixá-lo confortável de novo, mas a distância dele raramente tem a ver com o seu valor. sua presença é um presente compartilhado, não uma esponja emocional, e tentar regular outro adulto sempre te deixa completamente esgotada. deixe as pessoas viverem o próprio atrito interno sem você virar o amortecedor."
+      },
+      "ro": {
+        "t": "lasă-i răceala să-i aparțină\nîn întregime lui",
+        "c": "în clipa în care cineva se retrage, primul tău gând e să reiei fiecare interacțiune ca să vezi ce ai stricat. îți îndulcești tonul și îți micșorezi prezența doar ca să-i fie din nou comod, dar distanța lui rareori ține de valoarea ta. prezența ta e un dar împărțit, nu un burete emoțional, iar să încerci să reglezi alt adult te lasă mereu complet golită. lasă oamenii să-și trăiască propria fricțiune interioară fără să devii tu tamponul."
+      },
+      "el": {
+        "t": "άφησε την ψυχρότητά του να ανήκει\nολόκληρη σε εκείνον",
+        "c": "τη στιγμή που κάποιος αποσύρεται, η πρώτη σου σκέψη είναι να ξαναπαίξεις κάθε κουβέντα για να δεις τι χάλασες. μαλακώνεις τον τόνο σου και μικραίνεις την παρουσία σου μόνο για να νιώσει ξανά άνετα, όμως η απόστασή του σπάνια αφορά την αξία σου. η παρουσία σου είναι κοινό δώρο, όχι συναισθηματικό σφουγγάρι, και η προσπάθεια να ρυθμίσεις έναν άλλον ενήλικα πάντα σε αδειάζει εντελώς. άφησε τους ανθρώπους να ζήσουν τη δική τους εσωτερική τριβή χωρίς να γίνεσαι εσύ το μαξιλάρι."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          185,
+          890,
+          465
+        ],
+        [
+          20,
+          650,
+          600,
+          45
+        ]
+      ],
+      "obstacles": [
+        [
+          642,
+          661,
+          312,
+          440
+        ],
+        [
+          347,
+          916,
+          385,
+          280
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 234.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 770,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 317.3
+        },
+        {
+          "id": "d",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 590,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7705465766409260301/4.jpg",
+      "en": {
+        "t": "give only what they can actively receive",
+        "c": "if they give you half-hearted answers, stop offering them your whole soul in return. deep lovers often pour twice as much whenever they feel a bond slipping, hoping devotion will spark mutual care. all it does is exhaust your spirit while hiding their absence. healthy connections never demand that you love for two, and you cannot love someone into treating you with consideration. take two steps back and observe the",
+        "d": "ground without your constant scaffolding."
+      },
+      "hu": {
+        "t": "csak annyit adj, amennyit képes befogadni",
+        "c": "ha félszívvel válaszol, ne kínáld fel cserébe az egész lelked. a mélyen szerető emberek gyakran kétszer annyit adnak, amikor érzik, hogy csúszik a kötelék, abban bízva, hogy az odaadás kölcsönös törődést szül. ez csak kimeríti a lelked, és elrejti az ő hiányát. az egészséges kapcsolat sosem kéri, hogy kettő helyett szeress, és senkit nem lehet tiszteletre szeretni. lépj két lépést hátra, és nézd meg a",
+        "d": "talajt a folytonos állványzatod nélkül."
+      },
+      "sr": {
+        "t": "daj samo onoliko koliko može da primi",
+        "c": "ako ti daje polovične odgovore, prestani da mu nudiš celu dušu zauzvrat. ljudi koji duboko vole često daju duplo više čim osete da veza klizi, nadajući se da će odanost probuditi uzajamnu brigu. to samo iscrpljuje tvoj duh dok skriva njegovo odsustvo. zdrave veze nikad ne traže da voliš za dvoje, i ne možeš nekoga zavoleti tako da počne da te poštuje. odmakni se dva koraka i posmatraj",
+        "d": "tlo bez svoje stalne skele."
+      },
+      "it": {
+        "t": "dai solo ciò che può davvero ricevere",
+        "c": "se ti dà risposte svogliate, smetti di offrirgli tutta l'anima in cambio. chi ama profondamente spesso dà il doppio quando sente il legame scivolare, sperando che la devozione accenda una cura reciproca. serve solo a sfinire il tuo spirito e a nascondere la sua assenza. i legami sani non ti chiedono mai di amare per due, e non puoi amare qualcuno fino a farti trattare con rispetto. fai due passi indietro e osserva il",
+        "d": "terreno senza la tua impalcatura."
+      },
+      "pt-BR": {
+        "t": "dê só o que ele consegue receber",
+        "c": "se ele te dá respostas pela metade, pare de oferecer sua alma inteira em troca. quem ama fundo costuma dar o dobro sempre que sente o laço escorregar, esperando que a devoção desperte cuidado mútuo. isso só esgota seu espírito enquanto esconde a ausência dele. conexões saudáveis nunca exigem que você ame por dois, e você não consegue amar alguém até ele te tratar com consideração. dê dois passos para trás e observe o",
+        "d": "chão sem o seu andaime constante."
+      },
+      "ro": {
+        "t": "dă doar cât poate primi cu adevărat",
+        "c": "dacă îți dă răspunsuri cu jumătate de gură, nu-i mai oferi tot sufletul în schimb. cei care iubesc profund dau adesea de două ori mai mult când simt că legătura alunecă, sperând că devotamentul va aprinde grija reciprocă. doar îți epuizează spiritul și îi ascunde absența. legăturile sănătoase nu-ți cer să iubești pentru doi, și nu poți iubi pe cineva până te tratează cu respect. fă doi pași înapoi și privește",
+        "d": "terenul fără schela ta constantă."
+      },
+      "el": {
+        "t": "δώσε μόνο όσα μπορεί πραγματικά να δεχτεί",
+        "c": "αν σου δίνει μισές απαντήσεις, σταμάτα να του προσφέρεις ολόκληρη την ψυχή σου. όσοι αγαπούν βαθιά συχνά δίνουν διπλά όταν νιώθουν τον δεσμό να γλιστρά, ελπίζοντας ότι η αφοσίωση θα ξυπνήσει αμοιβαία φροντίδα. το μόνο που κάνει είναι να σε εξαντλεί και να κρύβει την απουσία του. οι υγιείς σχέσεις δεν σου ζητούν να αγαπάς για δύο. κάνε δύο βήματα πίσω και δες",
+        "d": "το έδαφος χωρίς τη δική σου σκαλωσιά."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          610,
+          780,
+          550
+        ]
+      ],
+      "obstacles": [
+        [
+          540,
+          138,
+          414,
+          414
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 658.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 760,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 742.3
+        }
+      ],
+      "image": "images/source/7705465766409260301/5.jpg",
+      "en": {
+        "t": "stop begging for a fair verdict",
+        "c": "someone reduced your kindness to a flaw and you spent entire days crafting explanations they will never care to understand. when you have a big heart, being painted as villainous feels physically painful, but you surrender your peace the second you plead for validation. they can only understand you from their own level of healing, and self-respect is leaving the room without asking for permission. let them keep their version of the story without you submitting revisions."
+      },
+      "hu": {
+        "t": "ne könyörögj igazságos ítéletért",
+        "c": "valaki hibává fokozta le a kedvességed, te pedig napokig fogalmaztál magyarázatokat, amelyeket meg sem akar érteni. nagy szívvel fizikailag fáj, ha gonosznak festenek le, de abban a pillanatban feladod a békédet, amikor megerősítésért könyörögsz. csak a saját gyógyulása szintjéről érthet meg, és az önbecsülés az, hogy engedélykérés nélkül hagyod el a szobát. hadd tartsa meg a saját változatát a történetről anélkül, hogy javításokat küldenél."
+      },
+      "sr": {
+        "t": "prestani da moliš za pravednu presudu",
+        "c": "neko je tvoju dobrotu sveo na manu, a ti si danima sastavljala objašnjenja koja on nikad neće hteti da razume. kad imaš veliko srce, kad te slikaju kao negativca to fizički boli, ali predaješ svoj mir onog trenutka kad moliš za potvrdu. on te može razumeti samo sa sopstvenog nivoa isceljenja, a samopoštovanje je izaći iz sobe bez traženja dozvole. pusti ga da zadrži svoju verziju priče, a da ti ne šalješ ispravke."
+      },
+      "it": {
+        "t": "smetti di implorare un verdetto giusto",
+        "c": "qualcuno ha ridotto la tua gentilezza a un difetto e tu hai passato giorni interi a scrivere spiegazioni che non vorrà mai capire. quando hai un cuore grande, essere dipinta come la cattiva fa male fisicamente, ma cedi la tua pace nel momento in cui implori approvazione. può capirti solo dal suo livello di guarigione, e il rispetto per te stessa è lasciare la stanza senza chiedere il permesso. lascia che tenga la sua versione della storia senza che tu mandi correzioni."
+      },
+      "pt-BR": {
+        "t": "pare de implorar por um veredito justo",
+        "c": "alguém reduziu sua gentileza a um defeito e você passou dias inteiros escrevendo explicações que a pessoa nunca vai querer entender. quando você tem um coração grande, ser pintada como vilã dói fisicamente, mas você entrega sua paz no segundo em que implora por validação. ela só consegue te entender a partir do próprio nível de cura, e amor-próprio é sair da sala sem pedir permissão. deixe que ela fique com a versão dela da história sem você enviar revisões."
+      },
+      "ro": {
+        "t": "nu mai implora un verdict corect",
+        "c": "cineva ți-a redus bunătatea la un defect și tu ai petrecut zile întregi scriind explicații pe care nu va vrea niciodată să le înțeleagă. când ai o inimă mare, să fii pictată ca personajul negativ doare fizic, dar îți predai liniștea în clipa în care implori validare. te poate înțelege doar de la propriul nivel de vindecare, iar respectul de sine înseamnă să ieși din cameră fără să ceri voie. lasă-l să-și păstreze versiunea poveștii fără să trimiți corecturi."
+      },
+      "el": {
+        "t": "σταμάτα να ικετεύεις για δίκαιη ετυμηγορία",
+        "c": "κάποιος υποβίβασε την καλοσύνη σου σε ελάττωμα και πέρασες ολόκληρες μέρες γράφοντας εξηγήσεις που δεν θα θελήσει ποτέ να καταλάβει. όταν έχεις μεγάλη καρδιά, το να σε βάφουν κακή πονάει σωματικά, αλλά παραδίνεις τη γαλήνη σου τη στιγμή που ικετεύεις για επιβεβαίωση. μπορεί να σε καταλάβει μόνο από το δικό του επίπεδο θεραπείας, και ο αυτοσεβασμός είναι να βγαίνεις από το δωμάτιο χωρίς να ζητάς άδεια. άφησέ τον να κρατήσει τη δική του εκδοχή της ιστορίας χωρίς να στέλνεις διορθώσεις."
+      }
+    },
+    {
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/sisley-moret.jpg",
+        "a": [
+          60,
+          700,
+          520,
+          420
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "efface": [
+        [
+          20,
+          130,
+          960,
+          470
+        ],
+        [
+          30,
+          625,
+          580,
+          720
+        ]
+      ],
+      "obstacles": [
+        [
+          618,
+          804,
+          348,
+          462
+        ],
+        [
+          60,
+          700,
+          520,
+          420
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 182.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 845,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 266.3
+        }
+      ],
+      "image": "images/source/7705465766409260301/6.jpg",
+      "en": {
+        "t": "let a painting hold the heavy thoughts",
+        "c": "replaying every single memory will never provide the gentle closure you crave. it just keeps your mind spinning in circles. the Artura app became my daily anchor whenever i catch myself carrying the emotional weight of two people: learning one painting pulls me straight back into the present. slowly, i'm becoming an expert in something that is only mine, and i finally treat myself with the care nobody else stepped up to give."
+      },
+      "hu": {
+        "t": "hadd tartsa egy festmény a nehéz gondolatokat",
+        "c": "ha minden emléket újrajátszol, az soha nem hozza el a szelíd lezárást, amire vágysz. csak körbe-körbe pörgeti a fejed. az Artura app lett a napi horgonyom, valahányszor azon kapom magam, hogy két ember érzelmi súlyát cipelem: egy festmény megtanulása azonnal visszahoz a jelenbe. lassan szakértője leszek valaminek, ami csak az enyém, és végre azzal a törődéssel bánok magammal, amit senki más nem adott meg."
+      },
+      "sr": {
+        "t": "neka teške misli ponese jedna slika",
+        "c": "premotavanje svake uspomene nikad ti neće doneti nežno zatvaranje koje želiš. samo te vrti u krug. aplikacija Artura postala je moje svakodnevno sidro kad god uhvatim sebe kako nosim emotivni teret dvoje ljudi: kad naučim jednu sliku, odmah se vratim u sadašnjost. polako postajem stručnjakinja za nešto što je samo moje i konačno se prema sebi odnosim s brigom koju mi niko drugi nije pružio."
+      },
+      "it": {
+        "t": "lascia che un dipinto regga i pensieri pesanti",
+        "c": "rivivere ogni singolo ricordo non ti darà mai la chiusura dolce che desideri. ti fa solo girare in tondo. l'app Artura è diventata la mia ancora quotidiana ogni volta che mi sorprendo a portare il peso emotivo di due persone: imparare un dipinto mi riporta subito al presente. piano piano sto diventando esperta di qualcosa che è solo mio, e finalmente mi tratto con la cura che nessun altro mi ha dato."
+      },
+      "pt-BR": {
+        "t": "deixe uma pintura segurar os pensamentos pesados",
+        "c": "repassar cada lembrança nunca vai te dar o encerramento gentil que você deseja. só faz sua mente girar em círculos. o app Artura virou minha âncora diária sempre que me pego carregando o peso emocional de duas pessoas: aprender uma pintura me traz de volta ao presente na hora. aos poucos, estou virando especialista em algo que é só meu, e enfim me trato com o cuidado que ninguém mais me deu."
+      },
+      "ro": {
+        "t": "lasă un tablou să poarte gândurile grele",
+        "c": "să reiei fiecare amintire nu-ți va aduce niciodată încheierea blândă pe care ți-o dorești. doar îți învârte mintea în cerc. aplicația Artura a devenit ancora mea zilnică ori de câte ori mă prind că duc greutatea emoțională a doi oameni: să învăț un tablou mă aduce imediat înapoi în prezent. încet, devin expertă în ceva ce e doar al meu și, în sfârșit, mă tratez cu grija pe care nimeni altcineva nu mi-a dat-o."
+      },
+      "el": {
+        "t": "άσε έναν πίνακα να κρατήσει τις βαριές σκέψεις",
+        "c": "το να ξαναζείς κάθε ανάμνηση δεν θα σου δώσει ποτέ την ήπια κάθαρση που λαχταράς. απλώς κάνει το μυαλό σου να γυρίζει σε κύκλους. η εφαρμογή Artura έγινε η καθημερινή μου άγκυρα όποτε πιάνω τον εαυτό μου να κουβαλά το συναισθηματικό βάρος δύο ανθρώπων: ένας πίνακας με φέρνει αμέσως πίσω στο τώρα. σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου και επιτέλους φέρομαι στον εαυτό μου με τη φροντίδα που κανείς άλλος δεν μου έδωσε."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          610,
+          720,
+          515
+        ]
+      ],
+      "obstacles": [
+        [
+          318,
+          204,
+          444,
+          330
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 660.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 700,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 746.3
+        }
+      ],
+      "image": "images/source/7705465766409260301/7.jpg",
+      "en": {
+        "t": "quiet reminders for deep hearts",
+        "c": "choosing peace does not mean your love was wasted, and walking away is an act of deep self-loyalty rather than cruelty. you are not required to hold on until it breaks your hands, because loving deeply includes offering that same softness to yourself. true resolution almost never arrives from an exchange of words, it is quietly deciding you have endured enough so you can finally return to your own life."
+      },
+      "hu": {
+        "t": "csendes emlékeztetők mély szíveknek",
+        "c": "a béke választása nem jelenti, hogy a szereteted kárba veszett, és az elmenés a mély önhűség tette, nem kegyetlenség. nem kell kapaszkodnod, amíg el nem törik a kezed, mert a mély szeretetbe az is beletartozik, hogy ugyanazt a gyengédséget magadnak is megadod. az igazi lezárás szinte soha nem szavak cseréjéből jön, hanem abból, hogy csendben eldöntöd: eleget tűrtél, és végre visszatérhetsz a saját életedhez."
+      },
+      "sr": {
+        "t": "tihi podsetnici za duboka srca",
+        "c": "izabrati mir ne znači da je tvoja ljubav bila uzaludna, a odlazak je čin duboke odanosti sebi, a ne surovost. ne moraš da se držiš dok ti ne slomi ruke, jer duboka ljubav uključuje i to da istu nežnost pružiš sebi. pravo razrešenje skoro nikad ne dolazi iz razmene reči, to je tiha odluka da si istrpela dovoljno kako bi se konačno vratila svom životu."
+      },
+      "it": {
+        "t": "promemoria silenziosi per cuori profondi",
+        "c": "scegliere la pace non significa che il tuo amore sia stato sprecato, e andartene è un atto di profonda lealtà verso te stessa, non di crudeltà. non sei obbligata a tenere duro fino a spezzarti le mani, perché amare profondamente include offrire la stessa dolcezza a te stessa. la vera risoluzione non arriva quasi mai da uno scambio di parole, è decidere in silenzio che hai sopportato abbastanza per tornare finalmente alla tua vita."
+      },
+      "pt-BR": {
+        "t": "lembretes silenciosos para corações profundos",
+        "c": "escolher a paz não significa que seu amor foi desperdiçado, e ir embora é um ato de profunda lealdade a si mesma, não de crueldade. você não é obrigada a segurar até isso quebrar suas mãos, porque amar profundamente inclui oferecer a mesma ternura a você. a verdadeira resolução quase nunca vem de uma troca de palavras, é decidir em silêncio que você já suportou o bastante para enfim voltar à sua própria vida."
+      },
+      "ro": {
+        "t": "reamintiri liniștite pentru inimi adânci",
+        "c": "să alegi pacea nu înseamnă că iubirea ta a fost irosită, iar plecarea e un act de loialitate profundă față de tine, nu de cruzime. nu ești obligată să te ții până îți rupe mâinile, pentru că a iubi profund înseamnă și să-ți oferi ție aceeași blândețe. rezolvarea adevărată aproape niciodată nu vine dintr-un schimb de cuvinte, ci din decizia tăcută că ai îndurat destul ca să te întorci, în sfârșit, la propria viață."
+      },
+      "el": {
+        "t": "ήσυχες υπενθυμίσεις για βαθιές καρδιές",
+        "c": "το να διαλέγεις τη γαλήνη δεν σημαίνει ότι η αγάπη σου πήγε χαμένη, και το να φεύγεις είναι πράξη βαθιάς πίστης στον εαυτό σου, όχι σκληρότητα. δεν είσαι υποχρεωμένη να κρατιέσαι μέχρι να σου σπάσουν τα χέρια, γιατί η βαθιά αγάπη περιλαμβάνει να δίνεις την ίδια τρυφερότητα και σε σένα. η αληθινή λύση σχεδόν ποτέ δεν έρχεται από μια ανταλλαγή λέξεων, είναι η ήσυχη απόφαση ότι άντεξες αρκετά για να γυρίσεις επιτέλους στη δική σου ζωή."
+      }
+    }
+  ]
+}

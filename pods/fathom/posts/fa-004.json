@@ -28,7 +28,8 @@
   "et": "10/10 oskust, mida õppida enne 25",
   "fi": "10/10 taitoa, jotka kannattaa oppia ennen 25:tä",
   "sr": "10/10 veština koje treba naučiti pre 25.",
-  "el": "10/10 δεξιότητες να μάθεις πριν τα 25"
+  "el": "10/10 δεξιότητες να μάθεις πριν τα 25",
+  "bg": "10/10 умения, които да научиш преди 25"
  },
  "legendes": {
   "en": "10/10 Skills To Learn Before You Are 25 #selfimprovement #learnontiktok #selfmastery",
@@ -52,13 +53,14 @@
   "et": "10/10 oskust, mida õppida enne 25 #oskused #eneseareng #õppimine",
   "fi": "10/10 taitoa, jotka kannattaa oppia ennen 25:tä #taidot #itsensäkehittäminen #oppiminen",
   "sr": "10/10 veština koje treba naučiti pre 25. #veštine #ličnirazvoj #učenje",
-  "el": "10/10 δεξιότητες να μάθεις πριν τα 25 #δεξιότητες #αυτοβελτίωση #μάθηση"
+  "el": "10/10 δεξιότητες να μάθεις πριν τα 25 #δεξιότητες #αυτοβελτίωση #μάθηση",
+  "bg": "10/10 умения, които да научиш преди 25 #умения #саморазвитие #учене"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7478486760792673025"
  },
- "notes": "Sophia en carte d'appli à l'étape 3 « LEARN A BIT OF EVERYTHING », au milieu de la liste (leur slide Fathomly de fin disparaît). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en bandeau (une ligne en Inter Black) ; quatre compétences à nous, une vraie vidéo par langue. 19/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « parler à n'importe qui » devient le langage corporel en sl, nl et sv. 21/11 : ajouté en lt, no, et et fi ; faute de vidéo native, « parler à n'importe qui » devient « dire non » en lt, et et fi, et le langage corporel en no. 24/11 : ajouté en sr (latinica) et el.",
+ "notes": "Sophia en carte d'appli à l'étape 3 « LEARN A BIT OF EVERYTHING », au milieu de la liste (leur slide Fathomly de fin disparaît). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en bandeau (une ligne en Inter Black) ; quatre compétences à nous, une vraie vidéo par langue. 19/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « parler à n'importe qui » devient le langage corporel en sl, nl et sv. 21/11 : ajouté en lt, no, et et fi ; faute de vidéo native, « parler à n'importe qui » devient « dire non » en lt, et et fi, et le langage corporel en no. 24/11 : ajouté en sr (latinica) et el. 09/12 : ajouté en bg ; vidéos natives sauf, en anglais : argent (miniature bulgare avec un visage tiers) et cuisine (vidéos bulgares de marque ou hors sujet).",
  "slides": [
   {
    "type": "couverture",
@@ -502,6 +504,26 @@
       }
      ]
     ]
+   },
+   "bg": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "УМЕНИЯ, КОИТО ДА",
+     [
+      {
+       "t": "НАУЧИШ ПРЕДИ "
+      },
+      {
+       "t": "25",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -818,6 +840,21 @@
      "date": "πριν από 1 έτος",
      "duree": "7:05",
      "avatar": "https://yt3.ggpht.com/TyZ9qoU12WE1pEeM-v4go_fXTjKGdY9N2XX1dtUTO2t4GfzrsIqY8SxJge4MiqJbQxB2LWG3Ng=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ КАК РАБОТЯТ ПАРИТЕ"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "A9Xq3FGjpZA",
+     "titre": "Explaining Basic Financial Concepts YOU Should Understand",
+     "chaine": "EverythingProfessor",
+     "vues": "2.5M views",
+     "date": "1 year ago",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1136,6 +1173,21 @@
      "duree": "17:21",
      "avatar": "https://yt3.ggpht.com/zLhd5zh39dlfC6kxZ_gBma76j2N5wR9oYhJhfb3kp1l5-0WMLuZKx03Ym9zvbjK4OuY37diO=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "КАК ДА ГОВОРИШ С ВСЕКИ"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "5hirwW6iN6A",
+     "titre": "6 начина как да заговориш ВСЕКИ уверено 💫",
+     "chaine": "Maria Lozanova",
+     "vues": "45 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/shhZcz291oOF-BIPnhQb_NLGtEtp-5B8Os0SfBTg8R9NxPTAKEFv8sVY5CxgzShyo0XphyhIabQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1408,6 +1460,19 @@
      "texte": [
       "μάθε κάτι νέο κάθε μέρα,",
       "σε 5 λεπτά."
+     ]
+    }
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ ПО МАЛКО ОТ ВСИЧКО"
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново всеки ден,",
+      "за 5 минути."
      ]
     }
    }
@@ -1727,6 +1792,21 @@
      "duree": "19:11",
      "avatar": "https://yt3.ggpht.com/2a2cAmMd68og0VQLOHDXcPc5TaqMWervW9zKs2rMrhCv766ns57E8YocrLidZxuHAqNtPNuHvA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ ОСНОВНА ПЪРВА ПОМОЩ"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "_XQhG7j52wE",
+     "titre": "Как се оказва първа помощ?",
+     "chaine": "JivotatDnes.bg",
+     "vues": "39 хил. показвания",
+     "date": "преди 11 години",
+     "duree": "8:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lH0Di-XuVjY5Nbu4Qp7gcc1QuQGwolvTat5GVfan1DAg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2043,6 +2123,21 @@
      "date": "πριν από 1 έτος",
      "duree": "4:18",
      "avatar": "https://yt3.ggpht.com/wHn36aFGmGLWR4BCplia4oFw_ttPCXBKDKnYg4LhzBkfAjUNJkLi-zyarBTyttvooP0AyYA9=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ ДА ГОТВИШ"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "ZJy1ajvMU1k",
+     "titre": "How To Master 5 Basic Cooking Skills | Gordon Ramsay",
+     "chaine": "Gordon Ramsay",
+     "vues": "39M views",
+     "date": "10 years ago",
+     "duree": "7:40",
+     "avatar": "https://yt3.ggpht.com/iu8M-gugkNvz-lHxC1sMEfAlL7ONWbP91c5SM9bb98oCJAcYUl0HIAMZFFR2Dd-soGag1Y1y8A=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

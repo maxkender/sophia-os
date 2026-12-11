@@ -1,0 +1,670 @@
+{
+ "id": "at-057",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@runwithella60/photo/7704417385981431071",
+  "vues": 272400,
+  "publie_le": "2026-11-04",
+  "accroche": "winter runs / do and don’ts"
+ },
+ "titre": {
+  "en": "winter runs do and don’ts",
+  "fr": "courir l’hiver : les do & don’ts",
+  "de": "laufen im winter: die do & don’ts",
+  "it": "correre d’inverno: i do & don’ts",
+  "es-419": "correr en invierno: los do & don’ts",
+  "hu": "téli futás: a do & don’ts",
+  "ro": "alergat iarna: do & don’ts",
+  "tr": "kışın koşu: do & don’ts",
+  "el": "τρέξιμο τον χειμώνα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#coldrun #girlswhorun #runningtips #running #winterrunning",
+  "fr": "#courseapied #hiver #running #girlswhorun #conseil",
+  "de": "#laufen #winterlaufen #running #girlswhorun #lauftipps",
+  "it": "#corsa #inverno #running #girlswhorun #consiglirunning",
+  "es-419": "#correr #invierno #running #girlswhorun #tipsderunning",
+  "hu": "#futás #tél #running #girlswhorun #futótippek",
+  "ro": "#alergare #iarna #running #girlswhorun #sfaturi",
+  "tr": "#koşu #kış #running #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #χειμώνας #running #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « winter runs do and don’ts » (@runwithella60, nouveau compte modèle, 272 k, 04/11), 1er de la liste « Posts prouvés à refaire » du 11/12, slides relevées avec Apify : ses 4 moments (layers, warm up, the run, back home) et leurs objets, sa page Pacewell remplacée par une slide « le lendemain » pour que la carte Calyra (au milieu des « Do » de « back home », à côté d'une soupe chaude comme la sienne) ne soit pas la dernière. Aucune marque (les siennes : Nike, AirPods). Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-hiver.png",
+   "en": {
+    "titre": "winter runs\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir l’hiver :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufen im winter:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre d’inverno:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr en invierno:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "téli futás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat iarna:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "kışın koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο τον χειμώνα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/legging.png",
+    "images/objets/chaussettes.png",
+    "images/objets/coupe-vent.png"
+   ],
+   "dont": [
+    "images/objets/tshirt-coton.png",
+    "images/objets/echarpe.png"
+   ],
+   "en": {
+    "titre": "layers",
+    "do": [
+     "thermal\nleggings",
+     "merino\nsocks",
+     "a light\nwindbreaker"
+    ],
+    "dont": [
+     "cotton\nlayers",
+     "a big scarf"
+    ]
+   },
+   "fr": {
+    "titre": "les couches",
+    "do": [
+     "un legging\nthermique",
+     "chaussettes\nmérinos",
+     "un coupe-vent\nléger"
+    ],
+    "dont": [
+     "des couches\nen coton",
+     "une grosse\nécharpe"
+    ]
+   },
+   "de": {
+    "titre": "die schichten",
+    "do": [
+     "thermo-\nleggings",
+     "merino-\nsocken",
+     "leichte\nwindjacke"
+    ],
+    "dont": [
+     "baumwoll-\nschichten",
+     "ein dicker\nschal"
+    ]
+   },
+   "it": {
+    "titre": "gli strati",
+    "do": [
+     "leggings\ntermici",
+     "calze in\nmerino",
+     "un antivento\nleggero"
+    ],
+    "dont": [
+     "strati di\ncotone",
+     "una sciarpa\nenorme"
+    ]
+   },
+   "es-419": {
+    "titre": "las capas",
+    "do": [
+     "leggings\ntérmicos",
+     "calcetines\nde merino",
+     "rompevientos\nligero"
+    ],
+    "dont": [
+     "capas de\nalgodón",
+     "una bufanda\nenorme"
+    ]
+   },
+   "hu": {
+    "titre": "a rétegek",
+    "do": [
+     "termó\nleggings",
+     "merinó\nzokni",
+     "könnyű\nszéldzseki"
+    ],
+    "dont": [
+     "pamut\nrétegek",
+     "vastag sál"
+    ]
+   },
+   "ro": {
+    "titre": "straturile",
+    "do": [
+     "colanți\ntermici",
+     "șosete\nmerinos",
+     "o geacă\nde vânt"
+    ],
+    "dont": [
+     "straturi\nde bumbac",
+     "un fular\ngros"
+    ]
+   },
+   "tr": {
+    "titre": "katmanlar",
+    "do": [
+     "termal\ntayt",
+     "merinos\nçorap",
+     "ince\nrüzgarlık"
+    ],
+    "dont": [
+     "pamuklu\nkatmanlar",
+     "kalın atkı"
+    ]
+   },
+   "el": {
+    "titre": "τα στρώματα",
+    "do": [
+     "ισοθερμικό\nκολάν",
+     "μάλλινες\nκάλτσες",
+     "ελαφρύ\nαντιανεμικό"
+    ],
+    "dont": [
+     "βαμβακερά\nστρώματα",
+     "χοντρό\nκασκόλ"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tapis-yoga.png",
+    "images/objets/gants.png",
+    "images/objets/the.png"
+   ],
+   "dont": [
+    "images/objets/elastique.png",
+    "images/objets/doudoune.png"
+   ],
+   "en": {
+    "titre": "warm up",
+    "do": [
+     "warm up\ninside",
+     "thin gloves",
+     "warm water\nfirst"
+    ],
+    "dont": [
+     "stretching\nin the cold",
+     "too many\nlayers"
+    ]
+   },
+   "fr": {
+    "titre": "l’échauffement",
+    "do": [
+     "s’échauffer\ndedans",
+     "des gants\nfins",
+     "de l’eau\ntiède avant"
+    ],
+    "dont": [
+     "s’étirer\ndans le froid",
+     "trop de\ncouches"
+    ]
+   },
+   "de": {
+    "titre": "aufwärmen",
+    "do": [
+     "drinnen\naufwärmen",
+     "dünne\nhandschuhe",
+     "erst warmes\nwasser"
+    ],
+    "dont": [
+     "dehnen\nin der kälte",
+     "zu viele\nschichten"
+    ]
+   },
+   "it": {
+    "titre": "riscaldamento",
+    "do": [
+     "scaldarti\nin casa",
+     "guanti\nsottili",
+     "prima acqua\ntiepida"
+    ],
+    "dont": [
+     "stretching\nal freddo",
+     "troppi\nstrati"
+    ]
+   },
+   "es-419": {
+    "titre": "calentamiento",
+    "do": [
+     "calentar\nadentro",
+     "guantes\ndelgados",
+     "agua tibia\nprimero"
+    ],
+    "dont": [
+     "estirar\nen el frío",
+     "demasiadas\ncapas"
+    ]
+   },
+   "hu": {
+    "titre": "bemelegítés",
+    "do": [
+     "bent\nbemelegíteni",
+     "vékony\nkesztyű",
+     "előbb\nlangyos víz"
+    ],
+    "dont": [
+     "nyújtás\na hidegben",
+     "túl sok\nréteg"
+    ]
+   },
+   "ro": {
+    "titre": "încălzirea",
+    "do": [
+     "încălzire\nînăuntru",
+     "mănuși\nsubțiri",
+     "apă caldă\nînainte"
+    ],
+    "dont": [
+     "stretching\nîn frig",
+     "prea multe\nstraturi"
+    ]
+   },
+   "tr": {
+    "titre": "ısınma",
+    "do": [
+     "içeride\nısın",
+     "ince\neldiven",
+     "önce ılık\nsu"
+    ],
+    "dont": [
+     "soğukta\nesneme",
+     "çok fazla\nkatman"
+    ]
+   },
+   "el": {
+    "titre": "ζέσταμα",
+    "do": [
+     "ζέσταμα\nμέσα",
+     "λεπτά\nγάντια",
+     "χλιαρό νερό\nπρώτα"
+    ],
+    "dont": [
+     "διατάσεις\nστο κρύο",
+     "πολλά\nστρώματα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/lunettes.png",
+    "images/objets/chaussures.png",
+    "images/objets/gilet.png"
+   ],
+   "dont": [
+    "images/objets/montre.png",
+    "images/objets/ecouteurs.png"
+   ],
+   "en": {
+    "titre": "the run",
+    "do": [
+     "run in\ndaylight",
+     "loops near\nhome",
+     "something\nreflective"
+    ],
+    "dont": [
+     "chasing your\nsummer pace",
+     "both earbuds\nnear traffic"
+    ]
+   },
+   "fr": {
+    "titre": "la sortie",
+    "do": [
+     "courir\nde jour",
+     "des boucles\nprès de toi",
+     "un truc\nréfléchissant"
+    ],
+    "dont": [
+     "viser ton\nallure d’été",
+     "deux écouteurs\ndans la rue"
+    ]
+   },
+   "de": {
+    "titre": "der lauf",
+    "do": [
+     "bei tageslicht\nlaufen",
+     "runden nah\nam zuhause",
+     "etwas, das\nreflektiert"
+    ],
+    "dont": [
+     "dein sommer-\ntempo jagen",
+     "zwei stöpsel\nim verkehr"
+    ]
+   },
+   "it": {
+    "titre": "la corsa",
+    "do": [
+     "corri\ncon la luce",
+     "giri vicino\na casa",
+     "qualcosa di\nriflettente"
+    ],
+    "dont": [
+     "inseguire il\npasso estivo",
+     "due auricolari\nnel traffico"
+    ]
+   },
+   "es-419": {
+    "titre": "la salida",
+    "do": [
+     "corre con\nluz de día",
+     "vueltas cerca\nde casa",
+     "algo\nreflectante"
+    ],
+    "dont": [
+     "tu ritmo\nde verano",
+     "dos audífonos\ncon tráfico"
+    ]
+   },
+   "hu": {
+    "titre": "a futás",
+    "do": [
+     "futás\nnappal",
+     "körök\nhaza közel",
+     "valami\nfényvisszaverő"
+    ],
+    "dont": [
+     "nyári tempó\nhajszolása",
+     "két fülest\nforgalomban"
+    ]
+   },
+   "ro": {
+    "titre": "alergarea",
+    "do": [
+     "aleargă\nziua",
+     "ture lângă\ncasă",
+     "ceva\nreflectorizant"
+    ],
+    "dont": [
+     "ritmul\nde vară",
+     "două căști\nîn trafic"
+    ]
+   },
+   "tr": {
+    "titre": "koşu",
+    "do": [
+     "gündüz\nkoş",
+     "eve yakın\ntur",
+     "yansıtıcı\nbir şey"
+    ],
+    "dont": [
+     "yaz temposunu\nkovalamak",
+     "trafikte\niki kulaklık"
+    ]
+   },
+   "el": {
+    "titre": "το τρέξιμο",
+    "do": [
+     "τρέξε\nμε φως",
+     "κύκλοι κοντά\nστο σπίτι",
+     "κάτι\nανακλαστικό"
+    ],
+    "dont": [
+     "ρυθμός\nκαλοκαιριού",
+     "δύο ακουστικά\nστον δρόμο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/soupe.png",
+    "calyra",
+    "images/objets/rouleau.png"
+   ],
+   "dont": [
+    "images/objets/tenue.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "back home",
+    "do": [
+     "a warm\nsoup",
+     "your macros in\nthe calyra app",
+     "foam roll\nsomewhere warm"
+    ],
+    "dont": [
+     "staying in\nwet clothes",
+     "ice-cold\ndrinks"
+    ]
+   },
+   "fr": {
+    "titre": "au retour",
+    "do": [
+     "une soupe\nchaude",
+     "tes macros via\nl’appli calyra",
+     "rouleau\nau chaud"
+    ],
+    "dont": [
+     "garder tes\nhabits trempés",
+     "des boissons\nglacées"
+    ]
+   },
+   "de": {
+    "titre": "zurück daheim",
+    "do": [
+     "eine warme\nsuppe",
+     "makros in der\ncalyra-app",
+     "rollen\nim warmen"
+    ],
+    "dont": [
+     "nasse kleider\nanbehalten",
+     "eiskalte\ngetränke"
+    ]
+   },
+   "it": {
+    "titre": "al rientro",
+    "do": [
+     "una zuppa\ncalda",
+     "i tuoi macro\nnell’app calyra",
+     "rullo\nal caldo"
+    ],
+    "dont": [
+     "restare\nbagnata",
+     "bevande\nghiacciate"
+    ]
+   },
+   "es-419": {
+    "titre": "de vuelta",
+    "do": [
+     "una sopa\ncaliente",
+     "tus macros en\nla app calyra",
+     "rodillo\nen lo cálido"
+    ],
+    "dont": [
+     "seguir con\nropa mojada",
+     "bebidas\nheladas"
+    ]
+   },
+   "hu": {
+    "titre": "otthon",
+    "do": [
+     "egy meleg\nleves",
+     "makrók a\ncalyra\nalkalmazásban",
+     "henger\na melegben"
+    ],
+    "dont": [
+     "vizes ruhában\nmaradni",
+     "jéghideg\nitalok"
+    ]
+   },
+   "ro": {
+    "titre": "acasă",
+    "do": [
+     "o supă\ncaldă",
+     "macro-urile în\naplicația\ncalyra",
+     "rulou\nla căldură"
+    ],
+    "dont": [
+     "să stai\nîn hainele ude",
+     "băuturi\nreci"
+    ]
+   },
+   "tr": {
+    "titre": "eve dönünce",
+    "do": [
+     "sıcak\nbir çorba",
+     "makrolar\ncalyra\nuygulamasında",
+     "sıcakta\nrulo"
+    ],
+    "dont": [
+     "ıslak\nkıyafetler",
+     "buz gibi\niçecekler"
+    ]
+   },
+   "el": {
+    "titre": "στο σπίτι",
+    "do": [
+     "μια ζεστή\nσούπα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ρολό\nστη ζέστη"
+    ],
+    "dont": [
+     "να μένεις\nμε βρεγμένα",
+     "παγωμένα\nποτά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bouillotte.png",
+    "images/objets/reveil.png",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/vieilles-baskets.png"
+   ],
+   "en": {
+    "titre": "the next day",
+    "do": [
+     "heat for\nstiff legs",
+     "a bit more\nsleep",
+     "water, even\nwhen cold"
+    ],
+    "dont": [
+     "back-to-back\nhard runs",
+     "worn soles\non icy paths"
+    ]
+   },
+   "fr": {
+    "titre": "le lendemain",
+    "do": [
+     "du chaud\nsur les jambes",
+     "un peu plus\nde sommeil",
+     "de l’eau,\nmême l’hiver"
+    ],
+    "dont": [
+     "du dur deux\njours de suite",
+     "semelles usées\nsur le verglas"
+    ]
+   },
+   "de": {
+    "titre": "am tag danach",
+    "do": [
+     "wärme für\nsteife beine",
+     "etwas mehr\nschlaf",
+     "wasser, auch\nbei kälte"
+    ],
+    "dont": [
+     "zwei harte\nläufe am stück",
+     "abgelaufene\nsohlen auf eis"
+    ]
+   },
+   "it": {
+    "titre": "il giorno dopo",
+    "do": [
+     "caldo sulle\ngambe rigide",
+     "un po’ più\ndi sonno",
+     "acqua anche\ncol freddo"
+    ],
+    "dont": [
+     "due corse\ndure di fila",
+     "suole lisce\nsul ghiaccio"
+    ]
+   },
+   "es-419": {
+    "titre": "al día siguiente",
+    "do": [
+     "calor en las\npiernas",
+     "dormir\nun poco más",
+     "agua aunque\nhaga frío"
+    ],
+    "dont": [
+     "dos salidas\nduras seguidas",
+     "suelas lisas\nen hielo"
+    ]
+   },
+   "hu": {
+    "titre": "másnap",
+    "do": [
+     "meleg a\nmerev lábra",
+     "egy kicsit\ntöbb alvás",
+     "víz akkor\nis, ha hideg"
+    ],
+    "dont": [
+     "kemény futás\nkét napig",
+     "kopott talp\njeges úton"
+    ]
+   },
+   "ro": {
+    "titre": "a doua zi",
+    "do": [
+     "căldură\npe picioare",
+     "puțin mai\nmult somn",
+     "apă și\npe frig"
+    ],
+    "dont": [
+     "două ture\ngrele la rând",
+     "tălpi uzate\npe gheață"
+    ]
+   },
+   "tr": {
+    "titre": "ertesi gün",
+    "do": [
+     "sert bacağa\nsıcak",
+     "biraz daha\nuyku",
+     "soğukta\nbile su"
+    ],
+    "dont": [
+     "üst üste\nzor koşu",
+     "buzda eskimiş\ntaban"
+    ]
+   },
+   "el": {
+    "titre": "την επόμενη μέρα",
+    "do": [
+     "ζέστη στα\nπόδια",
+     "λίγο\nπαραπάνω ύπνο",
+     "νερό και\nστο κρύο"
+    ],
+    "dont": [
+     "δύο δύσκολα\nσυνεχόμενα",
+     "φθαρμένες\nσόλες σε πάγο"
+    ]
+   }
+  }
+ ]
+}

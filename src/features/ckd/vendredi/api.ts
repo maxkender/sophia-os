@@ -95,7 +95,10 @@ export async function lireVendredi(lundi: string): Promise<LigneVendredi[]> {
     if ((data ?? []).length < 500) break;
   }
   // 11/12 (Max) : les inactifs (arrêtés à part par les inactifs automatiques) ne sont pas montrés ici.
-  const montrees = lignes.filter((l) => l.categorie !== "inactif");
+  // 12/12 (Max) : « ne me montre pas les gens qui ont 0 posts » : 0 post fait et proposés « Garder » (ils restent
+  // gardés). Un Kill proposé ou une décision déjà prise reste montré.
+  const montrees = lignes.filter((l) => l.categorie !== "inactif"
+    && !((l.donnees?.faits ?? 0) === 0 && l.decision_proposee === "keep" && !l.decision_max));
   const { data: orig, error: eOrig } = await supabase.rpc("vendredi_origines", { p_lundi: lundi });
   if (eOrig) throw eOrig;
   const parPosteur = new Map<string, OrigineVendredi[]>();

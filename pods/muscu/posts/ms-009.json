@@ -90,7 +90,8 @@
       "el": "«Θέλω να αδυνατίσω αλλά δεν ξέρω τι να φάω…»"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7544423963196198166/1.jpg"
   },
   {
    "image": "images/source/7544423963196198166/2.jpg",
@@ -127,7 +128,8 @@
       "el": "«Τότε αποθήκευσε αυτή τη λίστα!»"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7544423963196198166/2.jpg"
   },
   {
    "image": "images/source/7544423963196198166/3.jpg",
@@ -419,16 +421,16 @@
      "ys": {
       "fr": 384,
       "en": 384,
-      "sr": 402,
+      "sr": 384,
       "hu": 402,
-      "it": 402,
+      "it": 384,
       "pt-BR": 384,
-      "el": 384
+      "el": 402
      },
      "taille": 25,
      "couleur": "#120C03",
      "x": 102,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -441,7 +443,7 @@
       "hu": "Csirkemell",
       "it": "Petto di pollo",
       "pt-BR": "Peito de frango",
-      "el": "Στήθος κοτόπουλου"
+      "el": "Κοτόπουλο"
      }
     },
     {
@@ -451,14 +453,14 @@
       "en": 402,
       "sr": 402,
       "hu": 402,
-      "it": 402,
-      "pt-BR": 402,
+      "it": 384,
+      "pt-BR": 384,
       "el": 402
      },
      "taille": 25,
      "couleur": "#120C03",
      "x": 243,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -471,7 +473,7 @@
       "hu": "Fehér hal",
       "it": "Pesce bianco",
       "pt-BR": "Peixe branco",
-      "el": "Λευκό ψάρι"
+      "el": "Ψάρι"
      }
     },
     {
@@ -488,7 +490,7 @@
      "taille": 25,
      "couleur": "#120C03",
      "x": 102,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -518,7 +520,7 @@
      "taille": 25,
      "couleur": "#120C03",
      "x": 243,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -548,7 +550,7 @@
      "taille": 25,
      "couleur": "#120C03",
      "x": 92,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -568,17 +570,17 @@
      "y": 810,
      "ys": {
       "fr": 810,
-      "en": 828,
-      "sr": 828,
+      "en": 810,
+      "sr": 810,
       "hu": 828,
-      "it": 828,
+      "it": 810,
       "pt-BR": 810,
       "el": 828
      },
      "taille": 25,
      "couleur": "#120C03",
      "x": 246,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -608,7 +610,7 @@
      "taille": 25,
      "couleur": "#120C03",
      "x": 92,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -628,17 +630,17 @@
      "y": 1017,
      "ys": {
       "fr": 1017,
-      "en": 1035,
-      "sr": 1035,
+      "en": 1017,
+      "sr": 1017,
       "hu": 1035,
-      "it": 1035,
+      "it": 1017,
       "pt-BR": 1017,
       "el": 1017
      },
      "taille": 25,
      "couleur": "#120C03",
      "x": 243,
-     "largeur": 170,
+     "largeur": 135,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -810,7 +812,7 @@
       "fr": 640,
       "en": 640,
       "sr": 640,
-      "hu": 622,
+      "hu": 640,
       "it": 640,
       "pt-BR": 640,
       "el": 640
@@ -932,7 +934,7 @@
       "sr": 1010,
       "hu": 1010,
       "it": 1010,
-      "pt-BR": 992,
+      "pt-BR": 1010,
       "el": 1010
      },
      "taille": 25,
@@ -997,8 +999,8 @@
      },
      "taille": 25,
      "couleur": "#120C03",
-     "x": 1006,
-     "largeur": 170,
+     "x": 1000,
+     "largeur": 150,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -1041,7 +1043,7 @@
       "hu": "Mogyoróvaj",
       "it": "Burro di arachidi",
       "pt-BR": "Pasta de amendoim",
-      "el": "Φυστικοβούτυρο"
+      "el": "Βούτυρο φυστικιών"
      }
     },
     {
@@ -1057,8 +1059,8 @@
      },
      "taille": 25,
      "couleur": "#120C03",
-     "x": 1006,
-     "largeur": 170,
+     "x": 1000,
+     "largeur": 150,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -1107,7 +1109,7 @@
     {
      "y": 702,
      "ys": {
-      "fr": 720,
+      "fr": 702,
       "en": 720,
       "sr": 720,
       "hu": 720,
@@ -1117,8 +1119,8 @@
      },
      "taille": 25,
      "couleur": "#120C03",
-     "x": 1006,
-     "largeur": 170,
+     "x": 1000,
+     "largeur": 150,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -1140,7 +1142,7 @@
       "fr": 864,
       "en": 864,
       "sr": 864,
-      "hu": 864,
+      "hu": 882,
       "it": 864,
       "pt-BR": 864,
       "el": 882
@@ -1158,7 +1160,7 @@
       "fr": "Graines de tournesol",
       "en": "Sunflower seeds",
       "sr": "Seme suncokreta",
-      "hu": "Napraforgómag",
+      "hu": "Szotyola",
       "it": "Semi di girasole",
       "pt-BR": "Semente de girassol",
       "el": "Ηλιόσποροι"
@@ -1178,7 +1180,7 @@
      "taille": 25,
      "couleur": "#120C03",
      "x": 988,
-     "largeur": 170,
+     "largeur": 150,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -1238,7 +1240,7 @@
      "taille": 25,
      "couleur": "#120C03",
      "x": 995,
-     "largeur": 170,
+     "largeur": 150,
      "lignes": 2,
      "interligne": 1.48,
      "capitales": false,
@@ -1254,7 +1256,8 @@
       "el": "Σολομός"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7544423963196198166/3.jpg"
   },
   {
    "image": "images/source/7544423963196198166/3.jpg",
@@ -1352,7 +1355,8 @@
       "glucides": "Υδατάνθρακες"
      }
     }
-   }
+   },
+   "fond": "images/fond/7544423963196198166/3-vide.jpg"
   },
   {
    "image": "images/source/7541485654182612246/7.jpg",
@@ -1402,7 +1406,8 @@
       "el": "συμβουλές"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7541485654182612246/7.jpg"
   }
  ]
 }

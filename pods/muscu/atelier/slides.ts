@@ -193,7 +193,7 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   const espace = ctx.measureText(" ").width;
   const ombre = b.ombre ?? b.couleur === "noir";
   ls.forEach((l, i) => {
-    const y = (b.ys?.[langue] ?? b.y) + dy + i * pas;
+    const y = (b.ys ? (b.ys[langue] ?? b.y) : b.y + dy) + i * pas;
     const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
     let x = cx - w / 2;
     for (const m of l) {
@@ -211,8 +211,8 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
       x += ctx.measureText(m.t).width + espace;
     }
   });
-  // Les blocs suivants descendent des lignes ajoutées.
-  return (ls.length - 1) * pas;
+  // Les blocs suivants descendent des lignes ajoutées (sauf un bloc posé à sa ligne de base par langue, `ys`).
+  return b.ys ? 0 : (ls.length - 1) * pas;
 }
 
 function rectArrondi(ctx: SKRSContext2D, x: number, y: number, l: number, h: number, r: number) {

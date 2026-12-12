@@ -1,0 +1,522 @@
+{
+  "id": "pe-015",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7705197698982497566",
+    "vues": 13000,
+    "publie_le": "2026-11-06",
+    "accroche": "10/10 habits to be a more interesting person"
+  },
+  "titre": {
+    "en": "10/10 habits to be a more interesting person",
+    "hu": "10/10 szokás, hogy érdekesebb ember legyél",
+    "sr": "10/10 navika da budeš zanimljivija osoba",
+    "it": "10/10 abitudini per essere una persona più interessante",
+    "pt-BR": "10/10 hábitos para ser uma pessoa mais interessante",
+    "ro": "10/10 obiceiuri ca să fii o persoană mai interesantă",
+    "el": "10/10 συνήθειες για να γίνεις πιο ενδιαφέρουσα"
+  },
+  "legendes": {
+    "en": "three weeks into birdwatching and i already have some opinions.. #slowliving #dopaminedetox",
+    "hu": "három hete madarászom, és már vannak véleményeim..\n\n#lassúélet #dopaminméregtelenítés",
+    "sr": "tri nedelje posmatram ptice i već imam neka mišljenja..\n\n#sporiživot #dopamindetoks",
+    "it": "tre settimane di birdwatching e ho già delle opinioni..\n\n#slowliving #detoxdopamina",
+    "pt-BR": "três semanas observando pássaros e eu já tenho opiniões..\n\n#vidadevagar #detoxdedopamina",
+    "ro": "trei săptămâni de observat păsări și am deja niște păreri..\n\n#viațălentă #detoxdopamină",
+    "el": "τρεις εβδομάδες παρατηρώ πουλιά και έχω ήδη απόψεις..\n\n#αργήζωή #ντοπαμίνηdetox"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7491355853849627435"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 ; sa Helvetica : titres en Arimo Medium (graisse 550), textes en Arimo",
+  "images": {
+    "images/source/7705197698982497566/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7705197698982497566",
+      "slide": 1
+    },
+    "images/source/7705197698982497566/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7705197698982497566",
+      "slide": 2
+    },
+    "images/source/7705197698982497566/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7705197698982497566",
+      "slide": 3
+    },
+    "images/source/7705197698982497566/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7705197698982497566",
+      "slide": 4
+    },
+    "images/source/7705197698982497566/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7705197698982497566",
+      "slide": 5
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/pissarro-tuileries.jpg": {
+      "musee": "The Met",
+      "id": "437314",
+      "titre": "The Garden of the Tuileries on a Winter Afternoon",
+      "artiste": "Camille Pissarro",
+      "date": "1899",
+      "url": "https://www.metmuseum.org/art/collection/search/437314"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          70,
+          265,
+          880,
+          195
+        ]
+      ],
+      "obstacles": [
+        [
+          80,
+          496,
+          865,
+          649
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 333,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 950,
+          "approche": -0.025,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.75
+        }
+      ],
+      "image": "images/source/7705197698982497566/1.jpg",
+      "en": {
+        "t": "10/10 habits to be a more\ninteresting person"
+      },
+      "hu": {
+        "t": "10/10 szokás, hogy\nérdekesebb ember legyél"
+      },
+      "sr": {
+        "t": "10/10 navika da budeš\nzanimljivija osoba"
+      },
+      "it": {
+        "t": "10/10 abitudini per essere\nuna persona più interessante"
+      },
+      "pt-BR": {
+        "t": "10/10 hábitos para ser uma\npessoa mais interessante"
+      },
+      "ro": {
+        "t": "10/10 obiceiuri ca să fii\no persoană mai interesantă"
+      },
+      "el": {
+        "t": "10/10 συνήθειες για να γίνεις\nπιο ενδιαφέρουσα"
+      }
+    },
+    {
+      "efface": [
+        [
+          70,
+          185,
+          880,
+          225
+        ],
+        [
+          70,
+          1030,
+          880,
+          175
+        ]
+      ],
+      "obstacles": [
+        [
+          84,
+          450,
+          738,
+          553
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 85,
+          "base": 249,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 85,
+          "base": 345,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 800,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 84,
+          "base": 1085,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 820,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7705197698982497566/2.jpg",
+      "en": {
+        "t": "i. asking better questions",
+        "c": "skip “how are you.” ask what they've been obsessed with lately.",
+        "d": "in one study, people who asked more questions were liked more. curiosity is the whole trick."
+      },
+      "hu": {
+        "t": "i. jobb kérdéseket feltenni",
+        "c": "hagyd a „hogy vagy”-ot. kérdezd meg, mi köti le mostanában teljesen.",
+        "d": "egy kutatásban azokat kedvelték jobban, akik több kérdést tettek fel. a kíváncsiság az egész titka."
+      },
+      "sr": {
+        "t": "i. postavljati bolja pitanja",
+        "c": "preskoči „kako si.” pitaj čime su u poslednje vreme opsednuti.",
+        "d": "u jednom istraživanju, ljudi koji su postavljali više pitanja bili su omiljeniji. radoznalost je ceo trik."
+      },
+      "it": {
+        "t": "i. fare domande migliori",
+        "c": "salta il “come stai.” chiedi di cosa sono ossessionati ultimamente.",
+        "d": "in uno studio, chi faceva più domande piaceva di più. la curiosità è tutto il trucco."
+      },
+      "pt-BR": {
+        "t": "i. fazer perguntas melhores",
+        "c": "pule o “tudo bem?”. pergunte com o que a pessoa anda obcecada.",
+        "d": "num estudo, quem fazia mais perguntas era mais querido. curiosidade é o truque todo."
+      },
+      "ro": {
+        "t": "i. să pui întrebări mai bune",
+        "c": "sari peste „ce faci.” întreabă ce îi obsedează în ultima vreme.",
+        "d": "într-un studiu, cei care puneau mai multe întrebări erau mai plăcuți. curiozitatea e tot secretul."
+      },
+      "el": {
+        "t": "i. να κάνεις καλύτερες ερωτήσεις",
+        "c": "άσε το «τι κάνεις.» ρώτα τι τους έχει κολλήσει τελευταία.",
+        "d": "σε μια έρευνα, όσοι έκαναν περισσότερες ερωτήσεις άρεσαν περισσότερο. η περιέργεια είναι όλο το κόλπο."
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          180,
+          880,
+          310
+        ],
+        [
+          80,
+          1020,
+          880,
+          175
+        ]
+      ],
+      "obstacles": [
+        [
+          94,
+          506,
+          654,
+          492
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 94,
+          "base": 246,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 94,
+          "base": 417,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 560,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 94,
+          "base": 1070,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 770,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7705197698982497566/3.jpg",
+      "en": {
+        "t": "ii. getting into\nsomething niche",
+        "c": "pottery, birdwatching, learning the drums..",
+        "d": "you finally have something to talk about besides school and what you watched last night."
+      },
+      "hu": {
+        "t": "ii. belemerülni\nvalami különlegesbe",
+        "c": "fazekasság, madárlesés, dobolni tanulni..",
+        "d": "végre van miről beszélned az iskolán és azon kívül, amit tegnap este néztél."
+      },
+      "sr": {
+        "t": "ii. zaljubiti se u nešto\nneobično",
+        "c": "grnčarstvo, posmatranje ptica, učenje bubnjeva..",
+        "d": "konačno imaš o čemu da pričaš osim škole i onoga što si gledala sinoć."
+      },
+      "it": {
+        "t": "ii. appassionarsi a\nqualcosa di insolito",
+        "c": "ceramica, birdwatching, imparare la batteria..",
+        "d": "finalmente hai qualcosa di cui parlare oltre alla scuola e a quello che hai visto ieri sera."
+      },
+      "pt-BR": {
+        "t": "ii. mergulhar em algo\ndiferente",
+        "c": "cerâmica, observar pássaros, aprender bateria..",
+        "d": "finalmente você tem assunto além da escola e do que assistiu ontem à noite."
+      },
+      "ro": {
+        "t": "ii. să te apuci de ceva\nneobișnuit",
+        "c": "olărit, observat păsări, învățat la tobe..",
+        "d": "în sfârșit ai despre ce să vorbești în afară de școală și de ce ai văzut aseară."
+      },
+      "el": {
+        "t": "ii. να μπεις σε κάτι\nιδιαίτερο",
+        "c": "κεραμική, πουλιά, μαθήματα ντραμς..",
+        "d": "επιτέλους έχεις κάτι να πεις πέρα από το σχολείο και ό,τι είδες χθες βράδυ."
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          205,
+          880,
+          380
+        ],
+        [
+          56,
+          620,
+          685,
+          432
+        ],
+        [
+          60,
+          1085,
+          880,
+          70
+        ]
+      ],
+      "obstacles": [
+        [
+          66,
+          629,
+          665,
+          413
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 75,
+          "base": 272,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 75,
+          "base": 465,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 770,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 77,
+          "base": 1136,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 770,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/pissarro-tuileries.jpg",
+        "a": [
+          66,
+          629,
+          665,
+          413
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "image": "images/source/7705197698982497566/4.jpg",
+      "en": {
+        "t": "iii. learning one painting\na day",
+        "c": "it's the easiest niche to pick up. ten quiet minutes after dinner and you have something real to talk about.",
+        "d": "i use the Artura app for this. slowly i'm becoming an expert in something that's only mine."
+      },
+      "hu": {
+        "t": "iii. naponta egy festményt\nmegtanulni",
+        "c": "ez a legkönnyebb hobbi a kezdéshez. tíz csendes perc vacsora után, és lesz miről igazán beszélned.",
+        "d": "ehhez az Artura appot használom. lassan szakértője leszek valaminek, ami csak az enyém."
+      },
+      "sr": {
+        "t": "iii. naučiti jednu sliku\ndnevno",
+        "c": "to je najlakši hobi za početak. deset tihih minuta posle večere i imaš o čemu stvarno da pričaš.",
+        "d": "za to koristim aplikaciju Artura. polako postajem stručnjakinja za nešto što je samo moje."
+      },
+      "it": {
+        "t": "iii. imparare un dipinto\nal giorno",
+        "c": "è la passione più facile da iniziare. dieci minuti tranquilli dopo cena e hai qualcosa di vero di cui parlare.",
+        "d": "per questo uso l'app Artura. piano piano sto diventando esperta di qualcosa che è solo mio."
+      },
+      "pt-BR": {
+        "t": "iii. aprender uma pintura\npor dia",
+        "c": "é o hobby mais fácil de começar. dez minutos depois do jantar e você tem assunto de verdade.",
+        "d": "eu uso o app Artura para isso. aos poucos estou virando especialista em algo que é só meu."
+      },
+      "ro": {
+        "t": "iii. să înveți un tablou\npe zi",
+        "c": "e cel mai ușor hobby de început. zece minute liniștite după cină și ai ceva adevărat despre care să vorbești.",
+        "d": "folosesc aplicația Artura pentru asta. încet, devin expertă în ceva ce e doar al meu."
+      },
+      "el": {
+        "t": "iii. να μαθαίνεις έναν πίνακα\nτη μέρα",
+        "c": "είναι το πιο εύκολο χόμπι για αρχή. δέκα ήσυχα λεπτά μετά το φαγητό και έχεις κάτι αληθινό να πεις.",
+        "d": "γι' αυτό χρησιμοποιώ την εφαρμογή Artura. σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου."
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          170,
+          880,
+          310
+        ],
+        [
+          60,
+          1035,
+          880,
+          175
+        ]
+      ],
+      "obstacles": [
+        [
+          73,
+          515,
+          672,
+          505
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 75,
+          "base": 235,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "base": 415,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 740,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 75,
+          "base": 1087,
+          "taille": 51,
+          "pas": 52,
+          "largeur": 780,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7705197698982497566/5.jpg",
+      "en": {
+        "t": "iv. going to a museum by\nyourself",
+        "c": "no one to talk to, so you actually look at things.",
+        "d": "you leave with opinions that are fully yours, which is most of what interesting means."
+      },
+      "hu": {
+        "t": "iv. egyedül elmenni\nmúzeumba",
+        "c": "nincs kivel beszélned, így tényleg megnézed a dolgokat.",
+        "d": "olyan véleményekkel jössz ki, amelyek teljesen a tieid, és nagyjából ezt jelenti érdekesnek lenni."
+      },
+      "sr": {
+        "t": "iv. otići sama\nu muzej",
+        "c": "nemaš s kim da pričaš, pa stvarno gledaš stvari.",
+        "d": "izađeš sa mišljenjima koja su potpuno tvoja, a to je uglavnom ono što znači biti zanimljiva."
+      },
+      "it": {
+        "t": "iv. andare al museo\nda sola",
+        "c": "nessuno con cui parlare, così guardi davvero le cose.",
+        "d": "esci con opinioni tutte tue, che è quasi tutto ciò che significa essere interessante."
+      },
+      "pt-BR": {
+        "t": "iv. ir a um museu\nsozinha",
+        "c": "ninguém para conversar, então você realmente olha as coisas.",
+        "d": "você sai com opiniões que são totalmente suas, e isso é quase tudo o que ser interessante significa."
+      },
+      "ro": {
+        "t": "iv. să mergi singură\nla muzeu",
+        "c": "n-ai cu cine să vorbești, așa că chiar te uiți la lucruri.",
+        "d": "pleci cu păreri care sunt complet ale tale, și cam asta înseamnă să fii interesantă."
+      },
+      "el": {
+        "t": "iv. να πας μόνη\nσε μουσείο",
+        "c": "κανείς να μιλήσεις, οπότε κοιτάς πραγματικά τα πράγματα.",
+        "d": "φεύγεις με απόψεις εντελώς δικές σου, και αυτό είναι σχεδόν όλο το νόημα του ενδιαφέροντος."
+      }
+    }
+  ]
+}

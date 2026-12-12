@@ -1,0 +1,309 @@
+{
+ "post_id": "7712951007180868872",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_14165ea4.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_032e018c.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_03a46d36.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 62,
+      "texte": "10/10 abitudini per tornare intelligenti",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 28,
+      "texte": "(edizione di nicchia #2)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 722,
+      "l": 562,
+      "h": 628,
+      "source": "sources/os_027656c7.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Study a painting for 10",
+      "minutes each week."
+     ],
+     "texte": "Un quadro, 10 minuti a settimana"
+    },
+    "T2": {
+     "en": [
+      "Pick a painting and stare at",
+      "it for 10 minutes. Examine",
+      "the colours, composition,",
+      "tiny details, symbolism, and",
+      "the things you probably",
+      "would've missed if you",
+      "glanced at it for three",
+      "seconds."
+     ],
+     "texte": "Scegli un quadro e guardalo per 10 minuti. Colori, composizione, piccoli dettagli, simbolismo e tutto quello che ti saresti perso guardandolo per [[tre secondi.]]"
+    },
+    "T3": {
+     "en": [
+      "It teaches you to observe."
+     ],
+     "texte": "Ti insegna a osservare."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_25e6cba4.jpg",
+      "boite": [
+       0,
+       0,
+       2880,
+       3840
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Keep a “stupid things”",
+      "journal"
+     ],
+     "texte": "Tieni un diario delle “cose stupide”"
+    },
+    "T2": {
+     "en": [
+      "Whenever you come across something",
+      "you don't understand, write it down. Could",
+      "be a weird fact, an unfamiliar word, or why",
+      "elephants can't fly. Write em all down and",
+      "investigate at least one question every",
+      "week."
+     ],
+     "texte": "Ogni volta che trovi qualcosa che non capisci, scrivilo: un fatto strano, una parola sconosciuta, perché gli elefanti non saltano. Scrivi tutto e [[approfondisci almeno una domanda a settimana.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00b3be1d.jpg",
+      "boite": [
+       0,
+       0,
+       1184,
+       880
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Read scientific papers",
+      "occasionally"
+     ],
+     "texte": "Leggi ogni tanto articoli scientifici"
+    },
+    "T2": {
+     "en": [
+      "Yeah, you probably won't",
+      "know what homeostasis or",
+      "morphogenesis means, but",
+      "that's the point. Pay attention",
+      "to the research question,",
+      "methodology, findings, and",
+      "whether the conclusions",
+      "make sense. And make sure",
+      "you get your thumbs ready"
+     ],
+     "texte": "Sì, probabilmente non saprai cosa vuol dire omeostasi, ed è proprio questo il punto. Guarda la domanda di ricerca, il metodo, i risultati e se le conclusioni hanno senso. E prepara i pollici, perché [[cercherai su Google di continuo.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_341721da.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Read hard books"
+     ],
+     "texte": "Leggi libri difficili"
+    },
+    "T2": {
+     "en": [
+      "Pick up books that introduce unfamiliar concepts,",
+      "challenge your assumptions, or make you pause",
+      "every three paragraphs to figure out what the hell",
+      "you just read. The Communist Manifesto was the",
+      "first hard book I read, and I had to Google what",
+      "bourgeoisie meant every 5 minutes, lol."
+     ],
+     "texte": "Scegli libri che ti presentano concetti nuovi, mettono in dubbio le tue idee o ti fanno fermare ogni tre paragrafi per capire cosa hai appena letto. Il mio primo è stato il Manifesto del Partito Comunista, e cercavo cosa volesse dire borghesia [[ogni 5 minuti.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04f592c7.jpg",
+      "boite": [
+       0,
+       0,
+       832,
+       1248
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play strategy games"
+     ],
+     "texte": "Gioca a giochi di strategia"
+    },
+    "T2": {
+     "en": [
+      "If you're gonna have fun, at least get smarter when",
+      "you're at it. Play more chess, Go, bridge, or anything",
+      "that forces you to think several moves ahead. They",
+      "teach you to anticipate consequences, recognise",
+      "patterns, and consider possibilities before making",
+      "decisions."
+     ],
+     "texte": "Se proprio devi divertirti, almeno diventa più sveglio. Scacchi, Go, bridge o qualsiasi cosa ti costringa a pensare a più mosse di distanza. Ti insegnano ad [[anticipare le conseguenze]], riconoscere schemi e valutare le possibilità prima di decidere."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1098d754.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "Sapere a piccole dosi",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 352,
+      "l": 520,
+      "taille": 29,
+      "texte": "Probabilmente hai decine di cose che ti incuriosiscono ma che non hai mai approfondito: civiltà antiche, fisica quantistica, come pensano i polpi."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 520,
+      "taille": 29,
+      "texte": "Il problema è che imparare qualcosa di solito vuol dire scavare tra ore di video e articoli."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 960,
+      "l": 520,
+      "taille": 29,
+      "texte": "La mia è una lezione di 5 minuti al giorno sull'[[app Sophia.]] Oggi: perché la porpora era il colore dei re."
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 420,
+      "l": 370,
+      "h": 710,
+      "source": "assets/sophia/it/accueil.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1160,
+      "l": 350,
+      "h": 140,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

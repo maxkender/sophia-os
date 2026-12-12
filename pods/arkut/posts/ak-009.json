@@ -1,0 +1,176 @@
+{
+  "id": "ak-009",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+    "vues": 226600,
+    "publie_le": "2026-11-08",
+    "accroche": "inspired by the fear of being average"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+  "titre": {
+    "en": "inspired by the fear of being average",
+    "sr": "inspirisan strahom od prosečnosti",
+    "hu": "az átlagosságtól való félelem hajt",
+    "it": "ispirato dalla paura di essere nella media",
+    "pt-BR": "inspirado pelo medo de ser mediano",
+    "ro": "inspirat de frica de a fi mediocru",
+    "el": "με εμπνέει ο φόβος να είμαι μέτριος"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #nyc #ferrari #moodboard",
+    "sr": "#niche #targetaudience #nyc #ferrari #moodboard",
+    "hu": "#niche #targetaudience #nyc #ferrari #moodboard",
+    "it": "#niche #targetaudience #nyc #ferrari #moodboard",
+    "pt-BR": "#niche #targetaudience #nyc #ferrari #moodboard",
+    "ro": "#niche #targetaudience #nyc #ferrari #moodboard",
+    "el": "#niche #targetaudience #nyc #ferrari #moodboard"
+  },
+  "musique": {
+    "titre": "Deep in the Bottom (of Africa)",
+    "url": "https://www.tiktok.com/music/deep-in-the-bottom-of-africa-6715845419793909761"
+  },
+  "images": {
+    "images/source/7705634259968576782/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 1
+    },
+    "images/source/7705634259968576782/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 2
+    },
+    "images/source/7705634259968576782/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 3
+    },
+    "images/source/7705634259968576782/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 4
+    },
+    "images/source/7705634259968576782/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 5
+    },
+    "images/source/7705634259968576782/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 6
+    },
+    "images/source/7705634259968576782/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705634259968576782",
+      "slide": 7
+    },
+    "images/tableaux/turner-venice-salute.jpg": {
+      "source": "Venice, from the Porch of Madonna della Salute, Joseph Mallord William Turner (ca. 1835), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437853"
+    }
+  },
+  "notes": "Remake de son post à 227 k vues (08/11), ses 7 slides au pixel près. Son sous-titre de Succession (slide 1, célébrité permise) retiré sans IA (npm run fond) et réécrit. Sa carte grasse en dégradé vert-bleu (slide 4) : couverte d'un aplat blanc et réécrite en Inter ExtraBold, son dégradé refait. Sa slide 3 (l'intérieur d'une Ferrari) devient la slide Artura : « Venice, from the Porch of Madonna della Salute » de Turner (le Met, domaine public) avec « Learning the masters, one painting a day with Artura. ».",
+  "slides": [
+    {
+      "image": "images/source/7705634259968576782/1.jpg",
+      "effacer": {
+        "zone": [
+          295,
+          1258,
+          490,
+          56
+        ],
+        "seuil": 200,
+        "dilate": 3
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 37,
+        "y": 1296,
+        "textes": {
+          "en": "Yeah. Yeah. Money wins.",
+          "sr": "Da. Da. Novac pobeđuje.",
+          "hu": "Igen. Igen. A pénz nyer.",
+          "it": "Sì. Sì. Vincono i soldi.",
+          "pt-BR": "É. É. O dinheiro vence.",
+          "ro": "Da. Da. Banii câștigă.",
+          "el": "Ναι. Ναι. Τα λεφτά κερδίζουν."
+        }
+      },
+      "fond": "images/fond/7705634259968576782/1.jpg"
+    },
+    {
+      "image": "images/source/7705634259968576782/2.jpg"
+    },
+    {
+      "image": "images/source/7705634259968576782/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/turner-venice-salute.jpg",
+        "cadre": [
+          0.5,
+          0.55,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Learning the masters, one painting a day with Artura.",
+          "sr": "Učim velike majstore, jednu sliku dnevno uz Arturu.",
+          "hu": "Tanulom a nagy mestereket, napi egy festmény az Arturával.",
+          "it": "Imparo i grandi maestri, un quadro al giorno con Artura.",
+          "pt-BR": "Aprendendo os grandes mestres, uma pintura por dia com o Artura.",
+          "ro": "Învăț marii maeștri, un tablou pe zi cu Artura.",
+          "el": "Μαθαίνω τους μεγάλους δασκάλους, έναν πίνακα την ημέρα με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7705634259968576782/4.jpg",
+      "aplat": {
+        "couleur": "#fdfdfd",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "InterTresGras",
+        "degrade": [
+          "#05e6a4",
+          "#0a2f6e"
+        ],
+        "x": 89,
+        "taille": 136,
+        "largeur": 905,
+        "interligne": 1.03,
+        "capitales": true,
+        "textes": {
+          "en": "Inspired\nby the fear\nof being\naverage.",
+          "sr": "Inspirisan strahom od prosečnosti.",
+          "hu": "Az átlagosságtól való félelem hajt.",
+          "it": "Ispirato dalla paura di essere nella media.",
+          "pt-BR": "Inspirado pelo medo de ser mediano.",
+          "ro": "Inspirat de frica de a fi mediocru.",
+          "el": "ΜΕ ΕΜΠΝΕΕΙ Ο ΦΟΒΟΣ ΝΑ ΕΙΜΑΙ ΜΕΤΡΙΟΣ."
+        }
+      }
+    },
+    {
+      "image": "images/source/7705634259968576782/5.jpg"
+    },
+    {
+      "image": "images/source/7705634259968576782/6.jpg"
+    },
+    {
+      "image": "images/source/7705634259968576782/7.jpg"
+    }
+  ]
+}

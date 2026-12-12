@@ -64,8 +64,8 @@ export type Element =
   | { type: "photo"; de: Box; avant?: number }
   /** Le logo d'Artura (carré `taille`), à la place de l'icône Delesta. */
   | { type: "logo"; taille: number; avant?: number }
-  /** Sa couverture : sa photo `photo` à son x, et le texte `id` en bas à gauche (dernière ligne de base `marge` px au-dessus du bas de la photo). */
-  | { type: "rangee"; photo: Box; id: string; largeur: number; marge: number; avant?: number };
+  /** Sa couverture : sa photo `photo` à son x, et le texte `id` en bas à gauche (dernière ligne de base `marge` px au-dessus du bas de la photo) ; `x` : le bord gauche du texte quand il est à droite de sa photo (ses couvertures à photo à gauche). */
+  | { type: "rangee"; photo: Box; id: string; largeur: number; marge: number; avant?: number; x?: number };
 export type Slide = {
   /** Sa slide (images/source/<son post>/<n>.jpg) : ses photos en sont recopiées. */
   image: string;
@@ -191,7 +191,8 @@ function ecrire(ctx: SKRSContext2D, ligne: Ligne, x: number, base: number, taill
   ctx.fillText(s, 0, 0);
   ctx.restore();
   // Les soulignés : chaque suite de caractères soulignés de la ligne.
-  const k = taille / TAILLES.texte.taille;
+  // Ses soulignés gardent 3 px et 6 px, même sous un titre (mesuré le 11/12) ; réduits seulement avec un texte réduit.
+  const k = Math.min(1, taille / TAILLES.texte.taille);
   let i = 0;
   while (i < ligne.length) {
     if (!ligne[i].u || ligne[i].c === " ") {
@@ -256,7 +257,7 @@ function placer(ctx: SKRSContext2D, s: Slide, langue: string, k: number): { plac
       const baseN = haut + ph - e.marge;
       const base0 = baseN - (lignes.length - 1) * pas;
       if (base0 - ASC * taille < haut) throw new Error(`${langue} : le texte « ${e.id} » dépasse le haut de sa photo (${lignes.length} lignes)`);
-      places.push({ type: "texte", lignes, taille, pas, etroit: ETROIT.texte, x: s.x, base0 });
+      places.push({ type: "texte", lignes, taille, pas, etroit: ETROIT.texte, x: e.x ?? s.x, base0 });
       bas = haut + ph;
     }
   }

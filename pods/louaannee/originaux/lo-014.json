@@ -1,0 +1,402 @@
+{
+ "source_id": "lo-014",
+ "compte": "thatgirlvaultco",
+ "source": {
+  "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+  "vues": 99600,
+  "publie_le": "2026-10-11",
+  "accroche": "healthy groceries to add to your shopping list"
+ },
+ "type_bleo": "full_test",
+ "titre": "healthy groceries to add to your shopping list 🛒\n\n#healthyfood #groceryhaul #healthyeating #nutrition #wellness",
+ "langue_source": "en",
+ "musique_titre": "Levent - orijinal ses",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7228652265563802373",
+ "inspirations": [],
+ "notes": "D'après « healthy groceries to add to your shopping list » de @thatgirlvaultco : une catégorie en capitales à la jointure, un aliment par photo. Images PROPRES sans IA ; couverture entièrement remplacée par la banque de l'OS (rayon de marques, portrait, sacs de marques). Slide Calyra en dernier (slide_app). ÉTAT 11/12 : PAS DÉPOSÉ. Ses mots blancs sur des aliments clairs (œufs, banane) ne se recalent pas, et ses catégories sont sur la jointure (déjà un échec, lo-005).",
+ "images": {
+  "images/source/7695425498222038279/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 1
+  },
+  "images/source/7695425498222038279/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 2
+  },
+  "images/source/7695425498222038279/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 3
+  },
+  "images/source/7695425498222038279/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 4
+  },
+  "images/source/7695425498222038279/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 5
+  },
+  "images/source/7695425498222038279/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 6
+  },
+  "images/source/7695425498222038279/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7695425498222038279",
+   "slide": 7
+  },
+  "images/banque/kiwis.jpg": {
+   "source": "banque",
+   "banque": "1ba3c9c0-842e-4864-bcd5-fd9969777dca"
+  },
+  "images/banque/bol-fraises-kiwi.jpg": {
+   "source": "banque",
+   "banque": "30a522d5-d3f4-489f-90bb-ba1f859913e3"
+  },
+  "images/banque/bol-noix.jpg": {
+   "source": "banque",
+   "banque": "70a84f59-babb-4e6b-8fdd-f343ab7b0fe2"
+  },
+  "images/banque/bol-saumon-quinoa.jpg": {
+   "source": "banque",
+   "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+  }
+ },
+ "slides": [
+  {
+   "position": 1,
+   "image": "images/source/7695425498222038279/1.jpg",
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      640
+     ],
+     "src": "images/banque/kiwis.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      640
+     ],
+     "src": "images/banque/bol-fraises-kiwi.jpg",
+     "seulement": [
+      "propre"
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "image",
+     "box": [
+      0,
+      1280,
+      1080,
+      640
+     ],
+     "src": "images/banque/bol-noix.jpg"
+    }
+   ],
+   "texte_overlay": "healthy groceries to add to your shopping list",
+   "legende_banque": "collage of three photos: a white bowl of sliced kiwi, a white bowl of strawberries and kiwi, a green bowl of mixed nuts"
+  },
+  {
+   "position": 2,
+   "image": "images/source/7695425498222038279/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      456,
+      440,
+      168,
+      96
+     ],
+     "ancien": "eggs"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      336,
+      896,
+      408,
+      120
+     ],
+     "ancien": "PROTEIN"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      416,
+      1360,
+      248,
+      96
+     ],
+     "ancien": "chicken"
+    }
+   ],
+   "texte_overlay": "protein\neggs\nchicken",
+   "legende_banque": "halved boiled eggs on a plate above a grilled chicken breast on a white plate"
+  },
+  {
+   "position": 3,
+   "image": "images/source/7695425498222038279/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      420,
+      450,
+      240,
+      90
+     ],
+     "ancien": "banana"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      168,
+      896,
+      632,
+      88
+     ],
+     "ancien": "EVERYDAY FRUIT"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      432,
+      1320,
+      216,
+      96
+     ],
+     "ancien": "apples"
+    }
+   ],
+   "texte_overlay": "everyday fruit\nbanana\napples",
+   "legende_banque": "a banana on a light table above sliced red apples in a bowl"
+  },
+  {
+   "position": 4,
+   "image": "images/source/7695425498222038279/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      456,
+      440,
+      168,
+      88
+     ],
+     "ancien": "oats"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      88,
+      904,
+      912,
+      104
+     ],
+     "ancien": "BREAKFAST ESSENTIALS"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      312,
+      1296,
+      456,
+      112
+     ],
+     "ancien": "multigrain toast"
+    }
+   ],
+   "texte_overlay": "breakfast essentials\noats\nmultigrain toast",
+   "legende_banque": "a bowl of cooked oatmeal with a spoon above slices of multigrain bread on a white plate"
+  },
+  {
+   "position": 5,
+   "image": "images/source/7695425498222038279/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      344,
+      504,
+      392,
+      104
+     ],
+     "ancien": "sweet potato"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      220,
+      900,
+      640,
+      110
+     ],
+     "ancien": "FILLING CARBS"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      376,
+      1400,
+      328,
+      96
+     ],
+     "ancien": "brown rice"
+    }
+   ],
+   "texte_overlay": "filling carbs\nsweet potato\nbrown rice",
+   "legende_banque": "two roasted sweet potatoes in a bowl above a bowl of brown rice"
+  },
+  {
+   "position": 6,
+   "image": "images/source/7695425498222038279/6.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      400,
+      432,
+      280,
+      88
+     ],
+     "ancien": "avocado"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      228,
+      900,
+      624,
+      110
+     ],
+     "ancien": "HEALTHY FATS"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      408,
+      1336,
+      264,
+      88
+     ],
+     "ancien": "almonds"
+    }
+   ],
+   "texte_overlay": "healthy fats\navocado\nalmonds",
+   "legende_banque": "a bowl of halved avocados above a speckled bowl of almonds"
+  },
+  {
+   "position": 7,
+   "image": "images/source/7695425498222038279/7.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      384,
+      472,
+      312,
+      96
+     ],
+     "ancien": "cucumber"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      136,
+      896,
+      808,
+      120
+     ],
+     "ancien": "GREEN GOODNESS"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      416,
+      1400,
+      248,
+      104
+     ],
+     "ancien": "spinach"
+    }
+   ],
+   "texte_overlay": "green goodness\ncucumber\nspinach",
+   "legende_banque": "a glass bowl of cucumber slices above a plate of fresh spinach leaves"
+  },
+  {
+   "position": 8,
+   "image": "images/banque/bol-saumon-quinoa.jpg",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      262,
+      352,
+      556,
+      1150
+     ],
+     "rotation": 4,
+     "efface": "aucun"
+    }
+   ],
+   "slide_app": true,
+   "carte": {
+    "mois": "February 2026",
+    "jours": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "calories": "Calories",
+    "proteines": "Protein",
+    "lipides": "Fat",
+    "glucides": "Carbs",
+    "micronutriments": "Micronutrients",
+    "voir_tout": "See all",
+    "calcium": "Calcium"
+   },
+   "texte_overlay": "bonus: see what's in your plate, not just your cart",
+   "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen"
+  }
+ ]
+}

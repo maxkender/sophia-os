@@ -1,0 +1,1466 @@
+{
+ "id": "mx-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+  "vues": 25000,
+  "publie_le": "2026-12-08",
+  "accroche": "HABITS QUIETLY RUINING YOUR FACE (number 3 happens every night)"
+ },
+ "papier": "images/source/7717010889760689430/papier.jpg",
+ "titre": {
+  "en": "Habits quietly ruining your face",
+  "hu": "Szokások, amik csendben tönkreteszik az arcod",
+  "sr": "Navike koje tiho upropašćuju tvoje lice",
+  "it": "Abitudini che rovinano in silenzio il tuo viso",
+  "pt-BR": "Hábitos que estragam seu rosto em silêncio",
+  "tr": "Yüzünü sessizce mahveden alışkanlıklar",
+  "de": "Gewohnheiten, die leise dein Gesicht ruinieren"
+ },
+ "legendes": {
+  "en": "Number 3 happens every night 🗿 #skincare #glowup #mensgrooming #sleep #selfimprovement",
+  "hu": "A 3. minden este megtörténik 🗿 #borapolas #glowup #ferfiapolas #alvas #onfejlesztes",
+  "sr": "Broj 3 se dešava svake noći 🗿 #negakoze #glowup #muskanega #san #samorazvoj",
+  "it": "La numero 3 succede ogni notte 🗿 #skincare #glowup #curauomo #sonno #crescitapersonale",
+  "pt-BR": "O número 3 acontece toda noite 🗿 #skincare #glowup #cuidadosmasculinos #sono #autocuidado",
+  "tr": "3 numara her gece oluyor 🗿 #ciltbakımı #glowup #erkekbakımı #uyku #kişiselgelişim",
+  "de": "Nummer 3 passiert jede Nacht 🗿 #hautpflege #glowup #maennerpflege #schlaf #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7530067597874760478"
+ },
+ "notes": "Son post du 08/12 (25 k vues), 6 slides : couverture, BEFORE | AFTER, SUGAR STIFFENS SKIN, RUBBING DARKENS EYES, BRIGHT LIGHT RUINS SLEEP, fin. Le point Calyra est AJOUTÉ en 5e, après RUBBING, sur son papier recomposé, dans le gabarit de ses habitudes (« EATING ON AUTOPILOT », la vraie capture de l'appli à la place de sa photo, SANS logo ni nom de l'appli, sans célébrité ; sa flèche reprise de sa slide 3 ; sa slide RUBBING dit « NEXT: YOUR PLATE »). Ses puces FIX IT dans un seul bloc par slide. Aucune marque lisible (sa canette n'en porte pas).",
+ "images": {
+  "images/source/7717010889760689430/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slide": 1
+  },
+  "images/source/7717010889760689430/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slide": 2
+  },
+  "images/source/7717010889760689430/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slide": 3
+  },
+  "images/source/7717010889760689430/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slide": 4
+  },
+  "images/source/7717010889760689430/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slide": 5
+  },
+  "images/source/7717010889760689430/6.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slide": 6
+  },
+  "images/source/7717010889760689430/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717010889760689430",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717010889760689430/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      120,
+      278,
+      846,
+      488
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      180,
+      816,
+      720,
+      112
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      500
+     ],
+     "taille": 162,
+     "espace": 0.035,
+     "pas": 1.15,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      821,
+      960,
+      120
+     ],
+     "taille": 47.5,
+     "espace": 0.06,
+     "pas": 1.16,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HABITS QUIETLY\n*RUINING YOUR*\n*FACE*",
+    "s": "(number 3 happens every\nnight)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "SZOKÁSOK, AMIK\n*CSENDBEN TÖNKRETESZIK*\n*AZ ARCOD*",
+    "s": "(a 3. minden este\nmegtörténik)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "NAVIKE KOJE TIHO\n*UPROPAŠĆUJU*\n*TVOJE LICE*",
+    "s": "(broj 3 se dešava svake\nnoći)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "ABITUDINI CHE\n*ROVINANO IN SILENZIO*\n*IL TUO VISO*",
+    "s": "(la numero 3 succede ogni\nnotte)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "HÁBITOS QUE\n*ESTRAGAM SEU ROSTO*\n*EM SILÊNCIO*",
+    "s": "(o número 3 acontece toda\nnoite)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜNÜ SESSİZCE\n*MAHVEDEN*\n*ALIŞKANLIKLAR*",
+    "s": "(3 numara her gece\noluyor)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "GEWOHNHEITEN, DIE\n*LEISE DEIN GESICHT*\n*RUINIEREN*",
+    "s": "(Nummer 3 passiert jede\nNacht)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717010889760689430/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      32,
+      384,
+      498,
+      152
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      550,
+      384,
+      470,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      288,
+      1528,
+      394,
+      58
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE FOR WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ: MIÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI ZA RAZLOG",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA SABER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717010889760689430/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      158,
+      276,
+      762,
+      266
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      84,
+      1070,
+      912,
+      522
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      250,
+      1640,
+      470,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      282,
+      960,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1068,
+      960,
+      512
+     ],
+     "taille": 44.5,
+     "espace": 0.05,
+     "pas": 1.17,
+     "lignes": 11,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "bas",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "SUGAR *STIFFENS*\nSKIN",
+    "p": "Blood sugar and charred food drive *AGEs*, which cross-link *collagen*. Stiff fibres can't spring back, so skin sags and dulls.\n\n~FIX IT~\n• Walk 10 minutes after meals\n• Soak meat in lemon or vinegar before grilling\n• Poach or steam, don't char-fry",
+    "f": "NEXT: YOUR EYES",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A CUKOR *MEREVÍTI*\nA BŐRT",
+    "p": "A vércukor és a megégett étel *AGE*-ket termel, amik összekötik a *kollagént*. A merev rostok nem rugóznak vissza, így a bőr megereszkedik és fakó lesz.\n\n~JAVÍTSD~\n• Sétálj 10 percet étkezés után\n• Grillezés előtt áztasd a húst citromba vagy ecetbe\n• Buggyants vagy párolj, ne égesd oda",
+    "f": "KÖVETKEZŐ: A SZEMED",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠEĆER *UKRUĆUJE*\nKOŽU",
+    "p": "Šećer u krvi i zagorela hrana stvaraju *AGE*, koji povezuju *kolagen*. Krute niti ne mogu da se vrate, pa koža opušta i gubi sjaj.\n\n~REŠENJE~\n• Prošetaj 10 minuta posle obroka\n• Pre roštilja potopi meso u limun ili sirće\n• Kuvaj ili pari, nemoj da zagoreva",
+    "f": "SLEDEĆE: TVOJE OČI",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LO ZUCCHERO\n*IRRIGIDISCE* LA PELLE",
+    "p": "Glicemia e cibo bruciato producono *AGE*, che legano il *collagene*. Le fibre rigide non tornano indietro: la pelle cede e si spegne.\n\n~LA SOLUZIONE~\n• Cammina 10 minuti dopo i pasti\n• Carne in limone o aceto prima della griglia\n• In camicia o al vapore, non bruciare",
+    "f": "PROSSIMO: GLI OCCHI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "AÇÚCAR *ENRIJECE*\nA PELE",
+    "p": "Glicose alta e comida queimada geram *AGEs*, que ligam o *colágeno*. Fibras rígidas não voltam: a pele cede e perde o viço.\n\n~A SOLUÇÃO~\n• Caminhe 10 minutos após comer\n• Carne no limão ou vinagre antes da grelha\n• Cozido ou no vapor, sem tostar",
+    "f": "PRÓXIMO: SEUS OLHOS",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ŞEKER CİLDİ\n*SERTLEŞTİRİR*",
+    "p": "Kan şekeri ve kömürleşmiş yiyecekler *AGE* oluşturur, bunlar *kolajeni* birbirine bağlar. Sertleşen lifler geri esneyemez, cilt sarkar ve donuklaşır.\n\n~ÇÖZÜM~\n• Yemekten sonra 10 dakika yürü\n• Izgaradan önce eti limon ya da sirkede beklet\n• Haşla ya da buharda pişir, yakma",
+    "f": "SIRADAKİ: GÖZLERİN",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ZUCKER *VERSTEIFT*\nDIE HAUT",
+    "p": "Zucker und Verkohltes bilden *AGEs*, die *Kollagen* vernetzen. Steife Fasern federn nicht zurück: die Haut erschlafft.\n\n~DIE LÖSUNG~\n• Nach dem Essen 10 Minuten gehen\n• Fleisch vorm Grillen in Zitrone oder Essig\n• Dämpfen statt verkohlen",
+    "f": "ALS NÄCHSTES: DEINE AUGEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717010889760689430/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      196,
+      276,
+      688,
+      266
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      76,
+      1070,
+      924,
+      522
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      238,
+      1640,
+      480,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      282,
+      960,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1072,
+      960,
+      506
+     ],
+     "taille": 44.5,
+     "espace": 0.05,
+     "pas": 1.17,
+     "lignes": 11,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "bas",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "RUBBING\n*DARKENS* EYES",
+    "p": "Rubbing inflames thin eyelid skin and breaks tiny *capillaries*, which can deepen *dark circles*. Eyelid skin is about 0.5mm thick, so leaked blood shows straight through.\n\n~FIX IT~\n• Cold spoon on the itch, never rub\n• Wash face and hair before bed\n• Pillowcase at 60°C weekly",
+    "f": "NEXT: YOUR PLATE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A DÖRZSÖLÉS\n*SÖTÉTÍTI* A SZEMET",
+    "p": "A dörzsölés irritálja a vékony szemhéjat, és apró *hajszálereket* tör el, ami mélyítheti a *karikákat*. A szemhéj kb. 0,5 mm, így a vér átlátszik.\n\n~JAVÍTSD~\n• Hideg kanál a viszketésre, sose dörzsöld\n• Arc- és hajmosás lefekvés előtt\n• Párnahuzat hetente 60 °C-on",
+    "f": "KÖVETKEZŐ: A TÁNYÉROD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TRLJANJE\n*TAMNI* OČI",
+    "p": "Trljanje iritira tanku kožu kapka i lomi sitne *kapilare*, što može da produbi *podočnjake*. Koža kapka je debela oko 0,5 mm, pa iscurela krv odmah prosija.\n\n~REŠENJE~\n• Hladna kašika na svrab, nikad ne trljaj\n• Operi lice i kosu pre spavanja\n• Jastučnica na 60 °C svake nedelje",
+    "f": "SLEDEĆE: TVOJ TANJIR",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "STROFINARE\n*SCURISCE* GLI OCCHI",
+    "p": "Strofinare irrita la pelle sottile delle palpebre e rompe piccoli *capillari*, che scuriscono le *occhiaie*. È spessa circa 0,5 mm, così il sangue si vede subito.\n\n~LA SOLUZIONE~\n• Cucchiaio freddo sul prurito, mai strofinare\n• Lava viso e capelli prima di dormire\n• Federa a 60 °C ogni settimana",
+    "f": "PROSSIMO: IL PIATTO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COÇAR\n*ESCURECE* OS OLHOS",
+    "p": "Coçar irrita a pele fina da pálpebra e rompe pequenos *capilares*, o que aprofunda as *olheiras*. Ela tem cerca de 0,5 mm, então o sangue aparece.\n\n~A SOLUÇÃO~\n• Colher gelada na coceira, nunca esfregue\n• Lave rosto e cabelo antes de dormir\n• Fronha a 60 °C toda semana",
+    "f": "PRÓXIMO: SEU PRATO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "OVMAK GÖZLERİ\n*KOYULAŞTIRIR*",
+    "p": "Ovmak ince göz kapağı derisini tahriş eder ve *kılcal damarları* kırar, bu da *morlukları* koyulaştırabilir. Bu deri yaklaşık 0,5 mm, sızan kan hemen görünür.\n\n~ÇÖZÜM~\n• Kaşıntıya soğuk kaşık, asla ovma\n• Yatmadan önce yüzünü ve saçını yıka\n• Yastık kılıfını haftada bir 60 °C'de yıka",
+    "f": "SIRADAKİ: TABAĞIN",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "REIBEN\n*VERDUNKELT* AUGEN",
+    "p": "Reiben reizt die dünne Lidhaut und bricht feine *Kapillaren*, was *Augenringe* vertieft. Sie ist etwa 0,5 mm dick, das Blut scheint durch.\n\n~DIE LÖSUNG~\n• Kalter Löffel gegen Juckreiz, nie reiben\n• Gesicht und Haare abends waschen\n• Kissenbezug wöchentlich bei 60 °C",
+    "f": "ALS NÄCHSTES: DEIN TELLER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7717010889760689430/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      282,
+      960,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      320,
+      575,
+      440,
+      480
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1068,
+      960,
+      512
+     ],
+     "taille": 44.5,
+     "espace": 0.05,
+     "pas": 1.17,
+     "lignes": 11,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "bas",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    },
+    {
+     "id": "pfl",
+     "type": "piece",
+     "box": [
+      818,
+      1638,
+      184,
+      64
+     ],
+     "de": "images/source/7717010889760689430/3.jpg"
+    }
+   ],
+   "en": {
+    "t": "EATING ON\n*AUTOPILOT*",
+    "p": "Eating without looking makes it easy to overdo *sugar* and miss *protein* without noticing.\n\n~FIX IT~\n• Check every plate for a week\n• I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "f": "NEXT: YOUR SLEEP",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "ROBOTPILÓTÁN\n*ESZEL*",
+    "p": "Ha oda sem nézel, könnyű túlzásba vinni a *cukrot* és lemaradni a *fehérjéről*.\n\n~JAVÍTSD~\n• Figyeld a tányérod egy hétig\n• Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "f": "KÖVETKEZŐ: AZ ALVÁSOD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "JEDEŠ NA\n*AUTOPILOTU*",
+    "p": "Kad ne gledaš šta jedeš, lako preteraš sa *šećerom* i propustiš *proteine*.\n\n~REŠENJE~\n• Gledaj svaki tanjir nedelju dana\n• Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "f": "SLEDEĆE: TVOJ SAN",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "MANGI IN\n*AUTOMATICO*",
+    "p": "Se non guardi cosa mangi, è facile esagerare con lo *zucchero* e saltare le *proteine*.\n\n~LA SOLUZIONE~\n• Guarda ogni piatto per una settimana\n• Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "f": "PROSSIMO: IL SONNO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "COMENDO NO\n*AUTOMÁTICO*",
+    "p": "Sem olhar o prato, é fácil exagerar no *açúcar* e faltar *proteína*.\n\n~A SOLUÇÃO~\n• Olhe cada prato por uma semana\n• Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "f": "PRÓXIMO: SEU SONO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "OTOPİLOTTA\n*YEMEK*",
+    "p": "Bakmadan yiyince *şekeri* abartmak ve *proteini* kaçırmak kolaydır.\n\n~ÇÖZÜM~\n• Bir hafta her tabağına bak\n• Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "f": "SIRADAKİ: UYKUN",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "ESSEN AUF\n*AUTOPILOT*",
+    "p": "Wer nicht hinschaut, isst schnell zu viel *Zucker* und zu wenig *Protein*.\n\n~DIE LÖSUNG~\n• Schau eine Woche lang auf jeden Teller\n• Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "f": "ALS NÄCHSTES: DEIN SCHLAF",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7717010889760689430/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      226,
+      276,
+      630,
+      268
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      74,
+      1050,
+      930,
+      564
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      200,
+      1640,
+      512,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      282,
+      960,
+      300
+     ],
+     "taille": 137,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      60,
+      1036,
+      960,
+      565
+     ],
+     "taille": 44.5,
+     "espace": 0.05,
+     "pas": 1.17,
+     "lignes": 11,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "bas",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "BRIGHT LIGHT\n*RUINS* SLEEP",
+    "p": "Room light before bed suppresses *melatonin* and shortens its release by about 90 minutes, eating into *deep sleep*, when your body does most of its repair. Ordinary bulbs are enough.\n\n~FIX IT~\n• Amber bulbs, low light after 9pm\n• Cover every LED in your bedroom\n• 10 minutes outside after waking",
+    "f": "SLIDE FOR THE FINISH",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ERŐS FÉNY\n*RONTJA* AZ ALVÁST",
+    "p": "Az esti szobai fény elnyomja a *melatonint*, és kb. 90 perccel rövidíti a termelését, ami a *mélyalvásból* vesz el, amikor a tested a legtöbbet regenerálódik. Egy sima izzó is elég.\n\n~JAVÍTSD~\n• Borostyán izzók, halk fény este 9 után\n• Takarj le minden LED-et a hálóban\n• 10 perc kint ébredés után",
+    "f": "LAPOZZ A VÉGÉÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "JAKO SVETLO\n*KVARI* SAN",
+    "p": "Svetlo u sobi pred spavanje guši *melatonin* i skraćuje njegovo lučenje za oko 90 minuta, što jede *duboki san*, kad se telo najviše obnavlja. Obične sijalice su dovoljne.\n\n~REŠENJE~\n• Ćilibarne sijalice, slabo svetlo posle 21h\n• Prekrij svaki LED u spavaćoj sobi\n• 10 minuta napolju posle buđenja",
+    "f": "PREVUCI ZA KRAJ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LA LUCE FORTE\n*ROVINA* IL SONNO",
+    "p": "La luce in camera prima di dormire frena la *melatonina* e ne accorcia il rilascio di circa 90 minuti, rubando *sonno profondo*, quando il corpo si ripara di più. Bastano le lampadine normali.\n\n~LA SOLUZIONE~\n• Luci ambrate, luce bassa dopo le 21\n• Copri ogni LED in camera\n• 10 minuti all'aperto appena sveglio",
+    "f": "SCORRI PER LA FINE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "LUZ FORTE\n*ESTRAGA* O SONO",
+    "p": "A luz do quarto antes de dormir freia a *melatonina* e encurta sua liberação em uns 90 minutos, roubando *sono profundo*, quando o corpo mais se recupera. Lâmpadas comuns bastam.\n\n~A SOLUÇÃO~\n• Lâmpadas âmbar, luz baixa depois das 21h\n• Cubra todo LED do quarto\n• 10 minutos ao ar livre ao acordar",
+    "f": "ARRASTE PARA O FINAL",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "PARLAK IŞIK\nUYKUYU *BOZAR*",
+    "p": "Yatmadan önceki oda ışığı *melatonini* bastırır ve salınımını yaklaşık 90 dakika kısaltır; bu da vücudun en çok onarım yaptığı *derin uykudan* çalar. Sıradan ampuller yeterli.\n\n~ÇÖZÜM~\n• Kehribar ampuller, 21.00'den sonra loş ışık\n• Yatak odandaki her LED'i kapat\n• Uyanınca 10 dakika dışarıda ol",
+    "f": "SON İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "HELLES LICHT\n*STÖRT* DEN SCHLAF",
+    "p": "Licht vor dem Schlafen bremst *Melatonin* um etwa 90 Minuten. Das kostet *Tiefschlaf*, in dem sich der Körper erholt. Normale Lampen reichen.\n\n~DIE LÖSUNG~\n• Gedimmtes Licht ab 21 Uhr\n• Jede LED im Schlafzimmer abdecken\n• 10 Minuten draußen nach dem Aufwachen",
+    "f": "WISCH WEITER ZUM SCHLUSS",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717010889760689430/6.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      110,
+      708,
+      840,
+      424
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      120,
+      1176,
+      822,
+      52
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      128,
+      1420,
+      822,
+      250
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      714,
+      900,
+      440
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1181,
+      920,
+      120
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1427,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOUR HABITS WRITE\nYOUR FACE. EDIT\nTHEM.",
+    "r": "(SAVE THIS AND FIX ONE A WEEK)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A SZOKÁSAID ÍRJÁK\nAZ ARCODAT.\nÍRD ÁT ŐKET.",
+    "r": "(MENTSD EL, ÉS JAVÍTS EGYET HETENTE)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJE NAVIKE PIŠU\nTVOJE LICE.\nPREPRAVI IH.",
+    "r": "(SAČUVAJ I POPRAVI JEDNU NEDELJNO)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LE ABITUDINI SCRIVONO\nIL TUO VISO.\nRISCRIVILE.",
+    "r": "(SALVALO E SISTEMANE UNA A SETTIMANA)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEUS HÁBITOS\nESCREVEM SEU ROSTO.\nREESCREVA.",
+    "r": "(SALVE E CORRIJA UM POR SEMANA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ALIŞKANLIKLARIN\nYÜZÜNÜ YAZAR.\nONLARI DÜZELT.",
+    "r": "(KAYDET VE HAFTADA BİRİNİ DÜZELT)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEINE GEWOHNHEITEN\nSCHREIBEN DEIN GESICHT.\nSCHREIB SIE UM.",
+    "r": "(SPEICHERN UND JEDE WOCHE EINE ÄNDERN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

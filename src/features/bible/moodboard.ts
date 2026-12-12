@@ -22,8 +22,11 @@ export type Etape = "a_importer" | "prochain_batch" | "importe";
 export type EtapeManuelle = "a_importer" | "prochain_batch";
 /** Les étapes d'une source, calculées depuis son état réel. */
 export type EtapeSource = "en_import" | "essai" | "weekly" | "essai_rate" | "arretees";
-/** Un onglet de la page : les propositions de l'éclaireur, une étape du chemin, ou la corbeille. */
-export type Vue = "propositions" | EtapeManuelle | EtapeSource | "corbeille";
+/**
+ * Un onglet de la page : les propositions de l'éclaireur, une étape du chemin, ou une sortie. 11/12 (Max) : les
+ * propositions mises « à plus tard » sortent de « Propositions » et se rangent, cachées, dans Sorties → Plus tard.
+ */
+export type Vue = "propositions" | "plus_tard" | EtapeManuelle | EtapeSource | "corbeille";
 /**
  * La section d'un bloc : le slug d'une application de l'OS, ou « idees ». Plus de liste figée (0850) : une
  * application créée dans l'OS a sa section toute seule.
@@ -42,10 +45,14 @@ export const VUES: readonly { cle: Vue; libelle: string; chemin: boolean; auto: 
   { cle: "en_import", libelle: "En import", chemin: true, auto: true },
   { cle: "essai", libelle: "À l'essai", chemin: true, auto: true },
   { cle: "weekly", libelle: "Mise à jour hebdo", chemin: true, auto: true },
+  { cle: "plus_tard", libelle: "Plus tard", chemin: false, auto: false },
   { cle: "essai_rate", libelle: "Essai raté", chemin: false, auto: true },
   { cle: "arretees", libelle: "Arrêtées", chemin: false, auto: true },
   { cle: "corbeille", libelle: "Corbeille", chemin: false, auto: false },
 ];
+
+/** Les onglets des propositions de l'éclaireur : à décider, ou mises à plus tard (cachées dans les sorties). */
+export const estVuePropositions = (v: Vue): v is "propositions" | "plus_tard" => v === "propositions" || v === "plus_tard";
 
 export const estVueSource = (v: Vue): v is EtapeSource =>
   v === "en_import" || v === "essai" || v === "weekly" || v === "essai_rate" || v === "arretees";

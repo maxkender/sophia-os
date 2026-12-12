@@ -23,7 +23,8 @@
   "lt": "iš kur iš tikrųjų ateina tavo dopaminas, reitingas. paskutinė dalis #dopaminas #mentalmaxxing #tierlist #saviugda",
   "el": "από πού έρχεται πραγματικά η ντοπαμίνη σου, σε κατάταξη. τελευταίο μέρος #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση",
   "fi": "mistä dopamiinisi oikeasti tulee, järjestyksessä. viimeinen osa #dopamiini #mentalmaxxing #tierlist #itsensäkehittäminen",
-  "lv": "no kurienes tiešām nāk tavs dopamīns, reitingā. pēdējā daļa #dopamīns #mentalmaxxing #tierlist #pašattīstība"
+  "lv": "no kurienes tiešām nāk tavs dopamīns, reitingā. pēdējā daļa #dopamīns #mentalmaxxing #tierlist #pašattīstība",
+  "sv": "var din dopamin egentligen kommer ifrån, rankat. sista delen #dopamin #mentalmaxxing #tierlist #självutveckling"
  },
  "couverture": {
   "mise": "classique",
@@ -55,7 +56,8 @@
    "lt": "iš kur ateina",
    "el": "από πού έρχεται",
    "fi": "mistä tulee",
-   "lv": "no kurienes nāk"
+   "lv": "no kurienes nāk",
+   "sv": "var kommer"
   },
   "gros": {
    "en": "dopamine",
@@ -76,7 +78,8 @@
    "lt": "dopaminas",
    "el": "η ντοπαμίνη",
    "fi": "dopamiinisi",
-   "lv": "dopamīns"
+   "lv": "dopamīns",
+   "sv": "din dopamin"
   },
   "bas": {
    "en": "comes from (final)",
@@ -97,7 +100,8 @@
    "lt": "(finalas)",
    "el": "σου (φινάλε)",
    "fi": "(finaali)",
-   "lv": "(fināls)"
+   "lv": "(fināls)",
+   "sv": "ifrån (final)"
   },
   "edition": {
    "en": "final part",
@@ -118,7 +122,8 @@
    "lt": "paskutinė dalis",
    "el": "τελευταίο μέρος",
    "fi": "viimeinen osa",
-   "lv": "pēdējā daļa"
+   "lv": "pēdējā daļa",
+   "sv": "sista delen"
   },
   "par_langue": {
    "pt-BR": {
@@ -336,6 +341,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "sv": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -358,7 +375,8 @@
   "lt": "galutinis reitingas",
   "el": "η τελική κατάταξη",
   "fi": "lopullinen järjestys",
-  "lv": "galīgais reitings"
+  "lv": "galīgais reitings",
+  "sv": "den slutliga rankingen"
  },
  "pied": {
   "en": "what did all 3 parts miss?",
@@ -379,7 +397,8 @@
   "lt": "ką praleido visos 3 dalys?",
   "el": "τι έχασαν και τα 3 μέρη;",
   "fi": "mitä kaikki 3 osaa unohtivat?",
-  "lv": "ko palaida garām visas 3 daļas?"
+  "lv": "ko palaida garām visas 3 daļas?",
+  "sv": "vad missade alla 3 delarna?"
  },
  "rangs": [
   {
@@ -405,7 +424,8 @@
     "lt": "tikra, užsitarnauta",
     "el": "αληθινό, κερδισμένο",
     "fi": "aito, ansaittu",
-    "lv": "īsts, nopelnīts"
+    "lv": "īsts, nopelnīts",
+    "sv": "äkta, förtjänat"
    },
    "cases": [
     {
@@ -435,7 +455,8 @@
       "lt": "įvaldyti|įgūdį",
       "el": "να κατακτήσεις|μια δεξιότητα",
       "fi": "taidon|hallinta",
-      "lv": "apgūt|prasmi"
+      "lv": "apgūt|prasmi",
+      "sv": "bemästra|en färdighet"
      }
     },
     {
@@ -468,7 +489,8 @@
       "lt": "naujas rekordas",
       "el": "νέο ρεκόρ",
       "fi": "uusi ennätys",
-      "lv": "jauns rekords"
+      "lv": "jauns rekords",
+      "sv": "nytt rekord"
      }
     },
     {
@@ -498,7 +520,8 @@
       "lt": "diena|gamtoje",
       "el": "μια μέρα|στη φύση",
       "fi": "päivä|luonnossa",
-      "lv": "diena|dabā"
+      "lv": "diena|dabā",
+      "sv": "en dag|i naturen"
      }
     }
    ]
@@ -526,7 +549,8 @@
     "lt": "stipru",
     "el": "δυνατό",
     "fi": "vahva",
-    "lv": "spēcīgi"
+    "lv": "spēcīgi",
+    "sv": "starkt"
    },
    "cases": [
     {
@@ -556,7 +580,8 @@
       "lt": "gilus miegas",
       "el": "βαθύς ύπνος",
       "fi": "syvä uni",
-      "lv": "dziļš miegs"
+      "lv": "dziļš miegs",
+      "sv": "djup sömn"
      }
     },
     {
@@ -586,7 +611,8 @@
       "lt": "vaikščiojimas",
       "el": "περπάτημα",
       "fi": "kävely",
-      "lv": "pastaigas"
+      "lv": "pastaigas",
+      "sv": "promenader"
      }
     },
     {
@@ -616,7 +642,8 @@
       "lt": "meditacija",
       "el": "διαλογισμός",
       "fi": "meditaatio",
-      "lv": "meditācija"
+      "lv": "meditācija",
+      "sv": "meditation"
      }
     },
     {
@@ -646,7 +673,8 @@
       "lt": "šaltas dušas",
       "el": "κρύο ντους",
       "fi": "kylmä suihku",
-      "lv": "auksta duša"
+      "lv": "auksta duša",
+      "sv": "kall dusch"
      }
     }
    ]
@@ -674,7 +702,8 @@
     "lt": "solidu",
     "el": "σταθερό",
     "fi": "hyvä",
-    "lv": "stabili"
+    "lv": "stabili",
+    "sv": "stabilt"
    },
    "cases": [
     {
@@ -704,7 +733,8 @@
       "lt": "geras maistas",
       "el": "καλό φαγητό",
       "fi": "hyvä ruoka",
-      "lv": "labs ēdiens"
+      "lv": "labs ēdiens",
+      "sv": "god mat"
      }
     },
     {
@@ -734,7 +764,8 @@
       "lt": "vinilas",
       "el": "βινύλιο",
       "fi": "vinyyli",
-      "lv": "vinils"
+      "lv": "vinils",
+      "sv": "vinyl"
      }
     },
     {
@@ -764,7 +795,8 @@
       "lt": "gaminimas",
       "el": "μαγείρεμα",
       "fi": "ruoanlaitto",
-      "lv": "gatavošana"
+      "lv": "gatavošana",
+      "sv": "matlagning"
      }
     },
     {
@@ -794,7 +826,8 @@
       "lt": "laikas su augintiniu",
       "el": "χρόνος με|κατοικίδιο",
       "fi": "lemmikkiaika",
-      "lv": "laiks ar|mājdzīvnieku"
+      "lv": "laiks ar|mājdzīvnieku",
+      "sv": "tid med husdjur"
      }
     }
    ]
@@ -822,7 +855,8 @@
     "lt": "neutralu",
     "el": "ουδέτερο",
     "fi": "neutraali",
-    "lv": "neitrāli"
+    "lv": "neitrāli",
+    "sv": "neutralt"
    },
    "cases": [
     {
@@ -852,7 +886,8 @@
       "lt": "filmai",
       "el": "ταινίες",
       "fi": "elokuvat",
-      "lv": "filmas"
+      "lv": "filmas",
+      "sv": "filmer"
      }
     },
     {
@@ -882,7 +917,8 @@
       "lt": "kava",
       "el": "καφές",
       "fi": "kahvi",
-      "lv": "kafija"
+      "lv": "kafija",
+      "sv": "kaffe"
      }
     },
     {
@@ -912,7 +948,8 @@
       "lt": "apsipirkinėjimas",
       "el": "ψώνια",
       "fi": "shoppailu",
-      "lv": "iepirkšanās"
+      "lv": "iepirkšanās",
+      "sv": "shopping"
      }
     },
     {
@@ -942,7 +979,8 @@
       "lt": "espresas",
       "el": "εσπρέσο",
       "fi": "espresso",
-      "lv": "espresso"
+      "lv": "espresso",
+      "sv": "espresso"
      }
     }
    ]
@@ -970,7 +1008,8 @@
     "lt": "pigu",
     "el": "φτηνό",
     "fi": "halpa",
-    "lv": "lēti"
+    "lv": "lēti",
+    "sv": "billigt"
    },
    "cases": [
     {
@@ -1000,7 +1039,8 @@
       "lt": "youtube",
       "el": "youtube",
       "fi": "youtube",
-      "lv": "youtube"
+      "lv": "youtube",
+      "sv": "youtube"
      }
     },
     {
@@ -1030,7 +1070,8 @@
       "lt": "laikai",
       "el": "likes",
       "fi": "tykkäykset",
-      "lv": "laiki"
+      "lv": "laiki",
+      "sv": "likes"
      }
     },
     {
@@ -1060,7 +1101,8 @@
       "lt": "greitas maistas",
       "el": "πρόχειρο φαγητό",
       "fi": "roskaruoka",
-      "lv": "neveselīgs ēdiens"
+      "lv": "neveselīgs ēdiens",
+      "sv": "skräpmat"
      }
     },
     {
@@ -1090,7 +1132,8 @@
       "lt": "žaidimai",
       "el": "gaming",
       "fi": "pelaaminen",
-      "lv": "spēlēšana"
+      "lv": "spēlēšana",
+      "sv": "gaming"
      }
     }
    ]
@@ -1119,7 +1162,8 @@
    "lt": "beprasmiška",
    "el": "άχρηστο",
    "fi": "hyödytön",
-   "lv": "bezjēdzīgi"
+   "lv": "bezjēdzīgi",
+   "sv": "meningslöst"
   },
   "cases": [
    {
@@ -1149,7 +1193,8 @@
      "lt": "begaliniai reels",
      "el": "ατελείωτα reels",
      "fi": "loputtomat reelsit",
-     "lv": "bezgalīgi reels"
+     "lv": "bezgalīgi reels",
+     "sv": "oändliga reels"
     }
    },
    {
@@ -1179,7 +1224,8 @@
      "lt": "lažybų|programėlės",
      "el": "εφαρμογές|στοιχημάτων",
      "fi": "vedonlyönti-|sovellukset",
-     "lv": "derību|aplikācijas"
+     "lv": "derību|aplikācijas",
+     "sv": "spelappar"
     }
    },
    {
@@ -1209,7 +1255,8 @@
      "lt": "skrolinimas|3 nakties",
      "el": "σκρολάρισμα|στις 3 τα ξημερώματα",
      "fi": "skrollaus|kello 3 yöllä",
-     "lv": "skrollēšana|3 naktī"
+     "lv": "skrollēšana|3 naktī",
+     "sv": "scrolla|klockan 3"
     }
    },
    {
@@ -1239,7 +1286,8 @@
      "lt": "tavo variantas|(komentuok)",
      "el": "η επιλογή σου|(σχόλιο)",
      "fi": "sinun vaihtoehto|(kommentoi)",
-     "lv": "tavs variants|(komentē)"
+     "lv": "tavs variants|(komentē)",
+     "sv": "ditt alternativ|(kommentera)"
     }
    }
   ]

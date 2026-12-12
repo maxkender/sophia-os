@@ -1,0 +1,25 @@
+{
+  "name": "pod-uzglow",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 67 — remakes des collages glow-up de @uz.gllowup pour Calyra, au palier 1 (7 langues) : SES slides au pixel près, son texte retiré sans IA et réécrit en Archivo dans chaque langue, une slide Calyra ajoutée au milieu (« suis tes macros », « j'utilise l'appli Calyra », la vraie carte de l'appli).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "source": "node atelier/cli-source.ts",
+    "fond": "python3 atelier/fond.py",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts"
+  }
+}

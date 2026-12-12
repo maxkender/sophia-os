@@ -47,13 +47,19 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand", Style> = {
+const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow", Style> = {
   gras: { police: POLICE.inter, taille: 100, espace: -0.02, pas: 1.08, min: 0.45, lignes: 3 },
   titre: { police: POLICE.noir, taille: 160, espace: -0.03, pas: 1.05, min: 0.4, lignes: 2 },
   fin: { police: POLICE.texte, taille: 38, espace: 0, pas: 1.15, min: 0.55, lignes: 1 },
   serie: { police: POLICE.inter, taille: 40, espace: 0, pas: 1.15, min: 0.6, lignes: 2 },
   pilule: { police: POLICE.inter, taille: 46, espace: -0.01, pas: 1.1, min: 0.55, lignes: 1 },
   grand: { police: POLICE.grand, taille: 160, espace: 0, pas: 1.0, min: 0.4, lignes: 2, casse: "majuscules" },
+  // Ses mots en capitales étroites sur une ligne (« RUNNERS », « BAD », « GOOD », 11/12) ;
+  capitales: { police: POLICE.grand, taille: 120, espace: 0, pas: 1.0, min: 0.4, lignes: 1, casse: "majuscules" },
+  // ses titres d'exercice en italique étroit (« Couch Stretch ») : Oswald penché au rendu (`penche`).
+  penche: { police: POLICE.grand, taille: 76, espace: 0, pas: 1.0, min: 0.45, lignes: 1 },
+  // les légendes en capitales de @guiafitness69 (« TIENE FUERZA / DE SOBRA », « ENDOMORFO ») : Barlow Bold.
+  barlow: { police: POLICE.barlow, taille: 72, espace: 0, pas: 1.26, min: 0.45, lignes: 2, casse: "majuscules" },
 };
 /** Ses couleurs (relevées le 02/12). */
 const NOIR = "#0B0B0B";
@@ -65,7 +71,7 @@ const VERT = "#137F21";
 export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche";
 export type Zone = {
   id: string;
-  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
+  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -75,7 +81,19 @@ export type Zone = {
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Le texte : noir (« sombre », défaut), « bleu » (sa slide d'appli) ; « clair » ou « cerne » ne servent qu'à la retouche d'un texte clair. */
-  couleur?: "sombre" | "clair" | "cerne" | "bleu" | "rouge" | "vert";
+  couleur?: "sombre" | "clair" | "cerne" | "gris" | "bleu" | "rouge" | "vert";
+  /** La couleur exacte de son texte (« #F10B0C »), mesurée sur sa slide ; prime sur `couleur` pour le tracé. */
+  hex?: string;
+  /** Une boîte par langue (sinon `box`) pour un texte dont la place dépend de la longueur de la traduction. */
+  boites?: Record<string, [number, number, number, number]>;
+  /** Sa police plus étroite que la nôtre : le texte resserré en largeur (0,78 = 78 %), mesuré sur ses lettres. */
+  etroit?: number;
+  /** Un halo blanc autour des lettres (flou en px) : son titre lumineux sur fond noir. */
+  lueur?: number;
+  /** Un premier plan de sa slide (x1, y1, x2, y2, …) redessiné par-dessus le texte : son titre passe derrière la tête. */
+  devant?: number[];
+  /** L'inclinaison de l'italique (cisaillement, 0,2 ≈ 11°) ; par défaut 0,2 pour `penche`. */
+  penche?: number;
   /** `pilule` : la boîte repeinte en noir sous le texte (l'intérieur de sa pastille), si elle diffère de `box`. */
   fond?: [number, number, number, number];
   /** Alignement (centré par défaut). */
@@ -122,7 +140,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand"]);
+const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche", "barlow"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -170,7 +188,7 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs, ou plus sombres, que le fond de la zone), élargis, refaits de leurs voisins. */
-function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion") {
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" | "gris" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion") {
   // (En miroir, on refait le texte de la photo au-dessus et en dessous : on lit plus haut et plus bas.)
   const m = 8, mv = remplissage === "miroir" ? 130 : 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - mv);
@@ -190,19 +208,28 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
   for (let j = y - Y; j < y - Y + h; j++)
     for (let i = x - X; i < x - X + l; i++) {
       const k = (j * W + i) * 4;
-      if (teinte !== "sombre" ? lum(k) > seuil && Math.min(d[k], d[k + 1], d[k + 2]) > 160 : lum(k) < seuilSombre) masque[j * W + i] = 1;
+      if (teinte === "gris") {
+        // « gris » : un logo gris moyen (la virgule de ses baskets, l'emblème gris de son short, 11/12) :
+        // sur une surface claire, ses gris seulement, entre les traits noirs du dessin (gardés) et la
+        // surface ; sur un tissu noir, ce qui s'en détache.
+        if (med >= 100 ? lum(k) > 100 && lum(k) < 185 : lum(k) > med + 22) masque[j * W + i] = 1;
+      } else if (teinte !== "sombre" ? lum(k) > seuil && Math.min(d[k], d[k + 1], d[k + 2]) > 160 : lum(k) < seuilSombre) masque[j * W + i] = 1;
     }
   // Élargi de 3 px (le liseré clair et l'ombre douce autour des lettres) ; de 6 px pour le
   // texte TikTok (« cerne » : ses lettres blanches cernées de noir, le cerne compris).
-  for (let pass = 0; pass < (teinte === "cerne" ? 6 : 3); pass++) {
+  for (let pass = 0; pass < (teinte === "cerne" ? 6 : teinte === "gris" ? 2 : 3); pass++) {
     const avant = masque.slice();
     for (let j = 1; j < Hh - 1; j++)
       for (let i = 1; i < W - 1; i++)
-        if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) masque[j * W + i] = 1;
+        if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) {
+          // (« gris » : le liseré du logo est pris, pas les traits noirs du dessin.)
+          if (teinte === "gris" && med >= 100 && lum((j * W + i) * 4) < 55) continue;
+          masque[j * W + i] = 1;
+        }
   }
   // Son ombre et ses franges : les pixels qui s'écartent du fond, à 4 px au plus des lettres.
   const proche = masque.slice();
-  for (let pass = 0; pass < 4; pass++) {
+  for (let pass = 0; pass < (teinte === "gris" ? 0 : 4); pass++) {
     const avant = proche.slice();
     for (let j = 1; j < Hh - 1; j++)
       for (let i = 1; i < W - 1; i++)
@@ -278,6 +305,8 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
             const ii = i + di, jj = j + dj;
             if (ii < 0 || jj < 0 || ii >= W || jj >= Hh || masque[jj * W + ii] || cellule(ii, jj) !== cellule(i, j)) continue;
             const k = (jj * W + ii) * 4;
+            // (« gris » sur une surface claire : les traits noirs du dessin ne déteignent pas sur la surface refaite.)
+            if (teinte === "gris" && med >= 100 && lum(k) < 110) continue;
             const p = 1 / (1 + Math.abs(di) + Math.abs(dj));
             r += d[k] * p; g += d[k + 1] * p; b += d[k + 2] * p; n += p;
           }
@@ -290,6 +319,24 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
     reste -= maj.length;
     if (!maj.length) break;
   }
+  // « gris » sur une surface claire : un point sombre isolé (resté du liseré du logo, 2 voisins sombres
+  // au plus) au bord de la zone refaite prend la teinte claire de ses voisins ; les traits du dessin restent.
+  if (teinte === "gris" && med >= 100)
+    for (let j = 1; j < Hh - 1; j++)
+      for (let i = 1; i < W - 1; i++) {
+        const k = (j * W + i) * 4;
+        if (lum(k) >= 110) continue;
+        let sombres = 0, r = 0, g = 0, b = 0, n = 0, pres = false;
+        for (let dj = -1; dj <= 1; dj++)
+          for (let di = -1; di <= 1; di++) {
+            if (!di && !dj) continue;
+            const q = (j + dj) * W + i + di, kk = q * 4;
+            if (rempli[q]) pres = true;
+            if (lum(kk) < 110) sombres++;
+            else { r += d[kk]; g += d[kk + 1]; b += d[kk + 2]; n++; }
+          }
+        if (pres && sombres <= 2 && n) { d[k] = r / n; d[k + 1] = g / n; d[k + 2] = b / n; }
+      }
   // Le texte TikTok cerné (de grands trous, des lignes serrées) : puis une relaxation (chaque
   // pixel refait, la moyenne de ses 4 voisins, 250 fois), la pelure y laisse des facettes.
   // (Pas ailleurs : elle lisserait le grain du bois sous leurs petits textes.)
@@ -675,7 +722,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   if (src) ctx.drawImage(src, 0, 0);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
-    const [x, y, l, h] = z.box;
+    // Une boîte propre à la langue (`boites`) : son titre et sa série centrés ensemble, selon la longueur du titre traduit.
+    const [x, y, l, h] = z.boites?.[langue] ?? z.box;
     if (x < 0 || y < 0 || x + l > c.width || y + h > c.height) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
       flouter(ctx, z.box);
@@ -733,17 +781,41 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
     // (Dans une pastille, le texte garde une marge de 5 % de chaque côté : il ne touche jamais le pinceau.)
     const marge = z.type === "pilule" ? l * 0.05 : 0;
-    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l - 2 * marge, h, `${ou} ${z.id}`);
+    const ex = z.etroit ?? 1;
+    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, (l - 2 * marge) / ex, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
     const pasL = r.taille * st.pas;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;
     const base0 = y + (h - bloc) / 2 + r.taille * 0.74;
     const align = z.align ?? "centre";
-    ctx.fillStyle = z.type === "pilule" ? "#FFFFFF" : couleur === "bleu" ? BLEU : couleur === "rouge" ? ROUGE : couleur === "vert" ? VERT : NOIR;
+    ctx.fillStyle = z.hex ?? (z.type === "pilule" ? "#FFFFFF" : couleur === "bleu" ? BLEU : couleur === "rouge" ? ROUGE : couleur === "vert" ? VERT : NOIR);
+    const k = z.penche ?? (z.type === "penche" ? 0.2 : 0);
     for (const [i, ln] of r.lignes.entries()) {
-      const w = ctx.measureText(ln).width;
+      const w = ctx.measureText(ln).width * ex;
       const lx = align === "centre" ? x + (l - w) / 2 : x;
-      ctx.fillText(ln, lx, base0 + i * pasL);
+      const by = base0 + i * pasL;
+      if (k || ex !== 1) {
+        // Penché autour de sa ligne de base (le pied des lettres reste en place), resserré depuis son bord gauche.
+        ctx.save();
+        ctx.transform(ex, 0, -k, 1, lx * (1 - ex) + k * by, 0);
+        ctx.fillText(ln, lx, by);
+        ctx.restore();
+      } else if (z.lueur) {
+        ctx.save();
+        ctx.shadowColor = "rgba(255,255,255,0.95)";
+        ctx.shadowBlur = z.lueur;
+        for (let p = 0; p < 3; p++) ctx.fillText(ln, lx, by);
+        ctx.restore();
+      } else ctx.fillText(ln, lx, by);
+    }
+    if (z.devant && src) {
+      ctx.save();
+      ctx.beginPath();
+      for (let p = 0; p < z.devant.length; p += 2) (p ? ctx.lineTo : ctx.moveTo).call(ctx, z.devant[p], z.devant[p + 1]);
+      ctx.closePath();
+      ctx.clip();
+      ctx.drawImage(src, 0, 0);
+      ctx.restore();
     }
     ctx.letterSpacing = "0px";
   }

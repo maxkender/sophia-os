@@ -45,6 +45,7 @@ import {
   schemaMultiAppPret,
 } from "./applications_moteur.ts";
 import { positionConcurrent, sansConcurrent } from "./concurrents.ts";
+import { positionSlidePromo } from "./nettoyage_stickers.ts";
 import { assurerDeckApplication, type DeckApplicationResultat } from "./deck_application.ts";
 import { baseDeTraduction, type LigneLangueBase } from "./deck_langue.ts";
 import { integrateSophia, scoreRelevance } from "./gemini.ts";
@@ -308,6 +309,8 @@ interface ContenuLu {
   import_elo_force_seuil: boolean | null;
   /** Compte source : sa voix guide la traduction de la base (comme la nuit). */
   compte_reference_id: string | null;
+  /** Slides brutes : la slide promo de l'import (sticker pub) est imposée au placement, comme la nuit. */
+  structure_slides?: unknown;
 }
 
 async function testerPertinence(
@@ -546,7 +549,8 @@ async function preparerBaseSophia(
   if (deck.some((s) => s.position_sophia)) {
     return { statut: "ineligible", refus: "la base porte déjà une slide Sophia : la nuit ne reposerait rien" };
   }
-  const positionImposee = positionConcurrent(deck) ?? positionConcurrent(deckSource);
+  const positionImposee = positionConcurrent(deck) ?? positionConcurrent(deckSource) ??
+    positionSlidePromo(contenu.structure_slides);
   deck = sansConcurrent(deck).slides;
 
   const [{ data: corrections }, masterPrompt] = await Promise.all([
@@ -783,7 +787,9 @@ export async function executerContenusABlanc(
     const tag = `[${i + 1}/${ids.length}]`;
     const { data, error } = await supabase
       .from("contenus")
-      .select("id, titre, langue_source, vues_source, statut, import_statut, import_elo_force_seuil, compte_reference_id")
+      .select(
+        "id, titre, langue_source, vues_source, statut, import_statut, import_elo_force_seuil, compte_reference_id, structure_slides",
+      )
       .eq("id", id)
       .maybeSingle();
     if (error || !data) {

@@ -15,7 +15,17 @@
     "sr": "Kako da oseti leptiriće na prvom sastanku.",
     "pt-BR": "Como dar frio na barriga no primeiro encontro.",
     "es": "Cómo darle mariposas en la primera cita.",
-    "sk": "Ako jej na prvom rande prebudiť motýle."
+    "sk": "Ako jej na prvom rande prebudiť motýle.",
+    "de": "So bringst du sie beim ersten Date zum Schwärmen.",
+    "cs": "Jak jí dát motýlky v břiše na prvním randu.",
+    "lv": "Kā dot viņai taurenīšus vēderā pirmajā randiņā.",
+    "pl": "Jak wzbudzić motyle w brzuchu na pierwszej randce.",
+    "hr": "Kako joj dati leptiriće u trbuhu na prvom spoju.",
+    "lt": "Kaip sukelti drugelius pilve pirmame pasimatyme.",
+    "fr": "Comment lui donner des papillons au premier rendez-vous.",
+    "fi": "Näin saat hänelle perhoset vatsaan ensitreffeillä.",
+    "bg": "Как да ѝ дадеш пеперуди в корема на първа среща.",
+    "sv": "Så ger du henne fjärilar i magen på första dejten."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #firstdate #attraction ",
@@ -26,7 +36,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
-    "sk": "#vztahy #radyprechlapov #randenie "
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "musique": {
     "titre": "M83 Solitude",
@@ -72,6 +92,36 @@
       },
       "sk": {
         "titre": "AKO JEJ\nNA PRVOM RANDE\nPREBUDIŤ\nMOTÝLE."
+      },
+      "de": {
+        "titre": "SO BRINGST DU SIE\nBEIM ERSTEN DATE\nZUM SCHWÄRMEN."
+      },
+      "cs": {
+        "titre": "JAK JÍ DÁT MOTÝLKY\nV BŘIŠE NA\nPRVNÍM RANDU."
+      },
+      "lv": {
+        "titre": "KĀ DOT VIŅAI\nTAURIŅUS VĒDERĀ\nPIRMAJĀ RANDIŅĀ."
+      },
+      "pl": {
+        "titre": "JAK WZBUDZIĆ\nMOTYLE W BRZUCHU\nNA PIERWSZEJ RANDCE."
+      },
+      "hr": {
+        "titre": "KAKO JOJ DATI\nLEPTIRIĆE U TRBUHU\nNA PRVOM SPOJU."
+      },
+      "lt": {
+        "titre": "KAIP SUKELTI\nMETELIUS PILVE\nPIRMAME PASIMATYME."
+      },
+      "fr": {
+        "titre": "COMMENT LUI DONNER\nDES PAPILLONS AU\nPREMIER RENDEZ-VOUS."
+      },
+      "fi": {
+        "titre": "NÄIN SAAT HÄNEN\nPERHOSET VATSAAN\nENSITREFFEILLÄ."
+      },
+      "bg": {
+        "titre": "КАК ДА Ѝ ДАДЕШ\nПЕПЕРУДИ В КОРЕМА\nНА ПЪРВА СРЕЩА."
+      },
+      "sv": {
+        "titre": "SÅ GER DU HENNE\nFJÄRILAR I MAGEN\nPÅ FÖRSTA DEJTEN."
       }
     },
     {
@@ -147,6 +197,86 @@
           "Povedz: „Viem o jednom mieste. Štvrtok o 19:00.“",
           "Plán je príťažlivý. Otázka je domáca úloha."
         ]
+      },
+      "de": {
+        "titre": "Such den Ort selbst aus.",
+        "paragraphes": [
+          "Frag nicht:\n„Wohin willst du gehen?“",
+          "Sag: „Ich kenne einen Ort.\nDonnerstag, 19 Uhr.“",
+          "Ein Plan ist attraktiv.\nEine Frage ist Hausaufgabe."
+        ]
+      },
+      "cs": {
+        "titre": "Vyber místo sám.",
+        "paragraphes": [
+          "Neptej se:\n„Kam chceš jít?“",
+          "Řekni: „Znám jedno místo.\nČtvrtek, 19:00.“",
+          "Plán je přitažlivý.\nOtázka je domácí úkol."
+        ]
+      },
+      "lv": {
+        "titre": "Izvēlies vietu pats.",
+        "paragraphes": [
+          "Nejautā:\n„Kur tu gribi iet?”",
+          "Saki: „Es zinu vienu vietu.\nCeturtdien, 19:00.”",
+          "Plāns ir pievilcīgs.\nJautājums ir mājasdarbs."
+        ]
+      },
+      "pl": {
+        "titre": "Wybierz miejsce sam.",
+        "paragraphes": [
+          "Nie pytaj:\n„Gdzie chcesz iść?”",
+          "Powiedz: „Znam jedno miejsce.\nCzwartek, 19:00.”",
+          "Plan jest atrakcyjny.\nPytanie to praca domowa."
+        ]
+      },
+      "hr": {
+        "titre": "Sam odaberi mjesto.",
+        "paragraphes": [
+          "Ne pitaj:\n„Kamo želiš ići?”",
+          "Reci: „Znam jedno mjesto.\nČetvrtak, 19 sati.”",
+          "Plan je privlačan.\nPitanje je domaća zadaća."
+        ]
+      },
+      "lt": {
+        "titre": "Pats pasirink vietą.",
+        "paragraphes": [
+          "Neklausk:\n„Kur nori eiti?”",
+          "Sakyk: „Žinau vieną vietą.\nKetvirtadienį, 19 val.”",
+          "Planas patrauklus.\nKlausimas – namų darbas."
+        ]
+      },
+      "fr": {
+        "titre": "Choisis le lieu toi-même.",
+        "paragraphes": [
+          "Ne demande pas :\n« Où veux-tu aller ? »",
+          "Dis : « Je connais un endroit.\nJeudi, 19 h. »",
+          "Un plan est attirant.\nUne question est un devoir."
+        ]
+      },
+      "fi": {
+        "titre": "Valitse paikka itse.",
+        "paragraphes": [
+          "Älä kysy:\n”Minne haluat mennä?”",
+          "Sano: ”Tiedän yhden paikan.\nTorstaina kello 19.”",
+          "Suunnitelma on viehättävä.\nKysymys on kotitehtävä."
+        ]
+      },
+      "bg": {
+        "titre": "Избери мястото сам.",
+        "paragraphes": [
+          "Не питай:\n„Къде искаш да отидем?”",
+          "Кажи: „Знам едно място.\nЧетвъртък, 19 ч.”",
+          "Планът е привлекателен.\nВъпросът е домашно."
+        ]
+      },
+      "sv": {
+        "titre": "Välj platsen själv.",
+        "paragraphes": [
+          "Fråga inte:\n”Vart vill du gå?”",
+          "Säg: ”Jag känner till ett ställe.\nTorsdag, klockan 19.”",
+          "En plan är attraktiv.\nEn fråga är läxa."
+        ]
       }
     },
     {
@@ -221,6 +351,86 @@
           "Nie jej telo. Niečo, čo si vybrala.",
           "„Ten prsteň vyzerá, že má svoj príbeh.“",
           "A potom ju nechaj rozprávať."
+        ]
+      },
+      "de": {
+        "titre": "Bemerke ein Detail.",
+        "paragraphes": [
+          "Nicht ihren Körper. Etwas, das sie gewählt hat.",
+          "„Dieser Ring sieht aus, als hätte er eine Geschichte.“",
+          "Dann lass sie sie erzählen."
+        ]
+      },
+      "cs": {
+        "titre": "Všimni si jednoho detailu.",
+        "paragraphes": [
+          "Ne jejího těla. Něčeho, co si vybrala.",
+          "„Ten prsten vypadá, že má příběh.“",
+          "Pak ji nech, ať ho vypráví."
+        ]
+      },
+      "lv": {
+        "titre": "Pamani vienu detaļu.",
+        "paragraphes": [
+          "Ne viņas ķermeni. Ko viņa izvēlējusies.",
+          "„Šis gredzens izskatās, ka tam ir stāsts.”",
+          "Tad ļauj viņai to pastāstīt."
+        ]
+      },
+      "pl": {
+        "titre": "Zauważ jeden szczegół.",
+        "paragraphes": [
+          "Nie jej ciało. Coś, co wybrała.",
+          "„Ten pierścionek wygląda, jakby miał historię.”",
+          "Potem pozwól jej ją opowiedzieć."
+        ]
+      },
+      "hr": {
+        "titre": "Primijeti jedan detalj.",
+        "paragraphes": [
+          "Ne njezino tijelo. Nešto što je odabrala.",
+          "„Taj prsten izgleda kao da ima priču.”",
+          "Zatim joj dopusti da je ispriča."
+        ]
+      },
+      "lt": {
+        "titre": "Pastebėk vieną detalę.",
+        "paragraphes": [
+          "Ne jos kūną. Tai, ką ji pasirinko.",
+          "„Šis žiedas atrodo turintis istoriją.”",
+          "Tada leisk jai ją papasakoti."
+        ]
+      },
+      "fr": {
+        "titre": "Remarque un détail.",
+        "paragraphes": [
+          "Pas son corps. Quelque chose qu'elle a choisi.",
+          "« Cette bague a l'air d'avoir une histoire. »",
+          "Puis laisse-la la raconter."
+        ]
+      },
+      "fi": {
+        "titre": "Huomaa yksi yksityiskohta.",
+        "paragraphes": [
+          "Ei hänen vartaloaan. Jotain, minkä hän valitsi.",
+          "”Tuo sormus näyttää siltä, että sillä on tarina.”",
+          "Anna hänen sitten kertoa se."
+        ]
+      },
+      "bg": {
+        "titre": "Забележи един детайл.",
+        "paragraphes": [
+          "Не тялото ѝ. Нещо, което е избрала.",
+          "„Този пръстен изглежда, сякаш има история.”",
+          "После ѝ позволи да я разкаже."
+        ]
+      },
+      "sv": {
+        "titre": "Lägg märke till en detalj.",
+        "paragraphes": [
+          "Inte hennes kropp. Något hon valt.",
+          "”Den där ringen ser ut att ha en historia.”",
+          "Låt henne sedan berätta den."
         ]
       }
     },
@@ -307,6 +517,96 @@
         "apres": [
           "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
         ]
+      },
+      "de": {
+        "titre": "Sprich über Kunst.",
+        "avant": [
+          "Nimm sie mit in ein Museum. Bleib vor einem Gemälde stehen und erzähl ihr seine Geschichte."
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Umět mluvit o umění.",
+        "avant": [
+          "Vezmi ji do muzea. Zastav se před jedním obrazem a řekni jí jeho příběh."
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Prast runāt par mākslu.",
+        "avant": [
+          "Aizved viņu uz muzeju. Apstājies pie vienas gleznas un pastāsti tās stāstu."
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Umieć mówić o sztuce.",
+        "avant": [
+          "Zabierz ją do muzeum. Zatrzymaj się przed jednym obrazem i opowiedz jej jego historię."
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Znati pričati o umjetnosti.",
+        "avant": [
+          "Odvedi je u muzej. Zaustavi se pred jednom slikom i ispričaj joj njezinu priču."
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Mokėti kalbėti apie meną.",
+        "avant": [
+          "Nuvesk ją į muziejų. Sustok prie vieno paveikslo ir papasakok jo istoriją."
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Sache parler d'art.",
+        "avant": [
+          "Emmène-la dans un musée. Arrête-toi devant un tableau et raconte-lui son histoire."
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Osaa puhua taiteesta.",
+        "avant": [
+          "Vie hänet museoon. Pysähdy yhden maalauksen eteen ja kerro sen tarina."
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Умей да говориш за изкуство.",
+        "avant": [
+          "Заведи я в музей. Спри пред една картина и ѝ разкажи историята ѝ."
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "Kunna prata om konst.",
+        "avant": [
+          "Ta med henne till ett museum. Stanna framför en målning och berätta dess historia."
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -372,6 +672,76 @@
         "paragraphes": [
           "Displejom dole nestačí. Nechaj ho celý večer vo vrecku.",
           "Všimne si to. Každá si to všimne."
+        ]
+      },
+      "de": {
+        "titre": "Steck dein Handy weg.",
+        "paragraphes": [
+          "Mit dem Display nach unten reicht nicht.\nLass es den ganzen Abend in der Tasche.",
+          "Sie wird es merken. Jede merkt das."
+        ]
+      },
+      "cs": {
+        "titre": "Schovej telefon.",
+        "paragraphes": [
+          "Displejem dolů nestačí.\nNech ho celý večer v kapse.",
+          "Všimne si. Každá si všimne."
+        ]
+      },
+      "lv": {
+        "titre": "Noliec telefonu.",
+        "paragraphes": [
+          "Ekrānu uz leju nepietiek.\nPatur to kabatā visu vakaru.",
+          "Viņa pamanīs. Katra pamana."
+        ]
+      },
+      "pl": {
+        "titre": "Schowaj telefon.",
+        "paragraphes": [
+          "Ekranem w dół to za mało.\nTrzymaj go w kieszeni przez cały wieczór.",
+          "Zauważy. Każda zauważa."
+        ]
+      },
+      "hr": {
+        "titre": "Makni mobitel.",
+        "paragraphes": [
+          "Licem prema dolje nije dovoljno.\nDrži ga u džepu cijelu večer.",
+          "Primijetit će. Svaka primijeti."
+        ]
+      },
+      "lt": {
+        "titre": "Padėk telefoną.",
+        "paragraphes": [
+          "Ekranu žemyn neužtenka.\nLaikyk jį kišenėje visą vakarą.",
+          "Ji pastebės. Kiekviena pastebi."
+        ]
+      },
+      "fr": {
+        "titre": "Range ton téléphone.",
+        "paragraphes": [
+          "Face cachée ne suffit pas.\nGarde-le dans ta poche toute la soirée.",
+          "Elle le remarquera. Toutes le remarquent."
+        ]
+      },
+      "fi": {
+        "titre": "Laita puhelin pois.",
+        "paragraphes": [
+          "Näyttö alaspäin ei riitä.\nPidä se taskussa koko illan.",
+          "Hän huomaa sen. Jokainen huomaa."
+        ]
+      },
+      "bg": {
+        "titre": "Прибери телефона.",
+        "paragraphes": [
+          "С екрана надолу не стига.\nДръж го в джоба цяла вечер.",
+          "Тя ще забележи. Всяка забелязва."
+        ]
+      },
+      "sv": {
+        "titre": "Lägg undan telefonen.",
+        "paragraphes": [
+          "Skärmen nedåt räcker inte.\nHåll den i fickan hela kvällen.",
+          "Hon märker det. Alla gör det."
         ]
       }
     },
@@ -439,6 +809,76 @@
           "Odíď, kým je to ešte fajn.",
           "O hodinu jej napíš:\n„Stále myslím na ten tvoj smiech.“"
         ]
+      },
+      "de": {
+        "titre": "Beende es zuerst.",
+        "paragraphes": [
+          "Geh, solange es noch schön ist.",
+          "Schreib ihr eine Stunde später:\n„Ich denke immer noch an dein Lachen.“"
+        ]
+      },
+      "cs": {
+        "titre": "Skonči první.",
+        "paragraphes": [
+          "Odejdi, dokud je to ještě dobré.",
+          "Napiš jí o hodinu později:\n„Pořád myslím na tvůj smích.“"
+        ]
+      },
+      "lv": {
+        "titre": "Beidz pirmais.",
+        "paragraphes": [
+          "Ej projām, kamēr vēl ir labi.",
+          "Uzraksti viņai pēc stundas:\n„Joprojām domāju par tavu smieklu.”"
+        ]
+      },
+      "pl": {
+        "titre": "Zakończ pierwszy.",
+        "paragraphes": [
+          "Wyjdź, póki jest dobrze.",
+          "Napisz godzinę później:\n„Wciąż myślę o twoim śmiechu.”"
+        ]
+      },
+      "hr": {
+        "titre": "Završi prvi.",
+        "paragraphes": [
+          "Idi dok je još dobro.",
+          "Pošalji joj poruku sat poslije:\n„Još mislim na tvoj smijeh.”"
+        ]
+      },
+      "lt": {
+        "titre": "Baik pirmas.",
+        "paragraphes": [
+          "Išeik, kol dar gera.",
+          "Parašyk po valandos:\n„Vis dar galvoju apie tavo juoką.”"
+        ]
+      },
+      "fr": {
+        "titre": "Termine en premier.",
+        "paragraphes": [
+          "Pars tant que c'est encore bien.",
+          "Écris-lui une heure plus tard :\n« Je pense encore à ton rire. »"
+        ]
+      },
+      "fi": {
+        "titre": "Lopeta ensin.",
+        "paragraphes": [
+          "Lähde, kun on vielä hyvä.",
+          "Kirjoita hänelle tunnin päästä:\n”Mietin yhä naurua.”"
+        ]
+      },
+      "bg": {
+        "titre": "Приключи първи.",
+        "paragraphes": [
+          "Тръгни, докато е още хубаво.",
+          "Пиши ѝ час по-късно:\n„Още мисля за смеха ти.”"
+        ]
+      },
+      "sv": {
+        "titre": "Avsluta först.",
+        "paragraphes": [
+          "Gå medan det fortfarande är bra.",
+          "Skriv till henne en timme senare:\n”Tänker fortfarande på ditt skratt.”"
+        ]
       }
     },
     {
@@ -505,6 +945,76 @@
           "Nesnaž sa ju ohúriť. Nech sa cíti videná.",
           "**Chlapec predvádza šou.**\n**Muž dáva pozor.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Versuch nicht, sie zu beeindrucken.\nLass sie sich gesehen fühlen.",
+          "**Ein Junge führt auf.**\n**Ein Mann ist aufmerksam.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Nesnaž se ji ohromit.\nDej jí pocit, že ji vidíš.",
+          "**Kluk předvádí.**\n**Muž věnuje pozornost.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Necenties viņu iespaidot.\nLauj viņai justies redzētai.",
+          "**Zēns uzstājas.**\n**Vīrs pievērš uzmanību.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Nie staraj się jej zaimponować.\nPozwól jej poczuć się zauważoną.",
+          "**Chłopiec się popisuje.**\n**Mężczyzna jest uważny.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne pokušavaj je impresionirati.\nNeka se osjeća viđenom.",
+          "**Dječak se pokazuje.**\n**Muškarac obraća pažnju.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Nesistenk jos sužavėti.\nLeisk jai jaustis matomai.",
+          "**Berniukas vaidina.**\n**Vyras kreipia dėmesį.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "N'essaie pas de l'impressionner.\nFais-la se sentir vue.",
+          "**Un garçon fait son show.**\n**Un homme fait attention.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Älä yritä tehdä häneen vaikutusta.\nAnna hänen tuntea itsensä nähdyksi.",
+          "**Poika esiintyy.**\n**Mies kiinnittää huomiota.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Не се опитвай да я впечатлиш.\nНаправи я да се почувства видяна.",
+          "**Момчето се изявява.**\n**Мъжът обръща внимание.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Försök inte imponera på henne.\nFå henne att känna sig sedd.",
+          "**En pojke uppträder.**\n**En man är uppmärksam.**"
+        ]
       }
     },
     {
@@ -552,6 +1062,56 @@
         "gras": "Sleduj ma,",
         "milieu": " nech ti neujde",
         "suite": "ďalšia časť."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

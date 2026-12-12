@@ -23,7 +23,8 @@
   "lv": "10/10 prasmes, ko iemācīsies 24 stundās",
   "bg": "Умения 10/10, които научаваш за 24 часа",
   "fi": "10/10 taidot, jotka opit 24 tunnissa",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas",
+  "nl": "10/10 vaardigheden die je in 24 uur kunt leren"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui s'apprennent en 24 heures #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +47,8 @@
   "lv": "10/10 prasmes, ko iemācīsies 24 stundās #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, които научаваш за 24 часа #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, jotka opit 24 tunnissa #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "10/10 vaardigheden die je in 24 uur kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -501,6 +503,28 @@
      },
      {
       "t": "24 VALANDAS",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 122
+     },
+     {
+      "t": "DIE JE KUNT LEREN",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "IN",
+      "cap": 150
+     },
+     {
+      "t": "24 UUR",
       "couleur": "brun",
       "cap": 198
      }
@@ -991,6 +1015,29 @@
     "sous": [
      "2 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "GITAAR",
+       "couleur": "#c2393d"
+      }
+     ],
+     "SPELEN"
+    ],
+    "video": {
+     "id": "gxWEwZBzEVE",
+     "titre": "Gitaar leren spelen voor beginners? Deze eerste gitaarles helpt je verder!",
+     "chaine": "Gijs Music Academy (NL)",
+     "vues": "137K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "8:56",
+     "avatar": "https://yt3.ggpht.com/3KQHtk4yzwZ2RU5hhwfI96E--_ma6c1oq7gL7gs1qa5hx3N32K1diKIMYoqtn1-ynL6RhrPk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 uur om te leren"
+    ]
    }
   },
   {
@@ -1477,6 +1524,29 @@
     "sous": [
      "30 min mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "WAFELS",
+       "couleur": "#d0a239"
+      }
+     ],
+     "BAKKEN"
+    ],
+    "video": {
+     "id": "ldBPujet3sg",
+     "titre": "Zelf Wafels Maken in 10 Minuten (Simpel Recept)",
+     "chaine": "HoeDoeJe",
+     "vues": "7,3K weergaven",
+     "date": "10 maanden geleden",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/Nx_sE2tBCd9ojjUtpAI6aa8jhJaj3itNeNrE3xjmkfTA8ypIdBUZWYT1lEh5swQaw3EQJuR_nA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -1921,6 +1991,27 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "VOED",
+     [
+      {
+       "t": "JE NIEUWSGIERIGHEID",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2408,6 +2499,29 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     "TEKENEN IN",
+     [
+      {
+       "t": "PERSPECTIEF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2zDWVSQzVFs",
+     "titre": "Perspectief tekenen voor beginners",
+     "chaine": "MeneerWanders",
+     "vues": "11K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "17:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kDZ8O9zrunoscTPMV-lpfxX-yvsvUACkMgHgYYF66OUQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -2894,6 +3008,29 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "SUSHI",
+       "couleur": "#2e9e5b"
+      }
+     ],
+     "ROLLEN"
+    ],
+    "video": {
+     "id": "-lLdqaXeBp8",
+     "titre": "Sushi Maken: het ultieme recept (met TIPS & TRICKS)",
+     "chaine": "Allerhande",
+     "vues": "862K weergaven",
+     "date": "14 jaar geleden",
+     "duree": "10:21",
+     "avatar": "https://yt3.ggpht.com/9T4Js9yuHp8ssjMX45xGv4QaAUGUenkdvEOYxXOVxl-0D_3rGLRGWa3nW7evO4YwOzBEa1UKHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -3379,6 +3516,29 @@
     },
     "sous": [
      "30 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "TIRAMISU",
+       "couleur": "#a9715d"
+      }
+     ],
+     "MAKEN"
+    ],
+    "video": {
+     "id": "C2JLN91z-4E",
+     "titre": "Zo maak je tiramisu",
+     "chaine": "FoodTube",
+     "vues": "136K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMM9Z40P1ibFoAe7pD8GfqeQwlInv9EnmWafYvNVb6Gu4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
     ]
    }
   }

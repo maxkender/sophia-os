@@ -9,7 +9,8 @@
 //   - `serif` : son titre à empattements en capitales fines (« MUTLU BİR BAĞIRSAK — », Cormorant
 //     Garamond) ;
 //   - `etiquette` : ses légendes droites, sans italique (« Hava temizliyci »), et sa couverture
-//     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600.
+//     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600 ;
+//   - `serifgras` : son titre à empattements gras (« HORMON , STRES — DÖNGÜSÜNDE », DM Serif Display).
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
 //     slide Calyra) avec `photos` : une photo de la banque de l'OS posée comme les siennes ;
@@ -39,9 +40,10 @@ GlobalFonts.registerFromPath(P("Archivo-SemiCondensed-850-Italic.ttf"), "UzGras"
 GlobalFonts.registerFromPath(P("Anton-Regular.ttf"), "UzAffiche");
 GlobalFonts.registerFromPath(P("CormorantGaramond-Regular.ttf"), "UzSerif");
 GlobalFonts.registerFromPath(P("Inter-600.ttf"), "UzEtiquette");
+GlobalFonts.registerFromPath(P("DMSerifDisplay-400.ttf"), "UzSerifGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
-const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette" } as const;
+const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras" } as const;
 const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
 
 const NOIR = "#0A0A0A";
@@ -249,14 +251,17 @@ async function carteCalyra(ctx: SKRSContext2D, c: NonNullable<Slide["calyra"]>, 
   ctx.restore();
 }
 
-/** Une slide rendue dans une langue : JPEG 1080 × 1922 (son format), sans métadonnées. */
+/** Une slide rendue dans une langue : JPEG 1080 de large à SON format (1080 × 1922 pour ses collages), sans métadonnées. */
 export async function rendreSlide(_post: Post, s: Slide, langue: string): Promise<Buffer> {
-  const c = createCanvas(L, H_SLIDE);
+  // Sa slide garde SON format (9:16, 4:5 ou carré : 1080 de large) ; la slide Calyra est en 9:16.
+  const fond = s.image !== "blanc" ? await loadImage(readFileSync(join(RACINE, s.fond ?? s.image))) : null;
+  const H = fond ? Math.round((fond.height * L) / fond.width) : H_SLIDE;
+  const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
   ctx.fillStyle = BLANC;
-  ctx.fillRect(0, 0, L, H_SLIDE);
-  if (s.image !== "blanc") ctx.drawImage(await loadImage(readFileSync(join(RACINE, s.fond ?? s.image))), 0, 0, L, H_SLIDE);
+  ctx.fillRect(0, 0, L, H);
+  if (fond) ctx.drawImage(fond, 0, 0, L, H);
   for (const p of s.photos ?? []) {
     const img = await loadImage(readFileSync(join(RACINE, p.src)));
     const [sx, sy, sl, sh] = p.recadrage ?? [0, 0, img.width, img.height];

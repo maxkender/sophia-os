@@ -234,13 +234,13 @@
       },
       "hu": {
         "titre": "Dopaminos Szokáskörök",
-        "intro": "A tanulás akkor válik szokássá, ha az agy összekapcsolja az erőfeszítést a jutalommal. Minden egyes kis munkaszakasz befejezésekor a jutalmazó rendszer dopamint szabadít fel, és az agy megtanulja várni ezt az érzést, amikor legközelebb leülsz.",
+        "intro": "A tanulás akkor válik szokássá, ha az agy összekapcsolja az erőfeszítést a jutalommal. Minden kis munkaszakasz befejezésekor a jutalmazó rendszer dopamint szabadít fel, és az agy megtanulja várni ezt az érzést, amikor legközelebb tanulni ülsz le.",
         "suite": "Ezért bontsd a tanulást kis mérföldkövekre, amelyek gyors visszajelzést adnak: egy fejezet, tíz szókártya, egyetlen feladat. Ha minden szakaszt látható sikerrel zársz, edzed a kört, és a következő szakasz kezdése iránti vágy magától erősödik."
       },
       "pl": {
         "titre": "Dopaminowe pętle nawyku",
         "intro": "Nauka staje się nawykiem, gdy mózg wiąże wysiłek z nagrodą. Za każdym razem, gdy kończysz mały blok pracy, układ nagrody uwalnia dopaminę, a mózg uczy się oczekiwać tego uczucia przy następnym podejściu do nauki.",
-        "suite": "Tnij więc sesje na małe etapy, które dają szybką informację zwrotną: jeden rozdział, dziesięć fiszek, jedno zadanie. Kończenie każdego bloku widocznym sukcesem trenuje tę pętlę, a chęć na kolejny blok rośnie sama."
+        "suite": "Tnij więc sesje na małe etapy, które dają szybką informację zwrotną: jeden rozdział, dziesięć fiszek, jedno zadanie. Kończenie każdego bloku widocznym sukcesem trenuje tę pętlę, a chęć na kolejny blok rośnie wtedy sama."
       },
       "sk": {
         "titre": "Návykové dopamínové slučky",
@@ -467,7 +467,7 @@
       "hu": {
         "titre": "Neurális Plaszticitás",
         "intro": "A neuronok közti kapcsolatok minden alkalommal erősödnek, amikor együtt működnek. Ezért tűnik ugyanaz az anyag egyre gyorsabbnak és könnyebbnek, minél többször átnézed, és ezért lesz a tudás idővel megbízhatóbb.",
-        "suite": "Az első napok valódi energiát kérnek. Utána a folyamat önfenntartóvá válik, és egy téma fölötti kemény gondolkodás a nap természetes részének kezd tűnni, nem teher többé."
+        "suite": "Az első napok valódi energiát kérnek. Utána a folyamat önfenntartóvá válik, és egy téma fölötti kemény gondolkodás a nap természetes részének kezd tűnni, nem pedig tehernek."
       },
       "pl": {
         "titre": "Plastyczność neuronalna",
@@ -622,18 +622,18 @@
       },
       "hu": {
         "titre": "Alvás és Emlékezet",
-        "intro": "Alvás közben az agy újra lejátssza, amit tanultál, és hosszabb távú tárolásba helyezi. Ha több tanulás kedvéért rövidre vágod az alvást, gyakran épp azt veszíted el, amit gyakoroltál.",
+        "intro": "Alvás közben az agy újra lejátssza, amit tanultál, és hosszabb távú tárolásba helyezi. Ha több tanulás kedvéért rövidre vágod az alvást, gyakran éppen azt veszíted el, amit előtte gyakoroltál.",
         "suite": "Az alvást is kezeld a tanulás részeként. A legnehezebb anyagot este nézd át, aztán hagyj az agynak egy teljes éjszakát az elrendezésre. Világosabb fejjel ébredsz a témáról, mint ahogy lefeküdtél."
       },
       "pl": {
         "titre": "Sen i pamięć",
-        "intro": "Podczas snu mózg odtwarza to, czego się uczysz, i przenosi to do pamięci długotrwałej. Skracanie snu, by uczyć się dłużej, często kończy się stratą świeżo przećwiczonego materiału.",
+        "intro": "Podczas snu mózg odtwarza to, czego się uczysz, i przenosi to do pamięci długotrwałej. Skracanie snu, by uczyć się dłużej, często oznacza stratę tego, co dopiero przećwiczono.",
         "suite": "Traktuj sen jako część nauki. Najtrudniejszy materiał powtórz wieczorem, a potem daj mózgowi całą noc na jego uporządkowanie. Rano temat jest jaśniejszy niż wieczorem."
       },
       "sk": {
         "titre": "Spánok a pamäť",
-        "intro": "Počas spánku mozog opakuje, čo si sa naučil, a presúva to do dlhodobejšieho úložiska. Skracovanie spánku kvôli väčšiemu štúdiu často skončí tým, že prídeš o to, čo si práve precvičil.",
-        "suite": "Ber spánok ako súčasť štúdia. Najťažšiu látku si prejdi večer a potom dopraj mozgu celú noc na uloženie. Ráno sa zobudíš s o niečo jasnejšou témou, než si ju nechal."
+        "intro": "Počas spánku mozog opakuje, čo si sa naučil, a presúva to do dlhodobejšieho úložiska. Skracovanie spánku kvôli väčšiemu štúdiu ťa často pripraví o to, čo si práve precvičil.",
+        "suite": "Ber spánok ako súčasť štúdia. Najťažšiu látku si prejdi večer a potom dopraj mozgu celú noc na uloženie. Ráno sa zobudíš s jasnejšou hlavou, než si išiel spať."
       }
     }
   ]

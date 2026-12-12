@@ -1,0 +1,737 @@
+{
+ "id": "tg-090",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e921b6a5-ca17-4bac-8025-3c888daedbbb",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-059 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-090). Slide Calyra (repas 1a9320bd, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-pompei-nuit). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 brain skills you can learn in a day",
+  "bg": "10/10 умения за мозъка, които научаваш за ден",
+  "cs": "10/10 dovedností pro mozek, které se naučíš za den",
+  "de": "10/10 gehirn-fähigkeiten, die du an einem tag lernst",
+  "el": "10/10 δεξιότητες εγκεφάλου που μαθαίνεις σε μια μέρα",
+  "es-419": "10/10 habilidades del cerebro que puedes aprender en un día",
+  "fr": "10/10 compétences de cerveau qu'on apprend en un jour",
+  "hu": "10/10 agyi képesség, amit egy nap alatt megtanulhatsz",
+  "it": "10/10 abilità del cervello che puoi imparare in un giorno",
+  "lv": "10/10 smadzeņu prasmes, ko var apgūt vienā dienā",
+  "pt-BR": "10/10 habilidades mentais que você aprende em um dia",
+  "ro": "10/10 abilități mentale pe care le înveți într-o zi",
+  "sr": "10/10 veština za mozak koje možeš naučiti za jedan dan",
+  "tr": "bir günde öğrenebileceğin 10/10 beyin becerisi"
+ },
+ "legendes": {
+  "en": "#brain #skills #learning #selfimprovement #neuroscience",
+  "bg": "#мозък #умения #учене #самоусъвършенстване #невронаука",
+  "cs": "#mozek #dovednosti #uceni #sebezlepseni #neuroveda",
+  "de": "#gehirn #fähigkeiten #lernen #selbstverbesserung #neurowissenschaft",
+  "el": "#εγκέφαλος #δεξιότητες #μάθηση #αυτοβελτίωση #νευροεπιστήμη",
+  "es-419": "#cerebro #habilidades #aprender #crecimientopersonal #neurociencia",
+  "fr": "#cerveau #competences #apprendre #developpementpersonnel #neurosciences",
+  "hu": "#agy #képességek #tanulás #önfejlesztés #idegtudomány",
+  "it": "#cervello #abilità #imparare #crescitapersonale #neuroscienze",
+  "lv": "#smadzenes #prasmes #macisanas #pasattistiba #neirozinatne",
+  "pt-BR": "#cerebro #habilidades #aprender #autodesenvolvimento #neurociencia",
+  "ro": "#creier #abilitati #invatare #dezvoltarepersonala #neurostiinta",
+  "sr": "#mozak #vestine #ucenje #samorazvoj #neuronauka",
+  "tr": "#beyin #beceri #öğrenme #kendinigeliştirme #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-090.jpg": "1a9320bd-f55c-418a-8e9a-30c9fbd40cd7",
+  "images/banque/a-pompei-nuit.jpg": "1053aed0-74d2-4875-91e3-062942b21709"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-090.jpg",
+   "en": {
+    "titre": "10/10 brain skills you can\nlearn in a day",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 умения за мозъка,\nкоито научаваш за ден",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností pro mozek,\nkteré se naučíš za den",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 gehirn-fähigkeiten, die\ndu an einem tag lernst",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 δεξιότητες εγκεφάλου\nπου μαθαίνεις σε μια μέρα",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades del cerebro\nque aprendes en un día",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 compétences de cerveau\nqu'on apprend en un jour",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 agyi képesség, amit\negy nap alatt megtanulhatsz",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 abilità del cervello\nche impari in un giorno",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 smadzeņu prasmes, ko\nvar apgūt vienā dienā",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 habilidades mentais\nque você aprende em um dia",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 abilități mentale pe\ncare le înveți într-o zi",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 veština za mozak koje\nmožeš naučiti za jedan dan",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "bir günde öğrenebileceğin\n10/10 beyin becerisi",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/origami.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "folding a paper crane",
+    "accroche": "one sheet, _twenty_ folds, one shape",
+    "colonne": [
+     "following folding steps trains spatial thinking, and you finish with something you can hold"
+    ],
+    "chute": "watch one tutorial, then fold it again without it"
+   },
+   "bg": {
+    "nom": "хартиен жерав",
+    "accroche": "един лист, _двайсет_ прегъвания, една форма",
+    "colonne": [
+     "следването на стъпките за сгъване тренира пространственото мислене и накрая държиш нещо в ръцете си"
+    ],
+    "chute": "гледай един урок, после го сгъни пак без него"
+   },
+   "cs": {
+    "nom": "skládání papírového jeřába",
+    "accroche": "jeden list, _dvacet_ přehybů, jeden tvar",
+    "colonne": [
+     "sledování kroků skládání trénuje prostorové myšlení a na konci držíš v ruce hotovou věc"
+    ],
+    "chute": "podívej se na jeden návod a pak jeřába slož znovu bez něj"
+   },
+   "de": {
+    "nom": "einen papierkranich falten",
+    "accroche": "ein blatt, _zwanzig_ falze, eine form",
+    "colonne": [
+     "faltanleitungen zu folgen trainiert das räumliche denken, und am ende hältst du etwas in der hand"
+    ],
+    "chute": "schau ein tutorial und falte ihn dann ohne es nochmal"
+   },
+   "el": {
+    "nom": "ένας χάρτινος γερανός",
+    "accroche": "ένα φύλλο, _είκοσι_ διπλώματα, ένα σχήμα",
+    "colonne": [
+     "το να ακολουθείς βήματα δίπλωσης εκπαιδεύει τη χωρική σκέψη, και στο τέλος κρατάς κάτι στα χέρια σου"
+    ],
+    "chute": "δες ένα βίντεο και ξαναδίπλωσέ το χωρίς αυτό"
+   },
+   "es-419": {
+    "nom": "doblar una grulla de papel",
+    "accroche": "una hoja, _veinte_ dobleces, una forma",
+    "colonne": [
+     "seguir los pasos del doblado entrena el pensamiento espacial, y terminas con algo que puedes sostener"
+    ],
+    "chute": "mira un tutorial y vuelve a doblarla sin él"
+   },
+   "fr": {
+    "nom": "plier une grue en papier",
+    "accroche": "une feuille, _vingt_ plis, une forme",
+    "colonne": [
+     "suivre les étapes de pliage entraîne la pensée spatiale, et tu finis avec quelque chose que tu peux tenir"
+    ],
+    "chute": "regarde un tuto, puis replie-la sans lui"
+   },
+   "hu": {
+    "nom": "papírdaru hajtogatása",
+    "accroche": "egy lap, _húsz_ hajtás, egy forma",
+    "colonne": [
+     "a hajtogatási lépések követése a térbeli gondolkodást edzi, a végén pedig van valami a kezedben"
+    ],
+    "chute": "nézz meg egy bemutatót, aztán hajtsd újra nélküle"
+   },
+   "it": {
+    "nom": "piegare una gru di carta",
+    "accroche": "un foglio, _venti_ pieghe, una forma",
+    "colonne": [
+     "seguire i passaggi di piegatura allena il pensiero spaziale, e alla fine hai qualcosa da tenere in mano"
+    ],
+    "chute": "guarda un tutorial, poi piegala di nuovo senza"
+   },
+   "lv": {
+    "nom": "papīra dzērves locīšana",
+    "accroche": "viena lapa, _divdesmit_ locījumi, viena forma",
+    "colonne": [
+     "locīšanas soļu sekošana trenē telpisko domāšanu, un beigās tev rokās ir kaut kas taustāms"
+    ],
+    "chute": "noskaties vienu pamācību un salok vēlreiz bez tās"
+   },
+   "pt-BR": {
+    "nom": "dobrar um tsuru",
+    "accroche": "uma folha, _vinte_ dobras, uma forma",
+    "colonne": [
+     "seguir os passos das dobras treina o raciocínio espacial, e você termina com algo que dá para segurar"
+    ],
+    "chute": "veja um tutorial e depois dobre de novo sem ele"
+   },
+   "ro": {
+    "nom": "o pasăre din hârtie",
+    "accroche": "o foaie, _douăzeci_ de îndoituri, o formă",
+    "colonne": [
+     "urmarea pașilor de pliere antrenează gândirea spațială, iar la final ai ceva ce poți ține în mână"
+    ],
+    "chute": "uită-te la un tutorial, apoi pliază din nou fără el"
+   },
+   "sr": {
+    "nom": "savijanje papirne ptice",
+    "accroche": "jedan papir, _dvadeset_ pregiba, jedan oblik",
+    "colonne": [
+     "praćenje koraka savijanja trenira prostorno razmišljanje, a na kraju imaš nešto što možeš da držiš u ruci"
+    ],
+    "chute": "pogledaj jedan tutorijal, pa savij ponovo bez njega"
+   },
+   "tr": {
+    "nom": "kağıttan turna yapmak",
+    "accroche": "bir kağıt, _yirmi_ katlama, bir şekil",
+    "colonne": [
+     "katlama adımlarını izlemek uzamsal düşünmeyi çalıştırır ve sonunda elinde tutabileceğin bir şey olur"
+    ],
+    "chute": "bir video izle, sonra onsuz tekrar katla"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-090.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "estimating a portion",
+    "accroche": "_eyeball_ a plate, then _check_",
+    "colonne": [
+     "guessing how much protein or carbs is on a plate, then checking, trains your sense of food faster than reading about it",
+     "i check my guess with the calyra app after each meal, and i'm getting closer"
+    ],
+    "chute": "egg, avocado and toast: guess first"
+   },
+   "bg": {
+    "nom": "оценяване на порция",
+    "accroche": "_налучкай_ чинията, после _провери_",
+    "colonne": [
+     "да познаваш колко протеин или въглехидрати има в чинията и после да проверяваш тренира чувството ти за храна по-бързо от четенето",
+     "проверявам предположението си с приложението calyra след всяко хранене и се доближавам все повече"
+    ],
+    "chute": "яйце, авокадо и тост: първо познай"
+   },
+   "cs": {
+    "nom": "odhad porce",
+    "accroche": "_odhadni_ talíř a pak _zkontroluj_",
+    "colonne": [
+     "tipovat, kolik bílkovin nebo sacharidů je na talíři, a pak to ověřit, trénuje cit pro jídlo rychleji než čtení",
+     "po každém jídle ověřuji svůj tip v aplikaci calyra a čím dál víc se trefuji"
+    ],
+    "chute": "vejce, avokádo a toast: nejdřív tipni"
+   },
+   "de": {
+    "nom": "eine portion schätzen",
+    "accroche": "_schätze_ einen teller, dann _prüfe_",
+    "colonne": [
+     "zu raten, wie viel eiweiß oder kohlenhydrate auf einem teller sind, und dann nachzuprüfen, schult dein gefühl für essen schneller als darüber zu lesen",
+     "ich prüfe meine schätzung nach jeder mahlzeit mit der calyra-app, und ich komme näher ran"
+    ],
+    "chute": "ei, avocado und toast: rate zuerst"
+   },
+   "el": {
+    "nom": "εκτίμηση μερίδας",
+    "accroche": "_υπολόγισε_ ένα πιάτο και μετά _έλεγξε_",
+    "colonne": [
+     "το να μαντεύεις πόση πρωτεΐνη ή υδατάνθρακες έχει ένα πιάτο και μετά να ελέγχεις εκπαιδεύει την αίσθησή σου για το φαγητό πιο γρήγορα από το διάβασμα",
+     "ελέγχω την εικασία μου με την εφαρμογή calyra μετά από κάθε γεύμα, και πλησιάζω όλο και πιο κοντά"
+    ],
+    "chute": "αυγό, αβοκάντο και τοστ: μάντεψε πρώτα"
+   },
+   "es-419": {
+    "nom": "calcular una porción",
+    "accroche": "_calcula_ un plato, luego _revisa_",
+    "colonne": [
+     "adivinar cuánta proteína o carbohidrato hay en un plato y luego comprobarlo entrena tu sentido de la comida más rápido que leer sobre ello",
+     "reviso mi cálculo con la app calyra después de cada comida, y me voy acercando"
+    ],
+    "chute": "huevo, aguacate y tostada: adivina primero"
+   },
+   "fr": {
+    "nom": "estimer une portion",
+    "accroche": "_estime_ une assiette, puis _vérifie_",
+    "colonne": [
+     "deviner la quantité de protéines ou de glucides dans une assiette, puis vérifier, entraîne ton sens de la nourriture plus vite que de lire à ce sujet",
+     "je vérifie mon estimation avec l'appli calyra après chaque repas, et je m'approche de plus en plus"
+    ],
+    "chute": "œuf, avocat et pain grillé : devine d'abord"
+   },
+   "hu": {
+    "nom": "adag megbecsülése",
+    "accroche": "_tippeld meg_ a tányért, aztán _ellenőrizd_",
+    "colonne": [
+     "megtippelni, mennyi fehérje vagy szénhidrát van egy tányéron, majd ellenőrizni, gyorsabban fejleszti az étel érzéked, mint az olvasás",
+     "minden étkezés után a calyra alkalmazással ellenőrzöm a tippemet, és egyre közelebb vagyok"
+    ],
+    "chute": "tojás, avokádó és pirítós: előbb tippelj"
+   },
+   "it": {
+    "nom": "stimare una porzione",
+    "accroche": "_stima_ un piatto, poi _controlla_",
+    "colonne": [
+     "indovinare quante proteine o carboidrati ci sono in un piatto, e poi controllare, allena il senso del cibo più in fretta che leggerne",
+     "controllo la mia stima con l'app calyra dopo ogni pasto, e mi avvicino sempre di più"
+    ],
+    "chute": "uovo, avocado e pane tostato: indovina prima"
+   },
+   "lv": {
+    "nom": "porcijas novērtēšana",
+    "accroche": "_uzmini_ šķīvi, tad _pārbaudi_",
+    "colonne": [
+     "minēt, cik olbaltumvielu vai ogļhidrātu ir šķīvī, un tad pārbaudīt trenē sajūtu par ēdienu ātrāk nekā lasīšana",
+     "pēc katras maltītes pārbaudu savu minējumu lietotnē calyra, un man sanāk arvien tuvāk"
+    ],
+    "chute": "ola, avokado un tosts: vispirms uzmini"
+   },
+   "pt-BR": {
+    "nom": "estimar uma porção",
+    "accroche": "_chute_ o prato, depois _confira_",
+    "colonne": [
+     "adivinhar quanta proteína ou carboidrato tem num prato e depois conferir treina seu senso de comida mais rápido do que ler sobre isso",
+     "confiro meu palpite com o app calyra depois de cada refeição, e estou chegando mais perto"
+    ],
+    "chute": "ovo, abacate e torrada: chute primeiro"
+   },
+   "ro": {
+    "nom": "să estimezi o porție",
+    "accroche": "_ghicește_ farfuria, apoi _verifică_",
+    "colonne": [
+     "să ghicești cât de multe proteine sau carbohidrați sunt într-o farfurie și apoi să verifici îți antrenează simțul mâncării mai repede decât citirea",
+     "îmi verific ghicitul cu aplicația calyra după fiecare masă și mă apropii tot mai mult"
+    ],
+    "chute": "ou, avocado și pâine prăjită: ghicește întâi"
+   },
+   "sr": {
+    "nom": "procena porcije",
+    "accroche": "_pogodi_ tanjir, pa _proveri_",
+    "colonne": [
+     "pogađanje koliko proteina ili ugljenih hidrata ima na tanjiru, pa provera, trenira osećaj za hranu brže nego čitanje",
+     "svoju procenu proveravam aplikacijom calyra posle svakog obroka i sve sam bliži"
+    ],
+    "chute": "jaje, avokado i tost: prvo pogodi"
+   },
+   "tr": {
+    "nom": "porsiyon tahmin etmek",
+    "accroche": "tabağı _gözle tahmin et_, sonra _kontrol et_",
+    "colonne": [
+     "bir tabakta ne kadar protein ya da karbonhidrat olduğunu tahmin edip sonra kontrol etmek, yemek hissini okumaktan daha hızlı geliştirir",
+     "her öğünden sonra tahminimi calyra uygulamasıyla kontrol ediyorum ve gittikçe yaklaşıyorum"
+    ],
+    "chute": "yumurta, avokado ve tost: önce tahmin et"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/rubik.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "solving a cube",
+    "accroche": "a method you can learn in _an afternoon_",
+    "colonne": [
+     "the beginner method has seven short steps, and repeating them builds pattern memory quickly"
+    ],
+    "chute": "learn the first layer today"
+   },
+   "bg": {
+    "nom": "сглобяване на куб",
+    "accroche": "метод, който научаваш за _един следобед_",
+    "colonne": [
+     "методът за начинаещи има седем кратки стъпки и повторението им бързо изгражда памет за образци"
+    ],
+    "chute": "научи първия слой днес"
+   },
+   "cs": {
+    "nom": "složení kostky",
+    "accroche": "metoda, kterou se naučíš za _odpoledne_",
+    "colonne": [
+     "začátečnická metoda má sedm krátkých kroků a jejich opakování rychle buduje paměť na vzorce"
+    ],
+    "chute": "dnes se nauč první vrstvu"
+   },
+   "de": {
+    "nom": "einen würfel lösen",
+    "accroche": "eine methode, die du an _einem nachmittag_ lernst",
+    "colonne": [
+     "die anfängermethode hat sieben kurze schritte, und sie zu wiederholen baut schnell ein mustergedächtnis auf"
+    ],
+    "chute": "lern heute die erste ebene"
+   },
+   "el": {
+    "nom": "λύνω έναν κύβο",
+    "accroche": "μια μέθοδος που μαθαίνεται σε _ένα απόγευμα_",
+    "colonne": [
+     "η μέθοδος για αρχάριους έχει επτά σύντομα βήματα, και η επανάληψή τους χτίζει γρήγορα μνήμη μοτίβων"
+    ],
+    "chute": "μάθε το πρώτο επίπεδο σήμερα"
+   },
+   "es-419": {
+    "nom": "resolver un cubo",
+    "accroche": "un método que aprendes en _una tarde_",
+    "colonne": [
+     "el método para principiantes tiene siete pasos cortos, y repetirlos construye rápido la memoria de patrones"
+    ],
+    "chute": "aprende la primera capa hoy"
+   },
+   "fr": {
+    "nom": "résoudre un cube",
+    "accroche": "une méthode qu'on apprend en _un après-midi_",
+    "colonne": [
+     "la méthode débutant tient en sept petites étapes, et les répéter construit vite la mémoire des motifs"
+    ],
+    "chute": "apprends la première couche aujourd'hui"
+   },
+   "hu": {
+    "nom": "kocka kirakása",
+    "accroche": "egy módszer, amit egy _délután_ megtanulhatsz",
+    "colonne": [
+     "a kezdő módszernek hét rövid lépése van, és az ismétlésük gyorsan építi a mintamemóriát"
+    ],
+    "chute": "tanuld meg ma az első réteget"
+   },
+   "it": {
+    "nom": "risolvere un cubo",
+    "accroche": "un metodo che impari in _un pomeriggio_",
+    "colonne": [
+     "il metodo per principianti ha sette passaggi brevi, e ripeterli costruisce in fretta la memoria degli schemi"
+    ],
+    "chute": "impara il primo strato oggi"
+   },
+   "lv": {
+    "nom": "kuba atrisināšana",
+    "accroche": "metode, ko var apgūt _vienā pēcpusdienā_",
+    "colonne": [
+     "iesācēju metodei ir septiņi īsi soļi, un to atkārtošana ātri veido modeļu atmiņu"
+    ],
+    "chute": "šodien iemācies pirmo slāni"
+   },
+   "pt-BR": {
+    "nom": "resolver um cubo",
+    "accroche": "um método que você aprende numa _tarde_",
+    "colonne": [
+     "o método para iniciantes tem sete passos curtos, e repeti-los constrói memória de padrões rapidamente"
+    ],
+    "chute": "aprenda a primeira camada hoje"
+   },
+   "ro": {
+    "nom": "un cub rezolvat",
+    "accroche": "o metodă pe care o înveți într-o _după-amiază_",
+    "colonne": [
+     "metoda pentru începători are șapte pași scurți, iar repetarea lor construiește repede memoria tiparelor"
+    ],
+    "chute": "învață azi primul strat"
+   },
+   "sr": {
+    "nom": "slaganje kocke",
+    "accroche": "metoda koju naučiš za jedno _popodne_",
+    "colonne": [
+     "metoda za početnike ima sedam kratkih koraka, a njihovo ponavljanje brzo gradi pamćenje obrazaca"
+    ],
+    "chute": "nauči prvi sloj danas"
+   },
+   "tr": {
+    "nom": "küp çözmek",
+    "accroche": "bir _öğleden sonrada_ öğrenebileceğin yöntem",
+    "colonne": [
+     "yeni başlayanlar için yöntem yedi kısa adımdan oluşur ve tekrar etmek örüntü hafızasını hızla geliştirir"
+    ],
+    "chute": "ilk katı bugün öğren"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-pompei-nuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "spotting a painter's style",
+    "accroche": "see one painting and _name the painter_",
+    "colonne": [
+     "after a few examples you start recognising brushwork and light, and that's a skill you keep",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at three paintings by the same artist"
+   },
+   "bg": {
+    "nom": "разпознаване на стил",
+    "accroche": "виж една картина и _назови художника_",
+    "colonne": [
+     "след няколко примера започваш да разпознаваш щрихите и светлината, а това е умение, което остава",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "разгледай три картини на един художник"
+   },
+   "cs": {
+    "nom": "poznat styl malíře",
+    "accroche": "uvidíš jeden obraz a _řekneš autora_",
+    "colonne": [
+     "po pár příkladech začneš poznávat tah štětce a světlo a tuhle dovednost si necháš",
+     "_tip_: artura mi každý den ukáže jeden obraz a jeho příběh, za pár minut"
+    ],
+    "chute": "podívej se na tři obrazy od jednoho malíře"
+   },
+   "de": {
+    "nom": "den stil eines malers erkennen",
+    "accroche": "sieh ein gemälde und _nenne den maler_",
+    "colonne": [
+     "nach ein paar beispielen erkennst du pinselführung und licht, und das ist eine fähigkeit, die bleibt",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und seine geschichte, in wenigen minuten"
+    ],
+    "chute": "schau dir drei gemälde desselben künstlers an"
+   },
+   "el": {
+    "nom": "αναγνωρίζω ύφος ζωγράφου",
+    "accroche": "δες έναν πίνακα και _πες τον ζωγράφο_",
+    "colonne": [
+     "μετά από μερικά παραδείγματα αρχίζεις να αναγνωρίζεις πινελιές και φως, και αυτή η δεξιότητα μένει",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του, σε λίγα λεπτά"
+    ],
+    "chute": "δες τρεις πίνακες του ίδιου καλλιτέχνη"
+   },
+   "es-419": {
+    "nom": "notar el estilo de un pintor",
+    "accroche": "mira un cuadro y _nombra al pintor_",
+    "colonne": [
+     "tras unos cuantos ejemplos empiezas a reconocer la pincelada y la luz, y esa es una habilidad que se queda",
+     "_tip extra_: artura me da un cuadro al día y su historia, en pocos minutos"
+    ],
+    "chute": "mira tres cuadros del mismo artista"
+   },
+   "fr": {
+    "nom": "repérer le style d'un peintre",
+    "accroche": "vois un tableau et _nomme le peintre_",
+    "colonne": [
+     "après quelques exemples, tu reconnais la touche et la lumière, et c'est une compétence qu'on garde",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "regarde trois tableaux du même artiste"
+   },
+   "hu": {
+    "nom": "egy festő stílusa",
+    "accroche": "nézz meg egy képet és _nevezd meg a festőt_",
+    "colonne": [
+     "néhány példa után elkezded felismerni az ecsetkezelést és a fényt, és ez a képesség megmarad",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "nézz meg három festményt ugyanattól a művésztől"
+   },
+   "it": {
+    "nom": "capire lo stile di un pittore",
+    "accroche": "guarda un quadro e _nomina il pittore_",
+    "colonne": [
+     "dopo qualche esempio cominci a riconoscere pennellata e luce, ed è un'abilità che resta",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "guarda tre quadri dello stesso artista"
+   },
+   "lv": {
+    "nom": "gleznotāja stila pazīšana",
+    "accroche": "redzi vienu gleznu un _nosauc gleznotāju_",
+    "colonne": [
+     "pēc dažiem piemēriem sāc atpazīt otas triepienus un gaismu, un šī prasme paliek",
+     "_padoms_: artura katru dienu parāda man vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "apskati trīs viena mākslinieka gleznas"
+   },
+   "pt-BR": {
+    "nom": "o estilo de um pintor",
+    "accroche": "veja um quadro e _diga o pintor_",
+    "colonne": [
+     "depois de alguns exemplos você começa a reconhecer pincelada e luz, e essa habilidade fica",
+     "_dica_: o artura me dá um quadro por dia e a história por trás dele, em poucos minutos"
+    ],
+    "chute": "olhe três quadros do mesmo artista"
+   },
+   "ro": {
+    "nom": "stilul unui pictor",
+    "accroche": "vezi un tablou și _numește pictorul_",
+    "colonne": [
+     "după câteva exemple începi să recunoști tușele și lumina, iar asta e o abilitate care rămâne",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "uită-te la trei tablouri ale aceluiași artist"
+   },
+   "sr": {
+    "nom": "stil slikara",
+    "accroche": "pogledaj sliku i _imenuj slikara_",
+    "colonne": [
+     "posle nekoliko primera počneš da prepoznaješ potez četkice i svetlo, a to je veština koja ostaje",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ],
+    "chute": "pogledaj tri slike istog umetnika"
+   },
+   "tr": {
+    "nom": "ressamın üslubunu tanımak",
+    "accroche": "bir tabloya bak ve _ressamı söyle_",
+    "colonne": [
+     "birkaç örnekten sonra fırça darbelerini ve ışığı tanımaya başlarsın, bu da sende kalan bir beceridir",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi veriyor, birkaç dakikada"
+    ],
+    "chute": "aynı sanatçının üç tablosuna bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/corde.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tying useful knots",
+    "accroche": "three knots, _one rope_",
+    "colonne": [
+     "learning a few knots trains your hands and your memory together, and you'll use them for years"
+    ],
+    "chute": "start with the bowline, it's the classic"
+   },
+   "bg": {
+    "nom": "полезни възли",
+    "accroche": "три възела, _едно въже_",
+    "colonne": [
+     "научаването на няколко възела тренира заедно ръцете и паметта ти и ще ги ползваш с години"
+    ],
+    "chute": "започни с възела булин, класиката"
+   },
+   "cs": {
+    "nom": "užitečné uzly",
+    "accroche": "tři uzly, _jedno lano_",
+    "colonne": [
+     "naučit se pár uzlů trénuje ruce i paměť najednou a využiješ je roky"
+    ],
+    "chute": "začni s tesařským uzlem, je to klasika"
+   },
+   "de": {
+    "nom": "nützliche knoten binden",
+    "accroche": "drei knoten, _ein seil_",
+    "colonne": [
+     "ein paar knoten zu lernen trainiert hände und gedächtnis zugleich, und du nutzt sie jahrelang"
+    ],
+    "chute": "fang mit dem palstek an, er ist der klassiker"
+   },
+   "el": {
+    "nom": "χρήσιμοι κόμποι",
+    "accroche": "τρεις κόμποι, _ένα σχοινί_",
+    "colonne": [
+     "το να μαθαίνεις λίγους κόμπους εκπαιδεύει μαζί τα χέρια και τη μνήμη σου, και θα τους χρησιμοποιείς για χρόνια"
+    ],
+    "chute": "ξεκίνα με τον κόμπο μπόουλαϊν, είναι ο κλασικός"
+   },
+   "es-419": {
+    "nom": "hacer nudos útiles",
+    "accroche": "tres nudos, _una cuerda_",
+    "colonne": [
+     "aprender unos cuantos nudos entrena las manos y la memoria a la vez, y los usarás por años"
+    ],
+    "chute": "empieza con el as de guía, es el clásico"
+   },
+   "fr": {
+    "nom": "faire des nœuds utiles",
+    "accroche": "trois nœuds, _une corde_",
+    "colonne": [
+     "apprendre quelques nœuds entraîne tes mains et ta mémoire en même temps, et tu t'en serviras pendant des années"
+    ],
+    "chute": "commence par le nœud de chaise, c'est le classique"
+   },
+   "hu": {
+    "nom": "hasznos csomók",
+    "accroche": "három csomó, _egy kötél_",
+    "colonne": [
+     "néhány csomó megtanulása a kezedet és az emlékezetedet is edzi, és évekig használni fogod őket"
+    ],
+    "chute": "kezdd a bowline-nal, ez a klasszikus"
+   },
+   "it": {
+    "nom": "fare nodi utili",
+    "accroche": "tre nodi, _una corda_",
+    "colonne": [
+     "imparare qualche nodo allena insieme mani e memoria, e li userai per anni"
+    ],
+    "chute": "comincia dal nodo bulino, è il classico"
+   },
+   "lv": {
+    "nom": "noderīgu mezglu siešana",
+    "accroche": "trīs mezgli, _viena virve_",
+    "colonne": [
+     "dažu mezglu apgūšana trenē rokas un atmiņu reizē, un tie noderēs gadiem"
+    ],
+    "chute": "sāc ar bovlīnu, tā ir klasika"
+   },
+   "pt-BR": {
+    "nom": "dar nós úteis",
+    "accroche": "três nós, _uma corda_",
+    "colonne": [
+     "aprender alguns nós treina mãos e memória juntas, e você vai usá-los por anos"
+    ],
+    "chute": "comece pelo nó de lais de guia, o clássico"
+   },
+   "ro": {
+    "nom": "noduri folositoare",
+    "accroche": "trei noduri, _o frânghie_",
+    "colonne": [
+     "să înveți câteva noduri antrenează mâinile și memoria împreună și le vei folosi ani de zile"
+    ],
+    "chute": "începe cu nodul bowline, e clasicul"
+   },
+   "sr": {
+    "nom": "korisni čvorovi",
+    "accroche": "tri čvora, _jedno uže_",
+    "colonne": [
+     "učenje nekoliko čvorova trenira ruke i pamćenje zajedno, a koristićeš ih godinama"
+    ],
+    "chute": "počni sa bowline čvorom, to je klasik"
+   },
+   "tr": {
+    "nom": "işe yarar düğümler",
+    "accroche": "üç düğüm, _bir ip_",
+    "colonne": [
+     "birkaç düğüm öğrenmek elini ve hafızanı birlikte çalıştırır, yıllarca kullanırsın"
+    ],
+    "chute": "klasik olan bowline düğümüyle başla"
+   }
+  }
+ ]
+}

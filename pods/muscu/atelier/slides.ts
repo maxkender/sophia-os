@@ -50,6 +50,8 @@ export type Bloc = {
   x?: number;
   /** Ligne de base de la 1re ligne (px). */
   y: number;
+  /** Sa ligne de base dans une langue, quand elle diffère (une étiquette sur une ligne là où il en avait deux). */
+  ys?: Record<string, number>;
   /** Taille de la police (px). */
   taille: number;
   /** noir, corail, vert, blanc ou #RRGGBB. */
@@ -191,7 +193,7 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   const espace = ctx.measureText(" ").width;
   const ombre = b.ombre ?? b.couleur === "noir";
   ls.forEach((l, i) => {
-    const y = b.y + dy + i * pas;
+    const y = (b.ys?.[langue] ?? b.y) + dy + i * pas;
     const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
     let x = cx - w / 2;
     for (const m of l) {

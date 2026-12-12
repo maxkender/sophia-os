@@ -1,0 +1,5749 @@
+{
+ "id": "fg-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+  "vues": 142600,
+  "publie_le": "2026-10-22",
+  "accroche": "MONDAY FULL BODY + ABS · a week of home workouts"
+ },
+ "titre": {
+  "en": "your full week of workouts, day by day",
+  "hu": "a teljes edzéshét, napról napra",
+  "sr": "cela nedelja treninga, dan po dan",
+  "it": "la tua settimana di allenamenti, giorno per giorno",
+  "ro": "o săptămână întreagă de antrenamente, zi de zi",
+  "pt-BR": "sua semana inteira de treinos, dia a dia",
+  "tr": "gün gün tam bir antrenman haftası"
+ },
+ "legendes": {
+  "en": "save it and start on monday 💪\n\n#workoutplan #homeworkout #fitgirl #gymtok #weeklyworkout",
+  "hu": "mentsd el, és kezdd hétfőn 💪\n\n#edzésterv #otthoniedzés #fitness #fitlány #edzés",
+  "sr": "sačuvaj i počni u ponedeljak 💪\n\n#trening #vezbekodkuce #fitness #fitgirl #planTreninga",
+  "it": "salvalo e inizia lunedì 💪\n\n#schedaallenamento #allenamentoacasa #fitness #gymgirl #workout",
+  "ro": "salvează și începe de luni 💪\n\n#antrenament #antrenamentacasa #fitness #gymgirl #workout",
+  "pt-BR": "salva e começa na segunda 💪\n\n#treinoemcasa #treinofeminino #fitness #academia #treino",
+  "tr": "kaydet ve pazartesi başla 💪\n\n#antrenmanplanı #evdeantrenman #fitness #gymgirl #spor"
+ },
+ "musique": {
+  "titre": "âm thanh gốc - Trần Long",
+  "url": "https://www.tiktok.com/music/son-7657374829707922192"
+ },
+ "notes": "Son planning de la semaine (159 k vues, 22/10) : un jour par slide, huit exercices dessinés et leurs séries, sur sept fonds unis. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7699290860466310431 --etendre`) ; ses légendes relevées sur ses lettres, effacées au masque de leur couleur et réécrites en Oswald dans les 7 langues, ses titres de jour en Oswald Bold ; samedi remis avant dimanche. Sa slide Gymeo (une appli d’entraînement) devient la slide Calyra en 5e sur 8 : la vraie capture de l’appli à la place de son téléphone, son logo, son bouton et « FREE TO DOWNLOAD » effacés, ses quatre rubriques réécrites (journal des repas, macros, protéines, une photo), le témoignage « tracking my plates with the Calyra app » à la place du bouton.",
+ "images": {
+  "images/siennes/7699290860466310431/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 1
+  },
+  "images/siennes/7699290860466310431/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 2
+  },
+  "images/siennes/7699290860466310431/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 3
+  },
+  "images/siennes/7699290860466310431/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 4
+  },
+  "images/siennes/7699290860466310431/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 6
+  },
+  "images/siennes/7699290860466310431/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 5
+  },
+  "images/siennes/7699290860466310431/8.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 8
+  },
+  "images/siennes/7699290860466310431/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7699290860466310431/1.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      266,
+      286,
+      551,
+      226
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#1F0642",
+     "lignes": 1,
+     "taille": 160.7,
+     "tailles": {
+      "en": 160.7,
+      "hu": 160.7,
+      "sr": 160.7,
+      "it": 160.7,
+      "ro": 160.7,
+      "pt-BR": 160.7,
+      "tr": 160.7
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      303,
+      1000,
+      217
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#1F0642",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C11174",
+     "lignes": 1,
+     "taille": 71.1,
+     "tailles": {
+      "en": 71.1,
+      "hu": 71.1,
+      "sr": 71.1,
+      "it": 71.1,
+      "ro": 71.1,
+      "pt-BR": 71.1,
+      "tr": 71.1
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      449,
+      1000,
+      96
+     ],
+     "masque": "#C11174",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E1D48",
+     "lignes": 1,
+     "taille": 30.6,
+     "tailles": {
+      "en": 30.6,
+      "hu": 30.6,
+      "sr": 30.6,
+      "it": 30.6,
+      "ro": 30.6,
+      "pt-BR": 30.6,
+      "tr": 30.6
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      848,
+      315,
+      41
+     ],
+     "masque": "#2E1D48",
+     "efface": [
+      111,
+      842,
+      121,
+      41
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AE377F",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      886,
+      315,
+      40
+     ],
+     "masque": "#AE377F",
+     "efface": [
+      143,
+      879,
+      71,
+      36
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#301E4C",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "vertical": "haut",
+     "box": [
+      379,
+      848,
+      326,
+      42
+     ],
+     "masque": "#301E4C",
+     "efface": [
+      465,
+      842,
+      155,
+      37
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AD337D",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      379,
+      886,
+      326,
+      40
+     ],
+     "masque": "#AD337D",
+     "efface": [
+      481,
+      879,
+      120,
+      36
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#311E4D",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "vertical": "haut",
+     "box": [
+      725,
+      849,
+      326,
+      42
+     ],
+     "masque": "#311E4D",
+     "efface": [
+      748,
+      842,
+      281,
+      37
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AC327C",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      725,
+      886,
+      326,
+      40
+     ],
+     "masque": "#AC327C",
+     "efface": [
+      805,
+      879,
+      175,
+      36
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2C1849",
+     "lignes": 1,
+     "taille": 29.1,
+     "tailles": {
+      "en": 29.1,
+      "hu": 29.1,
+      "sr": 29.1,
+      "it": 29.1,
+      "ro": 29.1,
+      "pt-BR": 29.1,
+      "tr": 29.1
+     },
+     "vertical": "haut",
+     "box": [
+      19,
+      1260,
+      325,
+      39
+     ],
+     "masque": "#2C1849",
+     "efface": [
+      68,
+      1253,
+      228,
+      36
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AE307D",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      19,
+      1296,
+      325,
+      40
+     ],
+     "masque": "#AE307D",
+     "efface": [
+      120,
+      1289,
+      125,
+      36
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#301C4F",
+     "lignes": 1,
+     "taille": 30.6,
+     "tailles": {
+      "en": 30.6,
+      "hu": 30.6,
+      "sr": 30.6,
+      "it": 30.6,
+      "ro": 30.6,
+      "pt-BR": 30.6,
+      "tr": 30.6
+     },
+     "vertical": "haut",
+     "box": [
+      364,
+      1259,
+      325,
+      41
+     ],
+     "masque": "#301C4F",
+     "efface": [
+      421,
+      1252,
+      213,
+      37
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AC357D",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      364,
+      1296,
+      325,
+      40
+     ],
+     "masque": "#AC357D",
+     "efface": [
+      488,
+      1289,
+      77,
+      36
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E1B4A",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "vertical": "haut",
+     "box": [
+      716,
+      1259,
+      338,
+      41
+     ],
+     "masque": "#2E1B4A",
+     "efface": [
+      822,
+      1253,
+      125,
+      36
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AD337D",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      716,
+      1296,
+      338,
+      40
+     ],
+     "masque": "#AD337D",
+     "efface": [
+      800,
+      1289,
+      172,
+      36
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#321E4C",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 30.5,
+      "tr": 31.3
+     },
+     "vertical": "haut",
+     "box": [
+      109,
+      1560,
+      344,
+      42
+     ],
+     "masque": "#321E4C",
+     "efface": [
+      147,
+      1554,
+      268,
+      37
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AB317B",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      109,
+      1598,
+      344,
+      40
+     ],
+     "masque": "#AB317B",
+     "efface": [
+      246,
+      1591,
+      79,
+      36
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E1B4A",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "vertical": "haut",
+     "box": [
+      592,
+      1561,
+      344,
+      42
+     ],
+     "masque": "#2E1B4A",
+     "efface": [
+      643,
+      1554,
+      242,
+      37
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#AB337C",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      592,
+      1598,
+      344,
+      40
+     ],
+     "masque": "#AB337C",
+     "efface": [
+      725,
+      1591,
+      79,
+      36
+     ]
+    }
+   ],
+   "en": {
+    "titre": "MONDAY",
+    "sous": "FULL BODY + ABS",
+    "n0": "1. SQUAT",
+    "r0": "3×15",
+    "n1": "2. PUSH-UP",
+    "r1": "3×10–15",
+    "n2": "3. ALTERNATING LUNGE",
+    "r2": "3×12 PER LEG",
+    "n3": "4. JUMPING JACKS",
+    "r3": "3×40 SEC",
+    "n4": "5. GLUTE BRIDGE",
+    "r4": "3×20",
+    "n5": "6. PLANK",
+    "r5": "3×30–45 SEC",
+    "n6": "7. STANDARD CRUNCH",
+    "r6": "3×20",
+    "n7": "8. BICYCLE CRUNCH",
+    "r7": "3×20"
+   },
+   "hu": {
+    "titre": "HÉTFŐ",
+    "sous": "TELJES TEST + HAS",
+    "n0": "1. GUGGOLÁS",
+    "r0": "3×15",
+    "n1": "2. FEKVŐTÁMASZ",
+    "r1": "3×10–15",
+    "n2": "3. VÁLTOTT KITÖRÉS",
+    "r2": "3×12 LÁBANKÉNT",
+    "n3": "4. TERPESZUGRÁS",
+    "r3": "3×40 MP",
+    "n4": "5. CSÍPŐEMELÉS",
+    "r4": "3×20",
+    "n5": "6. PLANK",
+    "r5": "3×30–45 MP",
+    "n6": "7. HASPRÉS",
+    "r6": "3×20",
+    "n7": "8. BICIKLIS HASPRÉS",
+    "r7": "3×20"
+   },
+   "sr": {
+    "titre": "PONEDELJAK",
+    "sous": "CELO TELO + STOMAK",
+    "n0": "1. ČUČANJ",
+    "r0": "3×15",
+    "n1": "2. SKLEK",
+    "r1": "3×10–15",
+    "n2": "3. NAIZMENIČNI ISKORAK",
+    "r2": "3×12 PO NOZI",
+    "n3": "4. SKOKOVI",
+    "r3": "3×40 SEK",
+    "n4": "5. MOST ZA GLUTEUS",
+    "r4": "3×20",
+    "n5": "6. PLANK",
+    "r5": "3×30–45 SEK",
+    "n6": "7. KRANČ",
+    "r6": "3×20",
+    "n7": "8. BICIKL KRANČ",
+    "r7": "3×20"
+   },
+   "it": {
+    "titre": "LUNEDÌ",
+    "sous": "TOTAL BODY + ADDOME",
+    "n0": "1. SQUAT",
+    "r0": "3×15",
+    "n1": "2. PIEGAMENTI",
+    "r1": "3×10–15",
+    "n2": "3. AFFONDI ALTERNATI",
+    "r2": "3×12 PER GAMBA",
+    "n3": "4. JUMPING JACK",
+    "r3": "3×40 SEC",
+    "n4": "5. PONTE GLUTEI",
+    "r4": "3×20",
+    "n5": "6. PLANK",
+    "r5": "3×30–45 SEC",
+    "n6": "7. CRUNCH",
+    "r6": "3×20",
+    "n7": "8. CRUNCH BICICLETTA",
+    "r7": "3×20"
+   },
+   "ro": {
+    "titre": "LUNI",
+    "sous": "TOT CORPUL + ABDOMEN",
+    "n0": "1. GENUFLEXIUNI",
+    "r0": "3×15",
+    "n1": "2. FLOTĂRI",
+    "r1": "3×10–15",
+    "n2": "3. FANDĂRI ALTERNATIVE",
+    "r2": "3×12 PE PICIOR",
+    "n3": "4. JUMPING JACKS",
+    "r3": "3×40 SEC",
+    "n4": "5. PODUL FESIER",
+    "r4": "3×20",
+    "n5": "6. PLANK",
+    "r5": "3×30–45 SEC",
+    "n6": "7. ABDOMENE CLASICE",
+    "r6": "3×20",
+    "n7": "8. ABDOMENE BICICLETĂ",
+    "r7": "3×20"
+   },
+   "pt-BR": {
+    "titre": "SEGUNDA",
+    "sous": "CORPO TODO + ABDÔMEN",
+    "n0": "1. AGACHAMENTO",
+    "r0": "3×15",
+    "n1": "2. FLEXÃO",
+    "r1": "3×10–15",
+    "n2": "3. AVANÇO ALTERNADO",
+    "r2": "3×12 POR PERNA",
+    "n3": "4. POLICHINELO",
+    "r3": "3×40 SEG",
+    "n4": "5. ELEVAÇÃO PÉLVICA",
+    "r4": "3×20",
+    "n5": "6. PRANCHA",
+    "r5": "3×30–45 SEG",
+    "n6": "7. ABDOMINAL TRADICIONAL",
+    "r6": "3×20",
+    "n7": "8. ABDOMINAL BICICLETA",
+    "r7": "3×20"
+   },
+   "tr": {
+    "titre": "PAZARTESİ",
+    "sous": "TÜM VÜCUT + KARIN",
+    "n0": "1. SQUAT",
+    "r0": "3×15",
+    "n1": "2. ŞINAV",
+    "r1": "3×10–15",
+    "n2": "3. DÖNÜŞÜMLÜ LUNGE",
+    "r2": "3×12 BACAK BAŞINA",
+    "n3": "4. JUMPING JACK",
+    "r3": "3×40 SN",
+    "n4": "5. KALÇA KÖPRÜSÜ",
+    "r4": "3×20",
+    "n5": "6. PLANK",
+    "r5": "3×30–45 SN",
+    "n6": "7. MEKİK",
+    "r6": "3×20",
+    "n7": "8. BİSİKLET MEKİK",
+    "r7": "3×20"
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/2.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      255,
+      305,
+      575,
+      228
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#093822",
+     "lignes": 1,
+     "taille": 168.2,
+     "tailles": {
+      "en": 168.2,
+      "hu": 168.2,
+      "sr": 168.2,
+      "it": 168.2,
+      "ro": 117.7,
+      "pt-BR": 134.6,
+      "tr": 168.2
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      322,
+      1000,
+      227
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#093822",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#F9FDFA",
+     "lignes": 1,
+     "taille": 63.1,
+     "tailles": {
+      "en": 63.1,
+      "hu": 63.1,
+      "sr": 63.1,
+      "it": 63.1,
+      "ro": 63.1,
+      "pt-BR": 63.1,
+      "tr": 63.1
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      476,
+      1000,
+      85
+     ],
+     "masque": "#F9FDFA",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#134127",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.5,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 25.7,
+      "pt-BR": 24.8,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      39,
+      963,
+      235,
+      39
+     ],
+     "masque": "#134127",
+     "efface": [
+      58,
+      957,
+      197,
+      39
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#EAFAEF",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      39,
+      1000,
+      235,
+      40
+     ],
+     "masque": "#EAFAEF",
+     "efface": [
+      122,
+      993,
+      68,
+      36
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#154229",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 26.0,
+      "it": 28.6,
+      "ro": 24.3,
+      "pt-BR": 21.9,
+      "tr": 28.5
+     },
+     "vertical": "haut",
+     "box": [
+      294,
+      963,
+      235,
+      39
+     ],
+     "masque": "#154229",
+     "efface": [
+      319,
+      957,
+      185,
+      39
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#EAFCEF",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      294,
+      1001,
+      235,
+      40
+     ],
+     "masque": "#EAFCEF",
+     "efface": [
+      375,
+      994,
+      68,
+      36
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1A462D",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 24.9,
+      "hu": 25.6,
+      "sr": 21.0,
+      "it": 25.7,
+      "ro": 22.0,
+      "pt-BR": 29.3,
+      "tr": 25.3
+     },
+     "vertical": "haut",
+     "box": [
+      550,
+      964,
+      237,
+      40
+     ],
+     "masque": "#1A462D",
+     "efface": [
+      540,
+      957,
+      257,
+      36
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#ECFCF0",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.3
+     },
+     "vertical": "haut",
+     "box": [
+      550,
+      1001,
+      237,
+      40
+     ],
+     "masque": "#ECFCF0",
+     "efface": [
+      583,
+      994,
+      168,
+      36
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#18452B",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 25.9,
+      "sr": 22.5,
+      "it": 31.0,
+      "ro": 27.7,
+      "pt-BR": 28.2,
+      "tr": 23.0
+     },
+     "vertical": "haut",
+     "box": [
+      809,
+      964,
+      242,
+      42
+     ],
+     "masque": "#18452B",
+     "efface": [
+      825,
+      957,
+      211,
+      37
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#ECFCF0",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      809,
+      1001,
+      242,
+      40
+     ],
+     "masque": "#ECFCF0",
+     "efface": [
+      851,
+      994,
+      170,
+      36
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#19452B",
+     "lignes": 2,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 27.6,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 26.7,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      39,
+      1483,
+      226,
+      75
+     ],
+     "pas": 1.19,
+     "masque": "#19452B",
+     "efface": [
+      65,
+      1476,
+      174,
+      71
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#ECFCF0",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 27.9
+     },
+     "vertical": "haut",
+     "box": [
+      39,
+      1554,
+      226,
+      39
+     ],
+     "masque": "#ECFCF0",
+     "efface": [
+      76,
+      1547,
+      160,
+      35
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#19452C",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 24.0,
+      "it": 30.1,
+      "ro": 23.3,
+      "pt-BR": 30.1,
+      "tr": 26.7
+     },
+     "vertical": "haut",
+     "box": [
+      285,
+      1483,
+      226,
+      41
+     ],
+     "masque": "#19452C",
+     "efface": [
+      314,
+      1477,
+      168,
+      36
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#EAFCEF",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      285,
+      1520,
+      226,
+      40
+     ],
+     "masque": "#EAFCEF",
+     "efface": [
+      363,
+      1513,
+      70,
+      36
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1C472D",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.3,
+      "it": 22.5,
+      "ro": 26.1,
+      "pt-BR": 23.7,
+      "tr": 27.9
+     },
+     "vertical": "haut",
+     "box": [
+      531,
+      1484,
+      226,
+      40
+     ],
+     "masque": "#1C472D",
+     "efface": [
+      569,
+      1477,
+      151,
+      36
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#EBFDF0",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      531,
+      1520,
+      226,
+      40
+     ],
+     "masque": "#EBFDF0",
+     "efface": [
+      611,
+      1513,
+      67,
+      36
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#19452C",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.3,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      798,
+      1484,
+      250,
+      40
+     ],
+     "masque": "#19452C",
+     "efface": [
+      837,
+      1477,
+      173,
+      36
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#ECFCF1",
+     "lignes": 2,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      798,
+      1520,
+      250,
+      76
+     ],
+     "pas": 1.21,
+     "masque": "#ECFCF1",
+     "efface": [
+      866,
+      1513,
+      117,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "titre": "TUESDAY",
+    "sous": "LEGS & GLUTES + ABS",
+    "n0": "1. SUMO SQUAT",
+    "r0": "3×15",
+    "n1": "2. JUMP SQUAT",
+    "r1": "3×12",
+    "n2": "3. SINGLE-LEG DEADLIFT",
+    "r2": "3×12 PER LEG",
+    "n3": "4. SIDE LEG RAISE",
+    "r3": "3×15 PER SIDE",
+    "n4": "5. SINGLE-LEG\nGLUTE BRIDGE",
+    "r4": "3×12 PER LEG",
+    "n5": "6. CALF RAISE",
+    "r5": "3×25",
+    "n6": "7. LEG RAISE",
+    "r6": "3×15",
+    "n7": "8. SIDE PLANK",
+    "r7": "3×30 SEC\nPER SIDE"
+   },
+   "hu": {
+    "titre": "KEDD",
+    "sous": "LÁB ÉS FENÉK + HAS",
+    "n0": "1. SZUMÓ GUGGOLÁS",
+    "r0": "3×15",
+    "n1": "2. UGRÓ GUGGOLÁS",
+    "r1": "3×12",
+    "n2": "3. EGYLÁBAS FELHÚZÁS",
+    "r2": "3×12 LÁBANKÉNT",
+    "n3": "4. OLDALSÓ LÁBEMELÉS",
+    "r3": "3×15 OLDALANKÉNT",
+    "n4": "5. EGYLÁBAS\nCSÍPŐEMELÉS",
+    "r4": "3×12 LÁBANKÉNT",
+    "n5": "6. VÁDLIEMELÉS",
+    "r5": "3×25",
+    "n6": "7. LÁBEMELÉS",
+    "r6": "3×15",
+    "n7": "8. OLDALSÓ PLANK",
+    "r7": "3×30 MP\nOLDALANKÉNT"
+   },
+   "sr": {
+    "titre": "UTORAK",
+    "sous": "NOGE I GLUTEUSI + STOMAK",
+    "n0": "1. SUMO ČUČANJ",
+    "r0": "3×15",
+    "n1": "2. ČUČANJ SA SKOKOM",
+    "r1": "3×12",
+    "n2": "3. MRTVO DIZANJE NA 1 NOZI",
+    "r2": "3×12 PO NOZI",
+    "n3": "4. BOČNO PODIZANJE NOGE",
+    "r3": "3×15 PO STRANI",
+    "n4": "5. MOST ZA GLUTEUS\nNA 1 NOZI",
+    "r4": "3×12 PO NOZI",
+    "n5": "6. PODIZANJE NA PRSTE",
+    "r5": "3×25",
+    "n6": "7. PODIZANJE NOGU",
+    "r6": "3×15",
+    "n7": "8. BOČNI PLANK",
+    "r7": "3×30 SEK\nPO STRANI"
+   },
+   "it": {
+    "titre": "MARTEDÌ",
+    "sous": "GAMBE E GLUTEI + ADDOME",
+    "n0": "1. SQUAT SUMO",
+    "r0": "3×15",
+    "n1": "2. JUMP SQUAT",
+    "r1": "3×12",
+    "n2": "3. STACCO SU 1 GAMBA",
+    "r2": "3×12 PER GAMBA",
+    "n3": "4. SLANCI LATERALI",
+    "r3": "3×15 PER LATO",
+    "n4": "5. PONTE GLUTEI\nSU 1 GAMBA",
+    "r4": "3×12 PER GAMBA",
+    "n5": "6. CALF RAISE",
+    "r5": "3×25",
+    "n6": "7. SOLLEVAMENTO GAMBE",
+    "r6": "3×15",
+    "n7": "8. PLANK LATERALE",
+    "r7": "3×30 SEC\nPER LATO"
+   },
+   "ro": {
+    "titre": "MARȚI",
+    "sous": "PICIOARE ȘI FESIERI + ABDOMEN",
+    "n0": "1. GENUFLEXIUNI SUMO",
+    "r0": "3×15",
+    "n1": "2. GENUFLEXIUNI SĂRITE",
+    "r1": "3×12",
+    "n2": "3. ÎNDREPTĂRI PE 1 PICIOR",
+    "r2": "3×12 PE PICIOR",
+    "n3": "4. RIDICĂRI LATERALE",
+    "r3": "3×15 PE PARTE",
+    "n4": "5. PODUL FESIER\nPE UN PICIOR",
+    "r4": "3×12 PE PICIOR",
+    "n5": "6. RIDICĂRI PE VÂRFURI",
+    "r5": "3×25",
+    "n6": "7. RIDICĂRI PICIOARE",
+    "r6": "3×15",
+    "n7": "8. PLANK LATERAL",
+    "r7": "3×30 SEC\nPE PARTE"
+   },
+   "pt-BR": {
+    "titre": "TERÇA",
+    "sous": "PERNAS E GLÚTEOS + ABDÔMEN",
+    "n0": "1. AGACHAMENTO SUMÔ",
+    "r0": "3×15",
+    "n1": "2. AGACHAMENTO SALTADO",
+    "r1": "3×12",
+    "n2": "3. STIFF UNILATERAL",
+    "r2": "3×12 POR PERNA",
+    "n3": "4. ELEVAÇÃO LATERAL",
+    "r3": "3×15 POR LADO",
+    "n4": "5. ELEVAÇÃO PÉLVICA\nUNILATERAL",
+    "r4": "3×12 POR PERNA",
+    "n5": "6. PANTURRILHA",
+    "r5": "3×25",
+    "n6": "7. ELEVAÇÃO DE PERNAS",
+    "r6": "3×15",
+    "n7": "8. PRANCHA LATERAL",
+    "r7": "3×30 SEG\nPOR LADO"
+   },
+   "tr": {
+    "titre": "SALI",
+    "sous": "BACAK VE KALÇA + KARIN",
+    "n0": "1. SUMO SQUAT",
+    "r0": "3×15",
+    "n1": "2. SIÇRAMALI SQUAT",
+    "r1": "3×12",
+    "n2": "3. TEK BACAK DEADLIFT",
+    "r2": "3×12 BACAK BAŞINA",
+    "n3": "4. YANA BACAK KALDIRMA",
+    "r3": "3×15 TARAF BAŞINA",
+    "n4": "5. TEK BACAK\nKALÇA KÖPRÜSÜ",
+    "r4": "3×12 BACAK BAŞINA",
+    "n5": "6. BALDIR KALDIRMA",
+    "r5": "3×25",
+    "n6": "7. BACAK KALDIRMA",
+    "r6": "3×15",
+    "n7": "8. YAN PLANK",
+    "r7": "3×30 SN\nTARAF BAŞINA"
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/3.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      171,
+      311,
+      756,
+      204
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#430C5E",
+     "lignes": 1,
+     "taille": 153.6,
+     "tailles": {
+      "en": 153.6,
+      "hu": 153.6,
+      "sr": 153.6,
+      "it": 153.6,
+      "ro": 153.6,
+      "pt-BR": 153.6,
+      "tr": 122.9
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      328,
+      1000,
+      207
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#430C5E",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0A0710",
+     "lignes": 1,
+     "taille": 47.4,
+     "tailles": {
+      "en": 47.4,
+      "hu": 47.4,
+      "sr": 47.4,
+      "it": 47.4,
+      "ro": 47.4,
+      "pt-BR": 47.4,
+      "tr": 47.4
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      468,
+      1000,
+      64
+     ],
+     "masque": "#0A0710",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#251D2E",
+     "lignes": 1,
+     "taille": 32.5,
+     "tailles": {
+      "en": 32.5,
+      "hu": 32.5,
+      "sr": 32.5,
+      "it": 32.5,
+      "ro": 32.5,
+      "pt-BR": 32.5,
+      "tr": 32.5
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      836,
+      329,
+      44
+     ],
+     "masque": "#251D2E",
+     "efface": [
+      104,
+      830,
+      149,
+      38
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#5A247B",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      874,
+      329,
+      40
+     ],
+     "masque": "#5A247B",
+     "efface": [
+      120,
+      867,
+      107,
+      36
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#231C2F",
+     "lignes": 1,
+     "taille": 32.5,
+     "tailles": {
+      "en": 32.5,
+      "hu": 31.1,
+      "sr": 29.7,
+      "it": 32.5,
+      "ro": 32.5,
+      "pt-BR": 32.5,
+      "tr": 32.5
+     },
+     "vertical": "haut",
+     "box": [
+      382,
+      836,
+      301,
+      44
+     ],
+     "masque": "#231C2F",
+     "efface": [
+      407,
+      830,
+      252,
+      38
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#542078",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      382,
+      874,
+      301,
+      40
+     ],
+     "masque": "#542078",
+     "efface": [
+      487,
+      867,
+      70,
+      36
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#251F2E",
+     "lignes": 1,
+     "taille": 32.1,
+     "tailles": {
+      "en": 32.1,
+      "hu": 32.1,
+      "sr": 32.1,
+      "it": 32.1,
+      "ro": 32.1,
+      "pt-BR": 32.1,
+      "tr": 32.1
+     },
+     "vertical": "haut",
+     "box": [
+      703,
+      837,
+      301,
+      43
+     ],
+     "masque": "#251F2E",
+     "efface": [
+      773,
+      830,
+      162,
+      38
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#582379",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      703,
+      874,
+      301,
+      40
+     ],
+     "masque": "#582379",
+     "efface": [
+      813,
+      867,
+      71,
+      36
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#251F30",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 24.7,
+      "it": 26.7,
+      "ro": 26.6,
+      "pt-BR": 21.6,
+      "tr": 27.9
+     },
+     "vertical": "haut",
+     "box": [
+      30,
+      1244,
+      312,
+      41
+     ],
+     "masque": "#251F30",
+     "efface": [
+      55,
+      1238,
+      262,
+      36
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#582179",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      30,
+      1280,
+      312,
+      40
+     ],
+     "masque": "#582179",
+     "efface": [
+      145,
+      1273,
+      72,
+      36
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#241F2F",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      371,
+      1244,
+      293,
+      40
+     ],
+     "masque": "#241F2F",
+     "efface": [
+      398,
+      1238,
+      240,
+      36
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#552077",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "vertical": "haut",
+     "box": [
+      371,
+      1279,
+      293,
+      42
+     ],
+     "masque": "#552077",
+     "efface": [
+      457,
+      1272,
+      116,
+      37
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#251F2F",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "vertical": "haut",
+     "box": [
+      684,
+      1244,
+      293,
+      41
+     ],
+     "masque": "#251F2F",
+     "efface": [
+      772,
+      1238,
+      119,
+      36
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#5A257A",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      684,
+      1280,
+      293,
+      40
+     ],
+     "masque": "#5A257A",
+     "efface": [
+      795,
+      1273,
+      70,
+      36
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#272231",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "vertical": "haut",
+     "box": [
+      66,
+      1581,
+      344,
+      42
+     ],
+     "masque": "#272231",
+     "efface": [
+      124,
+      1574,
+      229,
+      37
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#572678",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      66,
+      1614,
+      344,
+      40
+     ],
+     "masque": "#572678",
+     "efface": [
+      206,
+      1607,
+      69,
+      36
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1E1829",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "vertical": "haut",
+     "box": [
+      547,
+      1581,
+      344,
+      42
+     ],
+     "masque": "#1E1829",
+     "efface": [
+      620,
+      1574,
+      199,
+      37
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#57237A",
+     "lignes": 1,
+     "taille": 29.4,
+     "tailles": {
+      "en": 29.4,
+      "hu": 29.4,
+      "sr": 29.4,
+      "it": 29.4,
+      "ro": 29.4,
+      "pt-BR": 29.4,
+      "tr": 29.4
+     },
+     "vertical": "haut",
+     "box": [
+      547,
+      1614,
+      344,
+      40
+     ],
+     "masque": "#57237A",
+     "efface": [
+      665,
+      1607,
+      114,
+      36
+     ]
+    }
+   ],
+   "en": {
+    "titre": "WEDNESDAY",
+    "sous": "ARMS, CHEST & CORE + ABS",
+    "n0": "1. PUSH-UP",
+    "r0": "3×10–15",
+    "n1": "2. BENCH TRICEP DIP",
+    "r1": "3×15",
+    "n2": "3. SUPERMAN",
+    "r2": "3×15",
+    "n3": "4. PLANK SHOULDER TAP",
+    "r3": "3×20",
+    "n4": "5. MOUNTAIN CLIMBER",
+    "r4": "3×30 SEC",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. ROWING CRUNCH",
+    "r6": "3×15",
+    "n7": "8. FRONT PLANK",
+    "r7": "3×45 SEC"
+   },
+   "hu": {
+    "titre": "SZERDA",
+    "sous": "KAR, MELL ÉS TÖRZS + HAS",
+    "n0": "1. FEKVŐTÁMASZ",
+    "r0": "3×10–15",
+    "n1": "2. TOLÓDZKODÁS PADON",
+    "r1": "3×15",
+    "n2": "3. SZUPERMEN",
+    "r2": "3×15",
+    "n3": "4. PLANK VÁLLÉRINTÉSSEL",
+    "r3": "3×20",
+    "n4": "5. HEGYMÁSZÓ",
+    "r4": "3×30 MP",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. EVEZŐS HASPRÉS",
+    "r6": "3×15",
+    "n7": "8. ALKAR PLANK",
+    "r7": "3×45 MP"
+   },
+   "sr": {
+    "titre": "SREDA",
+    "sous": "RUKE, GRUDI I TRUP + STOMAK",
+    "n0": "1. SKLEK",
+    "r0": "3×10–15",
+    "n1": "2. PROPADANJE NA KLUPI",
+    "r1": "3×15",
+    "n2": "3. SUPERMAN",
+    "r2": "3×15",
+    "n3": "4. PLANK SA DODIROM RAMENA",
+    "r3": "3×20",
+    "n4": "5. PLANINAR",
+    "r4": "3×30 SEK",
+    "n5": "6. BERPI",
+    "r5": "3×10",
+    "n6": "7. VESLAČKI KRANČ",
+    "r6": "3×15",
+    "n7": "8. PREDNJI PLANK",
+    "r7": "3×45 SEK"
+   },
+   "it": {
+    "titre": "MERCOLEDÌ",
+    "sous": "BRACCIA, PETTO E CORE + ADDOME",
+    "n0": "1. PIEGAMENTI",
+    "r0": "3×10–15",
+    "n1": "2. DIP SU PANCA",
+    "r1": "3×15",
+    "n2": "3. SUPERMAN",
+    "r2": "3×15",
+    "n3": "4. PLANK CON TOCCO SPALLA",
+    "r3": "3×20",
+    "n4": "5. SCALATORE",
+    "r4": "3×30 SEC",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. CRUNCH VOGATORE",
+    "r6": "3×15",
+    "n7": "8. PLANK FRONTALE",
+    "r7": "3×45 SEC"
+   },
+   "ro": {
+    "titre": "MIERCURI",
+    "sous": "BRAȚE, PIEPT ȘI CORE + ABDOMEN",
+    "n0": "1. FLOTĂRI",
+    "r0": "3×10–15",
+    "n1": "2. FLOTĂRI LA BANCĂ",
+    "r1": "3×15",
+    "n2": "3. SUPERMAN",
+    "r2": "3×15",
+    "n3": "4. PLANK CU ATINGERE UMĂR",
+    "r3": "3×20",
+    "n4": "5. ALPINISTUL",
+    "r4": "3×30 SEC",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. ABDOMENE VÂSLAȘ",
+    "r6": "3×15",
+    "n7": "8. PLANK FRONTAL",
+    "r7": "3×45 SEC"
+   },
+   "pt-BR": {
+    "titre": "QUARTA",
+    "sous": "BRAÇOS, PEITO E CORE + ABDÔMEN",
+    "n0": "1. FLEXÃO",
+    "r0": "3×10–15",
+    "n1": "2. TRÍCEPS NO BANCO",
+    "r1": "3×15",
+    "n2": "3. SUPER-HOMEM",
+    "r2": "3×15",
+    "n3": "4. PRANCHA COM TOQUE NO OMBRO",
+    "r3": "3×20",
+    "n4": "5. ESCALADOR",
+    "r4": "3×30 SEG",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. ABDOMINAL REMADOR",
+    "r6": "3×15",
+    "n7": "8. PRANCHA FRONTAL",
+    "r7": "3×45 SEG"
+   },
+   "tr": {
+    "titre": "ÇARŞAMBA",
+    "sous": "KOL, GÖĞÜS VE CORE + KARIN",
+    "n0": "1. ŞINAV",
+    "r0": "3×10–15",
+    "n1": "2. BENCH DIP",
+    "r1": "3×15",
+    "n2": "3. SÜPERMEN",
+    "r2": "3×15",
+    "n3": "4. OMUZ DOKUNMALI PLANK",
+    "r3": "3×20",
+    "n4": "5. DAĞCI",
+    "r4": "3×30 SN",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. KÜREK MEKİK",
+    "r6": "3×15",
+    "n7": "8. ÖN PLANK",
+    "r7": "3×45 SN"
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/4.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      232,
+      294,
+      651,
+      223
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#491868",
+     "lignes": 1,
+     "taille": 161.2,
+     "tailles": {
+      "en": 161.2,
+      "hu": 161.2,
+      "sr": 161.2,
+      "it": 161.2,
+      "ro": 161.2,
+      "pt-BR": 161.2,
+      "tr": 129.0
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      311,
+      1000,
+      218
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#491868",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#100E07",
+     "lignes": 1,
+     "taille": 57.8,
+     "tailles": {
+      "en": 57.8,
+      "hu": 57.8,
+      "sr": 57.8,
+      "it": 57.8,
+      "ro": 57.8,
+      "pt-BR": 57.8,
+      "tr": 57.8
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      461,
+      1000,
+      78
+     ],
+     "masque": "#100E07",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2D240A",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "vertical": "haut",
+     "box": [
+      47,
+      923,
+      308,
+      42
+     ],
+     "masque": "#2D240A",
+     "efface": [
+      79,
+      916,
+      246,
+      37
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#644155",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      47,
+      961,
+      308,
+      39
+     ],
+     "masque": "#644155",
+     "efface": [
+      146,
+      954,
+      105,
+      35
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#292107",
+     "lignes": 1,
+     "taille": 30.2,
+     "tailles": {
+      "en": 30.2,
+      "hu": 30.2,
+      "sr": 30.2,
+      "it": 30.2,
+      "ro": 30.2,
+      "pt-BR": 30.2,
+      "tr": 30.2
+     },
+     "vertical": "haut",
+     "box": [
+      376,
+      923,
+      307,
+      41
+     ],
+     "masque": "#292107",
+     "efface": [
+      424,
+      916,
+      213,
+      37
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#623F4E",
+     "lignes": 1,
+     "taille": 28.2,
+     "tailles": {
+      "en": 28.2,
+      "hu": 28.2,
+      "sr": 28.2,
+      "it": 28.2,
+      "ro": 28.2,
+      "pt-BR": 28.2,
+      "tr": 28.2
+     },
+     "vertical": "haut",
+     "box": [
+      376,
+      961,
+      307,
+      38
+     ],
+     "masque": "#623F4E",
+     "efface": [
+      465,
+      954,
+      118,
+      35
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2C2309",
+     "lignes": 1,
+     "taille": 29.3,
+     "tailles": {
+      "en": 29.3,
+      "hu": 29.3,
+      "sr": 29.3,
+      "it": 29.3,
+      "ro": 29.3,
+      "pt-BR": 29.3,
+      "tr": 29.3
+     },
+     "vertical": "haut",
+     "box": [
+      704,
+      923,
+      307,
+      40
+     ],
+     "masque": "#2C2309",
+     "efface": [
+      802,
+      916,
+      112,
+      40
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#664352",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      704,
+      961,
+      307,
+      39
+     ],
+     "masque": "#664352",
+     "efface": [
+      824,
+      954,
+      70,
+      35
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2B240A",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      43,
+      1301,
+      302,
+      40
+     ],
+     "masque": "#2B240A",
+     "efface": [
+      61,
+      1294,
+      267,
+      36
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#634150",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      43,
+      1338,
+      302,
+      39
+     ],
+     "masque": "#634150",
+     "efface": [
+      114,
+      1331,
+      163,
+      35
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E2707",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      365,
+      1300,
+      302,
+      40
+     ],
+     "masque": "#2E2707",
+     "efface": [
+      444,
+      1294,
+      146,
+      36
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#63404E",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      365,
+      1338,
+      302,
+      39
+     ],
+     "masque": "#63404E",
+     "efface": [
+      483,
+      1331,
+      69,
+      35
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2A220A",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "vertical": "haut",
+     "box": [
+      689,
+      1300,
+      305,
+      42
+     ],
+     "masque": "#2A220A",
+     "efface": [
+      778,
+      1294,
+      129,
+      37
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#674352",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      689,
+      1338,
+      305,
+      39
+     ],
+     "masque": "#674352",
+     "efface": [
+      810,
+      1331,
+      69,
+      35
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#32260D",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 31.3,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "vertical": "haut",
+     "box": [
+      70,
+      1579,
+      344,
+      42
+     ],
+     "masque": "#32260D",
+     "efface": [
+      124,
+      1573,
+      237,
+      37
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#664651",
+     "lignes": 1,
+     "taille": 27.4,
+     "tailles": {
+      "en": 27.4,
+      "hu": 27.4,
+      "sr": 27.4,
+      "it": 27.4,
+      "ro": 27.4,
+      "pt-BR": 27.4,
+      "tr": 27.4
+     },
+     "vertical": "haut",
+     "box": [
+      70,
+      1617,
+      344,
+      37
+     ],
+     "masque": "#664651",
+     "efface": [
+      218,
+      1610,
+      69,
+      34
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#262008",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      577,
+      1581,
+      344,
+      40
+     ],
+     "masque": "#262008",
+     "efface": [
+      678,
+      1574,
+      116,
+      36
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#694752",
+     "lignes": 1,
+     "taille": 27.1,
+     "tailles": {
+      "en": 27.1,
+      "hu": 27.1,
+      "sr": 27.1,
+      "it": 27.1,
+      "ro": 27.1,
+      "pt-BR": 27.1,
+      "tr": 27.1
+     },
+     "vertical": "haut",
+     "box": [
+      577,
+      1617,
+      344,
+      37
+     ],
+     "masque": "#694752",
+     "efface": [
+      671,
+      1610,
+      157,
+      34
+     ]
+    }
+   ],
+   "en": {
+    "titre": "THURSDAY",
+    "sous": "CARDIO + FULL BODY",
+    "n0": "1. RUNNING IN PLACE",
+    "r0": "3×1 MIN",
+    "n1": "2. JUMPING JACKS",
+    "r1": "3×45 SEC",
+    "n2": "3. SQUAT",
+    "r2": "3×20",
+    "n3": "4. ALTERNATING LUNGE",
+    "r3": "3×12 PER LEG",
+    "n4": "5. PUSH-UP",
+    "r4": "3×10",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. BICYCLE CRUNCH",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×30–45 SEC"
+   },
+   "hu": {
+    "titre": "CSÜTÖRTÖK",
+    "sous": "KARDIÓ + TELJES TEST",
+    "n0": "1. HELYBEN FUTÁS",
+    "r0": "3×1 PERC",
+    "n1": "2. TERPESZUGRÁS",
+    "r1": "3×45 MP",
+    "n2": "3. GUGGOLÁS",
+    "r2": "3×20",
+    "n3": "4. VÁLTOTT KITÖRÉS",
+    "r3": "3×12 LÁBANKÉNT",
+    "n4": "5. FEKVŐTÁMASZ",
+    "r4": "3×10",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. BICIKLIS HASPRÉS",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×30–45 MP"
+   },
+   "sr": {
+    "titre": "ČETVRTAK",
+    "sous": "KARDIO + CELO TELO",
+    "n0": "1. TRČANJE U MESTU",
+    "r0": "3×1 MIN",
+    "n1": "2. SKOKOVI",
+    "r1": "3×45 SEK",
+    "n2": "3. ČUČANJ",
+    "r2": "3×20",
+    "n3": "4. NAIZMENIČNI ISKORAK",
+    "r3": "3×12 PO NOZI",
+    "n4": "5. SKLEK",
+    "r4": "3×10",
+    "n5": "6. BERPI",
+    "r5": "3×10",
+    "n6": "7. BICIKL KRANČ",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×30–45 SEK"
+   },
+   "it": {
+    "titre": "GIOVEDÌ",
+    "sous": "CARDIO + TOTAL BODY",
+    "n0": "1. CORSA SUL POSTO",
+    "r0": "3×1 MIN",
+    "n1": "2. JUMPING JACK",
+    "r1": "3×45 SEC",
+    "n2": "3. SQUAT",
+    "r2": "3×20",
+    "n3": "4. AFFONDI ALTERNATI",
+    "r3": "3×12 PER GAMBA",
+    "n4": "5. PIEGAMENTI",
+    "r4": "3×10",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. CRUNCH BICICLETTA",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×30–45 SEC"
+   },
+   "ro": {
+    "titre": "JOI",
+    "sous": "CARDIO + TOT CORPUL",
+    "n0": "1. ALERGARE PE LOC",
+    "r0": "3×1 MIN",
+    "n1": "2. JUMPING JACKS",
+    "r1": "3×45 SEC",
+    "n2": "3. GENUFLEXIUNI",
+    "r2": "3×20",
+    "n3": "4. FANDĂRI ALTERNATIVE",
+    "r3": "3×12 PE PICIOR",
+    "n4": "5. FLOTĂRI",
+    "r4": "3×10",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. ABDOMENE BICICLETĂ",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×30–45 SEC"
+   },
+   "pt-BR": {
+    "titre": "QUINTA",
+    "sous": "CARDIO + CORPO TODO",
+    "n0": "1. CORRIDA PARADA",
+    "r0": "3×1 MIN",
+    "n1": "2. POLICHINELO",
+    "r1": "3×45 SEG",
+    "n2": "3. AGACHAMENTO",
+    "r2": "3×20",
+    "n3": "4. AVANÇO ALTERNADO",
+    "r3": "3×12 POR PERNA",
+    "n4": "5. FLEXÃO",
+    "r4": "3×10",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. ABDOMINAL BICICLETA",
+    "r6": "3×20",
+    "n7": "8. PRANCHA",
+    "r7": "3×30–45 SEG"
+   },
+   "tr": {
+    "titre": "PERŞEMBE",
+    "sous": "KARDİYO + TÜM VÜCUT",
+    "n0": "1. YERİNDE KOŞU",
+    "r0": "3×1 DK",
+    "n1": "2. JUMPING JACK",
+    "r1": "3×45 SN",
+    "n2": "3. SQUAT",
+    "r2": "3×20",
+    "n3": "4. DÖNÜŞÜMLÜ LUNGE",
+    "r3": "3×12 BACAK BAŞINA",
+    "n4": "5. ŞINAV",
+    "r4": "3×10",
+    "n5": "6. BURPEE",
+    "r5": "3×10",
+    "n6": "7. BİSİKLET MEKİK",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×30–45 SN"
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/6.jpg",
+   "zones": [
+    {
+     "id": "logo",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      420,
+      288,
+      240,
+      66
+     ]
+    },
+    {
+     "id": "titres_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      100,
+      356,
+      880,
+      266
+     ]
+    },
+    {
+     "id": "bouton",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      325,
+      1460,
+      430,
+      150
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "barlow",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 115.3,
+     "tailles": {
+      "en": 115.3,
+      "hu": 110.4,
+      "sr": 90.2,
+      "it": 110.8,
+      "ro": 87.6,
+      "pt-BR": 115.3,
+      "tr": 110.2
+     },
+     "vertical": "haut",
+     "box": [
+      60,
+      376,
+      960,
+      156
+     ],
+     "espacement": -0.01,
+     "masque": "#FFFFFF",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "barlow",
+     "couleur": "#FF8A1F",
+     "lignes": 1,
+     "taille": 111.1,
+     "tailles": {
+      "en": 111.1,
+      "hu": 111.1,
+      "sr": 111.1,
+      "it": 111.1,
+      "ro": 111.1,
+      "pt-BR": 92.2,
+      "tr": 111.1
+     },
+     "vertical": "haut",
+     "box": [
+      60,
+      486,
+      960,
+      150
+     ],
+     "espacement": -0.01,
+     "masque": "#FF8A1F",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "bande",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#E9E2DA",
+     "lignes": 1,
+     "taille": 28.9,
+     "tailles": {
+      "en": 28.9,
+      "hu": 28.9,
+      "sr": 28.9,
+      "it": 28.9,
+      "ro": 28.9,
+      "pt-BR": 28.9,
+      "tr": 28.9
+     },
+     "vertical": "haut",
+     "box": [
+      90,
+      586,
+      900,
+      39
+     ],
+     "espacement": 0.12,
+     "masque": "#E9E2DA",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "k0t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 47.9,
+     "tailles": {
+      "en": 47.9,
+      "hu": 47.9,
+      "sr": 47.9,
+      "it": 47.9,
+      "ro": 47.9,
+      "pt-BR": 42.1,
+      "tr": 47.9
+     },
+     "vertical": "haut",
+     "box": [
+      15,
+      750,
+      320,
+      65
+     ],
+     "efface": [
+      36,
+      742,
+      278,
+      114
+     ],
+     "lisse": true
+    },
+    {
+     "id": "k0s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#E4DDD6",
+     "box": [
+      15,
+      794,
+      320,
+      66
+     ],
+     "lignes": 2,
+     "taille": 30,
+     "tailles": {
+      "en": 30,
+      "hu": 30,
+      "sr": 30,
+      "it": 30,
+      "ro": 30,
+      "pt-BR": 30,
+      "tr": 30
+     },
+     "pas": 1.08,
+     "vertical": "haut",
+     "masque": "#E4DDD6",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "k1t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 47.9,
+     "tailles": {
+      "en": 47.9,
+      "hu": 47.9,
+      "sr": 47.9,
+      "it": 47.9,
+      "ro": 47.9,
+      "pt-BR": 47.9,
+      "tr": 47.9
+     },
+     "vertical": "haut",
+     "box": [
+      754,
+      750,
+      312,
+      65
+     ],
+     "efface": [
+      786,
+      742,
+      256,
+      118
+     ],
+     "lisse": true
+    },
+    {
+     "id": "k1s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#E4DDD6",
+     "box": [
+      754,
+      799,
+      312,
+      66
+     ],
+     "lignes": 2,
+     "taille": 30,
+     "tailles": {
+      "en": 30,
+      "hu": 30,
+      "sr": 30,
+      "it": 30,
+      "ro": 30,
+      "pt-BR": 30,
+      "tr": 30
+     },
+     "pas": 1.08,
+     "vertical": "haut",
+     "masque": "#E4DDD6",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "k2t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 47.9,
+     "tailles": {
+      "en": 47.9,
+      "hu": 47.9,
+      "sr": 47.9,
+      "it": 47.9,
+      "ro": 47.9,
+      "pt-BR": 47.9,
+      "tr": 47.9
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1470,
+      320,
+      65
+     ],
+     "efface": [
+      31,
+      1462,
+      286,
+      118
+     ],
+     "lisse": true
+    },
+    {
+     "id": "k2s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#E4DDD6",
+     "box": [
+      14,
+      1519,
+      320,
+      66
+     ],
+     "lignes": 2,
+     "taille": 30,
+     "tailles": {
+      "en": 30,
+      "hu": 30,
+      "sr": 30,
+      "it": 30,
+      "ro": 30,
+      "pt-BR": 30,
+      "tr": 30
+     },
+     "pas": 1.08,
+     "vertical": "haut",
+     "masque": "#E4DDD6",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "k3t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 47.9,
+     "tailles": {
+      "en": 47.9,
+      "hu": 47.9,
+      "sr": 47.9,
+      "it": 47.9,
+      "ro": 47.9,
+      "pt-BR": 47.9,
+      "tr": 47.9
+     },
+     "vertical": "haut",
+     "box": [
+      763,
+      1470,
+      302,
+      65
+     ],
+     "efface": [
+      784,
+      1462,
+      282,
+      120
+     ],
+     "lisse": true
+    },
+    {
+     "id": "k3s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#E4DDD6",
+     "box": [
+      763,
+      1519,
+      302,
+      66
+     ],
+     "lignes": 2,
+     "taille": 30,
+     "tailles": {
+      "en": 30,
+      "hu": 30,
+      "sr": 30,
+      "it": 30,
+      "ro": 30,
+      "pt-BR": 30,
+      "tr": 30
+     },
+     "pas": 1.08,
+     "vertical": "haut",
+     "masque": "#E4DDD6",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      330,
+      631,
+      415,
+      812
+     ]
+    },
+    {
+     "id": "tem",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#FFFFFF",
+     "box": [
+      326,
+      1458,
+      428,
+      140
+     ],
+     "lignes": 4,
+     "taille": 29,
+     "pas": 1.16,
+     "tailles": {
+      "en": 29,
+      "hu": 29,
+      "sr": 29,
+      "it": 29,
+      "ro": 29,
+      "pt-BR": 29,
+      "tr": 29
+     },
+     "masque": "#FFFFFF",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    }
+   ],
+   "en": {
+    "t1": "TRAINING IS ONE HALF",
+    "t2": "FOOD IS THE OTHER",
+    "bande": "CALORIES · PROTEIN · CARBS · FAT",
+    "tem": "What actually changed things for me: tracking my plates with the Calyra app.",
+    "k0t": "MEAL LOG",
+    "k1t": "MACROS",
+    "k2t": "PROTEIN",
+    "k3t": "ONE PHOTO",
+    "k0s": "What I ate,\nday by day.",
+    "k1s": "Protein, carbs\nand fat.",
+    "k2s": "To see if I ate\nenough today.",
+    "k3s": "Calories estimated\nfrom my plate.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "AZ EDZÉS AZ EGYIK FELE",
+    "t2": "A MÁSIK FELE AZ ÉTEL",
+    "bande": "KALÓRIA · FEHÉRJE · SZÉNHIDRÁT · ZSÍR",
+    "tem": "Ami nálam tényleg mindent megváltoztatott: a Calyra alkalmazással követem a tányéromat.",
+    "k0t": "ÉTKEZÉSI NAPLÓ",
+    "k1t": "MAKRÓK",
+    "k2t": "FEHÉRJE",
+    "k3t": "EGY FOTÓ",
+    "k0s": "Mit ettem,\nnapról napra.",
+    "k1s": "Fehérje, zsír\nés szénhidrát.",
+    "k2s": "Látom, ettem-e\nma eleget.",
+    "k3s": "A kalóriát a tányérom\nfotójából becsüli.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "TRENING JE JEDNA POLOVINA",
+    "t2": "HRANA JE DRUGA",
+    "bande": "KALORIJE · PROTEINI · UGLJENI HIDRATI · MASTI",
+    "tem": "Ono što je meni zaista sve promenilo: pratim svoje obroke u aplikaciji Calyra.",
+    "k0t": "DNEVNIK OBROKA",
+    "k1t": "MAKROI",
+    "k2t": "PROTEINI",
+    "k3t": "JEDNA SLIKA",
+    "k0s": "Šta sam jela,\ndan po dan.",
+    "k1s": "Proteini, masti\ni ugljeni hidrati.",
+    "k2s": "Da vidim da li sam\ndanas unela dovoljno.",
+    "k3s": "Kalorije procenjene\nsa mog tanjira.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "L’ALLENAMENTO È METÀ",
+    "t2": "L’ALTRA METÀ È IL CIBO",
+    "bande": "CALORIE · PROTEINE · CARBOIDRATI · GRASSI",
+    "tem": "Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con l’app Calyra.",
+    "k0t": "DIARIO PASTI",
+    "k1t": "MACRO",
+    "k2t": "PROTEINE",
+    "k3t": "UNA FOTO",
+    "k0s": "Cosa ho mangiato,\ngiorno per giorno.",
+    "k1s": "Proteine, grassi\ne carboidrati.",
+    "k2s": "Vedo se ne ho\nmangiate abbastanza.",
+    "k3s": "Calorie stimate\ndal mio piatto.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "ANTRENAMENTUL E JUMĂTATE",
+    "t2": "MÂNCAREA E RESTUL",
+    "bande": "CALORII · PROTEINE · CARBOHIDRAȚI · GRĂSIMI",
+    "tem": "Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în aplicația Calyra.",
+    "k0t": "JURNAL DE MESE",
+    "k1t": "MACRO",
+    "k2t": "PROTEINE",
+    "k3t": "O POZĂ",
+    "k0s": "Ce am mâncat,\nzi de zi.",
+    "k1s": "Proteine, grăsimi\nși carbohidrați.",
+    "k2s": "Să văd dacă azi\nam mâncat destul.",
+    "k3s": "Calorii estimate\ndin farfuria mea.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "O TREINO É METADE",
+    "t2": "A OUTRA METADE É A COMIDA",
+    "bande": "CALORIAS · PROTEÍNA · CARBOIDRATOS · GORDURA",
+    "tem": "O que realmente mudou tudo pra mim: registrar meus pratos no app Calyra.",
+    "k0t": "DIÁRIO DE REFEIÇÕES",
+    "k1t": "MACROS",
+    "k2t": "PROTEÍNA",
+    "k3t": "UMA FOTO",
+    "k0s": "O que comi,\ndia a dia.",
+    "k1s": "Proteína, gordura\ne carboidrato.",
+    "k2s": "Pra ver se comi\no suficiente hoje.",
+    "k3s": "Calorias estimadas\npelo meu prato.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "ANTRENMAN İŞİN YARISI",
+    "t2": "DİĞER YARISI YEMEK",
+    "bande": "KALORİ · PROTEİN · KARBONHİDRAT · YAĞ",
+    "tem": "Benim için her şeyi gerçekten değiştiren şey: tabaklarımı Calyra uygulamasıyla takip etmek.",
+    "k0t": "ÖĞÜN GÜNLÜĞÜ",
+    "k1t": "MAKROLAR",
+    "k2t": "PROTEİN",
+    "k3t": "TEK FOTOĞRAF",
+    "k0s": "Gün gün\nne yediğim.",
+    "k1s": "Protein, yağ\nve karbonhidrat.",
+    "k2s": "Bugün yeterince\nyedim mi, görüyorum.",
+    "k3s": "Kaloriler tabağımdan\ntahmin ediliyor.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/5.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      295,
+      297,
+      495,
+      229
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#114B29",
+     "lignes": 1,
+     "taille": 176.8,
+     "tailles": {
+      "en": 176.8,
+      "hu": 176.8,
+      "sr": 176.8,
+      "it": 176.8,
+      "ro": 176.8,
+      "pt-BR": 176.8,
+      "tr": 176.8
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      311,
+      1000,
+      239
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#114B29",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#080C07",
+     "lignes": 1,
+     "taille": 53.6,
+     "tailles": {
+      "en": 53.6,
+      "hu": 53.6,
+      "sr": 53.6,
+      "it": 53.6,
+      "ro": 53.6,
+      "pt-BR": 53.6,
+      "tr": 53.6
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      474,
+      1000,
+      72
+     ],
+     "masque": "#080C07",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#19241A",
+     "lignes": 1,
+     "taille": 29.6,
+     "tailles": {
+      "en": 29.6,
+      "hu": 29.6,
+      "sr": 29.6,
+      "it": 29.6,
+      "ro": 27.4,
+      "pt-BR": 26.4,
+      "tr": 29.6
+     },
+     "vertical": "haut",
+     "box": [
+      24,
+      939,
+      250,
+      40
+     ],
+     "masque": "#19241A",
+     "efface": [
+      53,
+      933,
+      193,
+      40
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#316140",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      24,
+      981,
+      250,
+      39
+     ],
+     "masque": "#316140",
+     "efface": [
+      120,
+      974,
+      72,
+      35
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1C271C",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 27.8,
+      "sr": 29.8,
+      "it": 28.9,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      315,
+      941,
+      250,
+      40
+     ],
+     "masque": "#1C271C",
+     "efface": [
+      329,
+      934,
+      223,
+      36
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E5F3D",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      315,
+      981,
+      250,
+      39
+     ],
+     "masque": "#2E5F3D",
+     "efface": [
+      360,
+      974,
+      161,
+      35
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1C291C",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 27.3,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 26.3,
+      "tr": 28.9
+     },
+     "vertical": "haut",
+     "box": [
+      601,
+      941,
+      223,
+      40
+     ],
+     "masque": "#1C291C",
+     "efface": [
+      613,
+      934,
+      201,
+      36
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#316341",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      601,
+      981,
+      223,
+      39
+     ],
+     "masque": "#316341",
+     "efface": [
+      678,
+      974,
+      72,
+      35
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#18231A",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 23.2,
+      "it": 30.1,
+      "ro": 22.5,
+      "pt-BR": 30.1,
+      "tr": 25.8
+     },
+     "vertical": "haut",
+     "box": [
+      848,
+      940,
+      218,
+      41
+     ],
+     "masque": "#18231A",
+     "efface": [
+      873,
+      934,
+      168,
+      36
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#326342",
+     "lignes": 1,
+     "taille": 28.2,
+     "tailles": {
+      "en": 28.2,
+      "hu": 28.2,
+      "sr": 28.2,
+      "it": 28.2,
+      "ro": 28.2,
+      "pt-BR": 28.2,
+      "tr": 28.2
+     },
+     "vertical": "haut",
+     "box": [
+      848,
+      981,
+      218,
+      38
+     ],
+     "masque": "#326342",
+     "efface": [
+      921,
+      974,
+      73,
+      35
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1E2B1F",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 26.1,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1470,
+      233,
+      40
+     ],
+     "masque": "#1E2B1F",
+     "efface": [
+      60,
+      1464,
+      141,
+      36
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2E613F",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1510,
+      233,
+      40
+     ],
+     "masque": "#2E613F",
+     "efface": [
+      74,
+      1503,
+      121,
+      36
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1C271D",
+     "lignes": 1,
+     "taille": 28.9,
+     "tailles": {
+      "en": 28.9,
+      "hu": 27.8,
+      "sr": 28.2,
+      "it": 27.6,
+      "ro": 26.9,
+      "pt-BR": 26.9,
+      "tr": 25.1
+     },
+     "vertical": "haut",
+     "box": [
+      270,
+      1471,
+      240,
+      39
+     ],
+     "masque": "#1C271D",
+     "efface": [
+      283,
+      1465,
+      216,
+      35
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#326543",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      270,
+      1511,
+      240,
+      39
+     ],
+     "masque": "#326543",
+     "efface": [
+      356,
+      1504,
+      70,
+      35
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#19241A",
+     "lignes": 1,
+     "taille": 27.6,
+     "tailles": {
+      "en": 27.6,
+      "hu": 27.6,
+      "sr": 27.6,
+      "it": 27.6,
+      "ro": 27.6,
+      "pt-BR": 25.7,
+      "tr": 27.6
+     },
+     "vertical": "haut",
+     "box": [
+      533,
+      1471,
+      245,
+      37
+     ],
+     "masque": "#19241A",
+     "efface": [
+      543,
+      1465,
+      226,
+      38
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#336443",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      533,
+      1510,
+      245,
+      40
+     ],
+     "masque": "#336443",
+     "efface": [
+      622,
+      1503,
+      71,
+      36
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1B261C",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.3,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      806,
+      1471,
+      250,
+      40
+     ],
+     "masque": "#1B261C",
+     "efface": [
+      843,
+      1464,
+      168,
+      36
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#306342",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 26.6,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 26.9
+     },
+     "vertical": "haut",
+     "box": [
+      806,
+      1510,
+      250,
+      40
+     ],
+     "masque": "#306342",
+     "efface": [
+      824,
+      1503,
+      214,
+      36
+     ]
+    }
+   ],
+   "en": {
+    "titre": "FRIDAY",
+    "sous": "LEGS, GLUTES + ABS",
+    "n0": "1. SUMO SQUAT",
+    "r0": "3×20",
+    "n1": "2. REVERSE LUNGE",
+    "r1": "3×12 PER LEG",
+    "n2": "3. GLUTE BRIDGE",
+    "r2": "3×20",
+    "n3": "4. CALF RAISE",
+    "r3": "3×25",
+    "n4": "5. WALL SIT",
+    "r4": "3×40 SEC",
+    "n5": "6. LOWER AB RAISE",
+    "r5": "3×20",
+    "n6": "7. OBLIQUE CRUNCH",
+    "r6": "3×20",
+    "n7": "8. SIDE PLANK",
+    "r7": "3×30 SEC PER SIDE"
+   },
+   "hu": {
+    "titre": "PÉNTEK",
+    "sous": "LÁB, FENÉK + HAS",
+    "n0": "1. SZUMÓ GUGGOLÁS",
+    "r0": "3×20",
+    "n1": "2. HÁTRAFELÉ KITÖRÉS",
+    "r1": "3×12 LÁBANKÉNT",
+    "n2": "3. CSÍPŐEMELÉS",
+    "r2": "3×20",
+    "n3": "4. VÁDLIEMELÉS",
+    "r3": "3×25",
+    "n4": "5. FALNÁL ÜLÉS",
+    "r4": "3×40 MP",
+    "n5": "6. ALHASI LÁBEMELÉS",
+    "r5": "3×20",
+    "n6": "7. FERDE HASPRÉS",
+    "r6": "3×20",
+    "n7": "8. OLDALSÓ PLANK",
+    "r7": "3×30 MP OLDALANKÉNT"
+   },
+   "sr": {
+    "titre": "PETAK",
+    "sous": "NOGE, GLUTEUSI + STOMAK",
+    "n0": "1. SUMO ČUČANJ",
+    "r0": "3×20",
+    "n1": "2. ISKORAK UNAZAD",
+    "r1": "3×12 PO NOZI",
+    "n2": "3. MOST ZA GLUTEUS",
+    "r2": "3×20",
+    "n3": "4. PODIZANJE NA PRSTE",
+    "r3": "3×25",
+    "n4": "5. STOLICA UZ ZID",
+    "r4": "3×40 SEK",
+    "n5": "6. DONJI TRBUŠNJACI",
+    "r5": "3×20",
+    "n6": "7. KOSI KRANČ",
+    "r6": "3×20",
+    "n7": "8. BOČNI PLANK",
+    "r7": "3×30 SEK PO STRANI"
+   },
+   "it": {
+    "titre": "VENERDÌ",
+    "sous": "GAMBE, GLUTEI + ADDOME",
+    "n0": "1. SQUAT SUMO",
+    "r0": "3×20",
+    "n1": "2. AFFONDO INDIETRO",
+    "r1": "3×12 PER GAMBA",
+    "n2": "3. PONTE GLUTEI",
+    "r2": "3×20",
+    "n3": "4. CALF RAISE",
+    "r3": "3×25",
+    "n4": "5. SEDIA AL MURO",
+    "r4": "3×40 SEC",
+    "n5": "6. ADDOMINALI BASSI",
+    "r5": "3×20",
+    "n6": "7. CRUNCH OBLIQUO",
+    "r6": "3×20",
+    "n7": "8. PLANK LATERALE",
+    "r7": "3×30 SEC PER LATO"
+   },
+   "ro": {
+    "titre": "VINERI",
+    "sous": "PICIOARE, FESIERI + ABDOMEN",
+    "n0": "1. GENUFLEXIUNI SUMO",
+    "r0": "3×20",
+    "n1": "2. FANDARE ÎNAPOI",
+    "r1": "3×12 PE PICIOR",
+    "n2": "3. PODUL FESIER",
+    "r2": "3×20",
+    "n3": "4. RIDICĂRI PE VÂRFURI",
+    "r3": "3×25",
+    "n4": "5. SCAUNEL LA PERETE",
+    "r4": "3×40 SEC",
+    "n5": "6. ABDOMEN INFERIOR",
+    "r5": "3×20",
+    "n6": "7. ABDOMENE OBLICE",
+    "r6": "3×20",
+    "n7": "8. PLANK LATERAL",
+    "r7": "3×30 SEC PE PARTE"
+   },
+   "pt-BR": {
+    "titre": "SEXTA",
+    "sous": "PERNAS, GLÚTEOS + ABDÔMEN",
+    "n0": "1. AGACHAMENTO SUMÔ",
+    "r0": "3×20",
+    "n1": "2. AVANÇO REVERSO",
+    "r1": "3×12 POR PERNA",
+    "n2": "3. ELEVAÇÃO PÉLVICA",
+    "r2": "3×20",
+    "n3": "4. PANTURRILHA",
+    "r3": "3×25",
+    "n4": "5. CADEIRINHA",
+    "r4": "3×40 SEG",
+    "n5": "6. ABDÔMEN INFERIOR",
+    "r5": "3×20",
+    "n6": "7. ABDOMINAL OBLÍQUO",
+    "r6": "3×20",
+    "n7": "8. PRANCHA LATERAL",
+    "r7": "3×30 SEG POR LADO"
+   },
+   "tr": {
+    "titre": "CUMA",
+    "sous": "BACAK, KALÇA + KARIN",
+    "n0": "1. SUMO SQUAT",
+    "r0": "3×20",
+    "n1": "2. GERİ LUNGE",
+    "r1": "3×12 BACAK BAŞINA",
+    "n2": "3. KALÇA KÖPRÜSÜ",
+    "r2": "3×20",
+    "n3": "4. BALDIR KALDIRMA",
+    "r3": "3×25",
+    "n4": "5. DUVAR OTURUŞU",
+    "r4": "3×40 SN",
+    "n5": "6. ALT KARIN KALDIRMA",
+    "r5": "3×20",
+    "n6": "7. YAN MEKİK",
+    "r6": "3×20",
+    "n7": "8. YAN PLANK",
+    "r7": "3×30 SN TARAF BAŞINA"
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/8.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      233,
+      292,
+      623,
+      232
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#FEFDFD",
+     "lignes": 1,
+     "taille": 172.9,
+     "tailles": {
+      "en": 172.9,
+      "hu": 172.9,
+      "sr": 172.9,
+      "it": 172.9,
+      "ro": 172.9,
+      "pt-BR": 172.9,
+      "tr": 172.9
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      309,
+      1000,
+      233
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#FEFDFD",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#730423",
+     "lignes": 1,
+     "taille": 57.3,
+     "tailles": {
+      "en": 57.3,
+      "hu": 57.3,
+      "sr": 57.3,
+      "it": 57.3,
+      "ro": 57.3,
+      "pt-BR": 57.3,
+      "tr": 57.3
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      471,
+      1000,
+      77
+     ],
+     "masque": "#730423",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#3D1818",
+     "lignes": 1,
+     "taille": 30.5,
+     "tailles": {
+      "en": 30.5,
+      "hu": 30.5,
+      "sr": 30.5,
+      "it": 30.5,
+      "ro": 30.5,
+      "pt-BR": 30.5,
+      "tr": 30.5
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      943,
+      268,
+      41
+     ],
+     "masque": "#3D1818",
+     "efface": [
+      84,
+      937,
+      128,
+      36
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#82182B",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      977,
+      268,
+      40
+     ],
+     "masque": "#82182B",
+     "efface": [
+      115,
+      970,
+      69,
+      36
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#371212",
+     "lignes": 1,
+     "taille": 29.1,
+     "tailles": {
+      "en": 29.1,
+      "hu": 29.1,
+      "sr": 29.1,
+      "it": 29.1,
+      "ro": 29.1,
+      "pt-BR": 29.1,
+      "tr": 29.1
+     },
+     "vertical": "haut",
+     "box": [
+      424,
+      943,
+      312,
+      39
+     ],
+     "masque": "#371212",
+     "efface": [
+      472,
+      936,
+      217,
+      36
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#81152B",
+     "lignes": 1,
+     "taille": 28.2,
+     "tailles": {
+      "en": 28.2,
+      "hu": 28.2,
+      "sr": 28.2,
+      "it": 28.2,
+      "ro": 28.2,
+      "pt-BR": 28.2,
+      "tr": 28.2
+     },
+     "vertical": "haut",
+     "box": [
+      424,
+      977,
+      312,
+      38
+     ],
+     "masque": "#81152B",
+     "efface": [
+      517,
+      970,
+      124,
+      35
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#3A1515",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      760,
+      944,
+      306,
+      39
+     ],
+     "masque": "#3A1515",
+     "efface": [
+      789,
+      937,
+      248,
+      35
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#81162B",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      760,
+      977,
+      306,
+      40
+     ],
+     "masque": "#81162B",
+     "efface": [
+      855,
+      970,
+      110,
+      36
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#351112",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1322,
+      324,
+      40
+     ],
+     "masque": "#351112",
+     "efface": [
+      88,
+      1315,
+      176,
+      36
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#80152A",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1357,
+      324,
+      39
+     ],
+     "masque": "#80152A",
+     "efface": [
+      125,
+      1350,
+      106,
+      35
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#351110",
+     "lignes": 1,
+     "taille": 27.6,
+     "tailles": {
+      "en": 27.6,
+      "hu": 27.6,
+      "sr": 27.6,
+      "it": 27.6,
+      "ro": 27.6,
+      "pt-BR": 27.6,
+      "tr": 27.6
+     },
+     "vertical": "haut",
+     "box": [
+      383,
+      1323,
+      309,
+      37
+     ],
+     "masque": "#351110",
+     "efface": [
+      447,
+      1317,
+      182,
+      38
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#83162B",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      383,
+      1359,
+      309,
+      39
+     ],
+     "masque": "#83162B",
+     "efface": [
+      502,
+      1352,
+      70,
+      35
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#391214",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "vertical": "haut",
+     "box": [
+      712,
+      1324,
+      309,
+      41
+     ],
+     "masque": "#391214",
+     "efface": [
+      796,
+      1318,
+      143,
+      36
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#82192E",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      712,
+      1359,
+      309,
+      40
+     ],
+     "masque": "#82192E",
+     "efface": [
+      834,
+      1352,
+      70,
+      36
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#3F1413",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "vertical": "haut",
+     "box": [
+      110,
+      1568,
+      344,
+      41
+     ],
+     "masque": "#3F1413",
+     "efface": [
+      166,
+      1562,
+      233,
+      36
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#81182C",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      110,
+      1604,
+      344,
+      39
+     ],
+     "masque": "#81182C",
+     "efface": [
+      252,
+      1597,
+      74,
+      35
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#381112",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "vertical": "haut",
+     "box": [
+      621,
+      1571,
+      344,
+      40
+     ],
+     "masque": "#381112",
+     "efface": [
+      731,
+      1564,
+      119,
+      36
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#81172D",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      621,
+      1606,
+      344,
+      39
+     ],
+     "masque": "#81172D",
+     "efface": [
+      750,
+      1599,
+      106,
+      35
+     ]
+    }
+   ],
+   "en": {
+    "titre": "SATURDAY",
+    "sous": "HIIT FAT BURN",
+    "n0": "1. BURPEE",
+    "r0": "3×10",
+    "n1": "2. JUMPING JACKS",
+    "r1": "3×45 SEC",
+    "n2": "3. RUNNING IN PLACE",
+    "r2": "3×1 MIN",
+    "n3": "4. HIGH KNEES",
+    "r3": "3×1 MIN",
+    "n4": "5. JUMP SQUAT",
+    "r4": "3×12",
+    "n5": "6. PUSH-UP",
+    "r5": "3×10",
+    "n6": "7. BICYCLE CRUNCH",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×1 MIN"
+   },
+   "hu": {
+    "titre": "SZOMBAT",
+    "sous": "HIIT ZSÍRÉGETŐ",
+    "n0": "1. BURPEE",
+    "r0": "3×10",
+    "n1": "2. TERPESZUGRÁS",
+    "r1": "3×45 MP",
+    "n2": "3. HELYBEN FUTÁS",
+    "r2": "3×1 PERC",
+    "n3": "4. TÉRDEMELÉS",
+    "r3": "3×1 PERC",
+    "n4": "5. UGRÓ GUGGOLÁS",
+    "r4": "3×12",
+    "n5": "6. FEKVŐTÁMASZ",
+    "r5": "3×10",
+    "n6": "7. BICIKLIS HASPRÉS",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×1 PERC"
+   },
+   "sr": {
+    "titre": "SUBOTA",
+    "sous": "HIIT ZA SAGOREVANJE",
+    "n0": "1. BERPI",
+    "r0": "3×10",
+    "n1": "2. SKOKOVI",
+    "r1": "3×45 SEK",
+    "n2": "3. TRČANJE U MESTU",
+    "r2": "3×1 MIN",
+    "n3": "4. VISOKA KOLENA",
+    "r3": "3×1 MIN",
+    "n4": "5. ČUČANJ SA SKOKOM",
+    "r4": "3×12",
+    "n5": "6. SKLEK",
+    "r5": "3×10",
+    "n6": "7. BICIKL KRANČ",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×1 MIN"
+   },
+   "it": {
+    "titre": "SABATO",
+    "sous": "HIIT BRUCIA GRASSI",
+    "n0": "1. BURPEE",
+    "r0": "3×10",
+    "n1": "2. JUMPING JACK",
+    "r1": "3×45 SEC",
+    "n2": "3. CORSA SUL POSTO",
+    "r2": "3×1 MIN",
+    "n3": "4. GINOCCHIA ALTE",
+    "r3": "3×1 MIN",
+    "n4": "5. JUMP SQUAT",
+    "r4": "3×12",
+    "n5": "6. PIEGAMENTI",
+    "r5": "3×10",
+    "n6": "7. CRUNCH BICICLETTA",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×1 MIN"
+   },
+   "ro": {
+    "titre": "SÂMBĂTĂ",
+    "sous": "HIIT PENTRU ARDERE",
+    "n0": "1. BURPEE",
+    "r0": "3×10",
+    "n1": "2. JUMPING JACKS",
+    "r1": "3×45 SEC",
+    "n2": "3. ALERGARE PE LOC",
+    "r2": "3×1 MIN",
+    "n3": "4. GENUNCHI SUS",
+    "r3": "3×1 MIN",
+    "n4": "5. GENUFLEXIUNI SĂRITE",
+    "r4": "3×12",
+    "n5": "6. FLOTĂRI",
+    "r5": "3×10",
+    "n6": "7. ABDOMENE BICICLETĂ",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×1 MIN"
+   },
+   "pt-BR": {
+    "titre": "SÁBADO",
+    "sous": "HIIT QUEIMA DE GORDURA",
+    "n0": "1. BURPEE",
+    "r0": "3×10",
+    "n1": "2. POLICHINELO",
+    "r1": "3×45 SEG",
+    "n2": "3. CORRIDA PARADA",
+    "r2": "3×1 MIN",
+    "n3": "4. JOELHO ALTO",
+    "r3": "3×1 MIN",
+    "n4": "5. AGACHAMENTO SALTADO",
+    "r4": "3×12",
+    "n5": "6. FLEXÃO",
+    "r5": "3×10",
+    "n6": "7. ABDOMINAL BICICLETA",
+    "r6": "3×20",
+    "n7": "8. PRANCHA",
+    "r7": "3×1 MIN"
+   },
+   "tr": {
+    "titre": "CUMARTESİ",
+    "sous": "HIIT YAĞ YAKIMI",
+    "n0": "1. BURPEE",
+    "r0": "3×10",
+    "n1": "2. JUMPING JACK",
+    "r1": "3×45 SN",
+    "n2": "3. YERİNDE KOŞU",
+    "r2": "3×1 DK",
+    "n3": "4. DİZ ÇEKME",
+    "r3": "3×1 DK",
+    "n4": "5. SIÇRAMALI SQUAT",
+    "r4": "3×12",
+    "n5": "6. ŞINAV",
+    "r5": "3×10",
+    "n6": "7. BİSİKLET MEKİK",
+    "r6": "3×20",
+    "n7": "8. PLANK",
+    "r7": "3×1 DK"
+   }
+  },
+  {
+   "image": "images/siennes/7699290860466310431/7.jpg",
+   "zones": [
+    {
+     "id": "entete_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      265,
+      287,
+      556,
+      203
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#FDF7F1",
+     "lignes": 1,
+     "taille": 140.0,
+     "tailles": {
+      "en": 140.0,
+      "hu": 140.0,
+      "sr": 140.0,
+      "it": 140.0,
+      "ro": 140.0,
+      "pt-BR": 140.0,
+      "tr": 140.0
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      304,
+      1000,
+      189
+     ],
+     "espacement": -0.05,
+     "trait": 0.012,
+     "masque": "#FDF7F1",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#051242",
+     "lignes": 1,
+     "taille": 58.3,
+     "tailles": {
+      "en": 58.3,
+      "hu": 58.3,
+      "sr": 58.3,
+      "it": 58.3,
+      "ro": 58.3,
+      "pt-BR": 58.3,
+      "tr": 58.3
+     },
+     "vertical": "haut",
+     "box": [
+      40,
+      441,
+      1000,
+      79
+     ],
+     "masque": "#051242",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "n0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0D2453",
+     "lignes": 1,
+     "taille": 28.9,
+     "tailles": {
+      "en": 28.9,
+      "hu": 28.9,
+      "sr": 28.9,
+      "it": 28.9,
+      "ro": 28.9,
+      "pt-BR": 28.9,
+      "tr": 28.9
+     },
+     "vertical": "haut",
+     "box": [
+      49,
+      886,
+      311,
+      39
+     ],
+     "masque": "#0D2453",
+     "efface": [
+      102,
+      880,
+      206,
+      35
+     ]
+    },
+    {
+     "id": "r0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2265A8",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "vertical": "haut",
+     "box": [
+      49,
+      922,
+      311,
+      35
+     ],
+     "masque": "#2265A8",
+     "efface": [
+      161,
+      915,
+      88,
+      33
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0B2151",
+     "lignes": 1,
+     "taille": 28.9,
+     "tailles": {
+      "en": 28.9,
+      "hu": 28.9,
+      "sr": 28.9,
+      "it": 28.0,
+      "ro": 28.9,
+      "pt-BR": 28.9,
+      "tr": 28.9
+     },
+     "vertical": "haut",
+     "box": [
+      390,
+      886,
+      292,
+      39
+     ],
+     "masque": "#0B2151",
+     "efface": [
+      405,
+      880,
+      262,
+      35
+     ]
+    },
+    {
+     "id": "r1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2063A7",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "vertical": "haut",
+     "box": [
+      390,
+      922,
+      292,
+      35
+     ],
+     "masque": "#2063A7",
+     "efface": [
+      489,
+      915,
+      87,
+      33
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0D2352",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 26.4,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      702,
+      887,
+      292,
+      39
+     ],
+     "masque": "#0D2352",
+     "efface": [
+      743,
+      880,
+      210,
+      35
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2364A8",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "vertical": "haut",
+     "box": [
+      702,
+      922,
+      292,
+      35
+     ],
+     "masque": "#2364A8",
+     "efface": [
+      805,
+      915,
+      87,
+      33
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0F2452",
+     "lignes": 1,
+     "taille": 25.5,
+     "tailles": {
+      "en": 25.5,
+      "hu": 25.5,
+      "sr": 25.5,
+      "it": 22.8,
+      "ro": 25.5,
+      "pt-BR": 25.5,
+      "tr": 25.5
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1283,
+      299,
+      34
+     ],
+     "masque": "#0F2452",
+     "efface": [
+      60,
+      1277,
+      207,
+      36
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2164A9",
+     "lignes": 1,
+     "taille": 27.2,
+     "tailles": {
+      "en": 27.2,
+      "hu": 27.2,
+      "sr": 27.2,
+      "it": 27.2,
+      "ro": 27.2,
+      "pt-BR": 27.2,
+      "tr": 27.2
+     },
+     "vertical": "haut",
+     "box": [
+      14,
+      1317,
+      299,
+      37
+     ],
+     "masque": "#2164A9",
+     "efface": [
+      83,
+      1310,
+      166,
+      39
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0F2554",
+     "lignes": 1,
+     "taille": 27.1,
+     "tailles": {
+      "en": 27.1,
+      "hu": 27.1,
+      "sr": 27.1,
+      "it": 26.8,
+      "ro": 27.1,
+      "pt-BR": 27.1,
+      "tr": 27.1
+     },
+     "vertical": "haut",
+     "box": [
+      357,
+      1284,
+      309,
+      37
+     ],
+     "masque": "#0F2554",
+     "efface": [
+      374,
+      1277,
+      276,
+      34
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#1F62A7",
+     "lignes": 1,
+     "taille": 27.2,
+     "tailles": {
+      "en": 27.2,
+      "hu": 27.2,
+      "sr": 27.2,
+      "it": 27.2,
+      "ro": 27.2,
+      "pt-BR": 27.2,
+      "tr": 27.2
+     },
+     "vertical": "haut",
+     "box": [
+      357,
+      1317,
+      309,
+      37
+     ],
+     "masque": "#1F62A7",
+     "efface": [
+      427,
+      1310,
+      168,
+      39
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0B1F4E",
+     "lignes": 1,
+     "taille": 27.4,
+     "tailles": {
+      "en": 27.4,
+      "hu": 27.4,
+      "sr": 27.4,
+      "it": 27.4,
+      "ro": 27.4,
+      "pt-BR": 27.4,
+      "tr": 27.4
+     },
+     "vertical": "haut",
+     "box": [
+      686,
+      1284,
+      309,
+      37
+     ],
+     "masque": "#0B1F4E",
+     "efface": [
+      738,
+      1277,
+      207,
+      34
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2263A8",
+     "lignes": 1,
+     "taille": 27.5,
+     "tailles": {
+      "en": 27.5,
+      "hu": 27.5,
+      "sr": 27.5,
+      "it": 27.5,
+      "ro": 27.5,
+      "pt-BR": 27.5,
+      "tr": 27.5
+     },
+     "vertical": "haut",
+     "box": [
+      686,
+      1317,
+      309,
+      37
+     ],
+     "masque": "#2263A8",
+     "efface": [
+      761,
+      1310,
+      172,
+      39
+     ]
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0C2251",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "vertical": "haut",
+     "box": [
+      101,
+      1571,
+      344,
+      39
+     ],
+     "masque": "#0C2251",
+     "efface": [
+      172,
+      1564,
+      203,
+      35
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2364A9",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "vertical": "haut",
+     "box": [
+      101,
+      1605,
+      344,
+      35
+     ],
+     "masque": "#2364A9",
+     "efface": [
+      219,
+      1598,
+      111,
+      33
+     ]
+    },
+    {
+     "id": "n7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0D2150",
+     "lignes": 1,
+     "taille": 26.2,
+     "tailles": {
+      "en": 26.2,
+      "hu": 26.2,
+      "sr": 26.2,
+      "it": 26.2,
+      "ro": 26.2,
+      "pt-BR": 26.2,
+      "tr": 26.2
+     },
+     "vertical": "haut",
+     "box": [
+      563,
+      1577,
+      344,
+      35
+     ],
+     "masque": "#0D2150",
+     "efface": [
+      622,
+      1570,
+      226,
+      33
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#2061A8",
+     "lignes": 1,
+     "taille": 26.5,
+     "tailles": {
+      "en": 26.5,
+      "hu": 26.5,
+      "sr": 26.5,
+      "it": 26.5,
+      "ro": 26.5,
+      "pt-BR": 26.5,
+      "tr": 26.5
+     },
+     "vertical": "haut",
+     "box": [
+      563,
+      1607,
+      344,
+      36
+     ],
+     "masque": "#2061A8",
+     "efface": [
+      696,
+      1601,
+      75,
+      33
+     ]
+    }
+   ],
+   "en": {
+    "titre": "SUNDAY",
+    "sous": "STRETCHING & RECOVERY",
+    "n0": "1. NECK STRETCH",
+    "r0": "30 sec",
+    "n1": "2. SHOULDER STRETCH",
+    "r1": "30 sec",
+    "n2": "3. BACK STRETCH",
+    "r2": "30 sec",
+    "n3": "4. QUAD STRETCH",
+    "r3": "30 sec per leg",
+    "n4": "5. HAMSTRING STRETCH",
+    "r4": "30 sec per leg",
+    "n5": "6. GLUTE STRETCH",
+    "r5": "30 sec per side",
+    "n6": "7. GENTLE PLANK",
+    "r6": "3×20 sec",
+    "n7": "8. DEEP BREATHING",
+    "r7": "5 min"
+   },
+   "hu": {
+    "titre": "VASÁRNAP",
+    "sous": "NYÚJTÁS ÉS REGENERÁLÓDÁS",
+    "n0": "1. NYAKNYÚJTÁS",
+    "r0": "30 mp",
+    "n1": "2. VÁLLNYÚJTÁS",
+    "r1": "30 mp",
+    "n2": "3. HÁTNYÚJTÁS",
+    "r2": "30 mp",
+    "n3": "4. COMBNYÚJTÁS",
+    "r3": "30 mp lábanként",
+    "n4": "5. HÁTSÓ COMB NYÚJTÁS",
+    "r4": "30 mp lábanként",
+    "n5": "6. FARIZOM NYÚJTÁS",
+    "r5": "30 mp oldalanként",
+    "n6": "7. KÖNNYŰ PLANK",
+    "r6": "3×20 mp",
+    "n7": "8. MÉLY LÉGZÉS",
+    "r7": "5 perc"
+   },
+   "sr": {
+    "titre": "NEDELJA",
+    "sous": "ISTEZANJE I OPORAVAK",
+    "n0": "1. ISTEZANJE VRATA",
+    "r0": "30 sek",
+    "n1": "2. ISTEZANJE RAMENA",
+    "r1": "30 sek",
+    "n2": "3. ISTEZANJE LEĐA",
+    "r2": "30 sek",
+    "n3": "4. ISTEZANJE KVADRICEPSA",
+    "r3": "30 sek po nozi",
+    "n4": "5. ISTEZANJE ZADNJE LOŽE",
+    "r4": "30 sek po nozi",
+    "n5": "6. ISTEZANJE GLUTEUSA",
+    "r5": "30 sek po strani",
+    "n6": "7. LAGANI PLANK",
+    "r6": "3×20 sek",
+    "n7": "8. DUBOKO DISANJE",
+    "r7": "5 min"
+   },
+   "it": {
+    "titre": "DOMENICA",
+    "sous": "STRETCHING E RECUPERO",
+    "n0": "1. ALLUNGAMENTO COLLO",
+    "r0": "30 sec",
+    "n1": "2. ALLUNGAMENTO SPALLE",
+    "r1": "30 sec",
+    "n2": "3. ALLUNGAMENTO SCHIENA",
+    "r2": "30 sec",
+    "n3": "4. ALLUNGAMENTO QUADRICIPITI",
+    "r3": "30 sec per gamba",
+    "n4": "5. ALLUNGAMENTO FEMORALI",
+    "r4": "30 sec per gamba",
+    "n5": "6. ALLUNGAMENTO GLUTEI",
+    "r5": "30 sec per lato",
+    "n6": "7. PLANK LEGGERO",
+    "r6": "3×20 sec",
+    "n7": "8. RESPIRAZIONE PROFONDA",
+    "r7": "5 min"
+   },
+   "ro": {
+    "titre": "DUMINICĂ",
+    "sous": "STRETCHING ȘI RECUPERARE",
+    "n0": "1. ÎNTINDERE GÂT",
+    "r0": "30 sec",
+    "n1": "2. ÎNTINDERE UMERI",
+    "r1": "30 sec",
+    "n2": "3. ÎNTINDERE SPATE",
+    "r2": "30 sec",
+    "n3": "4. ÎNTINDERE CVADRICEPȘI",
+    "r3": "30 sec pe picior",
+    "n4": "5. ÎNTINDERE FEMURALI",
+    "r4": "30 sec pe picior",
+    "n5": "6. ÎNTINDERE FESIERI",
+    "r5": "30 sec pe parte",
+    "n6": "7. PLANK UȘOR",
+    "r6": "3×20 sec",
+    "n7": "8. RESPIRAȚIE PROFUNDĂ",
+    "r7": "5 min"
+   },
+   "pt-BR": {
+    "titre": "DOMINGO",
+    "sous": "ALONGAMENTO E RECUPERAÇÃO",
+    "n0": "1. ALONGAR O PESCOÇO",
+    "r0": "30 seg",
+    "n1": "2. ALONGAR O OMBRO",
+    "r1": "30 seg",
+    "n2": "3. ALONGAR AS COSTAS",
+    "r2": "30 seg",
+    "n3": "4. ALONGAR O QUADRÍCEPS",
+    "r3": "30 seg por perna",
+    "n4": "5. ALONGAR O POSTERIOR",
+    "r4": "30 seg por perna",
+    "n5": "6. ALONGAR O GLÚTEO",
+    "r5": "30 seg por lado",
+    "n6": "7. PRANCHA LEVE",
+    "r6": "3×20 seg",
+    "n7": "8. RESPIRAÇÃO PROFUNDA",
+    "r7": "5 min"
+   },
+   "tr": {
+    "titre": "PAZAR",
+    "sous": "ESNEME VE TOPARLANMA",
+    "n0": "1. BOYUN ESNETME",
+    "r0": "30 sn",
+    "n1": "2. OMUZ ESNETME",
+    "r1": "30 sn",
+    "n2": "3. SIRT ESNETME",
+    "r2": "30 sn",
+    "n3": "4. ÖN BACAK ESNETME",
+    "r3": "30 sn bacak başina",
+    "n4": "5. ARKA BACAK ESNETME",
+    "r4": "30 sn bacak başina",
+    "n5": "6. KALÇA ESNETME",
+    "r5": "30 sn taraf başina",
+    "n6": "7. HAFİF PLANK",
+    "r6": "3×20 sn",
+    "n7": "8. DERİN NEFES",
+    "r7": "5 dk"
+   }
+  }
+ ]
+}

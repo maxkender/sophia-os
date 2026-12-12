@@ -1,0 +1,445 @@
+{
+  "id": "sx-011",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+    "vues": 116700,
+    "publie_le": "2026-10-14",
+    "accroche": "How to glow up overnight (top 5 products oat)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+  "titre": "Best products of all time to glow up overnight 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7598630513214589718"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « Best products of all time to glow up overnight » (116,7 k vues). Il garde 4 de ses 6 slides. Retirées : « 2. Minoxidil » et « 1. Tretinoin » (des médicaments). Gardées : « Tan drops » (sa marque effacée), « Sleep 8+ hours » et « Rosy lips vaseline », qui devient « Rosy lip balm » : les mêmes produits que sx-002, repris de ses cases déjà nettoyées (`cellule-baume`, `cellule-mini-baume`). Les numéros vont de 1 à 3, et « top 5 » devient « top » dans la petite ligne. Couverture : ses quatre visages (célébrités permises depuis le 08/12), les cases du haut recadrées au-dessus de son titre. La slide de l'appli est en 4e : sa grille de repas, le téléphone de Calyra en bas à gauche, le texte sans appli.",
+  "images": {
+    "images/source/7696606097372728609/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+      "slide": 1
+    },
+    "images/source/7696606097372728609/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+      "slide": 2
+    },
+    "images/source/7696606097372728609/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+      "slide": 3
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7696606097372728609/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+      "slide": 4
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7696606097372728609/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            54.76,
+            0
+          ],
+          "echelle": 0.7972
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            594.76,
+            0
+          ],
+          "echelle": 0.7972
+        }
+      ],
+      "texte": "How to glow up overnight\n(top products oat)",
+      "reference": "images/source/7696606097372728609/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men with wavy brown hair: a grey knit at night, a flannel shirt and black jacket outdoors, earphones on a street, a black t-shirt mirror selfie in an elevator",
+        "media_id": "c7564b34-1959-4e44-9699-6e47df768f0a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-011/1.jpg"
+    },
+    {
+      "image": "images/source/7696606097372728609/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "boite-marque",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            138,
+            286,
+            110,
+            24
+          ]
+        },
+        {
+          "id": "boite-gamme",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            132,
+            318,
+            116,
+            34
+          ]
+        },
+        {
+          "id": "boite-reste",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            204,
+            310,
+            40,
+            36
+          ]
+        },
+        {
+          "id": "flacon-tl-marque",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            244,
+            450,
+            88,
+            24
+          ]
+        },
+        {
+          "id": "flacon-tl-gamme",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            234,
+            474,
+            104,
+            32
+          ]
+        },
+        {
+          "id": "flacon-tr1-marque",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            724,
+            462,
+            74,
+            22
+          ]
+        },
+        {
+          "id": "flacon-tr1-gamme",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            720,
+            486,
+            88,
+            30
+          ]
+        },
+        {
+          "id": "flacon-tr2-marque",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            862,
+            482,
+            82,
+            24
+          ]
+        },
+        {
+          "id": "flacon-tr2-gamme",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            850,
+            508,
+            98,
+            36
+          ]
+        },
+        {
+          "id": "reste-tl",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            262,
+            452,
+            26,
+            22
+          ]
+        },
+        {
+          "id": "reste-tr",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            729,
+            488,
+            25,
+            24
+          ]
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "1. Tan drops",
+      "reference": "images/source/7696606097372728609/2.jpg",
+      "banque": {
+        "legende": "four photo grid: small amber dropper bottles of self-tan drops on a speckled counter, one with its white box and a dropper",
+        "media_id": "74d57094-450a-4536-90a1-d3d8d4f0f12c"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-011/2.jpg"
+    },
+    {
+      "image": "images/source/7696606097372728609/3.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. Sleep 8+ hours",
+      "reference": "images/source/7696606097372728609/3.jpg",
+      "banque": {
+        "legende": "four photo grid: an unmade bed with white sheets and pillows in soft morning light",
+        "media_id": "3ec6a0a4-c5d2-467f-a59c-57d2078fe735"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-011/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          90,
+          990,
+          400,
+          650
+        ],
+        "rotation": -3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "0a78cf64-d748-4e75-ac6f-0d17612cb37a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-011/4.jpg"
+    },
+    {
+      "image": "images/source/7696606097372728609/4.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-mini-baume.jpg"
+        },
+        {
+          "id": "tr",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-baume.jpg"
+        },
+        {
+          "id": "bl",
+          "type": "image",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-baume.jpg"
+        },
+        {
+          "id": "br",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-mini-baume.jpg"
+        }
+      ],
+      "texte": "3. Rosy lip balm",
+      "reference": "images/source/7696606097372728609/4.jpg",
+      "banque": {
+        "legende": "four photo grid: a small pink lip balm jar and a red tin of rosy lip balm on a cream knit blanket",
+        "media_id": "e8f6dc71-2a57-452e-8066-4e4850527164"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-011/5.jpg"
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+{
+ "id": "da-031",
+ "type_bleo": "declinaison",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (animal edition)",
+  "es-419": "Iceberg de hobbies autistas (edición animales)",
+  "tr": "Otistik hobiler buzdağı (hayvan özel)",
+  "hu": "Autista hobbik jéghegye (állatos kiadás)",
+  "ro": "Icebergul hobby-urilor autiste (ediția animale)",
+  "cs": "Ledovec autistických koníčků (zvířecí edice)",
+  "sr": "Santa leda autističnih hobija (životinjsko izdanje)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (έκδοση ζώων)",
+  "it": "Iceberg degli hobby autistici (edizione animali)",
+  "de": "Eisberg der autistischen Hobbys (Tier-Edition)",
+  "lv": "Aisbergs: autistu hobiji (dzīvnieku izdevums)",
+  "pt-BR": "Iceberg de hobbies autistas (edição animais)",
+  "sk": "Ľadovec autistických koníčkov (zvieracia edícia)",
+  "hr": "Santa leda autističnih hobija (životinjsko izdanje)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/hippopotame.png": {
+   "musee": "The Met",
+   "id": "545564",
+   "titre": "Hippopotamus",
+   "artiste": "",
+   "date": "ca. 1981–1650 B.C.",
+   "url": "https://www.metmuseum.org/art/collection/search/545564"
+  },
+  "images/objets/crocodile.png": {
+   "musee": "The Met",
+   "id": "546797",
+   "titre": "Crocodile figure",
+   "artiste": "",
+   "date": "ca. 1850–1700 B.C.",
+   "url": "https://www.metmuseum.org/art/collection/search/546797"
+  },
+  "images/objets/babouin.png": {
+   "musee": "The Met",
+   "id": "552801",
+   "titre": "Baboon",
+   "artiste": "",
+   "date": "664–30 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/552801"
+  },
+  "images/objets/paon.png": {
+   "musee": "The Met",
+   "id": "203034",
+   "titre": "Peacock",
+   "artiste": "Meissen Manufactory",
+   "date": "1741",
+   "url": "https://www.metmuseum.org/art/collection/search/203034"
+  },
+  "images/objets/chevre.png": {
+   "musee": "The Met",
+   "id": "199059",
+   "titre": "Goat",
+   "artiste": "Ralph Wood the Younger",
+   "date": "ca. 1770–80",
+   "url": "https://www.metmuseum.org/art/collection/search/199059"
+  },
+  "images/objets/sanglier.png": {
+   "musee": "The Met",
+   "id": "59746",
+   "titre": "Netsuke of Boar",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59746"
+  },
+  "images/objets/souris-netsuke.png": {
+   "musee": "The Met",
+   "id": "59165",
+   "titre": "Netsuke of Mouse",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59165"
+  },
+  "images/objets/boeuf-netsuke-2.png": {
+   "musee": "The Met",
+   "id": "59153",
+   "titre": "Netsuke of Ox",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59153"
+  },
+  "images/objets/chien-lion.png": {
+   "musee": "The Met",
+   "id": "52438",
+   "titre": "Lion-dog (Shishi)",
+   "artiste": "",
+   "date": "early 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/52438"
+  },
+  "images/objets/tortue-metal-2.png": {
+   "musee": "The Met",
+   "id": "54293",
+   "titre": "Turtle",
+   "artiste": "",
+   "date": "second half 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/54293"
+  },
+  "images/objets/ibis.png": {
+   "musee": "The Met",
+   "id": "570718",
+   "titre": "Ibis",
+   "artiste": "",
+   "date": "664–30 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/570718"
+  }
+ },
+ "notes": "Déclinaison G2 de da-020 « Iceberg of Autistic special interests (part 2) » (famille gagnante) : même promesse, accroche reformulée « (animal edition) », 11 animaux du Met jamais montrés chez nous (hippopotame, crocodile, babouin, paon, chèvre, sanglier, souris, bœuf, chien-lion, tortue, ibis). Artura au 3e étage : « museum facts (artura) », cta C. Sans IA, 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*animal edition"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edición animales"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*hayvan özel"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*állatos kiadás"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*ediția animale"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*zvířecí edice"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*životinjsko izdanje"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*έκδοση ζώων"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*edizione animali"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Tier-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*dzīvnieku izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edição animais"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*zvieracia edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*životinjsko izdanje"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "hippos",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "crocodiles",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "baboons",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "peacocks",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "goats",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "boars",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "mice",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "oxen",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "museum facts (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "lion dogs",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "turtles",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibises",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "hipopótamos",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "cocodrilos",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "babuinos",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pavos reales",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "cabras",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "jabalíes",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "ratones",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "bueyes",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "datos de museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "perros león",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "tortugas",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibis",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "su aygırları",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "timsahlar",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "paviyanlar",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "tavus kuşları",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "keçiler",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "yaban domuzları",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "fareler",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "öküzler",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "müze bilgileri (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "aslan köpekler",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "kaplumbağalar",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibisler",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "vízilovak",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "krokodilok",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "páviánok",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pávák",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "kecskék",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "vaddisznók",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "egerek",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "ökrök",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "múzeumi tények (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "oroszlánkutyák",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "teknősök",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibiszek",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "hipopotami",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "crocodili",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "babuini",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "păuni",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "capre",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "mistreți",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "șoareci",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "boi",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "fapte de muzeu (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "câini-leu",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "broaște țestoase",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibiși",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "hrochy",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "krokodýli",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "paviáni",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pávi",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "kozy",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "divočáci",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "myši",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "voli",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "muzejní fakta (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "lvi psi",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "želvy",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibisové",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "nilski konji",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "krokodili",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "babuni",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "paunovi",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "koze",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "divlje svinje",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "miševi",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "volovi",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "lavlji psi",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "kornjače",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibisi",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "ιπποπόταμοι",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "κροκόδειλοι",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "μπαμπουίνοι",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "παγώνια",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "κατσίκες",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "αγριογούρουνα",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "ποντίκια",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "βόδια",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "μουσεία (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "σκυλιά-λιοντάρια",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "χελώνες",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ίβιδες",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "ippopotami",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "coccodrilli",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "babbuini",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pavoni",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "capre",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "cinghiali",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "topi",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "buoi",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "cani leone",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "tartarughe",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibis",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Nilpferde",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "Krokodile",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "Paviane",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "Pfauen",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "Ziegen",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "Wildschweine",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "Mäuse",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "Ochsen",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Löwenhunde",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "Schildkröten",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "Ibisse",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "nīlzirgi",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "krokodili",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "paviāni",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pāvi",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "kazas",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "mežacūkas",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "peles",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "vērši",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "lauvu suņi",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "bruņurupuči",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibisi",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "hipopótamos",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "crocodilos",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "babuínos",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pavões",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "cabras",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "javalis",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "camundongos",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "bois",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "cães-leão",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "tartarugas",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "íbis",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "hrošie",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "krokodíly",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "paviány",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "pávy",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "kozy",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "diviaky",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "myši",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "voly",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "levie psy",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "korytnačky",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibisy",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "nilski konji",
+       "image": "images/objets/hippopotame.png"
+      },
+      {
+       "t": "krokodili",
+       "image": "images/objets/crocodile.png"
+      },
+      {
+       "t": "babuni",
+       "image": "images/objets/babouin.png"
+      },
+      {
+       "t": "paunovi",
+       "image": "images/objets/paon.png"
+      }
+     ],
+     [
+      {
+       "t": "koze",
+       "image": "images/objets/chevre.png"
+      },
+      {
+       "t": "divlje svinje",
+       "image": "images/objets/sanglier.png"
+      },
+      {
+       "t": "miševi",
+       "image": "images/objets/souris-netsuke.png"
+      },
+      {
+       "t": "volovi",
+       "image": "images/objets/boeuf-netsuke-2.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "lavlji psi",
+       "image": "images/objets/chien-lion.png"
+      }
+     ],
+     [
+      {
+       "t": "kornjače",
+       "image": "images/objets/tortue-metal-2.png"
+      }
+     ],
+     [
+      {
+       "t": "ibisi",
+       "image": "images/objets/ibis.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ],
+ "parent_contenu_id": "dba6e6f9-1038-48f9-926a-103471b7b5ec"
+}

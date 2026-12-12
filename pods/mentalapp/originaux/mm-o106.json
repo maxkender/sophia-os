@@ -22,7 +22,8 @@
   "nl": "dingen die je energie opslurpen, gerankt #energie #mentalmaxxing #tierlist #burnout",
   "el": "πράγματα που σου ρουφάνε την ενέργεια, σε κατάταξη #ενέργεια #mentalmaxxing #tierlist #burnout",
   "fi": "asiat, jotka vievät energiasi, järjestyksessä #energia #mentalmaxxing #tierlist #uupumus",
-  "lv": "lietas, kas iztukšo tavu enerģiju, reitingā #enerģija #mentalmaxxing #tierlist #izdegšana"
+  "lv": "lietas, kas iztukšo tavu enerģiju, reitingā #enerģija #mentalmaxxing #tierlist #izdegšana",
+  "sv": "saker som tar din energi, rankat #energi #mentalmaxxing #tierlist #utbrändhet"
  },
  "couverture": {
   "mise": "classique",
@@ -54,7 +55,8 @@
    "nl": "dingen die je",
    "el": "πράγματα που",
    "fi": "asiat, jotka",
-   "lv": "lietas, kas"
+   "lv": "lietas, kas",
+   "sv": "saker som"
   },
   "gros": {
    "en": "drain",
@@ -75,7 +77,8 @@
    "nl": "energie",
    "el": "ρουφάνε",
    "fi": "vievät",
-   "lv": "iztukšo"
+   "lv": "iztukšo",
+   "sv": "tömmer"
   },
   "bas": {
    "en": "your energy",
@@ -96,7 +99,8 @@
    "nl": "opslurpen",
    "el": "την ενέργειά σου",
    "fi": "energiasi",
-   "lv": "tavu enerģiju"
+   "lv": "tavu enerģiju",
+   "sv": "din energi"
   },
   "edition": {
    "en": "low battery edition",
@@ -117,7 +121,8 @@
    "nl": "lege batterij editie",
    "el": "έκδοση: χαμηλή μπαταρία",
    "fi": "tyhjän akun painos",
-   "lv": "tukšas baterijas izdevums"
+   "lv": "tukšas baterijas izdevums",
+   "sv": "lågt batteri-upplagan"
   },
   "par_langue": {
    "fr": {
@@ -335,6 +340,18 @@
      ]
     },
     "mise": "collage"
+   },
+   "sv": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -357,7 +374,8 @@
   "nl": "bewijs maar dat ik fout zit",
   "el": "απόδειξέ μου ότι κάνω λάθος",
   "fi": "todista, että olen väärässä",
-  "lv": "pierādi, ka kļūdos"
+  "lv": "pierādi, ka kļūdos",
+  "sv": "bevisa att jag har fel"
  },
  "pied": {
   "en": "what drained you today?",
@@ -378,7 +396,8 @@
   "nl": "wat slurpte jou vandaag leeg?",
   "el": "τι σε στράγγιξε σήμερα;",
   "fi": "mikä vei energiasi tänään?",
-  "lv": "kas tevi šodien iztukšoja?"
+  "lv": "kas tevi šodien iztukšoja?",
+  "sv": "vad tog din energi idag?"
  },
  "rangs": [
   {
@@ -404,7 +423,8 @@
     "nl": "laadt je op",
     "el": "σε φορτίζει",
     "fi": "lataa",
-    "lv": "uzlādē"
+    "lv": "uzlādē",
+    "sv": "laddar dig"
    },
    "cases": [
     {
@@ -434,7 +454,8 @@
       "nl": "8u slaap",
       "el": "8 ώρες ύπνος",
       "fi": "8 h unta",
-      "lv": "8 h miega"
+      "lv": "8 h miega",
+      "sv": "8 h sömn"
      }
     },
     {
@@ -467,7 +488,8 @@
       "nl": "lange wandeling|buiten",
       "el": "μεγάλη βόλτα|έξω",
       "fi": "pitkä kävely|ulkona",
-      "lv": "gara pastaiga|ārā"
+      "lv": "gara pastaiga|ārā",
+      "sv": "lång promenad|ute"
      }
     },
     {
@@ -497,7 +519,8 @@
       "nl": "echt eten",
       "el": "αληθινό φαγητό",
       "fi": "oikea ruoka",
-      "lv": "īsts ēdiens"
+      "lv": "īsts ēdiens",
+      "sv": "riktig mat"
      }
     }
    ]
@@ -525,7 +548,8 @@
     "nl": "geeft energie",
     "el": "δίνει ενέργεια",
     "fi": "antaa energiaa",
-    "lv": "dod enerģiju"
+    "lv": "dod enerģiju",
+    "sv": "ger energi"
    },
    "cases": [
     {
@@ -555,7 +579,8 @@
       "nl": "koude douche",
       "el": "κρύο ντους",
       "fi": "kylmä suihku",
-      "lv": "auksta duša"
+      "lv": "auksta duša",
+      "sv": "kall dusch"
      }
     },
     {
@@ -585,7 +610,8 @@
       "nl": "zonlicht",
       "el": "ήλιος",
       "fi": "auringonvalo",
-      "lv": "saule"
+      "lv": "saule",
+      "sv": "solljus"
      }
     },
     {
@@ -615,7 +641,8 @@
       "nl": "water",
       "el": "νερό",
       "fi": "vesi",
-      "lv": "ūdens"
+      "lv": "ūdens",
+      "sv": "vatten"
      }
     },
     {
@@ -645,7 +672,8 @@
       "nl": "krachttraining",
       "el": "βάρη",
       "fi": "salitreeni",
-      "lv": "trenažieru zāle"
+      "lv": "trenažieru zāle",
+      "sv": "styrketräning"
      }
     }
    ]
@@ -673,7 +701,8 @@
     "nl": "neutraal",
     "el": "ουδέτερο",
     "fi": "neutraali",
-    "lv": "neitrāli"
+    "lv": "neitrāli",
+    "sv": "neutralt"
    },
    "cases": [
     {
@@ -703,7 +732,8 @@
       "nl": "muziek",
       "el": "μουσική",
       "fi": "musiikki",
-      "lv": "mūzika"
+      "lv": "mūzika",
+      "sv": "musik"
      }
     },
     {
@@ -733,7 +763,8 @@
       "nl": "koken",
       "el": "μαγείρεμα",
       "fi": "ruoanlaitto",
-      "lv": "gatavošana"
+      "lv": "gatavošana",
+      "sv": "matlagning"
      }
     },
     {
@@ -763,7 +794,8 @@
       "nl": "een podcast",
       "el": "ένα podcast",
       "fi": "podcast",
-      "lv": "podkāsts"
+      "lv": "podkāsts",
+      "sv": "en podd"
      }
     },
     {
@@ -793,7 +825,8 @@
       "nl": "opruimen",
       "el": "τακτοποίηση",
       "fi": "siivoaminen",
-      "lv": "kārtošana"
+      "lv": "kārtošana",
+      "sv": "städa"
      }
     }
    ]
@@ -821,7 +854,8 @@
     "nl": "traag lek",
     "el": "αργή διαρροή",
     "fi": "hidas vuoto",
-    "lv": "lēni iztukšo"
+    "lv": "lēni iztukšo",
+    "sv": "långsam läcka"
    },
    "cases": [
     {
@@ -851,7 +885,8 @@
       "nl": "koffie",
       "el": "καφές",
       "fi": "kahvi",
-      "lv": "kafija"
+      "lv": "kafija",
+      "sv": "kaffe"
      }
     },
     {
@@ -881,7 +916,8 @@
       "nl": "groepschats",
       "el": "ομαδικά chat",
       "fi": "ryhmächatit",
-      "lv": "grupu čati"
+      "lv": "grupu čati",
+      "sv": "gruppchattar"
      }
     },
     {
@@ -911,7 +947,8 @@
       "nl": "online|shoppen",
       "el": "online|ψώνια",
       "fi": "netti-|shoppailu",
-      "lv": "iepirkšanās|internetā"
+      "lv": "iepirkšanās|internetā",
+      "sv": "nätshopping"
      }
     },
     {
@@ -941,7 +978,8 @@
       "nl": "een serie",
       "el": "μια σειρά",
       "fi": "sarja",
-      "lv": "seriāls"
+      "lv": "seriāls",
+      "sv": "en serie"
      }
     }
    ]
@@ -969,7 +1007,8 @@
     "nl": "slurpt snel leeg",
     "el": "σε αδειάζει γρήγορα",
     "fi": "vie nopeasti",
-    "lv": "iztukšo ātri"
+    "lv": "iztukšo ātri",
+    "sv": "tömmer snabbt"
    },
    "cases": [
     {
@@ -999,7 +1038,8 @@
       "nl": "suiker",
       "el": "ζάχαρη",
       "fi": "sokeri",
-      "lv": "cukurs"
+      "lv": "cukurs",
+      "sv": "socker"
      }
     },
     {
@@ -1029,7 +1069,8 @@
       "nl": "de hele nacht|gamen",
       "el": "gaming|όλη νύχτα",
       "fi": "pelaamista|koko yön",
-      "lv": "spēlēšana|visu nakti"
+      "lv": "spēlēšana|visu nakti",
+      "sv": "gaming|hela natten"
      }
     },
     {
@@ -1059,7 +1100,8 @@
       "nl": "likes checken",
       "el": "έλεγχος για likes",
       "fi": "tykkäysten|tarkistelu",
-      "lv": "laiku pārbaude"
+      "lv": "laiku pārbaude",
+      "sv": "kolla likes"
      }
     },
     {
@@ -1089,7 +1131,8 @@
       "nl": "late snack",
       "el": "βραδινό σνακ",
       "fi": "iltanapostelu",
-      "lv": "vēla uzkoda"
+      "lv": "vēla uzkoda",
+      "sv": "sen snacks"
      }
     }
    ]
@@ -1118,7 +1161,8 @@
    "nl": "lege batterij",
    "el": "άδεια μπαταρία",
    "fi": "tyhjä akku",
-   "lv": "tukša baterija"
+   "lv": "tukša baterija",
+   "sv": "dött batteri"
   },
   "cases": [
    {
@@ -1148,7 +1192,8 @@
      "nl": "doomscrollen",
      "el": "doomscrolling",
      "fi": "doomscrollaus",
-     "lv": "doomscrolling"
+     "lv": "doomscrolling",
+     "sv": "doomscrolling"
     }
    },
    {
@@ -1178,7 +1223,8 @@
      "nl": "eindeloze reels",
      "el": "ατελείωτα reels",
      "fi": "loputtomat reelsit",
-     "lv": "bezgalīgi reels"
+     "lv": "bezgalīgi reels",
+     "sv": "oändliga reels"
     }
    },
    {
@@ -1208,7 +1254,8 @@
      "nl": "gok-apps",
      "el": "εφαρμογές|στοιχημάτων",
      "fi": "vedonlyönti-|sovellukset",
-     "lv": "derību|aplikācijas"
+     "lv": "derību|aplikācijas",
+     "sv": "spelappar"
     }
    },
    {
@@ -1238,7 +1285,8 @@
      "nl": "jouw optie|(comment)",
      "el": "η επιλογή σου|(σχόλιο)",
      "fi": "sinun vaihtoehto|(kommentoi)",
-     "lv": "tavs variants|(komentē)"
+     "lv": "tavs variants|(komentē)",
+     "sv": "ditt alternativ|(kommentera)"
     }
    }
   ]

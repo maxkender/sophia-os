@@ -77,6 +77,7 @@ describe("bilanStickers", () => {
       total: 6,
       termines: 5,
       rejetes: 1,
+      promos: 0,
       contenus: 2,
       propres: 1,
       erreurs: 1,
@@ -120,5 +121,23 @@ describe("ordreAffichage", () => {
   it("filtres « pub » et « contenu »", () => {
     expect(ordreAffichage(liste, etats, "pub").map((s) => s.id)).toEqual(["b", "f"]);
     expect(ordreAffichage(liste, etats, "contenu").map((s) => s.id)).toEqual(["e"]);
+  });
+
+  it("11/12 : une seule slide promo hors couverture → importé, compté à part", () => {
+    const etat: EtatStickerTest = {
+      statut: "ok",
+      resultat: {
+        id: "p",
+        rejete: false,
+        promo: 3,
+        contenu: false,
+        slides: [
+          { position: 1, url: "u1", sticker: null, texte: "accroche" },
+          { position: 3, url: "u3", sticker: "pub", texte: "" },
+        ],
+      },
+    };
+    const b = bilanStickers([slideshow("p")], { p: etat });
+    expect([b.rejetes, b.promos, b.contenus, b.propres, b.slidesPub]).toEqual([0, 1, 0, 0, 1]);
   });
 });

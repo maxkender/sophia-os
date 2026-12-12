@@ -20,7 +20,14 @@
     "tr": "Seni test ettiğinde ne demeli.",
     "lv": "Ko teikt, kad viņa tevi pārbauda.",
     "cs": "Co říct, když tě testuje.",
-    "sk": "Čo povedať, keď ťa testuje."
+    "sk": "Čo povedať, keď ťa testuje.",
+    "pl": "Co powiedzieć, gdy cię testuje.",
+    "hr": "Što reći kad te testira.",
+    "lt": "Ką sakyti, kai ji tave tikrina.",
+    "fr": "Quoi dire quand elle te teste.",
+    "fi": "Mitä sanoa, kun hän testaa sinua.",
+    "bg": "Какво да кажеш, когато тя те тества.",
+    "sv": "Vad du ska säga när hon testar dig."
   },
   "legendes": {
     "en": "#datingadvice #adviceformen #flirting ",
@@ -36,7 +43,14 @@
     "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
     "lv": "#attiecības #padomivīriešiem #randiņi ",
     "cs": "#vztahy #radyprochlapy #randění ",
-    "sk": "#vztahy #radyprechlapov #randenie "
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "musique": {
     "titre": "M83 Solitude",
@@ -97,6 +111,27 @@
       },
       "sk": {
         "titre": "ČO POVEDAŤ,\nKEĎ ŤA\nTESTUJE."
+      },
+      "pl": {
+        "titre": "CO POWIEDZIEĆ,\nGDY CIĘ\nTESTUJE."
+      },
+      "hr": {
+        "titre": "ŠTO REĆI\nKAD TE\nTESTIRA."
+      },
+      "lt": {
+        "titre": "KĄ SAKYTI,\nKAI JI\nTAVE TIKRINA."
+      },
+      "fr": {
+        "titre": "QUOI DIRE\nQUAND ELLE\nTE TESTE."
+      },
+      "fi": {
+        "titre": "MITÄ SANOA,\nKUN HÄN\nTESTAA SINUA."
+      },
+      "bg": {
+        "titre": "КАКВО ДА КАЖЕШ,\nКОГАТО ТЯ\nТЕ ТЕСТВА."
+      },
+      "sv": {
+        "titre": "VAD DU SKA SÄGA\nNÄR HON\nTESTAR DIG."
       }
     },
     {
@@ -165,10 +200,10 @@
         ]
       },
       "de": {
-        "titre": "Wenn sie dich aufzieht.",
+        "titre": "Wenn sie dich neckt.",
         "paragraphes": [
-          "**Sie sagt:**\n„Du bist schon ein bisschen ein Nerd, oder?“",
-          "**Du sagst:**\n„Total. Und trotzdem bist du hier.“"
+          "**Sie sagt:**\n„Du bist ein bisschen ein Nerd, oder?“",
+          "**Du sagst:**\n„Voll und ganz. Und trotzdem bist du hier.“"
         ]
       },
       "tr": {
@@ -181,15 +216,15 @@
       "lv": {
         "titre": "Kad viņa tevi ķircina.",
         "paragraphes": [
-          "**Viņa saka:**\n„Tu esi mazliet nūģis, vai ne?”",
+          "**Viņa saka:**\n„Tu esi tāds nerds, vai ne?”",
           "**Tu saki:**\n„Pilnīgi. Un tomēr tu esi šeit.”"
         ]
       },
       "cs": {
-        "titre": "Když si z tebe dělá legraci.",
+        "titre": "Když tě dráždí.",
         "paragraphes": [
-          "**Ona řekne:**\n„Jsi tak trochu šprt, co?“",
-          "**Ty řekneš:**\n„Úplně. A stejně jsi tady.“"
+          "**Ona řekne:**\n„Jsi trochu šprt, co?“",
+          "**Ty řekneš:**\n„Naprosto. A přesto jsi tady.“"
         ]
       },
       "sk": {
@@ -197,6 +232,55 @@
         "paragraphes": [
           "**Ona povie:**\n„Si tak trochu bifľoš, nie?“",
           "**Ty povieš:**\n„Úplne. A aj tak si tu.“"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy cię droczy.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Jesteś trochę nerdem, co?”",
+          "**Ty mówisz:**\n„W pełni. A jednak tu jesteś.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad te zadirkuje.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Pomalo si štreber, je li?”",
+          "**Ti kažeš:**\n„Skroz. A ipak si ovdje.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji tave erzina.",
+        "paragraphes": [
+          "**Ji sako:**\n„Tu truputį išmanėlis, ar ne?”",
+          "**Tu sakai:**\n„Visiškai. Ir vis dėlto esi čia.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle te taquine.",
+        "paragraphes": [
+          "**Elle dit :**\n« Tu es un peu un intello, hein ? »",
+          "**Tu dis :**\n« Complètement. Et pourtant, te voilà. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän kiusoittelee sinua.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Olet vähän nörtti, vai?”",
+          "**Sinä sanot:**\n”Täysin. Ja silti olet tässä.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато те дразни.",
+        "paragraphes": [
+          "**Тя казва:**\n„Малко си ботаник, а?”",
+          "**Ти казваш:**\n„Напълно. И все пак си тук.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon retas.",
+        "paragraphes": [
+          "**Hon säger:**\n”Du är lite av en nörd, va?”",
+          "**Du säger:**\n”Helt och hållet. Och ändå är du här.”"
         ]
       }
     },
@@ -266,9 +350,9 @@
         ]
       },
       "de": {
-        "titre": "Wenn sie sich rar macht.",
+        "titre": "Wenn sie schwer zu kriegen spielt.",
         "paragraphes": [
-          "**Sie sagt:**\n„Ich hab diese Woche echt viel zu tun.“",
+          "**Sie sagt:**\n„Ich habe diese Woche echt viel zu tun.“",
           "**Du sagst:**\n„Dann nächste Woche. Donnerstag, 20 Uhr?“"
         ]
       },
@@ -280,17 +364,17 @@
         ]
       },
       "lv": {
-        "titre": "Kad viņa izliekas nepieejama.",
+        "titre": "Kad viņa spēlē nepieejamo.",
         "paragraphes": [
           "**Viņa saka:**\n„Šonedēļ esmu ļoti aizņemta.”",
-          "**Tu saki:**\n„Tad nākamnedēļ. Ceturtdien, astoņos?”"
+          "**Tu saki:**\n„Tad nākamnedēļ. Ceturtdien, 20:00?”"
         ]
       },
       "cs": {
-        "titre": "Když dělá nedostupnou.",
+        "titre": "Když hraje nedostupnou.",
         "paragraphes": [
-          "**Ona řekne:**\n„Tenhle týden mám hrozně moc práce.“",
-          "**Ty řekneš:**\n„Tak příští týden. Čtvrtek ve 20:00?“"
+          "**Ona řekne:**\n„Tenhle týden mám fakt moc práce.“",
+          "**Ty řekneš:**\n„Tak příští týden. Čtvrtek, 20:00?“"
         ]
       },
       "sk": {
@@ -298,6 +382,55 @@
         "paragraphes": [
           "**Ona povie:**\n„Tento týždeň mám strašne veľa práce.“",
           "**Ty povieš:**\n„Tak budúci týždeň. Štvrtok o 20:00?“"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy gra niedostępną.",
+        "paragraphes": [
+          "**Ona mówi:**\n„W tym tygodniu naprawdę nie mam czasu.”",
+          "**Ty mówisz:**\n„To w przyszłym. Czwartek, 20:00?”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad glumi nedostupnu.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ovaj tjedan sam stvarno zauzeta.”",
+          "**Ti kažeš:**\n„Onda sljedeći. Četvrtak, 20 sati?”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji žaidžia nepasiekiamą.",
+        "paragraphes": [
+          "**Ji sako:**\n„Šią savaitę tikrai užimta.”",
+          "**Tu sakai:**\n„Tada kitą. Ketvirtadienį, 20 val.?”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle fait la difficile.",
+        "paragraphes": [
+          "**Elle dit :**\n« Je suis vraiment occupée cette semaine. »",
+          "**Tu dis :**\n« Alors la semaine prochaine. Jeudi, 20 h ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän leikkii vaikeasti saatavaa.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Minulla on tällä viikolla kiire.”",
+          "**Sinä sanot:**\n”Sitten ensi viikolla. Torstaina kello 20?”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато се прави на недостъпна.",
+        "paragraphes": [
+          "**Тя казва:**\n„Тази седмица съм много заета.”",
+          "**Ти казваш:**\n„Тогава следващата. Четвъртък, 20 ч.?”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon spelar svårfångad.",
+        "paragraphes": [
+          "**Hon säger:**\n”Jag är jättebusy den här veckan.”",
+          "**Du säger:**\n”Då nästa vecka. Torsdag, klockan 20?”"
         ]
       }
     },
@@ -397,8 +530,8 @@
       "de": {
         "titre": "Sprich über Kunst.",
         "avant": [
-          "**Sie sagt:** „Und, was machst du so gern?“",
-          "**Du sagst:** „Such dir ein Gemälde aus. Ich erzähl dir seine Geschichte.“"
+          "**Sie sagt:** „Und, worauf stehst du so?“",
+          "**Du sagst:** „Such dir ein Gemälde aus.\nIch erzähle dir seine Geschichte.“"
         ],
         "apres": [
           "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
@@ -415,20 +548,20 @@
         ]
       },
       "lv": {
-        "titre": "Proti runāt par mākslu.",
+        "titre": "Prast runāt par mākslu.",
         "avant": [
-          "**Viņa saka:** „Un kas tev patīk?”",
-          "**Tu saki:** „Izvēlies jebkuru gleznu. Izstāstīšu tās stāstu.”"
+          "**Viņa saka:** „Nu, kas tev patīk?”",
+          "**Tu saki:** „Izvēlies jebkuru gleznu.\nEs pastāstīšu tās stāstu.”"
         ],
         "apres": [
           "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
         ]
       },
       "cs": {
-        "titre": "Uměj mluvit o umění.",
+        "titre": "Umět mluvit o umění.",
         "avant": [
-          "**Ona řekne:** „A co tě baví?“",
-          "**Ty řekneš:** „Vyber si jakýkoli obraz. Povím ti jeho příběh.“"
+          "**Ona řekne:** „Tak co tě baví?“",
+          "**Ty řekneš:** „Vyber si jakýkoli obraz.\nŘeknu ti jeho příběh.“"
         ],
         "apres": [
           "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
@@ -442,6 +575,76 @@
         ],
         "apres": [
           "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "pl": {
+        "titre": "Umieć mówić o sztuce.",
+        "avant": [
+          "**Ona mówi:** „To co cię kręci?”",
+          "**Ty mówisz:** „Wybierz dowolny obraz.\nOpowiem ci jego historię.”"
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Znati pričati o umjetnosti.",
+        "avant": [
+          "**Ona kaže:** „Pa što voliš?”",
+          "**Ti kažeš:** „Odaberi bilo koju sliku.\nIspričat ću ti njezinu priču.”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Mokėti kalbėti apie meną.",
+        "avant": [
+          "**Ji sako:** „Tai kas tau patinka?”",
+          "**Tu sakai:** „Pasirink bet kurį paveikslą.\nPapasakosiu jo istoriją.”"
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Savoir parler d'art.",
+        "avant": [
+          "**Elle dit :** « Alors, tu aimes quoi ? »",
+          "**Tu dis :** « Choisis n'importe quel tableau.\nJe te raconte son histoire. »"
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Osaa puhua taiteesta.",
+        "avant": [
+          "**Hän sanoo:** ”Mistä sinä pidät?”",
+          "**Sinä sanot:** ”Valitse mikä tahansa maalaus.\nKerron sen tarinan.”"
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Умей да говориш за изкуство.",
+        "avant": [
+          "**Тя казва:** „И какво те интересува?”",
+          "**Ти казваш:** „Избери коя да е картина.\nЩе ти разкажа историята ѝ.”"
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Kunna prata om konst.",
+        "avant": [
+          "**Hon säger:** ”Så vad gillar du?”",
+          "**Du säger:** ”Välj vilken målning som helst.\nJag berättar dess historia.”"
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
         ]
       }
     },
@@ -513,7 +716,7 @@
       "de": {
         "titre": "Wenn sie dich arrogant nennt.",
         "paragraphes": [
-          "**Sie sagt:**\n„Du bist ganz schön von dir überzeugt.“",
+          "**Sie sagt:**\n„Du bist ziemlich von dir überzeugt.“",
           "**Du sagst:**\n„Selbstbewusst. Entscheide beim Abendessen.“"
         ]
       },
@@ -525,17 +728,17 @@
         ]
       },
       "lv": {
-        "titre": "Kad viņa saka, ka esi iedomīgs.",
+        "titre": "Kad viņa sauc tevi par augstprātīgu.",
         "paragraphes": [
-          "**Viņa saka:**\n„Tu esi diezgan iedomīgs.”",
-          "**Tu saki:**\n„Pārliecināts. Izlemsi vakariņās.”"
+          "**Viņa saka:**\n„Tu esi mazliet iedomīgs.”",
+          "**Tu saki:**\n„Pārliecināts. Izlem pie vakariņām.”"
         ]
       },
       "cs": {
-        "titre": "Když ti řekne, že jsi arogantní.",
+        "titre": "Když tě nazve arogantním.",
         "paragraphes": [
           "**Ona řekne:**\n„Jsi trochu namyšlený.“",
-          "**Ty řekneš:**\n„Sebevědomý. Rozhodneš u večeře.“"
+          "**Ty řekneš:**\n„Sebevědomý. Rozhodni se u večeře.“"
         ]
       },
       "sk": {
@@ -543,6 +746,55 @@
         "paragraphes": [
           "**Ona povie:**\n„Si trochu namyslený.“",
           "**Ty povieš:**\n„Sebavedomý. Rozhodneš pri večeri.“"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy nazywa cię aroganckim.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Jesteś trochę zadufany w sobie.”",
+          "**Ty mówisz:**\n„Pewny siebie. Oceń przy kolacji.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad te nazove arogantnim.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Malo si pun sebe.”",
+          "**Ti kažeš:**\n„Samouvjeren. Odluči uz večeru.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji vadina tave įžūliu.",
+        "paragraphes": [
+          "**Ji sako:**\n„Tu truputį pasitikintis savimi.”",
+          "**Tu sakai:**\n„Pasitikintis. Nuspręsk per vakarienę.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle te trouve arrogant.",
+        "paragraphes": [
+          "**Elle dit :**\n« Tu es un peu sûr de toi. »",
+          "**Tu dis :**\n« Confiant. Tu décideras au dîner. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän sanoo sinua ylimieliseksi.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Olet vähän täynnä itseäsi.”",
+          "**Sinä sanot:**\n”Itsevarma. Päätä illallisella.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато те нарече арогантен.",
+        "paragraphes": [
+          "**Тя казва:**\n„Малко си самовлюбен.”",
+          "**Ти казваш:**\n„Уверен. Реши на вечеря.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon kallar dig arrogant.",
+        "paragraphes": [
+          "**Hon säger:**\n”Du är lite kaxig.”",
+          "**Du säger:**\n”Självsäker. Bestäm över middagen.”"
         ]
       }
     },
@@ -615,7 +867,7 @@
         "titre": "Wenn sie deine Geduld testet.",
         "paragraphes": [
           "**Sie sagt:**\n„Rate mal.“",
-          "**Du sagst:**\n„Nein. Sag's mir persönlich.“"
+          "**Du sagst:**\n„Nein. Sag es mir persönlich.“"
         ]
       },
       "tr": {
@@ -644,6 +896,55 @@
         "paragraphes": [
           "**Ona povie:**\n„Hádaj.“",
           "**Ty povieš:**\n„Nie. Povedz mi to osobne.“"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy testuje twoją cierpliwość.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Zgadnij.”",
+          "**Ty mówisz:**\n„Nie. Powiedz mi osobiście.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad testira tvoje strpljenje.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Pogodi.”",
+          "**Ti kažeš:**\n„Ne. Reci mi uživo.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji tikrina tavo kantrybę.",
+        "paragraphes": [
+          "**Ji sako:**\n„Atspėk.”",
+          "**Tu sakai:**\n„Ne. Pasakyk man gyvai.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle teste ta patience.",
+        "paragraphes": [
+          "**Elle dit :**\n« Devine. »",
+          "**Tu dis :**\n« Non. Dis-le-moi en face. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän testaa kärsivällisyyttäsi.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Arvaa.”",
+          "**Sinä sanot:**\n”Ei. Kerro kasvotusten.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато проверява търпението ти.",
+        "paragraphes": [
+          "**Тя казва:**\n„Познай.”",
+          "**Ти казваш:**\n„Не. Кажи ми лично.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon testar ditt tålamod.",
+        "paragraphes": [
+          "**Hon säger:**\n”Gissa.”",
+          "**Du säger:**\n”Nej. Säg det till mig personligen.”"
         ]
       }
     },
@@ -715,7 +1016,7 @@
       "de": {
         "titre": "Die Regel hinter allem",
         "paragraphes": [
-          "Sie will nicht gewinnen. Sie prüft, ob du ruhig bleibst.",
+          "Sie will nicht gewinnen.\nSie prüft, ob du ruhig bleibst.",
           "**Ein Junge reagiert.**\n**Ein Mann lächelt und führt.**"
         ]
       },
@@ -729,15 +1030,15 @@
       "lv": {
         "titre": "Noteikums aiz visa",
         "paragraphes": [
-          "Viņa necenšas uzvarēt. Viņa pārbauda, vai tu paliec mierīgs.",
-          "**Puika reaģē.**\n**Vīrietis smaida un vada.**"
+          "Viņa necenšas uzvarēt.\nViņa pārbauda, vai tu paliksi mierīgs.",
+          "**Zēns reaģē.**\n**Vīrs pasmaida un vada.**"
         ]
       },
       "cs": {
         "titre": "Pravidlo za tím vším",
         "paragraphes": [
-          "Nesnaží se vyhrát. Zkouší, jestli zůstaneš v klidu.",
-          "**Kluk reaguje.**\n**Chlap se usměje a vede.**"
+          "Nesnaží se vyhrát.\nZkouší, jestli zůstaneš klidný.",
+          "**Kluk reaguje.**\n**Muž se usměje a vede.**"
         ]
       },
       "sk": {
@@ -745,6 +1046,55 @@
         "paragraphes": [
           "Nesnaží sa vyhrať. Skúša, či ostaneš pokojný.",
           "**Chlapec reaguje.**\n**Muž sa usmeje a vedie.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Ona nie chce wygrać.\nSprawdza, czy zachowasz spokój.",
+          "**Chłopiec reaguje.**\n**Mężczyzna uśmiecha się i prowadzi.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne želi pobijediti.\nProvjerava ostaješ li miran.",
+          "**Dječak reagira.**\n**Muškarac se nasmiješi i vodi.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Ji nesistengia laimėti.\nJi tikrina, ar išlieki ramus.",
+          "**Berniukas reaguoja.**\n**Vyras nusišypso ir veda.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Elle ne cherche pas à gagner.\nElle vérifie que tu restes calme.",
+          "**Un garçon réagit.**\n**Un homme sourit et mène.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Hän ei yritä voittaa.\nHän tarkistaa, pysytkö rauhallisena.",
+          "**Poika reagoi.**\n**Mies hymyilee ja johtaa.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Тя не се опитва да победи.\nПроверява дали оставаш спокоен.",
+          "**Момчето реагира.**\n**Мъжът се усмихва и води.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Hon försöker inte vinna.\nHon kollar om du håller dig lugn.",
+          "**En pojke reagerar.**\n**En man ler och leder.**"
         ]
       }
     },
@@ -818,6 +1168,41 @@
         "gras": "Sleduj ma,",
         "milieu": " nech ti neujde",
         "suite": "ďalšia časť."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

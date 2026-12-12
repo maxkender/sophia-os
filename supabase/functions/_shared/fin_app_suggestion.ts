@@ -7,6 +7,9 @@
  * regarde les slides et propose ; l'écran À cocher pré-sélectionne la proposition, Max valide tout d'un coup.
  * Rien n'est coché ici.
  *
+ * 11/12 : la vision propose aussi « remplacer la slide pub » (1084) quand la pub est au milieu du diaporama, et
+ * « ne pas importer » quand deux slides font une pub.
+ *
  * Le cron `fin-app-suggestions` (chaque minute, tant qu'il en reste) appelle import-contenu
  * `{ finAppSuggerer: true }` → traiterSuggestionsFin : prendre 3 posts (bail de 10 min, 3 essais au plus),
  * les regarder en parallèle, noter chaque suggestion (contenu_fin_suggerer) ou l'échec.
@@ -21,8 +24,8 @@ import { chargerPrompt, messageErreur } from "./supabase.ts";
 
 type Supabase = ReturnType<typeof import("./supabase.ts").serviceClient>;
 
-export type ChoixFin = "remplacer" | "ajouter" | "rien" | "ecarter";
-export const CHOIX_FIN: readonly ChoixFin[] = ["remplacer", "ajouter", "rien", "ecarter"];
+export type ChoixFin = "remplacer" | "remplacer_pub" | "ajouter" | "rien" | "ecarter";
+export const CHOIX_FIN: readonly ChoixFin[] = ["remplacer", "remplacer_pub", "ajouter", "rien", "ecarter"];
 
 export interface PostASuggerer {
   id: string;
@@ -48,14 +51,15 @@ export const PROMPT_SUGGESTION_FIN = `Tu regardes les slides d'un diaporama TikT
 
 Choisis UN traitement pour ce diaporama :
 - "remplacer" : la DERNIÈRE slide fait la pub d'une application, d'un produit, d'une marque ou d'un compte (capture d'écran d'une appli, notification, conversation ou avis qui recommande une appli, code promo, « link in bio », « search … on the App Store », logo d'appli, « my fav app to… ») ou n'est qu'un appel à s'abonner ou à commenter, sans contenu. On la retire et la slide de {application} prend sa place.
+- "remplacer_pub" : c'est une slide AVANT la dernière (jamais la slide 1) qui fait la pub d'une application, de la même façon (le compte glisse sa promo au milieu du diaporama, parfois juste un écran de téléphone avec un numéro). La slide de {application} prend sa place, au même endroit, et la dernière slide reste.
 - "ajouter" : la dernière slide est du vrai contenu du diaporama (un plat, une recette, une liste, une astuce, une photo du thème), même si une marque de produit y apparaît comme ingrédient. On garde tout et on ajoute la slide de {application} à la fin.
-- "ecarter" : le SUJET du diaporama ne colle ni au label ni à l'application (pour une appli de nutrition : maquillage, cheveux, ongles, parfum, mode, animaux, voyages, loisirs, célébrités, décoration, routines sans rapport avec ce qu'on mange, recettes de cafés glacés ou de boissons sucrées). On ne l'importe pas. Dans le doute sur le sujet, n'écarte pas.
+- "ecarter" : DEUX slides ou plus font la pub d'applications (une liste d'applis, ou une promo au milieu ET une à la fin), ou le SUJET du diaporama ne colle ni au label ni à l'application (pour une appli de nutrition : maquillage, cheveux, ongles, parfum, mode, animaux, voyages, loisirs, célébrités, décoration, routines sans rapport avec ce qu'on mange, recettes de cafés glacés ou de boissons sucrées). On ne l'importe pas. Dans le doute sur le sujet, n'écarte pas.
 - "rien" : rare. Le diaporama finit déjà sur une slide qu'on ne doit pas toucher et après laquelle une slide de plus n'aurait pas sa place.
 
-Regarde surtout la dernière slide : une pub y est souvent discrète (petite capture d'appli au milieu d'une photo, texte « link in bio » en bas).`;
+Regarde surtout la dernière slide : une pub y est souvent discrète (petite capture d'appli au milieu d'une photo, texte « link in bio » en bas). Regarde aussi celles du milieu : une capture d'appli ou un écran de téléphone y est une pub.`;
 
 const FORMAT_REPONSE = `Réponds UNIQUEMENT par un objet JSON, sans texte autour :
-{"choix": "remplacer" | "ajouter" | "rien" | "ecarter", "raison": "une phrase courte en français : ce que montre la dernière slide, ou pourquoi le sujet ne colle pas"}`;
+{"choix": "remplacer" | "remplacer_pub" | "ajouter" | "rien" | "ecarter", "raison": "une phrase courte en français : ce que montre la slide de pub (son numéro) ou la dernière slide, ou pourquoi le sujet ne colle pas"}`;
 
 /** La consigne complète : la consigne (réglable) remplie, la légende du post, puis le format (fixe). */
 export function promptSuggestionFin(
@@ -96,7 +100,7 @@ export function lireSuggestionFin(reponse: string): SuggestionFin | null {
   if (!objet || typeof objet !== "object") return null;
   const brut = (objet as Record<string, unknown>).choix;
   if (typeof brut !== "string") return null;
-  const choix = sansAccents(brut).trim().toLowerCase() as ChoixFin;
+  const choix = sansAccents(brut).trim().toLowerCase().replace(/[\s-]+/g, "_") as ChoixFin;
   if (!CHOIX_FIN.includes(choix)) return null;
   const raison = String((objet as Record<string, unknown>).raison ?? "").replace(/\s+/g, " ").trim().slice(0, 280);
   return { choix, raison };

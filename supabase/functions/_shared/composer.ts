@@ -6,6 +6,7 @@ import {
 import { positionConcurrent } from "./concurrents.ts";
 import { integrateSophia, translateSlideshow } from "./gemini.ts";
 import { hashtagsPour } from "./hashtags_langue.ts";
+import { estImageFinie } from "./image_finie.ts";
 import { chargerBlocCorrectionsNatives, promptAvecRetoursApplication } from "./corrections_natives.ts";
 import { regleLocalisationScolaire } from "./localisation_scolaire.ts";
 import { lireTout } from "./lots.ts";
@@ -423,10 +424,13 @@ async function garantirVisuelsPropres(supabase: Supabase, compte: any, postId: s
   );
 
   // À remplacer : image hors `propre/` OU signalée par l'audit (texte encore
-  // présent malgré son rangement en propre).
-  const aRemplacer = slides.filter(
-    (s) => !chemin.get(s.media_id)?.startsWith("propre/") || sales.has(s.media_id),
-  );
+  // présent malgré son rangement en propre). Une image finie (pod livré, slide
+  // de fin d'appli) garde son texte : on n'y touche pas.
+  const aRemplacer = slides.filter((s) => {
+    const path = chemin.get(s.media_id);
+    if (estImageFinie(path)) return false;
+    return !path?.startsWith("propre/") || sales.has(s.media_id);
+  });
   if (aRemplacer.length === 0) return;
 
   const dejaSurPost = new Set(slides.map((s) => s.media_id).filter(Boolean));

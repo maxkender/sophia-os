@@ -1,0 +1,326 @@
+{
+ "id": "as-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+  "vues": 43300,
+  "publie_le": "2026-06-04",
+  "accroche": "Rabbit Holes Worth Falling Down"
+ },
+ "titre": {
+  "en": "Rabbit Holes Worth Falling Down",
+  "hu": "Nyúlüregek, amelyekbe tényleg érdemes beleesni",
+  "sr": "Zečje rupe u koje vredi upasti",
+  "it": "Rabbit hole in cui vale la pena cadere",
+  "pt-BR": "Tocas de coelho onde vale a pena cair",
+  "el": "Λαγούμια στα οποία αξίζει να πέσεις μέσα",
+  "ro": "Vizuini în care merită să cazi cu totul"
+ },
+ "legendes": {
+  "en": "Worth it for curious people #darkacademia #learning #rabbithole #interestingfacts #selfimprovement",
+  "hu": "Megéri, ha kíváncsi vagy #darkacademia #tanulás #érdekességek #önfejlesztés",
+  "sr": "Vredi za radoznale ljude #darkacademia #učenje #zanimljivosti #samorazvoj",
+  "it": "Ne vale la pena per le persone curiose #darkacademia #imparare #curiosità #crescitapersonale",
+  "pt-BR": "Vale a pena para gente curiosa #darkacademia #aprender #curiosidades #autodesenvolvimento",
+  "el": "Αξίζει για τους περίεργους #darkacademia #μάθηση #γνώσεις #αυτοβελτίωση",
+  "ro": "Merită pentru oamenii curioși #darkacademia #învățare #curiozități #dezvoltarepersonală"
+ },
+ "musique": {
+  "titre": "Lost Sanctuary",
+  "url": "https://www.tiktok.com/music/lost-sanctuary-6802795292878964737"
+ },
+ "notes": "Remake de « Rabbit Holes Worth Falling Down » (43,3 k vues), 6 slides : sa couverture (librairie, titre blanc en Instrument Serif, « Falling » en italique blanc), puis 5 sujets sur son papier crème, dans son gabarit « papier » : titre en Instrument Serif gris (69,5 px), texte en Inter Display (37,8 px, interligne 44 px), bloc centré vers 724 px. La slide d’appli s’ajoute en 4e, sur le papier crème de la slide 2 de « 4 habits of self-taught polymaths » (tout son texte effacé), SANS LOGO : Sophia « Learning a Little Every Day », Artura « The Story Behind a Painting ».",
+ "images": {
+  "images/source/7647367110292802847/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 1
+  },
+  "images/source/7647367110292802847/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 2
+  },
+  "images/source/7647367110292802847/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 3
+  },
+  "images/source/7647367110292802847/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 4
+  },
+  "images/source/7647367110292802847/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 5
+  },
+  "images/source/7647367110292802847/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 6
+  },
+  "images/source/7686265910813838623/2.jpg": {
+   "source": "sa slide (papier crème de son post « 4 habits of self-taught polymaths », 15,2 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7647367110292802847/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      312,
+      322,
+      462,
+      792
+     ]
+    ],
+    "seuil": 90,
+    "dilate": 6,
+    "local": true
+   },
+   "bloc": {
+    "x": 333,
+    "y": 340,
+    "largeur": 700,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(248,243,236)",
+    "couleurTitre": "rgb(248,243,236)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## Rabbit\nHoles\nWorth\n*Falling*\nDown",
+   "hu": "## Nyúlüregek,\namelyekbe\ntényleg\n*érdemes*\nbeleesni",
+   "sr": "## Zečje\nrupe\nu koje\n*vredi*\nupasti",
+   "it": "## Rabbit\nhole\nin cui vale\nla pena\n*cadere*",
+   "pt-BR": "## Tocas de\ncoelho\nonde vale\na pena\n*cair*",
+   "el": "## Λαγούμια\nστα οποία\n*αξίζει*\nνα πέσεις\nμέσα",
+   "ro": "## Vizuini\nîn care\n*merită*\nsă cazi\ncu totul",
+   "fond": "images/fond/7647367110292802847/1.jpg"
+  },
+  {
+   "image": "images/source/7647367110292802847/2.jpg",
+   "efface": [
+    [
+     190,
+     520,
+     700,
+     400
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 582,
+    "bas": 866,
+    "largeur": 672,
+    "taille": 37.8,
+    "tailleTitre": 69.5,
+    "pas": 1.164,
+    "pasTitre": 1.324,
+    "para": 57,
+    "ancre": "centre",
+    "couleur": "rgb(76,76,74)",
+    "couleurTitre": "rgb(56,56,55)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Dunbar Number\n\nWhy humans seem to have a hard limit on meaningful relationships. It might explain everything from friend groups to social media.",
+   "hu": "## A Dunbar-szám\n\nMiért tűnik úgy, hogy az embernek szigorú határa van a valódi kapcsolatok számában. Talán ez magyaráz meg mindent a baráti társaságoktól a közösségi médiáig.",
+   "sr": "## Dunbarov broj\n\nZašto ljudi kao da imaju čvrstu granicu kada su u pitanju bliski odnosi. To bi moglo da objasni sve, od društva prijatelja do društvenih mreža.",
+   "it": "## Il numero di Dunbar\n\nPerché gli esseri umani sembrano avere un limite preciso alle relazioni significative. Potrebbe spiegare tutto, dai gruppi di amici ai social.",
+   "pt-BR": "## O número de Dunbar\n\nPor que os humanos parecem ter um limite rígido de relações significativas. Isso pode explicar tudo, dos grupos de amigos às redes sociais.",
+   "el": "## Ο αριθμός του Ντάνμπαρ\n\nΓιατί οι άνθρωποι φαίνεται να έχουν ένα σαφές όριο στις ουσιαστικές σχέσεις. Ίσως εξηγεί τα πάντα, από τις παρέες μέχρι τα social media.",
+   "ro": "## Numărul lui Dunbar\n\nDe ce oamenii par să aibă o limită fixă de relații cu adevărat apropiate. Ar putea explica totul, de la grupurile de prieteni la rețelele sociale."
+  },
+  {
+   "image": "images/source/7647367110292802847/3.jpg",
+   "efface": [
+    [
+     190,
+     500,
+     700,
+     450
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 538,
+    "bas": 910,
+    "largeur": 672,
+    "taille": 37.8,
+    "tailleTitre": 69.5,
+    "pas": 1.164,
+    "pasTitre": 1.324,
+    "para": 57,
+    "ancre": "centre",
+    "couleur": "rgb(76,76,74)",
+    "couleurTitre": "rgb(56,56,55)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Repugnant Conclusion\n\nA famous philosophical argument suggests that a world with billions of barely happy people might be \"better\" than a world with fewer very happy people. It sounds absurd until you try to refute it.",
+   "hu": "## A visszataszító következtetés\n\nEgy híres filozófiai érv szerint egy világ, amelyben milliárdnyi alig boldog ember él, „jobb” lehet, mint egy világ kevesebb, nagyon boldog emberrel. Abszurdnak hangzik, amíg meg nem próbálod cáfolni.",
+   "sr": "## Odbojni zaključak\n\nPoznati filozofski argument tvrdi da bi svet sa milijardama jedva srećnih ljudi mogao da bude „bolji” od sveta sa manje veoma srećnih ljudi. Zvuči apsurdno dok ne pokušaš da ga opovrgneš.",
+   "it": "## La conclusione ripugnante\n\nUn famoso argomento filosofico sostiene che un mondo con miliardi di persone appena felici potrebbe essere “migliore” di un mondo con meno persone molto felici. Sembra assurdo finché non provi a confutarlo.",
+   "pt-BR": "## A conclusão repugnante\n\nUm famoso argumento filosófico sugere que um mundo com bilhões de pessoas pouco felizes poderia ser “melhor” do que um mundo com menos pessoas muito felizes. Parece absurdo até você tentar refutá-lo.",
+   "el": "## Το αποκρουστικό συμπέρασμα\n\nΈνα διάσημο φιλοσοφικό επιχείρημα υποστηρίζει ότι ένας κόσμος με δισεκατομμύρια μόλις ευτυχισμένους ανθρώπους μπορεί να είναι «καλύτερος» από έναν κόσμο με λιγότερους, πολύ ευτυχισμένους ανθρώπους. Ακούγεται παράλογο μέχρι να προσπαθήσεις να το αντικρούσεις.",
+   "ro": "## Concluzia respingătoare\n\nUn argument filosofic celebru susține că o lume cu miliarde de oameni abia fericiți ar putea fi „mai bună” decât o lume cu mai puțini oameni foarte fericiți. Sună absurd până încerci să-l combați."
+  },
+  {
+   "image": "images/source/7686265910813838623/2.jpg",
+   "efface": [
+    [
+     190,
+     500,
+     700,
+     470
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 560,
+    "bas": 888,
+    "largeur": 672,
+    "taille": 37.8,
+    "tailleTitre": 69.5,
+    "pas": 1.164,
+    "pasTitre": 1.324,
+    "para": 57,
+    "ancre": "centre",
+    "couleur": "rgb(76,76,74)",
+    "couleurTitre": "rgb(56,56,55)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## The Story Behind a Painting\n\nEvery masterpiece hides a story you can’t see at first glance. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Egy festmény története\n\nMinden remekmű mögött van egy történet, amit első ránézésre nem látsz. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Priča iza slike\n\nSvako remek-delo krije priču koju ne vidiš na prvi pogled. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## La storia dietro un dipinto\n\nOgni capolavoro nasconde una storia che non vedi al primo sguardo. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## A história por trás de um quadro\n\nToda obra-prima esconde uma história que você não vê à primeira vista. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Η ιστορία πίσω από έναν πίνακα\n\nΚάθε αριστούργημα κρύβει μια ιστορία που δεν βλέπεις με την πρώτη ματιά. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Povestea din spatele unui tablou\n\nFiecare capodoperă ascunde o poveste pe care nu o vezi de la prima privire. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## Learning a Little Every Day\n\nA new subject every day, even a small one. i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Minden nap egy kis tanulás\n\nMinden nap egy új téma, akár egy kicsi is. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Malo učenja svaki dan\n\nSvaki dan nova tema, makar i mala. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Imparare un po’ ogni giorno\n\nUn argomento nuovo ogni giorno, anche piccolo. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Aprender um pouco todo dia\n\nUm assunto novo todo dia, mesmo que pequeno. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Λίγη μάθηση κάθε μέρα\n\nΈνα νέο θέμα κάθε μέρα, έστω και μικρό. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Puțină învățare în fiecare zi\n\nUn subiect nou în fiecare zi, chiar și mic. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7647367110292802847/4.jpg",
+   "efface": [
+    [
+     190,
+     520,
+     700,
+     400
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 583,
+    "bas": 866,
+    "largeur": 672,
+    "taille": 37.8,
+    "tailleTitre": 69.5,
+    "pas": 1.164,
+    "pasTitre": 1.324,
+    "para": 57,
+    "ancre": "centre",
+    "couleur": "rgb(76,76,74)",
+    "couleurTitre": "rgb(56,56,55)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## Hyperobjects\n\nObjects so vast that no one can fully perceive them. Once you understand the concept, you’ll start seeing them everywhere.",
+   "hu": "## Hiperobjektumok\n\nOlyan hatalmas dolgok, hogy senki sem tudja őket teljesen átlátni. Ha egyszer megérted a fogalmat, mindenhol látni fogod őket.",
+   "sr": "## Hiperobjekti\n\nObjekti toliko ogromni da niko ne može u potpunosti da ih sagleda. Kad jednom shvatiš pojam, počećeš da ih vidiš svuda.",
+   "it": "## Iperoggetti\n\nOggetti così vasti che nessuno può percepirli del tutto. Una volta capito il concetto, inizierai a vederli ovunque.",
+   "pt-BR": "## Hiperobjetos\n\nObjetos tão vastos que ninguém consegue percebê-los por inteiro. Depois que você entende o conceito, começa a vê-los em todo lugar.",
+   "el": "## Υπεραντικείμενα\n\nΑντικείμενα τόσο τεράστια που κανείς δεν μπορεί να τα αντιληφθεί ολόκληρα. Μόλις καταλάβεις την έννοια, θα αρχίσεις να τα βλέπεις παντού.",
+   "ro": "## Hiperobiectele\n\nObiecte atât de vaste încât nimeni nu le poate percepe pe deplin. Odată ce înțelegi conceptul, începi să le vezi peste tot."
+  },
+  {
+   "image": "images/source/7647367110292802847/5.jpg",
+   "efface": [
+    [
+     190,
+     520,
+     700,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 559,
+    "bas": 888,
+    "largeur": 672,
+    "taille": 37.8,
+    "tailleTitre": 69.5,
+    "pas": 1.164,
+    "pasTitre": 1.324,
+    "para": 57,
+    "ancre": "centre",
+    "couleur": "rgb(76,76,74)",
+    "couleurTitre": "rgb(56,56,55)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Invention of Childhood\n\nFor much of history, childhood wasn’t viewed as a distinct phase of life. The idea that children should be treated differently from adults is surprisingly modern.",
+   "hu": "## A gyermekkor feltalálása\n\nA történelem nagy részében a gyermekkort nem tekintették az élet külön szakaszának. Az az elképzelés, hogy a gyerekekkel másként kell bánni, mint a felnőttekkel, meglepően modern.",
+   "sr": "## Izum detinjstva\n\nKroz veći deo istorije detinjstvo se nije smatralo posebnom fazom života. Ideja da se prema deci treba ponašati drugačije nego prema odraslima iznenađujuće je moderna.",
+   "it": "## L’invenzione dell’infanzia\n\nPer gran parte della storia, l’infanzia non era considerata una fase distinta della vita. L’idea che i bambini vadano trattati in modo diverso dagli adulti è sorprendentemente moderna.",
+   "pt-BR": "## A invenção da infância\n\nDurante boa parte da história, a infância não era vista como uma fase distinta da vida. A ideia de que crianças devem ser tratadas de forma diferente dos adultos é surpreendentemente moderna.",
+   "el": "## Η επινόηση της παιδικής ηλικίας\n\nΓια μεγάλο μέρος της ιστορίας, η παιδική ηλικία δεν θεωρούνταν ξεχωριστή φάση της ζωής. Η ιδέα ότι τα παιδιά πρέπει να αντιμετωπίζονται διαφορετικά από τους ενήλικες είναι εκπληκτικά σύγχρονη.",
+   "ro": "## Inventarea copilăriei\n\nPentru o mare parte din istorie, copilăria nu era văzută ca o etapă distinctă a vieții. Ideea că copiii trebuie tratați altfel decât adulții este surprinzător de modernă."
+  },
+  {
+   "image": "images/source/7647367110292802847/6.jpg",
+   "efface": [
+    [
+     190,
+     500,
+     700,
+     450
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 536,
+    "bas": 911,
+    "largeur": 672,
+    "taille": 37.8,
+    "tailleTitre": 69.5,
+    "pas": 1.164,
+    "pasTitre": 1.324,
+    "para": 57,
+    "ancre": "centre",
+    "couleur": "rgb(76,76,74)",
+    "couleurTitre": "rgb(56,56,55)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The History of Future Predictions\n\nWhat people from the past thought our world would look like. Their mistakes reveal something fascinating about human nature.",
+   "hu": "## A jövőjóslatok története\n\nMilyennek képzelték a múlt emberei a mi világunkat. A tévedéseik valami lenyűgözőt árulnak el az emberi természetről.",
+   "sr": "## Istorija predviđanja budućnosti\n\nKako su ljudi iz prošlosti zamišljali naš svet. Njihove greške otkrivaju nešto fascinantno o ljudskoj prirodi.",
+   "it": "## La storia delle previsioni sul futuro\n\nCome le persone del passato immaginavano il nostro mondo. I loro errori rivelano qualcosa di affascinante sulla natura umana.",
+   "pt-BR": "## A história das previsões do futuro\n\nComo as pessoas do passado imaginavam o nosso mundo. Os erros delas revelam algo fascinante sobre a natureza humana.",
+   "el": "## Η ιστορία των προβλέψεων για το μέλλον\n\nΠώς φαντάζονταν οι άνθρωποι του παρελθόντος τον δικό μας κόσμο. Τα λάθη τους αποκαλύπτουν κάτι συναρπαστικό για την ανθρώπινη φύση.",
+   "ro": "## Istoria predicțiilor despre viitor\n\nCum își imaginau oamenii din trecut lumea noastră. Greșelile lor dezvăluie ceva fascinant despre natura umană."
+  }
+ ]
+}

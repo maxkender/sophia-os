@@ -231,7 +231,7 @@ async function couvertureListe(ctx: Ctx, c: CouvertureListe) {
 }
 
 /** « difficulty: » dans la langue du deck. */
-const DIFFICULTE: Record<string, string> = { en: "difficulty", de: "schwierigkeit", it: "difficoltà", "pt-BR": "dificuldade", tr: "zorluk", sv: "svårighet", nl: "moeilijkheid", hu: "nehézség", sr: "težina", ro: "dificultate", lv: "grūtība", sk: "náročnosť", cs: "obtížnost", pl: "trudność", bg: "трудност", lt: "sudėtingumas", el: "δυσκολία", hr: "težina", fr: "difficulté", fi: "vaikeus" };
+const DIFFICULTE: Record<string, string> = { en: "difficulty", de: "schwierigkeit", it: "difficoltà", "pt-BR": "dificuldade", tr: "zorluk", sv: "svårighet", nl: "moeilijkheid", hu: "nehézség", sr: "težina", ro: "dificultate", lv: "grūtība", sk: "náročnosť", cs: "obtížnost", pl: "trudność", bg: "трудност", lt: "sudėtingumas", el: "δυσκολία", hr: "težina", fr: "difficulté", fi: "vaikeus", "es-419": "dificultad" };
 
 /**
  * L'écran de Sophia dans la langue du deck : `assets/sophia/<langue>/telephone-<écran>.jpg`

@@ -22,6 +22,7 @@
 //     retour à la ligne ;
 //   - « **…** » : en gras (ses titres, ses mots appuyés) ;
 //   - « ## » au début d'un paragraphe : à la taille de ses titres ;
+//   - « == » au début d'un paragraphe : surligné à son marqueur jaune ;
 //   - aligné à gauche à son `x`, coupé à sa `largeur`, sa première ligne en
 //     haut à son `y` (`ancre: "haut"`) ou le bloc centré sur le sien
 //     (`ancre: "centre"`, autour de `y` à `bas`) ; trop long, il se réduit
@@ -56,6 +57,8 @@ export type Bloc = {
   taille: number;
   /** Taille de ses titres (« ## »). */
   tailleTitre?: number;
+  /** La couleur de son marqueur (« == », multipliée sur le papier). */
+  surligne?: string;
   /** Interligne (multiple de la taille). */
   pas: number;
   /** Interligne de ses titres (« ## » sur deux lignes : un peu plus aéré). */
@@ -415,7 +418,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; surligne?: boolean };
 
 const fonte = (gras: boolean, taille: number) => `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
 
@@ -447,7 +450,10 @@ function largeurMots(ctx: Ctx, ms: Mot[], taille: number): number {
 function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): Ligne[] {
   const lignes: Ligne[] = [];
   const paras = t.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
-  for (const p of paras) {
+  for (let p of paras) {
+    // « == » au début d'un paragraphe : sa ligne surlignée au marqueur (« Ci vediamo a febbraio. », 11/12).
+    const surligne = p.startsWith("==");
+    if (surligne) p = p.slice(2).trim();
     const titre = p.startsWith("## ");
     const taille = (titre ? (bloc.tailleTitre ?? bloc.taille) : bloc.taille) * k;
     const forcees = mots(titre ? p.slice(3) : p);
@@ -478,7 +484,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       }
       for (const [ci, c] of coupees.entries()) {
         if (largeurMots(ctx, c, taille) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0 });
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, surligne });
       }
     }
   }
@@ -571,6 +577,21 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         x = b.x + (b.largeur - w) / 2;
       }
       const y = haut + asc0 + pos[i];
+      if (li.surligne) {
+        // Son marqueur jaune : une bande multipliée sur le papier (son grain reste dessous).
+        let w = 0;
+        for (const [j, m] of li.mots.entries()) {
+          ctx.font = fonte(m.gras, li.taille);
+          if (j > 0 && !li.mots[j - 1].colle) w += ctx.measureText(" ").width;
+          w += ctx.measureText(m.mot).width;
+        }
+        ctx.save();
+        ctx.globalCompositeOperation = "multiply";
+        ctx.fillStyle = b.surligne ?? "rgb(255,212,128)";
+        ctx.fillRect(x - 0.2 * li.taille, y - 0.91 * li.taille, w + 0.4 * li.taille, 1.21 * li.taille);
+        ctx.restore();
+        ctx.fillStyle = couleur;
+      }
       if (li.puce) {
         ctx.font = fonte(false, li.taille);
         ctx.fillText("•", b.x + (b.decalagePuce ?? 0.8) * li.taille, y);

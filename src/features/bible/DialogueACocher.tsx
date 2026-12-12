@@ -7,6 +7,7 @@
  * 1080 : la vision propose la fin de chaque post ; sa proposition est pré-sélectionnée (et sa raison écrite sous le
  * post), un clic la change. « Voir les N posts » montre tout le compte ; « Valider les N posts choisis » coche
  * chacun selon son choix.
+ * 1084 : un 5e choix, « Remplacer la slide pub », et le type de photo qui remplace les images d'appli du compte.
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
@@ -19,8 +20,8 @@ import { cn } from "@/lib/utils";
 
 import {
   CHOIX_FIN, type ChoixFin, choixEffectifs, choixPourPost, CLE_A_COCHER, CLE_REGLES_FIN, cocherCompte, cocherLot,
-  type CompteACocher, exemplesDuCompte, grouperParCompte, libelleChoix, lireACocher, lireReglesFin, oublierRegleFin,
-  type PostACocher, remplacementPossible, resumeVision, verdictExemples,
+  type CompteACocher, exemplesDuCompte, grouperParCompte, libelleChoix, libellePhoto, lireACocher, lireReglesFin,
+  oublierRegleFin, type PostACocher, remplacementPossible, resumeVision, type TypePhoto, TYPES_PHOTO, verdictExemples,
 } from "./finApp";
 import { vuesCourtes } from "./moodboard";
 
@@ -29,6 +30,7 @@ const LIMITE = 300;
 
 const STYLE_CHOISI: Record<ChoixFin, string> = {
   remplacer: "border-stone-900 bg-stone-900 text-white dark:border-white dark:bg-white dark:text-stone-900",
+  remplacer_pub: "border-amber-600 bg-amber-600 text-white dark:border-amber-400 dark:bg-amber-400 dark:text-stone-900",
   ajouter: "border-teal-700 bg-teal-700 text-white dark:border-teal-400 dark:bg-teal-400 dark:text-stone-900",
   rien: "border-stone-500 bg-stone-500 text-white",
   ecarter: "border-rose-600 bg-rose-600 text-white",
@@ -99,7 +101,12 @@ export function DialogueACocher({ ouvert, onFermer }: { ouvert: boolean; onFerme
               <ul className="space-y-1">
                 {regles.data!.map((r) => (
                   <li key={r.id} className="flex items-center justify-between gap-3 text-sm">
-                    <span>@{r.handle_tiktok ?? "?"} → <span className="font-medium">{libelleChoix(r.fin_app_choix)}</span></span>
+                    <span>
+                      @{r.handle_tiktok ?? "?"} → <span className="font-medium">{libelleChoix(r.fin_app_choix)}</span>
+                      {r.fin_app_photo && r.fin_app_photo !== "label" && (
+                        <span className="text-stone-500"> · photos : {libellePhoto(r.fin_app_photo).toLowerCase()}</span>
+                      )}
+                    </span>
                     <Button
                       variant="outline"
                       size="sm"
@@ -132,6 +139,8 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
   const [choix, setChoix] = React.useState<Record<string, ChoixFin>>({});
   const [tout, setTout] = React.useState(false);
   const [occupe, setOccupe] = React.useState(false);
+  /** 1084 : le type de photo qui remplace les images d'appli, posé avec la règle du compte. */
+  const [photo, setPhoto] = React.useState<TypePhoto>(compte.photo ?? "label");
   const effectifs = choixEffectifs(compte.posts, choix);
   const verdict = verdictExemples(exemples, effectifs);
   const nom = compte.handle ? `@${compte.handle}` : "Sans compte";
@@ -151,7 +160,7 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
     setOccupe(true);
     try {
       const r = compte.compte_id
-        ? await cocherCompte(compte.compte_id, c)
+        ? await cocherCompte(compte.compte_id, c, photo)
         : await cocherLot(compte.posts.map((p) => ({ id: p.id, choix: choixPourPost(p, c) })));
       const repli = r.replis ? ` (${r.replis} trop courts : slide ajoutée)` : "";
       const echec = r.echecs ? `, ${r.echecs} en échec` : "";
@@ -185,7 +194,9 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
           {nom} <span className="font-normal tabular-nums text-stone-500">· {n} post{n > 1 ? "s" : ""} à cocher</span>
         </h3>
         {compte.regle && (
-          <span className="text-xs text-stone-500">Règle « {libelleChoix(compte.regle)} » : appliquée dans la minute.</span>
+          <span className="text-xs text-stone-500">
+            Règle « {libelleChoix(compte.regle)} »{compte.photo && compte.photo !== "label" ? `, photos : ${libellePhoto(compte.photo).toLowerCase()}` : ""} : appliquée dans la minute.
+          </span>
         )}
       </header>
 
@@ -212,6 +223,19 @@ function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: b
       </div>
 
       <footer className="flex flex-wrap items-center justify-end gap-3">
+        {compte.compte_id && (
+          <label className="mr-auto flex items-center gap-2 text-xs text-stone-500" title="Remplace l'image des slides qui montrent une appli (et des slides promo).">
+            Photos de remplacement
+            <select
+              value={photo}
+              disabled={occupe}
+              onChange={(e) => setPhoto(e.target.value as TypePhoto)}
+              className="h-8 rounded-lg border border-stone-300 bg-white px-2 text-xs text-stone-800 dark:border-stone-600 dark:bg-stone-900 dark:text-stone-100"
+            >
+              {TYPES_PHOTO.map((t) => <option key={t.cle} value={t.cle}>{t.libelle}</option>)}
+            </select>
+          </label>
+        )}
         {verdict.etat === "incomplet" && (
           <span className="text-xs text-stone-500">Encore {verdict.restants} à choisir.</span>
         )}
@@ -285,7 +309,7 @@ function LignePost({ post, choix, onChoisir, occupe }: {
           {choix && choix !== post.suggestion ? " (tu as changé)" : ""}
         </p>
       )}
-      <div className="grid gap-1.5 sm:grid-cols-4" role="group" aria-label="Slide de fin">
+      <div className="grid gap-1.5 sm:grid-cols-5" role="group" aria-label="Slide de fin">
         {CHOIX_FIN.map((c) => {
           const impossible = c.cle === "remplacer" && !remplacementPossible(post.slides.length);
           const choisi = choix === c.cle;

@@ -1,0 +1,1580 @@
+{
+ "id": "zn-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7707058872728440096",
+  "vues": 86800,
+  "publie_le": "2026-11-11",
+  "accroche": "RUNNERS BAD GOOD DO THIS"
+ },
+ "titre": {
+  "en": "Runners, do this",
+  "hu": "Futók, ezt csináljátok",
+  "sr": "Trkači, radite ovo",
+  "it": "Chi corre, fai così",
+  "ro": "Alergători, faceți așa",
+  "pt-BR": "Corredores, façam assim",
+  "tr": "Koşucular, bunu yapın"
+ },
+ "legendes": {
+  "en": "Runners: 3 moves for your warm-up, bad vs good 🏃 #running #runner #stretching #warmup #mobility",
+  "hu": "Futók: 3 gyakorlat a bemelegítéshez, rossz és jó 🏃 #futas #futo #nyujtas #bemelegites #mobilitas",
+  "sr": "Trkači: 3 vežbe za zagrevanje, loše i dobro 🏃 #trcanje #trkac #istezanje #zagrevanje #mobilnost",
+  "it": "Chi corre: 3 esercizi per il riscaldamento, sbagliato e giusto 🏃 #corsa #running #stretching #riscaldamento #mobilita",
+  "ro": "Alergători: 3 exerciții pentru încălzire, greșit și corect 🏃 #alergare #alergator #stretching #incalzire #mobilitate",
+  "pt-BR": "Corredores: 3 exercícios para o aquecimento, errado e certo 🏃 #corrida #corredor #alongamento #aquecimento #mobilidade",
+  "tr": "Koşucular: ısınma için 3 hareket, yanlış ve doğru 🏃 #kosu #kosucu #esneme #isinma #mobilite"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7620974511357168398"
+ },
+ "notes": "Son diaporama « RUNNERS / BAD / GOOD / DO THIS » (11/11, 87 k vues), SANS IA : ses slides 1 à 4 au pixel près, son personnage compris ; ses capitales étroites (Oswald resserré à sa largeur), ses titres d'exercice en italique (Oswald penché), ses séries et sous-titres effacés et réécrits, aux couleurs relevées sur ses lettres ; ses logos (l'emblème de ses vêtements, la virgule de ses baskets) retirés. Sa slide 5 « USE MAXED AI » (la même image que la slide 4 de zn-006) devient la page Calyra, 4e sur 5. Traduit à la main dans les 7 langues du palier 1.",
+ "images": {
+  "images/source/7707058872728440096/1.jpg": {
+   "source": "sa slide 1 (@zayn.calisthenics), textes et logos (emblèmes, virgule des baskets) effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7707058872728440096",
+   "slide": 1
+  },
+  "images/source/7707058872728440096/2.jpg": {
+   "source": "sa slide 2 (@zayn.calisthenics), textes et logos (emblèmes, virgule des baskets) effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7707058872728440096",
+   "slide": 2
+  },
+  "images/source/7707058872728440096/3.jpg": {
+   "source": "sa slide 3 (@zayn.calisthenics), textes et logos (emblèmes, virgule des baskets) effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7707058872728440096",
+   "slide": 3
+  },
+  "images/source/7707058872728440096/4.jpg": {
+   "source": "sa slide 4 (@zayn.calisthenics), textes et logos (emblèmes, virgule des baskets) effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7707058872728440096",
+   "slide": 4
+  },
+  "images/source/7694006944649989409/4.jpg": {
+   "source": "sa slide 4 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7694006944649989409",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7707058872728440096/1.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      305,
+      70,
+      465,
+      142
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_b",
+     "type": "efface",
+     "box": [
+      50,
+      262,
+      170,
+      108
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_g",
+     "type": "efface",
+     "box": [
+      808,
+      306,
+      216,
+      108
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_d",
+     "type": "efface",
+     "box": [
+      300,
+      1190,
+      515,
+      140
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_l1",
+     "type": "masque",
+     "box": [
+      304,
+      572,
+      34,
+      46
+     ],
+     "couleur": "clair"
+    },
+    {
+     "id": "x_l2",
+     "type": "masque",
+     "box": [
+      768,
+      740,
+      26,
+      38
+     ],
+     "couleur": "clair"
+    },
+    {
+     "id": "x_l3",
+     "type": "masque",
+     "box": [
+      305,
+      800,
+      26,
+      32
+     ],
+     "couleur": "clair"
+    },
+    {
+     "id": "x_s1",
+     "type": "masque",
+     "box": [
+      236,
+      1106,
+      48,
+      30
+     ],
+     "couleur": "gris"
+    },
+    {
+     "id": "x_s2",
+     "type": "masque",
+     "box": [
+      484,
+      1026,
+      26,
+      42
+     ],
+     "couleur": "gris"
+    },
+    {
+     "id": "x_s3",
+     "type": "masque",
+     "box": [
+      878,
+      1084,
+      50,
+      40
+     ],
+     "couleur": "gris"
+    },
+    {
+     "id": "t",
+     "type": "capitales",
+     "box": [
+      40,
+      89,
+      1000,
+      144
+     ],
+     "taille": 144,
+     "efface": "aucun",
+     "etroit": 0.78
+    },
+    {
+     "id": "b",
+     "type": "capitales",
+     "box": [
+      12,
+      279,
+      270,
+      101
+     ],
+     "taille": 101,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#F10B0C"
+    },
+    {
+     "id": "g",
+     "type": "capitales",
+     "box": [
+      790,
+      323,
+      270,
+      101
+     ],
+     "taille": 101,
+     "efface": "aucun",
+     "etroit": 0.77,
+     "hex": "#0E8618"
+    },
+    {
+     "id": "d",
+     "type": "capitales",
+     "box": [
+      60,
+      1222,
+      960,
+      121
+     ],
+     "taille": 121,
+     "efface": "aucun",
+     "etroit": 0.8
+    }
+   ],
+   "en": {
+    "t": "RUNNERS",
+    "b": "BAD",
+    "g": "GOOD",
+    "d": "DO THIS >>>"
+   },
+   "hu": {
+    "t": "FUTÓK",
+    "b": "ROSSZ",
+    "g": "JÓ",
+    "d": "CSINÁLD EZT >>>"
+   },
+   "sr": {
+    "t": "TRKAČI",
+    "b": "LOŠE",
+    "g": "DOBRO",
+    "d": "RADI OVO >>>"
+   },
+   "it": {
+    "t": "CHI CORRE",
+    "b": "SBAGLIATO",
+    "g": "GIUSTO",
+    "d": "FAI COSÌ >>>"
+   },
+   "ro": {
+    "t": "ALERGĂTORI",
+    "b": "GREȘIT",
+    "g": "CORECT",
+    "d": "FĂ AȘA >>>"
+   },
+   "pt-BR": {
+    "t": "CORREDORES",
+    "b": "ERRADO",
+    "g": "CERTO",
+    "d": "FAÇA ASSIM >>>"
+   },
+   "tr": {
+    "t": "KOŞUCULAR",
+    "b": "YANLIŞ",
+    "g": "DOĞRU",
+    "d": "BUNU YAP >>>"
+   }
+  },
+  {
+   "image": "images/source/7707058872728440096/2.jpg",
+   "zones": [
+    {
+     "id": "x_h",
+     "type": "efface",
+     "box": [
+      200,
+      58,
+      712,
+      145
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_b",
+     "type": "efface",
+     "box": [
+      168,
+      301,
+      220,
+      94
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_g",
+     "type": "efface",
+     "box": [
+      675,
+      299,
+      220,
+      96
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "b",
+     "type": "capitales",
+     "box": [
+      41,
+      317,
+      474,
+      86
+     ],
+     "taille": 86,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#F10B0C"
+    },
+    {
+     "id": "g",
+     "type": "capitales",
+     "box": [
+      555,
+      314,
+      460,
+      89
+     ],
+     "taille": 89,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#11742A"
+    },
+    {
+     "id": "ti",
+     "type": "penche",
+     "box": [
+      245,
+      74,
+      401,
+      68
+     ],
+     "taille": 68,
+     "efface": "aucun",
+     "hex": "#146F2B",
+     "align": "gauche",
+     "boites": {
+      "en": [
+       245,
+       74,
+       401,
+       68
+      ],
+      "hu": [
+       255,
+       74,
+       408,
+       68
+      ],
+      "sr": [
+       239,
+       74,
+       478,
+       68
+      ],
+      "it": [
+       258,
+       74,
+       395,
+       68
+      ],
+      "ro": [
+       173,
+       74,
+       566,
+       68
+      ],
+      "pt-BR": [
+       189,
+       74,
+       579,
+       68
+      ],
+      "tr": [
+       226,
+       74,
+       480,
+       68
+      ]
+     }
+    },
+    {
+     "id": "se",
+     "type": "fin",
+     "box": [
+      677,
+      88,
+      209,
+      40
+     ],
+     "taille": 40,
+     "efface": "aucun",
+     "align": "gauche",
+     "boites": {
+      "en": [
+       677,
+       88,
+       209,
+       40
+      ],
+      "hu": [
+       693,
+       88,
+       183,
+       40
+      ],
+      "sr": [
+       747,
+       88,
+       144,
+       40
+      ],
+      "it": [
+       684,
+       88,
+       189,
+       40
+      ],
+      "ro": [
+       769,
+       88,
+       189,
+       40
+      ],
+      "pt-BR": [
+       798,
+       88,
+       144,
+       40
+      ],
+      "tr": [
+       737,
+       88,
+       167,
+       40
+      ]
+     }
+    },
+    {
+     "id": "su",
+     "type": "fin",
+     "box": [
+      40,
+      157,
+      1000,
+      36
+     ],
+     "taille": 36,
+     "efface": "aucun",
+     "boites": {
+      "en": [
+       40,
+       157,
+       1000,
+       36
+      ],
+      "hu": [
+       40,
+       157,
+       1000,
+       36
+      ],
+      "sr": [
+       40,
+       157,
+       1000,
+       36
+      ],
+      "it": [
+       40,
+       157,
+       1000,
+       36
+      ],
+      "ro": [
+       40,
+       157,
+       1000,
+       36
+      ],
+      "pt-BR": [
+       40,
+       157,
+       1000,
+       36
+      ],
+      "tr": [
+       40,
+       157,
+       1000,
+       36
+      ]
+     }
+    }
+   ],
+   "en": {
+    "b": "BAD",
+    "g": "GOOD",
+    "ti": "Couch Stretch",
+    "se": "2x 30 secs",
+    "su": "Opens the front of the hips"
+   },
+   "hu": {
+    "b": "ROSSZ",
+    "g": "JÓ",
+    "ti": "Kanapényújtás",
+    "se": "2x 30 mp",
+    "su": "Nyújtja a csípő elülső részét"
+   },
+   "sr": {
+    "b": "LOŠE",
+    "g": "DOBRO",
+    "ti": "Istezanje uz kauč",
+    "se": "2x 30 s",
+    "su": "Isteže prednji deo kukova"
+   },
+   "it": {
+    "b": "SBAGLIATO",
+    "g": "GIUSTO",
+    "ti": "Couch stretch",
+    "se": "2x 30 sec",
+    "su": "Allunga la parte anteriore delle anche"
+   },
+   "ro": {
+    "b": "GREȘIT",
+    "g": "CORECT",
+    "ti": "Întindere la canapea",
+    "se": "2x 30 sec",
+    "su": "Întinde partea din față a șoldurilor"
+   },
+   "pt-BR": {
+    "b": "ERRADO",
+    "g": "CERTO",
+    "ti": "Alongamento no sofá",
+    "se": "2x 30 s",
+    "su": "Alonga a parte da frente do quadril"
+   },
+   "tr": {
+    "b": "YANLIŞ",
+    "g": "DOĞRU",
+    "ti": "Kanepe esnemesi",
+    "se": "2x 30 sn",
+    "su": "Kalçanın ön tarafını esnetir"
+   }
+  },
+  {
+   "image": "images/source/7707058872728440096/3.jpg",
+   "zones": [
+    {
+     "id": "x_h",
+     "type": "efface",
+     "box": [
+      100,
+      78,
+      892,
+      148
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_b",
+     "type": "efface",
+     "box": [
+      134,
+      336,
+      220,
+      98
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_g",
+     "type": "efface",
+     "box": [
+      710,
+      334,
+      220,
+      100
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_l1",
+     "type": "masque",
+     "box": [
+      216,
+      842,
+      32,
+      30
+     ],
+     "couleur": "clair"
+    },
+    {
+     "id": "x_s1",
+     "type": "masque",
+     "box": [
+      58,
+      930,
+      30,
+      20
+     ],
+     "couleur": "gris"
+    },
+    {
+     "id": "x_s2",
+     "type": "masque",
+     "box": [
+      602,
+      906,
+      30,
+      20
+     ],
+     "couleur": "gris"
+    },
+    {
+     "id": "x_l3",
+     "type": "masque",
+     "box": [
+      806,
+      854,
+      24,
+      24
+     ],
+     "couleur": "gris"
+    },
+    {
+     "id": "b",
+     "type": "capitales",
+     "box": [
+      20,
+      352,
+      448,
+      91
+     ],
+     "taille": 91,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#F10B0C"
+    },
+    {
+     "id": "g",
+     "type": "capitales",
+     "box": [
+      580,
+      350,
+      480,
+      94
+     ],
+     "taille": 94,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#0B671A"
+    },
+    {
+     "id": "ti",
+     "type": "penche",
+     "box": [
+      137,
+      96,
+      596,
+      65
+     ],
+     "taille": 65,
+     "efface": "aucun",
+     "hex": "#0E641F",
+     "align": "gauche",
+     "boites": {
+      "en": [
+       137,
+       96,
+       596,
+       65
+      ],
+      "hu": [
+       107,
+       96,
+       679,
+       65
+      ],
+      "sr": [
+       174,
+       96,
+       583,
+       65
+      ],
+      "it": [
+       168,
+       96,
+       552,
+       65
+      ],
+      "ro": [
+       91,
+       96,
+       706,
+       65
+      ],
+      "pt-BR": [
+       79,
+       96,
+       773,
+       65
+      ],
+      "tr": [
+       107,
+       96,
+       695,
+       65
+      ]
+     }
+    },
+    {
+     "id": "se",
+     "type": "fin",
+     "box": [
+      763,
+      110,
+      199,
+      38
+     ],
+     "taille": 38,
+     "efface": "aucun",
+     "align": "gauche",
+     "boites": {
+      "en": [
+       763,
+       110,
+       199,
+       38
+      ],
+      "hu": [
+       817,
+       110,
+       174,
+       38
+      ],
+      "sr": [
+       788,
+       110,
+       137,
+       38
+      ],
+      "it": [
+       751,
+       110,
+       179,
+       38
+      ],
+      "ro": [
+       828,
+       110,
+       179,
+       38
+      ],
+      "pt-BR": [
+       883,
+       110,
+       137,
+       38
+      ],
+      "tr": [
+       832,
+       110,
+       159,
+       38
+      ]
+     }
+    },
+    {
+     "id": "su",
+     "type": "fin",
+     "box": [
+      40,
+      177,
+      1000,
+      38
+     ],
+     "taille": 38,
+     "efface": "aucun",
+     "boites": {
+      "en": [
+       40,
+       177,
+       1000,
+       38
+      ],
+      "hu": [
+       40,
+       177,
+       1000,
+       38
+      ],
+      "sr": [
+       40,
+       177,
+       1000,
+       38
+      ],
+      "it": [
+       40,
+       177,
+       1000,
+       38
+      ],
+      "ro": [
+       40,
+       177,
+       1000,
+       38
+      ],
+      "pt-BR": [
+       40,
+       177,
+       1000,
+       38
+      ],
+      "tr": [
+       40,
+       177,
+       1000,
+       38
+      ]
+     }
+    }
+   ],
+   "en": {
+    "b": "BAD",
+    "g": "GOOD",
+    "ti": "Hamstring Curl (Slide)",
+    "se": "2x 30 secs",
+    "su": "Works the hamstrings at full length"
+   },
+   "hu": {
+    "b": "ROSSZ",
+    "g": "JÓ",
+    "ti": "Combhajlítás (csúsztatva)",
+    "se": "2x 30 mp",
+    "su": "A combhajlítókat teljes hosszban dolgoztatja"
+   },
+   "sr": {
+    "b": "LOŠE",
+    "g": "DOBRO",
+    "ti": "Pregib nogu (klizanje)",
+    "se": "2x 30 s",
+    "su": "Radi zadnju ložu u punoj dužini"
+   },
+   "it": {
+    "b": "SBAGLIATO",
+    "g": "GIUSTO",
+    "ti": "Leg curl (scivolando)",
+    "se": "2x 30 sec",
+    "su": "Lavora i femorali in tutta la loro lunghezza"
+   },
+   "ro": {
+    "b": "GREȘIT",
+    "g": "CORECT",
+    "ti": "Flexii femurale (alunecare)",
+    "se": "2x 30 sec",
+    "su": "Lucrează femuralii pe toată lungimea"
+   },
+   "pt-BR": {
+    "b": "ERRADO",
+    "g": "CERTO",
+    "ti": "Flexão de pernas (deslizando)",
+    "se": "2x 30 s",
+    "su": "Trabalha os posteriores em toda a extensão"
+   },
+   "tr": {
+    "b": "YANLIŞ",
+    "g": "DOĞRU",
+    "ti": "Bacak bükme (kaydırarak)",
+    "se": "2x 30 sn",
+    "su": "Arka bacağı tam boyda çalıştırır"
+   }
+  },
+  {
+   "image": "images/source/7694006944649989409/4.jpg",
+   "zones": [
+    {
+     "id": "x_i1",
+     "type": "efface",
+     "box": [
+      16,
+      694,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i2",
+     "type": "efface",
+     "box": [
+      16,
+      1016,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i3",
+     "type": "efface",
+     "box": [
+      14,
+      1334,
+      256,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_titre",
+     "type": "efface",
+     "box": [
+      30,
+      15,
+      770,
+      310
+     ]
+    },
+    {
+     "id": "x_logo",
+     "type": "efface",
+     "box": [
+      812,
+      8,
+      240,
+      262
+     ]
+    },
+    {
+     "id": "x_lien",
+     "type": "efface",
+     "box": [
+      300,
+      322,
+      480,
+      80
+     ]
+    },
+    {
+     "id": "x_tel",
+     "type": "efface",
+     "box": [
+      282,
+      398,
+      600,
+      1220
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "grand",
+     "box": [
+      40,
+      66,
+      740,
+      106
+     ],
+     "efface": "aucun",
+     "taille": 106
+    },
+    {
+     "id": "t2",
+     "type": "grand",
+     "box": [
+      40,
+      200,
+      740,
+      112
+     ],
+     "couleur": "bleu",
+     "efface": "aucun",
+     "taille": 118
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      838,
+      28,
+      172,
+      172
+     ]
+    },
+    {
+     "id": "nom",
+     "type": "grand",
+     "box": [
+      815,
+      205,
+      230,
+      56
+     ],
+     "taille": 52,
+     "couleur": "bleu",
+     "efface": "aucun"
+    },
+    {
+     "id": "avec",
+     "type": "grand",
+     "box": [
+      200,
+      330,
+      680,
+      64
+     ],
+     "taille": 62,
+     "efface": "aucun"
+    },
+    {
+     "id": "i1",
+     "type": "grand",
+     "box": [
+      12,
+      690,
+      268,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i2",
+     "type": "grand",
+     "box": [
+      10,
+      1012,
+      272,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i3",
+     "type": "grand",
+     "box": [
+      10,
+      1330,
+      276,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      420,
+      560,
+      1185
+     ]
+    }
+   ],
+   "en": {
+    "t1": "TRACK",
+    "t2": "YOUR MEALS",
+    "nom": "CALYRA",
+    "avec": "WITH THE CALYRA APP",
+    "i1": "SNAP YOUR\nPLATE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "DAILY\nMEAL LOG",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "KÖVESD",
+    "t2": "AZ ÉTKEZÉSEID",
+    "nom": "CALYRA",
+    "avec": "A CALYRA ALKALMAZÁSSAL",
+    "i1": "FOTÓZD LE\nA TÁNYÉRT",
+    "i2": "KALÓRIA\nÉS MAKRÓK",
+    "i3": "NAPI\nÉTKEZÉSNAPLÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "PRATI",
+    "t2": "SVOJE OBROKE",
+    "nom": "CALYRA",
+    "avec": "SA APLIKACIJOM CALYRA",
+    "i1": "SLIKAJ\nTANJIR",
+    "i2": "KALORIJE\nI MAKROI",
+    "i3": "DNEVNIK\nOBROKA",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "TIENI TRACCIA",
+    "t2": "DEI TUOI PASTI",
+    "nom": "CALYRA",
+    "avec": "CON L'APP CALYRA",
+    "i1": "FOTOGRAFA\nIL PIATTO",
+    "i2": "CALORIE\nE MACRO",
+    "i3": "DIARIO\nDEI PASTI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "URMĂREȘTE",
+    "t2": "CE MĂNÂNCI",
+    "nom": "CALYRA",
+    "avec": "CU APLICAȚIA CALYRA",
+    "i1": "FOTOGRAFIAZĂ\nFARFURIA",
+    "i2": "CALORII\nȘI MACRO",
+    "i3": "JURNAL\nDE MESE",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "ACOMPANHE",
+    "t2": "SUAS REFEIÇÕES",
+    "nom": "CALYRA",
+    "avec": "COM O APP CALYRA",
+    "i1": "FOTOGRAFE\nO PRATO",
+    "i2": "CALORIAS\nE MACROS",
+    "i3": "DIÁRIO DE\nREFEIÇÕES",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "ÖĞÜNLERİNİ",
+    "t2": "TAKİP ET",
+    "nom": "CALYRA",
+    "avec": "CALYRA UYGULAMASIYLA",
+    "i1": "TABAĞININ\nFOTOĞRAFINI ÇEK",
+    "i2": "KALORİ\nVE MAKROLAR",
+    "i3": "GÜNLÜK\nÖĞÜN KAYDI",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7707058872728440096/4.jpg",
+   "zones": [
+    {
+     "id": "x_h",
+     "type": "efface",
+     "box": [
+      168,
+      104,
+      844,
+      162
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_b",
+     "type": "efface",
+     "box": [
+      152,
+      363,
+      220,
+      100
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_g",
+     "type": "efface",
+     "box": [
+      708,
+      361,
+      220,
+      101
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_l1",
+     "type": "masque",
+     "box": [
+      705,
+      762,
+      28,
+      38
+     ],
+     "couleur": "clair"
+    },
+    {
+     "id": "x_l2",
+     "type": "masque",
+     "box": [
+      226,
+      796,
+      20,
+      24
+     ],
+     "couleur": "clair"
+    },
+    {
+     "id": "b",
+     "type": "capitales",
+     "box": [
+      20,
+      379,
+      484,
+      94
+     ],
+     "taille": 94,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#F10B0C"
+    },
+    {
+     "id": "g",
+     "type": "capitales",
+     "box": [
+      576,
+      377,
+      484,
+      95
+     ],
+     "taille": 95,
+     "efface": "aucun",
+     "etroit": 0.78,
+     "hex": "#0A6315"
+    },
+    {
+     "id": "ti",
+     "type": "penche",
+     "box": [
+      231,
+      122,
+      484,
+      81
+     ],
+     "taille": 81,
+     "efface": "aucun",
+     "hex": "#0B6318",
+     "align": "gauche",
+     "boites": {
+      "en": [
+       231,
+       122,
+       484,
+       81
+      ],
+      "hu": [
+       230,
+       122,
+       513,
+       81
+      ],
+      "sr": [
+       232,
+       122,
+       548,
+       81
+      ],
+      "it": [
+       245,
+       122,
+       478,
+       81
+      ],
+      "ro": [
+       150,
+       122,
+       667,
+       81
+      ],
+      "pt-BR": [
+       143,
+       122,
+       725,
+       81
+      ],
+      "tr": [
+       293,
+       122,
+       402,
+       81
+      ]
+     }
+    },
+    {
+     "id": "se",
+     "type": "fin",
+     "box": [
+      746,
+      145,
+      209,
+      40
+     ],
+     "taille": 40,
+     "efface": "aucun",
+     "align": "gauche",
+     "boites": {
+      "en": [
+       746,
+       145,
+       209,
+       40
+      ],
+      "hu": [
+       773,
+       145,
+       183,
+       40
+      ],
+      "sr": [
+       811,
+       145,
+       144,
+       40
+      ],
+      "it": [
+       753,
+       145,
+       189,
+       40
+      ],
+      "ro": [
+       848,
+       145,
+       189,
+       40
+      ],
+      "pt-BR": [
+       899,
+       145,
+       144,
+       40
+      ],
+      "tr": [
+       726,
+       145,
+       167,
+       40
+      ]
+     }
+    },
+    {
+     "id": "su",
+     "type": "fin",
+     "box": [
+      40,
+      218,
+      1000,
+      40
+     ],
+     "taille": 40,
+     "efface": "aucun",
+     "boites": {
+      "en": [
+       40,
+       218,
+       1000,
+       40
+      ],
+      "hu": [
+       40,
+       218,
+       1000,
+       40
+      ],
+      "sr": [
+       40,
+       218,
+       1000,
+       40
+      ],
+      "it": [
+       40,
+       218,
+       1000,
+       40
+      ],
+      "ro": [
+       40,
+       218,
+       1000,
+       40
+      ],
+      "pt-BR": [
+       40,
+       218,
+       1000,
+       40
+      ],
+      "tr": [
+       40,
+       218,
+       1000,
+       40
+      ]
+     }
+    }
+   ],
+   "en": {
+    "b": "BAD",
+    "g": "GOOD",
+    "ti": "Cossack Squat",
+    "se": "2x 30 secs",
+    "su": "Trains the hips through a wider range"
+   },
+   "hu": {
+    "b": "ROSSZ",
+    "g": "JÓ",
+    "ti": "Kozák guggolás",
+    "se": "2x 30 mp",
+    "su": "A csípőt nagyobb mozgástartományban edzi"
+   },
+   "sr": {
+    "b": "LOŠE",
+    "g": "DOBRO",
+    "ti": "Kozačko čučanje",
+    "se": "2x 30 s",
+    "su": "Trenira kukove u širem opsegu pokreta"
+   },
+   "it": {
+    "b": "SBAGLIATO",
+    "g": "GIUSTO",
+    "ti": "Squat cosacco",
+    "se": "2x 30 sec",
+    "su": "Allena le anche in un'ampiezza maggiore"
+   },
+   "ro": {
+    "b": "GREȘIT",
+    "g": "CORECT",
+    "ti": "Genuflexiune cazacă",
+    "se": "2x 30 sec",
+    "su": "Antrenează șoldurile pe o amplitudine mai mare"
+   },
+   "pt-BR": {
+    "b": "ERRADO",
+    "g": "CERTO",
+    "ti": "Agachamento cossaco",
+    "se": "2x 30 s",
+    "su": "Treina o quadril numa amplitude maior"
+   },
+   "tr": {
+    "b": "YANLIŞ",
+    "g": "DOĞRU",
+    "ti": "Kazak squat",
+    "se": "2x 30 sn",
+    "su": "Kalçayı daha geniş hareket açısında çalıştırır"
+   }
+  }
+ ]
+}

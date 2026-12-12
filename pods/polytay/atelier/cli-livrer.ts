@@ -54,10 +54,18 @@ if (sophia.length !== 1) throw new Error(`${id} : une seule slide Sophia (trouv�
 if (post.slides[0]?.type !== "couverture") throw new Error(`${id} : la couverture d'abord`);
 if (post.slides[post.slides.length - 1]?.type !== "fin") throw new Error(`${id} : « thank you for watching / save & follow » à la fin`);
 if (sophia[0] <= 1 || sophia[0] >= post.slides.length - 2) throw new Error(`${id} : la slide Sophia n'est ni le premier ni le dernier élément`);
-if (post.slides.length < 6 || post.slides.length > 9) throw new Error(`${id} : 6 à 9 slides (trouvé ${post.slides.length})`);
+// Ses « 8 things » (@growing.diaries) : couverture, huit points, la slide Sophia, la fin : 11 slides.
+const maxSlides = post.slides.some((s) => s.type === "point") ? 11 : 9;
+if (post.slides.length < 6 || post.slides.length > maxSlides) throw new Error(`${id} : 6 à ${maxSlides} slides (trouvé ${post.slides.length})`);
 // Les éléments sont numérotés dans l'ordre : « 1. … », « 2. … ».
 for (const l of langues) {
   // Les listes de 50 (mise « liste ») sont numérotées dans leurs points, pas la slide Sophia.
+  if (post.slides.some((s) => s.type === "point")) {
+    const tt = post.slides.filter((s) => s.type === "point").map((s) => (s[l] as { titre?: string } | undefined)?.titre ?? "");
+    const malP = tt.filter((t, i) => !t.startsWith(`${String(i + 1).padStart(2, "0")}. `));
+    if (malP.length) throw new Error(`${id} (${l}) : les points sont numérotés « 01. », « 02. »… (à revoir : ${malP.join(" | ")})`);
+    continue;
+  }
   if (post.slides.some((s) => s.type === "liste")) {
     const nums = post.slides.filter((s) => s.type === "liste").flatMap((s) => ((s[l] as { points?: { t: string }[] } | undefined)?.points ?? []).map((p) => p.t));
     const malL = nums.filter((t, i) => !t.startsWith(`${i + 1}. `));

@@ -1,0 +1,660 @@
+{
+ "id": "my-032",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7709204574363602198",
+  "vues": 6300,
+  "publie_le": "2026-11-17",
+  "accroche": "AUCUN exercice abdo ne te donnera UNE TAILLE FINE, fais plutôt ça :"
+ },
+ "titre": {
+  "fr": "Pour une taille qui paraît plus fine, je ne fais pas que des abdos",
+  "en": "For a waist that looks slimmer, I don’t only do abs",
+  "sr": "Za struk koji deluje tanje ne radim samo trbušnjake",
+  "hu": "A karcsúbbnak tűnő derékért nem csak hasizmot edzek",
+  "it": "Per un punto vita che sembra più sottile non faccio solo addominali",
+  "ro": "Pentru o talie care pare mai subțire nu fac doar abdomene",
+  "de": "Für eine Taille, die schmaler wirkt, mache ich nicht nur Bauchübungen"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance ⌛️ #taillefine #seancedos #gymgirls",
+  "en": "save it for your next session ⌛️ #smallwaist #backworkout #gymgirls",
+  "sr": "sačuvaj za sledeći trening ⌛️ #tankistruk #trening #gymgirls",
+  "hu": "mentsd el a következő edzésedre ⌛️ #karcsuderek #hatedzes #gymgirls",
+  "it": "salvalo per il prossimo allenamento ⌛️ #vitasottile #allenamentoschiena #gymgirls",
+  "ro": "salvează-l pentru următorul antrenament ⌛️ #taliesubtire #antrenamentspate #gymgirls",
+  "de": "speicher es dir für dein nächstes Training ⌛️ #schmaletaille #rückentraining #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (11/12) de son post prouvé du 17/11 (6,3 k vues, « AUCUN exercice abdo ne te donnera UNE TAILLE FINE »), dans la boîte des posts à refaire (palier 5 k) : son format liste (#1 le dos et les épaules, #2 la slide Calyra à la place de sa slide Micron, #3 le gainage et « à éviter »), notre accroche à la première personne, nos exercices (rendus 3D de la banque), aucun chiffre de calories ni promesse. Couverture neuve (Seedream), de dos, visage caché par le téléphone et les cheveux, sans logo. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/couverture-taille-f.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a gym corridor with a plain charcoal wall, lots of dark empty space above her head, a young woman with long dark wavy hair seen from behind at a three-quarter angle, her head turned toward the mirror so only the back of her hair shows, wearing a plain black sports bra and plain grey sweatpants, toned waist visible, the back of her phone completely plain with no logo and no camera brand: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "aucune"
+  },
+  "images/exercices/traction-assistee.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing an assisted pull-up on a plain assisted pull-up machine, kneeling on the assistance pad, wide grip, chin rising toward the bar, viewed from behind, the latissimus dorsi (wide side muscles of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-haltere-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a one-arm dumbbell row: left knee and left hand resting on a flat bench, right foot on the floor, back flat and parallel to the floor, right hand pulling a dumbbell up to the hip with the elbow close to the body, side view, the latissimus dorsi (side of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/elevations-laterales-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell lateral raise, standing, arms raised out to the sides to shoulder height, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "ba04ed60-0c77-43c0-9b4d-cf0e717bc856"
+  },
+  "images/exercices/oiseau-buste-penche.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a bent-over dumbbell reverse fly, torso leaning forward, arms opening out to the sides, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "51392076-4720-49ad-9341-21956d3dfbb8"
+  },
+  "images/exercices/planche-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition holding a forearm plank on a mat, body in a straight line, side view. The abdominal and core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4524fab7-766a-4281-a519-19adda40a2b3"
+  },
+  "images/exercices/planche-laterale-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition holding a side plank on her forearm on a mat, body in a straight line, front view. The oblique muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "2e99d2fb-365a-4649-a24d-5623e7135f1f"
+  },
+  "images/exercices/bird-dog-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on all fours on a mat performing a bird dog, opposite arm and leg extended in a straight line, side view. The core and lower back muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "21f1fd18-ed09-491f-b138-4983a5017010"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-taille-f.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Pour une taille qui paraît plus fine, je ne fais pas que des abdos :"
+   },
+   "en": {
+    "texte": "For a waist that looks slimmer, I don’t only do abs:"
+   },
+   "sr": {
+    "texte": "Za struk koji deluje tanje ne radim samo trbušnjake:"
+   },
+   "hu": {
+    "texte": "A karcsúbbnak tűnő derékért nem csak hasizmot edzek:"
+   },
+   "it": {
+    "texte": "Per un punto vita che sembra più sottile non faccio solo addominali:"
+   },
+   "ro": {
+    "texte": "Pentru o talie care pare mai subțire nu fac doar abdomene:"
+   },
+   "de": {
+    "texte": "Für eine Taille, die schmaler wirkt, mache ich nicht nur Bauchübungen:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/traction-assistee.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-haltere-3d.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-laterales-3d.jpg"
+    },
+    {
+     "image": "images/exercices/oiseau-buste-penche.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "dos et épaules · une silhouette en V, une taille qui paraît plus fine",
+    "titre": [
+     "taille",
+     "fine"
+    ],
+    "items": [
+     {
+      "nom": "Traction assistée",
+      "badge": "3 × 8-10 reps",
+      "note": "Tire avec les coudes, pas les mains"
+     },
+     {
+      "nom": "Rowing haltère",
+      "badge": "3 × 10 reps / côté",
+      "note": "Coude au corps, dos plat"
+     },
+     {
+      "nom": "Élévations latérales",
+      "badge": "3 × 15 reps",
+      "note": "Haltères légers, sans élan"
+     },
+     {
+      "nom": "Oiseau buste penché",
+      "badge": "3 × 15 reps",
+      "note": "Buste penché, serre les omoplates"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "back and shoulders · a V-shape, a waist that looks smaller",
+    "titre": [
+     "snatched",
+     "waist"
+    ],
+    "items": [
+     {
+      "nom": "Assisted pull-up",
+      "badge": "3 × 8-10 reps",
+      "note": "Pull with your elbows, not your hands"
+     },
+     {
+      "nom": "Dumbbell row",
+      "badge": "3 × 10 reps / side",
+      "note": "Elbow tight to your body, flat back"
+     },
+     {
+      "nom": "Lateral raises",
+      "badge": "3 × 15 reps",
+      "note": "Light dumbbells, no swinging"
+     },
+     {
+      "nom": "Bent-over reverse fly",
+      "badge": "3 × 15 reps",
+      "note": "Lean forward, squeeze your shoulder blades"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "leđa i ramena · V oblik, struk koji deluje manji",
+    "titre": [
+     "uzan",
+     "struk"
+    ],
+    "items": [
+     {
+      "nom": "Asistirani zgibovi",
+      "badge": "3 × 8-10 pon.",
+      "note": "Vuci laktovima, ne šakama"
+     },
+     {
+      "nom": "Veslanje bučicom",
+      "badge": "3 × 10 pon. / strana",
+      "note": "Lakat uz telo, ravna leđa"
+     },
+     {
+      "nom": "Bočna odručenja",
+      "badge": "3 × 15 pon.",
+      "note": "Lake bučice, bez zamaha"
+     },
+     {
+      "nom": "Razvlačenje u pretklonu",
+      "badge": "3 × 15 pon.",
+      "note": "Nagni trup, stegni lopatice"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "hát és váll · V-alak, kisebbnek tűnő derék",
+    "titre": [
+     "karcsú",
+     "derék"
+    ],
+    "items": [
+     {
+      "nom": "Gépi húzódzkodás",
+      "badge": "3 × 8-10 ism.",
+      "note": "A könyököddel húzz, ne a kezeddel"
+     },
+     {
+      "nom": "Egykezes evezés",
+      "badge": "3 × 10 ism. / oldal",
+      "note": "Könyök a testhez, egyenes hát"
+     },
+     {
+      "nom": "Oldalemelés",
+      "badge": "3 × 15 ism.",
+      "note": "Könnyű súlyzó, lendítés nélkül"
+     },
+     {
+      "nom": "Döntött törzsű széttárás",
+      "badge": "3 × 15 ism.",
+      "note": "Dőlj előre, húzd össze a lapockáid"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "schiena e spalle · una forma a V, un punto vita che sembra più stretto",
+    "titre": [
+     "vita",
+     "sottile"
+    ],
+    "items": [
+     {
+      "nom": "Trazioni assistite",
+      "badge": "3 × 8-10 rip.",
+      "note": "Tira con i gomiti, non con le mani"
+     },
+     {
+      "nom": "Rematore con manubrio",
+      "badge": "3 × 10 rip. / lato",
+      "note": "Gomito al corpo, schiena piatta"
+     },
+     {
+      "nom": "Alzate laterali",
+      "badge": "3 × 15 rip.",
+      "note": "Manubri leggeri, senza slancio"
+     },
+     {
+      "nom": "Alzate a busto flesso",
+      "badge": "3 × 15 rip.",
+      "note": "Busto inclinato, stringi le scapole"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "spate și umeri · formă de V, o talie care pare mai mică",
+    "titre": [
+     "talie",
+     "subțire"
+    ],
+    "items": [
+     {
+      "nom": "Tracțiuni asistate",
+      "badge": "3 × 8-10 rep.",
+      "note": "Trage din coate, nu din mâini"
+     },
+     {
+      "nom": "Ramat cu gantera",
+      "badge": "3 × 10 rep. / parte",
+      "note": "Cotul lângă corp, spatele drept"
+     },
+     {
+      "nom": "Ridicări laterale",
+      "badge": "3 × 15 rep.",
+      "note": "Gantere ușoare, fără avânt"
+     },
+     {
+      "nom": "Fluturări din aplecat",
+      "badge": "3 × 15 rep.",
+      "note": "Bustul aplecat, strânge omoplații"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Rücken und Schultern · V-Form, eine Taille, die kleiner wirkt",
+    "titre": [
+     "schmale",
+     "taille"
+    ],
+    "items": [
+     {
+      "nom": "Unterstützte Klimmzüge",
+      "badge": "3 × 8-10 Wdh.",
+      "note": "Zieh mit den Ellbogen, nicht mit den Händen"
+     },
+     {
+      "nom": "Einarmiges Kurzhantelrudern",
+      "badge": "3 × 10 Wdh. / Seite",
+      "note": "Ellbogen am Körper, Rücken gerade"
+     },
+     {
+      "nom": "Seitheben",
+      "badge": "3 × 15 Wdh.",
+      "note": "Leichte Kurzhanteln, ohne Schwung"
+     },
+     {
+      "nom": "Vorgebeugtes Reverse Fly",
+      "badge": "3 × 15 Wdh.",
+      "note": "Oberkörper vorbeugen, Schulterblätter zusammen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Une taille qui paraît plus fine se joue aussi dans l’assiette : assez de protéines pour garder ton muscle, des repas simples. Je prends les miens en photo sur **l’appli Calyra**, qui m’estime calories et macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "A waist that looks slimmer is also built on your plate: enough protein to keep your muscle, simple meals. I snap mine on **the Calyra app**, which estimates the calories and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Struk koji deluje tanje gradi se i u tanjiru: dovoljno proteina da sačuvaš mišiće, jednostavni obroci. Svoje slikam u **aplikaciji Calyra**, koja mi proceni kalorije i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A karcsúbbnak tűnő derék a tányéron is épül: elég fehérje, hogy megtartsd az izmaid, egyszerű ételek. Az enyémeket a **Calyra alkalmazásban** fotózom le, ami megbecsüli a kalóriákat és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Un punto vita che sembra più sottile si costruisce anche nel piatto: abbastanza proteine per mantenere il muscolo, pasti semplici. Fotografo i miei con l’**app Calyra**, che mi stima calorie e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "O talie care pare mai subțire se construiește și în farfurie: destule proteine ca să-ți păstrezi mușchii, mese simple. Le fotografiez pe ale mele în **aplicația Calyra**, care îmi estimează caloriile și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Eine Taille, die schmaler wirkt, entsteht auch auf dem Teller: genug Protein, um deine Muskeln zu halten, einfache Mahlzeiten. Ich fotografiere meine mit der **Calyra-App**, die mir Kalorien und Makros schätzt.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/planche-3d.jpg"
+    },
+    {
+     "image": "images/exercices/planche-laterale-3d.jpg"
+    },
+    {
+     "image": "images/exercices/bird-dog-3d.jpg"
+    },
+    {
+     "eviter": true
+    }
+   ],
+   "fr": {
+    "sous_titre": "gainage · un centre solide sans l’élargir",
+    "titre": [
+     "taille",
+     "fine"
+    ],
+    "items": [
+     {
+      "nom": "Planche",
+      "badge": "3 × 30-45 sec",
+      "note": "Corps aligné, fessiers serrés"
+     },
+     {
+      "nom": "Planche latérale",
+      "badge": "3 × 30 sec / côté",
+      "note": "Une seule ligne des pieds à la tête"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 reps / côté",
+      "note": "Lent et contrôlé"
+     },
+     {
+      "nom": "À éviter",
+      "badge": "crunchs obliques lestés",
+      "note": "Obliques plus épais, taille plus large"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "core · a solid center without widening it",
+    "titre": [
+     "snatched",
+     "waist"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sec",
+      "note": "Body in one line, glutes tight"
+     },
+     {
+      "nom": "Side plank",
+      "badge": "3 × 30 sec / side",
+      "note": "One straight line from feet to head"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 reps / side",
+      "note": "Slow and controlled"
+     },
+     {
+      "nom": "Avoid",
+      "badge": "weighted oblique crunches",
+      "note": "Thicker obliques, a wider waist"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "core · čvrst centar bez širenja",
+    "titre": [
+     "uzan",
+     "struk"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sek",
+      "note": "Telo u liniji, gluteusi stegnuti"
+     },
+     {
+      "nom": "Bočni plank",
+      "badge": "3 × 30 sek / strana",
+      "note": "Jedna linija od stopala do glave"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 pon. / strana",
+      "note": "Polako i kontrolisano"
+     },
+     {
+      "nom": "Izbegavaj",
+      "badge": "kosi crunch-evi sa tegom",
+      "note": "Deblji kosi mišići, širi struk"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "törzs · erős közép szélesedés nélkül",
+    "titre": [
+     "karcsú",
+     "derék"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 mp",
+      "note": "Test egy vonalban, feszes farizom"
+     },
+     {
+      "nom": "Oldalsó plank",
+      "badge": "3 × 30 mp / oldal",
+      "note": "Egy egyenes vonal lábtól fejig"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 ism. / oldal",
+      "note": "Lassan és kontrolláltan"
+     },
+     {
+      "nom": "Kerüld",
+      "badge": "súlyos ferde hasprés",
+      "note": "Vastagabb ferde hasizom, szélesebb derék"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "core · un centro solido senza allargarlo",
+    "titre": [
+     "vita",
+     "sottile"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sec",
+      "note": "Corpo in linea, glutei contratti"
+     },
+     {
+      "nom": "Plank laterale",
+      "badge": "3 × 30 sec / lato",
+      "note": "Una sola linea dai piedi alla testa"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 rip. / lato",
+      "note": "Lento e controllato"
+     },
+     {
+      "nom": "Da evitare",
+      "badge": "crunch obliqui con il peso",
+      "note": "Obliqui più spessi, vita più larga"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "core · un centru solid fără să te lărgească",
+    "titre": [
+     "talie",
+     "subțire"
+    ],
+    "items": [
+     {
+      "nom": "Planșă",
+      "badge": "3 × 30-45 sec",
+      "note": "Corpul într-o linie, fesierii strânși"
+     },
+     {
+      "nom": "Planșă laterală",
+      "badge": "3 × 30 sec / parte",
+      "note": "O singură linie de la picioare la cap"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 rep. / parte",
+      "note": "Lent și controlat"
+     },
+     {
+      "nom": "De evitat",
+      "badge": "abdomene oblice cu greutate",
+      "note": "Oblici mai groși, talie mai lată"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Rumpf · eine stabile Mitte, ohne sie breiter zu machen",
+    "titre": [
+     "schmale",
+     "taille"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 Sek.",
+      "note": "Körper in einer Linie, Po angespannt"
+     },
+     {
+      "nom": "Seitstütz",
+      "badge": "3 × 30 Sek. / Seite",
+      "note": "Eine gerade Linie von den Füßen bis zum Kopf"
+     },
+     {
+      "nom": "Bird Dog",
+      "badge": "3 × 10 Wdh. / Seite",
+      "note": "Langsam und kontrolliert"
+     },
+     {
+      "nom": "Vermeiden",
+      "badge": "seitliche Crunches mit Gewicht",
+      "note": "Dickere seitliche Bauchmuskeln, breitere Taille"
+     }
+    ]
+   }
+  }
+ ]
+}

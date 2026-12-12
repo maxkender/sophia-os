@@ -1105,6 +1105,10 @@ Deno.test("blocFinAppPertinence : seulement pour une fin remplacée ou ajoutée"
   const ajouter = blocFinAppPertinence("ajouter", "Calyra");
   assert(ajouter.includes("une slide Calyra est ajoutée à la fin"));
   assert(ajouter.includes("amène Calyra naturellement"));
+  // 1084 : la slide pub remplacée sur place.
+  const pub = blocFinAppPertinence("remplacer_pub", "Calyra");
+  assert(pub.includes("la slide qui fait la pub d'une autre appli est remplacée par une slide Calyra"));
+  assert(pub.includes("ne compte PAS contre lui"));
 });
 
 Deno.test("consigneAvecFinApp : le prompt d'avant intact sans fin cochée, le bloc à la suite sinon", () => {

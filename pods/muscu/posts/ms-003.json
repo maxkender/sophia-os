@@ -1,0 +1,1231 @@
+{
+  "id": "ms-003",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@muscusansmatos/photo/7538487337748090134",
+    "vues": 3100000,
+    "publie_le": "2025-08-14",
+    "accroche": "Challenge pompes sur 30 jours"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@muscusansmatos/photo/7538487337748090134",
+  "titre": {
+    "fr": "Défi pompes de 30 jours",
+    "en": "30-day push-up challenge",
+    "sr": "Izazov sklekova od 30 dana",
+    "hu": "30 napos fekvőtámasz-kihívás",
+    "it": "Sfida flessioni di 30 giorni",
+    "pt-BR": "Desafio de flexões de 30 dias",
+    "el": "Πρόκληση κάμψεων 30 ημερών"
+  },
+  "legendes": {
+    "fr": "Défi pour ceux qui se lancent dans la callisthénie ! 💪 Trop dur ? Commence sur les genoux. Trop facile ? Attends les prochains défis…\n\n30 jours de pompes, 1 020 au total, avec un jour de repos chaque semaine.\n\n#pompes #défi30jours #callisthénie #musculation #sansmatériel",
+    "en": "A challenge for anyone getting into calisthenics! 💪 Too hard? Start on your knees. Too easy? Wait for the next challenges…\n\n30 days of push-ups, 1,020 in total, with a rest day every week.\n\n#pushups #30daychallenge #calisthenics #homeworkout #noequipment",
+    "sr": "Izazov za sve koji kreću sa kalistenikom! 💪 Preteško? Počni na kolenima. Prelako? Čekaj sledeće izazove…\n\n30 dana sklekova, ukupno 1.020, sa danom odmora svake nedelje.\n\n#sklekovi #izazov30dana #kalistenika #trening #bezopreme",
+    "hu": "Kihívás mindenkinek, aki most kezdi a saját testsúlyos edzést! 💪 Túl nehéz? Kezdd térdelve. Túl könnyű? Várd a következő kihívásokat…\n\n30 nap fekvőtámasz, összesen 1020, minden héten egy pihenőnappal.\n\n#fekvőtámasz #30naposkihívás #sajáttestsúly #edzés #kalisztenika",
+    "it": "Sfida per chi inizia con il calisthenics! 💪 Troppo difficile? Inizia sulle ginocchia. Troppo facile? Aspetta le prossime sfide…\n\n30 giorni di flessioni, 1.020 in totale, con un giorno di riposo ogni settimana.\n\n#flessioni #sfida30giorni #calisthenics #corpolibero #allenamentoacasa",
+    "pt-BR": "Desafio pra quem está começando na calistenia! 💪 Muito difícil? Começa de joelhos. Muito fácil? Espera os próximos desafios…\n\n30 dias de flexões, 1.020 no total, com um dia de descanso por semana.\n\n#flexões #desafio30dias #calistenia #treinoemcasa #semequipamento",
+    "el": "Πρόκληση για όσους ξεκινούν calisthenics! 💪 Πολύ δύσκολο; Ξεκίνα στα γόνατα. Πολύ εύκολο; Περίμενε τις επόμενες προκλήσεις…\n\n30 μέρες κάμψεις, 1.020 συνολικά, με μία μέρα ξεκούρασης κάθε εβδομάδα.\n\n#κάμψεις #πρόκληση30ημερών #calisthenics #προπόνηση #σπίτι"
+  },
+  "musique": {
+    "titre": "Final Battle",
+    "url": "https://www.tiktok.com/music/final-battle-7303739055749056514"
+  },
+  "images": {
+    "images/source/7538487337748090134/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7538487337748090134",
+      "slide": 1
+    },
+    "images/source/7538487337748090134/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7538487337748090134",
+      "slide": 2
+    },
+    "images/source/7538487337748090134/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7538487337748090134",
+      "slide": 3
+    },
+    "images/source/7538487337748090134/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7538487337748090134",
+      "slide": 4
+    }
+  },
+  "notes": "Son défi pompes de 30 jours (3,1 M vues, 14/08/2025), 4 slides 9:16 sur fond crème. Ses slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses tailles : ses bulles en Anton, son tableau ligne par ligne (Anton et sa police de texte, Poppins OFL). Son tableau sautait le jour 20 et annonçait 1 045 pompes : le remake a les 30 jours (jour 20 : 50 pompes) et le vrai total, 1020. Une slide ajoutée au milieu (4 sur 5, la slide Calyra) : « SUIS TES PROTÉINES » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli sur sa slide 3 vidée. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (11/12).",
+  "slides": [
+    {
+      "image": "images/source/7538487337748090134/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            562,
+            535,
+            488,
+            280
+          ]
+        ],
+        "seuil": 90,
+        "dilate": 6
+      },
+      "blocs": [
+        {
+          "y": 617,
+          "taille": 60,
+          "couleur": "noir",
+          "x": 798,
+          "largeur": 440,
+          "lignes": 3,
+          "interligne": 1.4,
+          "capitales": false,
+          "ombre": false,
+          "textes": {
+            "fr": "“J’aimerais avoir des pecs massifs et des triceps…”",
+            "en": "“I wish I had a big chest and big triceps…”",
+            "sr": "„Voleo bih da imam velike grudi i tricepse…“",
+            "hu": "„Bárcsak nagy mellem és tricepszem lenne…”",
+            "it": "“Vorrei avere pettorali grossi e tricipiti…”",
+            "pt-BR": "“Queria ter um peitoral enorme e tríceps…”",
+            "el": "«Θα ήθελα να έχω μεγάλο στήθος και τρικέφαλους…»"
+          }
+        }
+      ],
+      "fond": "images/fond/7538487337748090134/1.jpg"
+    },
+    {
+      "image": "images/source/7538487337748090134/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            15,
+            662,
+            500,
+            206
+          ]
+        ],
+        "seuil": 90,
+        "dilate": 6
+      },
+      "blocs": [
+        {
+          "y": 748,
+          "taille": 70,
+          "couleur": "noir",
+          "x": 270,
+          "largeur": 510,
+          "lignes": 2,
+          "interligne": 1.43,
+          "capitales": false,
+          "ombre": false,
+          "textes": {
+            "fr": "“Alors fais ce défi de 30 jours !”",
+            "en": "“Then do this 30-day challenge!”",
+            "sr": "„Onda uradi ovaj izazov od 30 dana!“",
+            "hu": "„Akkor csináld ezt a 30 napos kihívást!”",
+            "it": "“Allora fai questa sfida di 30 giorni!”",
+            "pt-BR": "“Então faz esse desafio de 30 dias!”",
+            "el": "«Τότε κάνε την πρόκληση 30 ημερών!»"
+          }
+        }
+      ],
+      "fond": "images/fond/7538487337748090134/2.jpg"
+    },
+    {
+      "image": "images/source/7538487337748090134/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            20,
+            60,
+            1040,
+            290
+          ],
+          [
+            40,
+            425,
+            1010,
+            1270
+          ],
+          [
+            290,
+            1770,
+            500,
+            90
+          ]
+        ],
+        "seuil": 20,
+        "dilate": 10
+      },
+      "blocs": [
+        {
+          "y": 174,
+          "taille": 112,
+          "couleur": "vert",
+          "largeur": 1030,
+          "ombre": true,
+          "textes": {
+            "fr": "Challenge pompes sur",
+            "en": "30-day push-up",
+            "sr": "Izazov sklekova za",
+            "hu": "Fekvőtámasz-kihívás",
+            "it": "Sfida flessioni in",
+            "pt-BR": "Desafio de flexões em",
+            "el": "Πρόκληση κάμψεων σε"
+          }
+        },
+        {
+          "y": 330,
+          "taille": 112,
+          "couleur": "vert",
+          "largeur": 1030,
+          "ombre": true,
+          "textes": {
+            "fr": "30 jours :",
+            "en": "challenge:",
+            "sr": "30 dana:",
+            "hu": "30 napon át:",
+            "it": "30 giorni:",
+            "pt-BR": "30 dias:",
+            "el": "30 μέρες:"
+          }
+        },
+        {
+          "y": 1836,
+          "taille": 56,
+          "couleur": "corail",
+          "largeur": 900,
+          "textes": {
+            "fr": "Total : 1 020 pompes",
+            "en": "Total: 1,020 push-ups",
+            "sr": "Ukupno: 1.020 sklekova",
+            "hu": "Összesen: 1020 fekvőtámasz",
+            "it": "Totale: 1.020 flessioni",
+            "pt-BR": "Total: 1.020 flexões",
+            "el": "Σύνολο: 1.020 κάμψεις"
+          }
+        }
+      ],
+      "tableau": {
+        "y": 491,
+        "pas": 84.73,
+        "parColonne": 15,
+        "colonnes": [
+          62,
+          552
+        ],
+        "largeur": 455,
+        "tailleLibelle": 54,
+        "tailleValeur": 50,
+        "ecart": 27,
+        "lignes": {
+          "fr": [
+            [
+              "Jour 1",
+              "10 pompes"
+            ],
+            [
+              "Jour 2",
+              "10 pompes"
+            ],
+            [
+              "Jour 3",
+              "15 pompes"
+            ],
+            [
+              "Jour 4",
+              "15 pompes"
+            ],
+            [
+              "Jour 5",
+              "20 pompes"
+            ],
+            [
+              "Jour 6",
+              "20 pompes"
+            ],
+            [
+              "Jour 7",
+              "repos"
+            ],
+            [
+              "Jour 8",
+              "25 pompes"
+            ],
+            [
+              "Jour 9",
+              "25 pompes"
+            ],
+            [
+              "Jour 10",
+              "30 pompes"
+            ],
+            [
+              "Jour 11",
+              "30 pompes"
+            ],
+            [
+              "Jour 12",
+              "35 pompes"
+            ],
+            [
+              "Jour 13",
+              "35 pompes"
+            ],
+            [
+              "Jour 14",
+              "repos"
+            ],
+            [
+              "Jour 15",
+              "40 pompes"
+            ],
+            [
+              "Jour 16",
+              "40 pompes"
+            ],
+            [
+              "Jour 17",
+              "45 pompes"
+            ],
+            [
+              "Jour 18",
+              "45 pompes"
+            ],
+            [
+              "Jour 19",
+              "50 pompes"
+            ],
+            [
+              "Jour 20",
+              "50 pompes"
+            ],
+            [
+              "Jour 21",
+              "50 pompes"
+            ],
+            [
+              "Jour 22",
+              "repos"
+            ],
+            [
+              "Jour 23",
+              "55 pompes"
+            ],
+            [
+              "Jour 24",
+              "55 pompes"
+            ],
+            [
+              "Jour 25",
+              "60 pompes"
+            ],
+            [
+              "Jour 26",
+              "60 pompes"
+            ],
+            [
+              "Jour 27",
+              "65 pompes"
+            ],
+            [
+              "Jour 28",
+              "65 pompes"
+            ],
+            [
+              "Jour 29",
+              "repos"
+            ],
+            [
+              "Jour 30",
+              "70 pompes"
+            ]
+          ],
+          "en": [
+            [
+              "Day 1",
+              "10 push-ups"
+            ],
+            [
+              "Day 2",
+              "10 push-ups"
+            ],
+            [
+              "Day 3",
+              "15 push-ups"
+            ],
+            [
+              "Day 4",
+              "15 push-ups"
+            ],
+            [
+              "Day 5",
+              "20 push-ups"
+            ],
+            [
+              "Day 6",
+              "20 push-ups"
+            ],
+            [
+              "Day 7",
+              "rest"
+            ],
+            [
+              "Day 8",
+              "25 push-ups"
+            ],
+            [
+              "Day 9",
+              "25 push-ups"
+            ],
+            [
+              "Day 10",
+              "30 push-ups"
+            ],
+            [
+              "Day 11",
+              "30 push-ups"
+            ],
+            [
+              "Day 12",
+              "35 push-ups"
+            ],
+            [
+              "Day 13",
+              "35 push-ups"
+            ],
+            [
+              "Day 14",
+              "rest"
+            ],
+            [
+              "Day 15",
+              "40 push-ups"
+            ],
+            [
+              "Day 16",
+              "40 push-ups"
+            ],
+            [
+              "Day 17",
+              "45 push-ups"
+            ],
+            [
+              "Day 18",
+              "45 push-ups"
+            ],
+            [
+              "Day 19",
+              "50 push-ups"
+            ],
+            [
+              "Day 20",
+              "50 push-ups"
+            ],
+            [
+              "Day 21",
+              "50 push-ups"
+            ],
+            [
+              "Day 22",
+              "rest"
+            ],
+            [
+              "Day 23",
+              "55 push-ups"
+            ],
+            [
+              "Day 24",
+              "55 push-ups"
+            ],
+            [
+              "Day 25",
+              "60 push-ups"
+            ],
+            [
+              "Day 26",
+              "60 push-ups"
+            ],
+            [
+              "Day 27",
+              "65 push-ups"
+            ],
+            [
+              "Day 28",
+              "65 push-ups"
+            ],
+            [
+              "Day 29",
+              "rest"
+            ],
+            [
+              "Day 30",
+              "70 push-ups"
+            ]
+          ],
+          "sr": [
+            [
+              "Dan 1",
+              "10 sklekova"
+            ],
+            [
+              "Dan 2",
+              "10 sklekova"
+            ],
+            [
+              "Dan 3",
+              "15 sklekova"
+            ],
+            [
+              "Dan 4",
+              "15 sklekova"
+            ],
+            [
+              "Dan 5",
+              "20 sklekova"
+            ],
+            [
+              "Dan 6",
+              "20 sklekova"
+            ],
+            [
+              "Dan 7",
+              "odmor"
+            ],
+            [
+              "Dan 8",
+              "25 sklekova"
+            ],
+            [
+              "Dan 9",
+              "25 sklekova"
+            ],
+            [
+              "Dan 10",
+              "30 sklekova"
+            ],
+            [
+              "Dan 11",
+              "30 sklekova"
+            ],
+            [
+              "Dan 12",
+              "35 sklekova"
+            ],
+            [
+              "Dan 13",
+              "35 sklekova"
+            ],
+            [
+              "Dan 14",
+              "odmor"
+            ],
+            [
+              "Dan 15",
+              "40 sklekova"
+            ],
+            [
+              "Dan 16",
+              "40 sklekova"
+            ],
+            [
+              "Dan 17",
+              "45 sklekova"
+            ],
+            [
+              "Dan 18",
+              "45 sklekova"
+            ],
+            [
+              "Dan 19",
+              "50 sklekova"
+            ],
+            [
+              "Dan 20",
+              "50 sklekova"
+            ],
+            [
+              "Dan 21",
+              "50 sklekova"
+            ],
+            [
+              "Dan 22",
+              "odmor"
+            ],
+            [
+              "Dan 23",
+              "55 sklekova"
+            ],
+            [
+              "Dan 24",
+              "55 sklekova"
+            ],
+            [
+              "Dan 25",
+              "60 sklekova"
+            ],
+            [
+              "Dan 26",
+              "60 sklekova"
+            ],
+            [
+              "Dan 27",
+              "65 sklekova"
+            ],
+            [
+              "Dan 28",
+              "65 sklekova"
+            ],
+            [
+              "Dan 29",
+              "odmor"
+            ],
+            [
+              "Dan 30",
+              "70 sklekova"
+            ]
+          ],
+          "hu": [
+            [
+              "1. nap",
+              "10 fekvő"
+            ],
+            [
+              "2. nap",
+              "10 fekvő"
+            ],
+            [
+              "3. nap",
+              "15 fekvő"
+            ],
+            [
+              "4. nap",
+              "15 fekvő"
+            ],
+            [
+              "5. nap",
+              "20 fekvő"
+            ],
+            [
+              "6. nap",
+              "20 fekvő"
+            ],
+            [
+              "7. nap",
+              "pihenő"
+            ],
+            [
+              "8. nap",
+              "25 fekvő"
+            ],
+            [
+              "9. nap",
+              "25 fekvő"
+            ],
+            [
+              "10. nap",
+              "30 fekvő"
+            ],
+            [
+              "11. nap",
+              "30 fekvő"
+            ],
+            [
+              "12. nap",
+              "35 fekvő"
+            ],
+            [
+              "13. nap",
+              "35 fekvő"
+            ],
+            [
+              "14. nap",
+              "pihenő"
+            ],
+            [
+              "15. nap",
+              "40 fekvő"
+            ],
+            [
+              "16. nap",
+              "40 fekvő"
+            ],
+            [
+              "17. nap",
+              "45 fekvő"
+            ],
+            [
+              "18. nap",
+              "45 fekvő"
+            ],
+            [
+              "19. nap",
+              "50 fekvő"
+            ],
+            [
+              "20. nap",
+              "50 fekvő"
+            ],
+            [
+              "21. nap",
+              "50 fekvő"
+            ],
+            [
+              "22. nap",
+              "pihenő"
+            ],
+            [
+              "23. nap",
+              "55 fekvő"
+            ],
+            [
+              "24. nap",
+              "55 fekvő"
+            ],
+            [
+              "25. nap",
+              "60 fekvő"
+            ],
+            [
+              "26. nap",
+              "60 fekvő"
+            ],
+            [
+              "27. nap",
+              "65 fekvő"
+            ],
+            [
+              "28. nap",
+              "65 fekvő"
+            ],
+            [
+              "29. nap",
+              "pihenő"
+            ],
+            [
+              "30. nap",
+              "70 fekvő"
+            ]
+          ],
+          "it": [
+            [
+              "Giorno 1",
+              "10 flessioni"
+            ],
+            [
+              "Giorno 2",
+              "10 flessioni"
+            ],
+            [
+              "Giorno 3",
+              "15 flessioni"
+            ],
+            [
+              "Giorno 4",
+              "15 flessioni"
+            ],
+            [
+              "Giorno 5",
+              "20 flessioni"
+            ],
+            [
+              "Giorno 6",
+              "20 flessioni"
+            ],
+            [
+              "Giorno 7",
+              "riposo"
+            ],
+            [
+              "Giorno 8",
+              "25 flessioni"
+            ],
+            [
+              "Giorno 9",
+              "25 flessioni"
+            ],
+            [
+              "Giorno 10",
+              "30 flessioni"
+            ],
+            [
+              "Giorno 11",
+              "30 flessioni"
+            ],
+            [
+              "Giorno 12",
+              "35 flessioni"
+            ],
+            [
+              "Giorno 13",
+              "35 flessioni"
+            ],
+            [
+              "Giorno 14",
+              "riposo"
+            ],
+            [
+              "Giorno 15",
+              "40 flessioni"
+            ],
+            [
+              "Giorno 16",
+              "40 flessioni"
+            ],
+            [
+              "Giorno 17",
+              "45 flessioni"
+            ],
+            [
+              "Giorno 18",
+              "45 flessioni"
+            ],
+            [
+              "Giorno 19",
+              "50 flessioni"
+            ],
+            [
+              "Giorno 20",
+              "50 flessioni"
+            ],
+            [
+              "Giorno 21",
+              "50 flessioni"
+            ],
+            [
+              "Giorno 22",
+              "riposo"
+            ],
+            [
+              "Giorno 23",
+              "55 flessioni"
+            ],
+            [
+              "Giorno 24",
+              "55 flessioni"
+            ],
+            [
+              "Giorno 25",
+              "60 flessioni"
+            ],
+            [
+              "Giorno 26",
+              "60 flessioni"
+            ],
+            [
+              "Giorno 27",
+              "65 flessioni"
+            ],
+            [
+              "Giorno 28",
+              "65 flessioni"
+            ],
+            [
+              "Giorno 29",
+              "riposo"
+            ],
+            [
+              "Giorno 30",
+              "70 flessioni"
+            ]
+          ],
+          "pt-BR": [
+            [
+              "Dia 1",
+              "10 flexões"
+            ],
+            [
+              "Dia 2",
+              "10 flexões"
+            ],
+            [
+              "Dia 3",
+              "15 flexões"
+            ],
+            [
+              "Dia 4",
+              "15 flexões"
+            ],
+            [
+              "Dia 5",
+              "20 flexões"
+            ],
+            [
+              "Dia 6",
+              "20 flexões"
+            ],
+            [
+              "Dia 7",
+              "descanso"
+            ],
+            [
+              "Dia 8",
+              "25 flexões"
+            ],
+            [
+              "Dia 9",
+              "25 flexões"
+            ],
+            [
+              "Dia 10",
+              "30 flexões"
+            ],
+            [
+              "Dia 11",
+              "30 flexões"
+            ],
+            [
+              "Dia 12",
+              "35 flexões"
+            ],
+            [
+              "Dia 13",
+              "35 flexões"
+            ],
+            [
+              "Dia 14",
+              "descanso"
+            ],
+            [
+              "Dia 15",
+              "40 flexões"
+            ],
+            [
+              "Dia 16",
+              "40 flexões"
+            ],
+            [
+              "Dia 17",
+              "45 flexões"
+            ],
+            [
+              "Dia 18",
+              "45 flexões"
+            ],
+            [
+              "Dia 19",
+              "50 flexões"
+            ],
+            [
+              "Dia 20",
+              "50 flexões"
+            ],
+            [
+              "Dia 21",
+              "50 flexões"
+            ],
+            [
+              "Dia 22",
+              "descanso"
+            ],
+            [
+              "Dia 23",
+              "55 flexões"
+            ],
+            [
+              "Dia 24",
+              "55 flexões"
+            ],
+            [
+              "Dia 25",
+              "60 flexões"
+            ],
+            [
+              "Dia 26",
+              "60 flexões"
+            ],
+            [
+              "Dia 27",
+              "65 flexões"
+            ],
+            [
+              "Dia 28",
+              "65 flexões"
+            ],
+            [
+              "Dia 29",
+              "descanso"
+            ],
+            [
+              "Dia 30",
+              "70 flexões"
+            ]
+          ],
+          "el": [
+            [
+              "Μέρα 1",
+              "10 κάμψεις"
+            ],
+            [
+              "Μέρα 2",
+              "10 κάμψεις"
+            ],
+            [
+              "Μέρα 3",
+              "15 κάμψεις"
+            ],
+            [
+              "Μέρα 4",
+              "15 κάμψεις"
+            ],
+            [
+              "Μέρα 5",
+              "20 κάμψεις"
+            ],
+            [
+              "Μέρα 6",
+              "20 κάμψεις"
+            ],
+            [
+              "Μέρα 7",
+              "ξεκούραση"
+            ],
+            [
+              "Μέρα 8",
+              "25 κάμψεις"
+            ],
+            [
+              "Μέρα 9",
+              "25 κάμψεις"
+            ],
+            [
+              "Μέρα 10",
+              "30 κάμψεις"
+            ],
+            [
+              "Μέρα 11",
+              "30 κάμψεις"
+            ],
+            [
+              "Μέρα 12",
+              "35 κάμψεις"
+            ],
+            [
+              "Μέρα 13",
+              "35 κάμψεις"
+            ],
+            [
+              "Μέρα 14",
+              "ξεκούραση"
+            ],
+            [
+              "Μέρα 15",
+              "40 κάμψεις"
+            ],
+            [
+              "Μέρα 16",
+              "40 κάμψεις"
+            ],
+            [
+              "Μέρα 17",
+              "45 κάμψεις"
+            ],
+            [
+              "Μέρα 18",
+              "45 κάμψεις"
+            ],
+            [
+              "Μέρα 19",
+              "50 κάμψεις"
+            ],
+            [
+              "Μέρα 20",
+              "50 κάμψεις"
+            ],
+            [
+              "Μέρα 21",
+              "50 κάμψεις"
+            ],
+            [
+              "Μέρα 22",
+              "ξεκούραση"
+            ],
+            [
+              "Μέρα 23",
+              "55 κάμψεις"
+            ],
+            [
+              "Μέρα 24",
+              "55 κάμψεις"
+            ],
+            [
+              "Μέρα 25",
+              "60 κάμψεις"
+            ],
+            [
+              "Μέρα 26",
+              "60 κάμψεις"
+            ],
+            [
+              "Μέρα 27",
+              "65 κάμψεις"
+            ],
+            [
+              "Μέρα 28",
+              "65 κάμψεις"
+            ],
+            [
+              "Μέρα 29",
+              "ξεκούραση"
+            ],
+            [
+              "Μέρα 30",
+              "70 κάμψεις"
+            ]
+          ]
+        }
+      },
+      "fond": "images/fond/7538487337748090134/3.jpg"
+    },
+    {
+      "image": "images/source/7538487337748090134/3.jpg",
+      "effacer": {
+        "zones": [],
+        "seuil": 90,
+        "dilate": 6,
+        "tout": [
+          [
+            20,
+            40,
+            1040,
+            1850
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "y": 790,
+          "taille": 130,
+          "couleur": "noir",
+          "largeur": 1000,
+          "textes": {
+            "fr": "Suis tes protéines",
+            "en": "Track your protein",
+            "sr": "Prati proteine",
+            "hu": "Kövesd a fehérjét",
+            "it": "Traccia le proteine",
+            "pt-BR": "Anote suas proteínas",
+            "el": "Κατέγραψε πρωτεΐνη"
+          }
+        },
+        {
+          "y": 910,
+          "taille": 80,
+          "couleur": "corail",
+          "largeur": 1000,
+          "textes": {
+            "fr": "J’utilise l’appli Calyra",
+            "en": "I use the Calyra app",
+            "sr": "Koristim aplikaciju Calyra",
+            "hu": "A Calyra alkalmazást használom",
+            "it": "Io uso l’app Calyra",
+            "pt-BR": "Eu uso o app Calyra",
+            "el": "Χρησιμοποιώ την εφαρμογή Calyra"
+          }
+        }
+      ],
+      "calyra": {
+        "x": 110,
+        "y": 1080,
+        "largeur": 860,
+        "colonne": "proteines",
+        "carte": {
+          "fr": {
+            "calories": "Calories",
+            "proteines": "Protéines",
+            "lipides": "Lipides",
+            "glucides": "Glucides"
+          },
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7538487337748090134/3-vide.jpg"
+    },
+    {
+      "image": "images/source/7538487337748090134/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            20,
+            60,
+            1040,
+            410
+          ]
+        ],
+        "seuil": 20,
+        "dilate": 10
+      },
+      "blocs": [
+        {
+          "y": 173,
+          "taille": 103,
+          "couleur": "noir",
+          "accent": "vert",
+          "ombre": false,
+          "largeur": 1000,
+          "textes": {
+            "fr": "*Abonne-toi* pour plus de",
+            "en": "*Follow* for more",
+            "sr": "*Zaprati* za još",
+            "hu": "*Kövess* még több",
+            "it": "*Seguimi* per altri",
+            "pt-BR": "*Me segue* pra mais",
+            "el": "*Ακολούθησε* για περισσότερες"
+          }
+        },
+        {
+          "y": 445,
+          "taille": 205,
+          "couleur": "vert",
+          "ombre": true,
+          "largeur": 1000,
+          "textes": {
+            "fr": "séances",
+            "en": "workouts",
+            "sr": "treninga",
+            "hu": "edzésért",
+            "it": "allenamenti",
+            "pt-BR": "treinos",
+            "el": "προπονήσεις"
+          }
+        }
+      ],
+      "fond": "images/fond/7538487337748090134/4.jpg"
+    }
+  ]
+}

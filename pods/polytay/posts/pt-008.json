@@ -11,7 +11,8 @@
   "de": "was ich sonntags mache, um montags klüger zu sein",
   "sk": "nedeľné zvyky, vďaka ktorým si v pondelok rozhľadenejšia",
   "sv": "söndagsvanor som gör dig smartare till måndag",
-  "pt-BR": "hábitos de domingo que te deixam mais culta na segunda"
+  "pt-BR": "hábitos de domingo que te deixam mais culta na segunda",
+  "hu": "vasárnapi szokások, amiktől hétfőre okosabb leszel"
  },
  "legendes": {
   "en": "a slow sunday can still teach you something. save it for this weekend <3 #girlblogger #selfimprovement #sundayreset #learning #booktok",
@@ -24,7 +25,8 @@
   "de": "auch ein langsamer sonntag kann dir etwas beibringen. speicher es für dieses wochenende <3 #girlblogger #selbstverbesserung #sonntag #lernen #booktokdeutschland",
   "sk": "aj pomalá nedeľa ťa môže niečo naučiť. ulož si to na tento víkend <3 #girlblogger #osobnyrozvoj #nedela #ucenie #booktok",
   "sv": "en lugn söndag kan också lära dig något. spara den till helgen <3 #girlblogger #självutveckling #söndag #lärande #booktoksverige",
-  "pt-BR": "um domingo devagar também pode te ensinar alguma coisa. salva pro fim de semana <3 #girlblogger #autodesenvolvimento #domingo #aprender #booktokbrasil"
+  "pt-BR": "um domingo devagar também pode te ensinar alguma coisa. salva pro fim de semana <3 #girlblogger #autodesenvolvimento #domingo #aprender #booktokbrasil",
+  "hu": "egy lassú vasárnap is taníthat valamit. mentsd el hétvégére <3 #girlblogger #önfejlesztés #vasárnap #tanulás #booktok"
  },
  "musique": {
   "titre": "Solace",
@@ -99,6 +101,9 @@
    },
    "pt-BR": {
     "titre": "hábitos de domingo\nque te deixam\nmais culta\nna segunda"
+   },
+   "hu": {
+    "titre": "vasárnapi szokások,\namiktől hétfőre\nokosabb leszel"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Uma hora, sem música, sem podcast. caminha por um lugar onde você nunca foi e repara nos nomes das ruas e nas datas dos prédios.",
      "Sua cabeça fica quieta o bastante pra pensar de verdade, e você volta cheia de perguntas"
+    ]
+   },
+   "hu": {
+    "titre": "1. lassú séta fülhallgató nélkül",
+    "paragraphes": [
+     "Egy óra, se zene, se podcast. sétálj olyan helyre, ahol még sosem voltál, és figyeld az utcaneveket és az évszámokat a házakon.",
+     "A fejed elcsendesedik annyira, hogy tényleg gondolkodj, és kérdésekkel térsz haza"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Não faz o museu inteiro. escolhe uma sala, olha tudo com calma e lê cada plaquinha.",
      "Você sai menos cansada, e lembra de tudo"
     ]
+   },
+   "hu": {
+    "titre": "2. egy múzeumi terem",
+    "paragraphes": [
+     "Ne az egész múzeumot. válassz egy termet, nézz meg benne mindent lassan, és olvasd el minden kis feliratot.",
+     "Kevésbé fáradtan jössz ki, és mindenre emlékszel"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "O Sophia me dá uma aula por dia, escrita por professores de verdade. no domingo é história ou filosofia, com um quiz no final.",
      "Dez minutos, e a segunda começa com algo novo na cabeça"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a hét előtt",
+    "paragraphes": [
+     "A Sophia napi egy leckét ad, igazi professzorok írják. vasárnaponként történelem vagy filozófia, utána egy kis kvízzel.",
+     "Tíz perc, és a hétfő valami újjal indul a fejemben"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Leva o livro que você vive evitando pra um café e dá uma hora pra ele. nada de celular na mesa, só um lápis.",
      "Livro difícil fica mais leve com um café. e uma hora por semana termina ele"
     ]
+   },
+   "hu": {
+    "titre": "4. egy kávézó és egy nehéz könyv",
+    "paragraphes": [
+     "Vidd el a könyvet, amit folyton kerülsz, egy kávézóba, és adj neki egy órát. telefon nincs az asztalon, csak egy ceruza.",
+     "Egy kávéval a nehéz könyvek is könnyebbek. heti egy óra, és a végére érsz"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Faz algo simples no forno e lê a história dele enquanto assa. dizem que o pão de banana ficou popular nos anos 1930.",
      "Você ganha uma mini aula de história, e o apê inteiro fica com um cheiro incrível"
     ]
+   },
+   "hu": {
+    "titre": "5. sütés egy történettel",
+    "paragraphes": [
+     "Süss valami egyszerűt, és olvass utána a történetének, amíg a sütőben van. azt mondják, a banánkenyér az 1930-as években lett népszerű.",
+     "Kapsz egy kis történelemórát, és az egész lakás csodás illatú"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "obrigada por assistir",
      "salva e me segue"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

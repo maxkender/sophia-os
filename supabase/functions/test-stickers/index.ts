@@ -1,6 +1,6 @@
 import { ocrSlideImport } from "../_shared/gemini.ts";
 import { lireParLots, lireTout } from "../_shared/lots.ts";
-import { avecReprise, slidesAvecImage } from "../_shared/nettoyage_stickers.ts";
+import { avecReprise, slidesAvecImage, verdictStickersImport } from "../_shared/nettoyage_stickers.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
 /**
@@ -15,12 +15,15 @@ import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared
  *     (passe-droit : la règle ne les vise pas) — lecture paginée, PostgREST
  *     plafonnant une réponse à 1 000 lignes.
  *   { action: "analyser", contenuId }
- *     → { id, rejete, contenu, slides: [{ position, url, sticker, texte, erreur? }] }
+ *     → { id, rejete, promo, contenu, slides: [{ position, url, sticker, texte, erreur? }] }
  *     l'OCR d'import sur chaque slide, en parallèle ; `sticker` vaut "pub",
- *     "contenu" ou null. `rejete` : au moins une pub (le TikTok ne serait pas
- *     importé) ; `contenu` : au moins un sticker de contenu (importé quand
- *     même). L'import s'arrête à la première pub ; ici toutes les slides sont
- *     lues, pour montrer lesquelles.
+ *     "contenu" ou null, et pour une pub sa `forme`. Depuis le 11/12
+ *     (`verdictStickersImport`) : `rejete` si une pub est sur la couverture ou
+ *     s'il reste deux slides promo gardées (le TikTok ne serait pas importé) ;
+ *     `retirees` : les slides qui ne sont que de la pub, retirées du post ;
+ *     `promo` : la slide promo gardée (son sticker effacé, ou son image
+ *     remplacée) ; `contenu` : au moins un sticker de contenu (importé quand
+ *     même). Ici toutes les slides sont lues, pour montrer lesquelles.
  *
  * Une slide dont l'image n'a pas pu être téléchargée est rejouée
  * (`avecReprise`) ; si elle échoue encore, elle porte `erreur`.
@@ -94,8 +97,8 @@ async function analyser(contenuId: string) {
   const slides = await Promise.all(
     slidesAvecImage(data.structure_slides).map(async ({ position, url }) => {
       try {
-        const { texte, sticker } = await avecReprise(() => ocrSlideImport(url));
-        return { position, url, sticker, texte };
+        const { texte, sticker, forme } = await avecReprise(() => ocrSlideImport(url));
+        return { position, url, sticker, ...(forme ? { forme } : {}), texte };
       } catch (error) {
         return { position, url, sticker: null, texte: "", erreur: messageErreur(error) };
       }
@@ -103,7 +106,7 @@ async function analyser(contenuId: string) {
   );
   return {
     id: contenuId,
-    rejete: slides.some((s) => s.sticker === "pub"),
+    ...verdictStickersImport(slides),
     contenu: slides.some((s) => s.sticker === "contenu"),
     slides,
   };

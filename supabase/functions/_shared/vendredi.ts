@@ -109,11 +109,19 @@ export interface Seuils {
   viral_vues: number;
   /** 05/12 (Max) : en dessous de ce nombre de posts bas d'affilée, le shadowban est ponctuel. */
   ponctuel_posts: number;
+  /**
+   * 11/12 (Max) : « les pas sûr c'est tous ceux qui sont vraiment dans un ventre mou (les 30/40 % les plus faibles) ».
+   * La part des comptes qui postent (au moins ventre_mou_posts_min posts en 28 j) qui tombent en « pas sûr » :
+   * le seuil ventre_mou_part est recalculé à chaque calcul sur la population (voir partVentreMou). Entre 0 et 1.
+   */
+  ventre_mou_quantile: number;
+  /** 11/12 (Max) : « il faut kill quelqu'un que si moins de 4 posts depuis le début de la semaine ». */
+  absent_posts_min: number;
 }
 
 export const SEUILS_DEFAUT: Seuils = {
   shadowban_vues: 100, fidele_semaines: 2, ventre_mou_part: 0.5, ventre_mou_posts_min: 5,
-  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6,
+  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6, ventre_mou_quantile: 0.35, absent_posts_min: 4,
 };
 
 /**
@@ -233,7 +241,27 @@ export function lireSeuils(v: unknown): Seuils {
     shadowban_vues: n("shadowban_vues"), fidele_semaines: n("fidele_semaines"), ventre_mou_part: n("ventre_mou_part"),
     ventre_mou_posts_min: n("ventre_mou_posts_min"), moyenne_haute: n("moyenne_haute"), viral_vues: n("viral_vues"),
     ponctuel_posts: n("ponctuel_posts"),
+    absent_posts_min: n("absent_posts_min"),
+    ventre_mou_quantile: Number(o.ventre_mou_quantile) > 0 && Number(o.ventre_mou_quantile) < 1
+      ? Number(o.ventre_mou_quantile) : SEUILS_DEFAUT.ventre_mou_quantile,
   };
+}
+
+/**
+ * 11/12 (Max) : le ventre mou n'est plus un ratio fixe mais les ventre_mou_quantile (35 %) plus faibles des comptes
+ * qui postent, mesurés par médiane 28 j / médiane de référence. Rend le ratio à passer en ventre_mou_part :
+ * un compte est « pas sûr » si med28 < ratio × med_ref. Sans population, le ratio fixe du réglage reste.
+ */
+export function partVentreMou(
+  entrees: Pick<EntreeVendredi, "n28" | "med28" | "med_ref">[],
+  s: Seuils,
+): number {
+  const ratios = entrees
+    .filter((e) => e.n28 >= s.ventre_mou_posts_min && e.med28 !== null && !!e.med_ref && e.med_ref > 0)
+    .map((e) => (e.med28 as number) / (e.med_ref as number))
+    .sort((a, b) => a - b);
+  if (ratios.length < 10) return s.ventre_mou_part;
+  return ratios[Math.min(ratios.length - 1, Math.floor(s.ventre_mou_quantile * ratios.length))]!;
 }
 
 /**
@@ -292,9 +320,9 @@ export function estExcuse(e: Pick<EntreeVendredi, "jours_excuses" | "pause_en_co
 }
 
 /** Les posts du relevé Apify publiés dans la semaine (lundi 00:00 → samedi 00:00, heure de Paris). */
-export function postsDansSemaine(createTimes: (number | null)[], lundi: string): number {
+export function postsDansSemaine(createTimes: (number | null)[], lundi: string, jours = 5): number {
   const jourParis = (s: number) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(s * 1000));
-  const fin = ajouterJours(lundi, 4);
+  const fin = ajouterJours(lundi, jours - 1);
   return createTimes.filter((t): t is number => typeof t === "number" && t > 0)
     .filter((t) => {
       const j = jourParis(t);
@@ -443,13 +471,24 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
           drapeaux: [...drapeaux, "liens_non_colles"],
         };
       }
+      // 11/12 (Max) : kill seulement sous 4 posts depuis le lundi (liens ou TikTok) ; au-dessus, la règle « absent »
+      // ne joue pas et le compte passe aux règles suivantes (rentabilité, ventre mou).
+      const postes = Math.max(e.faits_semaine, apify.posts_semaine);
+      if (postes >= s.absent_posts_min) return classerApresRegle(e, apify, lundi, s, rentab, drapeaux);
     }
     if (e.support_ouvert) {
       return { categorie: "pas_sur", decision: "keep", raison: `Règle « ${e.regle_ckd.regle} », mais une demande support est ouverte`, drapeaux };
     }
-    return { categorie: "regle_ckd", decision: "kill_pay", raison: `Règle du samedi « ${e.regle_ckd.regle} »`, drapeaux };
+    return { categorie: "regle_ckd", decision: "kill_pay", raison: raisonRegleCkd(e, apify), drapeaux };
   }
 
+  return classerApresRegle(e, apify, lundi, s, rentab, drapeaux);
+}
+
+/** Les règles après celles du samedi : rentabilité, ventre mou, sinon rien à signaler. */
+function classerApresRegle(
+  e: EntreeVendredi, _apify: PreuveApify | null, lundi: string, s: Seuils, rentab: Rentabilite, drapeaux: string[],
+): Classement {
   // g. Pas rentable (08/12, Max) : « si c'est le premier compte de la personne […] on le recreate ; si c'est le deuxième
   // compte qui est en dessous du seuil, là on va vraiment le kill ». Jamais exécuté sans Max.
   const cher = pasRentable(e, rentab, lundi);
@@ -470,6 +509,24 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
   }
 
   return { categorie: "ok", decision: "keep", raison: "Rien à signaler", drapeaux };
+}
+
+/** 11/12 (Max) : « la cause du kill doit être précise » : la règle du samedi dite avec ses chiffres. */
+export function raisonRegleCkd(
+  e: Pick<EntreeVendredi, "regle_ckd" | "faits_semaine" | "echus_semaine" | "med28" | "med_ref" | "max28" | "n28">,
+  apify: PreuveApify | null,
+): string {
+  const r = e.regle_ckd?.regle ?? "?";
+  const tiktok = apify && apify.statut !== "echec" ? ` ; ${apify.posts_semaine} post(s) vus sur TikTok` : "";
+  if (r === "absent") {
+    return `Absent : ${e.faits_semaine} post(s) faits sur ${e.echus_semaine} prévus cette semaine${tiktok}`;
+  }
+  const perf = e.med28 !== null
+    ? `médiane 28 j ${e.med28} vues contre ${e.med_ref ?? "?"} de référence, meilleur post ${e.max28 ?? "?"} (${e.n28} posts)`
+    : "pas de vues mesurées";
+  if (r === "anciens") return `Ancien compte trop faible sur 28 jours : ${perf}`;
+  if (r === "premiere_semaine") return `Première semaine trop faible : ${perf}`;
+  return `Règle du samedi « ${r} » : ${perf}`;
 }
 
 /** L'historique montré à Max, sur chaque ligne. */

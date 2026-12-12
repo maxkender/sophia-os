@@ -16,6 +16,7 @@ import {
   integrerApplication,
   type PlacementApplicationEntree,
   positionsAutorisees,
+  texteQuasiVide,
   variantesValidesApplication,
 } from "./placement_application.ts";
 
@@ -313,4 +314,27 @@ Deno.test("slide de fin : sans elle (ou ailleurs qu'à la position imposée), le
     construirePromptPlacementApplication({ ...e, positionImposee: 3 }),
     construirePromptPlacementApplication({ ...e, positionImposee: 3, slideFin: undefined }),
   );
+});
+
+Deno.test("1084 : une slide pub qui n'est qu'un numéro est « quasi vide » ; un vrai conseil ne l'est pas", () => {
+  for (const t of ["5.", " 10. ", "3)", "", null, "•", "🔥 5.", "JournAI app"]) assert(texteQuasiVide(t), String(t));
+  for (const t of ["5. Track your macros with JournAI", "10. Remember how you felt that day"]) {
+    assert(!texteQuasiVide(t), t);
+  }
+});
+
+Deno.test("1084 : slide pub remplacée sur place : son texte d'origine est montré, ni « AJOUTÉE » ni slide vide", () => {
+  const prompt = construirePromptPlacementApplication({
+    masterPrompt: "Prompt Calyra.",
+    slides: [{ position: 1, text: "gym tips" }, { position: 2, text: "1. eat protein" }, { position: 3, text: "2. track with JournAI daily" }],
+    caption: "",
+    langue: "en",
+    application: { slug: "calyra", nom: "Calyra" },
+    positionImposee: 3,
+    slideFin: { position: 3, visuel: "un plat", remplace: true },
+  });
+  assertStringIncludes(prompt, `Slide 3 : "2. track with JournAI daily" (slide pub d'une autre appli ; sa nouvelle image : un plat)`);
+  assertStringIncludes(prompt, "La slide 3 faisait la pub d'une autre appli");
+  assertStringIncludes(prompt, "à ±20 %");
+  assert(!prompt.includes("AJOUTÉE"));
 });

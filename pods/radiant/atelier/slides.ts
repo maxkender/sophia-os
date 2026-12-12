@@ -87,6 +87,9 @@ export type Zone = {
   espace?: number;
   /** Contour de la couleur du texte (en em) pour l'épaissir : sa graisse tombe entre deux fichiers de police. */
   trait?: number;
+  /** Couleur du cerne sous le texte (écriture classique de TikTok, blanc cerné de noir), et son épaisseur totale en em. */
+  contour?: string;
+  epaisseurContour?: number;
   /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
   police?: "arrondie";
   /** Taille de départ ; sinon celle du type. */
@@ -666,6 +669,13 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       const m = ctx.measureText(ln);
       // Centré sur l'encre, comme ses textes ; à gauche, le bord de l'encre sur x.
       const lx = align === "centre" ? ex + (el - (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + m.actualBoundingBoxLeft : ex + m.actualBoundingBoxLeft;
+      // Le cerne de l'écriture classique de TikTok (texte blanc cerné de noir) : tracé sous le texte.
+      if (z.contour) {
+        ctx.strokeStyle = z.contour;
+        ctx.lineWidth = r.taille * (z.epaisseurContour ?? 0.2);
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, lx, base0 + i * r.taille * pas);
+      }
       ctx.fillText(ln, lx, base0 + i * r.taille * pas);
       // Sa police arrondie est épaissie (gras simulé) : un contour de la même couleur ; `trait` fait de même ailleurs.
       if (z.police === "arrondie" || z.trait) {

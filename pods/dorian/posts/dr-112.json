@@ -1,0 +1,200 @@
+{
+ "id": "dr-112",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7697733839241694485",
+  "vues": 30200,
+  "publie_le": "2026-10-17",
+  "accroche": "10/10 Ways to Get Disgustingly Good at Physics"
+ },
+ "titre": {
+  "en": "10/10 ways to get disgustingly good at physics",
+  "es-419": "10/10 formas de ser buenísimo en física",
+  "nl": "10/10 manieren om walgelijk goed te worden in fysica",
+  "sr": "10/10 načina da postaneš odvratno dobar u fizici",
+  "sk": "10/10 spôsobov, ako byť nechutne dobrý vo fyzike"
+ },
+ "legendes": {
+  "en": "#physics #smarttok #college #lockedin",
+  "es-419": "#física #ciencia #universidad #aprender",
+  "nl": "#natuurkunde #wetenschap #studeren #leren",
+  "sr": "#fizika #nauka #fakultet #znanje",
+  "sk": "#fyzika #veda #vysokáškola #učenie"
+ },
+ "musique": {
+  "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
+  "url": "https://www.tiktok.com/music/original-sound-7550638270103996417"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 10/10 Ways to Get Disgustingly Good at Physics », 30,2 k vues, 17/10) : ses quatre méthodes réécrites ; sa slide d'appli (la dernière) devient l'item Sophia « Knowing more » au milieu (3e), téléphone « quiz ». Images Seedream sans visage. En, es-419, nl, sr, sk.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "10/10 ways to get disgustingly good at physics",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(no genius required)"
+   },
+   "es-419": {
+    "titre": "10/10 formas de ser buenísimo en física",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(no hace falta ser genio)"
+   },
+   "nl": {
+    "titre": "10/10 manieren om walgelijk goed te worden in fysica",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(geen genie nodig)"
+   },
+   "sr": {
+    "titre": "10/10 načina da postaneš odvratno dobar u fizici",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(ne moraš biti genije)"
+   },
+   "sk": {
+    "titre": "10/10 spôsobov, ako byť nechutne dobrý vo fyzike",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(nemusíš byť génius)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Learn it conceptually",
+    "texte": "don't just memorize f = ma. get what it says: push harder and it speeds up faster. make it heavier and you need more force for the same push",
+    "image": "images/voiture-piste.jpg"
+   },
+   "es-419": {
+    "titre": "Apréndela por conceptos",
+    "texte": "no solo memorices f = ma. entiende lo que dice: empuja más fuerte y acelera más. hazlo más pesado y necesitas más fuerza para el mismo empujón",
+    "image": "images/voiture-piste.jpg"
+   },
+   "nl": {
+    "titre": "Leer het conceptueel",
+    "texte": "leer f = ma niet alleen uit je hoofd. snap wat het zegt: harder duwen, sneller versnellen. maak het zwaarder en je hebt meer kracht nodig voor dezelfde duw",
+    "image": "images/voiture-piste.jpg"
+   },
+   "sr": {
+    "titre": "Uči kroz koncepte",
+    "texte": "nemoj samo da zapamtiš f = ma. shvati šta kaže: guraš jače, ubrzava brže. napraviš ga težim, treba ti više sile za isto guranje",
+    "image": "images/voiture-piste.jpg"
+   },
+   "sk": {
+    "titre": "Uč sa ju v súvislostiach",
+    "texte": "nebifľuj len f = ma. pochop, čo hovorí: tlačíš silnejšie, zrýchľuje rýchlejšie. sprav to ťažšie a na rovnaké potlačenie potrebuješ viac sily",
+    "image": "images/voiture-piste.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Draw what's happening",
+    "texte": "sketch the forces on an object, the path of a ray of light, the shape of a wave. a drawing shows mistakes an equation hides",
+    "image": "images/croquis-forces.jpg"
+   },
+   "es-419": {
+    "titre": "Dibuja lo que pasa",
+    "texte": "dibuja las fuerzas sobre un objeto, el camino de un rayo de luz, la forma de una onda. un dibujo muestra errores que una ecuación esconde",
+    "image": "images/croquis-forces.jpg"
+   },
+   "nl": {
+    "titre": "Teken wat er gebeurt",
+    "texte": "schets de krachten op een voorwerp, de baan van een lichtstraal, de vorm van een golf. een tekening laat fouten zien die een formule verbergt",
+    "image": "images/croquis-forces.jpg"
+   },
+   "sr": {
+    "titre": "Nacrtaj šta se dešava",
+    "texte": "skiciraj sile na predmetu, putanju zraka svetlosti, oblik talasa. crtež pokazuje greške koje jednačina krije",
+    "image": "images/croquis-forces.jpg"
+   },
+   "sk": {
+    "titre": "Nakresli, čo sa deje",
+    "texte": "naskicuj sily na predmete, dráhu lúča svetla, tvar vlny. kresba ukáže chyby, ktoré rovnica skryje",
+    "image": "images/croquis-forces.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "physics makes more sense when you know where the ideas came from. i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Saber más",
+    "texte": "la física tiene más sentido cuando sabes de dónde salieron las ideas. leo un curso corto al día en la app sophia, escrito por profesores universitarios de verdad",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Meer weten",
+    "texte": "natuurkunde wordt logischer als je weet waar de ideeën vandaan komen. ik lees elke dag één korte cursus in de sophia-app, geschreven door echte universiteitsprofessoren",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Znati više",
+    "texte": "fizika ima više smisla kad znaš odakle ideje potiču. svaki dan pročitam jedan kratak kurs u aplikaciji sophia, koji pišu pravi univerzitetski profesori",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Vedieť viac",
+    "texte": "fyzika dáva väčší zmysel, keď vieš, odkiaľ tie myšlienky prišli. každý deň si prečítam jeden krátky kurz v aplikácii sophia, ktorý píšu skutoční univerzitní profesori",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Build physical intuition",
+    "texte": "before solving, guess the answer. push a shopping cart twice as hard: what happens to its acceleration if the mass stays the same? then check your guess with the math",
+    "image": "images/caddie-allee.jpg"
+   },
+   "es-419": {
+    "titre": "Desarrolla intuición física",
+    "texte": "antes de resolver, adivina la respuesta. empuja un carrito del súper el doble de fuerte: ¿qué pasa con su aceleración si la masa no cambia? luego revisa tu respuesta con las cuentas",
+    "image": "images/caddie-allee.jpg"
+   },
+   "nl": {
+    "titre": "Bouw natuurkundig gevoel op",
+    "texte": "raad eerst het antwoord. duw een winkelwagen twee keer zo hard: wat gebeurt er met de versnelling als de massa gelijk blijft? check daarna je gok met de berekening",
+    "image": "images/caddie-allee.jpg"
+   },
+   "sr": {
+    "titre": "Razvij fizičku intuiciju",
+    "texte": "pre rešavanja, pogodi odgovor. gurni kolica u prodavnici duplo jače: šta se dešava sa ubrzanjem ako masa ostane ista? onda proveri pogodak računom",
+    "image": "images/caddie-allee.jpg"
+   },
+   "sk": {
+    "titre": "Buduj si fyzikálnu intuíciu",
+    "texte": "pred riešením odhadni výsledok. tlač nákupný vozík dvakrát silnejšie: čo sa stane so zrýchlením, ak hmotnosť ostane rovnaká? potom odhad over výpočtom",
+    "image": "images/caddie-allee.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Explain it to a five-year-old",
+    "texte": "try explaining gravity, electricity or inertia with simple words and everyday examples. if you need a paragraph of jargon, go back and learn it again",
+    "image": "images/cubes-bois-balle.jpg"
+   },
+   "es-419": {
+    "titre": "Explícaselo a un niño de cinco años",
+    "texte": "intenta explicar la gravedad, la electricidad o la inercia con palabras simples y ejemplos del día a día. si necesitas un párrafo de tecnicismos, vuelve a aprenderlo",
+    "image": "images/cubes-bois-balle.jpg"
+   },
+   "nl": {
+    "titre": "Leg het uit aan een kind van vijf",
+    "texte": "probeer zwaartekracht, elektriciteit of traagheid uit te leggen met simpele woorden en alledaagse voorbeelden. heb je een alinea jargon nodig, leer het dan opnieuw",
+    "image": "images/cubes-bois-balle.jpg"
+   },
+   "sr": {
+    "titre": "Objasni to petogodišnjaku",
+    "texte": "probaj da objasniš gravitaciju, struju ili inerciju prostim rečima i primerima iz života. ako ti treba pasus žargona, vrati se i nauči ponovo",
+    "image": "images/cubes-bois-balle.jpg"
+   },
+   "sk": {
+    "titre": "Vysvetli to päťročnému",
+    "texte": "skús vysvetliť gravitáciu, elektrinu alebo zotrvačnosť jednoduchými slovami a príkladmi zo života. ak potrebuješ odsek odborných slov, vráť sa a nauč sa to znova",
+    "image": "images/cubes-bois-balle.jpg"
+   }
+  }
+ ]
+}

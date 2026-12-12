@@ -1,0 +1,2566 @@
+{
+ "id": "ik-013",
+ "format": "remake",
+ "type_bleo": "declinaison",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@inkform.fit/photo/7689133098130214174",
+  "vues": 291100,
+  "publie_le": "2026-09-24",
+  "accroche": "GYM | AT HOME"
+ },
+ "titre": {
+  "en": "gym or at home? the same muscles, two ways to train them",
+  "hu": "terem vagy otthon? ugyanazok az izmok, kétféle edzéssel",
+  "sr": "teretana ili kod kuće? isti mišići, dva načina treninga",
+  "it": "palestra o casa? gli stessi muscoli, due modi di allenarli",
+  "ro": "sală sau acasă? aceiași mușchi, două feluri de a-i antrena",
+  "pt-BR": "academia ou em casa? os mesmos músculos, dois jeitos de treinar",
+  "tr": "salon mu ev mi? aynı kaslar, iki farklı antrenman"
+ },
+ "legendes": {
+  "en": "no gym? no excuse 💗 glutes, back, quads and chest, at the gym or at home. save it for your next workout\n\n#gymtok #gymgirl #fitness #homeworkout #workoutplan",
+  "hu": "nincs terem? nincs kifogás 💗 fenék, hát, comb és mell, teremben vagy otthon. mentsd el a következő edzésre\n\n#fitness #edzés #otthoniedzés #edzésterv #konditerem",
+  "sr": "nemaš teretanu? nema izgovora 💗 gluteusi, leđa, kvadricepsi i grudi, u teretani ili kod kuće. sačuvaj za sledeći trening\n\n#fitnes #trening #teretana #treningkodkuce #plantreninga",
+  "it": "niente palestra? niente scuse 💗 glutei, schiena, quadricipiti e petto, in palestra o a casa. salvalo per il prossimo allenamento\n\n#fitness #palestra #allenamentoacasa #schedadallenamento #gymgirl",
+  "ro": "nu ai sală? nicio scuză 💗 fesieri, spate, cvadricepși și piept, la sală sau acasă. salvează-l pentru următorul antrenament\n\n#fitness #sala #antrenamentacasa #antrenament #gymgirl",
+  "pt-BR": "sem academia? sem desculpa 💗 glúteos, costas, quadríceps e peito, na academia ou em casa. salva pro próximo treino\n\n#academia #treino #treinoemcasa #fitness #gymgirl",
+  "tr": "salon yok mu? bahane yok 💗 kalça, sırt, ön bacak ve göğüs, salonda ya da evde. bir sonraki antrenman için kaydet\n\n#fitness #spor #evdeantrenman #antrenmanprogramı #gymgirl"
+ },
+ "musique": {
+  "titre": "audio originale",
+  "url": "https://www.tiktok.com/music/audio-originale-7658266120079592224"
+ },
+ "notes": "Déclinaison G1 d'ik-006 (« gym or at home? the same muscles, two ways to train them », titre mot pour mot), depuis la boîte du 12/12. Ses slides : le post de @tipsconlorena « GYM | EN CASA » (2,4 M vues, 29/10, 6 slides en 3:4), refait sans IA : couverture, fessiers, dos + biceps, quadriceps, pectoraux + triceps (deux colonnes salle / maison, 5 exercices), sa slide de pub (une autre appli) devenue la slide Calyra en 5e, juste avant la dernière ; sa pub en bas de la slide quadriceps effacée. Ses séries et pastilles gardées au pixel ; ses titres, bandeaux, noms d'exercices et « por pierna » réécrits dans ses polices (Playfair, italique DM Serif, Source Sans). Déposé le 11/12 en full test sous ik-011 : refusé theme_gagnant, d'où cette déclinaison déclarée.",
+ "parent_contenu_id": "b8dff86e-c720-4344-b61e-b045c4a1d78c",
+ "images": {
+  "images/source/7702172869656071457/1.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@tipsconlorena/photo/7702172869656071457",
+   "slide": 1
+  },
+  "images/source/7702172869656071457/2.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@tipsconlorena/photo/7702172869656071457",
+   "slide": 2
+  },
+  "images/source/7702172869656071457/3.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@tipsconlorena/photo/7702172869656071457",
+   "slide": 3
+  },
+  "images/source/7702172869656071457/4.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@tipsconlorena/photo/7702172869656071457",
+   "slide": 4
+  },
+  "images/source/7702172869656071457/6.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@tipsconlorena/photo/7702172869656071457",
+   "slide": 6
+  },
+  "images/source/7702172869656071457/5.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@tipsconlorena/photo/7702172869656071457",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702172869656071457/1.jpg",
+   "zones": [
+    {
+     "id": "g",
+     "type": "titre",
+     "box": [
+      74,
+      79,
+      330,
+      124
+     ],
+     "ecrit": [
+      24,
+      66,
+      374,
+      150
+     ],
+     "police": "playfair",
+     "taille": 153,
+     "etroit": 0.874,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "align": "droite",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.45,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "c",
+     "type": "titre",
+     "box": [
+      481,
+      75,
+      533,
+      125
+     ],
+     "ecrit": [
+      483,
+      57,
+      523,
+      161
+     ],
+     "police": "dm-italique",
+     "taille": 165,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "contour_accent": 2,
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.45,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      123,
+      263,
+      329,
+      99
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      138,
+      265,
+      299,
+      95
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 62,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      621,
+      263,
+      357,
+      99
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      636,
+      265,
+      327,
+      95
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 62,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "g": "GYM",
+    "c": "{AT HOME}",
+    "h1": "GYM",
+    "h2": "AT HOME"
+   },
+   "hu": {
+    "g": "TEREM",
+    "c": "{OTTHON}",
+    "h1": "TEREM",
+    "h2": "OTTHON"
+   },
+   "sr": {
+    "g": "TERETANA",
+    "c": "{KOD KUĆE}",
+    "h1": "TERETANA",
+    "h2": "KOD KUĆE"
+   },
+   "it": {
+    "g": "PALESTRA",
+    "c": "{A CASA}",
+    "h1": "PALESTRA",
+    "h2": "A CASA"
+   },
+   "ro": {
+    "g": "SALĂ",
+    "c": "{ACASĂ}",
+    "h1": "SALĂ",
+    "h2": "ACASĂ"
+   },
+   "pt-BR": {
+    "g": "ACADEMIA",
+    "c": "{EM CASA}",
+    "h1": "ACADEMIA",
+    "h2": "EM CASA"
+   },
+   "tr": {
+    "g": "SALON",
+    "c": "{EVDE}",
+    "h1": "SALON",
+    "h2": "EVDE"
+   }
+  },
+  {
+   "image": "images/source/7702172869656071457/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      229,
+      42,
+      624,
+      145
+     ],
+     "ecrit": [
+      197,
+      64,
+      688,
+      136
+     ],
+     "police": "playfair",
+     "taille": 136,
+     "etroit": 0.921,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.45,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      87,
+      236,
+      402,
+      71
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      102,
+      238,
+      372,
+      67
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      617,
+      236,
+      353,
+      80
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      632,
+      238,
+      323,
+      76
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "titre",
+     "box": [
+      264,
+      373,
+      268,
+      34
+     ],
+     "ecrit": [
+      271,
+      372,
+      264,
+      34
+     ],
+     "police": "playfair-gras",
+     "taille": 28,
+     "etroit": 0.852,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "titre",
+     "box": [
+      266,
+      556,
+      165,
+      68
+     ],
+     "ecrit": [
+      273,
+      555,
+      262,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.847,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "titre",
+     "box": [
+      267,
+      757,
+      183,
+      79
+     ],
+     "ecrit": [
+      274,
+      767,
+      261,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.907,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "titre",
+     "box": [
+      267,
+      985,
+      250,
+      35
+     ],
+     "ecrit": [
+      274,
+      984,
+      261,
+      35
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.88,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "titre",
+     "box": [
+      261,
+      1204,
+      271,
+      34
+     ],
+     "ecrit": [
+      268,
+      1203,
+      267,
+      34
+     ],
+     "police": "playfair-gras",
+     "taille": 28,
+     "etroit": 0.765,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d1",
+     "type": "titre",
+     "box": [
+      793,
+      375,
+      242,
+      34
+     ],
+     "ecrit": [
+      800,
+      372,
+      268,
+      36
+     ],
+     "police": "playfair-gras",
+     "taille": 28,
+     "etroit": 0.855,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d2",
+     "type": "titre",
+     "box": [
+      798,
+      550,
+      245,
+      73
+     ],
+     "ecrit": [
+      805,
+      554,
+      263,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.798,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d3",
+     "type": "titre",
+     "box": [
+      790,
+      785,
+      276,
+      34
+     ],
+     "ecrit": [
+      797,
+      783,
+      271,
+      35
+     ],
+     "police": "playfair-gras",
+     "taille": 28,
+     "etroit": 0.709,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d4",
+     "type": "titre",
+     "box": [
+      792,
+      993,
+      253,
+      35
+     ],
+     "ecrit": [
+      799,
+      992,
+      269,
+      35
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.879,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d5",
+     "type": "titre",
+     "box": [
+      799,
+      1183,
+      245,
+      73
+     ],
+     "ecrit": [
+      806,
+      1187,
+      262,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.798,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "s4g",
+     "type": "texte",
+     "box": [
+      384,
+      1032,
+      160,
+      50
+     ],
+     "ecrit": [
+      386,
+      1030,
+      143,
+      54
+     ],
+     "police": "source-600",
+     "gras": true,
+     "taille": 33,
+     "couleur": "#5A131D",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "s3d",
+     "type": "texte",
+     "box": [
+      911,
+      837,
+      140,
+      39
+     ],
+     "ecrit": [
+      913,
+      835,
+      134,
+      43
+     ],
+     "police": "source-600",
+     "gras": true,
+     "taille": 29,
+     "couleur": "#5A131D",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "s4d",
+     "type": "texte",
+     "box": [
+      910,
+      1044,
+      141,
+      39
+     ],
+     "ecrit": [
+      912,
+      1042,
+      133,
+      43
+     ],
+     "police": "source-600",
+     "gras": true,
+     "taille": 29,
+     "couleur": "#5A131D",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "GLUTES",
+    "h1": "AT THE GYM",
+    "h2": "AT HOME",
+    "g1": "GOBLET SQUAT",
+    "g2": "BARBELL\nHIP THRUST",
+    "g3": "MACHINE\nABDUCTION",
+    "g4": "CABLE KICKBACK",
+    "g5": "ROMANIAN DEADLIFT",
+    "d1": "SUMO SQUAT",
+    "d2": "BANDED\nGLUTE BRIDGE",
+    "d3": "DONKEY KICK",
+    "d4": "REVERSE LUNGE",
+    "d5": "SINGLE-LEG\nGLUTE BRIDGE",
+    "s4g": "per leg",
+    "s3d": "per leg",
+    "s4d": "per leg"
+   },
+   "hu": {
+    "t": "FENÉK",
+    "h1": "TEREMBEN",
+    "h2": "OTTHON",
+    "g1": "SERLEGGUGGOLÁS",
+    "g2": "CSÍPŐEMELÉS\nRÚDDAL",
+    "g3": "CSÍPŐTÁVOLÍTÓ\nGÉP",
+    "g4": "HÁTRARÚGÁS CSIGÁN",
+    "g5": "ROMÁN FELHÚZÁS",
+    "d1": "SZUMÓ GUGGOLÁS",
+    "d2": "FARIZOMHÍD\nGUMISZALAGGAL",
+    "d3": "SZAMÁRRÚGÁS",
+    "d4": "HÁTRAKITÖRÉS",
+    "d5": "EGYLÁBAS\nFARIZOMHÍD",
+    "s4g": "lábanként",
+    "s3d": "lábanként",
+    "s4d": "lábanként"
+   },
+   "sr": {
+    "t": "GLUTEUSI",
+    "h1": "U TERETANI",
+    "h2": "KOD KUĆE",
+    "g1": "GOBLET ČUČANJ",
+    "g2": "HIP THRUST\nSA ŠIPKOM",
+    "g3": "ABDUKCIJA\nNA MAŠINI",
+    "g4": "ZABAČAJ NA SAJLI",
+    "g5": "RUMUNSKO MRTVO DIZANJE",
+    "d1": "SUMO ČUČANJ",
+    "d2": "GLUTEUS MOST\nSA GUMOM",
+    "d3": "ZABAČAJ U KLEKU",
+    "d4": "ISKORAK UNAZAD",
+    "d5": "GLUTEUS MOST\nNA JEDNOJ NOZI",
+    "s4g": "po nozi",
+    "s3d": "po nozi",
+    "s4d": "po nozi"
+   },
+   "it": {
+    "t": "GLUTEI",
+    "h1": "IN PALESTRA",
+    "h2": "A CASA",
+    "g1": "GOBLET SQUAT",
+    "g2": "HIP THRUST\nCON BILANCIERE",
+    "g3": "ABDUZIONI\nALLA MACCHINA",
+    "g4": "SLANCI AL CAVO",
+    "g5": "STACCO RUMENO",
+    "d1": "SQUAT SUMO",
+    "d2": "PONTE GLUTEI\nCON ELASTICO",
+    "d3": "DONKEY KICK",
+    "d4": "AFFONDO INDIETRO",
+    "d5": "PONTE GLUTEI\nSU UNA GAMBA",
+    "s4g": "per gamba",
+    "s3d": "per gamba",
+    "s4d": "per gamba"
+   },
+   "ro": {
+    "t": "FESIERI",
+    "h1": "LA SALĂ",
+    "h2": "ACASĂ",
+    "g1": "GOBLET SQUAT",
+    "g2": "HIP THRUST\nCU HALTERA",
+    "g3": "ABDUCȚII\nLA APARAT",
+    "g4": "KICKBACK LA SCRIPETE",
+    "g5": "ÎNDREPTĂRI ROMÂNEȘTI",
+    "d1": "GENUFLEXIUNI SUMO",
+    "d2": "PUNTE FESIERĂ\nCU BANDĂ",
+    "d3": "DONKEY KICK",
+    "d4": "FANDARE ÎNAPOI",
+    "d5": "PUNTE FESIERĂ\nPE UN PICIOR",
+    "s4g": "pe picior",
+    "s3d": "pe picior",
+    "s4d": "pe picior"
+   },
+   "pt-BR": {
+    "t": "GLÚTEOS",
+    "h1": "NA ACADEMIA",
+    "h2": "EM CASA",
+    "g1": "AGACHAMENTO GOBLET",
+    "g2": "ELEVAÇÃO PÉLVICA\nCOM BARRA",
+    "g3": "CADEIRA\nABDUTORA",
+    "g4": "COICE NA POLIA",
+    "g5": "TERRA ROMENO",
+    "d1": "AGACHAMENTO SUMÔ",
+    "d2": "PONTE DE GLÚTEO\nCOM ELÁSTICO",
+    "d3": "COICE DE QUATRO",
+    "d4": "AFUNDO REVERSO",
+    "d5": "PONTE DE GLÚTEO\nUNILATERAL",
+    "s4g": "por perna",
+    "s3d": "por perna",
+    "s4d": "por perna"
+   },
+   "tr": {
+    "t": "KALÇA",
+    "h1": "SALONDA",
+    "h2": "EVDE",
+    "g1": "GOBLET SQUAT",
+    "g2": "BARLA\nHIP THRUST",
+    "g3": "ABDUCTOR\nMAKİNESİ",
+    "g4": "KABLODA KICKBACK",
+    "g5": "ROMEN DEADLIFT",
+    "d1": "SUMO SQUAT",
+    "d2": "BANTLA\nKALÇA KÖPRÜSÜ",
+    "d3": "DONKEY KICK",
+    "d4": "GERİ LUNGE",
+    "d5": "TEK BACAK\nKALÇA KÖPRÜSÜ",
+    "s4g": "her bacak",
+    "s3d": "her bacak",
+    "s4d": "her bacak"
+   }
+  },
+  {
+   "image": "images/source/7702172869656071457/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      83,
+      11,
+      916,
+      136
+     ],
+     "ecrit": [
+      40,
+      34,
+      1000,
+      124
+     ],
+     "police": "playfair",
+     "taille": 124,
+     "etroit": 0.76,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.45,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      104,
+      170,
+      384,
+      75
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      119,
+      172,
+      354,
+      71
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      629,
+      171,
+      343,
+      81
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      644,
+      173,
+      313,
+      77
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "titre",
+     "box": [
+      271,
+      317,
+      276,
+      45
+     ],
+     "ecrit": [
+      278,
+      318,
+      257,
+      44
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 0.944,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "titre",
+     "box": [
+      271,
+      523,
+      276,
+      49
+     ],
+     "ecrit": [
+      278,
+      525,
+      257,
+      47
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 0.819,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "titre",
+     "box": [
+      273,
+      722,
+      274,
+      73
+     ],
+     "ecrit": [
+      280,
+      718,
+      255,
+      77
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 1,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "titre",
+     "box": [
+      274,
+      949,
+      273,
+      78
+     ],
+     "ecrit": [
+      281,
+      950,
+      254,
+      77
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 0.961,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "titre",
+     "box": [
+      274,
+      1201,
+      273,
+      37
+     ],
+     "ecrit": [
+      281,
+      1196,
+      254,
+      42
+     ],
+     "police": "playfair-gras",
+     "taille": 32,
+     "etroit": 0.978,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d1",
+     "type": "titre",
+     "box": [
+      797,
+      324,
+      256,
+      38
+     ],
+     "ecrit": [
+      804,
+      318,
+      264,
+      44
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 0.795,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d2",
+     "type": "titre",
+     "box": [
+      811,
+      531,
+      168,
+      37
+     ],
+     "ecrit": [
+      818,
+      525,
+      250,
+      43
+     ],
+     "police": "playfair-gras",
+     "taille": 32,
+     "etroit": 0.867,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d3",
+     "type": "titre",
+     "box": [
+      814,
+      736,
+      222,
+      74
+     ],
+     "ecrit": [
+      821,
+      732,
+      247,
+      78
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 0.812,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d4",
+     "type": "titre",
+     "box": [
+      806,
+      968,
+      241,
+      37
+     ],
+     "ecrit": [
+      813,
+      962,
+      255,
+      43
+     ],
+     "police": "playfair-gras",
+     "taille": 32,
+     "etroit": 0.799,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d5",
+     "type": "titre",
+     "box": [
+      807,
+      1199,
+      259,
+      38
+     ],
+     "ecrit": [
+      814,
+      1194,
+      254,
+      43
+     ],
+     "police": "playfair-gras",
+     "taille": 33,
+     "etroit": 0.699,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "BACK + {BICEPS}",
+    "h1": "AT THE GYM",
+    "h2": "AT HOME",
+    "g1": "LAT PULLDOWN",
+    "g2": "MACHINE ROW",
+    "g3": "ONE-ARM\nDUMBBELL ROW",
+    "g4": "BARBELL\nBICEPS CURL",
+    "g5": "HAMMER CURL",
+    "d1": "BANDED ROW",
+    "d2": "SUPERMAN",
+    "d3": "BACKPACK\nPULLOVER",
+    "d4": "BANDED CURL",
+    "d5": "WATER BOTTLE CURL"
+   },
+   "hu": {
+    "t": "HÁT + {BICEPSZ}",
+    "h1": "TEREMBEN",
+    "h2": "OTTHON",
+    "g1": "LEHÚZÁS CSIGÁN",
+    "g2": "EVEZÉS GÉPEN",
+    "g3": "EGYKEZES\nEVEZÉS SÚLYZÓVAL",
+    "g4": "BICEPSZ\nRÚDDAL",
+    "g5": "KALAPÁCSBICEPSZ",
+    "d1": "EVEZÉS GUMISZALAGGAL",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nHÁTIZSÁKKAL",
+    "d4": "BICEPSZ GUMISZALAGGAL",
+    "d5": "BICEPSZ PALACKKAL"
+   },
+   "sr": {
+    "t": "LEĐA + {BICEPS}",
+    "h1": "U TERETANI",
+    "h2": "KOD KUĆE",
+    "g1": "LAT MAŠINA",
+    "g2": "VESLANJE NA MAŠINI",
+    "g3": "VESLANJE\nJEDNOM RUKOM",
+    "g4": "PREGIB\nSA ŠIPKOM",
+    "g5": "HAMER PREGIB",
+    "d1": "VESLANJE SA GUMOM",
+    "d2": "SUPERMEN",
+    "d3": "PULOVER\nSA RANCEM",
+    "d4": "PREGIB SA GUMOM",
+    "d5": "PREGIB SA FLAŠAMA"
+   },
+   "it": {
+    "t": "SCHIENA + {BICIPITI}",
+    "h1": "IN PALESTRA",
+    "h2": "A CASA",
+    "g1": "LAT MACHINE",
+    "g2": "REMATORE ALLA MACCHINA",
+    "g3": "REMATORE\nCON MANUBRIO",
+    "g4": "CURL\nCON BILANCIERE",
+    "g5": "CURL A MARTELLO",
+    "d1": "REMATORE CON ELASTICO",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nCON ZAINO",
+    "d4": "CURL CON ELASTICO",
+    "d5": "CURL CON BOTTIGLIE"
+   },
+   "ro": {
+    "t": "SPATE + {BICEPȘI}",
+    "h1": "LA SALĂ",
+    "h2": "ACASĂ",
+    "g1": "HELCOMETRU",
+    "g2": "RAMAT LA APARAT",
+    "g3": "RAMAT\nCU GANTERA",
+    "g4": "FLEXII BICEPS\nCU HALTERA",
+    "g5": "FLEXII CIOCAN",
+    "d1": "RAMAT CU BANDĂ",
+    "d2": "SUPERMAN",
+    "d3": "PULLOVER\nCU RUCSACUL",
+    "d4": "FLEXII CU BANDĂ",
+    "d5": "FLEXII CU STICLE"
+   },
+   "pt-BR": {
+    "t": "COSTAS + {BÍCEPS}",
+    "h1": "NA ACADEMIA",
+    "h2": "EM CASA",
+    "g1": "PUXADA ALTA",
+    "g2": "REMADA NA MÁQUINA",
+    "g3": "REMADA\nUNILATERAL",
+    "g4": "ROSCA DIRETA\nCOM BARRA",
+    "g5": "ROSCA MARTELO",
+    "d1": "REMADA COM ELÁSTICO",
+    "d2": "SUPER-HOMEM",
+    "d3": "PULLOVER\nCOM MOCHILA",
+    "d4": "ROSCA COM ELÁSTICO",
+    "d5": "ROSCA COM GARRAFAS"
+   },
+   "tr": {
+    "t": "SIRT + {BİSEPS}",
+    "h1": "SALONDA",
+    "h2": "EVDE",
+    "g1": "LAT PULLDOWN",
+    "g2": "MAKİNEDE KÜREK",
+    "g3": "TEK KOL\nDAMBIL KÜREK",
+    "g4": "BARLA\nBİSEPS CURL",
+    "g5": "HAMMER CURL",
+    "d1": "BANTLA KÜREK",
+    "d2": "SUPERMAN",
+    "d3": "ÇANTAYLA\nPULLOVER",
+    "d4": "BANTLA BİSEPS CURL",
+    "d5": "ŞİŞEYLE BİSEPS CURL"
+   }
+  },
+  {
+   "image": "images/source/7702172869656071457/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      204,
+      21,
+      679,
+      123
+     ],
+     "ecrit": [
+      172,
+      34,
+      743,
+      120
+     ],
+     "police": "playfair",
+     "taille": 120,
+     "etroit": 0.828,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.45,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      77,
+      180,
+      417,
+      63
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      89,
+      182,
+      391,
+      59
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      592,
+      180,
+      328,
+      63
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      607,
+      182,
+      385,
+      59
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "titre",
+     "box": [
+      279,
+      297,
+      239,
+      34
+     ],
+     "ecrit": [
+      286,
+      290,
+      249,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 28,
+     "etroit": 0.852,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "titre",
+     "box": [
+      279,
+      477,
+      121,
+      37
+     ],
+     "ecrit": [
+      286,
+      471,
+      249,
+      42
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.938,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "titre",
+     "box": [
+      279,
+      654,
+      192,
+      74
+     ],
+     "ecrit": [
+      286,
+      659,
+      249,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.825,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "titre",
+     "box": [
+      279,
+      872,
+      268,
+      35
+     ],
+     "ecrit": [
+      286,
+      866,
+      249,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.769,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "titre",
+     "box": [
+      279,
+      1047,
+      257,
+      40
+     ],
+     "ecrit": [
+      286,
+      1046,
+      249,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.743,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d1",
+     "type": "titre",
+     "box": [
+      775,
+      297,
+      290,
+      35
+     ],
+     "ecrit": [
+      782,
+      291,
+      286,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.778,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d2",
+     "type": "titre",
+     "box": [
+      775,
+      480,
+      291,
+      35
+     ],
+     "ecrit": [
+      782,
+      474,
+      286,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.78,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d3",
+     "type": "titre",
+     "box": [
+      776,
+      676,
+      255,
+      40
+     ],
+     "ecrit": [
+      783,
+      675,
+      285,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.832,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d4",
+     "type": "titre",
+     "box": [
+      776,
+      855,
+      291,
+      71
+     ],
+     "ecrit": [
+      783,
+      857,
+      285,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.738,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d5",
+     "type": "titre",
+     "box": [
+      776,
+      1064,
+      238,
+      35
+     ],
+     "ecrit": [
+      783,
+      1058,
+      285,
+      40
+     ],
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.771,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "align": "gauche",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "s3d",
+     "type": "texte",
+     "box": [
+      915,
+      732,
+      138,
+      40
+     ],
+     "ecrit": [
+      917,
+      730,
+      131,
+      44
+     ],
+     "police": "source-600",
+     "gras": true,
+     "taille": 28,
+     "couleur": "#5A131D",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "s5d",
+     "type": "texte",
+     "box": [
+      915,
+      1115,
+      137,
+      39
+     ],
+     "ecrit": [
+      917,
+      1113,
+      132,
+      43
+     ],
+     "police": "source-600",
+     "gras": true,
+     "taille": 28,
+     "couleur": "#5A131D",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "pub",
+     "type": "efface",
+     "box": [
+      0,
+      1236,
+      1080,
+      204
+     ],
+     "lisse": true
+    },
+    {
+     "id": "pub2",
+     "type": "efface",
+     "box": [
+      246,
+      1212,
+      834,
+      26
+     ],
+     "lisse": true
+    },
+    {
+     "id": "pub3",
+     "type": "efface",
+     "box": [
+      62,
+      1222,
+      186,
+      16
+     ],
+     "lisse": true
+    },
+    {
+     "id": "pub4",
+     "type": "efface",
+     "box": [
+      22,
+      1224,
+      44,
+      14
+     ],
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "QUADS",
+    "h1": "AT THE GYM",
+    "h2": "AT HOME",
+    "g1": "HACK SQUAT",
+    "g2": "LEG PRESS",
+    "g3": "LEG\nEXTENSION",
+    "g4": "WALKING LUNGE",
+    "g5": "BULGARIAN SPLIT SQUAT",
+    "d1": "PAUSE SQUAT",
+    "d2": "JUMP SQUAT",
+    "d3": "STATIC LUNGE",
+    "d4": "WALL SIT",
+    "d5": "CHAIR STEP-UP",
+    "s3d": "per leg",
+    "s5d": "per leg"
+   },
+   "hu": {
+    "t": "COMB",
+    "h1": "TEREMBEN",
+    "h2": "OTTHON",
+    "g1": "HACK GUGGOLÁS",
+    "g2": "LÁBTOLÓ",
+    "g3": "LÁBNYÚJTÁS",
+    "g4": "SÉTÁLÓ KITÖRÉS",
+    "g5": "BOLGÁR GUGGOLÁS",
+    "d1": "GUGGOLÁS MEGÁLLÁSSAL",
+    "d2": "GUGGOLÁS FELUGRÁSSAL",
+    "d3": "HELYBEN KITÖRÉS",
+    "d4": "FALNAK ÜLÉS",
+    "d5": "FELLÉPÉS SZÉKRE",
+    "s3d": "lábanként",
+    "s5d": "lábanként"
+   },
+   "sr": {
+    "t": "KVADRICEPSI",
+    "h1": "U TERETANI",
+    "h2": "KOD KUĆE",
+    "g1": "HACK ČUČANJ",
+    "g2": "NOŽNA PRESA",
+    "g3": "OPRUŽANJE\nNOGU",
+    "g4": "ISKORACI U HODU",
+    "g5": "BUGARSKI ČUČANJ",
+    "d1": "ČUČANJ SA PAUZOM",
+    "d2": "ČUČANJ SA SKOKOM",
+    "d3": "STATIČNI ISKORAK",
+    "d4": "STOLICA UZ ZID",
+    "d5": "PENJANJE NA STOLICU",
+    "s3d": "po nozi",
+    "s5d": "po nozi"
+   },
+   "it": {
+    "t": "QUADRICIPITI",
+    "h1": "IN PALESTRA",
+    "h2": "A CASA",
+    "g1": "HACK SQUAT",
+    "g2": "PRESSA",
+    "g3": "LEG\nEXTENSION",
+    "g4": "AFFONDI CAMMINANDO",
+    "g5": "SQUAT BULGARO",
+    "d1": "SQUAT CON FERMO",
+    "d2": "JUMP SQUAT",
+    "d3": "AFFONDO STATICO",
+    "d4": "SEDIA AL MURO",
+    "d5": "STEP-UP SULLA SEDIA",
+    "s3d": "per gamba",
+    "s5d": "per gamba"
+   },
+   "ro": {
+    "t": "CVADRICEPȘI",
+    "h1": "LA SALĂ",
+    "h2": "ACASĂ",
+    "g1": "HACK SQUAT",
+    "g2": "PRESĂ PICIOARE",
+    "g3": "EXTENSII\nPICIOARE",
+    "g4": "FANDĂRI ÎN MERS",
+    "g5": "GENUFLEXIUNI BULGĂREȘTI",
+    "d1": "GENUFLEXIUNI CU PAUZĂ",
+    "d2": "GENUFLEXIUNI CU SĂRITURĂ",
+    "d3": "FANDARE STATICĂ",
+    "d4": "SCĂUNEL LA PERETE",
+    "d5": "URCĂRI PE SCAUN",
+    "s3d": "pe picior",
+    "s5d": "pe picior"
+   },
+   "pt-BR": {
+    "t": "QUADRÍCEPS",
+    "h1": "NA ACADEMIA",
+    "h2": "EM CASA",
+    "g1": "AGACHAMENTO HACK",
+    "g2": "LEG PRESS",
+    "g3": "CADEIRA\nEXTENSORA",
+    "g4": "AFUNDO ANDANDO",
+    "g5": "AGACHAMENTO BÚLGARO",
+    "d1": "AGACHAMENTO COM PAUSA",
+    "d2": "AGACHAMENTO COM SALTO",
+    "d3": "AFUNDO ESTÁTICO",
+    "d4": "CADEIRINHA NA PAREDE",
+    "d5": "SUBIDA NA CADEIRA",
+    "s3d": "por perna",
+    "s5d": "por perna"
+   },
+   "tr": {
+    "t": "ÖN BACAK",
+    "h1": "SALONDA",
+    "h2": "EVDE",
+    "g1": "HACK SQUAT",
+    "g2": "LEG PRESS",
+    "g3": "LEG\nEXTENSION",
+    "g4": "YÜRÜYEREK LUNGE",
+    "g5": "BULGAR SPLIT SQUAT",
+    "d1": "DURAKLAMALI SQUAT",
+    "d2": "ZIPLAMALI SQUAT",
+    "d3": "SABİT LUNGE",
+    "d4": "DUVARDA OTURMA",
+    "d5": "SANDALYEYE ÇIKMA",
+    "s3d": "her bacak",
+    "s5d": "her bacak"
+   }
+  },
+  {
+   "image": "images/source/7702172869656071457/6.jpg",
+   "zones": [
+    {
+     "id": "pil",
+     "type": "texte",
+     "box": [
+      384,
+      48,
+      317,
+      32
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      376,
+      50,
+      329,
+      28
+     ],
+     "police": "nunito",
+     "taille": 21,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "gras": true,
+     "espace": 0.18,
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      104,
+      104,
+      886,
+      204
+     ],
+     "ecrit": [
+      40,
+      100,
+      1000,
+      212
+     ],
+     "police": "playfair",
+     "taille": 89,
+     "pas": 1.02,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 170,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      122,
+      318,
+      861,
+      138
+     ],
+     "ecrit": [
+      90,
+      318,
+      900,
+      140
+     ],
+     "police": "playfair-normal",
+     "taille": 33,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "centre",
+     "min": 0.7,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "bx",
+     "type": "efface",
+     "box": [
+      149,
+      1151,
+      832,
+      228
+     ],
+     "lisse": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      157,
+      1155,
+      816,
+      220
+     ],
+     "ecrit": [
+      110,
+      1155,
+      860,
+      222
+     ],
+     "police": "playfair-normal",
+     "taille": 34,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "centre",
+     "min": 0.7,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "tel",
+     "type": "efface",
+     "box": [
+      595,
+      508,
+      256,
+      530
+     ],
+     "lisse": true
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      598,
+      512,
+      254,
+      522
+     ]
+    }
+   ],
+   "en": {
+    "pil": "BEFORE YOU START",
+    "t": "Train your way,\n{at the gym} or at home",
+    "p": "wherever you train, your progress also depends on what’s on your plate, and on knowing how much protein you really eat.",
+    "b": "That’s why I use **the Calyra app**: one photo of my plate shows the calories, protein, carbs and fats, so I know if I’m eating enough to grow.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "pil": "MIELŐTT NEKIKEZDESZ",
+    "t": "Edz a magad módján,\n{teremben} vagy otthon",
+    "p": "bárhol edzel, a fejlődésed attól is függ, mi van a tányérodon, és hogy tudod-e, mennyi fehérjét eszel valójában.",
+    "b": "Ezért használom **a Calyra alkalmazást**: egy fotó a tányéromról megmutatja a kalóriát, a fehérjét, a szénhidrátot és a zsírt, így tudom, eleget eszem-e a fejlődéshez.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "pil": "PRE NEGO ŠTO POČNEŠ",
+    "t": "Treniraj na svoj način,\n{u teretani} ili kod kuće",
+    "p": "gde god da treniraš, tvoj napredak zavisi i od toga šta je na tvom tanjiru, i od toga da znaš koliko proteina zaista jedeš.",
+    "b": "Zato koristim **aplikaciju Calyra**: jedna fotografija mog tanjira pokaže kalorije, proteine, ugljene hidrate i masti, pa znam da li jedem dovoljno da napredujem.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "pil": "PRIMA DI INIZIARE",
+    "t": "Allenati a modo tuo,\n{in palestra} o a casa",
+    "p": "ovunque ti alleni, i tuoi progressi dipendono anche da cosa c’è nel piatto, e dal sapere quante proteine mangi davvero.",
+    "b": "Per questo uso **l’app Calyra**: una foto del mio piatto mostra calorie, proteine, carboidrati e grassi, così so se mangio abbastanza per crescere.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "pil": "ÎNAINTE SĂ ÎNCEPI",
+    "t": "Antrenează-te cum vrei,\n{la sală} sau acasă",
+    "p": "oriunde te antrenezi, progresul tău depinde și de ce ai în farfurie, și de a ști câte proteine mănânci de fapt.",
+    "b": "De aceea folosesc **aplicația Calyra**: o poză cu farfuria mea arată caloriile, proteinele, carbohidrații și grăsimile, așa că știu dacă mănânc destul ca să cresc.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "pil": "ANTES DE COMEÇAR",
+    "t": "Treine do seu jeito,\n{na academia} ou em casa",
+    "p": "onde quer que você treine, seu progresso também depende do que está no seu prato, e de saber quanta proteína você come de verdade.",
+    "b": "Por isso eu uso **o app Calyra**: uma foto do meu prato mostra as calorias, proteínas, carboidratos e gorduras, então sei se estou comendo o suficiente para crescer.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "pil": "BAŞLAMADAN ÖNCE",
+    "t": "Kendi tarzında çalış,\n{salonda} ya da evde",
+    "p": "nerede çalışırsan çalış, ilerlemen tabağındakine ve gerçekte ne kadar protein yediğini bilmene de bağlı.",
+    "b": "Bu yüzden **Calyra uygulamasını** kullanıyorum: tabağımın tek bir fotoğrafı kaloriyi, proteini, karbonhidratı ve yağı gösteriyor, böylece gelişmek için yeterince yiyip yemediğimi biliyorum.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702172869656071457/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      58,
+      10,
+      973,
+      130
+     ],
+     "ecrit": [
+      30,
+      35,
+      1020,
+      114
+     ],
+     "police": "playfair",
+     "taille": 114,
+     "etroit": 0.914,
+     "casse": "libre",
+     "couleur": "#3A0409",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.45,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      71,
+      174,
+      433,
+      73
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      86,
+      176,
+      403,
+      69
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      607,
+      176,
+      406,
+      74
+     ],
+     "encreClaire": 170,
+     "ecrit": [
+      621,
+      178,
+      377,
+      70
+     ],
+     "police": "playfair-gras",
+     "contour": 1,
+     "taille": 46,
+     "etroit": 0.9,
+     "couleur": "#FFFFFF",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "titre",
+     "box": [
+      288,
+      319,
+      261,
+      48
+     ],
+     "ecrit": [
+      302,
+      326,
+      233,
+      40
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 1,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "titre",
+     "box": [
+      284,
+      528,
+      265,
+      49
+     ],
+     "ecrit": [
+      298,
+      535,
+      237,
+      41
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.951,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "titre",
+     "box": [
+      273,
+      759,
+      276,
+      42
+     ],
+     "ecrit": [
+      287,
+      756,
+      248,
+      44
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.815,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "titre",
+     "box": [
+      268,
+      978,
+      281,
+      51
+     ],
+     "ecrit": [
+      282,
+      984,
+      253,
+      44
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.844,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "titre",
+     "box": [
+      251,
+      1190,
+      280,
+      68
+     ],
+     "ecrit": [
+      255,
+      1189,
+      272,
+      68
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.766,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d1",
+     "type": "titre",
+     "box": [
+      839,
+      332,
+      153,
+      35
+     ],
+     "ecrit": [
+      775,
+      326,
+      281,
+      40
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.853,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d2",
+     "type": "titre",
+     "box": [
+      836,
+      530,
+      215,
+      65
+     ],
+     "ecrit": [
+      819,
+      527,
+      249,
+      67
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.81,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d3",
+     "type": "titre",
+     "box": [
+      838,
+      754,
+      213,
+      65
+     ],
+     "ecrit": [
+      821,
+      752,
+      247,
+      66
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.82,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d4",
+     "type": "titre",
+     "box": [
+      836,
+      991,
+      215,
+      33
+     ],
+     "ecrit": [
+      819,
+      987,
+      249,
+      36
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 26,
+     "etroit": 0.867,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    },
+    {
+     "id": "d5",
+     "type": "titre",
+     "box": [
+      784,
+      1194,
+      271,
+      66
+     ],
+     "ecrit": [
+      775,
+      1191,
+      289,
+      68
+     ],
+     "align": "centre",
+     "police": "playfair-gras",
+     "taille": 29,
+     "etroit": 0.741,
+     "pas": 1.08,
+     "couleur": "#45121A",
+     "vertical": "bas",
+     "min": 0.6,
+     "encre": 180,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "CHEST + {TRICEPS}",
+    "h1": "AT THE GYM",
+    "h2": "AT HOME",
+    "g1": "BENCH PRESS",
+    "g2": "INCLINE PRESS",
+    "g3": "CABLE FLY",
+    "g4": "MACHINE DIP",
+    "g5": "CABLE TRICEPS\nEXTENSION",
+    "d1": "PUSH-UPS",
+    "d2": "BANDED\nCHEST PRESS",
+    "d3": "BANDED\nFLY",
+    "d4": "CHAIR DIPS",
+    "d5": "BANDED TRICEPS\nEXTENSION"
+   },
+   "hu": {
+    "t": "MELL + {TRICEPSZ}",
+    "h1": "TEREMBEN",
+    "h2": "OTTHON",
+    "g1": "FEKVENYOMÁS",
+    "g2": "FERDE NYOMÁS",
+    "g3": "TÁRÁS CSIGÁN",
+    "g4": "TOLÓDZKODÁS GÉPEN",
+    "g5": "TRICEPSZNYÚJTÁS\nCSIGÁN",
+    "d1": "FEKVŐTÁMASZ",
+    "d2": "MELLNYOMÁS\nGUMISZALAGGAL",
+    "d3": "TÁRÁS\nGUMISZALAGGAL",
+    "d4": "TOLÓDZKODÁS SZÉKEN",
+    "d5": "TRICEPSZNYÚJTÁS\nGUMISZALAGGAL"
+   },
+   "sr": {
+    "t": "GRUDI + {TRICEPS}",
+    "h1": "U TERETANI",
+    "h2": "KOD KUĆE",
+    "g1": "BENČ PRES",
+    "g2": "KOSI BENČ",
+    "g3": "RAZVLAČENJE NA SAJLI",
+    "g4": "PROPADANJA NA MAŠINI",
+    "g5": "TRICEPS\nNA SAJLI",
+    "d1": "SKLEKOVI",
+    "d2": "POTISAK\nSA GUMOM",
+    "d3": "RAZVLAČENJE\nSA GUMOM",
+    "d4": "PROPADANJA NA STOLICI",
+    "d5": "TRICEPS\nSA GUMOM"
+   },
+   "it": {
+    "t": "PETTO + {TRICIPITI}",
+    "h1": "IN PALESTRA",
+    "h2": "A CASA",
+    "g1": "PANCA PIANA",
+    "g2": "PANCA INCLINATA",
+    "g3": "CROCI AI CAVI",
+    "g4": "DIP ALLA MACCHINA",
+    "g5": "ESTENSIONI TRICIPITI\nAI CAVI",
+    "d1": "PIEGAMENTI",
+    "d2": "CHEST PRESS\nCON ELASTICO",
+    "d3": "CROCI\nCON ELASTICO",
+    "d4": "DIP SULLA SEDIA",
+    "d5": "ESTENSIONI TRICIPITI\nCON ELASTICO"
+   },
+   "ro": {
+    "t": "PIEPT + {TRICEPȘI}",
+    "h1": "LA SALĂ",
+    "h2": "ACASĂ",
+    "g1": "ÎMPINGERI LA PIEPT",
+    "g2": "ÎMPINGERI ÎNCLINAT",
+    "g3": "FLUTURĂRI LA SCRIPETE",
+    "g4": "FLOTĂRI LA APARAT",
+    "g5": "EXTENSII TRICEPS\nLA SCRIPETE",
+    "d1": "FLOTĂRI",
+    "d2": "ÎMPINGERI\nCU BANDĂ",
+    "d3": "FLUTURĂRI\nCU BANDĂ",
+    "d4": "FLOTĂRI LA SCAUN",
+    "d5": "EXTENSII TRICEPS\nCU BANDĂ"
+   },
+   "pt-BR": {
+    "t": "PEITO + {TRÍCEPS}",
+    "h1": "NA ACADEMIA",
+    "h2": "EM CASA",
+    "g1": "SUPINO RETO",
+    "g2": "SUPINO INCLINADO",
+    "g3": "CRUCIFIXO NA POLIA",
+    "g4": "MERGULHO NA MÁQUINA",
+    "g5": "TRÍCEPS\nNA POLIA",
+    "d1": "FLEXÕES",
+    "d2": "SUPINO\nCOM ELÁSTICO",
+    "d3": "CRUCIFIXO\nCOM ELÁSTICO",
+    "d4": "MERGULHO NA CADEIRA",
+    "d5": "TRÍCEPS\nCOM ELÁSTICO"
+   },
+   "tr": {
+    "t": "GÖĞÜS + {TRİSEPS}",
+    "h1": "SALONDA",
+    "h2": "EVDE",
+    "g1": "BENCH PRESS",
+    "g2": "EĞİMLİ PRES",
+    "g3": "KABLODA FLY",
+    "g4": "MAKİNEDE DIP",
+    "g5": "KABLODA\nTRİSEPS",
+    "d1": "ŞINAV",
+    "d2": "BANTLA\nGÖĞÜS PRESİ",
+    "d3": "BANTLA\nFLY",
+    "d4": "SANDALYEDE DIP",
+    "d5": "BANTLA\nTRİSEPS"
+   }
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "as-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+  "vues": 22500,
+  "publie_le": "2026-07-27",
+  "accroche": "5 Life Lessons Hidden Inside The Odyssey"
+ },
+ "titre": {
+  "en": "5 Life Lessons Hidden Inside The Odyssey",
+  "hu": "5 rejtett élettanulság az Odüsszeiában",
+  "sr": "5 životnih lekcija skrivenih u Odiseji",
+  "it": "5 lezioni di vita nascoste nell’Odissea",
+  "pt-BR": "5 lições de vida escondidas na Odisseia",
+  "el": "5 μαθήματα ζωής κρυμμένα στην Οδύσσεια",
+  "ro": "5 lecții de viață ascunse în Odiseea"
+ },
+ "legendes": {
+  "en": "#theodyssey #philosophy #odysseus #greekmythology #selfimprovement Homer",
+  "hu": "#odüsszeia #filozófia #odüsszeusz #görögmitológia #önfejlesztés Homérosz",
+  "sr": "#odiseja #filozofija #odisej #grčkamitologija #samorazvoj Homer",
+  "it": "#odissea #filosofia #ulisse #mitologiagreca #crescitapersonale Omero",
+  "pt-BR": "#odisseia #filosofia #ulisses #mitologiagrega #autodesenvolvimento Homero",
+  "el": "#οδύσσεια #φιλοσοφία #οδυσσέας #ελληνικήμυθολογία #αυτοβελτίωση Όμηρος",
+  "ro": "#odiseea #filosofie #ulise #mitologiegreacă #dezvoltarepersonală Homer"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7663463453515893536"
+ },
+ "notes": "Remake de « 5 Life Lessons Hidden Inside The Odyssey » (22,5 k vues), 6 slides : sa couverture (buste d’Homère, titre blanc en Instrument Serif, « The Odyssey » en italique pêche), puis 5 leçons sur son fond noir, dans son gabarit « papier » en blanc (titre Instrument Serif 68,6 px, texte Inter Display 46 px, interligne 54 px). La slide d’appli s’ajoute en 4e SANS NUMÉRO (le titre dit « 5 leçons cachées dans l’Odyssée » : une leçon d’appli numérotée serait fausse), sur le fond noir de la slide 7 de « Rabbit Holes For Curious Minds » (tout son texte effacé), SANS LOGO : Sophia « How to Actually Read The Odyssey », Artura « The Odyssey in Paintings ». Ulysse en it/pt-BR/ro (Ulisse, Ulisses, Ulise), Odysseus ailleurs à la graphie de la langue.",
+ "images": {
+  "images/source/7666992914622401806/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 1
+  },
+  "images/source/7666992914622401806/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 2
+  },
+  "images/source/7666992914622401806/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 3
+  },
+  "images/source/7666992914622401806/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 4
+  },
+  "images/source/7666992914622401806/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 5
+  },
+  "images/source/7666992914622401806/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 6
+  },
+  "images/source/7656205211509329183/7.jpg": {
+   "source": "sa slide (fond noir de son post « Rabbit Holes For Curious Minds », 20 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7666992914622401806/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      172,
+      318,
+      735,
+      835
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 5,
+    "local": true
+   },
+   "bloc": {
+    "x": 190,
+    "y": 338,
+    "largeur": 820,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(252,250,246)",
+    "couleurTitre": "rgb(252,250,246)",
+    "accent": "rgb(240,206,168)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## 5 Life\nLessons\nHidden\nInside\n*The Odyssey*",
+   "hu": "## 5 rejtett\nélettanulság\naz\n*Odüsszeiában*",
+   "sr": "## 5 životnih\nlekcija\nskrivenih\nu *Odiseji*",
+   "it": "## 5 lezioni\ndi vita\nnascoste\nnell’*Odissea*",
+   "pt-BR": "## 5 lições\nde vida\nescondidas\nna *Odisseia*",
+   "el": "## 5 μαθήματα\nζωής\nκρυμμένα\nστην *Οδύσσεια*",
+   "ro": "## 5 lecții\nde viață\nascunse\nîn *Odiseea*",
+   "fond": "images/fond/7666992914622401806/1.jpg"
+  },
+  {
+   "image": "images/source/7666992914622401806/2.jpg",
+   "efface": [
+    [
+     205,
+     222,
+     680,
+     1015
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 247,
+    "bas": 1207,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## 1. Every Monster Is Also an Inner Weakness\n\nThe Cyclops, the Sirens, Scylla, and Charybdis aren't just external obstacles—they symbolize parts of the human psyche. Odysseus survives because he learns that intelligence often defeats brute force, and discipline overcomes temptation. The greatest battles are rarely against the world; they're against ego, fear, pride, and desire. Before conquering kingdoms, conquer yourself.",
+   "hu": "## 1. Minden szörny egy belső gyengeség is\n\nA Küklopsz, a szirének, Szkülla és Kharübdisz nem csupán külső akadályok — az emberi lélek részeit jelképezik. Odüsszeusz azért marad életben, mert megtanulja, hogy az ész gyakran legyőzi a nyers erőt, a fegyelem pedig a kísértést. A legnagyobb csaták ritkán a világ ellen folynak; az ego, a félelem, a büszkeség és a vágy ellen. Mielőtt birodalmakat hódítasz meg, hódítsd meg önmagad.",
+   "sr": "## 1. Svako čudovište je i unutrašnja slabost\n\nKiklop, Sirene, Scila i Haribda nisu samo spoljašnje prepreke — oni simbolizuju delove ljudske psihe. Odisej preživljava jer uči da inteligencija često pobeđuje grubu silu, a disciplina iskušenje. Najveće bitke retko se vode protiv sveta; vode se protiv ega, straha, ponosa i želje. Pre nego što osvojiš kraljevstva, osvoji sebe.",
+   "it": "## 1. Ogni mostro è anche una debolezza interiore\n\nIl Ciclope, le Sirene, Scilla e Cariddi non sono solo ostacoli esterni: simboleggiano parti della psiche umana. Ulisse sopravvive perché impara che l’intelligenza spesso sconfigge la forza bruta e la disciplina vince la tentazione. Le battaglie più grandi raramente sono contro il mondo; sono contro l’ego, la paura, l’orgoglio e il desiderio. Prima di conquistare regni, conquista te stesso.",
+   "pt-BR": "## 1. Todo monstro também é uma fraqueza interior\n\nO Ciclope, as Sereias, Cila e Caríbdis não são só obstáculos externos — eles simbolizam partes da psique humana. Ulisses sobrevive porque aprende que a inteligência muitas vezes vence a força bruta, e a disciplina vence a tentação. As maiores batalhas raramente são contra o mundo; são contra o ego, o medo, o orgulho e o desejo. Antes de conquistar reinos, conquiste a si mesmo.",
+   "el": "## 1. Κάθε τέρας είναι και μια εσωτερική αδυναμία\n\nΟ Κύκλωπας, οι Σειρήνες, η Σκύλλα και η Χάρυβδη δεν είναι απλώς εξωτερικά εμπόδια — συμβολίζουν κομμάτια της ανθρώπινης ψυχής. Ο Οδυσσέας επιβιώνει επειδή μαθαίνει ότι η εξυπνάδα συχνά νικά την ωμή βία και η πειθαρχία τον πειρασμό. Οι μεγαλύτερες μάχες σπάνια δίνονται ενάντια στον κόσμο· δίνονται ενάντια στον εγωισμό, τον φόβο, την περηφάνια και την επιθυμία. Πριν κατακτήσεις βασίλεια, κατάκτησε τον εαυτό σου.",
+   "ro": "## 1. Fiecare monstru e și o slăbiciune interioară\n\nCiclopul, Sirenele, Scylla și Caribda nu sunt doar obstacole exterioare — ele simbolizează părți ale psihicului uman. Ulise supraviețuiește pentru că învață că inteligența învinge adesea forța brută, iar disciplina, tentația. Cele mai mari bătălii rareori se dau împotriva lumii; se dau împotriva egoului, a fricii, a orgoliului și a dorinței. Înainte să cucerești regate, cucerește-te pe tine."
+  },
+  {
+   "image": "images/source/7666992914622401806/3.jpg",
+   "efface": [
+    [
+     205,
+     276,
+     680,
+     906
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 301,
+    "bas": 1152,
+    "largeur": 616,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## 2. Intelligence Is Worth More Than Strength\n\nOdysseus is remembered not as the strongest Greek, but as the cleverest. Again and again, victory comes through patience, observation, strategy, and deception rather than raw power.\nThe Odyssey argues that the sharpest weapon is a trained mind. A cultivated intellect outlasts physical advantages that inevitably fade.",
+   "hu": "## 2. Az ész többet ér az erőnél\n\nOdüsszeuszra nem a legerősebb, hanem a legleleményesebb görögként emlékszünk. Újra és újra a türelem, a megfigyelés, a stratégia és a csel hozza el a győzelmet, nem a nyers erő.\nAz Odüsszeia szerint a legélesebb fegyver a képzett elme. A kiművelt értelem túléli a testi előnyöket, amelyek előbb-utóbb elmúlnak.",
+   "sr": "## 2. Inteligencija vredi više od snage\n\nOdiseja ne pamtimo kao najjačeg Grka, već kao najlukavijeg. Iznova i iznova, pobeda dolazi kroz strpljenje, posmatranje, strategiju i prevaru, a ne kroz golu silu.\nOdiseja tvrdi da je najoštrije oružje izvežban um. Negovan intelekt nadživi fizičke prednosti koje neizbežno blede.",
+   "it": "## 2. L’intelligenza vale più della forza\n\nUlisse è ricordato non come il greco più forte, ma come il più astuto. Ancora e ancora, la vittoria arriva con la pazienza, l’osservazione, la strategia e l’inganno, non con la forza bruta.\nL’Odissea sostiene che l’arma più affilata è una mente allenata. Un intelletto coltivato sopravvive ai vantaggi fisici, che inevitabilmente svaniscono.",
+   "pt-BR": "## 2. A inteligência vale mais que a força\n\nUlisses não é lembrado como o grego mais forte, e sim como o mais astuto. Repetidas vezes, a vitória vem pela paciência, pela observação, pela estratégia e pela astúcia, não pela força bruta.\nA Odisseia defende que a arma mais afiada é uma mente treinada. Um intelecto cultivado dura mais que as vantagens físicas, que inevitavelmente se apagam.",
+   "el": "## 2. Η ευφυΐα αξίζει περισσότερο από τη δύναμη\n\nΤον Οδυσσέα δεν τον θυμόμαστε ως τον πιο δυνατό Έλληνα, αλλά ως τον πιο πολυμήχανο. Ξανά και ξανά, η νίκη έρχεται με υπομονή, παρατήρηση, στρατηγική και δόλο, όχι με ωμή δύναμη.\nΗ Οδύσσεια υποστηρίζει ότι το πιο κοφτερό όπλο είναι ένα εκπαιδευμένο μυαλό. Ένας καλλιεργημένος νους αντέχει περισσότερο από τα σωματικά πλεονεκτήματα, που αναπόφευκτα σβήνουν.",
+   "ro": "## 2. Inteligența valorează mai mult decât forța\n\nUlise nu e ținut minte ca cel mai puternic grec, ci ca cel mai iscusit. Iar și iar, victoria vine prin răbdare, observație, strategie și viclenie, nu prin forță brută.\nOdiseea susține că cea mai ascuțită armă e o minte antrenată. Un intelect cultivat rezistă mai mult decât avantajele fizice, care inevitabil se estompează."
+  },
+  {
+   "image": "images/source/7656205211509329183/7.jpg",
+   "efface": [
+    [
+     205,
+     200,
+     680,
+     1030
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 1100,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## The Odyssey in Paintings\n\nFor centuries, painters have retold Odysseus' journey on canvas, from the Sirens to the return to Ithaca. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Az Odüsszeia festményeken\n\nFestők évszázadok óta mesélik újra vásznon Odüsszeusz útját, a szirénektől a hazatérésig Ithakába. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Odiseja na slikama\n\nVekovima slikari na platnu ponovo pričaju Odisejevo putovanje, od Sirena do povratka na Itaku. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## L’Odissea nei dipinti\n\nDa secoli i pittori raccontano sulla tela il viaggio di Ulisse, dalle Sirene al ritorno a Itaca. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## A Odisseia nas pinturas\n\nHá séculos, pintores recontam na tela a jornada de Ulisses, das Sereias à volta para Ítaca. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Η Οδύσσεια στη ζωγραφική\n\nΕδώ και αιώνες, οι ζωγράφοι ξαναδιηγούνται στον καμβά το ταξίδι του Οδυσσέα, από τις Σειρήνες ως την επιστροφή στην Ιθάκη. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Odiseea în picturi\n\nDe secole, pictorii repovestesc pe pânză călătoria lui Ulise, de la Sirene până la întoarcerea în Itaca. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## How to Actually Read The Odyssey\n\nAn epic poem makes more sense with context: what we know about Homer, what the gods meant to the Greeks, why the journey home takes ten years. i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Hogyan olvasd igazán az Odüsszeiát\n\nEgy eposz kontextussal érthetőbb: mit tudunk Homéroszról, mit jelentettek az istenek a görögöknek, miért tart tíz évig a hazaút. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Kako zaista čitati Odiseju\n\nEpska pesma ima više smisla uz kontekst: šta znamo o Homeru, šta su bogovi značili Grcima, zašto put kući traje deset godina. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Come leggere davvero l’Odissea\n\nUn poema epico ha più senso con un po’ di contesto: cosa sappiamo di Omero, cosa significavano gli dèi per i greci, perché il ritorno a casa dura dieci anni. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Como ler a Odisseia de verdade\n\nUm poema épico faz mais sentido com contexto: o que sabemos sobre Homero, o que os deuses significavam para os gregos, por que a volta para casa leva dez anos. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Πώς να διαβάσεις πραγματικά την Οδύσσεια\n\nΈνα έπος βγάζει περισσότερο νόημα με πλαίσιο: τι ξέρουμε για τον Όμηρο, τι σήμαιναν οι θεοί για τους Έλληνες, γιατί ο νόστος κρατά δέκα χρόνια. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Cum să citești cu adevărat Odiseea\n\nUn poem epic are mai mult sens cu context: ce știm despre Homer, ce însemnau zeii pentru greci, de ce drumul spre casă durează zece ani. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7666992914622401806/4.jpg",
+   "efface": [
+    [
+     205,
+     222,
+     680,
+     1015
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 247,
+    "bas": 1207,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## 3. Pride Always Demands Payment\n\nAfter escaping the Cyclops, Odysseus cannot resist revealing his true name—a moment of vanity that costs him years of suffering. One impulsive act feeds Polyphemus' prayer to Poseidon, turning a completed victory into a decade-long punishment. The lesson is timeless: ego often destroys what discipline has built. Quiet competence is more powerful than the need for recognition.",
+   "hu": "## 3. A gőgért mindig fizetni kell\n\nMiután megmenekül a Küklopsz elől, Odüsszeusz nem tudja megállni, hogy elárulja valódi nevét — egy pillanatnyi hiúság, amely évekig tartó szenvedésbe kerül neki. Egyetlen meggondolatlan tett táplálja Polüphémosz Poszeidónhoz intézett imáját, és a kivívott győzelemből évtizedes büntetés lesz. A tanulság örök: az ego gyakran lerombolja, amit a fegyelem felépített. A csendes hozzáértés erősebb, mint az elismerés iránti vágy.",
+   "sr": "## 3. Gordost se uvek plaća\n\nNakon što pobegne Kiklopu, Odisej ne može da odoli da ne otkrije svoje pravo ime — trenutak taštine koji ga košta godina patnje. Jedan nepromišljen čin hrani Polifemovu molitvu Posejdonu i pretvara završenu pobedu u desetogodišnju kaznu. Pouka je bezvremena: ego često ruši ono što je disciplina izgradila. Tiha veština jača je od potrebe za priznanjem.",
+   "it": "## 3. L’orgoglio si paga sempre\n\nDopo essere sfuggito al Ciclope, Ulisse non resiste a rivelare il suo vero nome: un momento di vanità che gli costa anni di sofferenza. Un solo gesto impulsivo alimenta la preghiera di Polifemo a Poseidone e trasforma una vittoria compiuta in una punizione lunga un decennio. La lezione è senza tempo: l’ego spesso distrugge ciò che la disciplina ha costruito. La competenza silenziosa è più potente del bisogno di riconoscimento.",
+   "pt-BR": "## 3. O orgulho sempre cobra seu preço\n\nDepois de escapar do Ciclope, Ulisses não resiste a revelar seu verdadeiro nome — um momento de vaidade que lhe custa anos de sofrimento. Um único ato impulsivo alimenta a prece de Polifemo a Poseidon e transforma uma vitória conquistada em um castigo de uma década. A lição é atemporal: o ego muitas vezes destrói o que a disciplina construiu. A competência silenciosa é mais poderosa que a necessidade de reconhecimento.",
+   "el": "## 3. Η υπερηφάνεια πάντα πληρώνεται\n\nΑφού γλιτώνει από τον Κύκλωπα, ο Οδυσσέας δεν αντέχει να μην αποκαλύψει το πραγματικό του όνομα — μια στιγμή ματαιοδοξίας που του κοστίζει χρόνια βασάνων. Μια παρορμητική πράξη τροφοδοτεί την προσευχή του Πολύφημου στον Ποσειδώνα και μετατρέπει μια ολοκληρωμένη νίκη σε τιμωρία δέκα χρόνων. Το δίδαγμα είναι διαχρονικό: ο εγωισμός συχνά γκρεμίζει ό,τι έχτισε η πειθαρχία. Η σιωπηλή ικανότητα είναι πιο δυνατή από την ανάγκη για αναγνώριση.",
+   "ro": "## 3. Orgoliul se plătește întotdeauna\n\nDupă ce scapă de Ciclop, Ulise nu se poate abține să nu-și dezvăluie adevăratul nume — o clipă de vanitate care îl costă ani de suferință. Un singur gest impulsiv hrănește rugăciunea lui Polifem către Poseidon și transformă o victorie câștigată într-o pedeapsă de un deceniu. Lecția e atemporală: egoul distruge adesea ce a construit disciplina. Competența discretă e mai puternică decât nevoia de recunoaștere."
+  },
+  {
+   "image": "images/source/7666992914622401806/5.jpg",
+   "efface": [
+    [
+     205,
+     204,
+     680,
+     997
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 229,
+    "bas": 1171,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## 4. Home Is Not a Place—It's the Person You Become\n\nOdysseus spends ten years trying to return to Ithaca, yet the real journey is inward. Every trial strips away arrogance, comfort, and certainty until only resilience and wisdom remain. By the time he reaches home, he is no longer the man who left for Troy. The destination matters less than the character forged along the way.",
+   "hu": "## 4. Az otthon nem egy hely — hanem az, akivé válsz\n\nOdüsszeusz tíz évig próbál hazatérni Ithakába, mégis az igazi utazás befelé vezet. Minden megpróbáltatás lehánt róla valamit a gőgből, a kényelemből és a bizonyosságból, amíg csak a kitartás és a bölcsesség marad. Mire hazaér, már nem ugyanaz az ember, aki Trójába indult. A cél kevésbé számít, mint a jellem, amely útközben formálódik.",
+   "sr": "## 4. Dom nije mesto — to je osoba koja postaješ\n\nOdisej deset godina pokušava da se vrati na Itaku, a pravo putovanje je unutrašnje. Svako iskušenje skida sa njega aroganciju, udobnost i sigurnost, dok ne ostanu samo otpornost i mudrost. Kad stigne kući, više nije čovek koji je otišao u Troju. Odredište je manje važno od karaktera iskovanog usput.",
+   "it": "## 4. Casa non è un luogo, è la persona che diventi\n\nUlisse passa dieci anni a cercare di tornare a Itaca, eppure il vero viaggio è interiore. Ogni prova gli toglie arroganza, comodità e certezze, finché restano solo resilienza e saggezza. Quando arriva a casa, non è più l’uomo partito per Troia. La destinazione conta meno del carattere forgiato lungo il cammino.",
+   "pt-BR": "## 4. Lar não é um lugar — é a pessoa que você se torna\n\nUlisses passa dez anos tentando voltar para Ítaca, mas a verdadeira jornada é interior. Cada provação arranca dele a arrogância, o conforto e as certezas, até restarem só resiliência e sabedoria. Quando chega em casa, já não é o homem que partiu para Troia. O destino importa menos que o caráter forjado pelo caminho.",
+   "el": "## 4. Το σπίτι δεν είναι τόπος — είναι αυτός που γίνεσαι\n\nΟ Οδυσσέας περνά δέκα χρόνια προσπαθώντας να γυρίσει στην Ιθάκη, όμως το αληθινό ταξίδι είναι εσωτερικό. Κάθε δοκιμασία του αφαιρεί αλαζονεία, άνεση και βεβαιότητα, ώσπου μένουν μόνο η αντοχή και η σοφία. Όταν φτάνει στο σπίτι, δεν είναι πια ο άνθρωπος που έφυγε για την Τροία. Ο προορισμός μετρά λιγότερο από τον χαρακτήρα που σφυρηλατείται στον δρόμο.",
+   "ro": "## 4. Acasă nu e un loc — e omul care devii\n\nUlise petrece zece ani încercând să se întoarcă în Itaca, dar adevărata călătorie e interioară. Fiecare încercare îi smulge aroganța, confortul și certitudinile, până rămân doar reziliența și înțelepciunea. Când ajunge acasă, nu mai e omul care a plecat spre Troia. Destinația contează mai puțin decât caracterul format pe drum."
+  },
+  {
+   "image": "images/source/7666992914622401806/6.jpg",
+   "efface": [
+    [
+     205,
+     221,
+     680,
+     961
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 246,
+    "bas": 1152,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## 5. Endurance Is a Form of Greatness\n\nThe Odyssey celebrates persistence more than brilliance or heroics. Odysseus survives because he continues rowing when the sea offers no reason to believe land exists. Great lives are rarely built through dramatic victories, but through thousands of ordinary acts of perseverance. Those who refuse to quit eventually become the people history remembers.",
+   "hu": "## 5. A kitartás a nagyság egyik formája\n\nAz Odüsszeia jobban ünnepli a kitartást, mint a ragyogást vagy a hőstetteket. Odüsszeusz azért marad életben, mert tovább evez, amikor a tenger semmi okot nem ad arra, hogy higgyen a szárazföldben. A nagy életek ritkán épülnek látványos győzelmekből; inkább a kitartás ezernyi hétköznapi tettéből. Akik nem adják fel, végül azokká válnak, akikre a történelem emlékszik.",
+   "sr": "## 5. Izdržljivost je oblik veličine\n\nOdiseja slavi istrajnost više od briljantnosti ili junaštva. Odisej preživljava jer nastavlja da vesla i kada mu more ne daje nijedan razlog da veruje da kopno postoji. Veliki životi retko se grade dramatičnim pobedama, već hiljadama običnih činova istrajnosti. Oni koji odbiju da odustanu na kraju postaju ljudi koje istorija pamti.",
+   "it": "## 5. La perseveranza è una forma di grandezza\n\nL’Odissea celebra la perseveranza più del genio o dell’eroismo. Ulisse sopravvive perché continua a remare quando il mare non offre alcun motivo per credere che la terra esista. Le grandi vite raramente nascono da vittorie spettacolari, ma da migliaia di gesti ordinari di perseveranza. Chi rifiuta di arrendersi finisce per diventare una delle persone che la storia ricorda.",
+   "pt-BR": "## 5. Perseverar é uma forma de grandeza\n\nA Odisseia celebra a persistência mais que o brilho ou o heroísmo. Ulisses sobrevive porque continua remando quando o mar não dá nenhum motivo para acreditar que exista terra. Grandes vidas raramente são construídas com vitórias dramáticas, e sim com milhares de atos comuns de perseverança. Quem se recusa a desistir acaba se tornando as pessoas de quem a história se lembra.",
+   "el": "## 5. Η αντοχή είναι μορφή μεγαλείου\n\nΗ Οδύσσεια υμνεί την επιμονή περισσότερο από τη λάμψη ή τον ηρωισμό. Ο Οδυσσέας επιβιώνει επειδή συνεχίζει να κωπηλατεί όταν η θάλασσα δεν του δίνει κανέναν λόγο να πιστεύει ότι υπάρχει στεριά. Οι μεγάλες ζωές σπάνια χτίζονται με θεαματικές νίκες, αλλά με χιλιάδες καθημερινές πράξεις επιμονής. Όσοι αρνούνται να τα παρατήσουν γίνονται τελικά οι άνθρωποι που θυμάται η ιστορία.",
+   "ro": "## 5. Perseverența e o formă de măreție\n\nOdiseea celebrează perseverența mai mult decât strălucirea sau eroismul. Ulise supraviețuiește pentru că vâslește mai departe când marea nu-i dă niciun motiv să creadă că există uscat. Viețile mari se construiesc rareori prin victorii spectaculoase, ci prin mii de gesturi obișnuite de perseverență. Cei care refuză să renunțe devin, în cele din urmă, oamenii pe care istoria îi ține minte."
+  }
+ ]
+}

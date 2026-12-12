@@ -61,7 +61,8 @@ if (app[0] === 0) throw new Error(`${id} : Calyra n'est jamais sur la couverture
 const derniere = post.slides.length - 1;
 if (app[0] !== derniere || post.slides[derniere].image !== PAGE) throw new Error(`${id} : la page Calyra est AJOUTÉE À LA FIN (image « ${PAGE} », dernière slide ; trouvée en ${app[0] + 1})`);
 if (post.slides.some((s, i) => i !== derniere && s.image === PAGE)) throw new Error(`${id} : une seule page ajoutée, la page Calyra`);
-if (post.slides.length < 4 || post.slides.length > 16) throw new Error(`${id} : ses 3 à 15 slides, puis la page Calyra (trouvé ${post.slides.length})`);
+// Ses posts vont de 2 slides (@primal_eur, « Eat Like a King / Not Like a Peasant ») à 15 (11/12).
+if (post.slides.length < 3 || post.slides.length > 16) throw new Error(`${id} : ses 2 à 15 slides, puis la page Calyra (trouvé ${post.slides.length})`);
 for (const s of post.slides) if (s.zones.filter((z) => z.type === "calyra").length > 1) throw new Error(`${id} : une seule capture de Calyra par slide`);
 // Chaque autre slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
 // Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).

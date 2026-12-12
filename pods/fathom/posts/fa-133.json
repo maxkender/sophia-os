@@ -1,0 +1,167 @@
+{
+ "id": "fa-133",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7711336218423774496",
+  "vues": 10700
+ },
+ "titre": {
+  "en": "10/10 Skills School Should Have Taught You"
+ },
+ "legendes": {
+  "en": "10/10 Skills School Should Have Taught You #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "INSIDE MY MIND",
+  "url": "https://www.tiktok.com/music/inside-my-mind-7532501149981722625"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills School Should Have Taught You » (son 2e post de ce titre), 10,7 k vues, 23/11 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS SCHOOL SHOULD",
+     [
+      {
+       "t": "HAVE TAUGHT YOU",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "UNDERSTAND TAXES",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VJhsjUPDulw",
+     "titre": "How tax brackets actually work",
+     "chaine": "Vox",
+     "vues": "2.2M views",
+     "date": "7 years ago",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/iak9xjDjDoQHn9UNWSvkobPuxAzK1ApefjPH7HGObwo71AbaiEqdafMjmUJCgOoBFWNKPS2t2eI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. How tax brackets actually work."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "RAISE YOUR CREDIT",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JNL7ZsfKD_4",
+     "titre": "How to RAISE Your Credit Score Quickly (Guaranteed!)",
+     "chaine": "Charlie Chang",
+     "vues": "1.5M views",
+     "date": "4 years ago",
+     "duree": "11:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2sF5SlCpadrWwaJ_0yxTyO7WM0afGaQhXPWCYm2v-i5Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. A clear plan to raise your score."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN WITHOUT TIKTOK",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "INSPECT A USED CAR",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vC8LbvYk6es",
+     "titre": "How to Inspect a Used Car for Purchase",
+     "chaine": "ChrisFix",
+     "vues": "6.2M views",
+     "date": "10 years ago",
+     "duree": "10:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lsMlPXxQcSMI_EveG6eb7sd1T9vFkEQrXKruSjabO_ANY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 minutes. Check a used car before you buy."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MAKE A GOOD SLIDE",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rVC2VOGP7Qw",
+     "titre": "How to make a good PowerPoint slide - Easy Tutorial",
+     "chaine": "Slides by Sander",
+     "vues": "1.4M views",
+     "date": "3 years ago",
+     "duree": "10:36",
+     "avatar": "https://yt3.ggpht.com/DuovqUkHw9TAmuBxMlVkxuRnUi0RRS3vERb9qNsePkO8J-nCwqVNMJXjA9CQt_VDq3hoMHhvnw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "11 minutes. Make slides people actually read."
+    ]
+   }
+  }
+ ]
+}

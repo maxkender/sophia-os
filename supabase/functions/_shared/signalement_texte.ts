@@ -27,6 +27,7 @@ import {
   tirerMediaParCritere,
   type MediaCaptionCandidat,
 } from "./creation_manuelle.ts";
+import { estImageFinie } from "./image_finie.ts";
 import { decouperEnLots, lireParLots } from "./lots.ts";
 import { messageErreur, serviceClient } from "./supabase.ts";
 
@@ -175,9 +176,10 @@ export async function signalerTexte(
     .maybeSingle();
   if (errM) throw errM;
   if (!media) return { ok: false, code: "SANS_PHOTO" };
-  // Image finie d'un pod (texte voulu) : la remplacer par une photo de banque
-  // effacerait la slide, et la propagation l'effacerait du contenu entier.
-  if (String(media.storage_path ?? "").startsWith("pods/")) return { ok: false, code: "IMAGE_LIVREE" };
+  // Image finie (pod livré, slide de fin d'appli) : son texte est voulu. La
+  // remplacer par une photo de banque effacerait la slide, et la propagation
+  // l'effacerait des autres posts qui la portent.
+  if (estImageFinie(media.storage_path as string | null)) return { ok: false, code: "IMAGE_LIVREE" };
 
   // 1. Exclure la photo des pools AVANT de chercher un remplaçant : si la
   //    suite échoue, elle n'est au moins plus servie. Un brut ou une photo déjà

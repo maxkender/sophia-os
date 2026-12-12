@@ -1,8 +1,8 @@
 """Usage : npm run fond -- <ak-NNN> [--rapide]
 
 Retire SON texte d'une slide, SANS IA : pour chaque slide du post qui a `effacer`
-({ "zone": [x, y, l, h], "seuil": 200, "dilate": 5 } sur 1080 × 1920), un masque des
-pixels clairs de son texte dans la zone (sa carte de citation, son sous-titre),
+({ "zone": [x, y, l, h], "seuil": 200, "dilate": 5 } sur 1080 × 1920 ; "sombre": true pour un
+texte foncé sur fond clair), un masque des pixels clairs (ou foncés) de son texte dans la zone (sa carte de citation, son sous-titre),
 élargi de `dilate` px, puis la reconstruction FSR d'OpenCV (cv2.xphoto.inpaint,
 INPAINT_FSR_BEST : une méthode de traitement du signal, aucun modèle appris) refait
 la photo dessous. Écrit images/fond/<son post>/<n>.jpg et pose `fond` sur la slide :
@@ -28,13 +28,18 @@ for i, s in enumerate(post["slides"], start=1):
     if not e:
         continue
     img = cv2.imread(os.path.join(racine, s["image"]))
-    x, y, l, h = e["zone"]
     gris = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     masque = np.zeros(gris.shape, np.uint8)
-    morceau = gris[y : y + h, x : x + l]
-    masque[y : y + h, x : x + l] = (morceau >= e.get("seuil", 200)).astype(np.uint8) * 255
-    d = e.get("dilate", 5)
-    masque = cv2.dilate(masque, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
+    # Plusieurs zones possibles (ses deux sous-titres, une carte et son tampon) : une liste.
+    for z in e if isinstance(e, list) else [e]:
+        x, y, l, h = z["zone"]
+        morceau = gris[y : y + h, x : x + l]
+        # `sombre` : son texte est foncé sur un fond clair (sa carte manuscrite au feutre noir).
+        lettres = morceau <= z.get("seuil", 120) if z.get("sombre") else morceau >= z.get("seuil", 200)
+        m = np.zeros(gris.shape, np.uint8)
+        m[y : y + h, x : x + l] = lettres.astype(np.uint8) * 255
+        d = z.get("dilate", 5)
+        masque |= cv2.dilate(m, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
     sortie = img.copy()
     cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
     dossier = os.path.join(racine, "images", "fond", os.path.basename(os.path.dirname(s["image"])))

@@ -1,0 +1,1771 @@
+{
+  "id": "pe-010",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+    "vues": 23600,
+    "publie_le": "2026-12-06",
+    "accroche": "the psychology of letting them lose you (and why walking away is the real win)"
+  },
+  "titre": {
+    "en": "the psychology of letting them lose you",
+    "hu": "annak lélektana, hogy elveszíthessenek",
+    "sr": "psihologija toga da te izgube",
+    "it": "la psicologia del lasciare che ti perdano",
+    "pt-BR": "a psicologia de deixar que te percam",
+    "ro": "psihologia de a-i lăsa să te piardă",
+    "el": "η ψυχολογία του να τους αφήνεις να σε χάσουν"
+  },
+  "legendes": {
+    "en": "and why walking away is the real win #anxiety #tips #detachment #love #letgo",
+    "hu": "és miért az elsétálás az igazi győzelem\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "i zašto je odlazak prava pobeda\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "e perché andare via è la vera vittoria\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "e por que ir embora é a verdadeira vitória\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "și de ce plecarea e adevărata victorie\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "και γιατί το να φεύγεις είναι η αληθινή νίκη\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "Plage Coquillage (First Kiss Song)",
+    "url": "https://www.tiktok.com/music/plage-coquillage-first-kiss-song-7330778024994360097"
+  },
+  "notes": "collage : ses légendes refaites en blocs « libre » (à leur place exacte sous ses photos)",
+  "images": {
+    "images/source/7716277256544439565/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 1
+    },
+    "images/source/7716277256544439565/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 2
+    },
+    "images/source/7716277256544439565/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 3
+    },
+    "images/source/7716277256544439565/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 4
+    },
+    "images/source/7716277256544439565/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 5
+    },
+    "images/source/7716277256544439565/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 6
+    },
+    "images/source/7716277256544439565/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7716277256544439565",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/vermeer-servante.jpg": {
+      "musee": "The Met",
+      "id": "437878",
+      "titre": "A Maid Asleep",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1656–57",
+      "url": "https://www.metmuseum.org/art/collection/search/437878"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          160,
+          548,
+          760,
+          355
+        ],
+        [
+          161,
+          489,
+          139,
+          29
+        ],
+        [
+          486,
+          402,
+          107,
+          29
+        ],
+        [
+          808,
+          476,
+          112,
+          28
+        ],
+        [
+          138,
+          1258,
+          137,
+          29
+        ],
+        [
+          506,
+          1210,
+          137,
+          29
+        ],
+        [
+          832,
+          1224,
+          108,
+          30
+        ]
+      ],
+      "obstacles": [
+        [
+          157,
+          219,
+          168,
+          244
+        ],
+        [
+          427,
+          230,
+          225,
+          163
+        ],
+        [
+          730,
+          269,
+          266,
+          198
+        ],
+        [
+          67,
+          501,
+          30,
+          31
+        ],
+        [
+          60,
+          794,
+          36,
+          36
+        ],
+        [
+          936,
+          916,
+          28,
+          28
+        ],
+        [
+          96,
+          974,
+          221,
+          276
+        ],
+        [
+          487,
+          966,
+          207,
+          214
+        ],
+        [
+          799,
+          989,
+          174,
+          224
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 541,
+          "base": 615.3,
+          "taille": 80,
+          "pas": 106,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 48.6,
+          "pas": 65,
+          "largeur": 1000,
+          "approche": -0.05,
+          "min": 0.7,
+          "base": 821.8,
+          "align": "centre",
+          "lignesFixes": true
+        },
+        {
+          "id": "k0",
+          "x": 230,
+          "base": 509.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 200,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 539,
+          "base": 422.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 168,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 864,
+          "base": 495.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 173,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 206,
+          "base": 1278.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 198,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k4",
+          "x": 574,
+          "base": 1230.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 198,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k5",
+          "x": 886,
+          "base": 1245.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 169,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "image": "images/source/7716277256544439565/1.jpg",
+      "en": {
+        "t": "the psychology of\n_letting them lose you_",
+        "s": "(and why _walking away_ is the\nreal win)",
+        "k0": "walking away",
+        "k1": "your value",
+        "k2": "a quiet exit",
+        "k3": "new chapters",
+        "k4": "winning softly",
+        "k5": "soft power"
+      },
+      "hu": {
+        "t": "annak lélektana,\n_hogy elveszíthessenek_",
+        "s": "(és miért az _elsétálás_ az\nigazi győzelem)",
+        "k0": "elsétálni",
+        "k1": "az értéked",
+        "k2": "csendes kilépés",
+        "k3": "új fejezetek",
+        "k4": "szelíd győzelem",
+        "k5": "lágy erő"
+      },
+      "sr": {
+        "t": "psihologija toga\n_da te izgube_",
+        "s": "(i zašto je _odlazak_ prava\npobeda)",
+        "k0": "odlazak",
+        "k1": "tvoja vrednost",
+        "k2": "tihi izlaz",
+        "k3": "nova poglavlja",
+        "k4": "tiha pobeda",
+        "k5": "nežna snaga"
+      },
+      "it": {
+        "t": "la psicologia del\n_lasciare che ti perdano_",
+        "s": "(e perché _andare via_ è la\nvera vittoria)",
+        "k0": "andare via",
+        "k1": "il tuo valore",
+        "k2": "un'uscita silenziosa",
+        "k3": "nuovi capitoli",
+        "k4": "vincere piano",
+        "k5": "forza gentile"
+      },
+      "pt-BR": {
+        "t": "a psicologia de\n_deixar que te percam_",
+        "s": "(e por que _ir embora_ é a\nverdadeira vitória)",
+        "k0": "ir embora",
+        "k1": "seu valor",
+        "k2": "uma saída quieta",
+        "k3": "novos capítulos",
+        "k4": "vencer com leveza",
+        "k5": "força suave"
+      },
+      "ro": {
+        "t": "psihologia de a-i lăsa\n_să te piardă_",
+        "s": "(și de ce _plecarea_ e adevărata\nvictorie)",
+        "k0": "a pleca",
+        "k1": "valoarea ta",
+        "k2": "o ieșire liniștită",
+        "k3": "capitole noi",
+        "k4": "a câștiga blând",
+        "k5": "forță blândă"
+      },
+      "el": {
+        "t": "η ψυχολογία του\n_να τους αφήνεις να σε χάσουν_",
+        "s": "(και γιατί το _να φεύγεις_ είναι η\nαληθινή νίκη)",
+        "k0": "να φεύγεις",
+        "k1": "η αξία σου",
+        "k2": "μια ήσυχη έξοδος",
+        "k3": "νέα κεφάλαια",
+        "k4": "ήπια νίκη",
+        "k5": "τρυφερή δύναμη"
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          215,
+          620,
+          120
+        ],
+        [
+          80,
+          365,
+          630,
+          405
+        ],
+        [
+          832,
+          572,
+          142,
+          29
+        ],
+        [
+          806,
+          936,
+          108,
+          30
+        ],
+        [
+          509,
+          1116,
+          81,
+          29
+        ],
+        [
+          129,
+          1267,
+          133,
+          28
+        ]
+      ],
+      "obstacles": [
+        [
+          777,
+          378,
+          252,
+          186
+        ],
+        [
+          759,
+          726,
+          200,
+          194
+        ],
+        [
+          90,
+          1045,
+          211,
+          212
+        ],
+        [
+          435,
+          924,
+          230,
+          182
+        ],
+        [
+          202,
+          923,
+          40,
+          40
+        ],
+        [
+          901,
+          1173,
+          38,
+          39
+        ],
+        [
+          432,
+          1285,
+          32,
+          33
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 259.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 615,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 399.3
+        },
+        {
+          "id": "k0",
+          "x": 902,
+          "base": 592.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 203,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 860,
+          "base": 957.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 169,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 549,
+          "base": 1136.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 150,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 195,
+          "base": 1286.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 194,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "image": "images/source/7716277256544439565/2.jpg",
+      "en": {
+        "t": "your absence teaches _what_\n_words couldn't_",
+        "c": "when you love too deeply, you keep explaining, keep waiting, keep showing up for people who barely notice. the mind gets used to whatever is always there, so _your constant presence stops feeling like a gift_. stepping back isn't a punishment. it's the moment someone finally has to feel the space you used to fill, and _you get to see who actually reaches for you_.",
+        "k0": "stepping back",
+        "k1": "your worth",
+        "k2": "enough",
+        "k3": "empty space"
+      },
+      "hu": {
+        "t": "a hiányod megtanítja, _amit_\n_a szavak nem tudtak_",
+        "c": "ha túl mélyen szeretsz, folyton magyarázol, vársz és megjelensz olyanoknak, akik alig veszik észre. az elme hozzászokik ahhoz, ami mindig ott van, így _az állandó jelenléted már nem érződik ajándéknak_. a hátralépés nem büntetés. ez az a pillanat, amikor valakinek végre éreznie kell az űrt, amit te töltöttél ki, és _meglátod, ki nyúl utánad valójában_.",
+        "k0": "hátralépni",
+        "k1": "az értéked",
+        "k2": "elég",
+        "k3": "üres tér"
+      },
+      "sr": {
+        "t": "tvoje odsustvo uči _ono što_\n_reči nisu mogle_",
+        "c": "kad voliš preduboko, stalno objašnjavaš, čekaš i dolaziš zbog ljudi koji to jedva primećuju. um se navikne na sve što je uvek tu, pa _tvoje stalno prisustvo prestane da deluje kao poklon_. povlačenje nije kazna. to je trenutak kad neko konačno mora da oseti prostor koji si ti popunjavala, i _vidiš ko zaista pruža ruku ka tebi_.",
+        "k0": "korak nazad",
+        "k1": "tvoja vrednost",
+        "k2": "dovoljno",
+        "k3": "prazan prostor"
+      },
+      "it": {
+        "t": "la tua assenza insegna _ciò che_\n_le parole non potevano_",
+        "c": "quando ami troppo, continui a spiegare, ad aspettare, a esserci per persone che se ne accorgono appena. la mente si abitua a ciò che c'è sempre, quindi _la tua presenza costante smette di sembrare un regalo_. fare un passo indietro non è una punizione. è il momento in cui qualcuno deve finalmente sentire lo spazio che riempivi, e _vedi chi ti cerca davvero_.",
+        "k0": "un passo indietro",
+        "k1": "il tuo valore",
+        "k2": "abbastanza",
+        "k3": "spazio vuoto"
+      },
+      "pt-BR": {
+        "t": "sua ausência ensina _o que_\n_as palavras não ensinaram_",
+        "c": "quando você ama demais, continua explicando, esperando, aparecendo para pessoas que mal percebem. a mente se acostuma com o que está sempre ali, então _sua presença constante deixa de parecer um presente_. dar um passo atrás não é castigo. é o momento em que alguém finalmente precisa sentir o espaço que você preenchia, e _você vê quem realmente te procura_.",
+        "k0": "um passo atrás",
+        "k1": "seu valor",
+        "k2": "suficiente",
+        "k3": "espaço vazio"
+      },
+      "ro": {
+        "t": "absența ta învață _ce n-au_\n_putut cuvintele_",
+        "c": "când iubești prea profund, tot explici, tot aștepți, tot apari pentru oameni care abia observă. mintea se obișnuiește cu ce e mereu acolo, așa că _prezența ta constantă nu mai pare un dar_. un pas înapoi nu e o pedeapsă. e clipa în care cineva trebuie, în sfârșit, să simtă spațiul pe care tu îl umpleai, iar _tu vezi cine întinde cu adevărat mâna spre tine_.",
+        "k0": "un pas înapoi",
+        "k1": "valoarea ta",
+        "k2": "destul",
+        "k3": "spațiu gol"
+      },
+      "el": {
+        "t": "η απουσία σου διδάσκει _ό,τι_\n_δεν μπόρεσαν οι λέξεις_",
+        "c": "όταν αγαπάς πολύ βαθιά, εξηγείς, περιμένεις και εμφανίζεσαι για ανθρώπους που μόλις το προσέχουν. το μυαλό συνηθίζει ό,τι είναι πάντα εκεί, έτσι _η σταθερή παρουσία σου παύει να μοιάζει δώρο_. το βήμα πίσω δεν είναι τιμωρία. είναι η στιγμή που κάποιος πρέπει επιτέλους να νιώσει το κενό που γέμιζες, και _βλέπεις ποιος σε αναζητά πραγματικά_.",
+        "k0": "ένα βήμα πίσω",
+        "k1": "η αξία σου",
+        "k2": "αρκετό",
+        "k3": "κενός χώρος"
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          410,
+          633,
+          115
+        ],
+        [
+          80,
+          560,
+          640,
+          360
+        ],
+        [
+          201,
+          356,
+          103,
+          24
+        ],
+        [
+          715,
+          232,
+          77,
+          25
+        ],
+        [
+          750,
+          1152,
+          139,
+          29
+        ],
+        [
+          227,
+          1266,
+          106,
+          29
+        ]
+      ],
+      "obstacles": [
+        [
+          166,
+          132,
+          173,
+          215
+        ],
+        [
+          675,
+          276,
+          173,
+          237
+        ],
+        [
+          145,
+          988,
+          270,
+          270
+        ],
+        [
+          691,
+          951,
+          257,
+          193
+        ],
+        [
+          519,
+          209,
+          40,
+          40
+        ],
+        [
+          896,
+          699,
+          42,
+          42
+        ],
+        [
+          555,
+          1213,
+          31,
+          31
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 454.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 630,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 630,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 593.3
+        },
+        {
+          "id": "k0",
+          "x": 252,
+          "base": 375.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 164,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 753,
+          "base": 252.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 150,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 819,
+          "base": 1172.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 200,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 280,
+          "base": 1286.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 167,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "image": "images/source/7716277256544439565/3.jpg",
+      "en": {
+        "t": "people notice what _they_\n_could lose_",
+        "c": "it isn't fair, but it's human: when your love asks for nothing, some people stop seeing it as something they could lose. _the moment you stop negotiating your worth_, the whole dynamic changes, because you're no longer available for less. this isn't a game or a strategy. it's _letting your actions match your standards_, and letting them notice.",
+        "k0": "standards",
+        "k1": "worth it",
+        "k2": "no bargaining",
+        "k3": "clear eyes"
+      },
+      "hu": {
+        "t": "az emberek észreveszik,\n_mit veszíthetnek el_",
+        "c": "nem igazságos, de emberi: ha a szereteted semmit nem kér, egyesek már nem látják benne azt, amit elveszíthetnek. _amikor abbahagyod az alkut az értékedről_, az egész dinamika megváltozik, mert többé nem vagy elérhető kevesebbért. ez nem játék, nem stratégia. hanem _hogy a tetteid a mércédhez igazodnak_, és hagyod, hogy észrevegyék.",
+        "k0": "mérce",
+        "k1": "megéri",
+        "k2": "nincs alku",
+        "k3": "tiszta szem"
+      },
+      "sr": {
+        "t": "ljudi primećuju ono što\n_mogu da izgube_",
+        "c": "nije pošteno, ali je ljudski: kad tvoja ljubav ne traži ništa, neki prestanu da je vide kao nešto što mogu da izgube. _kad prestaneš da pregovaraš o svojoj vrednosti_, cela dinamika se menja, jer više nisi dostupna za manje. ovo nije igra ni strategija. to je _kad tvoji postupci prate tvoje standarde_, i puštaš ih da primete.",
+        "k0": "standardi",
+        "k1": "vredi",
+        "k2": "bez cenkanja",
+        "k3": "bistar pogled"
+      },
+      "it": {
+        "t": "le persone notano ciò che\n_potrebbero perdere_",
+        "c": "non è giusto, ma è umano: quando il tuo amore non chiede nulla, alcuni smettono di vederlo come qualcosa da perdere. _quando smetti di negoziare il tuo valore_, l'intera dinamica cambia, perché non sei più disponibile per meno. non è un gioco né una strategia. è _far combaciare le tue azioni con i tuoi standard_, e lasciare che se ne accorgano.",
+        "k0": "standard",
+        "k1": "ne vale la pena",
+        "k2": "niente trattative",
+        "k3": "occhi limpidi"
+      },
+      "pt-BR": {
+        "t": "as pessoas percebem o que\n_podem perder_",
+        "c": "não é justo, mas é humano: quando seu amor não pede nada, algumas pessoas deixam de vê-lo como algo que podem perder. _quando você para de negociar seu valor_, toda a dinâmica muda, porque você não está mais disponível por menos. não é jogo nem estratégia. é _deixar suas atitudes seguirem seus padrões_, e deixar que percebam.",
+        "k0": "padrões",
+        "k1": "vale a pena",
+        "k2": "sem barganha",
+        "k3": "olhar claro"
+      },
+      "ro": {
+        "t": "oamenii observă ce\n_ar putea pierde_",
+        "c": "nu e corect, dar e omenesc: când iubirea ta nu cere nimic, unii nu o mai văd ca pe ceva ce ar putea pierde. _când nu-ți mai negociezi valoarea_, toată dinamica se schimbă, pentru că nu mai ești disponibilă pentru mai puțin. nu e un joc sau o strategie. e _să-ți potrivești faptele cu standardele tale_ și să-i lași să observe.",
+        "k0": "standarde",
+        "k1": "merită",
+        "k2": "fără negocieri",
+        "k3": "ochi limpezi"
+      },
+      "el": {
+        "t": "οι άνθρωποι προσέχουν ό,τι\n_μπορεί να χάσουν_",
+        "c": "δεν είναι δίκαιο, αλλά είναι ανθρώπινο: όταν η αγάπη σου δεν ζητά τίποτα, κάποιοι παύουν να τη βλέπουν ως κάτι που μπορεί να χάσουν. _όταν σταματάς να παζαρεύεις την αξία σου_, όλη η δυναμική αλλάζει, γιατί δεν είσαι πια διαθέσιμη για λιγότερα. δεν είναι παιχνίδι ούτε στρατηγική. είναι _οι πράξεις σου να ταιριάζουν με τα κριτήριά σου_, και να τους αφήνεις να το δουν.",
+        "k0": "κριτήρια",
+        "k1": "αξίζει",
+        "k2": "χωρίς παζάρια",
+        "k3": "καθαρή ματιά"
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          600,
+          620,
+          130
+        ],
+        [
+          80,
+          752,
+          640,
+          360
+        ],
+        [
+          134,
+          460,
+          137,
+          28
+        ],
+        [
+          456,
+          444,
+          162,
+          29
+        ],
+        [
+          790,
+          616,
+          116,
+          25
+        ],
+        [
+          861,
+          939,
+          84,
+          29
+        ],
+        [
+          767,
+          1261,
+          137,
+          29
+        ]
+      ],
+      "obstacles": [
+        [
+          111,
+          265,
+          185,
+          184
+        ],
+        [
+          428,
+          273,
+          218,
+          162
+        ],
+        [
+          766,
+          385,
+          163,
+          217
+        ],
+        [
+          777,
+          738,
+          252,
+          192
+        ],
+        [
+          743,
+          1052,
+          183,
+          190
+        ],
+        [
+          833,
+          235,
+          30,
+          31
+        ],
+        [
+          200,
+          1239,
+          36,
+          37
+        ],
+        [
+          412,
+          1287,
+          35,
+          34
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 644.4,
+          "taille": 50.8,
+          "pas": 68,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 635,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 785.3
+        },
+        {
+          "id": "k0",
+          "x": 202,
+          "base": 479.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 198,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 536,
+          "base": 464.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 223,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 848,
+          "base": 632.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 177,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 902,
+          "base": 959.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 150,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k4",
+          "x": 835,
+          "base": 1281.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 198,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "image": "images/source/7716277256544439565/4.jpg",
+      "en": {
+        "t": "staying after disrespect is _a_\n_message too_",
+        "c": "every time you stay after being hurt, you quietly tell someone it was acceptable. _leaving tells them it wasn't_, without a speech or a fight. you can love someone and still decide you won't keep paying for their carelessness with your peace. sometimes _your exit says what your words couldn't_, and it's the most honest thing you'll ever say.",
+        "k0": "an open door",
+        "k1": "no more staying",
+        "k2": "your peace",
+        "k3": "honesty",
+        "k4": "leaving kindly"
+      },
+      "hu": {
+        "t": "maradni a tiszteletlenség után _is_\n_üzenet_",
+        "c": "valahányszor maradsz, miután megbántottak, csendben azt üzened, hogy ez elfogadható volt. _ha elmész, megmutatod, hogy nem volt az_, beszéd vagy veszekedés nélkül. szerethetsz valakit, és mégis eldöntheted, hogy nem fizetsz tovább a figyelmetlenségéért a békéddel. néha _a távozásod elmondja, amit a szavaid nem tudtak_, és ez a legőszintébb dolog, amit valaha mondasz.",
+        "k0": "nyitott ajtó",
+        "k1": "nincs több maradás",
+        "k2": "a békéd",
+        "k3": "őszinteség",
+        "k4": "kedvesen elmenni"
+      },
+      "sr": {
+        "t": "ostati posle nepoštovanja _je_\n_takođe poruka_",
+        "c": "svaki put kad ostaneš posle povrede, tiho poručuješ da je to bilo prihvatljivo. _odlazak im govori da nije_, bez govora i bez svađe. možeš da voliš nekoga i da ipak odlučiš da više ne plaćaš njegovu nepažnju svojim mirom. ponekad _tvoj odlazak kaže ono što reči nisu mogle_, i to je najiskrenija stvar koju ćeš ikad reći.",
+        "k0": "otvorena vrata",
+        "k1": "nema više ostajanja",
+        "k2": "tvoj mir",
+        "k3": "iskrenost",
+        "k4": "blag odlazak"
+      },
+      "it": {
+        "t": "restare dopo il disprezzo _è_\n_anche un messaggio_",
+        "c": "ogni volta che resti dopo essere stata ferita, dici in silenzio che andava bene. _andartene dice che non andava bene_, senza discorsi né litigi. puoi amare qualcuno e decidere comunque di non pagare più la sua noncuranza con la tua pace. a volte _la tua uscita dice ciò che le parole non potevano_, ed è la cosa più sincera che dirai mai.",
+        "k0": "una porta aperta",
+        "k1": "basta restare",
+        "k2": "la tua pace",
+        "k3": "sincerità",
+        "k4": "andare via con garbo"
+      },
+      "pt-BR": {
+        "t": "ficar após o desrespeito _também_\n_é uma mensagem_",
+        "c": "toda vez que você fica depois de se machucar, diz em silêncio que aquilo foi aceitável. _ir embora mostra que não foi_, sem discurso nem briga. você pode amar alguém e ainda decidir não pagar mais pelo descuido dele com a sua paz. às vezes _sua saída diz o que suas palavras não conseguiram_, e é a coisa mais sincera que você vai dizer.",
+        "k0": "uma porta aberta",
+        "k1": "chega de ficar",
+        "k2": "sua paz",
+        "k3": "honestidade",
+        "k4": "sair com gentileza"
+      },
+      "ro": {
+        "t": "să rămâi după lipsa de respect _e tot_\n_un mesaj_",
+        "c": "de fiecare dată când rămâi după ce ai fost rănită, spui în tăcere că a fost acceptabil. _plecarea le arată că n-a fost_, fără discurs sau ceartă. poți iubi pe cineva și totuși să decizi că nu mai plătești nepăsarea lui cu liniștea ta. uneori _plecarea ta spune ce n-au putut cuvintele_, și e cel mai sincer lucru pe care îl vei spune vreodată.",
+        "k0": "o ușă deschisă",
+        "k1": "gata cu rămasul",
+        "k2": "liniștea ta",
+        "k3": "sinceritate",
+        "k4": "a pleca blând"
+      },
+      "el": {
+        "t": "το να μένεις μετά από ασέβεια _είναι_\n_κι αυτό μήνυμα_",
+        "c": "κάθε φορά που μένεις αφού πληγώθηκες, λες σιωπηλά ότι ήταν αποδεκτό. _η αποχώρηση τους δείχνει ότι δεν ήταν_, χωρίς λόγια και καβγάδες. μπορείς να αγαπάς κάποιον και να αποφασίσεις ότι δεν θα πληρώνεις πια την αμέλειά του με τη γαλήνη σου. μερικές φορές _η έξοδός σου λέει ό,τι δεν μπόρεσαν οι λέξεις_, και είναι το πιο ειλικρινές πράγμα που θα πεις ποτέ.",
+        "k0": "μια ανοιχτή πόρτα",
+        "k1": "τέλος η παραμονή",
+        "k2": "η γαλήνη σου",
+        "k3": "ειλικρίνεια",
+        "k4": "να φεύγεις τρυφερά"
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          215,
+          640,
+          115
+        ],
+        [
+          80,
+          365,
+          655,
+          362
+        ],
+        [
+          820,
+          583,
+          166,
+          29
+        ],
+        [
+          781,
+          942,
+          131,
+          24
+        ],
+        [
+          238,
+          1029,
+          80,
+          25
+        ],
+        [
+          499,
+          1228,
+          140,
+          28
+        ]
+      ],
+      "obstacles": [
+        [
+          777,
+          322,
+          252,
+          253
+        ],
+        [
+          717,
+          723,
+          259,
+          210
+        ],
+        [
+          151,
+          834,
+          253,
+          188
+        ],
+        [
+          473,
+          1020,
+          194,
+          188
+        ],
+        [
+          852,
+          131,
+          30,
+          31
+        ],
+        [
+          174,
+          1251,
+          34,
+          35
+        ],
+        [
+          913,
+          1208,
+          31,
+          33
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 259.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 960,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 622,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 399.3
+        },
+        {
+          "id": "k0",
+          "x": 902,
+          "base": 603.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 227,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 846,
+          "base": 961.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 192,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 278,
+          "base": 1049.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 150,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 568,
+          "base": 1247.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 201,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "image": "images/source/7716277256544439565/5.jpg",
+      "en": {
+        "t": "the urge to stay is often fear,\nnot love",
+        "c": "if walking away feels impossible, look at what you're actually afraid of. often it isn't losing them, it's _being alone with the part of you that felt unchosen_. that fear makes staying feel safer than it really is. but love you have to hold together on your own isn't safety, and _the fear gets quieter the moment you stop obeying it_.",
+        "k0": "alone, not lonely",
+        "k1": "brave choice",
+        "k2": "old fear",
+        "k3": "quiet courage"
+      },
+      "hu": {
+        "t": "a maradás vágya sokszor\nfélelem, nem szerelem",
+        "c": "ha az elsétálás lehetetlennek tűnik, nézd meg, mitől félsz valójában. gyakran nem őt félsz elveszíteni, hanem _egyedül maradni a részeddel, amelyet nem választottak_. ez a félelem a maradást biztonságosabbnak mutatja. de a szerelem, amit egyedül tartasz egyben, nem biztonság, és _a félelem elcsendesedik, amint nem engedelmeskedsz neki_.",
+        "k0": "egyedül, nem magányosan",
+        "k1": "bátor döntés",
+        "k2": "régi félelem",
+        "k3": "csendes bátorság"
+      },
+      "sr": {
+        "t": "poriv da ostaneš često je\nstrah, ne ljubav",
+        "c": "ako ti se odlazak čini nemogućim, pogledaj čega se zapravo plašiš. često to nije gubitak te osobe, nego _ostati sama s onim delom sebe koji se osećao neizabranim_. taj strah čini da ostajanje deluje sigurnije nego što jeste. ali ljubav koju moraš sama da držiš na okupu nije sigurnost, i _strah se utiša onog trenutka kad prestaneš da ga slušaš_.",
+        "k0": "sama, ne usamljena",
+        "k1": "hrabar izbor",
+        "k2": "stari strah",
+        "k3": "tiha hrabrost"
+      },
+      "it": {
+        "t": "il bisogno di restare spesso\nè paura, non amore",
+        "c": "se andare via sembra impossibile, guarda di cosa hai davvero paura. spesso non è perderlo, è _restare sola con la parte di te che non si è sentita scelta_. quella paura fa sembrare il restare più sicuro di quanto sia. ma un amore che devi tenere insieme da sola non è sicurezza, e _la paura si fa più quieta quando smetti di obbedirle_.",
+        "k0": "sola, non solitaria",
+        "k1": "scelta coraggiosa",
+        "k2": "vecchia paura",
+        "k3": "coraggio silenzioso"
+      },
+      "pt-BR": {
+        "t": "querer ficar muitas vezes\né medo, não amor",
+        "c": "se ir embora parece impossível, veja do que você realmente tem medo. muitas vezes não é perder a pessoa, é _ficar sozinha com a parte de você que se sentiu não escolhida_. esse medo faz ficar parecer mais seguro do que é. mas um amor que você precisa segurar sozinha não é segurança, e _o medo diminui quando você para de obedecê-lo_.",
+        "k0": "sozinha, não solitária",
+        "k1": "escolha corajosa",
+        "k2": "medo antigo",
+        "k3": "coragem quieta"
+      },
+      "ro": {
+        "t": "nevoia de a rămâne e adesea\nfrică, nu iubire",
+        "c": "dacă plecarea pare imposibilă, uită-te de ce îți e de fapt frică. adesea nu e să-l pierzi, ci _să rămâi singură cu partea din tine care s-a simțit nealeasă_. frica asta face ca rămânerea să pară mai sigură decât e. dar iubirea pe care trebuie s-o ții singură laolaltă nu e siguranță, iar _frica se liniștește în clipa în care nu-i mai asculți_.",
+        "k0": "singură, nu singuratică",
+        "k1": "alegere curajoasă",
+        "k2": "frică veche",
+        "k3": "curaj liniștit"
+      },
+      "el": {
+        "t": "η ανάγκη να μείνεις είναι\nσυχνά φόβος, όχι αγάπη",
+        "c": "αν το να φύγεις μοιάζει αδύνατο, κοίτα τι πραγματικά φοβάσαι. συχνά δεν είναι να τον χάσεις, αλλά _να μείνεις μόνη με το κομμάτι σου που ένιωσε ότι δεν το διάλεξαν_. αυτός ο φόβος κάνει την παραμονή να μοιάζει πιο ασφαλής απ' ό,τι είναι. όμως μια αγάπη που κρατάς μόνη σου δεν είναι ασφάλεια, και _ο φόβος ησυχάζει όταν σταματάς να τον υπακούς_.",
+        "k0": "μόνη, όχι μοναχική",
+        "k1": "γενναία επιλογή",
+        "k2": "παλιός φόβος",
+        "k3": "ήσυχο θάρρος"
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          215,
+          780,
+          62
+        ],
+        [
+          80,
+          300,
+          895,
+          280
+        ],
+        [
+          80,
+          590,
+          830,
+          55
+        ],
+        [
+          95,
+          682,
+          650,
+          145
+        ],
+        [
+          845,
+          921,
+          125,
+          25
+        ],
+        [
+          418,
+          1103,
+          139,
+          30
+        ],
+        [
+          178,
+          1243,
+          63,
+          30
+        ],
+        [
+          806,
+          1207,
+          98,
+          24
+        ]
+      ],
+      "obstacles": [
+        [
+          817,
+          733,
+          181,
+          182
+        ],
+        [
+          362,
+          906,
+          249,
+          190
+        ],
+        [
+          135,
+          983,
+          147,
+          250
+        ],
+        [
+          744,
+          1049,
+          222,
+          149
+        ],
+        [
+          966,
+          148,
+          34,
+          34
+        ],
+        [
+          145,
+          894,
+          30,
+          30
+        ],
+        [
+          699,
+          956,
+          29,
+          28
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 259.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 950,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 875,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 334.3
+        },
+        {
+          "id": "d",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 830,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 69
+        },
+        {
+          "id": "k0",
+          "x": 907,
+          "base": 941.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 186,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 487,
+          "base": 1124.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 200,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 209,
+          "base": 1264.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 150,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 854,
+          "base": 1226.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 159,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/vermeer-servante.jpg",
+        "a": [
+          135,
+          983,
+          147,
+          250
+        ],
+        "cadrage": [
+          0.45,
+          0.5
+        ]
+      },
+      "image": "images/source/7716277256544439565/6.jpg",
+      "en": {
+        "t": "giving my mind _something beautiful to hold_",
+        "c": "before i walk away from anything, i notice how much of my attention they still take. so i give it somewhere better to go _(i open the Artura app and learn one painting at a time)_, and slowly i'm becoming an expert in something that is only mine. _it turns a spiral into a clear decision._",
+        "d": "leaving gets easier once _your attention has a home_.",
+        "k0": "a calm mind",
+        "k1": "honest pages",
+        "k2": "clarity",
+        "k3": "decisions"
+      },
+      "hu": {
+        "t": "valami szépet adok _a fejemnek_",
+        "c": "mielőtt bármitől elsétálok, észreveszem, mennyi figyelmemet viszi még el. ezért jobb helyet adok neki _(megnyitom az Artura appot, és egyszerre egy festményt tanulok meg)_, és lassan szakértője leszek valaminek, ami csak az enyém. _így lesz a spirálból tiszta döntés._",
+        "d": "könnyebb elmenni, ha _a figyelmednek otthona van_.",
+        "k0": "nyugodt elme",
+        "k1": "őszinte oldalak",
+        "k2": "tisztánlátás",
+        "k3": "döntések"
+      },
+      "sr": {
+        "t": "dajem svom umu _nešto lepo da drži_",
+        "c": "pre nego što odem od bilo čega, primetim koliko mi pažnje još uzima. zato joj dam bolje mesto _(otvorim aplikaciju Artura i učim jednu po jednu sliku)_, i polako postajem stručnjakinja za nešto što je samo moje. _tako spirala postane jasna odluka._",
+        "d": "lakše je otići kad _tvoja pažnja ima dom_.",
+        "k0": "miran um",
+        "k1": "iskrene stranice",
+        "k2": "jasnoća",
+        "k3": "odluke"
+      },
+      "it": {
+        "t": "do alla mia mente _qualcosa di bello da tenere_",
+        "c": "prima di andarmene da qualsiasi cosa, noto quanta della mia attenzione si prende ancora. così le do un posto migliore _(apro l'app Artura e imparo un dipinto alla volta)_, e piano piano sto diventando esperta di qualcosa che è solo mio. _trasforma una spirale in una decisione chiara._",
+        "d": "andare via è più facile quando _la tua attenzione ha una casa_.",
+        "k0": "una mente calma",
+        "k1": "pagine sincere",
+        "k2": "chiarezza",
+        "k3": "decisioni"
+      },
+      "pt-BR": {
+        "t": "dando à minha mente _algo bonito para segurar_",
+        "c": "antes de me afastar de qualquer coisa, percebo quanto da minha atenção aquilo ainda leva. então dou a ela um lugar melhor _(abro o app Artura e aprendo uma pintura de cada vez)_, e aos poucos estou virando especialista em algo que é só meu. _isso transforma uma espiral numa decisão clara._",
+        "d": "ir embora fica mais fácil quando _sua atenção tem um lar_.",
+        "k0": "uma mente calma",
+        "k1": "páginas sinceras",
+        "k2": "clareza",
+        "k3": "decisões"
+      },
+      "ro": {
+        "t": "îi dau minții mele _ceva frumos de ținut_",
+        "c": "înainte să plec de undeva, observ cât din atenția mea îmi mai ia. așa că îi dau un loc mai bun _(deschid aplicația Artura și învăț câte un tablou)_, și, încet, devin expertă în ceva ce e doar al meu. _așa o spirală devine o decizie clară._",
+        "d": "e mai ușor să pleci când _atenția ta are o casă_.",
+        "k0": "o minte calmă",
+        "k1": "pagini sincere",
+        "k2": "claritate",
+        "k3": "decizii"
+      },
+      "el": {
+        "t": "δίνω στο μυαλό μου _κάτι όμορφο να κρατά_",
+        "c": "πριν φύγω από οτιδήποτε, προσέχω πόση από την προσοχή μου παίρνει ακόμα. γι' αυτό της δίνω ένα καλύτερο μέρος _(ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά)_, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου. _έτσι μια σπείρα γίνεται καθαρή απόφαση._",
+        "d": "είναι πιο εύκολο να φεύγεις όταν _η προσοχή σου έχει ένα σπίτι_.",
+        "k0": "ήρεμο μυαλό",
+        "k1": "ειλικρινείς σελίδες",
+        "k2": "διαύγεια",
+        "k3": "αποφάσεις"
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          215,
+          560,
+          128
+        ],
+        [
+          80,
+          365,
+          630,
+          357
+        ],
+        [
+          833,
+          551,
+          119,
+          30
+        ],
+        [
+          759,
+          907,
+          106,
+          30
+        ],
+        [
+          313,
+          1059,
+          182,
+          26
+        ],
+        [
+          133,
+          1276,
+          112,
+          29
+        ],
+        [
+          704,
+          1239,
+          83,
+          29
+        ]
+      ],
+      "obstacles": [
+        [
+          809,
+          305,
+          167,
+          239
+        ],
+        [
+          730,
+          723,
+          197,
+          177
+        ],
+        [
+          305,
+          855,
+          197,
+          198
+        ],
+        [
+          109,
+          1049,
+          137,
+          219
+        ],
+        [
+          668,
+          1054,
+          161,
+          159
+        ],
+        [
+          788,
+          190,
+          36,
+          37
+        ],
+        [
+          974,
+          948,
+          42,
+          43
+        ],
+        [
+          588,
+          989,
+          31,
+          31
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 259.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 625,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 399.3
+        },
+        {
+          "id": "k0",
+          "x": 892,
+          "base": 572.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 180,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k1",
+          "x": 812,
+          "base": 928.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 167,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k2",
+          "x": 404,
+          "base": 1080.5,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 243,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k3",
+          "x": 188,
+          "base": 1296.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 173,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        },
+        {
+          "id": "k4",
+          "x": 745,
+          "base": 1259.0,
+          "taille": 21.6,
+          "pas": 26,
+          "largeur": 150,
+          "approche": -0.04,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre",
+          "libre": true
+        }
+      ],
+      "image": "images/source/7716277256544439565/7.jpg",
+      "en": {
+        "t": "letting them lose you is _a_\n_form of self-respect_",
+        "c": "and when they finally realize what they had, you'll already be somewhere softer. not because you planned a comeback, but because you stopped waiting at a door that never opened. _the real win isn't being missed_, it's becoming someone who no longer needs to be. stay gentle, stay gone, and _let your peace be the proof_.",
+        "k0": "self-respect",
+        "k1": "your proof",
+        "k2": "somewhere softer",
+        "k3": "stay gentle",
+        "k4": "glow up"
+      },
+      "hu": {
+        "t": "hagyni, hogy elveszítsenek, _az_\n_önbecsülés egy formája_",
+        "c": "és amikor végre rájönnek, mi volt nekik, te már valahol lágyabb helyen leszel. nem azért, mert visszatérést terveztél, hanem mert abbahagytad a várakozást egy ajtó előtt, amely sosem nyílt ki. _az igazi győzelem nem az, hogy hiányzol_, hanem hogy olyanná válsz, akinek ez már nem kell. maradj szelíd, maradj távol, és _hagyd, hogy a békéd legyen a bizonyíték_.",
+        "k0": "önbecsülés",
+        "k1": "a bizonyítékod",
+        "k2": "valahol lágyabban",
+        "k3": "maradj szelíd",
+        "k4": "ragyogás"
+      },
+      "sr": {
+        "t": "pustiti ih da te izgube _je_\n_oblik samopoštovanja_",
+        "c": "a kad konačno shvate šta su imali, ti ćeš već biti negde gde je mekše. ne zato što si planirala povratak, nego zato što si prestala da čekaš pred vratima koja se nikad nisu otvorila. _prava pobeda nije da im nedostaješ_, nego da postaneš neko kome to više ne treba. ostani nežna, ostani daleko, i _neka tvoj mir bude dokaz_.",
+        "k0": "samopoštovanje",
+        "k1": "tvoj dokaz",
+        "k2": "negde mekše",
+        "k3": "ostani nežna",
+        "k4": "procvat"
+      },
+      "it": {
+        "t": "lasciare che ti perdano _è_\n_una forma di rispetto di sé_",
+        "c": "e quando finalmente capiranno cosa avevano, sarai già in un posto più morbido. non perché hai pianificato un ritorno, ma perché hai smesso di aspettare davanti a una porta che non si è mai aperta. _la vera vittoria non è mancare a qualcuno_, è diventare una persona che non ne ha più bisogno. resta gentile, resta lontana, e _lascia che la tua pace sia la prova_.",
+        "k0": "rispetto di sé",
+        "k1": "la tua prova",
+        "k2": "un posto più morbido",
+        "k3": "resta gentile",
+        "k4": "rinascita"
+      },
+      "pt-BR": {
+        "t": "deixar que te percam _é_\n_uma forma de amor-próprio_",
+        "c": "e quando finalmente perceberem o que tinham, você já vai estar num lugar mais suave. não porque planejou uma volta, mas porque parou de esperar numa porta que nunca se abriu. _a verdadeira vitória não é fazer falta_, é virar alguém que não precisa mais disso. fique gentil, fique longe, e _deixe sua paz ser a prova_.",
+        "k0": "amor-próprio",
+        "k1": "sua prova",
+        "k2": "um lugar mais suave",
+        "k3": "fique gentil",
+        "k4": "florescer"
+      },
+      "ro": {
+        "t": "să-i lași să te piardă _e o_\n_formă de respect de sine_",
+        "c": "iar când își vor da seama, în sfârșit, ce au avut, tu vei fi deja undeva mai blând. nu pentru că ai plănuit o revenire, ci pentru că ai încetat să aștepți la o ușă care nu s-a deschis niciodată. _adevărata victorie nu e să le lipsești_, ci să devii cineva care nu mai are nevoie de asta. rămâi blândă, rămâi plecată și _lasă liniștea ta să fie dovada_.",
+        "k0": "respect de sine",
+        "k1": "dovada ta",
+        "k2": "undeva mai blând",
+        "k3": "rămâi blândă",
+        "k4": "înflorire"
+      },
+      "el": {
+        "t": "το να τους αφήνεις να σε χάσουν _είναι_\n_μια μορφή αυτοσεβασμού_",
+        "c": "κι όταν επιτέλους καταλάβουν τι είχαν, εσύ θα είσαι ήδη κάπου πιο απαλά. όχι επειδή σχεδίασες μια επιστροφή, αλλά επειδή σταμάτησες να περιμένεις σε μια πόρτα που δεν άνοιξε ποτέ. _η αληθινή νίκη δεν είναι να τους λείπεις_, είναι να γίνεις κάποια που δεν το χρειάζεται πια. μείνε τρυφερή, μείνε μακριά, και _άφησε τη γαλήνη σου να είναι η απόδειξη_.",
+        "k0": "αυτοσεβασμός",
+        "k1": "η απόδειξή σου",
+        "k2": "κάπου πιο απαλά",
+        "k3": "μείνε τρυφερή",
+        "k4": "άνθηση"
+      }
+    }
+  ]
+}

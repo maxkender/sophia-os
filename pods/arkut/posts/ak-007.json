@@ -1,0 +1,222 @@
+{
+  "id": "ak-007",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+    "vues": 96000,
+    "publie_le": "2026-11-28",
+    "accroche": "everything is a win when the goal is experience"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+  "titre": {
+    "en": "everything is a win",
+    "sr": "sve je pobeda",
+    "hu": "minden győzelem",
+    "it": "tutto è una vittoria",
+    "pt-BR": "tudo é vitória",
+    "ro": "totul e o victorie",
+    "el": "όλα είναι νίκη"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #lifestyle #experience",
+    "sr": "#niche #targetaudience #moodboard #lifestyle #experience",
+    "hu": "#niche #targetaudience #moodboard #lifestyle #experience",
+    "it": "#niche #targetaudience #moodboard #lifestyle #experience",
+    "pt-BR": "#niche #targetaudience #moodboard #lifestyle #experience",
+    "ro": "#niche #targetaudience #moodboard #lifestyle #experience",
+    "el": "#niche #targetaudience #moodboard #lifestyle #experience"
+  },
+  "musique": {
+    "titre": "Flexion",
+    "url": "https://www.tiktok.com/music/flexion-7709206895043479604"
+  },
+  "images": {
+    "images/source/7713284409062984993/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 1
+    },
+    "images/source/7713284409062984993/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 2
+    },
+    "images/source/7713284409062984993/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 3
+    },
+    "images/source/7713284409062984993/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 4
+    },
+    "images/source/7713284409062984993/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 5
+    },
+    "images/source/7713284409062984993/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 6
+    },
+    "images/source/7713284409062984993/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 7
+    },
+    "images/source/7713284409062984993/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713284409062984993",
+      "slide": 8
+    },
+    "images/tableaux/renoir-bay-naples.jpg": {
+      "source": "The Bay of Naples, Auguste Renoir (1881), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437427"
+    }
+  },
+  "notes": "Remake du post de @aleo.g à 96 k vues (28/11, compte modèle ajouté), ses 8 slides au pixel près. Sa carte manuscrite (slide 1, feutre noir sur papier) : son texte retiré sans IA (npm run fond, texte sombre) et réécrit dans chaque langue en Mynerve capitales gris foncé. Ses deux sous-titres de Suits (slide 5, célébrité permise) retirés et réécrits en Inter gras. Sa slide 3 (le sillage d'un bateau) devient la slide Artura : « The Bay of Naples » de Renoir (le Met, domaine public) avec « One painting a day on Artura. Today: Renoir. ».",
+  "slides": [
+    {
+      "image": "images/source/7713284409062984993/1.jpg",
+      "effacer": {
+        "zone": [
+          80,
+          780,
+          960,
+          360
+        ],
+        "seuil": 150,
+        "dilate": 4,
+        "sombre": true
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#2b2b2b",
+        "alignement": "centre",
+        "taille": 70,
+        "largeur": 900,
+        "interligne": 1.95,
+        "capitales": true,
+        "textes": {
+          "en": "Everything is a win when the goal is experience",
+          "sr": "Sve je pobeda kad je cilj iskustvo",
+          "hu": "Minden győzelem, ha a cél a tapasztalat",
+          "it": "Tutto è una vittoria quando l'obiettivo è l'esperienza",
+          "pt-BR": "Tudo é vitória quando o objetivo é a experiência",
+          "ro": "Totul e o victorie când scopul e experiența",
+          "el": "ΟΛΑ ΕΙΝΑΙ ΝΙΚΗ ΟΤΑΝ Ο ΣΤΟΧΟΣ ΕΙΝΑΙ Η ΕΜΠΕΙΡΙΑ"
+        }
+      },
+      "fond": "images/fond/7713284409062984993/1.jpg"
+    },
+    {
+      "image": "images/source/7713284409062984993/2.jpg"
+    },
+    {
+      "image": "images/source/7713284409062984993/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/renoir-bay-naples.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "One painting a day on Artura. Today: Renoir.",
+          "sr": "Jedna slika dnevno na Arturi. Danas: Renoar.",
+          "hu": "Napi egy festmény az Arturán. Ma: Renoir.",
+          "it": "Un quadro al giorno su Artura. Oggi: Renoir.",
+          "pt-BR": "Uma pintura por dia no Artura. Hoje: Renoir.",
+          "ro": "Un tablou pe zi pe Artura. Azi: Renoir.",
+          "el": "Ένας πίνακας την ημέρα στο Artura. Σήμερα: Ρενουάρ."
+        }
+      }
+    },
+    {
+      "image": "images/source/7713284409062984993/4.jpg"
+    },
+    {
+      "image": "images/source/7713284409062984993/5.jpg",
+      "effacer": [
+        {
+          "zone": [
+            430,
+            890,
+            225,
+            44
+          ],
+          "seuil": 200,
+          "dilate": 3
+        },
+        {
+          "zone": [
+            440,
+            1430,
+            205,
+            46
+          ],
+          "seuil": 215,
+          "dilate": 3
+        }
+      ],
+      "texte": [
+        {
+          "style": "sous-titre",
+          "police": "InterGras",
+          "taille": 33,
+          "y": 923,
+          "textes": {
+            "en": "Life is this.",
+            "sr": "Život je ovo.",
+            "hu": "Az élet ez.",
+            "it": "La vita è questa.",
+            "pt-BR": "A vida é isso.",
+            "ro": "Viața e asta.",
+            "el": "Η ζωή είναι αυτό."
+          }
+        },
+        {
+          "style": "sous-titre",
+          "police": "InterGras",
+          "taille": 33,
+          "y": 1464,
+          "textes": {
+            "en": "I like this.",
+            "sr": "Sviđa mi se ovo.",
+            "hu": "Ez tetszik.",
+            "it": "Mi piace questa.",
+            "pt-BR": "Eu gosto disso.",
+            "ro": "Îmi place asta.",
+            "el": "Μου αρέσει αυτό."
+          }
+        }
+      ],
+      "fond": "images/fond/7713284409062984993/5.jpg"
+    },
+    {
+      "image": "images/source/7713284409062984993/6.jpg"
+    },
+    {
+      "image": "images/source/7713284409062984993/7.jpg",
+      "flous": [
+        [
+          510,
+          1130,
+          90,
+          40
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7713284409062984993/8.jpg"
+    }
+  ]
+}

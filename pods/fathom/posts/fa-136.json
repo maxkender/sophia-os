@@ -1,0 +1,130 @@
+{
+ "id": "fa-136",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7700987758579404054",
+  "vues": 22300
+ },
+ "titre": {
+  "en": "5 Things Rich People Learn Early"
+ },
+ "legendes": {
+  "en": "5 Things Rich People Learn Early #selfmastery #skills #goviral"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7172341092501768965"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Things Rich Peopl Learn Early », 22,3 k vues, 26/10 ; leur 3e chose « Learn Pattern Recognition » devient la carte Sophia, 5 étapes comme chez eux ; « LARN » corrigé). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 THINGS",
+       "bronze": true
+      }
+     ],
+     "RICH PEOPLE",
+     [
+      {
+       "t": "LEARN EARLY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CUT OFF",
+     "BROKE FRIENDS"
+    ],
+    "video": {
+     "id": "vVssypj7nYw",
+     "titre": "Why old friends keep you poor...",
+     "chaine": "Alex Hormozi",
+     "vues": "560K views",
+     "date": "4 years ago",
+     "duree": "8:46",
+     "avatar": "https://yt3.ggpht.com/4To_zqG1x2hAszdNGNtYaNGxDOPoPA77fDlQTnLZ7ehDBCH0piv5XetKK_DAe7Uk3PY8odSCI98=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "READ A ROOM"
+    ],
+    "video": {
+     "id": "RvjR9GM2kX8",
+     "titre": "The Behaviour Expert: Instantly Read Any Room & How To Hack Your Discipline! Chase Hughes",
+     "chaine": "The Diary Of A CEO",
+     "vues": "6.5M views",
+     "date": "1 year ago",
+     "duree": "2:05:17",
+     "avatar": "https://yt3.ggpht.com/JHCZDz37bsTmwoE1o4LEodF5vhsHfk29kCEauDTFr27-7hHXsHHvvWGzcG77v32ERrkpfInkGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A BIT OF",
+     "EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "MANAGE RISK"
+    ],
+    "video": {
+     "id": "MTdFkPTTnsA",
+     "titre": "Three Simple, Fun and Effective Tools to Help Manage Risk | Will Gadd | TEDxYYC",
+     "chaine": "TEDx Talks",
+     "vues": "212K views",
+     "date": "10 years ago",
+     "duree": "12:53",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN CAPITAL",
+     "ALLOCATION"
+    ],
+    "video": {
+     "id": "4QP0Ovvpqgc",
+     "titre": "The 5 Capital Allocation Principles & How They Impact Intrinsic Value",
+     "chaine": "Sure Dividend",
+     "vues": "8.5K views",
+     "date": "8 years ago",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mlBLaB131jHDsNMeM38Q-eovLvfzCW7ZOKwdk-MHraRA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

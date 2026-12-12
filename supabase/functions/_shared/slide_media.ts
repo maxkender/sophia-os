@@ -49,6 +49,25 @@ export async function incrementerTentativeSlide(
   return Number(data ?? 0);
 }
 
+/**
+ * 11/12 : le sticker pub d'une slide est effacé. Elle pointe sur l'image sans sticker (`raw_url`), l'originale reste
+ * dans `reference_url`, `sticker_efface` est posé et ses tentatives repartent de zéro (RPC atomique, 1087).
+ */
+export async function patchSlideSansSticker(
+  supabase: Supabase,
+  contenuId: string,
+  position: number,
+  url: string,
+): Promise<void> {
+  const { data, error } = await supabase.rpc("patch_contenu_slide_sans_sticker", {
+    p_contenu_id: contenuId,
+    p_position: position,
+    p_url: url,
+  });
+  if (error) throw error;
+  if (data !== true) throw new Error(`slide ${position} introuvable dans le contenu`);
+}
+
 /** Écrit media_id sur UNE position sans écraser les autres slides. */
 export async function patchSlideMediaId(
   supabase: Supabase,
@@ -72,6 +91,20 @@ export function imageConcurrenteA(slides: unknown, position: number): boolean {
     Boolean(s) && typeof s === "object" &&
     Number((s as { position?: unknown }).position) === position &&
     (s as { image_concurrente?: unknown }).image_concurrente === true
+  );
+}
+
+/**
+ * Slide de fin d'appli à cette position (`fin_app`, assemblage des fins) : elle
+ * remplace ou suit la dernière slide du contenu, ce n'est plus la photo de
+ * cette position. Un nouveau propre de la position ne la remplace pas.
+ */
+export function slideFinAppA(slides: unknown, position: number): boolean {
+  if (!Array.isArray(slides)) return false;
+  return slides.some((s) =>
+    Boolean(s) && typeof s === "object" &&
+    Number((s as { position?: unknown }).position) === position &&
+    (s as { fin_app?: unknown }).fin_app === true
   );
 }
 
@@ -100,6 +133,7 @@ export async function propagerMediaAuxPostsAssignes(
         // concurrent (deck_application.ts) : le post a reçu une autre image,
         // le nouveau propre de CETTE position ne la remplace pas.
         .filter((p) => !imageConcurrenteA(p.slides, position))
+        .filter((p) => !slideFinAppA(p.slides, position))
         .map((p) => p.post_id as string | null)
         .filter((id): id is string => Boolean(id)),
     ),

@@ -12,12 +12,14 @@ import { assert, assertEquals, assertRejects, assertStringIncludes } from "jsr:@
 import {
   analyserSophiaBase,
   assurerDeckApplication,
+  finCoherente,
   poserSlideFin,
   REFUS_FIN_DEUX_PUBS,
   construireDeckPlace,
   imposeeEstConcurrente,
   motifConcurrenceRefusee,
   positionImageNeutre,
+  positionPub,
   refusImageConcurrente,
 } from "./deck_application.ts";
 import { oublierSondeMultiApp } from "./applications_moteur.ts";
@@ -1526,4 +1528,193 @@ Deno.test("slide de fin : un deck en cache sans elle est recuit ; avec elle, il 
   );
   assertEquals(p2.length, 0);
   assertEquals(r2.statut === "pret" && r2.slides.at(-1)?.media_id, "media-fin-fr");
+});
+
+// ---------------------------------------------------------------------------
+// 1084 : « remplacer la slide pub » — la slide de l'application prend SUR PLACE la slide pub repérée.
+// ---------------------------------------------------------------------------
+
+const BASE_PUB = [
+  slide(1, "4 habitudes pour arrêter de scroller"),
+  slide(2, "1. téléphone hors de la chambre"),
+  slide(3, "2."),
+  slide(4, "3. lecture avant de dormir"),
+];
+
+Deno.test("slide pub sur place : la slide 3 (juste « 2. » sur un écran) devient celle de l'application, avec la banque", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = monde({
+    contenu_langues: [{ id: "cl-fr", contenu_id: "c1", langue: "fr", hashtags: "#fr1", slides_base: null, slides: BASE_PUB }],
+  });
+  (tables.contenus[0] as Ligne).fin_app_choix = "remplacer_pub";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures, { slideFin: { ...FIN, position: 3 } }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  // Rien d'ajouté : 4 slides, la 3e porte la pub et l'image de la banque, les autres sont intactes.
+  assertEquals(resultat.slides.map((s) => s.position), [1, 2, 3, 4]);
+  const pub = resultat.slides[2];
+  assertEquals([pub.position_sophia, pub.fin_app, pub.media_id], [true, true, "media-fin-fr"]);
+  assertStringIncludes(pub.texte_overlay ?? "", "Unswipe");
+  for (const i of [0, 1, 3]) {
+    assertEquals(resultat.slides[i].texte_overlay, BASE_PUB[i].texte_overlay);
+    assert(!resultat.slides[i].fin_app && !resultat.slides[i].position_sophia);
+  }
+  const placement = prompts.find((p) => p.includes("Application à placer"))!;
+  assertStringIncludes(placement, `Slide 3 : "2." (slide pub d'une autre appli ; sa nouvelle image : un plat`);
+  assertStringIncludes(placement, "La slide 3 faisait la pub d'une autre appli");
+  assertStringIncludes(placement, "choisis la slide 3 UNIQUEMENT");
+  // Son texte n'était qu'un numéro : on garde le préfixe, la longueur ne sert pas de mesure.
+  assertStringIncludes(placement, "son texte d'origine n'était qu'un numéro");
+  assert(!placement.includes("AJOUTÉE après la dernière"));
+  const cache = tables.contenu_langue_decks.find((d) => d.variante === "unswipe")!;
+  assertEquals((cache.placement as Ligne).slideFin, { modele_id: "m-bol", position: 3 });
+  aucuneEcritureDeSlides(lignesSansFin(ecritures));
+});
+
+Deno.test("slide pub sur place : la slide qui cite le concurrent est celle repérée → pas de refus « deux pubs »", async () => {
+  oublierSondeMultiApp();
+  const tables = monde({
+    contenu_langues: [{
+      id: "cl-fr", contenu_id: "c1", langue: "fr", hashtags: "#fr1", slides_base: null,
+      slides: [...BASE_FR.slice(0, 3), slide(4, "3. j'utilise opal pour bloquer tiktok")],
+    }],
+  });
+  (tables.contenus[0] as Ligne).fin_app_choix = "remplacer_pub";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, [], { slideFin: { ...FIN, position: 4 } }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  assertEquals(resultat.slides.length, 4);
+  assertEquals(resultat.slides[3].fin_app, true);
+  assert(resultat.slides.every((s) => !/opal/i.test(s.texte_overlay ?? "")));
+  // Un vrai texte remplacé : même préfixe, même longueur à 20 % près.
+  assertStringIncludes(prompts.find((p) => p.includes("Application à placer"))!, "à ±20 %");
+});
+
+Deno.test("slide pub sur place : une AUTRE slide cite encore un concurrent → inéligible, sans Gemini", async () => {
+  oublierSondeMultiApp();
+  const tables = monde({
+    contenu_langues: [{
+      id: "cl-fr", contenu_id: "c1", langue: "fr", hashtags: "#fr1", slides_base: null,
+      slides: [...BASE_PUB.slice(0, 3), slide(4, "3. j'utilise opal pour bloquer tiktok")],
+    }],
+  });
+  (tables.contenus[0] as Ligne).fin_app_choix = "remplacer_pub";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, [], { slideFin: { ...FIN, position: 3 } }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat, { statut: "ineligible", raison: REFUS_FIN_DEUX_PUBS, cuit: true });
+  assertEquals(prompts.length, 0);
+});
+
+Deno.test("slide pub sur place : position absente de la base → inéligible ; sans slide pub repérée → deck d'avant", async () => {
+  oublierSondeMultiApp();
+  const tables = monde();
+  (tables.contenus[0] as Ligne).fin_app_choix = "remplacer_pub";
+  const { resultat } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, [], { slideFin: { ...FIN, position: 9 } }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat, { statut: "ineligible", raison: "slide pub repérée absente de la base", cuit: true });
+
+  // fin_app_slide rend « pas applicable » (aucune slide pub repérée) : placement normal, sans slide de banque.
+  const tables2 = monde();
+  (tables2.contenus[0] as Ligne).fin_app_choix = "remplacer_pub";
+  const ecritures: Ecriture[] = [];
+  const { resultat: r2 } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables2, ecritures, { slideFin: { applicable: false } }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(r2.statut, "pret");
+  assert(r2.statut === "pret" && r2.slides.every((s) => !s.fin_app));
+  assert(ecritures.some((e) => e.table === "rpc:fin_app_slide"), "la RPC est bien lue pour remplacer_pub");
+});
+
+Deno.test("finCoherente : la slide de fin du cache doit être à la place de la slide pub repérée", () => {
+  const fin = { modele_id: "m", variante: "telephone" as const, media_id: "x", reference_url: null };
+  const avecFinA = (p: number) => poserSlideFin(BASE_FR, p, fin);
+  assertEquals(finCoherente(BASE_FR, null), true);
+  assertEquals(finCoherente(avecFinA(4), null), false);
+  assertEquals(finCoherente(BASE_FR, fin), false);
+  assertEquals(finCoherente(avecFinA(4), fin), true);
+  assertEquals(finCoherente(avecFinA(4), { ...fin, position: 4 }), true);
+  assertEquals(finCoherente(avecFinA(4), { ...fin, position: 3 }), false);
+});
+
+// 11/12 : la slide promo lue à l'import (sticker pub) garde son texte ; c'est la position imposée du placement.
+const structurePromo = (n: number, promo: number) =>
+  structureAvecImages(n).map((s) => (s.position === promo ? { ...s, sticker_pub: true } : s));
+
+Deno.test("positionPub : concurrent, sinon Sophia, sinon slide promo ; deux emplacements différents → refus", () => {
+  assertEquals(positionPub(undefined, undefined, 4), { position: 4, concurrente: false });
+  assertEquals(positionPub(3, undefined, undefined), { position: 3, concurrente: true });
+  // La slide promo qui cite aussi le concurrent : son image a déjà été remplacée à l'import, elle reste reprise.
+  assertEquals(positionPub(4, undefined, 4), { position: 4, concurrente: false });
+  assertEquals(positionPub(undefined, 4, 4), { position: 4, concurrente: false });
+  assertEquals(positionPub(3, undefined, 4), { refus: "une slide promo (sticker) et une autre slide de pub" });
+  assertEquals(positionPub(undefined, 2, 4), { refus: "une slide promo (sticker) et une autre slide de pub" });
+  assertEquals(positionPub(undefined, undefined, undefined), { position: undefined, concurrente: false });
+});
+
+Deno.test("slide promo (sticker) : position imposée du placement, son image (photo du label) reste reprise", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = monde();
+  (tables.contenus[0] as Ligne).structure_slides = structurePromo(4, 4);
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  assertEquals(resultat.slides.filter((s) => s.position_sophia).map((s) => s.position), [4]);
+  assert(resultat.slides.every((s) => !s.image_concurrente));
+  assertStringIncludes(promptPlacement(prompts), "UNIQUEMENT");
+  const cache = tables.contenu_langue_decks[0];
+  assertEquals((cache.placement as Ligne).positionImposee, 4);
+  assertEquals((cache.placement as Ligne).imposeeConcurrente, false);
+  aucuneEcritureDeSlides(ecritures);
+});
+
+Deno.test("slide promo (sticker) ET une autre slide qui cite un concurrent : inéligible (deux pubs), sans Gemini", async () => {
+  oublierSondeMultiApp();
+  const tables = monde({
+    contenu_langues: [{
+      id: "cl-fr", contenu_id: "c1", langue: "fr", hashtags: "#fr1", slides_base: null,
+      slides: [...BASE_FR.slice(0, 3), slide(4, "3. j'utilise opal pour bloquer tiktok")],
+    }],
+  });
+  (tables.contenus[0] as Ligne).structure_slides = structurePromo(4, 3);
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, []), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat, { statut: "ineligible", raison: "une slide promo (sticker) et une autre slide de pub", cuit: true });
+  assertEquals(prompts.length, 0);
+});
+
+Deno.test("slide promo (sticker) avec « ajouter » : deux pubs, inéligible ; avec « remplacer la slide pub », c'est elle", async () => {
+  oublierSondeMultiApp();
+  const tables = monde();
+  (tables.contenus[0] as Ligne).structure_slides = structurePromo(4, 3);
+  (tables.contenus[0] as Ligne).fin_app_choix = "ajouter";
+  const { resultat } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, [], { slideFin: FIN }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat, { statut: "ineligible", raison: REFUS_FIN_DEUX_PUBS, cuit: true });
+
+  // Le repérage a fait passer le post en « remplacer la slide pub » sur la slide promo : la banque y prend place.
+  oublierSondeMultiApp();
+  const tables2 = monde({
+    contenu_langues: [{ id: "cl-fr", contenu_id: "c1", langue: "fr", hashtags: "#fr1", slides_base: null, slides: BASE_PUB }],
+  });
+  (tables2.contenus[0] as Ligne).structure_slides = structurePromo(4, 3);
+  (tables2.contenus[0] as Ligne).fin_app_choix = "remplacer_pub";
+  const r2 = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables2, [], { slideFin: { ...FIN, position: 3 } }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(r2.resultat.statut, "pret");
+  if (r2.resultat.statut !== "pret") return;
+  assertEquals(r2.resultat.slides.length, 4);
+  assertEquals([r2.resultat.slides[2].fin_app, r2.resultat.slides[2].media_id], [true, "media-fin-fr"]);
 });

@@ -65,6 +65,18 @@ Deno.test("citeConcurrent : l'appli kodi ai, pas le mot « kodi » (codes en slo
   assertEquals(retirerConcurrent("frei sprechen üben\n(nutz die kodi ai app)"), "frei sprechen üben");
 });
 
+Deno.test("citeConcurrent : l'appli JournAI (male_fit), pas « journal »", () => {
+  assertEquals(citeConcurrent('5. Take progress pics "JournAI" app'), true);
+  assertEquals(citeConcurrent("6. Stay consistent\nSomeone on tik tok recommended this app\n“JournAI” app"), true);
+  assertEquals(citeConcurrent("Gym\nMusic\nJournAI\nGrindr"), true);
+  assertEquals(citeConcurrent("i track everything on journ ai"), true);
+  assertEquals(citeConcurrent("JournAI's ranking keeps me going"), true);
+  assertEquals(citeConcurrent("start journaling every night"), false);
+  assertEquals(citeConcurrent("keep a gym journal"), false);
+  assertEquals(citeConcurrent("tiens un journal de bord, j'ai progressé"), false);
+  assertEquals(retirerConcurrent("6. Stay consistent\nSomeone on tik tok recommended this app\n“JournAI” app"), "6. Stay consistent\nSomeone on tik tok recommended this app");
+});
+
 Deno.test("retirerConcurrent : turboresume retiré, le reste de la slide gardé", () => {
   assertEquals(
     retirerConcurrent("4\n« ce trou dans votre cv ? »\ntu réponds\n« un projet perso et une formation »\nmon cv racontait déjà ça : adapté à l'offre avec turboresume, le trou devient une compétence"),
@@ -128,7 +140,7 @@ Deno.test("motif par application : Sophia (et inconnue) = le motif d'avant, Unsw
   assertStrictEquals(motifConcurrentApplication(" Unswipe "), MOTIF_CONCURRENT_UNSWIPE);
   assertEquals(
     MOTIF_CONCURRENT.source,
-    String.raw`\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b`,
+    String.raw`\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|journ[\s-]?ai|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b`,
   );
   assertEquals(MOTIF_CONCURRENT.flags, "i");
   // Les concurrents de Sophia le sont aussi d'Unswipe.

@@ -3,7 +3,8 @@
 // léger (Fira Sans Condensed Light, le gras en Regular). En grec, ses titres en
 // Noto Serif Display Condensed Light (Instrument Serif n'a pas de grec ; Fira
 // Sans Condensed l'a). Toutes en SIL OFL (polices/OFL-*.txt), avec le latin
-// étendu des 7 langues (hu ő ű, sr č ć đ, pt-BR ã ç, ro ș ț). Enregistrées sous
+// étendu des 7 langues. Son gabarit « serif de livre » (« The Modern Polymath's Free
+// Yale Curriculum ») : Crimson Text, en grec EB Garamond (11/12) (hu ő ű, sr č ć đ, pt-BR ã ç, ro ș ț). Enregistrées sous
 // des noms à nous.
 
 import { GlobalFonts } from "@napi-rs/canvas";
@@ -19,6 +20,12 @@ export const POLICE = {
   texte: "AS Texte",
   gras: "AS Texte Gras",
   italique: "AS Texte Italique",
+  /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text, titres et texte. */
+  livre: "AS Livre",
+  /** En grec, EB Garamond (Crimson Text n'a pas de grec). */
+  livreGrec: "AS Livre Grec",
+  /** Son gabarit « papier crème » (Rabbit Holes Worth Falling Down, 11/12) : son texte en Inter Display (opsz 32, grec compris). */
+  papier: "AS Papier",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "InstrumentSerif-Regular.ttf"), POLICE.titre);
@@ -28,3 +35,6 @@ GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-CondensedLightItali
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Light.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Regular.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-LightItalic.ttf"), POLICE.italique);
+GlobalFonts.registerFromPath(join(DOSSIER, "CrimsonText-Regular.ttf"), POLICE.livre);
+GlobalFonts.registerFromPath(join(DOSSIER, "EBGaramond-Regular.ttf"), POLICE.livreGrec);
+GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-Regular.ttf"), POLICE.papier);

@@ -1,0 +1,576 @@
+{
+ "id": "cp-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7716632008335576323",
+  "vues": 120500,
+  "publie_le": "2026-12-07",
+  "accroche": "lists to keep to improve your life"
+ },
+ "titre": {
+  "en": "lists to keep to improve your life",
+  "hu": "listák, amiket érdemes vezetni, hogy jobb legyen az életed",
+  "sr": "liste koje vredi voditi da ti život bude lepši",
+  "it": "liste da tenere per migliorare la tua vita",
+  "pt-BR": "listas pra ter e melhorar sua vida",
+  "ro": "liste de ținut ca să-ți îmbunătățești viața",
+  "tr": "hayatını güzelleştirmek için tutman gereken listeler"
+ },
+ "legendes": {
+  "en": "which list are you starting first?\n\n#journaling #journal #inspiration #lifeisgood #journalinspiration",
+  "hu": "melyik listát kezded el először?\n\n#naplóírás #napló #inspiráció #azéletszép #listák",
+  "sr": "koju listu prvo počinješ?\n\n#dnevnik #pisanje #inspiracija #životjelep #liste",
+  "it": "quale lista inizi per prima?\n\n#journaling #diario #ispirazione #lavitaèbella #liste",
+  "pt-BR": "qual lista você vai começar primeiro?\n\n#journaling #diario #inspiracao #avidaeboa #listas",
+  "ro": "cu ce listă începi prima dată?\n\n#jurnal #journaling #inspiratie #viataefrumoasa #liste",
+  "tr": "ilk hangi listeye başlıyorsun?\n\n#günlük #journaling #ilham #hayatgüzel #listeler"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7635567841592331030"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#550305",
+  "sous": "#100C0C"
+ },
+ "notes": "Preuve : « lists to keep to improve your life » (120,5 k vues, publié le 07/12), 2e des posts prouvés de la boîte du 11/12. Son post rose (fond #FBF0F4) : couverture brune #472308 / olive #454312, titres bordeaux #550305, texte presque noir. Remake SANS IA de 4 de ses 6 slides (1, 2, 4, 5), ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés, son gribouillis de couverture remonté de 15 px (il touchait les hampes des titres traduits). Slides sautées : 3 (sa page manuscrite anglaise « my favorite compliments » sous le texte, avec un nom de chanteuse) et 6 (sa liste anglaise en photo sous le texte, dernière slide). Slide 2 : sa liste anglaise pâle à droite effacée (noms de marques, texte anglais), son carnet gardé. Slide 5 : là où son texte passait sur le carnet, recouvert d'un morceau du même cuir pris plus haut dans sa photo, puis réécrit. Slide d'appli en 3 : Sophia sur SON carnet de couverture, « things i learned » ; Artura sur « Bouquet of Chrysanthemums » de Renoir (1881, The Met 438012), « paintings i love ». Traduit à la main.",
+ "images": {
+  "images/source/7716632008335576323/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716632008335576323",
+   "slide": 1
+  },
+  "images/source/7716632008335576323/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716632008335576323",
+   "slide": 4
+  },
+  "images/source/7716632008335576323/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716632008335576323",
+   "slide": 5
+  },
+  "images/source/7716632008335576323/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716632008335576323",
+   "slide": 2
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/renoir-chrysanthemes.jpg": {
+   "musee": "The Met",
+   "id": "438012",
+   "titre": "Bouquet of Chrysanthemums",
+   "artiste": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/438012"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7716632008335576323/1.jpg",
+   "couleurs": {
+    "titre": "#472308",
+    "sous": "#454312"
+   },
+   "efface": [
+    [
+     535,
+     530,
+     330,
+     45
+    ],
+    [
+     40,
+     603,
+     295,
+     20
+    ],
+    [
+     505,
+     603,
+     255,
+     20
+    ],
+    [
+     340,
+     605,
+     35,
+     17
+    ],
+    [
+     40,
+     621,
+     720,
+     192
+    ],
+    [
+     338,
+     560,
+     185,
+     63
+    ]
+   ],
+   "obstacles": [
+    [
+     320,
+     80,
+     640,
+     452
+    ],
+    [
+     760,
+     750,
+     290,
+     505
+    ],
+    [
+     650,
+     812,
+     400,
+     443
+    ]
+   ],
+   "bloc": {
+    "x": 41.8,
+    "base": 707,
+    "titre": 139.0,
+    "pas": 140,
+    "sous": 74.2,
+    "pasSous": 74,
+    "xSous": 53.6,
+    "ecart": 77,
+    "bas": 1000,
+    "min": 0.55
+   },
+   "en": {
+    "titre": "lists to keep",
+    "sous": "to improve your life"
+   },
+   "hu": {
+    "titre": "listák, amiket érdemes vezetni",
+    "sous": "egy szebb életért"
+   },
+   "sr": {
+    "titre": "liste koje vredi voditi",
+    "sous": "za lepši život"
+   },
+   "it": {
+    "titre": "liste da tenere",
+    "sous": "per vivere meglio"
+   },
+   "pt-BR": {
+    "titre": "listas pra ter",
+    "sous": "pra viver melhor"
+   },
+   "ro": {
+    "titre": "liste de ținut",
+    "sous": "pentru o viață bună"
+   },
+   "tr": {
+    "titre": "tutman gereken listeler",
+    "sous": "hayatın güzelleşsin"
+   },
+   "colle": [
+    {
+     "de": "images/source/7716632008335576323/1.jpg",
+     "box": [
+      343,
+      566,
+      120,
+      52
+     ],
+     "a": [
+      343,
+      551
+     ]
+    },
+    {
+     "de": "images/source/7716632008335576323/1.jpg",
+     "box": [
+      463,
+      566,
+      52,
+      36
+     ],
+     "a": [
+      463,
+      551
+     ]
+    }
+   ]
+  },
+  {
+   "image": "images/source/7716632008335576323/2.jpg",
+   "efface": [
+    [
+     640,
+     55,
+     440,
+     925
+    ],
+    [
+     470,
+     55,
+     170,
+     150
+    ],
+    [
+     470,
+     555,
+     170,
+     425
+    ],
+    [
+     518,
+     200,
+     125,
+     360
+    ],
+    [
+     25,
+     572,
+     1000,
+     333
+    ],
+    [
+     65,
+     898,
+     335,
+     45
+    ]
+   ],
+   "obstacles": [
+    [
+     175,
+     200,
+     470,
+     365
+    ]
+   ],
+   "bloc": {
+    "x": 27.3,
+    "base": 702,
+    "titre": 166.8,
+    "pas": 166,
+    "sous": 57.7,
+    "pasSous": 57.5,
+    "xSous": 62.2,
+    "ecart": 69,
+    "bas": 1250,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "‘me’ list",
+    "sous": "anything you associate with\nyourself, things you like, things\nand habits that make you you, etc"
+   },
+   "hu": {
+    "titre": "„én” lista",
+    "sous": "bármi, amit magaddal azonosítasz: dolgok, amiket szeretsz, dolgok és szokások, amiktől te te vagy stb."
+   },
+   "sr": {
+    "titre": "„ja” lista",
+    "sous": "sve što povezuješ sa sobom, stvari koje voliš, stvari i navike zbog kojih si ti – ti, itd."
+   },
+   "it": {
+    "titre": "lista ‘io’",
+    "sous": "tutto ciò che associ a te stessa, le cose che ti piacciono, le cose e le abitudini che ti rendono te, ecc."
+   },
+   "pt-BR": {
+    "titre": "lista ‘eu’",
+    "sous": "tudo que você associa a si mesma, coisas que você gosta, coisas e hábitos que fazem você ser você etc"
+   },
+   "ro": {
+    "titre": "lista „eu”",
+    "sous": "orice asociezi cu tine, lucruri care îți plac, lucruri și obiceiuri care te fac să fii tu etc."
+   },
+   "tr": {
+    "titre": "‘ben’ listesi",
+    "sous": "kendinle ilişkilendirdiğin her şey, sevdiğin şeyler, seni sen yapan şeyler ve alışkanlıklar vb."
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7716632008335576323/1.jpg",
+     "box": [
+      320,
+      80,
+      640,
+      452
+     ],
+     "a": [
+      560,
+      140
+     ],
+     "echelle": 0.75
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/renoir-chrysanthemes.jpg",
+     "a": [
+      600,
+      75,
+      390,
+      440
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     120,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     110,
+     360,
+     400
+    ],
+    [
+     540,
+     70,
+     520,
+     465
+    ]
+   ],
+   "bloc": {
+    "x": 67.7,
+    "base": 650,
+    "titre": 141,
+    "pas": 140,
+    "sous": 58.5,
+    "pasSous": 58.2,
+    "xSous": 65.6,
+    "ecart": 87,
+    "bas": 1250,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "things i learned",
+     "sous": "one new thing every day, written down. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "paintings i love",
+     "sous": "every painting that stays with you. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "amiket tanultam",
+     "sous": "minden nap egy új dolog, leírva. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "festmények, amiket szeretek",
+     "sous": "minden festmény, ami megmarad benned. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "stvari koje sam naučila",
+     "sous": "svaki dan jedna nova stvar, zapisana. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "slike koje volim",
+     "sous": "svaka slika koja ti ostane u glavi. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "cose che ho imparato",
+     "sous": "una cosa nuova ogni giorno, scritta. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "quadri che amo",
+     "sous": "ogni quadro che ti resta dentro. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "coisas que aprendi",
+     "sous": "uma coisa nova por dia, anotada. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "pinturas que eu amo",
+     "sous": "toda pintura que fica com você. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "lucruri pe care le-am învățat",
+     "sous": "un lucru nou în fiecare zi, notat. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "picturi pe care le iubesc",
+     "sous": "fiecare pictură care îți rămâne în minte. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "öğrendiğim şeyler",
+     "sous": "her gün öğrendiğin yeni bir şeyi yaz. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "sevdiğim tablolar",
+     "sous": "aklında kalan her tablo. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7716632008335576323/4.jpg",
+   "efface": [
+    [
+     50,
+     540,
+     960,
+     510
+    ]
+   ],
+   "obstacles": [
+    [
+     380,
+     95,
+     700,
+     425
+    ]
+   ],
+   "bloc": {
+    "x": 67.7,
+    "base": 650,
+    "titre": 141,
+    "pas": 140,
+    "sous": 58.5,
+    "pasSous": 58.2,
+    "xSous": 65.6,
+    "ecart": 87,
+    "bas": 1250,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "small joys",
+    "sous": "any small details that make\neveryday life a little more beautiful\n(a stranger smiling at you, finding\na dollar from the ground, etc) this\nmakes you more observant and\nhappy over time"
+   },
+   "hu": {
+    "titre": "apró örömök",
+    "sous": "minden apró részlet, ami egy kicsit szebbé teszi a hétköznapokat (egy idegen rád mosolyog, találsz egy kis pénzt a földön stb.). ettől idővel figyelmesebb és boldogabb leszel"
+   },
+   "sr": {
+    "titre": "male radosti",
+    "sous": "svi sitni detalji koji svakodnevicu čine malo lepšom (neznanac ti se nasmeši, nađeš novčić na zemlji itd.). vremenom te to čini pažljivijom i srećnijom"
+   },
+   "it": {
+    "titre": "piccole gioie",
+    "sous": "ogni piccolo dettaglio che rende la vita di tutti i giorni un po' più bella (uno sconosciuto che ti sorride, trovare un euro per terra, ecc.). col tempo ti rende più attenta e più felice"
+   },
+   "pt-BR": {
+    "titre": "pequenas alegrias",
+    "sous": "qualquer detalhezinho que deixa o dia a dia um pouco mais bonito (um estranho sorrindo pra você, achar uma moeda no chão etc). com o tempo isso te deixa mais observadora e feliz"
+   },
+   "ro": {
+    "titre": "bucurii mici",
+    "sous": "orice detaliu mic care face viața de zi cu zi puțin mai frumoasă (un străin care îți zâmbește, să găsești un leu pe jos etc.). cu timpul te face mai atentă și mai fericită"
+   },
+   "tr": {
+    "titre": "küçük mutluluklar",
+    "sous": "gündelik hayatı biraz daha güzel yapan her küçük detay (bir yabancının sana gülümsemesi, yerde para bulmak vb.). zamanla seni daha dikkatli ve mutlu yapar"
+   }
+  },
+  {
+   "image": "images/source/7716632008335576323/5.jpg",
+   "efface": [
+    [
+     60,
+     560,
+     488,
+     520
+    ],
+    [
+     548,
+     830,
+     530,
+     250
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "x": 77.5,
+    "base": 682,
+    "titre": 157.1,
+    "pas": 156,
+    "droite": 540,
+    "sous": 61,
+    "pasSous": 61,
+    "xSous": 73.6,
+    "ecart": 72,
+    "bas": 1250,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "ideas",
+    "sous": "any time you get an idea, write it\ndown. whether it be a line of\npoetry, business idea, or an activity\nto do with your friends, always\nwrite it down. it’s so important\nto respect your ideas"
+   },
+   "colle": [
+    {
+     "de": "images/source/7716632008335576323/5.jpg",
+     "box": [
+      548,
+      245,
+      474,
+      118
+     ],
+     "a": [
+      548,
+      707
+     ]
+    },
+    {
+     "de": "images/source/7716632008335576323/5.jpg",
+     "box": [
+      545,
+      250,
+      259,
+      42
+     ],
+     "a": [
+      545,
+      652
+     ]
+    }
+   ],
+   "hu": {
+    "titre": "ötletek",
+    "sous": "ha eszedbe jut valami, írd le. legyen az egy verssor, egy üzleti ötlet vagy egy program a barátaiddal, mindig írd le. nagyon fontos, hogy tiszteld az ötleteidet"
+   },
+   "sr": {
+    "titre": "ideje",
+    "sous": "kad god ti padne ideja na pamet, zapiši je. bilo da je stih, poslovna ideja ili nešto što bi radila sa prijateljima, uvek je zapiši. jako je važno da poštuješ svoje ideje"
+   },
+   "it": {
+    "titre": "idee",
+    "sous": "ogni volta che ti viene un'idea, scrivila. che sia un verso, un'idea di business o qualcosa da fare con le amiche, scrivila sempre. è importantissimo rispettare le tue idee"
+   },
+   "pt-BR": {
+    "titre": "ideias",
+    "sous": "toda vez que tiver uma ideia, anota. seja um verso, uma ideia de negócio ou algo pra fazer com as amigas, sempre anota. é muito importante respeitar suas ideias"
+   },
+   "ro": {
+    "titre": "idei",
+    "sous": "de fiecare dată când îți vine o idee, scrie-o. fie că e un vers, o idee de afacere sau ceva de făcut cu prietenii, scrie-o mereu. e foarte important să-ți respecți ideile"
+   },
+   "tr": {
+    "titre": "fikirler",
+    "sous": "aklına bir fikir geldiğinde hemen yaz. bir şiir dizesi, bir iş fikri ya da arkadaşlarınla yapacağın bir şey olsun, her zaman yaz. fikirlerine saygı duyman çok önemli"
+   }
+  }
+ ]
+}

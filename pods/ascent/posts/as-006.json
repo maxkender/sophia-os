@@ -1,0 +1,366 @@
+{
+ "id": "as-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+  "vues": 20000,
+  "publie_le": "2026-06-27",
+  "accroche": "Rabbit Holes For Curious Minds"
+ },
+ "titre": {
+  "en": "Rabbit Holes For Curious Minds",
+  "hu": "Nyúlüregek a kíváncsi elméknek",
+  "sr": "Zečje rupe za radoznale umove",
+  "it": "Rabbit hole per menti curiose",
+  "pt-BR": "Tocas de coelho para mentes curiosas",
+  "el": "Λαγούμια για περίεργα μυαλά",
+  "ro": "Vizuini pentru minți curioase"
+ },
+ "legendes": {
+  "en": "Here are some cool things to look into when you’re bored #darkacademia #learning #rabbithole #interestingfacts #selfimprovement",
+  "hu": "Pár izgalmas dolog, aminek utánanézhetsz, ha unatkozol #darkacademia #tanulás #érdekességek #önfejlesztés",
+  "sr": "Evo nekoliko zanimljivih stvari koje možeš da istražiš kad ti je dosadno #darkacademia #učenje #zanimljivosti #samorazvoj",
+  "it": "Ecco alcune cose interessanti da approfondire quando ti annoi #darkacademia #imparare #curiosità #crescitapersonale",
+  "pt-BR": "Algumas coisas legais para pesquisar quando você estiver entediado #darkacademia #aprender #curiosidades #autodesenvolvimento",
+  "el": "Μερικά ενδιαφέροντα πράγματα να ψάξεις όταν βαριέσαι #darkacademia #μάθηση #γνώσεις #αυτοβελτίωση",
+  "ro": "Câteva lucruri faine de cercetat când te plictisești #darkacademia #învățare #curiozități #dezvoltarepersonală"
+ },
+ "musique": {
+  "titre": "Ethereal Silver",
+  "url": "https://www.tiktok.com/music/ethereal-silver-7599948008625784849"
+ },
+ "notes": "Remake de « Rabbit Holes For Curious Minds » (20 k vues), 7 slides : sa couverture (escalier de palais, titre blanc en Instrument Serif, « Curious » en italique orangé), puis 6 sujets sur son fond noir, dans son gabarit « papier » en blanc (titre Instrument Serif 68,6 px, texte Inter Display 46 px, interligne 54 px). La slide d’appli s’ajoute en 5e, sur le fond noir de la slide 6 de « 5 Life Lessons Hidden Inside The Odyssey » (tout son texte effacé), SANS LOGO : Sophia « How Knowledge Survives », Artura « The Stories Inside Old Paintings ». Son « you *you* » (italique) rendu droit : le gabarit papier n’a pas d’italique. PAS LIVRÉ (11/12) : la retouche FSR de sa couverture barbouille le lustre et l’escalier ; les titres traduits (4 lignes) laissent voir la plaque. À refaire (zones plus serrées par ligne, ou titres traduits sur 5 lignes) avant de livrer.",
+ "images": {
+  "images/source/7656205211509329183/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 1
+  },
+  "images/source/7656205211509329183/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 2
+  },
+  "images/source/7656205211509329183/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 3
+  },
+  "images/source/7656205211509329183/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 4
+  },
+  "images/source/7656205211509329183/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 5
+  },
+  "images/source/7656205211509329183/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 6
+  },
+  "images/source/7656205211509329183/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 7
+  },
+  "images/source/7666992914622401806/6.jpg": {
+   "source": "sa slide (fond noir de son post « 5 Life Lessons Hidden Inside The Odyssey », 22,5 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7666992914622401806",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7656205211509329183/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      300,
+      322,
+      520,
+      792
+     ]
+    ],
+    "seuil": 90,
+    "dilate": 6,
+    "local": true
+   },
+   "bloc": {
+    "x": 323,
+    "y": 340,
+    "largeur": 720,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,247,242)",
+    "couleurTitre": "rgb(250,247,242)",
+    "accent": "rgb(234,142,96)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## Rabbit\nHoles\nFor\n*Curious*\nMinds",
+   "hu": "## Nyúlüregek\na\n*kíváncsi*\nelméknek",
+   "sr": "## Zečje\nrupe\nza\n*radoznale*\numove",
+   "it": "## Rabbit\nhole\nper menti\n*curiose*",
+   "pt-BR": "## Tocas de\ncoelho\npara mentes\n*curiosas*",
+   "el": "## Λαγούμια\nγια\n*περίεργα*\nμυαλά",
+   "ro": "## Vizuini\npentru\nminți\n*curioase*",
+   "fond": "images/fond/7656205211509329183/1.jpg"
+  },
+  {
+   "image": "images/source/7656205211509329183/2.jpg",
+   "efface": [
+    [
+     205,
+     402,
+     680,
+     646
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 427,
+    "bas": 1018,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Dead Internet Theory\n\nLook into how much of what you read online wasn't even written by a human.\n\nI think this is interesting especially thinking about what this looks like in the future, because it's only getting worse...",
+   "hu": "## A halott internet elmélet\n\nNézz utána, mennyi minden, amit online olvasol, nem is ember írta.\n\nSzerintem ez azért érdekes, mert elgondolkodtat, milyen lesz ez a jövőben, hiszen egyre csak rosszabb...",
+   "sr": "## Teorija mrtvog interneta\n\nIstraži koliko onoga što čitaš na internetu uopšte nije napisao čovek.\n\nMislim da je ovo zanimljivo, pogotovo kad razmisliš kako će to izgledati u budućnosti, jer je sve gore i gore...",
+   "it": "## La teoria dell’internet morto\n\nScopri quanto di ciò che leggi online non è nemmeno stato scritto da un essere umano.\n\nSecondo me è interessante soprattutto pensando a come sarà in futuro, perché sta solo peggiorando...",
+   "pt-BR": "## A teoria da internet morta\n\nPesquise quanto do que você lê online nem foi escrito por um ser humano.\n\nAcho isso interessante principalmente pensando em como vai ser no futuro, porque só está piorando...",
+   "el": "## Η θεωρία του νεκρού διαδικτύου\n\nΨάξε πόσα από όσα διαβάζεις online δεν τα έγραψε καν άνθρωπος.\n\nΜου φαίνεται ενδιαφέρον, ειδικά αν σκεφτείς πώς θα είναι αυτό στο μέλλον, γιατί όλο και χειροτερεύει...",
+   "ro": "## Teoria internetului mort\n\nCaută cât din ce citești online nici măcar n-a fost scris de un om.\n\nMi se pare interesant mai ales când te gândești cum va arăta asta în viitor, pentru că e tot mai rău..."
+  },
+  {
+   "image": "images/source/7656205211509329183/3.jpg",
+   "efface": [
+    [
+     205,
+     347,
+     680,
+     756
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 372,
+    "bas": 1073,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Library of Alexandria\n\nHonestly this kind of ties into the dead internet theory. What happens when we lose the information on the internet? Such that it's so polluted with so much slop, it's no longer useable.\n\nLook into what happened when lots of knowledge disappeared forever...",
+   "hu": "## Az alexandriai könyvtár\n\nŐszintén, ez kicsit összefügg a halott internet elmélettel. Mi történik, ha elveszítjük az interneten lévő tudást? Úgy, hogy annyi silány tartalom szennyezi, hogy már használhatatlan.\n\nNézz utána, mi történt, amikor rengeteg tudás örökre eltűnt...",
+   "sr": "## Aleksandrijska biblioteka\n\nIskreno, ovo se nekako nadovezuje na teoriju mrtvog interneta. Šta se dešava kada izgubimo informacije na internetu? Tako da je toliko zagađen smećem da više nije upotrebljiv.\n\nIstraži šta se desilo kada je mnogo znanja zauvek nestalo...",
+   "it": "## La Biblioteca di Alessandria\n\nSinceramente si collega un po’ alla teoria dell’internet morto. Cosa succede quando perdiamo le informazioni su internet? Al punto che è così inquinato da contenuti spazzatura da non essere più utilizzabile.\n\nScopri cosa è successo quando tantissima conoscenza è sparita per sempre...",
+   "pt-BR": "## A Biblioteca de Alexandria\n\nSinceramente, isso tem a ver com a teoria da internet morta. O que acontece quando perdemos as informações da internet? A ponto de ela ficar tão poluída de conteúdo lixo que não dá mais para usar.\n\nPesquise o que aconteceu quando muito conhecimento desapareceu para sempre...",
+   "el": "## Η Βιβλιοθήκη της Αλεξάνδρειας\n\nΕιλικρινά, αυτό δένει κάπως με τη θεωρία του νεκρού διαδικτύου. Τι γίνεται όταν χάνουμε τις πληροφορίες του διαδικτύου; Τόσο που να είναι γεμάτο σκουπίδια και να μην μπορεί πια να χρησιμοποιηθεί.\n\nΨάξε τι έγινε όταν χάθηκε για πάντα τόση γνώση...",
+   "ro": "## Biblioteca din Alexandria\n\nSincer, asta se leagă cumva de teoria internetului mort. Ce se întâmplă când pierdem informația de pe internet? Atât de poluat de conținut de proastă calitate încât nu mai e utilizabil.\n\nCaută ce s-a întâmplat când multă cunoaștere a dispărut pentru totdeauna..."
+  },
+  {
+   "image": "images/source/7656205211509329183/4.jpg",
+   "efface": [
+    [
+     205,
+     537,
+     680,
+     376
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 562,
+    "bas": 883,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## Why Empires Collapse\n\nWorth a good looking into. Who knows how long big empires can really last, and is it already happening here?",
+   "hu": "## Miért omlanak össze a birodalmak\n\nÉrdemes alaposan utánanézni. Ki tudja, meddig tarthat ki igazán egy nagy birodalom, és nem zajlik-e már itt is?",
+   "sr": "## Zašto carstva propadaju\n\nVredi dobro istražiti. Ko zna koliko velika carstva zaista mogu da traju, i da li se to već dešava ovde?",
+   "it": "## Perché gli imperi crollano\n\nVale la pena approfondire. Chissà quanto possono davvero durare i grandi imperi, e se sta già succedendo qui?",
+   "pt-BR": "## Por que impérios desabam\n\nVale muito pesquisar. Quem sabe quanto tempo grandes impérios conseguem durar de verdade, e se isso já está acontecendo aqui?",
+   "el": "## Γιατί καταρρέουν οι αυτοκρατορίες\n\nΑξίζει να το ψάξεις καλά. Ποιος ξέρει πόσο μπορούν να αντέξουν πραγματικά οι μεγάλες αυτοκρατορίες, και μήπως συμβαίνει ήδη εδώ;",
+   "ro": "## De ce se prăbușesc imperiile\n\nMerită cercetat serios. Cine știe cât pot dura cu adevărat marile imperii, și dacă nu se întâmplă deja aici?"
+  },
+  {
+   "image": "images/source/7666992914622401806/6.jpg",
+   "efface": [
+    [
+     205,
+     220,
+     680,
+     960
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 450,
+    "bas": 1000,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## The Stories Inside Old Paintings\n\nEvery great painting is a small time capsule: who made it, for whom, and why. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Régi festmények történetei\n\nMinden nagy festmény egy kis időkapszula: ki festette, kinek és miért. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Priče u starim slikama\n\nSvaka velika slika je mala vremenska kapsula: ko ju je naslikao, za koga i zašto. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## Le storie dentro i dipinti antichi\n\nOgni grande dipinto è una piccola capsula del tempo: chi l’ha fatto, per chi e perché. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## As histórias dentro de quadros antigos\n\nTodo grande quadro é uma pequena cápsula do tempo: quem pintou, para quem e por quê. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Οι ιστορίες μέσα στους παλιούς πίνακες\n\nΚάθε μεγάλος πίνακας είναι μια μικρή χρονοκάψουλα: ποιος τον ζωγράφισε, για ποιον και γιατί. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Poveștile din tablourile vechi\n\nFiecare tablou mare e o mică capsulă a timpului: cine l-a pictat, pentru cine și de ce. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## How Knowledge Survives\n\nLibraries burn and languages fade, but what you actually learn stays with you. i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Hogyan marad fenn a tudás\n\nKönyvtárak égnek le, nyelvek halnak ki, de amit valóban megtanulsz, veled marad. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Kako znanje opstaje\n\nBiblioteke gore, jezici nestaju, ali ono što zaista naučiš ostaje s tobom. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Come sopravvive la conoscenza\n\nLe biblioteche bruciano e le lingue svaniscono, ma ciò che impari davvero resta con te. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Como o conhecimento sobrevive\n\nBibliotecas queimam e línguas desaparecem, mas o que você aprende de verdade fica com você. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Πώς επιβιώνει η γνώση\n\nΟι βιβλιοθήκες καίγονται και οι γλώσσες σβήνουν, αλλά ό,τι μαθαίνεις πραγματικά μένει μαζί σου. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Cum supraviețuiește cunoașterea\n\nBibliotecile ard și limbile se sting, dar ce înveți cu adevărat rămâne cu tine. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7656205211509329183/5.jpg",
+   "efface": [
+    [
+     205,
+     492,
+     680,
+     466
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 517,
+    "bas": 928,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## Languages That Went Extinct\n\nLanguage is how we think and explain ourselves. What happens when the way we see the world is gone?",
+   "hu": "## Kihalt nyelvek\n\nA nyelv az, ahogyan gondolkodunk és kifejezzük magunkat. Mi történik, amikor eltűnik az a mód, ahogyan a világot látjuk?",
+   "sr": "## Jezici koji su izumrli\n\nJezik je način na koji mislimo i objašnjavamo sebe. Šta se dešava kada nestane način na koji vidimo svet?",
+   "it": "## Le lingue che si sono estinte\n\nLa lingua è il modo in cui pensiamo e ci spieghiamo. Cosa succede quando sparisce il modo in cui vediamo il mondo?",
+   "pt-BR": "## Línguas que foram extintas\n\nA língua é como pensamos e explicamos a nós mesmos. O que acontece quando o jeito como vemos o mundo desaparece?",
+   "el": "## Γλώσσες που εξαφανίστηκαν\n\nΗ γλώσσα είναι ο τρόπος που σκεφτόμαστε και εξηγούμε τον εαυτό μας. Τι γίνεται όταν χάνεται ο τρόπος που βλέπουμε τον κόσμο;",
+   "ro": "## Limbi care au dispărut\n\nLimba e felul în care gândim și ne explicăm pe noi înșine. Ce se întâmplă când dispare felul în care vedem lumea?"
+  },
+  {
+   "image": "images/source/7656205211509329183/6.jpg",
+   "efface": [
+    [
+     205,
+     374,
+     680,
+     701
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 399,
+    "bas": 1045,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Ship of Theseus\n\nIf every part of you changed over time, are you still you? If so then what is it that makes you you?\n\nWorth looking into as our cells are constantly being renewed...much of your body has been replaced, so who's reading this exactly?",
+   "hu": "## Thészeusz hajója\n\nHa idővel minden részed kicserélődne, még mindig te lennél? Ha igen, akkor mi az, ami önmagaddá tesz?\n\nÉrdemes utánanézni, hiszen a sejtjeink folyamatosan megújulnak... a tested nagy része már kicserélődött, szóval pontosan ki olvassa ezt?",
+   "sr": "## Tezejev brod\n\nAko bi se svaki deo tebe s vremenom promenio, da li bi i dalje bio ti? Ako da, šta je onda to što tebe čini tobom?\n\nVredi istražiti, jer se naše ćelije stalno obnavljaju... veliki deo tvog tela je već zamenjen, pa ko onda tačno čita ovo?",
+   "it": "## La nave di Teseo\n\nSe ogni parte di te cambiasse col tempo, saresti ancora tu? E se sì, cos’è che ti rende te?\n\nVale la pena approfondire, visto che le nostre cellule si rinnovano di continuo... gran parte del tuo corpo è già stata sostituita, quindi chi sta leggendo, esattamente?",
+   "pt-BR": "## O navio de Teseu\n\nSe cada parte de você mudasse com o tempo, você ainda seria você? Se sim, então o que é que faz você ser você?\n\nVale pesquisar, já que nossas células estão sempre se renovando... boa parte do seu corpo já foi substituída, então quem exatamente está lendo isto?",
+   "el": "## Το πλοίο του Θησέα\n\nΑν κάθε κομμάτι σου άλλαζε με τον καιρό, θα ήσουν ακόμα εσύ; Κι αν ναι, τι είναι αυτό που σε κάνει εσένα;\n\nΑξίζει να το ψάξεις, αφού τα κύτταρά μας ανανεώνονται συνεχώς... μεγάλο μέρος του σώματός σου έχει ήδη αντικατασταθεί, οπότε ποιος ακριβώς το διαβάζει αυτό;",
+   "ro": "## Corabia lui Tezeu\n\nDacă fiecare parte din tine s-ar schimba în timp, ai mai fi tot tu? Dacă da, atunci ce anume te face pe tine să fii tu?\n\nMerită cercetat, pentru că celulele noastre se reînnoiesc mereu... o mare parte din corpul tău a fost deja înlocuită, deci cine anume citește asta?"
+  },
+  {
+   "image": "images/source/7656205211509329183/7.jpg",
+   "efface": [
+    [
+     205,
+     537,
+     680,
+     376
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 562,
+    "bas": 883,
+    "largeur": 622,
+    "taille": 46,
+    "tailleTitre": 68.6,
+    "pas": 1.174,
+    "pasTitre": 1.312,
+    "para": 53,
+    "ancre": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## The Fermi Paradox\n\nThe universe is massive.\n\nThen why haven't we found anyone else?",
+   "hu": "## A Fermi-paradoxon\n\nAz univerzum hatalmas.\n\nAkkor miért nem találtunk még senki mást?",
+   "sr": "## Fermijev paradoks\n\nSvemir je ogroman.\n\nPa zašto onda nismo pronašli nikog drugog?",
+   "it": "## Il paradosso di Fermi\n\nL’universo è immenso.\n\nAllora perché non abbiamo ancora trovato nessun altro?",
+   "pt-BR": "## O paradoxo de Fermi\n\nO universo é enorme.\n\nEntão por que ainda não encontramos mais ninguém?",
+   "el": "## Το παράδοξο του Φέρμι\n\nΤο σύμπαν είναι τεράστιο.\n\nΤότε γιατί δεν έχουμε βρει κανέναν άλλον;",
+   "ro": "## Paradoxul lui Fermi\n\nUniversul e imens.\n\nAtunci de ce n-am găsit pe nimeni altcineva?"
+  }
+ ]
+}

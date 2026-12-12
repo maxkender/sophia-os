@@ -20,7 +20,8 @@
   "lv": "5 vēstures noslēpumi, kas tiešām joprojām nav atrisināti",
   "pl": "5 zagadek historii, których nadal nikt nie rozwiązał",
   "sk": "5 historických záhad, ktoré fakt stále nikto nevyriešil",
-  "sv": "5 historiska mysterier som faktiskt fortfarande är olösta"
+  "sv": "5 historiska mysterier som faktiskt fortfarande är olösta",
+  "es-419": "5 misterios de la historia que siguen sin resolverse"
  },
  "legendes": {
   "en": "#history #mystery #facts #smarttok",
@@ -41,7 +42,8 @@
   "lv": "#vēsture #noslēpumi #fakti #zināšanas",
   "pl": "#historia #zagadki #ciekawostki #wiedza",
   "sk": "#história #záhady #fakty #veda",
-  "sv": "#historia #mysterier #fakta #kunskap"
+  "sv": "#historia #mysterier #fakta #kunskap",
+  "es-419": "#historia #misterio #datos #ciencia"
  },
  "musique": {
   "titre": "Ashes and Embers - WATIWO LIA",
@@ -145,6 +147,11 @@
     "titre": "5 historiska mysterier som faktiskt fortfarande är olösta",
     "image": "images/cerveau-27.jpg",
     "legende": "(ingen vet)"
+   },
+   "es-419": {
+    "titre": "5 misterios de la historia que siguen sin resolverse",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(nadie sabe)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Voynichmanuskriptet",
     "texte": "en bok på 240 sidor från tidigt 1400-tal, skriven med en skrift som ingen kan läsa, full av växter som inte finns. kodknäckare har misslyckats i hundra år",
     "image": "images/voynich.jpg"
+   },
+   "es-419": {
+    "titre": "El manuscrito voynich",
+    "texte": "un libro de 240 páginas de principios del siglo xv, escrito con una escritura que nadie sabe leer y lleno de plantas que no existen. los descifradores llevan un siglo fallando",
+    "image": "images/voynich.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "sv": {
     "titre": "Linear a",
     "texte": "minoernas skrift på kreta, ungefär 3 500 år gammal. vi kan uttala många av tecknen, men ingen vet vad orden betyder",
+    "image": "images/lineaire-a.jpg"
+   },
+   "es-419": {
+    "titre": "El lineal a",
+    "texte": "la escritura de los minoicos de creta, de unos 3.500 años. sabemos leer el sonido de muchos signos, pero nadie sabe qué significan las palabras",
     "image": "images/lineaire-a.jpg"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "10 minuter om dagen, en lektion skriven av en riktig professor, sedan ett quiz. historien är konstigare än alla serier",
     "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos al día, una lección escrita por un profesor de verdad y luego un quiz. la historia es más rara que cualquier serie",
+    "telephone": "cours"
    }
   },
   {
@@ -537,6 +559,11 @@
    "sv": {
     "titre": "Den försvunna kolonin roanoke",
     "texte": "1590 kom ett försörjningsskepp tillbaka och över 100 engelska kolonister var borta. enda ledtråden: ordet ”croatoan” inristat i en stolpe",
+    "image": "images/roanoke.jpg"
+   },
+   "es-419": {
+    "titre": "La colonia perdida de roanoke",
+    "texte": "en 1590 un barco de suministros volvió y más de 100 colonos ingleses habían desaparecido. la única pista: la palabra «croatoan» tallada en un poste",
     "image": "images/roanoke.jpg"
    }
   },
@@ -636,6 +663,11 @@
     "titre": "Mary celeste",
     "texte": "hittades drivande i atlanten 1872, med last, mat och tillhörigheter ombord, men ingen människa. livbåten var borta. besättningen sågs aldrig igen",
     "image": "images/navire-fantome.jpg"
+   },
+   "es-419": {
+    "titre": "El mary celeste",
+    "texte": "lo encontraron a la deriva en el atlántico en 1872, con carga, comida y pertenencias a bordo, pero sin nadie. faltaba el bote salvavidas. a la tripulación no se le volvió a ver",
+    "image": "images/navire-fantome.jpg"
    }
   },
   {
@@ -733,6 +765,11 @@
    "sv": {
     "titre": "Nazcalinjerna",
     "texte": "jättelika figurer inristade i perus öken för ungefär 2 000 år sedan, vissa syns i sin helhet bara från luften. varför de gjordes diskuteras fortfarande",
+    "image": "images/nazca.jpg"
+   },
+   "es-419": {
+    "titre": "Las líneas de nazca",
+    "texte": "dibujos gigantes trazados en el desierto peruano hace unos 2.000 años, algunos solo se ven completos desde el aire. todavía se discute para qué se hicieron",
     "image": "images/nazca.jpg"
    }
   }

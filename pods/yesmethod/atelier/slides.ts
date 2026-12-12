@@ -58,6 +58,10 @@ export type Zone = {
   couleur?: string;
   /** `pastille` : notre texte seul, sans pastille dessous (sur un fond déjà effacé par une zone `efface`). */
   sansFond?: boolean;
+  /** `pastille` : notre bloc centré dans la zone, sans suivre ses rangées (avec sansFond ou rose). */
+  bloc?: boolean;
+  /** `pastille` : sa couleur, quand sa pastille est sous un flou (on peint un bloc de ce rose, centré dans la zone). */
+  rose?: [number, number, number];
   /** `pastille` : la couleur de ses mots surlignés, écrits `*mot*` dans le texte. */
   accent?: string;
   /** `efface` : seulement son encre noire, repeinte au rose du coin haut gauche de la zone ; la photo voisine (son donut) reste intacte. */
@@ -291,7 +295,8 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
         if (c < cout[i][k]) { cout[i][k] = c; dernier[i][k] = a; }
       }
   let boites: Boite[] = [];
-  let couvre = cout[n][j1 - j0] < Infinity;
+  // bloc : on centre nos lignes en bloc dans la zone, sans suivre ses rangées (utile avec sansFond).
+  let couvre = !z.bloc && cout[n][j1 - j0] < Infinity;
   if (couvre) {
     const coupes = [j1 - j0];
     for (let i = n; i > 0; i--) coupes.unshift(dernier[i][coupes[0]]);
@@ -540,7 +545,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const texte = t[z.id];
       if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
       // sansFond : le fond est déjà propre (zone efface avant) ; on ne repeint rien, on écrit seulement.
-      const forme: Forme = z.sansFond ? { rose: [0, 0, 0], rangs: [] } : viderPastille(ctx, z.box);
+      const forme: Forme = z.sansFond ? { rose: [0, 0, 0], rangs: [] } : z.rose ? { rose: z.rose, rangs: [] } : viderPastille(ctx, z.box);
       ecrirePastilles(ctx, z, texte, forme, `${ou} ${z.id}`, langue);
     }
   }

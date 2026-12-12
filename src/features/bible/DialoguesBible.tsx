@@ -18,6 +18,7 @@ import {
   ajouterComptes, bilanAjout, type CarteLabel, type GenreLabel, carteDuLabel, carteValidable, type CompteBible, creerCarte, detacherCarte, fusionnerCartes, handlesDuTexte, type LabelOs, labelsSansBloc, LIBELLE_BADGE, marquerPodz, modifierCarte,
   nomCarte, PREFIXE_LABEL, rafraichirMiniatures, rattacherCarte, REMARQUE_UGC, type Section, SECTIONS, sectionsApps, validerCarte,
 } from "./moodboard";
+import { LANGUES_CIBLES, nomLangue } from "@/features/moteur/langues";
 import { genreDuLabel } from "@/features/moteur/themeLabel";
 
 import { CHOIX_DEFAUT, COMME_IMPORT, type ChoixCompte, groupesImport, nombrePris, SANS_LABEL } from "./importParCompte";
@@ -110,14 +111,23 @@ function NouveauLabel({ section, onSection, nom, onNom, description, onDescripti
 /**
  * Le choix du label d'un compte : un bloc existant, un label de l'OS sans bloc (son bloc est créé), ou un nouveau label
  * (une proposition, ou créé tout de suite dans l'OS). `sansLabel` : on peut aussi ne rien choisir.
+ * 11/12 (Max) : `cible.langue` donnée, la fenêtre demande aussi la langue du compte (préremplie) et la rend au choix.
  */
 export function DialogueChoixLabel({ cible, titre, bouton, sansLabel = false, aide, cartes, labels = [], onFermer, onChoisir }: {
-  /** Le compte à ranger et la valeur présélectionnée (`null` : fenêtre fermée). `sousTitre` remplace « @handle » (plusieurs comptes). */
-  cible: { handle: string; valeur: string; sousTitre?: string } | null;
+  /**
+   * Le compte à ranger et la valeur présélectionnée (`null` : fenêtre fermée). `sousTitre` remplace « @handle »
+   * (plusieurs comptes). `langue` (même vide) : la langue se choisit aussi, préremplie de celle-ci.
+   */
+  cible: { handle: string; valeur: string; sousTitre?: string; langue?: string } | null;
   titre: string; bouton: string; sansLabel?: boolean; aide?: string;
-  cartes: CarteLabel[]; labels?: LabelOs[]; onFermer: () => void; onChoisir: (carte: CarteLabel | null) => Promise<void>;
+  cartes: CarteLabel[]; labels?: LabelOs[]; onFermer: () => void; onChoisir: (carte: CarteLabel | null, langue?: string) => Promise<void>;
 }) {
   const [valeur, setValeur] = React.useState("");
+  const [langue, setLangue] = React.useState("");
+  const avecLangue = cible?.langue !== undefined;
+  const langueInitiale = cible?.langue;
+  // La langue de la proposition, même hors des langues cibles (ex. « es-419 » ou « pl »), reste choisissable.
+  const languesProposees = langueInitiale && !(LANGUES_CIBLES as readonly string[]).includes(langueInitiale) ? [langueInitiale, ...LANGUES_CIBLES] : LANGUES_CIBLES;
   const [section, setSection] = React.useState<Section>("sophia");
   const [nom, setNom] = React.useState("");
   const [description, setDescription] = React.useState("");
@@ -129,6 +139,7 @@ export function DialogueChoixLabel({ cible, titre, bouton, sansLabel = false, ai
   const handle = cible?.handle;
   const initiale = cible?.valeur;
   React.useEffect(() => { setValeur(initiale ?? ""); setErreur(null); setNom(""); setDescription(""); setCreer(false); setGenreChoisi(null); }, [handle, initiale]);
+  React.useEffect(() => { setLangue(langueInitiale ?? ""); }, [handle, langueInitiale]);
   const valider = async () => {
     setOccupe(true);
     setErreur(null);
@@ -141,7 +152,7 @@ export function DialogueChoixLabel({ cible, titre, bouton, sansLabel = false, ai
       } else {
         carte = await carteChoisie(valeur, cartes);
       }
-      if (carte || sansLabel) await onChoisir(carte);
+      if (carte || sansLabel) await (avecLangue ? onChoisir(carte, langue || undefined) : onChoisir(carte));
       onFermer();
     } catch (e) {
       setErreur((e as Error).message);
@@ -160,6 +171,15 @@ export function DialogueChoixLabel({ cible, titre, bouton, sansLabel = false, ai
           <ChoixCarte cartes={cartes} valeur={valeur} onChange={setValeur} labelsLibres={labelsSansBloc(labels, cartes)} />
           {valeur === NOUVEAU && (
             <NouveauLabel section={section} onSection={setSection} nom={nom} onNom={setNom} description={description} onDescription={setDescription} genre={genre} onGenre={setGenreChoisi} creer={creer} onCreer={setCreer} />
+          )}
+          {avecLangue && (
+            <label className="block space-y-1">
+              <span className="text-xs font-medium text-stone-600 dark:text-stone-300">Langue du compte</span>
+              <select className={CHAMP} value={langue} onChange={(e) => setLangue(e.target.value)} aria-label="Langue du compte">
+                <option value="">Langue à choisir</option>
+                {languesProposees.map((l) => <option key={l} value={l}>{nomLangue(l)}</option>)}
+              </select>
+            </label>
           )}
           {aide && <p className="text-[11px] text-stone-500">{aide}</p>}
           {erreur && <p className="text-sm text-destructive">{erreur}</p>}

@@ -43,7 +43,8 @@
     "lt": "Kaip rašyti kaip vyras, o ne kaip berniukas.",
     "fr": "Comment écrire en homme, pas en garçon.",
     "fi": "Näin kirjoitat kuin mies, et kuin poika.",
-    "bg": "Как да пишеш като мъж, а не като момче."
+    "bg": "Как да пишеш като мъж, а не като момче.",
+    "sv": "Så smsar du som en man, inte en pojke."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #texting ",
@@ -65,7 +66,8 @@
     "lt": "#pasimatymai #patarimaivyrams #santykiai ",
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
-    "bg": "#срещи #съветизамъже #връзки "
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -129,6 +131,9 @@
       },
       "bg": {
         "titre": "КАК ДА ПИШЕШ\nКАТО МЪЖ,\nА НЕ КАТО МОМЧЕ."
+      },
+      "sv": {
+        "titre": "SÅ SMSAR DU SOM\nEN MAN,\nINTE EN POJKE."
       }
     },
     {
@@ -272,6 +277,13 @@
           "**Вместо:**\n„хаха”",
           "**Напиши:**\n„Чакай, какво е направила сестра ти? Разкажи ми всичко.”"
         ]
+      },
+      "sv": {
+        "titre": "När hon skickar ett långt meddelande.",
+        "paragraphes": [
+          "**I stället för:**\n”lol”",
+          "**Säg:**\n”Vänta, gjorde din syster vad?\nBerätta allt.”"
+        ]
       }
     },
     {
@@ -414,6 +426,13 @@
         "paragraphes": [
           "**Вместо:**\n„идвам” (не идваш)",
           "**Напиши:**\n„Ще закъснея с 10 минути. Съжалявам, кафето е за моя сметка.”"
+        ]
+      },
+      "sv": {
+        "titre": "När du är sen.",
+        "paragraphes": [
+          "**I stället för:**\n”på väg” (det är du inte)",
+          "**Säg:**\n”10 minuter sen.\nLåt mig bjuda på kaffe.”"
         ]
       }
     },
@@ -619,6 +638,16 @@
         "apres": [
           "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
         ]
+      },
+      "sv": {
+        "titre": "Skriv något värt att läsa.",
+        "avant": [
+          "**I stället för:** ”hej”",
+          "**Säg:** ”Såg ett porträtt av en berömd\nkemist. Hans fru ritade alla\nillustrationer i hans bok.”"
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -761,6 +790,13 @@
         "paragraphes": [
           "**Вместо:**\n„Ясно. Добре.”",
           "**Напиши:**\n„Няма проблем. Да намерим друг ден тази седмица.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon ställer in.",
+        "paragraphes": [
+          "**I stället för:**\n”Wow. Okej.”",
+          "**Säg:**\n”Inga problem. Vi hittar\nen annan dag den här veckan.”"
         ]
       }
     },
@@ -905,6 +941,13 @@
           "**Вместо:**\n„дтр”",
           "**Напиши:**\n„Успех на интервюто. Ще се справиш.”"
         ]
+      },
+      "sv": {
+        "titre": "God morgon-meddelanden.",
+        "paragraphes": [
+          "**I stället för:**\n”gm”",
+          "**Säg:**\n”Lycka till med intervjun.\nDu fixar det.”"
+        ]
       }
     },
     {
@@ -1048,6 +1091,13 @@
           "Всяко съобщение трябва да я оставя малко по-олекотена.",
           "**Момчето пише, за да запълни тишината.**\n**Мъжът пише с намерение.**"
         ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Varje sms ska lämna henne\nlite lättare.",
+          "**En pojke smsar för att fylla tystnaden.**\n**En man smsar med avsikt.**"
+        ]
       }
     },
     {
@@ -1150,6 +1200,11 @@
         "gras": "Последвай ме,",
         "milieu": " за да не пропуснеш",
         "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

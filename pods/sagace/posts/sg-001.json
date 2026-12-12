@@ -14,7 +14,13 @@
   "pt-BR": "Habilidade 10/10 para aprender antes dos 20 anos",
   "tr": "20 yaşından önce öğrenmen gereken 10/10 beceri",
   "ro": "Abilitate 10/10 de învățat înainte de 20 de ani",
-  "cs": "Dovednost 10/10, kterou se nauč před dvacítkou"
+  "cs": "Dovednost 10/10, kterou se nauč před dvacítkou",
+  "es": "Habilidades 10/10 que aprender antes de los 20",
+  "pl": "Umiejętności 10/10 do nauczenia się przed 20-tką",
+  "hu": "10/10 készségek, amiket 20 éves korod előtt tanulj meg",
+  "hr": "Vještine 10/10 koje trebaš naučiti prije 20.",
+  "bg": "Умения 10/10, които да научиш преди 20",
+  "nl": "10/10 vaardigheden om te leren voor je 20e"
  },
  "legendes": {
   "fr": "Compétence 10/10 à apprendre avant 20 ans #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -24,7 +30,13 @@
   "pt-BR": "Habilidade 10/10 para aprender antes dos 20 anos #aprendanotiktok #desenvolvimentopessoal #habilidades",
   "tr": "20 yaşından önce öğrenmen gereken 10/10 beceri #tiktoktaöğren #kişiselgelişim #beceriler",
   "ro": "Abilitate 10/10 de învățat înainte de 20 de ani #invatapetiktok #dezvoltarepersonala #abilitati",
-  "cs": "Dovednost 10/10, kterou se nauč před dvacítkou #učímesenatiktoku #osobnírozvoj #dovednosti"
+  "cs": "Dovednost 10/10, kterou se nauč před dvacítkou #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "es": "Habilidades 10/10 que aprender antes de los 20 #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10 do nauczenia się przed 20-tką undefined",
+  "hu": "10/10 készségek, amiket 20 éves korod előtt tanulj meg undefined",
+  "hr": "Vještine 10/10 koje trebaš naučiti prije 20. undefined",
+  "bg": "Умения 10/10, които да научиш преди 20 #учисвтикток #саморазвитие #умения",
+  "nl": "10/10 vaardigheden om te leren voor je 20e #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - rithu",
@@ -206,6 +218,138 @@
      },
      {
       "t": "DVACÍTKOU",
+      "cap": 169
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "QUE APRENDER",
+      "cap": 93
+     },
+     {
+      "t": "ANTES DE",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "LOS 20",
+      "cap": 169
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DO NAUCZENIA",
+      "cap": 93
+     },
+     {
+      "t": "PRZED",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20-TKĄ",
+      "cap": 169
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "AMIKET MEGTANULJ",
+      "cap": 93
+     },
+     {
+      "t": "20 ÉVES",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "KOROD ELŐTT",
+      "cap": 169
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ZA NAUČITI",
+      "cap": 93
+     },
+     {
+      "t": "PRIJE",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20.",
+      "cap": 169
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ЗА НАУЧАВАНЕ",
+      "cap": 93
+     },
+     {
+      "t": "ПРЕДИ",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20",
+      "cap": 169
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "OM TE LEREN",
+      "cap": 93
+     },
+     {
+      "t": "VOOR JE",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20E",
       "cap": 169
      }
     ]
@@ -396,6 +540,144 @@
     "sous": [
      "1 hodina na naučení"
     ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "GESTIONAR",
+       "couleur": "#d0a239"
+      }
+     ],
+     "TU DINERO"
+    ],
+    "video": {
+     "id": "zdc-q3WZdd8",
+     "titre": "¿Cómo Administrar mi Dinero?",
+     "chaine": "Andres Garza",
+     "vues": "170 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/cIr0soR9lJgvp54ZznA6CwRpN9Nd09_OiIMjaAI_F_--5qraoZp-W0aOPEKSdu_noRZD4cUgEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "ZARZĄDZAJ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "PIENIĘDZMI"
+    ],
+    "video": {
+     "id": "GTdAwMlJE3U",
+     "titre": "Jak naprawdę zarządzam pieniędzmi? Mój kompletny system finansowy krok po kroku",
+     "chaine": "Marcin Iwuć",
+     "vues": "236 tys. wyświetleń",
+     "date": "8 miesięcy temu",
+     "duree": "28:04",
+     "avatar": "https://yt3.ggpht.com/V_X6UN18NyRj4vNvL42SrCsKzK28yoAfTZjTxQo1yLavAiDY5UGq-ecffzq6CAeTMnmVCXMb_Zg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "KEZELD",
+       "couleur": "#d0a239"
+      }
+     ],
+     "A PÉNZED"
+    ],
+    "video": {
+     "id": "kmInwQ9zqfo",
+     "titre": "Kezeld a pénzed úgy, mint a felső 1%",
+     "chaine": "Reiner András",
+     "vues": "28 E megtekintés",
+     "date": "7 hónappal ezelőtt",
+     "duree": "12:52",
+     "avatar": "https://yt3.ggpht.com/os7kLS8kmpfU06jAH78Wcf5Xjzl7MSIFeGeyUo8-kv0CJiNUe9QUJwVhBbRfOOadngk6vYDE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "UPRAVLJAJ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "SVOJIM NOVCEM"
+    ],
+    "video": {
+     "id": "_Sq88bMY0ks",
+     "titre": "4 Savjeta za Upravljanje Novcem",
+     "chaine": "Lectio Brevis",
+     "vues": "77 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "11:20",
+     "avatar": "https://yt3.ggpht.com/LyNk_qZKypt5kbd7mhjJDhT1zXakm547T41_KWSiJRFNs3u88tPQXi1wq9LETYidUT7ggWnyyOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "УПРАВЛЯВАЙ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "ПАРИТЕ СИ"
+    ],
+    "video": {
+     "id": "07KksRLrhXY",
+     "titre": "Как да управляваш парите си – Първи стъпки към финансовата свобода",
+     "chaine": "Макс Баклаян",
+     "vues": "7,1 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/H_rivcRG6nixX4_-Z9CkK-QEFDaKyf_bQUly1QKposkxJzGX9rTaA0-k9brXF_dAdTTEsT2BCw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "BEHEER",
+       "couleur": "#d0a239"
+      }
+     ],
+     "JE GELD"
+    ],
+    "video": {
+     "id": "SOEPC_LoSj8",
+     "titre": "Financieel Expert: Dit Is Hoe Jij Controle Over Je Geld Krijgt | Maarten Visser",
+     "chaine": "Lotgenoten Podcast",
+     "vues": "13K weergaven",
+     "date": "1 jaar geleden",
+     "duree": "1:46:22",
+     "avatar": "https://yt3.ggpht.com/zVaollkL2W4_lxA2u1bmNUzwbTIZtLj_CZROuDneE-L7aZtOj-EVOnDJIj2_zdXDLilo8OHpEQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -583,6 +865,144 @@
     "sous": [
      "2 hodiny na naučení"
     ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "APRENDER",
+       "couleur": "#66696f"
+      }
+     ],
+     "A APRENDER"
+    ],
+    "video": {
+     "id": "AoJIj032urg",
+     "titre": "Aprende a Aprender: La Habilidad Más Poderosa que Puedes Desarrollar",
+     "chaine": "Pedro Buerbaum",
+     "vues": "322 K visualizaciones",
+     "date": "hace 1 mes",
+     "duree": "15:34",
+     "avatar": "https://yt3.ggpht.com/1HIt4aN0rvl9tckXDTWhSjsHN0CV6ZNQRKm4ZaTc1FVRbthX6GXkY_flfCjbXW-f2jLmHa753A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "NAUCZ SIĘ",
+       "couleur": "#66696f"
+      }
+     ],
+     "SIĘ UCZYĆ"
+    ],
+    "video": {
+     "id": "fwtJ6m6o7iE",
+     "titre": "Jak Naprawdę Się Uczyć (najprostszy poradnik jaki istnieje)",
+     "chaine": "Michał Drozda",
+     "vues": "68 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "15:32",
+     "avatar": "https://yt3.ggpht.com/38cLMAGV8Lc5MxGdl9QQSknVrybOBRRNsZ43ovPw2XHn-DGbNAtcvDvBwHzNSw8G5nizPk64=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "TANULD MEG",
+       "couleur": "#66696f"
+      }
+     ],
+     "HOGYAN TANULJ"
+    ],
+    "video": {
+     "id": "oDlkYukkMEE",
+     "titre": "Hogyan tanulj meg bármit 10x hatékonyabban?",
+     "chaine": "Tanulom Magam",
+     "vues": "17 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mk4-sIgdbmYJ9OxCU5-01xr8j-pdnrKsVK50fEZAft5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 óra a tanuláshoz"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "NAUČI",
+       "couleur": "#66696f"
+      }
+     ],
+     "KAKO UČITI"
+    ],
+    "video": {
+     "id": "beOGRjdfsdY",
+     "titre": "Infodrom: Kako se učinkovito učiti?",
+     "chaine": "TVInfodrom",
+     "vues": "124 tis. pregleda",
+     "date": "prije 13 godina",
+     "duree": "1:20",
+     "avatar": "https://yt3.ggpht.com/9GGXR9O9nX2Jb9Yl7WTWGL-Y-oAz_6Dd0XnfhGIxDyOcbQUjToBeBjsoPjVwN9tax6dNETPw8RE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata učenja"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "НАУЧИ СЕ",
+       "couleur": "#66696f"
+      }
+     ],
+     "ДА УЧИШ"
+    ],
+    "video": {
+     "id": "7z9VOZa6b2M",
+     "titre": "Как да учим ЕФЕКТИВНО?",
+     "chaine": "Школа по Математика и Физика",
+     "vues": "26 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "11:42",
+     "avatar": "https://yt3.ggpht.com/jLxV2TQphFZes4r8BTDctlMsSscGOQ8x4V3Tl9a87lEHq549g1eoh54rTu44OZ4U1Rbciwe0oQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 часа за учене"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "LEER",
+       "couleur": "#66696f"
+      }
+     ],
+     "HOE JE LEERT"
+    ],
+    "video": {
+     "id": "-4z3Al8Wa50",
+     "titre": "Tips om efficiënt te leren en studeren",
+     "chaine": "Aardrijkskunde Bijles",
+     "vues": "11K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "3:27",
+     "avatar": "https://yt3.ggpht.com/C253cOr8OJlPZviYTWTE3UjlF6ae921oWH2yBnfAW5QfrEA1RTr1lnxvwcpbYAfF4iFQD2OMC4U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 uur om te leren"
+    ]
    }
   },
   {
@@ -754,6 +1174,132 @@
     },
     "sous": [
      "5 min denně"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TENER",
+     [
+      {
+       "t": "CULTURA GENERAL",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MIEĆ",
+     [
+      {
+       "t": "WIEDZĘ OGÓLNĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LEGYEN",
+     [
+      {
+       "t": "ÁLTALÁNOS MŰVELTSÉGED",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IMATI",
+     [
+      {
+       "t": "OPĆU KULTURU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ИМАШ",
+     [
+      {
+       "t": "ОБЩА КУЛТУРА",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BREDE",
+     [
+      {
+       "t": "ALGEMENE KENNIS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lessen geschreven",
+      "door echte docenten."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -942,6 +1488,144 @@
     "sous": [
      "2–3 hodiny na naučení"
     ]
+   },
+   "es": {
+    "titre": [
+     "CÓMO",
+     [
+      {
+       "t": "NEGOCIAR",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RxXEBFf2w7w",
+     "titre": "Cómo NEGOCIAR de Manera que Siempre Acabes GANANDO ✔️",
+     "chaine": "Euge Oller",
+     "vues": "911 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "11:50",
+     "avatar": "https://yt3.ggpht.com/Rmh2fRiManK8F0s6cqa4oCUVCTtlRGRYuLDdTAjCmwlSnJfTxUzOOatpKYqhbRMvf4NXUDwl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "JAK",
+     [
+      {
+       "t": "NEGOCJOWAĆ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cA8e6bIxe68",
+     "titre": "🟢 JAK NEGOCJOWAĆ? NEGOCJACJE Techniki negocjacji, proces i podstawy negocjowania -wykład UW",
+     "chaine": "Akademia Negocjacji Nieruchomości i Biznesu",
+     "vues": "17 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "1:03:57",
+     "avatar": "https://yt3.ggpht.com/AKPh7HoKdC6EBTYfUVPVMqLfgW75ZuWm-RJXaJGZDx6R4XfMEbCQJ8sA9Y8GrzlSiJB8Gc4L=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "HOGYAN",
+     [
+      {
+       "t": "TÁRGYALJ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OlJpFfldRvg",
+     "titre": "Tárgyalj úgy, mintha az életed múlna rajta! - Chris Voss, Tahl Raz - VOIZ hangoskönyv",
+     "chaine": "Voiz",
+     "vues": "2,3 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "24:46",
+     "avatar": "https://yt3.ggpht.com/Jj3J2Nww8rNjUwhFe_6lEB29j5RMRY-7djs-1FkR6aWv1_EE3dkcX1-zfQcys_Zuu5j6HE-pJw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KAKO",
+     [
+      {
+       "t": "PREGOVARATI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zqxiqEJqWz0",
+     "titre": "Tajne policijskih PREGOVARAČA: Kako pregovarati u TEŠKIM situacijama? | Ivana Glavina Jelaš x Lider",
+     "chaine": "Lider",
+     "vues": "3,5 tis. pregleda",
+     "date": "prije 4 dana",
+     "duree": "38:25",
+     "avatar": "https://yt3.ggpht.com/G7EgGB2JZ_tGQ4BPq3-EGrppOs4LC8WP7khy_u9w9wQZJYdfNqeQrb1pGxY0b8qqWBIbk53Ksw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "КАК ДА",
+     [
+      {
+       "t": "ПРЕГОВАРЯШ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3Xa70GybZt4",
+     "titre": "Как да преговаряме по-добре и да продаваме на най-добрата цена",
+     "chaine": "Pecheli v Bulgaria (pechelivbg)",
+     "vues": "165 показвания",
+     "date": "преди 8 години",
+     "duree": "8:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKOJz4rH5m-dUB2jVNx9YiM_AOI7AdCgTn9NAHhzM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "HOE JE",
+     [
+      {
+       "t": "ONDERHANDELT",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QZQIes9D1CU",
+     "titre": "Keihard onderhandelen doe je zo!",
+     "chaine": "De Telegraaf",
+     "vues": "62K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "2:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGN6Mz4oJTIixS6jBe4PoEnQA2LjaJcQ8dKraQFJKHBFs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
    }
   },
   {
@@ -1129,6 +1813,144 @@
     "sous": [
      "trénink několik dní"
     ]
+   },
+   "es": {
+    "titre": [
+     "HABLAR EN",
+     [
+      {
+       "t": "PÚBLICO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cWvAtq4iwo0",
+     "titre": "¡CÓMO HABLAR EN PÚBLICO COMO UN PROFESIONAL!",
+     "chaine": "Paola Herrera",
+     "vues": "636 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "14:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNuN61UoIEvX65L6wttZ1i7xoIrtpbDKXpqCMeDK2zURc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varios días"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYSTĄPIENIA",
+     [
+      {
+       "t": "PUBLICZNE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2Hm3WS2IL8A",
+     "titre": "Jak dobrze zacząć przemówienie | Kammel Czanel #6",
+     "chaine": "Tomasz Kammel",
+     "vues": "275 tys. wyświetleń",
+     "date": "12 lat temu",
+     "duree": "9:38",
+     "avatar": "https://yt3.ggpht.com/yST9svcXhB3crm_MoCUUyxsTyhHFWPz294WLcWsOema4Zcc7gy9mQhVkB30RLQQ_vR1P6o9bBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Trening przez kilka dni"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "NYILVÁNOS",
+     [
+      {
+       "t": "BESZÉD",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "61e9HvgVbR4",
+     "titre": "Kommunikáció fejlesztés 4 spontán tippel | Nyilvános beszéd tréning",
+     "chaine": "Manhertz József",
+     "vues": "21 E megtekintés",
+     "date": "12 évvel ezelőtt",
+     "duree": "14:55",
+     "avatar": "https://yt3.ggpht.com/An87dMqK7Cm8bvaDDRvKH15a-IdNOoqW9cVIM3DFtYcYpt-hm8g_JJaY0Ft06h1u-DDr5Dd8gD4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több napos gyakorlás"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "JAVNI",
+     [
+      {
+       "t": "NASTUP",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H2YA9P4n83Q",
+     "titre": "Kako se pripremiti za javni nastup",
+     "chaine": "Boris Teodosijević",
+     "vues": "9,4 tis. pregleda",
+     "date": "prije 9 godina",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПУБЛИЧНО",
+     [
+      {
+       "t": "ГОВОРЕНЕ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JmOUfmEB2ws",
+     "titre": "Еп. 84: Публично Говорене - Въпрос На Техника Или На Увереност?",
+     "chaine": "УВЕРЕНОСТ НА 360° с Весела Мангейна",
+     "vues": "24 хил. показвания",
+     "date": "преди 11 дни",
+     "duree": "37:01",
+     "avatar": "https://yt3.ggpht.com/N27xtHKbMoSdOPpmG-LYlI6j0UQSvGnZvr4xFPfBC6vDho_KukzkQSMSswoapMhmTAvOItotOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "тренировка няколко дни"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "SPREKEN IN",
+     [
+      {
+       "t": "HET OPENBAAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jsj7OdRgJ9g",
+     "titre": "Presenteer zonder angst - 5 TIPS | Spreek.nl",
+     "chaine": "Pieter Frijters",
+     "vues": "4,2K weergaven",
+     "date": "2 jaar geleden",
+     "duree": "14:36",
+     "avatar": "https://yt3.ggpht.com/7oH8kGoO_jcfKSaW_FmVRNjPyDB1XpmDjOuO4KQDFJeuhjEd6I6dKebSB8NfTOLkTQ14rl2hyA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "oefenen over meerdere dagen"
+    ]
    }
   },
   {
@@ -1315,6 +2137,144 @@
     },
     "sous": [
      "30 min na naučení"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A COCINAR",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gnkLCnBizqo",
+     "titre": "Cómo Aprender a Cocinar",
+     "chaine": "avozmechef",
+     "vues": "377 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/uDghmD8mFAlG80D28XTBJaW_918iLwcI8KDD9qAXKFqQtcskAzJtHuhOf73VyX7ztucb8yESbA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ",
+     [
+      {
+       "t": "GOTOWAĆ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HRZfSwuS_GQ",
+     "titre": "Jak nauczyć się gotować?",
+     "chaine": "Nietypowy gość",
+     "vues": "12 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "12:42",
+     "avatar": "https://yt3.ggpht.com/MdcnuFev-hjtuskurxs36p7mhuJrb1BO4uBEa63mxbvI0UjPY8hPShTSV51OQeBaQ0kuz5Gc8Q0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     [
+      {
+       "t": "FŐZNI",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OUaULRdkQ-k",
+     "titre": "A főzés alapjai 1. rész | Tippek kezdő konyhához",
+     "chaine": "Segíts Magadon",
+     "vues": "1 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "38:41",
+     "avatar": "https://yt3.ggpht.com/I01ixJ0UJx2jUCwGWQUUIK8Ukl64GnJEAJ6Inl4qYfUQEnlNDhfwggQntunHnZSqOWqPRHmUIT0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     [
+      {
+       "t": "KUHATI",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7kKhtX1mk1A",
+     "titre": "Tomislav Špiček: 5 savjeta za kuhare početnike [100posto BUBBLE]",
+     "chaine": "100posto",
+     "vues": "58 tis. pregleda",
+     "date": "prije 9 godina",
+     "duree": "1:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mTWAY3upAw3ZxhkHrE77MBMfXHAiiJlnDeb7A9MSZhYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ",
+     [
+      {
+       "t": "ДА ГОТВИШ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9lCs7RDoLl4",
+     "titre": "Ориз със Зеленчуци | Бърза рецепта на тиган",
+     "chaine": "ГОТВЕНЕ ЗА НАЧИНАЕЩИ",
+     "vues": "84 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "5:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMhP_n-NxyxzzKi-YvT8VQLb7XgDbp0x2JN4EUWv2lyKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "KOKEN",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wLJ7orDYdh4",
+     "titre": "Leer verschillende snijtechnieken: julienne, brunoise en meer | Ramon Brugman by MOA",
+     "chaine": "MOA x Ramon Brugman",
+     "vues": "26K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "6:33",
+     "avatar": "https://yt3.ggpht.com/KqjUzqGQQ5Z0HdCdFGO60P-gzIo8MX2GsZTBPlney1uwFrgKKV6BgDNU8t0mmTceaDvHYIPZors=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
     ]
    }
   }

@@ -17,6 +17,23 @@ export interface PreuveApify {
   erreur?: string | null;
 }
 
+export interface OrigineVendredi {
+  poster_id: string;
+  type: "stop" | "fiche" | "kill_sans_paie";
+  motif: string | null;
+  quand: string | null;
+  par: string | null;
+}
+
+/** 11/12 (1089) : ce que le posteur a dit ou demandé et qui attend (ticket, absence, pause, WhatsApp, contestation). */
+export interface SignalVendredi {
+  poster_id: string;
+  type: "ticket" | "absence" | "pause" | "whatsapp" | "contestation";
+  source: string | null;
+  quand: string | null;
+  texte: string | null;
+}
+
 export interface LigneVendredi {
   id: string;
   lundi: string;
@@ -59,6 +76,9 @@ export interface LigneVendredi {
     max28?: number | null;
   };
   reponse: { texte: string; classe: string | null; cree_at: string } | null;
+  /** 11/12 (1088) : d'où vient l'arrêt, s'il ne vient pas du moteur : STOP du posteur, fiche, kill sans paie. */
+  origines?: OrigineVendredi[];
+  signaux?: SignalVendredi[];
   calcule_at: string;
   execution_statut: string | null;
   execution_detail: string | null;
@@ -74,13 +94,49 @@ export async function lireVendredi(lundi: string): Promise<LigneVendredi[]> {
     lignes.push(...((data ?? []) as LigneVendredi[]));
     if ((data ?? []).length < 500) break;
   }
-  return lignes;
+  // 11/12 (Max) : les inactifs (arrêtés à part par les inactifs automatiques) ne sont pas montrés ici.
+  const montrees = lignes.filter((l) => l.categorie !== "inactif");
+  const { data: orig, error: eOrig } = await supabase.rpc("vendredi_origines", { p_lundi: lundi });
+  if (eOrig) throw eOrig;
+  const parPosteur = new Map<string, OrigineVendredi[]>();
+  for (const o of (orig ?? []) as OrigineVendredi[]) parPosteur.set(o.poster_id, [...(parPosteur.get(o.poster_id) ?? []), o]);
+  const { data: sig, error: eSig } = await supabase.rpc("vendredi_signaux", { p_lundi: lundi });
+  if (eSig) throw eSig;
+  const signaux = new Map<string, SignalVendredi[]>();
+  for (const x of (sig ?? []) as SignalVendredi[]) signaux.set(x.poster_id, [...(signaux.get(x.poster_id) ?? []), x]);
+  // 11/12 (Max) : « quand je change le bouton, ça ne doit pas bouger mon écran » : l'ordre suit la proposition du moteur,
+  // jamais le choix de Max, pour qu'une carte reste à sa place quand il décide.
+  const rang: Record<DecisionVendredi, number> = { kill_np: 1, kill_pay: 2, recreate: 3, keep: 4 };
+  return montrees
+    .map((l) => ({ ...l, origines: parPosteur.get(l.poster_id) ?? [], signaux: signaux.get(l.poster_id) ?? [] }))
+    .sort((a, b) => (rang[a.decision_proposee] ?? 9) - (rang[b.decision_proposee] ?? 9)
+      || (a.handle ?? "").localeCompare(b.handle ?? "") || a.id.localeCompare(b.id));
 }
 
 /** null : revenir à la proposition du moteur. */
 export async function deciderVendredi(id: string, decision: DecisionVendredi | null, note: string | null = null): Promise<void> {
   const { error } = await supabase.rpc("vendredi_decider", { p_id: id, p_decision: decision, p_note: note });
   if (error) throw error;
+}
+
+export interface LabelSimple { id: string; nom: string }
+
+/** 11/12 (Max) : « garder mais changer le label » : les labels actuels du compte et ceux qui servent son application. */
+export async function labelsPossibles(compteId: string): Promise<{ actuels: LabelSimple[]; possibles: LabelSimple[] }> {
+  const { data, error } = await supabase.rpc("vendredi_labels_possibles", { p_compte: compteId });
+  if (error) throw error;
+  return data as { actuels: LabelSimple[]; possibles: LabelSimple[] };
+}
+
+/** Change le label du compte tout de suite (compte_deplacer : tracé, annulable) et note « Garder » sur la ligne. */
+export async function garderEtChangerLabel(l: LigneVendredi, de: LabelSimple | null, vers: LabelSimple): Promise<void> {
+  if (!l.compte_id) throw new Error("pas de compte");
+  const { error } = await supabase.rpc("compte_deplacer", {
+    p_compte: l.compte_id, p_de: de?.id ?? null, p_vers: vers.id, p_raison: "Décisions du vendredi : garder et changer le label",
+  });
+  if (error) throw error;
+  const note = `Label changé : ${de?.nom ?? "aucun"} → ${vers.nom}`;
+  await deciderVendredi(l.id, l.decision_proposee === "keep" ? null : "keep", note);
 }
 
 export function calculerVendredi(lundi: string) {

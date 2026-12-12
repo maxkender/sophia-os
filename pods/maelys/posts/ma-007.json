@@ -1,0 +1,542 @@
+{
+  "id": "ma-007",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+    "vues": 5738,
+    "publie_le": "2026-12-07",
+    "accroche": "ton corps te dit que t'es anxieuse et tu le sais même pas"
+  },
+  "titre": {
+    "fr": "ton corps te dit que t'es anxieuse et tu le sais même pas",
+    "en": "your body is telling you you're anxious and you don't even know it",
+    "hu": "a tested jelzi, hogy szorongsz, és te nem is tudod",
+    "sr": "tvoje telo ti govori da si anksiozna, a ti to ni ne znaš",
+    "it": "il tuo corpo ti dice che sei ansiosa e tu non lo sai nemmeno",
+    "pt-BR": "seu corpo tá te dizendo que você é ansiosa e você nem sabe",
+    "ro": "corpul tău îți spune că ești anxioasă și nici nu știi"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "forza <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "original sound - darkbouquets_",
+    "url": "https://www.tiktok.com/music/original-sound-darkbouquets_-7618797874633001736"
+  },
+  "notes": "Sa liste blanche du 07/12 (6 k vues), ses 10 slides refaites au pixel près : sa photo (une fille de dos à la fenêtre d'une voiture) recopiée sur la couverture, à gauche avec son sous-titre à droite comme la sienne, et sur la dernière slide ; ses textes gardés mot pour mot, « anxieuse » souligné dans le titre comme le sien. Sa slide 7 (« 6.les pensées angoissantes ») citait Delesta : elle devient la slide Artura, sa forme gardée (« moi … pour évacuer ces pensées … j'utilise l'app … ») ; « je les écris toutes, ça m'aide à les évacuer pour aller mieux », faux pour Artura et trop promettant, devient le témoignage « et ça a marché pour moi » ; le logo d'Artura à la place de son icône (150 px, même endroit).",
+  "images": {
+    "images/source/7716650148599794983/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 1
+    },
+    "images/source/7716650148599794983/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 2
+    },
+    "images/source/7716650148599794983/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 3
+    },
+    "images/source/7716650148599794983/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 4
+    },
+    "images/source/7716650148599794983/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 5
+    },
+    "images/source/7716650148599794983/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 6
+    },
+    "images/source/7716650148599794983/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 7
+    },
+    "images/source/7716650148599794983/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 8
+    },
+    "images/source/7716650148599794983/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 9
+    },
+    "images/source/7716650148599794983/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716650148599794983",
+      "slide": 10
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7716650148599794983/1.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            107,
+            580,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 10,
+          "x": 593
+        }
+      ],
+      "fr": {
+        "t": "ton corps te dit que\nt'es _anxieuse_ et tu le sais\nmême pas",
+        "s": "pour celles qui ont\nmal partout sans\nraison"
+      },
+      "en": {
+        "t": "your body is telling you\nyou're _anxious_ and you\ndon't even know it",
+        "s": "for the girls who\nhurt all over for\nno reason"
+      },
+      "hu": {
+        "t": "a tested jelzi, hogy\n_szorongsz_, és te\nnem is tudod",
+        "s": "azoknak, akiknek\nok nélkül fáj\nmindenük"
+      },
+      "sr": {
+        "t": "tvoje telo ti govori\nda si _anksiozna_, a ti\nto ni ne znaš",
+        "s": "za one kojima je\nsve bolno bez\nrazloga"
+      },
+      "it": {
+        "t": "il tuo corpo ti dice\nche sei _ansiosa_ e tu\nnon lo sai nemmeno",
+        "s": "per chi ha male\ndappertutto senza\nmotivo"
+      },
+      "pt-BR": {
+        "t": "seu corpo tá te dizendo\nque você é _ansiosa_ e\nvocê nem sabe",
+        "s": "pra quem sente dor\nno corpo todo sem\nmotivo"
+      },
+      "ro": {
+        "t": "corpul tău îți spune\ncă ești _anxioasă_ și\nnici nu știi",
+        "s": "pentru cele care au\ndureri peste tot\nfără motiv"
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.avoir trop chaud ou trop froid",
+        "c": "un coup t'as froid, un coup t'as chaud, _sans comprendre pourquoi_."
+      },
+      "en": {
+        "t": "1.feeling too hot or too cold",
+        "c": "one minute you're cold, the next you're hot, _without knowing why_."
+      },
+      "hu": {
+        "t": "1.túl meleg vagy túl hideg",
+        "c": "hol fázol, hol meleged van, _és nem érted, miért_."
+      },
+      "sr": {
+        "t": "1.biti ti prevruće ili prehladno",
+        "c": "čas ti je hladno, čas ti je vruće, _a ne_\n_razumeš zašto_."
+      },
+      "it": {
+        "t": "1.avere troppo caldo o troppo freddo",
+        "c": "un attimo hai freddo, un attimo hai caldo, _senza capire perché_."
+      },
+      "pt-BR": {
+        "t": "1.sentir calor ou frio demais",
+        "c": "uma hora você sente frio, outra hora calor, _sem entender por quê_."
+      },
+      "ro": {
+        "t": "1.să-ți fie prea cald sau\nprea frig",
+        "c": "ba ți-e frig, ba ți-e cald, _fără să înțelegi de ce_."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.le cœur qui s'emballe",
+        "c": "t'es posée sur ton lit et ton cœur bat _comme si t'avais couru_."
+      },
+      "en": {
+        "t": "2.a racing heart",
+        "c": "you're lying on your bed and your heart is beating _like you just ran_."
+      },
+      "hu": {
+        "t": "2.a hevesen dobogó szív",
+        "c": "az ágyadon fekszel, és úgy ver a szíved, _mintha futottál volna_."
+      },
+      "sr": {
+        "t": "2.srce koje ubrzano lupa",
+        "c": "ležiš na krevetu, a srce ti lupa _kao da si trčala_."
+      },
+      "it": {
+        "t": "2.il cuore che accelera",
+        "c": "sei tranquilla sul letto e il tuo cuore batte _come se avessi corso_."
+      },
+      "pt-BR": {
+        "t": "2.o coração disparado",
+        "c": "você tá deitada na cama e seu coração bate _como se tivesse corrido_."
+      },
+      "ro": {
+        "t": "2.inima care o ia razna",
+        "c": "stai liniștită în pat și inima îți bate _de parcă ai_\n_fi alergat_."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.une boule au ventre ou dans la gorge",
+        "c": "ce truc qui reste coincé _et qui part pas_, même quand tout va bien."
+      },
+      "en": {
+        "t": "3.a knot in your stomach or your throat",
+        "c": "that thing that stays stuck _and won't go away_, even when everything's fine."
+      },
+      "hu": {
+        "t": "3.gombóc a gyomrodban vagy a torkodban",
+        "c": "az a valami, ami ott ragad, _és nem múlik el_, még akkor sem, ha minden rendben van."
+      },
+      "sr": {
+        "t": "3.knedla u stomaku ili u grlu",
+        "c": "ono nešto što ostane zaglavljeno _i ne prolazi_, čak i kad je sve u redu."
+      },
+      "it": {
+        "t": "3.un nodo allo stomaco o\nin gola",
+        "c": "quella cosa che resta bloccata _e non va via_, anche quando va tutto bene."
+      },
+      "pt-BR": {
+        "t": "3.um nó no estômago ou\nna garganta",
+        "c": "aquela coisa que fica presa _e não vai embora_, mesmo quando tá tudo bem."
+      },
+      "ro": {
+        "t": "3.un nod în stomac sau\nîn gât",
+        "c": "chestia aia care rămâne blocată _și nu mai pleacă_, chiar și când totul e bine."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.les épaules et la nuque tendues",
+        "c": "regarde tes épaules là maintenant. _elles sont collées à tes oreilles_, non ?"
+      },
+      "en": {
+        "t": "4.tense shoulders and neck",
+        "c": "look at your shoulders right now. _they're glued to your ears_, right?"
+      },
+      "hu": {
+        "t": "4.a feszült váll és tarkó",
+        "c": "nézd meg most a vállad. _a füledig fel van_\n_húzva_, ugye?"
+      },
+      "sr": {
+        "t": "4.zategnuta ramena i vrat",
+        "c": "pogledaj sad svoja ramena. _zalepljena su za uši_, zar ne?"
+      },
+      "it": {
+        "t": "4.le spalle e la nuca tese",
+        "c": "guarda le tue spalle adesso. _sono incollate alle orecchie_, vero?"
+      },
+      "pt-BR": {
+        "t": "4.os ombros e a\nnuca tensos",
+        "c": "olha seus ombros agora. _estão colados nas orelhas_, né?"
+      },
+      "ro": {
+        "t": "4.umerii și ceafa încordate",
+        "c": "uită-te acum la umerii tăi. _sunt lipiți de_\n_urechi_, nu?"
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/6.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "5.la poitrine qui se serre",
+        "c": "t'arrives plus à prendre une vraie respiration, _ça bloque à moitié_."
+      },
+      "en": {
+        "t": "5.a tight chest",
+        "c": "you can't take a real breath anymore, _it gets stuck halfway_."
+      },
+      "hu": {
+        "t": "5.a szorító mellkas",
+        "c": "nem tudsz igazán mélyet lélegezni,\n_félúton elakad_."
+      },
+      "sr": {
+        "t": "5.stezanje u grudima",
+        "c": "ne možeš više da udahneš kako treba, _zastane na pola_."
+      },
+      "it": {
+        "t": "5.il petto che si stringe",
+        "c": "non riesci più a fare un vero respiro, _si blocca_\n_a metà_."
+      },
+      "pt-BR": {
+        "t": "5.o peito apertado",
+        "c": "você não consegue mais respirar fundo, _trava_\n_no meio_."
+      },
+      "ro": {
+        "t": "5.pieptul care se strânge",
+        "c": "nu mai reușești să tragi aer cum trebuie, _se blochează la jumătate_."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/7.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "6.les pensées angoissantes",
+        "c": "c'est souvent elles qui mettent ton corps en mode anxiété.\n\nmoi, pour évacuer ces pensées, j'utilise l'app Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "6.anxious thoughts",
+        "c": "they're often what puts your body into\nanxiety mode.\n\nme, to let those thoughts out, i use the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "6.a szorongató gondolatok",
+        "c": "gyakran épp ezek kapcsolják szorongó üzemmódba a tested.\n\nén, hogy kiadjam magamból ezeket a gondolatokat, az Artura appot használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "6.uznemirujuće misli",
+        "c": "često baš one prebace tvoje telo u\nrežim anksioznosti.\n\nja, da bih izbacila te misli, koristim aplikaciju Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene\nje upalilo."
+      },
+      "it": {
+        "t": "6.i pensieri angoscianti",
+        "c": "spesso sono loro a mettere il tuo corpo in modalità ansia.\n\nio, per sfogare quei pensieri, uso l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "6.os pensamentos ansiosos",
+        "c": "muitas vezes são eles que colocam seu corpo no modo ansiedade.\n\neu, pra botar esses pensamentos pra fora, uso o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "6.gândurile neliniștitoare",
+        "c": "de multe ori ele îți pun corpul în modul anxietate.\n\neu, ca să scot gândurile astea din mine, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.la mâchoire crispée",
+        "c": "tu serres les dents toute la journée _sans t'en rendre compte_, et le soir t'as mal à la tête."
+      },
+      "en": {
+        "t": "7.a clenched jaw",
+        "c": "you clench your teeth all day _without realizing it_, and at night your head hurts."
+      },
+      "hu": {
+        "t": "7.összeszorított állkapocs",
+        "c": "egész nap összeszorítod a fogad, _észre sem veszed_, és este fáj a fejed."
+      },
+      "sr": {
+        "t": "7.stegnuta vilica",
+        "c": "ceo dan stiskaš zube _a da to ne primećuješ_, i uveče te boli glava."
+      },
+      "it": {
+        "t": "7.la mascella contratta",
+        "c": "stringi i denti tutto il giorno _senza rendertene conto_, e la sera hai mal di testa."
+      },
+      "pt-BR": {
+        "t": "7.a mandíbula travada",
+        "c": "você aperta os dentes o dia todo _sem perceber_, e à noite sua cabeça dói."
+      },
+      "ro": {
+        "t": "7.maxilarul încleștat",
+        "c": "strângi din dinți toată ziua _fără să-ți dai seama_, și seara te doare capul."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/9.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "8.des maux de ventre",
+        "c": "ton ventre se tord _avant chaque truc important_, et parfois même sans raison."
+      },
+      "en": {
+        "t": "8.stomachaches",
+        "c": "your stomach twists _before every important thing_, and sometimes for no reason at all."
+      },
+      "hu": {
+        "t": "8.a hasfájás",
+        "c": "összeszorul a gyomrod _minden fontos dolog előtt_, és néha ok nélkül is."
+      },
+      "sr": {
+        "t": "8.bolovi u stomaku",
+        "c": "stomak ti se grči _pred svaku važnu stvar_, a ponekad i bez razloga."
+      },
+      "it": {
+        "t": "8.il mal di pancia",
+        "c": "la pancia ti si torce _prima di ogni cosa importante_, e a volte anche senza motivo."
+      },
+      "pt-BR": {
+        "t": "8.dores de barriga",
+        "c": "sua barriga se revira _antes de cada coisa importante_, e às vezes até sem motivo."
+      },
+      "ro": {
+        "t": "8.durerile de burtă",
+        "c": "burta ți se strânge _înainte de fiecare lucru important_, și uneori chiar fără motiv."
+      }
+    },
+    {
+      "image": "images/source/7716650148599794983/10.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre pour relire\net abonne-toi <3"
+      },
+      "en": {
+        "c": "save this to read again\nand follow <3"
+      },
+      "hu": {
+        "c": "mentsd el, hogy újraolvasd,\nés kövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj da pročitaš opet\ni zaprati <3"
+      },
+      "it": {
+        "c": "salvalo per rileggerlo\ne seguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pra ler de novo\ne me segue <3"
+      },
+      "ro": {
+        "c": "salvează ca să recitești\nși dă follow <3"
+      }
+    }
+  ]
+}

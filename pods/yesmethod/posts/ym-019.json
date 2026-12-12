@@ -1,0 +1,598 @@
+{
+ "id": "ym-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+  "vues": 42700,
+  "publie_le": "2026-10-28",
+  "accroche": "This cookie has more calories than"
+ },
+ "titre": {
+  "en": "This cookie has more calories than a burger",
+  "hu": "Ebben a sütiben több kalória van, mint egy hamburgerben",
+  "sr": "Ovaj kolačić ima više kalorija od burgera",
+  "it": "Questo biscotto ha più calorie di un burger",
+  "ro": "Acest biscuit are mai multe calorii decât un burger",
+  "pt-BR": "Este cookie tem mais calorias que um hambúrguer",
+  "tr": "Bu kurabiyenin kalorisi bir hamburgerden fazla"
+ },
+ "legendes": {
+  "en": "small treats add up 🍪\n\n#caloriedeficit #weightloss #calories #weightlosstips #healthyhabits",
+  "hu": "a kis nasik is összeadódnak 🍪\n\n#kaloriadeficit #fogyas #kaloria #fogyastippek #egeszsegesszokasok",
+  "sr": "male poslastice se sabiraju 🍪\n\n#kalorijskideficit #mrsavljenje #kalorije #saveti #zdravenavike",
+  "it": "anche i piccoli sfizi si sommano 🍪\n\n#deficitcalorico #dimagrire #calorie #consigli #abitudinisane",
+  "ro": "și micile răsfățuri se adună 🍪\n\n#deficitcaloric #slabire #calorii #sfaturi #obiceiurisanatoase",
+  "pt-BR": "os mimos pequenos somam 🍪\n\n#deficitcalorico #emagrecimento #calorias #dicas #habitossaudaveis",
+  "tr": "küçük ödüller birikir 🍪\n\n#kaloriaçığı #zayıflama #kalori #ipuçları #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7684719903756045069"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « This cookie has more calories than… » (42,7 k, 28/10/2026), ses 7 slides sur fond rose. Remake SANS IA : ses photos gardées, le paquet du cookie (enseigne) flouté, sa signature « The Yes Method » effacée, ses textes effacés (`encre`) et réécrits en League Spartan, sans aucun nom de marque ni d’enseigne (« This burger », « This sausage + bean bake », « This café toastie », « This sub sandwich » ; sa « Yes Method dinner » devient « This home-cooked dinner »), ses calories gardées. Ajoutée en 7e (avant sa dernière) : la slide Calyra sur une de ses slides au même rose (images/source/7588124463682604310/3.jpg).",
+ "images": {
+  "images/source/7701793833209679126/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 1
+  },
+  "images/source/7701793833209679126/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 2
+  },
+  "images/source/7701793833209679126/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 3
+  },
+  "images/source/7701793833209679126/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 4
+  },
+  "images/source/7701793833209679126/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 5
+  },
+  "images/source/7701793833209679126/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 6
+  },
+  "images/source/7701793833209679126/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701793833209679126",
+   "slide": 7
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701793833209679126/1.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      130,
+      515,
+      820,
+      650
+     ]
+    },
+    {
+     "id": "s",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      330,
+      1238,
+      460,
+      70
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      60,
+      95,
+      960,
+      230
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      95,
+      1048,
+      230
+     ],
+     "taille": 106,
+     "pas": 1.19,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "t": "This cookie has\nmore calories than"
+   },
+   "hu": {
+    "t": "Ez a süti kalóriásabb, mint"
+   },
+   "sr": {
+    "t": "Ovaj kolačić ima više kalorija od"
+   },
+   "it": {
+    "t": "Questo biscotto ha più calorie di"
+   },
+   "ro": {
+    "t": "Acest biscuit e mai caloric decât"
+   },
+   "pt-BR": {
+    "t": "Este cookie tem mais calorias que"
+   },
+   "tr": {
+    "t": "Bu kurabiye şundan\ndaha kalorili:"
+   }
+  },
+  {
+   "image": "images/source/7701793833209679126/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      20,
+      70,
+      1040,
+      120
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      70,
+      1048,
+      120
+     ],
+     "taille": 101,
+     "pas": 1.2,
+     "largeur": 1040,
+     "aligne": "gauche",
+     "retrait": 16
+    }
+   ],
+   "en": {
+    "t": "This burger"
+   },
+   "hu": {
+    "t": "Ez a hamburger"
+   },
+   "sr": {
+    "t": "Ovaj burger"
+   },
+   "it": {
+    "t": "Questo burger"
+   },
+   "ro": {
+    "t": "Acest burger"
+   },
+   "pt-BR": {
+    "t": "Este hambúrguer"
+   },
+   "tr": {
+    "t": "Bu hamburger"
+   }
+  },
+  {
+   "image": "images/source/7701793833209679126/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      20,
+      70,
+      1040,
+      235
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      70,
+      1048,
+      235
+     ],
+     "taille": 101,
+     "pas": 1.2,
+     "largeur": 1040,
+     "aligne": "gauche",
+     "retrait": 16
+    }
+   ],
+   "en": {
+    "t": "This sausage +\nbean bake"
+   },
+   "hu": {
+    "t": "Ez a kolbászos-babos leveles tészta"
+   },
+   "sr": {
+    "t": "Ovo pecivo sa kobasicom i pasuljem"
+   },
+   "it": {
+    "t": "Questa sfoglia salsiccia e fagioli"
+   },
+   "ro": {
+    "t": "Acest foietaj cu cârnați și fasole"
+   },
+   "pt-BR": {
+    "t": "Este folhado de linguiça e feijão"
+   },
+   "tr": {
+    "t": "Bu sosisli fasulyeli milföy"
+   }
+  },
+  {
+   "image": "images/source/7701793833209679126/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      20,
+      70,
+      1040,
+      235
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      70,
+      1048,
+      235
+     ],
+     "taille": 101,
+     "pas": 1.2,
+     "largeur": 1040,
+     "aligne": "gauche",
+     "retrait": 16
+    }
+   ],
+   "en": {
+    "t": "This home-cooked\ndinner"
+   },
+   "hu": {
+    "t": "Ez a házi vacsora"
+   },
+   "sr": {
+    "t": "Ova domaća večera"
+   },
+   "it": {
+    "t": "Questa cena fatta in casa"
+   },
+   "ro": {
+    "t": "Această cină gătită acasă"
+   },
+   "pt-BR": {
+    "t": "Este jantar caseiro"
+   },
+   "tr": {
+    "t": "Bu ev yapımı akşam yemeği"
+   }
+  },
+  {
+   "image": "images/source/7701793833209679126/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      20,
+      70,
+      1040,
+      235
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      70,
+      1048,
+      235
+     ],
+     "taille": 101,
+     "pas": 1.2,
+     "largeur": 1040,
+     "aligne": "gauche",
+     "retrait": 16
+    }
+   ],
+   "en": {
+    "t": "This café\ntoastie"
+   },
+   "hu": {
+    "t": "Ez a kávézós melegszendvics"
+   },
+   "sr": {
+    "t": "Ovaj tost iz kafića"
+   },
+   "it": {
+    "t": "Questo toast del bar"
+   },
+   "ro": {
+    "t": "Acest toast de la cafenea"
+   },
+   "pt-BR": {
+    "t": "Este misto-quente de cafeteria"
+   },
+   "tr": {
+    "t": "Bu kafe tostu"
+   }
+  },
+  {
+   "image": "images/source/7701793833209679126/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      20,
+      70,
+      1040,
+      235
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      70,
+      1048,
+      235
+     ],
+     "taille": 101,
+     "pas": 1.2,
+     "largeur": 1040,
+     "aligne": "gauche",
+     "retrait": 16
+    }
+   ],
+   "en": {
+    "t": "This sub\nsandwich"
+   },
+   "hu": {
+    "t": "Ez a bagettszendvics"
+   },
+   "sr": {
+    "t": "Ovaj sendvič u baguetu"
+   },
+   "it": {
+    "t": "Questo panino lungo"
+   },
+   "ro": {
+    "t": "Acest sandviș lung"
+   },
+   "pt-BR": {
+    "t": "Este sanduíche de baguete"
+   },
+   "tr": {
+    "t": "Bu baget sandviç"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 96,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "So I check what’s\non my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Ezért megnézem, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Zato proveravam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Per questo controllo cosa c’è nel mio piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa că verific ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Por isso eu confiro o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Bu yüzden tabağımda ne olduğuna bakıyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701793833209679126/7.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      270,
+      700,
+      700,
+      590
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "encre": true,
+     "box": [
+      20,
+      70,
+      1040,
+      586
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "box": [
+      16,
+      70,
+      1048,
+      586
+     ],
+     "taille": 102,
+     "pas": 1.2,
+     "largeur": 1040,
+     "aligne": "gauche",
+     "retrait": 16
+    }
+   ],
+   "en": {
+    "t": "It might seem like a\nsmall treat, but the\ncalories can add up\nfaster than you\nthink."
+   },
+   "hu": {
+    "t": "Lehet, hogy csak egy kis nasinak tűnik, de a kalóriák gyorsabban összeadódnak, mint gondolnád."
+   },
+   "sr": {
+    "t": "Možda deluje kao mala poslastica, ali kalorije se sabiraju brže nego što misliš."
+   },
+   "it": {
+    "t": "Può sembrare un piccolo sfizio, ma le calorie si sommano più in fretta di quanto pensi."
+   },
+   "ro": {
+    "t": "Poate părea o mică răsfățare, dar caloriile se adună mai repede decât crezi."
+   },
+   "pt-BR": {
+    "t": "Pode parecer um mimo pequeno, mas as calorias somam mais rápido do que você pensa."
+   },
+   "tr": {
+    "t": "Küçük bir ödül gibi görünebilir ama kaloriler sandığından hızlı birikir."
+   }
+  }
+ ]
+}

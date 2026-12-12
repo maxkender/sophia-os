@@ -1,0 +1,193 @@
+{
+ "id": "fa-132",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7698370507632135457",
+  "vues": 33600
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In 5 Minutes"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In 5 Minutes #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "FERRARI F40",
+  "url": "https://www.tiktok.com/music/ferrari-f40-7382234461356689424"
+ },
+ "notes": "cta A, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills You Can Learn In 5 Minutes », 33,6 k vues, 19/10 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN LEARN",
+     [
+      {
+       "t": "IN 5 MINUTES",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "CALM DOWN IN 60 SECONDS",
+       "couleur": "#2a8a8a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bF_1ZiFta-E",
+     "titre": "Square Breathing Visual",
+     "chaine": "UAB Student Affairs",
+     "vues": "1.3M views",
+     "date": "5 years ago",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/csjyU4UFVhm3LxTdrw3lrjvGPvwdR9MLjOq-OLK-DCGimfPSzlkWActdz64YwoZl9CcRHb06mQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. Breathe in for four counts."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "TAKE BETTER NOTES",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lsR-10piMp4",
+     "titre": "Cornell Notes Method of Taking Notes",
+     "chaine": "Sacramento City College Website Media",
+     "vues": "477K views",
+     "date": "10 years ago",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbCaYt7GGnMUsIfETUG3Fm2BKkGsURbPt91EllhfzdFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 minutes. Leave a column for questions."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN ONE NEW THING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "FIX YOUR POSTURE",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dKGNByRN2XE",
+     "titre": "Fix Your Posture In Just 5 Minutes!",
+     "chaine": "Calisthenicmovement",
+     "vues": "4.2M views",
+     "date": "7 years ago",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/K7DNFIcoXfvlRhryRDi3tVBRCQFfW-XeY5zoHWriD3LWsEcDIS_o5k3OOr4TMLNbtxCajP8ufP4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Pull your shoulders back and down."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "STOP PROCRASTINATING",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XT5O_7u3-VU",
+     "titre": "The 2 Minute Rule Will Quickly Change Your Life – James Clear",
+     "chaine": "FightMediocrity",
+     "vues": "772K views",
+     "date": "5 years ago",
+     "duree": "2:15",
+     "avatar": "https://yt3.ggpht.com/DNXNpmZct0NPVnsF04Kh0-6bJ0jNYfhq3Hu_RaK_kAZahgcMLiALKEqHYQrG6SAzxqEqiwLM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 minutes. Start anything that takes two minutes."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "PLAN YOUR DAY",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4ysyybi4068",
+     "titre": "Tips to Structure Your Day | Brian Tracy",
+     "chaine": "Brian Tracy",
+     "vues": "2.1M views",
+     "date": "12 years ago",
+     "duree": "3:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_maH-q7uyydEVwAb4JtJjL5sKFdNqgRd8sixjdo9nu7LW0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Pick one big task for tomorrow."
+    ]
+   }
+  }
+ ]
+}

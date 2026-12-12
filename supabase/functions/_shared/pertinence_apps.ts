@@ -498,17 +498,19 @@ export async function consignePertinence(
 }
 
 /**
- * 10/12 (Max) : un post à fin cochée (1078) perd sa slide de fin (`remplacer`) ou
- * reçoit une slide de l'application en plus (`ajouter`). L'appli concurrente
+ * 10/12 (Max) : un post à fin cochée (1078) perd sa slide de fin (`remplacer`), sa
+ * slide pub (`remplacer_pub`, 1084) ou reçoit une slide de l'application en plus (`ajouter`). L'appli concurrente
  * que le post d'origine promeut (dans sa légende, dans la slide de fin retirée)
  * ne doit donc pas faire chuter la note : le juge ne voit que l'accroche et la
  * légende, et rejetait ces posts (« promotion d'une application concurrente »).
  * Vide pour tout autre choix (`rien`, `ecarter`, nul) : le prompt reste tel quel.
  */
 export function blocFinAppPertinence(choix: string | null | undefined, nomApplication: string): string {
-  if (choix !== "remplacer" && choix !== "ajouter") return "";
+  if (choix !== "remplacer" && choix !== "remplacer_pub" && choix !== "ajouter") return "";
   const geste = choix === "remplacer"
     ? `sa dernière slide (souvent la pub d'une autre appli) est retirée et remplacée par une slide ${nomApplication}`
+    : choix === "remplacer_pub"
+    ? `la slide qui fait la pub d'une autre appli est remplacée par une slide ${nomApplication}`
     : `une slide ${nomApplication} est ajoutée à la fin`;
   return `
 

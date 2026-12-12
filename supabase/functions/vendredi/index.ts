@@ -18,7 +18,9 @@ import {
   historique,
   LIEN_PAGE,
   lireSeuils,
+  partVentreMou,
   lundiDe,
+  postsDansSemaine,
   type PreuveApify,
   preuveDepuisApify,
   TEXTE_POPUP_ZERO,
@@ -116,7 +118,9 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   const entrees = lu.entrees;
   bilan.comptes = entrees.length;
   const { data: sReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_seuils").maybeSingle();
-  const seuils = lireSeuils(sReg?.valeur);
+  const seuilsLus = lireSeuils(sReg?.valeur);
+  // 11/12 (Max) : « pas sûr » = les 35 % les plus faibles des comptes qui postent (hors inactifs), recalculé ici.
+  const seuils = { ...seuilsLus, ventre_mou_part: partVentreMou(entrees, seuilsLus) };
   // 08/12 (Max) : la règle de rentabilité (1010) ; sans réglage, elle ne s'applique pas.
   const { data: rReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_rentabilite").maybeSingle();
   const rentabilite = lireRentabilite(rReg?.valeur);
@@ -401,6 +405,53 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
   return bilan;
 }
 
+/**
+ * 11/12 (Max) : « au moins 6 posts avec liens ; sinon tu vérifies sur le TikTok et tu ne paies pas ».
+ * Le lundi matin, avant la paie : relève le TikTok des comptes sous le minimum de liens de la semaine
+ * finie (lundi → dimanche) et l'écrit dans paie_verif_tiktok, que lit paie_calculer_v3.
+ */
+async function verifierPaie(supabase: Supabase, lundi: string, budgetMs: number) {
+  const debut = Date.now();
+  const finSemaine = new Date(Date.parse(`${lundi}T12:00:00Z`) + 7 * 86_400_000).toISOString().slice(0, 10);
+  if (maintenantParis().jour < finSemaine) return { ok: false, error: `semaine du ${lundi} pas finie : relevé refusé` };
+  const { data, error } = await supabase.rpc("paie_tiktok_a_verifier", { p_lundi: lundi });
+  if (error) throw error;
+  const file = (data ?? []) as { compte_id: string; handle: string | null; attendus: number; faits: number; seuil: number }[];
+  const bilan = { lundi, a_verifier: file.length, releves: 0, echecs: 0, sous_minimum: 0, restants: 0, erreurs: [] as string[] };
+  let i = 0;
+  const travailleur = async () => {
+    while (i < file.length && Date.now() - debut < budgetMs) {
+      const c = file[i++]!;
+      let r: PreuveApify;
+      if (!c.handle) r = preuveDepuisApify({ ok: false, erreur: "pas de @ TikTok" }, lundi, new Date());
+      else {
+        try {
+          const posts = await avecTimeout(listerPostsProfil(c.handle.replace(/^@+/, ""), 10), 90_000);
+          const temps = posts.map((p) => p.createTime);
+          r = preuveDepuisApify({ ok: true, createTimes: temps }, lundi, new Date());
+          if (r.statut !== "echec") {
+            const n = postsDansSemaine(temps, lundi, 7);
+            r = { ...r, posts_semaine: n, statut: n > 0 ? "poste" : "rien" };
+          }
+        } catch (e) {
+          r = preuveDepuisApify({ ok: false, erreur: messageErreur(e).slice(0, 200) }, lundi, new Date());
+        }
+      }
+      bilan.releves++;
+      if (r.statut === "echec") bilan.echecs++;
+      else if (Math.max(c.faits, r.posts_semaine) < c.seuil) bilan.sous_minimum++;
+      const { error: e2 } = await supabase.from("paie_verif_tiktok").upsert({
+        lundi, compte_id: c.compte_id, handle: c.handle, statut: r.statut, posts_semaine: r.posts_semaine,
+        posts_lus: r.posts_lus, dernier_post: r.dernier_post, erreur: r.erreur ?? null, verifie_at: r.verifie_at,
+      }, { onConflict: "lundi,compte_id" });
+      if (e2) bilan.erreurs.push(`${c.handle ?? c.compte_id} : ${e2.message}`);
+    }
+  };
+  await Promise.all(Array.from({ length: APIFY_EN_PARALLELE }, travailleur));
+  bilan.restants = Math.max(0, file.length - i);
+  return { ok: true, ...bilan };
+}
+
 Deno.serve(async (request) => {
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders });
   try {
@@ -424,6 +475,13 @@ Deno.serve(async (request) => {
       }
       case "resume":
         return json(await resume(supabase, lundi));
+      case "verifier_paie": {
+        // Par défaut : la semaine finie (le lundi d'avant).
+        const semaine = /^\d{4}-\d{2}-\d{2}$/.test(String(body.lundi ?? ""))
+          ? String(body.lundi)
+          : lundiDe(new Date(Date.parse(`${p.jour}T12:00:00Z`) - 7 * 86_400_000).toISOString().slice(0, 10));
+        return json(await verifierPaie(supabase, semaine, BUDGET_APIFY_MS));
+      }
       case "executer": {
         const simuler = Boolean(body.simuler);
         if (cron && !simuler) {

@@ -31,7 +31,17 @@
     "pt-BR": "Como fazer ela sentir sua falta.",
     "es": "Cómo hacer que te eche de menos.",
     "sr": "Kako da joj nedostaješ.",
-    "sk": "Ako jej začať chýbať."
+    "sk": "Ako jej začať chýbať.",
+    "de": "So lässt du sie dich vermissen.",
+    "cs": "Jak zařídit, aby se jí po tobě stýskalo.",
+    "lv": "Kā panākt, lai viņai tevis trūkst.",
+    "pl": "Jak sprawić, by za tobą tęskniła.",
+    "hr": "Kako napraviti da joj nedostaješ.",
+    "lt": "Kaip padaryti, kad jai tavęs pasigestų.",
+    "fr": "Comment faire que tu lui manques.",
+    "fi": "Näin saat hänet kaipaamaan sinua.",
+    "bg": "Как да накараш да ѝ липсваш.",
+    "sv": "Så får du henne att sakna dig."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #attraction ",
@@ -42,7 +52,17 @@
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
-    "sk": "#vztahy #radyprechlapov #randenie "
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -73,6 +93,36 @@
       },
       "sk": {
         "titre": "AKO JEJ\nZAČAŤ CHÝBAŤ."
+      },
+      "de": {
+        "titre": "SO LÄSST DU\nSIE DICH\nVERMISSEN."
+      },
+      "cs": {
+        "titre": "JAK ZAŘÍDIT,\nABY SE JÍ\nPO TOBĚ STÝSKALO."
+      },
+      "lv": {
+        "titre": "KĀ PANĀKT,\nLAI VIŅAI\nTEVIS TRŪKST."
+      },
+      "pl": {
+        "titre": "JAK SPRAWIĆ,\nBY ZA TOBĄ\nTĘSKNIŁA."
+      },
+      "hr": {
+        "titre": "KAKO NAPRAVITI\nDA JOJ\nNEDOSTAJEŠ."
+      },
+      "lt": {
+        "titre": "KAIP PADARYTI,\nKAD JAI TAVĘS\nPASIGESTŲ."
+      },
+      "fr": {
+        "titre": "COMMENT FAIRE\nQUE TU\nLUI MANQUES."
+      },
+      "fi": {
+        "titre": "NÄIN SAAT HÄNET\nKAIPAAMAAN\nSINUA."
+      },
+      "bg": {
+        "titre": "КАК ДА НАКАРАШ\nДА ТИ ЛИПСВА."
+      },
+      "sv": {
+        "titre": "SÅ FÅR DU HENNE\nATT SAKNA DIG."
       }
     },
     {
@@ -139,6 +189,76 @@
           "Odpovedať vždy do desiatich sekúnd hovorí, že nemáš nič iné na práci.",
           "Ži svoj deň. Odpíš, keď môžeš."
         ]
+      },
+      "de": {
+        "titre": "Sei nicht immer erreichbar.",
+        "paragraphes": [
+          "Jedes Mal in zehn Sekunden zu antworten\nzeigt, dass du sonst nichts vorhast.",
+          "Lebe deinen Tag. Antworte, wenn du kannst."
+        ]
+      },
+      "cs": {
+        "titre": "Nebuď pořád k dispozici.",
+        "paragraphes": [
+          "Odpovídat za deset vteřin pokaždé\nříká, že nemáš nic jiného.",
+          "Žij svůj den. Odpověz, až budeš moct."
+        ]
+      },
+      "lv": {
+        "titre": "Nebūsi vienmēr pieejams.",
+        "paragraphes": [
+          "Atbildēt desmit sekundēs katru reizi\nliecina, ka tev nekā cita nav.",
+          "Dzīvo savu dienu. Atbildi, kad vari."
+        ]
+      },
+      "pl": {
+        "titre": "Nie bądź zawsze dostępny.",
+        "paragraphes": [
+          "Odpowiadanie po dziesięciu sekundach\nza każdym razem mówi, że nie masz nic innego.",
+          "Żyj swoim dniem. Odpisz, gdy możesz."
+        ]
+      },
+      "hr": {
+        "titre": "Nemoj biti uvijek dostupan.",
+        "paragraphes": [
+          "Odgovarati za deset sekundi, svaki put,\nkaže da nemaš ništa drugo.",
+          "Živi svoj dan. Odgovori kad možeš."
+        ]
+      },
+      "lt": {
+        "titre": "Nebūk visada pasiekiamas.",
+        "paragraphes": [
+          "Atsakyti per dešimt sekundžių kiekvieną kartą\nreiškia, kad neturi nieko kito.",
+          "Gyvenk savo dieną. Atsakyk, kai galėsi."
+        ]
+      },
+      "fr": {
+        "titre": "Ne sois pas toujours disponible.",
+        "paragraphes": [
+          "Répondre en dix secondes, à chaque fois,\ndit que tu n'as rien d'autre.",
+          "Vis ta journée. Réponds quand tu peux."
+        ]
+      },
+      "fi": {
+        "titre": "Älä ole aina tavoitettavissa.",
+        "paragraphes": [
+          "Vastaaminen kymmenessä sekunnissa joka kerta\nkertoo, ettei sinulla ole muuta.",
+          "Elä päiväsi. Vastaa, kun ehdit."
+        ]
+      },
+      "bg": {
+        "titre": "Не бъди винаги на разположение.",
+        "paragraphes": [
+          "Да отговаряш за десет секунди всеки път\nозначава, че нямаш друго.",
+          "Живей деня си. Отговори, когато можеш."
+        ]
+      },
+      "sv": {
+        "titre": "Var inte alltid tillgänglig.",
+        "paragraphes": [
+          "Att svara på tio sekunder, varje gång,\nsäger att du inte har något annat.",
+          "Lev din dag. Svara när du kan."
+        ]
       }
     },
     {
@@ -204,6 +324,76 @@
         "paragraphes": [
           "Pesničku, ktorú si jej ukázal. Miesto, kam si ju vzal.",
           "Daj jej veci, ktoré jej ťa pripomenú."
+        ]
+      },
+      "de": {
+        "titre": "Hinterlasse etwas.",
+        "paragraphes": [
+          "Ein Lied, das du ihr gezeigt hast.\nEin Ort, an den du sie mitgenommen hast.",
+          "Gib ihr Dinge, die sie\nan dich erinnern."
+        ]
+      },
+      "cs": {
+        "titre": "Nech jí něco po sobě.",
+        "paragraphes": [
+          "Písničku, kterou jsi jí pustil.\nMísto, kam jsi ji vzal.",
+          "Dej jí věci, které\nji na tebe připomenou."
+        ]
+      },
+      "lv": {
+        "titre": "Atstāj kaut ko aiz sevis.",
+        "paragraphes": [
+          "Dziesmu, ko tu viņai parādīji.\nVietu, uz kuru tu viņu aizvedi.",
+          "Dod viņai lietas,\nkas atgādina par tevi."
+        ]
+      },
+      "pl": {
+        "titre": "Zostaw coś po sobie.",
+        "paragraphes": [
+          "Piosenkę, którą jej pokazałeś.\nMiejsce, do którego ją zabrałeś.",
+          "Daj jej rzeczy,\nktóre przypomną jej o tobie."
+        ]
+      },
+      "hr": {
+        "titre": "Ostavi nešto za sobom.",
+        "paragraphes": [
+          "Pjesmu koju si joj pokazao.\nMjesto kamo si je odveo.",
+          "Daj joj stvari\nkoje je podsjećaju na tebe."
+        ]
+      },
+      "lt": {
+        "titre": "Palik kažką po savęs.",
+        "paragraphes": [
+          "Dainą, kurią jai parodei.\nVietą, kur ją nusivedei.",
+          "Duok jai dalykų,\nkurie primena tave."
+        ]
+      },
+      "fr": {
+        "titre": "Laisse quelque chose derrière toi.",
+        "paragraphes": [
+          "Une chanson que tu lui as fait écouter.\nUn endroit où tu l'as emmenée.",
+          "Donne-lui des choses\nqui lui rappellent toi."
+        ]
+      },
+      "fi": {
+        "titre": "Jätä jotain jälkeesi.",
+        "paragraphes": [
+          "Kappale, jonka näytit hänelle.\nPaikka, johon veit hänet.",
+          "Anna hänelle asioita,\njotka muistuttavat sinusta."
+        ]
+      },
+      "bg": {
+        "titre": "Остави нещо след себе си.",
+        "paragraphes": [
+          "Песен, която си ѝ показал.\nМясто, където си я водил.",
+          "Дай ѝ неща,\nкоито ѝ напомнят за теб."
+        ]
+      },
+      "sv": {
+        "titre": "Lämna något efter dig.",
+        "paragraphes": [
+          "En låt du visade henne.\nEn plats du tog henne till.",
+          "Ge henne saker\nsom påminner henne om dig."
         ]
       }
     },
@@ -299,6 +489,106 @@
         "apres": [
           "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
         ]
+      },
+      "de": {
+        "titre": "Zeig ihr ein Gemälde.",
+        "avant": [
+          "Van Goghs Schwertlilien hatten\neinmal einen rosa Hintergrund.",
+          "Er verblasste zu Weiß. Erzähl ihr das,\nund sie sieht es nie wieder wie vorher."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Ukaž jí obraz.",
+        "avant": [
+          "Van Goghovy Kosatce měly\nkdysi růžové pozadí.",
+          "Vybledlo do bílé. Řekni jí to\na už je nikdy neuvidí stejně."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Parādi viņai gleznu.",
+        "avant": [
+          "Van Goga Īrisiem savulaik\nbija rozā fons.",
+          "Tas izbālēja līdz baltam. Pastāsti viņai,\nun viņa to vairs neredzēs tāpat."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "Pokaż jej obraz.",
+        "avant": [
+          "Irysy Van Gogha miały kiedyś\nróżowe tło.",
+          "Wyblakło do bieli. Powiedz jej to,\na nigdy nie spojrzy na nie tak samo."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Pokaži joj sliku.",
+        "avant": [
+          "Van Goghove Perunike imale su\nnekoć ružičastu pozadinu.",
+          "Izblijedjela je u bijelo. Reci joj to\ni nikad ih neće vidjeti isto."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Parodyk jai paveikslą.",
+        "avant": [
+          "Van Gogo Vilkdalgiai kadaise\nturėjo rausvą foną.",
+          "Jis išblyško iki baltos. Papasakok jai,\nir ji niekada nebematys jų taip pat."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Montre-lui un tableau.",
+        "avant": [
+          "Les Iris de Van Gogh avaient\nautrefois un fond rose.",
+          "Il a pâli jusqu'au blanc. Dis-le-lui,\net elle ne les verra plus jamais pareil."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Näytä hänelle maalaus.",
+        "avant": [
+          "Van Goghin Iiriksillä oli\nkerran vaaleanpunainen tausta.",
+          "Se haalistui valkoiseksi. Kerro se hänelle,\nniin hän ei näe sitä enää samoin."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Покажи ѝ картина.",
+        "avant": [
+          "Ирисите на Ван Гог някога са имали\nрозов фон.",
+          "Избледнял е до бяло. Кажи ѝ това\nи няма да ги види същите."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Visa henne en målning.",
+        "avant": [
+          "Van Goghs Irisar hade en gång\nen rosa bakgrund.",
+          "Den bleknade till vitt. Berätta det för henne,\noch hon ser dem aldrig likadant igen."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -365,6 +655,76 @@
           "Nie chladne. Vrúcne a preč: „Musím ísť. Bolo to fajn.“",
           "Zvyšok nechaj na ticho."
         ]
+      },
+      "de": {
+        "titre": "Beende das Gespräch zuerst.",
+        "paragraphes": [
+          "Nicht kalt. Warm, dann weg:\n„Ich muss los. Das war schön.“",
+          "Lass die Stille den Rest tun."
+        ]
+      },
+      "cs": {
+        "titre": "Ukonči hovor první.",
+        "paragraphes": [
+          "Ne chladně. Vřele, a pryč:\n„Musím jít. Bylo to fajn.“",
+          "Zbytek udělá ticho."
+        ]
+      },
+      "lv": {
+        "titre": "Beidz sarunu pirmais.",
+        "paragraphes": [
+          "Ne auksti. Silti, un prom:\n„Man jāiet. Bija labi.”",
+          "Pārējo izdarīs klusums."
+        ]
+      },
+      "pl": {
+        "titre": "Kończ rozmowę pierwszy.",
+        "paragraphes": [
+          "Nie chłodno. Ciepło, a potem pa:\n„Muszę lecieć. Było fajnie.”",
+          "Resztę zrobi cisza."
+        ]
+      },
+      "hr": {
+        "titre": "Prekini poziv prvi.",
+        "paragraphes": [
+          "Ne hladno. Toplo, pa nestani:\n„Moram ići. Bilo je lijepo.”",
+          "Ostalo će učiniti tišina."
+        ]
+      },
+      "lt": {
+        "titre": "Baik pokalbį pirmas.",
+        "paragraphes": [
+          "Ne šaltai. Šiltai, ir dingk:\n„Turiu eiti. Buvo gera.”",
+          "Likusį darbą padarys tyla."
+        ]
+      },
+      "fr": {
+        "titre": "Termine l'appel en premier.",
+        "paragraphes": [
+          "Pas froidement. Chaleureux, puis parti :\n« Je dois y aller. C'était bien. »",
+          "Laisse le silence faire le reste."
+        ]
+      },
+      "fi": {
+        "titre": "Lopeta puhelu ensin.",
+        "paragraphes": [
+          "Ei kylmästi. Lämpimästi, ja pois:\n”Minun pitää mennä. Tämä oli hyvä.”",
+          "Anna hiljaisuuden hoitaa loput."
+        ]
+      },
+      "bg": {
+        "titre": "Приключи разговора първи.",
+        "paragraphes": [
+          "Не студено. Топло, и си тръгни:\n„Трябва да вървя. Беше хубаво.”",
+          "Остави тишината да свърши останалото."
+        ]
+      },
+      "sv": {
+        "titre": "Avsluta samtalet först.",
+        "paragraphes": [
+          "Inte kallt. Varmt, sedan borta:\n”Jag måste gå. Det här var bra.”",
+          "Låt tystnaden göra resten."
+        ]
       }
     },
     {
@@ -421,6 +781,66 @@
         "titre": "Maj vlastné plány.",
         "paragraphes": [
           "Keď sa spýta na piatok, niekedy je odpoveď: „Mám program. Nedeľa?“"
+        ]
+      },
+      "de": {
+        "titre": "Hab eigene Pläne.",
+        "paragraphes": [
+          "Wenn sie nach Freitag fragt,\nlautet die Antwort manchmal:\n„Ich bin beschäftigt. Sonntag?“"
+        ]
+      },
+      "cs": {
+        "titre": "Měj vlastní plány.",
+        "paragraphes": [
+          "Když se zeptá na pátek,\nněkdy je odpověď:\n„Mám něco. Neděle?“"
+        ]
+      },
+      "lv": {
+        "titre": "Ir savi plāni.",
+        "paragraphes": [
+          "Kad viņa jautā par piektdienu,\nreizēm atbilde ir:\n„Esmu aizņemts. Svētdien?”"
+        ]
+      },
+      "pl": {
+        "titre": "Miej własne plany.",
+        "paragraphes": [
+          "Gdy pyta o piątek,\nczasem odpowiedź brzmi:\n„Mam coś. Niedziela?”"
+        ]
+      },
+      "hr": {
+        "titre": "Imaj svoje planove.",
+        "paragraphes": [
+          "Kad pita za petak,\nponekad je odgovor:\n„Zauzet sam. Nedjelja?”"
+        ]
+      },
+      "lt": {
+        "titre": "Turėk savo planų.",
+        "paragraphes": [
+          "Kai ji klausia apie penktadienį,\nkartais atsakymas toks:\n„Esu užimtas. Sekmadienį?”"
+        ]
+      },
+      "fr": {
+        "titre": "Aie tes propres projets.",
+        "paragraphes": [
+          "Quand elle demande pour vendredi,\nparfois la réponse est :\n« Je suis pris. Dimanche ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Pidä omat suunnitelmat.",
+        "paragraphes": [
+          "Kun hän kysyy perjantaista,\njoskus vastaus on:\n”Olen varattu. Sunnuntai?”"
+        ]
+      },
+      "bg": {
+        "titre": "Имай свои планове.",
+        "paragraphes": [
+          "Когато пита за петък,\nпонякога отговорът е:\n„Зает съм. Неделя?”"
+        ]
+      },
+      "sv": {
+        "titre": "Ha egna planer.",
+        "paragraphes": [
+          "När hon frågar om fredag\när svaret ibland:\n”Jag är upptagen. Söndag?”"
         ]
       }
     },
@@ -488,6 +908,76 @@
           "Nemôže jej chýbať niekto, kto nikdy neodíde.",
           "**Chlapec je tam vždy.**\n**Muž stojí za čakanie.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Sie kann niemanden vermissen,\nder nie geht.",
+          "**Ein Junge ist immer da.**\n**Auf einen Mann lohnt es sich zu warten.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Nemůže se jí stýskat po někom,\nkdo nikdy neodchází.",
+          "**Kluk je pořád po ruce.**\n**Na muže se vyplatí počkat.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Viņa nevar just pietrūkumu pēc kāda,\nkas nekad neaiziet.",
+          "**Zēns vienmēr ir blakus.**\n**Vīru ir vērts gaidīt.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Nie można tęsknić za kimś,\nkto nigdy nie odchodzi.",
+          "**Chłopiec jest zawsze pod ręką.**\n**Na mężczyznę warto poczekać.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne može joj nedostajati netko\ntko nikad ne odlazi.",
+          "**Dječak je uvijek tu.**\n**Muškarca vrijedi čekati.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Neįmanoma pasiilgti to,\nkas niekada nepalieka.",
+          "**Berniukas visada šalia.**\n**Vyro verta palaukti.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "On ne peut pas regretter quelqu'un\nqui ne part jamais.",
+          "**Un garçon est toujours là.**\n**Un homme vaut la peine d'attendre.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Ei voi kaivata sitä,\njoka ei koskaan lähde.",
+          "**Poika on aina paikalla.**\n**Miestä kannattaa odottaa.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Не можеш да липсваш на човек,\nкойто никога не си тръгва.",
+          "**Момчето е винаги там.**\n**Мъжът си струва да се чака.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Hon kan inte sakna någon\nsom aldrig går.",
+          "**En pojke finns alltid där.**\n**En man är värd att vänta på.**"
+        ]
       }
     },
     {
@@ -535,6 +1025,56 @@
         "gras": "Sleduj ma,",
         "milieu": " nech ti neujde",
         "suite": "ďalšia časť."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

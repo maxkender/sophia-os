@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 
-import { compterPropositions, jourDe, jourEnLettres, parSujet, type Proposition, rangerPropositions } from "./propositions";
+import {
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet, phraseBesoin,
+  phraseReference, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
+} from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
 import type { LabelBible } from "./types";
@@ -85,5 +88,104 @@ describe("la section d'un label de l'OS", () => {
     expect(sectionDuLabel("L3", [], labels)).toBe("atala");
     expect(sectionDuLabel("L4", [], labels)).toBe("sophia");
     expect(sectionDuLabel("inconnu", [], labels)).toBe("sophia");
+  });
+});
+
+describe("les propositions par label (11/12)", () => {
+  const besoin = (o: Partial<BesoinLabel>): BesoinLabel => ({ demandeJour: 40, reserveJours: 20, sources: 6, enRoute: 0, ...o });
+
+  it("le besoin d'un label : forte demande, réserve basse et peu de sources le font monter ; sans demande, seules les sources comptent", () => {
+    expect(prioriteDuLabel(besoin({ demandeJour: 200, reserveJours: 0, sources: 0 }))).toBe(65);
+    expect(prioriteDuLabel(besoin({ reserveJours: 2 }))).toBeGreaterThan(prioriteDuLabel(besoin({ reserveJours: 30 })));
+    expect(prioriteDuLabel(besoin({ sources: 0 }))).toBeGreaterThan(prioriteDuLabel(besoin({ sources: 9 })));
+    // Les comptes déjà en route comptent comme des sources à venir.
+    expect(prioriteDuLabel(besoin({ sources: 0, enRoute: 6 }))).toBe(prioriteDuLabel(besoin({ sources: 6 })));
+    expect(prioriteDuLabel(besoin({ demandeJour: 0, reserveJours: null, sources: 0 }))).toBe(15);
+    expect(prioriteDuLabel(null)).toBe(0);
+  });
+
+  it("ce qui manque, en mots courts ; rien sans demande", () => {
+    expect(manquesDuLabel(besoin({ reserveJours: 3.4, sources: 1 }))).toEqual(["réserve basse", "peu de sources"]);
+    expect(manquesDuLabel(besoin({ reserveJours: 3.4, sources: 1, enRoute: 2 }))).toEqual(["réserve basse"]);
+    expect(manquesDuLabel(besoin({}))).toEqual([]);
+    expect(manquesDuLabel(besoin({ demandeJour: 0, reserveJours: null, sources: 0 }))).toEqual([]);
+  });
+
+  it("le besoin en une ligne", () => {
+    expect(phraseBesoin(besoin({ sources: 0, enRoute: 2, reserveJours: 3.44, demandeJour: 39.6 }))).toBe("0 source active · 2 en route · réserve 3,4 j · 40 passages par jour");
+    expect(phraseBesoin(besoin({ sources: 12, reserveJours: 45.2, demandeJour: 1 }))).toBe("12 sources actives · réserve 45 j · 1 passage par jour");
+    expect(phraseBesoin(besoin({ demandeJour: 0, reserveJours: null, sources: 1 }))).toBe("1 source active · aucun compte ne publie sur ce label");
+    expect(phraseBesoin(besoin({ sources: null, reserveJours: null }))).toBe("40 passages par jour");
+    expect(phraseBesoin(null)).toBe("Besoin inconnu : ce label n'a pas de réserve suivie.");
+  });
+
+  it("rangées par label : le plus en manque d'abord, puis le plus de cartes ; dans un label la meilleure carte, puis la plus récente ; les concepts à la fin", () => {
+    const toutes = [
+      proposition({ id: "a", handle: "smart.vieux", labelId: "L1", labelNom: "smart_girl", score: 80, creeLe: "2026-11-10T10:00:00Z" }),
+      proposition({ id: "b", handle: "smart.neuf", labelId: "L1", labelNom: "smart_girl", score: 80, creeLe: "2026-12-10T10:00:00Z" }),
+      proposition({ id: "c", handle: "smart.top", labelId: "L1", labelNom: "smart_girl", score: 92 }),
+      proposition({ id: "d", handle: "etude", labelId: "L2", labelNom: "classic_study", score: 99 }),
+      proposition({ id: "e", handle: "course", labelId: "L3", labelNom: "white_female_run", score: 70 }),
+      proposition({ id: "f", handle: "un.concept", sorte: "concept", labelId: "L1", labelNom: "smart_girl", concept: "Chaque tableau a un secret", score: 100 }),
+      proposition({ id: "g", handle: "plus.tard", labelId: "L3", labelNom: "white_female_run", statut: "plus_tard" }),
+    ];
+    const besoins = new Map<string, BesoinLabel>([
+      ["L1", besoin({ demandeJour: 40, reserveJours: 30, sources: 8 })],
+      ["L2", besoin({ demandeJour: 40, reserveJours: 30, sources: 8 })],
+      ["L3", besoin({ demandeJour: 60, reserveJours: 1, sources: 0 })],
+    ]);
+    const filtre = { statut: "toutes" as const, recherche: "", section: "" as const };
+    const g = rangerParLabel(toutes, filtre, sectionDe, besoins);
+    expect(g.map((x) => [x.cle, x.nom, x.propositions.map((p) => p.handle)])).toEqual([
+      ["L3", "white_female_run", ["course", "plus.tard"]],
+      ["L1", "smart_girl", ["smart.top", "smart.neuf", "smart.vieux"]],
+      ["L2", "classic_study", ["etude"]],
+      [CLE_CONCEPTS, "Concepts nouveaux", ["un.concept"]],
+    ]);
+    expect(g[0]!.besoin?.reserveJours).toBe(1);
+    expect(g[3]!.labelId).toBeNull();
+    // Les filtres de la page s'appliquent de la même façon.
+    expect(rangerParLabel(toutes, { ...filtre, statut: "plus_tard" }, sectionDe, besoins).map((x) => x.cle)).toEqual(["L3"]);
+    expect(rangerParLabel(toutes, { ...filtre, section: "micabo" }, sectionDe, besoins).map((x) => x.cle)).toEqual(["L2"]);
+    // Un label sans besoin connu passe après ceux qui en ont un.
+    expect(rangerParLabel(toutes, filtre, sectionDe, new Map([["L2", besoin({})]])).map((x) => x.cle)).toEqual(["L2", "L1", "L3", CLE_CONCEPTS]);
+  });
+
+  it("les raisons de refus toutes prêtes sont des phrases entières, toutes différentes", () => {
+    expect(RAISONS_REFUS.length).toBeGreaterThanOrEqual(5);
+    expect(new Set(RAISONS_REFUS.map((r) => r.libelle)).size).toBe(RAISONS_REFUS.length);
+    for (const r of RAISONS_REFUS) expect(r.raison).toMatch(/^[A-ZÀ-Ý].+\.$/);
+  });
+
+  it("le jour de dépôt court, à l'heure de Paris", () => {
+    expect(jourCourtDe("2026-11-18T23:30:00Z")).toBe("19 nov.");
+    expect(jourCourtDe("pas une date")).toBe("");
+  });
+
+  it("11/12 : un compte déjà en référence, source de l'import ou modèle d'un podz, même arrêtés (handle sans @, en minuscules)", () => {
+    const refs = referencesParHandle(
+      [{ handle: "Une.Source", actif: false }, { handle: "une.source", actif: true }, { handle: "arretee", actif: false }, { handle: " ", actif: true }],
+      [
+        { nom: "Remakes @studyingsmiski (Sophia)", actif: false, modeles: ["@StudyingSmiski"] },
+        { nom: "Originaux arretee", actif: true, modeles: ["arretee", "arretee"] },
+      ],
+    );
+    expect(refs.get("une.source")).toEqual({ source: { actif: true }, podz: [] });
+    expect(phraseReference(refs.get("studyingsmiski"))).toBe("Déjà en référence : modèle du podz « Remakes @studyingsmiski (Sophia) » (arrêté).");
+    expect(phraseReference(refs.get("arretee"))).toBe("Déjà en référence : source de l'import (arrêtée) ; modèle du podz « Originaux arretee ».");
+    expect(phraseReference(refs.get("une.source"))).toBe("Déjà en référence : source de l'import.");
+    expect(phraseReference(refs.get("inconnu"))).toBeNull();
+    expect(phraseReference({ source: null, podz: [] })).toBeNull();
+    expect(refs.has("")).toBe(false);
+  });
+
+  it("11/12 : le bloc « Autre » des Idées (par son nom, sinon par son titre ; jamais un bloc refusé ni d'une autre section)", () => {
+    const bloc = (o: Partial<CarteLabel>): CarteLabel => ({
+      id: "x", nom: "x", titre: null, section: "idees", badge: "idee", description_da: null, label_id: null, ordre: 1, statut: "a_valider", a_podzer: false, podz_valide_at: null, ...o,
+    });
+    expect(blocAutreIdees([bloc({ id: "a", nom: "autre", titre: "Autre", section: "sophia" }), bloc({ id: "b", nom: "autre_idee", titre: "Autre" })])?.id).toBe("b");
+    expect(blocAutreIdees([bloc({ id: "c", nom: "divers", titre: " Autre " })])?.id).toBe("c");
+    expect(blocAutreIdees([bloc({ id: "d", nom: "autre_idee", statut: "refuse" })])).toBeNull();
+    expect(blocAutreIdees([])).toBeNull();
   });
 });

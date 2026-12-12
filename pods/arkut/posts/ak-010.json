@@ -1,0 +1,171 @@
+{
+  "id": "ak-010",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+    "vues": 156500,
+    "publie_le": "2026-11-17",
+    "accroche": "create it"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+  "titre": {
+    "en": "create it",
+    "sr": "stvori je",
+    "hu": "teremtsd meg",
+    "it": "crealo",
+    "pt-BR": "crie-o",
+    "ro": "creează-l",
+    "el": "δημιούργησέ το"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "sr": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "hu": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "it": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "ro": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "el": "#niche #targetaudience #ferrari #nyc #moodboard"
+  },
+  "musique": {
+    "titre": "Deep in the Bottom (of Africa)",
+    "url": "https://www.tiktok.com/music/deep-in-the-bottom-of-africa-6715845419793909761"
+  },
+  "images": {
+    "images/source/7709222407239765261/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+      "slide": 4
+    },
+    "images/source/7709222407239765261/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+      "slide": 2
+    },
+    "images/source/7709222407239765261/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+      "slide": 3
+    },
+    "images/source/7709222407239765261/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+      "slide": 5
+    },
+    "images/source/7709222407239765261/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+      "slide": 6
+    },
+    "images/source/7709222407239765261/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7709222407239765261",
+      "slide": 7
+    },
+    "images/tableaux/church-heart-andes.jpg": {
+      "source": "Heart of the Andes, Frederic Edwin Church (1859), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10481"
+    }
+  },
+  "notes": "Remake de son post à 157 k vues (17/11). Sa couverture (« The best way to predict the future is to create it », lettrage dessiné sur New York) ne se traduit pas : elle est remplacée, comme le dit l'AGENT.md, par sa carte de citation faite de son tweet (slide 4 : nom, @, date et chiffres retirés par un aplat blanc, la phrase réécrite en Arimo noir, « LOSE » corrigé). Sa slide 5 (le jet) devient la slide Artura : « Heart of the Andes » de Church (le Met, domaine public) avec « Creating my own taste: 5 minutes of art a day on Artura. ». Nadal en 6 (célébrité permise). 6 slides au lieu de 7. Ses marques lisibles (le banc K-Sport, une balle) floutées.",
+  "slides": [
+    {
+      "image": "images/source/7709222407239765261/4.jpg",
+      "aplat": {
+        "couleur": "#fefefe",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#0f1419",
+        "x": 35,
+        "taille": 50,
+        "largeur": 995,
+        "interligne": 1.36,
+        "textes": {
+          "en": "ANYTHING YOU LOSE BY BEING REAL WAS FAKE",
+          "sr": "SVE ŠTO IZGUBIŠ ZATO ŠTO SI ISKREN BILO JE LAŽNO",
+          "hu": "AMIT ELVESZÍTESZ AZZAL, HOGY ŐSZINTE VAGY, AZ HAMIS VOLT",
+          "it": "TUTTO CIÒ CHE PERDI ESSENDO VERO ERA FALSO",
+          "pt-BR": "TUDO QUE VOCÊ PERDE POR SER VERDADEIRO ERA FALSO",
+          "ro": "TOT CE PIERZI FIIND AUTENTIC ERA FALS",
+          "el": "ΟΤΙ ΧΑΝΕΙΣ ΕΠΕΙΔΗ ΕΙΣΑΙ ΑΛΗΘΙΝΟΣ ΗΤΑΝ ΨΕΥΤΙΚΟ"
+        }
+      }
+    },
+    {
+      "image": "images/source/7709222407239765261/2.jpg"
+    },
+    {
+      "image": "images/source/7709222407239765261/3.jpg"
+    },
+    {
+      "image": "images/source/7709222407239765261/5.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/church-heart-andes.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.7
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Creating my own taste: 5 minutes of art a day on Artura.",
+          "sr": "Stvaram svoj ukus: 5 minuta umetnosti dnevno na Arturi.",
+          "hu": "Megteremtem a saját ízlésem: napi 5 perc művészet az Arturán.",
+          "it": "Creo il mio gusto: 5 minuti d’arte al giorno su Artura.",
+          "pt-BR": "Criando meu próprio gosto: 5 minutos de arte por dia no Artura.",
+          "ro": "Îmi creez propriul gust: 5 minute de artă pe zi pe Artura.",
+          "el": "Χτίζω το δικό μου γούστο: 5 λεπτά τέχνης την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7709222407239765261/6.jpg",
+      "flous": [
+        [
+          318,
+          1226,
+          115,
+          66
+        ],
+        [
+          318,
+          1226,
+          115,
+          66
+        ],
+        [
+          318,
+          1226,
+          115,
+          66
+        ],
+        [
+          528,
+          1168,
+          84,
+          48
+        ],
+        [
+          528,
+          1168,
+          84,
+          48
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7709222407239765261/7.jpg"
+    }
+  ]
+}

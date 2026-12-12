@@ -69,6 +69,14 @@ export type Bloc = {
   min?: number;
   /** Ses lignes à elle : on ne coupe qu'aux \n, et le bloc rétrécit jusqu'à ce que chaque ligne tienne. */
   lignesFixes?: boolean;
+  /** Une de SES légendes, posée à sa place exacte sous sa photo (souvent à moins de 14 px d'elle) : pas de contrôle contre ses images, seulement contre les autres textes et les bords. Sa largeur borne la traduction. */
+  libre?: boolean;
+  /** Sa police étroite (Arial Narrow chez certains modèles) : Arimo resserré à l'horizontale par ce facteur (0,82 : celui d'Arial Narrow). */
+  etroit?: number;
+  /** Son soulignement, en em : écart sous la ligne de base et épaisseur (défaut [0,11 ; 0,055]). */
+  souligne?: [number, number];
+  /** Sa police : Arimo (défaut) ou Archivo Narrow (`archivo`, ses posts en grotesque étroite ; le grec en Fira Sans Condensed). */
+  police?: "arimo" | "archivo";
 };
 export type Slide = {
   /** Une de ses slides (images/source/<son post>/<n>.jpg). */
@@ -135,10 +143,15 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
-function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
-  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
+/** Le resserrement horizontal de la police en cours (1 : Arimo tel quel). */
+let etroit = 1;
+function police(ctx: Ctx, taille: number, approche = 0, gras = false, et = 1, famille: Bloc["police"] = "arimo") {
+  ctx.font = famille === "archivo" ? `${taille}px "${POLICE.archivo}", "${POLICE.archivoGrec}"` : `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
+  etroit = et;
 }
+/** Largeur d'un texte dans la police en cours, resserrement compris. */
+const largeur = (ctx: Ctx, t: string) => ctx.measureText(t).width * etroit;
 function dansLaSlide([x, y, l, h]: Box, ou: string) {
   if (x < 0 || y < 0 || l <= 0 || h <= 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone [${x}, ${y}, ${l}, ${h}] sort de la slide`);
 }
@@ -211,14 +224,14 @@ function mots(para: string): Mot[] {
 const texteLigne = (ms: Mot[]) => ms.map((x) => x.m).join(" ");
 
 /** Coupe un bloc ligne à ligne à sa largeur ; `null` si un mot seul ne tient pas. */
-function couper(ctx: Ctx, texte: string, largeur: number, base0: number, pas: number, fixes = false): Ligne[] | null {
+function couper(ctx: Ctx, texte: string, lg: number, base0: number, pas: number, fixes = false): Ligne[] | null {
   const out: Ligne[] = [];
   let base = base0;
   for (const para of texte.split("\n")) {
     if (!para.trim()) { base += pas; continue; }
     if (fixes) {
       const ms = mots(para);
-      if (ctx.measureText(texteLigne(ms)).width > largeur) return null;
+      if (largeur(ctx, texteLigne(ms)) > lg) return null;
       out.push({ mots: ms, base });
       base += pas;
       continue;
@@ -226,12 +239,12 @@ function couper(ctx: Ctx, texte: string, largeur: number, base0: number, pas: nu
     let cur: Mot[] = [];
     for (const mot of mots(para)) {
       const essai = [...cur, mot];
-      if (ctx.measureText(texteLigne(essai)).width <= largeur) { cur = essai; continue; }
+      if (largeur(ctx, texteLigne(essai)) <= lg) { cur = essai; continue; }
       if (!cur.length) return null;
       out.push({ mots: cur, base });
       base += pas;
       cur = [mot];
-      if (ctx.measureText(mot.m).width > largeur) return null;
+      if (largeur(ctx, mot.m) > lg) return null;
     }
     if (cur.length) { out.push({ mots: cur, base }); base += pas; }
   }
@@ -239,9 +252,9 @@ function couper(ctx: Ctx, texte: string, largeur: number, base0: number, pas: nu
 }
 
 function boiteLignes(ctx: Ctx, p: Pose): Box {
-  police(ctx, p.bloc.taille * p.k, p.bloc.approche ?? 0, p.bloc.gras);
+  police(ctx, p.bloc.taille * p.k, p.bloc.approche ?? 0, p.bloc.gras, p.bloc.etroit, p.bloc.police);
   const ls = p.lignes;
-  const largeurs = ls.map((l) => ctx.measureText(texteLigne(l.mots)).width);
+  const largeurs = ls.map((l) => largeur(ctx, texteLigne(l.mots)));
   const lmax = Math.max(...largeurs);
   const x0 = p.bloc.align === "centre" ? p.x - lmax / 2 : p.x;
   const t = p.bloc.taille * p.k;
@@ -258,7 +271,7 @@ function poser(ctx: Ctx, s: Slide, t: Record<string, string>, ou: string): Pose[
     let ok: Pose | null = null;
     for (let k = 1; k >= (b.min ?? 0.82) - 1e-9; k -= 0.01) {
       const taille = b.taille * k;
-      police(ctx, taille, b.approche ?? 0, b.gras);
+      police(ctx, taille, b.approche ?? 0, b.gras, b.etroit, b.police);
       let base: number;
       if (b.apres) {
         const prec = poses.find((p) => p.bloc.id === b.apres);
@@ -272,7 +285,7 @@ function poser(ctx: Ctx, s: Slide, t: Record<string, string>, ou: string): Pose[
       const bx = boiteLignes(ctx, p);
       if (process.env.PE_DEBUG) console.error(ou, b.id, k.toFixed(2), bx.map(Math.round).join(","));
       if (bx[1] + bx[3] > bas || bx[0] < 0 || bx[0] + bx[2] > L) continue;
-      if (s.obstacles.some((o) => touche(bx, o, MARGE_IMAGE))) continue;
+      if (!b.libre && s.obstacles.some((o) => touche(bx, o, MARGE_IMAGE))) continue;
       if (poses.some((q) => touche(bx, boiteLignes(ctx, q), 4))) continue;
       ok = p;
       break;
@@ -333,18 +346,23 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   ctx.fillStyle = NOIR;
   for (const p of poser(ctx, s, t, ou)) {
     const taille = p.bloc.taille * p.k;
-    police(ctx, taille, p.bloc.approche ?? 0, p.bloc.gras);
+    police(ctx, taille, p.bloc.approche ?? 0, p.bloc.gras, p.bloc.etroit, p.bloc.police);
     for (const ln of p.lignes) {
-      const w = ctx.measureText(texteLigne(ln.mots)).width;
+      const w = largeur(ctx, texteLigne(ln.mots));
       let x = p.bloc.align === "centre" ? p.x - w / 2 : p.x;
-      ctx.fillText(texteLigne(ln.mots), x, ln.base);
+      ctx.save();
+      ctx.translate(x, ln.base);
+      ctx.scale(etroit, 1);
+      ctx.fillText(texteLigne(ln.mots), 0, 0);
+      ctx.restore();
       // Ses soulignés : un trait fin sous les mots marqués, espaces compris entre deux mots soulignés.
-      const esp = ctx.measureText(" ").width;
+      const esp = largeur(ctx, " ");
       for (const [i, m] of ln.mots.entries()) {
-        const lm = ctx.measureText(m.m).width;
+        const lm = largeur(ctx, m.m);
         if (m.sl) {
           const suite = ln.mots[i + 1]?.sl ? esp : 0;
-          ctx.fillRect(x, ln.base + taille * 0.11, lm + suite, Math.max(1.5, taille * 0.055));
+          const [dec, ep] = p.bloc.souligne ?? [0.11, 0.055];
+          ctx.fillRect(x, ln.base + taille * dec, lm + suite, Math.max(1.5, taille * ep));
         }
         x += lm + esp;
       }

@@ -12,7 +12,8 @@
     "tr": "her filmden daha iyi olan mitler",
     "ro": "mituri mai tari decât orice film",
     "pl": "mity, które są lepsze niż jakikolwiek film",
-    "sk": "mýty, ktoré sú lepšie ako akýkoľvek film"
+    "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
+    "el": "μύθοι καλύτεροι από κάθε ταινία"
   },
   "legendes": {
     "en": "long before cinema, people told stories this good around a fire.\n\nchinese legends, tales from across africa, the kalevala and the far north, polynesian myths and the epics of persia.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -24,7 +25,8 @@
     "tr": "sinemadan çok önce insanlar ateşin başında bu kadar güzel hikâyeler anlatıyordu.\n\nçin efsaneleri, afrika'nın dört bir yanından hikâyeler, kalevala ve uzak kuzey, polinezya mitleri ve pers destanları.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet",
     "ro": "cu mult înainte de cinema, oamenii spuneau povești la fel de bune în jurul focului.\n\nlegende chinezești, povești din toată africa, kalevala și nordul îndepărtat, mituri polineziene și epopeile persiei.\n\nalege una și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania",
     "pl": "na długo przed kinem ludzie opowiadali przy ogniu równie dobre historie.\n\nlegendy chińskie, opowieści z całej afryki, kalevala i daleka północ, mity polinezyjskie i eposy perskie.\n\nwybierz jeden i przeczytaj dziś wieczorem oryginał.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #folklor #historia",
-    "sk": "dávno pred kinom ľudia rozprávali pri ohni príbehy, ktoré boli takéto dobré.\n\nčínske legendy, rozprávky z celej Afriky, Kalevala a ďaleký sever, polynézske mýty a perzské eposy.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola"
+    "sk": "dávno pred kinom ľudia rozprávali pri ohni príbehy, ktoré boli takéto dobré.\n\nčínske legendy, rozprávky z celej Afriky, Kalevala a ďaleký sever, polynézske mýty a perzské eposy.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola",
+    "el": "πολύ πριν από τον κινηματογράφο, οι άνθρωποι έλεγαν τόσο καλές ιστορίες γύρω από μια φωτιά.\n\nκινεζικοί θρύλοι, παραμύθια απ' όλη την Αφρική, η Καλεβάλα και ο μακρινός βορράς, πολυνησιακοί μύθοι και τα έπη της Περσίας.\n\nδιάλεξε ένα και διάβασε το πρωτότυπο απόψε.\n\nκράτα το για το επόμενο βράδυ σου με rabbit holes.\n\n#mythology #folklore #history #learning #μύθοι #ιστορία #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -93,6 +95,10 @@
       "sk": {
         "titre": "mýty, ktoré sú lepšie\nako akýkoľvek film",
         "sous_titre": "dávno pred kinom"
+      },
+      "el": {
+        "titre": "μύθοι καλύτεροι από\nκάθε ταινία",
+        "sous_titre": "πριν τον κινηματογράφο"
       }
     },
     {
@@ -246,6 +252,21 @@
           "Legenda o Bielom hadovi",
           "Jingwei zasypáva more"
         ]
+      },
+      "el": {
+        "titre": "Κινεζικοί θρύλοι",
+        "sujets": [
+          "Πανγκού",
+          "Νιουά",
+          "Ο Χου Γι και οι δέκα ήλιοι",
+          "Η Τσανγκ'ε και το φεγγάρι",
+          "Ο βοσκός και η υφάντρα",
+          "Ο Αυτοκράτορας του Νεφρίτη",
+          "Οι Βασιλιάδες Δράκοι",
+          "Οι Οκτώ Αθάνατοι",
+          "Ο θρύλος του Λευκού Φιδιού",
+          "Η Τζινγκουέι γεμίζει τη θάλασσα"
+        ]
       }
     },
     {
@@ -388,6 +409,20 @@
           "Nyameho škatuľa príbehov",
           "Prečo je nebo ďaleko",
           "Korytnačka a vtáky"
+        ]
+      },
+      "el": {
+        "titre": "Παραμύθια από την Αφρική",
+        "sujets": [
+          "Το έπος του Σουντιάτα",
+          "Κίντου και Νάμπι",
+          "Μάμι Ουάτα",
+          "Ουνκουλουνκούλου",
+          "Μπόμπο",
+          "Άιντο-Χουέντο",
+          "Το κουτί με τις ιστορίες του Νιάμε",
+          "Γιατί ο ουρανός είναι μακριά",
+          "Η χελώνα και τα πουλιά"
         ]
       }
     },
@@ -542,6 +577,21 @@
           "Beaivi, sámske slnko",
           "Saulė, baltské slnko"
         ]
+      },
+      "el": {
+        "titre": "Η Καλεβάλα και ο Βορράς",
+        "sujets": [
+          "Η Καλεβάλα",
+          "Βαϊναμέινεν",
+          "Το Σάμπο",
+          "Λούχι",
+          "Ίλμαρινεν",
+          "Λεμμινκάινεν",
+          "Ούκκο",
+          "Ρεβοντούλετ, οι αλεπουδίσιες φωτιές",
+          "Μπεάιβι, ο ήλιος των Σάμι",
+          "Σαουλέ, ο ήλιος των Βαλτών"
+        ]
       }
     },
     {
@@ -614,6 +664,13 @@
         "paragraphes": [
           "Sophia mi dáva jednu lekciu denne, píšu ich skutoční profesori a po každej je malý kvíz. ide o dejepis, filozofiu, vedu, geopolitiku, literatúru a ekonómiu.",
           "10 minút denne a ku každému mýtu teraz poznám aj jeho dejiny."
+        ]
+      },
+      "el": {
+        "titre": "που τα μαθαίνω",
+        "paragraphes": [
+          "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ στο τέλος. ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "10 λεπτά τη μέρα και κάθε μύθος έχει πια την ιστορία του."
         ]
       }
     },
@@ -768,6 +825,21 @@
           "Rongo",
           "Taʻaroa"
         ]
+      },
+      "el": {
+        "titre": "Πολυνησιακοί μύθοι",
+        "sujets": [
+          "Ράνγκι και Πάπα",
+          "Τάνε",
+          "Ταγκαρόα",
+          "Χίνα",
+          "Χαβάικι",
+          "Καμαπουαά",
+          "Οι Μενεχούνε",
+          "Τίκι",
+          "Ρόνγκο",
+          "Ταάροα"
+        ]
       }
     },
     {
@@ -921,6 +993,21 @@
           "Sindibád námorník",
           "Tisíc a jedna noc"
         ]
+      },
+      "el": {
+        "titre": "Έπη της Περσίας",
+        "sujets": [
+          "Το Σαχναμέ",
+          "Ρουστάμ",
+          "Το Σιμούργκ",
+          "Ζαλ",
+          "Το κύπελλο του Τζαμσίντ",
+          "Το πουλί Χούμα",
+          "Οι Περί",
+          "Η Σεχραζάντ",
+          "Σινμπάντ ο Ναυτικός",
+          "Χίλιες και μία νύχτες"
+        ]
       }
     },
     {
@@ -964,6 +1051,10 @@
       "sk": {
         "texte": "ulož si to a vyber si jeden mýtus na dnes večer. nájdi jeho najstaršiu verziu, nie kreslenú.",
         "gras": "ALEBO.. scrolluj ďalej popri najlepších príbehoch sveta."
+      },
+      "el": {
+        "texte": "κράτα το και διάλεξε έναν μύθο για απόψε. βρες την πιο παλιά εκδοχή που υπάρχει, όχι αυτή της ταινίας.",
+        "gras": "Ή.. προσπέρασε τις καλύτερες ιστορίες όλων των εποχών."
       }
     }
   ]

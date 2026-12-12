@@ -717,6 +717,12 @@ async function creerDeuxieme(
   }
 }
 
+/** 11/12 : le moteur d'allocation des applications est allumé (réglage choix_application_auto). */
+async function allocationAuto(supabase: Supabase): Promise<boolean> {
+  const { data } = await supabase.from("reglages").select("valeur").eq("cle", "choix_application_auto").maybeSingle();
+  return (data?.valeur as { actif?: boolean } | null)?.actif === true;
+}
+
 async function recreerShadowban(supabase: Supabase, compteId: string, par: string | null): Promise<Response> {
   if (!compteId) return json({ ok: false, error: "compte_id requis" }, 400);
 
@@ -748,7 +754,9 @@ async function recreerShadowban(supabase: Supabase, compteId: string, par: strin
       langue: ancien.langue,
       ...(ancien.pays ? { pays: ancien.pays } : {}),
       ...(ancien.posts_par_jour ? { posts_par_jour: ancien.posts_par_jour } : {}),
-      parts_applications: { [slug]: 100 },
+      // 11/12 (Max) : « le compte qu'on leur donne selon l'allocation optimale » : pas d'application forcée,
+      // manage-users choisit (repartition_applications, choix_application_auto) ; l'ancienne si le moteur est coupé.
+      ...(await allocationAuto(supabase) ? {} : { parts_applications: { [slug]: 100 } }),
     });
     if (!cree.ok) {
       if (cree.incertain) {

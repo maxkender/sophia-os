@@ -1,0 +1,603 @@
+{
+ "id": "nh-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+  "vues": 42900,
+  "publie_le": "2026-11-12",
+  "accroche": "5 rare habits that make you quietly intimidating (niche list)"
+ },
+ "titre": {
+  "en": "5 rare habits that make you quietly intimidating (niche list)",
+  "hu": "5 ritka szokás, amitől csendben tartanak tőled (niche lista)",
+  "sr": "5 retkih navika zbog kojih deluješ tiho zastrašujuće (niche lista)",
+  "it": "5 abitudini rare che ti rendono silenziosamente intimidatorio (lista di nicchia)",
+  "ro": "5 obiceiuri rare care te fac discret intimidant (listă de nișă)",
+  "pt-BR": "5 hábitos raros que te deixam silenciosamente intimidador (lista de nicho)",
+  "tr": "seni sessizce göz korkutan biri yapan 5 nadir alışkanlık (niş liste)"
+ },
+ "legendes": {
+  "en": "say less, do more. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "beszélj kevesebbet, csinálj többet. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "pričaj manje, radi više. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "parla meno, fai di più. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "vorbește mai puțin, fă mai mult. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "fale menos, faça mais. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "az konuş, çok yap. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7622786181734042391"
+ },
+ "images": {
+  "images/source/7707378442165046541/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+   "slide": 1
+  },
+  "images/source/7707378442165046541/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+   "slide": 2
+  },
+  "images/source/7707378442165046541/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+   "slide": 3
+  },
+  "images/source/7707378442165046541/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+   "slide": 4
+  },
+  "images/source/7707378442165046541/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+   "slide": 5
+  },
+  "images/source/7707378442165046541/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707378442165046541",
+   "slide": 6
+  },
+  "images/banque/homme-guitare-cadre.jpg": {
+   "source": "banque",
+   "banque": "01ab08c9-546a-468a-a3ac-48ea71a6485a"
+  },
+  "images/banque/homme-costume-beige.jpg": {
+   "source": "banque",
+   "banque": "016402ce-dfb3-4b3e-b729-fe54e567508b"
+  },
+  "images/banque/homme-dos-muscle.jpg": {
+   "source": "banque",
+   "banque": "0103675f-d59e-4d0b-86ce-ed5b041f8b1e"
+  },
+  "images/banque/homme-cafe-lunettes.jpg": {
+   "source": "banque",
+   "banque": "9141a2ff-67bd-4fe0-af60-a8cc68b8a3d2"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 rare habits that make you quietly intimidating » (42,9 k vues, 12/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Slide 2 : son maillot Buffalo Bills (une marque lisible) remplacé ; label genre homme : ses photos de femmes (slides 3, 4 et 6) remplacées ; quatre photos d'hommes de la banque (01ab08c9, 016402ce, 0103675f, 9141a2ff). Couverture gardée. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon).",
+ "slides": [
+  {
+   "image": "images/source/7707378442165046541/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      600,
+      945,
+      260,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 rare habits that make you\n_quietly intimidating_",
+    "p": "(niche list)"
+   },
+   "hu": {
+    "t": "5 ritka szokás, amitől _csendben tartanak tőled_",
+    "p": "(niche lista)"
+   },
+   "sr": {
+    "t": "5 retkih navika zbog kojih deluješ _tiho zastrašujuće_",
+    "p": "(niche lista)"
+   },
+   "it": {
+    "t": "5 abitudini rare che ti rendono _silenziosamente intimidatorio_",
+    "p": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "5 obiceiuri rare care te fac _discret intimidant_",
+    "p": "(listă de nișă)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos raros que te deixam _silenciosamente intimidador_",
+    "p": "(lista de nicho)"
+   },
+   "tr": {
+    "t": "seni _sessizce göz korkutan_ biri yapan 5 nadir alışkanlık",
+    "p": "(niş liste)"
+   }
+  },
+  {
+   "image": "images/source/7707378442165046541/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      436,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      572,
+      398
+     ],
+     "src": "images/banque/homme-guitare-cadre.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. _say less_",
+    "s": "you don't explain yourself to everyone",
+    "c": "people lean in when you _don't fill the silence_"
+   },
+   "hu": {
+    "t": "1. _beszélj kevesebbet_",
+    "s": "nem magyarázkodsz mindenkinek",
+    "c": "az emberek közelebb hajolnak, ha _nem töltöd ki a csendet_"
+   },
+   "sr": {
+    "t": "1. _pričaj manje_",
+    "s": "ne objašnjavaš se svakome",
+    "c": "ljudi se nagnu ka tebi kad _ne popunjavaš tišinu_"
+   },
+   "it": {
+    "t": "1. _parla meno_",
+    "s": "non ti giustifichi con tutti",
+    "c": "la gente si avvicina quando _non riempi il silenzio_"
+   },
+   "ro": {
+    "t": "1. _vorbește mai puțin_",
+    "s": "nu te justifici în fața tuturor",
+    "c": "oamenii se apleacă spre tine când _nu umpli tăcerea_"
+   },
+   "pt-BR": {
+    "t": "1. _fale menos_",
+    "s": "você não se explica pra todo mundo",
+    "c": "as pessoas chegam mais perto quando _você não preenche o silêncio_"
+   },
+   "tr": {
+    "t": "1. _daha az konuş_",
+    "s": "herkese kendini açıklamazsın",
+    "c": "_sessizliği doldurmadığında_ insanlar sana kulak kesilir"
+   }
+  },
+  {
+   "image": "images/source/7707378442165046541/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      440,
+      512,
+      626
+     ],
+     "src": "images/banque/homme-costume-beige.jpg"
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      556,
+      440,
+      480,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      558,
+      466,
+      478,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _keep your word_",
+    "s": "if you say you'll do it, it's done",
+    "c": "people trust someone who never _needs reminding_"
+   },
+   "hu": {
+    "t": "2. _tartsd a szavad_",
+    "s": "ha azt mondod, megcsinálod, akkor kész",
+    "c": "megbíznak abban, akit _sosem kell emlékeztetni_"
+   },
+   "sr": {
+    "t": "2. _drži svoju reč_",
+    "s": "ako kažeš da ćeš uraditi, urađeno je",
+    "c": "ljudi veruju nekome koga _nikad ne treba podsećati_"
+   },
+   "it": {
+    "t": "2. _mantieni la parola_",
+    "s": "se dici che lo fai, è fatto",
+    "c": "la gente si fida di chi _non ha mai bisogno di promemoria_"
+   },
+   "ro": {
+    "t": "2. _ține-ți cuvântul_",
+    "s": "dacă zici că faci, e făcut",
+    "c": "oamenii au încredere în cine _nu trebuie niciodată să fie amintit_"
+   },
+   "pt-BR": {
+    "t": "2. _cumpra sua palavra_",
+    "s": "se você diz que vai fazer, tá feito",
+    "c": "as pessoas confiam em quem _nunca precisa ser lembrado_"
+   },
+   "tr": {
+    "t": "2. _sözünü tut_",
+    "s": "yapacağım dediysen, olmuştur",
+    "c": "insanlar _hiç hatırlatılması gerekmeyen_ birine güvenir"
+   }
+  },
+  {
+   "image": "images/source/7707378442165046541/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      436,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      602
+     ],
+     "src": "images/banque/homme-dos-muscle.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. improve _in silence_",
+    "s": "the gym, the project, the skill. no updates, no stories",
+    "c": "people just see _the results_"
+   },
+   "hu": {
+    "t": "3. fejlődj _csendben_",
+    "s": "edzőterem, projekt, egy új készség. se beszámoló, se sztori",
+    "c": "csak _az eredményt_ látják"
+   },
+   "sr": {
+    "t": "3. napreduj _u tišini_",
+    "s": "teretana, projekat, veština. bez novosti, bez storija",
+    "c": "ljudi vide samo _rezultate_"
+   },
+   "it": {
+    "t": "3. migliora _in silenzio_",
+    "s": "la palestra, il progetto, una skill. niente aggiornamenti, niente storie",
+    "c": "la gente vede solo _i risultati_"
+   },
+   "ro": {
+    "t": "3. progresează _în tăcere_",
+    "s": "sala, proiectul, o abilitate. fără noutăți, fără story-uri",
+    "c": "oamenii văd doar _rezultatele_"
+   },
+   "pt-BR": {
+    "t": "3. evolua _em silêncio_",
+    "s": "a academia, o projeto, a habilidade. sem atualização, sem stories",
+    "c": "as pessoas só veem _os resultados_"
+   },
+   "tr": {
+    "t": "3. _sessizce_ geliş",
+    "s": "spor salonu, proje, yeni bir beceri. güncelleme yok, hikâye yok",
+    "c": "insanlar sadece _sonuçları_ görür"
+   }
+  },
+  {
+   "image": "images/source/7707378442165046541/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      130
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. be _hard to distract_",
+    "s": "your phone buzzes and you don't even look. it's so rare now that people _notice it_",
+    "c": "i fill the gaps in my day with one short lesson on the Sophia app instead of scrolling: history, philosophy, science, written by teachers, with a quiz after each one\n\nmy focus feels _unreal now_"
+   },
+   "hu": {
+    "t": "4. legyen _nehéz elterelni a figyelmed_",
+    "s": "rezeg a telefonod, és rá se nézel. ma már olyan ritka, hogy _feltűnik_ az embereknek",
+    "c": "a nap üresjárataiban görgetés helyett egy rövid leckét csinálok a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, mindegyik után egy kvíz\n\na fókuszom _hihetetlen most_"
+   },
+   "sr": {
+    "t": "4. budi _teško ometljiv_",
+    "s": "telefon ti zavibrira, a ti ni ne pogledaš. to je danas toliko retko da ljudi _primete_",
+    "c": "praznine u danu popunjavam kratkom lekcijom u aplikaciji Sophia umesto skrolovanja: istorija, filozofija, nauka, pišu ih profesori, sa kvizom posle svake\n\nfokus mi je sada _neverovatan_"
+   },
+   "it": {
+    "t": "4. sii _difficile da distrarre_",
+    "s": "il telefono vibra e non lo guardi nemmeno. oggi è così raro che la gente _se ne accorge_",
+    "c": "riempio i momenti vuoti della giornata con una lezione breve sull'app Sophia invece di scrollare: storia, filosofia, scienze, scritte da professori, con un quiz dopo ognuna\n\nla mia concentrazione ora è _pazzesca_"
+   },
+   "ro": {
+    "t": "4. fii _greu de distras_",
+    "s": "telefonul vibrează și nici nu te uiți. e atât de rar acum încât oamenii _observă_",
+    "c": "umplu golurile din zi cu o lecție scurtă în aplicația Sophia în loc de scroll: istorie, filozofie, științe, scrise de profesori, cu un quiz după fiecare\n\nconcentrarea mea e _incredibilă acum_"
+   },
+   "pt-BR": {
+    "t": "4. seja _difícil de distrair_",
+    "s": "o celular vibra e você nem olha. hoje isso é tão raro que as pessoas _percebem_",
+    "c": "preencho os intervalos do dia com uma lição curta no app Sophia em vez de ficar rolando a tela: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma\n\nmeu foco tá _surreal agora_"
+   },
+   "tr": {
+    "t": "4. _dikkati zor dağılan_ biri ol",
+    "s": "telefonun titrer ve bakmazsın bile. bu artık o kadar nadir ki insanlar _fark eder_",
+    "c": "günün boşluklarını kaydırmak yerine Sophia uygulamasında kısa bir dersle dolduruyorum: tarih, felsefe, bilim, öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\nodağım artık _inanılmaz_"
+   }
+  },
+  {
+   "image": "images/source/7707378442165046541/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      436,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      518
+     ],
+     "src": "images/banque/homme-cafe-lunettes.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. be _fine on your own_",
+    "s": "a dinner, a trip, a whole sunday by yourself",
+    "c": "someone who enjoys their own company is _hard to impress_"
+   },
+   "hu": {
+    "t": "5. érezd jól magad _egyedül is_",
+    "s": "egy vacsora, egy utazás, egy egész vasárnap egyedül",
+    "c": "aki jól érzi magát a saját társaságában, azt _nehéz lenyűgözni_"
+   },
+   "sr": {
+    "t": "5. budi _dobro i sam_",
+    "s": "večera, putovanje, cela nedelja sam sa sobom",
+    "c": "nekoga ko uživa u svom društvu _teško je impresionirati_"
+   },
+   "it": {
+    "t": "5. stai _bene da solo_",
+    "s": "una cena, un viaggio, una domenica intera da solo",
+    "c": "chi sta bene in compagnia di se stesso è _difficile da impressionare_"
+   },
+   "ro": {
+    "t": "5. fii _bine și singur_",
+    "s": "o cină, o călătorie, o duminică întreagă singur",
+    "c": "pe cineva care se simte bine în propria companie _e greu să-l impresionezi_"
+   },
+   "pt-BR": {
+    "t": "5. fique _bem sozinho_",
+    "s": "um jantar, uma viagem, um domingo inteiro sozinho",
+    "c": "quem curte a própria companhia é _difícil de impressionar_"
+   },
+   "tr": {
+    "t": "5. _tek başına da_ iyi ol",
+    "s": "bir akşam yemeği, bir yolculuk, koca bir pazar tek başına",
+    "c": "kendi yalnızlığından keyif alan birini _etkilemek zordur_"
+   }
+  }
+ ]
+}

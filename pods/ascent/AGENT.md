@@ -71,6 +71,9 @@ Regarde **toujours** la planche de chaque langue, puis les slides en taille rée
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans la liste, par vues.
 
 Faits au 10/12 : as-001 (« Reading List For Beginner Polymaths », 81,1 k), déposé le jour du lancement dans les sept langues.
+Faits au 11/12 : as-002 (Yale, 32,3 k ; « Free » retiré du titre, refusé par le contrôle anti-pub), as-003 (« Rabbit Holes Worth Falling Down », 43,3 k), as-004 (« 4 habits » → « 5 habits », 15,2 k), as-005 (l'Odyssée, 22,5 k ; slide d'appli SANS numéro, le titre compte 5 leçons de l'Odyssée) déposés dans les sept langues. En attente : as-006 (« Rabbit Holes For Curious Minds » : sa couverture retouchée pas au niveau), « words for the feelings you can't explain » (51,9 k, 10 slides photo à retoucher une à une), « How to Read Anyone Like Sherlock Holmes » (2 slides, papier kraft : aucune autre page kraft de lui pour la slide d'appli).
+- **Ses gabarits** (`bloc.police`) : par défaut Instrument Serif + Fira Sans Condensed (as-001) ; `"livre"` : Crimson Text pour tout (Yale 47,2 px blanc ; « 4 habits » 34,8 px gris sur crème), en grec EB Garamond, avec `motSeul: true` (il laisse un mot seul en dernière ligne) ; `"papier"` : titres Instrument Serif, texte Inter Display (opsz 32) (« Rabbit Holes » crème 37,8 px, Odyssée et « Curious Minds » noir 46 px). `puce: "numéro"` : liste numérotée « • 1. … » (Sherlock).
+- **`npm run fond` n'avance que pendant une commande** (le conteneur dort entre deux appels) : attends-le dans une commande (`timeout 1500 npm run fond -- as-NNN`). Il réécrit le post à la fin : ne régénère pas le post pendant qu'il tourne.
 
 ## Règles
 

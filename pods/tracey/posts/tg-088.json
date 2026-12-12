@@ -1,0 +1,113 @@
+{
+ "id": "tg-088",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ad4fd187-9056-40c0-9e32-5f26d5d4b797",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-051 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-088). Slide Calyra (repas 215e1155, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-bal). Les autres : images existantes.",
+ "titre": {
+  "en": "5 signs your brain is finally healing from brain rot"
+ },
+ "legendes": {
+  "en": "#brainrot #focus #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-088.jpg": "215e1155-909a-434a-bd6c-a8b2db5bbcec",
+  "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-088.jpg",
+   "en": {
+    "titre": "5 signs your brain is\nfinally healing from brain rot",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/film-canape.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you sit through a film",
+    "accroche": "two hours and _no phone_ in hand",
+    "colonne": [
+     "following one story from start to end without reaching for your phone is a clear sign your attention is coming back"
+    ],
+    "chute": "notice how long you last this week"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-088.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you want real food",
+    "accroche": "cravings for _real_ meals",
+    "colonne": [
+     "a brain that isn't chasing constant stimulation often starts wanting a proper plate too",
+     "i look at what's in my meals with the calyra app, and lately it's mostly things i cooked myself"
+    ],
+    "chute": "eggs and toast, made at home"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you enjoy the quiet",
+    "accroche": "an empty minute is _not scary_ anymore",
+    "colonne": [
+     "sitting by a window without grabbing your phone and just looking out means your brain tolerates quiet again"
+    ],
+    "chute": "next time you wait, leave it in your pocket"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-bal.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you notice small details",
+    "accroche": "a _crowd_ becomes _a hundred stories_",
+    "colonne": [
+     "looking at a busy painting and spotting the little scenes inside it is something a scrolling brain can't do, and yours now can",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "find three people in the crowd"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/banc-livre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you pick up a book again",
+    "accroche": "a _long_ page feels _good_",
+    "colonne": [
+     "reading past the first page without wandering off is one of the first things to come back"
+    ],
+    "chute": "ten pages tonight, phone in another room"
+   }
+  }
+ ]
+}

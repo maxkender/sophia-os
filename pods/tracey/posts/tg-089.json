@@ -1,0 +1,113 @@
+{
+ "id": "tg-089",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "04a60ac1-8676-407c-81f1-45864cb4cfdd",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-042 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-089). Slide Calyra (repas 27c8a7cb, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-corbeaux). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 sports that really suit an adhd brain"
+ },
+ "legendes": {
+  "en": "#adhd #sports #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-089.jpg": "27c8a7cb-495c-4b12-a5af-0f60b7925c05",
+  "images/banque/a-corbeaux.jpg": "0cb24573-604c-4fff-96f6-b16e5ef35706"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-089.jpg",
+   "en": {
+    "titre": "10/10 sports that really suit\nan adhd brain",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ping-pong.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "table tennis",
+    "accroche": "rallies so _fast_ you can't _drift_",
+    "colonne": [
+     "a ball that's back before you've thought about it keeps your attention locked on the table"
+    ],
+    "chute": "most community centres have a table, ask for a game"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-089.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real meal after training",
+    "accroche": "a _proper_ plate after you _move_",
+    "colonne": [
+     "eating well after sport helps you feel steady for the rest of the day, and it's easy to see what you actually ate",
+     "i check my plates with the calyra app after a session to see what's in them"
+    ],
+    "chute": "beef, rice and broccoli after a game"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/squash.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "squash",
+    "accroche": "four walls, _no_ downtime",
+    "colonne": [
+     "there are no breaks in a rally, so your mind has no room to wander"
+    ],
+    "chute": "book a court for 30 minutes, it's plenty"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-corbeaux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "movement in paintings",
+    "accroche": "see _motion_ in _stillness_",
+    "colonne": [
+     "museums are full of birds, riders and dancers, and looking for the movement in a still painting is a calm cooldown after training",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "five minutes after your session"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/volley.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "volleyball",
+    "accroche": "one ball, _six_ people, no pauses",
+    "colonne": [
+     "quick turns and team signals keep you in the game, and the rotation gives you a new job every point"
+    ],
+    "chute": "many cities have a free beginner night"
+   }
+  }
+ ]
+}

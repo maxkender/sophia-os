@@ -1,0 +1,113 @@
+{
+ "id": "tg-090",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e921b6a5-ca17-4bac-8025-3c888daedbbb",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-059 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-090). Slide Calyra (repas 1a9320bd, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-pompei-nuit). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 brain skills you can learn in a day"
+ },
+ "legendes": {
+  "en": "#brain #skills #learning #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-090.jpg": "1a9320bd-f55c-418a-8e9a-30c9fbd40cd7",
+  "images/banque/a-pompei-nuit.jpg": "1053aed0-74d2-4875-91e3-062942b21709"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-090.jpg",
+   "en": {
+    "titre": "10/10 brain skills you can\nlearn in a day",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/origami.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "folding a paper crane",
+    "accroche": "one sheet, _twenty_ folds, one shape",
+    "colonne": [
+     "following folding steps trains spatial thinking, and you finish with something you can hold"
+    ],
+    "chute": "watch one tutorial, then fold it again without it"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-090.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "estimating a portion",
+    "accroche": "_eyeball_ a plate, then _check_",
+    "colonne": [
+     "guessing how much protein or carbs is on a plate, then checking, trains your sense of food faster than reading about it",
+     "i check my guess with the calyra app after each meal, and i'm getting closer"
+    ],
+    "chute": "egg, avocado and toast: guess first"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/rubik.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "solving a cube",
+    "accroche": "a method you can learn in _an afternoon_",
+    "colonne": [
+     "the beginner method has seven short steps, and repeating them builds pattern memory quickly"
+    ],
+    "chute": "learn the first layer today"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-pompei-nuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "spotting a painter's style",
+    "accroche": "see one painting and _name the painter_",
+    "colonne": [
+     "after a few examples you start recognising brushwork and light, and that's a skill you keep",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at three paintings by the same artist"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/corde.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tying useful knots",
+    "accroche": "three knots, _one rope_",
+    "colonne": [
+     "learning a few knots trains your hands and your memory together, and you'll use them for years"
+    ],
+    "chute": "start with the bowline, it's the classic"
+   }
+  }
+ ]
+}

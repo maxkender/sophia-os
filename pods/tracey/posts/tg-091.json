@@ -1,0 +1,113 @@
+{
+ "id": "tg-091",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c60d2f7b-d380-421a-ad04-bc2d40fb4773",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-049 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-091). Slide Calyra (repas 109c90be, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-trone-or). Les autres : images existantes.",
+ "titre": {
+  "en": "5 easy changes that make it easier to focus with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-091.jpg": "109c90be-b1a2-4e76-bb5f-e3b764dbfecd",
+  "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-091.jpg",
+   "en": {
+    "titre": "5 easy changes that make it\neasier to focus with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ecran-gris.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a grey screen",
+    "accroche": "take the _colour_ out of the _scroll_",
+    "colonne": [
+     "a greyscale screen makes apps less tempting, so picking up your phone stops being a treat"
+    ],
+    "chute": "it's one switch in your accessibility settings"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-091.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "eat before you start",
+    "accroche": "no _hunger_ in the middle of _the task_",
+    "colonne": [
+     "a proper plate before a long task means you won't get up after ten minutes to look for food",
+     "i check what's on my plate with the calyra app, so i know it has some protein in it"
+    ],
+    "chute": "eggs and avocado, ready in ten minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etirement.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "stand up every 30 minutes",
+    "accroche": "a _short_ stretch, a _fresh_ start",
+    "colonne": [
+     "a minute of moving resets your seat and your attention, and you come back to the task clearer"
+    ],
+    "chute": "set a quiet alarm and stretch your arms"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-trone-or.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one idea from art",
+    "accroche": "five minutes of _curiosity_",
+    "colonne": [
+     "learning one fact about a painting before you start work gives your brain a small, easy win to build on",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting, one fact"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/casque-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "headphones on, no music",
+    "accroche": "a _signal_ for _everyone_ and for you",
+    "colonne": [
+     "wearing headphones with nothing playing tells others you're busy and tells your brain it's time to start"
+    ],
+    "chute": "put them on before you open the first tab"
+   }
+  }
+ ]
+}

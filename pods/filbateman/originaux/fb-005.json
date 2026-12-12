@@ -1,0 +1,234 @@
+{
+  "source_id": "fb-005",
+  "compte": "intellectuelathlete",
+  "source": {
+    "url": "https://www.tiktok.com/@intellectuelathlete/photo/7699506891763748129",
+    "vues": 471000,
+    "publie_le": "2026-10-22",
+    "accroche": "pov : lifemaxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@intellectuelathlete/photo/7699506891763748129",
+  "titre": "pov : lifemaxxing #lifemaxxing #lockin #studentlife #discipline #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7680674109893643040",
+  "inspirations": [],
+  "notes": "Remake d un post de @intellectuelathlete (471 k, 22/10, 8 slides, en tête de « Posts prouvés à refaire »). Comme fb-004 : seule sa couverture porte un texte, chaque autre slide reçoit une courte activité en anglais, sans durée inventée. Ce post reprend quatre photos déjà livrées hier dans fb-004 (sa salle, son bol, son MMA, son labo) : sa salle passe par une photo de la banque sur l image propre (0b4612b4), la référence garde sa slide ; son bol, son MMA et son labo ne sont pas repris. Couverture : son texte effacé (masque jaune), floutés : le sticker Intel, la marque du laptop, la barre des tâches, les onglets du navigateur et la barre de contacts. Notes : le sticker Intel flouté. Ne sont pas reprises : ses écrans de code (logo YouTube, onglets, barre des tâches) et sa capture d appli fitness. Slide 3, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur un bol poulet grillé et riz de la banque (09e4a672), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7699506891763748129/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7699506891763748129",
+      "slide": 1
+    },
+    "images/source/7699506891763748129/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7699506891763748129",
+      "slide": 2
+    },
+    "images/source/7699506891763748129/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7699506891763748129",
+      "slide": 7
+    },
+    "images/banque/main-halteres.jpg": {
+      "source": "banque",
+      "banque": "0b4612b4-9962-4dcc-8c4e-02640402a4e0"
+    },
+    "images/banque/bol-noir-poulet-riz.jpg": {
+      "source": "banque",
+      "banque": "09e4a672-8e91-497d-b237-d7dc5c24d5c2"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7699506891763748129/1.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            305,
+            915,
+            460,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "intel",
+          "type": "flou",
+          "box": [
+            525,
+            1000,
+            80,
+            80
+          ],
+          "doux": 8
+        },
+        {
+          "id": "marque-laptop",
+          "type": "flou",
+          "box": [
+            110,
+            1410,
+            90,
+            130
+          ],
+          "doux": 8
+        },
+        {
+          "id": "barre-taches",
+          "type": "flou",
+          "box": [
+            490,
+            550,
+            260,
+            75
+          ],
+          "doux": 8
+        },
+        {
+          "id": "onglets",
+          "type": "flou",
+          "box": [
+            0,
+            0,
+            570,
+            125
+          ],
+          "doux": 8
+        },
+        {
+          "id": "contacts",
+          "type": "flou",
+          "box": [
+            0,
+            575,
+            200,
+            310
+          ],
+          "doux": 8
+        },
+        {
+          "id": "contacts-haut",
+          "type": "flou",
+          "box": [
+            0,
+            580,
+            70,
+            130
+          ],
+          "doux": 8
+        },
+        {
+          "id": "contacts-bas",
+          "type": "flou",
+          "box": [
+            0,
+            770,
+            200,
+            110
+          ],
+          "doux": 8
+        },
+        {
+          "id": "barre-laptop",
+          "type": "flou",
+          "box": [
+            0,
+            880,
+            160,
+            190
+          ],
+          "doux": 8
+        },
+        {
+          "id": "initiales",
+          "type": "flou",
+          "box": [
+            0,
+            585,
+            50,
+            75
+          ],
+          "doux": 10
+        },
+        {
+          "id": "icones-laptop",
+          "type": "flou",
+          "box": [
+            0,
+            1005,
+            90,
+            80
+          ],
+          "doux": 10
+        }
+      ],
+      "texte_overlay": "pov : lifemaxxing",
+      "legende_banque": "a desk at night with a monitor full of statistics notes, an open laptop and a tablet with handwritten maths",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-005/1.jpg",
+      "media_id": "53426622-ea1d-44dc-bb61-ffd157335246"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7699506891763748129/2.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/main-halteres.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Gym before class",
+      "legende_banque": "a man s hand next to a pair of dumbbells on a dark rubber gym floor",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-005/2.jpg",
+      "media_id": "4ab3ae3e-83e7-469f-9915-17a685812099"
+    },
+    {
+      "position": 3,
+      "image": "images/banque/bol-noir-poulet-riz.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a black bowl of white rice with grilled chicken pieces and scrambled egg, a fork on the side",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-005/3.jpg",
+      "media_id": "408904a1-70eb-454a-9dc5-d9cf1a93756c"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7699506891763748129/7.jpg",
+      "zones": [
+        {
+          "id": "intel",
+          "type": "flou",
+          "box": [
+            620,
+            505,
+            115,
+            90
+          ],
+          "doux": 8
+        }
+      ],
+      "texte_overlay": "Machine learning notes",
+      "legende_banque": "an open notebook with handwritten gradient descent maths next to a dark laptop on a wooden desk",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-005/4.jpg",
+      "media_id": "49a4ea35-21c4-46a0-8d77-1945b1233623"
+    }
+  ]
+}

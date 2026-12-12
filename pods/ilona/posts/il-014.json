@@ -1,0 +1,821 @@
+{
+ "id": "il-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+  "vues": 25700,
+  "publie_le": "2026-05-19",
+  "accroche": "“me das asco con tu piel, perdón”"
+ },
+ "titre": {
+  "es": "“me das asco con tu piel, perdón”",
+  "en": "“your skin grosses me out, sorry”",
+  "hu": "“bocs, de undorodom a bőrödtől”",
+  "sr": "“gadi mi se tvoja koža, izvini”",
+  "it": "“la tua pelle mi fa schifo, scusa”",
+  "pt-BR": "“sua pele me dá nojo, desculpa”",
+  "ro": "“îmi e scârbă de pielea ta, scuze”"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 25,7 k vues (19/05). Sa couverture et sa slide 2 (son visage) remplacées par des photos de la banque (une fille de dos devant une librairie ; une fille blonde de dos au coucher du soleil) ; les marques de ses produits (slides 5, 6, 8) floutées ; sa slide 7 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : un bol de yaourt, granola et fraises de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7641630216279821601/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 1
+  },
+  "images/banque/fille-librairie.jpg": {
+   "source": "banque",
+   "banque": "088ad524-dad1-402b-98e6-ddea75a4f37d"
+  },
+  "images/source/7641630216279821601/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 2
+  },
+  "images/banque/blonde-main-coucher.jpg": {
+   "source": "banque",
+   "banque": "0086e814-42de-41da-9d31-80578de42f46"
+  },
+  "images/source/7641630216279821601/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 3
+  },
+  "images/source/7641630216279821601/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 4
+  },
+  "images/source/7641630216279821601/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 5
+  },
+  "images/source/7641630216279821601/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 6
+  },
+  "images/source/7641630216279821601/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7641630216279821601",
+   "slide": 8
+  },
+  "images/banque/yaourt-granola-fraises.jpg": {
+   "source": "banque",
+   "banque": "416653e0-1de4-4823-8560-1fe4a475d5a3"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7641630216279821601/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-librairie.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      264,
+      1127,
+      549,
+      132
+     ],
+     "ecrire": [
+      230,
+      1143,
+      616,
+      360
+     ],
+     "taille": 43.1,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "“me das asco con tu piel, perdón”"
+   },
+   "en": {
+    "t": "“your skin grosses me out, sorry”"
+   },
+   "hu": {
+    "t": "“bocs, de undorodom a bőrödtől”"
+   },
+   "sr": {
+    "t": "“gadi mi se tvoja koža, izvini”"
+   },
+   "it": {
+    "t": "“la tua pelle mi fa schifo, scusa”"
+   },
+   "pt-BR": {
+    "t": "“sua pele me dá nojo, desculpa”"
+   },
+   "ro": {
+    "t": "“îmi e scârbă de pielea ta, scuze”"
+   }
+  },
+  {
+   "image": "images/source/7641630216279821601/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-main-coucher.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      411,
+      1176,
+      256,
+      81
+     ],
+     "ecrire": [
+      377,
+      1192,
+      324,
+      309
+     ],
+     "taille": 48.7,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      169,
+      1286,
+      731,
+      60
+     ],
+     "ecrire": [
+      135,
+      1302,
+      798,
+      288
+     ],
+     "taille": 29.2,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "¿y ahora?",
+    "s": "déjame decirte lo que realmente funcionó para mí:"
+   },
+   "en": {
+    "t": "what about now?",
+    "s": "let me tell you what actually worked for me:"
+   },
+   "hu": {
+    "t": "és most?",
+    "s": "elmondom, mi működött nálam igazán:"
+   },
+   "sr": {
+    "t": "a sad?",
+    "s": "da ti kažem šta je meni stvarno pomoglo:"
+   },
+   "it": {
+    "t": "e adesso?",
+    "s": "ti dico cosa ha funzionato davvero per me:"
+   },
+   "pt-BR": {
+    "t": "e agora?",
+    "s": "deixa eu te contar o que realmente funcionou pra mim:"
+   },
+   "ro": {
+    "t": "și acum?",
+    "s": "să-ți spun ce a funcționat cu adevărat pentru mine:"
+   }
+  },
+  {
+   "image": "images/source/7641630216279821601/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      87,
+      905,
+      905,
+      106
+     ],
+     "ecrire": [
+      53,
+      921,
+      972,
+      334
+     ],
+     "taille": 35.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      347,
+      1133,
+      385,
+      62
+     ],
+     "ecrire": [
+      313,
+      1149,
+      452,
+      290
+     ],
+     "taille": 29.8,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "dejar los alimentos ultraprocesados y optar por una alimentación antiinflamatoria",
+    "s": "(omega 3, vitamina C,...)"
+   },
+   "en": {
+    "t": "cutting ultra-processed food and switching to an anti-inflammatory diet",
+    "s": "(omega 3, vitamin C,...)"
+   },
+   "hu": {
+    "t": "elhagyni az ultrafeldolgozott ételeket, és gyulladáscsökkentő étrendre váltani",
+    "s": "(omega-3, C-vitamin,...)"
+   },
+   "sr": {
+    "t": "izbaciti ultraprerađenu hranu i preći na antiinflamatornu ishranu",
+    "s": "(omega 3, vitamin C,...)"
+   },
+   "it": {
+    "t": "eliminare i cibi ultraprocessati e scegliere un'alimentazione antinfiammatoria",
+    "s": "(omega 3, vitamina C,...)"
+   },
+   "pt-BR": {
+    "t": "largar os ultraprocessados e optar por uma alimentação anti-inflamatória",
+    "s": "(ômega 3, vitamina C,...)"
+   },
+   "ro": {
+    "t": "să renunți la alimentele ultraprocesate și să treci la o alimentație antiinflamatoare",
+    "s": "(omega 3, vitamina C,...)"
+   }
+  },
+  {
+   "image": "images/source/7641630216279821601/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      159,
+      607,
+      759,
+      74
+     ],
+     "ecrire": [
+      125,
+      623,
+      826,
+      302
+     ],
+     "taille": 40.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      370,
+      932,
+      338,
+      54
+     ],
+     "ecrire": [
+      336,
+      948,
+      406,
+      282
+     ],
+     "taille": 29.6,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "jugo de zanahoria todas las mañanas",
+    "s": "rico en beta-caroteno"
+   },
+   "en": {
+    "t": "carrot juice every morning",
+    "s": "rich in beta-carotene"
+   },
+   "hu": {
+    "t": "répalé minden reggel",
+    "s": "tele béta-karotinnal"
+   },
+   "sr": {
+    "t": "sok od šargarepe svako jutro",
+    "s": "bogat beta-karotenom"
+   },
+   "it": {
+    "t": "succo di carota ogni mattina",
+    "s": "ricco di beta-carotene"
+   },
+   "pt-BR": {
+    "t": "suco de cenoura toda manhã",
+    "s": "rico em betacaroteno"
+   },
+   "ro": {
+    "t": "suc de morcov în fiecare dimineață",
+    "s": "bogat în beta-caroten"
+   }
+  },
+  {
+   "image": "images/source/7641630216279821601/5.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      241,
+      931,
+      597,
+      58
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      190,
+      700,
+      600,
+      960
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      173,
+      612,
+      734,
+      65
+     ],
+     "ecrire": [
+      139,
+      628,
+      802,
+      293
+     ],
+     "taille": 42.6,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      241,
+      931,
+      597,
+      58
+     ],
+     "ecrire": [
+      207,
+      947,
+      664,
+      286
+     ],
+     "taille": 29.3,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "no lavarte la cara mañana Y noche",
+    "s": "una sola vez al día es más que suficiente"
+   },
+   "en": {
+    "t": "not washing your face morning AND night",
+    "s": "once a day is more than enough"
+   },
+   "hu": {
+    "t": "nem mosni arcot reggel ÉS este",
+    "s": "napi egyszer bőven elég"
+   },
+   "sr": {
+    "t": "ne umivati lice ujutru I uveče",
+    "s": "jednom dnevno je i više nego dovoljno"
+   },
+   "it": {
+    "t": "non lavarti il viso mattina E sera",
+    "s": "una volta al giorno è più che sufficiente"
+   },
+   "pt-BR": {
+    "t": "não lavar o rosto de manhã E à noite",
+    "s": "uma vez por dia é mais que suficiente"
+   },
+   "ro": {
+    "t": "să nu te speli pe față dimineața ȘI seara",
+    "s": "o dată pe zi e mai mult decât suficient"
+   }
+  },
+  {
+   "image": "images/source/7641630216279821601/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      60,
+      1050,
+      960,
+      350
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      166,
+      764,
+      745,
+      107
+     ],
+     "ecrire": [
+      132,
+      780,
+      812,
+      335
+     ],
+     "taille": 37.0,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      337,
+      931,
+      396,
+      60
+     ],
+     "ecrire": [
+      303,
+      947,
+      464,
+      288
+     ],
+     "taille": 28.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "encontrar los productos adecuados para MI piel",
+    "s": "nada de productos al azar."
+   },
+   "en": {
+    "t": "finding the right products for MY skin",
+    "s": "no more random products."
+   },
+   "hu": {
+    "t": "megtalálni az ÉN bőrömhöz illő termékeket",
+    "s": "semmi találomra vett termék."
+   },
+   "sr": {
+    "t": "pronaći prave proizvode za MOJU kožu",
+    "s": "nema više nasumičnih proizvoda."
+   },
+   "it": {
+    "t": "trovare i prodotti giusti per la MIA pelle",
+    "s": "niente prodotti a caso."
+   },
+   "pt-BR": {
+    "t": "encontrar os produtos certos pra MINHA pele",
+    "s": "nada de produto aleatório."
+   },
+   "ro": {
+    "t": "să găsesc produsele potrivite pentru pielea MEA",
+    "s": "gata cu produsele luate la întâmplare."
+   }
+  },
+  {
+   "image": "images/source/7641630216279821601/8.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      430,
+      220,
+      640,
+      670
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      175,
+      1133,
+      728,
+      115
+     ],
+     "ecrire": [
+      141,
+      1149,
+      796,
+      343
+     ],
+     "taille": 35.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      283,
+      1278,
+      513,
+      61
+     ],
+     "ecrire": [
+      249,
+      1294,
+      580,
+      289
+     ],
+     "taille": 29.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último, usar protector solar TODOS los días",
+    "s": "probablemente lo más importante"
+   },
+   "en": {
+    "t": "and lastly, wearing sunscreen EVERY day",
+    "s": "probably the most important part"
+   },
+   "hu": {
+    "t": "és végül: fényvédő MINDEN nap",
+    "s": "valószínűleg ez a legfontosabb"
+   },
+   "sr": {
+    "t": "i na kraju, krema za sunčanje SVAKOG dana",
+    "s": "verovatno najvažnije"
+   },
+   "it": {
+    "t": "e infine, usare la crema solare TUTTI i giorni",
+    "s": "probabilmente la cosa più importante"
+   },
+   "pt-BR": {
+    "t": "e por último, usar protetor solar TODOS os dias",
+    "s": "provavelmente o mais importante"
+   },
+   "ro": {
+    "t": "și în final, protecție solară ÎN FIECARE zi",
+    "s": "probabil cel mai important"
+   }
+  },
+  {
+   "image": "images/banque/yaourt-granola-fraises.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

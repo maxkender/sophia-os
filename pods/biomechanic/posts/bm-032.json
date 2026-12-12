@@ -1,0 +1,732 @@
+{
+ "id": "bm-032",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7706148313459854593",
+  "vues": 134000,
+  "publie_le": "2026-11-09",
+  "accroche": "-But, we eat the same food (vrai miel / faux miel, levain / pain blanc, beurre / margarine, eau de source / eau du robinet)"
+ },
+ "titre": {
+  "en": "food swaps tierlist for optimal health",
+  "it": "tierlist degli alimenti per la salute",
+  "hu": "ételcsere tierlist az egészségért",
+  "sr": "tierlista namirnica za zdravlje",
+  "ro": "tierlist alimente pentru sănătate",
+  "de": "essen tierlist für deine gesundheit",
+  "tr": "sağlık için gıda tier listesi"
+ },
+ "legendes": {
+  "en": "which swap are you making first? 🍯 #food #health #biohacking #nutrition #wellness",
+  "it": "quale cambio fai per primo? 🍯 #cibo #salute #biohacking #nutrizione #benessere",
+  "hu": "melyik cserével kezded? 🍯 #étel #egészség #biohacking #táplálkozás #wellness",
+  "sr": "koju zamenu praviš prvu? 🍯 #hrana #zdravlje #biohacking #ishrana #wellness",
+  "ro": "ce schimbare faci prima? 🍯 #mâncare #sănătate #biohacking #nutriție #wellness",
+  "de": "welchen tausch machst du zuerst? 🍯 #essen #gesundheit #biohacking #ernährung #wellness",
+  "tr": "ilk hangi değişikliği yapıyorsun? 🍯 #yemek #sağlık #biohacking #beslenme #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 12/12 (règle du 09/12) du post prouvé de @evofaceprime 7706148313459854593 (134 k vues au 12/12, 09/11, 5 slides). Son format (fond bleu, « -But, we eat the same food », puis des comparaisons « vrai miel / faux miel », « levain / pain blanc », « beurre / margarine », « eau de source / eau du robinet » avec des affirmations non sourcées) est refait au gabarit exact de @thebiomechanic : même thème (les mêmes aliments, mieux choisis), en tier list F→S, avec nos propres faits. Pas de type_bleo : remake, le lien du post en source. Son « eau du robinet » est corrigée (elle est sûre et contrôlée en Europe et aux États-Unis). Élément Calyra (slide 10, A tier) « A Plate You Tracked » : photo de repas de la banque (tartines aux œufs), sans logo, l'appli nommée une fois avec le mot appli, calories et protéines estimées. Photo de pain de mie cadrée sous le sachet de marque (y 0,73). Faits : contrôle UE 2022-2023 « From the hives », 46 % des miels importés suspects d'ajout de sirops (Commission européenne, JRC, mars 2023) ; aliments ultra-transformés, 55 % des calories des Américains d'un an et plus en 2021-2023 et 53 % chez les adultes (CDC, NCHS Data Brief n° 536, 2025) ; pain blanc ~2,4 g de fibres pour 100 g contre ~6-7 g pour le pain complet (USDA FoodData Central) ; beurre, ~7 g d'acides gras saturés par cuillère à soupe (USDA), limite < 10 % de l'énergie, ~22 g pour 2 000 kcal (OMS, Dietary Guidelines for Americans) ; ~240 000 particules de plastique par litre d'eau en bouteille (Qian et al., PNAS 2024) ; fermentation au levain et dégradation de l'acide phytique (Lopez et al., J Agric Food Chem 2003 ; Leenhardt et al., J Agric Food Chem 2005) ; vitamines des fruits et légumes surgelés comparables aux frais conservés quelques jours (Li et al., J Food Compos Anal 2017 ; Bouzari et al., J Agric Food Chem 2015) ; régime méditerranéen à l'huile d'olive vierge extra et santé cardiovasculaire (Estruch et al., NEJM 2018, PREDIMED) ; stabilité de l'huile d'olive vierge extra à la cuisson (Guillaume et al., Acta Sci Nutr Health 2018) ; l'autosurveillance de l'alimentation est associée à une perte de poids plus grande (Burke et al., J Am Diet Assoc 2011, revue systématique) ; régime ultra-transformé, ~500 kcal de plus par jour qu'un régime non transformé (Hall et al., Cell Metabolism 2019, NIH). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/encas.jpg",
+   "en": {
+    "lignes": [
+     "Food Swaps Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Alimenti",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Ételcsere Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Namirnica",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Alimente",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Essen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Gıda Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-miel.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "F",
+    "nom": "Syrup Sold As Honey",
+    "paragraphes": [
+     "In a 2023 EU check of imported honey, 46 % of the samples were suspected of being cut with cheap sugar syrups.",
+     "Buy from a local beekeeper or a brand you trust, and read where it comes from."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Sciroppo Venduto come Miele",
+    "paragraphes": [
+     "In un controllo UE del 2023 sul miele importato, il 46 % dei campioni era sospettato di essere allungato con sciroppi di zucchero economici.",
+     "Compra da un apicoltore locale o da un marchio di cui ti fidi, e guarda da dove viene."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Méznek Eladott Szirup",
+    "paragraphes": [
+     "Egy 2023-as uniós ellenőrzésen az importált mézminták 46 %-ánál merült fel, hogy olcsó cukorsziruppal hígították.",
+     "Vegyél helyi méhésztől vagy megbízható márkától, és nézd meg, honnan származik."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Sirup Prodat kao Med",
+    "paragraphes": [
+     "U kontroli EU iz 2023. godine, za 46 % uzoraka uvoznog meda postojala je sumnja da je razblažen jeftinim šećernim sirupom.",
+     "Kupuj od lokalnog pčelara ili proizvođača kom veruješ, i pogledaj odakle med dolazi."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Sirop Vândut ca Miere",
+    "paragraphes": [
+     "Într-un control UE din 2023 la mierea importată, 46 % din probe au fost suspectate că erau diluate cu siropuri ieftine de zahăr.",
+     "Cumpără de la un apicultor local sau de la un producător în care ai încredere și uită-te de unde vine."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Sirup Als Honig Verkauft",
+    "paragraphes": [
+     "Bei einer EU-Kontrolle von importiertem Honig 2023 standen 46 % der Proben im Verdacht, mit billigem Zuckersirup gestreckt zu sein.",
+     "Kauf beim Imker in deiner Nähe oder bei einer Marke, der du vertraust, und schau, woher er kommt."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bal Diye Satılan Şurup",
+    "paragraphes": [
+     "AB'nin 2023'te ithal bal üzerinde yaptığı kontrolde örneklerin %46'sının ucuz şeker şuruplarıyla karıştırıldığından şüphelenildi.",
+     "Yerel bir arıcıdan ya da güvendiğin bir markadan al ve nereden geldiğine bak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-chips.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Ultra-Processed Snacks All Day",
+    "paragraphes": [
+     "Ultra-processed foods now make up more than half of the calories adults eat in the US.",
+     "Chips, biscuits and sweet bars are easy to overeat. Keep them as a treat, not a meal."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Snack Ultra-Processati Tutto il Giorno",
+    "paragraphes": [
+     "Negli Stati Uniti i cibi ultra-processati sono ormai più della metà delle calorie che mangiano gli adulti.",
+     "Patatine, biscotti e barrette dolci si mangiano troppo facilmente. Tienili come sfizio, non come pasto."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Ultrafeldolgozott Nasi Egész Nap",
+    "paragraphes": [
+     "Az Egyesült Államokban a felnőttek kalóriáinak már több mint felét ultrafeldolgozott ételek adják.",
+     "A chipset, a kekszet és az édes szeleteket könnyű túlenni. Legyenek csemegék, ne étkezések."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Ultra-Prerađene Grickalice Ceo Dan",
+    "paragraphes": [
+     "U SAD ultra-prerađena hrana sada čini više od polovine kalorija koje odrasli pojedu.",
+     "Čips, keks i slatke pločice se lako prejedu. Neka budu poslastica, a ne obrok."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Gustări Ultraprocesate Toată Ziua",
+    "paragraphes": [
+     "În SUA, alimentele ultraprocesate fac acum mai mult de jumătate din caloriile pe care le mănâncă adulții.",
+     "Chipsurile, biscuiții și batoanele dulci se mănâncă prea ușor. Păstrează-le ca răsfăț, nu ca masă."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Den Ganzen Tag Ultraverarbeitete Snacks",
+    "paragraphes": [
+     "In den USA machen ultraverarbeitete Lebensmittel inzwischen mehr als die Hälfte der Kalorien aus, die Erwachsene essen.",
+     "Chips, Kekse und süße Riegel isst man leicht zu viel. Gönn sie dir als Ausnahme, nicht als Mahlzeit."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bütün Gün Ultra İşlenmiş Atıştırmalık",
+    "paragraphes": [
+     "ABD'de ultra işlenmiş gıdalar artık yetişkinlerin yediği kalorilerin yarısından fazlasını oluşturuyor.",
+     "Cips, bisküvi ve tatlı barlar kolayca fazla yenir. Onları öğün değil, ara sıra bir keyif olarak tut."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-painblanc.jpg",
+   "cadrage": {
+    "y": 0.73
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Soft White Bread",
+    "paragraphes": [
+     "White bread loses most of the grain's bran, and with it more than half of the fibre you'd get from wholemeal.",
+     "Pick wholemeal when you can: it keeps you full for longer."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Pane Bianco Morbido",
+    "paragraphes": [
+     "Il pane bianco perde quasi tutta la crusca del chicco, e con lei più della metà delle fibre del pane integrale.",
+     "Scegli l'integrale quando puoi: ti sazia più a lungo."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Puha Fehér Kenyér",
+    "paragraphes": [
+     "A fehér kenyérből szinte teljesen hiányzik a gabona korpája, és vele a teljes kiőrlésű kenyér rostjainak több mint fele.",
+     "Ha teheted, válassz teljes kiőrlésűt: tovább tart jóllakottan."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Mekani Beli Hleb",
+    "paragraphes": [
+     "Beli hleb gubi skoro svu mekinju iz zrna, a sa njom i više od polovine vlakana koja bi dobio iz integralnog.",
+     "Kad možeš, uzmi integralni: duže te drži sitim."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Pâine Albă Pufoasă",
+    "paragraphes": [
+     "Pâinea albă pierde aproape tot tărâțul bobului și, odată cu el, mai mult de jumătate din fibrele pâinii integrale.",
+     "Alege integrală când poți: te ține sătul mai mult timp."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Weiches Weißbrot",
+    "paragraphes": [
+     "Weißbrot verliert fast die ganze Kleie des Korns und damit mehr als die Hälfte der Ballaststoffe von Vollkornbrot.",
+     "Nimm Vollkorn, wenn du kannst: Es hält dich länger satt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Yumuşak Beyaz Ekmek",
+    "paragraphes": [
+     "Beyaz ekmek tahılın kepeğinin neredeyse tamamını, onunla birlikte de tam buğday ekmeğindeki lifin yarısından fazlasını kaybeder.",
+     "Yapabildiğinde tam buğdayı seç: seni daha uzun süre tok tutar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-beurre.jpg",
+   "cadrage": {
+    "y": 0.92
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Butter On Everything",
+    "paragraphes": [
+     "Real butter is a simple food, but one tablespoon brings about 7 g of saturated fat, a third of a typical day's limit.",
+     "Enjoy it on bread, and cook most days with olive oil."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Burro su Tutto",
+    "paragraphes": [
+     "Il burro vero è un alimento semplice, ma un cucchiaio porta circa 7 g di grassi saturi, un terzo del limite di una giornata tipo.",
+     "Goditelo sul pane, e cucina quasi sempre con olio d'oliva."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Vaj Mindenre",
+    "paragraphes": [
+     "Az igazi vaj egyszerű étel, de egy evőkanál kb. 7 g telített zsírt ad, egy átlagos nap ajánlott felső határának harmadát.",
+     "Edd kenyéren, főzni pedig a legtöbb nap olívaolajjal főzz."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Puter na Svemu",
+    "paragraphes": [
+     "Pravi puter je jednostavna namirnica, ali jedna kašika donosi oko 7 g zasićenih masti, trećinu dnevne granice.",
+     "Uživaj u njemu na hlebu, a većinu dana kuvaj na maslinovom ulju."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Unt pe Orice",
+    "paragraphes": [
+     "Untul adevărat e un aliment simplu, dar o lingură aduce cam 7 g de grăsimi saturate, o treime din limita unei zile obișnuite.",
+     "Bucură-te de el pe pâine și gătește în majoritatea zilelor cu ulei de măsline."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Butter Auf Allem",
+    "paragraphes": [
+     "Echte Butter ist ein einfaches Lebensmittel, aber ein Esslöffel bringt etwa 7 g gesättigte Fette, ein Drittel der üblichen Tagesgrenze.",
+     "Genieß sie aufs Brot und koch an den meisten Tagen mit Olivenöl."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Her Şeye Tereyağı",
+    "paragraphes": [
+     "Gerçek tereyağı sade bir besindir ama bir yemek kaşığı yaklaşık 7 g doymuş yağ verir; bu, sıradan bir günün sınırının üçte biridir.",
+     "Ekmeğinde tadını çıkar, çoğu gün yemeği zeytinyağıyla pişir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-bouteille.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Bottled Water Only",
+    "paragraphes": [
+     "A 2024 study counted about 240,000 tiny plastic particles in an average litre of bottled water.",
+     "In most of Europe and the US, tap water is safe and tested often. A filter jug helps if you don't like the taste."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Solo Acqua in Bottiglia",
+    "paragraphes": [
+     "Uno studio del 2024 ha contato circa 240.000 minuscole particelle di plastica in un litro medio di acqua in bottiglia.",
+     "In gran parte d'Europa e negli Stati Uniti l'acqua del rubinetto è sicura e controllata spesso. Se non ti piace il sapore, usa una caraffa filtrante."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak Palackozott Víz",
+    "paragraphes": [
+     "Egy 2024-es vizsgálat átlagosan kb. 240 000 apró műanyagrészecskét talált egy liter palackozott vízben.",
+     "Európa nagy részén és az Egyesült Államokban a csapvíz biztonságos és gyakran ellenőrzik. Ha nem ízlik, használj szűrőkancsót."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Samo Flaširana Voda",
+    "paragraphes": [
+     "Studija iz 2024. izbrojala je oko 240.000 sitnih čestica plastike u prosečnom litru flaširane vode.",
+     "U većem delu Evrope i u SAD voda iz česme je bezbedna i često se proverava. Ako ti ne prija ukus, koristi bokal sa filterom."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar Apă Îmbuteliată",
+    "paragraphes": [
+     "Un studiu din 2024 a numărat circa 240.000 de particule mici de plastic într-un litru obișnuit de apă îmbuteliată.",
+     "În cea mai mare parte a Europei și în SUA, apa de la robinet e sigură și verificată des. Dacă nu-ți place gustul, folosește o cană cu filtru."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Wasser Aus Der Flasche",
+    "paragraphes": [
+     "Eine Studie von 2024 zählte rund 240.000 winzige Plastikteilchen in einem durchschnittlichen Liter Flaschenwasser.",
+     "In den meisten Teilen Europas und in den USA ist Leitungswasser sicher und wird oft geprüft. Wenn dir der Geschmack nicht passt, hilft ein Filterkrug."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece Şişe Suyu",
+    "paragraphes": [
+     "2024'teki bir çalışma, ortalama bir litre şişe suyunda yaklaşık 240.000 küçük plastik parçacık saydı.",
+     "Avrupa'nın çoğunda ve ABD'de musluk suyu güvenlidir ve sık denetlenir. Tadını sevmiyorsan filtreli sürahi kullan."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-levain.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Sourdough Bread",
+    "paragraphes": [
+     "The long fermentation of sourdough breaks down part of the phytic acid in flour, which helps your body absorb its minerals.",
+     "Look for a real sourdough with just flour, water and salt on the label."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Pane a Lievito Madre",
+    "paragraphes": [
+     "La lunga fermentazione del lievito madre scompone parte dell'acido fitico della farina, e così il corpo assorbe meglio i suoi minerali.",
+     "Cerca un vero pane a lievito madre con solo farina, acqua e sale in etichetta."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kovászos Kenyér",
+    "paragraphes": [
+     "A kovászos kenyér hosszú erjedése lebontja a liszt fitinsavának egy részét, így a szervezeted jobban felveszi az ásványi anyagait.",
+     "Keress igazi kovászos kenyeret, amelynek címkéjén csak liszt, víz és só szerepel."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Hleb od Kiselog Testa",
+    "paragraphes": [
+     "Dugo vrenje kiselog testa razgrađuje deo fitinske kiseline iz brašna, pa telo lakše upija njegove minerale.",
+     "Traži pravi hleb od kiselog testa sa samo brašnom, vodom i solju na deklaraciji."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Pâine cu Maia",
+    "paragraphes": [
+     "Fermentarea lungă a pâinii cu maia descompune o parte din acidul fitic din făină, așa că organismul absoarbe mai bine mineralele ei.",
+     "Caută o pâine cu maia adevărată, cu doar făină, apă și sare pe etichetă."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Sauerteigbrot",
+    "paragraphes": [
+     "Die lange Gärung von Sauerteig baut einen Teil der Phytinsäure im Mehl ab, so nimmt dein Körper dessen Mineralstoffe besser auf.",
+     "Such ein echtes Sauerteigbrot, auf dem nur Mehl, Wasser und Salz stehen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Ekşi Mayalı Ekmek",
+    "paragraphes": [
+     "Ekşi mayanın uzun fermantasyonu undaki fitik asidin bir kısmını parçalar, böylece vücudun mineralleri daha iyi emer.",
+     "Etiketinde sadece un, su ve tuz yazan gerçek bir ekşi mayalı ekmek ara."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-surgeles.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Frozen Fruit And Veg",
+    "paragraphes": [
+     "Frozen fruit and vegetables are picked ripe and frozen within hours, and studies find their vitamins hold up as well as fresh ones kept a few days in the fridge.",
+     "Cheap, fast, and nothing goes to waste."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Frutta e Verdura Surgelate",
+    "paragraphes": [
+     "Frutta e verdura surgelate si raccolgono mature e si congelano in poche ore, e gli studi trovano che conservano le vitamine quanto quelle fresche tenute qualche giorno in frigo.",
+     "Economiche, veloci e non si butta niente."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Fagyasztott Gyümölcs és Zöldség",
+    "paragraphes": [
+     "A fagyasztott gyümölcsöt és zöldséget éretten szedik és órákon belül lefagyasztják, a kutatások szerint pedig ugyanúgy megőrzi a vitaminjait, mint a néhány napig hűtőben tartott friss.",
+     "Olcsó, gyors, és semmi nem megy kárba."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Smrznuto Voće i Povrće",
+    "paragraphes": [
+     "Smrznuto voće i povrće se bere zrelo i zamrzava u roku od nekoliko sati, a studije pokazuju da čuva vitamine jednako kao sveže koje stoji par dana u frižideru.",
+     "Jeftino, brzo i ništa se ne baca."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Fructe și Legume Congelate",
+    "paragraphes": [
+     "Fructele și legumele congelate sunt culese coapte și congelate în câteva ore, iar studiile arată că își păstrează vitaminele la fel de bine ca cele proaspete ținute câteva zile în frigider.",
+     "Ieftine, rapide și nu se aruncă nimic."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Tiefkühlobst und -Gemüse",
+    "paragraphes": [
+     "Tiefkühlobst und -gemüse werden reif geerntet und innerhalb von Stunden eingefroren, und Studien zeigen, dass sie ihre Vitamine so gut halten wie frische, die ein paar Tage im Kühlschrank lagen.",
+     "Günstig, schnell, und nichts landet im Müll."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Dondurulmuş Meyve ve Sebze",
+    "paragraphes": [
+     "Dondurulmuş meyve ve sebzeler olgunken toplanır ve birkaç saat içinde dondurulur; araştırmalar vitaminlerini, buzdolabında birkaç gün bekleyen tazeler kadar koruduğunu gösteriyor.",
+     "Ucuz, hızlı ve hiçbir şey çöpe gitmez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-olive.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Extra Virgin Olive Oil",
+    "paragraphes": [
+     "Extra virgin olive oil is the base of the Mediterranean diet, and in Spain's large PREDIMED trial it went hand in hand with better heart health.",
+     "Use it for cooking and on salads: it handles normal pan temperatures well."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Olio Extravergine d'Oliva",
+    "paragraphes": [
+     "L'olio extravergine è la base della dieta mediterranea, e nel grande studio spagnolo PREDIMED è andato di pari passo con un cuore più sano.",
+     "Usalo per cucinare e sulle insalate: regge bene le normali temperature della padella."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Extra Szűz Olívaolaj",
+    "paragraphes": [
+     "Az extra szűz olívaolaj a mediterrán étrend alapja, és a nagy spanyol PREDIMED-vizsgálatban egészségesebb szívvel járt együtt.",
+     "Használd főzéshez és salátára is: jól bírja a serpenyő szokásos hőfokát."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Ekstra Devičansko Maslinovo Ulje",
+    "paragraphes": [
+     "Ekstra devičansko maslinovo ulje je osnova mediteranske ishrane, a u velikoj španskoj studiji PREDIMED išlo je uz zdravije srce.",
+     "Koristi ga za kuvanje i na salati: dobro podnosi uobičajenu temperaturu tiganja."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Ulei de Măsline Extravirgin",
+    "paragraphes": [
+     "Uleiul de măsline extravirgin e baza dietei mediteraneene, iar în marele studiu spaniol PREDIMED a mers mână în mână cu o inimă mai sănătoasă.",
+     "Folosește-l la gătit și pe salate: rezistă bine la temperaturile obișnuite din tigaie."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Natives Olivenöl Extra",
+    "paragraphes": [
+     "Natives Olivenöl extra ist die Basis der Mittelmeerküche, und in der großen spanischen PREDIMED-Studie ging es mit einem gesünderen Herzen einher.",
+     "Nimm es zum Kochen und für Salate: Es verträgt normale Pfannentemperaturen gut."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Sızma Zeytinyağı",
+    "paragraphes": [
+     "Sızma zeytinyağı Akdeniz beslenmesinin temelidir ve İspanya'daki büyük PREDIMED çalışmasında daha sağlıklı bir kalple birlikte görüldü.",
+     "Hem pişirmede hem salatada kullan: tavanın normal ısısına iyi dayanır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/fd-oeufs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Plate You Tracked",
+    "paragraphes": [
+     "Swapping foods only works if you know what's on your plate: people who keep track of what they eat tend to lose more weight.",
+     "I snap my meals with the Calyra app: it estimates the calories and protein, so I can see that my sourdough toast with eggs is around 400 kcal."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Piatto Tracciato",
+    "paragraphes": [
+     "Cambiare cibi funziona solo se sai cosa c'è nel piatto: chi tiene traccia di quello che mangia tende a perdere più peso.",
+     "Fotografo i pasti con l'app Calyra: stima calorie e proteine, così vedo che il mio toast di pane a lievito madre con le uova è circa 400 kcal."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Követett Tányér",
+    "paragraphes": [
+     "Az ételcsere csak akkor működik, ha tudod, mi van a tányérodon: akik követik, mit esznek, általában több súlyt adnak le.",
+     "Lefotózom az étkezéseimet a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így látom, hogy a tojásos kovászos pirítósom kb. 400 kcal."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tanjir Koji Pratiš",
+    "paragraphes": [
+     "Zamena namirnica radi samo ako znaš šta ti je na tanjiru: ljudi koji prate šta jedu obično izgube više kilograma.",
+     "Slikam obroke aplikacijom Calyra: proceni kalorije i proteine, pa vidim da je moj tost od kiselog testa sa jajima oko 400 kcal."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Farfurie Urmărită",
+    "paragraphes": [
+     "Să schimbi alimentele funcționează doar dacă știi ce ai în farfurie: cei care țin evidența a ce mănâncă tind să slăbească mai mult.",
+     "Îmi fotografiez mesele cu aplicația Calyra: estimează caloriile și proteinele, așa văd că pâinea mea cu maia prăjită, cu ouă, are cam 400 kcal."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Erfasster Teller",
+    "paragraphes": [
+     "Lebensmittel tauschen klappt nur, wenn du weißt, was auf deinem Teller liegt: Wer festhält, was er isst, nimmt meist mehr ab.",
+     "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so sehe ich, dass mein Sauerteig-Toast mit Eiern etwa 400 kcal hat."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Takip Ettiğin Bir Tabak",
+    "paragraphes": [
+     "Besinleri değiştirmek ancak tabağında ne olduğunu biliyorsan işe yarar: yediklerini takip edenler genelde daha fazla kilo verir.",
+     "Öğünlerimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, böylece yumurtalı ekşi maya tostumun yaklaşık 400 kcal olduğunu görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/fd-produits.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Mostly Whole Foods",
+    "paragraphes": [
+     "In an NIH study, people on an ultra-processed diet ate about 500 more calories a day than on a whole-food diet, without noticing.",
+     "Build most meals from foods your grandparents would recognise."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Soprattutto Cibi Veri",
+    "paragraphes": [
+     "In uno studio dell'NIH, con una dieta ultra-processata le persone mangiavano circa 500 calorie in più al giorno che con cibi non lavorati, senza accorgersene.",
+     "Costruisci la maggior parte dei pasti con cibi che i tuoi nonni riconoscerebbero."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Főleg Feldolgozatlan Étel",
+    "paragraphes": [
+     "Egy NIH-vizsgálatban az emberek ultrafeldolgozott étrenden naponta kb. 500 kalóriával többet ettek, mint feldolgozatlan ételekkel, észre sem véve.",
+     "A legtöbb étkezésed olyan ételekből álljon, amelyeket a nagyszüleid is felismernének."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Uglavnom Neprerađena Hrana",
+    "paragraphes": [
+     "U studiji NIH, ljudi su na ultra-prerađenoj ishrani jeli oko 500 kalorija više dnevno nego na neprerađenoj, a da to nisu ni primetili.",
+     "Većinu obroka sastavi od namirnica koje bi tvoji baba i deda prepoznali."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mai Ales Alimente Neprocesate",
+    "paragraphes": [
+     "Într-un studiu NIH, oamenii au mâncat cu circa 500 de calorii mai mult pe zi cu o dietă ultraprocesată decât cu una neprocesată, fără să observe.",
+     "Fă majoritatea meselor din alimente pe care bunicii tăi le-ar recunoaște."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Vor Allem Unverarbeitetes",
+    "paragraphes": [
+     "In einer NIH-Studie aßen Menschen mit ultraverarbeiteter Kost rund 500 Kalorien mehr pro Tag als mit unverarbeiteter, ohne es zu merken.",
+     "Bau die meisten Mahlzeiten aus Lebensmitteln, die deine Großeltern erkennen würden."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Çoğunlukla İşlenmemiş Gıda",
+    "paragraphes": [
+     "NIH'nin bir çalışmasında insanlar ultra işlenmiş beslenmede, işlenmemiş beslenmeye göre günde yaklaşık 500 kalori fazla yedi ve bunu fark etmedi.",
+     "Öğünlerinin çoğunu büyükanne ve büyükbabanın tanıyacağı besinlerden kur."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/fd-miel.jpg": "9dde4510-0363-4a5a-934c-6152d72a7513",
+  "images/banque/fd-chips.jpg": "cf86ab3e-11e5-4d07-99f1-19751a73e835",
+  "images/banque/fd-painblanc.jpg": "e5becbed-b756-4115-bc4a-adec166bac2b",
+  "images/banque/fd-beurre.jpg": "2ee4d645-c754-4190-8a7b-99dd8bb90cbc",
+  "images/banque/fd-bouteille.jpg": "1f05e127-db6f-4c71-9e08-dce1805913db",
+  "images/banque/fd-levain.jpg": "e17202a2-99b9-4de4-b39b-781a02fc2f13",
+  "images/banque/fd-surgeles.jpg": "2d7b92f3-34e5-4e5a-bb2f-9f2cb10f4cb9",
+  "images/banque/fd-olive.jpg": "b84a58b0-acb2-4006-a875-5c8a4c161ef7",
+  "images/banque/fd-oeufs.jpg": "6761d281-6c94-47c4-b14e-6b0b4c91e700",
+  "images/banque/fd-produits.jpg": "dc35cfd1-ad3f-46e5-ba4d-45149656c812"
+ }
+}

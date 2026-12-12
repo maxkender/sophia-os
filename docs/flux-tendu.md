@@ -161,7 +161,7 @@ Plus tard : `promesses` (étape 2 : `actif`, `podz`, `max_jour` 20, `max_par_con
 
 ## 6. La mesure
 
-`bleo_chauds_bilan(jours)` (1046), par jour de tirage : contenus chauds repérés (texte + banque, livrés), créneaux réservés pour le lendemain, servis, publiés, mûrs (72 h), à 10 k et à 25 k. À suivre :
+`bleo_chauds_bilan(jours)` (1046, 1081), par jour de tirage : contenus chauds repérés (texte + banque, livrés), créneaux réservés pour le lendemain par le tirage que minuit a suivi (un tirage refait ne compte pas deux fois), servis, publiés, mûrs (72 h), à 10 k et à 25 k. À suivre :
 
 - **Signal** : chauds repérés par jour, et parmi leurs passages chauds devenus mûrs, la part à 25 k et à 10 k (références : 71 % et 99 %).
 - **Couverture** : langues publiées des contenus chauds à J+3 et J+10 (références : 6,2 et 10,0 en texte + banque ; 5,7 et 8,4 en livré).

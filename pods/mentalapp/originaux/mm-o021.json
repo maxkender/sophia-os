@@ -21,7 +21,8 @@
   "lt": "dopamino dozės, nuo tikrų iki pigių #dopaminas #mentalmaxxing #tierlist #saviugda",
   "el": "δόσεις ντοπαμίνης, από αληθινές ως φτηνές #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση",
   "fi": "dopamiiniannokset, aidoista halpoihin #dopamiini #mentalmaxxing #tierlist #itsensäkehittäminen",
-  "lv": "dopamīna devas, no īstām līdz lētām #dopamīns #mentalmaxxing #tierlist #pašattīstība"
+  "lv": "dopamīna devas, no īstām līdz lētām #dopamīns #mentalmaxxing #tierlist #pašattīstība",
+  "sv": "dopaminkickar, från äkta till billiga #dopamin #mentalmaxxing #tierlist #självutveckling"
  },
  "couverture": {
   "image": {
@@ -52,7 +53,8 @@
    "lt": "tier list:",
    "el": "tier list:",
    "fi": "tier list:",
-   "lv": "tier list:"
+   "lv": "tier list:",
+   "sv": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -73,7 +75,8 @@
    "lt": "Dopamino",
    "el": "Δόσεις",
    "fi": "Dopamiini-",
-   "lv": "Dopamīna"
+   "lv": "Dopamīna",
+   "sv": "Dopamin-"
   },
   "bas": {
    "en": "hits",
@@ -94,7 +97,8 @@
    "lt": "dozės",
    "el": "ντοπαμίνης",
    "fi": "annokset",
-   "lv": "devas"
+   "lv": "devas",
+   "sv": "kickar"
   },
   "par_langue": {
    "hr": {
@@ -216,6 +220,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "sv": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -238,7 +254,8 @@
   "lt": "įrodyk, kad klystu",
   "el": "απόδειξέ μου ότι κάνω λάθος",
   "fi": "todista, että olen väärässä",
-  "lv": "pierādi, ka kļūdos"
+  "lv": "pierādi, ka kļūdos",
+  "sv": "bevisa att jag har fel"
  },
  "pied": {
   "en": "what’s your cheapest hit?",
@@ -259,7 +276,8 @@
   "lt": "kokia tavo pigiausia dozė?",
   "el": "ποια είναι η πιο φτηνή σου δόση;",
   "fi": "mikä on sinun halvin annoksesi?",
-  "lv": "kura ir tava lētākā deva?"
+  "lv": "kura ir tava lētākā deva?",
+  "sv": "vilken är din billigaste kick?"
  },
  "rangs": [
   {
@@ -285,7 +303,8 @@
     "lt": "užsitarnauta, ilgam",
     "el": "κερδισμένο, κρατάει",
     "fi": "ansaittu, kestää",
-    "lv": "nopelnīts, ilgst"
+    "lv": "nopelnīts, ilgst",
+    "sv": "förtjänat, håller"
    },
    "cases": [
     {
@@ -315,7 +334,8 @@
       "lt": "naujas asmeninis|rekordas",
       "el": "νέο προσωπικό|ρεκόρ",
       "fi": "uusi oma|ennätys",
-      "lv": "jauns personīgais|rekords"
+      "lv": "jauns personīgais|rekords",
+      "sv": "slå ditt|rekord"
      }
     },
     {
@@ -345,7 +365,8 @@
       "lt": "perskaityti|knygą",
       "el": "να τελειώσεις|ένα βιβλίο",
       "fi": "kirjan|loppuun",
-      "lv": "izlasīt|grāmatu"
+      "lv": "izlasīt|grāmatu",
+      "sv": "läsa ut|en bok"
      }
     },
     {
@@ -375,7 +396,8 @@
       "lt": "diena|lauke",
       "el": "μια μέρα|έξω",
       "fi": "päivä|ulkona",
-      "lv": "diena|ārā"
+      "lv": "diena|ārā",
+      "sv": "en dag|ute"
      }
     },
     {
@@ -406,7 +428,8 @@
     "lt": "stipru",
     "el": "δυνατό",
     "fi": "vahva",
-    "lv": "spēcīgi"
+    "lv": "spēcīgi",
+    "sv": "starkt"
    },
    "cases": [
     {
@@ -436,7 +459,8 @@
       "lt": "naminis|maistas",
       "el": "σπιτικό|φαγητό",
       "fi": "kotiruoka",
-      "lv": "mājas|ēdiens"
+      "lv": "mājas|ēdiens",
+      "sv": "laga riktig|mat"
      }
     },
     {
@@ -466,7 +490,8 @@
       "lt": "šaltas dušas",
       "el": "κρύο ντους",
       "fi": "kylmä suihku",
-      "lv": "auksta duša"
+      "lv": "auksta duša",
+      "sv": "kall dusch"
      }
     },
     {
@@ -496,7 +521,8 @@
       "lt": "pergalė|šachmatais",
       "el": "νίκη|στο σκάκι",
       "fi": "shakkivoitto",
-      "lv": "uzvara|šahā"
+      "lv": "uzvara|šahā",
+      "sv": "vinna|i schack"
      }
     },
     {
@@ -526,7 +552,8 @@
       "lt": "gilus darbas",
       "el": "βαθιά δουλειά",
       "fi": "syvätyö",
-      "lv": "dziļš darbs"
+      "lv": "dziļš darbs",
+      "sv": "djupt arbete"
      }
     }
    ]
@@ -554,7 +581,8 @@
     "lt": "solidu",
     "el": "σταθερό",
     "fi": "hyvä",
-    "lv": "stabili"
+    "lv": "stabili",
+    "sv": "stabilt"
    },
    "cases": [
     {
@@ -584,7 +612,8 @@
       "lt": "visas albumas",
       "el": "ολόκληρο άλμπουμ",
       "fi": "koko albumi",
-      "lv": "viss albums"
+      "lv": "viss albums",
+      "sv": "ett helt album"
      }
     },
     {
@@ -614,7 +643,8 @@
       "lt": "saulės šviesa",
       "el": "ήλιος",
       "fi": "auringonvalo",
-      "lv": "saule"
+      "lv": "saule",
+      "sv": "solljus"
      }
     },
     {
@@ -644,7 +674,8 @@
       "lt": "laikas su|augintiniu",
       "el": "χρόνος με|το κατοικίδιο",
       "fi": "aikaa|lemmikin kanssa",
-      "lv": "laiks ar|mājdzīvnieku"
+      "lv": "laiks ar|mājdzīvnieku",
+      "sv": "tid med|husdjuret"
      }
     },
     {
@@ -674,7 +705,8 @@
       "lt": "geras miegas",
       "el": "καλός ύπνος",
       "fi": "hyvä uni",
-      "lv": "labs miegs"
+      "lv": "labs miegs",
+      "sv": "bra sömn"
      }
     }
    ]
@@ -702,7 +734,8 @@
     "lt": "skolinta",
     "el": "δανεικό",
     "fi": "lainattu",
-    "lv": "aizņemts"
+    "lv": "aizņemts",
+    "sv": "lånat"
    },
    "cases": [
     {
@@ -732,7 +765,8 @@
       "lt": "kava",
       "el": "καφές",
       "fi": "kahvi",
-      "lv": "kafija"
+      "lv": "kafija",
+      "sv": "kaffe"
      }
     },
     {
@@ -762,7 +796,8 @@
       "lt": "filmas",
       "el": "ταινία",
       "fi": "elokuva",
-      "lv": "filma"
+      "lv": "filma",
+      "sv": "en film"
      }
     },
     {
@@ -792,7 +827,8 @@
       "lt": "apsipirkinėjimas",
       "el": "ψώνια",
       "fi": "shoppailu",
-      "lv": "iepirkšanās"
+      "lv": "iepirkšanās",
+      "sv": "shopping"
      }
     },
     {
@@ -822,7 +858,8 @@
       "lt": "piliulės|prieš treniruotę",
       "el": "χάπια|πριν την προπόνηση",
       "fi": "treeniä edeltävät|pillerit",
-      "lv": "tabletes|pirms treniņa"
+      "lv": "tabletes|pirms treniņa",
+      "sv": "pre-workout-|piller"
      }
     }
    ]
@@ -850,7 +887,8 @@
     "lt": "pigu",
     "el": "φτηνό",
     "fi": "halpa",
-    "lv": "lēti"
+    "lv": "lēti",
+    "sv": "billigt"
    },
    "cases": [
     {
@@ -880,7 +918,8 @@
       "lt": "greitas maistas",
       "el": "πρόχειρο φαγητό",
       "fi": "roskaruoka",
-      "lv": "neveselīgs ēdiens"
+      "lv": "neveselīgs ēdiens",
+      "sv": "skräpmat"
      }
     },
     {
@@ -910,7 +949,8 @@
       "lt": "laikai",
       "el": "likes",
       "fi": "tykkäykset",
-      "lv": "laiki"
+      "lv": "laiki",
+      "sv": "likes"
      }
     },
     {
@@ -940,7 +980,8 @@
       "lt": "žaidimai",
       "el": "gaming",
       "fi": "pelaaminen",
-      "lv": "spēlēšana"
+      "lv": "spēlēšana",
+      "sv": "gaming"
      }
     },
     {
@@ -970,7 +1011,8 @@
       "lt": "autoplay",
       "el": "autoplay",
       "fi": "autoplay",
-      "lv": "autoplay"
+      "lv": "autoplay",
+      "sv": "autoplay"
      }
     }
    ]
@@ -999,7 +1041,8 @@
    "lt": "išsunkia",
    "el": "σε στραγγίζει",
    "fi": "imee sinut tyhjäksi",
-   "lv": "iztukšo tevi"
+   "lv": "iztukšo tevi",
+   "sv": "tömmer dig"
   },
   "cases": [
    {
@@ -1029,7 +1072,8 @@
      "lt": "begaliniai reels",
      "el": "ατελείωτα reels",
      "fi": "loputtomat reelsit",
-     "lv": "bezgalīgi reels"
+     "lv": "bezgalīgi reels",
+     "sv": "oändliga reels"
     }
    },
    {
@@ -1059,7 +1103,8 @@
      "lt": "lažybų|programėlės",
      "el": "εφαρμογές|στοιχημάτων",
      "fi": "vedonlyönti-|sovellukset",
-     "lv": "derību|aplikācijas"
+     "lv": "derību|aplikācijas",
+     "sv": "spelappar"
     }
    },
    {
@@ -1089,7 +1134,8 @@
      "lt": "skrolinimas|3 nakties",
      "el": "σκρολάρισμα|στις 3 τα ξημερώματα",
      "fi": "skrollaus|kello 3 yöllä",
-     "lv": "skrollēšana|3 naktī"
+     "lv": "skrollēšana|3 naktī",
+     "sv": "scrolla|klockan 3"
     }
    },
    {
@@ -1119,7 +1165,8 @@
      "lt": "tavo variantas|(komentuok)",
      "el": "η επιλογή σου|(σχόλιο)",
      "fi": "sinun vaihtoehto|(kommentoi)",
-     "lv": "tavs variants|(komentē)"
+     "lv": "tavs variants|(komentē)",
+     "sv": "ditt alternativ|(kommentera)"
     }
    }
   ]

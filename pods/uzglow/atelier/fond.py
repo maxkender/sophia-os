@@ -10,8 +10,14 @@ chaque slide du post qui a `effacer` ({ "zones": [...], "seuil": 100, "noir": 90
   - `[x, y, l, h, "photo"]` (ses lettres sur une photo) : un masque de ses lettres, les
     pixels SOMBRES (aucune composante au-dessus de `noir`) ET plus sombres que leur
     voisinage (la médiane 51 × 51 autour) de plus de `seuil` (somme R+G+B), élargi de
-    `dilate` px, puis la reconstruction FSR d'OpenCV (cv2.xphoto.inpaint, INPAINT_FSR :
+    `dilate` px (`[x, y, l, h, "photo", 101]` : la médiane sur 101 × 101), puis la reconstruction FSR d'OpenCV (cv2.xphoto.inpaint, INPAINT_FSR :
     une méthode de traitement du signal, aucun modèle appris) refait sa photo dessous ;
+  - `[x, y, l, h, "clair"]` (des lettres BLANCHES sur une photo) : comme "photo", mais
+    les pixels CLAIRS (chaque composante au-dessus de `clair`, 200 par défaut) et plus
+    clairs que leur voisinage de plus de `seuil` ;
+  - `[x, y, l, h, "texte", police, taille, x, y, "son texte"]` (ses lettres sur une photo
+    sombre, où la détection prendrait aussi la photo) : le masque est son texte retracé dans
+    sa police (fichier de polices/), à sa taille, ligne de base en (x, y), puis FSR ;
   - `[x, y, l, h, "copier", dy]` (son @ sur une photo de mer) : la zone recouverte par sa
     propre photo `dy` px plus bas (ses vagues continuent), bords fondus.
 `flouter` : une marque lisible sur une de ses photos (le logo d'une bouteille), floutée,
@@ -48,10 +54,29 @@ for i, s in enumerate(post["slides"], start=1):
     masque = np.zeros(img.shape[:2], np.uint8)
     for z in e.get("zones", []):
         x, y, l, h = z[:4]
+        # Une fenêtre de voisinage propre à la zone (6e valeur) : ses grandes lettres noires
+        # assombrissent la médiane 51 × 51 ; une fenêtre plus large (ou plus petite) la corrige.
+        vois = voisinage
+        if len(z) > 5 and z[4] in ("photo", "clair"):
+            k = int(z[5]) | 1
+            vois = cv2.medianBlur(img, min(k, 255)).astype(np.int32).sum(axis=2)
         if len(z) > 4 and z[4] == "photo":
             m = img[y : y + h, x : x + l].astype(np.int32)
-            sel = (m.max(axis=2) < noir) & (voisinage[y : y + h, x : x + l] - somme[y : y + h, x : x + l] > seuil)
+            sel = (m.max(axis=2) < noir) & (vois[y : y + h, x : x + l] - somme[y : y + h, x : x + l] > seuil)
             masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], sel.astype(np.uint8) * 255)
+        elif len(z) > 4 and z[4] == "clair":
+            m = img[y : y + h, x : x + l].astype(np.int32)
+            sel = (m.min(axis=2) > e.get("clair", 200)) & (somme[y : y + h, x : x + l] - vois[y : y + h, x : x + l] > seuil)
+            masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], sel.astype(np.uint8) * 255)
+    # Ses lettres posées sur une photo sombre (des bouchons noirs) : le masque est SON texte
+    # retracé dans sa police, à sa place (aucune détection), puis la même reconstruction FSR.
+    for z in e.get("zones", []):
+        if len(z) > 4 and z[4] == "texte":
+            from PIL import Image, ImageDraw, ImageFont
+            _, _, _, _, _, fichier, taille, bx, by, texte = z
+            m = Image.new("L", (img.shape[1], img.shape[0]), 0)
+            ImageDraw.Draw(m).text((bx, by), texte, font=ImageFont.truetype(os.path.join(racine, "polices", fichier), taille), anchor="ls", fill=255)
+            masque = np.maximum(masque, (np.asarray(m) > 60).astype(np.uint8) * 255)
     d = e.get("dilate", 3)
     masque = cv2.dilate(masque, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * d + 1, 2 * d + 1)))
     sortie = img.copy()

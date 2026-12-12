@@ -1,0 +1,120 @@
+{
+  "id": "rt-064",
+  "format": "neuro",
+  "fond": "#FE0000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704964824538680606",
+    "vues": 270000,
+    "publie_le": "2026-12-03",
+    "accroche": "good vid (How to become addicted to Studying)"
+  },
+  "titre": {
+    "en": "how to become addicted to studying"
+  },
+  "legendes": {
+    "en": "studying gets easier when the brain starts to expect the reward. here's how the loop works.\n\nsave this and try one of these this week.\n\n#studying #neuroscience #dopamine #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du 2e post prouvé de @bdnf.milly (270 k vues, 03/12, « How to become addicted to Studying ») : même accroche, mêmes trois pages dans le même ordre (Dopaminergic Habit Loops, Cognitive Flow States, Neural Plasticity Reinforcement), réécrites sans reprise de ses phrases ; deux pages ajoutées (Spaced Retrieval, Sleep and Memory) et la slide Sophia (4, cta B, LOGO, jamais une capture) pour atteindre les 7 slides du minimum de l'OS. Format neuro (atelier/neuro.ts) ; ses figures reprises de ses slides.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/stud-cover.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to become",
+          "addicted",
+          "to",
+          "Studying"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-profil.jpg"
+        },
+        {
+          "image": "images/source/irm-frontal.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Dopamine Habit Loops",
+        "intro": "Studying turns into a habit when the brain links effort to reward. Each time u finish a small block of work, the reward system releases dopamine, and the brain learns to expect that feeling the next time u sit down.",
+        "suite": "So cut ur sessions into small milestones that give quick feedback: one chapter, ten flashcards, a single problem. Ending each block with a visible win trains the loop, and the urge to start the next block grows by itself."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-irm-a.jpg"
+        },
+        {
+          "image": "images/source/stud-irm-b.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Cognitive Flow States",
+        "intro": "Flow appears when the difficulty of a task matches ur current skill. At that point attention narrows, self-monitoring quiets down and the material is processed faster, which is why hours can feel like minutes.",
+        "suite": "Choose material just beyond what u can already do but still within reach. If it is too easy u get bored, and if it is too hard u get stuck. The narrow middle keeps u engaged and the work itself becomes rewarding."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "What I Read First",
+        "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "Each one is written by actual professors and ends with a little quiz. It keeps the habit alive."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-neurone.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Neural Plasticity",
+        "intro": "Connections between neurons get stronger each time they are used together. That is why the same material feels faster and easier the more u revisit it, and why knowledge becomes more reliable over time.",
+        "suite": "Expect the first days to take real energy. After that the process starts sustaining itself, and thinking hard about a subject begins to feel like a normal part of the day instead of a chore."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-plis.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Spaced Retrieval",
+        "intro": "Testing yourself works better than rereading. Trying to recall something strengthens the memory, and doing it again after a growing delay makes it last far longer.",
+        "suite": "After a lesson, close the notes and write down what u remember. Do it again tomorrow, then in three days, then in a week. The effort of remembering is exactly what makes it stick."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-flux-a.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Sleep and Memory",
+        "intro": "During sleep the brain replays what u learned and moves it into longer term storage. Cutting sleep short to study more often ends up costing u what u just practiced.",
+        "suite": "Treat sleep as part of studying. Review the hardest material in the evening, then give the brain a full night to file it. u wake up with the topic clearer than u left it."
+      }
+    }
+  ]
+}

@@ -14,7 +14,7 @@
   "it": "Rabbit hole per menti curiose",
   "pt-BR": "Tocas de coelho para mentes curiosas",
   "el": "Λαγούμια για περίεργα μυαλά",
-  "ro": "Vizuini pentru minți curioase"
+  "ro": "Vizuini pentru minți curioase și neliniștite"
  },
  "legendes": {
   "en": "Here are some cool things to look into when you’re bored #darkacademia #learning #rabbithole #interestingfacts #selfimprovement",
@@ -29,7 +29,7 @@
   "titre": "Ethereal Silver",
   "url": "https://www.tiktok.com/music/ethereal-silver-7599948008625784849"
  },
- "notes": "Remake de « Rabbit Holes For Curious Minds » (20 k vues), 7 slides : sa couverture (escalier de palais, titre blanc en Instrument Serif, « Curious » en italique orangé), puis 6 sujets sur son fond noir, dans son gabarit « papier » en blanc (titre Instrument Serif 68,6 px, texte Inter Display 46 px, interligne 54 px). La slide d’appli s’ajoute en 5e, sur le fond noir de la slide 6 de « 5 Life Lessons Hidden Inside The Odyssey » (tout son texte effacé), SANS LOGO : Sophia « How Knowledge Survives », Artura « The Stories Inside Old Paintings ». Son « you *you* » (italique) rendu droit : le gabarit papier n’a pas d’italique. PAS LIVRÉ (11/12) : la retouche FSR de sa couverture barbouille le lustre et l’escalier ; les titres traduits (4 lignes) laissent voir la plaque. À refaire (zones plus serrées par ligne, ou titres traduits sur 5 lignes) avant de livrer.",
+ "notes": "Remake de « Rabbit Holes For Curious Minds » (20 k vues), 7 slides : sa couverture (escalier de palais, titre blanc en Instrument Serif, « Curious » en italique orangé), puis 6 sujets sur son fond noir, dans son gabarit « papier » en blanc (titre Instrument Serif 68,6 px, texte Inter Display 46 px, interligne 54 px). La slide d’appli s’ajoute en 5e, sur le fond noir de la slide 6 de « 5 Life Lessons Hidden Inside The Odyssey » (tout son texte effacé), SANS LOGO : Sophia « How Knowledge Survives », Artura « The Stories Inside Old Paintings ». Son « you *you* » (italique) rendu droit : le gabarit papier n’a pas d’italique.",
  "images": {
   "images/source/7656205211509329183/1.jpg": {
    "source": "sa slide",
@@ -79,14 +79,38 @@
    "effacer": {
     "zones": [
      [
-      300,
-      322,
-      520,
-      792
+      315,
+      330,
+      395,
+      142
+     ],
+     [
+      315,
+      487,
+      315,
+      142
+     ],
+     [
+      315,
+      644,
+      420,
+      142
+     ],
+     [
+      320,
+      801,
+      485,
+      145
+     ],
+     [
+      315,
+      959,
+      365,
+      142
      ]
     ],
-    "seuil": 90,
-    "dilate": 6,
+    "seuil": 110,
+    "dilate": 3,
     "local": true
    },
    "bloc": {
@@ -106,12 +130,12 @@
     "ombre": true
    },
    "en": "## Rabbit\nHoles\nFor\n*Curious*\nMinds",
-   "hu": "## Nyúlüregek\na\n*kíváncsi*\nelméknek",
+   "hu": "## Nyúl-\nüregek\na\n*kíváncsi*\nelméknek",
    "sr": "## Zečje\nrupe\nza\n*radoznale*\numove",
-   "it": "## Rabbit\nhole\nper menti\n*curiose*",
-   "pt-BR": "## Tocas de\ncoelho\npara mentes\n*curiosas*",
+   "it": "## Rabbit\nhole\nper\nmenti\n*curiose*",
+   "pt-BR": "## Tocas\nde coelho\npara\nmentes\n*curiosas*",
    "el": "## Λαγούμια\nγια\n*περίεργα*\nμυαλά",
-   "ro": "## Vizuini\npentru\nminți\n*curioase*",
+   "ro": "## Vizuini\npentru\nminți\n*curioase*\nși neliniștite",
    "fond": "images/fond/7656205211509329183/1.jpg"
   },
   {

@@ -1,0 +1,356 @@
+{
+ "id": "as-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+  "vues": 11600,
+  "publie_le": "2026-05-25",
+  "accroche": "How to Train Sherlock Thinking"
+ },
+ "titre": {
+  "en": "How to Train Sherlock Thinking",
+  "hu": "Tanulj meg Sherlock módjára gondolkodni",
+  "sr": "Kako da misliš kao Šerlok",
+  "it": "Come allenare il pensiero alla Sherlock",
+  "pt-BR": "Como treinar a mente de Sherlock",
+  "el": "Πώς να σκέφτεσαι σαν τον Σέρλοκ",
+  "ro": "Cum să gândești ca Sherlock"
+ },
+ "legendes": {
+  "en": "#deduction #detective #polymath #knowledge #history",
+  "hu": "#dedukció #detektív #polihisztor #tudás #történelem",
+  "sr": "#dedukcija #detektiv #polimata #znanje #istorija",
+  "it": "#deduzione #detective #polimata #conoscenza #storia",
+  "pt-BR": "#dedução #detetive #polímata #conhecimento #história",
+  "el": "#συλλογισμός #ντετέκτιβ #πολυμάθεια #γνώση #ιστορία",
+  "ro": "#deducție #detectiv #polimat #cunoaștere #istorie"
+ },
+ "musique": {
+  "titre": "Auvergne (Slowed)",
+  "url": "https://www.tiktok.com/music/auvergne-slowed-7631953566089742353"
+ },
+ "notes": "Remake de « How to Train Sherlock Thinking » (11,6 k vues), 6 slides : sa couverture (statue de Sherlock Holmes, titre blanc en Instrument Serif 168 px, « Sherlock » en italique jaune), puis 5 habitudes sur papier kraft (numéro en Instrument Serif italique, titre Instrument Serif 68,2 px, texte Inter Display 45,8 px, bloc centré). La slide d’appli s’ajoute en 4e (« 3 », ses habitudes suivantes renumérotées 4 à 6), sur le même kraft, la slide 2 de « How to Read Anyone Like Sherlock Holmes » (tout son texte effacé), SANS LOGO : Sophia « Learn something new every day », Artura « Study one painting a day ».",
+ "images": {
+  "images/source/7643861172801817887/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+   "slide": 1
+  },
+  "images/source/7643861172801817887/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+   "slide": 2
+  },
+  "images/source/7643861172801817887/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+   "slide": 3
+  },
+  "images/source/7643861172801817887/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+   "slide": 4
+  },
+  "images/source/7643861172801817887/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+   "slide": 5
+  },
+  "images/source/7643861172801817887/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+   "slide": 6
+  },
+  "images/source/7672178373963058463/2.jpg": {
+   "source": "sa slide (même papier kraft, de son post « How to Read Anyone Like Sherlock Holmes », 17,7 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7672178373963058463",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7643861172801817887/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      262,
+      408,
+      420,
+      142
+     ],
+     [
+      262,
+      563,
+      330,
+      142
+     ],
+     [
+      262,
+      719,
+      535,
+      142
+     ],
+     [
+      262,
+      876,
+      555,
+      180
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 279,
+    "y": 421,
+    "largeur": 760,
+    "taille": 168,
+    "tailleTitre": 168,
+    "pas": 0.929,
+    "pasTitre": 0.929,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "accent": "rgb(242,200,85)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## How to\nTrain\n*Sherlock*\nThinking",
+   "hu": "## Tanulj meg\n*Sherlock*\nmódjára\ngondolkodni",
+   "sr": "## Kako da\nmisliš\nkao\n*Šerlok*",
+   "it": "## Come\nallenare\nil pensiero\nalla *Sherlock*",
+   "pt-BR": "## Como\ntreinar a\nmente de\n*Sherlock*",
+   "el": "## Πώς να\nσκέφτεσαι\nσαν τον\n*Σέρλοκ*",
+   "ro": "## Cum să\ngândești\nca\n*Sherlock*"
+  },
+  {
+   "image": "images/source/7643861172801817887/2.jpg",
+   "efface": [
+    [
+     90,
+     406,
+     900,
+     644
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 446,
+    "bas": 1000,
+    "largeur": 600,
+    "motSeul": true,
+    "taille": 45.8,
+    "tailleTitre": 68.2,
+    "pas": 1.179,
+    "pasTitre": 1.364,
+    "para": 50,
+    "ancre": "centre",
+    "couleur": "rgb(66,60,50)",
+    "couleurTitre": "rgb(56,51,44)",
+    "accent": "rgb(56,51,44)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## *1*\nObserve before interpreting\n\nTrain yourself to notice raw details first (“mud on shoes,” “tired eyes,” “hesitation”) before deciding what they mean.",
+   "hu": "## *1*\nElőbb figyelj meg, aztán értelmezz\n\nSzoktasd rá magad, hogy előbb a nyers részleteket vedd észre („sáros cipő”, „fáradt szemek”, „habozás”), mielőtt eldöntöd, mit jelentenek.",
+   "sr": "## *1*\nPrvo posmatraj, pa tumači\n\nNavikni se da prvo primetiš sirove detalje („blato na cipelama”, „umorne oči”, „oklevanje”) pre nego što odlučiš šta znače.",
+   "it": "## *1*\nOsserva prima di interpretare\n\nAllenati a notare prima i dettagli grezzi (“fango sulle scarpe”, “occhi stanchi”, “esitazione”) prima di decidere cosa significano.",
+   "pt-BR": "## *1*\nObserve antes de interpretar\n\nTreine-se para notar primeiro os detalhes brutos (“lama nos sapatos”, “olhos cansados”, “hesitação”) antes de decidir o que eles significam.",
+   "el": "## *1*\nΠαρατήρησε πριν ερμηνεύσεις\n\nΜάθε να προσέχεις πρώτα τις ωμές λεπτομέρειες («λάσπη στα παπούτσια», «κουρασμένα μάτια», «δισταγμός») πριν αποφασίσεις τι σημαίνουν.",
+   "ro": "## *1*\nObservă înainte să interpretezi\n\nAntrenează-te să observi întâi detaliile brute („noroi pe pantofi”, „ochi obosiți”, „ezitare”) înainte să decizi ce înseamnă."
+  },
+  {
+   "image": "images/source/7643861172801817887/3.jpg",
+   "efface": [
+    [
+     90,
+     406,
+     900,
+     644
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 446,
+    "bas": 1000,
+    "largeur": 600,
+    "motSeul": true,
+    "taille": 45.8,
+    "tailleTitre": 68.2,
+    "pas": 1.179,
+    "pasTitre": 1.364,
+    "para": 50,
+    "ancre": "centre",
+    "couleur": "rgb(66,60,50)",
+    "couleurTitre": "rgb(56,51,44)",
+    "accent": "rgb(56,51,44)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## *2*\nAsk “What explains this?” constantly\n\nFor everything unusual, force yourself to generate multiple explanations instead of jumping to the first conclusion.",
+   "hu": "## *2*\nKérdezd folyton: „Mi magyarázza ezt?”\n\nMinden szokatlan dolognál kényszerítsd magad, hogy több magyarázatot is kitalálj, ahelyett hogy az első következtetésre ugranál.",
+   "sr": "## *2*\nStalno pitaj: „Šta ovo objašnjava?”\n\nZa sve neobično, nateraj sebe da smisliš više objašnjenja umesto da skočiš na prvi zaključak.",
+   "it": "## *2*\nChiediti sempre: “Cosa spiega questo?”\n\nPer ogni cosa insolita, sforzati di trovare più spiegazioni invece di saltare alla prima conclusione.",
+   "pt-BR": "## *2*\nPergunte sempre: “O que explica isso?”\n\nPara tudo o que for incomum, force-se a criar várias explicações em vez de pular para a primeira conclusão.",
+   "el": "## *2*\nΡώτα συνεχώς: «Τι το εξηγεί αυτό;»\n\nΓια ό,τι είναι ασυνήθιστο, ανάγκασε τον εαυτό σου να σκεφτεί πολλές εξηγήσεις αντί να πηδήξει στο πρώτο συμπέρασμα.",
+   "ro": "## *2*\nÎntreabă constant: „Ce explică asta?”\n\nPentru tot ce e neobișnuit, forțează-te să găsești mai multe explicații în loc să sari la prima concluzie."
+  },
+  {
+   "image": "images/source/7672178373963058463/2.jpg",
+   "efface": [
+    [
+     90,
+     330,
+     900,
+     750
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 470,
+    "bas": 980,
+    "largeur": 600,
+    "motSeul": false,
+    "taille": 45.8,
+    "tailleTitre": 68.2,
+    "pas": 1.179,
+    "pasTitre": 1.364,
+    "para": 50,
+    "ancre": "centre",
+    "couleur": "rgb(66,60,50)",
+    "couleurTitre": "rgb(56,51,44)",
+    "accent": "rgb(56,51,44)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## *3*\nStudy one painting a day\n\nOld paintings are full of clues: clothes, objects, gestures, light. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## *3*\nTanulmányozz naponta egy festményt\n\nA régi festmények tele vannak nyomokkal: ruhák, tárgyak, gesztusok, fény. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## *3*\nProučavaj jednu sliku dnevno\n\nStare slike su pune tragova: odeća, predmeti, gestovi, svetlo. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## *3*\nStudia un dipinto al giorno\n\nI dipinti antichi sono pieni di indizi: vestiti, oggetti, gesti, luce. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## *3*\nEstude um quadro por dia\n\nQuadros antigos estão cheios de pistas: roupas, objetos, gestos, luz. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## *3*\nΜελέτα έναν πίνακα την ημέρα\n\nΟι παλιοί πίνακες είναι γεμάτοι στοιχεία: ρούχα, αντικείμενα, χειρονομίες, φως. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## *3*\nStudiază un tablou pe zi\n\nTablourile vechi sunt pline de indicii: haine, obiecte, gesturi, lumină. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## *3*\nLearn something new every day\n\nA wider base of knowledge gives you more to reason with. i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## *3*\nTanulj valami újat minden nap\n\nMinél szélesebb a tudásod, annál több mindenre építhetsz, amikor következtetsz. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## *3*\nNauči nešto novo svaki dan\n\nŠire znanje ti daje više materijala za rasuđivanje. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## *3*\nImpara qualcosa di nuovo ogni giorno\n\nUna base di conoscenze più ampia ti dà più elementi su cui ragionare. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## *3*\nAprenda algo novo todo dia\n\nUma base de conhecimento mais ampla te dá mais material para raciocinar. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## *3*\nΜάθε κάτι καινούριο κάθε μέρα\n\nΜια πιο πλατιά βάση γνώσεων σου δίνει περισσότερο υλικό για να σκεφτείς. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## *3*\nÎnvață ceva nou în fiecare zi\n\nO bază de cunoștințe mai largă îți dă mai mult material pentru raționament. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7643861172801817887/4.jpg",
+   "efface": [
+    [
+     90,
+     451,
+     900,
+     553
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 491,
+    "bas": 954,
+    "largeur": 600,
+    "motSeul": true,
+    "taille": 45.8,
+    "tailleTitre": 68.2,
+    "pas": 1.179,
+    "pasTitre": 1.364,
+    "para": 50,
+    "ancre": "centre",
+    "couleur": "rgb(66,60,50)",
+    "couleurTitre": "rgb(56,51,44)",
+    "accent": "rgb(56,51,44)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## *4*\nPractice prediction daily\n\nPredict what people will say, how situations will unfold, or what outcomes will happen, then compare prediction vs reality.",
+   "hu": "## *4*\nGyakorold naponta a jóslást\n\nJósold meg, mit fognak mondani az emberek, hogyan alakulnak a helyzetek vagy mi lesz a kimenetel, aztán vesd össze a jóslatot a valósággal.",
+   "sr": "## *4*\nVežbaj predviđanje svaki dan\n\nPredvidi šta će ljudi reći, kako će se situacije razvijati ili kakav će biti ishod, pa uporedi predviđanje sa stvarnošću.",
+   "it": "## *4*\nAllena la previsione ogni giorno\n\nPrevedi cosa diranno le persone, come si evolveranno le situazioni o quali saranno gli esiti, poi confronta previsione e realtà.",
+   "pt-BR": "## *4*\nPratique previsões todo dia\n\nPreveja o que as pessoas vão dizer, como as situações vão se desenrolar ou quais serão os resultados, depois compare previsão e realidade.",
+   "el": "## *4*\nΕξασκήσου στην πρόβλεψη κάθε μέρα\n\nΠρόβλεψε τι θα πουν οι άνθρωποι, πώς θα εξελιχθούν οι καταστάσεις ή ποια θα είναι η έκβαση, και μετά σύγκρινε την πρόβλεψη με την πραγματικότητα.",
+   "ro": "## *4*\nExersează predicția zilnic\n\nPrezice ce vor spune oamenii, cum vor evolua situațiile sau ce rezultate vor apărea, apoi compară predicția cu realitatea."
+  },
+  {
+   "image": "images/source/7643861172801817887/5.jpg",
+   "efface": [
+    [
+     90,
+     425,
+     900,
+     608
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 465,
+    "bas": 983,
+    "largeur": 600,
+    "motSeul": true,
+    "taille": 45.8,
+    "tailleTitre": 68.2,
+    "pas": 1.179,
+    "pasTitre": 1.364,
+    "para": 50,
+    "ancre": "centre",
+    "couleur": "rgb(66,60,50)",
+    "couleurTitre": "rgb(56,51,44)",
+    "accent": "rgb(56,51,44)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## *5*\nBuild pattern libraries\n\nStudy psychology, history, behavior, crime, business, and social dynamics so your brain has more patterns to recognize and compare against.",
+   "hu": "## *5*\nÉpíts mintatárat\n\nTanulmányozd a pszichológiát, a történelmet, a viselkedést, a bűnözést, az üzletet és a társas dinamikát, hogy az agyadnak több mintája legyen, amit felismerhet és összevethet.",
+   "sr": "## *5*\nGradi biblioteke obrazaca\n\nProučavaj psihologiju, istoriju, ponašanje, kriminal, posao i društvenu dinamiku, kako bi tvoj mozak imao više obrazaca da ih prepozna i uporedi.",
+   "it": "## *5*\nCostruisci archivi di schemi\n\nStudia psicologia, storia, comportamento, crimine, affari e dinamiche sociali, così il tuo cervello avrà più schemi da riconoscere e confrontare.",
+   "pt-BR": "## *5*\nMonte bibliotecas de padrões\n\nEstude psicologia, história, comportamento, crime, negócios e dinâmicas sociais para que seu cérebro tenha mais padrões para reconhecer e comparar.",
+   "el": "## *5*\nΧτίσε βιβλιοθήκες μοτίβων\n\nΜελέτησε ψυχολογία, ιστορία, συμπεριφορά, έγκλημα, επιχειρήσεις και κοινωνικές δυναμικές, ώστε ο εγκέφαλός σου να έχει περισσότερα μοτίβα να αναγνωρίζει και να συγκρίνει.",
+   "ro": "## *5*\nConstruiește biblioteci de tipare\n\nStudiază psihologia, istoria, comportamentul, criminalitatea, afacerile și dinamica socială, ca creierul tău să aibă mai multe tipare de recunoscut și comparat."
+  },
+  {
+   "image": "images/source/7643861172801817887/6.jpg",
+   "efface": [
+    [
+     90,
+     379,
+     900,
+     691
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 419,
+    "bas": 1020,
+    "largeur": 600,
+    "motSeul": true,
+    "taille": 45.8,
+    "tailleTitre": 68.2,
+    "pas": 1.179,
+    "pasTitre": 1.364,
+    "para": 50,
+    "ancre": "centre",
+    "couleur": "rgb(66,60,50)",
+    "couleurTitre": "rgb(56,51,44)",
+    "accent": "rgb(56,51,44)",
+    "police": "papier",
+    "limite": 1400
+   },
+   "en": "## *6*\nReview your thinking every night — Ask:\n\nWhat did I notice today?\nWhat did I miss?\nWhere was my reasoning wrong?\nWhat clues led to the right answer?",
+   "hu": "## *6*\nEsténként nézd át a gondolkodásod — kérdezd:\n\nMit vettem észre ma?\nMi kerülte el a figyelmem?\nHol tévedtem az érvelésben?\nMilyen nyomok vezettek a helyes válaszhoz?",
+   "sr": "## *6*\nSvako veče preispitaj svoje razmišljanje — pitaj:\n\nŠta sam danas primetio?\nŠta sam propustio?\nGde sam pogrešno rasuđivao?\nKoji tragovi su me doveli do tačnog odgovora?",
+   "it": "## *6*\nOgni sera rivedi il tuo ragionamento — chiediti:\n\nCosa ho notato oggi?\nCosa mi è sfuggito?\nDove ho ragionato male?\nQuali indizi mi hanno portato alla risposta giusta?",
+   "pt-BR": "## *6*\nRevise seu raciocínio toda noite — pergunte:\n\nO que eu notei hoje?\nO que deixei passar?\nOnde meu raciocínio errou?\nQuais pistas me levaram à resposta certa?",
+   "el": "## *6*\nΚάθε βράδυ ξαναδές τη σκέψη σου — ρώτα:\n\nΤι πρόσεξα σήμερα;\nΤι μου ξέφυγε;\nΠού έκανα λάθος στη σκέψη μου;\nΠοια στοιχεία με οδήγησαν στη σωστή απάντηση;",
+   "ro": "## *6*\nRevizuiește-ți gândirea în fiecare seară — întreabă:\n\nCe am observat azi?\nCe mi-a scăpat?\nUnde am greșit în raționament?\nCe indicii m-au dus la răspunsul corect?"
+  }
+ ]
+}

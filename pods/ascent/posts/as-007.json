@@ -1,0 +1,201 @@
+{
+  "id": "as-007",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@ascentialism/photo/7672178373963058463",
+    "vues": 17700,
+    "publie_le": "2026-08-09",
+    "accroche": "How to Read Anyone Like Sherlock Holmes"
+  },
+  "titre": {
+    "en": "How to Read Anyone Like Sherlock Holmes",
+    "hu": "Hogyan olvass bárkiben, mint Sherlock Holmes",
+    "sr": "Kako da bilo koga čitaš kao Šerlok Holms",
+    "it": "Come leggere chiunque come Sherlock Holmes",
+    "pt-BR": "Como ler qualquer um como Sherlock Holmes",
+    "el": "Πώς να διαβάζεις τον καθένα σαν τον Σέρλοκ Χολμς",
+    "ro": "Cum să citești pe oricine ca Sherlock Holmes"
+  },
+  "legendes": {
+    "en": "#sherlock #sherlocktraining #darkacademia #polymath #selfimprovement",
+    "hu": "#sherlock #megfigyelés #darkacademia #polihisztor #önfejlesztés",
+    "sr": "#šerlok #posmatranje #darkacademia #polimata #samorazvoj",
+    "it": "#sherlock #osservazione #darkacademia #polimata #crescitapersonale",
+    "pt-BR": "#sherlock #observação #darkacademia #polímata #autodesenvolvimento",
+    "el": "#σέρλοκ #παρατήρηση #darkacademia #πολυμάθεια #αυτοβελτίωση",
+    "ro": "#sherlock #observație #darkacademia #polimat #dezvoltarepersonală"
+  },
+  "musique": {
+    "titre": "Andante in C Minor",
+    "url": "https://www.tiktok.com/music/andante-in-c-minor-6723045948093630465"
+  },
+  "notes": "Remake de « How to Read Anyone Like Sherlock Holmes » (17,7 k vues), 2 slides : sa couverture (silhouette à chapeau haut-de-forme dans un escalier, titre blanc en Instrument Serif 162,5 px, « Anyone » en italique bleu-vert), puis sa « Simple Mental Checklist » sur papier kraft (titre Instrument Serif 80,8 px gris, texte Crimson Text 42,3 px, liste numérotée à retrait). La slide d’appli s’ajoute entre les deux (le post n’a qu’une page), sur le même kraft, la slide 2 de « How to Train Sherlock Thinking » (tout son texte effacé), SANS LOGO : Sophia « Train the Habit Daily », Artura « Train Your Eye on Paintings ».",
+  "images": {
+    "images/source/7672178373963058463/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7672178373963058463",
+      "slide": 1
+    },
+    "images/source/7672178373963058463/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7672178373963058463",
+      "slide": 2
+    },
+    "images/source/7643861172801817887/2.jpg": {
+      "source": "sa slide (même papier kraft, de son post « How to Train Sherlock Thinking », 11,6 k vues ; tout son texte effacé)",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7643861172801817887",
+      "slide": 2
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7672178373963058463/1.jpg",
+      "efface": [],
+      "effacer": {
+        "zones": [
+          [
+            175,
+            405,
+            730,
+            142
+          ],
+          [
+            170,
+            562,
+            730,
+            142
+          ],
+          [
+            178,
+            719,
+            520,
+            142
+          ],
+          [
+            178,
+            876,
+            445,
+            142
+          ]
+        ],
+        "seuil": 110,
+        "dilate": 3,
+        "local": true
+      },
+      "bloc": {
+        "x": 191,
+        "y": 415,
+        "largeur": 800,
+        "taille": 162.5,
+        "tailleTitre": 162.5,
+        "pas": 0.966,
+        "pasTitre": 0.966,
+        "para": 0,
+        "ancre": "haut",
+        "couleur": "rgb(250,248,244)",
+        "couleurTitre": "rgb(250,248,244)",
+        "accent": "rgb(132,186,194)",
+        "ajuste": true,
+        "ombre": true
+      },
+      "en": "## How to Read\n*Anyone* Like\nSherlock\nHolmes",
+      "hu": "## Hogyan\nolvass *bárkiben*,\nmint Sherlock\nHolmes",
+      "sr": "## Kako da\n*bilo koga*\nčitaš kao\nŠerlok Holms",
+      "it": "## Come leggere\n*chiunque*\ncome Sherlock\nHolmes",
+      "pt-BR": "## Como ler\n*qualquer um*\ncomo Sherlock\nHolmes",
+      "el": "## Πώς να\nδιαβάζεις\n*τον καθένα*\nσαν τον\nΣέρλοκ Χολμς",
+      "ro": "## Cum să\ncitești pe\n*oricine*\nca Sherlock\nHolmes",
+      "fond": "images/fond/7672178373963058463/1.jpg"
+    },
+    {
+      "image": "images/source/7643861172801817887/2.jpg",
+      "efface": [
+        [
+          90,
+          330,
+          900,
+          700
+        ]
+      ],
+      "bloc": {
+        "x": 112,
+        "y": 350,
+        "bas": 900,
+        "largeur": 830,
+        "taille": 42.3,
+        "tailleTitre": 80.8,
+        "pas": 1.182,
+        "pasTitre": 1.0,
+        "para": 50,
+        "ancre": "haut",
+        "police": "livre",
+        "titrePolice": "serif",
+        "motSeul": false,
+        "couleur": "rgb(84,74,64)",
+        "couleurTitre": "rgb(96,90,79)",
+        "puce": "·",
+        "decalagePuce": 0.47,
+        "retraitPuce": 1.42,
+        "ecartPuce": 6.5,
+        "limite": 1400
+      },
+      "app": true,
+      "artura": {
+        "en": "## Train Your Eye on Paintings\n\nPaintings are full of small details: clothes, hands, objects, light. Spotting them is the same habit Holmes uses on people.\n\ni use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+        "hu": "## Edzd a szemed festményeken\n\nA festmények tele vannak apró részletekkel: ruhák, kezek, tárgyak, fény. Észrevenni őket ugyanaz a szokás, amit Holmes az embereknél használ.\n\nÉn az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+        "sr": "## Vežbaj oko na slikama\n\nSlike su pune sitnih detalja: odeća, ruke, predmeti, svetlo. Primećivati ih je ista navika koju Holms koristi na ljudima.\n\nJa koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+        "it": "## Allena l’occhio sui dipinti\n\nI dipinti sono pieni di piccoli dettagli: vestiti, mani, oggetti, luce. Notarli è la stessa abitudine che Holmes usa con le persone.\n\nIo uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+        "pt-BR": "## Treine o olhar com quadros\n\nOs quadros estão cheios de pequenos detalhes: roupas, mãos, objetos, luz. Percebê-los é o mesmo hábito que Holmes usa com as pessoas.\n\nEu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+        "el": "## Γύμνασε το μάτι σου στους πίνακες\n\nΟι πίνακες είναι γεμάτοι μικρές λεπτομέρειες: ρούχα, χέρια, αντικείμενα, φως. Το να τις προσέχεις είναι η ίδια συνήθεια που ο Χολμς εφαρμόζει στους ανθρώπους.\n\nΧρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+        "ro": "## Antrenează-ți ochiul pe tablouri\n\nTablourile sunt pline de detalii mici: haine, mâini, obiecte, lumină. Să le observi e același obicei pe care Holmes îl folosește cu oamenii.\n\nEu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+      },
+      "en": "## Train the Habit Daily\n\nObservation is a skill you build with a little practice every day.\n\ni use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+      "hu": "## Gyakorold minden nap\n\nA megfigyelés készség, amit napi egy kis gyakorlással építesz fel.\n\nÉn a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+      "sr": "## Vežbaj svaki dan\n\nPosmatranje je veština koju gradiš malo po malo, svakog dana.\n\nJa koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+      "it": "## Allenalo ogni giorno\n\nL’osservazione è un’abilità che costruisci con un po’ di pratica ogni giorno.\n\nIo uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+      "pt-BR": "## Treine todo dia\n\nObservar é uma habilidade que se constrói com um pouco de prática todo dia.\n\nEu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+      "el": "## Εξάσκησέ το κάθε μέρα\n\nΗ παρατήρηση είναι δεξιότητα που χτίζεις με λίγη εξάσκηση κάθε μέρα.\n\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+      "ro": "## Exersează zilnic\n\nObservația e o abilitate pe care o construiești cu puțin exercițiu în fiecare zi.\n\nEu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    {
+      "image": "images/source/7672178373963058463/2.jpg",
+      "efface": [
+        [
+          90,
+          330,
+          900,
+          700
+        ]
+      ],
+      "bloc": {
+        "x": 112,
+        "y": 350,
+        "bas": 1003,
+        "largeur": 830,
+        "taille": 42.3,
+        "tailleTitre": 80.8,
+        "pas": 1.182,
+        "pasTitre": 1.0,
+        "para": 50,
+        "ancre": "haut",
+        "police": "livre",
+        "titrePolice": "serif",
+        "motSeul": true,
+        "couleur": "rgb(84,74,64)",
+        "couleurTitre": "rgb(96,90,79)",
+        "puce": "numéro",
+        "decalagePuce": 0.47,
+        "retraitPuce": 1.42,
+        "ecartPuce": 6.5,
+        "limite": 1400
+      },
+      "en": "## Simple Mental Checklist\n\nWhenever you meet someone, mentally move through:\n• 1. Appearance — Grooming, clothing, shoes\n• 2. Condition — Wear, dirt, injuries, fatigue\n• 3. Behavior — Posture, movement, expressions\n• 4. Speech — Words, tone, confidence\n• 5. Context — Where are they, and why?\n• 6. Hypotheses — Generate multiple explanations\n• 7. Verification — Test your ideas through conversation",
+      "hu": "## Egyszerű mentális ellenőrzőlista\n\nHa találkozol valakivel, gondolatban menj végig ezeken:\n• 1. Megjelenés — ápoltság, ruházat, cipő\n• 2. Állapot — kopás, kosz, sérülések, fáradtság\n• 3. Viselkedés — testtartás, mozgás, arckifejezés\n• 4. Beszéd — szavak, hangnem, magabiztosság\n• 5. Kontextus — hol van, és miért?\n• 6. Hipotézisek — állíts fel több magyarázatot\n• 7. Ellenőrzés — teszteld az ötleteidet beszélgetés közben",
+      "sr": "## Jednostavna mentalna lista\n\nKad god nekoga upoznaš, u mislima prođi kroz:\n• 1. Izgled — negovanost, odeća, cipele\n• 2. Stanje — pohabanost, prljavština, povrede, umor\n• 3. Ponašanje — držanje, pokreti, izrazi lica\n• 4. Govor — reči, ton, samopouzdanje\n• 5. Kontekst — gde je i zašto?\n• 6. Hipoteze — smisli više mogućih objašnjenja\n• 7. Provera — testiraj svoje ideje kroz razgovor",
+      "it": "## Una semplice checklist mentale\n\nOgni volta che conosci qualcuno, passa mentalmente in rassegna:\n• 1. Aspetto — cura di sé, vestiti, scarpe\n• 2. Condizione — usura, sporco, ferite, stanchezza\n• 3. Comportamento — postura, movimenti, espressioni\n• 4. Linguaggio — parole, tono, sicurezza\n• 5. Contesto — dove si trova, e perché?\n• 6. Ipotesi — formula più spiegazioni possibili\n• 7. Verifica — metti alla prova le tue idee parlando",
+      "pt-BR": "## Checklist mental simples\n\nSempre que conhecer alguém, repasse mentalmente:\n• 1. Aparência — cuidados pessoais, roupas, sapatos\n• 2. Condição — desgaste, sujeira, ferimentos, cansaço\n• 3. Comportamento — postura, movimentos, expressões\n• 4. Fala — palavras, tom, confiança\n• 5. Contexto — onde a pessoa está, e por quê?\n• 6. Hipóteses — crie várias explicações possíveis\n• 7. Verificação — teste suas ideias na conversa",
+      "el": "## Μια απλή νοητική λίστα\n\nΚάθε φορά που γνωρίζεις κάποιον, πέρνα νοερά από τα εξής:\n• 1. Εμφάνιση — περιποίηση, ρούχα, παπούτσια\n• 2. Κατάσταση — φθορές, βρομιά, τραυματισμοί, κούραση\n• 3. Συμπεριφορά — στάση σώματος, κινήσεις, εκφράσεις\n• 4. Ομιλία — λέξεις, τόνος, αυτοπεποίθηση\n• 5. Πλαίσιο — πού βρίσκεται και γιατί;\n• 6. Υποθέσεις — σκέψου πολλές πιθανές εξηγήσεις\n• 7. Επαλήθευση — δοκίμασε τις ιδέες σου μέσα από τη συζήτηση",
+      "ro": "## O listă mentală simplă\n\nDe fiecare dată când cunoști pe cineva, treci în minte prin:\n• 1. Aspect — îngrijire, haine, pantofi\n• 2. Stare — uzură, murdărie, răni, oboseală\n• 3. Comportament — postură, mișcări, expresii\n• 4. Vorbire — cuvinte, ton, încredere\n• 5. Context — unde se află și de ce?\n• 6. Ipoteze — găsește mai multe explicații posibile\n• 7. Verificare — testează-ți ideile prin conversație"
+    }
+  ]
+}

@@ -30,7 +30,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { APPLICATIONS, type App } from "./api.ts";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { POLICE } from "./polices.ts";
+import { CHIFFRES, POLICE } from "./polices.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -111,7 +111,7 @@ export type Slide = {
   /** La slide d'appli : l'image d'une variante (Artura : un tableau), à la place de `colle`. */
   oeuvre?: Partial<Record<App, Oeuvre>>;
   /** Ses couleurs sur cette slide (son titre change de couleur d'une slide à l'autre), à la place de celles du post. */
-  couleurs?: { fond?: string; titre?: string; sous?: string };
+  couleurs?: { fond?: string; titre?: string; sous?: string; sur?: string };
   [langue: string]: unknown;
 };
 export type Provenance = { source: string; url: string; slide: number };
@@ -130,6 +130,8 @@ export type Post = {
   slides: Slide[];
   /** Ses couleurs quand ce ne sont pas celles par défaut (ses posts roses : fond rose pâle, titre rose, sous-titre noir). */
   couleurs?: { fond?: string; titre?: string; sous?: string };
+  /** Ses chiffres en serif (Liberation Serif) dans le texte sans serif. */
+  chiffresSerif?: boolean;
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -174,8 +176,10 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
+/** Ses chiffres en serif (posts avec `chiffresSerif`) : posé par rendreSlide. */
+let chiffresSerif = false;
 function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
-  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
+  ctx.font = `${taille}px ${chiffresSerif ? `"${CHIFFRES}", ` : ""}"${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
 }
 function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
@@ -446,6 +450,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const ou = `${post.id} ${langue}${estSlideApp(s) ? ` ${app}` : ""} #${n}`;
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
+  chiffresSerif = !!post.chiffresSerif;
   const couleurs = { ...post.couleurs, ...s.couleurs };
   const fond = couleurs.fond ?? FOND;
   if (s.image === "fond") {
@@ -499,7 +504,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   if (!t || !t.titre?.trim()) throw new Error(`${ou} : textes manquants`);
   const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
   for (const [i, ln] of lignes.entries()) {
-    ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
+    ctx.fillStyle = i === 0 && s.bloc.sur && couleurs.sur ? couleurs.sur : i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
     police(ctx, ln.taille, ln.approche, ln.gras);
     ctx.fillText(ln.texte, ln.x, ln.base);
     if (ln.puce && s.bloc.formePuce === "etoile") {

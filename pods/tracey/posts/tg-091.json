@@ -14,10 +14,36 @@
  },
  "notes": "Déclinaison G2 de tg-049 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-091). Slide Calyra (repas 109c90be, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-trone-or). Les autres : images existantes.",
  "titre": {
-  "en": "5 easy changes that make it easier to focus with adhd"
+  "en": "5 easy changes that make it easier to focus with adhd",
+  "bg": "5 лесни промени за по-лесен фокус с адхд",
+  "cs": "5 snadných změn, díky nimž se s adhd líp soustředíš",
+  "de": "5 einfache änderungen, die dir mit adhs das fokussieren erleichtern",
+  "el": "5 εύκολες αλλαγές για πιο εύκολη συγκέντρωση με ΔΕΠΥ",
+  "es-419": "5 cambios fáciles para concentrarte mejor con tdah",
+  "fr": "5 changements simples pour mieux te concentrer avec un tdah",
+  "hu": "5 egyszerű változtatás a könnyebb fókuszért adhd-val",
+  "it": "5 cambiamenti semplici per concentrarti meglio con l'adhd",
+  "lv": "5 vienkāršas izmaiņas, kas palīdz koncentrēties ar adhd",
+  "pt-BR": "5 mudanças fáceis para focar mais com tdah",
+  "ro": "5 schimbări simple pentru concentrare cu adhd",
+  "sr": "5 jednostavnih promena da se lakše fokusiraš uz adhd",
+  "tr": "dehb ile odaklanmayı kolaylaştıran 5 değişiklik"
  },
  "legendes": {
-  "en": "#adhd #focus #brain #productivity #neuroscience"
+  "en": "#adhd #focus #brain #productivity #neuroscience",
+  "bg": "#адхд #фокус #мозък #продуктивност #невронаука",
+  "cs": "#adhd #soustredeni #mozek #produktivita #neuroveda",
+  "de": "#adhs #fokus #gehirn #produktivität #neurowissenschaft",
+  "el": "#adhd #συγκέντρωση #εγκέφαλος #παραγωγικότητα #νευροεπιστήμη",
+  "es-419": "#tdah #enfoque #cerebro #productividad #neurociencia",
+  "fr": "#tdah #concentration #cerveau #productivite #neurosciences",
+  "hu": "#adhd #fókusz #agy #produktivitás #idegtudomány",
+  "it": "#adhd #concentrazione #cervello #produttività #neuroscienze",
+  "lv": "#adhd #fokuss #smadzenes #produktivitate #neirozinatne",
+  "pt-BR": "#tdah #foco #cerebro #produtividade #neurociencia",
+  "ro": "#adhd #concentrare #creier #productivitate #neurostiinta",
+  "sr": "#adhd #fokus #mozak #produktivnost #neuronauka",
+  "tr": "#dehb #odak #beyin #üretkenlik #nörobilim"
  },
  "banque": {
   "images/banque/repas-091.jpg": "109c90be-b1a2-4e76-bb5f-e3b764dbfecd",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "5 easy changes that make it\neasier to focus with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 лесни промени за\nпо-лесен фокус с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 snadných změn, díky nimž\nse s adhd líp soustředíš",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 einfache änderungen für\nmehr fokus mit adhs",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 εύκολες αλλαγές για πιο\nεύκολη συγκέντρωση με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cambios fáciles para\nconcentrarte mejor (tdah)",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 changements simples pour\nmieux te concentrer (tdah)",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 egyszerű változtatás a\nkönnyebb fókuszért adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cambiamenti semplici per\nconcentrarti meglio (adhd)",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 vienkāršas izmaiņas, kas\nlīdz koncentrēties ar adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 mudanças fáceis para\nfocar mais com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 schimbări simple pentru\nconcentrare cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 jednostavnih promena za\nlakši fokus uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile odaklanmayı\nkolaylaştıran 5 değişiklik",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "a greyscale screen makes apps less tempting, so picking up your phone stops being a treat"
     ],
     "chute": "it's one switch in your accessibility settings"
+   },
+   "bg": {
+    "nom": "сив екран",
+    "accroche": "махни _цвета_ от _скрола_",
+    "colonne": [
+     "сивият екран прави приложенията по-малко примамливи и посягането към телефона вече не е удоволствие"
+    ],
+    "chute": "това е един превключвател в настройките за достъпност"
+   },
+   "cs": {
+    "nom": "šedá obrazovka",
+    "accroche": "vezmi _barvu_ ze _scrollování_",
+    "colonne": [
+     "černobílá obrazovka dělá aplikace méně lákavými, takže sáhnout po telefonu přestává být odměna"
+    ],
+    "chute": "je to jedno přepnutí v nastavení přístupnosti"
+   },
+   "de": {
+    "nom": "ein graues display",
+    "accroche": "nimm die _farbe_ aus dem _scrollen_",
+    "colonne": [
+     "ein graustufen-display macht apps weniger verlockend, und zum handy zu greifen ist keine belohnung mehr"
+    ],
+    "chute": "das ist nur ein schalter in den bedienungshilfen"
+   },
+   "el": {
+    "nom": "γκρι οθόνη",
+    "accroche": "βγάλε το _χρώμα_ από το _scroll_",
+    "colonne": [
+     "μια οθόνη σε αποχρώσεις του γκρι κάνει τις εφαρμογές λιγότερο δελεαστικές, και το να πιάνεις το τηλέφωνο παύει να είναι κέρασμα"
+    ],
+    "chute": "είναι ένας διακόπτης στις ρυθμίσεις προσβασιμότητας"
+   },
+   "es-419": {
+    "nom": "una pantalla gris",
+    "accroche": "quítale el _color_ al _scroll_",
+    "colonne": [
+     "una pantalla en escala de grises hace que las apps tienten menos, y agarrar el celular deja de ser un premio"
+    ],
+    "chute": "es un solo interruptor en los ajustes de accesibilidad"
+   },
+   "fr": {
+    "nom": "un écran en gris",
+    "accroche": "enlève la _couleur_ du _scroll_",
+    "colonne": [
+     "un écran en niveaux de gris rend les applis moins tentantes, et prendre ton téléphone cesse d'être une récompense"
+    ],
+    "chute": "c'est un seul réglage dans l'accessibilité"
+   },
+   "hu": {
+    "nom": "szürke képernyő",
+    "accroche": "vedd ki a _színt_ a _görgetésből_",
+    "colonne": [
+     "a szürkeárnyalatos képernyőtől az appok kevésbé csábítóak, és a telefon felvétele már nem jutalom"
+    ],
+    "chute": "egyetlen kapcsoló a kisegítő beállításokban"
+   },
+   "it": {
+    "nom": "uno schermo grigio",
+    "accroche": "togli il _colore_ dallo _scroll_",
+    "colonne": [
+     "uno schermo in scala di grigi rende le app meno invitanti, e prendere il telefono smette di essere un premio"
+    ],
+    "chute": "è un solo interruttore nelle impostazioni di accessibilità"
+   },
+   "lv": {
+    "nom": "pelēks ekrāns",
+    "accroche": "izņem _krāsu_ no _ritināšanas_",
+    "colonne": [
+     "melnbalts ekrāns padara lietotnes mazāk kārdinošas, un telefona paņemšana vairs nav prieks"
+    ],
+    "chute": "tas ir viens slēdzis pieejamības iestatījumos"
+   },
+   "pt-BR": {
+    "nom": "uma tela cinza",
+    "accroche": "tire a _cor_ do _scroll_",
+    "colonne": [
+     "uma tela em escala de cinza deixa os apps menos tentadores, e pegar o celular deixa de ser um prêmio"
+    ],
+    "chute": "é só um botão nas configurações de acessibilidade"
+   },
+   "ro": {
+    "nom": "un ecran gri",
+    "accroche": "scoate _culoarea_ din _scroll_",
+    "colonne": [
+     "un ecran în tonuri de gri face aplicațiile mai puțin tentante, iar luatul telefonului nu mai e o răsplată"
+    ],
+    "chute": "e doar un comutator în setările de accesibilitate"
+   },
+   "sr": {
+    "nom": "siv ekran",
+    "accroche": "izvuci _boju_ iz _skrolovanja_",
+    "colonne": [
+     "ekran u sivim tonovima čini aplikacije manje primamljivim, pa uzimanje telefona više nije nagrada"
+    ],
+    "chute": "to je samo jedan prekidač u podešavanjima pristupačnosti"
+   },
+   "tr": {
+    "nom": "gri ekran",
+    "accroche": "kaydırmadan _rengi_ çıkar",
+    "colonne": [
+     "gri tonlu ekran uygulamaları daha az cazip yapar, telefonu eline almak artık bir ödül olmaz"
+    ],
+    "chute": "erişilebilirlik ayarlarında tek bir anahtar"
    }
   },
   {
@@ -61,6 +243,123 @@
      "i check what's on my plate with the calyra app, so i know it has some protein in it"
     ],
     "chute": "eggs and avocado, ready in ten minutes"
+   },
+   "bg": {
+    "nom": "яж, преди да започнеш",
+    "accroche": "без _глад_ по средата на _задачата_",
+    "colonne": [
+     "нормална чиния преди дълга задача значи, че няма да станеш след десет минути да търсиш храна",
+     "проверявам какво има в чинията ми с приложението calyra, за да знам, че има малко протеин"
+    ],
+    "chute": "яйца и авокадо, готови за десет минути"
+   },
+   "cs": {
+    "nom": "najez se, než začneš",
+    "accroche": "žádný _hlad_ uprostřed _úkolu_",
+    "colonne": [
+     "pořádný talíř před dlouhým úkolem znamená, že po deseti minutách nebudeš vstávat hledat jídlo",
+     "v aplikaci calyra kontroluji, co mám na talíři, abych věděl, že je v něm nějaká bílkovina"
+    ],
+    "chute": "vejce a avokádo, hotové za deset minut"
+   },
+   "de": {
+    "nom": "iss, bevor du anfängst",
+    "accroche": "kein _hunger_ mitten in _der aufgabe_",
+    "colonne": [
+     "ein richtiger teller vor einer langen aufgabe heißt, dass du nicht nach zehn minuten aufstehst, um etwas zu essen zu suchen",
+     "ich schaue mit der calyra-app auf meinen teller, damit ich weiß, dass er etwas eiweiß enthält"
+    ],
+    "chute": "eier und avocado, in zehn minuten fertig"
+   },
+   "el": {
+    "nom": "φάε πριν ξεκινήσεις",
+    "accroche": "καμία _πείνα_ στη μέση της _δουλειάς_",
+    "colonne": [
+     "ένα σωστό πιάτο πριν από μια μεγάλη δουλειά σημαίνει ότι δεν θα σηκωθείς μετά από δέκα λεπτά να ψάξεις φαγητό",
+     "ελέγχω τι έχει το πιάτο μου με την εφαρμογή calyra, ώστε να ξέρω ότι έχει λίγη πρωτεΐνη"
+    ],
+    "chute": "αυγά και αβοκάντο, έτοιμα σε δέκα λεπτά"
+   },
+   "es-419": {
+    "nom": "come antes de empezar",
+    "accroche": "nada de _hambre_ a mitad _de la tarea_",
+    "colonne": [
+     "un plato de verdad antes de una tarea larga evita que te levantes a los diez minutos a buscar comida",
+     "miro mi plato con la app calyra, así sé que lleva algo de proteína"
+    ],
+    "chute": "huevos y aguacate, listos en diez minutos"
+   },
+   "fr": {
+    "nom": "mange avant de commencer",
+    "accroche": "pas de _faim_ au milieu de _la tâche_",
+    "colonne": [
+     "une vraie assiette avant une longue tâche t'évite de te lever après dix minutes pour chercher à manger",
+     "je regarde mon assiette avec l'appli calyra, pour savoir qu'elle contient des protéines"
+    ],
+    "chute": "des œufs et de l'avocat, prêts en dix minutes"
+   },
+   "hu": {
+    "nom": "egyél, mielőtt elkezded",
+    "accroche": "ne legyen _éhség_ a _feladat_ közepén",
+    "colonne": [
+     "egy rendes tányér egy hosszú feladat előtt azt jelenti, hogy nem kelsz fel tíz perc után kajáért",
+     "a calyra alkalmazással nézem meg, mi van a tányéromon, hogy tudjam, van benne fehérje"
+    ],
+    "chute": "tojás és avokádó, tíz perc alatt kész"
+   },
+   "it": {
+    "nom": "mangia prima di cominciare",
+    "accroche": "niente _fame_ nel mezzo _del lavoro_",
+    "colonne": [
+     "un piatto vero prima di un lavoro lungo ti evita di alzarti dopo dieci minuti a cercare qualcosa da mangiare",
+     "guardo il mio piatto con l'app calyra, così so che ha un po' di proteine"
+    ],
+    "chute": "uova e avocado, pronti in dieci minuti"
+   },
+   "lv": {
+    "nom": "paēd pirms sāc",
+    "accroche": "nekāda _izsalkuma_ _uzdevuma_ vidū",
+    "colonne": [
+     "normāls šķīvis pirms gara uzdevuma nozīmē, ka pēc desmit minūtēm nebūs jāsteidzas meklēt ēdienu",
+     "lietotnē calyra skatos, kas ir manā šķīvī, lai zinātu, ka tajā ir olbaltumvielas"
+    ],
+    "chute": "olas un avokado, gatavs desmit minūtēs"
+   },
+   "pt-BR": {
+    "nom": "coma antes de começar",
+    "accroche": "sem _fome_ no meio da _tarefa_",
+    "colonne": [
+     "um prato decente antes de uma tarefa longa evita que você se levante depois de dez minutos atrás de comida",
+     "olho o que tem no meu prato com o app calyra, para saber que tem alguma proteína"
+    ],
+    "chute": "ovos e abacate, prontos em dez minutos"
+   },
+   "ro": {
+    "nom": "mănâncă înainte să începi",
+    "accroche": "fără _foame_ în mijlocul _sarcinii_",
+    "colonne": [
+     "o farfurie ca lumea înainte de o sarcină lungă înseamnă că nu te ridici după zece minute să cauți mâncare",
+     "mă uit la ce e în farfuria mea cu aplicația calyra, ca să știu că are și proteine"
+    ],
+    "chute": "ouă și avocado, gata în zece minute"
+   },
+   "sr": {
+    "nom": "jedi pre nego što počneš",
+    "accroche": "bez _gladi_ usred _zadatka_",
+    "colonne": [
+     "pristojan tanjir pre dugog zadatka znači da nećeš ustajati posle deset minuta da tražiš hranu",
+     "gledam šta je na mom tanjiru aplikacijom calyra, da znam da ima malo proteina"
+    ],
+    "chute": "jaja i avokado, gotovo za deset minuta"
+   },
+   "tr": {
+    "nom": "başlamadan önce ye",
+    "accroche": "işin ortasında _açlık_ yok",
+    "colonne": [
+     "uzun bir işten önce düzgün bir tabak, on dakika sonra yiyecek aramak için kalkmayacağın anlamına gelir",
+     "tabağımda ne olduğuna calyra uygulamasıyla bakıyorum, böylece içinde biraz protein olduğunu biliyorum"
+    ],
+    "chute": "yumurta ve avokado, on dakikada hazır"
    }
   },
   {
@@ -76,6 +375,110 @@
      "a minute of moving resets your seat and your attention, and you come back to the task clearer"
     ],
     "chute": "set a quiet alarm and stretch your arms"
+   },
+   "bg": {
+    "nom": "ставай на всеки 30 минути",
+    "accroche": "_кратко_ протягане, _свеж_ старт",
+    "colonne": [
+     "една минута движение освежава позата и вниманието ти и се връщаш към задачата по-ясен"
+    ],
+    "chute": "сложи тих будилник и протегни ръце"
+   },
+   "cs": {
+    "nom": "vstávej každých 30 minut",
+    "accroche": "_krátké_ protažení, _svěží_ start",
+    "colonne": [
+     "minuta pohybu resetuje sezení i pozornost a k úkolu se vrátíš jasnější"
+    ],
+    "chute": "nastav tichý budík a protáhni ruce"
+   },
+   "de": {
+    "nom": "alle 30 minuten aufstehen",
+    "accroche": "eine _kurze_ dehnung, ein _frischer_ start",
+    "colonne": [
+     "eine minute bewegung setzt deine haltung und deine aufmerksamkeit zurück, und du kommst klarer zur aufgabe zurück"
+    ],
+    "chute": "stell einen leisen wecker und streck die arme"
+   },
+   "el": {
+    "nom": "σήκω κάθε 30 λεπτά",
+    "accroche": "ένα _σύντομο_ τέντωμα, μια _φρέσκια_ αρχή",
+    "colonne": [
+     "ένα λεπτό κίνησης ανανεώνει τη στάση σου και την προσοχή σου, και γυρνάς στη δουλειά πιο καθαρός"
+    ],
+    "chute": "βάλε ένα διακριτικό ξυπνητήρι και τέντωσε τα χέρια"
+   },
+   "es-419": {
+    "nom": "párate cada 30 minutos",
+    "accroche": "un estiramiento _corto_, un comienzo _fresco_",
+    "colonne": [
+     "un minuto de movimiento reinicia tu postura y tu atención, y vuelves a la tarea con la mente más clara"
+    ],
+    "chute": "pon una alarma suave y estira los brazos"
+   },
+   "fr": {
+    "nom": "te lever toutes les 30 minutes",
+    "accroche": "un _court_ étirement, un _nouveau_ départ",
+    "colonne": [
+     "une minute de mouvement remet à zéro ta posture et ton attention, et tu reviens à la tâche plus clair"
+    ],
+    "chute": "mets une alarme discrète et étire tes bras"
+   },
+   "hu": {
+    "nom": "állj fel 30 percenként",
+    "accroche": "egy _rövid_ nyújtás, egy _friss_ kezdés",
+    "colonne": [
+     "egy perc mozgás újraindítja az ülésedet és a figyelmedet, és tisztábban térsz vissza a feladathoz"
+    ],
+    "chute": "állíts be egy halk ébresztőt, és nyújtsd ki a karod"
+   },
+   "it": {
+    "nom": "alzati ogni 30 minuti",
+    "accroche": "uno stretching _breve_, un inizio _nuovo_",
+    "colonne": [
+     "un minuto di movimento rimette a posto postura e attenzione, e torni al lavoro più lucido"
+    ],
+    "chute": "imposta una sveglia discreta e stiracchia le braccia"
+   },
+   "lv": {
+    "nom": "celies ik pēc 30 minūtēm",
+    "accroche": "_īsa_ izstaipīšanās, _svaigs_ sākums",
+    "colonne": [
+     "minūte kustību atjauno sēdēšanu un uzmanību, un pie uzdevuma atgriezies skaidrāks"
+    ],
+    "chute": "uzliec klusu modinātāju un izstaipi rokas"
+   },
+   "pt-BR": {
+    "nom": "levante a cada 30 minutos",
+    "accroche": "um alongamento _curto_, um começo _novo_",
+    "colonne": [
+     "um minuto se movendo reinicia seu corpo e sua atenção, e você volta à tarefa mais claro"
+    ],
+    "chute": "programe um alarme discreto e estique os braços"
+   },
+   "ro": {
+    "nom": "ridică-te la 30 de minute",
+    "accroche": "o _scurtă_ întindere, un start _nou_",
+    "colonne": [
+     "un minut de mișcare îți resetează poziția și atenția, iar te întorci la sarcină mai limpede"
+    ],
+    "chute": "pune o alarmă discretă și întinde brațele"
+   },
+   "sr": {
+    "nom": "ustani na svakih 30 minuta",
+    "accroche": "_kratko_ istezanje, _svež_ početak",
+    "colonne": [
+     "minut kretanja resetuje tvoje sedenje i pažnju, pa se vraćaš zadatku bistriji"
+    ],
+    "chute": "namesti tihi alarm i protegni ruke"
+   },
+   "tr": {
+    "nom": "30 dakikada bir ayağa kalk",
+    "accroche": "_kısa_ bir esneme, _taze_ bir başlangıç",
+    "colonne": [
+     "bir dakikalık hareket oturuşunu ve dikkatini sıfırlar, işe daha net dönersin"
+    ],
+    "chute": "sessiz bir alarm kur ve kollarını esnet"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "one painting, one fact"
+   },
+   "bg": {
+    "nom": "една идея от изкуството",
+    "accroche": "пет минути _любопитство_",
+    "colonne": [
+     "да научиш един факт за картина, преди да започнеш работа, дава на мозъка малка лесна победа, върху която да надградиш",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "една картина, един факт"
+   },
+   "cs": {
+    "nom": "jedna myšlenka z umění",
+    "accroche": "pět minut _zvědavosti_",
+    "colonne": [
+     "zjistit jeden fakt o obraze před prací dá mozku malé snadné vítězství, na kterém se dá stavět",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jeden obraz, jeden fakt"
+   },
+   "de": {
+    "nom": "eine idee aus der kunst",
+    "accroche": "fünf minuten _neugier_",
+    "colonne": [
+     "vor der arbeit eine tatsache über ein gemälde zu lernen gibt deinem gehirn einen kleinen, leichten erfolg, auf dem es aufbauen kann",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein gemälde, eine tatsache"
+   },
+   "el": {
+    "nom": "μία ιδέα από την τέχνη",
+    "accroche": "πέντε λεπτά _περιέργειας_",
+    "colonne": [
+     "το να μαθαίνεις ένα γεγονός για έναν πίνακα πριν ξεκινήσεις δουλειά δίνει στον εγκέφαλο μια μικρή εύκολη νίκη για να χτίσει πάνω της",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "ένας πίνακας, ένα γεγονός"
+   },
+   "es-419": {
+    "nom": "una idea del arte",
+    "accroche": "cinco minutos de _curiosidad_",
+    "colonne": [
+     "aprender un dato sobre un cuadro antes de empezar a trabajar le da a tu cerebro una pequeña victoria fácil para arrancar",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "un cuadro, un dato"
+   },
+   "fr": {
+    "nom": "une idée venue de l'art",
+    "accroche": "cinq minutes de _curiosité_",
+    "colonne": [
+     "apprendre un fait sur un tableau avant de commencer à travailler donne à ton cerveau une petite victoire facile sur laquelle s'appuyer",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "un tableau, un fait"
+   },
+   "hu": {
+    "nom": "egy ötlet a művészetből",
+    "accroche": "öt perc _kíváncsiság_",
+    "colonne": [
+     "ha munka előtt megtanulsz egy tényt egy festményről, az az agyadnak egy kicsi, könnyű győzelem",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy festmény, egy tény"
+   },
+   "it": {
+    "nom": "un'idea dall'arte",
+    "accroche": "cinque minuti di _curiosità_",
+    "colonne": [
+     "imparare un fatto su un quadro prima di cominciare a lavorare dà al cervello una piccola vittoria facile da cui partire",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "un quadro, un fatto"
+   },
+   "lv": {
+    "nom": "viena doma no mākslas",
+    "accroche": "piecas minūtes _ziņkārības_",
+    "colonne": [
+     "uzzināt vienu faktu par gleznu pirms darba dod smadzenēm mazu, vieglu uzvaru, uz kuras balstīties",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena glezna, viens fakts"
+   },
+   "pt-BR": {
+    "nom": "uma ideia da arte",
+    "accroche": "cinco minutos de _curiosidade_",
+    "colonne": [
+     "aprender um fato sobre um quadro antes de começar o trabalho dá ao seu cérebro uma vitória pequena e fácil",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "um quadro, um fato"
+   },
+   "ro": {
+    "nom": "o idee din artă",
+    "accroche": "cinci minute de _curiozitate_",
+    "colonne": [
+     "să afli un fapt despre un tablou înainte să începi munca îi dă creierului o victorie mică și ușoară",
+     "_sfat_: folosesc aplicația artura, o operă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "un tablou, un fapt"
+   },
+   "sr": {
+    "nom": "jedna ideja iz umetnosti",
+    "accroche": "pet minuta _radoznalosti_",
+    "colonne": [
+     "naučiti jednu činjenicu o slici pre posla daje tvom mozgu malu, laku pobedu na kojoj može da gradi",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna slika, jedna činjenica"
+   },
+   "tr": {
+    "nom": "sanattan bir fikir",
+    "accroche": "beş dakika _merak_",
+    "colonne": [
+     "işe başlamadan önce bir tablo hakkında tek bir bilgi öğrenmek, beynine üzerine kurabileceği küçük ve kolay bir zafer verir",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "bir tablo, bir bilgi"
    }
   },
   {
@@ -107,6 +627,110 @@
      "wearing headphones with nothing playing tells others you're busy and tells your brain it's time to start"
     ],
     "chute": "put them on before you open the first tab"
+   },
+   "bg": {
+    "nom": "слушалки без музика",
+    "accroche": "_сигнал_ за _всички_ и за теб",
+    "colonne": [
+     "слушалките без музика казват на другите, че си зает, а на мозъка ти, че е време да започне"
+    ],
+    "chute": "сложи ги, преди да отвориш първия раздел"
+   },
+   "cs": {
+    "nom": "sluchátka bez hudby",
+    "accroche": "_signál_ pro _všechny_ i pro tebe",
+    "colonne": [
+     "sluchátka bez hudby dají ostatním vědět, že máš práci, a mozku, že je čas začít"
+    ],
+    "chute": "nasaď si je dřív, než otevřeš první kartu"
+   },
+   "de": {
+    "nom": "kopfhörer auf, ohne musik",
+    "accroche": "ein _signal_ für _alle_ und für dich",
+    "colonne": [
+     "kopfhörer ohne musik zu tragen sagt anderen, dass du beschäftigt bist, und deinem gehirn, dass es losgeht"
+    ],
+    "chute": "setz sie auf, bevor du den ersten tab öffnest"
+   },
+   "el": {
+    "nom": "ακουστικά χωρίς μουσική",
+    "accroche": "ένα _σήμα_ για _όλους_ και για σένα",
+    "colonne": [
+     "τα ακουστικά χωρίς μουσική λένε στους άλλους ότι είσαι απασχολημένος και στον εγκέφαλό σου ότι ήρθε η ώρα να ξεκινήσει"
+    ],
+    "chute": "βάλ' τα πριν ανοίξεις την πρώτη καρτέλα"
+   },
+   "es-419": {
+    "nom": "audífonos puestos, sin música",
+    "accroche": "una _señal_ para _todos_ y para ti",
+    "colonne": [
+     "ponerte audífonos sin nada sonando les dice a los demás que estás ocupado y le dice a tu cerebro que es hora de empezar"
+    ],
+    "chute": "póntelos antes de abrir la primera pestaña"
+   },
+   "fr": {
+    "nom": "un casque, sans musique",
+    "accroche": "un _signal_ pour _les autres_ et pour toi",
+    "colonne": [
+     "mettre un casque sans rien jouer dit aux autres que tu es occupé et dit à ton cerveau qu'il est temps de s'y mettre"
+    ],
+    "chute": "mets-le avant d'ouvrir le premier onglet"
+   },
+   "hu": {
+    "nom": "fejhallgató zene nélkül",
+    "accroche": "egy _jelzés_ _mindenkinek_ és neked",
+    "colonne": [
+     "ha fejhallgatót viselsz, de nem szól semmi, azt üzeni másoknak, hogy dolgozol, az agyadnak pedig azt, hogy ideje elkezdeni"
+    ],
+    "chute": "tedd fel, mielőtt megnyitod az első fület"
+   },
+   "it": {
+    "nom": "cuffie su, senza musica",
+    "accroche": "un _segnale_ per _tutti_ e per te",
+    "colonne": [
+     "mettere le cuffie senza musica dice agli altri che sei occupato e al tuo cervello che è ora di cominciare"
+    ],
+    "chute": "mettile prima di aprire la prima scheda"
+   },
+   "lv": {
+    "nom": "austiņas ausīs, bez mūzikas",
+    "accroche": "_signāls_ _visiem_ un tev pašam",
+    "colonne": [
+     "austiņas bez skanošas mūzikas pasaka citiem, ka esi aizņemts, un smadzenēm, ka laiks sākt"
+    ],
+    "chute": "uzliec tās, pirms atver pirmo cilni"
+   },
+   "pt-BR": {
+    "nom": "fones sem música",
+    "accroche": "um _sinal_ para _todos_ e para você",
+    "colonne": [
+     "usar fones sem nada tocando avisa os outros que você está ocupado e avisa seu cérebro que é hora de começar"
+    ],
+    "chute": "coloque antes de abrir a primeira aba"
+   },
+   "ro": {
+    "nom": "căști fără muzică",
+    "accroche": "un _semnal_ pentru _ceilalți_ și pentru tine",
+    "colonne": [
+     "căștile puse fără nimic în ele le spun altora că ești ocupat și îi spun creierului că e timpul să începi"
+    ],
+    "chute": "pune-le înainte să deschizi prima filă"
+   },
+   "sr": {
+    "nom": "slušalice bez muzike",
+    "accroche": "_signal_ za _sve_ i za tebe",
+    "colonne": [
+     "nošenje slušalica bez ičega u njima poručuje drugima da si zauzet, a mozgu da je vreme da počneš"
+    ],
+    "chute": "stavi ih pre nego što otvoriš prvu karticu"
+   },
+   "tr": {
+    "nom": "müziksiz kulaklık",
+    "accroche": "herkes ve senin için bir _işaret_",
+    "colonne": [
+     "müzik çalmayan kulaklık başkalarına meşgul olduğunu, beynine de başlama vaktinin geldiğini söyler"
+    ],
+    "chute": "ilk sekmeyi açmadan önce tak"
    }
   }
  ]

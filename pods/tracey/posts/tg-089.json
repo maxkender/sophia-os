@@ -14,10 +14,36 @@
  },
  "notes": "Déclinaison G2 de tg-042 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-089). Slide Calyra (repas 27c8a7cb, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-corbeaux). Les autres : images existantes.",
  "titre": {
-  "en": "10/10 sports that really suit an adhd brain"
+  "en": "10/10 sports that really suit an adhd brain",
+  "bg": "10/10 спорта, които подхождат на адхд мозък",
+  "cs": "10/10 sportů, které sedí adhd mozku",
+  "de": "10/10 sportarten, die wirklich zu einem adhs-gehirn passen",
+  "el": "10/10 σπορ που ταιριάζουν σε εγκέφαλο με ΔΕΠΥ",
+  "es-419": "10/10 deportes que de verdad le van a un cerebro con tdah",
+  "fr": "10/10 sports qui conviennent vraiment à un cerveau tdah",
+  "hu": "10/10 sport, ami tényleg az adhd-s agynak való",
+  "it": "10/10 sport che si adattano davvero a un cervello adhd",
+  "lv": "10/10 sporta veidi, kas derēs adhd smadzenēm",
+  "pt-BR": "10/10 esportes que combinam com um cérebro com tdah",
+  "ro": "10/10 sporturi potrivite pentru un creier cu adhd",
+  "sr": "10/10 sportova koji zaista odgovaraju adhd mozgu",
+  "tr": "dehb beynine gerçekten uyan 10/10 spor"
  },
  "legendes": {
-  "en": "#adhd #sports #brain #selfimprovement #neuroscience"
+  "en": "#adhd #sports #brain #selfimprovement #neuroscience",
+  "bg": "#адхд #спорт #мозък #самоусъвършенстване #невронаука",
+  "cs": "#adhd #sport #mozek #sebezlepseni #neuroveda",
+  "de": "#adhs #sport #gehirn #selbstverbesserung #neurowissenschaft",
+  "el": "#adhd #σπορ #εγκέφαλος #αυτοβελτίωση #νευροεπιστήμη",
+  "es-419": "#tdah #deporte #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#tdah #sport #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#adhd #sport #agy #önfejlesztés #idegtudomány",
+  "it": "#adhd #sport #cervello #crescitapersonale #neuroscienze",
+  "lv": "#adhd #sports #smadzenes #pasattistiba #neirozinatne",
+  "pt-BR": "#tdah #esportes #cerebro #autodesenvolvimento #neurociencia",
+  "ro": "#adhd #sport #creier #dezvoltarepersonala #neurostiinta",
+  "sr": "#adhd #sport #mozak #samorazvoj #neuronauka",
+  "tr": "#dehb #spor #beyin #kendinigeliştirme #nörobilim"
  },
  "banque": {
   "images/banque/repas-089.jpg": "27c8a7cb-495c-4b12-a5af-0f60b7925c05",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "10/10 sports that really suit\nan adhd brain",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 спорта, които\nподхождат на адхд мозък",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 sportů, které sedí\nadhd mozku",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 sportarten, die wirklich\nzu einem adhs-gehirn passen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 σπορ που ταιριάζουν\nσε εγκέφαλο με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 deportes que le van\nde verdad a un cerebro tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 sports qui conviennent\nvraiment à un cerveau tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 sport, ami tényleg\naz adhd-s agynak való",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 sport adatti davvero\na un cervello adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 sporta veidi, kas\nderēs adhd smadzenēm",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 esportes que combinam\ncom um cérebro com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 sporturi potrivite\npentru un creier cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 sportova koji zaista\nodgovaraju adhd mozgu",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb beynine gerçekten\nuyan 10/10 spor",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "a ball that's back before you've thought about it keeps your attention locked on the table"
     ],
     "chute": "most community centres have a table, ask for a game"
+   },
+   "bg": {
+    "nom": "тенис на маса",
+    "accroche": "размени толкова _бързи_, че не можеш да _се отплеснеш_",
+    "colonne": [
+     "топка, която се връща, преди да си помислил, държи вниманието ти приковано към масата"
+    ],
+    "chute": "в повечето клубове има маса, поискай игра"
+   },
+   "cs": {
+    "nom": "stolní tenis",
+    "accroche": "výměny tak _rychlé_, že nestihneš _odbíhat_",
+    "colonne": [
+     "míček je zpátky dřív, než o něm stihneš přemýšlet, a pozornost zůstává u stolu"
+    ],
+    "chute": "většina komunitních center má stůl, požádej o hru"
+   },
+   "de": {
+    "nom": "tischtennis",
+    "accroche": "ballwechsel so _schnell_, dass du nicht _abschweifst_",
+    "colonne": [
+     "ein ball, der zurückkommt, bevor du darüber nachgedacht hast, hält deine aufmerksamkeit am tisch"
+    ],
+    "chute": "die meisten stadtteilzentren haben eine platte, frag nach einem spiel"
+   },
+   "el": {
+    "nom": "πινγκ πονγκ",
+    "accroche": "ανταλλαγές τόσο _γρήγορες_ που δεν _αφαιρείσαι_",
+    "colonne": [
+     "μια μπάλα που επιστρέφει πριν προλάβεις να σκεφτείς κρατά την προσοχή σου κλειδωμένη στο τραπέζι"
+    ],
+    "chute": "οι περισσότερες λέσχες έχουν τραπέζι, ζήτα ένα παιχνίδι"
+   },
+   "es-419": {
+    "nom": "tenis de mesa",
+    "accroche": "intercambios tan _rápidos_ que no puedes _distraerte_",
+    "colonne": [
+     "una pelota que regresa antes de que lo pienses mantiene tu atención clavada en la mesa"
+    ],
+    "chute": "casi todos los centros comunitarios tienen una mesa, pide un partido"
+   },
+   "fr": {
+    "nom": "le tennis de table",
+    "accroche": "des échanges si _rapides_ que tu ne peux pas _décrocher_",
+    "colonne": [
+     "une balle qui revient avant même que tu y aies pensé garde toute ton attention sur la table"
+    ],
+    "chute": "la plupart des centres de quartier ont une table, demande une partie"
+   },
+   "hu": {
+    "nom": "asztalitenisz",
+    "accroche": "olyan _gyors_ labdamenetek, hogy nincs idő _elkalandozni_",
+    "colonne": [
+     "a labda még azelőtt visszajön, hogy átgondolnád, így a figyelmed az asztalon marad"
+    ],
+    "chute": "a legtöbb közösségi házban van asztal, kérj egy meccset"
+   },
+   "it": {
+    "nom": "il ping pong",
+    "accroche": "scambi così _veloci_ che non puoi _distrarti_",
+    "colonne": [
+     "una pallina che torna indietro prima che tu ci abbia pensato tiene l'attenzione incollata al tavolo"
+    ],
+    "chute": "quasi ogni centro di quartiere ha un tavolo, chiedi una partita"
+   },
+   "lv": {
+    "nom": "galda teniss",
+    "accroche": "tik _ātras_ spēles, ka nevar _aizklīst_",
+    "colonne": [
+     "bumbiņa atgriežas, pirms tu to esi pat pārdomājis, un uzmanība paliek pie galda"
+    ],
+    "chute": "vairumā kopienas centru ir galds, palūdz spēli"
+   },
+   "pt-BR": {
+    "nom": "tênis de mesa",
+    "accroche": "trocas tão _rápidas_ que você não _divaga_",
+    "colonne": [
+     "uma bola que volta antes de você pensar mantém sua atenção presa na mesa"
+    ],
+    "chute": "a maioria dos centros comunitários tem uma mesa, peça um jogo"
+   },
+   "ro": {
+    "nom": "tenis de masă",
+    "accroche": "schimburi atât de _rapide_ că nu te _rătăcești_",
+    "colonne": [
+     "o minge care revine înainte să te gândești îți ține atenția pe masă"
+    ],
+    "chute": "majoritatea centrelor comunitare au o masă, cere un meci"
+   },
+   "sr": {
+    "nom": "stoni tenis",
+    "accroche": "razmene tako _brze_ da ne možeš da _odlutaš_",
+    "colonne": [
+     "loptica se vrati pre nego što stigneš da razmisliš, pa ti pažnja ostaje na stolu"
+    ],
+    "chute": "većina društvenih centara ima sto, pitaj za partiju"
+   },
+   "tr": {
+    "nom": "masa tenisi",
+    "accroche": "_o kadar hızlı_ rallilerde _dalamazsın_",
+    "colonne": [
+     "sen düşünmeden geri gelen bir top, dikkatini masaya kilitler"
+    ],
+    "chute": "çoğu spor salonunda masa var, bir maç iste"
    }
   },
   {
@@ -61,6 +243,123 @@
      "i check my plates with the calyra app after a session to see what's in them"
     ],
     "chute": "beef, rice and broccoli after a game"
+   },
+   "bg": {
+    "nom": "храна след тренировка",
+    "accroche": "_истинска_ чиния след като _се раздвижиш_",
+    "colonne": [
+     "да ядеш добре след спорт те държи стабилен през останалата част от деня и лесно се вижда какво си ял",
+     "проверявам чиниите си с приложението calyra след тренировка, за да видя какво има в тях"
+    ],
+    "chute": "говеждо, ориз и броколи след игра"
+   },
+   "cs": {
+    "nom": "pořádné jídlo po tréninku",
+    "accroche": "_pořádný_ talíř po _pohybu_",
+    "colonne": [
+     "dobře se najíst po sportu pomáhá cítit se stabilně po zbytek dne a snadno uvidíš, co jsi vlastně snědl",
+     "po tréninku kontroluji svoje talíře v aplikaci calyra, abych viděl, co v nich je"
+    ],
+    "chute": "hovězí, rýže a brokolice po zápase"
+   },
+   "de": {
+    "nom": "richtig essen nach dem sport",
+    "accroche": "ein _richtiger_ teller nach der _bewegung_",
+    "colonne": [
+     "gut zu essen nach dem sport hilft, den rest des tages stabil zu bleiben, und man sieht leicht, was man wirklich gegessen hat",
+     "ich prüfe meine teller nach dem training mit der calyra-app, um zu sehen, was drin ist"
+    ],
+    "chute": "rindfleisch, reis und brokkoli nach einem spiel"
+   },
+   "el": {
+    "nom": "γεύμα μετά την προπόνηση",
+    "accroche": "ένα _σωστό_ πιάτο αφού _κινηθείς_",
+    "colonne": [
+     "το να τρως καλά μετά το σπορ σε βοηθά να νιώθεις σταθερά για την υπόλοιπη μέρα, και φαίνεται εύκολα τι έφαγες",
+     "ελέγχω τα πιάτα μου με την εφαρμογή calyra μετά την προπόνηση για να δω τι έχουν"
+    ],
+    "chute": "μοσχάρι, ρύζι και μπρόκολο μετά τον αγώνα"
+   },
+   "es-419": {
+    "nom": "una comida real tras entrenar",
+    "accroche": "un plato _de verdad_ después de _moverte_",
+    "colonne": [
+     "comer bien después del deporte ayuda a sentirte estable el resto del día, y es fácil ver qué comiste realmente",
+     "reviso mis platos con la app calyra después de una sesión para ver qué tienen"
+    ],
+    "chute": "carne de res, arroz y brócoli después de un partido"
+   },
+   "fr": {
+    "nom": "un vrai repas après le sport",
+    "accroche": "une _vraie_ assiette après l'_effort_",
+    "colonne": [
+     "bien manger après le sport aide à rester stable le reste de la journée, et on voit facilement ce qu'on a vraiment mangé",
+     "je vérifie mes assiettes avec l'appli calyra après une séance pour voir ce qu'il y a dedans"
+    ],
+    "chute": "bœuf, riz et brocoli après un match"
+   },
+   "hu": {
+    "nom": "rendes étkezés edzés után",
+    "accroche": "egy _rendes_ tányér, miután _mozogtál_",
+    "colonne": [
+     "a sport utáni jó étkezés segít egyenletesen érezni magad a nap hátralévő részében, és könnyen látod, mit ettél valójában",
+     "a calyra alkalmazással nézem meg a tányérjaimat egy edzés után, hogy lássam, mi van bennük"
+    ],
+    "chute": "marha, rizs és brokkoli egy meccs után"
+   },
+   "it": {
+    "nom": "un pasto vero dopo lo sport",
+    "accroche": "un piatto _vero_ dopo il _movimento_",
+    "colonne": [
+     "mangiare bene dopo lo sport aiuta a sentirsi stabili per il resto della giornata, ed è facile vedere cosa hai mangiato davvero",
+     "controllo i miei piatti con l'app calyra dopo una sessione per vedere cosa c'è dentro"
+    ],
+    "chute": "manzo, riso e broccoli dopo una partita"
+   },
+   "lv": {
+    "nom": "īsta maltīte pēc treniņa",
+    "accroche": "_normāls_ šķīvis pēc _kustības_",
+    "colonne": [
+     "labi paēst pēc sporta palīdz justies līdzsvarotam visu dienu, un ir viegli redzēt, ko tu patiesībā apēdi",
+     "pēc treniņa pārbaudu savus šķīvjus lietotnē calyra, lai redzētu, kas tajos ir"
+    ],
+    "chute": "liellopa gaļa, rīsi un brokoļi pēc spēles"
+   },
+   "pt-BR": {
+    "nom": "uma refeição depois do treino",
+    "accroche": "um prato _decente_ depois de _se mexer_",
+    "colonne": [
+     "comer bem depois do esporte ajuda a se sentir firme no resto do dia, e fica fácil ver o que você comeu",
+     "confiro meus pratos com o app calyra depois do treino para ver o que tem neles"
+    ],
+    "chute": "carne, arroz e brócolis depois de um jogo"
+   },
+   "ro": {
+    "nom": "o masă după antrenament",
+    "accroche": "o farfurie _ca lumea_ după ce te _miști_",
+    "colonne": [
+     "să mănânci bine după sport te ajută să te simți stabil tot restul zilei și e ușor să vezi ce ai mâncat de fapt",
+     "îmi verific farfuriile cu aplicația calyra după o sesiune, să văd ce conțin"
+    ],
+    "chute": "vită, orez și broccoli după un meci"
+   },
+   "sr": {
+    "nom": "pravi obrok posle treninga",
+    "accroche": "_pristojan_ tanjir posle _kretanja_",
+    "colonne": [
+     "dobar obrok posle sporta pomaže da se ostatak dana osećaš stabilno, a lako vidiš šta si stvarno pojeo",
+     "tanjire proveravam aplikacijom calyra posle treninga da vidim šta je u njima"
+    ],
+    "chute": "govedina, pirinač i brokoli posle utakmice"
+   },
+   "tr": {
+    "nom": "antrenman sonrası yemek",
+    "accroche": "hareketten sonra _düzgün_ bir tabak",
+    "colonne": [
+     "sporun ardından iyi beslenmek günün geri kalanında dengeli hissetmene yardım eder, ne yediğini de kolayca görürsün",
+     "antrenmandan sonra tabaklarımda ne olduğuna calyra uygulamasıyla bakıyorum"
+    ],
+    "chute": "maçtan sonra dana eti, pilav ve brokoli"
    }
   },
   {
@@ -76,6 +375,110 @@
      "there are no breaks in a rally, so your mind has no room to wander"
     ],
     "chute": "book a court for 30 minutes, it's plenty"
+   },
+   "bg": {
+    "nom": "скуош",
+    "accroche": "четири стени, _никаква_ пауза",
+    "colonne": [
+     "в една размяна няма почивки, така че умът ти няма място да се скита"
+    ],
+    "chute": "запази корт за 30 минути, достатъчно е"
+   },
+   "cs": {
+    "nom": "squash",
+    "accroche": "čtyři stěny, _žádné_ pauzy",
+    "colonne": [
+     "ve výměně nejsou přestávky, takže mysl nemá kam utéct"
+    ],
+    "chute": "stačí zarezervovat kurt na 30 minut"
+   },
+   "de": {
+    "nom": "squash",
+    "accroche": "vier wände, _keine_ pause",
+    "colonne": [
+     "in einem ballwechsel gibt es keine pausen, also hat dein kopf keinen platz zum abschweifen"
+    ],
+    "chute": "buch einen court für 30 minuten, das reicht völlig"
+   },
+   "el": {
+    "nom": "σκουός",
+    "accroche": "τέσσερις τοίχοι, _καμία_ παύση",
+    "colonne": [
+     "δεν υπάρχουν διαλείμματα μέσα σε έναν γύρο, οπότε το μυαλό σου δεν έχει χώρο να περιπλανηθεί"
+    ],
+    "chute": "κλείσε γήπεδο για 30 λεπτά, φτάνει"
+   },
+   "es-419": {
+    "nom": "squash",
+    "accroche": "cuatro paredes, _cero_ pausas",
+    "colonne": [
+     "en un intercambio no hay descansos, así que tu mente no tiene espacio para divagar"
+    ],
+    "chute": "reserva una cancha por 30 minutos, es suficiente"
+   },
+   "fr": {
+    "nom": "le squash",
+    "accroche": "quatre murs, _aucun_ temps mort",
+    "colonne": [
+     "il n'y a aucune pause dans un échange, donc ton esprit n'a pas la place de divaguer"
+    ],
+    "chute": "réserve un court pour 30 minutes, c'est largement assez"
+   },
+   "hu": {
+    "nom": "squash",
+    "accroche": "négy fal, _nulla_ üresjárat",
+    "colonne": [
+     "a labdamenetben nincs szünet, így az elmédnek nincs helye elkalandozni"
+    ],
+    "chute": "foglalj pályát 30 percre, bőven elég"
+   },
+   "it": {
+    "nom": "lo squash",
+    "accroche": "quattro pareti, _zero_ pause",
+    "colonne": [
+     "in uno scambio non ci sono pause, quindi la mente non ha spazio per vagare"
+    ],
+    "chute": "prenota un campo per 30 minuti, bastano"
+   },
+   "lv": {
+    "nom": "skvošs",
+    "accroche": "četras sienas, _nekādu_ pauzu",
+    "colonne": [
+     "starp sitieniem nav pārtraukumu, tāpēc domām nav vietas klīst"
+    ],
+    "chute": "pietiek ar 30 minūšu laukuma rezervāciju"
+   },
+   "pt-BR": {
+    "nom": "squash",
+    "accroche": "quatro paredes, _nenhuma_ pausa",
+    "colonne": [
+     "não há intervalos numa troca de bolas, então sua mente não tem espaço para vagar"
+    ],
+    "chute": "reserve uma quadra por 30 minutos, já basta"
+   },
+   "ro": {
+    "nom": "squash",
+    "accroche": "patru pereți, _nicio_ pauză",
+    "colonne": [
+     "nu există pauze într-un schimb de mingi, deci mintea ta nu are loc să rătăcească"
+    ],
+    "chute": "rezervă un teren pentru 30 de minute, ajunge"
+   },
+   "sr": {
+    "nom": "squash",
+    "accroche": "četiri zida, _nijedna_ pauza",
+    "colonne": [
+     "u razmeni nema pauze, pa tvoj um nema mesta da odluta"
+    ],
+    "chute": "rezerviši teren na 30 minuta, sasvim je dovoljno"
+   },
+   "tr": {
+    "nom": "squash",
+    "accroche": "dört duvar, _hiç_ ara yok",
+    "colonne": [
+     "bir ralli boyunca mola yok, zihnin dolaşacak yer bulamaz"
+    ],
+    "chute": "30 dakikalık kort tut, yeter"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "five minutes after your session"
+   },
+   "bg": {
+    "nom": "движение в картините",
+    "accroche": "виж _движение_ в _неподвижността_",
+    "colonne": [
+     "музеите са пълни с птици, ездачи и танцьори, а търсенето на движение в неподвижна картина е спокойно охлаждане след тренировка",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "пет минути след тренировката"
+   },
+   "cs": {
+    "nom": "pohyb v obrazech",
+    "accroche": "uvidíš _pohyb_ v _klidu_",
+    "colonne": [
+     "muzea jsou plná ptáků, jezdců a tanečníků a hledání pohybu v nehybném obraze je klidné vychladnutí po tréninku",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "pět minut po tréninku"
+   },
+   "de": {
+    "nom": "bewegung in gemälden",
+    "accroche": "_bewegung_ in der _stille_ sehen",
+    "colonne": [
+     "museen sind voller vögel, reiter und tänzer, und die bewegung in einem stillen gemälde zu suchen ist ein ruhiges cooldown nach dem training",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "fünf minuten nach deiner einheit"
+   },
+   "el": {
+    "nom": "κίνηση στους πίνακες",
+    "accroche": "δες _κίνηση_ μέσα στην _ακινησία_",
+    "colonne": [
+     "τα μουσεία είναι γεμάτα πουλιά, καβαλάρηδες και χορευτές, και η αναζήτηση κίνησης σε έναν πίνακα είναι ήρεμη αποφόρτιση",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "πέντε λεπτά μετά την προπόνηση"
+   },
+   "es-419": {
+    "nom": "el movimiento en los cuadros",
+    "accroche": "ver _movimiento_ en la _quietud_",
+    "colonne": [
+     "los museos están llenos de aves, jinetes y bailarines, y buscar el movimiento en un cuadro quieto es una vuelta a la calma tras entrenar",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "cinco minutos después de tu sesión"
+   },
+   "fr": {
+    "nom": "le mouvement dans les tableaux",
+    "accroche": "voir le _mouvement_ dans l'_immobilité_",
+    "colonne": [
+     "les musées sont pleins d'oiseaux, de cavaliers et de danseurs, et chercher le mouvement dans un tableau immobile est un retour au calme après l'entraînement",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "cinq minutes après ta séance"
+   },
+   "hu": {
+    "nom": "mozgás a festményeken",
+    "accroche": "láss _mozgást_ a _mozdulatlanságban_",
+    "colonne": [
+     "a múzeumok tele vannak madarakkal, lovasokkal és táncosokkal, a mozgást keresni egy képen nyugodt levezetés",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "öt perc az edzés után"
+   },
+   "it": {
+    "nom": "il movimento nei quadri",
+    "accroche": "vedi il _movimento_ nella _quiete_",
+    "colonne": [
+     "i musei sono pieni di uccelli, cavalieri e danzatori, e cercare il movimento in un quadro fermo è un defaticamento tranquillo dopo l'allenamento",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "cinque minuti dopo la tua sessione"
+   },
+   "lv": {
+    "nom": "kustība gleznās",
+    "accroche": "redzi _kustību_ _mierā_",
+    "colonne": [
+     "muzejos ir pilns ar putniem, jātniekiem un dejotājiem, un kustības meklēšana mierīgā gleznā ir rāms atvēsinājums pēc treniņa",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "piecas minūtes pēc treniņa"
+   },
+   "pt-BR": {
+    "nom": "movimento nas pinturas",
+    "accroche": "veja _movimento_ na _quietude_",
+    "colonne": [
+     "os museus estão cheios de pássaros, cavaleiros e dançarinos, e procurar o movimento num quadro parado é um desaquecimento calmo depois do treino",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "cinco minutos depois do treino"
+   },
+   "ro": {
+    "nom": "mișcarea în pictură",
+    "accroche": "vezi _mișcare_ în _nemișcare_",
+    "colonne": [
+     "muzeele sunt pline de păsări, călăreți și dansatori, iar căutarea mișcării într-un tablou static e o relaxare calmă după antrenament",
+     "_sfat_: folosesc aplicația artura, o operă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "cinci minute după sesiune"
+   },
+   "sr": {
+    "nom": "pokret na slikama",
+    "accroche": "vidi _pokret_ u _mirovanju_",
+    "colonne": [
+     "muzeji su puni ptica, jahača i plesača, a traženje pokreta na slici koja miruje je mirno hlađenje posle treninga",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "pet minuta posle treninga"
+   },
+   "tr": {
+    "nom": "tablolarda hareket",
+    "accroche": "durağanlıkta _hareketi_ gör",
+    "colonne": [
+     "müzeler kuşlarla, atlılarla, dansçılarla dolu, durağan bir tabloda hareketi aramak antrenman sonrası sakin bir soğuma",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "seanstan sonra beş dakika"
    }
   },
   {
@@ -107,6 +627,110 @@
      "quick turns and team signals keep you in the game, and the rotation gives you a new job every point"
     ],
     "chute": "many cities have a free beginner night"
+   },
+   "bg": {
+    "nom": "волейбол",
+    "accroche": "една топка, _шестима_ души, без паузи",
+    "colonne": [
+     "бързите завъртания и сигналите в отбора те държат в играта, а ротацията ти дава нова задача при всяка точка"
+    ],
+    "chute": "много градове имат безплатна вечер за начинаещи"
+   },
+   "cs": {
+    "nom": "volejbal",
+    "accroche": "jeden míč, _šest_ lidí, žádné pauzy",
+    "colonne": [
+     "rychlé střídání a týmové signály tě drží ve hře a rotace ti dává s každým bodem nový úkol"
+    ],
+    "chute": "mnoho měst má bezplatné večery pro začátečníky"
+   },
+   "de": {
+    "nom": "volleyball",
+    "accroche": "ein ball, _sechs_ leute, keine pausen",
+    "colonne": [
+     "schnelle wechsel und teamsignale halten dich im spiel, und die rotation gibt dir bei jedem punkt eine neue aufgabe"
+    ],
+    "chute": "viele städte haben einen kostenlosen anfängerabend"
+   },
+   "el": {
+    "nom": "βόλεϊ",
+    "accroche": "μία μπάλα, _έξι_ παίκτες, καμία παύση",
+    "colonne": [
+     "οι γρήγορες στροφές και τα σήματα της ομάδας σε κρατούν μέσα στο παιχνίδι, και η περιστροφή σού δίνει νέο ρόλο σε κάθε πόντο"
+    ],
+    "chute": "πολλές πόλεις έχουν δωρεάν βραδιά για αρχάριους"
+   },
+   "es-419": {
+    "nom": "voleibol",
+    "accroche": "una pelota, _seis_ personas, sin pausas",
+    "colonne": [
+     "los cambios rápidos y las señas del equipo te mantienen en el juego, y la rotación te da una tarea nueva en cada punto"
+    ],
+    "chute": "muchas ciudades tienen una noche gratis para principiantes"
+   },
+   "fr": {
+    "nom": "le volley",
+    "accroche": "une balle, _six_ joueurs, aucune pause",
+    "colonne": [
+     "les changements rapides et les signaux d'équipe te gardent dans le jeu, et la rotation te donne un nouveau rôle à chaque point"
+    ],
+    "chute": "beaucoup de villes proposent une soirée débutants gratuite"
+   },
+   "hu": {
+    "nom": "röplabda",
+    "accroche": "egy labda, _hat_ ember, nincs szünet",
+    "colonne": [
+     "a gyors fordulatok és a csapatjelek bent tartanak a játékban, a rotáció pedig minden pontnál új feladatot ad"
+    ],
+    "chute": "sok városban van ingyenes kezdőest"
+   },
+   "it": {
+    "nom": "la pallavolo",
+    "accroche": "una palla, _sei_ persone, niente pause",
+    "colonne": [
+     "i cambi rapidi e i segnali di squadra ti tengono nel gioco, e la rotazione ti dà un nuovo compito a ogni punto"
+    ],
+    "chute": "molte città hanno una serata gratuita per principianti"
+   },
+   "lv": {
+    "nom": "volejbols",
+    "accroche": "viena bumba, _seši_ cilvēki, nekādu pauzu",
+    "colonne": [
+     "ātras pārejas un komandas signāli notur tevi spēlē, un rotācija katrā punktā dod jaunu uzdevumu"
+    ],
+    "chute": "daudzās pilsētās ir bezmaksas vakari iesācējiem"
+   },
+   "pt-BR": {
+    "nom": "vôlei",
+    "accroche": "uma bola, _seis_ pessoas, sem pausas",
+    "colonne": [
+     "viradas rápidas e sinais de equipe mantêm você no jogo, e o rodízio dá uma função nova a cada ponto"
+    ],
+    "chute": "muitas cidades têm uma noite gratuita para iniciantes"
+   },
+   "ro": {
+    "nom": "volei",
+    "accroche": "o minge, _șase_ oameni, fără pauze",
+    "colonne": [
+     "întoarcerile rapide și semnalele de echipă te țin în joc, iar rotația îți dă o sarcină nouă la fiecare punct"
+    ],
+    "chute": "multe orașe au o seară gratuită pentru începători"
+   },
+   "sr": {
+    "nom": "odbojka",
+    "accroche": "jedna lopta, _šest_ ljudi, bez pauze",
+    "colonne": [
+     "brzi obrti i timski znaci drže te u igri, a rotacija ti daje novi zadatak posle svakog poena"
+    ],
+    "chute": "mnogi gradovi imaju besplatno veče za početnike"
+   },
+   "tr": {
+    "nom": "voleybol",
+    "accroche": "bir top, _altı_ kişi, ara yok",
+    "colonne": [
+     "hızlı dönüşler ve takım işaretleri seni oyunun içinde tutar, rotasyon da her sayıda sana yeni bir iş verir"
+    ],
+    "chute": "birçok şehirde başlangıç için ücretsiz akşamlar var"
    }
   }
  ]

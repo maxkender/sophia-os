@@ -35,11 +35,21 @@ for i, s in enumerate(post["slides"], start=1):
     for x, y, l, h in e.get("zones", []):
         morceau = gris[y : y + h, x : x + l]
         masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], (morceau <= e.get("seuil", 150)).astype(np.uint8) * 255)
+    # `rects` : des rectangles retouchés en entier (ses icônes, sur son fond uni).
+    for x, y, l, h in e.get("rects", []):
+        masque[y : y + h, x : x + l] = 255
     d = e.get("dilate", 5)
     masque = cv2.dilate(masque, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
     sortie = img.copy()
     mode = cv2.xphoto.INPAINT_FSR_FAST if rapide else cv2.xphoto.INPAINT_FSR_BEST
     cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
+    # `aplat` : un rectangle sur SON fond parfaitement uni (écart-type nul, @fit.zone86) : rempli de la couleur de son fond,
+    # prise sur le bord du rectangle (refusé si ce bord n'est pas uni).
+    for x, y, l, h in e.get("aplat", []):
+        bord = np.concatenate([img[y, x : x + l], img[y + h - 1, x : x + l], img[y : y + h, x], img[y : y + h, x + l - 1]])
+        if bord.std(0).max() > 2.5:
+            sys.exit(f"#{i} : le bord de l'aplat {[x, y, l, h]} n'est pas uni ({bord.std(0).max():.1f}) : prends `zones` ou `rects`")
+        sortie[y : y + h, x : x + l] = np.median(bord, 0).astype(np.uint8)
     # `tout` ([x, y, l, h, dx]) : une illustration entière, trop grande pour la retouche :
     # recouverte par SON fond voisin (le même rectangle décalé de dx px, à droite par
     # défaut), aux bords fondus. Aucune image générée : son propre fond menthe.

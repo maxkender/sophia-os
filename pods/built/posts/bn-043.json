@@ -1,0 +1,341 @@
+{
+ "id": "bn-043",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@basarc.fr/photo/7715320501177961767",
+ "source": {
+  "url": "https://www.tiktok.com/@basarc.fr/photo/7715320501177961767",
+  "vues": 18000,
+  "publie_le": "2026-12-04",
+  "accroche": "Les sports de combat qui te rendent beau."
+ },
+ "titre": {
+  "en": "combat sports that make you more attractive",
+  "hu": "küzdősportok, amik vonzóbbá tesznek",
+  "it": "sport da combattimento che ti rendono più attraente",
+  "de": "kampfsportarten, die dich attraktiver machen",
+  "el": "πολεμικά αθλήματα που σε κάνουν πιο ελκυστικό",
+  "ro": "sporturi de luptă care te fac mai atrăgător",
+  "tr": "seni daha çekici yapan dövüş sporları",
+  "es-419": "deportes de combate que te hacen más atractivo",
+  "pl": "sporty walki, które czynią cię atrakcyjniejszym",
+  "sr": "borilački sportovi koji te čine privlačnijim"
+ },
+ "legendes": {
+  "en": "and you, which one do you train? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "hu": "és te melyiket edzed? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "it": "e tu quale pratichi? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "de": "und du, was trainierst du? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "el": "κι εσύ, ποιο προπονείς; #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "ro": "și tu, pe care îl practici? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "tr": "peki sen hangisini yapıyorsun? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "es-419": "¿y tú cuál entrenas? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "pl": "a ty co trenujesz? #combatsports #boxing #glowupformen #tipsformen #selfimprovement",
+  "sr": "a ti, šta treniraš? #combatsports #boxing #glowupformen #tipsformen #selfimprovement"
+ },
+ "musique": {
+  "titre": "Grope in the Dark",
+  "url": "https://www.tiktok.com/music/grope-in-the-dark-7652952126876321793"
+ },
+ "notes": "Remake (0986, la règle du 6/12) du post prouvé « Les sports de combat qui te rendent beau. » de @basarc.fr (18 k vues, 2026-12-04), refait dans notre gabarit et en anglais d'abord : sa promesse et ses 4 sports (boxe anglaise, lutte, judo, muay-thaï), nos images (Seedream, aucun combattant connu) et nos mots. La slide Calyra s'ajoute en conseil 3 (pods/CALYRA.md ; protéines, jamais de « faire le poids »). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-43.png",
+   "en": {
+    "titre": "COMBAT SPORTS THAT\nMAKE YOU MORE\nATTRACTIVE."
+   },
+   "hu": {
+    "titre": "KÜZDŐSPORTOK,\nAMIK VONZÓBBÁ\nTESZNEK."
+   },
+   "it": {
+    "titre": "SPORT DA COMBATTIMENTO\nCHE TI RENDONO\nPIÙ ATTRAENTE."
+   },
+   "de": {
+    "titre": "KAMPFSPORTARTEN,\nDIE DICH ATTRAKTIVER\nMACHEN."
+   },
+   "el": {
+    "titre": "ΠΟΛΕΜΙΚΑ ΑΘΛΗΜΑΤΑ\nΠΟΥ ΣΕ ΚΑΝΟΥΝ\nΠΙΟ ΕΛΚΥΣΤΙΚΟ."
+   },
+   "ro": {
+    "titre": "SPORTURI DE LUPTĂ\nCARE TE FAC MAI\nATRĂGĂTOR."
+   },
+   "tr": {
+    "titre": "SENİ DAHA\nÇEKİCİ YAPAN\nDÖVÜŞ SPORLARI."
+   },
+   "es-419": {
+    "titre": "DEPORTES DE COMBATE\nQUE TE HACEN\nMÁS ATRACTIVO."
+   },
+   "pl": {
+    "titre": "SPORTY WALKI,\nKTÓRE CZYNIĄ CIĘ\nATRAKCYJNIEJSZYM."
+   },
+   "sr": {
+    "titre": "BORILAČKI SPORTOVI\nKOJI TE ČINE\nPRIVLAČNIJIM."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/gants-boxe.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "1. Boxing",
+    "texte": "It works your shoulders and your endurance, and builds a lean, quick, athletic body."
+   },
+   "hu": {
+    "titre": "1. Boksz",
+    "texte": "Dolgoztatja a vállad és az állóképességed, és szálkás, gyors, atletikus testet épít."
+   },
+   "it": {
+    "titre": "1. Boxe",
+    "texte": "Lavora su spalle e resistenza e costruisce un fisico asciutto, rapido e atletico."
+   },
+   "de": {
+    "titre": "1. Boxen",
+    "texte": "Trainiert Schultern und Ausdauer und baut einen schlanken, schnellen, athletischen Körper."
+   },
+   "el": {
+    "titre": "1. Πυγμαχία",
+    "texte": "Δουλεύει ώμους και αντοχή και χτίζει λιτό, γρήγορο, αθλητικό σώμα."
+   },
+   "ro": {
+    "titre": "1. Box",
+    "texte": "Lucrează umerii și rezistența și construiește un corp suplu, rapid și atletic."
+   },
+   "tr": {
+    "titre": "1. Boks",
+    "texte": "Omuzlarını ve dayanıklılığını çalıştırır; fit, hızlı ve atletik bir vücut yapar."
+   },
+   "es-419": {
+    "titre": "1. Boxeo",
+    "texte": "Trabaja hombros y resistencia, y construye un cuerpo marcado, rápido y atlético."
+   },
+   "pl": {
+    "titre": "1. Boks",
+    "texte": "Pracują barki i wytrzymałość, a ciało staje się szczupłe, szybkie i atletyczne."
+   },
+   "sr": {
+    "titre": "1. Boks",
+    "texte": "Radi ramena i izdržljivost i gradi suvo, brzo, atletsko telo."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/chaussures-lutte.png",
+   "mode": "objet",
+   "taille": 500,
+   "en": {
+    "titre": "2. Wrestling",
+    "texte": "It builds a thick back and dense, powerful muscle. Perfect for a V-shaped frame."
+   },
+   "hu": {
+    "titre": "2. Birkózás",
+    "texte": "Széles hátat és tömör, erős izomzatot épít. Tökéletes a V alakú felsőtesthez."
+   },
+   "it": {
+    "titre": "2. Lotta",
+    "texte": "Costruisce una schiena larga e muscoli densi e potenti. Perfetta per un fisico a V."
+   },
+   "de": {
+    "titre": "2. Ringen",
+    "texte": "Baut einen breiten Rücken und dichte, kräftige Muskeln. Perfekt für eine V-Form."
+   },
+   "el": {
+    "titre": "2. Πάλη",
+    "texte": "Χτίζει φαρδιά πλάτη και πυκνούς, δυνατούς μυς. Ιδανική για σώμα σε σχήμα V."
+   },
+   "ro": {
+    "titre": "2. Lupte",
+    "texte": "Construiește un spate lat și mușchi denși, puternici. Perfect pentru o siluetă în V."
+   },
+   "tr": {
+    "titre": "2. Güreş",
+    "texte": "Geniş bir sırt ve sıkı, güçlü kaslar yapar. V şeklinde bir vücut için ideal."
+   },
+   "es-419": {
+    "titre": "2. Lucha",
+    "texte": "Construye una espalda ancha y músculo denso y potente. Perfecta para una silueta en V."
+   },
+   "pl": {
+    "titre": "2. Zapasy",
+    "texte": "Budują szerokie plecy i gęste, mocne mięśnie. Idealne pod sylwetkę w kształcie V."
+   },
+   "sr": {
+    "titre": "2. Rvanje",
+    "texte": "Gradi široka leđa i gust, snažan mišić. Savršeno za telo u obliku slova V."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Eat like a fighter",
+    "texte": "Fighters live by their plates. Snap your meals on the Calyra app and keep your protein high."
+   },
+   "hu": {
+    "titre": "3. Egyél, mint egy harcos",
+    "texte": "A harcosok a tányérjukon élnek. Fotózd le az étkezéseidet a Calyra alkalmazásban, és tartsd magasan a fehérjét."
+   },
+   "it": {
+    "titre": "3. Mangia da fighter",
+    "texte": "I fighter vivono di quello che hanno nel piatto. Fotografa i pasti nell'app Calyra e tieni alte le proteine."
+   },
+   "de": {
+    "titre": "3. Iss wie ein Kämpfer",
+    "texte": "Kämpfer leben von ihrem Teller. Fotografier deine Mahlzeiten in der Calyra-App und halt dein Protein hoch."
+   },
+   "el": {
+    "titre": "3. Φάε σαν μαχητής",
+    "texte": "Οι μαχητές ζουν από το πιάτο τους. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και κράτα ψηλά την πρωτεΐνη."
+   },
+   "ro": {
+    "titre": "3. Mănâncă precum un luptător",
+    "texte": "Luptătorii trăiesc din farfurie. Fotografiază-ți mesele în aplicația Calyra și ține proteinele sus."
+   },
+   "tr": {
+    "titre": "3. Bir dövüşçü gibi ye",
+    "texte": "Dövüşçüler tabaklarıyla yaşar. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve proteinini yüksek tut."
+   },
+   "es-419": {
+    "titre": "3. Come como peleador",
+    "texte": "Los peleadores viven de su plato. Tómale foto a tus comidas en la app Calyra y mantén alta tu proteína."
+   },
+   "pl": {
+    "titre": "3. Jedz jak fighter",
+    "texte": "Zawodnicy żyją tym, co na talerzu. Rób zdjęcia posiłków w aplikacji Calyra i trzymaj wysoko białko."
+   },
+   "sr": {
+    "titre": "3. Jedi kao borac",
+    "texte": "Borci žive od svog tanjira. Slikaj obroke u aplikaciji Calyra i drži proteine visoko."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ceinture-judo.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "4. Judo",
+    "texte": "It improves balance, coordination and grip strength, and builds strong legs and hips."
+   },
+   "hu": {
+    "titre": "4. Dzsúdó",
+    "texte": "Javítja az egyensúlyt, a koordinációt és a szorítóerőt, és erős lábat és csípőt épít."
+   },
+   "it": {
+    "titre": "4. Judo",
+    "texte": "Migliora equilibrio, coordinazione e forza della presa, e costruisce gambe e anche forti."
+   },
+   "de": {
+    "titre": "4. Judo",
+    "texte": "Verbessert Gleichgewicht, Koordination und Griffkraft und baut starke Beine und Hüften."
+   },
+   "el": {
+    "titre": "4. Τζούντο",
+    "texte": "Βελτιώνει ισορροπία, συντονισμό και δύναμη λαβής, και χτίζει δυνατά πόδια και γοφούς."
+   },
+   "ro": {
+    "titre": "4. Judo",
+    "texte": "Îmbunătățește echilibrul, coordonarea și forța de prindere, și construiește picioare și șolduri puternice."
+   },
+   "tr": {
+    "titre": "4. Judo",
+    "texte": "Dengeyi, koordinasyonu ve kavrama gücünü geliştirir; güçlü bacaklar ve kalçalar yapar."
+   },
+   "es-419": {
+    "titre": "4. Judo",
+    "texte": "Mejora el equilibrio, la coordinación y la fuerza de agarre, y construye piernas y caderas fuertes."
+   },
+   "pl": {
+    "titre": "4. Judo",
+    "texte": "Poprawia równowagę, koordynację i siłę chwytu oraz buduje mocne nogi i biodra."
+   },
+   "sr": {
+    "titre": "4. Džudo",
+    "texte": "Poboljšava ravnotežu, koordinaciju i snagu stiska, i gradi jake noge i kukove."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/sac-frappe.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "5. Muay Thai",
+    "texte": "It builds serious cardio, strong hips and a solid core. Great for a lean, athletic look."
+   },
+   "hu": {
+    "titre": "5. Thai box",
+    "texte": "Komoly állóképességet, erős csípőt és stabil törzset épít. Szálkás, atletikus alkathoz kiváló."
+   },
+   "it": {
+    "titre": "5. Muay Thai",
+    "texte": "Costruisce un cardio solido, anche forti e un core stabile. Ottima per un fisico asciutto e atletico."
+   },
+   "de": {
+    "titre": "5. Muay Thai",
+    "texte": "Baut starke Ausdauer, kräftige Hüften und einen stabilen Rumpf. Top für einen schlanken, athletischen Look."
+   },
+   "el": {
+    "titre": "5. Μουάι Τάι",
+    "texte": "Χτίζει σοβαρή αντοχή, δυνατούς γοφούς και σταθερό κορμό. Ιδανικό για λιτή, αθλητική εμφάνιση."
+   },
+   "ro": {
+    "titre": "5. Muay Thai",
+    "texte": "Construiește un cardio serios, șolduri puternice și un abdomen solid. Perfect pentru un aspect suplu și atletic."
+   },
+   "tr": {
+    "titre": "5. Muay Thai",
+    "texte": "Ciddi bir kondisyon, güçlü kalçalar ve sağlam bir karın yapar. Fit ve atletik bir görünüm için ideal."
+   },
+   "es-419": {
+    "titre": "5. Muay Thai",
+    "texte": "Construye un cardio serio, caderas fuertes y un core sólido. Ideal para verte marcado y atlético."
+   },
+   "pl": {
+    "titre": "5. Muay Thai",
+    "texte": "Buduje mocną kondycję, silne biodra i stabilny korpus. Świetne pod szczupłą, atletyczną sylwetkę."
+   },
+   "sr": {
+    "titre": "5. Muaj tai",
+    "texte": "Gradi ozbiljnu kondiciju, jake kukove i čvrst trup. Odlično za suv, atletski izgled."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-11.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

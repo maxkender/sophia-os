@@ -128,6 +128,9 @@ export function TestStickersCard() {
               <Badge variant="error">
                 {t("tests.stickersPubs", { n: bilan.rejetes, pct: pct(bilan.rejetes), slides: bilan.slidesPub })}
               </Badge>
+              {bilan.promos > 0 && (
+                <Badge variant="warning">{t("tests.stickersPromos", { n: bilan.promos, pct: pct(bilan.promos) })}</Badge>
+              )}
               <Badge variant="info">
                 {t("tests.stickersContenus", {
                   n: bilan.contenus,
@@ -163,13 +166,16 @@ function LigneSlideshow({ slideshow, etat }: { slideshow: SlideshowStickerTest; 
       className={cn(
         "space-y-2 rounded-lg border p-3",
         resultat?.rejete && "border-destructive/60 bg-destructive/5",
-        resultat && !resultat.rejete && resultat.contenu && "border-info/60 bg-info/5",
+        resultat && !resultat.rejete && resultat.promo != null && "border-warning/60 bg-warning/5",
+        resultat && !resultat.rejete && resultat.promo == null && resultat.contenu && "border-info/60 bg-info/5",
       )}
     >
       <div className="flex flex-wrap items-center gap-2 text-sm">
         {resultat ? (
           resultat.rejete ? (
             <Badge variant="error">{t("tests.stickersRejetePub")}</Badge>
+          ) : resultat.promo != null ? (
+            <Badge variant="warning">{t("tests.stickersImportePromo", { n: resultat.promo })}</Badge>
           ) : resultat.contenu ? (
             <Badge variant="info">{t("tests.stickersImporteContenu")}</Badge>
           ) : (
@@ -194,7 +200,7 @@ function LigneSlideshow({ slideshow, etat }: { slideshow: SlideshowStickerTest; 
           const titre =
             r?.erreur ??
             (r?.sticker === "pub"
-              ? t("tests.stickersSlidePub")
+              ? t(r.forme === "slide" ? "tests.stickersSlideRetiree" : "tests.stickersSlidePub")
               : [r?.sticker === "contenu" ? t("tests.stickersSlideContenu") : "", r?.texte ?? ""]
                   .filter(Boolean)
                   .join(" — ") || undefined);
@@ -227,7 +233,13 @@ function LigneSlideshow({ slideshow, etat }: { slideshow: SlideshowStickerTest; 
                     r.sticker === "pub" ? "bg-destructive" : "bg-info",
                   )}
                 >
-                  {r.sticker === "pub" ? "PUB" : "CONTENU"}
+                  {r.sticker === "pub"
+                    ? r.forme === "slide"
+                      ? "RETIRÉE"
+                      : r.forme === "ecran"
+                        ? "ÉCRAN"
+                        : "PUB"
+                    : "CONTENU"}
                 </span>
               )}
             </a>

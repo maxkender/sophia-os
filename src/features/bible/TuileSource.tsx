@@ -3,6 +3,8 @@
  * raté, Arrêtées).
  * Même tuile qu'un compte repéré, avec ce que la page Sources montre : son état en une phrase, son r, son r face au
  * label, son stock, et 3 slides de ses posts les plus vus (nos médias).
+ * 11/12 (1084) : sa règle de pub (`RegleFinSource`), quand un de ses labels sert une application qui a une banque de
+ * fin : la slide pub de la source et les écrans d'appli se décident une fois, pour tous ses posts à venir.
  */
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { ImageOff, Settings2 } from "lucide-react";
@@ -12,6 +14,7 @@ import { drapeauLangue } from "@/features/moteur/langues";
 import { POSTS_MIN_R, tonPerf, tonVsLabel, type TonPerf } from "@/features/moteur/perfSource";
 import { cn } from "@/lib/utils";
 
+import { RegleFinSource } from "./RegleFinSource";
 import { leverEssai, phraseEtat, r2, type ReglesSources, type SourceBible, type TonEtat } from "./sources";
 
 const TON_ETAT: Record<TonEtat, string> = {
@@ -100,6 +103,7 @@ export function TuileSource({ s, aussi, regles }: { s: SourceBible; aussi?: bool
           </span>
         </p>
         {!aussi && (s.etape === "essai" || s.etape === "essai_rate") && <BoutonEssai s={s} regles={regles} />}
+        {!aussi && <RegleFinSource compteId={s.id} handle={s.handle} />}
       </div>
 
       <div className="grid grid-cols-3 gap-1">

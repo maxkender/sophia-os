@@ -1,0 +1,167 @@
+{
+ "id": "fa-130",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7703996467530272032",
+  "vues": 31900
+ },
+ "titre": {
+  "en": "10/10 Skills People Will Call You A Genius For"
+ },
+ "legendes": {
+  "en": "10/10 Skills People Will Call You A Genius For #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Indigo Glissando",
+  "url": "https://www.tiktok.com/music/indigo-glissando-7685680707477293106"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 People Will Call You A Genius », 31,9 k vues, 03/11 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "PEOPLE WILL CALL YOU",
+     [
+      {
+       "t": "A GENIUS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "CALCULATE FAST",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hs0wjbxvCt0",
+     "titre": "How to Calculate Faster than a Calculator - Mental Maths #2| Addition and Subtraction",
+     "chaine": "mathOgenius",
+     "vues": "3.1M views",
+     "date": "6 years ago",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/pniEyqRERfjnDdv7NlMhyKEEs0JS5tqg-4S0xK-_4ZwaYhtLBLQqcCpcI2QILQVzy8hNOtRCmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Add big numbers in your head, fast."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "READ FASTER",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HB__TF9rp0E",
+     "titre": "You’re Not Slow: Become a Speed Reader in 15 Minutes",
+     "chaine": "Elizabeth Filips",
+     "vues": "1.6M views",
+     "date": "4 years ago",
+     "duree": "12:23",
+     "avatar": "https://yt3.ggpht.com/rroTB2cgwxgjZBervwtta6HdKrmlscDCBodCCBHFOMHIIxL5SEatAY_QY4tqD2I6fXVZS7IP=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. A speed reading method you can use today."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "READ PEOPLE",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eOoCe3An4VE",
+     "titre": "How to Read People: 7 Signs to Watch",
+     "chaine": "Vanessa Van Edwards",
+     "vues": "356K views",
+     "date": "6 years ago",
+     "duree": "8:50",
+     "avatar": "https://yt3.ggpht.com/dNtqjg7uwwrHzcErMS9AT7LLhtl8UQgYWZquoryn1wokKO_hnNn_9CBM1FXBToxdtqFMO5BQDw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. 7 body language cues to spot."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN ANYTHING",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JmhfOjuAaew",
+     "titre": "Feynman Technique For High School and College Students",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "417K views",
+     "date": "5 years ago",
+     "duree": "6:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "6 minutes. Study, teach, review, simplify."
+    ]
+   }
+  }
+ ]
+}

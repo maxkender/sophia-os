@@ -1,0 +1,1413 @@
+{
+ "id": "ms-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@muscusansmatos/photo/7544423963196198166",
+  "vues": 798700,
+  "publie_le": "2025-08-30",
+  "accroche": "Ta liste de courses perte de gras"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@muscusansmatos/photo/7544423963196198166",
+ "titre": {
+  "fr": "Ta liste de courses pour sécher",
+  "en": "Your fat loss grocery list",
+  "sr": "Tvoja lista za kupovinu za skidanje masti",
+  "hu": "A szálkásító bevásárlólistád",
+  "it": "La tua lista della spesa per definirti",
+  "pt-BR": "Sua lista de compras pra secar",
+  "el": "Η λίστα ψωνιών για γράμμωση"
+ },
+ "legendes": {
+  "fr": "Tu veux sécher mais tu ne sais pas quoi manger ? 🍔🥦 Enregistre cette liste ! 💪\n\nProtéines, glucides, lipides : ta liste de courses de la semaine.\n\n#sèche #nutrition #listedecourses #musculation #alimentation",
+  "en": "Want to lean out but don’t know what to eat? 🍔🥦 Save this list! 💪\n\nProtein, carbs, fats: your grocery list for the week.\n\n#fatloss #nutrition #grocerylist #fitness #healthyeating",
+  "sr": "Hoćeš da skineš masnoće, a ne znaš šta da jedeš? 🍔🥦 Sačuvaj ovu listu! 💪\n\nProteini, ugljeni hidrati, masti: tvoja lista za kupovinu.\n\n#ishrana #mršavljenje #listazakupovinu #trening #zdravahrana",
+  "hu": "Szálkásodni szeretnél, de nem tudod, mit egyél? 🍔🥦 Mentsd el ezt a listát! 💪\n\nFehérje, szénhidrát, zsír: a heti bevásárlólistád.\n\n#zsírégetés #táplálkozás #bevásárlólista #edzés #egészségesétkezés",
+  "it": "Vuoi definirti ma non sai cosa mangiare? 🍔🥦 Salva questa lista! 💪\n\nProteine, carboidrati, grassi: la tua lista della spesa della settimana.\n\n#definizione #nutrizione #listadellaspesa #fitness #alimentazione",
+  "pt-BR": "Quer secar mas não sabe o que comer? 🍔🥦 Salva essa lista! 💪\n\nProteínas, carboidratos, gorduras: sua lista de compras da semana.\n\n#secar #nutrição #listadecompras #treino #alimentação",
+  "el": "Θέλεις να γραμμώσεις αλλά δεν ξέρεις τι να φας; 🍔🥦 Αποθήκευσε αυτή τη λίστα! 💪\n\nΠρωτεΐνες, υδατάνθρακες, λιπαρά: η λίστα με τα ψώνια της εβδομάδας.\n\n#διατροφή #γράμμωση #ψώνια #γυμναστική #υγιεινήδιατροφή"
+ },
+ "musique": {
+  "titre": "Final Battle",
+  "url": "https://www.tiktok.com/music/final-battle-7303739055749056514"
+ },
+ "images": {
+  "images/source/7544423963196198166/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@muscusansmatos/photo/7544423963196198166",
+   "slide": 1
+  },
+  "images/source/7544423963196198166/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@muscusansmatos/photo/7544423963196198166",
+   "slide": 2
+  },
+  "images/source/7544423963196198166/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@muscusansmatos/photo/7544423963196198166",
+   "slide": 3
+  },
+  "images/source/7541485654182612246/7.jpg": {
+   "source": "sa slide de fin (son post nutrition)",
+   "url": "https://www.tiktok.com/@muscusansmatos/photo/7541485654182612246",
+   "slide": 7
+  }
+ },
+ "notes": "Sa liste de courses « perte de gras » (799 k vues, 30/08/2025), 4 slides carrées sur fond crème. Ses slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses tailles : ses bulles et ses titres en Anton, ses 28 étiquettes dans sa police de texte (Poppins OFL). Sa liste nommait deux fois « Flocon d’avoine » : la 2e image (des pois chiches) s’appelle « Pois chiches ». Sa dernière slide écrit sur l’athlète (pas retirable sans inventer son corps) : le remake finit sur sa slide de fin crème de son post nutrition (« ABONNE-TOI POUR PLUS DE CONSEILS »). Une slide ajoutée au milieu (4 sur 5, la slide Calyra) : « SUIS TES PROTÉINES » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli sur sa slide 3 vidée. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (12/12).",
+ "slides": [
+  {
+   "image": "images/source/7544423963196198166/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      700,
+      345,
+      340,
+      205
+     ]
+    ],
+    "seuil": 60,
+    "dilate": 6
+   },
+   "blocs": [
+    {
+     "y": 405,
+     "taille": 46,
+     "couleur": "noir",
+     "x": 868,
+     "largeur": 330,
+     "lignes": 3,
+     "interligne": 1.4,
+     "capitales": false,
+     "ombre": false,
+     "textes": {
+      "fr": "“Je veux maigrir mais je sais pas quoi manger…”",
+      "en": "“I want to lose weight but I don’t know what to eat…”",
+      "sr": "„Hoću da smršam, ali ne znam šta da jedem…“",
+      "hu": "„Fogyni akarok, de nem tudom, mit egyek…”",
+      "it": "“Voglio dimagrire ma non so cosa mangiare…”",
+      "pt-BR": "“Quero emagrecer mas não sei o que comer…”",
+      "el": "«Θέλω να αδυνατίσω αλλά δεν ξέρω τι να φάω…»"
+     }
+    }
+   ],
+   "fond": "images/fond/7544423963196198166/1.jpg"
+  },
+  {
+   "image": "images/source/7544423963196198166/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      45,
+      420,
+      330,
+      180
+     ]
+    ],
+    "seuil": 60,
+    "dilate": 6
+   },
+   "blocs": [
+    {
+     "y": 471,
+     "taille": 42,
+     "couleur": "noir",
+     "x": 210,
+     "largeur": 320,
+     "lignes": 3,
+     "interligne": 1.42,
+     "capitales": false,
+     "ombre": false,
+     "textes": {
+      "fr": "“Alors enregistre cette liste d’aliments !”",
+      "en": "“Then save this food list!”",
+      "sr": "„Onda sačuvaj ovu listu namirnica!“",
+      "hu": "„Akkor mentsd el ezt a listát!”",
+      "it": "“Allora salva questa lista!”",
+      "pt-BR": "“Então salva essa lista de alimentos!”",
+      "el": "«Τότε αποθήκευσε αυτή τη λίστα!»"
+     }
+    }
+   ],
+   "fond": "images/fond/7544423963196198166/2.jpg"
+  },
+  {
+   "image": "images/source/7544423963196198166/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      360,
+      8,
+      320,
+      100
+     ],
+     [
+      60,
+      132,
+      180,
+      52
+     ],
+     [
+      450,
+      132,
+      180,
+      52
+     ],
+     [
+      835,
+      132,
+      145,
+      52
+     ],
+     [
+      37,
+      358,
+      124,
+      72
+     ],
+     [
+      185,
+      358,
+      110,
+      72
+     ],
+     [
+      58,
+      591,
+      87,
+      34
+     ],
+     [
+      182,
+      592,
+      123,
+      34
+     ],
+     [
+      59,
+      784,
+      67,
+      34
+     ],
+     [
+      182,
+      789,
+      130,
+      66
+     ],
+     [
+      59,
+      988,
+      67,
+      34
+     ],
+     [
+      192,
+      993,
+      104,
+      69
+     ],
+     [
+      393,
+      343,
+      111,
+      30
+     ],
+     [
+      572,
+      343,
+      104,
+      30
+     ],
+     [
+      426,
+      488,
+      43,
+      28
+     ],
+     [
+      577,
+      484,
+      78,
+      32
+     ],
+     [
+      397,
+      619,
+      101,
+      32
+     ],
+     [
+      528,
+      617,
+      176,
+      31
+     ],
+     [
+      381,
+      793,
+      114,
+      33
+     ],
+     [
+      558,
+      796,
+      114,
+      63
+     ],
+     [
+      385,
+      984,
+      124,
+      29
+     ],
+     [
+      567,
+      970,
+      115,
+      65
+     ],
+     [
+      771,
+      331,
+      98,
+      33
+     ],
+     [
+      969,
+      330,
+      76,
+      33
+     ],
+     [
+      739,
+      485,
+      163,
+      68
+     ],
+     [
+      939,
+      498,
+      137,
+      33
+     ],
+     [
+      783,
+      674,
+      67,
+      33
+     ],
+     [
+      953,
+      678,
+      108,
+      69
+     ],
+     [
+      743,
+      838,
+      151,
+      71
+     ],
+     [
+      954,
+      861,
+      68,
+      34
+     ],
+     [
+      756,
+      1022,
+      121,
+      34
+     ],
+     [
+      935,
+      1027,
+      121,
+      30
+     ]
+    ],
+    "seuil": 60,
+    "dilate": 6
+   },
+   "blocs": [
+    {
+     "y": 47,
+     "taille": 38,
+     "couleur": "noir",
+     "x": 515,
+     "largeur": 600,
+     "ombre": false,
+     "textes": {
+      "fr": "Ta liste de courses",
+      "en": "Your grocery list",
+      "sr": "Tvoja lista za kupovinu",
+      "hu": "A bevásárlólistád",
+      "it": "La tua lista della spesa",
+      "pt-BR": "Sua lista de compras",
+      "el": "Η λίστα με τα ψώνια σου"
+     }
+    },
+    {
+     "y": 100,
+     "taille": 38,
+     "couleur": "corail",
+     "x": 516,
+     "largeur": 600,
+     "textes": {
+      "fr": "Perte de gras",
+      "en": "Fat loss",
+      "sr": "Gubitak masti",
+      "hu": "Zsírvesztés",
+      "it": "Perdita di grasso",
+      "pt-BR": "Perda de gordura",
+      "el": "Απώλεια λίπους"
+     }
+    },
+    {
+     "y": 176,
+     "taille": 43,
+     "couleur": "noir",
+     "x": 150,
+     "largeur": 280,
+     "ombre": false,
+     "textes": {
+      "fr": "Protéines",
+      "en": "Protein",
+      "sr": "Proteini",
+      "hu": "Fehérje",
+      "it": "Proteine",
+      "pt-BR": "Proteínas",
+      "el": "Πρωτεΐνες"
+     }
+    },
+    {
+     "y": 176,
+     "taille": 43,
+     "couleur": "noir",
+     "x": 540,
+     "largeur": 330,
+     "ombre": false,
+     "textes": {
+      "fr": "Glucides",
+      "en": "Carbs",
+      "sr": "Ugljeni hidrati",
+      "hu": "Szénhidrát",
+      "it": "Carboidrati",
+      "pt-BR": "Carboidratos",
+      "el": "Υδατάνθρακες"
+     }
+    },
+    {
+     "y": 176,
+     "taille": 43,
+     "couleur": "noir",
+     "x": 906,
+     "largeur": 300,
+     "ombre": false,
+     "textes": {
+      "fr": "Lipides",
+      "en": "Fat",
+      "sr": "Masti",
+      "hu": "Zsír",
+      "it": "Grassi",
+      "pt-BR": "Gorduras",
+      "el": "Λιπαρά"
+     }
+    },
+    {
+     "y": 384,
+     "ys": {
+      "fr": 384,
+      "en": 384,
+      "sr": 384,
+      "hu": 402,
+      "it": 384,
+      "pt-BR": 384,
+      "el": 402
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 102,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Blanc de poulet",
+      "en": "Chicken breast",
+      "sr": "Pileća prsa",
+      "hu": "Csirkemell",
+      "it": "Petto di pollo",
+      "pt-BR": "Peito de frango",
+      "el": "Κοτόπουλο"
+     }
+    },
+    {
+     "y": 384,
+     "ys": {
+      "fr": 384,
+      "en": 402,
+      "sr": 402,
+      "hu": 402,
+      "it": 384,
+      "pt-BR": 384,
+      "el": 402
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 243,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Poisson blanc",
+      "en": "White fish",
+      "sr": "Bela riba",
+      "hu": "Fehér hal",
+      "it": "Pesce bianco",
+      "pt-BR": "Peixe branco",
+      "el": "Ψάρι"
+     }
+    },
+    {
+     "y": 617,
+     "ys": {
+      "fr": 617,
+      "en": 617,
+      "sr": 617,
+      "hu": 617,
+      "it": 617,
+      "pt-BR": 617,
+      "el": 617
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 102,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Dinde",
+      "en": "Turkey",
+      "sr": "Ćuretina",
+      "hu": "Pulyka",
+      "it": "Tacchino",
+      "pt-BR": "Peru",
+      "el": "Γαλοπούλα"
+     }
+    },
+    {
+     "y": 618,
+     "ys": {
+      "fr": 618,
+      "en": 618,
+      "sr": 618,
+      "hu": 618,
+      "it": 618,
+      "pt-BR": 618,
+      "el": 618
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 243,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Crevette",
+      "en": "Shrimp",
+      "sr": "Škampi",
+      "hu": "Garnélarák",
+      "it": "Gamberi",
+      "pt-BR": "Camarão",
+      "el": "Γαρίδες"
+     }
+    },
+    {
+     "y": 810,
+     "ys": {
+      "fr": 810,
+      "en": 810,
+      "sr": 810,
+      "hu": 810,
+      "it": 810,
+      "pt-BR": 810,
+      "el": 810
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 92,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Œuf",
+      "en": "Eggs",
+      "sr": "Jaja",
+      "hu": "Tojás",
+      "it": "Uova",
+      "pt-BR": "Ovos",
+      "el": "Αυγά"
+     }
+    },
+    {
+     "y": 810,
+     "ys": {
+      "fr": 810,
+      "en": 810,
+      "sr": 810,
+      "hu": 828,
+      "it": 810,
+      "pt-BR": 810,
+      "el": 828
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 246,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Fromage blanc",
+      "en": "Greek yogurt",
+      "sr": "Grčki jogurt",
+      "hu": "Túró",
+      "it": "Yogurt greco",
+      "pt-BR": "Iogurte natural",
+      "el": "Γιαούρτι"
+     }
+    },
+    {
+     "y": 1014,
+     "ys": {
+      "fr": 1014,
+      "en": 1014,
+      "sr": 1014,
+      "hu": 1014,
+      "it": 1014,
+      "pt-BR": 1014,
+      "el": 1014
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 92,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Tofu",
+      "en": "Tofu",
+      "sr": "Tofu",
+      "hu": "Tofu",
+      "it": "Tofu",
+      "pt-BR": "Tofu",
+      "el": "Τόφου"
+     }
+    },
+    {
+     "y": 1017,
+     "ys": {
+      "fr": 1017,
+      "en": 1017,
+      "sr": 1017,
+      "hu": 1035,
+      "it": 1017,
+      "pt-BR": 1017,
+      "el": 1017
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 243,
+     "largeur": 135,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Haricot rouge",
+      "en": "Kidney beans",
+      "sr": "Crveni pasulj",
+      "hu": "Vörösbab",
+      "it": "Fagioli rossi",
+      "pt-BR": "Feijão vermelho",
+      "el": "Κόκκινα φασόλια"
+     }
+    },
+    {
+     "y": 365,
+     "ys": {
+      "fr": 365,
+      "en": 365,
+      "sr": 365,
+      "hu": 365,
+      "it": 365,
+      "pt-BR": 365,
+      "el": 365
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 448,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Pomme",
+      "en": "Apple",
+      "sr": "Jabuka",
+      "hu": "Alma",
+      "it": "Mela",
+      "pt-BR": "Maçã",
+      "el": "Μήλο"
+     }
+    },
+    {
+     "y": 365,
+     "ys": {
+      "fr": 365,
+      "en": 365,
+      "sr": 365,
+      "hu": 365,
+      "it": 365,
+      "pt-BR": 365,
+      "el": 365
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 624,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Banane",
+      "en": "Banana",
+      "sr": "Banana",
+      "hu": "Banán",
+      "it": "Banana",
+      "pt-BR": "Banana",
+      "el": "Μπανάνα"
+     }
+    },
+    {
+     "y": 508,
+     "ys": {
+      "fr": 508,
+      "en": 508,
+      "sr": 508,
+      "hu": 508,
+      "it": 508,
+      "pt-BR": 508,
+      "el": 508
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 447,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Riz",
+      "en": "Rice",
+      "sr": "Pirinač",
+      "hu": "Rizs",
+      "it": "Riso",
+      "pt-BR": "Arroz",
+      "el": "Ρύζι"
+     }
+    },
+    {
+     "y": 508,
+     "ys": {
+      "fr": 508,
+      "en": 508,
+      "sr": 508,
+      "hu": 508,
+      "it": 508,
+      "pt-BR": 508,
+      "el": 508
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 616,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Pâtes",
+      "en": "Pasta",
+      "sr": "Testenina",
+      "hu": "Tészta",
+      "it": "Pasta",
+      "pt-BR": "Macarrão",
+      "el": "Ζυμαρικά"
+     }
+    },
+    {
+     "y": 640,
+     "ys": {
+      "fr": 640,
+      "en": 640,
+      "sr": 640,
+      "hu": 640,
+      "it": 640,
+      "pt-BR": 640,
+      "el": 640
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 447,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Quinoa",
+      "en": "Quinoa",
+      "sr": "Kinoa",
+      "hu": "Quinoa",
+      "it": "Quinoa",
+      "pt-BR": "Quinoa",
+      "el": "Κινόα"
+     }
+    },
+    {
+     "y": 640,
+     "ys": {
+      "fr": 640,
+      "en": 640,
+      "sr": 640,
+      "hu": 640,
+      "it": 640,
+      "pt-BR": 640,
+      "el": 640
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 616,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Patate douce",
+      "en": "Sweet potato",
+      "sr": "Slatki krompir",
+      "hu": "Édesburgonya",
+      "it": "Patata dolce",
+      "pt-BR": "Batata-doce",
+      "el": "Γλυκοπατάτα"
+     }
+    },
+    {
+     "y": 818,
+     "ys": {
+      "fr": 818,
+      "en": 818,
+      "sr": 818,
+      "hu": 818,
+      "it": 818,
+      "pt-BR": 818,
+      "el": 818
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 437,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Lentilles",
+      "en": "Lentils",
+      "sr": "Sočivo",
+      "hu": "Lencse",
+      "it": "Lenticchie",
+      "pt-BR": "Lentilha",
+      "el": "Φακές"
+     }
+    },
+    {
+     "y": 816,
+     "ys": {
+      "fr": 816,
+      "en": 834,
+      "sr": 816,
+      "hu": 834,
+      "it": 816,
+      "pt-BR": 834,
+      "el": 834
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 616,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Flocon d’avoine",
+      "en": "Oats",
+      "sr": "Ovsene pahuljice",
+      "hu": "Zabpehely",
+      "it": "Fiocchi d’avena",
+      "pt-BR": "Aveia",
+      "el": "Βρώμη"
+     }
+    },
+    {
+     "y": 1005,
+     "ys": {
+      "fr": 1005,
+      "en": 1005,
+      "sr": 1005,
+      "hu": 1005,
+      "it": 1005,
+      "pt-BR": 1005,
+      "el": 1005
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 447,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Boulgour",
+      "en": "Bulgur",
+      "sr": "Bulgur",
+      "hu": "Bulgur",
+      "it": "Bulgur",
+      "pt-BR": "Triguilho",
+      "el": "Πλιγούρι"
+     }
+    },
+    {
+     "y": 992,
+     "ys": {
+      "fr": 1010,
+      "en": 1010,
+      "sr": 1010,
+      "hu": 1010,
+      "it": 1010,
+      "pt-BR": 1010,
+      "el": 1010
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 624,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Pois chiches",
+      "en": "Chickpeas",
+      "sr": "Leblebija",
+      "hu": "Csicseriborsó",
+      "it": "Ceci",
+      "pt-BR": "Grão-de-bico",
+      "el": "Ρεβίθια"
+     }
+    },
+    {
+     "y": 356,
+     "ys": {
+      "fr": 356,
+      "en": 356,
+      "sr": 356,
+      "hu": 356,
+      "it": 356,
+      "pt-BR": 356,
+      "el": 356
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 819,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Avocat",
+      "en": "Avocado",
+      "sr": "Avokado",
+      "hu": "Avokádó",
+      "it": "Avocado",
+      "pt-BR": "Abacate",
+      "el": "Αβοκάντο"
+     }
+    },
+    {
+     "y": 355,
+     "ys": {
+      "fr": 355,
+      "en": 355,
+      "sr": 355,
+      "hu": 355,
+      "it": 355,
+      "pt-BR": 355,
+      "el": 355
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 1000,
+     "largeur": 150,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Olive",
+      "en": "Olives",
+      "sr": "Masline",
+      "hu": "Olívabogyó",
+      "it": "Olive",
+      "pt-BR": "Azeitona",
+      "el": "Ελιές"
+     }
+    },
+    {
+     "y": 508,
+     "ys": {
+      "fr": 508,
+      "en": 508,
+      "sr": 508,
+      "hu": 526,
+      "it": 508,
+      "pt-BR": 508,
+      "el": 508
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 820,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Beurre de cacahuètes",
+      "en": "Peanut butter",
+      "sr": "Puter od kikirikija",
+      "hu": "Mogyoróvaj",
+      "it": "Burro di arachidi",
+      "pt-BR": "Pasta de amendoim",
+      "el": "Βούτυρο φυστικιών"
+     }
+    },
+    {
+     "y": 523,
+     "ys": {
+      "fr": 523,
+      "en": 523,
+      "sr": 523,
+      "hu": 523,
+      "it": 523,
+      "pt-BR": 523,
+      "el": 523
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 1000,
+     "largeur": 150,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Amandes",
+      "en": "Almonds",
+      "sr": "Bademi",
+      "hu": "Mandula",
+      "it": "Mandorle",
+      "pt-BR": "Amêndoas",
+      "el": "Αμύγδαλα"
+     }
+    },
+    {
+     "y": 699,
+     "ys": {
+      "fr": 699,
+      "en": 699,
+      "sr": 699,
+      "hu": 699,
+      "it": 699,
+      "pt-BR": 699,
+      "el": 699
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 816,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Noix",
+      "en": "Walnuts",
+      "sr": "Orasi",
+      "hu": "Dió",
+      "it": "Noci",
+      "pt-BR": "Nozes",
+      "el": "Καρύδια"
+     }
+    },
+    {
+     "y": 702,
+     "ys": {
+      "fr": 702,
+      "en": 720,
+      "sr": 720,
+      "hu": 720,
+      "it": 720,
+      "pt-BR": 702,
+      "el": 720
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 1000,
+     "largeur": 150,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Noix de cajou",
+      "en": "Cashews",
+      "sr": "Indijski orah",
+      "hu": "Kesudió",
+      "it": "Anacardi",
+      "pt-BR": "Castanha de caju",
+      "el": "Κάσιους"
+     }
+    },
+    {
+     "y": 864,
+     "ys": {
+      "fr": 864,
+      "en": 864,
+      "sr": 864,
+      "hu": 882,
+      "it": 864,
+      "pt-BR": 864,
+      "el": 882
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 818,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Graines de tournesol",
+      "en": "Sunflower seeds",
+      "sr": "Seme suncokreta",
+      "hu": "Szotyola",
+      "it": "Semi di girasole",
+      "pt-BR": "Semente de girassol",
+      "el": "Ηλιόσποροι"
+     }
+    },
+    {
+     "y": 887,
+     "ys": {
+      "fr": 887,
+      "en": 887,
+      "sr": 887,
+      "hu": 887,
+      "it": 887,
+      "pt-BR": 887,
+      "el": 887
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 988,
+     "largeur": 150,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Chia",
+      "en": "Chia",
+      "sr": "Čija",
+      "hu": "Chia",
+      "it": "Chia",
+      "pt-BR": "Chia",
+      "el": "Τσία"
+     }
+    },
+    {
+     "y": 1048,
+     "ys": {
+      "fr": 1048,
+      "en": 1048,
+      "sr": 1048,
+      "hu": 1048,
+      "it": 1048,
+      "pt-BR": 1048,
+      "el": 1048
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 816,
+     "largeur": 170,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Pistache",
+      "en": "Pistachios",
+      "sr": "Pistaći",
+      "hu": "Pisztácia",
+      "it": "Pistacchi",
+      "pt-BR": "Pistache",
+      "el": "Φιστίκια"
+     }
+    },
+    {
+     "y": 1048,
+     "ys": {
+      "fr": 1048,
+      "en": 1048,
+      "sr": 1048,
+      "hu": 1048,
+      "it": 1048,
+      "pt-BR": 1048,
+      "el": 1048
+     },
+     "taille": 25,
+     "couleur": "#120C03",
+     "x": 995,
+     "largeur": 150,
+     "lignes": 2,
+     "interligne": 1.48,
+     "capitales": false,
+     "ombre": false,
+     "police": "texte",
+     "textes": {
+      "fr": "Saumon",
+      "en": "Salmon",
+      "sr": "Losos",
+      "hu": "Lazac",
+      "it": "Salmone",
+      "pt-BR": "Salmão",
+      "el": "Σολομός"
+     }
+    }
+   ],
+   "fond": "images/fond/7544423963196198166/3.jpg"
+  },
+  {
+   "image": "images/source/7544423963196198166/3.jpg",
+   "effacer": {
+    "zones": [],
+    "seuil": 90,
+    "dilate": 6,
+    "tout": [
+     [
+      20,
+      8,
+      1040,
+      1064
+     ]
+    ]
+   },
+   "blocs": [
+    {
+     "y": 250,
+     "taille": 120,
+     "couleur": "noir",
+     "largeur": 1000,
+     "textes": {
+      "fr": "Suis tes protéines",
+      "en": "Track your protein",
+      "sr": "Prati proteine",
+      "hu": "Kövesd a fehérjét",
+      "it": "Traccia le proteine",
+      "pt-BR": "Anote suas proteínas",
+      "el": "Κατέγραψε πρωτεΐνη"
+     }
+    },
+    {
+     "y": 345,
+     "taille": 70,
+     "couleur": "corail",
+     "largeur": 1000,
+     "textes": {
+      "fr": "J’utilise l’appli Calyra",
+      "en": "I use the Calyra app",
+      "sr": "Koristim aplikaciju Calyra",
+      "hu": "A Calyra alkalmazást használom",
+      "it": "Io uso l’app Calyra",
+      "pt-BR": "Eu uso o app Calyra",
+      "el": "Χρησιμοποιώ την εφαρμογή Calyra"
+     }
+    }
+   ],
+   "calyra": {
+    "x": 150,
+    "y": 470,
+    "largeur": 780,
+    "colonne": "proteines",
+    "carte": {
+     "fr": {
+      "calories": "Calories",
+      "proteines": "Protéines",
+      "lipides": "Lipides",
+      "glucides": "Glucides"
+     },
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7544423963196198166/3-vide.jpg"
+  },
+  {
+   "image": "images/source/7541485654182612246/7.jpg",
+   "effacer": {
+    "zones": [
+     [
+      10,
+      30,
+      1060,
+      240
+     ]
+    ],
+    "seuil": 20,
+    "dilate": 10
+   },
+   "blocs": [
+    {
+     "y": 101,
+     "taille": 62,
+     "couleur": "noir",
+     "accent": "vert",
+     "ombre": false,
+     "largeur": 1000,
+     "textes": {
+      "fr": "*Abonne-toi* pour plus de",
+      "en": "*Follow* for more",
+      "sr": "*Zaprati* za još",
+      "hu": "*Kövess* még több",
+      "it": "*Seguimi* per altri",
+      "pt-BR": "*Me segue* pra mais",
+      "el": "*Ακολούθησε* για περισσότερες"
+     }
+    },
+    {
+     "y": 256,
+     "taille": 126,
+     "couleur": "vert",
+     "ombre": true,
+     "largeur": 1000,
+     "textes": {
+      "fr": "conseils",
+      "en": "tips",
+      "sr": "saveta",
+      "hu": "tippért",
+      "it": "consigli",
+      "pt-BR": "dicas",
+      "el": "συμβουλές"
+     }
+    }
+   ],
+   "fond": "images/fond/7541485654182612246/7.jpg"
+  }
+ ]
+}

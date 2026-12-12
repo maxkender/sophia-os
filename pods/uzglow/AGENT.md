@@ -36,7 +36,18 @@ genre "track your macros" »
 - **Ses polices** (`polices/`, relevées sur ses slides) : `titre`, Archivo
   semi-condensée 600 (sa couverture) ; `gras`, Archivo semi-condensée
   italique 850 (ses légendes, ses titres de slide, ses paragraphes) ;
-  `affiche`, Anton (son titre condensé « PROTEİN ALMAK »).
+  `affiche`, Anton (son titre condensé « PROTEİN ALMAK ») ; `serif`, Cormorant
+  Garamond (ses titres fins en capitales « MUTLU BİR BAĞIRSAK — », ses
+  légendes et ses recettes à empattements) ; `serifgras`, DM Serif Display
+  (son titre gras « HORMON, STRES — DÖNGÜSÜNDE ») ; `etiquette`, Inter 600
+  (ses légendes droites « Hava temizleyici » et sa couverture droite « KIŞIN
+  CİLT BARİYERİ »). Une police inconnue : essaie celles des autres podz
+  (`pods/*/polices/`) et garde celle qui recouvre le mieux ses lettres, à
+  l'œil sur un calque (ses lettres en rouge, les nôtres en bleu).
+- **Ses formats** : ses slides gardent leur format au rendu (9:16, 4:5 ou
+  carré, 1080 de large) ; la slide Calyra est en 9:16. Sa slide Calyra suit
+  le style du post (Archivo italique pour ses collages gras, DM Serif et
+  Cormorant pour ses collages à empattements, uz-004).
 - **La slide Calyra** (une seule, ni la couverture ni la dernière) : **une
   slide ajoutée** à son collage, sur son blanc, à son style, sur « track your
   macros » : un titre en capitales gras italique (« MAKROLARINI TAKİP ET »),
@@ -94,7 +105,13 @@ slide Calyra ajoutée en 4) est l'exemple complet. Les ids suivants : `uz-002`,
      repeint son blanc (son texte sur le blanc) ; `[x, y, l, h, "photo"]`
      retire par FSR les lettres posées sur une photo ; `[x, y, l, h,
      "copier", dy]` recopie la photo prise `dy` px plus bas (son @ sur un
-     ciel ou une mer) ; `flouter` floute une marque ;
+     ciel ou une mer) ; `[x, y, l, h, "photo", 151]` : la médiane du
+     voisinage sur 151 px (ses grandes lettres noires sur un ciel, un
+     visage) ; `[x, y, l, h, "clair", 15]` : des lettres BLANCHES sur une
+     photo (un modèle TikTok « oluşturuldu ») ; `[x, y, l, h, "texte",
+     "<police>.ttf", taille, x, y, "son texte"]` : le masque est son texte
+     retracé à sa place (ses lettres sur des bouchons noirs, un placard
+     brun) ; `flouter` floute une marque ;
    - `blocs: [{ police, x, y, taille, largeur, align, lignes, interligne,
      capitales, textes }]` : `"\n"` garde ses retours à la ligne ; un bloc
      `suite: true` commence sous le précédent (son titre de paragraphe, puis
@@ -137,8 +154,19 @@ sortie affichée.
 
 1. **La routine** de `pods/ROUTINE.md` : `npm run boite` donne d'abord les
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
-2. **Ses posts** : fait, **uz-001** (« Bağırsak - cilt ekseni », 31,5 k,
-   déposé le 11/12 dans les 7 langues). Puis la liste de `npm run boite`.
+2. **Ses posts** : faits, **uz-001** (« Bağırsak - cilt ekseni », 31,5 k,
+   11/12), **uz-002** (« Hormon denge ekseni », 11,1 k), **uz-003** (« Kışın
+   cilt bariyeri », 18,1 k) et **uz-004** (« Hormon, stres döngüsünde cilt »,
+   6,2 k), déposés le 12/12 dans les 7 langues. Puis la liste de `npm run
+   boite`. Au 12/12, les posts à 10 k et plus qui restent en tête sont des
+   compilations 2023-2025 : les cartes d'autres comptes (@dyt.gkc,
+   @selfbybella, @bloggerliik…), des pages de texte denses, des marques en
+   gros plan (Elseve, NYX, Huda Beauty, La Roche-Posay). L'atelier ne les
+   refait pas encore au niveau : passe au suivant et dis-le. Restent aussi
+   deux récents à refaire : « Beyni geliştirmek » (8 k, 8 slides de longs
+   paragraphes, la capture d'un article signé avec l'adresse et l'e-mail
+   d'une chercheuse : à retirer de la slide) et « Aralık 2026 » (6 k, des
+   produits de marque en gros plan : sac à monogramme, parfum, Chanel, Dior).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

@@ -8,7 +8,8 @@
 //   - `affiche` : son titre condensé (« PROTEİN ALMAK », Anton) ;
 //   - `serif` : son titre à empattements en capitales fines (« MUTLU BİR BAĞIRSAK — », Cormorant
 //     Garamond) ;
-//   - `etiquette` : ses légendes droites, sans italique (« Hava temizliyci », Inter 600).
+//   - `etiquette` : ses légendes droites, sans italique (« Hava temizliyci »), et sa couverture
+//     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600.
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
 //     slide Calyra) avec `photos` : une photo de la banque de l'OS posée comme les siennes ;

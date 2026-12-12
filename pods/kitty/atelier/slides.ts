@@ -56,18 +56,21 @@ const ECART_SOURCE = 1.2;
 
 export type Zone = {
   id: string;
-  type: "couverture" | "petit" | "titre" | "texte" | "italique" | "image" | "calyra" | "efface" | "flou";
+  type: "couverture" | "petit" | "titre" | "texte" | "italique" | "image" | "calyra" | "efface" | "flou" | "autocollant";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1920). */
   box: [number, number, number, number];
   taille?: number;
   /** `couverture`, `petit`, `italique` : centré verticalement (défaut) ; `titre` et `texte` : en haut (défaut). */
   vertical?: "haut" | "centre";
+  /** `autocollant` : un de SES autocollants (son chaton…) repris d'une de ses slides (images/source/…, \`cadre\` dans cette slide), détouré de son blanc depuis les bords et reposé dans \`box\` par-dessus une photo remplacée. */
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
   src?: string;
   /** `image` : la partie de la photo de la banque à montrer (x, y, largeur, hauteur, en pixels de la photo) ; sinon son centre. */
   cadre?: [number, number, number, number];
   /** `image` : la région (dans sa slide) où ses étoiles jaunes dessinées, qui débordent sur sa photo, sont remises par-dessus. */
   garder?: [number, number, number, number];
+  /** L'alignement des lignes (sinon celui du type) : une couverture en italique centrée. */
+  align?: "gauche" | "centre";
   /** Le pas entre deux lignes, en fois la taille (sinon celui du type). */
   pas?: number;
 };
@@ -370,6 +373,42 @@ async function remplacer(ctx: Ctx, z: Zone, src: string) {
     ctx.putImageData(apres, x, y);
   }
 }
+/** Un de ses autocollants (sur fond blanc dans une de ses slides), détouré du blanc relié aux bords, reposé dans sa case. */
+async function autocollant(ctx: Ctx, z: Zone) {
+  if (!z.src?.startsWith("images/source/") || !z.cadre) throw new Error(`${z.id} : un autocollant vient d'une de SES slides (images/source/…) avec son \`cadre\``);
+  const im = await image(z.src);
+  const [sx, sy, sw, sh] = z.cadre;
+  const [bx, by, bl, bh] = z.box;
+  const c = createCanvas(bl, bh);
+  const k = c.getContext("2d");
+  k.drawImage(im, sx, sy, sw, sh, 0, 0, bl, bh);
+  const d = k.getImageData(0, 0, bl, bh);
+  const a = d.data;
+  const blanc = (i: number) => a[i * 4] > 232 && a[i * 4 + 1] > 232 && a[i * 4 + 2] > 232;
+  const vu = new Uint8Array(bl * bh);
+  const pile: number[] = [];
+  for (let i = 0; i < bl; i++) pile.push(i, (bh - 1) * bl + i);
+  for (let j = 0; j < bh; j++) pile.push(j * bl, j * bl + bl - 1);
+  while (pile.length) {
+    const p = pile.pop()!;
+    if (vu[p] || !blanc(p)) continue;
+    vu[p] = 1;
+    const x = p % bl, y = (p - x) / bl;
+    if (x > 0) pile.push(p - 1);
+    if (x < bl - 1) pile.push(p + 1);
+    if (y > 0) pile.push(p - bl);
+    if (y < bh - 1) pile.push(p + bl);
+  }
+  // Le fond blanc devient transparent ; son liseré clair (1 px) adouci.
+  for (let p = 0; p < bl * bh; p++) if (vu[p]) a[p * 4 + 3] = 0;
+  for (let y = 1; y < bh - 1; y++)
+    for (let x = 1; x < bl - 1; x++) {
+      const p = y * bl + x;
+      if (!vu[p] && (vu[p - 1] || vu[p + 1] || vu[p - bl] || vu[p + bl])) a[p * 4 + 3] = 110;
+    }
+  k.putImageData(d, 0, 0);
+  ctx.drawImage(c, bx, by);
+}
 function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   const pas = 14;
   const d = ctx.getImageData(x, y, l, h);
@@ -406,6 +445,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       flouter(ctx, z.box);
       continue;
     }
+    if (z.type === "autocollant") {
+      await autocollant(ctx, z);
+      continue;
+    }
     if (z.type === "image") {
       if (!z.src) throw new Error(`${ou} : la zone image ${z.id} sans \`src\``);
       await remplacer(ctx, z, z.src);
@@ -427,6 +470,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     // Ribeye n'a pas la virgule souscrite roumaine : la cédille, comme l'écrit l'ancienne typographie.
     if (z.type === "couverture") texte = texte.replace(/ș/g, "ş").replace(/ț/g, "ţ").replace(/Ș/g, "Ş").replace(/Ț/g, "Ţ");
     let st = STYLE[z.type];
+    if (z.align) st = { ...st, align: z.align };
     if (z.pas) st = { ...st, pas: z.pas };
     let taille = z.taille ?? st.taille;
     let paras: Para[] = [];

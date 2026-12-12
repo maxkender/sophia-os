@@ -1,0 +1,723 @@
+{
+ "id": "ym-025",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7506121320841743638",
+  "vues": 1200000,
+  "publie_le": "2025-05-19",
+  "accroche": "Foods with no added anything"
+ },
+ "titre": {
+  "en": "Foods with no added anything",
+  "hu": "Ételek hozzáadott anyagok nélkül",
+  "sr": "Namirnice bez ičeg dodatog",
+  "it": "Cibi senza niente di aggiunto",
+  "ro": "Alimente fără nimic adăugat",
+  "pt-BR": "Alimentos sem nada adicionado",
+  "tr": "Hiçbir şey eklenmemiş yiyecekler"
+ },
+ "legendes": {
+  "en": "nothing added, just the basics 🍞\n\n#ultraprocessedfood #upf #healthyeating #cleaneating #healthylifestyle",
+  "hu": "semmi hozzáadott, csak az alap 🍞\n\n#ultrafeldolgozott #egeszsegestaplalkozas #tisztataplalkozas #egeszsegeselet #egeszsegesszokasok",
+  "sr": "ništa dodato, samo osnovno 🍞\n\n#ultraprerađenahrana #zdravaishrana #cistaishrana #zdravzivot #zdravenavike",
+  "it": "niente di aggiunto, solo il necessario 🍞\n\n#cibiultraprocessati #alimentazionesana #mangiaresano #stiledivitasano #abitudinisane",
+  "ro": "nimic adăugat, doar ce trebuie 🍞\n\n#alimenteultraprocesate #alimentatiesanatoasa #mancaresanatoasa #viatasanatoasa #obiceiurisanatoase",
+  "pt-BR": "nada adicionado, só o básico 🍞\n\n#ultraprocessados #alimentacaosaudavel #comidadeverdade #vidasaudavel #habitossaudaveis",
+  "tr": "hiçbir şey eklenmemiş, sadece temel 🍞\n\n#ultraişlenmişgıda #sağlıklıbeslenme #temizbeslenme #sağlıklıyaşam #sağlıklıalışkanlıklar"
+ },
+ "musique": {
+  "titre": "About Damn Time",
+  "url": "https://www.tiktok.com/music/about-damn-time-7089828122854197249"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « Foods with no added anything » (1,2 M, 19/05/2025), ses 5 produits et leurs ingrédients. Remake SANS IA : ses slides gardées, chaque paquet flouté (marques illisibles), son titre et ses ingrédients repeints à son rose uni et réécrits dans chaque langue, chaque produit nommé sans marque au-dessus de ses ingrédients (les siens, gardés). Slide Calyra en 4e (sa slide au rose uni images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7506121320841743638/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7506121320841743638",
+   "slide": 1
+  },
+  "images/source/7506121320841743638/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7506121320841743638",
+   "slide": 2
+  },
+  "images/source/7506121320841743638/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7506121320841743638",
+   "slide": 3
+  },
+  "images/source/7506121320841743638/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7506121320841743638",
+   "slide": 4
+  },
+  "images/source/7506121320841743638/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7506121320841743638",
+   "slide": 5
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7506121320841743638/1.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      130,
+      1010,
+      220
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      1068,
+      780,
+      260
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      44,
+      401,
+      991,
+      547
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      44,
+      401,
+      991,
+      547
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      140,
+      1000,
+      200
+     ],
+     "taille": 92,
+     "pas": 1.0,
+     "largeur": 1010,
+     "aligne": "gauche",
+     "retrait": 6
+    },
+    {
+     "id": "i",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      20,
+      1070,
+      1040,
+      270
+     ],
+     "taille": 50,
+     "pas": 1.26,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "t": "Foods with no added anything",
+    "i": "White sourdough bread\nfermented wheat flour\nwater\nsalt"
+   },
+   "hu": {
+    "t": "Ételek hozzáadott anyagok nélkül",
+    "i": "Fehér kovászos kenyér\nfermentált búzaliszt\nvíz\nsó"
+   },
+   "sr": {
+    "t": "Namirnice bez ičeg dodatog",
+    "i": "Beli hleb od kiselog testa\nfermentisano pšenično brašno\nvoda\nso"
+   },
+   "it": {
+    "t": "Cibi senza niente di aggiunto",
+    "i": "Pane bianco a lievitazione naturale\nfarina di frumento fermentata\nacqua\nsale"
+   },
+   "ro": {
+    "t": "Alimente fără nimic adăugat",
+    "i": "Pâine albă cu maia\nfăină de grâu fermentată\napă\nsare"
+   },
+   "pt-BR": {
+    "t": "Alimentos sem nada adicionado",
+    "i": "Pão branco de fermentação natural\nfarinha de trigo fermentada\nágua\nsal"
+   },
+   "tr": {
+    "t": "Hiçbir şey eklenmemiş yiyecekler",
+    "i": "Beyaz ekşi mayalı ekmek\nfermente buğday unu\nsu\ntuz"
+   }
+  },
+  {
+   "image": "images/source/7506121320841743638/2.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      130,
+      1010,
+      220
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      1068,
+      780,
+      260
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      375,
+      332,
+      330,
+      729
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      375,
+      332,
+      330,
+      729
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      140,
+      1000,
+      200
+     ],
+     "taille": 92,
+     "pas": 1.0,
+     "largeur": 1010,
+     "aligne": "gauche",
+     "retrait": 6
+    },
+    {
+     "id": "i",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      20,
+      1070,
+      1040,
+      270
+     ],
+     "taille": 50,
+     "pas": 1.26,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "t": "Foods with no added anything",
+    "i": "Lightly salted rice cakes\nbrown rice\nsea salt"
+   },
+   "hu": {
+    "t": "Ételek hozzáadott anyagok nélkül",
+    "i": "Enyhén sós rizsszelet\nbarna rizs\ntengeri só"
+   },
+   "sr": {
+    "t": "Namirnice bez ičeg dodatog",
+    "i": "Blago slane pirinčane galete\nsmeđi pirinač\nmorska so"
+   },
+   "it": {
+    "t": "Cibi senza niente di aggiunto",
+    "i": "Gallette di riso poco salate\nriso integrale\nsale marino"
+   },
+   "ro": {
+    "t": "Alimente fără nimic adăugat",
+    "i": "Rondele de orez ușor sărate\norez brun\nsare de mare"
+   },
+   "pt-BR": {
+    "t": "Alimentos sem nada adicionado",
+    "i": "Bolachas de arroz levemente salgadas\narroz integral\nsal marinho"
+   },
+   "tr": {
+    "t": "Hiçbir şey eklenmemiş yiyecekler",
+    "i": "Az tuzlu pirinç patlağı\nesmer pirinç\ndeniz tuzu"
+   }
+  },
+  {
+   "image": "images/source/7506121320841743638/3.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      130,
+      1010,
+      220
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      1068,
+      780,
+      260
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      103,
+      486,
+      802,
+      412
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      103,
+      486,
+      802,
+      412
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      140,
+      1000,
+      200
+     ],
+     "taille": 92,
+     "pas": 1.0,
+     "largeur": 1010,
+     "aligne": "gauche",
+     "retrait": 6
+    },
+    {
+     "id": "i",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      20,
+      1070,
+      1040,
+      270
+     ],
+     "taille": 50,
+     "pas": 1.26,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "t": "Foods with no added anything",
+    "i": "Dark chocolate rice cake thins\ndark chocolate\nrice"
+   },
+   "hu": {
+    "t": "Ételek hozzáadott anyagok nélkül",
+    "i": "Étcsokis vékony rizsszelet\nétcsokoládé\nrizs"
+   },
+   "sr": {
+    "t": "Namirnice bez ičeg dodatog",
+    "i": "Tanke pirinčane galete s crnom čokoladom\ncrna čokolada\npirinač"
+   },
+   "it": {
+    "t": "Cibi senza niente di aggiunto",
+    "i": "Gallette di riso sottili al fondente\ncioccolato fondente\nriso"
+   },
+   "ro": {
+    "t": "Alimente fără nimic adăugat",
+    "i": "Rondele subțiri de orez cu ciocolată neagră\nciocolată neagră\norez"
+   },
+   "pt-BR": {
+    "t": "Alimentos sem nada adicionado",
+    "i": "Bolachinhas de arroz com chocolate amargo\nchocolate amargo\narroz"
+   },
+   "tr": {
+    "t": "Hiçbir şey eklenmemiş yiyecekler",
+    "i": "Bitter çikolatalı ince pirinç patlağı\nbitter çikolata\npirinç"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7506121320841743638/4.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      130,
+      1010,
+      220
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      1068,
+      780,
+      260
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      102,
+      329,
+      803,
+      724
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      102,
+      329,
+      803,
+      724
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      140,
+      1000,
+      200
+     ],
+     "taille": 92,
+     "pas": 1.0,
+     "largeur": 1010,
+     "aligne": "gauche",
+     "retrait": 6
+    },
+    {
+     "id": "i",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      20,
+      1062,
+      1040,
+      280
+     ],
+     "taille": 45,
+     "pas": 1.2,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "t": "Foods with no added anything",
+    "i": "Organic flatbreads\nwheat flour\nolive oil\nwater\nsalt"
+   },
+   "hu": {
+    "t": "Ételek hozzáadott anyagok nélkül",
+    "i": "Bio lepénykenyér\nbúzaliszt\nolívaolaj\nvíz\nsó"
+   },
+   "sr": {
+    "t": "Namirnice bez ičeg dodatog",
+    "i": "Organski somun\npšenično brašno\nmaslinovo ulje\nvoda\nso"
+   },
+   "it": {
+    "t": "Cibi senza niente di aggiunto",
+    "i": "Piadine biologiche\nfarina di frumento\nolio d'oliva\nacqua\nsale"
+   },
+   "ro": {
+    "t": "Alimente fără nimic adăugat",
+    "i": "Lipii bio\nfăină de grâu\nulei de măsline\napă\nsare"
+   },
+   "pt-BR": {
+    "t": "Alimentos sem nada adicionado",
+    "i": "Pão folha orgânico\nfarinha de trigo\nazeite\nágua\nsal"
+   },
+   "tr": {
+    "t": "Hiçbir şey eklenmemiş yiyecekler",
+    "i": "Organik lavaş\nbuğday unu\nzeytinyağı\nsu\ntuz"
+   }
+  },
+  {
+   "image": "images/source/7506121320841743638/5.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      130,
+      1010,
+      220
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      150,
+      1068,
+      780,
+      260
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      255,
+      305,
+      593,
+      779
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      255,
+      305,
+      593,
+      779
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      55,
+      140,
+      1000,
+      200
+     ],
+     "taille": 92,
+     "pas": 1.0,
+     "largeur": 1010,
+     "aligne": "gauche",
+     "retrait": 6
+    },
+    {
+     "id": "i",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      20,
+      1070,
+      1040,
+      270
+     ],
+     "taille": 50,
+     "pas": 1.26,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "t": "Foods with no added anything",
+    "i": "Greek-style natural yogurt\nmilk"
+   },
+   "hu": {
+    "t": "Ételek hozzáadott anyagok nélkül",
+    "i": "Natúr görög joghurt\ntej"
+   },
+   "sr": {
+    "t": "Namirnice bez ičeg dodatog",
+    "i": "Prirodni grčki jogurt\nmleko"
+   },
+   "it": {
+    "t": "Cibi senza niente di aggiunto",
+    "i": "Yogurt greco bianco\nlatte"
+   },
+   "ro": {
+    "t": "Alimente fără nimic adăugat",
+    "i": "Iaurt grecesc natural\nlapte"
+   },
+   "pt-BR": {
+    "t": "Alimentos sem nada adicionado",
+    "i": "Iogurte grego natural\nleite"
+   },
+   "tr": {
+    "t": "Hiçbir şey eklenmemiş yiyecekler",
+    "i": "Sade Yunan yoğurdu\nsüt"
+   }
+  }
+ ]
+}

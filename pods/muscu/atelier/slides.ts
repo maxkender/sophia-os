@@ -62,6 +62,8 @@ export type Bloc = {
   lignes?: number;
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
   ombre?: boolean;
+  /** « texte » : sa police de texte (Poppins, ses étiquettes « Blanc de poulet ») au lieu d'Anton. */
+  police?: "texte";
   /** Interligne, en multiple de la taille ; 1,1 par défaut. */
   interligne?: number;
   /** En capitales (par défaut), comme ses titres ; false pour ses répétitions (« 3 x 10 », « 3 x 30 sec »). */
@@ -179,11 +181,11 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   let taille = b.taille;
   let ls: Morceau[][] = [];
   for (; taille >= b.taille * 0.55; taille -= 1) {
-    ctx.font = police(langue, taille);
+    ctx.font = b.police === "texte" ? policeValeur(langue, taille) : police(langue, taille);
     ls = couper(ctx, ms, largeur);
     if (ls.length <= max && ls.every((l) => ctx.measureText(l.map((m) => m.t).join(" ")).width <= largeur)) break;
   }
-  ctx.font = police(langue, taille);
+  ctx.font = b.police === "texte" ? policeValeur(langue, taille) : police(langue, taille);
   const pas = taille * (b.interligne ?? 1.1);
   const cx = b.x ?? L / 2;
   const espace = ctx.measureText(" ").width;

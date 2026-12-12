@@ -75,8 +75,8 @@ export type Bloc = {
   etroit?: number;
   /** Son soulignement, en em : écart sous la ligne de base et épaisseur (défaut [0,11 ; 0,055]). */
   souligne?: [number, number];
-  /** Sa police : Arimo (défaut) ou Archivo Narrow (`archivo`, ses posts en grotesque étroite ; le grec en Fira Sans Condensed). */
-  police?: "arimo" | "archivo";
+  /** Sa police : Arimo (défaut), Arimo Medium (`medium`, ses titres en Helvetica Medium) ou Archivo Narrow (`archivo`, ses posts en grotesque étroite ; le grec en Fira Sans Condensed). */
+  police?: "arimo" | "archivo" | "medium";
 };
 export type Slide = {
   /** Une de ses slides (images/source/<son post>/<n>.jpg). */
@@ -146,7 +146,10 @@ async function image(chemin: string): Promise<Image> {
 /** Le resserrement horizontal de la police en cours (1 : Arimo tel quel). */
 let etroit = 1;
 function police(ctx: Ctx, taille: number, approche = 0, gras = false, et = 1, famille: Bloc["police"] = "arimo") {
-  ctx.font = famille === "archivo" ? `${taille}px "${POLICE.archivo}", "${POLICE.archivoGrec}"` : `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
+  ctx.font =
+    famille === "archivo" ? `${taille}px "${POLICE.archivo}", "${POLICE.archivoGrec}"`
+    : famille === "medium" ? `${taille}px "${POLICE.medium}"`
+    : `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
   etroit = et;
 }

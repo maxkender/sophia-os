@@ -1,0 +1,645 @@
+{
+  "id": "sx-012",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+    "vues": 45000,
+    "publie_le": "2026-11-23",
+    "accroche": "How to glow up (eye area edition)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+  "titre": "How to glow up and improve your eye area 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "eredeti hang",
+    "url": "https://www.tiktok.com/music/eredeti-hang-7616791038337895190"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « How to glow up and improve your eye area » (45 k vues, 23/11). Il garde 4 de ses 6 slides. Retirées : « Lumify » (un collyre, donc un médicament) et « Vitamin C eye serum » (Garnier : la boîte et le tube sont couverts de texte de marque). Gardées : « Lash and brow serum », « Vaseline », qui devient « Petroleum jelly », et « Caffeine patches », avec leurs marques effacées ; son « join our free community link in bio » est retiré. Ses numéros vont de 1 à 3. Couverture : ses quatre visages (célébrités permises depuis le 08/12), les cases du haut recadrées au-dessus de son titre. La slide de l'appli est en 3e : sa grille de repas, le téléphone de Calyra en haut à droite, le texte sans appli.",
+  "images": {
+    "images/source/7711451769141873952/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+      "slide": 1
+    },
+    "images/source/7711451769141873952/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+      "slide": 3
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7711451769141873952/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+      "slide": 5
+    },
+    "images/source/7711451769141873952/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7711451769141873952/1.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            608.26,
+            0
+          ],
+          "echelle": 0.7472
+        }
+      ],
+      "texte": "How to glow up\n(eye area edition)",
+      "reference": "images/source/7711451769141873952/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men: sitting in a car in a graphic t-shirt, a white shirt in a lounge, a navy striped sweater on a balcony, a black t-shirt mirror selfie",
+        "media_id": "9c7f6559-ebcd-4a98-bf9b-2a209829d298"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-012/1.jpg"
+    },
+    {
+      "image": "images/source/7711451769141873952/3.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            26.24,
+            0
+          ],
+          "echelle": 0.9028
+        },
+        {
+          "id": "tr-gros",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            162,
+            140
+          ],
+          "echelle": 0.7
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "1. Lash and brow serum",
+      "reference": "images/source/7711451769141873952/3.jpg",
+      "banque": {
+        "legende": "four photo grid: lash and brow serum tubes and a white box on a light grey surface",
+        "media_id": "2be2e4cd-bec3-46ff-8504-688cbf3301f3"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-012/2.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          610,
+          300,
+          400,
+          650
+        ],
+        "rotation": 3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "7f1f1a7b-859a-42b7-b84c-bfe25f10d966"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-012/3.jpg"
+    },
+    {
+      "image": "images/source/7711451769141873952/5.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            26.24,
+            0
+          ],
+          "echelle": 0.9028
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "v1",
+          "type": "efface",
+          "box": [
+            143,
+            381,
+            123,
+            76
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "v2",
+          "type": "efface",
+          "box": [
+            262,
+            402,
+            88,
+            52
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "v3",
+          "type": "efface",
+          "box": [
+            306,
+            448,
+            48,
+            44
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "v4",
+          "type": "efface",
+          "box": [
+            146,
+            456,
+            152,
+            40
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "v5",
+          "type": "efface",
+          "box": [
+            320,
+            488,
+            38,
+            20
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "v6",
+          "type": "efface",
+          "box": [
+            146,
+            450,
+            216,
+            40
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "w1",
+          "type": "efface",
+          "box": [
+            722,
+            345,
+            96,
+            62
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w2",
+          "type": "efface",
+          "box": [
+            812,
+            352,
+            84,
+            46
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w3",
+          "type": "efface",
+          "box": [
+            859,
+            390,
+            40,
+            40
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w4",
+          "type": "efface",
+          "box": [
+            718,
+            409,
+            114,
+            30
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w5",
+          "type": "efface",
+          "box": [
+            776,
+            436,
+            72,
+            15
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w6",
+          "type": "efface",
+          "box": [
+            870,
+            428,
+            34,
+            18
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w7",
+          "type": "efface",
+          "box": [
+            718,
+            409,
+            170,
+            31
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "v7",
+          "type": "efface",
+          "box": [
+            148,
+            400,
+            14,
+            34
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "w8",
+          "type": "efface",
+          "box": [
+            884,
+            432,
+            14,
+            14
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "w9",
+          "type": "efface",
+          "box": [
+            812,
+            358,
+            10,
+            24
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "2. Petroleum jelly",
+      "reference": "images/source/7711451769141873952/5.jpg",
+      "banque": {
+        "legende": "four photo grid: small jars of petroleum jelly with dark blue lids on white bed sheets",
+        "media_id": "300a3481-2374-4daf-b8d4-b2f8f5faafbc"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-012/4.jpg"
+    },
+    {
+      "image": "images/source/7711451769141873952/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "g1",
+          "type": "efface",
+          "box": [
+            122,
+            266,
+            90,
+            30
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "g2",
+          "type": "efface",
+          "box": [
+            100,
+            310,
+            156,
+            56
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "g3",
+          "type": "efface",
+          "box": [
+            136,
+            356,
+            92,
+            30
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "m1",
+          "type": "efface",
+          "box": [
+            722,
+            512,
+            186,
+            51
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m2",
+          "type": "efface",
+          "box": [
+            714,
+            514,
+            42,
+            26
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m3",
+          "type": "efface",
+          "box": [
+            818,
+            546,
+            38,
+            16
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m4",
+          "type": "efface",
+          "box": [
+            890,
+            520,
+            16,
+            14
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m5",
+          "type": "efface",
+          "box": [
+            726,
+            523,
+            24,
+            16
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "m6",
+          "type": "efface",
+          "box": [
+            892,
+            521,
+            13,
+            13
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "3. Caffeine patches",
+      "reference": "images/source/7711451769141873952/6.jpg",
+      "banque": {
+        "legende": "four photo grid: jars of hydrogel under-eye patches, pink and clear, with coffee beans and white flowers on a marble tray",
+        "media_id": "627f943a-bff7-48b2-a572-6a132b8ea728"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-012/5.jpg"
+    }
+  ]
+}

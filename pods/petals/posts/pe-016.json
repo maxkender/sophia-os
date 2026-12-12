@@ -1,0 +1,942 @@
+{
+  "id": "pe-016",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+    "vues": 10100,
+    "publie_le": "2026-11-09",
+    "accroche": "laws of detachment that protect your heart (how to stay close without feeling drained)"
+  },
+  "titre": {
+    "en": "laws of detachment that protect your heart",
+    "hu": "az elengedés törvényei, amelyek védik a szíved",
+    "sr": "zakoni odvajanja koji čuvaju tvoje srce",
+    "it": "leggi del distacco che proteggono il tuo cuore",
+    "pt-BR": "leis do desapego que protegem seu coração",
+    "ro": "legile detașării care îți apără inima",
+    "el": "νόμοι αποστασιοποίησης που προστατεύουν την καρδιά σου"
+  },
+  "legendes": {
+    "en": "how to stay close without feeling drained #anxiety #tips #detachment #love #letgo",
+    "hu": "hogyan maradj közel anélkül, hogy kimerülnél\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "kako da ostaneš bliska, a da se ne iscrpiš\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "come restare vicina senza sentirti svuotata\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "como ficar perto sem se sentir esgotada\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "cum să rămâi aproape fără să te simți secătuită\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "πώς να μένεις κοντά χωρίς να νιώθεις στραγγισμένη\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7679226445285165845"
+  },
+  "notes": "sa slide Purpose Journal (sa carte, sa question du jour) effacée, sa photo devenue un tableau",
+  "images": {
+    "images/source/7706173854074309919/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 1
+    },
+    "images/source/7706173854074309919/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 2
+    },
+    "images/source/7706173854074309919/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 3
+    },
+    "images/source/7706173854074309919/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 4
+    },
+    "images/source/7706173854074309919/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 5
+    },
+    "images/source/7706173854074309919/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 6
+    },
+    "images/source/7706173854074309919/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 7
+    },
+    "images/source/7706173854074309919/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7706173854074309919",
+      "slide": 8
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-berceuse.jpg": {
+      "musee": "The Met",
+      "id": "437984",
+      "titre": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+      "artiste": "Vincent van Gogh",
+      "date": "1889",
+      "url": "https://www.metmuseum.org/art/collection/search/437984"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          95,
+          320,
+          905,
+          370
+        ]
+      ],
+      "obstacles": [
+        [
+          293,
+          756,
+          746,
+          615
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 540,
+          "base": 398.9,
+          "taille": 90.7,
+          "pas": 118,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.043,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 46.4,
+          "pas": 59,
+          "largeur": 1000,
+          "approche": -0.05,
+          "min": 0.72,
+          "base": 606.2,
+          "align": "centre",
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7706173854074309919/1.jpg",
+      "en": {
+        "t": "laws of detachment\nthat protect your heart",
+        "s": "(how to stay close without feeling\ndrained)"
+      },
+      "hu": {
+        "t": "az elengedés törvényei,\namelyek védik a szíved",
+        "s": "(hogyan maradj közel anélkül,\nhogy kimerülnél)"
+      },
+      "sr": {
+        "t": "zakoni odvajanja\nkoji čuvaju tvoje srce",
+        "s": "(kako da ostaneš bliska, a da\nse ne iscrpiš)"
+      },
+      "it": {
+        "t": "leggi del distacco\nche proteggono il tuo cuore",
+        "s": "(come restare vicina senza sentirti\nsvuotata)"
+      },
+      "pt-BR": {
+        "t": "leis do desapego\nque protegem seu coração",
+        "s": "(como ficar perto sem se sentir\nesgotada)"
+      },
+      "ro": {
+        "t": "legile detașării\ncare îți apără inima",
+        "s": "(cum să rămâi aproape fără să te simți\nsecătuită)"
+      },
+      "el": {
+        "t": "κανόνες απόστασης\nπου φυλάνε την καρδιά σου",
+        "s": "(πώς να μένεις κοντά χωρίς να νιώθεις\nστραγγισμένη)"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          510,
+          910,
+          495
+        ],
+        [
+          25,
+          1005,
+          710,
+          55
+        ]
+      ],
+      "obstacles": [
+        [
+          497,
+          106,
+          487,
+          368
+        ],
+        [
+          741,
+          1025,
+          278,
+          243
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 557.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 830,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 707.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 880,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 66
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 695,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "l",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7706173854074309919/2.jpg",
+      "en": {
+        "t": "stop auditioning for people who already\ndecided",
+        "c": "overperforming kindness never turns someone into a safe person. when you strain to prove your value, you end up handing over your dignity.",
+        "l": "— respect is not something you negotiate into existence\n— let lukewarm interest speak for itself\n— someone misunderstanding your intentions does not make you guilty",
+        "m": "— staying silent leaves their projection with them"
+      },
+      "hu": {
+        "t": "ne versengj azokért, akik már\ndöntöttek",
+        "c": "a túljátszott kedvesség senkit sem tesz biztonságos emberré. ha erőlködsz, hogy bizonyítsd az értékedet, végül a méltóságodat adod oda.",
+        "l": "— a tiszteletet nem lehet kialkudni\n— hagyd, hogy a langyos érdeklődés magáért beszéljen\n— attól, hogy valaki félreérti a szándékodat, még nem vagy bűnös",
+        "m": "— ha hallgatsz, a kivetítésük náluk marad"
+      },
+      "sr": {
+        "t": "prestani da se dokazuješ\nonima koji su već odlučili",
+        "c": "preterana ljubaznost nikoga ne pretvara u sigurnu osobu. kad se upinješ da dokažeš svoju vrednost, na kraju predaš svoje dostojanstvo.",
+        "l": "— poštovanje se ne ispregovara\n— pusti da mlako interesovanje govori samo za sebe\n— to što neko pogrešno razume tvoje namere ne čini te krivom",
+        "m": "— ćutanje ostavlja njihovu projekciju njima"
+      },
+      "it": {
+        "t": "smetti di fare provini per chi ha già\ndeciso",
+        "c": "esagerare con la gentilezza non trasforma nessuno in una persona sicura. quando ti sforzi di dimostrare il tuo valore, finisci per consegnare la tua dignità.",
+        "l": "— il rispetto non si negozia\n— lascia che un interesse tiepido parli da sé\n— se qualcuno fraintende le tue intenzioni, non sei colpevole",
+        "m": "— tacere lascia a loro la loro proiezione"
+      },
+      "pt-BR": {
+        "t": "pare de fazer teste para quem já\ndecidiu",
+        "c": "exagerar na gentileza nunca transforma alguém em uma pessoa segura. quando você se esforça para provar seu valor, acaba entregando sua dignidade.",
+        "l": "— respeito não se negocia\n— deixe o interesse morno falar por si\n— alguém entender mal suas intenções não te torna culpada",
+        "m": "— o silêncio deixa a projeção com eles"
+      },
+      "ro": {
+        "t": "nu mai da probe pentru cei care au\ndecis deja",
+        "c": "bunătatea exagerată nu face pe nimeni o persoană sigură. când te chinui să-ți dovedești valoarea, ajungi să-ți dai demnitatea.",
+        "l": "— respectul nu se negociază\n— lasă interesul călduț să vorbească singur\n— dacă cineva îți înțelege greșit intențiile, nu ești vinovată",
+        "m": "— tăcerea le lasă lor proiecția"
+      },
+      "el": {
+        "t": "σταμάτα να περνάς οντισιόν για όσους\nέχουν ήδη αποφασίσει",
+        "c": "η υπερβολική καλοσύνη δεν κάνει κανέναν ασφαλή άνθρωπο. όταν πασχίζεις να αποδείξεις την αξία σου, καταλήγεις να παραδίνεις την αξιοπρέπειά σου.",
+        "l": "— ο σεβασμός δεν διαπραγματεύεται\n— άσε το χλιαρό ενδιαφέρον να μιλήσει μόνο του\n— αν κάποιος παρεξηγεί τις προθέσεις σου, δεν σε κάνει ένοχη",
+        "m": "— η σιωπή σου αφήνει σε αυτούς την προβολή τους"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          335,
+          880,
+          255
+        ],
+        [
+          25,
+          650,
+          800,
+          230
+        ],
+        [
+          25,
+          880,
+          510,
+          50
+        ]
+      ],
+      "obstacles": [
+        [
+          549,
+          887,
+          348,
+          347
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 380.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 770,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 530.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 770,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 66
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 500,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "l",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7706173854074309919/3.jpg",
+      "en": {
+        "t": "refuse to treat every shift in tone like an\nemergency",
+        "c": "someone gets quiet and you instantly scan your mind for what you did wrong. hypervigilance is old panic dressed as empathy.",
+        "l": "— other people are allowed to have bad afternoons\n— asking for reassurance ten times only feeds the spiral\n— emotional weather passes faster when you leave it alone",
+        "m": "— their silence is rarely about you"
+      },
+      "hu": {
+        "t": "ne kezelj minden hangnemváltást\nvészhelyzetként",
+        "c": "valaki elcsendesedik, és rögtön azt keresed, mit rontottál el. a túlzott éberség régi pánik empátiának öltözve.",
+        "l": "— másoknak is lehet rossz délutánjuk\n— ha tízszer kérsz megnyugtatást, csak a spirált táplálod\n— az érzelmi időjárás gyorsabban elvonul, ha békén hagyod",
+        "m": "— a hallgatásuk ritkán szól rólad"
+      },
+      "sr": {
+        "t": "ne tretiraj svaku promenu tona\nkao hitan slučaj",
+        "c": "neko utihne i ti odmah pretražuješ um šta si pogrešila. preterana budnost je stara panika obučena u empatiju.",
+        "l": "— i drugi smeju da imaju loša popodneva\n— traženje uveravanja deset puta samo hrani spiralu\n— emotivno vreme brže prođe kad ga pustiš na miru",
+        "m": "— njihova tišina retko je o tebi"
+      },
+      "it": {
+        "t": "non trattare ogni cambio di tono come\nun'emergenza",
+        "c": "qualcuno diventa silenzioso e subito ripercorri cosa hai sbagliato. l'ipervigilanza è vecchio panico vestito da empatia.",
+        "l": "— anche gli altri possono avere pomeriggi storti\n— chiedere rassicurazioni dieci volte nutre solo la spirale\n— il meteo emotivo passa prima se lo lasci stare",
+        "m": "— il loro silenzio raramente parla di te"
+      },
+      "pt-BR": {
+        "t": "não trate cada mudança de tom como\numa emergência",
+        "c": "alguém fica quieto e você logo vasculha a mente atrás do que fez de errado. hipervigilância é pânico antigo vestido de empatia.",
+        "l": "— os outros podem ter tardes ruins\n— pedir garantia dez vezes só alimenta a espiral\n— o clima emocional passa mais rápido se você deixar quieto",
+        "m": "— o silêncio deles raramente é sobre você"
+      },
+      "ro": {
+        "t": "nu trata fiecare schimbare de ton ca\npe o urgență",
+        "c": "cineva tace și imediat cauți în minte ce ai greșit. hipervigilența e panică veche îmbrăcată în empatie.",
+        "l": "— și alții au voie să aibă după-amiezi proaste\n— să ceri liniștire de zece ori doar hrănește spirala\n— vremea emoțională trece mai repede când o lași în pace",
+        "m": "— tăcerea lor rareori e despre tine"
+      },
+      "el": {
+        "t": "μην αντιμετωπίζεις κάθε αλλαγή τόνου\nσαν έκτακτη ανάγκη",
+        "c": "κάποιος σωπαίνει και αμέσως ψάχνεις τι έκανες λάθος. η υπερεπαγρύπνηση είναι παλιός πανικός ντυμένος ενσυναίσθηση.",
+        "l": "— και οι άλλοι δικαιούνται κακά απογεύματα\n— να ζητάς καθησύχαση δέκα φορές μόνο τρέφει τη δίνη\n— ο συναισθηματικός καιρός περνά πιο γρήγορα αν τον αφήσεις",
+        "m": "— η σιωπή τους σπάνια αφορά εσένα"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          200,
+          800,
+          450
+        ],
+        [
+          25,
+          650,
+          265,
+          50
+        ]
+      ],
+      "obstacles": [
+        [
+          307,
+          655,
+          643,
+          521
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 245.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 770,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 330.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 1000,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 66
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 250,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "l",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7706173854074309919/4.jpg",
+      "en": {
+        "t": "leave room for unshared thoughts",
+        "c": "you feel an urge to share every feeling in real time before processing it. total transparency without pacing invites unnecessary chaos.",
+        "l": "— not every internal wave needs an external witness\n— holding your perspective quietly keeps it intact\n— private processing prevents public regret\n— some insights lose their strength the moment you",
+        "m": "seek consensus"
+      },
+      "hu": {
+        "t": "tarts meg gondolatokat magadnak",
+        "c": "késztetést érzel, hogy minden érzést azonnal megossz, mielőtt feldolgoznád. a teljes átláthatóság tempó nélkül fölösleges káoszt hoz.",
+        "l": "— nem minden belső hullámnak kell külső tanú\n— ha csendben őrzöd a nézőpontod, ép marad\n— a magánban feldolgozás megelőzi a nyilvános megbánást\n— egyes felismerések elveszítik erejüket, amint egyetértést",
+        "m": "kérsz"
+      },
+      "sr": {
+        "t": "ostavi prostor za neizgovorene misli",
+        "c": "osećaš poriv da svako osećanje podeliš odmah, pre nego što ga obradiš. potpuna otvorenost bez tempa poziva nepotreban haos.",
+        "l": "— ne treba svakom unutrašnjem talasu spoljni svedok\n— kad tiho čuvaš svoje gledište, ono ostaje celo\n— obrada u tišini sprečava javno kajanje\n— neki uvidi izgube snagu čim tražiš",
+        "m": "odobravanje"
+      },
+      "it": {
+        "t": "lascia spazio ai pensieri non condivisi",
+        "c": "senti il bisogno di condividere ogni emozione in tempo reale, prima di elaborarla. la trasparenza totale senza ritmo invita caos inutile.",
+        "l": "— non ogni onda interiore ha bisogno di un testimone\n— custodire in silenzio il tuo punto di vista lo protegge\n— elaborare in privato evita rimpianti pubblici\n— certe intuizioni perdono forza appena cerchi",
+        "m": "consenso"
+      },
+      "pt-BR": {
+        "t": "deixe espaço para pensamentos só seus",
+        "c": "você sente vontade de dividir cada sentimento na hora, antes de processar. transparência total sem ritmo convida caos desnecessário.",
+        "l": "— nem toda onda interna precisa de testemunha\n— guardar seu ponto de vista em silêncio o mantém inteiro\n— processar em particular evita arrependimento público\n— alguns insights perdem a força quando você busca",
+        "m": "consenso"
+      },
+      "ro": {
+        "t": "lasă loc pentru gânduri nespuse",
+        "c": "simți nevoia să împarți fiecare emoție pe loc, înainte s-o procesezi. transparența totală fără ritm invită haos inutil.",
+        "l": "— nu orice val interior are nevoie de un martor\n— când îți păstrezi în tăcere perspectiva, rămâne întreagă\n— procesarea în privat previne regretul public\n— unele intuiții își pierd forța când ceri",
+        "m": "aprobare"
+      },
+      "el": {
+        "t": "κράτα κάποιες σκέψεις για σένα",
+        "c": "νιώθεις την ανάγκη να μοιραστείς κάθε συναίσθημα αμέσως, πριν το επεξεργαστείς. η απόλυτη διαφάνεια χωρίς ρυθμό φέρνει περιττό χάος.",
+        "l": "— δεν χρειάζεται κάθε εσωτερικό κύμα μάρτυρα\n— όταν κρατάς ήσυχα την οπτική σου, μένει ακέραιη\n— η ιδιωτική επεξεργασία προλαβαίνει τη δημόσια μεταμέλεια\n— κάποιες σκέψεις χάνουν τη δύναμή τους όταν ζητάς",
+        "m": "έγκριση"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          385,
+          800,
+          545
+        ],
+        [
+          25,
+          930,
+          200,
+          50
+        ]
+      ],
+      "obstacles": [
+        [
+          286,
+          101,
+          747,
+          231
+        ],
+        [
+          390,
+          974,
+          299,
+          300
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 431.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 745,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 580.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 745,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 300,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "l",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7706173854074309919/5.jpg",
+      "en": {
+        "t": "let things end without demanding a\nneat speech",
+        "c": "clinging to unanswered questions keeps you anchored to situations that ran their course. closure is a boundary you create, not a gift someone grants.",
+        "l": "— their behavior at the end is the real explanation\n— chasing clarity from an inconsistent person yields only confusion\n— silence answers what explanations try to hide\n— walking away cleanly saves weeks of pointless",
+        "m": "analysis"
+      },
+      "hu": {
+        "t": "hagyd, hogy a dolgok véget érjenek\nszép búcsúbeszéd nélkül",
+        "c": "ha megválaszolatlan kérdésekbe kapaszkodsz, olyan helyzetekhez kötöd magad, amelyek már lefutottak. a lezárás egy határ, amit te húzol meg, nem ajándék, amit valaki ad.",
+        "l": "— a viselkedésük a végén a valódi magyarázat\n— a világosság hajszolása csak zavart szül\n— a csend megválaszolja, amit a magyarázat elrejt\n— a tiszta távozás heteknyi értelmetlen elemzést",
+        "m": "spórol meg"
+      },
+      "sr": {
+        "t": "pusti da se stvari završe bez\nurednog govora",
+        "c": "kad se držiš neodgovorenih pitanja, ostaješ vezana za situacije koje su odavno završile. zatvaranje je granica koju ti postaviš, a ne poklon koji neko da.",
+        "l": "— njihovo ponašanje na kraju je pravo objašnjenje\n— jurenje jasnoće od nedosledne osobe donosi samo zbunjenost\n— tišina odgovara na ono što objašnjenja kriju\n— čist odlazak štedi nedelje besmislene",
+        "m": "analize"
+      },
+      "it": {
+        "t": "lascia che le cose finiscano senza\nun discorso perfetto",
+        "c": "aggrapparti a domande senza risposta ti lega a ciò che è finito. la chiusura è un confine che crei tu, non un regalo che qualcuno concede.",
+        "l": "— il loro comportamento alla fine è la spiegazione\n— cercare chiarezza da chi è incoerente porta solo confusione\n— il silenzio risponde a ciò che si nasconde\n— andarsene puliti risparmia settimane di analisi",
+        "m": "inutili"
+      },
+      "pt-BR": {
+        "t": "deixe as coisas acabarem sem exigir\num discurso bonito",
+        "c": "se agarrar a perguntas sem resposta te prende ao que já acabou. encerramento é um limite que você cria, não um presente que alguém dá.",
+        "l": "— o comportamento deles no fim é a explicação real\n— buscar clareza com uma pessoa inconstante só traz confusão\n— o silêncio responde o que explicações escondem\n— ir embora de vez poupa semanas de análise",
+        "m": "inútil"
+      },
+      "ro": {
+        "t": "lasă lucrurile să se termine fără\nun discurs frumos",
+        "c": "să te agăți de întrebări fără răspuns te leagă de ce s-a terminat. închiderea e o limită pe care o creezi tu, nu un dar de la cineva.",
+        "l": "— comportamentul lor final e adevărata explicație\n— să cauți claritate la cineva inconsecvent aduce doar confuzie\n— tăcerea răspunde la ce explicațiile ascund\n— o plecare curată te scutește de săptămâni de",
+        "m": "analize"
+      },
+      "el": {
+        "t": "άσε τα πράγματα να τελειώνουν χωρίς\nέναν ωραίο λόγο",
+        "c": "όταν κρατιέσαι από αναπάντητες ερωτήσεις, μένεις δεμένη σε ό,τι τελείωσε. η λήξη είναι όριο που βάζεις εσύ, όχι δώρο που σου δίνουν.",
+        "l": "— η συμπεριφορά τους στο τέλος είναι η εξήγηση\n— η σαφήνεια από ασυνεπείς φέρνει μόνο σύγχυση\n— η σιωπή απαντά σε ό,τι κρύβουν οι εξηγήσεις\n— η καθαρή αποχώρηση γλιτώνει εβδομάδες άσκοπης",
+        "m": "ανάλυσης"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          515,
+          585,
+          135
+        ],
+        [
+          25,
+          675,
+          870,
+          535
+        ]
+      ],
+      "obstacles": [
+        [
+          612,
+          239,
+          322,
+          405
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 562.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 580,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 660,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 711.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 660,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7706173854074309919/6.jpg",
+      "en": {
+        "t": "stop acting as the unpaid\norganizer of other lives",
+        "c": "you notice someone struggling and jump in to manage their steps. unsolicited help often masks a fear of sitting with discomfort.",
+        "l": "— solving problems for capable adults strips them of growth\n— their missteps belong to their path, not your schedule\n— care does not require carrying their consequences\n— step back and let people handle their own logistics"
+      },
+      "hu": {
+        "t": "ne légy mások életének\nfizetetlen szervezője",
+        "c": "látod, hogy valaki küszködik, és beugrasz irányítani a lépéseit. a kéretlen segítség gyakran a kényelmetlenségtől való félelmet takarja.",
+        "l": "— ha felnőttek helyett oldod meg a gondjaikat, elveszed a fejlődésüket\n— az ő botlásaik az ő útjukhoz tartoznak, nem a te naptáradhoz\n— a törődés nem jelenti, hogy viselned kell a következményeiket\n— lépj hátra, és hagyd, hogy mindenki intézze a saját ügyeit"
+      },
+      "sr": {
+        "t": "prestani da budeš neplaćeni\norganizator tuđih života",
+        "c": "primetiš da se neko muči i uskočiš da mu vodiš korake. neželjena pomoć često krije strah od nelagodnosti.",
+        "l": "— rešavanje problema sposobnih odraslih oduzima im rast\n— njihove greške pripadaju njihovom putu, ne tvom rasporedu\n— briga ne znači da nosiš njihove posledice\n— povuci se i pusti ljude da sami vode svoje obaveze"
+      },
+      "it": {
+        "t": "smetti di fare l'organizzatrice\nnon pagata delle vite altrui",
+        "c": "vedi qualcuno in difficoltà e salti dentro a gestire i suoi passi. l'aiuto non richiesto spesso nasconde la paura di stare nel disagio.",
+        "l": "— risolvere i problemi di adulti capaci toglie loro la crescita\n— i loro passi falsi appartengono al loro percorso, non alla tua agenda\n— prendersi cura non significa portare le loro conseguenze\n— fai un passo indietro e lascia che gestiscano la propria logistica"
+      },
+      "pt-BR": {
+        "t": "pare de ser a organizadora\nnão paga da vida dos outros",
+        "c": "você vê alguém com dificuldade e corre para gerenciar os passos dele. ajuda não pedida muitas vezes esconde o medo de ficar no desconforto.",
+        "l": "— resolver problemas de adultos capazes tira o crescimento deles\n— os tropeços deles pertencem ao caminho deles, não à sua agenda\n— cuidar não exige carregar as consequências deles\n— dê um passo atrás e deixe cada um cuidar da própria logística"
+      },
+      "ro": {
+        "t": "nu mai fi organizatoarea\nneplătită a vieților altora",
+        "c": "vezi pe cineva că se chinuie și sari să-i gestionezi pașii. ajutorul necerut ascunde adesea frica de a sta cu disconfortul.",
+        "l": "— să rezolvi problemele unor adulți capabili le ia creșterea\n— pașii lor greșiți țin de drumul lor, nu de programul tău\n— grija nu cere să le porți consecințele\n— fă un pas înapoi și lasă-i să-și gestioneze singuri treburile"
+      },
+      "el": {
+        "t": "σταμάτα να είσαι η απλήρωτη\nοργανώτρια ξένων ζωών",
+        "c": "βλέπεις κάποιον να δυσκολεύεται και πετάγεσαι να κανονίσεις τα βήματά του. η αζήτητη βοήθεια συχνά κρύβει φόβο για τη δυσφορία.",
+        "l": "— όταν λύνεις τα προβλήματα ικανών ενηλίκων, τους στερείς την εξέλιξη\n— τα λάθη τους ανήκουν στον δρόμο τους, όχι στο πρόγραμμά σου\n— η φροντίδα δεν σημαίνει να κουβαλάς τις συνέπειές τους\n— κάνε ένα βήμα πίσω και άσε τους να κανονίσουν τα δικά τους"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          140,
+          930,
+          70
+        ],
+        [
+          25,
+          237,
+          880,
+          425
+        ],
+        [
+          55,
+          745,
+          610,
+          455
+        ]
+      ],
+      "obstacles": [
+        [
+          697,
+          665,
+          322,
+          361
+        ]
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/vangogh-berceuse.jpg",
+        "a": [
+          697,
+          665,
+          322,
+          361
+        ],
+        "cadrage": [
+          0.5,
+          0.3
+        ]
+      },
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 188.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 800,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 273.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 640,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7706173854074309919/7.jpg",
+      "en": {
+        "t": "untangle the late night loops before sleep",
+        "c": "ruminating over past scenes is just the brain trying to protect you from future friction. instead of letting those loops run until dawn, i open the Artura app and learn one painting before sleep. slowly i'm becoming an expert in something that's only mine, and my mind has somewhere calmer to go.",
+        "l": "— ask: 'am i holding onto this because it helps, or because it feels familiar?'\n— leave the unfinished stories on the screen so your mind can rest"
+      },
+      "hu": {
+        "t": "bogozd ki az éjszakai köröket alvás előtt",
+        "c": "a régi jelenetek újrajátszása csak az agy próbálkozása, hogy megvédjen a jövőbeli súrlódástól. ahelyett, hogy hajnalig pörögnének, megnyitom az Artura appot, és alvás előtt megtanulok egy festményt. lassan szakértője leszek valaminek, ami csak az enyém, és az elmémnek van hová nyugodtabban mennie.",
+        "l": "— kérdezd meg: „azért kapaszkodom ebbe, mert segít, vagy mert ismerős?”\n— hagyd a befejezetlen történeteket a képernyőn, hogy az elméd pihenhessen"
+      },
+      "sr": {
+        "t": "raspetljaj noćne petlje pre spavanja",
+        "c": "premotavanje starih scena samo je mozak koji pokušava da te zaštiti od budućeg trenja. umesto da te petlje vrtim do zore, otvorim aplikaciju Artura i pre spavanja naučim jednu sliku. polako postajem stručnjakinja za nešto što je samo moje, i um ima mirnije mesto da ode.",
+        "l": "— pitaj: „držim li se ovoga zato što pomaže, ili zato što je poznato?”\n— ostavi nedovršene priče na ekranu da ti um može da se odmori"
+      },
+      "it": {
+        "t": "sciogli i pensieri notturni prima di dormire",
+        "c": "rimuginare su vecchie scene è solo il cervello che cerca di proteggerti da attriti futuri. invece di lasciar girare quei pensieri fino all'alba, apro l'app Artura e imparo un dipinto prima di dormire. piano piano sto diventando esperta di qualcosa che è solo mio, e la mente ha un posto più calmo dove andare.",
+        "l": "— chiediti: “mi aggrappo a questo perché mi aiuta, o perché è familiare?”\n— lascia le storie incompiute sullo schermo, così la mente può riposare"
+      },
+      "pt-BR": {
+        "t": "desfaça os ciclos da madrugada antes de dormir",
+        "c": "remoer cenas passadas é só o cérebro tentando te proteger de atritos futuros. em vez de deixar esses ciclos rodarem até o amanhecer, abro o app Artura e aprendo uma pintura antes de dormir. aos poucos estou virando especialista em algo que é só meu, e a mente tem um lugar mais calmo para ir.",
+        "l": "— pergunte: “estou segurando isso porque ajuda, ou porque é familiar?”\n— deixe as histórias inacabadas na tela para a mente descansar"
+      },
+      "ro": {
+        "t": "descâlcește buclele de noapte înainte de somn",
+        "c": "să rumegi scene trecute e doar creierul care încearcă să te apere de fricțiuni viitoare. în loc să las buclele să meargă până în zori, deschid aplicația Artura și învăț un tablou înainte de somn. încet, devin expertă în ceva ce e doar al meu, iar mintea are un loc mai calm unde să meargă.",
+        "l": "— întreabă-te: „mă țin de asta pentru că ajută, sau pentru că e familiar?”\n— lasă poveștile neterminate pe ecran, ca mintea să se odihnească"
+      },
+      "el": {
+        "t": "ξέμπλεξε τις νυχτερινές σκέψεις πριν τον ύπνο",
+        "c": "το να ξαναπαίζεις παλιές σκηνές είναι απλώς το μυαλό που προσπαθεί να σε προστατέψει από μελλοντικές τριβές. αντί να αφήνω αυτούς τους κύκλους ως την αυγή, ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα πριν τον ύπνο. σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου, και το μυαλό έχει κάπου πιο ήρεμα να πάει.",
+        "l": "— ρώτα: «το κρατάω επειδή βοηθά, ή επειδή είναι οικείο;»\n— άφησε τις ημιτελείς ιστορίες στην οθόνη για να ξεκουραστεί το μυαλό"
+      }
+    },
+    {
+      "efface": [
+        [
+          25,
+          380,
+          820,
+          530
+        ],
+        [
+          25,
+          910,
+          150,
+          45
+        ]
+      ],
+      "obstacles": [
+        [
+          280,
+          125,
+          519,
+          234
+        ],
+        [
+          189,
+          927,
+          323,
+          421
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 427.4,
+          "taille": 50.8,
+          "pas": 66,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 795,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 577.3
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 135,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "l",
+          "ecart": 45.5
+        }
+      ],
+      "image": "images/source/7706173854074309919/8.jpg",
+      "en": {
+        "t": "grounding reminders for staying\ndetached",
+        "l": "— you cannot love someone into treating you right\n— neutrality is often the most self-honoring response available\n— giving up the urge to fix things leaves room for calm\n— watching someone make mistakes without intervening is an act of trust\n— your equilibrium matters more than proving a point\n— walking away quietly preserves what arguing always",
+        "m": "destroys"
+      },
+      "hu": {
+        "t": "földelő emlékeztetők\naz elengedéshez",
+        "l": "— senkit sem tudsz rászeretni, hogy jól bánjon veled\n— a semlegesség gyakran a leginkább önbecsülő válasz\n— ha lemondasz a javítgatás kényszeréről, helyet adsz a nyugalomnak\n— végignézni, ahogy valaki hibázik, beavatkozás nélkül: ez a bizalom\n— az egyensúlyod fontosabb, mint igazad lenni\n— a csendes távozás megőrzi, amit a vita mindig",
+        "m": "lerombol"
+      },
+      "sr": {
+        "t": "podsetnici za prizemljenje\ni odvajanje",
+        "l": "— ljubavlju ne možeš naterati nekoga da te dobro tretira\n— neutralnost je često odgovor koji te najviše poštuje\n— kad odustaneš od popravljanja, ostaje mesta za mir\n— gledati nekoga kako greši bez mešanja je čin poverenja\n— tvoja ravnoteža je važnija od dokazivanja\n— tihi odlazak čuva ono što svađa uvek",
+        "m": "uništi"
+      },
+      "it": {
+        "t": "promemoria per restare con i piedi\nper terra e distaccata",
+        "l": "— non puoi amare qualcuno fino a farti trattare bene\n— la neutralità è spesso la risposta che più ti rispetta\n— rinunciare al bisogno di aggiustare lascia spazio alla calma\n— guardare qualcuno sbagliare senza intervenire è un atto di fiducia\n— il tuo equilibrio conta più che avere ragione\n— andare via in silenzio preserva ciò che litigare",
+        "m": "distrugge"
+      },
+      "pt-BR": {
+        "t": "lembretes para manter os pés\nno chão e o desapego",
+        "l": "— você não consegue amar alguém até ele te tratar bem\n— a neutralidade costuma ser a resposta que mais te respeita\n— largar a vontade de consertar abre espaço para a calma\n— ver alguém errar sem intervir é um ato de confiança\n— seu equilíbrio importa mais que provar um ponto\n— ir embora em silêncio preserva o que discutir sempre",
+        "m": "destrói"
+      },
+      "ro": {
+        "t": "reamintiri care te țin cu picioarele\npe pământ și detașată",
+        "l": "— nu poți iubi pe cineva până te tratează bine\n— neutralitatea e adesea răspunsul care te respectă cel mai mult\n— renunțarea la nevoia de a repara lasă loc liniștii\n— să privești pe cineva greșind fără să intervii e un act de încredere\n— echilibrul tău contează mai mult decât să ai dreptate\n— o plecare liniștită păstrează ce cearta mereu",
+        "m": "distruge"
+      },
+      "el": {
+        "t": "υπενθυμίσεις για να μένεις\nγειωμένη και αποστασιοποιημένη",
+        "l": "— δεν κάνεις κάποιον με αγάπη να σου φερθεί σωστά\n— η ουδετερότητα είναι συχνά η πιο αξιοπρεπής απάντηση\n— αν αφήσεις την ανάγκη να διορθώνεις, έρχεται ηρεμία\n— να αφήνεις κάποιον να σφάλλει χωρίς επέμβαση είναι εμπιστοσύνη\n— η ισορροπία σου μετρά πιο πολύ από το δίκιο\n— η ήσυχη αποχώρηση σώζει ό,τι ο καβγάς",
+        "m": "χαλάει"
+      }
+    }
+  ]
+}

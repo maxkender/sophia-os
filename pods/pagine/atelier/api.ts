@@ -15,7 +15,7 @@ export const APPLICATION = { slug: "sophia", id: "00000000-0000-4000-8000-000000
  * s'OUVRE pour le label (0781) ; ne l'ajoute qu'une fois prête (pods/ROUTINE.md §5.6).
  * Au palier 2 (14 langues), l'OS en ouvre 7 de plus : `npm run boite` les montre « à PRÉPARER ».
  */
-export const LANGUES = ["it", "en", "hu", "sr", "pt-BR", "ro", "tr"] as const;
+export const LANGUES = ["it", "en", "hu", "sr", "pt-BR", "ro", "tr", "pl", "el", "fr", "sk", "de", "cs", "lt"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "it";
 

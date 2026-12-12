@@ -14,7 +14,13 @@
     "de": "dinge, die du still tust (erzähl es niemandem)",
     "ro": "lucruri de făcut în tăcere (nu spune nimănui)",
     "hu": "dolgok, amiket csendben (ne mondd el senkinek)",
-    "es-419": "cosas que hacer en silencio (no se lo digas a nadie)"
+    "es-419": "cosas que hacer en silencio (no se lo digas a nadie)",
+    "en": "things to do in silence (don't tell anyone)",
+    "cs": "věci, které dělat ticho (nikomu to neříkej)",
+    "pl": "rzeczy do robienia w ciszy (nikomu nie mów)",
+    "sr": "stvari koje radiš u tišini (nikom ne reci)",
+    "el": "πράγματα που κάνεις στη σιωπη (μην το πεις σε κανέναν)",
+    "tr": "sessizce yapılacak şeyler sessi̇zce (kimseye söyleme)"
   },
   "legendes": {
     "es": "#disciplina #habitos #focus #exito #silencio",
@@ -24,7 +30,13 @@
     "de": "#disziplin #gewohnheiten #fokus #erfolg #stille",
     "ro": "#disciplina #obiceiuri #focus #succes #liniste",
     "hu": "#fegyelem #szokasok #fokusz #siker #csend",
-    "es-419": "#disciplina #habitos #focus #exito #silencio"
+    "es-419": "#disciplina #habitos #focus #exito #silencio",
+    "en": "#discipline #habits #focus #success #silence",
+    "cs": "#disciplina #navyky #soustredeni #uspech #ticho",
+    "pl": "#dyscyplina #nawyki #skupienie #sukces #cisza",
+    "sr": "#disciplina #navike #fokus #uspeh #tisina",
+    "el": "#πειθαρχία #συνήθειες #συγκέντρωση #επιτυχία #σιωπή",
+    "tr": "#disiplin #aliskanlik #odak #basari #sessizlik"
   },
   "musique": {
     "titre": "original sound",
@@ -93,6 +105,36 @@
         "haut": "cosas que hacer",
         "mot": "EN SILENCIO",
         "note": "(no se lo digas a nadie)"
+      },
+      "en": {
+        "haut": "things to do",
+        "mot": "IN SILENCE",
+        "note": "(don't tell anyone)"
+      },
+      "cs": {
+        "haut": "věci, které dělat",
+        "mot": "TICHO",
+        "note": "(nikomu to neříkej)"
+      },
+      "pl": {
+        "haut": "rzeczy do robienia",
+        "mot": "W CISZY",
+        "note": "(nikomu nie mów)"
+      },
+      "sr": {
+        "haut": "stvari koje radiš",
+        "mot": "U TIŠINI",
+        "note": "(nikom ne reci)"
+      },
+      "el": {
+        "haut": "πράγματα που κάνεις",
+        "mot": "ΣΤΗ ΣΙΩΠΗ",
+        "note": "(μην το πεις σε κανέναν)"
+      },
+      "tr": {
+        "haut": "sessizce yapılacak şeyler",
+        "mot": "SESSİZCE",
+        "note": "(kimseye söyleme)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "en nueva york, unos estudiantes con una meta importante para ellos se esforzaron **menos** después de que **alguien supiera** su intención.",
           "decirlo **ya se siente como haberlo hecho**. hazlo primero, cuéntalo después."
         ]
+      },
+      "en": {
+        "titre": "don't announce it.",
+        "paragraphes": [
+          "you say you'll start the gym, the project, the diet… **and the urge fades**.",
+          "in new york, students with a goal that mattered to them tried **less hard** after **someone knew** their intention.",
+          "saying it **already feels like having done it**. do it first, tell later."
+        ]
+      },
+      "cs": {
+        "titre": "neoznamuj to.",
+        "paragraphes": [
+          "říkáš, že začneš cvičit, projekt, dietu… **a chuť ti zmizí**.",
+          "v new yorku se studenti s důležitým cílem snažili **míň**, poté co **někdo znal** jejich záměr.",
+          "říct to **už působí, jako bys to udělal**. nejdřív to udělej, pak to řekni."
+        ]
+      },
+      "pl": {
+        "titre": "nie ogłaszaj tego.",
+        "paragraphes": [
+          "mówisz, że zaczniesz siłownię, projekt, dietę… **i chęć ci przechodzi**.",
+          "w nowym jorku studenci z ważnym dla nich celem wkładali **mniej** wysiłku po tym, jak **ktoś poznał** ich zamiar.",
+          "powiedzenie tego **już daje poczucie, że to zrobiłeś**. najpierw zrób, potem powiedz."
+        ]
+      },
+      "sr": {
+        "titre": "ne objavljuj to.",
+        "paragraphes": [
+          "kažeš da ćeš početi teretanu, projekat, dijetu… **i volja ti nestane**.",
+          "u njujorku su studenti sa važnim ciljem ulagali **manje truda** pošto je **neko znao** njihovu nameru.",
+          "kad to izgovoriš, **već ti se čini da si uradio**. prvo uradi, posle reci."
+        ]
+      },
+      "el": {
+        "titre": "μην το ανακοινώνεις.",
+        "paragraphes": [
+          "λες ότι θα ξεκινήσεις γυμναστήριο, project, δίαιτα… **και σου φεύγει η όρεξη**.",
+          "στη νέα υόρκη, φοιτητές με έναν σημαντικό στόχο προσπάθησαν **λιγότερο** αφού **κάποιος έμαθε** την πρόθεσή τους.",
+          "το να το πεις **ήδη μοιάζει σαν να το έκανες**. κάντο πρώτα, πες το μετά."
+        ]
+      },
+      "tr": {
+        "titre": "duyurma.",
+        "paragraphes": [
+          "spora, projeye, diyete başlayacağını söylüyorsun… **ve isteğin kaçıyor**.",
+          "new york'ta, önemli bir hedefi olan öğrenciler, **birisi niyetlerini öğrendikten** sonra **daha az** çabaladı.",
+          "söylemek **zaten yapmış gibi hissettiriyor**. önce yap, sonra anlat."
+        ]
       }
     },
     {
@@ -244,6 +334,54 @@
           "en un estudio alemán de 2009, las personas madrugadoras se describían como **más proactivas**: se adelantan a los problemas.",
           "una hora antes es **una hora que es solo tuya**."
         ]
+      },
+      "en": {
+        "titre": "get up earlier",
+        "paragraphes": [
+          "the house is quiet, nobody texts you, **nobody asks you for anything**.",
+          "in a german study from 2009, early risers described themselves as **more proactive**: they get ahead of problems.",
+          "one hour earlier is **an hour that is only yours**."
+        ]
+      },
+      "cs": {
+        "titre": "vstávej dřív",
+        "paragraphes": [
+          "dům je tichý, nikdo ti nepíše, **nikdo od tebe nic nechce**.",
+          "v německé studii z roku 2009 se lidé, kteří vstávají brzy, popisovali jako **proaktivnější**: předcházejí problémům.",
+          "hodina navíc je **hodina jen tvoje**."
+        ]
+      },
+      "pl": {
+        "titre": "wstawaj wcześniej",
+        "paragraphes": [
+          "w domu cisza, nikt do ciebie nie pisze, **nikt niczego od ciebie nie chce**.",
+          "w niemieckim badaniu z 2009 roku ranne ptaszki opisywały się jako **bardziej proaktywne**: wyprzedzają problemy.",
+          "godzina wcześniej to **godzina tylko dla ciebie**."
+        ]
+      },
+      "sr": {
+        "titre": "ustani ranije",
+        "paragraphes": [
+          "kuća je tiha, niko ti ne piše, **niko ništa ne traži od tebe**.",
+          "u nemačkoj studiji iz 2009. ranoranioci su sebe opisali kao **proaktivnije**: preduhitre probleme.",
+          "sat ranije je **sat samo tvoj**."
+        ]
+      },
+      "el": {
+        "titre": "σήκω νωρίτερα",
+        "paragraphes": [
+          "το σπίτι σιωπηλό, κανείς δεν σου γράφει, **κανείς δεν σου ζητά τίποτα**.",
+          "σε μια γερμανική μελέτη του 2009, οι πρωινοί περιέγραφαν τον εαυτό τους ως **πιο προνοητικούς**: προλαβαίνουν τα προβλήματα.",
+          "μία ώρα νωρίτερα είναι **μία ώρα μόνο δική σου**."
+        ]
+      },
+      "tr": {
+        "titre": "erken kalk",
+        "paragraphes": [
+          "ev sessiz, kimse yazmıyor, **kimse senden bir şey istemiyor**.",
+          "2009'da yapılan bir alman çalışmasında, erken kalkanlar kendilerini **daha girişken** tanımladı: sorunların önüne geçiyorlar.",
+          "bir saat erken, **sadece sana ait bir saat**."
+        ]
       }
     },
     {
@@ -315,6 +453,54 @@
           "no hace falta contar lo que estudias: **se nota luego**.",
           "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, economía.",
           "**10 minutos y un quiz**, cada noche, **sin decírselo a nadie**."
+        ]
+      },
+      "en": {
+        "titre": "work every night",
+        "paragraphes": [
+          "you don't need to tell people what you study: **it shows later**.",
+          "at night, instead of opening tiktok, i do **the lesson of the day in the Sophia app**: history, philosophy, science, economics.",
+          "**10 minutes and a quiz**, every night, **without telling anyone**."
+        ]
+      },
+      "cs": {
+        "titre": "pracuj každý večer",
+        "paragraphes": [
+          "nemusíš nikomu říkat, co studuješ: **časem to bude vidět**.",
+          "večer místo tiktoku dělám **lekci dne v aplikaci Sophia**: historie, filozofie, věda, ekonomie.",
+          "**10 minut a kvíz**, každý večer, **aniž bych to někomu říkal**."
+        ]
+      },
+      "pl": {
+        "titre": "pracuj co wieczór",
+        "paragraphes": [
+          "nie musisz mówić, czego się uczysz: **potem to widać**.",
+          "wieczorem zamiast otwierać tiktoka robię **lekcję dnia w aplikacji Sophia**: historia, filozofia, nauka, ekonomia.",
+          "**10 minut i quiz**, co wieczór, **bez mówienia nikomu**."
+        ]
+      },
+      "sr": {
+        "titre": "radi svako veče",
+        "paragraphes": [
+          "ne moraš da pričaš šta učiš: **posle se vidi**.",
+          "uveče umesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: istorija, filozofija, nauka, ekonomija.",
+          "**10 minuta i kviz**, svako veče, **a da nikom ne kažem**."
+        ]
+      },
+      "el": {
+        "titre": "δούλευε κάθε βράδυ",
+        "paragraphes": [
+          "δεν χρειάζεται να λες τι μελετάς: **φαίνεται αργότερα**.",
+          "το βράδυ, αντί να ανοίξω το tiktok, κάνω **το μάθημα της ημέρας στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, οικονομία.",
+          "**10 λεπτά και ένα κουίζ**, κάθε βράδυ, **χωρίς να το πω σε κανέναν**."
+        ]
+      },
+      "tr": {
+        "titre": "her gece çalış",
+        "paragraphes": [
+          "ne çalıştığını anlatmana gerek yok: **sonradan belli olur**.",
+          "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, ekonomi.",
+          "**10 dakika ve bir test**, her gece, **kimseye söylemeden**."
         ]
       }
     },
@@ -391,6 +577,54 @@
           "en estados unidos, unos trabajadores se comprometieron a **ahorrar parte de cada subida de sueldo** antes de verla.",
           "en algo más de tres años, pasaron de ahorrar **un 3,5 %** de su sueldo a **un 13,6 %**.",
           "lo que no ves en la cuenta, **no te lo gastas**. y no hace falta contarlo."
+        ]
+      },
+      "en": {
+        "titre": "save first.",
+        "paragraphes": [
+          "in the united states, workers committed to **saving part of each future raise** before seeing it.",
+          "in a little over three years, they went from saving **3.5%** of their pay to **13.6%**.",
+          "what you don't see in your account, **you don't spend**. and you don't need to tell anyone."
+        ]
+      },
+      "cs": {
+        "titre": "nejdřív ušetři.",
+        "paragraphes": [
+          "ve spojených státech se zaměstnanci zavázali **ušetřit část každého budoucího zvýšení platu** dřív, než ho uvidí.",
+          "za něco přes tři roky vzrostly jejich úspory z **3,5 %** platu na **13,6 %**.",
+          "co nevidíš na účtu, **neutratíš**. a nemusíš to nikomu říkat."
+        ]
+      },
+      "pl": {
+        "titre": "oszczędzaj najpierw.",
+        "paragraphes": [
+          "w stanach zjednoczonych pracownicy zobowiązali się **odkładać część każdej przyszłej podwyżki**, zanim ją zobaczą.",
+          "w nieco ponad trzy lata przeszli od oszczędzania **3,5%** pensji do **13,6%**.",
+          "czego nie widzisz na koncie, **tego nie wydasz**. i nie musisz nikomu mówić."
+        ]
+      },
+      "sr": {
+        "titre": "prvo uštedi.",
+        "paragraphes": [
+          "u sjedinjenim državama radnici su se obavezali da **uštede deo svakog budućeg povećanja plate** pre nego što ga vide.",
+          "za nešto više od tri godine, od štednje od **3,5%** plate stigli su do **13,6%**.",
+          "ono što ne vidiš na računu, **ne potrošiš**. i ne moraš nikom da kažeš."
+        ]
+      },
+      "el": {
+        "titre": "αποταμίευσε πρώτα.",
+        "paragraphes": [
+          "στις ηπα, εργαζόμενοι δεσμεύτηκαν να **αποταμιεύουν μέρος κάθε μελλοντικής αύξησης** πριν τη δουν.",
+          "σε λίγο πάνω από τρία χρόνια, πέρασαν από το να αποταμιεύουν **3,5%** του μισθού τους σε **13,6%**.",
+          "ό,τι δεν βλέπεις στον λογαριασμό, **δεν το ξοδεύεις**. και δεν χρειάζεται να το πεις."
+        ]
+      },
+      "tr": {
+        "titre": "önce biriktir.",
+        "paragraphes": [
+          "amerika birleşik devletleri'nde çalışanlar, **gelecekteki her zammın bir kısmını** görmeden **biriktirmeye** söz verdi.",
+          "üç yıldan biraz uzun sürede maaşlarının **%3,5**'ini biriktirmekten **%13,6**'sına ulaştılar.",
+          "hesapta görmediğini **harcamazsın**. ve kimseye söylemene gerek yok."
         ]
       }
     },
@@ -471,6 +705,60 @@
           "no lo anuncies, **levántate antes** y ahorra sin que se note.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **no se lo digas a nadie**."
+        ]
+      },
+      "en": {
+        "titre": "work in silence.",
+        "paragraphes": [
+          "let them see **the results, not the plans**.",
+          "don't announce it, **get up earlier** and save without it showing.",
+          "which one will you try first? comment the number.",
+          "save it and **don't tell anyone**."
+        ]
+      },
+      "cs": {
+        "titre": "pracuj potichu.",
+        "paragraphes": [
+          "ať vidí **výsledky, ne plány**.",
+          "neoznamuj to, **vstávej dřív** a spoř nenápadně.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **nikomu to neříkej**."
+        ]
+      },
+      "pl": {
+        "titre": "pracuj w ciszy.",
+        "paragraphes": [
+          "niech widzą **wyniki, nie plany**.",
+          "nie ogłaszaj, **wstawaj wcześniej** i oszczędzaj bez rozgłosu.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **nikomu nie mów**."
+        ]
+      },
+      "sr": {
+        "titre": "radi u tišini.",
+        "paragraphes": [
+          "neka vide **rezultate, ne planove**.",
+          "ne objavljuj, **ustani ranije** i štedi neprimetno.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **nikom ne reci**."
+        ]
+      },
+      "el": {
+        "titre": "δούλεψε στη σιωπή.",
+        "paragraphes": [
+          "άσε να δουν **τα αποτελέσματα, όχι τα σχέδια**.",
+          "μην το ανακοινώνεις, **σήκω νωρίτερα** και αποταμίευε χωρίς να φαίνεται.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **μην το πεις σε κανέναν**."
+        ]
+      },
+      "tr": {
+        "titre": "sessizce çalış.",
+        "paragraphes": [
+          "bırak **planları değil, sonuçları** görsünler.",
+          "duyurma, **erken kalk** ve göze batmadan biriktir.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **kimseye söyleme**."
         ]
       }
     }

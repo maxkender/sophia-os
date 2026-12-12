@@ -41,15 +41,20 @@ export async function lirePropositions(): Promise<Proposition[]> {
 
 /**
  * La proposition devient un compte de la Bible, à l'étape demandée. Rend l'id du compte (pour ses miniatures).
- * `carte` absent : sous le label que l'agent proposait (un concept arrive sans label). `carte` donné : c'est le bloc
- * que l'admin a choisi (`null` : sans label), 0768. 7/12 (Max, 0997) : « À importer » arrive TOUJOURS sans label,
- * et avec les miniatures déjà copiées de ses posts d'exemple : `miniatures` vaut « ok », rien à relever.
+ * `carte` absent : sous le label que l'agent proposait (un concept arrive sans label) ; « À importer » sans choix
+ * arrive sans label (0997). `carte` donné : c'est le bloc que l'admin a choisi (`null` : sans label), 0768, et depuis
+ * le 11/12 (1083) pour « À importer » aussi. `langue` : la langue choisie dans la fenêtre (absente : celle de la
+ * proposition). Les miniatures déjà copiées de ses posts d'exemple suivent : `miniatures` vaut « ok », rien à relever.
  */
-export async function passerDansLaBible(id: string, etape: EtapeManuelle, carte?: { id: string } | null): Promise<{ bibleId: string; handle: string; deja: boolean; miniatures: string }> {
-  const { data, error } = await supabase.rpc(
-    "sources_candidats_vers_bible",
-    carte === undefined ? { p_id: id, p_etape: etape } : { p_id: id, p_etape: etape, p_carte: carte?.id ?? null, p_choisir: true },
-  );
+export async function passerDansLaBible(
+  id: string, etape: EtapeManuelle, carte?: { id: string } | null, langue?: string,
+): Promise<{ bibleId: string; handle: string; deja: boolean; miniatures: string }> {
+  const { data, error } = await supabase.rpc("sources_candidats_vers_bible", {
+    p_id: id,
+    p_etape: etape,
+    ...(carte === undefined ? {} : { p_carte: carte?.id ?? null, p_choisir: true }),
+    ...(langue ? { p_langue: langue } : {}),
+  });
   if (error) throw new Error(error.message);
   const r = (data ?? {}) as { bible_id?: string; handle?: string; deja?: boolean; miniatures?: string };
   return { bibleId: r.bible_id ?? "", handle: r.handle ?? "", deja: Boolean(r.deja), miniatures: r.miniatures ?? "a_faire" };
@@ -111,17 +116,24 @@ export const compterPropositions = (tous: Proposition[]): { toutes: number; a_de
  * Les propositions rangées par jour, le plus récent d'abord, et dans un jour le meilleur score d'abord.
  * `sectionDe` donne l'app d'un label (filtre « app ») ; un concept sans label n'a pas d'app.
  */
-export function rangerPropositions(
-  tous: Proposition[],
-  filtre: { statut: FiltreStatut; recherche: string; section: Section | "sans" | "" },
-  sectionDe: (labelId: string) => Section,
-): { jour: string; propositions: Proposition[] }[] {
+export interface FiltrePropositions { statut: FiltreStatut; recherche: string; section: Section | "sans" | "" }
+
+/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé). */
+function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
   const q = filtre.recherche.trim().toLowerCase().replace(/^@/, "");
   const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : "sans");
-  const visibles = tous.filter((p) =>
+  return tous.filter((p) =>
     (filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
     && (!filtre.section || sectionDeLa(p) === filtre.section)
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
+}
+
+export function rangerPropositions(
+  tous: Proposition[],
+  filtre: FiltrePropositions,
+  sectionDe: (labelId: string) => Section,
+): { jour: string; propositions: Proposition[] }[] {
+  const visibles = filtrerPropositions(tous, filtre, sectionDe);
   const parJour = new Map<string, Proposition[]>();
   for (const p of visibles) {
     const j = jourDe(p.creeLe);
@@ -146,4 +158,180 @@ export function parSujet(propositions: Proposition[]): { sujets: { id: string; s
     else sujets.push({ id: p.sujetId, sujet: p.sujetNom ?? "Sujet de recherche", propositions: [p] });
   }
   return { sujets, libres };
+}
+
+/**
+ * 11/12 (Max) : « comment avoir une meilleure vision sur le tri ». On décide par label (« de quoi a besoin History ? »),
+ * pas par jour de dépôt : les propositions se rangent aussi par label, le label le plus en manque d'abord, avec ce
+ * dont il a besoin à côté de ses cartes.
+ */
+export interface BesoinLabel {
+  /** Passages par jour que nos comptes réclament sur ce label (`label_reserve.demande_jour`). */
+  demandeJour: number;
+  /** Jours de réserve avant la panne sèche ; `null` : aucun compte ne porte le label. */
+  reserveJours: number | null;
+  /** Sources actives du label ; `null` tant qu'elles ne sont pas lues. */
+  sources: number | null;
+  /** Comptes de la Bible déjà en route vers ce label (« À importer » ou « Prochain batch »). */
+  enRoute: number;
+}
+
+/**
+ * Le besoin d'un label, de 0 à 65 : les trois premières parts du score des sujets du jour (1027), pour que la page
+ * et les éclaireurs voient les mêmes labels en manque. Sans demande, la réserve ne compte pas : seul le nombre de
+ * sources joue, et le label passe après ceux qui publient.
+ */
+export function prioriteDuLabel(b: BesoinLabel | null | undefined): number {
+  if (!b) return 0;
+  const demande = Math.max(b.demandeJour, 0);
+  const pDemande = 35 * Math.sqrt(Math.min(demande, 200) / 200);
+  const pReserve = demande > 0 ? 15 / (1 + Math.max(b.reserveJours ?? 0, 0) / 7) : 0;
+  const pSources = b.sources === null ? 0 : 15 / (1 + (b.sources + b.enRoute) / 3);
+  return Math.round((pDemande + pReserve + pSources) * 10) / 10;
+}
+
+/** Pourquoi le label est en manque, en mots courts ; vide : il ne l'est pas. */
+export function manquesDuLabel(b: BesoinLabel | null | undefined): string[] {
+  if (!b || b.demandeJour <= 0) return [];
+  const manques: string[] = [];
+  if (b.reserveJours !== null && b.reserveJours < 7) manques.push("réserve basse");
+  if (b.sources !== null && b.sources + b.enRoute < 3) manques.push("peu de sources");
+  return manques;
+}
+
+export interface GroupeLabel {
+  /** L'id du label, ou « concepts » pour les concepts nouveaux (sans label). */
+  cle: string;
+  labelId: string | null;
+  nom: string;
+  besoin: BesoinLabel | null;
+  priorite: number;
+  propositions: Proposition[];
+}
+
+export const CLE_CONCEPTS = "concepts";
+
+/**
+ * Les propositions rangées par label : le plus en manque d'abord (à besoin égal, celui qui a le plus de cartes), et
+ * dans un label la meilleure carte d'abord, puis la plus récente. Les concepts nouveaux ferment la liste.
+ */
+export function rangerParLabel(
+  tous: Proposition[],
+  filtre: FiltrePropositions,
+  sectionDe: (labelId: string) => Section,
+  besoins: ReadonlyMap<string, BesoinLabel>,
+): GroupeLabel[] {
+  const parLabel = new Map<string, GroupeLabel>();
+  for (const p of filtrerPropositions(tous, filtre, sectionDe)) {
+    const labelId = p.sorte === "label" && p.labelId ? p.labelId : null;
+    const cle = labelId ?? CLE_CONCEPTS;
+    let g = parLabel.get(cle);
+    if (!g) {
+      const besoin = labelId ? besoins.get(labelId) ?? null : null;
+      g = { cle, labelId, nom: labelId ? p.labelNom ?? "Label" : "Concepts nouveaux", besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, propositions: [] };
+      parLabel.set(cle, g);
+    }
+    g.propositions.push(p);
+  }
+  for (const g of parLabel.values()) {
+    g.propositions.sort((a, b) => b.score - a.score || b.creeLe.localeCompare(a.creeLe) || a.handle.localeCompare(b.handle));
+  }
+  return [...parLabel.values()].sort((a, b) =>
+    (a.labelId ? 0 : 1) - (b.labelId ? 0 : 1)
+    || b.priorite - a.priorite
+    || b.propositions.length - a.propositions.length
+    || a.nom.localeCompare(b.nom));
+}
+
+/**
+ * 11/12 : refuser en un clic. Les raisons qui reviennent, en phrases entières : l'agent éclaireur les relit
+ * (`raison_refus`) et en fait des règles. « Autre raison… » reste possible, en texte libre.
+ */
+export const RAISONS_REFUS: readonly { libelle: string; raison: string }[] = [
+  { libelle: "Ne colle pas à l'app", raison: "Ne colle pas à l'app du label : ses sujets ou son public ne mènent pas vers l'app." },
+  { libelle: "Trop proche d'un compte qu'on a", raison: "Trop proche d'une source ou d'un compte qu'on a déjà : il n'apporte rien de nouveau." },
+  { libelle: "Images pas réutilisables", raison: "Images IA, floues ou pas réutilisables pour nos posts." },
+  { libelle: "Format pas importable", raison: "Format pas importable : trop de texte, vidéo, collage ou contenu trop local." },
+  { libelle: "Pas assez régulier", raison: "Pas assez régulier : trop peu de slideshows au-dessus de 10 000 vues." },
+  { libelle: "Thème qu'on ne veut pas", raison: "Thème qu'on ne veut pas sur nos comptes." },
+];
+
+const JOUR_COURT = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "short" });
+
+/** « 8 déc. » : le jour (heure de Paris) où l'agent a déposé la proposition, lu sur sa carte. */
+export function jourCourtDe(iso: string): string {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? "" : JOUR_COURT.format(d);
+}
+
+const nombreFr = (n: number, decimales: number): string =>
+  n.toLocaleString("fr-FR", { maximumFractionDigits: decimales }).replace(/[\u202f\u00a0]/g, " ");
+
+/** Le besoin d'un label en une ligne : « 2 sources actives · 1 en route · réserve 3,4 j · 40 passages par jour ». */
+export function phraseBesoin(b: BesoinLabel | null | undefined): string {
+  if (!b) return "Besoin inconnu : ce label n'a pas de réserve suivie.";
+  const morceaux: string[] = [];
+  if (b.sources !== null) morceaux.push(`${b.sources} source${b.sources > 1 ? "s" : ""} active${b.sources > 1 ? "s" : ""}`);
+  if (b.enRoute > 0) morceaux.push(`${b.enRoute} en route`);
+  if (b.demandeJour > 0) {
+    if (b.reserveJours !== null) morceaux.push(`réserve ${nombreFr(b.reserveJours, b.reserveJours < 10 ? 1 : 0)} j`);
+    morceaux.push(`${nombreFr(Math.round(b.demandeJour), 0)} passage${Math.round(b.demandeJour) > 1 ? "s" : ""} par jour`);
+  } else {
+    morceaux.push("aucun compte ne publie sur ce label");
+  }
+  return morceaux.join(" · ");
+}
+
+/**
+ * 11/12 (Max) : un compte proposé peut déjà être « en référence » chez nous : une source de l'import
+ * (`comptes_reference`, même arrêtée), ou le compte modèle d'un podz (`pods.modeles`, même d'un podz arrêté), comme
+ * @studyingsmiski. La carte le dit.
+ */
+export interface ReferenceCompte {
+  source: { actif: boolean } | null;
+  podz: { nom: string; actif: boolean }[];
+}
+
+/** « Déjà en référence : source de l'import (arrêtée) ; modèle du podz « … » (arrêté) » ; `null` : pas en référence. */
+export function phraseReference(r: ReferenceCompte | null | undefined): string | null {
+  if (!r || (!r.source && r.podz.length === 0)) return null;
+  const morceaux: string[] = [];
+  if (r.source) morceaux.push(`source de l'import${r.source.actif ? "" : " (arrêtée)"}`);
+  for (const p of r.podz) morceaux.push(`modèle du podz « ${p.nom} »${p.actif ? "" : " (arrêté)"}`);
+  return `Déjà en référence : ${morceaux.join(" ; ")}.`;
+}
+
+/** Les références de chaque compte (handle sans @, en minuscules), à partir des sources et des podz. */
+export function referencesParHandle(
+  sources: readonly { handle: string; actif: boolean }[],
+  podz: readonly { nom: string; actif: boolean; modeles: readonly string[] }[],
+): Map<string, ReferenceCompte> {
+  const norme = (h: string) => h.trim().replace(/^@+/, "").toLowerCase();
+  const m = new Map<string, ReferenceCompte>();
+  const de = (h: string) => {
+    const k = norme(h);
+    let r = m.get(k);
+    if (!r) { r = { source: null, podz: [] }; m.set(k, r); }
+    return r;
+  };
+  for (const s of sources) {
+    if (!norme(s.handle)) continue;
+    const r = de(s.handle);
+    // Une source active l'emporte sur une arrêtée du même nom.
+    r.source = { actif: Boolean(r.source?.actif) || s.actif };
+  }
+  for (const p of podz) {
+    for (const h of p.modeles) {
+      if (!norme(h)) continue;
+      const r = de(h);
+      if (!r.podz.some((x) => x.nom === p.nom)) r.podz.push({ nom: p.nom, actif: p.actif });
+    }
+  }
+  return m;
+}
+
+/** 11/12 (Max) : le bloc « Autre » de la section Idées, où un bouton de la carte envoie directement le compte. */
+export function blocAutreIdees<T extends { section: string; nom: string; titre: string | null; statut?: string }>(cartes: readonly T[]): T | null {
+  const idees = cartes.filter((c) => c.section === "idees" && c.statut !== "refuse");
+  return idees.find((c) => c.nom === "autre_idee") ?? idees.find((c) => (c.titre ?? "").trim().toLowerCase() === "autre") ?? null;
 }

@@ -16,6 +16,12 @@ const repondre = (texte: string) => (_: Part[]) => Promise.resolve([{ text: text
 
 Deno.test("lit la réponse du modèle, même entourée de texte ou accentuée", () => {
   assertEquals(lireSuggestionFin('{"choix":"remplacer","raison":"pub HealthMeter"}'), { choix: "remplacer", raison: "pub HealthMeter" });
+  // 11/12 : la pub au milieu du diaporama.
+  assertEquals(lireSuggestionFin('{"choix":"remplacer_pub","raison":"slide 4 : capture d\'une appli"}'), {
+    choix: "remplacer_pub",
+    raison: "slide 4 : capture d'une appli",
+  });
+  assertEquals(lireSuggestionFin('{"choix":"Remplacer pub","raison":"x"}')?.choix, "remplacer_pub");
   assertEquals(lireSuggestionFin('```json\n{"choix": "Écarter", "raison": "parfums"}\n```'), { choix: "ecarter", raison: "parfums" });
   assertEquals(lireSuggestionFin('{"choix":"supprimer"}'), null);
   assertEquals(lireSuggestionFin("je ne sais pas"), null);

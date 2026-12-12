@@ -159,8 +159,22 @@ affichée.
    (« Morning Habits That Prevent Bloating », 504 k), **df-004** (« Hidden
    Bloating Habits », 211,8 k), **df-005** (« Debloat Night Drinks », 105,4 k)
    et **df-006** (« Do you wake up like this? », 83,5 k), tous dans les 7
-   langues. Puis la liste de `npm run boite` (« This is why your belly isn't
-   always the same size » 79 k, « Start your morning right » 70,7 k…).
+   langues ; le 11/12 **df-007** à **df-009** (@fit.zone86 : « Gaining
+   weight? » 2,1 M, « 15 days weight loss challenge » 1,2 M, « 30 days, 30
+   weight loss tips — Day 3 » 493 k) et **df-010** (« Signs your Belly isn't
+   Fat », 79 k). Puis la liste de `npm run boite`.
+   **@fit.zone86** (2e compte modèle, ajouté le 10/12) : ses slides sont
+   carrées, en 4:5 ou en 1080 × 1398 ; `npm run source` garde leur format
+   (1080 de large) et le rendu aussi. Son texte se refait en style `blocs`
+   (chaque bloc dans sa zone mesurée sur SA slide : police `jost` pour sa
+   Futura, `etroit`/`etroit_gras` pour PT Sans Narrow, `itim` pour ses listes,
+   `pinceau` ; `largeur_max`, `ombre`, `surligne`) ou `liste` (ses lignes à
+   gauche, ses icônes découpées dans SA slide recollées après chaque ligne
+   traduite). Sur son fond parfaitement uni, `effacer.aplat` le remet à sa
+   couleur (rapide, sans trace) ; `rects` (FSR plein) est trop lent sur de
+   grandes zones. Les scripts de df-007 à df-009 calent les tailles sur SES
+   largeurs de ligne (Jost Medium mesuré). Sa dernière slide « Daily Fit
+   Foodies » (son logo) ne se reprend jamais.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

@@ -94,7 +94,7 @@ describe("DialogueACocher", () => {
     expect(screen.queryByRole("button", { name: /Appliquer/ })).toBeNull();
     for (const l of lignes("jessicagxm")) cliquer(l, /Remplacer la dernière/);
     fireEvent.click(screen.getByRole("button", { name: "Appliquer « Remplacer la dernière » aux 30 posts de @jessicagxm" }));
-    await waitFor(() => expect(fa.cocherCompte).toHaveBeenCalledWith("id-jessicagxm", "remplacer"));
+    await waitFor(() => expect(fa.cocherCompte).toHaveBeenCalledWith("id-jessicagxm", "remplacer", "label"));
     expect(await screen.findByText(/@jessicagxm : 30 posts cochés « Remplacer la dernière »\. Ses prochains posts aussi\./)).toBeTruthy();
   });
 
@@ -150,6 +150,27 @@ describe("DialogueACocher", () => {
     fireEvent.click(screen.getByRole("button", { name: "Oublier" }));
     await waitFor(() => expect(fa.oublierRegleFin).toHaveBeenCalledWith("id-cleancloe"));
     expect(await screen.findByText(/règle retirée/)).toBeTruthy();
+  });
+
+  it("1084 : « Remplacer la slide pub » avec des photos de repas, posé comme règle du compte", async () => {
+    fa.lireACocher.mockResolvedValue({ total: 3, contenus: posts("gymtipswithjournai", 3) });
+    fa.cocherCompte.mockResolvedValue({ faits: 3, echecs: 0, replis: 0 });
+    rendre();
+    await screen.findByRole("region", { name: "Compte @gymtipswithjournai" });
+    for (const l of lignes("gymtipswithjournai")) cliquer(l, /Remplacer la slide pub/);
+    fireEvent.change(screen.getByRole("combobox", { name: /Photos de remplacement/ }), { target: { value: "bouffe" } });
+    fireEvent.click(screen.getByRole("button", { name: "Appliquer « Remplacer la slide pub » aux 3 posts de @gymtipswithjournai" }));
+    await waitFor(() => expect(fa.cocherCompte).toHaveBeenCalledWith("id-gymtipswithjournai", "remplacer_pub", "bouffe"));
+  });
+
+  it("1084 : la règle d'un compte dit son type de photo", async () => {
+    fa.lireACocher.mockResolvedValue({ total: 0, contenus: [] });
+    fa.lireReglesFin.mockResolvedValue([{
+      id: "id-gym", handle_tiktok: "gymtipswithjournai", fin_app_choix: "remplacer_pub", fin_app_choisi_le: null, fin_app_photo: "bouffe",
+    }]);
+    rendre();
+    expect(await screen.findByText(/photos : repas/)).toBeTruthy();
+    expect(screen.getByText("Remplacer la slide pub")).toBeTruthy();
   });
 
   it("dit ce qui a échoué", async () => {

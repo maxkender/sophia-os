@@ -20,7 +20,8 @@
   "hr": "5 stvari koje su stvarno izmislili tinejdžeri",
   "lt": "5 dalykai, kuriuos tikrai išrado paaugliai",
   "lv": "5 lietas, ko tiešām izgudroja pusaudži",
-  "sv": "5 saker som faktiskt uppfanns av tonåringar"
+  "sv": "5 saker som faktiskt uppfanns av tonåringar",
+  "es-419": "5 cosas que de verdad inventaron adolescentes"
  },
  "legendes": {
   "en": "#history #inventions #facts #smarttok",
@@ -41,7 +42,8 @@
   "hr": "#povijest #izumi #činjenice #znanje",
   "lt": "#istorija #išradimai #faktai #žinios",
   "lv": "#vēsture #izgudrojumi #fakti #zināšanas",
-  "sv": "#historia #uppfinningar #fakta #kunskap"
+  "sv": "#historia #uppfinningar #fakta #kunskap",
+  "es-419": "#historia #inventos #datos #ciencia"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -145,6 +147,11 @@
     "titre": "5 saker som faktiskt uppfanns av tonåringar",
     "image": "images/cerveau-33.jpg",
     "legende": "(inget skämt)"
+   },
+   "es-419": {
+    "titre": "5 cosas que de verdad inventaron adolescentes",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(no es broma)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Punktskrift",
     "texte": "louis braille förlorade synen i en olycka som litet barn. som 15-åring, 1824, skapade han punktalfabetet som blinda fortfarande läser i dag",
     "image": "images/braille.jpg"
+   },
+   "es-419": {
+    "titre": "El braille",
+    "texte": "louis braille perdió la vista en un accidente de niño. a los 15, en 1824, creó el alfabeto de puntos en relieve que las personas ciegas siguen leyendo hoy",
+    "image": "images/braille.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "sv": {
     "titre": "Öronmuffar",
     "texte": "chester greenwood var 15 när han böjde en ståltråd och hans mormor sydde på päls, eftersom hans öron frös när han åkte skridskor. han patenterade dem 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "es-419": {
+    "titre": "Las orejeras",
+    "texte": "chester greenwood tenía 15 cuando dobló un alambre y su abuela le cosió piel, porque se le congelaban las orejas patinando. las patentó en 1877",
     "image": "images/cache-oreilles.jpg"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. historien är full av folk som började unga",
     "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. la historia está llena de gente que empezó joven",
+    "telephone": "accueil"
    }
   },
   {
@@ -537,6 +559,11 @@
    "sv": {
     "titre": "Studsmattan",
     "texte": "george nissen byggde den första moderna studsmattan som 16-åring, 1930, av skrot och segelduk i föräldrarnas garage",
+    "image": "images/trampoline.jpg"
+   },
+   "es-419": {
+    "titre": "El trampolín",
+    "texte": "george nissen construyó el primer trampolín moderno a los 16, en 1930, con chatarra y lona en la cochera de sus papás",
     "image": "images/trampoline.jpg"
    }
   },
@@ -636,6 +663,11 @@
     "titre": "Isglassen",
     "texte": "enligt historien lämnade 11-årige frank epperson en mugg läsk med en omrörarpinne ute en kall natt 1905. han patenterade idén 1924",
     "image": "images/glace-baton.jpg"
+   },
+   "es-419": {
+    "titre": "La paleta helada",
+    "texte": "se cuenta que frank epperson, de 11 años, dejó afuera en una noche fría de 1905 un vaso de refresco con un palito para mezclar. patentó la idea en 1924",
+    "image": "images/glace-baton.jpg"
    }
   },
   {
@@ -733,6 +765,11 @@
    "sv": {
     "titre": "Snöskotern",
     "texte": "joseph-armand bombardier var 15 år 1922 när han byggde en släde som drevs av en propeller och en bilmotor. hans företag gjorde senare snöskotern berömd",
+    "image": "images/motoneige.jpg"
+   },
+   "es-419": {
+    "titre": "La motonieve",
+    "texte": "joseph-armand bombardier tenía 15 en 1922 cuando construyó un trineo impulsado por una hélice y un motor de coche. su empresa luego hizo famosas las motonieves",
     "image": "images/motoneige.jpg"
    }
   }

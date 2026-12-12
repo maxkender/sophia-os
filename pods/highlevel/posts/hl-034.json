@@ -37,7 +37,14 @@
     "lv": "Kā flirtēt, neesot uzmācīgam.",
     "cs": "Jak flirtovat a nebýt dotěrný.",
     "sk": "Ako flirtovať a nebyť dotierny.",
-    "es": "Cómo coquetear sin incomodar."
+    "es": "Cómo coquetear sin incomodar.",
+    "pl": "Jak flirtować, nie będąc natrętnym.",
+    "hr": "Kako flirtati, a ne biti naporan.",
+    "lt": "Kaip flirtuoti nebūnant nemaloniam.",
+    "fr": "Comment flirter sans être lourd.",
+    "fi": "Näin flirttailet olematta tyrkky.",
+    "bg": "Как да флиртуваш, без да си назойлив.",
+    "sv": "Så flirtar du utan att vara påträngande."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #flirting ",
@@ -53,7 +60,14 @@
     "lv": "#attiecības #padomivīriešiem #randiņi ",
     "cs": "#vztahy #radyprochlapy #randění ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -99,6 +113,27 @@
       },
       "es": {
         "titre": "CÓMO COQUETEAR\nSIN INCOMODAR."
+      },
+      "pl": {
+        "titre": "JAK FLIRTOWAĆ,\nNIE BĘDĄC\nNATRĘTNYM."
+      },
+      "hr": {
+        "titre": "KAKO FLIRTATI\nA NE BITI\nNAPORAN."
+      },
+      "lt": {
+        "titre": "KAIP FLIRTUOTI\nNEBŪNANT\nNEMALONIAM."
+      },
+      "fr": {
+        "titre": "COMMENT FLIRTER\nSANS ÊTRE\nLOURD."
+      },
+      "fi": {
+        "titre": "NÄIN FLIRTTAILET\nOLEMATTA\nTYRKKY."
+      },
+      "bg": {
+        "titre": "КАК ДА ФЛИРТУВАШ,\nБЕЗ ДА СИ\nНАЗОЙЛИВ."
+      },
+      "sv": {
+        "titre": "SÅ FLIRTAR DU\nUTAN ATT VARA\nPÅTRÄNGANDE."
       }
     },
     {
@@ -160,9 +195,9 @@
         ]
       },
       "de": {
-        "titre": "Sei neugierig, nicht schlagfertig.",
+        "titre": "Sei neugierig, nicht clever.",
         "paragraphes": [
-          "Stell eine zweite Frage zu ihrer Antwort.",
+          "Stell eine zweite Frage\nzu ihrer Antwort.",
           "Interesse ist das beste Kompliment."
         ]
       },
@@ -174,16 +209,16 @@
         ]
       },
       "lv": {
-        "titre": "Esi ziņkārīgs, nevis asprātīgs.",
+        "titre": "Esi zinātkārs, nevis attapīgs.",
         "paragraphes": [
-          "Uzdod otru jautājumu par viņas atbildi.",
+          "Uzdod otru jautājumu\npar viņas atbildi.",
           "Interese ir labākais kompliments."
         ]
       },
       "cs": {
-        "titre": "Buď zvědavý, ne chytrý.",
+        "titre": "Buď zvědavý, ne vtipný.",
         "paragraphes": [
-          "Zeptej se ještě jednou na její odpověď.",
+          "Zeptej se podruhé\nna její odpověď.",
           "Zájem je nejlepší kompliment."
         ]
       },
@@ -199,6 +234,55 @@
         "paragraphes": [
           "Haz una segunda pregunta sobre su respuesta.",
           "El interés es el mejor cumplido."
+        ]
+      },
+      "pl": {
+        "titre": "Bądź ciekawy, nie sprytny.",
+        "paragraphes": [
+          "Zadaj drugie pytanie\no jej odpowiedź.",
+          "Zainteresowanie to najlepszy komplement."
+        ]
+      },
+      "hr": {
+        "titre": "Budi znatiželjan, ne duhovit.",
+        "paragraphes": [
+          "Postavi drugo pitanje\no njezinu odgovoru.",
+          "Zanimanje je najbolji kompliment."
+        ]
+      },
+      "lt": {
+        "titre": "Būk smalsus, ne gudrus.",
+        "paragraphes": [
+          "Užduok antrą klausimą\napie jos atsakymą.",
+          "Susidomėjimas – geriausias komplimentas."
+        ]
+      },
+      "fr": {
+        "titre": "Sois curieux, pas malin.",
+        "paragraphes": [
+          "Pose une deuxième question\nsur sa réponse.",
+          "L'intérêt est le meilleur compliment."
+        ]
+      },
+      "fi": {
+        "titre": "Ole utelias, älä fiksu.",
+        "paragraphes": [
+          "Kysy toinen kysymys\nhänen vastauksestaan.",
+          "Kiinnostus on paras kohteliaisuus."
+        ]
+      },
+      "bg": {
+        "titre": "Бъди любопитен, не умен.",
+        "paragraphes": [
+          "Задай втори въпрос\nза отговора ѝ.",
+          "Интересът е най-добрият комплимент."
+        ]
+      },
+      "sv": {
+        "titre": "Var nyfiken, inte slagfärdig.",
+        "paragraphes": [
+          "Ställ en andra fråga\nom hennes svar.",
+          "Intresse är den bästa komplimangen."
         ]
       }
     },
@@ -275,17 +359,17 @@
         ]
       },
       "lv": {
-        "titre": "Noturi skatienu, tad pasmaidi.",
+        "titre": "Turi acu kontaktu, tad pasmaidi.",
         "paragraphes": [
-          "Nevis blenzt. Mirklis.",
+          "Ne skatīšanās. Mirklis.",
           "Tad paskaties prom, it kā nekas."
         ]
       },
       "cs": {
-        "titre": "Udrž pohled, pak se usměj.",
+        "titre": "Udrž oční kontakt, pak se usmiň.",
         "paragraphes": [
           "Ne zírání. Okamžik.",
-          "Pak se podívej jinam, jako by nic."
+          "Pak uhni očima, jako by nic."
         ]
       },
       "sk": {
@@ -300,6 +384,55 @@
         "paragraphes": [
           "No es mirarla fijamente. Es un momento.",
           "Luego mira hacia otro lado como si nada."
+        ]
+      },
+      "pl": {
+        "titre": "Utrzymaj wzrok, potem się uśmiechnij.",
+        "paragraphes": [
+          "Nie gapienie się. Chwila.",
+          "Potem odwróć wzrok, jakby nic."
+        ]
+      },
+      "hr": {
+        "titre": "Drži kontakt očima, pa se nasmiješi.",
+        "paragraphes": [
+          "Ne bulji. Trenutak.",
+          "Zatim skreni pogled kao da ništa."
+        ]
+      },
+      "lt": {
+        "titre": "Palaikyk akių kontaktą, tada nusišypsok.",
+        "paragraphes": [
+          "Ne spoksojimas. Akimirka.",
+          "Tada nusuk žvilgsnį lyg niekur nieko."
+        ]
+      },
+      "fr": {
+        "titre": "Soutiens le regard, puis souris.",
+        "paragraphes": [
+          "Pas un regard fixe. Un instant.",
+          "Puis détourne les yeux comme si de rien."
+        ]
+      },
+      "fi": {
+        "titre": "Pidä katsekontakti, sitten hymyile.",
+        "paragraphes": [
+          "Ei tuijotus. Hetki.",
+          "Käännä sitten katse kuin ei mitään."
+        ]
+      },
+      "bg": {
+        "titre": "Задръж погледа, после се усмихни.",
+        "paragraphes": [
+          "Не се зяпа. Миг.",
+          "После отмести поглед, сякаш нищо."
+        ]
+      },
+      "sv": {
+        "titre": "Håll ögonkontakt, le sedan.",
+        "paragraphes": [
+          "Inte en stirrning. Ett ögonblick.",
+          "Titta sedan bort som om inget."
         ]
       }
     },
@@ -382,7 +515,8 @@
       "de": {
         "titre": "Erzähl eine Geschichte, keinen Spruch.",
         "avant": [
-          "Watteaus Mezzetin singt ein Liebeslied. Hinter ihm dreht ihm eine Statue den Rücken zu. Frag sie: „Hat er eine Chance?“"
+          "Watteaus Mezzetin singt ein Liebeslied.",
+          "Frag sie: „Hat er eine Chance?“"
         ],
         "apres": [
           "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
@@ -398,18 +532,20 @@
         ]
       },
       "lv": {
-        "titre": "Pastāsti stāstu, nevis frāzi.",
+        "titre": "Dalies stāstā, nevis frāzē.",
         "avant": [
-          "Vatō Mecetēns dzied mīlas dziesmu. Aiz viņa statuja pagriezusi muguru. Pajautā: „Vai viņam ir izredzes?”"
+          "Vato Mezzetin dzied mīlas dziesmu.\nViņam aiz muguras statuja pagriež muguru.",
+          "Pajautā viņai: „Vai viņam ir izredzes?”"
         ],
         "apres": [
           "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
         ]
       },
       "cs": {
-        "titre": "Vyprávěj příběh, ne hlášku.",
+        "titre": "Sdílej příběh, ne hlášku.",
         "avant": [
-          "Watteauův Mezzetin zpívá milostnou píseň. Za ním se k němu socha otáčí zády. Zeptej se: „Má podle tebe šanci?“"
+          "Watteauův Mezzetin zpívá milostnou píseň.\nZa ním se socha otáčí zády.",
+          "Zeptej se jí: „Má šanci?“"
         ],
         "apres": [
           "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
@@ -431,6 +567,76 @@
         ],
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "pl": {
+        "titre": "Podziel się historią, nie tekstem.",
+        "avant": [
+          "Mezzetin Watteau śpiewa pieśń miłosną.\nZa nim posąg odwraca się plecami.",
+          "Zapytaj ją: „Ma szanse?”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Podijeli priču, ne foru.",
+        "avant": [
+          "Watteauov Mezzetin pjeva ljubavnu pjesmu.\nIza njega kip okreće leđa.",
+          "Pitaj je: „Ima li šanse?”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Papasakok istoriją, o ne frazę.",
+        "avant": [
+          "Vato Mezzetin dainuoja meilės dainą.\nUž jo statula atsuka nugarą.",
+          "Paklausk jos: „Ar jis turi šansų?”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Raconte une histoire, pas une phrase.",
+        "avant": [
+          "Le Mezzetin de Watteau chante une chanson d'amour.",
+          "Demande-lui : « A-t-il une chance ? »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Jaa tarina, älä fraasia.",
+        "avant": [
+          "Watteaun Mezzetin laulaa rakkauslaulun.",
+          "Kysy häneltä: ”Onko hänellä mahdollisuuksia?”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Сподели история, не фраза.",
+        "avant": [
+          "Мецетен на Вато пее любовна песен.\nЗад него статуя обръща гръб.",
+          "Попитай я: „Има ли шанс?”"
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "Dela en historia, inte en replik.",
+        "avant": [
+          "Watteaus Mezzetin sjunger en kärlekssång.",
+          "Fråga henne: ”Har han en chans?”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
         ]
       }
     },
@@ -493,10 +699,10 @@
         ]
       },
       "de": {
-        "titre": "Akzeptier ein Nein beim ersten Mal.",
+        "titre": "Respektiere ein Nein sofort.",
         "paragraphes": [
           "Kein Drängen, kein zweiter Versuch.",
-          "Genau das macht dich sicher zum Flirten."
+          "Genau das macht dich sicher\nzum Flirten."
         ]
       },
       "tr": {
@@ -507,17 +713,17 @@
         ]
       },
       "lv": {
-        "titre": "Cieni „nē” jau pirmajā reizē.",
+        "titre": "Respektē atteikumu uzreiz.",
         "paragraphes": [
-          "Bez uzstāšanās, bez otra mēģinājuma.",
-          "Tieši tas padara flirtu ar tevi drošu."
+          "Bez spiediena, bez otras reizes.",
+          "Tāpēc ar tevi ir droši flirtēt."
         ]
       },
       "cs": {
-        "titre": "Respektuj ne hned napoprvé.",
+        "titre": "Respektuj ne hned poprvé.",
         "paragraphes": [
-          "Žádné naléhání, žádný druhý pokus.",
-          "Právě díky tomu je s tebou bezpečné flirtovat."
+          "Žádný nátlak, žádný druhý pokus.",
+          "Díky tomu je s tebou bezpečné flirtovat."
         ]
       },
       "sk": {
@@ -532,6 +738,55 @@
         "paragraphes": [
           "Sin insistir, sin segundo intento.",
           "Eso te hace alguien seguro para coquetear."
+        ]
+      },
+      "pl": {
+        "titre": "Uszanuj „nie” od razu.",
+        "paragraphes": [
+          "Bez nacisku, bez drugiej próby.",
+          "Dzięki temu z tobą bezpiecznie flirtować."
+        ]
+      },
+      "hr": {
+        "titre": "Poštuj ne već prvi put.",
+        "paragraphes": [
+          "Bez navaljivanja, bez drugog pokušaja.",
+          "Zato je sigurno flertati s tobom."
+        ]
+      },
+      "lt": {
+        "titre": "Gerbk „ne“ iš pirmo karto.",
+        "paragraphes": [
+          "Jokio spaudimo, jokio antro bandymo.",
+          "Todėl su tavimi saugu flirtuoti."
+        ]
+      },
+      "fr": {
+        "titre": "Respecte un non dès le début.",
+        "paragraphes": [
+          "Pas d'insistance, pas de deuxième essai.",
+          "C'est ce qui rend ton flirt sûr."
+        ]
+      },
+      "fi": {
+        "titre": "Kunnioita kieltoa heti.",
+        "paragraphes": [
+          "Ei painostusta, ei toista yritystä.",
+          "Siksi kanssasi on turvallista flirttailla."
+        ]
+      },
+      "bg": {
+        "titre": "Уважи отказа още първия път.",
+        "paragraphes": [
+          "Без натиск, без втори опит.",
+          "Затова е безопасно да флиртуваш с теб."
+        ]
+      },
+      "sv": {
+        "titre": "Respektera ett nej direkt.",
+        "paragraphes": [
+          "Ingen press, inget andra försök.",
+          "Det är det som gör dig trygg att flirta med."
         ]
       }
     },
@@ -586,9 +841,9 @@
         ]
       },
       "de": {
-        "titre": "Zieh den Moment auf, nicht sie.",
+        "titre": "Neck den Moment, nicht sie.",
         "paragraphes": [
-          "Witzel über den langsamen Barista, nicht über ihr Outfit."
+          "Mach Witze über die langsame Barista,\nnicht über ihr Outfit."
         ]
       },
       "tr": {
@@ -598,15 +853,15 @@
         ]
       },
       "lv": {
-        "titre": "Joko par brīdi, ne par viņu.",
+        "titre": "Ķircini mirkli, nevis viņu.",
         "paragraphes": [
-          "Joko par lēno baristu, nevis par viņas apģērbu."
+          "Pajoko par lēno bariestu,\nnevis par viņas tērpu."
         ]
       },
       "cs": {
-        "titre": "Dělej si legraci z chvíle, ne z ní.",
+        "titre": "Škádli okamžik, ne ji.",
         "paragraphes": [
-          "Vtipkuj o pomalém baristovi, ne o jejím oblečení."
+          "Žertuj o pomalé baristce,\nne o jejím oblečení."
         ]
       },
       "sk": {
@@ -619,6 +874,48 @@
         "titre": "Bromea con el momento, no con ella.",
         "paragraphes": [
           "Bromea sobre el camarero lento, no sobre su ropa."
+        ]
+      },
+      "pl": {
+        "titre": "Żartuj z chwili, nie z niej.",
+        "paragraphes": [
+          "Żartuj z wolnej baristki,\nnie z jej stroju."
+        ]
+      },
+      "hr": {
+        "titre": "Zadirkuj trenutak, ne nju.",
+        "paragraphes": [
+          "Šali se na račun spore baristice,\nne njezine odjeće."
+        ]
+      },
+      "lt": {
+        "titre": "Pajuokauk apie akimirką, ne apie ją.",
+        "paragraphes": [
+          "Pajuokauk apie lėtą baristą,\nne apie jos aprangą."
+        ]
+      },
+      "fr": {
+        "titre": "Taquine l'instant, pas elle.",
+        "paragraphes": [
+          "Plaisante sur le barista lent,\npas sur sa tenue."
+        ]
+      },
+      "fi": {
+        "titre": "Kiusoittele hetkeä, älä häntä.",
+        "paragraphes": [
+          "Vitsaile hitaasta baristasta,\nei hänen vaatteistaan."
+        ]
+      },
+      "bg": {
+        "titre": "Закачай момента, не нея.",
+        "paragraphes": [
+          "Шегувай се с бавната бариста,\nне с тоалета ѝ."
+        ]
+      },
+      "sv": {
+        "titre": "Retas med stunden, inte med henne.",
+        "paragraphes": [
+          "Skoja om den långsamma baristan,\ninte om hennes kläder."
         ]
       }
     },
@@ -683,8 +980,8 @@
       "de": {
         "titre": "Die Regel hinter allem",
         "paragraphes": [
-          "Gutes Flirten lässt sie sich wohler fühlen, nicht weniger.",
-          "**Ein Junge spielt eine Show.**\n**Ein Mann hört zu.**"
+          "Gutes Flirten lässt sie sich wohler\nfühlen, nicht weniger.",
+          "**Ein Junge führt auf.**\n**Ein Mann ist aufmerksam.**"
         ]
       },
       "tr": {
@@ -697,15 +994,15 @@
       "lv": {
         "titre": "Noteikums aiz visa",
         "paragraphes": [
-          "Labs flirts liek viņai justies brīvāk, nevis otrādi.",
-          "**Puika izrādās.**\n**Vīrietis ir uzmanīgs.**"
+          "Labs flirts liek viņai justies\nērtāk, nevis mazāk.",
+          "**Zēns uzstājas.**\n**Vīrs pievērš uzmanību.**"
         ]
       },
       "cs": {
         "titre": "Pravidlo za tím vším",
         "paragraphes": [
-          "Dobrý flirt jí dodá klid, ne naopak.",
-          "**Kluk předvádí show.**\n**Chlap dává pozor.**"
+          "Dobrý flirt ji nechá cítit se\npohodlněji, ne méně.",
+          "**Kluk předvádí.**\n**Muž věnuje pozornost.**"
         ]
       },
       "sk": {
@@ -720,6 +1017,55 @@
         "paragraphes": [
           "Coquetear bien la hace sentir más cómoda, no menos.",
           "**Un niño actúa.**\n**Un hombre presta atención.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Dobry flirt sprawia, że czuje się\nswobodniej, nie mniej.",
+          "**Chłopiec się popisuje.**\n**Mężczyzna jest uważny.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Dobar flert ostavlja je ugodnije,\nne nelagodnije.",
+          "**Dječak se pokazuje.**\n**Muškarac obraća pažnju.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Geras flirtas palieka ją patogiau,\no ne nepatogiau.",
+          "**Berniukas vaidina.**\n**Vyras kreipia dėmesį.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Un bon flirt la laisse plus à l'aise,\npas moins.",
+          "**Un garçon fait son show.**\n**Un homme fait attention.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Hyvä flirtti jättää hänet mukavammaksi,\nei vaivaantuneemmaksi.",
+          "**Poika esiintyy.**\n**Mies kiinnittää huomiota.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Добрият флирт я оставя по-удобно,\nне по-неудобно.",
+          "**Момчето се изявява.**\n**Мъжът обръща внимание.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Bra flirtande lämnar henne mer\ntrygg, inte mindre.",
+          "**En pojke uppträder.**\n**En man är uppmärksam.**"
         ]
       }
     },
@@ -793,6 +1139,41 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

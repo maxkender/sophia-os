@@ -1,0 +1,828 @@
+{
+ "id": "df-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+  "vues": 2100000,
+  "publie_le": "2024-07-19",
+  "accroche": "Gaining weight? Here are some tips that will help you lose weight"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+ "titre": {
+  "en": "Gaining weight? Here are some tips",
+  "sr": "Dobijaš kilograme? Evo nekoliko saveta",
+  "hu": "Híztál? Íme néhány tipp",
+  "it": "Stai ingrassando? Ecco qualche consiglio",
+  "pt-BR": "Ganhando peso? Aqui vão umas dicas",
+  "ro": "Te-ai îngrășat? Iată câteva sfaturi",
+  "el": "Παίρνεις κιλά; Μερικές συμβουλές"
+ },
+ "legendes": {
+  "en": "#lossfat #weightloss #fitness #tiktok #foryoupage #fypage",
+  "sr": "#mršavljenje #gubitakkilograma #fitnes #tiktok #foryoupage #fypage",
+  "hu": "#fogyás #fogyókúra #fitness #tiktok #foryoupage #fypage",
+  "it": "#dimagrire #perderepeso #fitness #tiktok #perte #foryoupage",
+  "pt-BR": "#emagrecer #perderpeso #fitness #tiktok #foryoupage #fypage",
+  "ro": "#slabire #pierdereingreutate #fitness #tiktok #foryoupage #fypage",
+  "el": "#αδυνάτισμα #απώλειαβάρους #γυμναστική #tiktok #foryoupage #fypage"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": null
+ },
+ "images": {
+  "images/source/7393411943899417862/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 1
+  },
+  "images/source/7393411943899417862/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 2
+  },
+  "images/source/7393411943899417862/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 3
+  },
+  "images/source/7393411943899417862/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 4
+  },
+  "images/source/7393411943899417862/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 5
+  },
+  "images/source/7393411943899417862/9.jpg": {
+   "source": "sa slide 9",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 9
+  },
+  "images/source/7393411943899417862/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 6
+  },
+  "images/source/7393411943899417862/7.jpg": {
+   "source": "sa slide 7",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 7
+  },
+  "images/source/7393411943899417862/8.jpg": {
+   "source": "sa slide 8",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7393411943899417862",
+   "slide": 8
+  }
+ },
+ "notes": "Son « Gaining weight? » (@fit.zone86, 2,1 M vues, 2,4 % d’enregistrements, 19/07/2024), son 2e compte modèle. Ses 9 slides carrées au pixel près, son texte retiré sans IA (FSR) et réécrit dans chaque langue au plus près de ses polices (PT Sans Narrow, Jost pour sa Futura, Caveat Brush pour son « stay positive »), aux tailles et places mesurées sur les siennes. Un conseil ajouté au milieu (6e slide, la slide Calyra) : « Track your carbs for a week. I use the Calyra app. », sur son fond nu (sa dernière slide vidée de son texte) avec la vraie carte calories et macros de l’appli, libellés traduits. Perte de poids en conseils simples, sans promesse ni chiffre de kilos. 7 langues traduites à la main (11/12).",
+ "slides": [
+  {
+   "image": "images/source/7393411943899417862/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      88,
+      140,
+      910,
+      180
+     ],
+     [
+      560,
+      425,
+      410,
+      205
+     ]
+    ],
+    "seuil": 205,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       60,
+       154,
+       960,
+       160
+      ],
+      "police": "etroit_gras",
+      "taille": 150,
+      "couleur": "#522804",
+      "texte": {
+       "en": "Gaining weight?",
+       "sr": "Dobijaš kilograme?",
+       "hu": "Híztál?",
+       "it": "Stai ingrassando?",
+       "pt-BR": "Ganhando peso?",
+       "ro": "Te-ai îngrășat?",
+       "el": "Παίρνεις κιλά;"
+      },
+      "ombre": [
+       10,
+       10,
+       "#B58E8C"
+      ]
+     },
+     {
+      "zone": [
+       555,
+       440,
+       410,
+       200
+      ],
+      "police": "etroit",
+      "taille": 56,
+      "couleur": "#5A2D0C",
+      "texte": {
+       "en": "Here are some tips that will help you lose weight >>>",
+       "sr": "Evo nekoliko saveta koji će ti pomoći da smršaš >>>",
+       "hu": "Íme néhány tipp, ami segít fogyni >>>",
+       "it": "Ecco qualche consiglio per aiutarti a dimagrire >>>",
+       "pt-BR": "Aqui vão umas dicas que vão te ajudar a emagrecer >>>",
+       "ro": "Iată câteva sfaturi care te ajută să slăbești >>>",
+       "el": "Μερικές συμβουλές που θα σε βοηθήσουν να χάσεις βάρος >>>"
+      },
+      "pas": 1.1
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/1.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      150,
+      45,
+      780,
+      290
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       190,
+       56,
+       700,
+       340
+      ],
+      "police": "jost",
+      "taille": 79,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Drink water 30 minutes before your meals",
+       "sr": "Popij vodu 30 minuta pre obroka",
+       "hu": "Igyál vizet 30 perccel étkezés előtt",
+       "it": "Bevi acqua 30 minuti prima dei pasti",
+       "pt-BR": "Beba água 30 minutos antes das refeições",
+       "ro": "Bea apă cu 30 de minute înainte de masă",
+       "el": "Πιες νερό 30 λεπτά πριν από τα γεύματα"
+      },
+      "pas": 1.31,
+      "largeur_max": 760
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/2.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      300,
+      150,
+      480,
+      100
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       190,
+       158,
+       700,
+       190
+      ],
+      "police": "jost",
+      "taille": 82,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Eat slowly",
+       "sr": "Jedi polako",
+       "hu": "Egyél lassan",
+       "it": "Mangia lentamente",
+       "pt-BR": "Coma devagar",
+       "ro": "Mănâncă încet",
+       "el": "Τρώγε αργά"
+      },
+      "pas": 1.3,
+      "largeur_max": 760
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/3.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      300,
+      90,
+      480,
+      200
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       270,
+       99,
+       540,
+       320
+      ],
+      "police": "jost",
+      "taille": 81,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Walk 30 minutes daily",
+       "sr": "Šetaj 30 minuta dnevno",
+       "hu": "Sétálj napi 30 percet",
+       "it": "Cammina 30 minuti al giorno",
+       "pt-BR": "Caminhe 30 minutos por dia",
+       "ro": "Mergi pe jos 30 de minute zilnic",
+       "el": "Περπάτα 30 λεπτά κάθε μέρα"
+      },
+      "pas": 1.27,
+      "largeur_max": 760
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/4.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      330,
+      110,
+      440,
+      200
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       310,
+       119,
+       460,
+       290
+      ],
+      "police": "jost",
+      "taille": 78,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Eliminate sugar drinks",
+       "sr": "Izbaci zaslađena pića",
+       "hu": "Hagyd el a cukros italokat",
+       "it": "Elimina le bevande zuccherate",
+       "pt-BR": "Corta as bebidas com açúcar",
+       "ro": "Renunță la băuturile cu zahăr",
+       "el": "Κόψε τα ζαχαρούχα ποτά"
+      },
+      "pas": 1.32,
+      "largeur_max": 760
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/5.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/9.jpg",
+   "effacer": {
+    "zones": [
+     [
+      30,
+      395,
+      1020,
+      240
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6,
+    "vide": true
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       190,
+       100,
+       700,
+       200
+      ],
+      "police": "jost",
+      "taille": 79,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Track your carbs for a week",
+       "sr": "Prati ugljene hidrate nedelju dana",
+       "hu": "Kövesd egy hétig a szénhidrátot",
+       "it": "Traccia i carboidrati per una settimana",
+       "pt-BR": "Registre seus carboidratos por uma semana",
+       "ro": "Notează-ți carbohidrații o săptămână",
+       "el": "Κατέγραψε τους υδατάνθρακές σου μια εβδομάδα"
+      },
+      "pas": 1.31
+     },
+     {
+      "zone": [
+       150,
+       320,
+       780,
+       60
+      ],
+      "police": "jost",
+      "taille": 46,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "I use the Calyra app.",
+       "sr": "Ja koristim aplikaciju Calyra.",
+       "hu": "Én a Calyra alkalmazást használom.",
+       "it": "Io uso l’app Calyra.",
+       "pt-BR": "Eu uso o app Calyra.",
+       "ro": "Eu folosesc aplicația Calyra.",
+       "el": "Χρησιμοποιώ την εφαρμογή Calyra."
+      }
+     }
+    ]
+   },
+   "calyra": {
+    "x": 240,
+    "y": 470,
+    "largeur": 600,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7393411943899417862/9-vide.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      330,
+      95,
+      420,
+      180
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       330,
+       100,
+       420,
+       300
+      ],
+      "police": "jost",
+      "taille": 89,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Do some cardio",
+       "sr": "Radi malo kardija",
+       "hu": "Kardiózz egy kicsit",
+       "it": "Fai un po’ di cardio",
+       "pt-BR": "Faça um pouco de cardio",
+       "ro": "Fă puțin cardio",
+       "el": "Κάνε λίγη αερόβια άσκηση"
+      },
+      "pas": 1.04,
+      "largeur_max": 760
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/6.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/7.jpg",
+   "effacer": {
+    "zones": [
+     [
+      370,
+      68,
+      360,
+      205
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       355,
+       76,
+       370,
+       320
+      ],
+      "police": "jost",
+      "taille": 92,
+      "couleur": "#67510F",
+      "texte": {
+       "en": "Skip fast food",
+       "sr": "Preskoči brzu hranu",
+       "hu": "Hagyd ki a gyorskaját",
+       "it": "Evita il fast food",
+       "pt-BR": "Evite fast food",
+       "ro": "Renunță la fast-food",
+       "el": "Απόφυγε το fast food"
+      },
+      "pas": 1.29,
+      "largeur_max": 760
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/7.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/8.jpg",
+   "effacer": {
+    "zones": [
+     [
+      380,
+      118,
+      350,
+      155
+     ],
+     [
+      94,
+      596,
+      192,
+      50
+     ],
+     [
+      344,
+      596,
+      232,
+      50
+     ],
+     [
+      584,
+      596,
+      237,
+      50
+     ],
+     [
+      824,
+      596,
+      202,
+      50
+     ],
+     [
+      89,
+      927,
+      217,
+      50
+     ],
+     [
+      324,
+      927,
+      227,
+      50
+     ],
+     [
+      574,
+      927,
+      222,
+      50
+     ],
+     [
+      794,
+      927,
+      252,
+      50
+     ]
+    ],
+    "seuil": 175,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       365,
+       126,
+       350,
+       262
+      ],
+      "police": "jost",
+      "taille": 68,
+      "couleur": "#5A3A10",
+      "texte": {
+       "en": "Eat healthy food",
+       "sr": "Jedi zdravu hranu",
+       "hu": "Egyél egészségesen",
+       "it": "Mangia cibo sano",
+       "pt-BR": "Coma comida saudável",
+       "ro": "Mănâncă sănătos",
+       "el": "Τρώγε υγιεινά"
+      },
+      "pas": 1.27,
+      "largeur_max": 640
+     },
+     {
+      "zone": [
+       100,
+       603,
+       180,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Eggs",
+       "sr": "Jaja",
+       "hu": "Tojás",
+       "it": "Uova",
+       "pt-BR": "Ovos",
+       "ro": "Ouă",
+       "el": "Αυγά"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       350,
+       603,
+       220,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Greek Yoghurt",
+       "sr": "Grčki jogurt",
+       "hu": "Görög joghurt",
+       "it": "Yogurt greco",
+       "pt-BR": "Iogurte grego",
+       "ro": "Iaurt grecesc",
+       "el": "Γιαούρτι"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       590,
+       603,
+       225,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Oatmeal",
+       "sr": "Ovsena kaša",
+       "hu": "Zabkása",
+       "it": "Porridge",
+       "pt-BR": "Mingau de aveia",
+       "ro": "Terci de ovăz",
+       "el": "Χυλός βρώμης"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       830,
+       603,
+       190,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Coffee",
+       "sr": "Kafa",
+       "hu": "Kávé",
+       "it": "Caffè",
+       "pt-BR": "Café",
+       "ro": "Cafea",
+       "el": "Καφές"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       95,
+       934,
+       205,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Green Tea",
+       "sr": "Zeleni čaj",
+       "hu": "Zöld tea",
+       "it": "Tè verde",
+       "pt-BR": "Chá verde",
+       "ro": "Ceai verde",
+       "el": "Πράσινο τσάι"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       330,
+       934,
+       215,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Fruits",
+       "sr": "Voće",
+       "hu": "Gyümölcs",
+       "it": "Frutta",
+       "pt-BR": "Frutas",
+       "ro": "Fructe",
+       "el": "Φρούτα"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       580,
+       934,
+       210,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Nuts",
+       "sr": "Orašasti plodovi",
+       "hu": "Diófélék",
+       "it": "Frutta secca",
+       "pt-BR": "Castanhas",
+       "ro": "Nuci",
+       "el": "Ξηροί καρποί"
+      },
+      "align": "center"
+     },
+     {
+      "zone": [
+       800,
+       934,
+       240,
+       44
+      ],
+      "police": "jost",
+      "taille": 33,
+      "couleur": "#4A4A4A",
+      "texte": {
+       "en": "Cottage Cheese",
+       "sr": "Sitni sir",
+       "hu": "Túró",
+       "it": "Fiocchi di latte",
+       "pt-BR": "Queijo cottage",
+       "ro": "Brânză cottage",
+       "el": "Κότατζ"
+      },
+      "align": "center"
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/8.jpg"
+  },
+  {
+   "image": "images/source/7393411943899417862/9.jpg",
+   "effacer": {
+    "zones": [
+     [
+      30,
+      395,
+      1020,
+      240
+     ]
+    ],
+    "seuil": 170,
+    "dilate": 6
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       40,
+       420,
+       1000,
+       220
+      ],
+      "police": "pinceau",
+      "taille": 170,
+      "couleur": "#2B2222",
+      "texte": {
+       "en": "stay positive",
+       "sr": "ostani pozitivna",
+       "hu": "maradj pozitív",
+       "it": "resta positiva",
+       "pt-BR": "pensamento positivo",
+       "ro": "rămâi pozitivă",
+       "el": "μείνε θετική"
+      },
+      "vertical": "centre"
+     }
+    ]
+   },
+   "fond": "images/fond/7393411943899417862/9.jpg"
+  }
+ ]
+}

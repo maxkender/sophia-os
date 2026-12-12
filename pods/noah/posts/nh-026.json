@@ -1,0 +1,548 @@
+{
+ "id": "nh-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+  "vues": 13800,
+  "publie_le": "2026-11-21",
+  "accroche": "5 sneaky things that are quietly making you lazy (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 sneaky things that are quietly making you lazy (neuroscience backed)",
+  "hu": "5 alattomos dolog, ami csendben ellustít (az idegtudomány szerint)",
+  "sr": "5 podmuklih stvari koje te tiho čine lenjim (potvrđeno neuronaukom)",
+  "it": "5 cose subdole che ti stanno rendendo pigro (lo dicono le neuroscienze)",
+  "ro": "5 lucruri perfide care te fac leneș pe nesimțite (susținut de neuroștiință)",
+  "pt-BR": "5 coisas traiçoeiras que estão te deixando preguiçoso (com base na neurociência)",
+  "tr": "seni sessizce tembelleştiren 5 sinsi şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "small changes, more energy. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "apró változások, több energia. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "male promene, više energije. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "piccoli cambi, più energia. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "schimbări mici, mai multă energie. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "pequenas mudanças, mais energia. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "küçük değişiklikler, daha çok enerji. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7659972282496486157"
+ },
+ "images": {
+  "images/source/7710706021097835807/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+   "slide": 1
+  },
+  "images/source/7710706021097835807/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+   "slide": 2
+  },
+  "images/source/7710706021097835807/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+   "slide": 3
+  },
+  "images/source/7710706021097835807/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+   "slide": 4
+  },
+  "images/source/7710706021097835807/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+   "slide": 5
+  },
+  "images/source/7710706021097835807/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7710706021097835807",
+   "slide": 6
+  },
+  "images/banque/homme-main-joue.jpg": {
+   "source": "banque",
+   "banque": "337309a2-94eb-40f0-870a-767665489711"
+  },
+  "images/banque/homme-cafe-contrejour.jpg": {
+   "source": "banque",
+   "banque": "90fb2acb-110e-4f81-a5c2-2649f706583f"
+  },
+  "images/banque/homme-chemise-ordi.jpg": {
+   "source": "banque",
+   "banque": "8a618451-4e80-4738-8bcc-753949441e7a"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 sneaky things that are quietly making you lazy » (13,8 k vues, 21/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 3 et 6) remplacées par des photos d'hommes de la banque (337309a2, 90fb2acb, 8a618451) ; le bureau vide (slide 2) et l'ordinateur sur le lit (slide 4) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7710706021097835807/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      524
+     ],
+     "src": "images/banque/homme-main-joue.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      962,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 sneaky things that are\nquietly _making you lazy_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 alattomos dolog, ami _csendben ellustít_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 podmuklih stvari koje te _tiho čine lenjim_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose subdole che ti stanno _rendendo pigro_",
+    "p": "(lo dicono le neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri perfide care _te fac leneș_ pe nesimțite",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas traiçoeiras que estão _te deixando preguiçoso_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "seni _sessizce tembelleştiren_ 5 sinsi şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7710706021097835807/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      500,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "1. _sitting all day_",
+    "s": "desk, car, couch, bed. your body slows down and _your brain follows_",
+    "c": "stand up and walk every hour"
+   },
+   "hu": {
+    "t": "1. _egész nap ülsz_",
+    "s": "íróasztal, autó, kanapé, ágy. a tested lelassul, és _az agyad követi_",
+    "c": "óránként állj fel és sétálj"
+   },
+   "sr": {
+    "t": "1. _sediš ceo dan_",
+    "s": "sto, auto, kauč, krevet. telo usporava, a _mozak ga prati_",
+    "c": "ustani i prošetaj svaki sat"
+   },
+   "it": {
+    "t": "1. _stare seduto tutto il giorno_",
+    "s": "scrivania, macchina, divano, letto. il corpo rallenta e _il cervello lo segue_",
+    "c": "alzati e cammina ogni ora"
+   },
+   "ro": {
+    "t": "1. _stai jos toată ziua_",
+    "s": "birou, mașină, canapea, pat. corpul încetinește și _creierul îl urmează_",
+    "c": "ridică-te și mergi în fiecare oră"
+   },
+   "pt-BR": {
+    "t": "1. _ficar sentado o dia todo_",
+    "s": "mesa, carro, sofá, cama. seu corpo desacelera e _seu cérebro vai junto_",
+    "c": "levante e ande a cada hora"
+   },
+   "tr": {
+    "t": "1. _bütün gün oturmak_",
+    "s": "masa, araba, koltuk, yatak. vücudun yavaşlar ve _beynin de onu izler_",
+    "c": "her saat kalk ve yürü"
+   }
+  },
+  {
+   "image": "images/source/7710706021097835807/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      488,
+      560,
+      422
+     ],
+     "src": "images/banque/homme-cafe-contrejour.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      626,
+      488,
+      410,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _sugar for breakfast_",
+    "s": "cereal, pastries, a sweet coffee. you spike, then crash _by 11am_",
+    "c": "eat protein first"
+   },
+   "hu": {
+    "t": "2. _cukor reggelire_",
+    "s": "gabonapehely, péksütemény, egy édes kávé. megugrasz, aztán _11-re összeomlasz_",
+    "c": "először fehérjét egyél"
+   },
+   "sr": {
+    "t": "2. _šećer za doručak_",
+    "s": "pahuljice, peciva, slatka kafa. skočiš, pa _padneš do 11_",
+    "c": "prvo jedi proteine"
+   },
+   "it": {
+    "t": "2. _zuccheri a colazione_",
+    "s": "cereali, brioche, un caffè dolce. hai un picco, poi _crolli entro le 11_",
+    "c": "mangia prima le proteine"
+   },
+   "ro": {
+    "t": "2. _zahăr la micul dejun_",
+    "s": "cereale, patiserie, o cafea dulce. urci brusc, apoi _cazi până la 11_",
+    "c": "mănâncă întâi proteine"
+   },
+   "pt-BR": {
+    "t": "2. _açúcar no café da manhã_",
+    "s": "cereal, doces, um café adoçado. você dá um pico e _desaba até as 11h_",
+    "c": "coma proteína primeiro"
+   },
+   "tr": {
+    "t": "2. _kahvaltıda şeker_",
+    "s": "mısır gevreği, hamur işi, şekerli bir kahve. önce yükselirsin, sonra _11'de çökersin_",
+    "c": "önce protein ye"
+   }
+  },
+  {
+   "image": "images/source/7710706021097835807/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      520,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. _working from bed_",
+    "s": "laptop in bed, phone in bed, dinner in bed. your brain stops knowing when it's time to _switch on_",
+    "c": "work at a desk, even a tiny one"
+   },
+   "hu": {
+    "t": "3. _ágyból dolgozol_",
+    "s": "laptop az ágyban, telefon az ágyban, vacsora az ágyban. az agyad nem tudja, mikor kell _bekapcsolnia_",
+    "c": "dolgozz asztalnál, akár egy aprónál is"
+   },
+   "sr": {
+    "t": "3. _radiš iz kreveta_",
+    "s": "laptop u krevetu, telefon u krevetu, večera u krevetu. mozak više ne zna kad treba da se _uključi_",
+    "c": "radi za stolom, makar i malim"
+   },
+   "it": {
+    "t": "3. _lavorare a letto_",
+    "s": "portatile a letto, telefono a letto, cena a letto. il cervello non sa più quando deve _accendersi_",
+    "c": "lavora a una scrivania, anche piccolissima"
+   },
+   "ro": {
+    "t": "3. _lucrezi din pat_",
+    "s": "laptop în pat, telefon în pat, cină în pat. creierul nu mai știe când trebuie _să pornească_",
+    "c": "lucrează la un birou, chiar și unul mic"
+   },
+   "pt-BR": {
+    "t": "3. _trabalhar na cama_",
+    "s": "notebook na cama, celular na cama, jantar na cama. seu cérebro não sabe mais quando é hora de _ligar_",
+    "c": "trabalhe numa mesa, mesmo que bem pequena"
+   },
+   "tr": {
+    "t": "3. _yataktan çalışmak_",
+    "s": "yatakta laptop, yatakta telefon, yatakta yemek. beynin ne zaman _çalışmaya geçeceğini_ bilemez",
+    "c": "bir masada çalış, minicik bile olsa"
+   }
+  },
+  {
+   "image": "images/source/7710706021097835807/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _scrolling_ all evening",
+    "s": "4 hours of 15 second rewards frying your brain. after that, anything that takes effort feels _way too hard_",
+    "c": "i swapped the last hour of scrolling for one short lesson on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and the evening _feels longer_"
+   },
+   "hu": {
+    "t": "4. egész este _görgetsz_",
+    "s": "4 óra 15 másodperces jutalom, ami kisüti az agyad. utána minden, ami erőfeszítés, _túl nehéznek_ tűnik",
+    "c": "a görgetés utolsó óráját lecseréltem egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és az este _hosszabbnak tűnik_"
+   },
+   "sr": {
+    "t": "4. _skroluješ_ celo veče",
+    "s": "4 sata nagrada od 15 sekundi koje prže mozak. posle toga sve što traži trud deluje _preteško_",
+    "c": "poslednji sat skrolovanja zamenio sam kratkom lekcijom u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i veče _deluje duže_"
+   },
+   "it": {
+    "t": "4. _scrollare_ tutta la sera",
+    "s": "4 ore di ricompense da 15 secondi che ti friggono il cervello. dopo, tutto ciò che richiede fatica sembra _troppo difficile_",
+    "c": "ho sostituito l'ultima ora di scroll con una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e la serata _sembra più lunga_"
+   },
+   "ro": {
+    "t": "4. _dai scroll_ toată seara",
+    "s": "4 ore de recompense de 15 secunde care îți prăjesc creierul. după asta, orice cere efort pare _mult prea greu_",
+    "c": "am înlocuit ultima oră de scroll cu o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și seara _pare mai lungă_"
+   },
+   "pt-BR": {
+    "t": "4. _rolar a tela_ a noite toda",
+    "s": "4 horas de recompensas de 15 segundos fritando seu cérebro. depois disso, tudo que exige esforço parece _difícil demais_",
+    "c": "troquei a última hora de rolagem por uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e a noite _parece mais longa_"
+   },
+   "tr": {
+    "t": "4. bütün akşam _kaydırmak_",
+    "s": "beynini kızartan 15 saniyelik ödüllerle 4 saat. sonra çaba isteyen her şey _fazla zor_ gelir",
+    "c": "kaydırmanın son saatini Sophia uygulamasında kısa bir dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve akşam _daha uzun geliyor_"
+   }
+  },
+  {
+   "image": "images/source/7710706021097835807/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      512
+     ],
+     "src": "images/banque/homme-chemise-ordi.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. _dark rooms_ all day",
+    "s": "curtains shut, lights off, a screen glowing. your brain thinks _it's still night_",
+    "c": "open the curtains as soon as you wake up"
+   },
+   "hu": {
+    "t": "5. egész nap _sötét szobában_",
+    "s": "behúzott függöny, lekapcsolt lámpa, egy világító képernyő. az agyad azt hiszi, _még éjszaka van_",
+    "c": "ébredés után azonnal húzd el a függönyt"
+   },
+   "sr": {
+    "t": "5. ceo dan _u mračnoj sobi_",
+    "s": "navučene zavese, ugašeno svetlo, ekran koji svetli. mozak misli da je _još uvek noć_",
+    "c": "razgrni zavese čim se probudiš"
+   },
+   "it": {
+    "t": "5. _stanze buie_ tutto il giorno",
+    "s": "tende chiuse, luci spente, uno schermo acceso. il cervello pensa che _sia ancora notte_",
+    "c": "apri le tende appena ti svegli"
+   },
+   "ro": {
+    "t": "5. _camere întunecate_ toată ziua",
+    "s": "draperii trase, lumini stinse, un ecran aprins. creierul crede că _e încă noapte_",
+    "c": "trage draperiile imediat ce te trezești"
+   },
+   "pt-BR": {
+    "t": "5. _quarto escuro_ o dia todo",
+    "s": "cortinas fechadas, luz apagada, uma tela brilhando. seu cérebro acha que _ainda é noite_",
+    "c": "abra as cortinas assim que acordar"
+   },
+   "tr": {
+    "t": "5. bütün gün _karanlık odalar_",
+    "s": "perdeler kapalı, ışıklar sönük, bir ekran parlıyor. beynin _hâlâ gece_ sanır",
+    "c": "uyanır uyanmaz perdeleri aç"
+   }
+  }
+ ]
+}

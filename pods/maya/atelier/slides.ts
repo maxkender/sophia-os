@@ -40,7 +40,13 @@ export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 export type Slide = {
-  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir";
+  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir" | "exercice";
+  /** Format « jour » (leg day, back day) : la couverture en puces sur une salle sombre. */
+  jour?: boolean;
+  /** Format « jour » : la photo de salle sombre en fond (exercice, slide Calyra sombre). */
+  fond?: string;
+  /** Format « jour » : le rendu de l'exercice dans sa carte blanche. */
+  exo?: string;
   /** Format collage : 4 photos en 2 × 2 (couverture, collage, ou slide Calyra dont une tuile porte la carte). */
   photos?: string[];
   /** Slide Calyra en collage : la tuile (0 à 3) qui porte le repas et la carte de l'appli. */
@@ -58,7 +64,8 @@ export type Slide = {
   items?: ({ image: string } | { eviter: true })[];
   [langue: string]: unknown;
 };
-export type TexteCouverture = { texte: string };
+export type TexteCouverture = { texte: string; sous?: string };
+export type TexteExercice = { nom: string; muscle: string; series: string };
 export type TexteMuscles = { titre: string[]; sous_titre: string; muscles: { nom: string; role: string }[]; pied: string };
 export type TexteGrille = { titre: string; sous_titre: string; cartes: { nom: string; detail: string }[]; pied: string };
 export type TexteCalyra = { titre: string[]; texte: string; carte: { calories: string; proteines: string; lipides: string; glucides: string } };
@@ -67,7 +74,7 @@ export type Source = { source: string; modele?: string; prompt?: string; id?: st
 
 export type Post = {
   id: string;
-  format: "programme" | "liste" | "collage";
+  format: "programme" | "liste" | "collage" | "jour";
   source?: { url: string; vues: number; publie_le?: string; accroche: string };
   titre: Record<string, string>;
   legendes: Record<string, string>;
@@ -93,6 +100,8 @@ export function languesCompletes(post: Post): string[] {
 export const estSlideApp = (s: Slide) => s.type === "calyra";
 export const photosSlide = (s: Slide): string[] => [
   ...(s.image ? [s.image] : []),
+  ...(s.fond ? [s.fond] : []),
+  ...(s.exo ? [s.exo] : []),
   ...(s.photos ?? []),
   ...(s.cartes ?? []).map((c) => c.image),
   ...(s.items ?? []).flatMap((i) => ("image" in i ? [i.image] : [])),
@@ -271,6 +280,32 @@ async function poser(ctx: Ctx, chemin: string, b: { x: number; y: number; l: num
   if (multiplier) ctx.globalCompositeOperation = "multiply";
   ctx.drawImage(img, b.x + (b.l - l) / 2, b.y + (b.h - h) / 2, l, h);
   ctx.restore();
+}
+
+// --- Le format « jour » : salle sombre, puces pêche, carte blanche. -----------
+
+const PECHE = "#F2C9B8";
+async function fondSombre(ctx: Ctx, chemin: string, ombre: number) {
+  const img = await image(chemin);
+  const k = Math.max(L / img.width, H / img.height);
+  ctx.drawImage(img, (L - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k);
+  ctx.fillStyle = `rgba(0,0,0,${ombre})`;
+  ctx.fillRect(0, 0, L, H);
+}
+/** Sa puce pêche (Cormorant) : centrée sur x, ou son bord gauche en x. */
+function puce(ctx: Ctx, t: string, x: number, y: number, taille: number, maxL: number, ou: string, quoi: string, centre: boolean): Boite {
+  police(ctx, POLICE.texteGras, taille);
+  const w = ctx.measureText(t).width;
+  const l = w + taille * 1.1;
+  if (l > maxL) throw new Error(`${ou} : ${quoi} « ${t} » est trop long pour sa puce : raccourcis`);
+  const h = taille * 1.75;
+  const x0 = centre ? x - l / 2 : x;
+  rectArrondi(ctx, x0, y, l, h, 22);
+  ctx.fillStyle = PECHE;
+  ctx.fill();
+  ctx.fillStyle = BRUN;
+  ctx.fillText(t, x0 + taille * 0.55, y + h * 0.68);
+  return { x: x0 + taille * 0.55, y: y + h * 0.2, l: w, h: h * 0.6, quoi: `${quoi} « ${t.slice(0, 30)} »` };
 }
 
 // --- Les pièces de ses slides. ----------------------------------------------
@@ -452,6 +487,32 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const img = await image(s.image);
     const k = Math.max(L / img.width, H / img.height);
     ctx.drawImage(img, (L - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k);
+    if (s.jour) {
+      // Format « jour » : la salle sombre, une puce pêche pour le titre, une plus petite dessous, une flèche.
+      ctx.fillStyle = "rgba(0,0,0,0.30)";
+      ctx.fillRect(0, 0, L, H);
+      if (!c.sous) throw new Error(`${ou} : la sous-puce de la couverture (jour)`);
+      const ty = s.texte_y ?? 900;
+      textes.push(puce(ctx, c.texte, 70, ty, 88, 940, ou, "le titre", false));
+      textes.push(puce(ctx, c.sous, 70, ty + 190, 54, 940, ou, "la sous-puce", false));
+      ctx.save();
+      ctx.strokeStyle = PECHE;
+      ctx.lineWidth = 7;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(110, ty + 470);
+      ctx.bezierCurveTo(190, ty + 590, 380, ty + 590, 500, ty + 470);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(500, ty + 470);
+      ctx.lineTo(446, ty + 482);
+      ctx.moveTo(500, ty + 470);
+      ctx.lineTo(486, ty + 530);
+      ctx.stroke();
+      ctx.restore();
+      for (const b of textes) if (b.x < 16 || b.x + b.l > L - 16) throw new Error(`${ou} : ${b.quoi} sort de la slide : raccourcis`);
+      return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
+    }
     // Le texte natif de TikTok : blanc, centré, une ombre légère.
     const st: Style = { normal: POLICE.tiktok, taille: 50, couleur: "#FFFFFF" };
     const ls = couper(ctx, st, c.texte, 820);
@@ -527,6 +588,22 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.shadowBlur = 10;
       textes.push(...ecrire(ctx, leg, ls, tx + L / 4, carte.y - 30 - (ls.length - 1) * 42, 42, "centre", "la légende de la carte"));
       ctx.restore();
+    } else if (s.fond) {
+      // Format « jour » : la même slide sur la salle sombre, le texte dans une carte pêche.
+      await fondSombre(ctx, s.fond, 0.5);
+      textes.push(puce(ctx, c.titre.join(" "), L / 2, 300, 72, 940, ou, "le titre", true));
+      const st: Style = { normal: POLICE.texte, gras: POLICE.texteGras, taille: 50, couleur: BRUN };
+      const ls = couper(ctx, st, c.texte, 800);
+      if (ls.length > 7) throw new Error(`${ou} : le paragraphe fait ${ls.length} lignes (7 au plus) : raccourcis`);
+      const cy = 520, ch = ls.length * 62 + 100;
+      rectArrondi(ctx, 70, cy, 940, ch, 36);
+      ctx.fillStyle = PECHE;
+      ctx.fill();
+      textes.push(...ecrire(ctx, st, ls, 120, cy + 82, 62, "gauche", "le paragraphe"));
+      const yCarte = cy + ch + 90;
+      images.push(await carteCalyra(ctx, c.carte, 60, yCarte, 1.1, -3));
+      await poser(ctx, "images/photos/bol-yaourt.png", { x: 570, y: yCarte - 40, l: 450, h: 450 });
+      images.push({ x: 610, y: yCarte, l: 370, h: 370, quoi: "le bol" });
     } else {
     if (s.marque) {
       police(ctx, POLICE.titre, 560, -0.03);
@@ -629,6 +706,24 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       textes.push(...bn);
       etincelle(ctx, gauche ? tx + 9 : tx - 9, yb + 102 - noteSt.taille * 0.3, 9);
     }
+  } else if (s.type === "exercice") {
+    const c = contenu<TexteExercice>(s, langue);
+    if (!c?.nom || !c.muscle || !c.series) throw new Error(`${ou} : le nom, le muscle et les séries de l'exercice`);
+    if (!s.fond || !s.exo) throw new Error(`${ou} : le fond et le rendu de l'exercice`);
+    await fondSombre(ctx, s.fond, 0.45);
+    textes.push(puce(ctx, c.nom, L / 2, 280, 76, 940, ou, "le nom", true));
+    const cx0 = 70, cw = 940, cy = 500, ch = Math.round(cw * 0.75);
+    ctx.save();
+    ctx.shadowColor = "rgba(0,0,0,0.35)";
+    ctx.shadowBlur = 30;
+    rectArrondi(ctx, cx0, cy, cw, ch, 36);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fill();
+    ctx.restore();
+    await poser(ctx, s.exo, { x: cx0 + 20, y: cy + 20, l: cw - 40, h: ch - 40 });
+    images.push({ x: cx0, y: cy, l: cw, h: ch, quoi: "la carte de l'exercice" });
+    textes.push(puce(ctx, c.muscle, L / 2, cy + ch + 70, 54, 940, ou, "le muscle", true));
+    textes.push(puce(ctx, c.series, L / 2, cy + ch + 250, 56, 940, ou, "les séries", true));
   } else {
     throw new Error(`${ou} : type de slide inconnu (${s.type})`);
   }

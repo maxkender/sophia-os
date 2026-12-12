@@ -1,0 +1,1663 @@
+{
+ "id": "mx-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+  "vues": 116900,
+  "publie_le": "2026-10-22",
+  "accroche": "HOW TO LOOK BETTER IN PHOTOS (Most men get one thing wrong)"
+ },
+ "papier": "images/source/7699543671749840150/papier.jpg",
+ "titre": {
+  "en": "How to look better in photos",
+  "hu": "Így nézel ki jobban a fotókon",
+  "sr": "Kako da bolje izgledaš na fotografijama",
+  "it": "Come venire meglio in foto",
+  "pt-BR": "Como ficar melhor nas fotos",
+  "tr": "Fotoğraflarda daha iyi görünmek",
+  "de": "So siehst du auf Fotos besser aus"
+ },
+ "legendes": {
+  "en": "Most men get one thing wrong 📸 #photos #glowup #mensstyle #selfimprovement #confidence",
+  "hu": "A legtöbb férfi egy dolgot elront 📸 #fotok #glowup #ferfistilus #onfejlesztes #magabiztossag",
+  "sr": "Većina muškaraca greši u jednoj stvari 📸 #fotografije #glowup #muskistil #samorazvoj #samopouzdanje",
+  "it": "Quasi tutti sbagliano una cosa 📸 #foto #glowup #stileuomo #crescitapersonale #sicurezza",
+  "pt-BR": "A maioria dos homens erra uma coisa 📸 #fotos #glowup #estilomasculino #autocuidado #confianca",
+  "tr": "Çoğu erkek bir şeyi yanlış yapıyor 📸 #fotoğraf #glowup #erkekstili #kişiselgelişim #özgüven",
+  "de": "Die meisten Männer machen eine Sache falsch 📸 #fotos #glowup #maennerstil #selbstverbesserung #selbstbewusstsein"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7687814827091380999"
+ },
+ "notes": "Son post du 22/10 (116,9 k vues), 5 slides : couverture, BEFORE | AFTER, WHY YOUR CAMERA LIES (3 points), HOW TO FIX IT (6 points), fin. Son mannequin repris tel quel (célébrités permises depuis le 08/12 ; aucun visage sur la slide Calyra). Le point Calyra est AJOUTÉ en 4e, sur son papier recomposé, dans le gabarit de sa slide 3 (« BEFORE THE PHOTO », 01 / 02, la vraie capture de l'appli à droite, SANS logo ni nom de l'appli). Son @ de couverture effacé. Aucune marque lisible.",
+ "images": {
+  "images/source/7699543671749840150/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+   "slide": 1
+  },
+  "images/source/7699543671749840150/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+   "slide": 2
+  },
+  "images/source/7699543671749840150/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+   "slide": 3
+  },
+  "images/source/7699543671749840150/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+   "slide": 4
+  },
+  "images/source/7699543671749840150/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+   "slide": 5
+  },
+  "images/source/7699543671749840150/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699543671749840150",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699543671749840150/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      180,
+      240,
+      720,
+      490
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      190,
+      776,
+      700,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      72,
+      1394,
+      322,
+      40
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      246,
+      960,
+      520
+     ],
+     "taille": 157,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      782,
+      960,
+      125
+     ],
+     "taille": 47,
+     "espace": 0.06,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO LOOK\nBETTER IN\n*PHOTOS*",
+    "s": "(Most men get one thing\nwrong)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY NÉZEL KI\nJOBBAN A\n*FOTÓKON*",
+    "s": "(A legtöbb férfi egy dolgot\nelront)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA BOLJE\nIZGLEDAŠ NA\n*FOTOGRAFIJAMA*",
+    "s": "(Većina muškaraca greši\nu jednoj stvari)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME VENIRE\nMEGLIO IN\n*FOTO*",
+    "s": "(Quasi tutti sbagliano una\ncosa)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO FICAR\nMELHOR NAS\n*FOTOS*",
+    "s": "(A maioria dos homens erra\numa coisa)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "FOTOĞRAFLARDA\nDAHA İYİ\n*GÖRÜNMEK*",
+    "s": "(Çoğu erkek bir şeyi yanlış\nyapıyor)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO SIEHST DU\nAUF *FOTOS*\nBESSER AUS",
+    "s": "(Die meisten Männer machen\neine Sache falsch)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7699543671749840150/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      32,
+      384,
+      498,
+      152
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      550,
+      384,
+      470,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1528,
+      400,
+      58
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, ÉS MEGTUDOD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7699543671749840150/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      110,
+      272,
+      860,
+      260
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      50,
+      585,
+      664,
+      1020
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      280,
+      960,
+      300
+     ],
+     "taille": 130,
+     "espace": 0.045,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      62,
+      601,
+      650,
+      170
+     ],
+     "taille": 54.5,
+     "espace": 0,
+     "pas": 1.47,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      62,
+      782,
+      615,
+      127
+     ],
+     "taille": 47.5,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      62,
+      996,
+      650,
+      90
+     ],
+     "taille": 54.5,
+     "espace": 0,
+     "pas": 1.47,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      62,
+      1096,
+      650,
+      127
+     ],
+     "taille": 47.5,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      62,
+      1311,
+      650,
+      170
+     ],
+     "taille": 54.5,
+     "espace": 0,
+     "pas": 1.47,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      62,
+      1491,
+      615,
+      127
+     ],
+     "taille": 47.5,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "WHY YOUR CAMERA\n*LIES*",
+    "h1": "01 / *Perspective\ndistortion*",
+    "b1": "A close lens stretches what's nearest it.",
+    "h2": "02 / *Light direction*",
+    "b2": "Overhead light carves shadows under the brow, eyes and chin.",
+    "h3": "03 / *Mere exposure\neffect*",
+    "b3": "You know your mirror face, so the real one feels wrong.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT HAZUDIK\nA *KAMERÁD*",
+    "h1": "01 / *Perspektivikus\ntorzítás*",
+    "b1": "A közeli lencse megnyújtja, ami a legközelebb van.",
+    "h2": "02 / *A fény iránya*",
+    "b2": "A felülről jövő fény árnyékot vet a szemöldök, a szem és az áll alá.",
+    "h3": "03 / *Megszokás-\nhatás*",
+    "b3": "A tükörarcodat ismered, ezért a valódi furcsa.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO TVOJA\n*KAMERA LAŽE*",
+    "h1": "01 / *Izobličenje\nperspektive*",
+    "b1": "Blizak objektiv razvlači ono što mu je najbliže.",
+    "h2": "02 / *Smer svetla*",
+    "b2": "Svetlo odozgo pravi senke ispod obrva, očiju i brade.",
+    "h3": "03 / *Efekat\npoznatog*",
+    "b3": "Znaš svoje lice iz ogledala, pa ti pravo deluje čudno.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ LA TUA\n*FOTOCAMERA MENTE*",
+    "h1": "01 / *Distorsione\nprospettica*",
+    "b1": "Un obiettivo vicino allunga ciò che ha più vicino.",
+    "h2": "02 / *Direzione luce*",
+    "b2": "La luce dall'alto scava ombre sotto sopracciglia, occhi e mento.",
+    "h3": "03 / *Effetto\nesposizione*",
+    "b3": "Conosci il viso allo specchio: quello vero ti sembra strano.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "POR QUE SUA\n*CÂMERA MENTE*",
+    "h1": "01 / *Distorção de\nperspectiva*",
+    "b1": "Uma lente perto estica o que está mais próximo.",
+    "h2": "02 / *Direção da luz*",
+    "b2": "Luz de cima cava sombras sob a sobrancelha, os olhos e o queixo.",
+    "h3": "03 / *Efeito de\nexposição*",
+    "b3": "Você conhece o rosto do espelho: o real parece estranho.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KAMERAN NEDEN\n*YALAN SÖYLER*",
+    "h1": "01 / *Perspektif\nbozulması*",
+    "b1": "Yakın lens en yakındaki şeyi uzatır.",
+    "h2": "02 / *Işığın yönü*",
+    "b2": "Tepeden gelen ışık kaşın, gözlerin ve çenenin altına gölge oyar.",
+    "h3": "03 / *Aşinalık\netkisi*",
+    "b3": "Aynadaki yüzünü tanırsın, bu yüzden gerçeği tuhaf gelir.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM DEINE\n*KAMERA LÜGT*",
+    "h1": "01 / *Perspektivische\nVerzerrung*",
+    "b1": "Ein nahes Objektiv streckt, was ihm am nächsten ist.",
+    "h2": "02 / *Lichtrichtung*",
+    "b2": "Licht von oben wirft Schatten unter Brauen, Augen und Kinn.",
+    "h3": "03 / *Mere-Exposure-\nEffekt*",
+    "b3": "Du kennst dein Spiegelgesicht, darum wirkt das echte fremd.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7699543671749840150/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      280,
+      960,
+      300
+     ],
+     "taille": 130,
+     "espace": 0.045,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      62,
+      660,
+      575,
+      90
+     ],
+     "taille": 54.5,
+     "espace": 0,
+     "pas": 1.47,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      62,
+      749,
+      560,
+      189
+     ],
+     "taille": 47.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      62,
+      990,
+      575,
+      90
+     ],
+     "taille": 54.5,
+     "espace": 0,
+     "pas": 1.47,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      62,
+      1079,
+      560,
+      498
+     ],
+     "taille": 47.5,
+     "pas": 1.3,
+     "lignes": 8,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      665,
+      590,
+      410,
+      1000
+     ],
+     "rotation": -3
+    }
+   ],
+   "en": {
+    "t": "BEFORE THE\n*PHOTO*",
+    "h1": "01 / *Lighter dinner*",
+    "b1": "Salty food the night before can leave your face puffy.",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A FOTÓ\n*ELŐTT*",
+    "h1": "01 / *Könnyebb vacsora*",
+    "b1": "Az előző esti sós étel puffadttá teheti az arcod.",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "PRE\n*SLIKANJA*",
+    "h1": "01 / *Lakša večera*",
+    "b1": "Slana hrana veče pre može da ti naduva lice.",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "PRIMA DELLA\n*FOTO*",
+    "h1": "01 / *Cena leggera*",
+    "b1": "Il cibo salato la sera prima può gonfiarti il viso.",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "ANTES DA\n*FOTO*",
+    "h1": "01 / *Jantar mais leve*",
+    "b1": "Comida salgada na noite anterior pode inchar o rosto.",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "FOTOĞRAFTAN\n*ÖNCE*",
+    "h1": "01 / *Hafif akşam*",
+    "b1": "Önceki akşam yenen tuzlu yemek yüzünü şişirebilir.",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "VOR DEM\n*FOTO*",
+    "h1": "01 / *Leicht essen*",
+    "b1": "Salziges Essen am Vorabend kann dein Gesicht aufdunsen.",
+    "h2": "02 / *Dein Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699543671749840150/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      225,
+      244,
+      630,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      36,
+      390,
+      700,
+      1196
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 130,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      42,
+      397,
+      690,
+      66
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      55,
+      472,
+      670,
+      100
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      42,
+      587,
+      690,
+      66
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      55,
+      662,
+      670,
+      100
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      42,
+      773,
+      690,
+      66
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      55,
+      848,
+      670,
+      148
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      42,
+      1006,
+      690,
+      66
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      55,
+      1081,
+      670,
+      52
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h5",
+     "type": "sous",
+     "box": [
+      42,
+      1143,
+      690,
+      66
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b5",
+     "type": "corps",
+     "box": [
+      55,
+      1211,
+      670,
+      148
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h6",
+     "type": "sous",
+     "box": [
+      42,
+      1374,
+      690,
+      66
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b6",
+     "type": "corps",
+     "box": [
+      55,
+      1452,
+      670,
+      148
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Light*",
+    "b1": "Face a window, light at 45°. Never overhead.",
+    "h2": "02 / *Chin*",
+    "b2": "Forward, then slightly down. Lengthens the neck, sharpens the jaw.",
+    "h3": "03 / *Height*",
+    "b3": "Lens at eye level. A touch below strengthens the jaw. A touch above slims the face.",
+    "h4": "04 / *Eyes*",
+    "b4": "Lower lids up about 10%, eyes slightly up.",
+    "h5": "05 / *Flip*",
+    "b5": "Turn off the mirrored front camera. You'll see the face others see. Turn 15-30° to your stronger side.",
+    "h6": "06 / *2 metre rule*",
+    "b6": "A phone at 30 cm can make your nose look up to 30% bigger. Step back to 1.5-2 m and zoom 2-3×.",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Fény*",
+    "b1": "Ablak felé fordulj, 45°-os fénnyel. Sose felülről.",
+    "h2": "02 / *Áll*",
+    "b2": "Előre, majd kicsit le. Hosszabb nyak, élesebb állkapocs.",
+    "h3": "03 / *Magasság*",
+    "b3": "Lencse szemmagasságban. Kicsit lejjebb erősebb állkapocs, kicsit feljebb keskenyebb arc.",
+    "h4": "04 / *Szem*",
+    "b4": "Alsó szemhéj 10%-kal fel, nézz kicsit fel.",
+    "h5": "05 / *Tükrözés*",
+    "b5": "Kapcsold ki a tükrözött előlapi kamerát. Azt az arcot látod, amit mások. Fordulj 15-30°-ot az előnyösebb oldaladra.",
+    "h6": "06 / *2 méteres szabály*",
+    "b6": "30 cm-ről a telefon akár 30%-kal nagyobbnak mutathatja az orrod. Lépj hátra 1,5-2 m-re, és zoomolj 2-3×.",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Svetlo*",
+    "b1": "Okreni se ka prozoru, svetlo pod 45°. Nikad odozgo.",
+    "h2": "02 / *Brada*",
+    "b2": "Napred, pa malo dole. Produžava vrat, oštri vilicu.",
+    "h3": "03 / *Visina*",
+    "b3": "Objektiv u visini očiju. Malo niže jača vilicu, malo više tanji lice.",
+    "h4": "04 / *Oči*",
+    "b4": "Donji kapci 10% gore, oči blago gore.",
+    "h5": "05 / *Okreni*",
+    "b5": "Isključi preslikanu prednju kameru. Videćeš lice koje drugi vide. Okreni se 15-30° na jaču stranu.",
+    "h6": "06 / *Pravilo 2 metra*",
+    "b6": "Telefon na 30 cm može da ti nos prikaže i do 30% većim. Odmakni se 1,5-2 m i zumiraj 2-3×.",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Luce*",
+    "b1": "Verso una finestra, luce a 45°. Mai dall'alto.",
+    "h2": "02 / *Mento*",
+    "b2": "Avanti, poi un po' giù. Allunga il collo, affina la mascella.",
+    "h3": "03 / *Altezza*",
+    "b3": "Obiettivo all'altezza degli occhi. Un po' sotto rafforza la mascella, un po' sopra snellisce il viso.",
+    "h4": "04 / *Occhi*",
+    "b4": "Palpebre basse su del 10%, occhi un po' su.",
+    "h5": "05 / *Specchio*",
+    "b5": "Disattiva la fotocamera frontale a specchio. Vedrai il viso che vedono gli altri. Girati di 15-30° sul lato migliore.",
+    "h6": "06 / *Regola dei 2 metri*",
+    "b6": "Un telefono a 30 cm può far sembrare il naso fino al 30% più grande. Allontanati a 1,5-2 m e zooma 2-3×.",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "h1": "01 / *Luz*",
+    "b1": "De frente para a janela, luz a 45°. Nunca de cima.",
+    "h2": "02 / *Queixo*",
+    "b2": "Para frente, depois um pouco para baixo. Alonga o pescoço, marca o maxilar.",
+    "h3": "03 / *Altura*",
+    "b3": "Lente na altura dos olhos. Um pouco abaixo reforça o maxilar, um pouco acima afina o rosto.",
+    "h4": "04 / *Olhos*",
+    "b4": "Pálpebra de baixo 10% acima, olhar acima.",
+    "h5": "05 / *Espelho*",
+    "b5": "Desligue a câmera frontal espelhada. Você verá o rosto que os outros veem. Vire 15-30° para o seu lado melhor.",
+    "h6": "06 / *Regra dos 2 metros*",
+    "b6": "Um celular a 30 cm pode deixar o nariz até 30% maior. Afaste-se 1,5-2 m e dê zoom de 2-3×.",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Işık*",
+    "b1": "Pencereye dön, ışık 45°'de. Asla tepeden.",
+    "h2": "02 / *Çene*",
+    "b2": "Öne, sonra biraz aşağı. Boynu uzatır, çeneyi keskinleştirir.",
+    "h3": "03 / *Yükseklik*",
+    "b3": "Lens göz hizasında. Biraz aşağısı çeneyi güçlendirir, biraz yukarısı yüzü inceltir.",
+    "h4": "04 / *Gözler*",
+    "b4": "Alt kapaklar %10 yukarı, bakış biraz yukarı.",
+    "h5": "05 / *Ayna*",
+    "b5": "Aynalı ön kamerayı kapat. Başkalarının gördüğü yüzü göreceksin. Güçlü tarafına 15-30° dön.",
+    "h6": "06 / *2 metre kuralı*",
+    "b6": "30 cm'deki bir telefon burnunu %30'a kadar büyük gösterebilir. 1,5-2 m geri çekil ve 2-3× yakınlaştır.",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *VERBESSERST* DU ES",
+    "h1": "01 / *Licht*",
+    "b1": "Zum Fenster drehen, Licht im 45°-Winkel. Nie von oben.",
+    "h2": "02 / *Kinn*",
+    "b2": "Nach vorn, dann leicht nach unten. Streckt den Hals, schärft den Kiefer.",
+    "h3": "03 / *Höhe*",
+    "b3": "Objektiv auf Augenhöhe. Etwas tiefer stärkt den Kiefer, etwas höher macht das Gesicht schmaler.",
+    "h4": "04 / *Augen*",
+    "b4": "Unterlider 10% hoch, Blick leicht hoch.",
+    "h5": "05 / *Spiegeln*",
+    "b5": "Schalte die gespiegelte Frontkamera aus. Du siehst das Gesicht, das andere sehen. Dreh dich 15-30° zur stärkeren Seite.",
+    "h6": "06 / *2-Meter-Regel*",
+    "b6": "Ein Handy auf 30 cm kann deine Nase bis zu 30% größer zeigen. Geh 1,5-2 m zurück und zoome 2-3×.",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7699543671749840150/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      100,
+      636,
+      870,
+      306
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      170,
+      1100,
+      740,
+      200
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      130,
+      1420,
+      820,
+      250
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      648,
+      900,
+      330
+     ],
+     "taille": 150,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      100,
+      1108,
+      880,
+      210
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 3,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1427,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "SAVE THIS FOR\nYOUR NEXT PHOTO",
+    "r": "(COMMENT IF YOU THINK YOU LOOK BETTER IN THE MIRROR THAN ON CAMERA)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MENTSD EL A\nKÖVETKEZŐ FOTÓHOZ",
+    "r": "(ÍRD MEG, HA SZERINTED A TÜKÖRBEN JOBBAN NÉZEL KI, MINT A KAMERÁN)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "SAČUVAJ ZA\nSLEDEĆU SLIKU",
+    "r": "(NAPIŠI AKO MISLIŠ DA BOLJE IZGLEDAŠ U OGLEDALU NEGO NA KAMERI)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "SALVALO PER\nLA PROSSIMA FOTO",
+    "r": "(COMMENTA SE PENSI DI VENIRE MEGLIO ALLO SPECCHIO CHE IN FOTO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SALVE PARA A\nPRÓXIMA FOTO",
+    "r": "(COMENTE SE ACHA QUE FICA MELHOR NO ESPELHO DO QUE NA CÂMERA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SONRAKİ FOTOĞRAFIN\nİÇİN KAYDET",
+    "r": "(AYNADA KAMERADAN DAHA İYİ GÖRÜNDÜĞÜNÜ DÜŞÜNÜYORSAN YORUM YAP)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SPEICHER DAS FÜR\nDEIN NÄCHSTES FOTO",
+    "r": "(KOMMENTIERE, WENN DU IM SPIEGEL BESSER AUSSIEHST ALS AUF DER KAMERA)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

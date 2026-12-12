@@ -21,6 +21,8 @@ export const POLICE = {
   texte: "ZY TikTok Sans",
   gras: "ZY TikTok Sans SemiBold",
   tiktok: "ZY TikTok Sans Medium",
+  // les légendes de son 2e compte modèle (@guiafitness69, 12/12) : Barlow Bold (OFL-Barlow.txt)
+  barlow: "ZY Barlow Bold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Bold.otf"), POLICE.inter);
@@ -30,3 +32,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Oswald-600.ttf"), POLICE.grand);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "Barlow-Bold.ttf"), POLICE.barlow);

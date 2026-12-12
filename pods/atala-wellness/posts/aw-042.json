@@ -1,0 +1,540 @@
+{
+ "id": "aw-042",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7661236556618927393",
+  "vues": 404000,
+  "publie_le": "2026-07-11",
+  "accroche": "life when u realise that \"morning skinny\" can be all day skinny with the right foods >>>"
+ },
+ "titre": {
+  "en": "the foods that keep me feeling light all day",
+  "fr": "les aliments qui me gardent légère toute la journée",
+  "de": "lebensmittel, mit denen ich mich den ganzen tag leicht fühle",
+  "it": "i cibi che mi fanno sentire leggera tutto il giorno",
+  "hu": "ételek, amiktől egész nap könnyűnek érzem magam",
+  "ro": "alimentele care mă fac să mă simt ușoară toată ziua",
+  "el": "οι τροφές που με κρατούν ελαφριά όλη μέρα"
+ },
+ "legendes": {
+  "en": "healthy and balanced, all day 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl",
+  "fr": "healthy et équilibré, toute la journée 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl",
+  "de": "gesund und ausgewogen, den ganzen tag 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl",
+  "it": "sano ed equilibrato, tutto il giorno 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl",
+  "hu": "egészségesen és kiegyensúlyozottan, egész nap 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl",
+  "ro": "sănătos și echilibrat, toată ziua 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl",
+  "el": "υγιεινά και ισορροπημένα, όλη μέρα 🍵 #wellness #guthealth #healthyhabits #debloat #thatgirl"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « life when u realise that \"morning skinny\" can be all day skinny with the right foods >>> » (404 k, 11/07, 1er de la liste ce jour). Ses 6 aliments repris dans l'ordre (kéfir au petit-déjeuner, thé gingembre avant midi, banane en collation, thé fenouil après le dîner, menthe, avoine plutôt que céréales sucrées) au format des notes d'Emma, 7 slides ; l'avoine devient la slide Calyra en 5e (V26 : un petit-déjeuner qui tient). « skinny » retiré de l'accroche (CALYRA.md : pas de honte du corps) : « me sentir légère », même promesse. Sans ses captures d'articles. Faits vérifiés : le kéfir améliore la digestion du lactose (Hertzler et Clancy, Journal of the American Dietetic Association 2003) ; le gingembre accélère la vidange gastrique (Hu et al., World Journal of Gastroenterology 2011) ; l'avoine apporte des fibres solubles (bêta-glucanes). Rien de médical. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque lisible.",
+ "banque": {
+  "images/banque/lf-couv-a.jpg": "4dcd4a95-11f5-4597-a9dd-c9f08fdc8732",
+  "images/banque/lf-couv-b.jpg": "501c7a85-1c59-4c67-9d98-65d89d8fe62d",
+  "images/banque/lf-kefir.jpg": "44cb6d2a-2aa3-4f2e-8195-5774336fe073",
+  "images/banque/lf-gingembre.jpg": "cbcc781f-1cc8-4832-bbe7-4207de0376a6",
+  "images/banque/lf-banane.jpg": "39a7b7f7-2fc5-4912-89dc-7c62820faa91",
+  "images/banque/repas-42.jpg": "1bd70561-8ac8-48bd-8721-661600e3ea8b",
+  "images/banque/lf-fenouil.jpg": "05ac991d-4d2e-404d-b74d-f1a046ff2c01",
+  "images/banque/lf-menthe.jpg": "25aeaeea-f1b5-4f8f-96f6-b49fcf2daa6e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/lf-couv-a.jpg",
+    "images/banque/lf-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "the foods that keep me feeling light all day",
+    "note": "(the right foods >>>)"
+   },
+   "fr": {
+    "titre": "les aliments qui me gardent légère toute la journée",
+    "note": "(les bons aliments >>>)"
+   },
+   "de": {
+    "titre": "lebensmittel, mit denen ich mich den ganzen tag leicht fühle",
+    "note": "(die richtigen lebensmittel >>>)"
+   },
+   "it": {
+    "titre": "i cibi che mi fanno sentire leggera tutto il giorno",
+    "note": "(i cibi giusti >>>)"
+   },
+   "hu": {
+    "titre": "ételek, amiktől egész nap könnyűnek érzem magam",
+    "note": "(a megfelelő ételek >>>)"
+   },
+   "ro": {
+    "titre": "alimentele care mă fac să mă simt ușoară toată ziua",
+    "note": "(alimentele potrivite >>>)"
+   },
+   "el": {
+    "titre": "οι τροφές που με κρατούν ελαφριά όλη μέρα",
+    "note": "(οι σωστές τροφές >>>)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lf-kefir.jpg",
+   "en": {
+    "titre": "1. kefir _at breakfast_",
+    "intro": "fermented, _gentle on my gut_",
+    "paragraphes": [
+     "fermentation breaks down most of the lactose, so many people _digest it more easily_",
+     "berries _on top_"
+    ],
+    "chute": "start soft, _start fermented_"
+   },
+   "fr": {
+    "titre": "1. du kéfir _au petit-déj_",
+    "intro": "fermenté, _doux pour le ventre_",
+    "paragraphes": [
+     "la fermentation dégrade une grande partie du lactose : beaucoup le _digèrent plus facilement_",
+     "des fruits rouges _dessus_"
+    ],
+    "chute": "doux, _et fermenté_"
+   },
+   "de": {
+    "titre": "1. kefir _zum frühstück_",
+    "intro": "fermentiert, _sanft zum bauch_",
+    "paragraphes": [
+     "die fermentation baut viel laktose ab, viele _vertragen ihn deshalb besser_",
+     "beeren _obendrauf_"
+    ],
+    "chute": "sanft starten, _fermentiert starten_"
+   },
+   "it": {
+    "titre": "1. kefir _a colazione_",
+    "intro": "fermentato, _delicato per la pancia_",
+    "paragraphes": [
+     "la fermentazione scompone gran parte del lattosio: molti lo _digeriscono più facilmente_",
+     "frutti di bosco _sopra_"
+    ],
+    "chute": "inizia leggera, _inizia fermentata_"
+   },
+   "hu": {
+    "titre": "1. kefir _reggelire_",
+    "intro": "erjesztett, _kíméli a hasat_",
+    "paragraphes": [
+     "az erjedés lebontja a laktóz nagy részét, ezért sokan _könnyebben megemésztik_",
+     "bogyók _a tetejére_"
+    ],
+    "chute": "lágy kezdés, _erjesztve_"
+   },
+   "ro": {
+    "titre": "1. chefir _la micul dejun_",
+    "intro": "fermentat, _blând cu burta_",
+    "paragraphes": [
+     "fermentarea descompune mare parte din lactoză, așa că mulți îl _digeră mai ușor_",
+     "fructe de pădure _deasupra_"
+    ],
+    "chute": "începe blând, _începe fermentat_"
+   },
+   "el": {
+    "titre": "1. κεφίρ _για πρωινό_",
+    "intro": "ζυμωμένο, _ήπιο για την κοιλιά_",
+    "paragraphes": [
+     "η ζύμωση διασπά μεγάλο μέρος της λακτόζης, γι' αυτό πολλοί το _χωνεύουν πιο εύκολα_",
+     "μούρα _από πάνω_"
+    ],
+    "chute": "ήπιο ξεκίνημα, _με ζύμωση_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lf-gingembre.jpg",
+   "en": {
+    "titre": "2. ginger tea _before lunch_",
+    "intro": "fresh slices, _hot water_",
+    "paragraphes": [
+     "ginger has been shown to help the stomach _empty a little faster_",
+     "a squeeze _of lemon_"
+    ],
+    "chute": "warm up, _then eat_"
+   },
+   "fr": {
+    "titre": "2. un thé gingembre _avant midi_",
+    "intro": "des tranches fraîches, _de l'eau chaude_",
+    "paragraphes": [
+     "des études montrent que le gingembre aide l'estomac _à se vider un peu plus vite_",
+     "un filet _de citron_"
+    ],
+    "chute": "réchauffe-toi, _puis mange_"
+   },
+   "de": {
+    "titre": "2. ingwertee _vor dem mittag_",
+    "intro": "frische scheiben, _heißes wasser_",
+    "paragraphes": [
+     "studien zeigen, dass ingwer den magen _etwas schneller leeren_ kann",
+     "ein spritzer _zitrone_"
+    ],
+    "chute": "erst wärmen, _dann essen_"
+   },
+   "it": {
+    "titre": "2. tè allo zenzero _prima di pranzo_",
+    "intro": "fettine fresche, _acqua calda_",
+    "paragraphes": [
+     "alcuni studi mostrano che lo zenzero aiuta lo stomaco _a svuotarsi un po' prima_",
+     "una spruzzata _di limone_"
+    ],
+    "chute": "scaldati, _poi mangia_"
+   },
+   "hu": {
+    "titre": "2. gyömbértea _ebéd előtt_",
+    "intro": "friss szeletek, _forró víz_",
+    "paragraphes": [
+     "kutatások szerint a gyömbér segít, hogy a gyomor _kicsit gyorsabban kiürüljön_",
+     "egy kis _citromlé_"
+    ],
+    "chute": "melegedj fel, _aztán egyél_"
+   },
+   "ro": {
+    "titre": "2. ceai de ghimbir _înainte de prânz_",
+    "intro": "felii proaspete, _apă fierbinte_",
+    "paragraphes": [
+     "studiile arată că ghimbirul ajută stomacul _să se golească puțin mai repede_",
+     "un strop _de lămâie_"
+    ],
+    "chute": "încălzește-te, _apoi mănâncă_"
+   },
+   "el": {
+    "titre": "2. τσάι τζίντζερ _πριν το μεσημεριανό_",
+    "intro": "φρέσκες φέτες, _ζεστό νερό_",
+    "paragraphes": [
+     "μελέτες δείχνουν ότι το τζίντζερ βοηθά το στομάχι _να αδειάζει λίγο πιο γρήγορα_",
+     "λίγο _λεμόνι_"
+    ],
+    "chute": "ζεστάσου, _μετά φάε_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lf-banane.jpg",
+   "en": {
+    "titre": "3. a banana _as a snack_",
+    "intro": "between breakfast _and lunch_",
+    "paragraphes": [
+     "easy, portable and gentle _when my stomach feels off_",
+     "sliced _in a bowl_"
+    ],
+    "chute": "simple snack, _happy belly_"
+   },
+   "fr": {
+    "titre": "3. une banane _en collation_",
+    "intro": "entre le petit-déj _et le déjeuner_",
+    "paragraphes": [
+     "facile, transportable et douce _quand mon ventre fait des siennes_",
+     "en rondelles _dans un bol_"
+    ],
+    "chute": "simple, _ventre content_"
+   },
+   "de": {
+    "titre": "3. eine banane _als snack_",
+    "intro": "zwischen frühstück _und mittag_",
+    "paragraphes": [
+     "einfach, praktisch und sanft, _wenn mein bauch spinnt_",
+     "in scheiben _in einer schüssel_"
+    ],
+    "chute": "einfacher snack, _froher bauch_"
+   },
+   "it": {
+    "titre": "3. una banana _come snack_",
+    "intro": "tra colazione _e pranzo_",
+    "paragraphes": [
+     "facile, comoda e delicata _quando la pancia fa i capricci_",
+     "a fette _in una ciotola_"
+    ],
+    "chute": "snack semplice, _pancia felice_"
+   },
+   "hu": {
+    "titre": "3. egy banán _nasinak_",
+    "intro": "reggeli _és ebéd között_",
+    "paragraphes": [
+     "egyszerű, könnyen vihető és kíméletes, _amikor rakoncátlan a hasam_",
+     "felszeletelve _egy tálban_"
+    ],
+    "chute": "egyszerű nasi, _boldog has_"
+   },
+   "ro": {
+    "titre": "3. o banană _ca gustare_",
+    "intro": "între micul dejun _și prânz_",
+    "paragraphes": [
+     "ușoară, la îndemână și blândă _când burta face figuri_",
+     "feliată _într-un bol_"
+    ],
+    "chute": "gustare simplă, _burtă fericită_"
+   },
+   "el": {
+    "titre": "3. μια μπανάνα _για σνακ_",
+    "intro": "ανάμεσα σε πρωινό _και μεσημεριανό_",
+    "paragraphes": [
+     "εύκολη, φορητή και ήπια _όταν η κοιλιά μου δεν είναι καλά_",
+     "σε φέτες _σε ένα μπολ_"
+    ],
+    "chute": "απλό σνακ, _χαρούμενη κοιλιά_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-42.jpg",
+   "en": {
+    "titre": "4. oats _over sugary cereal_",
+    "intro": "a breakfast that _keeps me steady_",
+    "paragraphes": [
+     "oats bring soluble fiber, so my energy stays _more even all morning_",
+     "my tip: one photo in the Calyra app shows me _the calories and macros_ of my bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. de l'avoine, _pas des céréales sucrées_",
+    "intro": "un petit-déj qui _me garde stable_",
+    "paragraphes": [
+     "l'avoine apporte des fibres solubles, et mon énergie reste _plus stable toute la matinée_",
+     "mon tip : une photo dans l'appli Calyra me montre _les calories et macros_ de mon bol"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. hafer _statt zuckerflakes_",
+    "intro": "ein frühstück, das _mich stabil hält_",
+    "paragraphes": [
+     "hafer liefert lösliche ballaststoffe, meine energie bleibt _den ganzen morgen gleichmäßiger_",
+     "mein tipp: ein foto in der Calyra-App zeigt mir _die kalorien und makros_ meiner bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. avena, _non cereali zuccherati_",
+    "intro": "una colazione che _mi tiene stabile_",
+    "paragraphes": [
+     "l'avena porta fibre solubili, e la mia energia resta _più costante tutta la mattina_",
+     "il mio tip: una foto nell'app Calyra mi mostra _calorie e macro_ della mia bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. zab _cukros müzli helyett_",
+    "intro": "egy reggeli, ami _kiegyensúlyozottan tart_",
+    "paragraphes": [
+     "a zab oldható rostot ad, így az energiám _egész délelőtt egyenletesebb_",
+     "a tippem: egy fotó a Calyra alkalmazásban megmutatja _a tálam kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. ovăz, _nu cereale cu zahăr_",
+    "intro": "un mic dejun care _mă ține echilibrată_",
+    "paragraphes": [
+     "ovăzul aduce fibre solubile, iar energia îmi rămâne _mai constantă toată dimineața_",
+     "sfatul meu: o poză în aplicația Calyra îmi arată _caloriile și macro-urile_ din bol"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. βρώμη, _όχι ζαχαρωμένα_",
+    "intro": "ένα πρωινό που _με κρατάει σταθερή_",
+    "paragraphes": [
+     "η βρώμη έχει διαλυτές ίνες, έτσι η ενέργειά μου μένει _πιο σταθερή όλο το πρωί_",
+     "το tip μου: μία φωτο στην εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του μπολ μου"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lf-fenouil.jpg",
+   "en": {
+    "titre": "5. fennel tea _after dinner_",
+    "intro": "a warm cup, _the slow kind_",
+    "paragraphes": [
+     "an old kitchen ritual and my favourite way _to close the day_",
+     "a book and _a second cup_"
+    ],
+    "chute": "calm tea, _calm evening_"
+   },
+   "fr": {
+    "titre": "5. une tisane fenouil _après dîner_",
+    "intro": "une tasse chaude, _tout doucement_",
+    "paragraphes": [
+     "un vieux rituel de cuisine, et ma façon préférée _de finir la journée_",
+     "un livre et _une deuxième tasse_"
+    ],
+    "chute": "tisane calme, _soirée calme_"
+   },
+   "de": {
+    "titre": "5. fencheltee _nach dem essen_",
+    "intro": "eine warme tasse, _ganz langsam_",
+    "paragraphes": [
+     "ein altes küchenritual und mein liebster weg, _den tag zu beenden_",
+     "ein buch und _eine zweite tasse_"
+    ],
+    "chute": "ruhiger tee, _ruhiger abend_"
+   },
+   "it": {
+    "titre": "5. tisana al finocchio _dopo cena_",
+    "intro": "una tazza calda, _con calma_",
+    "paragraphes": [
+     "un vecchio rituale di cucina e il mio modo preferito _di chiudere la giornata_",
+     "un libro e _una seconda tazza_"
+    ],
+    "chute": "tisana calma, _serata calma_"
+   },
+   "hu": {
+    "titre": "5. édesköménytea _vacsora után_",
+    "intro": "egy meleg csésze, _lassan_",
+    "paragraphes": [
+     "egy régi konyhai rituálé, és a kedvenc módom, _hogy lezárjam a napot_",
+     "egy könyv és _egy második csésze_"
+    ],
+    "chute": "nyugodt tea, _nyugodt este_"
+   },
+   "ro": {
+    "titre": "5. ceai de fenicul _după cină_",
+    "intro": "o cană caldă, _încet_",
+    "paragraphes": [
+     "un vechi ritual de bucătărie și felul meu preferat _de a încheia ziua_",
+     "o carte și _a doua cană_"
+    ],
+    "chute": "ceai liniștit, _seară liniștită_"
+   },
+   "el": {
+    "titre": "5. τσάι μάραθου _μετά το βραδινό_",
+    "intro": "ένα ζεστό φλιτζάνι, _αργά_",
+    "paragraphes": [
+     "ένα παλιό τελετουργικό της κουζίνας και ο αγαπημένος μου τρόπος _να κλείνω τη μέρα_",
+     "ένα βιβλίο και _δεύτερο φλιτζάνι_"
+    ],
+    "chute": "ήρεμο τσάι, _ήρεμο βράδυ_"
+   },
+   "cadrage": {
+    "y": 1
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lf-menthe.jpg",
+   "en": {
+    "titre": "6. a _peppermint tea_",
+    "intro": "when i've _eaten a bit too much_",
+    "paragraphes": [
+     "it's the warm comfort i reach for _after big dinners_",
+     "lemon _if you like_"
+    ],
+    "chute": "sip it, _slow down_"
+   },
+   "fr": {
+    "titre": "6. une _tisane à la menthe_",
+    "intro": "quand j'ai _un peu trop mangé_",
+    "paragraphes": [
+     "c'est le réconfort chaud que je prends _après les gros dîners_",
+     "du citron _si tu veux_"
+    ],
+    "chute": "sirote, _ralentis_"
+   },
+   "de": {
+    "titre": "6. ein _pfefferminztee_",
+    "intro": "wenn ich _etwas zu viel gegessen_ habe",
+    "paragraphes": [
+     "das ist mein warmer trost _nach großen abendessen_",
+     "zitrone, _wenn du magst_"
+    ],
+    "chute": "schlürfen, _runterfahren_"
+   },
+   "it": {
+    "titre": "6. una _tisana alla menta_",
+    "intro": "quando ho _mangiato un po' troppo_",
+    "paragraphes": [
+     "è il conforto caldo che cerco _dopo le cene abbondanti_",
+     "limone _se ti va_"
+    ],
+    "chute": "sorseggia, _rallenta_"
+   },
+   "hu": {
+    "titre": "6. egy _borsmentatea_",
+    "intro": "amikor _kicsit túl sokat ettem_",
+    "paragraphes": [
+     "ez a meleg vigasz, amihez nyúlok _a nagy vacsorák után_",
+     "citrom, _ha szereted_"
+    ],
+    "chute": "kortyold, _lassíts_"
+   },
+   "ro": {
+    "titre": "6. un _ceai de mentă_",
+    "intro": "când am _mâncat cam mult_",
+    "paragraphes": [
+     "e confortul cald pe care îl caut _după cinele mari_",
+     "lămâie, _dacă vrei_"
+    ],
+    "chute": "sorbește, _încetinește_"
+   },
+   "el": {
+    "titre": "6. ένα _τσάι μέντας_",
+    "intro": "όταν έχω φάει _λίγο παραπάνω_",
+    "paragraphes": [
+     "είναι η ζεστή παρηγοριά μου _μετά από μεγάλα δείπνα_",
+     "λεμόνι _αν θες_"
+    ],
+    "chute": "ρούφα, _χαλάρωσε_"
+   }
+  }
+ ]
+}

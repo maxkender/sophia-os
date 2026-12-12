@@ -101,6 +101,9 @@ T={
 'fi':dict(foryou='Sinulle',following='Seuratut',science='Tiede',titre='Miksi näemme unia?',sous='Näet unia noin kuusi vuotta elämästäsi. Ja unohdat lähes kaiken.',team='Sophia-tiimi',
    cat='TIEDE · KYSYMYS 6/8',q=['Mikä alkuaine, kertyessään','massiivisen tähden ytimeen,','ennustaa sen romahdusta?'],opts=['Hiili','Vety','Helium','Rauta'],
    fini='Kurssi suoritettu!',sci='Tiede',xp='· 62 tasoon LVL 5',earned='+10 XP ansaittu',like='Tykkää',follow='Seuraa Muhamm...'),
+"es-419":dict(foryou='Para ti',following='Siguiendo',science='Ciencia',titre='¿Por qué soñamos?',sous='Pasas unos seis años de tu vida soñando. Y olvidas casi todo.',team='El equipo de Sophia',
+   cat='CIENCIA · PREGUNTA 6 DE 8',q=['¿Qué elemento, al acumularse','en el núcleo de una estrella masiva,','anuncia su colapso?'],opts=['Carbono','Hidrógeno','Helio','Hierro'],
+   fini='¡Curso completado!',sci='Ciencia',xp='· 62 para LVL 5',earned='+10 XP ganados',like='Me gusta',follow='Seguir a Muhamm...'),
 }
 EN=T['en']
 def accueil(l):

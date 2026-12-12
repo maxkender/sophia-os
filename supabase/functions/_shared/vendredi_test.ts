@@ -13,6 +13,7 @@ import {
   estSamedi18h,
   lireRentabilite,
   lireSeuils,
+  partVentreMou,
   lundiDe,
   pasRentable,
   preuveDepuisApify,
@@ -321,4 +322,33 @@ Deno.test("rentabilité : le shadowban et le zéro post passent avant ; Upwork s
   const us = classerCompte(cher({ pays: "US" }), null, { lundi: LUNDI, rentabilite: RENTAB });
   assert(us.drapeaux.includes("us") && us.drapeaux.includes("rentabilite"));
   assertEquals(pasRentable(cher(), RENTAB, LUNDI)?.startsWith("Pas rentable"), true);
+});
+
+Deno.test("partVentreMou : le seuil isole les 35 % les plus faibles des comptes qui postent", () => {
+  const s = lireSeuils({ ventre_mou_quantile: 0.35 });
+  const entrees = Array.from({ length: 20 }, (_, i) => ({ n28: 10, med28: (i + 1) * 10, med_ref: 100 }));
+  entrees.push({ n28: 1, med28: 1, med_ref: 100 }); // trop peu de posts : hors population
+  const part = partVentreMou(entrees, s);
+  const sous = entrees.filter((e) => e.n28 >= 5 && e.med28 < part * e.med_ref).length;
+  assertEquals(sous, 7);
+  // Trop peu de comptes : le ratio fixe reste.
+  assertEquals(partVentreMou(entrees.slice(0, 5), s), s.ventre_mou_part);
+});
+
+Deno.test("absent : kill seulement sous 4 posts depuis le lundi (Max 11/12)", () => {
+  const base = {
+    faits_semaine: 4, echus_semaine: 8, prevus_semaine: 8, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" },
+  };
+  const apify = { statut: "poste" as const, verifie_at: "2026-12-11T10:00:00Z", definitive: false, posts_semaine: 4, posts_lus: 10, dernier_post: "2026-12-10" };
+  const quatre = classerCompte(entree(base), apify, { lundi: "2026-12-07" });
+  assert(quatre.categorie !== "regle_ckd", quatre.raison);
+  const trois = classerCompte(entree({ ...base, faits_semaine: 3 }), { ...apify, posts_semaine: 3 }, { lundi: "2026-12-07" });
+  assertEquals(trois.decision, "kill_pay");
+});
+
+Deno.test("paie (11/12) : postsDansSemaine sur 7 jours compte le week-end, pas le lundi suivant", () => {
+  const t = (iso: string) => Date.parse(iso) / 1000;
+  const temps = [t("2026-12-07T09:00:00Z"), t("2026-12-12T10:00:00Z"), t("2026-12-13T20:00:00Z"), t("2026-12-14T08:00:00Z")];
+  assertEquals(postsDansSemaine(temps, "2026-12-07"), 1);
+  assertEquals(postsDansSemaine(temps, "2026-12-07", 7), 3);
 });

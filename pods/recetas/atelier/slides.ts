@@ -83,6 +83,11 @@ export type Zone = {
   grain?: number;
   /** `tiktok` : en SemiBold. */
   gras?: boolean;
+  /** `etiquette` : la couleur de l'étiquette (blanc par défaut) et celle du texte (noir par défaut) : ses jours turquoise à texte blanc. */
+  fond?: string;
+  encre?: string;
+  /** `flou` : un flou doux de ce rayon (px), fondu sur ses bords, au lieu de la pixellisation : une marque qui ne se lit plus, sans carrés. */
+  doux?: number;
   /** `tiktok` : l'épaisseur du cerne noir, en part de la taille (0,09 par défaut ; leurs légendes épaisses : 0,15). */
   cerne?: number;
 };
@@ -664,6 +669,35 @@ function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
       ctx.fillRect(x + bx, y + by, Math.min(pas, l - bx), Math.min(pas, h - by));
     }
 }
+/** Un flou gaussien dans la box, fondu sur 16 px à ses bords (la photo autour ne bouge pas). */
+function adoucir(ctx: Ctx, [x, y, l, h]: Zone["box"], rayon: number) {
+  const f = 16, m = rayon * 3;
+  const W = ctx.canvas.width, Hc = ctx.canvas.height;
+  const sx = Math.max(0, x - m), sy = Math.max(0, y - m);
+  const sw = Math.min(W, x + l + m) - sx, sh = Math.min(Hc, y + h + m) - sy;
+  const flou = createCanvas(sw, sh);
+  const g = flou.getContext("2d");
+  g.filter = `blur(${rayon}px)`;
+  g.drawImage(ctx.canvas, sx, sy, sw, sh, 0, 0, sw, sh);
+  const piece = createCanvas(l, h);
+  const p = piece.getContext("2d");
+  p.drawImage(flou, x - sx, y - sy, l, h, 0, 0, l, h);
+  p.globalCompositeOperation = "destination-in";
+  // Pas de fondu du côté où la box touche le bord de la slide (sinon le bord reste net).
+  const bords = [[x <= 0, x + l >= W], [y <= 0, y + h >= Hc]];
+  for (const [k, [a, b]] of ([[l, 0], [0, h]] as const).entries()) {
+    const gr = p.createLinearGradient(0, 0, a, b);
+    const n = a || b;
+    const [debut, fin] = bords[k];
+    gr.addColorStop(0, debut ? "rgba(0,0,0,1)" : "rgba(0,0,0,0)");
+    gr.addColorStop(Math.min(0.5, f / n), "rgba(0,0,0,1)");
+    gr.addColorStop(Math.max(0.5, 1 - f / n), "rgba(0,0,0,1)");
+    gr.addColorStop(1, fin ? "rgba(0,0,0,1)" : "rgba(0,0,0,0)");
+    p.fillStyle = gr;
+    p.fillRect(0, 0, l, h);
+  }
+  ctx.drawImage(piece, x, y);
+}
 async function remplacer(ctx: Ctx, [x, y, l, h]: Zone["box"], src: string) {
   const im = await image(src);
   const k = Math.max(l / im.width, h / im.height);
@@ -696,7 +730,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const [x, y, l, h] = z.box;
     if (x < 0 || y < 0 || x + l > c.width || y + h > c.height) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
-      flouter(ctx, z.box);
+      if (z.doux) adoucir(ctx, z.box, z.doux);
+      else flouter(ctx, z.box);
       continue;
     }
     if (z.type === "image") {
@@ -740,11 +775,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const hl = src ? h - 2 : Math.round((lignes.length - 1) * pasL + cap + taille * 0.78);
       const cx = x + l / 2, cy = y + h / 2;
       ctx.save();
-      ctx.fillStyle = "#FFFFFF";
+      ctx.fillStyle = z.fond ?? "#FFFFFF";
       ctx.beginPath();
       ctx.roundRect(Math.round(cx - lw / 2), Math.round(cy - hl / 2), lw, hl, 11);
       ctx.fill();
-      ctx.fillStyle = "#000000";
+      ctx.fillStyle = z.encre ?? "#000000";
       // Les capitales centrées dans l'étiquette, comme les leurs (accents et jambages débordent).
       const base0 = cy - ((lignes.length - 1) * pasL) / 2 + cap / 2;
       for (const [i, ln] of lignes.entries()) ctx.fillText(ln, cx - ctx.measureText(ln).width / 2, base0 + i * pasL);

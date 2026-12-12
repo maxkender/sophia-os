@@ -1,7 +1,7 @@
 """Usage : npm run fond -- <ms-NNN> [--rapide]
 
 Retire SON texte d'une slide, SANS IA : pour chaque slide du post qui a `effacer`
-({ "zones": [[x, y, l, h], …], "seuil": 90, "dilate": 6, "tout": [[x, y, l, h]] }, en px de
+({ "zones": [[x, y, l, h], …] ou [[x, y, l, h, "noir+corail"], …] sur une chambre, "seuil": 90, "dilate": 6, "tout": [[x, y, l, h]] }, en px de
 la slide reprise, 1080 de large), un masque des pixels de son texte dans les zones : ceux qui
 s'écartent de son fond (la couleur médiane du bord de la zone) de plus de `seuil` (somme des
 écarts R+G+B) — ses capitales noires, corail et vertes et leur ombre ; élargi de `dilate` px,
@@ -32,8 +32,23 @@ for i, s in enumerate(post["slides"], start=1):
         continue
     img = cv2.imread(os.path.join(racine, s["image"]))
     masque = np.zeros(img.shape[:2], np.uint8)
-    for x, y, l, h in e.get("zones", []):
+    for z in e.get("zones", []):
+        x, y, l, h = z[:4]
         morceau = img[y : y + h, x : x + l].astype(np.int32)
+        if len(z) > 4:
+            # Sur une chambre (fond qui n'est pas uni) : seulement les pixels de SES couleurs de texte
+            # (« noir », « corail », « vert », joints par +), leur ombre prise par l'élargissement.
+            b, g, r = morceau[..., 0], morceau[..., 1], morceau[..., 2]
+            sel = np.zeros(morceau.shape[:2], bool)
+            for c in z[4].split("+"):
+                if c == "noir":
+                    sel |= (r < 70) & (g < 70) & (b < 70)
+                elif c == "corail":
+                    sel |= (r > 190) & (r - g > 70) & (r - b > 90)
+                elif c == "vert":
+                    sel |= (g > 140) & (g - r > 60)
+            masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], sel.astype(np.uint8) * 255)
+            continue
         bord = np.concatenate([morceau[:4].reshape(-1, 3), morceau[-4:].reshape(-1, 3), morceau[:, :4].reshape(-1, 3), morceau[:, -4:].reshape(-1, 3)])
         fond = np.median(bord, axis=0)
         ecart = np.abs(morceau - fond).sum(axis=2)

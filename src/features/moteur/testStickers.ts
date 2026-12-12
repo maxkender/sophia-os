@@ -17,6 +17,11 @@ export interface SlideStickerResultat {
   position: number;
   url: string;
   sticker: FamilleSticker;
+  /**
+   * 11/12, pour une pub : « slide » (la slide n'est que de la pub : retirée du post), « sticker » (collé sur une photo
+   * du post : effacé) ou « ecran » (l'écran d'appli prend l'image : une autre photo).
+   */
+  forme?: "slide" | "sticker" | "ecran";
   /** Texte que l'OCR d'import aurait gardé ("" pour une slide à sticker pub). */
   texte: string;
   erreur?: string;
@@ -24,8 +29,12 @@ export interface SlideStickerResultat {
 
 export interface StickerTestResultat {
   id: string;
-  /** Au moins une slide à sticker pub : le TikTok ne serait pas importé. */
+  /** Sticker pub sur la couverture, ou deux slides promo : le TikTok ne serait pas importé. */
   rejete: boolean;
+  /** 11/12 : une seule slide promo gardée, hors couverture : importé, son sticker effacé (ou son image remplacée). */
+  promo?: number | null;
+  /** 11/12 : les slides qui ne sont que de la pub, retirées du post. */
+  retirees?: number[];
   /** Au moins une slide à sticker de contenu (importé quand même). */
   contenu: boolean;
   slides: SlideStickerResultat[];
@@ -73,8 +82,10 @@ export async function enParallele<T>(
 export interface BilanStickers {
   total: number;
   termines: number;
-  /** Rejetés : au moins un sticker pub. */
+  /** Rejetés : sticker pub sur la couverture, ou deux slides promo. */
   rejetes: number;
+  /** Importés avec leur slide promo remplacée (une seule, hors couverture). */
+  promos: number;
   /** Importés avec au moins un sticker de contenu (et aucune pub). */
   contenus: number;
   /** Importés sans aucun sticker. */
@@ -92,6 +103,7 @@ export function bilanStickers(
     total: slideshows.length,
     termines: 0,
     rejetes: 0,
+    promos: 0,
     contenus: 0,
     propres: 0,
     erreurs: 0,
@@ -104,6 +116,7 @@ export function bilanStickers(
       const r = etat.resultat;
       bilan.termines += 1;
       if (r.rejete) bilan.rejetes += 1;
+      else if (r.promo != null) bilan.promos += 1;
       else if (r.contenu) bilan.contenus += 1;
       else bilan.propres += 1;
       bilan.slidesPub += r.slides.filter((x) => x.sticker === "pub").length;
@@ -116,9 +129,11 @@ export function bilanStickers(
   return bilan;
 }
 
-/** Rang d'affichage : rejetés (pub), stickers de contenu, erreurs, en cours, propres. */
+/** Rang d'affichage : rejetés (pub), slide promo remplacée ou stickers de contenu, erreurs, en cours, propres. */
 function rang(etat: EtatStickerTest | undefined): number {
-  if (etat?.statut === "ok") return etat.resultat.rejete ? 0 : etat.resultat.contenu ? 1 : 4;
+  if (etat?.statut === "ok") {
+    return etat.resultat.rejete ? 0 : etat.resultat.promo != null || etat.resultat.contenu ? 1 : 4;
+  }
   if (etat?.statut === "erreur") return 2;
   return 3;
 }

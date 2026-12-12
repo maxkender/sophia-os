@@ -37,11 +37,16 @@ export const BANDE = { x: 0, y: 555, l: 1080, h: 810 } as const;
 
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Mynerve-Regular.ttf"), "Mynerve");
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Arimo-Regular.ttf"), "Arimo");
+// Ses sous-titres gras (« Life is this. ») et sa carte grasse en dégradé (« INSPIRED BY THE FEAR… ») : Inter (SIL OFL 1.1).
+GlobalFonts.registerFromPath(join(RACINE, "polices", "Inter-Bold.otf"), "InterGras");
+GlobalFonts.registerFromPath(join(RACINE, "polices", "Inter-ExtraBold.otf"), "InterTresGras");
 
 export type Texte = {
   style: "carte" | "sous-titre" | "libre";
   /** « libre » : police, couleur (#fff par défaut), alignement, x (gauche, ou centre si « centre »), largeur, interligne (× taille), etroit (échelle horizontale), capitales ; y = ligne de base de la 1re ligne, ou le bloc centré dans la bande sans y. */
-  police?: "Arimo" | "Mynerve";
+  police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras";
+  /** « libre » : un dégradé vertical du haut au bas du bloc de texte, à la place de `couleur`. */
+  degrade?: [string, string];
   couleur?: string;
   alignement?: "gauche" | "centre" | "justifie";
   x?: number;
@@ -61,14 +66,15 @@ export type Slide = {
   image: string;
   fond?: string;
   /** Pour `npm run fond` : le rectangle où retirer ses lettres claires ([x, y, l, h] sur 1080 × 1920) et le seuil de clarté. */
-  effacer?: { zone: [number, number, number, number]; seuil?: number; dilate?: number };
+  effacer?: Effacer | Effacer[];
   tableau?: { src: string; /** centre (x, y) et largeur l du cadrage 4:3, de 0 à 1 ; tout le tableau par défaut */ cadre?: [number, number, number] };
   flous?: [number, number, number, number][];
   /** Un aplat de sa couleur de fond ([x, y, l, h], la bande par défaut) : ce qu'il couvre disparaît (le nom, le @ et l'avatar d'un tweet). */
   aplat?: Aplat | Aplat[];
-  texte?: Texte;
+  texte?: Texte | Texte[];
   artura?: boolean;
 };
+export type Effacer = { zone: [number, number, number, number]; seuil?: number; dilate?: number; sombre?: boolean };
 export type Aplat = { couleur: string; zone?: [number, number, number, number] };
 export type Source = { source: string; url?: string; slide?: number; met?: string; banque?: string };
 export type Post = {
@@ -90,11 +96,12 @@ export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
 export const estSlideApp = (s: Slide) => s.artura === true;
-export const textesSlide = (s: Slide, langue: string) => s.texte?.textes[langue] ?? "";
+const textesDe = (s: Slide): Texte[] => (s.texte ? [s.texte].flat() : []);
+export const textesSlide = (s: Slide, langue: string) => textesDe(s).map((t) => t.textes[langue] ?? "").join("\n");
 /** Les langues où le titre, la légende et chaque texte sont écrits. */
 export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter(
-    (l) => post.titre[l]?.trim() && post.legendes[l]?.trim() && post.slides.every((s) => !s.texte || s.texte.textes[l]?.trim()),
+    (l) => post.titre[l]?.trim() && post.legendes[l]?.trim() && post.slides.every((s) => textesDe(s).every((t) => t.textes[l]?.trim())),
   );
 }
 
@@ -159,8 +166,8 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
     ctx.drawImage(morceau, x, y);
   }
 
-  const t = s.texte;
-  if (t) {
+  // Plusieurs textes sur une slide (ses deux sous-titres de Suits) : un tableau de `texte`.
+  for (const t of s.texte ? [s.texte].flat() : []) {
     const texte = t.textes[langue];
     if (!texte?.trim()) throw new Error(`texte ${langue} manquant`);
     ctx.fillStyle = "#ffffff";
@@ -182,6 +189,12 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
       }
       const pas = taille * (t.interligne ?? 1.25);
       const haut = t.y ?? BANDE.y + BANDE.h / 2 - ((ls.length - 1) * pas) / 2 + taille * 0.36;
+      if (t.degrade) {
+        const g = ctx.createLinearGradient(0, haut - taille * 0.75, 0, haut + (ls.length - 1) * pas);
+        g.addColorStop(0, t.degrade[0]);
+        g.addColorStop(1, t.degrade[1]);
+        ctx.fillStyle = g;
+      }
       const centre = t.alignement === "centre";
       ctx.textAlign = centre ? "center" : "left";
       ctx.save();
@@ -208,7 +221,7 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
       ls.forEach((ligne, i) => ctx.fillText(ligne, L / 2, haut + i * pas));
     } else {
       const taille = t.taille ?? 36;
-      ctx.font = `${taille}px Arimo`;
+      ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
       ctx.shadowColor = "rgba(0,0,0,0.55)";
       ctx.shadowBlur = 6;
       ctx.shadowOffsetY = 1;

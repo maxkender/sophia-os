@@ -1,0 +1,255 @@
+{
+  "source_id": "fb-004",
+  "compte": "intellectuelathlete",
+  "source": {
+    "url": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+    "vues": 289000,
+    "publie_le": "2026-11-11",
+    "accroche": "pov : Lifemaxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+  "titre": "pov : Lifemaxxing #lifemaxxing #lockin #productivity #discipline #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7680674109893643040",
+  "inspirations": [],
+  "notes": "Remake d un post de @intellectuelathlete, compte modèle ajouté au label (289 k, 11/11, 10 slides, en tête de « Posts prouvés à refaire »). Son format : seule la couverture porte un texte (« pov : Lifemaxxing », jaune pâle), ses autres slides sont des photos sans texte. Le guichet exige un texte par slide : chacune reçoit une courte activité en anglais, sans durée inventée. Ses photos recadrées en 9:16, son texte de couverture effacé (masque jaune). Floutés : la barre des tâches et ses icônes d applis (couverture), la marque des disques de la salle (gym), le sigle du club et le logo d un t-shirt (MMA). Ne sont pas reprises : sa slide coworking (des inconnus de face, Gmail et d autres onglets lisibles), sa slide labo (logo HP, IDE et barre des tâches), ses captures Google Health, Strava et Zetamac. Slide 3, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur un bol poulet curry et riz de la banque (0aada4d9), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label. Sa référence est sa propre image.",
+  "images": {
+    "images/source/7706898271511383328/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+      "slide": 1
+    },
+    "images/source/7706898271511383328/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+      "slide": 2
+    },
+    "images/source/7706898271511383328/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+      "slide": 6
+    },
+    "images/source/7706898271511383328/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+      "slide": 7
+    },
+    "images/source/7706898271511383328/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7706898271511383328",
+      "slide": 9
+    },
+    "images/banque/bol-poulet-curry-riz.jpg": {
+      "source": "banque",
+      "banque": "0aada4d9-9632-4e03-be20-6419b14f5509"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7706898271511383328/1.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            285,
+            915,
+            510,
+            90
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "barre-taches",
+          "type": "flou",
+          "box": [
+            200,
+            420,
+            880,
+            85
+          ],
+          "doux": 8
+        },
+        {
+          "id": "logo-windows",
+          "type": "flou",
+          "box": [
+            230,
+            428,
+            65,
+            55
+          ],
+          "doux": 8
+        },
+        {
+          "id": "logo-droite",
+          "type": "flou",
+          "box": [
+            1005,
+            430,
+            75,
+            65
+          ],
+          "doux": 8
+        },
+        {
+          "id": "logo-teams",
+          "type": "flou",
+          "box": [
+            955,
+            430,
+            70,
+            65
+          ],
+          "doux": 8
+        }
+      ],
+      "texte_overlay": "pov : Lifemaxxing",
+      "legende_banque": "a backlit laptop keyboard and a coding screen above an open notebook with handwritten code and a pen, at night",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-004/1.jpg",
+      "media_id": "5a6314bd-81e4-4e5e-a16a-1efed240cb8f"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7706898271511383328/2.jpg",
+      "zones": [
+        {
+          "id": "disque-1",
+          "type": "flou",
+          "box": [
+            485,
+            1095,
+            100,
+            90
+          ],
+          "doux": 3
+        },
+        {
+          "id": "disque-2",
+          "type": "flou",
+          "box": [
+            95,
+            1145,
+            120,
+            120
+          ],
+          "doux": 3
+        },
+        {
+          "id": "disque-3",
+          "type": "flou",
+          "box": [
+            855,
+            1115,
+            100,
+            100
+          ],
+          "doux": 3
+        },
+        {
+          "id": "disque-4",
+          "type": "flou",
+          "box": [
+            595,
+            1025,
+            40,
+            50
+          ],
+          "doux": 3
+        }
+      ],
+      "texte_overlay": "Early gym session",
+      "legende_banque": "a dark gym at night with blue lights, weight racks, a turf lane and an incline bench",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-004/2.jpg",
+      "media_id": "69b3d1b4-e44f-4d13-9a3c-14490010a7eb"
+    },
+    {
+      "position": 3,
+      "image": "images/banque/bol-poulet-curry-riz.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a white bowl of chicken curry with white rice and herbs on a dark table",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-004/3.jpg",
+      "media_id": "54a8247b-307e-44a3-af90-1637ed632cf9"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7706898271511383328/6.jpg",
+      "zones": [
+        {
+          "id": "sigle",
+          "type": "flou",
+          "box": [
+            0,
+            740,
+            60,
+            150
+          ],
+          "doux": 8
+        },
+        {
+          "id": "logo-tshirt",
+          "type": "flou",
+          "box": [
+            830,
+            990,
+            110,
+            80
+          ],
+          "doux": 6
+        },
+        {
+          "id": "sac",
+          "type": "flou",
+          "box": [
+            650,
+            955,
+            60,
+            80
+          ],
+          "doux": 6
+        },
+        {
+          "id": "enseigne",
+          "type": "flou",
+          "box": [
+            985,
+            915,
+            60,
+            70
+          ],
+          "doux": 6
+        }
+      ],
+      "texte_overlay": "MMA training",
+      "legende_banque": "a dark martial arts gym with mats, punching bags and people sparring under a ring light, a big fighter mural on the wall",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-004/4.jpg",
+      "media_id": "230f25f7-9569-4943-9d43-2535f153ca7a"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7706898271511383328/7.jpg",
+      "zones": [],
+      "texte_overlay": "Recovery bowl",
+      "legende_banque": "a hand holding a bowl of yogurt with strawberries, banana slices and peanuts above a wooden floor",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-004/5.jpg",
+      "media_id": "b33eee42-4747-4f0b-80e7-f501cea92d9f"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7706898271511383328/9.jpg",
+      "zones": [],
+      "texte_overlay": "Late night notes",
+      "legende_banque": "a tablet with colourful handwritten math notes under a backlit laptop keyboard and a coding screen, at night",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-004/6.jpg",
+      "media_id": "15283888-0c02-41bf-86ae-6b79f71b7527"
+    }
+  ]
+}

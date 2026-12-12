@@ -544,6 +544,22 @@ function Stock({ label, servies, applications, centPodz }: { label: LabelMoteur;
  */
 export function AdminLabelPage() {
   const { id } = useParams<{ id: string }>();
+  const { t } = useTranslation();
+  const retour = (
+    <Link to="/admin/labels" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
+      <ArrowLeft className="size-3.5" aria-hidden />
+      {t("labelsPage.page.retour")}
+    </Link>
+  );
+  return <FicheLabel id={id} retour={retour} />;
+}
+
+/**
+ * La fiche d'un label, telle que sa page la montre. 11/12 (Max) : la Bible l'ouvre aussi dans un panneau, depuis le
+ * titre d'un label des propositions ; on la ferme et on retrouve la Bible où on l'avait laissée. `retour` : le lien
+ * de la page (rien dans le panneau, qui a sa croix).
+ */
+export function FicheLabel({ id, retour = null }: { id: string | undefined; retour?: React.ReactNode }) {
   const { t, i18n } = useTranslation();
   const langue = localeDate(i18n.language);
   const qc = useQueryClient();
@@ -558,12 +574,6 @@ export function AdminLabelPage() {
     onSuccess: () => qc.invalidateQueries({ queryKey: ["labels"] }),
   });
 
-  const retour = (
-    <Link to="/admin/labels" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
-      <ArrowLeft className="size-3.5" aria-hidden />
-      {t("labelsPage.page.retour")}
-    </Link>
-  );
   const label = labels.data?.find((l) => l.id === id);
   if (labels.isPending) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
   if (labels.isError) return <p className="text-sm text-destructive">{(labels.error as Error).message}</p>;

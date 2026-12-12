@@ -1,0 +1,859 @@
+{
+  "id": "pe-013",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+    "vues": 28400,
+    "publie_le": "2026-11-24",
+    "accroche": "rules for people who get attached too fast (what helped me slow my heart down)"
+  },
+  "titre": {
+    "en": "rules for people who get attached too fast",
+    "hu": "szabályok azoknak, akik túl gyorsan kötődnek",
+    "sr": "pravila za one koji se prebrzo vežu",
+    "it": "regole per chi si affeziona troppo in fretta",
+    "pt-BR": "regras para quem se apega rápido demais",
+    "ro": "reguli pentru cele care se atașează prea repede",
+    "el": "κανόνες για όσες δένονται πολύ γρήγορα"
+  },
+  "legendes": {
+    "en": "what helped me slow my heart down #relationships #attachment #dating #journaling #healing",
+    "hu": "ami segített lelassítani a szívem\n\n#kapcsolatok #kötődés #randizás #napló #gyógyulás",
+    "sr": "šta mi je pomoglo da usporim srce\n\n#veze #vezivanje #izlasci #dnevnik #isceljenje",
+    "it": "cosa mi ha aiutata a rallentare il cuore\n\n#relazioni #attaccamento #appuntamenti #diario #guarigione",
+    "pt-BR": "o que me ajudou a desacelerar o coração\n\n#relacionamentos #apego #encontros #diario #cura",
+    "ro": "ce m-a ajutat să-mi încetinesc inima\n\n#relații #atașament #întâlniri #jurnal #vindecare",
+    "el": "τι με βοήθησε να επιβραδύνω την καρδιά μου\n\n#σχέσεις #δέσιμο #ραντεβού #ημερολόγιο #ίαση"
+  },
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7679226445285165845"
+  },
+  "notes": "sa police étroite (Archivo Narrow, le grec en Fira Sans Condensed) ; son @ de la dernière slide retiré",
+  "images": {
+    "images/source/7711784154697878797/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 1
+    },
+    "images/source/7711784154697878797/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 2
+    },
+    "images/source/7711784154697878797/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 3
+    },
+    "images/source/7711784154697878797/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 4
+    },
+    "images/source/7711784154697878797/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 5
+    },
+    "images/source/7711784154697878797/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 6
+    },
+    "images/source/7711784154697878797/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7711784154697878797",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/renoir-charpentier.jpg": {
+      "musee": "The Met",
+      "id": "438815",
+      "titre": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
+      "artiste": "Auguste Renoir",
+      "date": "1878",
+      "url": "https://www.metmuseum.org/art/collection/search/438815"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          90,
+          205,
+          870,
+          175
+        ],
+        [
+          90,
+          1000,
+          710,
+          72
+        ]
+      ],
+      "obstacles": [
+        [
+          99,
+          416,
+          529,
+          553
+        ],
+        [
+          737,
+          629,
+          134,
+          133
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 100,
+          "base": 270,
+          "taille": 70,
+          "pas": 94,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.75,
+          "souligne": [
+            0.086,
+            0.04
+          ],
+          "lignesFixes": true
+        },
+        {
+          "id": "s",
+          "x": 99,
+          "base": 1050,
+          "taille": 50,
+          "pas": 60,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.75,
+          "souligne": [
+            0.12,
+            0.04
+          ],
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7711784154697878797/1.jpg",
+      "en": {
+        "t": "rules for people who get attached\ntoo fast",
+        "s": "(what helped me _slow my heart down_)"
+      },
+      "hu": {
+        "t": "szabályok azoknak, akik\ntúl gyorsan kötődnek",
+        "s": "(ami segített _lelassítani a szívem_)"
+      },
+      "sr": {
+        "t": "pravila za one koji se\nprebrzo vežu",
+        "s": "(šta mi je pomoglo _da usporim srce_)"
+      },
+      "it": {
+        "t": "regole per chi si affeziona\ntroppo in fretta",
+        "s": "(cosa mi ha aiutata _a rallentare il cuore_)"
+      },
+      "pt-BR": {
+        "t": "regras para quem se apega\nrápido demais",
+        "s": "(o que me ajudou _a desacelerar o coração_)"
+      },
+      "ro": {
+        "t": "reguli pentru cele care se atașează\nprea repede",
+        "s": "(ce m-a ajutat _să-mi încetinesc inima_)"
+      },
+      "el": {
+        "t": "κανόνες για όσες δένονται\nπολύ γρήγορα",
+        "s": "(τι με βοήθησε _να επιβραδύνω την καρδιά μου_)"
+      }
+    },
+    {
+      "efface": [
+        [
+          90,
+          200,
+          490,
+          72
+        ],
+        [
+          90,
+          290,
+          470,
+          240
+        ],
+        [
+          447,
+          705,
+          575,
+          240
+        ]
+      ],
+      "obstacles": [
+        [
+          577,
+          289,
+          323,
+          383
+        ],
+        [
+          97,
+          705,
+          345,
+          352
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 99,
+          "base": 250,
+          "taille": 50,
+          "pas": 67,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.12,
+            0.04
+          ],
+          "lignesFixes": true
+        },
+        {
+          "id": "c",
+          "x": 99,
+          "base": 325,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 460,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        },
+        {
+          "id": "l",
+          "x": 457,
+          "base": 742,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 560,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        }
+      ],
+      "image": "images/source/7711784154697878797/2.jpg",
+      "en": {
+        "t": "1.intensity is not intimacy",
+        "c": "you talk all day, share everything in the first week, and it feels like fate. but moving fast often isn't connection; it's _the relief of finally not feeling alone_.",
+        "l": "— _chemistry is a spark, not a foundation_\n— a great first week proves nothing\n— real closeness takes seasons, not days\n— if it's real, it can survive slowing down\n— let time do its job"
+      },
+      "hu": {
+        "t": "1.az intenzitás nem intimitás",
+        "c": "egész nap beszélgettek, az első héten mindent megosztotok, és sorsszerűnek tűnik. de a gyorsaság sokszor nem kapcsolat; _csak megkönnyebbülés, hogy végre nem vagy egyedül_.",
+        "l": "— _a kémia szikra, nem alap_\n— egy jó első hét semmit sem bizonyít\n— az igazi közelséghez évszakok kellenek, nem napok\n— ha igazi, kibírja a lassítást\n— hagyd, hogy az idő tegye a dolgát"
+      },
+      "sr": {
+        "t": "1.intenzitet nije bliskost",
+        "c": "pričate ceo dan, delite sve već prve nedelje, i deluje kao sudbina. ali brzina često nije povezanost; to je _olakšanje što konačno nisi sama_.",
+        "l": "— _hemija je iskra, ne temelj_\n— sjajna prva nedelja ništa ne dokazuje\n— prava bliskost traje godišnja doba, ne dane\n— ako je pravo, preživeće usporavanje\n— pusti vreme da radi svoje"
+      },
+      "it": {
+        "t": "1.l'intensità non è intimità",
+        "c": "parlate tutto il giorno, vi raccontate tutto la prima settimana e sembra destino. ma andare veloci spesso non è connessione; è _il sollievo di non sentirti più sola_.",
+        "l": "— _la chimica è una scintilla, non una base_\n— una prima settimana perfetta non prova niente\n— la vera vicinanza vuole stagioni, non giorni\n— se è vero, regge anche il rallentare\n— lascia che il tempo faccia il suo lavoro"
+      },
+      "pt-BR": {
+        "t": "1.intensidade não é intimidade",
+        "c": "vocês conversam o dia todo, contam tudo na primeira semana, e parece destino. mas ir rápido muitas vezes não é conexão; é _o alívio de finalmente não se sentir sozinha_.",
+        "l": "— _química é uma faísca, não uma base_\n— uma primeira semana incrível não prova nada\n— proximidade de verdade leva estações, não dias\n— se for real, aguenta ir mais devagar\n— deixe o tempo fazer o trabalho dele"
+      },
+      "ro": {
+        "t": "1.intensitatea nu e intimitate",
+        "c": "vorbiți toată ziua, vă spuneți totul din prima săptămână și pare destin. dar graba de multe ori nu e conexiune; e _ușurarea că, în sfârșit, nu te mai simți singură_.",
+        "l": "— _chimia e o scânteie, nu o fundație_\n— o primă săptămână grozavă nu dovedește nimic\n— apropierea reală cere anotimpuri, nu zile\n— dacă e real, rezistă și când încetinești\n— lasă timpul să-și facă treaba"
+      },
+      "el": {
+        "t": "1.η ένταση δεν είναι οικειότητα",
+        "c": "μιλάτε όλη μέρα, τα λέτε όλα από την πρώτη εβδομάδα και μοιάζει με μοίρα. όμως η βιασύνη συχνά δεν είναι σύνδεση· είναι _η ανακούφιση που επιτέλους δεν νιώθεις μόνη_.",
+        "l": "— _η χημεία είναι σπίθα, όχι θεμέλιο_\n— μια τέλεια πρώτη εβδομάδα δεν αποδεικνύει τίποτα\n— η αληθινή εγγύτητα θέλει εποχές, όχι μέρες\n— αν είναι αληθινό, αντέχει να πάει πιο αργά\n— άφησε τον χρόνο να κάνει τη δουλειά του"
+      }
+    },
+    {
+      "efface": [
+        [
+          90,
+          200,
+          845,
+          75
+        ],
+        [
+          90,
+          292,
+          430,
+          285
+        ],
+        [
+          88,
+          795,
+          700,
+          240
+        ]
+      ],
+      "obstacles": [
+        [
+          648,
+          295,
+          333,
+          443
+        ],
+        [
+          100,
+          614,
+          156,
+          141
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 99,
+          "base": 250,
+          "taille": 50,
+          "pas": 67,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.12,
+            0.04
+          ],
+          "lignesFixes": true
+        },
+        {
+          "id": "c",
+          "x": 99,
+          "base": 327,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 420,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        },
+        {
+          "id": "l",
+          "x": 98,
+          "base": 833,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 880,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        }
+      ],
+      "image": "images/source/7711784154697878797/3.jpg",
+      "en": {
+        "t": "2.stop writing their whole story _after one date_",
+        "c": "you picture the trips, the names of your future dog, the way you'll introduce them to your friends. you fall for _the version you created_, not the person sitting across from you.",
+        "l": "— get to know them before you get attached to them\n— don't fill the gaps with fantasy\n— _potential is not a personality_\n— watch what they do, not what you hope\n— a stranger is still a stranger, even a cute one"
+      },
+      "hu": {
+        "t": "2.ne írd meg a történetét _egy randi után_",
+        "c": "elképzeled az utazásokat, a leendő kutyátok nevét, ahogy bemutatod a barátaidnak. _az általad kitalált változatba_ szeretsz bele, nem abba, aki veled szemben ül.",
+        "l": "— ismerd meg, mielőtt kötődni kezdesz\n— ne töltsd ki a hézagokat fantáziával\n— _a lehetőség nem személyiség_\n— azt figyeld, amit tesz, ne azt, amit remélsz\n— egy idegen akkor is idegen, ha cuki"
+      },
+      "sr": {
+        "t": "2.ne piši celu priču _posle jednog sastanka_",
+        "c": "zamišljaš putovanja, ime vašeg budućeg psa, kako ćeš ga upoznati s prijateljima. zaljubljuješ se u _verziju koju si sama stvorila_, a ne u osobu preko puta tebe.",
+        "l": "— upoznaj ga pre nego što se vežeš za njega\n— ne popunjavaj praznine maštom\n— _potencijal nije ličnost_\n— gledaj šta radi, a ne čemu se nadaš\n— stranac je i dalje stranac, čak i kad je sladak"
+      },
+      "it": {
+        "t": "2.non scrivere tutta la storia _dopo un appuntamento_",
+        "c": "immagini i viaggi, il nome del vostro futuro cane, come lo presenterai alle tue amiche. ti innamori della _versione che hai creato tu_, non della persona seduta davanti a te.",
+        "l": "— conoscilo prima di affezionarti\n— non riempire i vuoti con la fantasia\n— _il potenziale non è una personalità_\n— guarda cosa fa, non cosa speri\n— uno sconosciuto resta uno sconosciuto, anche se carino"
+      },
+      "pt-BR": {
+        "t": "2.não escreva a história toda _depois de um encontro_",
+        "c": "você imagina as viagens, o nome do futuro cachorro de vocês, o jeito que vai apresentá-lo às suas amigas. você se apaixona pela _versão que você criou_, não pela pessoa na sua frente.",
+        "l": "— conheça antes de se apegar\n— não preencha as lacunas com fantasia\n— _potencial não é personalidade_\n— observe o que ele faz, não o que você espera\n— um estranho ainda é um estranho, mesmo fofo"
+      },
+      "ro": {
+        "t": "2.nu-i scrie toată povestea _după o întâlnire_",
+        "c": "îți imaginezi călătoriile, numele viitorului vostru câine, cum îl vei prezenta prietenelor tale. te îndrăgostești de _versiunea creată de tine_, nu de persoana din fața ta.",
+        "l": "— cunoaște-l înainte să te atașezi\n— nu umple golurile cu fantezii\n— _potențialul nu e personalitate_\n— uită-te la ce face, nu la ce speri\n— un străin e tot un străin, chiar și drăguț"
+      },
+      "el": {
+        "t": "2.μη γράφεις όλη την ιστορία _μετά από ένα ραντεβού_",
+        "c": "φαντάζεσαι τα ταξίδια, το όνομα του μελλοντικού σας σκύλου, πώς θα τον γνωρίσεις στις φίλες σου. ερωτεύεσαι _την εκδοχή που έφτιαξες εσύ_, όχι τον άνθρωπο απέναντί σου.",
+        "l": "— γνώρισέ τον πριν δεθείς μαζί του\n— μη γεμίζεις τα κενά με φαντασία\n— _η δυναμική δεν είναι προσωπικότητα_\n— κοίτα τι κάνει, όχι τι ελπίζεις\n— ένας άγνωστος μένει άγνωστος, κι ας είναι γλυκός"
+      }
+    },
+    {
+      "efface": [
+        [
+          90,
+          200,
+          600,
+          135
+        ],
+        [
+          509,
+          355,
+          465,
+          285
+        ],
+        [
+          88,
+          780,
+          600,
+          335
+        ]
+      ],
+      "obstacles": [
+        [
+          98,
+          362,
+          306,
+          381
+        ],
+        [
+          718,
+          783,
+          263,
+          342
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 99,
+          "base": 250,
+          "taille": 50,
+          "pas": 67,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.12,
+            0.04
+          ],
+          "lignesFixes": true
+        },
+        {
+          "id": "c",
+          "x": 519,
+          "base": 392,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 450,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        },
+        {
+          "id": "l",
+          "x": 98,
+          "base": 820,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 590,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        }
+      ],
+      "image": "images/source/7711784154697878797/4.jpg",
+      "en": {
+        "t": "3.keep your life loud\nwhile you get to know someone",
+        "c": "when someone new arrives, it's tempting to clear your whole schedule for them. but the moment they become your only plan, _every late reply starts to feel like a disaster_.",
+        "l": "— keep your friends, your routines, your hobbies\n— don't cancel plans for a maybe\n— a full life makes attachment slower and wiser\n— _they should add to your life, not become it_\n— the right person fits into your world"
+      },
+      "hu": {
+        "t": "3.maradjon hangos az életed,\namíg megismersz valakit",
+        "c": "amikor valaki új érkezik, csábító kiüríteni miatta az egész naptáradat. de amint ő lesz az egyetlen terved, _minden késő válasz katasztrófának tűnik_.",
+        "l": "— tartsd meg a barátaidat, a szokásaidat, a hobbijaidat\n— ne mondj le terveket egy talán miatt\n— a teli élet lassabbá és bölcsebbé teszi a kötődést\n— _tegyen hozzá az életedhez, ne váljon azzá_\n— a megfelelő ember beleillik a világodba"
+      },
+      "sr": {
+        "t": "3.neka ti život ostane glasan\ndok nekoga upoznaješ",
+        "c": "kad se pojavi neko nov, primamljivo je da mu raščistiš ceo raspored. ali čim postane tvoj jedini plan, _svaki kasni odgovor počne da deluje kao katastrofa_.",
+        "l": "— zadrži prijatelje, rutine i hobije\n— ne otkazuj planove zbog možda\n— pun život čini vezivanje sporijim i mudrijim\n— _treba da ti dopuni život, ne da postane on_\n— prava osoba se uklapa u tvoj svet"
+      },
+      "it": {
+        "t": "3.tieni la tua vita rumorosa\nmentre conosci qualcuno",
+        "c": "quando arriva qualcuno di nuovo, è allettante liberare tutta l'agenda per lui. ma appena diventa il tuo unico piano, _ogni risposta in ritardo sembra un disastro_.",
+        "l": "— tieni le tue amiche, le tue abitudini, i tuoi hobby\n— non annullare i piani per un forse\n— una vita piena rende il legame più lento e saggio\n— _deve aggiungersi alla tua vita, non diventarla_\n— la persona giusta entra nel tuo mondo"
+      },
+      "pt-BR": {
+        "t": "3.mantenha sua vida barulhenta\nenquanto conhece alguém",
+        "c": "quando alguém novo chega, é tentador esvaziar toda a agenda por ele. mas no momento em que ele vira seu único plano, _cada resposta atrasada começa a parecer um desastre_.",
+        "l": "— mantenha suas amigas, sua rotina, seus hobbies\n— não cancele planos por um talvez\n— uma vida cheia deixa o apego mais lento e sábio\n— _ele deve somar à sua vida, não virar ela_\n— a pessoa certa cabe no seu mundo"
+      },
+      "ro": {
+        "t": "3.ține-ți viața zgomotoasă\ncât timp cunoști pe cineva",
+        "c": "când apare cineva nou, e tentant să-ți golești tot programul pentru el. dar din clipa în care devine singurul tău plan, _fiecare răspuns întârziat pare un dezastru_.",
+        "l": "— păstrează-ți prietenele, rutinele, hobby-urile\n— nu anula planuri pentru un poate\n— o viață plină face atașamentul mai lent și mai înțelept\n— _el trebuie să-ți completeze viața, nu să devină ea_\n— omul potrivit încape în lumea ta"
+      },
+      "el": {
+        "t": "3.κράτα τη ζωή σου γεμάτη\nόσο γνωρίζεις κάποιον",
+        "c": "όταν έρχεται κάποιος καινούργιος, είναι δελεαστικό να αδειάσεις όλο σου το πρόγραμμα γι' αυτόν. όμως μόλις γίνει το μόνο σου σχέδιο, _κάθε αργή απάντηση μοιάζει με καταστροφή_.",
+        "l": "— κράτα τις φίλες σου, τις συνήθειες, τα χόμπι σου\n— μην ακυρώνεις σχέδια για ένα ίσως\n— μια γεμάτη ζωή κάνει το δέσιμο πιο αργό και σοφό\n— _να προσθέτει στη ζωή σου, όχι να γίνει αυτή_\n— ο σωστός άνθρωπος χωράει στον κόσμο σου"
+      }
+    },
+    {
+      "efface": [
+        [
+          90,
+          210,
+          600,
+          62
+        ],
+        [
+          426,
+          303,
+          445,
+          245
+        ],
+        [
+          590,
+          647,
+          400,
+          263
+        ],
+        [
+          88,
+          655,
+          445,
+          425
+        ],
+        [
+          490,
+          1045,
+          222,
+          72
+        ],
+        [
+          95,
+          1115,
+          490,
+          95
+        ],
+        [
+          95,
+          300,
+          313,
+          313
+        ]
+      ],
+      "obstacles": [
+        [
+          98,
+          305,
+          303,
+          303
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 99,
+          "base": 260,
+          "taille": 50,
+          "pas": 67,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.12,
+            0.04
+          ],
+          "lignesFixes": true
+        },
+        {
+          "id": "c",
+          "x": 436,
+          "base": 341,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 430,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        },
+        {
+          "id": "l",
+          "x": 98,
+          "base": 693,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 430,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/renoir-charpentier.jpg",
+        "a": [
+          98,
+          305,
+          303,
+          303
+        ],
+        "cadrage": [
+          0.5,
+          0.4
+        ]
+      },
+      "image": "images/source/7711784154697878797/5.jpg",
+      "en": {
+        "t": "4.give the feeling somewhere to go",
+        "c": "when you get attached fast, everything feels urgent. learning one painting first gives you _a pause between the impulse and the text_ you'll regret at 2am.",
+        "l": "— _urgency is a feeling, not a fact_\n— sleep on big declarations\n— not every feeling needs to be sent\n— (i open the Artura app for this; one painting at a time, i'm slowly becoming an expert in something that's only mine)"
+      },
+      "hu": {
+        "t": "4.adj helyet az érzésnek",
+        "c": "ha gyorsan kötődsz, minden sürgősnek tűnik. ha előbb megtanulsz egy festményt, _szünetet kapsz a késztetés és az üzenet között_, amit hajnali kettőkor megbánnál.",
+        "l": "— _a sürgetés érzés, nem tény_\n— aludj rá a nagy vallomásokra\n— nem minden érzést kell elküldeni\n— (ilyenkor megnyitom az Artura appot; egyszerre egy festményt tanulok meg, és lassan szakértője leszek valaminek, ami csak az enyém)"
+      },
+      "sr": {
+        "t": "4.daj osećaju gde da ode",
+        "c": "kad se brzo vežeš, sve deluje hitno. kad prvo naučiš jednu sliku, dobiješ _pauzu između impulsa i poruke_ zbog koje bi se kajala u dva ujutru.",
+        "l": "— _hitnost je osećaj, ne činjenica_\n— prespavaj velike izjave\n— ne mora svaki osećaj da se pošalje\n— (za to otvorim aplikaciju Artura; učim jednu po jednu sliku i polako postajem stručnjakinja za nešto što je samo moje)"
+      },
+      "it": {
+        "t": "4.dai all'emozione un posto dove andare",
+        "c": "quando ti affezioni in fretta, tutto sembra urgente. imparare prima un dipinto ti dà _una pausa tra l'impulso e il messaggio_ di cui ti pentiresti alle 2 di notte.",
+        "l": "— _l'urgenza è una sensazione, non un fatto_\n— dormici su prima delle grandi dichiarazioni\n— non ogni emozione va inviata\n— (per questo apro l'app Artura; imparo un dipinto alla volta e piano piano sto diventando esperta di qualcosa che è solo mio)"
+      },
+      "pt-BR": {
+        "t": "4.dê um lugar para o sentimento ir",
+        "c": "quando você se apega rápido, tudo parece urgente. aprender uma pintura antes te dá _uma pausa entre o impulso e a mensagem_ de que você se arrependeria às 2 da manhã.",
+        "l": "— _urgência é um sentimento, não um fato_\n— durma antes de grandes declarações\n— nem todo sentimento precisa ser enviado\n— (para isso eu abro o app Artura; aprendo uma pintura de cada vez e aos poucos estou virando especialista em algo que é só meu)"
+      },
+      "ro": {
+        "t": "4.dă-i emoției un loc unde să meargă",
+        "c": "când te atașezi repede, totul pare urgent. să înveți întâi un tablou îți dă _o pauză între impuls și mesajul_ pe care l-ai regreta la 2 noaptea.",
+        "l": "— _urgența e o senzație, nu un fapt_\n— dormi o noapte peste declarațiile mari\n— nu orice emoție trebuie trimisă\n— (pentru asta deschid aplicația Artura; învăț câte un tablou și încet devin expertă în ceva ce e doar al meu)"
+      },
+      "el": {
+        "t": "4.δώσε στο συναίσθημα κάπου να πάει",
+        "c": "όταν δένεσαι γρήγορα, όλα μοιάζουν επείγοντα. αν μάθεις πρώτα έναν πίνακα, κερδίζεις _μια παύση ανάμεσα στην παρόρμηση και στο μήνυμα_ που θα μετάνιωνες στις 2 το πρωί.",
+        "l": "— _η βιασύνη είναι συναίσθημα, όχι γεγονός_\n— κοιμήσου πριν από μεγάλες δηλώσεις\n— δεν χρειάζεται να σταλεί κάθε συναίσθημα\n— (γι' αυτό ανοίγω την εφαρμογή Artura· μαθαίνω έναν πίνακα τη φορά και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου)"
+      }
+    },
+    {
+      "efface": [
+        [
+          90,
+          200,
+          870,
+          75
+        ],
+        [
+          90,
+          288,
+          890,
+          145
+        ],
+        [
+          88,
+          918,
+          690,
+          235
+        ]
+      ],
+      "obstacles": [
+        [
+          257,
+          459,
+          567,
+          433
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 100,
+          "base": 250,
+          "taille": 50,
+          "pas": 67,
+          "largeur": 960,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.12,
+            0.04
+          ],
+          "lignesFixes": true
+        },
+        {
+          "id": "c",
+          "x": 100,
+          "base": 325,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 880,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        },
+        {
+          "id": "l",
+          "x": 98,
+          "base": 955,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 880,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ]
+        }
+      ],
+      "image": "images/source/7711784154697878797/6.jpg",
+      "en": {
+        "t": "5.what's meant for you can handle _a slow start_",
+        "c": "if someone is truly interested, they'll still be there next week, and the week after that. going slow doesn't scare away the right person; _it reveals them_.",
+        "l": "— _slow is not cold_\n— the right one won't rush you\n— trust is earned in small moments\n— a slow burn lasts longer\n— protect your heart until they prove they deserve it"
+      },
+      "hu": {
+        "t": "5.ami neked szól, elbír _egy lassú kezdetet_",
+        "c": "ha valaki tényleg érdeklődik, jövő héten is ott lesz, és az azutáni héten is. a lassúság nem riasztja el a megfelelő embert; _épp hogy megmutatja_.",
+        "l": "— _a lassú nem hideg_\n— a megfelelő ember nem siettet\n— a bizalom apró pillanatokban születik\n— a lassú tűz tovább ég\n— védd a szíved, amíg be nem bizonyítja, hogy megérdemli"
+      },
+      "sr": {
+        "t": "5.ono što je za tebe podnosi _spor početak_",
+        "c": "ako je neko zaista zainteresovan, biće tu i sledeće nedelje, i one posle nje. sporost ne tera pravu osobu; _ona je otkriva_.",
+        "l": "— _sporo nije hladno_\n— pravi te neće požurivati\n— poverenje se stiče u malim trenucima\n— spora vatra traje duže\n— čuvaj srce dok ne dokaže da ga zaslužuje"
+      },
+      "it": {
+        "t": "5.ciò che è per te regge _un inizio lento_",
+        "c": "se qualcuno è davvero interessato, ci sarà ancora la settimana prossima, e quella dopo. andare piano non allontana la persona giusta; _la rivela_.",
+        "l": "— _lento non vuol dire freddo_\n— quello giusto non ti mette fretta\n— la fiducia si guadagna nei piccoli momenti\n— un fuoco lento dura di più\n— proteggi il tuo cuore fino a quando non dimostra di meritarlo"
+      },
+      "pt-BR": {
+        "t": "5.o que é para você aguenta _um começo lento_",
+        "c": "se alguém está mesmo interessado, ainda vai estar lá na semana que vem, e na outra. ir devagar não afasta a pessoa certa; _revela quem ela é_.",
+        "l": "— _devagar não é frio_\n— a pessoa certa não vai te apressar\n— confiança se conquista em pequenos momentos\n— fogo lento dura mais\n— proteja seu coração até ele provar que merece"
+      },
+      "ro": {
+        "t": "5.ce e pentru tine rezistă _unui început lent_",
+        "c": "dacă cineva e cu adevărat interesat, va fi tot acolo și săptămâna viitoare, și cea de după. încetinirea nu sperie omul potrivit; _îl dezvăluie_.",
+        "l": "— _încet nu înseamnă rece_\n— omul potrivit nu te grăbește\n— încrederea se câștigă în momente mici\n— focul mocnit ține mai mult\n— păzește-ți inima până dovedește că o merită"
+      },
+      "el": {
+        "t": "5.ό,τι είναι για σένα αντέχει _ένα αργό ξεκίνημα_",
+        "c": "αν κάποιος ενδιαφέρεται πραγματικά, θα είναι εκεί και την επόμενη εβδομάδα, και την άλλη. το αργό δεν διώχνει τον σωστό άνθρωπο· _τον αποκαλύπτει_.",
+        "l": "— _αργό δεν σημαίνει ψυχρό_\n— ο σωστός δεν θα σε βιάζει\n— η εμπιστοσύνη κερδίζεται σε μικρές στιγμές\n— η αργή φωτιά κρατά περισσότερο\n— προστάτευε την καρδιά σου μέχρι να δείξει ότι την αξίζει"
+      }
+    },
+    {
+      "efface": [
+        [
+          100,
+          540,
+          410,
+          145
+        ]
+      ],
+      "obstacles": [
+        [
+          539,
+          329,
+          454,
+          405
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "c",
+          "x": 110,
+          "base": 578,
+          "taille": 35,
+          "pas": 47,
+          "largeur": 410,
+          "approche": 0,
+          "police": "archivo",
+          "min": 0.8,
+          "souligne": [
+            0.171,
+            0.055
+          ],
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7711784154697878797/7.jpg",
+      "en": {
+        "c": "_take your time with your heart_,\nit's worth it"
+      },
+      "hu": {
+        "c": "_szánj időt a szívedre_,\nmegéri"
+      },
+      "sr": {
+        "c": "_ne žuri sa svojim srcem_,\nvredi toga"
+      },
+      "it": {
+        "c": "_prenditi tempo con il tuo cuore_,\nne vale la pena"
+      },
+      "pt-BR": {
+        "c": "_vá com calma com seu coração_,\nele vale a pena"
+      },
+      "ro": {
+        "c": "_ia-ți timp cu inima ta_,\nmerită"
+      },
+      "el": {
+        "c": "_μη βιάζεις την καρδιά σου_,\nαξίζει"
+      }
+    }
+  ]
+}

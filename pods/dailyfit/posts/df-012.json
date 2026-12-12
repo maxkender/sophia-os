@@ -1,0 +1,429 @@
+{
+ "id": "df-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+  "vues": 70700,
+  "publie_le": "2026-03-18",
+  "accroche": "Debloat Breakfast Ideas"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+ "titre": {
+  "en": "Debloat Breakfast Ideas",
+  "sr": "Ideje za doručak protiv nadutosti",
+  "hu": "Puffadásgátló reggeli ötletek",
+  "it": "Colazioni anti-gonfiore",
+  "pt-BR": "Café da manhã anti-inchaço",
+  "ro": "Idei de mic-dejun anti-balonare",
+  "el": "Πρωινά κατά του φουσκώματος"
+ },
+ "legendes": {
+  "en": "Start your morning right and eat these to stay bloat-free all day.\n\n#bloating #flatstomach #health #fitness",
+  "sr": "Započni jutro kako treba i jedi ovo da se ceo dan ne osećaš naduto.\n\n#nadutost #ravanstomak #zdravlje #fitnes",
+  "hu": "Kezdd jól a reggelt, és egyél ezekből, hogy egész nap ne puffadj.\n\n#puffadás #laposhas #egészség #fitness",
+  "it": "Inizia bene la mattina e mangia questi per non sentirti gonfia tutto il giorno.\n\n#gonfiore #panciapiatta #salute #fitness",
+  "pt-BR": "Comece bem a manhã e coma isso pra não ficar inchada o dia todo.\n\n#inchaço #barrigachapada #saude #fitness",
+  "ro": "Începe dimineața cum trebuie și mănâncă astea ca să nu te balonezi toată ziua.\n\n#balonare #abdomenplat #sanatate #fitness",
+  "el": "Ξεκίνα σωστά το πρωί και φάε αυτά για να μη φουσκώνεις όλη μέρα.\n\n#φούσκωμα #επίπεδηκοιλιά #υγεία #γυμναστική"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7618520961578618133/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+   "slide": 1
+  },
+  "images/source/7618520961578618133/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+   "slide": 2
+  },
+  "images/source/7618520961578618133/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+   "slide": 3
+  },
+  "images/source/7618520961578618133/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7618520961578618133/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+   "slide": 5
+  },
+  "images/source/7618520961578618133/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618520961578618133",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Debloat Breakfast Ideas » (70,7 k vues, 1,2 k enregistrements, 18/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un point ajouté au milieu (04, la slide Calyra) : « Track your breakfast carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (12/12).",
+ "slides": [
+  {
+   "image": "images/source/7618520961578618133/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      200,
+      180,
+      680,
+      372
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 195,
+    "bas": 552,
+    "titre": {
+     "en": "Debloat Breakfast Ideas",
+     "sr": "Ideje za doručak protiv nadutosti",
+     "hu": "Puffadásgátló reggeli ötletek",
+     "it": "Colazioni anti-gonfiore",
+     "pt-BR": "Café da manhã anti-inchaço",
+     "ro": "Idei de mic-dejun anti-balonare",
+     "el": "Πρωινά κατά του φουσκώματος"
+    },
+    "mise": {
+     "taille": 120,
+     "largeur": 800,
+     "pas": 1.0
+    }
+   },
+   "fond": "images/fond/7618520961578618133/1.jpg"
+  },
+  {
+   "image": "images/source/7618520961578618133/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      121,
+      960,
+      528
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 135,
+    "bas": 655,
+    "numero": "01",
+    "titre": {
+     "en": "Eggs + avocado",
+     "sr": "Jaja + avokado",
+     "hu": "Tojás + avokádó",
+     "it": "Uova + avocado",
+     "pt-BR": "Ovos + abacate",
+     "ro": "Ouă + avocado",
+     "el": "Αυγά + αβοκάντο"
+    },
+    "phrase": {
+     "en": "Healthy fats + protein = less bloating",
+     "sr": "Zdrave masti + proteini = manje nadutosti",
+     "hu": "Egészséges zsír + fehérje = kevesebb puffadás",
+     "it": "Grassi buoni + proteine = meno gonfiore",
+     "pt-BR": "Gorduras boas + proteína = menos inchaço",
+     "ro": "Grăsimi bune + proteine = mai puțină balonare",
+     "el": "Καλά λιπαρά + πρωτεΐνη = λιγότερο φούσκωμα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618520961578618133/2.jpg"
+  },
+  {
+   "image": "images/source/7618520961578618133/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      118,
+      960,
+      586
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 132,
+    "bas": 710,
+    "numero": "02",
+    "titre": {
+     "en": "Oatmeal + banana",
+     "sr": "Ovsena kaša + banana",
+     "hu": "Zabkása + banán",
+     "it": "Porridge + banana",
+     "pt-BR": "Aveia + banana",
+     "ro": "Terci de ovăz + banană",
+     "el": "Βρώμη + μπανάνα"
+    },
+    "phrase": {
+     "en": "High fiber = smoother digestion",
+     "sr": "Više vlakana = lakše varenje",
+     "hu": "Sok rost = könnyebb emésztés",
+     "it": "Più fibre = digestione più facile",
+     "pt-BR": "Mais fibras = digestão mais leve",
+     "ro": "Fibre multe = digestie mai ușoară",
+     "el": "Πολλές ίνες = πιο ομαλή πέψη"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618520961578618133/3.jpg"
+  },
+  {
+   "image": "images/source/7618520961578618133/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      118,
+      960,
+      541
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 132,
+    "bas": 665,
+    "numero": "03",
+    "titre": {
+     "en": "Greek yogurt + berries",
+     "sr": "Grčki jogurt + bobičasto voće",
+     "hu": "Görög joghurt + bogyók",
+     "it": "Yogurt greco + frutti di bosco",
+     "pt-BR": "Iogurte grego + frutas vermelhas",
+     "ro": "Iaurt grecesc + fructe de pădure",
+     "el": "Στραγγιστό γιαούρτι + μούρα"
+    },
+    "phrase": {
+     "en": "Probiotics help your gut stay balanced",
+     "sr": "Probiotici pomažu da creva ostanu u ravnoteži",
+     "hu": "A probiotikumok segítik a bélflóra egyensúlyát",
+     "it": "I probiotici aiutano l’equilibrio dell’intestino",
+     "pt-BR": "Os probióticos ajudam o intestino a ficar equilibrado",
+     "ro": "Probioticele ajută intestinul să rămână echilibrat",
+     "el": "Τα προβιοτικά βοηθούν την ισορροπία του εντέρου"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618520961578618133/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 790,
+    "numero": "04",
+    "titre": {
+     "en": "Track your breakfast carbs",
+     "sr": "Prati ugljene hidrate u doručku",
+     "hu": "Figyeld a reggeli szénhidrátot",
+     "it": "Traccia i carboidrati a colazione",
+     "pt-BR": "Registre o carboidrato do café",
+     "ro": "Notează carbohidrații de dimineață",
+     "el": "Κατέγραψε τους υδατάνθρακες του πρωινού"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 860,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7618520961578618133/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      125,
+      960,
+      489
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 139,
+    "bas": 620,
+    "numero": "05",
+    "titre": {
+     "en": "Toast + peanut butter",
+     "sr": "Tost + puter od kikirikija",
+     "hu": "Pirítós + mogyoróvaj",
+     "it": "Toast + burro di arachidi",
+     "pt-BR": "Torrada + pasta de amendoim",
+     "ro": "Pâine prăjită + unt de arahide",
+     "el": "Φρυγανιά + φυστικοβούτυρο"
+    },
+    "phrase": {
+     "en": "Simple, light, and easy to digest",
+     "sr": "Jednostavno, lagano i lako svarljivo",
+     "hu": "Egyszerű, könnyű és könnyen emészthető",
+     "it": "Semplice, leggero e facile da digerire",
+     "pt-BR": "Simples, leve e fácil de digerir",
+     "ro": "Simplu, ușor și ușor de digerat",
+     "el": "Απλό, ελαφρύ και εύπεπτο"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618520961578618133/5.jpg"
+  },
+  {
+   "image": "images/source/7618520961578618133/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      135,
+      960,
+      614
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 149,
+    "bas": 755,
+    "numero": "06",
+    "titre": {
+     "en": "Rice + scrambled eggs",
+     "sr": "Pirinač + kajgana",
+     "hu": "Rizs + rántotta",
+     "it": "Riso + uova strapazzate",
+     "pt-BR": "Arroz + ovos mexidos",
+     "ro": "Orez + omletă",
+     "el": "Ρύζι + αυγά στραπατσάδα"
+    },
+    "phrase": {
+     "en": "Simple, low-fiber, and easy to digest",
+     "sr": "Jednostavno, sa malo vlakana i lako svarljivo",
+     "hu": "Egyszerű, kevés rost, könnyen emészthető",
+     "it": "Semplice, con poche fibre e facile da digerire",
+     "pt-BR": "Simples, com pouca fibra e fácil de digerir",
+     "ro": "Simplu, cu puține fibre și ușor de digerat",
+     "el": "Απλό, με λίγες ίνες και εύπεπτο"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618520961578618133/6.jpg"
+  }
+ ]
+}

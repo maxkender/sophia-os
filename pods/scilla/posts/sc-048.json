@@ -1,0 +1,90 @@
+{
+ "id": "sc-048",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7658391839371742478",
+  "vues": 359500,
+  "publie_le": "2026-07-03",
+  "accroche": "(6 slides ; légende #spirituality)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on how it shows the wind"
+ },
+ "legendes": {
+  "en": "which weather is yours today? 🌬️\n#art #paintings #weather #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7562014752969362206"
+ },
+ "oeuvres": {
+  "images/oeuvres/isabey-tempete.jpg": {
+   "musee": "The Met",
+   "id": "438950",
+   "titre": "A Storm off the Normandy Coast",
+   "artiste": "Eugène Isabey",
+   "date": "probably 1850s",
+   "url": "https://www.metmuseum.org/art/collection/search/438950"
+  },
+  "images/oeuvres/leypold-voyageur.jpg": {
+   "musee": "The Met",
+   "id": "439333",
+   "titre": "Wanderer in the Storm",
+   "artiste": "Julius von Leypold",
+   "date": "1835",
+   "url": "https://www.metmuseum.org/art/collection/search/439333"
+  },
+  "images/oeuvres/millet-orage.jpg": {
+   "musee": "The Met",
+   "id": "438616",
+   "titre": "Retreat from the Storm",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1846",
+   "url": "https://www.metmuseum.org/art/collection/search/438616"
+  },
+  "images/oeuvres/denis-nuages.jpg": {
+   "musee": "The Met",
+   "id": "438643",
+   "titre": "Cloud Study (Distant Storm)",
+   "artiste": "Simon Denis",
+   "date": "ca. 1786–1806",
+   "url": "https://www.metmuseum.org/art/collection/search/438643"
+  }
+ },
+ "notes": "Preuve : son post du 3/07 (360 k vues, 6 slides), deuxième de la boîte du 12/12 : ici la famille « What … based on … » (sc-006 en est un de nos meilleurs), le temps qu'il fait dans un tableau, jamais un mot sur la spiritualité ni une promesse. Couverture : Eugène Isabey, A Storm off the Normandy Coast (probablement années 1850, Met 438950), une mer sombre, un ciel rouge. Faits (visibles) : Wanderer in the Storm (Julius von Leypold, 1835, Met 439333), une silhouette sur un chemin, des arbres nus, un ciel agité ; Retreat from the Storm (Millet, ca. 1846, Met 438616), une femme penchée dans le vent, une enfant contre elle, des fagots ; Cloud Study (Distant Storm) (Simon Denis, ca. 1786–1806, Met 438643), des nuages. Slide Artura (3, sur 4) : Millet avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/isabey-tempete.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {how it shows the wind}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/leypold-voyageur.jpg",
+   "en": {
+    "titre": "Bare branches",
+    "texte": "A lone walker, bent trees, grey clouds pushed across the sky. Leypold painted the wind through the trees."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/millet-orage.jpg",
+   "en": {
+    "titre": "A scarf holding on",
+    "texte": "A woman leans into the wind, a girl pressed against her, a bundle of sticks in her arms. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/denis-nuages.jpg",
+   "en": {
+    "titre": "Only clouds",
+    "texte": "No people, just a bank of clouds over a dark horizon line. Denis painted a storm from far away."
+   }
+  }
+ ]
+}

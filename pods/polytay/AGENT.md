@@ -88,6 +88,7 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - `"type": "point"` : `{ "titre": "01. …", "sous": "ligne grise", "puces": ["…", "…", "…"], "chute": "…" }`, une photo à gauche, trois puces à droite, la chute centrée en bas (2 lignes au plus). Les titres commencent par « 01. », « 02. »… (`npm run livrer` le vérifie) ; un post avec des slides « point » peut monter à 11 slides.
 - La slide Sophia (`"mise": "point"`, même mise en page que la liste) se glisse entre deux points (« this is where i keep number 2 »).
 - Ses posts à 50 lignes grises (pt-069) : titre et ligne grise en une ligne chacun, le numéro compris ; vise 30 caractères au plus en de, hu, fr, it, es, sk, puis mesure avant de livrer.
+- (12/12) Le retour à la ligne coupe aussi sur l'espace insécable : un « » français peut finir seul sur sa ligne (« … créative / » »). Regarde la planche fr et reformule le point. Les bouquets de fleuriste et les livres posés à l'envers portent souvent une étiquette ou un titre lisible : écarte-les.
 
 ## Écrire un original (`posts/<id>.json`)
 

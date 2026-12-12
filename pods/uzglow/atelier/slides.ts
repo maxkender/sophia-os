@@ -5,7 +5,10 @@
 //   - `titre` : sa couverture, des capitales droites (Archivo semi-condensée 600) ;
 //   - `gras` : ses légendes et ses titres de slide, gras et italiques (Archivo semi-condensée
 //     italique 850), en minuscules (« D vitamini almak ») ou en capitales (« KORTİZOL ALMAK ») ;
-//   - `affiche` : son titre condensé (« PROTEİN ALMAK », Anton).
+//   - `affiche` : son titre condensé (« PROTEİN ALMAK », Anton) ;
+//   - `serif` : son titre à empattements en capitales fines (« MUTLU BİR BAĞIRSAK — », Cormorant
+//     Garamond) ;
+//   - `etiquette` : ses légendes droites, sans italique (« Hava temizliyci », Inter 600).
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
 //     slide Calyra) avec `photos` : une photo de la banque de l'OS posée comme les siennes ;
@@ -33,9 +36,11 @@ const P = (f: string) => join(RACINE, "polices", f);
 GlobalFonts.registerFromPath(P("Archivo-SemiCondensed-600.ttf"), "UzTitre");
 GlobalFonts.registerFromPath(P("Archivo-SemiCondensed-850-Italic.ttf"), "UzGras");
 GlobalFonts.registerFromPath(P("Anton-Regular.ttf"), "UzAffiche");
+GlobalFonts.registerFromPath(P("CormorantGaramond-Regular.ttf"), "UzSerif");
+GlobalFonts.registerFromPath(P("Inter-600.ttf"), "UzEtiquette");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
-const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche" } as const;
+const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette" } as const;
 const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
 
 const NOIR = "#0A0A0A";

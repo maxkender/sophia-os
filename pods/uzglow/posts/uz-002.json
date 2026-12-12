@@ -1,0 +1,1163 @@
+{
+  "id": "uz-002",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@uz.gllowup/photo/7712089821535046933",
+    "vues": 11100,
+    "publie_le": "2026-11-25",
+    "accroche": "Hormon denge ekseninin içinde: cilt problemlerini düzeltmek"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@uz.gllowup/photo/7712089821535046933",
+  "titre": {
+    "tr": "Hormon denge ekseninin içinde: cilt problemlerini düzeltmek",
+    "en": "The hormone balance axis: fixing skin problems from within",
+    "hu": "A hormonegyensúly tengelye: bőrproblémák rendbehozása",
+    "sr": "Osa hormonske ravnoteže: rešavanje problema sa kožom",
+    "it": "L’asse dell’equilibrio ormonale: come sistemare la pelle",
+    "pl": "Oś równowagi hormonalnej: jak naprawić problemy ze skórą",
+    "pt-BR": "Equilíbrio hormonal: como resolver os problemas de pele"
+  },
+  "legendes": {
+    "tr": "Cildin dengesi hormonlardan geçer 🤍\n\n#glowup #ciltbakımı #beslenme #hormon #akne",
+    "en": "Clear skin starts with balanced hormones 🤍\n\n#glowup #skincare #nutrition #hormones #acne",
+    "hu": "A szép bőr a hormonok egyensúlyával kezdődik 🤍\n\n#glowup #bőrápolás #táplálkozás #hormonok #pattanás",
+    "sr": "Lepa koža počinje od hormonske ravnoteže 🤍\n\n#glowup #negakože #ishrana #hormoni #akne",
+    "it": "Una pelle sana parte dall’equilibrio ormonale 🤍\n\n#glowup #skincare #alimentazione #ormoni #acne",
+    "pl": "Ładna skóra zaczyna się od równowagi hormonów 🤍\n\n#glowup #pielęgnacja #odżywianie #hormony #trądzik",
+    "pt-BR": "Pele bonita começa com hormônios em equilíbrio 🤍\n\n#glowup #skincare #alimentação #hormônios #acne"
+  },
+  "musique": {
+    "titre": "son original",
+    "url": "https://www.tiktok.com/music/son-original-7505800032433703735"
+  },
+  "images": {
+    "images/source/7712089821535046933/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7712089821535046933",
+      "slide": 1
+    },
+    "images/source/7712089821535046933/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7712089821535046933",
+      "slide": 2
+    },
+    "images/source/7712089821535046933/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7712089821535046933",
+      "slide": 3
+    },
+    "images/source/7712089821535046933/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7712089821535046933",
+      "slide": 4
+    },
+    "images/banque/tartine-omelette.jpg": {
+      "source": "banque de l'OS (photo réelle, tartine d'avocat, omelette et tomates)",
+      "banque": "db097dd8-d35e-4709-87e1-5b753ea67fa3"
+    }
+  },
+  "notes": "Son collage « Hormon denge ekseni » (11,1 k vues, 25/11/2026), 4 slides 9:16 sur blanc. Ses slides au pixel près, son texte et son @ retirés sans IA (blanc repeint, FSR sur les bords des photos), le logo de la bouteille de kéfir flouté, son texte réécrit à ses polices et à ses places dans chaque langue ; ses fautes corrigées (« Alarım kurma » → « Alarm kurmamak », « KAN ŞEKERÜNİ » → « KAN ŞEKERİNİ », « protein , lif » → « protein, lif »). Une slide ajoutée en 4e (la slide Calyra) avant sa slide « Düzenli beslen » : « TABAĞINDA NE VAR? », une vraie photo de la banque de l'OS posée comme les siennes, « Calyra uygulaması » qui estime calories et macros par photo, la vraie carte de l'appli (libellés traduits, colonne lipides entourée). 7 langues traduites à la main (12/12). full_test",
+  "slides": [
+    {
+      "image": "images/source/7712089821535046933/1.jpg",
+      "effacer": {
+        "dilate": 5,
+        "noir": 120,
+        "zones": [
+          [
+            112,
+            128,
+            215,
+            50
+          ],
+          [
+            100,
+            285,
+            675,
+            250
+          ],
+          [
+            100,
+            535,
+            660,
+            65
+          ],
+          [
+            760,
+            533,
+            40,
+            67,
+            "photo",
+            151
+          ],
+          [
+            100,
+            600,
+            420,
+            94,
+            "photo",
+            151
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "titre",
+          "x": 104,
+          "y": 348,
+          "taille": 75.4,
+          "largeur": 700,
+          "lignes": 5,
+          "interligne": 1.11,
+          "capitales": true,
+          "textes": {
+            "tr": "HORMON\nDENGE EKSENİNİN\nİÇİNDE: CİLT\nPROBLEMLERİNİ\nDÜZELTMEK",
+            "en": "THE HORMONE\nBALANCE AXIS:\nFIXING SKIN\nPROBLEMS\nFROM WITHIN",
+            "hu": "A HORMON-\nEGYENSÚLY\nTENGELYE:\nBŐRPROBLÉMÁK\nRENDBEHOZÁSA",
+            "sr": "OSA HORMONSKE\nRAVNOTEŽE:\nREŠAVANJE\nPROBLEMA\nSA KOŽOM",
+            "it": "L’ASSE\nDELL’EQUILIBRIO\nORMONALE: COME\nSISTEMARE\nLA PELLE",
+            "pl": "OŚ RÓWNOWAGI\nHORMONALNEJ:\nJAK NAPRAWIĆ\nPROBLEMY\nZE SKÓRĄ",
+            "pt-BR": "EQUILÍBRIO\nHORMONAL:\nCOMO RESOLVER\nOS PROBLEMAS\nDE PELE"
+          }
+        }
+      ],
+      "fond": "images/fond/7712089821535046933/1.jpg"
+    },
+    {
+      "image": "images/source/7712089821535046933/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            95,
+            95,
+            210,
+            48
+          ],
+          [
+            522,
+            30,
+            56,
+            30,
+            "clair",
+            15
+          ],
+          [
+            88,
+            460,
+            385,
+            152
+          ],
+          [
+            478,
+            445,
+            198,
+            44
+          ],
+          [
+            818,
+            343,
+            160,
+            48
+          ],
+          [
+            728,
+            808,
+            164,
+            40
+          ],
+          [
+            325,
+            838,
+            412,
+            150
+          ],
+          [
+            74,
+            944,
+            194,
+            46
+          ],
+          [
+            862,
+            1083,
+            128,
+            46
+          ],
+          [
+            714,
+            1298,
+            50,
+            34
+          ],
+          [
+            118,
+            1364,
+            72,
+            40,
+            "photo"
+          ],
+          [
+            416,
+            1435,
+            156,
+            40
+          ],
+          [
+            793,
+            1761,
+            108,
+            42
+          ],
+          [
+            138,
+            1834,
+            232,
+            44
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "gras",
+          "x": 576,
+          "y": 478,
+          "taille": 36.6,
+          "largeur": 330,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Zeytin yağı",
+            "en": "Olive oil",
+            "hu": "Olívaolaj",
+            "sr": "Maslinovo ulje",
+            "it": "Olio d’oliva",
+            "pl": "Oliwa z oliwek",
+            "pt-BR": "Azeite"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 898,
+          "y": 386,
+          "taille": 45.2,
+          "largeur": 220,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Badem",
+            "en": "Almonds",
+            "hu": "Mandula",
+            "sr": "Bademi",
+            "it": "Mandorle",
+            "pl": "Migdały",
+            "pt-BR": "Amêndoas"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 808,
+          "y": 843,
+          "taille": 36.6,
+          "largeur": 270,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Avokado",
+            "en": "Avocado",
+            "hu": "Avokádó",
+            "sr": "Avokado",
+            "it": "Avocado",
+            "pl": "Awokado",
+            "pt-BR": "Abacate"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 171,
+          "y": 979,
+          "taille": 36.6,
+          "largeur": 250,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Baklagiller",
+            "en": "Legumes",
+            "hu": "Hüvelyesek",
+            "sr": "Mahunarke",
+            "it": "Legumi",
+            "pl": "Strączkowe",
+            "pt-BR": "Leguminosas"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 927,
+          "y": 1118,
+          "taille": 36.6,
+          "largeur": 200,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Yoğurt",
+            "en": "Yogurt",
+            "hu": "Joghurt",
+            "sr": "Jogurt",
+            "it": "Yogurt",
+            "pl": "Jogurt",
+            "pt-BR": "Iogurte"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 739,
+          "y": 1326,
+          "taille": 36.6,
+          "largeur": 200,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Et",
+            "en": "Meat",
+            "hu": "Hús",
+            "sr": "Meso",
+            "it": "Carne",
+            "pl": "Mięso",
+            "pt-BR": "Carne"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 154,
+          "y": 1397,
+          "taille": 36.6,
+          "largeur": 180,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Süt",
+            "en": "Milk",
+            "hu": "Tej",
+            "sr": "Mleko",
+            "it": "Latte",
+            "pl": "Mleko",
+            "pt-BR": "Leite"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 494,
+          "y": 1468,
+          "taille": 36.6,
+          "largeur": 260,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Yumurta",
+            "en": "Eggs",
+            "hu": "Tojás",
+            "sr": "Jaja",
+            "it": "Uova",
+            "pl": "Jajka",
+            "pt-BR": "Ovos"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 847,
+          "y": 1797,
+          "taille": 36.6,
+          "largeur": 260,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Ceviz",
+            "en": "Walnuts",
+            "hu": "Dió",
+            "sr": "Orasi",
+            "it": "Noci",
+            "pl": "Orzechy",
+            "pt-BR": "Nozes"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 254,
+          "y": 1869,
+          "taille": 36.6,
+          "largeur": 420,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Düzenli uyku",
+            "en": "Regular sleep",
+            "hu": "Rendszeres alvás",
+            "sr": "Redovan san",
+            "it": "Sonno regolare",
+            "pl": "Regularny sen",
+            "pt-BR": "Sono regular"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 328,
+          "y": 904,
+          "taille": 78,
+          "largeur": 480,
+          "lignes": 2,
+          "interligne": 0.96,
+          "capitales": true,
+          "textes": {
+            "tr": "ÖSTROJEN\nÜRETİMİ",
+            "en": "ESTROGEN\nPRODUCTION",
+            "hu": "ÖSZTROGÉN-\nTERMELÉS",
+            "sr": "PROIZVODNJA\nESTROGENA",
+            "it": "PRODUZIONE\nDI ESTROGENI",
+            "pl": "PRODUKCJA\nESTROGENU",
+            "pt-BR": "PRODUÇÃO DE\nESTROGÊNIO"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 96,
+          "y": 489,
+          "taille": 28.5,
+          "largeur": 375,
+          "lignes": 2,
+          "capitales": true,
+          "textes": {
+            "tr": "YETERLİ KALORİ AL:",
+            "en": "EAT ENOUGH CALORIES:",
+            "hu": "EGYÉL ELÉG KALÓRIÁT:",
+            "sr": "JEDI DOVOLJNO:",
+            "it": "MANGIA ABBASTANZA:",
+            "pl": "JEDZ WYSTARCZAJĄCO:",
+            "pt-BR": "COMA O SUFICIENTE:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 96,
+          "suite": true,
+          "taille": 28.5,
+          "largeur": 375,
+          "lignes": 4,
+          "textes": {
+            "tr": "Uzun süre az yemek ve düşük kiloda kalmak östrojen üretimini olumsuz etkileyebilir.",
+            "en": "Eating too little for a long time and staying underweight can disrupt estrogen production.",
+            "hu": "A tartósan kevés evés és az alacsony testsúly ronthatja az ösztrogéntermelést.",
+            "sr": "Dugo premalo jesti i biti premršava može loše uticati na proizvodnju estrogena.",
+            "it": "Mangiare poco a lungo e restare sottopeso può ridurre la produzione di estrogeni.",
+            "pl": "Długie niedojadanie i zbyt niska waga mogą osłabić produkcję estrogenu.",
+            "pt-BR": "Comer pouco por muito tempo e ficar abaixo do peso pode prejudicar a produção de estrogênio."
+          }
+        }
+      ],
+      "fond": "images/fond/7712089821535046933/2.jpg"
+    },
+    {
+      "image": "images/source/7712089821535046933/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            744,
+            1800,
+            210,
+            46
+          ],
+          [
+            92,
+            322,
+            295,
+            40
+          ],
+          [
+            596,
+            321,
+            245,
+            40
+          ],
+          [
+            78,
+            595,
+            96,
+            40
+          ],
+          [
+            554,
+            541,
+            140,
+            46
+          ],
+          [
+            694,
+            541,
+            66,
+            46,
+            "photo"
+          ],
+          [
+            356,
+            841,
+            432,
+            145
+          ],
+          [
+            356,
+            810,
+            339,
+            31
+          ],
+          [
+            336,
+            810,
+            20,
+            78
+          ],
+          [
+            338,
+            888,
+            18,
+            98,
+            "photo",
+            151
+          ],
+          [
+            695,
+            810,
+            90,
+            31,
+            "photo"
+          ],
+          [
+            358,
+            1092,
+            430,
+            42
+          ],
+          [
+            731,
+            1329,
+            268,
+            46
+          ],
+          [
+            161,
+            1717,
+            392,
+            46
+          ],
+          [
+            716,
+            1717,
+            222,
+            46
+          ]
+        ],
+        "flouter": [
+          [
+            268,
+            542,
+            78,
+            34
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "gras",
+          "x": 237.5,
+          "y": 354,
+          "taille": 36.6,
+          "largeur": 400,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "D vitamini almak",
+            "en": "Getting vitamin D",
+            "hu": "D-vitamint gyűjteni",
+            "sr": "Uzimanje vitamina D",
+            "it": "Prendere vitamina D",
+            "pl": "Łapanie witaminy D",
+            "pt-BR": "Pegar vitamina D"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 716.5,
+          "y": 354,
+          "taille": 36.6,
+          "largeur": 380,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Alarm kurmamak",
+            "en": "No alarm clock",
+            "hu": "Ébresztő nélkül",
+            "sr": "Bez alarma",
+            "it": "Niente sveglia",
+            "pl": "Bez budzika",
+            "pt-BR": "Sem despertador"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 125,
+          "y": 627,
+          "taille": 36.6,
+          "largeur": 200,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Kefir",
+            "en": "Kefir",
+            "hu": "Kefir",
+            "sr": "Kefir",
+            "it": "Kefir",
+            "pl": "Kefir",
+            "pt-BR": "Kefir"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 561,
+          "y": 576,
+          "taille": 36.6,
+          "largeur": 300,
+          "lignes": 1,
+          "textes": {
+            "tr": "Meditasyon",
+            "en": "Meditation",
+            "hu": "Meditáció",
+            "sr": "Meditacija",
+            "it": "Meditazione",
+            "pl": "Medytacja",
+            "pt-BR": "Meditação"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 571.5,
+          "y": 1125,
+          "taille": 36.6,
+          "largeur": 420,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Doğada zaman geçirmek",
+            "en": "Time in nature",
+            "hu": "Idő a természetben",
+            "sr": "Vreme u prirodi",
+            "it": "Tempo nella natura",
+            "pl": "Czas na łonie natury",
+            "pt-BR": "Tempo na natureza"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 865,
+          "y": 1364,
+          "taille": 36.6,
+          "largeur": 330,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Dana karaciğer",
+            "en": "Beef liver",
+            "hu": "Marhamáj",
+            "sr": "Goveđa jetra",
+            "it": "Fegato di manzo",
+            "pl": "Wątróbka wołowa",
+            "pt-BR": "Fígado bovino"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 357,
+          "y": 1752,
+          "taille": 36.6,
+          "largeur": 540,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Çıplak ayakla yürümek",
+            "en": "Walking barefoot",
+            "hu": "Mezítláb sétálni",
+            "sr": "Hodanje bosonog",
+            "it": "Camminare scalzi",
+            "pl": "Chodzenie boso",
+            "pt-BR": "Andar descalço"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 827.5,
+          "y": 1752,
+          "taille": 36.6,
+          "largeur": 320,
+          "align": "centre",
+          "lignes": 1,
+          "textes": {
+            "tr": "Kaliteli uyku",
+            "en": "Quality sleep",
+            "hu": "Minőségi alvás",
+            "sr": "Kvalitetan san",
+            "it": "Sonno di qualità",
+            "pl": "Dobry sen",
+            "pt-BR": "Sono de qualidade"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 339,
+          "y": 887,
+          "taille": 79,
+          "largeur": 450,
+          "lignes": 2,
+          "interligne": 0.98,
+          "capitales": true,
+          "textes": {
+            "tr": "KORTİZOLÜ\nDÜŞÜRMEK",
+            "en": "LOWER\nCORTISOL",
+            "hu": "KEVESEBB\nKORTIZOL",
+            "sr": "MANJE\nKORTIZOLA",
+            "it": "MENO\nCORTISOLO",
+            "pl": "MNIEJ\nKORTYZOLU",
+            "pt-BR": "MENOS\nCORTISOL"
+          }
+        }
+      ],
+      "fond": "images/fond/7712089821535046933/3.jpg"
+    },
+    {
+      "image": "blanc",
+      "photos": [
+        {
+          "src": "images/banque/tartine-omelette.jpg",
+          "cadre": [
+            70,
+            420,
+            500,
+            690
+          ],
+          "recadrage": [
+            13,
+            0,
+            1015,
+            1400
+          ]
+        }
+      ],
+      "blocs": [
+        {
+          "police": "gras",
+          "x": 70,
+          "y": 250,
+          "taille": 77.3,
+          "largeur": 940,
+          "capitales": true,
+          "lignes": 2,
+          "textes": {
+            "tr": "TABAĞINDA\nNE VAR?",
+            "en": "WHAT’S ON\nYOUR PLATE?",
+            "hu": "MI VAN A\nTÁNYÉRODON?",
+            "sr": "ŠTA JE NA\nTVOM TANJIRU?",
+            "it": "COSA C’È\nNEL PIATTO?",
+            "pl": "CO MASZ\nNA TALERZU?",
+            "pt-BR": "O QUE TEM\nNO SEU PRATO?"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 610,
+          "y": 690,
+          "taille": 39.4,
+          "largeur": 420,
+          "capitales": true,
+          "lignes": 2,
+          "textes": {
+            "tr": "BİR FOTOĞRAF\nYETERLİ:",
+            "en": "ONE PHOTO\nIS ENOUGH:",
+            "hu": "EGY FOTÓ\nELÉG:",
+            "sr": "DOVOLJNA JE\nJEDNA SLIKA:",
+            "it": "BASTA UNA\nFOTO:",
+            "pl": "WYSTARCZY\nJEDNO ZDJĘCIE:",
+            "pt-BR": "BASTA UMA\nFOTO:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 610,
+          "suite": true,
+          "taille": 39.4,
+          "largeur": 420,
+          "lignes": 5,
+          "textes": {
+            "tr": "Calyra uygulaması kalorileri ve makroları fotoğraftan tahmin ediyor.",
+            "en": "The Calyra app estimates the calories and macros from the photo.",
+            "hu": "A Calyra alkalmazás a fotóból megbecsüli a kalóriát és a makrókat.",
+            "sr": "Aplikacija Calyra sa fotografije procenjuje kalorije i makroe.",
+            "it": "L’app Calyra stima calorie e macro dalla foto.",
+            "pl": "Aplikacja Calyra szacuje ze zdjęcia kalorie i makro.",
+            "pt-BR": "O app Calyra estima as calorias e os macros pela foto."
+          }
+        },
+        {
+          "police": "gras",
+          "x": 70,
+          "y": 1350,
+          "taille": 39.4,
+          "largeur": 380,
+          "capitales": true,
+          "lignes": 3,
+          "textes": {
+            "tr": "KALORİ VE\nMAKROLAR:",
+            "en": "CALORIES\nAND MACROS:",
+            "hu": "KALÓRIA\nÉS MAKRÓK:",
+            "sr": "KALORIJE\nI MAKROI:",
+            "it": "CALORIE\nE MACRO:",
+            "pl": "KALORIE\nI MAKRO:",
+            "pt-BR": "CALORIAS\nE MACROS:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 70,
+          "suite": true,
+          "taille": 39.4,
+          "largeur": 380,
+          "lignes": 5,
+          "textes": {
+            "tr": "Günün sonunda yeterince yiyip yemediğimi görüyorum.",
+            "en": "At the end of the day, I can see if I ate enough.",
+            "hu": "A nap végén látom, hogy ettem-e eleget.",
+            "sr": "Na kraju dana vidim da li sam jela dovoljno.",
+            "it": "A fine giornata vedo se ho mangiato abbastanza.",
+            "pl": "Pod koniec dnia widzę, czy zjadłam wystarczająco.",
+            "pt-BR": "No fim do dia, vejo se comi o suficiente."
+          }
+        }
+      ],
+      "calyra": {
+        "x": 480,
+        "y": 1270,
+        "largeur": 560,
+        "colonne": "lipides",
+        "carte": {
+          "tr": {
+            "calories": "Kalori",
+            "proteines": "Protein",
+            "lipides": "Yağ",
+            "glucides": "Karbonhidrat"
+          },
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pl": {
+            "calories": "Kalorie",
+            "proteines": "Białko",
+            "lipides": "Tłuszcze",
+            "glucides": "Węglowodany"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          }
+        }
+      }
+    },
+    {
+      "image": "images/source/7712089821535046933/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            800,
+            106,
+            210,
+            48
+          ],
+          [
+            625,
+            498,
+            405,
+            112
+          ],
+          [
+            85,
+            686,
+            452,
+            120
+          ],
+          [
+            625,
+            877,
+            405,
+            110
+          ],
+          [
+            140,
+            960,
+            492,
+            123
+          ],
+          [
+            140,
+            1083,
+            306,
+            84
+          ],
+          [
+            446,
+            1083,
+            194,
+            84,
+            "photo",
+            151
+          ],
+          [
+            525,
+            1533,
+            412,
+            114
+          ],
+          [
+            115,
+            1752,
+            292,
+            106
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "gras",
+          "x": 632,
+          "y": 532,
+          "taille": 37,
+          "largeur": 395,
+          "lignes": 2,
+          "capitales": true,
+          "interligne": 0.92,
+          "textes": {
+            "tr": "DÜZENLİ HAREKET:",
+            "en": "MOVE REGULARLY:",
+            "hu": "MOZGÁS:",
+            "sr": "REDOVNO KRETANJE:",
+            "it": "MUOVITI SPESSO:",
+            "pl": "REGULARNY RUCH:",
+            "pt-BR": "MEXA-SE SEMPRE:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 632,
+          "suite": true,
+          "taille": 37,
+          "largeur": 395,
+          "lignes": 3,
+          "interligne": 0.92,
+          "textes": {
+            "tr": "yürüyüş gibi orta düzey\naktiviteler",
+            "en": "moderate activity like walking",
+            "hu": "rendszeres séta, mérsékelt mozgás",
+            "sr": "umerene aktivnosti poput šetnje",
+            "it": "attività moderate, come camminare",
+            "pl": "spacery i lekki wysiłek",
+            "pt-BR": "atividades moderadas, como caminhar"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 90,
+          "y": 721,
+          "taille": 38.5,
+          "largeur": 440,
+          "lignes": 2,
+          "capitales": true,
+          "interligne": 0.88,
+          "textes": {
+            "tr": "DÜZENLİ BESLEN:",
+            "en": "EAT REGULARLY:",
+            "hu": "ÉTKEZZ RENDSZERESEN:",
+            "sr": "JEDI REDOVNO:",
+            "it": "MANGIA CON REGOLARITÀ:",
+            "pl": "JEDZ REGULARNIE:",
+            "pt-BR": "COMA COM REGULARIDADE:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 90,
+          "suite": true,
+          "taille": 38.5,
+          "largeur": 440,
+          "lignes": 3,
+          "interligne": 0.88,
+          "textes": {
+            "tr": "öğün atlama ve aşırı\nkalori kısıtlaması yapma.",
+            "en": "don’t skip meals or cut calories too hard.",
+            "hu": "ne hagyj ki étkezést, és ne vágd túl a kalóriát.",
+            "sr": "ne preskači obroke i ne smanjuj previše kalorije.",
+            "it": "non saltare i pasti e non tagliare troppo le calorie.",
+            "pl": "nie pomijaj posiłków i nie tnij za mocno kalorii.",
+            "pt-BR": "não pule refeições nem corte calorias demais."
+          }
+        },
+        {
+          "police": "gras",
+          "x": 633,
+          "y": 906,
+          "taille": 26.8,
+          "largeur": 395,
+          "lignes": 2,
+          "capitales": true,
+          "interligne": 0.9,
+          "textes": {
+            "tr": "KAN ŞEKERİNİ\nDENGEDE TUT:",
+            "en": "KEEP YOUR BLOOD\nSUGAR STEADY:",
+            "hu": "TARTSD EGYENSÚLYBAN\nA VÉRCUKROD:",
+            "sr": "DRŽI ŠEĆER U KRVI\nSTABILNIM:",
+            "it": "TIENI STABILE\nLA GLICEMIA:",
+            "pl": "DBAJ O STABILNY\nCUKIER WE KRWI:",
+            "pt-BR": "MANTENHA O AÇÚCAR\nNO SANGUE ESTÁVEL:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 633,
+          "suite": true,
+          "taille": 26.8,
+          "largeur": 395,
+          "lignes": 2,
+          "interligne": 0.9,
+          "textes": {
+            "tr": "protein, lif ve sağlıklı yağ içeren\nöğünler tüket.",
+            "en": "eat meals with protein, fiber and healthy fats.",
+            "hu": "egyél fehérjét, rostot és jó zsírokat tartalmazó ételeket.",
+            "sr": "jedi obroke sa proteinima, vlaknima i zdravim mastima.",
+            "it": "scegli pasti con proteine, fibre e grassi buoni.",
+            "pl": "jedz posiłki z białkiem, błonnikiem i zdrowymi tłuszczami.",
+            "pt-BR": "faça refeições com proteína, fibra e gorduras boas."
+          }
+        },
+        {
+          "police": "gras",
+          "x": 143,
+          "y": 1026,
+          "taille": 70,
+          "largeur": 500,
+          "lignes": 3,
+          "interligne": 0.96,
+          "capitales": true,
+          "textes": {
+            "tr": "TESTOSERON\nYÜKSEKLİĞİNİ\nDENGELEMEK",
+            "en": "BALANCING\nHIGH\nTESTOSTERONE",
+            "hu": "A MAGAS\nTESZTOSZTERON\nRENDEZÉSE",
+            "sr": "BALANSIRANJE\nVISOKOG\nTESTOSTERONA",
+            "it": "RIEQUILIBRARE\nIL TESTOSTERONE\nALTO",
+            "pl": "OBNIŻANIE\nWYSOKIEGO\nTESTOSTERONU",
+            "pt-BR": "EQUILIBRAR A\nTESTOSTERONA\nALTA"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 531,
+          "y": 1573,
+          "taille": 36.5,
+          "largeur": 420,
+          "lignes": 2,
+          "capitales": true,
+          "interligne": 0.92,
+          "textes": {
+            "tr": "AŞIRI STRESLE BAŞ ET:",
+            "en": "HANDLE STRESS:",
+            "hu": "KEZELD A STRESSZT:",
+            "sr": "IZBORI SE SA STRESOM:",
+            "it": "GESTISCI LO STRESS:",
+            "pl": "RADŹ SOBIE ZE STRESEM:",
+            "pt-BR": "CONTROLE O ESTRESSE:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 531,
+          "suite": true,
+          "taille": 36.5,
+          "largeur": 420,
+          "lignes": 3,
+          "interligne": 0.92,
+          "textes": {
+            "tr": "düzenli dinlenme\nve nefes egzersizleri",
+            "en": "regular rest and breathing exercises",
+            "hu": "rendszeres pihenés és légzőgyakorlatok",
+            "sr": "redovan odmor i vežbe disanja",
+            "it": "riposo regolare ed esercizi di respirazione",
+            "pl": "regularny odpoczynek i ćwiczenia oddechowe",
+            "pt-BR": "descanso regular e exercícios de respiração"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 122,
+          "y": 1782,
+          "taille": 35,
+          "largeur": 300,
+          "lignes": 2,
+          "capitales": true,
+          "interligne": 0.9,
+          "textes": {
+            "tr": "YETERLİ UYKU:",
+            "en": "ENOUGH SLEEP:",
+            "hu": "ELÉG ALVÁS:",
+            "sr": "DOVOLJNO SNA:",
+            "it": "DORMI ABBASTANZA:",
+            "pl": "WYSYPIAJ SIĘ:",
+            "pt-BR": "DURMA BEM:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 122,
+          "suite": true,
+          "taille": 35,
+          "largeur": 300,
+          "lignes": 3,
+          "interligne": 0.9,
+          "textes": {
+            "tr": "her gece 8-9 saat\nuyku",
+            "en": "8–9 hours every night",
+            "hu": "minden éjjel 8–9 óra",
+            "sr": "8–9 sati svake noći",
+            "it": "8–9 ore ogni notte",
+            "pl": "8–9 godzin każdej nocy",
+            "pt-BR": "8 a 9 horas toda noite"
+          }
+        }
+      ],
+      "fond": "images/fond/7712089821535046933/4.jpg"
+    }
+  ]
+}

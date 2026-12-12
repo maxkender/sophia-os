@@ -138,6 +138,11 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - une silhouette qui fume (possible scène de série).
 
   Introuvables : un joueur de jeu vidéo sans écran de jeu protégé, camomille seule, lait chaud seul. Les photos `os-*`, `po-*` et `so-*` ne reviennent pas avant le 25/12.
+- **Le 12/12** :
+  - livrés : bm-033 Glow Up (collage « How did I become so attractive? », 14,6 k) et bm-032 Food Swaps (« -But, we eat the same food », 134 k) ;
+  - encore écartés : le sapin de @evofaceprime (136 k), les testostérone de @katana_959 (153 k) et de @testo.cat (119 k, une vraie tier list mais 100 % hormones).
+
+  Les items d'un modèle qui sont faux (« l'eau du robinet est mauvaise ») se corrigent avec nos faits, et une appli concurrente du collage ne se reprend jamais. Les photos `fd-*` et `gu-*` ne reviennent pas avant le 26/12, ni `55e23e16`, `08a2703e`, `c555349c` (10/12) avant le 24/12.
 - **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail

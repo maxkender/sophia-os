@@ -43,6 +43,12 @@ for i, s in enumerate(post["slides"], start=1):
     sortie = img.copy()
     mode = cv2.xphoto.INPAINT_FSR_FAST if rapide else cv2.xphoto.INPAINT_FSR_BEST
     cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
+    # `telea` : un grand rectangle (son illustration sous la carte Calyra) retouché par TELEA d'OpenCV (rapide, aucun modèle appris).
+    if e.get("telea"):
+        mt = np.zeros(gris.shape, np.uint8)
+        for x, y, l, h in e["telea"]:
+            mt[y : y + h, x : x + l] = 255
+        sortie = cv2.inpaint(sortie, mt, 9, cv2.INPAINT_TELEA)
     # `aplat` : un rectangle sur SON fond parfaitement uni (écart-type nul, @fit.zone86) : rempli de la couleur de son fond,
     # prise sur le bord du rectangle (refusé si ce bord n'est pas uni).
     for x, y, l, h in e.get("aplat", []):
@@ -67,7 +73,7 @@ for i, s in enumerate(post["slides"], start=1):
     os.makedirs(dossier, exist_ok=True)
     # Le fond vidé de son illustration (la slide Calyra) a son propre nom : la slide d'origine sert aussi telle quelle.
     # `vide: true` : une de SES slides sans illustration (sa couverture « Morning Habits ») dont on retire tout le texte : son fond nu, le même dans tous ses posts.
-    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if (e.get("tout") or e.get("vide")) else os.path.basename(s["image"])
+    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if (e.get("tout") or e.get("vide") or e.get("telea")) else os.path.basename(s["image"])
     cv2.imwrite(os.path.join(dossier, nom), sortie, [cv2.IMWRITE_JPEG_QUALITY, 95])
     cv2.imwrite(os.path.join(racine, "sortie", "fonds", f"{pid}-{i}.jpg"), sortie, [cv2.IMWRITE_JPEG_QUALITY, 90])
     s["fond"] = os.path.relpath(os.path.join(dossier, nom), racine)

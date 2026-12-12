@@ -1,0 +1,202 @@
+{
+  "id": "ak-014",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+    "vues": 263300,
+    "publie_le": "2026-10-20",
+    "accroche": "idk i just have this crazy faith that everything is gonna work out for me"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+  "titre": {
+    "en": "crazy faith",
+    "sr": "luda vera",
+    "hu": "őrült hit",
+    "it": "fede assurda",
+    "pt-BR": "fé maluca",
+    "ro": "credință nebună",
+    "el": "τρελή πίστη"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #lifestyle",
+    "sr": "#niche #targetaudience #moodboard #lifestyle",
+    "hu": "#niche #targetaudience #moodboard #lifestyle",
+    "it": "#niche #targetaudience #moodboard #lifestyle",
+    "pt-BR": "#niche #targetaudience #moodboard #lifestyle",
+    "ro": "#niche #targetaudience #moodboard #lifestyle",
+    "el": "#niche #targetaudience #moodboard #lifestyle"
+  },
+  "musique": {
+    "titre": "Personal",
+    "url": "https://www.tiktok.com/music/personal-7434089885411952657"
+  },
+  "images": {
+    "images/source/7698898157748374798/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 1
+    },
+    "images/source/7698898157748374798/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 2
+    },
+    "images/source/7698898157748374798/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 3
+    },
+    "images/source/7698898157748374798/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 4
+    },
+    "images/source/7698898157748374798/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 5
+    },
+    "images/source/7698898157748374798/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 6
+    },
+    "images/source/7698898157748374798/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 7
+    },
+    "images/source/7698898157748374798/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7698898157748374798",
+      "slide": 8
+    },
+    "images/tableaux/jongkind-quai-orsay.jpg": {
+      "source": "View from the Quai d'Orsay, Johan Barthold Jongkind (1854), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/438381"
+    }
+  },
+  "notes": "Remake de son post à 263 k vues (20/10), ses 8 slides au pixel près. Son sous-titre de Garden State (slide 1, célébrités permises) retiré sans IA (npm run fond) et réécrit à sa couleur crème. Sa carte crème (slide 5) : son texte couvert d'un aplat de son crème exact et réécrit en Arimo étroite rouge foncé dans chaque langue. Sa slide 3 (New York depuis un salon) devient la slide Artura : « View from the Quai d'Orsay » de Jongkind (le Met, domaine public) avec « Dreamer's habit: one painting a day on Artura. ». Le Rolex du tableau des scores (slide 8) flouté. Remplace « you create you » (son lettrage peint ne s'efface pas sans laisser de traces : il attend).",
+  "slides": [
+    {
+      "image": "images/source/7698898157748374798/1.jpg",
+      "effacer": {
+        "zone": [
+          270,
+          1172,
+          530,
+          112
+        ],
+        "seuil": 120,
+        "dilate": 10
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 36,
+        "y": 1275,
+        "couleur": "#e2e2c8",
+        "textes": {
+          "en": "-Are you an idiot?\n-No, sir, I'm a dreamer.",
+          "sr": "-Jesi li ti idiot?\n-Ne, gospodine, ja sam sanjar.",
+          "hu": "-Maga idióta?\n-Nem, uram, álmodozó vagyok.",
+          "it": "-Sei un idiota?\n-No, signore, sono un sognatore.",
+          "pt-BR": "-Você é idiota?\n-Não, senhor, eu sou um sonhador.",
+          "ro": "-Ești idiot?\n-Nu, domnule, sunt un visător.",
+          "el": "-Είσαι ηλίθιος;\n-Όχι, κύριε, είμαι ονειροπόλος."
+        }
+      },
+      "fond": "images/fond/7698898157748374798/1.jpg"
+    },
+    {
+      "image": "images/source/7698898157748374798/2.jpg"
+    },
+    {
+      "image": "images/source/7698898157748374798/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/jongkind-quai-orsay.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.75
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Dreamer's habit: one painting a day on Artura.",
+          "sr": "Navika sanjara: jedna slika dnevno na Arturi.",
+          "hu": "Egy álmodozó szokása: napi egy festmény az Arturán.",
+          "it": "Abitudine da sognatore: un quadro al giorno su Artura.",
+          "pt-BR": "Hábito de sonhador: uma pintura por dia no Artura.",
+          "ro": "Obiceiul unui visător: un tablou pe zi pe Artura.",
+          "el": "Συνήθεια ονειροπόλου: ένας πίνακας την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7698898157748374798/4.jpg"
+    },
+    {
+      "image": "images/source/7698898157748374798/5.jpg",
+      "aplat": {
+        "couleur": "#f6efe7",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#7d1414",
+        "x": 163,
+        "taille": 150,
+        "etroit": 0.78,
+        "largeur": 790,
+        "interligne": 1.0,
+        "textes": {
+          "en": "idk i just have this crazy faith that everything is gonna work out for me",
+          "sr": "ne znam, samo imam tu ludu veru da će mi se sve posložiti",
+          "hu": "nem tudom, egyszerűen őrülten hiszem, hogy minden összejön nekem",
+          "it": "boh, ho solo questa fede assurda che per me andrà tutto bene",
+          "pt-BR": "sei lá, eu só tenho essa fé maluca de que tudo vai dar certo pra mim",
+          "ro": "nu știu, am pur și simplu credința asta nebună că totul o să-mi iasă",
+          "el": "δεν ξέρω, απλώς έχω αυτή την τρελή πίστη ότι όλα θα μου πάνε καλά"
+        }
+      }
+    },
+    {
+      "image": "images/source/7698898157748374798/6.jpg"
+    },
+    {
+      "image": "images/source/7698898157748374798/7.jpg"
+    },
+    {
+      "image": "images/source/7698898157748374798/8.jpg",
+      "flous": [
+        [
+          650,
+          668,
+          170,
+          42
+        ],
+        [
+          650,
+          668,
+          170,
+          42
+        ],
+        [
+          650,
+          668,
+          170,
+          42
+        ]
+      ]
+    }
+  ]
+}

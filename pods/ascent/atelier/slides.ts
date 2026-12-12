@@ -451,7 +451,7 @@ function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: 
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
     return `${taille}px "${nom}"`;
   }
-  if (papier) return `${taille}px "${POLICE.papier}"`;
+  if (papier) return `${taille}px "${m.gras ? POLICE.papierGras : POLICE.papier}"`;
   return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
 }
 

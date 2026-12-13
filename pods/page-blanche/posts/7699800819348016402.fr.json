@@ -1,0 +1,494 @@
+{
+ "post_id": "7699800819348016402",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_37a17b24.jpg"
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_01681f8e.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 24,
+      "y": 690,
+      "l": 760,
+      "taille": 50,
+      "texte": "un thé pour chaque truc agaçant que fait ton corps"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "les yeux gonflés le matin",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[camomille]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "bois-en une tasse, puis pose les sachets refroidis sur tes yeux."
+     },
+     {
+      "t": "image",
+      "x": 524,
+      "y": 557,
+      "l": 425,
+      "h": 532,
+      "source": "sources/7699800819348016402_2.jpg",
+      "boite": [
+       524,
+       557,
+       425,
+       532
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "les douleurs de règles",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[feuille de framboisier]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "utilisée traditionnellement pour accompagner le cycle. commence à en boire quelques jours avant."
+     },
+     {
+      "t": "image",
+      "x": 520,
+      "y": 542,
+      "l": 379,
+      "h": 502,
+      "source": "sources/7699800819348016402_3.jpg",
+      "boite": [
+       520,
+       542,
+       379,
+       502
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "le coup de barre de l'aprèm",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[tie guan yin]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "un oolong chinois : floral, crémeux, un peu de caféine. une même feuille s'infuse encore et encore."
+     },
+     {
+      "t": "image",
+      "x": 540,
+      "y": 541,
+      "l": 405,
+      "h": 541,
+      "source": "sources/7699800819348016402_4.jpg",
+      "boite": [
+       540,
+       541,
+       405,
+       541
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "nerveuse et anxieuse",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[ivan chai]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "le thé d'épilobe russe : le goût réconfortant du thé noir, sans les mains qui tremblent."
+     },
+     {
+      "t": "image",
+      "x": 521,
+      "y": 541,
+      "l": 418,
+      "h": 555,
+      "source": "sources/7699800819348016402_5.jpg",
+      "boite": [
+       521,
+       541,
+       418,
+       555
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 54,
+      "texte": "le coup de massue après\nun repas gras",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[pu-erh]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "un thé vieilli du yunnan, bu traditionnellement après les repas lourds en chine."
+     },
+     {
+      "t": "image",
+      "x": 521,
+      "y": 550,
+      "l": 412,
+      "h": 547,
+      "source": "sources/7699800819348016402_6.jpg",
+      "boite": [
+       521,
+       550,
+       412,
+       547
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 54,
+      "texte": "les boutons sur le menton\navant les règles",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[menthe verte]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "un rituel très apprécié pendant le cycle. deux tasses par jour."
+     },
+     {
+      "t": "image",
+      "x": 523,
+      "y": 522,
+      "l": 401,
+      "h": 531,
+      "source": "sources/7699800819348016402_7.jpg",
+      "boite": [
+       523,
+       522,
+       401,
+       531
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "le sourire taché par le café",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[thé blanc]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "le thé le plus pâle qui existe. tes dents le remarqueront à peine."
+     },
+     {
+      "t": "image",
+      "x": 524,
+      "y": 542,
+      "l": 410,
+      "h": 512,
+      "source": "sources/7699800819348016402_8.jpg",
+      "boite": [
+       524,
+       542,
+       410,
+       512
+      ]
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_3f44d608.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 690,
+      "l": 1000,
+      "taille": 44,
+      "texte": "et pour le cerveau en bouillie à 15 h ?"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 780,
+      "l": 1000,
+      "taille": 34,
+      "texte": "une tasse de thé et 5 min sur [[l'appli Sophia]] au lieu du scroll. aujourd'hui : pourquoi camus imagine sisyphe heureux"
+     },
+     {
+      "t": "image",
+      "x": 38,
+      "y": 1010,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

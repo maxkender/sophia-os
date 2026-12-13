@@ -90,6 +90,8 @@ export type Zone = {
   /** Couleur du cerne sous le texte (écriture classique de TikTok, blanc cerné de noir), et son épaisseur totale en em. */
   contour?: string;
   epaisseurContour?: number;
+  /** Zone `image` : où couper la photo de la banque qui déborde (0 = le haut, 0,5 = le centre, 1 = le bas). */
+  cadre?: number;
   /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
   police?: "arrondie";
   /** Taille de départ ; sinon celle du type. */
@@ -595,11 +597,12 @@ function flouter(ctx: Ctx, [x, y, l, h]: Boite) {
       ctx.fillRect(x + bx, y + by, Math.min(pas, l - bx), Math.min(pas, h - by));
     }
 }
-async function remplacer(ctx: Ctx, [x, y, l, h]: Boite, src: string) {
+/** `cadre` : où couper la photo quand elle déborde (0 = garder le haut / la gauche, 0,5 = le centre, 1 = le bas / la droite). */
+async function remplacer(ctx: Ctx, [x, y, l, h]: Boite, src: string, cadre = 0.5) {
   const im = await image(src);
   const k = Math.max(l / im.width, h / im.height);
   const sw = l / k, sh = h / k;
-  ctx.drawImage(im, (im.width - sw) / 2, (im.height - sh) / 2, sw, sh, x, y, l, h);
+  ctx.drawImage(im, (im.width - sw) * cadre, (im.height - sh) * cadre, sw, sh, x, y, l, h);
 }
 
 // ---------------------------------------------------------------------------
@@ -629,7 +632,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     }
     if (z.type === "image") {
       if (!z.src) throw new Error(`${ou} : la zone image ${z.id} sans \`src\``);
-      await remplacer(ctx, z.box, z.src);
+      await remplacer(ctx, z.box, z.src, z.cadre ?? 0.5);
       continue;
     }
     if (z.type === "calyra") {

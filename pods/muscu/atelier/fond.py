@@ -26,10 +26,9 @@ racine = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 chemin = os.path.join(racine, "posts", f"{pid}.json")
 post = json.load(open(chemin, encoding="utf-8"))
 os.makedirs(os.path.join(racine, "sortie", "fonds"), exist_ok=True)
-for i, s in enumerate(post["slides"], start=1):
-    e = s.get("effacer")
-    if not e:
-        continue
+def masque_de(s):
+    """Le masque de SON texte sur une slide (zones `effacer`), élargi de `dilate` px."""
+    e = s["effacer"]
     img = cv2.imread(os.path.join(racine, s["image"]))
     masque = np.zeros(img.shape[:2], np.uint8)
     for z in e.get("zones", []):
@@ -54,10 +53,39 @@ for i, s in enumerate(post["slides"], start=1):
         ecart = np.abs(morceau - fond).sum(axis=2)
         masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], (ecart > e.get("seuil", 90)).astype(np.uint8) * 255)
     d = e.get("dilate", 6)
-    masque = cv2.dilate(masque, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
+    large = cv2.dilate(masque, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
+    # `garder` : des rectangles (une tête sous son texte) où seuls ses pixels de texte, à peine
+    # élargis, sont retirés : ses cheveux autour restent les siens.
+    for x, y, l, h in e.get("garder", []):
+        large[y : y + h, x : x + l] = cv2.dilate(masque, np.ones((5, 5), np.uint8))[y : y + h, x : x + l]
+    return img, large
+
+
+for i, s in enumerate(post["slides"], start=1):
+    e = s.get("effacer")
+    if not e:
+        continue
+    img, masque = masque_de(s)
+    # `pile` : les numéros (dans ce post) de ses slides sur LE MÊME décor (sa chambre, au pixel près).
+    # Chaque pixel caché par son texte reprend la médiane de ce même pixel sur les slides de la pile
+    # où il n'est pas caché : son propre décor, relevé ailleurs ; la retouche FSR ne garde que les
+    # pixels cachés partout.
+    if e.get("pile"):
+        autres = [masque_de(post["slides"][j - 1]) for j in e["pile"] if j != i]
+        pile = np.stack([a for a, _ in autres]).astype(np.float32)
+        libre = np.stack([m == 0 for _, m in autres])
+        pile[~libre] = np.nan
+        with np.errstate(all="ignore"):
+            med = np.nanmedian(pile, axis=0)
+        reprend = (masque > 0) & libre.any(axis=0)
+        img = img.copy()
+        img[reprend] = med[reprend].astype(np.uint8)
+        masque[reprend] = 0
+        print(f"#{i} : {int(reprend.sum())} px repris de son décor sur ses autres slides")
     sortie = img.copy()
     mode = cv2.xphoto.INPAINT_FSR_FAST if rapide else cv2.xphoto.INPAINT_FSR_BEST
-    cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
+    if masque.any():
+        cv2.xphoto.inpaint(img, 255 - masque, sortie, mode)
     # `tout` ([x, y, l, h] ou [x, y, l, h, dx]) : une illustration entière, trop grande pour la
     # retouche : remplie de la couleur de son fond uni, ou recouverte par son fond voisin décalé
     # de dx px, aux bords fondus. Aucune image générée : son propre fond.

@@ -1,0 +1,129 @@
+{
+ "id": "fa-139",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7705087354062671106",
+  "vues": 16300
+ },
+ "titre": {
+  "en": "10/10 Hobbies To Become Insanely Confident"
+ },
+ "legendes": {
+  "en": "10/10 Hobbies To Become Insanely Confident #selfimprovement #fyp #learnontiktok"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7689641798234704692"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Hobbies To Become Insanely Confident », 16,3 k vues, 06/11 ; Sophia en plus de leurs 4 loisirs, à la place de leur slide Fathomly). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HOBBIES TO BECOME",
+     [
+      {
+       "t": "INSANELY CONFIDENT",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "COLD WATER",
+     "SWIMMING"
+    ],
+    "video": {
+     "id": "5ro6SNBLTnI",
+     "titre": "How To Swim In Cold Water | Essential Cold Water Swimming Tips",
+     "chaine": "Global Triathlon Network",
+     "vues": "91K views",
+     "date": "6 years ago",
+     "duree": "12:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ns7y5bTVS0-YQYpC2m3HDPnqhmcOH9dFKfvRjJ1VO72A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "STAND UP",
+     "COMEDY"
+    ],
+    "video": {
+     "id": "Mji9hQFGdB0",
+     "titre": "Nate Bargatze's Stand Up Comedy Tips for Beginners",
+     "chaine": "Hot Breath! Comedy Network",
+     "vues": "139K views",
+     "date": "6 years ago",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/8enEEIpOzuIH537agyBwdeGrmkP3gTWEYDGct9L-m_3KyU_ONybh7gMIb3cxALaYbZLO2Ic_ouk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARNING",
+     "NEW THINGS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TRAIN MARTIAL",
+     "ARTS"
+    ],
+    "video": {
+     "id": "LCY4bKQjCqA",
+     "titre": "Train Martial Arts SOLO and Build a Ripped, Athletic Physique - Full, Free Guide!",
+     "chaine": "The Bioneer",
+     "vues": "429K views",
+     "date": "4 months ago",
+     "duree": "15:47",
+     "avatar": "https://yt3.ggpht.com/XUJpNPPQt7cBI1Bjk5UNnDlKYgWx20aMlM4NsmSU4shyhTDGZlbmXn3UVrXP5o9-Pz_OZnwU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DEBATING"
+    ],
+    "video": {
+     "id": "Pwk5MPE_6zE",
+     "titre": "Jordan Peterson vs 20 Atheists | Surrounded",
+     "chaine": "Jubilee",
+     "vues": "11M views",
+     "date": "1 year ago",
+     "duree": "1:28:44",
+     "avatar": "https://yt3.ggpht.com/KPfeFoMZ18KYP7q-i3xfEO6Vwd96aQh1V_Bto5m96rwcAR5FmrJQfK-Bo8rWfrn9RqcM0Kxq0Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

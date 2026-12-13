@@ -1,0 +1,489 @@
+{
+ "id": "ps-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7590004713643314454",
+  "vues": 102700,
+  "publie_le": "2025-12-31",
+  "accroche": "fun productive things to do instead of scrolling"
+ },
+ "titre": {
+  "en": "fun productive things to do instead of scrolling",
+  "hu": "vidám és hasznos dolgok görgetés helyett",
+  "sr": "zabavne i korisne stvari umesto skrolovanja",
+  "it": "cose divertenti e utili invece di scrollare",
+  "ro": "lucruri faine și utile în loc să dai scroll",
+  "pt-BR": "coisas legais e produtivas em vez de rolar o feed",
+  "tr": "kaydırmak yerine eğlenceli, verimli şeyler"
+ },
+ "legendes": {
+  "en": "which one are you doing today?\n\n#thingstodo #productivity #slowliving",
+  "hu": "melyiket csinálod ma?\n\n#teendők #produktivitás #lassúélet",
+  "sr": "šta od ovoga radiš danas?\n\n#stvarizaraditi #produktivnost #sporiživot",
+  "it": "quale fai oggi?\n\n#cosedafare #produttività #slowliving",
+  "ro": "pe care îl faci azi?\n\n#lucruridefacut #productivitate #slowliving",
+  "pt-BR": "qual você vai fazer hoje?\n\n#coisasparafazer #produtividade #slowliving",
+  "tr": "bugün hangisini yapıyorsun?\n\n#yapılacaklar #verimlilik #yavaşyaşam"
+ },
+ "musique": {
+  "titre": "pawn shop blues (sa musique)",
+  "url": "https://www.tiktok.com/music/pawn-shop-blues-7408286423800433441"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7570296051882593558/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 4
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « fun productive things to do instead of scrolling » (102,7 k vues, 31/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses six idées ; la 3e (apprendre une compétence, comme les ongles ou un instrument) devient la slide Sophia, à sa place, 4e sur 7. Sa rue sous la pluie (enseignes floutées), son salon baroque, ses vieux livres du 2/10 et du 13/10. Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "fun productive things to do\ninstead of scrolling"
+   },
+   "hu": {
+    "c": "vidám és hasznos dolgok\ngörgetés helyett"
+   },
+   "sr": {
+    "c": "zabavne i korisne stvari\numesto skrolovanja"
+   },
+   "it": {
+    "c": "cose divertenti e utili\ninvece di scrollare"
+   },
+   "ro": {
+    "c": "lucruri faine și utile\nîn loc să dai scroll"
+   },
+   "pt-BR": {
+    "c": "coisas legais e produtivas\nem vez de rolar o feed"
+   },
+   "tr": {
+    "c": "kaydırmak yerine\neğlenceli, verimli şeyler"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/4.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "go for a walk and listen to an album from start to finish"
+   },
+   "hu": {
+    "d": "menj sétálni, és hallgass meg egy albumot az elejétől a végéig"
+   },
+   "sr": {
+    "d": "prošetaj i preslušaj ceo album od početka do kraja"
+   },
+   "it": {
+    "d": "fai una passeggiata e ascolta un album dall'inizio alla fine"
+   },
+   "ro": {
+    "d": "ieși la plimbare și ascultă un album de la început până la sfârșit"
+   },
+   "pt-BR": {
+    "d": "saia para caminhar e ouça um álbum do começo ao fim"
+   },
+   "tr": {
+    "d": "yürüyüşe çık ve bir albümü baştan sona dinle"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "drink a cup of tea or coffee while staring out the window to clear your mind"
+   },
+   "hu": {
+    "d": "igyál meg egy csésze teát vagy kávét az ablakon kibámulva, hogy kitisztuljon a fejed"
+   },
+   "sr": {
+    "d": "popij šolju čaja ili kafe gledajući kroz prozor da ti se razbistri glava"
+   },
+   "it": {
+    "d": "bevi una tazza di tè o caffè guardando fuori dalla finestra per schiarirti la mente"
+   },
+   "ro": {
+    "d": "bea o cană de ceai sau cafea privind pe geam, ca să-ți limpezești mintea"
+   },
+   "pt-BR": {
+    "d": "tome uma xícara de chá ou café olhando pela janela para clarear a mente"
+   },
+   "tr": {
+    "d": "zihnini boşaltmak için pencereden dışarı bakarak bir fincan çay ya da kahve iç"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learn something new",
+    "d": "I use the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "tanulj valami újat",
+    "d": "A Sophia alkalmazást használom: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "nauči nešto novo",
+    "d": "Koristim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara qualcosa di nuovo",
+    "d": "Uso l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață ceva nou",
+    "d": "Folosesc aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda algo novo",
+    "d": "Eu uso o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "yeni bir şey öğren",
+    "d": "Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "decorate your notebooks, phone case, keys or a light switch"
+   },
+   "hu": {
+    "d": "díszítsd ki a füzeteidet, a telefontokodat, a kulcsaidat vagy egy villanykapcsolót"
+   },
+   "sr": {
+    "d": "ukrasi svoje sveske, maskicu za telefon, ključeve ili prekidač za svetlo"
+   },
+   "it": {
+    "d": "decora i tuoi quaderni, la cover del telefono, le chiavi o un interruttore"
+   },
+   "ro": {
+    "d": "decorează-ți caietele, husa telefonului, cheile sau un întrerupător"
+   },
+   "pt-BR": {
+    "d": "decore seus cadernos, a capinha do celular, as chaves ou um interruptor"
+   },
+   "tr": {
+    "d": "defterlerini, telefon kılıfını, anahtarlarını ya da bir ışık düğmesini süsle"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "write a story about your dream day and try to live it"
+   },
+   "hu": {
+    "d": "írj történetet az álomnapodról, és próbáld meg megélni"
+   },
+   "sr": {
+    "d": "napiši priču o svom danu iz snova i pokušaj da ga proživiš"
+   },
+   "it": {
+    "d": "scrivi una storia sulla tua giornata dei sogni e prova a viverla"
+   },
+   "ro": {
+    "d": "scrie o poveste despre ziua ta de vis și încearcă s-o trăiești"
+   },
+   "pt-BR": {
+    "d": "escreva uma história sobre o seu dia dos sonhos e tente vivê-lo"
+   },
+   "tr": {
+    "d": "hayalindeki günü anlatan bir hikâye yaz ve onu yaşamaya çalış"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "clean one part of your house or room very thoroughly"
+   },
+   "hu": {
+    "d": "takaríts ki alaposan a lakásod vagy a szobád egy részét"
+   },
+   "sr": {
+    "d": "temeljno očisti jedan deo kuće ili sobe"
+   },
+   "it": {
+    "d": "pulisci a fondo una parte della casa o della stanza"
+   },
+   "ro": {
+    "d": "curăță foarte bine o parte din casă sau din cameră"
+   },
+   "pt-BR": {
+    "d": "limpe muito bem uma parte da casa ou do quarto"
+   },
+   "tr": {
+    "d": "evinin ya da odanın bir köşesini baştan aşağı temizle"
+   }
+  }
+ ]
+}

@@ -1,0 +1,669 @@
+{
+ "id": "bm-034",
+ "source": {
+  "url": "https://www.tiktok.com/@katana_959/photo/7712079346462117140",
+  "vues": 62300,
+  "publie_le": "2026-11-25",
+  "accroche": "Calcium / Potassium / Vitamin A / Protein : un nutriment, son effet, trois aliments"
+ },
+ "titre": {
+  "en": "nutrient tierlist for optimal health",
+  "it": "tierlist dei nutrienti per la salute",
+  "hu": "tápanyag tierlist az egészségért",
+  "sr": "tierlista nutrijenata za zdravlje",
+  "ro": "tierlist nutrienți pentru sănătate",
+  "de": "nährstoff tierlist für deine gesundheit",
+  "tr": "sağlık için besin öğesi tier listesi"
+ },
+ "legendes": {
+  "en": "which one is missing from your plate? 🥕 #nutrition #health #biohacking #food #wellness",
+  "it": "quale manca nel tuo piatto? 🥕 #nutrizione #salute #biohacking #cibo #benessere",
+  "hu": "melyik hiányzik a tányérodról? 🥕 #táplálkozás #egészség #biohacking #étel #wellness",
+  "sr": "šta ti fali na tanjiru? 🥕 #ishrana #zdravlje #biohacking #hrana #wellness",
+  "ro": "care lipsește din farfuria ta? 🥕 #nutriție #sănătate #biohacking #mâncare #wellness",
+  "de": "was fehlt auf deinem teller? 🥕 #ernährung #gesundheit #biohacking #essen #wellness",
+  "tr": "tabağında hangisi eksik? 🥕 #beslenme #sağlık #biohacking #yemek #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 13/12 (règle du 09/12) du post prouvé de @katana_959 7712079346462117140 (62,3 k vues, 25/11, 4 slides). Son format (un nutriment, son effet, trois aliments : calcium → lait cru, fromage, sardines ; potassium → épinards, avocat, banane ; vitamine A → mangue, carottes, patate douce ; protéines → foie, œuf, bœuf) est refait au gabarit exact de @thebiomechanic : mêmes aliments, en tier list F→S. Pas de type_bleo : remake, le lien du post en source. Le lait cru est classé F (risque bactérien), le foie remplacé par le jus de fruits faute de photo de foie sans texte dans la banque. Élément Calyra (slide 9, A tier) « A High-Protein Plate » : photo de repas de la banque (steak, œufs, avocat), sans logo, l'appli nommée une fois avec le mot appli, calories et protéines estimées. Photos écartées : bouteilles « GOAT MILK » et bocal de marque, papier imprimé « C'Divin », femme en short à bandes de marque. Faits : le lait cru peut porter Salmonella, E. coli et Listeria, la pasteurisation ne change pas le calcium (CDC, FDA) ; 240 ml de jus d'orange ~21 g de sucres et ~0,5 g de fibres, une orange moyenne ~12 g de sucres et ~3 g de fibres (USDA FoodData Central) ; banane moyenne ~9 % de la valeur quotidienne de potassium, pomme de terre cuite au four ~2 fois plus, demi-avocat et haricots au-dessus (NIH ODS, fiche potassium) ; 30 g de parmesan ~1/3 et d'emmental ~1/5 de la valeur quotidienne de calcium (USDA) ; ½ tasse de carottes crues ~51 % de la VQ de vitamine A, patate douce au four avec la peau ~156 % (NIH ODS, fiche vitamine A) ; le bêta-carotène des aliments ne provoque pas d'excès de vitamine A (NIH ODS) ; gros œuf ~6 g de protéines complètes (USDA) ; répartition des protéines ~25-30 g par repas, synthèse protéique musculaire sur 24 h plus élevée qu'un apport concentré le soir (Mamerow et al., J Nutr 2014) ; petite boîte de sardines avec arêtes ~1/3 de la VQ de calcium et oméga-3 (USDA, NIH ODS). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/dejeuner.jpg",
+   "en": {
+    "lignes": [
+     "Nutrient Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Nutrienti",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Tápanyag Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Nutrijenata",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Nutrienți",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Nährstoff Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Besin Öğesi Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-lait.jpg",
+   "cadrage": {
+    "y": 1.0
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Raw Milk For Calcium",
+    "paragraphes": [
+     "Raw milk skips pasteurisation, the heating step that kills bacteria like Salmonella, E. coli and Listeria.",
+     "Pasteurised milk has the same calcium. You get all the benefit without the risk."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Latte Crudo per il Calcio",
+    "paragraphes": [
+     "Il latte crudo salta la pastorizzazione, il riscaldamento che uccide batteri come Salmonella, E. coli e Listeria.",
+     "Il latte pastorizzato ha lo stesso calcio. Hai tutto il beneficio senza il rischio."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Nyers Tej a Kalciumért",
+    "paragraphes": [
+     "A nyers tej kihagyja a pasztőrözést, azt a hőkezelést, amely elpusztítja a Salmonellát, az E. colit és a Listeriát.",
+     "A pasztőrözött tejben ugyanannyi a kalcium. Minden előnyét megkapod, kockázat nélkül."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Sirovo Mleko za Kalcijum",
+    "paragraphes": [
+     "Sirovo mleko preskače pasterizaciju, zagrevanje koje ubija bakterije kao što su salmonela, E. coli i listerija.",
+     "Pasterizovano mleko ima isti kalcijum. Dobijaš svu korist bez rizika."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Lapte Crud pentru Calciu",
+    "paragraphes": [
+     "Laptele crud sare peste pasteurizare, încălzirea care omoară bacterii ca Salmonella, E. coli și Listeria.",
+     "Laptele pasteurizat are același calciu. Ai tot beneficiul, fără risc."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Rohmilch Für Kalzium",
+    "paragraphes": [
+     "Rohmilch wird nicht pasteurisiert, also nicht erhitzt, um Bakterien wie Salmonellen, E. coli und Listerien abzutöten.",
+     "Pasteurisierte Milch hat genauso viel Kalzium. Du bekommst den ganzen Nutzen ohne das Risiko."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Kalsiyum İçin Çiğ Süt",
+    "paragraphes": [
+     "Çiğ süt, Salmonella, E. coli ve Listeria gibi bakterileri öldüren ısıtma işlemi olan pastörizasyondan geçmez.",
+     "Pastörize sütte aynı kalsiyum var. Riski olmadan bütün faydayı alırsın."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-jus.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "D",
+    "nom": "Juice Instead Of Fruit",
+    "paragraphes": [
+     "A glass of orange juice has the sugar of about two oranges but almost none of their fibre.",
+     "Eat the orange and drink water: you'll stay full for longer."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Succo al Posto della Frutta",
+    "paragraphes": [
+     "Un bicchiere di succo d'arancia ha lo zucchero di circa due arance ma quasi niente delle loro fibre.",
+     "Mangia l'arancia e bevi acqua: resterai sazio più a lungo."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Gyümölcslé Gyümölcs Helyett",
+    "paragraphes": [
+     "Egy pohár narancslében nagyjából két narancs cukra van, de a rostjaiknak szinte semmi.",
+     "Edd meg a narancsot, és igyál vizet: tovább maradsz jóllakott."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Sok Umesto Voća",
+    "paragraphes": [
+     "Čaša soka od pomorandže ima šećer otprilike dve pomorandže, ali skoro ništa od njihovih vlakana.",
+     "Pojedi pomorandžu i pij vodu: duže ćeš ostati sit."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Suc în Loc de Fructe",
+    "paragraphes": [
+     "Un pahar de suc de portocale are zahărul a cam două portocale, dar aproape nimic din fibrele lor.",
+     "Mănâncă portocala și bea apă: vei rămâne sătul mai mult timp."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Saft Statt Obst",
+    "paragraphes": [
+     "Ein Glas Orangensaft hat den Zucker von etwa zwei Orangen, aber fast nichts von ihren Ballaststoffen.",
+     "Iss die Orange und trink Wasser: So bleibst du länger satt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Meyve Yerine Meyve Suyu",
+    "paragraphes": [
+     "Bir bardak portakal suyunda yaklaşık iki portakalın şekeri var ama liflerinin neredeyse hiçbiri yok.",
+     "Portakalı ye, su iç: daha uzun süre tok kalırsın."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-banane.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "A Banana For Potassium",
+    "paragraphes": [
+     "A medium banana gives you only about a tenth of the potassium you need in a day.",
+     "A baked potato has about twice as much, and beans or half an avocado beat it too."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Una Banana per il Potassio",
+    "paragraphes": [
+     "Una banana media ti dà solo circa un decimo del potassio che ti serve in un giorno.",
+     "Una patata al forno ne ha circa il doppio, e anche fagioli o mezzo avocado la battono."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Banán a Káliumért",
+    "paragraphes": [
+     "Egy közepes banán csak a napi káliumszükséglet kb. tizedét adja.",
+     "Egy sült krumpliban nagyjából kétszer annyi van, és a bab vagy egy fél avokádó is többet ad."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Banana za Kalijum",
+    "paragraphes": [
+     "Srednja banana ti daje samo oko desetinu kalijuma koji ti treba dnevno.",
+     "Pečeni krompir ima oko duplo više, a i pasulj ili pola avokada je nadmašuju."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "O Banană pentru Potasiu",
+    "paragraphes": [
+     "O banană medie îți dă doar cam o zecime din potasiul de care ai nevoie zilnic.",
+     "Un cartof copt are cam dublu, iar fasolea sau o jumătate de avocado o întrec și ele."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Eine Banane Für Kalium",
+    "paragraphes": [
+     "Eine mittlere Banane liefert nur etwa ein Zehntel des Kaliums, das du am Tag brauchst.",
+     "Eine Ofenkartoffel hat etwa doppelt so viel, und auch Bohnen oder eine halbe Avocado schlagen sie."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Potasyum İçin Muz",
+    "paragraphes": [
+     "Orta boy bir muz, günlük ihtiyacın olan potasyumun sadece onda birini verir.",
+     "Fırında bir patateste bunun yaklaşık iki katı var; fasulye ya da yarım avokado da muzu geçer."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-fromage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Cheese For Calcium",
+    "paragraphes": [
+     "Hard cheeses like parmesan and emmental are among the richest sources of calcium: 30 g gives a fifth to a third of your day.",
+     "They're also salty and rich, so a few slices count, not half the block."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Formaggio per il Calcio",
+    "paragraphes": [
+     "I formaggi stagionati come parmigiano ed emmental sono tra le fonti più ricche di calcio: 30 g danno da un quinto a un terzo della giornata.",
+     "Sono anche salati e grassi, quindi contano poche fette, non mezzo panetto."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Sajt a Kalciumért",
+    "paragraphes": [
+     "A kemény sajtok, például a parmezán és az ementáli a legjobb kalciumforrások közé tartoznak: 30 g a napi szükséglet ötödét-harmadát adja.",
+     "Sósak és zsírosak is, úgyhogy néhány szelet számít, nem a fél tömb."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Sir za Kalcijum",
+    "paragraphes": [
+     "Tvrdi sirevi kao parmezan i ementaler su među najbogatijim izvorima kalcijuma: 30 g daje od petine do trećine dnevnih potreba.",
+     "Ujedno su slani i masni, pa se računa par kriški, a ne pola komada."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Brânză pentru Calciu",
+    "paragraphes": [
+     "Brânzeturile tari ca parmezanul și emmentalul sunt printre cele mai bogate surse de calciu: 30 g îți dau între o cincime și o treime din necesarul zilei.",
+     "Sunt și sărate și grase, deci contează câteva felii, nu jumătate de calup."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Käse Für Kalzium",
+    "paragraphes": [
+     "Hartkäse wie Parmesan und Emmentaler gehören zu den reichsten Kalziumquellen: 30 g liefern ein Fünftel bis ein Drittel deines Tagesbedarfs.",
+     "Er ist aber auch salzig und fett, also zählen ein paar Scheiben, nicht der halbe Block."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Kalsiyum İçin Peynir",
+    "paragraphes": [
+     "Parmesan ve emmental gibi sert peynirler en zengin kalsiyum kaynakları arasındadır: 30 g, günlük ihtiyacının beşte biri ile üçte biri arasını karşılar.",
+     "Aynı zamanda tuzlu ve yağlıdır, yani birkaç dilim sayılır, kalıbın yarısı değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-carottes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Carrots For Vitamin A",
+    "paragraphes": [
+     "Half a cup of raw carrots gives about half the vitamin A you need in a day, in the form of beta-carotene.",
+     "Your body only turns it into vitamin A when it needs to, so eating lots of carrots won't give you too much vitamin A."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Carote per la Vitamina A",
+    "paragraphes": [
+     "Mezza tazza di carote crude dà circa metà della vitamina A di cui hai bisogno in un giorno, sotto forma di betacarotene.",
+     "Il corpo lo trasforma in vitamina A solo quando serve, quindi mangiare tante carote non ti dà troppa vitamina A."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Répa az A-vitaminért",
+    "paragraphes": [
+     "Fél csésze nyers répa a napi A-vitamin-szükséglet kb. felét adja, béta-karotin formájában.",
+     "A szervezeted csak akkor alakítja A-vitaminná, ha szüksége van rá, így a sok répától sem lesz túl sok A-vitaminod."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Šargarepa za Vitamin A",
+    "paragraphes": [
+     "Pola šolje sirove šargarepe daje oko polovine dnevnih potreba za vitaminom A, u obliku beta-karotena.",
+     "Telo ga pretvara u vitamin A samo kad mu treba, pa ti mnogo šargarepe neće dati previše vitamina A."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Morcovi pentru Vitamina A",
+    "paragraphes": [
+     "O jumătate de cană de morcovi cruzi îți dă cam jumătate din vitamina A de care ai nevoie zilnic, sub formă de betacaroten.",
+     "Corpul îl transformă în vitamina A doar când are nevoie, așa că mulți morcovi nu-ți dau prea multă vitamina A."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Karotten Für Vitamin A",
+    "paragraphes": [
+     "Eine halbe Tasse rohe Karotten liefert etwa die Hälfte des Vitamin A, das du am Tag brauchst, als Beta-Carotin.",
+     "Dein Körper wandelt es nur bei Bedarf in Vitamin A um, also bekommst du auch von vielen Karotten nicht zu viel Vitamin A."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "A Vitamini İçin Havuç",
+    "paragraphes": [
+     "Yarım su bardağı çiğ havuç, günlük A vitamini ihtiyacının yaklaşık yarısını beta karoten olarak verir.",
+     "Vücudun onu ancak ihtiyacı olduğunda A vitaminine çevirir, bu yüzden çok havuç yemek sana fazla A vitamini vermez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-patate.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Sweet Potato",
+    "paragraphes": [
+     "One baked sweet potato with its skin gives you more than a full day's vitamin A, plus fibre and potassium.",
+     "Roast a tray on Sunday and add it to your lunches all week."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Patata Dolce",
+    "paragraphes": [
+     "Una patata dolce al forno con la buccia ti dà più di un giorno intero di vitamina A, oltre a fibre e potassio.",
+     "Cuocine una teglia la domenica e aggiungila ai pranzi della settimana."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Édesburgonya",
+    "paragraphes": [
+     "Egy héjában sült édesburgonya több mint egy teljes napi A-vitamint ad, mellé rostot és káliumot.",
+     "Süss meg egy tepsivel vasárnap, és tedd az egész heti ebédjeidhez."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Batat",
+    "paragraphes": [
+     "Jedan pečeni batat sa korom daje više od celodnevne potrebe za vitaminom A, uz vlakna i kalijum.",
+     "Ispeci pun pleh u nedelju i dodaj ga ručkovima cele nedelje."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Cartof Dulce",
+    "paragraphes": [
+     "Un cartof dulce copt cu coajă îți dă mai mult decât necesarul de vitamina A pentru o zi întreagă, plus fibre și potasiu.",
+     "Coace o tavă duminică și adaugă-l la prânzurile din toată săptămâna."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Süßkartoffel",
+    "paragraphes": [
+     "Eine gebackene Süßkartoffel mit Schale liefert mehr als einen ganzen Tagesbedarf an Vitamin A, dazu Ballaststoffe und Kalium.",
+     "Back am Sonntag ein Blech voll und gib sie die ganze Woche zu deinen Mittagessen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Tatlı Patates",
+    "paragraphes": [
+     "Kabuğuyla fırınlanmış bir tatlı patates, bir günlük A vitamini ihtiyacından fazlasını, üstüne lif ve potasyum verir.",
+     "Pazar günü bir tepsi pişir ve bütün hafta öğle yemeklerine ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-oeufs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Eggs For Protein",
+    "paragraphes": [
+     "One large egg has about 6 g of high-quality protein, with all the amino acids your muscles need.",
+     "Two or three at breakfast is an easy start to a high-protein day."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Uova per le Proteine",
+    "paragraphes": [
+     "Un uovo grande ha circa 6 g di proteine di alta qualità, con tutti gli aminoacidi di cui i muscoli hanno bisogno.",
+     "Due o tre a colazione sono un inizio facile per una giornata ricca di proteine."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Tojás a Fehérjéért",
+    "paragraphes": [
+     "Egy nagy tojásban kb. 6 g kiváló minőségű fehérje van, az izmaidnak szükséges összes aminosavval.",
+     "Kettő-három reggelire könnyű kezdet egy fehérjedús naphoz."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Jaja za Proteine",
+    "paragraphes": [
+     "Jedno veliko jaje ima oko 6 g kvalitetnih proteina, sa svim aminokiselinama koje mišićima trebaju.",
+     "Dva ili tri za doručak su lak početak dana bogatog proteinima."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Ouă pentru Proteine",
+    "paragraphes": [
+     "Un ou mare are cam 6 g de proteine de calitate, cu toți aminoacizii de care au nevoie mușchii.",
+     "Două sau trei la micul dejun sunt un început ușor pentru o zi bogată în proteine."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eier Für Eiweiß",
+    "paragraphes": [
+     "Ein großes Ei hat etwa 6 g hochwertiges Eiweiß, mit allen Aminosäuren, die deine Muskeln brauchen.",
+     "Zwei oder drei zum Frühstück sind ein leichter Start in einen eiweißreichen Tag."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Protein İçin Yumurta",
+    "paragraphes": [
+     "Büyük bir yumurtada kaslarının ihtiyaç duyduğu tüm amino asitleri içeren yaklaşık 6 g kaliteli protein vardır.",
+     "Kahvaltıda iki ya da üç tane, proteinli bir güne kolay bir başlangıçtır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/nu-steak.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A High-Protein Plate",
+    "paragraphes": [
+     "Spreading protein across meals helps muscles grow: studies suggest around 25 to 30 g per meal works better than one big protein dinner.",
+     "I snap my steak plates with the Calyra app: it estimates around 600 kcal and 40 g of protein, so I know I've hit my target."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Piatto Ricco di Proteine",
+    "paragraphes": [
+     "Distribuire le proteine nei pasti aiuta i muscoli a crescere: gli studi indicano che 25-30 g per pasto funzionano meglio di una sola grande cena proteica.",
+     "Fotografo i miei piatti di carne con l'app Calyra: stima circa 600 kcal e 40 g di proteine, così so di aver raggiunto il mio obiettivo."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérjedús Tányér",
+    "paragraphes": [
+     "Ha a fehérjét elosztod az étkezések között, az segíti az izomépítést: a kutatások szerint étkezésenként 25-30 g jobban működik, mint egyetlen nagy, fehérjedús vacsora.",
+     "A steakes tányérjaimat a Calyra alkalmazással fotózom le: kb. 600 kcal-ra és 40 g fehérjére becsüli, így tudom, hogy megvan a célom."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tanjir Bogat Proteinima",
+    "paragraphes": [
+     "Raspoređivanje proteina kroz obroke pomaže rastu mišića: studije pokazuju da 25 do 30 g po obroku radi bolje od jedne velike proteinske večere.",
+     "Slikam svoje tanjire sa stekom aplikacijom Calyra: proceni oko 600 kcal i 40 g proteina, pa znam da sam ispunio cilj."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Farfurie Bogată în Proteine",
+    "paragraphes": [
+     "Să împarți proteinele pe mese ajută mușchii să crească: studiile arată că 25-30 g pe masă funcționează mai bine decât o singură cină mare cu proteine.",
+     "Îmi fotografiez farfuriile cu friptură cu aplicația Calyra: estimează cam 600 kcal și 40 g de proteine, așa știu că mi-am atins ținta."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Eiweißreicher Teller",
+    "paragraphes": [
+     "Eiweiß über die Mahlzeiten zu verteilen, hilft beim Muskelaufbau: Studien deuten darauf hin, dass 25 bis 30 g pro Mahlzeit besser wirken als ein großes Eiweiß-Abendessen.",
+     "Ich fotografiere meine Steak-Teller mit der Calyra-App: Sie schätzt rund 600 kcal und 40 g Eiweiß, so weiß ich, dass ich mein Ziel erreicht habe."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Proteinli Bir Tabak",
+    "paragraphes": [
+     "Proteini öğünlere yaymak kasların büyümesine yardım eder: araştırmalar öğün başına 25-30 g'ın tek bir büyük proteinli akşam yemeğinden daha iyi işlediğini gösteriyor.",
+     "Biftekli tabaklarımı Calyra uygulamasıyla fotoğraflarım: yaklaşık 600 kcal ve 40 g protein tahmin eder, böylece hedefime ulaştığımı bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nu-sardines.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Sardines",
+    "paragraphes": [
+     "A small can of sardines, eaten with the soft bones, gives about a third of your daily calcium plus omega-3 fats and protein.",
+     "Cheap, shelf-stable and ready in a minute: on toast or in a salad."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Sardine",
+    "paragraphes": [
+     "Una scatoletta di sardine, mangiate con le lische morbide, dà circa un terzo del calcio della giornata, più omega-3 e proteine.",
+     "Economiche, si conservano a lungo e sono pronte in un minuto: sul pane o nell'insalata."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Szardínia",
+    "paragraphes": [
+     "Egy kis doboz szardínia a puha szálkákkal együtt a napi kalcium kb. harmadát adja, mellé omega-3 zsírokat és fehérjét.",
+     "Olcsó, sokáig eláll, és egy perc alatt kész: pirítósra vagy salátába."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Sardine",
+    "paragraphes": [
+     "Mala konzerva sardina, pojedena sa mekim kostima, daje oko trećine dnevnog kalcijuma, uz omega-3 masti i proteine.",
+     "Jeftine su, dugo traju i spremne su za minut: na tostu ili u salati."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Sardine",
+    "paragraphes": [
+     "O conservă mică de sardine, mâncate cu oasele moi, îți dă cam o treime din calciul zilei, plus grăsimi omega-3 și proteine.",
+     "Ieftine, se păstrează mult și sunt gata într-un minut: pe pâine prăjită sau în salată."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Sardinen",
+    "paragraphes": [
+     "Eine kleine Büchse Sardinen, mit den weichen Gräten gegessen, liefert etwa ein Drittel deines täglichen Kalziums, dazu Omega-3-Fette und Eiweiß.",
+     "Günstig, lange haltbar und in einer Minute fertig: auf Toast oder im Salat."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Sardalya",
+    "paragraphes": [
+     "Küçük bir kutu sardalya, yumuşak kılçıklarıyla yenince günlük kalsiyumun yaklaşık üçte birini, üstüne omega-3 yağları ve protein verir.",
+     "Ucuz, uzun süre dayanır ve bir dakikada hazır: kızarmış ekmeğin üstünde ya da salatada."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/nu-lait.jpg": "cc2fedcf-dd3d-4ff4-b913-d49da24c66be",
+  "images/banque/nu-jus.jpg": "efe80b9d-6173-4f70-85e5-fd1d30a3957b",
+  "images/banque/nu-banane.jpg": "39a7b7f7-2fc5-4912-89dc-7c62820faa91",
+  "images/banque/nu-fromage.jpg": "e7658adb-ad68-4392-ba89-2a13f9f8b9a2",
+  "images/banque/nu-carottes.jpg": "3caf0458-6baf-4206-a9af-d505d10e76ce",
+  "images/banque/nu-patate.jpg": "65edc0f7-c4f8-4f08-a204-39612cdd4db3",
+  "images/banque/nu-oeufs.jpg": "a77fa488-f7a1-4b63-a7c2-323e9bd6bd14",
+  "images/banque/nu-steak.jpg": "0ee58d17-4091-4e48-8243-d09d9c58a53a",
+  "images/banque/nu-sardines.jpg": "a42fb906-8372-417b-a44a-6fe882e8a777"
+ }
+}

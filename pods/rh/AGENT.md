@@ -149,3 +149,4 @@ Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md` (c
 - **10/12** : `npm run boite` remarche (remakes et besoin revenus). Besoin du label à 0 (les imports suffisent), donc rien à livrer. Les 6 remakes du 09/12 sont validés au rang B.
 - **11/12** : besoin du label à 0 (les imports donnent 10,3 passages de test par jour), donc rien à livrer. Les 6 remakes du 09/12 sont en cours de publication (1 ou 2 passages chacun), pas encore mûrs.
 - **12/12** : besoin du label à 0, donc rien à livrer. Les remakes du 09/12 sont passés en rang C (de 1 à 2 passages publiés chacun), sans r mesuré pour l'instant.
+- **13/12** : besoin du label à 0 (5,8 semaines d'avance dans la boîte), donc rien à livrer. Toujours pas de r mûr sur les remakes du 09/12.

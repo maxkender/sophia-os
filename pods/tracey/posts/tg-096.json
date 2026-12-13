@@ -1,0 +1,641 @@
+{
+ "id": "tg-096",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4480ad9f-43e0-402e-8242-98642b9da2df",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-064 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-096). Slide Calyra (repas 26b70a1f, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-paysage). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 niche hobbies that make you instantly likeable",
+  "bg": "10/10 нишови хобита, които те правят симпатичен",
+  "cs": "10/10 koníčků, díky nimž budeš hned sympatický",
+  "de": "10/10 nischenhobbys, die dich sofort sympathisch machen",
+  "es-419": "10/10 pasatiempos de nicho que te hacen caer bien al instante",
+  "fr": "10/10 loisirs de niche qui te rendent tout de suite sympathique",
+  "hu": "10/10 különleges hobbi, amitől azonnal szimpatikus leszel",
+  "it": "10/10 hobby di nicchia che ti rendono subito simpatico",
+  "lv": "10/10 nišas hobiji, kas padara tevi patīkamu",
+  "pt-BR": "10/10 hobbies de nicho que te deixam simpático na hora",
+  "sr": "10/10 nišnih hobija zbog kojih si odmah simpatičan",
+  "tr": "seni anında sevdiren 10/10 niş hobi"
+ },
+ "legendes": {
+  "en": "#hobbies #likeable #brain #selfimprovement #neuroscience",
+  "bg": "#хобита #симпатия #мозък #саморазвитие #невронаука",
+  "cs": "#hobby #sympaticky #mozek #sebezlepseni #neuroveda",
+  "de": "#hobbys #sympathisch #gehirn #selbstverbesserung #neurowissenschaft",
+  "es-419": "#pasatiempos #simpatia #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#loisirs #sympathique #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#hobbi #szimpatikus #agy #önfejlesztés #idegtudomány",
+  "it": "#hobby #simpatia #cervello #crescitapersonale #neuroscienze",
+  "lv": "#hobiji #patīkams #smadzenes #pašattīstība #neirozinatne",
+  "pt-BR": "#hobbies #simpatia #cerebro #desenvolvimentopessoal #neurociencia",
+  "sr": "#hobi #simpaticnost #mozak #samorazvoj #neuronauka",
+  "tr": "#hobi #sevimli #beyin #kendinigeliştir #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-096.jpg": "26b70a1f-0f53-4a41-94f0-089bdd21cbc1",
+  "images/banque/a-paysage.jpg": "e5e6aaf2-d8a1-47e7-9931-8986eab4167c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-096.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies that make\nyou instantly likeable",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 нишови хобита, които\nте правят симпатичен",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, díky nimž\nbudeš hned sympatický",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 nischenhobbys, die dich\nsofort sympathisch machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "10/10 pasatiempos de nicho que\nte hacen caer bien al instante",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs de niche qui te\nrendent tout de suite sympa",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 különleges hobbi, amitől\nazonnal szimpatikus leszel",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby di nicchia che ti\nrendono subito simpatico",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 nišas hobiji, kas\npadara tevi patīkamu",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies de nicho que te\ndeixam simpático na hora",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 nišnih hobija zbog kojih\nsi odmah simpatičan",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "seni anında sevdiren\n10/10 niş hobi",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jeu-societe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "board game nights",
+    "accroche": "everyone has a _role_, _no one_ stands out",
+    "colonne": [
+     "a game gives everyone something to do and something to say, so it's easy to join in"
+    ],
+    "chute": "look for a weekly night at a local café"
+   },
+   "bg": {
+    "nom": "вечери с настолни игри",
+    "accroche": "всеки има _роля_, _никой_ не изпъква",
+    "colonne": [
+     "играта дава на всеки какво да прави и какво да каже, така че е лесно да се включиш"
+    ],
+    "chute": "потърси седмична вечер в местно кафене"
+   },
+   "cs": {
+    "nom": "večery deskových her",
+    "accroche": "každý má _roli_, _nikdo_ nevyčnívá",
+    "colonne": [
+     "hra dá každému co dělat a co říct, takže se snadno zapojíš"
+    ],
+    "chute": "najdi týdenní večer v místní kavárně"
+   },
+   "de": {
+    "nom": "spieleabende",
+    "accroche": "jeder hat eine _rolle_, _niemand_ steht allein",
+    "colonne": [
+     "ein spiel gibt jedem etwas zu tun und etwas zu sagen, also ist der einstieg leicht"
+    ],
+    "chute": "such dir einen wöchentlichen abend im café"
+   },
+   "es-419": {
+    "nom": "noches de juegos de mesa",
+    "accroche": "todos tienen un _papel_, _nadie_ se queda fuera",
+    "colonne": [
+     "un juego le da a cada quien algo que hacer y algo que decir, así que es fácil unirse"
+    ],
+    "chute": "busca una noche semanal en un café cercano"
+   },
+   "fr": {
+    "nom": "des soirées jeux de société",
+    "accroche": "chacun a un _rôle_, _personne_ ne dépasse",
+    "colonne": [
+     "un jeu donne à chacun quelque chose à faire et à dire, donc c'est facile de s'y mettre"
+    ],
+    "chute": "cherche une soirée hebdo dans un café du coin"
+   },
+   "hu": {
+    "nom": "társasjáték esték",
+    "accroche": "mindenkinek van _szerepe_, _senki_ nem lóg ki",
+    "colonne": [
+     "a játék mindenkinek ad tennivalót és mondanivalót, így könnyű beszállni"
+    ],
+    "chute": "keress egy heti estet egy helyi kávézóban"
+   },
+   "it": {
+    "nom": "serate di giochi da tavolo",
+    "accroche": "ognuno ha un _ruolo_, _nessuno_ resta fuori",
+    "colonne": [
+     "un gioco dà a tutti qualcosa da fare e qualcosa da dire, quindi è facile unirsi"
+    ],
+    "chute": "cerca una serata settimanale in un bar vicino"
+   },
+   "lv": {
+    "nom": "galda spēļu vakari",
+    "accroche": "katram ir sava _loma_, _neviens_ neizceļas",
+    "colonne": [
+     "spēle dod katram ko darīt un ko teikt, tāpēc pievienoties ir viegli"
+    ],
+    "chute": "meklē iknedēļas vakaru vietējā kafejnīcā"
+   },
+   "pt-BR": {
+    "nom": "noites de jogos de tabuleiro",
+    "accroche": "todo mundo tem um _papel_, _ninguém_ se destaca",
+    "colonne": [
+     "um jogo dá a todos algo para fazer e algo para dizer, então é fácil entrar"
+    ],
+    "chute": "procure uma noite semanal em um café local"
+   },
+   "sr": {
+    "nom": "večeri društvenih igara",
+    "accroche": "svako ima _ulogu_, _niko_ ne strči",
+    "colonne": [
+     "igra svima daje nešto da rade i nešto da kažu, pa je lako uključiti se"
+    ],
+    "chute": "potraži nedeljnu večer u lokalnom kafeu"
+   },
+   "tr": {
+    "nom": "kutu oyunu geceleri",
+    "accroche": "herkesin bir _rolü_ var, _kimse_ öne çıkmaz",
+    "colonne": [
+     "bir oyun herkese yapacak ve söyleyecek bir şey verir, katılmak kolay olur"
+    ],
+    "chute": "yerel bir kafede haftalık bir gece ara"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-096.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cooking for friends",
+    "accroche": "a _dinner_ people _remember_",
+    "colonne": [
+     "cooking for people shows you care, and a shared plate gives everyone a reason to talk",
+     "i look at the nutrients in what i make with the calyra app, just out of curiosity"
+    ],
+    "chute": "a big plate of pancakes with strawberries"
+   },
+   "bg": {
+    "nom": "готвене за приятели",
+    "accroche": "_вечеря_, която се _помни_",
+    "colonne": [
+     "готвенето за хора показва, че държиш на тях, а споделената чиния дава на всички повод да говорят",
+     "гледам хранителните вещества в готвеното с приложението calyra, просто от любопитство"
+    ],
+    "chute": "голяма чиния палачинки с ягоди"
+   },
+   "cs": {
+    "nom": "vaření pro přátele",
+    "accroche": "_večeře_, na kterou se _vzpomíná_",
+    "colonne": [
+     "vařit pro lidi ukazuje, že ti na nich záleží, a společný talíř dá všem důvod mluvit",
+     "v aplikaci calyra se dívám na živiny v tom, co vařím, jen ze zvědavosti"
+    ],
+    "chute": "velký talíř lívanců s jahodami"
+   },
+   "de": {
+    "nom": "für freunde kochen",
+    "accroche": "ein _abendessen_, an das man sich _erinnert_",
+    "colonne": [
+     "für andere zu kochen zeigt, dass sie dir wichtig sind, und ein gemeinsamer teller gibt allen einen grund zu reden",
+     "ich schaue mir mit der calyra-app die nährstoffe von dem an, was ich mache, einfach aus neugier"
+    ],
+    "chute": "ein großer teller pfannkuchen mit erdbeeren"
+   },
+   "es-419": {
+    "nom": "cocinar para amigos",
+    "accroche": "una _cena_ que se _recuerda_",
+    "colonne": [
+     "cocinar para otros muestra que te importan, y un plato compartido les da a todos una razón para hablar",
+     "miro los nutrientes de lo que preparo con la app calyra, solo por curiosidad"
+    ],
+    "chute": "un platón de hotcakes con fresas"
+   },
+   "fr": {
+    "nom": "cuisiner pour des amis",
+    "accroche": "un _dîner_ dont on se _souvient_",
+    "colonne": [
+     "cuisiner pour les autres montre que tu y tiens, et un plat partagé donne à tout le monde une raison de parler",
+     "je regarde les nutriments de ce que je prépare avec l'appli calyra, juste par curiosité"
+    ],
+    "chute": "une grande assiette de pancakes aux fraises"
+   },
+   "hu": {
+    "nom": "főzés a barátoknak",
+    "accroche": "egy _vacsora_, amire _emlékeznek_",
+    "colonne": [
+     "ha másoknak főzöl, azt mutatod, hogy törődsz, és egy közös tányér mindenkinek okot ad a beszélgetésre",
+     "a calyra alkalmazással nézem meg, mi van abban, amit készítek, csak kíváncsiságból"
+    ],
+    "chute": "egy nagy tányér epres palacsinta"
+   },
+   "it": {
+    "nom": "cucinare per gli amici",
+    "accroche": "una _cena_ che si _ricorda_",
+    "colonne": [
+     "cucinare per qualcuno mostra che ci tieni, e un piatto condiviso dà a tutti un motivo per parlare",
+     "guardo i nutrienti di quello che preparo con l'app calyra, solo per curiosità"
+    ],
+    "chute": "un grande piatto di pancake con le fragole"
+   },
+   "lv": {
+    "nom": "gatavo draugiem",
+    "accroche": "_vakariņas_, ko _atceras_",
+    "colonne": [
+     "gatavot cilvēkiem parāda, ka tev rūp, un kopīgs šķīvis dod visiem iemeslu runāt",
+     "lietotnē calyra skatos uzturvielas tajā, ko gatavoju, tikai ziņkāres pēc"
+    ],
+    "chute": "liels šķīvis pankūku ar zemenēm"
+   },
+   "pt-BR": {
+    "nom": "cozinhar para amigos",
+    "accroche": "um _jantar_ que fica na _memória_",
+    "colonne": [
+     "cozinhar para as pessoas mostra carinho, e um prato dividido dá a todos um motivo para conversar",
+     "olho os nutrientes do que preparo com o app calyra, só por curiosidade"
+    ],
+    "chute": "um prato grande de panquecas com morango"
+   },
+   "sr": {
+    "nom": "kuvanje za prijatelje",
+    "accroche": "_večera_ koju će _pamtiti_",
+    "colonne": [
+     "kuvanje za ljude pokazuje da ti je stalo, a zajednički tanjir daje svima razlog za razgovor",
+     "gledam nutrijente u onome što spremim aplikacijom calyra, samo iz radoznalosti"
+    ],
+    "chute": "veliki tanjir palačinki sa jagodama"
+   },
+   "tr": {
+    "nom": "arkadaşlar için yemek",
+    "accroche": "akılda kalan bir _akşam yemeği_",
+    "colonne": [
+     "insanlar için pişirmek önemsediğini gösterir, ortak tabak da herkese konuşacak bir neden verir",
+     "yaptıklarımın besin değerlerine calyra uygulamasıyla bakıyorum, sırf merakımdan"
+    ],
+    "chute": "büyük bir tabak çilekli krep"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tricot.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a knitting circle",
+    "accroche": "hands busy, _talk_ flowing",
+    "colonne": [
+     "a knitting circle gives you something to do while you chat, and the pace is slow and kind"
+    ],
+    "chute": "bring one ball of wool, borrow the rest"
+   },
+   "bg": {
+    "nom": "кръг за плетене",
+    "accroche": "заети ръце, _говор_ тече",
+    "colonne": [
+     "кръгът за плетене ти дава какво да правиш, докато си говорите, а темпото е бавно и добро"
+    ],
+    "chute": "донеси едно кълбо прежда, останалото вземи назаем"
+   },
+   "cs": {
+    "nom": "pletací kroužek",
+    "accroche": "ruce zaměstnané, _řeč_ plyne",
+    "colonne": [
+     "pletací kroužek ti dá co dělat při povídání a tempo je pomalé a laskavé"
+    ],
+    "chute": "přines jedno klubko vlny, zbytek si půjč"
+   },
+   "de": {
+    "nom": "ein strickkreis",
+    "accroche": "die hände _beschäftigt_, das _gespräch_ im fluss",
+    "colonne": [
+     "ein strickkreis gibt dir etwas zu tun, während du plauderst, und das tempo ist langsam und freundlich"
+    ],
+    "chute": "bring ein wollknäuel mit, den rest leihst du dir"
+   },
+   "es-419": {
+    "nom": "un círculo de tejido",
+    "accroche": "manos _ocupadas_, _plática_ fluyendo",
+    "colonne": [
+     "un círculo de tejido te da algo que hacer mientras platicas, y el ritmo es lento y amable"
+    ],
+    "chute": "lleva una bola de estambre, el resto te lo prestan"
+   },
+   "fr": {
+    "nom": "un cercle de tricot",
+    "accroche": "les mains _occupées_, la _conversation_ qui coule",
+    "colonne": [
+     "un cercle de tricot te donne quelque chose à faire pendant que tu discutes, et le rythme est lent et bienveillant"
+    ],
+    "chute": "apporte une pelote, emprunte le reste"
+   },
+   "hu": {
+    "nom": "kötőkör",
+    "accroche": "a _kéz_ dolgozik, a _szó_ folyik",
+    "colonne": [
+     "a kötőkör adja a tennivalót, amíg beszélgettek, és a tempó lassú és kedves"
+    ],
+    "chute": "hozz egy gombolyag fonalat, a többit kölcsönkapod"
+   },
+   "it": {
+    "nom": "un circolo di maglia",
+    "accroche": "mani _occupate_, _chiacchiere_ che scorrono",
+    "colonne": [
+     "un circolo di maglia ti dà qualcosa da fare mentre parli, e il ritmo è lento e gentile"
+    ],
+    "chute": "porta un gomitolo, il resto lo presti"
+   },
+   "lv": {
+    "nom": "adīšanas pulciņš",
+    "accroche": "rokas aizņemtas, _saruna_ plūst",
+    "colonne": [
+     "adīšanas pulciņš dod ko darīt, kamēr tērzē, un temps ir lēns un laipns"
+    ],
+    "chute": "atnes vienu dzijas kamolu, pārējo aizņemies"
+   },
+   "pt-BR": {
+    "nom": "um círculo de tricô",
+    "accroche": "mãos ocupadas, _conversa_ fluindo",
+    "colonne": [
+     "um círculo de tricô dá algo para fazer enquanto se conversa, e o ritmo é lento e gentil"
+    ],
+    "chute": "leve um novelo, pegue o resto emprestado"
+   },
+   "sr": {
+    "nom": "krug za pletenje",
+    "accroche": "_ruke_ rade, _priča_ teče",
+    "colonne": [
+     "krug za pletenje daje ti nešto da radiš dok razgovarate, a tempo je spor i fin"
+    ],
+    "chute": "ponesi jedno klupko, ostalo pozajmi"
+   },
+   "tr": {
+    "nom": "örgü grubu",
+    "accroche": "eller meşgul, _sohbet_ akıyor",
+    "colonne": [
+     "örgü grubu sohbet ederken yapacak bir şey verir ve tempo yavaş ve naziktir"
+    ],
+    "chute": "bir yumak yün getir, gerisini ödünç al"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-paysage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a museum buddy",
+    "accroche": "a _gallery_ with a _friend_",
+    "colonne": [
+     "wandering a museum with someone and swapping opinions is an easy way to get to know them",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "pick one painting each, explain why"
+   },
+   "bg": {
+    "nom": "приятел за музей",
+    "accroche": "_галерия_ с _приятел_",
+    "colonne": [
+     "да обикаляш музей с някого и да сменяте мнения е лесен начин да се опознаете",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ],
+    "chute": "изберете по една картина и обяснете защо"
+   },
+   "cs": {
+    "nom": "kamarád do muzea",
+    "accroche": "_galerie_ s _kamarádem_",
+    "colonne": [
+     "procházet muzeum s někým a vyměňovat si názory je snadný způsob, jak se poznat",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "každý vyber jeden obraz a vysvětli proč"
+   },
+   "de": {
+    "nom": "ein museumsbuddy",
+    "accroche": "eine _galerie_ mit einem _freund_",
+    "colonne": [
+     "mit jemandem durch ein museum zu schlendern und meinungen auszutauschen ist ein leichter weg, ihn kennenzulernen",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ],
+    "chute": "sucht euch je ein gemälde aus und erklärt warum"
+   },
+   "es-419": {
+    "nom": "un compañero de museo",
+    "accroche": "una _galería_ con un _amigo_",
+    "colonne": [
+     "pasear por un museo con alguien e intercambiar opiniones es una forma fácil de conocerlo",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "cada quien elige un cuadro y explica por qué"
+   },
+   "fr": {
+    "nom": "un copain de musée",
+    "accroche": "une _galerie_ avec un _ami_",
+    "colonne": [
+     "flâner dans un musée avec quelqu'un en échangeant vos avis est une façon simple de mieux le connaître",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ],
+    "chute": "choisissez chacun un tableau, expliquez pourquoi"
+   },
+   "hu": {
+    "nom": "múzeumi haver",
+    "accroche": "egy _galéria_ egy _baráttal_",
+    "colonne": [
+     "ha valakivel múzeumban sétálsz és véleményt cseréltek, könnyen megismeritek egymást",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "válasszatok egy-egy festményt, és mondjátok el miért"
+   },
+   "it": {
+    "nom": "un compagno di museo",
+    "accroche": "una _galleria_ con un _amico_",
+    "colonne": [
+     "girare per un museo con qualcuno scambiandosi opinioni è un modo facile per conoscerlo",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ],
+    "chute": "scegliete un quadro a testa e spiegate perché"
+   },
+   "lv": {
+    "nom": "muzeja biedrs",
+    "accroche": "_galerija_ ar _draugu_",
+    "colonne": [
+     "klīst pa muzeju kopā ar kādu un apmainīties viedokļiem ir viegls veids, kā iepazīt cilvēku",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ],
+    "chute": "katrs izvēlas vienu gleznu un paskaidro kāpēc"
+   },
+   "pt-BR": {
+    "nom": "um amigo de museu",
+    "accroche": "uma _galeria_ com um _amigo_",
+    "colonne": [
+     "passear por um museu com alguém e trocar opiniões é um jeito fácil de conhecer a pessoa",
+     "_dica_: o artura me dá um quadro por dia e a história por trás dele, em poucos minutos"
+    ],
+    "chute": "escolham um quadro cada um e expliquem por quê"
+   },
+   "sr": {
+    "nom": "drug za muzej",
+    "accroche": "_galerija_ sa _prijateljem_",
+    "colonne": [
+     "lutanje muzejom sa nekim i razmena mišljenja lak je način da ga upoznaš",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ],
+    "chute": "izaberite po jednu sliku i objasnite zašto"
+   },
+   "tr": {
+    "nom": "müze arkadaşı",
+    "accroche": "bir arkadaşla _galeri_",
+    "colonne": [
+     "biriyle müzeyi gezip fikir alışverişi yapmak onu tanımanın kolay bir yolu",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ],
+    "chute": "her biri bir tablo seçsin, nedenini anlatsın"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a community garden",
+    "accroche": "plants make _easy_ small talk",
+    "colonne": [
+     "there's always something to ask about when you're both looking at the same tomatoes"
+    ],
+    "chute": "most cities have one with volunteer mornings"
+   },
+   "bg": {
+    "nom": "общностна градина",
+    "accroche": "растенията правят _лесен_ разговор",
+    "colonne": [
+     "винаги има какво да попиташ, когато и двамата гледате едни и същи домати"
+    ],
+    "chute": "повечето градове имат такава със сутрини за доброволци"
+   },
+   "cs": {
+    "nom": "komunitní zahrada",
+    "accroche": "rostliny dělají _snadný_ small talk",
+    "colonne": [
+     "vždycky se je na co zeptat, když se oba díváte na stejná rajčata"
+    ],
+    "chute": "většina měst má jednu s dobrovolnickými rány"
+   },
+   "de": {
+    "nom": "ein gemeinschaftsgarten",
+    "accroche": "pflanzen machen _leichten_ smalltalk",
+    "colonne": [
+     "es gibt immer etwas zu fragen, wenn ihr beide dieselben tomaten anschaut"
+    ],
+    "chute": "die meisten städte haben einen, mit freiwilligen vormittagen"
+   },
+   "es-419": {
+    "nom": "un huerto comunitario",
+    "accroche": "las plantas dan _fácil_ plática",
+    "colonne": [
+     "siempre hay algo que preguntar cuando los dos miran los mismos jitomates"
+    ],
+    "chute": "la mayoría de las ciudades tiene uno, con mañanas de voluntarios"
+   },
+   "fr": {
+    "nom": "un jardin partagé",
+    "accroche": "les plantes font _facilement_ la conversation",
+    "colonne": [
+     "il y a toujours quelque chose à demander quand vous regardez tous les deux les mêmes tomates"
+    ],
+    "chute": "la plupart des villes en ont un, avec des matinées bénévoles"
+   },
+   "hu": {
+    "nom": "közösségi kert",
+    "accroche": "a növények _könnyű_ csevegést adnak",
+    "colonne": [
+     "mindig van mit kérdezni, ha mindketten ugyanazokat a paradicsomokat nézitek"
+    ],
+    "chute": "sok városban van ilyen, önkéntes reggelekkel"
+   },
+   "it": {
+    "nom": "un orto comunitario",
+    "accroche": "le piante fanno _facile_ conversazione",
+    "colonne": [
+     "c'è sempre qualcosa da chiedere quando guardate entrambi gli stessi pomodori"
+    ],
+    "chute": "la maggior parte delle città ne ha uno, con mattine di volontariato"
+   },
+   "lv": {
+    "nom": "kopienas dārzs",
+    "accroche": "augi dod _vieglu_ sarunu",
+    "colonne": [
+     "vienmēr ir ko pajautāt, kad abi skatāties uz tiem pašiem tomātiem"
+    ],
+    "chute": "lielākajā daļā pilsētu tāds ir, ar brīvprātīgo rītiem"
+   },
+   "pt-BR": {
+    "nom": "uma horta comunitária",
+    "accroche": "plantas rendem _papo_ fácil",
+    "colonne": [
+     "sempre há algo para perguntar quando os dois olham os mesmos tomates"
+    ],
+    "chute": "muitas cidades têm uma com manhãs de voluntários"
+   },
+   "sr": {
+    "nom": "komšijska bašta",
+    "accroche": "biljke daju _laku_ priču",
+    "colonne": [
+     "uvek ima šta da se pita kad oboje gledate iste paradajze"
+    ],
+    "chute": "mnogi gradovi je imaju, sa dobrovoljnim jutrima"
+   },
+   "tr": {
+    "nom": "mahalle bahçesi",
+    "accroche": "bitkiler _kolay_ sohbet açar",
+    "colonne": [
+     "ikiniz de aynı domateslere bakarken sorulacak bir şey hep bulunur"
+    ],
+    "chute": "çoğu şehirde gönüllü sabahları olan biri var"
+   }
+  }
+ ]
+}

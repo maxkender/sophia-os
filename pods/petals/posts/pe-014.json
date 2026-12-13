@@ -1,0 +1,783 @@
+{
+  "id": "pe-014",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+    "vues": 12300,
+    "publie_le": "2026-12-01",
+    "accroche": "10/10 habits to make your evenings feel long again"
+  },
+  "titre": {
+    "en": "10/10 habits to make your evenings feel long again",
+    "hu": "10/10 szokás, hogy az estéid újra hosszúnak tűnjenek",
+    "sr": "10/10 navika da ti večeri opet deluju duge",
+    "it": "10/10 abitudini per rendere le tue serate di nuovo lunghe",
+    "pt-BR": "10/10 hábitos para suas noites parecerem longas de novo",
+    "ro": "10/10 obiceiuri ca serile tale să pară iar lungi",
+    "el": "10/10 συνήθειες για να μοιάζουν τα βράδια σου ξανά μεγάλα"
+  },
+  "legendes": {
+    "en": "made soup on a tuesday and the evening lasted about nine hours #slowliving #selfimprovement #cozyvibes",
+    "hu": "kedden levest főztem, és az este nagyjából kilenc óráig tartott\n\n#lassúélet #önfejlesztés #hangulat",
+    "sr": "skuvala sam supu u utorak i veče je trajalo nekih devet sati\n\n#sporiživot #samorazvoj #ušuškano",
+    "it": "ho fatto la zuppa di martedì e la serata è durata circa nove ore\n\n#slowliving #crescitapersonale #atmosfera",
+    "pt-BR": "fiz sopa numa terça e a noite durou umas nove horas\n\n#vidadevagar #autoconhecimento #aconchego",
+    "ro": "am făcut supă marți și seara a durat cam nouă ore\n\n#viațălentă #dezvoltarepersonală #confort",
+    "el": "έφτιαξα σούπα μια τρίτη και το βράδυ κράτησε καμιά εννιά ώρες\n\n#αργήζωή #αυτοβελτίωση #ζεστασιά"
+  },
+  "musique": {
+    "titre": "i'd rather be sleeping",
+    "url": "https://www.tiktok.com/music/i-d-rather-be-sleeping-7583959621083515668"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 (son fond blanc) ; sa police étroite (Arial Narrow) en Arimo resserré",
+  "images": {
+    "images/source/7714445274810191135/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+      "slide": 1
+    },
+    "images/source/7714445274810191135/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+      "slide": 2
+    },
+    "images/source/7714445274810191135/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+      "slide": 3
+    },
+    "images/source/7714445274810191135/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+      "slide": 4
+    },
+    "images/source/7714445274810191135/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+      "slide": 5
+    },
+    "images/source/7714445274810191135/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714445274810191135",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/courbet-mer-calme.jpg": {
+      "musee": "The Met",
+      "id": "436005",
+      "titre": "The Calm Sea",
+      "artiste": "Gustave Courbet",
+      "date": "1869",
+      "url": "https://www.metmuseum.org/art/collection/search/436005"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          70,
+          405,
+          850,
+          200
+        ]
+      ],
+      "obstacles": [
+        [
+          89,
+          624,
+          547,
+          412
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 480,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 950,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.75
+        }
+      ],
+      "image": "images/source/7714445274810191135/1.jpg",
+      "en": {
+        "t": "10/10 habits to make your\nevenings feel long again"
+      },
+      "hu": {
+        "t": "10/10 szokás, hogy az estéid\nújra hosszúnak tűnjenek"
+      },
+      "sr": {
+        "t": "10/10 navika da ti večeri\nopet deluju duge"
+      },
+      "it": {
+        "t": "10/10 abitudini per rendere\nle tue serate di nuovo lunghe"
+      },
+      "pt-BR": {
+        "t": "10/10 hábitos para suas noites\nparecerem longas de novo"
+      },
+      "ro": {
+        "t": "10/10 obiceiuri ca serile tale\nsă pară iar lungi"
+      },
+      "el": {
+        "t": "10/10 συνήθειες για να μοιάζουν\nτα βράδια σου ξανά μεγάλα"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          270,
+          880,
+          340
+        ],
+        [
+          535,
+          640,
+          420,
+          335
+        ],
+        [
+          60,
+          1000,
+          880,
+          190
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          639,
+          441,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 344,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 534,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 690,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1055,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714445274810191135/2.jpg",
+      "en": {
+        "t": "i. cook something that takes\nan hour",
+        "c": "soup, bread, a curry that simmers while you do nothing much.",
+        "s": "an hour of chopping and stirring _stretches the evening out_, and you get dinner out of it.",
+        "d": "put on music and leave the screen in the other room. _the kitchen will smell like a holiday._"
+      },
+      "hu": {
+        "t": "i. főzz valamit, ami\negy óráig tart",
+        "c": "leves, kenyér, egy curry, ami rotyog, míg te alig csinálsz valamit.",
+        "s": "egy óra aprítás és kavargatás _kinyújtja az estét_, és vacsorád is lesz belőle.",
+        "d": "tegyél fel zenét, a képernyőt hagyd a másik szobában. _a konyha ünnepi illatú lesz._"
+      },
+      "sr": {
+        "t": "i. skuvaj nešto što traje\nsat vremena",
+        "c": "supa, hleb, kari koji se krčka dok ti ne radiš skoro ništa.",
+        "s": "sat seckanja i mešanja _razvuče veče_, a usput dobiješ i večeru.",
+        "d": "pusti muziku i ostavi ekran u drugoj sobi. _kuhinja će mirisati kao praznik._"
+      },
+      "it": {
+        "t": "i. cucina qualcosa che\nrichiede un'ora",
+        "c": "zuppa, pane, un curry che sobbolle mentre tu non fai quasi niente.",
+        "s": "un'ora a tagliare e mescolare _allunga la serata_, e ci ricavi pure la cena.",
+        "d": "metti musica e lascia lo schermo nell'altra stanza. _la cucina profumerà di festa._"
+      },
+      "pt-BR": {
+        "t": "i. cozinhe algo que leve\numa hora",
+        "c": "sopa, pão, um curry que cozinha devagar enquanto você quase não faz nada.",
+        "s": "uma hora picando e mexendo _estica a noite_, e ainda rende o jantar.",
+        "d": "coloque uma música e deixe a tela no outro cômodo. _a cozinha vai ter cheiro de feriado._"
+      },
+      "ro": {
+        "t": "i. gătește ceva care\ndurează o oră",
+        "c": "supă, pâine, un curry care fierbe încet cât tu nu faci mare lucru.",
+        "s": "o oră de tocat și amestecat _lungește seara_, iar la final ai și cină.",
+        "d": "pune muzică și lasă ecranul în altă cameră. _bucătăria va mirosi a sărbătoare._"
+      },
+      "el": {
+        "t": "i. μαγείρεψε κάτι που\nθέλει μία ώρα",
+        "c": "σούπα, ψωμί, ένα κάρι που σιγοβράζει όσο εσύ δεν κάνεις σχεδόν τίποτα.",
+        "s": "μία ώρα κόψιμο και ανακάτεμα _τεντώνει το βράδυ_, και βγαίνει και το φαγητό.",
+        "d": "βάλε μουσική και άφησε την οθόνη στο άλλο δωμάτιο. _η κουζίνα θα μυρίζει γιορτή._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          295,
+          880,
+          335
+        ],
+        [
+          535,
+          690,
+          420,
+          285
+        ],
+        [
+          60,
+          1028,
+          880,
+          130
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          666,
+          442,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 371,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 561,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 743,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1082,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714445274810191135/3.jpg",
+      "en": {
+        "t": "ii. change clothes when you\nget home",
+        "c": "swap the jeans for something soft the minute you walk in.",
+        "s": "it's a tiny ritual that _tells your brain the day is over_, so the evening feels like its own thing.",
+        "d": "day clothes off, evening on. _it works weirdly well._"
+      },
+      "hu": {
+        "t": "ii. öltözz át, amikor\nhazaérsz",
+        "c": "cseréld a farmert valami puhára, amint belépsz.",
+        "s": "apró rituálé, amely _jelzi az agyadnak, hogy vége a napnak_, így az este külön világ lesz.",
+        "d": "le a nappali ruhával, jöhet az este. _furcsán jól működik._"
+      },
+      "sr": {
+        "t": "ii. presvuci se kad\nstigneš kući",
+        "c": "zameni farmerke nečim mekanim čim uđeš.",
+        "s": "to je mali ritual koji _kaže mozgu da je dan gotov_, pa veče postane nešto zasebno.",
+        "d": "dnevna odeća dole, veče počinje. _čudno dobro funkcioniše._"
+      },
+      "it": {
+        "t": "ii. cambiati appena\ntorni a casa",
+        "c": "via i jeans per qualcosa di morbido appena entri.",
+        "s": "è un piccolo rito che _dice al cervello che la giornata è finita_, e la sera diventa un'altra cosa.",
+        "d": "via i vestiti del giorno, arriva la sera. _funziona stranamente bene._"
+      },
+      "pt-BR": {
+        "t": "ii. troque de roupa quando\nchegar em casa",
+        "c": "troque o jeans por algo macio assim que entrar.",
+        "s": "é um pequeno ritual que _avisa ao cérebro que o dia acabou_, e a noite vira outra coisa.",
+        "d": "roupa do dia fora, noite começando. _funciona estranhamente bem._"
+      },
+      "ro": {
+        "t": "ii. schimbă-te în haine\nde casă când ajungi",
+        "c": "schimbă blugii pe ceva moale imediat ce intri.",
+        "s": "e un mic ritual care _îi spune creierului că ziua s-a terminat_, iar seara devine altceva.",
+        "d": "jos hainele de zi, începe seara. _merge ciudat de bine._"
+      },
+      "el": {
+        "t": "ii. άλλαξε ρούχα μόλις\nγυρίσεις σπίτι",
+        "c": "άλλαξε το τζιν με κάτι μαλακό μόλις μπεις.",
+        "s": "ένα μικρό τελετουργικό που _λέει στο μυαλό ότι η μέρα τελείωσε_, κι έτσι το βράδυ γίνεται κάτι άλλο.",
+        "d": "κάτω τα ρούχα της μέρας, αρχίζει το βράδυ. _δουλεύει παράξενα καλά._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          195,
+          880,
+          390
+        ],
+        [
+          55,
+          610,
+          625,
+          375
+        ],
+        [
+          60,
+          1025,
+          880,
+          235
+        ]
+      ],
+      "obstacles": [
+        [
+          64,
+          618,
+          604,
+          358
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 88,
+          "base": 266,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 85,
+          "base": 460,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 750,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 84,
+          "base": 1080,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 750,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/courbet-mer-calme.jpg",
+        "a": [
+          64,
+          618,
+          604,
+          358
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "image": "images/source/7714445274810191135/4.jpg",
+      "en": {
+        "t": "iii. trade one scroll for\none painting",
+        "c": "an evening with the feed open _disappears in what feels like an hour_. i used to blink and it was midnight.",
+        "d": "now i open the Artura app after dinner and learn one painting at a time. _slowly i'm becoming an expert in something that's only mine._"
+      },
+      "hu": {
+        "t": "iii. cserélj el egy görgetést\negy festményre",
+        "c": "egy este nyitott hírfolyammal _úgy eltűnik, mintha egy óra lett volna_. régen pislogtam egyet, és már éjfél volt.",
+        "d": "most vacsora után megnyitom az Artura appot, és egyszerre egy festményt tanulok meg. _lassan szakértője leszek valaminek, ami csak az enyém._"
+      },
+      "sr": {
+        "t": "iii. zameni jedno skrolovanje\njednom slikom",
+        "c": "veče uz otvoren fid _nestane kao da je trajalo sat vremena_. trepnula bih i već je bila ponoć.",
+        "d": "sada posle večere otvorim aplikaciju Artura i učim jednu po jednu sliku. _polako postajem stručnjakinja za nešto što je samo moje._"
+      },
+      "it": {
+        "t": "iii. scambia uno scroll\ncon un dipinto",
+        "c": "una serata con il feed aperto _sparisce come se fosse durata un'ora_. sbattevo le palpebre ed era mezzanotte.",
+        "d": "ora dopo cena apro l'app Artura e imparo un dipinto alla volta. _piano piano sto diventando esperta di qualcosa che è solo mio._"
+      },
+      "pt-BR": {
+        "t": "iii. troque uma rolagem\npor uma pintura",
+        "c": "uma noite com o feed aberto _some como se tivesse durado uma hora_. eu piscava e já era meia-noite.",
+        "d": "agora, depois do jantar, abro o app Artura e aprendo uma pintura de cada vez. _aos poucos estou virando especialista em algo que é só meu._"
+      },
+      "ro": {
+        "t": "iii. schimbă un scroll\npe un tablou",
+        "c": "o seară cu feedul deschis _dispare ca și cum ar fi fost o oră_. clipeam și era deja miezul nopții.",
+        "d": "acum, după cină, deschid aplicația Artura și învăț câte un tablou. _încet, devin expertă în ceva ce e doar al meu._"
+      },
+      "el": {
+        "t": "iii. άλλαξε ένα σκρολ\nμε έναν πίνακα",
+        "c": "ένα βράδυ με ανοιχτό feed _χάνεται σαν να κράτησε μία ώρα_. ανοιγόκλεινα τα μάτια και ήταν μεσάνυχτα.",
+        "d": "τώρα μετά το φαγητό ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά. _σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          345,
+          880,
+          250
+        ],
+        [
+          535,
+          645,
+          420,
+          285
+        ],
+        [
+          60,
+          985,
+          880,
+          130
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          620,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 417,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 515,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 697,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 362,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1036,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714445274810191135/5.jpg",
+      "en": {
+        "t": "iv. call a friend for real",
+        "c": "an actual phone call, the long rambling kind, while you make tea.",
+        "s": "_an hour on the phone with a friend feels like a whole evening_, in the best way.",
+        "d": "pick someone you've been meaning to catch up with. _today's the day._"
+      },
+      "hu": {
+        "t": "iv. hívj fel egy barátnőt",
+        "c": "egy igazi telefonhívás, a hosszú, csapongós fajta, miközben teát főzöl.",
+        "s": "_egy óra telefon egy barátnővel egész estének érződik_, a legjobb értelemben.",
+        "d": "válassz valakit, akivel rég beszélni akartál. _ma van a nap._"
+      },
+      "sr": {
+        "t": "iv. stvarno pozovi drugaricu",
+        "c": "pravi telefonski razgovor, onaj dugi i razbacani, dok praviš čaj.",
+        "s": "_sat na telefonu sa drugaricom deluje kao celo veče_, u najboljem smislu.",
+        "d": "izaberi nekog s kim odavno želiš da se čuješ. _danas je taj dan._"
+      },
+      "it": {
+        "t": "iv. chiama un'amica davvero",
+        "c": "una vera telefonata, di quelle lunghe e senza meta, mentre fai il tè.",
+        "s": "_un'ora al telefono con un'amica sembra una serata intera_, nel senso migliore.",
+        "d": "scegli qualcuno che volevi sentire da tempo. _oggi è il giorno._"
+      },
+      "pt-BR": {
+        "t": "iv. ligue para uma amiga",
+        "c": "uma ligação de verdade, daquelas longas e sem rumo, enquanto você faz chá.",
+        "s": "_uma hora no telefone com uma amiga parece uma noite inteira_, no melhor sentido.",
+        "d": "escolha alguém com quem você quer conversar há tempos. _hoje é o dia._"
+      },
+      "ro": {
+        "t": "iv. sună o prietenă, pe bune",
+        "c": "un telefon adevărat, din acelea lungi și fără direcție, cât faci ceai.",
+        "s": "_o oră la telefon cu o prietenă pare o seară întreagă_, în cel mai bun sens.",
+        "d": "alege pe cineva cu care tot voiai să vorbești. _azi e ziua._"
+      },
+      "el": {
+        "t": "iv. πάρε τηλέφωνο μια φίλη",
+        "c": "ένα αληθινό τηλεφώνημα, από τα μεγάλα και χωρίς σκοπό, όσο φτιάχνεις τσάι.",
+        "s": "_μία ώρα στο τηλέφωνο με μια φίλη μοιάζει με ολόκληρο βράδυ_, με την καλή έννοια.",
+        "d": "διάλεξε κάποια που ήθελες καιρό να μιλήσεις. _σήμερα είναι η μέρα._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          345,
+          880,
+          250
+        ],
+        [
+          535,
+          645,
+          420,
+          285
+        ],
+        [
+          60,
+          985,
+          880,
+          120
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          620,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 72,
+          "base": 417,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "base": 515,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 550,
+          "base": 697,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 74,
+          "base": 1036,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714445274810191135/6.jpg",
+      "en": {
+        "t": "v. take a walk after dinner",
+        "c": "fifteen minutes around the block, coat on, phone in your pocket.",
+        "s": "a walk _splits the evening into before and after_, so it stops blurring into one long scroll.",
+        "d": "even in the cold. _especially in the cold, honestly._"
+      },
+      "hu": {
+        "t": "v. sétálj egyet vacsora után",
+        "c": "tizenöt perc a háztömb körül, kabátban, a telefon a zsebedben.",
+        "s": "egy séta _kettévágja az estét_, így nem folyik össze egy hosszú görgetéssé.",
+        "d": "még hidegben is. _őszintén, főleg hidegben._"
+      },
+      "sr": {
+        "t": "v. prošetaj posle večere",
+        "c": "petnaest minuta oko bloka, u kaputu, telefon u džepu.",
+        "s": "šetnja _podeli veče na pre i posle_, pa se ne stopi u jedno dugo skrolovanje.",
+        "d": "čak i po hladnoći. _iskreno, pogotovo po hladnoći._"
+      },
+      "it": {
+        "t": "v. passeggia dopo cena",
+        "c": "quindici minuti intorno all'isolato, cappotto addosso, telefono in tasca.",
+        "s": "una passeggiata _divide la serata in prima e dopo_, e non si confonde in un unico lungo scroll.",
+        "d": "anche al freddo. _soprattutto al freddo, a dire il vero._"
+      },
+      "pt-BR": {
+        "t": "v. caminhe depois do jantar",
+        "c": "quinze minutos pelo quarteirão, de casaco, celular no bolso.",
+        "s": "uma caminhada _divide a noite em antes e depois_, e ela não vira uma longa rolagem.",
+        "d": "mesmo no frio. _principalmente no frio, sinceramente._"
+      },
+      "ro": {
+        "t": "v. fă o plimbare după cină",
+        "c": "cincisprezece minute în jurul blocului, cu haina pe tine, telefonul în buzunar.",
+        "s": "o plimbare _împarte seara în înainte și după_, și nu se mai topește într-un scroll lung.",
+        "d": "chiar și pe frig. _mai ales pe frig, sincer._"
+      },
+      "el": {
+        "t": "v. περπάτα μετά το φαγητό",
+        "c": "δεκαπέντε λεπτά γύρω από το τετράγωνο, με παλτό, το κινητό στην τσέπη.",
+        "s": "μια βόλτα _χωρίζει το βράδυ σε πριν και μετά_, κι έτσι δεν θολώνει σε ένα μεγάλο σκρολ.",
+        "d": "ακόμα και στο κρύο. _ειλικρινά, ειδικά στο κρύο._"
+      }
+    }
+  ]
+}

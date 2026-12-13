@@ -68,6 +68,8 @@ Faits au 10/12 : vk-001 (« 11 missions à faire en couple », 215,8 k), dépos�
 
 Faits au 11/12 : vk-002 à vk-006 déposés dans les sept langues (« j'ai 34 ans… », « 11 missions avec tes parents », le chauffeur de taxi, « 34 règles », « 11 missions avec ta meilleure amie »). Le rendu sait surligner un paragraphe comme son feutre jaune (taxi, slide 18) : `!! ` en tête du paragraphe. Son icône BedOut a un bas lavande qui descend ~60 px sous la ligne que `zones` donne : élargis `efface` vers le bas et regarde la slide en taille réelle. Ses gabarits gris (vk-002, vk-004) : 49,7 px et 55 px ; « 34 règles » : 41 px, interligne 1,146, 32 px entre deux règles. Son post « la classe, c'est surtout ce qu'on ne fait pas » (320 k, 7697228783014710560) : Apify ne le rend pas (0 post, en /photo et en /video, 11/12) ; réessaie à la prochaine veille.
 
+Faits au 12/12 : vk-007 à vk-010 déposés dans les sept langues (« 5 choses que je ne raconte plus », « 30 règles d'amour », « à lire avant tes 30 ans », « mon grand-père de 91 ans »). « La classe… » ne remonte toujours pas par Apify (3e essai) : il reste en tête de liste sans pouvoir être refait. Le podz 54 a déjà traduit beaucoup de ses posts (`pods/pagine/posts/`, pg-001 à pg-031 : le taxi pg-030, le grand-père pg-021, les 30 règles d'amour pg-012…) : reprends ses traductions, refais seulement leur slide Sophia à notre idée et écris le grec. Gabarit « à lire avant tes 30 ans » : titre en gras 53 px (interligne 1,105), texte 50 px (1,15), 52 px entre le titre et le texte. Un `livrer` qui casse (erreur Node passagère) : relance-le une fois.
+
 ## Règles
 
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

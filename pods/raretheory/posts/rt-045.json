@@ -12,7 +12,11 @@
     "de": "wikipedia-artikel für 2 uhr nachts",
     "tr": "gece 2'de okunacak wikipedia sayfaları",
     "pl": "strony z wikipedii do czytania o 2 w nocy",
-    "sk": "wikipédia stránky na čítanie o 2 v noci"
+    "sk": "wikipédia stránky na čítanie o 2 v noci",
+    "sr": "wikipedia tekstovi za čitanje u 2 ujutru",
+    "cs": "co číst na wikipedii ve 2 ráno",
+    "pt-BR": "wikipedia pra ler às 2 da manhã",
+    "el": "άρθρα της wikipedia για τις 2 τη νύχτα"
   },
   "legendes": {
     "en": "for the nights when ur brain refuses to switch off.\n\nocean mysteries, forgotten inventions, physics that sounds wrong, lists u'll scroll forever, and animals that break every rule.\n\nall real pages. all worth one more tab.\n\nsave this for ur next late night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -24,7 +28,11 @@
     "de": "für die nächte, in denen dein hirn einfach nicht abschalten will.\n\nrätsel des ozeans, vergessene erfindungen, physik, die falsch klingt, listen, durch die du ewig scrollst, und tiere, die jede regel brechen.\n\nalles echte seiten. alles einen tab mehr wert.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #wikipedia #allgemeinwissen #wissen",
     "tr": "beyninin kapanmayı reddettiği geceler için.\n\nokyanus gizemleri, unutulmuş icatlar, yanlış gibi duran fizik, sonsuza kadar kaydıracağın listeler ve her kuralı yıkan hayvanlar.\n\nhepsi gerçek sayfalar. hepsi bir sekme daha açmaya değer.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak",
     "pl": "na noce, kiedy twój mózg nie chce się wyłączyć.\n\ntajemnice oceanów, zapomniane wynalazki, fizyka, która brzmi jak błąd, listy, które będziesz przewijać w nieskończoność, i zwierzęta łamiące wszystkie zasady.\n\nsame prawdziwe strony. wszystkie warte jeszcze jednej karty.\n\nzapisz to na następną późną noc.\n\n#studytok #learning #ciekawostki #wiedza #nauka",
-    "sk": "na noci, keď ti mozog odmieta vypnúť.\n\nzáhady oceánov, zabudnuté vynálezy, fyzika, čo znie zle, zoznamy na scrollovanie donekonečna a zvieratá, ktoré porušujú všetky pravidlá.\n\nvšetko sú to skutočné stránky. všetky stoja za jednu kartu navyše.\n\nulož si to na najbližšiu neskorú noc.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #slovensko #skola"
+    "sk": "na noci, keď ti mozog odmieta vypnúť.\n\nzáhady oceánov, zabudnuté vynálezy, fyzika, čo znie zle, zoznamy na scrollovanie donekonečna a zvieratá, ktoré porušujú všetky pravidlá.\n\nvšetko sú to skutočné stránky. všetky stoja za jednu kartu navyše.\n\nulož si to na najbližšiu neskorú noc.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #slovensko #skola",
+    "sr": "za noći kada ti mozak neće da se isključi.\n\ntajne okeana, zaboravljeni izumi, fizika koja zvuči pogrešno, liste koje ćeš skrolovati beskonačno i životinje koje krše sva pravila.\n\nsve su prave stranice. sve vrede još jedan tab.\n\nsačuvaj ovo za svoju sledeću neprospavanu noć.\n\n#studytok #learning #wikipedia #znanje #zanimljivosti #balkan",
+    "cs": "pro noci, kdy se ti mozek odmítá vypnout.\n\ntajemství oceánů, zapomenuté vynálezy, fyzika, která zní špatně, seznamy, které budeš scrollovat donekonečna, a zvířata, která porušují všechna pravidla.\n\nsamé skutečné stránky. všechny stojí za jednu záložku navíc.\n\nulož si to na další probdělou noc.\n\n#studytok #learning #wikipedie #zajimavosti #vzdelavani",
+    "pt-BR": "pras noites em que seu cérebro não desliga de jeito nenhum.\n\nmistérios do oceano, invenções esquecidas, física que parece errada, listas pra rolar sem parar e animais que quebram todas as regras.\n\ntodas são páginas de verdade. todas valem mais uma aba.\n\nsalva isso pra sua próxima noite sem sono.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #curiosidades #aprendizado #fyp",
+    "el": "για τις νύχτες που ο εγκέφαλός σου αρνείται να κλείσει.\n\nμυστήρια των ωκεανών, ξεχασμένες εφευρέσεις, φυσική που ακούγεται λάθος, λίστες που θα κάνεις scroll για πάντα και ζώα που σπάνε όλους τους κανόνες.\n\nόλες αληθινές σελίδες. όλες αξίζουν ένα tab ακόμα.\n\nκράτα το για την επόμενη νύχτα σου.\n\n#studytok #learning #μάθηση #περιέργεια #γνώση"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -92,6 +100,22 @@
       "sk": {
         "titre": "wikipédia stránky na\nčítanie o 2 v noci",
         "sous_titre": "ešte jeden odkaz a spánok"
+      },
+      "sr": {
+        "titre": "wikipedia tekstovi za\nčitanje u 2 ujutru",
+        "sous_titre": "još jedan link, pa spavanje"
+      },
+      "cs": {
+        "titre": "co číst na wikipedii\nve 2 ráno",
+        "sous_titre": "ještě jeden odkaz a spát"
+      },
+      "pt-BR": {
+        "titre": "wikipedia pra ler às\n2 da manhã",
+        "sous_titre": "mais um link, depois durmo"
+      },
+      "el": {
+        "titre": "άρθρα της wikipedia\nγια τις 2 τη νύχτα",
+        "sous_titre": "ένα link και ύπνος"
       }
     },
     {
@@ -255,6 +279,70 @@
           "Podmorské jazerá",
           "Anomália v Baltskom mori"
         ]
+      },
+      "sr": {
+        "titre": "Misterije okeana",
+        "sujets": [
+          "Bloop",
+          "Marijanski rov",
+          "Kit od 52 herca",
+          "Mlečna mora",
+          "Brinikli",
+          "Hidrotermalni izvori",
+          "Pad kitova",
+          "Sargaško more",
+          "Talasi ubice",
+          "Podvodna jezera",
+          "Anomalija Baltičkog mora"
+        ]
+      },
+      "cs": {
+        "titre": "Tajemství oceánů",
+        "sujets": [
+          "Bloop",
+          "Mariánský příkop",
+          "Velryba 52 hertzů",
+          "Mléčná moře",
+          "Ledový prst smrti",
+          "Hydrotermální průduchy",
+          "Padlé velryby",
+          "Sargasové moře",
+          "Vlny zabijácké",
+          "Podmořská jezera",
+          "Anomálie v Baltském moři"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mistérios do oceano",
+        "sujets": [
+          "Bloop",
+          "Fossa das Marianas",
+          "A baleia de 52 hertz",
+          "Mares leitosos",
+          "Brinicles",
+          "Fontes hidrotermais",
+          "Queda de baleia",
+          "Mar de Sargaços",
+          "Ondas gigantes",
+          "Lagos submarinos",
+          "A anomalia do Mar Báltico"
+        ]
+      },
+      "el": {
+        "titre": "Μυστήρια των ωκεανών",
+        "sujets": [
+          "Το Bloop",
+          "Η Τάφρος των Μαριανών",
+          "Η φάλαινα των 52 Hertz",
+          "Οι γαλακτώδεις θάλασσες",
+          "Οι παγοκολώνες άλμης",
+          "Οι υδροθερμικές οπές",
+          "Οι πτώσεις φαλαινών",
+          "Η Θάλασσα των Σαργασσών",
+          "Τα κύματα-τέρατα",
+          "Οι υποβρύχιες λίμνες",
+          "Η ανωμαλία της Βαλτικής"
+        ]
       }
     },
     {
@@ -407,6 +495,66 @@
           "Monowheel",
           "Mechanická televízia",
           "Holubia fotografia"
+        ]
+      },
+      "sr": {
+        "titre": "Zaboravljeni izumi",
+        "sujets": [
+          "Telharmonijum",
+          "Pneumatska pošta",
+          "Teatrofon",
+          "Optički telegraf",
+          "Atmosferska železnica",
+          "Fonoautograf",
+          "Mašine za predviđanje plime",
+          "Monocikl-točak",
+          "Mehanička televizija",
+          "Fotografija golubovima"
+        ]
+      },
+      "cs": {
+        "titre": "Zapomenuté vynálezy",
+        "sujets": [
+          "Telharmonium",
+          "Pneumatická pošta",
+          "Théâtrophone",
+          "Optický telegraf",
+          "Atmosférická železnice",
+          "Fonautograf",
+          "Stroje na předpověď přílivu",
+          "Jednokolové vozidlo",
+          "Mechanická televize",
+          "Holubí fotografie"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Invenções esquecidas",
+        "sujets": [
+          "O Telharmonium",
+          "Correio pneumático",
+          "O Théâtrophone",
+          "O telégrafo óptico",
+          "A ferrovia atmosférica",
+          "O fonautógrafo",
+          "Máquinas de previsão de marés",
+          "A monorroda",
+          "A televisão mecânica",
+          "Fotografia com pombos"
+        ]
+      },
+      "el": {
+        "titre": "Ξεχασμένες εφευρέσεις",
+        "sujets": [
+          "Το Τελαρμόνιο",
+          "Το πνευματικό ταχυδρομείο",
+          "Το Θεατρόφωνο",
+          "Ο οπτικός τηλέγραφος",
+          "Ο ατμοσφαιρικός σιδηρόδρομος",
+          "Ο Φωνοαυτογράφος",
+          "Οι μηχανές πρόβλεψης παλίρροιας",
+          "Ο μονόκυκλος τροχός",
+          "Η μηχανική τηλεόραση",
+          "Η φωτογραφία με περιστέρια"
         ]
       }
     },
@@ -571,6 +719,70 @@
           "Leidenfrostov jav",
           "Dualita vlna–častica"
         ]
+      },
+      "sr": {
+        "titre": "Fizika koja zvuči pogrešno",
+        "sujets": [
+          "Kvantno tuneliranje",
+          "Kvantna spregnutost",
+          "Dilatacija vremena",
+          "Eksperiment sa dva proreza",
+          "Šredingerova mačka",
+          "Paradoks blizanaca",
+          "Kazimirov efekat",
+          "Superfluidnost",
+          "Apsolutna nula",
+          "Lejdenfrostov efekat",
+          "Dualizam talas–čestica"
+        ]
+      },
+      "cs": {
+        "titre": "Fyzika, která zní špatně",
+        "sujets": [
+          "Kvantové tunelování",
+          "Kvantové provázání",
+          "Dilatace času",
+          "Dvouštěrbinový experiment",
+          "Schrödingerova kočka",
+          "Paradox dvojčat",
+          "Casimirův jev",
+          "Supratekutost",
+          "Absolutní nula",
+          "Leidenfrostův jev",
+          "Vlnově-částicový dualismus"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Física que parece errada",
+        "sujets": [
+          "Tunelamento quântico",
+          "Emaranhamento quântico",
+          "Dilatação do tempo",
+          "O experimento da dupla fenda",
+          "O gato de Schrödinger",
+          "O paradoxo dos gêmeos",
+          "O efeito Casimir",
+          "Superfluidez",
+          "Zero absoluto",
+          "O efeito Leidenfrost",
+          "Dualidade onda-partícula"
+        ]
+      },
+      "el": {
+        "titre": "Φυσική που ακούγεται λάθος",
+        "sujets": [
+          "Κβαντική σήραγγα",
+          "Κβαντική διεμπλοκή",
+          "Διαστολή του χρόνου",
+          "Το πείραμα της διπλής σχισμής",
+          "Η γάτα του Σρέντινγκερ",
+          "Το παράδοξο των διδύμων",
+          "Το φαινόμενο Κάζιμιρ",
+          "Υπερρευστότητα",
+          "Το απόλυτο μηδέν",
+          "Το φαινόμενο Λάιντενφροστ",
+          "Δυϊσμός κύματος-σωματιδίου"
+        ]
       }
     },
     {
@@ -643,6 +855,34 @@
         "paragraphes": [
           "Sophia mi dáva jednu lekciu denne, píšu ich skutoční profesori a po každej je malý kvíz. ide o dejepis, filozofiu, vedu, geopolitiku, literatúru a ekonómiu.",
           "10 minút denne a stále ma to večer pošle do ďalších desiatich kariet."
+        ]
+      },
+      "sr": {
+        "titre": "gde ovo učim",
+        "paragraphes": [
+          "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori, a posle sledi mali kviz. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "10 minuta dnevno, i baš zbog toga noću završim u još deset tabova."
+        ]
+      },
+      "cs": {
+        "titre": "kde se to učím",
+        "paragraphes": [
+          "Sophia mi dává denně jednu lekci od skutečných profesorů a po ní malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "10 minut denně a právě díky tomu v noci otvírám dalších deset záložek."
+        ]
+      },
+      "pt-BR": {
+        "titre": "onde eu aprendo isso",
+        "paragraphes": [
+          "a Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
+          "10 minutos por dia, e ainda é isso que me manda pra mais dez abas à noite."
+        ]
+      },
+      "el": {
+        "titre": "που τα μαθαίνω",
+        "paragraphes": [
+          "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ στο τέλος. ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "10 λεπτά τη μέρα, και πάλι αυτό με στέλνει σε δέκα ακόμα tabs το βράδυ."
         ]
       }
     },
@@ -796,6 +1036,66 @@
           "Zoznam domestikovaných zvierat",
           "Najväčšie mestá v histórii",
           "Najstaršie nepretržite obývané mestá"
+        ]
+      },
+      "sr": {
+        "titre": "Liste vredne skrolovanja",
+        "sujets": [
+          "Wikipedia: neobični članci",
+          "Spisak nacionalnih životinja",
+          "Spisak najviših statua",
+          "Spisak najdužih mostova",
+          "Spisak reka po dužini",
+          "Spisak jezera po dubini",
+          "Spisak najviših planina na Zemlji",
+          "Spisak pripitomljenih životinja",
+          "Spisak najvećih gradova kroz istoriju",
+          "Spisak najstarijih neprekidno naseljenih gradova"
+        ]
+      },
+      "cs": {
+        "titre": "Seznamy, které stojí za scrollování",
+        "sujets": [
+          "Wikipedie: Neobvyklé články",
+          "Seznam národních zvířat",
+          "Seznam nejvyšších soch",
+          "Seznam nejdelších mostů",
+          "Seznam řek podle délky",
+          "Seznam jezer podle hloubky",
+          "Seznam nejvyšších hor světa",
+          "Seznam domestikovaných zvířat",
+          "Seznam největších měst v dějinách",
+          "Seznam nejstarších trvale obydlených měst"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Listas que valem o scroll",
+        "sujets": [
+          "Wikipedia: Artigos incomuns",
+          "Lista de animais nacionais",
+          "Lista das estátuas mais altas",
+          "Lista das pontes mais longas",
+          "Lista de rios por comprimento",
+          "Lista de lagos por profundidade",
+          "Lista das montanhas mais altas da Terra",
+          "Lista de animais domesticados",
+          "Lista das maiores cidades da história",
+          "Lista das cidades habitadas continuamente mais antigas"
+        ]
+      },
+      "el": {
+        "titre": "Λίστες που αξίζουν scroll",
+        "sujets": [
+          "Wikipedia: Ασυνήθιστα άρθρα",
+          "Λίστα εθνικών ζώων",
+          "Λίστα ψηλότερων αγαλμάτων",
+          "Λίστα μακρύτερων γεφυρών",
+          "Λίστα ποταμών ανά μήκος",
+          "Λίστα λιμνών ανά βάθος",
+          "Λίστα ψηλότερων βουνών της Γης",
+          "Λίστα εξημερωμένων ζώων",
+          "Λίστα μεγαλύτερων πόλεων στην ιστορία",
+          "Λίστα αρχαιότερων μόνιμα κατοικημένων πόλεων"
         ]
       }
     },
@@ -970,6 +1270,74 @@
           "Hoacín",
           "Piesočné kruhy napuchlíkov"
         ]
+      },
+      "sr": {
+        "titre": "Životinje koje krše pravila",
+        "sujets": [
+          "Kljunar",
+          "Goli kopač",
+          "Oktopod imitator",
+          "Riba strelac",
+          "Električna jegulja",
+          "Kamuflaža sipe",
+          "Inteligencija vranovki",
+          "Torpor kod kolibrija",
+          "Žabe koje se zamrznu do kosti",
+          "Morske vidre koje se drže za šape",
+          "Hoacin",
+          "Krugovi napuhača u pesku"
+        ]
+      },
+      "cs": {
+        "titre": "Zvířata, která porušují pravidla",
+        "sujets": [
+          "Ptakopysk",
+          "Rypoš lysý",
+          "Chobotnice napodobivá",
+          "Ryba střelec",
+          "Úhoř elektrický",
+          "Kamufláž sépií",
+          "Inteligence krkavcovitých",
+          "Torpor kolibříků",
+          "Skokani lesní, kteří zmrznou na kámen",
+          "Vydry, které se drží za packy",
+          "Hoacin",
+          "Kruhy v písku od čtverzubců"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Animais que quebram as regras",
+        "sujets": [
+          "O ornitorrinco",
+          "O rato-toupeira-pelado",
+          "O polvo-imitador",
+          "O peixe-arqueiro",
+          "A enguia-elétrica",
+          "Camuflagem das sibas",
+          "Inteligência dos corvídeos",
+          "Torpor dos beija-flores",
+          "Rãs que congelam por inteiro",
+          "Lontras-marinhas de mãos dadas",
+          "O hoatzin",
+          "Círculos na areia dos baiacus"
+        ]
+      },
+      "el": {
+        "titre": "Ζώα που σπάνε τους κανόνες",
+        "sujets": [
+          "Ο πλατύπους",
+          "Ο γυμνός τυφλοπόντικας",
+          "Το χταπόδι μίμος",
+          "Το ψάρι-τοξότης",
+          "Το ηλεκτρικό χέλι",
+          "Η παραλλαγή της σουπιάς",
+          "Η ευφυΐα των κορακοειδών",
+          "Η νάρκη των κολιμπρί",
+          "Οι βάτραχοι που παγώνουν ολόκληροι",
+          "Οι ενυδρίδες που κρατιούνται από το χέρι",
+          "Το χοατζίν",
+          "Οι κύκλοι στην άμμο του φουσκόψαρου"
+        ]
       }
     },
     {
@@ -1013,6 +1381,22 @@
       "sk": {
         "texte": "ulož si to na ďalšiu neskorú noc. otvor jednu stránku, klikaj na každý zaujímavý odkaz a uvidíš, kde skončíš.",
         "gras": "ALEBO.. scrolluj ten istý feed až do východu slnka."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo za svoju sledeću neprospavanu noć. otvori jednu stranicu, klikni na svaki link koji deluje zanimljivo i vidi gde ćeš završiti.",
+        "gras": "ILI.. skroluj isti feed do izlaska sunca."
+      },
+      "cs": {
+        "texte": "ulož si to na další probdělou noc. otevři jednu stránku, klikej na všechny zajímavé odkazy a uvidíš, kam tě to zavede.",
+        "gras": "NEBO.. scrolluj ten samý feed až do východu slunce."
+      },
+      "pt-BR": {
+        "texte": "salva isso pra sua próxima noite sem sono. abre uma página, clica em todo link que parecer interessante e vê onde vc vai parar.",
+        "gras": "OU.. continua no mesmo feed até o sol nascer."
+      },
+      "el": {
+        "texte": "κράτα το για την επόμενη νύχτα σου χωρίς ύπνο. άνοιξε μια σελίδα, πάτα κάθε link που μοιάζει ενδιαφέρον και δες πού θα καταλήξεις.",
+        "gras": "Ή.. κάνε scroll στο ίδιο feed μέχρι την αυγή."
       }
     }
   ]

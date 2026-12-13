@@ -23,7 +23,8 @@
   "bg": "Умения 10/10, за които ще съжаляваш, че не си научил",
   "et": "Oskused 10/10, mida sa kahetsed, et ei õppinud",
   "lt": "Įgūdžiai 10/10, kurių gailėsiesi neišmokęs",
-  "nl": "Skills 10/10 waarvan je spijt krijgt als je ze niet leert"
+  "nl": "Skills 10/10 waarvan je spijt krijgt als je ze niet leert",
+  "sv": "10/10 färdigheter du kommer ångra att du inte lärde dig"
  },
  "legendes": {
   "fr": "Compétences 10/10 que tu regretteras de ne pas avoir apprises #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -47,7 +48,8 @@
   "bg": "Умения 10/10, за които ще съжаляваш, че не си научил #учисвтикток #саморазвитие #умения",
   "et": "Oskused 10/10, mida sa kahetsed, et ei õppinud #õpitiktokis #eneseareng #oskused",
   "lt": "Įgūdžiai 10/10, kurių gailėsiesi neišmokęs #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "Skills 10/10 waarvan je spijt krijgt als je ze niet leert #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "Skills 10/10 waarvan je spijt krijgt als je ze niet leert #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "sv": "10/10 färdigheter du kommer ångra att du inte lärde dig undefined"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -537,6 +539,28 @@
      },
      {
       "t": "ALS JE ZE NIET LEERT",
+      "cap": 120
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DU KOMMER",
+      "cap": 110
+     },
+     {
+      "t": "ÅNGRA ATT DU",
+      "couleur": "brun",
+      "cap": 240
+     },
+     {
+      "t": "INTE LÄRDE DIG",
       "cap": 120
      }
     ]
@@ -1049,6 +1073,29 @@
     "sous": [
      "≈ 30 uur om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     [
+      {
+       "t": "KÖRA BIL",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PiMe-HhTERM",
+     "titre": "Hur du kör manuell bil: Växla, motorstopp, dragläge m.m. (filmat i bilen)",
+     "chaine": "Trafiko",
+     "vues": "111 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "6:48",
+     "avatar": "https://yt3.ggpht.com/9GTd4PrSJVOjxf-PNqoZzRFNj4qFimpPQ4CnCGNYHa1s_YJDPjRVjtMYESQtZnvfaGtzA8zn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 timmar att lära sig"
+    ]
    }
   },
   {
@@ -1558,6 +1605,29 @@
     "sous": [
      "≈ 6 maanden om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     "TALA ETT",
+     [
+      {
+       "t": "ANDRA SPRÅK",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BTzfYAfwjWw",
+     "titre": "HEMLIGHETERNA bakom att lära sig nya språk SNABBT!",
+     "chaine": "Mikael Pettersson",
+     "vues": "2,9 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "13:17",
+     "avatar": "https://yt3.ggpht.com/XCjV7m64aXA9OHpDnTIFJrey5N2XakXy6O0PkPqGd5jixHzUaLoVk3tpC407qxPLh8LoAmcm_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 månader att lära sig"
+    ]
    }
   },
   {
@@ -2023,6 +2093,27 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     [
+      {
+       "t": "MEDAN DU KAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2533,6 +2624,29 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     "SPARA PENGAR",
+     [
+      {
+       "t": "VARJE MÅNAD",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x3JRT9ybCzQ",
+     "titre": "Därför ska du spara varje månad",
+     "chaine": "EFN Ekonomikanalen",
+     "vues": "6,8 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/vLoEavgbZZ6eNca1tOKmDOL0WzgAEb6kj9-WG7qMm0dfR3C25LMCTp6LthoXPqjpa9hPfv88osE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
    }
   },
   {
@@ -3042,6 +3156,29 @@
     "sous": [
      "2-3 uur om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     [
+      {
+       "t": "DANSA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bZp_GEg78gQ",
+     "titre": "Lär dig dansa salsa i Tony’s dansskola! - Nyhetsmorgon (TV4)",
+     "chaine": "Nyhetsmorgon",
+     "vues": "87 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "16:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ni_Acw6H2FrRv6PAmcrAD5XVA98kc2rBIY4YgMvZ0cuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timmar att lära sig"
+    ]
    }
   },
   {
@@ -3550,6 +3687,29 @@
     },
     "sous": [
      "20 min per dag"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄS",
+     [
+      {
+       "t": "FLER BÖCKER",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3EPkFcJgHuA",
+     "titre": "Varför ska jag läsa böcker?",
+     "chaine": "Orka plugga",
+     "vues": "68 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "2:04",
+     "avatar": "https://yt3.ggpht.com/eFeJvCPtTbru08tvAYBziM02blJMxcSn5mjfaNDo-I-iR1B3_xFdm9FOhelCi2-z2g0W4Gq98A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min om dagen"
     ]
    }
   }

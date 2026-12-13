@@ -1,0 +1,537 @@
+{
+ "id": "aw-044",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7658403389256125729",
+  "vues": 380000,
+  "publie_le": "2026-07-03",
+  "accroche": "wellness habits I've learned that changed my life"
+ },
+ "titre": {
+  "en": "wellness habits that changed my life",
+  "fr": "les habitudes wellness qui ont changé ma vie",
+  "de": "wellness-gewohnheiten, die mein leben verändert haben",
+  "it": "abitudini wellness che mi hanno cambiato la vita",
+  "hu": "wellness szokások, amik megváltoztatták az életem",
+  "ro": "obiceiuri wellness care mi-au schimbat viața",
+  "el": "wellness συνήθειες που άλλαξαν τη ζωή μου"
+ },
+ "legendes": {
+  "en": "gamechangers for a better life 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving",
+  "fr": "ce qui change tout pour une vie meilleure 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving",
+  "de": "gamechanger für ein besseres leben 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving",
+  "it": "gamechanger per una vita migliore 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving",
+  "hu": "gamechangerek egy jobb élethez 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving",
+  "ro": "gamechangere pentru o viață mai bună 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving",
+  "el": "gamechangers για μια καλύτερη ζωή 🧘‍♀️ #wellness #guthealth #healthyhabits #thatgirl #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « wellness habits I've learned that changed my life » (380 k, 03/07, 1er de la liste ce jour, 6 slides). Ses 5 habitudes reprises dans l'ordre (manger plus lentement, un temps de décompression sans rien, la force de préhension, 3 respirations avant de manger, écouter son corps) au format des notes d'Emma, 7 slides, avec une slide Calyra ajoutée en 5e (V28 : apprendre ses portions, pas compter pour toujours). Faits vérifiés : manger lentement réduit l'apport (Andrade et al., Journal of the American Dietetic Association 2008) ; la force de préhension prédit la mortalité (Leong et al., The Lancet 2015, étude PURE, environ 140 000 adultes) ; la respiration lente active le système parasympathique (Zaccaro et al., Frontiers in Human Neuroscience 2018). Photos : banque de l'OS, sans célébrité, ni visage, ni marque lisible.",
+ "banque": {
+  "images/banque/wl-couv-a.jpg": "45331dd0-2fc4-40e1-9602-99cf6f0b60d7",
+  "images/banque/wl-couv-b.jpg": "304e9009-58dc-430f-bfca-47b91894a970",
+  "images/banque/wl-lent.jpg": "58b732d8-38d7-4570-a521-7f2f1b16b046",
+  "images/banque/wl-hamac.jpg": "7ef8154c-dcbc-4f61-b9ee-09228aa8fa8f",
+  "images/banque/wl-force.jpg": "0b4612b4-9962-4dcc-8c4e-02640402a4e0",
+  "images/banque/repas-44.jpg": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1",
+  "images/banque/wl-souffle.jpg": "0acfe446-daea-45b8-8a4e-c421c59ad18a",
+  "images/banque/wl-corps.jpg": "059fb254-3c69-40c6-9cdb-5148f55d3ced"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/wl-couv-a.jpg",
+    "images/banque/wl-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "wellness habits that changed my life",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "les habitudes wellness qui ont changé ma vie",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "wellness-gewohnheiten, die mein leben verändert haben",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "abitudini wellness che mi hanno cambiato la vita",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "wellness szokások, amik megváltoztatták az életem",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiuri wellness care mi-au schimbat viața",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "wellness συνήθειες που άλλαξαν τη ζωή μου",
+    "note": "(που πραγματικά δουλεύουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wl-lent.jpg",
+   "en": {
+    "titre": "1. eating _slower_",
+    "intro": "actually _chewing my food_",
+    "paragraphes": [
+     "eating slowly helps you notice _when you're full_ before you overdo it",
+     "fork down _between bites_"
+    ],
+    "chute": "slow bites, _calm belly_"
+   },
+   "fr": {
+    "titre": "1. manger _plus lentement_",
+    "intro": "vraiment _mâcher_",
+    "paragraphes": [
+     "manger lentement aide à sentir _quand tu n'as plus faim_ avant d'en faire trop",
+     "la fourchette posée _entre les bouchées_"
+    ],
+    "chute": "bouchées lentes, _ventre calme_"
+   },
+   "de": {
+    "titre": "1. _langsamer_ essen",
+    "intro": "wirklich _kauen_",
+    "paragraphes": [
+     "langsam essen hilft dir zu merken, _wann du satt bist_, bevor du zu viel isst",
+     "gabel ablegen _zwischen den bissen_"
+    ],
+    "chute": "langsame bissen, _ruhiger bauch_"
+   },
+   "it": {
+    "titre": "1. mangiare _più lentamente_",
+    "intro": "masticare _davvero_",
+    "paragraphes": [
+     "mangiare piano aiuta a sentire _quando sei sazia_ prima di esagerare",
+     "forchetta giù _tra un boccone e l'altro_"
+    ],
+    "chute": "bocconi lenti, _pancia calma_"
+   },
+   "hu": {
+    "titre": "1. _lassabban_ enni",
+    "intro": "tényleg _megrágni_",
+    "paragraphes": [
+     "a lassú evés segít észrevenni, _mikor laktál jól_, mielőtt túlzásba esnél",
+     "tedd le a villát _falatok között_"
+    ],
+    "chute": "lassú falatok, _nyugodt has_"
+   },
+   "ro": {
+    "titre": "1. să mănânc _mai încet_",
+    "intro": "să _mestec cu adevărat_",
+    "paragraphes": [
+     "mâncatul lent te ajută să simți _când te-ai săturat_ înainte să exagerezi",
+     "furculița jos _între îmbucături_"
+    ],
+    "chute": "îmbucături lente, _burtă liniștită_"
+   },
+   "el": {
+    "titre": "1. τρώω _πιο αργά_",
+    "intro": "μασάω _στ' αλήθεια_",
+    "paragraphes": [
+     "το αργό φαγητό σε βοηθά να νιώσεις _πότε χόρτασες_ πριν το παρακάνεις",
+     "κάτω το πιρούνι _ανάμεσα στις μπουκιές_"
+    ],
+    "chute": "αργές μπουκιές, _ήρεμη κοιλιά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wl-hamac.jpg",
+   "en": {
+    "titre": "2. _decompression_ time",
+    "intro": "not meditation, _not a podcast_",
+    "paragraphes": [
+     "i just sit and do nothing for 10 minutes _to process the day_",
+     "zero input, _just sitting_"
+    ],
+    "chute": "do nothing, _on purpose_"
+   },
+   "fr": {
+    "titre": "2. un temps de _décompression_",
+    "intro": "pas de méditation, _pas de podcast_",
+    "paragraphes": [
+     "je m'assois et je ne fais rien pendant 10 minutes _pour digérer la journée_",
+     "zéro stimulation, _juste assise_"
+    ],
+    "chute": "ne rien faire, _exprès_"
+   },
+   "de": {
+    "titre": "2. _dekompressions_zeit",
+    "intro": "keine meditation, _kein podcast_",
+    "paragraphes": [
+     "ich sitze 10 minuten und tue nichts, _um den tag zu verarbeiten_",
+     "null input, _nur sitzen_"
+    ],
+    "chute": "nichts tun, _mit absicht_"
+   },
+   "it": {
+    "titre": "2. tempo di _decompressione_",
+    "intro": "non meditazione, _non un podcast_",
+    "paragraphes": [
+     "mi siedo e non faccio niente per 10 minuti _per elaborare la giornata_",
+     "zero input, _solo seduta_"
+    ],
+    "chute": "non fare niente, _apposta_"
+   },
+   "hu": {
+    "titre": "2. _kikapcsolódási_ idő",
+    "intro": "nem meditáció, _nem podcast_",
+    "paragraphes": [
+     "leülök, és 10 percig nem csinálok semmit, _hogy feldolgozzam a napot_",
+     "nulla inger, _csak ülök_"
+    ],
+    "chute": "semmittevés, _szándékosan_"
+   },
+   "ro": {
+    "titre": "2. timp de _decompresie_",
+    "intro": "nu meditație, _nu podcast_",
+    "paragraphes": [
+     "stau și nu fac nimic 10 minute _ca să procesez ziua_",
+     "zero stimuli, _doar stau_"
+    ],
+    "chute": "să nu faci nimic, _intenționat_"
+   },
+   "el": {
+    "titre": "2. χρόνος _αποσυμπίεσης_",
+    "intro": "όχι διαλογισμός, _όχι podcast_",
+    "paragraphes": [
+     "κάθομαι και δεν κάνω τίποτα για 10 λεπτά _για να χωνέψω τη μέρα_",
+     "μηδέν ερεθίσματα, _απλώς κάθομαι_"
+    ],
+    "chute": "μην κάνεις τίποτα, _επίτηδες_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wl-force.jpg",
+   "en": {
+    "titre": "3. _grip strength_ training",
+    "intro": "the most underrated _thing to train_",
+    "paragraphes": [
+     "in a study of 140,000 adults, weaker grip was linked to _poorer health over time_",
+     "dead hangs, _farmer carries_"
+    ],
+    "chute": "hold on, _literally_"
+   },
+   "fr": {
+    "titre": "3. travailler sa _force de préhension_",
+    "intro": "le truc le plus _sous-coté à entraîner_",
+    "paragraphes": [
+     "dans une étude sur 140 000 adultes, une poigne plus faible était liée à _une moins bonne santé avec le temps_",
+     "suspensions, _marche du fermier_"
+    ],
+    "chute": "tiens bon, _littéralement_"
+   },
+   "de": {
+    "titre": "3. _griffkraft_ trainieren",
+    "intro": "das am meisten _unterschätzte training_",
+    "paragraphes": [
+     "in einer studie mit 140.000 erwachsenen hing schwächere griffkraft mit _schlechterer gesundheit_ zusammen",
+     "dead hangs, _farmer's walk_"
+    ],
+    "chute": "festhalten, _wörtlich_"
+   },
+   "it": {
+    "titre": "3. allenare la _presa_",
+    "intro": "la cosa più _sottovalutata da allenare_",
+    "paragraphes": [
+     "in uno studio su 140.000 adulti, una presa debole era legata a _una salute peggiore nel tempo_",
+     "dead hang, _farmer walk_"
+    ],
+    "chute": "tieni duro, _letteralmente_"
+   },
+   "hu": {
+    "titre": "3. _szorítóerő_ edzés",
+    "intro": "a legalábecsültebb _edzendő dolog_",
+    "paragraphes": [
+     "egy 140 000 felnőttes vizsgálatban a gyengébb szorítás _rosszabb egészséggel_ járt idővel",
+     "függeszkedés, _farmer séta_"
+    ],
+    "chute": "kapaszkodj, _szó szerint_"
+   },
+   "ro": {
+    "titre": "3. antrenez _forța de prindere_",
+    "intro": "cel mai _subestimat lucru de antrenat_",
+    "paragraphes": [
+     "într-un studiu pe 140.000 de adulți, o prindere slabă a fost legată de _o sănătate mai slabă în timp_",
+     "atârnări, _mers cu greutăți_"
+    ],
+    "chute": "ține-te bine, _la propriu_"
+   },
+   "el": {
+    "titre": "3. προπόνηση _δύναμης λαβής_",
+    "intro": "το πιο _υποτιμημένο πράγμα να προπονείς_",
+    "paragraphes": [
+     "σε μελέτη 140.000 ενηλίκων, η πιο αδύναμη λαβή συνδέθηκε με _χειρότερη υγεία με τα χρόνια_",
+     "κρεμάσεις, _farmer walk_"
+    ],
+    "chute": "κράτα γερά, _κυριολεκτικά_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-44.jpg",
+   "en": {
+    "titre": "4. an honest look _at my plate_",
+    "intro": "not counting forever, _just learning_",
+    "paragraphes": [
+     "a few weeks of knowing my portions taught me _what really fills me up_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. un regard honnête _sur mon assiette_",
+    "intro": "pas compter pour toujours, _juste apprendre_",
+    "paragraphes": [
+     "quelques semaines à connaître mes portions m'ont appris _ce qui me cale vraiment_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. ein ehrlicher blick _auf meinen teller_",
+    "intro": "nicht ewig zählen, _nur lernen_",
+    "paragraphes": [
+     "ein paar wochen meine portionen zu kennen hat mir gezeigt, _was mich wirklich satt macht_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. uno sguardo onesto _al mio piatto_",
+    "intro": "non contare per sempre, _solo imparare_",
+    "paragraphes": [
+     "qualche settimana a conoscere le mie porzioni mi ha insegnato _cosa mi sazia davvero_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. őszinte pillantás _a tányéromra_",
+    "intro": "nem örökké számolni, _csak tanulni_",
+    "paragraphes": [
+     "pár hét, amíg ismertem az adagjaimat, megtanította, _mi lakat jól igazán_",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. o privire sinceră _în farfurie_",
+    "intro": "nu să număr mereu, _doar să învăț_",
+    "paragraphes": [
+     "câteva săptămâni în care mi-am cunoscut porțiile m-au învățat _ce mă satură cu adevărat_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. μια ειλικρινής ματιά _στο πιάτο μου_",
+    "intro": "όχι μέτρημα για πάντα, _απλώς μάθηση_",
+    "paragraphes": [
+     "λίγες εβδομάδες που ήξερα τις μερίδες μου μου έμαθαν _τι με χορταίνει πραγματικά_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wl-souffle.jpg",
+   "en": {
+    "titre": "5. _3 deep breaths_ first",
+    "intro": "from stress mode _to digest mode_",
+    "paragraphes": [
+     "slow breathing activates the side of your nervous system _that lets you rest and digest_",
+     "eyes closed, _shoulders down_"
+    ],
+    "chute": "breathe, _then eat_"
+   },
+   "fr": {
+    "titre": "5. _3 grandes respirations_ avant",
+    "intro": "du mode stress _au mode digestion_",
+    "paragraphes": [
+     "respirer lentement active la partie du système nerveux _qui te laisse te reposer et digérer_",
+     "yeux fermés, _épaules basses_"
+    ],
+    "chute": "respire, _puis mange_"
+   },
+   "de": {
+    "titre": "5. erst _3 tiefe atemzüge_",
+    "intro": "vom stressmodus _in den verdauungsmodus_",
+    "paragraphes": [
+     "langsames atmen aktiviert den teil deines nervensystems, _der ruhe und verdauung steuert_",
+     "augen zu, _schultern runter_"
+    ],
+    "chute": "atmen, _dann essen_"
+   },
+   "it": {
+    "titre": "5. prima _3 respiri profondi_",
+    "intro": "dalla modalità stress _alla digestione_",
+    "paragraphes": [
+     "respirare lentamente attiva la parte del sistema nervoso _che ti fa riposare e digerire_",
+     "occhi chiusi, _spalle giù_"
+    ],
+    "chute": "respira, _poi mangia_"
+   },
+   "hu": {
+    "titre": "5. előbb _3 mély levegő_",
+    "intro": "stresszből _emésztő üzemmódba_",
+    "paragraphes": [
+     "a lassú légzés az idegrendszer azon részét kapcsolja be, _ami a pihenést és emésztést segíti_",
+     "szem lehunyva, _váll le_"
+    ],
+    "chute": "lélegezz, _aztán egyél_"
+   },
+   "ro": {
+    "titre": "5. întâi _3 respirații adânci_",
+    "intro": "din modul stres _în modul digestie_",
+    "paragraphes": [
+     "respirația lentă activează partea sistemului nervos _care te lasă să te odihnești și să digeri_",
+     "ochii închiși, _umerii jos_"
+    ],
+    "chute": "respiră, _apoi mănâncă_"
+   },
+   "el": {
+    "titre": "5. πρώτα _3 βαθιές ανάσες_",
+    "intro": "από το στρες _στη χώνεψη_",
+    "paragraphes": [
+     "η αργή αναπνοή ενεργοποιεί το κομμάτι του νευρικού συστήματος _που σε αφήνει να ξεκουραστείς και να χωνέψεις_",
+     "μάτια κλειστά, _ώμοι κάτω_"
+    ],
+    "chute": "ανάπνευσε, _μετά φάε_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wl-corps.jpg",
+   "en": {
+    "titre": "6. listening _to my body_",
+    "intro": "instead of following _every trend_",
+    "paragraphes": [
+     "not every healthy habit _works for every gut_",
+     "notice, _then adjust_"
+    ],
+    "chute": "your body, _your rules_"
+   },
+   "fr": {
+    "titre": "6. écouter _mon corps_",
+    "intro": "au lieu de suivre _chaque tendance_",
+    "paragraphes": [
+     "toutes les habitudes healthy _ne vont pas à tous les ventres_",
+     "observe, _puis ajuste_"
+    ],
+    "chute": "ton corps, _tes règles_"
+   },
+   "de": {
+    "titre": "6. auf _meinen körper_ hören",
+    "intro": "statt _jedem trend_ zu folgen",
+    "paragraphes": [
+     "nicht jede gesunde gewohnheit _passt zu jedem bauch_",
+     "beobachten, _dann anpassen_"
+    ],
+    "chute": "dein körper, _deine regeln_"
+   },
+   "it": {
+    "titre": "6. ascoltare _il mio corpo_",
+    "intro": "invece di seguire _ogni trend_",
+    "paragraphes": [
+     "non ogni abitudine sana _va bene per ogni pancia_",
+     "osserva, _poi aggiusta_"
+    ],
+    "chute": "il tuo corpo, _le tue regole_"
+   },
+   "hu": {
+    "titre": "6. hallgatni _a testemre_",
+    "intro": "ahelyett, hogy _minden trendet_ követnék",
+    "paragraphes": [
+     "nem minden egészséges szokás _való minden hasnak_",
+     "figyelj, _aztán igazíts_"
+    ],
+    "chute": "a te tested, _a te szabályaid_"
+   },
+   "ro": {
+    "titre": "6. să-mi ascult _corpul_",
+    "intro": "în loc să urmez _orice trend_",
+    "paragraphes": [
+     "nu orice obicei sănătos _merge pentru orice burtă_",
+     "observă, _apoi ajustează_"
+    ],
+    "chute": "corpul tău, _regulile tale_"
+   },
+   "el": {
+    "titre": "6. ακούω _το σώμα μου_",
+    "intro": "αντί να ακολουθώ _κάθε τάση_",
+    "paragraphes": [
+     "δεν ταιριάζει κάθε υγιεινή συνήθεια _σε κάθε κοιλιά_",
+     "παρατήρησε, _μετά προσάρμοσε_"
+    ],
+    "chute": "το σώμα σου, _οι κανόνες σου_"
+   }
+  }
+ ]
+}

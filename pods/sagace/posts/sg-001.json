@@ -20,7 +20,9 @@
   "hu": "10/10 készségek, amiket 20 éves korod előtt tanulj meg",
   "hr": "Vještine 10/10 koje trebaš naučiti prije 20.",
   "bg": "Умения 10/10, които да научиш преди 20",
-  "nl": "10/10 vaardigheden om te leren voor je 20e"
+  "nl": "10/10 vaardigheden om te leren voor je 20e",
+  "sv": "10/10 färdigheter att lära sig före 20",
+  "sr": "Veštine 10/10 koje treba naučiti pre 20."
  },
  "legendes": {
   "fr": "Compétence 10/10 à apprendre avant 20 ans #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -36,7 +38,9 @@
   "hu": "10/10 készségek, amiket 20 éves korod előtt tanulj meg undefined",
   "hr": "Vještine 10/10 koje trebaš naučiti prije 20. undefined",
   "bg": "Умения 10/10, които да научиш преди 20 #учисвтикток #саморазвитие #умения",
-  "nl": "10/10 vaardigheden om te leren voor je 20e #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10/10 vaardigheden om te leren voor je 20e #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "sv": "10/10 färdigheter att lära sig före 20 undefined",
+  "sr": "Veštine 10/10 koje treba naučiti pre 20. undefined"
  },
  "musique": {
   "titre": "original sound - rithu",
@@ -350,6 +354,50 @@
      },
      {
       "t": "20E",
+      "cap": 169
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ATT LÄRA SIG",
+      "cap": 93
+     },
+     {
+      "t": "FÖRE",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20",
+      "cap": 169
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KOJE TREBA NAUČITI",
+      "cap": 93
+     },
+     {
+      "t": "PRE",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20.",
       "cap": 169
      }
     ]
@@ -678,6 +726,52 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "HANTERA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DINA PENGAR"
+    ],
+    "video": {
+     "id": "_PyTzCO4VL8",
+     "titre": "9 tips för en bättre ekonomi 2025 | Med Emma Frans",
+     "chaine": "RikaTillsammans",
+     "vues": "17 tn visningar",
+     "date": "för 1 år sedan",
+     "duree": "1:14:24",
+     "avatar": "https://yt3.ggpht.com/IJn3wlxEq_oi8sV4NtnHvnImONk4_nD7_nh6wOdcS8pPZYVUxXbDgBl3JhCTXhs3Vmy3K8sj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "UPRAVLJAJ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "SVOJIM NOVCEM"
+    ],
+    "video": {
+     "id": "ett_mx_YmgU",
+     "titre": "Kako upravljati novcem kao šampion? | Ivan Miljković o finansijskoj pismenosti",
+     "chaine": "Lične Finansije",
+     "vues": "4,3 hilj. pregleda",
+     "date": "pre 10 meseci",
+     "duree": "34:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kY1aNdZ1f69JR35wXAEAJsJaHCMQRJcB6NIStnXcCHlw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
    }
   },
   {
@@ -1003,6 +1097,52 @@
     "sous": [
      "2 uur om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "LÄR DIG",
+       "couleur": "#66696f"
+      }
+     ],
+     "ATT LÄRA DIG"
+    ],
+    "video": {
+     "id": "qsUrEMpSmTc",
+     "titre": "Plugga effektivt!",
+     "chaine": "Orka plugga",
+     "vues": "108 tn visningar",
+     "date": "för 5 år sedan",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/eFeJvCPtTbru08tvAYBziM02blJMxcSn5mjfaNDo-I-iR1B3_xFdm9FOhelCi2-z2g0W4Gq98A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timmar att lära sig"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "NAUČI",
+       "couleur": "#66696f"
+      }
+     ],
+     "KAKO DA UČIŠ"
+    ],
+    "video": {
+     "id": "MpTxbrRMwBU",
+     "titre": "Evo kako da učiš efikasnije! ⚡️",
+     "chaine": "Igor.Mangrowe",
+     "vues": "22 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "14:44",
+     "avatar": "https://yt3.ggpht.com/N1mgE4U1pdCzKiwKJFiwnV33eT9vuEaWhtByMWiSER6cAAntkkt5vGDih46TmFDU1PLnp69ZLI8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
    }
   },
   {
@@ -1300,6 +1440,48 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÅ BRED",
+     [
+      {
+       "t": "ALLMÄNBILDNING",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "IMATI",
+     [
+      {
+       "t": "OPŠTU KULTURU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
     ]
    }
   },
@@ -1626,6 +1808,52 @@
     "sous": [
      "2-3 uur om te leren"
     ]
+   },
+   "sv": {
+    "titre": [
+     "HUR MAN",
+     [
+      {
+       "t": "FÖRHANDLAR",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oUc2Dgz0ckw",
+     "titre": "Fyra tips: Så löneförhandlar du med chefen - Nyhetsmorgon (TV4)",
+     "chaine": "Nyhetsmorgon",
+     "vues": "13 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ni_Acw6H2FrRv6PAmcrAD5XVA98kc2rBIY4YgMvZ0cuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timmar att lära sig"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "KAKO",
+     [
+      {
+       "t": "PREGOVARATI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xryr8Z6LnM4",
+     "titre": "Vestina Pregovaranja: 4 Saveta Da Bolje Pregovarate!",
+     "chaine": "Dejan Savić - Sistemi su Rešenje",
+     "vues": "2,3 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/_Bp0RtUzuAaCrFYXsaGYwk4CwdePbjLkSg9Rdc_qirm0XWjFhpikaVoAm05pcBuZGF7g50iy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
    }
   },
   {
@@ -1951,6 +2179,52 @@
     "sous": [
      "oefenen over meerdere dagen"
     ]
+   },
+   "sv": {
+    "titre": [
+     "TALA INFÖR",
+     [
+      {
+       "t": "PUBLIK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "q65GZdh2tQY",
+     "titre": "Så övervinner du din rädsla att tala inför folk - Nyhetsmorgon (TV4)",
+     "chaine": "Nyhetsmorgon",
+     "vues": "132 tn visningar",
+     "date": "för 12 år sedan",
+     "duree": "9:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ni_Acw6H2FrRv6PAmcrAD5XVA98kc2rBIY4YgMvZ0cuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "träning i flera dagar"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "JAVNI",
+     [
+      {
+       "t": "NASTUP",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "54lzhod9Myw",
+     "titre": "Javni nastup - sve što morate da znate",
+     "chaine": "Centar za javni govor Radovan Perović",
+     "vues": "2,3 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "31:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6ypEK1D8Xy8e0j5tgs2-wauwS_Hs---ti9C81SyUCW3A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vežbanje nekoliko dana"
+    ]
    }
   },
   {
@@ -2275,6 +2549,52 @@
     },
     "sous": [
      "30 min om te leren"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     [
+      {
+       "t": "LAGA MAT",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0vYT3-4cJBw",
+     "titre": "5 Vanligaste Misstagen Man Gör I Köket!",
+     "chaine": "Filip Poon",
+     "vues": "55 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "6:58",
+     "avatar": "https://yt3.ggpht.com/lOojMSNBHhSVAkuyRn-o6EjUeLxaGPSlP4xSUqibkwxN5qk4Vt4zmRO3hdJ8ACvriRytwmQj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAUČI",
+     [
+      {
+       "t": "DA KUVAŠ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3iM1QZPw9cg",
+     "titre": "Askina škola kuvanja za početnike, čas 1.",
+     "chaine": "ASKA.RS",
+     "vues": "12 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lryIoD3VlQS5NqRuyV0Myz5MTLLz-DN3TwwpK9jWUo268=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
     ]
    }
   }

@@ -9,10 +9,28 @@
     "accroche": "How to make productivity an addiction"
   },
   "titre": {
-    "en": "how to make productivity an addiction"
+    "en": "how to make productivity an addiction",
+    "pl": "Jak zrobić z produktywności swój nałóg",
+    "ro": "cum să faci din productivitate o dependență",
+    "sv": "så gör du produktivitet till ett beroende",
+    "fr": "Comment faire de la productivité une addiction",
+    "de": "So wird Produktivität zur Sucht",
+    "it": "Come fare della produttività una dipendenza",
+    "hu": "Hogyan lesz a hatékonyság egy szenvedély",
+    "tr": "Üretkenlik Nasıl Bağımlılığa Dönüşür",
+    "sk": "Ako z produktivity urobiť závislosť"
   },
   "legendes": {
-    "en": "productivity gets easier when each finished task feels like a reward. here's how to set that up.\n\nsave this and try one of these today.\n\n#productivity #neuroscience #habits #focus #studytok"
+    "en": "productivity gets easier when each finished task feels like a reward. here's how to set that up.\n\nsave this and try one of these today.\n\n#productivity #neuroscience #habits #focus #studytok",
+    "pl": "Produktywność przychodzi łatwiej, gdy każde skończone zadanie jest jak nagroda. Oto jak to ustawić.\n\nZapisz ten post i wypróbuj dziś jedną z tych rzeczy.\n\n#produktywność #neuronauka #nawyki #skupienie #studytok",
+    "ro": "productivitatea devine mai ușoară când fiecare sarcină terminată se simte ca o recompensă. uite cum poți construi asta.\n\nsalvează postarea și încearcă una dintre ele astăzi.\n\n#productivitate #neuroștiință #obiceiuri #concentrare #studytok",
+    "sv": "produktivitet blir lättare när varje avklarad uppgift känns som en belöning. så här sätter du upp det.\n\nspara det här och testa ett av tipsen idag.\n\n#produktivitet #neurovetenskap #vanor #fokus #studytok",
+    "fr": "La productivité devient plus facile quand chaque tâche terminée ressemble à une récompense. Voici comment le mettre en place.\n\nEnregistre ce post et essaie l'un de ces conseils aujourd'hui.\n\n#productivité #neurosciences #habitudes #concentration #studytok",
+    "de": "Produktivität fällt leichter, wenn sich jede erledigte Aufgabe wie eine Belohnung anfühlt. So richtest du das ein.\n\nSpeicher dir das und probier heute eines davon aus.\n\n#produktivität #neurowissenschaft #gewohnheiten #fokus #studytok",
+    "it": "La produttività diventa più facile quando ogni compito finito ha il sapore di una ricompensa. Ecco come impostarla.\n\nSalvalo e prova una di queste idee oggi.\n\n#produttività #neuroscienze #abitudini #concentrazione #studytok",
+    "hu": "A hatékonyság könnyebb lesz, ha minden befejezett feladat jutalomnak érződik. Így állíthatod be.\n\nMentsd el, és még ma próbálj ki egyet ezek közül.\n\n#hatékonyság #idegtudomány #szokások #fókusz #tanulás",
+    "tr": "Üretkenlik, bitirdiğin her görev ödül gibi hissettirdiğinde kolaylaşır. Bunu şöyle kurarsın.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#üretkenlik #nörobilim #alışkanlık #odaklanma #studytok",
+    "sk": "Produktivita je ľahšia, keď sa každá dokončená úloha cíti ako odmena. Takto si to nastavíš.\n\nUlož si to a skús dnes jednu z týchto vecí.\n\n#produktivita #neurovedy #navyky #sustredenie #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -35,6 +53,78 @@
           "an",
           "addiction"
         ]
+      },
+      "pl": {
+        "lignes": [
+          "Jak zrobić",
+          "z produktywności",
+          "swój",
+          "nałóg"
+        ]
+      },
+      "ro": {
+        "lignes": [
+          "Cum să faci din",
+          "productivitate",
+          "o",
+          "dependență"
+        ]
+      },
+      "sv": {
+        "lignes": [
+          "Så gör du",
+          "produktivitet",
+          "till ett",
+          "Beroende"
+        ]
+      },
+      "fr": {
+        "lignes": [
+          "Comment faire de",
+          "la productivité",
+          "une",
+          "addiction"
+        ]
+      },
+      "de": {
+        "lignes": [
+          "So wird",
+          "Produktivität",
+          "zur",
+          "Sucht"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Come fare della",
+          "produttività",
+          "una",
+          "Dipendenza"
+        ]
+      },
+      "hu": {
+        "lignes": [
+          "Hogyan lesz",
+          "a hatékonyság",
+          "egy",
+          "Szenvedély"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Üretkenlik",
+          "nasıl",
+          "bağımlılığa",
+          "Dönüşür"
+        ]
+      },
+      "sk": {
+        "lignes": [
+          "Ako urobiť z",
+          "produktivity",
+          "svoju",
+          "závislosť"
+        ]
       }
     },
     {
@@ -51,6 +141,51 @@
         "titre": "Reinforcement Loop Basics",
         "intro": "The brain builds habits by tying a repeated action to a reward that comes right away. Dopamine is the signal that says this was worth doing, so behaviors that keep paying off get repeated more and more.",
         "suite": "To make work feel addictive, turn big tasks into micro goals u can finish in minutes. Each completed one gives u a small hit of reward, and that strengthens the pathway for doing the next one."
+      },
+      "pl": {
+        "titre": "Podstawy pętli wzmocnienia",
+        "intro": "Mózg buduje nawyki, łącząc powtarzane działanie z nagrodą, która przychodzi od razu. Dopamina to sygnał, że warto było to zrobić, więc zachowania, które wciąż się opłacają, powtarzamy coraz chętniej.",
+        "suite": "Aby praca wciągała, zamień duże zadania w mikrocele, które skończysz w kilka minut. Każdy ukończony daje małą dawkę nagrody i wzmacnia drogę prowadzącą do następnego."
+      },
+      "ro": {
+        "titre": "Bazele buclei de întărire",
+        "intro": "Creierul formează obiceiuri legând o acțiune repetată de o recompensă care vine imediat. Dopamina este semnalul care spune că a meritat, așa că comportamentele care continuă să aducă ceva sunt repetate tot mai des.",
+        "suite": "Ca să simți munca captivantă, împarte sarcinile mari în micro-obiective pe care le poți termina în câteva minute. Fiecare obiectiv atins aduce o mică doză de recompensă și întărește calea spre următorul."
+      },
+      "sv": {
+        "titre": "Belöningsloopens grunder",
+        "intro": "Hjärnan bygger vanor genom att koppla en upprepad handling till en belöning som kommer direkt. Dopamin är signalen som säger att det här var värt det, så beteenden som fortsätter löna sig upprepas allt oftare.",
+        "suite": "Gör stora uppgifter till mikromål som du hinner klara på några minuter, så att arbetet känns beroendeframkallande. Varje avklarat mål ger en liten belöning och stärker banan för att ta itu med nästa."
+      },
+      "fr": {
+        "titre": "Les Bases de la Boucle de Renforcement",
+        "intro": "Le cerveau installe une habitude en liant une action répétée à une récompense immédiate. La dopamine est le signal qui dit que ça valait le coup : les comportements qui continuent de rapporter se répètent de plus en plus souvent.",
+        "suite": "Pour que le travail devienne addictif, découpe les grosses tâches en micro-objectifs finissables en quelques minutes. Chacun accompli donne une petite dose de récompense et renforce le circuit pour le suivant."
+      },
+      "de": {
+        "titre": "Grundlagen der Verstärkungsschleife",
+        "intro": "Das Gehirn baut Gewohnheiten, indem es eine wiederholte Handlung an eine sofortige Belohnung koppelt. Dopamin ist das Signal für „Das hat sich gelohnt“, deshalb wird Verhalten, das sich weiter auszahlt, immer öfter wiederholt.",
+        "suite": "Damit sich Arbeit nach Sucht anfühlt, mach aus großen Aufgaben Mikroziele, die du in Minuten schaffst. Jedes erledigte gibt einen kleinen Belohnungskick und stärkt den Pfad für das nächste."
+      },
+      "it": {
+        "titre": "Le Basi del Circuito di Rinforzo",
+        "intro": "Il cervello costruisce le abitudini collegando un'azione ripetuta a una ricompensa che arriva subito. La dopamina è il segnale che dice che ne valeva la pena, così i comportamenti che continuano a ripagare vengono ripetuti sempre di più.",
+        "suite": "Per rendere il lavoro avvincente, trasforma i grandi compiti in micro obiettivi che puoi finire in pochi minuti. Ognuno completato ti dà una piccola scarica di ricompensa, e questo rafforza il percorso per fare il successivo."
+      },
+      "hu": {
+        "titre": "A megerősítési hurok alapjai",
+        "intro": "Az agy úgy épít szokást, hogy egy ismételt cselekvést egy azonnal érkező jutalomhoz köt. A dopamin az a jel, amely azt üzeni: ezt megérte megcsinálni, ezért az a viselkedés, amely folyamatosan kifizetődik, egyre gyakrabban ismétlődik.",
+        "suite": "Hogy a munka függőséget keltsen, bontsd a nagy feladatokat mikrocélokra, amelyeket percek alatt befejezhetsz. Mindegyik befejezés egy kis jutalomlöketet ad, és ez erősíti azt az utat, amely a következő elvégzéséhez vezet."
+      },
+      "tr": {
+        "titre": "Pekiştirme Döngüsünün Temelleri",
+        "intro": "Beyin, tekrarlanan bir eylemi hemen gelen bir ödülle bağlayarak alışkanlık kurar. Dopamin, bunun çabaya değdiğini söyleyen sinyaldir; bu yüzden karşılığını veren davranışlar giderek daha sık tekrarlanır.",
+        "suite": "İşi bağımlılık yapıcı hissettirmek için büyük görevleri dakikalar içinde bitirebileceğin mikro hedeflere böl. Biten her hedef sana küçük bir ödül verir ve bir sonrakini yapma yolunu güçlendirir."
+      },
+      "sk": {
+        "titre": "Základy posilňovacej slučky",
+        "intro": "Mozog si tvorí návyky tak, že spája opakovanú činnosť s odmenou, ktorá príde hneď. Dopamín je signál, že to stálo za to, takže správanie, ktoré sa stále oplatí, sa opakuje čoraz viac.",
+        "suite": "Aby ťa práca vťahovala, premeň veľké úlohy na mikrocieľe, ktoré zvládneš za pár minút. Každý dokončený ti dá malú dávku odmeny a posilní dráhu k tomu ďalšiemu."
       }
     },
     {
@@ -67,6 +202,51 @@
         "titre": "Harnessing Flow States",
         "intro": "Flow happens when a task is exactly as hard as ur current skill level. The prefrontal cortex stays locked on the work while the inner critic goes quiet, and effort starts to feel light.",
         "suite": "Clear away friction before u begin. Open only the files u need, put the phone out of reach and decide the first step in advance. With fewer competing inputs, the brain settles into the task much faster."
+      },
+      "pl": {
+        "titre": "Wykorzystaj stan przepływu",
+        "intro": "Przepływ pojawia się, gdy zadanie jest dokładnie tak trudne jak twoje obecne umiejętności. Kora przedczołowa pozostaje skupiona na pracy, wewnętrzny krytyk milknie, a wysiłek zaczyna wydawać się lekki.",
+        "suite": "Usuń tarcie, zanim zaczniesz. Otwórz tylko potrzebne pliki, odłóż telefon poza zasięg i z góry wybierz pierwszy krok. Gdy mniej bodźców ze sobą konkuruje, mózg znacznie szybciej wchodzi w zadanie."
+      },
+      "ro": {
+        "titre": "Folosirea stărilor de flow",
+        "intro": "Flow apare când o sarcină are exact nivelul tău actual de dificultate. Cortexul prefrontal rămâne fixat pe muncă, criticul interior tace, iar efortul începe să pară ușor.",
+        "suite": "Elimină fricțiunea înainte să începi. Deschide doar fișierele de care ai nevoie, ține telefonul departe și stabilește dinainte primul pas. Cu mai puține stimuli concurenți, creierul intră mult mai repede în sarcină."
+      },
+      "sv": {
+        "titre": "Utnyttja flow-tillstånd",
+        "intro": "Flow uppstår när en uppgift är precis så svår som din nuvarande förmåga. Prefrontala cortex förblir låst vid arbetet medan den inre kritikern tystnar, och ansträngningen börjar kännas lätt.",
+        "suite": "Rensa bort friktion innan du börjar. Öppna bara de filer du behöver, lägg telefonen utom räckhåll och bestäm första steget i förväg. Med färre konkurrerande intryck sätter sig hjärnan i uppgiften mycket snabbare."
+      },
+      "fr": {
+        "titre": "Exploiter les États de Flow",
+        "intro": "Le flow apparaît quand une tâche est exactement aussi difficile que ton niveau actuel. Le cortex préfrontal reste verrouillé sur le travail pendant que le critique intérieur se tait, et l'effort paraît léger.",
+        "suite": "Supprime les frictions avant de commencer. N'ouvre que les fichiers utiles, éloigne ton téléphone et décide d'abord de la première étape. Avec moins de sollicitations, le cerveau se cale bien plus vite sur la tâche."
+      },
+      "de": {
+        "titre": "Flow-Zustände nutzen",
+        "intro": "Flow entsteht, wenn eine Aufgabe genau so schwer ist wie dein aktuelles Können. Der präfrontale Kortex bleibt auf die Arbeit fixiert, der innere Kritiker verstummt, und Anstrengung fühlt sich leicht an.",
+        "suite": "Räum vor dem Start Reibung weg. Öffne nur die Dateien, die du brauchst, leg das Handy außer Reichweite und lege den ersten Schritt vorher fest. Mit weniger konkurrierenden Reizen kommt das Gehirn viel schneller in die Aufgabe."
+      },
+      "it": {
+        "titre": "Sfruttare gli Stati di Flow",
+        "intro": "Il flow nasce quando un compito è difficile esattamente quanto il tuo livello di abilità attuale. La corteccia prefrontale resta concentrata sul lavoro mentre il critico interiore si zittisce, e lo sforzo comincia a sembrare leggero.",
+        "suite": "Elimina l'attrito prima di cominciare. Apri solo i file che ti servono, tieni il telefono fuori portata e decidi in anticipo il primo passo. Con meno stimoli in competizione, il cervello si immerge nel compito molto più in fretta."
+      },
+      "hu": {
+        "titre": "A flow állapot kihasználása",
+        "intro": "A flow akkor jön létre, ha a feladat pontosan olyan nehéz, mint a jelenlegi tudásszinted. Az előhomloklebeny a munkára rögzül, a belső kritikus elcsendesedik, és az erőfeszítés könnyűnek kezd tűnni.",
+        "suite": "Kezdés előtt takarítsd el a súrlódást. Csak a szükséges fájlokat nyisd meg, tedd a telefont karnyújtáson kívülre, és előre döntsd el az első lépést. Minél kevesebb a versengő inger, annál gyorsabban áll rá az agy a feladatra."
+      },
+      "tr": {
+        "titre": "Akış Hallerinden Yararlanmak",
+        "intro": "Akış, bir görev tam olarak şu anki beceri seviyen kadar zor olduğunda ortaya çıkar. Prefrontal korteks işe kilitli kalır, içindeki eleştirmen susar ve çaba hafif hissettirmeye başlar.",
+        "suite": "Başlamadan önce sürtünmeyi ortadan kaldır. Yalnızca ihtiyacın olan dosyaları aç, telefonu elinin ulaşamayacağı yere koy ve ilk adımı önceden belirle. Rekabet eden uyaran azalınca beyin göreve çok daha hızlı yerleşir."
+      },
+      "sk": {
+        "titre": "Ako využiť stavy flow",
+        "intro": "Flow vzniká, keď je úloha presne taká ťažká, aká je tvoja súčasná úroveň zručností. Prefrontálna kôra zostane zameraná na prácu, vnútorný kritik stíchne a námaha sa začne zdať ľahká.",
+        "suite": "Odstráň prekážky ešte pred začiatkom. Otvor len súbory, ktoré potrebuješ, daj telefón mimo dosahu a vopred sa rozhodni pre prvý krok. S menej rušivými podnetmi sa mozog do úlohy ponorí oveľa rýchlejšie."
       }
     },
     {
@@ -75,6 +255,51 @@
         "titre": "A Lesson a Day",
         "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. History, philosophy, science, geopolitics, literature, economics.",
         "suite": "10 minutes a day, and it is the easiest habit I have ever kept."
+      },
+      "pl": {
+        "titre": "Lekcja na dzień",
+        "intro": "Sophia daje mi jedną lekcję dziennie, napisaną przez prawdziwych profesorów, z małym quizem na koniec. Historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "Dziesięć minut dziennie i to najłatwiejszy nawyk, jaki kiedykolwiek utrzymałam."
+      },
+      "ro": {
+        "titre": "O lecție pe zi",
+        "intro": "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic test la final. Istorie, filosofie, știință, geopolitică, literatură, economie.",
+        "suite": "10 minute pe zi, și este cel mai ușor obicei pe care l-am ținut vreodată."
+      },
+      "sv": {
+        "titre": "En lektion om dagen",
+        "intro": "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. Historia, filosofi, vetenskap, geopolitik, litteratur och ekonomi.",
+        "suite": "Tio minuter om dagen, och det är den enklaste vana jag någonsin hållit."
+      },
+      "fr": {
+        "titre": "Une Leçon par Jour",
+        "intro": "Sophia me donne une leçon par jour, écrite par de vrais professeurs, avec un petit quiz ensuite. Histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "10 minutes par jour, et c'est l'habitude la plus facile que j'aie jamais tenue."
+      },
+      "de": {
+        "titre": "Eine Lektion am Tag",
+        "intro": "Sophia gibt mir jeden Tag eine Lektion, geschrieben von echten Professoren, mit einem kleinen Quiz danach. Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "10 Minuten am Tag, und es ist die leichteste Gewohnheit, die ich je durchgehalten habe."
+      },
+      "it": {
+        "titre": "Una Lezione al Giorno",
+        "intro": "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. Storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "10 minuti al giorno, ed è l'abitudine più facile che io abbia mai mantenuto."
+      },
+      "hu": {
+        "titre": "Egy lecke naponta",
+        "intro": "A Sophia naponta egy leckét ad nekem, igazi professzorok írják, utána egy kis kvíz jön. Történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+        "suite": "Napi 10 perc, és ez a legkönnyebben tartható szokásom, amit valaha is kialakítottam."
+      },
+      "tr": {
+        "titre": "Günde Bir Ders",
+        "intro": "Sophia bana günde bir ders veriyor, gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Günde 10 dakika, şimdiye kadar sürdürebildiğim en kolay alışkanlık."
+      },
+      "sk": {
+        "titre": "Jedna lekcia denne",
+        "intro": "Sophia mi dáva jednu lekciu denne, ktorú napísali skutoční profesori, a po nej malý kvíz. Dejiny, filozofia, veda, geopolitika, literatúra, ekonómia.",
+        "suite": "10 minút denne a je to najľahší návyk, ktorý sa mi kedy podarilo udržať."
       }
     },
     {
@@ -88,6 +313,51 @@
         "titre": "Sustainable Habit Building",
         "intro": "Consistent output depends on managing a limited supply of mental energy across the day. Planned rest stops exhaustion before it builds up and gives the neural circuits time to recover fully.",
         "suite": "Measure the day by clear results, not by hours at the desk. Seeing a concrete result confirms progress and keeps the drive to repeat the task alive."
+      },
+      "pl": {
+        "titre": "Trwałe budowanie nawyków",
+        "intro": "Stała wydajność zależy od gospodarowania ograniczonym zapasem energii umysłowej w ciągu dnia. Zaplanowany odpoczynek zatrzymuje wyczerpanie, zanim narośnie, i daje obwodom nerwowym czas na pełną regenerację.",
+        "suite": "Mierz dzień konkretnymi wynikami, a nie godzinami przy biurku. Zobaczenie namacalnego efektu potwierdza postęp i podtrzymuje chęć, by wrócić do zadania."
+      },
+      "ro": {
+        "titre": "Construirea unui obicei durabil",
+        "intro": "Un randament constant depinde de felul în care îți gestionezi rezerva limitată de energie mentală pe parcursul zilei. Odihna planificată oprește epuizarea înainte să se adune și lasă circuitele neuronale să se refacă complet.",
+        "suite": "Măsoară ziua după rezultate clare, nu după orele petrecute la birou. Un rezultat concret confirmă progresul și păstrează vie dorința de a relua sarcina."
+      },
+      "sv": {
+        "titre": "Hållbart vanebyggande",
+        "intro": "Jämn produktion beror på hur man hushållar med en begränsad tillgång på mental energi under dagen. Planerad vila stoppar utmattning innan den byggs upp och ger de neurala kretsarna tid att återhämta sig helt.",
+        "suite": "Mät dagen i tydliga resultat, inte i timmar vid skrivbordet. Ett konkret resultat bekräftar framsteg och håller drivkraften att göra om uppgiften vid liv."
+      },
+      "fr": {
+        "titre": "Bâtir des Habitudes Durables",
+        "intro": "Produire régulièrement suppose de gérer une réserve limitée d'énergie mentale sur la journée. Un repos planifié évite l'épuisement avant qu'il s'installe et laisse aux circuits neuronaux le temps de récupérer.",
+        "suite": "Mesure ta journée en résultats clairs, pas en heures passées au bureau. Voir un résultat concret confirme les progrès et entretient l'envie de recommencer."
+      },
+      "de": {
+        "titre": "Nachhaltige Gewohnheiten aufbauen",
+        "intro": "Gleichmäßige Leistung hängt davon ab, den begrenzten Vorrat an mentaler Energie über den Tag einzuteilen. Geplante Erholung stoppt die Erschöpfung, bevor sie sich aufbaut, und gibt den neuronalen Schaltkreisen Zeit, sich vollständig zu regenerieren.",
+        "suite": "Miss den Tag an klaren Ergebnissen, nicht an Stunden am Schreibtisch. Ein konkretes Ergebnis bestätigt den Fortschritt und hält den Antrieb am Leben, die Aufgabe zu wiederholen."
+      },
+      "it": {
+        "titre": "Costruire Abitudini Sostenibili",
+        "intro": "Un rendimento costante dipende dalla gestione di una scorta limitata di energia mentale nell'arco della giornata. Il riposo pianificato ferma l'esaurimento prima che si accumuli e dà ai circuiti neurali il tempo di recuperare del tutto.",
+        "suite": "Misura la giornata in risultati chiari, non in ore passate alla scrivania. Vedere un risultato concreto conferma i progressi e tiene viva la voglia di ripetere il compito."
+      },
+      "hu": {
+        "titre": "Fenntartható szokásépítés",
+        "intro": "Az egyenletes teljesítmény azon múlik, hogyan osztod be a napra a korlátozott szellemi energiát. A betervezett pihenés megállítja a kimerülést, mielőtt felgyűlne, és időt ad az idegi áramköröknek a teljes regenerálódásra.",
+        "suite": "A napot egyértelmű eredményekkel mérd, ne az asztalnál töltött órákkal. A kézzelfogható eredmény megerősíti a haladást, és életben tartja a vágyat, hogy újra megcsináld."
+      },
+      "tr": {
+        "titre": "Sürdürülebilir Alışkanlık Oluşturma",
+        "intro": "Tutarlı üretim, gün boyunca sınırlı olan zihinsel enerjiyi yönetmeye bağlıdır. Planlı dinlenme tükenmişliği oluşmadan durdurur ve sinir devrelerine tam toparlanma zamanı verir.",
+        "suite": "Günü masa başında geçen saatlerle değil, net sonuçlarla ölç. Somut bir sonucu görmek ilerlemeyi doğrular ve görevi tekrarlama isteğini canlı tutar."
+      },
+      "sk": {
+        "titre": "Budovanie udržateľných návykov",
+        "intro": "Stály výkon závisí od hospodárenia s obmedzenou zásobou duševnej energie počas dňa. Plánovaný oddych zastaví vyčerpanie skôr, než sa nahromadí, a dá nervovým okruhom čas na úplné zotavenie.",
+        "suite": "Deň meraj jasnými výsledkami, nie hodinami za stolom. Konkrétny výsledok potvrdí pokrok a udrží chuť úlohu opakovať."
       }
     },
     {
@@ -101,6 +371,51 @@
         "titre": "Visible Progress",
         "intro": "The brain responds to evidence that it is moving forward. A checklist, a streak counter or a pile of finished pages turns invisible effort into something it can see and want more of.",
         "suite": "Track one number a day: pages written, problems solved, minutes of focus. Look at it before u stop. A rising line is a reward in itself and makes tomorrow's start easier."
+      },
+      "pl": {
+        "titre": "Widoczny postęp",
+        "intro": "Mózg reaguje na dowody, że idzie naprzód. Lista zadań, licznik serii czy stos skończonych stron zamieniają niewidoczny wysiłek w coś, co może zobaczyć i czego zechce więcej.",
+        "suite": "Śledź jedną liczbę dziennie: napisane strony, rozwiązane zadania, minuty skupienia. Spójrz na nią, zanim skończysz. Rosnąca linia sama jest nagrodą i ułatwia jutrzejszy start."
+      },
+      "ro": {
+        "titre": "Progresul vizibil",
+        "intro": "Creierul reacționează la dovezile că înaintează. O listă de verificat, un contor de zile la rând sau o grămadă de pagini terminate fac din efortul invizibil ceva ce poate vedea și își dorește tot mai mult.",
+        "suite": "Urmărește un singur număr pe zi: pagini scrise, probleme rezolvate, minute de concentrare. Uită-te la el înainte să te oprești. O linie care urcă e o recompensă în sine și îți ușurează startul de mâine."
+      },
+      "sv": {
+        "titre": "Synliga framsteg",
+        "intro": "Hjärnan reagerar på bevis för att den går framåt. En checklista, en streakräknare eller en hög med färdiga sidor gör osynlig ansträngning till något den kan se och vilja ha mer av.",
+        "suite": "Följ ett tal per dag: skrivna sidor, lösta problem, minuter av fokus. Titta på det innan du slutar. En stigande kurva är en belöning i sig och gör morgondagens start lättare."
+      },
+      "fr": {
+        "titre": "Des Progrès Visibles",
+        "intro": "Le cerveau réagit aux preuves qu'il avance. Une checklist, un compteur de jours d'affilée ou une pile de pages terminées transforment un effort invisible en quelque chose qu'il voit et dont il veut plus.",
+        "suite": "Suis un seul chiffre par jour : pages écrites, problèmes résolus, minutes de concentration. Regarde-le avant d'arrêter. Une courbe qui monte est déjà une récompense et facilite le début de demain."
+      },
+      "de": {
+        "titre": "Sichtbarer Fortschritt",
+        "intro": "Das Gehirn reagiert auf Belege dafür, dass es vorankommt. Eine Checkliste, ein Streak-Zähler oder ein Stapel fertiger Seiten macht unsichtbare Anstrengung zu etwas Sichtbarem, von dem es mehr will.",
+        "suite": "Verfolge eine Zahl pro Tag: geschriebene Seiten, gelöste Aufgaben, Fokusminuten. Sieh sie dir an, bevor du aufhörst. Eine steigende Linie ist selbst eine Belohnung und erleichtert den Start morgen."
+      },
+      "it": {
+        "titre": "Progressi Visibili",
+        "intro": "Il cervello reagisce alle prove di andare avanti. Una checklist, un contatore di giorni consecutivi o una pila di pagine finite trasformano lo sforzo invisibile in qualcosa che può vedere e desiderare di più.",
+        "suite": "Segna un numero al giorno: pagine scritte, problemi risolti, minuti di concentrazione. Guardalo prima di fermarti. Una linea che sale è già una ricompensa e rende più facile iniziare domani."
+      },
+      "hu": {
+        "titre": "Látható haladás",
+        "intro": "Az agy arra reagál, ha látja, hogy halad előre. Egy ellenőrzőlista, egy sorozatszámláló vagy egy halom kész oldal a láthatatlan erőfeszítést olyasmivé alakítja, amit az agy lát, és amiből többet akar.",
+        "suite": "Kövess naponta egyetlen számot: megírt oldalakat, megoldott feladatokat, fókuszperceket. Nézd meg, mielőtt abbahagyod. Az emelkedő vonal önmagában jutalom, és könnyebbé teszi a holnapi kezdést."
+      },
+      "tr": {
+        "titre": "Görünür İlerleme",
+        "intro": "Beyin, ilerlediğine dair kanıta tepki verir. Bir kontrol listesi, seri sayacı ya da biten sayfalardan oluşan bir yığın, görünmeyen emeği beynin görebileceği ve daha fazlasını isteyeceği bir şeye dönüştürür.",
+        "suite": "Her gün tek bir sayıyı takip et: yazılan sayfa, çözülen problem, odaklanılan dakika. Bırakmadan önce ona bak. Yükselen çizgi başlı başına bir ödüldür ve yarının başlangıcını kolaylaştırır."
+      },
+      "sk": {
+        "titre": "Viditeľný pokrok",
+        "intro": "Mozog reaguje na dôkaz, že sa posúva dopredu. Zoznam úloh, počítadlo série alebo kopa dokončených strán premení neviditeľnú námahu na niečo, čo vidí a chce viac.",
+        "suite": "Sleduj denne jedno číslo: napísané strany, vyriešené úlohy, minúty sústredenia. Pozri naň skôr, než skončíš. Stúpajúca čiara je odmena sama osebe a uľahčí zajtrajší začiatok."
       }
     },
     {
@@ -114,6 +429,51 @@
         "titre": "Identity and Habit",
         "intro": "Habits last longest when they match the person u believe u are. Each time u follow through, u cast a vote for the idea that u are someone who gets things done.",
         "suite": "Start by acting, not by wishing. Show up for five minutes on a day u don't feel like it. That small proof does more for ur drive than any pep talk, and the next day it gets easier."
+      },
+      "pl": {
+        "titre": "Tożsamość i nawyk",
+        "intro": "Nawyki trwają najdłużej, gdy pasują do osoby, którą uważasz, że jesteś. Za każdym razem, gdy dotrzymasz słowa, oddajesz głos na to, że jesteś kimś, kto doprowadza sprawy do końca.",
+        "suite": "Zacznij od działania, nie od życzeń. Pojaw się na pięć minut w dzień, gdy ci się nie chce. Ten drobny dowód zrobi dla twojej motywacji więcej niż każda mowa i następnego dnia pójdzie łatwiej."
+      },
+      "ro": {
+        "titre": "Identitatea și obiceiul",
+        "intro": "Obiceiurile durează cel mai mult când se potrivesc cu persoana care crezi că ești. De fiecare dată când duci ceva până la capăt, votezi pentru ideea că ești cineva care își face treaba.",
+        "suite": "Începe prin a acționa, nu prin a-ți dori. Apari cinci minute într-o zi în care nu ai chef. Această mică dovadă face mai mult pentru motivația ta decât orice discurs, iar a doua zi devine mai ușor."
+      },
+      "sv": {
+        "titre": "Identitet och vana",
+        "intro": "Vanor håller längst när de matchar den person du tror att du är. Varje gång du fullföljer lägger du en röst på idén att du är någon som får saker gjorda.",
+        "suite": "Börja med att handla, inte med att önska. Dyk upp i fem minuter en dag då du inte har lust. Det lilla beviset gör mer för din drivkraft än något peppsnack, och dagen efter blir det lättare."
+      },
+      "fr": {
+        "titre": "Identité et Habitude",
+        "intro": "Les habitudes durent le plus longtemps quand elles correspondent à la personne que tu crois être. Chaque fois que tu vas au bout, tu votes pour l'idée que tu es quelqu'un qui mène les choses à terme.",
+        "suite": "Commence par agir, pas par souhaiter. Présente-toi cinq minutes un jour où tu n'en as pas envie. Cette petite preuve fait plus pour ta motivation que n'importe quel discours, et le lendemain, c'est plus facile."
+      },
+      "de": {
+        "titre": "Identität und Gewohnheit",
+        "intro": "Gewohnheiten halten am längsten, wenn sie zu der Person passen, für die du dich hältst. Jedes Mal, wenn du durchziehst, stimmst du für die Idee, dass du jemand bist, der Dinge erledigt.",
+        "suite": "Fang mit Handeln an, nicht mit Wünschen. Erscheine fünf Minuten lang an einem Tag, an dem du keine Lust hast. Dieser kleine Beweis bewirkt für deinen Antrieb mehr als jede Motivationsrede, und am nächsten Tag fällt es leichter."
+      },
+      "it": {
+        "titre": "Identità e Abitudine",
+        "intro": "Le abitudini durano di più quando corrispondono alla persona che credi di essere. Ogni volta che porti a termine qualcosa, voti per l'idea che sei una persona che porta a termine le cose.",
+        "suite": "Comincia agendo, non desiderando. Presentati per cinque minuti in un giorno in cui non ne hai voglia. Quella piccola prova fa più per la tua motivazione di qualsiasi discorso di incoraggiamento, e il giorno dopo diventa più facile."
+      },
+      "hu": {
+        "titre": "Identitás és szokás",
+        "intro": "A szokások akkor tartanak a legtovább, ha illenek ahhoz az emberhez, akinek hiszed magad. Minden alkalommal, amikor végigviszed, szavazatot adsz arra az elképzelésre, hogy te olyan vagy, aki elintézi a dolgokat.",
+        "suite": "Cselekvéssel kezdj, ne kívánsággal. Jelenj meg öt percre olyan napon is, amikor semmi kedved. Ez a kis bizonyíték többet tesz a lendületedért bármilyen buzdításnál, és másnap már könnyebb."
+      },
+      "tr": {
+        "titre": "Kimlik ve Alışkanlık",
+        "intro": "Alışkanlıklar, kendin olduğuna inandığın kişiyle örtüştüğünde en uzun sürer. Her sözünü tuttuğunda, işleri bitiren biri olduğun fikrine bir oy vermiş olursun.",
+        "suite": "İstemekle değil, harekete geçmekle başla. Canın istemediği bir günde beş dakikalığına masaya otur. Bu küçük kanıt, her motivasyon konuşmasından daha çok işe yarar ve ertesi gün kolaylaşır."
+      },
+      "sk": {
+        "titre": "Identita a návyk",
+        "intro": "Návyky vydržia najdlhšie, keď sedia k človeku, akým veríš, že si. Zakaždým, keď to dotiahneš, dáš hlas predstave, že si ten, kto veci dokončí.",
+        "suite": "Začni konaním, nie želaním. Príď na päť minút aj v deň, keď sa ti nechce. Tento malý dôkaz urobí pre tvoju motiváciu viac než akýkoľvek povzbudzujúci prejav a nasledujúci deň je to ľahšie."
       }
     }
   ]

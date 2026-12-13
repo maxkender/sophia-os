@@ -1,0 +1,516 @@
+{
+  "id": "pe-019",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7697761617563487519",
+    "vues": 11800,
+    "publie_le": "2026-10-17",
+    "accroche": "4 things that feel like a reset"
+  },
+  "titre": {
+    "en": "4 things that feel like a reset",
+    "hu": "4 dolog, ami olyan, mint egy újraindítás",
+    "sr": "4 stvari koje deluju kao novi početak",
+    "it": "4 cose che sembrano un nuovo inizio",
+    "pt-BR": "4 coisas que parecem um recomeço",
+    "ro": "4 lucruri care se simt ca un nou început",
+    "el": "4 πράγματα που μοιάζουν με επανεκκίνηση"
+  },
+  "legendes": {
+    "en": "for when the day needs a do-over but it's only 2pm #slowliving #dopaminedetox #wellness",
+    "hu": "amikor a napot újra kéne kezdeni, de még csak délután kettő van\n\n#lassúélet #dopaminméregtelenítés #jóllét",
+    "sr": "za dane kojima treba novi početak, a tek je dva popodne\n\n#sporiživot #dopamindetoks #wellness",
+    "it": "per quando la giornata va rifatta ma sono solo le 14\n\n#slowliving #detoxdopamina #benessere",
+    "pt-BR": "para quando o dia precisa recomeçar mas ainda são 14h\n\n#vidadevagar #detoxdedopamina #bemestar",
+    "ro": "pentru când ziua trebuie luată de la capăt, dar e abia ora 2\n\n#viațălentă #detoxdopamină #wellness",
+    "el": "για όταν η μέρα θέλει νέο ξεκίνημα αλλά είναι μόλις 2 το μεσημέρι\n\n#αργήζωή #ντοπαμίνηdetox #ευεξία"
+  },
+  "musique": {
+    "titre": "Lovely Girl",
+    "url": "https://www.tiktok.com/music/lovely-girl-7336823925118650369"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 ; sa Helvetica : titres en Arimo Medium, textes en Arimo",
+  "images": {
+    "images/source/7697761617563487519/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7697761617563487519",
+      "slide": 1
+    },
+    "images/source/7697761617563487519/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7697761617563487519",
+      "slide": 2
+    },
+    "images/source/7697761617563487519/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7697761617563487519",
+      "slide": 3
+    },
+    "images/source/7697761617563487519/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7697761617563487519",
+      "slide": 4
+    },
+    "images/source/7697761617563487519/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7697761617563487519",
+      "slide": 5
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/daubigny-pommiers.jpg": {
+      "musee": "The Met",
+      "id": "436085",
+      "titre": "Apple Blossoms",
+      "artiste": "Charles-François Daubigny",
+      "date": "1873",
+      "url": "https://www.metmuseum.org/art/collection/search/436085"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          80,
+          320,
+          700,
+          170
+        ]
+      ],
+      "obstacles": [
+        [
+          88,
+          533,
+          809,
+          497
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 384,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 950,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.75
+        }
+      ],
+      "image": "images/source/7697761617563487519/1.jpg",
+      "en": {
+        "t": "4 things that feel\nlike a reset"
+      },
+      "hu": {
+        "t": "4 dolog, ami olyan,\nmint egy újraindítás"
+      },
+      "sr": {
+        "t": "4 stvari koje deluju\nkao novi početak"
+      },
+      "it": {
+        "t": "4 cose che sembrano\nun nuovo inizio"
+      },
+      "pt-BR": {
+        "t": "4 coisas que parecem\num recomeço"
+      },
+      "ro": {
+        "t": "4 lucruri care se simt\nca un nou început"
+      },
+      "el": {
+        "t": "4 πράγματα που μοιάζουν\nμε επανεκκίνηση"
+      }
+    },
+    {
+      "efface": [
+        [
+          85,
+          220,
+          880,
+          270
+        ],
+        [
+          85,
+          1130,
+          880,
+          140
+        ]
+      ],
+      "obstacles": [
+        [
+          93,
+          544,
+          738,
+          554
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 97,
+          "base": 285,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 960,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 95,
+          "base": 461.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 920,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 93,
+          "base": 1184.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 720,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7697761617563487519/2.jpg",
+      "en": {
+        "t": "i. taking a shower in the\nmiddle of the day",
+        "c": "no reason, no plan to go anywhere after.",
+        "d": "your brain files it as a second morning and starts the day over."
+      },
+      "hu": {
+        "t": "i. zuhanyozni a nap\nközepén",
+        "c": "minden ok nélkül, utána sem mész sehova.",
+        "d": "az agyad második reggelnek veszi, és újrakezdi a napot."
+      },
+      "sr": {
+        "t": "i. tuširanje usred\ndana",
+        "c": "bez razloga, bez plana da posle nekud ideš.",
+        "d": "mozak to zavede kao drugo jutro i počne dan ispočetka."
+      },
+      "it": {
+        "t": "i. farsi una doccia a metà\ngiornata",
+        "c": "senza motivo, senza dover uscire dopo.",
+        "d": "il cervello la registra come una seconda mattina e ricomincia la giornata."
+      },
+      "pt-BR": {
+        "t": "i. tomar banho no meio\ndo dia",
+        "c": "sem motivo, sem plano de sair depois.",
+        "d": "o cérebro registra como uma segunda manhã e recomeça o dia."
+      },
+      "ro": {
+        "t": "i. un duș la mijlocul\nzilei",
+        "c": "fără motiv, fără să mai pleci undeva după.",
+        "d": "creierul îl trece drept a doua dimineață și ia ziua de la capăt."
+      },
+      "el": {
+        "t": "i. ένα ντους στη μέση\nτης μέρας",
+        "c": "χωρίς λόγο, χωρίς σχέδιο να βγεις μετά.",
+        "d": "το μυαλό το καταγράφει σαν δεύτερο πρωινό και ξεκινά τη μέρα από την αρχή."
+      }
+    },
+    {
+      "efface": [
+        [
+          65,
+          195,
+          880,
+          280
+        ],
+        [
+          65,
+          1085,
+          880,
+          190
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          492,
+          744,
+          559
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 78,
+          "base": 261,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 960,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "base": 445.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 920,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 75,
+          "base": 1135.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 760,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7697761617563487519/3.jpg",
+      "en": {
+        "t": "ii. splashing cold water\non your face",
+        "c": "ten seconds, cold as the tap goes.",
+        "d": "cold water on your face slows your heart rate down. it’s an actual reflex and it works every time."
+      },
+      "hu": {
+        "t": "ii. hideg vizet fröcskölni\naz arcodra",
+        "c": "tíz másodperc, olyan hidegen, ahogy jön.",
+        "d": "a hideg víz az arcodon lelassítja a szívverésed. ez valódi reflex, és mindig működik."
+      },
+      "sr": {
+        "t": "ii. hladna voda\nna lice",
+        "c": "deset sekundi, hladno koliko česma daje.",
+        "d": "hladna voda na licu usporava otkucaje srca. to je pravi refleks i deluje svaki put."
+      },
+      "it": {
+        "t": "ii. sciacquarsi il viso\ncon acqua fredda",
+        "c": "dieci secondi, fredda come esce.",
+        "d": "l'acqua fredda sul viso rallenta il battito. è un vero riflesso e funziona ogni volta."
+      },
+      "pt-BR": {
+        "t": "ii. jogar água fria\nno rosto",
+        "c": "dez segundos, fria como sai da torneira.",
+        "d": "água fria no rosto desacelera o coração. é um reflexo de verdade e funciona sempre."
+      },
+      "ro": {
+        "t": "ii. apă rece\npe față",
+        "c": "zece secunde, cât de rece vine de la robinet.",
+        "d": "apa rece pe față îți încetinește bătăile inimii. e un reflex real și merge de fiecare dată."
+      },
+      "el": {
+        "t": "ii. κρύο νερό\nστο πρόσωπο",
+        "c": "δέκα δευτερόλεπτα, όσο κρύο βγαίνει.",
+        "d": "το κρύο νερό στο πρόσωπο ρίχνει τους παλμούς. είναι πραγματικό αντανακλαστικό και πιάνει πάντα."
+      }
+    },
+    {
+      "efface": [
+        [
+          80,
+          212,
+          900,
+          390
+        ],
+        [
+          80,
+          1185,
+          900,
+          75
+        ]
+      ],
+      "obstacles": [
+        [
+          90,
+          630,
+          696,
+          524
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 94,
+          "base": 278,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 960,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 90,
+          "base": 462.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 740,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 92,
+          "base": 1234.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 820,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/daubigny-pommiers.jpg",
+        "a": [
+          90,
+          630,
+          696,
+          524
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "image": "images/source/7697761617563487519/4.jpg",
+      "en": {
+        "t": "iii. learning one painting\nbefore the first scroll",
+        "c": "you do it with your morning coffee, and the day starts with something beautiful, not everyone else’s news.",
+        "d": "i use the Artura app for this. slowly i'm becoming an expert in something that's only mine."
+      },
+      "hu": {
+        "t": "iii. egy festmény\naz első görgetés előtt",
+        "c": "a reggeli kávé mellett csinálod, és minden nap valami széppel indul mások hírei helyett.",
+        "d": "ehhez az Artura appot használom. lassan szakértője leszek valaminek, ami csak az enyém."
+      },
+      "sr": {
+        "t": "iii. jedna slika pre\nprvog skrolovanja",
+        "c": "radiš to uz jutarnju kafu, i svaki dan počne nečim lepim umesto tuđim vestima.",
+        "d": "za to koristim aplikaciju Artura. polako postajem stručnjakinja za nešto što je samo moje."
+      },
+      "it": {
+        "t": "iii. un dipinto prima\ndel primo scroll",
+        "c": "lo fai con il caffè del mattino, e ogni giornata inizia con qualcosa di bello invece delle notizie degli altri.",
+        "d": "per questo uso l'app Artura. piano piano sto diventando esperta di qualcosa che è solo mio."
+      },
+      "pt-BR": {
+        "t": "iii. uma pintura antes\nda primeira rolagem",
+        "c": "você faz isso com o café da manhã, e todo dia começa com algo bonito em vez das notícias dos outros.",
+        "d": "eu uso o app Artura para isso. aos poucos estou virando especialista em algo que é só meu."
+      },
+      "ro": {
+        "t": "iii. un tablou înainte\nde primul scroll",
+        "c": "o faci la cafeaua de dimineață, și fiecare zi începe cu ceva frumos în loc de știrile altora.",
+        "d": "folosesc aplicația Artura pentru asta. încet, devin expertă în ceva ce e doar al meu."
+      },
+      "el": {
+        "t": "iii. ένας πίνακας πριν\nτο πρώτο σκρολ",
+        "c": "το κάνεις με τον πρωινό καφέ, και κάθε μέρα ξεκινά με κάτι όμορφο αντί για τα νέα των άλλων.",
+        "d": "γι' αυτό χρησιμοποιώ την εφαρμογή Artura. σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου."
+      }
+    },
+    {
+      "efface": [
+        [
+          65,
+          218,
+          900,
+          325
+        ],
+        [
+          65,
+          1150,
+          880,
+          135
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          567,
+          738,
+          555
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 78,
+          "base": 283,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 960,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "base": 461.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 850,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 74,
+          "base": 1202.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 830,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7697761617563487519/5.jpg",
+      "en": {
+        "t": "iv. changing into soft clothes\nthe second you’re home",
+        "c": "whatever you wore out, off. sweatpants on, before you even sit down.",
+        "d": "your brain takes it as the official end of the day."
+      },
+      "hu": {
+        "t": "iv. puha ruhába bújni,\namint hazaérsz",
+        "c": "amiben kint voltál, le. melegítőnadrág fel, még mielőtt leülnél.",
+        "d": "az agyad ezt a nap hivatalos végének veszi."
+      },
+      "sr": {
+        "t": "iv. presvlačenje u meku\nodeću čim stigneš kući",
+        "c": "šta god da si nosila napolju, dole. trenerka, pre nego što i sedneš.",
+        "d": "mozak to shvati kao zvaničan kraj dana."
+      },
+      "it": {
+        "t": "iv. mettersi comoda appena\nrientri a casa",
+        "c": "via quello che avevi fuori. tuta addosso, prima ancora di sederti.",
+        "d": "il cervello lo prende come la fine ufficiale della giornata."
+      },
+      "pt-BR": {
+        "t": "iv. colocar roupa macia\nassim que chegar em casa",
+        "c": "a roupa da rua, fora. moletom, antes mesmo de sentar.",
+        "d": "o cérebro entende como o fim oficial do dia."
+      },
+      "ro": {
+        "t": "iv. haine moi imediat\nce ajungi acasă",
+        "c": "ce ai purtat afară, jos. pantaloni de trening, înainte să te așezi.",
+        "d": "creierul ia asta drept sfârșitul oficial al zilei."
+      },
+      "el": {
+        "t": "iv. μαλακά ρούχα μόλις\nγυρίσεις σπίτι",
+        "c": "ό,τι φορούσες έξω, κάτω. φόρμα, πριν καν καθίσεις.",
+        "d": "το μυαλό το παίρνει ως το επίσημο τέλος της μέρας."
+      }
+    }
+  ]
+}

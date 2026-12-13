@@ -1,0 +1,113 @@
+{
+ "id": "tg-096",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4480ad9f-43e0-402e-8242-98642b9da2df",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-064 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-096). Slide Calyra (repas 26b70a1f, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-paysage). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 niche hobbies that make you instantly likeable"
+ },
+ "legendes": {
+  "en": "#hobbies #likeable #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-096.jpg": "26b70a1f-0f53-4a41-94f0-089bdd21cbc1",
+  "images/banque/a-paysage.jpg": "e5e6aaf2-d8a1-47e7-9931-8986eab4167c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-096.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies that make\nyou instantly likeable",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jeu-societe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "board game nights",
+    "accroche": "everyone has a _role_, _no one_ stands out",
+    "colonne": [
+     "a game gives everyone something to do and something to say, so it's easy to join in"
+    ],
+    "chute": "look for a weekly night at a local café"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-096.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cooking for friends",
+    "accroche": "a _dinner_ people _remember_",
+    "colonne": [
+     "cooking for people shows you care, and a shared plate gives everyone a reason to talk",
+     "i look at the nutrients in what i make with the calyra app, just out of curiosity"
+    ],
+    "chute": "a big plate of pancakes with strawberries"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tricot.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a knitting circle",
+    "accroche": "hands busy, _talk_ flowing",
+    "colonne": [
+     "a knitting circle gives you something to do while you chat, and the pace is slow and kind"
+    ],
+    "chute": "bring one ball of wool, borrow the rest"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-paysage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a museum buddy",
+    "accroche": "a _gallery_ with a _friend_",
+    "colonne": [
+     "wandering a museum with someone and swapping opinions is an easy way to get to know them",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "pick one painting each, explain why"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a community garden",
+    "accroche": "plants make _easy_ small talk",
+    "colonne": [
+     "there's always something to ask about when you're both looking at the same tomatoes"
+    ],
+    "chute": "most cities have one with volunteer mornings"
+   }
+  }
+ ]
+}

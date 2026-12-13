@@ -1,0 +1,113 @@
+{
+ "id": "tg-095",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d011e91b-8954-4ec6-9246-a23e9dabab33",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-052 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-095). Slide Calyra (repas 33e8d31b, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-port). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 sports that adhd brains actually stay hooked on"
+ },
+ "legendes": {
+  "en": "#adhd #sports #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-095.jpg": "33e8d31b-10b1-45f0-8f05-98df37191f7e",
+  "images/banque/a-port.jpg": "095ccf2f-34fd-492c-a2f8-8949cb06833b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-095.jpg",
+   "en": {
+    "titre": "10/10 sports that adhd brains\nactually stay hooked on",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/aviron.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "rowing",
+    "accroche": "a _rhythm_ you can _count_",
+    "colonne": [
+     "every stroke has the same steps, so your mind stays on the beat and not on everything else"
+    ],
+    "chute": "try an indoor session at a local club"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-095.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real dinner after training",
+    "accroche": "a _proper_ plate after you _move_",
+    "colonne": [
+     "having a real meal ready after sport helps you recover without a long wait",
+     "i check my dinner with the calyra app so i know if it was enough"
+    ],
+    "chute": "beef, broccoli and rice"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/skate.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "skateboarding",
+    "accroche": "one _trick_ at a _time_",
+    "colonne": [
+     "every landed trick is instant feedback, and falling just means trying again"
+    ],
+    "chute": "a flat car park is all you need"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-port.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a rest day at the museum",
+    "accroche": "your _rest day_ has a _gallery_",
+    "colonne": [
+     "walking slowly through a gallery on a rest day gives tired legs and a busy mind a break",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one room, one hour"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/paddle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "paddleboarding",
+    "accroche": "balance that keeps you _present_",
+    "colonne": [
+     "staying upright on moving water takes all your attention, so there's nothing left for worries"
+    ],
+    "chute": "rent a board for an hour first"
+   }
+  }
+ ]
+}

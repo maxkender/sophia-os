@@ -1,0 +1,113 @@
+{
+ "id": "tg-092",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c60d2f7b-d380-421a-ad04-bc2d40fb4773",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-049 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-092). Slide Calyra (repas 4f73bb33, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-lac-fleurs). Les autres : images existantes.",
+ "titre": {
+  "en": "5 gentle tweaks that help an adhd brain concentrate"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-092.jpg": "4f73bb33-adb0-4a41-bba6-b188b455202f",
+  "images/banque/a-lac-fleurs.jpg": "2cd5b7fe-fd5c-4941-928c-142d4fc38626"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-092.jpg",
+   "en": {
+    "titre": "5 gentle tweaks that help\nan adhd brain concentrate",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/plante-bureau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a plant on the desk",
+    "accroche": "something _green_ to rest your _eyes_ on",
+    "colonne": [
+     "looking at a living plant for a few seconds between thoughts gives your eyes a break without opening a feed"
+    ],
+    "chute": "water it when you take a break"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-092.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "breakfast first",
+    "accroche": "a _filled_ stomach, a _quieter_ mind",
+    "colonne": [
+     "when you've eaten, your brain isn't busy asking for food, so focus gets easier",
+     "i look at what's on my plate with the calyra app, to check there's something solid in it"
+    ],
+    "chute": "oat pancakes and fruit before you start"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fiche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "break it into tiny steps",
+    "accroche": "a _big_ job in _small_ bites",
+    "colonne": [
+     "a step small enough to start within a minute is much easier to begin than a whole project"
+    ],
+    "chute": "write each step on an index card"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lac-fleurs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting as wallpaper",
+    "accroche": "a _calm_ picture where you _look_ most",
+    "colonne": [
+     "a quiet painting as your lock screen turns every phone check into a tiny pause instead of a trap",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "change it once a week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bougie-bureau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a desk candle as a signal",
+    "accroche": "a _small_ light that means _work time_",
+    "colonne": [
+     "lighting something at the start of a session gives your brain a clear cue that focus time has begun"
+    ],
+    "chute": "blow it out when you're done"
+   }
+  }
+ ]
+}

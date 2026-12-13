@@ -1,0 +1,113 @@
+{
+ "id": "tg-093",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e5e33809-f1be-43d7-bb20-f4e30aa3ca14",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-047 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-093). Slide Calyra (repas 59acf0da, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-riviere). Les autres : images existantes.",
+ "titre": {
+  "en": "5 signs your attention span is coming back"
+ },
+ "legendes": {
+  "en": "#attentionspan #focus #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-093.jpg": "59acf0da-7f6f-437c-ba60-c2aa0b41f70f",
+  "images/banque/a-riviere.jpg": "09180745-9f10-42a7-b420-fc6a7294aefc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-093.jpg",
+   "en": {
+    "titre": "5 signs your attention span\nis coming back",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/enceinte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you finish a podcast episode",
+    "accroche": "one _whole_ episode, _no skipping_",
+    "colonne": [
+     "listening to a full episode without jumping to another app is a clear sign your focus is recovering"
+    ],
+    "chute": "next time, only listen, don't scroll"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-093.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you cook instead of ordering",
+    "accroche": "the _kitchen_ is calling again",
+    "colonne": [
+     "picking real ingredients and following a recipe takes patience, which is a good sign",
+     "i look at the nutrients in what i cook with the calyra app, and i like seeing the numbers add up"
+    ],
+    "chute": "pancakes with blueberries, made at home"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/promenade-sans.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you walk without music",
+    "accroche": "just _footsteps_ and _birds_",
+    "colonne": [
+     "walking with no headphones and no screen shows your brain can enjoy plain surroundings again"
+    ],
+    "chute": "ten minutes around the block"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-riviere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you read a painting's label",
+    "accroche": "you actually _read_ the _small print_",
+    "colonne": [
+     "reading about a painting from start to finish, without scrolling away, is a sign your attention is rebuilding",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting and read its story"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carnet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you write a page by hand",
+    "accroche": "a _full page_ of your own words",
+    "colonne": [
+     "handwriting is slow, and being able to stay with it shows your patience is back"
+    ],
+    "chute": "three lines about your day, tonight"
+   }
+  }
+ ]
+}

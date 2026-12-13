@@ -1,0 +1,113 @@
+{
+ "id": "tg-094",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3acbfb24-733d-4e69-a8d8-5c9ad18df9d5",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-045 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-094). Slide Calyra (repas 9079e648, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-sommet). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 morning habits adhd brains can actually keep"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-094.jpg": "9079e648-8885-45ff-895c-233b1b9effbe",
+  "images/banque/a-sommet.jpg": "3c0331f5-5588-47c7-9a45-c5639474724a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-094.jpg",
+   "en": {
+    "titre": "10/10 morning habits adhd\nbrains can actually keep",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lampe-douce.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a lamp that wakes you",
+    "accroche": "_soft light_ before _hard noise_",
+    "colonne": [
+     "a lamp on a timer lights the room before your alarm, so waking up feels less sudden"
+    ],
+    "chute": "set it 15 minutes before"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-094.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a breakfast you make once",
+    "accroche": "cook once, _eat twice_",
+    "colonne": [
+     "a batch of breakfast removes a choice, so there's nothing between you and eating",
+     "i check the nutrients in my breakfast with the calyra app, and it tells me when i need more protein"
+    ],
+    "chute": "a batch of pancakes, reheat tomorrow"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lit-fait.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "make your bed",
+    "accroche": "your _first_ finished task",
+    "colonne": [
+     "a made bed is a task done before 8, and it starts a small streak for the day"
+    ],
+    "chute": "straighten the sheet, then the pillow"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-sommet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting for your commute",
+    "accroche": "one _picture_ on the _way_ to work",
+    "colonne": [
+     "looking at one painting on the train or bus fills the quiet minutes with something calm",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "save one the night before"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/plantes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "water a plant",
+    "accroche": "one _small_ job that _grows_",
+    "colonne": [
+     "caring for a plant gives the morning a gentle purpose, and you see the result every day"
+    ],
+    "chute": "check the soil when you wake up"
+   }
+  }
+ ]
+}

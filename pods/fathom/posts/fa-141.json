@@ -1,0 +1,128 @@
+{
+ "id": "fa-141",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7706955669244529942",
+  "vues": 11400
+ },
+ "titre": {
+  "en": "5 Topics You Can Master In A Week"
+ },
+ "legendes": {
+  "en": "5 Topics You Can Master In A Week #fyp #learnontiktok #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7541284794651527966"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Topics You Can Master In A Week », 11,4 k vues, 11/11 ; leur 3e sujet « Black Holes » devient la carte Sophia, 5 étapes comme chez eux). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 TOPICS",
+       "bronze": true
+      }
+     ],
+     "YOU CAN MASTER",
+     [
+      {
+       "t": "IN A WEEK",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE CUBAN",
+     "MISSILE CRISIS"
+    ],
+    "video": {
+     "id": "1UbVuTXg4CQ",
+     "titre": "The Cuban Missile Crisis Explained In 20 Minutes | Best Cold War Documentary",
+     "chaine": "The Life Guide",
+     "vues": "1.1M views",
+     "date": "5 years ago",
+     "duree": "21:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k6oDRKb-Q2Y9mLQCtYWeLSzdbc6a0dX61rWtQL7fFMEZs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FRENCH",
+     "REVOLUTION"
+    ],
+    "video": {
+     "id": "lTTvKwCylFY",
+     "titre": "The French Revolution: Crash Course World History #29",
+     "chaine": "CrashCourse",
+     "vues": "10M views",
+     "date": "14 years ago",
+     "duree": "11:54",
+     "avatar": "https://yt3.ggpht.com/E454zI2spNFZsN_wgJPTHjMsqs1fFqb_qp4PYanWuyaXQJp98wKEV1kIQYlR57epaweO5P8v=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "A NEW TOPIC",
+     "EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CONSCIOUSNESS"
+    ],
+    "video": {
+     "id": "Pr-Hf7MNQV0",
+     "titre": "David Chalmers Discusses the Hard Problem of Consciousness",
+     "chaine": "StarTalk",
+     "vues": "2.1M views",
+     "date": "2 years ago",
+     "duree": "46:57",
+     "avatar": "https://yt3.ggpht.com/sNq0LBC4OUPILg92nylUf13m1gIBXVr7gztHxeGvWppXxh58R452G07Tfe6Aq02y-_2-hiz3aw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MONEY"
+    ],
+    "video": {
+     "id": "gEnnt7fDn5Y",
+     "titre": "The ENTIRE History of MONEY",
+     "chaine": "Zenn",
+     "vues": "94K views",
+     "date": "6 months ago",
+     "duree": "12:58",
+     "avatar": "https://yt3.ggpht.com/YOI9b1-Hjjz_X8M0PetFsqbgfjAKLj36Zs855Klpk8QKsMv_uhHJWMdcQRa9NUEoHDq8W8A-wg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

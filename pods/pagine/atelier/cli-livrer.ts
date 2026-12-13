@@ -93,6 +93,14 @@ const VRAIE: Record<string, RegExp[]> = {
   "pt-BR": [/dez minutos por dia/i, /aulas curtas escritas por professores/i, /quiz/i],
   ro: [/zece minute pe zi/i, /lecții scurte scrise de profesori/i, /quiz/i],
   tr: [/günde on dakika/i, /öğretmenlerin yazdığı kısa dersler/i, /test/i],
+  // Palier 2 (12/12) : sept langues de plus.
+  pl: [/dziesięć minut dziennie/i, /krótkie lekcje pisane przez nauczycieli/i, /quiz/i],
+  el: [/δέκα λεπτά την ημέρα/i, /μαθήματα γραμμένα από καθηγητές/i, /κουίζ/i],
+  fr: [/dix minutes par jour/i, /leçons écrites par des profs/i, /quiz/i],
+  sk: [/desať minút denne/i, /krátke lekcie písané učiteľmi/i, /kvíz/i],
+  de: [/zehn Minuten am Tag/i, /kurze Lektionen von Lehrkräften/i, /Quiz/i],
+  cs: [/deset minut denně/i, /krátké lekce psané učiteli/i, /kvíz/i],
+  lt: [/dešimt minučių per dieną/i, /mokytojų parašytos trumpos pamokos/i, /viktorin/i],
 };
 const fausse = langues.filter((l) => !VRAIE[l] || VRAIE[l].some((r) => !r.test(textesSlide(post.slides[app[0]], l).replace(/\s+/g, " "))));
 if (fausse.length) throw new Error(`${id} : sa slide dit la phrase vraie (dix minutes par jour, de courtes leçons écrites par des professeurs, un quiz après chacune) : ${fausse.join(", ")}`);
@@ -103,7 +111,7 @@ if (enLegende.length) throw new Error(`${id} : pas de Sophia dans le titre ni la
 const lui = langues.filter((l) => /@|pagine\.?disciplina|bedout/i.test(tout(l)));
 if (lui.length) throw new Error(`${id} : ni son @, ni son nom, ni son appli (${lui.join(", ")})`);
 // Jamais une formule de pub.
-const PUB = /\bdownload|link in (my )?bio|\bfree\b|free trial|the best app|app store|let[öo]lt|ingyenes|link a bio|preuzmi|besplatn|najbolja aplikacija|scarica|gratis|gratuit|la migliore app|descarc[ăa]|cea mai bun[ăa] aplica|baixe|baixar|grátis|link na bio|melhor app|ücretsiz|\bindir\b|en iyi uygulama/i;
+const PUB = /\bdownload|link in (my )?bio|\bfree\b|free trial|the best app|app store|let[öo]lt|ingyenes|link a bio|preuzmi|besplatn|najbolja aplikacija|scarica|gratis|gratuit|la migliore app|descarc[ăa]|cea mai bun[ăa] aplica|baixe|baixar|grátis|link na bio|melhor app|ücretsiz|\bindir\b|en iyi uygulama|t[ée]l[ée]charge|lien en bio|la meilleure appli|herunterladen|kostenlos|gratis|Link in (der )?Bio|die beste App|pobierz|za darmo|darmow|link w bio|najlepsza aplikacja|st[áa]hni|stiahni|zdarma|zadarmo|najlepšia aplikácia|nejlepší aplikace|κατέβασε|δωρεάν|atsisi[ųu]sk|nemokam|geriausia programėlė/i;
 const pub = langues.filter((l) => PUB.test(tout(l)));
 if (pub.length) throw new Error(`${id} : formule de pub (download, link in bio, free, the best app, app store…) : ${pub.join(", ")} (« ${tout(pub[0]).match(PUB)?.[0]} »)`);
 

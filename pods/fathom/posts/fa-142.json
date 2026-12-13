@@ -1,0 +1,128 @@
+{
+ "id": "fa-142",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7707694822584257814",
+  "vues": 10500
+ },
+ "titre": {
+  "en": "5 STEM Skills Worth A Fortune"
+ },
+ "legendes": {
+  "en": "5 STEM Skills Worth A Fortune #selfmastery #learnontiktok"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7611011808765545237"
+ },
+ "notes": "cta B, Sophia en 4e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Stem Skills Worth A Fortune », 10,5 k vues, 13/11 ; leur 4e compétence « Energy Systems Engineering » (vidéo à 1 k vues) devient la carte Sophia, 5 étapes comme chez eux). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 STEM SKILLS",
+       "bronze": true
+      }
+     ],
+     "WORTH A",
+     [
+      {
+       "t": "FORTUNE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "QUANT"
+    ],
+    "video": {
+     "id": "M23f8jouwWU",
+     "titre": "Everything You Need to Become a Quant in 31 Minutes",
+     "chaine": "Aman Manazir",
+     "vues": "730K views",
+     "date": "1 year ago",
+     "duree": "31:39",
+     "avatar": "https://yt3.ggpht.com/8zJvTm3mGHNJeyd2_6wddJwV3qqKbc_9fV5ao9HAKBMY3MWhkU0fGL3HXP-oBvV_WFnUsIxryA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BIOTECH"
+    ],
+    "video": {
+     "id": "wmDzmIZCtcM",
+     "titre": "BIOTECH Careers EXPLAINED: 10 HIGH $$ Jobs to explore 🌱",
+     "chaine": "ricezhangg 🌸",
+     "vues": "360K views",
+     "date": "3 years ago",
+     "duree": "7:20",
+     "avatar": "https://yt3.ggpht.com/w5z7PxfcxJ34ma3iQSqT2F2aOvolCGTvTat1XeHKTsePHPwoD5o5utymoJ4Lzzx50GR4uffVNrw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SEMICONDUCTOR",
+     "ENGINEERING"
+    ],
+    "video": {
+     "id": "o9g49L-MmeE",
+     "titre": "Semiconductors explained in 16 mins | Chris Miller",
+     "chaine": "Big Think Clips and Big Think",
+     "vues": "457K views",
+     "date": "9 months ago",
+     "duree": "16:26",
+     "avatar": "https://yt3.ggpht.com/9gPVVevFD3ouqKOkf6hVQCW4lkMB_EjSzQjsMYfjGiebn8C7ug1D_shetHjYGAuAYkPinTU7Dw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A BIT OF",
+     "EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "ROBOTICS AND",
+     "AUTOMATION"
+    ],
+    "video": {
+     "id": "mcUL6_0XhE8",
+     "titre": "Automation and Robotics Explained",
+     "chaine": "Innovative Industry",
+     "vues": "3.8K views",
+     "date": "3 years ago",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/tN7Z5_sNKpB_3RDjHDxVlqzVmyLTk8gkquXURBK61Xp0mCmwT2__HWWuOhVPzWvrS4cgTmt2CA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

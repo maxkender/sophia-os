@@ -1,0 +1,558 @@
+{
+ "id": "rc-025",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7577349538231405831",
+  "vues": 433500,
+  "publie_le": "2025-11-27",
+  "accroche": "bu mideyle kilo vermezsin hatta alırsın dediler"
+ },
+ "titre": {
+  "es": "me dijeron que no iba a cambiar",
+  "en": "they said i'd never change",
+  "hu": "azt mondták, sosem fogok változni",
+  "sr": "rekli su da se nikad neću promeniti",
+  "it": "dicevano che non sarei mai cambiata",
+  "ro": "mi-au spus că n-o să mă schimb",
+  "pt-BR": "disseram que eu nunca ia mudar"
+ },
+ "legendes": {
+  "es": "creer en ti es el primer paso 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #motivacion",
+  "en": "believing in yourself is the first step 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #motivation",
+  "hu": "az első lépés, hogy hiszel magadban 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #motivacio",
+  "sr": "prvi korak je da veruješ u sebe 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #motivacija",
+  "it": "credere in te è il primo passo 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #motivazione",
+  "ro": "primul pas e să crezi în tine 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #motivatie",
+  "pt-BR": "acreditar em você é o primeiro passo 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #motivacao"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7577349538231405831"
+ },
+ "notes": "Remake de son post à 433,5 k vues (@diyetteyz, 27/11/2025, 3 slides : ses plats d'avant, ses repas d'après, la balance 90,4 → 50,5 kg), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent son bloc de texte (et son emoji). « bu mideyle kilo vermezsin hatta alırsın dediler » (sur son estomac) devient, sans honte du corps, « me dijeron que con tanto apetito no iba a cambiar » ; « ben inandım hayatımı düzene soktum » : « yo creí en mí y ordené mi vida » ; « ve sanırım başardımmm » : « y creo que lo logréee ». Marques floutées en doux : le pot Form Natura (slide 2), la balance (slide 3). Slide Calyra AJOUTÉE à la fin (un bol de poulet et salade de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7577349538231405831/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577349538231405831",
+   "slide": 1
+  },
+  "images/source/7577349538231405831/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577349538231405831",
+   "slide": 2
+  },
+  "images/source/7577349538231405831/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577349538231405831",
+   "slide": 3
+  },
+  "images/banque/pollo-lechuga.jpg": {
+   "source": "banque",
+   "banque": "258fa4d8-5fc8-4b7f-957e-6ea09d831eb6"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7577349538231405831/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      340,
+      784,
+      400,
+      74
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      340,
+      858,
+      400,
+      74
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      340,
+      932,
+      400,
+      74
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      340,
+      1006,
+      400,
+      74
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      340,
+      1080,
+      400,
+      74
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "me dijeron",
+    "t2": "que con tanto",
+    "t3": "apetito",
+    "t4": "no iba",
+    "t5": "a cambiar"
+   },
+   "en": {
+    "t1": "they said",
+    "t2": "with my",
+    "t3": "appetite",
+    "t4": "i'd never",
+    "t5": "change"
+   },
+   "hu": {
+    "t1": "azt mondták,",
+    "t2": "ekkora",
+    "t3": "étvággyal",
+    "t4": "sosem fogok",
+    "t5": "változni"
+   },
+   "sr": {
+    "t1": "rekli su",
+    "t2": "da sa ovakvim",
+    "t3": "apetitom",
+    "t4": "nikad neću",
+    "t5": "da se promenim"
+   },
+   "it": {
+    "t1": "dicevano",
+    "t2": "che con il mio",
+    "t3": "appetito",
+    "t4": "non sarei",
+    "t5": "mai cambiata"
+   },
+   "ro": {
+    "t1": "mi-au spus",
+    "t2": "că, cu pofta",
+    "t3": "mea,",
+    "t4": "n-o să mă",
+    "t5": "schimb"
+   },
+   "pt-BR": {
+    "t1": "disseram",
+    "t2": "que com esse",
+    "t3": "apetite",
+    "t4": "eu nunca ia",
+    "t5": "mudar"
+   }
+  },
+  {
+   "image": "images/source/7577349538231405831/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      680,
+      400,
+      400,
+      350
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      372,
+      806,
+      336,
+      78
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      372,
+      884,
+      336,
+      78
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      372,
+      962,
+      336,
+      78
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      372,
+      1040,
+      336,
+      78
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "yo creí",
+    "t2": "en mí",
+    "t3": "y ordené",
+    "t4": "mi vida"
+   },
+   "en": {
+    "t1": "i believed",
+    "t2": "in myself",
+    "t3": "and got my",
+    "t4": "life in order"
+   },
+   "hu": {
+    "t1": "hittem",
+    "t2": "magamban,",
+    "t3": "és rendbe",
+    "t4": "tettem az életem"
+   },
+   "sr": {
+    "t1": "verovala sam",
+    "t2": "u sebe",
+    "t3": "i sredila",
+    "t4": "svoj život"
+   },
+   "it": {
+    "t1": "ho creduto",
+    "t2": "in me",
+    "t3": "e ho messo",
+    "t4": "in ordine la vita"
+   },
+   "ro": {
+    "t1": "am crezut",
+    "t2": "în mine",
+    "t3": "și mi-am pus",
+    "t4": "viața în ordine"
+   },
+   "pt-BR": {
+    "t1": "acreditei",
+    "t2": "em mim",
+    "t3": "e organizei",
+    "t4": "minha vida"
+   }
+  },
+  {
+   "image": "images/source/7577349538231405831/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      340,
+      690,
+      300,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      300,
+      1710,
+      330,
+      110
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      224,
+      880,
+      632,
+      86
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      400,
+      956,
+      280,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "y creo que",
+    "t2": "lo logréee"
+   },
+   "en": {
+    "t1": "and i think",
+    "t2": "i made iiit"
+   },
+   "hu": {
+    "t1": "és azt hiszem,",
+    "t2": "sikerülttt"
+   },
+   "sr": {
+    "t1": "i mislim",
+    "t2": "da sam uspelaaa"
+   },
+   "it": {
+    "t1": "e credo",
+    "t2": "di avercela fattaaa"
+   },
+   "ro": {
+    "t1": "și cred",
+    "t2": "că am reușiiit"
+   },
+   "pt-BR": {
+    "t1": "e acho",
+    "t2": "que conseguiii"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/pollo-lechuga.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

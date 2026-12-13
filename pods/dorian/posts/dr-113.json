@@ -1,0 +1,228 @@
+{
+ "id": "dr-113",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696550861102697749",
+  "vues": 18300,
+  "publie_le": "2026-10-14",
+  "accroche": "6 things I wish I knew before starting web dev"
+ },
+ "titre": {
+  "en": "6 things i wish i knew before starting web dev",
+  "es-419": "6 cosas que ojalá supiera antes del desarrollo web",
+  "pt-BR": "6 coisas que eu queria saber antes do web dev",
+  "pl": "6 rzeczy, które chciałbym wiedzieć przed web dev",
+  "lt": "6 dalykai, kuriuos norėčiau žinojęs prieš web dev"
+ },
+ "legendes": {
+  "en": "#coding #webdev #computerscience #lockedin",
+  "es-419": "#programación #desarrolloweb #código #nicho",
+  "pt-BR": "#programação #webdev #código #nicho",
+  "pl": "#programowanie #webdev #kod #nisza",
+  "lt": "#programavimas #webdev #kodas #nišinis"
+ },
+ "musique": {
+  "titre": "Ashes and Embers - WATIWO LIA",
+  "url": "https://www.tiktok.com/music/original-sound-7569882137836849153"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 6 things I wish I knew before starting web dev », 18,3 k vues, 14/10) : ses six conseils réécrits ; sa slide d'appli (4e, « follow a goal-specific roadmap ») devient l'item Sophia « Knowing more » au même endroit, téléphone « accueil ». Raccourcis devtools vérifiés (ctrl + shift + i, ctrl + shift + c). Images Seedream sans logo. En, es-419, pt-BR, pl, lt.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "6 things i wish i knew before starting web dev",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(save for later)"
+   },
+   "es-419": {
+    "titre": "6 cosas que ojalá supiera antes del desarrollo web",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(guárdalo)"
+   },
+   "pt-BR": {
+    "titre": "6 coisas que eu queria saber antes do web dev",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(salva pra depois)"
+   },
+   "pl": {
+    "titre": "6 rzeczy, które chciałbym wiedzieć przed web dev",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(zapisz na później)"
+   },
+   "lt": {
+    "titre": "6 dalykai, kuriuos norėčiau žinojęs prieš web dev",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(išsisaugok)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "study flexbox (seriously)",
+    "texte": "you'll use it to position almost everything. you don't need all of it, just flex-direction, justify-content, align-items, flex-wrap and flex: 1",
+    "image": "images/carnet-boites-fleches.jpg"
+   },
+   "es-419": {
+    "titre": "estudia flexbox (en serio)",
+    "texte": "lo vas a usar para acomodar casi todo. no necesitas todo, solo flex-direction, justify-content, align-items, flex-wrap y flex: 1",
+    "image": "images/carnet-boites-fleches.jpg"
+   },
+   "pt-BR": {
+    "titre": "estude flexbox (sério)",
+    "texte": "você vai usar pra posicionar quase tudo. não precisa saber tudo, só flex-direction, justify-content, align-items, flex-wrap e flex: 1",
+    "image": "images/carnet-boites-fleches.jpg"
+   },
+   "pl": {
+    "titre": "naucz się flexboxa (serio)",
+    "texte": "użyjesz go do ustawiania prawie wszystkiego. nie musisz znać całego, wystarczy flex-direction, justify-content, align-items, flex-wrap i flex: 1",
+    "image": "images/carnet-boites-fleches.jpg"
+   },
+   "lt": {
+    "titre": "išmok flexbox (rimtai)",
+    "texte": "juo išdėstysi beveik viską. nereikia mokėti visko, užtenka flex-direction, justify-content, align-items, flex-wrap ir flex: 1",
+    "image": "images/carnet-boites-fleches.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "learn to see boxes",
+    "texte": "every element on a web page is a box. once you see a page as boxes inside boxes, layouts get way easier",
+    "image": "images/cartons-empiles.jpg"
+   },
+   "es-419": {
+    "titre": "aprende a ver cajas",
+    "texte": "cada elemento de una página web es una caja. cuando ves la página como cajas dentro de cajas, los diseños se vuelven mucho más fáciles",
+    "image": "images/cartons-empiles.jpg"
+   },
+   "pt-BR": {
+    "titre": "aprenda a ver caixas",
+    "texte": "todo elemento de uma página web é uma caixa. quando você vê a página como caixas dentro de caixas, os layouts ficam muito mais fáceis",
+    "image": "images/cartons-empiles.jpg"
+   },
+   "pl": {
+    "titre": "naucz się widzieć pudełka",
+    "texte": "każdy element na stronie to pudełko. kiedy widzisz stronę jako pudełka w pudełkach, układy stają się dużo prostsze",
+    "image": "images/cartons-empiles.jpg"
+   },
+   "lt": {
+    "titre": "išmok matyti dėžes",
+    "texte": "kiekvienas puslapio elementas yra dėžė. kai puslapį matai kaip dėžes dėžėse, maketai tampa daug paprastesni",
+    "image": "images/cartons-empiles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "use devtools",
+    "texte": "when your page looks weird, press ctrl + shift + i, then ctrl + shift + c and click an element. you see exactly where each box starts and ends. one of the fastest ways to debug",
+    "image": "images/loupe-ecran-code.jpg"
+   },
+   "es-419": {
+    "titre": "usa las devtools",
+    "texte": "si tu página se ve rara, presiona ctrl + shift + i y luego ctrl + shift + c y haz clic en un elemento. ves justo dónde empieza y termina cada caja. de las formas más rápidas de depurar",
+    "image": "images/loupe-ecran-code.jpg"
+   },
+   "pt-BR": {
+    "titre": "use as devtools",
+    "texte": "quando a página estiver estranha, aperte ctrl + shift + i, depois ctrl + shift + c e clique num elemento. você vê exatamente onde cada caixa começa e termina. um dos jeitos mais rápidos de debugar",
+    "image": "images/loupe-ecran-code.jpg"
+   },
+   "pl": {
+    "titre": "używaj devtools",
+    "texte": "kiedy strona wygląda dziwnie, wciśnij ctrl + shift + i, potem ctrl + shift + c i kliknij element. widzisz dokładnie, gdzie każde pudełko się zaczyna i kończy. jeden z najszybszych sposobów na debugowanie",
+    "image": "images/loupe-ecran-code.jpg"
+   },
+   "lt": {
+    "titre": "naudok devtools",
+    "texte": "kai puslapis atrodo keistai, spausk ctrl + shift + i, tada ctrl + shift + c ir paspausk elementą. matai, kur tiksliai prasideda ir baigiasi kiekviena dėžė. vienas greičiausių būdų taisyti klaidas",
+    "image": "images/loupe-ecran-code.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "the best project ideas come from knowing things outside code. i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Saber más",
+    "texte": "las mejores ideas de proyectos salen de saber cosas fuera del código. leo un curso corto al día en la app sophia, escrito por profesores universitarios de verdad",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Saber mais",
+    "texte": "as melhores ideias de projeto vêm de saber coisas fora do código. leio um curso curto por dia no app sophia, escrito por professores universitários de verdade",
+    "telephone": "accueil"
+   },
+   "pl": {
+    "titre": "Wiedzieć więcej",
+    "texte": "najlepsze pomysły na projekty biorą się z wiedzy spoza kodu. codziennie czytam jeden krótki kurs w aplikacji sophia, napisany przez prawdziwych profesorów uniwersyteckich",
+    "telephone": "accueil"
+   },
+   "lt": {
+    "titre": "Žinoti daugiau",
+    "texte": "geriausios projektų idėjos ateina iš žinių už kodo ribų. kasdien perskaitau vieną trumpą kursą programėlėje sophia, parašytą tikrų universiteto profesorių",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "rebuild projects from scratch",
+    "texte": "follow a tutorial once. then save the code somewhere, delete it and rebuild it yourself. when you're stuck, compare instead of searching online. it forces you to understand",
+    "image": "images/papiers-froisses-laptop.jpg"
+   },
+   "es-419": {
+    "titre": "rehaz proyectos desde cero",
+    "texte": "sigue un tutorial una vez. luego guarda el código, bórralo y vuelve a hacerlo tú. cuando te atores, compara en vez de buscar en internet. te obliga a entender",
+    "image": "images/papiers-froisses-laptop.jpg"
+   },
+   "pt-BR": {
+    "titre": "refaça projetos do zero",
+    "texte": "siga um tutorial uma vez. depois guarde o código, apague e refaça sozinho. quando travar, compare em vez de pesquisar na internet. isso te obriga a entender",
+    "image": "images/papiers-froisses-laptop.jpg"
+   },
+   "pl": {
+    "titre": "odbudowuj projekty od zera",
+    "texte": "przejdź tutorial raz. potem zapisz kod, usuń go i zbuduj sam. kiedy utkniesz, porównuj zamiast szukać w internecie. to zmusza do zrozumienia",
+    "image": "images/papiers-froisses-laptop.jpg"
+   },
+   "lt": {
+    "titre": "perstatyk projektus nuo nulio",
+    "texte": "vieną kartą pereik pamoką. tada išsisaugok kodą, ištrink jį ir parašyk pats. kai užstringi, palygink, o ne ieškok internete. tai verčia suprasti",
+    "image": "images/papiers-froisses-laptop.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "master array methods",
+    "texte": "there are dozens, but start with the ones you'll use most: forEach(), map(), filter(), slice() and splice()",
+    "image": "images/cubes-chiffres.jpg"
+   },
+   "es-419": {
+    "titre": "domina los métodos de arrays",
+    "texte": "hay docenas, pero empieza con los que más vas a usar: forEach(), map(), filter(), slice() y splice()",
+    "image": "images/cubes-chiffres.jpg"
+   },
+   "pt-BR": {
+    "titre": "domine os métodos de array",
+    "texte": "existem dezenas, mas comece pelos que você mais vai usar: forEach(), map(), filter(), slice() e splice()",
+    "image": "images/cubes-chiffres.jpg"
+   },
+   "pl": {
+    "titre": "opanuj metody tablic",
+    "texte": "jest ich dziesiątki, ale zacznij od tych, których użyjesz najczęściej: forEach(), map(), filter(), slice() i splice()",
+    "image": "images/cubes-chiffres.jpg"
+   },
+   "lt": {
+    "titre": "išmok masyvų metodus",
+    "texte": "jų yra dešimtys, bet pradėk nuo dažniausių: forEach(), map(), filter(), slice() ir splice()",
+    "image": "images/cubes-chiffres.jpg"
+   }
+  }
+ ]
+}

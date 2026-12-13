@@ -1,0 +1,756 @@
+{
+ "id": "rc-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7572624480833522951",
+  "vues": 576800,
+  "publie_le": "2025-11-14",
+  "accroche": "sen bir bok başaramazsın demişlerdi"
+ },
+ "titre": {
+  "es": "me dijeron que nunca lo iba a lograr",
+  "en": "they told me i'd never manage it",
+  "hu": "azt mondták, soha nem fog sikerülni",
+  "sr": "rekli su mi da nikad neću uspeti",
+  "it": "mi dicevano che non ce l'avrei mai fatta",
+  "ro": "mi-au spus că n-o să reușesc niciodată",
+  "pt-BR": "me disseram que eu nunca ia conseguir"
+ },
+ "legendes": {
+  "es": "no fue fácil, pero valió la pena 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "it wasn't easy, but it was worth it 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #motivation",
+  "hu": "nem volt könnyű, de megérte 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #motivacio",
+  "sr": "nije bilo lako, ali vredelo je 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #motivacija",
+  "it": "non è stato facile, ma ne è valsa la pena 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #motivazione",
+  "ro": "n-a fost ușor, dar a meritat 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #motivatie",
+  "pt-BR": "não foi fácil, mas valeu a pena 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #motivacao"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7572624480833522951"
+ },
+ "notes": "Remake de son post à 576,8 k vues (@diyetteyz, 14/11/2025, 3 slides : deux collages de quatre photos, ses repas d'avant puis d'après, et la balance 90,4 → 50,5 kg), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok, de même largeur, qui couvrent son bloc de texte. « sen bir bok başaramazsın demişlerdi » (grossier) devient « me dijeron que nunca lo iba a lograr ». Marques floutées en doux : livres, bouteilles de vin, cola, bouteille de boisson, écran d'ordinateur et tout McDonald's (gobelet, sacs, papiers, reçu, gobelet McCafé) en slide 1 ; le mug, les canettes et paquets du frigo et le yaourt Activia en slide 2 ; la balance en slide 3. Slide Calyra AJOUTÉE à la fin (un bowl de poulet et salade de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7572624480833522951/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7572624480833522951",
+   "slide": 1
+  },
+  "images/source/7572624480833522951/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7572624480833522951",
+   "slide": 2
+  },
+  "images/source/7572624480833522951/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7572624480833522951",
+   "slide": 3
+  },
+  "images/banque/pollo-ensalada-aguacate.jpg": {
+   "source": "banque",
+   "banque": "2842dc28-743f-45f3-8ea4-dbc54e2725dd"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7572624480833522951/1.jpg",
+   "zones": [
+    {
+     "id": "fz",
+     "type": "flou",
+     "box": [
+      476,
+      1405,
+      80,
+      70
+     ],
+     "doux": 12
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      465,
+      1345,
+      100,
+      70
+     ],
+     "doux": 20
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      30,
+      0,
+      290,
+      240
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      540,
+      120,
+      190,
+      210
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      380,
+      1230,
+      110,
+      260
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      455,
+      1330,
+      90,
+      100
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      130,
+      1260,
+      180,
+      160
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      760,
+      1050,
+      190,
+      210
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f7",
+     "type": "flou",
+     "box": [
+      590,
+      1210,
+      190,
+      180
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f8",
+     "type": "flou",
+     "box": [
+      600,
+      1520,
+      200,
+      140
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f9",
+     "type": "flou",
+     "box": [
+      820,
+      1460,
+      180,
+      220
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f10",
+     "type": "flou",
+     "box": [
+      680,
+      1640,
+      260,
+      280
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f11",
+     "type": "flou",
+     "box": [
+      920,
+      1730,
+      160,
+      190
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      344,
+      776,
+      392,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      344,
+      852,
+      392,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      344,
+      928,
+      392,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      344,
+      1004,
+      392,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      344,
+      1080,
+      392,
+      76
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "me",
+    "t2": "dijeron que",
+    "t3": "nunca",
+    "t4": "lo iba",
+    "t5": "a lograr"
+   },
+   "en": {
+    "t1": "they",
+    "t2": "told me",
+    "t3": "i'd never",
+    "t4": "manage",
+    "t5": "to do it"
+   },
+   "hu": {
+    "t1": "azt",
+    "t2": "mondták,",
+    "t3": "soha nem",
+    "t4": "fog",
+    "t5": "sikerülni"
+   },
+   "sr": {
+    "t1": "rekli su",
+    "t2": "mi da",
+    "t3": "nikad",
+    "t4": "neću",
+    "t5": "uspeti"
+   },
+   "it": {
+    "t1": "mi",
+    "t2": "dicevano",
+    "t3": "che non",
+    "t4": "ce l'avrei",
+    "t5": "mai fatta"
+   },
+   "ro": {
+    "t1": "mi-au",
+    "t2": "spus că",
+    "t3": "n-o să",
+    "t4": "reușesc",
+    "t5": "niciodată"
+   },
+   "pt-BR": {
+    "t1": "me",
+    "t2": "disseram",
+    "t3": "que eu",
+    "t4": "nunca ia",
+    "t5": "conseguir"
+   }
+  },
+  {
+   "image": "images/source/7572624480833522951/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      230,
+      740,
+      190,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      1090,
+      120,
+      130
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      120,
+      1140,
+      140,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      150,
+      1350,
+      140,
+      100
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      570,
+      990,
+      260,
+      260
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      1040,
+      1370,
+      40,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      420,
+      776,
+      248,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      420,
+      852,
+      248,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      420,
+      928,
+      248,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      420,
+      1004,
+      248,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      420,
+      1080,
+      248,
+      76
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "creí",
+    "t2": "en mí,",
+    "t3": "fue",
+    "t4": "difícil,",
+    "t5": "pero"
+   },
+   "en": {
+    "t1": "i believed",
+    "t2": "in myself,",
+    "t3": "it was",
+    "t4": "hard,",
+    "t5": "but"
+   },
+   "hu": {
+    "t1": "hittem",
+    "t2": "magamban,",
+    "t3": "nehéz",
+    "t4": "volt,",
+    "t5": "de"
+   },
+   "sr": {
+    "t1": "verovala",
+    "t2": "sam u sebe,",
+    "t3": "bilo je",
+    "t4": "teško,",
+    "t5": "ali"
+   },
+   "it": {
+    "t1": "ho creduto",
+    "t2": "in me,",
+    "t3": "è stata",
+    "t4": "dura,",
+    "t5": "ma"
+   },
+   "ro": {
+    "t1": "am crezut",
+    "t2": "în mine,",
+    "t3": "a fost",
+    "t4": "greu,",
+    "t5": "dar"
+   },
+   "pt-BR": {
+    "t1": "acreditei",
+    "t2": "em mim,",
+    "t3": "foi",
+    "t4": "difícil,",
+    "t5": "mas"
+   }
+  },
+  {
+   "image": "images/source/7572624480833522951/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      340,
+      690,
+      300,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      300,
+      1710,
+      330,
+      110
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      290,
+      916,
+      500,
+      92
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "creo que lo logré"
+   },
+   "en": {
+    "t1": "i think i made it"
+   },
+   "hu": {
+    "t1": "azt hiszem, sikerült"
+   },
+   "sr": {
+    "t1": "mislim da sam uspela"
+   },
+   "it": {
+    "t1": "credo di avercela fatta"
+   },
+   "ro": {
+    "t1": "cred că am reușit"
+   },
+   "pt-BR": {
+    "t1": "acho que consegui"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/pollo-ensalada-aguacate.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

@@ -44,6 +44,15 @@ Deno.test("Ruul, test de l'app, avis, nom du compte", () => {
   assertEquals(cle("Could you please change the name on my account? I've been assigned a feminine name"), "nom_compte");
 });
 
+Deno.test("handle_pris (12/12) : TikTok refuse le @ donné, ce n'est pas un changement de persona", () => {
+  assertEquals(cle("Hello, i can't change name on dasboard and tik tok. It has to be the same but on the tik tok is @antonio79527, and on the dasboard is @antonio79. Can you please change the name into @antonio79527"), "handle_pris");
+  assertEquals(cle("Hi, I cant change the username provided. Please advise how can I handle."), "handle_pris");
+  assertEquals(cle("I was not able to get in because the name i was given was not accepted"), "handle_pris");
+  assertEquals(cle("The username is already taken on TikTok"), "handle_pris");
+  assertEquals(cle("Could you please change the name on my account? I've been assigned a feminine name"), "nom_compte");
+  assertEquals(cle("Can I rename the persona to a male name?"), "nom_compte");
+});
+
 Deno.test("pas de faux positif", () => {
   for (const m of ["When will I be paid?", "I can't log in", "STOP", "Thanks!", "How many posts per day?", "I posted it"]) {
     assertEquals(cle(m), null, m);

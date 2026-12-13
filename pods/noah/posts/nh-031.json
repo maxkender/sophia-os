@@ -1,0 +1,548 @@
+{
+ "id": "nh-031",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+  "vues": 10200,
+  "publie_le": "2026-11-13",
+  "accroche": "5 sneaky things that are quietly killing your motivation (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 sneaky things that are quietly killing your motivation (neuroscience backed)",
+  "hu": "5 alattomos dolog, ami csendben megöli a motivációdat (az idegtudomány szerint)",
+  "sr": "5 podmuklih stvari koje tiho ubijaju tvoju motivaciju (potvrđeno neuronaukom)",
+  "it": "5 cose subdole che uccidono la tua motivazione in silenzio (lo dicono le neuroscienze)",
+  "ro": "5 lucruri perfide care îți omoară motivația pe nesimțite (susținut de neuroștiință)",
+  "pt-BR": "5 coisas traiçoeiras que estão matando sua motivação (com base na neurociência)",
+  "tr": "motivasyonunu sessizce öldüren 5 sinsi şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "motivation follows action, not the other way round. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a motiváció követi a cselekvést, nem fordítva. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "motivacija dolazi posle akcije, ne obrnuto. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "la motivazione segue l'azione, non il contrario. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "motivația vine după acțiune, nu invers. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "a motivação vem depois da ação, não o contrário. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "motivasyon eylemi takip eder, tersi değil. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7622786181734042391"
+ },
+ "images": {
+  "images/source/7707618624894160142/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+   "slide": 1
+  },
+  "images/source/7707618624894160142/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+   "slide": 2
+  },
+  "images/source/7707618624894160142/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+   "slide": 3
+  },
+  "images/source/7707618624894160142/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+   "slide": 4
+  },
+  "images/source/7707618624894160142/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+   "slide": 5
+  },
+  "images/source/7707618624894160142/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7707618624894160142",
+   "slide": 6
+  },
+  "images/banque/homme-assis-lit.jpg": {
+   "source": "banque",
+   "banque": "16fec570-be87-43fe-a333-f02c2a066d3a"
+  },
+  "images/banque/homme-lit-tel.jpg": {
+   "source": "banque",
+   "banque": "2082c0d0-7102-41cc-bb7a-e061744fec26"
+  },
+  "images/banque/homme-bibliotheque.jpg": {
+   "source": "banque",
+   "banque": "437c427d-80d2-4b52-9f25-9636e5cd0112"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 sneaky things that are quietly killing your motivation » (10,2 k vues, 13/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2 et 6) remplacées par des photos d'hommes de la banque (16fec570, 2082c0d0, 437c427d) ; la ville de nuit (slide 3) et l'ordinateur au café (slide 4) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7707618624894160142/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      560
+     ],
+     "src": "images/banque/homme-assis-lit.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1004,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 sneaky things that are\nquietly _killing your motivation_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 alattomos dolog, ami _csendben megöli a motivációdat_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 podmuklih stvari koje _tiho ubijaju tvoju motivaciju_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose subdole che _uccidono la tua motivazione_ in silenzio",
+    "p": "(lo dicono le neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri perfide care _îți omoară motivația_ pe nesimțite",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas traiçoeiras que estão _matando sua motivação_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "_motivasyonunu sessizce öldüren_ 5 sinsi şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7707618624894160142/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      560,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      602,
+      488,
+      434,
+      626
+     ],
+     "src": "images/banque/homme-lit-tel.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. watching other people _do it_",
+    "s": "workout videos, productive vlogs, \"day in my life\". your brain gets the reward of doing it _without doing anything_",
+    "c": "close the video and do 5 minutes"
+   },
+   "hu": {
+    "t": "1. nézed, ahogy _mások csinálják_",
+    "s": "edzésvideók, produktív vlogok, „egy napom”. az agyad megkapja a jutalmat _úgy, hogy semmit sem csinálsz_",
+    "c": "zárd be a videót, és csináld 5 percig"
+   },
+   "sr": {
+    "t": "1. gledaš druge _kako to rade_",
+    "s": "snimci treninga, produktivni vlogovi, „dan u mom životu”. mozak dobije nagradu _a da ništa ne uradiš_",
+    "c": "zatvori snimak i radi 5 minuta"
+   },
+   "it": {
+    "t": "1. guardare gli altri _farlo_",
+    "s": "video di allenamento, vlog produttivi, \"la mia giornata\". il cervello riceve la ricompensa _senza fare niente_",
+    "c": "chiudi il video e fallo per 5 minuti"
+   },
+   "ro": {
+    "t": "1. să te uiți la alții _cum o fac_",
+    "s": "videoclipuri de antrenament, vloguri productive, „o zi din viața mea”. creierul primește recompensa _fără să faci nimic_",
+    "c": "închide videoclipul și fă-o 5 minute"
+   },
+   "pt-BR": {
+    "t": "1. ver os outros _fazendo_",
+    "s": "vídeos de treino, vlogs produtivos, \"um dia na minha vida\". seu cérebro ganha a recompensa _sem fazer nada_",
+    "c": "feche o vídeo e faça 5 minutos"
+   },
+   "tr": {
+    "t": "1. başkalarının _yapışını_ izlemek",
+    "s": "antrenman videoları, verimli vloglar, \"hayatımda bir gün\". beynin ödülü _hiçbir şey yapmadan_ alır",
+    "c": "videoyu kapat ve 5 dakika yap"
+   }
+  },
+  {
+   "image": "images/source/7707618624894160142/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      626,
+      488,
+      410,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _telling everyone_ your plans",
+    "s": "saying it out loud feels almost as good as doing it, so your brain _stops pushing_",
+    "c": "do it first, tell people after"
+   },
+   "hu": {
+    "t": "2. _mindenkinek elmondod_ a terveidet",
+    "s": "kimondani majdnem olyan jó érzés, mint megcsinálni, így az agyad _nem hajt tovább_",
+    "c": "előbb csináld meg, utána mondd el"
+   },
+   "sr": {
+    "t": "2. _svima pričaš_ svoje planove",
+    "s": "kad to kažeš naglas, osećaš se skoro kao da si uradio, pa mozak _prestaje da gura_",
+    "c": "prvo uradi, posle pričaj"
+   },
+   "it": {
+    "t": "2. _raccontare a tutti_ i tuoi piani",
+    "s": "dirlo ad alta voce è bello quasi quanto farlo, così il cervello _smette di spingere_",
+    "c": "prima fallo, poi raccontalo"
+   },
+   "ro": {
+    "t": "2. _le spui tuturor_ planurile",
+    "s": "să o spui cu voce tare e aproape la fel de bine ca să o faci, așa că creierul _nu mai împinge_",
+    "c": "întâi fă-o, apoi spune"
+   },
+   "pt-BR": {
+    "t": "2. _contar pra todo mundo_ seus planos",
+    "s": "falar em voz alta é quase tão bom quanto fazer, então seu cérebro _para de se esforçar_",
+    "c": "faça primeiro, conte depois"
+   },
+   "tr": {
+    "t": "2. planlarını _herkese anlatmak_",
+    "s": "yüksek sesle söylemek neredeyse yapmak kadar iyi hissettirir, bu yüzden beynin _zorlamayı bırakır_",
+    "c": "önce yap, sonra anlat"
+   }
+  },
+  {
+   "image": "images/source/7707618624894160142/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      520,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. goals that are _too big_",
+    "s": "\"get fit\" is so far away that your brain doesn't know _where to start_",
+    "c": "make the first step tiny"
+   },
+   "hu": {
+    "t": "3. _túl nagy_ célok",
+    "s": "a „formába jönni” olyan messze van, hogy az agyad nem tudja, _hol kezdje_",
+    "c": "az első lépés legyen apró"
+   },
+   "sr": {
+    "t": "3. ciljevi koji su _preveliki_",
+    "s": "„doći u formu” je toliko daleko da mozak ne zna _odakle da krene_",
+    "c": "neka prvi korak bude sitan"
+   },
+   "it": {
+    "t": "3. obiettivi _troppo grandi_",
+    "s": "\"rimettersi in forma\" è così lontano che il cervello non sa _da dove iniziare_",
+    "c": "fai il primo passo minuscolo"
+   },
+   "ro": {
+    "t": "3. obiective _prea mari_",
+    "s": "„să te pui în formă” e atât de departe încât creierul nu știe _de unde să înceapă_",
+    "c": "fă primul pas minuscul"
+   },
+   "pt-BR": {
+    "t": "3. metas _grandes demais_",
+    "s": "\"ficar em forma\" é tão longe que seu cérebro não sabe _por onde começar_",
+    "c": "faça o primeiro passo bem pequeno"
+   },
+   "tr": {
+    "t": "3. _fazla büyük_ hedefler",
+    "s": "\"forma girmek\" o kadar uzak ki beynin _nereden başlayacağını_ bilmez",
+    "c": "ilk adımı minicik yap"
+   }
+  },
+  {
+   "image": "images/source/7707618624894160142/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _cheap dopamine_ all day",
+    "s": "every scroll is a tiny reward for doing nothing. real work can't compete, so it feels _impossible to start_",
+    "c": "i start my day with one short lesson on the Sophia app instead: written by teachers, with a quiz after each one\n\nten minutes, and the next thing _feels easier to start_"
+   },
+   "hu": {
+    "t": "4. _olcsó dopamin_ egész nap",
+    "s": "minden görgetés apró jutalom a semmittevésért. a valódi munka nem bír vele, ezért _lehetetlen elkezdeni_",
+    "c": "inkább egy rövid leckével kezdem a napot a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és a következő dolgot _könnyebb elkezdeni_"
+   },
+   "sr": {
+    "t": "4. _jeftin dopamin_ ceo dan",
+    "s": "svaki skrol je mala nagrada za nerad. pravi posao ne može da se takmiči, pa deluje _nemoguće da se počne_",
+    "c": "umesto toga, dan počinjem kratkom lekcijom u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i sledeću stvar je _lakše započeti_"
+   },
+   "it": {
+    "t": "4. _dopamina facile_ tutto il giorno",
+    "s": "ogni scroll è una piccola ricompensa per non fare niente. il lavoro vero non può competere, così sembra _impossibile iniziare_",
+    "c": "io invece inizio la giornata con una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e la cosa dopo _è più facile da iniziare_"
+   },
+   "ro": {
+    "t": "4. _dopamină ieftină_ toată ziua",
+    "s": "fiecare scroll e o mică recompensă pentru nimic. munca adevărată nu poate concura, așa că pare _imposibil de început_",
+    "c": "eu încep ziua cu o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și următorul lucru _e mai ușor de început_"
+   },
+   "pt-BR": {
+    "t": "4. _dopamina barata_ o dia todo",
+    "s": "cada rolagem é um prêmio por não fazer nada. o trabalho de verdade não compete, então parece _impossível começar_",
+    "c": "eu começo o dia com uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e a próxima coisa _fica mais fácil de começar_"
+   },
+   "tr": {
+    "t": "4. bütün gün _ucuz dopamin_",
+    "s": "her kaydırma hiçbir şey yapmamanın küçük bir ödülü. gerçek iş bununla yarışamaz, bu yüzden _başlamak imkânsız_ gelir",
+    "c": "ben güne Sophia uygulamasında kısa bir dersle başlıyorum: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve sıradaki işe _başlamak kolaylaşıyor_"
+   }
+  },
+  {
+   "image": "images/source/7707618624894160142/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      440
+     ],
+     "src": "images/banque/homme-bibliotheque.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. _a messy space_",
+    "s": "clothes on the chair, dishes on the desk. your brain reads clutter as _unfinished work_",
+    "c": "clear one surface before you start"
+   },
+   "hu": {
+    "t": "5. _rendetlen környezet_",
+    "s": "ruhák a széken, mosatlan az asztalon. az agyad a rendetlenséget _befejezetlen munkának_ látja",
+    "c": "kezdés előtt rakj rendet egy felületen"
+   },
+   "sr": {
+    "t": "5. _neuredan prostor_",
+    "s": "odeća na stolici, sudovi na stolu. mozak nered čita kao _nezavršen posao_",
+    "c": "pre početka raščisti jednu površinu"
+   },
+   "it": {
+    "t": "5. _uno spazio in disordine_",
+    "s": "vestiti sulla sedia, piatti sulla scrivania. il cervello legge il disordine come _lavoro non finito_",
+    "c": "libera una superficie prima di iniziare"
+   },
+   "ro": {
+    "t": "5. _un spațiu dezordonat_",
+    "s": "haine pe scaun, vase pe birou. creierul citește dezordinea ca _muncă neterminată_",
+    "c": "eliberează o suprafață înainte să începi"
+   },
+   "pt-BR": {
+    "t": "5. _um espaço bagunçado_",
+    "s": "roupa na cadeira, louça na mesa. seu cérebro lê a bagunça como _trabalho inacabado_",
+    "c": "limpe uma superfície antes de começar"
+   },
+   "tr": {
+    "t": "5. _dağınık bir alan_",
+    "s": "sandalyede kıyafetler, masada bulaşıklar. beynin dağınıklığı _bitmemiş iş_ olarak okur",
+    "c": "başlamadan önce bir yüzeyi topla"
+   }
+  }
+ ]
+}

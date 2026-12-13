@@ -40,7 +40,7 @@ export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 export type Slide = {
-  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir" | "exercice";
+  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir" | "exercice" | "plan";
   /** Format « jour » (leg day, back day) : la couverture en puces sur une salle sombre. */
   jour?: boolean;
   /** Format « jour » : la photo de salle sombre en fond (exercice, slide Calyra sombre). */
@@ -65,6 +65,7 @@ export type Slide = {
   [langue: string]: unknown;
 };
 export type TexteCouverture = { texte: string; sous?: string };
+export type TextePlan = { focus: string; titre: string[]; chips: string; lignes: { nom: string; badge: string }[]; bonus: { titre: string; texte: string }; pied: string };
 export type TexteExercice = { nom: string; muscle: string; series: string };
 export type TexteMuscles = { titre: string[]; sous_titre: string; muscles: { nom: string; role: string }[]; pied: string };
 export type TexteGrille = { titre: string; sous_titre: string; cartes: { nom: string; detail: string }[]; pied: string };
@@ -74,7 +75,7 @@ export type Source = { source: string; modele?: string; prompt?: string; id?: st
 
 export type Post = {
   id: string;
-  format: "programme" | "liste" | "collage" | "jour";
+  format: "programme" | "liste" | "collage" | "jour" | "plan";
   source?: { url: string; vues: number; publie_le?: string; accroche: string };
   titre: Record<string, string>;
   legendes: Record<string, string>;
@@ -706,6 +707,105 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       textes.push(...bn);
       etincelle(ctx, gauche ? tx + 9 : tx - 9, yb + 102 - noteSt.taille * 0.3, 9);
     }
+  } else if (s.type === "plan") {
+    // Format « plan » (@kenziefit7) : une carte de séance, titre + italique, une ligne par exercice (vignette, nom, séries), un bonus.
+    const c = contenu<TextePlan>(s, langue);
+    const its = (s.items ?? []).filter((i): i is { image: string } => "image" in i);
+    if (!c?.focus || c.titre?.length !== 2 || !c.chips || !c.bonus || !c.pied) throw new Error(`${ou} : le plan : focus, titre en 2 parties, chips, bonus et pied`);
+    if (c.lignes?.length !== its.length || its.length < 4 || its.length > 6) throw new Error(`${ou} : le plan a 4 à 6 exercices, chacun avec son image et son texte`);
+    // En-tête : petite ligne, titre en deux temps (gras + italique rose), pastille de mots-clés.
+    police(ctx, POLICE.tiktokGras, 26, 0.18);
+    ctx.fillStyle = GRIS;
+    const wf = ctx.measureText(c.focus.toUpperCase()).width;
+    ctx.fillText(c.focus.toUpperCase(), (L - wf) / 2, 140);
+    textes.push({ x: (L - wf) / 2, y: 112, l: wf, h: 34, quoi: "la ligne du haut" });
+    let tt = 118;
+    const mesure = () => {
+      police(ctx, POLICE.titre, tt, -0.04);
+      const a = ctx.measureText(c.titre[0] + " ").width;
+      police(ctx, POLICE.texteItalique, tt * 1.08);
+      return [a, ctx.measureText(c.titre[1]).width];
+    };
+    let [wa, wb] = mesure();
+    while (wa + wb > 940 && tt > 60) { tt -= 4; [wa, wb] = mesure(); }
+    const x0 = (L - wa - wb) / 2;
+    police(ctx, POLICE.titre, tt, -0.04);
+    ctx.fillStyle = BRUN;
+    ctx.fillText(c.titre[0] + " ", x0, 290);
+    police(ctx, POLICE.texteItalique, tt * 1.08);
+    ctx.fillStyle = "#C9808F";
+    ctx.fillText(c.titre[1], x0 + wa, 290);
+    textes.push({ x: x0, y: 290 - tt, l: wa + wb, h: tt * 1.1, quoi: "le titre" });
+    police(ctx, POLICE.texteGras, 32, 0.05);
+    const wc = ctx.measureText(c.chips).width + 70;
+    if (wc > 940) throw new Error(`${ou} : les mots-clés du plan sont trop longs : raccourcis`);
+    rectArrondi(ctx, (L - wc) / 2, 330, wc, 62, 31);
+    ctx.strokeStyle = "#C9808F";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.fillStyle = BRUN;
+    ctx.fillText(c.chips, (L - wc) / 2 + 35, 372);
+    textes.push({ x: (L - wc) / 2 + 35, y: 338, l: wc - 70, h: 44, quoi: "les mots-clés" });
+    // La carte des exercices.
+    const n = its.length, ligneH = n >= 6 ? 168 : n === 5 ? 196 : 224;
+    const cy = 440, chh = n * ligneH + 30;
+    ctx.save();
+    ctx.shadowColor = "rgba(57,38,31,0.14)";
+    ctx.shadowBlur = 30;
+    ctx.shadowOffsetY = 10;
+    rectArrondi(ctx, 50, cy, 980, chh, 34);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fill();
+    ctx.restore();
+    for (const [i, it] of its.entries()) {
+      const y = cy + 15 + i * ligneH;
+      if (i) { ctx.fillStyle = "#EFD9DB"; ctx.fillRect(100, y - 1, 880, 2); }
+      ctx.fillStyle = "#C9808F";
+      ctx.beginPath();
+      ctx.arc(112, y + ligneH / 2, 27, 0, Math.PI * 2);
+      ctx.fill();
+      police(ctx, POLICE.titre, 34, 0);
+      ctx.fillStyle = "#FFFFFF";
+      const nm = String(i + 1);
+      ctx.fillText(nm, 112 - ctx.measureText(nm).width / 2, y + ligneH / 2 + 12);
+      const th = ligneH - 24, tw = Math.min(th * 1.333, 230);
+      await poser(ctx, it.image, { x: 160, y: y + 12, l: tw, h: th });
+      images.push({ x: 160, y: y + 12, l: tw, h: th, quoi: `la vignette ${i + 1}` });
+      const ln = c.lignes[i];
+      const bx = 160 + tw + 30;
+      police(ctx, POLICE.texteGras, 34);
+      const wb2 = ctx.measureText(ln.badge).width + 44;
+      const nomSt = ajuster(ctx, { normal: POLICE.titreGras, taille: 44, serrage: -0.02, couleur: BRUN }, [ln.nom], 960 - bx - wb2 - 20, "mot", ou, 0.7);
+      const ls = couper(ctx, nomSt, ln.nom, 960 - bx - wb2 - 20);
+      if (ls.length > 2) throw new Error(`${ou} : le nom « ${ln.nom} » fait ${ls.length} lignes (2 au plus) : raccourcis`);
+      textes.push(...ecrire(ctx, nomSt, ls, bx, y + ligneH / 2 + 12 - (ls.length - 1) * 24, 48, "gauche", "le nom"));
+      police(ctx, POLICE.texteGras, 34);
+      rectArrondi(ctx, 1000 - wb2, y + ligneH / 2 - 29, wb2, 58, 29);
+      ctx.fillStyle = BRUN;
+      ctx.fill();
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillText(ln.badge, 1000 - wb2 + 22, y + ligneH / 2 + 11);
+      textes.push({ x: 1000 - wb2 + 22, y: y + ligneH / 2 - 18, l: wb2 - 44, h: 40, quoi: "les séries" });
+    }
+    // Le bonus et le pied.
+    const by = cy + chh + 40;
+    rectArrondi(ctx, 50, by, 980, 190, 30);
+    ctx.fillStyle = "#F4D9DC";
+    ctx.fill();
+    police(ctx, POLICE.titreGras, 38, -0.01);
+    ctx.fillStyle = BRUN;
+    ctx.fillText(c.bonus.titre, 90, by + 62);
+    textes.push({ x: 90, y: by + 32, l: ctx.measureText(c.bonus.titre).width, h: 38, quoi: "le titre du bonus" });
+    const bst: Style = { normal: POLICE.texte, gras: POLICE.texteGras, taille: 38, couleur: BRUN };
+    const bl = couper(ctx, bst, c.bonus.texte, 880);
+    if (bl.length > 3) throw new Error(`${ou} : le bonus fait ${bl.length} lignes (3 au plus) : raccourcis`);
+    textes.push(...ecrire(ctx, bst, bl, 90, by + 112, 46, "gauche", "le texte du bonus"));
+    police(ctx, POLICE.texteItalique, 36);
+    ctx.fillStyle = GRIS;
+    const wp = ctx.measureText(c.pied).width;
+    ctx.fillText(c.pied, (L - wp) / 2, by + 190 + 70);
+    textes.push({ x: (L - wp) / 2, y: by + 190 + 40, l: wp, h: 36, quoi: "le pied" });
+    if (by + 190 + 80 > H - 40) throw new Error(`${ou} : le plan est trop haut`);
   } else if (s.type === "exercice") {
     const c = contenu<TexteExercice>(s, langue);
     if (!c?.nom || !c.muscle || !c.series) throw new Error(`${ou} : le nom, le muscle et les séries de l'exercice`);

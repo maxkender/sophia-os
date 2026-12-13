@@ -13,7 +13,10 @@
     "ro": "mituri mai tari decât orice film",
     "pl": "mity, które są lepsze niż jakikolwiek film",
     "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
-    "el": "μύθοι καλύτεροι από κάθε ταινία"
+    "el": "μύθοι καλύτεροι από κάθε ταινία",
+    "sr": "mitovi koji su bolji od bilo kog filma",
+    "cs": "mýty, co jsou lepší než jakýkoli film",
+    "pt-BR": "mitos melhores que qualquer filme"
   },
   "legendes": {
     "en": "long before cinema, people told stories this good around a fire.\n\nchinese legends, tales from across africa, the kalevala and the far north, polynesian myths and the epics of persia.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -26,7 +29,10 @@
     "ro": "cu mult înainte de cinema, oamenii spuneau povești la fel de bune în jurul focului.\n\nlegende chinezești, povești din toată africa, kalevala și nordul îndepărtat, mituri polineziene și epopeile persiei.\n\nalege una și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania",
     "pl": "na długo przed kinem ludzie opowiadali przy ogniu równie dobre historie.\n\nlegendy chińskie, opowieści z całej afryki, kalevala i daleka północ, mity polinezyjskie i eposy perskie.\n\nwybierz jeden i przeczytaj dziś wieczorem oryginał.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #folklor #historia",
     "sk": "dávno pred kinom ľudia rozprávali pri ohni príbehy, ktoré boli takéto dobré.\n\nčínske legendy, rozprávky z celej Afriky, Kalevala a ďaleký sever, polynézske mýty a perzské eposy.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola",
-    "el": "πολύ πριν από τον κινηματογράφο, οι άνθρωποι έλεγαν τόσο καλές ιστορίες γύρω από μια φωτιά.\n\nκινεζικοί θρύλοι, παραμύθια απ' όλη την Αφρική, η Καλεβάλα και ο μακρινός βορράς, πολυνησιακοί μύθοι και τα έπη της Περσίας.\n\nδιάλεξε ένα και διάβασε το πρωτότυπο απόψε.\n\nκράτα το για το επόμενο βράδυ σου με rabbit holes.\n\n#mythology #folklore #history #learning #μύθοι #ιστορία #studytok"
+    "el": "πολύ πριν από τον κινηματογράφο, οι άνθρωποι έλεγαν τόσο καλές ιστορίες γύρω από μια φωτιά.\n\nκινεζικοί θρύλοι, παραμύθια απ' όλη την Αφρική, η Καλεβάλα και ο μακρινός βορράς, πολυνησιακοί μύθοι και τα έπη της Περσίας.\n\nδιάλεξε ένα και διάβασε το πρωτότυπο απόψε.\n\nκράτα το για το επόμενο βράδυ σου με rabbit holes.\n\n#mythology #folklore #history #learning #μύθοι #ιστορία #studytok",
+    "sr": "mnogo pre bioskopa, ljudi su ovako dobre priče pričali oko vatre.\n\nkineske legende, priče iz cele Afrike, Kalevala i daleki sever, polinežanski mitovi i epovi Persije.\n\nizaberi jedan i večeras pročitaj original.\n\nsačuvaj ovo za sledeće noćno lutanje po netu.\n\n#mythology #folklore #history #curiosity #studytok #mitologija #istorija #balkan",
+    "cs": "dávno před kinem lidé vyprávěli u ohně stejně dobré příběhy.\n\nčínské legendy, příběhy z celé Afriky, Kalevala a daleký sever, polynéské mýty a perské eposy.\n\nvyber si jeden a přečti si dnes večer originál.\n\nulož si to na další noční králičí noru.\n\n#studytok #learning #mytologie #folklor #dejiny",
+    "pt-BR": "bem antes do cinema, as pessoas já contavam histórias tão boas quanto essas em volta do fogo.\n\nlendas chinesas, contos de toda a África, o Kalevala e o extremo norte, mitos polinésios e as epopeias da Pérsia.\n\nescolhe um e lê o original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #curiosidades #fyp"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -99,6 +105,18 @@
       "el": {
         "titre": "μύθοι καλύτεροι από\nκάθε ταινία",
         "sous_titre": "πριν τον κινηματογράφο"
+      },
+      "sr": {
+        "titre": "mitovi koji su bolji\nod bilo kog filma",
+        "sous_titre": "pričano mnogo pre bioskopa"
+      },
+      "cs": {
+        "titre": "mýty, co jsou lepší\nnež jakýkoli film",
+        "sous_titre": "dávno před kinem"
+      },
+      "pt-BR": {
+        "titre": "mitos melhores que\nqualquer filme",
+        "sous_titre": "contados antes do cinema"
       }
     },
     {
@@ -267,6 +285,51 @@
           "Ο θρύλος του Λευκού Φιδιού",
           "Η Τζινγκουέι γεμίζει τη θάλασσα"
         ]
+      },
+      "sr": {
+        "titre": "Kineske legende",
+        "sujets": [
+          "Pangu",
+          "Nüva",
+          "Hou I i deset sunaca",
+          "Čange i Mesec",
+          "Pastir i tkalja",
+          "Žadni car",
+          "Zmajevi kraljevi",
+          "Osam besmrtnika",
+          "Legenda o Beloj zmiji",
+          "Đingve puni more"
+        ]
+      },
+      "cs": {
+        "titre": "Čínské legendy",
+        "sujets": [
+          "Pchan-ku",
+          "Nü-wa",
+          "Chou I a deset sluncí",
+          "Čchang-e a Měsíc",
+          "Pastýř a tkadlena",
+          "Nefritový císař",
+          "Dračí králové",
+          "Osm nesmrtelných",
+          "Legenda o Bílém hadovi",
+          "Ťing-wej zasypávající moře"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Lendas chinesas",
+        "sujets": [
+          "Pangu",
+          "Nüwa",
+          "Hou Yi e os dez sóis",
+          "Chang'e e a Lua",
+          "O Vaqueiro e a Tecelã",
+          "O Imperador de Jade",
+          "Os Reis Dragões",
+          "Os Oito Imortais",
+          "A Lenda da Serpente Branca",
+          "Jingwei enchendo o mar"
+        ]
       }
     },
     {
@@ -423,6 +486,48 @@
           "Το κουτί με τις ιστορίες του Νιάμε",
           "Γιατί ο ουρανός είναι μακριά",
           "Η χελώνα και τα πουλιά"
+        ]
+      },
+      "sr": {
+        "titre": "Priče iz Afrike",
+        "sujets": [
+          "Epos o Sundiati",
+          "Kintu i Nambi",
+          "Mami Vata",
+          "Unkulunkulu",
+          "Mbombo",
+          "Aido-Hvedo",
+          "Njamina kutija priča",
+          "Zašto je nebo daleko",
+          "Kornjača i ptice"
+        ]
+      },
+      "cs": {
+        "titre": "Příběhy z Afriky",
+        "sujets": [
+          "Epos o Sundjatovi",
+          "Kintu a Nambi",
+          "Mami Wata",
+          "Unkulunkulu",
+          "Mbombo",
+          "Aido-Hwedo",
+          "Nyamova truhla příběhů",
+          "Proč je nebe tak daleko",
+          "Želva a ptáci"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Contos da África",
+        "sujets": [
+          "A Epopeia de Sundiata",
+          "Kintu e Nambi",
+          "Mami Wata",
+          "Unkulunkulu",
+          "Mbombo",
+          "Aido-Hwedo",
+          "A Caixa de Histórias de Nyame",
+          "Por que o céu é tão longe",
+          "A Tartaruga e os pássaros"
         ]
       }
     },
@@ -592,6 +697,51 @@
           "Μπεάιβι, ο ήλιος των Σάμι",
           "Σαουλέ, ο ήλιος των Βαλτών"
         ]
+      },
+      "sr": {
+        "titre": "Kalevala i Sever",
+        "sujets": [
+          "Kalevala",
+          "Väinämöinen",
+          "Sampo",
+          "Louhi",
+          "Ilmarinen",
+          "Lemminkäinen",
+          "Ukko",
+          "Revontulet, lisičja svetla",
+          "Beaivi, saamsko Sunce",
+          "Saulė, baltičko Sunce"
+        ]
+      },
+      "cs": {
+        "titre": "Kalevala a Sever",
+        "sujets": [
+          "Kalevala",
+          "Väinämöinen",
+          "Sampo",
+          "Louhi",
+          "Ilmarinen",
+          "Lemminkäinen",
+          "Ukko",
+          "Revontulet, liščí ohně",
+          "Beaivi, sámské slunce",
+          "Saulė, baltské slunce"
+        ]
+      },
+      "pt-BR": {
+        "titre": "O Kalevala e o Norte",
+        "sujets": [
+          "O Kalevala",
+          "Väinämöinen",
+          "O Sampo",
+          "Louhi",
+          "Ilmarinen",
+          "Lemminkäinen",
+          "Ukko",
+          "Revontulet, os fogos da raposa",
+          "Beaivi, o Sol sámi",
+          "Saulė, o Sol báltico"
+        ]
       }
     },
     {
@@ -671,6 +821,27 @@
         "paragraphes": [
           "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ στο τέλος. ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
           "10 λεπτά τη μέρα και κάθε μύθος έχει πια την ιστορία του."
+        ]
+      },
+      "sr": {
+        "titre": "gde ovo učim",
+        "paragraphes": [
+          "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori, a posle sledi mali kviz. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "10 minuta dnevno, i sad svaki mit dolazi sa svojom istorijom."
+        ]
+      },
+      "cs": {
+        "titre": "kde se to učím",
+        "paragraphes": [
+          "Sophia mi dává denně jednu lekci od skutečných profesorů a po ní malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "10 minut denně a ke každému mýtu teď znám i jeho historii."
+        ]
+      },
+      "pt-BR": {
+        "titre": "onde eu aprendo isso",
+        "paragraphes": [
+          "a Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
+          "10 minutos por dia, e agora todo mito vem com a sua história."
         ]
       }
     },
@@ -840,6 +1011,51 @@
           "Ρόνγκο",
           "Ταάροα"
         ]
+      },
+      "sr": {
+        "titre": "Polinežanski mitovi",
+        "sujets": [
+          "Rangi i Papa",
+          "Tāne",
+          "Tangaroa",
+          "Hina",
+          "Hawaiki",
+          "Kamapuaʻa",
+          "Menehune",
+          "Tiki",
+          "Rongo",
+          "Taʻaroa"
+        ]
+      },
+      "cs": {
+        "titre": "Polynéské mýty",
+        "sujets": [
+          "Rangi a Papa",
+          "Tāne",
+          "Tangaroa",
+          "Hina",
+          "Hawaiki",
+          "Kamapuaʻa",
+          "Menehune",
+          "Tiki",
+          "Rongo",
+          "Taʻaroa"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mitos polinésios",
+        "sujets": [
+          "Rangi e Papa",
+          "Tāne",
+          "Tangaroa",
+          "Hina",
+          "Hawaiki",
+          "Kamapuaʻa",
+          "Os Menehune",
+          "Tiki",
+          "Rongo",
+          "Taʻaroa"
+        ]
       }
     },
     {
@@ -1008,6 +1224,51 @@
           "Σινμπάντ ο Ναυτικός",
           "Χίλιες και μία νύχτες"
         ]
+      },
+      "sr": {
+        "titre": "Persijski epovi",
+        "sujets": [
+          "Šahname",
+          "Rustam",
+          "Simurg",
+          "Zal",
+          "Džamšidova čaša",
+          "Ptica Huma",
+          "Peri",
+          "Šeherezada",
+          "Sinbad Moreplovac",
+          "Hiljadu i jedna noć"
+        ]
+      },
+      "cs": {
+        "titre": "Perské eposy",
+        "sujets": [
+          "Šáhnáme",
+          "Rostam",
+          "Simurgh",
+          "Zál",
+          "Džamšídův pohár",
+          "Pták Húma",
+          "Péri",
+          "Šeherezáda",
+          "Sindibád námořník",
+          "Tisíc a jedna noc"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Epopeias da Pérsia",
+        "sujets": [
+          "O Shahnameh",
+          "Rostam",
+          "O Simurgh",
+          "Zal",
+          "A Taça de Jamshid",
+          "A Ave Huma",
+          "As Peris",
+          "Xerazade",
+          "Simbad, o Marujo",
+          "As Mil e Uma Noites"
+        ]
       }
     },
     {
@@ -1055,6 +1316,18 @@
       "el": {
         "texte": "κράτα το και διάλεξε έναν μύθο για απόψε. βρες την πιο παλιά εκδοχή που υπάρχει, όχι αυτή της ταινίας.",
         "gras": "Ή.. προσπέρασε τις καλύτερες ιστορίες όλων των εποχών."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i izaberi jedan mit za večeras. pronađi najstariju verziju koju možeš, a ne crtanu.",
+        "gras": "ILI.. i dalje skroluj pored najboljih priča ikada ispričanih."
+      },
+      "cs": {
+        "texte": "ulož si to a vyber si jeden mýtus na dnešní noc. najdi nejstarší verzi, kterou seženeš, ne tu z kreslené pohádky.",
+        "gras": "NEBO.. dál scrolluj kolem nejlepších příběhů, jaké kdy byly vyprávěny."
+      },
+      "pt-BR": {
+        "texte": "salva isso e escolhe um mito pra hoje à noite. acha a versão mais antiga que conseguir, não a do desenho.",
+        "gras": "OU.. ignora as melhores histórias que já existiram."
       }
     }
   ]

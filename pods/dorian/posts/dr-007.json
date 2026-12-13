@@ -26,7 +26,8 @@
   "fr": "10/10 compétences à apprendre si tu t'ennuies vite",
   "hr": "10/10 vještina za naučiti ako ti brzo dosadi",
   "lt": "10/10 įgūdžių išmokti, jei greitai nuobodžiauji",
-  "lv": "10/10 prasmes, ko apgūt, ja tev ātri kļūst garlaicīgi"
+  "lv": "10/10 prasmes, ko apgūt, ja tev ātri kļūst garlaicīgi",
+  "es-419": "10/10 habilidades para aprender si te aburres rápido"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -47,7 +48,8 @@
   "fr": "#compétences #developpementpersonnel #niche #culturegénérale",
   "hr": "#vještine #samorazvoj #znanje #niša",
   "lt": "#įgūdžiai #savitobulėjimas #žinios #nišinis",
-  "lv": "#prasmes #pašattīstība #zināšanas #niša"
+  "lv": "#prasmes #pašattīstība #zināšanas #niša",
+  "es-419": "#habilidades #crecimientopersonal #aprender #nicho"
  },
  "musique": {
   "titre": "nhạc nền - Gia Đình Huấn Hoa Hồng",
@@ -151,6 +153,11 @@
     "titre": "10/10 prasmes, ko apgūt, ja tev ātri kļūst garlaicīgi",
     "image": "images/cerveau-30.jpg",
     "legende": "(talants nav vajadzīgs)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades para aprender si te aburres rápido",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(no hace falta talento)"
    }
   },
   {
@@ -249,6 +256,11 @@
     "titre": "Žonglēšana",
     "texte": "trīs bumbiņas, desmit minūtes dienā. lielākā daļa apgūst pamata kaskādi dažās dienās, un tā ir labākā atpūta tavām smadzenēm",
     "image": "images/jonglage.jpg"
+   },
+   "es-419": {
+    "titre": "Malabares",
+    "texte": "tres pelotas, diez minutos al día. casi todos logran la cascada básica en unos días, y es el mejor descanso que le puedes dar a tu cerebro",
+    "image": "images/jonglage.jpg"
    }
   },
   {
@@ -346,6 +358,11 @@
    "lv": {
     "titre": "Morzes ābece",
     "texte": "mācies to pēc skaņas, nevis pēc punktiem un svītrām. sos ir trīs īsi, trīs gari, trīs īsi. kad to zini, dzirdi to visur",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "es-419": {
+    "titre": "Código morse",
+    "texte": "apréndelo de oído, no con puntos y rayas. sos son tres cortos, tres largos, tres cortos. cuando lo sabes, lo escuchas en todos lados",
     "image": "images/objets/manipulateur-morse.png"
    }
   },
@@ -446,6 +463,11 @@
     "titre": "Viena nodarbība dienā ar Sophia",
     "texte": "10 minūtes, īsta profesora rakstīta nodarbība, pēc tam tests, lai paliek atmiņā. katru dienu jauna tēma, tāpēc nekad nav garlaicīgi",
     "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. un tema nuevo cada día, así que nunca te aburres",
+    "telephone": "accueil"
    }
   },
   {
@@ -544,6 +566,11 @@
     "titre": "Rēķināšana galvā",
     "texte": "sāc ar 11 triku: saskaiti abus ciparus un summu ieliec vidū. 34 × 11 = 374. pēc tam iemācies kvadrātus līdz 25",
     "image": "images/heraclite-sphere.jpg"
+   },
+   "es-419": {
+    "titre": "Cálculo mental",
+    "texte": "empieza con el truco del 11: suma los dos dígitos y pon el resultado en medio. 34 × 11 = 374. luego apréndete los cuadrados hasta el 25",
+    "image": "images/heraclite-sphere.jpg"
    }
   },
   {
@@ -641,6 +668,11 @@
    "lv": {
     "titre": "Aklā rakstīšana",
     "texte": "nekad neskaties uz tastatūru. 15 minūtes dienā dažas nedēļas, un uz visiem laikiem beigsi rakstīt ar diviem pirkstiem",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "es-419": {
+    "titre": "Escribir sin ver el teclado",
+    "texte": "nunca mires el teclado. 15 minutos al día por unas semanas y dejas para siempre de escribir con dos dedos",
     "image": "images/machine-ecrire-scene.jpg"
    }
   }

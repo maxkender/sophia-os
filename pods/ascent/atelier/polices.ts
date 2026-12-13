@@ -26,6 +26,8 @@ export const POLICE = {
   livreGrec: "AS Livre Grec",
   /** Son gabarit « papier crème » (Rabbit Holes Worth Falling Down, 11/12) : son texte en Inter Display (opsz 32, grec compris). */
   papier: "AS Papier",
+  /** Son gras du gabarit papier (« **Books like:** », 12/12) : Inter Display SemiBold. */
+  papierGras: "AS Papier Gras",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "InstrumentSerif-Regular.ttf"), POLICE.titre);
@@ -38,3 +40,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-LightItalic.ttf"),
 GlobalFonts.registerFromPath(join(DOSSIER, "CrimsonText-Regular.ttf"), POLICE.livre);
 GlobalFonts.registerFromPath(join(DOSSIER, "EBGaramond-Regular.ttf"), POLICE.livreGrec);
 GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-Regular.ttf"), POLICE.papier);
+GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-SemiBold.ttf"), POLICE.papierGras);

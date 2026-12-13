@@ -1,0 +1,494 @@
+{
+ "post_id": "7699800819348016402",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_37a17b24.jpg"
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_01681f8e.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 24,
+      "y": 690,
+      "l": 760,
+      "taille": 50,
+      "texte": "tēja katrai kaitinošai lietai, ko dara tavs ķermenis"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "pietūkušas acis no rīta",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[kumelīte]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "izdzer tasi, tad uzliec atdzisušos tējas maisiņus uz acīm."
+     },
+     {
+      "t": "image",
+      "x": 524,
+      "y": 557,
+      "l": 425,
+      "h": 532,
+      "source": "sources/7699800819348016402_2.jpg",
+      "boite": [
+       524,
+       557,
+       425,
+       532
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "menstruāciju sāpes",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[aveņu lapas]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "tradicionāli izmanto cikla atbalstam. sāc dzert dažas dienas iepriekš."
+     },
+     {
+      "t": "image",
+      "x": 520,
+      "y": 542,
+      "l": 379,
+      "h": 502,
+      "source": "sources/7699800819348016402_3.jpg",
+      "boite": [
+       520,
+       542,
+       379,
+       502
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "pēcpusdienas nogurums",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[tie guan yin]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "ķīniešu ulun tēja: ziedu, krēmīga, maigs kofeīns. vienu lapu var plaucēt atkal un atkal."
+     },
+     {
+      "t": "image",
+      "x": 540,
+      "y": 541,
+      "l": 405,
+      "h": 541,
+      "source": "sources/7699800819348016402_4.jpg",
+      "boite": [
+       540,
+       541,
+       405,
+       541
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "nervoza un satraukta",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[ivana tēja]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "krievu ugunspuķes tēja: mājīga melnās tējas garša, bez trīcošām rokām."
+     },
+     {
+      "t": "image",
+      "x": 521,
+      "y": 541,
+      "l": 418,
+      "h": 555,
+      "source": "sources/7699800819348016402_5.jpg",
+      "boite": [
+       521,
+       541,
+       418,
+       555
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 54,
+      "texte": "smagums pēc\ntreknas maltītes",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[puer]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "izturēta tēja no Juņnaņas, ko Ķīnā tradicionāli dzer pēc smagas maltītes."
+     },
+     {
+      "t": "image",
+      "x": 521,
+      "y": 550,
+      "l": 412,
+      "h": 547,
+      "source": "sources/7699800819348016402_6.jpg",
+      "boite": [
+       521,
+       550,
+       412,
+       547
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 54,
+      "texte": "pinnes uz zoda\npirms mēnešreizēm",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[zaļā mētra]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "populārs rituāls cikla laikā. divas tases dienā."
+     },
+     {
+      "t": "image",
+      "x": 523,
+      "y": 522,
+      "l": 401,
+      "h": 531,
+      "source": "sources/7699800819348016402_7.jpg",
+      "boite": [
+       523,
+       522,
+       401,
+       531
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 240,
+      "l": 960,
+      "taille": 54,
+      "texte": "kafijas iekrāsoti zobi",
+      "align": "centre"
+     },
+     {
+      "t": "fleche",
+      "x1": 523,
+      "y1": 372,
+      "x2": 523,
+      "y2": 474,
+      "epaisseur": 2,
+      "pointe": 0
+     },
+     {
+      "t": "texte",
+      "x": 66,
+      "y": 560,
+      "l": 440,
+      "taille": 40,
+      "texte": "[baltā tēja]"
+     },
+     {
+      "t": "texte",
+      "x": 72,
+      "y": 630,
+      "l": 430,
+      "taille": 31,
+      "texte": "visgaišākā tēja, kāda vien ir. tavi zobi to gandrīz nepamanīs."
+     },
+     {
+      "t": "image",
+      "x": 524,
+      "y": 542,
+      "l": 410,
+      "h": 512,
+      "source": "sources/7699800819348016402_8.jpg",
+      "boite": [
+       524,
+       542,
+       410,
+       512
+      ]
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_3f44d608.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 690,
+      "l": 1000,
+      "taille": 44,
+      "texte": "un pret smadzeņu miglu pulksten 15?"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 780,
+      "l": 1000,
+      "taille": 34,
+      "texte": "tase tējas un 5 minūtes [[Sophia lietotnē]] skrolēšanas vietā. šodien: kāpēc renesanse sākās Itālijā"
+     },
+     {
+      "t": "image",
+      "x": 38,
+      "y": 1010,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

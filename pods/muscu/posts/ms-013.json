@@ -78,16 +78,17 @@
     {
       "image": "images/source/7540708622687407382/1.jpg",
       "effacer": {
-        "zones": [
+        "zones": [],
+        "seuil": 60,
+        "dilate": 8,
+        "tout": [
           [
-            150,
-            5,
-            780,
+            10,
+            0,
+            1060,
             280
           ]
-        ],
-        "seuil": 60,
-        "dilate": 8
+        ]
       },
       "blocs": [
         {
@@ -123,7 +124,7 @@
           }
         }
       ],
-      "fond": "images/fond/7540708622687407382/1.jpg"
+      "fond": "images/fond/7540708622687407382/1-vide.jpg"
     },
     {
       "image": "images/source/7540708622687407382/2.jpg",

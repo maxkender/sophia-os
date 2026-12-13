@@ -47,7 +47,7 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche", Style> = {
+const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow", Style> = {
   gras: { police: POLICE.inter, taille: 100, espace: -0.02, pas: 1.08, min: 0.45, lignes: 3 },
   titre: { police: POLICE.noir, taille: 160, espace: -0.03, pas: 1.05, min: 0.4, lignes: 2 },
   fin: { police: POLICE.texte, taille: 38, espace: 0, pas: 1.15, min: 0.55, lignes: 1 },
@@ -58,6 +58,8 @@ const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "c
   capitales: { police: POLICE.grand, taille: 120, espace: 0, pas: 1.0, min: 0.4, lignes: 1, casse: "majuscules" },
   // ses titres d'exercice en italique étroit (« Couch Stretch ») : Oswald penché au rendu (`penche`).
   penche: { police: POLICE.grand, taille: 76, espace: 0, pas: 1.0, min: 0.45, lignes: 1 },
+  // les légendes en capitales de @guiafitness69 (« TIENE FUERZA / DE SOBRA », « ENDOMORFO ») : Barlow Bold.
+  barlow: { police: POLICE.barlow, taille: 72, espace: 0, pas: 1.26, min: 0.45, lignes: 2, casse: "majuscules" },
 };
 /** Ses couleurs (relevées le 02/12). */
 const NOIR = "#0B0B0B";
@@ -69,7 +71,7 @@ const VERT = "#137F21";
 export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche";
 export type Zone = {
   id: string;
-  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
+  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "capitales" | "penche" | "barlow" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -86,6 +88,10 @@ export type Zone = {
   boites?: Record<string, [number, number, number, number]>;
   /** Sa police plus étroite que la nôtre : le texte resserré en largeur (0,78 = 78 %), mesuré sur ses lettres. */
   etroit?: number;
+  /** Un halo blanc autour des lettres (flou en px) : son titre lumineux sur fond noir. */
+  lueur?: number;
+  /** Un premier plan de sa slide (x1, y1, x2, y2, …) redessiné par-dessus le texte : son titre passe derrière la tête. */
+  devant?: number[];
   /** L'inclinaison de l'italique (cisaillement, 0,2 ≈ 11°) ; par défaut 0,2 pour `penche`. */
   penche?: number;
   /** `pilule` : la boîte repeinte en noir sous le texte (l'intérieur de sa pastille), si elle diffère de `box`. */
@@ -134,7 +140,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche"]);
+const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand", "capitales", "penche", "barlow"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -794,7 +800,22 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.transform(ex, 0, -k, 1, lx * (1 - ex) + k * by, 0);
         ctx.fillText(ln, lx, by);
         ctx.restore();
+      } else if (z.lueur) {
+        ctx.save();
+        ctx.shadowColor = "rgba(255,255,255,0.95)";
+        ctx.shadowBlur = z.lueur;
+        for (let p = 0; p < 3; p++) ctx.fillText(ln, lx, by);
+        ctx.restore();
       } else ctx.fillText(ln, lx, by);
+    }
+    if (z.devant && src) {
+      ctx.save();
+      ctx.beginPath();
+      for (let p = 0; p < z.devant.length; p += 2) (p ? ctx.lineTo : ctx.moveTo).call(ctx, z.devant[p], z.devant[p + 1]);
+      ctx.closePath();
+      ctx.clip();
+      ctx.drawImage(src, 0, 0);
+      ctx.restore();
     }
     ctx.letterSpacing = "0px";
   }

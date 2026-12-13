@@ -222,6 +222,7 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
     } else {
       const taille = t.taille ?? 36;
       ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
+      ctx.fillStyle = t.couleur ?? "#ffffff";
       ctx.shadowColor = "rgba(0,0,0,0.55)";
       ctx.shadowBlur = 6;
       ctx.shadowOffsetY = 1;

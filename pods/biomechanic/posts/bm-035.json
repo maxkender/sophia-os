@@ -1,0 +1,670 @@
+{
+ "id": "bm-035",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7705815924489653525",
+  "vues": 104500,
+  "publie_le": "2026-11-08",
+  "accroche": "Eyes / Skin / Brain / Energy : une partie du corps, trois aliments (collage sans texte sur fond bleu)"
+ },
+ "titre": {
+  "en": "brain food tierlist for optimal health",
+  "it": "tierlist del cibo per il cervello",
+  "hu": "agyétel tierlist az egészségért",
+  "sr": "tierlista hrane za mozak",
+  "ro": "tierlist hrană pentru creier",
+  "de": "gehirnfutter tierlist für deine gesundheit",
+  "tr": "sağlık için beyin gıdası tier listesi"
+ },
+ "legendes": {
+  "en": "what do you eat before studying? 🧠 #brain #health #biohacking #nutrition #wellness",
+  "it": "cosa mangi prima di studiare? 🧠 #cervello #salute #biohacking #nutrizione #benessere",
+  "hu": "mit eszel tanulás előtt? 🧠 #agy #egészség #biohacking #táplálkozás #wellness",
+  "sr": "šta jedeš pre učenja? 🧠 #mozak #zdravlje #biohacking #ishrana #wellness",
+  "ro": "ce mănânci înainte să înveți? 🧠 #creier #sănătate #biohacking #nutriție #wellness",
+  "de": "was isst du vor dem lernen? 🧠 #gehirn #gesundheit #biohacking #ernährung #wellness",
+  "tr": "ders çalışmadan önce ne yiyorsun? 🧠 #beyin #sağlık #biohacking #beslenme #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 13/12 (règle du 09/12) du post prouvé de @evofaceprime 7705815924489653525 (104,5 k vues, 08/11, 4 slides). Son format (collage sans texte sur fond bleu : yeux → carotte, épinards, œuf ; peau → amandes, tomate, orange ; cerveau → myrtilles, noix, chocolat noir ; énergie → banane, dattes, miel) est refait au gabarit exact de @thebiomechanic : thème cerveau et énergie, en tier list F→S, avec nos faits. Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 9, A tier) « A Breakfast You Tracked » : photo de repas de la banque (œufs brouillés, pain grillé), sans logo, l'appli nommée une fois avec le mot appli, calories et protéines estimées. Faits : glucides et humeur, 31 études, 1 259 participants, pas d'amélioration de l'humeur et plus de fatigue et moins de vigilance dans l'heure (Mantantzis et al., Neurosci Biobehav Rev 2019) ; le mythe des carottes et de la vision nocturne vient de la propagande britannique de la Seconde Guerre mondiale qui cachait le radar (Smithsonian Magazine, 2013 ; Royal Air Force) ; flavanols du cacao et attention, effets aigus dans de petits essais (Field et al., Physiol Behav 2011 ; Scholey et al., J Psychopharmacol 2010) ; dattes ~63-66 g de sucres pour 100 g avec fibres et potassium (USDA) ; bananes aussi efficaces qu'une boisson sportive sur 75 km de vélo (Nieman et al., PLoS One 2012) ; lutéine des légumes verts concentrée dans la macula (NIH ODS ; Bernstein et al., Prog Retin Eye Res 2016) ; noix, seule noix courante riche en ALA, et meilleurs scores cognitifs dans NHANES (Arab & Ang, J Nutr Health Aging 2015, observationnel) ; choline et synthèse de l'acétylcholine (NIH ODS, fiche choline) ; le DHA est le principal oméga-3 du cerveau (NIH ODS, fiche oméga-3) ; deux portions de poisson par semaine dont une grasse (NHS, Eat well). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/stress.jpg",
+   "en": {
+    "lignes": [
+     "Brain Food Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Cervello",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Agyétel Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista za Mozak",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Creier",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Gehirnfutter Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Beyin Gıdası Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-donuts.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Sugar For An Energy Boost",
+    "paragraphes": [
+     "A review of 31 studies found that sugar doesn't lift your mood, and within an hour people felt more tired and less alert.",
+     "Before a long study session, pick something with protein and fibre instead."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Zucchero per Avere Energia",
+    "paragraphes": [
+     "Una revisione di 31 studi ha visto che lo zucchero non migliora l'umore, e dopo un'ora le persone si sentivano più stanche e meno attente.",
+     "Prima di una lunga sessione di studio, scegli qualcosa con proteine e fibre."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Cukor az Energiáért",
+    "paragraphes": [
+     "31 vizsgálat áttekintése szerint a cukor nem javít a hangulaton, egy órán belül pedig fáradtabbnak és kevésbé éberek érezték magukat az emberek.",
+     "Hosszú tanulás előtt inkább valami fehérjéset és rostosat válassz."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Šećer za Energiju",
+    "paragraphes": [
+     "Pregled 31 studije pokazao je da šećer ne popravlja raspoloženje, a za sat vremena ljudi su se osećali umornije i manje budno.",
+     "Pre dugog učenja izaberi nešto sa proteinima i vlaknima."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Zahăr pentru Energie",
+    "paragraphes": [
+     "O analiză a 31 de studii a arătat că zahărul nu îți ridică starea, iar în decurs de o oră oamenii se simțeau mai obosiți și mai puțin atenți.",
+     "Înainte de o sesiune lungă de învățat, alege ceva cu proteine și fibre."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Zucker Als Energieschub",
+    "paragraphes": [
+     "Eine Auswertung von 31 Studien fand, dass Zucker die Stimmung nicht hebt, und nach einer Stunde fühlten sich die Leute müder und weniger wach.",
+     "Vor einer langen Lernsession nimm lieber etwas mit Eiweiß und Ballaststoffen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Enerji İçin Şeker",
+    "paragraphes": [
+     "31 çalışmayı inceleyen bir derleme, şekerin ruh halini yükseltmediğini, bir saat içinde insanların daha yorgun ve daha az dikkatli hissettiğini buldu.",
+     "Uzun bir ders çalışmasından önce protein ve lif içeren bir şey seç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-carottes.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "C",
+    "nom": "Carrots For Night Vision",
+    "paragraphes": [
+     "The idea that carrots let you see in the dark was spread by the British in World War II to hide their new radar.",
+     "Carrots do help keep normal eyesight, but only if you were short on vitamin A to begin with."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Carote per Vedere al Buio",
+    "paragraphes": [
+     "L'idea che le carote facciano vedere al buio fu diffusa dagli inglesi nella Seconda guerra mondiale per nascondere il loro nuovo radar.",
+     "Le carote aiutano a mantenere una vista normale, ma solo se ti mancava la vitamina A."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Répa az Éjszakai Látásért",
+    "paragraphes": [
+     "Azt, hogy a répától látni a sötétben, a britek terjesztették a második világháborúban, hogy eltitkolják új radarjukat.",
+     "A répa segít megőrizni a normál látást, de csak akkor, ha eleve kevés volt az A-vitaminod."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Šargarepa za Noćni Vid",
+    "paragraphes": [
+     "Ideju da šargarepa pomaže da vidiš u mraku širili su Britanci u Drugom svetskom ratu da sakriju svoj novi radar.",
+     "Šargarepa pomaže da vid ostane normalan, ali samo ako ti je nedostajalo vitamina A."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Morcovi pentru Vedere Noaptea",
+    "paragraphes": [
+     "Ideea că morcovii te fac să vezi în întuneric a fost răspândită de britanici în Al Doilea Război Mondial, ca să-și ascundă noul radar.",
+     "Morcovii ajută la menținerea unei vederi normale, dar doar dacă aveai lipsă de vitamina A."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Karotten Für Nachtsicht",
+    "paragraphes": [
+     "Die Idee, dass Karotten im Dunkeln sehen lassen, verbreiteten die Briten im Zweiten Weltkrieg, um ihr neues Radar zu verbergen.",
+     "Karotten helfen, normal zu sehen, aber nur, wenn dir vorher Vitamin A gefehlt hat."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Gece Görüşü İçin Havuç",
+    "paragraphes": [
+     "Havucun karanlıkta görmeyi sağladığı fikrini İngilizler, yeni radarlarını gizlemek için İkinci Dünya Savaşı'nda yaydı.",
+     "Havuç normal görmeyi korumaya yardım eder, ama sadece A vitamini eksikliğin varsa."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-chocolat.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Dark Chocolate For Focus",
+    "paragraphes": [
+     "Dark chocolate has a little caffeine and cocoa flavanols, and small studies show short-lived boosts in attention, not a smarter brain.",
+     "A couple of squares is a treat, not a study strategy."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Cioccolato Fondente per la Concentrazione",
+    "paragraphes": [
+     "Il cioccolato fondente ha un po' di caffeina e flavanoli del cacao, e piccoli studi mostrano brevi aumenti dell'attenzione, non un cervello più intelligente.",
+     "Un paio di quadratini sono uno sfizio, non una strategia di studio."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Étcsoki a Koncentrációért",
+    "paragraphes": [
+     "Az étcsokiban van egy kis koffein és kakaóflavanol, és kis vizsgálatok rövid ideig tartó figyelemjavulást mutatnak, nem okosabb agyat.",
+     "Pár kocka csemege, nem tanulási stratégia."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Crna Čokolada za Fokus",
+    "paragraphes": [
+     "Crna čokolada ima malo kofeina i flavanola iz kakaa, a male studije pokazuju kratkotrajan bolji fokus, ne pametniji mozak.",
+     "Par kockica je poslastica, a ne strategija za učenje."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Ciocolată Neagră pentru Concentrare",
+    "paragraphes": [
+     "Ciocolata neagră are puțină cofeină și flavanoli din cacao, iar studii mici arată o atenție mai bună pe termen scurt, nu un creier mai deștept.",
+     "Câteva pătrățele sunt un răsfăț, nu o strategie de învățat."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Zartbitter Für Den Fokus",
+    "paragraphes": [
+     "Zartbitterschokolade hat etwas Koffein und Kakao-Flavanole, und kleine Studien zeigen kurze Schübe an Aufmerksamkeit, kein klügeres Gehirn.",
+     "Ein paar Stückchen sind ein Genuss, keine Lernstrategie."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Odak İçin Bitter Çikolata",
+    "paragraphes": [
+     "Bitter çikolatada biraz kafein ve kakao flavanolleri vardır; küçük çalışmalar daha zeki bir beyin değil, kısa süreli dikkat artışı gösteriyor.",
+     "Birkaç kare bir keyif, ders çalışma stratejisi değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-dattes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "C",
+    "nom": "Dates For Quick Energy",
+    "paragraphes": [
+     "Dates are about two-thirds sugar, but they come with fibre and potassium, unlike sweets.",
+     "Two or three before a workout is a smart snack. A whole box is a lot of sugar."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Datteri per un'Energia Rapida",
+    "paragraphes": [
+     "I datteri sono circa per due terzi zucchero, ma portano anche fibre e potassio, a differenza delle caramelle.",
+     "Due o tre prima dell'allenamento sono uno spuntino furbo. Una scatola intera è tanto zucchero."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Datolya a Gyors Energiáért",
+    "paragraphes": [
+     "A datolya kb. kétharmad részben cukor, de a cukorkával ellentétben rostot és káliumot is ad.",
+     "Kettő-három edzés előtt okos nasi. Egy egész doboz már sok cukor."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Urme za Brzu Energiju",
+    "paragraphes": [
+     "Urme su oko dve trećine šećer, ali za razliku od bombona donose i vlakna i kalijum.",
+     "Dve ili tri pre treninga su pametna užina. Cela kutija je mnogo šećera."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Curmale pentru Energie Rapidă",
+    "paragraphes": [
+     "Curmalele sunt cam două treimi zahăr, dar spre deosebire de bomboane aduc și fibre și potasiu.",
+     "Două-trei înainte de antrenament sunt o gustare deșteaptă. O cutie întreagă e mult zahăr."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Datteln Für Schnelle Energie",
+    "paragraphes": [
+     "Datteln bestehen zu etwa zwei Dritteln aus Zucker, bringen aber anders als Süßigkeiten auch Ballaststoffe und Kalium mit.",
+     "Zwei oder drei vor dem Training sind ein schlauer Snack. Eine ganze Schachtel ist viel Zucker."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Hızlı Enerji İçin Hurma",
+    "paragraphes": [
+     "Hurma yaklaşık üçte iki oranında şekerdir ama şekerlemelerin aksine lif ve potasyum da verir.",
+     "Antrenmandan önce iki üç tane akıllıca bir atıştırmalıktır. Bütün bir kutu çok şeker demek."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-banane.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Banana Before Training",
+    "paragraphes": [
+     "In a 75 km cycling study, eating bananas kept performance as high as a sports drink did.",
+     "Easy to carry, easy to digest, and no label to read."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Una Banana Prima dell'Allenamento",
+    "paragraphes": [
+     "In uno studio con 75 km in bici, mangiare banane ha mantenuto la prestazione alta quanto una bevanda sportiva.",
+     "Facile da portare, facile da digerire, e nessuna etichetta da leggere."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Banán Edzés Előtt",
+    "paragraphes": [
+     "Egy 75 km-es kerékpáros vizsgálatban a banán ugyanúgy szinten tartotta a teljesítményt, mint egy sportital.",
+     "Könnyű vinni, könnyű megemészteni, és nincs címke, amit el kell olvasni."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Banana Pre Treninga",
+    "paragraphes": [
+     "U studiji sa 75 km vožnje bicikla, banane su održale učinak jednako dobro kao sportski napitak.",
+     "Lako se nosi, lako se vari i nema deklaracije za čitanje."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "O Banană Înainte de Antrenament",
+    "paragraphes": [
+     "Într-un studiu cu 75 km pe bicicletă, bananele au menținut performanța la fel de bine ca o băutură sportivă.",
+     "Ușor de luat cu tine, ușor de digerat și fără etichetă de citit."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Eine Banane Vor Dem Training",
+    "paragraphes": [
+     "In einer Studie über 75 km Radfahren hielten Bananen die Leistung genauso hoch wie ein Sportgetränk.",
+     "Leicht mitzunehmen, leicht verdaulich und ohne Etikett zum Lesen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Antrenmandan Önce Muz",
+    "paragraphes": [
+     "75 km bisiklet sürüşüyle yapılan bir çalışmada muz, performansı bir spor içeceği kadar yüksek tuttu.",
+     "Taşıması kolay, sindirmesi kolay ve okunacak bir etiketi yok."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-epinards.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "B",
+    "nom": "Spinach For Your Eyes",
+    "paragraphes": [
+     "Spinach and kale are rich in lutein, a yellow pigment that builds up in the part of the eye you use for sharp vision.",
+     "A handful in your eggs or pasta is an easy way to eat more."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Spinaci per gli Occhi",
+    "paragraphes": [
+     "Spinaci e cavolo riccio sono ricchi di luteina, un pigmento giallo che si accumula nella parte dell'occhio che usi per la vista nitida.",
+     "Una manciata nelle uova o nella pasta è un modo facile per mangiarne di più."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Spenót a Szemedért",
+    "paragraphes": [
+     "A spenót és a fodros kel gazdag luteinben, egy sárga pigmentben, amely a szem éleslátásért felelős részében gyűlik össze.",
+     "Egy maréknyi a tojásba vagy a tésztába könnyű módja, hogy többet egyél belőle."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Spanać za Oči",
+    "paragraphes": [
+     "Spanać i kelj su bogati luteinom, žutim pigmentom koji se skuplja u delu oka zaduženom za oštar vid.",
+     "Šaka u jajima ili testenini je lak način da ga jedeš više."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Spanac pentru Ochi",
+    "paragraphes": [
+     "Spanacul și varza kale sunt bogate în luteină, un pigment galben care se adună în partea ochiului cu care vezi clar.",
+     "O mână în omletă sau în paste e un mod ușor să mănânci mai mult."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Spinat Für Die Augen",
+    "paragraphes": [
+     "Spinat und Grünkohl sind reich an Lutein, einem gelben Farbstoff, der sich in dem Teil des Auges sammelt, mit dem du scharf siehst.",
+     "Eine Handvoll im Rührei oder in der Pasta ist ein einfacher Weg, mehr davon zu essen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Gözler İçin Ispanak",
+    "paragraphes": [
+     "Ispanak ve kara lahana, gözün net görmeni sağlayan bölümünde biriken sarı bir pigment olan luteinden zengindir.",
+     "Yumurtana ya da makarnana bir avuç eklemek, daha fazla yemenin kolay bir yoludur."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-noix.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Walnuts",
+    "paragraphes": [
+     "Walnuts are the only common nut with a lot of plant omega-3, and in US survey data people who ate them scored better on memory and attention tests.",
+     "A small handful a day, on oats, salads or on their own."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Noci",
+    "paragraphes": [
+     "Le noci sono l'unica frutta secca comune ricca di omega-3 vegetali, e nei dati di un'indagine negli Stati Uniti chi le mangiava andava meglio nei test di memoria e attenzione.",
+     "Una piccola manciata al giorno, su avena, insalate o da sole."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Dió",
+    "paragraphes": [
+     "A dió az egyetlen gyakori olajos mag, amelyben sok növényi omega-3 van, és egy amerikai felmérés adataiban akik ették, jobban teljesítettek a memória- és figyelemteszteken.",
+     "Napi egy kis marék zabkására, salátára vagy magában."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Orasi",
+    "paragraphes": [
+     "Orasi su jedino uobičajeno jezgrasto voće sa mnogo biljnih omega-3, a u podacima jednog američkog istraživanja ljudi koji su ih jeli bolje su prolazili na testovima pamćenja i pažnje.",
+     "Mala šaka dnevno, na ovsu, u salati ili sami."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Nuci",
+    "paragraphes": [
+     "Nucile sunt singurele nuci obișnuite bogate în omega-3 vegetal, iar în datele unui sondaj din SUA cei care le mâncau aveau rezultate mai bune la testele de memorie și atenție.",
+     "Un pumn mic pe zi, pe ovăz, în salate sau simple."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Walnüsse",
+    "paragraphes": [
+     "Walnüsse sind die einzige gängige Nuss mit viel pflanzlichem Omega-3, und in US-Umfragedaten schnitten Menschen, die sie aßen, bei Gedächtnis- und Aufmerksamkeitstests besser ab.",
+     "Eine kleine Handvoll am Tag, auf Haferflocken, im Salat oder pur."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Ceviz",
+    "paragraphes": [
+     "Ceviz, bol bitkisel omega-3 içeren tek yaygın kuruyemiştir ve ABD'deki bir anketin verilerinde ceviz yiyenler hafıza ve dikkat testlerinde daha iyi sonuç aldı.",
+     "Günde küçük bir avuç; yulafın, salatanın üstünde ya da tek başına."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/br-petitdej.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Breakfast You Tracked",
+    "paragraphes": [
+     "Eggs bring choline, a nutrient your brain uses to make acetylcholine, a messenger involved in memory.",
+     "I snap my breakfast with the Calyra app: it estimates around 450 kcal and 25 g of protein, so I know I'm set until lunch."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Colazione Tracciata",
+    "paragraphes": [
+     "Le uova portano colina, un nutriente che il cervello usa per produrre acetilcolina, un messaggero coinvolto nella memoria.",
+     "Fotografo la colazione con l'app Calyra: stima circa 450 kcal e 25 g di proteine, così so di essere a posto fino a pranzo."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Követett Reggeli",
+    "paragraphes": [
+     "A tojás kolint ad, egy tápanyagot, amelyből az agyad acetilkolint készít, egy hírvivőt, amely részt vesz az emlékezésben.",
+     "A reggelimet a Calyra alkalmazással fotózom le: kb. 450 kcal-ra és 25 g fehérjére becsüli, így tudom, hogy ebédig kitartok."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Doručak Koji Pratiš",
+    "paragraphes": [
+     "Jaja donose holin, hranljivu materiju koju mozak koristi da napravi acetilholin, glasnika važnog za pamćenje.",
+     "Slikam doručak aplikacijom Calyra: proceni oko 450 kcal i 25 g proteina, pa znam da sam sit do ručka."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Un Mic Dejun Urmărit",
+    "paragraphes": [
+     "Ouăle aduc colină, un nutrient din care creierul face acetilcolină, un mesager implicat în memorie.",
+     "Îmi fotografiez micul dejun cu aplicația Calyra: estimează cam 450 kcal și 25 g de proteine, așa știu că rezist până la prânz."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Erfasstes Frühstück",
+    "paragraphes": [
+     "Eier liefern Cholin, einen Nährstoff, aus dem dein Gehirn Acetylcholin herstellt, einen Botenstoff fürs Gedächtnis.",
+     "Ich fotografiere mein Frühstück mit der Calyra-App: Sie schätzt rund 450 kcal und 25 g Eiweiß, so weiß ich, dass ich bis zum Mittag satt bin."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Takip Ettiğin Bir Kahvaltı",
+    "paragraphes": [
+     "Yumurta, beyninin hafızada rol oynayan bir haberci olan asetilkolini üretmek için kullandığı kolin besinini verir.",
+     "Kahvaltımı Calyra uygulamasıyla fotoğraflarım: yaklaşık 450 kcal ve 25 g protein tahmin eder, böylece öğlene kadar tok kalacağımı bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/br-saumon.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Oily Fish Twice A Week",
+    "paragraphes": [
+     "DHA, the omega-3 found in salmon, sardines and mackerel, is the main omega-3 fat in your brain.",
+     "Health agencies recommend two portions of fish a week, one of them oily."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Pesce Grasso Due Volte a Settimana",
+    "paragraphes": [
+     "Il DHA, l'omega-3 di salmone, sardine e sgombro, è il principale grasso omega-3 del cervello.",
+     "Le autorità sanitarie consigliano due porzioni di pesce a settimana, di cui una di pesce grasso."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Zsíros Hal Hetente Kétszer",
+    "paragraphes": [
+     "A DHA, a lazacban, a szardíniában és a makrélában lévő omega-3, az agyad fő omega-3 zsírja.",
+     "Az egészségügyi hatóságok heti két adag halat javasolnak, ebből egy legyen zsíros hal."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Masna Riba Dva Puta Nedeljno",
+    "paragraphes": [
+     "DHA, omega-3 iz lososa, sardina i skuše, glavna je omega-3 mast u tvom mozgu.",
+     "Zdravstvene ustanove preporučuju dve porcije ribe nedeljno, od kojih jedna masna."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Pește Gras de Două Ori pe Săptămână",
+    "paragraphes": [
+     "DHA, omega-3 din somon, sardine și macrou, e principala grăsime omega-3 din creierul tău.",
+     "Autoritățile de sănătate recomandă două porții de pește pe săptămână, una dintre ele de pește gras."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Zweimal Pro Woche Fetter Fisch",
+    "paragraphes": [
+     "DHA, das Omega-3 aus Lachs, Sardinen und Makrele, ist das wichtigste Omega-3-Fett in deinem Gehirn.",
+     "Gesundheitsbehörden empfehlen zwei Portionen Fisch pro Woche, eine davon fetter Fisch."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Haftada İki Kez Yağlı Balık",
+    "paragraphes": [
+     "Somon, sardalya ve uskumrudaki omega-3 olan DHA, beynindeki başlıca omega-3 yağıdır.",
+     "Sağlık kurumları haftada iki porsiyon balık öneriyor, bunlardan biri yağlı balık olmalı."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/br-donuts.jpg": "db761d08-b33c-4e7f-92e2-4c2f0859ece2",
+  "images/banque/br-carottes.jpg": "912bb433-9c6a-4a13-b18f-74adf9a88ccb",
+  "images/banque/br-chocolat.jpg": "ce028f5d-5aba-4f3d-8044-e508b3ce9ad1",
+  "images/banque/br-dattes.jpg": "c4321bc1-bc65-4599-ad65-abac70969a80",
+  "images/banque/br-banane.jpg": "1bd70561-8ac8-48bd-8721-661600e3ea8b",
+  "images/banque/br-epinards.jpg": "17c8618a-0381-409d-ac6e-5170c1387803",
+  "images/banque/br-noix.jpg": "77eea00a-bf3d-457b-8c4e-c66ac9c3fd89",
+  "images/banque/br-petitdej.jpg": "15b7e369-42bb-406c-925d-1d297b949f29",
+  "images/banque/br-saumon.jpg": "234582ad-c356-4600-ad42-15f9c466b990"
+ }
+}

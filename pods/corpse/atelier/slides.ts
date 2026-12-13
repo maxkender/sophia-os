@@ -78,6 +78,8 @@ export type Bloc = {
   droiteSous?: number;
   /** Réduction permise (défaut 0,72). */
   min?: number;
+  /** Son titre en gras (« unique date ideas », « boardgame »). */
+  titreGras?: boolean;
   /** Son sous-titre en gras (sa couverture « simple ways to / make life exiting »). */
   sousGras?: boolean;
   /** Le sous-titre ne descend pas sous cette taille quand le bloc se réduit (px). */
@@ -315,7 +317,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
   const min = b.min ?? 0.72;
   for (let k = 1; k >= min - 1e-9; k -= 0.01) {
     const tt = b.titre * k;
-    police(ctx, tt, APPROCHE.titre);
+    police(ctx, tt, APPROCHE.titre, b.titreGras);
     // Réduit, le bloc garde le haut de son premier titre.
     let base = b.base - ASC * b.titre * (1 - k);
     const lignes: Ligne[] = [];
@@ -323,6 +325,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     for (const para of t.titre.split("\n")) {
       const ls = couler(ctx, s, para, tt, APPROCHE.titre, b.x, base, b.pas * k);
       if (!ls) { ok = false; break; }
+      if (b.titreGras) for (const l of ls) l.gras = true;
       lignes.push(...ls);
       base = (ls.at(-1)?.base ?? base) + b.pas * k;
     }
@@ -331,7 +334,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     // Son gribouillis suit le dernier titre : le bloc se réduit jusqu'à ce qu'il tienne aussi.
     if (s.decor) {
       const der = lignes[nTitre - 1];
-      police(ctx, der.taille, der.approche);
+      police(ctx, der.taille, der.approche, der.gras);
       const gx = der.x + ctx.measureText(der.texte).width + s.decor.ecart * k;
       const gy = der.base + s.decor.dy * k;
       if (gx + s.decor.de[2] > largeurLibre(s, b.x, gy, gy + s.decor.de[3]) + b.x) continue;
@@ -344,7 +347,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
       // Son écart est mesuré sur SES titres ; un dernier titre à jambages (g, p, y, ç, ș…) pousse le sous-titre de `jambage`.
       // Seuls comptent les jambages au-dessus du sous-titre (à droite de son retrait).
       const der = lignes[nTitre - 1];
-      police(ctx, der.taille, der.approche);
+      police(ctx, der.taille, der.approche, der.gras);
       const xs = b.xSous ?? b.x;
       const sousLeJambage = [...der.texte].some(
         (ch, i) => JAMBAGES.test(ch) && der.x + ctx.measureText(der.texte.slice(0, i + 1)).width > xs,
@@ -529,7 +532,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   }
   if (decor && s.decor) {
     const der = lignes[nTitre - 1];
-    police(ctx, der.taille, der.approche);
+    police(ctx, der.taille, der.approche, der.gras);
     const fin = der.x + ctx.measureText(der.texte).width;
     const gx = Math.round(fin + s.decor.ecart * k);
     const gy = Math.round(der.base + s.decor.dy * k);

@@ -142,7 +142,15 @@ sortie affichée.
    modèle ajouté), **ak-008** « don't trade your authenticity », **ak-009**
    « inspired by the fear of being average », **ak-010** « create it » (sa
    couverture lettrée remplacée par son tweet en carte).
+   Faits le 12/12 : **ak-011** « in the end » (@aleo.g), **ak-012** « it's
+   your life, remember? » (sa couverture « KEEP BELIEVING » sautée, sa slide 5
+   en couverture), **ak-013** « never satisfied », **ak-014** « idk i just have
+   this crazy faith ». **« you create you »** (7706016684162682125) attend :
+   son lettrage peint épais laisse des fantômes à l'effacement ; à refaire
+   quand l'atelier saura recouvrir son fond peint proprement.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;
+   un sous-titre coloré : `couleur` sur `sous-titre`.
    Un texte foncé sur fond clair (sa carte manuscrite) : `effacer` avec
    `sombre: true` ; plusieurs zones ou plusieurs textes sur une slide (ses deux
    sous-titres de Suits, une carte et son tampon) : des tableaux. Ses

@@ -7,8 +7,9 @@ import MaPaie from "../MaPaie";
 /**
  * L'ordre des questions. 25/11 (Max) : 8 = à qui est le compte TikTok, 9 = un jour manqué, 10 = la monnaie de la paie.
  * 09/12 (Max) : 11 = combien par semaine, avec « Voir ma paie » (le tarif du pays, au choix), avant « comment et quand ».
+ * 12/12 (Max) : 12 = qui est Vik Studios et ce qu'on poste, juste après « est-ce officiel ».
  */
-const ORDRE = [1, 8, 11, 4, 10, 9, 6, 7, 3, 5, 2] as const;
+const ORDRE = [1, 12, 8, 11, 4, 10, 9, 6, 7, 3, 5, 2] as const;
 
 /** La FAQ publique (questions d'avant la candidature). Les points pas encore tranchés n'y sont pas. */
 export default function Faq({ t, langue, pays, onContrat, onPrivacy }: {

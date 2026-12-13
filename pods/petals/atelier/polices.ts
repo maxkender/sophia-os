@@ -16,6 +16,10 @@ export const POLICE = {
   // too fast ») : Archivo Narrow (SIL OFL 1.1, polices/OFL-ArchivoNarrow.txt),
   // qui n'a pas le grec ; le grec retombe sur Fira Sans Condensed (SIL OFL 1.1,
   // polices/OFL-FiraSansCondensed.txt), grotesque étroite de même allure.
+  // Ses titres en Helvetica Medium (certains posts de @quiet_claire) : Arimo
+  // à la graisse 550, une instance de la police variable d'Arimo (même licence,
+  // polices/OFL-Arimo.txt), polices/Arimo-Medium.ttf.
+  medium: "PE Arimo Medium",
   archivo: "PE Archivo Narrow",
   archivoGrec: "PE Fira Cond",
 } as const;
@@ -24,3 +28,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Regular.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Bold.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "ArchivoNarrow-Regular.ttf"), POLICE.archivo);
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Regular.ttf"), POLICE.archivoGrec);
+GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Medium.ttf"), POLICE.medium);

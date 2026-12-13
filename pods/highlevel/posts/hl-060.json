@@ -30,7 +30,17 @@
     "sr": "Znakovi kvalitetne žene.",
     "pt-BR": "Sinais de uma mulher de valor.",
     "sk": "Znaky hodnotnej ženy.",
-    "es": "Señales de una mujer de alto valor."
+    "es": "Señales de una mujer de alto valor.",
+    "de": "Anzeichen einer Frau mit hohem Wert.",
+    "cs": "Znaky ženy s vysokou hodnotou.",
+    "lv": "Augstas vērtības sievietes zīmes.",
+    "pl": "Oznaki kobiety wysokiej wartości.",
+    "hr": "Znakovi žene visoke vrijednosti.",
+    "lt": "Aukštos vertės moters ženklai.",
+    "fr": "Signes d'une femme de haute valeur.",
+    "fi": "Korkean arvon naisen merkit.",
+    "bg": "Признаци на жена с висока стойност.",
+    "sv": "Tecken på en kvinna med högt värde."
   },
   "legendes": {
     "en": "#adviceformen #women #relationshipgoals #datingadvice ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "SEÑALES DE UNA\nMUJER DE ALTO\nVALOR."
+      },
+      "de": {
+        "titre": "ANZEICHEN EINER\nFRAU MIT\nHOHEM WERT."
+      },
+      "cs": {
+        "titre": "ZNAKY ŽENY\nS VYSOKOU\nHODNOTOU."
+      },
+      "lv": {
+        "titre": "AUGSTAS VĒRTĪBAS\nSIEVIETES\nZĪMES."
+      },
+      "pl": {
+        "titre": "OZNAKI KOBIETY\nWYSOKIEJ\nWARTOŚCI."
+      },
+      "hr": {
+        "titre": "ZNAKOVI ŽENE\nVISOKE\nVRIJEDNOSTI."
+      },
+      "lt": {
+        "titre": "AUKŠTOS VERTĖS\nMOTERS\nŽENKLAI."
+      },
+      "fr": {
+        "titre": "SIGNES D'UNE FEMME\nDE HAUTE\nVALEUR."
+      },
+      "fi": {
+        "titre": "KORKEAN ARVON\nNAISEN\nMERKIT."
+      },
+      "bg": {
+        "titre": "ПРИЗНАЦИ НА ЖЕНА\nС ВИСОКА\nСТОЙНОСТ."
+      },
+      "sv": {
+        "titre": "TECKEN PÅ EN\nKVINNA MED HÖGT\nVÄRDE."
       }
     },
     {
@@ -137,6 +187,76 @@
         "paragraphes": [
           "No persigue ni compite por atención.",
           "**Los estándares atraen estándares.**"
+        ]
+      },
+      "de": {
+        "titre": "1. Sie hat Selbstachtung",
+        "paragraphes": [
+          "Sie läuft nicht hinterher und\nkonkurriert nicht um Aufmerksamkeit.",
+          "**Ansprüche ziehen Ansprüche an.**"
+        ]
+      },
+      "cs": {
+        "titre": "1. Má sebeúctu",
+        "paragraphes": [
+          "Nehoní se a nesoutěží\no pozornost.",
+          "**Nároky přitahují nároky.**"
+        ]
+      },
+      "lv": {
+        "titre": "1. Viņai ir pašcieņa",
+        "paragraphes": [
+          "Viņa nedzenas pakaļ un\nnecīnās par uzmanību.",
+          "**Prasības pievelk prasības.**"
+        ]
+      },
+      "pl": {
+        "titre": "1. Ma szacunek do siebie",
+        "paragraphes": [
+          "Nie goni i nie rywalizuje\no uwagę.",
+          "**Standardy przyciągają standardy.**"
+        ]
+      },
+      "hr": {
+        "titre": "1. Ima samopoštovanje",
+        "paragraphes": [
+          "Ne juri i ne natječe se\nza pažnju.",
+          "**Standardi privlače standarde.**"
+        ]
+      },
+      "lt": {
+        "titre": "1. Ji gerbia save",
+        "paragraphes": [
+          "Ji nesivaiko ir nekovoja\ndėl dėmesio.",
+          "**Standartai traukia standartus.**"
+        ]
+      },
+      "fr": {
+        "titre": "1. Elle a du respect pour elle",
+        "paragraphes": [
+          "Elle ne court pas après l'attention\net n'entre pas en compétition.",
+          "**Les exigences attirent les exigences.**"
+        ]
+      },
+      "fi": {
+        "titre": "1. Hänellä on itsekunnioitusta",
+        "paragraphes": [
+          "Hän ei jahtaa eikä kilpaile\nhuomiosta.",
+          "**Standardit vetävät puoleensa standardeja.**"
+        ]
+      },
+      "bg": {
+        "titre": "1. Има самоуважение",
+        "paragraphes": [
+          "Не гони и не се състезава\nза внимание.",
+          "**Стандартите привличат стандарти.**"
+        ]
+      },
+      "sv": {
+        "titre": "1. Hon har självrespekt",
+        "paragraphes": [
+          "Hon jagar inte och tävlar inte\nom uppmärksamhet.",
+          "**Krav drar till sig krav.**"
         ]
       }
     },
@@ -204,6 +324,76 @@
           "Dice “perdón, fue mi culpa” y lo dice en serio. Sin excusas.",
           "**La responsabilidad es rara.**"
         ]
+      },
+      "de": {
+        "titre": "2. Sie steht zu ihren Fehlern",
+        "paragraphes": [
+          "Sie sagt „mein Fehler“ und meint es.\nKeine Ausreden.",
+          "**Verantwortung ist selten.**"
+        ]
+      },
+      "cs": {
+        "titre": "2. Přiznává své chyby",
+        "paragraphes": [
+          "Řekne „moje chyba“ a myslí to vážně.\nŽádné výmluvy.",
+          "**Zodpovědnost je vzácná.**"
+        ]
+      },
+      "lv": {
+        "titre": "2. Viņa atzīst savas kļūdas",
+        "paragraphes": [
+          "Viņa saka „mana vaina” un to domā.\nBez atrunām.",
+          "**Atbildība ir reta.**"
+        ]
+      },
+      "pl": {
+        "titre": "2. Przyznaje się do błędów",
+        "paragraphes": [
+          "Mówi „mój błąd” i naprawdę tak myśli.\nBez wymówek.",
+          "**Odpowiedzialność jest rzadka.**"
+        ]
+      },
+      "hr": {
+        "titre": "2. Priznaje svoje pogreške",
+        "paragraphes": [
+          "Kaže „moja greška” i misli to.\nBez izgovora.",
+          "**Odgovornost je rijetka.**"
+        ]
+      },
+      "lt": {
+        "titre": "2. Ji pripažįsta savo klaidas",
+        "paragraphes": [
+          "Ji sako „mano kaltė” ir tai galvoja.\nBe pasiteisinimų.",
+          "**Atsakomybė reta.**"
+        ]
+      },
+      "fr": {
+        "titre": "2. Elle assume ses erreurs",
+        "paragraphes": [
+          "Elle dit « mon erreur » et le pense.\nPas d'excuses.",
+          "**La responsabilité est rare.**"
+        ]
+      },
+      "fi": {
+        "titre": "2. Hän myöntää virheensä",
+        "paragraphes": [
+          "Hän sanoo ”minun virheeni” ja tarkoittaa sitä.\nEi tekosyitä.",
+          "**Vastuunotto on harvinaista.**"
+        ]
+      },
+      "bg": {
+        "titre": "2. Признава грешките си",
+        "paragraphes": [
+          "Казва „моя грешка” и го мисли.\nБез извинения.",
+          "**Отговорността е рядка.**"
+        ]
+      },
+      "sv": {
+        "titre": "2. Hon står för sina misstag",
+        "paragraphes": [
+          "Hon säger ”mitt fel” och menar det.\nInga ursäkter.",
+          "**Ansvar är sällsynt.**"
+        ]
       }
     },
     {
@@ -269,6 +459,76 @@
         "paragraphes": [
           "Amigas, metas, pasatiempos. Tú sumas, no rellenas.",
           "**La independencia atrae.**"
+        ]
+      },
+      "de": {
+        "titre": "3. Sie hat ihr eigenes Leben",
+        "paragraphes": [
+          "Freunde, Ziele, Hobbys.\nDu bereicherst es, füllst es nicht.",
+          "**Unabhängigkeit ist attraktiv.**"
+        ]
+      },
+      "cs": {
+        "titre": "3. Má vlastní život",
+        "paragraphes": [
+          "Přátelé, cíle, koníčky.\nTy ho obohacuješ, ne vyplňuješ.",
+          "**Nezávislost je přitažlivá.**"
+        ]
+      },
+      "lv": {
+        "titre": "3. Viņai ir sava dzīve",
+        "paragraphes": [
+          "Draugi, mērķi, hobiji.\nTu to papildini, nevis aizpildi.",
+          "**Neatkarība ir pievilcīga.**"
+        ]
+      },
+      "pl": {
+        "titre": "3. Ma własne życie",
+        "paragraphes": [
+          "Przyjaciele, cele, hobby.\nTy je wzbogacasz, nie wypełniasz.",
+          "**Niezależność jest atrakcyjna.**"
+        ]
+      },
+      "hr": {
+        "titre": "3. Ima vlastiti život",
+        "paragraphes": [
+          "Prijatelji, ciljevi, hobiji.\nTi ga obogaćuješ, ne ispunjavaš.",
+          "**Neovisnost je privlačna.**"
+        ]
+      },
+      "lt": {
+        "titre": "3. Ji turi savo gyvenimą",
+        "paragraphes": [
+          "Draugai, tikslai, pomėgiai.\nTu jį papildai, o ne užpildai.",
+          "**Nepriklausomybė patraukli.**"
+        ]
+      },
+      "fr": {
+        "titre": "3. Elle a sa propre vie",
+        "paragraphes": [
+          "Amis, objectifs, passions.\nTu y ajoutes, tu ne la remplis pas.",
+          "**L'indépendance est attirante.**"
+        ]
+      },
+      "fi": {
+        "titre": "3. Hänellä on oma elämä",
+        "paragraphes": [
+          "Ystäviä, tavoitteita, harrastuksia.\nLisäät siihen, et täytä sitä.",
+          "**Itsenäisyys on viehättävää.**"
+        ]
+      },
+      "bg": {
+        "titre": "3. Има собствен живот",
+        "paragraphes": [
+          "Приятели, цели, хобита.\nТи го допълваш, не го запълваш.",
+          "**Независимостта е привлекателна.**"
+        ]
+      },
+      "sv": {
+        "titre": "3. Hon har sitt eget liv",
+        "paragraphes": [
+          "Vänner, mål, hobbyer.\nDu lägger till, du fyller inte.",
+          "**Självständighet är attraktivt.**"
         ]
       }
     },
@@ -336,6 +596,76 @@
           "Sus palabras coinciden con sus actos. Sin juegos.",
           "**La coherencia genera confianza.**"
         ]
+      },
+      "de": {
+        "titre": "4. Sie ist beständig",
+        "paragraphes": [
+          "Ihre Worte passen zu ihrem Handeln.\nKeine Spielchen, um dich zu testen.",
+          "**Beständigkeit schafft Vertrauen.**"
+        ]
+      },
+      "cs": {
+        "titre": "4. Je důsledná",
+        "paragraphes": [
+          "Její slova odpovídají činům.\nŽádné hry, aby tě zkoušela.",
+          "**Důslednost buduje důvěru.**"
+        ]
+      },
+      "lv": {
+        "titre": "4. Viņa ir konsekventa",
+        "paragraphes": [
+          "Viņas vārdi atbilst darbiem.\nNekādu spēļu, lai tevi pārbaudītu.",
+          "**Konsekvence veido uzticību.**"
+        ]
+      },
+      "pl": {
+        "titre": "4. Jest konsekwentna",
+        "paragraphes": [
+          "Jej słowa zgadzają się z czynami.\nŻadnych gierek, by cię sprawdzać.",
+          "**Konsekwencja buduje zaufanie.**"
+        ]
+      },
+      "hr": {
+        "titre": "4. Dosljedna je",
+        "paragraphes": [
+          "Njezine riječi odgovaraju djelima.\nNikakvih igara da te testira.",
+          "**Dosljednost gradi povjerenje.**"
+        ]
+      },
+      "lt": {
+        "titre": "4. Ji nuosekli",
+        "paragraphes": [
+          "Jos žodžiai atitinka veiksmus.\nJokių žaidimų, kad tave patikrintų.",
+          "**Nuoseklumas kuria pasitikėjimą.**"
+        ]
+      },
+      "fr": {
+        "titre": "4. Elle est constante",
+        "paragraphes": [
+          "Ses paroles collent à ses actes.\nPas de jeux pour te tester.",
+          "**La constance bâtit la confiance.**"
+        ]
+      },
+      "fi": {
+        "titre": "4. Hän on johdonmukainen",
+        "paragraphes": [
+          "Hänen sanansa vastaavat tekoja.\nEi pelejä sinun testaamiseksi.",
+          "**Johdonmukaisuus rakentaa luottamusta.**"
+        ]
+      },
+      "bg": {
+        "titre": "4. Последователна е",
+        "paragraphes": [
+          "Думите ѝ съвпадат с действията.\nБез игри, за да те тества.",
+          "**Последователността гради доверие.**"
+        ]
+      },
+      "sv": {
+        "titre": "4. Hon är konsekvent",
+        "paragraphes": [
+          "Hennes ord stämmer med hennes handlingar.\nInga spel för att testa dig.",
+          "**Konsekvens bygger förtroende.**"
+        ]
       }
     },
     {
@@ -401,6 +731,76 @@
         "paragraphes": [
           "¿Algo va mal? Lo dice. Sin ley del hielo.",
           "**Las conversaciones tranquilas ganan.**"
+        ]
+      },
+      "de": {
+        "titre": "5. Sie spricht Dinge aus",
+        "paragraphes": [
+          "Stimmt etwas nicht? Sie sagt es.\nKein Schweigen als Strafe.",
+          "**Ruhige Gespräche gewinnen.**"
+        ]
+      },
+      "cs": {
+        "titre": "5. Mluví o věcech",
+        "paragraphes": [
+          "Něco je špatně? Řekne to.\nŽádné mlčení jako trest.",
+          "**Klidné rozhovory vyhrávají.**"
+        ]
+      },
+      "lv": {
+        "titre": "5. Viņa izrunā lietas",
+        "paragraphes": [
+          "Kaut kas nav labi? Viņa to pasaka.\nNekāda klusēšanas soda.",
+          "**Mierīgas sarunas uzvar.**"
+        ]
+      },
+      "pl": {
+        "titre": "5. Rozmawia o problemach",
+        "paragraphes": [
+          "Coś jest nie tak? Mówi to.\nŻadnej ciszy jako kary.",
+          "**Spokojne rozmowy wygrywają.**"
+        ]
+      },
+      "hr": {
+        "titre": "5. Razgovara o stvarima",
+        "paragraphes": [
+          "Nešto nije u redu? Kaže to.\nBez šutnje kao kazne.",
+          "**Mirni razgovori pobjeđuju.**"
+        ]
+      },
+      "lt": {
+        "titre": "5. Ji aptaria dalykus",
+        "paragraphes": [
+          "Kas nors negerai? Ji pasako.\nJokio tylėjimo kaip bausmės.",
+          "**Ramūs pokalbiai nugali.**"
+        ]
+      },
+      "fr": {
+        "titre": "5. Elle en parle",
+        "paragraphes": [
+          "Quelque chose ne va pas ? Elle le dit.\nPas de silence punitif.",
+          "**Les discussions calmes gagnent.**"
+        ]
+      },
+      "fi": {
+        "titre": "5. Hän puhuu asiat selviksi",
+        "paragraphes": [
+          "Jokin vialla? Hän sanoo sen.\nEi mykkäkoulua.",
+          "**Rauhalliset keskustelut voittavat.**"
+        ]
+      },
+      "bg": {
+        "titre": "5. Говори за нещата",
+        "paragraphes": [
+          "Нещо не е наред? Казва го.\nБез мълчание като наказание.",
+          "**Спокойните разговори печелят.**"
+        ]
+      },
+      "sv": {
+        "titre": "5. Hon pratar ut",
+        "paragraphes": [
+          "Något fel? Hon säger det.\nIngen tystnad som straff.",
+          "**Lugna samtal vinner.**"
         ]
       }
     },
@@ -487,6 +887,96 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "6. Sie lernt gern",
+        "avant": [
+          "Labille-Guiard malte sich 1785\nbeim Unterrichten zweier Schülerinnen.\nDiese Geschichte würde sie lieben."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "6. Ráda se učí",
+        "avant": [
+          "Labille-Guiardová se roku 1785 namalovala,\njak učí dvě žákyně.\nTen příběh by se jí líbil."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "6. Viņa mīl mācīties",
+        "avant": [
+          "Labija-Giāra 1785. gadā uzgleznoja sevi,\nmācot divas skolnieces.\nViņai šis stāsts patiktu."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "6. Kocha się uczyć",
+        "avant": [
+          "Labille-Guiard namalowała siebie w 1785,\nuczącą dwie uczennice.\nPokochałaby tę historię."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "6. Voli učiti",
+        "avant": [
+          "Labille-Guiard naslikala je sebe 1785.\nkako uči dvije učenice.\nVolila bi tu priču."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "6. Ji mėgsta mokytis",
+        "avant": [
+          "Labij-Giar 1785 m. nutapė save\nmokančią dvi mokines.\nJai patiktų ta istorija."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "6. Elle aime apprendre",
+        "avant": [
+          "Labille-Guiard s'est peinte en 1785\nen train d'enseigner à deux élèves.\nElle adorerait cette histoire."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "6. Hän rakastaa oppimista",
+        "avant": [
+          "Labille-Guiard maalasi itsensä 1785\nopettamassa kahta oppilasta.\nHän rakastaisi tuota tarinaa."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "6. Обича да учи",
+        "avant": [
+          "Лабий-Гиар се нарисувала през 1785\nкато учи две ученички.\nЩяла да обикне тази история."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "6. Hon älskar att lära",
+        "avant": [
+          "Labille-Guiard målade sig själv 1785\nnär hon undervisar två elever.\nHon skulle älska den historien."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -552,6 +1042,76 @@
         "paragraphes": [
           "Sus problemas quedan entre vosotros dos.",
           "**La lealtad se parece a la discreción.**"
+        ]
+      },
+      "de": {
+        "titre": "7. Sie hält Privates privat",
+        "paragraphes": [
+          "Eure Probleme bleiben unter euch.",
+          "**Loyalität sieht aus wie Diskretion.**"
+        ]
+      },
+      "cs": {
+        "titre": "7. Nechává soukromé soukromým",
+        "paragraphes": [
+          "Vaše problémy zůstanou mezi vámi.",
+          "**Věrnost vypadá jako diskrétnost.**"
+        ]
+      },
+      "lv": {
+        "titre": "7. Viņa notur lietas privātas",
+        "paragraphes": [
+          "Jūsu problēmas paliek starp jums.",
+          "**Lojalitāte izskatās kā diskrētums.**"
+        ]
+      },
+      "pl": {
+        "titre": "7. Zachowuje prywatność",
+        "paragraphes": [
+          "Wasze problemy zostają między wami.",
+          "**Lojalność wygląda jak dyskrecja.**"
+        ]
+      },
+      "hr": {
+        "titre": "7. Privatno ostaje privatno",
+        "paragraphes": [
+          "Vaši problemi ostaju među vama.",
+          "**Lojalnost izgleda kao diskrecija.**"
+        ]
+      },
+      "lt": {
+        "titre": "7. Ji saugo privatumą",
+        "paragraphes": [
+          "Jūsų problemos lieka tarp jūsų.",
+          "**Ištikimybė atrodo kaip diskretiškumas.**"
+        ]
+      },
+      "fr": {
+        "titre": "7. Elle garde les choses privées",
+        "paragraphes": [
+          "Vos problèmes restent entre vous.",
+          "**La loyauté ressemble à la discrétion.**"
+        ]
+      },
+      "fi": {
+        "titre": "7. Hän pitää asiat yksityisinä",
+        "paragraphes": [
+          "Ongelmanne pysyvät teidän välillänne.",
+          "**Lojaalius näyttää hienotunteisuudelta.**"
+        ]
+      },
+      "bg": {
+        "titre": "7. Пази личното лично",
+        "paragraphes": [
+          "Проблемите ви остават между вас.",
+          "**Лоялността прилича на дискретност.**"
+        ]
+      },
+      "sv": {
+        "titre": "7. Hon håller saker privata",
+        "paragraphes": [
+          "Era problem stannar mellan er.",
+          "**Lojalitet ser ut som diskretion.**"
         ]
       }
     },
@@ -619,6 +1179,76 @@
           "Estás más tranquilo con ella. Más enfocado.",
           "**Cuídala. Está a su altura.**"
         ]
+      },
+      "de": {
+        "titre": "8. Sie bringt dein Bestes hervor",
+        "paragraphes": [
+          "Du bist ruhiger bei ihr.\nFokussierter.",
+          "**Halte sie. Sei ihr ebenbürtig.**"
+        ]
+      },
+      "cs": {
+        "titre": "8. Vyzvedává z tebe to nejlepší",
+        "paragraphes": [
+          "Vedle ní jsi klidnější.\nSoustředěnější.",
+          "**Drž si ji. Dorůstej k ní.**"
+        ]
+      },
+      "lv": {
+        "titre": "8. Viņa izceļ tavu labāko",
+        "paragraphes": [
+          "Tu esi mierīgāks viņas tuvumā.\nKoncentrētāks.",
+          "**Saglabā viņu. Tiecies līdzināties.**"
+        ]
+      },
+      "pl": {
+        "titre": "8. Wydobywa z ciebie to, co najlepsze",
+        "paragraphes": [
+          "Przy niej jesteś spokojniejszy.\nBardziej skupiony.",
+          "**Zatrzymaj ją. Dorównaj jej.**"
+        ]
+      },
+      "hr": {
+        "titre": "8. Izvlači iz tebe najbolje",
+        "paragraphes": [
+          "Mirniji si uz nju.\nFokusiraniji.",
+          "**Zadrži je. Dorasti joj.**"
+        ]
+      },
+      "lt": {
+        "titre": "8. Ji iškelia tavo geriausia",
+        "paragraphes": [
+          "Šalia jos esi ramesnis.\nSusikaupęs.",
+          "**Išlaikyk ją. Prilygk jai.**"
+        ]
+      },
+      "fr": {
+        "titre": "8. Elle fait ressortir ton meilleur",
+        "paragraphes": [
+          "Tu es plus calme près d'elle.\nPlus concentré.",
+          "**Garde-la. Sois à sa hauteur.**"
+        ]
+      },
+      "fi": {
+        "titre": "8. Hän tuo esiin parhaasi",
+        "paragraphes": [
+          "Olet rauhallisempi hänen seurassaan.\nKeskittyneempi.",
+          "**Pidä hänet. Vastaa häntä.**"
+        ]
+      },
+      "bg": {
+        "titre": "8. Изважда най-доброто от теб",
+        "paragraphes": [
+          "До нея си по-спокоен.\nПо-съсредоточен.",
+          "**Задръж я. Изравни се с нея.**"
+        ]
+      },
+      "sv": {
+        "titre": "8. Hon får fram det bästa i dig",
+        "paragraphes": [
+          "Du är lugnare runt henne.\nMer fokuserad.",
+          "**Behåll henne. Matcha henne.**"
+        ]
       }
     },
     {
@@ -685,6 +1315,76 @@
           "Una mujer de alto valor no te necesita. Te elige. Gran diferencia.",
           "**Sé un hombre que valga la pena elegir.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Eine Frau mit hohem Wert\nbraucht dich nicht.\nSie wählt dich. Großer Unterschied.",
+          "**Sei ein Mann, den man wählt.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Žena s vysokou hodnotou\ntě nepotřebuje.\nVybere si tě. Velký rozdíl.",
+          "**Buď muž, kterého stojí za to vybrat.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Augstas vērtības sievietei\ntu neesi vajadzīgs.\nViņa izvēlas tevi. Liela atšķirība.",
+          "**Esi vīrs, ko vērts izvēlēties.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Kobieta wysokiej wartości\nnie potrzebuje cię.\nWybiera cię. Duża różnica.",
+          "**Bądź mężczyzną wartym wyboru.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Žena visoke vrijednosti\nne treba tebe.\nOna bira tebe. Velika razlika.",
+          "**Budi muškarac vrijedan izbora.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Aukštos vertės moteriai\ntavęs nereikia.\nJi renkasi tave. Didelis skirtumas.",
+          "**Būk vyras, vertas pasirinkimo.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Une femme de haute valeur\nn'a pas besoin de toi.\nElle te choisit. Grande différence.",
+          "**Sois un homme qui mérite d'être choisi.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Korkean arvon nainen\nei tarvitse sinua.\nHän valitsee sinut. Suuri ero.",
+          "**Ole mies, joka kannattaa valita.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Жена с висока стойност\nне се нуждае от теб.\nТя те избира. Голяма разлика.",
+          "**Бъди мъж, когото си заслужава да изберат.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "En kvinna med högt värde\nbehöver inte dig.\nHon väljer dig. Stor skillnad.",
+          "**Var en man värd att välja.**"
+        ]
       }
     },
     {
@@ -732,6 +1432,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

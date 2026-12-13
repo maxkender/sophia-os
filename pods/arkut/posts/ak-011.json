@@ -1,0 +1,237 @@
+{
+  "id": "ak-011",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+    "vues": 64600,
+    "publie_le": "2026-11-29",
+    "accroche": "in the end, we only regret the chances we didn't take"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+  "titre": {
+    "en": "in the end",
+    "sr": "na kraju",
+    "hu": "a végén",
+    "it": "alla fine",
+    "pt-BR": "no fim",
+    "ro": "la final",
+    "el": "στο τέλος"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #lifestyle #chances",
+    "sr": "#niche #targetaudience #moodboard #lifestyle #chances",
+    "hu": "#niche #targetaudience #moodboard #lifestyle #chances",
+    "it": "#niche #targetaudience #moodboard #lifestyle #chances",
+    "pt-BR": "#niche #targetaudience #moodboard #lifestyle #chances",
+    "ro": "#niche #targetaudience #moodboard #lifestyle #chances",
+    "el": "#niche #targetaudience #moodboard #lifestyle #chances"
+  },
+  "musique": {
+    "titre": "NOVA",
+    "url": "https://www.tiktok.com/music/nova-7382563785648883729"
+  },
+  "images": {
+    "images/source/7713697311414619425/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 1
+    },
+    "images/source/7713697311414619425/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 2
+    },
+    "images/source/7713697311414619425/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 3
+    },
+    "images/source/7713697311414619425/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 4
+    },
+    "images/source/7713697311414619425/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 5
+    },
+    "images/source/7713697311414619425/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 6
+    },
+    "images/source/7713697311414619425/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 7
+    },
+    "images/source/7713697311414619425/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@aleo.g/photo/7713697311414619425",
+      "slide": 8
+    },
+    "images/tableaux/sisley-seine-bougival.jpg": {
+      "source": "The Seine at Bougival, Alfred Sisley (1876), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/901617"
+    }
+  },
+  "notes": "Remake du post de @aleo.g à 64,6 k vues (29/11), ses 8 slides au pixel près. Sa carte manuscrite (slide 1, encre noire sur papier crème) : son texte retiré sans IA (npm run fond, texte sombre) et réécrit en Mynerve dans chaque langue. Son sous-titre (slide 5) retiré et réécrit. Sa slide 3 (deux Ferrari au garage) devient la slide Artura : « The Seine at Bougival » de Sisley (le Met, domaine public) avec « No more regrets: I'm finally learning art with Artura. ». Les marques lisibles (le hayon Range Rover, la boîte de montre) floutées.",
+  "slides": [
+    {
+      "image": "images/source/7713697311414619425/1.jpg",
+      "effacer": {
+        "zone": [
+          100,
+          840,
+          880,
+          225
+        ],
+        "seuil": 110,
+        "dilate": 4,
+        "sombre": true
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#222222",
+        "alignement": "centre",
+        "taille": 66,
+        "largeur": 860,
+        "interligne": 1.75,
+        "textes": {
+          "en": "In the end, we only regret the chances we didn't take.",
+          "sr": "Na kraju žalimo samo za prilikama koje nismo iskoristili.",
+          "hu": "A végén csak azokat az esélyeket bánjuk, amiket nem ragadtunk meg.",
+          "it": "Alla fine rimpiangiamo solo le occasioni che non abbiamo colto.",
+          "pt-BR": "No fim, a gente só se arrepende das chances que não aproveitou.",
+          "ro": "La final, regretăm doar șansele pe care nu le-am luat.",
+          "el": "Στο τέλος, μετανιώνουμε μόνο για τις ευκαιρίες που δεν αρπάξαμε."
+        }
+      },
+      "fond": "images/fond/7713697311414619425/1.jpg"
+    },
+    {
+      "image": "images/source/7713697311414619425/2.jpg",
+      "flous": [
+        [
+          890,
+          1066,
+          190,
+          42
+        ],
+        [
+          890,
+          1066,
+          190,
+          42
+        ],
+        [
+          890,
+          1066,
+          190,
+          42
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7713697311414619425/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/sisley-seine-bougival.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "No more regrets: I'm finally learning art with Artura.",
+          "sr": "Bez žaljenja: konačno učim umetnost uz Arturu.",
+          "hu": "Nincs több megbánás: végre művészetet tanulok az Arturával.",
+          "it": "Niente più rimpianti: finalmente imparo l'arte con Artura.",
+          "pt-BR": "Sem arrependimentos: finalmente estou aprendendo arte com o Artura.",
+          "ro": "Fără regrete: în sfârșit învăț artă cu Artura.",
+          "el": "Χωρίς μετάνιες: επιτέλους μαθαίνω τέχνη με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7713697311414619425/4.jpg"
+    },
+    {
+      "image": "images/source/7713697311414619425/5.jpg",
+      "effacer": {
+        "zone": [
+          95,
+          1278,
+          865,
+          62
+        ],
+        "seuil": 200,
+        "dilate": 8
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 42,
+        "y": 1322,
+        "textes": {
+          "en": "I'm better off alone and I always was.",
+          "sr": "Bolje mi je samom i oduvek je bilo.",
+          "hu": "Egyedül jobb nekem, és mindig is az volt.",
+          "it": "Sto meglio da solo e lo sono sempre stato.",
+          "pt-BR": "Eu fico melhor sozinho e sempre fiquei.",
+          "ro": "Îmi e mai bine singur și mereu mi-a fost.",
+          "el": "Είμαι καλύτερα μόνος και πάντα ήμουν."
+        }
+      },
+      "fond": "images/fond/7713697311414619425/5.jpg"
+    },
+    {
+      "image": "images/source/7713697311414619425/6.jpg"
+    },
+    {
+      "image": "images/source/7713697311414619425/7.jpg",
+      "flous": [
+        [
+          440,
+          1008,
+          105,
+          38
+        ],
+        [
+          440,
+          1008,
+          105,
+          38
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7713697311414619425/8.jpg",
+      "flous": [
+        [
+          395,
+          570,
+          210,
+          95
+        ],
+        [
+          395,
+          570,
+          210,
+          95
+        ],
+        [
+          395,
+          570,
+          210,
+          95
+        ]
+      ]
+    }
+  ]
+}

@@ -162,7 +162,14 @@ affichée.
    langues ; le 11/12 **df-007** à **df-009** (@fit.zone86 : « Gaining
    weight? » 2,1 M, « 15 days weight loss challenge » 1,2 M, « 30 days, 30
    weight loss tips — Day 3 » 493 k) et **df-010** (« Signs your Belly isn't
-   Fat », 79 k). Puis la liste de `npm run boite`.
+   Fat », 79 k) ; le 12/12 **df-011** (@fit.zone86 « Best foods to eat for
+   weight loss », 266 k), **df-012** (« Debloat Breakfast Ideas »), **df-013**
+   (« 6 Foods That Reduce Bloating ») et **df-014** (« Post-Meal Debloat
+   Habits »). Puis la liste de `npm run boite`.
+   Ses illustrations trop larges pour `effacer.tout` : `effacer.telea`
+   (TELEA d'OpenCV) les vide, la carte Calyra posée par-dessus les couvre
+   (df-011). Un bloc centré qui s'élargit dans une langue longue glisse
+   tout seul pour rester dans la slide.
    **@fit.zone86** (2e compte modèle, ajouté le 10/12) : ses slides sont
    carrées, en 4:5 ou en 1080 × 1398 ; `npm run source` garde leur format
    (1080 de large) et le rendu aussi. Son texte se refait en style `blocs`

@@ -1,0 +1,167 @@
+{
+ "id": "fa-143",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7708415954060840224",
+  "vues": 10900
+ },
+ "titre": {
+  "en": "10/10 Skills That Make People Ask For Your Advice"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make People Ask For Your Advice #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Indigo Glissando",
+  "url": "https://www.tiktok.com/music/indigo-glissando-7685680707477293106"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills That Make People Ask For Your Advice », 10,9 k vues, 15/11 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT MAKE PEOPLE",
+     [
+      {
+       "t": "ASK FOR YOUR ADVICE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "TELL A STORY",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NeTJRCycYXQ",
+     "titre": "JEDYNE 5 linijek potrzebnych do opowiedzenia dowolnej historii",
+     "chaine": "Tim Runia",
+     "vues": "1.4M views",
+     "date": "1 year ago",
+     "duree": "9:32",
+     "avatar": "https://yt3.ggpht.com/adV3XFZ0lcAT2R4puPi_Dlc5opGjS5pzrvzEzBBTXmsu7UAkDXiX9x9vOIl1QrGjJ_7eCh5_Zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 minutes. Five lines that shape any story."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "GIVE FEEDBACK",
+       "couleur": "#6a2aa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gi5UfSIf0BM",
+     "titre": "Constructive Feedback for Managers: Giving Feedback Effectively",
+     "chaine": "Primeast US",
+     "vues": "486K views",
+     "date": "10 years ago",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/WJXj9Ff7ufLhqYO66_rGlLX7jKG3-g_yPRxLCBV2rIlqFeFS_Oo4-pXjP3WHDocPij8-nRRdQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Make it specific so it lands."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "THINK BEYOND THE FEED",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "FIND THE ROOT CAUSE",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SrlYkx41wEE",
+     "titre": "Clarifying the '5 Whys' Problem-Solving Method",
+     "chaine": "Lean Enterprise Institute",
+     "vues": "702K views",
+     "date": "8 years ago",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_luPGop76NVOGnkrATaoGn8u4RL3uN57Jq95U5gXuC7Eow=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. Ask why five times to find the real problem."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MAKE BETTER DECISIONS",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VFwCGECvq4I",
+     "titre": "Jeff Bezos on how to make decisions | Lex Fridman Podcast Clips",
+     "chaine": "Lex Clips",
+     "vues": "309K views",
+     "date": "2 years ago",
+     "duree": "9:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqpG4xlDaXgYX1s4p2YLKke5KfakvFRmhPNXqT1VdpHaM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. See how Jeff Bezos makes big calls."
+    ]
+   }
+  }
+ ]
+}

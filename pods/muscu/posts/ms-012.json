@@ -78,7 +78,7 @@
      [
       15,
       520,
-      420,
+      560,
       160
      ]
     ],
@@ -93,7 +93,7 @@
      "x": 24,
      "aligne": "gauche",
      "accent": "vert",
-     "largeur": 925,
+     "largeur": 760,
      "lignes": 4,
      "interligne": 1.4,
      "capitales": false,
@@ -170,7 +170,8 @@
       "el": "3 σετ των 20"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7548876430004833558/2.jpg"
   },
   {
    "image": "images/source/7548876430004833558/3.jpg",
@@ -233,7 +234,8 @@
       "el": "3 σετ των 12-15 επαναλήψεων"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7548876430004833558/3.jpg"
   },
   {
    "image": "images/source/7548876430004833558/2.jpg",
@@ -338,7 +340,8 @@
       "glucides": "Υδατάνθρακες"
      }
     }
-   }
+   },
+   "fond": "images/fond/7548876430004833558/2-vide.jpg"
   },
   {
    "image": "images/source/7548876430004833558/4.jpg",
@@ -401,7 +404,8 @@
       "el": "3 σετ των 20-30 δευτερολέπτων"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7548876430004833558/4.jpg"
   },
   {
    "image": "images/source/7548876430004833558/5.jpg",
@@ -464,7 +468,8 @@
       "el": "3 σετ των 20-30 δευτερολέπτων"
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7548876430004833558/5.jpg"
   },
   {
    "image": "images/source/7548876430004833558/6.jpg",
@@ -513,9 +518,19 @@
       "it": "Fai questo allenamento ogni giorno, con costanza.",
       "pt-BR": "Faz esse treino todo dia, com constância.",
       "el": "Κάνε αυτή την προπόνηση κάθε μέρα, με συνέπεια."
+     },
+     "ys": {
+      "fr": 350,
+      "en": 350,
+      "sr": 350,
+      "hu": 350,
+      "it": 350,
+      "pt-BR": 350,
+      "el": 350
      }
     }
-   ]
+   ],
+   "fond": "images/fond/7548876430004833558/6.jpg"
   }
  ]
 }

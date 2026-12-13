@@ -506,6 +506,26 @@
       512
      ],
      "src": "images/banque/homme-chemise-ordi.jpg"
+    },
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      685,
+      830,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      690,
+      935,
+      346,
+      65
+     ]
     }
    ],
    "en": {

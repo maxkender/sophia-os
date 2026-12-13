@@ -1,0 +1,521 @@
+{
+ "id": "ps-033",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7587770307876801814",
+  "vues": 78200,
+  "publie_le": "2025-12-25",
+  "accroche": "january bucket list ideas"
+ },
+ "titre": {
+  "en": "january bucket list ideas",
+  "hu": "januári bakancslista-ötletek",
+  "sr": "ideje za januarsku listu želja",
+  "it": "idee per la bucket list di gennaio",
+  "ro": "idei de bucket list pentru ianuarie",
+  "pt-BR": "ideias de bucket list para janeiro",
+  "tr": "ocak ayı yapılacaklar listesi"
+ },
+ "legendes": {
+  "en": "what's on your list for january?\n\n#january #thingstodo #bucketlist",
+  "hu": "mi van a januári listádon?\n\n#január #teendők #bakancslista",
+  "sr": "šta je na tvojoj listi za januar?\n\n#januar #stvarizaraditi #listaželja",
+  "it": "cosa c'è nella tua lista per gennaio?\n\n#gennaio #cosedafare #bucketlist",
+  "ro": "ce ai pe lista ta pentru ianuarie?\n\n#ianuarie #lucruridefacut #bucketlist",
+  "pt-BR": "o que tem na sua lista para janeiro?\n\n#janeiro #coisasparafazer #bucketlist",
+  "tr": "ocak listende neler var?\n\n#ocak #yapılacaklar #hayallistesi"
+ },
+ "musique": {
+  "titre": "Umbilical (sa musique)",
+  "url": "https://www.tiktok.com/music/umbilical-6930649595157186562"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/7.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 7
+  },
+  "images/source/7570296051882593558/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 3
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « january bucket list ideas » (78,2 k vues, 25/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses idées sauf la dernière (chiner des livres, déjà dans ps-028 sous une autre forme), remplacée par la slide Sophia au milieu, 5e sur 8. Ses vieux livres du 2/10 et du 13/10, son salon baroque, sa rue sous la pluie (enseignes floutées). Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "january\nbucket list ideas"
+   },
+   "hu": {
+    "c": "januári\nbakancslista-ötletek"
+   },
+   "sr": {
+    "c": "ideje za januarsku\nlistu želja"
+   },
+   "it": {
+    "c": "idee per la bucket list\ndi gennaio"
+   },
+   "ro": {
+    "c": "idei de bucket list\npentru ianuarie"
+   },
+   "pt-BR": {
+    "c": "ideias de bucket list\npara janeiro"
+   },
+   "tr": {
+    "c": "ocak ayı\nyapılacaklar listesi"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "write a sealed letter to yourself that you can open next year"
+   },
+   "hu": {
+    "d": "írj egy lezárt levelet magadnak, amit jövőre bonthatsz fel"
+   },
+   "sr": {
+    "d": "napiši sebi zapečaćeno pismo koje ćeš otvoriti sledeće godine"
+   },
+   "it": {
+    "d": "scriviti una lettera sigillata da aprire l'anno prossimo"
+   },
+   "ro": {
+    "d": "scrie-ți o scrisoare sigilată pe care s-o deschizi anul viitor"
+   },
+   "pt-BR": {
+    "d": "escreva para si uma carta lacrada para abrir no ano que vem"
+   },
+   "tr": {
+    "d": "gelecek yıl açmak üzere kendine mühürlü bir mektup yaz"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "discover a new artist to obsess over"
+   },
+   "hu": {
+    "d": "fedezz fel egy új előadót, akiért rajonghatsz"
+   },
+   "sr": {
+    "d": "otkrij novog umetnika kojim ćeš se oduševiti"
+   },
+   "it": {
+    "d": "scopri un nuovo artista di cui innamorarti"
+   },
+   "ro": {
+    "d": "descoperă un artist nou de care să te îndrăgostești"
+   },
+   "pt-BR": {
+    "d": "descubra um artista novo para ouvir sem parar"
+   },
+   "tr": {
+    "d": "takıntılı olacağın yeni bir sanatçı keşfet"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "make sourdough bread"
+   },
+   "hu": {
+    "d": "süss kovászos kenyeret"
+   },
+   "sr": {
+    "d": "umesi hleb sa kiselim testom"
+   },
+   "it": {
+    "d": "fai il pane con il lievito madre"
+   },
+   "ro": {
+    "d": "fă pâine cu maia"
+   },
+   "pt-BR": {
+    "d": "faça pão de fermentação natural"
+   },
+   "tr": {
+    "d": "ekşi mayalı ekmek yap"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/7.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "start a new subject this month",
+    "d": "Ten minutes a day with the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "kezdj bele egy új tárgyba ebben a hónapban",
+    "d": "Napi tíz perc a Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel."
+   },
+   "sr": {
+    "t": "počni da učiš novi predmet ovog meseca",
+    "d": "Deset minuta dnevno uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "inizia a studiare una nuova materia questo mese",
+    "d": "Dieci minuti al giorno con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "începe să înveți o materie nouă luna asta",
+    "d": "Zece minute pe zi cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "comece a estudar uma matéria nova este mês",
+    "d": "Dez minutos por dia com o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "bu ay yeni bir konu öğrenmeye başla",
+    "d": "Sophia uygulamasıyla günde on dakika: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/3.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "go for a train ride without a destination in mind"
+   },
+   "hu": {
+    "d": "ülj fel egy vonatra úgy, hogy nincs konkrét úti célod"
+   },
+   "sr": {
+    "d": "provozaj se vozom bez određenog odredišta"
+   },
+   "it": {
+    "d": "fai un viaggio in treno senza una meta precisa"
+   },
+   "ro": {
+    "d": "fă o plimbare cu trenul fără o destinație anume"
+   },
+   "pt-BR": {
+    "d": "faça uma viagem de trem sem destino certo"
+   },
+   "tr": {
+    "d": "belirli bir varış noktası olmadan trene bin"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "wander through a foggy field"
+   },
+   "hu": {
+    "d": "kóborolj egy ködös mezőn"
+   },
+   "sr": {
+    "d": "lutaj kroz polje u magli"
+   },
+   "it": {
+    "d": "passeggia in un campo avvolto dalla nebbia"
+   },
+   "ro": {
+    "d": "rătăcește printr-un câmp învăluit în ceață"
+   },
+   "pt-BR": {
+    "d": "caminhe sem rumo por um campo com neblina"
+   },
+   "tr": {
+    "d": "sisli bir tarlada dolaş"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "take yourself on a coffee date"
+   },
+   "hu": {
+    "d": "vidd el magad egy kávézós randira"
+   },
+   "sr": {
+    "d": "izvedi sebe na kafu"
+   },
+   "it": {
+    "d": "regalati un caffè fuori, solo per te"
+   },
+   "ro": {
+    "d": "ieși la o cafea doar cu tine"
+   },
+   "pt-BR": {
+    "d": "saia para um café só com você"
+   },
+   "tr": {
+    "d": "kendini bir kahve randevusuna çıkar"
+   }
+  }
+ ]
+}

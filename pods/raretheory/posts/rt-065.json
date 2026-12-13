@@ -1,0 +1,120 @@
+{
+  "id": "rt-065",
+  "format": "neuro",
+  "fond": "#FF1494",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7710077363748441375",
+    "vues": 68000,
+    "publie_le": "2026-11-30",
+    "accroche": "How to make productivity an addiction"
+  },
+  "titre": {
+    "en": "how to make productivity an addiction"
+  },
+  "legendes": {
+    "en": "productivity gets easier when each finished task feels like a reward. here's how to set that up.\n\nsave this and try one of these today.\n\n#productivity #neuroscience #habits #focus #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du 3e post prouvé de @bdnf.milly (68 k vues, 30/11, « How to make productivity an addiction », fond rose) : même accroche, mêmes trois pages dans le même ordre (Reinforcement Loop Basics, Harnessing Flow States, Sustainable Habit Building), réécrites ; deux pages ajoutées (Visible Progress, Identity) et la slide Sophia (4, cta C, LOGO, jamais une capture) pour atteindre les 7 slides. Format neuro (atelier/neuro.ts), fond rose repris de la source ; ses figures reprises. Même famille que rt-063 (productivity) : autres mots et autres exemples.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/rose-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to make",
+          "productivity",
+          "an",
+          "addiction"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/rose-irm.jpg"
+        },
+        {
+          "image": "images/source/rose-synapse.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Reinforcement Loop Basics",
+        "intro": "The brain builds habits by tying a repeated action to a reward that comes right away. Dopamine is the signal that says this was worth doing, so behaviors that keep paying off get repeated more and more.",
+        "suite": "To make work feel addictive, turn big tasks into micro goals u can finish in minutes. Each completed one gives u a small hit of reward, and that strengthens the pathway for doing the next one."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/rose-struct.jpg"
+        },
+        {
+          "image": "images/source/rose-ecran.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Harnessing Flow States",
+        "intro": "Flow happens when a task is exactly as hard as ur current skill level. The prefrontal cortex stays locked on the work while the inner critic goes quiet, and effort starts to feel light.",
+        "suite": "Clear away friction before u begin. Open only the files u need, put the phone out of reach and decide the first step in advance. With fewer competing inputs, the brain settles into the task much faster."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "A Lesson a Day",
+        "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. History, philosophy, science, geopolitics, literature, economics.",
+        "suite": "10 minutes a day, and it is the easiest habit I have ever kept."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/rose-coupes.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Sustainable Habit Building",
+        "intro": "Consistent output depends on managing a limited supply of mental energy across the day. Planned rest stops exhaustion before it builds up and gives the neural circuits time to recover fully.",
+        "suite": "Measure the day by clear results, not by hours at the desk. Seeing a concrete result confirms progress and keeps the drive to repeat the task alive."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/irm-flux.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Visible Progress",
+        "intro": "The brain responds to evidence that it is moving forward. A checklist, a streak counter or a pile of finished pages turns invisible effort into something it can see and want more of.",
+        "suite": "Track one number a day: pages written, problems solved, minutes of focus. Look at it before u stop. A rising line is a reward in itself and makes tomorrow's start easier."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-flux-a.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Identity and Habit",
+        "intro": "Habits last longest when they match the person u believe u are. Each time u follow through, u cast a vote for the idea that u are someone who gets things done.",
+        "suite": "Start by acting, not by wishing. Show up for five minutes on a day u don't feel like it. That small proof does more for ur drive than any pep talk, and the next day it gets easier."
+      }
+    }
+  ]
+}

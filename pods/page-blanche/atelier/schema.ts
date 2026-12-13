@@ -27,7 +27,9 @@ export type ElementSchema =
   /** Tableau : largeurs de colonnes, hauteurs de lignes, une cellule par case (ligne par ligne). */
   | { t: "tableau"; x: number; y: number; colonnes: number[]; lignes: number[]; cellules: CelluleSchema[][]; taille: number; epaisseur?: number; cadre?: number; marge?: number }
   /** Photo : `boite` [x, y, l, h] découpée dans `source`, recadrée pour couvrir la zone. */
-  | { t: "image"; x: number; y: number; l: number; h: number; source: string; boite?: [number, number, number, number] };
+  | { t: "image"; x: number; y: number; l: number; h: number; source: string; boite?: [number, number, number, number] }
+  /** Cercle (entourer une case) : centre, rayon, couleur du trait. */
+  | { t: "cercle"; x: number; y: number; r: number; epaisseur?: number; couleur?: string };
 
 export type Schema = { fond?: string; elements: ElementSchema[] };
 
@@ -164,6 +166,12 @@ export async function rendreSchema(s: Schema, largeur: number, hauteur: number):
       const r = Math.max(e.l / sl, e.h / sh);
       const cl = e.l / r, ch = e.h / r;
       ctx.drawImage(img, sx + (sl - cl) / 2, sy + (sh - ch) / 2, cl, ch, e.x, e.y, e.l, e.h);
+    } else if (e.t === "cercle") {
+      ctx.strokeStyle = e.couleur ?? "#e03a3a";
+      ctx.lineWidth = e.epaisseur ?? 5;
+      ctx.beginPath();
+      ctx.arc(e.x, e.y, e.r, 0, Math.PI * 2);
+      ctx.stroke();
     } else if (e.t === "texte") {
       ctx.font = `${e.taille}px "${e.police ?? POLICE}"`;
       if (lignes(ctx, e.texte, e.l).some((li) => largeurLigne(ctx, li) > e.l + 0.5)) avertissements.push(`texte trop long pour sa largeur : « ${e.texte.slice(0, 30)}… »`);

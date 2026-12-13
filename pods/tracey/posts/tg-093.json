@@ -14,10 +14,32 @@
  },
  "notes": "Déclinaison G2 de tg-047 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-093). Slide Calyra (repas 59acf0da, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-riviere). Les autres : images existantes.",
  "titre": {
-  "en": "5 signs your attention span is coming back"
+  "en": "5 signs your attention span is coming back",
+  "bg": "5 знака, че вниманието ти се връща",
+  "cs": "5 znamení, že se ti vrací pozornost",
+  "de": "5 zeichen, dass deine aufmerksamkeit zurückkommt",
+  "es-419": "5 señales de que tu atención está volviendo",
+  "fr": "5 signes que ton attention revient",
+  "hu": "5 jel, hogy visszatér a figyelmed",
+  "it": "5 segnali che la tua attenzione sta tornando",
+  "lv": "5 pazīmes, ka uzmanība atgriežas",
+  "pt-BR": "5 sinais de que sua atenção está voltando",
+  "sr": "5 znakova da ti se pažnja vraća",
+  "tr": "dikkat süren geri geliyor: 5 işaret"
  },
  "legendes": {
-  "en": "#attentionspan #focus #brain #selfimprovement #neuroscience"
+  "en": "#attentionspan #focus #brain #selfimprovement #neuroscience",
+  "bg": "#внимание #фокус #мозък #саморазвитие #невронаука",
+  "cs": "#pozornost #soustredeni #mozek #sebezlepseni #neuroveda",
+  "de": "#aufmerksamkeit #fokus #gehirn #selbstverbesserung #neurowissenschaft",
+  "es-419": "#atencion #enfoque #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#attention #concentration #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#figyelem #fókusz #agy #önfejlesztés #idegtudomány",
+  "it": "#attenzione #concentrazione #cervello #crescitapersonale #neuroscienze",
+  "lv": "#uzmanība #fokuss #smadzenes #pašattīstība #neirozinatne",
+  "pt-BR": "#atencao #foco #cerebro #desenvolvimentopessoal #neurociencia",
+  "sr": "#paznja #fokus #mozak #samorazvoj #neuronauka",
+  "tr": "#dikkat #odak #beyin #kendinigeliştir #nörobilim"
  },
  "banque": {
   "images/banque/repas-093.jpg": "59acf0da-7f6f-437c-ba60-c2aa0b41f70f",
@@ -30,6 +52,50 @@
    "en": {
     "titre": "5 signs your attention span\nis coming back",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 знака, че вниманието\nти се връща",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 znamení, že se ti\nvrací pozornost",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 zeichen, dass deine\naufmerksamkeit zurückkommt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "5 señales de que tu atención\nestá volviendo",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 signes que ton attention\nest en train de revenir",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 jel, hogy visszatér\na figyelmed",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 segnali che la tua\nattenzione sta tornando",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka uzmanība\natgriežas",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que sua\natenção está voltando",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "5 znakova da ti se\npažnja vraća",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dikkat süren geri\ngeliyor: 5 işaret",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +111,94 @@
      "listening to a full episode without jumping to another app is a clear sign your focus is recovering"
     ],
     "chute": "next time, only listen, don't scroll"
+   },
+   "bg": {
+    "nom": "изслушваш епизод до края",
+    "accroche": "_цял_ епизод, _без прескачане_",
+    "colonne": [
+     "да слушаш цял епизод без да скачаш в друго приложение е ясен знак, че фокусът ти се възстановява"
+    ],
+    "chute": "следващия път само слушай, не скролвай"
+   },
+   "cs": {
+    "nom": "dopodcastuješ celý díl",
+    "accroche": "_celý_ díl, _bez přeskakování_",
+    "colonne": [
+     "poslechnout celý díl bez skoku do jiné aplikace je jasné znamení, že se soustředění zotavuje"
+    ],
+    "chute": "příště jen poslouchej, neskroluj"
+   },
+   "de": {
+    "nom": "du hörst eine folge zu ende",
+    "accroche": "eine _ganze_ folge, _ohne zu springen_",
+    "colonne": [
+     "eine ganze folge zu hören, ohne zu einer anderen app zu wechseln, ist ein klares zeichen, dass dein fokus sich erholt"
+    ],
+    "chute": "hör beim nächsten mal nur zu, ohne zu scrollen"
+   },
+   "es-419": {
+    "nom": "terminas un podcast",
+    "accroche": "un episodio _completo_, _sin saltarte nada_",
+    "colonne": [
+     "escuchar un episodio entero sin pasarte a otra app es una señal clara de que tu enfoque se está recuperando"
+    ],
+    "chute": "la próxima vez, solo escucha, no hagas scroll"
+   },
+   "fr": {
+    "nom": "tu finis un épisode de podcast",
+    "accroche": "un épisode _entier_, _sans sauter_",
+    "colonne": [
+     "écouter un épisode complet sans passer à une autre appli est un signe net que ta concentration revient"
+    ],
+    "chute": "la prochaine fois, écoute seulement, ne scrolle pas"
+   },
+   "hu": {
+    "nom": "végighallgatsz egy epizódot",
+    "accroche": "egy _egész_ epizód, _átugrás nélkül_",
+    "colonne": [
+     "ha végighallgatsz egy epizódot anélkül, hogy másik appra váltanál, az egyértelmű jel, hogy javul a fókuszod"
+    ],
+    "chute": "legközelebb csak hallgasd, ne görgess"
+   },
+   "it": {
+    "nom": "finisci un episodio di podcast",
+    "accroche": "un episodio _intero_, _senza saltare_",
+    "colonne": [
+     "ascoltare un episodio completo senza passare a un'altra app è un segnale chiaro che la concentrazione si sta riprendendo"
+    ],
+    "chute": "la prossima volta, solo ascolto, niente scroll"
+   },
+   "lv": {
+    "nom": "noklausies epizodi līdz galam",
+    "accroche": "_vesela_ epizode, _bez izlaišanas_",
+    "colonne": [
+     "noklausīties pilnu epizodi, nepārlecot uz citu lietotni, ir skaidra pazīme, ka fokuss atgūstas"
+    ],
+    "chute": "nākamreiz tikai klausies, neritini"
+   },
+   "pt-BR": {
+    "nom": "você termina um podcast",
+    "accroche": "um episódio _inteiro_, _sem pular_",
+    "colonne": [
+     "ouvir um episódio completo sem pular para outro app é um sinal claro de que seu foco está se recuperando"
+    ],
+    "chute": "da próxima vez, só ouça, sem rolar a tela"
+   },
+   "sr": {
+    "nom": "odslušaš ceo podkast",
+    "accroche": "_cela_ epizoda, _bez preskakanja_",
+    "colonne": [
+     "slušanje cele epizode bez prelaska na drugu aplikaciju jasan je znak da ti se fokus oporavlja"
+    ],
+    "chute": "sledeći put samo slušaj, bez skrolovanja"
+   },
+   "tr": {
+    "nom": "podcast bölümünü bitirirsin",
+    "accroche": "_tam_ bir bölüm, _atlamadan_",
+    "colonne": [
+     "bir bölümü tam dinleyip başka uygulamaya atlamamak, odağının toparlandığının net bir işareti"
+    ],
+    "chute": "bir sonraki sefer sadece dinle, kaydırma"
    }
   },
   {
@@ -61,6 +215,105 @@
      "i look at the nutrients in what i cook with the calyra app, and i like seeing the numbers add up"
     ],
     "chute": "pancakes with blueberries, made at home"
+   },
+   "bg": {
+    "nom": "готвиш вместо да поръчваш",
+    "accroche": "_кухнята_ пак те зове",
+    "colonne": [
+     "да избереш истински продукти и да следваш рецепта иска търпение, а това е добър знак",
+     "гледам хранителните вещества в готвеното с приложението calyra и обичам да виждам как се събират числата"
+    ],
+    "chute": "палачинки с боровинки, правени вкъщи"
+   },
+   "cs": {
+    "nom": "vaříš místo objednávání",
+    "accroche": "_kuchyně_ tě zase volá",
+    "colonne": [
+     "vybrat skutečné suroviny a držet se receptu chce trpělivost, což je dobré znamení",
+     "v aplikaci calyra se dívám na živiny v tom, co uvařím, a baví mě vidět, jak se čísla sčítají"
+    ],
+    "chute": "lívanečky s borůvkami, doma dělané"
+   },
+   "de": {
+    "nom": "du kochst, statt zu bestellen",
+    "accroche": "die _küche_ ruft wieder",
+    "colonne": [
+     "echte zutaten auszusuchen und einem rezept zu folgen braucht geduld, und das ist ein gutes zeichen",
+     "ich schaue mir mit der calyra-app die nährstoffe von dem an, was ich koche, und sehe gern, wie sich die zahlen summieren"
+    ],
+    "chute": "pfannkuchen mit heidelbeeren, selbst gemacht"
+   },
+   "es-419": {
+    "nom": "cocinas en vez de pedir",
+    "accroche": "la _cocina_ te llama otra vez",
+    "colonne": [
+     "elegir ingredientes de verdad y seguir una receta requiere paciencia, y eso es buena señal",
+     "miro los nutrientes de lo que cocino con la app calyra, y me gusta ver cómo suman los números"
+    ],
+    "chute": "hotcakes con arándanos, hechos en casa"
+   },
+   "fr": {
+    "nom": "tu cuisines au lieu de livrer",
+    "accroche": "la _cuisine_ t'appelle de nouveau",
+    "colonne": [
+     "choisir de vrais ingrédients et suivre une recette demande de la patience, et c'est bon signe",
+     "je regarde les nutriments de ce que je cuisine avec l'appli calyra, et j'aime voir les chiffres s'additionner"
+    ],
+    "chute": "des pancakes aux myrtilles, faits maison"
+   },
+   "hu": {
+    "nom": "főzöl rendelés helyett",
+    "accroche": "újra hív a _konyha_",
+    "colonne": [
+     "valódi alapanyagot választani és receptet követni türelmet kér, és ez jó jel",
+     "a calyra alkalmazással nézem meg a tápanyagokat abban, amit főzök, és szeretem látni, ahogy összeadódnak"
+    ],
+    "chute": "áfonyás palacsinta, házilag"
+   },
+   "it": {
+    "nom": "cucini invece di ordinare",
+    "accroche": "la _cucina_ ti chiama di nuovo",
+    "colonne": [
+     "scegliere ingredienti veri e seguire una ricetta richiede pazienza, ed è un buon segno",
+     "guardo i nutrienti di quello che cucino con l'app calyra, e mi piace vedere i numeri sommarsi"
+    ],
+    "chute": "pancake ai mirtilli, fatti in casa"
+   },
+   "lv": {
+    "nom": "gatavo, nevis pasūti",
+    "accroche": "_virtuve_ atkal sauc",
+    "colonne": [
+     "izvēlēties īstas sastāvdaļas un sekot receptei prasa pacietību, un tā ir laba zīme",
+     "lietotnē calyra skatos uzturvielas tajā, ko gatavoju, un patīk redzēt, kā skaitļi saskan"
+    ],
+    "chute": "pankūkas ar mellenēm, gatavotas mājās"
+   },
+   "pt-BR": {
+    "nom": "você cozinha em vez de pedir",
+    "accroche": "a _cozinha_ está chamando de novo",
+    "colonne": [
+     "escolher ingredientes de verdade e seguir uma receita pede paciência, e isso é um bom sinal",
+     "olho os nutrientes do que cozinho com o app calyra, e gosto de ver os números somando"
+    ],
+    "chute": "panquecas com mirtilo, feitas em casa"
+   },
+   "sr": {
+    "nom": "kuvaš umesto da poručuješ",
+    "accroche": "_kuhinja_ te opet zove",
+    "colonne": [
+     "birati prave namirnice i pratiti recept traži strpljenje, a to je dobar znak",
+     "gledam nutrijente u onome što skuvam aplikacijom calyra, i volim da vidim kako se brojevi sabiraju"
+    ],
+    "chute": "palačinke sa borovnicama, kućne"
+   },
+   "tr": {
+    "nom": "sipariş yerine pişirirsin",
+    "accroche": "_mutfak_ yine çağırıyor",
+    "colonne": [
+     "gerçek malzeme seçmek ve tarifi izlemek sabır ister, bu da iyi bir işaret",
+     "pişirdiklerimin besin değerlerine calyra uygulamasıyla bakıyorum, sayıların toplandığını görmek hoşuma gidiyor"
+    ],
+    "chute": "evde yapılmış yaban mersinli krep"
    }
   },
   {
@@ -76,6 +329,94 @@
      "walking with no headphones and no screen shows your brain can enjoy plain surroundings again"
     ],
     "chute": "ten minutes around the block"
+   },
+   "bg": {
+    "nom": "вървиш без музика",
+    "accroche": "само _стъпки_ и _птици_",
+    "colonne": [
+     "разходка без слушалки и екран показва, че мозъкът ти пак може да се радва на обикновена обстановка"
+    ],
+    "chute": "десет минути около блока"
+   },
+   "cs": {
+    "nom": "chodíš bez hudby",
+    "accroche": "jen _kroky_ a _ptáci_",
+    "colonne": [
+     "procházka bez sluchátek a obrazovky ukazuje, že tvůj mozek si zase umí užít obyčejné okolí"
+    ],
+    "chute": "deset minut kolem bloku"
+   },
+   "de": {
+    "nom": "du gehst ohne musik spazieren",
+    "accroche": "nur _schritte_ und _vögel_",
+    "colonne": [
+     "ohne kopfhörer und ohne bildschirm zu gehen zeigt, dass dein gehirn wieder eine schlichte umgebung genießen kann"
+    ],
+    "chute": "zehn minuten um den block"
+   },
+   "es-419": {
+    "nom": "caminas sin música",
+    "accroche": "solo _pasos_ y _pájaros_",
+    "colonne": [
+     "caminar sin audífonos y sin pantalla muestra que tu cerebro vuelve a disfrutar un entorno sencillo"
+    ],
+    "chute": "diez minutos alrededor de la manzana"
+   },
+   "fr": {
+    "nom": "tu marches sans musique",
+    "accroche": "juste des _pas_ et des _oiseaux_",
+    "colonne": [
+     "marcher sans casque ni écran montre que ton cerveau sait de nouveau apprécier un décor simple"
+    ],
+    "chute": "dix minutes autour du pâté de maisons"
+   },
+   "hu": {
+    "nom": "zene nélkül sétálsz",
+    "accroche": "csak _lépések_ és _madarak_",
+    "colonne": [
+     "ha fejhallgató és képernyő nélkül sétálsz, az azt mutatja, hogy az agyad újra élvezi az egyszerű környezetet"
+    ],
+    "chute": "tíz perc a háztömb körül"
+   },
+   "it": {
+    "nom": "cammini senza musica",
+    "accroche": "solo _passi_ e _uccelli_",
+    "colonne": [
+     "camminare senza cuffie e senza schermo mostra che il cervello sa di nuovo godersi un posto semplice"
+    ],
+    "chute": "dieci minuti intorno all'isolato"
+   },
+   "lv": {
+    "nom": "staigā bez mūzikas",
+    "accroche": "tikai _soļi_ un _putni_",
+    "colonne": [
+     "pastaiga bez austiņām un ekrāna rāda, ka smadzenes atkal var priecāties par vienkāršu apkārtni"
+    ],
+    "chute": "desmit minūtes ap kvartālu"
+   },
+   "pt-BR": {
+    "nom": "você anda sem música",
+    "accroche": "só _passos_ e _pássaros_",
+    "colonne": [
+     "andar sem fones e sem tela mostra que seu cérebro volta a gostar de um ambiente simples"
+    ],
+    "chute": "dez minutos em volta do quarteirão"
+   },
+   "sr": {
+    "nom": "šetaš bez muzike",
+    "accroche": "samo _koraci_ i _ptice_",
+    "colonne": [
+     "šetnja bez slušalica i bez ekrana pokazuje da mozak opet uživa u jednostavnoj okolini"
+    ],
+    "chute": "deset minuta oko bloka"
+   },
+   "tr": {
+    "nom": "müziksiz yürürsün",
+    "accroche": "sadece _adım sesleri_ ve _kuşlar_",
+    "colonne": [
+     "kulaklıksız ve ekransız yürümek, beyninin sade bir ortamdan yeniden keyif alabildiğini gösterir"
+    ],
+    "chute": "blok etrafında on dakika"
    }
   },
   {
@@ -92,6 +433,105 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "pick one painting and read its story"
+   },
+   "bg": {
+    "nom": "четеш табелката до картината",
+    "accroche": "наистина четеш _дребния шрифт_",
+    "colonne": [
+     "да четеш за една картина от началото до края, без да скролваш, е знак, че вниманието ти се възстановява",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "избери една картина и прочети историята ѝ"
+   },
+   "cs": {
+    "nom": "čteš popisek u obrazu",
+    "accroche": "opravdu čteš _drobné písmo_",
+    "colonne": [
+     "číst o obrazu od začátku do konce, bez odskrolování, je znamení, že se pozornost obnovuje",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "vyber jeden obraz a přečti si jeho příběh"
+   },
+   "de": {
+    "nom": "du liest das gemäldeschild",
+    "accroche": "du liest wirklich das _kleingedruckte_",
+    "colonne": [
+     "über ein gemälde von anfang bis ende zu lesen, ohne wegzuscrollen, ist ein zeichen, dass sich deine aufmerksamkeit aufbaut",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "such dir ein gemälde aus und lies seine geschichte"
+   },
+   "es-419": {
+    "nom": "lees la ficha de un cuadro",
+    "accroche": "de verdad lees la _letra chica_",
+    "colonne": [
+     "leer sobre un cuadro de principio a fin, sin irte a hacer scroll, es señal de que tu atención se está reconstruyendo",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "elige un cuadro y lee su historia"
+   },
+   "fr": {
+    "nom": "tu lis la notice d'un tableau",
+    "accroche": "tu _lis_ vraiment les _petites lignes_",
+    "colonne": [
+     "lire sur un tableau du début à la fin, sans scroller ailleurs, est le signe que ton attention se reconstruit",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "choisis un tableau et lis son histoire"
+   },
+   "hu": {
+    "nom": "elolvasod a festmény feliratát",
+    "accroche": "a _kisbetűs_ részt is _elolvasod_",
+    "colonne": [
+     "ha elejétől végéig elolvasol egy festményről szóló szöveget, görgetés nélkül, az azt jelzi, hogy épül a figyelmed",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "válassz egy festményt, olvasd el a történetét"
+   },
+   "it": {
+    "nom": "leggi la didascalia",
+    "accroche": "leggi davvero le _scritte piccole_",
+    "colonne": [
+     "leggere di un quadro dall'inizio alla fine, senza scrollare altrove, è il segno che l'attenzione si sta ricostruendo",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "scegli un quadro e leggi la sua storia"
+   },
+   "lv": {
+    "nom": "izlasi gleznas parakstu",
+    "accroche": "tiešām izlasi _sīko druku_",
+    "colonne": [
+     "izlasīt par gleznu no sākuma līdz beigām, neritinot tālāk, ir pazīme, ka uzmanība atjaunojas",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "izvēlies vienu gleznu un izlasi tās stāstu"
+   },
+   "pt-BR": {
+    "nom": "você lê a legenda do quadro",
+    "accroche": "você _lê_ até as _letras miúdas_",
+    "colonne": [
+     "ler sobre um quadro do começo ao fim, sem fugir para a tela, é sinal de que sua atenção se reconstrói",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "escolha um quadro e leia a história dele"
+   },
+   "sr": {
+    "nom": "pročitaš opis slike",
+    "accroche": "pročitaš i _sitna slova_",
+    "colonne": [
+     "čitanje o slici od početka do kraja, bez bežanja u skrolovanje, znak je da ti se pažnja gradi",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "izaberi jednu sliku i pročitaj njenu priču"
+   },
+   "tr": {
+    "nom": "tablonun yazısını okursun",
+    "accroche": "_küçük yazıyı_ gerçekten _okursun_",
+    "colonne": [
+     "bir tablo hakkında kaydırmadan baştan sona okumak, dikkatinin toparlandığının işareti",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "bir tablo seç ve hikayesini oku"
    }
   },
   {
@@ -107,6 +547,94 @@
      "handwriting is slow, and being able to stay with it shows your patience is back"
     ],
     "chute": "three lines about your day, tonight"
+   },
+   "bg": {
+    "nom": "пишеш страница на ръка",
+    "accroche": "_цяла страница_ със собствени думи",
+    "colonne": [
+     "ръкописът е бавен и ако издържаш, търпението ти се е върнало"
+    ],
+    "chute": "три реда за деня ти тази вечер"
+   },
+   "cs": {
+    "nom": "píšeš stránku rukou",
+    "accroche": "_celá stránka_ tvých slov",
+    "colonne": [
+     "psaní rukou je pomalé a když u něj vydržíš, vrátila se ti trpělivost"
+    ],
+    "chute": "tři řádky o tvém dni, dnes večer"
+   },
+   "de": {
+    "nom": "du schreibst von hand",
+    "accroche": "eine _ganze seite_ in deinen eigenen worten",
+    "colonne": [
+     "handschrift ist langsam, und dabei zu bleiben zeigt, dass deine geduld zurück ist"
+    ],
+    "chute": "drei zeilen über deinen tag, heute abend"
+   },
+   "es-419": {
+    "nom": "escribes una página a mano",
+    "accroche": "una _página completa_ con tus propias palabras",
+    "colonne": [
+     "escribir a mano es lento, y poder quedarte en eso muestra que tu paciencia volvió"
+    ],
+    "chute": "tres líneas sobre tu día, esta noche"
+   },
+   "fr": {
+    "nom": "tu écris une page à la main",
+    "accroche": "une _page entière_ de tes propres mots",
+    "colonne": [
+     "écrire à la main est lent, et réussir à t'y tenir montre que ta patience est de retour"
+    ],
+    "chute": "trois lignes sur ta journée, ce soir"
+   },
+   "hu": {
+    "nom": "egy oldalt kézzel írsz",
+    "accroche": "egy _egész oldal_ a saját szavaiddal",
+    "colonne": [
+     "a kézírás lassú, és ha ki bírod, az megmutatja, hogy visszatért a türelmed"
+    ],
+    "chute": "ma este három sor a napodról"
+   },
+   "it": {
+    "nom": "scrivi una pagina a mano",
+    "accroche": "una _pagina intera_ di parole tue",
+    "colonne": [
+     "scrivere a mano è lento, e riuscire a restarci dimostra che la pazienza è tornata"
+    ],
+    "chute": "tre righe sulla tua giornata, stasera"
+   },
+   "lv": {
+    "nom": "uzraksti lappusi ar roku",
+    "accroche": "_vesela lappuse_ tavu vārdu",
+    "colonne": [
+     "rokraksts ir lēns, un spēja pie tā palikt rāda, ka pacietība ir atgriezusies"
+    ],
+    "chute": "trīs rindas par savu dienu šovakar"
+   },
+   "pt-BR": {
+    "nom": "você escreve uma página à mão",
+    "accroche": "uma _página inteira_ com suas palavras",
+    "colonne": [
+     "escrever à mão é lento, e conseguir ficar nisso mostra que sua paciência voltou"
+    ],
+    "chute": "três linhas sobre seu dia, hoje à noite"
+   },
+   "sr": {
+    "nom": "napišeš stranu rukom",
+    "accroche": "_cela strana_ tvojih reči",
+    "colonne": [
+     "pisanje rukom je sporo, a ako ga izdržiš, to pokazuje da ti se vratilo strpljenje"
+    ],
+    "chute": "tri reda o tvom danu, večeras"
+   },
+   "tr": {
+    "nom": "elle bir sayfa yazarsın",
+    "accroche": "kendi sözlerinle _tam bir sayfa_",
+    "colonne": [
+     "el yazısı yavaştır, ona dayanabiliyorsan sabrın geri gelmiş demektir"
+    ],
+    "chute": "bu akşam gününle ilgili üç satır"
    }
   }
  ]

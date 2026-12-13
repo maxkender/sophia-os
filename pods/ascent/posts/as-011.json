@@ -1,0 +1,405 @@
+{
+ "id": "as-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+  "vues": 17000,
+  "publie_le": "2026-01-12",
+  "accroche": "5 words to make you seem more intelligent than you are"
+ },
+ "titre": {
+  "en": "5 words to make you seem more intelligent than you are",
+  "hu": "5 szó, amitől okosabbnak tűnsz, mint amilyen vagy",
+  "sr": "5 reči zbog kojih ćeš delovati pametnije nego što jesi",
+  "it": "5 parole per sembrare più intelligente di quanto sei",
+  "pt-BR": "5 palavras para parecer mais inteligente do que você é",
+  "el": "5 λέξεις για να φαίνεσαι πιο έξυπνος απ’ ό,τι είσαι",
+  "ro": "5 cuvinte ca să pari mai inteligent decât ești"
+ },
+ "legendes": {
+  "en": "#vocab #vocabulary #wordoftheday #literature #polymath #intellectual",
+  "hu": "#szókincs #nyelv #napiszó #irodalom #polihisztor #műveltség",
+  "sr": "#vokabular #reči #rečdana #književnost #polimata #znanje",
+  "it": "#vocabolario #parole #paroladelgiorno #letteratura #polimata #cultura",
+  "pt-BR": "#vocabulário #palavras #palavradodia #literatura #polímata #cultura",
+  "el": "#λεξιλόγιο #λέξεις #λέξητηςημέρας #λογοτεχνία #πολυμάθεια #γνώση",
+  "ro": "#vocabular #cuvinte #cuvantulzilei #literatura #polimat #cultura"
+ },
+ "musique": {
+  "titre": "Van Gogh",
+  "url": "https://www.tiktok.com/music/van-gogh-6925913364229163009"
+ },
+ "notes": "Remake de « 5 words to make you seem more intelligent than you are » (17 k vues), 6 slides photo : son mot en Instrument Serif 67 px, sa définition en Inter Display 34,5 px, centrés, une ombre douce ; chaque slide retouchée par npm run fond. Ses mots anglais (Anodyne, Nascent, Equivocate, Prosaic, Ineffable) ne feraient pas « paraître plus intelligent » dans une autre langue : chaque langue a ses mots savants de même sens (it Anodino, Nascente, Tergiversare, Prosaico, Ineffabile ; pt-BR Anódino, Incipiente, Tergiversar ; ro Anodin, Incipient, Evaziv ; el Ανώδυνος, Εκκολαπτόμενος, Υπεκφεύγω, Πεζός, Ανείπωτος…), leurs définitions vraies. La slide d’appli s’ajoute en 5e, sur une photo de son post « words for the feelings » (slide 8, son texte déjà retiré par as-010), au même format mot + définition, SANS LOGO : Sophia « Erudite », Artura « Chiaroscuro ».",
+ "images": {
+  "images/source/7594327438096616734/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 1
+  },
+  "images/source/7594327438096616734/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 2
+  },
+  "images/source/7594327438096616734/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 3
+  },
+  "images/source/7594327438096616734/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 4
+  },
+  "images/source/7594327438096616734/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 5
+  },
+  "images/source/7594327438096616734/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 6
+  },
+  "images/source/7585439225789631775/8.jpg": {
+   "source": "sa slide (photo de son post « words for the feelings you can’t explain », 51,9 k vues ; son texte retiré)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7594327438096616734/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      270,
+      572,
+      540,
+      72
+     ],
+     [
+      255,
+      642,
+      560,
+      72
+     ],
+     [
+      360,
+      711,
+      360,
+      72
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 60,
+    "y": 584,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.16,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "en": "## 5 words to make you\nseem more intelligent\nthan you are",
+   "hu": "## 5 szó, amitől\nokosabbnak tűnsz,\nmint amilyen vagy",
+   "sr": "## 5 reči zbog kojih\nćeš delovati pametnije\nnego što jesi",
+   "it": "## 5 parole per sembrare\npiù intelligente\ndi quanto sei",
+   "pt-BR": "## 5 palavras para parecer\nmais inteligente\ndo que você é",
+   "el": "## 5 λέξεις για να\nφαίνεσαι πιο έξυπνος\nαπ’ ό,τι είσαι",
+   "ro": "## 5 cuvinte ca să pari\nmai inteligent\ndecât ești",
+   "fond": "images/fond/7594327438096616734/1.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/2.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      582,
+      360,
+      92
+     ],
+     [
+      330,
+      692,
+      420,
+      90
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 60,
+    "y": 596,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.16,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "en": "## Anodyne\n\ninoffensive; soothing;\nunlikely to provoke",
+   "hu": "## Ártalmatlan\n\nnem sértő; megnyugtató;\nnem vált ki indulatot",
+   "sr": "## Bezazlen\n\nneuvredljiv; umirujuć;\nne izaziva reakciju",
+   "it": "## Anodino\n\ninoffensivo; rassicurante;\nche non provoca",
+   "pt-BR": "## Anódino\n\ninofensivo; tranquilizador;\nque não provoca",
+   "el": "## Ανώδυνος\n\nακίνδυνος· καθησυχαστικός·\nδεν προκαλεί",
+   "ro": "## Anodin\n\ninofensiv; liniștitor;\nnu provoacă reacții",
+   "fond": "images/fond/7594327438096616734/2.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/3.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      582,
+      360,
+      92
+     ],
+     [
+      330,
+      692,
+      420,
+      90
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 60,
+    "y": 596,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.16,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "en": "## Nascent\n\nbeginning to exist\nor develop",
+   "hu": "## Kibontakozó\n\népp most születő\nvagy formálódó",
+   "sr": "## Nastajući\n\nkoji tek počinje da\npostoji ili se razvija",
+   "it": "## Nascente\n\nche sta iniziando a\nesistere o a svilupparsi",
+   "pt-BR": "## Incipiente\n\nque está começando a\nexistir ou a se desenvolver",
+   "el": "## Εκκολαπτόμενος\n\nπου μόλις αρχίζει να\nυπάρχει ή να αναπτύσσεται",
+   "ro": "## Incipient\n\ncare abia începe să\nexiste sau să se dezvolte",
+   "fond": "images/fond/7594327438096616734/3.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/4.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      582,
+      360,
+      92
+     ],
+     [
+      330,
+      692,
+      420,
+      90
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 60,
+    "y": 596,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.16,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "en": "## Equivocate\n\nspeak ambiguously to\navoid commitment",
+   "hu": "## Mellébeszélni\n\nkitérő választ adni, hogy\nne kelljen állást foglalni",
+   "sr": "## Izvrdavati\n\ngovoriti dvosmisleno da\nse ne bi obavezao",
+   "it": "## Tergiversare\n\nparlare in modo ambiguo\nper non impegnarsi",
+   "pt-BR": "## Tergiversar\n\nfalar de forma ambígua\npara não se comprometer",
+   "el": "## Υπεκφεύγω\n\nμιλάω διφορούμενα για\nνα μη δεσμευτώ",
+   "ro": "## Evaziv\n\ncare răspunde ambiguu ca\nsă evite un angajament",
+   "fond": "images/fond/7594327438096616734/4.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/8.jpg",
+   "efface": [],
+   "bloc": {
+    "x": 60,
+    "y": 640,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.2,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "app": true,
+   "artura": {
+    "en": "## Chiaroscuro\n\nthe play of light and shadow in a painting\ni use the Artura app: one masterpiece a day\nand the story behind it, in a few minutes",
+    "hu": "## Chiaroscuro\n\na fény és az árnyék játéka egy festményen\nÉn az Artura appot használom: napi egy remekmű\nés a mögötte álló történet, pár perc alatt",
+    "sr": "## Kjaroskuro\n\nigra svetla i senke na slici\nJa koristim aplikaciju Artura: jedno remek-delo\ndnevno i priču iza njega, za par minuta",
+    "it": "## Chiaroscuro\n\nil gioco di luce e ombra in un dipinto\nIo uso l’app Artura: un capolavoro al giorno\ne la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "## Claro-escuro\n\no jogo de luz e sombra em uma pintura\nEu uso o app Artura: uma obra-prima por dia\ne a história por trás dela, em poucos minutos",
+    "el": "## Κιαροσκούρο\n\nτο παιχνίδι φωτός και σκιάς σε έναν πίνακα\nΧρησιμοποιώ την εφαρμογή Artura: ένα\nαριστούργημα την ημέρα και την ιστορία\nπίσω του, σε λίγα λεπτά",
+    "ro": "## Clarobscur\n\njocul de lumină și umbră dintr-un tablou\nEu folosesc aplicația Artura: o capodoperă pe zi\nși povestea din spatele ei, în câteva minute"
+   },
+   "en": "## Erudite\n\nhaving or showing great knowledge\ni use the Sophia app: short lessons written by teachers,\na quiz after each one, ten minutes a day",
+   "hu": "## Művelt\n\nnagy tudású, és ez látszik is rajta\nÉn a Sophia appot használom: tanárok által írt rövid\nleckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "## Eruditan\n\nkoji ima veliko znanje i to pokazuje\nJa koristim aplikaciju Sophia: kratke lekcije koje pišu\nprofesori, kviz posle svake, deset minuta dnevno",
+   "it": "## Erudito\n\nche ha o dimostra una grande cultura\nIo uso l’app Sophia: brevi lezioni scritte da professori,\nun quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "## Erudito\n\nque tem ou demonstra grande conhecimento\nEu uso o app Sophia: aulas curtas escritas por professores,\num quiz depois de cada uma, dez minutos por dia",
+   "el": "## Πολυμαθής\n\nπου έχει ή δείχνει μεγάλη γνώση\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα\nμαθήματα γραμμένα από καθηγητές, ένα κουίζ\nμετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "## Erudit\n\ncare are sau arată cunoștințe vaste\nEu folosesc aplicația Sophia: lecții scurte scrise de profesori,\nun quiz după fiecare, zece minute pe zi",
+   "fond": "images/fond/7585439225789631775/8.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/5.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      582,
+      360,
+      92
+     ],
+     [
+      330,
+      692,
+      420,
+      90
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 60,
+    "y": 596,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.16,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "en": "## Prosaic\n\nunimaginative; dull;\nordinary",
+   "hu": "## Prózai\n\nfantáziátlan; unalmas;\nhétköznapi",
+   "sr": "## Prozaičan\n\nbez mašte; dosadan;\nobičan",
+   "it": "## Prosaico\n\nprivo di fantasia; noioso;\nordinario",
+   "pt-BR": "## Prosaico\n\nsem imaginação; sem graça;\ncomum",
+   "el": "## Πεζός\n\nχωρίς φαντασία· βαρετός·\nσυνηθισμένος",
+   "ro": "## Prozaic\n\nlipsit de imaginație;\nplictisitor; banal",
+   "fond": "images/fond/7594327438096616734/5.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/6.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      582,
+      360,
+      92
+     ],
+     [
+      330,
+      692,
+      420,
+      90
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 60,
+    "y": 596,
+    "largeur": 960,
+    "taille": 34.5,
+    "tailleTitre": 67,
+    "pas": 1.16,
+    "pasTitre": 1.04,
+    "para": 40,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "ombre": true,
+    "limite": 5000
+   },
+   "en": "## Ineffable\n\ntoo great to be\nexpressed in words",
+   "hu": "## Kimondhatatlan\n\ntúl nagy ahhoz, hogy\nszavakba lehessen önteni",
+   "sr": "## Neizreciv\n\npreviše veliko da bi\nse izrazilo rečima",
+   "it": "## Ineffabile\n\ntroppo grande per essere\nespresso a parole",
+   "pt-BR": "## Inefável\n\ngrande demais para ser\nexpresso em palavras",
+   "el": "## Ανείπωτος\n\nπολύ μεγάλος για να\nεκφραστεί με λέξεις",
+   "ro": "## Inefabil\n\nprea mare ca să fie\nexprimat în cuvinte",
+   "fond": "images/fond/7594327438096616734/6.jpg"
+  }
+ ]
+}

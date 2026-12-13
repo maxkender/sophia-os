@@ -41,7 +41,13 @@ genre "track your macros" »
   légendes et ses recettes à empattements) ; `serifgras`, DM Serif Display
   (son titre gras « HORMON, STRES — DÖNGÜSÜNDE ») ; `etiquette`, Inter 600
   (ses légendes droites « Hava temizleyici » et sa couverture droite « KIŞIN
-  CİLT BARİYERİ »). Une police inconnue : essaie celles des autres podz
+  CİLT BARİYERİ ») ; `tiktok`, TikTok Sans Medium (ses titres de partie
+  « MEDİTASYON VE NAMAZ », uz-005) ; `tiktokbold`, TikTok Sans Bold (tout
+  « Aralık 2026 », uz-006 : fait depuis les fichiers OFL de Fontsource,
+  latin + latin-ext fusionnés) ; `spartan`, League Spartan 500 (son encadré
+  gris) ; `times` et `arimogras`, Tinos et Arimo Bold (la page d'article
+  qu'elle cite). Mesure l'encre : si la sienne est plus noire de 10 % que la
+  nôtre, prends la graisse au-dessus. Une police inconnue : essaie celles des autres podz
   (`pods/*/polices/`) et garde celle qui recouvre le mieux ses lettres, à
   l'œil sur un calque (ses lettres en rouge, les nôtres en bleu).
 - **Ses formats** : ses slides gardent leur format au rendu (9:16, 4:5 ou
@@ -126,7 +132,10 @@ slide Calyra ajoutée en 4) est l'exemple complet. Les ids suivants : `uz-002`,
 5. `npm run rendu -- uz-NNN --langues tr` : compare côte à côte à ses slides,
    puis toutes les langues (`npm run rendu -- uz-NNN`) : la planche, puis la
    couverture, la slide Calyra et le texte le plus long en taille réelle.
-6. `npm run livrer -- uz-NNN --essai <dossier>`, puis le dépôt **en deux
+6. `npm run livrer -- uz-NNN --essai <dossier>` (**le dossier est
+   obligatoire** : sans lui, `--essai` est ignoré et le post est déposé pour
+   de bon, ce qui est arrivé à uz-006 le 13/12, passé en un seul envoi des
+   sept), puis le dépôt **en deux
    fois** (un seul envoi des sept dépasse le stockage) :
    `npm run livrer -- uz-NNN --langues tr,en,hu,sr`, puis
    `npm run livrer -- uz-NNN --langues it,pl,pt-BR --complement`.
@@ -157,16 +166,16 @@ sortie affichée.
 2. **Ses posts** : faits, **uz-001** (« Bağırsak - cilt ekseni », 31,5 k,
    11/12), **uz-002** (« Hormon denge ekseni », 11,1 k), **uz-003** (« Kışın
    cilt bariyeri », 18,1 k) et **uz-004** (« Hormon, stres döngüsünde cilt »,
-   6,2 k), déposés le 12/12 dans les 7 langues. Puis la liste de `npm run
+   6,2 k), déposés le 12/12 dans les 7 langues ; **uz-005** (« Beyni
+   geliştirmek », 8,3 k) et **uz-006** (« Aralık 2026 — kış aylarında cilt
+   sorunlarını düzeltme », 5,6 k), déposés le 13/12. Puis la liste de `npm run
    boite`. Au 12/12, les posts à 10 k et plus qui restent en tête sont des
    compilations 2023-2025 : les cartes d'autres comptes (@dyt.gkc,
    @selfbybella, @bloggerliik…), des pages de texte denses, des marques en
    gros plan (Elseve, NYX, Huda Beauty, La Roche-Posay). L'atelier ne les
-   refait pas encore au niveau : passe au suivant et dis-le. Restent aussi
-   deux récents à refaire : « Beyni geliştirmek » (8 k, 8 slides de longs
-   paragraphes, la capture d'un article signé avec l'adresse et l'e-mail
-   d'une chercheuse : à retirer de la slide) et « Aralık 2026 » (6 k, des
-   produits de marque en gros plan : sac à monogramme, parfum, Chanel, Dior).
+   refait pas encore au niveau : passe au suivant et dis-le. Au 13/12, ses
+   récents sont tous faits : attends ses nouveaux posts (relevé du lundi et
+   du jeudi).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

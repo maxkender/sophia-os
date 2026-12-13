@@ -1,0 +1,2447 @@
+{
+ "id": "fg-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+  "vues": 389000,
+  "publie_le": "2026-10-07",
+  "accroche": "HOW TO GROW your glutes · the 3 glute muscles and 5 exercises for each"
+ },
+ "titre": {
+  "en": "how to grow your glutes: the 3 muscles and what to train",
+  "hu": "így növeld a farizmod: a 3 izom és mit eddz",
+  "sr": "kako da povećaš gluteus: 3 mišića i šta trenirati",
+  "it": "come far crescere i glutei: i 3 muscoli e cosa allenare",
+  "ro": "cum să-ți crești fesierii: cei 3 mușchi și ce să antrenezi",
+  "pt-BR": "como fazer os glúteos crescerem: os 3 músculos e o que treinar",
+  "tr": "kalçanı büyüt: 3 kas ve ne çalışmalısın"
+ },
+ "legendes": {
+  "en": "save it and build your glute day 🤍\n\n#gluteworkout #glutes #gymgirl #workoutplan #gymtok",
+  "hu": "mentsd el és rakd össze a fenéknapod 🤍\n\n#fenékedzés #farizom #fitness #edzésterv #fitlány",
+  "sr": "sačuvaj i složi svoj dan za gluteus 🤍\n\n#treningzaguzu #gluteus #fitness #planteninga #fitgirl",
+  "it": "salvalo e costruisci il tuo giorno glutei 🤍\n\n#allenamentoglutei #glutei #fitness #schedaallenamento #gymgirl",
+  "ro": "salvează și construiește-ți ziua de fesieri 🤍\n\n#antrenamentfesieri #fesieri #fitness #planantrenament #gymgirl",
+  "pt-BR": "salva e monta seu treino de glúteos 🤍\n\n#treinodegluteo #gluteos #fitness #treino #treinofeminino",
+  "tr": "kaydet ve kalça gününü kur 🤍\n\n#kalçaantrenmanı #kalça #fitness #antrenmanplanı #gymgirl"
+ },
+ "musique": {
+  "titre": "Come Here Baby",
+  "url": "https://www.tiktok.com/music/son-7649647701755742217"
+ },
+ "notes": "Son post « HOW TO GROW your glutes » (389 k vues) : sa couverture, ses trois fessiers expliqués et cinq exercices pour chacun, sur ses planches anatomiques. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7694056455992823071 --etendre`) ; ses textes relevés sur ses lettres (outils/fg017.py), effacés sur son papier ou dans ses pastilles, réécrits en Oswald, Montserrat espacé et Sacramento (son écriture, OFL, ajoutée au moteur) ; les noms latins des muscles et ses annotations sur ses dessins gardés. Sa slide Gymeo (sa dernière) devient la slide Calyra en 4e sur 6 : son conseil « 2 ou 3 exercices » réécrit, la vraie capture à la place de ses deux téléphones, le témoignage « I use the CALYRA app », ses coches et son bandeau réécrits sans logo.",
+ "images": {
+  "images/siennes/7694056455992823071/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+   "slide": 1
+  },
+  "images/siennes/7694056455992823071/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+   "slide": 2
+  },
+  "images/siennes/7694056455992823071/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+   "slide": 3
+  },
+  "images/siennes/7694056455992823071/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+   "slide": 6
+  },
+  "images/siennes/7694056455992823071/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+   "slide": 4
+  },
+  "images/siennes/7694056455992823071/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694056455992823071",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7694056455992823071/1.jpg",
+   "zones": [
+    {
+     "id": "l1",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#12110C",
+     "lignes": 1,
+     "taille": 96.4,
+     "tailles": {
+      "en": 96.4,
+      "hu": 96.4,
+      "sr": 96.4,
+      "it": 96.4,
+      "ro": 96.4,
+      "pt-BR": 96.4,
+      "tr": 96.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      120,
+      307,
+      840,
+      96
+     ],
+     "espacement": 0.031,
+     "lisse": true,
+     "efface": [
+      377,
+      315,
+      321,
+      97
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#8D6D5A",
+     "lignes": 1,
+     "taille": 226.2,
+     "tailles": {
+      "en": 226.2,
+      "hu": 226.2,
+      "sr": 226.2,
+      "it": 218.9,
+      "ro": 226.2,
+      "pt-BR": 226.2,
+      "tr": 226.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      80,
+      387,
+      920,
+      225
+     ],
+     "masque": "#8D6D5A",
+     "efface": [
+      261,
+      418,
+      559,
+      202
+     ]
+    },
+    {
+     "id": "ecrit",
+     "type": "efface",
+     "fond": "#FEFDF8",
+     "box": [
+      176,
+      612,
+      712,
+      151
+     ]
+    },
+    {
+     "id": "ecrit2",
+     "type": "efface",
+     "fond": "#FEFDF8",
+     "box": [
+      176,
+      763,
+      330,
+      7
+     ]
+    },
+    {
+     "id": "ecrit3",
+     "type": "efface",
+     "fond": "#FEFDF8",
+     "box": [
+      572,
+      763,
+      316,
+      7
+     ]
+    },
+    {
+     "id": "queue",
+     "type": "efface",
+     "fond": "#FEFDF8",
+     "box": [
+      226,
+      769,
+      58,
+      44
+     ]
+    },
+    {
+     "id": "trait",
+     "type": "efface",
+     "fond": "#B4ABA5",
+     "box": [
+      205,
+      771,
+      85,
+      3
+     ]
+    },
+    {
+     "id": "script",
+     "type": "texte",
+     "police": "sacramento",
+     "couleur": "#9A7666",
+     "lignes": 1,
+     "taille": 178.5,
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      567,
+      880,
+      177
+     ],
+     "masque": "#9A7666",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "tailles": {
+      "en": 178.5,
+      "hu": 178.5,
+      "sr": 178.5,
+      "it": 178.5,
+      "ro": 151.1,
+      "pt-BR": 178.5,
+      "tr": 178.5
+     }
+    }
+   ],
+   "en": {
+    "l1": "HOW TO",
+    "l2": "GROW",
+    "script": "your glutes"
+   },
+   "hu": {
+    "l1": "HOGYAN",
+    "l2": "NÖVELD",
+    "script": "a farizmod"
+   },
+   "sr": {
+    "l1": "KAKO DA",
+    "l2": "POVEĆAŠ",
+    "script": "svoj gluteus"
+   },
+   "it": {
+    "l1": "COME FAR",
+    "l2": "CRESCERE",
+    "script": "i tuoi glutei"
+   },
+   "ro": {
+    "l1": "CUM SĂ-ȚI",
+    "l2": "FACI",
+    "script": "fesierii să crească"
+   },
+   "pt-BR": {
+    "l1": "COMO FAZER",
+    "l2": "CRESCER",
+    "script": "seus glúteos"
+   },
+   "tr": {
+    "l1": "İŞTE",
+    "l2": "KALÇA",
+    "script": "nasıl büyür"
+   }
+  },
+  {
+   "image": "images/siennes/7694056455992823071/2.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#161412",
+     "lignes": 1,
+     "taille": 108.2,
+     "tailles": {
+      "en": 108.2,
+      "hu": 108.2,
+      "sr": 108.2,
+      "it": 108.2,
+      "ro": 108.2,
+      "pt-BR": 108.2,
+      "tr": 108.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      295,
+      940,
+      108
+     ],
+     "policeAccent": "oswaldGras",
+     "accent": "#B95574",
+     "etire": 0.814,
+     "lisse": true,
+     "efface": [
+      173,
+      305,
+      736,
+      108
+     ]
+    },
+    {
+     "id": "b0",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#373634",
+     "lignes": 1,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      640,
+      592,
+      412,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      589,
+      393,
+      42
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#373633",
+     "lignes": 1,
+     "taille": 26.7,
+     "tailles": {
+      "en": 26.7,
+      "hu": 26.7,
+      "sr": 26.7,
+      "it": 26.7,
+      "ro": 26.7,
+      "pt-BR": 26.7,
+      "tr": 26.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      640,
+      629,
+      412,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      627,
+      302,
+      43
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#393836",
+     "lignes": 2,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.314,
+     "box": [
+      640,
+      673,
+      412,
+      62
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      666,
+      369,
+      76
+     ]
+    },
+    {
+     "id": "b3",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#3A3836",
+     "lignes": 1,
+     "taille": 27.0,
+     "tailles": {
+      "en": 27.0,
+      "hu": 27.0,
+      "sr": 27.0,
+      "it": 27.0,
+      "ro": 27.0,
+      "pt-BR": 27.0,
+      "tr": 27.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      640,
+      949,
+      412,
+      28
+     ],
+     "etire": 1.068,
+     "lisse": true,
+     "efface": [
+      632,
+      947,
+      391,
+      43
+     ]
+    },
+    {
+     "id": "b4",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#393835",
+     "lignes": 2,
+     "taille": 25.7,
+     "tailles": {
+      "en": 25.7,
+      "hu": 25.7,
+      "sr": 25.7,
+      "it": 25.7,
+      "ro": 25.7,
+      "pt-BR": 25.7,
+      "tr": 25.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.282,
+     "box": [
+      639,
+      995,
+      413,
+      60
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      631,
+      987,
+      334,
+      75
+     ]
+    },
+    {
+     "id": "b5",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#3C3A38",
+     "lignes": 3,
+     "taille": 25.7,
+     "tailles": {
+      "en": 25.7,
+      "hu": 25.7,
+      "sr": 25.7,
+      "it": 25.7,
+      "ro": 25.7,
+      "pt-BR": 25.7,
+      "tr": 25.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.265,
+     "box": [
+      640,
+      1068,
+      412,
+      93
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      1059,
+      337,
+      108
+     ]
+    },
+    {
+     "id": "b6",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#383634",
+     "lignes": 1,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      640,
+      1296,
+      412,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      1293,
+      406,
+      42
+     ]
+    },
+    {
+     "id": "b7",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#383634",
+     "lignes": 1,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      640,
+      1334,
+      412,
+      27
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      1331,
+      415,
+      42
+     ]
+    },
+    {
+     "id": "b8",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#393735",
+     "lignes": 2,
+     "taille": 26.0,
+     "tailles": {
+      "en": 26.0,
+      "hu": 26.0,
+      "sr": 26.0,
+      "it": 26.0,
+      "ro": 26.0,
+      "pt-BR": 26.0,
+      "tr": 26.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.262,
+     "box": [
+      640,
+      1379,
+      412,
+      61
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      1370,
+      324,
+      71
+     ]
+    },
+    {
+     "id": "b9",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#383634",
+     "lignes": 3,
+     "taille": 25.7,
+     "tailles": {
+      "en": 25.7,
+      "hu": 25.7,
+      "sr": 25.7,
+      "it": 25.7,
+      "ro": 25.7,
+      "pt-BR": 25.7,
+      "tr": 25.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.315,
+     "box": [
+      640,
+      1451,
+      412,
+      95
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      632,
+      1443,
+      370,
+      109
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#A19196",
+     "lignes": 1,
+     "taille": 20.6,
+     "tailles": {
+      "en": 20.6,
+      "hu": 20.6,
+      "sr": 20.6,
+      "it": 20.6,
+      "ro": 20.6,
+      "pt-BR": 20.6,
+      "tr": 20.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      1597,
+      880,
+      21
+     ],
+     "espacement": 0.34,
+     "lisse": true,
+     "efface": [
+      189,
+      1593,
+      703,
+      36
+     ]
+    }
+   ],
+   "en": {
+    "titre": "KNOW YOUR *GLUTES*",
+    "b0": "It's the largest muscle in the glutes.",
+    "b1": "It gives shape and volume.",
+    "b2": "It's activated in movements like\nsquats, hip thrusts and deadlifts.",
+    "b3": "It sits on the outer side of the glute.",
+    "b4": "It helps with stability, balance\nand a rounder shape.",
+    "b5": "It's activated by exercises like\nside kicks, banded walks and\nhip abduction.",
+    "b6": "It's the smallest muscle in the glutes.",
+    "b7": "It sits underneath the gluteus medius.",
+    "b8": "It helps with hip stability and\nlateral movements.",
+    "b9": "It's activated by exercises like hip\nabduction, lateral walks and fire\nhydrants.",
+    "pied": "STRONG GLUTES, A STRONGER VERSION OF YOU"
+   },
+   "hu": {
+    "titre": "ISMERD A *FARIZMAID*",
+    "b0": "A farizmok közül a legnagyobb.",
+    "b1": "Formát és volument ad.",
+    "b2": "Guggolásnál, csípőemelésnél\nés felhúzásnál dolgozik.",
+    "b3": "A farizom külső oldalán ül.",
+    "b4": "Segíti a stabilitást, az egyensúlyt\nés a kerekebb formát.",
+    "b5": "Oldalrúgás, gumiszalagos séta\nés csípőtávolítás\naktiválja.",
+    "b6": "A farizmok közül a legkisebb.",
+    "b7": "A gluteus medius alatt helyezkedik el.",
+    "b8": "Segíti a csípő stabilitását\nés az oldalirányú mozgást.",
+    "b9": "Csípőtávolítás, oldalazás\nés fire hydrant\naktiválja.",
+    "pied": "ERŐS FARIZOM, ERŐSEBB ÖNMAGAD"
+   },
+   "sr": {
+    "titre": "UPOZNAJ SVOJE *GLUTEUSE*",
+    "b0": "Najveći je mišić zadnjice.",
+    "b1": "Daje oblik i volumen.",
+    "b2": "Aktivira se u čučnjevima,\nhip thrustu i mrtvom dizanju.",
+    "b3": "Nalazi se na spoljnoj strani zadnjice.",
+    "b4": "Pomaže stabilnost, ravnotežu\ni okrugliji oblik.",
+    "b5": "Aktiviraju ga bočni odnoži,\nhod sa trakom\ni abdukcija kuka.",
+    "b6": "Najmanji je mišić zadnjice.",
+    "b7": "Nalazi se ispod gluteus mediusa.",
+    "b8": "Pomaže stabilnost kuka\ni bočne pokrete.",
+    "b9": "Aktiviraju ga abdukcija,\nbočni hod\ni fire hydrant.",
+    "pied": "JAK GLUTEUS, JAČA VERZIJA TEBE"
+   },
+   "it": {
+    "titre": "CONOSCI I TUOI *GLUTEI*",
+    "b0": "È il muscolo più grande dei glutei.",
+    "b1": "Dà forma e volume.",
+    "b2": "Si attiva in movimenti come\nsquat, hip thrust e stacchi.",
+    "b3": "Si trova sul lato esterno del gluteo.",
+    "b4": "Aiuta stabilità, equilibrio\ne una forma più rotonda.",
+    "b5": "Si attiva con slanci laterali,\ncamminate con elastico\ne abduzione dell’anca.",
+    "b6": "È il muscolo più piccolo dei glutei.",
+    "b7": "Si trova sotto il gluteus medius.",
+    "b8": "Aiuta la stabilità dell’anca\ne i movimenti laterali.",
+    "b9": "Si attiva con abduzione,\ncamminate laterali\ne fire hydrant.",
+    "pied": "GLUTEI FORTI, UNA VERSIONE PIÙ FORTE DI TE"
+   },
+   "ro": {
+    "titre": "CUNOAȘTE-ȚI *FESIERII*",
+    "b0": "Este cel mai mare mușchi al fesierilor.",
+    "b1": "Dă formă și volum.",
+    "b2": "Lucrează în mișcări ca genuflexiuni,\nhip thrust și îndreptări.",
+    "b3": "Stă pe partea exterioară a fesei.",
+    "b4": "Ajută stabilitatea, echilibrul\nși o formă mai rotundă.",
+    "b5": "Se activează prin lovituri laterale,\nmers cu bandă\nși abducția șoldului.",
+    "b6": "Este cel mai mic mușchi al fesierilor.",
+    "b7": "Stă sub gluteus medius.",
+    "b8": "Ajută stabilitatea șoldului\nși mișcările laterale.",
+    "b9": "Se activează prin abducție,\nmers lateral\nși fire hydrant.",
+    "pied": "FESIERI PUTERNICI, O VERSIUNE MAI PUTERNICĂ A TA"
+   },
+   "pt-BR": {
+    "titre": "CONHEÇA SEUS *GLÚTEOS*",
+    "b0": "É o maior músculo dos glúteos.",
+    "b1": "Dá forma e volume.",
+    "b2": "É ativado em movimentos como\nagachamento, hip thrust e terra.",
+    "b3": "Fica na lateral externa do glúteo.",
+    "b4": "Ajuda na estabilidade, no equilíbrio\ne num formato mais redondo.",
+    "b5": "É ativado por chute lateral,\ncaminhada com elástico\ne abdução de quadril.",
+    "b6": "É o menor músculo dos glúteos.",
+    "b7": "Fica embaixo do gluteus medius.",
+    "b8": "Ajuda na estabilidade do quadril\ne nos movimentos laterais.",
+    "b9": "É ativado por abdução,\ncaminhada lateral\ne hidrante.",
+    "pied": "GLÚTEOS FORTES, UMA VERSÃO MAIS FORTE DE VOCÊ"
+   },
+   "tr": {
+    "titre": "*KALÇA* KASLARINI TANI",
+    "b0": "Kalçadaki en büyük kastır.",
+    "b1": "Şekil ve hacim verir.",
+    "b2": "Squat, hip thrust ve deadlift gibi\nhareketlerde çalışır.",
+    "b3": "Kalçanın dış yanında yer alır.",
+    "b4": "Denge, stabilite ve daha\nyuvarlak bir şekil sağlar.",
+    "b5": "Yana tekme, bantla yürüyüş\nve kalça abdüksiyonu\nile çalışır.",
+    "b6": "Kalçadaki en küçük kastır.",
+    "b7": "Gluteus medius'un altında yer alır.",
+    "b8": "Kalça stabilitesine ve yana\nhareketlere yardım eder.",
+    "b9": "Abdüksiyon, yan yürüyüş\nve fire hydrant\nile çalışır.",
+    "pied": "GÜÇLÜ KALÇA, DAHA GÜÇLÜ BİR SEN"
+   }
+  },
+  {
+   "image": "images/siennes/7694056455992823071/3.jpg",
+   "zones": [
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#1C0E0D",
+     "lignes": 1,
+     "taille": 25.0,
+     "tailles": {
+      "en": 25.0,
+      "hu": 25.0,
+      "sr": 25.0,
+      "it": 25.0,
+      "ro": 25.0,
+      "pt-BR": 25.0,
+      "tr": 25.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      240,
+      424,
+      600,
+      26
+     ],
+     "espacement": 0.12,
+     "fond": "#FCE0DE",
+     "efface": [
+      300,
+      424,
+      479,
+      31
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#070100",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      117,
+      513,
+      193,
+      31
+     ],
+     "etire": 0.825,
+     "efface": [
+      110,
+      512,
+      134,
+      39
+     ],
+     "masque": "#070100"
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#34312F",
+     "lignes": 1,
+     "taille": 19.4,
+     "tailles": {
+      "en": 19.4,
+      "hu": 19.4,
+      "sr": 19.4,
+      "it": 19.4,
+      "ro": 19.4,
+      "pt-BR": 19.4,
+      "tr": 19.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      116,
+      550,
+      244,
+      20
+     ],
+     "etire": 1.1,
+     "masque": "#34312F",
+     "efface": [
+      110,
+      548,
+      153,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#080101",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 24.4,
+      "it": 30.1,
+      "ro": 27.9,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      822,
+      513,
+      238,
+      31
+     ],
+     "etire": 0.878,
+     "efface": [
+      815,
+      512,
+      233,
+      39
+     ],
+     "masque": "#080101"
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#090100",
+     "lignes": 1,
+     "taille": 31.0,
+     "tailles": {
+      "en": 31.0,
+      "hu": 31.0,
+      "sr": 31.0,
+      "it": 31.0,
+      "ro": 31.0,
+      "pt-BR": 31.0,
+      "tr": 31.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      120,
+      911,
+      220,
+      32
+     ],
+     "etire": 0.895,
+     "efface": [
+      112,
+      909,
+      134,
+      42
+     ],
+     "masque": "#090100"
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#080100",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      870,
+      911,
+      170,
+      29
+     ],
+     "etire": 0.948,
+     "efface": [
+      862,
+      909,
+      86,
+      44
+     ],
+     "masque": "#080100"
+    },
+    {
+     "id": "e5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#080201",
+     "lignes": 1,
+     "taille": 31.3,
+     "tailles": {
+      "en": 31.3,
+      "hu": 31.3,
+      "sr": 31.3,
+      "it": 30.9,
+      "ro": 31.3,
+      "pt-BR": 31.3,
+      "tr": 31.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      471,
+      1278,
+      221,
+      32
+     ],
+     "etire": 0.855,
+     "efface": [
+      464,
+      1277,
+      195,
+      40
+     ],
+     "masque": "#080201"
+    },
+    {
+     "id": "e6",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#302924",
+     "lignes": 1,
+     "taille": 23.3,
+     "tailles": {
+      "en": 23.3,
+      "hu": 21.5,
+      "sr": 23.3,
+      "it": 23.3,
+      "ro": 23.3,
+      "pt-BR": 23.3,
+      "tr": 23.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      470,
+      1315,
+      230,
+      24
+     ],
+     "etire": 1.1,
+     "masque": "#302924",
+     "efface": [
+      464,
+      1314,
+      226,
+      36
+     ]
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#9D6E79",
+     "lignes": 1,
+     "taille": 21.6,
+     "tailles": {
+      "en": 21.6,
+      "hu": 21.6,
+      "sr": 21.6,
+      "it": 21.6,
+      "ro": 21.6,
+      "pt-BR": 21.6,
+      "tr": 21.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      1592,
+      880,
+      22
+     ],
+     "espacement": 0.34,
+     "lisse": true,
+     "efface": [
+      182,
+      1588,
+      709,
+      37
+     ]
+    }
+   ],
+   "en": {
+    "sous": "EXERCISES FOR STRONGER GLUTES",
+    "e0": "HIP THRUST",
+    "e1": "(GLUTE BRIDGE)",
+    "e2": "ROMANIAN DEADLIFT",
+    "e3": "LEG PRESS",
+    "e4": "SQUAT",
+    "e5": "BACK EXTENSION",
+    "e6": "(GLUTE-FOCUSED)",
+    "pied": "STRONG GLUTES, A STRONGER VERSION OF YOU"
+   },
+   "hu": {
+    "sous": "GYAKORLATOK AZ ERŐSEBB FARIZOMÉRT",
+    "e0": "CSÍPŐEMELÉS",
+    "e1": "(FARIZOMHÍD)",
+    "e2": "ROMÁN FELHÚZÁS",
+    "e3": "LÁBTOLÓ GÉP",
+    "e4": "GUGGOLÁS",
+    "e5": "HÁTEMELÉS",
+    "e6": "(FARIZOMRA FÓKUSZÁLVA)",
+    "pied": "ERŐS FARIZOM, ERŐSEBB ÖNMAGAD"
+   },
+   "sr": {
+    "sous": "VEŽBE ZA JAČI GLUTEUS",
+    "e0": "HIP THRUST",
+    "e1": "(GLUTE MOST)",
+    "e2": "RUMUNSKO MRTVO DIZANJE",
+    "e3": "LEG PRES",
+    "e4": "ČUČANJ",
+    "e5": "EKSTENZIJA LEĐA",
+    "e6": "(FOKUS NA GLUTEUS)",
+    "pied": "JAK GLUTEUS, JAČA VERZIJA TEBE"
+   },
+   "it": {
+    "sous": "ESERCIZI PER GLUTEI PIÙ FORTI",
+    "e0": "HIP THRUST",
+    "e1": "(PONTE GLUTEI)",
+    "e2": "STACCO RUMENO",
+    "e3": "LEG PRESS",
+    "e4": "SQUAT",
+    "e5": "ESTENSIONI SCHIENA",
+    "e6": "(FOCUS GLUTEI)",
+    "pied": "GLUTEI FORTI, UNA VERSIONE PIÙ FORTE DI TE"
+   },
+   "ro": {
+    "sous": "EXERCIȚII PENTRU FESIERI MAI PUTERNICI",
+    "e0": "HIP THRUST",
+    "e1": "(PUNTE FESIERI)",
+    "e2": "ÎNDREPTĂRI ROMÂNEȘTI",
+    "e3": "PRESA",
+    "e4": "GENUFLEXIUNI",
+    "e5": "HIPEREXTENSII",
+    "e6": "(ACCENT PE FESIERI)",
+    "pied": "FESIERI PUTERNICI, O VERSIUNE MAI PUTERNICĂ A TA"
+   },
+   "pt-BR": {
+    "sous": "EXERCÍCIOS PARA GLÚTEOS MAIS FORTES",
+    "e0": "ELEVAÇÃO PÉLVICA",
+    "e1": "(PONTE DE GLÚTEOS)",
+    "e2": "TERRA ROMENO",
+    "e3": "LEG PRESS",
+    "e4": "AGACHAMENTO",
+    "e5": "EXTENSÃO LOMBAR",
+    "e6": "(FOCO NO GLÚTEO)",
+    "pied": "GLÚTEOS FORTES, UMA VERSÃO MAIS FORTE DE VOCÊ"
+   },
+   "tr": {
+    "sous": "DAHA GÜÇLÜ KALÇA İÇİN EGZERSİZLER",
+    "e0": "HIP THRUST",
+    "e1": "(KALÇA KÖPRÜSÜ)",
+    "e2": "ROMANIAN DEADLIFT",
+    "e3": "LEG PRESS",
+    "e4": "SQUAT",
+    "e5": "SIRT EKSTANSİYONU",
+    "e6": "(KALÇA ODAKLI)",
+    "pied": "GÜÇLÜ KALÇA, DAHA GÜÇLÜ BİR SEN"
+   }
+  },
+  {
+   "image": "images/siennes/7694056455992823071/6.jpg",
+   "zones": [
+    {
+     "id": "pick",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#B24F63",
+     "lignes": 1,
+     "taille": 76.2,
+     "tailles": {
+      "en": 76.2,
+      "hu": 54.4,
+      "sr": 58.7,
+      "it": 66.3,
+      "ro": 76.2,
+      "pt-BR": 50.9,
+      "tr": 76.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      445,
+      281,
+      190,
+      76
+     ],
+     "masque": "#B24F63",
+     "efface": [
+      464,
+      288,
+      154,
+      76
+     ]
+    },
+    {
+     "id": "ou1",
+     "type": "texte",
+     "police": "sacramento",
+     "couleur": "#DB8E9B",
+     "lignes": 1,
+     "taille": 132.4,
+     "tailles": {
+      "en": 132.4,
+      "hu": 132.4,
+      "sr": 131.7,
+      "it": 132.4,
+      "ro": 92.4,
+      "pt-BR": 131.5,
+      "tr": 132.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      496,
+      299,
+      88,
+      132
+     ],
+     "lisse": true,
+     "efface": [
+      496,
+      381,
+      80,
+      61
+     ]
+    },
+    {
+     "id": "ou2",
+     "type": "texte",
+     "police": "sacramento",
+     "couleur": "#D98F9A",
+     "lignes": 1,
+     "taille": 132.4,
+     "tailles": {
+      "en": 132.4,
+      "hu": 132.4,
+      "sr": 131.7,
+      "it": 132.4,
+      "ro": 92.4,
+      "pt-BR": 131.5,
+      "tr": 132.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      496,
+      627,
+      88,
+      132
+     ],
+     "lisse": true,
+     "efface": [
+      495,
+      709,
+      82,
+      61
+     ]
+    },
+    {
+     "id": "et",
+     "type": "texte",
+     "police": "sacramento",
+     "couleur": "#977972",
+     "lignes": 1,
+     "taille": 68.7,
+     "tailles": {
+      "en": 68.7,
+      "hu": 68.7,
+      "sr": 68.7,
+      "it": 68.7,
+      "ro": 68.7,
+      "pt-BR": 68.7,
+      "tr": 68.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      480,
+      610,
+      120,
+      69
+     ],
+     "masque": "#977972",
+     "efface": [
+      500,
+      628,
+      84,
+      58
+     ]
+    },
+    {
+     "id": "ex1",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#0B0503",
+     "lignes": 1,
+     "taille": 33.3,
+     "tailles": {
+      "en": 33.3,
+      "hu": 33.3,
+      "sr": 33.3,
+      "it": 33.3,
+      "ro": 33.3,
+      "pt-BR": 33.3,
+      "tr": 33.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      240,
+      459,
+      600,
+      34
+     ],
+     "espacement": 0.15,
+     "lisse": true,
+     "efface": [
+      410,
+      458,
+      261,
+      42
+     ]
+    },
+    {
+     "id": "ex2",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#090503",
+     "lignes": 1,
+     "taille": 33.3,
+     "tailles": {
+      "en": 33.3,
+      "hu": 33.3,
+      "sr": 33.3,
+      "it": 33.3,
+      "ro": 33.3,
+      "pt-BR": 33.3,
+      "tr": 33.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      240,
+      785,
+      600,
+      34
+     ],
+     "espacement": 0.148,
+     "fond": "#FEF9F4",
+     "efface": [
+      413,
+      786,
+      256,
+      38
+     ]
+    },
+    {
+     "id": "rout",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#110B08",
+     "lignes": 1,
+     "taille": 27.4,
+     "tailles": {
+      "en": 27.4,
+      "hu": 27.4,
+      "sr": 27.4,
+      "it": 27.4,
+      "ro": 27.4,
+      "pt-BR": 27.4,
+      "tr": 27.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      927,
+      880,
+      28
+     ],
+     "espacement": 0.269,
+     "fond": "#FEF9F3",
+     "efface": [
+      254,
+      927,
+      571,
+      33
+     ]
+    },
+    {
+     "id": "telephones",
+     "type": "efface",
+     "fond": "#FDF8F2",
+     "box": [
+      132,
+      987,
+      382,
+      481
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      196,
+      988,
+      250,
+      488
+     ]
+    },
+    {
+     "id": "tem",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#110C0B",
+     "lignes": 5,
+     "taille": 31.6,
+     "tailles": {
+      "en": 31.6,
+      "hu": 31.6,
+      "sr": 31.6,
+      "it": 31.6,
+      "ro": 31.6,
+      "pt-BR": 31.6,
+      "tr": 31.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.263,
+     "box": [
+      567,
+      1050,
+      473,
+      193
+     ],
+     "policeAccent": "oswaldGras",
+     "accent": "#C25674",
+     "etire": 0.882,
+     "lisse": true,
+     "efface": [
+      559,
+      1041,
+      437,
+      200
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#151210",
+     "lignes": 1,
+     "taille": 25.3,
+     "tailles": {
+      "en": 25.3,
+      "hu": 25.3,
+      "sr": 25.3,
+      "it": 25.3,
+      "ro": 25.3,
+      "pt-BR": 25.3,
+      "tr": 25.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      636,
+      1267,
+      404,
+      26
+     ],
+     "etire": 0.848,
+     "lisse": true,
+     "efface": [
+      628,
+      1266,
+      386,
+      40
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#15110F",
+     "lignes": 1,
+     "taille": 24.5,
+     "tailles": {
+      "en": 24.5,
+      "hu": 24.5,
+      "sr": 24.5,
+      "it": 24.5,
+      "ro": 24.5,
+      "pt-BR": 24.5,
+      "tr": 24.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      635,
+      1327,
+      405,
+      25
+     ],
+     "etire": 0.895,
+     "lisse": true,
+     "efface": [
+      627,
+      1326,
+      338,
+      40
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#161210",
+     "lignes": 2,
+     "taille": 25.8,
+     "tailles": {
+      "en": 25.8,
+      "hu": 25.8,
+      "sr": 25.8,
+      "it": 25.8,
+      "ro": 25.8,
+      "pt-BR": 25.8,
+      "tr": 25.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.133,
+     "box": [
+      636,
+      1393,
+      404,
+      57
+     ],
+     "etire": 0.855,
+     "lisse": true,
+     "efface": [
+      628,
+      1384,
+      320,
+      70
+     ]
+    },
+    {
+     "id": "bandeau",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      100,
+      1471,
+      880,
+      108
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#B7596A",
+     "lignes": 1,
+     "taille": 43.2,
+     "align": "centre",
+     "vertical": "bas",
+     "etire": 0.86,
+     "box": [
+      130,
+      1478,
+      820,
+      43
+     ],
+     "masque": "#B7596A",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "tailles": {
+      "en": 43.2,
+      "hu": 43.2,
+      "sr": 43.2,
+      "it": 43.2,
+      "ro": 43.2,
+      "pt-BR": 43.2,
+      "tr": 43.2
+     }
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#B7596A",
+     "lignes": 1,
+     "taille": 39.5,
+     "align": "centre",
+     "vertical": "bas",
+     "etire": 0.86,
+     "box": [
+      130,
+      1523,
+      820,
+      40
+     ],
+     "masque": "#B7596A",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "tailles": {
+      "en": 39.5,
+      "hu": 39.5,
+      "sr": 39.5,
+      "it": 39.5,
+      "ro": 39.5,
+      "pt-BR": 39.5,
+      "tr": 39.5
+     }
+    },
+    {
+     "id": "pied",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#5E524C",
+     "lignes": 1,
+     "taille": 16.5,
+     "tailles": {
+      "en": 16.5,
+      "hu": 16.5,
+      "sr": 16.5,
+      "it": 16.5,
+      "ro": 16.5,
+      "pt-BR": 16.5,
+      "tr": 16.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      220,
+      1598,
+      640,
+      17
+     ],
+     "espacement": 0.34,
+     "lisse": true,
+     "efface": [
+      243,
+      1594,
+      583,
+      32
+     ]
+    }
+   ],
+   "en": {
+    "pick": "PICK",
+    "ou1": "or",
+    "ou2": "or",
+    "et": "and",
+    "ex1": "EXERCISES FOR",
+    "ex2": "EXERCISES FOR",
+    "rout": "TO BUILD YOUR PERFECT ROUTINE.",
+    "tem": "That’s just why I use the\n*CALYRA* app: I snap my plate,\nsee my protein and calories,\nand next week I already\nknow what I ate.",
+    "c0": "Log every meal with one photo",
+    "c1": "See protein, carbs and fat",
+    "c2": "See what I ate last week,\nday by day",
+    "b1": "PICK YOUR EXERCISES.",
+    "b2": "TRAIN, EAT, REPEAT.",
+    "pied": "STRONG GLUTES, A STRONGER VERSION OF YOU",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "pick": "VÁLASSZ",
+    "ou1": "–",
+    "ou2": "–",
+    "et": "és",
+    "ex1": "GYAKORLATOT ERRE:",
+    "ex2": "GYAKORLATOT ERRE:",
+    "rout": "ÉS KÉSZ A TÖKÉLETES RUTINOD.",
+    "tem": "Pont ezért használom a\n*CALYRA* alkalmazást: lefotózom\na tányérom, látom a fehérjét\nés a kalóriát, és jövő héten\nis tudom, mit ettem.",
+    "c0": "Minden étkezés egyetlen fotóval",
+    "c1": "Fehérje, szénhidrát és zsír",
+    "c2": "Látom, mit ettem a múlt héten,\nnapról napra",
+    "b1": "VÁLASZD KI A GYAKORLATAID.",
+    "b2": "EDZÉS, ÉTEL, ISMÉTLÉS.",
+    "pied": "ERŐS FARIZOM, ERŐSEBB ÖNMAGAD",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "pick": "IZABERI",
+    "ou1": "ili",
+    "ou2": "ili",
+    "et": "i",
+    "ex1": "VEŽBE ZA",
+    "ex2": "VEŽBE ZA",
+    "rout": "ZA TVOJU SAVRŠENU RUTINU.",
+    "tem": "Baš zato koristim aplikaciju\n*CALYRA*: slikam tanjir,\nvidim proteine i kalorije,\na sledeće nedelje već\nznam šta sam jela.",
+    "c0": "Svaki obrok jednom slikom",
+    "c1": "Proteini, ugljeni hidrati i masti",
+    "c2": "Vidim šta sam jela prošle\nnedelje, dan po dan",
+    "b1": "IZABERI SVOJE VEŽBE.",
+    "b2": "TRENING, HRANA, PONOVI.",
+    "pied": "JAK GLUTEUS, JAČA VERZIJA TEBE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "pick": "SCEGLI",
+    "ou1": "o",
+    "ou2": "o",
+    "et": "e",
+    "ex1": "ESERCIZI PER",
+    "ex2": "ESERCIZI PER",
+    "rout": "PER LA TUA ROUTINE PERFETTA.",
+    "tem": "Proprio per questo uso l’app\n*CALYRA*: fotografo il piatto,\nvedo proteine e calorie,\ne la settimana dopo so\ngià cosa ho mangiato.",
+    "c0": "Ogni pasto con una sola foto",
+    "c1": "Proteine, carboidrati e grassi",
+    "c2": "Vedo cosa ho mangiato la settimana\nscorsa, giorno per giorno",
+    "b1": "SCEGLI I TUOI ESERCIZI.",
+    "b2": "ALLENATI, MANGIA, RIPETI.",
+    "pied": "GLUTEI FORTI, UNA VERSIONE PIÙ FORTE DI TE",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "pick": "ALEGE",
+    "ou1": "sau",
+    "ou2": "sau",
+    "et": "și",
+    "ex1": "EXERCIȚII PENTRU",
+    "ex2": "EXERCIȚII PENTRU",
+    "rout": "PENTRU RUTINA TA PERFECTĂ.",
+    "tem": "Tocmai de asta folosesc aplicația\n*CALYRA*: fac poză farfuriei,\nvăd proteinele și caloriile,\niar săptămâna viitoare\nștiu deja ce am mâncat.",
+    "c0": "Fiecare masă dintr-o poză",
+    "c1": "Proteine, carbohidrați și grăsimi",
+    "c2": "Văd ce am mâncat săptămâna\ntrecută, zi de zi",
+    "b1": "ALEGE-ȚI EXERCIȚIILE.",
+    "b2": "ANTRENAMENT, MASĂ, REPETĂ.",
+    "pied": "FESIERI PUTERNICI, O VERSIUNE MAI PUTERNICĂ A TA",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "pick": "ESCOLHA",
+    "ou1": "ou",
+    "ou2": "ou",
+    "et": "e",
+    "ex1": "EXERCÍCIOS PARA",
+    "ex2": "EXERCÍCIOS PARA",
+    "rout": "PARA MONTAR SUA ROTINA PERFEITA.",
+    "tem": "É justamente por isso que uso o\napp *CALYRA*: fotografo o prato,\nvejo proteína e calorias,\ne na semana seguinte já\nsei o que comi.",
+    "c0": "Cada refeição com uma foto",
+    "c1": "Proteína, carboidrato e gordura",
+    "c2": "Vejo o que comi na semana\npassada, dia a dia",
+    "b1": "ESCOLHA SEUS EXERCÍCIOS.",
+    "b2": "TREINE, COMA, REPITA.",
+    "pied": "GLÚTEOS FORTES, UMA VERSÃO MAIS FORTE DE VOCÊ",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "pick": "SEÇ",
+    "ou1": "–",
+    "ou2": "–",
+    "et": "ve",
+    "ex1": "EGZERSİZ:",
+    "ex2": "EGZERSİZ:",
+    "rout": "MÜKEMMEL RUTİNİN İÇİN.",
+    "tem": "Tam da bu yüzden *CALYRA*\nuygulamasını kullanıyorum:\ntabağımı çekiyorum, protein ve\nkaloriyi görüyorum, sonraki hafta\nne yediğimi biliyorum.",
+    "c0": "Her öğün tek fotoğrafla",
+    "c1": "Protein, karbonhidrat ve yağ",
+    "c2": "Geçen hafta ne yediğimi\ngün gün görüyorum",
+    "b1": "EGZERSİZLERİNİ SEÇ.",
+    "b2": "ANTRENMAN, YEMEK, TEKRAR.",
+    "pied": "GÜÇLÜ KALÇA, DAHA GÜÇLÜ BİR SEN",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7694056455992823071/4.jpg",
+   "zones": [
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#402626",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      170,
+      474,
+      740,
+      30
+     ],
+     "espacement": 0.12,
+     "fond": "#F3C5C6",
+     "efface": [
+      275,
+      475,
+      535,
+      35
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#050402",
+     "lignes": 1,
+     "taille": 28.3,
+     "tailles": {
+      "en": 28.3,
+      "hu": 28.3,
+      "sr": 28.3,
+      "it": 28.3,
+      "ro": 28.3,
+      "pt-BR": 28.3,
+      "tr": 28.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      98,
+      538,
+      302,
+      29
+     ],
+     "etire": 0.959,
+     "masque": "#050402",
+     "efface": [
+      92,
+      538,
+      282,
+      40
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#0A0906",
+     "lignes": 1,
+     "taille": 25.2,
+     "tailles": {
+      "en": 25.2,
+      "hu": 25.2,
+      "sr": 25.2,
+      "it": 25.2,
+      "ro": 25.2,
+      "pt-BR": 25.2,
+      "tr": 25.2
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      97,
+      567,
+      303,
+      26
+     ],
+     "etire": 0.929,
+     "masque": "#0A0906",
+     "efface": [
+      91,
+      566,
+      238,
+      38
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#050402",
+     "lignes": 1,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      839,
+      540,
+      227,
+      31
+     ],
+     "etire": 0.897,
+     "lisse": true,
+     "efface": [
+      833,
+      540,
+      199,
+      37
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#040301",
+     "lignes": 2,
+     "taille": 30.1,
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.096,
+     "box": [
+      96,
+      969,
+      234,
+      65
+     ],
+     "etire": 0.879,
+     "lisse": true,
+     "efface": [
+      88,
+      960,
+      184,
+      75
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#040402",
+     "lignes": 1,
+     "taille": 28.6,
+     "tailles": {
+      "en": 28.6,
+      "hu": 28.6,
+      "sr": 28.6,
+      "it": 28.6,
+      "ro": 28.6,
+      "pt-BR": 28.6,
+      "tr": 28.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      831,
+      966,
+      244,
+      29
+     ],
+     "etire": 0.731,
+     "fond": "#FEF8F0",
+     "efface": [
+      826,
+      967,
+      245,
+      34
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#040301",
+     "lignes": 1,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      458,
+      1335,
+      262,
+      30
+     ],
+     "etire": 0.87,
+     "lisse": true,
+     "efface": [
+      450,
+      1333,
+      207,
+      41
+     ]
+    }
+   ],
+   "en": {
+    "sous": "EXERCISES TO ACTIVATE AND STRENGTHEN",
+    "e0": "BULGARIAN SPLIT SQUAT",
+    "e1": "(GLUTEUS MEDIUS FOCUS)",
+    "e2": "LATERAL STEP UP",
+    "e3": "ABDUCTION\non the MACHINE",
+    "e4": "DIAGONAL CABLE KICKBACK",
+    "e5": "SINGLE-LEG PRESS"
+   },
+   "hu": {
+    "sous": "GYAKORLATOK AKTIVÁLÁSRA ÉS ERŐSÍTÉSRE",
+    "e0": "BOLGÁR GUGGOLÁS",
+    "e1": "(GLUTEUS MEDIUS FÓKUSZ)",
+    "e2": "OLDALSÓ FELLÉPÉS",
+    "e3": "ABDUKCIÓ\nGÉPEN",
+    "e4": "ÁTLÓS KÁBELES KICKBACK",
+    "e5": "EGYLÁBAS LÁBTOLÁS"
+   },
+   "sr": {
+    "sous": "VEŽBE ZA AKTIVACIJU I JAČANJE",
+    "e0": "BUGARSKI ČUČANJ",
+    "e1": "(FOKUS: GLUTEUS MEDIUS)",
+    "e2": "BOČNI STEP UP",
+    "e3": "ABDUKCIJA\nna MAŠINI",
+    "e4": "DIJAGONALNI KICKBACK",
+    "e5": "PRESA JEDNOM NOGOM"
+   },
+   "it": {
+    "sous": "ESERCIZI PER ATTIVARE E RAFFORZARE",
+    "e0": "AFFONDO BULGARO",
+    "e1": "(FOCUS GLUTEUS MEDIUS)",
+    "e2": "STEP UP LATERALE",
+    "e3": "ABDUZIONE\nalla MACCHINA",
+    "e4": "KICKBACK DIAGONALE",
+    "e5": "PRESSA A UNA GAMBA"
+   },
+   "ro": {
+    "sous": "EXERCIȚII DE ACTIVARE ȘI ÎNTĂRIRE",
+    "e0": "FANDARE BULGĂREASCĂ",
+    "e1": "(ACCENT: GLUTEUS MEDIUS)",
+    "e2": "URCARE LATERALĂ",
+    "e3": "ABDUCȚIE\nla APARAT",
+    "e4": "KICKBACK DIAGONAL",
+    "e5": "PRESĂ CU UN PICIOR"
+   },
+   "pt-BR": {
+    "sous": "EXERCÍCIOS PARA ATIVAR E FORTALECER",
+    "e0": "AGACHAMENTO BÚLGARO",
+    "e1": "(FOCO: GLUTEUS MEDIUS)",
+    "e2": "SUBIDA LATERAL",
+    "e3": "ABDUÇÃO\nna MÁQUINA",
+    "e4": "COICE DIAGONAL NO CABO",
+    "e5": "LEG PRESS UNILATERAL"
+   },
+   "tr": {
+    "sous": "AKTİVE ETMEK VE GÜÇLENDİRMEK İÇİN",
+    "e0": "BULGAR SPLIT SQUAT",
+    "e1": "(GLUTEUS MEDIUS ODAKLI)",
+    "e2": "YANA STEP UP",
+    "e3": "MAKİNEDE\nABDÜKSİYON",
+    "e4": "ÇAPRAZ KABLO KICKBACK",
+    "e5": "TEK BACAK PRESS"
+   }
+  },
+  {
+   "image": "images/siennes/7694056455992823071/5.jpg",
+   "zones": [
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "oswaldFin",
+     "couleur": "#743A43",
+     "lignes": 1,
+     "taille": 23.8,
+     "tailles": {
+      "en": 23.8,
+      "hu": 23.8,
+      "sr": 23.8,
+      "it": 23.8,
+      "ro": 23.8,
+      "pt-BR": 23.8,
+      "tr": 23.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      116,
+      422,
+      848,
+      25
+     ],
+     "espacement": 0.12,
+     "fond": "#FDDCDC",
+     "efface": [
+      179,
+      422,
+      724,
+      30
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#090101",
+     "lignes": 1,
+     "taille": 27.7,
+     "tailles": {
+      "en": 27.7,
+      "hu": 27.7,
+      "sr": 27.7,
+      "it": 27.7,
+      "ro": 27.7,
+      "pt-BR": 25.7,
+      "tr": 27.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      113,
+      511,
+      237,
+      28
+     ],
+     "etire": 0.909,
+     "efface": [
+      105,
+      509,
+      187,
+      39
+     ],
+     "masque": "#090101"
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0A0102",
+     "lignes": 1,
+     "taille": 27.4,
+     "tailles": {
+      "en": 27.4,
+      "hu": 27.4,
+      "sr": 27.4,
+      "it": 24.5,
+      "ro": 23.9,
+      "pt-BR": 27.2,
+      "tr": 26.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      773,
+      516,
+      289,
+      28
+     ],
+     "etire": 0.947,
+     "efface": [
+      765,
+      513,
+      241,
+      39
+     ],
+     "masque": "#0A0102"
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0A0202",
+     "lignes": 1,
+     "taille": 26.8,
+     "tailles": {
+      "en": 26.8,
+      "hu": 26.8,
+      "sr": 26.8,
+      "it": 26.8,
+      "ro": 26.8,
+      "pt-BR": 26.8,
+      "tr": 26.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      113,
+      963,
+      267,
+      28
+     ],
+     "etire": 0.903,
+     "efface": [
+      105,
+      961,
+      217,
+      38
+     ],
+     "masque": "#0A0202"
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0A0101",
+     "lignes": 1,
+     "taille": 26.8,
+     "tailles": {
+      "en": 26.8,
+      "hu": 26.8,
+      "sr": 26.8,
+      "it": 26.8,
+      "ro": 26.8,
+      "pt-BR": 26.8,
+      "tr": 26.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      866,
+      964,
+      196,
+      28
+     ],
+     "etire": 0.944,
+     "efface": [
+      858,
+      962,
+      162,
+      38
+     ],
+     "masque": "#0A0101"
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#0A0102",
+     "lignes": 1,
+     "taille": 26.5,
+     "tailles": {
+      "en": 26.5,
+      "hu": 26.5,
+      "sr": 26.5,
+      "it": 26.5,
+      "ro": 26.5,
+      "pt-BR": 26.5,
+      "tr": 26.5
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      460,
+      1309,
+      200,
+      27
+     ],
+     "etire": 0.932,
+     "efface": [
+      452,
+      1307,
+      130,
+      38
+     ],
+     "masque": "#0A0102"
+    }
+   ],
+   "en": {
+    "sous": "ALL OF THESE EXERCISES ALSO ACTIVATE THE GLUTEUS MEDIUS",
+    "e0": "CABLE SIDE KICK",
+    "e1": "SIDE-LYING LEG RAISE",
+    "e2": "LATERAL BAND WALK",
+    "e3": "FIRE HYDRANT",
+    "e4": "CLAMSHELL"
+   },
+   "hu": {
+    "sous": "EZEK A GYAKORLATOK A GLUTEUS MEDIUST IS AKTIVÁLJÁK",
+    "e0": "KÁBELES OLDALRÚGÁS",
+    "e1": "OLDALFEKVŐ LÁBEMELÉS",
+    "e2": "OLDALAZÁS SZALAGGAL",
+    "e3": "FIRE HYDRANT",
+    "e4": "KAGYLÓ"
+   },
+   "sr": {
+    "sous": "SVE OVE VEŽBE AKTIVIRAJU I GLUTEUS MEDIUS",
+    "e0": "BOČNI ODNOŽ NA SAJLI",
+    "e1": "BOČNO PODIZANJE NOGE",
+    "e2": "BOČNI HOD SA TRAKOM",
+    "e3": "FIRE HYDRANT",
+    "e4": "ŠKOLJKA"
+   },
+   "it": {
+    "sous": "TUTTI QUESTI ESERCIZI ATTIVANO ANCHE IL GLUTEUS MEDIUS",
+    "e0": "SLANCIO AL CAVO",
+    "e1": "ALZATA LATERALE DA SDRAIATA",
+    "e2": "CAMMINATA LATERALE",
+    "e3": "FIRE HYDRANT",
+    "e4": "CLAMSHELL"
+   },
+   "ro": {
+    "sous": "TOATE ACESTE EXERCIȚII ACTIVEAZĂ ȘI GLUTEUS MEDIUS",
+    "e0": "LOVITURĂ LA CABLU",
+    "e1": "RIDICĂRI LATERALE DIN CULCAT",
+    "e2": "MERS LATERAL CU BANDĂ",
+    "e3": "FIRE HYDRANT",
+    "e4": "SCOICA"
+   },
+   "pt-BR": {
+    "sous": "TODOS ESSES EXERCÍCIOS TAMBÉM ATIVAM O GLUTEUS MEDIUS",
+    "e0": "CHUTE LATERAL NO CABO",
+    "e1": "ELEVAÇÃO LATERAL DEITADA",
+    "e2": "CAMINHADA LATERAL",
+    "e3": "HIDRANTE",
+    "e4": "OSTRA"
+   },
+   "tr": {
+    "sous": "BU EGZERSİZLERİN HEPSİ GLUTEUS MEDIUS'U DA ÇALIŞTIRIR",
+    "e0": "KABLO YANA TEKME",
+    "e1": "YAN YATIŞ BACAK KALDIRMA",
+    "e2": "BANTLA YAN YÜRÜYÜŞ",
+    "e3": "FIRE HYDRANT",
+    "e4": "İSTİRİDYE"
+   }
+  }
+ ]
+}

@@ -37,6 +37,8 @@ GlobalFonts.registerFromPath(P("Vollkorn-Regular.ttf"), "Phrase");
 GlobalFonts.registerFromPath(P("OpenSans-400.ttf"), "PhraseSans");
 // @fit.zone86 (2e compte modèle, 11/12) : Jost (sa Futura), PT Sans Narrow, Caveat Brush ; le grec en Didact Gothic et Roboto Condensed (repli glyphe par glyphe).
 GlobalFonts.registerFromPath(P("Jost-500.ttf"), "Jost");
+GlobalFonts.registerFromPath(P("Jost-400.ttf"), "JostFin");
+GlobalFonts.registerFromPath(P("Jost-600.ttf"), "JostGras");
 GlobalFonts.registerFromPath(P("DidactGothic-Regular.ttf"), "Didact");
 GlobalFonts.registerFromPath(P("PTSansNarrow-Bold.ttf"), "EtroitGras");
 GlobalFonts.registerFromPath(P("PTSansNarrow-Regular.ttf"), "Etroit");
@@ -77,7 +79,7 @@ export type MisePoint = {
 /** Un bloc de SON texte, là où il était (style « blocs », @fit.zone86) : son rectangle [x, y, l, h] (y = le haut de ses lettres), sa police, sa taille, sa couleur. */
 export type Bloc = {
   zone: [number, number, number, number];
-  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim" | "andika" | "source_gras";
+  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim" | "andika" | "source_gras" | "jost_fin" | "jost_gras" | "open";
   taille: number;
   couleur: string;
   align?: "center" | "left";
@@ -286,7 +288,7 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
 }
 
 /** Le haut des lettres hautes (k, b, d, H) au-dessus de la ligne de base, en fraction de la taille. */
-const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72, andika: 0.79, source_gras: 0.71 };
+const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72, andika: 0.79, source_gras: 0.71, jost_fin: 0.78, jost_gras: 0.78, open: 0.76 };
 const POLICES: Record<Bloc["police"], string> = {
   jost: "Jost, Didact",
   etroit: "Etroit, RobotoEtroit",
@@ -295,6 +297,9 @@ const POLICES: Record<Bloc["police"], string> = {
   itim: "Itim, Didact",
   andika: "Andika, Didact",
   source_gras: "SourceGras, OpenGras",
+  jost_fin: "JostFin, Didact",
+  jost_gras: "JostGras, Didact",
+  open: "PhraseSans",
 };
 /** Ses blocs de texte (@fit.zone86) : chacun dans sa zone, à sa taille ; la taille baisse d'elle-même si une langue est plus longue. */
 function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue: string) {

@@ -1,0 +1,484 @@
+{
+  "id": "ma-011",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7712559660645043489",
+    "vues": 99000,
+    "publie_le": "2026-11-26",
+    "accroche": "les symptômes bizarres de l'anxiété que personne ne t'explique"
+  },
+  "titre": {
+    "fr": "les symptômes bizarres de l'anxiété que personne ne t'explique",
+    "en": "the weird symptoms of anxiety that nobody explains to you",
+    "hu": "a szorongás furcsa tünetei, amiket senki nem magyaráz el",
+    "sr": "čudni simptomi anksioznosti koje ti niko ne objasni",
+    "it": "i sintomi strani dell'ansia che nessuno ti spiega",
+    "pt-BR": "os sintomas estranhos da ansiedade que ninguém te explica",
+    "ro": "simptomele ciudate ale anxietății pe care nimeni nu ți le explică"
+  },
+  "legendes": {
+    "fr": "t'es pas folle, c'est ton anxiété <3\n\n#santementale #anxiete #pourtoi",
+    "en": "you're not crazy, it's your anxiety <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "nem vagy őrült, ez a szorongásod <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "nisi luda, to je tvoja anksioznost <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "non sei pazza, è la tua ansia <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "você não está louca, é a sua ansiedade <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "nu ești nebună, e anxietatea ta <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "original sound - susi",
+    "url": "https://www.tiktok.com/music/original-sound-7041742373038066478"
+  },
+  "notes": "Déclinaison G1 de ma-001 (BLEO, la boîte du 12/12 : sr 42,3 k, it 43,4 k, pt-BR 38,4 k) : son titre mot pour mot, d'autres symptômes du quotidien (écrits sans diagnostic ni conseil), d'autres images. Le canevas blanc et les photos viennent de SES slides d'autres posts : la couverture de « « l'anxiété n'est pas réelle… » » (7715895543582559521 : une fille de dos face à la mer, sa photo à son x, sans sous-titre comme la sienne) et la dernière slide de « ce que ma psy m'a appris… » (7711677130165341473 : son cœur en sucre d'orge). La slide Artura en 6, à la place de sa slide Delesta, dans la forme de ma-001 (« pour vider ma tête, j'utilise l'app Artura … et ça a marché pour moi »).",
+  "images": {
+    "images/source/7715895543582559521/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 1
+    },
+    "images/source/7715895543582559521/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 2
+    },
+    "images/source/7715895543582559521/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 3
+    },
+    "images/source/7715895543582559521/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 4
+    },
+    "images/source/7715895543582559521/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 5
+    },
+    "images/source/7715895543582559521/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 6
+    },
+    "images/source/7715895543582559521/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 7
+    },
+    "images/source/7715895543582559521/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 8
+    },
+    "images/source/7711677130165341473/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7711677130165341473",
+      "slide": 8
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7715895543582559521/1.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "photo",
+          "de": [
+            107,
+            580,
+            500,
+            375
+          ]
+        }
+      ],
+      "fr": {
+        "t": "les symptômes bizarres de l'anxiété que personne ne t'explique"
+      },
+      "en": {
+        "t": "the weird symptoms of anxiety that nobody explains to you"
+      },
+      "hu": {
+        "t": "a szorongás furcsa tünetei, amiket senki nem\nmagyaráz el"
+      },
+      "sr": {
+        "t": "čudni simptomi anksioznosti koje ti niko ne objasni"
+      },
+      "it": {
+        "t": "i sintomi strani dell'ansia che nessuno ti spiega"
+      },
+      "pt-BR": {
+        "t": "os sintomas estranhos da ansiedade que ninguém\nte explica"
+      },
+      "ro": {
+        "t": "simptomele ciudate ale anxietății pe care nimeni nu ți le explică"
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.les frissons\nsans avoir froid",
+        "c": "tu trembles un peu, même au chaud : ton corps _est resté en alerte_."
+      },
+      "en": {
+        "t": "1.shivering without\nbeing cold",
+        "c": "you shake a little, even when it's warm: your body _is still on alert_."
+      },
+      "hu": {
+        "t": "1.borzongás, pedig\nnem fázol",
+        "c": "kicsit remegsz, még melegben is: a tested _készenlétben maradt_."
+      },
+      "sr": {
+        "t": "1.drhtavica iako ti\nnije hladno",
+        "c": "malo drhtiš, čak i na toplom: tvoje telo _je ostalo_\n_u pripravnosti_."
+      },
+      "it": {
+        "t": "1.i brividi senza\navere freddo",
+        "c": "tremi un po', anche al caldo: il tuo corpo _è rimasto in allerta_."
+      },
+      "pt-BR": {
+        "t": "1.os arrepios sem sentir frio",
+        "c": "você treme um pouco, mesmo no calor: seu corpo _ficou em alerta_."
+      },
+      "ro": {
+        "t": "1.frisoanele fără să-ți fie frig",
+        "c": "tremuri puțin, chiar și la căldură: corpul tău _a rămas în alertă_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.la gorge serrée",
+        "c": "comme si quelque chose bloquait quand tu avales, _alors que tout va bien_."
+      },
+      "en": {
+        "t": "2.a tight throat",
+        "c": "like something gets stuck when you swallow, _even though everything's fine_."
+      },
+      "hu": {
+        "t": "2.a szorító torok",
+        "c": "mintha valami elakadna, amikor nyelsz, _pedig minden rendben van_."
+      },
+      "sr": {
+        "t": "2.stegnuto grlo",
+        "c": "kao da ti nešto zastane kad gutaš, _iako je sve_\n_u redu_."
+      },
+      "it": {
+        "t": "2.la gola stretta",
+        "c": "come se qualcosa si bloccasse quando deglutisci, _anche se va tutto bene_."
+      },
+      "pt-BR": {
+        "t": "2.a garganta apertada",
+        "c": "como se algo travasse quando você engole, _mesmo com tudo bem_."
+      },
+      "ro": {
+        "t": "2.gâtul strâns",
+        "c": "de parcă s-ar bloca ceva când înghiți, _deși totul_\n_e bine_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.les jambes qui bougent toutes seules",
+        "c": "assise, tu tapes du pied sans arrêt : _ton corps cherche à évacuer_."
+      },
+      "en": {
+        "t": "3.legs that move on\ntheir own",
+        "c": "sitting down, you tap your foot nonstop: _your body is trying to let it out_."
+      },
+      "hu": {
+        "t": "3.a láb, ami magától mozog",
+        "c": "ülve folyton dobolsz a lábaddal: _a tested_\n_próbál levezetni_."
+      },
+      "sr": {
+        "t": "3.noge koje se\nsame pomeraju",
+        "c": "dok sediš, stalno lupkaš nogom: _tvoje telo pokušava da izbaci napetost_."
+      },
+      "it": {
+        "t": "3.le gambe che si muovono da sole",
+        "c": "da seduta, batti il piede senza sosta: _il tuo corpo cerca di sfogarsi_."
+      },
+      "pt-BR": {
+        "t": "3.as pernas que\nmexem sozinhas",
+        "c": "sentada, você bate o pé sem parar: _seu corpo tenta descarregar_."
+      },
+      "ro": {
+        "t": "3.picioarele care se\nmișcă singure",
+        "c": "când stai jos, bați din picior non-stop: _corpul tău încearcă să se elibereze_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.les mains moites",
+        "c": "tes mains deviennent moites _au moindre stress_, même pour un simple message."
+      },
+      "en": {
+        "t": "4.sweaty hands",
+        "c": "your hands get sweaty _at the slightest stress_, even over a simple text."
+      },
+      "hu": {
+        "t": "4.az izzadó tenyér",
+        "c": "izzadni kezd a tenyered _a legkisebb stressztől is_, akár egy egyszerű üzenettől."
+      },
+      "sr": {
+        "t": "4.znojave ruke",
+        "c": "ruke ti se oznoje _na najmanji stres_, čak i zbog obične poruke."
+      },
+      "it": {
+        "t": "4.le mani sudate",
+        "c": "le mani ti sudano _al minimo stress_, anche per un semplice messaggio."
+      },
+      "pt-BR": {
+        "t": "4.as mãos suadas",
+        "c": "suas mãos ficam suadas _com qualquer estresse_, até por uma simples mensagem."
+      },
+      "ro": {
+        "t": "4.palmele transpirate",
+        "c": "palmele ți se umezesc _la cel mai mic stres_, chiar și pentru un simplu mesaj."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/6.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "5.les pensées qui tournent en boucle",
+        "c": "tu rejoues la même conversation _encore et encore_ dans ta tête.\n\npour vider ma tête, j'utilise l'app Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "5.thoughts that go round\nin circles",
+        "c": "you replay the same conversation _over and over_ in your head.\n\nto clear my head, i use the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "5.a körbe-körbe\njáró gondolatok",
+        "c": "ugyanazt a beszélgetést játszod le _újra és újra_\na fejedben.\n\nhogy kiürítsem a fejem, az Artura appot használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "5.misli koje se vrte u krug",
+        "c": "istu razgovor vrtiš _iznova i iznova_ u glavi.\n\nda bih ispraznila glavu, koristim aplikaciju Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene je upalilo."
+      },
+      "it": {
+        "t": "5.i pensieri che girano\nin tondo",
+        "c": "riascolti la stessa conversazione _ancora e ancora_ nella tua testa.\n\nper svuotare la testa, uso l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "5.os pensamentos que ficam em looping",
+        "c": "você repassa a mesma conversa _de novo e de novo_ na cabeça.\n\npra esvaziar a cabeça, eu uso o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "5.gândurile care se învârt\nîn cerc",
+        "c": "rejoci aceeași conversație _iar și iar_ în minte.\n\nca să-mi golesc mintea, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.la fatigue après avoir vu du monde",
+        "c": "une après-midi avec des amis t'épuise _plus qu'une journée de sport_."
+      },
+      "en": {
+        "t": "6.feeling drained after seeing people",
+        "c": "an afternoon with friends wears you out _more than a day of sports_."
+      },
+      "hu": {
+        "t": "6.a fáradtság, miután emberek közt voltál",
+        "c": "egy délután a barátokkal _jobban kifáraszt, mint egy egész napos edzés_."
+      },
+      "sr": {
+        "t": "6.umor posle druženja",
+        "c": "jedno popodne sa prijateljima te iscrpi _više nego ceo dan treninga_."
+      },
+      "it": {
+        "t": "6.la stanchezza dopo aver visto gente",
+        "c": "un pomeriggio con gli amici ti sfinisce _più di una giornata di sport_."
+      },
+      "pt-BR": {
+        "t": "6.o cansaço depois de\nver gente",
+        "c": "uma tarde com amigos te cansa _mais do que um dia de treino_."
+      },
+      "ro": {
+        "t": "6.oboseala după ce ai\nvăzut oameni",
+        "c": "o după-amiază cu prietenii te epuizează _mai mult decât o zi de sport_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.les nuits agitées",
+        "c": "tu te réveilles avec l'impression _de ne pas avoir dormi_, la tête encore pleine."
+      },
+      "en": {
+        "t": "7.restless nights",
+        "c": "you wake up feeling _like you didn't sleep at all_, your head still full."
+      },
+      "hu": {
+        "t": "7.a nyugtalan éjszakák",
+        "c": "úgy ébredsz, _mintha nem is aludtál volna_, és a fejed még mindig tele van."
+      },
+      "sr": {
+        "t": "7.nemirne noći",
+        "c": "budiš se sa osećajem _da nisi ni spavala_, a glava ti je i dalje puna."
+      },
+      "it": {
+        "t": "7.le notti agitate",
+        "c": "ti svegli con la sensazione _di non aver dormito_, la testa ancora piena."
+      },
+      "pt-BR": {
+        "t": "7.as noites agitadas",
+        "c": "você acorda com a sensação _de que nem dormiu_, com a cabeça ainda cheia."
+      },
+      "ro": {
+        "t": "7.nopțile agitate",
+        "c": "te trezești cu impresia _că nici n-ai dormit_, cu mintea încă plină."
+      }
+    },
+    {
+      "image": "images/source/7711677130165341473/8.jpg",
+      "x": 360,
+      "centre": 712.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            399,
+            493,
+            274,
+            243
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 44,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "t'es pas folle, c'est ton anxiété\nenregistre et abonne-toi <3"
+      },
+      "en": {
+        "c": "you're not crazy, it's your anxiety\nsave this and follow <3"
+      },
+      "hu": {
+        "c": "nem vagy őrült, ez a szorongásod\nmentsd el és kövess be <3"
+      },
+      "sr": {
+        "c": "nisi luda, to je tvoja anksioznost\nsačuvaj i zaprati <3"
+      },
+      "it": {
+        "c": "non sei pazza, è la tua ansia\nsalva e seguimi <3"
+      },
+      "pt-BR": {
+        "c": "você não tá louca, é a sua ansiedade\nsalva e me segue <3"
+      },
+      "ro": {
+        "c": "nu ești nebună, e anxietatea ta\nsalvează și dă follow <3"
+      }
+    }
+  ],
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "214a2988-ffc5-41c1-a1bd-ff8d088e331d"
+}

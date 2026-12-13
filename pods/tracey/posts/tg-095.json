@@ -1,0 +1,641 @@
+{
+ "id": "tg-095",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d011e91b-8954-4ec6-9246-a23e9dabab33",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-052 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-095). Slide Calyra (repas 33e8d31b, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-port). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 sports that adhd brains actually stay hooked on",
+  "bg": "10/10 спорта, които адхд мозъкът не изоставя",
+  "cs": "10/10 sportů, u kterých adhd mozek vydrží",
+  "de": "10/10 sportarten, bei denen ein adhs-gehirn wirklich dranbleibt",
+  "es-419": "10/10 deportes a los que un cerebro con tdah sí se engancha",
+  "fr": "10/10 sports auxquels un cerveau tdah reste vraiment accroché",
+  "hu": "10/10 sport, amihez az adhd-s agy tényleg ragaszkodik",
+  "it": "10/10 sport a cui un cervello adhd resta davvero agganciato",
+  "lv": "10/10 sporta veidi, kuros adhd smadzenes paliek",
+  "pt-BR": "10/10 esportes em que cérebros com tdah ficam fisgados",
+  "sr": "10/10 sportova za koje se adhd mozak zaista veže",
+  "tr": "dehb beyninin gerçekten bağlandığı 10/10 spor"
+ },
+ "legendes": {
+  "en": "#adhd #sports #brain #selfimprovement #neuroscience",
+  "bg": "#адхд #спорт #мозък #саморазвитие #невронаука",
+  "cs": "#adhd #sport #mozek #sebezlepseni #neuroveda",
+  "de": "#adhs #sport #gehirn #selbstverbesserung #neurowissenschaft",
+  "es-419": "#tdah #deporte #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#tdah #sport #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#adhd #sport #agy #önfejlesztés #idegtudomány",
+  "it": "#adhd #sport #cervello #crescitapersonale #neuroscienze",
+  "lv": "#adhd #sports #smadzenes #pašattīstība #neirozinatne",
+  "pt-BR": "#tdah #esportes #cerebro #desenvolvimentopessoal #neurociencia",
+  "sr": "#adhd #sport #mozak #samorazvoj #neuronauka",
+  "tr": "#dehb #spor #beyin #kendinigeliştir #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-095.jpg": "33e8d31b-10b1-45f0-8f05-98df37191f7e",
+  "images/banque/a-port.jpg": "095ccf2f-34fd-492c-a2f8-8949cb06833b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-095.jpg",
+   "en": {
+    "titre": "10/10 sports that adhd brains\nactually stay hooked on",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 спорта, които адхд\nмозъкът не изоставя",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 sportů, u kterých\nadhd mozek vydrží",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 sportarten, bei denen\nein adhs-gehirn dranbleibt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "10/10 deportes a los que un\ncerebro con tdah se engancha",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 sports qui accrochent\nvraiment un cerveau tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 sport, amihez az\nadhd-s agy ragaszkodik",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 sport a cui un cervello\nadhd resta agganciato",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 sporta veidi, kuros\nadhd smadzenes paliek",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 esportes que fisgam\ncérebros com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 sportova za koje se\nadhd mozak veže",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb beyninin gerçekten\nbağlandığı 10/10 spor",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/aviron.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "rowing",
+    "accroche": "a _rhythm_ you can _count_",
+    "colonne": [
+     "every stroke has the same steps, so your mind stays on the beat and not on everything else"
+    ],
+    "chute": "try an indoor session at a local club"
+   },
+   "bg": {
+    "nom": "гребане",
+    "accroche": "_ритъм_, който можеш да _броиш_",
+    "colonne": [
+     "всеки гребок има същите стъпки, така че умът остава в такта, а не във всичко останало"
+    ],
+    "chute": "пробвай вътрешна сесия в местен клуб"
+   },
+   "cs": {
+    "nom": "veslování",
+    "accroche": "_rytmus_, který umíš _počítat_",
+    "colonne": [
+     "každý záběr má stejné kroky, takže mysl zůstává u rytmu, ne u všeho ostatního"
+    ],
+    "chute": "zkus halový trénink v místním klubu"
+   },
+   "de": {
+    "nom": "rudern",
+    "accroche": "ein _rhythmus_, den du _mitzählen_ kannst",
+    "colonne": [
+     "jeder schlag folgt denselben schritten, also bleibt dein kopf beim takt und nicht bei allem anderen"
+    ],
+    "chute": "probier eine einheit drinnen in einem verein"
+   },
+   "es-419": {
+    "nom": "el remo",
+    "accroche": "un _ritmo_ que puedes _contar_",
+    "colonne": [
+     "cada remada sigue los mismos pasos, así que tu mente se queda en el compás y no en todo lo demás"
+    ],
+    "chute": "prueba una sesión bajo techo en un club local"
+   },
+   "fr": {
+    "nom": "l'aviron",
+    "accroche": "un _rythme_ que tu peux _compter_",
+    "colonne": [
+     "chaque coup de rame suit les mêmes étapes, donc ton esprit reste sur la cadence et pas sur tout le reste"
+    ],
+    "chute": "essaie une séance en salle dans un club local"
+   },
+   "hu": {
+    "nom": "evezés",
+    "accroche": "egy _ritmus_, amit _számolhatsz_",
+    "colonne": [
+     "minden evezőcsapás ugyanazokból a lépésekből áll, így az elméd a ritmuson marad, és nem mindenen más"
+    ],
+    "chute": "próbálj ki egy beltéri alkalmat egy helyi klubban"
+   },
+   "it": {
+    "nom": "il canottaggio",
+    "accroche": "un _ritmo_ che puoi _contare_",
+    "colonne": [
+     "ogni remata segue gli stessi passi, quindi la mente resta sul ritmo e non su tutto il resto"
+    ],
+    "chute": "prova una sessione indoor in un club locale"
+   },
+   "lv": {
+    "nom": "airēšana",
+    "accroche": "_ritms_, ko vari _skaitīt_",
+    "colonne": [
+     "katram vilcienam ir tie paši soļi, tāpēc prāts paliek pie takts, nevis pie visa pārējā"
+    ],
+    "chute": "izmēģini iekštelpu nodarbību vietējā klubā"
+   },
+   "pt-BR": {
+    "nom": "remo",
+    "accroche": "um _ritmo_ que dá para _contar_",
+    "colonne": [
+     "cada remada repete os mesmos passos, então a mente fica na batida e não em todo o resto"
+    ],
+    "chute": "experimente uma sessão indoor em um clube local"
+   },
+   "sr": {
+    "nom": "veslanje",
+    "accroche": "_ritam_ koji možeš da _brojiš_",
+    "colonne": [
+     "svaki zaveslaj ima iste korake, pa um ostaje na ritmu, a ne na svemu drugom"
+    ],
+    "chute": "probaj sesiju u dvorani u lokalnom klubu"
+   },
+   "tr": {
+    "nom": "kürek",
+    "accroche": "sayabileceğin bir _ritim_",
+    "colonne": [
+     "her kürek darbesi aynı adımlardan oluşur, zihnin diğer her şeyde değil tempoda kalır"
+    ],
+    "chute": "yerel bir kulüpte kapalı salon seansı dene"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-095.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real dinner after training",
+    "accroche": "a _proper_ plate after you _move_",
+    "colonne": [
+     "having a real meal ready after sport helps you recover without a long wait",
+     "i check my dinner with the calyra app so i know if it was enough"
+    ],
+    "chute": "beef, broccoli and rice"
+   },
+   "bg": {
+    "nom": "вечеря след тренировка",
+    "accroche": "_нормална_ чиния, след като се _движиш_",
+    "colonne": [
+     "истинско ядене след спорт помага да се възстановиш без дълго чакане",
+     "проверявам вечерята си с приложението calyra, за да знам дали е стигнала"
+    ],
+    "chute": "говеждо, броколи и ориз"
+   },
+   "cs": {
+    "nom": "večeře po tréninku",
+    "accroche": "_pořádný_ talíř po _pohybu_",
+    "colonne": [
+     "skutečné jídlo po sportu pomáhá zotavit se bez dlouhého čekání",
+     "v aplikaci calyra kontroluji svou večeři, abych věděl, jestli stačila"
+    ],
+    "chute": "hovězí, brokolice a rýže"
+   },
+   "de": {
+    "nom": "abendessen nach dem sport",
+    "accroche": "ein _anständiger_ teller, wenn du dich _bewegt_ hast",
+    "colonne": [
+     "ein richtiges essen nach dem sport hilft dir, dich ohne lange wartezeit zu erholen",
+     "ich prüfe mein abendessen mit der calyra-app, damit ich weiß, ob es gereicht hat"
+    ],
+    "chute": "rindfleisch, brokkoli und reis"
+   },
+   "es-419": {
+    "nom": "una cena de verdad",
+    "accroche": "un plato _de verdad_ después de _moverte_",
+    "colonne": [
+     "tener una comida de verdad lista después del deporte ayuda a recuperarte sin esperar mucho",
+     "reviso mi cena con la app calyra para saber si fue suficiente"
+    ],
+    "chute": "carne, brócoli y arroz"
+   },
+   "fr": {
+    "nom": "un vrai dîner après le sport",
+    "accroche": "une assiette _solide_ après avoir _bougé_",
+    "colonne": [
+     "avoir un vrai repas prêt après le sport aide à récupérer sans longue attente",
+     "je vérifie mon dîner avec l'appli calyra pour savoir s'il était suffisant"
+    ],
+    "chute": "bœuf, brocoli et riz"
+   },
+   "hu": {
+    "nom": "rendes vacsora edzés után",
+    "accroche": "egy _rendes_ tányér _mozgás_ után",
+    "colonne": [
+     "ha sport után kész egy rendes étel, gyorsabban regenerálódsz, hosszú várakozás nélkül",
+     "a calyra alkalmazással nézem meg a vacsorámat, hogy tudjam, elég volt-e"
+    ],
+    "chute": "marhahús, brokkoli és rizs"
+   },
+   "it": {
+    "nom": "una vera cena dopo lo sport",
+    "accroche": "un piatto _vero_ dopo che ti sei _mosso_",
+    "colonne": [
+     "avere un pasto vero pronto dopo lo sport aiuta a recuperare senza lunghe attese",
+     "controllo la mia cena con l'app calyra per sapere se era abbastanza"
+    ],
+    "chute": "manzo, broccoli e riso"
+   },
+   "lv": {
+    "nom": "vakariņas pēc treniņa",
+    "accroche": "_normāls_ šķīvis pēc _kustībām_",
+    "colonne": [
+     "īsta maltīte pēc sporta palīdz atgūties bez ilgas gaidīšanas",
+     "lietotnē calyra skatos savas vakariņas, lai zinātu, vai pietika"
+    ],
+    "chute": "liellopa gaļa, brokoļi un rīsi"
+   },
+   "pt-BR": {
+    "nom": "um jantar de verdade depois",
+    "accroche": "um prato _de verdade_ depois de _se mexer_",
+    "colonne": [
+     "ter uma refeição pronta depois do esporte ajuda a se recuperar sem esperar muito",
+     "olho meu jantar com o app calyra para saber se foi o bastante"
+    ],
+    "chute": "carne, brócolis e arroz"
+   },
+   "sr": {
+    "nom": "pravi obrok posle treninga",
+    "accroche": "_pravi_ tanjir posle _kretanja_",
+    "colonne": [
+     "spreman obrok posle sporta pomaže da se oporaviš bez dugog čekanja",
+     "gledam večeru aplikacijom calyra da znam da li je bilo dovoljno"
+    ],
+    "chute": "govedina, brokoli i pirinač"
+   },
+   "tr": {
+    "nom": "antrenman sonrası yemek",
+    "accroche": "hareketten sonra _düzgün_ bir tabak",
+    "colonne": [
+     "sporun ardından hazır gerçek bir yemek, uzun beklemeden toparlanmana yardım eder",
+     "akşam yemeğime calyra uygulamasıyla bakıyorum, yetip yetmediğini bilmek için"
+    ],
+    "chute": "dana eti, brokoli ve pilav"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/skate.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "skateboarding",
+    "accroche": "one _trick_ at a _time_",
+    "colonne": [
+     "every landed trick is instant feedback, and falling just means trying again"
+    ],
+    "chute": "a flat car park is all you need"
+   },
+   "bg": {
+    "nom": "скейтборд",
+    "accroche": "по един _трик_ наведнъж",
+    "colonne": [
+     "всеки хванат трик е мигновена обратна връзка, а падането значи само нов опит"
+    ],
+    "chute": "достатъчен е равен паркинг"
+   },
+   "cs": {
+    "nom": "skateboarding",
+    "accroche": "vždy jeden _trik_",
+    "colonne": [
+     "každý zvládnutý trik je okamžitá zpětná vazba a pád znamená jen další pokus"
+    ],
+    "chute": "stačí rovné parkoviště"
+   },
+   "de": {
+    "nom": "skateboarden",
+    "accroche": "ein _trick_ nach dem _anderen_",
+    "colonne": [
+     "jeder gestandene trick ist sofortiges feedback, und hinfallen heißt nur, es noch mal zu versuchen"
+    ],
+    "chute": "ein flacher parkplatz reicht"
+   },
+   "es-419": {
+    "nom": "el skate",
+    "accroche": "un _truco_ a la _vez_",
+    "colonne": [
+     "cada truco que sale es retroalimentación inmediata, y caerte solo significa intentarlo otra vez"
+    ],
+    "chute": "un estacionamiento plano es todo lo que necesitas"
+   },
+   "fr": {
+    "nom": "le skateboard",
+    "accroche": "un _trick_ à la _fois_",
+    "colonne": [
+     "chaque figure réussie est un retour immédiat, et tomber veut juste dire réessayer"
+    ],
+    "chute": "un parking plat suffit"
+   },
+   "hu": {
+    "nom": "gördeszka",
+    "accroche": "egyszerre _egy_ trükk",
+    "colonne": [
+     "minden sikeres trükk azonnali visszajelzés, az elesés pedig csak azt jelenti, hogy újra próbálod"
+    ],
+    "chute": "egy sík parkoló is elég"
+   },
+   "it": {
+    "nom": "lo skateboard",
+    "accroche": "un _trick_ alla _volta_",
+    "colonne": [
+     "ogni trick riuscito è un riscontro immediato, e cadere significa solo riprovare"
+    ],
+    "chute": "basta un parcheggio piatto"
+   },
+   "lv": {
+    "nom": "skrituļdēlis",
+    "accroche": "pa vienam _trikam_",
+    "colonne": [
+     "katrs izdevies triks ir tūlītēja atgriezeniskā saite, bet krišana nozīmē tikai mēģināt vēlreiz"
+    ],
+    "chute": "pietiek ar līdzenu stāvvietu"
+   },
+   "pt-BR": {
+    "nom": "skate",
+    "accroche": "uma _manobra_ de cada vez",
+    "colonne": [
+     "cada manobra que sai é um retorno instantâneo, e cair só significa tentar de novo"
+    ],
+    "chute": "um estacionamento plano basta"
+   },
+   "sr": {
+    "nom": "skejtbording",
+    "accroche": "po jedan _trik_ za _put_",
+    "colonne": [
+     "svaki uspeo trik je trenutna povratna informacija, a pad znači samo novi pokušaj"
+    ],
+    "chute": "dovoljan je ravan parking"
+   },
+   "tr": {
+    "nom": "kaykay",
+    "accroche": "her seferinde bir _numara_",
+    "colonne": [
+     "indirdiğin her numara anında geri bildirimdir, düşmek sadece yeniden denemek demek"
+    ],
+    "chute": "düz bir otopark yeter"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-port.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a rest day at the museum",
+    "accroche": "your _rest day_ has a _gallery_",
+    "colonne": [
+     "walking slowly through a gallery on a rest day gives tired legs and a busy mind a break",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one room, one hour"
+   },
+   "bg": {
+    "nom": "почивен ден в музея",
+    "accroche": "почивният ти _ден_ има _галерия_",
+    "colonne": [
+     "бавната разходка из галерия в почивен ден дава почивка на уморените крака и натоварения ум",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "една зала, един час"
+   },
+   "cs": {
+    "nom": "den volna v muzeu",
+    "accroche": "tvůj _den volna_ má _galerii_",
+    "colonne": [
+     "pomalá procházka galerií ve dnech volna dá odpočinek unaveným nohám i zaneprázdněné hlavě",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jedna místnost, jedna hodina"
+   },
+   "de": {
+    "nom": "ein ruhetag im museum",
+    "accroche": "dein _ruhetag_ hat eine _galerie_",
+    "colonne": [
+     "an einem ruhetag langsam durch eine galerie zu gehen gibt müden beinen und einem vollen kopf eine pause",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein raum, eine stunde"
+   },
+   "es-419": {
+    "nom": "un día de descanso en el museo",
+    "accroche": "tu _día de descanso_ tiene una _galería_",
+    "colonne": [
+     "caminar despacio por una galería en tu día de descanso le da un respiro a unas piernas cansadas y una mente ocupada",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "una sala, una hora"
+   },
+   "fr": {
+    "nom": "un jour de repos au musée",
+    "accroche": "ton _jour de repos_ a sa _galerie_",
+    "colonne": [
+     "marcher lentement dans une galerie un jour de repos offre une pause aux jambes fatiguées et à l'esprit occupé",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "une salle, une heure"
+   },
+   "hu": {
+    "nom": "pihenőnap a múzeumban",
+    "accroche": "a _pihenőnapodnak_ van _galériája_",
+    "colonne": [
+     "ha pihenőnapon lassan sétálsz egy galériában, a fáradt láb és a zsúfolt fej is kap egy szünetet",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy terem, egy óra"
+   },
+   "it": {
+    "nom": "un giorno di riposo al museo",
+    "accroche": "il tuo _giorno di riposo_ ha una _galleria_",
+    "colonne": [
+     "camminare piano in una galleria nel giorno di riposo dà una pausa a gambe stanche e a una mente affollata",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "una sala, un'ora"
+   },
+   "lv": {
+    "nom": "atpūtas diena muzejā",
+    "accroche": "tavai _atpūtas dienai_ ir _galerija_",
+    "colonne": [
+     "lēna pastaiga pa galeriju atpūtas dienā dod pauzi nogurušām kājām un aizņemtam prātam",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena zāle, viena stunda"
+   },
+   "pt-BR": {
+    "nom": "folga no museu",
+    "accroche": "seu _dia de descanso_ tem uma _galeria_",
+    "colonne": [
+     "andar devagar por uma galeria no dia de folga dá uma pausa para as pernas cansadas e a mente ocupada",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "uma sala, uma hora"
+   },
+   "sr": {
+    "nom": "dan odmora u muzeju",
+    "accroche": "tvoj _dan odmora_ ima _galeriju_",
+    "colonne": [
+     "sporo šetanje galerijom na dan odmora daje pauzu umornim nogama i zauzetom umu",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna sala, jedan sat"
+   },
+   "tr": {
+    "nom": "müzede dinlenme günü",
+    "accroche": "dinlenme gününün bir _galerisi_ var",
+    "colonne": [
+     "dinlenme gününde galeride yavaş yürümek yorgun bacaklara ve meşgul zihne mola verir",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "bir salon, bir saat"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/paddle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "paddleboarding",
+    "accroche": "balance that keeps you _present_",
+    "colonne": [
+     "staying upright on moving water takes all your attention, so there's nothing left for worries"
+    ],
+    "chute": "rent a board for an hour first"
+   },
+   "bg": {
+    "nom": "падълбординг",
+    "accroche": "баланс, който те държи _тук и сега_",
+    "colonne": [
+     "да стоиш изправен върху движеща се вода иска цялото ти внимание и не остава място за тревоги"
+    ],
+    "chute": "първо наеми дъска за час"
+   },
+   "cs": {
+    "nom": "paddleboarding",
+    "accroche": "rovnováha, která tě drží _tady a teď_",
+    "colonne": [
+     "udržet se ve stoje na pohyblivé vodě chce všechnu pozornost, takže na starosti nezbývá místo"
+    ],
+    "chute": "nejdřív si půjč prkno na hodinu"
+   },
+   "de": {
+    "nom": "stand-up-paddling",
+    "accroche": "gleichgewicht, das dich _präsent_ hält",
+    "colonne": [
+     "auf bewegtem wasser aufrecht zu bleiben braucht deine ganze aufmerksamkeit, für sorgen bleibt nichts übrig"
+    ],
+    "chute": "leih dir erst mal für eine stunde ein board"
+   },
+   "es-419": {
+    "nom": "el paddleboard",
+    "accroche": "un equilibrio que te mantiene _presente_",
+    "colonne": [
+     "mantenerte de pie sobre agua en movimiento requiere toda tu atención, y no queda espacio para las preocupaciones"
+    ],
+    "chute": "renta una tabla una hora para empezar"
+   },
+   "fr": {
+    "nom": "le paddle",
+    "accroche": "un équilibre qui te garde _présent_",
+    "colonne": [
+     "rester debout sur l'eau qui bouge prend toute ton attention, il ne reste rien pour les soucis"
+    ],
+    "chute": "loue une planche une heure pour commencer"
+   },
+   "hu": {
+    "nom": "állóevezés",
+    "accroche": "egyensúly, ami a _jelenben_ tart",
+    "colonne": [
+     "a mozgó vízen állva minden figyelmedet leköti az egyensúly, így nem marad hely az aggodalomnak"
+    ],
+    "chute": "előbb bérelj egy deszkát egy órára"
+   },
+   "it": {
+    "nom": "il paddleboard",
+    "accroche": "un equilibrio che ti tiene _presente_",
+    "colonne": [
+     "restare in piedi sull'acqua in movimento richiede tutta la tua attenzione, e non resta spazio per le preoccupazioni"
+    ],
+    "chute": "noleggia una tavola per un'ora, all'inizio"
+   },
+   "lv": {
+    "nom": "SUP dēlis",
+    "accroche": "līdzsvars, kas tur tevi _tagadnē_",
+    "colonne": [
+     "noturēties stāvus uz kustīga ūdens prasa visu uzmanību, un raizēm vairs nav vietas"
+    ],
+    "chute": "vispirms noīrē dēli uz stundu"
+   },
+   "pt-BR": {
+    "nom": "stand up paddle",
+    "accroche": "um equilíbrio que te mantém _presente_",
+    "colonne": [
+     "ficar de pé sobre a água em movimento pede toda a sua atenção, e não sobra nada para preocupações"
+    ],
+    "chute": "alugue uma prancha por uma hora primeiro"
+   },
+   "sr": {
+    "nom": "veslanje na dasci",
+    "accroche": "ravnoteža koja te drži u _sadašnjosti_",
+    "colonne": [
+     "stajanje na vodi u pokretu traži svu pažnju, pa ne ostaje mesta za brige"
+    ],
+    "chute": "prvo iznajmi dasku na sat vremena"
+   },
+   "tr": {
+    "nom": "ayakta kürek",
+    "accroche": "seni _şimdiye_ bağlayan denge",
+    "colonne": [
+     "hareketli suda dik durmak tüm dikkatini ister, endişelere yer kalmaz"
+    ],
+    "chute": "önce bir saatliğine tahta kirala"
+   }
+  }
+ ]
+}

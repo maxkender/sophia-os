@@ -13,7 +13,8 @@
   "pt-BR": "10/10 hobbies que te deixam mais inteligente se você tem tdah",
   "sr": "10/10 hobija od kojih postaješ pametniji ako imaš adhd",
   "cs": "10/10 koníčků, díky kterým budeš chytřejší s adhd",
-  "lv": "10/10 hobiji, kas tevi padara gudrāku, ja tev ir adhd"
+  "lv": "10/10 hobiji, kas tevi padara gudrāku, ja tev ir adhd",
+  "tr": "10/10 hobi, adhd varsa seni daha zeki yapar"
  },
  "legendes": {
   "en": "#adhd #hobbies #learning #focus #brain",
@@ -27,7 +28,8 @@
   "pt-BR": "#tdah #hobbies #aprender #foco #cerebro",
   "sr": "#adhd #hobi #učenje #fokus #mozak",
   "cs": "#adhd #konicky #uceni #fokus #mozek",
-  "lv": "#adhd #hobiji #mācīšanās #fokuss #smadzenes"
+  "lv": "#adhd #hobiji #mācīšanās #fokuss #smadzenes",
+  "tr": "#adhd #hobbies #learning #focus #brain"
  },
  "musique": {
   "titre": "original sound",
@@ -89,6 +91,10 @@
    "lv": {
     "titre": "10/10 hobiji, kas tevi padara\ngudrāku, ja tev ir adhd",
     "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 hobi, adhd varsa\nseni daha zeki yapar",
+    "note": "(sinirbilimle desteklenir)"
    }
   },
   {
@@ -192,6 +198,14 @@
      "uzreiz dzirdi, ja nots ir nepareiza, un katra apgūtā dziesma ir skaidrs _līmenis augšup_"
     ],
     "chute": "viena dziesma, desmit minūtes dienā"
+   },
+   "tr": {
+    "nom": "piyano öğrenmek",
+    "accroche": "iki el, _yeni notalar_, _anında ses_",
+    "colonne": [
+     "bir notanın yanlış olduğunu hemen duyarsın ve öğrendiğin her şarkı net bir _seviye atlama_"
+    ],
+    "chute": "bir şarkı, günde on dakika"
    }
   },
   {
@@ -307,6 +321,15 @@
      "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
     ],
     "chute": "sāc ar vienu gleznu dienā"
+   },
+   "tr": {
+    "nom": "sanat tarihi öğrenmek",
+    "accroche": "her seferinde bir tablo, _bir hikaye_",
+    "colonne": [
+     "her tablo sana biraz tarih, bir teknik ve gizli bir detay öğretir",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ],
+    "chute": "günde bir tabloyla başla"
    }
   },
   {
@@ -410,6 +433,14 @@
      "atrast katru nakti vienu jaunu zvaigzni vai planētu dod zinātkārām smadzenēm nelielu _misiju_"
     ],
     "chute": "dodies uz tumšu vietu un atrodi vienu zvaigznāju"
+   },
+   "tr": {
+    "nom": "yıldız gözlemi",
+    "accroche": "gökyüzü öğrenebileceğin bir _harita_",
+    "colonne": [
+     "her gece yeni bir yıldız ya da gezegen bulmak meraklı bir beyne küçük bir _görev_ verir"
+    ],
+    "chute": "karanlık bir yere git ve bir takımyıldızı ara"
    }
   },
   {
@@ -518,13 +549,13 @@
     "chute": "πρόσεξε πρώτα ποια γεύματα σε χορταίνουν"
    },
    "tr": {
-    "nom": "tabağında ne olduğunu öğrenmek",
-    "accroche": "beslenme, yediğin _bir bilim_",
+    "nom": "tabağındakini öğrenmek",
+    "accroche": "beslenme yediğin bir _bilim_",
     "colonne": [
-     "her öğünde yeni bir şey öğrenirsin, meraklı bir beyin için bilmek tahminden iyidir",
-     "calyra uygulaması her tabağı sayılara çeviriyor: kalori, protein, karbonhidrat, yağ"
+     "her öğünde yeni bir şey öğrenirsin ve meraklı bir beyin için bilmek tahminden iyidir",
+     "calyra uygulaması her tabağı sayıya çeviriyor: kalori, protein, karbonhidrat, yağ"
     ],
-    "chute": "hangi öğünlerin seni tok tuttuğuna bakarak başla"
+    "chute": "hangi öğünlerin seni tok tuttuğunu fark ederek başla"
    },
    "lv": {
     "nom": "uzzināt, kas ir šķīvī",
@@ -646,6 +677,14 @@
      "katrs ievietotais cipars ir neliela uzvara, un tu vienmēr precīzi zini, _kas vēl atlicis_"
     ],
     "chute": "sāc ar vieglajiem, grūtie nāk ātri"
+   },
+   "tr": {
+    "nom": "sudoku",
+    "accroche": "dokuz kutu, _tek kural_, _tahmin yok_",
+    "colonne": [
+     "koyduğun her sayı küçük bir kazanç ve geriye _ne kaldığını_ hep bilirsin"
+    ],
+    "chute": "kolaylarla başla, zorlar çabuk gelir"
    }
   }
  ]

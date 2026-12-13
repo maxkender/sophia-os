@@ -1,0 +1,2488 @@
+{
+ "id": "fg-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+  "vues": 2800000,
+  "publie_le": "2026-09-23",
+  "accroche": "THE SECRET TO A V-SHAPED BACK · know your back, then train each muscle"
+ },
+ "titre": {
+  "en": "the secret to a v-shaped back",
+  "hu": "a v alakú hát titka",
+  "sr": "tajna leđa u obliku slova v",
+  "it": "il segreto per una schiena a v",
+  "ro": "secretul unui spate în v",
+  "pt-BR": "o segredo das costas em v",
+  "tr": "v şeklinde sırtın sırrı"
+ },
+ "legendes": {
+  "en": "save it for your next back day 🤍\n\n#backworkout #vshape #gymgirl #workoutplan #gymtok",
+  "hu": "mentsd el a következő hátnapodra 🤍\n\n#hátedzés #edzésterv #fitness #fitlány #edzőterem",
+  "sr": "sačuvaj za sledeći trening leđa 🤍\n\n#treningleđa #planteninga #fitness #fitgirl #teretana",
+  "it": "salvalo per il prossimo giorno di schiena 🤍\n\n#allenamentoschiena #schedaallenamento #fitness #gymgirl #palestra",
+  "ro": "salvează pentru următoarea zi de spate 🤍\n\n#antrenamentspate #planantrenament #fitness #gymgirl #sala",
+  "pt-BR": "salva pro próximo treino de costas 🤍\n\n#treinodecostas #treino #fitness #treinofeminino #academia",
+  "tr": "bir sonraki sırt günün için kaydet 🤍\n\n#sırtantrenmanı #antrenmanplanı #fitness #gymgirl #spor"
+ },
+ "musique": {
+  "titre": "Dangerous Woman",
+  "url": "https://www.tiktok.com/music/son-6963677700364748802"
+ },
+ "notes": "Son post « THE SECRET TO A V-SHAPED BACK » (2,9 M vues) : sa couverture, sa carte du dos (trois muscles) et ses trois planches au crayon (grand dorsal, trapèzes et rhomboïdes, érecteurs du rachis), cinq exercices chacune. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7688807533926026527 --etendre`) ; ses titres et légendes relevés sur son noir seul (pas son crayon) dans leurs cases (outils/fg016.py), effacés sur son papier, réécrits en Noto Serif étroit, ses parenthèses en Noto Serif, ses phrases en italique. Sa slide Gymeo (sa dernière) devient la slide Calyra en 4e sur 6 : la vraie capture à la place de son téléphone, son titre et ses six cases réécrits sur les repas, le témoignage « I use an app called CALYRA », sa ligne de pictos devenue une phrase, son bandeau rose réécrit sans logo.",
+ "images": {
+  "images/siennes/7688807533926026527/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+   "slide": 1
+  },
+  "images/siennes/7688807533926026527/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+   "slide": 2
+  },
+  "images/siennes/7688807533926026527/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+   "slide": 3
+  },
+  "images/siennes/7688807533926026527/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+   "slide": 6
+  },
+  "images/siennes/7688807533926026527/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+   "slide": 4
+  },
+  "images/siennes/7688807533926026527/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7688807533926026527",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7688807533926026527/1.jpg",
+   "zones": [
+    {
+     "id": "l3_fond",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      196,
+      538,
+      694,
+      86
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#020101",
+     "lignes": 1,
+     "taille": 75.7,
+     "tailles": {
+      "en": 75.7,
+      "hu": 75.7,
+      "sr": 75.7,
+      "it": 75.7,
+      "ro": 75.7,
+      "pt-BR": 75.7,
+      "tr": 75.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      321,
+      880,
+      76
+     ],
+     "etire": 0.839,
+     "lisse": true,
+     "efface": [
+      312,
+      334,
+      445,
+      72
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#DD5D8E",
+     "lignes": 1,
+     "taille": 158.1,
+     "tailles": {
+      "en": 158.1,
+      "hu": 158.1,
+      "sr": 158.1,
+      "it": 158.1,
+      "ro": 158.1,
+      "pt-BR": 158.1,
+      "tr": 158.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      373,
+      960,
+      158
+     ],
+     "etire": 0.762,
+     "lisse": true,
+     "efface": [
+      59,
+      407,
+      963,
+      133
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "police": "italique",
+     "couleur": "#020201",
+     "lignes": 1,
+     "taille": 67.3,
+     "tailles": {
+      "en": 67.3,
+      "hu": 67.3,
+      "sr": 67.3,
+      "it": 67.3,
+      "ro": 67.3,
+      "pt-BR": 67.3,
+      "tr": 67.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      528,
+      880,
+      68
+     ],
+     "etire": 1.056,
+     "masque": "#020201",
+     "efface": [
+      202,
+      538,
+      684,
+      80
+     ]
+    }
+   ],
+   "en": {
+    "l1": "THE SECRET TO",
+    "l2": "A V-SHAPED BACK",
+    "l3": "that defines your waist"
+   },
+   "hu": {
+    "l1": "A TITOK:",
+    "l2": "V ALAKÚ HÁT",
+    "l3": "ami kiemeli a derekad"
+   },
+   "sr": {
+    "l1": "TAJNA ZA",
+    "l2": "LEĐA U OBLIKU V",
+    "l3": "koja ističu tvoj struk"
+   },
+   "it": {
+    "l1": "IL SEGRETO PER",
+    "l2": "UNA SCHIENA A V",
+    "l3": "che definisce il punto vita"
+   },
+   "ro": {
+    "l1": "SECRETUL PENTRU",
+    "l2": "UN SPATE ÎN V",
+    "l3": "care îți definește talia"
+   },
+   "pt-BR": {
+    "l1": "O SEGREDO PARA",
+    "l2": "COSTAS EM V",
+    "l3": "que definem a sua cintura"
+   },
+   "tr": {
+    "l1": "İŞTE SIRRI:",
+    "l2": "V ŞEKLİNDE SIRT",
+    "l3": "belini belirginleştiren"
+   }
+  },
+  {
+   "image": "images/siennes/7688807533926026527/2.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#000000",
+     "lignes": 1,
+     "taille": 120.3,
+     "tailles": {
+      "en": 120.3,
+      "hu": 120.3,
+      "sr": 117.5,
+      "it": 97.1,
+      "ro": 113.3,
+      "pt-BR": 108.3,
+      "tr": 120.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      80,
+      306,
+      920,
+      120
+     ],
+     "etire": 0.817,
+     "lisse": true,
+     "efface": [
+      135,
+      330,
+      814,
+      105
+     ]
+    },
+    {
+     "id": "m0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040101",
+     "lignes": 2,
+     "taille": 58.1,
+     "tailles": {
+      "en": 57.0,
+      "hu": 58.1,
+      "sr": 57.0,
+      "it": 58.1,
+      "ro": 58.1,
+      "pt-BR": 58.1,
+      "tr": 58.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.947,
+     "box": [
+      758,
+      628,
+      224,
+      115
+     ],
+     "etire": 0.741,
+     "lisse": true,
+     "efface": [
+      750,
+      619,
+      237,
+      114
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050102",
+     "lignes": 2,
+     "taille": 57.4,
+     "tailles": {
+      "en": 50.8,
+      "hu": 44.1,
+      "sr": 57.4,
+      "it": 56.4,
+      "ro": 57.4,
+      "pt-BR": 55.5,
+      "tr": 57.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.94,
+     "box": [
+      758,
+      986,
+      224,
+      113
+     ],
+     "etire": 0.752,
+     "lisse": true,
+     "efface": [
+      734,
+      976,
+      268,
+      113
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040101",
+     "lignes": 2,
+     "taille": 59.5,
+     "tailles": {
+      "en": 59.5,
+      "hu": 59.5,
+      "sr": 59.5,
+      "it": 59.5,
+      "ro": 59.5,
+      "pt-BR": 52.9,
+      "tr": 47.8
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.942,
+     "box": [
+      758,
+      1347,
+      224,
+      117
+     ],
+     "etire": 0.781,
+     "lisse": true,
+     "efface": [
+      764,
+      1338,
+      209,
+      116
+     ]
+    }
+   ],
+   "en": {
+    "titre": "KNOW YOUR BACK",
+    "m0": "LATISSIMUS\nDORSI",
+    "m1": "TRAPEZIUS &\nRHOMBOIDS",
+    "m2": "ERECTOR\nSPINAE"
+   },
+   "hu": {
+    "titre": "ISMERD A HÁTAD",
+    "m0": "SZÉLES\nHÁTIZOM",
+    "m1": "CSUKLYÁS ÉS\nRÓMBUSZIZOM",
+    "m2": "GERINC-\nFESZÍTŐK"
+   },
+   "sr": {
+    "titre": "UPOZNAJ SVOJA LEĐA",
+    "m0": "LATISSIMUS\nDORSI",
+    "m1": "TRAPEZ I\nROMBOIDI",
+    "m2": "PODIZAČI\nKIČME"
+   },
+   "it": {
+    "titre": "CONOSCI LA TUA SCHIENA",
+    "m0": "GRAN\nDORSALE",
+    "m1": "TRAPEZIO E\nROMBOIDI",
+    "m2": "ERETTORI\nSPINALI"
+   },
+   "ro": {
+    "titre": "CUNOAȘTE-ȚI SPATELE",
+    "m0": "MARELE\nDORSAL",
+    "m1": "TRAPEZ ȘI\nROMBOIZI",
+    "m2": "ERECTORII\nSPINALI"
+   },
+   "pt-BR": {
+    "titre": "CONHEÇA SUAS COSTAS",
+    "m0": "GRANDE\nDORSAL",
+    "m1": "TRAPÉZIO E\nROMBOIDES",
+    "m2": "ERETORES\nDA ESPINHA"
+   },
+   "tr": {
+    "titre": "SIRTINI TANI",
+    "m0": "KANAT\nKASI",
+    "m1": "TRAPEZ VE\nROMBOİD",
+    "m2": "OMURGA\nDİKLEŞTİRİCİ"
+   }
+  },
+  {
+   "image": "images/siennes/7688807533926026527/3.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#000000",
+     "lignes": 1,
+     "taille": 116.2,
+     "tailles": {
+      "en": 116.2,
+      "hu": 116.2,
+      "sr": 116.2,
+      "it": 116.2,
+      "ro": 116.2,
+      "pt-BR": 116.2,
+      "tr": 116.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      293,
+      940,
+      116
+     ],
+     "etire": 0.753,
+     "fond": "#FDF6EE",
+     "efface": [
+      173,
+      320,
+      730,
+      94
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#DE6290",
+     "lignes": 1,
+     "taille": 72.3,
+     "tailles": {
+      "en": 71.4,
+      "hu": 72.3,
+      "sr": 72.3,
+      "it": 72.3,
+      "ro": 72.3,
+      "pt-BR": 72.3,
+      "tr": 72.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      399,
+      940,
+      73
+     ],
+     "etire": 0.778,
+     "masque": "#DE6290",
+     "efface": [
+      61,
+      410,
+      959,
+      85
+     ]
+    },
+    {
+     "id": "bas",
+     "type": "texte",
+     "police": "italique",
+     "couleur": "#040300",
+     "lignes": 1,
+     "taille": 47.5,
+     "tailles": {
+      "en": 47.5,
+      "hu": 47.5,
+      "sr": 47.5,
+      "it": 44.9,
+      "ro": 47.5,
+      "pt-BR": 47.5,
+      "tr": 47.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      290,
+      1504,
+      500,
+      48
+     ],
+     "etire": 0.754,
+     "fond": "#FDF6EE",
+     "efface": [
+      355,
+      1510,
+      377,
+      58
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050403",
+     "lignes": 1,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      56,
+      918,
+      300,
+      37
+     ],
+     "etire": 0.858,
+     "fond": "#FDF6EE",
+     "efface": [
+      89,
+      923,
+      230,
+      37
+     ]
+    },
+    {
+     "id": "p0",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#040301",
+     "lignes": 1,
+     "taille": 33.7,
+     "tailles": {
+      "en": 33.7,
+      "hu": 33.7,
+      "sr": 33.7,
+      "it": 33.7,
+      "ro": 33.7,
+      "pt-BR": 33.7,
+      "tr": 33.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      56,
+      955,
+      300,
+      34
+     ],
+     "etire": 0.784,
+     "fond": "#FDF6EE",
+     "efface": [
+      134,
+      958,
+      138,
+      44
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 1,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      722,
+      918,
+      304,
+      37
+     ],
+     "etire": 0.831,
+     "fond": "#FDF6EE",
+     "efface": [
+      777,
+      923,
+      223,
+      37
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#050301",
+     "lignes": 1,
+     "taille": 32.7,
+     "tailles": {
+      "en": 32.7,
+      "hu": 32.7,
+      "sr": 32.7,
+      "it": 32.7,
+      "ro": 32.7,
+      "pt-BR": 32.5,
+      "tr": 32.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      722,
+      956,
+      304,
+      33
+     ],
+     "etire": 0.782,
+     "lisse": true,
+     "efface": [
+      751,
+      958,
+      270,
+      45
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 1,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 34.8,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 34.8,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      56,
+      1379,
+      272,
+      37
+     ],
+     "etire": 0.814,
+     "fond": "#FDF6EE",
+     "efface": [
+      55,
+      1384,
+      273,
+      37
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#040200",
+     "lignes": 1,
+     "taille": 33.7,
+     "tailles": {
+      "en": 33.7,
+      "hu": 33.7,
+      "sr": 33.7,
+      "it": 33.7,
+      "ro": 33.7,
+      "pt-BR": 33.7,
+      "tr": 33.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      56,
+      1417,
+      272,
+      34
+     ],
+     "etire": 0.811,
+     "lisse": true,
+     "efface": [
+      107,
+      1419,
+      174,
+      46
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 2,
+     "taille": 37.2,
+     "tailles": {
+      "en": 37.2,
+      "hu": 37.2,
+      "sr": 37.2,
+      "it": 37.2,
+      "ro": 36.7,
+      "pt-BR": 37.2,
+      "tr": 37.2
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.969,
+     "box": [
+      392,
+      1397,
+      296,
+      75
+     ],
+     "etire": 0.82,
+     "lisse": true,
+     "efface": [
+      431,
+      1388,
+      221,
+      80
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040301",
+     "lignes": 2,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.014,
+     "box": [
+      752,
+      1392,
+      274,
+      75
+     ],
+     "etire": 0.856,
+     "lisse": true,
+     "efface": [
+      751,
+      1383,
+      275,
+      80
+     ]
+    }
+   ],
+   "en": {
+    "titre": "LATISSIMUS DORSI",
+    "sous": "The muscle that gives you your V-shape",
+    "bas": "Progress over perfection.",
+    "e0": "LAT PULLDOWN",
+    "p0": "(wide grip)",
+    "e1": "LAT PULLDOWN",
+    "p1": "(close underhand grip)",
+    "e2": "SEATED CABLE ROW",
+    "p2": "(neutral grip)",
+    "e3": "CONVERGING\nMACHINE ROW",
+    "e4": "ASSISTED PULL-UP\nMACHINE"
+   },
+   "hu": {
+    "titre": "SZÉLES HÁTIZOM",
+    "sous": "Az izom, ami a V alakot adja",
+    "bas": "Fejlődés a tökéletesség helyett.",
+    "e0": "MELLHEZ HÚZÁS",
+    "p0": "(széles fogás)",
+    "e1": "MELLHEZ HÚZÁS",
+    "p1": "(szűk, supinált fogás)",
+    "e2": "ÜLŐ KÁBELES EVEZÉS",
+    "p2": "(semleges fogás)",
+    "e3": "KONVERGÁLÓ\nGÉPES EVEZÉS",
+    "e4": "GÉPPEL SEGÍTETT\nHÚZÓDZKODÁS"
+   },
+   "sr": {
+    "titre": "LATISSIMUS DORSI",
+    "sous": "Mišić koji ti daje oblik slova V",
+    "bas": "Napredak pre savršenstva.",
+    "e0": "LAT POVLAČENJE",
+    "p0": "(širok hvat)",
+    "e1": "LAT POVLAČENJE",
+    "p1": "(uzak hvat odozdo)",
+    "e2": "VESLANJE NA SAJLI",
+    "p2": "(neutralan hvat)",
+    "e3": "KONVERGENTNO\nVESLANJE",
+    "e4": "ZGIBOVI\nSA POMOĆI"
+   },
+   "it": {
+    "titre": "GRAN DORSALE",
+    "sous": "Il muscolo che ti dà la forma a V",
+    "bas": "Il progresso prima della perfezione.",
+    "e0": "LAT MACHINE",
+    "p0": "(presa larga)",
+    "e1": "LAT MACHINE",
+    "p1": "(presa stretta supina)",
+    "e2": "REMATORE AL CAVO",
+    "p2": "(presa neutra)",
+    "e3": "REMATORE\nCONVERGENTE",
+    "e4": "TRAZIONI\nASSISTITE"
+   },
+   "ro": {
+    "titre": "MARELE DORSAL",
+    "sous": "Mușchiul care îți dă forma de V",
+    "bas": "Progresul înaintea perfecțiunii.",
+    "e0": "HELCOMETRU",
+    "p0": "(priză largă)",
+    "e1": "HELCOMETRU",
+    "p1": "(priză îngustă, supinată)",
+    "e2": "RAMEZARE LA CABLU",
+    "p2": "(priză neutră)",
+    "e3": "RAMEZARE LA\nAPARAT CONVERGENT",
+    "e4": "TRACȚIUNI\nASISTATE"
+   },
+   "pt-BR": {
+    "titre": "GRANDE DORSAL",
+    "sous": "O músculo que te dá o formato em V",
+    "bas": "Progresso acima da perfeição.",
+    "e0": "PUXADA ALTA",
+    "p0": "(pegada aberta)",
+    "e1": "PUXADA ALTA",
+    "p1": "(pegada fechada supinada)",
+    "e2": "REMADA NO CABO",
+    "p2": "(pegada neutra)",
+    "e3": "REMADA\nCONVERGENTE",
+    "e4": "BARRA FIXA\nASSISTIDA"
+   },
+   "tr": {
+    "titre": "KANAT KASI",
+    "sous": "Sana V şeklini veren kas",
+    "bas": "Mükemmellik değil, ilerleme.",
+    "e0": "LAT PULLDOWN",
+    "p0": "(geniş tutuş)",
+    "e1": "LAT PULLDOWN",
+    "p1": "(dar, ters tutuş)",
+    "e2": "KABLO ROW",
+    "p2": "(nötr tutuş)",
+    "e3": "KONVERJAN\nMAKİNE ROW",
+    "e4": "DESTEKLİ\nBARFİKS"
+   }
+  },
+  {
+   "image": "images/siennes/7688807533926026527/6.jpg",
+   "zones": [
+    {
+     "id": "etiq",
+     "type": "texte",
+     "police": "montDemi",
+     "couleur": "#070504",
+     "lignes": 1,
+     "taille": 22.2,
+     "tailles": {
+      "en": 22.2,
+      "hu": 22.2,
+      "sr": 22.2,
+      "it": 22.2,
+      "ro": 22.2,
+      "pt-BR": 22.2,
+      "tr": 22.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      56,
+      337,
+      640,
+      23
+     ],
+     "espacement": 0.085,
+     "lisse": true,
+     "efface": [
+      91,
+      336,
+      567,
+      32
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#010101",
+     "lignes": 4,
+     "taille": 79.7,
+     "tailles": {
+      "en": 70.2,
+      "hu": 79.7,
+      "sr": 79.7,
+      "it": 67.1,
+      "ro": 69.5,
+      "pt-BR": 68.8,
+      "tr": 78.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.882,
+     "box": [
+      57,
+      420,
+      659,
+      292
+     ],
+     "etire": 0.7,
+     "lisse": true,
+     "efface": [
+      49,
+      410,
+      675,
+      286
+     ]
+    },
+    {
+     "id": "tem",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#070709",
+     "lignes": 4,
+     "taille": 31.5,
+     "tailles": {
+      "en": 31.5,
+      "hu": 29.3,
+      "sr": 31.5,
+      "it": 31.5,
+      "ro": 31.5,
+      "pt-BR": 31.5,
+      "tr": 31.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.208,
+     "box": [
+      63,
+      714,
+      649,
+      147
+     ],
+     "policeAccent": "serifEtroit",
+     "etire": 0.877,
+     "lisse": true,
+     "efface": [
+      55,
+      705,
+      644,
+      161
+     ],
+     "accent": "#070709"
+    },
+    {
+     "id": "telephone",
+     "type": "efface",
+     "fond": "#FDF8F2",
+     "box": [
+      734,
+      316,
+      280,
+      578
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      730,
+      324,
+      284,
+      556
+     ]
+    },
+    {
+     "id": "k0t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040303",
+     "lignes": 2,
+     "taille": 31.1,
+     "tailles": {
+      "en": 31.1,
+      "hu": 27.0,
+      "sr": 31.1,
+      "it": 31.1,
+      "ro": 31.1,
+      "pt-BR": 31.1,
+      "tr": 31.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.997,
+     "box": [
+      204,
+      947,
+      156,
+      64
+     ],
+     "etire": 0.841,
+     "lisse": true,
+     "efface": [
+      196,
+      938,
+      138,
+      70
+     ]
+    },
+    {
+     "id": "k0d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#1A1A1B",
+     "lignes": 2,
+     "taille": 21.8,
+     "tailles": {
+      "en": 21.8,
+      "hu": 21.8,
+      "sr": 21.8,
+      "it": 21.8,
+      "ro": 21.8,
+      "pt-BR": 21.8,
+      "tr": 21.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.142,
+     "box": [
+      107,
+      1029,
+      251,
+      49
+     ],
+     "etire": 0.917,
+     "lisse": true,
+     "efface": [
+      99,
+      1021,
+      224,
+      62
+     ]
+    },
+    {
+     "id": "k1t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050304",
+     "lignes": 2,
+     "taille": 31.1,
+     "tailles": {
+      "en": 31.1,
+      "hu": 31.1,
+      "sr": 31.1,
+      "it": 31.1,
+      "ro": 31.1,
+      "pt-BR": 31.1,
+      "tr": 31.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.997,
+     "box": [
+      535,
+      947,
+      161,
+      64
+     ],
+     "etire": 0.818,
+     "lisse": true,
+     "efface": [
+      527,
+      938,
+      162,
+      70
+     ]
+    },
+    {
+     "id": "k1d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#181718",
+     "lignes": 3,
+     "taille": 22.0,
+     "tailles": {
+      "en": 22.0,
+      "hu": 22.0,
+      "sr": 22.0,
+      "it": 22.0,
+      "ro": 22.0,
+      "pt-BR": 22.0,
+      "tr": 22.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.119,
+     "box": [
+      435,
+      1029,
+      259,
+      73
+     ],
+     "etire": 0.908,
+     "lisse": true,
+     "efface": [
+      427,
+      1020,
+      255,
+      87
+     ]
+    },
+    {
+     "id": "k2t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040303",
+     "lignes": 2,
+     "taille": 31.1,
+     "tailles": {
+      "en": 31.1,
+      "hu": 31.1,
+      "sr": 31.1,
+      "it": 26.2,
+      "ro": 27.6,
+      "pt-BR": 31.1,
+      "tr": 31.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.997,
+     "box": [
+      886,
+      947,
+      152,
+      64
+     ],
+     "etire": 0.761,
+     "lisse": true,
+     "efface": [
+      878,
+      938,
+      161,
+      70
+     ]
+    },
+    {
+     "id": "k2d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#171619",
+     "lignes": 2,
+     "taille": 22.5,
+     "tailles": {
+      "en": 22.5,
+      "hu": 22.5,
+      "sr": 22.5,
+      "it": 22.5,
+      "ro": 22.5,
+      "pt-BR": 22.5,
+      "tr": 22.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.145,
+     "box": [
+      784,
+      1029,
+      252,
+      50
+     ],
+     "etire": 0.898,
+     "lisse": true,
+     "efface": [
+      776,
+      1020,
+      229,
+      64
+     ]
+    },
+    {
+     "id": "k3t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#070506",
+     "lignes": 2,
+     "taille": 31.1,
+     "tailles": {
+      "en": 31.1,
+      "hu": 31.1,
+      "sr": 31.1,
+      "it": 31.1,
+      "ro": 31.1,
+      "pt-BR": 31.1,
+      "tr": 31.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.997,
+     "box": [
+      204,
+      1163,
+      156,
+      64
+     ],
+     "etire": 0.808,
+     "lisse": true,
+     "efface": [
+      196,
+      1154,
+      133,
+      70
+     ]
+    },
+    {
+     "id": "k3d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#191719",
+     "lignes": 3,
+     "taille": 22.0,
+     "tailles": {
+      "en": 22.0,
+      "hu": 22.0,
+      "sr": 22.0,
+      "it": 22.0,
+      "ro": 22.0,
+      "pt-BR": 22.0,
+      "tr": 22.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.138,
+     "box": [
+      107,
+      1248,
+      251,
+      74
+     ],
+     "etire": 0.916,
+     "lisse": true,
+     "efface": [
+      99,
+      1239,
+      213,
+      83
+     ]
+    },
+    {
+     "id": "k4t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050404",
+     "lignes": 2,
+     "taille": 31.5,
+     "tailles": {
+      "en": 31.5,
+      "hu": 31.5,
+      "sr": 31.5,
+      "it": 31.5,
+      "ro": 31.5,
+      "pt-BR": 31.5,
+      "tr": 31.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.974,
+     "box": [
+      536,
+      1163,
+      160,
+      64
+     ],
+     "etire": 0.803,
+     "lisse": true,
+     "efface": [
+      528,
+      1154,
+      125,
+      70
+     ]
+    },
+    {
+     "id": "k4d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#181618",
+     "lignes": 2,
+     "taille": 22.7,
+     "tailles": {
+      "en": 22.7,
+      "hu": 22.7,
+      "sr": 22.7,
+      "it": 22.7,
+      "ro": 22.7,
+      "pt-BR": 22.7,
+      "tr": 22.7
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.148,
+     "box": [
+      435,
+      1247,
+      259,
+      51
+     ],
+     "etire": 0.901,
+     "lisse": true,
+     "efface": [
+      427,
+      1239,
+      236,
+      59
+     ]
+    },
+    {
+     "id": "k5t",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050404",
+     "lignes": 2,
+     "taille": 31.8,
+     "tailles": {
+      "en": 31.8,
+      "hu": 31.8,
+      "sr": 31.8,
+      "it": 31.8,
+      "ro": 31.8,
+      "pt-BR": 31.8,
+      "tr": 31.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.039,
+     "box": [
+      879,
+      1160,
+      159,
+      66
+     ],
+     "etire": 0.763,
+     "lisse": true,
+     "efface": [
+      871,
+      1152,
+      172,
+      72
+     ]
+    },
+    {
+     "id": "k5d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#1A1A1A",
+     "lignes": 3,
+     "taille": 22.0,
+     "tailles": {
+      "en": 22.0,
+      "hu": 22.0,
+      "sr": 22.0,
+      "it": 22.0,
+      "ro": 22.0,
+      "pt-BR": 22.0,
+      "tr": 22.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.197,
+     "box": [
+      785,
+      1248,
+      251,
+      76
+     ],
+     "etire": 0.94,
+     "lisse": true,
+     "efface": [
+      777,
+      1239,
+      211,
+      91
+     ]
+    },
+    {
+     "id": "plus",
+     "type": "efface",
+     "fond": "#FEF6F2",
+     "box": [
+      44,
+      1346,
+      992,
+      112
+     ]
+    },
+    {
+     "id": "phrase",
+     "type": "texte",
+     "police": "italique",
+     "couleur": "#1A1414",
+     "lignes": 1,
+     "taille": 34,
+     "align": "centre",
+     "vertical": "centre",
+     "box": [
+      70,
+      1372,
+      940,
+      60
+     ],
+     "masque": "#1A1414",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "tailles": {
+      "en": 34,
+      "hu": 34,
+      "sr": 34,
+      "it": 34,
+      "ro": 34,
+      "pt-BR": 34,
+      "tr": 34
+     }
+    },
+    {
+     "id": "bandeau",
+     "type": "efface",
+     "fond": "#FDD2E6",
+     "box": [
+      40,
+      1482,
+      1004,
+      110
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#0B0007",
+     "lignes": 1,
+     "taille": 34.2,
+     "tailles": {
+      "en": 34.2,
+      "hu": 34.2,
+      "sr": 34.2,
+      "it": 34.2,
+      "ro": 34.2,
+      "pt-BR": 34.2,
+      "tr": 34.2
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      1489,
+      880,
+      35
+     ],
+     "etire": 0.757,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#0B0007"
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#D84684",
+     "lignes": 1,
+     "taille": 51.4,
+     "tailles": {
+      "en": 51.4,
+      "hu": 51.4,
+      "sr": 51.4,
+      "it": 51.4,
+      "ro": 51.4,
+      "pt-BR": 51.4,
+      "tr": 51.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      1520,
+      880,
+      52
+     ],
+     "etire": 0.71,
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "masque": "#D84684"
+    }
+   ],
+   "en": {
+    "etiq": "AND NOW THAT YOU KNOW YOUR BACK...",
+    "titre": "TRAINING THE RIGHT MUSCLE\nMEANS NOTHING IF YOU\nDON'T EAT ENOUGH\nTO BUILD IT",
+    "tem": "That’s why I use the *CALYRA* app. I take a photo\nof my plate and see calories, protein and macros,\nso I know I ate enough to grow, without\ncounting everything in my head.",
+    "k0t": "PHOTO OF\nMY PLATE",
+    "k0d": "Calories estimated\nfrom one photo.",
+    "k1t": "PROTEIN\nEVERY DAY",
+    "k1d": "So I know if I ate\nenough to build muscle.",
+    "k2t": "MACROS AT\nA GLANCE",
+    "k2d": "Protein, carbs and\nfat for every meal.",
+    "k3t": "ALL MY\nMEALS",
+    "k3d": "My whole day\nin one place.",
+    "k4t": "DAILY\nCALORIES",
+    "k4d": "My total, meal\nby meal.",
+    "k5t": "MEAL\nHISTORY",
+    "k5d": "What I ate,\nday by day.",
+    "phrase": "One photo, and my meal is logged. No counting in my head.",
+    "b1": "TRAIN YOUR BACK.",
+    "b2": "EAT TO BUILD IT.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "etiq": "ÉS MOST, HOGY ISMERED A HÁTAD...",
+    "titre": "A JÓ IZMOT EDZENI\nSEMMIT SEM ÉR, HA\nNEM ESZEL ELEGET\nAHHOZ, HOGY NŐJÖN",
+    "tem": "Ezért használom a *CALYRA* alkalmazást. Lefotózom\na tányérom, és látom a kalóriát, a fehérjét és a makrókat,\nígy tudom, hogy eleget ettem a fejlődéshez,\nanélkül, hogy fejben számolnék.",
+    "k0t": "FOTÓ A\nTÁNYÉROMRÓL",
+    "k0d": "Kalória egyetlen\nfotóból becsülve.",
+    "k1t": "FEHÉRJE\nMINDEN NAP",
+    "k1d": "Tudom, ettem-e eleget\naz izomépítéshez.",
+    "k2t": "MAKRÓK EGY\nPILLANTÁSRA",
+    "k2d": "Fehérje, szénhidrát és\nzsír minden étkezésnél.",
+    "k3t": "MINDEN\nÉTKEZÉSEM",
+    "k3d": "Az egész napom\negy helyen.",
+    "k4t": "NAPI\nKALÓRIA",
+    "k4d": "A napi összeg,\nétkezésenként.",
+    "k5t": "ÉTKEZÉSI\nELŐZMÉNYEK",
+    "k5d": "Mit ettem,\nnapról napra.",
+    "phrase": "Egy fotó, és az étkezés rögzítve. Nincs fejben számolás.",
+    "b1": "EDZD A HÁTAD.",
+    "b2": "EGYÉL, HOGY NŐJÖN.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "etiq": "A SADA KADA ZNAŠ SVOJA LEĐA...",
+    "titre": "TRENIRATI PRAVI MIŠIĆ\nNE ZNAČI NIŠTA AKO\nNE JEDEŠ DOVOLJNO\nDA GA IZGRADIŠ",
+    "tem": "Zato koristim aplikaciju *CALYRA*. Slikam tanjir\ni vidim kalorije, proteine i makroe, pa znam\nda sam pojela dovoljno za napredak, a da\nne računam sve u glavi.",
+    "k0t": "SLIKA\nTANJIRA",
+    "k0d": "Kalorije procenjene\nsa jedne slike.",
+    "k1t": "PROTEINI\nSVAKI DAN",
+    "k1d": "Znam da li sam pojela\ndovoljno za mišiće.",
+    "k2t": "MAKROI NA\nPRVI POGLED",
+    "k2d": "Proteini, ugljeni hidrati\ni masti za svaki obrok.",
+    "k3t": "SVI MOJI\nOBROCI",
+    "k3d": "Ceo moj dan\nna jednom mestu.",
+    "k4t": "DNEVNE\nKALORIJE",
+    "k4d": "Moj zbir,\nobrok po obrok.",
+    "k5t": "ISTORIJA\nOBROKA",
+    "k5d": "Šta sam jela,\ndan po dan.",
+    "phrase": "Jedna slika i obrok je zapisan. Bez računanja u glavi.",
+    "b1": "TRENIRAJ LEĐA.",
+    "b2": "JEDI DA GA IZGRADIŠ.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "etiq": "E ORA CHE CONOSCI LA TUA SCHIENA...",
+    "titre": "ALLENARE IL MUSCOLO GIUSTO\nNON SERVE A NULLA SE\nNON MANGI ABBASTANZA\nPER COSTRUIRLO",
+    "tem": "Per questo uso l’app *CALYRA*. Fotografo\nil piatto e vedo calorie, proteine e macro, così so\nse ho mangiato abbastanza per crescere, senza\ncontare tutto a mente.",
+    "k0t": "FOTO DEL\nPIATTO",
+    "k0d": "Calorie stimate\nda una foto.",
+    "k1t": "PROTEINE\nOGNI GIORNO",
+    "k1d": "So se ho mangiato\nabbastanza per i muscoli.",
+    "k2t": "MACRO A\nCOLPO D’OCCHIO",
+    "k2d": "Proteine, carboidrati e\ngrassi di ogni pasto.",
+    "k3t": "TUTTI I\nMIEI PASTI",
+    "k3d": "Tutta la giornata\nin un posto.",
+    "k4t": "CALORIE\nDEL GIORNO",
+    "k4d": "Il totale,\npasto dopo pasto.",
+    "k5t": "STORICO\nDEI PASTI",
+    "k5d": "Cosa ho mangiato,\ngiorno per giorno.",
+    "phrase": "Una foto e il pasto è registrato. Niente conti a mente.",
+    "b1": "ALLENA LA SCHIENA.",
+    "b2": "MANGIA PER COSTRUIRLA.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "etiq": "ACUM CĂ ÎȚI CUNOȘTI SPATELE...",
+    "titre": "SĂ ANTRENEZI MUȘCHIUL BUN\nNU ÎNSEAMNĂ NIMIC DACĂ\nNU MĂNÂNCI DESTUL\nCA SĂ-L CONSTRUIEȘTI",
+    "tem": "De aceea folosesc aplicația *CALYRA*. Fac o poză\nfarfuriei și văd caloriile, proteinele și macro-urile,\nașa că știu că am mâncat destul ca să cresc,\nfără să număr totul în minte.",
+    "k0t": "POZA\nFARFURIEI",
+    "k0d": "Calorii estimate\ndintr-o poză.",
+    "k1t": "PROTEINE\nÎN FIECARE ZI",
+    "k1d": "Știu dacă am mâncat\ndestul pentru mușchi.",
+    "k2t": "MACRO DINTR-O\nPRIVIRE",
+    "k2d": "Proteine, carbohidrați și\ngrăsimi la fiecare masă.",
+    "k3t": "TOATE\nMESELE MELE",
+    "k3d": "Toată ziua mea\nîntr-un loc.",
+    "k4t": "CALORIILE\nZILEI",
+    "k4d": "Totalul meu,\nmasă cu masă.",
+    "k5t": "ISTORICUL\nMESELOR",
+    "k5d": "Ce am mâncat,\nzi de zi.",
+    "phrase": "O poză și masa e notată. Fără calcule în minte.",
+    "b1": "ANTRENEAZĂ-ȚI SPATELE.",
+    "b2": "MĂNÂNCĂ SĂ-L CONSTRUIEȘTI.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "etiq": "E AGORA QUE VOCÊ CONHECE SUAS COSTAS...",
+    "titre": "TREINAR O MÚSCULO CERTO\nNÃO ADIANTA NADA SE\nVOCÊ NÃO COME O SUFICIENTE\nPARA CONSTRUÍ-LO",
+    "tem": "Por isso eu uso o app *CALYRA*. Tiro uma foto\ndo prato e vejo calorias, proteína e macros, então sei\nque comi o suficiente para crescer, sem\nficar contando tudo de cabeça.",
+    "k0t": "FOTO DO\nPRATO",
+    "k0d": "Calorias estimadas\npor uma foto.",
+    "k1t": "PROTEÍNA\nTODO DIA",
+    "k1d": "Sei se comi o suficiente\npara ganhar músculo.",
+    "k2t": "MACROS NUM\nOLHAR",
+    "k2d": "Proteína, carboidrato e\ngordura de cada refeição.",
+    "k3t": "TODAS AS\nREFEIÇÕES",
+    "k3d": "O dia todo\nnum lugar só.",
+    "k4t": "CALORIAS\nDO DIA",
+    "k4d": "Meu total,\nrefeição a refeição.",
+    "k5t": "HISTÓRICO\nDE REFEIÇÕES",
+    "k5d": "O que comi,\ndia a dia.",
+    "phrase": "Uma foto e a refeição está registrada. Sem contas de cabeça.",
+    "b1": "TREINE AS COSTAS.",
+    "b2": "COMA PARA CONSTRUÍ-LAS.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "etiq": "ARTIK SIRTINI TANIDIĞINA GÖRE...",
+    "titre": "DOĞRU KASI ÇALIŞTIRMAK\nHİÇBİR ŞEY İFADE ETMEZ,\nONU İNŞA EDECEK KADAR\nYEMİYORSAN",
+    "tem": "Bu yüzden *CALYRA* uygulamasını kullanıyorum.\nTabağımın fotoğrafını çekip kaloriyi, proteini ve\nmakroları görüyorum; her şeyi kafamda saymadan\nbüyümek için yeterince yedim mi, biliyorum.",
+    "k0t": "TABAK\nFOTOĞRAFI",
+    "k0d": "Tek fotoğraftan\nkalori tahmini.",
+    "k1t": "HER GÜN\nPROTEİN",
+    "k1d": "Kas için yeterince\nyedim mi, biliyorum.",
+    "k2t": "BİR BAKIŞTA\nMAKROLAR",
+    "k2d": "Her öğünün protein,\nkarbonhidrat ve yağı.",
+    "k3t": "TÜM\nÖĞÜNLERİM",
+    "k3d": "Bütün günüm\ntek bir yerde.",
+    "k4t": "GÜNLÜK\nKALORİ",
+    "k4d": "Öğün öğün\ngünlük toplamım.",
+    "k5t": "ÖĞÜN\nGEÇMİŞİ",
+    "k5d": "Gün gün\nne yediğim.",
+    "phrase": "Bir fotoğraf ve öğünüm kaydedildi. Kafamda hesap yok.",
+    "b1": "SIRTINI ÇALIŞTIR.",
+    "b2": "ONU BÜYÜTECEK KADAR YE.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7688807533926026527/4.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#000000",
+     "lignes": 1,
+     "taille": 109.5,
+     "tailles": {
+      "en": 109.5,
+      "hu": 105.2,
+      "sr": 109.5,
+      "it": 109.5,
+      "ro": 109.5,
+      "pt-BR": 109.5,
+      "tr": 109.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      302,
+      940,
+      109
+     ],
+     "etire": 0.7,
+     "lisse": true,
+     "efface": [
+      91,
+      325,
+      896,
+      93
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#DF5C8A",
+     "lignes": 1,
+     "taille": 68.3,
+     "tailles": {
+      "en": 67.1,
+      "hu": 68.3,
+      "sr": 68.3,
+      "it": 66.2,
+      "ro": 64.8,
+      "pt-BR": 66.9,
+      "tr": 68.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      406,
+      940,
+      69
+     ],
+     "etire": 0.888,
+     "masque": "#DF5C8A",
+     "efface": [
+      62,
+      415,
+      964,
+      81
+     ]
+    },
+    {
+     "id": "bas",
+     "type": "texte",
+     "police": "italique",
+     "couleur": "#050302",
+     "lignes": 1,
+     "taille": 49.5,
+     "tailles": {
+      "en": 49.5,
+      "hu": 49.5,
+      "sr": 49.5,
+      "it": 49.5,
+      "ro": 49.5,
+      "pt-BR": 49.5,
+      "tr": 49.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      290,
+      1497,
+      500,
+      50
+     ],
+     "etire": 0.717,
+     "lisse": true,
+     "efface": [
+      343,
+      1503,
+      403,
+      63
+     ]
+    },
+    {
+     "id": "e0_e1",
+     "type": "efface",
+     "box": [
+      93,
+      937,
+      281,
+      47
+     ],
+     "masque": "#030302"
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040403",
+     "lignes": 2,
+     "taille": 43.2,
+     "tailles": {
+      "en": 43.2,
+      "hu": 35.7,
+      "sr": 35.5,
+      "it": 38.0,
+      "ro": 43.2,
+      "pt-BR": 34.4,
+      "tr": 43.2
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.831,
+     "box": [
+      56,
+      911,
+      304,
+      81
+     ],
+     "etire": 1.06,
+     "masque": "#040403",
+     "efface": [
+      114,
+      907,
+      260,
+      41
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 2,
+     "taille": 38.8,
+     "tailles": {
+      "en": 38.8,
+      "hu": 38.8,
+      "sr": 38.8,
+      "it": 38.8,
+      "ro": 38.8,
+      "pt-BR": 38.8,
+      "tr": 38.8
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.954,
+     "box": [
+      722,
+      916,
+      304,
+      77
+     ],
+     "etire": 0.834,
+     "lisse": true,
+     "efface": [
+      778,
+      908,
+      204,
+      81
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050403",
+     "lignes": 2,
+     "taille": 37.5,
+     "tailles": {
+      "en": 37.5,
+      "hu": 37.5,
+      "sr": 37.5,
+      "it": 37.5,
+      "ro": 36.6,
+      "pt-BR": 37.5,
+      "tr": 37.5
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.916,
+     "box": [
+      56,
+      1393,
+      278,
+      74
+     ],
+     "etire": 0.814,
+     "lisse": true,
+     "efface": [
+      73,
+      1383,
+      257,
+      84
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040402",
+     "lignes": 2,
+     "taille": 37.4,
+     "tailles": {
+      "en": 37.4,
+      "hu": 37.4,
+      "sr": 36.2,
+      "it": 37.4,
+      "ro": 37.4,
+      "pt-BR": 37.4,
+      "tr": 37.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.962,
+     "box": [
+      392,
+      1392,
+      296,
+      75
+     ],
+     "etire": 0.839,
+     "lisse": true,
+     "efface": [
+      456,
+      1384,
+      170,
+      79
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 1,
+     "taille": 40.5,
+     "tailles": {
+      "en": 40.5,
+      "hu": 40.5,
+      "sr": 40.5,
+      "it": 40.5,
+      "ro": 40.5,
+      "pt-BR": 40.5,
+      "tr": 31.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      742,
+      1400,
+      284,
+      41
+     ],
+     "etire": 0.818,
+     "lisse": true,
+     "efface": [
+      744,
+      1404,
+      282,
+      46
+     ]
+    }
+   ],
+   "en": {
+    "titre": "TRAPEZIUS & RHOMBOIDS",
+    "sous": "Thickness and posture for your back",
+    "bas": "Firm posture, strong back.",
+    "e0": "BENT-OVER\nBARBELL ROW",
+    "e1": "DUMBBELL\nREVERSE FLY",
+    "e2": "CABLE FACE PULL\n(WITH ROPE)",
+    "e3": "DUMBBELL\nSHRUGS",
+    "e4": "PRONE “Y” RAISES"
+   },
+   "hu": {
+    "titre": "CSUKLYÁS ÉS RÓMBUSZIZOM",
+    "sous": "Vastagság és tartás a hátadnak",
+    "bas": "Feszes tartás, erős hát.",
+    "e0": "DÖNTÖTT TÖRZSŰ\nRÚDEVEZÉS",
+    "e1": "DÖNTÖTT\nTÁRÓZÁS",
+    "e2": "KÁBELES FACE PULL\n(KÖTÉLLEL)",
+    "e3": "VÁLLVONOGATÁS\nKÉZISÚLYZÓVAL",
+    "e4": "HASON „Y” EMELÉS"
+   },
+   "sr": {
+    "titre": "TRAPEZ I ROMBOIDI",
+    "sous": "Debljina i držanje za tvoja leđa",
+    "bas": "Čvrsto držanje, jaka leđa.",
+    "e0": "VESLANJE ŠIPKOM\nU PREGIBU",
+    "e1": "OBRNUTO\nRAZVLAČENJE",
+    "e2": "FACE PULL NA SAJLI\n(SA KONOPCEM)",
+    "e3": "SLEGANJE RAMENIMA\nSA BUČICAMA",
+    "e4": "„Y” PODIZANJE"
+   },
+   "it": {
+    "titre": "TRAPEZIO E ROMBOIDI",
+    "sous": "Spessore e postura per la tua schiena",
+    "bas": "Postura salda, schiena forte.",
+    "e0": "REMATORE\nCON BILANCIERE",
+    "e1": "ALZATE\nPOSTERIORI",
+    "e2": "FACE PULL AL CAVO\n(CON CORDA)",
+    "e3": "SCROLLATE\nCON MANUBRI",
+    "e4": "ALZATE A “Y”"
+   },
+   "ro": {
+    "titre": "TRAPEZ ȘI ROMBOIZI",
+    "sous": "Grosime și postură pentru spatele tău",
+    "bas": "Postură fermă, spate puternic.",
+    "e0": "RAMEZARE\nCU HALTERA",
+    "e1": "FLUTURĂRI\nINVERSE",
+    "e2": "FACE PULL LA CABLU\n(CU FRÂNGHIE)",
+    "e3": "RIDICĂRI DIN UMERI\nCU GANTERE",
+    "e4": "RIDICĂRI ÎN „Y”"
+   },
+   "pt-BR": {
+    "titre": "TRAPÉZIO E ROMBOIDES",
+    "sous": "Espessura e postura para suas costas",
+    "bas": "Postura firme, costas fortes.",
+    "e0": "REMADA CURVADA\nCOM BARRA",
+    "e1": "CRUCIFIXO\nINVERSO",
+    "e2": "FACE PULL NO CABO\n(COM CORDA)",
+    "e3": "ENCOLHIMENTO\nCOM HALTERES",
+    "e4": "ELEVAÇÃO EM “Y”"
+   },
+   "tr": {
+    "titre": "TRAPEZ VE ROMBOİD",
+    "sous": "Sırtın için kalınlık ve duruş",
+    "bas": "Dik duruş, güçlü sırt.",
+    "e0": "EĞİLEREK\nBARBELL ROW",
+    "e1": "DAMBIL\nREVERSE FLY",
+    "e2": "KABLO FACE PULL\n(HALATLA)",
+    "e3": "DAMBIL\nSHRUG",
+    "e4": "YÜZÜSTÜ “Y” KALDIRMA"
+   }
+  },
+  {
+   "image": "images/siennes/7688807533926026527/5.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#000000",
+     "lignes": 1,
+     "taille": 117.6,
+     "tailles": {
+      "en": 117.6,
+      "hu": 117.6,
+      "sr": 117.6,
+      "it": 117.6,
+      "ro": 117.6,
+      "pt-BR": 114.9,
+      "tr": 114.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      293,
+      940,
+      117
+     ],
+     "etire": 0.8,
+     "fond": "#FDF7F1",
+     "efface": [
+      180,
+      320,
+      718,
+      97
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#DF5287",
+     "lignes": 1,
+     "taille": 70.0,
+     "tailles": {
+      "en": 69.0,
+      "hu": 70.0,
+      "sr": 70.0,
+      "it": 66.2,
+      "ro": 70.0,
+      "pt-BR": 68.3,
+      "tr": 70.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      404,
+      940,
+      70
+     ],
+     "etire": 0.759,
+     "masque": "#DF5287",
+     "efface": [
+      61,
+      414,
+      961,
+      82
+     ]
+    },
+    {
+     "id": "bas",
+     "type": "texte",
+     "police": "italique",
+     "couleur": "#040201",
+     "lignes": 1,
+     "taille": 51.5,
+     "tailles": {
+      "en": 51.5,
+      "hu": 51.5,
+      "sr": 51.5,
+      "it": 51.5,
+      "ro": 45.3,
+      "pt-BR": 48.9,
+      "tr": 49.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      290,
+      1495,
+      500,
+      52
+     ],
+     "etire": 0.7,
+     "masque": "#040201",
+     "efface": [
+      330,
+      1501,
+      428,
+      64
+     ]
+    },
+    {
+     "id": "e0",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040402",
+     "lignes": 2,
+     "taille": 37.2,
+     "tailles": {
+      "en": 37.2,
+      "hu": 37.2,
+      "sr": 37.2,
+      "it": 37.2,
+      "ro": 37.2,
+      "pt-BR": 37.2,
+      "tr": 37.2
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.996,
+     "box": [
+      56,
+      896,
+      298,
+      76
+     ],
+     "etire": 0.806,
+     "lisse": true,
+     "efface": [
+      73,
+      887,
+      258,
+      81
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 2,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.068,
+     "box": [
+      726,
+      895,
+      300,
+      77
+     ],
+     "etire": 0.799,
+     "lisse": true,
+     "efface": [
+      773,
+      887,
+      218,
+      81
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#050302",
+     "lignes": 2,
+     "taille": 36.3,
+     "tailles": {
+      "en": 36.3,
+      "hu": 36.3,
+      "sr": 36.3,
+      "it": 36.3,
+      "ro": 36.3,
+      "pt-BR": 36.3,
+      "tr": 36.3
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.002,
+     "box": [
+      56,
+      1387,
+      278,
+      74
+     ],
+     "etire": 0.82,
+     "lisse": true,
+     "efface": [
+      68,
+      1378,
+      261,
+      79
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040302",
+     "lignes": 2,
+     "taille": 36.5,
+     "tailles": {
+      "en": 36.5,
+      "hu": 36.5,
+      "sr": 36.5,
+      "it": 36.5,
+      "ro": 36.5,
+      "pt-BR": 36.5,
+      "tr": 36.5
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.987,
+     "box": [
+      386,
+      1388,
+      312,
+      74
+     ],
+     "etire": 0.814,
+     "lisse": true,
+     "efface": [
+      462,
+      1379,
+      158,
+      79
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "serifEtroit",
+     "couleur": "#040301",
+     "lignes": 2,
+     "taille": 37.2,
+     "tailles": {
+      "en": 37.2,
+      "hu": 37.2,
+      "sr": 37.2,
+      "it": 37.2,
+      "ro": 37.2,
+      "pt-BR": 37.2,
+      "tr": 37.2
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.995,
+     "box": [
+      750,
+      1388,
+      284,
+      76
+     ],
+     "etire": 0.783,
+     "lisse": true,
+     "efface": [
+      774,
+      1380,
+      241,
+      80
+     ]
+    }
+   ],
+   "en": {
+    "titre": "ERECTOR SPINAE",
+    "sous": "Your natural corset, the key to your waist",
+    "bas": "Strong inside, defined outside.",
+    "e0": "ROMAN CHAIR\nHYPEREXTENSION",
+    "e1": "MACHINE BACK\nEXTENSION",
+    "e2": "CABLE ROMANIAN\nDEADLIFT",
+    "e3": "SUPERMAN\nON MAT",
+    "e4": "LOW CABLE\nGOOD MORNINGS"
+   },
+   "hu": {
+    "titre": "GERINCFESZÍTŐK",
+    "sous": "A természetes fűződ, a derekad kulcsa",
+    "bas": "Belül erős, kívül formás.",
+    "e0": "HÁTEMELÉS\nRÓMAI PADON",
+    "e1": "GÉPES\nHÁTNYÚJTÁS",
+    "e2": "KÁBELES ROMÁN\nFELHÚZÁS",
+    "e3": "SUPERMAN\nSZŐNYEGEN",
+    "e4": "ALSÓ CSIGÁS\nGOOD MORNING"
+   },
+   "sr": {
+    "titre": "PODIZAČI KIČME",
+    "sous": "Tvoj prirodni korset, ključ struka",
+    "bas": "Jaka iznutra, oblikovana spolja.",
+    "e0": "HIPEREKSTENZIJA\nNA KLUPI",
+    "e1": "EKSTENZIJA LEĐA\nNA MAŠINI",
+    "e2": "RUMUNSKO MRTVO\nDIZANJE NA SAJLI",
+    "e3": "SUPERMEN\nNA PROSTIRCI",
+    "e4": "GOOD MORNING\nNA DONJOJ SAJLI"
+   },
+   "it": {
+    "titre": "ERETTORI SPINALI",
+    "sous": "Il tuo corsetto naturale, la chiave della vita",
+    "bas": "Forte dentro, definita fuori.",
+    "e0": "IPERESTENSIONI\nPANCA ROMANA",
+    "e1": "ESTENSIONE\nLOMBARE",
+    "e2": "STACCO RUMENO\nAL CAVO",
+    "e3": "SUPERMAN\nSUL TAPPETINO",
+    "e4": "GOOD MORNING\nAL CAVO BASSO"
+   },
+   "ro": {
+    "titre": "ERECTORII SPINALI",
+    "sous": "Corsetul tău natural, cheia taliei",
+    "bas": "Puternică înăuntru, definită în afară.",
+    "e0": "HIPEREXTENSII\nBANCA ROMANĂ",
+    "e1": "EXTENSII SPATE\nLA APARAT",
+    "e2": "ÎNDREPTĂRI\nLA CABLU",
+    "e3": "SUPERMAN\nPE SALTEA",
+    "e4": "GOOD MORNING\nLA CABLU JOS"
+   },
+   "pt-BR": {
+    "titre": "ERETORES DA ESPINHA",
+    "sous": "Seu espartilho natural, a chave da cintura",
+    "bas": "Forte por dentro, definida por fora.",
+    "e0": "HIPEREXTENSÃO\nBANCO ROMANO",
+    "e1": "EXTENSÃO LOMBAR\nNA MÁQUINA",
+    "e2": "TERRA ROMENO\nNO CABO",
+    "e3": "SUPER-HOMEM\nNO COLCHONETE",
+    "e4": "BOM DIA\nNO CABO BAIXO"
+   },
+   "tr": {
+    "titre": "OMURGA DİKLEŞTİRİCİ",
+    "sous": "Doğal korsen, belinin anahtarı",
+    "bas": "İçeriden güçlü, dışarıdan belirgin.",
+    "e0": "ROMAN CHAIR\nHİPEREKSTANSİYON",
+    "e1": "MAKİNEDE SIRT\nEKSTANSİYONU",
+    "e2": "KABLO ROMANIAN\nDEADLIFT",
+    "e3": "MATTA\nSUPERMAN",
+    "e4": "ALT KABLO\nGOOD MORNING"
+   }
+  }
+ ]
+}

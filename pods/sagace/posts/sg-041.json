@@ -28,7 +28,9 @@
   "bg": "Умения 10/10, които те превръщат в гений",
   "et": "Oskused 10/10, mis teevad sinust geeniuse",
   "lt": "Įgūdžiai 10/10, kurie paverčia tave genijumi",
-  "nl": "Skills 10/10 die je veranderen in een genie"
+  "nl": "Skills 10/10 die je veranderen in een genie",
+  "da": "10/10 færdigheder, der gør dig til et geni",
+  "sv": "10/10 färdigheter som gör dig till ett geni"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te transforment en génie #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -52,7 +54,9 @@
   "bg": "Умения 10/10, които те превръщат в гений #учисвтикток #саморазвитие #умения",
   "et": "Oskused 10/10, mis teevad sinust geeniuse #õpitiktokis #eneseareng #oskused",
   "lt": "Įgūdžiai 10/10, kurie paverčia tave genijumi #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "Skills 10/10 die je veranderen in een genie #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "Skills 10/10 die je veranderen in een genie #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10/10 færdigheder, der gør dig til et geni undefined",
+  "sv": "10/10 färdigheter som gör dig till ett geni undefined"
  },
  "musique": {
   "titre": "original sound - T07",
@@ -591,6 +595,54 @@
       "cap": 182
      }
     ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "DER GØR DIG",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "TIL ET",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GENI",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "SOM GÖR DIG",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "TILL ETT",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GENI",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
    }
   },
   {
@@ -1034,6 +1086,46 @@
      "duree": "5:18",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbfLTKz5-U2Cr6xDp12Q1RUMTXLqjZjcAhaRrKnrbEtGk=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "da": {
+    "titre": [
+     "TÆL",
+     [
+      {
+       "t": "BINÆRT",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8ebaRlpiBdA",
+     "titre": "Det binære talsystem - en introduktion",
+     "chaine": "Peter Valberg",
+     "vues": "4,2 t. visninger",
+     "date": "5 år siden",
+     "duree": "13:45",
+     "avatar": "https://yt3.ggpht.com/f4H4KCfnZDjb5_z5nKI7HBlP9HoLYZw-45udQ0G0VKSg65si287Ii1LICms3gTqPWPwxK79BYkk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "RÄKNA",
+     [
+      {
+       "t": "BINÄRT",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lQYXb-OjS_M",
+     "titre": "Binära talsystemet - enkel förklaring",
+     "chaine": "Tomas Jansson",
+     "vues": "109 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l1-haeN7Ajjrp69K63PnyOMP7GI6okXw8DKEF-8s6MGb5Y=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1476,6 +1568,46 @@
      "date": "3 jaar geleden",
      "duree": "8:57",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "da": {
+    "titre": [
+     "AFLÆS",
+     [
+      {
+       "t": "KROPSSPROG",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jGK21pmcqxA",
+     "titre": "3 gode simple råd om dit kropssprog",
+     "chaine": "Jesper Bergstrøm",
+     "vues": "1,5 t. visninger",
+     "date": "7 år siden",
+     "duree": "1:42",
+     "avatar": "https://yt3.ggpht.com/L4MpMWu8f7AgD1lnwmvwGWGzZcRgK7LgalSe3naK41svYvPKHxoc4gqu30W8oUI_gxBZAMqE0g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄS AV",
+     [
+      {
+       "t": "KROPPSSPRÅK",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "a8fuKStdUqk",
+     "titre": "Så blir du trovärdig med rätt röst och kroppsspråk | Nyhetsmorgon | TV4 & TV4 Play",
+     "chaine": "Nyhetsmorgon",
+     "vues": "30 tn visningar",
+     "date": "för 5 år sedan",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ni_Acw6H2FrRv6PAmcrAD5XVA98kc2rBIY4YgMvZ0cuw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1943,6 +2075,48 @@
     "sous": [
      "5 min per dag"
     ]
+   },
+   "da": {
+    "titre": [
+     "BLIV ET",
+     [
+      {
+       "t": "GÅENDE LEKSIKON",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lektioner skrevet",
+      "af rigtige lærere."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BLI ETT",
+     [
+      {
+       "t": "VANDRANDE UPPSLAGSVERK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
    }
   },
   {
@@ -2385,6 +2559,46 @@
      "date": "5 jaar geleden",
      "duree": "25:47",
      "avatar": "https://yt3.ggpht.com/dwFoWEuZDWiSTN5-fe33qMgQsL8KXZQVSUfiAKZdYniWMVwNQSGPuEkECtftt-07xf9H5u9VGg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "da": {
+    "titre": [
+     "MESTR",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#1f7a45"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OlazuuC3t0E",
+     "titre": "Excel kursus #1 | Introduktion til Excel",
+     "chaine": "UpgradeIT",
+     "vues": "11 t. visninger",
+     "date": "7 år siden",
+     "duree": "11:00",
+     "avatar": "https://yt3.ggpht.com/Cv5GnZivaQD5GviFLarMcYLYC34IELnlUSy32iQMTzvmqKbyiPZR8MDhflKNPctScghQC3vY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "BEMÄSTRA",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#1f7a45"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EgAG4XORHBk",
+     "titre": "Excel - Grunderna",
+     "chaine": "Fredrik Johansson",
+     "vues": "135 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "18:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n17W7l3eMCDmYfDxnXT3wVYdXXGj6LGOyUe1h189Pq-g=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -2829,6 +3043,46 @@
      "duree": "3:44",
      "avatar": "https://yt3.ggpht.com/exS1RXbGeOD36TFlBTvVHVJ6itHjASvWWYaeERNNtJehEbKPI3E0VxzjmBorgYHyIGtBIYinPhg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "da": {
+    "titre": [
+     "FORSTÅ",
+     [
+      {
+       "t": "DET PERIODISKE SYSTEM",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_R9Nt7U6tMY",
+     "titre": "Det periodiske system | Kemi C - 3",
+     "chaine": "Gymnasiekemi",
+     "vues": "61 t. visninger",
+     "date": "10 år siden",
+     "duree": "14:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nieWoAjz8aNhisnpqR0jDCfnSH4z0zg3-sH4RKRGxmfQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTÅ",
+     [
+      {
+       "t": "PERIODISKA SYSTEMET",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2fl4NIw9zts",
+     "titre": "Fatta periodiska systemet",
+     "chaine": "Orka plugga",
+     "vues": "58 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "3:01",
+     "avatar": "https://yt3.ggpht.com/eFeJvCPtTbru08tvAYBziM02blJMxcSn5mjfaNDo-I-iR1B3_xFdm9FOhelCi2-z2g0W4Gq98A=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -3271,6 +3525,46 @@
      "date": "5 jaar geleden",
      "duree": "13:07",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBkSVajihhrDLRD69DEpY5ACmHguI2EVNIBLhyFl17vuY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "da": {
+    "titre": [
+     "LØS",
+     [
+      {
+       "t": "FORHOLDSREGNING",
+       "couleur": "#e07b28"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NdwxFd2GcDk",
+     "titre": "Procent forholdet mellem to tal",
+     "chaine": "Thomas Lyngklip",
+     "vues": "1 t. visninger",
+     "date": "8 år siden",
+     "duree": "2:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lY_NuSJ7gbz3rykQQCofXT4I55FTJTIeF5lKUUYiNXdOY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÖS",
+     [
+      {
+       "t": "PROPORTIONER",
+       "couleur": "#e07b28"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FcbznzUr0JI",
+     "titre": "G 3.1 Proportionalitet",
+     "chaine": "MatematikXYZ",
+     "vues": "55 tn visningar",
+     "date": "för 5 år sedan",
+     "duree": "10:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mP1AHYA7pmr96clLmRzM2L3Mx1nCmM5CbO9O5EwHOxNVE=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

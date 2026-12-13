@@ -16,7 +16,13 @@
     "de": "so bist du nicht mehr schüchtern (laut wissenschaft)",
     "ro": "cum să nu mai fii timid (după știință)",
     "hu": "hogyan ne légy többé félénk (a tudomány szerint)",
-    "es-419": "cómo dejar de ser tímido (según la ciencia)"
+    "es-419": "cómo dejar de ser tímido (según la ciencia)",
+    "en": "how to stop being shy (according to science)",
+    "cs": "jak přestat být stydlivý (podle vědy)",
+    "pl": "jak przestać być nieśmiałym (według nauki)",
+    "sr": "kako da prestaneš da budeš stidljiv (prema nauci)",
+    "el": "πώς να σταματήσεις να είσαι ντροπαλος (σύμφωνα με την επιστήμη)",
+    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)"
   },
   "legendes": {
     "es": "#timido #timidez #confianza #conversacion #habitos",
@@ -26,7 +32,13 @@
     "de": "#schuechtern #schuechternheit #selbstvertrauen #gespraech #gewohnheiten",
     "ro": "#timid #timiditate #incredere #conversatie #obiceiuri",
     "hu": "#felenk #felenkseg #onbizalom #beszelgetes #szokasok",
-    "es-419": "#timido #timidez #confianza #conversacion #habitos"
+    "es-419": "#timido #timidez #confianza #conversacion #habitos",
+    "en": "#shy #shyness #confidence #conversation #habits",
+    "cs": "#stydlivost #nesmelost #sebevedomi #rozhovor #navyky",
+    "pl": "#niesmialosc #pewnoscsiebie #rozmowa #nawyki #odwaga",
+    "sr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
+    "el": "#ντροπαλότητα #αυτοπεποίθηση #συζήτηση #συνήθειες #θάρρος",
+    "tr": "#utangaclik #cekingenlik #ozguven #sohbet #aliskanlik"
   },
   "musique": {
     "titre": "sonido original",
@@ -95,6 +107,36 @@
         "haut": "cómo dejar de ser",
         "mot": "TÍMIDO",
         "note": "(según la ciencia)"
+      },
+      "en": {
+        "haut": "how to stop being",
+        "mot": "SHY",
+        "note": "(according to science)"
+      },
+      "cs": {
+        "haut": "jak přestat být",
+        "mot": "STYDLIVÝ",
+        "note": "(podle vědy)"
+      },
+      "pl": {
+        "haut": "jak przestać być",
+        "mot": "NIEŚMIAŁYM",
+        "note": "(według nauki)"
+      },
+      "sr": {
+        "haut": "kako da prestaneš da budeš",
+        "mot": "STIDLJIV",
+        "note": "(prema nauci)"
+      },
+      "el": {
+        "haut": "πώς να σταματήσεις να είσαι",
+        "mot": "ΝΤΡΟΠΑΛΟΣ",
+        "note": "(σύμφωνα με την επιστήμη)"
+      },
+      "tr": {
+        "haut": "utangaçlığı nasıl",
+        "mot": "YENERSİN",
+        "note": "(bilime göre)"
       }
     },
     {
@@ -171,6 +213,54 @@
           "en cornell, unas personas tuvieron que hacer un cumplido a un desconocido. **subestimaron mucho** lo bien que le iba a sentar al otro.",
           "y el otro se sintió **mucho menos incómodo** de lo que esperaban."
         ]
+      },
+      "en": {
+        "titre": "say something kind.",
+        "paragraphes": [
+          "you keep the compliment to yourself because you think it'll **sound weird**.",
+          "at cornell, people had to give a compliment to a stranger. they **greatly underestimated** how good it would feel to the other person.",
+          "and the other person felt **much less awkward** than they expected."
+        ]
+      },
+      "cs": {
+        "titre": "řekni něco hezkého.",
+        "paragraphes": [
+          "kompliment si necháš pro sebe, protože si myslíš, že **bude znít divně**.",
+          "na cornellu měli lidé říct kompliment cizímu člověku. **hodně podcenili**, jak moc to druhému udělá dobře.",
+          "a druhý se cítil **mnohem méně trapně**, než čekali."
+        ]
+      },
+      "pl": {
+        "titre": "powiedz coś miłego.",
+        "paragraphes": [
+          "zatrzymujesz komplement dla siebie, bo myślisz, że **zabrzmi dziwnie**.",
+          "na cornell ludzie mieli powiedzieć komplement nieznajomemu. **bardzo nie docenili**, jak dobrze to zrobi drugiej osobie.",
+          "a druga osoba czuła się **dużo mniej niezręcznie**, niż się spodziewali."
+        ]
+      },
+      "sr": {
+        "titre": "reci nešto lepo.",
+        "paragraphes": [
+          "komplement zadržavaš za sebe jer misliš da će **zvučati čudno**.",
+          "na kornelu su ljudi morali da daju komplement nepoznatom. **jako su potcenili** koliko će to prijati drugome.",
+          "a drugome je bilo **mnogo manje nezgodno** nego što su očekivali."
+        ]
+      },
+      "el": {
+        "titre": "πες κάτι ευγενικό.",
+        "paragraphes": [
+          "κρατάς το κομπλιμέντο για τον εαυτό σου γιατί νομίζεις ότι **θα ακουστεί περίεργο**.",
+          "στο κόρνελ, άνθρωποι έπρεπε να πουν ένα κομπλιμέντο σε έναν άγνωστο. **υποτίμησαν πολύ** πόσο καλά θα ένιωθε ο άλλος.",
+          "και ο άλλος ένιωσε **πολύ λιγότερο αμήχανα** απ' ό,τι περίμεναν."
+        ]
+      },
+      "tr": {
+        "titre": "hoş bir şey söyle.",
+        "paragraphes": [
+          "iltifatı kendine saklıyorsun çünkü **garip geleceğini** düşünüyorsun.",
+          "cornell'de insanlar tanımadıkları birine iltifat etmek zorundaydı. karşıdakinin buna **ne kadar sevineceğini çok hafife aldılar**.",
+          "ve karşıdaki, beklediklerinden **çok daha az rahatsız** hissetti."
+        ]
       }
     },
     {
@@ -246,6 +336,54 @@
           "los más felices tenían **menos charla de relleno** y **más conversaciones de verdad**.",
           "no hace falta hablar del tiempo: **pregunta algo que te importe**."
         ]
+      },
+      "en": {
+        "titre": "less empty chat",
+        "paragraphes": [
+          "in arizona, researchers recorded snippets of volunteers' everyday lives.",
+          "the happiest ones had **less small talk** and **more real conversations**.",
+          "you don't need to talk about the weather: **ask something you care about**."
+        ]
+      },
+      "cs": {
+        "titre": "míň prázdných keců",
+        "paragraphes": [
+          "v arizoně vědci nahrávali úryvky z každodenního života dobrovolníků.",
+          "ti nejšťastnější měli **míň plků** a **víc opravdových rozhovorů**.",
+          "nemusíš mluvit o počasí: **zeptej se na něco, co tě zajímá**."
+        ]
+      },
+      "pl": {
+        "titre": "mniej pustej gadki",
+        "paragraphes": [
+          "w arizonie badacze nagrywali fragmenty codziennego życia ochotników.",
+          "najszczęśliwsi mieli **mniej luźnych pogaduszek** i **więcej prawdziwych rozmów**.",
+          "nie musisz mówić o pogodzie: **zapytaj o coś, na czym ci zależy**."
+        ]
+      },
+      "sr": {
+        "titre": "manje prazne priče",
+        "paragraphes": [
+          "u arizoni su istraživači snimali delove svakodnevnog života volontera.",
+          "oni najsrećniji imali su **manje ćaskanja** i **više pravih razgovora**.",
+          "ne moraš da pričaš o vremenu: **pitaj nešto do čega ti je stalo**."
+        ]
+      },
+      "el": {
+        "titre": "λιγότερη κενή κουβέντα",
+        "paragraphes": [
+          "στην αριζόνα, ερευνητές ηχογράφησαν στιγμές από την καθημερινότητα εθελοντών.",
+          "οι πιο ευτυχισμένοι είχαν **λιγότερη επιφανειακή κουβέντα** και **περισσότερες αληθινές συζητήσεις**.",
+          "δεν χρειάζεται να μιλάς για τον καιρό: **ρώτα κάτι που σε νοιάζει**."
+        ]
+      },
+      "tr": {
+        "titre": "boş sohbet az",
+        "paragraphes": [
+          "arizona'da araştırmacılar gönüllülerin günlük hayatından kesitler kaydetti.",
+          "en mutlu olanlarda **daha az havadan sudan sohbet**, **daha çok gerçek konuşma** vardı.",
+          "hava durumundan konuşmana gerek yok: **önemsediğin bir şey sor**."
+        ]
       }
     },
     {
@@ -317,6 +455,54 @@
           "la timidez crece cuando **no tienes nada que contar**.",
           "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
           "y ya tengo **algo de qué hablar** antes de salir de casa."
+        ]
+      },
+      "en": {
+        "titre": "start the day differently",
+        "paragraphes": [
+          "shyness grows when **you have nothing to tell**.",
+          "i swapped the first scroll of the day for **a short lesson in the Sophia app**: 10 minutes and a quiz at the end.",
+          "and i already have **something to talk about** before leaving home."
+        ]
+      },
+      "cs": {
+        "titre": "začni den jinak",
+        "paragraphes": [
+          "stydlivost roste, když **nemáš co vyprávět**.",
+          "první scrollování dne jsem vyměnil za **krátkou lekci v aplikaci Sophia**: 10 minut a na konci kvíz.",
+          "a už mám **o čem mluvit**, než vyjdu z domu."
+        ]
+      },
+      "pl": {
+        "titre": "zacznij dzień inaczej",
+        "paragraphes": [
+          "nieśmiałość rośnie, gdy **nie masz nic do opowiedzenia**.",
+          "pierwszy scroll dnia zamieniłem na **krótką lekcję w aplikacji Sophia**: 10 minut i quiz na końcu.",
+          "i mam już **o czym rozmawiać**, zanim wyjdę z domu."
+        ]
+      },
+      "sr": {
+        "titre": "počni dan drugačije",
+        "paragraphes": [
+          "stidljivost raste kad **nemaš šta da ispričaš**.",
+          "ja sam prvo skrolovanje dana zamenio **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz na kraju.",
+          "i već imam **o čemu da pričam** pre nego što izađem iz kuće."
+        ]
+      },
+      "el": {
+        "titre": "ξεκίνα τη μέρα αλλιώς",
+        "paragraphes": [
+          "η ντροπαλότητα μεγαλώνει όταν **δεν έχεις τίποτα να πεις**.",
+          "εγώ άλλαξα το πρώτο scroll της ημέρας με **ένα σύντομο μάθημα στην εφαρμογή Sophia**: 10 λεπτά και ένα κουίζ στο τέλος.",
+          "και έχω ήδη **κάτι να πω** πριν βγω από το σπίτι."
+        ]
+      },
+      "tr": {
+        "titre": "güne farklı başla",
+        "paragraphes": [
+          "utangaçlık, **anlatacak bir şeyin olmadığında** büyür.",
+          "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: 10 dakika ve sonunda bir test.",
+          "evden çıkmadan **konuşacak bir şeyim** oluyor."
         ]
       }
     },
@@ -393,6 +579,54 @@
           "en purdue, unos desconocidos se cruzaron con otros: unos los miraban **como si no existieran**, otros **a los ojos y con una sonrisa**.",
           "una simple mirada hacía sentir a la gente **más conectada**.",
           "no hace falta una charla: **mira y sonríe** a quien te cruzas."
+        ]
+      },
+      "en": {
+        "titre": "look and smile.",
+        "paragraphes": [
+          "at purdue, strangers walked past others: some looked at them **as if they didn't exist**, others **in the eye with a smile**.",
+          "a simple look made people feel **more connected**.",
+          "you don't need a chat: **look and smile** at whoever you pass."
+        ]
+      },
+      "cs": {
+        "titre": "podívej se a usměj se.",
+        "paragraphes": [
+          "na purdue se cizí lidé míjeli: jedni se na ně dívali **jako by neexistovali**, druzí **do očí a s úsměvem**.",
+          "obyčejný pohled způsobil, že se lidé cítili **víc spojení**.",
+          "nepotřebuješ rozhovor: **podívej se a usměj se** na toho, koho potkáš."
+        ]
+      },
+      "pl": {
+        "titre": "spójrz, uśmiechnij się.",
+        "paragraphes": [
+          "na purdue nieznajomi mijali innych: jedni patrzyli na nich **jakby nie istnieli**, inni **w oczy i z uśmiechem**.",
+          "zwykłe spojrzenie sprawiało, że ludzie czuli się **bardziej połączeni**.",
+          "nie potrzebujesz rozmowy: **spójrz i uśmiechnij się** do tego, kogo mijasz."
+        ]
+      },
+      "sr": {
+        "titre": "gledaj, osmehni se.",
+        "paragraphes": [
+          "na perdu su se nepoznati mimoilazili sa drugima: jedni su ih gledali **kao da ne postoje**, drugi **u oči i uz osmeh**.",
+          "običan pogled činio je da se ljudi osećaju **povezanije**.",
+          "ne treba ti razgovor: **pogledaj i osmehni se** onome koga sretneš."
+        ]
+      },
+      "el": {
+        "titre": "κοίτα και χαμογέλα.",
+        "paragraphes": [
+          "στο πέρντιου, άγνωστοι διασταυρώνονταν με άλλους: κάποιοι τους κοίταζαν **σαν να μην υπήρχαν**, άλλοι **στα μάτια και με χαμόγελο**.",
+          "ένα απλό βλέμμα έκανε τους ανθρώπους να νιώθουν **πιο συνδεδεμένοι**.",
+          "δεν χρειάζεται κουβέντα: **κοίτα και χαμογέλα** σε όποιον διασταυρώνεσαι."
+        ]
+      },
+      "tr": {
+        "titre": "bak ve gülümse.",
+        "paragraphes": [
+          "purdue'da yabancılar başkalarıyla karşılaştı: bazıları onlara **yokmuş gibi**, bazıları **gözlerinin içine bakıp gülümseyerek** baktı.",
+          "basit bir bakış insanları **daha bağlı** hissettirdi.",
+          "sohbete gerek yok: karşılaştığın kişiye **bak ve gülümse**."
         ]
       }
     },
@@ -473,6 +707,60 @@
           "di algo amable, **pregunta de verdad** y mira a los ojos.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **haz hoy un cumplido**."
+        ]
+      },
+      "en": {
+        "titre": "shyness can be trained.",
+        "paragraphes": [
+          "it doesn't go away by waiting: **it goes away with small things**.",
+          "say something kind, **ask for real** and look people in the eye.",
+          "which one will you try first? comment the number.",
+          "save it and **give a compliment today**."
+        ]
+      },
+      "cs": {
+        "titre": "stydlivost se dá trénovat.",
+        "paragraphes": [
+          "nezmizí čekáním: **zmizí v malých věcech**.",
+          "řekni něco hezkého, **ptej se doopravdy** a dívej se do očí.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **udělej dnes kompliment**."
+        ]
+      },
+      "pl": {
+        "titre": "nieśmiałość się trenuje.",
+        "paragraphes": [
+          "nie znika od czekania: **znika w małych rzeczach**.",
+          "powiedz coś miłego, **pytaj naprawdę** i patrz w oczy.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **powiedz dziś komplement**."
+        ]
+      },
+      "sr": {
+        "titre": "stidljivost se trenira.",
+        "paragraphes": [
+          "ne nestaje čekanjem: **nestaje u sitnicama**.",
+          "reci nešto lepo, **pitaj iskreno** i gledaj u oči.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **uputi danas jedan komplement**."
+        ]
+      },
+      "el": {
+        "titre": "η ντροπή εξασκείται.",
+        "paragraphes": [
+          "δεν φεύγει περιμένοντας: **φεύγει στα μικρά πράγματα**.",
+          "πες κάτι ευγενικό, **ρώτα αληθινά** και κοίτα στα μάτια.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **κάνε σήμερα ένα κομπλιμέντο**."
+        ]
+      },
+      "tr": {
+        "titre": "utangaçlık eğitilir.",
+        "paragraphes": [
+          "beklemekle geçmez: **küçük şeylerde geçer**.",
+          "hoş bir şey söyle, **gerçekten sor** ve gözlerin içine bak.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün bir iltifat et**."
         ]
       }
     }

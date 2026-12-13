@@ -9,7 +9,7 @@ import { TEXTES_MELLOW } from "./mellow_bot.ts";
 
 export type CleSituation =
   | "contenu_langue" | "contenu_texte_integre" | "contenu_police" | "contenu_texte_faux" | "contenu_hors_sujet" | "son_indisponible" | "petite_liberte"
-  | "commentaires" | "frais_ruul" | "ruul_deux_comptes" | "pas_freelance" | "test_app" | "bon_avis" | "nom_compte" | "rien_prevu"
+  | "commentaires" | "frais_ruul" | "ruul_deux_comptes" | "pas_freelance" | "test_app" | "bon_avis" | "nom_compte" | "handle_pris" | "rien_prevu"
   | "assistant_boucle" | "reactiver_2e_compte" | "contenu_filigrane" | "contenu_rtl"
   | "frais_mellow" | "mellow_deux_comptes" | "pas_freelance_mellow"
   | "haute_qualite" | "impots_statut" | "suppression_compte";
@@ -45,6 +45,8 @@ export const TEXTES_SITUATIONS = {
   test_app: "Thanks, but we only pay for posts.",
   bon_avis: "If you end properly, yes.",
   nom_compte: "Keep the assigned name, it's a themed account.",
+  /** 12/12 (audit) : TikTok refuse le @ donné (pris ou invalide) : la recrue en crée un proche et le donne sur son dashboard (ChangerHandle). */
+  handle_pris: "If TikTok won't accept the exact @ you were given (already taken or not allowed), add a few digits, create the account, then enter the @ you created on your dashboard, in the step \"Create your TikTok account\" (field \"The @ you created\", then Save). We'll find your account from there.",
   annule: "Your account has been cancelled.",
   verification: "We're checking the situation.",
   assistant_boucle: "Thanks for telling us. The team is fixing the Help assistant; you'll get a message here once it's done.",
@@ -91,6 +93,8 @@ const FRAIS_MELLOW = /(fees?|commission|charges?|kezelési|költség|komisyon|co
 const PAS_FREELANCE =/\b(not|no|never\s+been)\s+(a\s+)?freelancer|i'?m\s+not\s+(a\s+)?freelance|i\s+am\s+not\s+(a\s+)?freelance|not\s+a\s+requirement|nem\s+vagyok\s+szabadúszó|no\s+soy\s+(un[ao]?\s+)?freelance|serbest\s+çalışan\s+değilim|non\s+sono\s+(un[ao]?\s+)?freelance|nie\s+jestem\s+freelancer/i;
 const TEST_APP = /\b(test(ed|ing)?|tried|trying)\s+(out\s+)?(the\s+)?(sophia\s+|micabo\s+|unswipe\s+)?app\b|app\s+test(ing)?\b|additional\s+work[^.?!]{0,40}test/i;
 const BON_AVIS = /\b(good|positive|nice|5[\s-]?star)\s+(review|feedback|rating)|\b(review|feedback|rating)\b[^.?!]{0,60}\b(if\s+i\s+(end|stop|quit|leave)|negative|first\s+week)/i;
+// 12/12 (audit) : « je ne peux pas changer le nom » quand TikTok refuse le @ donné n'est pas une demande de changer de persona.
+const HANDLE_PRIS = /\b(user\s?name|handle)\b[^.?!]{0,60}\b(taken|not\s+(accepted|available|allowed|valid)|isn'?t\s+(accepted|available|allowed)|already\s+(used|exists|in\s+use)|can'?t|cannot|could\s?n'?t|unable)\b|\b(can'?t|cannot|could\s?n'?t|unable\s+to)\s+(change|use|get|create|set)\b[^.?!]{0,40}\b(user\s?name|handle|@|dash?\s?board|tik\s?tok)|@[a-z0-9_.]{3,}[^?!]{0,120}@[a-z0-9_.]{3,}|\bname\s+(i\s+was\s+given|given)\b[^.?!]{0,30}\bnot\s+accepted/i;
 const NOM_COMPTE = /\b(change|rename|modify)\b[^.?!]{0,40}\b(name|gender|persona)\b|\b(feminine|female|masculine|male|girl'?s|boy'?s|woman'?s|man'?s)\s+(name|account|persona)\b/i;
 const RIEN_PREVU = /nothing\s+(is\s+)?(planned|scheduled|to\s+post)|no\s+(posts?|tasks?|slideshows?)\s+(planned|scheduled|today|for\s+today|to\s+post|yet)|(haven'?t|have\s+not|didn'?t)\s+(been\s+)?(assigned|received|got|get)\s+(any\s+)?(tasks?|posts?|slideshows?)|where\s+(are\s+)?(my|today'?s)\s+posts|nothing\s+to\s+post|no\s+postings?\s+available|(first|1st)\s+day[^.?!]{0,80}\b(nothing|no\s+posts?|empty)/i;
 
@@ -179,6 +183,7 @@ export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork
   if (IMPOTS.test(t) && !NUMERO_FISCAL.test(t)) return { cle: "impots_statut", texte: TEXTES_SITUATIONS.impots_statut, categorie: "paie", fermer: true };
   if (BON_AVIS.test(t)) return { cle: "bon_avis", texte: TEXTES_SITUATIONS.bon_avis, categorie: "upwork", fermer: true };
   if (TEST_APP.test(t)) return { cle: "test_app", texte: TEXTES_SITUATIONS.test_app, categorie: "paie", fermer: true };
+  if (HANDLE_PRIS.test(t)) return { cle: "handle_pris", texte: TEXTES_SITUATIONS.handle_pris, categorie: "tiktok", fermer: false };
   if (NOM_COMPTE.test(t)) return { cle: "nom_compte", texte: TEXTES_SITUATIONS.nom_compte, categorie: "tiktok", fermer: true };
   void o;
   return null;

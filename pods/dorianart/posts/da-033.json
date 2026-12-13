@@ -1,0 +1,1098 @@
+{
+ "id": "da-033",
+ "type_bleo": "declinaison",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (ancient edition)",
+  "es-419": "Iceberg de hobbies autistas (edición antigua)",
+  "tr": "Otistik hobiler buzdağı (antik özel)",
+  "hu": "Autista hobbik jéghegye (ókori kiadás)",
+  "ro": "Icebergul hobby-urilor autiste (ediția antică)",
+  "cs": "Ledovec autistických koníčků (antická edice)",
+  "sr": "Santa leda autističnih hobija (antičko izdanje)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (αρχαία έκδοση)",
+  "it": "Iceberg degli hobby autistici (edizione antica)",
+  "de": "Eisberg der autistischen Hobbys (Antike-Edition)",
+  "lv": "Aisbergs: autistu hobiji (senatnes izdevums)",
+  "pt-BR": "Iceberg de hobbies autistas (edição antiga)",
+  "sk": "Ľadovec autistických koníčkov (antická edícia)",
+  "hr": "Santa leda autističnih hobija (antičko izdanje)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/bouteille-verre.png": {
+   "musee": "The Met",
+   "id": "245220",
+   "titre": "Glass bottle",
+   "artiste": "",
+   "date": "4th century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/245220"
+  },
+  "images/objets/gourde-verre.png": {
+   "musee": "The Met",
+   "id": "239663",
+   "titre": "Glass flask",
+   "artiste": "",
+   "date": "3rd–4th century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/239663"
+  },
+  "images/objets/scarabee-2.png": {
+   "musee": "The Met",
+   "id": "546338",
+   "titre": "Scarab",
+   "artiste": "",
+   "date": "ca. 1981–1640 B.C.",
+   "url": "https://www.metmuseum.org/art/collection/search/546338"
+  },
+  "images/objets/taureau-bronze.png": {
+   "musee": "The Met",
+   "id": "256661",
+   "titre": "Bronze statuette of bull",
+   "artiste": "",
+   "date": "1st–2nd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/256661"
+  },
+  "images/objets/casque-grec-2.png": {
+   "musee": "The Met",
+   "id": "248010",
+   "titre": "Bronze helmet",
+   "artiste": "",
+   "date": "early 6th century BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/248010"
+  },
+  "images/objets/oiseau-bronze.png": {
+   "musee": "The Met",
+   "id": "253491",
+   "titre": "Bronze bird",
+   "artiste": "",
+   "date": "ca. 750–700 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/253491"
+  },
+  "images/objets/boucle-or.png": {
+   "musee": "The Met",
+   "id": "469062",
+   "titre": "Gold Earring",
+   "artiste": "",
+   "date": "400–500",
+   "url": "https://www.metmuseum.org/art/collection/search/469062"
+  },
+  "images/objets/pot-verre.png": {
+   "musee": "The Met",
+   "id": "255800",
+   "titre": "Glass jar",
+   "artiste": "",
+   "date": "3rd–4th century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/255800"
+  },
+  "images/objets/boucle-or-2.png": {
+   "musee": "The Met",
+   "id": "248121",
+   "titre": "Gold earring",
+   "artiste": "",
+   "date": "mid-4th century BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/248121"
+  },
+  "images/objets/miroir-bronze.png": {
+   "musee": "The Met",
+   "id": "244284",
+   "titre": "Bronze mirror",
+   "artiste": "",
+   "date": "ca. 100 BCE–100 CE",
+   "url": "https://www.metmuseum.org/art/collection/search/244284"
+  },
+  "images/objets/gobelet-verre.png": {
+   "musee": "The Met",
+   "id": "239855",
+   "titre": "Glass beaker",
+   "artiste": "",
+   "date": "2nd–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/239855"
+  }
+ },
+ "notes": "Déclinaison G2 de da-020 « Iceberg of Autistic special interests (part 2) » (famille gagnante) : même promesse, accroche reformulée « (ancient edition) », 11 objets antiques du Met jamais montrés chez nous (verres romains, scarabée, taureau et coq de bronze, casque grec, torque et pendentif d'or, miroir). Artura au 3e étage : « one artura painting a day », cta B. Sans IA, 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*ancient edition"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edición antigua"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*antik özel"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*ókori kiadás"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*ediția antică"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*antická edice"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*antičko izdanje"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*αρχαία έκδοση"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*edizione antica"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Antike-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*senatnes izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edição antiga"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*antická edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*antičko izdanje"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "glass bottles",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "glass flasks",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "scarabs",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "bronze bulls",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "ancient helmets",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "bronze roosters",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "gold torcs",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "glass jars",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "one artura painting a day",
+       "image": "artura"
+      },
+      {
+       "t": "gold pendants",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "bronze mirrors",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "glass beakers",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "botellas de vidrio",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "frascos de vidrio",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "escarabajos",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "toros de bronce",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "cascos antiguos",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "gallos de bronce",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "torques de oro",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "tarros de vidrio",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "un cuadro de artura al día",
+       "image": "artura"
+      },
+      {
+       "t": "colgantes de oro",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "espejos de bronce",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "vasos de vidrio",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "cam şişeler",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "cam mataralar",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "skarabeler",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "bronz boğalar",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "antik miğferler",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "bronz horozlar",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "altın halkalar",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "cam kavanozlar",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "günlük tablo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "altın kolyeler",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "bronz aynalar",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "cam bardaklar",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "üvegpalackok",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "üvegflaskák",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "szkarabeuszok",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "bronz bikák",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "ókori sisakok",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "bronzkakasok",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "aranytorquesek",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "üvegbödönök",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "napi festmény (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "arany medálok",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "bronztükrök",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "üvegpoharak",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "sticle de sticlă",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "baloane de sticlă",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "scarabei",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "tauri de bronz",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "coifuri antice",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "cocoși de bronz",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "torquesuri de aur",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "borcane de sticlă",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "un tablou pe zi pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "pandantive de aur",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "oglinzi de bronz",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "pahare de sticlă",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "skleněné lahve",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "skleněné křivule",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "skarabeové",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "bronzoví býci",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "antické helmy",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "bronzoví kohouti",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "zlaté torky",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "skleněné nádoby",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden obraz denně (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zlaté přívěsky",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "bronzová zrcadla",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "skleněné poháry",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "staklene boce",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "staklene tikvice",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "skarabeji",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "brončani bikovi",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "antički šlemovi",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "brončani pijetlovi",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "zlatni torkovi",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "staklene tegle",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zlatni privjesci",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "brončana ogledala",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "staklene čaše",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "γυάλινα μπουκάλια",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "γυάλινες φιάλες",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "σκαραβαίοι",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "χάλκινοι ταύροι",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "αρχαία κράνη",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "χάλκινοι κόκορες",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "χρυσοί στρεπτοί",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "γυάλινα βάζα",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "πίνακας τη μέρα (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "χρυσά μενταγιόν",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "χάλκινοι καθρέφτες",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "γυάλινα ποτήρια",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "bottiglie di vetro",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "ampolle di vetro",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "scarabei",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "tori di bronzo",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "elmi antichi",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "galli di bronzo",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "torque d'oro",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "vasi di vetro",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "quadro del giorno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "ciondoli d'oro",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "specchi di bronzo",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "bicchieri di vetro",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Glasflaschen",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "Glaskolben",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "Skarabäen",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "Bronzestiere",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "antike Helme",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "Bronzehähne",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "Goldtorques",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "Glasgefäße",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "ein Bild am Tag (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Goldanhänger",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "Bronzespiegel",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "Glasbecher",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "stikla pudeles",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "stikla kolbas",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "skarabeji",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "bronzas buļļi",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "senās ķiveres",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "bronzas gaiļi",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "zelta torki",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "stikla burkas",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "glezna dienā (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zelta kulonu",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "bronzas spoguļi",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "stikla glāzes",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "garrafas de vidro",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "frascos de vidro",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "escaravelhos",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "touros de bronze",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "elmos antigos",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "galos de bronze",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "torques de ouro",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "potes de vidro",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "pintura do dia (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pingentes de ouro",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "espelhos de bronze",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "copos de vidro",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "sklenené fľaše",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "sklenené banky",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "skarabeovia",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "bronzoví býci",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "antické prilby",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "bronzové kohúty",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "zlaté torky",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "sklenené nádoby",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "obraz denne (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zlaté prívesky",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "bronzové zrkadlá",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "sklenené poháre",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "staklene boce",
+       "image": "images/objets/bouteille-verre.png"
+      },
+      {
+       "t": "staklene tikvice",
+       "image": "images/objets/gourde-verre.png"
+      },
+      {
+       "t": "skarabeji",
+       "image": "images/objets/scarabee-2.png"
+      },
+      {
+       "t": "brončani bikovi",
+       "image": "images/objets/taureau-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "antičke kacige",
+       "image": "images/objets/casque-grec-2.png"
+      },
+      {
+       "t": "brončani pijetlovi",
+       "image": "images/objets/oiseau-bronze.png"
+      },
+      {
+       "t": "zlatni torkovi",
+       "image": "images/objets/boucle-or.png"
+      },
+      {
+       "t": "staklene tegle",
+       "image": "images/objets/pot-verre.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zlatni privjesci",
+       "image": "images/objets/boucle-or-2.png"
+      }
+     ],
+     [
+      {
+       "t": "brončana ogledala",
+       "image": "images/objets/miroir-bronze.png"
+      }
+     ],
+     [
+      {
+       "t": "staklene čaše",
+       "image": "images/objets/gobelet-verre.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ],
+ "parent_contenu_id": "dba6e6f9-1038-48f9-926a-103471b7b5ec"
+}

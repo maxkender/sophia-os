@@ -10,20 +10,32 @@
   "de": "Wie du deine Komfortzone verlässt",
   "pt-BR": "Como sair da sua zona de conforto",
   "es": "Cómo salir de tu zona de confort",
-  "es-419": "Cómo salir de tu zona de confort"
+  "es-419": "Cómo salir de tu zona de confort",
+  "nl": "Zo stap je uit je comfortzone",
+  "no": "Slik kommer du deg ut av komfortsonen",
+  "pl": "Jak wyjść ze strefy komfortu",
+  "pt": "Como sair da tua zona de conforto",
+  "sl": "Kako stopiti iz cone udobja",
+  "tr": "Konfor alanından nasıl çıkılır"
  },
  "legendes": {
   "en": "How To Step Outside Of Your Comfort Zone #comfortzone #selfimprovement #learnontiktok",
   "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok",
   "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok",
   "es": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades",
-  "es-419": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades"
+  "es-419": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades",
+  "nl": "Zo stap je uit je comfortzone #zelfontwikkeling #leren #skills",
+  "no": "Slik kommer du deg ut av komfortsonen #selvutvikling #læring #ferdigheter",
+  "pl": "Jak wyjść ze strefy komfortu #rozwójosobisty #nauka #umiejętności",
+  "pt": "Como sair da tua zona de conforto #desenvolvimentopessoal #aprendernotiktok #curiosidade",
+  "sl": "Kako stopiti iz cone udobja #veščine #osebnarast #učenje",
+  "tr": "Konfor alanından nasıl çıkılır #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7435207007541480224"
  },
- "notes": "remplace fa-008 (carte UnSwipe retirée). L'étape 2 « STOP DOOMSCROLLING » redevient une étape normale avec sa vraie vidéo YouTube native ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré dans les langues où le label a un compte (en, de). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
+ "notes": "remplace fa-008 (carte UnSwipe retirée). L'étape 2 « STOP DOOMSCROLLING » redevient une étape normale avec sa vraie vidéo YouTube native ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré dans les langues où le label a un compte (en, de). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol. 13/12 : ajouté en nl, no, pl, pt, sl, tr ; vidéos natives sauf, en anglais (pas de vidéo native au niveau) : nl : praten met vreemden (miniature Omegle), vroeg opstaan ; no : alle stegene ; pt : falar com desconhecidos ; sl : vse korake ; tr : yabancılarla konuşmak, yalnız seyahat.",
  "slides": [
   {
    "type": "couverture",
@@ -102,6 +114,78 @@
       }
      ]
     ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "ZO STAP JE",
+       "bronze": true
+      }
+     ],
+     "UIT JE",
+     "COMFORTZONE"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "SLIK KOMMER DU",
+       "bronze": true
+      }
+     ],
+     "DEG UT AV",
+     "KOMFORTSONEN"
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "JAK WYJŚĆ",
+       "bronze": true
+      }
+     ],
+     "ZE STREFY",
+     "KOMFORTU"
+    ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "COMO SAIR",
+       "bronze": true
+      }
+     ],
+     "DA TUA ZONA",
+     "DE CONFORTO"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "KAKO STOPITI",
+       "bronze": true
+      }
+     ],
+     "IZ CONE",
+     "UDOBJA"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "KONFOR",
+       "bronze": true
+      }
+     ],
+     "ALANINDAN",
+     "NASIL ÇIKILIR"
+    ]
    }
   },
   {
@@ -177,6 +261,90 @@
      "date": "hace 2 años",
      "duree": "5:10",
      "avatar": "https://yt3.ggpht.com/mbvY1PpASlEGdtBb6rCSXf5WnBQ4DOUG-vdyEKKVvB6zyNbvY0Br9NNpcdbTe0Z9aS0Rx9hg1Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "PRAAT MET VREEMDEN"
+    ],
+    "video": {
+     "id": "QT1zpWB74yo",
+     "titre": "The Life Changing Effect of Small Talk With Strangers",
+     "chaine": "The School of Life",
+     "vues": "521K views",
+     "date": "3 years ago",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SNAKK MED FREMMEDE"
+    ],
+    "video": {
+     "id": "QT1zpWB74yo",
+     "titre": "The Life Changing Effect of Small Talk With Strangers",
+     "chaine": "The School of Life",
+     "vues": "521K views",
+     "date": "3 years ago",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ROZMAWIAJ Z NIEZNAJOMYMI"
+    ],
+    "video": {
+     "id": "7Wt5mnOA8y4",
+     "titre": "Jak zacząć rozmowę z obcym człowiekiem",
+     "chaine": "Alex Barszczewski - Życie Pełne Życia",
+     "vues": "83 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "14:56",
+     "avatar": "https://yt3.ggpht.com/84jn3vRRzdi0Pk6zTIHkSBBE2abEpB2JOtxWxn8O4CiQOuiJUDXvjFWnxzu2JykkTnFCeVhK1g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "FALA COM DESCONHECIDOS"
+    ],
+    "video": {
+     "id": "QT1zpWB74yo",
+     "titre": "The Life Changing Effect of Small Talk With Strangers",
+     "chaine": "The School of Life",
+     "vues": "521K views",
+     "date": "3 years ago",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "GOVORI Z NEZNANCI"
+    ],
+    "video": {
+     "id": "QT1zpWB74yo",
+     "titre": "The Life Changing Effect of Small Talk With Strangers",
+     "chaine": "The School of Life",
+     "vues": "521K views",
+     "date": "3 years ago",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "YABANCILARLA KONUŞ"
+    ],
+    "video": {
+     "id": "QT1zpWB74yo",
+     "titre": "The Life Changing Effect of Small Talk With Strangers",
+     "chaine": "The School of Life",
+     "vues": "521K views",
+     "date": "3 years ago",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -255,6 +423,90 @@
      "duree": "8:41",
      "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "nl": {
+    "titre": [
+     "STOP MET DOOMSCROLLEN"
+    ],
+    "video": {
+     "id": "k-lKpxpBCEE",
+     "titre": "Ik zoek uit wat doomscrollen écht met je doet | Pointer Checkt | NPO Start Next",
+     "chaine": "NPO Start Next",
+     "vues": "185K weergaven",
+     "date": "1 maand geleden",
+     "duree": "13:27",
+     "avatar": "https://yt3.ggpht.com/dJSxth13tGSLPk09Lac1DYd_1uCARdFSNOMfM5ZXOeADWU3-Bi5nidwe7WDhn2qJXxnnofXk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SLUTT Å DOOMSCROLLE"
+    ],
+    "video": {
+     "id": "Bp0dsuBvw4E",
+     "titre": "How to Stop Doomscrolling (And What to Do Instead!)",
+     "chaine": "Psych2Go",
+     "vues": "404K views",
+     "date": "1 year ago",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/PABMv0Tbz1G47ZIdC87y7KgSJ3IyehptRBY9jfp3BZbsP8TRnslVdjFYG0mjtls2U5-1LyeofA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "RZUĆ DOOMSCROLLING"
+    ],
+    "video": {
+     "id": "X3f5humzs1k",
+     "titre": "oduczenie się scrollowania jest proste, serio",
+     "chaine": "serio proste",
+     "vues": "19 tys. wyświetleń",
+     "date": "3 mies. temu",
+     "duree": "12:35",
+     "avatar": "https://yt3.ggpht.com/GzcBDAsknTR6x-xdgQW0fyhXwK8cRXTWKoTV8xieAa0JokmHtPGontdUU_1muGLyj8Mof6gk6A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "PARA DE FAZER SCROLL"
+    ],
+    "video": {
+     "id": "I_o1BeTPMjY",
+     "titre": "BRAINROT: por que seu CÉREBRO não consegue LARGAR O CELULAR",
+     "chaine": "Olá, Ciência!",
+     "vues": "398 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "12:39",
+     "avatar": "https://yt3.ggpht.com/R9cwkm9eVFIIdqWSxoqBHaIFn5xDP1qKLSLBpsMe1J77sqlU_8KKHDRFNeHbYV-2c-Z0ILPQ9g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NEHAJ Z DOOMSCROLLINGOM"
+    ],
+    "video": {
+     "id": "Bp0dsuBvw4E",
+     "titre": "How to Stop Doomscrolling (And What to Do Instead!)",
+     "chaine": "Psych2Go",
+     "vues": "404K views",
+     "date": "1 year ago",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/PABMv0Tbz1G47ZIdC87y7KgSJ3IyehptRBY9jfp3BZbsP8TRnslVdjFYG0mjtls2U5-1LyeofA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KAYDIRMAYI BIRAK"
+    ],
+    "video": {
+     "id": "JGaizGgoJBs",
+     "titre": "Telefonunu değil, hayatını kaydırıyorsun (ekran sürenizi yok edecek 7 yöntem)",
+     "chaine": "Baraneemo",
+     "vues": "338 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "13:14",
+     "avatar": "https://yt3.ggpht.com/r9g4Dmmovuf6grAbeRBleqnbmpERRHj_eUhEc1djR30wRHOy8XeOHhXBRgr4iweHLIk5cvHVn7M=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -328,6 +580,90 @@
      "duree": "11:06",
      "avatar": "https://yt3.ggpht.com/iENX_SuG16oXppXHfkTTS0zo1vzP8v9l1tRzi6vEOdfy14WQe71qD-93J0a_oioMpFa_jjnN=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "nl": {
+    "titre": [
+     "REIS ALLEEN"
+    ],
+    "video": {
+     "id": "O5CUFJSMRq8",
+     "titre": "Wil jij soloreizen? Liesbeth Rasker vertelt wat je écht moet weten | SFTB",
+     "chaine": "NSMBL",
+     "vues": "16K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "5:44",
+     "avatar": "https://yt3.ggpht.com/vru8kdXoKLoz1YR1bPCjlTp7Idntsw3VjW_MnPqYZB0lAa_Rcv1bv3TKFSQjfY7zzFRnulpBWw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "REIS ALENE"
+    ],
+    "video": {
+     "id": "Xef6E5jYO9Q",
+     "titre": "solo travel will change your life",
+     "chaine": "Joshua Paine",
+     "vues": "541K views",
+     "date": "4 months ago",
+     "duree": "20:16",
+     "avatar": "https://yt3.ggpht.com/2RGY-6IQzOqgCroUaoQSOc5_jckCxBAHb2tXUeKfDUELxAzP4ZpQhtPPYRM4gk8jiaGymkrYFw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PODRÓŻUJ SAMOTNIE"
+    ],
+    "video": {
+     "id": "q035NMuBQZ0",
+     "titre": "SAMOTNE PODRÓŻOWANIE Czy warto podróżować samemu?",
+     "chaine": "Zadzieram kiecę i lecę // Kamila Zawłocka",
+     "vues": "60 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "15:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mAmOLh1U9QdTATGX-wpmSk2FXe76JXsQO6BVCRR8gJww=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "VIAJA SOZINHO"
+    ],
+    "video": {
+     "id": "mhavK7J-YtU",
+     "titre": "Viajar Sozinho Irá Mudar Sua Vida",
+     "chaine": "Bagetti",
+     "vues": "205 mil visualizações",
+     "date": "há 4 meses",
+     "duree": "39:33",
+     "avatar": "https://yt3.ggpht.com/QIFTUEgjGeYimChUg1WzojC_KLkneTmasnWHnZsOm32oEkTm2MosqF5C0aUhCaLWi9R4u_lRMdU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "POTUJ SAM"
+    ],
+    "video": {
+     "id": "Xef6E5jYO9Q",
+     "titre": "solo travel will change your life",
+     "chaine": "Joshua Paine",
+     "vues": "541K views",
+     "date": "4 months ago",
+     "duree": "20:16",
+     "avatar": "https://yt3.ggpht.com/2RGY-6IQzOqgCroUaoQSOc5_jckCxBAHb2tXUeKfDUELxAzP4ZpQhtPPYRM4gk8jiaGymkrYFw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "YALNIZ SEYAHAT ET"
+    ],
+    "video": {
+     "id": "Xef6E5jYO9Q",
+     "titre": "solo travel will change your life",
+     "chaine": "Joshua Paine",
+     "vues": "541K views",
+     "date": "4 months ago",
+     "duree": "20:16",
+     "avatar": "https://yt3.ggpht.com/2RGY-6IQzOqgCroUaoQSOc5_jckCxBAHb2tXUeKfDUELxAzP4ZpQhtPPYRM4gk8jiaGymkrYFw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -393,6 +729,78 @@
      "texte": [
       "5 minutos al día",
       "para saber un poco de todo."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "ONTDEK NIEUWE ONDERWERPEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuten per dag",
+      "om van alles iets te weten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "UTFORSK NYE TEMAER"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "ODKRYWAJ NOWE TEMATY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut dziennie,",
+      "by wiedzieć trochę o wszystkim."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "EXPLORA TEMAS NOVOS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos por dia",
+      "para saber um pouco de tudo."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "RAZIŠČI NOVE TEME"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "YENİ KONULAR KEŞFET"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "günde 5 dakika,",
+      "her şeyden biraz bilmek için."
      ]
     }
    }
@@ -467,6 +875,90 @@
      "date": "hace 5 años",
      "duree": "8:05",
      "avatar": "https://yt3.ggpht.com/nJp6lEmpWtorNm6GqUVDjVbKY_EFq_wPgfBaNC6Ea068eNHmweA2JsrJjPC52NPV5loC-MrI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "STA VROEG OP"
+    ],
+    "video": {
+     "id": "WFtrModTjAo",
+     "titre": "waking up at 4:30am is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "1.2M views",
+     "date": "1 year ago",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "STÅ OPP TIDLIG"
+    ],
+    "video": {
+     "id": "WFtrModTjAo",
+     "titre": "waking up at 4:30am is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "1.2M views",
+     "date": "1 year ago",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "WSTAWAJ WCZEŚNIE"
+    ],
+    "video": {
+     "id": "YvuLV06JZUg",
+     "titre": "Jak WSTAWAĆ o 5 RANO i być WYSPANYM?",
+     "chaine": "Człowieku, RUSZ SIĘ!",
+     "vues": "57 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "9:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lcfTF7mhhbk1QhsljrZGzhoMUvfqoro2qJLS8EhwQ6uKI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "ACORDA CEDO"
+    ],
+    "video": {
+     "id": "pyfryW-nIaQ",
+     "titre": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "chaine": "Luana Carolina",
+     "vues": "1,1 mi visualizações",
+     "date": "há 3 anos",
+     "duree": "22:23",
+     "avatar": "https://yt3.ggpht.com/HnTLgEEe2IJVsEh6BYaxMmzOQ0g4Q_58XNal1Zcgm17oVWfCYq30sweyCHVFloGbI1PUnboe8Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "VSTAJAJ ZGODAJ"
+    ],
+    "video": {
+     "id": "WFtrModTjAo",
+     "titre": "waking up at 4:30am is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "1.2M views",
+     "date": "1 year ago",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ERKEN KALK"
+    ],
+    "video": {
+     "id": "gp1S4Sjrf2Q",
+     "titre": "Sabah 5:00'te Uyanmak Hayatını Nasıl Değiştirir?",
+     "chaine": "Baykalem",
+     "vues": "1,2 Mn görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "11:54",
+     "avatar": "https://yt3.ggpht.com/2xRa0im7K8eeDn3cokqG5HraZ75gTKmacx4brb9JXMpqLAtIeg3rsVoYNPNYq4D9Rhd9YsGI=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

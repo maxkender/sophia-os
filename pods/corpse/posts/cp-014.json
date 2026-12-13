@@ -1,0 +1,681 @@
+{
+ "id": "cp-014",
+ "format": "remake",
+ "chiffresSerif": true,
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+  "vues": 41100,
+  "publie_le": "2026-12-07",
+  "accroche": "guide to an in-depth 2026 recap"
+ },
+ "titre": {
+  "en": "guide to an in-depth 2026 recap",
+  "hu": "alapos útmutató: 2026 mérlege",
+  "sr": "vodič za detaljan pregled 2026.",
+  "it": "guida completa al recap del 2026",
+  "pt-BR": "guia completo pra sua retrospectiva 2026",
+  "ro": "ghid complet pentru recapitularea lui 2026",
+  "tr": "detaylı bir 2026 özeti için rehber"
+ },
+ "legendes": {
+  "en": "save this for your end of year journaling\n\n#journaling #inspiration #journal #reflection #newyear",
+  "hu": "mentsd el az év végi naplóíráshoz\n\n#naplóírás #inspiráció #napló #visszatekintés #újév",
+  "sr": "sačuvaj za pisanje dnevnika na kraju godine\n\n#dnevnik #inspiracija #pisanje #osvrt #novagodina",
+  "it": "salvalo per il diario di fine anno\n\n#journaling #ispirazione #diario #riflessione #annonuovo",
+  "pt-BR": "salva pro seu diário de fim de ano\n\n#journaling #inspiracao #diario #reflexao #anonovo",
+  "ro": "salvează-l pentru jurnalul de final de an\n\n#jurnal #inspiratie #journaling #reflectie #anulnou",
+  "tr": "yıl sonu günlüğün için kaydet\n\n#günlük #ilham #journaling #yansıma #yeniyıl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7644059426743159553"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#550304",
+  "sous": "#550304"
+ },
+ "notes": "Preuve : « guide to an in-depth 2026 recap » (41,1 k vues, publié le 07/12), 2e des posts prouvés de la boîte du 12/12. Son post rose (fond #FBF0F4), texte bordeaux #550304, sa ligne « guide to an in-depth » brune (#45250D, nouvelle couleur `sur`). Ses chiffres sont en serif : l'atelier sait maintenant les écrire (`chiffresSerif`, sous-ensemble 0-9 de Liberation Serif, OFL). Remake SANS IA de 7 de ses 12 slides (1, 3, 6, 7, 8, 10, 11), ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés ; en 8, la photo de son carnet rognée au bord du texte. Slides sautées : 2 (un livre avec le nom et le portrait d'un auteur connu, impossible à flouter discrètement), 4 (« Spotify wrapped », une autre appli), 5 (texte posé sur sa photo de carnet à l'orchidée), 9 (photo d'homme torse nu sur sa page manuscrite), 12 (texte posé sur sa photo de calendrier anglais). Slide d'appli en 4 : Sophia sur SON carnet et sa tasse (slide 1), « what i learned this year » ; Artura sur « Bouquet of Flowers in a Vase » de Van Gogh (1890, The Met 436525), « art that marked my year ». Traduit à la main ; ses coupures de lignes gardées en anglais seulement.",
+ "images": {
+  "images/source/7716535226700238102/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 1
+  },
+  "images/source/7716535226700238102/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 3
+  },
+  "images/source/7716535226700238102/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 6
+  },
+  "images/source/7716535226700238102/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 7
+  },
+  "images/source/7716535226700238102/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 8
+  },
+  "images/source/7716535226700238102/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 10
+  },
+  "images/source/7716535226700238102/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716535226700238102",
+   "slide": 11
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/van-gogh-bouquet.jpg": {
+   "musee": "The Met",
+   "id": "436525",
+   "titre": "Bouquet of Flowers in a Vase",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436525"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7716535226700238102/1.jpg",
+   "couleurs": {
+    "sur": "#45250D"
+   },
+   "efface": [
+    [
+     25,
+     620,
+     700,
+     232
+    ],
+    [
+     30,
+     825,
+     380,
+     52
+    ]
+   ],
+   "obstacles": [
+    [
+     30,
+     48,
+     414,
+     552
+    ],
+    [
+     486,
+     858,
+     576,
+     396
+    ],
+    [
+     745,
+     700,
+     340,
+     160
+    ]
+   ],
+   "bloc": {
+    "sur": {
+     "x": 38.9,
+     "base": 685,
+     "taille": 68.3
+    },
+    "x": 36,
+    "base": 808,
+    "titre": 147,
+    "pas": 140,
+    "bas": 1000,
+    "min": 0.55
+   },
+   "en": {
+    "sur": "guide to an in-depth",
+    "titre": "2026 recap"
+   },
+   "hu": {
+    "sur": "alapos útmutató:",
+    "titre": "2026 mérlege"
+   },
+   "sr": {
+    "sur": "vodič za detaljan",
+    "titre": "pregled 2026."
+   },
+   "it": {
+    "sur": "guida completa al",
+    "titre": "recap del 2026"
+   },
+   "pt-BR": {
+    "sur": "guia completo pra sua",
+    "titre": "retrospectiva 2026"
+   },
+   "ro": {
+    "sur": "ghid complet pentru",
+    "titre": "recapitularea 2026"
+   },
+   "tr": {
+    "sur": "detaylı bir rehber:",
+    "titre": "2026 özeti"
+   }
+  },
+  {
+   "image": "images/source/7716535226700238102/3.jpg",
+   "efface": [
+    [
+     25,
+     110,
+     750,
+     345
+    ],
+    [
+     25,
+     455,
+     880,
+     815
+    ]
+   ],
+   "obstacles": [
+    [
+     774,
+     66,
+     294,
+     384
+    ]
+   ],
+   "bloc": {
+    "x": 50,
+    "base": 208,
+    "titre": 141,
+    "pas": 130,
+    "sous": 45.5,
+    "pasSous": 47,
+    "xSous": 46,
+    "puce": 93,
+    "ecart": 99,
+    "bas": 1265,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "sousMin": 36
+   },
+   "en": {
+    "titre": "summary",
+    "sous": "○ top three memories\n○ one sentence/word summary\n  and top memory for each month\n○ make a timeline of the year and\n  how each major event affected you\n  as a person\n○ assign your 2026 something that\n  reflects it (a song, quote, tarot card,\n  color, movie, etc)\n○ something that happened this\n  year that you from a year ago wouldnt\n  believe\n○ list any unfortunate events and\n  how they actually turned out to\n  be good\n○ biggest struggles and how you\n  overcame them, what you learned\n○ list of accomplishments\n○ biggest lessons\n○ list of things you wouldnt\n  remember if you didnt write them down"
+   },
+   "hu": {
+    "titre": "összegzés",
+    "sous": "○ a három legjobb emlék\n○ egy mondatos/egy szavas összefoglaló és a legjobb emlék minden hónapból\n○ készíts idővonalat az évről, és arról, hogyan hatottak rád a nagy események\n○ rendelj 2026-hoz valamit, ami tükrözi (egy dalt, idézetet, tarotkártyát, színt, filmet stb.)\n○ valami, ami idén történt, és egy évvel ezelőtti önmagad el sem hinné\n○ sorold fel a rossz eseményeket, és hogy végül mégis hogyan sültek el jól\n○ a legnagyobb nehézségek, hogyan győzted le őket, mit tanultál\n○ az eredményeid listája\n○ a legfontosabb leckék\n○ dolgok, amikre nem emlékeznél, ha nem írnád le őket"
+   },
+   "sr": {
+    "titre": "rezime",
+    "sous": "○ tri najlepše uspomene\n○ rezime u jednoj rečenici/reči i najlepša uspomena za svaki mesec\n○ napravi vremensku liniju godine i kako je svaki veliki događaj uticao na tebe\n○ dodeli 2026. nešto što je odražava (pesmu, citat, tarot kartu, boju, film itd.)\n○ nešto što se desilo ove godine, a ti od pre godinu dana ne bi verovala\n○ nabroj loše događaje i kako su na kraju ispali dobri\n○ najveće borbe, kako si ih prevazišla i šta si naučila\n○ lista tvojih uspeha\n○ najveće lekcije\n○ stvari kojih se ne bi sećala da ih nisi zapisala"
+   },
+   "it": {
+    "titre": "riassunto",
+    "sous": "○ i tre ricordi più belli\n○ un riassunto in una frase/parola e il ricordo più bello di ogni mese\n○ fai una linea del tempo dell'anno e di come ogni evento importante ti ha cambiata\n○ associa al 2026 qualcosa che lo rappresenti (una canzone, una citazione, una carta dei tarocchi, un colore, un film, ecc.)\n○ qualcosa successo quest'anno a cui la te di un anno fa non crederebbe\n○ elenca gli eventi sfortunati e come alla fine si sono rivelati positivi\n○ le difficoltà più grandi, come le hai superate e cosa hai imparato\n○ la lista dei tuoi traguardi\n○ le lezioni più importanti\n○ le cose che non ricorderesti se non le scrivessi"
+   },
+   "pt-BR": {
+    "titre": "resumo",
+    "sous": "○ as três melhores memórias\n○ um resumo em uma frase/palavra e a melhor memória de cada mês\n○ faça uma linha do tempo do ano e de como cada grande acontecimento te afetou\n○ dê a 2026 algo que o represente (uma música, frase, carta de tarô, cor, filme etc)\n○ algo que aconteceu esse ano em que você de um ano atrás não acreditaria\n○ liste os acontecimentos ruins e como eles acabaram sendo bons\n○ suas maiores lutas, como você superou e o que aprendeu\n○ lista de conquistas\n○ as maiores lições\n○ coisas que você não lembraria se não tivesse anotado"
+   },
+   "ro": {
+    "titre": "rezumat",
+    "sous": "○ cele mai frumoase trei amintiri\n○ un rezumat într-o propoziție/un cuvânt și cea mai frumoasă amintire din fiecare lună\n○ fă o cronologie a anului și cum te-a schimbat fiecare eveniment important\n○ alege pentru 2026 ceva care îl reprezintă (o melodie, un citat, o carte de tarot, o culoare, un film etc.)\n○ ceva ce s-a întâmplat anul ăsta și n-ai fi crezut acum un an\n○ enumeră întâmplările nefericite și cum s-au dovedit până la urmă bune\n○ cele mai mari greutăți, cum le-ai depășit și ce ai învățat\n○ lista realizărilor\n○ cele mai importante lecții\n○ lucruri pe care nu ți le-ai aminti dacă nu le-ai scrie"
+   },
+   "tr": {
+    "titre": "özet",
+    "sous": "○ en güzel üç anı\n○ her ay için tek cümlelik/tek kelimelik özet ve en güzel anı\n○ yılın zaman çizelgesini çıkar, her büyük olayın seni nasıl etkilediğini yaz\n○ 2026'ya onu yansıtan bir şey seç (bir şarkı, söz, tarot kartı, renk, film vb.)\n○ bu yıl olan ve bir yıl önceki halinin inanmayacağı bir şey\n○ kötü olayları ve sonunda nasıl iyiye döndüklerini listele\n○ en büyük zorlukların, onları nasıl aştığın ve ne öğrendiğin\n○ başarılarının listesi\n○ en büyük dersler\n○ yazmasan hatırlamayacağın şeyler"
+   }
+  },
+  {
+   "image": "images/source/7716535226700238102/6.jpg",
+   "efface": [
+    [
+     80,
+     455,
+     940,
+     425
+    ],
+    [
+     360,
+     878,
+     355,
+     40
+    ]
+   ],
+   "obstacles": [
+    [
+     504,
+     888,
+     450,
+     366
+    ]
+   ],
+   "bloc": {
+    "x": 60,
+    "droite": 1020,
+    "centre": true,
+    "base": 529,
+    "titre": 86.1,
+    "pas": 83.5,
+    "bas": 960,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "stats/ratings for different\nareas of your life (love\nlife, mental state, social\nlife, hobbies, growth,\nfreetime, etc)"
+   },
+   "hu": {
+    "titre": "statisztikák/értékelések az életed különböző területeiről (szerelem, lelkiállapot, társasági élet, hobbik, fejlődés, szabadidő stb.)"
+   },
+   "sr": {
+    "titre": "statistike/ocene za različite oblasti tvog života (ljubav, mentalno stanje, društveni život, hobiji, rast, slobodno vreme itd.)"
+   },
+   "it": {
+    "titre": "statistiche/voti per le diverse aree della tua vita (amore, stato mentale, vita sociale, hobby, crescita, tempo libero, ecc.)"
+   },
+   "pt-BR": {
+    "titre": "estatísticas/notas pras diferentes áreas da sua vida (amor, saúde mental, vida social, hobbies, crescimento, tempo livre etc)"
+   },
+   "ro": {
+    "titre": "statistici/note pentru diferite zone ale vieții tale (iubire, starea mentală, viața socială, hobby-uri, evoluție, timp liber etc.)"
+   },
+   "tr": {
+    "titre": "hayatının farklı alanları için istatistikler/puanlar (aşk, ruh hali, sosyal hayat, hobiler, gelişim, boş zaman vb.)"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7716535226700238102/1.jpg",
+     "box": [
+      486,
+      858,
+      576,
+      396
+     ],
+     "a": [
+      620,
+      130
+     ],
+     "echelle": 0.7
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/van-gogh-bouquet.jpg",
+     "a": [
+      620,
+      90,
+      380,
+      460
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     120,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     110,
+     360,
+     400
+    ],
+    [
+     600,
+     70,
+     460,
+     500
+    ]
+   ],
+   "bloc": {
+    "x": 54,
+    "base": 680,
+    "titre": 125,
+    "pas": 124,
+    "sous": 55,
+    "pasSous": 58,
+    "xSous": 58,
+    "ecart": 90,
+    "bas": 1280,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "what i learned this year",
+     "sous": "a list of everything new you learned, big or small. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "art that marked my year",
+     "sous": "the paintings that stayed with you. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "amit idén tanultam",
+     "sous": "lista minden újról, amit megtanultál, kicsiről és nagyról. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "a művészet, ami megjelölte az évem",
+     "sous": "a festmények, amik veled maradtak. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "šta sam naučila ove godine",
+     "sous": "lista svega novog što si naučila, velikog ili malog. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "umetnost koja je obeležila moju godinu",
+     "sous": "slike koje su ti ostale u glavi. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "cosa ho imparato quest'anno",
+     "sous": "una lista di tutto quello che hai imparato di nuovo, grande o piccolo. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "l'arte che ha segnato il mio anno",
+     "sous": "i quadri che ti sono rimasti dentro. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "o que aprendi esse ano",
+     "sous": "uma lista de tudo de novo que você aprendeu, grande ou pequeno. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "a arte que marcou meu ano",
+     "sous": "as pinturas que ficaram com você. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "ce am învățat anul ăsta",
+     "sous": "o listă cu tot ce ai învățat nou, mare sau mic. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "arta care mi-a marcat anul",
+     "sous": "picturile care ți-au rămas în minte. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "bu yıl öğrendiklerim",
+     "sous": "büyük küçük öğrendiğin her yeni şeyin listesi. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "yılıma damga vuran sanat",
+     "sous": "aklında kalan tablolar. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7716535226700238102/7.jpg",
+   "efface": [
+    [
+     35,
+     170,
+     940,
+     700
+    ]
+   ],
+   "obstacles": [
+    [
+     516,
+     882,
+     486,
+     384
+    ]
+   ],
+   "bloc": {
+    "x": 54,
+    "base": 271,
+    "titre": 125,
+    "pas": 124,
+    "sous": 65,
+    "pasSous": 65,
+    "xSous": 74,
+    "puce": 140,
+    "ecart": 131,
+    "bas": 875,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "visual ideas:",
+    "sous": "○ a picture of you from every\n  month of the year\n○ people that played important\n  roles in your life\n○ outfits you wore\n○ new places you visited\n○ 2026 moodboard\n○ 2027 vision board"
+   },
+   "hu": {
+    "titre": "vizuális ötletek:",
+    "sous": "○ egy kép rólad az év minden hónapjából\n○ emberek, akik fontos szerepet játszottak az életedben\n○ a ruhák, amiket viseltél\n○ új helyek, ahol jártál\n○ 2026-os moodboard\n○ 2027-es vision board"
+   },
+   "sr": {
+    "titre": "vizuelne ideje:",
+    "sous": "○ tvoja slika iz svakog meseca u godini\n○ ljudi koji su imali važnu ulogu u tvom životu\n○ odeća koju si nosila\n○ nova mesta koja si posetila\n○ moodboard za 2026.\n○ vision board za 2027."
+   },
+   "it": {
+    "titre": "idee visive:",
+    "sous": "○ una tua foto per ogni mese dell'anno\n○ le persone che hanno avuto un ruolo importante nella tua vita\n○ gli outfit che hai indossato\n○ i posti nuovi che hai visitato\n○ moodboard del 2026\n○ vision board del 2027"
+   },
+   "pt-BR": {
+    "titre": "ideias visuais:",
+    "sous": "○ uma foto sua de cada mês do ano\n○ pessoas que tiveram papéis importantes na sua vida\n○ looks que você usou\n○ lugares novos que você visitou\n○ moodboard de 2026\n○ vision board de 2027"
+   },
+   "ro": {
+    "titre": "idei vizuale:",
+    "sous": "○ o poză cu tine din fiecare lună a anului\n○ oamenii care au avut roluri importante în viața ta\n○ ținutele pe care le-ai purtat\n○ locurile noi pe care le-ai vizitat\n○ moodboard 2026\n○ vision board 2027"
+   },
+   "tr": {
+    "titre": "görsel fikirler:",
+    "sous": "○ yılın her ayından bir fotoğrafın\n○ hayatında önemli rol oynayan insanlar\n○ giydiğin kombinler\n○ gezdiğin yeni yerler\n○ 2026 moodboard\n○ 2027 vision board"
+   }
+  },
+  {
+   "image": "images/source/7716535226700238102/8.jpg",
+   "efface": [
+    [
+     80,
+     370,
+     900,
+     640
+    ],
+    [
+     0,
+     800,
+     380,
+     210
+    ]
+   ],
+   "obstacles": [
+    [
+     0,
+     1010,
+     370,
+     280
+    ]
+   ],
+   "bloc": {
+    "x": 60,
+    "droite": 1020,
+    "centre": true,
+    "base": 444,
+    "titre": 85.8,
+    "pas": 83.7,
+    "bas": 1005,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "describe this year like a\nmovie: list themes, the\ntype of ending,\ncharacters, character\narc, plot line, quotes,\natmosphere, structure,\nchapters and titles, etc"
+   },
+   "hu": {
+    "titre": "írd le ezt az évet úgy, mint egy filmet: témák, a befejezés típusa, szereplők, karakterfejlődés, cselekmény, idézetek, hangulat, szerkezet, fejezetek és címek stb."
+   },
+   "sr": {
+    "titre": "opiši ovu godinu kao film: teme, vrsta kraja, likovi, razvoj lika, radnja, citati, atmosfera, struktura, poglavlja i naslovi itd."
+   },
+   "it": {
+    "titre": "descrivi quest'anno come un film: temi, tipo di finale, personaggi, arco narrativo, trama, citazioni, atmosfera, struttura, capitoli e titoli, ecc."
+   },
+   "pt-BR": {
+    "titre": "descreva esse ano como um filme: temas, tipo de final, personagens, arco dos personagens, enredo, frases, atmosfera, estrutura, capítulos e títulos etc"
+   },
+   "ro": {
+    "titre": "descrie anul ăsta ca pe un film: teme, tipul de final, personaje, evoluția personajului, intrigă, citate, atmosferă, structură, capitole și titluri etc."
+   },
+   "tr": {
+    "titre": "bu yılı bir film gibi anlat: temalar, sonun türü, karakterler, karakter gelişimi, olay örgüsü, replikler, atmosfer, yapı, bölümler ve başlıklar vb."
+   }
+  },
+  {
+   "image": "images/source/7716535226700238102/10.jpg",
+   "efface": [
+    [
+     80,
+     310,
+     940,
+     470
+    ],
+    [
+     300,
+     776,
+     380,
+     42
+    ]
+   ],
+   "obstacles": [
+    [
+     0,
+     798,
+     366,
+     474
+    ]
+   ],
+   "bloc": {
+    "x": 60,
+    "droite": 1020,
+    "centre": true,
+    "base": 392,
+    "titre": 92.1,
+    "pas": 89.7,
+    "bas": 790,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "give awards like the\nmost memorable day,\nthe most surreal\nmoment, the most eye-\nopening event"
+   },
+   "hu": {
+    "titre": "ossz ki díjakat, például a legemlékezetesebb nap, a legszürreálisabb pillanat, a legtöbbet tanító esemény"
+   },
+   "sr": {
+    "titre": "dodeli nagrade, kao najupečatljiviji dan, najnestvarniji trenutak, događaj koji ti je otvorio oči"
+   },
+   "it": {
+    "titre": "assegna dei premi come il giorno più memorabile, il momento più surreale, l'evento che ti ha aperto gli occhi"
+   },
+   "pt-BR": {
+    "titre": "dê prêmios como o dia mais marcante, o momento mais surreal, o acontecimento que mais abriu seus olhos"
+   },
+   "ro": {
+    "titre": "dă premii precum cea mai memorabilă zi, cel mai suprarealist moment, evenimentul care ți-a deschis ochii"
+   },
+   "tr": {
+    "titre": "ödüller ver: en unutulmaz gün, en gerçeküstü an, gözünü en çok açan olay gibi"
+   }
+  },
+  {
+   "image": "images/source/7716535226700238102/11.jpg",
+   "efface": [
+    [
+     30,
+     110,
+     450,
+     880
+    ],
+    [
+     480,
+     110,
+     190,
+     745
+    ],
+    [
+     478,
+     848,
+     130,
+     38
+    ]
+   ],
+   "obstacles": [
+    [
+     545,
+     890,
+     440,
+     365
+    ],
+    [
+     495,
+     815,
+     65,
+     70
+    ]
+   ],
+   "bloc": {
+    "x": 66,
+    "base": 222,
+    "titre": 127,
+    "pas": 125,
+    "sous": 64,
+    "pasSous": 69,
+    "xSous": 79,
+    "puce": 143,
+    "ecart": 101,
+    "bas": 1000,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "favourites:",
+    "sous": "○ movies\n○ songs/albums\n○ books\n○ colors\n○ hobbies/activities\n○ foods\n○ purchases/gifts\n○ places\n○ quotes/advice\n○ people"
+   },
+   "hu": {
+    "titre": "kedvencek:",
+    "sous": "○ filmek\n○ dalok/albumok\n○ könyvek\n○ színek\n○ hobbik/tevékenységek\n○ ételek\n○ vásárlások/ajándékok\n○ helyek\n○ idézetek/tanácsok\n○ emberek"
+   },
+   "sr": {
+    "titre": "omiljeno:",
+    "sous": "○ filmovi\n○ pesme/albumi\n○ knjige\n○ boje\n○ hobiji/aktivnosti\n○ hrana\n○ kupovine/pokloni\n○ mesta\n○ citati/saveti\n○ ljudi"
+   },
+   "it": {
+    "titre": "preferiti:",
+    "sous": "○ film\n○ canzoni/album\n○ libri\n○ colori\n○ hobby/attività\n○ cibi\n○ acquisti/regali\n○ luoghi\n○ citazioni/consigli\n○ persone"
+   },
+   "pt-BR": {
+    "titre": "favoritos:",
+    "sous": "○ filmes\n○ músicas/álbuns\n○ livros\n○ cores\n○ hobbies/atividades\n○ comidas\n○ compras/presentes\n○ lugares\n○ frases/conselhos\n○ pessoas"
+   },
+   "ro": {
+    "titre": "preferate:",
+    "sous": "○ filme\n○ melodii/albume\n○ cărți\n○ culori\n○ hobby-uri/activități\n○ mâncăruri\n○ cumpărături/cadouri\n○ locuri\n○ citate/sfaturi\n○ oameni"
+   },
+   "tr": {
+    "titre": "favoriler:",
+    "sous": "○ filmler\n○ şarkılar/albümler\n○ kitaplar\n○ renkler\n○ hobiler/aktiviteler\n○ yemekler\n○ alışverişler/hediyeler\n○ yerler\n○ sözler/tavsiyeler\n○ insanlar"
+   }
+  }
+ ]
+}

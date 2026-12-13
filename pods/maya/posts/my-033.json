@@ -1,0 +1,501 @@
+{
+ "id": "my-033",
+ "format": "jour",
+ "source": {
+  "url": "https://www.tiktok.com/@kenziefit7/photo/7707586309145038110",
+  "vues": 159000,
+  "publie_le": "2026-11-13",
+  "accroche": "Leg day — best exercises"
+ },
+ "titre": {
+  "fr": "Jour jambes : Les meilleurs exercices",
+  "en": "Leg day : Best exercises",
+  "sr": "Dan za noge : Najbolje vežbe",
+  "hu": "Lábnap : A legjobb gyakorlatok",
+  "it": "Giorno gambe : I migliori esercizi",
+  "ro": "Ziua picioarelor : Cele mai bune exerciții",
+  "de": "Beintag : Die besten Übungen"
+ },
+ "legendes": {
+  "fr": "enregistre cette séance jambes 🍑 #legday #seancejambes #gymgirls",
+  "en": "save this leg day 🍑 #legday #gymgirls #gymtok",
+  "sr": "sačuvaj ovaj trening nogu 🍑 #legday #trening #gymgirls",
+  "hu": "mentsd el ezt a lábedzést 🍑 #legday #labedzes #gymgirls",
+  "it": "salva questo allenamento gambe 🍑 #legday #allenamentogambe #gymgirls",
+  "ro": "salvează acest antrenament de picioare 🍑 #legday #antrenamentpicioare #gymgirls",
+  "de": "speicher dir dieses Beintraining 🍑 #legday #beintraining #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (12/12) de son post prouvé du 13/11 (159 k vues, « Leg day, best exercises » de @kenziefit7, compte modèle ajouté), dans la boîte des posts à refaire : son format (une salle sombre, un exercice par slide dans une carte blanche, une puce pêche avec le nom, les séries et les reps), nos exercices (rendus 3D de la banque, aucun de ses visuels), la slide Calyra au milieu à la place de sa slide d'appli (carte et phrase neuves, sur la même salle sombre). Fonds : salles sombres vides générées (Seedream), sans personne, marque ni texte. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/fond-salle-a-1.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, wide view with rows of black dumbbells on racks, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-a-2.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, wide view with rows of black dumbbells on racks, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-a-3.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, wide view with rows of black dumbbells on racks, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-c-2.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, squat racks, a bench press area and a mirror wall, black walls, warm small ceiling spotlights, dark rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-b-1.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-b-2.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-b-3.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "deux petits textes de machines floutés (12/12)"
+  },
+  "images/photos/fond-salle-b-4.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/exercices/presse-cuisses.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a 45-degree leg press machine, pushing the platform with both feet, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "7231ba2c-2dc2-4347-bdf3-6af08e759139"
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/squat-bulgare.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell Bulgarian split squat, rear foot on a bench, front knee bent, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "9cd11ce3-4548-4ca8-ad69-21027b6169b3"
+  },
+  "images/exercices/leg-curl-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated in a seated leg curl machine, legs pushing the pad down and back, side view. The hamstring muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "89fe5cfa-bc69-4e3f-91b9-8486ddadae0c"
+  },
+  "images/exercices/leg-extension.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a leg extension machine, legs extended straight, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3add4046-ba87-413c-8a77-5793c9ddd9dd"
+  },
+  "images/exercices/hip-thrust.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell hip thrust, upper back resting on a flat bench, barbell across the hips, side view. The gluteus maximus muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "jour": true,
+   "image": "images/photos/fond-salle-a-1.jpg",
+   "texte_y": 830,
+   "fr": {
+    "texte": "Jour jambes",
+    "sous": "Les meilleurs exercices"
+   },
+   "en": {
+    "texte": "Leg day",
+    "sous": "Best exercises"
+   },
+   "sr": {
+    "texte": "Dan za noge",
+    "sous": "Najbolje vežbe"
+   },
+   "hu": {
+    "texte": "Lábnap",
+    "sous": "A legjobb gyakorlatok"
+   },
+   "it": {
+    "texte": "Giorno gambe",
+    "sous": "I migliori esercizi"
+   },
+   "ro": {
+    "texte": "Ziua picioarelor",
+    "sous": "Cele mai bune exerciții"
+   },
+   "de": {
+    "texte": "Beintag",
+    "sous": "Die besten Übungen"
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-a-2.jpg",
+   "exo": "images/exercices/presse-cuisses.jpg",
+   "fr": {
+    "nom": "Presse à cuisses",
+    "muscle": "quadriceps · fessiers",
+    "series": "4 séries • 10-12 reps"
+   },
+   "en": {
+    "nom": "Leg press",
+    "muscle": "quads · glutes",
+    "series": "4 sets • 10-12 reps"
+   },
+   "sr": {
+    "nom": "Nožna presa",
+    "muscle": "kvadricepsi · gluteusi",
+    "series": "4 serije • 10-12 pon."
+   },
+   "hu": {
+    "nom": "Lábtolás",
+    "muscle": "combfeszítő · farizom",
+    "series": "4 sorozat • 10-12 ism."
+   },
+   "it": {
+    "nom": "Leg press",
+    "muscle": "quadricipiti · glutei",
+    "series": "4 serie • 10-12 rip."
+   },
+   "ro": {
+    "nom": "Presă pentru picioare",
+    "muscle": "cvadricepși · fesieri",
+    "series": "4 serii • 10-12 rep."
+   },
+   "de": {
+    "nom": "Beinpresse",
+    "muscle": "Quadrizeps · Po",
+    "series": "4 Sätze • 10-12 Wdh."
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-a-3.jpg",
+   "exo": "images/exercices/souleve-de-terre-roumain.jpg",
+   "fr": {
+    "nom": "Soulevé de terre roumain",
+    "muscle": "ischios · fessiers",
+    "series": "4 séries • 8-10 reps"
+   },
+   "en": {
+    "nom": "Romanian deadlift",
+    "muscle": "hamstrings · glutes",
+    "series": "4 sets • 8-10 reps"
+   },
+   "sr": {
+    "nom": "Rumunsko mrtvo dizanje",
+    "muscle": "zadnja loža · gluteusi",
+    "series": "4 serije • 8-10 pon."
+   },
+   "hu": {
+    "nom": "Román felhúzás",
+    "muscle": "combhajlító · farizom",
+    "series": "4 sorozat • 8-10 ism."
+   },
+   "it": {
+    "nom": "Stacco rumeno",
+    "muscle": "femorali · glutei",
+    "series": "4 serie • 8-10 rip."
+   },
+   "ro": {
+    "nom": "Îndreptări românești",
+    "muscle": "femurali · fesieri",
+    "series": "4 serii • 8-10 rep."
+   },
+   "de": {
+    "nom": "Rumänisches Kreuzheben",
+    "muscle": "Beinbeuger · Po",
+    "series": "4 Sätze • 8-10 Wdh."
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fond": "images/photos/fond-salle-c-2.jpg",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Pour que tes jambes continuent de progresser, mange assez de protéines à chaque repas. Je prends mon assiette en photo avec **l’appli Calyra** : calories, protéines et macros en un coup d’œil.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "For your legs to keep progressing, eat enough protein at every meal. I snap my plate with **the Calyra app**: calories, protein and macros at a glance.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Da bi tvoje noge napredovale, jedi dovoljno proteina u svakom obroku. Slikam tanjir u **aplikaciji Calyra**: kalorije, proteini i makroi na prvi pogled.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "Hogy a lábad fejlődjön, egyél elég fehérjét minden étkezésnél. Lefotózom a tányérom a **Calyra alkalmazásban**: kalória, fehérje és makrók egy pillantásra.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Perché le gambe continuino a progredire, mangia abbastanza proteine a ogni pasto. Fotografo il piatto con l’**app Calyra**: calorie, proteine e macro a colpo d’occhio.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Ca să progreseze picioarele, mănâncă destule proteine la fiecare masă. Îmi fotografiez farfuria cu **aplicația Calyra**: calorii, proteine și macronutrienți dintr-o privire.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Damit deine Beine weiter Fortschritte machen, iss zu jeder Mahlzeit genug Protein. Ich fotografiere meinen Teller mit der **Calyra-App**: Kalorien, Protein und Makros auf einen Blick.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-b-1.jpg",
+   "exo": "images/exercices/squat-bulgare.jpg",
+   "fr": {
+    "nom": "Squat bulgare",
+    "muscle": "quadriceps · fessiers",
+    "series": "3 séries • 8-12 reps / jambe"
+   },
+   "en": {
+    "nom": "Bulgarian split squat",
+    "muscle": "quads · glutes",
+    "series": "3 sets • 8-12 reps / leg"
+   },
+   "sr": {
+    "nom": "Bugarski čučanj",
+    "muscle": "kvadricepsi · gluteusi",
+    "series": "3 serije • 8-12 pon. / nogu"
+   },
+   "hu": {
+    "nom": "Bolgár guggolás",
+    "muscle": "combfeszítő · farizom",
+    "series": "3 sorozat • 8-12 ism. / láb"
+   },
+   "it": {
+    "nom": "Squat bulgaro",
+    "muscle": "quadricipiti · glutei",
+    "series": "3 serie • 8-12 rip. / gamba"
+   },
+   "ro": {
+    "nom": "Genuflexiuni bulgărești",
+    "muscle": "cvadricepși · fesieri",
+    "series": "3 serii • 8-12 rep. / picior"
+   },
+   "de": {
+    "nom": "Bulgarian Split Squat",
+    "muscle": "Quadrizeps · Po",
+    "series": "3 Sätze • 8-12 Wdh. / Bein"
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-b-2.jpg",
+   "exo": "images/exercices/leg-curl-assis.jpg",
+   "fr": {
+    "nom": "Leg curl assis",
+    "muscle": "ischio-jambiers",
+    "series": "3 séries • 10-15 reps"
+   },
+   "en": {
+    "nom": "Seated leg curl",
+    "muscle": "hamstrings",
+    "series": "3 sets • 10-15 reps"
+   },
+   "sr": {
+    "nom": "Sedeći pregib nogu",
+    "muscle": "zadnja loža",
+    "series": "3 serije • 10-15 pon."
+   },
+   "hu": {
+    "nom": "Ülő lábhajlítás",
+    "muscle": "combhajlító",
+    "series": "3 sorozat • 10-15 ism."
+   },
+   "it": {
+    "nom": "Leg curl seduta",
+    "muscle": "femorali",
+    "series": "3 serie • 10-15 rip."
+   },
+   "ro": {
+    "nom": "Flexii șezând",
+    "muscle": "femurali",
+    "series": "3 serii • 10-15 rep."
+   },
+   "de": {
+    "nom": "Sitzender Beinbeuger",
+    "muscle": "Beinbeuger",
+    "series": "3 Sätze • 10-15 Wdh."
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-b-3.jpg",
+   "exo": "images/exercices/leg-extension.jpg",
+   "fr": {
+    "nom": "Leg extension",
+    "muscle": "quadriceps",
+    "series": "3 séries • 12-15 reps"
+   },
+   "en": {
+    "nom": "Leg extension",
+    "muscle": "quads",
+    "series": "3 sets • 12-15 reps"
+   },
+   "sr": {
+    "nom": "Ekstenzija nogu",
+    "muscle": "kvadricepsi",
+    "series": "3 serije • 12-15 pon."
+   },
+   "hu": {
+    "nom": "Lábnyújtás",
+    "muscle": "combfeszítő",
+    "series": "3 sorozat • 12-15 ism."
+   },
+   "it": {
+    "nom": "Leg extension",
+    "muscle": "quadricipiti",
+    "series": "3 serie • 12-15 rip."
+   },
+   "ro": {
+    "nom": "Extensii la aparat",
+    "muscle": "cvadricepși",
+    "series": "3 serii • 12-15 rep."
+   },
+   "de": {
+    "nom": "Beinstrecker",
+    "muscle": "Quadrizeps",
+    "series": "3 Sätze • 12-15 Wdh."
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-b-4.jpg",
+   "exo": "images/exercices/hip-thrust.jpg",
+   "fr": {
+    "nom": "Hip thrust",
+    "muscle": "grand fessier",
+    "series": "4 séries • 8-12 reps"
+   },
+   "en": {
+    "nom": "Hip thrust",
+    "muscle": "glutes",
+    "series": "4 sets • 8-12 reps"
+   },
+   "sr": {
+    "nom": "Hip thrust",
+    "muscle": "gluteusi",
+    "series": "4 serije • 8-12 pon."
+   },
+   "hu": {
+    "nom": "Hip thrust",
+    "muscle": "farizom",
+    "series": "4 sorozat • 8-12 ism."
+   },
+   "it": {
+    "nom": "Hip thrust",
+    "muscle": "glutei",
+    "series": "4 serie • 8-12 rip."
+   },
+   "ro": {
+    "nom": "Hip thrust",
+    "muscle": "fesieri",
+    "series": "4 serii • 8-12 rep."
+   },
+   "de": {
+    "nom": "Hip Thrust",
+    "muscle": "Po",
+    "series": "4 Sätze • 8-12 Wdh."
+   }
+  }
+ ]
+}

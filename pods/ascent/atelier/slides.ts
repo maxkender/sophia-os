@@ -87,6 +87,8 @@ export type Bloc = {
   police?: "livre" | "papier";
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
   motSeul?: boolean;
+  /** Gabarit « livre » : ses titres en Instrument Serif (« ## »), son texte en Crimson Text (Sherlock, 12/12). */
+  titrePolice?: "serif";
 };
 export type Slide = {
   image: string;
@@ -441,14 +443,15 @@ type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; re
 // Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
 let grec = false;
 let livre = false;
+let titreSerif = false;
 let papier = false;
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
-  if (livre) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
+  if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
   if (titre) {
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
     return `${taille}px "${nom}"`;
   }
-  if (papier) return `${taille}px "${POLICE.papier}"`;
+  if (papier) return `${taille}px "${m.gras ? POLICE.papierGras : POLICE.papier}"`;
   return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
 }
 
@@ -539,6 +542,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   if (!t?.trim()) throw new Error(`${ou} : texte manquant`);
   grec = langue === "el";
   livre = s.bloc.police === "livre";
+  titreSerif = s.bloc.titrePolice === "serif";
   papier = s.bloc.police === "papier";
   const { data, l: W, h: H } = await fondPropre(s);
   const c = createCanvas(W, H);

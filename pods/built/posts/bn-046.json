@@ -1,0 +1,387 @@
+{
+ "id": "bn-046",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7708815577262918920",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7708815577262918920",
+  "vues": 46300,
+  "publie_le": "2026-11-16",
+  "accroche": "6 WAYS TO BECOME A BETTER LOOKING MAN"
+ },
+ "titre": {
+  "en": "6 ways to become a better looking man",
+  "hu": "6 mód, hogy jobban nézz ki férfiként",
+  "it": "6 modi per diventare un uomo più bello",
+  "de": "6 wege, wie du als mann besser aussiehst",
+  "el": "6 τρόποι για να γίνεις πιο όμορφος άντρας",
+  "ro": "6 moduri să arăți mai bine ca bărbat",
+  "tr": "daha iyi görünen bir erkek olmanın 6 yolu",
+  "es-419": "6 formas de ser un hombre más guapo",
+  "pl": "6 sposobów, by wyglądać lepiej",
+  "sr": "6 načina da izgledaš bolje kao muškarac"
+ },
+ "legendes": {
+  "en": "small changes, big difference #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "hu": "kis változások, nagy különbség #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "it": "piccoli cambiamenti, grande differenza #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "de": "kleine änderungen, großer unterschied #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "el": "μικρές αλλαγές, μεγάλη διαφορά #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "ro": "schimbări mici, diferență mare #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "tr": "küçük değişiklikler, büyük fark #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "es-419": "cambios pequeños, gran diferencia #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "pl": "małe zmiany, duża różnica #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "sr": "male promene, velika razlika #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle"
+ },
+ "musique": {
+  "titre": "A Good Man with a Broken Heart",
+  "url": "https://www.tiktok.com/music/a-good-man-with-a-broken-heart-7516544094085974017"
+ },
+ "notes": "Remake (0986, la règle du 6/12) du post prouvé « 6 WAYS TO BECOME A BETTER LOOKING MAN » de @built.not.born61 (46,3 k vues, 2026-11-16 ; le post envoyé par Adrien au lancement) : même accroche, même structure (couverture, 6 conseils, fin), son son, nos images (Seedream) et nos mots. Son conseil « Build confidence through character » laisse la place à la slide Calyra (conseil 3, pods/CALYRA.md). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-46.png",
+   "en": {
+    "titre": "6 WAYS TO\nBECOME A BETTER\nLOOKING MAN."
+   },
+   "hu": {
+    "titre": "6 MÓD, HOGY\nJOBBAN NÉZZ KI\nFÉRFIKÉNT."
+   },
+   "it": {
+    "titre": "6 MODI PER\nDIVENTARE UN UOMO\nPIÙ BELLO."
+   },
+   "de": {
+    "titre": "6 WEGE, WIE DU\nALS MANN BESSER\nAUSSIEHST."
+   },
+   "el": {
+    "titre": "6 ΤΡΟΠΟΙ ΓΙΑ\nΝΑ ΓΙΝΕΙΣ ΠΙΟ\nΟΜΟΡΦΟΣ ΑΝΤΡΑΣ."
+   },
+   "ro": {
+    "titre": "6 MODURI SĂ\nARĂȚI MAI BINE\nCA BĂRBAT."
+   },
+   "tr": {
+    "titre": "DAHA İYİ GÖRÜNEN\nBİR ERKEK OLMANIN\n6 YOLU."
+   },
+   "es-419": {
+    "titre": "6 FORMAS DE\nSER UN HOMBRE\nMÁS GUAPO."
+   },
+   "pl": {
+    "titre": "6 SPOSOBÓW,\nBY WYGLĄDAĆ\nLEPIEJ."
+   },
+   "sr": {
+    "titre": "6 NAČINA DA\nIZGLEDAŠ BOLJE\nKAO MUŠKARAC."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/chaussure-cuir.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "1. The little details matter",
+    "texte": "Clean shoes, fresh clothes, trimmed nails and a good scent make a real difference."
+   },
+   "hu": {
+    "titre": "1. A részletek számítanak",
+    "texte": "Tiszta cipő, friss ruha, rövidre vágott köröm és jó illat: ezek tényleg számítanak."
+   },
+   "it": {
+    "titre": "1. I dettagli contano",
+    "texte": "Scarpe pulite, vestiti freschi, unghie curate e un buon profumo fanno la differenza."
+   },
+   "de": {
+    "titre": "1. Details machen den Unterschied",
+    "texte": "Saubere Schuhe, frische Kleidung, gepflegte Nägel und ein guter Duft machen echt was aus."
+   },
+   "el": {
+    "titre": "1. Οι λεπτομέρειες μετράνε",
+    "texte": "Καθαρά παπούτσια, φρέσκα ρούχα, κομμένα νύχια και ωραίο άρωμα κάνουν πραγματική διαφορά."
+   },
+   "ro": {
+    "titre": "1. Detaliile contează",
+    "texte": "Pantofi curați, haine proaspete, unghii tăiate și un miros bun fac o diferență reală."
+   },
+   "tr": {
+    "titre": "1. Küçük detaylar önemli",
+    "texte": "Temiz ayakkabı, temiz kıyafet, kesilmiş tırnaklar ve güzel bir koku gerçekten fark yaratır."
+   },
+   "es-419": {
+    "titre": "1. Los detalles importan",
+    "texte": "Zapatos limpios, ropa fresca, uñas cortas y buen olor hacen una gran diferencia."
+   },
+   "pl": {
+    "titre": "1. Detale mają znaczenie",
+    "texte": "Czyste buty, świeże ubrania, obcięte paznokcie i dobry zapach robią prawdziwą różnicę."
+   },
+   "sr": {
+    "titre": "1. Detalji su bitni",
+    "texte": "Čiste cipele, sveža odeća, sređeni nokti i lep miris prave stvarnu razliku."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/sourire.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "2. Have a bright smile",
+    "texte": "Brush twice a day, floss and keep your breath fresh. Your smile is part of your look."
+   },
+   "hu": {
+    "titre": "2. Legyen ragyogó a mosolyod",
+    "texte": "Moss fogat naponta kétszer, használj fogselymet, és legyen friss a leheleted. A mosolyod a megjelenésed része."
+   },
+   "it": {
+    "titre": "2. Abbi un sorriso luminoso",
+    "texte": "Lava i denti due volte al giorno, usa il filo e tieni l'alito fresco. Il sorriso fa parte del tuo look."
+   },
+   "de": {
+    "titre": "2. Hab ein strahlendes Lächeln",
+    "texte": "Putz zweimal am Tag, benutz Zahnseide und halt deinen Atem frisch. Dein Lächeln gehört zu deinem Look."
+   },
+   "el": {
+    "titre": "2. Να έχεις λαμπερό χαμόγελο",
+    "texte": "Βούρτσισμα δύο φορές τη μέρα, οδοντικό νήμα και φρέσκια ανάσα. Το χαμόγελο είναι μέρος της εμφάνισής σου."
+   },
+   "ro": {
+    "titre": "2. Ai un zâmbet luminos",
+    "texte": "Spală-te pe dinți de două ori pe zi, folosește ață dentară și ține-ți respirația proaspătă. Zâmbetul face parte din look."
+   },
+   "tr": {
+    "titre": "2. Parlak bir gülüşün olsun",
+    "texte": "Günde iki kez fırçala, diş ipi kullan ve nefesini taze tut. Gülüşün görünüşünün bir parçası."
+   },
+   "es-419": {
+    "titre": "2. Ten una sonrisa brillante",
+    "texte": "Cepíllate dos veces al día, usa hilo dental y mantén el aliento fresco. Tu sonrisa es parte de tu imagen."
+   },
+   "pl": {
+    "titre": "2. Miej promienny uśmiech",
+    "texte": "Myj zęby dwa razy dziennie, używaj nici i dbaj o świeży oddech. Uśmiech to część twojego wyglądu."
+   },
+   "sr": {
+    "titre": "2. Imaj blistav osmeh",
+    "texte": "Peri zube dva puta dnevno, koristi konac i drži dah svežim. Osmeh je deo tvog izgleda."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Let your face show",
+    "texte": "Less body fat shows the shape of your face. Snap your meals on the Calyra app and see what is on your plate."
+   },
+   "hu": {
+    "titre": "3. Hadd látsszon az arcod",
+    "texte": "Kevesebb testzsírral kirajzolódik az arcod formája. Fotózd le az étkezéseidet a Calyra alkalmazásban, és lásd, mi van a tányérodon."
+   },
+   "it": {
+    "titre": "3. Fai vedere il tuo viso",
+    "texte": "Meno grasso corporeo fa vedere la forma del viso. Fotografa i pasti nell'app Calyra e scopri cosa c'è nel piatto."
+   },
+   "de": {
+    "titre": "3. Zeig dein Gesicht",
+    "texte": "Weniger Körperfett zeigt die Form deines Gesichts. Fotografier deine Mahlzeiten in der Calyra-App und sieh, was auf deinem Teller ist."
+   },
+   "el": {
+    "titre": "3. Άσε το πρόσωπό σου να φανεί",
+    "texte": "Λιγότερο λίπος δείχνει το σχήμα του προσώπου σου. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες τι έχεις στο πιάτο."
+   },
+   "ro": {
+    "titre": "3. Lasă-ți fața să se vadă",
+    "texte": "Mai puțină grăsime scoate în evidență forma feței. Fotografiază-ți mesele în aplicația Calyra și vezi ce ai în farfurie."
+   },
+   "tr": {
+    "titre": "3. Yüzün ortaya çıksın",
+    "texte": "Daha az yağ, yüzünün hatlarını gösterir. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve tabağında ne olduğunu gör."
+   },
+   "es-419": {
+    "titre": "3. Deja que se vea tu cara",
+    "texte": "Menos grasa corporal deja ver la forma de tu cara. Tómale foto a tus comidas en la app Calyra y mira qué hay en tu plato."
+   },
+   "pl": {
+    "titre": "3. Pokaż rysy twarzy",
+    "texte": "Mniej tkanki tłuszczowej odsłania kształt twarzy. Rób zdjęcia posiłków w aplikacji Calyra i zobacz, co masz na talerzu."
+   },
+   "sr": {
+    "titre": "3. Neka se vidi tvoje lice",
+    "texte": "Manje masti otkriva oblik lica. Slikaj obroke u aplikaciji Calyra i vidi šta ti je na tanjiru."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/pulls-plies.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "4. Wear neutral colors",
+    "texte": "Black, grey, white, beige. Neutral colors are easy to match and always look clean."
+   },
+   "hu": {
+    "titre": "4. Hordj semleges színeket",
+    "texte": "Fekete, szürke, fehér, bézs. A semleges színek könnyen kombinálhatók, és mindig letisztultak."
+   },
+   "it": {
+    "titre": "4. Vesti colori neutri",
+    "texte": "Nero, grigio, bianco, beige. I colori neutri si abbinano facilmente e sono sempre puliti."
+   },
+   "de": {
+    "titre": "4. Trag neutrale Farben",
+    "texte": "Schwarz, Grau, Weiß, Beige. Neutrale Farben passen leicht zusammen und wirken immer clean."
+   },
+   "el": {
+    "titre": "4. Φόρα ουδέτερα χρώματα",
+    "texte": "Μαύρο, γκρι, λευκό, μπεζ. Τα ουδέτερα συνδυάζονται εύκολα και δείχνουν πάντα καθαρά."
+   },
+   "ro": {
+    "titre": "4. Poartă culori neutre",
+    "texte": "Negru, gri, alb, bej. Culorile neutre se potrivesc ușor și arată mereu curat."
+   },
+   "tr": {
+    "titre": "4. Nötr renkler giy",
+    "texte": "Siyah, gri, beyaz, bej. Nötr renkler kolay kombinlenir ve her zaman temiz görünür."
+   },
+   "es-419": {
+    "titre": "4. Usa colores neutros",
+    "texte": "Negro, gris, blanco, beige. Los neutros combinan fácil y siempre se ven limpios."
+   },
+   "pl": {
+    "titre": "4. Noś neutralne kolory",
+    "texte": "Czerń, szarość, biel, beż. Neutralne kolory łatwo łączyć i zawsze wyglądają czysto."
+   },
+   "sr": {
+    "titre": "4. Nosi neutralne boje",
+    "texte": "Crna, siva, bela, bež. Neutralne boje se lako slažu i uvek izgledaju čisto."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/fer.png",
+   "mode": "objet",
+   "taille": 340,
+   "en": {
+    "titre": "5. Keep your clothes wrinkle-free",
+    "texte": "Iron them or hang them properly. Small details add up to a well-presented look."
+   },
+   "hu": {
+    "titre": "5. Ne legyen gyűrött a ruhád",
+    "texte": "Vasald ki, vagy akaszd fel rendesen. Az apró részletek adják ki az ápolt megjelenést."
+   },
+   "it": {
+    "titre": "5. Niente vestiti stropicciati",
+    "texte": "Stirali o appendili bene. I piccoli dettagli fanno un aspetto curato."
+   },
+   "de": {
+    "titre": "5. Keine zerknitterte Kleidung",
+    "texte": "Bügel sie oder häng sie richtig auf. Kleine Details ergeben einen gepflegten Auftritt."
+   },
+   "el": {
+    "titre": "5. Χωρίς τσαλακωμένα ρούχα",
+    "texte": "Σιδέρωσέ τα ή κρέμασέ τα σωστά. Οι μικρές λεπτομέρειες κάνουν την περιποιημένη εμφάνιση."
+   },
+   "ro": {
+    "titre": "5. Fără haine șifonate",
+    "texte": "Calcă-le sau agață-le cum trebuie. Detaliile mici fac un aspect îngrijit."
+   },
+   "tr": {
+    "titre": "5. Kıyafetlerin kırışık olmasın",
+    "texte": "Ütüle ya da düzgünce as. Küçük detaylar bakımlı bir görünüm oluşturur."
+   },
+   "es-419": {
+    "titre": "5. Ropa sin arrugas",
+    "texte": "Plánchala o cuélgala bien. Los pequeños detalles suman a una buena imagen."
+   },
+   "pl": {
+    "titre": "5. Bez pogniecionych ubrań",
+    "texte": "Prasuj je albo dobrze wieszaj. Drobne detale składają się na zadbany wygląd."
+   },
+   "sr": {
+    "titre": "5. Bez izgužvane odeće",
+    "texte": "Ispeglaj je ili je pravilno okači. Sitni detalji čine sređen izgled."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-soin.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "6. Build a self-care routine",
+    "texte": "Don't wait for special occasions. Make grooming and skincare a regular habit."
+   },
+   "hu": {
+    "titre": "6. Legyen ápolási rutinod",
+    "texte": "Ne várj különleges alkalomra. Az ápolás és a bőrápolás legyen rendszeres szokás."
+   },
+   "it": {
+    "titre": "6. Crea una routine di cura",
+    "texte": "Non aspettare le occasioni speciali. Fai della cura di te e della pelle un'abitudine."
+   },
+   "de": {
+    "titre": "6. Bau eine Pflegeroutine auf",
+    "texte": "Wart nicht auf besondere Anlässe. Mach Pflege und Hautpflege zur festen Gewohnheit."
+   },
+   "el": {
+    "titre": "6. Φτιάξε ρουτίνα περιποίησης",
+    "texte": "Μην περιμένεις ειδικές περιστάσεις. Κάνε την περιποίηση και τη φροντίδα του δέρματος συνήθεια."
+   },
+   "ro": {
+    "titre": "6. Fă-ți o rutină de îngrijire",
+    "texte": "Nu aștepta ocaziile speciale. Fă din îngrijire și skincare un obicei."
+   },
+   "tr": {
+    "titre": "6. Bakım rutini oluştur",
+    "texte": "Özel günleri bekleme. Kişisel bakımı ve cilt bakımını düzenli bir alışkanlık yap."
+   },
+   "es-419": {
+    "titre": "6. Crea una rutina de cuidado",
+    "texte": "No esperes ocasiones especiales. Haz del arreglo personal y el cuidado de la piel un hábito."
+   },
+   "pl": {
+    "titre": "6. Zbuduj rutynę pielęgnacji",
+    "texte": "Nie czekaj na specjalne okazje. Zrób z pielęgnacji i dbania o skórę stały nawyk."
+   },
+   "sr": {
+    "titre": "6. Napravi rutinu nege",
+    "texte": "Ne čekaj posebne prilike. Neka nega i briga o koži budu redovna navika."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-14.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

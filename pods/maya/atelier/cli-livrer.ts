@@ -72,7 +72,13 @@ if (post.format === "programme") {
   if (post.slides.slice(1).some((s) => s.type !== "collage" && s.type !== "noir" && s.type !== "calyra")) throw new Error(`${id} : collage : des collages, une slide noire et la slide Calyra`);
   if (post.slides.length < 3 || post.slides.length > 6) throw new Error(`${id} : collage : 3 à 6 slides (trouvé ${post.slides.length})`);
   for (const [i, s] of post.slides.entries()) if ((s.type === "collage" || s.photos) && s.photos?.length !== 4) throw new Error(`${id} slide ${i + 1} : un collage a 4 photos`);
-} else throw new Error(`${id} : le format (programme, liste ou collage)`);
+} else if (post.format === "jour") {
+  // Les « Leg day / Back day » de @kenziefit7 : la couverture en puces, un exercice par slide sur une salle sombre, la slide Calyra au milieu.
+  if (!post.slides[0].jour) throw new Error(`${id} : jour : la couverture est en puces (jour: true)`);
+  if (post.slides.slice(1).some((s) => s.type !== "exercice" && s.type !== "calyra")) throw new Error(`${id} : jour : après la couverture, des exercices et la slide Calyra`);
+  if (post.slides.length < 6 || post.slides.length > 10) throw new Error(`${id} : jour : 6 à 10 slides (trouvé ${post.slides.length})`);
+  for (const [i, s] of post.slides.entries()) if (s.type === "calyra" && !s.fond) throw new Error(`${id} slide ${i + 1} : jour : la slide Calyra sur la salle sombre (fond)`);
+} else throw new Error(`${id} : le format (programme, liste, collage ou jour)`);
 // Chaque image : dans images/, jamais deux fois, avec son origine (`images` du post : générée, modèle et prompt).
 const images = post.slides.flatMap(photosSlide);
 for (const [i, s] of post.slides.entries()) {

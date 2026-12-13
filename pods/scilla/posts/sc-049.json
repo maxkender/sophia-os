@@ -1,0 +1,90 @@
+{
+ "id": "sc-049",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7665844983936584973",
+  "vues": 272000,
+  "publie_le": "2026-07-23",
+  "accroche": "(5 slides ; légende #spirituality)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on how much room it gives you"
+ },
+ "legendes": {
+  "en": "how much room do you need today? 🌊\n#art #paintings #landscape #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7664710895158758162"
+ },
+ "oeuvres": {
+  "images/oeuvres/renoir-wargemont.jpg": {
+   "musee": "The Met",
+   "id": "437426",
+   "titre": "View of the Seacoast near Wargemont in Normandy",
+   "artiste": "Auguste Renoir",
+   "date": "1880",
+   "url": "https://www.metmuseum.org/art/collection/search/437426"
+  },
+  "images/oeuvres/renoir-mer-falaises.jpg": {
+   "musee": "The Met",
+   "id": "459111",
+   "titre": "Sea and Cliffs",
+   "artiste": "Auguste Renoir",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/459111"
+  },
+  "images/oeuvres/renoir-moulin-huet.jpg": {
+   "musee": "The Met",
+   "id": "437431",
+   "titre": "Hills around the Bay of Moulin Huet, Guernsey",
+   "artiste": "Auguste Renoir",
+   "date": "1883",
+   "url": "https://www.metmuseum.org/art/collection/search/437431"
+  },
+  "images/oeuvres/pissarro-meules.jpg": {
+   "musee": "The Met",
+   "id": "438738",
+   "titre": "Haystacks, Morning, Eragny",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/438738"
+  }
+ },
+ "notes": "Preuve : son post du 23/07 (272 k vues, 5 slides), en tête de la boîte du 13/12 : ici la famille « What … based on … », combien de place un tableau donne, jamais un mot sur la spiritualité ni une promesse. Couverture : Renoir, View of the Seacoast near Wargemont in Normandy (1880, Met 437426), une mer à l'horizon, des toits au creux de la colline. Faits (visibles) : Sea and Cliffs (Renoir, ca. 1885, Met 459111), des falaises claires, des voiles ; Hills around the Bay of Moulin Huet, Guernsey (Renoir, 1883, Met 437431), un vallon, une baie au fond ; Haystacks, Morning, Eragny (Pissarro, 1899, Met 438738), des meules, des arbres, une silhouette au loin. Slide Artura (3, sur 4) : Renoir (Moulin Huet) avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/renoir-wargemont.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {how much room it gives you}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-mer-falaises.jpg",
+   "en": {
+    "titre": "If the sea fills the frame",
+    "texte": "You need a wide view. Renoir painted pale cliffs, sails and a bright, choppy sea."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/renoir-moulin-huet.jpg",
+   "en": {
+    "titre": "If it's a quiet valley",
+    "texte": "You need somewhere to tuck in. Renoir painted green hills folding around a small bay. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/pissarro-meules.jpg",
+   "en": {
+    "titre": "If it's a field",
+    "texte": "You need something simple. Pissarro painted haystacks under tall trees and one small figure far away."
+   }
+  }
+ ]
+}

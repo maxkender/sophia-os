@@ -1,0 +1,90 @@
+{
+ "id": "sc-050",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7665819724780932365",
+  "vues": 223500,
+  "publie_le": "2026-07-23",
+  "accroche": "(4 slides ; légende #relationships)"
+ },
+ "titre": {
+  "en": "How the portrait you'd want to talk to reveals what you value in people"
+ },
+ "legendes": {
+  "en": "who would you sit next to? ☕\n#art #paintings #portrait #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7651718985213381406"
+ },
+ "oeuvres": {
+  "images/oeuvres/hals-femme.jpg": {
+   "musee": "The Met",
+   "id": "436624",
+   "titre": "Portrait of a Woman",
+   "artiste": "Frans Hals",
+   "date": "ca. 1650, reworked probably 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/436624"
+  },
+  "images/oeuvres/moretto-homme.jpg": {
+   "musee": "The Met",
+   "id": "437158",
+   "titre": "Portrait of a Man",
+   "artiste": "Moretto da Brescia (Alessandro Bonvicino)",
+   "date": "ca. 1520–25",
+   "url": "https://www.metmuseum.org/art/collection/search/437158"
+  },
+  "images/oeuvres/verspronck-homme.jpg": {
+   "musee": "The Met",
+   "id": "437893",
+   "titre": "Portrait of a Man",
+   "artiste": "Johannes Verspronck",
+   "date": "1645",
+   "url": "https://www.metmuseum.org/art/collection/search/437893"
+  },
+  "images/oeuvres/rembrandt-homme.jpg": {
+   "musee": "The Met",
+   "id": "437400",
+   "titre": "Portrait of a Man",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "ca. 1655–60",
+   "url": "https://www.metmuseum.org/art/collection/search/437400"
+  }
+ },
+ "notes": "Preuve : son post du 23/07 (224 k vues, 4 slides), deuxième de la boîte du 13/12 : ici la famille « How your … reveal … », le portrait à qui l'on parlerait, jamais un conseil de couple ni une promesse. Couverture : Frans Hals, Portrait of a Woman (ca. 1650, Met 436624), les mains jointes, un col de dentelle blanc. Faits (visibles) : Portrait of a Man (Moretto da Brescia, ca. 1520–25, Met 437158), un papier à la main, un sablier, un paysage par la fenêtre ; Portrait of a Man (Verspronck, 1645, Met 437893), un chapeau noir, un col blanc, le regard droit ; Portrait of a Man (Rembrandt, ca. 1655–60, Met 437400), un chapeau, un col blanc. Slide Artura (3, sur 4) : Verspronck avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/hals-femme.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "titre": "How the portrait you'd want to talk to reveals {what you value in people}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/moretto-homme.jpg",
+   "en": {
+    "titre": "If it's the one with the paper",
+    "texte": "You value someone with something to say. Moretto painted a man holding a paper, an hourglass beside him and a landscape in the window."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/verspronck-homme.jpg",
+   "en": {
+    "titre": "If it's the steady look",
+    "texte": "You value someone who's easy to read. Verspronck painted a man looking straight out from under his black hat. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rembrandt-homme.jpg",
+   "en": {
+    "titre": "If it's the quiet one",
+    "texte": "You value someone who listens first. Rembrandt painted a man in a black hat and a white collar, and a calm look straight out."
+   }
+  }
+ ]
+}

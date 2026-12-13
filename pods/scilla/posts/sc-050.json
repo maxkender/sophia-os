@@ -7,10 +7,36 @@
   "accroche": "(4 slides ; légende #relationships)"
  },
  "titre": {
-  "en": "How the portrait you'd want to talk to reveals what you value in people"
+  "en": "How the portrait you'd want to talk to reveals what you value in people",
+  "de": "Was das Porträt, mit dem du reden willst, über dich verrät: was du an Menschen schätzt",
+  "fr": "Ce que le portrait avec qui tu voudrais parler révèle sur ce que tu valorises chez les gens",
+  "it": "Cosa rivela il ritratto con cui vorresti parlare su ciò che apprezzi nelle persone",
+  "es": "Lo que revela el retrato con el que querrías hablar sobre lo que valoras en la gente",
+  "pt-BR": "Como o retrato com quem você quer conversar revela o que você valoriza nas pessoas",
+  "nl": "Hoe het portret waarmee je wilt praten verraadt wat je waardeert in mensen",
+  "pl": "Jak portret, z którym chcesz pogadać, zdradza co cenisz w ludziach",
+  "tr": "Konuşmak isteyeceğin portre, insanlarda neye değer verdiğini gösterir",
+  "sr": "Portret s kojim bi da pričaš otkriva šta ceniš kod ljudi",
+  "hu": "Melyik portréval beszélgetnél szívesen? Kiderül, mit becsülsz az emberekben",
+  "ro": "Portretul cu care ai sta de vorbă arată ce prețuiești la oameni",
+  "lv": "Portrets, ar kuru gribētu runāt, atklāj, ko tu vērtē cilvēkos",
+  "cs": "Portrét, se kterým by sis povídal, prozradí, co ceníš na lidech"
  },
  "legendes": {
-  "en": "who would you sit next to? ☕\n#art #paintings #portrait #arthistory #slowliving"
+  "en": "who would you sit next to? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "de": "neben wem würdest du sitzen? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "fr": "à côté de qui t'assiérais-tu ? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "it": "accanto a chi ti siederesti? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "es": "¿con quién te sentarías? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "pt-BR": "ao lado de quem você sentaria? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "nl": "naast wie zou jij gaan zitten? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "pl": "obok kogo chcesz usiąść? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "tr": "kimin yanına oturmak isterdin? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "sr": "pored koga bi da sediš? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "hu": "kit ültetnél magad mellé? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "ro": "lângă cine te-ai așeza? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "lv": "ar ko tu apsēstos blakus? ☕\n#art #paintings #portrait #arthistory #slowliving",
+  "cs": "kdo by ti dělal společnost u stolu? ☕\n#art #paintings #portrait #arthistory #slowliving"
  },
  "musique": {
   "titre": "original sound",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "How the portrait you'd want to talk to reveals {what you value in people}"
+   },
+   "de": {
+    "titre": "Was das Porträt, mit dem du reden willst, über dich verrät: {was du an Menschen schätzt}"
+   },
+   "fr": {
+    "titre": "Ce que le portrait avec qui tu voudrais parler révèle sur {ce que tu valorises chez les gens}"
+   },
+   "it": {
+    "titre": "Cosa rivela il ritratto con cui vorresti parlare su {ciò che apprezzi nelle persone}"
+   },
+   "es": {
+    "titre": "Lo que revela el retrato con el que querrías hablar sobre {lo que valoras en la gente}"
+   },
+   "pt-BR": {
+    "titre": "Como o retrato com quem você quer conversar revela {o que você valoriza nas pessoas}"
+   },
+   "nl": {
+    "titre": "Hoe het portret waarmee je wilt praten verraadt {wat je waardeert in mensen}"
+   },
+   "pl": {
+    "titre": "Jak portret, z którym chcesz pogadać, zdradza {co cenisz w ludziach}"
+   },
+   "tr": {
+    "titre": "Konuşmak isteyeceğin portre, {insanlarda neye değer verdiğini} gösterir"
+   },
+   "sr": {
+    "titre": "Portret s kojim bi da pričaš otkriva {šta ceniš kod ljudi}"
+   },
+   "hu": {
+    "titre": "Melyik portréval beszélgetnél szívesen? Kiderül, {mit becsülsz az emberekben}"
+   },
+   "ro": {
+    "titre": "Portretul cu care ai sta de vorbă arată {ce prețuiești la oameni}"
+   },
+   "lv": {
+    "titre": "Portrets, ar kuru gribētu runāt, atklāj, {ko tu vērtē cilvēkos}"
+   },
+   "cs": {
+    "titre": "Portrét, se kterým by sis povídal, prozradí, {co ceníš na lidech}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "If it's the one with the paper",
     "texte": "You value someone with something to say. Moretto painted a man holding a paper, an hourglass beside him and a landscape in the window."
+   },
+   "de": {
+    "titre": "Wenn es das mit dem Papier ist",
+    "texte": "Du schätzt Menschen, die etwas zu sagen haben. Moretto malte einen Mann mit einem Blatt Papier in der Hand, neben ihm eine Sanduhr und im Fenster eine Landschaft."
+   },
+   "fr": {
+    "titre": "Si c'est celui avec le papier",
+    "texte": "Tu valorises quelqu'un qui a des choses à dire. Moretto a peint un homme tenant un papier, un sablier à côté de lui et un paysage dans la fenêtre."
+   },
+   "it": {
+    "titre": "Se è quello con il foglio",
+    "texte": "Apprezzi chi ha qualcosa da dire. Moretto dipinse un uomo con un foglio in mano, una clessidra accanto e un paesaggio alla finestra."
+   },
+   "es": {
+    "titre": "Si es el del papel",
+    "texte": "Valoras a quien tiene algo que decir. Moretto pintó a un hombre con un papel en la mano, un reloj de arena a su lado y un paisaje en la ventana."
+   },
+   "pt-BR": {
+    "titre": "Se é o do papel",
+    "texte": "Você valoriza quem tem algo a dizer. Moretto pintou um homem segurando um papel, com uma ampulheta ao lado e uma paisagem na janela."
+   },
+   "nl": {
+    "titre": "Als het die met het papier is",
+    "texte": "Je waardeert iemand die iets te zeggen heeft. Moretto schilderde een man met een papier in zijn hand, een zandloper naast zich en een landschap in het raam."
+   },
+   "pl": {
+    "titre": "Jeśli to ten z kartką",
+    "texte": "Cenisz kogoś, kto ma coś do powiedzenia. Moretto namalował mężczyznę z kartką w ręku, z klepsydrą obok i pejzażem w oknie."
+   },
+   "tr": {
+    "titre": "Kağıtlı olansa",
+    "texte": "Söyleyecek sözü olan birine değer verirsin. Moretto elinde kağıt tutan, yanında kum saati olan ve pencerede manzara görünen bir adamı resmetti."
+   },
+   "sr": {
+    "titre": "Ako je onaj s papirom",
+    "texte": "Ceniš nekoga ko ima šta da kaže. Moretto je naslikao čoveka s papirom u ruci, peščanikom pored sebe i pejzažem na prozoru."
+   },
+   "hu": {
+    "titre": "Ha az, amelyiknél papír van",
+    "texte": "Azt becsülöd, akinek van mondanivalója. Moretto egy férfit festett papírral a kezében, mellette homokóra, az ablakban táj."
+   },
+   "ro": {
+    "titre": "Dacă e cel cu hârtia",
+    "texte": "Prețuiești pe cineva care are ceva de spus. Moretto a pictat un bărbat cu o hârtie în mână, cu o clepsidră lângă el și un peisaj în fereastră."
+   },
+   "lv": {
+    "titre": "Ja tas ir tas ar papīru",
+    "texte": "Tu vērtē cilvēku, kuram ir ko teikt. Moretto gleznoja vīrieti ar papīru rokā, viņam blakus smilšu pulkstenis, logā ainava."
+   },
+   "cs": {
+    "titre": "Když je to ten s papírem",
+    "texte": "Ceníš si někoho, kdo má co říct. Moretto namaloval muže s papírem v ruce, vedle přesýpací hodiny a v okně krajinu."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "If it's the steady look",
     "texte": "You value someone who's easy to read. Verspronck painted a man looking straight out from under his black hat. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "de": {
+    "titre": "Wenn es der feste Blick ist",
+    "texte": "Du schätzt Menschen, die leicht zu lesen sind. Verspronck malte einen Mann, der unter seinem schwarzen Hut direkt aus dem Bild schaut. Artura zeigt mir jeden Tag ein Gemälde und die Geschichte dahinter. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Si c'est le regard posé",
+    "texte": "Tu valorises quelqu'un de facile à lire. Verspronck a peint un homme qui regarde droit devant lui sous son chapeau noir. Artura me donne un tableau par jour et l'histoire qui va avec. Dix minutes au calme."
+   },
+   "it": {
+    "titre": "Se è lo sguardo fermo",
+    "texte": "Apprezzi chi è facile da leggere. Verspronck dipinse un uomo che guarda dritto davanti a sé da sotto il cappello nero. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti tranquilli."
+   },
+   "es": {
+    "titre": "Si es la mirada firme",
+    "texte": "Valoras a quien es fácil de leer. Verspronck pintó a un hombre que mira de frente bajo su sombrero negro. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos tranquilos."
+   },
+   "pt-BR": {
+    "titre": "Se é o olhar firme",
+    "texte": "Você valoriza quem é fácil de ler. Verspronck pintou um homem olhando de frente por baixo do chapéu preto. No app Artura recebo um quadro por dia e a história por trás dele. Dez minutos tranquilos."
+   },
+   "nl": {
+    "titre": "Als het die vaste blik is",
+    "texte": "Je waardeert iemand die makkelijk te lezen is. Verspronck schilderde een man die recht vooruit kijkt onder zijn zwarte hoed. In de app van Artura krijg ik elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Jeśli to spokojne spojrzenie",
+    "texte": "Cenisz kogoś, kogo łatwo rozgryźć. Verspronck namalował mężczyznę patrzącego prosto przed siebie spod czarnego kapelusza. W aplikacji Artura dostaję jeden obraz dziennie i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Kararlı bakış olansa",
+    "texte": "Okuması kolay birine değer verirsin. Verspronck siyah şapkasının altından dosdoğru bakan bir adamı resmetti. Artura uygulaması bana günde bir tablo ve arkasındaki hikâyeyi veriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Ako je odlučan pogled",
+    "texte": "Ceniš nekoga ko se lako čita. Verspronck je naslikao čoveka koji gleda pravo ispod crnog šešira. U aplikaciji Artura dobijam jednu sliku dnevno i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Ha az állandó tekintet",
+    "texte": "Azt becsülöd, akit könnyű kiolvasni. Verspronck egy férfit festett, aki fekete kalapja alól egyenesen kinéz. Az Artura naponta egy festményt ad nekem, és a története is vele jár. Tíz csendes perc."
+   },
+   "ro": {
+    "titre": "Dacă e privirea fermă",
+    "texte": "Prețuiești pe cineva ușor de citit. Verspronck a pictat un bărbat care privește drept înainte de sub pălăria neagră. În aplicația Artura primesc un tablou pe zi și povestea din spatele lui. Zece minute liniștite."
+   },
+   "lv": {
+    "titre": "Ja tas ir stingrais skatiens",
+    "texte": "Tu vērtē cilvēku, kuru ir viegli izlasīt. Verspronck gleznoja vīrieti, kas raugās tieši uz priekšu no melnās cepures apakšas. Lietotnē Artura katru dienu saņemu vienu gleznu un stāstu par to. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Když je to ten vyrovnaný pohled",
+    "texte": "Ceníš si někoho, koho je snadné přečíst. Verspronck namaloval muže, který se zpod černého klobouku dívá přímo ven. V aplikaci Artura dostanu každý den jeden obraz a příběh za ním. Deset tichých minut."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "If it's the quiet one",
     "texte": "You value someone who listens first. Rembrandt painted a man in a black hat and a white collar, and a calm look straight out."
+   },
+   "de": {
+    "titre": "Wenn es der stille ist",
+    "texte": "Du schätzt Menschen, die erst zuhören. Rembrandt malte einen Mann mit schwarzem Hut und weißem Kragen und einem ruhigen Blick geradeaus."
+   },
+   "fr": {
+    "titre": "Si c'est le silencieux",
+    "texte": "Tu valorises quelqu'un qui écoute d'abord. Rembrandt a peint un homme en chapeau noir et col blanc, au regard calme et droit."
+   },
+   "it": {
+    "titre": "Se è quello silenzioso",
+    "texte": "Apprezzi chi prima ascolta. Rembrandt dipinse un uomo con cappello nero e colletto bianco, e uno sguardo calmo e diretto."
+   },
+   "es": {
+    "titre": "Si es el callado",
+    "texte": "Valoras a quien primero escucha. Rembrandt pintó a un hombre con sombrero negro y cuello blanco, y una mirada calmada y directa."
+   },
+   "pt-BR": {
+    "titre": "Se é o quieto",
+    "texte": "Você valoriza quem escuta primeiro. Rembrandt pintou um homem de chapéu preto e colarinho branco, com um olhar calmo direto para fora."
+   },
+   "nl": {
+    "titre": "Als het de stille is",
+    "texte": "Je waardeert iemand die eerst luistert. Rembrandt schilderde een man met zwarte hoed en witte kraag, met een kalme blik recht naar buiten."
+   },
+   "pl": {
+    "titre": "Jeśli to ten cichy",
+    "texte": "Cenisz kogoś, kto najpierw słucha. Rembrandt namalował mężczyznę w czarnym kapeluszu i białym kołnierzu, ze spokojnym spojrzeniem prosto przed siebie."
+   },
+   "tr": {
+    "titre": "Sessiz olansa",
+    "texte": "Önce dinleyen birine değer verirsin. Rembrandt siyah şapkalı ve beyaz yakalı bir adamı, dosdoğru dışarı bakan sakin bir bakışla resmetti."
+   },
+   "sr": {
+    "titre": "Ako je onaj tihi",
+    "texte": "Ceniš nekoga ko prvo sluša. Rembrandt je naslikao čoveka u crnom šeširu i beloj kragni, s mirnim pogledom pravo napred."
+   },
+   "hu": {
+    "titre": "Ha a csendes",
+    "texte": "Azt becsülöd, aki előbb meghallgat. Rembrandt egy férfit festett fekete kalapban, fehér gallérral, nyugodt tekintettel egyenesen kifelé."
+   },
+   "ro": {
+    "titre": "Dacă e cel liniștit",
+    "texte": "Prețuiești pe cineva care ascultă primul. Rembrandt a pictat un bărbat cu pălărie neagră și guler alb, cu o privire calmă, drept înainte."
+   },
+   "lv": {
+    "titre": "Ja tas ir klusais",
+    "texte": "Tu vērtē cilvēku, kurš vispirms noklausās. Rembrandt gleznoja vīrieti melnā cepurē un baltā apkaklē, ar mierīgu skatienu tieši uz priekšu."
+   },
+   "cs": {
+    "titre": "Když je to ten tichý",
+    "texte": "Ceníš si někoho, kdo nejdřív poslouchá. Rembrandt namaloval muže v černém klobouku a bílém límci s klidným pohledem přímo ven."
    }
   }
  ]

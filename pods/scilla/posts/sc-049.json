@@ -7,10 +7,36 @@
   "accroche": "(5 slides ; légende #spirituality)"
  },
  "titre": {
-  "en": "What a painting tells you based on how much room it gives you"
+  "en": "What a painting tells you based on how much room it gives you",
+  "de": "Was ein Gemälde über dich verrät, je nachdem, wie viel Raum es dir gibt",
+  "fr": "Ce qu'un tableau dit de toi selon l'espace qu'il te laisse",
+  "it": "Cosa dice di te un quadro in base a quanto spazio ti lascia",
+  "es": "Lo que un cuadro dice de ti según el espacio que te da",
+  "pt-BR": "O que um quadro diz sobre você pelo espaço que ele te dá",
+  "nl": "Wat een schilderij over je zegt aan de hand van hoeveel ruimte het je geeft",
+  "pl": "Co obraz mówi o tobie, zależnie od tego, ile miejsca ci daje",
+  "tr": "Bir tablonun sana verdiği alan neyi anlatıyor",
+  "sr": "Šta ti slika govori prema tome koliko ti prostora daje",
+  "hu": "Mit mond rólad egy festmény attól, mennyi teret ad neked",
+  "ro": "Ce spune un tablou despre tine, după cât spațiu îți dă",
+  "lv": "Ko glezna stāsta par tevi pēc tā, cik daudz vietas tā tev dod",
+  "cs": "Co o tobě říká obraz podle toho, kolik místa ti dává"
  },
  "legendes": {
-  "en": "how much room do you need today? 🌊\n#art #paintings #landscape #arthistory #slowliving"
+  "en": "how much room do you need today? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "de": "wie viel Raum brauchst du heute? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "fr": "de combien d'espace as-tu besoin aujourd'hui ? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "it": "di quanto spazio hai bisogno oggi? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "es": "¿cuánto espacio necesitas hoy? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "pt-BR": "de quanto espaço você precisa hoje? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "nl": "hoeveel ruimte heb jij vandaag nodig? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "pl": "ile miejsca potrzebujesz dziś? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "tr": "bugün ne kadar alana ihtiyacın var? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "sr": "koliko prostora ti treba danas? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "hu": "mennyi hely kell neked ma? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "ro": "de cât spațiu ai nevoie azi? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "lv": "cik vietas tev šodien vajag? 🌊\n#art #paintings #landscape #arthistory #slowliving",
+  "cs": "kolik místa potřebuješ dnes? 🌊\n#art #paintings #landscape #arthistory #slowliving"
  },
  "musique": {
   "titre": "som original",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "What a painting tells you based on {how much room it gives you}"
+   },
+   "de": {
+    "titre": "Was ein Gemälde über dich verrät, je nachdem, {wie viel Raum es dir gibt}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau dit de toi selon {l'espace qu'il te laisse}"
+   },
+   "it": {
+    "titre": "Cosa dice di te un quadro in base a {quanto spazio ti lascia}"
+   },
+   "es": {
+    "titre": "Lo que un cuadro dice de ti según {el espacio que te da}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro diz sobre você pelo {espaço que ele te dá}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij over je zegt aan de hand van {hoeveel ruimte het je geeft}"
+   },
+   "pl": {
+    "titre": "Co obraz mówi o tobie, zależnie od tego, {ile miejsca ci daje}"
+   },
+   "tr": {
+    "titre": "Bir tablonun sana verdiği {alan} neyi anlatıyor"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori prema tome {koliko ti prostora daje}"
+   },
+   "hu": {
+    "titre": "Mit mond rólad egy festmény attól, {mennyi teret ad neked}"
+   },
+   "ro": {
+    "titre": "Ce spune un tablou despre tine, după {cât spațiu îți dă}"
+   },
+   "lv": {
+    "titre": "Ko glezna stāsta par tevi pēc tā, {cik daudz vietas tā tev dod}"
+   },
+   "cs": {
+    "titre": "Co o tobě říká obraz podle toho, {kolik místa ti dává}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "If the sea fills the frame",
     "texte": "You need a wide view. Renoir painted pale cliffs, sails and a bright, choppy sea."
+   },
+   "de": {
+    "titre": "Wenn das Meer das ganze Bild füllt",
+    "texte": "Du brauchst Weitblick. Renoir malte helle Klippen, Segel und ein helles, unruhiges Meer."
+   },
+   "fr": {
+    "titre": "Si la mer remplit tout le cadre",
+    "texte": "Il te faut une vue large. Renoir a peint des falaises pâles, des voiles et une mer claire et agitée."
+   },
+   "it": {
+    "titre": "Se il mare riempie tutta l'immagine",
+    "texte": "Ti serve una visuale ampia. Renoir dipinse scogliere chiare, vele e un mare luminoso e mosso."
+   },
+   "es": {
+    "titre": "Si el mar llena todo el cuadro",
+    "texte": "Necesitas una vista amplia. Renoir pintó acantilados pálidos, velas y un mar claro y picado."
+   },
+   "pt-BR": {
+    "titre": "Se o mar ocupa a tela toda",
+    "texte": "Você precisa de uma vista ampla. Renoir pintou falésias claras, velas e um mar agitado e brilhante."
+   },
+   "nl": {
+    "titre": "Als de zee het hele doek vult",
+    "texte": "Je hebt een wijd uitzicht nodig. Renoir schilderde bleke kliffen, zeilen en een heldere, woelige zee."
+   },
+   "pl": {
+    "titre": "Jeśli morze wypełnia cały kadr",
+    "texte": "Potrzebujesz szerokiego widoku. Renoir namalował blade klify, żagle i błyszczące, wzburzone morze."
+   },
+   "tr": {
+    "titre": "Deniz tuvali dolduruyorsa",
+    "texte": "Geniş bir manzaraya ihtiyacın var. Renoir soluk kayalıkları, yelkenleri ve parlak, dalgalı bir denizi resmetti."
+   },
+   "sr": {
+    "titre": "Ako more ispunjava celu sliku",
+    "texte": "Treba ti širok pogled. Renoir je naslikao blede litice, jedra i svetlo, uzburkano more."
+   },
+   "hu": {
+    "titre": "Ha a tenger kitölti a képet",
+    "texte": "Széles kilátás kell neked. Renoir sápadt sziklákat, vitorlákat és élénk, fodrozódó tengert festett."
+   },
+   "ro": {
+    "titre": "Dacă marea umple tot cadrul",
+    "texte": "Ai nevoie de o priveliște largă. Renoir a pictat stânci palide, pânze și o mare luminoasă, agitată."
+   },
+   "lv": {
+    "titre": "Ja jūra piepilda visu kadru",
+    "texte": "Tev vajag plašu skatu. Renoir gleznoja bālas klintis, buras un spožu, viļņainu jūru."
+   },
+   "cs": {
+    "titre": "Když moře vyplňuje celý obraz",
+    "texte": "Potřebuješ široký výhled. Renoir maloval bledé útesy, plachty a jasné, zčeřené moře."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "If it's a quiet valley",
     "texte": "You need somewhere to tuck in. Renoir painted green hills folding around a small bay. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Wenn es ein ruhiges Tal ist",
+    "texte": "Du brauchst einen Ort zum Verkriechen. Renoir malte grüne Hügel, die sich um eine kleine Bucht legen. Ich schaue mir jeden Tag ein Gemälde auf Artura an, und jetzt fallen mir überall Details auf."
+   },
+   "fr": {
+    "titre": "Si c'est une vallée tranquille",
+    "texte": "Il te faut un coin où te blottir. Renoir a peint des collines vertes qui se referment autour d'une petite baie. Je regarde un tableau par jour sur Artura, et maintenant je repère des détails partout."
+   },
+   "it": {
+    "titre": "Se è una valle tranquilla",
+    "texte": "Ti serve un posto dove rifugiarti. Renoir dipinse colline verdi che si chiudono attorno a una piccola baia. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Si es un valle tranquilo",
+    "texte": "Necesitas un rincón donde acurrucarte. Renoir pintó colinas verdes que se pliegan alrededor de una pequeña bahía. Miro un cuadro al día en Artura, y ahora me fijo en los detalles en todas partes."
+   },
+   "pt-BR": {
+    "titre": "Se é um vale tranquilo",
+    "texte": "Você precisa de um canto onde se aconchegar. Renoir pintou colinas verdes se dobrando em volta de uma pequena baía. Olho um quadro por dia no app Artura e agora percebo detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Als het een stille vallei is",
+    "texte": "Je hebt een plek nodig om je terug te trekken. Renoir schilderde groene heuvels rond een kleine baai. Ik kijk elke dag naar één schilderij in de app van Artura en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Jeśli to cicha dolina",
+    "texte": "Potrzebujesz miejsca, w którym możesz się schować. Renoir namalował zielone wzgórza otulające małą zatokę. Codziennie oglądam jeden obraz w aplikacji Artura i teraz wszędzie dostrzegam szczegóły."
+   },
+   "tr": {
+    "titre": "Sessiz bir vadiyse",
+    "texte": "Sığınacak bir yere ihtiyacın var. Renoir küçük bir koyun etrafında kıvrılan yeşil tepeleri resmetti. Artura uygulamasında günde bir tabloya bakıyorum ve artık her yerde detayları fark ediyorum."
+   },
+   "sr": {
+    "titre": "Ako je tiha dolina",
+    "texte": "Treba ti mesto da se uvučeš. Renoir je naslikao zelena brda koja se savijaju oko male uvale. Svaki dan gledam jednu sliku u aplikaciji Artura i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Ha egy csendes völgy",
+    "texte": "Egy zug kell, ahová behúzódhatsz. Renoir zöld dombokat festett, amelyek egy kis öböl köré simulnak. Naponta egy festményt nézek az Artura alkalmazásban, és most már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Dacă e o vale liniștită",
+    "texte": "Ai nevoie de un loc unde să te retragi. Renoir a pictat dealuri verzi care se strâng în jurul unui golf mic. Mă uit la câte un tablou pe zi în aplicația Artura și acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Ja tā ir klusa ieleja",
+    "texte": "Tev vajag vietu, kur paslēpties. Renoir gleznoja zaļus kalnus, kas ieskauj nelielu līci. Katru dienu skatos vienu gleznu lietotnē Artura, un tagad detaļas pamanu visur."
+   },
+   "cs": {
+    "titre": "Když je to tiché údolí",
+    "texte": "Potřebuješ místo, kam se schovat. Renoir maloval zelené kopce, které objímají malou zátoku. Každý den se dívám na jeden obraz v aplikaci Artura a teď si všímám detailů všude."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "If it's a field",
     "texte": "You need something simple. Pissarro painted haystacks under tall trees and one small figure far away."
+   },
+   "de": {
+    "titre": "Wenn es ein Feld ist",
+    "texte": "Du brauchst etwas Einfaches. Pissarro malte Heuhaufen unter hohen Bäumen und eine kleine Figur in der Ferne."
+   },
+   "fr": {
+    "titre": "Si c'est un champ",
+    "texte": "Il te faut quelque chose de simple. Pissarro a peint des meules sous de grands arbres et une petite silhouette au loin."
+   },
+   "it": {
+    "titre": "Se è un campo",
+    "texte": "Ti serve qualcosa di semplice. Pissarro dipinse pagliai sotto alberi alti e una piccola figura in lontananza."
+   },
+   "es": {
+    "titre": "Si es un campo",
+    "texte": "Necesitas algo sencillo. Pissarro pintó almiares bajo árboles altos y una pequeña figura a lo lejos."
+   },
+   "pt-BR": {
+    "titre": "Se é um campo",
+    "texte": "Você precisa de algo simples. Pissarro pintou montes de feno sob árvores altas e uma pequena figura bem longe."
+   },
+   "nl": {
+    "titre": "Als het een veld is",
+    "texte": "Je hebt iets simpels nodig. Pissarro schilderde hooibergen onder hoge bomen en één klein figuurtje in de verte."
+   },
+   "pl": {
+    "titre": "Jeśli to pole",
+    "texte": "Potrzebujesz czegoś prostego. Pissarro namalował stogi siana pod wysokimi drzewami i jedną małą postać w oddali."
+   },
+   "tr": {
+    "titre": "Bir tarlaysa",
+    "texte": "Sade bir şeye ihtiyacın var. Pissarro uzun ağaçların altındaki saman yığınlarını ve uzakta küçük bir figürü resmetti."
+   },
+   "sr": {
+    "titre": "Ako je polje",
+    "texte": "Treba ti nešto jednostavno. Pissarro je naslikao plastove sena pod visokim drvećem i jednu sićušnu figuru daleko."
+   },
+   "hu": {
+    "titre": "Ha egy mező",
+    "texte": "Valami egyszerű kell neked. Pissarro szénakazlakat festett magas fák alatt, és egyetlen apró alakot a távolban."
+   },
+   "ro": {
+    "titre": "Dacă e un câmp",
+    "texte": "Ai nevoie de ceva simplu. Pissarro a pictat căpițe de fân sub copaci înalți și o siluetă mică, departe."
+   },
+   "lv": {
+    "titre": "Ja tas ir lauks",
+    "texte": "Tev vajag kaut ko vienkāršu. Pissarro gleznoja siena kaudzes zem augstiem kokiem un vienu mazu figūru tālumā."
+   },
+   "cs": {
+    "titre": "Když je to pole",
+    "texte": "Potřebuješ něco jednoduchého. Pissarro maloval kupky sena pod vysokými stromy a jednu malou postavu v dálce."
    }
   }
  ]

@@ -1,0 +1,464 @@
+{
+ "id": "ps-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7570448917511392534",
+  "vues": 290700,
+  "publie_le": "2025-11-08",
+  "accroche": "6 creative hobbies you could try"
+ },
+ "titre": {
+  "en": "6 creative hobbies you could try",
+  "hu": "6 kreatív hobbi, amit kipróbálhatsz",
+  "sr": "6 kreativnih hobija koje možeš da probaš",
+  "it": "6 hobby creativi che potresti provare",
+  "ro": "6 hobby-uri creative pe care le poți încerca",
+  "pt-BR": "6 hobbies criativos para você testar",
+  "tr": "deneyebileceğin 6 yaratıcı hobi"
+ },
+ "legendes": {
+  "en": "which hobby would you pick?\n\n#creativehobbies #writing #reading",
+  "hu": "melyik hobbit választanád?\n\n#kreatívhobbi #írás #olvasás",
+  "sr": "koji hobi bi izabrao/la?\n\n#kreativnihobiji #pisanje #čitanje",
+  "it": "quale hobby sceglieresti?\n\n#hobbycreativi #scrittura #lettura",
+  "ro": "ce hobby ai alege?\n\n#hobbyuricreative #scris #lectură",
+  "pt-BR": "qual hobby você escolheria?\n\n#hobbiescriativos #escrita #leitura",
+  "tr": "hangi hobiyi seçerdin?\n\n#yaratıcıhobiler #yazmak #okuma"
+ },
+ "musique": {
+  "titre": "Murder Your Memory (sa musique)",
+  "url": "https://www.tiktok.com/music/murder-your-memory-7460238944706889729"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « 6 creative hobbies you could try » (290,7 k vues, 8/11/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Six hobbies comme chez elle : « write very detailed book reviews » laisse sa place à la slide Sophia (« learn a new subject »), au milieu. Son salon baroque et ses vieux livres du 2/10. Aucune autre appli ni marque citée, aucun chiffre en Cormorant. Slide Sophia en 4e sur 7 (le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "6 creative hobbies\nyou could try"
+   },
+   "hu": {
+    "c": "6 kreatív hobbi,\namit kipróbálhatsz"
+   },
+   "sr": {
+    "c": "6 kreativnih hobija\nkoje možeš da probaš"
+   },
+   "it": {
+    "c": "6 hobby creativi\nche potresti provare"
+   },
+   "ro": {
+    "c": "6 hobby-uri creative\npe care le poți încerca"
+   },
+   "pt-BR": {
+    "c": "6 hobbies criativos\npara você testar"
+   },
+   "tr": {
+    "c": "deneyebileceğin\n6 yaratıcı hobi"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "practice calligraphy (you could also practice your signature)"
+   },
+   "hu": {
+    "d": "gyakorold a kalligráfiát (az aláírásodat is gyakorolhatod)"
+   },
+   "sr": {
+    "d": "vežbaj kaligrafiju (možeš da vežbaš i svoj potpis)"
+   },
+   "it": {
+    "d": "pratica la calligrafia (puoi esercitarti anche con la tua firma)"
+   },
+   "ro": {
+    "d": "exersează caligrafia (îți poți exersa și semnătura)"
+   },
+   "pt-BR": {
+    "d": "pratique caligrafia (você também pode treinar sua assinatura)"
+   },
+   "tr": {
+    "d": "kaligrafi çalış (imzanı da çalışabilirsin)"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "write poems and maybe one day you'll have your own poetry collection"
+   },
+   "hu": {
+    "d": "írj verseket, és talán egyszer saját verseskötetet is kiadsz"
+   },
+   "sr": {
+    "d": "piši pesme i možda ćeš jednog dana imati svoju zbirku poezije"
+   },
+   "it": {
+    "d": "scrivi poesie e magari un giorno avrai la tua raccolta"
+   },
+   "ro": {
+    "d": "scrie poezii și poate într-o zi vei avea propriul volum"
+   },
+   "pt-BR": {
+    "d": "escreva poemas e talvez um dia você tenha seu próprio livro de poesia"
+   },
+   "tr": {
+    "d": "şiir yaz, belki bir gün kendi şiir kitabın olur"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "write short stories (you can even try to get them published in a magazine)"
+   },
+   "hu": {
+    "d": "írj novellákat (akár egy magazinban is megjelentetheted őket)"
+   },
+   "sr": {
+    "d": "piši kratke priče (možeš čak da ih pošalješ nekom časopisu)"
+   },
+   "it": {
+    "d": "scrivi racconti (puoi anche provare a pubblicarli su una rivista)"
+   },
+   "ro": {
+    "d": "scrie povestiri (poți chiar încerca să le publici într-o revistă)"
+   },
+   "pt-BR": {
+    "d": "escreva contos (você pode até tentar publicar numa revista)"
+   },
+   "tr": {
+    "d": "kısa öyküler yaz (bir dergide yayımlatmayı bile deneyebilirsin)"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learn a new subject",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "tanulj meg egy új tárgyat",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "nauči novi predmet",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara una materia nuova",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață o materie nouă",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda uma matéria nova",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "yeni bir konu öğren",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "press flowers and decorate your journal with them"
+   },
+   "hu": {
+    "d": "préselj virágokat, és díszítsd velük a naplódat"
+   },
+   "sr": {
+    "d": "presuj cveće i ukrasi njime svoj dnevnik"
+   },
+   "it": {
+    "d": "fai seccare dei fiori e decora il tuo diario"
+   },
+   "ro": {
+    "d": "presează flori și decorează-ți jurnalul cu ele"
+   },
+   "pt-BR": {
+    "d": "prense flores e decore seu diário com elas"
+   },
+   "tr": {
+    "d": "çiçek kurut ve günlüğünü onlarla süsle"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "annotate books using only a pencil"
+   },
+   "hu": {
+    "d": "jegyzetelj a könyvekbe csak ceruzával"
+   },
+   "sr": {
+    "d": "piši beleške u knjigama samo olovkom"
+   },
+   "it": {
+    "d": "annota i libri usando solo una matita"
+   },
+   "ro": {
+    "d": "adnotează cărțile folosind doar un creion"
+   },
+   "pt-BR": {
+    "d": "faça anotações nos livros usando só lápis"
+   },
+   "tr": {
+    "d": "kitaplara sadece kurşun kalemle not al"
+   }
+  }
+ ]
+}

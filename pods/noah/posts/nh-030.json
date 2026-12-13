@@ -1,0 +1,573 @@
+{
+ "id": "nh-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+  "vues": 11800,
+  "publie_le": "2026-11-09",
+  "accroche": "5 simple habits to unfry your brain this winter (neuroscience approved)"
+ },
+ "titre": {
+  "en": "5 simple habits to unfry your brain this winter (neuroscience approved)",
+  "hu": "5 egyszerű szokás, hogy ezen a télen rendbe hozd az agyad (az idegtudomány szerint)",
+  "sr": "5 jednostavnih navika da ove zime odmoriš mozak (potvrđeno neuronaukom)",
+  "it": "5 abitudini semplici per rimettere in sesto il cervello quest'inverno (approvato dalle neuroscienze)",
+  "ro": "5 obiceiuri simple ca să-ți repari creierul iarna asta (aprobat de neuroștiință)",
+  "pt-BR": "5 hábitos simples pra recuperar o cérebro neste inverno (aprovado pela neurociência)",
+  "tr": "bu kış beynini toparlayacak 5 basit alışkanlık (nörobilim onaylı)"
+ },
+ "legendes": {
+  "en": "winter doesn't have to fry your brain. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a télnek nem kell kisütnie az agyad. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "zima ne mora da ti sprži mozak. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "l'inverno non deve per forza friggerti il cervello. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "iarna nu trebuie să-ți prăjească creierul. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "o inverno não precisa fritar seu cérebro. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "kış beynini kızartmak zorunda değil. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7614740312052878093"
+ },
+ "images": {
+  "images/source/7706277001832844557/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+   "slide": 1
+  },
+  "images/source/7706277001832844557/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+   "slide": 2
+  },
+  "images/source/7706277001832844557/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+   "slide": 3
+  },
+  "images/source/7706277001832844557/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+   "slide": 4
+  },
+  "images/source/7706277001832844557/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+   "slide": 5
+  },
+  "images/source/7706277001832844557/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7706277001832844557",
+   "slide": 6
+  },
+  "images/banque/homme-foret-lumiere.jpg": {
+   "source": "banque",
+   "banque": "0da7be19-ff0a-4b8e-9669-a0980369ec7c"
+  },
+  "images/banque/homme-casque-fenetre.jpg": {
+   "source": "banque",
+   "banque": "583ea36c-f7c0-478a-af31-fafc2e0e45d6"
+  },
+  "images/banque/homme-chemin-foret.jpg": {
+   "source": "banque",
+   "banque": "08a2703e-f78b-4887-9bf5-d09347089b10"
+  },
+  "images/banque/amis-marche.jpg": {
+   "source": "banque",
+   "banque": "3ad65455-4352-4b37-98ec-28fa2d58f398"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 simple habits to unfry your brain this winter » (11,8 k vues, 09/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2, 3 et 6) remplacées par des photos d'hommes de la banque (0da7be19, 583ea36c, 08a2703e, 3ad65455) ; le tour de potier (slide 4) gardé. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7706277001832844557/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      608
+     ],
+     "src": "images/banque/homme-foret-lumiere.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1043,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 simple habits to unfry\nyour brain _this winter_",
+    "p": "(neuroscience approved)"
+   },
+   "hu": {
+    "t": "5 egyszerű szokás, hogy _ezen a télen_ rendbe hozd az agyad",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 jednostavnih navika da _ove zime_ odmoriš mozak",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 abitudini semplici per rimettere in sesto il cervello _quest'inverno_",
+    "p": "(approvato dalle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 obiceiuri simple ca să-ți repari creierul _iarna asta_",
+    "p": "(aprobat de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos simples pra recuperar o cérebro _neste inverno_",
+    "p": "(aprovado pela neurociência)"
+   },
+   "tr": {
+    "t": "_bu kış_ beynini toparlayacak 5 basit alışkanlık",
+    "p": "(nörobilim onaylı)"
+   }
+  },
+  {
+   "image": "images/source/7706277001832844557/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      332
+     ],
+     "src": "images/banque/homme-casque-fenetre.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. get _morning light_",
+    "s": "winter mornings are dark, so your brain stays _sleepy until noon_",
+    "c": "10 minutes outside before 10am"
+   },
+   "hu": {
+    "t": "1. _reggeli fény_",
+    "s": "a téli reggelek sötétek, így az agyad _délig álmos_ marad",
+    "c": "10 perc a szabadban 10 óra előtt"
+   },
+   "sr": {
+    "t": "1. uhvati _jutarnje svetlo_",
+    "s": "zimska jutra su mračna, pa mozak ostaje _pospan do podneva_",
+    "c": "10 minuta napolju pre 10 ujutru"
+   },
+   "it": {
+    "t": "1. prendi _la luce del mattino_",
+    "s": "le mattine d'inverno sono buie, così il cervello resta _assonnato fino a mezzogiorno_",
+    "c": "10 minuti fuori prima delle 10"
+   },
+   "ro": {
+    "t": "1. prinde _lumina dimineții_",
+    "s": "diminețile de iarnă sunt întunecate, așa că creierul rămâne _somnoros până la prânz_",
+    "c": "10 minute afară înainte de ora 10"
+   },
+   "pt-BR": {
+    "t": "1. pegue _luz da manhã_",
+    "s": "as manhãs de inverno são escuras, então seu cérebro fica _com sono até o meio-dia_",
+    "c": "10 minutos ao ar livre antes das 10h"
+   },
+   "tr": {
+    "t": "1. _sabah ışığı_ al",
+    "s": "kış sabahları karanlık, bu yüzden beynin _öğlene kadar uykulu_ kalır",
+    "c": "saat 10'dan önce 10 dakika dışarıda"
+   }
+  },
+  {
+   "image": "images/source/7706277001832844557/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      488,
+      572,
+      584
+     ],
+     "src": "images/banque/homme-chemin-foret.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      626,
+      488,
+      410,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _cold walks_",
+    "s": "a short walk in the cold wakes your brain up _faster than coffee_",
+    "c": "wrap up and go"
+   },
+   "hu": {
+    "t": "2. _séták a hidegben_",
+    "s": "egy rövid séta a hidegben _gyorsabban felébreszt, mint a kávé_",
+    "c": "öltözz fel és indulj"
+   },
+   "sr": {
+    "t": "2. _šetnje po hladnoći_",
+    "s": "kratka šetnja po hladnoći probudi mozak _brže od kafe_",
+    "c": "obuci se toplo i kreni"
+   },
+   "it": {
+    "t": "2. _passeggiate al freddo_",
+    "s": "una breve passeggiata al freddo sveglia il cervello _più del caffè_",
+    "c": "copriti bene ed esci"
+   },
+   "ro": {
+    "t": "2. _plimbări în frig_",
+    "s": "o plimbare scurtă în frig îți trezește creierul _mai repede decât cafeaua_",
+    "c": "îmbracă-te gros și pleacă"
+   },
+   "pt-BR": {
+    "t": "2. _caminhadas no frio_",
+    "s": "uma caminhada curta no frio acorda seu cérebro _mais rápido que café_",
+    "c": "se agasalhe e vá"
+   },
+   "tr": {
+    "t": "2. _soğukta yürüyüş_",
+    "s": "soğukta kısa bir yürüyüş beynini _kahveden hızlı_ uyandırır",
+    "c": "sıkı giyin ve çık"
+   }
+  },
+  {
+   "image": "images/source/7706277001832844557/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      460,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. cosy hobbies _instead of a feed_",
+    "s": "a book, a puzzle, baking, knitting. long winter nights are perfect for _slow things_",
+    "c": "your brain loves them"
+   },
+   "hu": {
+    "t": "3. hangulatos hobbik _hírfolyam helyett_",
+    "s": "egy könyv, egy kirakós, sütés, kötés. a hosszú téli esték tökéletesek _a lassú dolgokhoz_",
+    "c": "az agyad imádja őket"
+   },
+   "sr": {
+    "t": "3. topli hobiji _umesto fida_",
+    "s": "knjiga, slagalica, pečenje kolača, pletenje. duge zimske noći su savršene za _spore stvari_",
+    "c": "mozak ih obožava"
+   },
+   "it": {
+    "t": "3. hobby accoglienti _al posto del feed_",
+    "s": "un libro, un puzzle, i dolci in forno, la maglia. le lunghe sere d'inverno sono perfette per _le cose lente_",
+    "c": "il cervello le adora"
+   },
+   "ro": {
+    "t": "3. hobby-uri liniștite _în loc de feed_",
+    "s": "o carte, un puzzle, copt, tricotat. serile lungi de iarnă sunt perfecte pentru _lucruri lente_",
+    "c": "creierul le iubește"
+   },
+   "pt-BR": {
+    "t": "3. hobbies aconchegantes _no lugar do feed_",
+    "s": "um livro, um quebra-cabeça, fazer bolo, tricô. as noites longas de inverno são perfeitas pra _coisas lentas_",
+    "c": "seu cérebro ama"
+   },
+   "tr": {
+    "t": "3. _akış yerine_ sıcacık hobiler",
+    "s": "bir kitap, bir yapboz, kek yapmak, örgü. uzun kış geceleri _yavaş şeyler_ için ideal",
+    "c": "beynin onlara bayılır"
+   }
+  },
+  {
+   "image": "images/source/7706277001832844557/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. don't _hibernate on your phone_",
+    "s": "dark at 5pm turns into 5 hours on the couch scrolling. your brain feels it _by december_",
+    "c": "my winter evenings start with one short lesson on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and my head _feels lighter_"
+   },
+   "hu": {
+    "t": "4. ne _a telefonodon_ teleld át a telet",
+    "s": "délután 5-kor sötét, abból 5 óra görgetés lesz a kanapén. az agyad _decemberre_ megérzi",
+    "c": "a téli estéim egy rövid leckével kezdődnek a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és _könnyebb a fejem_"
+   },
+   "sr": {
+    "t": "4. ne _hiberniraj na telefonu_",
+    "s": "mrak u 5 popodne postane 5 sati skrolovanja na kauču. mozak to oseti _do decembra_",
+    "c": "moje zimske večeri počinju kratkom lekcijom u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i glava mi je _lakša_"
+   },
+   "it": {
+    "t": "4. non _andare in letargo sul telefono_",
+    "s": "il buio alle 5 diventa 5 ore di scroll sul divano. il cervello lo sente _entro dicembre_",
+    "c": "le mie sere d'inverno iniziano con una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e la testa _è più leggera_"
+   },
+   "ro": {
+    "t": "4. nu _hiberna pe telefon_",
+    "s": "întunericul de la 5 devine 5 ore de scroll pe canapea. creierul simte asta _până în decembrie_",
+    "c": "serile mele de iarnă încep cu o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și mintea _e mai ușoară_"
+   },
+   "pt-BR": {
+    "t": "4. não _hiberne no celular_",
+    "s": "escuro às 17h vira 5 horas rolando a tela no sofá. seu cérebro sente isso _até dezembro_",
+    "c": "minhas noites de inverno começam com uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e a cabeça _fica mais leve_"
+   },
+   "tr": {
+    "t": "4. _telefonda kış uykusuna_ yatma",
+    "s": "saat 5'te kararan hava, koltukta 5 saatlik kaydırmaya dönüşür. beynin bunu _aralıkta_ hisseder",
+    "c": "kış akşamlarım Sophia uygulamasında kısa bir dersle başlıyor: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve kafam _daha hafif_"
+   }
+  },
+  {
+   "image": "images/source/7706277001832844557/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      440,
+      240
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      240
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      452
+     ],
+     "src": "images/banque/amis-marche.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. see people _in person_",
+    "s": "winter makes everyone stay in",
+    "c": "one dinner with friends does more for your mood than _any video_"
+   },
+   "hu": {
+    "t": "5. találkozz emberekkel _személyesen_",
+    "s": "télen mindenki otthon marad",
+    "c": "egy vacsora a barátokkal többet tesz a hangulatodért, mint _bármelyik videó_"
+   },
+   "sr": {
+    "t": "5. viđaj ljude _uživo_",
+    "s": "zima tera sve da ostanu unutra",
+    "c": "jedna večera s prijateljima više popravi raspoloženje od _bilo kog snimka_"
+   },
+   "it": {
+    "t": "5. vedi le persone _di persona_",
+    "s": "l'inverno fa restare tutti a casa",
+    "c": "una cena con gli amici fa per il tuo umore più di _qualsiasi video_"
+   },
+   "ro": {
+    "t": "5. vezi oamenii _în persoană_",
+    "s": "iarna îi ține pe toți în casă",
+    "c": "o cină cu prietenii face mai mult pentru starea ta decât _orice videoclip_"
+   },
+   "pt-BR": {
+    "t": "5. veja as pessoas _pessoalmente_",
+    "s": "o inverno faz todo mundo ficar em casa",
+    "c": "um jantar com amigos faz mais pelo seu humor do que _qualquer vídeo_"
+   },
+   "tr": {
+    "t": "5. insanlarla _yüz yüze_ görüş",
+    "s": "kış herkesi evde tutar",
+    "c": "arkadaşlarla bir akşam yemeği, ruh haline _herhangi bir videodan_ daha iyi gelir"
+   }
+  }
+ ]
+}

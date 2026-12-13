@@ -4,7 +4,7 @@
 
 export const POD = "originaux_maya";
 /** Le compte modèle : @maya.muscu (en français, 1,5 k abonnés), ses programmes « Tes fessiers ne grossiront pas tant que tu n'auras pas compris ça : » (548,9 k vues, 54,5 k enregistrements) et ses listes « taille fine ». */
-export const COMPTES_SOURCE = ["maya.muscu"] as const;
+export const COMPTES_SOURCE = ["maya.muscu", "kenziefit7"] as const;
 /** L'appli servie : Calyra (compteur de calories et de macros en photo), id du catalogue de l'OS. */
 export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**

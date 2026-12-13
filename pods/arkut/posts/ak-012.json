@@ -1,0 +1,252 @@
+{
+  "id": "ak-012",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+    "vues": 162300,
+    "publie_le": "2026-11-12",
+    "accroche": "it's your life, remember?"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+  "titre": {
+    "en": "it’s your life, remember?",
+    "sr": "tvoj je život, sećaš se?",
+    "hu": "ez a te életed, emlékszel?",
+    "it": "è la tua vita, ricordi?",
+    "pt-BR": "é a sua vida, lembra?",
+    "ro": "e viața ta, ții minte?",
+    "el": "είναι η ζωή σου, θυμάσαι;"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #paris #moodboard",
+    "sr": "#niche #targetaudience #ferrari #paris #moodboard",
+    "hu": "#niche #targetaudience #ferrari #paris #moodboard",
+    "it": "#niche #targetaudience #ferrari #paris #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #paris #moodboard",
+    "ro": "#niche #targetaudience #ferrari #paris #moodboard",
+    "el": "#niche #targetaudience #ferrari #paris #moodboard"
+  },
+  "musique": {
+    "titre": "Me And You",
+    "url": "https://www.tiktok.com/music/me-and-you-7360962959031027729"
+  },
+  "images": {
+    "images/source/7707080223157734687/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 5
+    },
+    "images/source/7707080223157734687/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 2
+    },
+    "images/source/7707080223157734687/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 3
+    },
+    "images/source/7707080223157734687/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 4
+    },
+    "images/source/7707080223157734687/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 6
+    },
+    "images/source/7707080223157734687/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 7
+    },
+    "images/source/7707080223157734687/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7707080223157734687",
+      "slide": 8
+    },
+    "images/tableaux/achenbach-sicily-sunset.jpg": {
+      "source": "Sunset after a Storm on the Coast of Sicily, Andreas Achenbach (1853), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437975"
+    }
+  },
+  "notes": "Remake de son post à 162 k vues (12/11). Sa couverture (« KEEP BELIEVING » dessiné en lettres rouges) ne se traduit pas : elle est sautée, et sa slide 5 (« IT'S YOUR LIFE, REMEMBER? » écrit à la main sur un ciel du soir), son accroche, devient la couverture : son texte retiré sans IA (npm run fond) et réécrit en Mynerve capitales à sa couleur. Sa slide 4 (la villa au ponton) devient la slide Artura : « Sunset after a Storm on the Coast of Sicily » d'Achenbach (le Met, domaine public). L'enseigne du café (slide 6) floutée. 7 slides au lieu de 8. Ses marques lisibles (casquettes, t-shirt, noms sur les platines) floutées.",
+  "slides": [
+    {
+      "image": "images/source/7707080223157734687/5.jpg",
+      "effacer": {
+        "zone": [
+          400,
+          850,
+          640,
+          80
+        ],
+        "seuil": 120,
+        "dilate": 4,
+        "sombre": true
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#4a617c",
+        "x": 360,
+        "y": 905,
+        "taille": 48,
+        "largeur": 690,
+        "interligne": 1.2,
+        "capitales": true,
+        "textes": {
+          "en": "It's your life, remember?",
+          "sr": "Tvoj je život, sećaš se?",
+          "hu": "Ez a te életed, emlékszel?",
+          "it": "È la tua vita, ricordi?",
+          "pt-BR": "É a sua vida, lembra?",
+          "ro": "E viața ta, ții minte?",
+          "el": "ΕΙΝΑΙ Η ΖΩΗ ΣΟΥ, ΘΥΜΑΣΑΙ;"
+        }
+      },
+      "fond": "images/fond/7707080223157734687/5.jpg"
+    },
+    {
+      "image": "images/source/7707080223157734687/2.jpg"
+    },
+    {
+      "image": "images/source/7707080223157734687/3.jpg",
+      "flous": [
+        [
+          490,
+          1333,
+          90,
+          28
+        ],
+        [
+          490,
+          1333,
+          90,
+          28
+        ],
+        [
+          610,
+          1333,
+          100,
+          28
+        ],
+        [
+          610,
+          1333,
+          100,
+          28
+        ],
+        [
+          812,
+          1333,
+          76,
+          28
+        ],
+        [
+          812,
+          1333,
+          76,
+          28
+        ],
+        [
+          578,
+          1158,
+          135,
+          95
+        ],
+        [
+          578,
+          1158,
+          135,
+          95
+        ],
+        [
+          638,
+          1112,
+          74,
+          42
+        ],
+        [
+          638,
+          1112,
+          74,
+          42
+        ],
+        [
+          158,
+          1172,
+          48,
+          28
+        ],
+        [
+          738,
+          1207,
+          62,
+          28
+        ],
+        [
+          128,
+          1232,
+          48,
+          36
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7707080223157734687/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/achenbach-sicily-sunset.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "My life, my taste: learning art with Artura.",
+          "sr": "Moj život, moj ukus: učim umetnost uz Arturu.",
+          "hu": "Az én életem, az én ízlésem: művészetet tanulok az Arturával.",
+          "it": "La mia vita, il mio gusto: imparo l'arte con Artura.",
+          "pt-BR": "Minha vida, meu gosto: aprendendo arte com o Artura.",
+          "ro": "Viața mea, gustul meu: învăț artă cu Artura.",
+          "el": "Η ζωή μου, το γούστο μου: μαθαίνω τέχνη με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7707080223157734687/6.jpg",
+      "flous": [
+        [
+          255,
+          1282,
+          250,
+          75
+        ],
+        [
+          255,
+          1282,
+          250,
+          75
+        ],
+        [
+          255,
+          1282,
+          250,
+          75
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7707080223157734687/7.jpg"
+    },
+    {
+      "image": "images/source/7707080223157734687/8.jpg"
+    }
+  ]
+}

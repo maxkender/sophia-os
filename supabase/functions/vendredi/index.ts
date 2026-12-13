@@ -337,7 +337,8 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
   const coupes = new Map<string, { handles: string[]; sansPaie: boolean }>();
   const reportes = new Set<string>(); // une ligne du posteur reste pour le passage suivant : son message attend
   for (const l of lignes) {
-    if (Date.now() - debut > 220_000) {
+    // 13/12 : Supabase coupe la fonction à 150 s ; on s'arrête à 90 s pour garder le temps des messages de kill.
+    if (Date.now() - debut > 90_000) {
       bilan.restants++;
       if (l.poster_id) reportes.add(l.poster_id);
       continue;

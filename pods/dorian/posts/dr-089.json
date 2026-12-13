@@ -4,12 +4,44 @@
  "titre": {
   "en": "5 philosophy ideas that hit different once you get them",
   "it": "5 idee filosofiche che ti colpiscono quando le capisci",
-  "tr": "anladığında başka vuran 5 felsefi fikir"
+  "tr": "anladığında başka vuran 5 felsefi fikir",
+  "bg": "5 философски идеи, които те удрят, щом ги разбереш",
+  "cs": "5 filozofických myšlenek, které tě fakt trefí, až je pochopíš",
+  "de": "5 ideen aus der philosophie, die richtig einschlagen",
+  "el": "5 φιλοσοφικές ιδέες που σε χτυπούν όταν τις καταλάβεις",
+  "es-419": "5 ideas filosóficas que te pegan cuando las entiendes",
+  "fi": "5 filosofista ideaa, jotka iskevät, kun ymmärrät ne",
+  "fr": "5 idées de philo qui frappent fort une fois comprises",
+  "hr": "5 filozofskih ideja koje te pogode kad ih shvatiš",
+  "hu": "5 filozófiai gondolat, ami betalál, ha megérted",
+  "lt": "5 filosofinės idėjos, kurios trenkia, kai jas supranti",
+  "lv": "5 filozofijas idejas, kas trāpa, kad tās saproti",
+  "pl": "5 idei filozoficznych, które uderzają, gdy je zrozumiesz",
+  "pt-BR": "5 ideias da filosofia que batem diferente",
+  "sk": "5 filozofických myšlienok, ktoré ťa trafia, keď ich pochopíš",
+  "sr": "5 filozofskih ideja koje te pogode kad ih shvatiš",
+  "sv": "5 filosofiska idéer som slår till när du väl fattar dem"
  },
  "legendes": {
   "en": "#philosophy #stoicism #mindset #lockedin",
   "it": "#filosofia #stoicismo #pensiero #crescitapersonale",
-  "tr": "#felsefe #stoacılık #düşünce #kişiselgelişim"
+  "tr": "#felsefe #stoacılık #düşünce #kişiselgelişim",
+  "bg": "#философия #стоицизъм #мислене #знание",
+  "cs": "#filozofie #stoicismus #myšlení #nika",
+  "de": "#philosophie #stoizismus #mindset #wissen",
+  "el": "#φιλοσοφία #στωικισμός #σκέψη #γνώση",
+  "es-419": "#filosofía #estoicismo #mentalidad #aprender",
+  "fi": "#filosofia #stoalaisuus #ajattelu #tieto",
+  "fr": "#philosophie #stoïcisme #mindset #niche",
+  "hr": "#filozofija #stoicizam #razmišljanje #znanje",
+  "hu": "#filozófia #sztoicizmus #gondolkodás #tudás",
+  "lt": "#filosofija #stoicizmas #mąstymas #žinios",
+  "lv": "#filozofija #stoicisms #domāšana #zināšanas",
+  "pl": "#filozofia #stoicyzm #myślenie #wiedza",
+  "pt-BR": "#filosofia #estoicismo #mentalidade #conhecimento",
+  "sk": "#filozofia #stoicizmus #myslenie #nika",
+  "sr": "#filozofija #stoicizam #razmišljanje #znanje",
+  "sv": "#filosofi #stoicism #mindset #kunskap"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -33,6 +65,86 @@
     "titre": "anladığında başka vuran 5 felsefi fikir",
     "image": "images/cerveau-34.jpg",
     "legende": "(altıncı bölüm)"
+   },
+   "bg": {
+    "titre": "5 философски идеи, които те удрят, щом ги разбереш",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(част шеста)"
+   },
+   "cs": {
+    "titre": "5 filozofických myšlenek, které tě fakt trefí, až je pochopíš",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(šestý díl)"
+   },
+   "de": {
+    "titre": "5 ideen aus der philosophie, die richtig einschlagen",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(teil sechs)"
+   },
+   "el": {
+    "titre": "5 φιλοσοφικές ιδέες που σε χτυπούν όταν τις καταλάβεις",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(μέρος έκτο)"
+   },
+   "es-419": {
+    "titre": "5 ideas filosóficas que te pegan cuando las entiendes",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(parte seis)"
+   },
+   "fi": {
+    "titre": "5 filosofista ideaa, jotka iskevät, kun ymmärrät ne",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(osa kuusi)"
+   },
+   "fr": {
+    "titre": "5 idées de philo qui frappent fort une fois comprises",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(partie six)"
+   },
+   "hr": {
+    "titre": "5 filozofskih ideja koje te pogode kad ih shvatiš",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(šesti dio)"
+   },
+   "hu": {
+    "titre": "5 filozófiai gondolat, ami betalál, ha megérted",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(hatodik rész)"
+   },
+   "lt": {
+    "titre": "5 filosofinės idėjos, kurios trenkia, kai jas supranti",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(šešta dalis)"
+   },
+   "lv": {
+    "titre": "5 filozofijas idejas, kas trāpa, kad tās saproti",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(sestā daļa)"
+   },
+   "pl": {
+    "titre": "5 idei filozoficznych, które uderzają, gdy je zrozumiesz",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(część szósta)"
+   },
+   "pt-BR": {
+    "titre": "5 ideias da filosofia que batem diferente",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(parte seis)"
+   },
+   "sk": {
+    "titre": "5 filozofických myšlienok, ktoré ťa trafia, keď ich pochopíš",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(šiesta časť)"
+   },
+   "sr": {
+    "titre": "5 filozofskih ideja koje te pogode kad ih shvatiš",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(šesti deo)"
+   },
+   "sv": {
+    "titre": "5 filosofiska idéer som slår till när du väl fattar dem",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(del sex)"
    }
   },
   {
@@ -51,6 +163,86 @@
     "titre": "Panta rhei",
     "texte": "herakleitos, mö 500 civarı: aynı nehre iki kez giremezsin, çünkü ne su aynı sudur ne de sen aynı kişisin",
     "image": "images/riviere.jpg"
+   },
+   "bg": {
+    "titre": "Panta rhei",
+    "texte": "хераклит, около 500 г. пр. хр.: не можеш да влезеш два пъти в една и съща река, защото водата не е същата, а и ти не си същият",
+    "image": "images/riviere.jpg"
+   },
+   "cs": {
+    "titre": "Panta rhei",
+    "texte": "hérakleitos, kolem roku 500 př. n. l.: do stejné řeky nevstoupíš dvakrát, protože to není stejná voda a ty nejsi stejný člověk",
+    "image": "images/riviere.jpg"
+   },
+   "de": {
+    "titre": "Panta rhei",
+    "texte": "heraklit, um 500 v. chr.: du kannst nicht zweimal in denselben fluss steigen, weil es nicht dasselbe wasser ist und du nicht derselbe mensch bist",
+    "image": "images/riviere.jpg"
+   },
+   "el": {
+    "titre": "Τα πάντα ρει",
+    "texte": "ηράκλειτος, γύρω στο 500 π.χ.: δεν μπορείς να μπεις δύο φορές στο ίδιο ποτάμι, γιατί δεν είναι το ίδιο νερό και δεν είσαι ο ίδιος άνθρωπος",
+    "image": "images/riviere.jpg"
+   },
+   "es-419": {
+    "titre": "Panta rhei",
+    "texte": "heráclito, hacia el 500 a. c.: no puedes meterte dos veces en el mismo río, porque no es la misma agua y tú no eres la misma persona",
+    "image": "images/riviere.jpg"
+   },
+   "fi": {
+    "titre": "Panta rhei",
+    "texte": "herakleitos, noin 500 eaa.: et voi astua samaan jokeen kahdesti, koska se ei ole samaa vettä etkä sinä ole sama ihminen",
+    "image": "images/riviere.jpg"
+   },
+   "fr": {
+    "titre": "Panta rhei",
+    "texte": "héraclite, vers 500 av. j.-c. : on ne se baigne jamais deux fois dans le même fleuve, car ce n'est pas la même eau, et tu n'es plus la même personne",
+    "image": "images/riviere.jpg"
+   },
+   "hr": {
+    "titre": "Panta rhei",
+    "texte": "heraklit, oko 500. pr. kr.: ne možeš dvaput ući u istu rijeku, jer to nije ista voda, a ni ti nisi ista osoba",
+    "image": "images/riviere.jpg"
+   },
+   "hu": {
+    "titre": "Panta rhei",
+    "texte": "hérakleitosz, i. e. 500 körül: nem léphetsz kétszer ugyanabba a folyóba, mert nem ugyanaz a víz, és te sem ugyanaz az ember vagy",
+    "image": "images/riviere.jpg"
+   },
+   "lt": {
+    "titre": "Panta rhei",
+    "texte": "herakleitas, apie 500 m. pr. kr.: negali du kartus įbristi į tą pačią upę, nes tai ne tas pats vanduo ir tu nebe tas pats žmogus",
+    "image": "images/riviere.jpg"
+   },
+   "lv": {
+    "titre": "Panta rhei",
+    "texte": "hēraklīts, ap 500. g. p. m. ē.: tu nevari divreiz iekāpt vienā upē, jo tas nav tas pats ūdens, un tu neesi tas pats cilvēks",
+    "image": "images/riviere.jpg"
+   },
+   "pl": {
+    "titre": "Panta rhei",
+    "texte": "heraklit, około 500 p.n.e.: nie wejdziesz dwa razy do tej samej rzeki, bo to nie ta sama woda i ty nie jesteś tą samą osobą",
+    "image": "images/riviere.jpg"
+   },
+   "pt-BR": {
+    "titre": "Panta rhei",
+    "texte": "heráclito, por volta de 500 a.c.: você não entra duas vezes no mesmo rio, porque não é a mesma água e você não é a mesma pessoa",
+    "image": "images/riviere.jpg"
+   },
+   "sk": {
+    "titre": "Panta rhei",
+    "texte": "herakleitos, okolo roku 500 pred n. l.: do tej istej rieky nevstúpiš dvakrát, lebo to nie je tá istá voda a ty nie si ten istý človek",
+    "image": "images/riviere.jpg"
+   },
+   "sr": {
+    "titre": "Panta rhei",
+    "texte": "heraklit, oko 500. p. n. e.: ne možeš dvaput ući u istu reku, jer to nije ista voda, a ni ti nisi ista osoba",
+    "image": "images/riviere.jpg"
+   },
+   "sv": {
+    "titre": "Panta rhei",
+    "texte": "herakleitos, runt 500 f.kr.: du kan inte kliva ner i samma flod två gånger, för det är inte samma vatten och du är inte samma person",
+    "image": "images/riviere.jpg"
    }
   },
   {
@@ -68,6 +260,86 @@
    "tr": {
     "titre": "Düşünüyorum, öyleyse varım",
     "texte": "1637'de descartes şüphe edebileceği her şeyden şüphe etmeye karar verdi. ayakta kalan tek şey: şüphe ettiği gerçeği. demek ki var olmalıydı",
+    "image": "images/bougie-plume.jpg"
+   },
+   "bg": {
+    "titre": "Мисля, следователно съществувам",
+    "texte": "през 1637 г. декарт решава да се съмнява във всичко, в което може. единственото, което остава: фактът, че се съмнява. значи трябва да съществува",
+    "image": "images/bougie-plume.jpg"
+   },
+   "cs": {
+    "titre": "Myslím, tedy jsem",
+    "texte": "v roce 1637 se descartes rozhodl pochybovat o všem, o čem šlo. jediné, co zůstalo stát: to, že pochybuje. takže musel existovat",
+    "image": "images/bougie-plume.jpg"
+   },
+   "de": {
+    "titre": "Ich denke, also bin ich",
+    "texte": "1637 beschloss descartes, an allem zu zweifeln, was er konnte. übrig blieb nur: dass er zweifelte. also musste er existieren",
+    "image": "images/bougie-plume.jpg"
+   },
+   "el": {
+    "titre": "Σκέφτομαι, άρα υπάρχω",
+    "texte": "το 1637 ο ντεκάρτ αποφάσισε να αμφισβητήσει ό,τι μπορούσε. το μόνο που έμεινε όρθιο: ότι αμφέβαλλε. άρα έπρεπε να υπάρχει",
+    "image": "images/bougie-plume.jpg"
+   },
+   "es-419": {
+    "titre": "Pienso, luego existo",
+    "texte": "en 1637 descartes decidió dudar de todo lo que pudiera. lo único que quedó en pie: que estaba dudando. así que tenía que existir",
+    "image": "images/bougie-plume.jpg"
+   },
+   "fi": {
+    "titre": "Ajattelen, siis olen",
+    "texte": "vuonna 1637 descartes päätti epäillä kaikkea, mitä pystyi. ainoa, mikä jäi jäljelle: se, että hän epäili. siis hänen oli pakko olla olemassa",
+    "image": "images/bougie-plume.jpg"
+   },
+   "fr": {
+    "titre": "Je pense, donc je suis",
+    "texte": "en 1637, descartes décide de douter de tout ce qu'il peut. la seule chose qui reste debout : le fait qu'il doute. donc il doit exister",
+    "image": "images/bougie-plume.jpg"
+   },
+   "hr": {
+    "titre": "Mislim, dakle jesam",
+    "texte": "1637. descartes je odlučio sumnjati u sve što može. jedino što je ostalo: činjenica da sumnja. dakle morao je postojati",
+    "image": "images/bougie-plume.jpg"
+   },
+   "hu": {
+    "titre": "Gondolkodom, tehát vagyok",
+    "texte": "1637-ben descartes elhatározta, hogy mindenben kételkedik, amiben csak lehet. egyetlen dolog maradt: hogy kételkedik. tehát léteznie kellett",
+    "image": "images/bougie-plume.jpg"
+   },
+   "lt": {
+    "titre": "Mąstau, vadinasi, esu",
+    "texte": "1637 m. dekartas nusprendė abejoti viskuo, kuo tik galėjo. liko tik vienas dalykas: tai, kad jis abejoja. vadinasi, jis turėjo egzistuoti",
+    "image": "images/bougie-plume.jpg"
+   },
+   "lv": {
+    "titre": "Es domāju, tātad es esmu",
+    "texte": "1637. gadā dekarts nolēma apšaubīt visu, ko vien varēja. palika tikai viens: tas, ka viņš šaubās. tātad viņam bija jāeksistē",
+    "image": "images/bougie-plume.jpg"
+   },
+   "pl": {
+    "titre": "Myślę, więc jestem",
+    "texte": "w 1637 kartezjusz postanowił wątpić we wszystko, w co się dało. jedno zostało: to, że wątpi. więc musiał istnieć",
+    "image": "images/bougie-plume.jpg"
+   },
+   "pt-BR": {
+    "titre": "Penso, logo existo",
+    "texte": "em 1637 descartes decidiu duvidar de tudo que pudesse. a única coisa que ficou de pé: o fato de estar duvidando. então ele tinha que existir",
+    "image": "images/bougie-plume.jpg"
+   },
+   "sk": {
+    "titre": "Myslím, teda som",
+    "texte": "v roku 1637 sa descartes rozhodol pochybovať o všetkom, o čom sa dalo. jediné, čo ostalo: to, že pochybuje. takže musel existovať",
+    "image": "images/bougie-plume.jpg"
+   },
+   "sr": {
+    "titre": "Mislim, dakle postojim",
+    "texte": "1637. dekart je odlučio da sumnja u sve što može. ostalo je samo jedno: to što sumnja. dakle, morao je da postoji",
+    "image": "images/bougie-plume.jpg"
+   },
+   "sv": {
+    "titre": "Jag tänker, alltså är jag",
+    "texte": "1637 bestämde sig descartes för att tvivla på allt han kunde. det enda som stod kvar: att han tvivlade. alltså måste han finnas",
     "image": "images/bougie-plume.jpg"
    }
   },
@@ -88,6 +360,86 @@
     "titre": "Sophia'da günde bir ders",
     "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. günde bir büyük fikir",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. по една голяма идея на ден",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. jedna velká myšlenka denně",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten, eine lektion von einem echten professor, dann ein quiz, damit es hängen bleibt. eine große idee am tag",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. μία μεγάλη ιδέα τη μέρα",
+    "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. una gran idea al día",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. yksi iso idea päivässä",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes, une leçon écrite par un vrai prof, puis un quiz pour que ça reste. une grande idée par jour",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. jedna velika ideja dnevno",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "10 perc, egy valódi professzor által írt lecke, aztán egy kvíz, hogy megmaradjon. napi egy nagy gondolat",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada testas, kad įsimintų. viena didelė idėja per dieną",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, pēc tam tests, lai paliek atmiņā. viena liela ideja dienā",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało w głowie. jedna wielka idea dziennie",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "10 minutos, uma lição escrita por um professor de verdade, depois um quiz pra fixar. uma grande ideia por dia",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. jedna veľká myšlienka denne",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. jedna velika ideja dnevno",
+    "telephone": "cours"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "10 minuter, en lektion skriven av en riktig professor, sedan ett quiz så att det fastnar. en stor idé om dagen",
+    "telephone": "cours"
    }
   },
   {
@@ -106,6 +458,86 @@
     "titre": "Basit zevkler",
     "texte": "epikuros hazla ünlüdür ama ekmek ve suyla yaşardı ve biraz peynirin ona ziyafet gibi geldiğini söylerdi. mesele: daha az ihtiyaç, daha çok keyif",
     "image": "images/pain-eau.jpg"
+   },
+   "bg": {
+    "titre": "Простите удоволствия",
+    "texte": "епикур е известен с удоволствието, но живее на хляб и вода и казва, че малко гърне сирене е пир. идеята му: нуждай се от по-малко, радвай се повече",
+    "image": "images/pain-eau.jpg"
+   },
+   "cs": {
+    "titre": "Prosté radosti",
+    "texte": "epikúros je slavný kvůli potěšení, ale žil o chlebu a vodě a říkal, že hrnek sýra je hostina. pointa: potřebuj míň, užívej si víc",
+    "image": "images/pain-eau.jpg"
+   },
+   "de": {
+    "titre": "Einfache freuden",
+    "texte": "epikur ist für den genuss bekannt, lebte aber von brot und wasser und nannte ein töpfchen käse ein festmahl. sein punkt: weniger brauchen, mehr genießen",
+    "image": "images/pain-eau.jpg"
+   },
+   "el": {
+    "titre": "Απλές απολαύσεις",
+    "texte": "ο επίκουρος είναι γνωστός για την ηδονή, αλλά ζούσε με ψωμί και νερό και έλεγε ότι λίγο τυρί είναι γιορτή. το νόημα: χρειάσου λιγότερα, απόλαυσε περισσότερα",
+    "image": "images/pain-eau.jpg"
+   },
+   "es-419": {
+    "titre": "Placeres simples",
+    "texte": "epicuro es famoso por el placer, pero vivía de pan y agua y decía que un poquito de queso era un banquete. su idea: necesita menos, disfruta más",
+    "image": "images/pain-eau.jpg"
+   },
+   "fi": {
+    "titre": "Yksinkertaiset ilot",
+    "texte": "epikuros tunnetaan nautinnosta, mutta hän eli leivällä ja vedellä ja sanoi pientä juustoruukkua juhla-ateriaksi. pointti: tarvitse vähemmän, nauti enemmän",
+    "image": "images/pain-eau.jpg"
+   },
+   "fr": {
+    "titre": "Les plaisirs simples",
+    "texte": "épicure est célèbre pour le plaisir, mais il vivait de pain et d'eau et disait qu'un petit pot de fromage était un festin. son idée : avoir besoin de moins, profiter de plus",
+    "image": "images/pain-eau.jpg"
+   },
+   "hr": {
+    "titre": "Jednostavni užici",
+    "texte": "epikur je poznat po užitku, ali živio je na kruhu i vodi i govorio da je lončić sira gozba. poanta: trebaj manje, uživaj više",
+    "image": "images/pain-eau.jpg"
+   },
+   "hu": {
+    "titre": "Egyszerű örömök",
+    "texte": "epikurosz a gyönyörről híres, de kenyéren és vízen élt, és azt mondta, egy kis bögre sajt maga a lakoma. a lényeg: kevesebb kell, többet élvezel",
+    "image": "images/pain-eau.jpg"
+   },
+   "lt": {
+    "titre": "Paprasti malonumai",
+    "texte": "epikūras garsus malonumu, bet gyveno duona ir vandeniu ir sakė, kad puodelis sūrio yra puota. mintis: reikėk mažiau, mėgaukis daugiau",
+    "image": "images/pain-eau.jpg"
+   },
+   "lv": {
+    "titre": "Vienkārši prieki",
+    "texte": "epikūrs ir slavens ar baudu, bet dzīvoja uz maizes un ūdens un teica, ka mazs siera podiņš ir dzīres. doma: vajadzēt mazāk, baudīt vairāk",
+    "image": "images/pain-eau.jpg"
+   },
+   "pl": {
+    "titre": "Proste przyjemności",
+    "texte": "epikur słynie z przyjemności, ale żył o chlebie i wodzie i mówił, że garnuszek sera to uczta. sens: potrzebuj mniej, ciesz się bardziej",
+    "image": "images/pain-eau.jpg"
+   },
+   "pt-BR": {
+    "titre": "Prazeres simples",
+    "texte": "epicuro é famoso pelo prazer, mas vivia de pão e água e dizia que um potinho de queijo era um banquete. a ideia: precise de menos, aproveite mais",
+    "image": "images/pain-eau.jpg"
+   },
+   "sk": {
+    "titre": "Jednoduché radosti",
+    "texte": "epikuros je slávny pôžitkom, ale žil o chlebe a vode a hovoril, že hrnček syra je hostina. pointa: potrebuj menej, užívaj si viac",
+    "image": "images/pain-eau.jpg"
+   },
+   "sr": {
+    "titre": "Jednostavna zadovoljstva",
+    "texte": "epikur je poznat po uživanju, ali je živeo na hlebu i vodi i govorio da je posudica sira gozba. poenta: treba ti manje, uživaj više",
+    "image": "images/pain-eau.jpg"
+   },
+   "sv": {
+    "titre": "Enkla nöjen",
+    "texte": "epikuros är känd för njutning, men levde på bröd och vatten och sa att en liten kruka ost var en fest. poängen: behöv mindre, njut mer",
+    "image": "images/pain-eau.jpg"
    }
   },
   {
@@ -123,6 +555,86 @@
    "tr": {
     "titre": "Önceden acı çekmek",
     "texte": "seneca, 13. mektup: gerçekte olduğundan daha sık hayalimizde acı çekeriz. bu gece korktuğun şeylerin çoğu hayal ettiğin gibi olmayacak",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "bg": {
+    "titre": "Страдание предварително",
+    "texte": "сенека, писмо 13: страдаме по-често във въображението, отколкото в реалността. повечето от това, от което се страхуваш тази вечер, няма да стане така, както си го представяш",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "cs": {
+    "titre": "Trpět předem",
+    "texte": "seneca, dopis 13: trpíme častěji v představách než ve skutečnosti. většina toho, čeho se dnes večer bojíš, nedopadne tak, jak si to představuješ",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "de": {
+    "titre": "Leiden im voraus",
+    "texte": "seneca, brief 13: wir leiden öfter in der vorstellung als in der wirklichkeit. das meiste, wovor du heute abend angst hast, passiert nicht so, wie du es dir ausmalst",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "el": {
+    "titre": "Υποφέρουμε προκαταβολικά",
+    "texte": "σενέκας, επιστολή 13: υποφέρουμε πιο συχνά στη φαντασία παρά στην πραγματικότητα. τα περισσότερα που φοβάσαι απόψε δεν θα γίνουν όπως τα φαντάζεσαι",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "es-419": {
+    "titre": "Sufrir por adelantado",
+    "texte": "séneca, carta 13: sufrimos más seguido en la imaginación que en la realidad. casi nada de lo que te da miedo esta noche va a pasar como te lo imaginas",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "fi": {
+    "titre": "Kärsimys etukäteen",
+    "texte": "seneca, kirje 13: kärsimme useammin mielikuvituksessa kuin todellisuudessa. suurin osa siitä, mitä pelkäät tänä iltana, ei tapahdu niin kuin kuvittelet",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "fr": {
+    "titre": "Souffrir d'avance",
+    "texte": "sénèque, lettre 13 : nous souffrons plus souvent en imagination qu'en réalité. la plupart de ce qui te fait peur ce soir n'arrivera pas comme tu l'imagines",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "hr": {
+    "titre": "Patnja unaprijed",
+    "texte": "seneka, pismo 13: češće patimo u mašti nego u stvarnosti. većina onoga čega se večeras bojiš neće se dogoditi onako kako zamišljaš",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "hu": {
+    "titre": "Előre szenvedni",
+    "texte": "seneca, 13. levél: gyakrabban szenvedünk képzeletben, mint a valóságban. amitől ma este félsz, annak nagy része nem úgy történik, ahogy elképzeled",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "lt": {
+    "titre": "Kentėti iš anksto",
+    "texte": "seneka, 13 laiškas: dažniau kenčiame vaizduotėje nei tikrovėje. didžioji dalis to, ko šįvakar bijai, neįvyks taip, kaip įsivaizduoji",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "lv": {
+    "titre": "Ciest jau iepriekš",
+    "texte": "seneka, 13. vēstule: mēs biežāk ciešam iztēlē nekā īstenībā. lielākā daļa no tā, no kā šovakar baidies, nenotiks tā, kā tu iedomājies",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "pl": {
+    "titre": "Cierpienie na zapas",
+    "texte": "seneka, list 13: częściej cierpimy w wyobraźni niż w rzeczywistości. większość tego, czego boisz się dziś wieczorem, nie wydarzy się tak, jak to sobie wyobrażasz",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "pt-BR": {
+    "titre": "Sofrer por antecipação",
+    "texte": "sêneca, carta 13: sofremos mais na imaginação do que na realidade. quase tudo que te dá medo hoje à noite não vai acontecer do jeito que você imagina",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "sk": {
+    "titre": "Trpieť vopred",
+    "texte": "seneca, list 13: trpíme častejšie v predstavách než v skutočnosti. väčšina toho, čoho sa dnes večer bojíš, sa nestane tak, ako si predstavuješ",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "sr": {
+    "titre": "Patnja unapred",
+    "texte": "seneka, pismo 13: češće patimo u mašti nego u stvarnosti. većina onoga čega se večeras plašiš neće se desiti onako kako zamišljaš",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "sv": {
+    "titre": "Lida i förväg",
+    "texte": "seneca, brev 13: vi lider oftare i fantasin än i verkligheten. det mesta du är rädd för i kväll kommer inte att hända så som du föreställer dig",
     "image": "images/lectrice-endormie.jpg"
    }
   }

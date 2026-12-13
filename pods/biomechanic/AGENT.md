@@ -143,6 +143,11 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - encore écartés : le sapin de @evofaceprime (136 k), les testostérone de @katana_959 (153 k) et de @testo.cat (119 k, une vraie tier list mais 100 % hormones).
 
   Les items d'un modèle qui sont faux (« l'eau du robinet est mauvaise ») se corrigent avec nos faits, et une appli concurrente du collage ne se reprend jamais. Les photos `fd-*` et `gu-*` ne reviennent pas avant le 26/12, ni `55e23e16`, `08a2703e`, `c555349c` (10/12) avant le 24/12.
+- **Le 13/12** :
+  - livrés : bm-035 Brain Food (« Eyes / Skin / Brain / Energy » de @evofaceprime, 104,5 k) et bm-034 Nutrient (« Calcium / Potassium / Vitamin A / Protein » de @katana_959, 62,3 k) ;
+  - écartés : @testo.cat 45,4 k et 15,1 k (routines testostérone), et le 186 k de @thebiomechanic (#supplements).
+
+  `livrer` refuse aussi l'allemand « Dose » (boîte de conserve) : écris « Büchse ». La banque n'a aucune photo de foie sans texte. Les photos `nu-*` et `br-*` ne reviennent pas avant le 27/12.
 - **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail

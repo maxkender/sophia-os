@@ -52,6 +52,16 @@ rejette est validée toute seule 5 h après son dépôt.
 - **12/12** : sg-087 refait le post @for.xylp à 1,5 M (« 10/10 SKILLS TO LEARN INSTEAD DOOMSCROLLING » : rêve lucide, salto arrière, lancer un business, self-défense, cta C) en 15 langues, avec une couverture fr un peu variée (« PLUTÔT QUE DE ») pour ne pas reposter celle de sg-085. sg-088 refait « 10/10 Skills that makes you instantly cooler » (Rubik's cube, ballon sur le doigt, stylo, siffler avec les doigts, cta A) en 8 langues (fr, en, de, it, pt-BR, es, tr, pl). **Prochain cta : B.** Restent à refaire : son repost à 372,7 k (7676929019597589792, mêmes slides que sg-087) et le post à 11,4 k (7697274834459413793, mêmes compétences que sg-085). Ce sont presque des doublons, la même famille que sg-085 et sg-087 : un seul par jour, et jamais le même jour qu'un rattrapage de la famille « au lieu de scroller ».
 - **Rattrapages bloqués** : quand le haut de la liste n'a pas de vidéo native (sg-019 et sg-002 en et / lt), prends les suivants (#5, #6) pour faire tes 4 rattrapages du jour. Livrer seulement une partie des langues est permis : le reste revient dans la boîte.
 - **Chaînes à titres traduits (12/12)** : Brasil Trix, Basquete pra vida, Prosto z tablicy, Tekenen en Schilderen met Toon Nagtegaal, Buvesa, Family Nonsense, Howcast (hors en), Kirsche. Tony Jeffries Español, Psych2Go Español et UN POCO MEJOR / UM POUCO MELHOR / TrochuLepší / Un po' di più sont des doublages. Jamais aucune de ces chaînes.
+- **13/12** :
+  - Les langues du label ont changé (23 comptes) : sr, es-419, sv et da sont ajoutées, cs n'y est plus. Un post neuf part dans les langues de `npm run boite`.
+  - sg-089 refait le post @for.xylp à 11,4 k (rêve lucide, poirier, ours, argent à 15 ans, cta B) en 13 langues ; nl a été retirée faute de vidéo native sur l'ours.
+  - **Prochain cta : C.**
+  - Les deux posts @for.xylp qui restent sont des reposts de ce qu'on a déjà fait : 7676929019597589792 (372,7 k) a les mêmes slides que sg-087, et 7677272853175078176 (254,7 k) a le même Glow Up que sg-086. Ne les refais pas en double tant que la boîte ne l'exige pas ; si elle bloque, demande au chef de les écarter.
+- **@thefeedfilter** (relevé avec `npm run veille -- --comptes thefeedfilter`, sortie/veille/2026-12-13) :
+  - Format : fond crème, police à empattements, 3 ou 4 cartes YouTube avec un avis d'une ligne, et une slide d'appli à la fin (« notea », concurrente).
+  - Ses cartes sont des documentaires précis (philosophie de la sorcellerie, Orwell, Dante, idéologies politiques, les Troubles, l'Antarctique tropical). Hors de l'anglais, on ne trouve presque que des chaînes doublées (ExtinctZoo / ZooExtinto / ZoológicoExtinto / WymarłeZoo, SYMPA, GENIAL, SONNENSEITE…).
+  - À refaire seulement dans les langues où chaque sujet a une vraie vidéo native, en fr d'abord ; pas encore fait.
+- **Chaînes à titres traduits (13/12)** : 2Girls1CPU, Gian's Tech, Sofie Rozendaal, Mike Shake, Dr. Eric Berg (Türkçe). Jamais aucune de ces chaînes.
 
 ## Les règles d'un remake
 

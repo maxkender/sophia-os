@@ -14,7 +14,13 @@
     "de": "so trainierst du dein gehirn (laut neurowissenschaft)",
     "ro": "cum să-ți antrenezi creierul (după neuroștiință)",
     "hu": "hogyan eddzd az agyadat (az idegtudomány szerint)",
-    "es-419": "cómo entrenar tu cerebro (según la neurociencia)"
+    "es-419": "cómo entrenar tu cerebro (según la neurociencia)",
+    "en": "how to train your brain (according to neuroscience)",
+    "cs": "jak trénovat mozek (podle neurovědy)",
+    "pl": "jak trenować mózg (według neuronauki)",
+    "sr": "kako da treniraš mozak (prema neuronauci)",
+    "el": "πώς να εκπαιδεύσεις τον εγκεφαλο (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "beynini nasıl eği̇ti̇rsi̇n (sinirbilime göre)"
   },
   "legendes": {
     "es": "#cerebro #neurociencia #aprender #habitos #productividad",
@@ -24,7 +30,13 @@
     "de": "#gehirn #neurowissenschaft #lernen #gewohnheiten #produktivitaet",
     "ro": "#creier #neurostiinta #invatat #obiceiuri #productivitate",
     "hu": "#agy #idegtudomany #tanulas #szokasok #produktivitas",
-    "es-419": "#cerebro #neurociencia #aprender #habitos #productividad"
+    "es-419": "#cerebro #neurociencia #aprender #habitos #productividad",
+    "en": "#brain #neuroscience #learning #habits #productivity",
+    "cs": "#mozek #neuroveda #uceni #navyky #produktivita",
+    "pl": "#mozg #neuronauka #nauka #nawyki #produktywnosc",
+    "sr": "#mozak #neuronauka #ucenje #navike #produktivnost",
+    "el": "#εγκέφαλος #νευροεπιστήμη #μάθηση #συνήθειες #παραγωγικότητα",
+    "tr": "#beyin #sinirbilim #ogrenme #aliskanlik #verimlilik"
   },
   "musique": {
     "titre": "original sound",
@@ -93,6 +105,36 @@
         "haut": "cómo entrenar tu",
         "mot": "CEREBRO",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to train your",
+        "mot": "BRAIN",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak trénovat",
+        "mot": "MOZEK",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak trenować",
+        "mot": "MÓZG",
+        "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da treniraš",
+        "mot": "MOZAK",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να εκπαιδεύσεις τον",
+        "mot": "ΕΓΚΕΦΑΛΟ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "beynini nasıl",
+        "mot": "EĞİTİRSİN",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "en londres, **eleanor maguire** escaneó el cerebro de taxistas: tenían **más grande el hipocampo**, la zona de la memoria espacial. y más cuantos más años llevaban.",
           "tu cerebro **se adapta a lo que haces** cada día."
         ]
+      },
+      "en": {
+        "titre": "your brain changes.",
+        "paragraphes": [
+          "you think your brain **comes as is**: you're either smart or you're not.",
+          "in london, **eleanor maguire** scanned taxi drivers' brains: they had **a bigger hippocampus**, the area for spatial memory. and bigger the more years they'd driven.",
+          "your brain **adapts to what you do** every day."
+        ]
+      },
+      "cs": {
+        "titre": "tvůj mozek se mění.",
+        "paragraphes": [
+          "myslíš, že tvůj mozek **je dán předem**: buď jsi chytrý, nebo ne.",
+          "v londýně **eleanor maguire** skenovala mozky taxikářů: měli **větší hipokampus**, oblast prostorové paměti. a čím víc let jezdili, tím větší.",
+          "tvůj mozek se **přizpůsobuje tomu, co děláš** každý den."
+        ]
+      },
+      "pl": {
+        "titre": "twój mózg się zmienia.",
+        "paragraphes": [
+          "myślisz, że twój mózg **jest dany raz na zawsze**: albo jesteś mądry, albo nie.",
+          "w londynie **eleanor maguire** skanowała mózgi taksówkarzy: mieli **większy hipokamp**, obszar pamięci przestrzennej. i większy, im więcej lat jeździli.",
+          "twój mózg **dostosowuje się do tego, co robisz** każdego dnia."
+        ]
+      },
+      "sr": {
+        "titre": "tvoj mozak se menja.",
+        "paragraphes": [
+          "misliš da tvoj mozak **dolazi gotov**: ili si pametan, ili nisi.",
+          "u londonu je **eleanor megvajer** skenirala mozgove taksista: imali su **veći hipokampus**, deo za prostornu memoriju. i veći što su duže vozili.",
+          "tvoj mozak se **prilagođava onome što radiš** svaki dan."
+        ]
+      },
+      "el": {
+        "titre": "ο εγκέφαλος αλλάζει.",
+        "paragraphes": [
+          "νομίζεις ότι ο εγκέφαλός σου **έρχεται έτοιμος**: ή είσαι έξυπνος ή όχι.",
+          "στο λονδίνο, η **ελεάνορ μαγκουάιρ** σάρωσε τους εγκεφάλους οδηγών ταξί: είχαν **μεγαλύτερο ιππόκαμπο**, την περιοχή της χωρικής μνήμης. και μεγαλύτερο όσο περισσότερα χρόνια οδηγούσαν.",
+          "ο εγκέφαλός σου **προσαρμόζεται σε ό,τι κάνεις** κάθε μέρα."
+        ]
+      },
+      "tr": {
+        "titre": "beynin değişiyor.",
+        "paragraphes": [
+          "beyninin **hazır geldiğini** sanıyorsun: ya zekisin ya değilsin.",
+          "londra'da **eleanor maguire** taksi şoförlerinin beynini taradı: **hipokampusları daha büyüktü**, yani uzamsal belleğin alanı. ve ne kadar çok yıl sürdülerse o kadar büyüktü.",
+          "beynin her gün **yaptığına uyum sağlar**."
+        ]
       }
     },
     {
@@ -244,6 +334,54 @@
           "su materia gris **creció** en una zona que ve el movimiento. al dejarlo, **volvió a bajar**.",
           "lo que no usas, **se pierde**. lo que practicas, se queda."
         ]
+      },
+      "en": {
+        "titre": "learn something new",
+        "paragraphes": [
+          "in 2004, researchers asked people to **learn to juggle** for three months.",
+          "their gray matter **grew** in an area that sees movement. when they stopped, it **shrank back**.",
+          "what you don't use, **you lose**. what you practice, stays."
+        ]
+      },
+      "cs": {
+        "titre": "nauč se něco nového",
+        "paragraphes": [
+          "v roce 2004 vědci požádali lidi, aby se tři měsíce **učili žonglovat**.",
+          "jejich šedá hmota **narostla** v oblasti, která vidí pohyb. když přestali, **zase se zmenšila**.",
+          "co nepoužíváš, **ztratíš**. co procvičuješ, zůstane."
+        ]
+      },
+      "pl": {
+        "titre": "naucz się czegoś nowego",
+        "paragraphes": [
+          "w 2004 roku badacze poprosili ludzi, by przez trzy miesiące **uczyli się żonglować**.",
+          "ich istota szara **urosła** w obszarze, który widzi ruch. gdy przestali, **znów się zmniejszyła**.",
+          "czego nie używasz, **tracisz**. co ćwiczysz, zostaje."
+        ]
+      },
+      "sr": {
+        "titre": "nauči nešto novo",
+        "paragraphes": [
+          "2004. su istraživači zamolili ljude da tri meseca **uče da žongliraju**.",
+          "njihova siva masa **porasla je** u delu koji vidi pokret. kad su prestali, **ponovo se smanjila**.",
+          "što ne koristiš, **gubiš**. što vežbaš, ostaje."
+        ]
+      },
+      "el": {
+        "titre": "μάθε κάτι νέο",
+        "paragraphes": [
+          "το 2004, ερευνητές ζήτησαν από ανθρώπους να **μάθουν ζογκλέρικ** για τρεις μήνες.",
+          "η φαιά τους ουσία **μεγάλωσε** σε μια περιοχή που βλέπει την κίνηση. όταν σταμάτησαν, **μίκρυνε ξανά**.",
+          "ό,τι δεν χρησιμοποιείς, **το χάνεις**. ό,τι εξασκείς, μένει."
+        ]
+      },
+      "tr": {
+        "titre": "yeni bir şey öğren",
+        "paragraphes": [
+          "2004'te araştırmacılar insanlardan üç ay boyunca **hokkabazlık öğrenmelerini** istedi.",
+          "gri maddeleri hareketi gören bir bölgede **büyüdü**. bıraktıklarında **yeniden küçüldü**.",
+          "kullanmadığını **kaybedersin**. çalıştığın kalır."
+        ]
       }
     },
     {
@@ -315,6 +453,54 @@
           "tu cerebro se entrena con **cosas nuevas**, no con el mismo vídeo de siempre.",
           "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, geopolítica, economía.",
           "**10 minutos y un quiz**. cada día, algo que ayer no sabía."
+        ]
+      },
+      "en": {
+        "titre": "a new topic every day",
+        "paragraphes": [
+          "your brain trains on **new things**, not on the same old video.",
+          "at night, instead of opening tiktok, i do **the lesson of the day in the Sophia app**: history, philosophy, science, geopolitics, economics.",
+          "**10 minutes and a quiz**. every day, something i didn't know yesterday."
+        ]
+      },
+      "cs": {
+        "titre": "nové téma každý den",
+        "paragraphes": [
+          "tvůj mozek se trénuje na **nových věcech**, ne na stále stejném videu.",
+          "večer místo tiktoku dělám **lekci dne v aplikaci Sophia**: historie, filozofie, věda, geopolitika, ekonomie.",
+          "**10 minut a kvíz**. každý den něco, co jsem včera nevěděl."
+        ]
+      },
+      "pl": {
+        "titre": "nowy temat codziennie",
+        "paragraphes": [
+          "twój mózg trenuje na **nowych rzeczach**, nie na tym samym filmiku.",
+          "wieczorem zamiast otwierać tiktoka robię **lekcję dnia w aplikacji Sophia**: historia, filozofia, nauka, geopolityka, ekonomia.",
+          "**10 minut i quiz**. codziennie coś, czego wczoraj nie wiedziałem."
+        ]
+      },
+      "sr": {
+        "titre": "nova tema svaki dan",
+        "paragraphes": [
+          "tvoj mozak se trenira **novim stvarima**, a ne istim starim snimkom.",
+          "uveče umesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: istorija, filozofija, nauka, geopolitika, ekonomija.",
+          "**10 minuta i kviz**. svaki dan nešto što juče nisam znao."
+        ]
+      },
+      "el": {
+        "titre": "ένα νέο θέμα κάθε μέρα",
+        "paragraphes": [
+          "ο εγκέφαλός σου εκπαιδεύεται με **νέα πράγματα**, όχι με το ίδιο βίντεο.",
+          "το βράδυ, αντί να ανοίξω το tiktok, κάνω **το μάθημα της ημέρας στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, οικονομία.",
+          "**10 λεπτά και ένα κουίζ**. κάθε μέρα, κάτι που χθες δεν ήξερα."
+        ]
+      },
+      "tr": {
+        "titre": "her gün yeni bir konu",
+        "paragraphes": [
+          "beynin **yeni şeylerle** eğitilir, hep aynı videoyla değil.",
+          "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, jeopolitik, ekonomi.",
+          "**10 dakika ve bir test**. her gün dün bilmediğim bir şey."
         ]
       }
     },
@@ -391,6 +577,54 @@
           "en un estudio de 2011, unos adultos mayores caminaron **40 minutos, tres veces por semana**, durante un año.",
           "su hipocampo **creció un 2%**. en el grupo que solo hizo estiramientos, siguió encogiendo.",
           "camina, aprende y duerme: **así se entrena un cerebro**."
+        ]
+      },
+      "en": {
+        "titre": "move.",
+        "paragraphes": [
+          "in a 2011 study, older adults walked **40 minutes, three times a week**, for a year.",
+          "their hippocampus **grew by 2%**. in the group that only did stretching, it kept shrinking.",
+          "walk, learn and sleep: **that's how you train a brain**."
+        ]
+      },
+      "cs": {
+        "titre": "hýbej se.",
+        "paragraphes": [
+          "ve studii z roku 2011 chodili starší lidé **40 minut, třikrát týdně**, celý rok.",
+          "jejich hipokampus **vzrostl o 2 %**. ve skupině, která jen protahovala, se dál zmenšoval.",
+          "choď, uč se a spi: **tak se trénuje mozek**."
+        ]
+      },
+      "pl": {
+        "titre": "rusz się.",
+        "paragraphes": [
+          "w badaniu z 2011 roku starsi dorośli chodzili **40 minut, trzy razy w tygodniu**, przez rok.",
+          "ich hipokamp **urósł o 2%**. w grupie, która tylko się rozciągała, dalej się kurczył.",
+          "chodź, ucz się i śpij: **tak trenuje się mózg**."
+        ]
+      },
+      "sr": {
+        "titre": "kreći se.",
+        "paragraphes": [
+          "u studiji iz 2011. stariji odrasli su hodali **40 minuta, tri puta nedeljno**, godinu dana.",
+          "njihov hipokampus **porastao je za 2%**. u grupi koja se samo istezala, nastavio je da se smanjuje.",
+          "hodaj, uči i spavaj: **tako se trenira mozak**."
+        ]
+      },
+      "el": {
+        "titre": "κινήσου.",
+        "paragraphes": [
+          "σε μια μελέτη του 2011, ηλικιωμένοι περπάτησαν **40 λεπτά, τρεις φορές την εβδομάδα**, για ένα χρόνο.",
+          "ο ιππόκαμπός τους **μεγάλωσε κατά 2%**. στην ομάδα που έκανε μόνο διατάσεις, συνέχισε να μικραίνει.",
+          "περπάτα, μάθε και κοιμήσου: **έτσι εκπαιδεύεται ένας εγκέφαλος**."
+        ]
+      },
+      "tr": {
+        "titre": "hareket et.",
+        "paragraphes": [
+          "2011'de yapılan bir çalışmada yaşlı yetişkinler bir yıl boyunca **haftada üç kez 40 dakika** yürüdü.",
+          "hipokampusları **%2 büyüdü**. yalnızca esneme yapan grupta küçülmeye devam etti.",
+          "yürü, öğren ve uyu: **beyin böyle eğitilir**."
         ]
       }
     },
@@ -471,6 +705,60 @@
           "dale cosas nuevas y **te lo devolverá**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **aprende algo nuevo hoy**."
+        ]
+      },
+      "en": {
+        "titre": "your brain isn't fixed.",
+        "paragraphes": [
+          "it changes with **what you do every day**.",
+          "give it new things and **it will pay you back**.",
+          "which one will you try first? comment the number.",
+          "save it and **learn something new today**."
+        ]
+      },
+      "cs": {
+        "titre": "tvůj mozek není pevný.",
+        "paragraphes": [
+          "mění se s tím, **co děláš každý den**.",
+          "dej mu nové věci a **odvděčí se ti**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **nauč se dnes něco nového**."
+        ]
+      },
+      "pl": {
+        "titre": "twój mózg nie jest stały.",
+        "paragraphes": [
+          "zmienia się z tym, **co robisz każdego dnia**.",
+          "daj mu nowe rzeczy, a **się odwdzięczy**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **naucz się dziś czegoś nowego**."
+        ]
+      },
+      "sr": {
+        "titre": "tvoj mozak nije zadat.",
+        "paragraphes": [
+          "menja se sa onim **što radiš svaki dan**.",
+          "daj mu nove stvari i **vratiće ti**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **nauči danas nešto novo**."
+        ]
+      },
+      "el": {
+        "titre": "δεν είναι στατικός.",
+        "paragraphes": [
+          "αλλάζει με **ό,τι κάνεις κάθε μέρα**.",
+          "δώσε του νέα πράγματα και **θα σου το ανταποδώσει**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **μάθε κάτι νέο σήμερα**."
+        ]
+      },
+      "tr": {
+        "titre": "beynin sabit değil.",
+        "paragraphes": [
+          "**her gün yaptığınla** değişir.",
+          "ona yeni şeyler ver, **karşılığını verir**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün yeni bir şey öğren**."
         ]
       }
     }

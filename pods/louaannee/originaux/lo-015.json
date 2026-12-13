@@ -1,0 +1,195 @@
+{
+  "source_id": "lo-015",
+  "compte": "louaannee_healthy",
+  "source": {
+    "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712890801583295777",
+    "vues": 49900,
+    "publie_le": "2026-11-27",
+    "accroche": "healthy snack ideas"
+  },
+  "type_bleo": "full_test",
+  "titre": "healthy snack ideas 🥑\n\n#healthysnacks #healthyfood #nutrition #snackideas #wellness",
+  "langue_source": "en",
+  "musique_titre": "Can't Get You out of My Head",
+  "musique_url": "https://www.tiktok.com/music/original-sound-222333046409191424",
+  "inspirations": [],
+  "notes": "D'après « Snack healthy » de @louaannee_healthy (49,9 k, 27/11) : un en-cas par slide sur fond clair, son nom en noir, ses ingrédients dessous. Images PROPRES sans IA : son texte rendu au fond (rangs) ; ses ingrédients de marque (Philadelphia, emballages) effacés en entier slides 2 et 5. Couverture (une célébrité) remplacée entièrement par la banque. Sa slide Ora jamais reprise ; la slide Calyra en dernier (slide_app). Sa slide 5 (crudités, emballages de marque sur toute la largeur) n est pas reprise.",
+  "images": {
+    "images/source/7712890801583295777/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712890801583295777",
+      "slide": 1
+    },
+    "images/source/7712890801583295777/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712890801583295777",
+      "slide": 2
+    },
+    "images/source/7712890801583295777/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712890801583295777",
+      "slide": 3
+    },
+    "images/source/7712890801583295777/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712890801583295777",
+      "slide": 4
+    },
+    "images/banque/bol-fraises-kiwi.jpg": {
+      "source": "banque",
+      "banque": "30a522d5-d3f4-489f-90bb-ba1f859913e3"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7712890801583295777/1.jpg",
+      "zones": [
+        {
+          "id": "p",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bol-fraises-kiwi.jpg"
+        }
+      ],
+      "texte_overlay": "healthy snack ideas",
+      "legende_banque": "a white bowl of strawberries and kiwi pieces",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-015/1.jpg",
+      "media_id": "26d5174e-9bf4-4bd7-800e-09ed1f27e349"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7712890801583295777/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "efface",
+          "box": [
+            0,
+            960,
+            1080,
+            87
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "objets",
+          "type": "efface",
+          "box": [
+            0,
+            1095,
+            1080,
+            825
+          ],
+          "efface": "rangs"
+        }
+      ],
+      "texte_overlay": "turkey roll-ups",
+      "legende_banque": "a plate of turkey and cucumber cream cheese roll-ups on a plain light background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-015/2.jpg",
+      "media_id": "3a2ae294-bef3-4feb-b03a-ac8103682377"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7712890801583295777/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "efface",
+          "box": [
+            0,
+            1122,
+            1080,
+            99
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "egg & avocado toast",
+      "legende_banque": "a plate of avocado toast with soft boiled eggs above a boiled egg, a slice of bread and avocado halves on a plain light background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-015/3.jpg",
+      "media_id": "26b02c9c-e01a-48ff-9385-6ab43c323d71"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7712890801583295777/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "efface",
+          "box": [
+            0,
+            1017,
+            1080,
+            175
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "avocado deviled eggs",
+      "legende_banque": "a platter of avocado deviled eggs above an egg carton and avocado halves on a plain light background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-015/4.jpg",
+      "media_id": "67b5bb14-00d7-4243-9927-b4f33dd68ad9"
+    },
+    {
+      "position": 5,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "don't forget to track your macros",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-015/5.jpg",
+      "media_id": "20fcc1c9-adc4-44e3-8ce3-55880deb7cb6"
+    }
+  ]
+}

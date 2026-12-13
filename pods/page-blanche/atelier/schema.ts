@@ -178,9 +178,11 @@ export async function rendreSchema(s: Schema, largeur: number, hauteur: number):
       ecrire(ctx, e.texte, e.x, e.y, e.l, e.taille, e);
     } else if (e.t === "boite") {
       if (e.fond) { ctx.fillStyle = e.fond; ctx.fillRect(e.x, e.y, e.l, e.h); }
-      ctx.strokeStyle = "#000000";
-      ctx.lineWidth = e.epaisseur ?? 2;
-      ctx.strokeRect(e.x, e.y, e.l, e.h);
+      if ((e.epaisseur ?? 2) > 0) {
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = e.epaisseur ?? 2;
+        ctx.strokeRect(e.x, e.y, e.l, e.h);
+      }
       if (e.texte) texteCentre(ctx, e.texte, e.x, e.y, e.l, e.h, e.taille ?? 22, e.couleur);
     } else if (e.t === "fleche") {
       fleche(ctx, e);

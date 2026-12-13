@@ -18,7 +18,11 @@
     "it": "Come fare della produttività una dipendenza",
     "hu": "Hogyan lesz a hatékonyság egy szenvedély",
     "tr": "Üretkenlik Nasıl Bağımlılığa Dönüşür",
-    "sk": "Ako z produktivity urobiť závislosť"
+    "sk": "Ako z produktivity urobiť závislosť",
+    "pt-BR": "como fazer da produtividade um vício",
+    "sr": "kako da produktivnost pretvoriš u zavisnost",
+    "cs": "Jak udělat z produktivity závislost",
+    "el": "Πώς να κάνεις την παραγωγικότητα εθισμό"
   },
   "legendes": {
     "en": "productivity gets easier when each finished task feels like a reward. here's how to set that up.\n\nsave this and try one of these today.\n\n#productivity #neuroscience #habits #focus #studytok",
@@ -30,7 +34,11 @@
     "it": "La produttività diventa più facile quando ogni compito finito ha il sapore di una ricompensa. Ecco come impostarla.\n\nSalvalo e prova una di queste idee oggi.\n\n#produttività #neuroscienze #abitudini #concentrazione #studytok",
     "hu": "A hatékonyság könnyebb lesz, ha minden befejezett feladat jutalomnak érződik. Így állíthatod be.\n\nMentsd el, és még ma próbálj ki egyet ezek közül.\n\n#hatékonyság #idegtudomány #szokások #fókusz #tanulás",
     "tr": "Üretkenlik, bitirdiğin her görev ödül gibi hissettirdiğinde kolaylaşır. Bunu şöyle kurarsın.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#üretkenlik #nörobilim #alışkanlık #odaklanma #studytok",
-    "sk": "Produktivita je ľahšia, keď sa každá dokončená úloha cíti ako odmena. Takto si to nastavíš.\n\nUlož si to a skús dnes jednu z týchto vecí.\n\n#produktivita #neurovedy #navyky #sustredenie #studytok"
+    "sk": "Produktivita je ľahšia, keď sa každá dokončená úloha cíti ako odmena. Takto si to nastavíš.\n\nUlož si to a skús dnes jednu z týchto vecí.\n\n#produktivita #neurovedy #navyky #sustredenie #studytok",
+    "pt-BR": "a produtividade fica mais fácil quando cada tarefa concluída parece uma recompensa. veja como montar isso.\n\nsalva esse post e testa uma dessas ideias hoje.\n\n#produtividade #neurociencia #habitos #foco #estudos",
+    "sr": "produktivnost postaje lakša kada svaki završeni zadatak deluje kao nagrada. evo kako to da podesiš.\n\nsačuvaj ovo i danas probaj jedno od ovoga.\n\n#produktivnost #neuronauka #navike #fokus #studytok",
+    "cs": "Produktivita je snazší, když se každý dokončený úkol cítí jako odměna. Tady je, jak to nastavit.\n\nUlož si to a dnes zkus jednu z těchto věcí.\n\n#produktivita #neurovedy #navyky #soustredeni #studytok",
+    "el": "Η παραγωγικότητα γίνεται πιο εύκολη όταν κάθε εργασία που τελειώνεις μοιάζει με ανταμοιβή. Να πώς το στήνεις.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#παραγωγικότητα #νευροεπιστήμη #συνήθειες #συγκέντρωση #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -125,6 +133,38 @@
           "svoju",
           "závislosť"
         ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "Como fazer da",
+          "produtividade",
+          "um",
+          "vício"
+        ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako da",
+          "produktivnost",
+          "pretvoriš u",
+          "Zavisnost"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Jak z",
+          "produktivity",
+          "udělat",
+          "závislost"
+        ]
+      },
+      "el": {
+        "lignes": [
+          "Πώς να κάνεις",
+          "την παραγωγικότητα",
+          "έναν",
+          "εθισμό"
+        ]
       }
     },
     {
@@ -186,6 +226,26 @@
         "titre": "Základy posilňovacej slučky",
         "intro": "Mozog si tvorí návyky tak, že spája opakovanú činnosť s odmenou, ktorá príde hneď. Dopamín je signál, že to stálo za to, takže správanie, ktoré sa stále oplatí, sa opakuje čoraz viac.",
         "suite": "Aby ťa práca vťahovala, premeň veľké úlohy na mikrocieľe, ktoré zvládneš za pár minút. Každý dokončený ti dá malú dávku odmeny a posilní dráhu k tomu ďalšiemu."
+      },
+      "pt-BR": {
+        "titre": "Fundamentos do Ciclo de Reforço",
+        "intro": "O cérebro cria hábitos ao ligar uma ação repetida a uma recompensa que chega logo em seguida. A dopamina é o sinal que diz que valeu a pena, então os comportamentos que continuam compensando são repetidos cada vez mais.",
+        "suite": "Para o trabalho viciar, divida tarefas grandes em micrometas que você termina em minutos. Cada uma concluída dá uma pequena dose de recompensa e fortalece o caminho até a próxima."
+      },
+      "sr": {
+        "titre": "Osnove Petlje Pojačanja",
+        "intro": "Mozak gradi navike tako što ponovljenu radnju veže za nagradu koja stiže odmah. Dopamin je signal koji kaže da je ovo vredelo truda, pa se ponašanja koja se stalno isplaćuju ponavljaju sve češće.",
+        "suite": "Da ti rad postane zarazan, veliki zadatak pretvori u mikro ciljeve koje možeš da završiš za nekoliko minuta. Svaki završeni daje mali udar nagrade, a to jača put ka sledećem."
+      },
+      "cs": {
+        "titre": "Základy smyčky posilování",
+        "intro": "Mozek si utváří návyky tak, že spojí opakovanou činnost s odměnou, která přijde hned. Dopamin je signál, že to stálo za námahu, a tak se chování, které se dál vyplácí, opakuje čím dál častěji.",
+        "suite": "Aby práce začala být návyková, rozděl velké úkoly na mikrocíle, které zvládneš za pár minut. Každý splněný ti dá malou dávku odměny a ta posiluje dráhu, která vede k tomu dalšímu."
+      },
+      "el": {
+        "titre": "Βασικά του Κύκλου Ενίσχυσης",
+        "intro": "Ο εγκέφαλος χτίζει συνήθειες συνδέοντας μια επαναλαμβανόμενη πράξη με μια ανταμοιβή που έρχεται αμέσως. Η ντοπαμίνη είναι το σήμα που λέει ότι άξιζε τον κόπο, γι' αυτό οι συμπεριφορές που συνεχίζουν να αποδίδουν επαναλαμβάνονται όλο και περισσότερο.",
+        "suite": "Για να νιώθεις τη δουλειά εθιστική, σπάσε τις μεγάλες εργασίες σε μικροστόχους που τελειώνουν σε λίγα λεπτά. Κάθε ολοκληρωμένος σου δίνει μια μικρή δόση ανταμοιβής και ενισχύει το μονοπάτι για τον επόμενο."
       }
     },
     {
@@ -247,6 +307,26 @@
         "titre": "Ako využiť stavy flow",
         "intro": "Flow vzniká, keď je úloha presne taká ťažká, aká je tvoja súčasná úroveň zručností. Prefrontálna kôra zostane zameraná na prácu, vnútorný kritik stíchne a námaha sa začne zdať ľahká.",
         "suite": "Odstráň prekážky ešte pred začiatkom. Otvor len súbory, ktoré potrebuješ, daj telefón mimo dosahu a vopred sa rozhodni pre prvý krok. S menej rušivými podnetmi sa mozog do úlohy ponorí oveľa rýchlejšie."
+      },
+      "pt-BR": {
+        "titre": "Aproveitando os Estados de Fluxo",
+        "intro": "O fluxo acontece quando a tarefa tem exatamente a dificuldade da sua habilidade atual. O córtex pré-frontal fica fixo no trabalho enquanto o crítico interno se cala, e o esforço começa a parecer leve.",
+        "suite": "Elimine o atrito antes de começar. Abra só os arquivos de que você precisa, deixe o celular fora de alcance e decida o primeiro passo com antecedência. Com menos estímulos concorrentes, o cérebro assume a tarefa com muito mais rapidez."
+      },
+      "sr": {
+        "titre": "Iskorišćavanje Protoka",
+        "intro": "Protok nastaje kada je zadatak tačno onoliko težak koliko je tvoje trenutno umeće. Prefrontalni korteks ostaje usredsređen na posao, unutrašnji kritičar utihne, a napor počinje da deluje lakše.",
+        "suite": "Ukloni smetnje pre početka. Otvori samo fajlove koji ti trebaju, stavi telefon van dohvata i unapred odluči o prvom koraku. Kad se manje stvari bori za pažnju, mozak se mnogo brže umiri u zadatku."
+      },
+      "cs": {
+        "titre": "Využití stavu toku",
+        "intro": "Tok nastává, když je úkol přesně tak těžký, jak vysoko je tvoje současná úroveň dovedností. Prefrontální kůra zůstává upnutá na práci, vnitřní kritik utichne a úsilí se začne zdát lehké.",
+        "suite": "Odstraň tření ještě před začátkem. Otevři jen to, co potřebuješ, dej telefon z dosahu a první krok si urči předem. S méně soupeřícími podněty se mozek do úkolu usadí mnohem rychleji."
+      },
+      "el": {
+        "titre": "Αξιοποίηση της Ροής",
+        "intro": "Η ροή εμφανίζεται όταν μια εργασία είναι ακριβώς τόσο δύσκολη όσο το τωρινό σου επίπεδο δεξιοτήτων. Ο προμετωπιαίος φλοιός μένει κλειδωμένος στη δουλειά, ο εσωτερικός κριτής σωπαίνει και η προσπάθεια αρχίζει να φαίνεται ελαφριά.",
+        "suite": "Καθάρισε τις τριβές πριν ξεκινήσεις. Άνοιξε μόνο τα αρχεία που χρειάζεσαι, βάλε το κινητό μακριά και αποφάσισε από πριν το πρώτο βήμα. Με λιγότερα ερεθίσματα να ανταγωνίζονται, ο εγκέφαλος μπαίνει στην εργασία πολύ πιο γρήγορα."
       }
     },
     {
@@ -300,6 +380,26 @@
         "titre": "Jedna lekcia denne",
         "intro": "Sophia mi dáva jednu lekciu denne, ktorú napísali skutoční profesori, a po nej malý kvíz. Dejiny, filozofia, veda, geopolitika, literatúra, ekonómia.",
         "suite": "10 minút denne a je to najľahší návyk, ktorý sa mi kedy podarilo udržať."
+      },
+      "pt-BR": {
+        "titre": "Uma Lição por Dia",
+        "intro": "A Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. História, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "10 minutos por dia, e é o hábito mais fácil que eu já mantive."
+      },
+      "sr": {
+        "titre": "Lekcija Dnevno",
+        "intro": "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori, a posle nje sledi mali kviz. Istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "10 minuta dnevno, i to je najlakša navika u mom životu."
+      },
+      "cs": {
+        "titre": "Lekce na každý den",
+        "intro": "Sophia mi dává jednu lekci denně, kterou napsali skuteční profesoři, a po ní malý kvíz. Dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "10 minut denně a je to nejsnazší návyk, který mi kdy vydržel."
+      },
+      "el": {
+        "titre": "Ένα Μάθημα τη Μέρα",
+        "intro": "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ μετά. Ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+        "suite": "10 λεπτά τη μέρα, και είναι η πιο εύκολη συνήθεια που έχω κρατήσει ποτέ."
       }
     },
     {
@@ -358,6 +458,26 @@
         "titre": "Budovanie udržateľných návykov",
         "intro": "Stály výkon závisí od hospodárenia s obmedzenou zásobou duševnej energie počas dňa. Plánovaný oddych zastaví vyčerpanie skôr, než sa nahromadí, a dá nervovým okruhom čas na úplné zotavenie.",
         "suite": "Deň meraj jasnými výsledkami, nie hodinami za stolom. Konkrétny výsledok potvrdí pokrok a udrží chuť úlohu opakovať."
+      },
+      "pt-BR": {
+        "titre": "Construção de Hábitos Sustentáveis",
+        "intro": "A produção constante depende de administrar um estoque limitado de energia mental ao longo do dia. O descanso planejado evita o esgotamento antes que ele se acumule e dá aos circuitos neurais o tempo de que precisam para se recuperar de verdade.",
+        "suite": "Avalie o dia pelos resultados claros, não pelas horas na mesa. Ver algo concreto pronto confirma o progresso e mantém viva a vontade de repetir a tarefa."
+      },
+      "sr": {
+        "titre": "Izgradnja Održivih Navika",
+        "intro": "Ujednačen učinak zavisi od upravljanja ograničenom zalihom mentalne energije tokom dana. Planiran odmor sprečava iscrpljenost pre nego što se nakupi i daje neuronskim krugovima vremena da se potpuno oporave.",
+        "suite": "Dan meri jasnim rezultatima, a ne satima provedenim za stolom. Konkretan rezultat potvrđuje napredak i održava želju da zadatak ponoviš."
+      },
+      "cs": {
+        "titre": "Udržitelné budování návyků",
+        "intro": "Stálý výkon závisí na hospodaření s omezenou zásobou mentální energie během dne. Plánovaný odpočinek zastaví vyčerpání dřív, než se nahromadí, a dá nervovým okruhům čas se plně zotavit.",
+        "suite": "Úspěch dne měř jasnými výsledky, ne hodinami u stolu. Vidět konkrétní výsledek potvrzuje pokrok a udržuje při životě touhu úkol zopakovat."
+      },
+      "el": {
+        "titre": "Χτίσιμο Βιώσιμων Συνηθειών",
+        "intro": "Η σταθερή απόδοση εξαρτάται από τη διαχείριση ενός περιορισμένου αποθέματος πνευματικής ενέργειας μέσα στη μέρα. Η προγραμματισμένη ξεκούραση σταματά την εξάντληση πριν συσσωρευτεί και δίνει στα νευρικά κυκλώματα χρόνο να ανακάμψουν πλήρως.",
+        "suite": "Μέτρα τη μέρα με σαφή αποτελέσματα, όχι με ώρες στο γραφείο. Ένα απτό αποτέλεσμα επιβεβαιώνει την πρόοδο και κρατά ζωντανή την ορμή να επαναλάβεις την εργασία."
       }
     },
     {
@@ -416,6 +536,26 @@
         "titre": "Viditeľný pokrok",
         "intro": "Mozog reaguje na dôkaz, že sa posúva dopredu. Zoznam úloh, počítadlo série alebo kopa dokončených strán premení neviditeľnú námahu na niečo, čo vidí a chce viac.",
         "suite": "Sleduj denne jedno číslo: napísané strany, vyriešené úlohy, minúty sústredenia. Pozri naň skôr, než skončíš. Stúpajúca čiara je odmena sama osebe a uľahčí zajtrajší začiatok."
+      },
+      "pt-BR": {
+        "titre": "Progresso Visível",
+        "intro": "O cérebro reage à evidência de que está avançando. Uma lista de tarefas, um contador de sequência ou uma pilha de páginas prontas transformam o esforço invisível em algo que ele consegue ver e querer mais.",
+        "suite": "Registre um número por dia: páginas escritas, problemas resolvidos, minutos de foco. Olhe para ele antes de parar. Uma linha subindo já é uma recompensa e deixa o começo do dia seguinte mais fácil."
+      },
+      "sr": {
+        "titre": "Vidljiv Napredak",
+        "intro": "Mozak reaguje na dokaz da ide napred. Spisak zadataka, brojač serije ili hrpa završenih stranica pretvara nevidljiv napor u nešto što može da vidi i da poželi još.",
+        "suite": "Beleži jedan broj dnevno: napisane stranice, rešeni zadaci, minuti fokusa. Pogledaj ga pre nego što staneš. Rastuća linija je sama po sebi nagrada i olakšava sutrašnji početak."
+      },
+      "cs": {
+        "titre": "Viditelný pokrok",
+        "intro": "Mozek reaguje na důkaz, že se posouvá vpřed. Seznam úkolů, počítadlo série nebo hromádka hotových stránek promění neviditelné úsilí v něco, co může vidět a čeho chce mít víc a víc.",
+        "suite": "Sleduj denně jedno číslo: počet stránek, příkladů nebo minut soustředění. Podívej se na něj, než skončíš. Rostoucí čára je odměna sama o sobě a usnadní zítřejší začátek."
+      },
+      "el": {
+        "titre": "Ορατή Πρόοδος",
+        "intro": "Ο εγκέφαλος ανταποκρίνεται στην απόδειξη ότι προχωράει. Μια λίστα ελέγχου, ένας μετρητής σερί ή μια στοίβα τελειωμένες σελίδες κάνει την αόρατη προσπάθεια κάτι που μπορεί να δει και να θέλει περισσότερο.",
+        "suite": "Παρακολούθα έναν αριθμό τη μέρα: σελίδες που έγραψες, προβλήματα που έλυσες, λεπτά συγκέντρωσης. Κοίταξέ τον πριν σταματήσεις. Μια ανερχόμενη γραμμή είναι από μόνη της ανταμοιβή και κάνει την αυριανή αρχή πιο εύκολη."
       }
     },
     {
@@ -474,6 +614,26 @@
         "titre": "Identita a návyk",
         "intro": "Návyky vydržia najdlhšie, keď sedia k človeku, akým veríš, že si. Zakaždým, keď to dotiahneš, dáš hlas predstave, že si ten, kto veci dokončí.",
         "suite": "Začni konaním, nie želaním. Príď na päť minút aj v deň, keď sa ti nechce. Tento malý dôkaz urobí pre tvoju motiváciu viac než akýkoľvek povzbudzujúci prejav a nasledujúci deň je to ľahšie."
+      },
+      "pt-BR": {
+        "titre": "Identidade e Hábito",
+        "intro": "Os hábitos duram mais quando combinam com a pessoa que você acredita ser. Cada vez que você cumpre o que planejou, você vota na ideia de que é alguém que faz as coisas acontecerem.",
+        "suite": "Comece agindo, não desejando. Apareça por cinco minutos num dia em que você não está com vontade. Essa pequena prova faz mais pela sua motivação do que qualquer discurso, e no dia seguinte tudo fica mais fácil."
+      },
+      "sr": {
+        "titre": "Identitet i Navika",
+        "intro": "Navike traju najduže kada se poklapaju sa osobom za koju misliš da si. Svaki put kada istraješ, daješ glas ideji da si neko ko stvari privodi kraju.",
+        "suite": "Kreni od delovanja, a ne od priželjkivanja. Pojavi se na pet minuta u danu kada ti se ne radi. Taj mali dokaz ti više pomaže nego bilo kakvo bodrenje, a sutradan ide lakše."
+      },
+      "cs": {
+        "titre": "Identita a návyk",
+        "intro": "Návyky vydrží nejdéle, když odpovídají tomu, jaký člověk si myslíš, že jsi. Pokaždé, když svůj záměr dotáhneš, hlasuješ pro představu, že jsi někdo, kdo věci dotahuje.",
+        "suite": "Začni činem, ne přáním. Dostav se na pět minut i v den, kdy se ti nechce. Tento malý důkaz udělá pro tvou motivaci víc než jakákoli povzbudivá řeč a další den je to snazší."
+      },
+      "el": {
+        "titre": "Ταυτότητα και Συνήθεια",
+        "intro": "Οι συνήθειες αντέχουν περισσότερο όταν ταιριάζουν με το άτομο που πιστεύεις ότι είσαι. Κάθε φορά που ολοκληρώνεις αυτό που ξεκίνησες, ψηφίζεις υπέρ της ιδέας ότι είσαι κάποιος που τα καταφέρνει.",
+        "suite": "Ξεκίνα με πράξη, όχι με ευχές. Εμφανίσου για πέντε λεπτά μια μέρα που δεν έχεις διάθεση. Αυτή η μικρή απόδειξη κάνει περισσότερα για το κίνητρό σου από κάθε λόγο ενθάρρυνσης, και την επόμενη μέρα γίνεται πιο εύκολο."
       }
     }
   ]

@@ -12,7 +12,11 @@
     "tr": "müzeleri çok daha ilginç yapan konular",
     "ro": "subiecte care fac muzeele mult mai interesante",
     "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
-    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie"
+    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie",
+    "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
+    "cs": "témata, díky kterým je muzeum mnohem zajímavější",
+    "pt-BR": "temas que deixam os museus bem mais interessantes",
+    "el": "ιδέες που κάνουν τα μουσεία πολύ πιο ενδιαφέροντα"
   },
   "legendes": {
     "en": "u don't need an art degree to love museums. u just need to know where to look.\n\npaintings worth sitting in front of, ancient wonders behind glass, museum tricks nobody tells u, the strangest collections, and buildings that are art themselves.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -24,7 +28,11 @@
     "tr": "müzeleri sevmek için sanat diploması gerekmiyor. sadece nereye bakacağını bilmen yeterli.\n\nönünde oturmaya değer tablolar, camın ardındaki antik harikalar, kimsenin söylemediği müze taktikleri, en tuhaf koleksiyonlar ve kendisi sanat olan binalar.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
     "ro": "nu-ți trebuie o diplomă în artă ca să iubești muzeele. trebuie doar să știi unde să te uiți.\n\ntablouri în fața cărora merită să stai, minuni antice după geam, trucuri de muzeu pe care nu ți le spune nimeni, cele mai ciudate colecții și clădiri care sunt ele însele artă.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
     "pl": "nie potrzebujesz dyplomu z historii sztuki, żeby kochać muzea. wystarczy, że wiesz, gdzie patrzeć.\n\nobrazy, przy których warto posiedzieć, starożytne cuda za szkłem, muzealne triki, o których nikt ci nie mówi, najdziwniejsze kolekcje i budynki, które same są sztuką.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
-    "sk": "na lásku k múzeám nepotrebuješ diplom z dejín umenia. stačí vedieť, kam sa pozerať.\n\nobrazy, pri ktorých sa oplatí posedieť, staroveké divy za sklom, múzejné triky, čo ti nikto nepovie, najčudnejšie zbierky a budovy, ktoré sú samy umením.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola"
+    "sk": "na lásku k múzeám nepotrebuješ diplom z dejín umenia. stačí vedieť, kam sa pozerať.\n\nobrazy, pri ktorých sa oplatí posedieť, staroveké divy za sklom, múzejné triky, čo ti nikto nepovie, najčudnejšie zbierky a budovy, ktoré sú samy umením.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola",
+    "sr": "za ljubav prema muzejima ne treba ti diploma iz istorije umetnosti. samo moraš da znaš gde da gledaš.\n\nslike ispred kojih vredi sesti, drevna čuda iza stakla, muzejski trikovi koje ti niko ne kaže, najčudnije zbirke i zgrade koje su same umetnost.\n\nsačuvaj ovo pre sledećeg dana u muzeju.\n\n#museum #arthistory #learning #curiosity #studytok #umetnost #muzej",
+    "cs": "nepotřebuješ diplom z dějin umění, aby tě muzea bavila. stačí vědět, kam se dívat.\n\nobrazy, u kterých stojí za to posedět, starověké divy za sklem, muzejní triky, které ti nikdo neřekne, nejpodivnější sbírky a budovy, které jsou samy uměním.\n\nulož si to před další den v muzeu.\n\n#studytok #learning #muzeum #dejinyumeni #zajimavosti",
+    "pt-BR": "vc não precisa de diploma de arte pra amar museu. só precisa saber onde olhar.\n\nquadros pra ficar um tempão olhando, maravilhas antigas atrás do vidro, truques de museu que ninguém conta, as coleções mais estranhas e prédios que já são arte.\n\nsalva isso antes do seu próximo dia de museu.\n\n#arthistory #museum #learning #curiosity #studytok #arte #museu #fyp",
+    "el": "δεν χρειάζεσαι πτυχίο ιστορίας της τέχνης για να αγαπάς τα μουσεία. χρειάζεται μόνο να ξέρεις πού να κοιτάς.\n\nπίνακες που αξίζει να τους κοιτάς ώρες, αρχαία θαύματα πίσω από τζάμι, κόλπα για μουσεία που δεν σου λέει κανείς, οι πιο παράξενες συλλογές και κτίρια που είναι τέχνη από μόνα τους.\n\nκράτα το πριν από την επόμενη μέρα σου στο μουσείο.\n\n#studytok #learning #μουσείο #τέχνη #περιέργεια"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -83,6 +91,18 @@
       },
       "sk": {
         "titre": "témy, vďaka ktorým\nsú múzeá fakt oveľa\nzaujímavejšie"
+      },
+      "sr": {
+        "titre": "teme zbog kojih su\nmuzeji mnogo\nzanimljiviji"
+      },
+      "cs": {
+        "titre": "témata, díky kterým\nje muzeum mnohem\nzajímavější"
+      },
+      "pt-BR": {
+        "titre": "temas que fazem os\nmuseus bem mais\ninteressantes"
+      },
+      "el": {
+        "titre": "ιδέες που κάνουν τα\nμουσεία πολύ πιο\nενδιαφέροντα"
       }
     },
     {
@@ -256,6 +276,74 @@
           "Priadky",
           "Židovská nevesta"
         ]
+      },
+      "sr": {
+        "titre": "Slike ispred kojih vredi sesti",
+        "sujets": [
+          "Atinska škola",
+          "Plafon Sikstinske kapele",
+          "Primavera",
+          "Pozvanje svetog Mateje",
+          "Oluja Đorđonea",
+          "Blagovesti Fra Anđelika",
+          "Svadba u Kani",
+          "Zvezdana noć nad Ronom",
+          "Plavi dečak",
+          "Nasmejani kavalir",
+          "Prelje",
+          "Jevrejska nevesta"
+        ]
+      },
+      "cs": {
+        "titre": "Obrazy, u kterých stojí za to posedět",
+        "sujets": [
+          "Athénská škola",
+          "Strop Sixtinské kaple",
+          "Primavera",
+          "Povolání svatého Matouše",
+          "Bouře od Giorgioneho",
+          "Zvěstování od Fra Angelica",
+          "Svatba v Káni",
+          "Hvězdná noc nad Rhônou",
+          "Modrý chlapec",
+          "Smějící se kavalír",
+          "Přadleny",
+          "Židovská nevěsta"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quadros pra ficar olhando um tempão",
+        "sujets": [
+          "A Escola de Atenas",
+          "O teto da Capela Sistina",
+          "Primavera",
+          "A Vocação de São Mateus",
+          "A Tempestade, de Giorgione",
+          "A Anunciação, de Fra Angelico",
+          "As Bodas de Caná",
+          "Noite Estrelada sobre o Ródano",
+          "O Menino Azul",
+          "O Cavaleiro Sorridente",
+          "As Fiandeiras",
+          "A Noiva Judia"
+        ]
+      },
+      "el": {
+        "titre": "Πίνακες για να καθίσεις μπροστά τους",
+        "sujets": [
+          "Η Σχολή των Αθηνών",
+          "Η οροφή της Καπέλα Σιξτίνα",
+          "Η Πριμαβέρα",
+          "Η Κλήση του Αγίου Ματθαίου",
+          "Η Τρικυμία του Τζορτζόνε",
+          "Ο Ευαγγελισμός του Φρα Αντζέλικο",
+          "Οι Γάμοι της Κανά",
+          "Έναστρη νύχτα πάνω από τον Ροδανό",
+          "Ο Γαλάζιος Νέος",
+          "Ο Γελαστός Ιππότης",
+          "Οι Υφάντρες",
+          "Η Εβραία Νύφη"
+        ]
       }
     },
     {
@@ -409,6 +497,66 @@
           "Zlato z Varny",
           "Textílie kultúry Wari"
         ]
+      },
+      "sr": {
+        "titre": "Drevna čuda iza stakla",
+        "sujets": [
+          "Pergamski oltar",
+          "Agamemnonova maska",
+          "Glave iz Ifea",
+          "Olmečke džinovske glave",
+          "Kamen sunca Asteka",
+          "Delfijski kočijaš",
+          "Sarkofag supružnika",
+          "Pakalova maska od žada",
+          "Zlato iz Varne",
+          "Tkanine Vari"
+        ]
+      },
+      "cs": {
+        "titre": "Starověké divy za sklem",
+        "sujets": [
+          "Pergamonský oltář",
+          "Agamemnonova maska",
+          "Hlavy z Ife",
+          "Olmécké kolosální hlavy",
+          "Aztécký sluneční kámen",
+          "Delfský vozataj",
+          "Sarkofág manželů",
+          "Pakalova nefritová maska",
+          "Zlato z Varny",
+          "Textilie kultury Wari"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Maravilhas antigas atrás do vidro",
+        "sujets": [
+          "O Altar de Pérgamo",
+          "A Máscara de Agamêmnon",
+          "As Cabeças de Ifé",
+          "As Cabeças Colossais Olmecas",
+          "A Pedra do Sol asteca",
+          "O Auriga de Delfos",
+          "O Sarcófago dos Esposos",
+          "A Máscara de Jade de Pakal",
+          "O Ouro de Varna",
+          "Os Têxteis Wari"
+        ]
+      },
+      "el": {
+        "titre": "Αρχαία θαύματα πίσω από τζάμι",
+        "sujets": [
+          "Ο Βωμός της Περγάμου",
+          "Η Μάσκα του Αγαμέμνονα",
+          "Οι Κεφαλές της Ιφέ",
+          "Οι κολοσσιαίες κεφαλές των Ολμέκων",
+          "Ο Λίθος του Ήλιου των Αζτέκων",
+          "Ο Ηνίοχος των Δελφών",
+          "Η Σαρκοφάγος των Συζύγων",
+          "Η Μάσκα του Πακάλ από νεφρίτη",
+          "Ο χρυσός της Βάρνας",
+          "Τα υφάσματα των Γουάρι"
+        ]
       }
     },
     {
@@ -481,6 +629,34 @@
         "paragraphes": [
           "skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
           "každú napísali skutoční profesori a končí malým kvízom. teraz už dnu vchádzam s vedomím, na čo sa pozerať."
+        ]
+      },
+      "sr": {
+        "titre": "šta čitam prvo",
+        "paragraphes": [
+          "pre nego što zaronim u zečju rupu, odradim 10-minutnu lekciju u aplikaciji Sophia. jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "svaku pišu pravi profesori i završava se malim kvizom. sada ulazim već znajući na šta da obratim pažnju."
+        ]
+      },
+      "cs": {
+        "titre": "co čtu jako první",
+        "paragraphes": [
+          "než se pustím do králičí nory, udělám 10minutovou lekci v Sophia. jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "každou napsali skuteční profesoři a končí malým kvízem. teď vcházím a už vím, na co se dívat."
+        ]
+      },
+      "pt-BR": {
+        "titre": "o que eu leio primeiro",
+        "paragraphes": [
+          "antes de cair num buraco de coelho, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
+          "cada uma é escrita por professores de verdade e termina com um quizinho. agora eu já entro sabendo o que procurar."
+        ]
+      },
+      "el": {
+        "titre": "τι διαβάζω πρώτα",
+        "paragraphes": [
+          "πριν πέσω σε κάποιο rabbit hole, κάνω το δεκάλεπτο μάθημα στη Sophia. ένα μικρό μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "το καθένα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. τώρα μπαίνω ήδη ξέροντας τι να ψάξω."
         ]
       }
     },
@@ -635,6 +811,66 @@
           "Najprv sa pozri na mapu",
           "Príď späť dvakrát"
         ]
+      },
+      "sr": {
+        "titre": "Muzejski trikovi koje ti niko ne kaže",
+        "sujets": [
+          "Kreni tamo gde nikoga nema",
+          "Uđi u poslednjem satu",
+          "Izaberi samo tri dela",
+          "Sedi na klupe",
+          "Čitaj godine na natpisima",
+          "Prati jednu temu",
+          "Crtaj ono što vidiš",
+          "Koristi audio vodič",
+          "Prvo pogledaj mapu",
+          "Vrati se dvaput"
+        ]
+      },
+      "cs": {
+        "titre": "Muzejní triky, které ti nikdo neřekne",
+        "sujets": [
+          "Začni tam, kde nikdo není",
+          "Přijď v poslední hodině",
+          "Vyber jen tři díla",
+          "Posaď se na lavičky",
+          "Čti data na štítcích",
+          "Sleduj jedno téma",
+          "Kresli, co vidíš",
+          "Využij audioprůvodce",
+          "Nejdřív se podívej na mapu",
+          "Přijď dvakrát"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Truques de museu que ninguém te conta",
+        "sujets": [
+          "Começa onde ninguém está",
+          "Vai na última hora",
+          "Escolhe só três obras",
+          "Senta nos bancos",
+          "Lê as datas nas legendas",
+          "Segue um único tema",
+          "Desenha o que você vê",
+          "Usa o audioguia",
+          "Olha o mapa antes",
+          "Volta duas vezes"
+        ]
+      },
+      "el": {
+        "titre": "Κόλπα για μουσεία που δεν σου λέει κανείς",
+        "sujets": [
+          "Ξεκίνα από εκεί που δεν πάνε όλοι",
+          "Πήγαινε την τελευταία ώρα",
+          "Διάλεξε μόνο τρία έργα",
+          "Κάτσε στα παγκάκια",
+          "Διάβασε τις χρονολογίες στις ετικέτες",
+          "Ακολούθησε ένα θέμα",
+          "Σχεδίασε αυτό που βλέπεις",
+          "Χρησιμοποίησε τον ηχητικό οδηγό",
+          "Κοίτα πρώτα τον χάρτη",
+          "Γύρνα δύο φορές"
+        ]
       }
     },
     {
@@ -777,6 +1013,62 @@
           "Múzeum čarodejníctva a mágie",
           "Múzeum podvodného umenia",
           "Múzeum hodín vo Viedni"
+        ]
+      },
+      "sr": {
+        "titre": "Najčudnije zbirke",
+        "sujets": [
+          "Muzej loše umetnosti",
+          "Muzej ogrlica za pse",
+          "Muzej pariske kanalizacije",
+          "Muzej solnica i biberova",
+          "Nacionalni muzej senfa",
+          "Muzej kulture hleba",
+          "Muzej vradžbina i magije",
+          "Muzej podvodne umetnosti",
+          "Muzej satova u Beču"
+        ]
+      },
+      "cs": {
+        "titre": "Nejpodivnější sbírky",
+        "sujets": [
+          "Muzeum špatného umění",
+          "Muzeum psích obojků",
+          "Muzeum pařížské kanalizace",
+          "Muzeum solniček a pepřenek",
+          "Národní muzeum hořčice",
+          "Muzeum chlebové kultury",
+          "Muzeum čarodějnictví a magie",
+          "Muzeum podmořského umění",
+          "Muzeum hodin ve Vídni"
+        ]
+      },
+      "pt-BR": {
+        "titre": "As coleções mais estranhas",
+        "sujets": [
+          "O Museu da Arte Ruim",
+          "O Museu das Coleiras de Cachorro",
+          "O Museu dos Esgotos de Paris",
+          "O Museu dos Saleiros e Pimenteiros",
+          "O Museu Nacional da Mostarda",
+          "O Museu da Cultura do Pão",
+          "O Museu da Bruxaria e da Magia",
+          "O Museu de Arte Subaquática",
+          "O Museu dos Relógios de Viena"
+        ]
+      },
+      "el": {
+        "titre": "Οι πιο παράξενες συλλογές",
+        "sujets": [
+          "Το Μουσείο Κακής Τέχνης",
+          "Το Μουσείο Κολάρων Σκύλων",
+          "Το Μουσείο των Υπονόμων του Παρισιού",
+          "Το Μουσείο Αλατιέρων και Πιπεριέρων",
+          "Το Εθνικό Μουσείο Μουστάρδας",
+          "Το Μουσείο Πολιτισμού του Ψωμιού",
+          "Το Μουσείο Μαγείας και Μαγισσών",
+          "Το Μουσείο Υποβρύχιας Τέχνης",
+          "Το Μουσείο Ρολογιών της Βιέννης"
         ]
       }
     },
@@ -941,6 +1233,70 @@
           "Milwaukee Art Museum",
           "MAXXI v Ríme"
         ]
+      },
+      "sr": {
+        "titre": "Zgrade koje su umetnost",
+        "sujets": [
+          "Gugenhajm u Njujorku",
+          "Luvrska piramida",
+          "Centar Pompidu",
+          "Getti centar",
+          "MuCEM",
+          "Luvr Abu Dabi",
+          "Jevrejski muzej u Berlinu",
+          "Kraljevski muzej Ontarija",
+          "Novi muzej",
+          "Umetnički muzej u Milvokiju",
+          "MAXXI u Rimu"
+        ]
+      },
+      "cs": {
+        "titre": "Budovy, které jsou uměním",
+        "sujets": [
+          "Guggenheimovo muzeum v New Yorku",
+          "Louvrská pyramida",
+          "Centre Pompidou",
+          "Getty Center",
+          "MuCEM",
+          "Louvre Abú Dhabí",
+          "Židovské muzeum v Berlíně",
+          "Royal Ontario Museum",
+          "Neues Museum",
+          "Milwaukee Art Museum",
+          "MAXXI v Římě"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Prédios que são arte",
+        "sujets": [
+          "O Guggenheim de Nova York",
+          "A Pirâmide do Louvre",
+          "O Centro Pompidou",
+          "O Getty Center",
+          "O MuCEM",
+          "O Louvre Abu Dhabi",
+          "O Museu Judaico de Berlim",
+          "O Royal Ontario Museum",
+          "O Neues Museum",
+          "O Museu de Arte de Milwaukee",
+          "O MAXXI em Roma"
+        ]
+      },
+      "el": {
+        "titre": "Κτίρια που είναι τέχνη",
+        "sujets": [
+          "Το Γκουγκενχάιμ της Νέας Υόρκης",
+          "Η Πυραμίδα του Λούβρου",
+          "Το Κέντρο Πομπιντού",
+          "Το Κέντρο Γκετί",
+          "Το MuCEM",
+          "Το Λούβρο Αμπού Ντάμπι",
+          "Το Εβραϊκό Μουσείο του Βερολίνου",
+          "Το Βασιλικό Μουσείο του Οντάριο",
+          "Το Νέο Μουσείο",
+          "Το Μουσείο Τέχνης του Μιλγουόκι",
+          "Το MAXXI της Ρώμης"
+        ]
       }
     },
     {
@@ -984,6 +1340,22 @@
       "sk": {
         "texte": "ulož si to a vezmi so sebou na ďalší deň v múzeu. vyber si tri veci zo zoznamu a choď ich nájsť naživo.",
         "gras": "ALEBO.. prejdi to za hodinu a nezapamätaj si nič."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i ponesi na sledeći dan u muzeju. izaberi tri stvari sa ove liste i pronađi ih uživo.",
+        "gras": "ILI.. protrči kroz muzej za sat vremena i ne zapamti ništa."
+      },
+      "cs": {
+        "texte": "ulož si to a vezmi si to na další den v muzeu. vyber z tohoto seznamu tři věci a běž je najít naživo.",
+        "gras": "NEBO.. proběhni to za hodinu a nezapamatuj si nic."
+      },
+      "pt-BR": {
+        "texte": "salva isso e leva pro seu próximo dia de museu. escolhe três coisas dessa lista e vai achar elas pessoalmente.",
+        "gras": "OU.. corre pelo museu em uma hora e não guarda nada."
+      },
+      "el": {
+        "texte": "κράτα το και πάρε το μαζί στην επόμενη μέρα σου στο μουσείο. διάλεξε τρία πράγματα από τη λίστα και πήγαινε να τα βρεις από κοντά.",
+        "gras": "Ή.. τρέξε σε όλο το μουσείο σε μία ώρα και μην θυμάσαι τίποτα."
       }
     }
   ]

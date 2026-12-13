@@ -410,6 +410,12 @@ function BlocFond({ contenu, labelId }: { contenu: ContenuVideo; labelId: string
       {images && images.length > 0 && (
         <div className="space-y-2">
           <p className="text-xs text-muted-foreground">{t("videos.selectionAide", { n: selection.length, duree: dureeLisible(selection.length * dureePlan) })}</p>
+          <p className="text-xs text-muted-foreground">
+            {t("videos.origineImages", {
+              label: images.filter((i) => i.du_label).length,
+              banque: images.filter((i) => !i.du_label).length,
+            })}
+          </p>
           <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-6 lg:grid-cols-10">
             {images.map((img) => {
               const rang = selection.indexOf(img.media_id);

@@ -1,0 +1,434 @@
+{
+ "id": "rc-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7524784063828282632",
+  "vues": 710800,
+  "publie_le": "2025-07-08",
+  "accroche": "\"Örnek kahvaltı\""
+ },
+ "titre": {
+  "es": "un día de comida sana, con ejemplos",
+  "en": "a day of healthy eating, with examples",
+  "hu": "egy nap egészséges evés, példákkal",
+  "sr": "dan zdrave ishrane, sa primerima",
+  "it": "una giornata di cibo sano, con esempi",
+  "ro": "o zi de mâncare sănătoasă, cu exemple",
+  "pt-BR": "um dia de comida saudável, com exemplos"
+ },
+ "legendes": {
+  "es": "ideas para el desayuno, la cena, la ensalada y la merienda 🥗\n\n#dieta #comidasaludable #bajardepeso #recetassanas #ideasdecomida",
+  "en": "ideas for breakfast, dinner, salad and snacks 🥗\n\n#healthyeating #weightloss #mealideas #healthyrecipes #mealprep",
+  "hu": "ötletek reggelire, vacsorára, salátára és uzsonnára 🥗\n\n#dieta #egeszseges #fogyas #etelotletek #receptek",
+  "sr": "ideje za doručak, večeru, salatu i užinu 🥗\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #recepti",
+  "it": "idee per colazione, cena, insalata e spuntino 🥗\n\n#dieta #mangiaresano #dimagrire #ideepasti #ricettesane",
+  "ro": "idei pentru mic dejun, cină, salată și gustare 🥗\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #retete",
+  "pt-BR": "ideias de café da manhã, jantar, salada e lanche 🥗\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #receitas"
+ },
+ "musique": {
+  "titre": "SALINA SALINA",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7524784063828282632"
+ },
+ "notes": "Remake de son post à 710,8 k vues (@diyetteyz, 08/07/2025, 5 collages de quatre repas, « örnek kahvaltı », « örnek akşam yemeği », « örnek salata », « örnek ödem atıcı », « örnek ara öğün »), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent toute la sienne. Sa slide 4 (« örnek ödem atıcı » : le café « 21 day » et « yağdan kilo vermeye destekçi », une pub de produit amaigrissant) laissée de côté. Marques floutées en doux : la barre protéinée (slide 5). Slide Calyra AJOUTÉE à la fin (du saumon à la poêle de la banque, la vraie capture, libellés traduits). Musique : « SALINA SALINA » (relevée par la veille), le lien du post en tient lieu.",
+ "images": {
+  "images/source/7524784063828282632/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7524784063828282632",
+   "slide": 1
+  },
+  "images/source/7524784063828282632/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7524784063828282632",
+   "slide": 2
+  },
+  "images/source/7524784063828282632/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7524784063828282632",
+   "slide": 3
+  },
+  "images/source/7524784063828282632/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7524784063828282632",
+   "slide": 5
+  },
+  "images/banque/salmon-sarten.jpg": {
+   "source": "banque",
+   "banque": "47d174b7-2bf3-4f94-af43-627c28e68e1b"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7524784063828282632/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      300,
+      672,
+      480,
+      96
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "“ejemplo de desayuno”"
+   },
+   "en": {
+    "t1": "“sample breakfast”"
+   },
+   "hu": {
+    "t1": "„reggeli ötlet”"
+   },
+   "sr": {
+    "t1": "„primer doručka”"
+   },
+   "it": {
+    "t1": "“esempio di colazione”"
+   },
+   "ro": {
+    "t1": "„exemplu de mic dejun”"
+   },
+   "pt-BR": {
+    "t1": "“exemplo de café da manhã”"
+   }
+  },
+  {
+   "image": "images/source/7524784063828282632/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      232,
+      676,
+      616,
+      92
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "“ejemplo de cena”"
+   },
+   "en": {
+    "t1": "“sample dinner”"
+   },
+   "hu": {
+    "t1": "„vacsora ötlet”"
+   },
+   "sr": {
+    "t1": "„primer večere”"
+   },
+   "it": {
+    "t1": "“esempio di cena”"
+   },
+   "ro": {
+    "t1": "„exemplu de cină”"
+   },
+   "pt-BR": {
+    "t1": "“exemplo de jantar”"
+   }
+  },
+  {
+   "image": "images/source/7524784063828282632/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      300,
+      676,
+      480,
+      88
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "“ejemplo de ensalada”"
+   },
+   "en": {
+    "t1": "“sample salad”"
+   },
+   "hu": {
+    "t1": "„saláta ötlet”"
+   },
+   "sr": {
+    "t1": "„primer salate”"
+   },
+   "it": {
+    "t1": "“esempio di insalata”"
+   },
+   "ro": {
+    "t1": "„exemplu de salată”"
+   },
+   "pt-BR": {
+    "t1": "“exemplo de salada”"
+   }
+  },
+  {
+   "image": "images/source/7524784063828282632/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      570,
+      1020,
+      190,
+      420
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      300,
+      676,
+      480,
+      92
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "“ejemplo de merienda”"
+   },
+   "en": {
+    "t1": "“sample snack”"
+   },
+   "hu": {
+    "t1": "„uzsonna ötlet”"
+   },
+   "sr": {
+    "t1": "„primer užine”"
+   },
+   "it": {
+    "t1": "“esempio di spuntino”"
+   },
+   "ro": {
+    "t1": "„exemplu de gustare”"
+   },
+   "pt-BR": {
+    "t1": "“exemplo de lanche”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/salmon-sarten.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

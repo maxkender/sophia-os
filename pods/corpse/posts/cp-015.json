@@ -1,0 +1,489 @@
+{
+ "id": "cp-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7708891246579830038",
+  "vues": 359300,
+  "publie_le": "2026-11-16",
+  "accroche": "unique date ideas for fun couples"
+ },
+ "titre": {
+  "en": "unique date ideas for fun couples",
+  "hu": "egyedi randiötletek vicces pároknak",
+  "sr": "neobične ideje za izlazak za zabavne parove",
+  "it": "idee originali per uscire per coppie divertenti",
+  "pt-BR": "ideias de date diferentes pra casais divertidos",
+  "ro": "idei unice de întâlniri pentru cupluri amuzante",
+  "tr": "farklı randevu fikirleri eğlenceli çiftler için"
+ },
+ "legendes": {
+  "en": "send this to your person\n\n#dateidea #dateideas #relationshipgoals #date #dates",
+  "hu": "küldd el a párodnak\n\n#randiötlet #randi #párkapcsolat #randik #ötletek",
+  "sr": "pošalji ovo svojoj osobi\n\n#idejezaizlazak #izlazak #veza #parovi #ideje",
+  "it": "mandalo alla tua persona\n\n#ideeappuntamento #appuntamento #coppia #relazione #idee",
+  "pt-BR": "manda pra sua pessoa\n\n#ideiasdedate #date #casal #relacionamento #ideias",
+  "ro": "trimite-i asta persoanei tale\n\n#ideidintalnire #intalnire #cuplu #relatie #idei",
+  "tr": "bunu sevdiğine gönder\n\n#randevufikirleri #randevu #ilişki #çift #fikirler"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7691383350946859798"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#FA7ABB",
+  "sous": "#ED83B9"
+ },
+ "notes": "Preuve : « unique date ideas for fun couples » (359,3 k vues, publié le 16/11), en tête des posts prouvés de la boîte du 13/12 (écarté le 04/12, refait depuis la règle du 09/12). Son post rose (fond #FBF0F4), titres en gras rose #FA7ABB (Arimo Bold, nouvelle option `titreGras`), texte rose #ED83B9. Remake SANS IA de 3 de ses 6 slides (1, 3, 6), ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés (celui sous le pied de la poupée pixel par pixel, retouche `encre`). Couverture : son cœur et son gribouillis suivent la fin du titre (au-dessus de « ideas » chez elle ; en place, ils tombaient sur les lettres des titres traduits). Slides sautées : 2 (capture YouTube avec deux personnes), 4 (capture Google Earth, une autre appli, des personnes), 5 (son texte anglais posé sur sa photo de chevaux). Slide 3 : le nom écrit sur son jeu de plateau flouté. Slide d'appli en 3 : Sophia sur SA colombe (couverture), « study date » ; Artura sur « Flowers in a Blue Vase » de Monticelli (1879–1883, The Met 437148), « museum at home ». Traduit à la main.",
+ "images": {
+  "images/source/7708891246579830038/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708891246579830038",
+   "slide": 1
+  },
+  "images/source/7708891246579830038/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708891246579830038",
+   "slide": 3
+  },
+  "images/source/7708891246579830038/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708891246579830038",
+   "slide": 6
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/monticelli-vase-bleu.jpg": {
+   "musee": "The Met",
+   "id": "437148",
+   "titre": "Flowers in a Blue Vase",
+   "artiste": "Adolphe Monticelli",
+   "date": "1879–1883",
+   "url": "https://www.metmuseum.org/art/collection/search/437148"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708891246579830038/1.jpg",
+   "efface": [
+    [
+     30,
+     570,
+     760,
+     58
+    ],
+    [
+     30,
+     628,
+     640,
+     175
+    ],
+    [
+     670,
+     628,
+     130,
+     62
+    ]
+   ],
+   "obstacles": [
+    [
+     520,
+     40,
+     550,
+     430
+    ],
+    [
+     740,
+     700,
+     330,
+     560
+    ]
+   ],
+   "bloc": {
+    "x": 35.6,
+    "base": 670,
+    "titre": 88.4,
+    "pas": 95,
+    "sous": 92.1,
+    "pasSous": 92,
+    "xSous": 48.4,
+    "ecart": 109,
+    "bas": 1150,
+    "min": 0.55,
+    "titreGras": true,
+    "sousMin": 70
+   },
+   "en": {
+    "titre": "unique date ideas",
+    "sous": "for fun couples"
+   },
+   "hu": {
+    "titre": "egyedi randiötletek",
+    "sous": "vicces pároknak"
+   },
+   "sr": {
+    "titre": "neobične ideje za izlazak",
+    "sous": "za zabavne parove"
+   },
+   "it": {
+    "titre": "idee originali per uscire",
+    "sous": "per coppie divertenti"
+   },
+   "pt-BR": {
+    "titre": "ideias de date diferentes",
+    "sous": "pra casais divertidos"
+   },
+   "ro": {
+    "titre": "idei unice de întâlniri",
+    "sous": "pentru cupluri amuzante"
+   },
+   "tr": {
+    "titre": "farklı randevu fikirleri",
+    "sous": "eğlenceli çiftler için"
+   },
+   "decor": {
+    "de": [
+     518,
+     572,
+     268,
+     50
+    ],
+    "ecart": 8,
+    "dy": -98
+   }
+  },
+  {
+   "image": "images/source/7708891246579830038/3.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      805,
+      165,
+      150,
+      100
+     ],
+     "rayon": 5
+    }
+   ],
+   "efface": [
+    [
+     40,
+     480,
+     990,
+     495
+    ],
+    [
+     40,
+     975,
+     600,
+     105
+    ]
+   ],
+   "obstacles": [
+    [
+     375,
+     75,
+     710,
+     400
+    ],
+    [
+     640,
+     988,
+     440,
+     320
+    ]
+   ],
+   "bloc": {
+    "x": 52.9,
+    "base": 589,
+    "titre": 122.6,
+    "pas": 130,
+    "sous": 72,
+    "pasSous": 71.6,
+    "xSous": 53.6,
+    "ecart": 80,
+    "bas": 985,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "titreGras": true,
+    "sousMin": 58
+   },
+   "en": {
+    "titre": "boardgame",
+    "sous": "make a boardgame about\nyour relationship (consider\nyour mutual friends, inside\njokes, your first date, biggest\nproblems, locations you often\nvisit together, etc)"
+   },
+   "hu": {
+    "titre": "társasjáték",
+    "sous": "készítsetek egy társasjátékot a kapcsolatotokról (gondoljatok a közös barátaitokra, belső poénokra, az első randira, a legnagyobb problémákra, a helyekre, ahová gyakran jártok együtt stb.)"
+   },
+   "sr": {
+    "titre": "društvena igra",
+    "sous": "napravite društvenu igru o vašoj vezi (zajednički prijatelji, interne fore, prvi izlazak, najveći problemi, mesta na koja često idete zajedno itd.)"
+   },
+   "it": {
+    "titre": "gioco da tavolo",
+    "sous": "create un gioco da tavolo sulla vostra relazione (pensate agli amici in comune, alle battute tra voi, al primo appuntamento, ai problemi più grandi, ai posti dove andate spesso insieme, ecc.)"
+   },
+   "pt-BR": {
+    "titre": "jogo de tabuleiro",
+    "sous": "façam um jogo de tabuleiro sobre o relacionamento de vocês (amigos em comum, piadas internas, o primeiro date, os maiores problemas, lugares onde vocês sempre vão juntos etc)"
+   },
+   "ro": {
+    "titre": "joc de societate",
+    "sous": "faceți un joc de societate despre relația voastră (prieteni comuni, glume doar ale voastre, prima întâlnire, cele mai mari probleme, locuri unde mergeți des împreună etc.)"
+   },
+   "tr": {
+    "titre": "kutu oyunu",
+    "sous": "ilişkiniz hakkında bir kutu oyunu yapın (ortak arkadaşlarınız, aranızdaki şakalar, ilk buluşmanız, en büyük sorunlarınız, sık gittiğiniz yerler vb.)"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7708891246579830038/1.jpg",
+     "box": [
+      670,
+      690,
+      400,
+      570
+     ],
+     "a": [
+      660,
+      80
+     ],
+     "echelle": 0.75
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/monticelli-vase-bleu.jpg",
+     "a": [
+      620,
+      90,
+      400,
+      470
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     110,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     100,
+     360,
+     400
+    ],
+    [
+     600,
+     70,
+     460,
+     505
+    ]
+   ],
+   "bloc": {
+    "x": 52.9,
+    "base": 690,
+    "titre": 130,
+    "pas": 130,
+    "sous": 72,
+    "pasSous": 71.6,
+    "xSous": 53.6,
+    "ecart": 80,
+    "bas": 1300,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "titreGras": true
+   },
+   "en": {
+    "sophia": {
+     "titre": "study date",
+     "sous": "learn something new together. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "museum at home",
+     "sous": "pick a painting and talk about it. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulós randi",
+     "sous": "tanuljatok valami újat együtt. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "múzeum otthon",
+     "sous": "válasszatok egy festményt, és beszélgessetek róla. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "izlazak uz učenje",
+     "sous": "naučite nešto novo zajedno. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "muzej kod kuće",
+     "sous": "izaberite sliku i pričajte o njoj. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "appuntamento di studio",
+     "sous": "imparate qualcosa di nuovo insieme. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "museo a casa",
+     "sous": "scegliete un quadro e parlatene. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "date de estudo",
+     "sous": "aprendam algo novo juntos. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "museu em casa",
+     "sous": "escolham uma pintura e conversem sobre ela. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "întâlnire de studiu",
+     "sous": "învățați ceva nou împreună. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "muzeu acasă",
+     "sous": "alegeți o pictură și vorbiți despre ea. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "ders randevusu",
+     "sous": "birlikte yeni bir şey öğrenin. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "evde müze",
+     "sous": "bir tablo seçin ve onun hakkında konuşun. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708891246579830038/6.jpg",
+   "retouches": [
+    {
+     "type": "encre",
+     "box": [
+      725,
+      600,
+      87,
+      25
+     ],
+     "seuil": 175
+    }
+   ],
+   "efface": [
+    [
+     60,
+     475,
+     520,
+     195
+    ],
+    [
+     515,
+     600,
+     210,
+     50
+    ],
+    [
+     812,
+     600,
+     66,
+     50
+    ],
+    [
+     725,
+     620,
+     87,
+     30
+    ],
+    [
+     60,
+     668,
+     880,
+     305
+    ],
+    [
+     60,
+     973,
+     530,
+     77
+    ]
+   ],
+   "obstacles": [
+    [
+     585,
+     120,
+     460,
+     505
+    ],
+    [
+     630,
+     990,
+     450,
+     320
+    ]
+   ],
+   "bloc": {
+    "x": 66.3,
+    "base": 632,
+    "titre": 166.8,
+    "pas": 160,
+    "sous": 74.4,
+    "pasSous": 74,
+    "xSous": 68.6,
+    "ecart": 101,
+    "bas": 985,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "titreGras": true,
+    "sousMin": 58
+   },
+   "en": {
+    "titre": "family",
+    "sous": "get a baby doll and run\nerrands pretending to be\na married couple with a\nchild. bonus points if you\ncreate fake lore"
+   },
+   "hu": {
+    "titre": "család",
+    "sous": "szerezzetek egy babát, és intézzétek a dolgaitokat úgy, mintha házaspár lennétek egy gyerekkel. plusz pont, ha kitaláltok hozzá egy hamis háttértörténetet"
+   },
+   "sr": {
+    "titre": "porodica",
+    "sous": "nabavite lutku bebu i obavljajte poslove praveći se da ste bračni par sa detetom. bonus poeni ako izmislite lažnu priču"
+   },
+   "it": {
+    "titre": "famiglia",
+    "sous": "prendete un bambolotto e andate a fare commissioni fingendo di essere una coppia sposata con un figlio. punti bonus se vi inventate una storia finta"
+   },
+   "pt-BR": {
+    "titre": "família",
+    "sous": "arrumem uma boneca bebê e saiam pra resolver coisas fingindo ser um casal com um filho. pontos extras se inventarem uma história falsa"
+   },
+   "ro": {
+    "titre": "familie",
+    "sous": "luați o păpușă bebeluș și faceți cumpărăturile prefăcându-vă că sunteți un cuplu căsătorit cu un copil. puncte bonus dacă inventați o poveste falsă"
+   },
+   "tr": {
+    "titre": "aile",
+    "sous": "bir oyuncak bebek alın ve çocuklu evli bir çiftmiş gibi işlerinizi halledin. sahte bir hikâye uydurursanız bonus puan"
+   }
+  }
+ ]
+}

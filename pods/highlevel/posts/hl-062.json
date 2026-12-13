@@ -30,7 +30,17 @@
     "sr": "Kako da prihvatiš odbijanje kao muškarac.",
     "pt-BR": "Como lidar com um não como um homem.",
     "sk": "Ako prijať odmietnutie ako chlap.",
-    "es": "Cómo aceptar un rechazo como un hombre."
+    "es": "Cómo aceptar un rechazo como un hombre.",
+    "de": "So nimmst du einen Korb wie ein Mann.",
+    "cs": "Jak přijmout odmítnutí jako muž.",
+    "lv": "Kā pieņemt atteikumu kā vīrietim.",
+    "pl": "Jak przyjąć odmowę jak mężczyzna.",
+    "hr": "Kako prihvatiti odbijanje kao muškarac.",
+    "lt": "Kaip priimti atmetimą kaip vyras.",
+    "fr": "Comment encaisser un refus en homme.",
+    "fi": "Näin otat korin vastaan miehen tavoin.",
+    "bg": "Как да приемеш отказ като мъж.",
+    "sv": "Så tar du en korg som en man."
   },
   "legendes": {
     "en": "#adviceformen #rejection #lifeadvice ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "CÓMO ACEPTAR\nUN RECHAZO\nCOMO UN HOMBRE."
+      },
+      "de": {
+        "titre": "SO NIMMST DU EINEN\nKORB WIE\nEIN MANN."
+      },
+      "cs": {
+        "titre": "JAK PŘIJMOUT\nODMÍTNUTÍ\nJAKO MUŽ."
+      },
+      "lv": {
+        "titre": "KĀ PIEŅEMT\nATTEIKUMU\nKĀ VĪRIEM."
+      },
+      "pl": {
+        "titre": "JAK PRZYJĄĆ\nODMOWĘ JAK\nMĘŻCZYZNA."
+      },
+      "hr": {
+        "titre": "KAKO PRIHVATITI\nODBIJANJE\nKAO MUŠKARAC."
+      },
+      "lt": {
+        "titre": "KAIP PRIIMTI\nATMETIMĄ KAIP\nVYRAS."
+      },
+      "fr": {
+        "titre": "COMMENT ENCAISSER\nUN REFUS\nEN HOMME."
+      },
+      "fi": {
+        "titre": "NÄIN OTAT\nKORIN VASTAAN\nMIEHEN TAVOIN."
+      },
+      "bg": {
+        "titre": "КАК ДА ПРИЕМЕШ\nОТКАЗ КАТО\nМЪЖ."
+      },
+      "sv": {
+        "titre": "SÅ TAR DU EN\nKORG SOM\nEN MAN."
       }
     },
     {
@@ -137,6 +187,76 @@
         "paragraphes": [
           "**Ella dice:**\n“Tengo novio.”",
           "**Tú dices:**\n“Qué suerte tiene. Buena noche.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie vergeben ist.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Ich habe einen Freund.“",
+          "**Du sagst:**\n„Glücklicher Kerl.\nSchönen Abend noch.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když je zadaná.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Mám přítele.“",
+          "**Ty řekneš:**\n„Šťastlivec.\nPěkný večer.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa ir aizņemta.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Man ir puisis.”",
+          "**Tu saki:**\n„Laimīgais.\nJauku vakaru.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy jest zajęta.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Mam chłopaka.”",
+          "**Ty mówisz:**\n„Szczęściarz.\nMiłego wieczoru.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad je zauzeta.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Imam dečka.”",
+          "**Ti kažeš:**\n„Sretnik.\nLijepu večer.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji užimta.",
+        "paragraphes": [
+          "**Ji sako:**\n„Turiu vaikiną.”",
+          "**Tu sakai:**\n„Laimingas vaikinas.\nGero vakaro.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle est prise.",
+        "paragraphes": [
+          "**Elle dit :**\n« J'ai un copain. »",
+          "**Tu dis :**\n« Il a de la chance.\nBonne soirée. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän on varattu.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Minulla on poikaystävä.”",
+          "**Sinä sanot:**\n”Onnekas kaveri.\nHyvää iltaa.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато е заета.",
+        "paragraphes": [
+          "**Тя казва:**\n„Имам приятел.”",
+          "**Ти казваш:**\n„Късметлия.\nПриятна вечер.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon är upptagen.",
+        "paragraphes": [
+          "**Hon säger:**\n”Jag har en pojkvän.”",
+          "**Du säger:**\n”Lyckligt lottad.\nHa en bra kväll.”"
         ]
       }
     },
@@ -204,6 +324,76 @@
           "**Ella dice:**\n“No me interesa mucho.”",
           "**Tú dices:**\n“Me parece justo. Gracias por ser honesta.”"
         ]
+      },
+      "de": {
+        "titre": "Wenn sie kein Interesse hat.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Ich bin nicht wirklich interessiert.“",
+          "**Du sagst:**\n„Verstehe. Danke, dass du\nehrlich bist.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když nemá zájem.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Nemám moc zájem.“",
+          "**Ty řekneš:**\n„Chápu. Vážím si,\nže jsi upřímná.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa nav ieinteresēta.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Mani tas īsti neinteresē.”",
+          "**Tu saki:**\n„Saprotu. Pateicos,\nka esi godīga.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy nie jest zainteresowana.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Nie jestem zainteresowana.”",
+          "**Ty mówisz:**\n„Rozumiem. Doceniam,\nże jesteś szczera.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad nije zainteresirana.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Nisam baš zainteresirana.”",
+          "**Ti kažeš:**\n„Dobro. Cijenim\nšto si iskrena.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji nesidomi.",
+        "paragraphes": [
+          "**Ji sako:**\n„Manęs tai nelabai domina.”",
+          "**Tu sakai:**\n„Suprantu. Vertinu,\nkad esi sąžininga.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle n'est pas intéressée.",
+        "paragraphes": [
+          "**Elle dit :**\n« Je ne suis pas vraiment intéressée. »",
+          "**Tu dis :**\n« D'accord. Merci\nde ta franchise. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän ei ole kiinnostunut.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”En oikein ole kiinnostunut.”",
+          "**Sinä sanot:**\n”Selvä. Arvostan,\nettä olet rehellinen.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато не се интересува.",
+        "paragraphes": [
+          "**Тя казва:**\n„Не ме интересува особено.”",
+          "**Ти казваш:**\n„Добре. Ценя,\nче си честна.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon inte är intresserad.",
+        "paragraphes": [
+          "**Hon säger:**\n”Jag är inte så intresserad.”",
+          "**Du säger:**\n”Okej. Jag uppskattar\natt du är ärlig.”"
+        ]
       }
     },
     {
@@ -269,6 +459,76 @@
         "paragraphes": [
           "**Ella dice:**\n“Solo te veo como amigo.”",
           "**Tú dices:**\n“Todo bien. Sin rencores.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie „nur Freunde“ sagt.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Ich sehe dich nur als Freund.“",
+          "**Du sagst:**\n„Alles gut. Keine Hard Feelings.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když říká „jen kamarádi“.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Vidím tě jen jako kamaráda.“",
+          "**Ty řekneš:**\n„V pohodě. Beze zlého.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka „tikai draugi”.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Es tevi redzu tikai kā draugu.”",
+          "**Tu saki:**\n„Viss kārtībā. Bez ļaunas ziņas.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy mówi „tylko przyjaciele”.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Widzę cię tylko jako kolegę.”",
+          "**Ty mówisz:**\n„Spoko. Bez urazy.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad kaže „samo prijatelji”.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Vidim te samo kao prijatelja.”",
+          "**Ti kažeš:**\n„U redu. Bez zamjerke.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji sako „tik draugai”.",
+        "paragraphes": [
+          "**Ji sako:**\n„Matau tave tik kaip draugą.”",
+          "**Tu sakai:**\n„Viskas gerai. Be pykčio.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle dit « juste amis ».",
+        "paragraphes": [
+          "**Elle dit :**\n« Je te vois juste comme un ami. »",
+          "**Tu dis :**\n« Pas de souci. Sans rancune. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän sanoo ”vain ystäviä”.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Näen sinut vain ystävänä.”",
+          "**Sinä sanot:**\n”Ei hätää. Ei kaunaa.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато казва „само приятели”.",
+        "paragraphes": [
+          "**Тя казва:**\n„Виждам те само като приятел.”",
+          "**Ти казваш:**\n„Всичко е наред. Без лоши чувства.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon säger ”bara vänner”.",
+        "paragraphes": [
+          "**Hon säger:**\n”Jag ser dig bara som en vän.”",
+          "**Du säger:**\n”Det är lugnt. Inga hårda känslor.”"
         ]
       }
     },
@@ -364,6 +624,106 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "de": {
+        "titre": "Wenn sie nach dem Wochenende fragt.",
+        "avant": [
+          "**Sie sagt:** „Was hast du am Wochenende gemacht?“",
+          "**Du sagst:** „Ich habe Courbets Ruhige See gesehen.\nEr malte sie in der Normandie.“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Když se ptá na tvůj víkend.",
+        "avant": [
+          "**Ona řekne:** „Co jsi dělal o víkendu?“",
+          "**Ty řekneš:** „Viděl jsem Courbetovo Klidné moře.\nMaloval ho v Normandii.“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa jautā par tavām brīvdienām.",
+        "avant": [
+          "**Viņa saka:** „Ko tu darīji nedēļas nogalē?”",
+          "**Tu saki:** „Redzēju Kurbē Mierīgo jūru.\nViņš to gleznoja Normandijā.”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Gdy pyta o twój weekend.",
+        "avant": [
+          "**Ona mówi:** „Co robiłeś w weekend?”",
+          "**Ty mówisz:** „Widziałem Spokojne morze Courbeta.\nNamalował je w Normandii.”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Kad pita za tvoj vikend.",
+        "avant": [
+          "**Ona kaže:** „Što si radio preko vikenda?”",
+          "**Ti kažeš:** „Vidio sam Courbetovo Mirno more.\nNaslikao ga je u Normandiji.”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji klausia apie tavo savaitgalį.",
+        "avant": [
+          "**Ji sako:** „Ką veikei savaitgalį?”",
+          "**Tu sakai:** „Mačiau Kurbė Ramią jūrą.\nJis ją tapė Normandijoje.”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle te parle de ton week-end.",
+        "avant": [
+          "**Elle dit :** « Tu as fait quoi ce week-end ? »",
+          "**Tu dis :** « J'ai vu la Mer calme de Courbet.\nIl l'a peinte en Normandie. »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän kysyy viikonlopustasi.",
+        "avant": [
+          "**Hän sanoo:** ”Mitä teit viikonloppuna?”",
+          "**Sinä sanot:** ”Näin Courbet'n Tyynen meren.\nHän maalasi sen Normandiassa.”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Когато пита за уикенда ти.",
+        "avant": [
+          "**Тя казва:** „Какво правеше през уикенда?”",
+          "**Ти казваш:** „Видях „Тихо море” на Курбе.\nНарисувал го е в Нормандия.”"
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "När hon frågar om din helg.",
+        "avant": [
+          "**Hon säger:** ”Vad gjorde du i helgen?”",
+          "**Du säger:** ”Såg Courbets Lugnt hav.\nHan målade den i Normandie.”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -429,6 +789,76 @@
         "paragraphes": [
           "**Ella dice:**\n(nada)",
           "**Tú dices:**\nNada. El silencio también es tu respuesta."
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie dich auf gelesen lässt.",
+        "paragraphes": [
+          "**Sie sagt:**\n(nichts)",
+          "**Du sagst:**\nNichts. Schweigen ist\nauch deine Antwort."
+        ]
+      },
+      "cs": {
+        "titre": "Když ti nepíše zpátky.",
+        "paragraphes": [
+          "**Ona řekne:**\n(nic)",
+          "**Ty řekneš:**\nNic. Mlčení je\ntaké tvoje odpověď."
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa atstāj tevi bez atbildes.",
+        "paragraphes": [
+          "**Viņa saka:**\n(nekas)",
+          "**Tu saki:**\nNekas. Klusums ir\narī tava atbilde."
+        ]
+      },
+      "pl": {
+        "titre": "Gdy cię zostawia na przeczytane.",
+        "paragraphes": [
+          "**Ona mówi:**\n(nic)",
+          "**Ty mówisz:**\nNic. Milczenie\nto też twoja odpowiedź."
+        ]
+      },
+      "hr": {
+        "titre": "Kad te ostavi na pročitano.",
+        "paragraphes": [
+          "**Ona kaže:**\n(ništa)",
+          "**Ti kažeš:**\nNišta. Šutnja je\ntakođer tvoj odgovor."
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji palieka tave perskaičiusi.",
+        "paragraphes": [
+          "**Ji sako:**\n(nieko)",
+          "**Tu sakai:**\nNieko. Tyla\nyra ir tavo atsakymas."
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle te laisse en vu.",
+        "paragraphes": [
+          "**Elle dit :**\n(rien)",
+          "**Tu dis :**\nRien. Le silence est\naussi ta réponse."
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän jättää sinut luetuksi.",
+        "paragraphes": [
+          "**Hän sanoo:**\n(ei mitään)",
+          "**Sinä sanot:**\nEi mitään. Hiljaisuus\non myös vastauksesi."
+        ]
+      },
+      "bg": {
+        "titre": "Когато те остави на прочетено.",
+        "paragraphes": [
+          "**Тя казва:**\n(нищо)",
+          "**Ти казваш:**\nНищо. Мълчанието е\nи твоят отговор."
+        ]
+      },
+      "sv": {
+        "titre": "När hon lämnar dig på läst.",
+        "paragraphes": [
+          "**Hon säger:**\n(ingenting)",
+          "**Du säger:**\nIngenting. Tystnad är\nockså ditt svar."
         ]
       }
     },
@@ -496,6 +926,76 @@
           "Nunca “Tú te lo pierdes” ni “¿Qué tengo de malo?”. Sin rogar. Sin enfado.",
           "**Una salida tranquila es lo más atractivo.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Sag nie „Dein Verlust“\noder „Was stimmt nicht mit mir?“\nKein Betteln. Keine Wut.",
+          "**Ein ruhiger Abgang ist das Attraktivste,**\n**was ein Mann tun kann.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Neříkej „Tvoje škoda“\nani „Co je na mně špatně?“\nŽádné prosení. Žádný vztek.",
+          "**Klidný odchod je to nejpřitažlivější,**\n**co muž může udělat.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Nekad nesaki „Tavs zaudējums”\nvai „Kas man nav kārtībā?”\nNekādas lūgšanas. Nekādu dusmu.",
+          "**Mierīga aiziešana ir pievilcīgākais,**\n**ko vīrs var darīt.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Nigdy nie mów „Twoja strata”\nani „Co ze mną nie tak?”\nBez błagania. Bez gniewu.",
+          "**Spokojne odejście to najbardziej**\n**atrakcyjna rzecz, jaką może zrobić mężczyzna.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Nikad ne reci „Tvoj gubitak”\nni „Što je sa mnom?”\nBez molbi. Bez ljutnje.",
+          "**Miran odlazak je najprivlačnije**\n**što muškarac može učiniti.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Niekada nesakyk „Tavo nuostolis”\nar „Kas man negerai?”\nJokio maldavimo. Jokio pykčio.",
+          "**Ramus pasitraukimas yra patraukliausia,**\n**ką vyras gali padaryti.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Ne dis jamais « Tant pis pour toi »\nni « Qu'est-ce qui ne va pas chez moi ? »\nPas de supplications. Pas de colère.",
+          "**Partir calmement, c'est ce qu'un homme**\n**peut faire de plus attirant.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Älä sano koskaan ”Sinun menetyksesi”\ntai ”Mikä minussa on vikana?”\nEi rukoilua. Ei vihaa.",
+          "**Rauhallinen poistuminen on viehättävintä,**\n**mitä mies voi tehdä.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Никога не казвай „Твоя загуба”\nили „Какво не ми е наред?”\nБез молби. Без гняв.",
+          "**Спокойното оттегляне е най-привлекателното,**\n**което мъжът може да направи.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Säg aldrig ”Din förlust”\neller ”Vad är fel på mig?”\nInget tiggande. Ingen ilska.",
+          "**Ett lugnt avslut är det mest attraktiva**\n**en man kan göra.**"
+        ]
       }
     },
     {
@@ -543,6 +1043,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

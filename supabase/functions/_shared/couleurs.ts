@@ -13,6 +13,8 @@
  * (la moins utilisée).
  */
 
+import { decoderJpegDC } from "./jpeg_dc.ts";
+
 /** Cases de l'histogramme (5 × 5 × 5). */
 export const CASES_COULEURS = 125;
 /** Les 3 plus proches, puis la moins utilisée. */
@@ -173,9 +175,30 @@ async function telechargerBorne(url: string): Promise<Uint8Array | null> {
   return octets.length > OCTETS_MAX_COULEURS ? null : octets;
 }
 
+/** Au-delà, un PNG n'est pas décodé pour la couleur (le décodage entier d'un PNG coûte cher). */
+export const OCTETS_MAX_PNG = 3_000_000;
+
+const estJpeg = (o: Uint8Array) => o[0] === 0xff && o[1] === 0xd8;
+const estPng = (o: Uint8Array) => o[0] === 0x89 && o[1] === 0x50 && o[2] === 0x4e && o[3] === 0x47;
+
+/** Un PNG (décodage entier, plus cher qu'un JPEG) ? */
+export function imagePng(octets: Uint8Array): boolean {
+  return estPng(octets);
+}
+
+/**
+ * L'image pour la couleur : un JPEG en lecture rapide (`jpeg_dc.ts`, la couleur moyenne de chaque bloc 8 × 8), un PNG
+ * pas trop gros décodé en entier, sinon (WebP, inconnu) null.
+ */
+export async function decoderPourCouleurs(octets: Uint8Array): Promise<ImagePixels | null> {
+  if (estJpeg(octets)) return decoderJpegDC(octets);
+  if (estPng(octets) && octets.length <= OCTETS_MAX_PNG) return (await import("./doublons.ts")).decoderImage(octets);
+  return null;
+}
+
 export const DEPS_COULEURS: DepsCouleurs = {
   telecharger: telechargerBorne,
-  decoder: async (octets) => (await import("./doublons.ts")).decoderImage(octets),
+  decoder: decoderPourCouleurs,
 };
 
 /** Les couleurs moyennes de quelques images (les slides du post). null : aucune lisible. Ne lève jamais. */

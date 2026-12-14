@@ -1,0 +1,250 @@
+{
+  "id": "ak-015",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+    "vues": 172600,
+    "publie_le": "2026-11-07",
+    "accroche": "only dead fish go with the flow"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+  "titre": {
+    "en": "only dead fish go with the flow",
+    "sr": "samo mrtve ribe plivaju niz struju",
+    "hu": "csak a döglött hal úszik az árral",
+    "it": "solo i pesci morti seguono la corrente",
+    "pt-BR": "só peixe morto segue a correnteza",
+    "ro": "doar peștii morți merg cu valul",
+    "el": "μόνο τα νεκρά ψάρια πάνε με το ρεύμα"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #lamborghini #yacht #nyc",
+    "sr": "#niche #targetaudience #lamborghini #yacht #nyc",
+    "hu": "#niche #targetaudience #lamborghini #yacht #nyc",
+    "it": "#niche #targetaudience #lamborghini #yacht #nyc",
+    "pt-BR": "#niche #targetaudience #lamborghini #yacht #nyc",
+    "ro": "#niche #targetaudience #lamborghini #yacht #nyc",
+    "el": "#niche #targetaudience #lamborghini #yacht #nyc"
+  },
+  "musique": {
+    "titre": "Free - Mood II Swing Extended Vocal Mix",
+    "url": "https://www.tiktok.com/music/free-mood-ii-swing-extended-vocal-mix-6705027472863266818"
+  },
+  "images": {
+    "images/source/7705218013422816526/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 1
+    },
+    "images/source/7705218013422816526/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 2
+    },
+    "images/source/7705218013422816526/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 3
+    },
+    "images/source/7705218013422816526/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 4
+    },
+    "images/source/7705218013422816526/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 5
+    },
+    "images/source/7705218013422816526/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 6
+    },
+    "images/source/7705218013422816526/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 7
+    },
+    "images/source/7705218013422816526/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7705218013422816526",
+      "slide": 8
+    },
+    "images/tableaux/whistler-cremorne-gardens.jpg": {
+      "source": "Cremorne Gardens, No. 2, James McNeill Whistler (ca. 1870–80), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/13223"
+    }
+  },
+  "notes": "Remake de son post à 173 k vues (07/11), ses 8 slides au pixel près. Son sous-titre (slide 1) retiré sans IA (npm run fond) et réécrit. Sa carte bleue justifiée (slide 5) : couverte d'un aplat de son bleu exact et réécrite en Arimo étroite, comme dans ak-006. Sa slide 3 (une soirée au bord de la piscine) devient la slide Artura : « Cremorne Gardens, No. 2 » de Whistler (le Met, domaine public) avec « Night ritual: one painting on Artura before bed. ». Nadal et Bubba Watson en 4 (célébrités permises), leurs casquettes floutées.",
+  "slides": [
+    {
+      "image": "images/source/7705218013422816526/1.jpg",
+      "effacer": {
+        "zone": [
+          350,
+          1284,
+          385,
+          40
+        ],
+        "seuil": 150,
+        "dilate": 3
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 27,
+        "y": 1309,
+        "textes": {
+          "en": "Only dead fish go with the flow",
+          "sr": "Samo mrtve ribe plivaju niz struju",
+          "hu": "Csak a döglött hal úszik az árral",
+          "it": "Solo i pesci morti seguono la corrente",
+          "pt-BR": "Só peixe morto segue a correnteza",
+          "ro": "Doar peștii morți merg cu valul",
+          "el": "Μόνο τα νεκρά ψάρια πάνε με το ρεύμα"
+        }
+      },
+      "fond": "images/fond/7705218013422816526/1.jpg"
+    },
+    {
+      "image": "images/source/7705218013422816526/2.jpg"
+    },
+    {
+      "image": "images/source/7705218013422816526/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/whistler-cremorne-gardens.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.6
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Night ritual: one painting on Artura before bed.",
+          "sr": "Noćni ritual: jedna slika na Arturi pre spavanja.",
+          "hu": "Esti szokásom: egy festmény az Arturán lefekvés előtt.",
+          "it": "Rituale serale: un quadro su Artura prima di dormire.",
+          "pt-BR": "Ritual da noite: uma pintura no Artura antes de dormir.",
+          "ro": "Ritual de seară: un tablou pe Artura înainte de culcare.",
+          "el": "Βραδινή συνήθεια: ένας πίνακας στο Artura πριν τον ύπνο."
+        }
+      }
+    },
+    {
+      "image": "images/source/7705218013422816526/4.jpg",
+      "flous": [
+        [
+          320,
+          688,
+          135,
+          52
+        ],
+        [
+          320,
+          688,
+          135,
+          52
+        ],
+        [
+          320,
+          688,
+          135,
+          52
+        ],
+        [
+          438,
+          723,
+          44,
+          48
+        ],
+        [
+          438,
+          723,
+          44,
+          48
+        ],
+        [
+          638,
+          716,
+          84,
+          42
+        ],
+        [
+          638,
+          716,
+          84,
+          42
+        ],
+        [
+          783,
+          978,
+          58,
+          38
+        ],
+        [
+          783,
+          978,
+          58,
+          38
+        ],
+        [
+          363,
+          1003,
+          62,
+          38
+        ],
+        [
+          363,
+          1003,
+          62,
+          38
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7705218013422816526/5.jpg",
+      "aplat": {
+        "couleur": "#0001f9",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#ffffff",
+        "x": 100,
+        "taille": 150,
+        "etroit": 0.56,
+        "largeur": 878,
+        "interligne": 1.07,
+        "alignement": "justifie",
+        "textes": {
+          "en": "You must learn to enjoy life without needing an audience to see that you're enjoying your life.",
+          "sr": "Moraš da naučiš da uživaš u životu bez publike koja gleda kako uživaš u svom životu.",
+          "hu": "Meg kell tanulnod élvezni az életet anélkül, hogy közönség lássa, hogy élvezed.",
+          "it": "Devi imparare a goderti la vita senza bisogno di un pubblico che veda che te la stai godendo.",
+          "pt-BR": "Você precisa aprender a curtir a vida sem precisar de plateia pra ver que você está curtindo.",
+          "ro": "Trebuie să înveți să te bucuri de viață fără public care să vadă că te bucuri de ea.",
+          "el": "Πρέπει να μάθεις να απολαμβάνεις τη ζωή χωρίς κοινό να βλέπει ότι την απολαμβάνεις."
+        }
+      }
+    },
+    {
+      "image": "images/source/7705218013422816526/6.jpg"
+    },
+    {
+      "image": "images/source/7705218013422816526/7.jpg"
+    },
+    {
+      "image": "images/source/7705218013422816526/8.jpg"
+    }
+  ]
+}

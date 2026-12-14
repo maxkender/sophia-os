@@ -22,6 +22,7 @@ import {
   listerLabelsTribus,
   listerTribus,
   mettreLabelDansTribu,
+  entreDansTribu,
   modifierTribu,
   nettoyerEmoji,
   nomAvecEmoji,
@@ -43,8 +44,8 @@ type Agir = (f: () => Promise<void>) => void;
 const parComptes = (a: LabelTribu, b: LabelTribu) => b.comptes - a.comptes || a.nom.localeCompare(b.nom);
 
 /**
- * BLEO, tribus : les groupes de labels d'une même appli qui se passeront leurs patates chaudes
- * (plan patate chaude complet), et les sens fermés entre deux labels. On y crée, renomme, active
+ * BLEO, tribus : les groupes de labels qui se passeront leurs patates chaudes (plan patate chaude
+ * complet), d'une appli ou cross-app (1100), et les sens fermés entre deux labels. On y crée, renomme, active
  * et supprime les tribus, on y range les labels, on règle qui envoie et qui reçoit, et on ferme
  * un sens (les comptes du receveur ne postent jamais les contenus de la source). Rien ne lit
  * encore ces réglages : la réservation des patates reste dans le label du contenu (migration 1098).
@@ -69,6 +70,7 @@ export function AdminBleoTribusPage() {
     [fermetures.data],
   );
   const slugAppli = React.useMemo(() => new Map((applis.data ?? []).map((a) => [a.id, a.slug])), [applis.data]);
+  const applisActives = (applis.data ?? []).filter((a) => a.actif);
   const horsTribu = tousLabels.filter((l) => !l.tribu_id).sort(parComptes);
 
   return (
@@ -93,13 +95,14 @@ export function AdminBleoTribusPage() {
         </p>
       )}
 
-      <NouvelleTribu applis={(applis.data ?? []).filter((a) => a.actif)} agir={agir} enCours={action.isPending} />
+      <NouvelleTribu applis={applisActives} agir={agir} enCours={action.isPending} />
 
       {(tribus.data ?? []).map((tribu) => (
         <CarteTribu
           key={tribu.id}
           tribu={tribu}
-          appli={slugAppli.get(tribu.application_id) ?? "?"}
+          appli={tribu.application_id ? (slugAppli.get(tribu.application_id) ?? "?") : null}
+          applis={applisActives}
           membres={tousLabels.filter((l) => l.tribu_id === tribu.id).sort(parComptes)}
           tousLabels={tousLabels}
           tribus={tribus.data ?? []}
@@ -129,7 +132,7 @@ function NouvelleTribu({
   const [nom, setNom] = React.useState("");
   const [appli, setAppli] = React.useState("");
   const [emoji, setEmoji] = React.useState<string | null>(null);
-  const pret = nom.trim() !== "" && appli !== "";
+  const pret = nom.trim() !== "";
 
   return (
     <Card>
@@ -143,7 +146,7 @@ function NouvelleTribu({
             e.preventDefault();
             if (!pret) return;
             agir(async () => {
-              await creerTribu(nom, appli, emoji);
+              await creerTribu(nom, appli || null, emoji);
               setNom("");
               setEmoji(null);
             });
@@ -288,6 +291,7 @@ function valeurRecoit(l: LabelTribu): string {
 function CarteTribu({
   tribu,
   appli,
+  applis,
   membres,
   tousLabels,
   tribus,
@@ -296,7 +300,9 @@ function CarteTribu({
   enCours,
 }: {
   tribu: Tribu;
-  appli: string;
+  /** Le slug de l'appli de la tribu ; null = cross-app. */
+  appli: string | null;
+  applis: Array<{ id: string; nom: string }>;
   membres: LabelTribu[];
   tousLabels: LabelTribu[];
   tribus: Tribu[];
@@ -309,9 +315,10 @@ function CarteTribu({
   const [ajout, setAjout] = React.useState("");
   const nomTribu = new Map(tribus.map((x) => [x.id, nomAvecEmoji(x)]));
   const candidats = tousLabels
-    .filter((l) => l.tribu_id !== tribu.id && l.applications.includes(appli))
+    .filter((l) => l.tribu_id !== tribu.id && entreDansTribu(l, appli))
     .sort((a, b) => Number(!!a.tribu_id) - Number(!!b.tribu_id) || parComptes(a, b));
   const recoivent = membres.filter((l) => l.recoit_effectif).length;
+  const horsAppli = membres.filter((l) => !entreDansTribu(l, appli));
   const ouverts = sensOuverts(membres, fermes);
   const fermesIci = membres.reduce(
     (s, src) => s + membres.filter((r) => fermes.has(cleSens(src.label_id, r.label_id))).length,
@@ -351,7 +358,23 @@ function CarteTribu({
               </Button>
             </form>
           )}
-          <Badge variant="outline">{appli}</Badge>
+          <select
+            className={selectClass}
+            value={tribu.application_id ?? ""}
+            disabled={enCours}
+            aria-label={t("bleo.tribus.appliDe", { nom: tribu.nom })}
+            onChange={(e) => {
+              const id = e.target.value || null;
+              agir(() => modifierTribu(tribu.id, { application_id: id }));
+            }}
+          >
+            <option value="">{t("bleo.tribus.crossApp")}</option>
+            {applis.map((a) => (
+              <option key={a.id} value={a.id}>
+                {a.nom}
+              </option>
+            ))}
+          </select>
           <Badge variant={tribu.active ? "success" : "secondary"}>
             {tribu.active ? t("bleo.tribus.active") : t("bleo.tribus.proposee")}
           </Badge>
@@ -386,6 +409,11 @@ function CarteTribu({
             </Button>
           </div>
         </div>
+        {appli && horsAppli.length > 0 && (
+          <p role="alert" className="text-sm text-destructive">
+            {t("bleo.tribus.horsAppli", { n: horsAppli.length, appli, noms: horsAppli.map((l) => l.nom).join(", ") })}
+          </p>
+        )}
         <p className="text-sm text-muted-foreground">
           {t("bleo.tribus.resume", { labels: membres.length, recoivent, ouverts, fermes: fermesIci })}
         </p>
@@ -397,6 +425,7 @@ function CarteTribu({
           <Tableau minWidth="44rem">
             <EnteteTableau>
               <th className={TH}>{t("bleo.tribus.colonnes.label")}</th>
+              <th className={TH}>{t("bleo.tribus.appli")}</th>
               <th className={TH}>{t("bleo.tribus.colonnes.genre")}</th>
               <th className={TH_NUM}>{t("bleo.tribus.colonnes.comptes")}</th>
               <th className={TH_NUM}>{t("bleo.tribus.colonnes.langues")}</th>
@@ -409,6 +438,7 @@ function CarteTribu({
               {membres.map((l) => (
                 <Ligne key={l.label_id}>
                   <td className={cn(TD, "font-medium")}>{l.nom}</td>
+                  <td className={cn(TD, !entreDansTribu(l, appli) && "text-destructive")}>{l.applications.join(" + ") || "—"}</td>
                   <td className={TD}>{l.genre ? t(`bleo.tribus.genres.${l.genre}`, { defaultValue: l.genre }) : "—"}</td>
                   <td className={TD_NUM}>{l.comptes}</td>
                   <td className={TD_NUM}>{l.langues}</td>
@@ -477,7 +507,7 @@ function CarteTribu({
             onChange={(e) => setAjout(e.target.value)}
             aria-label={t("bleo.tribus.ajouterAria", { nom: tribu.nom })}
           >
-            <option value="">{t("bleo.tribus.ajouterChoix", { appli })}</option>
+            <option value="">{appli ? t("bleo.tribus.ajouterChoix", { appli }) : t("bleo.tribus.ajouterChoixCross")}</option>
             {candidats.map((l) => (
               <option key={l.label_id} value={l.label_id}>
                 {l.tribu_id
@@ -633,7 +663,9 @@ function CarteHorsTribu({
             </EnteteTableau>
             <tbody>
               {labels.map((l) => {
-                const possibles = tribus.filter((x) => l.applications.includes(slugAppli.get(x.application_id) ?? ""));
+                const possibles = tribus.filter((x) =>
+                  entreDansTribu(l, x.application_id ? (slugAppli.get(x.application_id) ?? "?") : null),
+                );
                 return (
                   <Ligne key={l.label_id}>
                     <td className={cn(TD, "font-medium")}>{l.nom}</td>

@@ -3978,8 +3978,12 @@ export const en = {
       tribus: {
         titre: "Tribes",
         description:
-          "Labels of the same app that will pass their hot potatoes to each other in the languages their own label lacks, and the closed directions between two labels. Nothing reads these settings yet: hot potato booking stays within the content's label, and will only read active tribes.",
+          "Labels that will pass their hot potatoes to each other in the languages their own label lacks, within one app or cross-app, and the closed directions between two labels. Nothing reads these settings yet: hot potato booking stays within the content's label, and will only read active tribes.",
         appli: "App",
+        appliDe: "App of tribe {{nom}}",
+        crossApp: "Cross-app (all apps)",
+        horsAppli: "{{n}} label(s) do not serve {{appli}}: {{noms}}. Make the tribe cross-app or remove them.",
+        ajouterChoixCross: "Add a label…",
         active: "Active",
         proposee: "Proposed",
         activerCourt: "Active",
@@ -4024,9 +4028,9 @@ export const en = {
         nouvelle: {
           titre: "New tribe",
           nom: "Tribe name",
-          appli: "App…",
+          appli: "Cross-app (all apps)",
           creer: "Create",
-          aide: "One app per tribe: hot potatoes go out with the app of the account that posts them.",
+          aide: "Without an app, the tribe is cross-app. A hot potato always goes out with the app of the account that posts it.",
         },
         matrice: {
           titre: "Who posts what in the tribe",

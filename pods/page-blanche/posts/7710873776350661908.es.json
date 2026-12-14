@@ -1,0 +1,202 @@
+{
+ "post_id": "7710873776350661908",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that made me",
+      "the fun friend again"
+     ],
+     "texte": "10/10 hábitos que me volvieron a hacer [[la amiga divertida]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. i stopped saying “maybe”."
+     ],
+     "texte": "1. dejé de decir [[“quizás”.]]"
+    },
+    "T1b": {
+     "en": [
+      "it's a no in disguise. i say yes or no straight",
+      "away."
+     ],
+     "texte": "es un no disfrazado. digo sí o no al momento."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "2. i plan the stupid stuff."
+     ],
+     "texte": "2. planeo las cosas [[tontas.]]"
+    },
+    "T1b": {
+     "en": [
+      "mini golf, karaoke, a 6am swim. the dumb",
+      "plans are the ones people remember."
+     ],
+     "texte": "minigolf, karaoke, nadar a las 6 am. los planes tontos son los que se recuerdan."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. i text the quiet ones."
+     ],
+     "texte": "3. le escribo a los [[callados.]]"
+    },
+    "T1b": {
+     "en": [
+      "the friend who never gets invited always"
+     ],
+     "texte": "el amigo al que nunca invitan siempre"
+    },
+    "T2": {
+     "en": [
+      "comes."
+     ],
+     "texte": "viene."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. i take the photos."
+     ],
+     "texte": "4. yo hago las [[fotos.]]"
+    },
+    "T1b": {
+     "en": [
+      "someone has to. the group chat lives off",
+      "them."
+     ],
+     "texte": "alguien tiene que hacerlo. el grupo vive de ellas."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. i bring a snack."
+     ],
+     "texte": "5. llevo un [[snack.]]"
+    },
+    "T1b": {
+     "en": [
+      "sounds small. people remember it."
+     ],
+     "texte": "parece poca cosa. la gente lo recuerda."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 940,
+      "taille": 50,
+      "texte": "6. siempre tengo una [[idea.]]"
+     },
+     {
+      "t": "texte",
+      "x": 86,
+      "y": 270,
+      "l": 900,
+      "taille": 30,
+      "texte": "las mías salen de [[la app Sophia:]] 5 min de historia o arte al día, así que siempre tengo algo que proponer.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 440,
+      "l": 460,
+      "h": 600,
+      "source": "sources/7710873776350661908_7.jpg",
+      "boite": [
+       140,
+       590,
+       460,
+       600
+      ]
+     },
+     {
+      "t": "image",
+      "x": 566,
+      "y": 440,
+      "l": 440,
+      "h": 600,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 1080,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

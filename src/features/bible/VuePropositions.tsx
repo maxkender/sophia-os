@@ -14,6 +14,8 @@
  * 14/12 (Max) : « voir le résultat des recherches libres ». « Voir les cartes » sur un sujet du panneau ne montre que
  * les cartes de cette recherche (à décider et plus tard), dans un cadre qui dit aussi celles déjà validées ou refusées.
  * Et un choix de label ne montre que les cartes d'un label (ou les concepts nouveaux).
+ * 14/12 (Max) : un post d'une carte se lit sur place, dans le lecteur officiel de TikTok (DialogueTiktok), sans ouvrir
+ * TikTok ni passer son captcha ; on décide du compte sans fermer.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -24,6 +26,7 @@ import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
 
 import { DialogueFicheStyle } from "./DialogueFicheStyle";
+import { DialogueTiktok } from "./DialogueTiktok";
 import { aUneFiche } from "./ficheStyle";
 import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
@@ -132,8 +135,11 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
     c.abonnes != null ? `${vuesCourtes(c.abonnes)} abonnés` : null,
   ].filter(Boolean).join(" · ");
   // L'aperçu, comme sur les autres onglets : les 3 posts d'exemple (les plus vus), en miniatures cliquables.
+  // 14/12 : un clic les lit ici, dans le lecteur officiel de TikTok, au lieu d'ouvrir TikTok.
   const apercus = p.exemples.slice(0, 3);
   const [ficheOuverte, setFicheOuverte] = React.useState(false);
+  const [lecteur, setLecteur] = React.useState<number | null>(null);
+  const decider = (faire: () => void) => { setLecteur(null); faire(); };
   const fiche = aUneFiche(p.ficheStyle) ? p.ficheStyle : null;
 
   return (
@@ -174,26 +180,26 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
       {apercus.length > 0 && (
         <div className="grid grid-cols-3 gap-1" data-testid={`apercus-${p.handle}`}>
           {apercus.map((e, i) => (e.miniature ? (
-            <a key={e.url} href={e.url} target="_blank" rel="noreferrer" title={e.accroche || undefined} className="relative block aspect-[9/16] overflow-hidden rounded-md bg-stone-100 dark:bg-stone-800">
+            <button key={e.url} type="button" onClick={() => setLecteur(i)} title={e.accroche ? `${e.accroche} : lire ici` : "Lire ici"} className="relative block aspect-[9/16] overflow-hidden rounded-md bg-stone-100 dark:bg-stone-800">
               <img src={e.miniature} alt={`@${p.handle}, TikTok ${i + 1}`} loading="lazy" className="size-full object-cover" />
               {e.vues != null && <span className="absolute bottom-0.5 left-0.5 rounded bg-black/55 px-1 text-[9px] font-medium text-white">{vuesCourtes(e.vues)}</span>}
-            </a>
+            </button>
           ) : (
-            <a key={e.url} href={e.url} target="_blank" rel="noreferrer" title={e.sansMiniature ? "TikTok n'a pas rendu l'image" : "Aperçu en cours"} className="flex aspect-[9/16] items-center justify-center rounded-md bg-stone-100 text-stone-400 dark:bg-stone-800">
+            <button key={e.url} type="button" onClick={() => setLecteur(i)} aria-label={`@${p.handle}, TikTok ${i + 1}`} title={e.sansMiniature ? "TikTok n'a pas rendu l'image : lire ici" : "Aperçu en cours : lire ici"} className="flex aspect-[9/16] items-center justify-center rounded-md bg-stone-100 text-stone-400 dark:bg-stone-800">
               {e.sansMiniature ? <ImageOff className="size-3.5" aria-hidden /> : <Loader2 className="size-3.5 animate-spin" aria-hidden />}
-            </a>
+            </button>
           )))}
         </div>
       )}
 
       {p.exemples.length > 0 && (
         <ul className="space-y-0.5">
-          {p.exemples.slice(0, 3).map((e) => (
+          {p.exemples.slice(0, 3).map((e, i) => (
             <li key={e.url} className="flex items-baseline gap-1.5 text-[11px] leading-snug">
               <span className="w-10 shrink-0 text-right tabular-nums text-stone-400">{vuesCourtes(e.vues)}</span>
-              <a href={e.url} target="_blank" rel="noreferrer" className="min-w-0 truncate text-stone-700 underline-offset-2 hover:underline dark:text-stone-300" title={e.accroche}>
+              <button type="button" onClick={() => setLecteur(i)} className="min-w-0 truncate text-left text-stone-700 underline-offset-2 hover:underline dark:text-stone-300" title={e.accroche}>
                 {e.accroche || "voir le post"}
-              </a>
+              </button>
             </li>
           ))}
         </ul>
@@ -219,6 +225,27 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
         />
       </div>
       {ficheOuverte && <DialogueFicheStyle handle={p.handle} fiche={fiche} onFermer={() => setFicheOuverte(false)} />}
+      {lecteur != null && (
+        <DialogueTiktok
+          p={p}
+          indexInitial={lecteur}
+          chiffres={chiffres || undefined}
+          onFermer={() => setLecteur(null)}
+          pied={<>
+            <Bouton icone={ArrowRight} libelle="À importer" fort disabled={occupe} onClick={() => decider(() => actions.onPasser(p, "a_importer"))} />
+            <Bouton icone={Rocket} libelle="Prochain batch" disabled={occupe} onClick={() => decider(() => actions.onPasser(p, "prochain_batch"))} />
+            {p.statut !== "plus_tard" && <Bouton icone={Clock} libelle="Plus tard" disabled={occupe} onClick={() => decider(() => actions.onDecider(p, "plus_tard"))} />}
+            <MenuRefus
+              nom={`Raisons de refuser @${p.handle} (lecteur)`}
+              libelle="Refuser"
+              aGauche
+              disabled={occupe}
+              questionAutre={`Pourquoi refuser @${p.handle} ? L'agent éclaireur relit la raison pour mieux chercher.`}
+              onRaison={(raison) => decider(() => actions.onDecider(p, "refuse", raison))}
+            />
+          </>}
+        />
+      )}
     </article>
   );
 }

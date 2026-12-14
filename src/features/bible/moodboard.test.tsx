@@ -242,7 +242,11 @@ describe("page Bible", () => {
     const tuile = (h: RegExp) => screen.getByRole("link", { name: h }).closest("[data-proposition]") as HTMLElement;
     expect(tuile(/^@encantre$/)).toHaveTextContent("concept nouveau");
     expect(tuile(/^@encantre$/)).toHaveTextContent("38 slideshows sur 40 posts · méd. 33 k · pic 205 k · 2 à 100 k ou plus");
-    expect(within(tuile(/^@encantre$/)).getByRole("link", { name: /Um dieses Haar/ })).toHaveAttribute("href", "https://www.tiktok.com/@encantre/photo/1");
+    // 14/12 : l'accroche lit le post ici, dans le lecteur officiel de TikTok.
+    fireEvent.click(within(tuile(/^@encantre$/)).getByRole("button", { name: /Um dieses Haar/ }));
+    expect(within(screen.getByRole("dialog")).getByTitle(/^Post 1/)).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/1");
+    fireEvent.keyDown(screen.getByRole("dialog"), { key: "Escape" });
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
     expect(tuile(/^@pour\.un\.label$/)).toHaveTextContent("pour smart_girl");
     expect(tuile(/^@deja\.la$/)).toHaveTextContent("déjà dans la Bible");
     await waitFor(() => expect(screen.getByTestId("reference-encantre")).toHaveTextContent("Déjà en référence : modèle du podz « Remakes tableaux (Sophia) » (arrêté)."));
@@ -970,8 +974,9 @@ describe("aperçus des propositions", () => {
     await waitFor(() => expect(prop.chargerApercus).toHaveBeenCalledWith(["p1"]));
     const img = await screen.findByAltText("@encantre, TikTok 1");
     expect(img).toHaveAttribute("src", "https://img.test/1.jpg");
-    expect(img.closest("a")).toHaveAttribute("href", ex(1).url);
-    expect(within(screen.getByTestId("apercus-encantre")).getAllByRole("link")).toHaveLength(2);
+    // 14/12 : la miniature lit le post ici (lecteur TikTok), elle n'ouvre plus TikTok.
+    expect(img.closest("button")).not.toBeNull();
+    expect(within(screen.getByTestId("apercus-encantre")).getAllByRole("button")).toHaveLength(2);
     expect(screen.getByAltText("@complet, TikTok 1")).toBeInTheDocument();
     expect(prop.chargerApercus).toHaveBeenCalledTimes(1);
   });

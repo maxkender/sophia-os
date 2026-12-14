@@ -1,0 +1,120 @@
+{
+  "id": "rt-066",
+  "format": "neuro",
+  "fond": "#808080",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704963592528989471",
+    "vues": 158600,
+    "publie_le": "2026-11-13",
+    "accroche": "unless ur watching my vids (How to quit Doomscrolling)"
+  },
+  "titre": {
+    "en": "how to quit doomscrolling"
+  },
+  "legendes": {
+    "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du 4e post prouvé de @bdnf.milly (158,6 k vues, 13/11, « How to quit Doomscrolling », fond gris) : même accroche, mêmes trois pages dans le même ordre (The Dopamine Feedback, Restoring Cognitive Load, Visual Trigger Control), réécrites ; deux pages ajoutées (Friction and Latency, Replacement Habits) et la slide Sophia (4, cta A, LOGO, jamais une capture) pour atteindre les 7 slides. Format neuro (atelier/neuro.ts), fond gris repris de la source ; ses figures reprises. Aucune marque de réseau social citée.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/gris-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How",
+          "to",
+          "quit",
+          "Doomscrolling"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/gris-irm.jpg"
+        },
+        {
+          "image": "images/source/gris-synapse.jpg"
+        }
+      ],
+      "en": {
+        "titre": "The Dopamine Feedback",
+        "intro": "Feeds deliver rewards at unpredictable moments, and unpredictable rewards are the ones that keep the brain checking. The urge to scroll builds on its own, even when the content stopped being useful a while ago.",
+        "suite": "Break the cycle by lengthening the gap between the impulse and the screen. A few seconds of delay, such as a locked app or a phone in another room, gives the prefrontal cortex time to step in and take back control."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/gris-schema.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Restoring Cognitive Load",
+        "intro": "Constant short videos chop attention into small pieces and make it harder to hold one thought for long. Over time the brain gets used to shallow processing and long tasks start to feel heavier than they are.",
+        "suite": "Replace the scroll with something that needs sustained focus: a book, a long article, a hands-on project or a structured lesson. A few days of this resets how much concentration feels normal."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "What I Do Instead",
+        "intro": "I don't scroll at night anymore. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "They're written by actual professors, with a little quiz after. It fills the gap the feed used to take."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/gris-reseaux.jpg"
+        },
+        {
+          "image": "images/source/gris-cerveaux.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Visual Trigger Control",
+        "intro": "Bright, constantly changing visuals pull attention through bottom up processing. Notification badges and flashing icons activate the brain's salience network and override what u had decided to focus on.",
+        "suite": "Take away the triggers. Switch the screen to grayscale, hide notification badges and move the apps u use mindlessly off the home screen. With fewer cues competing for attention, picking up the phone stops being automatic."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/rose-struct.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Friction and Latency",
+        "intro": "Behaviors that take effort happen less often. Every extra step between u and the feed makes the habit weaker, because the brain prefers the path of least resistance.",
+        "suite": "Log out after each use, delete the shortcut and charge the phone outside the bedroom. None of it needs willpower: the extra steps do the work for u."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-plis.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Replacement Habits",
+        "intro": "Removing a habit leaves a gap, and the brain fills it with whatever is closest. Decide in advance what u will do when the urge shows up, or the old routine will win by default.",
+        "suite": "Keep a book on the sofa, a notebook on the desk or a short walk ready for those moments. The urge fades faster when there is something else already waiting to be done."
+      }
+    }
+  ]
+}

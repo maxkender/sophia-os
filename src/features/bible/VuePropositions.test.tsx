@@ -192,6 +192,19 @@ describe("onglet « Propositions » : le TikTok sur place (14/12)", () => {
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
   });
 
+  it("« profil » sur la carte montre le module profil de TikTok du compte, un seul cadre ; on passe ensuite à un post", () => {
+    const p = proposition({ handle: "femiqe.health", exemples: [{ url: "https://www.tiktok.com/@femiqe.health/photo/7500000000000000004", vues: 352000, accroche: "Hoog cortisol" }] });
+    rendre([p]);
+    fireEvent.click(screen.getByRole("button", { name: "Voir le profil de @femiqe.health ici" }));
+    const dialogue = screen.getByRole("dialog");
+    expect(within(dialogue).getByRole("button", { name: /Le profil/ })).toHaveAttribute("aria-pressed", "true");
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(within(dialogue).getByTitle("Profil de @femiqe.health sur TikTok")).toHaveAttribute("src", "https://www.tiktok.com/embed/@femiqe.health");
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Post 1/ }));
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/7500000000000000004");
+  });
+
   it("l'accroche d'un post l'ouvre aussi ; « Plus tard » depuis le lecteur", async () => {
     const p = proposition({ handle: "noxstrip", exemples: [{ url: "https://www.tiktok.com/@noxstrip/video/7500000000000000009", vues: 219000, accroche: "Dingen die je nachts doet" }] });
     rendre([p]);

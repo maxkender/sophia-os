@@ -138,7 +138,7 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
   // 14/12 : un clic les lit ici, dans le lecteur officiel de TikTok, au lieu d'ouvrir TikTok.
   const apercus = p.exemples.slice(0, 3);
   const [ficheOuverte, setFicheOuverte] = React.useState(false);
-  const [lecteur, setLecteur] = React.useState<number | null>(null);
+  const [lecteur, setLecteur] = React.useState<number | "profil" | null>(null);
   const decider = (faire: () => void) => { setLecteur(null); faire(); };
   const fiche = aUneFiche(p.ficheStyle) ? p.ficheStyle : null;
 
@@ -151,7 +151,12 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
         <a href={`https://www.tiktok.com/@${p.handle}`} target="_blank" rel="noreferrer" className="block min-w-0 truncate text-[13px] font-semibold leading-snug text-stone-900 hover:underline dark:text-stone-100">
           @{p.handle}
         </a>
-        <span className="shrink-0 text-sm leading-snug" title={nomLangue(p.langue)}>{drapeauLangue(p.langue)}</span>
+        <span className="flex shrink-0 items-center gap-1.5">
+          <button type="button" onClick={() => setLecteur("profil")} aria-label={`Voir le profil de @${p.handle} ici`} className="rounded-full px-1.5 py-px text-[10px] font-medium text-stone-600 ring-1 ring-stone-200 hover:bg-stone-50 dark:text-stone-300 dark:ring-stone-700 dark:hover:bg-stone-800">
+            profil
+          </button>
+          <span className="text-sm leading-snug" title={nomLangue(p.langue)}>{drapeauLangue(p.langue)}</span>
+        </span>
       </div>
 
       <div className="flex flex-wrap gap-1">

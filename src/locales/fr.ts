@@ -8672,7 +8672,7 @@ export const fr = {
       nettoyageReplicatePremierAide: "flux-kontext-apps/text-removal → fal-ai/image-editing/text-removal.",
       nettoyageKontext: "Import : Kontext rapide en premier",
       nettoyageKontextAide:
-        "prunaai/flux-kontext-fast, ≈ 0,01 $ l'image au lieu de 0,04 $. Gardé seulement si l'image reste proche de l'original (écart ≤ 25 sur 255) ; sinon le provider principal ci-dessous reprend la slide.",
+        "prunaai/flux-kontext-fast, ≈ 0,01 $ l'image au lieu de 0,04 $. Gardé seulement si l'image reste proche de l'original (écart ≤ 25 sur 255) ; sinon les providers ci-dessous reprennent la slide, dans l'ordre choisi.",
       scoring: "Scoring & exploration",
       ewma: "EWMA α (comptes)",
       regularisation: "Régularisation k",

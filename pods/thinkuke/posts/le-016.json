@@ -1,0 +1,846 @@
+{
+ "id": "le-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+  "vues": 6200,
+  "publie_le": "2026-12-12",
+  "accroche": "habits that make you the main character"
+ },
+ "titre": {
+  "en": "habits that make you the main character",
+  "sr": "navike zbog kojih si glavna junakinja",
+  "hu": "szokások, amiktől te vagy a főszereplő",
+  "it": "abitudini che ti rendono la protagonista",
+  "ro": "obiceiuri care te fac personajul principal",
+  "de": "Gewohnheiten, die dich zur Hauptfigur machen",
+  "tr": "seni ana karakter yapan alışkanlıklar",
+  "lv": "ieradumi, kas padara tevi par galveno varoni",
+  "pt-BR": "hábitos que fazem de você a protagonista",
+  "sk": "zvyky, vďaka ktorým si hlavná hrdinka",
+  "cs": "zvyky, díky kterým jsi hlavní hrdinka",
+  "hr": "navike zbog kojih si glavna junakinja",
+  "lt": "įpročiai, dėl kurių esi pagrindinė herojė",
+  "pl": "nawyki, dzięki którym jesteś główną bohaterką",
+  "fr": "des habitudes qui font de toi le personnage principal",
+  "es": "hábitos que te convierten en la protagonista",
+  "fi": "tavat, jotka tekevät sinusta päähenkilön",
+  "sv": "vanor som gör dig till huvudpersonen",
+  "es-419": "hábitos que te convierten en la protagonista"
+ },
+ "legendes": {
+  "en": "#glowup #habits #selfimprovement #maincharacter #girlhood",
+  "sr": "#glowup #navike #samorazvoj #maincharacter #girlhood",
+  "hu": "#glowup #szokások #önfejlesztés #maincharacter #girlhood",
+  "it": "#glowup #abitudini #crescitapersonale #maincharacter #girlhood",
+  "ro": "#glowup #obiceiuri #autodezvoltare #maincharacter #girlhood",
+  "de": "#glowup #gewohnheiten #selbstverbesserung #maincharacter #girlhood",
+  "tr": "#glowup #alışkanlıklar #kendinigeliştir #maincharacter #girlhood",
+  "lv": "#glowup #ieradumi #pašattīstība #maincharacter #girlhood",
+  "pt-BR": "#glowup #habitos #autoconhecimento #maincharacter #girlhood",
+  "sk": "#glowup #zvyky #sebazdokonalovanie #maincharacter #girlhood",
+  "cs": "#glowup #zvyky #seberozvoj #maincharacter #girlhood",
+  "hr": "#glowup #navike #samorazvoj #maincharacter #girlhood",
+  "lt": "#glowup #iprociai #saviugda #maincharacter #girlhood",
+  "pl": "#glowup #nawyki #samorozwoj #maincharacter #girlhood",
+  "fr": "#glowup #habitudes #developpementpersonnel #maincharacter #girlhood",
+  "es": "#glowup #habitos #desarrollopersonal #maincharacter #girlhood",
+  "fi": "#glowup #tavat #itsensäkehittäminen #maincharacter #girlhood",
+  "sv": "#glowup #vanor #självutveckling #maincharacter #girlhood",
+  "es-419": "#glowup #habitos #desarrollopersonal #maincharacter #girlhood"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7414581229334366982"
+ },
+ "images": {
+  "images/source/7718530202631982354/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+   "slide": 1
+  },
+  "images/source/7718530202631982354/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+   "slide": 2
+  },
+  "images/source/7718530202631982354/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+   "slide": 3
+  },
+  "images/source/7718530202631982354/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+   "slide": 4
+  },
+  "images/source/7718530202631982354/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+   "slide": 5
+  },
+  "images/source/7718530202631982354/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530202631982354",
+   "slide": 6
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/femme-luth.jpg": {
+   "musee": "The Met",
+   "id": "437880",
+   "titre": "Young Woman with a Lute",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1662–63",
+   "url": "https://www.metmuseum.org/art/collection/search/437880"
+  },
+  "images/oeuvres/garcon-rouge-goya.jpg": {
+   "musee": "The Met",
+   "id": "436545",
+   "titre": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1787–88",
+   "url": "https://www.metmuseum.org/art/collection/search/436545"
+  }
+ },
+ "notes": "Remake de @leah.elizabeth93 « habits that make you the main character » (6,2 k vues, 12/12) à la demande d'Adrien (8/12) : ses 6 slides reprises mot pour mot (gabarit, textes, photos recopiées de sa slide, célébrités comprises), traduites à la main dans les 19 langues. Son post est en 1080 × 1920 : `npm run source` en retire l'excédent de fond uni. Seule change sa slide d'appli (la 4, une autre appli, un journal) : ses deux captures deviennent deux tableaux du Met (Vermeer, Goya), la phrase d'appli devient « i look at art on the artura app and every day i get a painting and its story » (ce que fait l'appli, aucune promesse), et la carte App Store d'Artura est posée dessous (jamais une capture de l'appli).",
+ "slides": [
+  {
+   "image": "images/source/7718530202631982354/1.jpg",
+   "x": 95,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t",
+     "largeur": 620
+    },
+    {
+     "type": "couverture",
+     "de": [
+      94,
+      422,
+      562,
+      702
+     ],
+     "id": "leg"
+    }
+   ],
+   "en": {
+    "t": "habits that make you _the main character_",
+    "leg": "(niche list)"
+   },
+   "sr": {
+    "t": "navike zbog kojih si _glavna junakinja_",
+    "leg": "(nišna lista)"
+   },
+   "hu": {
+    "t": "szokások, amiktől _te vagy a főszereplő_",
+    "leg": "(niche lista)"
+   },
+   "it": {
+    "t": "abitudini che ti rendono _la protagonista_",
+    "leg": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "obiceiuri care te fac _personajul principal_",
+    "leg": "(listă de nișă)"
+   },
+   "de": {
+    "t": "Gewohnheiten, die dich _zur Hauptfigur_ machen",
+    "leg": "(Nischenliste)"
+   },
+   "tr": {
+    "t": "seni _ana karakter_ yapan alışkanlıklar",
+    "leg": "(niş liste)"
+   },
+   "lv": {
+    "t": "ieradumi, kas padara tevi _par galveno varoni_",
+    "leg": "(nišas saraksts)"
+   },
+   "pt-BR": {
+    "t": "hábitos que fazem de você _a protagonista_",
+    "leg": "(lista de nicho)"
+   },
+   "sk": {
+    "t": "zvyky, vďaka ktorým si _hlavná hrdinka_",
+    "leg": "(nišový zoznam)"
+   },
+   "cs": {
+    "t": "zvyky, díky kterým jsi _hlavní hrdinka_",
+    "leg": "(nišový seznam)"
+   },
+   "hr": {
+    "t": "navike zbog kojih si _glavna junakinja_",
+    "leg": "(nišna lista)"
+   },
+   "lt": {
+    "t": "įpročiai, dėl kurių esi _pagrindinė herojė_",
+    "leg": "(nišinis sąrašas)"
+   },
+   "pl": {
+    "t": "nawyki, dzięki którym jesteś _główną bohaterką_",
+    "leg": "(niszowa lista)"
+   },
+   "fr": {
+    "t": "des habitudes qui font de toi _le personnage principal_",
+    "leg": "(liste de niche)"
+   },
+   "es": {
+    "t": "hábitos que te convierten en _la protagonista_",
+    "leg": "(lista de nicho)"
+   },
+   "fi": {
+    "t": "tavat, jotka tekevät sinusta _päähenkilön_",
+    "leg": "(niche-lista)"
+   },
+   "sv": {
+    "t": "vanor som gör dig _till huvudpersonen_",
+    "leg": "(nischlista)"
+   },
+   "es-419": {
+    "t": "hábitos que te convierten en _la protagonista_",
+    "leg": "(lista de nicho)"
+   }
+  },
+  {
+   "image": "images/source/7718530202631982354/2.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      593,
+      489,
+      442,
+      562
+     ],
+     "id": "r",
+     "cote": "droite"
+    }
+   ],
+   "en": {
+    "t": "1. romanticize _the boring parts_",
+    "s": "make your bed with a candle on. study with your favourite tea. walk the long way",
+    "r": "main characters _make it cinematic_"
+   },
+   "sr": {
+    "t": "1. oromantizuj _dosadne delove_",
+    "s": "namesti krevet uz sveću. uči uz omiljeni čaj. idi dužim putem",
+    "r": "glavne junakinje _čine to filmskim_"
+   },
+   "hu": {
+    "t": "1. romantizáld _az unalmas részeket_",
+    "s": "vesd meg az ágyat gyertyafénynél. tanulj a kedvenc teáddal. menj a hosszabb úton",
+    "r": "a főszereplők _filmszerűvé teszik_"
+   },
+   "it": {
+    "t": "1. romanticizza _le parti noiose_",
+    "s": "rifai il letto con una candela accesa. studia con il tuo tè preferito. fai la strada lunga",
+    "r": "le protagoniste _lo rendono cinematografico_"
+   },
+   "ro": {
+    "t": "1. romanțează _părțile plictisitoare_",
+    "s": "fă-ți patul cu o lumânare aprinsă. învață cu ceaiul tău preferat. ia-o pe drumul lung",
+    "r": "personajele principale _îl fac cinematic_"
+   },
+   "de": {
+    "t": "1. romantisiere _die langweiligen Teile_",
+    "s": "mach dein Bett mit einer Kerze an. lern mit deinem Lieblingstee. nimm den langen Weg",
+    "r": "Hauptfiguren _machen es filmreif_"
+   },
+   "tr": {
+    "t": "1. _sıkıcı kısımları_ romantikleştir",
+    "s": "yatağını mumla topla. en sevdiğin çayla ders çalış. uzun yoldan yürü",
+    "r": "ana karakterler _onu sinematik yapar_"
+   },
+   "lv": {
+    "t": "1. romantizē _garlaicīgās daļas_",
+    "s": "saklāj gultu ar aizdegtu sveci. mācies ar iemīļoto tēju. ej garāko ceļu",
+    "r": "galvenās varones _padara to kinematogrāfisku_"
+   },
+   "pt-BR": {
+    "t": "1. romantize _as partes chatas_",
+    "s": "arrume a cama com uma vela acesa. estude com o seu chá favorito. vá pelo caminho longo",
+    "r": "protagonistas _deixam tudo cinematográfico_"
+   },
+   "sk": {
+    "t": "1. romantizuj _nudné časti_",
+    "s": "ustelj posteľ so sviečkou. uč sa s obľúbeným čajom. choď dlhšou cestou",
+    "r": "hlavné hrdinky _z toho robia film_"
+   },
+   "cs": {
+    "t": "1. romantizuj _nudné části_",
+    "s": "ustel postel se svíčkou. uč se s oblíbeným čajem. jdi delší cestou",
+    "r": "hlavní hrdinky _z toho dělají film_"
+   },
+   "hr": {
+    "t": "1. romantiziraj _dosadne dijelove_",
+    "s": "namjesti krevet uz svijeću. uči uz omiljeni čaj. idi duljim putem",
+    "r": "glavne junakinje _čine to filmskim_"
+   },
+   "lt": {
+    "t": "1. romantizuok _nuobodžias dalis_",
+    "s": "pasiklok lovą su žvake. mokykis su mėgstama arbata. eik ilgesniu keliu",
+    "r": "pagrindinės herojės _daro tai kinematografišku_"
+   },
+   "pl": {
+    "t": "1. romantyzuj _nudne części_",
+    "s": "pościel łóżko przy zapalonej świecy. ucz się z ulubioną herbatą. idź dłuższą drogą",
+    "r": "główne bohaterki _robią z tego film_"
+   },
+   "fr": {
+    "t": "1. romantise _les parties ennuyeuses_",
+    "s": "fais ton lit avec une bougie allumée. étudie avec ton thé préféré. prends le long chemin",
+    "r": "les personnages principaux _en font du cinéma_"
+   },
+   "es": {
+    "t": "1. romantiza _las partes aburridas_",
+    "s": "haz la cama con una vela encendida. estudia con tu té favorito. ve por el camino largo",
+    "r": "las protagonistas _lo hacen cinematográfico_"
+   },
+   "fi": {
+    "t": "1. romantisoi _tylsät osat_",
+    "s": "petaa sänky kynttilä palamassa. opiskele lempiteesi kanssa. kävele pitkä reitti",
+    "r": "päähenkilöt _tekevät siitä elokuvallista_"
+   },
+   "sv": {
+    "t": "1. romantisera _de tråkiga delarna_",
+    "s": "bädda sängen med ett ljus tänt. plugga med ditt favoritte. ta den långa vägen",
+    "r": "huvudpersoner _gör det filmiskt_"
+   },
+   "es-419": {
+    "t": "1. romantiza _las partes aburridas_",
+    "s": "haz la cama con una vela encendida. estudia con tu té favorito. ve por el camino largo",
+    "r": "las protagonistas _lo hacen cinematográfico_"
+   }
+  },
+  {
+   "image": "images/source/7718530202631982354/3.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      44,
+      489,
+      542,
+      534
+     ],
+     "id": "r",
+     "cote": "gauche"
+    }
+   ],
+   "en": {
+    "t": "2. move _somewhere beautiful_",
+    "s": "a swim, a walk by the water, a run in the park. outside, every day",
+    "r": "every main character _has an outdoor scene_"
+   },
+   "sr": {
+    "t": "2. kreći se _negde lepo_",
+    "s": "plivanje, šetnja pored vode, trčanje u parku. napolju, svaki dan",
+    "r": "svaka glavna junakinja _ima scenu na otvorenom_"
+   },
+   "hu": {
+    "t": "2. mozogj _valahol szépen_",
+    "s": "úszás, séta a víz mellett, futás a parkban. kint, minden nap",
+    "r": "minden főszereplőnek _van egy szabadtéri jelenete_"
+   },
+   "it": {
+    "t": "2. muoviti _in un posto bellissimo_",
+    "s": "un tuffo, una passeggiata vicino all'acqua, una corsa nel parco. all'aperto, ogni giorno",
+    "r": "ogni protagonista _ha una scena all'aperto_"
+   },
+   "ro": {
+    "t": "2. mișcă-te _undeva frumos_",
+    "s": "o baie, o plimbare lângă apă, o alergare în parc. afară, în fiecare zi",
+    "r": "fiecare personaj principal _are o scenă în aer liber_"
+   },
+   "de": {
+    "t": "2. beweg dich _an einem schönen Ort_",
+    "s": "ein Bad, ein Spaziergang am Wasser, ein Lauf im Park. draußen, jeden Tag",
+    "r": "jede Hauptfigur _hat eine Szene im Freien_"
+   },
+   "tr": {
+    "t": "2. _güzel bir yerde_ hareket et",
+    "s": "bir yüzüş, su kenarında yürüyüş, parkta koşu. dışarıda, her gün",
+    "r": "her ana karakterin _bir açık hava sahnesi vardır_"
+   },
+   "lv": {
+    "t": "2. kusties _kaut kur skaistā vietā_",
+    "s": "peldēšana, pastaiga pie ūdens, skrējiens parkā. ārā, katru dienu",
+    "r": "katrai galvenajai varonei _ir ainas brīvā dabā_"
+   },
+   "pt-BR": {
+    "t": "2. se mexa _em um lugar bonito_",
+    "s": "um mergulho, uma caminhada perto da água, uma corrida no parque. ao ar livre, todo dia",
+    "r": "toda protagonista _tem uma cena ao ar livre_"
+   },
+   "sk": {
+    "t": "2. hýb sa _niekde krásne_",
+    "s": "plávanie, prechádzka pri vode, beh v parku. vonku, každý deň",
+    "r": "každá hlavná hrdinka _má scénu v prírode_"
+   },
+   "cs": {
+    "t": "2. hýbej se _někde krásně_",
+    "s": "plavání, procházka u vody, běh v parku. venku, každý den",
+    "r": "každá hlavní hrdinka _má scénu pod širým nebem_"
+   },
+   "hr": {
+    "t": "2. kreći se _negdje lijepo_",
+    "s": "plivanje, šetnja uz vodu, trčanje u parku. vani, svaki dan",
+    "r": "svaka glavna junakinja _ima scenu na otvorenom_"
+   },
+   "lt": {
+    "t": "2. judėk _gražioje vietoje_",
+    "s": "plaukimas, pasivaikščiojimas prie vandens, bėgimas parke. lauke, kiekvieną dieną",
+    "r": "kiekviena pagrindinė herojė _turi sceną lauke_"
+   },
+   "pl": {
+    "t": "2. ruszaj się _w pięknym miejscu_",
+    "s": "pływanie, spacer nad wodą, bieg w parku. na zewnątrz, codziennie",
+    "r": "każda główna bohaterka _ma scenę na świeżym powietrzu_"
+   },
+   "fr": {
+    "t": "2. bouge _dans un bel endroit_",
+    "s": "une baignade, une marche au bord de l'eau, une course dans le parc. dehors, chaque jour",
+    "r": "chaque personnage principal _a sa scène en extérieur_"
+   },
+   "es": {
+    "t": "2. muévete _en un lugar bonito_",
+    "s": "un baño, un paseo junto al agua, una carrera en el parque. al aire libre, cada día",
+    "r": "toda protagonista _tiene una escena al aire libre_"
+   },
+   "fi": {
+    "t": "2. liiku _jossain kauniissa_",
+    "s": "uinti, kävely veden äärellä, juoksu puistossa. ulkona, joka päivä",
+    "r": "jokaisella päähenkilöllä _on ulkokohtaus_"
+   },
+   "sv": {
+    "t": "2. rör dig _någonstans vackert_",
+    "s": "ett dopp, en promenad vid vattnet, en runda i parken. utomhus, varje dag",
+    "r": "varje huvudperson _har en utomhusscen_"
+   },
+   "es-419": {
+    "t": "2. muévete _en un lugar bonito_",
+    "s": "un baño, un paseo junto al agua, una carrera en el parque. al aire libre, cada día",
+    "r": "toda protagonista _tiene una escena al aire libre_"
+   }
+  },
+  {
+   "image": "images/source/7718530202631982354/4.jpg",
+   "x": 47,
+   "app": true,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "artura",
+     "oeuvres": [
+      "images/oeuvres/femme-luth.jpg",
+      "images/oeuvres/garcon-rouge-goya.jpg"
+     ],
+     "legendes": [
+      "c1",
+      "c2"
+     ],
+     "texte": "a"
+    }
+   ],
+   "en": {
+    "t": "3. get _a little sidekick_",
+    "s": "every main character has one. mine keeps me on track",
+    "c1": "it shows you art",
+    "c2": "it tells you its story",
+    "a": "i look at art on _the artura app_ and every day i get a painting and its story"
+   },
+   "sr": {
+    "t": "3. nađi _malog pomagača_",
+    "s": "svaka glavna junakinja ga ima. moj me drži na pravom putu",
+    "c1": "pokazuje ti umetnost",
+    "c2": "priča ti njenu priču",
+    "a": "gledam umetnost na _artura aplikaciji_ i svakog dana dobijem sliku i njenu priču"
+   },
+   "hu": {
+    "t": "3. szerezz _egy kis segédet_",
+    "s": "minden főszereplőnek van egy. az enyém pályán tart",
+    "c1": "műalkotást mutat",
+    "c2": "elmeséli a történetét",
+    "a": "műalkotásokat nézek az _artura appon_, és minden nap kapok egy festményt és a történetét"
+   },
+   "it": {
+    "t": "3. trova _una piccola spalla_",
+    "s": "ogni protagonista ne ha una. la mia mi tiene in carreggiata",
+    "c1": "ti mostra l'arte",
+    "c2": "ti racconta la sua storia",
+    "a": "guardo l'arte sull'_app artura_ e ogni giorno ricevo un quadro e la sua storia"
+   },
+   "ro": {
+    "t": "3. ia-ți _un mic însoțitor_",
+    "s": "fiecare personaj principal are unul. al meu mă ține pe drum",
+    "c1": "îți arată arta",
+    "c2": "îți spune povestea ei",
+    "a": "mă uit la artă în _aplicația artura_ și în fiecare zi primesc un tablou și povestea lui"
+   },
+   "de": {
+    "t": "3. hol dir _einen kleinen Sidekick_",
+    "s": "jede Hauptfigur hat einen. meiner hält mich auf Kurs",
+    "c1": "zeigt dir Kunst",
+    "c2": "erzählt ihre Geschichte",
+    "a": "ich schaue mir Kunst in der _artura app_ an und bekomme jeden Tag ein Gemälde und seine Geschichte"
+   },
+   "tr": {
+    "t": "3. _küçük bir yardımcı_ edin",
+    "s": "her ana karakterin bir tane var. benimki beni yolda tutuyor",
+    "c1": "sana sanatı gösterir",
+    "c2": "hikâyesini anlatır",
+    "a": "_artura uygulamasında_ sanata bakıyorum ve her gün bir tablo ve hikâyesi alıyorum"
+   },
+   "lv": {
+    "t": "3. dabū _mazu palīgu_",
+    "s": "katrai galvenajai varonei tāds ir. manējais notur mani uz ceļa",
+    "c1": "tā parāda mākslu",
+    "c2": "tā izstāsta tās stāstu",
+    "a": "es skatos mākslu _artura lietotnē_ un katru dienu saņemu gleznu un tās stāstu"
+   },
+   "pt-BR": {
+    "t": "3. arranje _uma pequena parceira_",
+    "s": "toda protagonista tem uma. a minha me mantém no caminho",
+    "c1": "ela te mostra arte",
+    "c2": "ela te conta a história",
+    "a": "olho arte no _app artura_ e todo dia ganho uma pintura e a história dela"
+   },
+   "sk": {
+    "t": "3. zaobstaraj si _malého pomocníka_",
+    "s": "každá hlavná hrdinka ho má. ten môj ma drží na správnej ceste",
+    "c1": "ukáže ti umenie",
+    "c2": "vyrozpráva jeho príbeh",
+    "a": "pozerám umenie v _aplikácii artura_ a každý deň dostanem obraz a jeho príbeh"
+   },
+   "cs": {
+    "t": "3. pořiď si _malého parťáka_",
+    "s": "každá hlavní hrdinka ho má. ten můj mě drží na správné cestě",
+    "c1": "ukáže ti umění",
+    "c2": "vypráví jeho příběh",
+    "a": "dívám se na umění v _aplikaci artura_ a každý den dostanu obraz a jeho příběh"
+   },
+   "hr": {
+    "t": "3. nađi _malu pomoćnicu_",
+    "s": "svaka glavna junakinja je ima. moja me drži na pravom putu",
+    "c1": "pokazuje ti umjetnost",
+    "c2": "priča ti njezinu priču",
+    "a": "gledam umjetnost u _aplikaciji artura_ i svaki dan dobijem sliku i njezinu priču"
+   },
+   "lt": {
+    "t": "3. susirask _mažą pagalbininkę_",
+    "s": "kiekviena pagrindinė herojė tokią turi. mano mane išlaiko kelyje",
+    "c1": "parodo tau meną",
+    "c2": "papasakoja jo istoriją",
+    "a": "žiūriu į meną _artura programėlėje_ ir kasdien gaunu paveikslą ir jo istoriją"
+   },
+   "pl": {
+    "t": "3. weź sobie _małą towarzyszkę_",
+    "s": "każda główna bohaterka ją ma. moja trzyma mnie na właściwym torze",
+    "c1": "pokazuje ci sztukę",
+    "c2": "opowiada jej historię",
+    "a": "oglądam sztukę w _aplikacji artura_ i codziennie dostaję obraz i jego historię"
+   },
+   "fr": {
+    "t": "3. trouve-toi _un petit acolyte_",
+    "s": "chaque personnage principal en a un. le mien me garde sur la bonne voie",
+    "c1": "elle te montre l'art",
+    "c2": "elle raconte son histoire",
+    "a": "je regarde de l'art dans _l'app artura_ et chaque jour, je reçois un tableau et son histoire"
+   },
+   "es": {
+    "t": "3. consigue _una pequeña compañera_",
+    "s": "toda protagonista tiene una. la mía me mantiene en el camino",
+    "c1": "te enseña arte",
+    "c2": "te cuenta su historia",
+    "a": "miro arte en la _app artura_ y cada día recibo una pintura y su historia"
+   },
+   "fi": {
+    "t": "3. hanki _pieni apuri_",
+    "s": "jokaisella päähenkilöllä on sellainen. omani pitää minut raiteilla",
+    "c1": "näyttää sinulle taidetta",
+    "c2": "kertoo sen tarinan",
+    "a": "katson taidetta _artura-sovelluksessa_ ja joka päivä saan maalauksen ja sen tarinan"
+   },
+   "sv": {
+    "t": "3. skaffa _en liten sidekick_",
+    "s": "varje huvudperson har en. min håller mig på banan",
+    "c1": "den visar dig konst",
+    "c2": "berättar dess historia",
+    "a": "jag tittar på konst i _artura-appen_ och varje dag får jag en målning och dess historia"
+   },
+   "es-419": {
+    "t": "3. consigue _una pequeña compañera_",
+    "s": "toda protagonista tiene una. la mía me mantiene en el camino",
+    "c1": "te muestra arte",
+    "c2": "te cuenta su historia",
+    "a": "miro arte en la _app artura_ y cada día recibo una pintura y su historia"
+   }
+  },
+  {
+   "image": "images/source/7718530202631982354/5.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      493,
+      489,
+      542,
+      535
+     ],
+     "id": "r",
+     "cote": "droite"
+    }
+   ],
+   "en": {
+    "t": "4. set the scene, _then lock in_",
+    "s": "clean desk, one candle, phone in another room. 25 minutes",
+    "r": "focus is _a main character trait_"
+   },
+   "sr": {
+    "t": "4. postavi scenu, _pa se skoncentriši_",
+    "s": "čist sto, jedna sveća, telefon u drugoj sobi. 25 minuta",
+    "r": "fokus je _osobina glavne junakinje_"
+   },
+   "hu": {
+    "t": "4. építsd fel a jelenetet, _aztán koncentrálj_",
+    "s": "tiszta asztal, egy gyertya, a telefon másik szobában. 25 perc",
+    "r": "a fókusz _főszereplő-tulajdonság_"
+   },
+   "it": {
+    "t": "4. prepara la scena, _poi concentrati_",
+    "s": "scrivania in ordine, una candela, telefono in un'altra stanza. 25 minuti",
+    "r": "la concentrazione è _un tratto da protagonista_"
+   },
+   "ro": {
+    "t": "4. pregătește scena, _apoi concentrează-te_",
+    "s": "birou curat, o lumânare, telefonul în altă cameră. 25 de minute",
+    "r": "concentrarea este _o trăsătură de personaj principal_"
+   },
+   "de": {
+    "t": "4. bereite die Szene vor, _dann konzentrier dich_",
+    "s": "sauberer Schreibtisch, eine Kerze, Handy im anderen Raum. 25 Minuten",
+    "r": "Fokus ist _typisch Hauptfigur_"
+   },
+   "tr": {
+    "t": "4. sahneyi kur, _sonra odaklan_",
+    "s": "temiz masa, bir mum, telefon başka odada. 25 dakika",
+    "r": "odak _ana karakter özelliğidir_"
+   },
+   "lv": {
+    "t": "4. sagatavo ainu, _tad koncentrējies_",
+    "s": "tīrs galds, viena svece, telefons citā istabā. 25 minūtes",
+    "r": "koncentrēšanās ir _galvenās varones īpašība_"
+   },
+   "pt-BR": {
+    "t": "4. monte a cena, _depois foque_",
+    "s": "mesa limpa, uma vela, celular em outro cômodo. 25 minutos",
+    "r": "foco é _traço de protagonista_"
+   },
+   "sk": {
+    "t": "4. priprav scénu, _potom sa sústreď_",
+    "s": "čistý stôl, jedna sviečka, telefón v inej miestnosti. 25 minút",
+    "r": "sústredenie je _vlastnosť hlavnej hrdinky_"
+   },
+   "cs": {
+    "t": "4. připrav scénu, _pak se soustřeď_",
+    "s": "čistý stůl, jedna svíčka, telefon v jiné místnosti. 25 minut",
+    "r": "soustředění je _vlastnost hlavní hrdinky_"
+   },
+   "hr": {
+    "t": "4. postavi scenu, _pa se usredotoči_",
+    "s": "čist stol, jedna svijeća, mobitel u drugoj sobi. 25 minuta",
+    "r": "fokus je _osobina glavne junakinje_"
+   },
+   "lt": {
+    "t": "4. paruošk sceną, _tada susikaupk_",
+    "s": "švarus stalas, viena žvakė, telefonas kitame kambaryje. 25 minutės",
+    "r": "susikaupimas yra _pagrindinės herojės savybė_"
+   },
+   "pl": {
+    "t": "4. przygotuj scenę, _potem skup się_",
+    "s": "czyste biurko, jedna świeca, telefon w innym pokoju. 25 minut",
+    "r": "skupienie to _cecha głównej bohaterki_"
+   },
+   "fr": {
+    "t": "4. plante le décor, _puis concentre-toi_",
+    "s": "bureau propre, une bougie, téléphone dans une autre pièce. 25 minutes",
+    "r": "la concentration est _un trait de personnage principal_"
+   },
+   "es": {
+    "t": "4. prepara la escena, _luego concéntrate_",
+    "s": "escritorio limpio, una vela, el móvil en otra habitación. 25 minutos",
+    "r": "la concentración es _un rasgo de protagonista_"
+   },
+   "fi": {
+    "t": "4. luo tunnelma, _sitten keskity_",
+    "s": "siisti työpöytä, yksi kynttilä, puhelin toisessa huoneessa. 25 minuuttia",
+    "r": "keskittyminen on _päähenkilön ominaisuus_"
+   },
+   "sv": {
+    "t": "4. sätt scenen, _lås in dig sedan_",
+    "s": "rent skrivbord, ett ljus, mobilen i ett annat rum. 25 minuter",
+    "r": "fokus är _ett huvudpersonsdrag_"
+   },
+   "es-419": {
+    "t": "4. prepara la escena, _luego concéntrate_",
+    "s": "escritorio limpio, una vela, el celular en otra habitación. 25 minutos",
+    "r": "la concentración es _un rasgo de protagonista_"
+   }
+  },
+  {
+   "image": "images/source/7718530202631982354/6.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      44,
+      441,
+      442,
+      552
+     ],
+     "id": "r",
+     "cote": "gauche"
+    }
+   ],
+   "en": {
+    "t": "5. end each day _with a page_",
+    "s": "what happened, and what you'll beat tomorrow",
+    "r": "it's your story. _write it down_"
+   },
+   "sr": {
+    "t": "5. završi svaki dan _stranicom_",
+    "s": "šta se desilo i šta ćeš pobediti sutra",
+    "r": "to je tvoja priča. _zapiši je_"
+   },
+   "hu": {
+    "t": "5. zárd a napot _egy oldallal_",
+    "s": "mi történt, és mit fogsz legyőzni holnap",
+    "r": "ez a te történeted. _írd le_"
+   },
+   "it": {
+    "t": "5. chiudi ogni giorno _con una pagina_",
+    "s": "cosa è successo e cosa batterai domani",
+    "r": "è la tua storia. _scrivila_"
+   },
+   "ro": {
+    "t": "5. încheie fiecare zi _cu o pagină_",
+    "s": "ce s-a întâmplat și ce vei învinge mâine",
+    "r": "este povestea ta. _scrie-o_"
+   },
+   "de": {
+    "t": "5. beende jeden Tag _mit einer Seite_",
+    "s": "was passiert ist und was du morgen schlagen wirst",
+    "r": "es ist deine Geschichte. _schreib sie auf_"
+   },
+   "tr": {
+    "t": "5. her günü _bir sayfayla_ bitir",
+    "s": "ne oldu ve yarın neyi yeneceksin",
+    "r": "bu senin hikâyen. _yaz onu_"
+   },
+   "lv": {
+    "t": "5. noslēdz katru dienu _ar lappusi_",
+    "s": "kas notika un ko uzvarēsi rīt",
+    "r": "tas ir tavs stāsts. _pieraksti to_"
+   },
+   "pt-BR": {
+    "t": "5. termine cada dia _com uma página_",
+    "s": "o que aconteceu e o que você vai vencer amanhã",
+    "r": "é a sua história. _escreva_"
+   },
+   "sk": {
+    "t": "5. ukonči každý deň _stranou_",
+    "s": "čo sa stalo a čo zajtra prekonáš",
+    "r": "je to tvoj príbeh. _zapíš ho_"
+   },
+   "cs": {
+    "t": "5. ukonči každý den _stránkou_",
+    "s": "co se stalo a co zítra překonáš",
+    "r": "je to tvůj příběh. _napiš ho_"
+   },
+   "hr": {
+    "t": "5. završi svaki dan _stranicom_",
+    "s": "što se dogodilo i što ćeš sutra pobijediti",
+    "r": "to je tvoja priča. _zapiši je_"
+   },
+   "lt": {
+    "t": "5. baik kiekvieną dieną _puslapiu_",
+    "s": "kas nutiko ir ką rytoj įveiksi",
+    "r": "tai tavo istorija. _užrašyk ją_"
+   },
+   "pl": {
+    "t": "5. kończ każdy dzień _stroną_",
+    "s": "co się stało i co pokonasz jutro",
+    "r": "to twoja historia. _zapisz ją_"
+   },
+   "fr": {
+    "t": "5. termine chaque jour _par une page_",
+    "s": "ce qui s'est passé et ce que tu vas battre demain",
+    "r": "c'est ton histoire. _écris-la_"
+   },
+   "es": {
+    "t": "5. termina cada día _con una página_",
+    "s": "qué pasó y qué vas a superar mañana",
+    "r": "es tu historia. _escríbela_"
+   },
+   "fi": {
+    "t": "5. lopeta jokainen päivä _sivuun_",
+    "s": "mitä tapahtui ja mitä voitat huomenna",
+    "r": "se on sinun tarinasi. _kirjoita se ylös_"
+   },
+   "sv": {
+    "t": "5. avsluta varje dag _med en sida_",
+    "s": "vad som hände och vad du ska slå i morgon",
+    "r": "det är din historia. _skriv ner den_"
+   },
+   "es-419": {
+    "t": "5. termina cada día _con una página_",
+    "s": "qué pasó y qué vas a superar mañana",
+    "r": "es tu historia. _escríbela_"
+   }
+  }
+ ]
+}

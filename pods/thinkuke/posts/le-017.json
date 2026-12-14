@@ -1,0 +1,846 @@
+{
+ "id": "le-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+  "vues": 5900,
+  "publie_le": "2026-12-12",
+  "accroche": "habits that make you hard to replace"
+ },
+ "titre": {
+  "en": "habits that make you hard to replace",
+  "sr": "navike zbog kojih te je teško zameniti",
+  "hu": "szokások, amiktől nehéz téged helyettesíteni",
+  "it": "abitudini che ti rendono difficile da sostituire",
+  "ro": "obiceiuri care te fac greu de înlocuit",
+  "de": "Gewohnheiten, die dich schwer ersetzbar machen",
+  "tr": "seni yerine koyması zor yapan alışkanlıklar",
+  "lv": "ieradumi, kas padara tevi grūti aizstājamu",
+  "pt-BR": "hábitos que te tornam difícil de substituir",
+  "sk": "zvyky, vďaka ktorým ťa je ťažké nahradiť",
+  "cs": "zvyky, díky kterým tě je těžké nahradit",
+  "hr": "navike zbog kojih te je teško zamijeniti",
+  "lt": "įpročiai, dėl kurių tave sunku pakeisti",
+  "pl": "nawyki, przez które trudno cię zastąpić",
+  "fr": "des habitudes qui te rendent difficile à remplacer",
+  "es": "hábitos que te hacen difícil de reemplazar",
+  "fi": "tavat, joiden ansiosta sinua on vaikea korvata",
+  "sv": "vanor som gör dig svår att ersätta",
+  "es-419": "hábitos que te hacen difícil de reemplazar"
+ },
+ "legendes": {
+  "en": "#glowup #habits #selfimprovement #hardtoreplace #girlhood",
+  "sr": "#glowup #navike #samorazvoj #hardtoreplace #girlhood",
+  "hu": "#glowup #szokások #önfejlesztés #hardtoreplace #girlhood",
+  "it": "#glowup #abitudini #crescitapersonale #hardtoreplace #girlhood",
+  "ro": "#glowup #obiceiuri #autodezvoltare #hardtoreplace #girlhood",
+  "de": "#glowup #gewohnheiten #selbstverbesserung #hardtoreplace #girlhood",
+  "tr": "#glowup #alışkanlıklar #kendinigeliştir #hardtoreplace #girlhood",
+  "lv": "#glowup #ieradumi #pašattīstība #hardtoreplace #girlhood",
+  "pt-BR": "#glowup #habitos #autoconhecimento #hardtoreplace #girlhood",
+  "sk": "#glowup #zvyky #sebazdokonalovanie #hardtoreplace #girlhood",
+  "cs": "#glowup #zvyky #seberozvoj #hardtoreplace #girlhood",
+  "hr": "#glowup #navike #samorazvoj #hardtoreplace #girlhood",
+  "lt": "#glowup #iprociai #saviugda #hardtoreplace #girlhood",
+  "pl": "#glowup #nawyki #samorozwoj #hardtoreplace #girlhood",
+  "fr": "#glowup #habitudes #developpementpersonnel #hardtoreplace #girlhood",
+  "es": "#glowup #habitos #desarrollopersonal #hardtoreplace #girlhood",
+  "fi": "#glowup #tavat #itsensäkehittäminen #hardtoreplace #girlhood",
+  "sv": "#glowup #vanor #självutveckling #hardtoreplace #girlhood",
+  "es-419": "#glowup #habitos #desarrollopersonal #hardtoreplace #girlhood"
+ },
+ "musique": {
+  "titre": "Tonight",
+  "url": "https://www.tiktok.com/music/tonight-7489394767186839568"
+ },
+ "images": {
+  "images/source/7718530451241061640/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+   "slide": 1
+  },
+  "images/source/7718530451241061640/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+   "slide": 2
+  },
+  "images/source/7718530451241061640/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+   "slide": 3
+  },
+  "images/source/7718530451241061640/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+   "slide": 4
+  },
+  "images/source/7718530451241061640/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+   "slide": 5
+  },
+  "images/source/7718530451241061640/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/video/7718530451241061640",
+   "slide": 6
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/femme-luth.jpg": {
+   "musee": "The Met",
+   "id": "437880",
+   "titre": "Young Woman with a Lute",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1662–63",
+   "url": "https://www.metmuseum.org/art/collection/search/437880"
+  },
+  "images/oeuvres/garcon-rouge-goya.jpg": {
+   "musee": "The Met",
+   "id": "436545",
+   "titre": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1787–88",
+   "url": "https://www.metmuseum.org/art/collection/search/436545"
+  }
+ },
+ "notes": "Remake de @leah.elizabeth93 « habits that make you hard to replace » (5,9 k vues, 12/12) à la demande d'Adrien (8/12) : ses 6 slides reprises mot pour mot (gabarit, textes, photos recopiées de sa slide, célébrités comprises), traduites à la main dans les 19 langues. Son post est en 1080 × 1920 : `npm run source` en retire l'excédent de fond uni. Seule change sa slide d'appli (la 4, une autre appli, « pick coach mode ») : ses deux captures deviennent deux tableaux du Met (Vermeer, Goya), la phrase d'appli devient « i look at art on the artura app and my bad days still count now » (témoignage, aucune promesse), et la carte App Store d'Artura est posée dessous (jamais une capture de l'appli).",
+ "slides": [
+  {
+   "image": "images/source/7718530451241061640/1.jpg",
+   "x": 95,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t",
+     "largeur": 600
+    },
+    {
+     "type": "couverture",
+     "de": [
+      94,
+      422,
+      562,
+      702
+     ],
+     "id": "leg"
+    }
+   ],
+   "en": {
+    "t": "habits that make you _hard to replace_",
+    "leg": "(niche list)"
+   },
+   "sr": {
+    "t": "navike zbog kojih te je _teško zameniti_",
+    "leg": "(nišna lista)"
+   },
+   "hu": {
+    "t": "szokások, amiktől _nehéz téged helyettesíteni_",
+    "leg": "(niche lista)"
+   },
+   "it": {
+    "t": "abitudini che ti rendono _difficile da sostituire_",
+    "leg": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "obiceiuri care te fac _greu de înlocuit_",
+    "leg": "(listă de nișă)"
+   },
+   "de": {
+    "t": "Gewohnheiten, die dich _schwer ersetzbar_ machen",
+    "leg": "(Nischenliste)"
+   },
+   "tr": {
+    "t": "seni _yerine koyması zor_ yapan alışkanlıklar",
+    "leg": "(niş liste)"
+   },
+   "lv": {
+    "t": "ieradumi, kas padara tevi _grūti aizstājamu_",
+    "leg": "(nišas saraksts)"
+   },
+   "pt-BR": {
+    "t": "hábitos que te tornam _difícil de substituir_",
+    "leg": "(lista de nicho)"
+   },
+   "sk": {
+    "t": "zvyky, vďaka ktorým ťa je _ťažké nahradiť_",
+    "leg": "(nišový zoznam)"
+   },
+   "cs": {
+    "t": "zvyky, díky kterým tě je _těžké nahradit_",
+    "leg": "(nišový seznam)"
+   },
+   "hr": {
+    "t": "navike zbog kojih te je _teško zamijeniti_",
+    "leg": "(nišna lista)"
+   },
+   "lt": {
+    "t": "įpročiai, dėl kurių tave _sunku pakeisti_",
+    "leg": "(nišinis sąrašas)"
+   },
+   "pl": {
+    "t": "nawyki, przez które trudno cię _zastąpić_",
+    "leg": "(niszowa lista)"
+   },
+   "fr": {
+    "t": "des habitudes qui te rendent _difficile à remplacer_",
+    "leg": "(liste de niche)"
+   },
+   "es": {
+    "t": "hábitos que te hacen _difícil de reemplazar_",
+    "leg": "(lista de nicho)"
+   },
+   "fi": {
+    "t": "tavat, joiden ansiosta sinua on _vaikea korvata_",
+    "leg": "(niche-lista)"
+   },
+   "sv": {
+    "t": "vanor som gör dig _svår att ersätta_",
+    "leg": "(nischlista)"
+   },
+   "es-419": {
+    "t": "hábitos que te hacen _difícil de reemplazar_",
+    "leg": "(lista de nicho)"
+   }
+  },
+  {
+   "image": "images/source/7718530451241061640/2.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      493,
+      489,
+      542,
+      534
+     ],
+     "id": "r",
+     "cote": "droite"
+    }
+   ],
+   "en": {
+    "t": "1. raise your floor, _not your ceiling_",
+    "s": "make your worst day still count: bed made, 10 minutes of focus, a short walk",
+    "r": "a high floor makes you _hard to replace_"
+   },
+   "sr": {
+    "t": "1. podigni svoj pod, _ne plafon_",
+    "s": "neka i tvoj najgori dan važi: namešten krevet, 10 minuta fokusa, kratka šetnja",
+    "r": "visok pod čini te _teškom za zamenu_"
+   },
+   "hu": {
+    "t": "1. emeld a _padlót_, ne a plafont",
+    "s": "a legrosszabb napod is számítson: megvetett ágy, 10 perc fókusz, egy rövid séta",
+    "r": "a magas padló _pótolhatatlanná tesz_"
+   },
+   "it": {
+    "t": "1. alza il tuo pavimento, _non il tuo soffitto_",
+    "s": "fai contare anche il tuo giorno peggiore: letto fatto, 10 minuti di concentrazione, una breve camminata",
+    "r": "un pavimento alto ti rende _difficile da sostituire_"
+   },
+   "ro": {
+    "t": "1. ridică-ți podeaua, _nu tavanul_",
+    "s": "fă ca și cea mai proastă zi să conteze: pat făcut, 10 minute de concentrare, o plimbare scurtă",
+    "r": "o podea înaltă te face _greu de înlocuit_"
+   },
+   "de": {
+    "t": "1. heb deinen Boden an, _nicht deine Decke_",
+    "s": "lass auch deinen schlechtesten Tag zählen: Bett gemacht, 10 Minuten Fokus, ein kurzer Spaziergang",
+    "r": "ein hoher Boden macht dich _schwer ersetzbar_"
+   },
+   "tr": {
+    "t": "1. _tavanını_ değil, tabanını yükselt",
+    "s": "en kötü günün bile sayılsın: yatak toplandı, 10 dakika odak, kısa bir yürüyüş",
+    "r": "yüksek bir taban seni _yerine koyması zor_ yapar"
+   },
+   "lv": {
+    "t": "1. paceļ savu grīdu, _nevis griestus_",
+    "s": "lai pat sliktākā diena skaitās: gulta saklāta, 10 minūtes fokusa, īsa pastaiga",
+    "r": "augsta grīda dara tevi _grūti aizstājamu_"
+   },
+   "pt-BR": {
+    "t": "1. suba o seu piso, _não o seu teto_",
+    "s": "faça até o seu pior dia contar: cama feita, 10 minutos de foco, uma caminhada curta",
+    "r": "um piso alto te torna _difícil de substituir_"
+   },
+   "sk": {
+    "t": "1. zdvihni svoju podlahu, _nie strop_",
+    "s": "nech sa počíta aj tvoj najhorší deň: ustlaná posteľ, 10 minút sústredenia, krátka prechádzka",
+    "r": "vysoká podlaha ťa robí _ťažko nahraditeľnou_"
+   },
+   "cs": {
+    "t": "1. zvedni svou podlahu, _ne strop_",
+    "s": "ať se počítá i tvůj nejhorší den: ustlaná postel, 10 minut soustředění, krátká procházka",
+    "r": "vysoká podlaha tě dělá _těžko nahraditelnou_"
+   },
+   "hr": {
+    "t": "1. podigni svoj pod, _ne strop_",
+    "s": "neka se računa i tvoj najgori dan: namješten krevet, 10 minuta fokusa, kratka šetnja",
+    "r": "visok pod čini te _teškom za zamijeniti_"
+   },
+   "lt": {
+    "t": "1. pakelk savo grindis, _o ne lubas_",
+    "s": "tegul skaičiuojasi ir blogiausia tavo diena: pasiklota lova, 10 minučių susikaupimo, trumpas pasivaikščiojimas",
+    "r": "aukštos grindys daro tave _sunkiai pakeičiama_"
+   },
+   "pl": {
+    "t": "1. podnieś swoją podłogę, _nie sufit_",
+    "s": "niech liczy się nawet twój najgorszy dzień: pościelone łóżko, 10 minut skupienia, krótki spacer",
+    "r": "wysoka podłoga czyni cię _trudną do zastąpienia_"
+   },
+   "fr": {
+    "t": "1. monte ton plancher, _pas ton plafond_",
+    "s": "fais compter même ta pire journée : lit fait, 10 minutes de concentration, une courte marche",
+    "r": "un plancher élevé te rend _difficile à remplacer_"
+   },
+   "es": {
+    "t": "1. sube tu suelo, _no tu techo_",
+    "s": "haz que cuente hasta tu peor día: cama hecha, 10 minutos de enfoque, un paseo corto",
+    "r": "un suelo alto te hace _difícil de reemplazar_"
+   },
+   "fi": {
+    "t": "1. nosta lattiaasi, _ei kattoasi_",
+    "s": "anna huonoimmankin päiväsi laskea: sänky pedattu, 10 minuuttia keskittymistä, lyhyt kävely",
+    "r": "korkea lattia tekee sinusta _vaikean korvata_"
+   },
+   "sv": {
+    "t": "1. höj ditt golv, _inte ditt tak_",
+    "s": "låt även din sämsta dag räknas: sängen bäddad, 10 minuters fokus, en kort promenad",
+    "r": "ett högt golv gör dig _svår att ersätta_"
+   },
+   "es-419": {
+    "t": "1. sube tu suelo, _no tu techo_",
+    "s": "haz que cuente hasta tu peor día: cama hecha, 10 minutos de enfoque, un paseo corto",
+    "r": "un suelo alto te hace _difícil de reemplazar_"
+   }
+  },
+  {
+   "image": "images/source/7718530451241061640/3.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      44,
+      489,
+      442,
+      640
+     ],
+     "id": "r",
+     "cote": "gauche"
+    }
+   ],
+   "en": {
+    "t": "2. never skip _movement twice_",
+    "s": "missed monday? a 15-minute walk on tuesday still counts",
+    "r": "showing up makes you _hard to replace_"
+   },
+   "sr": {
+    "t": "2. nikad ne preskoči _kretanje dvaput_",
+    "s": "propustila si ponedeljak? 15 minuta šetnje u utorak i dalje važi",
+    "r": "pojavljivanje te čini _teškom za zamenu_"
+   },
+   "hu": {
+    "t": "2. soha ne hagyd ki _a mozgást kétszer_",
+    "s": "kihagytad a hétfőt? egy 15 perces séta kedden így is számít",
+    "r": "a megjelenés _pótolhatatlanná tesz_"
+   },
+   "it": {
+    "t": "2. non saltare mai _il movimento due volte_",
+    "s": "hai saltato lunedì? una camminata di 15 minuti martedì conta lo stesso",
+    "r": "esserci ti rende _difficile da sostituire_"
+   },
+   "ro": {
+    "t": "2. nu sări niciodată _peste mișcare de două ori_",
+    "s": "ai ratat luni? o plimbare de 15 minute marți tot contează",
+    "r": "faptul că apari te face _greu de înlocuit_"
+   },
+   "de": {
+    "t": "2. lass Bewegung _nie zweimal_ ausfallen",
+    "s": "Montag verpasst? ein 15-Minuten-Spaziergang am Dienstag zählt trotzdem",
+    "r": "Dranbleiben macht dich _schwer ersetzbar_"
+   },
+   "tr": {
+    "t": "2. _hareketi iki kez_ asla atlama",
+    "s": "pazartesiyi kaçırdın mı? salı günü 15 dakikalık yürüyüş yine de sayılır",
+    "r": "ortaya çıkmak seni _yerine koyması zor_ yapar"
+   },
+   "lv": {
+    "t": "2. nekad neizlaid _kustību divreiz_",
+    "s": "izlaidi pirmdienu? 15 minūšu pastaiga otrdien tāpat skaitās",
+    "r": "ierašanās dara tevi _grūti aizstājamu_"
+   },
+   "pt-BR": {
+    "t": "2. nunca pule _o movimento duas vezes_",
+    "s": "faltou na segunda? uma caminhada de 15 minutos na terça ainda conta",
+    "r": "aparecer te torna _difícil de substituir_"
+   },
+   "sk": {
+    "t": "2. nikdy nevynechaj _pohyb dvakrát_",
+    "s": "vynechala si pondelok? 15-minútová prechádzka v utorok sa stále počíta",
+    "r": "prichádzať ťa robí _ťažko nahraditeľnou_"
+   },
+   "cs": {
+    "t": "2. nikdy nevynechej _pohyb dvakrát_",
+    "s": "vynechala jsi pondělí? 15minutová procházka v úterý se pořád počítá",
+    "r": "docházet tě dělá _těžko nahraditelnou_"
+   },
+   "hr": {
+    "t": "2. nikad ne preskoči _kretanje dvaput_",
+    "s": "propustila si ponedjeljak? 15 minuta šetnje u utorak se i dalje računa",
+    "r": "pojavljivanje te čini _teškom za zamijeniti_"
+   },
+   "lt": {
+    "t": "2. niekada nepraleisk _judėjimo du kartus_",
+    "s": "praleidai pirmadienį? 15 minučių pasivaikščiojimas antradienį vis tiek skaičiuojasi",
+    "r": "pasirodymas daro tave _sunkiai pakeičiama_"
+   },
+   "pl": {
+    "t": "2. nigdy nie pomijaj _ruchu dwa razy_",
+    "s": "ominęłaś poniedziałek? 15-minutowy spacer we wtorek też się liczy",
+    "r": "pojawianie się czyni cię _trudną do zastąpienia_"
+   },
+   "fr": {
+    "t": "2. ne saute jamais _le mouvement deux fois_",
+    "s": "raté lundi ? une marche de 15 minutes mardi compte quand même",
+    "r": "être là te rend _difficile à remplacer_"
+   },
+   "es": {
+    "t": "2. nunca te saltes _el movimiento dos veces_",
+    "s": "¿faltaste el lunes? una caminata de 15 minutos el martes sigue contando",
+    "r": "aparecer te hace _difícil de reemplazar_"
+   },
+   "fi": {
+    "t": "2. älä koskaan jätä väliin _liikuntaa kahdesti_",
+    "s": "jäikö maanantai väliin? 15 minuutin kävely tiistaina lasketaan silti",
+    "r": "paikalle ilmestyminen tekee sinusta _vaikean korvata_"
+   },
+   "sv": {
+    "t": "2. hoppa aldrig över _rörelse två gånger_",
+    "s": "missade du måndagen? en 15 minuters promenad på tisdag räknas ändå",
+    "r": "att dyka upp gör dig _svår att ersätta_"
+   },
+   "es-419": {
+    "t": "2. nunca te saltes _el movimiento dos veces_",
+    "s": "¿faltaste el lunes? una caminata de 15 minutos el martes sigue contando",
+    "r": "aparecer te hace _difícil de reemplazar_"
+   }
+  },
+  {
+   "image": "images/source/7718530451241061640/4.jpg",
+   "x": 47,
+   "app": true,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "artura",
+     "oeuvres": [
+      "images/oeuvres/femme-luth.jpg",
+      "images/oeuvres/garcon-rouge-goya.jpg"
+     ],
+     "legendes": [
+      "c1",
+      "c2"
+     ],
+     "texte": "a"
+    }
+   ],
+   "en": {
+    "t": "3. _pick coach mode_",
+    "s": "a little version of you that pushes you, but never too hard",
+    "c1": "it shows you art",
+    "c2": "it tells you its story",
+    "a": "i look at art on _the artura app_ and my bad days still count now"
+   },
+   "sr": {
+    "t": "3. _izaberi trenerski mod_",
+    "s": "mala verzija tebe koja te gura, ali nikad previše",
+    "c1": "pokazuje ti umetnost",
+    "c2": "priča ti njenu priču",
+    "a": "gledam umetnost na _artura aplikaciji_ i moji loši dani sada ipak važe"
+   },
+   "hu": {
+    "t": "3. _válaszd az edző módot_",
+    "s": "egy kis te, aki ösztönöz, de sosem túl keményen",
+    "c1": "műalkotást mutat",
+    "c2": "elmeséli a történetét",
+    "a": "műalkotásokat nézek az _artura appon_, és a rossz napjaim is számítanak már"
+   },
+   "it": {
+    "t": "3. _scegli la modalità coach_",
+    "s": "una piccola versione di te che ti spinge, ma mai troppo",
+    "c1": "ti mostra l'arte",
+    "c2": "ti racconta la sua storia",
+    "a": "guardo l'arte sull'_app artura_ e ora anche i miei giorni no contano"
+   },
+   "ro": {
+    "t": "3. _alege modul antrenor_",
+    "s": "o mică versiune a ta care te împinge, dar niciodată prea tare",
+    "c1": "îți arată arta",
+    "c2": "îți spune povestea ei",
+    "a": "mă uit la artă în _aplicația artura_ și zilele mele proaste contează acum"
+   },
+   "de": {
+    "t": "3. _wähle den Coach-Modus_",
+    "s": "eine kleine Version von dir, die dich antreibt, aber nie zu sehr",
+    "c1": "zeigt dir Kunst",
+    "c2": "erzählt ihre Geschichte",
+    "a": "ich schaue mir Kunst in der _artura app_ an und meine schlechten Tage zählen jetzt trotzdem"
+   },
+   "tr": {
+    "t": "3. _koç modunu seç_",
+    "s": "seni zorlayan ama asla fazla zorlamayan küçük bir sen",
+    "c1": "sana sanatı gösterir",
+    "c2": "hikâyesini anlatır",
+    "a": "_artura uygulamasında_ sanata bakıyorum ve kötü günlerim artık sayılıyor"
+   },
+   "lv": {
+    "t": "3. _izvēlies trenera režīmu_",
+    "s": "maza tevis versija, kas stumj, bet nekad pārāk stipri",
+    "c1": "tā parāda mākslu",
+    "c2": "tā izstāsta tās stāstu",
+    "a": "es skatos mākslu _artura lietotnē_ un manas sliktās dienas tagad tāpat skaitās"
+   },
+   "pt-BR": {
+    "t": "3. _escolha o modo treinadora_",
+    "s": "uma pequena versão de você que te empurra, mas nunca demais",
+    "c1": "ela te mostra arte",
+    "c2": "ela te conta a história",
+    "a": "olho arte no _app artura_ e meus dias ruins agora ainda contam"
+   },
+   "sk": {
+    "t": "3. _vyber si režim trénerky_",
+    "s": "malá verzia teba, ktorá ťa poháňa, ale nikdy príliš",
+    "c1": "ukáže ti umenie",
+    "c2": "vyrozpráva jeho príbeh",
+    "a": "pozerám umenie v _aplikácii artura_ a moje zlé dni sa teraz tiež počítajú"
+   },
+   "cs": {
+    "t": "3. _vyber si režim trenérky_",
+    "s": "malá verze tebe, která tě pohání, ale nikdy příliš",
+    "c1": "ukáže ti umění",
+    "c2": "vypráví jeho příběh",
+    "a": "dívám se na umění v _aplikaci artura_ a moje špatné dny se teď taky počítají"
+   },
+   "hr": {
+    "t": "3. _odaberi trenerski mod_",
+    "s": "mala verzija tebe koja te gura, ali nikad previše",
+    "c1": "pokazuje ti umjetnost",
+    "c2": "priča ti njezinu priču",
+    "a": "gledam umjetnost u _aplikaciji artura_ i moji loši dani sada se ipak računaju"
+   },
+   "lt": {
+    "t": "3. _pasirink trenerės režimą_",
+    "s": "maža tavo versija, kuri stumia, bet niekada per stipriai",
+    "c1": "parodo tau meną",
+    "c2": "papasakoja jo istoriją",
+    "a": "žiūriu į meną _artura programėlėje_ ir mano blogos dienos dabar irgi skaičiuojasi"
+   },
+   "pl": {
+    "t": "3. _wybierz tryb trenerki_",
+    "s": "mała wersja ciebie, która cię pcha, ale nigdy za mocno",
+    "c1": "pokazuje ci sztukę",
+    "c2": "opowiada jej historię",
+    "a": "oglądam sztukę w _aplikacji artura_ i moje złe dni też się teraz liczą"
+   },
+   "fr": {
+    "t": "3. _choisis le mode coach_",
+    "s": "une petite version de toi qui te pousse, mais jamais trop fort",
+    "c1": "elle te montre l'art",
+    "c2": "elle raconte son histoire",
+    "a": "je regarde de l'art dans _l'app artura_ et mes mauvais jours comptent maintenant aussi"
+   },
+   "es": {
+    "t": "3. _elige el modo entrenadora_",
+    "s": "una pequeña versión de ti que te empuja, pero nunca demasiado",
+    "c1": "te enseña arte",
+    "c2": "te cuenta su historia",
+    "a": "miro arte en la _app artura_ y mis malos días ahora también cuentan"
+   },
+   "fi": {
+    "t": "3. _valitse valmentajatila_",
+    "s": "pieni versio sinusta, joka työntää, mutta ei koskaan liikaa",
+    "c1": "näyttää sinulle taidetta",
+    "c2": "kertoo sen tarinan",
+    "a": "katson taidetta _artura-sovelluksessa_ ja huonotkin päiväni lasketaan nyt"
+   },
+   "sv": {
+    "t": "3. _välj coachläge_",
+    "s": "en liten version av dig som pushar dig, men aldrig för hårt",
+    "c1": "den visar dig konst",
+    "c2": "berättar dess historia",
+    "a": "jag tittar på konst i _artura-appen_ och mina dåliga dagar räknas nu också"
+   },
+   "es-419": {
+    "t": "3. _elige el modo entrenadora_",
+    "s": "una pequeña versión de ti que te empuja, pero nunca demasiado",
+    "c1": "te muestra arte",
+    "c2": "te cuenta su historia",
+    "a": "miro arte en la _app artura_ y mis malos días ahora también cuentan"
+   }
+  },
+  {
+   "image": "images/source/7718530451241061640/5.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      493,
+      441,
+      542,
+      529
+     ],
+     "id": "r",
+     "cote": "droite"
+    }
+   ],
+   "en": {
+    "t": "4. _ten minutes_ still counts",
+    "s": "on the hard days, do one short focus session. that's it",
+    "r": "small sessions _keep you sharp_"
+   },
+   "sr": {
+    "t": "4. _deset minuta_ i dalje važi",
+    "s": "u teškim danima uradi jednu kratku sesiju fokusa. to je sve",
+    "r": "male sesije _drže te oštrom_"
+   },
+   "hu": {
+    "t": "4. _tíz perc_ is számít",
+    "s": "a nehéz napokon végezz egy rövid fókuszblokkot. ennyi",
+    "r": "a kis blokkok _élesen tartanak_"
+   },
+   "it": {
+    "t": "4. _dieci minuti_ contano ancora",
+    "s": "nei giorni difficili, fai una breve sessione di concentrazione. basta così",
+    "r": "le sessioni brevi _ti tengono sveglia_"
+   },
+   "ro": {
+    "t": "4. _zece minute_ tot contează",
+    "s": "în zilele grele, fă o singură sesiune scurtă de concentrare. atât",
+    "r": "sesiunile mici _te țin ageră_"
+   },
+   "de": {
+    "t": "4. _zehn Minuten_ zählen trotzdem",
+    "s": "an harten Tagen: eine kurze Fokus-Einheit. das ist alles",
+    "r": "kleine Einheiten _halten dich scharf_"
+   },
+   "tr": {
+    "t": "4. _on dakika_ yine de sayılır",
+    "s": "zor günlerde bir kısa odak seansı yap. bu kadar",
+    "r": "küçük seanslar _seni keskin tutar_"
+   },
+   "lv": {
+    "t": "4. _desmit minūtes_ tāpat skaitās",
+    "s": "grūtajās dienās veic vienu īsu fokusa sesiju. tas arī viss",
+    "r": "mazas sesijas _tur tevi asu_"
+   },
+   "pt-BR": {
+    "t": "4. _dez minutos_ ainda contam",
+    "s": "nos dias difíceis, faça uma sessão curta de foco. só isso",
+    "r": "sessões pequenas _te mantêm afiada_"
+   },
+   "sk": {
+    "t": "4. _desať minút_ sa tiež počíta",
+    "s": "v ťažké dni urob jedno krátke sústredenie. to je všetko",
+    "r": "malé sedenia _ťa držia ostrú_"
+   },
+   "cs": {
+    "t": "4. _deset minut_ se pořád počítá",
+    "s": "v těžké dny udělej jedno krátké soustředění. to je vše",
+    "r": "malé seance _tě drží ostrou_"
+   },
+   "hr": {
+    "t": "4. _deset minuta_ se i dalje računa",
+    "s": "u teškim danima odradi jednu kratku sesiju fokusa. to je sve",
+    "r": "male sesije _drže te oštrom_"
+   },
+   "lt": {
+    "t": "4. _dešimt minučių_ vis tiek skaičiuojasi",
+    "s": "sunkiomis dienomis atlik vieną trumpą susikaupimo sesiją. tiek",
+    "r": "trumpos sesijos _išlaiko tave aštrią_"
+   },
+   "pl": {
+    "t": "4. _dziesięć minut_ też się liczy",
+    "s": "w trudne dni zrób jedną krótką sesję skupienia. to wszystko",
+    "r": "małe sesje _trzymają cię w formie_"
+   },
+   "fr": {
+    "t": "4. _dix minutes_ comptent encore",
+    "s": "les jours difficiles, fais une seule courte séance de concentration. c'est tout",
+    "r": "les petites séances _te gardent affûtée_"
+   },
+   "es": {
+    "t": "4. _diez minutos_ también cuentan",
+    "s": "en los días difíciles, haz una sola sesión corta de enfoque. eso es todo",
+    "r": "las sesiones pequeñas _te mantienen afilada_"
+   },
+   "fi": {
+    "t": "4. _kymmenen minuuttia_ lasketaan silti",
+    "s": "hankalina päivinä tee yksi lyhyt keskittymissessio. siinä kaikki",
+    "r": "pienet sessiot _pitävät sinut terävänä_"
+   },
+   "sv": {
+    "t": "4. _tio minuter_ räknas ändå",
+    "s": "på de svåra dagarna, gör ett kort fokuspass. det är allt",
+    "r": "små pass _håller dig vass_"
+   },
+   "es-419": {
+    "t": "4. _diez minutos_ también cuentan",
+    "s": "en los días difíciles, haz una sola sesión corta de enfoque. eso es todo",
+    "r": "las sesiones pequeñas _te mantienen afilada_"
+   }
+  },
+  {
+   "image": "images/source/7718530451241061640/6.jpg",
+   "x": 47,
+   "blocs": [
+    {
+     "type": "titre",
+     "id": "t"
+    },
+    {
+     "type": "sous",
+     "id": "s"
+    },
+    {
+     "type": "rangee",
+     "de": [
+      44,
+      441,
+      442,
+      564
+     ],
+     "id": "r",
+     "cote": "gauche"
+    }
+   ],
+   "en": {
+    "t": "5. protect _the streak_",
+    "s": "one small win every day keeps it alive",
+    "r": "streaks make you _hard to replace_"
+   },
+   "sr": {
+    "t": "5. zaštiti _niz_",
+    "s": "jedna mala pobeda svakog dana drži ga živim",
+    "r": "nizovi te čine _teškom za zamenu_"
+   },
+   "hu": {
+    "t": "5. védd _a sorozatot_",
+    "s": "egy kis győzelem minden nap életben tartja",
+    "r": "a sorozatok _pótolhatatlanná tesznek_"
+   },
+   "it": {
+    "t": "5. proteggi _la serie_",
+    "s": "una piccola vittoria ogni giorno la tiene viva",
+    "r": "le serie ti rendono _difficile da sostituire_"
+   },
+   "ro": {
+    "t": "5. protejează _seria_",
+    "s": "o mică victorie în fiecare zi o ține vie",
+    "r": "seriile te fac _greu de înlocuit_"
+   },
+   "de": {
+    "t": "5. schütze _die Serie_",
+    "s": "ein kleiner Erfolg jeden Tag hält sie am Leben",
+    "r": "Serien machen dich _schwer ersetzbar_"
+   },
+   "tr": {
+    "t": "5. _seriyi_ koru",
+    "s": "her gün küçük bir zafer onu canlı tutar",
+    "r": "seriler seni _yerine koyması zor_ yapar"
+   },
+   "lv": {
+    "t": "5. sargā _sēriju_",
+    "s": "viena maza uzvara katru dienu to uztur dzīvu",
+    "r": "sērijas dara tevi _grūti aizstājamu_"
+   },
+   "pt-BR": {
+    "t": "5. proteja _a sequência_",
+    "s": "uma pequena vitória por dia a mantém viva",
+    "r": "sequências te tornam _difícil de substituir_"
+   },
+   "sk": {
+    "t": "5. chráň _sériu_",
+    "s": "jedno malé víťazstvo denne ju drží nažive",
+    "r": "série ťa robia _ťažko nahraditeľnou_"
+   },
+   "cs": {
+    "t": "5. chraň _sérii_",
+    "s": "jedno malé vítězství denně ji udržuje při životě",
+    "r": "série tě dělají _těžko nahraditelnou_"
+   },
+   "hr": {
+    "t": "5. zaštiti _niz_",
+    "s": "jedna mala pobjeda svaki dan drži ga živim",
+    "r": "nizovi te čine _teškom za zamijeniti_"
+   },
+   "lt": {
+    "t": "5. saugok _seriją_",
+    "s": "viena maža pergalė kasdien išlaiko ją gyvą",
+    "r": "serijos daro tave _sunkiai pakeičiama_"
+   },
+   "pl": {
+    "t": "5. chroń _serię_",
+    "s": "jedno małe zwycięstwo dziennie utrzymuje ją przy życiu",
+    "r": "serie czynią cię _trudną do zastąpienia_"
+   },
+   "fr": {
+    "t": "5. protège _la série_",
+    "s": "une petite victoire chaque jour la garde en vie",
+    "r": "les séries te rendent _difficile à remplacer_"
+   },
+   "es": {
+    "t": "5. protege _la racha_",
+    "s": "una pequeña victoria cada día la mantiene viva",
+    "r": "las rachas te hacen _difícil de reemplazar_"
+   },
+   "fi": {
+    "t": "5. suojele _putkea_",
+    "s": "yksi pieni voitto joka päivä pitää sen hengissä",
+    "r": "putket tekevät sinusta _vaikean korvata_"
+   },
+   "sv": {
+    "t": "5. skydda _sviten_",
+    "s": "en liten seger varje dag håller den vid liv",
+    "r": "sviter gör dig _svår att ersätta_"
+   },
+   "es-419": {
+    "t": "5. protege _la racha_",
+    "s": "una pequeña victoria cada día la mantiene viva",
+    "r": "las rachas te hacen _difícil de reemplazar_"
+   }
+  }
+ ]
+}

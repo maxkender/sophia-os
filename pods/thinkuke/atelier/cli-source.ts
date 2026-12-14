@@ -32,7 +32,7 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const courte = img.width === L && img.height < H && img.height >= H * 0.9;
   // Ses posts en 1080 × 1376 (un peu plus hauts) : on retire l'excédent en haut et
   // en bas, SEULEMENT dans des rangées de son fond uni (rien de son image n'est coupé).
-  const haute = img.width === L && img.height > H && img.height <= H * 1.05;
+  const haute = img.width === L && img.height > H && img.height <= H * 1.5; // jusqu'au 1080 × 1920 de ses posts du 9/12 (le contenu y est centré dans son fond uni)
   if (haute) {
     const t = createCanvas(img.width, img.height);
     const tc = t.getContext("2d");

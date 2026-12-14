@@ -118,8 +118,9 @@ export type Slide = {
   /** Sa slide sans son texte, écrite par `npm run fond` (sa couverture sur photo). */
   fond?: string;
   /** Son ornement pris d'une autre de SES slides du post (14/12 : « ·—✳—· » d'Hemingway sur la slide d'appli) :
-   *  la pièce [x, y, l, h] de `image`, posée en `vers` [x, y] par multiplication (son encre sur ce papier-ci). */
-  incruste?: { image: string; zone: Box; vers: [number, number] }[];
+   *  la pièce [x, y, l, h] de `image`, posée en `vers` [x, y] par multiplication (son encre sur ce papier-ci) ;
+   *  `mode: "ecart"` sur son fond noir (son ornement clair) : l'écart à son noir ajouté. */
+  incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" }[];
   /** Son papier ramené à la teinte d'un autre de SES papiers (14/12 : la page rosée de REACHER au crème
    *  d'Hemingway) : chaque canal multiplié par cible / sa médiane. */
   teinte?: [number, number, number];
@@ -631,7 +632,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
     });
     const bg = ctx.getImageData(inc.vers[0], inc.vers[1], l, h);
     for (let i = 0; i < l * h; i++)
-      for (let c = 0; c < 3; c++) bg.data[i * 4 + c] = Math.min(255, Math.round((bg.data[i * 4 + c] * Math.min(pd[i * 4 + c], papierInc[c])) / papierInc[c]));
+      for (let c = 0; c < 3; c++)
+        bg.data[i * 4 + c] =
+          inc.mode === "ecart"
+            ? Math.max(0, Math.min(255, bg.data[i * 4 + c] + pd[i * 4 + c] - papierInc[c]))
+            : Math.min(255, Math.round((bg.data[i * 4 + c] * Math.min(pd[i * 4 + c], papierInc[c])) / papierInc[c]));
     ctx.putImageData(bg, inc.vers[0], inc.vers[1]);
   }
   // Un ou deux blocs (`bloc2` : son mot en haut, sa définition plus bas ; le texte après « === »).

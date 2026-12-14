@@ -167,7 +167,17 @@ sortie affichée.
    `interligne` ; la taille baisse seule quand une langue est plus longue).
    Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
    deux ou trois fois pour un texte bien lisible.
-3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
+3. **@futureunreleased, 3e compte modèle (ajouté le 10/12), d'abord** : le
+   14/12, son post de 13 k est 1er de la liste « Posts prouvés à refaire », et
+   49 de ses posts restent à refaire. Aucun n'a été refait, et ses slides n'ont
+   jamais été relevées. Il se refait comme @arkutstudios, à son rang dans la
+   liste (`pods/ROUTINE.md`, précisions du 14/12). Tu relèves ses slides
+   (`npm run veille -- --urls <ses liens de la liste>`), tu décris son format
+   ici et tu ajoutes à l'atelier ce qui manque. On ne continue pas sur
+   @arkutstudios en attendant.
+   « you create you » attend depuis le 12/12 : un post sauté repasse en
+   premier le lendemain, jamais plus d'un jour (`pods/ROUTINE.md` §5.2).
+4. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 
 ## Règles

@@ -94,7 +94,7 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 ## L'ordre de travail
 
-1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.
+1. **Les remakes de la liste « Posts prouvés à refaire »** de `npm run boite`, dans son ordre, tous comptes modèles confondus (`pods/ROUTINE.md`, règle du 6/12 et précisions du 14/12), puis **les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5), après les remakes du jour.
 2. **Puis leurs tubes, en originaux** : les do & don'ts, toujours en style `objets` (leur 279 k ; jamais de style `photos`, demande d'Adrien du 19/11) ; une grille quand le format est prêt.
 3. **Le lundi**, la veille : leurs nouveaux posts entrent dans le manifeste, par vues.
 

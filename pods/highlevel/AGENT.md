@@ -72,7 +72,7 @@ Regarde **toujours** la planche, puis **chaque carte en taille réelle** avec l'
 
 ## L'ordre de travail
 
-1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.
+1. **Les remakes de la liste « Posts prouvés à refaire »** de `npm run boite`, dans son ordre, tous comptes modèles confondus (`pods/ROUTINE.md`, règle du 6/12 et précisions du 14/12), puis **les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5), après les remakes du jour.
 2. **Puis ses familles, en originaux** : « HOW TO … » (premier rendez-vous, la rendre curieuse, être inoubliable), « HOW TO TEXT LIKE A MAN NOT A BOY. » en « Instead of / Say », « She says / You say » — chaque fois une carte Artura qui a sa place dans la liste.
 3. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 

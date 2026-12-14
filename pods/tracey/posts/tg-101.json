@@ -1,0 +1,113 @@
+{
+ "id": "tg-101",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "f5b977f9-6b87-4133-b551-5d4a4e6328dc",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-062 (famille gagnante de la boîte du 14/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-101). Slide Calyra (repas 3c2d1bdc, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-cascade). Les autres : images existantes.",
+ "titre": {
+  "en": "5 weird hobbies to get smarter in your free time"
+ },
+ "legendes": {
+  "en": "#brain #hobbies #learning #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-101.jpg": "3c2d1bdc-159f-4010-b314-f9330b29c6ec",
+  "images/banque/a-cascade.jpg": "0e8cca18-c32a-44e6-a4bf-33f7c5ca1ccd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-101.jpg",
+   "en": {
+    "titre": "5 weird hobbies to get\nsmarter in your free time",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/motsfleches.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "crosswords",
+    "accroche": "a _clue_ and _a blank_ to fill",
+    "colonne": [
+     "crosswords train word recall and lateral thinking, and every filled square is a small win"
+    ],
+    "chute": "start with the easy ones, then move up"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-101.jpg",
+   "cadrage": {
+    "y": 0.2
+   },
+   "en": {
+    "nom": "tracking a week of meals",
+    "accroche": "a _week_ of _data_ about you",
+    "colonne": [
+     "logging what you eat for a week teaches you more about your habits than any book",
+     "i do it with the calyra app and it takes seconds per meal"
+    ],
+    "chute": "just notice patterns, no judging"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/oiseaux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "birdwatching",
+    "accroche": "learn to _name_ what's _outside_",
+    "colonne": [
+     "learning a few birds by sight and sound sharpens attention and memory, and the garden suddenly feels alive"
+    ],
+    "chute": "start with five birds near you"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cascade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "spotting symbols in paintings",
+    "accroche": "a _skull_, a _dog_, a _mirror_",
+    "colonne": [
+     "old paintings hide symbols with meanings, and learning a few turns every museum into a puzzle",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "learn three symbols this week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/maquette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "building a model",
+    "accroche": "_small_ parts, a _big_ result",
+    "colonne": [
+     "following a plan with tiny pieces trains patience and spatial thinking at once"
+    ],
+    "chute": "a first kit costs about $20"
+   }
+  }
+ ]
+}

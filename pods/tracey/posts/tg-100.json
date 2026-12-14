@@ -1,0 +1,113 @@
+{
+ "id": "tg-100",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "384eed08-0e79-458e-b5f6-6122a2f3b7bb",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-067 (famille gagnante de la boîte du 14/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-100). Slide Calyra (repas b8668d7e, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-amandier). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 weird hobbies to make you dangerously confident"
+ },
+ "legendes": {
+  "en": "#confidence #hobbies #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-100.jpg": "b8668d7e-f100-4732-ab39-5d8f42637196",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-100.jpg",
+   "en": {
+    "titre": "10/10 weird hobbies to make\nyou dangerously confident",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/micro.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a public speaking club",
+    "accroche": "_two minutes_, a _room_ and a mic",
+    "colonne": [
+     "speaking for two minutes to a small group shows you the fear passes, and it passes faster each time"
+    ],
+    "chute": "most cities have a free club"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-100.jpg",
+   "cadrage": {
+    "y": 0.2
+   },
+   "en": {
+    "nom": "cooking something hard",
+    "accroche": "a _recipe_ that _scares_ you",
+    "colonne": [
+     "finishing a dish you thought was too hard proves you can learn almost anything, slowly",
+     "i look at how it turned out with the calyra app, and at what's in it"
+    ],
+    "chute": "a green curry from scratch"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/escalade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "climbing",
+    "accroche": "_trust_ your feet, trust _yourself_",
+    "colonne": [
+     "each route finished is proof that scary things can be solved one move at a time"
+    ],
+    "chute": "beginner nights are common at climbing gyms"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "visiting a museum alone",
+    "accroche": "no one to _impress_, nothing to _prove_",
+    "colonne": [
+     "wandering a gallery on your own, at your own pace, is a quiet way to trust your taste",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "stay as long as you like in front of one painting"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jonglage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "juggling in public",
+    "accroche": "dropping balls is _the point_",
+    "colonne": [
+     "laughing at your own drops in public builds a thick skin quickly"
+    ],
+    "chute": "bring three balls to the park"
+   }
+  }
+ ]
+}

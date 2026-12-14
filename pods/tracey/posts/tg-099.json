@@ -1,0 +1,113 @@
+{
+ "id": "tg-099",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "04a60ac1-8676-407c-81f1-45864cb4cfdd",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-042 (famille gagnante de la boîte du 14/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-099). Slide Calyra (repas 07dc393c, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-foret). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 sports that are easy to love with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #sports #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-099.jpg": "07dc393c-8247-41f8-bb7e-c24666a1d825",
+  "images/banque/a-foret.jpg": "337afc88-335f-48a2-83dc-ee85f921302b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-099.jpg",
+   "en": {
+    "titre": "10/10 sports that are easy\nto love with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tennis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tennis",
+    "accroche": "every _point_ is a _fresh start_",
+    "colonne": [
+     "points are short and the score resets the feeling, so a bad shot never lingers"
+    ],
+    "chute": "a public court is usually free"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-099.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a meal before a match",
+    "accroche": "eat _early_, play _better_",
+    "colonne": [
+     "having a real meal a couple of hours before sport leaves you steady instead of heavy",
+     "i check my plate with the calyra app to see there's enough carbs and protein on it"
+    ],
+    "chute": "rice and fish a few hours before"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/roller.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "roller skating",
+    "accroche": "_glide_ and forget the _clock_",
+    "colonne": [
+     "rolling along a smooth path gives your mind something simple and rhythmic to follow"
+    ],
+    "chute": "rent skates for a first spin"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-foret.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "sports in classic paintings",
+    "accroche": "a _wrestler_ on a _wall_",
+    "colonne": [
+     "old paintings show swimmers, runners and fencers, and spotting them makes your next game feel like part of a long story",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look for one athlete in a gallery"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/trampoline.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "trampolining",
+    "accroche": "_bounce_ off the day",
+    "colonne": [
+     "bouncing burns energy fast, and it's hard to feel restless while you're in the air"
+    ],
+    "chute": "most cities have an indoor park"
+   }
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "tg-097",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d3717f11-5c78-47ad-a2c4-cc67ba2cd8ad",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-070 (famille gagnante de la boîte du 14/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-097). Slide Calyra (repas 099a6c92, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-jardin). Les autres : images existantes.",
+ "titre": {
+  "en": "5 ways to make studying easier with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #studying #brain #studytips #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-097.jpg": "099a6c92-279c-4a1d-955a-5468ef69b55c",
+  "images/banque/a-jardin.jpg": "d9b107b4-270b-451d-8362-df9963909ad8"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-097.jpg",
+   "en": {
+    "titre": "5 ways to make studying\neasier with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cafe-etude.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "study at a café",
+    "accroche": "background _buzz_, quiet _focus_",
+    "colonne": [
+     "a café's steady hum covers distracting silence, and being out of your room makes studying feel like an outing"
+    ],
+    "chute": "one cup, one chapter"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-097.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "eat before you study",
+    "accroche": "eat _first_, study _longer_",
+    "colonne": [
+     "a proper meal before you start means you're not hunting for snacks every ten minutes",
+     "i check what's in my breakfast jar with the calyra app, to make sure it has some protein"
+    ],
+    "chute": "oats, yoghurt and fruit, made the night before"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bibliotheque.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "study in a library",
+    "accroche": "a _room_ where everyone is _working_",
+    "colonne": [
+     "when everyone around you is focused, focus is contagious, and leaving feels awkward"
+    ],
+    "chute": "pick a table, not a sofa"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting for every chapter",
+    "accroche": "one _picture_ per _chapter_",
+    "colonne": [
+     "after each chapter, one look at a painting gives your brain a clean break before the next section",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting per chapter"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/liste.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a short to-study list",
+    "accroche": "_three_ topics, _no more_",
+    "colonne": [
+     "a list of three topics for the day gets finished by evening, and finishing feels good"
+    ],
+    "chute": "cross each one out with a pen"
+   }
+  }
+ ]
+}

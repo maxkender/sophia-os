@@ -1,0 +1,113 @@
+{
+ "id": "tg-098",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ad4fd187-9056-40c0-9e32-5f26d5d4b797",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-051 (famille gagnante de la boîte du 14/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-098). Slide Calyra (repas 3739e18e, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-nuit-bleue). Les autres : images existantes.",
+ "titre": {
+  "en": "5 signs you're getting your attention back"
+ },
+ "legendes": {
+  "en": "#attention #focus #brain #selfimprovement #neuroscience"
+ },
+ "banque": {
+  "images/banque/repas-098.jpg": "3739e18e-5da9-4700-bab1-d9a2118f4e7d",
+  "images/banque/a-nuit-bleue.jpg": "04d8273e-151e-4558-bc6b-acdfeffbb44a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-098.jpg",
+   "en": {
+    "titre": "5 signs you're getting your\nattention back",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jeux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you play one game for an hour",
+    "accroche": "a whole _level_, no _tab switching_",
+    "colonne": [
+     "staying with one game without opening another tab shows your focus muscle is warming up"
+    ],
+    "chute": "choose one and stay"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-098.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you notice when you're full",
+    "accroche": "you _stop_ when you're _full_",
+    "colonne": [
+     "eating without a screen lets you feel what your body says, and that's something attention gives back",
+     "i check my plate with the calyra app and compare it with how full i feel"
+    ],
+    "chute": "two small homemade pizzas, no phone at the table"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre-bus.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you look out the bus window",
+    "accroche": "the _view_ is enough",
+    "colonne": [
+     "watching streets go by without reaching for your phone is a quiet win for your attention"
+    ],
+    "chute": "keep it in your bag for one stop"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nuit-bleue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you stay with a long painting",
+    "accroche": "the _big_ one in the _room_",
+    "colonne": [
+     "standing in front of a large painting for a full minute is hard for a scrolling brain, and easy again once you recover",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "count to sixty, just looking"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/livre-lit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you read before sleep",
+    "accroche": "a _chapter_ instead of _a feed_",
+    "colonne": [
+     "swapping the scroll for a few pages at night is one of the clearest signs your attention is back"
+    ],
+    "chute": "leave the book on your pillow"
+   }
+  }
+ ]
+}

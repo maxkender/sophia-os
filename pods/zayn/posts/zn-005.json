@@ -14,7 +14,8 @@
   "it": "Come ottenere il controllo del corpo",
   "ro": "Cum obții controlul corpului",
   "pt-BR": "Como ter domínio do corpo",
-  "tr": "Vücut hakimiyeti nasıl kazanılır"
+  "tr": "Vücut hakimiyeti nasıl kazanılır",
+  "sk": "Ako získať kontrolu nad telom"
  },
  "legendes": {
   "en": "Tension, balance, flexibility, tendons: save this for your next session 🤸 #calisthenics #handstand #mobility #flexibility #bodyweight",
@@ -23,7 +24,8 @@
   "it": "Tensione, equilibrio, flessibilità, tendini: salvalo per il prossimo allenamento 🤸 #calisthenics #verticale #mobilita #flessibilita #corpolibero",
   "ro": "Tensiune, echilibru, flexibilitate, tendoane: salvează-l pentru următorul antrenament 🤸 #calistenie #standinmaini #mobilitate #flexibilitate #antrenament",
   "pt-BR": "Tensão, equilíbrio, flexibilidade, tendões: salva pro próximo treino 🤸 #calistenia #paradademao #mobilidade #flexibilidade #pesocorporal",
-  "tr": "Gerginlik, denge, esneklik, tendonlar: sonraki antrenman için kaydet 🤸 #kalistenik #amuda #mobilite #esneklik #vucutagirligi"
+  "tr": "Gerginlik, denge, esneklik, tendonlar: sonraki antrenman için kaydet 🤸 #kalistenik #amuda #mobilite #esneklik #vucutagirligi",
+  "sk": "Napätie, rovnováha, flexibilita, šľachy: ulož si to na ďalší tréning 🤸 #kalistenika #stojnarukach #mobilita #flexibilita #vlastnavaha"
  },
  "musique": {
   "titre": "som original - Gym Infinity",
@@ -151,6 +153,10 @@
    "tr": {
     "t1": "Vücut hakimiyeti",
     "t2": "nasıl kazanılır"
+   },
+   "sk": {
+    "t1": "Ako získať",
+    "t2": "kontrolu nad telom"
    }
   },
   {
@@ -440,6 +446,17 @@
     "s3": "3×10–30 sn",
     "n4": "Plank",
     "s4": "3×30–60 sn"
+   },
+   "sk": {
+    "t": "Napätie tela",
+    "n1": "Hollow body výdrž",
+    "s1": "3×20–40 s",
+    "n2": "Arch body výdrž",
+    "s2": "3×20–40 s",
+    "n3": "L-sed výdrž",
+    "s3": "3×10–30 s",
+    "n4": "Plank",
+    "s4": "3×30–60 s"
    }
   },
   {
@@ -729,6 +746,17 @@
     "s3": "3×5–8 tekrar / bacak",
     "n4": "Amuda kalkma",
     "s4": "3×20–60 sn"
+   },
+   "sk": {
+    "t": "Rovnováha",
+    "n1": "Predklon na jednej nohe",
+    "s1": "3×10–15 s / noha",
+    "n2": "Vrana výdrž",
+    "s2": "3×15–30 s",
+    "n3": "Pištoľový drep",
+    "s3": "3×5–8 opak. / noha",
+    "n4": "Stoj na rukách",
+    "s4": "3×20–60 s"
    }
   },
   {
@@ -1108,6 +1136,34 @@
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
     }
+   },
+   "sk": {
+    "nom": "CALYRA",
+    "t2": "SVOJE JEDLÁ",
+    "i1": "ODFOŤ SI\nTANIER",
+    "t1": "SLEDUJ",
+    "i3": "DENNÍK\nJEDÁL",
+    "avec": "S APLIKÁCIOU CALYRA",
+    "i2": "KALÓRIE\nA MAKRÁ",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Všetko",
+     "calcium": "Vápnik"
+    }
    }
   },
   {
@@ -1408,6 +1464,17 @@
     "s3": "3×30–60 sn",
     "n4": "Arka bacak esnetme",
     "s4": "3×30–60 sn"
+   },
+   "sk": {
+    "t": "Flexibilita",
+    "n1": "Strečing bedrových flexorov",
+    "s1": "3×30–60 s / strana",
+    "n2": "Strečing v roznožení",
+    "s2": "3×30–60 s",
+    "n3": "Kobra strečing",
+    "s3": "3×30–60 s",
+    "n4": "Strečing zadných stehien",
+    "s4": "3×30–60 s"
    }
   },
   {
@@ -1727,6 +1794,18 @@
     "n4": "Parmak ucu tutuş",
     "s4": "3×20–40 sn",
     "u": "Tendonların için izometrik egzersizler"
+   },
+   "sk": {
+    "t": "Sila šliach",
+    "n1": "Sed pri stene",
+    "s1": "3×30–60 s",
+    "n2": "Plank výdrž",
+    "s2": "3×30–60 s",
+    "n3": "Hlboký drep výdrž",
+    "s3": "3×30–60 s",
+    "n4": "Výdrž na špičkách",
+    "s4": "3×20–40 s",
+    "u": "Izometrické výdrže pre tvoje šľachy"
    }
   }
  ]

@@ -14,7 +14,8 @@
   "it": "Sbagliato o giusto: l'esercizio per ogni muscolo",
   "ro": "Greșit sau corect: exercițiul pentru fiecare mușchi",
   "pt-BR": "Errado ou certo: o exercício para cada músculo",
-  "tr": "Yanlış mı doğru mu: her kas için egzersiz"
+  "tr": "Yanlış mı doğru mu: her kas için egzersiz",
+  "sk": "Zle alebo správne: cvik na každý sval"
  },
  "legendes": {
   "en": "Train smarter, not longer 💪 save this for your next workout #homeworkout #fullbody #calisthenics #abs #training",
@@ -23,7 +24,8 @@
   "it": "Allenati meglio, non di più 💪 salvalo per il prossimo allenamento #allenamentoacasa #fullbody #calisthenics #addominali #allenamento",
   "ro": "Antrenează-te mai inteligent, nu mai mult 💪 salvează-l pentru următorul antrenament #antrenamentacasa #fullbody #calistenie #abdomen #antrenament",
   "pt-BR": "Treine melhor, não mais 💪 salva pro próximo treino #treinoemcasa #corpointeiro #calistenia #abdomen #treino",
-  "tr": "Daha uzun değil, daha akıllı çalış 💪 sonraki antrenman için kaydet #evdeantrenman #tümvücut #kalistenik #karın #antrenman"
+  "tr": "Daha uzun değil, daha akıllı çalış 💪 sonraki antrenman için kaydet #evdeantrenman #tümvücut #kalistenik #karın #antrenman",
+  "sk": "Trénuj múdrejšie, nie dlhšie 💪 ulož si to na ďalší tréning #domacitrening #celetelo #kalistenika #brucho #trening"
  },
  "musique": {
   "titre": "FUNK INFERNAL",
@@ -430,6 +432,13 @@
     "w1": "Doğru",
     "n0": "Mekik",
     "n1": "Bacak kaldırma"
+   },
+   "sk": {
+    "t": "Brucho",
+    "w0": "Zle",
+    "w1": "Správne",
+    "n0": "Sed-ľahy",
+    "n1": "Zdvíhanie nôh"
    }
   },
   {
@@ -623,6 +632,13 @@
     "w1": "Doğru",
     "n0": "Şınav",
     "n1": "Sandalye dips"
+   },
+   "sk": {
+    "t": "Ruky",
+    "w0": "Zle",
+    "w1": "Správne",
+    "n0": "Kliky",
+    "n1": "Dipy na stoličke"
    }
   },
   {
@@ -816,6 +832,13 @@
     "w1": "Doğru",
     "n0": "Yan plank",
     "n1": "Rus twist"
+   },
+   "sk": {
+    "t": "Šikmé svaly",
+    "w0": "Zle",
+    "w1": "Správne",
+    "n0": "Bočný plank",
+    "n1": "Ruský twist"
    }
   },
   {
@@ -1195,6 +1218,34 @@
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
     }
+   },
+   "sk": {
+    "nom": "CALYRA",
+    "t2": "SVOJE JEDLÁ",
+    "i1": "ODFOŤ SI\nTANIER",
+    "t1": "SLEDUJ",
+    "i3": "DENNÍK\nJEDÁL",
+    "avec": "S APLIKÁCIOU CALYRA",
+    "i2": "KALÓRIE\nA MAKRÁ",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Všetko",
+     "calcium": "Vápnik"
+    }
    }
   },
   {
@@ -1366,6 +1417,13 @@
     "w1": "Doğru",
     "n0": "Süperman",
     "n1": "Havlu çekişi"
+   },
+   "sk": {
+    "t": "Chrbát",
+    "w0": "Zle",
+    "w1": "Správne",
+    "n0": "Superman",
+    "n1": "Ťahanie uteráka"
    }
   },
   {
@@ -1570,6 +1628,13 @@
     "w1": "Doğru",
     "n0": "Squat",
     "n1": "Lunge"
+   },
+   "sk": {
+    "t": "Nohy",
+    "w0": "Zle",
+    "w1": "Správne",
+    "n0": "Drepy",
+    "n1": "Výpady"
    }
   }
  ]

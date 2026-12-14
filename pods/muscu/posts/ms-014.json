@@ -1,0 +1,531 @@
+{
+  "id": "ms-014",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@muscusansmatos/photo/7543315389263056150",
+    "vues": 44000,
+    "publie_le": "2025-08-27",
+    "accroche": "Tu veux des jambes musclées ?"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@muscusansmatos/photo/7543315389263056150",
+  "titre": {
+    "fr": "Tu veux des jambes musclées ?",
+    "en": "Want muscular legs?",
+    "sr": "Hoćeš mišićave noge?",
+    "hu": "Izmos lábakat szeretnél?",
+    "it": "Vuoi gambe muscolose?",
+    "pt-BR": "Quer pernas musculosas?",
+    "el": "Θέλεις μυώδη πόδια;"
+  },
+  "legendes": {
+    "fr": "Tu veux des jambes en béton juste avec le poids du corps ? Ce post est fait pour toi ! 💪\n• Squats : 20 reps\n• Élévation de bassin : 20 reps\n• Chaise : 40 s\n• Élévation de mollets : 20 reps\nRépète ça 4 fois 👊\n\n#jambes #squats #homeworkout #poidsducorps #sansmatériel",
+    "en": "Want strong legs with just your bodyweight? This post is for you! 💪\n• Squats: 20 reps\n• Glute bridge: 20 reps\n• Wall sit: 40 s\n• Calf raises: 20 reps\nRepeat this 4 times 👊\n\n#legday #squats #homeworkout #bodyweight #noequipment",
+    "sr": "Hoćeš jake noge samo sa sopstvenom težinom? Ovaj post je za tebe! 💪\n• Čučnjevi: 20 ponavljanja\n• Podizanje karlice: 20 ponavljanja\n• Stolica uz zid: 40 s\n• Podizanje na prste: 20 ponavljanja\nPonovi ovo 4 puta 👊\n\n#noge #čučnjevi #kucnitrening #bezopreme #trening",
+    "hu": "Erős lábakat szeretnél csak saját testsúllyal? Ez a poszt neked szól! 💪\n• Guggolás: 20 ismétlés\n• Csípőemelés: 20 ismétlés\n• Falnál ülés: 40 mp\n• Vádliemelés: 20 ismétlés\nIsmételd meg 4-szer 👊\n\n#lábedzés #guggolás #otthoniedzés #sajáttestsúly #edzés",
+    "it": "Vuoi gambe forti solo a corpo libero? Questo post fa per te! 💪\n• Squat: 20 ripetizioni\n• Ponte glutei: 20 ripetizioni\n• Wall sit: 40 s\n• Calf raise: 20 ripetizioni\nRipeti 4 volte 👊\n\n#gambe #squat #allenamentoacasa #corpolibero #workout",
+    "pt-BR": "Quer pernas fortes só com o peso do corpo? Esse post é pra você! 💪\n• Agachamento: 20 repetições\n• Elevação pélvica: 20 repetições\n• Cadeirinha: 40 s\n• Elevação de panturrilha: 20 repetições\nRepete isso 4 vezes 👊\n\n#pernas #agachamento #treinoemcasa #pesodocorpo #semequipamento",
+    "el": "Θέλεις δυνατά πόδια μόνο με το βάρος σου; Αυτό το ποστ είναι για σένα! 💪\n• Squats: 20 επαν.\n• Γέφυρα γλουτών: 20 επαν.\n• Καρέκλα στον τοίχο: 40 δευτ.\n• Ανυψώσεις γάμπας: 20 επαν.\nΕπανάλαβέ το 4 φορές 👊\n\n#πόδια #squats #προπόνηση #σπίτι #calisthenics"
+  },
+  "musique": {
+    "titre": "YEAT ALL RED PROD R3DD SLOWED REVERB",
+    "url": "https://www.tiktok.com/music/yeat-all-red-prod-r3dd-slowed-reverb-7446777604256058134"
+  },
+  "images": {
+    "images/source/7543315389263056150/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7543315389263056150",
+      "slide": 1
+    },
+    "images/source/7543315389263056150/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7543315389263056150",
+      "slide": 2
+    },
+    "images/source/7543315389263056150/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@muscusansmatos/photo/7543315389263056150",
+      "slide": 3
+    }
+  },
+  "notes": "Sa séance « Tu veux des jambes musclées ? » (44 k vues, 27/08/2025), 3 slides carrées sur fond crème (sa couverture, son cycle de 4 exercices, sa fin). Ses slides au pixel près, son texte retiré sans IA (FSR) et réécrit en Anton à ses tailles et couleurs. Une slide ajoutée avant la fin (3 sur 4, la slide Calyra) : « SUIS TES PROTÉINES » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli sur sa slide 2 vidée. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (14/12).",
+  "slides": [
+    {
+      "image": "images/source/7543315389263056150/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            150,
+            30,
+            800,
+            240
+          ],
+          [
+            440,
+            975,
+            220,
+            80
+          ]
+        ],
+        "seuil": 60,
+        "dilate": 8
+      },
+      "blocs": [
+        {
+          "y": 127,
+          "taille": 95,
+          "couleur": "corail",
+          "x": 551,
+          "largeur": 1000,
+          "ombre": true,
+          "textes": {
+            "fr": "Tu veux des",
+            "en": "Want muscular",
+            "sr": "Hoćeš mišićave",
+            "hu": "Izmos lábakat",
+            "it": "Vuoi gambe",
+            "pt-BR": "Quer pernas",
+            "el": "Θέλεις μυώδη"
+          }
+        },
+        {
+          "y": 260,
+          "taille": 95,
+          "couleur": "corail",
+          "x": 552,
+          "largeur": 1000,
+          "ombre": true,
+          "textes": {
+            "fr": "jambes musclées ?",
+            "en": "legs?",
+            "sr": "noge?",
+            "hu": "szeretnél?",
+            "it": "muscolose?",
+            "pt-BR": "musculosas?",
+            "el": "πόδια;"
+          }
+        },
+        {
+          "y": 1045,
+          "taille": 42,
+          "couleur": "noir",
+          "x": 541,
+          "largeur": 400,
+          "ombre": false,
+          "textes": {
+            "fr": "Défile",
+            "en": "Swipe",
+            "sr": "Prevuci",
+            "hu": "Lapozz",
+            "it": "Scorri",
+            "pt-BR": "Desliza",
+            "el": "Σύρε"
+          }
+        }
+      ],
+      "fond": "images/fond/7543315389263056150/1.jpg"
+    },
+    {
+      "image": "images/source/7543315389263056150/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            200,
+            25,
+            680,
+            200
+          ],
+          [
+            100,
+            505,
+            240,
+            100
+          ],
+          [
+            100,
+            925,
+            240,
+            100
+          ],
+          [
+            730,
+            505,
+            345,
+            100
+          ],
+          [
+            730,
+            925,
+            345,
+            105
+          ],
+          [
+            420,
+            525,
+            280,
+            170
+          ]
+        ],
+        "seuil": 60,
+        "dilate": 8
+      },
+      "blocs": [
+        {
+          "y": 106,
+          "taille": 77,
+          "couleur": "corail",
+          "x": 530,
+          "largeur": 900,
+          "ombre": true,
+          "textes": {
+            "fr": "Tu veux des",
+            "en": "Want muscular",
+            "sr": "Hoćeš mišićave",
+            "hu": "Izmos lábakat",
+            "it": "Vuoi gambe",
+            "pt-BR": "Quer pernas",
+            "el": "Θέλεις μυώδη"
+          }
+        },
+        {
+          "y": 216,
+          "taille": 77,
+          "couleur": "corail",
+          "x": 540,
+          "largeur": 900,
+          "ombre": true,
+          "textes": {
+            "fr": "jambes musclées ?",
+            "en": "legs?",
+            "sr": "noge?",
+            "hu": "szeretnél?",
+            "it": "muscolose?",
+            "pt-BR": "musculosas?",
+            "el": "πόδια;"
+          }
+        },
+        {
+          "y": 548,
+          "taille": 39,
+          "couleur": "corail",
+          "x": 172,
+          "largeur": 300,
+          "ombre": true,
+          "textes": {
+            "fr": "Squats",
+            "en": "Squats",
+            "sr": "Čučnjevi",
+            "hu": "Guggolás",
+            "it": "Squat",
+            "pt-BR": "Agachamento",
+            "el": "Squats"
+          }
+        },
+        {
+          "y": 594,
+          "taille": 39,
+          "couleur": "vert",
+          "x": 172,
+          "largeur": 300,
+          "ombre": true,
+          "textes": {
+            "fr": "20 reps",
+            "en": "20 reps",
+            "sr": "20 ponavljanja",
+            "hu": "20 ismétlés",
+            "it": "20 ripetizioni",
+            "pt-BR": "20 repetições",
+            "el": "20 επαν."
+          }
+        },
+        {
+          "y": 968,
+          "taille": 39,
+          "couleur": "corail",
+          "x": 172,
+          "largeur": 300,
+          "ombre": true,
+          "textes": {
+            "fr": "Chaise",
+            "en": "Wall sit",
+            "sr": "Stolica uz zid",
+            "hu": "Falnál ülés",
+            "it": "Wall sit",
+            "pt-BR": "Cadeirinha",
+            "el": "Καρέκλα στον τοίχο"
+          }
+        },
+        {
+          "y": 1014,
+          "taille": 39,
+          "couleur": "vert",
+          "x": 172,
+          "largeur": 300,
+          "ombre": true,
+          "textes": {
+            "fr": "40 s",
+            "en": "40 s",
+            "sr": "40 s",
+            "hu": "40 mp",
+            "it": "40 s",
+            "pt-BR": "40 s",
+            "el": "40 δευτ."
+          }
+        },
+        {
+          "y": 550,
+          "taille": 39,
+          "couleur": "corail",
+          "x": 902,
+          "largeur": 330,
+          "ombre": true,
+          "textes": {
+            "fr": "Élévation de bassin",
+            "en": "Glute bridge",
+            "sr": "Podizanje karlice",
+            "hu": "Csípőemelés",
+            "it": "Ponte glutei",
+            "pt-BR": "Elevação pélvica",
+            "el": "Γέφυρα γλουτών"
+          }
+        },
+        {
+          "y": 596,
+          "taille": 39,
+          "couleur": "vert",
+          "x": 902,
+          "largeur": 330,
+          "ombre": true,
+          "textes": {
+            "fr": "20 reps",
+            "en": "20 reps",
+            "sr": "20 ponavljanja",
+            "hu": "20 ismétlés",
+            "it": "20 ripetizioni",
+            "pt-BR": "20 repetições",
+            "el": "20 επαν."
+          }
+        },
+        {
+          "y": 972,
+          "taille": 39,
+          "couleur": "corail",
+          "x": 902,
+          "largeur": 330,
+          "ombre": true,
+          "textes": {
+            "fr": "Élévation de mollets",
+            "en": "Calf raises",
+            "sr": "Podizanje na prste",
+            "hu": "Vádliemelés",
+            "it": "Calf raise",
+            "pt-BR": "Elevação de panturrilha",
+            "el": "Ανυψώσεις γάμπας"
+          }
+        },
+        {
+          "y": 1018,
+          "taille": 39,
+          "couleur": "vert",
+          "x": 902,
+          "largeur": 330,
+          "ombre": true,
+          "textes": {
+            "fr": "20 reps",
+            "en": "20 reps",
+            "sr": "20 ponavljanja",
+            "hu": "20 ismétlés",
+            "it": "20 ripetizioni",
+            "pt-BR": "20 repetições",
+            "el": "20 επαν."
+          }
+        },
+        {
+          "y": 578,
+          "taille": 40,
+          "couleur": "corail",
+          "x": 560,
+          "largeur": 270,
+          "ombre": true,
+          "textes": {
+            "fr": "Répète ça",
+            "en": "Repeat this",
+            "sr": "Ponovi ovo",
+            "hu": "Ismételd meg",
+            "it": "Ripeti",
+            "pt-BR": "Repete isso",
+            "el": "Επανάλαβέ το"
+          }
+        },
+        {
+          "y": 685,
+          "taille": 90,
+          "couleur": "corail",
+          "x": 560,
+          "largeur": 290,
+          "ombre": true,
+          "textes": {
+            "fr": "4 fois !",
+            "en": "4 times!",
+            "sr": "4 puta!",
+            "hu": "4-szer!",
+            "it": "4 volte!",
+            "pt-BR": "4 vezes!",
+            "el": "4 φορές!"
+          }
+        }
+      ],
+      "fond": "images/fond/7543315389263056150/2.jpg"
+    },
+    {
+      "image": "images/source/7543315389263056150/2.jpg",
+      "effacer": {
+        "zones": [],
+        "seuil": 60,
+        "dilate": 8,
+        "tout": [
+          [
+            20,
+            20,
+            1040,
+            1040
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "y": 166,
+          "taille": 147,
+          "couleur": "noir",
+          "largeur": 1040,
+          "textes": {
+            "fr": "Suis tes protéines",
+            "en": "Track your protein",
+            "sr": "Prati proteine",
+            "hu": "Kövesd a fehérjét",
+            "it": "Traccia le proteine",
+            "pt-BR": "Anote suas proteínas",
+            "el": "Κατέγραψε πρωτεΐνη"
+          }
+        },
+        {
+          "y": 303,
+          "taille": 76,
+          "couleur": "corail",
+          "largeur": 1000,
+          "textes": {
+            "fr": "J’utilise l’appli Calyra",
+            "en": "I use the Calyra app",
+            "sr": "Koristim aplikaciju Calyra",
+            "hu": "A Calyra alkalmazást használom",
+            "it": "Io uso l’app Calyra",
+            "pt-BR": "Eu uso o app Calyra",
+            "el": "Χρησιμοποιώ την εφαρμογή Calyra"
+          }
+        }
+      ],
+      "calyra": {
+        "x": 130,
+        "y": 430,
+        "largeur": 820,
+        "colonne": "proteines",
+        "carte": {
+          "fr": {
+            "calories": "Calories",
+            "proteines": "Protéines",
+            "lipides": "Lipides",
+            "glucides": "Glucides"
+          },
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7543315389263056150/2-vide.jpg"
+    },
+    {
+      "image": "images/source/7543315389263056150/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            10,
+            30,
+            1060,
+            240
+          ]
+        ],
+        "seuil": 20,
+        "dilate": 10
+      },
+      "blocs": [
+        {
+          "y": 101,
+          "taille": 62,
+          "couleur": "noir",
+          "accent": "vert",
+          "ombre": false,
+          "largeur": 1000,
+          "textes": {
+            "fr": "*Abonne-toi* pour plus de",
+            "en": "*Follow* for more",
+            "sr": "*Zaprati* za još",
+            "hu": "*Kövess* még több",
+            "it": "*Seguimi* per altri",
+            "pt-BR": "*Me segue* pra mais",
+            "el": "*Ακολούθησε* για περισσότερες"
+          }
+        },
+        {
+          "y": 256,
+          "taille": 126,
+          "couleur": "vert",
+          "ombre": true,
+          "largeur": 1000,
+          "textes": {
+            "fr": "séances",
+            "en": "workouts",
+            "sr": "treninga",
+            "hu": "edzésért",
+            "it": "allenamenti",
+            "pt-BR": "treinos",
+            "el": "προπονήσεις"
+          }
+        }
+      ],
+      "fond": "images/fond/7543315389263056150/3.jpg"
+    }
+  ]
+}

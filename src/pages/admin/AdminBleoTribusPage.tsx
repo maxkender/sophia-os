@@ -1,18 +1,19 @@
 import * as React from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { Ban, Check, Lock, Network, Pencil, Plus, Trash2, Unlock, Users, X } from "lucide-react";
+import { Ban, Check, Lock, Network, Pencil, Plus, SmilePlus, Trash2, Unlock, Users, X } from "lucide-react";
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Switch } from "@/components/ui/switch";
 import { formaterQuand, messageErreur } from "@/features/bleo/format";
 import {
   CLE_TRIBUS,
   cleSens,
+  EMOJIS_TRIBU,
   creerTribu,
   etatSens,
   fermerSens,
@@ -22,6 +23,8 @@ import {
   listerTribus,
   mettreLabelDansTribu,
   modifierTribu,
+  nettoyerEmoji,
+  nomAvecEmoji,
   reglerLabelTribu,
   retirerLabelDeTribu,
   rouvrirSens,
@@ -125,6 +128,7 @@ function NouvelleTribu({
   const { t } = useTranslation();
   const [nom, setNom] = React.useState("");
   const [appli, setAppli] = React.useState("");
+  const [emoji, setEmoji] = React.useState<string | null>(null);
   const pret = nom.trim() !== "" && appli !== "";
 
   return (
@@ -139,11 +143,13 @@ function NouvelleTribu({
             e.preventDefault();
             if (!pret) return;
             agir(async () => {
-              await creerTribu(nom, appli);
+              await creerTribu(nom, appli, emoji);
               setNom("");
+              setEmoji(null);
             });
           }}
         >
+          <ChoixEmoji valeur={emoji} onChoisir={setEmoji} aria={t("bleo.tribus.emoji.choisirNouvelle")} />
           <Input
             className="max-w-xs"
             value={nom}
@@ -167,6 +173,111 @@ function NouvelleTribu({
         </form>
       </CardContent>
     </Card>
+  );
+}
+
+/**
+ * L'emoji d'une tribu : un bouton qui le montre (ou propose d'en choisir un), et au clic une
+ * grille d'emojis proposés, un champ pour en taper un autre et « Aucun ».
+ */
+function ChoixEmoji({
+  valeur,
+  onChoisir,
+  disabled = false,
+  aria,
+}: {
+  valeur: string | null;
+  onChoisir: (emoji: string | null) => void;
+  disabled?: boolean;
+  aria: string;
+}) {
+  const { t } = useTranslation();
+  const [ouvert, setOuvert] = React.useState(false);
+  const [saisie, setSaisie] = React.useState("");
+  const saisieValable = nettoyerEmoji(saisie) !== undefined && saisie.trim() !== "";
+  const cadre = React.useRef<HTMLDivElement>(null);
+  // Un clic ailleurs referme le choix.
+  React.useEffect(() => {
+    if (!ouvert) return;
+    const dehors = (e: PointerEvent) => {
+      if (cadre.current && !cadre.current.contains(e.target as Node)) setOuvert(false);
+    };
+    document.addEventListener("pointerdown", dehors);
+    return () => document.removeEventListener("pointerdown", dehors);
+  }, [ouvert]);
+  const choisir = (e: string | null) => {
+    onChoisir(e);
+    setOuvert(false);
+    setSaisie("");
+  };
+
+  return (
+    <div className="relative" ref={cadre}>
+      <Button
+        type="button"
+        variant="outline"
+        size="sm"
+        className={cn("h-8 min-w-8 px-1.5", valeur && "text-lg leading-none")}
+        disabled={disabled}
+        aria-label={aria}
+        aria-expanded={ouvert}
+        title={aria}
+        onClick={() => setOuvert((o) => !o)}
+      >
+        {valeur ?? <SmilePlus aria-hidden />}
+      </Button>
+      {ouvert && (
+        <div
+          role="dialog"
+          aria-label={aria}
+          className="absolute left-0 top-full z-20 mt-1 w-64 space-y-2 rounded-lg border bg-popover p-2 shadow-md"
+          onKeyDown={(e) => {
+            if (e.key === "Escape") setOuvert(false);
+          }}
+        >
+          <div className="grid grid-cols-8 gap-0.5">
+            {EMOJIS_TRIBU.map((e) => (
+              <button
+                key={e}
+                type="button"
+                className={cn("flex size-7 items-center justify-center rounded text-lg hover:bg-muted", e === valeur && "bg-muted")}
+                onClick={() => choisir(e)}
+              >
+                {e}
+              </button>
+            ))}
+          </div>
+          <form
+            className="flex items-center gap-1"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const propre = nettoyerEmoji(saisie);
+              if (propre !== undefined && propre !== null) choisir(propre);
+            }}
+          >
+            <Input
+              size="sm"
+              value={saisie}
+              onChange={(e) => setSaisie(e.target.value)}
+              placeholder={t("bleo.tribus.emoji.autre")}
+              aria-label={t("bleo.tribus.emoji.autre")}
+              aria-invalid={saisie.trim() !== "" && !saisieValable}
+            />
+            <Button type="submit" size="xs" disabled={!saisieValable}>
+              {t("bleo.tribus.emoji.ok")}
+            </Button>
+          </form>
+          <div className="flex justify-between">
+            <Button type="button" size="xs" variant="ghost" disabled={valeur == null} onClick={() => choisir(null)}>
+              {t("bleo.tribus.emoji.aucun")}
+            </Button>
+            <Button type="button" size="xs" variant="ghost" onClick={() => setOuvert(false)}>
+              {t("common.cancel")}
+            </Button>
+          </div>
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -196,7 +307,7 @@ function CarteTribu({
   const { t } = useTranslation();
   const [nom, setNom] = React.useState<string | null>(null);
   const [ajout, setAjout] = React.useState("");
-  const nomTribu = new Map(tribus.map((x) => [x.id, x.nom]));
+  const nomTribu = new Map(tribus.map((x) => [x.id, nomAvecEmoji(x)]));
   const candidats = tousLabels
     .filter((l) => l.tribu_id !== tribu.id && l.applications.includes(appli))
     .sort((a, b) => Number(!!a.tribu_id) - Number(!!b.tribu_id) || parComptes(a, b));
@@ -211,8 +322,14 @@ function CarteTribu({
     <Card data-testid={`tribu-${tribu.nom}`}>
       <CardHeader className="space-y-2">
         <div className="flex flex-wrap items-center gap-2">
+          <ChoixEmoji
+            valeur={tribu.emoji}
+            disabled={enCours}
+            onChoisir={(e) => agir(() => modifierTribu(tribu.id, { emoji: e }))}
+            aria={t("bleo.tribus.emoji.choisir", { nom: tribu.nom })}
+          />
           {nom == null ? (
-            <TitreCarte icone={Users}>{tribu.nom}</TitreCarte>
+            <CardTitle>{tribu.nom}</CardTitle>
           ) : (
             <form
               className="flex items-center gap-2"
@@ -543,7 +660,7 @@ function CarteHorsTribu({
                           <option value="">{t("bleo.tribus.hors.choisir")}</option>
                           {possibles.map((x) => (
                             <option key={x.id} value={x.id}>
-                              {x.nom}
+                              {nomAvecEmoji(x)}
                             </option>
                           ))}
                         </select>

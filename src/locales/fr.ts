@@ -4014,6 +4014,13 @@ export const fr = {
         optionDeplacer: "{{nom}} ({{comptes}} comptes) : quitte {{tribu}}",
         podz: "100 % podz",
         podzPalier: "100 % podz · palier {{p}}",
+        emoji: {
+          choisir: "Choisir l'emoji de la tribu {{nom}}",
+          choisirNouvelle: "Choisir l'emoji de la nouvelle tribu",
+          autre: "Autre emoji…",
+          ok: "OK",
+          aucun: "Aucun",
+        },
         genres: { homme: "homme", femme: "femme" },
         colonnes: {
           label: "Label",

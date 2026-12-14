@@ -4004,6 +4004,13 @@ export const en = {
         optionDeplacer: "{{nom}} ({{comptes}} accounts): leaves {{tribu}}",
         podz: "100% pods",
         podzPalier: "100% pods · tier {{p}}",
+        emoji: {
+          choisir: "Choose the emoji of tribe {{nom}}",
+          choisirNouvelle: "Choose the new tribe's emoji",
+          autre: "Other emoji…",
+          ok: "OK",
+          aucun: "None",
+        },
         genres: { homme: "male", femme: "female" },
         colonnes: {
           label: "Label",

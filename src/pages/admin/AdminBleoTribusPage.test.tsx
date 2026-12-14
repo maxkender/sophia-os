@@ -6,7 +6,7 @@ import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import i18next from "@/locales";
 import { en as enBrut } from "@/locales/en";
 import { fr as frBrut } from "@/locales/fr";
-import { cleSens, etatSens, sensOuverts, type LabelTribu } from "@/features/bleo/tribus";
+import { cleSens, etatSens, nettoyerEmoji, nomAvecEmoji, sensOuverts, type LabelTribu } from "@/features/bleo/tribus";
 
 import { AdminBleoTribusPage } from "./AdminBleoTribusPage";
 
@@ -60,7 +60,7 @@ vi.mock("@/features/bleo/tribus", async (original) => ({
   ...api,
   listerTribus: () =>
     Promise.resolve([
-      { id: TRIBU, nom: "Sophia · homme", application_id: SOPHIA, active: false, note: null, cree_le: "2026-12-14T10:00:00Z", modifie_le: "2026-12-14T10:00:00Z" },
+      { id: TRIBU, nom: "Sophia · homme", application_id: SOPHIA, active: false, emoji: "🧠", note: null, cree_le: "2026-12-14T10:00:00Z", modifie_le: "2026-12-14T10:00:00Z" },
     ]),
   listerLabelsTribus: () => Promise.resolve(labels),
   listerFermetures: () =>
@@ -105,6 +105,22 @@ describe("tribus : l'état d'un sens", () => {
   });
 });
 
+describe("tribus : l'emoji", () => {
+  it("vide donne aucun emoji, un texte sans pictogramme est refusé", () => {
+    expect(nettoyerEmoji("  ")).toBeNull();
+    expect(nettoyerEmoji(" 🦁 ")).toBe("🦁");
+    expect(nettoyerEmoji("👩‍🎓")).toBe("👩‍🎓");
+    expect(nettoyerEmoji("🇫🇷")).toBe("🇫🇷");
+    expect(nettoyerEmoji("abc")).toBeUndefined();
+    expect(nettoyerEmoji("🧠".repeat(9))).toBeUndefined();
+  });
+
+  it("le nom d'une tribu dans les listes porte son emoji", () => {
+    expect(nomAvecEmoji({ nom: "Artura", emoji: "🎨" })).toBe("🎨 Artura");
+    expect(nomAvecEmoji({ nom: "Artura", emoji: null })).toBe("Artura");
+  });
+});
+
 describe("page Tribus", () => {
   beforeAll(async () => {
     await i18next.changeLanguage("fr");
@@ -143,7 +159,9 @@ describe("page Tribus", () => {
     const carte = await screen.findByTestId("tribu-Sophia · homme");
     fireEvent.change(within(carte).getByLabelText("Sagace reçoit les patates de la tribu"), { target: { value: "oui" } });
     await waitFor(() => expect(api.reglerLabelTribu).toHaveBeenCalledWith(SAGACE, { recoit: true }));
-    fireEvent.change(screen.getByLabelText("Mettre asia_girl dans une tribu"), { target: { value: TRIBU } });
+    const mettre = screen.getByLabelText("Mettre asia_girl dans une tribu");
+    expect(within(mettre).getByText("🧠 Sophia · homme")).toBeTruthy();
+    fireEvent.change(mettre, { target: { value: TRIBU } });
     await waitFor(() => expect(api.mettreLabelDansTribu).toHaveBeenCalledWith(ASIA, TRIBU));
   });
 
@@ -156,6 +174,43 @@ describe("page Tribus", () => {
     fireEvent.click(screen.getByRole("button", { name: "Fermer ce sens" }));
     await waitFor(() => expect(api.fermerSens).toHaveBeenCalledWith(SAGACE, PSYCHO, "trop loin"));
     expect(screen.getByText("pas le même ton")).toBeTruthy();
+  });
+
+  it("choisir l'emoji d'une tribu, en taper un autre, ou l'enlever", async () => {
+    rendre();
+    const carte = await screen.findByTestId("tribu-Sophia · homme");
+    const bouton = within(carte).getByRole("button", { name: "Choisir l'emoji de la tribu Sophia · homme" });
+    expect(bouton.textContent).toBe("🧠");
+    fireEvent.click(bouton);
+    fireEvent.click(within(carte).getByRole("button", { name: "🦁" }));
+    await waitFor(() => expect(api.modifierTribu).toHaveBeenCalledWith(TRIBU, { emoji: "🦁" }));
+
+    fireEvent.click(bouton);
+    const autre = within(carte).getByLabelText("Autre emoji…");
+    fireEvent.change(autre, { target: { value: "abc" } });
+    expect(within(carte).getByRole("button", { name: "OK" })).toHaveProperty("disabled", true);
+    fireEvent.change(autre, { target: { value: "🐉" } });
+    fireEvent.click(within(carte).getByRole("button", { name: "OK" }));
+    await waitFor(() => expect(api.modifierTribu).toHaveBeenCalledWith(TRIBU, { emoji: "🐉" }));
+
+    fireEvent.click(bouton);
+    expect(within(carte).getByRole("dialog")).toBeTruthy();
+    fireEvent.pointerDown(document.body);
+    expect(within(carte).queryByRole("dialog")).toBeNull();
+    fireEvent.click(bouton);
+    fireEvent.click(within(carte).getByRole("button", { name: "Aucun" }));
+    await waitFor(() => expect(api.modifierTribu).toHaveBeenCalledWith(TRIBU, { emoji: null }));
+  });
+
+  it("créer une tribu avec son emoji", async () => {
+    rendre();
+    await screen.findByTestId("tribu-Sophia · homme");
+    fireEvent.click(screen.getByRole("button", { name: "Choisir l'emoji de la nouvelle tribu" }));
+    fireEvent.click(screen.getAllByRole("button", { name: "🎨" })[0]);
+    fireEvent.change(screen.getByLabelText("Nom de la tribu"), { target: { value: "Artura · fille" } });
+    fireEvent.change(screen.getByLabelText("Appli"), { target: { value: SOPHIA } });
+    fireEvent.click(screen.getByRole("button", { name: /Créer/ }));
+    await waitFor(() => expect(api.creerTribu).toHaveBeenCalledWith("Artura · fille", SOPHIA, "🎨"));
   });
 
   it("supprimer une tribu demande confirmation", async () => {

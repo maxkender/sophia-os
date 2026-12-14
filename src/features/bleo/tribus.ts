@@ -10,6 +10,8 @@ export interface Tribu {
   nom: string;
   application_id: string;
   active: boolean;
+  /** L'emoji qui représente la tribu (1099) ; null = aucun. */
+  emoji: string | null;
   note: string | null;
   cree_le: string;
   modifie_le: string;
@@ -52,7 +54,7 @@ export const CLE_TRIBUS = ["bleo", "tribus"] as const;
 export async function listerTribus(): Promise<Tribu[]> {
   const { data, error } = await supabase
     .from("bleo_tribus")
-    .select("id, nom, application_id, active, note, cree_le, modifie_le")
+    .select("id, nom, application_id, active, emoji, note, cree_le, modifie_le")
     .order("nom", { ascending: true });
   if (error) throw error;
   return (data ?? []) as Tribu[];
@@ -79,12 +81,12 @@ export async function listerApplications(): Promise<Application[]> {
   return (data ?? []) as Application[];
 }
 
-export async function creerTribu(nom: string, applicationId: string): Promise<void> {
-  const { error } = await supabase.from("bleo_tribus").insert({ nom: nom.trim(), application_id: applicationId });
+export async function creerTribu(nom: string, applicationId: string, emoji: string | null = null): Promise<void> {
+  const { error } = await supabase.from("bleo_tribus").insert({ nom: nom.trim(), application_id: applicationId, emoji });
   if (error) throw error;
 }
 
-export async function modifierTribu(id: string, changement: Partial<Pick<Tribu, "nom" | "active">>): Promise<void> {
+export async function modifierTribu(id: string, changement: Partial<Pick<Tribu, "nom" | "active" | "emoji">>): Promise<void> {
   const { error } = await supabase.from("bleo_tribus").update(changement).eq("id", id);
   if (error) throw error;
 }
@@ -130,6 +132,28 @@ export async function rouvrirSens(sourceId: string, receveurId: string): Promise
     .eq("label_source_id", sourceId)
     .eq("label_receveur_id", receveurId);
   if (error) throw error;
+}
+
+/** Des emojis proposés pour une tribu ; on peut aussi en taper un autre. */
+export const EMOJIS_TRIBU = [
+  "🧠", "💪", "🏋️", "🏃", "🧘", "🥗", "🍎", "🌿", "🌸", "✨", "💄", "👑",
+  "🦁", "🐺", "🗿", "🔥", "⚡", "🎯", "📚", "🎓", "🎨", "🖼️", "🌙", "💎",
+] as const;
+
+/**
+ * L'emoji saisi, nettoyé : vide → null ; sinon il doit contenir un pictogramme (ou un drapeau) et
+ * tenir en 16 caractères, comme la contrainte de la base. Renvoie undefined s'il n'est pas valable.
+ */
+export function nettoyerEmoji(saisie: string): string | null | undefined {
+  const e = saisie.trim();
+  if (e === "") return null;
+  if (e.length > 16 || !/\p{Extended_Pictographic}|\p{Regional_Indicator}/u.test(e)) return undefined;
+  return e;
+}
+
+/** Le nom d'une tribu précédé de son emoji, pour les listes. */
+export function nomAvecEmoji(tribu: Pick<Tribu, "nom" | "emoji">): string {
+  return tribu.emoji ? `${tribu.emoji} ${tribu.nom}` : tribu.nom;
 }
 
 /** L'état d'un sens « contenu de source → posté par les comptes de receveur » dans une tribu. */

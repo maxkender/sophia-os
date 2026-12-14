@@ -11,10 +11,13 @@
  * (même vue, `mise` « plus_tard »). Une carte dit si le compte est déjà en référence (source de l'import ou modèle
  * d'un podz, même arrêtés), et « Idées → Autre » l'envoie d'un clic dans À importer, bloc « Autre » des Idées. Le titre
  * d'un label ouvre sa fiche (celle de Labels & applications) dans un panneau.
+ * 14/12 (Max) : « voir le résultat des recherches libres ». « Voir les cartes » sur un sujet du panneau ne montre que
+ * les cartes de cette recherche (à décider et plus tard), dans un cadre qui dit aussi celles déjà validées ou refusées.
+ * Et un choix de label ne montre que les cartes d'un label (ou les concepts nouveaux).
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, X } from "lucide-react";
+import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, Tag, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -25,10 +28,12 @@ import { aUneFiche } from "./ficheStyle";
 import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import {
-  type BesoinLabel, compterPropositions, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet,
-  phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte,
+  type BesoinLabel, compterPropositions, filtrerPropositions, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions,
+  lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel,
+  rangerPropositions, type ReferenceCompte,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
+import type { SujetRecherche } from "./sujets";
 import { lireTweets } from "./tweets";
 
 export interface ActionsProposition {
@@ -306,7 +311,46 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
   );
 }
 
-export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes }: {
+/**
+ * 14/12 (Max) : le résultat d'une recherche (sujet donné ou recherche libre), en tête de l'onglet : qui l'a faite,
+ * quand, combien de cartes, celles encore à décider (en dessous) et celles déjà validées ou refusées.
+ */
+function ResultatRecherche({ sujet, aDecider, onFermer }: { sujet: SujetRecherche; aDecider: number; onFermer?: () => void }) {
+  const decidees = useQuery({ queryKey: ["bible", "propositions", "sujet", sujet.id, "decidees"], queryFn: () => lireCartesDecideesDuSujet(sujet.id) });
+  const ref = React.useRef<HTMLElement>(null);
+  React.useEffect(() => { ref.current?.scrollIntoView?.({ behavior: "smooth", block: "start" }); }, [sujet.id]);
+  const valides = (decidees.data ?? []).filter((c) => c.statut === "valide");
+  const refuses = (decidees.data ?? []).filter((c) => c.statut === "refuse");
+  const quand = sujet.faitLe ?? sujet.prisLe ?? sujet.creeLe;
+  const liste = (cs: typeof valides) => cs.map((c) => `@${c.handle}${c.labelNom ? ` (${c.labelNom})` : ""}`).join(", ");
+  return (
+    <section ref={ref} className="space-y-1 rounded-xl border border-sky-200 bg-sky-50/60 px-4 py-2.5 dark:border-sky-900 dark:bg-sky-950/30" data-testid="resultat-recherche">
+      <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+        <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-1.5 py-px text-[10px] font-medium text-sky-800 ring-1 ring-sky-200 dark:bg-sky-900/60 dark:text-sky-100 dark:ring-sky-800">
+          <Search className="size-3" aria-hidden />Résultat de la recherche
+        </span>
+        <h2 className="min-w-0 text-sm font-semibold text-stone-900 dark:text-white">{sujet.sujet}</h2>
+        <span className="text-xs tabular-nums text-stone-500">
+          {sujet.agent ? `${sujet.agent} · ` : ""}{jourCourtDe(quand)} · {sujet.cartes} carte{sujet.cartes > 1 ? "s" : ""}
+        </span>
+        {onFermer && (
+          <button type="button" onClick={onFermer} className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-stone-600 underline-offset-2 hover:underline dark:text-stone-300">
+            <X className="size-3.5" aria-hidden />Revenir à toutes les propositions
+          </button>
+        )}
+      </div>
+      <p className="text-[11px] leading-snug text-stone-600 dark:text-stone-300">
+        {aDecider === 0 ? "Plus aucune carte à décider." : `${aDecider} carte${aDecider > 1 ? "s" : ""} à décider ou mise${aDecider > 1 ? "s" : ""} à plus tard, ci-dessous.`}
+        {valides.length > 0 && <> Validée{valides.length > 1 ? "s" : ""} : {liste(valides)}.</>}
+        {refuses.length > 0 && <> Refusée{refuses.length > 1 ? "s" : ""} : {liste(refuses)}.</>}
+      </p>
+    </section>
+  );
+}
+
+const CLASSE_CHOIX = "h-7 rounded-full border border-stone-200 bg-white pl-7 pr-2 text-xs text-stone-700 outline-none focus:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200";
+
+export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes, sujet, onFermerSujet }: {
   propositions: Proposition[];
   /** À décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
   mise?: MisePropositions;
@@ -318,14 +362,24 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   /** Les comptes déjà en référence (handle en minuscules, sans @) : sources de l'import, modèles des podz. */
   references?: ReadonlyMap<string, ReferenceCompte>;
   actions: ActionsProposition; occupes: Set<string>;
+  /** 14/12 : la recherche dont on regarde le résultat (« Voir les cartes » du panneau des sujets) ; rien : toutes. */
+  sujet?: SujetRecherche | null;
+  onFermerSujet?: () => void;
 }) {
   const statut = mise;
   const [rangement, setRangement] = React.useState<Rangement>("label");
   const [ouverts, setOuverts] = React.useState<Set<string>>(new Set());
   const [partie, setPartie] = React.useState<"comptes" | "twitter">("comptes");
+  const [label, setLabel] = React.useState("");
   const tweets = useQuery({ queryKey: CLE_TWEETS, queryFn: lireTweets });
   const n = compterPropositions(propositions);
-  const filtre = { statut, recherche, section };
+  const sujetId = sujet?.id;
+  // Le résultat d'une recherche se lit côté comptes TikTok.
+  React.useEffect(() => { if (sujetId) setPartie("comptes"); }, [sujetId]);
+  const filtre = { statut, recherche, section, label, sujetId };
+  // Les labels à choisir : ceux des cartes que les autres filtres laissent voir.
+  const sansLabel = filtrerPropositions(propositions, { ...filtre, label: "" }, sectionDe);
+  const labelsAChoisir = labelsDesPropositions(sansLabel, label);
   const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
   const groupes = rangement === "label" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
   const tuile = (p: Proposition) => (
@@ -376,10 +430,19 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
             {" "}celles mises à plus tard ({n.plus_tard}) attendent dans Sorties → Plus tard.
           </p>
         )}
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <label className="relative">
+            <Tag className="pointer-events-none absolute left-2.5 top-1/2 size-3.5 -translate-y-1/2 text-stone-400" aria-hidden />
+            <select value={label} onChange={(e) => setLabel(e.target.value)} aria-label="Filtrer par label" className={cn(CLASSE_CHOIX, label && "border-stone-900 font-medium text-stone-900 dark:border-white dark:text-white")}>
+              <option value="">Tous les labels</option>
+              {labelsAChoisir.map((l) => <option key={l.cle} value={l.cle}>{l.nom} ({l.n})</option>)}
+            </select>
+          </label>
           <Segments nom="Ranger les propositions" choix={RANGEMENTS} valeur={rangement} onChoix={setRangement} />
         </div>
       </div>
+
+      {sujet && <ResultatRecherche sujet={sujet} aDecider={propositions.filter((p) => p.sujetId === sujet.id).length} onFermer={onFermerSujet} />}
 
       {rangement === "label" ? (
         <div className="space-y-4" data-testid="propositions-par-label">

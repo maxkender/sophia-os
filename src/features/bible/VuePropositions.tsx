@@ -11,10 +11,13 @@
  * (même vue, `mise` « plus_tard »). Une carte dit si le compte est déjà en référence (source de l'import ou modèle
  * d'un podz, même arrêtés), et « Idées → Autre » l'envoie d'un clic dans À importer, bloc « Autre » des Idées. Le titre
  * d'un label ouvre sa fiche (celle de Labels & applications) dans un panneau.
+ * 14/12 (Max) : le tri en évidence. En tête, combien de cartes sont « à valider », « à regarder » et « à refuser » (un
+ * clic filtre) ; sur chaque carte, son verdict et sa raison ; sous chaque label, ce qu'on y attend. Dans un label, les
+ * cartes à valider passent devant, et « Refuser les N à refuser » les refuse chacune avec la raison du tri.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, X } from "lucide-react";
+import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, Target, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -25,8 +28,9 @@ import { aUneFiche } from "./ficheStyle";
 import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import {
-  type BesoinLabel, compterPropositions, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet,
-  phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte,
+  type BesoinLabel, compterPropositions, compterVerdicts, dernierTri, filtrerPropositions, type FiltreVerdict, type GroupeLabel, jourCourtDe, jourDe,
+  jourEnLettres, LIBELLE_MOTIF, manquesDuLabel, parSujet, phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel,
+  raisonDuTri, rangerPropositions, type ReferenceCompte, VERDICTS, type VerdictTri,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
 import { lireTweets } from "./tweets";
@@ -34,8 +38,11 @@ import { lireTweets } from "./tweets";
 export interface ActionsProposition {
   onPasser: (p: Proposition, etape: EtapeManuelle) => void;
   onDecider: (p: Proposition, statut: "plus_tard" | "propose" | "refuse", raison?: string) => void;
-  /** Refuser d'un coup toutes les cartes d'un label, avec la même raison. */
-  onRefuserLot: (ps: Proposition[], raison: string) => void;
+  /**
+   * Refuser d'un coup toutes les cartes d'un label, avec la même raison ; 14/12 : ou chacune avec la sienne (la
+   * raison du tri).
+   */
+  onRefuserLot: (ps: Proposition[], raison: string | ((p: Proposition) => string)) => void;
   /** 11/12 : « Idées → Autre », d'un clic dans À importer, bloc « Autre » des Idées (absent : pas de bouton). */
   onIdeesAutre?: (p: Proposition) => void;
   /** 11/12 : ouvrir la fiche d'un label (son titre, ou « pour … » sur une carte). */
@@ -53,6 +60,26 @@ const RANGEMENTS: { cle: Rangement; libelle: string }[] = [
 
 /** Les cartes d'un label montrées d'emblée ; les autres se déplient. */
 export const VISIBLES_PAR_LABEL = 4;
+
+/** 14/12 : les couleurs d'un verdict du tri (pastille, bloc de la carte, bord de la carte, part de la barre). */
+const STYLE_VERDICT: Record<VerdictTri, { pastille: string; bloc: string; bord: string; barre: string; chiffre: string }> = {
+  oui: {
+    pastille: "bg-emerald-50 text-emerald-800 ring-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-200 dark:ring-emerald-900",
+    bloc: "bg-emerald-50 text-emerald-900 ring-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-100 dark:ring-emerald-900",
+    bord: "border-l-emerald-500", barre: "bg-emerald-500", chiffre: "text-emerald-700 dark:text-emerald-300",
+  },
+  a_voir: {
+    pastille: "bg-amber-50 text-amber-800 ring-amber-200 dark:bg-amber-950/50 dark:text-amber-200 dark:ring-amber-900",
+    bloc: "bg-amber-50 text-amber-900 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-100 dark:ring-amber-900",
+    bord: "border-l-amber-400", barre: "bg-amber-400", chiffre: "text-amber-700 dark:text-amber-300",
+  },
+  non: {
+    pastille: "bg-rose-50 text-rose-800 ring-rose-200 dark:bg-rose-950/50 dark:text-rose-200 dark:ring-rose-900",
+    bloc: "bg-rose-50 text-rose-900 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-100 dark:ring-rose-900",
+    bord: "border-l-rose-400", barre: "bg-rose-400", chiffre: "text-rose-700 dark:text-rose-300",
+  },
+};
+const LIBELLE_VERDICT: Record<VerdictTri, string> = Object.fromEntries(VERDICTS.map((v) => [v.cle, v.libelle])) as Record<VerdictTri, string>;
 
 const CLASSE_BOUTON = "inline-flex h-7 items-center gap-1 rounded-full border px-2.5 text-[11px] font-medium transition disabled:opacity-50";
 const CLASSE_BOUTON_REPOS = "border-stone-200 bg-white text-stone-700 hover:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200";
@@ -133,8 +160,13 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
 
   return (
     <article
-      className={cn("flex w-[300px] shrink-0 flex-col gap-2 rounded-xl border border-stone-200/80 bg-white p-3 dark:border-stone-800 dark:bg-stone-900", occupe && "opacity-60")}
+      className={cn(
+        "flex w-[300px] shrink-0 flex-col gap-2 rounded-xl border border-stone-200/80 bg-white p-3 dark:border-stone-800 dark:bg-stone-900",
+        p.tri && cn("border-l-4", STYLE_VERDICT[p.tri.verdict].bord),
+        occupe && "opacity-60",
+      )}
       data-proposition={p.handle}
+      data-verdict={p.tri?.verdict ?? "sans"}
     >
       <div className="flex items-start justify-between gap-1.5">
         <a href={`https://www.tiktok.com/@${p.handle}`} target="_blank" rel="noreferrer" className="block min-w-0 truncate text-[13px] font-semibold leading-snug text-stone-900 hover:underline dark:text-stone-100">
@@ -154,6 +186,16 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
         {dejaBible && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[10px] font-medium text-sky-700 ring-1 ring-sky-200">déjà dans la Bible</span>}
         {enReference && <span className="rounded-full bg-amber-50 px-1.5 py-px text-[10px] font-medium text-amber-800 ring-1 ring-amber-200">déjà en référence</span>}
       </div>
+      {p.tri && (
+        <div className={cn("rounded-md px-1.5 py-1 text-[11px] leading-snug ring-1", STYLE_VERDICT[p.tri.verdict].bloc)} data-testid={`tri-${p.handle}`}>
+          <p>
+            <b className="font-semibold">{LIBELLE_VERDICT[p.tri.verdict]}</b>
+            {p.tri.motif && p.tri.motif !== "colle" && <span className="opacity-75"> · {LIBELLE_MOTIF[p.tri.motif] ?? p.tri.motif.replace(/_/g, " ")}</span>}
+          </p>
+          {p.tri.raison && <p className="mt-0.5">{p.tri.raison}</p>}
+          {p.tri.doublonDe && <p className="mt-0.5 opacity-80">Double @{p.tri.doublonDe}.</p>}
+        </div>
+      )}
       {enReference && (
         <p className="flex items-start gap-1 rounded-md bg-amber-50 px-1.5 py-1 text-[11px] font-medium leading-snug text-amber-900 dark:bg-amber-950/40 dark:text-amber-100" data-testid={`reference-${p.handle}`}>
           <BookMarked className="mt-px size-3 shrink-0" aria-hidden />{enReference}
@@ -218,6 +260,59 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
   );
 }
 
+/**
+ * 14/12 (Max) : le tri en tête de l'onglet. Combien de cartes sont à valider, à regarder et à refuser, en chiffres et
+ * en une barre ; un clic sur un chiffre ne montre que ces cartes, un second clic les remet toutes.
+ */
+function BandeauTri({ ps, verdict, onVerdict }: { ps: Proposition[]; verdict: FiltreVerdict; onVerdict: (v: FiltreVerdict) => void }) {
+  const n = compterVerdicts(ps);
+  const triees = n.oui + n.a_voir + n.non;
+  if (triees === 0) return null;
+  const le = dernierTri(ps);
+  const choix: { cle: VerdictTri | "sans"; libelle: string; n: number }[] = [
+    ...VERDICTS.map((v) => ({ cle: v.cle, libelle: v.libelle, n: n[v.cle] })),
+    ...(n.sans > 0 ? [{ cle: "sans" as const, libelle: "Pas encore triées", n: n.sans }] : []),
+  ];
+  return (
+    <section className="space-y-2.5 rounded-xl border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900" data-testid="tri-en-bref" aria-label="Tri des propositions">
+      <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+        <h2 className="text-sm font-semibold text-stone-900 dark:text-white">Tri{le ? ` du ${jourCourtDe(le)}` : ""}</h2>
+        <p className="text-xs text-stone-500">
+          {triees} carte{triees > 1 ? "s" : ""} relue{triees > 1 ? "s" : ""} contre ce qui marche sur leur label. Un avis, pas une décision : rien ne bouge tant que vous ne validez ou ne refusez pas.
+        </p>
+      </div>
+      <div className="flex h-1.5 overflow-hidden rounded-full bg-stone-100 dark:bg-stone-800" aria-hidden>
+        {VERDICTS.map((v) => n[v.cle] > 0 && <span key={v.cle} className={STYLE_VERDICT[v.cle].barre} style={{ width: `${(100 * n[v.cle]) / ps.length}%` }} />)}
+      </div>
+      <div role="group" aria-label="Filtrer par verdict du tri" className="flex flex-wrap gap-2">
+        {choix.map((c) => {
+          const actif = verdict === c.cle;
+          return (
+            <button
+              key={c.cle}
+              type="button"
+              aria-pressed={actif}
+              onClick={() => onVerdict(actif ? "" : c.cle)}
+              className={cn(
+                "flex items-baseline gap-1.5 rounded-lg border px-3 py-1.5 text-left transition",
+                actif ? "border-stone-900 bg-stone-50 dark:border-white dark:bg-stone-800" : "border-stone-200 hover:border-stone-400 dark:border-stone-700",
+              )}
+            >
+              <span className={cn("text-lg font-semibold tabular-nums leading-none", c.cle === "sans" ? "text-stone-500" : STYLE_VERDICT[c.cle].chiffre)}>{c.n}</span>
+              <span className="text-xs text-stone-600 dark:text-stone-300">{c.libelle.toLowerCase()}</span>
+            </button>
+          );
+        })}
+        {verdict && (
+          <button type="button" onClick={() => onVerdict("")} className="self-center text-xs font-medium text-stone-600 underline-offset-2 hover:underline dark:text-stone-300">
+            Tout revoir
+          </button>
+        )}
+      </div>
+    </section>
+  );
+}
+
 /** Un segment de boutons (« Par label / Par jour »). */
 function Segments<T extends string>({ nom, choix, valeur, onChoix }: {
   nom: string; choix: { cle: T; libelle: string; n?: number }[]; valeur: T; onChoix: (cle: T) => void;
@@ -253,6 +348,12 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
   const manques = manquesDuLabel(g.besoin);
   const concepts = !g.labelId;
   const libres = g.propositions.filter((p) => !occupes.has(p.id));
+  const verdicts = compterVerdicts(g.propositions);
+  const aRefuser = libres.filter((p) => p.tri?.verdict === "non");
+  const refuserSelonTri = () => {
+    if (!window.confirm(`Refuser les ${aRefuser.length} cartes « à refuser » de ${g.nom} ?\n\nChacune garde la raison du tri, que l'agent éclaireur relit.\n\nOn peut annuler juste après.`)) return;
+    actions.onRefuserLot(aRefuser, raisonDuTri);
+  };
   const refuserTout = (raison: string) => {
     const quoi = concepts ? "concepts nouveaux" : `propositions de ${g.nom}`;
     if (!window.confirm(`Refuser les ${libres.length} ${quoi} affichées ?\n\nRaison : « ${raison} »\n\nOn peut annuler juste après.`)) return;
@@ -279,20 +380,40 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
         {manques.map((m) => (
           <span key={m} className="rounded-full bg-amber-50 px-1.5 py-px text-[10px] font-medium text-amber-800 ring-1 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-200 dark:ring-amber-900">{m}</span>
         ))}
-        {libres.length > 1 && (
-          <span className="ml-auto">
-            <MenuRefus
-              nom={`Raisons de refuser les cartes de ${g.nom}`}
-              libelle={`Refuser les ${libres.length}`}
-              questionAutre={`Pourquoi refuser ces ${libres.length} cartes ? L'agent éclaireur relit la raison pour mieux chercher.`}
-              onRaison={refuserTout}
-            />
+        {VERDICTS.some((v) => verdicts[v.cle] > 0) && (
+          <span className="flex flex-wrap gap-1" data-testid={`verdicts-${g.cle}`}>
+            {VERDICTS.filter((v) => verdicts[v.cle] > 0).map((v) => (
+              <span key={v.cle} className={cn("rounded-full px-1.5 py-px text-[10px] font-medium tabular-nums ring-1", STYLE_VERDICT[v.cle].pastille)}>
+                {verdicts[v.cle]} {v.libelle.toLowerCase()}
+              </span>
+            ))}
+          </span>
+        )}
+        {(aRefuser.length > 0 || libres.length > 1) && (
+          <span className="ml-auto flex flex-wrap gap-1">
+            {aRefuser.length > 0 && (
+              <Bouton icone={X} libelle={aRefuser.length === 1 ? "Refuser la carte « à refuser »" : `Refuser les ${aRefuser.length} « à refuser »`} danger onClick={refuserSelonTri} />
+            )}
+            {libres.length > 1 && (
+              <MenuRefus
+                nom={`Raisons de refuser les cartes de ${g.nom}`}
+                libelle={`Refuser les ${libres.length}`}
+                questionAutre={`Pourquoi refuser ces ${libres.length} cartes ? L'agent éclaireur relit la raison pour mieux chercher.`}
+                onRaison={refuserTout}
+              />
+            )}
           </span>
         )}
       </header>
       <p className="text-[11px] leading-snug tabular-nums text-stone-500" data-testid={`besoin-${g.cle}`}>
         {concepts ? "Des formats qu'on n'a pas encore : de quoi faire un label ou un podz, pas des sources à importer telles quelles." : phraseBesoin(g.besoin)}
       </p>
+      {g.attendu && (
+        <p className="flex items-start gap-1.5 text-xs leading-snug text-stone-700 dark:text-stone-200" data-testid={`attendu-${g.cle}`}>
+          <Target className="mt-0.5 size-3.5 shrink-0 text-stone-400" aria-hidden />
+          <span><b className="font-semibold">Ce qu'on attend :</b> {g.attendu}</span>
+        </p>
+      )}
       <div className="flex flex-wrap gap-3">
         {visibles.map(tuile)}
       </div>
@@ -323,9 +444,12 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const [rangement, setRangement] = React.useState<Rangement>("label");
   const [ouverts, setOuverts] = React.useState<Set<string>>(new Set());
   const [partie, setPartie] = React.useState<"comptes" | "twitter">("comptes");
+  const [verdict, setVerdict] = React.useState<FiltreVerdict>("");
   const tweets = useQuery({ queryKey: CLE_TWEETS, queryFn: lireTweets });
   const n = compterPropositions(propositions);
-  const filtre = { statut, recherche, section };
+  const filtre = { statut, recherche, section, verdict };
+  // Le tri se compte sur ce que les autres filtres laissent voir (onglet, app, recherche), pas sur le verdict choisi.
+  const pourLeTri = filtrerPropositions(propositions, { statut, recherche, section }, sectionDe);
   const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
   const groupes = rangement === "label" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
   const tuile = (p: Proposition) => (
@@ -381,12 +505,14 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
         </div>
       </div>
 
+      <BandeauTri ps={pourLeTri} verdict={verdict} onVerdict={setVerdict} />
+
       {rangement === "label" ? (
         <div className="space-y-4" data-testid="propositions-par-label">
           {groupes.length === 0 && <p className="py-10 text-center text-sm text-stone-500">Aucune proposition ici.</p>}
           {groupes.length > 0 && (
             <p className="text-xs text-stone-500">
-              Le label le plus en manque d'abord (peu de sources, réserve basse, forte demande), ses meilleures cartes en tête.
+              Le label le plus en manque d'abord (peu de sources, réserve basse, forte demande), ses cartes à valider en tête.
             </p>
           )}
           {groupes.map((g) => (

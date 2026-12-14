@@ -112,3 +112,68 @@ describe("onglet « Propositions » : fiche de style et Twitter", () => {
     expect(screen.queryByRole("button", { name: "smart_girl" })).toBeNull();
   });
 });
+
+describe("onglet « Propositions » : le tri en évidence (14/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+  const tri = (verdict: "oui" | "a_voir" | "non", raison: string, o: Partial<NonNullable<Proposition["tri"]>> = {}) =>
+    ({ verdict, motif: null, raison, doublonDe: null, le: "2026-12-14T11:00:00Z", ...o });
+  const enLabel = { sorte: "label" as const, labelId: "L1", labelNom: "History", concept: null, labelAttendu: "Un fait court et choquant par slide." };
+  const ps = [
+    proposition({ id: "a", handle: "bon.compte", score: 60, tri: tri("oui", "Colle à History, médiane 40 k."), ...enLabel }),
+    proposition({ id: "b", handle: "a.voir", score: 70, tri: tri("a_voir", "Bon sujet, slides à vérifier."), ...enLabel }),
+    proposition({ id: "c", handle: "hors.app", score: 90, tri: tri("non", "Hors de l'app : recettes.", { motif: "hors_app" }), ...enLabel }),
+    proposition({ id: "d", handle: "doublon", score: 80, tri: tri("non", "Même format qu'une source.", { motif: "doublon", doublonDe: "source.x" }), ...enLabel }),
+    proposition({ id: "e", handle: "nouveau", score: 50, ...enLabel }),
+  ];
+  const ordre = () => [...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition);
+
+  it("les chiffres du tri en tête, un clic filtre, un second clic remet tout", () => {
+    rendre(ps);
+    const bandeau = screen.getByTestId("tri-en-bref");
+    expect(bandeau).toHaveTextContent("Tri du 14 déc.");
+    expect(bandeau).toHaveTextContent("4 cartes relues");
+    const groupe = within(bandeau).getByRole("group", { name: "Filtrer par verdict du tri" });
+    expect(within(groupe).getByRole("button", { name: "1 à valider" })).toBeInTheDocument();
+    expect(within(groupe).getByRole("button", { name: "1 à regarder" })).toBeInTheDocument();
+    expect(within(groupe).getByRole("button", { name: "1 pas encore triées" })).toBeInTheDocument();
+    const refuser = within(groupe).getByRole("button", { name: "2 à refuser" });
+    // Dans le label : à valider, à regarder, pas triée, à refuser (le score ne départage qu'à verdict égal).
+    fireEvent.click(screen.getByRole("button", { name: /Voir l'autre carte/ }));
+    expect(ordre()).toEqual(["bon.compte", "a.voir", "nouveau", "hors.app", "doublon"]);
+    fireEvent.click(refuser);
+    expect(refuser).toHaveAttribute("aria-pressed", "true");
+    expect(ordre()).toEqual(["hors.app", "doublon"]);
+    fireEvent.click(refuser);
+    expect(ordre()).toHaveLength(5);
+  });
+
+  it("chaque carte dit son verdict et sa raison ; le label dit ce qu'on attend et compte ses verdicts", () => {
+    rendre(ps);
+    expect(within(document.querySelector<HTMLElement>('[data-proposition="bon.compte"]')!).getByTestId("tri-bon.compte"))
+      .toHaveTextContent("À validerColle à History, médiane 40 k.");
+    const doublon = within(document.querySelector<HTMLElement>('[data-proposition="hors.app"]')!).getByTestId("tri-hors.app");
+    expect(doublon).toHaveTextContent("À refuser · hors de l'app");
+    expect(screen.getByTestId("attendu-L1")).toHaveTextContent("Ce qu'on attend : Un fait court et choquant par slide.");
+    expect(screen.getByTestId("verdicts-L1")).toHaveTextContent("1 à valider1 à regarder2 à refuser");
+    expect(document.querySelector('[data-proposition="doublon"]')).toBeNull(); // la dernière (à refuser) est repliée : 4 cartes d'emblée
+  });
+
+  it("« Refuser les 2 « à refuser » » : chacune avec la raison du tri, après confirmation", () => {
+    const onRefuserLot = vi.fn();
+    vi.spyOn(window, "confirm").mockReturnValue(true);
+    rendre(ps, { actions: { ...actions, onRefuserLot } });
+    fireEvent.click(screen.getByRole("button", { name: "Refuser les 2 « à refuser »" }));
+    expect(window.confirm).toHaveBeenCalled();
+    const [cartes, raison] = onRefuserLot.mock.calls[0] as [Proposition[], (p: Proposition) => string];
+    expect(cartes.map((p) => p.handle)).toEqual(["hors.app", "doublon"]);
+    expect(cartes.map(raison)).toEqual(["Hors de l'app : recettes.", "Même format qu'une source."]);
+  });
+
+  it("sans aucune carte triée, pas de bandeau du tri", () => {
+    rendre([proposition({})]);
+    expect(screen.queryByTestId("tri-en-bref")).toBeNull();
+  });
+});

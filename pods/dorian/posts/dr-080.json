@@ -16,7 +16,19 @@
   "nl": "10/10 skills om te leren in plaats van doomscrollen",
   "pt-BR": "habilidades 10/10 pra aprender em vez de rolar o feed",
   "tr": "sonsuz kaydırma yerine öğrenilecek 10/10 beceriler",
-  "sr": "10/10 veštine umesto beskrajnog skrolovanja"
+  "sr": "10/10 veštine umesto beskrajnog skrolovanja",
+  "bg": "10/10 умения вместо безкрайно скролване",
+  "cs": "10/10 dovedností místo nekonečného scrollování",
+  "el": "10/10 δεξιότητες να μάθεις αντί για ατελείωτο scroll",
+  "es-419": "10/10 habilidades para aprender en vez de scrollear",
+  "fi": "10/10 taitoa opittavaksi loputtoman selaamisen sijaan",
+  "fr": "10/10 compétences à apprendre au lieu de scroller",
+  "hr": "10/10 vještina umjesto beskonačnog skrolanja",
+  "lt": "10/10 įgūdžių vietoj begalinio naršymo",
+  "lv": "10/10 prasmes bezgalīgas ritināšanas vietā",
+  "pl": "10/10 umiejętności zamiast bezmyślnego scrollowania",
+  "sk": "10/10 zručností namiesto nekonečného scrollovania",
+  "sv": "10/10 färdigheter att lära sig i stället för att doomscrolla"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -27,7 +39,19 @@
   "nl": "#skills #zelfontwikkeling #leren #hobbys",
   "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
   "tr": "#beceri #kişiselgelişim #öğrenmek #hobi",
-  "sr": "#veštine #samorazvoj #učenje #hobi"
+  "sr": "#veštine #samorazvoj #učenje #hobi",
+  "bg": "#умения #развитие #учене #знание",
+  "cs": "#dovednosti #seberozvoj #učení #nika",
+  "el": "#δεξιότητες #αυτοβελτίωση #γνώση #niche",
+  "es-419": "#habilidades #crecimientopersonal #aprender #nicho",
+  "fi": "#taidot #itsensäkehittäminen #tieto #niche",
+  "fr": "#compétences #developpementpersonnel #niche #culturegénérale",
+  "hr": "#vještine #samorazvoj #znanje #niša",
+  "lt": "#įgūdžiai #savitobulėjimas #žinios #nišinis",
+  "lv": "#prasmes #pašattīstība #zināšanas #niša",
+  "pl": "#umiejętności #rozwój #nauka #nisza",
+  "sk": "#zručnosti #sebarozvoj #učenie #nika",
+  "sv": "#färdigheter #självutveckling #kunskap #nisch"
  },
  "musique": {
   "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
@@ -81,6 +105,66 @@
     "titre": "10/10 veštine umesto beskrajnog skrolovanja",
     "image": "images/cerveau-06.jpg",
     "legende": "(po jedno veče)"
+   },
+   "bg": {
+    "titre": "10/10 умения вместо безкрайно скролване",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(по една вечер всяко)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností místo nekonečného scrollování",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(na každou jeden večer)"
+   },
+   "el": {
+    "titre": "10/10 δεξιότητες να μάθεις αντί για ατελείωτο scroll",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(ένα βράδυ η καθεμία)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades para aprender en vez de scrollear",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(una noche cada una)"
+   },
+   "fi": {
+    "titre": "10/10 taitoa opittavaksi loputtoman selaamisen sijaan",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(yksi ilta per taito)"
+   },
+   "fr": {
+    "titre": "10/10 compétences à apprendre au lieu de scroller",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(une soirée chacune)"
+   },
+   "hr": {
+    "titre": "10/10 vještina umjesto beskonačnog skrolanja",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(svaka za jednu večer)"
+   },
+   "lt": {
+    "titre": "10/10 įgūdžių vietoj begalinio naršymo",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(kiekvienam vienas vakaras)"
+   },
+   "lv": {
+    "titre": "10/10 prasmes bezgalīgas ritināšanas vietā",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(katrai viens vakars)"
+   },
+   "pl": {
+    "titre": "10/10 umiejętności zamiast bezmyślnego scrollowania",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(każda na jeden wieczór)"
+   },
+   "sk": {
+    "titre": "10/10 zručností namiesto nekonečného scrollovania",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(na každú jeden večer)"
+   },
+   "sv": {
+    "titre": "10/10 färdigheter att lära sig i stället för att doomscrolla",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(en kväll var)"
    }
   },
   {
@@ -129,6 +213,66 @@
     "titre": "NATO abeceda",
     "texte": "alfa, bravo, charlie, delta… 26 reči, jedno veče. sricanje imena preko telefona više nikad neće biti muka",
     "image": "images/objets/micro.png"
+   },
+   "bg": {
+    "titre": "Азбуката на НАТО",
+    "texte": "алфа, браво, чарли, делта… 26 думи, една вечер. да кажеш името си по буква по телефона вече никога няма да е мъка",
+    "image": "images/objets/micro.png"
+   },
+   "cs": {
+    "titre": "Hláskovací abeceda NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 slov, jeden večer. hláskovat jméno do telefonu už nikdy nebude utrpení",
+    "image": "images/objets/micro.png"
+   },
+   "el": {
+    "titre": "Το αλφάβητο του ΝΑΤΟ",
+    "texte": "άλφα, μπράβο, τσάρλι, δέλτα… 26 λέξεις, ένα βράδυ. να συλλαβίζεις το όνομά σου στο τηλέφωνο δεν θα είναι ποτέ ξανά βάσανο",
+    "image": "images/objets/micro.png"
+   },
+   "es-419": {
+    "titre": "El alfabeto de la OTAN",
+    "texte": "alfa, bravo, charlie, delta… 26 palabras, una noche. deletrear tu nombre por teléfono ya nunca va a ser un sufrimiento",
+    "image": "images/objets/micro.png"
+   },
+   "fi": {
+    "titre": "Naton tavausaakkoset",
+    "texte": "alfa, bravo, charlie, delta… 26 sanaa, yksi ilta. nimen tavaaminen puhelimessa ei ole enää koskaan tuskaa",
+    "image": "images/objets/micro.png"
+   },
+   "fr": {
+    "titre": "L'alphabet de l'OTAN",
+    "texte": "alfa, bravo, charlie, delta… 26 mots, une soirée. épeler ton nom au téléphone ne sera plus jamais une galère",
+    "image": "images/objets/micro.png"
+   },
+   "hr": {
+    "titre": "NATO abeceda",
+    "texte": "alfa, bravo, charlie, delta… 26 riječi, jedna večer. sricanje imena preko telefona više nikad neće biti muka",
+    "image": "images/objets/micro.png"
+   },
+   "lt": {
+    "titre": "NATO abėcėlė",
+    "texte": "alfa, bravo, čarli, delta… 26 žodžiai, vienas vakaras. diktuoti savo vardą telefonu daugiau niekada nebus kančia",
+    "image": "images/objets/micro.png"
+   },
+   "lv": {
+    "titre": "NATO alfabēts",
+    "texte": "alfa, bravo, čārlijs, delta… 26 vārdi, viens vakars. pa burtam nosaukt savu vārdu pa telefonu vairs nekad nebūs mocības",
+    "image": "images/objets/micro.png"
+   },
+   "pl": {
+    "titre": "Alfabet NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 słów, jeden wieczór. literowanie imienia przez telefon już nigdy nie będzie męką",
+    "image": "images/objets/micro.png"
+   },
+   "sk": {
+    "titre": "Hláskovacia abeceda NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 slov, jeden večer. hláskovať meno do telefónu už nikdy nebude utrpenie",
+    "image": "images/objets/micro.png"
+   },
+   "sv": {
+    "titre": "Natoalfabetet",
+    "texte": "alfa, bravo, charlie, delta… 26 ord, en kväll. att bokstavera ditt namn i telefon blir aldrig jobbigt igen",
+    "image": "images/objets/micro.png"
    }
   },
   {
@@ -176,6 +320,66 @@
    "sr": {
     "titre": "Papirni avioni",
     "texte": "dobar avion se presavije za pet minuta. svetski rekord u bacanju je preko 88 metara",
+    "image": "images/avion-papier.jpg"
+   },
+   "bg": {
+    "titre": "Хартиени самолети",
+    "texte": "добро сгъване отнема пет минути. световният рекорд за хвърляне е над 88 метра",
+    "image": "images/avion-papier.jpg"
+   },
+   "cs": {
+    "titre": "Papírová letadla",
+    "texte": "dobré poskládání zabere pět minut. světový rekord v hodu je přes 88 metrů",
+    "image": "images/avion-papier.jpg"
+   },
+   "el": {
+    "titre": "Χάρτινα αεροπλανάκια",
+    "texte": "ένα καλό δίπλωμα θέλει πέντε λεπτά. το παγκόσμιο ρεκόρ ρίψης είναι πάνω από 88 μέτρα",
+    "image": "images/avion-papier.jpg"
+   },
+   "es-419": {
+    "titre": "Aviones de papel",
+    "texte": "un buen doblado toma cinco minutos. el récord mundial de lanzamiento pasa de 88 metros",
+    "image": "images/avion-papier.jpg"
+   },
+   "fi": {
+    "titre": "Paperilennokit",
+    "texte": "hyvä taittelu vie viisi minuuttia. heiton maailmanennätys on yli 88 metriä",
+    "image": "images/avion-papier.jpg"
+   },
+   "fr": {
+    "titre": "Les avions en papier",
+    "texte": "un bon pliage prend cinq minutes. le record du monde de lancer dépasse 88 mètres",
+    "image": "images/avion-papier.jpg"
+   },
+   "hr": {
+    "titre": "Papirnati avioni",
+    "texte": "dobro presavijanje traje pet minuta. svjetski rekord u bacanju je preko 88 metara",
+    "image": "images/avion-papier.jpg"
+   },
+   "lt": {
+    "titre": "Popieriniai lėktuvėliai",
+    "texte": "geras sulankstymas užtrunka penkias minutes. pasaulio rekordas – daugiau nei 88 metrai",
+    "image": "images/avion-papier.jpg"
+   },
+   "lv": {
+    "titre": "Papīra lidmašīnas",
+    "texte": "laba salocīšana prasa piecas minūtes. pasaules rekords metienā ir vairāk nekā 88 metri",
+    "image": "images/avion-papier.jpg"
+   },
+   "pl": {
+    "titre": "Papierowe samoloty",
+    "texte": "dobre złożenie zajmuje pięć minut. rekord świata w rzucie to ponad 88 metrów",
+    "image": "images/avion-papier.jpg"
+   },
+   "sk": {
+    "titre": "Papierové lietadlá",
+    "texte": "dobré poskladanie zaberie päť minút. svetový rekord v hode je cez 88 metrov",
+    "image": "images/avion-papier.jpg"
+   },
+   "sv": {
+    "titre": "Pappersflygplan",
+    "texte": "en bra vikning tar fem minuter. världsrekordet i kast är över 88 meter",
     "image": "images/avion-papier.jpg"
    }
   },
@@ -226,6 +430,66 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. bolja navika od beskrajnog skrolovanja",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. по-добър навик от безкрайното скролване",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. lepší zvyk než nekonečné scrollování",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. καλύτερη συνήθεια από το ατελείωτο scroll",
+    "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. un mejor hábito que scrollear sin fin",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. parempi tapa kuin loputon selaaminen",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes, une leçon écrite par un vrai prof, puis un quiz pour que ça reste. une meilleure habitude que scroller sans fin",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. bolja navika od beskonačnog skrolanja",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada testas, kad įsimintų. geresnis įprotis nei begalinis naršymas",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, pēc tam tests, lai paliek atmiņā. labāks ieradums nekā bezgalīga ritināšana",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało w głowie. lepszy nawyk niż bezmyślne scrollowanie",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. lepší zvyk než nekonečné scrollovanie",
+    "telephone": "cours"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "10 minuter, en lektion skriven av en riktig professor, sedan ett quiz så att det fastnar. en bättre vana än att doomscrolla",
+    "telephone": "cours"
    }
   },
   {
@@ -274,6 +538,66 @@
     "titre": "Rad s nožem",
     "texte": "nauči hvat kandžom: vrhovi prstiju uvučeni, zglobovi vode sečivo. jedno veče i sečeš brže i sigurnije",
     "image": "images/planche-oignon.jpg"
+   },
+   "bg": {
+    "titre": "Работа с нож",
+    "texte": "научи хвата „нокът“: върховете на пръстите прибрани, кокалчетата водят острието. една вечер и режеш по-бързо и по-безопасно",
+    "image": "images/planche-oignon.jpg"
+   },
+   "cs": {
+    "titre": "Práce s nožem",
+    "texte": "nauč se úchop „dráp“: konečky prstů schované, klouby vedou čepel. jeden večer a krájíš rychleji a bezpečněji",
+    "image": "images/planche-oignon.jpg"
+   },
+   "el": {
+    "titre": "Κόψιμο με μαχαίρι",
+    "texte": "μάθε τη λαβή «νύχι»: άκρες δαχτύλων μέσα, οι κόμποι οδηγούν τη λεπίδα. ένα βράδυ και κόβεις πιο γρήγορα και πιο με ασφάλεια",
+    "image": "images/planche-oignon.jpg"
+   },
+   "es-419": {
+    "titre": "Usar el cuchillo",
+    "texte": "aprende el agarre de garra: las yemas hacia dentro, los nudillos guían la hoja. una noche y cortas más rápido y más seguro",
+    "image": "images/planche-oignon.jpg"
+   },
+   "fi": {
+    "titre": "Veitsitaidot",
+    "texte": "opettele kynsiote: sormenpäät sisällä, rystyset ohjaavat terää. yksi ilta, niin pilkot nopeammin ja turvallisemmin",
+    "image": "images/planche-oignon.jpg"
+   },
+   "fr": {
+    "titre": "Couper au couteau",
+    "texte": "apprends la prise en griffe : bouts des doigts repliés, phalanges qui guident la lame. une soirée et tu coupes plus vite et plus sûrement",
+    "image": "images/planche-oignon.jpg"
+   },
+   "hr": {
+    "titre": "Rukovanje nožem",
+    "texte": "nauči hvat „kandža“: vrhovi prstiju uvučeni, zglobovi vode oštricu. jedna večer i režeš brže i sigurnije",
+    "image": "images/planche-oignon.jpg"
+   },
+   "lt": {
+    "titre": "Darbas peiliu",
+    "texte": "išmok „nagų“ suėmimą: pirštų galiukai sulenkti, krumpliai veda ašmenis. vienas vakaras ir pjaustai greičiau bei saugiau",
+    "image": "images/planche-oignon.jpg"
+   },
+   "lv": {
+    "titre": "Darbs ar nazi",
+    "texte": "iemācies “nagu” tvērienu: pirkstu gali ielocīti, kauliņi vada asmeni. viens vakars, un tu griez ātrāk un drošāk",
+    "image": "images/planche-oignon.jpg"
+   },
+   "pl": {
+    "titre": "Praca nożem",
+    "texte": "naucz się chwytu „pazur”: opuszki schowane, knykcie prowadzą ostrze. jeden wieczór i kroisz szybciej i bezpieczniej",
+    "image": "images/planche-oignon.jpg"
+   },
+   "sk": {
+    "titre": "Práca s nožom",
+    "texte": "nauč sa úchop „pazúr“: končeky prstov schované, kĺby vedú čepeľ. jeden večer a krájaš rýchlejšie a bezpečnejšie",
+    "image": "images/planche-oignon.jpg"
+   },
+   "sv": {
+    "titre": "Knivteknik",
+    "texte": "lär dig klogreppet: fingertopparna inåt, knogarna styr bladet. en kväll och du hackar snabbare och säkrare",
+    "image": "images/planche-oignon.jpg"
    }
   },
   {
@@ -321,6 +645,66 @@
    "sr": {
     "titre": "Čitanje nota",
     "texte": "linije violinskog ključa su mi, sol, si, re, fa. jedno veče i možeš da pročitaš jednostavnu melodiju",
+    "image": "images/objets/piano.png"
+   },
+   "bg": {
+    "titre": "Четене на ноти",
+    "texte": "петте линии на цигулковия ключ са ми, сол, си, ре, фа. една вечер и можеш да прочетеш проста мелодия",
+    "image": "images/objets/piano.png"
+   },
+   "cs": {
+    "titre": "Čtení not",
+    "texte": "linky houslového klíče jsou e, g, h, d, f. jeden večer a přečteš jednoduchou melodii",
+    "image": "images/objets/piano.png"
+   },
+   "el": {
+    "titre": "Ανάγνωση νοτών",
+    "texte": "οι πέντε γραμμές του κλειδιού του σολ είναι μι, σολ, σι, ρε, φα. ένα βράδυ και διαβάζεις μια απλή μελωδία",
+    "image": "images/objets/piano.png"
+   },
+   "es-419": {
+    "titre": "Leer partituras",
+    "texte": "las cinco líneas de la clave de sol son mi, sol, si, re, fa. una noche y puedes leer una melodía sencilla",
+    "image": "images/objets/piano.png"
+   },
+   "fi": {
+    "titre": "Nuottien lukeminen",
+    "texte": "g-avaimen viivastolla ovat e, g, h, d ja f. yksi ilta, niin luet yksinkertaisen melodian",
+    "image": "images/objets/piano.png"
+   },
+   "fr": {
+    "titre": "Lire les notes",
+    "texte": "les cinq lignes de la clé de sol sont mi, sol, si, ré, fa. une soirée et tu peux lire une mélodie simple",
+    "image": "images/objets/piano.png"
+   },
+   "hr": {
+    "titre": "Čitanje nota",
+    "texte": "crte violinskog ključa su e, g, h, d, f. jedna večer i možeš pročitati jednostavnu melodiju",
+    "image": "images/objets/piano.png"
+   },
+   "lt": {
+    "titre": "Natų skaitymas",
+    "texte": "penkios smuiko rakto linijos yra mi, sol, si, re, fa. vienas vakaras ir perskaitysi paprastą melodiją",
+    "image": "images/objets/piano.png"
+   },
+   "lv": {
+    "titre": "Nošu lasīšana",
+    "texte": "vijoles atslēgas piecas līnijas ir e, g, h, d, f. viens vakars, un tu izlasīsi vienkāršu melodiju",
+    "image": "images/objets/piano.png"
+   },
+   "pl": {
+    "titre": "Czytanie nut",
+    "texte": "linie klucza wiolinowego to e, g, h, d, f. jeden wieczór i przeczytasz prostą melodię",
+    "image": "images/objets/piano.png"
+   },
+   "sk": {
+    "titre": "Čítanie nôt",
+    "texte": "linky husľového kľúča sú e, g, h, d, f. jeden večer a prečítaš jednoduchú melódiu",
+    "image": "images/objets/piano.png"
+   },
+   "sv": {
+    "titre": "Läsa noter",
+    "texte": "g-klavens fem linjer är e, g, h, d, f. en kväll och du kan läsa en enkel melodi",
     "image": "images/objets/piano.png"
    }
   }

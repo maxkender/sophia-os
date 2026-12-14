@@ -1,0 +1,1062 @@
+{
+ "id": "rc-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+  "vues": 450900,
+  "publie_le": "2025-10-22",
+  "accroche": "Diyet yaparken doğrular ve kilo vermemizi etkileyen yanlışlar"
+ },
+ "titre": {
+  "es": "lo que haces bien y lo que frena tu pérdida de peso",
+  "en": "what you get right and what slows down your weight loss",
+  "hu": "amit jól csinálsz, és ami lassítja a fogyásod",
+  "sr": "šta radiš dobro, a šta usporava mršavljenje",
+  "it": "cosa fai bene e cosa rallenta il dimagrimento",
+  "ro": "ce faci bine și ce îți încetinește slăbitul",
+  "pt-BR": "o que você faz certo e o que atrasa seu emagrecimento"
+ },
+ "legendes": {
+  "es": "guárdalo para tu próxima compra 🛒\n\n#dieta #comidasaludable #bajardepeso #recetassanas #consejos",
+  "en": "save it for your next grocery run 🛒\n\n#healthyeating #weightloss #healthyswaps #mealideas #nutritiontips",
+  "hu": "mentsd el a következő bevásárláshoz 🛒\n\n#dieta #egeszseges #fogyas #etelotletek #tippek",
+  "sr": "sačuvaj za sledeću kupovinu 🛒\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #saveti",
+  "it": "salvalo per la prossima spesa 🛒\n\n#dieta #mangiaresano #dimagrire #ideepasti #consigli",
+  "ro": "salvează-l pentru următoarea cumpărătură 🛒\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #sfaturi",
+  "pt-BR": "salva pra sua próxima compra 🛒\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #dicas"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024"
+ },
+ "notes": "Remake de son post à 450,9 k vues (@diyetteyz, 22/10/2025, 7 slides de deux photos : la couverture, puis un repas par slide avec ❌, ✅ et 💬), SANS IA : ses photos au pixel près, ses lignes en étiquettes blanches de TikTok qui couvrent chacune la sienne, ses emoji gardés (police couleur du système en secours, `RC Emoji`). Marques : le papier imprimé du snack flouté en doux (slide 2) ; les rayons de granola Kellogg's (slide 3) et les barres de chocolat de marque (slide 6), qu'un flou ne cache pas sans se voir, remplacés par une photo de la banque (un bol de granola, une gaufre au chocolat). Slide Calyra AJOUTÉE à la fin (œufs et viande de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7563972067637366024/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 1
+  },
+  "images/source/7563972067637366024/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 2
+  },
+  "images/source/7563972067637366024/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 3
+  },
+  "images/source/7563972067637366024/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 4
+  },
+  "images/source/7563972067637366024/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 5
+  },
+  "images/source/7563972067637366024/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 6
+  },
+  "images/source/7563972067637366024/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7563972067637366024",
+   "slide": 7
+  },
+  "images/banque/huevos-carne-dos.jpg": {
+   "source": "banque",
+   "banque": "0661163e-c86f-458c-a8c6-df6bdaff2023"
+  },
+  "images/banque/granola-bol.jpg": {
+   "source": "banque",
+   "banque": "1016e71a-e620-4378-a418-2b41039a9069"
+  },
+  "images/banque/gofre-chocolate.jpg": {
+   "source": "banque",
+   "banque": "3f2637e3-a664-4b3e-b8b9-5c0caa1ccfc7"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7563972067637366024/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      206,
+      806,
+      665,
+      78
+     ],
+     "taille": 40
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      294,
+      886,
+      486,
+      67
+     ],
+     "taille": 40
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      290,
+      969,
+      499,
+      75
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "Lo que haces bien",
+    "t2": "y lo que frena",
+    "t3": "tu pérdida de peso"
+   },
+   "en": {
+    "t1": "What you get right",
+    "t2": "and what slows down",
+    "t3": "your weight loss"
+   },
+   "hu": {
+    "t1": "Amit jól csinálsz,",
+    "t2": "és ami lassítja",
+    "t3": "a fogyásod"
+   },
+   "sr": {
+    "t1": "Šta radiš dobro",
+    "t2": "a šta usporava",
+    "t3": "tvoje mršavljenje"
+   },
+   "it": {
+    "t1": "Cosa fai bene",
+    "t2": "e cosa rallenta",
+    "t3": "il tuo dimagrimento"
+   },
+   "ro": {
+    "t1": "Ce faci bine",
+    "t2": "și ce îți încetinește",
+    "t3": "slăbitul"
+   },
+   "pt-BR": {
+    "t1": "O que você faz certo",
+    "t2": "e o que atrasa",
+    "t3": "seu emagrecimento"
+   }
+  },
+  {
+   "image": "images/source/7563972067637366024/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      620,
+      130
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      900,
+      40,
+      180,
+      300
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      880,
+      520,
+      200,
+      420
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      408,
+      724,
+      262,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      305,
+      864,
+      478,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      273,
+      931,
+      533,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      457,
+      1001,
+      165,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      191,
+      1064,
+      631,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t6",
+     "type": "etiquette",
+     "box": [
+      270,
+      1135,
+      619,
+      63
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "🌱 Desayuno",
+    "t2": "❌ Tostado + jugo",
+    "t3": "✅ Avena + yogur +",
+    "t4": "fruta fresca",
+    "t5": "💬 “Empieza el día con fibra",
+    "t6": "y proteína, no con azúcar 🌞”"
+   },
+   "en": {
+    "t1": "🌱 Breakfast",
+    "t2": "❌ Toastie + juice",
+    "t3": "✅ Oats + yogurt +",
+    "t4": "fresh fruit",
+    "t5": "💬 “Start the day with fiber",
+    "t6": "and protein, not liquid sugar 🌞”"
+   },
+   "hu": {
+    "t1": "🌱 Reggeli",
+    "t2": "❌ Melegszendvics + gyümölcslé",
+    "t3": "✅ Zab + joghurt +",
+    "t4": "friss gyümölcs",
+    "t5": "💬 „Rosttal és fehérjével indítsd",
+    "t6": "a napot, ne cukros itallal 🌞”"
+   },
+   "sr": {
+    "t1": "🌱 Doručak",
+    "t2": "❌ Tost + sok",
+    "t3": "✅ Ovas + jogurt +",
+    "t4": "sveže voće",
+    "t5": "💬 „Počni dan vlaknima",
+    "t6": "i proteinima, ne šećerom 🌞”"
+   },
+   "it": {
+    "t1": "🌱 Colazione",
+    "t2": "❌ Toast + succo",
+    "t3": "✅ Avena + yogurt +",
+    "t4": "frutta fresca",
+    "t5": "💬 “Inizia la giornata con fibre",
+    "t6": "e proteine, non con lo zucchero 🌞”"
+   },
+   "ro": {
+    "t1": "🌱 Mic dejun",
+    "t2": "❌ Toast + suc",
+    "t3": "✅ Ovăz + iaurt +",
+    "t4": "fructe proaspete",
+    "t5": "💬 „Începe ziua cu fibre",
+    "t6": "și proteine, nu cu zahăr 🌞”"
+   },
+   "pt-BR": {
+    "t1": "🌱 Café da manhã",
+    "t2": "❌ Misto quente + suco",
+    "t3": "✅ Aveia + iogurte +",
+    "t4": "fruta fresca",
+    "t5": "💬 “Comece o dia com fibra",
+    "t6": "e proteína, não com açúcar 🌞”"
+   }
+  },
+  {
+   "image": "images/source/7563972067637366024/3.jpg",
+   "zones": [
+    {
+     "id": "p",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      960
+     ],
+     "src": "images/banque/granola-bol.jpg"
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      395,
+      752,
+      293,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      300,
+      894,
+      480,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      153,
+      967,
+      773,
+      67
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      400,
+      1035,
+      283,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      106,
+      1104,
+      885,
+      68
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "🥪 Merienda",
+    "t2": "❌ Granola de paquete",
+    "t3": "✅ Barrita casera de avena o dátil +",
+    "t4": "crema de cacahuate",
+    "t5": "💬 “Lee los ingredientes, no la etiqueta 👀”"
+   },
+   "en": {
+    "t1": "🥪 Snack",
+    "t2": "❌ Store-bought granola",
+    "t3": "✅ Homemade oat bar or a date +",
+    "t4": "peanut butter",
+    "t5": "💬 “Read the ingredients, not the label 👀”"
+   },
+   "hu": {
+    "t1": "🥪 Nasi",
+    "t2": "❌ Bolti granola",
+    "t3": "✅ Házi zabszelet vagy datolya +",
+    "t4": "mogyoróvaj",
+    "t5": "💬 „Az összetevőket nézd, ne a címkét 👀”"
+   },
+   "sr": {
+    "t1": "🥪 Užina",
+    "t2": "❌ Kupovna granola",
+    "t3": "✅ Domaća ovsena pločica ili urma +",
+    "t4": "puter od kikirikija",
+    "t5": "💬 „Čitaj sastojke, ne etiketu 👀”"
+   },
+   "it": {
+    "t1": "🥪 Spuntino",
+    "t2": "❌ Granola confezionata",
+    "t3": "✅ Barretta d'avena fatta in casa o dattero +",
+    "t4": "burro d'arachidi",
+    "t5": "💬 “Leggi gli ingredienti, non l'etichetta 👀”"
+   },
+   "ro": {
+    "t1": "🥪 Gustare",
+    "t2": "❌ Granola din comerț",
+    "t3": "✅ Baton de ovăz de casă sau curmală +",
+    "t4": "unt de arahide",
+    "t5": "💬 „Citește ingredientele, nu eticheta 👀”"
+   },
+   "pt-BR": {
+    "t1": "🥪 Lanche",
+    "t2": "❌ Granola de pacote",
+    "t3": "✅ Barrinha caseira de aveia ou tâmara +",
+    "t4": "pasta de amendoim",
+    "t5": "💬 “Leia os ingredientes, não o rótulo 👀”"
+   }
+  },
+  {
+   "image": "images/source/7563972067637366024/4.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      363,
+      760,
+      356,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      321,
+      895,
+      437,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      168,
+      965,
+      739,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      466,
+      1035,
+      146,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      142,
+      1100,
+      807,
+      66
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "🍝 Almuerzo",
+    "t2": "❌ Pasta con crema",
+    "t3": "✅ Pasta integral + pollo +",
+    "t4": "verduras",
+    "t5": "💬 “Igual de saciante, la mitad de calorías 🔥”"
+   },
+   "en": {
+    "t1": "🍝 Lunch",
+    "t2": "❌ Creamy pasta",
+    "t3": "✅ Whole-wheat pasta + chicken +",
+    "t4": "veggies",
+    "t5": "💬 “Just as filling, half the calories 🔥”"
+   },
+   "hu": {
+    "t1": "🍝 Ebéd",
+    "t2": "❌ Tejszínes tészta",
+    "t3": "✅ Teljes kiőrlésű tészta + csirke +",
+    "t4": "zöldség",
+    "t5": "💬 „Ugyanúgy laktat, fele annyi kalória 🔥”"
+   },
+   "sr": {
+    "t1": "🍝 Ručak",
+    "t2": "❌ Pasta u pavlaci",
+    "t3": "✅ Integralna pasta + piletina +",
+    "t4": "povrće",
+    "t5": "💬 „Isto zasitno, upola manje kalorija 🔥”"
+   },
+   "it": {
+    "t1": "🍝 Pranzo",
+    "t2": "❌ Pasta alla panna",
+    "t3": "✅ Pasta integrale + pollo +",
+    "t4": "verdure",
+    "t5": "💬 “Sazia uguale, metà calorie 🔥”"
+   },
+   "ro": {
+    "t1": "🍝 Prânz",
+    "t2": "❌ Paste cu smântână",
+    "t3": "✅ Paste integrale + pui +",
+    "t4": "legume",
+    "t5": "💬 „La fel de sățios, jumătate din calorii 🔥”"
+   },
+   "pt-BR": {
+    "t1": "🍝 Almoço",
+    "t2": "❌ Macarrão com creme",
+    "t3": "✅ Macarrão integral + frango +",
+    "t4": "legumes",
+    "t5": "💬 “Sacia igual, metade das calorias 🔥”"
+   }
+  },
+  {
+   "image": "images/source/7563972067637366024/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      341,
+      785,
+      406,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      346,
+      928,
+      388,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      261,
+      1004,
+      559,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      45,
+      1074,
+      1004,
+      67
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "🥗 Cena",
+    "t2": "❌ Solo ensalada",
+    "t3": "✅ Proteína a la plancha + verduras",
+    "t4": "💬 “No comer poco, comer equilibrado 🍽️”"
+   },
+   "en": {
+    "t1": "🥗 Dinner",
+    "t2": "❌ Just salad",
+    "t3": "✅ Grilled protein + veggies",
+    "t4": "💬 “Not eating less, eating balanced 🍽️”"
+   },
+   "hu": {
+    "t1": "🥗 Vacsora",
+    "t2": "❌ Csak saláta",
+    "t3": "✅ Grillezett fehérje + zöldség",
+    "t4": "💬 „Nem keveset, hanem kiegyensúlyozottan 🍽️”"
+   },
+   "sr": {
+    "t1": "🥗 Večera",
+    "t2": "❌ Samo salata",
+    "t3": "✅ Protein sa roštilja + povrće",
+    "t4": "💬 „Ne jesti malo, nego izbalansirano 🍽️”"
+   },
+   "it": {
+    "t1": "🥗 Cena",
+    "t2": "❌ Solo insalata",
+    "t3": "✅ Proteine alla griglia + verdure",
+    "t4": "💬 “Non mangiare poco, mangiare equilibrato 🍽️”"
+   },
+   "ro": {
+    "t1": "🥗 Cină",
+    "t2": "❌ Doar salată",
+    "t3": "✅ Proteină la grătar + legume",
+    "t4": "💬 „Nu mânca puțin, mănâncă echilibrat 🍽️”"
+   },
+   "pt-BR": {
+    "t1": "🥗 Jantar",
+    "t2": "❌ Só salada",
+    "t3": "✅ Proteína grelhada + legumes",
+    "t4": "💬 “Não é comer pouco, é comer equilibrado 🍽️”"
+   }
+  },
+  {
+   "image": "images/source/7563972067637366024/6.jpg",
+   "zones": [
+    {
+     "id": "p",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      960
+     ],
+     "src": "images/banque/gofre-chocolate.jpg"
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      334,
+      776,
+      352,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      346,
+      924,
+      385,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      230,
+      1000,
+      619,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      50,
+      1075,
+      988,
+      66
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "🍫 Antojo de dulce",
+    "t2": "❌ Chocolate con leche",
+    "t3": "✅ Chocolate amargo + 1 dátil",
+    "t4": "💬 “Calma el antojo con cabeza 🍫➡️🍓”"
+   },
+   "en": {
+    "t1": "🍫 Sweet craving",
+    "t2": "❌ Milk chocolate",
+    "t3": "✅ Dark chocolate + 1 date",
+    "t4": "💬 “Handle the craving smartly 🍫➡️🍓”"
+   },
+   "hu": {
+    "t1": "🍫 Édességroham",
+    "t2": "❌ Tejcsokoládé",
+    "t3": "✅ Étcsokoládé + 1 datolya",
+    "t4": "💬 „Okosan csillapítsd a vágyat 🍫➡️🍓”"
+   },
+   "sr": {
+    "t1": "🍫 Želja za slatkim",
+    "t2": "❌ Mlečna čokolada",
+    "t3": "✅ Crna čokolada + 1 urma",
+    "t4": "💬 „Pametno reši želju za slatkim 🍫➡️🍓”"
+   },
+   "it": {
+    "t1": "🍫 Voglia di dolce",
+    "t2": "❌ Cioccolato al latte",
+    "t3": "✅ Cioccolato fondente + 1 dattero",
+    "t4": "💬 “Gestisci la voglia con furbizia 🍫➡️🍓”"
+   },
+   "ro": {
+    "t1": "🍫 Poftă de dulce",
+    "t2": "❌ Ciocolată cu lapte",
+    "t3": "✅ Ciocolată neagră + 1 curmală",
+    "t4": "💬 „Rezolvă pofta cu cap 🍫➡️🍓”"
+   },
+   "pt-BR": {
+    "t1": "🍫 Vontade de doce",
+    "t2": "❌ Chocolate ao leite",
+    "t3": "✅ Chocolate amargo + 1 tâmara",
+    "t4": "💬 “Resolve a vontade com esperteza 🍫➡️🍓”"
+   }
+  },
+  {
+   "image": "images/source/7563972067637366024/7.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      363,
+      764,
+      360,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      226,
+      896,
+      625,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      130,
+      964,
+      816,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      471,
+      1031,
+      140,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      86,
+      1096,
+      921,
+      62
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "☕ Bebidas",
+    "t2": "❌ Café con crema, latte saborizado",
+    "t3": "✅ Café filtrado solo o frío sin",
+    "t4": "azúcar",
+    "t5": "💬 “Haz tu café fit, deja el azúcar ☕🚫”"
+   },
+   "en": {
+    "t1": "☕ Drinks",
+    "t2": "❌ Creamy coffee, flavored latte",
+    "t3": "✅ Plain filter coffee or unsweetened",
+    "t4": "iced coffee",
+    "t5": "💬 “Make your coffee fit, skip the sugar ☕🚫”"
+   },
+   "hu": {
+    "t1": "☕ Italok",
+    "t2": "❌ Tejszínes kávé, ízesített latte",
+    "t3": "✅ Sima filteres kávé vagy cukormentes",
+    "t4": "jeges kávé",
+    "t5": "💬 „Tedd fitté a kávéd, hagyd el a cukrot ☕🚫”"
+   },
+   "sr": {
+    "t1": "☕ Pića",
+    "t2": "❌ Kafa sa šlagom, latte sa aromom",
+    "t3": "✅ Obična filter kafa ili ledena kafa",
+    "t4": "bez šećera",
+    "t5": "💬 „Neka ti kafa bude fit, bez šećera ☕🚫”"
+   },
+   "it": {
+    "t1": "☕ Bevande",
+    "t2": "❌ Caffè con panna, latte aromatizzato",
+    "t3": "✅ Caffè filtro semplice o freddo",
+    "t4": "senza zucchero",
+    "t5": "💬 “Rendi fit il tuo caffè, niente zucchero ☕🚫”"
+   },
+   "ro": {
+    "t1": "☕ Băuturi",
+    "t2": "❌ Cafea cu frișcă, latte cu arome",
+    "t3": "✅ Cafea la filtru simplă sau rece",
+    "t4": "fără zahăr",
+    "t5": "💬 „Fă-ți cafeaua fit, renunță la zahăr ☕🚫”"
+   },
+   "pt-BR": {
+    "t1": "☕ Bebidas",
+    "t2": "❌ Café cremoso, latte aromatizado",
+    "t3": "✅ Café coado puro ou gelado",
+    "t4": "sem açúcar",
+    "t5": "💬 “Deixa seu café fit, corta o açúcar ☕🚫”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/huevos-carne-dos.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

@@ -14,7 +14,8 @@
   "pt-BR": "Como fazer qualquer pessoa gostar de você",
   "es-419": "Cómo caerle bien a cualquiera",
   "pl": "Jak sprawić, żeby każdy cię polubił",
-  "cs": "Jak zařídit, aby tě měl každý rád"
+  "cs": "Jak zařídit, aby tě měl každý rád",
+  "tr": "Herkesin Seni Sevmesini Nasıl Sağlarsın"
  },
  "legendes": {
   "en": "People love who they help.\n\n#psychology #charisma #socialskills #persuasion #humanbehavior",
@@ -24,7 +25,8 @@
   "pt-BR": "As pessoas amam quem elas ajudam.\n\n#psicologia #carisma #habilidadessociais #comportamentohumano #comunicacao",
   "es-419": "La gente quiere a quien ayuda.\n\n#psicologia #carisma #habilidadessociales #comportamientohumano #comunicacion",
   "pl": "Lubimy tych, którym pomagamy.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozwojosobisty",
-  "cs": "Lidé mají rádi ty, kterým pomáhají.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj"
+  "cs": "Lidé mají rádi ty, kterým pomáhají.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj",
+  "tr": "İnsanlar yardım ettikleri kişiyi sever.\n\n#psikoloji #karizma #sosyalbecerilar #ikna #insandavranisi"
  },
  "musique": {
   "titre": "mafios_4 - super slowed - 77yolan",
@@ -84,6 +86,9 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby tě {měl každý rád}"
+   },
+   "tr": {
+    "titre": "Herkesin {Seni Sevmesini} Nasıl Sağlarsın"
    }
   },
   {
@@ -159,6 +164,15 @@
      "Skoro všechno, co tě naučili o tom, jak si získat lidi, je [obráceně.]",
      "Funguje to tak, že uděláš přesně to, co [působí špatně,] a [zkoumá se to od 60. let.]",
      "[Zkus to na člověka, o kterém sis myslel, že ho nikdy nezískáš.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "İnsanlara kendini sevdirmek hakkında öğrendiğin hemen her şey [tersine.]",
+     "Bu yöntem, [yanlış hissettiren] şeyi yapmaya dayanıyor ve [60'lardan beri araştırılıyor.]",
+     "[Asla kazanamayacağını düşündüğün o tek kişide dene.]"
     ]
    }
   },
@@ -251,6 +265,17 @@
     "apres": [
      "{Dělat lidem laskavosti nezpůsobí, že tě budou mít rádi.}",
      "To, co opravdu funguje, bude {znít špatně.}"
+    ]
+   },
+   "tr": {
+    "titre": "{NEZAKET} NEDEN İŞE YARAMIYOR",
+    "avant": [
+     "Birinin seni sevmesini istediğinde sürekli {onun için bir şeyler yapıyorsun.}",
+     "{Pek bir şey değiştirmiyor.} Bazen {ters bile tepiyor,} çünkü artık sana {borçlu} hissediyor ve bu rahatsız edici."
+    ],
+    "apres": [
+     "{İnsanlara iyilik yapmak seni sevmelerini sağlamaz.}",
+     "Gerçekten işe yarayan şey {yanlış gelecek.}"
     ]
    }
   },
@@ -369,7 +394,21 @@
      "Požádej ale o {špatnou věc} a vymstí se to."
     ]
    },
-   "hauteur": 420
+   "hauteur": 420,
+   "tr": {
+    "titre": "ONDAN {BİR İYİLİK} İSTE",
+    "avant": [
+     "İş yerinde adeta {hiç yokmuşsun} gibi davranan biri var.",
+     "Ona dalkavukluk yapma.",
+     "Yanına git ve sor: “sen {Excel bilirsin} değil mi, şuna bir bakar mısın hemen?”",
+     "{İki dakika} sana yardım eder."
+    ],
+    "apres": [
+     "Ertesi gün {ilk selam veren} onun olduğunu izle.",
+     "{Birinin sana yardım etmesi, onlara yardım etmenden daha çok işe yarar.}",
+     "Ama {yanlış şey} istersen sert şekilde ters teper."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -469,6 +508,18 @@
      "„Tohle ti jde, zkontroluješ mi rychle popisek?“",
      "{Nežádáš o pomoc. Dáváš mu šanci cítit se užitečný.}"
     ]
+   },
+   "tr": {
+    "titre": "AMA {KÜÇÜK} TUT",
+    "avant": [
+     "Birinden taşınmana yardım etmesini iste, sadece bir {yüke} dönüşürsün.",
+     "İstek {küçük} olmalı ve onun {iyi olduğu} bir konuda olmalı ki evet demek onu {akıllı hissettirsin.}"
+    ],
+    "apres": [
+     "“Kahveden anlıyorsun, hangi çekirdeği almalıyım?”",
+     "“Bu işlerde iyisin, şu altyazıya hızlıca bakar mısın?”",
+     "{Yardım istemiyorsun. Ona kendini işe yarar hissetme şansı veriyorsun.}"
+    ]
    }
   },
   {
@@ -559,6 +610,17 @@
     "apres": [
      "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
      "{Teď ta prosba působí jako zájem, ne jako laskavost.}"
+    ]
+   },
+   "tr": {
+    "titre": "ONUN DÜNYASINA {MERAK SAL}",
+    "avant": [
+     "En iyi küçük istekler, sevdikleri şey hakkında biraz bilgi sahibi olmaktan gelir.",
+     "İşi. Hobisi. Takıntılı olduğu tuhaf şey. Tek bir iyi soru ve gözleri parlar."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} bir ders okuyorum. Meraklı insanlar akılda kalır.",
+     "{Şimdi bu istek bir iyilik gibi değil, ilgi gibi hissettirir.}"
     ]
    }
   },
@@ -651,6 +713,17 @@
     "apres": [
      "{Lidé nemilují ty, kdo jim pomohli. Milují ty, kterým pomohli.}",
      "Vzpomeň si na člověka, který tě pořád prosí o {drobnosti.} Všimni si, jak moc ho {máš rád.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "Bir dahaki sefere birini yanına çekmek istediğinde, {iyi olduğu küçük bir şey} iste, sonra sadece {teşekkür et} ve bırak.",
+     "Sevmediğin birine yardım etmek beynine {anlamsız} gelir, o da bunu düzeltmek için {onu sevmen gerektiğine} karar verir."
+    ],
+    "apres": [
+     "{İnsanlar kendilerine yardım edeni sevmez. Yardım ettiklerini sever.}",
+     "Şimdi sana hep {küçük şeyler} soran kişiyi düşün. Onu ne kadar {sevdiğini} fark ediyor musun?"
     ]
    }
   }

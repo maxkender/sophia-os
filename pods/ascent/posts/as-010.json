@@ -1,0 +1,911 @@
+{
+ "id": "as-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+  "vues": 51900,
+  "publie_le": "2025-12-19",
+  "accroche": "words for the feelings you can’t explain"
+ },
+ "titre": {
+  "en": "words for the feelings you can’t explain",
+  "hu": "szavak azokra az érzésekre, amiket nem tudsz megmagyarázni",
+  "sr": "reči za osećanja koja ne umeš da objasniš",
+  "it": "parole per le emozioni che non sai spiegare",
+  "pt-BR": "palavras para os sentimentos que você não consegue explicar",
+  "el": "λέξεις για τα συναισθήματα που δεν μπορείς να εξηγήσεις",
+  "ro": "cuvinte pentru sentimentele pe care nu le poți explica"
+ },
+ "legendes": {
+  "en": "ever feel something super specific and weird and think “there has to be a word for this”??? #words #vocabulary #darkacademia #feelings",
+  "hu": "éreztél már valami nagyon konkrét és furcsa dolgot, és arra gondoltál: „erre biztos van egy szó”??? #szavak #szókincs #darkacademia #érzések",
+  "sr": "jesi li ikad osetio nešto baš specifično i čudno i pomislio „za ovo sigurno postoji reč”??? #reči #vokabular #darkacademia #osećanja",
+  "it": "hai mai provato qualcosa di super specifico e strano e pensato “ci deve essere una parola per questo”??? #parole #vocabolario #darkacademia #emozioni",
+  "pt-BR": "já sentiu algo super específico e estranho e pensou “tem que existir uma palavra pra isso”??? #palavras #vocabulário #darkacademia #sentimentos",
+  "el": "έχεις νιώσει ποτέ κάτι πολύ συγκεκριμένο και παράξενο και σκέφτηκες «πρέπει να υπάρχει λέξη γι’ αυτό»??? #λέξεις #λεξιλόγιο #darkacademia #συναισθήματα",
+  "ro": "ai simțit vreodată ceva super specific și ciudat și te-ai gândit „trebuie să existe un cuvânt pentru asta”??? #cuvinte #vocabular #darkacademia #sentimente"
+ },
+ "musique": {
+  "titre": "I Wanted to Leave",
+  "url": "https://www.tiktok.com/music/i-wanted-to-leave-6880514493038725121"
+ },
+ "notes": "Remake de « words for the feelings you can’t explain » (51,9 k vues, son post le plus vu après as-001), 10 slides photo de tailles différentes : son mot en haut, sa définition plus bas, en Cormorant Garamond Medium blanc à contour noir (bloc + bloc2, contour), en grec EB Garamond. Chaque slide retouchée par npm run fond (zones par ligne, dilate 6 pour emporter son contour noir). Ses mots (sonder, hiraeth, anemoia…) gardés tels quels dans toutes les langues, leurs définitions traduites. La slide d’appli s’ajoute en 6e, sur une photo de son post « 5 words to make you seem more intelligent » (slide 4, son texte retiré), au même format mot + définition, SANS LOGO : Sophia « philomath », Artura « Stendhal syndrome ». Sa légende n’est relevée qu’en partie (coupée par la veille) : sa première phrase seulement.",
+ "images": {
+  "images/source/7585439225789631775/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 1
+  },
+  "images/source/7585439225789631775/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 2
+  },
+  "images/source/7585439225789631775/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 3
+  },
+  "images/source/7585439225789631775/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 4
+  },
+  "images/source/7585439225789631775/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 5
+  },
+  "images/source/7585439225789631775/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 6
+  },
+  "images/source/7585439225789631775/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 7
+  },
+  "images/source/7585439225789631775/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 8
+  },
+  "images/source/7585439225789631775/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 9
+  },
+  "images/source/7585439225789631775/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7585439225789631775",
+   "slide": 10
+  },
+  "images/source/7594327438096616734/4.jpg": {
+   "source": "sa slide (photo de son post « 5 words to make you seem more intelligent », 17 k vues ; tout son texte retiré)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7585439225789631775/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      300,
+      288,
+      480,
+      72
+     ],
+     [
+      340,
+      352,
+      400,
+      66
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 304,
+    "largeur": 920,
+    "taille": 50,
+    "tailleTitre": 50,
+    "pas": 1.24,
+    "pasTitre": 1.24,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "words for the feelings\nyou can’t explain",
+   "hu": "szavak azokra az érzésekre,\namiket nem tudsz megmagyarázni",
+   "sr": "reči za osećanja\nkoja ne umeš da objasniš",
+   "it": "parole per le emozioni\nche non sai spiegare",
+   "pt-BR": "palavras para os sentimentos\nque você não consegue explicar",
+   "el": "λέξεις για τα συναισθήματα\nπου δεν μπορείς να εξηγήσεις",
+   "ro": "cuvinte pentru sentimentele\npe care nu le poți explica",
+   "fond": "images/fond/7585439225789631775/1.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/2.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      400,
+      145,
+      290,
+      95
+     ],
+     [
+      90,
+      398,
+      900,
+      62
+     ],
+     [
+      90,
+      462,
+      900,
+      62
+     ]
+    ],
+    "dilate": 5,
+    "contour": true,
+    "noir": 130,
+    "local": true,
+    "seuil": 80
+   },
+   "bloc": {
+    "x": 80,
+    "y": 154,
+    "largeur": 920,
+    "taille": 90,
+    "tailleTitre": 90,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 405,
+    "largeur": 920,
+    "taille": 53.4,
+    "tailleTitre": 53.4,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "sonder\n===\nthe sudden realization that each passerby\nhas a life as rich and complex as your own",
+   "hu": "sonder\n===\na hirtelen felismerés, hogy minden\njárókelőnek ugyanolyan gazdag és\nösszetett élete van, mint neked",
+   "sr": "sonder\n===\niznenadna spoznaja da svaki prolaznik\nima život bogat i složen kao tvoj",
+   "it": "sonder\n===\nl’improvvisa consapevolezza che\nogni passante ha una vita ricca\ne complessa quanto la tua",
+   "pt-BR": "sonder\n===\na percepção repentina de que cada\npessoa que passa tem uma vida tão\nrica e complexa quanto a sua",
+   "el": "sonder\n===\nη ξαφνική συνειδητοποίηση ότι κάθε\nπεραστικός έχει μια ζωή τόσο πλούσια\nκαι σύνθετη όσο η δική σου",
+   "ro": "sonder\n===\nconștientizarea bruscă a faptului\ncă fiecare trecător are o viață la\nfel de bogată și complexă ca a ta",
+   "fond": "images/fond/7585439225789631775/2.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/3.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      400,
+      122,
+      290,
+      95
+     ],
+     [
+      150,
+      495,
+      800,
+      70
+     ],
+     [
+      160,
+      560,
+      780,
+      70
+     ]
+    ],
+    "dilate": 5,
+    "contour": true,
+    "noir": 130
+   },
+   "bloc": {
+    "x": 80,
+    "y": 136,
+    "largeur": 920,
+    "taille": 84.4,
+    "tailleTitre": 84.4,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 505,
+    "largeur": 920,
+    "taille": 55.6,
+    "tailleTitre": 55.6,
+    "pas": 1.17,
+    "pasTitre": 1.17,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "hiraeth\n===\na deep longing for a home that no\nlonger exists, or maybe never did",
+   "hu": "hiraeth\n===\nmély vágyakozás egy otthon\nután, amely már nem létezik,\nvagy talán sosem létezett",
+   "sr": "hiraeth\n===\nduboka čežnja za domom koji\nviše ne postoji, ili možda\nnikad nije ni postojao",
+   "it": "hiraeth\n===\nuna profonda nostalgia di una\ncasa che non esiste più, o\nforse non è mai esistita",
+   "pt-BR": "hiraeth\n===\numa saudade profunda de um lar\nque não existe mais, ou que talvez\nnunca tenha existido",
+   "el": "hiraeth\n===\nμια βαθιά λαχτάρα για ένα\nσπίτι που δεν υπάρχει πια,\nή ίσως δεν υπήρξε ποτέ",
+   "ro": "hiraeth\n===\nun dor adânc de un cămin care\nnu mai există, sau poate nu\na existat niciodată",
+   "fond": "images/fond/7585439225789631775/3.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/4.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      262,
+      360,
+      80
+     ],
+     [
+      180,
+      858,
+      720,
+      78
+     ],
+     [
+      270,
+      928,
+      540,
+      78
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 248,
+    "largeur": 920,
+    "taille": 95,
+    "tailleTitre": 95,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 868,
+    "largeur": 920,
+    "taille": 58.8,
+    "tailleTitre": 58.8,
+    "pas": 1.19,
+    "pasTitre": 1.19,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "anemoia\n===\nnostalgia for a time you never\nactually lived through",
+   "hu": "anemoia\n===\nnosztalgia egy olyan kor iránt,\namelyet sosem éltél át",
+   "sr": "anemoia\n===\nnostalgija za vremenom koje\nnikada nisi proživeo",
+   "it": "anemoia\n===\nnostalgia di un tempo che non\nhai mai vissuto davvero",
+   "pt-BR": "anemoia\n===\nnostalgia de uma época que\nvocê nunca viveu de verdade",
+   "el": "anemoia\n===\nνοσταλγία για μια εποχή\nπου δεν έζησες ποτέ",
+   "ro": "anemoia\n===\nnostalgie după o vreme pe care\nn-ai trăit-o niciodată",
+   "fond": "images/fond/7585439225789631775/4.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/5.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      340,
+      198,
+      400,
+      95
+     ],
+     [
+      190,
+      1150,
+      700,
+      72
+     ],
+     [
+      200,
+      1218,
+      670,
+      72
+     ]
+    ],
+    "dilate": 5,
+    "contour": true,
+    "noir": 130
+   },
+   "bloc": {
+    "x": 80,
+    "y": 208,
+    "largeur": 920,
+    "taille": 95,
+    "tailleTitre": 95,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 1161,
+    "largeur": 920,
+    "taille": 56,
+    "tailleTitre": 56,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "limerence\n===\nthat intense, obsessive, almost\ndelirious kind of infatuation",
+   "hu": "limerence\n===\naz a heves, megszállott,\nmár-már lázas rajongás",
+   "sr": "limerence\n===\nta silna, opsesivna, gotovo\nbunilna zaljubljenost",
+   "it": "limerence\n===\nquell’infatuazione intensa,\nossessiva, quasi delirante",
+   "pt-BR": "limerence\n===\naquela paixão intensa, obsessiva,\nquase delirante",
+   "el": "limerence\n===\nεκείνος ο έντονος, εμμονικός,\nσχεδόν παραληρηματικός έρωτας",
+   "ro": "limerence\n===\nacea îndrăgostire intensă,\nobsesivă, aproape delirantă",
+   "fond": "images/fond/7585439225789631775/5.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/4.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      360,
+      585,
+      360,
+      100
+     ],
+     [
+      360,
+      690,
+      360,
+      95
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 581,
+    "largeur": 920,
+    "taille": 80,
+    "tailleTitre": 80,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 700,
+    "largeur": 920,
+    "taille": 46,
+    "tailleTitre": 46,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "app": true,
+   "artura": {
+    "en": "Stendhal syndrome\n===\nbeing overwhelmed by the beauty of a work of art\ni use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+    "hu": "Stendhal syndrome\n===\namikor egy műalkotás szépsége a hatalmába\nkerít. Én az Artura appot használom:\nnapi egy remekmű és a mögötte álló\ntörténet, pár perc alatt",
+    "sr": "Stendhal syndrome\n===\nkada te lepota umetničkog dela potpuno\npreplavi. Ja koristim aplikaciju Artura:\njedno remek-delo dnevno i priču iza\nnjega, za par minuta",
+    "it": "Stendhal syndrome\n===\nessere sopraffatti dalla bellezza di\nun’opera d’arte. Io uso l’app Artura:\nun capolavoro al giorno e la storia\nche c’è dietro, in pochi minuti",
+    "pt-BR": "Stendhal syndrome\n===\nficar tomado pela beleza de uma obra de arte.\nEu uso o app Artura: uma obra-prima por dia\ne a história por trás dela, em poucos minutos",
+    "el": "Stendhal syndrome\n===\nόταν σε κατακλύζει η ομορφιά ενός έργου\nτέχνης. Χρησιμοποιώ την εφαρμογή Artura:\nένα αριστούργημα την ημέρα και την ιστορία\nπίσω του, σε λίγα λεπτά",
+    "ro": "Stendhal syndrome\n===\ncopleșirea în fața frumuseții unei\nopere de artă. Eu folosesc aplicația\nArtura: o capodoperă pe zi și povestea\ndin spatele ei, în câteva minute"
+   },
+   "en": "philomath\n===\nsomeone who loves learning\ni use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+   "hu": "philomath\n===\nvalaki, aki szeret tanulni. Én a Sophia appot\nhasználom: tanárok által írt rövid leckék,\nmindegyik után egy kvíz, napi tíz perc",
+   "sr": "philomath\n===\nneko ko voli da uči. Ja koristim aplikaciju\nSophia: kratke lekcije koje pišu profesori,\nkviz posle svake, deset minuta dnevno",
+   "it": "philomath\n===\nchi ama imparare. Io uso l’app Sophia:\nbrevi lezioni scritte da professori, un\nquiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "philomath\n===\nalguém que ama aprender. Eu uso o app Sophia:\naulas curtas escritas por professores, um quiz\ndepois de cada uma, dez minutos por dia",
+   "el": "philomath\n===\nκάποιος που αγαπά να μαθαίνει. Χρησιμοποιώ\nτην εφαρμογή Sophia: σύντομα μαθήματα\nγραμμένα από καθηγητές, ένα κουίζ μετά\nαπό καθένα, δέκα λεπτά την ημέρα",
+   "ro": "philomath\n===\ncineva care iubește să învețe. Eu folosesc aplicația\nSophia: lecții scurte scrise de profesori, un\nquiz după fiecare, zece minute pe zi",
+   "fond": "images/fond/7594327438096616734/4.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/6.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      370,
+      108,
+      320,
+      95
+     ],
+     [
+      150,
+      1168,
+      780,
+      72
+     ],
+     [
+      280,
+      1230,
+      520,
+      62
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 121,
+    "largeur": 920,
+    "taille": 86.8,
+    "tailleTitre": 86.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 1181,
+    "largeur": 920,
+    "taille": 50.2,
+    "tailleTitre": 50.2,
+    "pas": 1.15,
+    "pasTitre": 1.15,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "saudade\n===\na sweet, aching longing for something\nor someone that’s absent",
+   "hu": "saudade\n===\nédes, fájó vágyakozás valami vagy\nvalaki után, aki nincs itt",
+   "sr": "saudade\n===\nslatka, bolna čežnja za nečim\nili nekim ko nije tu",
+   "it": "saudade\n===\nun desiderio dolce e doloroso di\nqualcosa o qualcuno che non c’è",
+   "pt-BR": "saudade\n===\num desejo doce e doído por algo\nou alguém que está ausente",
+   "el": "saudade\n===\nμια γλυκιά, πονεμένη λαχτάρα\nγια κάτι ή κάποιον που λείπει",
+   "ro": "saudade\n===\nun dor dulce și dureros după\nceva sau cineva care lipsește",
+   "fond": "images/fond/7585439225789631775/6.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/7.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      340,
+      200,
+      380,
+      80
+     ],
+     [
+      80,
+      1083,
+      920,
+      72
+     ],
+     [
+      160,
+      1140,
+      760,
+      72
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 191,
+    "largeur": 920,
+    "taille": 87,
+    "tailleTitre": 87,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 1094,
+    "largeur": 920,
+    "taille": 46.7,
+    "tailleTitre": 46.7,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "numinous\n===\nthe quietly overwhelming feeling that something\nis mysterious, sacred or bigger than you",
+   "hu": "numinous\n===\naz a csendesen elsöprő érzés, hogy valami\ntitokzatos, szent vagy nálad nagyobb",
+   "sr": "numinous\n===\ntiho, silno osećanje da je nešto tajanstveno,\nsveto ili veće od tebe",
+   "it": "numinous\n===\nla sensazione silenziosamente travolgente\nche qualcosa sia misterioso, sacro\no più grande di te",
+   "pt-BR": "numinous\n===\na sensação silenciosamente avassaladora\nde que algo é misterioso, sagrado\nou maior que você",
+   "el": "numinous\n===\nτο σιωπηλά συντριπτικό συναίσθημα ότι κάτι\nείναι μυστηριώδες, ιερό ή μεγαλύτερο από σένα",
+   "ro": "numinous\n===\nsenzația copleșitoare și tăcută că ceva\ne misterios, sacru sau mai mare decât tine",
+   "fond": "images/fond/7585439225789631775/7.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/8.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      370,
+      248,
+      330,
+      100
+     ],
+     [
+      90,
+      1160,
+      890,
+      72
+     ],
+     [
+      110,
+      1228,
+      820,
+      72
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 258,
+    "largeur": 920,
+    "taille": 84.4,
+    "tailleTitre": 84.4,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 1172,
+    "largeur": 920,
+    "taille": 56,
+    "tailleTitre": 56,
+    "pas": 1.23,
+    "pasTitre": 1.23,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "kenopsia\n===\nthe eerie, hollow atmosphere of a place\nthat’s usually busy but is now empty",
+   "hu": "kenopsia\n===\negy általában zsúfolt, de most üres\nhely kísérteties, kongó hangulata",
+   "sr": "kenopsia\n===\njeziva, prazna atmosfera mesta koje\nje obično puno ljudi, a sada je pusto",
+   "it": "kenopsia\n===\nl’atmosfera inquietante e\nvuota di un luogo di solito\naffollato ma ora deserto",
+   "pt-BR": "kenopsia\n===\na atmosfera estranha e oca de\num lugar que costuma estar cheio,\nmas agora está vazio",
+   "el": "kenopsia\n===\nη απόκοσμη, άδεια ατμόσφαιρα\nενός μέρους που συνήθως έχει\nκόσμο, αλλά τώρα είναι άδειο",
+   "ro": "kenopsia\n===\natmosfera stranie și goală a unui loc\nde obicei aglomerat, dar acum pustiu",
+   "fond": "images/fond/7585439225789631775/8.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/9.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      340,
+      228,
+      380,
+      112
+     ],
+     [
+      120,
+      1212,
+      860,
+      112
+     ],
+     [
+      290,
+      1306,
+      500,
+      108
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 244,
+    "largeur": 920,
+    "taille": 100.4,
+    "tailleTitre": 100.4,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "bloc2": {
+    "x": 80,
+    "y": 1230,
+    "largeur": 920,
+    "taille": 81.5,
+    "tailleTitre": 81.5,
+    "pas": 1.15,
+    "pasTitre": 1.15,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "vellichor\n===\nthe strange wistfulness of\nold bookshops",
+   "hu": "vellichor\n===\na régi antikváriumok\nkülönös mélabúja",
+   "sr": "vellichor\n===\nneobična seta starih\nknjižara",
+   "it": "vellichor\n===\nla strana malinconia delle\nvecchie librerie",
+   "pt-BR": "vellichor\n===\na estranha melancolia\ndos sebos antigos",
+   "el": "vellichor\n===\nη παράξενη μελαγχολία των\nπαλιών βιβλιοπωλείων",
+   "ro": "vellichor\n===\nmelancolia ciudată a\nanticariatelor vechi",
+   "fond": "images/fond/7585439225789631775/9.jpg"
+  },
+  {
+   "image": "images/source/7585439225789631775/10.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      160,
+      858,
+      760,
+      78
+     ],
+     [
+      190,
+      922,
+      700,
+      72
+     ],
+     [
+      270,
+      982,
+      540,
+      72
+     ]
+    ],
+    "dilate": 4,
+    "contour": true
+   },
+   "bloc": {
+    "x": 80,
+    "y": 876,
+    "largeur": 920,
+    "taille": 53.7,
+    "tailleTitre": 53.7,
+    "pas": 1.13,
+    "pasTitre": 1.13,
+    "para": 0,
+    "ancre": "haut",
+    "align": "centre",
+    "couleur": "rgb(252,252,250)",
+    "couleurTitre": "rgb(252,252,250)",
+    "police": "cormorant",
+    "contour": {
+     "couleur": "rgb(8,8,8)",
+     "largeur": 0.09,
+     "flou": 0.12
+    },
+    "limite": 5000
+   },
+   "en": "save this for later to make yourself\nsound intellectually superior to\neveryone (emotionally)",
+   "hu": "mentsd el későbbre, hogy szellemileg\nmindenki fölött állónak tűnj\n(érzelmileg)",
+   "sr": "sačuvaj ovo za kasnije da zvučiš\nintelektualno superiorno u odnosu\nna sve (emotivno)",
+   "it": "salvalo per dopo per sembrare\nintellettualmente superiore\na tutti (emotivamente)",
+   "pt-BR": "salva isso pra depois e pareça\nintelectualmente superior a todo\nmundo (emocionalmente)",
+   "el": "αποθήκευσέ το για μετά, για να\nακούγεσαι διανοητικά ανώτερος\nαπό όλους (συναισθηματικά)",
+   "ro": "salvează asta pentru mai târziu\nca să pari superior intelectual\ntuturor (emoțional)",
+   "fond": "images/fond/7585439225789631775/10.jpg"
+  }
+ ]
+}

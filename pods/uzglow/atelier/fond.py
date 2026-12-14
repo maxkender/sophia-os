@@ -18,6 +18,8 @@ chaque slide du post qui a `effacer` ({ "zones": [...], "seuil": 100, "noir": 90
   - `[x, y, l, h, "texte", police, taille, x, y, "son texte"]` (ses lettres sur une photo
     sombre, où la détection prendrait aussi la photo) : le masque est son texte retracé dans
     sa police (fichier de polices/), à sa taille, ligne de base en (x, y), puis FSR ;
+  - `[x, y, l, h, "uni"]` (son texte dans un encadré de couleur unie) : la zone repeinte de
+    la couleur médiane de ses pixels clairs ;
   - `[x, y, l, h, "copier", dy]` (son @ sur une photo de mer) : la zone recouverte par sa
     propre photo `dy` px plus bas (ses vagues continuent), bords fondus.
 `flouter` : une marque lisible sur une de ses photos (le logo d'une bouteille), floutée,
@@ -48,6 +50,12 @@ for i, s in enumerate(post["slides"], start=1):
         if len(z) == 4:
             x, y, l, h = z
             img[y : y + h, x : x + l] = e.get("blanc", 254)
+        elif len(z) == 5 and z[4] == "uni":
+            # Son encadré de couleur unie (un gris) : repeint de la médiane de ses pixels clairs.
+            x, y, l, h = z[:4]
+            zone = img[y : y + h, x : x + l].reshape(-1, 3)
+            clairs = zone[zone.max(axis=1) > 150]
+            img[y : y + h, x : x + l] = np.median(clairs, axis=0).astype(np.uint8)
     somme = img.astype(np.int32).sum(axis=2)
     voisinage = cv2.medianBlur(img, 51).astype(np.int32).sum(axis=2)
     seuil, noir = e.get("seuil", 100), e.get("noir", 90)

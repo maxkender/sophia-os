@@ -1,0 +1,363 @@
+{
+  "source_id": "fb-006",
+  "compte": "filbateman",
+  "source": {
+    "url": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+    "vues": 62000,
+    "publie_le": "2026-11-22",
+    "accroche": "Day 23 Lock in maxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+  "titre": "Day 23 #lockin #productivity #studentlife #finance #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7590173471796251406",
+  "inspirations": [],
+  "notes": "Son Day 23 (62 k, 22/11, 10 slides, un dimanche de repos sans gym), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune ; « Sunday ( rest day ) » mesuré au plus près pour laisser son câble jaune). Sa couverture (Mark Zuckerberg) est reprise (célébrités permises), le logo de ses claquettes flouté. Floutés aussi : le dock d applis et le crayon (exercices), la pomme du laptop (quiz). Sa slide lecture (la couverture de American Psycho, titre et auteur lisibles) : sur l image propre seulement, une photo de la banque (0acb5ff4), la référence garde sa slide. Ne sont pas reprises : sa capture Zetamac, sa partie chess.com, sa slide Netflix (logo en grand), sa slide « Market analysis » (dock d applis, Google Docs et Numbers à l écran) et sa fin avec Robert Downey Jr. (un long texte sur tout le haut du corps, qui laisse des traces à l effacement) ; son « See y all tomorrow » passe sur la dernière slide. Le point-virgule de son texte est retiré. Slide 5, au milieu de sa journée : la slide Calyra (slide_app), une activité, sur une assiette de blancs de poulet grillés de la banque (24777677), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7711096834525023520/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+      "slide": 1
+    },
+    "images/source/7711096834525023520/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+      "slide": 2
+    },
+    "images/source/7711096834525023520/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+      "slide": 3
+    },
+    "images/source/7711096834525023520/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+      "slide": 4
+    },
+    "images/source/7711096834525023520/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7711096834525023520",
+      "slide": 7
+    },
+    "images/banque/livre-ouvert-cafe.jpg": {
+      "source": "banque",
+      "banque": "0acb5ff4-9b66-40d1-9587-0060170e1d8d"
+    },
+    "images/banque/assiette-poulet-grille.jpg": {
+      "source": "banque",
+      "banque": "24777677-dbf0-40c3-9044-9b67d908c320"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7711096834525023520/1.jpg",
+      "zones": [
+        {
+          "id": "jour",
+          "type": "masque",
+          "box": [
+            135,
+            270,
+            225,
+            85
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            0,
+            370,
+            1080,
+            175
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            280,
+            550,
+            790,
+            70
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "jour-semaine",
+          "type": "masque",
+          "box": [
+            212,
+            1650,
+            420,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "claquettes",
+          "type": "flou",
+          "box": [
+            700,
+            1395,
+            220,
+            130
+          ],
+          "doux": 8
+        }
+      ],
+      "texte_overlay": "Day 23\nLock in maxxing\nAs a 19 yo uni student targeting finance\nSunday ( rest day )",
+      "legende_banque": "a young man in a dark fleece and jeans sitting on an office carpet in sandals, a yellow cable on the floor",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-006/1.jpg",
+      "media_id": "50bd2e5e-9847-48a4-b604-24ff2cf2a0d2"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7711096834525023520/2.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            25,
+            585,
+            1020,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            260,
+            1125,
+            260,
+            95
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Went to sleep late, woke up late\n+ 8 hrs",
+      "legende_banque": "an unmade bed with a navy and beige striped duvet and pillow",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-006/2.jpg",
+      "media_id": "9e630ca3-7532-4a9f-8940-0252cef12349"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7711096834525023520/3.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/livre-ouvert-cafe.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Read one chapter\nAlmost at the end, next one might be Dostoevsky\n+ 20 mins",
+      "legende_banque": "an open paperback with tabs on a round wooden cafe table next to a creme brulee and a black coffee",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-006/3.jpg",
+      "media_id": "46b17314-6229-40a9-9564-152516e6fd73"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7711096834525023520/4.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            0,
+            665,
+            770,
+            100
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            200,
+            755,
+            395,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            425,
+            920,
+            235,
+            85
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "dock",
+          "type": "flou",
+          "box": [
+            40,
+            375,
+            780,
+            90
+          ],
+          "doux": 8
+        },
+        {
+          "id": "dock-gauche",
+          "type": "flou",
+          "box": [
+            40,
+            380,
+            120,
+            70
+          ],
+          "doux": 8
+        },
+        {
+          "id": "dock-droite",
+          "type": "flou",
+          "box": [
+            690,
+            380,
+            140,
+            80
+          ],
+          "doux": 8
+        },
+        {
+          "id": "crayon",
+          "type": "flou",
+          "box": [
+            910,
+            1040,
+            130,
+            90
+          ],
+          "doux": 6
+        }
+      ],
+      "texte_overlay": "Data insights exercises\n( hate this section )\n+50 mins",
+      "legende_banque": "a laptop showing a bar chart quiz above two sheets of handwritten calculations on a dark desk",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-006/4.jpg",
+      "media_id": "f76f3a3e-ca05-41bd-83e5-39d582656e51"
+    },
+    {
+      "position": 5,
+      "image": "images/banque/assiette-poulet-grille.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a white plate of grilled seasoned chicken breasts on a dark wooden table",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-006/5.jpg",
+      "media_id": "eef0d75a-d650-40ac-883e-7ad984a3c079"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7711096834525023520/7.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            130,
+            495,
+            950,
+            85
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            240,
+            645,
+            595,
+            80
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            475,
+            780,
+            245,
+            75
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pomme",
+          "type": "flou",
+          "box": [
+            535,
+            545,
+            160,
+            190
+          ],
+          "doux": 10
+        }
+      ],
+      "texte_overlay": "Did some verbal reasoning quizzes\n+ tomorrow schedule\n+ 30 mins\nSee y'all tomorrow!",
+      "legende_banque": "a closed dark laptop above an open dotted notebook with a handwritten plan for Monday and a bamboo pen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-006/6.jpg",
+      "media_id": "d2d3a5e9-3454-401c-855d-b6645b9059e2"
+    }
+  ]
+}

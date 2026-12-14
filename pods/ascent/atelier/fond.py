@@ -1,4 +1,4 @@
-"""Usage : npm run fond -- <as-NNN> [--rapide]
+"""Usage : npm run fond -- <as-NNN> [--rapide] [--manquants]
 
 Retire SON texte d'une slide sur photo (sa couverture : son titre blanc et son mot
 en italique corail sur une bibliothèque), SANS IA : pour chaque slide du post qui a
@@ -25,6 +25,8 @@ if not args:
     sys.exit(__doc__)
 pid = args[0]
 rapide = "--rapide" in args
+# --manquants : ne refait que les fonds absents (une retouche interrompue reprend où elle en était, 13/12).
+manquants = "--manquants" in args
 racine = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 chemin = os.path.join(racine, "posts", f"{pid}.json")
 post = json.load(open(chemin, encoding="utf-8"))
@@ -33,10 +35,28 @@ for i, s in enumerate(post["slides"], start=1):
     e = s.get("effacer")
     if not e:
         continue
+    deja = os.path.join(racine, s["image"].replace("images/source/", "images/fond/"))
+    if manquants and not e.get("tout") and os.path.exists(deja):
+        s["fond"] = os.path.relpath(deja, racine)
+        print(f"#{i} : déjà retouchée → {s['fond']}")
+        continue
     img = cv2.imread(os.path.join(racine, s["image"]))
     masque = np.zeros(img.shape[:2], np.uint8)
     for x, y, l, h in e.get("zones", []):
         morceau = img[y : y + h, x : x + l].astype(np.int32)
+        if e.get("contour"):
+            # Son texte blanc cerné de noir (« words for the feelings », 13/12) : les blancs collés à du noir,
+            # et ce noir collé à du blanc (son contour), quel que soit le fond (neige comprise).
+            b_, g_, r_ = morceau[..., 0], morceau[..., 1], morceau[..., 2]
+            blanc = np.minimum(np.minimum(r_, g_), b_) > e.get("blanc", 215)
+            noir = np.maximum(np.maximum(r_, g_), b_) < e.get("noir", 70)
+            k = np.ones((9, 9), np.uint8)
+            pres_noir = cv2.dilate(noir.astype(np.uint8), k) > 0
+            pres_blanc = cv2.dilate(blanc.astype(np.uint8), k) > 0
+            m = (blanc & pres_noir) | (noir & pres_blanc)
+            masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], m.astype(np.uint8) * 255)
+            if not e.get("local"):
+                continue
         if e.get("local"):
             voisin = cv2.medianBlur(img[y : y + h, x : x + l], 51).astype(np.int32)
             ecart = morceau - voisin

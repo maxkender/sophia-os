@@ -1,0 +1,162 @@
+{
+  "source_id": "fb-007",
+  "compte": "intellectuelathlete",
+  "source": {
+    "url": "https://www.tiktok.com/@intellectuelathlete/photo/7717703128585407783",
+    "vues": 88000,
+    "publie_le": "2026-12-10",
+    "accroche": "pov : lifemaxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@intellectuelathlete/photo/7717703128585407783",
+  "titre": "pov : lifemaxxing #lifemaxxing #lockin #productivity #discipline #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7711248963269102367",
+  "inspirations": [],
+  "notes": "Remake d un post de @intellectuelathlete (88 k, 10/12, 9 slides, en tête de « Posts prouvés à refaire »). Comme fb-004 et fb-005 : seule sa couverture porte un texte, chaque autre slide reçoit une courte activité en anglais, sans durée inventée. Ce post réutilise des photos déjà livrées (sa couverture clavier et carnet et ses notes de tablette dans fb-004, sa salle dans fb-004 et fb-005) : sur l image propre, sa couverture devient sa vue de Paris de nuit (sa slide 6, sans texte) et sa salle une photo de la banque (0ba801b5) ; la référence garde ses slides. Ne sont pas reprises : sa capture d appli fitness, ses écrans YouTube, sa partie chess.com, son cours à l écran (Stanford, un enseignant) et ses notes de tablette (déjà livrées). Bureau : floutés le logo ThinkPad, le visage d un collègue au bord, le badge et le gobelet. Slide 3, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur une assiette steak, oeufs au plat et avocat de la banque (0ee58d17), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label.",
+  "images": {
+    "images/source/7717703128585407783/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7717703128585407783",
+      "slide": 1
+    },
+    "images/source/7717703128585407783/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7717703128585407783",
+      "slide": 2
+    },
+    "images/source/7717703128585407783/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7717703128585407783",
+      "slide": 3
+    },
+    "images/source/7717703128585407783/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7717703128585407783",
+      "slide": 6
+    },
+    "images/banque/salle-halteres.jpg": {
+      "source": "banque",
+      "banque": "0ba801b5-78b0-406c-b3bb-3f2b68d82bfe"
+    },
+    "images/banque/assiette-steak-oeufs-avocat.jpg": {
+      "source": "banque",
+      "banque": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7717703128585407783/1.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/source/7717703128585407783/6.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "pov : lifemaxxing",
+      "legende_banque": "the Paris rooftops at night under a dark cloudy sky, the lit Eiffel Tower and a dome far away",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-007/1.jpg",
+      "media_id": "b5dbd54f-a079-41be-88d8-e2681697afb7"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7717703128585407783/2.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/salle-halteres.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Evening gym session",
+      "legende_banque": "a dark empty gym at night with racks of dumbbells, a cable machine and a bench by big windows",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-007/2.jpg",
+      "media_id": "bc9f63a8-70ed-44cc-9d01-717dc7c08f8e"
+    },
+    {
+      "position": 3,
+      "image": "images/banque/assiette-steak-oeufs-avocat.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a grey plate with sliced steak, three fried eggs and diced avocado",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-007/3.jpg",
+      "media_id": "a7b83895-e8ad-46f3-81e4-ab9b6c4532e4"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7717703128585407783/3.jpg",
+      "zones": [
+        {
+          "id": "thinkpad",
+          "type": "flou",
+          "box": [
+            195,
+            1650,
+            120,
+            55
+          ],
+          "doux": 8
+        },
+        {
+          "id": "collegue",
+          "type": "flou",
+          "box": [
+            0,
+            1160,
+            85,
+            290
+          ],
+          "doux": 8
+        },
+        {
+          "id": "badge",
+          "type": "flou",
+          "box": [
+            890,
+            1540,
+            190,
+            140
+          ],
+          "doux": 8
+        },
+        {
+          "id": "gobelet",
+          "type": "flou",
+          "box": [
+            330,
+            1225,
+            90,
+            95
+          ],
+          "doux": 6
+        }
+      ],
+      "texte_overlay": "Group project at the office",
+      "legende_banque": "two laptops on a shared desk by tall Paris windows with a balcony railing and an office chair",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-007/4.jpg",
+      "media_id": "69e11ece-9183-49e5-a78e-fccc6b44c18f"
+    }
+  ]
+}

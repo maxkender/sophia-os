@@ -19,7 +19,8 @@
     "pl": "rzeczy, które uważam za brak szacunku, bez względu na to, kim jesteś (przyjaciele, bff, randki, rodzina). wisi mi.",
     "sr": "stvari koje smatram nepoštovanjem, bez obzira ko si (drugari, najbolji drugari, veze, porodica). briga me.",
     "cs": "věci, které mi přijdou neuctivé, ať jsi kdokoli (kamarádi, bestie, randění, rodina). je mi to fuk.",
-    "pt-BR": "coisas que eu acho desrespeitosas, não importa quem você seja (amigos, melhores amigas, namoro, família). tô nem aí."
+    "pt-BR": "coisas que eu acho desrespeitosas, não importa quem você seja (amigos, melhores amigas, namoro, família). tô nem aí.",
+    "el": "πράγματα που θεωρώ ασέβεια, όποιος κι αν είσαι (φίλοι, κολλητές, σχέσεις, οικογένεια). δεν με νοιάζει."
   },
   "legendes": {
     "en": "respect isn't something u should only show when u want something from someone.\n\nit's in the little things: how u treat people's time, respect their boundaries, listen when they talk, and think about how ur actions land.\n\nbeing close to someone doesn't mean u can skip the basics.\n\nsave this and send it to someone who needs it.\n\n#respect #friendship #selfimprovement #relationships #studytok",
@@ -34,7 +35,8 @@
     "pl": "szacunek to nie coś, co okazujesz tylko wtedy, gdy czegoś od kogoś chcesz.\n\nkryje się w drobiazgach: jak traktujesz czas innych, szanujesz ich granice, słuchasz, gdy mówią, i myślisz o tym, jak odbierane są twoje działania.\n\nbliskość z kimś nie znaczy, że możesz pominąć podstawy.\n\nzapisz to i wyślij komuś, kto tego potrzebuje.\n\n#szacunek #przyjaźń #rozwójosobisty #relacje #studytok",
     "sr": "poštovanje nije nešto što pokazuješ samo kad nešto želiš od nekoga.\n\nono je u sitnicama: kako se odnosiš prema tuđem vremenu, poštuješ granice, slušaš kad neko priča i razmišljaš kako tvoja dela pogađaju druge.\n\nbiti blizak sa nekim ne znači da možeš da preskočiš osnove.\n\nsačuvaj ovo i pošalji nekome kome treba.\n\n#poštovanje #prijateljstvo #samousavršavanje #odnosi #studytok",
     "cs": "respekt se nemá projevovat jen tehdy, když od někoho něco chceš.\n\nje v maličkostech: jak zacházíš s časem druhých, respektuješ jejich hranice, posloucháš, když mluví, a přemýšlíš, jak tvoje činy působí.\n\nbýt si s někým blízký neznamená, že můžeš přeskočit základy.\n\nulož si to a pošli to někomu, kdo to potřebuje.\n\n#respekt #pratelstvi #sebezdokonaleni #vztahy #studytok",
-    "pt-BR": "respeito não é uma coisa que você só mostra quando quer algo de alguém.\n\nestá nas pequenas coisas: como você trata o tempo das pessoas, respeita os limites delas, escuta quando elas falam e pensa em como suas ações chegam.\n\nser próximo de alguém não quer dizer que você pode pular o básico.\n\nsalva isso e manda pra alguém que precisa.\n\n#respect #friendship #selfimprovement #relationships #studytok #respeito #amizade #fyp"
+    "pt-BR": "respeito não é uma coisa que você só mostra quando quer algo de alguém.\n\nestá nas pequenas coisas: como você trata o tempo das pessoas, respeita os limites delas, escuta quando elas falam e pensa em como suas ações chegam.\n\nser próximo de alguém não quer dizer que você pode pular o básico.\n\nsalva isso e manda pra alguém que precisa.\n\n#respect #friendship #selfimprovement #relationships #studytok #respeito #amizade #fyp",
+    "el": "ο σεβασμός δεν είναι κάτι που δείχνεις μόνο όταν θέλεις κάτι από κάποιον.\n\nκρύβεται στις μικρές λεπτομέρειες: πώς φέρεσαι στον χρόνο των άλλων, σέβεσαι τα όριά τους, ακούς όταν μιλούν και σκέφτεσαι πώς φτάνουν οι πράξεις σου.\n\nτο ότι είσαι κοντά σε κάποιον δεν σημαίνει ότι μπορείς να παραλείπεις τα βασικά.\n\nκάνε αποθήκευση και στείλ' το σε κάποιον που το χρειάζεται.\n\n#studytok #σεβασμός #φιλία #σχέσεις #αυτοβελτίωση"
   },
   "musique": {
     "titre": "Paper Moon Static - Marnie Cusk",
@@ -112,8 +114,12 @@
         "sous_titre": "ať jsi kdokoli. je mi to fuk."
       },
       "pt-BR": {
-        "titre": "coisas que eu acho\nmuito\ndesrespeitosas",
+        "titre": "coisas que eu\nacho desrespeitosas",
         "sous_titre": "não importa quem você seja. tô nem aí."
+      },
+      "el": {
+        "titre": "πράγματα που θεωρώ πολύ\nασεβή",
+        "sous_titre": "όποιος κι αν είσαι. δεν με νοιάζει."
       }
     },
     {
@@ -207,6 +213,13 @@
         "paragraphes": [
           "a gente tá junto e você não consegue largar o celular por cinco minutos. abre todo app sem motivo enquanto eu falo com você.",
           "as mensagens podem esperar. eu tô bem aqui."
+        ]
+      },
+      "el": {
+        "titre": "πάντα στο κινητό χωρίς λόγο",
+        "paragraphes": [
+          "βγαίνουμε μαζί και δεν μπορείς να αφήσεις το κινητό ούτε πέντε λεπτά. ανοίγεις κάθε εφαρμογή χωρίς λόγο ενώ σου μιλάω.",
+          "τα μηνύματα μπορούν να περιμένουν. είμαι εδώ."
         ]
       }
     },
@@ -302,6 +315,13 @@
           "fazer os outros esperarem não é uma característica fofa de personalidade. você não sabe o que a pessoa tem planejado depois de te ver.",
           "respeita o tempo dos outros do jeito que você quer que respeitem o seu."
         ]
+      },
+      "el": {
+        "titre": "να αργείς συνέχεια",
+        "paragraphes": [
+          "το να κάνεις τους άλλους να περιμένουν δεν είναι χαριτωμένο χαρακτηριστικό. δεν ξέρεις τι έχουν προγραμματίσει μετά από σένα.",
+          "σεβάσου τον χρόνο των άλλων όπως θες να σεβαστούν τον δικό σου."
+        ]
       }
     },
     {
@@ -395,6 +415,13 @@
         "paragraphes": [
           "principalmente coisas pessoais ou sensíveis pra alguém. ou perguntar \"por que você tá vestido assim?\" com aquela cara.",
           "eu só me afasto em silêncio, kkk."
+        ]
+      },
+      "el": {
+        "titre": "να κρίνεις υπερβολικά",
+        "paragraphes": [
+          "ειδικά για πράγματα προσωπικά ή ευαίσθητα για κάποιον. ή να ρωτάς «γιατί είσαι ντυμένη έτσι;» με ύφος.",
+          "εγώ απλώς θα κάνω ήσυχα ένα βήμα πίσω, χαχα."
         ]
       }
     },
@@ -490,6 +517,13 @@
           "a pessoa tirou a foto com você pra guardar de lembrança. talvez ela tenha seus motivos, talvez seja questão de privacidade.",
           "de qualquer jeito, respeita os limites dela."
         ]
+      },
+      "el": {
+        "titre": "να ανεβάζεις φωτογραφία που σου είπαν να μην ανεβάσεις",
+        "paragraphes": [
+          "τράβηξαν τη φωτογραφία μαζί σου για ανάμνηση. ίσως έχουν τους λόγους τους, ίσως έχει να κάνει με την ιδιωτικότητα.",
+          "όπως και να 'χει, σεβάσου τα όριά τους."
+        ]
       }
     },
     {
@@ -583,6 +617,13 @@
         "paragraphes": [
           "uma coisa que eu parei de fazer: gastar todo minuto livre rolando a tela. toda noite faço uma lição curta na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "são 10 minutos, com lições escritas por professores de verdade e um quizinho no final. parece uma forma de respeitar meu próprio cérebro."
+        ]
+      },
+      "el": {
+        "titre": "σεβάσου και τον δικό σου χρόνο",
+        "paragraphes": [
+          "ένα πράγμα που σταμάτησα: να σπαταλάω κάθε ελεύθερο λεπτό σκρολάροντας. κάθε βράδυ κάνω ένα σύντομο μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "είναι 10 λεπτά, γραμμένα από πραγματικούς καθηγητές, με ένα μικρό κουίζ μετά. νιώθω ότι σέβομαι τον ίδιο μου τον εγκέφαλο."
         ]
       }
     },
@@ -678,6 +719,13 @@
           "alguém te conta alguma coisa, você ouve por cinco segundos e já puxa pra você. de novo e de novo.",
           "dá o holofote pros outros às vezes. é pedir demais?"
         ]
+      },
+      "el": {
+        "titre": "να τα γυρνάς όλα σε σένα",
+        "paragraphes": [
+          "κάποιος σου λέει κάτι, ακούς πέντε δευτερόλεπτα και το φέρνεις κατευθείαν πάλι σε σένα. ξανά και ξανά.",
+          "δώσε και στους άλλους τη σκηνή καμιά φορά. είναι πολλά να ζητάω;"
+        ]
       }
     },
     {
@@ -771,6 +819,13 @@
         "paragraphes": [
           "depende da situação, mas se não é importante, simplesmente não faz.",
           "você tá contando pra todo mundo o que rolou ou o que vai fazer no fim de semana, e quem tá sentado ali do lado se sente de fora."
+        ]
+      },
+      "el": {
+        "titre": "να κάνεις πλάνα μπροστά σε όσους δεν έχουν κληθεί",
+        "paragraphes": [
+          "εξαρτάται από την περίσταση, αλλά αν δεν είναι σημαντικό, απλώς μην το κάνεις.",
+          "λες σε όλους τι έγινε ή τι κάνεις το επόμενο σαββατοκύριακο, και κάποιος που κάθεται ακριβώς εκεί νιώθει απέξω."
         ]
       }
     },
@@ -866,6 +921,13 @@
           "ser legal é bom. mas pedir desculpa por tudo faz algumas pessoas acharem que podem passar por cima de você.",
           "pede desculpa quando você sentir de verdade. você também merece ser bem tratado."
         ]
+      },
+      "el": {
+        "titre": "να ζητάς συγγνώμη υπερβολικά",
+        "paragraphes": [
+          "το να είσαι ευγενικός είναι καλό. αλλά να ζητάς συγγνώμη για όλα κάνει κάποιους να νομίζουν ότι μπορούν να σε πατάνε.",
+          "πες συγγνώμη όταν το εννοείς. αξίζεις κι εσύ να σε αντιμετωπίζουν καλά."
+        ]
       }
     },
     {
@@ -921,6 +983,10 @@
       "pt-BR": {
         "texte": "o respeito está nas pequenas coisas: como você escuta, como você aparece e como trata o tempo e a confiança das pessoas.",
         "gras": "OU.. não se surpreenda quando as pessoas começarem a se afastar."
+      },
+      "el": {
+        "texte": "ο σεβασμός κρύβεται στις μικρές λεπτομέρειες: πώς ακούς, πώς εμφανίζεσαι και πώς φέρεσαι στον χρόνο και την εμπιστοσύνη των άλλων.",
+        "gras": "Ή.. μην παριστάνεις τον έκπληκτο όταν οι άνθρωποι αρχίσουν να φεύγουν."
       }
     }
   ]

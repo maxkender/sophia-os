@@ -15,7 +15,8 @@
     "hu": "ősi mítoszok, amik jobbak bármi filmnél",
     "sr": "mitovi koji su bolji od bilo kog filma",
     "cs": "mýty, co jsou lepší než jakýkoli film",
-    "pt-BR": "mitos melhores que qualquer filme"
+    "pt-BR": "mitos melhores que qualquer filme",
+    "el": "μύθοι καλύτεροι από κάθε ταινία"
   },
   "legendes": {
     "en": "some stories are so old that nobody knows who told them first. they're still better than most movies.\n\nlegends from the andes, from siberia and the arctic, from the pacific islands, from ancient india and from the british isles.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -30,7 +31,8 @@
     "hu": "van olyan történet, ami annyira régi, hogy senki nem tudja, ki mesélte el először. mégis jobb a legtöbb filmnél.\n\nlegendák az Andokból, Szibériából és az Északi-sarkvidékről, a csendes-óceáni szigetekről, az ókori Indiából és a Brit-szigetekről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
     "sr": "neke priče su toliko stare da niko ne zna ko ih je prvi ispričao. i dalje su bolje od većine filmova.\n\nlegende iz Anda, sa Sibira i Arktika, sa pacifičkih ostrva, iz stare Indije i sa Britanskih ostrva.\n\nizaberi jednu i večeras pročitaj original.\n\nsačuvaj ovo za sledeće noćno lutanje po netu.\n\n#mythology #folklore #history #curiosity #studytok #mitologija #istorija",
     "cs": "některé příběhy jsou tak staré, že nikdo neví, kdo je vyprávěl první. pořád jsou lepší než většina filmů.\n\nlegendy z And, ze Sibiře a Arktidy, z tichomořských ostrovů, ze starověké Indie a z Britských ostrovů.\n\nvyber si jeden a přečti si dnes večer originál.\n\nulož si to na další noční králičí noru.\n\n#studytok #learning #mytologie #folklor #dejiny",
-    "pt-BR": "algumas histórias são tão antigas que ninguém sabe quem contou primeiro. e ainda assim são melhores que a maioria dos filmes.\n\nlendas dos Andes, da Sibéria e do Ártico, das ilhas do Pacífico, da Índia antiga e das ilhas britânicas.\n\nescolhe uma e lê o original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #curiosidades #fyp"
+    "pt-BR": "algumas histórias são tão antigas que ninguém sabe quem contou primeiro. e ainda assim são melhores que a maioria dos filmes.\n\nlendas dos Andes, da Sibéria e do Ártico, das ilhas do Pacífico, da Índia antiga e das ilhas britânicas.\n\nescolhe uma e lê o original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #curiosidades #fyp",
+    "el": "κάποιες ιστορίες είναι τόσο παλιές που κανείς δεν ξέρει ποιος τις είπε πρώτος. εξακολουθούν να είναι καλύτερες από τις περισσότερες ταινίες.\n\nθρύλοι από τις Άνδεις, τη Σιβηρία και την Αρκτική, τα νησιά του Ειρηνικού, την αρχαία Ινδία και τα Βρετανικά Νησιά.\n\nδιάλεξε έναν και διάβασε το πρωτότυπο απόψε.\n\nκράτα το για το επόμενο βράδυ σου με rabbit holes.\n\n#studytok #learning #μυθολογία #λαογραφία #θρύλοι"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -111,6 +113,10 @@
       "pt-BR": {
         "titre": "mitos melhores que\nqualquer filme",
         "sous_titre": "passados adiante há séculos"
+      },
+      "el": {
+        "titre": "μύθοι καλύτεροι από\nκάθε ταινία",
+        "sous_titre": "που λέγονται εδώ και αιώνες"
       }
     },
     {
@@ -308,6 +314,21 @@
           "Supay",
           "Ekeko",
           "A serpente Amaru"
+        ]
+      },
+      "el": {
+        "titre": "Θρύλοι των Άνδεων",
+        "sujets": [
+          "Ο Βιρακότσα και η Δημιουργία",
+          "Μάνκο Κάπακ και Μάμα Όκλιο",
+          "Ίντι, ο θεός του Ήλιου",
+          "Μάμα Κίγια",
+          "Παχαμάμα",
+          "Ο μύθος της λίμνης Τιτικάκα",
+          "Ιγιάπα, ο θεός της βροντής",
+          "Σουπάι",
+          "Εκέκο",
+          "Το φίδι Αμαρού"
         ]
       }
     },
@@ -507,6 +528,21 @@
           "Os espíritos do tambor sami",
           "A lenda do sol da meia-noite"
         ]
+      },
+      "el": {
+        "titre": "Θρύλοι της Σιβηρίας και της Αρκτικής",
+        "sujets": [
+          "Το κοράκι που έφτιαξε τον κόσμο",
+          "Σέντνα",
+          "Νανούκ, η πολική αρκούδα",
+          "Ο μύθος του Βόρειου Σέλαος",
+          "Τουλουγκάακ",
+          "Τα έπη Ολόνχο των Γιακούτων",
+          "Ουλγκέν και Έρλικ",
+          "Η Μητέρα Γη Ουμάι",
+          "Τα πνεύματα του τυμπάνου των Σάμι",
+          "Ο μύθος του ήλιου του μεσονυκτίου"
+        ]
       }
     },
     {
@@ -705,6 +741,21 @@
           "A lenda de Aitutaki",
           "Nafanua"
         ]
+      },
+      "el": {
+        "titre": "Μύθοι των Νησιών του Ειρηνικού",
+        "sujets": [
+          "Ο Μάουι ψαρεύει τα νησιά",
+          "Η Πελέ και η Χιιάκα",
+          "Η Χίνα και το Φεγγάρι",
+          "Ταγκαρόα",
+          "Ο Τάουχακι ανεβαίνει στον ουρανό",
+          "Ο Ράτα και το κανό",
+          "Ο Λόνο και το Μακαχίκι",
+          "Ο Κου και το δέντρο του άρτου",
+          "Ο θρύλος του Αϊτουτάκι",
+          "Η Ναφανούα"
+        ]
       }
     },
     {
@@ -798,6 +849,13 @@
         "paragraphes": [
           "Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
           "10 minutos por dia, e os mitos vêm com a história deles."
+        ]
+      },
+      "el": {
+        "titre": "εκεί που τα μαθαίνω",
+        "paragraphes": [
+          "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ στο τέλος. ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "10 λεπτά τη μέρα, και οι μύθοι έρχονται μαζί με την ιστορία τους."
         ]
       }
     },
@@ -997,6 +1055,21 @@
           "Os contos do Panchatantra",
           "Os contos Jataka"
         ]
+      },
+      "el": {
+        "titre": "Θρύλοι της Αρχαίας Ινδίας",
+        "sujets": [
+          "Η ανάδευση του ωκεανού",
+          "Σαβιτρί και Σατυαβάν",
+          "Νάλα και Νταμαγιαντί",
+          "Σακουντάλα",
+          "Ο θρύλος της κάθοδου του Γάγγη",
+          "Ο Χανουμάν πηδά πάνω από τον ωκεανό",
+          "Πραλάντα και Ναρασίμχα",
+          "Η ιστορία του Μαρκαντέγια",
+          "Οι ιστορίες του Πάντσατάντρα",
+          "Οι ιστορίες Τζατάκα"
+        ]
       }
     },
     {
@@ -1195,6 +1268,21 @@
           "Herne, o Caçador",
           "O monstro do Lago Ness"
         ]
+      },
+      "el": {
+        "titre": "Θρύλοι των Βρετανικών Νήσων",
+        "sujets": [
+          "Ο βασιλιάς Αρθούρος και ο Εξκάλιμπερ",
+          "Ο θρύλος του Τριστάνου και της Ιζόλδης",
+          "Μπέογουλφ",
+          "Ρομπίν των Δασών",
+          "Ο Πράσινος Ιππότης",
+          "Η λαίδη Γκοντάιβα",
+          "Ο θρύλος του Μπραν του Ευλογημένου",
+          "Το Μαμπινογκιόν",
+          "Ο Χερν ο Κυνηγός",
+          "Το τέρας του Λοχ Νες"
+        ]
       }
     },
     {
@@ -1250,6 +1338,10 @@
       "pt-BR": {
         "texte": "salva isso e escolhe um mito pra hoje à noite. acha a versão mais antiga que puder, não a do desenho animado.",
         "gras": "OU.. continua passando direto pelas melhores histórias já contadas."
+      },
+      "el": {
+        "texte": "κράτα το και διάλεξε έναν μύθο για απόψε. βρες την παλαιότερη εκδοχή που υπάρχει, όχι αυτή του καρτούν.",
+        "gras": "Ή.. συνέχισε να προσπερνάς τις καλύτερες ιστορίες όλων των εποχών."
       }
     }
   ]

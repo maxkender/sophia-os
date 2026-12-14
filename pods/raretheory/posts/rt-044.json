@@ -15,7 +15,8 @@
     "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
     "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
     "cs": "témata, díky kterým je muzeum mnohem zajímavější",
-    "pt-BR": "temas que deixam os museus bem mais interessantes"
+    "pt-BR": "temas que deixam os museus bem mais interessantes",
+    "el": "ιδέες που κάνουν τα μουσεία πολύ πιο ενδιαφέροντα"
   },
   "legendes": {
     "en": "most people walk through a museum in an hour and remember nothing. these make every room worth stopping in.\n\npaintings with a story, objects with a past, details to look for, the secrets behind the walls, and museums worth the trip.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -30,7 +31,8 @@
     "pl": "większość ludzi przechodzi przez muzeum w godzinę i nic nie pamięta. dzięki tym tematom przy każdej sali warto się zatrzymać.\n\nobrazy z historią, przedmioty z przeszłością, szczegóły, których warto szukać, sekrety za ścianami i muzea warte podróży.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
     "sr": "većina ljudi prođe kroz muzej za sat vremena i ne zapamti ništa. zbog ovoga se isplati stati u svakoj sali.\n\nslike sa pričom, predmeti sa prošlošću, detalji koje vredi tražiti, tajne iza zidova i muzeji vredni putovanja.\n\nsačuvaj ovo pre sledećeg dana u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej",
     "cs": "většina lidí projde muzeem za hodinu a nezapamatuje si nic. díky těmhle má smysl zastavit se v každém sále.\n\nobrazy s příběhem, předměty s minulostí, detaily, na které se zaměřit, tajemství za zdmi a muzea, která stojí za cestu.\n\nulož si to před dalším dnem v muzeu.\n\n#studytok #learning #muzeum #dejinyumeni #zajimavosti",
-    "pt-BR": "a maioria das pessoas atravessa um museu em uma hora e não lembra de nada. essas coisas fazem cada sala valer uma parada.\n\nquadros com uma história, objetos com um passado, detalhes pra procurar, os segredos por trás das paredes e museus que valem a viagem.\n\nsalva isso antes do seu próximo dia de museu.\n\n#museum #arthistory #learning #curiosity #studytok #arte #museu #fyp"
+    "pt-BR": "a maioria das pessoas atravessa um museu em uma hora e não lembra de nada. essas coisas fazem cada sala valer uma parada.\n\nquadros com uma história, objetos com um passado, detalhes pra procurar, os segredos por trás das paredes e museus que valem a viagem.\n\nsalva isso antes do seu próximo dia de museu.\n\n#museum #arthistory #learning #curiosity #studytok #arte #museu #fyp",
+    "el": "οι περισσότεροι άνθρωποι περνούν από ένα μουσείο σε μία ώρα και δεν θυμούνται τίποτα. αυτά κάνουν κάθε αίθουσα να αξίζει μια στάση.\n\nπίνακες με ιστορία, αντικείμενα με παρελθόν, λεπτομέρειες για να ψάξεις, τα μυστικά πίσω από τους τοίχους και μουσεία που αξίζουν το ταξίδι.\n\nκράτα το πριν από την επόμενη μέρα σου στο μουσείο.\n\n#studytok #learning #μουσείο #ιστορίατέχνης #περιέργεια"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -98,6 +100,9 @@
       },
       "pt-BR": {
         "titre": "temas que fazem os\nmuseus bem mais\ninteressantes"
+      },
+      "el": {
+        "titre": "ιδέες που κάνουν τα\nμουσεία πολύ πιο\nενδιαφέροντα"
       }
     },
     {
@@ -322,6 +327,23 @@
           "Ninfeias",
           "O Balanço"
         ]
+      },
+      "el": {
+        "titre": "Πίνακες με ιστορία",
+        "sujets": [
+          "Το κάρο με το σανό",
+          "Το Τεμεραίρ",
+          "Ο περιπλανώμενος πάνω από τη θάλασσα της ομίχλης",
+          "Το μεγάλο κύμα της Κανάγκαουα",
+          "Ένα απόγευμα Κυριακής στη Γκραντ Ζατ",
+          "Οι κυνηγοί στο χιόνι",
+          "Νυχτοπούλια",
+          "Αμερικανικό γκόθικ",
+          "Το Φιλί",
+          "Χορός στο Μουλέν ντε λα Γκαλέτ",
+          "Νούφαρα",
+          "Η κούνια"
+        ]
       }
     },
     {
@@ -533,6 +555,22 @@
           "O Diamante Hope",
           "O Tesouro de Cheapside"
         ]
+      },
+      "el": {
+        "titre": "Αντικείμενα με παρελθόν",
+        "sujets": [
+          "Ο Δίσκος της Φαιστού",
+          "Ο Πήλινος Στρατός",
+          "Ο χρυσός μανδύας του Μολντ",
+          "Το Αγγείο του Πόρτλαντ",
+          "Ο Κύλινδρος του Κύρου",
+          "Το Αγγείο της Ουρούκ",
+          "Ο Λιονταράνθρωπος",
+          "Ο Κώδικας της Δρέσδης",
+          "Το Βιβλίο του Κελς",
+          "Το Διαμάντι Ελπίδα",
+          "Ο Θησαυρός του Τσίπσαϊντ"
+        ]
       }
     },
     {
@@ -626,6 +664,13 @@
         "paragraphes": [
           "antes de cair num buraco de coelho, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "cada uma é escrita por professores de verdade e termina com um quizinho. agora eu já sei o que procurar antes mesmo de chegar."
+        ]
+      },
+      "el": {
+        "titre": "τι διαβάζω πρώτα",
+        "paragraphes": [
+          "πριν πέσω σε κάποιο rabbit hole, κάνω το δεκάλεπτο μάθημα στη Sophia. ένα μικρό μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "το καθένα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. τώρα ξέρω τι να ψάξω πριν καν φτάσω εκεί."
         ]
       }
     },
@@ -838,6 +883,22 @@
           "Cães como símbolo de lealdade",
           "Naturezas-mortas vanitas"
         ]
+      },
+      "el": {
+        "titre": "Λεπτομέρειες για να ψάξεις",
+        "sujets": [
+          "Κρυφές αυτοπροσωπογραφίες",
+          "Υπογραφές καλλιτεχνών",
+          "Πεντιμέντι",
+          "Κρακελούρ",
+          "Υποσχέδια",
+          "Κυρτοί καθρέφτες",
+          "Ζωγραφισμένες μύγες",
+          "Φωτοστέφανοι",
+          "Κρίνα στους Ευαγγελισμούς",
+          "Σκύλοι ως σύμβολο πίστης",
+          "Νεκρές φύσεις βανίτας"
+        ]
       }
     },
     {
@@ -1035,6 +1096,21 @@
           "Por que museus proíbem flash",
           "Controle de clima para quadros",
           "Os gatos do Hermitage"
+        ]
+      },
+      "el": {
+        "titre": "Πίσω από τους τοίχους",
+        "sujets": [
+          "Συντήρηση έργων τέχνης",
+          "Έρευνα προέλευσης",
+          "Διάσημες απομιμήσεις",
+          "Χαν φαν Μέχερεν",
+          "Ακτινογραφίες πινάκων",
+          "Ανακλασιογραφία υπερύθρων",
+          "Αποθήκες μουσείων",
+          "Γιατί τα μουσεία απαγορεύουν το φλας",
+          "Έλεγχος κλίματος για πίνακες",
+          "Οι γάτες του Ερμιτάζ"
         ]
       }
     },
@@ -1247,6 +1323,22 @@
           "O Mauritshuis",
           "O Museu de Arte Islâmica de Doha"
         ]
+      },
+      "el": {
+        "titre": "Μουσεία που αξίζουν το ταξίδι",
+        "sujets": [
+          "Το Μουσείο Ιστορίας της Τέχνης της Βιέννης",
+          "Το Μουσείο της Περγάμου",
+          "Το Βρετανικό Μουσείο",
+          "Το Μεγάλο Αιγυπτιακό Μουσείο",
+          "Το Εθνικό Μουσείο του Παλατιού",
+          "Το Εθνικό Μουσείο Ανθρωπολογίας",
+          "Το Μουσείο της Οραντζερί",
+          "Η Tate Modern",
+          "Το Μπελβεντέρε",
+          "Το Μαουρίτσχαϊς",
+          "Το Μουσείο Ισλαμικής Τέχνης της Ντόχα"
+        ]
       }
     },
     {
@@ -1302,6 +1394,10 @@
       "pt-BR": {
         "texte": "salva isso e leva pro seu próximo dia de museu. escolhe três coisas dessa lista e vai achar elas pessoalmente.",
         "gras": "OU.. passa pelo museu inteiro numa hora e não lembra de nada."
+      },
+      "el": {
+        "texte": "κράτα το και πάρ' το μαζί σου στην επόμενη επίσκεψη σε μουσείο. διάλεξε τρία πράγματα από τη λίστα και πήγαινε να τα βρεις από κοντά.",
+        "gras": "Ή.. περνά το μουσείο τρέχοντας σε μία ώρα και μην θυμάσαι τίποτα."
       }
     }
   ]

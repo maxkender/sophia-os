@@ -21,7 +21,8 @@
     "hu": "Hogyan hagyd abba a doomscrollingot",
     "pl": "Jak rzucić doomscrolling",
     "sr": "kako da prestaneš sa doomscrollingom",
-    "cs": "jak přestat s doomscrollem"
+    "cs": "jak přestat s doomscrollem",
+    "el": "Πώς να κόψεις το doomscrolling"
   },
   "legendes": {
     "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok",
@@ -36,7 +37,8 @@
     "hu": "A doomscrolling nem az önfegyelem hiánya. A hírfolyamot úgy építették, hogy folyton megnézesd magad vele. Így veheted vissza az irányítást.\n\nMentsd el, és próbálj ki ma egyet ezek közül.\n\n#doomscrolling #képernyőidő #idegtudomány #fókusz #studytok",
     "pl": "Doomscrolling to nie brak dyscypliny. Feed jest zbudowany tak, by zmuszać cię do ciągłego sprawdzania. Oto jak odzyskać kontrolę.\n\nZapisz to i spróbuj dziś jednej z tych rzeczy.\n\n#doomscrolling #czasprzedekranem #neuronauka #skupienie #studytok",
     "sr": "doomscrolling nije nedostatak discipline. fid je napravljen da te drži u stalnom proveravanju. evo kako da povratiš kontrolu.\n\nsačuvaj ovo i danas probaj jedno od ovoga.\n\n#doomscrolling #vremepredekranom #neuronauka #fokus #studytok",
-    "cs": "doomscrolling není nedostatek disciplíny. feed je postavený tak, aby tě nutil pořád kontrolovat telefon. takhle převezmeš kontrolu zpět.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#doomscrolling #screentime #neurovedy #soustredeni #studytok"
+    "cs": "doomscrolling není nedostatek disciplíny. feed je postavený tak, aby tě nutil pořád kontrolovat telefon. takhle převezmeš kontrolu zpět.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#doomscrolling #screentime #neurovedy #soustredeni #studytok",
+    "el": "Το doomscrolling δεν είναι έλλειψη πειθαρχίας. Το feed είναι φτιαγμένο για να σε κάνει να το ελέγχεις συνέχεια. Να πώς παίρνεις πίσω τον έλεγχο.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#doomscrolling #χρόνοςοθόνης #νευροεπιστήμη #συγκέντρωση #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -155,6 +157,14 @@
           "s",
           "Doomscrollem"
         ]
+      },
+      "el": {
+        "lignes": [
+          "Πώς να",
+          "κόψεις",
+          "το",
+          "Doomscrolling"
+        ]
       }
     },
     {
@@ -231,6 +241,11 @@
         "titre": "Dopaminová zpětná vazba",
         "intro": "Feedy dávají odměny v nepředvídatelných chvílích a právě nepředvídatelné odměny nutí mozek pořád kontrolovat. Touha scrollovat se vytváří sama, i když obsah přestal být užitečný už dávno.",
         "suite": "Smyčku přerušíš tak, že prodloužíš mezeru mezi impulzem a obrazovkou. Pár vteřin zpoždění, třeba zamčená aplikace nebo telefon v jiné místnosti, dá prefrontální kůře čas zasáhnout a převzít kontrolu zpět."
+      },
+      "el": {
+        "titre": "Ανατροφοδότηση Ντοπαμίνης",
+        "intro": "Τα feeds μοιράζουν ανταμοιβές σε απρόβλεπτες στιγμές, και οι απρόβλεπτες ανταμοιβές κρατούν τον εγκέφαλο σε εγρήγορση. Η παρόρμηση να σκρολάρεις χτίζεται από μόνη της, ακόμα κι όταν το περιεχόμενο έχει πάψει προ πολλού να σου είναι χρήσιμο.",
+        "suite": "Σπάσε τον κύκλο μεγαλώνοντας το κενό ανάμεσα στην παρόρμηση και την οθόνη. Λίγα δευτερόλεπτα καθυστέρηση, όπως μια κλειδωμένη εφαρμογή ή το κινητό σε άλλο δωμάτιο, δίνουν χρόνο στον προμετωπιαίο φλοιό να παρέμβει και να πάρει πάλι τον έλεγχο."
       }
     },
     {
@@ -304,6 +319,11 @@
         "titre": "Obnova kognitivní zátěže",
         "intro": "Neustálá krátká videa tříští pozornost na malé kousky a ztěžují udržet jednu myšlenku delší dobu. Mozek si časem zvykne na povrchní zpracování a dlouhé úkoly začnou připadat těžší, než ve skutečnosti jsou.",
         "suite": "Scrollování nahraď něčím, co vyžaduje trvalé soustředění: knihou, dlouhým článkem, praktickým projektem nebo strukturovanou lekcí. Pár dní takového režimu změní, kolik soustředění se zdá normální."
+      },
+      "el": {
+        "titre": "Αποκατάσταση Γνωστικού Φορτίου",
+        "intro": "Τα συνεχόμενα σύντομα βίντεο τεμαχίζουν την προσοχή σε μικρά κομμάτια και κάνουν πιο δύσκολο να κρατήσεις μία σκέψη για πολλή ώρα. Με τον καιρό ο εγκέφαλος συνηθίζει την επιφανειακή επεξεργασία και οι μεγάλες εργασίες φαίνονται βαρύτερες απ' ό,τι είναι.",
+        "suite": "Αντικατάστησε το σκρολάρισμα με κάτι που απαιτεί διαρκή συγκέντρωση: ένα βιβλίο, ένα μακρύ άρθρο, ένα πρακτικό project ή ένα δομημένο μάθημα. Λίγες μέρες έτσι επαναφέρουν το τι νιώθεις ως φυσιολογική συγκέντρωση."
       }
     },
     {
@@ -372,6 +392,11 @@
         "titre": "Co dělám místo toho",
         "intro": "Večer už nescrolluju. Místo toho si každý večer dám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
         "suite": "Píšou je skuteční profesoři a po nich je malý kvíz. Vyplní to mezeru, kterou dřív zabíral feed."
+      },
+      "el": {
+        "titre": "Τι Κάνω Αντί Γι' Αυτό",
+        "intro": "Δεν σκρολάρω πια πριν κοιμηθώ. Κάθε βράδυ κάνω ένα σύντομο μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+        "suite": "Τα γράφουν πραγματικοί καθηγητές, με ένα μικρό κουίζ στο τέλος. Γεμίζει το κενό που άφηνε το feed."
       }
     },
     {
@@ -448,6 +473,11 @@
         "titre": "Kontrola vizuálních spouštěčů",
         "intro": "Jasné, neustále se měnící obrazy přitahují pozornost přes zpracování zdola nahoru. Odznaky oznámení a blikající ikony aktivují salienční síť mozku a přebijí původní záměr, kam chceš směřovat pozornost.",
         "suite": "Odstraň spouštěče. Přepni obrazovku do odstínů šedi, skryj odznaky oznámení a aplikace, které používáš bezmyšlenkovitě, přesuň z domovské obrazovky. Když o pozornost soupeří méně podnětů, sahání po telefonu přestane být automatické."
+      },
+      "el": {
+        "titre": "Έλεγχος Οπτικών Ερεθισμάτων",
+        "intro": "Οι έντονες, συνεχώς μεταβαλλόμενες εικόνες τραβούν την προσοχή μέσω επεξεργασίας από κάτω προς τα πάνω. Τα εικονίδια ειδοποιήσεων και τα αναβοσβήνοντα σύμβολα ενεργοποιούν το δίκτυο σημαντικότητας του εγκεφάλου και παραμερίζουν ό,τι είχες αποφασίσει να προσέξεις.",
+        "suite": "Αφαίρεσε τα ερεθίσματα. Βάλε την οθόνη σε κλίμακα του γκρι, κρύψε τα εικονίδια ειδοποιήσεων και βγάλε από την αρχική οθόνη τις εφαρμογές που ανοίγεις μηχανικά. Με λιγότερα ερεθίσματα να διεκδικούν την προσοχή, το να πιάνεις το κινητό παύει να είναι αυτόματο."
       }
     },
     {
@@ -521,6 +551,11 @@
         "titre": "Tření a zpoždění",
         "intro": "Činnosti, které vyžadují námahu, se dějí méně často. Každý krok navíc mezi tebou a feedem návyk oslabuje, protože mozek dává přednost cestě nejmenšího odporu.",
         "suite": "Po každém použití se odhlas, smaž zástupce a nabíjej telefon mimo ložnici. Nic z toho nevyžaduje sílu vůle: práci za tebe udělají kroky navíc."
+      },
+      "el": {
+        "titre": "Τριβή και Καθυστέρηση",
+        "intro": "Οι συμπεριφορές που θέλουν προσπάθεια συμβαίνουν σπανιότερα. Κάθε επιπλέον βήμα ανάμεσα σε σένα και το feed αδυνατίζει τη συνήθεια, γιατί ο εγκέφαλος προτιμά τον δρόμο της μικρότερης αντίστασης.",
+        "suite": "Αποσυνδέσου μετά από κάθε χρήση, σβήσε τη συντόμευση και φόρτιζε το κινητό έξω από την κρεβατοκάμαρα. Τίποτα από αυτά δεν θέλει θέληση: τα επιπλέον βήματα κάνουν τη δουλειά για σένα."
       }
     },
     {
@@ -594,6 +629,11 @@
         "titre": "Náhradní návyky",
         "intro": "Odstraněním návyku vznikne prázdné místo a mozek ho zaplní tím, co je nejblíž. Rozhodni se předem, co budeš dělat, když se objeví puzení, jinak stará rutina vyhraje sama od sebe.",
         "suite": "Měj pro takové chvíle připravenou knihu na pohovce, poznámkový blok na stole nebo krátkou procházku. Puzení rychleji odezní, když na tebe už čeká jiná činnost."
+      },
+      "el": {
+        "titre": "Συνήθειες Αντικατάστασης",
+        "intro": "Όταν αφαιρείς μια συνήθεια μένει κενό, και ο εγκέφαλος το γεμίζει με ό,τι βρίσκεται πιο κοντά. Αποφάσισε από πριν τι θα κάνεις όταν έρθει η παρόρμηση, αλλιώς η παλιά ρουτίνα θα κερδίσει από προεπιλογή.",
+        "suite": "Κράτα ένα βιβλίο στον καναπέ, ένα σημειωματάριο στο γραφείο ή έναν σύντομο περίπατο έτοιμο για αυτές τις στιγμές. Η παρόρμηση υποχωρεί πιο γρήγορα όταν περιμένει κάτι άλλο να γίνει."
       }
     }
   ]

@@ -1,0 +1,182 @@
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { MemoryRouter } from "react-router-dom";
+import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+
+import i18next from "@/locales";
+import { en as enBrut } from "@/locales/en";
+import { fr as frBrut } from "@/locales/fr";
+import { cleSens, etatSens, sensOuverts, type LabelTribu } from "@/features/bleo/tribus";
+
+import { AdminBleoTribusPage } from "./AdminBleoTribusPage";
+
+const SOPHIA = "a0000000-0000-4000-8000-000000000001";
+const CALYRA = "a0000000-0000-4000-8000-000000000002";
+const TRIBU = "70000000-0000-4000-8000-000000000001";
+const PSYCHO = "1abe1000-0000-4000-8000-000000000001";
+const ALPHA = "1abe1000-0000-4000-8000-000000000002";
+const SAGACE = "1abe1000-0000-4000-8000-000000000003";
+const ASIA = "1abe1000-0000-4000-8000-000000000004";
+const DAILYFIT = "1abe1000-0000-4000-8000-000000000005";
+
+function label(l: Partial<LabelTribu> & Pick<LabelTribu, "label_id" | "nom">): LabelTribu {
+  return {
+    slug: l.nom,
+    genre: "homme",
+    applications: ["sophia"],
+    comptes: 50,
+    langues: 20,
+    podz_100: false,
+    palier_podz: null,
+    tribu_id: TRIBU,
+    envoie: true,
+    recoit: null,
+    recoit_effectif: true,
+    ...l,
+  };
+}
+
+const labels: LabelTribu[] = [
+  label({ label_id: PSYCHO, nom: "psychologiefaits", comptes: 67 }),
+  label({ label_id: ALPHA, nom: "alpha_male", comptes: 102 }),
+  label({ label_id: SAGACE, nom: "Sagace", comptes: 23, genre: null, podz_100: true, recoit_effectif: false }),
+  label({ label_id: ASIA, nom: "asia_girl", comptes: 1, tribu_id: null, genre: "femme" }),
+  label({ label_id: DAILYFIT, nom: "dailyfit_calyra", comptes: 5, tribu_id: null, applications: ["calyra"], podz_100: true, palier_podz: 1 }),
+];
+
+const api = vi.hoisted(() => ({
+  fermerSens: vi.fn(() => Promise.resolve()),
+  rouvrirSens: vi.fn(() => Promise.resolve()),
+  mettreLabelDansTribu: vi.fn(() => Promise.resolve()),
+  reglerLabelTribu: vi.fn(() => Promise.resolve()),
+  retirerLabelDeTribu: vi.fn(() => Promise.resolve()),
+  modifierTribu: vi.fn(() => Promise.resolve()),
+  creerTribu: vi.fn(() => Promise.resolve()),
+  supprimerTribu: vi.fn(() => Promise.resolve()),
+}));
+
+vi.mock("@/features/bleo/tribus", async (original) => ({
+  ...(await original<typeof import("@/features/bleo/tribus")>()),
+  ...api,
+  listerTribus: () =>
+    Promise.resolve([
+      { id: TRIBU, nom: "Sophia · homme", application_id: SOPHIA, active: false, note: null, cree_le: "2026-12-14T10:00:00Z", modifie_le: "2026-12-14T10:00:00Z" },
+    ]),
+  listerLabelsTribus: () => Promise.resolve(labels),
+  listerFermetures: () =>
+    Promise.resolve([{ label_source_id: ALPHA, label_receveur_id: PSYCHO, raison: "pas le même ton", cree_le: "2026-12-14T10:05:00Z" }]),
+  listerApplications: () =>
+    Promise.resolve([
+      { id: SOPHIA, slug: "sophia", nom: "Sophia", actif: true },
+      { id: CALYRA, slug: "calyra", nom: "Calyra", actif: true },
+    ]),
+}));
+
+function rendre() {
+  const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+  return render(
+    <QueryClientProvider client={client}>
+      <MemoryRouter>
+        <AdminBleoTribusPage />
+      </MemoryRouter>
+    </QueryClientProvider>,
+  );
+}
+
+describe("tribus : l'état d'un sens", () => {
+  const [psycho, alpha, sagace] = labels;
+  const fermes = new Set([cleSens(ALPHA, PSYCHO)]);
+
+  it("un sens fermé ne ferme pas l'autre", () => {
+    expect(etatSens(alpha, psycho, fermes)).toBe("ferme");
+    expect(etatSens(psycho, alpha, fermes)).toBe("ouvert");
+  });
+
+  it("un label 100 % podz en auto ne reçoit pas, mais envoie", () => {
+    expect(etatSens(psycho, sagace, fermes)).toBe("pas_recoit");
+    expect(etatSens(sagace, psycho, fermes)).toBe("ouvert");
+  });
+
+  it("un label qui n'envoie pas ferme ses sens sortants, et le sien propre ne compte pas", () => {
+    expect(etatSens({ ...psycho, envoie: false }, alpha, new Set())).toBe("pas_envoie");
+    expect(etatSens(psycho, psycho, new Set())).toBe("meme");
+    // psycho → alpha, sagace → psycho, sagace → alpha ; alpha → psycho est fermé, rien vers sagace.
+    expect(sensOuverts([psycho, alpha, sagace], fermes)).toBe(3);
+  });
+});
+
+describe("page Tribus", () => {
+  beforeAll(async () => {
+    await i18next.changeLanguage("fr");
+  });
+  beforeEach(() => {
+    Object.values(api).forEach((f) => f.mockClear());
+  });
+
+  it("montre la tribu, ses réglages et les labels hors tribu", async () => {
+    rendre();
+    const carte = await screen.findByTestId("tribu-Sophia · homme");
+    expect(within(carte).getByText("Proposée")).toBeTruthy();
+    expect(within(carte).getByText(/3 labels · 2 reçoivent · sens ouverts : 3 · fermés à la main : 1/)).toBeTruthy();
+    expect(within(carte).getByLabelText("Sagace reçoit les patates de la tribu")).toHaveProperty("value", "auto");
+    expect(within(carte).getByText("Auto (non : 100 % podz)")).toBeTruthy();
+    expect(screen.getByText("Labels hors tribu (2)")).toBeTruthy();
+    // dailyfit_calyra ne sert que Calyra : aucune tribu de son appli.
+    expect(screen.getByText("Aucune tribu de son appli")).toBeTruthy();
+  });
+
+  it("un clic dans la matrice ferme un sens ouvert et rouvre un sens fermé", async () => {
+    rendre();
+    const carte = await screen.findByTestId("tribu-Sophia · homme");
+    fireEvent.click(
+      within(carte).getByLabelText("Les comptes de alpha_male peuvent poster les patates de psychologiefaits (clic : fermer)"),
+    );
+    await waitFor(() => expect(api.fermerSens).toHaveBeenCalledWith(PSYCHO, ALPHA, null));
+    fireEvent.click(
+      within(carte).getByLabelText("Fermé : les comptes de psychologiefaits ne postent pas les patates de alpha_male (clic : rouvrir)"),
+    );
+    await waitFor(() => expect(api.rouvrirSens).toHaveBeenCalledWith(ALPHA, PSYCHO));
+  });
+
+  it("forcer la réception d'un label 100 % podz, et ranger un label hors tribu", async () => {
+    rendre();
+    const carte = await screen.findByTestId("tribu-Sophia · homme");
+    fireEvent.change(within(carte).getByLabelText("Sagace reçoit les patates de la tribu"), { target: { value: "oui" } });
+    await waitFor(() => expect(api.reglerLabelTribu).toHaveBeenCalledWith(SAGACE, { recoit: true }));
+    fireEvent.change(screen.getByLabelText("Mettre asia_girl dans une tribu"), { target: { value: TRIBU } });
+    await waitFor(() => expect(api.mettreLabelDansTribu).toHaveBeenCalledWith(ASIA, TRIBU));
+  });
+
+  it("fermer un sens entre deux labels depuis le formulaire, avec sa raison", async () => {
+    rendre();
+    await screen.findByTestId("tribu-Sophia · homme");
+    fireEvent.change(screen.getByLabelText("Les comptes de…"), { target: { value: PSYCHO } });
+    fireEvent.change(screen.getByLabelText("Label d'origine…"), { target: { value: SAGACE } });
+    fireEvent.change(screen.getByLabelText("Raison (facultatif)"), { target: { value: "trop loin" } });
+    fireEvent.click(screen.getByRole("button", { name: "Fermer ce sens" }));
+    await waitFor(() => expect(api.fermerSens).toHaveBeenCalledWith(SAGACE, PSYCHO, "trop loin"));
+    expect(screen.getByText("pas le même ton")).toBeTruthy();
+  });
+
+  it("supprimer une tribu demande confirmation", async () => {
+    rendre();
+    const carte = await screen.findByTestId("tribu-Sophia · homme");
+    const confirmer = vi.spyOn(window, "confirm").mockReturnValueOnce(false);
+    fireEvent.click(within(carte).getByRole("button", { name: /Supprimer/ }));
+    expect(confirmer).toHaveBeenCalled();
+    expect(api.supprimerTribu).not.toHaveBeenCalled();
+    confirmer.mockRestore();
+  });
+});
+
+describe("tribus : textes", () => {
+  it("le bloc bleo.tribus a les mêmes clés en FR et en EN", () => {
+    const cles = (o: unknown, p = ""): string[] =>
+      Object.entries(o as Record<string, unknown>).flatMap(([k, v]) =>
+        v && typeof v === "object" ? cles(v, `${p}${k}.`) : [`${p}${k}`],
+      );
+    const fr = (frBrut.translation as { bleo: { tribus: unknown } }).bleo.tribus;
+    const en = (enBrut.translation as { bleo: { tribus: unknown } }).bleo.tribus;
+    expect(cles(en).sort()).toEqual(cles(fr).sort());
+  });
+});

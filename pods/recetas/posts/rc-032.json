@@ -1,0 +1,397 @@
+{
+ "id": "rc-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7533407587279162642",
+  "vues": 462900,
+  "publie_le": "2025-08-01",
+  "accroche": "kusura bakma yağ torbası ile çıkamam"
+ },
+ "titre": {
+  "es": "antes y después de cambiar mi forma de comer",
+  "en": "before and after changing how i eat",
+  "hu": "előtte és utána, hogy máshogy kezdtem enni",
+  "sr": "pre i posle promene ishrane",
+  "it": "prima e dopo aver cambiato alimentazione",
+  "ro": "înainte și după ce mi-am schimbat alimentația",
+  "pt-BR": "antes e depois de mudar minha alimentação"
+ },
+ "legendes": {
+  "es": "el que se reía ahora quiere mis recetas 😌\n\n#dieta #comidasaludable #bajardepeso #recetassanas #antesydespues",
+  "en": "the one who laughed now wants my recipes 😌\n\n#healthyeating #weightloss #mealideas #healthyhabits #beforeandafter",
+  "hu": "aki nevetett, most a receptjeimet kéri 😌\n\n#dieta #egeszseges #fogyas #etelotletek #elotteutana",
+  "sr": "onaj ko se smejao sad hoće moje recepte 😌\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #preiposle",
+  "it": "chi rideva adesso vuole le mie ricette 😌\n\n#dieta #mangiaresano #dimagrire #ideepasti #primaedopo",
+  "ro": "cel care râdea acum vrea rețetele mele 😌\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #inainteșidupă",
+  "pt-BR": "quem ria agora quer minhas receitas 😌\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #antesedepois"
+ },
+ "musique": {
+  "titre": "Aşk Her Şeyi Affeder Mi?",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7533407587279162642"
+ },
+ "notes": "Remake de son post à 462,9 k vues (@diyetteyz, 01/08/2025, 3 slides : la balance à 90,4 kg et ses plats d'avant, la balance à 50,5 kg et ses repas d'après, puis une pub du café « 21 day »), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. Ses phrases (« 👨: kusura bakma yağ torbası ile çıkamam » : une insulte sur le poids, puis « 👨: bir şans ver bana çok özür dilerim ») réécrites SANS honte du corps : « 👨: ¿otra vez ensalada? qué aburrida » / « 👨: ¿me pasas tus recetas? ». Sa slide 3 (le café « 21 day », #reklamdeğil) laissée de côté. La marque de la balance floutée en doux. Slide Calyra AJOUTÉE à la fin (une salade au thon de la banque, la vraie capture, libellés traduits). Musique : « Aşk Her Şeyi Affeder Mi? » (relevée par la veille), le lien du post en tient lieu.",
+ "images": {
+  "images/source/7533407587279162642/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7533407587279162642",
+   "slide": 1
+  },
+  "images/source/7533407587279162642/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7533407587279162642",
+   "slide": 2
+  },
+  "images/banque/atun-ensalada-taper.jpg": {
+   "source": "banque",
+   "banque": "0133768f-9936-416b-9619-da8e61d62bac"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7533407587279162642/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      130,
+      555,
+      210,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      258,
+      886,
+      574,
+      70
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      282,
+      970,
+      513,
+      66
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "👨: “¿otra vez ensalada?",
+    "t2": "qué aburrida”"
+   },
+   "en": {
+    "t1": "👨: “salad again?",
+    "t2": "so boring”"
+   },
+   "hu": {
+    "t1": "👨: „már megint saláta?",
+    "t2": "milyen unalmas”"
+   },
+   "sr": {
+    "t1": "👨: „opet salata?",
+    "t2": "baš si dosadna”"
+   },
+   "it": {
+    "t1": "👨: “ancora insalata?",
+    "t2": "che noia”"
+   },
+   "ro": {
+    "t1": "👨: „iar salată?",
+    "t2": "ce plictisitor”"
+   },
+   "pt-BR": {
+    "t1": "👨: “salada de novo?",
+    "t2": "que chatice”"
+   }
+  },
+  {
+   "image": "images/source/7533407587279162642/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      140,
+      570,
+      230,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      287,
+      887,
+      513,
+      66
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      339,
+      967,
+      401,
+      66
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "👨: “¿me pasas",
+    "t2": "tus recetas?”"
+   },
+   "en": {
+    "t1": "👨: “can you send me",
+    "t2": "your recipes?”"
+   },
+   "hu": {
+    "t1": "👨: „átküldöd",
+    "t2": "a receptjeidet?”"
+   },
+   "sr": {
+    "t1": "👨: „pošalješ mi",
+    "t2": "svoje recepte?”"
+   },
+   "it": {
+    "t1": "👨: “mi passi",
+    "t2": "le tue ricette?”"
+   },
+   "ro": {
+    "t1": "👨: „îmi dai",
+    "t2": "rețetele tale?”"
+   },
+   "pt-BR": {
+    "t1": "👨: “me passa",
+    "t2": "suas receitas?”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/atun-ensalada-taper.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

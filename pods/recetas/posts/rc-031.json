@@ -1,0 +1,415 @@
+{
+ "id": "rc-031",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7543779417508662546",
+  "vues": 440100,
+  "publie_le": "2025-08-28",
+  "accroche": "obez diye zorbalayanların"
+ },
+ "titre": {
+  "es": "lo que me decían y lo que me dicen ahora",
+  "en": "what they used to say and what they say now",
+  "hu": "amit régen mondtak, és amit most mondanak",
+  "sr": "šta su mi govorili, a šta mi sad kažu",
+  "it": "cosa mi dicevano e cosa mi dicono adesso",
+  "ro": "ce mi se spunea și ce mi se spune acum",
+  "pt-BR": "o que me diziam e o que me dizem agora"
+ },
+ "legendes": {
+  "es": "y ahora me piden mis recetas 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #antesydespues",
+  "en": "and now they ask for my recipes 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #beforeandafter",
+  "hu": "és most a receptjeimet kérik 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #elotteutana",
+  "sr": "a sad mi traže recepte 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #preiposle",
+  "it": "e adesso mi chiedono le ricette 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #primaedopo",
+  "ro": "și acum îmi cer rețetele 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #inainteșidupă",
+  "pt-BR": "e agora me pedem as receitas 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #antesedepois"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7543779417508662546"
+ },
+ "notes": "Remake de son post à 440,1 k vues (@diyetteyz, 28/08/2025, 3 slides : la balance à 90,4 kg et ses plats d'avant, puis la balance à 50,5 kg et ses repas d'après, puis une pub de sirops « 21 day »), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. Ses phrases (« obez diye zorbalayanların » / « on numara fiziğe ulaşınca kapında köpek olmaları » : le harcèlement sur le poids puis le physique « parfait ») réécrites SANS honte du corps : « los que decían que no iba a cambiar » / « ahora me piden mis recetas ». Sa slide 3 (sirops « 21 day », « iştahımı yok ettiğin için teşekkür ederim » : un coupe-faim) laissée de côté. La marque de la balance floutée en doux. Slide Calyra AJOUTÉE à la fin (un bol de fruits et d'amandes de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7543779417508662546/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7543779417508662546",
+   "slide": 1
+  },
+  "images/source/7543779417508662546/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7543779417508662546",
+   "slide": 2
+  },
+  "images/banque/bol-frutas-almendras.jpg": {
+   "source": "banque",
+   "banque": "04a84ffc-b66b-4c70-a99b-5349d3734c2b"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7543779417508662546/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      150,
+      550,
+      200,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      363,
+      895,
+      352,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      363,
+      962,
+      352,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "los que decían",
+    "t2": "que no iba a cambiar"
+   },
+   "en": {
+    "t1": "the ones who said",
+    "t2": "i'd never change"
+   },
+   "hu": {
+    "t1": "akik azt mondták,",
+    "t2": "sosem fogok változni"
+   },
+   "sr": {
+    "t1": "oni koji su govorili",
+    "t2": "da se neću promeniti"
+   },
+   "it": {
+    "t1": "quelli che dicevano",
+    "t2": "che non sarei cambiata"
+   },
+   "ro": {
+    "t1": "cei care spuneau",
+    "t2": "că n-o să mă schimb"
+   },
+   "pt-BR": {
+    "t1": "quem dizia",
+    "t2": "que eu nunca ia mudar"
+   }
+  },
+  {
+   "image": "images/source/7543779417508662546/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      140,
+      565,
+      230,
+      70
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      356,
+      864,
+      371,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      356,
+      929,
+      371,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      356,
+      994,
+      371,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "ahora",
+    "t2": "me piden",
+    "t3": "mis recetas"
+   },
+   "en": {
+    "t1": "now",
+    "t2": "they ask for",
+    "t3": "my recipes"
+   },
+   "hu": {
+    "t1": "most",
+    "t2": "a receptjeimet",
+    "t3": "kérik"
+   },
+   "sr": {
+    "t1": "sad",
+    "t2": "mi traže",
+    "t3": "recepte"
+   },
+   "it": {
+    "t1": "adesso",
+    "t2": "mi chiedono",
+    "t3": "le ricette"
+   },
+   "ro": {
+    "t1": "acum",
+    "t2": "îmi cer",
+    "t3": "rețetele"
+   },
+   "pt-BR": {
+    "t1": "agora",
+    "t2": "me pedem",
+    "t3": "as receitas"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/bol-frutas-almendras.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

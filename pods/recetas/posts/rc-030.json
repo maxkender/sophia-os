@@ -1,0 +1,393 @@
+{
+ "id": "rc-030",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7624191194041421077",
+  "vues": 244300,
+  "publie_le": "2026-04-02",
+  "accroche": "Biz böyle beslenen kalori nedir bilmeyen kızlardık"
+ },
+ "titre": {
+  "es": "antes no sabía qué era una caloría",
+  "en": "i used to have no idea what a calorie was",
+  "hu": "régen azt sem tudtam, mi az a kalória",
+  "sr": "nekad nisam znala šta je kalorija",
+  "it": "prima non sapevo cosa fosse una caloria",
+  "ro": "înainte nu știam ce e o calorie",
+  "pt-BR": "antes eu nem sabia o que era caloria"
+ },
+ "legendes": {
+  "es": "de no saber nada a saber qué hay en mi plato 🍽️\n\n#dieta #comidasaludable #bajardepeso #recetassanas #antesydespues",
+  "en": "from knowing nothing to knowing what's on my plate 🍽️\n\n#healthyeating #weightloss #mealideas #healthyhabits #beforeandafter",
+  "hu": "a semmitől odáig, hogy tudom, mi van a tányéromon 🍽️\n\n#dieta #egeszseges #fogyas #etelotletek #elotteutana",
+  "sr": "od toga da ništa ne znam do toga da znam šta mi je u tanjiru 🍽️\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #preiposle",
+  "it": "dal non saperne niente al sapere cosa c'è nel piatto 🍽️\n\n#dieta #mangiaresano #dimagrire #ideepasti #primaedopo",
+  "ro": "de la a nu ști nimic la a ști ce am în farfurie 🍽️\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #inainteșidupă",
+  "pt-BR": "de não saber nada a saber o que tem no meu prato 🍽️\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #antesedepois"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7624191194041421077"
+ },
+ "notes": "Remake de son post à 244,3 k vues (@diyetteyz, 02/04/2026, 2 collages de quatre photos : ses repas d'avant, puis ses repas équilibrés), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « Biz böyle beslenen kalori nedir bilmeyen kızlardık » / « Ne ara dengeli beslenmeye başlayıp içtiğimiz suyun bile kalorisini hesaplar olduk » (compter jusqu'aux calories de l'eau) devient « Éramos chicas que comían así, sin saber qué era una caloría » / « ¿Y cuándo empezamos a comer equilibrado y a saber qué hay en cada plato? ». Aucune marque lisible. Slide Calyra AJOUTÉE à la fin (un bol de yaourt, granola et kiwi de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7624191194041421077/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7624191194041421077",
+   "slide": 1
+  },
+  "images/source/7624191194041421077/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7624191194041421077",
+   "slide": 2
+  },
+  "images/banque/yogur-granola-kiwi.jpg": {
+   "source": "banque",
+   "banque": "393ce7f7-bbd5-4c8a-9c0d-dcb385d2227d"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7624191194041421077/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      241,
+      889,
+      598,
+      68
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      254,
+      953,
+      572,
+      68
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "Éramos chicas que comían así,",
+    "t2": "sin saber qué era una caloría"
+   },
+   "en": {
+    "t1": "We were girls who ate like this,",
+    "t2": "with no idea what a calorie was"
+   },
+   "hu": {
+    "t1": "Így ettünk, és azt sem",
+    "t2": "tudtuk, mi az a kalória"
+   },
+   "sr": {
+    "t1": "Bile smo devojke koje su ovako jele,",
+    "t2": "ne znajući šta je kalorija"
+   },
+   "it": {
+    "t1": "Eravamo ragazze che mangiavano così,",
+    "t2": "senza sapere cos'è una caloria"
+   },
+   "ro": {
+    "t1": "Eram fete care mâncau așa,",
+    "t2": "fără să știe ce e o calorie"
+   },
+   "pt-BR": {
+    "t1": "A gente comia assim,",
+    "t2": "sem saber o que era caloria"
+   }
+  },
+  {
+   "image": "images/source/7624191194041421077/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      236,
+      869,
+      609,
+      62
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      228,
+      926,
+      624,
+      67
+     ],
+     "taille": 34
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      269,
+      983,
+      542,
+      62
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "t1": "¿Y cuándo empezamos a comer",
+    "t2": "equilibrado y a saber qué",
+    "t3": "hay en cada plato?"
+   },
+   "en": {
+    "t1": "So when did we start eating",
+    "t2": "balanced and knowing what's",
+    "t3": "on every plate?"
+   },
+   "hu": {
+    "t1": "Mikor kezdtünk el kiegyensúlyozottan",
+    "t2": "enni, és tudni, mi van",
+    "t3": "minden tányéron?"
+   },
+   "sr": {
+    "t1": "Kad smo počele da jedemo",
+    "t2": "izbalansirano i da znamo",
+    "t3": "šta je u svakom tanjiru?"
+   },
+   "it": {
+    "t1": "E quando abbiamo iniziato a mangiare",
+    "t2": "equilibrato e a sapere cosa c'è",
+    "t3": "in ogni piatto?"
+   },
+   "ro": {
+    "t1": "Și când am început să mâncăm",
+    "t2": "echilibrat și să știm ce e",
+    "t3": "în fiecare farfurie?"
+   },
+   "pt-BR": {
+    "t1": "E quando a gente começou a comer",
+    "t2": "equilibrado e a saber o que tem",
+    "t3": "em cada prato?"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/yogur-granola-kiwi.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

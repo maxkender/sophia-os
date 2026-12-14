@@ -1,0 +1,476 @@
+{
+ "id": "rc-033",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7564506096711355666",
+  "vues": 365300,
+  "publie_le": "2025-10-23",
+  "accroche": "dış görünüşü herşey sanan cahiller yüzünden"
+ },
+ "titre": {
+  "es": "dejé de compararme y empecé a cuidarme",
+  "en": "i stopped comparing myself and started taking care of me",
+  "hu": "abbahagytam a hasonlítgatást, és elkezdtem vigyázni magamra",
+  "sr": "prestala sam da se poredim i počela da brinem o sebi",
+  "it": "ho smesso di paragonarmi e ho iniziato a prendermi cura di me",
+  "ro": "m-am oprit din comparat și am început să am grijă de mine",
+  "pt-BR": "parei de me comparar e comecei a me cuidar"
+ },
+ "legendes": {
+  "es": "cuidarte no es castigarte 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #antesydespues",
+  "en": "taking care of yourself isn't punishing yourself 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #beforeandafter",
+  "hu": "vigyázni magadra nem büntetés 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #elotteutana",
+  "sr": "briga o sebi nije kazna 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #preiposle",
+  "it": "prendersi cura di sé non è punirsi 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #primaedopo",
+  "ro": "să ai grijă de tine nu e o pedeapsă 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #inainteșidupă",
+  "pt-BR": "se cuidar não é se castigar 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #antesedepois"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7564506096711355666"
+ },
+ "notes": "Remake de son post à 365,3 k vues (@diyetteyz, 23/10/2025, 2 collages de quatre photos, un mot par ligne au centre), SANS IA : ses photos au pixel près, ses mots en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « dış görünüşü herşey sanan cahiller yüzünden » / « ülkece her gün diyetteyiz » (le regard des autres, un régime de tous les jours) devient, sans honte du corps : « un día dejé de compararme con los demás » / « y ahora como mejor cada día ». La tablette de chocolat de marque floutée en doux. Slide Calyra AJOUTÉE à la fin (un bol de granola de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7564506096711355666/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7564506096711355666",
+   "slide": 1
+  },
+  "images/source/7564506096711355666/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7564506096711355666",
+   "slide": 2
+  },
+  "images/banque/granola-nueces.jpg": {
+   "source": "banque",
+   "banque": "448bce6f-22a0-43a9-bcde-3d80dfc58f83"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7564506096711355666/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      640,
+      1220,
+      240,
+      260
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      410,
+      784,
+      260,
+      58
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      410,
+      844,
+      260,
+      58
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      410,
+      904,
+      260,
+      58
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      410,
+      964,
+      260,
+      58
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      410,
+      1024,
+      260,
+      58
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t6",
+     "type": "etiquette",
+     "box": [
+      410,
+      1084,
+      260,
+      58
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "un día",
+    "t2": "dejé",
+    "t3": "de",
+    "t4": "compararme",
+    "t5": "con",
+    "t6": "los demás"
+   },
+   "en": {
+    "t1": "one day",
+    "t2": "i stopped",
+    "t3": "comparing",
+    "t4": "myself",
+    "t5": "to",
+    "t6": "everyone"
+   },
+   "hu": {
+    "t1": "egy nap",
+    "t2": "abba-",
+    "t3": "hagytam,",
+    "t4": "hogy",
+    "t5": "másokhoz",
+    "t6": "mérjem magam"
+   },
+   "sr": {
+    "t1": "jednog dana",
+    "t2": "sam",
+    "t3": "prestala",
+    "t4": "da se",
+    "t5": "poredim",
+    "t6": "sa drugima"
+   },
+   "it": {
+    "t1": "un giorno",
+    "t2": "ho smesso",
+    "t3": "di",
+    "t4": "paragonarmi",
+    "t5": "agli",
+    "t6": "altri"
+   },
+   "ro": {
+    "t1": "într-o zi",
+    "t2": "m-am",
+    "t3": "oprit",
+    "t4": "să mă",
+    "t5": "compar",
+    "t6": "cu alții"
+   },
+   "pt-BR": {
+    "t1": "um dia",
+    "t2": "eu parei",
+    "t3": "de",
+    "t4": "me comparar",
+    "t5": "com",
+    "t6": "os outros"
+   }
+  },
+  {
+   "image": "images/source/7564506096711355666/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      420,
+      868,
+      240,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      420,
+      930,
+      240,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      420,
+      992,
+      240,
+      60
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "y ahora",
+    "t2": "como mejor",
+    "t3": "cada día"
+   },
+   "en": {
+    "t1": "and now",
+    "t2": "i eat better",
+    "t3": "every day"
+   },
+   "hu": {
+    "t1": "és most",
+    "t2": "jobban eszem",
+    "t3": "minden nap"
+   },
+   "sr": {
+    "t1": "a sad",
+    "t2": "jedem bolje",
+    "t3": "svakog dana"
+   },
+   "it": {
+    "t1": "e adesso",
+    "t2": "mangio meglio",
+    "t3": "ogni giorno"
+   },
+   "ro": {
+    "t1": "și acum",
+    "t2": "mănânc mai bine",
+    "t3": "în fiecare zi"
+   },
+   "pt-BR": {
+    "t1": "e agora",
+    "t2": "como melhor",
+    "t3": "todo dia"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/granola-nueces.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

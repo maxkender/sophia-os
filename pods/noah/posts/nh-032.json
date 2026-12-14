@@ -1,0 +1,548 @@
+{
+ "id": "nh-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+  "vues": 19100,
+  "publie_le": "2026-10-19",
+  "accroche": "5 things smart people quietly stopped doing (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 things smart people quietly stopped doing (neuroscience backed)",
+  "hu": "5 dolog, amit az okos emberek csendben abbahagytak (az idegtudomány szerint)",
+  "sr": "5 stvari koje su pametni ljudi tiho prestali da rade (potvrđeno neuronaukom)",
+  "it": "5 cose che le persone intelligenti hanno smesso di fare (lo dicono le neuroscienze)",
+  "ro": "5 lucruri pe care oamenii deștepți au încetat să le facă (susținut de neuroștiință)",
+  "pt-BR": "5 coisas que pessoas inteligentes pararam de fazer (com base na neurociência)",
+  "tr": "akıllı insanların sessizce bıraktığı 5 şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "smart isn't loud. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az okosság nem hangos. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "pametno nije glasno. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "l'intelligenza non fa rumore. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "deșteptăciunea nu face zgomot. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "inteligência não faz barulho. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "akıllılık gürültü yapmaz. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7575815280899656462"
+ },
+ "images": {
+  "images/source/7698362213672766734/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+   "slide": 1
+  },
+  "images/source/7698362213672766734/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+   "slide": 2
+  },
+  "images/source/7698362213672766734/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+   "slide": 3
+  },
+  "images/source/7698362213672766734/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+   "slide": 4
+  },
+  "images/source/7698362213672766734/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+   "slide": 5
+  },
+  "images/source/7698362213672766734/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698362213672766734",
+   "slide": 6
+  },
+  "images/banque/homme-ordi-recoin.jpg": {
+   "source": "banque",
+   "banque": "1d4d3d7a-0845-4eae-9a9e-3de657adb433"
+  },
+  "images/banque/homme-tel-blanc.jpg": {
+   "source": "banque",
+   "banque": "4704dfc0-1c0d-49f0-afa2-0169fe59ca9d"
+  },
+  "images/banque/homme-costume-rue.jpg": {
+   "source": "banque",
+   "banque": "0f15e8fd-2486-4334-a983-bf8b9702a42d"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 things smart people quietly stopped doing » (19,1 k vues, 19/10), pris après les deux posts de @noah.growth en tête de liste (Bruce Wayne : texte sur un collage de photos ; 7711116557686000902 : format 3:4 refusé par l'atelier). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2 et 4) remplacées par des photos d'hommes de la banque (1d4d3d7a, 4704dfc0, 0f15e8fd) ; l'ordinateur et le bureau gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7698362213672766734/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      566
+     ],
+     "src": "images/banque/homme-ordi-recoin.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1001,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 things smart people\n_quietly stopped_ doing",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 dolog, amit az okos emberek _csendben abbahagytak_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 stvari koje su pametni ljudi _tiho prestali da rade_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose che le persone intelligenti _hanno smesso di fare_",
+    "p": "(lo dicono le neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri pe care oamenii deștepți _au încetat să le facă_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas que pessoas inteligentes _pararam de fazer_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "akıllı insanların _sessizce bıraktığı_ 5 şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7698362213672766734/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      490,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      524,
+      488,
+      518,
+      626
+     ],
+     "src": "images/banque/homme-tel-blanc.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. they stopped _arguing online_",
+    "s": "nobody has ever changed their mind _arguing under a post_",
+    "c": "they save that energy for _things that matter_"
+   },
+   "hu": {
+    "t": "1. abbahagyták _az online vitázást_",
+    "s": "még soha senki nem gondolta meg magát _egy kommentszekcióban_",
+    "c": "ezt az energiát _a fontos dolgokra_ tartogatják"
+   },
+   "sr": {
+    "t": "1. prestali su da _se svađaju na netu_",
+    "s": "niko nikad nije promenio mišljenje _u komentarima_",
+    "c": "tu energiju čuvaju za _stvari koje su bitne_"
+   },
+   "it": {
+    "t": "1. hanno smesso di _litigare online_",
+    "s": "nessuno ha mai cambiato idea _nei commenti_",
+    "c": "quell'energia la tengono per _le cose che contano_"
+   },
+   "ro": {
+    "t": "1. au încetat să _se certe online_",
+    "s": "nimeni nu și-a schimbat vreodată părerea _în comentarii_",
+    "c": "energia asta o păstrează pentru _lucrurile care contează_"
+   },
+   "pt-BR": {
+    "t": "1. pararam de _discutir na internet_",
+    "s": "ninguém nunca mudou de opinião _numa seção de comentários_",
+    "c": "eles guardam essa energia pras _coisas que importam_"
+   },
+   "tr": {
+    "t": "1. _internette tartışmayı_ bıraktılar",
+    "s": "hiç kimse _bir yorum bölümünde_ fikrini değiştirmedi",
+    "c": "o enerjiyi _önemli şeylere_ saklıyorlar"
+   }
+  },
+  {
+   "image": "images/source/7698362213672766734/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      524,
+      488,
+      500,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. they stopped _multitasking_",
+    "s": "your brain can't do two things at once. it switches, and every switch _costs you_",
+    "c": "one task, _then the next_"
+   },
+   "hu": {
+    "t": "2. abbahagyták _a multitaskingot_",
+    "s": "az agyad nem tud egyszerre két dolgot csinálni. váltogat, és minden váltás _kerül valamibe_",
+    "c": "egy feladat, _aztán a következő_"
+   },
+   "sr": {
+    "t": "2. prestali su sa _multitaskingom_",
+    "s": "mozak ne može da radi dve stvari odjednom. prebacuje se, a svako prebacivanje _te košta_",
+    "c": "jedan zadatak, _pa sledeći_"
+   },
+   "it": {
+    "t": "2. hanno smesso di fare _multitasking_",
+    "s": "il cervello non può fare due cose insieme. passa dall'una all'altra, e ogni passaggio _ti costa_",
+    "c": "un compito, _poi il prossimo_"
+   },
+   "ro": {
+    "t": "2. au renunțat la _multitasking_",
+    "s": "creierul nu poate face două lucruri deodată. comută, și fiecare comutare _te costă_",
+    "c": "o sarcină, _apoi următoarea_"
+   },
+   "pt-BR": {
+    "t": "2. pararam de _fazer tudo ao mesmo tempo_",
+    "s": "seu cérebro não faz duas coisas ao mesmo tempo. ele alterna, e cada troca _custa caro_",
+    "c": "uma tarefa, _depois a próxima_"
+   },
+   "tr": {
+    "t": "2. _aynı anda her şeyi yapmayı_ bıraktılar",
+    "s": "beynin aynı anda iki şey yapamaz. geçiş yapar ve her geçişin _bir bedeli var_",
+    "c": "bir iş, _sonra sıradaki_"
+   }
+  },
+  {
+   "image": "images/source/7698362213672766734/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      175
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      410,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      560,
+      490,
+      240
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      530,
+      560,
+      506,
+      626
+     ],
+     "src": "images/banque/homme-costume-rue.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. they stopped _pretending to\nunderstand_",
+    "s": "they ask the question everyone else in the room was _too scared to ask_",
+    "c": "looking smart and getting smart are _not the same thing_"
+   },
+   "hu": {
+    "t": "3. abbahagyták, hogy _úgy tegyenek,\nmintha értenék_",
+    "s": "felteszik azt a kérdést, amit a teremben mindenki más _félt megkérdezni_",
+    "c": "okosnak látszani és okossá válni _nem ugyanaz_"
+   },
+   "sr": {
+    "t": "3. prestali su da _se prave\nda razumeju_",
+    "s": "postave pitanje koje su se svi ostali u prostoriji _plašili da postave_",
+    "c": "izgledati pametno i postati pametan _nije isto_"
+   },
+   "it": {
+    "t": "3. hanno smesso di _fingere\ndi capire_",
+    "s": "fanno la domanda che tutti gli altri nella stanza _avevano paura di fare_",
+    "c": "sembrare intelligenti e diventarlo _non è la stessa cosa_"
+   },
+   "ro": {
+    "t": "3. au încetat să _se prefacă\ncă înțeleg_",
+    "s": "pun întrebarea pe care toți ceilalți din cameră _se temeau s-o pună_",
+    "c": "să pari deștept și să devii deștept _nu e același lucru_"
+   },
+   "pt-BR": {
+    "t": "3. pararam de _fingir\nque entendem_",
+    "s": "eles fazem a pergunta que todo mundo na sala _tinha medo de fazer_",
+    "c": "parecer inteligente e ficar inteligente _não é a mesma coisa_"
+   },
+   "tr": {
+    "t": "3. _anlamış gibi yapmayı_\nbıraktılar",
+    "s": "odadaki herkesin _sormaya korktuğu_ soruyu soruyorlar",
+    "c": "akıllı görünmek ile akıllanmak _aynı şey değil_"
+   }
+  },
+  {
+   "image": "images/source/7698362213672766734/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. they stopped _scrolling in bed_",
+    "s": "the last hour of your day decides how _clear your head_ is the next morning",
+    "c": "i swapped mine for one short lesson on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, then lights off. i feel _sharper than i have in years_"
+   },
+   "hu": {
+    "t": "4. abbahagyták _az ágyban görgetést_",
+    "s": "a nap utolsó órája dönti el, mennyire lesz _tiszta a fejed_ másnap reggel",
+    "c": "az enyémet lecseréltem egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, aztán villanyoltás. _évek óta nem voltam ilyen éles_"
+   },
+   "sr": {
+    "t": "4. prestali su da _skroluju u krevetu_",
+    "s": "poslednji sat u danu odlučuje koliko će ti _glava biti bistra_ sledećeg jutra",
+    "c": "svoj sam zamenio kratkom lekcijom u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, pa gasim svetlo. _godinama nisam bio ovako bistar_"
+   },
+   "it": {
+    "t": "4. hanno smesso di _scrollare a letto_",
+    "s": "l'ultima ora della giornata decide quanto sarà _lucida la tua testa_ la mattina dopo",
+    "c": "io l'ho sostituita con una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, poi luce spenta. _non mi sentivo così lucido da anni_"
+   },
+   "ro": {
+    "t": "4. au încetat să _dea scroll în pat_",
+    "s": "ultima oră din zi decide cât de _limpede îți va fi mintea_ a doua zi",
+    "c": "eu am înlocuit-o cu o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, apoi sting lumina. _n-am mai fost atât de lucid de ani de zile_"
+   },
+   "pt-BR": {
+    "t": "4. pararam de _rolar a tela na cama_",
+    "s": "a última hora do dia decide o quão _clara sua cabeça_ vai estar no dia seguinte",
+    "c": "troquei a minha por uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, depois luz apagada. _não me sinto tão afiado há anos_"
+   },
+   "tr": {
+    "t": "4. _yatakta kaydırmayı_ bıraktılar",
+    "s": "günün son saati, ertesi sabah _kafanın ne kadar net_ olacağını belirler",
+    "c": "benimkini Sophia uygulamasında kısa bir dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika, sonra ışıklar kapalı. _yıllardır bu kadar zinde hissetmemiştim_"
+   }
+  },
+  {
+   "image": "images/source/7698362213672766734/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      500,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. they stopped trying to _look busy_",
+    "s": "a full calendar isn't proof you're smart. often it's proof you _never stopped to think_",
+    "c": "they leave room in the day for _thinking_"
+   },
+   "hu": {
+    "t": "5. abbahagyták, hogy _elfoglaltnak látsszanak_",
+    "s": "a teli naptár nem bizonyítja, hogy okos vagy. gyakran azt bizonyítja, hogy _sosem álltál meg gondolkodni_",
+    "c": "hagynak helyet a napban _a gondolkodásra_"
+   },
+   "sr": {
+    "t": "5. prestali su da _glume zauzetost_",
+    "s": "pun kalendar nije dokaz da si pametan. često je dokaz da _nikad nisi stao da razmisliš_",
+    "c": "ostavljaju prostora u danu za _razmišljanje_"
+   },
+   "it": {
+    "t": "5. hanno smesso di _sembrare impegnati_",
+    "s": "un'agenda piena non prova che sei intelligente. spesso prova che _non ti sei mai fermato a pensare_",
+    "c": "lasciano spazio nella giornata per _pensare_"
+   },
+   "ro": {
+    "t": "5. au încetat să _pară ocupați_",
+    "s": "un calendar plin nu dovedește că ești deștept. adesea dovedește că _nu te-ai oprit să gândești_",
+    "c": "lasă loc în zi pentru _gândire_"
+   },
+   "pt-BR": {
+    "t": "5. pararam de _parecer ocupados_",
+    "s": "uma agenda cheia não prova que você é inteligente. muitas vezes prova que você _nunca parou pra pensar_",
+    "c": "eles deixam espaço no dia pra _pensar_"
+   },
+   "tr": {
+    "t": "5. _meşgul görünmeye_ çalışmayı bıraktılar",
+    "s": "dolu bir takvim akıllı olduğunun kanıtı değil. çoğu zaman _hiç durup düşünmediğinin_ kanıtı",
+    "c": "günlerinde _düşünmeye_ yer bırakırlar"
+   }
+  }
+ ]
+}

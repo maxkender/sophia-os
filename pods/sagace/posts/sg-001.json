@@ -22,7 +22,8 @@
   "bg": "Умения 10/10, които да научиш преди 20",
   "nl": "10/10 vaardigheden om te leren voor je 20e",
   "sv": "10/10 färdigheter att lära sig före 20",
-  "sr": "Veštine 10/10 koje treba naučiti pre 20."
+  "sr": "Veštine 10/10 koje treba naučiti pre 20.",
+  "da": "10/10 færdigheder at lære før du fylder 20"
  },
  "legendes": {
   "fr": "Compétence 10/10 à apprendre avant 20 ans #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -40,7 +41,8 @@
   "bg": "Умения 10/10, които да научиш преди 20 #учисвтикток #саморазвитие #умения",
   "nl": "10/10 vaardigheden om te leren voor je 20e #leerioptiktok #persoonlijkegroei #vaardigheden",
   "sv": "10/10 färdigheter att lära sig före 20 undefined",
-  "sr": "Veštine 10/10 koje treba naučiti pre 20. undefined"
+  "sr": "Veštine 10/10 koje treba naučiti pre 20. undefined",
+  "da": "10/10 færdigheder at lære før du fylder 20 undefined"
  },
  "musique": {
   "titre": "original sound - rithu",
@@ -398,6 +400,28 @@
      },
      {
       "t": "20.",
+      "cap": 169
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "AT LÆRE",
+      "cap": 93
+     },
+     {
+      "t": "FØR",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "20",
       "cap": 169
      }
     ]
@@ -772,6 +796,29 @@
     "sous": [
      "1 sat za učenje"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "STYR",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DIN ØKONOMI"
+    ],
+    "video": {
+     "id": "ZkPqI9qMaQI",
+     "titre": "Økonomi for Begyndere | 3 Tips Til en Sund Privatøkonomi",
+     "chaine": "En krone ad gangen",
+     "vues": "2,5 t. visninger",
+     "date": "4 år siden",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/CQsmNLDs3ISB0E_Dho19owymvw5BUlkNXpKHMlBdu3CXNbn_MyhKLi1WQNM829t_A9lIs4-As7U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
    }
   },
   {
@@ -1143,6 +1190,29 @@
     "sous": [
      "2 sata za učenje"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "LÆR",
+       "couleur": "#66696f"
+      }
+     ],
+     "AT LÆRE"
+    ],
+    "video": {
+     "id": "dDQZFB6wDC8",
+     "titre": "Studieteknik",
+     "chaine": "Supplementkurser",
+     "vues": "4,4 t. visninger",
+     "date": "8 år siden",
+     "duree": "1:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m8PIpY3qVRS1GSwUhXwWx7jHJAUNGp4UMQLtrRf9bV_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timer at lære"
+    ]
    }
   },
   {
@@ -1482,6 +1552,27 @@
     },
     "sous": [
      "5 min dnevno"
+    ]
+   },
+   "da": {
+    "titre": [
+     "FÅ BRED",
+     [
+      {
+       "t": "ALMENVIDEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lektioner skrevet",
+      "af rigtige lærere."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -1854,6 +1945,29 @@
     "sous": [
      "2-3 sata za učenje"
     ]
+   },
+   "da": {
+    "titre": [
+     "HVORDAN MAN",
+     [
+      {
+       "t": "FORHANDLER",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NESFeCo6rj0",
+     "titre": "5 gode råd til forhandlingsteknik | TACK",
+     "chaine": "TACK International Denmark",
+     "vues": "10 t. visninger",
+     "date": "12 år siden",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lntMtxhdU68otUp2Ldwf-avvcMuJjOJq8h_xmxS6TVHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timer at lære"
+    ]
    }
   },
   {
@@ -2225,6 +2339,29 @@
     "sous": [
      "Vežbanje nekoliko dana"
     ]
+   },
+   "da": {
+    "titre": [
+     "TAL FORAN",
+     [
+      {
+       "t": "ANDRE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Vl_dPxZkrQY",
+     "titre": "Rhetors råd #4 – Tag kontrol over din nervøsitet",
+     "chaine": "Rhetor - rådgivende retorikere",
+     "vues": "691 visninger",
+     "date": "6 år siden",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvm2_Jog5cJLPL6_OL54dBQ6qsSE7G4bnS1ed26AUKxQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "træning over flere dage"
+    ]
    }
   },
   {
@@ -2595,6 +2732,29 @@
     },
     "sous": [
      "30 min za učenje"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LÆR",
+     [
+      {
+       "t": "AT LAVE MAD",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CO_ucFyOpxE",
+     "titre": "Lær at lave FRIKADELLER | med Umut",
+     "chaine": "Umut Sakarya",
+     "vues": "178 t. visninger",
+     "date": "3 år siden",
+     "duree": "7:36",
+     "avatar": "https://yt3.ggpht.com/eDrAUOCbV1GVmLfuvtuebnh0gNkuWGjoaJWyrdEnjJajQD31KdkSuw2O2y6hnJXEphAlfx6Mig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
     ]
    }
   }

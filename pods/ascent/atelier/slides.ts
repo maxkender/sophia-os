@@ -105,6 +105,9 @@ export type Bloc = {
   moyen?: boolean;
   /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
   capitales?: boolean;
+  /** Ses listes à niveaux : une ligne qui commence par `marque` a sa puce (ou, `numero`, le mot suivant : « 1. »)
+   *  à `decalage` em du bord, son texte à `retrait` em. */
+  niveaux?: { marque: string; puce?: string; numero?: boolean; decalage: number; retrait: number }[];
 };
 export type Slide = {
   image: string;
@@ -465,7 +468,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; italique: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string; finLigne?: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string; xPuce?: number; finLigne?: boolean };
 
 // Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
 let grec = false;
@@ -543,11 +546,14 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
     const forcees = mots(titre ? p.slice(3) : p);
     for (const [fi, ms0] of forcees.entries()) {
       // Une ligne qui commence par « • » : une puce, ses lignes suivantes en retrait (comme les siennes).
-      const puce = ms0[0]?.mot === "•";
-      const numero = puce && bloc.puce === "numéro";
-      const etiquette = numero ? ms0[1]?.mot : undefined;
+      // Ses listes à niveaux (REACHER, 14/12) : la marque du niveau en tête de ligne (« № 1. », « ◦ »).
+      const niv = bloc.niveaux?.find((n) => ms0[0]?.mot === n.marque);
+      const puce = !!niv || ms0[0]?.mot === "•";
+      const numero = niv ? !!niv.numero : puce && bloc.puce === "numéro";
+      const etiquette = numero ? ms0[1]?.mot : niv?.puce;
       const ms = puce ? ms0.slice(numero ? 2 : 1) : ms0;
-      const retrait = puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
+      const retrait = niv ? niv.retrait * taille : puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
+      const xPuce = niv ? niv.decalage * taille : undefined;
       const largeur = bloc.largeur - retrait;
       const coupees: Mot[][] = [];
       let cur: Mot[] = [];
@@ -570,7 +576,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       }
       for (const [ci, c] of coupees.entries()) {
         if (largeurMots(ctx, c, taille, titre) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined, finLigne: ci === coupees.length - 1 });
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined, xPuce, finLigne: ci === coupees.length - 1 });
       }
     }
   }
@@ -706,7 +712,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
       if (li.puce) {
         ctx.font = fonte({ gras: false, italique: false }, false, li.taille);
         ctx.fillStyle = coul;
-        ctx.fillText(li.etiquette ?? b.puce ?? "·", b.x + (b.decalagePuce ?? 0.25) * li.taille, y);
+        ctx.fillText(li.etiquette ?? b.puce ?? "·", b.x + (li.xPuce ?? (b.decalagePuce ?? 0.25) * li.taille), y);
       }
       // Justifié : l'espace manquant réparti entre les mots (sauf la dernière ligne d'une ligne forcée).
       let extra = 0;

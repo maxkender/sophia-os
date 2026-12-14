@@ -14,10 +14,32 @@
  },
  "notes": "Déclinaison G1 de tg-067 (famille gagnante de la boîte du 14/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-100). Slide Calyra (repas b8668d7e, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-amandier). Les autres : images existantes.",
  "titre": {
-  "en": "10/10 weird hobbies to make you dangerously confident"
+  "en": "10/10 weird hobbies to make you dangerously confident",
+  "bg": "10/10 странни хобита за опасна самоувереност",
+  "cs": "10/10 divných koníčků pro nebezpečné sebevědomí",
+  "de": "10/10 seltsame hobbys, die dich gefährlich selbstbewusst machen",
+  "es-419": "10/10 pasatiempos raros que te hacen peligrosamente seguro",
+  "fr": "10/10 loisirs bizarres qui te rendent dangereusement sûr de toi",
+  "hu": "10/10 fura hobbi, amitől veszélyesen magabiztos leszel",
+  "it": "10/10 hobby strani che ti rendono pericolosamente sicuro",
+  "lv": "10/10 dīvaini hobiji bīstamai pašpārliecībai",
+  "pt-BR": "10/10 hobbies estranhos para ficar muito confiante",
+  "sr": "10/10 čudnih hobija zbog kojih si opasno samouveren",
+  "tr": "10/10 garip hobi: tehlikeli özgüven"
  },
  "legendes": {
-  "en": "#confidence #hobbies #brain #selfimprovement #neuroscience"
+  "en": "#confidence #hobbies #brain #selfimprovement #neuroscience",
+  "bg": "#увереност #хобита #мозък #саморазвитие #невронаука",
+  "cs": "#sebevedomi #hobby #mozek #sebezlepseni #neuroveda",
+  "de": "#selbstvertrauen #hobbys #gehirn #selbstverbesserung #neurowissenschaft",
+  "es-419": "#confianza #pasatiempos #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#confiance #loisirs #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#magabiztosság #hobbi #agy #önfejlesztés #idegtudomány",
+  "it": "#sicurezza #hobby #cervello #crescitapersonale #neuroscienze",
+  "lv": "#pašpārliecība #hobiji #smadzenes #pašattīstība #neirozinatne",
+  "pt-BR": "#confianca #hobbies #cerebro #desenvolvimentopessoal #neurociencia",
+  "sr": "#samopouzdanje #hobi #mozak #samorazvoj #neuronauka",
+  "tr": "#özgüven #hobi #beyin #kendinigeliştir #nörobilim"
  },
  "banque": {
   "images/banque/repas-100.jpg": "b8668d7e-f100-4732-ab39-5d8f42637196",
@@ -30,6 +52,50 @@
    "en": {
     "titre": "10/10 weird hobbies to make\nyou dangerously confident",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 странни хобита за\nопасна самоувереност",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 divných koníčků\npro nebezpečné sebevědomí",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 seltsame hobbys, die dich\ngefährlich sicher machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "10/10 pasatiempos raros que te\nhacen peligrosamente seguro",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs bizarres qui te\nrendent dangereusement sûr",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 fura hobbi, amitől\nveszélyesen magabiztos leszel",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby strani che ti\nrendono pericolosamente sicuro",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 dīvaini hobiji\nbīstamai pašpārliecībai",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies estranhos para\nficar muito confiante",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 čudnih hobija zbog\nkojih si opasno samouveren",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 garip hobi:\ntehlikeli özgüven",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +111,94 @@
      "speaking for two minutes to a small group shows you the fear passes, and it passes faster each time"
     ],
     "chute": "most cities have a free club"
+   },
+   "bg": {
+    "nom": "клуб за публично говорене",
+    "accroche": "_две минути_, _зала_ и микрофон",
+    "colonne": [
+     "две минути пред малка група показват, че страхът минава, и минава все по-бързо"
+    ],
+    "chute": "повечето градове имат безплатен клуб"
+   },
+   "cs": {
+    "nom": "klub veřejného mluvení",
+    "accroche": "_dvě minuty_, _sál_ a mikrofon",
+    "colonne": [
+     "dvě minuty mluvení před malou skupinou ukážou, že strach přejde, a pokaždé rychleji"
+    ],
+    "chute": "většina měst má klub zdarma"
+   },
+   "de": {
+    "nom": "ein rednerclub",
+    "accroche": "_zwei minuten_, ein _raum_ und ein mikro",
+    "colonne": [
+     "zwei minuten vor einer kleinen gruppe zu sprechen zeigt dir, dass die angst vergeht, und jedes mal schneller"
+    ],
+    "chute": "die meisten städte haben einen kostenlosen club"
+   },
+   "es-419": {
+    "nom": "un club de oratoria",
+    "accroche": "_dos minutos_, un _salón_ y un micrófono",
+    "colonne": [
+     "hablar dos minutos ante un grupo pequeño te muestra que el miedo pasa, y cada vez más rápido"
+    ],
+    "chute": "la mayoría de las ciudades tiene un club gratis"
+   },
+   "fr": {
+    "nom": "un club d'éloquence",
+    "accroche": "_deux minutes_, une _salle_ et un micro",
+    "colonne": [
+     "parler deux minutes devant un petit groupe te montre que la peur passe, et de plus en plus vite"
+    ],
+    "chute": "la plupart des villes ont un club gratuit"
+   },
+   "hu": {
+    "nom": "szónoklati klub",
+    "accroche": "_két perc_, egy _terem_ és egy mikrofon",
+    "colonne": [
+     "ha két percig beszélsz egy kis csoportnak, látod, hogy a félelem elmúlik, és minden alkalommal gyorsabban"
+    ],
+    "chute": "sok városban van ingyenes klub"
+   },
+   "it": {
+    "nom": "un club di public speaking",
+    "accroche": "_due minuti_, una _sala_ e un microfono",
+    "colonne": [
+     "parlare due minuti davanti a un piccolo gruppo ti mostra che la paura passa, e ogni volta più in fretta"
+    ],
+    "chute": "la maggior parte delle città ha un club gratuito"
+   },
+   "lv": {
+    "nom": "publiskās runas klubs",
+    "accroche": "_divas minūtes_, _telpa_ un mikrofons",
+    "colonne": [
+     "divas minūtes runāt nelielai grupai parāda, ka bailes pāriet, un pāriet arvien ātrāk"
+    ],
+    "chute": "lielākajā daļā pilsētu ir bezmaksas klubs"
+   },
+   "pt-BR": {
+    "nom": "um clube de oratória",
+    "accroche": "_dois minutos_, uma _sala_ e um microfone",
+    "colonne": [
+     "falar dois minutos para um grupo pequeno mostra que o medo passa, e passa mais rápido a cada vez"
+    ],
+    "chute": "muitas cidades têm um clube gratuito"
+   },
+   "sr": {
+    "nom": "klub za govorništvo",
+    "accroche": "_dva minuta_, _sala_ i mikrofon",
+    "colonne": [
+     "govor od dva minuta pred malom grupom pokazuje da strah prolazi, i to brže svaki put"
+    ],
+    "chute": "mnogi gradovi imaju besplatan klub"
+   },
+   "tr": {
+    "nom": "konuşma kulübü",
+    "accroche": "_iki dakika_, bir _oda_ ve mikrofon",
+    "colonne": [
+     "küçük bir gruba iki dakika konuşmak korkunun geçtiğini ve her seferinde daha hızlı geçtiğini gösterir"
+    ],
+    "chute": "çoğu şehirde ücretsiz bir kulüp var"
    }
   },
   {
@@ -61,6 +215,105 @@
      "i look at how it turned out with the calyra app, and at what's in it"
     ],
     "chute": "a green curry from scratch"
+   },
+   "bg": {
+    "nom": "готвене на труден рецепт",
+    "accroche": "_рецепта_, която те _плаши_",
+    "colonne": [
+     "довършеното ястие, което си мислел за твърде трудно, доказва, че можеш да научиш почти всичко, бавно",
+     "гледам как е излязло и какво има в него с приложението calyra"
+    ],
+    "chute": "зелено къри от нулата"
+   },
+   "cs": {
+    "nom": "vaření něčeho těžkého",
+    "accroche": "_recept_, který tě _děsí_",
+    "colonne": [
+     "dokončit jídlo, které se zdálo moc těžké, dokazuje, že se skoro cokoli naučíš, pomalu",
+     "v aplikaci calyra se dívám, jak to dopadlo a co v tom je"
+    ],
+    "chute": "zelené kari od nuly"
+   },
+   "de": {
+    "nom": "etwas schwieriges kochen",
+    "accroche": "ein _rezept_, das dir _angst_ macht",
+    "colonne": [
+     "ein gericht zu schaffen, das du für zu schwer hieltest, beweist, dass du fast alles lernen kannst, langsam",
+     "ich schaue mit der calyra-app, wie es geworden ist und was drin steckt"
+    ],
+    "chute": "ein grünes curry von grund auf"
+   },
+   "es-419": {
+    "nom": "cocinar algo difícil",
+    "accroche": "una _receta_ que te _da miedo_",
+    "colonne": [
+     "terminar un platillo que creías demasiado difícil prueba que puedes aprender casi cualquier cosa, despacio",
+     "miro cómo quedó con la app calyra, y qué lleva"
+    ],
+    "chute": "un curry verde desde cero"
+   },
+   "fr": {
+    "nom": "cuisiner un plat difficile",
+    "accroche": "une _recette_ qui te _fait peur_",
+    "colonne": [
+     "réussir un plat que tu croyais trop dur prouve que tu peux presque tout apprendre, doucement",
+     "je regarde ce que ça a donné avec l'appli calyra, et ce qu'il y a dedans"
+    ],
+    "chute": "un curry vert fait maison"
+   },
+   "hu": {
+    "nom": "valami nehéz főzése",
+    "accroche": "egy _recept_, ami _megijeszt_",
+    "colonne": [
+     "ha befejezel egy ételt, amit túl nehéznek hittél, bizonyítod, hogy szinte bármit meg tudsz tanulni, lassan",
+     "a calyra alkalmazással nézem meg, hogyan sikerült, és mi van benne"
+    ],
+    "chute": "egy zöld curry a nulláról"
+   },
+   "it": {
+    "nom": "cucinare qualcosa di difficile",
+    "accroche": "una _ricetta_ che ti _spaventa_",
+    "colonne": [
+     "finire un piatto che pensavi troppo difficile dimostra che puoi imparare quasi tutto, piano piano",
+     "guardo com'è venuto con l'app calyra, e cosa c'è dentro"
+    ],
+    "chute": "un curry verde fatto da zero"
+   },
+   "lv": {
+    "nom": "gatavo ko grūtu",
+    "accroche": "_recepte_, kas tevi _biedē_",
+    "colonne": [
+     "pabeigts ēdiens, ko uzskatīji par pārāk grūtu, pierāda, ka gandrīz visu var iemācīties, lēnām",
+     "lietotnē calyra skatos, kā sanāca un kas tajā ir"
+    ],
+    "chute": "zaļais karijs no nulles"
+   },
+   "pt-BR": {
+    "nom": "cozinhar algo difícil",
+    "accroche": "uma _receita_ que _assusta_",
+    "colonne": [
+     "terminar um prato que parecia difícil demais prova que dá para aprender quase tudo, devagar",
+     "olho como ficou com o app calyra, e o que tem nele"
+    ],
+    "chute": "um curry verde do zero"
+   },
+   "sr": {
+    "nom": "kuvanje nečeg teškog",
+    "accroche": "_recept_ koji te _plaši_",
+    "colonne": [
+     "završiti jelo za koje si mislio da je pretežko dokazuje da možeš naučiti skoro sve, polako",
+     "gledam kako je ispalo aplikacijom calyra, i šta ima u njemu"
+    ],
+    "chute": "zeleni kari od nule"
+   },
+   "tr": {
+    "nom": "zor bir şey pişirmek",
+    "accroche": "seni _korkutan_ bir _tarif_",
+    "colonne": [
+     "çok zor sandığın bir yemeği bitirmek, neredeyse her şeyi yavaşça öğrenebileceğini kanıtlar",
+     "nasıl olduğuna ve içinde ne olduğuna calyra uygulamasıyla bakıyorum"
+    ],
+    "chute": "sıfırdan yeşil köri"
    }
   },
   {
@@ -76,6 +329,94 @@
      "each route finished is proof that scary things can be solved one move at a time"
     ],
     "chute": "beginner nights are common at climbing gyms"
+   },
+   "bg": {
+    "nom": "катерене",
+    "accroche": "_вярвай_ на краката си, вярвай на _себе си_",
+    "colonne": [
+     "всеки завършен маршрут е доказателство, че страшните неща се решават ход по ход"
+    ],
+    "chute": "в залите за катерене има вечери за начинаещи"
+   },
+   "cs": {
+    "nom": "lezení",
+    "accroche": "_věř_ svým nohám, věř _sobě_",
+    "colonne": [
+     "každá dokončená cesta je důkaz, že děsivé věci se dají vyřešit krok po kroku"
+    ],
+    "chute": "lezecké stěny mívají večery pro začátečníky"
+   },
+   "de": {
+    "nom": "klettern",
+    "accroche": "vertrau deinen _füßen_, vertrau _dir_",
+    "colonne": [
+     "jede geschaffte route beweist, dass beängstigende dinge sich schritt für schritt lösen lassen"
+    ],
+    "chute": "kletterhallen haben oft anfängerabende"
+   },
+   "es-419": {
+    "nom": "escalar",
+    "accroche": "confía en tus _pies_, confía en _ti_",
+    "colonne": [
+     "cada ruta terminada prueba que las cosas que dan miedo se resuelven un movimiento a la vez"
+    ],
+    "chute": "los gimnasios de escalada suelen tener noches para principiantes"
+   },
+   "fr": {
+    "nom": "l'escalade",
+    "accroche": "fais _confiance_ à tes pieds, à _toi_",
+    "colonne": [
+     "chaque voie terminée prouve que les choses effrayantes se résolvent un mouvement à la fois"
+    ],
+    "chute": "les salles d'escalade proposent souvent des soirées débutants"
+   },
+   "hu": {
+    "nom": "falmászás",
+    "accroche": "bízz a _lábadban_, bízz _magadban_",
+    "colonne": [
+     "minden teljesített útvonal bizonyítja, hogy a félelmetes dolgok egy-egy mozdulattal megoldhatók"
+    ],
+    "chute": "a mászótermekben gyakoriak a kezdő esték"
+   },
+   "it": {
+    "nom": "l'arrampicata",
+    "accroche": "fidati dei tuoi _piedi_, fidati di _te_",
+    "colonne": [
+     "ogni via finita dimostra che le cose che fanno paura si risolvono una mossa alla volta"
+    ],
+    "chute": "le palestre di arrampicata hanno spesso serate per principianti"
+   },
+   "lv": {
+    "nom": "kāpšana",
+    "accroche": "_uzticies_ savām kājām, uzticies _sev_",
+    "colonne": [
+     "katrs pabeigts maršruts pierāda, ka biedējošas lietas atrisinās gājiens pa gājienam"
+    ],
+    "chute": "kāpšanas zālēs bieži ir vakari iesācējiem"
+   },
+   "pt-BR": {
+    "nom": "escalada",
+    "accroche": "confie nos _pés_, confie em _você_",
+    "colonne": [
+     "cada via concluída prova que coisas assustadoras se resolvem um movimento de cada vez"
+    ],
+    "chute": "academias de escalada costumam ter noites para iniciantes"
+   },
+   "sr": {
+    "nom": "penjanje",
+    "accroche": "veruj svojim _nogama_, veruj _sebi_",
+    "colonne": [
+     "svaki završen smer dokaz je da se zastrašujuće stvari rešavaju jednim po jednim pokretom"
+    ],
+    "chute": "u penjalištima su česte večeri za početnike"
+   },
+   "tr": {
+    "nom": "tırmanış",
+    "accroche": "ayaklarına _güven_, kendine _güven_",
+    "colonne": [
+     "biten her rota, korkutan şeylerin hamle hamle çözülebileceğinin kanıtı"
+    ],
+    "chute": "tırmanış salonlarında başlangıç geceleri sık"
    }
   },
   {
@@ -92,6 +433,105 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "stay as long as you like in front of one painting"
+   },
+   "bg": {
+    "nom": "музей сам",
+    "accroche": "няма кого да _впечатляваш_, няма какво да _доказваш_",
+    "colonne": [
+     "обикалянето на галерия сам, със собствено темпо, е тих начин да се довериш на вкуса си",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "стой колкото искаш пред една картина"
+   },
+   "cs": {
+    "nom": "muzeum o samotě",
+    "accroche": "není koho _ohromit_, není co _dokazovat_",
+    "colonne": [
+     "procházet galerii o samotě vlastním tempem je tichý způsob, jak věřit svému vkusu",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "zůstaň u jednoho obrazu, jak dlouho chceš"
+   },
+   "de": {
+    "nom": "allein ins museum gehen",
+    "accroche": "niemand zu _beeindrucken_, nichts zu _beweisen_",
+    "colonne": [
+     "allein und im eigenen tempo durch eine galerie zu schlendern ist ein ruhiger weg, deinem geschmack zu vertrauen",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "bleib so lange vor einem gemälde, wie du willst"
+   },
+   "es-419": {
+    "nom": "ir solo a un museo",
+    "accroche": "nadie a quien _impresionar_, nada que _demostrar_",
+    "colonne": [
+     "recorrer una galería solo, a tu ritmo, es una forma tranquila de confiar en tu gusto",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "quédate el tiempo que quieras frente a una sola pintura"
+   },
+   "fr": {
+    "nom": "visiter un musée seul",
+    "accroche": "personne à _impressionner_, rien à _prouver_",
+    "colonne": [
+     "flâner seul dans une galerie, à ton rythme, est une façon tranquille de faire confiance à ton goût",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "reste autant que tu veux devant un seul tableau"
+   },
+   "hu": {
+    "nom": "egyedül a múzeumban",
+    "accroche": "senkit sem kell _lenyűgözni_, semmit sem kell _bizonyítani_",
+    "colonne": [
+     "egy galériában egyedül, a saját tempódban sétálni csendes módja annak, hogy megbízz az ízlésedben",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "maradj, ameddig csak akarsz egy festmény előtt"
+   },
+   "it": {
+    "nom": "visitare un museo da solo",
+    "accroche": "nessuno da _impressionare_, niente da _dimostrare_",
+    "colonne": [
+     "girare in una galleria da soli, con i tuoi tempi, è un modo tranquillo di fidarti del tuo gusto",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "resta quanto vuoi davanti a un solo quadro"
+   },
+   "lv": {
+    "nom": "muzejs vienatnē",
+    "accroche": "nav kam _iepatikties_, nav ko _pierādīt_",
+    "colonne": [
+     "klīst pa galeriju vienatnē, savā tempā, ir kluss veids, kā uzticēties savai gaumei",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "paliec pie vienas gleznas, cik gribi"
+   },
+   "pt-BR": {
+    "nom": "visitar um museu sozinho",
+    "accroche": "ninguém para _impressionar_, nada a _provar_",
+    "colonne": [
+     "passear por uma galeria sozinho, no seu ritmo, é um jeito calmo de confiar no seu gosto",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "fique o quanto quiser diante de um quadro"
+   },
+   "sr": {
+    "nom": "poseta muzeju sam",
+    "accroche": "nema koga da _impresioniraš_, ništa da _dokazuješ_",
+    "colonne": [
+     "lutati galerijom sam, svojim tempom, tih je način da veruješ svom ukusu",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "ostani koliko hoćeš ispred jedne slike"
+   },
+   "tr": {
+    "nom": "müzeye tek başına gitmek",
+    "accroche": "_etkilenecek_ kimse yok, _kanıtlanacak_ bir şey yok",
+    "colonne": [
+     "bir galeride kendi hızında tek başına dolaşmak zevkine güvenmenin sessiz bir yolu",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "bir tablonun önünde istediğin kadar kal"
    }
   },
   {
@@ -107,6 +547,94 @@
      "laughing at your own drops in public builds a thick skin quickly"
     ],
     "chute": "bring three balls to the park"
+   },
+   "bg": {
+    "nom": "жонглиране публично",
+    "accroche": "изпускането е _целта_",
+    "colonne": [
+     "да се смееш на собствените си падания на публично място бързо те прави по-дебелокож"
+    ],
+    "chute": "вземи три топки в парка"
+   },
+   "cs": {
+    "nom": "žonglování na veřejnosti",
+    "accroche": "upouštět míčky je _smysl_",
+    "colonne": [
+     "smích nad vlastními pády na veřejnosti rychle otužuje"
+    ],
+    "chute": "vezmi do parku tři míčky"
+   },
+   "de": {
+    "nom": "öffentlich jonglieren",
+    "accroche": "bälle fallen lassen ist _der punkt_",
+    "colonne": [
+     "über die eigenen fehler in der öffentlichkeit zu lachen macht schnell dickhäutig"
+    ],
+    "chute": "bring drei bälle in den park"
+   },
+   "es-419": {
+    "nom": "hacer malabares en público",
+    "accroche": "que se caigan las pelotas es _el punto_",
+    "colonne": [
+     "reírte de tus propias caídas en público te hace piel dura rápido"
+    ],
+    "chute": "lleva tres pelotas al parque"
+   },
+   "fr": {
+    "nom": "jongler en public",
+    "accroche": "laisser tomber les balles, c'est _le but_",
+    "colonne": [
+     "rire de tes propres ratés en public te forge vite une peau épaisse"
+    ],
+    "chute": "apporte trois balles au parc"
+   },
+   "hu": {
+    "nom": "zsonglőrködés nyilvánosan",
+    "accroche": "az elejtés _a lényeg_",
+    "colonne": [
+     "ha nyilvánosan nevetsz a saját elejtéseiden, gyorsan vastag bőrt növesztesz"
+    ],
+    "chute": "vigyél három labdát a parkba"
+   },
+   "it": {
+    "nom": "fare giocoleria in pubblico",
+    "accroche": "far cadere le palline è _il punto_",
+    "colonne": [
+     "ridere dei tuoi errori in pubblico ti fa una pelle dura in fretta"
+    ],
+    "chute": "porta tre palline al parco"
+   },
+   "lv": {
+    "nom": "žonglēšana publiski",
+    "accroche": "nomest bumbas ir _mērķis_",
+    "colonne": [
+     "smieties par savām nometām bumbām publiski ātri uzaudzē bieztu ādu"
+    ],
+    "chute": "paņem trīs bumbas uz parku"
+   },
+   "pt-BR": {
+    "nom": "malabarismo em público",
+    "accroche": "deixar cair é _o objetivo_",
+    "colonne": [
+     "rir das próprias quedas em público cria casca grossa rápido"
+    ],
+    "chute": "leve três bolinhas ao parque"
+   },
+   "sr": {
+    "nom": "žongliranje pred ljudima",
+    "accroche": "ispuštanje je _poenta_",
+    "colonne": [
+     "smejati se sopstvenim ispuštanjima pred ljudima brzo gradi debelu kožu"
+    ],
+    "chute": "ponesi tri loptice u park"
+   },
+   "tr": {
+    "nom": "herkesin önünde hokkabazlık",
+    "accroche": "topu düşürmek _işin kendisi_",
+    "colonne": [
+     "herkesin önünde kendi düşürmelerine gülmek hızla kalın bir deri kazandırır"
+    ],
+    "chute": "parka üç top götür"
    }
   }
  ]

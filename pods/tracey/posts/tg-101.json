@@ -14,10 +14,32 @@
  },
  "notes": "Déclinaison G1 de tg-062 (famille gagnante de la boîte du 14/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-101). Slide Calyra (repas 3c2d1bdc, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-cascade). Les autres : images existantes.",
  "titre": {
-  "en": "5 weird hobbies to get smarter in your free time"
+  "en": "5 weird hobbies to get smarter in your free time",
+  "bg": "5 странни хобита, за да умнееш в свободното време",
+  "cs": "5 divných koníčků, jak zchytřet ve volném čase",
+  "de": "5 seltsame hobbys, mit denen du in deiner freizeit schlauer wirst",
+  "es-419": "5 pasatiempos raros para ser más listo en tu tiempo libre",
+  "fr": "5 loisirs bizarres pour être plus malin en temps libre",
+  "hu": "5 fura hobbi, amitől okosabb leszel a szabadidődben",
+  "it": "5 hobby strani per diventare più intelligenti nel tempo libero",
+  "lv": "5 dīvaini hobiji, lai kļūtu gudrāks brīvlaikā",
+  "pt-BR": "5 hobbies estranhos para ficar mais esperto no tempo livre",
+  "sr": "5 čudnih hobija da postaneš pametniji u slobodno vreme",
+  "tr": "boş zamanda zekileşmek için 5 garip hobi"
  },
  "legendes": {
-  "en": "#brain #hobbies #learning #selfimprovement #neuroscience"
+  "en": "#brain #hobbies #learning #selfimprovement #neuroscience",
+  "bg": "#мозък #хобита #учене #саморазвитие #невронаука",
+  "cs": "#mozek #hobby #učení #sebezlepseni #neuroveda",
+  "de": "#gehirn #hobbys #lernen #selbstverbesserung #neurowissenschaft",
+  "es-419": "#cerebro #pasatiempos #aprendizaje #crecimientopersonal #neurociencia",
+  "fr": "#cerveau #loisirs #apprentissage #developpementpersonnel #neurosciences",
+  "hu": "#agy #hobbi #tanulás #önfejlesztés #idegtudomány",
+  "it": "#cervello #hobby #apprendimento #crescitapersonale #neuroscienze",
+  "lv": "#smadzenes #hobiji #mācīšanās #pašattīstība #neirozinatne",
+  "pt-BR": "#cerebro #hobbies #aprendizado #desenvolvimentopessoal #neurociencia",
+  "sr": "#mozak #hobi #ucenje #samorazvoj #neuronauka",
+  "tr": "#beyin #hobi #öğrenme #kendinigeliştir #nörobilim"
  },
  "banque": {
   "images/banque/repas-101.jpg": "3c2d1bdc-159f-4010-b314-f9330b29c6ec",
@@ -30,6 +52,50 @@
    "en": {
     "titre": "5 weird hobbies to get\nsmarter in your free time",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 странни хобита, за да\nумнееш в свободното време",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 divných koníčků, jak\nzchytřet ve volném čase",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 seltsame hobbys, mit denen\ndu schlauer wirst",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "5 pasatiempos raros para ser\nmás listo en tu tiempo libre",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 loisirs bizarres pour être\nplus malin en temps libre",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 fura hobbi, amitől okosabb\nleszel a szabadidődben",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 hobby strani per diventare\npiù svegli nel tempo libero",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 dīvaini hobiji, lai\nkļūtu gudrāks brīvlaikā",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 hobbies estranhos para ficar\nmais esperto no tempo livre",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "5 čudnih hobija da postaneš\npametniji u slobodno vreme",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "boş zamanda zekileşmek\niçin 5 garip hobi",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +111,94 @@
      "crosswords train word recall and lateral thinking, and every filled square is a small win"
     ],
     "chute": "start with the easy ones, then move up"
+   },
+   "bg": {
+    "nom": "кръстословици",
+    "accroche": "_подсказка_ и _празно_ поле",
+    "colonne": [
+     "кръстословиците тренират припомнянето на думи и страничното мислене, а всяко попълнено квадратче е малка победа"
+    ],
+    "chute": "почни с лесните, после качвай"
+   },
+   "cs": {
+    "nom": "křížovky",
+    "accroche": "_nápověda_ a _prázdné_ políčko",
+    "colonne": [
+     "křížovky trénují vybavování slov a laterální myšlení a každé vyplněné políčko je malé vítězství"
+    ],
+    "chute": "začni lehkými, pak stoupej"
+   },
+   "de": {
+    "nom": "kreuzworträtsel",
+    "accroche": "ein _hinweis_ und _ein feld_ zum füllen",
+    "colonne": [
+     "kreuzworträtsel trainieren das wortgedächtnis und das quer-denken, und jedes gefüllte feld ist ein kleiner sieg"
+    ],
+    "chute": "fang mit den leichten an und steiger dich"
+   },
+   "es-419": {
+    "nom": "crucigramas",
+    "accroche": "una _pista_ y _un hueco_ por llenar",
+    "colonne": [
+     "los crucigramas entrenan la memoria de palabras y el pensamiento lateral, y cada casilla llena es una pequeña victoria"
+    ],
+    "chute": "empieza por los fáciles y ve subiendo"
+   },
+   "fr": {
+    "nom": "les mots croisés",
+    "accroche": "un _indice_ et _une case_ à remplir",
+    "colonne": [
+     "les mots croisés entraînent la mémoire des mots et la pensée latérale, et chaque case remplie est une petite victoire"
+    ],
+    "chute": "commence par les faciles, puis monte"
+   },
+   "hu": {
+    "nom": "keresztrejtvény",
+    "accroche": "egy _meghatározás_ és egy _üres_ hely",
+    "colonne": [
+     "a keresztrejtvény a szavak előhívását és az oldalirányú gondolkodást edzi, és minden kitöltött négyzet egy kis győzelem"
+    ],
+    "chute": "kezdd a könnyűekkel, aztán fokozatosan"
+   },
+   "it": {
+    "nom": "le parole crociate",
+    "accroche": "una _definizione_ e _una casella_ da riempire",
+    "colonne": [
+     "le parole crociate allenano il richiamo delle parole e il pensiero laterale, e ogni casella riempita è una piccola vittoria"
+    ],
+    "chute": "parti dalle facili, poi sali"
+   },
+   "lv": {
+    "nom": "krustvārdu mīklas",
+    "accroche": "_norāde_ un _tukša_ rūtiņa",
+    "colonne": [
+     "krustvārdi trenē vārdu atcerēšanos un sānisku domāšanu, un katra aizpildīta rūtiņa ir maza uzvara"
+    ],
+    "chute": "sāc ar vieglajām, tad kāp augstāk"
+   },
+   "pt-BR": {
+    "nom": "palavras cruzadas",
+    "accroche": "uma _dica_ e _um vazio_ para preencher",
+    "colonne": [
+     "palavras cruzadas treinam a memória de palavras e o pensamento lateral, e cada quadradinho preenchido é uma pequena vitória"
+    ],
+    "chute": "comece pelas fáceis e vá subindo"
+   },
+   "sr": {
+    "nom": "ukrštene reči",
+    "accroche": "jedan _opis_ i _prazno_ polje",
+    "colonne": [
+     "ukrštene reči treniraju prisećanje reči i bočno razmišljanje, a svako popunjeno polje je mala pobeda"
+    ],
+    "chute": "počni s lakim, pa idi više"
+   },
+   "tr": {
+    "nom": "bulmaca",
+    "accroche": "bir _ipucu_ ve doldurulacak _boşluk_",
+    "colonne": [
+     "çapraz bulmacalar kelime hatırlamayı ve yan düşünmeyi çalıştırır, dolan her kare küçük bir zafer"
+    ],
+    "chute": "kolaylarla başla, sonra yüksel"
    }
   },
   {
@@ -61,6 +215,105 @@
      "i do it with the calyra app and it takes seconds per meal"
     ],
     "chute": "just notice patterns, no judging"
+   },
+   "bg": {
+    "nom": "седмица записани ястия",
+    "accroche": "_седмица_ _данни_ за теб",
+    "colonne": [
+     "записването на яденето за една седмица те учи на повече за навиците ти от всяка книга",
+     "правя го с приложението calyra и отнема секунди за ястие"
+    ],
+    "chute": "само забелязвай модели, без съд"
+   },
+   "cs": {
+    "nom": "týdenní záznam jídel",
+    "accroche": "_týden_ _dat_ o tobě",
+    "colonne": [
+     "zapisovat, co jíš, týden tě naučí o návycích víc než jakákoli kniha",
+     "dělám to v aplikaci calyra a na jedno jídlo to zabere vteřiny"
+    ],
+    "chute": "jen si všímej vzorců, bez soudů"
+   },
+   "de": {
+    "nom": "eine woche essen aufschreiben",
+    "accroche": "eine _woche_ _daten_ über dich",
+    "colonne": [
+     "eine woche lang aufzuschreiben, was du isst, lehrt dich mehr über deine gewohnheiten als jedes buch",
+     "ich mache das mit der calyra-app, und es dauert nur sekunden pro mahlzeit"
+    ],
+    "chute": "achte einfach auf muster, ohne zu urteilen"
+   },
+   "es-419": {
+    "nom": "anotar una semana de comidas",
+    "accroche": "una _semana_ de _datos_ sobre ti",
+    "colonne": [
+     "anotar lo que comes durante una semana te enseña más sobre tus hábitos que cualquier libro",
+     "lo hago con la app calyra y toma segundos por comida"
+    ],
+    "chute": "solo nota los patrones, sin juzgar"
+   },
+   "fr": {
+    "nom": "suivre une semaine de repas",
+    "accroche": "une _semaine_ de _données_ sur toi",
+    "colonne": [
+     "noter ce que tu manges pendant une semaine t'apprend plus sur tes habitudes que n'importe quel livre",
+     "je le fais avec l'appli calyra et ça prend quelques secondes par repas"
+    ],
+    "chute": "remarque juste les tendances, sans te juger"
+   },
+   "hu": {
+    "nom": "egy hét étkezésének követése",
+    "accroche": "egy _hétnyi_ _adat_ rólad",
+    "colonne": [
+     "ha egy hétig leírod, mit eszel, többet tanulsz a szokásaidról, mint bármelyik könyvből",
+     "a calyra alkalmazással csinálom, és étkezésenként pár másodperc"
+    ],
+    "chute": "csak a mintákat figyeld, ítélkezés nélkül"
+   },
+   "it": {
+    "nom": "segnare una settimana di pasti",
+    "accroche": "una _settimana_ di _dati_ su di te",
+    "colonne": [
+     "annotare cosa mangi per una settimana ti insegna sulle tue abitudini più di qualsiasi libro",
+     "lo faccio con l'app calyra e ci vogliono pochi secondi a pasto"
+    ],
+    "chute": "nota solo gli schemi, senza giudicare"
+   },
+   "lv": {
+    "nom": "nedēļas maltīšu uzskaite",
+    "accroche": "_nedēļa_ ar _datiem_ par tevi",
+    "colonne": [
+     "pierakstīt, ko ēd, nedēļu iemāca vairāk par taviem ieradumiem nekā jebkura grāmata",
+     "daru to lietotnē calyra, un tas aizņem sekundes uz maltīti"
+    ],
+    "chute": "tikai pamani likumsakarības, bez sprieduma"
+   },
+   "pt-BR": {
+    "nom": "registrar uma semana de comida",
+    "accroche": "uma _semana_ de _dados_ sobre você",
+    "colonne": [
+     "anotar o que você come por uma semana ensina mais sobre seus hábitos do que qualquer livro",
+     "faço isso com o app calyra e leva segundos por refeição"
+    ],
+    "chute": "só observe padrões, sem julgar"
+   },
+   "sr": {
+    "nom": "praćenje obroka nedelju dana",
+    "accroche": "_nedelja_ _podataka_ o tebi",
+    "colonne": [
+     "beleženje onoga što jedeš nedelju dana nauči te više o navikama nego bilo koja knjiga",
+     "radim to aplikacijom calyra i traje nekoliko sekundi po obroku"
+    ],
+    "chute": "samo primećuj obrasce, bez osuđivanja"
+   },
+   "tr": {
+    "nom": "bir haftalık öğün takibi",
+    "accroche": "senin hakkında _bir haftalık_ _veri_",
+    "colonne": [
+     "bir hafta yediklerini kaydetmek sana alışkanlıkların hakkında her kitaptan fazlasını öğretir",
+     "bunu calyra uygulamasıyla yapıyorum, öğün başına birkaç saniye sürüyor"
+    ],
+    "chute": "sadece örüntüleri fark et, yargılama"
    }
   },
   {
@@ -76,6 +329,94 @@
      "learning a few birds by sight and sound sharpens attention and memory, and the garden suddenly feels alive"
     ],
     "chute": "start with five birds near you"
+   },
+   "bg": {
+    "nom": "наблюдение на птици",
+    "accroche": "научи _имената_ на това, което е _навън_",
+    "colonne": [
+     "разпознаването на няколко птици по вид и глас изостря вниманието и паметта, а градината изведнъж оживява"
+    ],
+    "chute": "започни с пет птици до теб"
+   },
+   "cs": {
+    "nom": "pozorování ptáků",
+    "accroche": "uč se _pojmenovat_, co je _venku_",
+    "colonne": [
+     "poznat pár ptáků podle vzhledu a hlasu zostřuje pozornost i paměť a zahrada najednou ožije"
+    ],
+    "chute": "začni pěti ptáky ve svém okolí"
+   },
+   "de": {
+    "nom": "vögel beobachten",
+    "accroche": "lerne zu _benennen_, was _draußen_ ist",
+    "colonne": [
+     "ein paar vögel nach aussehen und klang zu lernen schärft aufmerksamkeit und gedächtnis, und der garten wirkt plötzlich lebendig"
+    ],
+    "chute": "fang mit fünf vögeln in deiner nähe an"
+   },
+   "es-419": {
+    "nom": "observar aves",
+    "accroche": "aprende a _nombrar_ lo que hay _afuera_",
+    "colonne": [
+     "aprender unas cuantas aves por vista y canto agudiza la atención y la memoria, y el jardín de pronto se siente vivo"
+    ],
+    "chute": "empieza con cinco aves cerca de ti"
+   },
+   "fr": {
+    "nom": "l'observation des oiseaux",
+    "accroche": "apprends à _nommer_ ce qui est _dehors_",
+    "colonne": [
+     "apprendre quelques oiseaux à la vue et au chant aiguise l'attention et la mémoire, et le jardin devient soudain vivant"
+    ],
+    "chute": "commence par cinq oiseaux près de chez toi"
+   },
+   "hu": {
+    "nom": "madármegfigyelés",
+    "accroche": "tanuld _megnevezni_, ami _kint_ van",
+    "colonne": [
+     "ha pár madarat látásról és hangról megismersz, élesedik a figyelmed és az emlékezeted, és a kert életre kel"
+    ],
+    "chute": "kezdd öt közeli madárral"
+   },
+   "it": {
+    "nom": "il birdwatching",
+    "accroche": "impara a _nominare_ ciò che c'è _fuori_",
+    "colonne": [
+     "imparare qualche uccello a vista e a canto affina attenzione e memoria, e il giardino sembra all'improvviso vivo"
+    ],
+    "chute": "parti da cinque uccelli vicino a te"
+   },
+   "lv": {
+    "nom": "putnu vērošana",
+    "accroche": "iemācies _nosaukt_, kas ir _ārā_",
+    "colonne": [
+     "dažu putnu atpazīšana pēc izskata un skaņas asina uzmanību un atmiņu, un dārzs pēkšņi ataust"
+    ],
+    "chute": "sāc ar piecām putnu sugām savā apkārtnē"
+   },
+   "pt-BR": {
+    "nom": "observação de aves",
+    "accroche": "aprenda a _nomear_ o que está _lá fora_",
+    "colonne": [
+     "conhecer algumas aves pela vista e pelo canto afina atenção e memória, e o jardim ganha vida"
+    ],
+    "chute": "comece com cinco aves perto de você"
+   },
+   "sr": {
+    "nom": "posmatranje ptica",
+    "accroche": "nauči da _imenuješ_ šta je _napolju_",
+    "colonne": [
+     "upoznati nekoliko ptica po izgledu i glasu izoštrava pažnju i pamćenje, a bašta oživi"
+    ],
+    "chute": "počni s pet ptica u blizini"
+   },
+   "tr": {
+    "nom": "kuş gözlemi",
+    "accroche": "dışarıdakilerin _adını_ öğren",
+    "colonne": [
+     "birkaç kuşu görüntüsüyle ve sesiyle tanımak dikkati ve belleği keskinleştirir, bahçe birden canlanır"
+    ],
+    "chute": "yakınındaki beş kuşla başla"
    }
   },
   {
@@ -92,6 +433,105 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "learn three symbols this week"
+   },
+   "bg": {
+    "nom": "символи в картините",
+    "accroche": "_череп_, _куче_, _огледало_",
+    "colonne": [
+     "старите картини крият символи със значения, а няколко от тях превръщат всеки музей в загадка",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ],
+    "chute": "научи три символа тази седмица"
+   },
+   "cs": {
+    "nom": "symboly v obrazech",
+    "accroche": "_lebka_, _pes_, _zrcadlo_",
+    "colonne": [
+     "staré obrazy skrývají symboly s významem a pár z nich promění každé muzeum v hádanku",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "nauč se tento týden tři symboly"
+   },
+   "de": {
+    "nom": "symbole in gemälden entdecken",
+    "accroche": "ein _totenkopf_, ein _hund_, ein _spiegel_",
+    "colonne": [
+     "alte gemälde verstecken symbole mit bedeutung, und ein paar davon zu kennen macht jedes museum zum rätsel",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ],
+    "chute": "lern diese woche drei symbole"
+   },
+   "es-419": {
+    "nom": "encontrar símbolos en pinturas",
+    "accroche": "una _calavera_, un _perro_, un _espejo_",
+    "colonne": [
+     "las pinturas antiguas esconden símbolos con significado, y conocer unos cuantos convierte cada museo en un acertijo",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "aprende tres símbolos esta semana"
+   },
+   "fr": {
+    "nom": "les symboles dans les tableaux",
+    "accroche": "un _crâne_, un _chien_, un _miroir_",
+    "colonne": [
+     "les vieux tableaux cachent des symboles chargés de sens, et en connaître quelques-uns transforme chaque musée en énigme",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ],
+    "chute": "apprends trois symboles cette semaine"
+   },
+   "hu": {
+    "nom": "szimbólumok festményeken",
+    "accroche": "egy _koponya_, egy _kutya_, egy _tükör_",
+    "colonne": [
+     "a régi festmények jelentéses szimbólumokat rejtenek, és párat megtanulva minden múzeum rejtvénnyé válik",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "tanulj meg három szimbólumot a héten"
+   },
+   "it": {
+    "nom": "i simboli nei quadri",
+    "accroche": "un _teschio_, un _cane_, uno _specchio_",
+    "colonne": [
+     "i quadri antichi nascondono simboli con significati, e conoscerne qualcuno trasforma ogni museo in un enigma",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ],
+    "chute": "impara tre simboli questa settimana"
+   },
+   "lv": {
+    "nom": "simboli gleznās",
+    "accroche": "_galvaskauss_, _suns_, _spogulis_",
+    "colonne": [
+     "vecās gleznās slēpjas simboli ar nozīmi, un daži no tiem pārvērš katru muzeju par mīklu",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ],
+    "chute": "šonedēļ iemācies trīs simbolus"
+   },
+   "pt-BR": {
+    "nom": "achar símbolos em quadros",
+    "accroche": "uma _caveira_, um _cão_, um _espelho_",
+    "colonne": [
+     "quadros antigos escondem símbolos com significados, e aprender alguns transforma todo museu num quebra-cabeça",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "aprenda três símbolos esta semana"
+   },
+   "sr": {
+    "nom": "traženje simbola na slikama",
+    "accroche": "_lobanja_, _pas_, _ogledalo_",
+    "colonne": [
+     "stare slike kriju simbole sa značenjem, a kad naučiš nekoliko, svaki muzej postaje zagonetka",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "nauči tri simbola ove nedelje"
+   },
+   "tr": {
+    "nom": "tablolarda semboller",
+    "accroche": "bir _kafatası_, bir _köpek_, bir _ayna_",
+    "colonne": [
+     "eski tablolar anlamlı semboller saklar, birkaçını öğrenmek her müzeyi bir bulmacaya çevirir",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ],
+    "chute": "bu hafta üç sembol öğren"
    }
   },
   {
@@ -107,6 +547,94 @@
      "following a plan with tiny pieces trains patience and spatial thinking at once"
     ],
     "chute": "a first kit costs about $20"
+   },
+   "bg": {
+    "nom": "сглобяване на макет",
+    "accroche": "_дребни_ части, _голям_ резултат",
+    "colonne": [
+     "следването на план с мънички части тренира търпението и пространственото мислене наведнъж"
+    ],
+    "chute": "първият комплект струва около $20"
+   },
+   "cs": {
+    "nom": "stavba modelu",
+    "accroche": "_drobné_ díly, _velký_ výsledek",
+    "colonne": [
+     "postupovat podle plánu s drobnými díly trénuje trpělivost a prostorové myšlení najednou"
+    ],
+    "chute": "první sada stojí kolem $20"
+   },
+   "de": {
+    "nom": "ein modell bauen",
+    "accroche": "_kleine_ teile, ein _großes_ ergebnis",
+    "colonne": [
+     "einem plan mit winzigen teilen zu folgen trainiert geduld und räumliches denken zugleich"
+    ],
+    "chute": "ein erstes set kostet etwa 20 $"
+   },
+   "es-419": {
+    "nom": "armar una maqueta",
+    "accroche": "piezas _pequeñas_, un resultado _grande_",
+    "colonne": [
+     "seguir un plan con piezas diminutas entrena la paciencia y el pensamiento espacial a la vez"
+    ],
+    "chute": "un primer kit cuesta unos 20 $"
+   },
+   "fr": {
+    "nom": "construire une maquette",
+    "accroche": "de _petites_ pièces, un _grand_ résultat",
+    "colonne": [
+     "suivre un plan avec de minuscules pièces entraîne la patience et la pensée spatiale en même temps"
+    ],
+    "chute": "un premier kit coûte environ 20 $"
+   },
+   "hu": {
+    "nom": "makettépítés",
+    "accroche": "_apró_ darabok, _nagy_ eredmény",
+    "colonne": [
+     "ha apró darabokból követsz egy tervet, egyszerre edzed a türelmet és a térlátást"
+    ],
+    "chute": "egy első készlet körülbelül $20"
+   },
+   "it": {
+    "nom": "costruire un modellino",
+    "accroche": "pezzi _piccoli_, un risultato _grande_",
+    "colonne": [
+     "seguire un piano con pezzi minuscoli allena pazienza e pensiero spaziale insieme"
+    ],
+    "chute": "un primo kit costa circa 20 $"
+   },
+   "lv": {
+    "nom": "modeļa būvēšana",
+    "accroche": "_sīkas_ detaļas, _liels_ rezultāts",
+    "colonne": [
+     "plāna ievērošana ar sīkām detaļām vienlaikus trenē pacietību un telpisko domāšanu"
+    ],
+    "chute": "pirmais komplekts maksā ap $20"
+   },
+   "pt-BR": {
+    "nom": "montar uma maquete",
+    "accroche": "peças _pequenas_, um resultado _grande_",
+    "colonne": [
+     "seguir um plano com peças minúsculas treina paciência e raciocínio espacial ao mesmo tempo"
+    ],
+    "chute": "um primeiro kit custa uns $20"
+   },
+   "sr": {
+    "nom": "sklapanje makete",
+    "accroche": "_sitni_ delovi, _veliki_ rezultat",
+    "colonne": [
+     "praćenje plana sa sitnim delovima trenira strpljenje i prostorno mišljenje istovremeno"
+    ],
+    "chute": "prvi komplet košta oko $20"
+   },
+   "tr": {
+    "nom": "maket yapmak",
+    "accroche": "_küçük_ parçalar, _büyük_ sonuç",
+    "colonne": [
+     "küçücük parçalarla bir plan izlemek sabrı ve uzamsal düşünmeyi aynı anda çalıştırır"
+    ],
+    "chute": "ilk set yaklaşık $20"
    }
   }
  ]

@@ -14,10 +14,32 @@
  },
  "notes": "Déclinaison G2 de tg-070 (famille gagnante de la boîte du 14/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-097). Slide Calyra (repas 099a6c92, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-jardin). Les autres : images existantes.",
  "titre": {
-  "en": "5 ways to make studying easier with adhd"
+  "en": "5 ways to make studying easier with adhd",
+  "bg": "5 начина да учиш по-лесно с adhd",
+  "cs": "5 způsobů, jak se s adhd učit snáz",
+  "de": "5 wege, das lernen mit adhs leichter zu machen",
+  "es-419": "5 formas de hacer más fácil estudiar con tdah",
+  "fr": "5 façons de rendre les études plus faciles avec le tdah",
+  "hu": "5 mód, hogy könnyebb legyen tanulni adhd-val",
+  "it": "5 modi per rendere lo studio più facile con l'adhd",
+  "lv": "5 veidi, kā mācīties vieglāk ar adhd",
+  "pt-BR": "5 jeitos de estudar mais fácil com tdah",
+  "sr": "5 načina da ti učenje bude lakše uz adhd",
+  "tr": "adhd varken öğrenmeyi kolaylaştıran 5 yol"
  },
  "legendes": {
-  "en": "#adhd #studying #brain #studytips #neuroscience"
+  "en": "#adhd #studying #brain #studytips #neuroscience",
+  "bg": "#adhd #учене #мозък #съвети #невронаука",
+  "cs": "#adhd #učení #mozek #tipynaučení #neuroveda",
+  "de": "#adhs #lernen #gehirn #lerntipps #neurowissenschaft",
+  "es-419": "#tdah #estudio #cerebro #tipsdeestudio #neurociencia",
+  "fr": "#tdah #etudes #cerveau #astucesetudes #neurosciences",
+  "hu": "#adhd #tanulás #agy #tanulástippek #idegtudomány",
+  "it": "#adhd #studio #cervello #consigliperlostudio #neuroscienze",
+  "lv": "#adhd #mācības #smadzenes #mācībunoslēpumi #neirozinatne",
+  "pt-BR": "#adhd #estudos #cerebro #dicasdeestudo #neurociencia",
+  "sr": "#adhd #ucenje #mozak #savetizaucenje #neuronauka",
+  "tr": "#adhd #ders #beyin #çalışmataktikleri #nörobilim"
  },
  "banque": {
   "images/banque/repas-097.jpg": "099a6c92-279c-4a1d-955a-5468ef69b55c",
@@ -30,6 +52,50 @@
    "en": {
     "titre": "5 ways to make studying\neasier with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 начина да учиш\nпо-лесно с adhd",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 způsobů, jak se\ns adhd učit snáz",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 wege, das lernen mit\nadhs leichter zu machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "5 formas de hacer más fácil\nestudiar con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 façons de rendre les études\nplus faciles avec le tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 mód, hogy könnyebb legyen\ntanulni adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 modi per rendere lo studio\npiù facile con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 veidi, kā mācīties\nvieglāk ar adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 jeitos de estudar mais\nfácil com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "5 načina da ti učenje\nbude lakše uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "adhd varken öğrenmeyi\nkolaylaştıran 5 yol",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +111,94 @@
      "a café's steady hum covers distracting silence, and being out of your room makes studying feel like an outing"
     ],
     "chute": "one cup, one chapter"
+   },
+   "bg": {
+    "nom": "учене в кафене",
+    "accroche": "фонов _шум_, тих _фокус_",
+    "colonne": [
+     "постоянното жужене в кафенето запълва досадната тишина, а извън стаята ученето прилича на излизане"
+    ],
+    "chute": "едно кафе, една глава"
+   },
+   "cs": {
+    "nom": "učení v kavárně",
+    "accroche": "hluk v _pozadí_, klidné _soustředění_",
+    "colonne": [
+     "stálý hukot kavárny přehluší rušivé ticho a učení mimo pokoj působí jako výlet"
+    ],
+    "chute": "jeden šálek, jedna kapitola"
+   },
+   "de": {
+    "nom": "im café lernen",
+    "accroche": "_geräuschkulisse_ im hintergrund, ruhiger _fokus_",
+    "colonne": [
+     "das gleichmäßige gemurmel im café überdeckt die ablenkende stille, und raus aus deinem zimmer fühlt sich lernen wie ein ausflug an"
+    ],
+    "chute": "eine tasse, ein kapitel"
+   },
+   "es-419": {
+    "nom": "estudiar en un café",
+    "accroche": "un _murmullo_ de fondo, un _enfoque_ tranquilo",
+    "colonne": [
+     "el zumbido constante de un café tapa el silencio que distrae, y salir de tu cuarto hace que estudiar se sienta como una salida"
+    ],
+    "chute": "una taza, un capítulo"
+   },
+   "fr": {
+    "nom": "étudier dans un café",
+    "accroche": "un _brouhaha_ de fond, une _concentration_ calme",
+    "colonne": [
+     "le bourdonnement régulier d'un café couvre le silence qui distrait, et sortir de ta chambre donne à l'étude un air de sortie"
+    ],
+    "chute": "une tasse, un chapitre"
+   },
+   "hu": {
+    "nom": "tanulás kávézóban",
+    "accroche": "háttérzaj, nyugodt _fókusz_",
+    "colonne": [
+     "a kávézó egyenletes zsongása elnyomja a zavaró csendet, és a szobádon kívül a tanulás egy kis kiruccanásnak tűnik"
+    ],
+    "chute": "egy kávé, egy fejezet"
+   },
+   "it": {
+    "nom": "studiare in un caffè",
+    "accroche": "un _brusio_ di fondo, una _concentrazione_ calma",
+    "colonne": [
+     "il mormorio costante di un caffè copre il silenzio che distrae, e uscire dalla tua stanza fa sembrare lo studio una gita"
+    ],
+    "chute": "una tazza, un capitolo"
+   },
+   "lv": {
+    "nom": "mācies kafejnīcā",
+    "accroche": "fona _troksnis_, mierīga _uzmanība_",
+    "colonne": [
+     "kafejnīcas vienmērīgā dūkoņa aizsedz traucējošo klusumu, un mācības ārpus istabas šķiet kā izbrauciens"
+    ],
+    "chute": "viena krūze, viena nodaļa"
+   },
+   "pt-BR": {
+    "nom": "estudar em um café",
+    "accroche": "_barulhinho_ de fundo, _foco_ tranquilo",
+    "colonne": [
+     "o zum-zum constante de um café cobre o silêncio que distrai, e sair do quarto faz o estudo parecer um passeio"
+    ],
+    "chute": "uma xícara, um capítulo"
+   },
+   "sr": {
+    "nom": "učenje u kafiću",
+    "accroche": "žamor u pozadini, miran _fokus_",
+    "colonne": [
+     "ravnomeran žamor kafića prekriva tišinu koja odvlači pažnju, a van sobe učenje liči na izlazak"
+    ],
+    "chute": "jedna šolja, jedno poglavlje"
+   },
+   "tr": {
+    "nom": "kafede ders çalış",
+    "accroche": "arka plan _uğultusu_, sakin _odak_",
+    "colonne": [
+     "kafenin düzenli uğultusu rahatsız eden sessizliği örter, odadan çıkmak da dersi bir gezi gibi yapar"
+    ],
+    "chute": "bir fincan, bir bölüm"
    }
   },
   {
@@ -61,6 +215,105 @@
      "i check what's in my breakfast jar with the calyra app, to make sure it has some protein"
     ],
     "chute": "oats, yoghurt and fruit, made the night before"
+   },
+   "bg": {
+    "nom": "яж преди да учиш",
+    "accroche": "първо _яж_, учи _по-дълго_",
+    "colonne": [
+     "пълноценно ядене преди да започнеш значи, че няма да търсиш закуски на всеки десет минути",
+     "гледам какво има в бурканчето ми със закуска с приложението calyra, за да е с малко протеин"
+    ],
+    "chute": "овес, кисело мляко и плодове от снощи"
+   },
+   "cs": {
+    "nom": "najez se před učením",
+    "accroche": "_nejdřív_ jez, učíš se _déle_",
+    "colonne": [
+     "pořádné jídlo před začátkem znamená, že nebudeš každých deset minut hledat něco k snědku",
+     "v aplikaci calyra se dívám, co mám ve snídaňové sklenici, aby v ní byly nějaké bílkoviny"
+    ],
+    "chute": "ovesné vločky, jogurt a ovoce z večera"
+   },
+   "de": {
+    "nom": "essen vor dem lernen",
+    "accroche": "iss _zuerst_, lerne _länger_",
+    "colonne": [
+     "eine richtige mahlzeit vor dem start bedeutet, dass du nicht alle zehn minuten nach snacks suchst",
+     "ich schaue mit der calyra-app, was in meinem frühstücksglas steckt, und prüfe, ob etwas eiweiß drin ist"
+    ],
+    "chute": "haferflocken, joghurt und obst, am abend vorher gemacht"
+   },
+   "es-419": {
+    "nom": "comer antes de estudiar",
+    "accroche": "come _primero_, estudia _más tiempo_",
+    "colonne": [
+     "una comida de verdad antes de empezar evita que busques botanas cada diez minutos",
+     "miro qué hay en mi frasco del desayuno con la app calyra, para checar que tenga algo de proteína"
+    ],
+    "chute": "avena, yogur y fruta, preparados la noche anterior"
+   },
+   "fr": {
+    "nom": "manger avant d'étudier",
+    "accroche": "mange _d'abord_, étudie _plus longtemps_",
+    "colonne": [
+     "un vrai repas avant de commencer t'évite de chercher un en-cas toutes les dix minutes",
+     "je regarde ce qu'il y a dans mon bocal du matin avec l'appli calyra, pour vérifier qu'il y a des protéines"
+    ],
+    "chute": "flocons d'avoine, yaourt et fruits, préparés la veille"
+   },
+   "hu": {
+    "nom": "egyél tanulás előtt",
+    "accroche": "előbb _egyél_, aztán tanulj _tovább_",
+    "colonne": [
+     "egy rendes étkezés indulás előtt azt jelenti, hogy nem harapnivalót keresel tízpercenként",
+     "a calyra alkalmazással nézem meg, mi van a reggeli üvegemben, hogy van-e benne fehérje"
+    ],
+    "chute": "zab, joghurt és gyümölcs, előző este elkészítve"
+   },
+   "it": {
+    "nom": "mangiare prima di studiare",
+    "accroche": "mangia _prima_, studia _più a lungo_",
+    "colonne": [
+     "un pasto vero prima di cominciare ti evita di cercare snack ogni dieci minuti",
+     "guardo cosa c'è nel mio barattolo della colazione con l'app calyra, per controllare che ci sia un po' di proteine"
+    ],
+    "chute": "fiocchi d'avena, yogurt e frutta, preparati la sera prima"
+   },
+   "lv": {
+    "nom": "ēd pirms mācībām",
+    "accroche": "_vispirms_ ēd, mācies _ilgāk_",
+    "colonne": [
+     "rūpīga maltīte pirms sākšanas nozīmē, ka tu nemeklēsi uzkodas ik pēc desmit minūtēm",
+     "lietotnē calyra skatos, kas ir manā brokastu burciņā, lai tajā būtu nedaudz olbaltumvielu"
+    ],
+    "chute": "auzas, jogurts un augļi, sagatavoti vakarā"
+   },
+   "pt-BR": {
+    "nom": "comer antes de estudar",
+    "accroche": "coma _primeiro_, estude _mais_",
+    "colonne": [
+     "uma refeição de verdade antes de começar evita que você procure lanche a cada dez minutos",
+     "olho o que tem no meu pote de café da manhã com o app calyra, para ver se tem proteína"
+    ],
+    "chute": "aveia, iogurte e fruta, preparados na noite anterior"
+   },
+   "sr": {
+    "nom": "jedi pre učenja",
+    "accroche": "prvo _jedi_, pa uči _duže_",
+    "colonne": [
+     "pravi obrok pre početka znači da ne tražiš grickalice na svakih deset minuta",
+     "gledam šta ima u mom tegli za doručak aplikacijom calyra, da vidim ima li proteina"
+    ],
+    "chute": "ovsene pahuljice, jogurt i voće, spremljeni prethodne večeri"
+   },
+   "tr": {
+    "nom": "çalışmadan önce ye",
+    "accroche": "_önce_ ye, _daha uzun_ çalış",
+    "colonne": [
+     "başlamadan önce düzgün bir öğün yemek, her on dakikada atıştırmalık aramayacağın anlamına gelir",
+     "kahvaltı kavanozumdakilere calyra uygulamasıyla bakıp biraz protein olduğundan emin oluyorum"
+    ],
+    "chute": "bir gece önceden yulaf, yoğurt ve meyve"
    }
   },
   {
@@ -76,6 +329,94 @@
      "when everyone around you is focused, focus is contagious, and leaving feels awkward"
     ],
     "chute": "pick a table, not a sofa"
+   },
+   "bg": {
+    "nom": "учене в библиотека",
+    "accroche": "_стая_, в която всички _работят_",
+    "colonne": [
+     "когато всички около теб са съсредоточени, фокусът е заразен, а да си тръгнеш е неудобно"
+    ],
+    "chute": "избери маса, не диван"
+   },
+   "cs": {
+    "nom": "učení v knihovně",
+    "accroche": "_místnost_, kde všichni _pracují_",
+    "colonne": [
+     "když jsou kolem tebe všichni soustředění, soustředění je nakažlivé a odejít je trapné"
+    ],
+    "chute": "vyber stůl, ne gauč"
+   },
+   "de": {
+    "nom": "in der bibliothek lernen",
+    "accroche": "ein _raum_, in dem alle _arbeiten_",
+    "colonne": [
+     "wenn alle um dich herum konzentriert sind, steckt das an, und zu gehen fühlt sich komisch an"
+    ],
+    "chute": "such dir einen tisch, kein sofa"
+   },
+   "es-419": {
+    "nom": "estudiar en una biblioteca",
+    "accroche": "un _lugar_ donde todos _trabajan_",
+    "colonne": [
+     "cuando todos a tu alrededor están concentrados, la concentración se contagia, y irte se siente raro"
+    ],
+    "chute": "elige una mesa, no un sillón"
+   },
+   "fr": {
+    "nom": "étudier en bibliothèque",
+    "accroche": "une _salle_ où tout le monde _travaille_",
+    "colonne": [
+     "quand tout le monde autour de toi est concentré, la concentration est contagieuse, et partir paraît gênant"
+    ],
+    "chute": "choisis une table, pas un canapé"
+   },
+   "hu": {
+    "nom": "tanulás könyvtárban",
+    "accroche": "egy _terem_, ahol mindenki _dolgozik_",
+    "colonne": [
+     "ha körülötted mindenki koncentrál, a fókusz ragadós, és elmenni kínos lenne"
+    ],
+    "chute": "válassz asztalt, ne kanapét"
+   },
+   "it": {
+    "nom": "studiare in biblioteca",
+    "accroche": "una _sala_ dove tutti _lavorano_",
+    "colonne": [
+     "quando tutti intorno a te sono concentrati, la concentrazione è contagiosa, e andarsene sembra strano"
+    ],
+    "chute": "scegli un tavolo, non un divano"
+   },
+   "lv": {
+    "nom": "mācies bibliotēkā",
+    "accroche": "_telpa_, kur visi _strādā_",
+    "colonne": [
+     "kad visi apkārt ir koncentrējušies, koncentrēšanās ir lipīga, un aiziet šķiet neērti"
+    ],
+    "chute": "izvēlies galdu, nevis dīvānu"
+   },
+   "pt-BR": {
+    "nom": "estudar numa biblioteca",
+    "accroche": "uma _sala_ onde todo mundo está _trabalhando_",
+    "colonne": [
+     "quando todos ao redor estão focados, o foco contagia, e sair dá até vergonha"
+    ],
+    "chute": "escolha uma mesa, não um sofá"
+   },
+   "sr": {
+    "nom": "učenje u biblioteci",
+    "accroche": "_prostorija_ u kojoj svi _rade_",
+    "colonne": [
+     "kad su svi oko tebe skoncentrisani, fokus je zarazan, a odlazak je nezgodan"
+    ],
+    "chute": "izaberi sto, ne kauč"
+   },
+   "tr": {
+    "nom": "kütüphanede çalış",
+    "accroche": "herkesin _çalıştığı_ bir _oda_",
+    "colonne": [
+     "çevrendeki herkes odaklandığında odak bulaşıcıdır, kalkıp gitmek de tuhaf gelir"
+    ],
+    "chute": "kanepe değil masa seç"
    }
   },
   {
@@ -92,6 +433,105 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "one painting per chapter"
+   },
+   "bg": {
+    "nom": "картина за всяка глава",
+    "accroche": "по една _картина_ на _глава_",
+    "colonne": [
+     "след всяка глава един поглед към картина дава на мозъка ти чиста почивка преди следващата част",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "по една картина на глава"
+   },
+   "cs": {
+    "nom": "obraz ke každé kapitole",
+    "accroche": "jeden _obraz_ na _kapitolu_",
+    "colonne": [
+     "po každé kapitole pohled na obraz dá mozku čistou pauzu před další částí",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jeden obraz na kapitolu"
+   },
+   "de": {
+    "nom": "ein gemälde pro kapitel",
+    "accroche": "ein _bild_ pro _kapitel_",
+    "colonne": [
+     "nach jedem kapitel gibt dir ein blick auf ein gemälde eine echte pause, bevor der nächste abschnitt kommt",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein gemälde pro kapitel"
+   },
+   "es-419": {
+    "nom": "una pintura por capítulo",
+    "accroche": "una _imagen_ por _capítulo_",
+    "colonne": [
+     "después de cada capítulo, una mirada a una pintura le da a tu cerebro una pausa de verdad antes de la siguiente parte",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "una pintura por capítulo"
+   },
+   "fr": {
+    "nom": "un tableau par chapitre",
+    "accroche": "une _image_ par _chapitre_",
+    "colonne": [
+     "après chaque chapitre, un coup d'œil à un tableau offre à ton cerveau une vraie pause avant la partie suivante",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "un tableau par chapitre"
+   },
+   "hu": {
+    "nom": "egy festmény minden fejezethez",
+    "accroche": "egy _kép_ _fejezetenként_",
+    "colonne": [
+     "minden fejezet után egy pillantás egy festményre tiszta szünetet ad az agyadnak a következő rész előtt",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy festmény fejezetenként"
+   },
+   "it": {
+    "nom": "un quadro per capitolo",
+    "accroche": "un'_immagine_ per _capitolo_",
+    "colonne": [
+     "dopo ogni capitolo, uno sguardo a un quadro dà al tuo cervello una vera pausa prima della parte successiva",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "un quadro per capitolo"
+   },
+   "lv": {
+    "nom": "glezna katrai nodaļai",
+    "accroche": "viena _glezna_ katrai _nodaļai_",
+    "colonne": [
+     "pēc katras nodaļas skatiens uz gleznu dod smadzenēm tīru pauzi pirms nākamās daļas",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena glezna katrai nodaļai"
+   },
+   "pt-BR": {
+    "nom": "um quadro por capítulo",
+    "accroche": "uma _imagem_ por _capítulo_",
+    "colonne": [
+     "depois de cada capítulo, olhar um quadro dá ao cérebro uma pausa limpa antes da próxima parte",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "um quadro por capítulo"
+   },
+   "sr": {
+    "nom": "jedna slika za svako poglavlje",
+    "accroche": "jedna _slika_ po _poglavlju_",
+    "colonne": [
+     "posle svakog poglavlja jedan pogled na sliku daje mozgu čistu pauzu pre sledećeg dela",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna slika po poglavlju"
+   },
+   "tr": {
+    "nom": "her bölüm için bir tablo",
+    "accroche": "her _bölüme_ bir _resim_",
+    "colonne": [
+     "her bölümden sonra bir tabloya bakmak, sonraki kısımdan önce beynine temiz bir mola verir",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "bölüm başına bir tablo"
    }
   },
   {
@@ -107,6 +547,94 @@
      "a list of three topics for the day gets finished by evening, and finishing feels good"
     ],
     "chute": "cross each one out with a pen"
+   },
+   "bg": {
+    "nom": "кратък списък за учене",
+    "accroche": "_три_ теми, _не повече_",
+    "colonne": [
+     "списък с три теми за деня се свършва до вечерта, а свършеното се усеща добре"
+    ],
+    "chute": "задрасквай всяка с химикалка"
+   },
+   "cs": {
+    "nom": "krátký seznam k učení",
+    "accroche": "_tři_ témata, _víc ne_",
+    "colonne": [
+     "seznam tří témat na den se do večera dokončí a dokončit je příjemné"
+    ],
+    "chute": "každé škrtni propiskou"
+   },
+   "de": {
+    "nom": "eine kurze lernliste",
+    "accroche": "_drei_ themen, _nicht mehr_",
+    "colonne": [
+     "eine liste mit drei themen für den tag ist bis abends erledigt, und fertig werden fühlt sich gut an"
+    ],
+    "chute": "streich jedes mit einem stift durch"
+   },
+   "es-419": {
+    "nom": "una lista corta de estudio",
+    "accroche": "_tres_ temas, _no más_",
+    "colonne": [
+     "una lista de tres temas para el día se termina antes de la noche, y terminar se siente bien"
+    ],
+    "chute": "tacha cada uno con una pluma"
+   },
+   "fr": {
+    "nom": "une courte liste à réviser",
+    "accroche": "_trois_ sujets, _pas plus_",
+    "colonne": [
+     "une liste de trois sujets pour la journée se termine avant le soir, et finir fait du bien"
+    ],
+    "chute": "barre chacun avec un stylo"
+   },
+   "hu": {
+    "nom": "rövid tanulási lista",
+    "accroche": "_három_ téma, _több_ nem",
+    "colonne": [
+     "a napi három téma estére kész lesz, és a befejezés jó érzés"
+    ],
+    "chute": "húzd ki mindegyiket tollal"
+   },
+   "it": {
+    "nom": "una breve lista da studiare",
+    "accroche": "_tre_ argomenti, _non di più_",
+    "colonne": [
+     "una lista di tre argomenti per la giornata si finisce entro sera, e finire fa bene"
+    ],
+    "chute": "barra ognuno con una penna"
+   },
+   "lv": {
+    "nom": "īss mācību saraksts",
+    "accroche": "_trīs_ tēmas, _ne vairāk_",
+    "colonne": [
+     "trīs tēmu saraksts dienai tiek paveikts līdz vakaram, un pabeigt ir patīkami"
+    ],
+    "chute": "izsvītro katru ar pildspalvu"
+   },
+   "pt-BR": {
+    "nom": "uma lista curta de estudo",
+    "accroche": "_três_ temas, _só_ três",
+    "colonne": [
+     "uma lista de três temas por dia termina antes da noite, e terminar é bom"
+    ],
+    "chute": "risque cada um com uma caneta"
+   },
+   "sr": {
+    "nom": "kratka lista za učenje",
+    "accroche": "_tri_ teme, ne _više_",
+    "colonne": [
+     "lista od tri teme za dan završi se do večeri, a završavanje prija"
+    ],
+    "chute": "precrtaj svaku olovkom"
+   },
+   "tr": {
+    "nom": "kısa bir çalışma listesi",
+    "accroche": "_üç_ konu, _fazlası_ yok",
+    "colonne": [
+     "günlük üç konuluk bir liste akşama biter ve bitirmek iyi hissettirir"
+    ],
+    "chute": "her birini kalemle çiz"
    }
   }
  ]

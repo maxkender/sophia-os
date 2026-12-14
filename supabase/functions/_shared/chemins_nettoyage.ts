@@ -14,10 +14,19 @@
  *                                      passe sur quelqu'un ou sur un objet ; test du 24/11 : 4 slides sur 20 aussi
  *                                      bonnes que Replicate)
  * Sans numéro d'essai (renettoyage manuel, préparation), rien ne change : principal → second.
+ *
+ * 14/12 (demande : « passe kontext rapide en prod avec le seuil 25 ») : à l'import, le premier essai commence par
+ * Kontext rapide (prunaai/flux-kontext-fast, ≈ 0,01 $ l'image contre 0,04 $), puis le principal. Kontext ne sert
+ * qu'au premier essai : s'il change trop l'image (écart > 25 sur 255 avec l'original, ecart_images.ts), la même
+ * consigne et la même graine le referaient. Interrupteur : `reglages.nettoyage.kontext_rapide` (absent = actif).
+ *   essai 1 : Kontext rapide → principal
+ *   essai 2 : second → principal
+ *   essai 3 : principal → second
+ *   essai 4 : effaceur
  */
 import { MAX_TENTATIVES_NETTOYAGE } from "./nettoyage_file.ts";
 
-export type CheminNettoyage = "fal" | "replicate" | "effaceur";
+export type CheminNettoyage = "kontext" | "fal" | "replicate" | "effaceur";
 
 /** Combien de chemins un essai enchaîne (le mur Edge ~150 s n'en laisse pas passer plus de deux). */
 export const CHEMINS_PAR_ESSAI = 2;
@@ -26,9 +35,11 @@ export function cheminsPourEssai(
   principal: "fal" | "replicate",
   essai?: number | null,
   dernier = MAX_TENTATIVES_NETTOYAGE,
+  avecKontext = false,
 ): CheminNettoyage[] {
   const second: CheminNettoyage = principal === "fal" ? "replicate" : "fal";
   if (!essai || essai < 1) return [principal, second];
   if (Math.floor(essai) >= dernier) return ["effaceur"];
+  if (avecKontext && Math.floor(essai) === 1) return ["kontext", principal];
   return Math.floor(essai) % 2 === 1 ? [principal, second] : [second, principal];
 }

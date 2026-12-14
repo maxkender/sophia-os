@@ -2727,6 +2727,7 @@ async function nettoyerSlide(
   rapport: NettoyageSlideRapport;
 }> {
   const labelEtape: Record<string, string> = {
+    kontext_rapide: "① Kontext rapide",
     text_removal: "① Fal",
     replicate_text_removal: "② FALLBACK Replicate",
     effaceur_lama: "Effaceur (Gemini + LaMa)",
@@ -2736,7 +2737,7 @@ async function nettoyerSlide(
   };
   const lignes: string[] = [
     `slide #${slide.position} · url=${(slide.raw_url ?? "").slice(0, 72)}…`,
-    `pipeline: ① Fal → ② Replicate → ③ Upscale SeedVR → ④ C2PA → ⑤ stockage`,
+    `pipeline: ① Kontext rapide (1er essai, écart ≤ 25) → ② Replicate / Fal → ③ Upscale SeedVR → ④ C2PA → ⑤ stockage`,
   ];
   const rapport: NettoyageSlideRapport = {
     position: slide.position,
@@ -3109,7 +3110,9 @@ function rapportNettoyage(rapports: NettoyageSlideRapport[]): NettoyageRapport {
     texte: rapports
       .map((s) => {
         const moteurLabel =
-          s.moteur === "text_removal"
+          s.moteur === "kontext_rapide"
+            ? "Kontext rapide"
+            : s.moteur === "text_removal"
             ? "Fal"
             : s.moteur === "replicate_text_removal"
               ? "FALLBACK Replicate"

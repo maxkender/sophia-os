@@ -16,7 +16,10 @@ const api = vi.hoisted(() => ({
 vi.mock("./moodboard", async (orig) => ({ ...(await orig<typeof import("./moodboard")>()), ...api }));
 const src = vi.hoisted(() => ({ lireSources: vi.fn(), leverEssai: vi.fn(async () => undefined) }));
 vi.mock("./sources", async (orig) => ({ ...(await orig<typeof import("./sources")>()), ...src }));
-const prop = vi.hoisted(() => ({ lirePropositions: vi.fn(), passerDansLaBible: vi.fn(), deciderProposition: vi.fn(), chargerApercus: vi.fn(async () => false) }));
+const prop = vi.hoisted(() => ({
+  lirePropositions: vi.fn(), passerDansLaBible: vi.fn(), deciderProposition: vi.fn(), chargerApercus: vi.fn(async () => false),
+  lireCartesDecideesDuSujet: vi.fn(async () => []),
+}));
 vi.mock("./propositions", async (orig) => ({ ...(await orig<typeof import("./propositions")>()), ...prop }));
 // Le panneau des sujets de recherche (0853) lit la base à part : ici, une file vide.
 const sujets = vi.hoisted(() => ({
@@ -175,6 +178,32 @@ describe("page Bible", () => {
     const libres = screen.getByTestId("libres-2026-11-30");
     expect(libres.textContent).toContain("Recherche libre");
     expect([...libres.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
+  });
+
+  it("14/12 : « Voir les N cartes » d'une recherche libre rendue montre ses cartes, quel que soit leur label", async () => {
+    sujets.lireSujets.mockResolvedValueOnce([{
+      id: "S9", sujet: "Recherche libre", consigne: null, langues: [], labelId: null, labelNom: null, budgetUsd: 5, cartesMax: 5, jour: "2026-12-14", statut: "fait",
+      agent: "eclaireur-3", prisLe: "2026-12-14T15:40:00Z", faitLe: "2026-12-14T16:10:00Z", compteRendu: "3 cartes.", creeLe: "2026-12-14T15:30:00Z", depenseUsd: 3.03, cartes: 3,
+    }] as never);
+    prop.lirePropositions.mockResolvedValue([
+      proposition({ id: "a", handle: "minuto.desalud", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null, sujetId: "S9", sujetNom: "Recherche libre" }),
+      proposition({ id: "b", handle: "noxstrip", sujetId: "S9", sujetNom: "Recherche libre" }),
+      proposition({ id: "c", handle: "plus.tard", statut: "plus_tard", sujetId: "S9", sujetNom: "Recherche libre" }),
+      proposition({ id: "d", handle: "pas.de.lui" }),
+    ]);
+    rendre();
+    fireEvent.click(await screen.findByRole("tab", { name: /Propositions 3/ }));
+    fireEvent.click(await screen.findByText(/Derniers sujets rendus/));
+    fireEvent.click(await screen.findByRole("button", { name: "Voir les 3 cartes" }));
+    const cadre = await screen.findByTestId("resultat-recherche");
+    expect(cadre).toHaveTextContent("Recherche libre");
+    expect(cadre).toHaveTextContent("eclaireur-3 · 14 déc. · 3 cartes");
+    await waitFor(() => expect([...document.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition")).sort())
+      .toEqual(["minuto.desalud", "noxstrip", "plus.tard"]));
+    expect(screen.getByRole("button", { name: "Cartes affichées" })).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(within(cadre).getByRole("button", { name: /Revenir à toutes les propositions/ }));
+    await waitFor(() => expect(screen.queryByTestId("resultat-recherche")).toBeNull());
+    expect([...document.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition")).sort()).toEqual(["minuto.desalud", "noxstrip", "pas.de.lui"]);
   });
 
   it("« Propositions », avant « À importer » : par jour, à décider seulement ; → À importer (label et langue demandés), Idées → Autre, Plus tard (Sorties → Plus tard), déjà en référence", async () => {

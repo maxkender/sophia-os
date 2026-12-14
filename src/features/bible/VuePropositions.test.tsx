@@ -163,3 +163,56 @@ describe("onglet « Propositions » : chercher par label, résultat d'une recher
     expect(onFermerSujet).toHaveBeenCalled();
   });
 });
+
+describe("onglet « Propositions » : le TikTok sur place (14/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+
+  it("un clic sur un post le lit ici, dans le lecteur officiel ; un seul lecteur, on change de post et on décide sans fermer", async () => {
+    const ex = (n: number) => ({ url: `https://www.tiktok.com/@minuto.desalud/photo/75000000000000000${n}`, vues: 1000 * n, accroche: `post ${n}`, miniature: `https://img.test/${n}.jpg` });
+    const p = proposition({ handle: "minuto.desalud", exemples: [ex(1), ex(2), ex(3)] });
+    rendre([p]);
+    fireEvent.click(screen.getByAltText("@minuto.desalud, TikTok 2").closest("button")!);
+
+    const dialogue = screen.getByRole("dialog");
+    expect(within(dialogue).getByText("@minuto.desalud sur TikTok")).toBeInTheDocument();
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/750000000000000002");
+    expect(within(dialogue).getByRole("button", { name: /Post 2/ })).toHaveAttribute("aria-pressed", "true");
+
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Post 3/ }));
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/750000000000000003");
+    expect(within(dialogue).getByRole("link", { name: /tiktok\.com/ })).toHaveAttribute("href", "https://www.tiktok.com/@minuto.desalud");
+
+    fireEvent.click(within(dialogue).getByRole("button", { name: /À importer/ }));
+    expect(actions.onPasser).toHaveBeenCalledWith(p, "a_importer");
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+  });
+
+  it("« profil » sur la carte montre le module profil de TikTok du compte, un seul cadre ; on passe ensuite à un post", () => {
+    const p = proposition({ handle: "femiqe.health", exemples: [{ url: "https://www.tiktok.com/@femiqe.health/photo/7500000000000000004", vues: 352000, accroche: "Hoog cortisol" }] });
+    rendre([p]);
+    fireEvent.click(screen.getByRole("button", { name: "Voir le profil de @femiqe.health ici" }));
+    const dialogue = screen.getByRole("dialog");
+    expect(within(dialogue).getByRole("button", { name: /Le profil/ })).toHaveAttribute("aria-pressed", "true");
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(within(dialogue).getByTitle("Profil de @femiqe.health sur TikTok")).toHaveAttribute("src", "https://www.tiktok.com/embed/@femiqe.health");
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Post 1/ }));
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/7500000000000000004");
+  });
+
+  it("l'accroche d'un post l'ouvre aussi ; « Plus tard » depuis le lecteur", async () => {
+    const p = proposition({ handle: "noxstrip", exemples: [{ url: "https://www.tiktok.com/@noxstrip/video/7500000000000000009", vues: 219000, accroche: "Dingen die je nachts doet" }] });
+    rendre([p]);
+    fireEvent.click(screen.getByRole("button", { name: "Dingen die je nachts doet" }));
+    const dialogue = screen.getByRole("dialog");
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/7500000000000000009");
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Plus tard/ }));
+    expect(actions.onDecider).toHaveBeenCalledWith(p, "plus_tard");
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+  });
+});

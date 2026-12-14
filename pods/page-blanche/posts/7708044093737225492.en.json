@@ -1,0 +1,200 @@
+{
+ "post_id": "7708044093737225492",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "lecture got cancelled.",
+      "now what?"
+     ],
+     "texte": "lecture got cancelled. now what?"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1. find a building",
+      "you’ve never been in"
+     ],
+     "texte": "1. find a building you've never been in"
+    },
+    "T2": {
+     "en": [
+      "every campus has one"
+     ],
+     "texte": "every campus has one"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. sit in on a",
+      "random lecture"
+     ],
+     "texte": "2. sit in on a random lecture"
+    },
+    "T2": {
+     "en": [
+      "pick the weirdest title"
+     ],
+     "texte": "pick the weirdest title"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "3. try the café on the",
+      "other side of campus"
+     ],
+     "texte": "3. try the café on the other side of campus"
+    },
+    "T2": {
+     "en": [
+      "not your usual one"
+     ],
+     "texte": "not your usual one"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4. ask a classmate",
+      "to grab lunch"
+     ],
+     "texte": "4. ask a classmate to grab lunch"
+    },
+    "T2": {
+     "en": [
+      "they’re free too"
+     ],
+     "texte": "they're free too"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5. find the library’s",
+      "top floor"
+     ],
+     "texte": "5. find the library's top floor"
+    },
+    "T2": {
+     "en": [
+      "best view, nobody’s there"
+     ],
+     "texte": "best view, nobody's there"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 64,
+      "y": 200,
+      "l": 960,
+      "taille": 50,
+      "texte": "6. stop at a club stall"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 380,
+      "l": 480,
+      "h": 600,
+      "source": "sources/7708044093737225492_7.jpg",
+      "boite": [
+       190,
+       326,
+       540,
+       690
+      ]
+     },
+     {
+      "t": "image",
+      "x": 562,
+      "y": 380,
+      "l": 456,
+      "h": 600,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1000,
+      "l": 480,
+      "taille": 30,
+      "texte": "just ask what they do",
+      "couleur": "#555555"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1062,
+      "l": 960,
+      "taille": 36,
+      "texte": "send this to your lecture buddy"
+     },
+     {
+      "t": "texte",
+      "x": 62,
+      "y": 1117,
+      "l": 960,
+      "taille": 28,
+      "texte": "(and 5 min a day of something new on [[the Sophia app]])",
+      "couleur": "#555555"
+     },
+     {
+      "t": "image",
+      "x": 62,
+      "y": 1190,
+      "l": 336,
+      "h": 136,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "post_id": "7704819370152725781",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people",
+      "everyone wants at the party"
+     ],
+     "texte": "10/10 hábitos de la gente que todos quieren en la fiesta"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(edición nicho)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. remember",
+      "everyone’s name"
+     ],
+     "texte": "1. recuerda el nombre de todos"
+    },
+    "T1b": {
+     "en": [
+      "say it back straight away"
+     ],
+     "texte": "repítelo enseguida"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. leave while it’s still fun"
+     ],
+     "texte": "2. vete mientras sigue siendo divertido"
+    },
+    "T2": {
+     "en": [
+      "always leave them wanting more"
+     ],
+     "texte": "déjalos siempre con ganas de más"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask one more question"
+     ],
+     "texte": "3. haz una pregunta más"
+    },
+    "T1b": {
+     "en": [
+      "people love being asked “then what?”"
+     ],
+     "texte": "a todos les encanta un “¿y luego qué?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. say the",
+      "compliment out loud"
+     ],
+     "texte": "4. di el cumplido en voz alta"
+    },
+    "T1b": {
+     "en": [
+      "it lands better than you think"
+     ],
+     "texte": "llega mejor de lo que crees"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. tell stories, not facts"
+     ],
+     "texte": "5. cuenta historias, no datos"
+    },
+    "T1b": {
+     "en": [
+      "start at the moment it went wrong"
+     ],
+     "texte": "empieza en el momento en que todo salió mal"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. be the one who",
+      "makes the plan"
+     ],
+     "texte": "6. sé quien hace el plan"
+    },
+    "T1b": {
+     "en": [
+      "“meet at 8” beats “what’s",
+      "everyone doing?”"
+     ],
+     "texte": "“a las 8 en…” gana a “¿qué hace todo el mundo?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. laugh first"
+     ],
+     "texte": "7. ríete primero"
+    },
+    "T1b": {
+     "en": [
+      "it gives everyone permission"
+     ],
+     "texte": "les da permiso a todos"
+    },
+    "T2": {
+     "en": [
+      "send this to who’s coming tonight"
+     ],
+     "texte": "manda esto a quien viene esta noche"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "sé quien tiene las historias.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "una cosa nueva al día: 5 min en [[la app Sophia.]] hoy: por qué el cielo es azul",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

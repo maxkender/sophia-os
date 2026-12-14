@@ -1,3 +1,4 @@
+import { choisirParCouleur, signatureValide } from "./couleurs.ts";
 import { serviceClient } from "./supabase.ts";
 
 export type Supabase = ReturnType<typeof serviceClient>;
@@ -45,14 +46,53 @@ export function captionAvecTexte(caption: string | null | undefined): boolean {
   return Boolean(caption) && CAPTION_TEXTE.test(caption as string);
 }
 
-/** Les médias candidats, sans ceux dont la description montre du texte. */
-function sansTexte<T extends { caption?: unknown }>(medias: T[] | null | undefined): T[] {
-  return (medias ?? []).filter((m) => !captionAvecTexte(m.caption as string | null));
+/**
+ * 14/12 (1100, Max : « chaud pour ça : un filtre gratuit ») : la description parle d'un écran, d'une appli, d'un
+ * logo… Même liste en SQL dans `photo_meme_compte_choisir` et `fin_app_photo_choisir`.
+ */
+const CAPTION_ECRAN = new RegExp(
+  "\\b(phones?|smartphones?|iphones?|screens?|screenshots?|apps?|applications?|interface|notifications?|collage|" +
+    "advertisements?|advertising|logos?|text|words|menus?|websites?|computers?|laptops?|tablets?|ipads?|charts?|" +
+    "graphs?|infographics?|grid|split)\\b",
+  "i",
+);
+
+/** La description d'une image dit qu'elle montre un écran, une appli, un logo… */
+export function captionAvecEcran(caption: string | null | undefined): boolean {
+  return Boolean(caption) && CAPTION_ECRAN.test(caption as string);
 }
 
 /**
+ * Une photo peut-elle remplacer une slide ? Pas sans description (on ne sait pas ce qu'elle montre), pas si la
+ * description parle de texte, d'écran, d'appli ou de logo, pas si le texte de sa slide d'origine faisait de la pub
+ * (`texte_pub` : un site, « download », « link in bio »… 1100).
+ */
+export function photoRemplacante(m: { caption?: unknown; texte_pub?: unknown }): boolean {
+  const caption = typeof m.caption === "string" ? m.caption.trim() : "";
+  return Boolean(caption) && !captionAvecTexte(caption) && !captionAvecEcran(caption) && m.texte_pub !== true;
+}
+
+/** Les médias candidats qui peuvent remplacer une slide. */
+function remplacantes<T extends { caption?: unknown; texte_pub?: unknown }>(medias: T[] | null | undefined): T[] {
+  return (medias ?? []).filter(photoRemplacante);
+}
+
+/** Candidates par ordre d'usage : avec les couleurs du post, la moins utilisée des 3 plus proches (`couleurs.ts`). */
+function choisir<T extends { couleurs?: unknown; used_count?: unknown }>(
+  candidates: T[],
+  couleurs: readonly number[] | null | undefined,
+): T | undefined {
+  return choisirParCouleur(candidates, couleurs) ?? candidates[0];
+}
+
+const COLONNES_CANDIDATES = "id, url, used_count, caption, texte_pub, couleurs";
+/** Candidates lues par requête (assez pour que les couleurs aient le choix). */
+const CANDIDATES_MAX = 200;
+
+/**
  * Choisit un visuel propre (sans texte) partageant au moins un label du contenu,
- * hors médias déjà utilisés dans la structure. Prefers least-used.
+ * hors médias déjà utilisés dans la structure. Prefers least-used ; avec `couleurs` (celles du post, 1100), la moins
+ * utilisée des 3 plus proches.
  */
 export async function mediaPropreMemeLabel(
   supabase: Supabase,
@@ -60,6 +100,7 @@ export async function mediaPropreMemeLabel(
     contenuId: string;
     excludeMediaIds: string[];
     compteReferenceId?: string | null;
+    couleurs?: readonly number[] | null;
   },
 ): Promise<{ id: string; url: string } | null> {
   const exclus = new Set(opts.excludeMediaIds.filter(Boolean));
@@ -84,13 +125,13 @@ export async function mediaPropreMemeLabel(
     if (candidats.length > 0) {
       const { data: medias } = await supabase
         .from("media_library")
-        .select("id, url, used_count, caption")
+        .select(COLONNES_CANDIDATES)
         .in("id", candidats)
         .eq("texte_restant", false)
         .like("storage_path", "propre/%")
         .order("used_count", { ascending: true })
-        .limit(60);
-      const pick = sansTexte(medias)[0];
+        .limit(CANDIDATES_MAX);
+      const pick = choisir(remplacantes(medias), opts.couleurs);
       if (pick) {
         await supabase
           .from("media_library")
@@ -113,13 +154,13 @@ export async function mediaPropreMemeLabel(
     if (contenuIds.length > 0) {
       const { data: medias } = await supabase
         .from("media_library")
-        .select("id, url, used_count, caption")
+        .select(COLONNES_CANDIDATES)
         .in("contenu_id", contenuIds)
         .eq("texte_restant", false)
         .like("storage_path", "propre/%")
         .order("used_count", { ascending: true })
-        .limit(60);
-      const pick = sansTexte(medias).find((m) => !exclus.has(m.id as string));
+        .limit(CANDIDATES_MAX);
+      const pick = choisir(remplacantes(medias).filter((m) => !exclus.has(m.id as string)), opts.couleurs);
       if (pick) {
         await supabase
           .from("media_library")
@@ -134,14 +175,14 @@ export async function mediaPropreMemeLabel(
   if (opts.compteReferenceId) {
     const { data: medias } = await supabase
       .from("media_library")
-      .select("id, url, used_count, caption")
+      .select(COLONNES_CANDIDATES)
       .eq("compte_reference_id", opts.compteReferenceId)
       .neq("contenu_id", opts.contenuId)
       .eq("texte_restant", false)
       .like("storage_path", "propre/%")
       .order("used_count", { ascending: true })
-      .limit(60);
-    const pick = sansTexte(medias).find((m) => !exclus.has(m.id as string));
+      .limit(CANDIDATES_MAX);
+    const pick = choisir(remplacantes(medias).filter((m) => !exclus.has(m.id as string)), opts.couleurs);
     if (pick) {
       await supabase
         .from("media_library")
@@ -157,16 +198,19 @@ export async function mediaPropreMemeLabel(
 /**
  * 11/12 (Max : « les images de remplacement ne sont pas vraiment dans le même thème ») : une photo propre d'un AUTRE
  * post du même compte source (même style), sans écran ni texte (`photo_meme_compte_choisir`, 1087), hors `exclure`.
+ * 14/12 (1100) : sans texte pub, et avec `couleurs` (celles du post), la moins utilisée des 3 plus proches.
  * Son compteur d'usage monte. null : aucune (l'appelant prend une photo du label).
  */
 export async function photoMemeCompte(
   supabase: Supabase,
   contenuId: string,
   exclure: readonly string[],
+  couleurs?: readonly number[] | null,
 ): Promise<{ id: string; url: string } | null> {
   const { data, error } = await supabase.rpc("photo_meme_compte_choisir", {
     p_contenu: contenuId,
     p_exclure: [...new Set(exclure.filter(Boolean))],
+    ...(signatureValide(couleurs) ? { p_couleurs: couleurs } : {}),
   });
   if (error) throw new Error(`photo_meme_compte_choisir : ${error.message}`);
   const r = data as { id?: unknown; url?: unknown } | null;

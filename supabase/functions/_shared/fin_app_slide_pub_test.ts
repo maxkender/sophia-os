@@ -290,10 +290,30 @@ Deno.test("repérage à l'import (11/12) : les slides à effacer sont notées, s
   });
   assert(reperageFait(r));
   assertEquals(r.pub, 4);
-  // 3 (vue par la vision) et 4 (sticker collé) s'effacent ; 5 (l'écran prend toute l'image) prend une photo.
+  // 3 (vue par la vision) s'efface ; 4 (sticker collé, mais la banque prend sa place : 14/12, 1100) et 5 (l'écran
+  // prend toute l'image) prennent une photo.
+  assertEquals(r.a_effacer, [3]);
+  assertEquals(poses, [[4, "p1"], [5, "p2"]]);
+  assertEquals(demandes.length, 2);
+  assertEquals(r.remplacees, [
+    { position: 4, media_id: "p1", type: "bouffe" },
+    { position: 5, media_id: "p2", type: "bouffe" },
+  ]);
+  assertEquals((maj.at(-1)?.fin_app_vision as { a_effacer?: number[] }).a_effacer, [3]);
+});
+
+Deno.test("repérage à l'import (1100) : « remplacer » → la slide pub reste dans le post, son sticker s'efface", async () => {
+  const { supabase } = monde({ typeCompte: "bouffe" });
+  const poses: [number, string][] = [];
+  const slides = slidesGym().map((s) => s.position === 4 ? { ...s, sticker_pub: true, forme_pub: "sticker" as const } : s);
+  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "gymtips", fin_app_choix: "remplacer" }, slides, {
+    imagesOrigine: false,
+    effacer: true,
+  }, {
+    vision: { image, modele: repondre('{"pub": 4, "montrent": [3], "raison": "capture JournAI"}') },
+    poserMedia: (p, m) => { poses.push([p, m]); return Promise.resolve(); },
+  });
+  assert(reperageFait(r));
   assertEquals(r.a_effacer, [3, 4]);
-  assertEquals(poses, [[5, "p1"]]);
-  assertEquals(demandes.length, 1);
-  assertEquals(r.remplacees, [{ position: 5, media_id: "p1", type: "bouffe" }]);
-  assertEquals((maj.at(-1)?.fin_app_vision as { a_effacer?: number[] }).a_effacer, [3, 4]);
+  assertEquals(poses, []);
 });

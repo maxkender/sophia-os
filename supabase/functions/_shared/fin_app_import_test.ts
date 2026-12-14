@@ -8,6 +8,7 @@ import {
   casStickerImport,
   CHOIX_FIN_EFFACE,
   finAppACocher,
+  slideDeLaBanque,
   slidesPartagees,
   statutImportInitial,
 } from "./import_contenu.ts";
@@ -133,4 +134,15 @@ Deno.test("fin d'import : le texte quitte les slides, la marque de la slide prom
     { position: 1, media_id: "m1", raw_url: "r1", reference_url: "r1" },
     { position: 4, media_id: "m4", raw_url: "r4", reference_url: "ref4", sticker_pub: true },
   ]);
+});
+
+Deno.test("1100 : la slide que la banque remplace (« remplacer la slide pub », repérage fait) prend une photo, sans effacement", () => {
+  const vision = { fait: true, pub: 4, source: "sticker", montrent: [4], raison: "", essais: 1 };
+  assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer_pub", fin_app_vision: vision }, 4), true);
+  assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer_pub", fin_app_vision: vision }, 3), false);
+  assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer", fin_app_vision: vision }, 4), false);
+  assertEquals(slideDeLaBanque({ fin_app_choix: "ajouter", fin_app_vision: vision }, 4), false);
+  assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer_pub", fin_app_vision: { fait: false, essais: 1 } }, 4), false);
+  assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer_pub", fin_app_vision: { ...vision, pub: null } }, 4), false);
+  assertEquals(slideDeLaBanque(null, 4), false);
 });

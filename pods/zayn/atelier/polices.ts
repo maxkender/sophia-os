@@ -25,6 +25,16 @@ export const POLICE = {
   barlow: "ZY Barlow Bold",
 } as const;
 
+/**
+ * Le grec (palier 2, 13/12) : Oswald et Barlow n'ont pas ses lettres. Leurs textes grecs passent
+ * en Fira Sans (OFL-Fira.txt), la plus proche qui les a : Extra Condensed SemiBold pour Oswald,
+ * Bold pour Barlow. Les autres polices (Inter, TikTok Sans) ont le grec.
+ */
+export const SECOURS: Partial<Record<string, string>> = {
+  "ZY Oswald SemiBold": "ZY Fira Sans Extra Condensed SemiBold",
+  "ZY Barlow Bold": "ZY Fira Sans Bold",
+};
+
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Bold.otf"), POLICE.inter);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Black.ttf"), POLICE.noir);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-SemiBold.ttf"), POLICE.interMoyen);
@@ -33,3 +43,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.tex
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktok);
 GlobalFonts.registerFromPath(join(DOSSIER, "Barlow-Bold.ttf"), POLICE.barlow);
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansExtraCondensed-SemiBold.ttf"), "ZY Fira Sans Extra Condensed SemiBold");
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSans-Bold.ttf"), "ZY Fira Sans Bold");

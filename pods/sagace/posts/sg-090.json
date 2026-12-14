@@ -1,0 +1,1290 @@
+{
+ "id": "sg-090",
+ "source": {
+  "url": "https://www.tiktok.com/@thefeedfilter/photo/7621639513969904918",
+  "vues": 240400,
+  "publie_le": "2026-03-26",
+  "accroche": "Videos to Watch Instead of Scrolling (unrot your brain)"
+ },
+ "titre": {
+  "fr": "10/10 vidéos à regarder au lieu de scroller",
+  "en": "10/10 videos to watch instead of scrolling",
+  "de": "10/10 Videos, die du statt Scrollen schauen solltest",
+  "it": "10/10 video da guardare invece di scrollare",
+  "es": "10/10 vídeos para ver en vez de hacer scroll",
+  "es-419": "10/10 videos para ver en lugar de hacer scroll",
+  "pt-BR": "10/10 vídeos para assistir em vez de rolar o feed",
+  "pl": "10/10 filmów do obejrzenia zamiast scrollowania",
+  "tr": "Kaydırmak yerine izlenecek 10/10 videolar",
+  "sv": "10/10 videor att titta på i stället för att scrolla",
+  "hu": "10/10 videó, amit görgetés helyett nézz meg"
+ },
+ "legendes": {
+  "fr": "10/10 vidéos à regarder au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 videos to watch instead of scrolling #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Videos, die du statt Scrollen schauen solltest #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "10/10 video da guardare invece di scrollare #imparacontiktok #crescitapersonale #skills",
+  "es": "10/10 vídeos para ver en vez de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "10/10 videos para ver en lugar de hacer scroll undefined",
+  "pt-BR": "10/10 vídeos para assistir em vez de rolar o feed #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "pl": "10/10 filmów do obejrzenia zamiast scrollowania #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "tr": "Kaydırmak yerine izlenecek 10/10 videolar #tiktoktaöğren #kişiselgelişim #beceriler",
+  "sv": "10/10 videor att titta på i stället för att scrolla undefined",
+  "hu": "10/10 videó, amit görgetés helyett nézz meg #tanuljtiktokon #önfejlesztés #készségek"
+ },
+ "musique": {
+  "titre": "still love you - GLM-RST",
+  "url": "https://www.tiktok.com/music/still-love-you-7673789150877779985"
+ },
+ "notes": "Remake du post @thefeedfilter du 26/03 (240,4 k vues, « Videos to Watch Instead of Scrolling (unrot your brain) ») refait à notre format : couverture 4 lignes (brun 2 et 4), ses 3 vidéos dans son ordre (pourquoi le monde est devenu si moche, l'économie expliquée, la Seconde Guerre mondiale), de vraies vidéos natives sur les mêmes sujets, son petit avis sous chaque carte. Sa slide « notea » (appli concurrente) est remplacée par l'étape Sophia, au milieu (cta C, « NOURRIR / TA CURIOSITÉ »). Pas de nl ni de ro : pas de vidéo native sur l'architecture moderne.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "VIDÉOS",
+      "cap": 111
+     },
+     {
+      "t": "À REGARDER",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "AU LIEU",
+      "cap": 118
+     },
+     {
+      "t": "DE SCROLLER",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "VIDEOS",
+      "cap": 111
+     },
+     {
+      "t": "TO WATCH",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "INSTEAD OF",
+      "cap": 118
+     },
+     {
+      "t": "SCROLLING",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "VIDEOS",
+      "cap": 111
+     },
+     {
+      "t": "ZUM ANSCHAUEN",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "STATT ZU",
+      "cap": 118
+     },
+     {
+      "t": "SCROLLEN",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "VIDEO",
+      "cap": 111
+     },
+     {
+      "t": "DA GUARDARE",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "INVECE DI",
+      "cap": 118
+     },
+     {
+      "t": "SCROLLARE",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "VÍDEOS",
+      "cap": 111
+     },
+     {
+      "t": "PARA VER",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN VEZ DE",
+      "cap": 118
+     },
+     {
+      "t": "HACER SCROLL",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "VIDEOS",
+      "cap": 111
+     },
+     {
+      "t": "PARA VER",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN LUGAR DE",
+      "cap": 118
+     },
+     {
+      "t": "HACER SCROLL",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "VÍDEOS",
+      "cap": 111
+     },
+     {
+      "t": "PARA ASSISTIR",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "EM VEZ DE",
+      "cap": 118
+     },
+     {
+      "t": "ROLAR O FEED",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "FILMY",
+      "cap": 111
+     },
+     {
+      "t": "DO OBEJRZENIA",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZAMIAST",
+      "cap": 118
+     },
+     {
+      "t": "SCROLLOWANIA",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "KAYDIRMAK",
+      "cap": 111
+     },
+     {
+      "t": "YERİNE",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "İZLENECEK",
+      "cap": 118
+     },
+     {
+      "t": "VİDEOLAR",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "VIDEOR",
+      "cap": 111
+     },
+     {
+      "t": "ATT TITTA PÅ",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "I STÄLLET FÖR",
+      "cap": 118
+     },
+     {
+      "t": "ATT SCROLLA",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "VIDEÓK",
+      "cap": 111
+     },
+     {
+      "t": "AMIKET NÉZZ",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "GÖRGETÉS",
+      "cap": 118
+     },
+     {
+      "t": "HELYETT",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "POURQUOI TOUT",
+     [
+      {
+       "t": "EST DEVENU MOCHE",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4EBA4jYyOTM",
+     "titre": "Pourquoi nos maisons sont devenues moches ?",
+     "chaine": "Vinceeh",
+     "vues": "390 k vues",
+     "date": "il y a 1 an",
+     "duree": "27:47",
+     "avatar": "https://yt3.ggpht.com/U9xCkc1RY9kpfrFZCazShEcW-koWYFsKVfmb5s8I5290VPvdoTuJmFRcibJK6wgPRnxWideenQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Incroyable. Rien à redire."
+    ]
+   },
+   "en": {
+    "titre": [
+     "WHY EVERYTHING",
+     [
+      {
+       "t": "GOT SO UGLY",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qgNxLiuwFDY",
+     "titre": "5 Reasons the Modern World Is so Ugly",
+     "chaine": "The School of Life",
+     "vues": "552K views",
+     "date": "6 years ago",
+     "duree": "10:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Amazing video. No notes."
+    ]
+   },
+   "de": {
+    "titre": [
+     "WARUM ALLES",
+     [
+      {
+       "t": "SO HÄSSLICH WURDE",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CuDA2dNBcTA",
+     "titre": "Warum deutsche Städte so hässlich sind",
+     "chaine": "Simplicissimus",
+     "vues": "1,6 Mio. Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "15:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k-MkUKEf7dq1c82UHYccfhYee9wv6dtyil_JnMHhBemoQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Starkes Video. Unbedingt anschauen."
+    ]
+   },
+   "it": {
+    "titre": [
+     "PERCHÉ NON",
+     [
+      {
+       "t": "COSTRUIAMO PIÙ BELLO",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UITmO4AGH6Y",
+     "titre": "Perché non costruiamo più edifici belli?",
+     "chaine": "Quota Zero",
+     "vues": "108K visualizzazioni",
+     "date": "7 mesi fa",
+     "duree": "14:15",
+     "avatar": "https://yt3.ggpht.com/aWf0mxcUDD7WEdfUKhsFbKnRtvJOeY2Fu6DUAiUan60KBdvfZJK1WOdGMGY-U1eXL09J15nK=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Video incredibile. Guardalo."
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA MUERTE",
+     [
+      {
+       "t": "DE LA BELLEZA",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wGFO4dobIt4",
+     "titre": "La Muerte de la Belleza Arquitectónica@emilio_epv",
+     "chaine": "Experimentalmx",
+     "vues": "39 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "13:02",
+     "avatar": "https://yt3.ggpht.com/VB4mri56kHsIc-Caz-vqDSlOl_6-_T7EUqC9dmCiW52e_VrFz-UKAaW1Tx8XOenAlf1fr2M4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Un vídeo increíble. Míralo."
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA MUERTE",
+     [
+      {
+       "t": "DE LA BELLEZA",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wGFO4dobIt4",
+     "titre": "La Muerte de la Belleza Arquitectónica@emilio_epv",
+     "chaine": "Experimentalmx",
+     "vues": "39 k vistas",
+     "date": "hace 3 años",
+     "duree": "13:02",
+     "avatar": "https://yt3.ggpht.com/VB4mri56kHsIc-Caz-vqDSlOl_6-_T7EUqC9dmCiW52e_VrFz-UKAaW1Tx8XOenAlf1fr2M4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Un video increíble. Míralo."
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "POR QUE TUDO",
+     [
+      {
+       "t": "FICOU TÃO FEIO",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "siWxGVr4Nl0",
+     "titre": "Por que as construções modernas são TÃO FEIAS? 🏰",
+     "chaine": "Verum",
+     "vues": "8,2 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "7:28",
+     "avatar": "https://yt3.ggpht.com/3z1mKd0lSISphw4rcp3l7YvksqaaOn8drHDCg2zi0ixjsq3HuTDRjk-CbdDnNfVyBDIWKQ0vnQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vídeo incrível. Assista."
+    ]
+   },
+   "pl": {
+    "titre": [
+     "DLACZEGO WSZYSTKO",
+     [
+      {
+       "t": "JEST TAKIE BRZYDKIE",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XCWvDf5MTvg",
+     "titre": "Dlaczego architektura współczesna jest TAKA ZŁA?",
+     "chaine": "Karol Gniazdowski",
+     "vues": "1,7 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVNnkgg8RDfYByYOGzqhZ5yadoPiJA0gz-oMm9r6ZgHtrW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Świetny film. Obejrzyj."
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ÇİRKİNLİĞİN",
+     [
+      {
+       "t": "TARİHİ",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TH6oOPvyLmc",
+     "titre": "Sanat Betona Nasıl Yenildi?  Çirkinliğin  Tarihi",
+     "chaine": "ARKHE",
+     "vues": "103 görüntüleme",
+     "date": "4 ay önce",
+     "duree": "24:48",
+     "avatar": "https://yt3.ggpht.com/o_EdR8ulKb9VYuhWOT2n_KS8Sn4TgsNeQ6acVFzfgJSmoRZx-Yi6oeUjoFNVU-ok3iv-8q9tpf8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Harika bir video. Mutlaka izle."
+    ]
+   },
+   "sv": {
+    "titre": [
+     "MODERN ARKITEKTUR",
+     [
+      {
+       "t": "VACKER ELLER TRIST?",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qwTgbSq8dhA",
+     "titre": "Modern arkitektur – vacker eller trist?",
+     "chaine": "Bluebeam",
+     "vues": "54 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/8ZPap-p89GgYenOVK1U0clMVlz5DnOXxOtWWtTNax_DIMcA6SMcf3_MSNk1eRWVXruPH7W3fVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Kort men tankeväckande."
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MIÉRT LETT MINDEN",
+     [
+      {
+       "t": "ILYEN CSÚNYA?",
+       "couleur": "#b5655f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ogjt3gI8b8g",
+     "titre": "Miért Lett Minden Ennyire Csúnya?",
+     "chaine": "Tízes Lista",
+     "vues": "155 E megtekintés",
+     "date": "6 hónappal ezelőtt",
+     "duree": "22:18",
+     "avatar": "https://yt3.ggpht.com/12vkFpTCsq3YpT8x_bDGh5-8akQdI-Fe35XSh2SyFr72fK6RrWimsdTAybvkuYcTsuMchnlW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Fantasztikus videó. Nézd meg."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "L'ÉCONOMIE",
+     [
+      {
+       "t": "EXPLIQUÉE SIMPLEMENT",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dAenp-6u9xU",
+     "titre": "Le seul cours d'économie dont vous aurez besoin",
+     "chaine": "Finary",
+     "vues": "1,4 M de vues",
+     "date": "il y a 7 mois",
+     "duree": "27:09",
+     "avatar": "https://yt3.ggpht.com/MO4gtsH4PFjlN8-WpCMsAl8JUUdzQe4N2uFzggVet6UCU2avjDEyKpyjCWZb14IDIysneD9Zxg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Court, mais j'ai appris plein de choses."
+    ]
+   },
+   "en": {
+    "titre": [
+     "ECONOMICS",
+     [
+      {
+       "t": "EXPLAINED SIMPLY",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NngM_qdDMm8",
+     "titre": "The Entire Economics Degree in 20 Minutes",
+     "chaine": "20 Minute University",
+     "vues": "3.3M views",
+     "date": "1 year ago",
+     "duree": "20:41",
+     "avatar": "https://yt3.ggpht.com/BjTD7mHxbjhQLHtkvSbH-kihloQeVUjZ8Zf1ZC29q4TnbQtk7AvuTFomwYcALYFaPg2iMTwI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Short, but I learned so much."
+    ]
+   },
+   "de": {
+    "titre": [
+     "WIRTSCHAFT",
+     [
+      {
+       "t": "EINFACH ERKLÄRT",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vTZ7yOvl40I",
+     "titre": "Wirtschaftskreislauf einfach erklärt (explainity® Erklärvideo)",
+     "chaine": "explainity ® Erklärvideos",
+     "vues": "241.913 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/yzS4NHuaTy7dp1rNK9986gONvqufx-vGa5fLNjTWbNrm04Ug6V2Nte0xJtcx7EbfJu1AMGs-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Kurz, aber ich habe so viel gelernt."
+    ]
+   },
+   "it": {
+    "titre": [
+     "L'ECONOMIA",
+     [
+      {
+       "t": "SPIEGATA SEMPLICE",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-GlN6bmBdEE",
+     "titre": "Che cos'è l'economia",
+     "chaine": "HUB Scuola",
+     "vues": "65K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/YYrJkIkRzpPreXlX_amdXYCspYWeSDOeALgjqkT1PgA3W1V5orMuxn_0UoI9ag9a6yr0wV0NYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Breve, ma ho imparato tantissimo."
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA ECONOMÍA",
+     [
+      {
+       "t": "EXPLICADA FÁCIL",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vtH3abvJNrE",
+     "titre": "Todas las Teorías Económicas Explicadas en 17 minutos",
+     "chaine": "Te lo Pinto",
+     "vues": "133 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "17:08",
+     "avatar": "https://yt3.ggpht.com/S8apx4JLuAVUIByyJq2W3BI5fymhU8i4wCeo2NQ_HQ5_0paw82hHNGW1H85gzSghxrv8hWfM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Corto, pero aprendí muchísimo."
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA ECONOMÍA",
+     [
+      {
+       "t": "EXPLICADA FÁCIL",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vtH3abvJNrE",
+     "titre": "Todas las Teorías Económicas Explicadas en 17 minutos",
+     "chaine": "Te lo Pinto",
+     "vues": "133 k vistas",
+     "date": "hace 1 año",
+     "duree": "17:08",
+     "avatar": "https://yt3.ggpht.com/S8apx4JLuAVUIByyJq2W3BI5fymhU8i4wCeo2NQ_HQ5_0paw82hHNGW1H85gzSghxrv8hWfM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Corto, pero aprendí muchísimo."
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "A ECONOMIA",
+     [
+      {
+       "t": "EXPLICADA FÁCIL",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RN7naqu3q_U",
+     "titre": "Entenda como a Economia funciona de forma simples - A Fábula do Estado da Ilha - 1ª Temporada",
+     "chaine": "José Kobori",
+     "vues": "1 mi visualizações",
+     "date": "há 7 anos",
+     "duree": "8:13",
+     "avatar": "https://yt3.ggpht.com/PQUbJCh9nZz1Ws5XaAR8rUsLHhAU4QN1J7cup934rHu41vdZsObhrapxtNNE0dO-Y4TlGFifsA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Curto, mas aprendi muito."
+    ]
+   },
+   "pl": {
+    "titre": [
+     "EKONOMIA",
+     [
+      {
+       "t": "WYJAŚNIONA PROSTO",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7co1wEHkYOo",
+     "titre": "1. Ekonomia jako dziedzina życia | Wolna przedsiębiorczość - dr Mateusz Machaj",
+     "chaine": "Prosta Ekonomia",
+     "vues": "138 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "7:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMOwY_jDWClcD7bBcm0fizAxi0Nfgi6trP_IYDFleeiQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Krótko, a nauczyłem się tak dużo."
+    ]
+   },
+   "tr": {
+    "titre": [
+     "EKONOMİ",
+     [
+      {
+       "t": "BASİTÇE ANLATILDI",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O9FyOX3-rj4",
+     "titre": "Ekonomi nedir? 4 dakikada basit anlatım!",
+     "chaine": "Fintenso - Basit Finans eğitimi",
+     "vues": "747 görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/GLQJkYTpbXXZk4YtKRUW79jvh1VJS7d0joAdjgLXgqEYndcOpX4yykGwhQ5F-S57Kyq0sKIzSw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Kısa ama çok şey öğrendim."
+    ]
+   },
+   "sv": {
+    "titre": [
+     "EKONOMI",
+     [
+      {
+       "t": "ENKELT FÖRKLARAT",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w9uxHIluI5s",
+     "titre": "Ekonomiska kretsloppet",
+     "chaine": "Ung Företagsamhet Sverige",
+     "vues": "288 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/-Vkt4Ce8d_DgGnOh-2hPtcDo2vPuliAoLFD_Nkx3MpaRgKwTuTpuJmJ6SnefqtYSO_wZl-ruqw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Kort, men jag lärde mig så mycket."
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KÖZGAZDASÁGTAN",
+     [
+      {
+       "t": "KEZDŐKNEK",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UNo0xUh7cPY",
+     "titre": "Makrogazdaságtan kezdőknek",
+     "chaine": "beconomist",
+     "vues": "3,3 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/6CEGds7wJbwfC1_8FbYcSctQdus2Yam7OqU_syUZ23e97utnPKTHRk1-_FvmGqUC0-3J1ge71A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Rövid, mégis rengeteget tanultam."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "NOURRIR",
+     [
+      {
+       "t": "TA CURIOSITÉ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FEED",
+     [
+      {
+       "t": "YOUR CURIOSITY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "FÜTTERE",
+     [
+      {
+       "t": "DEINE NEUGIER",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "NUTRI",
+     [
+      {
+       "t": "LA TUA CURIOSITÀ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ALIMENTA",
+     [
+      {
+       "t": "TU CURIOSIDAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ALIMENTA",
+     [
+      {
+       "t": "TU CURIOSIDAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ALIMENTE",
+     [
+      {
+       "t": "SUA CURIOSIDADE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "KARM",
+     [
+      {
+       "t": "SWOJĄ CIEKAWOŚĆ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "MERAKINI",
+     [
+      {
+       "t": "BESLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "MATA",
+     [
+      {
+       "t": "DIN NYFIKENHET",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TÁPLÁLD",
+     [
+      {
+       "t": "A KÍVÁNCSISÁGOD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "TOUTE LA",
+     [
+      {
+       "t": "2DE GUERRE MONDIALE",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jEI9zWrwm9M",
+     "titre": "Toute la Seconde Guerre mondiale expliquée en 12min02",
+     "chaine": "L'Histoire au Crayon",
+     "vues": "915 k vues",
+     "date": "il y a 1 mois",
+     "duree": "12:02",
+     "avatar": "https://yt3.ggpht.com/swjv9IfHi-NfOWTCFnP0Z-Xv6bGOkaHAQ7G4w-yWrZ0G3e48GF-w7kYSN8H8KYmgqgVgs98j=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Une façon fun d'apprendre l'histoire."
+    ]
+   },
+   "en": {
+    "titre": [
+     "ALL OF",
+     [
+      {
+       "t": "WORLD WAR II",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HUqy-OQvVtI",
+     "titre": "A Brief Overview of World War II",
+     "chaine": "Simple History",
+     "vues": "4.1M views",
+     "date": "10 years ago",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/5Vk6YkJqs5VOfYnatFMfYsMilcfjeb-Df6Nqn-lE6hwbDb6oWbBHT_hqQ3LaANN936PlRtaeIzg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "A fun way to learn history."
+    ]
+   },
+   "de": {
+    "titre": [
+     "DER ZWEITE",
+     [
+      {
+       "t": "WELTKRIEG",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BKXtN2yCrPQ",
+     "titre": "Der Zweite Weltkrieg - Zusammenfassung auf einer Karte",
+     "chaine": "Geo-Geschichte",
+     "vues": "2,3 Mio. Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "23:10",
+     "avatar": "https://yt3.ggpht.com/H9cPMUFqUCB8fX0W4wkU5epfpHW-4lpdCzV6FiEtQUqQM1tPBpRwRU6w7NGLBgw7oyVBvZk_qw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Geschichte, die Spaß macht."
+    ]
+   },
+   "it": {
+    "titre": [
+     "LA SECONDA",
+     [
+      {
+       "t": "GUERRA MONDIALE",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V36SK5AAz5I",
+     "titre": "La SECONDA GUERRA MONDIALE in 10 minuti",
+     "chaine": "La Storia sul Tubo",
+     "vues": "761K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "10:06",
+     "avatar": "https://yt3.ggpht.com/xnJZL76iNPOk5t5NubMMcwDX2cdALJ2Iciwd1Lgpdw41NhFidEp3tAfyu7OLklDT8_bUGME3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Un modo divertente di imparare la storia."
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA SEGUNDA",
+     [
+      {
+       "t": "GUERRA MUNDIAL",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HjovlQK6kSE",
+     "titre": "✅ La SEGUNDA GUERRA MUNDIAL resumida en 40 minutos | ¿Cómo empezó? ¿Qué ocurrió?",
+     "chaine": "Memorias de Pez",
+     "vues": "1 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "41:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM6wSYYyXw-uwi_URvB6vZr6rUr1uvtTghcmCnHyBa2kQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Una forma divertida de aprender historia."
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA SEGUNDA",
+     [
+      {
+       "t": "GUERRA MUNDIAL",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Sh0mGok25O8",
+     "titre": "LA SEGUNDA GUERRA MUNDIAL EN 20 MINUTOS | INFONIMADOS",
+     "chaine": "Infonimados",
+     "vues": "19 M de vistas",
+     "date": "hace 6 años",
+     "duree": "20:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nigQ-wd8BcpPQWP9LBKZB4B3zg3Z0amoUHBbSpXzizXZw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Una forma divertida de aprender historia."
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "A SEGUNDA",
+     [
+      {
+       "t": "GUERRA MUNDIAL",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "75eeykQFbdU",
+     "titre": "Resumo de História: 2a GUERRA MUNDIAL (Débora Aladim)",
+     "chaine": "Débora Aladim",
+     "vues": "4,3 mi visualizações",
+     "date": "há 10 anos",
+     "duree": "30:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lFEtf74hQTl0uQmbVMrdocLyjP89VDf8t7L6UH963fYLMm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Um jeito divertido de aprender história."
+    ]
+   },
+   "pl": {
+    "titre": [
+     "DRUGA",
+     [
+      {
+       "t": "WOJNA ŚWIATOWA",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f3VKhvx0Bb0",
+     "titre": "2 Wojna Światowa w Skrócie (Część 1)",
+     "chaine": "OrkiszPL",
+     "vues": "1,5 mln wyświetleń",
+     "date": "4 lata temu",
+     "duree": "13:28",
+     "avatar": "https://yt3.ggpht.com/dxcnT9DPwGbwQ2IYd9fV-5JuPHL8le2WF5o_E2byRIv7ClEr3dEBgATaBnmlguLSpgPIeReDgg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Fajny sposób na naukę historii."
+    ]
+   },
+   "tr": {
+    "titre": [
+     "İKİNCİ",
+     [
+      {
+       "t": "DÜNYA SAVAŞI",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5MrbulrI9t0",
+     "titre": "II. Dünya Savaşı - Animasyonlu Haritalı Anlatım - Tek Part",
+     "chaine": "Yusuf Kayaalp",
+     "vues": "7,4 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "13:42",
+     "avatar": "https://yt3.ggpht.com/rS1640yCJcH3xQO1C4lKKmTpOJOBN0aUgV9KEBH5AjyIqdh1_r717yJpuES2382njWae-8t1HQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Tarihi öğrenmenin eğlenceli yolu."
+    ]
+   },
+   "sv": {
+    "titre": [
+     "ANDRA",
+     [
+      {
+       "t": "VÄRLDSKRIGET",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iX1Qn6PriqA",
+     "titre": "Andra världskriget - en kort sammanfattning",
+     "chaine": "Blå ugglan - sammanfattningar på svenska",
+     "vues": "93 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "11:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mkqSsCFqBpUX8_kBrKdoEctaDmnKzLHJsqh2IPb5MPhOk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Ett roligt sätt att lära sig historia."
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A MÁSODIK",
+     [
+      {
+       "t": "VILÁGHÁBORÚ",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "C6qlXLAuIR4",
+     "titre": "A második világháború röviden",
+     "chaine": "Időutazó",
+     "vues": "53 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "15:39",
+     "avatar": "https://yt3.ggpht.com/lrqp1v65SXxMW2Iu3G_Es-3AUvYw3lNBU54hULf9l12fz_PXOnofbb5qg5_GfjbCl3DFfMOiIDA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Szórakoztató történelemóra."
+    ]
+   }
+  }
+ ]
+}

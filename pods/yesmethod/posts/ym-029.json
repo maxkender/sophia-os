@@ -1,0 +1,879 @@
+{
+ "id": "ym-029",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+  "vues": 67200,
+  "publie_le": "2026-10-09",
+  "accroche": "What I'd buy if I had £10 to spend on calorie deficit snacks"
+ },
+ "titre": {
+  "en": "What I’d buy if I had £10 to spend on calorie deficit snacks",
+  "hu": "Mit vennék, ha £10-ot költhetnék kalóriadeficites nasikra",
+  "sr": "Šta bih kupila da imam £10 za grickalice u kalorijskom deficitu",
+  "it": "Cosa comprerei con £10 da spendere in snack per il deficit calorico",
+  "ro": "Ce aș cumpăra dacă aș avea £10 de cheltuit pe gustări pentru deficit caloric",
+  "pt-BR": "O que eu compraria se tivesse £10 pra gastar em lanchinhos pro déficit calórico",
+  "tr": "Kalori açığı atıştırmalıklarına harcayacak £10’um olsa ne alırdım"
+ },
+ "legendes": {
+  "en": "£10, six snacks, all in the plan 🛒\n\n#lowcaloriesnacks #caloriedeficit #weightloss #snackideas #healthyhabits",
+  "hu": "£10, hat nasi, mind belefér 🛒\n\n#alacsonykaloria #kaloriadeficit #fogyas #nasiotletek #egeszsegesszokasok",
+  "sr": "£10, šest grickalica, sve se uklapa 🛒\n\n#niskokalorijsko #kalorijskideficit #mrsavljenje #grickalice #zdravenavike",
+  "it": "£10, sei snack, tutti nel piano 🛒\n\n#snackipocalorici #deficitcalorico #dimagrire #ideesnack #abitudinisane",
+  "ro": "£10, șase gustări, toate în plan 🛒\n\n#gustarihipocalorice #deficitcaloric #slabire #ideigustari #obiceiurisanatoase",
+  "pt-BR": "£10, seis lanchinhos, todos no plano 🛒\n\n#lanchesdebaixacaloria #deficitcalorico #emagrecimento #ideiasdelanche #habitossaudaveis",
+  "tr": "£10, altı atıştırmalık, hepsi plana uygun 🛒\n\n#düşükkalori #kaloriaçığı #zayıflama #atıştırmalık #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "Stop The Wedding!",
+  "url": "https://www.tiktok.com/music/stop-the-wedding-7670069535470848017"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « What I'd buy if I had £10 to spend on calorie deficit snacks at M&S » (67,2 k, 09/10/2026), ses 6 snacks, leurs calories, prix et totaux. Remake SANS IA comme ym-022 : ses photos gardées et floutées (paquets et rayons de l'enseigne illisibles), ses pastilles repeintes à son rose, l'enseigne retirée du titre, ses noms de snacks génériques, ses chiffres gardés (£). Sa slide de méthode (« The Yes Method… Top Up Calories ») retirée ; slide Calyra en 5e (images/source/7588124463682604310/3.jpg).",
+ "images": {
+  "images/source/7694744068626189590/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 1
+  },
+  "images/source/7694744068626189590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 2
+  },
+  "images/source/7694744068626189590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 3
+  },
+  "images/source/7694744068626189590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 4
+  },
+  "images/source/7694744068626189590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 5
+  },
+  "images/source/7694744068626189590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 6
+  },
+  "images/source/7694744068626189590/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7694744068626189590",
+   "slide": 7
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7694744068626189590/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      70,
+      425,
+      940,
+      580
+     ],
+     "taille": 86,
+     "pas": 1.2,
+     "largeur": 880,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "t": "What I’d buy if I had £10 to spend on calorie deficit snacks"
+   },
+   "hu": {
+    "t": "Mit vennék, ha £10-ot költhetnék kalóriadeficites nasikra"
+   },
+   "sr": {
+    "t": "Šta bih kupila da imam £10 za grickalice u kalorijskom deficitu"
+   },
+   "it": {
+    "t": "Cosa comprerei con £10 da spendere in snack per il deficit calorico"
+   },
+   "ro": {
+    "t": "Ce aș cumpăra dacă aș avea £10 de cheltuit pe gustări pentru deficit caloric"
+   },
+   "pt-BR": {
+    "t": "O que eu compraria se tivesse £10 pra gastar em lanchinhos pro déficit calórico"
+   },
+   "tr": {
+    "t": "Kalori açığı atıştırmalıklarına harcayacak £10’um olsa ne alırdım"
+   }
+  },
+  {
+   "image": "images/source/7694744068626189590/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      70,
+      140,
+      690,
+      320
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 900,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      450,
+      1045,
+      490,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 600,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "a": "Coconut Snowballs\n92 kcal each\n£1.50 for 6",
+    "b": "Total: £1.50"
+   },
+   "hu": {
+    "a": "Kókuszgolyók\ndarabja 92 kcal\n6 db £1.50",
+    "b": "Összesen: £1.50"
+   },
+   "sr": {
+    "a": "Kokos kuglice\n92 kcal po komadu\n£1.50 za 6",
+    "b": "Ukupno: £1.50"
+   },
+   "it": {
+    "a": "Palline al cocco\n92 kcal l'uno\n£1.50 per 6",
+    "b": "Totale: £1.50"
+   },
+   "ro": {
+    "a": "Biluțe cu cocos\n92 kcal bucata\n£1.50 pentru 6",
+    "b": "Total: £1.50"
+   },
+   "pt-BR": {
+    "a": "Bolinhas de coco\n92 kcal cada\n£1.50 por 6",
+    "b": "Total: £1.50"
+   },
+   "tr": {
+    "a": "Hindistan cevizli toplar\ntanesi 92 kcal\n6 adet £1.50",
+    "b": "Toplam: £1.50"
+   }
+  },
+  {
+   "image": "images/source/7694744068626189590/3.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      60,
+      140,
+      710,
+      320
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 900,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      450,
+      1045,
+      490,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 600,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "a": "Fruity Flapjack Bags\n86 kcal each\n£1.75 for 6",
+    "b": "Total: £3.25"
+   },
+   "hu": {
+    "a": "Gyümölcsös zabkekszek\ndarabja 86 kcal\n6 db £1.75",
+    "b": "Összesen: £3.25"
+   },
+   "sr": {
+    "a": "Voćni ovseni keksići\n86 kcal po komadu\n£1.75 za 6",
+    "b": "Ukupno: £3.25"
+   },
+   "it": {
+    "a": "Biscotti d'avena alla frutta\n86 kcal l'uno\n£1.75 per 6",
+    "b": "Totale: £3.25"
+   },
+   "ro": {
+    "a": "Biscuiți de ovăz cu fructe\n86 kcal bucata\n£1.75 pentru 6",
+    "b": "Total: £3.25"
+   },
+   "pt-BR": {
+    "a": "Biscoitos de aveia com frutas\n86 kcal cada\n£1.75 por 6",
+    "b": "Total: £3.25"
+   },
+   "tr": {
+    "a": "Meyveli yulaf kurabiyeleri\ntanesi 86 kcal\n6 adet £1.75",
+    "b": "Toplam: £3.25"
+   }
+  },
+  {
+   "image": "images/source/7694744068626189590/4.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      120,
+      90,
+      540,
+      315
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 900,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      450,
+      1045,
+      490,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 600,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "a": "Cheese Twists\n47 kcal each\n£1.90 for 14",
+    "b": "Total: £5.15"
+   },
+   "hu": {
+    "a": "Sajtos rudak\ndarabja 47 kcal\n14 db £1.90",
+    "b": "Összesen: £5.15"
+   },
+   "sr": {
+    "a": "Sirni štapići\n47 kcal po komadu\n£1.90 za 14",
+    "b": "Ukupno: £5.15"
+   },
+   "it": {
+    "a": "Treccine al formaggio\n47 kcal l'uno\n£1.90 per 14",
+    "b": "Totale: £5.15"
+   },
+   "ro": {
+    "a": "Bețișoare cu brânză\n47 kcal bucata\n£1.90 pentru 14",
+    "b": "Total: £5.15"
+   },
+   "pt-BR": {
+    "a": "Palitos de queijo\n47 kcal cada\n£1.90 por 14",
+    "b": "Total: £5.15"
+   },
+   "tr": {
+    "a": "Peynirli burgu çubuklar\ntanesi 47 kcal\n14 adet £1.90",
+    "b": "Toplam: £5.15"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check\nmy snacks",
+    "b": "I snap my snack in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a nasikat",
+    "b": "Lefotózom a nasit a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam grickalice",
+    "b": "Slikam grickalicu u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo i miei snack",
+    "b": "Fotografo lo snack con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific gustările",
+    "b": "Îmi fotografiez gustarea în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meus lanchinhos",
+    "b": "Tiro foto do lanchinho no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Atıştırmalıklarımı böyle kontrol ediyorum",
+    "b": "Atıştırmalığımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7694744068626189590/5.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      10,
+      90,
+      760,
+      315
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 900,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      450,
+      1045,
+      490,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 600,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "a": "Prawn Cocktail Shells\n69 kcal each\n£1.75 for 6",
+    "b": "Total: £6.90"
+   },
+   "hu": {
+    "a": "Koktélrákos chips\ndarabja 69 kcal\n6 db £1.75",
+    "b": "Összesen: £6.90"
+   },
+   "sr": {
+    "a": "Čips s ukusom koktel škampa\n69 kcal po komadu\n£1.75 za 6",
+    "b": "Ukupno: £6.90"
+   },
+   "it": {
+    "a": "Snack al cocktail di gamberi\n69 kcal l'uno\n£1.75 per 6",
+    "b": "Totale: £6.90"
+   },
+   "ro": {
+    "a": "Chips cu aromă de creveți\n69 kcal bucata\n£1.75 pentru 6",
+    "b": "Total: £6.90"
+   },
+   "pt-BR": {
+    "a": "Salgadinho sabor camarão\n69 kcal cada\n£1.75 por 6",
+    "b": "Total: £6.90"
+   },
+   "tr": {
+    "a": "Karides kokteyli aromalı cips\ntanesi 69 kcal\n6 adet £1.75",
+    "b": "Toplam: £6.90"
+   }
+  },
+  {
+   "image": "images/source/7694744068626189590/6.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      30,
+      120,
+      860,
+      320
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 900,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      450,
+      1045,
+      490,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 600,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "a": "Sweet + Salty Rice Cakes\n43 kcal each\n£1.65 for 14",
+    "b": "Total: £8.55"
+   },
+   "hu": {
+    "a": "Édes-sós rizsszelet\ndarabja 43 kcal\n14 db £1.65",
+    "b": "Összesen: £8.55"
+   },
+   "sr": {
+    "a": "Slatko-slane pirinčane galete\n43 kcal po komadu\n£1.65 za 14",
+    "b": "Ukupno: £8.55"
+   },
+   "it": {
+    "a": "Gallette di riso dolci e salate\n43 kcal l'uno\n£1.65 per 14",
+    "b": "Totale: £8.55"
+   },
+   "ro": {
+    "a": "Rondele de orez dulce-sărate\n43 kcal bucata\n£1.65 pentru 14",
+    "b": "Total: £8.55"
+   },
+   "pt-BR": {
+    "a": "Bolachas de arroz doce e salgado\n43 kcal cada\n£1.65 por 14",
+    "b": "Total: £8.55"
+   },
+   "tr": {
+    "a": "Tatlı tuzlu pirinç patlağı\ntanesi 43 kcal\n14 adet £1.65",
+    "b": "Toplam: £8.55"
+   }
+  },
+  {
+   "image": "images/source/7694744068626189590/7.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      135,
+      120,
+      650,
+      320
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 900,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      450,
+      1045,
+      490,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 600,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "a": "Vanilla Fudge Bar\n174 kcal each\n£1.40 for 1",
+    "b": "Total: £9.95"
+   },
+   "hu": {
+    "a": "Vaníliás karamellszelet\ndarabja 174 kcal\n1 db £1.40",
+    "b": "Összesen: £9.95"
+   },
+   "sr": {
+    "a": "Pločica s vanila karamelom\n174 kcal po komadu\n£1.40 za 1",
+    "b": "Ukupno: £9.95"
+   },
+   "it": {
+    "a": "Barretta fudge alla vaniglia\n174 kcal l'uno\n£1.40 per 1",
+    "b": "Totale: £9.95"
+   },
+   "ro": {
+    "a": "Baton cu caramel de vanilie\n174 kcal bucata\n£1.40 pentru 1",
+    "b": "Total: £9.95"
+   },
+   "pt-BR": {
+    "a": "Barra de caramelo de baunilha\n174 kcal cada\n£1.40 por 1",
+    "b": "Total: £9.95"
+   },
+   "tr": {
+    "a": "Vanilyalı karamel bar\ntanesi 174 kcal\n1 adet £1.40",
+    "b": "Toplam: £9.95"
+   }
+  }
+ ]
+}

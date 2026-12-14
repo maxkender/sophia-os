@@ -1,0 +1,1638 @@
+{
+  "id": "sx-013",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+    "vues": 37000,
+    "publie_le": "2026-11-05",
+    "accroche": "How to glow up (best 5 step routine)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+  "titre": "best 5 step routine to glow up 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "оригинальный звук",
+    "url": "https://www.tiktok.com/music/-7656537620637305607"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « best 5 step routine to glow up » (37 k vues, 05/11). Il garde 3 de ses 5 étapes : « Drink 3L of water a day », « Double cleansing » et « Ceramide moisturizer » (devenues 1 à 3), avec leurs marques effacées. Retirées : « Niacinamide serum » (La Roche-Posay : la boîte est couverte de texte) et « Kojic acid » (la boîte noire et la bouteille ont trop de texte de marque). Couverture : ses quatre visages, les cases du haut recadrées au-dessus de son titre. La slide de l'appli est en 4e : sa grille de repas, le téléphone de Calyra en haut à gauche, le texte sans appli.",
+  "images": {
+    "images/source/7704759396911287585/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+      "slide": 1
+    },
+    "images/source/7704759396911287585/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+      "slide": 2
+    },
+    "images/source/7704759396911287585/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+      "slide": 3
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7704759396911287585/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7704759396911287585/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            61.88,
+            0
+          ],
+          "echelle": 0.7708
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            601.88,
+            0
+          ],
+          "echelle": 0.7708
+        },
+        {
+          "id": "tr-casquette",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7704759396911287585/cellule-casquette.jpg"
+        },
+        {
+          "id": "bl-pull",
+          "type": "image",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7704759396911287585/cellule-pull.jpg"
+        }
+      ],
+      "texte": "How to glow up\n(best 5 step routine)",
+      "reference": "images/source/7704759396911287585/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men: in a car in a grey hoodie, a selfie in a cap and hoodie, on a sandy beach in a white sweater, lying down in a black t-shirt",
+        "media_id": "fe900314-7dd3-4c3d-b3e3-c1aaf5d492b7"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-013/1.jpg"
+    },
+    {
+      "image": "images/source/7704759396911287585/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "1. Drink 3L of water a day",
+      "reference": "images/source/7704759396911287585/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a frosted reusable water bottle with time markings on white bed sheets and held in a hand outdoors",
+        "media_id": "cdb90eba-28f3-4243-a398-de8fec9adb14"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-013/2.jpg"
+    },
+    {
+      "image": "images/source/7704759396911287585/3.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "a1",
+          "type": "efface",
+          "box": [
+            194,
+            130,
+            68,
+            28
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "a2",
+          "type": "efface",
+          "box": [
+            194,
+            156,
+            174,
+            54
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "a2b",
+          "type": "efface",
+          "box": [
+            194,
+            156,
+            174,
+            54
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "a2t",
+          "type": "efface",
+          "box": [
+            197,
+            163,
+            20,
+            40
+          ],
+          "masque": "tout"
+        },
+        {
+          "id": "w00-185",
+          "type": "efface",
+          "box": [
+            185,
+            422,
+            30,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w00-215",
+          "type": "efface",
+          "box": [
+            215,
+            422,
+            30,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w00-245",
+          "type": "efface",
+          "box": [
+            245,
+            422,
+            30,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w00-275",
+          "type": "efface",
+          "box": [
+            275,
+            422,
+            23,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w01-185",
+          "type": "efface",
+          "box": [
+            185,
+            422,
+            15,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w01-200",
+          "type": "efface",
+          "box": [
+            200,
+            422,
+            30,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w01-230",
+          "type": "efface",
+          "box": [
+            230,
+            422,
+            30,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w01-260",
+          "type": "efface",
+          "box": [
+            260,
+            422,
+            30,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w01-290",
+          "type": "efface",
+          "box": [
+            290,
+            422,
+            8,
+            56
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m00-185",
+          "type": "efface",
+          "box": [
+            185,
+            510,
+            30,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m00-215",
+          "type": "efface",
+          "box": [
+            215,
+            510,
+            30,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m00-245",
+          "type": "efface",
+          "box": [
+            245,
+            510,
+            23,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m01-185",
+          "type": "efface",
+          "box": [
+            185,
+            510,
+            15,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m01-200",
+          "type": "efface",
+          "box": [
+            200,
+            510,
+            30,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m01-230",
+          "type": "efface",
+          "box": [
+            230,
+            510,
+            30,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "m01-260",
+          "type": "efface",
+          "box": [
+            260,
+            510,
+            8,
+            32
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t00-712",
+          "type": "efface",
+          "box": [
+            712,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t00-742",
+          "type": "efface",
+          "box": [
+            742,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t00-772",
+          "type": "efface",
+          "box": [
+            772,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t00-802",
+          "type": "efface",
+          "box": [
+            802,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t00-832",
+          "type": "efface",
+          "box": [
+            832,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t00-862",
+          "type": "efface",
+          "box": [
+            862,
+            326,
+            24,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-712",
+          "type": "efface",
+          "box": [
+            712,
+            326,
+            15,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-727",
+          "type": "efface",
+          "box": [
+            727,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-757",
+          "type": "efface",
+          "box": [
+            757,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-787",
+          "type": "efface",
+          "box": [
+            787,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-817",
+          "type": "efface",
+          "box": [
+            817,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-847",
+          "type": "efface",
+          "box": [
+            847,
+            326,
+            30,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "t01-877",
+          "type": "efface",
+          "box": [
+            877,
+            326,
+            9,
+            96
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u00-734",
+          "type": "efface",
+          "box": [
+            734,
+            436,
+            30,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u00-764",
+          "type": "efface",
+          "box": [
+            764,
+            436,
+            30,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u00-794",
+          "type": "efface",
+          "box": [
+            794,
+            436,
+            30,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u01-734",
+          "type": "efface",
+          "box": [
+            734,
+            436,
+            15,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u01-749",
+          "type": "efface",
+          "box": [
+            749,
+            436,
+            30,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u01-779",
+          "type": "efface",
+          "box": [
+            779,
+            436,
+            30,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "u01-809",
+          "type": "efface",
+          "box": [
+            809,
+            436,
+            21,
+            58
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "w10-185",
+          "type": "efface",
+          "box": [
+            185,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w10-207",
+          "type": "efface",
+          "box": [
+            207,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w10-229",
+          "type": "efface",
+          "box": [
+            229,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w10-251",
+          "type": "efface",
+          "box": [
+            251,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w10-273",
+          "type": "efface",
+          "box": [
+            273,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w11-185",
+          "type": "efface",
+          "box": [
+            185,
+            422,
+            11,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w11-196",
+          "type": "efface",
+          "box": [
+            196,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w11-218",
+          "type": "efface",
+          "box": [
+            218,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w11-240",
+          "type": "efface",
+          "box": [
+            240,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w11-262",
+          "type": "efface",
+          "box": [
+            262,
+            422,
+            22,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "w11-284",
+          "type": "efface",
+          "box": [
+            284,
+            422,
+            14,
+            56
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m10-185",
+          "type": "efface",
+          "box": [
+            185,
+            510,
+            22,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m10-207",
+          "type": "efface",
+          "box": [
+            207,
+            510,
+            22,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m10-229",
+          "type": "efface",
+          "box": [
+            229,
+            510,
+            22,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m10-251",
+          "type": "efface",
+          "box": [
+            251,
+            510,
+            17,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m11-185",
+          "type": "efface",
+          "box": [
+            185,
+            510,
+            11,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m11-196",
+          "type": "efface",
+          "box": [
+            196,
+            510,
+            22,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m11-218",
+          "type": "efface",
+          "box": [
+            218,
+            510,
+            22,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "m11-240",
+          "type": "efface",
+          "box": [
+            240,
+            510,
+            22,
+            32
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-712",
+          "type": "efface",
+          "box": [
+            712,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-734",
+          "type": "efface",
+          "box": [
+            734,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-756",
+          "type": "efface",
+          "box": [
+            756,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-778",
+          "type": "efface",
+          "box": [
+            778,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-800",
+          "type": "efface",
+          "box": [
+            800,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-822",
+          "type": "efface",
+          "box": [
+            822,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-844",
+          "type": "efface",
+          "box": [
+            844,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t10-866",
+          "type": "efface",
+          "box": [
+            866,
+            326,
+            20,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-712",
+          "type": "efface",
+          "box": [
+            712,
+            326,
+            11,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-723",
+          "type": "efface",
+          "box": [
+            723,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-745",
+          "type": "efface",
+          "box": [
+            745,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-767",
+          "type": "efface",
+          "box": [
+            767,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-789",
+          "type": "efface",
+          "box": [
+            789,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-811",
+          "type": "efface",
+          "box": [
+            811,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-833",
+          "type": "efface",
+          "box": [
+            833,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-855",
+          "type": "efface",
+          "box": [
+            855,
+            326,
+            22,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "t11-877",
+          "type": "efface",
+          "box": [
+            877,
+            326,
+            9,
+            96
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u10-734",
+          "type": "efface",
+          "box": [
+            734,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u10-756",
+          "type": "efface",
+          "box": [
+            756,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u10-778",
+          "type": "efface",
+          "box": [
+            778,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u10-800",
+          "type": "efface",
+          "box": [
+            800,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u10-822",
+          "type": "efface",
+          "box": [
+            822,
+            436,
+            8,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u11-734",
+          "type": "efface",
+          "box": [
+            734,
+            436,
+            11,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u11-745",
+          "type": "efface",
+          "box": [
+            745,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u11-767",
+          "type": "efface",
+          "box": [
+            767,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u11-789",
+          "type": "efface",
+          "box": [
+            789,
+            436,
+            22,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "u11-811",
+          "type": "efface",
+          "box": [
+            811,
+            436,
+            19,
+            58
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pl0-722",
+          "type": "efface",
+          "box": [
+            722,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl0-738",
+          "type": "efface",
+          "box": [
+            738,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl0-754",
+          "type": "efface",
+          "box": [
+            754,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl0-770",
+          "type": "efface",
+          "box": [
+            770,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl0-786",
+          "type": "efface",
+          "box": [
+            786,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl1-722",
+          "type": "efface",
+          "box": [
+            722,
+            408,
+            8,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl1-730",
+          "type": "efface",
+          "box": [
+            730,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl1-746",
+          "type": "efface",
+          "box": [
+            746,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl1-762",
+          "type": "efface",
+          "box": [
+            762,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl1-778",
+          "type": "efface",
+          "box": [
+            778,
+            408,
+            16,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pl1-794",
+          "type": "efface",
+          "box": [
+            794,
+            408,
+            8,
+            36
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "pm0-722",
+          "type": "efface",
+          "box": [
+            722,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm0-734",
+          "type": "efface",
+          "box": [
+            734,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm0-746",
+          "type": "efface",
+          "box": [
+            746,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm0-758",
+          "type": "efface",
+          "box": [
+            758,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm0-770",
+          "type": "efface",
+          "box": [
+            770,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm0-782",
+          "type": "efface",
+          "box": [
+            782,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm0-794",
+          "type": "efface",
+          "box": [
+            794,
+            408,
+            8,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm1-728",
+          "type": "efface",
+          "box": [
+            728,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm1-740",
+          "type": "efface",
+          "box": [
+            740,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm1-752",
+          "type": "efface",
+          "box": [
+            752,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm1-764",
+          "type": "efface",
+          "box": [
+            764,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm1-776",
+          "type": "efface",
+          "box": [
+            776,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "pm1-788",
+          "type": "efface",
+          "box": [
+            788,
+            408,
+            12,
+            36
+          ],
+          "masque": "clair"
+        },
+        {
+          "id": "a3",
+          "type": "efface",
+          "box": [
+            300,
+            222,
+            66,
+            326
+          ],
+          "masque": "lettres"
+        },
+        {
+          "id": "b1",
+          "type": "efface",
+          "box": [
+            698,
+            136,
+            92,
+            40
+          ],
+          "masque": "sombres"
+        },
+        {
+          "id": "f2",
+          "type": "flou",
+          "box": [
+            205,
+            425,
+            95,
+            55
+          ],
+          "fondu": 10,
+          "rayon": 5
+        },
+        {
+          "id": "f3",
+          "type": "flou",
+          "box": [
+            740,
+            335,
+            135,
+            85
+          ],
+          "fondu": 10,
+          "rayon": 5
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "2. Double cleansing",
+      "reference": "images/source/7704759396911287585/3.jpg",
+      "banque": {
+        "legende": "four photo grid: green and white cleanser tubes on a white tray and on beige linen",
+        "media_id": "5ab009fc-54f1-443b-9448-7e892898301b"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-013/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          70,
+          300,
+          400,
+          650
+        ],
+        "rotation": -4,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "ebf39b30-56ba-4894-988b-e87f429a2e6c"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-013/4.jpg"
+    },
+    {
+      "image": "images/source/7704759396911287585/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7704759396911287585/cellule-ceramide-1.jpg"
+        },
+        {
+          "id": "tr-propre",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7704759396911287585/cellule-ceramide-2.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "3. Ceramide moisturizer",
+      "reference": "images/source/7704759396911287585/6.jpg",
+      "banque": {
+        "legende": "four photo grid: white moisturizer tubes on a white towel and held in a hand",
+        "media_id": "05d240f6-8c0c-4bc7-88f4-df2e98a009af"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-013/5.jpg"
+    }
+  ]
+}

@@ -16,7 +16,18 @@
   "pt-BR": "Iceberg de hobbies de polímata",
   "sv": "Isberget av polymatens hobbyer",
   "tr": "Polimat hobileri buzdağı",
-  "sr": "Ledeni breg hobija polimate"
+  "sr": "Ledeni breg hobija polimate",
+  "bg": "Айсбергът на хобитата на полиматите",
+  "cs": "Ledovec koníčků polymatů",
+  "el": "Το παγόβουνο των χόμπι του πολυμαθούς",
+  "es-419": "El iceberg de hobbies de polímata",
+  "fi": "Jäävuori: polymaatin harrastukset",
+  "fr": "L'iceberg des hobbies de polymathe",
+  "hr": "Ledeni brijeg hobija polimata",
+  "lt": "Polimato pomėgių ledkalnis",
+  "lv": "Polimāta hobiju aisbergs",
+  "pl": "Góra lodowa hobby polimaty",
+  "sk": "Ľadovec koníčkov polymatov"
  },
  "legendes": {
   "en": "#iceberg #hobbies #polymath #lockedin #selfimprovement",
@@ -27,7 +38,18 @@
   "pt-BR": "#iceberg #hobbies #polímata #autodesenvolvimento",
   "sv": "#isberg #hobbyer #polymat #självutveckling",
   "tr": "#buzdağı #hobi #polimat #kişiselgelişim",
-  "sr": "#hobi #polimata #znanje #samorazvoj"
+  "sr": "#hobi #polimata #znanje #samorazvoj",
+  "bg": "#айсберг #хобита #полимат #знание",
+  "cs": "#ledovec #koníčky #polymat #nika",
+  "el": "#παγόβουνο #χόμπι #πολυμαθής #γνώση",
+  "es-419": "#iceberg #hobbies #polímata #aprender",
+  "fi": "#jäävuori #harrastukset #polymaatti #tieto",
+  "fr": "#iceberg #hobbies #polymathe #culturegénérale",
+  "hr": "#ledenibrijeg #hobiji #polimat #znanje",
+  "lt": "#ledkalnis #pomėgiai #polimatas #žinios",
+  "lv": "#aisbergs #hobiji #polimāts #zināšanas",
+  "pl": "#góralodowa #hobby #polimata #wiedza",
+  "sk": "#ľadovec #koníčky #polymat #nika"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -81,6 +103,61 @@
     "haut": "Ledeni breg",
     "bas": "hobija polimate",
     "variante": 4
+   },
+   "bg": {
+    "haut": "Айсбергът на",
+    "bas": "хобитата на полиматите",
+    "variante": 2
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "koníčků polymatů",
+    "variante": 3
+   },
+   "el": {
+    "haut": "Το παγόβουνο",
+    "bas": "των χόμπι του πολυμαθούς",
+    "variante": 4
+   },
+   "es-419": {
+    "haut": "El iceberg de",
+    "bas": "hobbies de polímata",
+    "variante": 5
+   },
+   "fi": {
+    "haut": "Jäävuori:",
+    "bas": "polymaatin harrastukset",
+    "variante": 6
+   },
+   "fr": {
+    "haut": "L'iceberg des",
+    "bas": "hobbies de polymathe",
+    "variante": 0
+   },
+   "hr": {
+    "haut": "Ledeni brijeg",
+    "bas": "hobija polimata",
+    "variante": 1
+   },
+   "lt": {
+    "haut": "Polimato pomėgių",
+    "bas": "ledkalnis",
+    "variante": 2
+   },
+   "lv": {
+    "haut": "Polimāta hobiju",
+    "bas": "aisbergs",
+    "variante": 3
+   },
+   "pl": {
+    "haut": "Góra lodowa",
+    "bas": "hobby polimaty",
+    "variante": 4
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "koníčkov polymatov",
+    "variante": 5
    }
   },
   {
@@ -796,6 +873,875 @@
      ]
     ],
     "question": "ne slažeš se?"
+   },
+   "bg": {
+    "etages": [
+     [
+      {
+       "t": "четене на книги",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "шах",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "пиано",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "програмиране",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia всеки ден",
+       "image": "sophia"
+      },
+      {
+       "t": "астрономия",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "флашкарти",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "скициране",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "химия",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "морзова азбука",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "калиграфия",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "търсене на фосили",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "латински",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "микроскопия",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "геология",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "да учиш всичко",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "не си съгласен?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "čtení knih",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "šachy",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klavír",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programování",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia každý den",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "kartičky",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skicování",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "chemie",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morseovka",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafie",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "hledání fosilií",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologie",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "učit se všechno",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "διάβασμα",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "σκάκι",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "πιάνο",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "προγραμματισμός",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia κάθε μέρα",
+       "image": "sophia"
+      },
+      {
+       "t": "αστρονομία",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "κάρτες μνήμης",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "σκίτσο",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "χημεία",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "κώδικας μορς",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "ωραία γραφή",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "απολιθώματα",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "λατινικά",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "μικροσκόπιο",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "γεωλογία",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "να μαθαίνεις τα πάντα",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "leer libros",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "ajedrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programar",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia diario",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomía",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "tarjetas de estudio",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "dibujar",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "química",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "código morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "caligrafía",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "buscar fósiles",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "aprender latín",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "microscopía",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geología",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "aprenderlo todo",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "¿no estás de acuerdo?"
+   },
+   "fi": {
+    "etages": [
+     [
+      {
+       "t": "kirjojen lukeminen",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "shakki",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "koodaus",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia joka päivä",
+       "image": "sophia"
+      },
+      {
+       "t": "tähtitiede",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "muistikortit",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "luonnostelu",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "kemia",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morseaakkoset",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kalligrafia",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "fossiilien etsintä",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologia",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "kaiken oppiminen",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "eri mieltä?"
+   },
+   "fr": {
+    "etages": [
+     [
+      {
+       "t": "lire des livres",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "échecs",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "coder",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia chaque jour",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "fiches",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "croquis",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "chimie",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "calligraphie",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "chercher des fossiles",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "le latin",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "microscope",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "géologie",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "tout apprendre",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "pas d'accord ?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "čitanje knjiga",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programiranje",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "kartice",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "kemija",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morseov kod",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafija",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "traženje fosila",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latinski",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologija",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "učiti sve",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "lt": {
+    "etages": [
+     [
+      {
+       "t": "knygų skaitymas",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "šachmatai",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "pianinas",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programavimas",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia kasdien",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "kortelės",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "eskizai",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "chemija",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morzės abėcėlė",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafija",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "fosilijų paieška",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "lotynų kalba",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologija",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "mokytis visko",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nesutinki?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "grāmatu lasīšana",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "šahs",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klavieres",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programmēšana",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia katru dienu",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "kartītes",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skicēšana",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "ķīmija",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morzes ābece",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrāfija",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "fosiliju meklēšana",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latīņu valoda",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "ģeoloģija",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "mācīties visu",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pl": {
+    "etages": [
+     [
+      {
+       "t": "czytanie książek",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "szachy",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "pianino",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programowanie",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia codziennie",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "fiszki",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "szkicowanie",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "chemia",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "alfabet morse'a",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafia",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "szukanie skamielin",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "łacina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskop",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologia",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "uczyć się wszystkiego",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nie zgadzasz się?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "čítanie kníh",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "šach",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klavír",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programovanie",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia každý deň",
+       "image": "sophia"
+      },
+      {
+       "t": "astronómia",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "kartičky",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skicovanie",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "chémia",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morseovka",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafia",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "hľadanie fosílií",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latinčina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geológia",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "učiť sa všetko",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
    }
   }
  ]

@@ -97,6 +97,14 @@ export type Bloc = {
   approche?: number;
   /** Justifié : l'étirement maximal d'une espace, en em (0,4 par défaut). */
   justifieMax?: number;
+  /** L'approche de ses titres en Instrument Serif, si elle diffère de `approche` (son texte). */
+  approcheTitre?: number;
+  /** Ses mots droits d'un titre en Inter Display à `capsTitre` × la taille du titre (ses italiques restent en Instrument). */
+  capsTitre?: number;
+  /** Son texte droit en Inter Display Medium (gabarit « papier »). */
+  moyen?: boolean;
+  /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
+  capitales?: boolean;
 };
 export type Slide = {
   image: string;
@@ -464,14 +472,29 @@ let livre = false;
 let titreSerif = false;
 let papier = false;
 let cormorant = false;
+/** Dans un titre `capsTitre` (14/12 : « WORDS FOR *Intellectual* LONGING ») : ses mots droits en Inter Display, plus petits. */
+let capsTitre: number | undefined;
+let moyen = false;
+let approcheTitre = 0;
+let approcheTexte = 0;
+function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
+  return titre && !cormorant && !(livre && !titreSerif) && !(capsTitre && !m.italique);
+}
+/** La police du mot et l'approche de ses lettres (ses titres en Instrument Serif : `approcheTitre`). */
+function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): void {
+  ctx.font = fonte(m, titre, taille);
+  ctx.letterSpacing = `${serifTitre(m, titre) ? approcheTitre : approcheTexte}px`;
+}
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  const droit = m.gras ? POLICE.papierGras : moyen ? POLICE.papierMoyen : POLICE.papier;
+  if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
   if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
   if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
   if (titre) {
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
     return `${taille}px "${nom}"`;
   }
-  if (papier) return `${taille}px "${m.gras ? POLICE.papierGras : POLICE.papier}"`;
+  if (papier) return `${taille}px "${droit}"`;
   return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
 }
 
@@ -504,7 +527,7 @@ function mots(paragraphe: string): Mot[][] {
 function largeurMots(ctx: Ctx, ms: Mot[], taille: number, titre: boolean): number {
   let w = 0;
   for (const [i, m] of ms.entries()) {
-    ctx.font = fonte(m, titre, taille);
+    regler(ctx, m, titre, taille);
     if (i > 0 && !ms[i - 1].colle) w += ctx.measureText(" ").width;
     w += ctx.measureText(m.mot).width;
   }
@@ -620,12 +643,24 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
 }
 
+/** En capitales ; en grec sans accents (la règle des capitales grecques), le tréma gardé. */
+function enCapitales(p: string): string {
+  return p
+    .toUpperCase()
+    .normalize("NFD")
+    .replace(/([\u0370-\u03ff]\u0308?)\u0301/g, "$1")
+    .normalize("NFC");
+}
 function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void {
+  if (b.capitales) t = t.split(/(\n\s*\n)/).map((p) => (p.startsWith("## ") ? p : enCapitales(p))).join("");
   livre = b.police === "livre";
   titreSerif = b.titrePolice === "serif";
   papier = b.police === "papier";
   cormorant = b.police === "cormorant";
-  ctx.letterSpacing = `${b.approche ?? 0}px`;
+  capsTitre = b.capsTitre;
+  moyen = b.moyen ?? false;
+  approcheTexte = b.approche ?? 0;
+  approcheTitre = b.approcheTitre ?? b.approche ?? 0;
   const couleur = b.couleur ?? "rgb(236,232,226)";
   const limite = b.limite ?? H - 16;
   // Le bloc à sa taille, réduit jusqu'à 85 % s'il dépasse sa limite.
@@ -677,7 +712,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
         if (trous > 0 && libre > 0 && libre / trous <= (b.justifieMax ?? 0.4) * li.taille) extra = libre / trous;
       }
       for (const [j, m] of li.mots.entries()) {
-        ctx.font = fonte(m, li.titre, li.taille);
+        regler(ctx, m, li.titre, li.taille);
         if (j > 0 && !li.mots[j - 1].colle) x += ctx.measureText(" ").width + extra;
         ctx.fillStyle = m.italique && b.accent ? b.accent : coul;
         if (b.contour) {

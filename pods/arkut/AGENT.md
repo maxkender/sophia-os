@@ -148,7 +148,12 @@ sortie affichée.
    this crazy faith ». **« you create you »** (7706016684162682125) attend :
    son lettrage peint épais laisse des fantômes à l'effacement ; à refaire
    quand l'atelier saura recouvrir son fond peint proprement.
+   Faits le 13/12 : **ak-015** « only dead fish go with the flow », **ak-016**
+   « cause you're free », **ak-017** « just dream » (« you create you » attend
+   toujours).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
+   sous-titre décentré : `x` (son centre) sur `sous-titre`.
    Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;
    un sous-titre coloré : `couleur` sur `sous-titre`.
    Un texte foncé sur fond clair (sa carte manuscrite) : `effacer` avec

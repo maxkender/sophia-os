@@ -30,7 +30,17 @@
     "sr": "Fini momak protiv lošeg momka.",
     "pt-BR": "Bonzinho vs. bad boy.",
     "sk": "Dobrý chlapec vs. zlý chlapec.",
-    "es": "Chico bueno vs. chico malo."
+    "es": "Chico bueno vs. chico malo.",
+    "de": "Netter Kerl gegen Bad Boy.",
+    "cs": "Hodný kluk vs. zlý kluk.",
+    "lv": "Labais puisis pret sliktais puisis.",
+    "pl": "Miły facet vs. bad boy.",
+    "hr": "Fini dečko vs. loš dečko.",
+    "lt": "Geras vaikinas prieš blogiuką.",
+    "fr": "Le gentil contre le bad boy.",
+    "fi": "Kiltti kaveri vs. pahis poika.",
+    "bg": "Добрият тип срещу лошото момче.",
+    "sv": "Snäll kille vs. bad boy."
   },
   "legendes": {
     "en": "#datingadvice #lifelessons #tipsformen #niceguy #badboy ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "CHICO BUENO\nVS.\nCHICO MALO."
+      },
+      "de": {
+        "titre": "NETTER KERL\nGEGEN\nBAD BOY."
+      },
+      "cs": {
+        "titre": "HODNÝ KLUK\nVS.\nZLÝ KLUK."
+      },
+      "lv": {
+        "titre": "LABAIS PUISIS\nPRET\nSLIKTO PUISI."
+      },
+      "pl": {
+        "titre": "MIŁY FACET\nVS.\nBAD BOY."
+      },
+      "hr": {
+        "titre": "FINI DEČKO\nVS.\nLOŠ DEČKO."
+      },
+      "lt": {
+        "titre": "GERAS VAIKINAS\nPRIEŠ\nBLOGIUKĄ."
+      },
+      "fr": {
+        "titre": "LE GENTIL\nCONTRE\nLE BAD BOY."
+      },
+      "fi": {
+        "titre": "KILTTI KAVERI\nVS.\nPAHIS POIKA."
+      },
+      "bg": {
+        "titre": "ДОБРИЯТ ТИП\nСРЕЩУ\nЛОШОТО МОМЧЕ."
+      },
+      "sv": {
+        "titre": "SNÄLL KILLE\nVS.\nBAD BOY."
       }
     },
     {
@@ -137,6 +187,76 @@
         "paragraphes": [
           "**Chico bueno:**\n“Hola, creo que eres muy hermosa.”",
           "**Chico malo:**\n“Tienes una risa increíble. ¿Cuál es su historia?”"
+        ]
+      },
+      "de": {
+        "titre": "Erste Worte.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Hi, ich finde dich\nwirklich wunderschön.“",
+          "**Bad Boy:**\n„Du hast ein tolles Lachen.\nWas steckt dahinter?“"
+        ]
+      },
+      "cs": {
+        "titre": "První slova.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Ahoj, myslím, že jsi\nopravdu krásná.“",
+          "**Zlý kluk:**\n„Máš skvělý smích.\nJaký je za ním příběh?“"
+        ]
+      },
+      "lv": {
+        "titre": "Pirmie vārdi.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Sveika, man šķiet, ka tu esi\npatiešām skaista.”",
+          "**Sliktais puisis:**\n„Tev ir lieliski smiekli.\nKāds ir to stāsts?”"
+        ]
+      },
+      "pl": {
+        "titre": "Pierwsze słowa.",
+        "paragraphes": [
+          "**Miły facet:**\n„Cześć, uważam, że jesteś\nnaprawdę piękna.”",
+          "**Bad boy:**\n„Masz świetny śmiech.\nJaka jest za nim historia?”"
+        ]
+      },
+      "hr": {
+        "titre": "Prve riječi.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Bok, mislim da si\nzaista lijepa.”",
+          "**Loš dečko:**\n„Imaš sjajan smijeh.\nKoja je priča iza njega?”"
+        ]
+      },
+      "lt": {
+        "titre": "Pirmieji žodžiai.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Sveika, manau, kad esi\ništies graži.”",
+          "**Blogiukas:**\n„Tu turi puikų juoką.\nKokia jo istorija?”"
+        ]
+      },
+      "fr": {
+        "titre": "Les premiers mots.",
+        "paragraphes": [
+          "**Le gentil :**\n« Salut, je trouve que tu es\nvraiment belle. »",
+          "**Le bad boy :**\n« Tu as un super rire.\nQuelle est l'histoire derrière ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Ensimmäiset sanat.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Hei, mielestäni olet\ntodella kaunis.”",
+          "**Pahis poika:**\n”Sinulla on upea nauru.\nMikä on sen tarina?”"
+        ]
+      },
+      "bg": {
+        "titre": "Първите думи.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Здравей, мисля, че си\nнаистина красива.”",
+          "**Лошото момче:**\n„Имаш страхотен смях.\nКаква е историята зад него?”"
+        ]
+      },
+      "sv": {
+        "titre": "De första orden.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Hej, jag tycker att du är\nverkligen vacker.”",
+          "**Bad boy:**\n”Du har ett härligt skratt.\nVad är historien bakom?”"
         ]
       }
     },
@@ -204,6 +324,76 @@
           "**Chico bueno:**\n“¿Quieres que nos veamos más tarde, tal vez?”",
           "**Chico malo:**\n“Sábado, 8 de la noche. Conozco un sitio.”"
         ]
+      },
+      "de": {
+        "titre": "Sie einladen.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Willst du dich später\nvielleicht mit mir treffen?“",
+          "**Bad Boy:**\n„Samstag, 20 Uhr.\nIch kenne einen Ort.“"
+        ]
+      },
+      "cs": {
+        "titre": "Pozvání na rande.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Chtěla bys se se mnou\nsnad později sejít?“",
+          "**Zlý kluk:**\n„Sobota, 20:00.\nZnám jedno místo.“"
+        ]
+      },
+      "lv": {
+        "titre": "Aicinājums uz tikšanos.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Vai tu varbūt gribētu\nvēlāk ar mani satikties?”",
+          "**Sliktais puisis:**\n„Sestdien, 20:00.\nEs zinu vienu vietu.”"
+        ]
+      },
+      "pl": {
+        "titre": "Zaproszenie na randkę.",
+        "paragraphes": [
+          "**Miły facet:**\n„Chcesz się ze mną\nspotkać później?”",
+          "**Bad boy:**\n„Sobota, 20:00.\nZnam miejsce.”"
+        ]
+      },
+      "hr": {
+        "titre": "Poziv na spoj.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Želiš li se možda\nkasnije naći sa mnom?”",
+          "**Loš dečko:**\n„Subota, 20 sati.\nZnam jedno mjesto.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kvietimas pasimatyti.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Gal norėtum vėliau\nsu manimi susitikti?”",
+          "**Blogiukas:**\n„Šeštadienį, 20 val.\nŽinau vieną vietą.”"
+        ]
+      },
+      "fr": {
+        "titre": "L'inviter.",
+        "paragraphes": [
+          "**Le gentil :**\n« Tu voudrais peut-être\nme voir plus tard ? »",
+          "**Le bad boy :**\n« Samedi, 20 h.\nJe connais un endroit. »"
+        ]
+      },
+      "fi": {
+        "titre": "Treffeille pyytäminen.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Haluaisitko ehkä tavata\nminut myöhemmin?”",
+          "**Pahis poika:**\n”Lauantaina kello 20.\nTiedän paikan.”"
+        ]
+      },
+      "bg": {
+        "titre": "Покана за среща.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Искаш ли да се срещнем\nпо-късно?”",
+          "**Лошото момче:**\n„Събота, 20 ч.\nЗнам едно място.”"
+        ]
+      },
+      "sv": {
+        "titre": "Att bjuda ut henne.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Vill du kanske träffa\nmig senare?”",
+          "**Bad boy:**\n”Lördag, klockan 20.\nJag känner till ett ställe.”"
+        ]
       }
     },
     {
@@ -270,6 +460,76 @@
           "**Chico bueno:**\n“¿Me das tu número, guapa?”",
           "**Chico malo:**\n“Apunta tu número. Te escribo por lo del sábado.”"
         ]
+      },
+      "de": {
+        "titre": "Ihre Nummer bekommen.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Kann ich deine Nummer\nhaben, Süße?“",
+          "**Bad Boy:**\n„Tipp deine Nummer ein.\nIch schreibe dir wegen Samstag.“"
+        ]
+      },
+      "cs": {
+        "titre": "Získání čísla.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Můžu dostat tvoje\nčíslo, krásko?“",
+          "**Zlý kluk:**\n„Zadej si tam své číslo.\nNapíšu ti kvůli sobotě.“"
+        ]
+      },
+      "lv": {
+        "titre": "Numura iegūšana.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Vai drīkstu dabūt tavu\nnumuru, mīļumiņ?”",
+          "**Sliktais puisis:**\n„Ievadi savu numuru.\nEs uzrakstīšu par sestdienu.”"
+        ]
+      },
+      "pl": {
+        "titre": "Zdobycie numeru.",
+        "paragraphes": [
+          "**Miły facet:**\n„Mogę dostać twój\nnumer, słodka?”",
+          "**Bad boy:**\n„Wpisz swój numer.\nNapiszę w sprawie soboty.”"
+        ]
+      },
+      "hr": {
+        "titre": "Dobivanje broja.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Mogu li dobiti tvoj\nbroj, srce?”",
+          "**Loš dečko:**\n„Upiši svoj broj.\nJavit ću ti se zbog subote.”"
+        ]
+      },
+      "lt": {
+        "titre": "Numerio gavimas.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Ar galėčiau gauti tavo\nnumerį, mieloji?”",
+          "**Blogiukas:**\n„Įvesk savo numerį.\nParašysiu dėl šeštadienio.”"
+        ]
+      },
+      "fr": {
+        "titre": "Obtenir son numéro.",
+        "paragraphes": [
+          "**Le gentil :**\n« Je peux avoir ton\nnuméro, ma belle ? »",
+          "**Le bad boy :**\n« Entre ton numéro.\nJe t'écris pour samedi. »"
+        ]
+      },
+      "fi": {
+        "titre": "Numeron saaminen.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Voinko saada numerosi,\nkulta?”",
+          "**Pahis poika:**\n”Kirjoita numerosi tähän.\nLähetän viestin lauantaista.”"
+        ]
+      },
+      "bg": {
+        "titre": "Вземане на номера.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Може ли да получа\nномера ти, сладка?”",
+          "**Лошото момче:**\n„Въведи номера си.\nЩе ти пиша за събота.”"
+        ]
+      },
+      "sv": {
+        "titre": "Få hennes nummer.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Kan jag få ditt\nnummer, gumman?”",
+          "**Bad boy:**\n”Skriv in ditt nummer.\nJag hör av mig om lördag.”"
+        ]
       }
     },
     {
@@ -335,6 +595,76 @@
         "paragraphes": [
           "**Chico bueno:**\n“¿Hablas con otros chicos?”",
           "**Chico malo:**\n“Yo no compito. Solo aparezco.”"
+        ]
+      },
+      "de": {
+        "titre": "Andere Männer.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Redest du auch\nmit anderen Typen?“",
+          "**Bad Boy:**\n„Ich konkurriere nicht.\nIch tauche einfach auf.“"
+        ]
+      },
+      "cs": {
+        "titre": "Ostatní kluci.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Píšeš si\ns jinými kluky?“",
+          "**Zlý kluk:**\n„Nesoutěžím.\nJen se objevím.“"
+        ]
+      },
+      "lv": {
+        "titre": "Citi puiši.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Vai tu runā\nar citiem puišiem?”",
+          "**Sliktais puisis:**\n„Es nekonkurēju.\nEs vienkārši ierodos.”"
+        ]
+      },
+      "pl": {
+        "titre": "Inni faceci.",
+        "paragraphes": [
+          "**Miły facet:**\n„Rozmawiasz\nz innymi facetami?”",
+          "**Bad boy:**\n„Nie konkuruję.\nPo prostu przychodzę.”"
+        ]
+      },
+      "hr": {
+        "titre": "Drugi dečki.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Razgovaraš li\ns drugim dečkima?”",
+          "**Loš dečko:**\n„Ne natječem se.\nJednostavno se pojavim.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kiti vaikinai.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Ar bendrauji\nsu kitais vaikinais?”",
+          "**Blogiukas:**\n„Aš nesivaržau.\nTiesiog ateinu.”"
+        ]
+      },
+      "fr": {
+        "titre": "Les autres mecs.",
+        "paragraphes": [
+          "**Le gentil :**\n« Tu parles\nà d'autres mecs ? »",
+          "**Le bad boy :**\n« Je ne fais pas la compétition.\nJe me présente, c'est tout. »"
+        ]
+      },
+      "fi": {
+        "titre": "Muut kaverit.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Juttelet\nmuiden kanssa?”",
+          "**Pahis poika:**\n”En kilpaile.\nTulen vain paikalle.”"
+        ]
+      },
+      "bg": {
+        "titre": "Другите момчета.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Говориш ли\nс други момчета?”",
+          "**Лошото момче:**\n„Не се състезавам.\nПросто се появявам.”"
+        ]
+      },
+      "sv": {
+        "titre": "Andra killar.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Pratar du\nmed andra killar?”",
+          "**Bad boy:**\n”Jag tävlar inte.\nJag dyker bara upp.”"
         ]
       }
     },
@@ -430,6 +760,106 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "de": {
+        "titre": "Über Kunst reden.",
+        "avant": [
+          "**Netter Kerl:** „Magst du Kunst?“",
+          "**Bad Boy:** „Courbet malte einen Freund,\neinen Musiker. Die Geschichte?“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Mluvit o umění.",
+        "avant": [
+          "**Hodný kluk:** „Máš ráda umění?“",
+          "**Zlý kluk:** „Courbet namaloval přítele,\nhudebníka. Chceš ten příběh?“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Runāt par mākslu.",
+        "avant": [
+          "**Labais puisis:** „Vai tev patīk māksla?”",
+          "**Sliktais puisis:** „Kurbē uzgleznoja draugu,\nmūziķi. Gribi stāstu?”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Rozmowa o sztuce.",
+        "avant": [
+          "**Miły facet:** „Lubisz sztukę?”",
+          "**Bad boy:** „Courbet namalował przyjaciela,\nmuzyka. Chcesz poznać historię?”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Razgovor o umjetnosti.",
+        "avant": [
+          "**Fini dečko:** „Voliš li umjetnost?”",
+          "**Loš dečko:** „Courbet je naslikao prijatelja,\nglazbenika. Želiš priču?”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Kalbėti apie meną.",
+        "avant": [
+          "**Geras vaikinas:** „Ar tau patinka menas?”",
+          "**Blogiukas:** „Kurbė nutapė draugą,\nmuzikantą. Nori istorijos?”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Parler d'art.",
+        "avant": [
+          "**Le gentil :** « Tu aimes l'art ? »",
+          "**Le bad boy :** « Courbet a peint un ami,\nun musicien. L'histoire ? »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Taiteesta puhuminen.",
+        "avant": [
+          "**Kiltti kaveri:** ”Pidätkö taiteesta?”",
+          "**Pahis poika:** ”Courbet maalasi ystävän,\nmuusikon. Haluatko tarinan?”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Разговор за картини.",
+        "avant": [
+          "**Добрият тип:** „Харесваш ли изкуство?”",
+          "**Лошото момче:** „Курбе нарисувал\nмузикант. Историята?”"
+        ],
+        "apres": [
+          "Уча по една картина на ден в Artura и винаги имам история."
+        ]
+      },
+      "sv": {
+        "titre": "Att prata om konst.",
+        "avant": [
+          "**Snäll kille:** ”Gillar du konst?”",
+          "**Bad boy:** ”Courbet målade en vän,\nen musiker. Vill du höra historien?”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -495,6 +925,76 @@
         "paragraphes": [
           "**Chico bueno:**\n“¿Por qué tardas tanto en responder?”",
           "**Chico malo:**\n“Sin prisa. Escríbeme cuando estés libre.”"
+        ]
+      },
+      "de": {
+        "titre": "Langsame Antworten.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Warum brauchst du so\nlange zum Antworten?“",
+          "**Bad Boy:**\n„Kein Stress.\nSchreib mir, wenn du Zeit hast.“"
+        ]
+      },
+      "cs": {
+        "titre": "Pomalé odpovědi.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Proč odpovídáš\ntak dlouho?“",
+          "**Zlý kluk:**\n„Nespěchej.\nNapiš mi, až budeš mít čas.“"
+        ]
+      },
+      "lv": {
+        "titre": "Lēnas atbildes.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Kāpēc tu tik ilgi\natbildi?”",
+          "**Sliktais puisis:**\n„Nekur nesteidzies.\nUzraksti, kad būsi brīva.”"
+        ]
+      },
+      "pl": {
+        "titre": "Wolne odpowiedzi.",
+        "paragraphes": [
+          "**Miły facet:**\n„Czemu tak długo\nodpisujesz?”",
+          "**Bad boy:**\n„Bez pośpiechu.\nNapisz, jak będziesz wolna.”"
+        ]
+      },
+      "hr": {
+        "titre": "Spori odgovori.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Zašto tako dugo\nodgovaraš?”",
+          "**Loš dečko:**\n„Bez žurbe.\nJavi mi se kad budeš slobodna.”"
+        ]
+      },
+      "lt": {
+        "titre": "Lėti atsakymai.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Kodėl taip ilgai\natsakai?”",
+          "**Blogiukas:**\n„Neskubėk.\nParašyk, kai būsi laisva.”"
+        ]
+      },
+      "fr": {
+        "titre": "Les réponses lentes.",
+        "paragraphes": [
+          "**Le gentil :**\n« Pourquoi tu mets\nsi longtemps à répondre ? »",
+          "**Le bad boy :**\n« Pas de pression.\nÉcris-moi quand tu es libre. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hitaat vastaukset.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Miksi vastaat\nniin hitaasti?”",
+          "**Pahis poika:**\n”Ei kiirettä.\nKirjoita, kun olet vapaa.”"
+        ]
+      },
+      "bg": {
+        "titre": "Бавни отговори.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Защо отговаряш\nтолкова бавно?”",
+          "**Лошото момче:**\n„Няма бързане.\nПиши ми, когато си свободна.”"
+        ]
+      },
+      "sv": {
+        "titre": "Långsamma svar.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Varför tar du så\nlång tid på dig att svara?”",
+          "**Bad boy:**\n”Ingen brådska.\nSkriv när du har tid.”"
         ]
       }
     },
@@ -562,6 +1062,76 @@
           "**Chico bueno:**\n“Estoy disponible cuando quieras.”",
           "**Chico malo:**\n“Estoy libre el viernes después de las 7.”"
         ]
+      },
+      "de": {
+        "titre": "Sein Zeitplan.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Ich habe Zeit,\nwann immer du willst.“",
+          "**Bad Boy:**\n„Freitag nach 19 Uhr habe ich frei.“"
+        ]
+      },
+      "cs": {
+        "titre": "Jeho rozvrh.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Mám čas,\nkdykoli ty.“",
+          "**Zlý kluk:**\n„V pátek po sedmé mám volno.“"
+        ]
+      },
+      "lv": {
+        "titre": "Viņa grafiks.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Es esmu brīvs\ntad, kad tu.”",
+          "**Sliktais puisis:**\n„Piektdien pēc septiņiem esmu brīvs.”"
+        ]
+      },
+      "pl": {
+        "titre": "Jego grafik.",
+        "paragraphes": [
+          "**Miły facet:**\n„Mam czas,\nkiedy tylko ty.”",
+          "**Bad boy:**\n„W piątek po 19 jestem wolny.”"
+        ]
+      },
+      "hr": {
+        "titre": "Njegov raspored.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Slobodan sam\nkad god ti.”",
+          "**Loš dečko:**\n„U petak poslije sedam sam slobodan.”"
+        ]
+      },
+      "lt": {
+        "titre": "Jo tvarkaraštis.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Esu laisvas,\nkada tik tu.”",
+          "**Blogiukas:**\n„Penktadienį po septintos esu laisvas.”"
+        ]
+      },
+      "fr": {
+        "titre": "Son emploi du temps.",
+        "paragraphes": [
+          "**Le gentil :**\n« Je suis dispo\nquand tu veux. »",
+          "**Le bad boy :**\n« Je suis libre vendredi après 19 h. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hänen aikataulunsa.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Olen vapaana\nmilloin vain.”",
+          "**Pahis poika:**\n”Perjantaina seitsemän jälkeen olen vapaa.”"
+        ]
+      },
+      "bg": {
+        "titre": "Неговият график.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Свободен съм,\nкогато си ти.”",
+          "**Лошото момче:**\n„В петък след 7 съм свободен.”"
+        ]
+      },
+      "sv": {
+        "titre": "Hans schema.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Jag är ledig\nnär du vill.”",
+          "**Bad boy:**\n”Jag är ledig fredag efter sju.”"
+        ]
       }
     },
     {
@@ -627,6 +1197,76 @@
         "paragraphes": [
           "**Chico bueno:**\n“¿Qué haces? ¿Dónde estás? ¿Con quién estás?”",
           "**Chico malo:**\n“Pásalo bien esta noche. Mañana me cuentas.”"
+        ]
+      },
+      "de": {
+        "titre": "Ihr Abend unterwegs.",
+        "paragraphes": [
+          "**Netter Kerl:**\n„Was machst du?\nWo bist du?\nMit wem?“",
+          "**Bad Boy:**\n„Viel Spaß heute Abend.\nErzähl mir morgen davon.“"
+        ]
+      },
+      "cs": {
+        "titre": "Její večer venku.",
+        "paragraphes": [
+          "**Hodný kluk:**\n„Co děláš?\nKde jsi?\nS kým?“",
+          "**Zlý kluk:**\n„Užij si večer.\nZítra mi o něm povíš.“"
+        ]
+      },
+      "lv": {
+        "titre": "Viņas vakars ārpus mājas.",
+        "paragraphes": [
+          "**Labais puisis:**\n„Ko tu dari?\nKur tu esi?\nAr ko?”",
+          "**Sliktais puisis:**\n„Jauku vakaru.\nPastāsti man rīt.”"
+        ]
+      },
+      "pl": {
+        "titre": "Jej wieczór poza domem.",
+        "paragraphes": [
+          "**Miły facet:**\n„Co robisz?\nGdzie jesteś?\nZ kim?”",
+          "**Bad boy:**\n„Baw się dobrze.\nOpowiesz mi jutro.”"
+        ]
+      },
+      "hr": {
+        "titre": "Njezina večer vani.",
+        "paragraphes": [
+          "**Fini dečko:**\n„Što radiš?\nGdje si?\nS kim?”",
+          "**Loš dečko:**\n„Zabavi se večeras.\nIspričaj mi sutra.”"
+        ]
+      },
+      "lt": {
+        "titre": "Jos vakaras išėjus.",
+        "paragraphes": [
+          "**Geras vaikinas:**\n„Ką darai?\nKur esi?\nSu kuo?”",
+          "**Blogiukas:**\n„Smagaus vakaro.\nRytoj papasakosi.”"
+        ]
+      },
+      "fr": {
+        "titre": "Sa soirée dehors.",
+        "paragraphes": [
+          "**Le gentil :**\n« Tu fais quoi ?\nTu es où ?\nAvec qui ? »",
+          "**Le bad boy :**\n« Amuse-toi bien ce soir.\nRaconte-moi demain. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hänen iltansa ulkona.",
+        "paragraphes": [
+          "**Kiltti kaveri:**\n”Mitä teet?\nMissä olet?\nKenen kanssa?”",
+          "**Pahis poika:**\n”Pidä hauskaa tänä iltana.\nKerro huomenna.”"
+        ]
+      },
+      "bg": {
+        "titre": "Нейната вечер навън.",
+        "paragraphes": [
+          "**Добрият тип:**\n„Какво правиш?\nКъде си?\nС кого?”",
+          "**Лошото момче:**\n„Забавлявай се тази вечер.\nРазкажи ми утре.”"
+        ]
+      },
+      "sv": {
+        "titre": "Hennes kväll ute.",
+        "paragraphes": [
+          "**Snäll kille:**\n”Vad gör du?\nVar är du?\nMed vem?”",
+          "**Bad boy:**\n”Ha kul i kväll.\nBerätta imorgon.”"
         ]
       }
     },
@@ -694,6 +1334,76 @@
           "El chico malo que le gusta no es malo. Solo no es necesitado.",
           "**El chico bueno pide permiso.**\n**El hombre seguro hace un plan.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Der Bad Boy, den sie mag, ist nicht schlecht.\nEr ist nur nicht bedürftig.",
+          "**Ein netter Kerl fragt um Erlaubnis.**\n**Ein selbstsicherer Mann macht einen Plan.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Zlý kluk, který se jí líbí, není zlý.\nJen není závislý.",
+          "**Hodný kluk žádá o svolení.**\n**Sebejistý muž udělá plán.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Sliktais puisis, kas viņai patīk, nav slikts.\nViņš vienkārši nav atkarīgs.",
+          "**Labais puisis lūdz atļauju.**\n**Pārliecināts vīrs taisa plānu.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Bad boy, który jej się podoba, nie jest zły.\nPo prostu nie jest zależny.",
+          "**Miły facet prosi o pozwolenie.**\n**Pewny siebie mężczyzna robi plan.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Loš dečko koji joj se sviđa nije loš.\nSamo nije potrebit.",
+          "**Fini dečko traži dopuštenje.**\n**Samouvjeren muškarac napravi plan.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Blogiukas, kuris jai patinka, nėra blogas.\nJis tiesiog nesikabina.",
+          "**Geras vaikinas prašo leidimo.**\n**Savimi pasitikintis vyras kuria planą.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Le bad boy qu'elle aime n'est pas méchant.\nIl n'est juste pas dépendant.",
+          "**Un gentil demande la permission.**\n**Un homme sûr de lui fait un plan.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Pahis, josta hän pitää, ei ole paha.\nHän ei vain ole riippuvainen.",
+          "**Kiltti kaveri pyytää lupaa.**\n**Itsevarma mies tekee suunnitelman.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Лошото момче, което ѝ харесва, не е лошо.\nПросто не е нуждаещо се.",
+          "**Добрият тип иска разрешение.**\n**Уверен мъж прави план.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Bad boyn hon gillar är inte dum.\nHan är bara inte behövande.",
+          "**En snäll kille ber om lov.**\n**En självsäker man gör en plan.**"
+        ]
       }
     },
     {
@@ -741,6 +1451,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

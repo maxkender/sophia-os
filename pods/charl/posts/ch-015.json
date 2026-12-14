@@ -14,7 +14,13 @@
     "de": "so wirst du kreativer (laut neurowissenschaft)",
     "ro": "cum să fii mai creativ (după neuroștiință)",
     "hu": "hogyan legyél kreatívabb (az idegtudomány szerint)",
-    "es-419": "cómo ser más creativo (según la neurociencia)"
+    "es-419": "cómo ser más creativo (según la neurociencia)",
+    "en": "how to be more creative (according to neuroscience)",
+    "cs": "jak být kreativnější (podle neurovědy)",
+    "pl": "jak być bardziej twórczym (według neuronauki)",
+    "sr": "kako da budeš kreativniji (prema neuronauci)",
+    "el": "πώς να γίνεις πιο δημιουργικος (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "daha yaratici olmak (sinirbilime göre)"
   },
   "legendes": {
     "es": "#creatividad #ideas #aprender #mente #productividad",
@@ -24,7 +30,13 @@
     "de": "#kreativitaet #ideen #lernen #kopf #produktivitaet",
     "ro": "#creativitate #idei #invatat #minte #productivitate",
     "hu": "#kreativitas #otletek #tanulas #elme #produktivitas",
-    "es-419": "#creatividad #ideas #aprender #mente #productividad"
+    "es-419": "#creatividad #ideas #aprender #mente #productividad",
+    "en": "#creativity #ideas #learning #mind #productivity",
+    "cs": "#kreativita #napady #uceni #mysl #produktivita",
+    "pl": "#kreatywnosc #pomysly #nauka #umysl #produktywnosc",
+    "sr": "#kreativnost #ideje #ucenje #um #produktivnost",
+    "el": "#δημιουργικότητα #ιδέες #μάθηση #μυαλό #παραγωγικότητα",
+    "tr": "#yaraticilik #fikirler #ogrenme #zihin #verimlilik"
   },
   "musique": {
     "titre": "original sound - ridgeclub",
@@ -93,6 +105,36 @@
         "haut": "cómo ser más",
         "mot": "CREATIVO",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to be more",
+        "mot": "CREATIVE",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak být",
+        "mot": "KREATIVNĚJŠÍ",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak być bardziej",
+        "mot": "TWÓRCZYM",
+        "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da budeš",
+        "mot": "KREATIVNIJI",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να γίνεις πιο",
+        "mot": "ΔΗΜΙΟΥΡΓΙΚΟΣ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "daha",
+        "mot": "YARATICI OLMAK",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "en un estudio de la universidad de michigan state, los premios nobel de ciencia tenían **mucho más a menudo un hobby artístico** que el resto de científicos.",
           "las ideas nuevas salen de **mezclar mundos distintos**."
         ]
+      },
+      "en": {
+        "titre": "it's not a gift.",
+        "paragraphes": [
+          "you think creativity is **something you have or you don't**.",
+          "in a michigan state university study, nobel prize scientists **much more often had an artistic hobby** than other scientists.",
+          "new ideas come from **mixing different worlds**."
+        ]
+      },
+      "cs": {
+        "titre": "není to dar.",
+        "paragraphes": [
+          "myslíš, že kreativita je **něco, co buď máš, nebo nemáš**.",
+          "ve studii michiganské státní univerzity měli nositelé nobelovy ceny za vědu **mnohem častěji umělecký koníček** než ostatní vědci.",
+          "nové nápady vznikají **mícháním různých světů**."
+        ]
+      },
+      "pl": {
+        "titre": "to nie dar.",
+        "paragraphes": [
+          "myślisz, że kreatywność **się ma albo nie ma**.",
+          "w badaniu michigan state university laureaci nagrody nobla w naukach ścisłych **dużo częściej mieli artystyczne hobby** niż inni naukowcy.",
+          "nowe pomysły biorą się z **mieszania różnych światów**."
+        ]
+      },
+      "sr": {
+        "titre": "to nije dar.",
+        "paragraphes": [
+          "misliš da je kreativnost **nešto što imaš ili nemaš**.",
+          "u studiji univerziteta mičigen stejt, nobelovci u nauci **mnogo češće su imali umetnički hobi** od ostalih naučnika.",
+          "nove ideje dolaze iz **mešanja različitih svetova**."
+        ]
+      },
+      "el": {
+        "titre": "δεν είναι χάρισμα.",
+        "paragraphes": [
+          "νομίζεις ότι η δημιουργικότητα **είτε την έχεις είτε όχι**.",
+          "σε μια μελέτη του πανεπιστημίου του μίσιγκαν στέιτ, οι νομπελίστες επιστήμονες είχαν **πολύ πιο συχνά ένα καλλιτεχνικό χόμπι** από τους άλλους επιστήμονες.",
+          "οι νέες ιδέες βγαίνουν από το **ανακάτεμα διαφορετικών κόσμων**."
+        ]
+      },
+      "tr": {
+        "titre": "bir yetenek değil.",
+        "paragraphes": [
+          "yaratıcılığın **ya vardır ya yoktur** sanıyorsun.",
+          "michigan state üniversitesindeki bir çalışmada, bilim dallarında nobel ödüllü olanların **çok daha sık sanatsal bir hobisi** vardı.",
+          "yeni fikirler **farklı dünyaları karıştırmaktan** çıkar."
+        ]
       }
     },
     {
@@ -244,6 +334,54 @@
           "caminando se les ocurrieron **hasta un 60% más** de ideas creativas.",
           "cuando te atasques, **levántate y anda**."
         ]
+      },
+      "en": {
+        "titre": "go for a walk",
+        "paragraphes": [
+          "at stanford, people looked for ideas **sitting** and then **walking**.",
+          "walking, they came up with **up to 60% more** creative ideas.",
+          "when you get stuck, **get up and walk**."
+        ]
+      },
+      "cs": {
+        "titre": "jdi se projít",
+        "paragraphes": [
+          "na stanfordu lidé hledali nápady **vsedě** a potom **při chůzi**.",
+          "při chůzi je napadlo **až o 60 % víc** kreativních nápadů.",
+          "když se zaseknete, **vstaň a choď**."
+        ]
+      },
+      "pl": {
+        "titre": "idź na spacer",
+        "paragraphes": [
+          "na stanfordzie ludzie szukali pomysłów **siedząc**, a potem **chodząc**.",
+          "podczas chodzenia wpadli na **nawet 60% więcej** kreatywnych pomysłów.",
+          "gdy utkniesz, **wstań i chodź**."
+        ]
+      },
+      "sr": {
+        "titre": "idi u šetnju",
+        "paragraphes": [
+          "na stanfordu su ljudi tražili ideje **sedeći**, pa **hodajući**.",
+          "dok su hodali, smislili su **do 60% više** kreativnih ideja.",
+          "kad zapneš, **ustani i hodaj**."
+        ]
+      },
+      "el": {
+        "titre": "βγες βόλτα",
+        "paragraphes": [
+          "στο στάνφορντ, άνθρωποι έψαξαν ιδέες **καθιστοί** και μετά **περπατώντας**.",
+          "περπατώντας, σκέφτηκαν **έως και 60% περισσότερες** δημιουργικές ιδέες.",
+          "όταν κολλήσεις, **σήκω και περπάτα**."
+        ]
+      },
+      "tr": {
+        "titre": "yürüyüşe çık",
+        "paragraphes": [
+          "stanford'da insanlar fikirleri önce **otururken**, sonra **yürürken** aradı.",
+          "yürürken **%60'a kadar daha fazla** yaratıcı fikir buldular.",
+          "tıkandığında **kalk ve yürü**."
+        ]
       }
     },
     {
@@ -315,6 +453,54 @@
           "para mezclar mundos, primero **tienes que conocerlos**.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: hoy filosofía, mañana economía.",
           "y a veces **dos temas se conectan** cuando menos lo espero."
+        ]
+      },
+      "en": {
+        "titre": "a different topic every day",
+        "paragraphes": [
+          "to mix worlds, first **you have to know them**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: philosophy today, economics tomorrow.",
+          "and sometimes **two topics connect** when i least expect it."
+        ]
+      },
+      "cs": {
+        "titre": "každý den jiné téma",
+        "paragraphes": [
+          "abys mohl míchat světy, musíš je **nejdřív znát**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: dnes filozofie, zítra ekonomie.",
+          "a někdy se **dvě témata propojí**, když to nečekám."
+        ]
+      },
+      "pl": {
+        "titre": "codziennie inny temat",
+        "paragraphes": [
+          "żeby mieszać światy, najpierw **musisz je poznać**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: dziś filozofia, jutro ekonomia.",
+          "a czasem **dwa tematy się łączą**, kiedy się tego nie spodziewam."
+        ]
+      },
+      "sr": {
+        "titre": "svaki dan druga tema",
+        "paragraphes": [
+          "da bi mešao svetove, prvo **moraš da ih poznaješ**.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: danas filozofija, sutra ekonomija.",
+          "a ponekad se **dve teme povežu** kad se tome najmanje nadam."
+        ]
+      },
+      "el": {
+        "titre": "νέο θέμα κάθε μέρα",
+        "paragraphes": [
+          "για να ανακατέψεις κόσμους, πρώτα **πρέπει να τους γνωρίζεις**.",
+          "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: σήμερα φιλοσοφία, αύριο οικονομία.",
+          "και μερικές φορές **δύο θέματα συνδέονται** όταν δεν το περιμένω."
+        ]
+      },
+      "tr": {
+        "titre": "her gün farklı bir konu",
+        "paragraphes": [
+          "dünyaları karıştırmak için önce **onları bilmen** gerekir.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: bugün felsefe, yarın ekonomi.",
+          "ve bazen **iki konu birbirine bağlanıyor**, hiç beklemediğim anda."
         ]
       }
     },
@@ -391,6 +577,54 @@
           "en 2004, en la universidad de lübeck, unas personas tenían que encontrar **un atajo escondido** en un problema de números.",
           "tras **dormir**, más del doble lo encontró que tras pasar las mismas horas despierto.",
           "plantea el problema por la noche y **deja que tu cerebro trabaje**."
+        ]
+      },
+      "en": {
+        "titre": "sleep on it.",
+        "paragraphes": [
+          "in 2004, at the university of lübeck, people had to find **a hidden shortcut** in a number problem.",
+          "after **sleeping**, more than double found it compared with spending the same hours awake.",
+          "set the problem at night and **let your brain work**."
+        ]
+      },
+      "cs": {
+        "titre": "vyspi se na tom.",
+        "paragraphes": [
+          "v roce 2004 na univerzitě v lübecku měli lidé najít **skrytou zkratku** v úloze s čísly.",
+          "po **spánku** ji našlo víc než dvakrát tolik lidí než po stejných hodinách bdění.",
+          "zadej si problém večer a **nech mozek pracovat**."
+        ]
+      },
+      "pl": {
+        "titre": "prześpij się z tym.",
+        "paragraphes": [
+          "w 2004 roku na uniwersytecie w lubece ludzie mieli znaleźć **ukryty skrót** w zadaniu z liczbami.",
+          "po **przespaniu** się znalazło go ponad dwa razy więcej osób niż po tylu samych godzinach na jawie.",
+          "postaw problem wieczorem i **pozwól mózgowi pracować**."
+        ]
+      },
+      "sr": {
+        "titre": "prespavaj to.",
+        "paragraphes": [
+          "2004. na univerzitetu u libeku ljudi su morali da nađu **skriveni prečac** u zadatku sa brojevima.",
+          "posle **spavanja** našlo ga je više nego duplo više ljudi nego posle istih sati budnosti.",
+          "postavi problem uveče i **pusti mozak da radi**."
+        ]
+      },
+      "el": {
+        "titre": "κοιμήσου πάνω του.",
+        "paragraphes": [
+          "το 2004, στο πανεπιστήμιο του λίμπεκ, άνθρωποι έπρεπε να βρουν **μια κρυφή συντόμευση** σε ένα πρόβλημα με αριθμούς.",
+          "μετά από **ύπνο**, περισσότεροι από διπλάσιοι τη βρήκαν σε σχέση με τις ίδιες ώρες ξύπνιοι.",
+          "βάλε το πρόβλημα το βράδυ και **άσε τον εγκέφαλο να δουλέψει**."
+        ]
+      },
+      "tr": {
+        "titre": "üzerine uyu.",
+        "paragraphes": [
+          "2004'te lübeck üniversitesinde insanlar bir sayı probleminde **gizli bir kısayol** bulmak zorundaydı.",
+          "**uyuduktan** sonra, aynı süreyi uyanık geçirenlere göre iki kattan fazla kişi bunu buldu.",
+          "problemi geceleyin ortaya koy ve **beynin çalışsın**."
         ]
       }
     },
@@ -471,6 +705,60 @@
           "camina, duerme y **aprende de todo**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **apunta la primera idea que tengas**."
+        ]
+      },
+      "en": {
+        "titre": "creativity is fed.",
+        "paragraphes": [
+          "the more different things you know, **the more ideas you'll have**.",
+          "walk, sleep and **learn about everything**.",
+          "which one will you try first? comment the number.",
+          "save it and **write down the first idea you have**."
+        ]
+      },
+      "cs": {
+        "titre": "kreativita se živí.",
+        "paragraphes": [
+          "čím víc různých věcí víš, **tím víc nápadů budeš mít**.",
+          "choď, spi a **uč se o všem**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **zapiš první nápad, který tě napadne**."
+        ]
+      },
+      "pl": {
+        "titre": "kreatywność trzeba karmić.",
+        "paragraphes": [
+          "im więcej różnych rzeczy wiesz, **tym więcej pomysłów będziesz mieć**.",
+          "chodź, śpij i **ucz się o wszystkim**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **zanotuj pierwszy pomysł, jaki ci przyjdzie**."
+        ]
+      },
+      "sr": {
+        "titre": "kreativnost se hrani.",
+        "paragraphes": [
+          "što više različitih stvari znaš, **imaćeš više ideja**.",
+          "hodaj, spavaj i **uči o svemu**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **zapiši prvu ideju koju dobiješ**."
+        ]
+      },
+      "el": {
+        "titre": "η δημιουργικότητα τρέφεται.",
+        "paragraphes": [
+          "όσο περισσότερα διαφορετικά πράγματα ξέρεις, **τόσο περισσότερες ιδέες θα έχεις**.",
+          "περπάτα, κοιμήσου και **μάθε για όλα**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **σημείωσε την πρώτη ιδέα που θα έχεις**."
+        ]
+      },
+      "tr": {
+        "titre": "yaratıcılık beslenir.",
+        "paragraphes": [
+          "ne kadar farklı şey bilirsen, **o kadar çok fikrin olur**.",
+          "yürü, uyu ve **her şeyi öğren**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **aklına gelen ilk fikri not et**."
         ]
       }
     }

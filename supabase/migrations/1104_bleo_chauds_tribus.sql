@@ -49,6 +49,7 @@
 --    26, female_gym 4, psycologie 2). 156 des 208 couples candidats butent sur le plafond de langues
 --    du palier, partagé avec la passe du label. Variante simulée avec un budget de langues propre à
 --    la tribu : +70 places, gain +3,9 (non construite, à trancher par Adrien).
+--    Suite : Adrien a choisi les langues à part et l'allumage le 14/12 (1105).
 
 -- 1. Réglage : la clé tribus, éteinte, sans écraser ce qui existe.
 update public.reglages

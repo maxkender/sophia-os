@@ -397,9 +397,7 @@ export function PageBible() {
   // Défaire un refus : la carte reprend son statut d'avant (« plus tard » ou à décider).
   const statutAvant = (p: Proposition): "plus_tard" | "propose" => (p.statut === "plus_tard" ? "plus_tard" : "propose");
   // 11/12 : toutes les cartes d'un label refusées d'un coup, avec la même raison (une à une côté base, une seule relecture).
-  // 14/12 : `raison` peut aussi donner la raison de chaque carte (les cartes « à refuser » gardent celle du tri).
-  const refuserLot = async (ps: Proposition[], raison: string | ((p: Proposition) => string)) => {
-    const raisonDe = typeof raison === "function" ? raison : () => raison;
+  const refuserLot = async (ps: Proposition[], raison: string) => {
     if (ps.length === 0) return;
     setErreur(null);
     setInfo(null);
@@ -408,7 +406,7 @@ export function PageBible() {
     const faites: Proposition[] = [];
     try {
       for (const p of ps) {
-        await deciderProposition(p.id, "refuse", raisonDe(p));
+        await deciderProposition(p.id, "refuse", raison);
         faites.push(p);
       }
     } catch (e) {
@@ -419,8 +417,7 @@ export function PageBible() {
     }
     if (faites.length === 0) return;
     const n = faites.length;
-    const pourquoi = typeof raison === "function" ? (n > 1 ? "chacune avec la raison du tri" : `« ${raison(faites[0])} »`) : `« ${raison} »`;
-    setInfo(`${n} proposition${n > 1 ? "s" : ""} refusée${n > 1 ? "s" : ""} : ${pourquoi}.`, async () => {
+    setInfo(`${n} proposition${n > 1 ? "s" : ""} refusée${n > 1 ? "s" : ""} : « ${raison} ».`, async () => {
       for (const p of faites) await deciderProposition(p.id, statutAvant(p));
       await qc.invalidateQueries({ queryKey: ["bible", "propositions"] });
       return `${n} proposition${n > 1 ? "s" : ""} de retour dans « Propositions ».`;

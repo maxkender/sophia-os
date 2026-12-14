@@ -46,8 +46,10 @@ const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type ParLangue = Record<string, string>;
 export type Bloc = {
-  /** Centre du texte (px) ; 540 par défaut. */
+  /** Centre du texte (px) ; 540 par défaut. Avec `aligne: "gauche"`, son bord gauche. */
   x?: number;
+  /** « gauche » : ses lignes partent de `x` (sa couverture en drapeau) au lieu d'être centrées. */
+  aligne?: "gauche";
   /** Ligne de base de la 1re ligne (px). */
   y: number;
   /** Sa ligne de base dans une langue, quand elle diffère (une étiquette sur une ligne là où il en avait deux). */
@@ -195,7 +197,7 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   ls.forEach((l, i) => {
     const y = (b.ys ? (b.ys[langue] ?? b.y) : b.y + dy) + i * pas;
     const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
-    let x = cx - w / 2;
+    let x = b.aligne === "gauche" ? cx : cx - w / 2;
     for (const m of l) {
       ctx.save();
       if (ombre) {

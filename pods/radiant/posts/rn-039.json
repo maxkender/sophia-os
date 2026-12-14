@@ -1,0 +1,701 @@
+{
+ "id": "rn-039",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917",
+  "vues": 68100,
+  "publie_le": "2026-12-09",
+  "accroche": "clean meals inspo"
+ },
+ "titre": {
+  "en": "clean meals inspo",
+  "hu": "tiszta étkezés inspó",
+  "sr": "inspiracija za čiste obroke",
+  "it": "idee pasti sani",
+  "ro": "idei de mese curate",
+  "pt-BR": "inspiração de refeições limpas",
+  "tr": "temiz beslenme ilhamı"
+ },
+ "legendes": {
+  "en": "clean meals inspo 🪷 #mealinspo #inspiration #cleanrecipes",
+  "hu": "tiszta étkezés inspó 🪷 #ételinspiráció #inspiráció #tisztareceptek",
+  "sr": "inspiracija za čiste obroke 🪷 #inspiracijazaobroke #inspiracija #čistirecepti",
+  "it": "idee pasti sani 🪷 #ideepasti #ispirazione #ricettesane",
+  "ro": "idei de mese curate 🪷 #ideimese #inspiratie #retetecurate",
+  "pt-BR": "inspiração de refeições limpas 🪷 #inspiracaoderefeicoes #inspiracao #receitaslimpas",
+  "tr": "temiz beslenme ilhamı 🪷 #yemekilhamı #ilham #temiztarifler"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917"
+ },
+ "notes": "Remake du post « clean meals inspo » de @whychloex (68,1 k vues, 09/12, posts prouvés de l'OS) : une couverture en trois photos (elle de dos au rayon légumes, elle au yoga, des légumes), puis quatre plats avec leurs ingrédients. SANS IA : ses slides au pixel près ; sa photo au yoga (son profil) remplacée par une photo de la banque de l'OS (une allée de palmiers la nuit), l'impression de son sac effacée ; ses textes effacés par retouche et réécrits en Figtree / TikTok Sans dans les 7 langues ; les marques de ses emballages floutées. Sa 6e slide (la pub d'une autre appli, avec son code) n'est PAS reprise : la page Calyra la remplace, à la fin.",
+ "images": {
+  "images/source/7717365527391259917/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917",
+   "slide": 1
+  },
+  "images/source/7717365527391259917/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917",
+   "slide": 2
+  },
+  "images/source/7717365527391259917/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917",
+   "slide": 3
+  },
+  "images/source/7717365527391259917/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917",
+   "slide": 4
+  },
+  "images/source/7717365527391259917/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7717365527391259917",
+   "slide": 5
+  },
+  "images/banque/allee-palmiers-nuit.jpg": {
+   "source": "banque",
+   "banque": "8b139741-af9f-4c2b-ae8e-d16b299d7895"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717365527391259917/1.jpg",
+   "zones": [
+    {
+     "id": "sac",
+     "type": "efface",
+     "box": [
+      401,
+      385,
+      42,
+      50
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "sac2",
+     "type": "efface",
+     "box": [
+      395,
+      402,
+      12,
+      34
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "photo2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      639
+     ],
+     "src": "images/banque/allee-palmiers-nuit.jpg"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      442,
+      876,
+      600,
+      240
+     ],
+     "align": "centre",
+     "taille": 49.5,
+     "pas": 1.26,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "couv": "clean\nmeals\ninspo"
+   },
+   "hu": {
+    "couv": "tiszta\nétkezés\ninspó"
+   },
+   "sr": {
+    "couv": "inspiracija\nza čiste\nobroke"
+   },
+   "it": {
+    "couv": "idee\npasti\nsani"
+   },
+   "ro": {
+    "couv": "idei de\nmese\ncurate"
+   },
+   "pt-BR": {
+    "couv": "inspiração\nde refeições\nlimpas"
+   },
+   "tr": {
+    "couv": "temiz\nbeslenme\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7717365527391259917/2.jpg",
+   "zones": [
+    {
+     "id": "flou1",
+     "type": "flou",
+     "box": [
+      195,
+      1395,
+      100,
+      65
+     ]
+    },
+    {
+     "id": "flou2",
+     "type": "flou",
+     "box": [
+      195,
+      1366,
+      170,
+      20
+     ]
+    },
+    {
+     "id": "flou3",
+     "type": "flou",
+     "box": [
+      200,
+      1536,
+      150,
+      26
+     ]
+    },
+    {
+     "id": "flou4",
+     "type": "flou",
+     "box": [
+      470,
+      1448,
+      44,
+      66
+     ]
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      270,
+      1051,
+      536,
+      133
+     ],
+     "ecrire": [
+      228,
+      1062,
+      620,
+      130
+     ],
+     "taille": 52,
+     "pas": 1.21,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "fried rice, spring onion\n+ boiled eggs"
+   },
+   "hu": {
+    "s": "pirított rizs, újhagyma + főtt tojás"
+   },
+   "sr": {
+    "s": "pržen pirinač, mladi luk + kuvana jaja"
+   },
+   "it": {
+    "s": "riso saltato, cipollotto + uova sode"
+   },
+   "ro": {
+    "s": "orez prăjit, ceapă verde + ouă fierte"
+   },
+   "pt-BR": {
+    "s": "arroz frito, cebolinha + ovos cozidos"
+   },
+   "tr": {
+    "s": "kızarmış pilav, taze soğan + haşlanmış yumurta"
+   }
+  },
+  {
+   "image": "images/source/7717365527391259917/3.jpg",
+   "zones": [
+    {
+     "id": "flou1",
+     "type": "flou",
+     "box": [
+      178,
+      1243,
+      102,
+      110
+     ]
+    },
+    {
+     "id": "flou2",
+     "type": "flou",
+     "box": [
+      178,
+      1518,
+      102,
+      54
+     ]
+    },
+    {
+     "id": "flou3",
+     "type": "flou",
+     "box": [
+      348,
+      1418,
+      102,
+      114
+     ]
+    },
+    {
+     "id": "flou4",
+     "type": "flou",
+     "box": [
+      604,
+      1358,
+      138,
+      175
+     ]
+    },
+    {
+     "id": "flou5",
+     "type": "flou",
+     "box": [
+      783,
+      1308,
+      100,
+      145
+     ]
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      345,
+      1055,
+      386,
+      122
+     ],
+     "ecrire": [
+      228,
+      1066,
+      620,
+      130
+     ],
+     "taille": 52,
+     "pas": 1.21,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "spaghetti, beef,\nmarinara + basil"
+   },
+   "hu": {
+    "s": "spagetti, marhahús, marinara + bazsalikom"
+   },
+   "sr": {
+    "s": "špagete, junetina, marinara sos + bosiljak"
+   },
+   "it": {
+    "s": "spaghetti, manzo, salsa marinara + basilico"
+   },
+   "ro": {
+    "s": "spaghete, vită, sos marinara + busuioc"
+   },
+   "pt-BR": {
+    "s": "espaguete, carne, molho marinara + manjericão"
+   },
+   "tr": {
+    "s": "spagetti, dana kıyma, marinara sos + fesleğen"
+   }
+  },
+  {
+   "image": "images/source/7717365527391259917/4.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      268,
+      1154,
+      542,
+      132
+     ],
+     "ecrire": [
+      229,
+      1165,
+      620,
+      130
+     ],
+     "taille": 52,
+     "pas": 1.21,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "greek yogurt,\nstrawberries + granola"
+   },
+   "hu": {
+    "s": "görög joghurt, eper + granola"
+   },
+   "sr": {
+    "s": "grčki jogurt, jagode + granola"
+   },
+   "it": {
+    "s": "yogurt greco, fragole + granola"
+   },
+   "ro": {
+    "s": "iaurt grecesc, căpșuni + granola"
+   },
+   "pt-BR": {
+    "s": "iogurte grego, morangos + granola"
+   },
+   "tr": {
+    "s": "süzme yoğurt, çilek + granola"
+   }
+  },
+  {
+   "image": "images/source/7717365527391259917/5.jpg",
+   "zones": [
+    {
+     "id": "flou1",
+     "type": "flou",
+     "box": [
+      78,
+      1338,
+      124,
+      145
+     ]
+    },
+    {
+     "id": "flou2",
+     "type": "flou",
+     "box": [
+      58,
+      1528,
+      300,
+      50
+     ]
+    },
+    {
+     "id": "flou3",
+     "type": "flou",
+     "box": [
+      432,
+      1340,
+      100,
+      80
+     ]
+    },
+    {
+     "id": "flou4",
+     "type": "flou",
+     "box": [
+      430,
+      1301,
+      175,
+      22
+     ]
+    },
+    {
+     "id": "flou5",
+     "type": "flou",
+     "box": [
+      440,
+      1531,
+      170,
+      24
+     ]
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      259,
+      1153,
+      559,
+      69
+     ],
+     "ecrire": [
+      228,
+      1164,
+      620,
+      130
+     ],
+     "taille": 52,
+     "pas": 1.21,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "chicken, rice + broccoli"
+   },
+   "hu": {
+    "s": "csirke, rizs + brokkoli"
+   },
+   "sr": {
+    "s": "piletina, pirinač + brokoli"
+   },
+   "it": {
+    "s": "pollo, riso + broccoli"
+   },
+   "ro": {
+    "s": "pui, orez + broccoli"
+   },
+   "pt-BR": {
+    "s": "frango, arroz + brócolis"
+   },
+   "tr": {
+    "s": "tavuk, pirinç + brokoli"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

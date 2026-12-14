@@ -1,0 +1,204 @@
+{
+  "id": "ak-017",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+    "vues": 184400,
+    "publie_le": "2026-10-29",
+    "accroche": "just dream"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+  "titre": {
+    "en": "just dream",
+    "sr": "samo sanjaj",
+    "hu": "csak álmodj",
+    "it": "sogna e basta",
+    "pt-BR": "só sonhe",
+    "ro": "doar visează",
+    "el": "απλώς ονειρέψου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "sr": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "hu": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "it": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "pt-BR": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "ro": "#niche #targetaudience #nyc #lamborghini #moodboard",
+    "el": "#niche #targetaudience #nyc #lamborghini #moodboard"
+  },
+  "musique": {
+    "titre": "Feeling",
+    "url": "https://www.tiktok.com/music/feeling-7069368464779184129"
+  },
+  "images": {
+    "images/source/7702186849724337421/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 1
+    },
+    "images/source/7702186849724337421/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 2
+    },
+    "images/source/7702186849724337421/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 3
+    },
+    "images/source/7702186849724337421/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 4
+    },
+    "images/source/7702186849724337421/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 5
+    },
+    "images/source/7702186849724337421/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 6
+    },
+    "images/source/7702186849724337421/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 7
+    },
+    "images/source/7702186849724337421/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7702186849724337421",
+      "slide": 8
+    },
+    "images/tableaux/brown-amalfi.jpg": {
+      "source": "View at Amalfi, Bay of Salerno, George Loring Brown (1857), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10235"
+    }
+  },
+  "notes": "Remake de son post à 184 k vues (29/10), ses 8 slides au pixel près. Sa carte en dégradé (slide 1, lettres blanches à la main) : son texte retiré sans IA (npm run fond) et réécrit en Mynerve capitales blanches. Son sous-titre de True Detective (slide 5, célébrités permises) retiré et réécrit en Inter gras. Sa slide 3 (un coucher de soleil depuis une terrasse) devient la slide Artura : « View at Amalfi, Bay of Salerno » de George Loring Brown (le Met, domaine public). Federer en 7 (célébrité permise). Le t-shirt du DJ (slide 4) flouté.",
+  "slides": [
+    {
+      "image": "images/source/7702186849724337421/1.jpg",
+      "effacer": {
+        "zone": [
+          330,
+          770,
+          420,
+          375
+        ],
+        "seuil": 205,
+        "dilate": 4
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#ffffff",
+        "alignement": "centre",
+        "taille": 72,
+        "largeur": 720,
+        "interligne": 1.3,
+        "capitales": true,
+        "textes": {
+          "en": "My only\ncompetition\nis my\npotential",
+          "sr": "MOJA JEDINA\nKONKURENCIJA\nJE MOJ\nPOTENCIJAL",
+          "hu": "AZ EGYETLEN\nVETÉLYTÁRSAM\nA SAJÁT\nPOTENCIÁLOM",
+          "it": "IL MIO UNICO\nRIVALE\nÈ IL MIO\nPOTENZIALE",
+          "pt-BR": "MEU ÚNICO\nCONCORRENTE\nÉ O MEU\nPOTENCIAL",
+          "ro": "SINGURUL MEU\nRIVAL ESTE\nPROPRIUL MEU\nPOTENȚIAL",
+          "el": "Ο ΜΟΝΟΣ ΜΟΥ\nΑΝΤΙΠΑΛΟΣ\nΕΙΝΑΙ ΤΟ\nΔΥΝΑΜΙΚΟ ΜΟΥ"
+        }
+      },
+      "fond": "images/fond/7702186849724337421/1.jpg"
+    },
+    {
+      "image": "images/source/7702186849724337421/2.jpg"
+    },
+    {
+      "image": "images/source/7702186849724337421/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/brown-amalfi.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.72
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Dreaming of Amalfi, one painting at a time on Artura.",
+          "sr": "Sanjam Amalfi, sliku po sliku na Arturi.",
+          "hu": "Amalfiról álmodom, festményről festményre az Arturán.",
+          "it": "Sogno Amalfi, un quadro alla volta su Artura.",
+          "pt-BR": "Sonhando com Amalfi, uma pintura de cada vez no Artura.",
+          "ro": "Visez la Amalfi, tablou cu tablou pe Artura.",
+          "el": "Ονειρεύομαι την Αμάλφι, πίνακα πίνακα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7702186849724337421/4.jpg",
+      "flous": [
+        [
+          385,
+          1140,
+          140,
+          165
+        ],
+        [
+          385,
+          1140,
+          140,
+          165
+        ],
+        [
+          385,
+          1140,
+          140,
+          165
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7702186849724337421/5.jpg",
+      "effacer": {
+        "zone": [
+          330,
+          1278,
+          430,
+          40
+        ],
+        "seuil": 200,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "sous-titre",
+        "police": "InterGras",
+        "taille": 30,
+        "y": 1309,
+        "textes": {
+          "en": "I don’t sleep. I just dream.",
+          "sr": "Ne spavam. Samo sanjam.",
+          "hu": "Nem alszom. Csak álmodom.",
+          "it": "Non dormo. Sogno e basta.",
+          "pt-BR": "Eu não durmo. Só sonho.",
+          "ro": "Nu dorm. Doar visez.",
+          "el": "Δεν κοιμάμαι. Απλώς ονειρεύομαι."
+        }
+      },
+      "fond": "images/fond/7702186849724337421/5.jpg"
+    },
+    {
+      "image": "images/source/7702186849724337421/6.jpg"
+    },
+    {
+      "image": "images/source/7702186849724337421/7.jpg"
+    },
+    {
+      "image": "images/source/7702186849724337421/8.jpg"
+    }
+  ]
+}

@@ -84,7 +84,9 @@ export type Bloc = {
   ombre?: boolean;
   /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
    *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter Display. */
-  police?: "livre" | "papier";
+  police?: "livre" | "papier" | "cormorant";
+  /** Son contour sombre autour des lettres (« words for the feelings », 13/12) : largeur et flou en multiples de la taille. */
+  contour?: { couleur: string; largeur: number; flou: number };
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
   motSeul?: boolean;
   /** Gabarit « livre » : ses titres en Instrument Serif (« ## »), son texte en Crimson Text (Sherlock, 12/12). */
@@ -97,6 +99,8 @@ export type Slide = {
   /** Une autre de SES pages du même papier, où prendre le grain quand la sienne est presque toute écrite (10/12). */
   papier?: string;
   bloc: Bloc;
+  /** Son second bloc (sa définition sous son mot, 13/12) : le texte de la langue après « === ». */
+  bloc2?: Bloc;
   /** Sa slide sans son texte, écrite par `npm run fond` (sa couverture sur photo). */
   fond?: string;
   /** La slide d'appli : Sophia dans la langue (`en`…), Artura dans `artura`. */
@@ -445,7 +449,9 @@ let grec = false;
 let livre = false;
 let titreSerif = false;
 let papier = false;
+let cormorant = false;
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
   if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
   if (titre) {
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
@@ -541,16 +547,26 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const t = texte(s, langue, app);
   if (!t?.trim()) throw new Error(`${ou} : texte manquant`);
   grec = langue === "el";
-  livre = s.bloc.police === "livre";
-  titreSerif = s.bloc.titrePolice === "serif";
-  papier = s.bloc.police === "papier";
   const { data, l: W, h: H } = await fondPropre(s);
   const c = createCanvas(W, H);
   const ctx = c.getContext("2d");
   const im = ctx.createImageData(W, H);
   im.data.set(data);
   ctx.putImageData(im, 0, 0);
-  const b = s.bloc;
+  // Un ou deux blocs (`bloc2` : son mot en haut, sa définition plus bas ; le texte après « === »).
+  const parts = s.bloc2 ? t.split(/\n\s*===\s*\n/) : [t];
+  if (s.bloc2 && parts.length !== 2) throw new Error(`${ou} : deux blocs (« === » entre les deux)`);
+  dessinerBloc(ctx, parts[0].trim(), s.bloc, H, ou);
+  if (s.bloc2) dessinerBloc(ctx, parts[1].trim(), s.bloc2, H, ou);
+  // SANS LOGO (Adrien, 10/12 : « sans montrer les logos ») : seule la phrase vraie nomme l'appli.
+  return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
+}
+
+function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void {
+  livre = b.police === "livre";
+  titreSerif = b.titrePolice === "serif";
+  papier = b.police === "papier";
+  cormorant = b.police === "cormorant";
   const couleur = b.couleur ?? "rgb(236,232,226)";
   const limite = b.limite ?? H - 16;
   // Le bloc à sa taille, réduit jusqu'à 85 % s'il dépasse sa limite.
@@ -597,7 +613,17 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
         ctx.font = fonte(m, li.titre, li.taille);
         if (j > 0 && !li.mots[j - 1].colle) x += ctx.measureText(" ").width;
         ctx.fillStyle = m.italique && b.accent ? b.accent : coul;
-        if (b.ombre) {
+        if (b.contour) {
+          ctx.save();
+          ctx.lineJoin = "round";
+          ctx.strokeStyle = b.contour.couleur;
+          ctx.lineWidth = b.contour.largeur * li.taille;
+          ctx.shadowColor = b.contour.couleur;
+          ctx.shadowBlur = b.contour.flou * li.taille;
+          ctx.strokeText(m.mot, x, y);
+          ctx.restore();
+          ctx.fillText(m.mot, x, y);
+        } else if (b.ombre) {
           ctx.save();
           ctx.shadowColor = "rgba(0,0,0,0.55)";
           ctx.shadowBlur = li.taille * 0.25;
@@ -607,8 +633,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
         x += ctx.measureText(m.mot).width;
       }
     }
-    // SANS LOGO (Adrien, 10/12 : « sans montrer les logos ») : seule la phrase vraie nomme l'appli.
-    return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
+    return;
   }
   throw new Error(`${ou} : le texte ne tient pas`);
 }

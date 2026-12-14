@@ -1,0 +1,543 @@
+{
+ "id": "aw-047",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7690212528332279073",
+  "vues": 35000,
+  "publie_le": "2026-09-27",
+  "accroche": "sleep tips that quietly fix your gut"
+ },
+ "titre": {
+  "en": "sleep tips that quietly help your gut",
+  "fr": "des astuces sommeil qui aident ton ventre en douce",
+  "de": "schlaftipps, die deinem bauch leise helfen",
+  "it": "consigli per il sonno che aiutano la pancia in silenzio",
+  "hu": "alvási tippek, amik csendben segítik a hasad",
+  "ro": "sfaturi de somn care îți ajută burta pe tăcute",
+  "el": "tips ύπνου που βοηθούν αθόρυβα την κοιλιά σου"
+ },
+ "legendes": {
+  "en": "slept on tips 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat",
+  "fr": "les astuces qu'on oublie 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat",
+  "de": "unterschätzte tipps 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat",
+  "it": "consigli sottovalutati 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat",
+  "hu": "alulértékelt tippek 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat",
+  "ro": "sfaturi subestimate 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat",
+  "el": "υποτιμημένα tips 🌪️ #wellness #guthealth #sleep #healthyhabits #debloat"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « sleep tips that quietly fix your gut » (35 k, 27/09, 2e de la liste ce jour, 7 slides). Ses 6 astuces reprises dans l'ordre (pas de caféine après 14 h, une chambre fraîche, pas de repas lourd 2-3 h avant, lumières tamisées 1 h avant, même heure de coucher, le magnésium) au format des notes d'Emma ; le repas léger devient la slide Calyra en 5e (V31) ; son magnésium (complément) devient un snack riche en magnésium, sans allégation. « fix » remplacé par « help » (pas de promesse). Faits vérifiés : Drake et al., Journal of Clinical Sleep Medicine 2013 (caféine) ; Okamoto-Mizuno et Mizuno, Journal of Physiological Anthropology 2012 (température) ; Gooley et al., JCEM 2011 (lumière et mélatonine) ; Bermingham et al., European Journal of Nutrition 2023 (régularité du sommeil et microbiote). Photos : banque de l'OS, sans célébrité, ni visage, ni marque lisible.",
+ "banque": {
+  "images/banque/sl-couv-a.jpg": "1c3464cc-edcc-4271-988e-f99ffea6fce2",
+  "images/banque/sl-couv-b.jpg": "4dbad8cc-97ff-4553-90fe-befb042791cf",
+  "images/banque/sl-the.jpg": "112cad18-a9c1-48f3-a312-41e95d6d9098",
+  "images/banque/sl-chambre.jpg": "03a6eda5-f27c-4168-b0bf-685fa042c661",
+  "images/banque/sl-lumieres.jpg": "0d6e12d8-a533-4f34-b025-522d7dc69450",
+  "images/banque/repas-47.jpg": "7303570c-8c7e-4284-befc-a47270e5f881",
+  "images/banque/sl-coucher.jpg": "5183823a-1ee9-43dc-94a3-7765b6b60d2c",
+  "images/banque/sl-noix.jpg": "8f9d8323-49bf-4723-908b-fbde5ca27cf5"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/sl-couv-a.jpg",
+    "images/banque/sl-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "sleep tips that quietly help your gut",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "des astuces sommeil qui aident ton ventre en douce",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "schlaftipps, die deinem bauch leise helfen",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "consigli per il sonno che aiutano la pancia in silenzio",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "alvási tippek, amik csendben segítik a hasad",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "sfaturi de somn care îți ajută burta pe tăcute",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "tips ύπνου που βοηθούν αθόρυβα την κοιλιά σου",
+    "note": "(που πραγματικά δουλεύουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sl-the.jpg",
+   "en": {
+    "titre": "1. no caffeine _after 2pm_",
+    "intro": "herbal tea _in the afternoon_",
+    "paragraphes": [
+     "caffeine even 6 hours before bed can _cut your sleep short_",
+     "matcha _in the morning only_"
+    ],
+    "chute": "early cup, _easy night_"
+   },
+   "fr": {
+    "titre": "1. pas de caféine _après 14 h_",
+    "intro": "une tisane _l'après-midi_",
+    "paragraphes": [
+     "la caféine même 6 h avant le coucher peut _raccourcir ton sommeil_",
+     "le matcha, _le matin seulement_"
+    ],
+    "chute": "tasse tôt, _nuit facile_"
+   },
+   "de": {
+    "titre": "1. kein koffein _nach 14 uhr_",
+    "intro": "kräutertee _am nachmittag_",
+    "paragraphes": [
+     "koffein sogar 6 stunden vor dem schlafen kann _deinen schlaf verkürzen_",
+     "matcha _nur morgens_"
+    ],
+    "chute": "früher becher, _leichte nacht_"
+   },
+   "it": {
+    "titre": "1. niente caffeina _dopo le 14_",
+    "intro": "tisana _nel pomeriggio_",
+    "paragraphes": [
+     "la caffeina anche 6 ore prima di dormire può _accorciarti il sonno_",
+     "matcha _solo la mattina_"
+    ],
+    "chute": "tazza presto, _notte facile_"
+   },
+   "hu": {
+    "titre": "1. semmi koffein _délután 2 után_",
+    "intro": "gyógytea _délután_",
+    "paragraphes": [
+     "a koffein még lefekvés előtt 6 órával is _megrövidítheti az alvásod_",
+     "matcha _csak reggel_"
+    ],
+    "chute": "korai csésze, _könnyű éjszaka_"
+   },
+   "ro": {
+    "titre": "1. fără cofeină _după ora 14_",
+    "intro": "ceai de plante _după-amiaza_",
+    "paragraphes": [
+     "cofeina chiar și cu 6 ore înainte de culcare îți poate _scurta somnul_",
+     "matcha _doar dimineața_"
+    ],
+    "chute": "cană devreme, _noapte ușoară_"
+   },
+   "el": {
+    "titre": "1. χωρίς καφεΐνη _μετά τις 2_",
+    "intro": "τσάι βοτάνων _το απόγευμα_",
+    "paragraphes": [
+     "η καφεΐνη ακόμα και 6 ώρες πριν τον ύπνο μπορεί _να σου κόψει ύπνο_",
+     "matcha _μόνο το πρωί_"
+    ],
+    "chute": "νωρίς η κούπα, _εύκολη νύχτα_"
+   },
+   "cadrage": {
+    "x": 1
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sl-chambre.jpg",
+   "en": {
+    "titre": "2. a _cool room_, not a warm one",
+    "intro": "window cracked, _light duvet_",
+    "paragraphes": [
+     "a cooler room helps your body _settle into sleep_",
+     "socks _if your feet are cold_"
+    ],
+    "chute": "cool room, _deep sleep_"
+   },
+   "fr": {
+    "titre": "2. une chambre _fraîche_",
+    "intro": "fenêtre entrouverte, _couette légère_",
+    "paragraphes": [
+     "une pièce plus fraîche aide ton corps _à trouver le sommeil_",
+     "des chaussettes _si tu as froid aux pieds_"
+    ],
+    "chute": "chambre fraîche, _sommeil profond_"
+   },
+   "de": {
+    "titre": "2. ein _kühles_ zimmer",
+    "intro": "fenster gekippt, _leichte decke_",
+    "paragraphes": [
+     "ein kühlerer raum hilft deinem körper, _in den schlaf zu finden_",
+     "socken, _wenn die füße kalt sind_"
+    ],
+    "chute": "kühles zimmer, _tiefer schlaf_"
+   },
+   "it": {
+    "titre": "2. una stanza _fresca_",
+    "intro": "finestra socchiusa, _piumone leggero_",
+    "paragraphes": [
+     "una stanza più fresca aiuta il corpo _ad addormentarsi_",
+     "calzini _se hai i piedi freddi_"
+    ],
+    "chute": "stanza fresca, _sonno profondo_"
+   },
+   "hu": {
+    "titre": "2. _hűvös_ szoba",
+    "intro": "résnyire nyitott ablak, _könnyű paplan_",
+    "paragraphes": [
+     "a hűvösebb szoba segít a testednek _álomba merülni_",
+     "zokni, _ha fázik a lábad_"
+    ],
+    "chute": "hűvös szoba, _mély alvás_"
+   },
+   "ro": {
+    "titre": "2. o cameră _răcoroasă_",
+    "intro": "geamul întredeschis, _plapumă subțire_",
+    "paragraphes": [
+     "o cameră mai răcoroasă îți ajută corpul _să adoarmă_",
+     "șosete, _dacă îți e frig la picioare_"
+    ],
+    "chute": "cameră răcoroasă, _somn adânc_"
+   },
+   "el": {
+    "titre": "2. ένα _δροσερό_ δωμάτιο",
+    "intro": "παράθυρο μισάνοιχτο, _ελαφρύ πάπλωμα_",
+    "paragraphes": [
+     "ένα πιο δροσερό δωμάτιο βοηθά το σώμα σου _να βυθιστεί στον ύπνο_",
+     "κάλτσες _αν κρυώνουν τα πόδια σου_"
+    ],
+    "chute": "δροσερό δωμάτιο, _βαθύς ύπνος_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sl-lumieres.jpg",
+   "en": {
+    "titre": "3. dim lights _an hour before bed_",
+    "intro": "candles and lamps, _no ceiling light_",
+    "paragraphes": [
+     "bright light in the evening can _hold back melatonin_",
+     "screens down _too_"
+    ],
+    "chute": "soft light, _sleepy brain_"
+   },
+   "fr": {
+    "titre": "3. lumières tamisées _1 h avant_",
+    "intro": "bougies et lampes, _pas de plafonnier_",
+    "paragraphes": [
+     "une lumière vive le soir peut _freiner la mélatonine_",
+     "les écrans aussi, _on baisse_"
+    ],
+    "chute": "lumière douce, _cerveau qui s'endort_"
+   },
+   "de": {
+    "titre": "3. gedimmtes licht _1 stunde vorher_",
+    "intro": "kerzen und lampen, _keine deckenlampe_",
+    "paragraphes": [
+     "helles licht am abend kann _das melatonin bremsen_",
+     "bildschirme _auch runter_"
+    ],
+    "chute": "sanftes licht, _müdes gehirn_"
+   },
+   "it": {
+    "titre": "3. luci soffuse _un'ora prima_",
+    "intro": "candele e lampade, _niente lampadario_",
+    "paragraphes": [
+     "una luce forte la sera può _frenare la melatonina_",
+     "giù _anche gli schermi_"
+    ],
+    "chute": "luce morbida, _cervello assonnato_"
+   },
+   "hu": {
+    "titre": "3. tompa fények _egy órával előtte_",
+    "intro": "gyertya és lámpa, _semmi mennyezeti fény_",
+    "paragraphes": [
+     "az esti erős fény _visszafoghatja a melatonint_",
+     "a képernyőt _is lejjebb_"
+    ],
+    "chute": "lágy fény, _álmos agy_"
+   },
+   "ro": {
+    "titre": "3. lumini slabe _cu o oră înainte_",
+    "intro": "lumânări și veioze, _fără lustră_",
+    "paragraphes": [
+     "lumina puternică seara poate _frâna melatonina_",
+     "și ecranele, _mai jos_"
+    ],
+    "chute": "lumină blândă, _creier somnoros_"
+   },
+   "el": {
+    "titre": "3. χαμηλά φώτα _μία ώρα πριν_",
+    "intro": "κεριά και λάμπες, _όχι φως οροφής_",
+    "paragraphes": [
+     "το έντονο φως το βράδυ μπορεί _να φρενάρει τη μελατονίνη_",
+     "και οι οθόνες _χαμηλά_"
+    ],
+    "chute": "απαλό φως, _νυσταγμένος εγκέφαλος_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-47.jpg",
+   "en": {
+    "titre": "4. a _light dinner_, early",
+    "intro": "no heavy plates _late at night_",
+    "paragraphes": [
+     "going to bed stuffed keeps my stomach busy _when i want to sleep_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. un dîner _léger_, tôt",
+    "intro": "pas d'assiette lourde _tard le soir_",
+    "paragraphes": [
+     "me coucher le ventre plein occupe mon estomac _quand je veux dormir_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. ein _leichtes_ abendessen, früh",
+    "intro": "keine schweren teller _spät am abend_",
+    "paragraphes": [
+     "pappsatt ins bett hält meinen magen beschäftigt, _wenn ich schlafen will_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. una cena _leggera_, presto",
+    "intro": "niente piatti pesanti _a tarda sera_",
+    "paragraphes": [
+     "andare a letto pienissima tiene occupato lo stomaco _quando voglio dormire_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. _könnyű_ vacsora, korán",
+    "intro": "semmi nehéz tányér _késő este_",
+    "paragraphes": [
+     "ha teli hassal fekszem le, a gyomrom dolgozik, _amikor aludni szeretnék_",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. o cină _ușoară_, devreme",
+    "intro": "fără farfurii grele _seara târziu_",
+    "paragraphes": [
+     "când mă culc ghiftuită, stomacul lucrează _tocmai când vreau să dorm_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. ένα _ελαφρύ_ δείπνο, νωρίς",
+    "intro": "όχι βαριά πιάτα _αργά το βράδυ_",
+    "paragraphes": [
+     "όταν πέφτω για ύπνο παραφαγωμένη, το στομάχι δουλεύει _όταν θέλω να κοιμηθώ_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   },
+   "cadrage": {
+    "y": 0.25
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sl-coucher.jpg",
+   "en": {
+    "titre": "5. the same bedtime, _weekends too_",
+    "intro": "your gut _likes a routine_",
+    "paragraphes": [
+     "in one study, a more regular sleep schedule was linked to _a healthier gut microbiome_",
+     "an alarm _to go to bed_"
+    ],
+    "chute": "same time, _happy gut_"
+   },
+   "fr": {
+    "titre": "5. même heure, _week-end aussi_",
+    "intro": "ton ventre _aime la routine_",
+    "paragraphes": [
+     "dans une étude, un sommeil plus régulier était lié à _un microbiote plus sain_",
+     "une alarme _pour aller au lit_"
+    ],
+    "chute": "même heure, _ventre content_"
+   },
+   "de": {
+    "titre": "5. gleiche bettzeit, _auch samstags_",
+    "intro": "dein bauch _mag routine_",
+    "paragraphes": [
+     "in einer studie hing ein regelmäßigerer schlaf mit _einem gesünderen darmmikrobiom_ zusammen",
+     "ein wecker _fürs zubettgehen_"
+    ],
+    "chute": "gleiche zeit, _froher bauch_"
+   },
+   "it": {
+    "titre": "5. stessa ora a letto, _anche nel weekend_",
+    "intro": "la tua pancia _ama la routine_",
+    "paragraphes": [
+     "in uno studio, un sonno più regolare era legato a _un microbiota più sano_",
+     "una sveglia _per andare a letto_"
+    ],
+    "chute": "stessa ora, _pancia felice_"
+   },
+   "hu": {
+    "titre": "5. ugyanakkor lefekvés, _hétvégén is_",
+    "intro": "a hasad _szereti a rutint_",
+    "paragraphes": [
+     "egy vizsgálatban a rendszeresebb alvás _egészségesebb bélflórával_ járt",
+     "egy ébresztő _a lefekvéshez_"
+    ],
+    "chute": "ugyanakkor, _boldog has_"
+   },
+   "ro": {
+    "titre": "5. aceeași oră de culcare, _și în weekend_",
+    "intro": "burta ta _iubește rutina_",
+    "paragraphes": [
+     "într-un studiu, un somn mai regulat a fost legat de _un microbiom intestinal mai sănătos_",
+     "o alarmă _ca să mergi la culcare_"
+    ],
+    "chute": "aceeași oră, _burtă fericită_"
+   },
+   "el": {
+    "titre": "5. ίδια ώρα ύπνου, _και σαββατοκύριακα_",
+    "intro": "η κοιλιά σου _αγαπά τη ρουτίνα_",
+    "paragraphes": [
+     "σε μια μελέτη, πιο σταθερός ύπνος συνδέθηκε με _πιο υγιές μικροβίωμα εντέρου_",
+     "ένα ξυπνητήρι _για να πας για ύπνο_"
+    ],
+    "chute": "ίδια ώρα, _χαρούμενη κοιλιά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sl-noix.jpg",
+   "en": {
+    "titre": "6. a _magnesium-rich_ snack",
+    "intro": "almonds, cashews, _pumpkin seeds_",
+    "paragraphes": [
+     "a small handful beats going to bed _starving or stuffed_",
+     "a handful, _that's it_"
+    ],
+    "chute": "small snack, _sweet dreams_"
+   },
+   "fr": {
+    "titre": "6. un snack _riche en magnésium_",
+    "intro": "amandes, noix de cajou, _graines de courge_",
+    "paragraphes": [
+     "une petite poignée, c'est mieux que d'aller au lit _affamée ou trop pleine_",
+     "une poignée, _c'est tout_"
+    ],
+    "chute": "petit snack, _doux rêves_"
+   },
+   "de": {
+    "titre": "6. ein _magnesiumreicher_ snack",
+    "intro": "mandeln, cashews, _kürbiskerne_",
+    "paragraphes": [
+     "eine kleine handvoll ist besser, als _hungrig oder pappsatt_ ins bett zu gehen",
+     "eine handvoll, _mehr nicht_"
+    ],
+    "chute": "kleiner snack, _süße träume_"
+   },
+   "it": {
+    "titre": "6. uno snack _ricco di magnesio_",
+    "intro": "mandorle, anacardi, _semi di zucca_",
+    "paragraphes": [
+     "una piccola manciata è meglio che andare a letto _affamata o troppo piena_",
+     "una manciata, _basta così_"
+    ],
+    "chute": "piccolo snack, _sogni d'oro_"
+   },
+   "hu": {
+    "titre": "6. egy _magnéziumban gazdag_ nasi",
+    "intro": "mandula, kesudió, _tökmag_",
+    "paragraphes": [
+     "egy kis marék jobb, mint _éhesen vagy teli hassal_ lefeküdni",
+     "egy marék, _ennyi_"
+    ],
+    "chute": "kis nasi, _szép álmok_"
+   },
+   "ro": {
+    "titre": "6. o gustare _bogată în magneziu_",
+    "intro": "migdale, caju, _semințe de dovleac_",
+    "paragraphes": [
+     "o mână mică e mai bine decât să te culci _flămândă sau ghiftuită_",
+     "o mână, _atât_"
+    ],
+    "chute": "gustare mică, _vise dulci_"
+   },
+   "el": {
+    "titre": "6. ένα σνακ _πλούσιο σε μαγνήσιο_",
+    "intro": "αμύγδαλα, κάσιους, _κολοκυθόσποροι_",
+    "paragraphes": [
+     "μια μικρή χούφτα είναι καλύτερη από το να πας για ύπνο _πεινασμένη ή παραφαγωμένη_",
+     "μια χούφτα, _τόσο_"
+    ],
+    "chute": "μικρό σνακ, _γλυκά όνειρα_"
+   }
+  }
+ ]
+}

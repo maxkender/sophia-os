@@ -148,6 +148,11 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - écartés : @testo.cat 45,4 k et 15,1 k (routines testostérone), et le 186 k de @thebiomechanic (#supplements).
 
   `livrer` refuse aussi l'allemand « Dose » (boîte de conserve) : écris « Büchse ». La banque n'a aucune photo de foie sans texte. Les photos `nu-*` et `br-*` ne reviennent pas avant le 27/12.
+- **Le 14/12** :
+  - livrés : bm-036 Strength (collage « squelettes », 36,6 k) et bm-037 Smart Habits (« 5 Things to Do to Become Smarter », 13 k) ;
+  - pièges de la banque : certaines photos sont floutées en partie (guitare, balcon) ou dessinées (manga), et les photos de salle de sport portent souvent des marques (RDX, Technogym, chaussures à bandes). Ouvre chaque photo gardée avant de rendre.
+
+  Les photos `st-*` et `sm-*` ne reviennent pas avant le 28/12. `22087d09` et `348fc5cc` (07/12) ne reviennent pas avant le 21/12.
 - **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail

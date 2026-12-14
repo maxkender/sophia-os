@@ -1,0 +1,404 @@
+{
+ "id": "df-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+  "vues": 41700,
+  "publie_le": "2026-04-03",
+  "accroche": "Why Your Stomach Expands"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+ "titre": {
+  "en": "Why Your Stomach Expands",
+  "sr": "Zašto ti se stomak širi",
+  "hu": "Miért nő meg a hasad",
+  "it": "Perché la pancia si gonfia",
+  "pt-BR": "Por que sua barriga aumenta",
+  "ro": "De ce ți se mărește burta",
+  "el": "Γιατί η κοιλιά σου φουσκώνει"
+ },
+ "legendes": {
+  "en": "Your stomach can expand for different reasons and it’s not always fat gain.\n\n#bloating #guthealth",
+  "sr": "Stomak može da se širi iz različitih razloga i to nije uvek salo.\n\n#nadutost #zdravljecreva",
+  "hu": "A hasad sokféle okból megnőhet, és ez nem mindig hízás.\n\n#puffadás #bélegészség",
+  "it": "La pancia può gonfiarsi per tanti motivi e non è sempre grasso.\n\n#gonfiore #saluteintestinale",
+  "pt-BR": "A barriga pode aumentar por vários motivos e nem sempre é gordura.\n\n#inchaço #saudeintestinal",
+  "ro": "Burta se poate mări din mai multe motive și nu e mereu grăsime.\n\n#balonare #sanatateintestinala",
+  "el": "Η κοιλιά μπορεί να φουσκώσει για πολλούς λόγους και δεν είναι πάντα λίπος.\n\n#φούσκωμα #υγείαεντέρου"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7624446188477222165/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+   "slide": 1
+  },
+  "images/source/7624446188477222165/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+   "slide": 2
+  },
+  "images/source/7624446188477222165/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+   "slide": 3
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7624446188477222165/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+   "slide": 4
+  },
+  "images/source/7624446188477222165/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7624446188477222165",
+   "slide": 5
+  }
+ },
+ "notes": "Son « Why Your Stomach Expands » (41,7 k vues, 03/04). Ses 5 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices et à sa mise serrée. Une cause ajoutée au milieu (03, la slide Calyra) : « More carbs than you think », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 03 et 04 renumérotés 04 et 05. Aucune promesse ni conseil médical. 7 langues traduites à la main (13/12).",
+ "slides": [
+  {
+   "image": "images/source/7624446188477222165/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      190,
+      150,
+      700,
+      410
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 166,
+    "bas": 552,
+    "titre": {
+     "en": "Why Your Stomach Expands",
+     "sr": "Zašto ti se stomak širi",
+     "hu": "Miért nő meg a hasad",
+     "it": "Perché la pancia si gonfia",
+     "pt-BR": "Por que sua barriga aumenta",
+     "ro": "De ce ți se mărește burta",
+     "el": "Γιατί η κοιλιά σου φουσκώνει"
+    },
+    "mise": {
+     "taille": 127,
+     "largeur": 800,
+     "pas": 0.97
+    }
+   },
+   "fond": "images/fond/7624446188477222165/1.jpg"
+  },
+  {
+   "image": "images/source/7624446188477222165/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      396
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 498,
+    "numero": "01",
+    "titre": {
+     "en": "Gas buildup",
+     "sr": "Nakupljanje gasova",
+     "hu": "Gázok felgyűlése",
+     "it": "Accumulo di gas",
+     "pt-BR": "Acúmulo de gases",
+     "ro": "Acumulare de gaze",
+     "el": "Συσσώρευση αερίων"
+    },
+    "phrase": {
+     "en": "Swallowed air or digestion creates pressure inside your gut.",
+     "sr": "Progutan vazduh ili varenje stvara pritisak u crevima.",
+     "hu": "A lenyelt levegő vagy az emésztés nyomást kelt a beleidben.",
+     "it": "L’aria ingoiata o la digestione creano pressione nell’intestino.",
+     "pt-BR": "Ar engolido ou a digestão criam pressão dentro do intestino.",
+     "ro": "Aerul înghițit sau digestia creează presiune în intestin.",
+     "el": "Ο αέρας που καταπίνεις ή η πέψη δημιουργούν πίεση στο έντερο."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 83,
+     "pas_titre": 1.05,
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "ecart_phrase": 65,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7624446188477222165/2.jpg"
+  },
+  {
+   "image": "images/source/7624446188477222165/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      363
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 464,
+    "numero": "02",
+    "titre": {
+     "en": "Overeating",
+     "sr": "Prejedanje",
+     "hu": "Túlevés",
+     "it": "Mangiare troppo",
+     "pt-BR": "Comer demais",
+     "ro": "Mâncatul în exces",
+     "el": "Υπερφαγία"
+    },
+    "phrase": {
+     "en": "Large meals stretch your stomach temporarily.",
+     "sr": "Veliki obroci privremeno rastežu stomak.",
+     "hu": "A nagy adagok átmenetileg kitágítják a gyomrot.",
+     "it": "I pasti abbondanti dilatano lo stomaco per un po’.",
+     "pt-BR": "Refeições grandes esticam o estômago temporariamente.",
+     "ro": "Mesele mari îți întind temporar stomacul.",
+     "el": "Τα μεγάλα γεύματα τεντώνουν προσωρινά το στομάχι."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 83,
+     "pas_titre": 1.05,
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "ecart_phrase": 65,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7624446188477222165/3.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 680,
+    "numero": "03",
+    "titre": {
+     "en": "More carbs than you think",
+     "sr": "Više ugljenih hidrata nego što misliš",
+     "hu": "Több szénhidrát, mint gondolnád",
+     "it": "Più carboidrati di quanto pensi",
+     "pt-BR": "Mais carboidrato do que você imagina",
+     "ro": "Mai mulți carbohidrați decât crezi",
+     "el": "Περισσότεροι υδατάνθρακες απ’ όσο νομίζεις"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 83,
+     "pas_titre": 1.05,
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "ecart_phrase": 65,
+     "largeur_titre": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 750,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7624446188477222165/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      391
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 492,
+    "numero": "04",
+    "titre": {
+     "en": "Stress",
+     "sr": "Stres",
+     "hu": "Stressz",
+     "it": "Stress",
+     "pt-BR": "Estresse",
+     "ro": "Stres",
+     "el": "Άγχος"
+    },
+    "phrase": {
+     "en": "Salt, hormones, or stress can make your belly feel swollen.",
+     "sr": "So, hormoni ili stres mogu da učine da ti stomak deluje naduto.",
+     "hu": "A só, a hormonok vagy a stressz miatt is duzzadtnak érezheted a hasad.",
+     "it": "Sale, ormoni o stress possono farti sentire la pancia gonfia.",
+     "pt-BR": "Sal, hormônios ou estresse podem deixar a barriga inchada.",
+     "ro": "Sarea, hormonii sau stresul îți pot da senzația de burtă umflată.",
+     "el": "Το αλάτι, οι ορμόνες ή το άγχος μπορεί να κάνουν την κοιλιά να φαίνεται πρησμένη."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 83,
+     "pas_titre": 1.05,
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "ecart_phrase": 65,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7624446188477222165/4.jpg"
+  },
+  {
+   "image": "images/source/7624446188477222165/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      401
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 502,
+    "numero": "05",
+    "titre": {
+     "en": "Slow digestion",
+     "sr": "Sporo varenje",
+     "hu": "Lassú emésztés",
+     "it": "Digestione lenta",
+     "pt-BR": "Digestão lenta",
+     "ro": "Digestie lentă",
+     "el": "Αργή πέψη"
+    },
+    "phrase": {
+     "en": "Food sits longer in your gut, causing fullness and bloating.",
+     "sr": "Hrana se duže zadržava u crevima i izaziva sitost i nadutost.",
+     "hu": "Az étel tovább marad a beleidben, teltségérzetet és puffadást okozva.",
+     "it": "Il cibo resta più a lungo nell’intestino e dà pesantezza e gonfiore.",
+     "pt-BR": "A comida fica mais tempo no intestino, causando estufamento e inchaço.",
+     "ro": "Mâncarea stă mai mult în intestin și dă senzație de plin și balonare.",
+     "el": "Το φαγητό μένει περισσότερο στο έντερο και φέρνει βάρος και φούσκωμα."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 83,
+     "pas_titre": 1.05,
+     "taille_phrase": 48,
+     "largeur_phrase": 780,
+     "pas_phrase": 72,
+     "ecart_phrase": 65,
+     "largeur_titre": 880
+    }
+   },
+   "fond": "images/fond/7624446188477222165/5.jpg"
+  }
+ ]
+}

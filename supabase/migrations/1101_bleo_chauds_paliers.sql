@@ -64,6 +64,9 @@
 --                  qui vaille la marge.
 -- Le bilan par palier (14 jours, posts mûrs de la règle simple) retrouve les taux du plan : A 37,5 %
 -- (48 posts), B 14,4 % (90), C 4,1 % (73), exclues 0 % (40) en texte + banque.
+--
+-- ✅ Allumée le 14/12 vers 15 h (heure de Paris), sur go d'Adrien : `reservation.regle = "paliers"`.
+-- Premier tirage concerné : 15/12 à 14 h (plan du 16/12). Le plan du 15/12 garde la règle simple.
 
 -- 1. Réglage : les clés qui manquent, sans écraser celles qui existent.
 update public.reglages

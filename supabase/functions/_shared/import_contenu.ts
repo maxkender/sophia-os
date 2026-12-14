@@ -38,6 +38,7 @@ import {
   mediaPropreMemeLabel,
   photoMemeCompte,
 } from "./media_labels.ts";
+import { couleursDesImages, slidesPourCouleurs } from "./couleurs.ts";
 import {
   MAX_TENTATIVES_NETTOYAGE,
   prochainesSlidesANettoyer,
@@ -2017,6 +2018,19 @@ async function executerPasImport(
           ok: false,
           lignes: [`slide #${slide.position} · ${slide.sticker_pub ? `slide promo (${slide.forme_pub ?? "sticker pub"})` : "appli vue par la vision"}`],
         };
+        // 14/12 (1101) : la slide de la banque prend la place de la slide pub : son image ne sert qu'aux decks sans
+        // banque. Une autre photo d'abord (pas d'effacement payé pour elle) ; aucune : on efface, comme avant.
+        if (!imagesOrigine && slideDeLaBanque(contenu, slide.position)) {
+          const remplacant = await tenterRemplacementLabel(supabase, contenu, slides, rapport);
+          if (remplacant) {
+            rapport.motif = `slide pub (la banque la remplace) : image ${(rapport.motif ?? "remplacé").replace("remplacé", "remplacée")}`;
+            slide.media_id = remplacant;
+            await patchSlideMediaId(supabase, contenu.id, slide.position, remplacant);
+            rapports.push(rapport);
+            progres = true;
+            continue;
+          }
+        }
         if (imageAEffacer(slide) && tentativesSlide(slide) < ESSAIS_EFFACEMENT) {
           if (reperageCePassage || effacementCePassage) {
             // Le repérage, ou un autre effacement, a déjà pris ce passage : celui-ci attend le suivant (jamais le
@@ -2962,6 +2976,27 @@ async function stockerBrut(
   return media.id;
 }
 
+/**
+ * 1101 (14/12) : les couleurs du post, lues sur deux de ses autres slides (images brutes, quelques centaines de Ko),
+ * une fois par passage. null : aucune lisible (le choix reste à la moins utilisée).
+ */
+const COULEURS_POST = new WeakMap<object, Promise<number[] | null>>();
+
+function couleursPost(
+  // deno-lint-ignore no-explicit-any
+  contenu: any,
+  slides: SlideBrut[],
+  position: number,
+): Promise<number[] | null> {
+  const deja = COULEURS_POST.get(contenu);
+  if (deja) return deja;
+  const eviter = reperageFait(contenu.fin_app_vision) ? (contenu.fin_app_vision.montrent ?? []) : [];
+  const urls = slidesPourCouleurs(slides, position, eviter).map((s) => String(s.raw_url));
+  const calcul = couleursDesImages(urls).catch(() => null);
+  COULEURS_POST.set(contenu, calcul);
+  return calcul;
+}
+
 /** Remplace une slide ratée par un propre même label (biblio). */
 async function tenterRemplacementLabel(
   supabase: Supabase,
@@ -2976,12 +3011,15 @@ async function tenterRemplacementLabel(
   // 1084 : le compte a choisi un type de photo (repas, salle…) : la slide prend une photo de ce type d'abord.
   const type = await typePhotoCompte(supabase, contenu.compte_reference_id).catch(() => "label" as const);
   const typee = type === "label" ? null : await photoDuType(supabase, contenu.id, type, exclus).catch(() => null);
-  // 11/12 : sinon une photo d'un autre post du même compte (même style), puis une du label.
-  const memeCompte = typee ? null : await photoMemeCompte(supabase, contenu.id, exclus).catch(() => null);
+  // 11/12 : sinon une photo d'un autre post du même compte (même style), puis une du label. 14/12 (1101) : la plus
+  // proche des couleurs du post (parmi les 3 plus proches, la moins utilisée).
+  const couleurs = typee ? null : await couleursPost(contenu, slides, rapport.position);
+  const memeCompte = typee ? null : await photoMemeCompte(supabase, contenu.id, exclus, couleurs).catch(() => null);
   const alt = typee ?? memeCompte ?? await mediaPropreMemeLabel(supabase, {
     contenuId: contenu.id,
     excludeMediaIds: exclus,
     compteReferenceId: contenu.compte_reference_id,
+    couleurs,
   });
   if (!alt) {
     rapport.lignes.push(
@@ -2989,7 +3027,8 @@ async function tenterRemplacementLabel(
     );
     return null;
   }
-  const origine = typee ? `photo ${type}` : memeCompte ? "photo du même compte" : "biblio même label";
+  const origine = (typee ? `photo ${type}` : memeCompte ? "photo du même compte" : "biblio même label") +
+    (couleurs ? ", choisie par la couleur" : "");
   rapport.ok = true;
   rapport.motif = `remplacé (${origine})`;
   rapport.lignes.push(
@@ -3003,6 +3042,13 @@ async function tenterRemplacementLabel(
 
 /** Un seul passage d'effacement par slide (deux modèles d'image) : raté, une autre photo prend sa place. */
 const ESSAIS_EFFACEMENT = 1;
+
+/** La slide de la banque prend-elle la place de cette slide (« remplacer la slide pub », 1084) ? */
+// deno-lint-ignore no-explicit-any
+export function slideDeLaBanque(contenu: any, position: number): boolean {
+  return contenu?.fin_app_choix === "remplacer_pub" && reperageFait(contenu.fin_app_vision) &&
+    contenu.fin_app_vision.pub === position;
+}
 
 /**
  * Efface le sticker pub d'une slide (`effacerStickerPub`) et la fait pointer sur l'image sans sticker

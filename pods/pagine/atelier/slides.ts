@@ -588,7 +588,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.save();
         ctx.globalCompositeOperation = "multiply";
         ctx.fillStyle = b.surligne ?? "rgb(255,212,128)";
-        ctx.fillRect(x - 0.2 * li.taille, y - 0.91 * li.taille, w + 0.4 * li.taille, 1.21 * li.taille);
+        // Une bande continue d'une ligne à l'autre : au moins l'interligne (sa fin de pg-036, interligne 1,245).
+        ctx.fillRect(x - 0.2 * li.taille, y - 0.91 * li.taille, w + 0.4 * li.taille, Math.max(1.21, b.pas ?? 0) * li.taille);
         ctx.restore();
         ctx.fillStyle = couleur;
       }

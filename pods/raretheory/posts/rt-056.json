@@ -11,7 +11,10 @@
     "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
     "pl": "mity, które są lepsze niż jakikolwiek film",
     "fr": "mythes plus dingues que tous les films",
-    "sv": "myter som är bättre än alla filmer"
+    "sv": "myter som är bättre än alla filmer",
+    "hu": "ősi mítoszok, amik jobbak bármi filmnél",
+    "sr": "mitovi koji su bolji od bilo kog filma",
+    "cs": "mýty, co jsou lepší než jakýkoli film"
   },
   "legendes": {
     "en": "some stories are so old that nobody knows who told them first. they're still better than most movies.\n\nlegends from the andes, from siberia and the arctic, from the pacific islands, from ancient india and from the british isles.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -22,7 +25,10 @@
     "sk": "niektoré príbehy sú také staré, že nikto nevie, kto ich rozprával ako prvý. stále sú lepšie než väčšina filmov.\n\nlegendy z Ánd, zo Sibíri a Arktídy, z tichomorských ostrovov, zo starovekej Indie a z Britských ostrovov.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola",
     "pl": "niektóre historie są tak stare, że nikt nie wie, kto opowiedział je pierwszy. nadal są lepsze niż większość filmów.\n\nlegendy z andów, z syberii i arktyki, z wysp pacyfiku, ze starożytnych indii i z wysp brytyjskich.\n\nwybierz jedną i przeczytaj dziś wieczorem oryginał.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #folklor #legendy",
     "fr": "certaines histoires sont si anciennes que personne ne sait qui les a racontées en premier. elles sont quand même meilleures que la plupart des films.\n\nlégendes des andes, de sibérie et de l'arctique, des îles du pacifique, de l'inde ancienne et des îles britanniques.\n\nchoisis-en une et lis l'original ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #curiosité #studytok",
-    "sv": "vissa berättelser är så gamla att ingen vet vem som berättade dem först. de är fortfarande bättre än de flesta filmer.\n\nlegender från anderna, från sibirien och arktis, från stilla havets öar, från antikens indien och från brittiska öarna.\n\nvälj en och läs originalet i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #folktro #historia #learning #studytok"
+    "sv": "vissa berättelser är så gamla att ingen vet vem som berättade dem först. de är fortfarande bättre än de flesta filmer.\n\nlegender från anderna, från sibirien och arktis, från stilla havets öar, från antikens indien och från brittiska öarna.\n\nvälj en och läs originalet i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #folktro #historia #learning #studytok",
+    "hu": "van olyan történet, ami annyira régi, hogy senki nem tudja, ki mesélte el először. mégis jobb a legtöbb filmnél.\n\nlegendák az Andokból, Szibériából és az Északi-sarkvidékről, a csendes-óceáni szigetekről, az ókori Indiából és a Brit-szigetekről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
+    "sr": "neke priče su toliko stare da niko ne zna ko ih je prvi ispričao. i dalje su bolje od većine filmova.\n\nlegende iz Anda, sa Sibira i Arktika, sa pacifičkih ostrva, iz stare Indije i sa Britanskih ostrva.\n\nizaberi jednu i večeras pročitaj original.\n\nsačuvaj ovo za sledeće noćno lutanje po netu.\n\n#mythology #folklore #history #curiosity #studytok #mitologija #istorija",
+    "cs": "některé příběhy jsou tak staré, že nikdo neví, kdo je vyprávěl první. pořád jsou lepší než většina filmů.\n\nlegendy z And, ze Sibiře a Arktidy, z tichomořských ostrovů, ze starověké Indie a z Britských ostrovů.\n\nvyber si jeden a přečti si dnes večer originál.\n\nulož si to na další noční králičí noru.\n\n#studytok #learning #mytologie #folklor #dejiny"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -87,6 +93,18 @@
       "sv": {
         "titre": "myter som är bättre\nän alla filmer",
         "sous_titre": "förda vidare genom tiderna"
+      },
+      "hu": {
+        "titre": "ősi mítoszok, amik\njobbak bármi filmnél",
+        "sous_titre": "nemzedékről nemzedékre"
+      },
+      "sr": {
+        "titre": "mitovi koji su bolji\nod bilo kog filma",
+        "sous_titre": "prenošeno vekovima"
+      },
+      "cs": {
+        "titre": "mýty, co jsou lepší\nnež jakýkoli film",
+        "sous_titre": "předávané po staletí"
       }
     },
     {
@@ -224,6 +242,51 @@
           "Supay",
           "Ekeko",
           "Amaru-ormen"
+        ]
+      },
+      "hu": {
+        "titre": "Andoki legendák",
+        "sujets": [
+          "Viracocha és a teremtés",
+          "Manco Cápac és Mama Ocllo",
+          "Inti, a napisten",
+          "Mama Quilla",
+          "Pachamama",
+          "A Titicaca-tó legendája",
+          "Illapa, a mennydörgés istene",
+          "Supay",
+          "Ekeko",
+          "Az Amaru-kígyó"
+        ]
+      },
+      "sr": {
+        "titre": "Legende Anda",
+        "sujets": [
+          "Virakoča i stvaranje sveta",
+          "Manko Kapak i Mama Okljo",
+          "Inti, bog sunca",
+          "Mama Kilja",
+          "Pačamama",
+          "Legenda o jezeru Titikaka",
+          "Ilapa, bog groma",
+          "Supaj",
+          "Ekeko",
+          "Zmija Amaru"
+        ]
+      },
+      "cs": {
+        "titre": "Legendy z And",
+        "sujets": [
+          "Viracocha a stvoření světa",
+          "Manco Cápac a Mama Ocllo",
+          "Inti, bůh slunce",
+          "Mama Quilla",
+          "Pachamama",
+          "Legenda o jezeře Titicaca",
+          "Illapa, bůh hromu",
+          "Supay",
+          "Ekeko",
+          "Had Amaru"
         ]
       }
     },
@@ -363,6 +426,51 @@
           "Samernas trumandar",
           "Legenden om midnattssolen"
         ]
+      },
+      "hu": {
+        "titre": "Szibériai és sarkvidéki legendák",
+        "sujets": [
+          "A holló, aki megteremtette a világot",
+          "Sedna",
+          "Nanuk, a jegesmedve",
+          "Az északi fény legendája",
+          "Tulugaaq",
+          "A jakut olonhó-eposzok",
+          "Ülgen és Erlik",
+          "Umaj, az anyaföld",
+          "A számi dob szellemei",
+          "Az éjféli nap legendája"
+        ]
+      },
+      "sr": {
+        "titre": "Sibirske i arktičke legende",
+        "sujets": [
+          "Gavran koji je stvorio svet",
+          "Sedna",
+          "Nanuk, polarni medved",
+          "Legenda o polarnoj svetlosti",
+          "Tulugak",
+          "Jakutski epovi olonkho",
+          "Ulgen i Erlik",
+          "Majka Zemlja Umaj",
+          "Duhovi bubnja kod Sama",
+          "Legenda o ponoćnom suncu"
+        ]
+      },
+      "cs": {
+        "titre": "Sibiřské a arktické legendy",
+        "sujets": [
+          "Havran, který stvořil svět",
+          "Sedna",
+          "Nanuk, lední medvěd",
+          "Legenda o polární záři",
+          "Tulugaaq",
+          "Jakutské eposy olonCho",
+          "Ülgen a Erlik",
+          "Matka Země Umaj",
+          "Duchové sámského bubnu",
+          "Legenda o půlnočním slunci"
+        ]
       }
     },
     {
@@ -501,6 +609,51 @@
           "Legenden om Aitutaki",
           "Nafanua"
         ]
+      },
+      "hu": {
+        "titre": "Csendes-óceáni szigeti mítoszok",
+        "sujets": [
+          "Maui kihalássza a szigeteket",
+          "Pele és Hi'iaka",
+          "Hina és a Hold",
+          "Tangaroa",
+          "Tāwhaki felmászik az égbe",
+          "Rata és a kenu",
+          "Lono és a Makahiki",
+          "Ku és a kenyérfa",
+          "Aitutaki legendája",
+          "Nafanua"
+        ]
+      },
+      "sr": {
+        "titre": "Mitovi pacifičkih ostrva",
+        "sujets": [
+          "Maui lovi ostrva",
+          "Pele i Hiʻiaka",
+          "Hina i Mesec",
+          "Tangaroa",
+          "Tāwhaki se penje na nebo",
+          "Rata i kanu",
+          "Lono i Makahiki",
+          "Ku i drvo hlebnog ploda",
+          "Legenda o Aitutakiju",
+          "Nafanua"
+        ]
+      },
+      "cs": {
+        "titre": "Mýty tichomořských ostrovů",
+        "sujets": [
+          "Maui vyloví ostrovy",
+          "Pele a Hiʻiaka",
+          "Hina a Měsíc",
+          "Tangaroa",
+          "Tāwhaki stoupá do nebe",
+          "Rata a kánoe",
+          "Lono a Makahiki",
+          "Ku a chlebovník",
+          "Legenda o Aitutaki",
+          "Nafanua"
+        ]
       }
     },
     {
@@ -566,6 +719,27 @@
         "paragraphes": [
           "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
           "10 minuter om dagen, och myterna kommer med sin historia."
+        ]
+      },
+      "hu": {
+        "titre": "ahol ezt tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és a mítoszok a saját történelmükkel együtt jönnek."
+        ]
+      },
+      "sr": {
+        "titre": "gde ovo učim",
+        "paragraphes": [
+          "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori, a posle sledi mali kviz. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "10 minuta dnevno, a mitovi dolaze sa svojom istorijom."
+        ]
+      },
+      "cs": {
+        "titre": "kde se to učím",
+        "paragraphes": [
+          "Sophia mi dává jednu lekci denně, napsanou skutečnými profesory, a po ní malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "10 minut denně a k mýtům teď znám i jejich historii."
         ]
       }
     },
@@ -705,6 +879,51 @@
           "Panchatantras berättelser",
           "Jatakaberättelserna"
         ]
+      },
+      "hu": {
+        "titre": "Az ókori India legendái",
+        "sujets": [
+          "Az óceán kavarása",
+          "Szávitrí és Szatjaván",
+          "Nala és Damajantí",
+          "Sakuntalá",
+          "Gangá leszállásának legendája",
+          "Hanuman átugorja az óceánt",
+          "Prahláda és Narasimha",
+          "Márkandéja története",
+          "A Pancsatantra-mesék",
+          "A dzsátaka-mesék"
+        ]
+      },
+      "sr": {
+        "titre": "Legende stare Indije",
+        "sujets": [
+          "Mešenje okeana",
+          "Savitri i Satjavan",
+          "Nala i Damajanti",
+          "Šakuntala",
+          "Legenda o silasku Gange",
+          "Hanuman preskače okean",
+          "Prahlada i Narasimha",
+          "Priča o Markandeji",
+          "Priče iz Pančatantre",
+          "Džataka priče"
+        ]
+      },
+      "cs": {
+        "titre": "Legendy starověké Indie",
+        "sujets": [
+          "Stloukání oceánu",
+          "Savitri a Satjavan",
+          "Nala a Damajantí",
+          "Šakuntalá",
+          "Legenda o sestupu Gangy",
+          "Hanumán přeskakuje oceán",
+          "Prahlád a Narasinha",
+          "Příběh Márkandéji",
+          "Pančatantra",
+          "Džátaky"
+        ]
       }
     },
     {
@@ -843,6 +1062,51 @@
           "Herne jägaren",
           "Loch Ness-odjuret"
         ]
+      },
+      "hu": {
+        "titre": "A Brit-szigetek legendái",
+        "sujets": [
+          "Arthur király és az Excalibur",
+          "Trisztán és Izolda legendája",
+          "Beowulf",
+          "Robin Hood",
+          "A Zöld Lovag",
+          "Lady Godiva",
+          "Áldott Brân legendája",
+          "A Mabinogion",
+          "Herne, a vadász",
+          "A loch ness-i szörny"
+        ]
+      },
+      "sr": {
+        "titre": "Legende Britanskih ostrva",
+        "sujets": [
+          "Kralj Artur i Ekskalibur",
+          "Legenda o Tristanu i Izoldi",
+          "Beovulf",
+          "Robin Hud",
+          "Zeleni vitez",
+          "Ledi Godiva",
+          "Legenda o Brenu Blagoslovenom",
+          "Mabinogion",
+          "Hern Lovac",
+          "Čudovište iz Loh Nesa"
+        ]
+      },
+      "cs": {
+        "titre": "Legendy Britských ostrovů",
+        "sujets": [
+          "Král Artuš a Excalibur",
+          "Tristan a Isolda",
+          "Beowulf",
+          "Robin Hood",
+          "Zelený rytíř",
+          "Lady Godiva",
+          "Legenda o Brânovi Požehnaném",
+          "Mabinogion",
+          "Herne Lovec",
+          "Netvor z Loch Ness"
+        ]
       }
     },
     {
@@ -882,6 +1146,18 @@
       "sv": {
         "texte": "spara det här och välj en myt för i kväll. leta upp den äldsta versionen, inte den tecknade.",
         "gras": "ELLER.. fortsätt scrolla förbi de bästa berättelserna någonsin."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egy mítoszt ma estére. keresd meg a legrégebbi változatát, ne a rajzfilmeset.",
+        "gras": "VAGY.. görgess tovább a valaha elmesélt legjobb történetek mellett."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i izaberi jedan mit za večeras. pronađi najstariju verziju koju možeš, a ne crtanu.",
+        "gras": "ILI.. i dalje skroluj pored najboljih priča ikada ispričanih."
+      },
+      "cs": {
+        "texte": "ulož si to a vyber si jeden mýtus na dnešní večer. najdi nejstarší verzi, kterou seženeš, ne tu z kresleného filmu.",
+        "gras": "NEBO.. dál přeskakuj ty nejlepší příběhy, jaké kdy byly vyprávěny."
       }
     }
   ]

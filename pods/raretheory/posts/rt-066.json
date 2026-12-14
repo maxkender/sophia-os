@@ -17,7 +17,11 @@
     "tr": "Doomscrolling Nasıl Bırakılır",
     "fr": "comment arrêter le doomscrolling",
     "sv": "så slutar du med doomscrolling",
-    "pt-BR": "como parar com o doomscrolling"
+    "pt-BR": "como parar com o doomscrolling",
+    "hu": "Hogyan hagyd abba a doomscrollingot",
+    "pl": "Jak rzucić doomscrolling",
+    "sr": "kako da prestaneš sa doomscrollingom",
+    "cs": "jak přestat s doomscrollem"
   },
   "legendes": {
     "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok",
@@ -28,7 +32,11 @@
     "tr": "Doomscrolling disiplin eksikliği değil. Akış, seni sürekli kontrol ettirmek için kurulmuş. İşte kontrolü geri almanın yolu.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#doomscrolling #ekranzamanı #nörobilim #odaklanma #studytok",
     "fr": "Le doomscrolling n'est pas un manque de discipline. Le fil est conçu pour que tu continues de vérifier. Voici comment reprendre le contrôle.\n\nEnregistre ça et essaie l'un de ces conseils aujourd'hui.\n\n#doomscrolling #tempsdécran #neurosciences #concentration #studytok",
     "sv": "doomscrolling handlar inte om bristande disciplin. flödet är byggt för att du ska fortsätta kolla. så här tar du tillbaka kontrollen.\n\nspara det här och testa ett av tipsen i dag.\n\n#doomscrolling #skärmtid #neurovetenskap #fokus #studytok",
-    "pt-BR": "doomscrolling não é falta de disciplina. o feed é feito pra você ficar checando. veja como retomar o controle.\n\nsalva esse post e testa uma dessas ideias hoje.\n\n#doomscrolling #tempodetela #neurociencia #foco #estudos"
+    "pt-BR": "doomscrolling não é falta de disciplina. o feed é feito pra você ficar checando. veja como retomar o controle.\n\nsalva esse post e testa uma dessas ideias hoje.\n\n#doomscrolling #tempodetela #neurociencia #foco #estudos",
+    "hu": "A doomscrolling nem az önfegyelem hiánya. A hírfolyamot úgy építették, hogy folyton megnézesd magad vele. Így veheted vissza az irányítást.\n\nMentsd el, és próbálj ki ma egyet ezek közül.\n\n#doomscrolling #képernyőidő #idegtudomány #fókusz #studytok",
+    "pl": "Doomscrolling to nie brak dyscypliny. Feed jest zbudowany tak, by zmuszać cię do ciągłego sprawdzania. Oto jak odzyskać kontrolę.\n\nZapisz to i spróbuj dziś jednej z tych rzeczy.\n\n#doomscrolling #czasprzedekranem #neuronauka #skupienie #studytok",
+    "sr": "doomscrolling nije nedostatak discipline. fid je napravljen da te drži u stalnom proveravanju. evo kako da povratiš kontrolu.\n\nsačuvaj ovo i danas probaj jedno od ovoga.\n\n#doomscrolling #vremepredekranom #neuronauka #fokus #studytok",
+    "cs": "doomscrolling není nedostatek disciplíny. feed je postavený tak, aby tě nutil pořád kontrolovat telefon. takhle převezmeš kontrolu zpět.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#doomscrolling #screentime #neurovedy #soustredeni #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -115,6 +123,38 @@
           "o",
           "Doomscrolling"
         ]
+      },
+      "hu": {
+        "lignes": [
+          "Hogyan",
+          "hagyd abba",
+          "a",
+          "Görgetést"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Jak",
+          "zerwać",
+          "z",
+          "doomscrollem"
+        ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako da",
+          "prestaneš",
+          "sa",
+          "Skrolovanjem"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Jak",
+          "přestat",
+          "s",
+          "Doomscrollem"
+        ]
       }
     },
     {
@@ -171,6 +211,26 @@
         "titre": "O Ciclo de Feedback da Dopamina",
         "intro": "Os feeds entregam recompensas em momentos imprevisíveis, e são as recompensas imprevisíveis que mantêm o cérebro checando. A vontade de rolar a tela cresce sozinha, mesmo quando o conteúdo deixou de ser útil faz tempo.",
         "suite": "Quebre o ciclo aumentando o intervalo entre o impulso e a tela. Alguns segundos de espera, como um app bloqueado ou o celular em outro cômodo, dão ao córtex pré-frontal tempo para entrar em ação e retomar o controle."
+      },
+      "hu": {
+        "titre": "A dopamin visszacsatolása",
+        "intro": "A hírfolyamok kiszámíthatatlan pillanatokban adnak jutalmat, és a kiszámíthatatlan jutalom az, ami az agyat újra meg újra ellenőrzésre készteti. A görgetési kényszer magától épül fel, akkor is, ha a tartalom már jó ideje semmi hasznosat nem ad.",
+        "suite": "Úgy törd meg a kört, hogy megnyújtod a késztetés és a képernyő közti időt. Néhány másodperc késleltetés, például egy lezárt app vagy egy másik szobában hagyott telefon, időt ad az előhomloklebenynek, hogy közbelépjen és visszavegye az irányítást."
+      },
+      "pl": {
+        "titre": "Dopaminowa pętla zwrotna",
+        "intro": "Feedy dają nagrody w nieprzewidywalnych momentach, a to właśnie nieprzewidywalne nagrody najbardziej skłaniają mózg do ciągłego sprawdzania. Chęć scrollowania narasta sama, nawet gdy treści dawno przestały być przydatne.",
+        "suite": "Przerwij ten cykl, wydłużając odstęp między impulsem a ekranem. Kilka sekund zwłoki, na przykład zablokowana aplikacja albo telefon w drugim pokoju, daje korze przedczołowej czas, by wkroczyć i odzyskać kontrolę."
+      },
+      "sr": {
+        "titre": "Dopaminska Povratna Petlja",
+        "intro": "Fidovi dele nagrade u nepredvidivim trenucima, a nepredvidive nagrade su upravo one zbog kojih mozak stalno proverava. Nagon da skroluješ raste sam od sebe, čak i kad sadržaj već odavno nije koristan.",
+        "suite": "Prekini krug tako što ćeš produžiti razmak između impulsa i ekrana. Nekoliko sekundi odlaganja, na primer zaključana aplikacija ili telefon u drugoj sobi, daje prefrontalnom korteksu vremena da uskoči i preuzme kontrolu."
+      },
+      "cs": {
+        "titre": "Dopaminová zpětná vazba",
+        "intro": "Feedy dávají odměny v nepředvídatelných chvílích a právě nepředvídatelné odměny nutí mozek pořád kontrolovat. Touha scrollovat se vytváří sama, i když obsah přestal být užitečný už dávno.",
+        "suite": "Smyčku přerušíš tak, že prodloužíš mezeru mezi impulzem a obrazovkou. Pár vteřin zpoždění, třeba zamčená aplikace nebo telefon v jiné místnosti, dá prefrontální kůře čas zasáhnout a převzít kontrolu zpět."
       }
     },
     {
@@ -224,6 +284,26 @@
         "titre": "Restaurando a Carga Cognitiva",
         "intro": "Vídeos curtos o tempo todo picotam a atenção e dificultam sustentar um único pensamento por muito tempo. Com o tempo o cérebro se acostuma ao processamento superficial, e tarefas longas passam a parecer mais pesadas do que são.",
         "suite": "Troque a rolagem por algo que exija foco contínuo: um livro, um artigo longo, um projeto prático ou uma aula estruturada. Alguns dias assim reajustam o que parece normal em termos de concentração."
+      },
+      "hu": {
+        "titre": "A kognitív terhelés helyreállítása",
+        "intro": "Az állandó rövid videók apró darabokra vágják a figyelmet, és nehezebbé teszik, hogy sokáig egy gondolatnál maradj. Idővel az agy hozzászokik a felszínes feldolgozáshoz, és a hosszú feladatok nehezebbnek tűnnek, mint amilyenek valójában.",
+        "suite": "A görgetést cseréld olyasmire, ami tartós fókuszt kér: egy könyvre, egy hosszú cikkre, egy gyakorlati projektre vagy egy felépített leckére. Néhány nap után ez újraállítja, mennyi koncentráció érződik természetesnek."
+      },
+      "pl": {
+        "titre": "Przywracanie obciążenia poznawczego",
+        "intro": "Ciągłe krótkie filmy tną uwagę na małe kawałki i utrudniają dłuższe trzymanie jednej myśli. Z czasem mózg przyzwyczaja się do płytkiego przetwarzania, a długie zadania zaczynają wydawać się cięższe, niż są.",
+        "suite": "Zastąp scrollowanie czymś, co wymaga długiego skupienia: książką, długim artykułem, praktycznym projektem albo uporządkowaną lekcją. Kilka dni takiego treningu zmienia to, ile koncentracji wydaje się normalne."
+      },
+      "sr": {
+        "titre": "Vraćanje Kognitivnog Opterećenja",
+        "intro": "Stalni kratki klipovi seku pažnju na sitne delove i otežavaju da jednu misao držiš dugo. S vremenom se mozak navikne na površnu obradu, pa dugi zadaci počinju da deluju teže nego što zaista jesu.",
+        "suite": "Skrolovanje zameni nečim što traži dugotrajnu usredsređenost: knjigom, dugim člankom, praktičnim projektom ili sređenom lekcijom. Nekoliko dana takvog rada menja ono što doživljavaš kao normalnu koncentraciju."
+      },
+      "cs": {
+        "titre": "Obnova kognitivní zátěže",
+        "intro": "Neustálá krátká videa tříští pozornost na malé kousky a ztěžují udržet jednu myšlenku delší dobu. Mozek si časem zvykne na povrchní zpracování a dlouhé úkoly začnou připadat těžší, než ve skutečnosti jsou.",
+        "suite": "Scrollování nahraď něčím, co vyžaduje trvalé soustředění: knihou, dlouhým článkem, praktickým projektem nebo strukturovanou lekcí. Pár dní takového režimu změní, kolik soustředění se zdá normální."
       }
     },
     {
@@ -272,6 +352,26 @@
         "titre": "O Que Eu Faço no Lugar",
         "intro": "Eu não rolo mais a tela à noite. Toda noite faço uma lição curta na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
         "suite": "São escritas por professores de verdade, com um quizinho no final. Isso preenche o vazio que o feed ocupava."
+      },
+      "hu": {
+        "titre": "Mit csinálok helyette",
+        "intro": "Éjszaka már nem görgetek. Minden este megcsinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+        "suite": "Igazi professzorok írják őket, utána egy kis kvíz jön. Betölti azt az űrt, amit korábban a hírfolyam foglalt el."
+      },
+      "pl": {
+        "titre": "Co robię zamiast tego",
+        "intro": "Wieczorami już nie scrolluję. Co wieczór robię jedną krótką lekcję w apce Sophia: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "Napisali je prawdziwi profesorowie, a na końcu czeka mały quiz. Wypełnia lukę, którą kiedyś zajmował feed."
+      },
+      "sr": {
+        "titre": "Šta Radim Umesto Toga",
+        "intro": "Noću više ne skrolujem. Svake večeri odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "Pišu ih pravi profesori, a posle ide mali kviz. Tako se popuni praznina koju je ranije zauzimao fid."
+      },
+      "cs": {
+        "titre": "Co dělám místo toho",
+        "intro": "Večer už nescrolluju. Každý večer udělám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "Píšou je skuteční profesoři a po nich je malý kvíz. Vyplní to mezeru, kterou dřív zabíral feed."
       }
     },
     {
@@ -326,8 +426,28 @@
       },
       "pt-BR": {
         "titre": "Controle dos Gatilhos Visuais",
-        "intro": "Imagens brilhantes e em mudança constante puxam a atenção pelo processamento ascendente. Selos de notificação e ícones piscando ativam a rede de saliência do cérebro e atropelam aquilo em que você tinha decidido focar.",
-        "suite": "Tire os gatilhos. Deixe a tela em escala de cinza, esconda os selos de notificação e tire da tela inicial os apps que você usa no automático. Com menos estímulos disputando a atenção, pegar o celular deixa de ser automático."
+        "intro": "Imagens brilhantes e em mudança constante puxam a atenção pelo processamento ascendente. Selos de notificação e ícones piscando ativam a rede de saliência do cérebro e atropelam o foco que você tinha escolhido.",
+        "suite": "Tire os gatilhos. Deixe a tela em escala de cinza, esconda os selos de notificação e tire da tela inicial os apps que você usa no automático. Com menos sinais disputando a atenção, pegar o celular deixa de ser reflexo."
+      },
+      "hu": {
+        "titre": "A vizuális ingerek kezelése",
+        "intro": "A fényes, folyton változó képek az alulról felfelé irányuló feldolgozáson keresztül húzzák magukhoz a figyelmet. Az értesítési jelvények és a villogó ikonok aktiválják az agy szaliencia-hálózatát, és felülírják azt, amire eredetileg összpontosítani akartál.",
+        "suite": "Vedd el az ingereket. Állítsd a képernyőt szürkeárnyalatosra, rejtsd el az értesítési jelvényeket, és vidd le a főképernyőről azokat az appokat, amiket gondolkodás nélkül nyitogatsz. Ha kevesebb jel versenyez a figyelemért, a telefon felvétele már nem lesz automatikus."
+      },
+      "pl": {
+        "titre": "Kontrola bodźców wizualnych",
+        "intro": "Jaskrawe, ciągle zmieniające się obrazy przyciągają uwagę przetwarzaniem oddolnym. Znaczki powiadomień i migające ikony uruchamiają w mózgu sieć istotności i przebijają twoje własne postanowienie, na czym się skupić.",
+        "suite": "Usuń bodźce. Przełącz ekran na skalę szarości, ukryj znaczki powiadomień i przenieś aplikacje, w które wchodzisz bezmyślnie, z ekranu głównego. Gdy mniej sygnałów walczy o uwagę, sięganie po telefon przestaje być automatyczne."
+      },
+      "sr": {
+        "titre": "Kontrola Vizuelnih Okidača",
+        "intro": "Jarke slike koje se stalno menjaju vuku pažnju obradom odozdo nagore. Značke obaveštenja i treperave ikone aktiviraju mrežu uočljivosti u mozgu i nadjačavaju odluku o tome na šta ćeš se usredsrediti.",
+        "suite": "Ukloni okidače. Prebaci ekran na sivu skalu, sakrij značke obaveštenja i aplikacije koje otvaraš bez razmišljanja skloni sa početnog ekrana. Kad se manje signala bori za pažnju, uzimanje telefona prestaje da bude automatsko."
+      },
+      "cs": {
+        "titre": "Kontrola vizuálních spouštěčů",
+        "intro": "Jasné, neustále se měnící obrazy přitahují pozornost přes zpracování zdola nahoru. Odznaky oznámení a blikající ikony aktivují salienční síť mozku a přebijí původní záměr, kam chceš směřovat pozornost.",
+        "suite": "Odstraň spouštěče. Přepni obrazovku do odstínů šedi, skryj odznaky oznámení a aplikace, které používáš bezmyšlenkovitě, přesuň z domovské obrazovky. Když o pozornost soupeří méně podnětů, sahání po telefonu přestane být automatické."
       }
     },
     {
@@ -381,6 +501,26 @@
         "titre": "Atrito e Latência",
         "intro": "Comportamentos que exigem esforço acontecem menos. Cada passo extra entre você e o feed enfraquece o hábito, porque o cérebro prefere o caminho de menor resistência.",
         "suite": "Saia da conta depois de cada uso, apague o atalho e carregue o celular fora do quarto. Nada disso exige força de vontade: os passos extras fazem o trabalho por você."
+      },
+      "hu": {
+        "titre": "Súrlódás és késleltetés",
+        "intro": "Ami fáradságba kerül, az ritkábban történik meg. Minden plusz lépés közted és a hírfolyam között gyengíti a szokást, mert az agy a legkisebb ellenállás útját szereti.",
+        "suite": "Jelentkezz ki minden használat után, töröld a parancsikont, és töltsd a telefont a hálószobán kívül. Egyikhez sem kell akaraterő: a plusz lépések elvégzik helyetted a munkát."
+      },
+      "pl": {
+        "titre": "Tarcie i opóźnienie",
+        "intro": "Zachowania wymagające wysiłku zdarzają się rzadziej. Każdy dodatkowy krok między tobą a feedem osłabia nawyk, bo mózg woli drogę najmniejszego oporu.",
+        "suite": "Wylogowuj się po każdym użyciu, usuń skrót i ładuj telefon poza sypialnią. Nic z tego nie wymaga siły woli: dodatkowe kroki robią robotę za ciebie."
+      },
+      "sr": {
+        "titre": "Trenje i Kašnjenje",
+        "intro": "Ponašanja koja traže napor dešavaju se ređe. Svaki dodatni korak između tebe i fida slabi naviku, jer mozak voli put najmanjeg otpora.",
+        "suite": "Odjavi se posle svake upotrebe, obriši prečicu i puni telefon van spavaće sobe. Ništa od toga ne traži jaku volju: dodatni koraci rade umesto tebe."
+      },
+      "cs": {
+        "titre": "Tření a zpoždění",
+        "intro": "Činnosti, které vyžadují námahu, se dějí méně často. Každý krok navíc mezi tebou a feedem návyk oslabuje, protože mozek dává přednost cestě nejmenšího odporu.",
+        "suite": "Po každém použití se odhlas, smaž zástupce a nabíjej telefon mimo ložnici. Nic z toho nevyžaduje sílu vůle: práci za tebe udělají kroky navíc."
       }
     },
     {
@@ -434,6 +574,26 @@
         "titre": "Hábitos de Substituição",
         "intro": "Tirar um hábito deixa um vazio, e o cérebro o preenche com o que estiver mais perto. Decida de antemão o que você vai fazer quando a vontade aparecer, ou a rotina antiga vence por padrão.",
         "suite": "Deixe um livro no sofá, um caderno na mesa ou uma caminhada curta pronta para esses momentos. A vontade passa mais rápido quando já há outra coisa esperando para ser feita."
+      },
+      "hu": {
+        "titre": "Helyettesítő szokások",
+        "intro": "Egy szokás elhagyása űrt hagy, és az agy azzal tölti ki, ami a legközelebb van. Előre döntsd el, mit fogsz csinálni, amikor jön a késztetés, különben alapból a régi rutin győz, mert az van kéznél.",
+        "suite": "Tarts egy könyvet a kanapén, egy jegyzetfüzetet az asztalon, vagy készíts elő egy rövid sétát ezekre a pillanatokra. A késztetés gyorsabban elhalványul, ha már vár valami más, amit el kell végezni."
+      },
+      "pl": {
+        "titre": "Nawyki zastępcze",
+        "intro": "Porzucenie nawyku zostawia lukę, a mózg wypełnia ją tym, co jest najbliżej. Zdecyduj z góry, co zrobisz, gdy pojawi się chęć, bo inaczej stara rutyna wygra domyślnie.",
+        "suite": "Trzymaj książkę na kanapie, notes na biurku albo krótki spacer w gotowości na takie chwile. Chęć szybciej mija, gdy czeka już coś innego do zrobienia."
+      },
+      "sr": {
+        "titre": "Zamenske Navike",
+        "intro": "Uklanjanje navike ostavlja prazninu, a mozak je popunjava onim što mu je najbliže. Unapred odluči šta ćeš raditi kad se javi nagon, inače će stara rutina pobediti sama od sebe.",
+        "suite": "Drži knjigu na kauču, svesku na stolu ili kratku šetnju spremnu za te trenutke. Nagon brže jenjava kad te već čeka nešto drugo da se uradi."
+      },
+      "cs": {
+        "titre": "Náhradní návyky",
+        "intro": "Odstraněním návyku vznikne prázdné místo a mozek ho zaplní tím, co je nejblíž. Rozhodni se předem, co budeš dělat, když se objeví puzení, jinak vyhraje stará rutina automaticky.",
+        "suite": "Měj pro takové chvíle připravenou knihu na pohovce, poznámkový blok na stole nebo krátkou procházku. Puzení rychleji odezní, když na tebe už čeká jiná činnost."
       }
     }
   ]

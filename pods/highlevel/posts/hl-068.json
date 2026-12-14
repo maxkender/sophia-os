@@ -1,0 +1,1080 @@
+{
+  "id": "hl-068",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7683474356659326230",
+    "vues": 330800,
+    "publie_le": "2026-09-09",
+    "accroche": "IF A WOMAN CALLS YOU:"
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/les-instrumental-slowed-7601037808778708993"
+  },
+  "notes": "Remake du post prouvé (330,8 k vues, 09/09). Même accroche et même structure (une étiquette par carte), mais au lieu de « portez-le fièrement », un ton respectueux : chaque mot peut être un retour à entendre ou une limite, à toi de trancher. Carte Artura (3) : « Selfish. », Daubigny, Landscape with a Sunlit Stream (The Met 436090), LOGO d'Artura ; cta A. Fait connu : Daubigny peignait les rivières depuis son atelier flottant, le Botin. Routine du 10/12 (règle du 6/12 : remakes des posts prouvés d'abord ; podz qui refait tous ses remakes, 09/12). Remake : même accroche, même promesse, même structure ; nos mots, notre ton respectueux, notre carte Artura. Écrit dans les 19 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/daubigny-ruisseau.jpg": {
+      "musee": "The Met",
+      "id": "436090",
+      "titre": "Landscape with a Sunlit Stream",
+      "artiste": "Charles-François Daubigny",
+      "date": "ca. 1877",
+      "url": "https://www.metmuseum.org/art/collection/search/436090"
+    }
+  },
+  "titre": {
+    "en": "If a woman calls you:",
+    "el": "Αν μια γυναίκα σε λέει:",
+    "es-419": "Si una mujer te dice que eres:",
+    "it": "Se una donna ti definisce:",
+    "hu": "Ha egy nő így nevez:",
+    "sr": "Ako te žena nazove:",
+    "pt-BR": "Se uma mulher te chamar de:",
+    "sk": "Ak ťa žena nazve:",
+    "de": "Wenn eine Frau dich so nennt:",
+    "lv": "Ja sieviete tev saka:",
+    "cs": "Když tě žena nazve:",
+    "pl": "Jeśli kobieta nazywa cię:",
+    "hr": "Ako te žena nazove:",
+    "lt": "Jei moteris tave vadina:",
+    "fr": "Si une femme te traite de :",
+    "fi": "Jos nainen kutsuu sinua:",
+    "bg": "Ако жена те нарече:",
+    "sv": "Om en kvinna kallar dig:",
+    "es": "Si una mujer te dice que eres:"
+  },
+  "legendes": {
+    "en": "#adviceformen #datingtips #selfgrowth ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "IF A WOMAN\nCALLS YOU:"
+      },
+      "el": {
+        "titre": "ΑΝ ΜΙΑ ΓΥΝΑΙΚΑ\nΣΕ ΛΕΕΙ:"
+      },
+      "es-419": {
+        "titre": "SI UNA MUJER\nTE DICE QUE ERES:"
+      },
+      "it": {
+        "titre": "SE UNA DONNA\nTI DEFINISCE:"
+      },
+      "hu": {
+        "titre": "HA EGY NŐ\nÍGY NEVEZ:"
+      },
+      "sr": {
+        "titre": "AKO TE ŽENA\nNAZOVE:"
+      },
+      "pt-BR": {
+        "titre": "SE UMA MULHER\nTE CHAMAR DE:"
+      },
+      "sk": {
+        "titre": "AK ŤA ŽENA\nNAZVE:"
+      },
+      "de": {
+        "titre": "WENN EINE FRAU\nDICH SO NENNT:"
+      },
+      "lv": {
+        "titre": "JA SIEVIETE\nTEV SAKA:"
+      },
+      "cs": {
+        "titre": "KDYŽ TĚ ŽENA\nNAZVE:"
+      },
+      "pl": {
+        "titre": "JEŚLI KOBIETA\nNAZYWA CIĘ:"
+      },
+      "hr": {
+        "titre": "AKO TE ŽENA\nNAZOVE:"
+      },
+      "lt": {
+        "titre": "JEI MOTERIS\nTAVE VADINA:"
+      },
+      "fr": {
+        "titre": "SI UNE FEMME\nTE TRAITE DE :"
+      },
+      "fi": {
+        "titre": "JOS NAINEN\nKUTSUU SINUA:"
+      },
+      "bg": {
+        "titre": "АКО ЖЕНА\nТЕ НАРЕЧЕ:"
+      },
+      "sv": {
+        "titre": "OM EN KVINNA\nKALLAR DIG:"
+      },
+      "es": {
+        "titre": "SI UNA MUJER\nTE DICE QUE ERES:"
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Cold.",
+        "paragraphes": [
+          "Maybe you stayed calm\nwhile she was upset.",
+          "Calm isn't cold.\nSay what you feel out loud."
+        ]
+      },
+      "el": {
+        "titre": "Ψυχρός.",
+        "paragraphes": [
+          "Ίσως έμεινες ήρεμος\nενώ εκείνη ήταν αναστατωμένη.",
+          "Η ηρεμία δεν είναι ψυχρότητα.\nΠες δυνατά αυτό που νιώθεις."
+        ]
+      },
+      "es-419": {
+        "titre": "Frío.",
+        "paragraphes": [
+          "Quizás mantuviste la calma\nmientras ella estaba alterada.",
+          "Calma no es frialdad.\nDi lo que sientes en voz alta."
+        ]
+      },
+      "it": {
+        "titre": "Freddo.",
+        "paragraphes": [
+          "Forse sei rimasto calmo\nmentre lei era agitata.",
+          "Calmo non vuol dire freddo.\nDì ad alta voce ciò che senti."
+        ]
+      },
+      "hu": {
+        "titre": "Hideg.",
+        "paragraphes": [
+          "Talán higgadt maradtál,\nmiközben ő feldúlt volt.",
+          "A nyugalom nem hidegség.\nMondd ki hangosan, amit érzel."
+        ]
+      },
+      "sr": {
+        "titre": "Hladan.",
+        "paragraphes": [
+          "Možda si ostao miran\ndok je ona bila uznemirena.",
+          "Mirnoća nije hladnoća.\nKaži naglas ono što osećaš."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Frio.",
+        "paragraphes": [
+          "Talvez você tenha mantido a calma\nenquanto ela estava abalada.",
+          "Calma não é frieza.\nDiga em voz alta o que sente."
+        ]
+      },
+      "sk": {
+        "titre": "Chladný.",
+        "paragraphes": [
+          "Možno si ostal pokojný,\nkeď ona bola rozrušená.",
+          "Pokoj nie je chlad.\nPovedz nahlas, čo cítiš."
+        ]
+      },
+      "de": {
+        "titre": "Kalt.",
+        "paragraphes": [
+          "Vielleicht bist du ruhig geblieben,\nwährend sie aufgewühlt war.",
+          "Ruhe ist nicht Kälte.\nSag laut, was du fühlst."
+        ]
+      },
+      "lv": {
+        "titre": "Auksts.",
+        "paragraphes": [
+          "Varbūt tu paliki mierīgs,\nkamēr viņa bija satraukta.",
+          "Miers nav aukstums.\nPasaki skaļi, ko jūti."
+        ]
+      },
+      "cs": {
+        "titre": "Chladný.",
+        "paragraphes": [
+          "Možná jsi zůstal klidný,\nzatímco ona byla rozrušená.",
+          "Klid není chlad.\nŘekni nahlas, co cítíš."
+        ]
+      },
+      "pl": {
+        "titre": "Zimny.",
+        "paragraphes": [
+          "Może zachowałeś spokój,\ngdy ona była wzburzona.",
+          "Spokój to nie chłód.\nPowiedz głośno, co czujesz."
+        ]
+      },
+      "hr": {
+        "titre": "Hladan.",
+        "paragraphes": [
+          "Možda si ostao miran\ndok je ona bila uzrujana.",
+          "Mirnoća nije hladnoća.\nReci naglas što osjećaš."
+        ]
+      },
+      "lt": {
+        "titre": "Šaltas.",
+        "paragraphes": [
+          "Gal tu išlikai ramus,\nkai ji buvo sunerimusi.",
+          "Ramybė nėra šaltumas.\nPasakyk garsiai, ką jauti."
+        ]
+      },
+      "fr": {
+        "titre": "Froid.",
+        "paragraphes": [
+          "Peut-être que tu es resté calme\nalors qu'elle était bouleversée.",
+          "Calme ne veut pas dire froid.\nDis à voix haute ce que tu ressens."
+        ]
+      },
+      "fi": {
+        "titre": "Kylmä.",
+        "paragraphes": [
+          "Ehkä pysyit rauhallisena,\nkun hän oli järkyttynyt.",
+          "Rauhallisuus ei ole kylmyyttä.\nSano ääneen, mitä tunnet."
+        ]
+      },
+      "bg": {
+        "titre": "Студен.",
+        "paragraphes": [
+          "Може би си останал спокоен,\nдокато тя е била разстроена.",
+          "Спокойствието не е студенина.\nКажи на глас какво чувстваш."
+        ]
+      },
+      "sv": {
+        "titre": "Kall.",
+        "paragraphes": [
+          "Kanske höll du dig lugn\nmedan hon var upprörd.",
+          "Lugn är inte kyla.\nSäg högt vad du känner."
+        ]
+      },
+      "es": {
+        "titre": "Frío.",
+        "paragraphes": [
+          "Quizás mantuviste la calma\nmientras ella estaba alterada.",
+          "Calma no es frialdad.\nDi lo que sientes en voz alta."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Distant.",
+        "paragraphes": [
+          "Maybe you stopped chasing.\nOr maybe you really are far away.",
+          "Be honest about which one."
+        ]
+      },
+      "el": {
+        "titre": "Απόμακρος.",
+        "paragraphes": [
+          "Ίσως σταμάτησες να την κυνηγάς.\nΊσως όμως είσαι όντως μακριά.",
+          "Να είσαι ειλικρινής για το ποιο από τα δύο."
+        ]
+      },
+      "es-419": {
+        "titre": "Distante.",
+        "paragraphes": [
+          "Quizás dejaste de perseguirla.\nO quizás de verdad estás lejos.",
+          "Sé honesto sobre cuál de los dos."
+        ]
+      },
+      "it": {
+        "titre": "Distante.",
+        "paragraphes": [
+          "Forse hai smesso di inseguirla.\nOppure sei davvero lontano.",
+          "Sii onesto su quale dei due."
+        ]
+      },
+      "hu": {
+        "titre": "Távolságtartó.",
+        "paragraphes": [
+          "Talán abbahagytad a hajszolását.\nVagy tényleg távol vagy.",
+          "Légy őszinte, melyik a kettő közül."
+        ]
+      },
+      "sr": {
+        "titre": "Distanciran.",
+        "paragraphes": [
+          "Možda si prestao da je juriš.\nIli si zaista daleko.",
+          "Budi iskren oko toga koje je od to dvoje."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Distante.",
+        "paragraphes": [
+          "Talvez você tenha parado de correr atrás.\nOu talvez esteja mesmo longe.",
+          "Seja honesto sobre qual dos dois."
+        ]
+      },
+      "sk": {
+        "titre": "Vzdialený.",
+        "paragraphes": [
+          "Možno si ju prestal naháňať.\nAlebo si naozaj ďaleko.",
+          "Buď úprimný, ktoré z tých dvoch to je."
+        ]
+      },
+      "de": {
+        "titre": "Distanziert.",
+        "paragraphes": [
+          "Vielleicht hast du aufgehört, ihr nachzulaufen.\nOder du bist wirklich weit weg.",
+          "Sei ehrlich, was von beidem stimmt."
+        ]
+      },
+      "lv": {
+        "titre": "Tāls.",
+        "paragraphes": [
+          "Varbūt tu pārstāji viņai dzīties pakaļ.\nVai arī tiešām esi tālu.",
+          "Esi godīgs, kurš no diviem."
+        ]
+      },
+      "cs": {
+        "titre": "Odtažitý.",
+        "paragraphes": [
+          "Možná jsi ji přestal honit.\nNebo jsi opravdu daleko.",
+          "Buď upřímný, které z toho to je."
+        ]
+      },
+      "pl": {
+        "titre": "Wycofany.",
+        "paragraphes": [
+          "Może przestałeś za nią biegać.\nAlbo naprawdę jesteś daleko.",
+          "Bądź szczery, które z dwóch."
+        ]
+      },
+      "hr": {
+        "titre": "Distanciran.",
+        "paragraphes": [
+          "Možda si je prestao juriti.\nIli si stvarno daleko.",
+          "Budi iskren koje je od to dvoje."
+        ]
+      },
+      "lt": {
+        "titre": "Atsiribojęs.",
+        "paragraphes": [
+          "Gal nustojai jos vytis.\nArba tikrai esi toli.",
+          "Būk sąžiningas, kuris iš dviejų."
+        ]
+      },
+      "fr": {
+        "titre": "Distant.",
+        "paragraphes": [
+          "Peut-être que tu as arrêté de la poursuivre.\nOu que tu es vraiment loin.",
+          "Sois honnête sur lequel des deux."
+        ]
+      },
+      "fi": {
+        "titre": "Etäinen.",
+        "paragraphes": [
+          "Ehkä lopetit hänen jahtaamisensa.\nTai ehkä todella olet kaukana.",
+          "Ole rehellinen siitä, kumpi on kyseessä."
+        ]
+      },
+      "bg": {
+        "titre": "Дистанциран.",
+        "paragraphes": [
+          "Може би си спрял да я гониш.\nИли наистина си далече.",
+          "Бъди честен кое от двете е."
+        ]
+      },
+      "sv": {
+        "titre": "Distanserad.",
+        "paragraphes": [
+          "Kanske slutade du jaga henne.\nEller så är du verkligen långt borta.",
+          "Var ärlig med vilket av dem."
+        ]
+      },
+      "es": {
+        "titre": "Distante.",
+        "paragraphes": [
+          "Quizás dejaste de perseguirla.\nO quizás de verdad estás lejos.",
+          "Sé honesto sobre cuál de los dos."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/daubigny-ruisseau.jpg",
+      "en": {
+        "titre": "Selfish.",
+        "avant": [
+          "Daubigny painted rivers from\na floating studio boat.\nTime alone made his best work."
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Εγωιστής.",
+        "avant": [
+          "Ο Ντομπινί ζωγράφιζε ποτάμια από ένα πλωτό εργαστήρι.\nΟ χρόνος μόνος έβγαλε τα καλύτερά του έργα."
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Egoísta.",
+        "avant": [
+          "Daubigny pintaba ríos desde un taller flotante.\nEl tiempo a solas dio su mejor obra."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Egoista.",
+        "avant": [
+          "Daubigny dipingeva i fiumi da uno studio galleggiante.\nIl tempo da solo diede le sue opere migliori."
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Önző.",
+        "avant": [
+          "Daubigny egy úszó műteremből festett folyókat.\nA magány hozta a legjobb műveit."
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Sebičan.",
+        "avant": [
+          "Dobinji je slikao reke iz plutajućeg ateljea.\nVreme provedeno sam dalo mu je najbolja dela."
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Egoísta.",
+        "avant": [
+          "Daubigny pintava rios de um ateliê flutuante.\nO tempo sozinho deu sua melhor obra."
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Sebecký.",
+        "avant": [
+          "Daubigny maľoval rieky z plávajúceho ateliéru.\nČas o samote mu dal najlepšie diela."
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "de": {
+        "titre": "Egoistisch.",
+        "avant": [
+          "Daubigny malte Flüsse von einem schwimmenden Atelier aus.\nZeit allein brachte seine besten Werke hervor."
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "lv": {
+        "titre": "Savtīgs.",
+        "avant": [
+          "Dobinji gleznoja upes no peldošas darbnīcas.\nLaiks vienatnē radīja viņa labākos darbus."
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "cs": {
+        "titre": "Sobecký.",
+        "avant": [
+          "Daubigny maloval řeky z plovoucího ateliéru.\nČas o samotě mu dal nejlepší díla."
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "pl": {
+        "titre": "Egoista.",
+        "avant": [
+          "Daubigny malował rzeki z pływającej pracowni.\nCzas w samotności dał mu najlepsze dzieła."
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Sebičan.",
+        "avant": [
+          "Daubigny je slikao rijeke s plutajućeg ateljea.\nVrijeme provedeno sam dalo mu je najbolja djela."
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Savanaudis.",
+        "avant": [
+          "Dobinji tapė upes iš plaukiojančios dirbtuvės.\nLaikas vienumoje padovanojo jo geriausius darbus."
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Égoïste.",
+        "avant": [
+          "Daubigny peignait les rivières depuis un atelier flottant.\nLe temps passé seul a donné ses meilleures œuvres."
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Itsekäs.",
+        "avant": [
+          "Daubigny maalasi jokia kelluvasta ateljeesta.\nYksinolo antoi hänen parhaat työnsä."
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Егоист.",
+        "avant": [
+          "Добини рисувал реки от плаваща работилница.\nВремето насаме му дало най-добрите творби."
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "Självisk.",
+        "avant": [
+          "Daubigny målade floder från en flytande ateljé.\nTiden ensam gav hans bästa verk."
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
+      },
+      "es": {
+        "titre": "Egoísta.",
+        "avant": [
+          "Daubigny pintaba ríos desde un taller flotante.\nEl tiempo a solas dio su mejor obra."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Hard to get.",
+        "paragraphes": [
+          "Maybe you have standards.\nThat's allowed.",
+          "Just make sure she can still reach you."
+        ]
+      },
+      "el": {
+        "titre": "Δυσκολοκατάκτητος.",
+        "paragraphes": [
+          "Ίσως έχεις κριτήρια.\nΕπιτρέπεται.",
+          "Φρόντισε μόνο να μπορεί ακόμη να σε βρει."
+        ]
+      },
+      "es-419": {
+        "titre": "Difícil de conseguir.",
+        "paragraphes": [
+          "Quizás tienes estándares.\nEstá permitido.",
+          "Solo asegúrate de que aún pueda encontrarte."
+        ]
+      },
+      "it": {
+        "titre": "Difficile da conquistare.",
+        "paragraphes": [
+          "Forse hai degli standard.\nÈ permesso.",
+          "Assicurati solo che possa ancora raggiungerti."
+        ]
+      },
+      "hu": {
+        "titre": "Nehezen megkapható.",
+        "paragraphes": [
+          "Talán vannak elvárásaid.\nEz rendben van.",
+          "Csak figyelj rá, hogy még elérhessen."
+        ]
+      },
+      "sr": {
+        "titre": "Teško dostupan.",
+        "paragraphes": [
+          "Možda imaš standarde.\nTo je dozvoljeno.",
+          "Samo se postaraj da te još može dosegnuti."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Difícil de conquistar.",
+        "paragraphes": [
+          "Talvez você tenha padrões.\nIsso é permitido.",
+          "Só garanta que ela ainda consiga te alcançar."
+        ]
+      },
+      "sk": {
+        "titre": "Ťažko dostupný.",
+        "paragraphes": [
+          "Možno máš nároky.\nJe to dovolené.",
+          "Len sa postaraj, aby ťa stále mohla zastihnúť."
+        ]
+      },
+      "de": {
+        "titre": "Schwer zu kriegen.",
+        "paragraphes": [
+          "Vielleicht hast du Ansprüche.\nDas ist erlaubt.",
+          "Sorg nur dafür, dass sie dich noch erreicht."
+        ]
+      },
+      "lv": {
+        "titre": "Grūti iegūstams.",
+        "paragraphes": [
+          "Varbūt tev ir prasības.\nTas ir atļauts.",
+          "Tikai raugies, lai viņa tevi vēl var sasniegt."
+        ]
+      },
+      "cs": {
+        "titre": "Těžko dostupný.",
+        "paragraphes": [
+          "Možná máš nároky.\nJe to dovoleno.",
+          "Jen se postarej, aby tě pořád zastihla."
+        ]
+      },
+      "pl": {
+        "titre": "Trudny do zdobycia.",
+        "paragraphes": [
+          "Może masz standardy.\nWolno.",
+          "Dopilnuj tylko, żeby nadal mogła się z tobą skontaktować."
+        ]
+      },
+      "hr": {
+        "titre": "Teško dostupan.",
+        "paragraphes": [
+          "Možda imaš standarde.\nDopušteno je.",
+          "Samo pazi da te još može dobiti."
+        ]
+      },
+      "lt": {
+        "titre": "Sunkiai pasiekiamas.",
+        "paragraphes": [
+          "Gal turi standartus.\nLeidžiama.",
+          "Tik pasirūpink, kad ji vis dar galėtų tave pasiekti."
+        ]
+      },
+      "fr": {
+        "titre": "Difficile à avoir.",
+        "paragraphes": [
+          "Peut-être que tu as des exigences.\nC'est permis.",
+          "Assure-toi juste qu'elle puisse encore te joindre."
+        ]
+      },
+      "fi": {
+        "titre": "Vaikeasti tavoitettava.",
+        "paragraphes": [
+          "Ehkä sinulla on vaatimuksia.\nSe on sallittua.",
+          "Huolehdi vain, että hän yhä tavoittaa sinut."
+        ]
+      },
+      "bg": {
+        "titre": "Труден за спечелване.",
+        "paragraphes": [
+          "Може би имаш изисквания.\nПозволено е.",
+          "Просто се увери, че тя още може да те намери."
+        ]
+      },
+      "sv": {
+        "titre": "Svårfångad.",
+        "paragraphes": [
+          "Kanske har du krav.\nDet är tillåtet.",
+          "Se bara till att hon fortfarande når dig."
+        ]
+      },
+      "es": {
+        "titre": "Difícil de conseguir.",
+        "paragraphes": [
+          "Quizás tienes estándares.\nEstá permitido.",
+          "Solo asegúrate de que aún pueda encontrarte."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Mean.",
+        "paragraphes": [
+          "Maybe you said no\nand didn't soften it.",
+          "Be firm and kind.\nYou can be both."
+        ]
+      },
+      "el": {
+        "titre": "Αγενής.",
+        "paragraphes": [
+          "Ίσως είπες όχι\nχωρίς να το μαλακώσεις.",
+          "Να είσαι σταθερός και ευγενικός.\nΜπορείς και τα δύο."
+        ]
+      },
+      "es-419": {
+        "titre": "Grosero.",
+        "paragraphes": [
+          "Quizás dijiste que no\nsin suavizarlo.",
+          "Sé firme y amable.\nPuedes ser ambas cosas."
+        ]
+      },
+      "it": {
+        "titre": "Scortese.",
+        "paragraphes": [
+          "Forse hai detto di no\nsenza addolcirlo.",
+          "Sii fermo e gentile.\nPuoi essere entrambe le cose."
+        ]
+      },
+      "hu": {
+        "titre": "Goromba.",
+        "paragraphes": [
+          "Talán nemet mondtál,\nés nem puhítottad meg.",
+          "Légy határozott és kedves.\nMindkettő megy."
+        ]
+      },
+      "sr": {
+        "titre": "Grub.",
+        "paragraphes": [
+          "Možda si rekao ne\nbez da to ublažiš.",
+          "Budi čvrst i ljubazan.\nMožeš oboje."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Grosso.",
+        "paragraphes": [
+          "Talvez você tenha dito não\nsem suavizar.",
+          "Seja firme e gentil.\nVocê pode ser os dois."
+        ]
+      },
+      "sk": {
+        "titre": "Drsný.",
+        "paragraphes": [
+          "Možno si povedal nie\nbez zmäkčenia.",
+          "Buď pevný a milý.\nMôžeš byť oboje."
+        ]
+      },
+      "de": {
+        "titre": "Unfreundlich.",
+        "paragraphes": [
+          "Vielleicht hast du Nein gesagt\nund es nicht abgemildert.",
+          "Sei klar und freundlich.\nDu kannst beides."
+        ]
+      },
+      "lv": {
+        "titre": "Skarbs.",
+        "paragraphes": [
+          "Varbūt tu pateici nē\nun nepamīkstināji.",
+          "Esi stingrs un laipns.\nTu vari būt abi."
+        ]
+      },
+      "cs": {
+        "titre": "Drsný.",
+        "paragraphes": [
+          "Možná jsi řekl ne\na nezjemnil to.",
+          "Buď pevný a milý.\nMůžeš být obojí."
+        ]
+      },
+      "pl": {
+        "titre": "Szorstki.",
+        "paragraphes": [
+          "Może powiedziałeś nie\nbez łagodzenia.",
+          "Bądź stanowczy i miły.\nMożesz być oboma."
+        ]
+      },
+      "hr": {
+        "titre": "Grub.",
+        "paragraphes": [
+          "Možda si rekao ne\nbez ublažavanja.",
+          "Budi čvrst i ljubazan.\nMožeš oboje."
+        ]
+      },
+      "lt": {
+        "titre": "Šiurkštus.",
+        "paragraphes": [
+          "Gal pasakei ne\nir nepaminkštinai.",
+          "Būk tvirtas ir malonus.\nGali būti abiejų."
+        ]
+      },
+      "fr": {
+        "titre": "Dur.",
+        "paragraphes": [
+          "Peut-être que tu as dit non\nsans l'adoucir.",
+          "Sois ferme et gentil.\nTu peux être les deux."
+        ]
+      },
+      "fi": {
+        "titre": "Töykeä.",
+        "paragraphes": [
+          "Ehkä sanoit ei\netkä pehmentänyt sitä.",
+          "Ole napakka ja ystävällinen.\nVoit olla molempia."
+        ]
+      },
+      "bg": {
+        "titre": "Груб.",
+        "paragraphes": [
+          "Може би си казал не\nбез да го смекчиш.",
+          "Бъди твърд и мил.\nМожеш и двете."
+        ]
+      },
+      "sv": {
+        "titre": "Burdus.",
+        "paragraphes": [
+          "Kanske sa du nej\nutan att mjuka upp det.",
+          "Var bestämd och vänlig.\nDu kan vara båda."
+        ]
+      },
+      "es": {
+        "titre": "Grosero.",
+        "paragraphes": [
+          "Quizás dijiste que no\nsin suavizarlo.",
+          "Sé firme y amable.\nPuedes ser ambas cosas."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Her words are information,\nnot a verdict.",
+          "**A boy defends himself.**\n**A man listens, then decides.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Τα λόγια της είναι πληροφορία,\nόχι ετυμηγορία.",
+          "**Το αγόρι αμύνεται.**\n**Ο άντρας ακούει και μετά αποφασίζει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sus palabras son información,\nno un veredicto.",
+          "**Un chico se defiende.**\n**Un hombre escucha y luego decide.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Le sue parole sono informazione,\nnon un verdetto.",
+          "**Un ragazzo si difende.**\n**Un uomo ascolta, poi decide.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A szavai információ,\nnem ítélet.",
+          "**A fiú védekezik.**\n**A férfi meghallgat, aztán dönt.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Njene reči su informacija,\na ne presuda.",
+          "**Dečak se brani.**\n**Muškarac sluša, pa odlučuje.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "As palavras dela são informação,\nnão um veredito.",
+          "**Um garoto se defende.**\n**Um homem ouve e depois decide.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Jej slová sú informácia,\nnie rozsudok.",
+          "**Chlapec sa bráni.**\n**Muž počúva a potom rozhodne.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Ihre Worte sind eine Information,\nkein Urteil.",
+          "**Ein Junge verteidigt sich.**\n**Ein Mann hört zu und entscheidet dann.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Viņas vārdi ir informācija,\nnevis spriedums.",
+          "**Zēns aizstāvas.**\n**Vīrs uzklausa, tad lemj.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Její slova jsou informace,\nne rozsudek.",
+          "**Kluk se brání.**\n**Muž naslouchá a pak rozhodne.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Jej słowa to informacja,\nnie wyrok.",
+          "**Chłopiec się broni.**\n**Mężczyzna słucha, a potem decyduje.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Njezine riječi su informacija,\nnije presuda.",
+          "**Dječak se brani.**\n**Muškarac sluša, pa odlučuje.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Jos žodžiai – tai informacija,\no ne nuosprendis.",
+          "**Berniukas gina save.**\n**Vyras išklauso, tada nusprendžia.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Ses mots sont une information,\npas un verdict.",
+          "**Un garçon se défend.**\n**Un homme écoute, puis décide.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Hänen sanansa ovat tietoa,\neivät tuomio.",
+          "**Poika puolustautuu.**\n**Mies kuuntelee ja päättää sitten.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Думите ѝ са информация,\nне присъда.",
+          "**Момчето се защитава.**\n**Мъжът изслушва, после решава.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Hennes ord är information,\ninte en dom.",
+          "**En pojke försvarar sig.**\n**En man lyssnar, sedan bestämmer han.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sus palabras son información,\nno un veredicto.",
+          "**Un chico se defiende.**\n**Un hombre escucha y luego decide.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

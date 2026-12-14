@@ -1,0 +1,295 @@
+{
+ "id": "bn-041",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@basarc.fr/photo/7714660836534537511",
+ "source": {
+  "url": "https://www.tiktok.com/@basarc.fr/photo/7714660836534537511",
+  "vues": 120200,
+  "publie_le": "2026-12-02",
+  "accroche": "Les sports qui te rendent beau."
+ },
+ "titre": {
+  "en": "sports that make you more attractive",
+  "hu": "sportok, amik vonzóbbá tesznek",
+  "it": "sport che ti rendono più attraente",
+  "de": "sportarten, die dich attraktiver machen",
+  "el": "αθλήματα που σε κάνουν πιο ελκυστικό",
+  "ro": "sporturi care te fac mai atrăgător",
+  "tr": "seni daha çekici yapan sporlar",
+  "es-419": "deportes que te hacen más atractivo",
+  "pl": "sporty, które czynią cię bardziej atrakcyjnym",
+  "sr": "sportovi koji te čine privlačnijim"
+ },
+ "legendes": {
+  "en": "which one do you play? #sport #glowupformen #rugby #swimming #tipsformen",
+  "hu": "te melyiket űzöd? #sport #glowupformen #rugby #swimming #tipsformen",
+  "it": "tu quale pratichi? #sport #glowupformen #rugby #swimming #tipsformen",
+  "de": "welchen machst du? #sport #glowupformen #rugby #swimming #tipsformen",
+  "el": "εσύ ποιο κάνεις; #sport #glowupformen #rugby #swimming #tipsformen",
+  "ro": "tu pe care îl practici? #sport #glowupformen #rugby #swimming #tipsformen",
+  "tr": "sen hangisini yapıyorsun? #sport #glowupformen #rugby #swimming #tipsformen",
+  "es-419": "¿tú cuál practicas? #sport #glowupformen #rugby #swimming #tipsformen",
+  "pl": "a ty który trenujesz? #sport #glowupformen #rugby #swimming #tipsformen",
+  "sr": "koji ti treniraš? #sport #glowupformen #rugby #swimming #tipsformen"
+ },
+ "musique": {
+  "titre": "Keep On Winning",
+  "url": "https://www.tiktok.com/music/keep-on-winning-7686584884982269978"
+ },
+ "notes": "Remake (0986, la règle du 6/12) du post prouvé « Les sports qui te rendent beau. » de @basarc.fr (compte modèle ajouté, 120,2 k vues, 2026-12-02), refait dans notre gabarit @built.not.born61 et en anglais d'abord : sa promesse et ses 3 sports (rugby, natation, foot US), nos images (Seedream, aucun joueur connu à la place de ses photos de sportifs) et nos mots ; sa phrase sur les hormones de croissance n'est pas reprise (pas sûre). La slide Calyra s'ajoute en conseil 3 (pods/CALYRA.md). Son son d'origine (original sound) remplacé par un son de @built.not.born61. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-41.png",
+   "en": {
+    "titre": "SPORTS THAT MAKE\nYOU MORE\nATTRACTIVE."
+   },
+   "hu": {
+    "titre": "SPORTOK, AMIK\nVONZÓBBÁ\nTESZNEK."
+   },
+   "it": {
+    "titre": "SPORT CHE TI\nRENDONO PIÙ\nATTRAENTE."
+   },
+   "de": {
+    "titre": "SPORTARTEN, DIE\nDICH ATTRAKTIVER\nMACHEN."
+   },
+   "el": {
+    "titre": "ΑΘΛΗΜΑΤΑ ΠΟΥ ΣΕ\nΚΑΝΟΥΝ ΠΙΟ\nΕΛΚΥΣΤΙΚΟ."
+   },
+   "ro": {
+    "titre": "SPORTURI CARE\nTE FAC MAI\nATRĂGĂTOR."
+   },
+   "tr": {
+    "titre": "SENİ DAHA\nÇEKİCİ YAPAN\nSPORLAR."
+   },
+   "es-419": {
+    "titre": "DEPORTES QUE TE\nHACEN MÁS\nATRACTIVO."
+   },
+   "pl": {
+    "titre": "SPORTY, KTÓRE\nCZYNIĄ CIĘ BARDZIEJ\nATRAKCYJNYM."
+   },
+   "sr": {
+    "titre": "SPORTOVI KOJI\nTE ČINE\nPRIVLAČNIJIM."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ballon-rugby.png",
+   "mode": "objet",
+   "taille": 360,
+   "en": {
+    "titre": "1. Rugby",
+    "texte": "Sprints, tackles and lifting build a thick, strong frame. Playing in a team builds confidence too."
+   },
+   "hu": {
+    "titre": "1. Rögbi",
+    "texte": "A sprintek, a szerelések és a súlyzózás erős, vaskos alkatot építenek. A csapatjáték az önbizalmadat is növeli."
+   },
+   "it": {
+    "titre": "1. Rugby",
+    "texte": "Scatti, placcaggi e pesi costruiscono un fisico robusto e forte. Giocare in squadra aumenta anche la sicurezza."
+   },
+   "de": {
+    "titre": "1. Rugby",
+    "texte": "Sprints, Tackles und Krafttraining bauen einen breiten, starken Körper. Das Teamspiel stärkt auch dein Selbstvertrauen."
+   },
+   "el": {
+    "titre": "1. Ράγκμπι",
+    "texte": "Σπριντ, τάκλιν και βάρη χτίζουν γεροδεμένο, δυνατό σώμα. Το ομαδικό παιχνίδι χτίζει και αυτοπεποίθηση."
+   },
+   "ro": {
+    "titre": "1. Rugby",
+    "texte": "Sprinturile, placajele și forța construiesc un corp masiv și puternic. Jocul în echipă îți dă și încredere."
+   },
+   "tr": {
+    "titre": "1. Ragbi",
+    "texte": "Sprintler, mücadeleler ve ağırlık çalışması sağlam, güçlü bir vücut yapar. Takım oyunu özgüvenini de artırır."
+   },
+   "es-419": {
+    "titre": "1. Rugby",
+    "texte": "Sprints, tacleadas y pesas construyen un cuerpo fuerte y ancho. Jugar en equipo también te da confianza."
+   },
+   "pl": {
+    "titre": "1. Rugby",
+    "texte": "Sprinty, szarże i siłownia budują masywną, silną sylwetkę. Gra w drużynie buduje też pewność siebie."
+   },
+   "sr": {
+    "titre": "1. Ragbi",
+    "texte": "Sprintevi, obaranja i tegovi grade krupno, snažno telo. Igra u timu gradi i samopouzdanje."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/lunettes-natation.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "2. Swimming",
+    "texte": "It works your back and shoulders, which gives you a V-shaped silhouette. And it is easy on your joints."
+   },
+   "hu": {
+    "titre": "2. Úszás",
+    "texte": "Dolgoztatja a hátad és a vállad, ettől lesz V alakú a felsőtested. Ráadásul kíméli az ízületeket."
+   },
+   "it": {
+    "titre": "2. Nuoto",
+    "texte": "Lavora su schiena e spalle e ti dà una silhouette a V. E non affatica le articolazioni."
+   },
+   "de": {
+    "titre": "2. Schwimmen",
+    "texte": "Es trainiert Rücken und Schultern und sorgt für eine V-Form. Und es schont die Gelenke."
+   },
+   "el": {
+    "titre": "2. Κολύμβηση",
+    "texte": "Δουλεύει πλάτη και ώμους και σου δίνει σιλουέτα σε σχήμα V. Και είναι ήπια για τις αρθρώσεις."
+   },
+   "ro": {
+    "titre": "2. Înot",
+    "texte": "Lucrează spatele și umerii și îți dă o siluetă în V. Și e blând cu articulațiile."
+   },
+   "tr": {
+    "titre": "2. Yüzme",
+    "texte": "Sırtını ve omuzlarını çalıştırır, sana V şeklinde bir vücut verir. Üstelik eklemlerini yormaz."
+   },
+   "es-419": {
+    "titre": "2. Natación",
+    "texte": "Trabaja espalda y hombros, lo que te da una silueta en V. Y cuida tus articulaciones."
+   },
+   "pl": {
+    "titre": "2. Pływanie",
+    "texte": "Pracują plecy i barki, co daje sylwetkę w kształcie litery V. Do tego oszczędza stawy."
+   },
+   "sr": {
+    "titre": "2. Plivanje",
+    "texte": "Radi leđa i ramena, pa dobijaš siluetu u obliku slova V. I ne opterećuje zglobove."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/shaker.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "3. Eat for your training",
+    "texte": "Training builds the shape, food reveals it. Snap your meals on the Calyra app and check you get enough protein."
+   },
+   "hu": {
+    "titre": "3. Egyél az edzéshez",
+    "texte": "Az edzés formál, az étel mutatja meg. Fotózd le az étkezéseidet a Calyra alkalmazásban, és nézd meg, elég fehérjét eszel-e."
+   },
+   "it": {
+    "titre": "3. Mangia per allenarti",
+    "texte": "L'allenamento costruisce, il cibo rivela. Fotografa i tuoi pasti nell'app Calyra e controlla di assumere abbastanza proteine."
+   },
+   "de": {
+    "titre": "3. Iss für dein Training",
+    "texte": "Training formt den Körper, Essen bringt ihn zum Vorschein. Fotografier deine Mahlzeiten in der Calyra-App und check, ob du genug Protein isst."
+   },
+   "el": {
+    "titre": "3. Φάε για την προπόνησή σου",
+    "texte": "Η προπόνηση χτίζει, το φαγητό αναδεικνύει. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες αν παίρνεις αρκετή πρωτεΐνη."
+   },
+   "ro": {
+    "titre": "3. Mănâncă pentru antrenament",
+    "texte": "Antrenamentul construiește, mâncarea scoate la iveală. Fotografiază-ți mesele în aplicația Calyra și verifică dacă iei destule proteine."
+   },
+   "tr": {
+    "titre": "3. Antrenmanına göre ye",
+    "texte": "Antrenman şekli verir, yemek ortaya çıkarır. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve yeterli protein alıp almadığını kontrol et."
+   },
+   "es-419": {
+    "titre": "3. Come para entrenar",
+    "texte": "El entrenamiento construye, la comida lo revela. Tómale foto a tus comidas en la app Calyra y revisa que comas suficiente proteína."
+   },
+   "pl": {
+    "titre": "3. Jedz pod trening",
+    "texte": "Trening buduje sylwetkę, jedzenie ją odsłania. Rób zdjęcia posiłków w aplikacji Calyra i sprawdzaj, czy jesz dość białka."
+   },
+   "sr": {
+    "titre": "3. Jedi za trening",
+    "texte": "Trening gradi oblik, hrana ga otkriva. Slikaj obroke u aplikaciji Calyra i proveri da li unosiš dovoljno proteina."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/casque-foot.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "4. American football",
+    "texte": "Explosive sprints and heavy lifting build an athletic body. Plus, it has a lot of aura."
+   },
+   "hu": {
+    "titre": "4. Amerikai futball",
+    "texte": "A robbanékony sprintek és a nehéz súlyok atletikus testet építenek. Ráadásul nagy kisugárzása van."
+   },
+   "it": {
+    "titre": "4. Football americano",
+    "texte": "Scatti esplosivi e carichi pesanti costruiscono un fisico atletico. In più, ha tantissima aura."
+   },
+   "de": {
+    "titre": "4. American Football",
+    "texte": "Explosive Sprints und schweres Krafttraining bauen einen athletischen Körper. Und es hat jede Menge Aura."
+   },
+   "el": {
+    "titre": "4. Αμερικάνικο φούτμπολ",
+    "texte": "Εκρηκτικά σπριντ και βαριά βάρη χτίζουν αθλητικό σώμα. Και έχει τρομερή αύρα."
+   },
+   "ro": {
+    "titre": "4. Fotbal american",
+    "texte": "Sprinturile explozive și greutățile mari construiesc un corp atletic. Plus, are o grămadă de aură."
+   },
+   "tr": {
+    "titre": "4. Amerikan futbolu",
+    "texte": "Patlayıcı sprintler ve ağır kaldırışlar atletik bir vücut yapar. Üstelik müthiş bir havası var."
+   },
+   "es-419": {
+    "titre": "4. Fútbol americano",
+    "texte": "Sprints explosivos y pesas pesadas construyen un cuerpo atlético. Además, tiene muchísima aura."
+   },
+   "pl": {
+    "titre": "4. Futbol amerykański",
+    "texte": "Wybuchowe sprinty i ciężkie ciężary budują atletyczne ciało. Do tego ma ogromną aurę."
+   },
+   "sr": {
+    "titre": "4. Američki fudbal",
+    "texte": "Eksplozivni sprintevi i teški tegovi grade atletsko telo. Plus, ima mnogo aure."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-9.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

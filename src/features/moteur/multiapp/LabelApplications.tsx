@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 
 import {
   definirApplicationsLabel,
+  definirFinAppLabel,
   definirSeuilPertinenceLabel,
   type ApplicationMulti,
   type LienLabelApplicationRow,
@@ -69,6 +70,11 @@ export function LabelApplications({
     onSuccess: () => qc.invalidateQueries({ queryKey: ["label-applications"] }),
   });
 
+  const fin = useMutation({
+    mutationFn: (v: { applicationId: string; actif: boolean }) => definirFinAppLabel(labelId, v.applicationId, v.actif),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ["label-applications"] }),
+  });
+
   const basculer = (applicationId: string) => {
     const r = basculerApplicationLabel(labelId, liens, applicationId);
     if (!r.ok) {
@@ -83,6 +89,8 @@ export function LabelApplications({
   const appsServies = applications.filter((a) => servies.includes(a.id));
   const seuilDe = (applicationId: string) =>
     liens.find((l) => l.label_id === labelId && l.application_id === applicationId)?.pertinence_min ?? 50;
+  const finDe = (applicationId: string) =>
+    Boolean(liens.find((l) => l.label_id === labelId && l.application_id === applicationId)?.fin_app);
 
   return (
     <div className="space-y-1.5">
@@ -152,11 +160,31 @@ export function LabelApplications({
                 />
               </label>
             ))}
+          {appsServies
+            .filter((a) => a.id !== ID_SOPHIA)
+            .map((app) => (
+              <label
+                key={`fin-${app.id}`}
+                className="flex items-center gap-1 text-[10px] text-muted-foreground"
+                title={t("multiApp.labels.finAppAide", { app: nomApplication(app) })}
+              >
+                <input
+                  type="checkbox"
+                  checked={finDe(app.id)}
+                  disabled={fin.isPending}
+                  aria-label={t("multiApp.labels.finApp", { app: nomApplication(app) })}
+                  className="size-3"
+                  onChange={(e) => fin.mutate({ applicationId: app.id, actif: e.target.checked })}
+                />
+                {t("multiApp.labels.finApp", { app: nomApplication(app) })}
+              </label>
+            ))}
         </div>
       )}
       {refus && <p className="text-[11px] text-destructive">{refus}</p>}
       {definir.isError && <p className="text-[11px] text-destructive">{messageErreur(definir.error)}</p>}
       {seuil.isError && <p className="text-[11px] text-destructive">{messageErreur(seuil.error)}</p>}
+      {fin.isError && <p className="text-[11px] text-destructive">{messageErreur(fin.error)}</p>}
     </div>
   );
 }

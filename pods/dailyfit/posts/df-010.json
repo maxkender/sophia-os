@@ -1,0 +1,313 @@
+{
+  "id": "df-010",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622971294790995220",
+    "vues": 79000,
+    "publie_le": "2026-03-30",
+    "accroche": "Signs your Belly isn’t Fat (it’s bloating)"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7622971294790995220",
+  "titre": {
+    "en": "Signs your Belly isn’t Fat (it’s bloating)",
+    "sr": "Znaci da stomak nije salo (to je nadutost)",
+    "hu": "Jelek, hogy a hasad nem zsír (hanem puffadás)",
+    "it": "Segnali che la pancia non è grasso (è gonfiore)",
+    "pt-BR": "Sinais de que a barriga não é gordura (é inchaço)",
+    "ro": "Semne că burta nu e grăsime (e balonare)",
+    "el": "Σημάδια ότι η κοιλιά δεν είναι λίπος (είναι φούσκωμα)"
+  },
+  "legendes": {
+    "en": "This is why your belly isn’t always the same size.\n\n#bloating #guthealth",
+    "sr": "Zato tvoj stomak nije uvek iste veličine.\n\n#nadutost #zdravljecreva",
+    "hu": "Ezért nem mindig ugyanakkora a hasad.\n\n#puffadás #bélegészség",
+    "it": "Ecco perché la tua pancia non è sempre uguale.\n\n#gonfiore #saluteintestinale",
+    "pt-BR": "É por isso que sua barriga nem sempre tem o mesmo tamanho.\n\n#inchaço #saudeintestinal",
+    "ro": "De asta burta ta nu are mereu aceeași mărime.\n\n#balonare #sanatateintestinala",
+    "el": "Γι’ αυτό η κοιλιά σου δεν έχει πάντα το ίδιο μέγεθος.\n\n#φούσκωμα #υγείαεντέρου"
+  },
+  "musique": {
+    "titre": "Little Things - Adrián Berenguer",
+    "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+  },
+  "images": {
+    "images/source/7622971294790995220/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622971294790995220",
+      "slide": 1
+    },
+    "images/source/7622971294790995220/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622971294790995220",
+      "slide": 2
+    },
+    "images/source/7622971294790995220/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622971294790995220",
+      "slide": 3
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7622971294790995220/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7622971294790995220",
+      "slide": 4
+    }
+  },
+  "notes": "Son « Signs your Belly isn’t Fat (it’s bloating) » (79 k vues, 30/03). Ses 4 premières slides au pixel près (sa 5e, son logo « Daily Fit Foodies », n’est pas reprise : son nom n’apparaît jamais), son texte retiré sans IA (FSR) et réécrit à ses polices (ses points sans phrase). Un point ajouté au milieu (03, la slide Calyra, celui de df-001) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Son point 03 renuméroté 04. Aucune promesse ni conseil médical. 7 langues traduites à la main (11/12).",
+  "slides": [
+    {
+      "image": "images/source/7622971294790995220/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            95,
+            212,
+            890,
+            375
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 229,
+        "bas": 600,
+        "titre": {
+          "en": "Signs your Belly isn’t Fat",
+          "sr": "Znaci da stomak nije salo",
+          "hu": "Jelek, hogy a hasad nem zsír",
+          "it": "Segnali che la pancia non è grasso",
+          "pt-BR": "Sinais de que a barriga não é gordura",
+          "ro": "Semne că burta nu e grăsime",
+          "el": "Σημάδια ότι η κοιλιά δεν είναι λίπος"
+        },
+        "sous_titre": {
+          "en": "(it’s bloating)",
+          "sr": "(to je nadutost)",
+          "hu": "(hanem puffadás)",
+          "it": "(è gonfiore)",
+          "pt-BR": "(é inchaço)",
+          "ro": "(e balonare)",
+          "el": "(είναι φούσκωμα)"
+        },
+        "mise": {
+          "taille": 120,
+          "largeur": 880,
+          "pas": 0.93,
+          "taille_sous": 72,
+          "largeur_sous": 960,
+          "ecart_sous": 0.35,
+          "sous_une_ligne": true
+        }
+      },
+      "fond": "images/fond/7622971294790995220/1.jpg"
+    },
+    {
+      "image": "images/source/7622971294790995220/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            250
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 352,
+        "numero": "01",
+        "titre": {
+          "en": "Your clothes feel tighter after eating",
+          "sr": "Odeća ti je tesnija posle jela",
+          "hu": "Evés után szorosabb a ruhád",
+          "it": "I vestiti stringono dopo mangiato",
+          "pt-BR": "A roupa aperta depois de comer",
+          "ro": "Hainele te strâng după masă",
+          "el": "Τα ρούχα σε σφίγγουν μετά το φαγητό"
+        },
+        "mise": {
+          "titre_haut": 93,
+          "taille_titre": 75,
+          "pas_titre": 1.04,
+          "largeur_titre": 800
+        }
+      },
+      "fond": "images/fond/7622971294790995220/2.jpg"
+    },
+    {
+      "image": "images/source/7622971294790995220/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            235
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 336,
+        "numero": "02",
+        "titre": {
+          "en": "You get gassy later in the day",
+          "sr": "Kasnije tokom dana imaš gasove",
+          "hu": "Napközben később gázos leszel",
+          "it": "Ti riempi d’aria più tardi nella giornata",
+          "pt-BR": "Fica com gases mais tarde no dia",
+          "ro": "Ai gaze mai târziu în zi",
+          "el": "Έχεις αέρια αργότερα μέσα στη μέρα"
+        },
+        "mise": {
+          "titre_haut": 76,
+          "taille_titre": 75,
+          "pas_titre": 1.04,
+          "largeur_titre": 800
+        }
+      },
+      "fond": "images/fond/7622971294790995220/3.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 760,
+        "numero": "03",
+        "titre": {
+          "en": "Bloated after carb-heavy meals",
+          "sr": "Nadutost posle mnogo ugljenih hidrata",
+          "hu": "Puffadás szénhidrátdús étkezés után",
+          "it": "Gonfiore dopo pasti ricchi di carboidrati",
+          "pt-BR": "Inchaço depois de muito carboidrato",
+          "ro": "Balonare după mese bogate în carbohidrați",
+          "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        }
+      },
+      "calyra": {
+        "x": 160,
+        "y": 810,
+        "largeur": 760,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7622971294790995220/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            265
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 366,
+        "numero": "04",
+        "titre": {
+          "en": "Visible belly usually at night",
+          "sr": "Stomak se vidi, obično uveče",
+          "hu": "Látható has, főleg este",
+          "it": "Pancia visibile, di solito la sera",
+          "pt-BR": "Barriga visível, geralmente à noite",
+          "ro": "Burtă vizibilă, de obicei seara",
+          "el": "Ορατή κοιλιά, συνήθως το βράδυ"
+        },
+        "mise": {
+          "titre_haut": 107,
+          "taille_titre": 75,
+          "pas_titre": 1.04,
+          "largeur_titre": 800
+        }
+      },
+      "fond": "images/fond/7622971294790995220/4.jpg"
+    }
+  ]
+}

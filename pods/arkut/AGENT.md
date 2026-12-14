@@ -134,7 +134,39 @@ sortie affichée.
    déposé le 09/12 dans les 7 langues). Puis la liste de `npm run boite`
    (« goals so big » 1,6 M : sa couverture est un graffiti dessiné sur la
    photo et sa slide 5 un tweet : voir « Ce qu'on garde, ce qu'on retire »).
+   Faits le 10/12 : **ak-002** « goals so big » (sa couverture graffiti
+   remplacée par son tweet en carte), **ak-003** « make it big », **ak-004**
+   « love & inspiration », **ak-005** « everytime I close my eyes » (sa carte
+   aux lettres déchiquetées sautée), **ak-006** « believe in u ».
+   Faits le 11/12 : **ak-007** « everything is a win » (@aleo.g, compte
+   modèle ajouté), **ak-008** « don't trade your authenticity », **ak-009**
+   « inspired by the fear of being average », **ak-010** « create it » (sa
+   couverture lettrée remplacée par son tweet en carte).
+   Faits le 12/12 : **ak-011** « in the end » (@aleo.g), **ak-012** « it's
+   your life, remember? » (sa couverture « KEEP BELIEVING » sautée, sa slide 5
+   en couverture), **ak-013** « never satisfied », **ak-014** « idk i just have
+   this crazy faith ». **« you create you »** (7706016684162682125) attend :
+   son lettrage peint épais laisse des fantômes à l'effacement ; à refaire
+   quand l'atelier saura recouvrir son fond peint proprement.
+   Faits le 13/12 : **ak-015** « only dead fish go with the flow », **ak-016**
+   « cause you're free », **ak-017** « just dream » (« you create you » attend
+   toujours).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
+   sous-titre décentré : `x` (son centre) sur `sous-titre`.
+   Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;
+   un sous-titre coloré : `couleur` sur `sous-titre`.
+   Un texte foncé sur fond clair (sa carte manuscrite) : `effacer` avec
+   `sombre: true` ; plusieurs zones ou plusieurs textes sur une slide (ses deux
+   sous-titres de Suits, une carte et son tampon) : des tableaux. Ses
+   sous-titres gras : `police: "InterGras"` ; sa carte grasse en dégradé :
+   `police: "InterTresGras"`, `degrade: [haut, bas]` (Inter, SIL OFL 1.1).
+   Ses cartes bleues et ses tweets : `aplat` (son bleu, son blanc ou son noir
+   exact sur la bande) puis `texte: { style: "libre", … }` (Arimo, `etroit`,
+   `alignement` gauche / centre / justifie, `couleur`, `x`, `taille`,
+   `interligne` ; la taille baisse seule quand une langue est plus longue).
+   Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
+   deux ou trois fois pour un texte bien lisible.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 

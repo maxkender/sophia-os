@@ -42,7 +42,8 @@
     "lt": "Kaip pakviesti ją pasimatyti kaip vyras.",
     "fr": "Comment lui proposer un rendez-vous en homme.",
     "fi": "Näin kutsut hänet treffeille kuin mies.",
-    "bg": "Как да я поканиш на среща като мъж."
+    "bg": "Как да я поканиш на среща като мъж.",
+    "sv": "Så bjuder du ut henne som en man."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #askherout ",
@@ -64,7 +65,8 @@
     "lt": "#pasimatymai #patarimaivyrams #santykiai ",
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
-    "bg": "#срещи #съветизамъже #връзки "
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -128,6 +130,9 @@
       },
       "bg": {
         "titre": "КАК ДА Я ПОКАНИШ\nНА СРЕЩА\nКАТО МЪЖ."
+      },
+      "sv": {
+        "titre": "SÅ BJUDER DU UT\nHENNE SOM\nEN MAN."
       }
     },
     {
@@ -271,6 +276,13 @@
           "**Вместо:**\n„Ще се видим ли някой ден?”",
           "**Напиши:**\n„Кафе в събота в 11? Знам добро място.”"
         ]
+      },
+      "sv": {
+        "titre": "Var specifik.",
+        "paragraphes": [
+          "**I stället för:**\n”Vill du hänga någon gång?”",
+          "**Säg:**\n”Kaffe på lördag klockan 11?\nJag känner till ett bra ställe.”"
+        ]
       }
     },
     {
@@ -413,6 +425,13 @@
         "paragraphes": [
           "**Вместо:**\n„хаха да се оженим хаха”",
           "**Напиши:**\n„Харесва ми да говоря с теб. Да го направим на живо.”"
+        ]
+      },
+      "sv": {
+        "titre": "Göm dig inte bakom skämt.",
+        "paragraphes": [
+          "**I stället för:**\n”haha vi borde typ gifta oss lol”",
+          "**Säg:**\n”Jag gillar att prata med dig.\nLåt oss göra det på riktigt.”"
         ]
       }
     },
@@ -618,6 +637,16 @@
         "apres": [
           "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
         ]
+      },
+      "sv": {
+        "titre": "Bjud in henne till något på riktigt.",
+        "avant": [
+          "**I stället för:** ”Vill du hitta på något?”",
+          "**Säg:** ”Den här amerikanska målningen\nmålades i Tyskland.\nKom och se den med mig?”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -760,6 +789,13 @@
         "paragraphes": [
           "**Вместо:**\n„Защо не? Хайде.”",
           "**Напиши:**\n„Без напрежение. Ако не, всичко е наред.”"
+        ]
+      },
+      "sv": {
+        "titre": "Gör det lätt att säga nej.",
+        "paragraphes": [
+          "**I stället för:**\n”Varför inte? Kom igen.”",
+          "**Säg:**\n”Ingen press. Om inte,\när vi fortfarande bra.”"
         ]
       }
     },
@@ -904,6 +940,13 @@
           "**Вместо:**\n„Е... още ли е в сила??”",
           "**Напиши:**\n„Очаквам с нетърпение събота. Ще се видим в 11.”"
         ]
+      },
+      "sv": {
+        "titre": "Bekräfta som en man.",
+        "paragraphes": [
+          "**I stället för:**\n”Så... gäller det fortfarande??”",
+          "**Säg:**\n”Ser fram emot lördag.\nVi ses klockan 11.”"
+        ]
       }
     },
     {
@@ -1047,6 +1090,13 @@
           "Ясният въпрос е мил въпрос. Тя винаги знае накъде върви.",
           "**Момчето намеква.**\n**Мъжът пита.**"
         ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "En tydlig fråga är en vänlig fråga.\nHon vet alltid var hon har dig.",
+          "**En pojke antyder.**\n**En man frågar.**"
+        ]
       }
     },
     {
@@ -1149,6 +1199,11 @@
         "gras": "Последвай ме,",
         "milieu": " за да не пропуснеш",
         "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

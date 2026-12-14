@@ -1,0 +1,650 @@
+{
+ "id": "il-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+  "vues": 14100,
+  "publie_le": "2026-10-01",
+  "accroche": "tía, ¡tu piel está literalmente perfecta! ¿qué productos usas?"
+ },
+ "titre": {
+  "es": "tía, ¡tu piel está literalmente perfecta! ¿qué productos usas?",
+  "en": "girl, your skin is literally perfect! what products do you use?",
+  "hu": "csajszi, a bőröd szó szerint tökéletes! milyen termékeket használsz?",
+  "sr": "ženo, koža ti je bukvalno savršena! koje proizvode koristiš?",
+  "it": "amica, la tua pelle è letteralmente perfetta! che prodotti usi?",
+  "pt-BR": "amiga, sua pele tá literalmente perfeita! que produtos você usa?",
+  "ro": "fată, pielea ta e literalmente perfectă! ce produse folosești?"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #comidasaludable #habitos",
+  "en": "#glowup #skincare #healthyfood #habits",
+  "hu": "#glowup #skincare #egészségesétel #szokások",
+  "sr": "#glowup #negakože #zdravahrana #navike",
+  "it": "#glowup #skincare #mangiaresano #abitudini",
+  "pt-BR": "#glowup #skincare #comidasaudavel #habitos",
+  "ro": "#glowup #skincare #mancaresanatoasa #obiceiuri"
+ },
+ "musique": {
+  "titre": "we fell in love in october",
+  "url": "https://www.tiktok.com/music/we-fell-in-love-in-october-6711980022204205826"
+ },
+ "notes": "Remake de son post à 14 k vues (01/10). Sa couverture (son visage) remplacée par une photo de la banque (une silhouette devant une baie vitrée) ; ses émojis de la slide 6 effacés avec son texte ; sa slide 7 (une capture de son appli de skincare) retirée ; les étiquettes de marque du bas de sa slide 8 floutées ; la slide Calyra ajoutée à la fin : une salade d'avocat de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7691653052687732001/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 1
+  },
+  "images/banque/silhouette-bar-aube.jpg": {
+   "source": "banque",
+   "banque": "04ae4974-173d-4572-9aa3-78f0ae00cf1f"
+  },
+  "images/source/7691653052687732001/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 2
+  },
+  "images/source/7691653052687732001/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 3
+  },
+  "images/source/7691653052687732001/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 4
+  },
+  "images/source/7691653052687732001/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 5
+  },
+  "images/source/7691653052687732001/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 6
+  },
+  "images/source/7691653052687732001/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691653052687732001",
+   "slide": 8
+  },
+  "images/banque/salade-avocat.jpg": {
+   "source": "banque",
+   "banque": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7691653052687732001/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/silhouette-bar-aube.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      98,
+      445,
+      883,
+      134
+     ],
+     "ecrire": [
+      64,
+      461,
+      950,
+      362
+     ],
+     "taille": 44.3,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      249,
+      1379,
+      581,
+      64
+     ],
+     "ecrire": [
+      215,
+      1395,
+      648,
+      292
+     ],
+     "taille": 31.7,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "« tía, ¡tu piel está literalmente perfecta! ¿qué productos usas? »",
+    "s": "« ¡¡gracias!! espera... ¿productos? »"
+   },
+   "en": {
+    "t": "« girl, your skin is literally perfect! what products do you use? »",
+    "s": "« thank you!! wait... products? »"
+   },
+   "hu": {
+    "t": "« csajszi, a bőröd szó szerint tökéletes! milyen termékeket használsz? »",
+    "s": "« köszi!! várj... termékek? »"
+   },
+   "sr": {
+    "t": "« ženo, koža ti je bukvalno savršena! koje proizvode koristiš? »",
+    "s": "« hvala!! čekaj... proizvodi? »"
+   },
+   "it": {
+    "t": "« amica, la tua pelle è letteralmente perfetta! che prodotti usi? »",
+    "s": "« grazie!! aspetta... prodotti? »"
+   },
+   "pt-BR": {
+    "t": "« amiga, sua pele tá literalmente perfeita! que produtos você usa? »",
+    "s": "« obrigada!! espera... produtos? »"
+   },
+   "ro": {
+    "t": "« fată, pielea ta e literalmente perfectă! ce produse folosești? »",
+    "s": "« mersi!! stai... produse? »"
+   }
+  },
+  {
+   "image": "images/source/7691653052687732001/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      125,
+      383,
+      829,
+      76
+     ],
+     "ecrire": [
+      91,
+      399,
+      896,
+      304
+     ],
+     "taille": 44.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "caldo de huesos 4 veces por semana"
+   },
+   "en": {
+    "t": "bone broth 4 times a week"
+   },
+   "hu": {
+    "t": "csontleves hetente 4-szer"
+   },
+   "sr": {
+    "t": "supa od kostiju 4 puta nedeljno"
+   },
+   "it": {
+    "t": "brodo di ossa 4 volte a settimana"
+   },
+   "pt-BR": {
+    "t": "caldo de ossos 4 vezes por semana"
+   },
+   "ro": {
+    "t": "supă de oase de 4 ori pe săptămână"
+   }
+  },
+  {
+   "image": "images/source/7691653052687732001/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      106,
+      314,
+      574,
+      138
+     ],
+     "ecrire": [
+      72,
+      330,
+      642,
+      366
+     ],
+     "taille": 50.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "ensalada de zanahoria todos los días"
+   },
+   "en": {
+    "t": "carrot salad every day"
+   },
+   "hu": {
+    "t": "répasaláta minden nap"
+   },
+   "sr": {
+    "t": "salata od šargarepe svaki dan"
+   },
+   "it": {
+    "t": "insalata di carote tutti i giorni"
+   },
+   "pt-BR": {
+    "t": "salada de cenoura todo dia"
+   },
+   "ro": {
+    "t": "salată de morcovi în fiecare zi"
+   }
+  },
+  {
+   "image": "images/source/7691653052687732001/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      9,
+      1028,
+      749,
+      123
+     ],
+     "ecrire": [
+      30,
+      1044,
+      706,
+      351
+     ],
+     "taille": 39.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "500 ml de agua con semillas de chía y limón todas las mañanas"
+   },
+   "en": {
+    "t": "500 ml of water with chia seeds and lemon every morning"
+   },
+   "hu": {
+    "t": "500 ml víz chiamaggal és citrommal minden reggel"
+   },
+   "sr": {
+    "t": "500 ml vode sa semenkama čije i limunom svako jutro"
+   },
+   "it": {
+    "t": "500 ml d'acqua con semi di chia e limone ogni mattina"
+   },
+   "pt-BR": {
+    "t": "500 ml de água com chia e limão toda manhã"
+   },
+   "ro": {
+    "t": "500 ml de apă cu semințe de chia și lămâie în fiecare dimineață"
+   }
+  },
+  {
+   "image": "images/source/7691653052687732001/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      235,
+      543,
+      611,
+      139
+     ],
+     "ecrire": [
+      201,
+      559,
+      678,
+      367
+     ],
+     "taille": 46.9,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "no como nada con azúcar, solo 1 postre al mes"
+   },
+   "en": {
+    "t": "i don't eat anything with sugar, just 1 dessert a month"
+   },
+   "hu": {
+    "t": "semmi cukrosat nem eszem, csak havi 1 desszertet"
+   },
+   "sr": {
+    "t": "ne jedem ništa sa šećerom, samo 1 desert mesečno"
+   },
+   "it": {
+    "t": "non mangio niente con lo zucchero, solo 1 dolce al mese"
+   },
+   "pt-BR": {
+    "t": "não como nada com açúcar, só 1 sobremesa por mês"
+   },
+   "ro": {
+    "t": "nu mănânc nimic cu zahăr, doar 1 desert pe lună"
+   }
+  },
+  {
+   "image": "images/source/7691653052687732001/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      375,
+      320,
+      588,
+      140
+     ],
+     "ecrire": [
+      342,
+      336,
+      656,
+      368
+     ],
+     "taille": 46.5,
+     "pas": 1.3,
+     "efface": "fond"
+    }
+   ],
+   "es": {
+    "t": "mi comida habitual: salmón + aguacate"
+   },
+   "en": {
+    "t": "my usual lunch: salmon + avocado"
+   },
+   "hu": {
+    "t": "a szokásos ebédem: lazac + avokádó"
+   },
+   "sr": {
+    "t": "moj uobičajeni ručak: losos + avokado"
+   },
+   "it": {
+    "t": "il mio pranzo abituale: salmone + avocado"
+   },
+   "pt-BR": {
+    "t": "meu almoço de sempre: salmão + abacate"
+   },
+   "ro": {
+    "t": "prânzul meu obișnuit: somon + avocado"
+   }
+  },
+  {
+   "image": "images/source/7691653052687732001/8.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      560,
+      1610,
+      520,
+      310
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      318,
+      536,
+      694,
+      77
+     ],
+     "ecrire": [
+      284,
+      552,
+      762,
+      305
+     ],
+     "taille": 44.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "shot de jengibre todos los días"
+   },
+   "en": {
+    "t": "a ginger shot every day"
+   },
+   "hu": {
+    "t": "gyömbérshot minden nap"
+   },
+   "sr": {
+    "t": "šot od đumbira svaki dan"
+   },
+   "it": {
+    "t": "uno shot di zenzero tutti i giorni"
+   },
+   "pt-BR": {
+    "t": "shot de gengibre todo dia"
+   },
+   "ro": {
+    "t": "un shot de ghimbir în fiecare zi"
+   }
+  },
+  {
+   "image": "images/banque/salade-avocat.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "aw-040",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7697144584186465569",
+  "vues": 14100,
+  "publie_le": "2026-10-16",
+  "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites <3"
+ },
+ "titre": {
+  "en": "habits i picked up from girls who always look perfect",
+  "fr": "les habitudes que j'ai prises aux filles toujours parfaites",
+  "de": "gewohnheiten von mädchen, die immer perfekt aussehen",
+  "it": "abitudini prese dalle ragazze sempre perfette",
+  "hu": "szokások, amiket a mindig tökéletes lányoktól vettem át",
+  "ro": "obiceiuri preluate de la fetele mereu perfecte",
+  "el": "συνήθειες που πήρα από κορίτσια που δείχνουν πάντα τέλεια"
+ },
+ "legendes": {
+  "en": "save it so you don't forget <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "fr": "enregistre pour pas oublier <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "de": "speicher es, damit du es nicht vergisst <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "it": "salvalo per non dimenticarlo <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "hu": "mentsd el, hogy ne felejtsd el <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "ro": "salvează ca să nu uiți <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl",
+  "el": "κάνε save για να μην το ξεχάσεις <3 #wellness #healthyhabits #thatgirl #selfcare #parisiangirl"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « ces habitudes que j'ai volées aux filles toujours parfaites <3 » (14,1 k, 16/10, 1er de la liste RÉCENT). Ses slides relevées le 10/12 (veille Apify) : couverture, 1 marcher partout, 2 spf tous les matins, 3 les bonnes adresses (sa pub CleanMenu), 4 la lumière du jour dans les 30 min, et sa fin « enregistre pour pas oublier ». Ici : 6 slides, sa pub devient la slide Calyra en 5e (V24 : manger dehors sans deviner), sa fin une habitude (le bain du dimanche) pour que Calyra ne soit pas la dernière, et sa fin reprise en légende. Accroche reformulée (même série refaite en aw-030, aw-033, aw-037). Fait vérifié : Hughes et al., Annals of Internal Medicine 2013. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque lisible.",
+ "banque": {
+  "images/banque/pv-couv-a.jpg": "0489239c-8772-42a8-985e-7aa789487ba8",
+  "images/banque/pv-couv-b.jpg": "1a5102be-199e-4b38-81d7-312d51580dbd",
+  "images/banque/pv-marche.jpg": "02ce2ffb-0836-4135-a034-a8272d569327",
+  "images/banque/pv-spf.jpg": "68997ba6-e778-4169-ab4e-c35e60176d6f",
+  "images/banque/pv-lumiere.jpg": "0e3d1c7e-026b-4eb4-ad20-241be430e75a",
+  "images/banque/repas-40.jpg": "33850c05-484c-4462-a2ff-1584d3efc370",
+  "images/banque/pv-bain.jpg": "0c19fda9-7d62-4aa7-8039-5c589544f83e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/pv-couv-a.jpg",
+    "images/banque/pv-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i picked up from girls who always look perfect",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "les habitudes que j'ai prises aux filles toujours parfaites",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "gewohnheiten von mädchen, die immer perfekt aussehen",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "abitudini prese dalle ragazze sempre perfette",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "szokások, amiket a mindig tökéletes lányoktól vettem át",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiuri preluate de la fetele mereu perfecte",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "συνήθειες που πήρα από κορίτσια που δείχνουν πάντα τέλεια",
+    "note": "(που πραγματικά δουλεύουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pv-marche.jpg",
+   "en": {
+    "titre": "1. they _walk everywhere_",
+    "intro": "metro only if it's _25+ minutes_",
+    "paragraphes": [
+     "the steps pile up on the way _without them noticing_",
+     "no gym needed _after that_"
+    ],
+    "chute": "walk first, _ride later_"
+   },
+   "fr": {
+    "titre": "1. elles _marchent partout_",
+    "intro": "le métro seulement si _plus de 25 min_",
+    "paragraphes": [
+     "les pas s'accumulent en chemin _sans qu'elles s'en rendent compte_",
+     "pas besoin de sport _après ça_"
+    ],
+    "chute": "à pied d'abord, _métro ensuite_"
+   },
+   "de": {
+    "titre": "1. sie _gehen überall zu fuß_",
+    "intro": "metro nur ab _25 minuten_",
+    "paragraphes": [
+     "die schritte sammeln sich unterwegs, _ohne dass sie es merken_",
+     "danach _kein gym nötig_"
+    ],
+    "chute": "erst gehen, _dann fahren_"
+   },
+   "it": {
+    "titre": "1. _camminano ovunque_",
+    "intro": "metro solo se _oltre 25 minuti_",
+    "paragraphes": [
+     "i passi si accumulano per strada _senza che se ne accorgano_",
+     "niente palestra _dopo_"
+    ],
+    "chute": "prima a piedi, _poi in metro_"
+   },
+   "hu": {
+    "titre": "1. _mindenhova gyalog_ mennek",
+    "intro": "metró csak _25 perc fölött_",
+    "paragraphes": [
+     "a lépések útközben gyűlnek, _észre sem veszik_",
+     "utána _nem kell edzőterem_"
+    ],
+    "chute": "előbb gyalog, _aztán metró_"
+   },
+   "ro": {
+    "titre": "1. _merg peste tot pe jos_",
+    "intro": "metroul doar dacă e _peste 25 de minute_",
+    "paragraphes": [
+     "pașii se adună pe drum _fără să-și dea seama_",
+     "fără sală _după asta_"
+    ],
+    "chute": "întâi pe jos, _apoi metroul_"
+   },
+   "el": {
+    "titre": "1. _περπατούν παντού_",
+    "intro": "μετρό μόνο αν είναι _πάνω από 25 λεπτά_",
+    "paragraphes": [
+     "τα βήματα μαζεύονται στον δρόμο _χωρίς να το καταλάβουν_",
+     "χωρίς γυμναστήριο _μετά_"
+    ],
+    "chute": "πρώτα με τα πόδια, _μετά μετρό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pv-spf.jpg",
+   "en": {
+    "titre": "2. spf, _every morning_",
+    "intro": "winter, rain, _all of it_",
+    "paragraphes": [
+     "daily sunscreen users showed _less skin aging_ over 4 years in one study",
+     "fewer dark spots, _even tone_"
+    ],
+    "chute": "spf, _then the rest_"
+   },
+   "fr": {
+    "titre": "2. du spf, _tous les matins_",
+    "intro": "hiver, pluie, _toujours_",
+    "paragraphes": [
+     "dans une étude sur 4 ans, l'écran solaire quotidien a montré _moins de vieillissement de la peau_",
+     "moins de taches, _un teint plus égal_"
+    ],
+    "chute": "spf, _puis le reste_"
+   },
+   "de": {
+    "titre": "2. spf, _jeden morgen_",
+    "intro": "winter, regen, _immer_",
+    "paragraphes": [
+     "in einer 4-jahres-studie zeigte täglicher sonnenschutz _weniger hautalterung_",
+     "weniger flecken, _ebenmäßiger teint_"
+    ],
+    "chute": "spf, _dann der rest_"
+   },
+   "it": {
+    "titre": "2. spf, _ogni mattina_",
+    "intro": "inverno, pioggia, _sempre_",
+    "paragraphes": [
+     "in uno studio di 4 anni, la crema solare ogni giorno ha mostrato _meno invecchiamento della pelle_",
+     "meno macchie, _incarnato uniforme_"
+    ],
+    "chute": "spf, _poi il resto_"
+   },
+   "hu": {
+    "titre": "2. spf, _minden reggel_",
+    "intro": "tél, eső, _mindig_",
+    "paragraphes": [
+     "egy 4 éves vizsgálatban a napi fényvédő _kevesebb bőröregedést_ mutatott",
+     "kevesebb folt, _egyenletes bőr_"
+    ],
+    "chute": "spf, _aztán a többi_"
+   },
+   "ro": {
+    "titre": "2. spf, _în fiecare dimineață_",
+    "intro": "iarnă, ploaie, _mereu_",
+    "paragraphes": [
+     "într-un studiu de 4 ani, protecția solară zilnică a arătat _mai puțină îmbătrânire a pielii_",
+     "mai puține pete, _ten uniform_"
+    ],
+    "chute": "spf, _apoi restul_"
+   },
+   "el": {
+    "titre": "2. spf, _κάθε πρωί_",
+    "intro": "χειμώνα, βροχή, _πάντα_",
+    "paragraphes": [
+     "σε μελέτη 4 ετών, το καθημερινό αντηλιακό έδειξε _λιγότερη γήρανση δέρματος_",
+     "λιγότερες κηλίδες, _ομοιόμορφη επιδερμίδα_"
+    ],
+    "chute": "spf, _μετά τα υπόλοιπα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pv-lumiere.jpg",
+   "en": {
+    "titre": "3. daylight _within 30 minutes_",
+    "intro": "a window, _or the walk to the bakery_",
+    "paragraphes": [
+     "morning light tells your body clock _it's daytime_",
+     "and you feel awake _all day long_"
+    ],
+    "chute": "light first, _scroll later_"
+   },
+   "fr": {
+    "titre": "3. la lumière du jour _dans les 30 min_",
+    "intro": "une fenêtre, _ou la boulangerie à pied_",
+    "paragraphes": [
+     "la lumière du matin dit à ton horloge interne _qu'il fait jour_",
+     "et tu te sens réveillée _toute la journée_"
+    ],
+    "chute": "la lumière d'abord, _le scroll après_"
+   },
+   "de": {
+    "titre": "3. tageslicht _in 30 minuten_",
+    "intro": "ein fenster _oder der weg zum bäcker_",
+    "paragraphes": [
+     "morgenlicht sagt deiner inneren uhr, _dass es tag ist_",
+     "und du fühlst dich _den ganzen tag wach_"
+    ],
+    "chute": "erst licht, _dann scrollen_"
+   },
+   "it": {
+    "titre": "3. luce del giorno _entro 30 minuti_",
+    "intro": "una finestra, _o la strada per il panificio_",
+    "paragraphes": [
+     "la luce del mattino dice al tuo orologio interno _che è giorno_",
+     "e ti senti sveglia _tutto il giorno_"
+    ],
+    "chute": "prima la luce, _poi lo scroll_"
+   },
+   "hu": {
+    "titre": "3. nappali fény _30 percen belül_",
+    "intro": "egy ablak, _vagy séta a pékségig_",
+    "paragraphes": [
+     "a reggeli fény jelzi a belső órádnak, _hogy nappal van_",
+     "és _egész nap éber_ vagy"
+    ],
+    "chute": "előbb fény, _aztán görgetés_"
+   },
+   "ro": {
+    "titre": "3. lumina zilei _în 30 de minute_",
+    "intro": "o fereastră _sau drumul la brutărie_",
+    "paragraphes": [
+     "lumina dimineții îi spune ceasului intern _că e zi_",
+     "și te simți trează _toată ziua_"
+    ],
+    "chute": "întâi lumina, _apoi scroll-ul_"
+   },
+   "el": {
+    "titre": "3. φως της μέρας _μέσα σε 30 λεπτά_",
+    "intro": "ένα παράθυρο _ή ο δρόμος για τον φούρνο_",
+    "paragraphes": [
+     "το πρωινό φως λέει στο ρολόι σου _ότι είναι μέρα_",
+     "και νιώθεις ξύπνια _όλη μέρα_"
+    ],
+    "chute": "πρώτα φως, _μετά scroll_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-40.jpg",
+   "en": {
+    "titre": "4. they know _the good spots_",
+    "intro": "eating out, _without guessing_",
+    "paragraphes": [
+     "steak, sweet potato and greens keep me full _all afternoon_",
+     "my tip: one photo in the Calyra app shows me _the calories and macros_ of my plate"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. elles connaissent _les bonnes adresses_",
+    "intro": "manger dehors, _sans deviner_",
+    "paragraphes": [
+     "steak, patate douce et verdure me calent _tout l'après-midi_",
+     "mon tip : une photo dans l'appli Calyra me montre _les calories et macros_ de mon assiette"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. sie kennen _die guten adressen_",
+    "intro": "auswärts essen, _ohne raten_",
+    "paragraphes": [
+     "steak, süßkartoffel und grünzeug halten mich _den ganzen nachmittag satt_",
+     "mein tipp: ein foto in der Calyra-App zeigt mir _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. conoscono _i posti giusti_",
+    "intro": "mangiare fuori, _senza indovinare_",
+    "paragraphes": [
+     "bistecca, patata dolce e verdure mi saziano _tutto il pomeriggio_",
+     "il mio tip: una foto nell'app Calyra mi mostra _calorie e macro_ del mio piatto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. ismerik _a jó helyeket_",
+    "intro": "étteremben, _találgatás nélkül_",
+    "paragraphes": [
+     "steak, édesburgonya és zöldek _egész délután jóllakatnak_",
+     "a tippem: egy fotó a Calyra alkalmazásban megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. știu _locurile bune_",
+    "intro": "în oraș, _fără să ghicești_",
+    "paragraphes": [
+     "friptura, cartoful dulce și verdețurile mă țin sătulă _toată după-amiaza_",
+     "sfatul meu: o poză în aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. ξέρουν _τα καλά μέρη_",
+    "intro": "φαγητό έξω, _χωρίς μαντεψιές_",
+    "paragraphes": [
+     "μπριζόλα, γλυκοπατάτα και πράσινα με χορταίνουν _όλο το απόγευμα_",
+     "το tip μου: μία φωτο στην εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pv-bain.jpg",
+   "en": {
+    "titre": "5. a _sunday bath_",
+    "intro": "candles on, _phone off_",
+    "paragraphes": [
+     "a warm bath in the evening is their way _to start the week calm_",
+     "a book _instead of a screen_"
+    ],
+    "chute": "slow sunday, _easy monday_"
+   },
+   "fr": {
+    "titre": "5. le _bain du dimanche_",
+    "intro": "bougies allumées, _téléphone éteint_",
+    "paragraphes": [
+     "un bain chaud le soir, c'est leur façon _de commencer la semaine sereine_",
+     "un livre _plutôt qu'un écran_"
+    ],
+    "chute": "dimanche lent, _lundi facile_"
+   },
+   "de": {
+    "titre": "5. das _sonntagsbad_",
+    "intro": "kerzen an, _handy aus_",
+    "paragraphes": [
+     "ein warmes bad am abend ist ihr weg, _die woche ruhig zu beginnen_",
+     "ein buch _statt bildschirm_"
+    ],
+    "chute": "langsamer sonntag, _leichter montag_"
+   },
+   "it": {
+    "titre": "5. il _bagno della domenica_",
+    "intro": "candele accese, _telefono spento_",
+    "paragraphes": [
+     "un bagno caldo la sera è il loro modo _di iniziare la settimana con calma_",
+     "un libro _invece di uno schermo_"
+    ],
+    "chute": "domenica lenta, _lunedì facile_"
+   },
+   "hu": {
+    "titre": "5. a _vasárnapi fürdő_",
+    "intro": "gyertya be, _telefon ki_",
+    "paragraphes": [
+     "egy esti meleg fürdő az ő módjuk, _hogy nyugodtan induljon a hét_",
+     "egy könyv _képernyő helyett_"
+    ],
+    "chute": "lassú vasárnap, _könnyű hétfő_"
+   },
+   "ro": {
+    "titre": "5. _baia de duminică_",
+    "intro": "lumânări aprinse, _telefonul închis_",
+    "paragraphes": [
+     "o baie caldă seara e felul lor _de a începe săptămâna liniștit_",
+     "o carte _în loc de ecran_"
+    ],
+    "chute": "duminică lentă, _luni ușoară_"
+   },
+   "el": {
+    "titre": "5. το _κυριακάτικο μπάνιο_",
+    "intro": "κεριά αναμμένα, _κινητό κλειστό_",
+    "paragraphes": [
+     "ένα ζεστό μπάνιο το βράδυ είναι ο τρόπος τους _να ξεκινούν ήρεμα την εβδομάδα_",
+     "ένα βιβλίο _αντί για οθόνη_"
+    ],
+    "chute": "αργή κυριακή, _εύκολη δευτέρα_"
+   }
+  }
+ ]
+}

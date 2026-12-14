@@ -1,0 +1,182 @@
+{
+  "id": "ak-016",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+    "vues": 231200,
+    "publie_le": "2026-10-23",
+    "accroche": "cause you're free"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+  "titre": {
+    "en": "cause you’re free",
+    "sr": "jer si slobodan",
+    "hu": "mert szabad vagy",
+    "it": "perché sei libero",
+    "pt-BR": "porque você é livre",
+    "ro": "pentru că ești liber",
+    "el": "γιατί είσαι ελεύθερος"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "sr": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "hu": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "it": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "pt-BR": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "ro": "#niche #targetaudience #moodboard #ferrari #lifestyle",
+    "el": "#niche #targetaudience #moodboard #ferrari #lifestyle"
+  },
+  "musique": {
+    "titre": "Free",
+    "url": "https://www.tiktok.com/music/free-6705030036409288705"
+  },
+  "images": {
+    "images/source/7699883704302193933/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 1
+    },
+    "images/source/7699883704302193933/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 2
+    },
+    "images/source/7699883704302193933/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 3
+    },
+    "images/source/7699883704302193933/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 4
+    },
+    "images/source/7699883704302193933/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 5
+    },
+    "images/source/7699883704302193933/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 6
+    },
+    "images/source/7699883704302193933/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 7
+    },
+    "images/source/7699883704302193933/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7699883704302193933",
+      "slide": 8
+    },
+    "images/tableaux/el-greco-toledo.jpg": {
+      "source": "View of Toledo, El Greco (Domenikos Theotokopoulos) (ca. 1599–1600), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/436575"
+    }
+  },
+  "notes": "Remake de son post à 231 k vues (23/10), ses 8 slides au pixel près. Son sous-titre d'American Psycho (slide 1, célébrité permise) retiré sans IA (npm run fond) et réécrit. Sa carte au feutre rouge (slide 5) : couverte d'un aplat de son blanc et réécrite en Mynerve rouge épaissie dans chaque langue. Sa slide 3 (un homme devant une baie vitrée sur New York) devient la slide Artura : « View of Toledo » d'El Greco (le Met, domaine public) avec « Today's painting on Artura: El Greco's Toledo. ».",
+  "slides": [
+    {
+      "image": "images/source/7699883704302193933/1.jpg",
+      "effacer": {
+        "zone": [
+          392,
+          1212,
+          240,
+          45
+        ],
+        "seuil": 215,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 36,
+        "y": 1246,
+        "x": 511,
+        "textes": {
+          "en": "I am more.",
+          "sr": "Ja sam više.",
+          "hu": "Én több vagyok.",
+          "it": "Io sono di più.",
+          "pt-BR": "Eu sou mais.",
+          "ro": "Eu sunt mai mult.",
+          "el": "Είμαι κάτι παραπάνω."
+        }
+      },
+      "fond": "images/fond/7699883704302193933/1.jpg"
+    },
+    {
+      "image": "images/source/7699883704302193933/2.jpg"
+    },
+    {
+      "image": "images/source/7699883704302193933/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/el-greco-toledo.jpg",
+        "cadre": [
+          0.5,
+          0.45,
+          0.9
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Today's painting on Artura: El Greco's Toledo.",
+          "sr": "Današnja slika na Arturi: El Grekov Toledo.",
+          "hu": "A mai festmény az Arturán: El Greco Toledója.",
+          "it": "Il quadro di oggi su Artura: la Toledo di El Greco.",
+          "pt-BR": "A pintura de hoje no Artura: a Toledo de El Greco.",
+          "ro": "Tabloul de azi pe Artura: Toledo lui El Greco.",
+          "el": "Ο σημερινός πίνακας στο Artura: το Τολέδο του Ελ Γκρέκο."
+        }
+      }
+    },
+    {
+      "image": "images/source/7699883704302193933/4.jpg"
+    },
+    {
+      "image": "images/source/7699883704302193933/5.jpg",
+      "aplat": {
+        "couleur": "#fefefe",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#ee1718",
+        "x": 110,
+        "taille": 168,
+        "epais": 7,
+        "largeur": 900,
+        "interligne": 1.05,
+        "textes": {
+          "en": "Everything\nI want\nwants me\neven more.",
+          "sr": "Sve što želim želi mene još više.",
+          "hu": "Minden, amit akarok, még jobban akar engem.",
+          "it": "Tutto ciò che voglio vuole me ancora di più.",
+          "pt-BR": "Tudo que eu quero me quer ainda mais.",
+          "ro": "Tot ce îmi doresc mă vrea și mai mult.",
+          "el": "Ό,τι θέλω με θέλει ακόμα περισσότερο."
+        }
+      }
+    },
+    {
+      "image": "images/source/7699883704302193933/6.jpg"
+    },
+    {
+      "image": "images/source/7699883704302193933/7.jpg"
+    },
+    {
+      "image": "images/source/7699883704302193933/8.jpg"
+    }
+  ]
+}

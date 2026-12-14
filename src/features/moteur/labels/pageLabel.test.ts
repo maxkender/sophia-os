@@ -5,6 +5,7 @@ import {
   dureeRemakes,
   estLabelInactif,
   jourDeParis,
+  labelsEnPause,
   languesDesExemples,
   languesDuStock,
   lireForme,
@@ -81,6 +82,26 @@ describe("estLabelInactif", () => {
     expect(estLabelInactif(carte(0, 0), "2026-12-04T00:00:00Z", maintenant)).toBe(false);
     expect(estLabelInactif(carte(0, 0), null, maintenant)).toBe(false);
     expect(estLabelInactif(undefined, "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+  });
+});
+
+describe("labelsEnPause", () => {
+  const podz = (label_id: string, nom: string, actif: boolean) => ({ label_id, nom, actif });
+  it("un label 100 % podz dont aucun podz n'est actif est en pause, avec les noms de ses podz", () => {
+    const enPause = labelsEnPause(
+      [podz("milly", "Originaux @bdnf.milly (Sophia)", false), podz("kaja", "Remakes kaja", false), podz("kaja", "Originaux kaja", false)],
+      [{ label_id: "milly" }, { label_id: "kaja" }],
+    );
+    expect(enPause.get("milly")).toEqual(["Originaux @bdnf.milly (Sophia)"]);
+    expect(enPause.get("kaja")).toEqual(["Remakes kaja", "Originaux kaja"]);
+  });
+  it("un podz encore actif, un label avec des sources ou un label sans podz : pas en pause", () => {
+    const enPause = labelsEnPause(
+      [podz("mixte", "Remakes A", false), podz("mixte", "Remakes B", true), podz("sources", "Originaux RH", false)],
+      [{ label_id: "mixte" }, { label_id: "seul" }],
+    );
+    // « mixte » a encore un podz actif ; « sources » a des sources (pas 100 % podz) ; « seul » n'a aucun podz.
+    expect([...enPause.keys()]).toEqual([]);
   });
 });
 

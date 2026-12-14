@@ -1,0 +1,228 @@
+{
+ "id": "dr-114",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698086056519863572",
+  "vues": 12500,
+  "publie_le": "2026-10-18",
+  "accroche": "5 weird facts about Alexander the Great"
+ },
+ "titre": {
+  "en": "5 weird facts about alexander the great",
+  "el": "5 περίεργα γεγονότα για τον μέγα αλέξανδρο",
+  "it": "5 fatti strani su alessandro magno",
+  "fr": "5 faits bizarres sur alexandre le grand",
+  "hr": "5 čudnih činjenica o aleksandru velikom"
+ },
+ "legendes": {
+  "en": "#history #historytok #alexanderthegreat #facts",
+  "el": "#ιστορία #μέγαςαλέξανδρος #γεγονότα #γνώση",
+  "it": "#storia #alessandromagno #curiosità #imparare",
+  "fr": "#histoire #alexandrelegrand #culturegénérale #niche",
+  "hr": "#povijest #aleksandarveliki #činjenice #znanje"
+ },
+ "musique": {
+  "titre": "A Song of Ice and Fire - Ramin Djawadi",
+  "url": "https://www.tiktok.com/music/original-sound-6723045131219372033"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 weird facts about Alexander the Great », 12,5 k vues, 18/10) : ses cinq faits réécrits et vérifiés (Bucéphale et la ville de Bucéphalie, Plutarque sur son odeur, le nœud gordien en légende, mort en 323 av. J.-C. à 32 ans, tombeau d'Alexandrie visité par Auguste et perdu, Ptolémée qui détourne le cortège vers l'Égypte) ; sa slide d'appli (la dernière) devient l'item Sophia « Knowing more » au milieu (3e), téléphone « cours ». Images Seedream sans visage. En, el, it, fr, hr.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 weird facts about alexander the great",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(all documented)"
+   },
+   "el": {
+    "titre": "5 περίεργα γεγονότα για τον μέγα αλέξανδρο",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(όλα καταγεγραμμένα)"
+   },
+   "it": {
+    "titre": "5 fatti strani su alessandro magno",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(tutti documentati)"
+   },
+   "fr": {
+    "titre": "5 faits bizarres sur alexandre le grand",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(tous documentés)"
+   },
+   "hr": {
+    "titre": "5 čudnih činjenica o aleksandru velikom",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(sve zabilježeno)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "horse memorial",
+    "texte": "alexander loved his horse bucephalus so much that when it died he founded a city named after it, bucephala, in today's pakistan. imagine getting a whole city",
+    "image": "images/cheval-noir-cabre.jpg"
+   },
+   "el": {
+    "titre": "μνημείο για ένα άλογο",
+    "texte": "ο αλέξανδρος αγαπούσε τόσο τον βουκεφάλα που όταν πέθανε ίδρυσε μια πόλη με το όνομά του, τη βουκεφάλα, στο σημερινό πακιστάν. φαντάσου να πάρεις ολόκληρη πόλη",
+    "image": "images/cheval-noir-cabre.jpg"
+   },
+   "it": {
+    "titre": "un monumento al cavallo",
+    "texte": "alessandro amava così tanto il suo cavallo bucefalo che quando morì fondò una città col suo nome, bucefala, nell'attuale pakistan. immagina avere una città intera",
+    "image": "images/cheval-noir-cabre.jpg"
+   },
+   "fr": {
+    "titre": "un mémorial pour un cheval",
+    "texte": "alexandre aimait tant son cheval bucéphale qu'à sa mort il fonda une ville à son nom, bucéphalie, dans l'actuel pakistan. imagine avoir une ville entière",
+    "image": "images/cheval-noir-cabre.jpg"
+   },
+   "hr": {
+    "titre": "spomenik za konja",
+    "texte": "aleksandar je toliko volio svog konja bukefala da je, kad je uginuo, osnovao grad nazvan po njemu, bukefalu, u današnjem pakistanu. zamisli da dobiješ cijeli grad",
+    "image": "images/cheval-noir-cabre.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "he smelled like perfume",
+    "texte": "the ancient biographer plutarch wrote that alexander's skin gave off a pleasant smell, strong enough to scent his clothes",
+    "image": "images/flacon-parfum-ancien.jpg"
+   },
+   "el": {
+    "titre": "μύριζε άρωμα",
+    "texte": "ο αρχαίος βιογράφος πλούταρχος γράφει ότι το δέρμα του αλεξάνδρου έβγαζε ευχάριστη μυρωδιά, τόσο που άρωμάτιζε τα ρούχα του",
+    "image": "images/flacon-parfum-ancien.jpg"
+   },
+   "it": {
+    "titre": "profumava",
+    "texte": "l'antico biografo plutarco scrive che la pelle di alessandro emanava un odore piacevole, tanto da profumargli i vestiti",
+    "image": "images/flacon-parfum-ancien.jpg"
+   },
+   "fr": {
+    "titre": "il sentait le parfum",
+    "texte": "l'ancien biographe plutarque écrit que la peau d'alexandre dégageait une odeur agréable, au point de parfumer ses vêtements",
+    "image": "images/flacon-parfum-ancien.jpg"
+   },
+   "hr": {
+    "titre": "mirisao je na parfem",
+    "texte": "antički biograf plutarh piše da je aleksandrova koža širila ugodan miris, toliko da je mirisala i njegova odjeća",
+    "image": "images/flacon-parfum-ancien.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "history is way stranger than school made it look. i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Να ξέρεις περισσότερα",
+    "texte": "η ιστορία είναι πολύ πιο παράξενη απ' ό,τι φαινόταν στο σχολείο. διαβάζω ένα σύντομο μάθημα τη μέρα στην εφαρμογή sophia, γραμμένο από αληθινούς καθηγητές πανεπιστημίου",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Sapere di più",
+    "texte": "la storia è molto più strana di come sembrava a scuola. leggo un corso breve al giorno sull'app sophia, scritto da veri professori universitari",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "En savoir plus",
+    "texte": "l'histoire est bien plus bizarre que ce qu'on voit à l'école. je lis un court cours par jour sur l'appli sophia, écrit par de vrais profs d'université",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Znati više",
+    "texte": "povijest je puno čudnija nego što se činilo u školi. svaki dan pročitam jedan kratki tečaj u aplikaciji sophia, koji pišu pravi sveučilišni profesori",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "the sword solution",
+    "texte": "legend said whoever untied the gordian knot would rule asia. alexander couldn't untie it, so the story goes he cut it with his sword. problem solved",
+    "image": "images/epee-noeud.jpg"
+   },
+   "el": {
+    "titre": "η λύση με το σπαθί",
+    "texte": "ο θρύλος έλεγε ότι όποιος έλυνε τον γόρδιο δεσμό θα κυβερνούσε την ασία. ο αλέξανδρος δεν τα κατάφερε, οπότε λέγεται ότι τον έκοψε με το σπαθί του",
+    "image": "images/epee-noeud.jpg"
+   },
+   "it": {
+    "titre": "la soluzione con la spada",
+    "texte": "la leggenda diceva che chi avesse sciolto il nodo gordiano avrebbe regnato sull'asia. alessandro non ci riuscì, così, si racconta, lo tagliò con la spada",
+    "image": "images/epee-noeud.jpg"
+   },
+   "fr": {
+    "titre": "la solution à l'épée",
+    "texte": "la légende disait que celui qui dénouerait le nœud gordien régnerait sur l'asie. alexandre n'y arriva pas, alors, raconte-t-on, il le trancha à l'épée",
+    "image": "images/epee-noeud.jpg"
+   },
+   "hr": {
+    "titre": "rješenje mačem",
+    "texte": "legenda je govorila da će onaj tko razveže gordijski čvor vladati azijom. aleksandar ga nije uspio razvezati, pa ga je, kaže priča, presjekao mačem",
+    "image": "images/epee-noeud.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "missing tomb",
+    "texte": "alexander died in 323 bc, at 32. roman emperors like augustus visited his tomb in alexandria. today nobody knows where it is",
+    "image": "images/ruines-desert-vue.jpg"
+   },
+   "el": {
+    "titre": "ο χαμένος τάφος",
+    "texte": "ο αλέξανδρος πέθανε το 323 π.χ., στα 32. ρωμαίοι αυτοκράτορες όπως ο αύγουστος επισκέφθηκαν τον τάφο του στην αλεξάνδρεια. σήμερα κανείς δεν ξέρει πού είναι",
+    "image": "images/ruines-desert-vue.jpg"
+   },
+   "it": {
+    "titre": "la tomba scomparsa",
+    "texte": "alessandro morì nel 323 a.c., a 32 anni. imperatori romani come augusto visitarono la sua tomba ad alessandria. oggi nessuno sa dove sia",
+    "image": "images/ruines-desert-vue.jpg"
+   },
+   "fr": {
+    "titre": "le tombeau disparu",
+    "texte": "alexandre meurt en 323 av. j.-c., à 32 ans. des empereurs romains comme auguste visitent son tombeau à alexandrie. aujourd'hui, personne ne sait où il est",
+    "image": "images/ruines-desert-vue.jpg"
+   },
+   "hr": {
+    "titre": "nestala grobnica",
+    "texte": "aleksandar je umro 323. pr. kr., s 32 godine. rimski carevi poput augusta posjećivali su njegovu grobnicu u aleksandriji. danas nitko ne zna gdje je",
+    "image": "images/ruines-desert-vue.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "stolen corpse",
+    "texte": "after he died, his general ptolemy hijacked the funeral procession and took the body to egypt. even dead, alexander was worth fighting over",
+    "image": "images/sarcophage-or.jpg"
+   },
+   "el": {
+    "titre": "το κλεμμένο σώμα",
+    "texte": "μετά τον θάνατό του, ο στρατηγός του πτολεμαίος άρπαξε τη νεκρική πομπή και πήγε το σώμα στην αίγυπτο. ακόμα και νεκρός, ο αλέξανδρος άξιζε τον αγώνα",
+    "image": "images/sarcophage-or.jpg"
+   },
+   "it": {
+    "titre": "il corpo rubato",
+    "texte": "dopo la sua morte, il generale tolomeo dirottò il corteo funebre e portò il corpo in egitto. anche da morto, alessandro valeva una battaglia",
+    "image": "images/sarcophage-or.jpg"
+   },
+   "fr": {
+    "titre": "le corps volé",
+    "texte": "à sa mort, son général ptolémée détourne le cortège funèbre et emporte le corps en égypte. même mort, alexandre valait qu'on se batte pour lui",
+    "image": "images/sarcophage-or.jpg"
+   },
+   "hr": {
+    "titre": "ukradeno tijelo",
+    "texte": "nakon njegove smrti, general ptolemej oteo je pogrebnu povorku i odnio tijelo u egipat. čak i mrtav, aleksandar je vrijedio borbe",
+    "image": "images/sarcophage-or.jpg"
+   }
+  }
+ ]
+}

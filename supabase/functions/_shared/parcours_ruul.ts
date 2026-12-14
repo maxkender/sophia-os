@@ -16,6 +16,7 @@
  * relances de la fonction mellow, puis une carte « Mellow jamais fini »), le samedi avant lundi, et aucun mot de Ruul.
  * Sans plateforme (ou « ruul ») : rien ne change.
  */
+import { CONSIGNE_WARMUP } from "./consigne_warmup.ts";
 import { ajouterJours, dateAnglaise, partiesLocales } from "./relances.ts";
 import { etapeMellow, type EtapeMellow, LIEN_MELLOW, type SuiviMellow, TEXTES_MELLOW, texteEtapeMellow, texteNumeroFiscal, verificationNecessaire } from "./mellow_bot.ts";
 import { DELAI_APRES_INVITATION_H, emailRelanceMellow, MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
@@ -562,7 +563,7 @@ export function emailParcours(type: TypeEmailParcours, d: DonneesEmail, lienPret
           "Welcome to Vik Studios! Your job: post 2 slideshows a day on TikTok. Everything you post is ready for you on your dashboard.",
           `You start on ${debut}.`,
           acces(d),
-          `Before ${avant}:\n1. Log in to your dashboard.\n2. Create your TikTok account with the exact name above.\n3. Click « Start warmup » on your dashboard, follow at least 5 accounts and use TikTok normally.\n4. Join Slack.`,
+          `Before ${avant}:\n1. Log in to your dashboard.\n2. Create your TikTok account with the exact name above.\n3. Click « Start warmup » on your dashboard. ${CONSIGNE_WARMUP}\n4. Join Slack.`,
           PHRASE_QUESTION_OS,
           blocPaie(d, avant),
         ].join("\n\n"),
@@ -586,7 +587,7 @@ export function emailParcours(type: TypeEmailParcours, d: DonneesEmail, lienPret
       return {
         objet: "Next step: start your TikTok warm-up",
         corps: [bonjour(d),
-          `Next step: click « Start warmup » on your dashboard (${d.dashboard}), follow at least 5 accounts${manque && manque < FOLLOWS_MIN ? ` (${manque} more to go)` : ""} and use TikTok normally for a few minutes a day.`,
+          `Next step: click « Start warmup » on your dashboard (${d.dashboard}). ${CONSIGNE_WARMUP}${manque && manque < FOLLOWS_MIN ? ` (${manque} more accounts to follow.)` : ""}`,
           `Do it before ${avant} so you can start on ${debut}.`].join("\n\n"),
       };
     }
@@ -627,7 +628,7 @@ export function emailParcours(type: TypeEmailParcours, d: DonneesEmail, lienPret
       const etapes = [
         !f.connexion ? `Log in to your dashboard (${d.dashboard}).` : null,
         !f.tiktok ? `Create your TikTok account${d.handle ? ` with this exact name: @${d.handle}` : ""}.` : null,
-        !f.warmup ? "Click « Start warmup » on your dashboard, follow at least 5 accounts and use TikTok normally." : null,
+        !f.warmup ? `Click « Start warmup » on your dashboard. ${CONSIGNE_WARMUP}` : null,
         !f.slack ? `Join Slack: ${d.slack}` : null,
       ].filter((x): x is string => !!x);
       return {

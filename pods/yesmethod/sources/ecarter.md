@@ -1,4 +1,6 @@
-# Posts prouvés de @theyesmethod : lesquels on ne refait pas (relevé du 07/12)
+# Posts prouvés de @theyesmethod : revue (relevé du 07/12)
+
+> **Depuis le 9/12 (Adrien, `pods/ROUTINE.md`), plus aucun post n'est écarté** : tous se refont dans l'ordre de la boîte, les marques floutées et retirées du texte (`AGENT.md`, « Ses posts à marques »). Les raisons ci-dessous disent seulement ce qu'il faut flouter. Refaits le 10/12 : 7701276829671230743 (ym-014), 7699481012006423831 (ym-015), 7701402300014710038 (ym-016), 7696864314866568470 (ym-017), 7698786956133567766 (ym-018).
 
 La boîte (règle du 6/12, 0986) liste 116 de ses posts à 10 k vues ou plus. Presque tous montrent des produits de marque ou une enseigne (Aldi, Tesco, Greggs, M&S, McDonald's…), sa méthode, ou du médical : ce podz ne les refait pas (`AGENT.md`, `pods/CALYRA.md`). À écarter par un admin (`podz_ecarter('yesmethod', '<lien>', '<raison>')`), sinon la boîte les propose chaque jour et bloque les full tests.
 

@@ -1,0 +1,429 @@
+{
+ "id": "ym-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7696864314866568470",
+  "vues": 66800,
+  "publie_le": "2026-10-15",
+  "accroche": "These ‘protein’ sausages have the same grams of protein as"
+ },
+ "titre": {
+  "en": "These ‘protein’ sausages have the same grams of protein as these regular ones",
+  "hu": "Ezekben a „protein” kolbászokban ugyanannyi fehérje van, mint a simákban",
+  "sr": "Ove „proteinske” kobasice imaju isto proteina kao obične",
+  "it": "Queste salsicce ‘proteiche’ hanno le stesse proteine di quelle normali",
+  "ro": "Cârnații „proteici” au tot atâtea proteine ca cei obișnuiți",
+  "pt-BR": "Essas linguiças ‘proteicas’ têm a mesma proteína que as comuns",
+  "tr": "Bu ‘proteinli’ sosislerde sıradan sosislerle aynı protein var"
+ },
+ "legendes": {
+  "en": "Read the back of the pack, not the front 👀\n\n#protein #caloriedeficit #foodlabels #weightlossjourney #healthyhabits",
+  "hu": "Ne az elejét olvasd, hanem a hátulját 👀\n\n#feherje #kaloriadeficit #cimkek #fogyas #egeszsegesszokasok",
+  "sr": "Čitaj poleđinu pakovanja, ne prednju stranu 👀\n\n#proteini #kalorijskideficit #deklaracije #mrsavljenje #zdravenavike",
+  "it": "Leggi il retro della confezione, non il davanti 👀\n\n#proteine #deficitcalorico #etichette #dimagrire #abitudinisane",
+  "ro": "Citește spatele ambalajului, nu fața 👀\n\n#proteine #deficitcaloric #etichete #slabire #obiceiurisanatoase",
+  "pt-BR": "Leia o verso da embalagem, não a frente 👀\n\n#proteina #deficitcalorico #rotulos #emagrecimento #habitossaudaveis",
+  "tr": "Paketin önünü değil, arkasını oku 👀\n\n#protein #kaloriaçığı #etiketler #zayıflama #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "Stop The Wedding!",
+  "url": "https://www.tiktok.com/music/stop-the-wedding-7670069535470848017"
+ },
+ "notes": "Post prouvé (règle du 6/12, et du 9/12 : tous les posts, marques comprises) : « These ‘protein’ sausages have the same grams of protein as / These Tesco sausages » (67 k, 15/10/2026), ses 2 photos de rayon. Remake SANS IA : ses photos gardées, ses pastilles roses réécrites (valeurs alignées à droite comme les siennes), les deux paquets floutés (marques illisibles), l’enseigne retirée du texte (« these regular sausages »), sa pastille « The Yes Method » floutée. Ses prix et ses valeurs gardés. Ajoutée en 3e (sa phrase reste d’un seul tenant sur ses 2 slides) : la slide Calyra, puis une 4e slide reprend l’idée de sa légende (« not all products that say protein on the front have more protein ») sur une autre de ses slides au rose uni (images/source/7625580173139643670/2.jpg). Slide Calyra sur une de ses slides au rose uni (images/source/7601460886108114198/2.jpg, son texte effacé).",
+ "images": {
+  "images/source/7696864314866568470/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7696864314866568470",
+   "slide": 1
+  },
+  "images/source/7696864314866568470/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7696864314866568470",
+   "slide": 2
+  },
+  "images/source/7601460886108114198/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7601460886108114198",
+   "slide": 2
+  },
+  "images/source/7625580173139643670/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la dernière slide)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625580173139643670",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7696864314866568470/1.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      100,
+      600,
+      800,
+      540
+     ]
+    },
+    {
+     "id": "y",
+     "type": "flou",
+     "box": [
+      50,
+      1205,
+      500,
+      130
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      26,
+      86,
+      1022,
+      200
+     ],
+     "taille": 68,
+     "pas": 1.3,
+     "largeur": 1040
+    },
+    {
+     "id": "r",
+     "type": "pastille",
+     "box": [
+      86,
+      566,
+      254,
+      116
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 400
+    },
+    {
+     "id": "v",
+     "type": "pastille",
+     "box": [
+      644,
+      878,
+      416,
+      320
+     ],
+     "taille": 58,
+     "pas": 1.2,
+     "largeur": 620,
+     "aligne": "droite",
+     "retrait": 14
+    }
+   ],
+   "en": {
+    "a": "These ‘protein’ sausages have\nthe same grams of protein as",
+    "r": "£3.40",
+    "v": "per sausage:\nkcal 98\nprotein 8.8g\nfat 5.5g"
+   },
+   "hu": {
+    "a": "Ezekben a „protein” kolbászokban ugyanannyi gramm fehérje van, mint",
+    "r": "£3.40",
+    "v": "kolbászonként:\nkcal 98\nfehérje 8,8 g\nzsír 5,5 g"
+   },
+   "sr": {
+    "a": "Ove „proteinske” kobasice imaju isto grama proteina kao",
+    "r": "£3.40",
+    "v": "po kobasici:\nkcal 98\nproteini 8,8 g\nmasti 5,5 g"
+   },
+   "it": {
+    "a": "Queste salsicce ‘proteiche’ hanno gli stessi grammi di proteine di",
+    "r": "£3.40",
+    "v": "a salsiccia:\nkcal 98\nproteine 8,8 g\ngrassi 5,5 g"
+   },
+   "ro": {
+    "a": "Cârnații ăștia „proteici” au tot atâtea grame de proteine ca",
+    "r": "£3.40",
+    "v": "per cârnat:\nkcal 98\nproteine 8,8 g\ngrăsimi 5,5 g"
+   },
+   "pt-BR": {
+    "a": "Essas linguiças ‘proteicas’ têm os mesmos gramas de proteína que",
+    "r": "£3.40",
+    "v": "por linguiça:\nkcal 98\nproteína 8,8 g\ngordura 5,5 g"
+   },
+   "tr": {
+    "a": "Bu ‘proteinli’ sosislerde şunlarla aynı gram protein var:",
+    "r": "£3.40",
+    "v": "sosis başına:\nkcal 98\nprotein 8,8 g\nyağ 5,5 g"
+   }
+  },
+  {
+   "image": "images/source/7696864314866568470/2.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      180,
+      310,
+      780,
+      850
+     ]
+    },
+    {
+     "id": "y",
+     "type": "flou",
+     "box": [
+      50,
+      1205,
+      500,
+      130
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      164,
+      80,
+      746,
+      122
+     ],
+     "taille": 68,
+     "pas": 1.3,
+     "largeur": 1000
+    },
+    {
+     "id": "r",
+     "type": "pastille",
+     "box": [
+      92,
+      566,
+      242,
+      116
+     ],
+     "taille": 66,
+     "pas": 1.3,
+     "largeur": 400
+    },
+    {
+     "id": "v",
+     "type": "pastille",
+     "box": [
+      644,
+      878,
+      416,
+      320
+     ],
+     "taille": 58,
+     "pas": 1.2,
+     "largeur": 620,
+     "aligne": "droite",
+     "retrait": 14
+    }
+   ],
+   "en": {
+    "a": "These regular sausages",
+    "r": "£1.79",
+    "v": "per sausage:\nkcal 96\nprotein 8.5g\nfat 5.4g"
+   },
+   "hu": {
+    "a": "ezekben a sima kolbászokban",
+    "r": "£1.79",
+    "v": "kolbászonként:\nkcal 96\nfehérje 8,5 g\nzsír 5,4 g"
+   },
+   "sr": {
+    "a": "ove obične kobasice",
+    "r": "£1.79",
+    "v": "po kobasici:\nkcal 96\nproteini 8,5 g\nmasti 5,4 g"
+   },
+   "it": {
+    "a": "queste salsicce normali",
+    "r": "£1.79",
+    "v": "a salsiccia:\nkcal 96\nproteine 8,5 g\ngrassi 5,4 g"
+   },
+   "ro": {
+    "a": "cârnații ăștia obișnuiți",
+    "r": "£1.79",
+    "v": "per cârnat:\nkcal 96\nproteine 8,5 g\ngrăsimi 5,4 g"
+   },
+   "pt-BR": {
+    "a": "essas linguiças comuns",
+    "r": "£1.79",
+    "v": "por linguiça:\nkcal 96\nproteína 8,5 g\ngordura 5,4 g"
+   },
+   "tr": {
+    "a": "bu sıradan sosisler",
+    "r": "£1.79",
+    "v": "sosis başına:\nkcal 96\nprotein 8,5 g\nyağ 5,4 g"
+   }
+  },
+  {
+   "image": "images/source/7601460886108114198/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      580,
+      1048,
+      190
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "What I actually look at:\nwhat’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Amit valójában nézek: mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ono što stvarno gledam: šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Quello che guardo davvero: cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "La ce mă uit de fapt: ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "O que eu realmente olho: o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Asıl baktığım şey: tabağımda ne olduğu",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7625580173139643670/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      600,
+      1048,
+      150
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      430,
+      1048,
+      500
+     ],
+     "taille": 84,
+     "pas": 1.2,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "a": "Not everything that says\n‘protein’ on the front has\nmore protein than the\nregular version."
+   },
+   "hu": {
+    "a": "Nem minden, amire elöl az van írva, hogy „protein”, tartalmaz több fehérjét a sima változatnál."
+   },
+   "sr": {
+    "a": "Nije sve na čemu spreda piše „protein” bogatije proteinima od obične verzije."
+   },
+   "it": {
+    "a": "Non tutto quello che ha scritto ‘proteico’ sul davanti ha più proteine della versione normale."
+   },
+   "ro": {
+    "a": "Nu tot ce scrie „proteic” pe față are mai multe proteine decât varianta obișnuită."
+   },
+   "pt-BR": {
+    "a": "Nem tudo que diz ‘proteico’ na frente tem mais proteína que a versão comum."
+   },
+   "tr": {
+    "a": "Önünde ‘protein’ yazan her şey, sıradan versiyonundan daha fazla protein içermez."
+   }
+  }
+ ]
+}

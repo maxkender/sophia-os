@@ -1,0 +1,998 @@
+{
+ "id": "sg-086",
+ "source": {
+  "url": "https://www.tiktok.com/@for.xylp/photo/7702086176890473760",
+  "vues": 10400,
+  "publie_le": "2026-10-29",
+  "accroche": "10/10 Tips to Glow Up"
+ },
+ "titre": {
+  "fr": "10/10 conseils pour réussir ton glow up",
+  "en": "10/10 tips to glow up",
+  "de": "10/10 Tipps für deinen Glow-up",
+  "it": "Consigli 10/10 per il tuo glow up",
+  "pt-BR": "Dicas 10/10 para arrasar no seu glow up",
+  "tr": "Mükemmel bir glow up için 10/10 ipuçları",
+  "es": "Consejos 10/10 para tu glow up"
+ },
+ "legendes": {
+  "fr": "10/10 conseils pour réussir ton glow up #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 tips to glow up #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Tipps für deinen Glow-up #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Consigli 10/10 per il tuo glow up #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Dicas 10/10 para arrasar no seu glow up #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Mükemmel bir glow up için 10/10 ipuçları #tiktoktaöğren #kişiselgelişim #beceriler",
+  "es": "Consejos 10/10 para tu glow up #aprendeentiktok #desarrollopersonal #habilidades"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/-7506833671358401310"
+ },
+ "notes": "Remake du post @for.xylp du 29/10 (10,4 k vues, « 10/10 Tips to Glow Up ») refait à notre format : couverture 4 lignes (brun 2 et 4), ses 4 conseils dans son ordre (peau nette, grandir, sentir bon toute la journée, bien se doucher), d'autres vidéos que les siennes (aucune de Pierre Dalati ni de Teachingmensfashion pour « sentir bon »), l'étape Sophia au milieu (cta B, « MUSCLER / TON ESPRIT »). Ses slides n'ont pas de temps : temps ajoutés comme sur nos posts. Langues sans vidéo native pour les 4 étapes laissées de côté.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "CONSEILS",
+      "cap": 111
+     },
+     {
+      "t": "POUR RÉUSSIR",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "TON",
+      "cap": 118
+     },
+     {
+      "t": "GLOW UP",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "TIPS",
+      "cap": 111
+     },
+     {
+      "t": "TO NAIL",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "YOUR",
+      "cap": 118
+     },
+     {
+      "t": "GLOW UP",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "TIPPS",
+      "cap": 111
+     },
+     {
+      "t": "FÜR DEINEN",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "PERFEKTEN",
+      "cap": 118
+     },
+     {
+      "t": "GLOW-UP",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "CONSIGLI",
+      "cap": 111
+     },
+     {
+      "t": "PER FARE",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "IL TUO",
+      "cap": 118
+     },
+     {
+      "t": "GLOW UP",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "DICAS",
+      "cap": 111
+     },
+     {
+      "t": "PARA ARRASAR",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "NO SEU",
+      "cap": 118
+     },
+     {
+      "t": "GLOW UP",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "MÜKEMMEL",
+      "cap": 111
+     },
+     {
+      "t": "BİR GLOW UP",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "İÇİN",
+      "cap": 118
+     },
+     {
+      "t": "İPUÇLARI",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "CONSEJOS",
+      "cap": 111
+     },
+     {
+      "t": "PARA TU",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "GLOW UP",
+      "cap": 118
+     },
+     {
+      "t": "PERFECTO",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "AVOIR",
+     [
+      {
+       "t": "UNE PEAU NETTE",
+       "couleur": "#d98a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vjAOBx-Biis",
+     "titre": "Comment Avoir une Peau Parfaite ? [Guide Homme]",
+     "chaine": "Samy C",
+     "vues": "298 k vues",
+     "date": "il y a 3 ans",
+     "duree": "4:47",
+     "avatar": "https://yt3.ggpht.com/2Jthe7dILUcKs8sOqiTlQMYLf9-9sdF4QbuQ4k4_qTLFPB5C7B5h2h-zWmbibeChDr85JIRKlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "GET",
+     [
+      {
+       "t": "CLEAR SKIN",
+       "couleur": "#d98a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ALOB-NxnU2A",
+     "titre": "how to get clear skin for guys asap (no bs guide)",
+     "chaine": "Lookin' Fresh",
+     "vues": "2.1M views",
+     "date": "3 years ago",
+     "duree": "4:25",
+     "avatar": "https://yt3.ggpht.com/vhAVWHbTnKpu5WNHo07U2-QbufSlbVXj_wFQri94cQtzLvdhkQDOhHPil50oB8vbMfytzxKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "REINE HAUT",
+       "couleur": "#d98a5f"
+      }
+     ],
+     "BEKOMMEN"
+    ],
+    "video": {
+     "id": "XiZzkkBAttI",
+     "titre": "So bekommst du reine Haut  ● Anfänger Hautpflege Tipps für Männer",
+     "chaine": "Daniel Korte",
+     "vues": "135.516 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "4:56",
+     "avatar": "https://yt3.ggpht.com/zFRgJY7iKJBjeZFgLGhS-WkWWr0Hbhl-okJA4kSl0b0ARCvapPQliP8vU3CkLuiks-V9i4kj-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "AVERE",
+     [
+      {
+       "t": "UNA PELLE PULITA",
+       "couleur": "#d98a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FBlGhsCSSZk",
+     "titre": "Come Avere una Pelle Perfetta (Skincare Uomo Semplice)",
+     "chaine": "Diego Capitani",
+     "vues": "3,5K visualizzazioni",
+     "date": "3 mesi fa",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/4LSDAn_glFfzXMfbssAVGA4AuMAyvQuXpKMkuPbcyqixGeb1G1bkg18sn6SGlxcBIKSKIH0qpIo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TER",
+     [
+      {
+       "t": "PELE LIMPA",
+       "couleur": "#d98a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7ghQgFeai-c",
+     "titre": "3 PASSOS para TODO HOMEM ter UMA PELE PERFEITA | Faça Isso e Tenha Um Rosto Perfeito",
+     "chaine": "Homem Aesthetic",
+     "vues": "173 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "10:18",
+     "avatar": "https://yt3.ggpht.com/FdCwg-T-cgt4QqKXrGfMwBhbf1vJCvWtkgzG-wivirhe29UQ2brinyyGodgmqPDUdS_aUDGy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "TEMİZ CİLT",
+       "couleur": "#d98a5f"
+      }
+     ],
+     "SAHİBİ OL"
+    ],
+    "video": {
+     "id": "_rYFeHZ9aoA",
+     "titre": "ERKEK CİLT BAKIM RUTİNİM - 3 ADIMDA ERKEK PARLAK YÜZ İÇİN CİLT BAKIMI",
+     "chaine": "Berkay Kürkcü",
+     "vues": "86 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "4:18",
+     "avatar": "https://yt3.ggpht.com/rSR9XP8rLlh84e-t6xsnZXfC-Z1yghIFur0dX7kykeR4XOS3mikuPCq32nWCqa7t2d0YSrvQ5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 15 dk"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TENER",
+     [
+      {
+       "t": "UNA PIEL LIMPIA",
+       "couleur": "#d98a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NKjFQBluyOc",
+     "titre": "6 HÁBITOS que te CAMBIARÁN LA PIEL - MEJORA tu PIEL rápido y fácil - Simon Scarano",
+     "chaine": "Simon Scarano Dermatologo",
+     "vues": "242 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "14:26",
+     "avatar": "https://yt3.ggpht.com/ceCELhjGthMi19MaMwDWpqdqtVNQ-3eEaXxSoIedkiy3dOEIRwnhinBjTe9u7ms41KwJ_Q5v=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "GRANDIR",
+     [
+      {
+       "t": "AU MAXIMUM",
+       "couleur": "#2f7fbf"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bgrd6YcRcus",
+     "titre": "Comment OPTIMISER sa CROISSANCE en tant qu’ADOLESCENT",
+     "chaine": "Roby Dalier",
+     "vues": "132 k vues",
+     "date": "il y a 2 ans",
+     "duree": "17:04",
+     "avatar": "https://yt3.ggpht.com/jzh1GpeN7SPU-hPbHhoMiMcmO47xzJkILKI7QUlk2j2fiHOZeyK8vyxKcNUVYmVgWeJsxZakujQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "GROW",
+     [
+      {
+       "t": "TALLER",
+       "couleur": "#2f7fbf"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dwCCeU707jw",
+     "titre": "Teen Wants to Grow Taller? This is What Actually Works",
+     "chaine": "Jill Castle | Pediatric Dietitian",
+     "vues": "130K views",
+     "date": "5 years ago",
+     "duree": "11:55",
+     "avatar": "https://yt3.ggpht.com/_4hPI51FTsLJdKyg_v8GliQ8Jae9YedyfnhPj8S1bVorkLLDSYH01NkzvG3t_H_F0QtMFSMcbJg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "GRÖSSER",
+       "couleur": "#2f7fbf"
+      }
+     ],
+     "WERDEN"
+    ],
+    "video": {
+     "id": "ob4lQKmEgUM",
+     "titre": "Größer werden! (Maximalen Wachstum erreichen!)",
+     "chaine": "Aris Latif",
+     "vues": "62.467 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/u5C6yBjX7gMcIBdNkWK0RLUtMGOFa9Vk-tVJ2YF1XU-gqDa0uiP9YAmpv2W4BHX_ltz-LwfHMdU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "DIVENTARE",
+     [
+      {
+       "t": "PIÙ ALTO",
+       "couleur": "#2f7fbf"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XUVpJcn0H4I",
+     "titre": "CRESCERE IN ALTEZZA -  Più alti con 3 esercizi - Estensione e flessione della colonna || Ep. 5",
+     "chaine": "Training Science",
+     "vues": "41K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "5:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kaRAUanebAM2Dkm31_EEXc1X9Yh5G5bkCKOpgxyRURPw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FICAR",
+     [
+      {
+       "t": "MAIS ALTO",
+       "couleur": "#2f7fbf"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q0jaqSJVy04",
+     "titre": "Como AUMENTAR a ALTURA na Adolescência (5 Dicas Simples)",
+     "chaine": "Lucas Fraga",
+     "vues": "228 mil visualizações",
+     "date": "há 10 meses",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/DWcpfn7CmijicjL4ujC4kY4ycS2DExjdi3RuM7kn8-eg-cFqbJI_UrVV27w6_xeONBq7rdqtAUc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "DAHA UZUN",
+       "couleur": "#2f7fbf"
+      }
+     ],
+     "BOYLU OL"
+    ],
+    "video": {
+     "id": "jx5P6F90xt8",
+     "titre": "Ergenlikte Boy Uzatma | Osman Müftüoğlu",
+     "chaine": "Osman Müftüoğlu",
+     "vues": "81 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/eznT12-4ypQZyL1Y0ZG3OPweqAF8qyemkFcwyyC3ZphfwJNXX0PnpOC7Yv03rE6s7SsmeDet=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CRECER",
+     [
+      {
+       "t": "AL MÁXIMO",
+       "couleur": "#2f7fbf"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gh4z3OINKXI",
+     "titre": "Como ser alto, mi experiencia (1,70m a 1,94m)",
+     "chaine": "Uri Martínez",
+     "vues": "1,1 M de visualizaciones",
+     "date": "hace 3 años",
+     "duree": "8:16",
+     "avatar": "https://yt3.ggpht.com/x9yo4jEaZGkUqopTeGLZPvZ1c9iBFpT1_yQM1sJFFKZBDv8Rza2fkhdKDKRigsI7Q1d9pdZwyqI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "MUSCLER",
+     [
+      {
+       "t": "TON ESPRIT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "TRAIN",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN KOPF",
+     [
+      {
+       "t": "TRAINIEREN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ALLENARE",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TREINAR",
+     [
+      {
+       "t": "A MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNİ",
+     [
+      {
+       "t": "ÇALIŞTIR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "es": {
+    "titre": [
+     "EJERCITAR",
+     [
+      {
+       "t": "TU MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     [
+      {
+       "t": "SENTIR BON",
+       "couleur": "#9b59b6"
+      }
+     ],
+     "TOUTE LA JOURNÉE"
+    ],
+    "video": {
+     "id": "G-jOKnZNmGw",
+     "titre": "Comment sentir bon toute la journée (sans en faire trop)",
+     "chaine": "Ethan",
+     "vues": "54 k vues",
+     "date": "il y a 3 semaines",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/Ktl1N7TTl-jMGvhALoeayhbQjtX9CBM_dGnyPHkjOzVttsqjlDvCTBeEYJxTwwaWyJX6MHAVLWU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "SMELL GOOD",
+       "couleur": "#9b59b6"
+      }
+     ],
+     "ALL DAY"
+    ],
+    "video": {
+     "id": "vyHhsF6CLT8",
+     "titre": "How To Always Smell Good As A Man",
+     "chaine": "Legendary Luke",
+     "vues": "932K views",
+     "date": "8 months ago",
+     "duree": "9:31",
+     "avatar": "https://yt3.ggpht.com/6jCuNDPzbDJunJ-hkDnL17lALND9PwT3n3Zf7fhDnnbO7NUwi88du9Yow5u3ZMhBmGWwaXzAWow=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN GANZEN TAG",
+     [
+      {
+       "t": "GUT RIECHEN",
+       "couleur": "#9b59b6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jP3w74tV-T8",
+     "titre": "Wie du Wirklich mal gut riechst (beste Anleitung für Männer)",
+     "chaine": "KEVO",
+     "vues": "25.348 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "4:49",
+     "avatar": "https://yt3.ggpht.com/y3jNrtN7TWdfo7O1iNZE4nHBAOitVkicAS89uybsEQT8vso9GpwZATlYU1g2AmeWJzDg5cBttw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     [
+      {
+       "t": "PROFUMARE",
+       "couleur": "#9b59b6"
+      }
+     ],
+     "TUTTO IL GIORNO"
+    ],
+    "video": {
+     "id": "juYMwcweh3c",
+     "titre": "5 Trucchi per Essere il Più Profumato Tutto il Giorno",
+     "chaine": "Diego Capitani",
+     "vues": "4,4K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "7:26",
+     "avatar": "https://yt3.ggpht.com/4LSDAn_glFfzXMfbssAVGA4AuMAyvQuXpKMkuPbcyqixGeb1G1bkg18sn6SGlxcBIKSKIH0qpIo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     [
+      {
+       "t": "FICAR CHEIROSO",
+       "couleur": "#9b59b6"
+      }
+     ],
+     "O DIA TODO"
+    ],
+    "video": {
+     "id": "fi7oryDsYhM",
+     "titre": "COMO FICAR MAIS CHEIROSO (em 12 dicas)",
+     "chaine": "Manual do Homem Moderno",
+     "vues": "152 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "10:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mVTK_vK_onbT2udbgwbUQPecgJlYAooLxVGpd4Gk7kv2I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "GÜN BOYU",
+     [
+      {
+       "t": "GÜZEL KOK",
+       "couleur": "#9b59b6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RA74aTnIGZg",
+     "titre": "Bütün Gün Boyunca Güzel Kokmak İçin 10 Tavsiye",
+     "chaine": "Berkay Kürkcü",
+     "vues": "188 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "10:04",
+     "avatar": "https://yt3.ggpht.com/rSR9XP8rLlh84e-t6xsnZXfC-Z1yghIFur0dX7kykeR4XOS3mikuPCq32nWCqa7t2d0YSrvQ5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "OLER BIEN",
+       "couleur": "#9b59b6"
+      }
+     ],
+     "TODO EL DÍA"
+    ],
+    "video": {
+     "id": "kjrsjyf5nw4",
+     "titre": "Cómo oler BIEN Todo el Día si eres HOMBRE",
+     "chaine": "Misaglez Lifestyle",
+     "vues": "317 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "10:37",
+     "avatar": "https://yt3.ggpht.com/LcC8WQXnx1ExezapQW2GFbtoYNG4vOLHjo4IMpGG9QuHRcdNm2p2LaAWL38fHLU9dHZ_OFagEQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "BIEN",
+     [
+      {
+       "t": "TE DOUCHER",
+       "couleur": "#1fa3a3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hr0aXwfXJ9c",
+     "titre": "COMMENT PRENDRE UNE BONNE DOUCHE | Routine Pour Homme",
+     "chaine": "GENTLEMEN 1STFr.",
+     "vues": "170 k vues",
+     "date": "il y a 6 ans",
+     "duree": "7:01",
+     "avatar": "https://yt3.ggpht.com/yx-ffe65EZuJT8-teIcQ-u-k7r5vNVuSnPLAKS40gg3j5qZ6jD8C9m-RVjZ6qdD5T97F7Qe4RWg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SHOWER",
+     [
+      {
+       "t": "THE RIGHT WAY",
+       "couleur": "#1fa3a3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1SQbcXZlCFM",
+     "titre": "The Perfect Shower Routine For Men",
+     "chaine": "Teachingmensfashion",
+     "vues": "433K views",
+     "date": "2 years ago",
+     "duree": "11:23",
+     "avatar": "https://yt3.ggpht.com/gVy1Qjp6vtzqOaIR6rYCqfsyc4tBFm0G9guEmJwVhzze3luAa7dO4xQph4T7jdYjnPgJiC53=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "RICHTIG",
+       "couleur": "#1fa3a3"
+      }
+     ],
+     "DUSCHEN"
+    ],
+    "video": {
+     "id": "eBeNmLnqY90",
+     "titre": "Wie man Richtig Duscht | Routine",
+     "chaine": "KEVO",
+     "vues": "23.363 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/y3jNrtN7TWdfo7O1iNZE4nHBAOitVkicAS89uybsEQT8vso9GpwZATlYU1g2AmeWJzDg5cBttw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE LA DOCCIA",
+     [
+      {
+       "t": "NEL MODO GIUSTO",
+       "couleur": "#1fa3a3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rnNMgcC-RB4",
+     "titre": "Routine doccia da uomo dall'inizio alla fine",
+     "chaine": "Marco D'Elia",
+     "vues": "564 visualizzazioni",
+     "date": "7 mesi fa",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/0TkJfpp9q2_0rrkkHbvn5GNvm-x2PVPH05Lu1zaXGx-8momAffton5w8CkZ_955kwFqqbD3z7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TOMAR BANHO",
+     [
+      {
+       "t": "DO JEITO CERTO",
+       "couleur": "#1fa3a3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "COoPfwOlCHU",
+     "titre": "8 ERROS NO BANHO que TODO HOMEM COMETE | glow up masculino",
+     "chaine": "Edson Castro [Oficial]",
+     "vues": "39 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "9:45",
+     "avatar": "https://yt3.ggpht.com/lPh5Di6N1S6ax5tqBONlAt1ueHcWfXfUo-winzBpIFnpmVJMnzuogKGBzFzRmvOF8b22PdH28-U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "DOĞRU",
+       "couleur": "#1fa3a3"
+      }
+     ],
+     "DUŞ AL"
+    ],
+    "video": {
+     "id": "uZu8GtDFsKI",
+     "titre": "DUŞ ALIRKEN YAPMANIZ GEREKENLER ! (Banyo Yapma Tüyoları)",
+     "chaine": "Furkan Şişman Hairstyler",
+     "vues": "87 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "10:14",
+     "avatar": "https://yt3.ggpht.com/ll7qVHZui0rhMgnBJOoZeMn12CqANWek6tbBTCI_oBqQAQCM6JmK6XXrmeRNaVzCWbf7FqN6ng=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 15 dk"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DUCHARTE",
+     [
+      {
+       "t": "CORRECTAMENTE",
+       "couleur": "#1fa3a3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-WgerGKwDdw",
+     "titre": "COMO BAÑARSE BIEN según la CIENCIA",
+     "chaine": "Simon Scarano Dermatologo",
+     "vues": "58 K visualizaciones",
+     "date": "hace 6 meses",
+     "duree": "17:07",
+     "avatar": "https://yt3.ggpht.com/ceCELhjGthMi19MaMwDWpqdqtVNQ-3eEaXxSoIedkiy3dOEIRwnhinBjTe9u7ms41KwJ_Q5v=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   }
+  }
+ ]
+}

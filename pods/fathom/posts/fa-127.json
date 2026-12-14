@@ -1,0 +1,167 @@
+{
+ "id": "fa-127",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7712820317537766689",
+  "vues": 16600
+ },
+ "titre": {
+  "en": "10/10 Skills That Make You Hard To Fool"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make You Hard To Fool #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7520360765111470903"
+ },
+ "notes": "cta B, Sophia en 3e étape à la place de leur étape LockedIn (leur appli). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp, 2e compte modèle (« 10/10 Skills That Make You Hard To Fool », 16,6 k vues, 27/11) : leur « HOW TO » et un mot clé en couleur, la même vraie vidéo YouTube et leur phrase dessous ; leur slide de pub finale LockedIn retirée. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT MAKE YOU",
+     [
+      {
+       "t": "HARD TO FOOL",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SPOT A LIAR",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tpJcBozuF6A",
+     "titre": "Former FBI Agent Explains How to Detect Lying & Deception | Tradecraft | WIRED",
+     "chaine": "WIRED",
+     "vues": "4.6M views",
+     "date": "6 years ago",
+     "duree": "11:25",
+     "avatar": "https://yt3.ggpht.com/3xLaRljIs8OZjbxyGnMlpHXtzrxY-keMiy9foklNwa9G5wzB2stC4ND56rZfZAuyLKmRLMm2cik=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "11 minutes. Spot lies like a former FBI agent."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SPOT MANIPULATION",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wbkvBLyIAzo",
+     "titre": "Every Manipulation Technique & How To Combat It Explained",
+     "chaine": "EverythingProfessor",
+     "vues": "3M views",
+     "date": "1 year ago",
+     "duree": "12:25",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. Spot manipulation and answer it."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "THINK BEFORE YOU SCROLL",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SPOT A FAKE GRAPH",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E91bGT9BjYk",
+     "titre": "How to spot a misleading graph - Lea Gaslowitz",
+     "chaine": "TED-Ed",
+     "vues": "3.8M views",
+     "date": "9 years ago",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. See how a graph can bend the truth."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SPOT ONLINE SCAMS",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CDhAOvsyw2s",
+     "titre": "10 Common Internet Scams and How To Avoid Them",
+     "chaine": "macmostvideo",
+     "vues": "472K views",
+     "date": "2 years ago",
+     "duree": "13:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_muZvgXDZXFbkEYhNX1kGTtsIkhxPkZ8LKTkRhRwOysTLY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "14 minutes. Avoid ten common internet scams."
+    ]
+   }
+  }
+ ]
+}

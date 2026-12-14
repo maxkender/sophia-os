@@ -1,0 +1,469 @@
+{
+ "id": "aw-043",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7656186547464686880",
+  "vues": 400500,
+  "publie_le": "2026-06-27",
+  "accroche": "things that were silently bloating me"
+ },
+ "titre": {
+  "en": "things that were silently bloating me",
+  "fr": "ce qui me faisait gonfler sans que je le sache",
+  "de": "was mich heimlich aufgebläht hat",
+  "it": "cose che mi gonfiavano senza che lo sapessi",
+  "hu": "amik csendben felpuffasztottak",
+  "ro": "lucruri care mă balonau pe ascuns",
+  "el": "πράγματα που με φούσκωναν χωρίς να το ξέρω"
+ },
+ "legendes": {
+  "en": "when i stopped these, my gut changed 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "fr": "quand j'ai arrêté ça, mon ventre a changé 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "de": "als ich damit aufgehört habe, hat sich mein bauch verändert 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "it": "quando ho smesso, la mia pancia è cambiata 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "hu": "amikor abbahagytam, megváltozott a hasam 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "ro": "când m-am oprit, burta mea s-a schimbat 🪷 #wellness #guthealth #debloat #healthyhabits #digestion",
+  "el": "όταν τα σταμάτησα, η κοιλιά μου άλλαξε 🪷 #wellness #guthealth #debloat #healthyhabits #digestion"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « things that were silently bloating me » (400,5 k, 27/06, 2e de la liste ce jour, 6 slides). Ses 5 points repris (l'eau gazeuse, les crudités riches en fodmap, les protéines transformées, la paille, trop de fibres d'un coup) au format des notes d'Emma ; ses protéines transformées deviennent la slide Calyra en 5e (V27 : des protéines de vrais repas, pas seulement des barres). Sans ses marques (eau, barres) ni ses photos. Faits : les boissons gazeuses et la paille font avaler de l'air ; certains légumes riches en FODMAP fermentent (Monash University) ; les polyols des barres fermentent ; augmenter les fibres trop vite donne des gaz. Rien de médical. Photos : banque de l'OS, sans célébrité, ni visage, ni marque lisible.",
+ "banque": {
+  "images/banque/sb-couv-a.jpg": "cf7c32b1-c6a7-4863-bc20-11b92c743b49",
+  "images/banque/sb-couv-b.jpg": "30a522d5-d3f4-489f-90bb-ba1f859913e3",
+  "images/banque/sb-eau.jpg": "044383d0-328b-45f6-928a-463e9184dc99",
+  "images/banque/sb-crudites.jpg": "00b498e3-5d54-4ab1-a1e8-23cb7e00d8bb",
+  "images/banque/sb-paille.jpg": "1c240711-c0c1-4139-87fc-8b7fd8249ef8",
+  "images/banque/repas-43.jpg": "9d834b20-e927-4ebe-9811-db00c3d2bf41",
+  "images/banque/sb-fibres.jpg": "dc35cfd1-ad3f-46e5-ba4d-45149656c812"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/sb-couv-a.jpg",
+    "images/banque/sb-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "things that were silently bloating me",
+    "note": "(and what i do now)"
+   },
+   "fr": {
+    "titre": "ce qui me faisait gonfler sans que je le sache",
+    "note": "(et ce que je fais maintenant)"
+   },
+   "de": {
+    "titre": "was mich heimlich aufgebläht hat",
+    "note": "(und was ich jetzt mache)"
+   },
+   "it": {
+    "titre": "cose che mi gonfiavano senza che lo sapessi",
+    "note": "(e cosa faccio adesso)"
+   },
+   "hu": {
+    "titre": "amik csendben felpuffasztottak",
+    "note": "(és mit csinálok most)"
+   },
+   "ro": {
+    "titre": "lucruri care mă balonau pe ascuns",
+    "note": "(și ce fac acum)"
+   },
+   "el": {
+    "titre": "πράγματα που με φούσκωναν χωρίς να το ξέρω",
+    "note": "(και τι κάνω τώρα)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sb-eau.jpg",
+   "en": {
+    "titre": "1. _sparkling_ water",
+    "intro": "all day, _every day_",
+    "paragraphes": [
+     "the bubbles are gas, and some of it _ends up in your belly_",
+     "still water _most of the day_"
+    ],
+    "chute": "save the bubbles _for dinner_"
+   },
+   "fr": {
+    "titre": "1. l'eau _pétillante_",
+    "intro": "toute la journée, _tous les jours_",
+    "paragraphes": [
+     "les bulles, c'est du gaz, et une partie _finit dans ton ventre_",
+     "de l'eau plate _la plupart du temps_"
+    ],
+    "chute": "les bulles, _pour le dîner_"
+   },
+   "de": {
+    "titre": "1. _sprudelwasser_",
+    "intro": "den ganzen tag, _jeden tag_",
+    "paragraphes": [
+     "die bläschen sind gas, und ein teil _landet in deinem bauch_",
+     "stilles wasser _die meiste zeit_"
+    ],
+    "chute": "bläschen nur _zum abendessen_"
+   },
+   "it": {
+    "titre": "1. l'acqua _frizzante_",
+    "intro": "tutto il giorno, _ogni giorno_",
+    "paragraphes": [
+     "le bollicine sono gas, e una parte _finisce nella tua pancia_",
+     "acqua naturale _quasi sempre_"
+    ],
+    "chute": "le bollicine _per la cena_"
+   },
+   "hu": {
+    "titre": "1. a _szénsavas_ víz",
+    "intro": "egész nap, _minden nap_",
+    "paragraphes": [
+     "a buborék gáz, és egy része _a hasadban köt ki_",
+     "szénsavmentes víz _többnyire_"
+    ],
+    "chute": "a buborék _maradjon vacsorára_"
+   },
+   "ro": {
+    "titre": "1. apa _carbogazoasă_",
+    "intro": "toată ziua, _în fiecare zi_",
+    "paragraphes": [
+     "bulele sunt gaz, iar o parte _ajunge în burta ta_",
+     "apă plată _mai tot timpul_"
+    ],
+    "chute": "bulele, _doar la cină_"
+   },
+   "el": {
+    "titre": "1. το _ανθρακούχο_ νερό",
+    "intro": "όλη μέρα, _κάθε μέρα_",
+    "paragraphes": [
+     "οι φυσαλίδες είναι αέριο, και ένα μέρος _καταλήγει στην κοιλιά σου_",
+     "νερό χωρίς ανθρακικό _τις περισσότερες ώρες_"
+    ],
+    "chute": "τις φυσαλίδες _για το βραδινό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sb-crudites.jpg",
+   "en": {
+    "titre": "2. _piles of raw_ veggies",
+    "intro": "the bigger the bowl, _the worse_",
+    "paragraphes": [
+     "some veggies are high fodmap and _hard on sensitive guts_ when raw",
+     "roasted or steamed _feel easier_"
+    ],
+    "chute": "cook some, _keep some raw_"
+   },
+   "fr": {
+    "titre": "2. des _montagnes de crudités_",
+    "intro": "plus le bol est gros, _pire c'est_",
+    "paragraphes": [
+     "certains légumes sont riches en fodmap et _durs pour les ventres sensibles_ crus",
+     "rôtis ou vapeur, _c'est plus doux_"
+    ],
+    "chute": "cuis-en, _garde un peu de cru_"
+   },
+   "de": {
+    "titre": "2. _berge rohes_ gemüse",
+    "intro": "je größer die schüssel, _desto schlimmer_",
+    "paragraphes": [
+     "manche gemüse sind reich an fodmaps und roh _hart für empfindliche bäuche_",
+     "geröstet oder gedämpft _geht leichter_"
+    ],
+    "chute": "koch einiges, _lass etwas roh_"
+   },
+   "it": {
+    "titre": "2. _montagne di verdure_ crude",
+    "intro": "più grande la ciotola, _peggio è_",
+    "paragraphes": [
+     "alcune verdure sono ricche di fodmap e _dure per le pance sensibili_ se crude",
+     "arrosto o al vapore _sono più leggere_"
+    ],
+    "chute": "cuocine un po', _tienine un po' crude_"
+   },
+   "hu": {
+    "titre": "2. _egy halom nyers_ zöldség",
+    "intro": "minél nagyobb a tál, _annál rosszabb_",
+    "paragraphes": [
+     "egyes zöldségek sok fodmapot tartalmaznak, és nyersen _megterhelik az érzékeny hasat_",
+     "sütve vagy párolva _könnyebb_"
+    ],
+    "chute": "főzz meg párat, _hagyj kevés nyerset_"
+   },
+   "ro": {
+    "titre": "2. _munți de legume_ crude",
+    "intro": "cu cât bolul e mai mare, _cu atât mai rău_",
+    "paragraphes": [
+     "unele legume au mulți fodmap și sunt _grele pentru burțile sensibile_ crude",
+     "coapte sau la abur _merg mai ușor_"
+    ],
+    "chute": "gătește o parte, _păstrează puține crude_"
+   },
+   "el": {
+    "titre": "2. _βουνά ωμά_ λαχανικά",
+    "intro": "όσο πιο μεγάλο το μπολ, _τόσο χειρότερα_",
+    "paragraphes": [
+     "κάποια λαχανικά έχουν πολλά fodmap και ωμά _ζορίζουν τις ευαίσθητες κοιλιές_",
+     "ψητά ή στον ατμό _είναι πιο εύκολα_"
+    ],
+    "chute": "μαγείρεψε μερικά, _κράτα λίγα ωμά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sb-paille.jpg",
+   "en": {
+    "titre": "3. drinking _through a straw_",
+    "intro": "iced coffee, _all afternoon_",
+    "paragraphes": [
+     "sipping through a straw makes you _swallow more air_",
+     "straight from the glass, _slowly_"
+    ],
+    "chute": "less air, _less puff_"
+   },
+   "fr": {
+    "titre": "3. boire _à la paille_",
+    "intro": "café glacé, _tout l'après-midi_",
+    "paragraphes": [
+     "boire à la paille fait _avaler plus d'air_",
+     "directement au verre, _doucement_"
+    ],
+    "chute": "moins d'air, _moins gonflée_"
+   },
+   "de": {
+    "titre": "3. trinken _mit strohhalm_",
+    "intro": "eiskaffee, _den ganzen nachmittag_",
+    "paragraphes": [
+     "mit strohhalm _schluckst du mehr luft_",
+     "direkt aus dem glas, _langsam_"
+    ],
+    "chute": "weniger luft, _weniger bläh_"
+   },
+   "it": {
+    "titre": "3. bere _con la cannuccia_",
+    "intro": "caffè freddo, _tutto il pomeriggio_",
+    "paragraphes": [
+     "bere con la cannuccia fa _ingoiare più aria_",
+     "direttamente dal bicchiere, _piano_"
+    ],
+    "chute": "meno aria, _meno gonfia_"
+   },
+   "hu": {
+    "titre": "3. _szívószállal_ inni",
+    "intro": "jeges kávé _egész délután_",
+    "paragraphes": [
+     "szívószállal _több levegőt nyelsz_",
+     "egyenesen a pohárból, _lassan_"
+    ],
+    "chute": "kevesebb levegő, _kevesebb puffadás_"
+   },
+   "ro": {
+    "titre": "3. băutul _cu paiul_",
+    "intro": "cafea cu gheață _toată după-amiaza_",
+    "paragraphes": [
+     "când bei cu paiul, _înghiți mai mult aer_",
+     "direct din pahar, _încet_"
+    ],
+    "chute": "mai puțin aer, _mai puțină balonare_"
+   },
+   "el": {
+    "titre": "3. πίνοντας _με καλαμάκι_",
+    "intro": "παγωμένος καφές _όλο το απόγευμα_",
+    "paragraphes": [
+     "με το καλαμάκι _καταπίνεις περισσότερο αέρα_",
+     "κατευθείαν από το ποτήρι, _αργά_"
+    ],
+    "chute": "λιγότερος αέρας, _λιγότερο φούσκωμα_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-43.jpg",
+   "en": {
+    "titre": "4. protein _from bars only_",
+    "intro": "bars and shakes _all day long_",
+    "paragraphes": [
+     "some bars use sugar alcohols that _ferment in your gut_; real food sat better with me",
+     "my tip: the Calyra app shows me _the protein and calories_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. les protéines _juste en barres_",
+    "intro": "barres et shakes _toute la journée_",
+    "paragraphes": [
+     "certaines barres contiennent des polyols qui _fermentent dans l'intestin_ ; les vrais repas me vont mieux",
+     "mon tip : l'appli Calyra me montre _les protéines et calories_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. protein _nur aus riegeln_",
+    "intro": "riegel und shakes _den ganzen tag_",
+    "paragraphes": [
+     "manche riegel enthalten zuckeralkohole, die _im darm gären_; echtes essen bekommt mir besser",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _protein und kalorien_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. proteine _solo dalle barrette_",
+    "intro": "barrette e shake _tutto il giorno_",
+    "paragraphes": [
+     "alcune barrette hanno polioli che _fermentano nell'intestino_; il cibo vero mi fa stare meglio",
+     "il mio tip: l'app Calyra mi mostra _proteine e calorie_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. fehérje _csak szeletekből_",
+    "intro": "szeletek és shake-ek _egész nap_",
+    "paragraphes": [
+     "egyes szeletekben cukoralkoholok vannak, amik _erjednek a bélben_; a valódi étel jobban esett",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom fehérjéjét és kalóriáit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. proteine _doar din batoane_",
+    "intro": "batoane și shake-uri _toată ziua_",
+    "paragraphes": [
+     "unele batoane au polioli care _fermentează în intestin_; mâncarea reală mi-a priit mai mult",
+     "sfatul meu: aplicația Calyra îmi arată _proteinele și caloriile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. πρωτεΐνη _μόνο από μπάρες_",
+    "intro": "μπάρες και shakes _όλη μέρα_",
+    "paragraphes": [
+     "κάποιες μπάρες έχουν πολυόλες που _ζυμώνονται στο έντερο_· το αληθινό φαγητό μου κάθισε καλύτερα",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _πρωτεΐνη και θερμίδες_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sb-fibres.jpg",
+   "en": {
+    "titre": "5. _all the fiber_ at once",
+    "intro": "going from zero _to a huge salad_",
+    "paragraphes": [
+     "fiber is good for you, but a sudden jump _gives your gut more gas_",
+     "add it _little by little_"
+    ],
+    "chute": "go slow, _your gut will thank you_"
+   },
+   "fr": {
+    "titre": "5. _toutes les fibres_ d'un coup",
+    "intro": "passer de zéro _à une énorme salade_",
+    "paragraphes": [
+     "les fibres, c'est bien, mais une hausse soudaine _donne plus de gaz_",
+     "ajoute-les _petit à petit_"
+    ],
+    "chute": "doucement, _ton ventre te dira merci_"
+   },
+   "de": {
+    "titre": "5. _alle ballaststoffe_ auf einmal",
+    "intro": "von null _auf einen riesensalat_",
+    "paragraphes": [
+     "ballaststoffe sind gut, aber ein plötzlicher sprung _macht mehr gase_",
+     "nach und nach _steigern_"
+    ],
+    "chute": "langsam, _dein bauch dankt dir_"
+   },
+   "it": {
+    "titre": "5. _tutte le fibre_ in una volta",
+    "intro": "da zero _a un'insalata enorme_",
+    "paragraphes": [
+     "le fibre fanno bene, ma un salto improvviso _dà più gas_",
+     "aggiungile _poco a poco_"
+    ],
+    "chute": "piano, _la pancia ringrazia_"
+   },
+   "hu": {
+    "titre": "5. _az összes rost_ egyszerre",
+    "intro": "nulláról _egy óriás salátára_",
+    "paragraphes": [
+     "a rost jó, de a hirtelen ugrás _több gázt okoz_",
+     "adagold _apránként_"
+    ],
+    "chute": "lassan, _a hasad hálás lesz_"
+   },
+   "ro": {
+    "titre": "5. _toate fibrele_ deodată",
+    "intro": "de la zero _la o salată uriașă_",
+    "paragraphes": [
+     "fibrele sunt bune, dar un salt brusc _îți dă mai multe gaze_",
+     "adaugă-le _puțin câte puțin_"
+    ],
+    "chute": "încet, _burta îți mulțumește_"
+   },
+   "el": {
+    "titre": "5. _όλες οι φυτικές ίνες_ μαζί",
+    "intro": "από το μηδέν _σε μια τεράστια σαλάτα_",
+    "paragraphes": [
+     "οι ίνες κάνουν καλό, αλλά ένα απότομο άλμα _φέρνει περισσότερα αέρια_",
+     "πρόσθεσέ τες _σιγά σιγά_"
+    ],
+    "chute": "αργά, _η κοιλιά σου θα σ' ευχαριστεί_"
+   }
+  }
+ ]
+}

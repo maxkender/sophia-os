@@ -135,6 +135,37 @@ export function estLabelInactif(carte: CarteLabel | undefined, createdAt: string
   return !estLabelNeuf(createdAt, maintenant) && Number.isFinite(Date.parse(createdAt ?? ""));
 }
 
+/** Un podz rattaché à un label (`pods`), tel que `listerPodzDesLabels` le lit. */
+export interface PodzDuLabel {
+  label_id: string;
+  nom: string;
+  actif: boolean;
+}
+
+/**
+ * 10/12 : les labels en pause. Un label 100 % podz dont aucun podz n'est actif (`pods.actif = false`) ne reçoit
+ * plus de posts : Milly, cozy_girl, Kaja… Rend, pour chacun, les noms de ses podz arrêtés. Un label qui a des
+ * sources continue sans son podz : il n'est pas en pause.
+ */
+export function labelsEnPause(
+  podz: readonly PodzDuLabel[],
+  centPodz: readonly { label_id: string }[],
+): Map<string, string[]> {
+  const sansSource = new Set(centPodz.map((l) => l.label_id));
+  const parLabel = new Map<string, { actif: boolean; noms: string[] }>();
+  for (const p of podz) {
+    const l = parLabel.get(p.label_id) ?? { actif: false, noms: [] };
+    l.actif ||= p.actif;
+    l.noms.push(p.nom);
+    parLabel.set(p.label_id, l);
+  }
+  const enPause = new Map<string, string[]>();
+  for (const [labelId, l] of parLabel) {
+    if (!l.actif && sansSource.has(labelId)) enPause.set(labelId, l.noms);
+  }
+  return enPause;
+}
+
 export function versCartes(brut: unknown): Map<string, CarteLabel> {
   const cartes = new Map<string, CarteLabel>();
   for (const l of liste(brut)) {

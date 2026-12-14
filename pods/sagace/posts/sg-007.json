@@ -27,7 +27,8 @@
   "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu",
   "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto",
   "bg": "10 умения 10/10, които струват повече от диплома",
-  "et": "10 oskust 10/10, mis on väärt rohkem kui diplom"
+  "et": "10 oskust 10/10, mis on väärt rohkem kui diplom",
+  "nl": "10 vaardigheden 10/10 die meer waard zijn dan een diploma"
  },
  "legendes": {
   "fr": "10 compétences 10/10 qui valent plus qu'un diplôme #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -50,7 +51,8 @@
   "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu #mācītiestiktokā #pašattīstība #prasmes",
   "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto #opitiktokissa #itsensäkehittäminen #taidot",
   "bg": "10 умения 10/10, които струват повече от диплома #учисвтикток #саморазвитие #умения",
-  "et": "10 oskust 10/10, mis on väärt rohkem kui diplom #õpitiktokis #eneseareng #oskused"
+  "et": "10 oskust 10/10, mis on väärt rohkem kui diplom #õpitiktokis #eneseareng #oskused",
+  "nl": "10 vaardigheden 10/10 die meer waard zijn dan een diploma #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "son original - psycho - psycho",
@@ -517,6 +519,28 @@
      },
      {
       "t": "DIPLOM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 122
+     },
+     {
+      "t": "MEER WAARD",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "DAN EEN",
+      "cap": 150
+     },
+     {
+      "t": "DIPLOMA",
       "cap": 198,
       "couleur": "brun"
      }
@@ -1007,6 +1031,29 @@
     "sous": [
      "1-2 tundi õppimist"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "BEGRIJP",
+       "couleur": "#0b1a80"
+      }
+     ],
+     "RENTE OP RENTE"
+    ],
+    "video": {
+     "id": "g9WcD0ES_HE",
+     "titre": "Rente op rente, hoe werkt dat? | Compound Interest",
+     "chaine": "LangzaamRijker",
+     "vues": "15K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/2Xc9BGFlq96F40oM-VBk47VGadiYNm2EKK2OaP7eEXA-9VBZXKRw9cCvAJ9ohqp-iOVT14yStA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 uur om te leren"
+    ]
    }
   },
   {
@@ -1493,6 +1540,29 @@
     "sous": [
      "3-4 tundi õppimist"
     ]
+   },
+   "nl": {
+    "titre": [
+     "OMGEKEERDE",
+     [
+      {
+       "t": "PSYCHOLOGIE",
+       "couleur": "#ae8066"
+      }
+     ]
+    ],
+    "video": {
+     "id": "a0YWgsu37ZE",
+     "titre": "Omgekeerde Psychologie in zijn puurste vorm",
+     "chaine": "Mama Pagina",
+     "vues": "1,2K weergaven",
+     "date": "13 jaar geleden",
+     "duree": "0:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m-h4WZsald5js2pRhpWBuS8Dn2RrOXDoCKOVi57oO1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 uur om te leren"
+    ]
    }
   },
   {
@@ -1937,6 +2007,27 @@
     },
     "sous": [
      "5 min päevas"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "ELKE DAG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lessen geschreven",
+      "door echte docenten."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2423,6 +2514,29 @@
     },
     "sous": [
      "4-5 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "TREK",
+       "couleur": "#dcb83c"
+      }
+     ],
+     "DE AANDACHT"
+    ],
+    "video": {
+     "id": "nDJKpCvCjXc",
+     "titre": "Hoe krijg en behoud je als spreker de aandacht? | PRESENTEERTIP",
+     "chaine": "Nederlands Debat Instituut",
+     "vues": "921 weergaven",
+     "date": "3 jaar geleden",
+     "duree": "2:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBMxXoyFtKZAWIvp2Qb406CsEB1_JgJYrjkPR0RZVSMEY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4-5 uur om te leren"
     ]
    }
   },
@@ -2913,6 +3027,29 @@
     "sous": [
      "2-3 tundi õppimist"
     ]
+   },
+   "nl": {
+    "titre": [
+     "VERKOOP",
+     [
+      {
+       "t": "ALLES",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AMM80SSGJZ4",
+     "titre": "Hoe werkt een goed verkoopgesprek?",
+     "chaine": "Bart van den Belt (NL)",
+     "vues": "42K weergaven",
+     "date": "11 jaar geleden",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/DGuzxnrH-phaNwZLuphTzwFNGv3rlR9gv0jPabNMRAlgdlCWU98eROwZpkiryyKCrYbshjteJA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
    }
   },
   {
@@ -3398,6 +3535,29 @@
     },
     "sous": [
      "2-3 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "GEBRUIK AI",
+       "couleur": "#3a929a"
+      }
+     ],
+     "OP DE JUISTE MANIER"
+    ],
+    "video": {
+     "id": "W8MecsHsUXs",
+     "titre": "9 ChatGPT Tips en Tricks Nederlands Hoe Gebruik Je ChatGPT | ChatGPT voor Beginners",
+     "chaine": "Dieuwke",
+     "vues": "4,7K weergaven",
+     "date": "1 jaar geleden",
+     "duree": "11:06",
+     "avatar": "https://yt3.ggpht.com/CMUACLpuapmRJT6S-NkbhQrq7tHjQV5yAJLVaVzlC4xepp9uylokQnYK0aBLKDA35eWIsZBA-PI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
     ]
    }
   }

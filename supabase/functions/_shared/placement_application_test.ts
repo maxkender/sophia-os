@@ -16,6 +16,7 @@ import {
   integrerApplication,
   type PlacementApplicationEntree,
   positionsAutorisees,
+  texteQuasiVide,
   variantesValidesApplication,
 } from "./placement_application.ts";
 
@@ -268,4 +269,72 @@ Deno.test("integrerApplication : réponse illisible → relance", async () => {
   );
   assertEquals(prompts.length, 2);
   assertEquals(resultat?.bestIndex, 0, "best hors bornes → première variante valable");
+});
+
+// ---------------------------------------------------------------------------
+// 1078 : la slide de fin ajoutée (sans texte) après la dernière slide.
+// ---------------------------------------------------------------------------
+
+const AVEC_FIN = (): PlacementApplicationEntree => {
+  const e = entree();
+  const fin = Math.max(...e.slides.map((s) => s.position)) + 1;
+  return {
+    ...e,
+    slides: [...e.slides, { position: fin, text: "" }],
+    positionImposee: fin,
+    slideFin: { position: fin, visuel: "un plat, avec à côté un téléphone qui affiche l'écran de l'appli Unswipe" },
+  };
+};
+
+Deno.test("slide de fin : le modèle écrit son texte (ni numéro, ni longueur à copier) et ne choisit qu'elle", () => {
+  const e = AVEC_FIN();
+  const fin = e.positionImposee!;
+  const prompt = construirePromptPlacementApplication(e);
+  assertEquals(positionsAutorisees(e.slides, fin), [fin]);
+  assertStringIncludes(prompt, `Slide ${fin} : (slide ajoutée à la fin, sans texte ; son image : un plat, avec à côté un téléphone`);
+  assertStringIncludes(prompt, `La slide ${fin} est une slide AJOUTÉE après la dernière`);
+  assertStringIncludes(prompt, `Position imposée : choisis la slide ${fin} UNIQUEMENT`);
+  assertStringIncludes(prompt, "ne PAS porter de numéro de liste");
+  assertStringIncludes(prompt, "entre 60 et 140 caractères");
+  assert(!prompt.includes("reprendre EXACTEMENT le préfixe"), "rien à reprendre : la slide n'a pas de texte");
+  assert(!prompt.includes("cite une appli concurrente"));
+});
+
+Deno.test("slide de fin : sans elle (ou ailleurs qu'à la position imposée), le prompt d'avant", () => {
+  // Vérifié octet pour octet contre le module d'avant 1078 au moment du changement ; épinglé ici sur ses règles.
+  const e = AVEC_FIN();
+  for (const p of [entree(), entree({ positionImposee: 3 }), { ...e, positionImposee: 3 }]) {
+    const prompt = construirePromptPlacementApplication(p);
+    assertStringIncludes(prompt, "- reprendre EXACTEMENT le préfixe de la slide remplacée");
+    assertStringIncludes(prompt, "(à ±20 % du nombre de caractères)");
+    assert(!prompt.includes("AJOUTÉE"));
+    assert(!prompt.includes("slide ajoutée à la fin"));
+  }
+  assertEquals(
+    construirePromptPlacementApplication({ ...e, positionImposee: 3 }),
+    construirePromptPlacementApplication({ ...e, positionImposee: 3, slideFin: undefined }),
+  );
+});
+
+Deno.test("1084 : une slide pub qui n'est qu'un numéro est « quasi vide » ; un vrai conseil ne l'est pas", () => {
+  for (const t of ["5.", " 10. ", "3)", "", null, "•", "🔥 5.", "JournAI app"]) assert(texteQuasiVide(t), String(t));
+  for (const t of ["5. Track your macros with JournAI", "10. Remember how you felt that day"]) {
+    assert(!texteQuasiVide(t), t);
+  }
+});
+
+Deno.test("1084 : slide pub remplacée sur place : son texte d'origine est montré, ni « AJOUTÉE » ni slide vide", () => {
+  const prompt = construirePromptPlacementApplication({
+    masterPrompt: "Prompt Calyra.",
+    slides: [{ position: 1, text: "gym tips" }, { position: 2, text: "1. eat protein" }, { position: 3, text: "2. track with JournAI daily" }],
+    caption: "",
+    langue: "en",
+    application: { slug: "calyra", nom: "Calyra" },
+    positionImposee: 3,
+    slideFin: { position: 3, visuel: "un plat", remplace: true },
+  });
+  assertStringIncludes(prompt, `Slide 3 : "2. track with JournAI daily" (slide pub d'une autre appli ; sa nouvelle image : un plat)`);
+  assertStringIncludes(prompt, "La slide 3 faisait la pub d'une autre appli");
+  assertStringIncludes(prompt, "à ±20 %");
+  assert(!prompt.includes("AJOUTÉE"));
 });

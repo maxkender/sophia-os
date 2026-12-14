@@ -10,7 +10,17 @@
   "it": "5 idee filosofiche che ti ricablano il cervello",
   "nl": "5 filosofische ideeën die je brein herbedraden",
   "tr": "beynini yeniden kuran 5 felsefi fikir",
-  "sr": "5 filozofskih ideja koje ti prespajaju mozak"
+  "sr": "5 filozofskih ideja koje ti prespajaju mozak",
+  "bg": "5 философски идеи, които пренареждат мозъка ти",
+  "cs": "5 filozofických myšlenek, které ti fakt přenastaví mozek",
+  "el": "5 φιλοσοφικές ιδέες που αλλάζουν τον εγκέφαλό σου",
+  "fi": "5 filosofista ideaa, jotka muuttavat aivosi",
+  "fr": "5 idées de philo qui reprogramment ton cerveau",
+  "hr": "5 filozofskih ideja koje ti stvarno prespajaju mozak",
+  "lt": "5 filosofinės idėjos, kurios tikrai perjungia tavo smegenis",
+  "lv": "5 filozofijas idejas, kas tiešām pārslēdz tavas smadzenes",
+  "pl": "5 idei filozoficznych, które naprawdę przestawiają mózg",
+  "sk": "5 filozofických myšlienok, ktoré ti fakt prestavia mozog"
  },
  "legendes": {
   "en": "#philosophy #stoicism #mindset #lockedin",
@@ -21,7 +31,17 @@
   "it": "#filosofia #stoicismo #riflessioni #crescitapersonale",
   "nl": "#filosofie #stoïcisme #denken #zelfontwikkeling",
   "tr": "#felsefe #stoacılık #düşünce #kişiselgelişim",
-  "sr": "#filozofija #stoicizam #razmišljanje #samorazvoj"
+  "sr": "#filozofija #stoicizam #razmišljanje #samorazvoj",
+  "bg": "#философия #стоицизъм #мислене #знание",
+  "cs": "#filozofie #stoicismus #myšlení #nika",
+  "el": "#φιλοσοφία #στωικισμός #σκέψη #γνώση",
+  "fi": "#filosofia #stoalaisuus #ajattelu #tieto",
+  "fr": "#philosophie #stoïcisme #mindset #niche",
+  "hr": "#filozofija #stoicizam #razmišljanje #znanje",
+  "lt": "#filosofija #stoicizmas #mąstymas #žinios",
+  "lv": "#filozofija #stoicisms #domāšana #zināšanas",
+  "pl": "#filozofia #stoicyzm #myślenie #wiedza",
+  "sk": "#filozofia #stoicizmus #myslenie #nika"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -75,6 +95,56 @@
     "titre": "5 filozofskih ideja koje ti prespajaju mozak",
     "image": "images/cerveau-36.jpg",
     "legende": "(treći deo)"
+   },
+   "bg": {
+    "titre": "5 философски идеи, които пренареждат мозъка ти",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(част трета)"
+   },
+   "cs": {
+    "titre": "5 filozofických myšlenek, které ti fakt přenastaví mozek",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(třetí díl)"
+   },
+   "el": {
+    "titre": "5 φιλοσοφικές ιδέες που αλλάζουν τον εγκέφαλό σου",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(μέρος τρίτο)"
+   },
+   "fi": {
+    "titre": "5 filosofista ideaa, jotka muuttavat aivosi",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(osa kolme)"
+   },
+   "fr": {
+    "titre": "5 idées de philo qui reprogramment ton cerveau",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(partie trois)"
+   },
+   "hr": {
+    "titre": "5 filozofskih ideja koje ti stvarno prespajaju mozak",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(treći dio)"
+   },
+   "lt": {
+    "titre": "5 filosofinės idėjos, kurios tikrai perjungia tavo smegenis",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(trečia dalis)"
+   },
+   "lv": {
+    "titre": "5 filozofijas idejas, kas tiešām pārslēdz tavas smadzenes",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(trešā daļa)"
+   },
+   "pl": {
+    "titre": "5 idei filozoficznych, które naprawdę przestawiają mózg",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(część trzecia)"
+   },
+   "sk": {
+    "titre": "5 filozofických myšlienok, ktoré ti fakt prestavia mozog",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(tretia časť)"
    }
   },
   {
@@ -123,6 +193,56 @@
     "titre": "Memento mori",
     "texte": "\"seti se da ćeš umreti.\" stoici su to koristili da prestanu da traće dane. marko aurelije je pisao: mogao bi da napustiš život odmah, neka to odluči šta radiš, govoriš i misliš",
     "image": "images/vanite.jpg"
+   },
+   "bg": {
+    "titre": "Memento mori",
+    "texte": "„помни, че ще умреш.“ стоиците го използват, за да не пилеят дни. марк аврелий пише: можеш да напуснеш живота още сега, нека това решава какво правиш, казваш и мислиш",
+    "image": "images/vanite.jpg"
+   },
+   "cs": {
+    "titre": "Memento mori",
+    "texte": "„pamatuj, že zemřeš.“ stoici to používali, aby neplýtvali dny. marcus aurelius napsal: mohl bys odejít ze života hned teď, ať to rozhoduje, co děláš, říkáš a myslíš",
+    "image": "images/vanite.jpg"
+   },
+   "el": {
+    "titre": "Memento mori",
+    "texte": "«θυμήσου ότι θα πεθάνεις.» οι στωικοί το χρησιμοποιούσαν για να μη σπαταλούν μέρες. ο μάρκος αυρήλιος έγραψε: θα μπορούσες να φύγεις από τη ζωή τώρα, άσ' το να αποφασίζει τι κάνεις, λες και σκέφτεσαι",
+    "image": "images/vanite.jpg"
+   },
+   "fi": {
+    "titre": "Memento mori",
+    "texte": "”muista, että kuolet.” stoalaiset käyttivät sitä, etteivät haaskaisi päiviään. marcus aurelius kirjoitti: voisit lähteä elämästä nyt heti, anna sen ratkaista, mitä teet, sanot ja ajattelet",
+    "image": "images/vanite.jpg"
+   },
+   "fr": {
+    "titre": "Memento mori",
+    "texte": "« souviens-toi que tu vas mourir. » les stoïciens s'en servaient pour ne pas gâcher leurs journées. marc aurèle écrit : tu pourrais quitter la vie à l'instant, que cela décide de ce que tu fais, dis et penses",
+    "image": "images/vanite.jpg"
+   },
+   "hr": {
+    "titre": "Memento mori",
+    "texte": "„sjeti se da ćeš umrijeti.“ stoici su to koristili da ne traće dane. marko aurelije napisao je: mogao bi otići iz života upravo sada, neka to odlučuje što radiš, govoriš i misliš",
+    "image": "images/vanite.jpg"
+   },
+   "lt": {
+    "titre": "Memento mori",
+    "texte": "„atmink, kad mirsi.“ stoikai tai naudojo, kad nešvaistytų dienų. markas aurelijus rašė: galėtum palikti gyvenimą jau dabar, tegul tai lemia, ką darai, sakai ir galvoji",
+    "image": "images/vanite.jpg"
+   },
+   "lv": {
+    "titre": "Memento mori",
+    "texte": "“atceries, ka mirsi.” stoiķi to izmantoja, lai neizšķiestu dienas. marks aurēlijs rakstīja: tu varētu aiziet no dzīves tūlīt, lai tas nosaka, ko tu dari, saki un domā",
+    "image": "images/vanite.jpg"
+   },
+   "pl": {
+    "titre": "Memento mori",
+    "texte": "„pamiętaj, że umrzesz.” stoicy używali tego, żeby nie marnować dni. marek aureliusz pisał: możesz odejść z życia w tej chwili, niech to decyduje, co robisz, mówisz i myślisz",
+    "image": "images/vanite.jpg"
+   },
+   "sk": {
+    "titre": "Memento mori",
+    "texte": "„pamätaj, že zomrieš.“ stoici to používali, aby nemrhali dňami. marcus aurelius napísal: mohol by si odísť zo života hneď teraz, nech to rozhoduje, čo robíš, hovoríš a myslíš",
+    "image": "images/vanite.jpg"
    }
   },
   {
@@ -170,6 +290,56 @@
    "sr": {
     "titre": "Mašina iskustava",
     "texte": "1974. robert nozick je pitao: da li bi se priključio na mašinu koja ti zauvek daje savršen lažni život? većina kaže ne. znači, želimo više od zadovoljstva",
+    "image": "images/machine-experience.jpg"
+   },
+   "bg": {
+    "titre": "Машината за преживявания",
+    "texte": "през 1974 г. робърт нозик пита: би ли се включил в машина, която ти дава съвършен фалшив живот завинаги? повечето казват не. значи искаме повече от удоволствие",
+    "image": "images/machine-experience.jpg"
+   },
+   "cs": {
+    "titre": "Stroj na zážitky",
+    "texte": "v roce 1974 se robert nozick zeptal: připojil by ses ke stroji, který ti navždy dá dokonalý falešný život? většina řekne ne. takže chceme víc než jen potěšení",
+    "image": "images/machine-experience.jpg"
+   },
+   "el": {
+    "titre": "Η μηχανή εμπειριών",
+    "texte": "το 1974 ο robert nozick ρώτησε: θα συνδεόσουν σε μια μηχανή που σου δίνει για πάντα μια τέλεια ψεύτικη ζωή; οι περισσότεροι λένε όχι. άρα θέλουμε κάτι περισσότερο από ευχαρίστηση",
+    "image": "images/machine-experience.jpg"
+   },
+   "fi": {
+    "titre": "Elämyskone",
+    "texte": "vuonna 1974 robert nozick kysyi: kytkeytyisitkö koneeseen, joka antaa sinulle täydellisen keinotekoisen elämän ikuisesti? useimmat sanovat ei. siis haluamme muutakin kuin mielihyvää",
+    "image": "images/machine-experience.jpg"
+   },
+   "fr": {
+    "titre": "La machine à expériences",
+    "texte": "en 1974, robert nozick demande : te brancherais-tu à une machine qui te donne une fausse vie parfaite pour toujours ? la plupart disent non. on veut donc plus que du plaisir",
+    "image": "images/machine-experience.jpg"
+   },
+   "hr": {
+    "titre": "Stroj za iskustva",
+    "texte": "1974. robert nozick pitao je: bi li se spojio na stroj koji ti zauvijek daje savršen lažni život? većina kaže ne. dakle želimo više od užitka",
+    "image": "images/machine-experience.jpg"
+   },
+   "lt": {
+    "titre": "Patirčių mašina",
+    "texte": "1974 m. robertas nozickas paklausė: ar prisijungtum prie mašinos, kuri amžinai duotų tobulą netikrą gyvenimą? dauguma sako ne. vadinasi, norime daugiau nei malonumo",
+    "image": "images/machine-experience.jpg"
+   },
+   "lv": {
+    "titre": "Pieredzes mašīna",
+    "texte": "1974. gadā roberts noziks jautāja: vai tu pieslēgtos mašīnai, kas uz visiem laikiem dod perfektu viltus dzīvi? lielākā daļa saka nē. tātad gribam vairāk nekā baudu",
+    "image": "images/machine-experience.jpg"
+   },
+   "pl": {
+    "titre": "Maszyna doświadczeń",
+    "texte": "w 1974 robert nozick zapytał: czy podłączyłbyś się do maszyny, która na zawsze daje ci idealne fałszywe życie? większość mówi nie. czyli chcemy czegoś więcej niż przyjemności",
+    "image": "images/machine-experience.jpg"
+   },
+   "sk": {
+    "titre": "Stroj na zážitky",
+    "texte": "v roku 1974 sa robert nozick spýtal: pripojil by si sa k stroju, ktorý ti navždy dá dokonalý falošný život? väčšina povie nie. takže chceme viac než len pôžitok",
     "image": "images/machine-experience.jpg"
    }
   },
@@ -220,6 +390,56 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. jedna velika ideja dnevno",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. по една голяма идея на ден",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. jedna velká myšlenka denně",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. μία μεγάλη ιδέα τη μέρα",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. yksi iso idea päivässä",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes, une leçon écrite par un vrai prof, puis un quiz pour que ça reste. une grande idée par jour",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. jedna velika ideja dnevno",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada testas, kad įsimintų. viena didelė idėja per dieną",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, pēc tam tests, lai paliek atmiņā. viena liela ideja dienā",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało w głowie. jedna wielka idea dziennie",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. jedna veľká myšlienka denne",
+    "telephone": "cours"
    }
   },
   {
@@ -268,6 +488,56 @@
     "titre": "Wu wei",
     "texte": "taoistička ideja delovanja bez sile. kao voda, koja pobeđuje kamen tako što se ne bori s njim. nalazi se u tao te đingu, starom više od 2.000 godina",
     "image": "images/paysage-wang.jpg"
+   },
+   "bg": {
+    "titre": "У уей",
+    "texte": "даоистката идея да действаш, без да насилваш. като водата, която побеждава камъка, без да се бори с него. тя е в дао дъ дзин, на повече от 2000 години",
+    "image": "images/paysage-wang.jpg"
+   },
+   "cs": {
+    "titre": "Wu wej",
+    "texte": "taoistická myšlenka jednat bez násilí. jako voda, která poráží kámen tím, že s ním nebojuje. je v tao te ťingu, starém přes 2 000 let",
+    "image": "images/paysage-wang.jpg"
+   },
+   "el": {
+    "titre": "Γου γουέι",
+    "texte": "η ταοϊστική ιδέα να πράττεις χωρίς να πιέζεις. όπως το νερό, που νικά την πέτρα χωρίς να την πολεμά. είναι στο τάο τε τσινγκ, πάνω από 2.000 ετών",
+    "image": "images/paysage-wang.jpg"
+   },
+   "fi": {
+    "titre": "Wu wei",
+    "texte": "taolainen ajatus toimia pakottamatta. kuin vesi, joka voittaa kiven taistelematta sitä vastaan. se on tao te kingissä, yli 2 000 vuotta vanhassa",
+    "image": "images/paysage-wang.jpg"
+   },
+   "fr": {
+    "titre": "Wu wei",
+    "texte": "l'idée taoïste d'agir sans forcer. comme l'eau, qui vient à bout de la pierre sans la combattre. c'est dans le tao te king, vieux de plus de 2 000 ans",
+    "image": "images/paysage-wang.jpg"
+   },
+   "hr": {
+    "titre": "Wu wei",
+    "texte": "taoistička ideja djelovanja bez sile. kao voda, koja pobjeđuje kamen ne boreći se s njim. nalazi se u tao te kingu, starom više od 2000 godina",
+    "image": "images/paysage-wang.jpg"
+   },
+   "lt": {
+    "titre": "U vei",
+    "texte": "daoizmo idėja veikti neverčiant. kaip vanduo, kuris įveikia akmenį su juo nekovodamas. tai yra „dao de dzing“, senesnėje nei 2 000 metų knygoje",
+    "image": "images/paysage-wang.jpg"
+   },
+   "lv": {
+    "titre": "Vu vei",
+    "texte": "daoisma ideja rīkoties bez spiešanas. kā ūdens, kas uzvar akmeni, ar to necīnoties. tā ir “dao de dzin”, kam ir vairāk nekā 2000 gadu",
+    "image": "images/paysage-wang.jpg"
+   },
+   "pl": {
+    "titre": "Wu wei",
+    "texte": "taoistyczna idea działania bez wysiłku na siłę. jak woda, która pokonuje kamień, nie walcząc z nim. jest w tao te king, starszym niż 2000 lat",
+    "image": "images/paysage-wang.jpg"
+   },
+   "sk": {
+    "titre": "Wu wej",
+    "texte": "taoistická myšlienka konať bez nátlaku. ako voda, ktorá porazí kameň tým, že s ním nebojuje. je v tao te ťingu, starom vyše 2 000 rokov",
+    "image": "images/paysage-wang.jpg"
    }
   },
   {
@@ -315,6 +585,56 @@
    "sr": {
     "titre": "Problem tramvaja",
     "texte": "philippa foot, 1967: odbegli tramvaj će ubiti pet ljudi, osim ako povučeš polugu i ubiješ jednog. većina kaže povuci. u kasnijoj verziji treba da gurneš čoveka s mosta. većina kaže ne",
+    "image": "images/aiguillage.jpg"
+   },
+   "bg": {
+    "titre": "Проблемът с вагонетката",
+    "texte": "филипа фут, 1967: неуправляема вагонетка ще убие петима, освен ако не дръпнеш лост и не убиеш един. повечето дърпат. в по-късна версия трябва да бутнеш човек от мост. повечето казват не",
+    "image": "images/aiguillage.jpg"
+   },
+   "cs": {
+    "titre": "Problém tramvaje",
+    "texte": "philippa foot, 1967: rozjetá tramvaj zabije pět lidí, pokud nepřehodíš výhybku a nezabiješ jednoho. většina přehodí. v pozdější verzi bys musel shodit muže z mostu. většina řekne ne",
+    "image": "images/aiguillage.jpg"
+   },
+   "el": {
+    "titre": "Το δίλημμα του τρόλεϊ",
+    "texte": "philippa foot, 1967: ένα ακυβέρνητο τρόλεϊ θα σκοτώσει πέντε, εκτός αν τραβήξεις έναν μοχλό και σκοτώσεις έναν. οι περισσότεροι τραβούν. σε μια μεταγενέστερη εκδοχή θα έσπρωχνες έναν άνθρωπο από γέφυρα. οι περισσότεροι λένε όχι",
+    "image": "images/aiguillage.jpg"
+   },
+   "fi": {
+    "titre": "Raitiovaunuongelma",
+    "texte": "philippa foot, 1967: karannut raitiovaunu tappaa viisi, ellet vedä vivusta ja tapa yhtä. useimmat vetävät. myöhemmässä versiossa pitäisi työntää mies sillalta. useimmat sanovat ei",
+    "image": "images/aiguillage.jpg"
+   },
+   "fr": {
+    "titre": "Le dilemme du tramway",
+    "texte": "philippa foot, 1967 : un tramway fou va tuer cinq personnes, sauf si tu tires un levier qui en tue une. la plupart tirent. dans une version plus tardive, il faudrait pousser un homme d'un pont. la plupart refusent",
+    "image": "images/aiguillage.jpg"
+   },
+   "hr": {
+    "titre": "Problem tramvaja",
+    "texte": "philippa foot, 1967.: tramvaj bez kontrole ubit će petero ako ne povučeš polugu i ubiješ jednoga. većina povuče. u kasnijoj verziji morao bi gurnuti čovjeka s mosta. većina kaže ne",
+    "image": "images/aiguillage.jpg"
+   },
+   "lt": {
+    "titre": "Vagonėlio problema",
+    "texte": "philippa foot, 1967: nevaldomas vagonėlis užmuš penkis, nebent patrauksi svirtį ir užmuši vieną. dauguma patraukia. vėlesnėje versijoje reikėtų nustumti žmogų nuo tilto. dauguma sako ne",
+    "image": "images/aiguillage.jpg"
+   },
+   "lv": {
+    "titre": "Vagoniņa problēma",
+    "texte": "filipa fūta, 1967: nevaldāms vagoniņš nogalinās piecus, ja vien tu nepavelc sviru un nenogalini vienu. lielākā daļa pavelk. vēlākā versijā būtu jāpagrūž cilvēks no tilta. lielākā daļa saka nē",
+    "image": "images/aiguillage.jpg"
+   },
+   "pl": {
+    "titre": "Dylemat wagonika",
+    "texte": "philippa foot, 1967: rozpędzony wagonik zabije pięć osób, chyba że pociągniesz dźwignię i zabijesz jedną. większość ciągnie. w późniejszej wersji trzeba by zepchnąć człowieka z mostu. większość mówi nie",
+    "image": "images/aiguillage.jpg"
+   },
+   "sk": {
+    "titre": "Problém električky",
+    "texte": "philippa foot, 1967: rozbehnutá električka zabije päť ľudí, ak nepotiahneš páku a nezabiješ jedného. väčšina potiahne. v neskoršej verzii by si musel zhodiť muža z mosta. väčšina povie nie",
     "image": "images/aiguillage.jpg"
    }
   }

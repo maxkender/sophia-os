@@ -22,12 +22,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0c080615.jpg",
+      "source": "sources/os_0306ea97.jpg",
       "boite": [
        0,
        0,
-       1888,
-       2208
+       2368,
+       1760
       ]
      }
     }
@@ -82,12 +82,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_1e8e0328.jpg",
+      "source": "sources/os_376b15f1.jpg",
       "boite": [
        0,
        0,
-       2368,
-       1760
+       1504,
+       2784
       ]
      }
     }
@@ -139,12 +139,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_09a32042.jpg",
+      "source": "sources/os_00e98159.jpg",
       "boite": [
        0,
-       1000,
-       1504,
-       1110
+       0,
+       2368,
+       1760
       ]
      }
     }

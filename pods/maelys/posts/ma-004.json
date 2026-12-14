@@ -1,0 +1,492 @@
+{
+  "id": "ma-004",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+    "vues": 9937,
+    "publie_le": "2026-12-06",
+    "accroche": "ce que l'anxiété fait à ton corps sans que tu le remarques"
+  },
+  "titre": {
+    "fr": "ce que l'anxiété fait à ton corps sans que tu le remarques",
+    "en": "what anxiety does to your body without you noticing",
+    "hu": "amit a szorongás tesz a testeddel, észrevétlenül",
+    "sr": "šta anksioznost radi tvom telu a da ne primetiš",
+    "it": "cosa fa l'ansia al tuo corpo senza che te ne accorga",
+    "pt-BR": "o que a ansiedade faz com o seu corpo sem você perceber",
+    "ro": "ce îi face anxietatea corpului tău fără să observi"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "forza <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "Tattoo (Instrumental) - ShyBully",
+    "url": "https://www.tiktok.com/music/tattoo-instrumental-7556158816577865745"
+  },
+  "notes": "Sa liste blanche du 06/12 (9,9 k vues), ses 9 slides refaites au pixel près : sa photo de couverture (une fille de dos dans la rue, sans visage lisible) et celle de sa dernière slide (une fille de dos au coucher du soleil) recopiées de ses slides, ses textes gardés mot pour mot (deux points finaux ajoutés, « une tension lié » corrigé en « liée »). Sa slide 6 (« 5.oublier ce qu'on vient de te dire ») citait Delesta : elle devient la slide Artura, sa forme gardée (« moi j'utilise l'app … », souligné comme le sien) ; « pour y écrire toutes ces pensées », faux pour Artura, devient « pour sortir de ces pensées », et « ça m'apaise énormément » est adouci en témoignage (« et ça a marché pour moi ») ; le logo d'Artura à la place de son icône (150 px, même endroit).",
+  "images": {
+    "images/source/7716279144446692641/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 1
+    },
+    "images/source/7716279144446692641/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 2
+    },
+    "images/source/7716279144446692641/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 3
+    },
+    "images/source/7716279144446692641/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 4
+    },
+    "images/source/7716279144446692641/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 5
+    },
+    "images/source/7716279144446692641/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 6
+    },
+    "images/source/7716279144446692641/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 7
+    },
+    "images/source/7716279144446692641/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 8
+    },
+    "images/source/7716279144446692641/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+      "slide": 9
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7716279144446692641/1.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            510,
+            580,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 9
+        }
+      ],
+      "fr": {
+        "t": "ce que l'anxiété fait à ton corps sans que tu le remarques",
+        "s": "par une fille anxieuse\ndepuis deux ans"
+      },
+      "en": {
+        "t": "what anxiety does to your body without you noticing",
+        "s": "by a girl who's been\nanxious for two years"
+      },
+      "hu": {
+        "t": "amit a szorongás tesz a testeddel, észrevétlenül",
+        "s": "egy lánytól, aki két\néve szorong"
+      },
+      "sr": {
+        "t": "šta anksioznost radi tvom telu a da ne primetiš",
+        "s": "od devojke koja je\nanksiozna dve godine"
+      },
+      "it": {
+        "t": "cosa fa l'ansia al tuo corpo senza che te ne accorga",
+        "s": "da una\nragazza ansiosa\nda due anni"
+      },
+      "pt-BR": {
+        "t": "o que a ansiedade faz com o seu corpo sem\nvocê perceber",
+        "s": "por uma\ngarota ansiosa\nhá dois anos"
+      },
+      "ro": {
+        "t": "ce îi face anxietatea corpului tău fără să observi",
+        "s": "de la o fată anxioasă\nde doi ani"
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.des épaules collées aux oreilles",
+        "c": "tu ne le vois même plus. ton anxiété s'est installée dans tes épaules, et elles ne relâchent plus."
+      },
+      "en": {
+        "t": "1.shoulders glued to\nyour ears",
+        "c": "you don't even notice it anymore. your anxiety has settled into your shoulders, and they don't let go anymore."
+      },
+      "hu": {
+        "t": "1.a füledig felhúzott vállak",
+        "c": "már észre sem veszed. a szorongásod beköltözött a válladba,\nés az nem enged el többé."
+      },
+      "sr": {
+        "t": "1.ramena zalepljena za uši",
+        "c": "više to ni ne primećuješ. anksioznost se smestila u tvoja ramena, i ona više ne popuštaju."
+      },
+      "it": {
+        "t": "1.le spalle incollate\nalle orecchie",
+        "c": "non lo noti nemmeno più. la tua ansia si è installata nelle spalle, e non si rilassano più."
+      },
+      "pt-BR": {
+        "t": "1.os ombros colados\nnas orelhas",
+        "c": "você nem percebe mais. sua ansiedade se instalou nos seus ombros,\ne eles não relaxam mais."
+      },
+      "ro": {
+        "t": "1.umerii lipiți de urechi",
+        "c": "nici nu mai observi. anxietatea ți s-a instalat în umeri, și ei nu se mai relaxează."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.soupirer toute la journée",
+        "c": "tu soupires sans savoir pourquoi. tu respires plus normalement car _l'anxiété t'en empêche_."
+      },
+      "en": {
+        "t": "2.sighing all day long",
+        "c": "you sigh without knowing why. you can't breathe normally anymore because _anxiety won't let you_."
+      },
+      "hu": {
+        "t": "2.egész nap sóhajtozni",
+        "c": "sóhajtozol, és nem tudod, miért. már nem lélegzel normálisan, mert _a szorongás_\n_nem hagyja_."
+      },
+      "sr": {
+        "t": "2.uzdisati ceo dan",
+        "c": "uzdišeš a ne znaš zašto. više ne dišeš normalno jer _ti anksioznost to ne dozvoljava_."
+      },
+      "it": {
+        "t": "2.sospirare tutto il giorno",
+        "c": "sospiri senza sapere perché. non respiri più normalmente perché _l'ansia te lo impedisce_."
+      },
+      "pt-BR": {
+        "t": "2.suspirar o dia inteiro",
+        "c": "você suspira sem saber por quê. não respira mais normalmente porque _a ansiedade_\n_não deixa_."
+      },
+      "ro": {
+        "t": "2.să oftezi toată ziua",
+        "c": "oftezi fără să știi de ce. nu mai respiri normal pentru că _anxietatea nu te lasă_."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.te ronger les ongles ou te triturer la peau",
+        "c": "tu le fais sans y penser, en parlant ou devant un écran. tes mains évacuent _une tension liée à l'anxiété_."
+      },
+      "en": {
+        "t": "3.biting your nails or picking your skin",
+        "c": "you do it without thinking, while talking or in front of a screen. your hands are releasing _tension from anxiety_."
+      },
+      "hu": {
+        "t": "3.rágni a körmöd vagy piszkálni a bőröd",
+        "c": "gondolkodás nélkül csinálod, beszélgetés közben vagy egy képernyő előtt. a kezed _a szorongás feszültségét_ vezeti le."
+      },
+      "sr": {
+        "t": "3.gristi nokte ili čupkati kožu",
+        "c": "radiš to bez razmišljanja, dok pričaš ili pred ekranom. tvoje ruke izbacuju _napetost_\n_od anksioznosti_."
+      },
+      "it": {
+        "t": "3.mangiarti le unghie o tormentarti la pelle",
+        "c": "lo fai senza pensarci, mentre parli o davanti a uno schermo. le tue mani sfogano _una tensione legata all'ansia_."
+      },
+      "pt-BR": {
+        "t": "3.roer as unhas ou cutucar\na pele",
+        "c": "você faz isso sem pensar, conversando ou na frente de uma tela. suas mãos descarregam _uma tensão ligada à ansiedade_."
+      },
+      "ro": {
+        "t": "3.să-ți rozi unghiile sau să-ți ciupești pielea",
+        "c": "o faci fără să te gândești, când vorbești sau în fața unui ecran. mâinile tale eliberează _o tensiune legată de anxietate_."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.sursauter au moindre bruit",
+        "c": "une porte qui claque et ton cœur bondit. ton cerveau surveille tout, _tout le temps, au cas où_."
+      },
+      "en": {
+        "t": "4.jumping at the\nslightest noise",
+        "c": "a door slams and your heart jumps. your brain watches everything, _all the time, just in case_."
+      },
+      "hu": {
+        "t": "4.összerezzenni a\nlegkisebb zajra",
+        "c": "becsapódik egy ajtó, és a szíved nagyot ugrik. az agyad mindent figyel, _folyamatosan,_\n_minden eshetőségre_."
+      },
+      "sr": {
+        "t": "4.trzati se na najmanji zvuk",
+        "c": "vrata zalupe i srce ti poskoči. tvoj mozak sve prati, _stalno, za svaki slučaj_."
+      },
+      "it": {
+        "t": "4.sobbalzare al\nminimo rumore",
+        "c": "una porta che sbatte e il tuo cuore fa un balzo. il tuo cervello sorveglia tutto, _sempre,_\n_per sicurezza_."
+      },
+      "pt-BR": {
+        "t": "4.se assustar com\nqualquer barulho",
+        "c": "uma porta bate e seu coração dispara. seu cérebro vigia tudo, _o tempo todo, só por garantia_."
+      },
+      "ro": {
+        "t": "4.să tresari la cel mai\nmic zgomot",
+        "c": "o ușă trântită și inima îți sare. creierul tău urmărește totul, _tot timpul, pentru_\n_orice eventualitate_."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/6.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "5.oublier ce qu'on vient de te dire",
+        "c": "ta tête est tellement pleine de pensées anxieuses qu'il n'y a _plus de place pour le reste_.\n\nmoi j'utilise _l'app Artura_ pour sortir de ces pensées : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "5.forgetting what someone just told you",
+        "c": "your head is so full of anxious thoughts that there's _no room left for anything else_.\n\nme, i use _the Artura app_ to step out of those thoughts: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "5.elfelejteni, amit az\nelőbb mondtak",
+        "c": "a fejed annyira tele van szorongó gondolatokkal, hogy _semmi másnak nem marad hely_.\n\nén _az Artura appot_ használom, hogy kiszakadjak ezekből a gondolatokból: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "5.zaboraviti ono što su ti upravo rekli",
+        "c": "glava ti je toliko puna anksioznih misli da _nema mesta ni za šta drugo_.\n\nja koristim _aplikaciju Artura_ da izađem iz tih misli: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene je upalilo."
+      },
+      "it": {
+        "t": "5.dimenticare quello che ti hanno appena detto",
+        "c": "la tua testa è così piena di pensieri ansiosi che _non c'è più spazio per il resto_.\n\nio uso _l'app Artura_ per uscire da quei pensieri: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "5.esquecer o que acabaram de te dizer",
+        "c": "sua cabeça está tão cheia de pensamentos ansiosos que _não sobra espaço pro resto_.\n\neu uso _o app Artura_ pra sair desses pensamentos: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "5.să uiți ce ți s-a\nspus adineauri",
+        "c": "mintea ta e atât de plină de gânduri anxioase încât _nu mai e loc pentru altceva_.\n\neu folosesc _aplicația Artura_ ca să ies din gândurile astea: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.un ventre qui fait n'importe quoi",
+        "c": "ballonnements, crampes, mal au ventre avant de sortir. _ton ventre réagit au stress avant toi_."
+      },
+      "en": {
+        "t": "6.a stomach that does whatever it wants",
+        "c": "bloating, cramps, a stomachache before going out. _your stomach reacts to stress before you do_."
+      },
+      "hu": {
+        "t": "6.a gyomrod, ami azt csinál, amit akar",
+        "c": "puffadás, görcsök, hasfájás indulás előtt. _a gyomrod előbb reagál a stresszre, mint te_."
+      },
+      "sr": {
+        "t": "6.stomak koji radi šta hoće",
+        "c": "nadutost, grčevi, bol u stomaku pre izlaska. _tvoj stomak reaguje na stres pre tebe_."
+      },
+      "it": {
+        "t": "6.una pancia che fa quello che vuole",
+        "c": "gonfiore, crampi, mal di pancia prima di uscire. _la tua pancia reagisce allo stress prima di te_."
+      },
+      "pt-BR": {
+        "t": "6.uma barriga que faz o\nque quer",
+        "c": "inchaço, cólicas, dor de barriga antes de sair. _sua barriga reage ao estresse antes de você_."
+      },
+      "ro": {
+        "t": "6.o burtă care face ce vrea",
+        "c": "balonare, crampe, dureri de burtă înainte să ieși. _burta ta reacționează la stres înaintea ta_."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.te sentir vidée sans avoir rien fait",
+        "c": "tu es restée assise toute la journée et pourtant tu es épuisée. l'anxiété _fatigue autant qu'un vrai effort_."
+      },
+      "en": {
+        "t": "7.feeling drained without doing anything",
+        "c": "you sat down all day and you're still exhausted. anxiety _wears you out as much as real effort_."
+      },
+      "hu": {
+        "t": "7.kimerültnek lenni, pedig semmit sem csináltál",
+        "c": "egész nap ültél, mégis kimerült vagy. a szorongás _ugyanúgy fáraszt, mint egy_\n_igazi erőfeszítés_."
+      },
+      "sr": {
+        "t": "7.osećati se iscrpljeno a ništa nisi radila",
+        "c": "ceo dan si sedela, a ipak si iscrpljena. anksioznost _umara kao pravi napor_."
+      },
+      "it": {
+        "t": "7.sentirti svuotata senza aver fatto niente",
+        "c": "sei stata seduta tutto il giorno eppure sei esausta. l'ansia _stanca quanto un vero sforzo_."
+      },
+      "pt-BR": {
+        "t": "7.se sentir esgotada sem ter feito nada",
+        "c": "você ficou sentada o dia todo e mesmo assim está exausta. a ansiedade _cansa tanto quanto um esforço de verdade_."
+      },
+      "ro": {
+        "t": "7.să te simți secătuită fără să fi făcut nimic",
+        "c": "ai stat jos toată ziua și totuși ești epuizată. anxietatea _obosește cât un efort adevărat_."
+      }
+    },
+    {
+      "image": "images/source/7716279144446692641/9.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre pour pas oublier :)\nabonne-toi <3"
+      },
+      "en": {
+        "c": "save this so you don't forget :)\nfollow <3"
+      },
+      "hu": {
+        "c": "mentsd el, hogy ne felejtsd :)\nkövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj da ne zaboraviš :)\nzaprati <3"
+      },
+      "it": {
+        "c": "salvalo per non dimenticare :)\nseguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pra não esquecer :)\nme segue <3"
+      },
+      "ro": {
+        "c": "salvează ca să nu uiți :)\ndă follow <3"
+      }
+    }
+  ]
+}

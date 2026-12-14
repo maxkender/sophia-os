@@ -1,0 +1,635 @@
+{
+ "id": "il-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+  "vues": 45700,
+  "publie_le": "2026-10-07",
+  "accroche": "pov: el glow up es solo cuestión de voluntad"
+ },
+ "titre": {
+  "es": "pov: el glow up es solo cuestión de voluntad",
+  "en": "pov: a glow up is just a matter of willpower",
+  "hu": "pov: a glow up csak akaraterő kérdése",
+  "sr": "pov: glow up je samo pitanje volje",
+  "it": "pov: il glow up è solo questione di volontà",
+  "pt-BR": "pov: o glow up é só questão de força de vontade",
+  "ro": "pov: glow up-ul e doar o chestiune de voință"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #habitos #rutina",
+  "en": "#glowup #skincare #habits #routine",
+  "hu": "#glowup #skincare #szokások #rutin",
+  "sr": "#glowup #negakože #navike #rutina",
+  "it": "#glowup #skincare #abitudini #routine",
+  "pt-BR": "#glowup #skincare #habitos #rotina",
+  "ro": "#glowup #skincare #obiceiuri #rutina"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-6838312657276193542"
+ },
+ "notes": "Remake de son post à 46 k vues (07/10). Sa couverture (son visage, un sac de marque) remplacée par une photo de la banque (une fille blonde de dos) ; la marque de son tube de crème solaire effacée (teinte) et l'étiquette du gloss floutée ; ses slides 5 et 8 (des captures de son appli de skincare) retirées, la dernière devenue la slide Calyra : un bol de yaourt, banane et granola de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7693931097222024480/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+   "slide": 1
+  },
+  "images/banque/blonde-de-dos-interieur.jpg": {
+   "source": "banque",
+   "banque": "09a28199-47be-46b8-98fe-36946c036923"
+  },
+  "images/source/7693931097222024480/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+   "slide": 2
+  },
+  "images/source/7693931097222024480/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+   "slide": 3
+  },
+  "images/source/7693931097222024480/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+   "slide": 4
+  },
+  "images/source/7693931097222024480/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+   "slide": 6
+  },
+  "images/source/7693931097222024480/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693931097222024480",
+   "slide": 7
+  },
+  "images/banque/yaourt-banane-granola.jpg": {
+   "source": "banque",
+   "banque": "5db64621-088e-494c-bd0c-b198616cef28"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7693931097222024480/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-de-dos-interieur.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      166,
+      891,
+      747,
+      131
+     ],
+     "ecrire": [
+      132,
+      907,
+      814,
+      359
+     ],
+     "taille": 47.0,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "pov: el glow up es solo cuestión de voluntad"
+   },
+   "en": {
+    "t": "pov: a glow up is just a matter of willpower"
+   },
+   "hu": {
+    "t": "pov: a glow up csak akaraterő kérdése"
+   },
+   "sr": {
+    "t": "pov: glow up je samo pitanje volje"
+   },
+   "it": {
+    "t": "pov: il glow up è solo questione di volontà"
+   },
+   "pt-BR": {
+    "t": "pov: o glow up é só questão de força de vontade"
+   },
+   "ro": {
+    "t": "pov: glow up-ul e doar o chestiune de voință"
+   }
+  },
+  {
+   "image": "images/source/7693931097222024480/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      23,
+      389,
+      542,
+      130
+     ],
+     "ecrire": [
+      30,
+      405,
+      528,
+      358
+     ],
+     "taille": 46.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "agua de coco todas las mañanas"
+   },
+   "en": {
+    "t": "coconut water every morning"
+   },
+   "hu": {
+    "t": "kókuszvíz minden reggel"
+   },
+   "sr": {
+    "t": "kokosova voda svako jutro"
+   },
+   "it": {
+    "t": "acqua di cocco ogni mattina"
+   },
+   "pt-BR": {
+    "t": "água de coco toda manhã"
+   },
+   "ro": {
+    "t": "apă de cocos în fiecare dimineață"
+   }
+  },
+  {
+   "image": "images/source/7693931097222024480/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      282,
+      616,
+      516,
+      77
+     ],
+     "ecrire": [
+      248,
+      632,
+      584,
+      305
+     ],
+     "taille": 54.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      269,
+      1301,
+      541,
+      101
+     ],
+     "ecrire": [
+      235,
+      1317,
+      608,
+      329
+     ],
+     "taille": 33.6,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "dormir boca arriba",
+    "s": "mi cara es mucho más simétrica desde entonces"
+   },
+   "en": {
+    "t": "sleeping on my back",
+    "s": "my face is way more symmetrical since then"
+   },
+   "hu": {
+    "t": "a hátamon alszom",
+    "s": "azóta sokkal szimmetrikusabb az arcom"
+   },
+   "sr": {
+    "t": "spavam na leđima",
+    "s": "od tada mi je lice mnogo simetričnije"
+   },
+   "it": {
+    "t": "dormire a pancia in su",
+    "s": "da allora il mio viso è molto più simmetrico"
+   },
+   "pt-BR": {
+    "t": "dormir de barriga pra cima",
+    "s": "desde então meu rosto tá muito mais simétrico"
+   },
+   "ro": {
+    "t": "dorm pe spate",
+    "s": "de atunci fața mea e mult mai simetrică"
+   }
+  },
+  {
+   "image": "images/source/7693931097222024480/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      44,
+      513,
+      605,
+      137
+     ],
+     "ecrire": [
+      30,
+      529,
+      632,
+      365
+     ],
+     "taille": 49.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "el truco de la toalla para afinar la cintura"
+   },
+   "en": {
+    "t": "the towel trick for a snatched waist"
+   },
+   "hu": {
+    "t": "a törölközős trükk a karcsúbb derékért"
+   },
+   "sr": {
+    "t": "trik sa peškirom za uži struk"
+   },
+   "it": {
+    "t": "il trucco dell'asciugamano per un punto vita più sottile"
+   },
+   "pt-BR": {
+    "t": "o truque da toalha pra afinar a cintura"
+   },
+   "ro": {
+    "t": "trucul cu prosopul pentru o talie mai subțire"
+   }
+  },
+  {
+   "image": "images/source/7693931097222024480/6.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "efface",
+     "efface": "teinte",
+     "box": [
+      250,
+      740,
+      480,
+      620
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      232,
+      290,
+      120,
+      160
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      237,
+      542,
+      606,
+      143
+     ],
+     "ecrire": [
+      203,
+      558,
+      674,
+      371
+     ],
+     "taille": 46.4,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      244,
+      1331,
+      592,
+      65
+     ],
+     "ecrire": [
+      210,
+      1347,
+      660,
+      293
+     ],
+     "taille": 29.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "protector solar TODAS las mañanas",
+    "s": "incluso en invierno, incluso en interiores"
+   },
+   "en": {
+    "t": "sunscreen EVERY morning",
+    "s": "even in winter, even indoors"
+   },
+   "hu": {
+    "t": "fényvédő MINDEN reggel",
+    "s": "télen is, bent is"
+   },
+   "sr": {
+    "t": "krema za sunčanje SVAKO jutro",
+    "s": "čak i zimi, čak i u zatvorenom"
+   },
+   "it": {
+    "t": "crema solare TUTTE le mattine",
+    "s": "anche d'inverno, anche in casa"
+   },
+   "pt-BR": {
+    "t": "protetor solar TODA manhã",
+    "s": "até no inverno, até em ambientes fechados"
+   },
+   "ro": {
+    "t": "protecție solară în FIECARE dimineață",
+    "s": "chiar și iarna, chiar și în interior"
+   }
+  },
+  {
+   "image": "images/source/7693931097222024480/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      357,
+      618,
+      364,
+      71
+     ],
+     "ecrire": [
+      323,
+      634,
+      432,
+      299
+     ],
+     "taille": 48.0,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "shot de retinol"
+   },
+   "en": {
+    "t": "retinol shot"
+   },
+   "hu": {
+    "t": "retinol shot"
+   },
+   "sr": {
+    "t": "retinol šot"
+   },
+   "it": {
+    "t": "shot di retinolo"
+   },
+   "pt-BR": {
+    "t": "shot de retinol"
+   },
+   "ro": {
+    "t": "shot de retinol"
+   }
+  },
+  {
+   "image": "images/banque/yaourt-banane-granola.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

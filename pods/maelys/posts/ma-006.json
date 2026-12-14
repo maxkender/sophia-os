@@ -1,0 +1,492 @@
+{
+  "id": "ma-006",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+    "vues": 5404,
+    "publie_le": "2026-12-02",
+    "accroche": "les mensonges que ton anxiété te raconte"
+  },
+  "titre": {
+    "fr": "les mensonges que ton anxiété te raconte",
+    "en": "the lies your anxiety tells you",
+    "hu": "a hazugságok, amiket a szorongásod mesél",
+    "sr": "laži koje ti priča tvoja anksioznost",
+    "it": "le bugie che ti racconta la tua ansia",
+    "pt-BR": "as mentiras que a sua ansiedade te conta",
+    "ro": "minciunile pe care ți le spune anxietatea"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "forza <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7633277117433711380"
+  },
+  "notes": "Sa liste blanche du 02/12 (5,4 k vues), ses 9 slides refaites au pixel près : sa photo (une fille assise vue de haut, le visage caché) recopiée sur la couverture et la dernière slide, ses textes gardés mot pour mot. Sa slide 5 (« 4.« ruminer va m'aider » ») citait Delesta : elle devient la slide Artura, sa forme gardée (« moi, … l'appli … », souligné comme le sien) ; « j'écris ce qui m'angoisse dans ma tête », faux pour Artura, devient « pour sortir de ma tête », et « ça me calme enfin » devient le témoignage « et ça a marché pour moi » ; le logo d'Artura à la place de son icône (150 px, même endroit). Son point 7 (« mon cœur bat trop vite ») garde ses mots exacts, sans rien ajouter.",
+  "images": {
+    "images/source/7714797129205550369/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 1
+    },
+    "images/source/7714797129205550369/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 2
+    },
+    "images/source/7714797129205550369/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 3
+    },
+    "images/source/7714797129205550369/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 4
+    },
+    "images/source/7714797129205550369/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 5
+    },
+    "images/source/7714797129205550369/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 6
+    },
+    "images/source/7714797129205550369/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 7
+    },
+    "images/source/7714797129205550369/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 8
+    },
+    "images/source/7714797129205550369/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+      "slide": 9
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7714797129205550369/1.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            510,
+            537,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 9
+        }
+      ],
+      "fr": {
+        "t": "les mensonges que ton anxiété te raconte",
+        "s": "par une fille qui a cru\nà tout"
+      },
+      "en": {
+        "t": "the lies your anxiety\ntells you",
+        "s": "by a girl who\nbelieved all of them"
+      },
+      "hu": {
+        "t": "a hazugságok, amiket a szorongásod mesél",
+        "s": "egy lánytól, aki\nmindet elhitte"
+      },
+      "sr": {
+        "t": "laži koje ti priča\ntvoja anksioznost",
+        "s": "od devojke koja je\nverovala u sve"
+      },
+      "it": {
+        "t": "le bugie che ti racconta la tua ansia",
+        "s": "da una ragazza che\nci ha creduto a tutte"
+      },
+      "pt-BR": {
+        "t": "as mentiras que a sua ansiedade te conta",
+        "s": "por uma garota que\njá acreditou em todas"
+      },
+      "ro": {
+        "t": "minciunile pe care ți le spune anxietatea",
+        "s": "de la o fată care\na crezut tot"
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.« tout le monde me juge »",
+        "c": "en vrai, chacun est occupé avec sa propre vie. _personne ne t'analyse_ comme tu le crois."
+      },
+      "en": {
+        "t": "1.“everyone is judging me”",
+        "c": "honestly, everyone is busy with their own life. _nobody is analyzing you_ the way you think."
+      },
+      "hu": {
+        "t": "1.„mindenki engem ítélkezik”",
+        "c": "valójában mindenki a saját életével van elfoglalva. _senki sem elemez_ úgy, ahogy hiszed."
+      },
+      "sr": {
+        "t": "1.„svi me osuđuju“",
+        "c": "u stvari, svako je zauzet svojim životom. _niko te ne analizira_ kao što misliš."
+      },
+      "it": {
+        "t": "1.«tutti mi giudicano»",
+        "c": "in realtà, ognuno è occupato con la propria vita. _nessuno ti analizza_ come credi."
+      },
+      "pt-BR": {
+        "t": "1.“todo mundo me julga”",
+        "c": "na real, cada um está ocupado com a sua vida.\n_ninguém está te analisando_ como você acha."
+      },
+      "ro": {
+        "t": "1.„toată lumea mă judecă”",
+        "c": "de fapt, fiecare e ocupat cu viața lui. _nimeni nu te analizează_ cum crezi."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.« si j'arrête d'y penser il va se passer un truc »",
+        "c": "imaginer le pire ne t'a jamais protégée de quelque chose.\n\n_ça t'angoisse, c'est tout_."
+      },
+      "en": {
+        "t": "2.“if i stop thinking about it, something bad will happen”",
+        "c": "imagining the worst has never protected you from anything.\n\n_it just makes you anxious, that's all_."
+      },
+      "hu": {
+        "t": "2.„ha nem gondolok rá, valami rossz történik”",
+        "c": "a legrosszabbat elképzelni még soha semmitől nem védett meg.\n\n_csak szorongsz tőle, ennyi_."
+      },
+      "sr": {
+        "t": "2.„ako prestanem da mislim o tome, nešto će se desiti“",
+        "c": "zamišljanje najgoreg te nikad ni od čega\nnije zaštitilo.\n\n_samo te uznemiri, to je sve_."
+      },
+      "it": {
+        "t": "2.«se smetto di pensarci succederà qualcosa»",
+        "c": "immaginare il peggio non ti ha mai protetta\nda niente.\n\n_ti mette ansia, tutto qui_."
+      },
+      "pt-BR": {
+        "t": "2.“se eu parar de pensar nisso, algo vai acontecer”",
+        "c": "imaginar o pior nunca te protegeu de nada.\n\n_só te deixa ansiosa, mais nada_."
+      },
+      "ro": {
+        "t": "2.„dacă nu mă mai gândesc, o să se întâmple ceva”",
+        "c": "să-ți imaginezi ce e mai rău nu te-a protejat niciodată de nimic.\n\n_doar te neliniștește, atât_."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.« si je dis non, je vais décevoir »",
+        "c": "dire non, c'est te respecter. _les bonnes personnes restent_."
+      },
+      "en": {
+        "t": "3.“if i say no, i'll let\npeople down”",
+        "c": "saying no is respecting yourself.\n_the right people stay_."
+      },
+      "hu": {
+        "t": "3.„ha nemet mondok, csalódást okozok”",
+        "c": "nemet mondani annyi, mint tisztelni magad. _a jó emberek maradnak_."
+      },
+      "sr": {
+        "t": "3.„ako kažem ne, razočaraću ih“",
+        "c": "reći ne znači poštovati sebe. _pravi ljudi ostaju_."
+      },
+      "it": {
+        "t": "3.«se dico di no, deluderò»",
+        "c": "dire di no è rispettarti. _le persone giuste restano_."
+      },
+      "pt-BR": {
+        "t": "3.“se eu disser não,\nvou decepcionar”",
+        "c": "dizer não é se respeitar.\n_as pessoas certas ficam_."
+      },
+      "ro": {
+        "t": "3.„dacă spun nu, o\nsă dezamăgesc”",
+        "c": "să spui nu înseamnă să te respecți. _oamenii potriviți rămân_."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/5.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "4.« ruminer va m'aider »",
+        "c": "ruminer ne règle rien, ça t'angoisse encore plus.\n\nmoi, pour sortir de ma tête, j'utilise _l'appli Artura_ : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "4.“overthinking will help me”",
+        "c": "overthinking doesn't fix anything, it makes you even more anxious.\n\nme, to get out of my head, i use _the Artura app_: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "4.„ha rágódom rajta,\naz segít”",
+        "c": "a rágódás nem old meg semmit, csak még jobban szorongsz.\n\nén, hogy kiszabaduljak a fejemből, _az Artura appot_ használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "4.„premišljanje će\nmi pomoći“",
+        "c": "premišljanje ništa ne rešava, samo te još\nviše uznemiri.\n\nja, da bih izašla iz svoje glave, koristim _aplikaciju Artura_: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku.\ni kod mene je upalilo."
+      },
+      "it": {
+        "t": "4.«rimuginare mi aiuterà»",
+        "c": "rimuginare non risolve niente, ti mette ancora\npiù ansia.\n\nio, per uscire dalla mia testa, uso _l'app Artura_: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "4.“ficar remoendo vai\nme ajudar”",
+        "c": "remoer não resolve nada, só te deixa\nmais ansiosa.\n\neu, pra sair da minha cabeça, uso _o app Artura_: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "4.„dacă rumeg, o să\nmă ajute”",
+        "c": "să rumegi nu rezolvă nimic, te neliniștește și\nmai tare.\n\neu, ca să ies din capul meu, folosesc _aplicația Artura_: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/6.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "5.« on ne m'a pas répondu, on m'en veut »",
+        "c": "la personne est sûrement juste occupée. _un silence n'est pas un reproche_."
+      },
+      "en": {
+        "t": "5.“they didn't reply, they're mad at me”",
+        "c": "they're probably just busy.\n_silence isn't a reproach_."
+      },
+      "hu": {
+        "t": "5.„nem válaszoltak, haragszanak rám”",
+        "c": "valószínűleg csak elfoglalt.\n_a csend nem szemrehányás_."
+      },
+      "sr": {
+        "t": "5.„nisu mi odgovorili, ljuti su na mene“",
+        "c": "ta osoba je verovatno samo zauzeta.\n_tišina nije prekor_."
+      },
+      "it": {
+        "t": "5.«non mi hanno risposto, ce l'hanno con me»",
+        "c": "la persona è sicuramente solo impegnata. _un silenzio non è un rimprovero_."
+      },
+      "pt-BR": {
+        "t": "5.“não me responderam, estão bravos comigo”",
+        "c": "a pessoa provavelmente só está ocupada. _silêncio não é bronca_."
+      },
+      "ro": {
+        "t": "5.„nu mi-a răspuns, e supărat pe mine”",
+        "c": "persoana e sigur doar ocupată.\n_o tăcere nu e un reproș_."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.« je dois tout régler maintenant »",
+        "c": "ça peut attendre demain. _l'urgence, c'est ton anxiété qui l'invente_."
+      },
+      "en": {
+        "t": "6.“i have to fix everything right now”",
+        "c": "it can wait until tomorrow. _the urgency is something your anxiety makes up_."
+      },
+      "hu": {
+        "t": "6.„mindent most azonnal meg kell oldanom”",
+        "c": "ráér holnap is.\n_a sürgetést a szorongásod találja ki_."
+      },
+      "sr": {
+        "t": "6.„moram sve da\nrešim odmah“",
+        "c": "može da sačeka sutra.\n_hitnost izmišlja tvoja anksioznost_."
+      },
+      "it": {
+        "t": "6.«devo sistemare\ntutto adesso»",
+        "c": "può aspettare domani. _l'urgenza se la inventa la tua ansia_."
+      },
+      "pt-BR": {
+        "t": "6.“eu preciso resolver\ntudo agora”",
+        "c": "pode esperar até amanhã. _a urgência é a sua ansiedade que inventa_."
+      },
+      "ro": {
+        "t": "6.„trebuie să rezolv\ntotul acum”",
+        "c": "poate aștepta până mâine. _urgența e inventată de anxietatea ta_."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.« mon cœur bat trop vite, il m'arrive un truc »",
+        "c": "c'est juste ton corps qui s'emballe à cause du stress. _ça va redescendre_."
+      },
+      "en": {
+        "t": "7.“my heart is racing, something's wrong with me”",
+        "c": "it's just your body getting carried away because of stress. _it'll come back down_."
+      },
+      "hu": {
+        "t": "7.„túl gyorsan ver a szívem, valami baj van”",
+        "c": "csak a tested pörög fel a stressz miatt.\n_le fog csillapodni_."
+      },
+      "sr": {
+        "t": "7.„srce mi lupa prebrzo, nešto mi se dešava“",
+        "c": "to je samo tvoje telo koje se zahuktalo od stresa. _smiriće se_."
+      },
+      "it": {
+        "t": "7.«il cuore mi batte forte,\nmi succede qualcosa»",
+        "c": "è solo il tuo corpo che si agita per lo\nstress. _passerà_."
+      },
+      "pt-BR": {
+        "t": "7.“meu coração disparou, tem algo errado comigo”",
+        "c": "é só o seu corpo acelerando por causa do estresse. _vai passar_."
+      },
+      "ro": {
+        "t": "7.„inima îmi bate prea tare, mi se întâmplă ceva”",
+        "c": "e doar corpul tău care o ia razna din cauza stresului. _o să treacă_."
+      }
+    },
+    {
+      "image": "images/source/7714797129205550369/9.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "souviens-toi de ça <3\nenregistre-le et abonne-toi"
+      },
+      "en": {
+        "c": "remember this <3\nsave it and follow"
+      },
+      "hu": {
+        "c": "emlékezz erre <3\nmentsd el és kövess be"
+      },
+      "sr": {
+        "c": "zapamti ovo <3\nsačuvaj i zaprati"
+      },
+      "it": {
+        "c": "ricordatelo <3\nsalvalo e seguimi"
+      },
+      "pt-BR": {
+        "c": "lembra disso <3\nsalva e me segue"
+      },
+      "ro": {
+        "c": "ține minte asta <3\nsalvează și dă follow"
+      }
+    }
+  ]
+}

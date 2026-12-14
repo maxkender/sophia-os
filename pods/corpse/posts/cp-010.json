@@ -1,0 +1,761 @@
+{
+ "id": "cp-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+  "vues": 288800,
+  "accroche": "guide to finding your lifes purpose",
+  "publie_le": "2026-12-06"
+ },
+ "titre": {
+  "en": "guide to finding your lifes purpose",
+  "hu": "útmutató, hogy megtaláld az életed célját",
+  "sr": "vodič kako da pronađeš svrhu svog života",
+  "it": "guida per trovare lo scopo della tua vita",
+  "pt-BR": "guia pra encontrar o propósito da sua vida",
+  "ro": "ghid ca să-ți găsești scopul în viață",
+  "tr": "hayatının amacını bulma rehberi"
+ },
+ "legendes": {
+  "en": "save this for when you feel lost\n\n#selfdiscovery #journaling #lifepurpose #career #inspiration",
+  "hu": "mentsd el arra az időre, amikor elveszettnek érzed magad\n\n#önismeret #naplóírás #életcél #karrier #inspiráció",
+  "sr": "sačuvaj za dane kad se osećaš izgubljeno\n\n#samospoznaja #dnevnik #svrha #karijera #inspiracija",
+  "it": "salvalo per quando ti senti persa\n\n#conoscersi #diario #scopodellavita #carriera #ispirazione",
+  "pt-BR": "salva pra quando você se sentir perdida\n\n#autoconhecimento #diario #propositodevida #carreira #inspiracao",
+  "ro": "salvează-l pentru când te simți pierdută\n\n#autocunoastere #jurnal #scopulvietii #cariera #inspiratie",
+  "tr": "kendini kaybolmuş hissettiğin günler için kaydet\n\n#kendinikeşfet #günlük #hayatamacı #kariyer #ilham"
+ },
+ "musique": {
+  "titre": "i'd rather be sleeping",
+  "url": "https://www.tiktok.com/music/i-d-rather-be-sleeping-7583959621083515668"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#47250D",
+  "sous": "#47250D"
+ },
+ "notes": "Preuve : « guide to finding your lifes purpose » (288,8 k vues, publié le 06/12), en tête des posts prouvés de la boîte du 11/12. Son post rose (fond #FBF0F4), texte brun #47250D. Remake SANS IA de ses 6 slides : ses textes effacés et réécrits à ses tailles (superposées), ses filigranes « made by @corpseprize » effacés, son gribouillis de couverture gardé en place. L'atelier sait maintenant faire ses surtitres (« step II »), ses lignes centrées (step I) et ses listes à puces ○ (retrait suspendu). « youtuber » remplacé par « filmmaker » (pas d'autre appli). Slide d'appli en 4 (« bonus ») : Sophia sur SON agenda (slide 3), « feed your curiosity » ; Artura sur « Roses » de Van Gogh (1890, The Met 436534), « fall in love with art ». Traduit à la main ; textes à elle laissés couler (ses coupures gardées en anglais seulement).",
+ "images": {
+  "images/source/7716161980666580226/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+   "slide": 1
+  },
+  "images/source/7716161980666580226/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+   "slide": 2
+  },
+  "images/source/7716161980666580226/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+   "slide": 3
+  },
+  "images/source/7716161980666580226/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+   "slide": 4
+  },
+  "images/source/7716161980666580226/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+   "slide": 5
+  },
+  "images/source/7716161980666580226/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7716161980666580226",
+   "slide": 6
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/van-gogh-roses.jpg": {
+   "musee": "The Met",
+   "id": "436534",
+   "titre": "Roses",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436534"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7716161980666580226/1.jpg",
+   "efface": [
+    [
+     25,
+     605,
+     682,
+     96
+    ],
+    [
+     25,
+     700,
+     684,
+     16
+    ],
+    [
+     25,
+     716,
+     800,
+     90
+    ],
+    [
+     215,
+     800,
+     345,
+     43
+    ],
+    [
+     700,
+     645,
+     210,
+     75
+    ]
+   ],
+   "obstacles": [
+    [
+     605,
+     78,
+     445,
+     505
+    ],
+    [
+     210,
+     842,
+     780,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 32.4,
+    "base": 684,
+    "titre": 101.3,
+    "pas": 100,
+    "bas": 838,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "guide to finding\nyour lifes purpose"
+   },
+   "hu": {
+    "titre": "útmutató, hogy megtaláld az életed célját"
+   },
+   "sr": {
+    "titre": "vodič kako da pronađeš svrhu svog života"
+   },
+   "it": {
+    "titre": "guida per trovare lo scopo della tua vita"
+   },
+   "pt-BR": {
+    "titre": "guia pra encontrar o propósito da sua vida"
+   },
+   "ro": {
+    "titre": "ghid ca să-ți găsești scopul în viață"
+   },
+   "tr": {
+    "titre": "hayatının amacını bulma rehberi"
+   },
+   "decor": {
+    "de": [
+     703,
+     645,
+     205,
+     75
+    ],
+    "ecart": 14,
+    "dy": -39
+   }
+  },
+  {
+   "image": "images/source/7716161980666580226/2.jpg",
+   "efface": [
+    [
+     30,
+     70,
+     280,
+     100
+    ],
+    [
+     80,
+     452,
+     345,
+     48
+    ],
+    [
+     55,
+     498,
+     1020,
+     355
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "sur": {
+     "x": 40.6,
+     "base": 141,
+     "taille": 87.5
+    },
+    "x": 60,
+    "droite": 1020,
+    "centre": true,
+    "base": 568,
+    "titre": 87.6,
+    "pas": 85.7,
+    "bas": 1150,
+    "min": 0.6
+   },
+   "en": {
+    "sur": "step I",
+    "titre": "take an hour of your day\nand find a comfortable,\nquiet environment where\nyou can think clearly"
+   },
+   "hu": {
+    "sur": "I. lépés",
+    "titre": "szánj a napodból egy órát, és keress egy kényelmes, csendes helyet, ahol tisztán tudsz gondolkodni"
+   },
+   "sr": {
+    "sur": "korak I",
+    "titre": "odvoji sat vremena svog dana i nađi udobno, tiho mesto gde možeš jasno da razmišljaš"
+   },
+   "it": {
+    "sur": "passo I",
+    "titre": "prenditi un'ora della tua giornata e trova un posto comodo e tranquillo dove riesci a pensare con chiarezza"
+   },
+   "pt-BR": {
+    "sur": "passo I",
+    "titre": "tire uma hora do seu dia e encontre um lugar confortável e tranquilo onde você consiga pensar com clareza"
+   },
+   "ro": {
+    "sur": "pasul I",
+    "titre": "ia-ți o oră din zi și găsește un loc confortabil și liniștit unde poți gândi limpede"
+   },
+   "tr": {
+    "sur": "I. adım",
+    "titre": "gününden bir saat ayır ve net düşünebileceğin rahat, sessiz bir yer bul"
+   }
+  },
+  {
+   "image": "images/source/7716161980666580226/3.jpg",
+   "efface": [
+    [
+     30,
+     80,
+     300,
+     100
+    ],
+    [
+     20,
+     195,
+     535,
+     135
+    ],
+    [
+     20,
+     345,
+     1055,
+     895
+    ]
+   ],
+   "obstacles": [
+    [
+     560,
+     78,
+     490,
+     235
+    ]
+   ],
+   "bloc": {
+    "sur": {
+     "x": 44.6,
+     "base": 153,
+     "taille": 87.5
+    },
+    "x": 26.8,
+    "base": 298,
+    "titre": 134.9,
+    "pas": 135,
+    "sous": 48.7,
+    "pasSous": 48.9,
+    "xSous": 80,
+    "puce": 80,
+    "ecart": 90,
+    "bas": 1255,
+    "droiteSous": 1048,
+    "min": 0.6,
+    "sousMin": 44
+   },
+   "en": {
+    "sur": "step II",
+    "titre": "prompts:",
+    "sous": "○ make a list of things you liked doing as\n  a child\n○ make a list of every job you’d like working\n  at and why\n○ list jobs you wouldnt like to do and why\n○ plan out a random tuesday from your\n  dream life\n○ if there were no limits or chances of failing,\n  what would you do?\n○ what are you good at?\n○ what do people ask you for help with?\n○ what would you do if you didnt need to work?\n○ what gets you exited?\n○ what do you like to talk about?\n○ which issues do you care about?\n○ describe what your dream job should be\n  like (lots of freedom, variety, positive\n  environment, etc)"
+   },
+   "hu": {
+    "sur": "II. lépés",
+    "titre": "kérdések:",
+    "sous": "○ írd össze, mit szerettél csinálni gyerekként\n○ írd össze az összes munkát, amit szívesen csinálnál, és hogy miért\n○ sorold fel, milyen munkát nem csinálnál, és miért\n○ tervezz meg egy átlagos keddet az áloméletedből\n○ ha nem lennének korlátok, és nem bukhatnál el, mit csinálnál?\n○ miben vagy jó?\n○ miben kérnek tőled segítséget mások?\n○ mit csinálnál, ha nem kellene dolgoznod?\n○ mi lelkesít fel?\n○ miről szeretsz beszélgetni?\n○ milyen ügyek fontosak neked?\n○ írd le, milyen lenne az álommunkád (sok szabadság, változatosság, pozitív környezet stb.)"
+   },
+   "sr": {
+    "sur": "korak II",
+    "titre": "pitanja:",
+    "sous": "○ napiši spisak stvari koje si volela da radiš kao dete\n○ napiši spisak svih poslova koje bi volela da radiš i zašto\n○ nabroj poslove koje ne bi volela da radiš i zašto\n○ isplaniraj jedan običan utorak iz svog života iz snova\n○ da nema granica ni šanse da ne uspeš, šta bi radila?\n○ u čemu si dobra?\n○ za šta te ljudi pitaju za pomoć?\n○ šta bi radila da ne moraš da radiš?\n○ šta te oduševljava?\n○ o čemu voliš da pričaš?\n○ do kojih problema ti je stalo?\n○ opiši kakav bi trebalo da bude tvoj posao iz snova (puno slobode, raznolikost, pozitivna atmosfera itd.)"
+   },
+   "it": {
+    "sur": "passo II",
+    "titre": "spunti:",
+    "sous": "○ fai una lista delle cose che amavi fare da bambina\n○ fai una lista di tutti i lavori che ti piacerebbe fare e perché\n○ elenca i lavori che non vorresti fare e perché\n○ pianifica un martedì qualunque della tua vita dei sogni\n○ se non ci fossero limiti né possibilità di fallire, cosa faresti?\n○ in cosa sei brava?\n○ per cosa ti chiedono aiuto le persone?\n○ cosa faresti se non avessi bisogno di lavorare?\n○ cosa ti entusiasma?\n○ di cosa ti piace parlare?\n○ quali cause ti stanno a cuore?\n○ descrivi come dovrebbe essere il tuo lavoro dei sogni (tanta libertà, varietà, ambiente positivo, ecc.)"
+   },
+   "pt-BR": {
+    "sur": "passo II",
+    "titre": "perguntas:",
+    "sous": "○ faça uma lista das coisas que você amava fazer quando criança\n○ faça uma lista de todos os trabalhos que você gostaria de ter e por quê\n○ liste os trabalhos que você não gostaria de fazer e por quê\n○ planeje uma terça qualquer da sua vida dos sonhos\n○ se não houvesse limites nem chance de fracassar, o que você faria?\n○ no que você é boa?\n○ com o que as pessoas te pedem ajuda?\n○ o que você faria se não precisasse trabalhar?\n○ o que te empolga?\n○ sobre o que você gosta de conversar?\n○ com quais causas você se importa?\n○ descreva como seria o trabalho dos seus sonhos (muita liberdade, variedade, ambiente positivo etc)"
+   },
+   "ro": {
+    "sur": "pasul II",
+    "titre": "întrebări:",
+    "sous": "○ fă o listă cu lucrurile care îți plăceau în copilărie\n○ fă o listă cu toate joburile pe care ți-ar plăcea să le faci și de ce\n○ enumeră joburile pe care nu ți-ar plăcea să le faci și de ce\n○ plănuiește o marți oarecare din viața ta de vis\n○ dacă n-ar exista limite sau riscul să dai greș, ce ai face?\n○ la ce te pricepi?\n○ cu ce te roagă oamenii să-i ajuți?\n○ ce ai face dacă n-ar trebui să muncești?\n○ ce te entuziasmează?\n○ despre ce îți place să vorbești?\n○ ce cauze sunt importante pentru tine?\n○ descrie cum ar trebui să fie jobul tău de vis (multă libertate, varietate, un mediu pozitiv etc.)"
+   },
+   "tr": {
+    "sur": "II. adım",
+    "titre": "sorular:",
+    "sous": "○ çocukken yapmayı sevdiğin şeylerin listesini yap\n○ yapmak isteyeceğin tüm işlerin listesini yap ve nedenini yaz\n○ yapmak istemeyeceğin işleri ve nedenlerini sırala\n○ hayalindeki hayattan sıradan bir salı gününü planla\n○ hiçbir sınır ya da başarısız olma ihtimali olmasa ne yapardın?\n○ neyde iyisin?\n○ insanlar sana en çok hangi konuda danışıyor?\n○ çalışmak zorunda olmasan ne yapardın?\n○ seni ne heyecanlandırıyor?\n○ ne hakkında konuşmayı seversin?\n○ hangi konular senin için önemli?\n○ hayalindeki işin nasıl olması gerektiğini anlat (bol özgürlük, çeşitlilik, pozitif ortam vb.)"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7716161980666580226/3.jpg",
+     "box": [
+      560,
+      78,
+      490,
+      235
+     ],
+     "a": [
+      545,
+      720
+     ],
+     "echelle": 1
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/van-gogh-roses.jpg",
+     "a": [
+      600,
+      660,
+      400,
+      470
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     700,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     540,
+     650,
+     520,
+     560
+    ],
+    [
+     90,
+     690,
+     360,
+     400
+    ]
+   ],
+   "bloc": {
+    "sur": {
+     "x": 42,
+     "base": 148,
+     "taille": 87.5
+    },
+    "x": 44.2,
+    "base": 280,
+    "titre": 114.3,
+    "pas": 114,
+    "sous": 62.5,
+    "pasSous": 62.6,
+    "xSous": 49.6,
+    "ecart": 77,
+    "bas": 650,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "sur": "bonus",
+     "titre": "feed your curiosity",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "sur": "bonus",
+     "titre": "fall in love with art",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "sur": "bónusz",
+     "titre": "tápláld a kíváncsiságod",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "sur": "bónusz",
+     "titre": "szeress bele a művészetbe",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "sur": "bonus",
+     "titre": "hrani svoju radoznalost",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "sur": "bonus",
+     "titre": "zaljubi se u umetnost",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "sur": "bonus",
+     "titre": "nutri la tua curiosità",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "sur": "bonus",
+     "titre": "innamorati dell'arte",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "sur": "bônus",
+     "titre": "alimente sua curiosidade",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "sur": "bônus",
+     "titre": "se encante pela arte",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "sur": "bonus",
+     "titre": "hrănește-ți curiozitatea",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "sur": "bonus",
+     "titre": "îndrăgostește-te de artă",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "sur": "bonus",
+     "titre": "merakını besle",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "sur": "bonus",
+     "titre": "sanata âşık ol",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7716161980666580226/4.jpg",
+   "efface": [
+    [
+     30,
+     80,
+     280,
+     95
+    ],
+    [
+     30,
+     190,
+     800,
+     125
+    ],
+    [
+     40,
+     305,
+     990,
+     580
+    ],
+    [
+     40,
+     885,
+     630,
+     60
+    ],
+    [
+     50,
+     945,
+     340,
+     45
+    ]
+   ],
+   "obstacles": [
+    [
+     675,
+     897,
+     60,
+     53
+    ],
+    [
+     588,
+     960,
+     480,
+     300
+    ]
+   ],
+   "bloc": {
+    "sur": {
+     "x": 40,
+     "base": 148,
+     "taille": 87.5
+    },
+    "x": 44.2,
+    "base": 280,
+    "titre": 114.3,
+    "pas": 114,
+    "sous": 62.5,
+    "pasSous": 62.6,
+    "xSous": 49.6,
+    "ecart": 77,
+    "bas": 1250,
+    "min": 0.6
+   },
+   "en": {
+    "sur": "step III",
+    "titre": "finding patterns",
+    "sous": "look at your answers and find\nany patterns, the things that\nshowed up multiple times.\nit might even help to pretend\nyou are a career councler\nlooking at someone elses\nanswers, trying to help them\ndecide on a job\n\ntry to find a job title thats closest\nto all your answers"
+   },
+   "hu": {
+    "sur": "III. lépés",
+    "titre": "minták keresése",
+    "sous": "nézd át a válaszaidat, és keress bennük mintákat, olyan dolgokat, amik többször is előjöttek. az is segíthet, ha úgy teszel, mintha pályatanácsadó lennél, aki valaki más válaszait nézi, és segít neki munkát választani\n\npróbálj találni egy munkát, ami a legközelebb áll az összes válaszodhoz"
+   },
+   "sr": {
+    "sur": "korak III",
+    "titre": "traženje obrazaca",
+    "sous": "pogledaj svoje odgovore i potraži obrasce, stvari koje su se pojavile više puta. može ti pomoći i da se praviš da si savetnica za karijeru koja gleda tuđe odgovore i pokušava da pomogne nekome da izabere posao\n\npokušaj da nađeš posao koji je najbliži svim tvojim odgovorima"
+   },
+   "it": {
+    "sur": "passo III",
+    "titre": "trovare gli schemi",
+    "sous": "guarda le tue risposte e cerca degli schemi, le cose che sono venute fuori più volte. può anche aiutarti fingere di essere una consulente di carriera che guarda le risposte di qualcun altro e cerca di aiutarlo a scegliere un lavoro\n\nprova a trovare il lavoro che si avvicina di più a tutte le tue risposte"
+   },
+   "pt-BR": {
+    "sur": "passo III",
+    "titre": "encontrando padrões",
+    "sous": "olhe suas respostas e encontre padrões, as coisas que apareceram várias vezes. pode até ajudar fingir que você é uma orientadora de carreira olhando as respostas de outra pessoa e tentando ajudar ela a escolher um trabalho\n\ntente encontrar a profissão que mais se aproxima de todas as suas respostas"
+   },
+   "ro": {
+    "sur": "pasul III",
+    "titre": "găsește tiparele",
+    "sous": "uită-te la răspunsurile tale și caută tipare, lucrurile care au apărut de mai multe ori. te poate ajuta chiar să te prefaci că ești consilier de carieră și te uiți la răspunsurile altcuiva, încercând să-l ajuți să-și aleagă un job\n\nîncearcă să găsești jobul care se potrivește cel mai bine cu toate răspunsurile tale"
+   },
+   "tr": {
+    "sur": "III. adım",
+    "titre": "kalıpları bulmak",
+    "sous": "cevaplarına bak ve tekrar eden şeyleri, yani kalıpları bul. kendini başkasının cevaplarına bakıp ona iş seçmesinde yardım etmeye çalışan bir kariyer danışmanı gibi düşünmek bile işe yarayabilir\n\ntüm cevaplarına en yakın meslek hangisi, onu bulmaya çalış"
+   }
+  },
+  {
+   "image": "images/source/7716161980666580226/5.jpg",
+   "efface": [
+    [
+     30,
+     80,
+     300,
+     95
+    ],
+    [
+     40,
+     190,
+     460,
+     125
+    ],
+    [
+     25,
+     318,
+     1005,
+     540
+    ]
+   ],
+   "obstacles": [
+    [
+     0,
+     862,
+     1080,
+     440
+    ]
+   ],
+   "bloc": {
+    "sur": {
+     "x": 44,
+     "base": 148,
+     "taille": 87.5
+    },
+    "x": 48,
+    "base": 286,
+    "titre": 128.1,
+    "pas": 128,
+    "sous": 48,
+    "pasSous": 48.1,
+    "xSous": 33.7,
+    "puce": 94.7,
+    "ecart": 74,
+    "bas": 858,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "sousMin": 42
+   },
+   "en": {
+    "sur": "step IV",
+    "titre": "practice",
+    "sous": "pick the job title thats cloests to\nall your answers and do it for a month:\n○ do research on what exactly they do\n○ make your life a simulator of\n  that job for a month. try to do it everyday.\n○ keep a journal and write about this\n  journey\n○ complete a project (example:\n  writer-writing a story, doctor-interviewing\n  a doctor on their job, filmmaker-filming\n  a video)"
+   },
+   "hu": {
+    "sur": "IV. lépés",
+    "titre": "gyakorlás",
+    "sous": "válaszd ki azt a munkát, ami a legközelebb áll a válaszaidhoz, és csináld egy hónapig:\n○ nézz utána, pontosan mit csinálnak\n○ alakítsd az életed egy hónapra ennek a munkának a szimulátorává. próbáld minden nap csinálni.\n○ vezess naplót, és írj erről az útról\n○ csinálj végig egy projektet (például: író – írj egy novellát, orvos – kérdezz meg egy orvost a munkájáról, filmes – forgass egy videót)"
+   },
+   "sr": {
+    "sur": "korak IV",
+    "titre": "praksa",
+    "sous": "izaberi posao koji je najbliži svim tvojim odgovorima i radi ga mesec dana:\n○ istraži šta tačno rade\n○ pretvori svoj život u simulator tog posla na mesec dana. probaj da ga radiš svaki dan.\n○ vodi dnevnik i piši o ovom putovanju\n○ završi jedan projekat (primer: pisac – napiši priču, lekar – intervjuiši lekara o njegovom poslu, filmadžija – snimi video)"
+   },
+   "it": {
+    "sur": "passo IV",
+    "titre": "pratica",
+    "sous": "scegli il lavoro che si avvicina di più a tutte le tue risposte e fallo per un mese:\n○ informati su cosa fanno esattamente\n○ trasforma la tua vita in un simulatore di quel lavoro per un mese. prova a farlo ogni giorno.\n○ tieni un diario e scrivi di questo percorso\n○ porta a termine un progetto (esempio: scrittrice – scrivere un racconto, medico – intervistare un medico sul suo lavoro, regista – girare un video)"
+   },
+   "pt-BR": {
+    "sur": "passo IV",
+    "titre": "prática",
+    "sous": "escolha a profissão que mais se aproxima de todas as suas respostas e viva ela por um mês:\n○ pesquise o que exatamente essas pessoas fazem\n○ transforme sua vida num simulador dessa profissão por um mês. tente fazer isso todo dia.\n○ escreva num diário sobre essa jornada\n○ conclua um projeto (exemplo: escritora – escrever um conto, médica – entrevistar uma médica sobre o trabalho dela, cineasta – gravar um vídeo)"
+   },
+   "ro": {
+    "sur": "pasul IV",
+    "titre": "practică",
+    "sous": "alege jobul care se potrivește cel mai bine cu toate răspunsurile tale și fă-l timp de o lună:\n○ documentează-te ce fac exact\n○ transformă-ți viața într-un simulator al acelui job timp de o lună. încearcă să-l faci în fiecare zi.\n○ ține un jurnal și scrie despre drumul ăsta\n○ termină un proiect (exemplu: scriitor – scrie o poveste, medic – intervievează un medic despre meseria lui, regizor – filmează un video)"
+   },
+   "tr": {
+    "sur": "IV. adım",
+    "titre": "pratik",
+    "sous": "tüm cevaplarına en yakın mesleği seç ve bir ay boyunca onu yap:\n○ tam olarak ne yaptıklarını araştır\n○ bir aylığına hayatını o mesleğin simülatörüne çevir. her gün yapmaya çalış.\n○ bir günlük tut ve bu yolculuğu yaz\n○ bir proje bitir (örnek: yazar – bir öykü yaz, doktor – bir doktorla işi hakkında röportaj yap, yönetmen – bir video çek)"
+   }
+  },
+  {
+   "image": "images/source/7716161980666580226/6.jpg",
+   "efface": [
+    [
+     25,
+     70,
+     290,
+     95
+    ],
+    [
+     30,
+     180,
+     545,
+     105
+    ],
+    [
+     40,
+     283,
+     340,
+     40
+    ],
+    [
+     25,
+     326,
+     720,
+     12
+    ],
+    [
+     25,
+     338,
+     1030,
+     915
+    ]
+   ],
+   "obstacles": [
+    [
+     740,
+     70,
+     330,
+     254
+    ]
+   ],
+   "bloc": {
+    "sur": {
+     "x": 36,
+     "base": 141,
+     "taille": 87.5
+    },
+    "x": 32.1,
+    "base": 270,
+    "titre": 119.8,
+    "pas": 120,
+    "sous": 57.4,
+    "pasSous": 57.6,
+    "xSous": 39.7,
+    "puce": 109.7,
+    "ecart": 106,
+    "bas": 1262,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "sur": "step V",
+    "titre": "reflection:",
+    "sous": "after a month of practice, do a\nreflection:\n○ did you enjoy it?\n○ what was different to your\n  expectations?\n○ what exactly did you like?\n○ what did you not like? was\n  it worth it?\n○ what was the hardest part?\n○ did it give you a sense of\n  happiness and being fulfilled?\n○ did you feel like this month\n  gave you some kind of clarity?\n○ would you like to do this\n  job for a living?\nif the answer is no, time do start over"
+   },
+   "hu": {
+    "sur": "V. lépés",
+    "titre": "visszatekintés:",
+    "sous": "egy hónap gyakorlás után nézz vissza:\n○ élvezted?\n○ miben volt más, mint amire számítottál?\n○ pontosan mi tetszett?\n○ mi nem tetszett? megérte?\n○ mi volt a legnehezebb?\n○ adott boldogságot és kiteljesedést?\n○ úgy érzed, ez a hónap adott valami tisztánlátást?\n○ szeretnéd ezt csinálni a megélhetésedért?\nha a válasz nem, ideje újrakezdeni"
+   },
+   "sr": {
+    "sur": "korak V",
+    "titre": "razmišljanje:",
+    "sous": "posle mesec dana prakse, razmisli:\n○ da li ti se svidelo?\n○ šta je bilo drugačije od tvojih očekivanja?\n○ šta ti se tačno svidelo?\n○ šta ti se nije svidelo? da li je vredelo?\n○ šta je bilo najteže?\n○ da li te je ispunilo i učinilo srećnom?\n○ da li ti je ovaj mesec doneo neku jasnoću?\n○ da li bi volela time da se baviš za život?\nako je odgovor ne, vreme je da kreneš ispočetka"
+   },
+   "it": {
+    "sur": "passo V",
+    "titre": "riflessione:",
+    "sous": "dopo un mese di pratica, fai una riflessione:\n○ ti è piaciuto?\n○ cosa è stato diverso da come te lo aspettavi?\n○ cosa ti è piaciuto esattamente?\n○ cosa non ti è piaciuto? ne è valsa la pena?\n○ qual è stata la parte più difficile?\n○ ti ha dato un senso di felicità e di realizzazione?\n○ senti che questo mese ti ha dato un po' di chiarezza?\n○ ti piacerebbe fare questo lavoro nella vita?\nse la risposta è no, è ora di ricominciare"
+   },
+   "pt-BR": {
+    "sur": "passo V",
+    "titre": "reflexão:",
+    "sous": "depois de um mês de prática, faça uma reflexão:\n○ você curtiu?\n○ o que foi diferente do que você esperava?\n○ do que exatamente você gostou?\n○ do que você não gostou? valeu a pena?\n○ qual foi a parte mais difícil?\n○ te deu uma sensação de felicidade e realização?\n○ você sente que esse mês te trouxe alguma clareza?\n○ você gostaria de trabalhar com isso?\nse a resposta for não, é hora de recomeçar"
+   },
+   "ro": {
+    "sur": "pasul V",
+    "titre": "reflecție:",
+    "sous": "după o lună de practică, fă o reflecție:\n○ ți-a plăcut?\n○ ce a fost diferit față de așteptările tale?\n○ ce anume ți-a plăcut?\n○ ce nu ți-a plăcut? a meritat?\n○ care a fost partea cea mai grea?\n○ ți-a dat un sentiment de fericire și împlinire?\n○ simți că luna asta ți-a adus un pic de claritate?\n○ ți-ar plăcea să trăiești din asta?\ndacă răspunsul e nu, e timpul s-o iei de la capăt"
+   },
+   "tr": {
+    "sur": "V. adım",
+    "titre": "değerlendirme:",
+    "sous": "bir aylık pratikten sonra bir değerlendirme yap:\n○ keyif aldın mı?\n○ beklediğinden farklı olan neydi?\n○ tam olarak neyi sevdin?\n○ neyi sevmedin? buna değdi mi?\n○ en zor kısım neydi?\n○ sana mutluluk ve tatmin hissi verdi mi?\n○ bu ay sana biraz netlik kazandırdı mı?\n○ bu işi hayatını kazanmak için yapmak ister miydin?\ncevap hayırsa, baştan başlama zamanı"
+   }
+  }
+ ]
+}

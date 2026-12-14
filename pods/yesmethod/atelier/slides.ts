@@ -49,13 +49,19 @@ export type Zone = {
   /** `pastille` : largeur maximale d'une ligne (sinon 1000). */
   largeur?: number;
   /** `pastille` : ses textes posés sans pastille sur un fond rose uni et alignés à gauche (« gauche ») : nos lignes partent du bord gauche de la zone. */
-  aligne?: "gauche";
+  aligne?: "gauche" | "droite";
   /** `aligne: "gauche"` : le retrait du texte depuis le bord gauche de la zone (la zone déborde un peu de ses lettres pour toutes les effacer). */
   retrait?: number;
   /** `pastille` : sa police quand ce n'est pas League Spartan (« glacial », « glacialFin ») : ses slides de texte en Glacial Indifference. */
   police?: "glacial" | "glacialFin";
-  /** `pastille` : la couleur de son texte quand il n'est pas noir (sa ligne crème, « #FFF3B0 »). */
+  /** `pastille` : la couleur de son texte quand il n'est pas noir (sa ligne crème, « #FFF3B0 ») ; `efface` : un aplat de cette couleur (son rose Canva uni). */
   couleur?: string;
+  /** `pastille` : notre texte seul, sans pastille dessous (sur un fond déjà effacé par une zone `efface`). */
+  sansFond?: boolean;
+  /** `pastille` : notre bloc centré dans la zone, sans suivre ses rangées (avec sansFond ou rose). */
+  bloc?: boolean;
+  /** `pastille` : sa couleur, quand sa pastille est sous un flou (on peint un bloc de ce rose, centré dans la zone). */
+  rose?: [number, number, number];
   /** `pastille` : la couleur de ses mots surlignés, écrits `*mot*` dans le texte. */
   accent?: string;
   /** `efface` : seulement son encre noire, repeinte au rose du coin haut gauche de la zone ; la photo voisine (son donut) reste intacte. */
@@ -262,7 +268,9 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
   type Boite = { x0: number; x1: number; y0: number; y1: number };
   const largeurs = lignes.map((s) => ctx.measureText(s).width + 2 * padX);
   const n = lignes.length;
-  const bx = largeurs.map((w) => [Math.max(4, cx - w / 2), Math.min(L - 4, cx + w / 2)] as const);
+  // « droite » : ses pastilles calées sur le bord droit de la zone (moins le retrait).
+  const bd = x + l - (z.retrait ?? 0);
+  const bx = largeurs.map((w) => (z.aligne === "droite" ? [Math.max(4, bd - w), Math.min(L - 4, bd)] : [Math.max(4, cx - w / 2), Math.min(L - 4, cx + w / 2)]) as readonly [number, number]);
   const pasDefaut = t * pasK;
   const j0 = haut - y, j1 = bas - y; // ses rangées : [j0, j1)
   // horsDe[i][j] : nombre de ses rangées de j0 à j (exclu) qui débordent de la pastille de la ligne i.
@@ -287,7 +295,8 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
         if (c < cout[i][k]) { cout[i][k] = c; dernier[i][k] = a; }
       }
   let boites: Boite[] = [];
-  let couvre = cout[n][j1 - j0] < Infinity;
+  // bloc : on centre nos lignes en bloc dans la zone, sans suivre ses rangées (utile avec sansFond).
+  let couvre = !z.bloc && cout[n][j1 - j0] < Infinity;
   if (couvre) {
     const coupes = [j1 - j0];
     for (let i = n; i > 0; i--) coupes.unshift(dernier[i][coupes[0]]);
@@ -313,23 +322,25 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
     const r = Math.min(t * 0.32, (boites[0].y1 - boites[0].y0) * 0.3);
     for (const q of boites) {
       rectArrondi(ctx, q.x0, q.y0, q.x1 - q.x0, q.y1 - q.y0 + 1, r);
-      ctx.fill();
+      if (!z.sansFond) ctx.fill();
     }
     ctx.fillStyle = z.couleur ?? NOIR;
-    for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : cx - ctx.measureText(s).width / 2, (boites[i].y0 + boites[i].y1) / 2 + t * 0.36);
+    for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : z.aligne === "droite" ? (boites[i].x1 + boites[i].x0) / 2 - ctx.measureText(s).width / 2 : cx - ctx.measureText(s).width / 2, (boites[i].y0 + boites[i].y1) / 2 + t * 0.36);
     return;
   }
   // 3. Sinon, un seul bloc arrondi qui contient sa forme et tout notre texte : propre, sans reste de la sienne.
   const pas = pasDefaut;
-  const bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
-  const bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
-  const by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
+  let bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
+  let bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
+  let by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
+  // rose (sa pastille sous un flou) : notre bloc couvre au moins toute la zone, son halo flouté dessous.
+  if (z.rose) { bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x + l); by0 = Math.min(by0, y); by1 = Math.max(by1, y + h); }
   rectArrondi(ctx, bx0, by0, bx1 - bx0, by1 - by0, Math.min(t * 0.45, 34));
-  ctx.fill();
+  if (!z.sansFond) ctx.fill();
   ctx.fillStyle = z.couleur ?? NOIR;
   const yc = (by0 + by1) / 2 - (lignes.length * pas) / 2;
   const mx = (bx0 + bx1) / 2;
-  for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : mx - ctx.measureText(s).width / 2, yc + i * pas + pas / 2 + t * 0.36);
+  for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : z.aligne === "droite" ? bx1 - t * 0.35 - ctx.measureText(s).width : mx - ctx.measureText(s).width / 2, yc + i * pas + pas / 2 + t * 0.36);
 }
 
 // --- La case Calyra ---------------------------------------------------------------
@@ -465,20 +476,38 @@ function rapiecer(ctx: Ctx, src: Image, [x, y, l, h]: Zone["box"], [dx, dy]: [nu
   }
   ctx.drawImage(piece, x - f, y - f);
 }
+/** Un flou doux (flou en boîte séparable, rayon 22, trois passes ≈ gaussien) : ses marques illisibles, la photo reste une photo. */
 function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
-  const pas = 14;
-  const d = ctx.getImageData(x, y, l, h);
-  for (let by = 0; by < h; by += pas)
-    for (let bx = 0; bx < l; bx += pas) {
-      let r = 0, g = 0, b = 0, n = 0;
-      for (let yy = by; yy < Math.min(by + pas, h); yy++)
-        for (let xx = bx; xx < Math.min(bx + pas, l); xx++) {
-          const i = (yy * l + xx) * 4;
-          r += d.data[i]; g += d.data[i + 1]; b += d.data[i + 2]; n++;
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  const r = 22;
+  const tmp = new Float32Array(l * h * 3);
+  const src = new Float32Array(l * h * 3);
+  for (let q = 0; q < l * h; q++) for (let c = 0; c < 3; c++) src[q * 3 + c] = d[q * 4 + c];
+  const passe = (a: Float32Array, b: Float32Array, horiz: boolean) => {
+    const n = horiz ? l : h, m = horiz ? h : l;
+    for (let u = 0; u < m; u++)
+      for (let c = 0; c < 3; c++) {
+        const at = (v: number) => { const vv = Math.min(n - 1, Math.max(0, v)); return (horiz ? u * l + vv : vv * l + u) * 3 + c; };
+        let s = 0;
+        for (let v = -r; v <= r; v++) s += a[at(v)];
+        for (let v = 0; v < n; v++) {
+          b[(horiz ? u * l + v : v * l + u) * 3 + c] = s / (2 * r + 1);
+          s += a[at(v + r + 1)] - a[at(v - r)];
         }
-      ctx.fillStyle = `rgb(${r / n},${g / n},${b / n})`;
-      ctx.fillRect(x + bx, y + by, Math.min(pas, l - bx), Math.min(pas, h - by));
-    }
+      }
+  };
+  for (let k = 0; k < 3; k++) { passe(src, tmp, true); passe(tmp, src, false); }
+  // Bords fondus sur 26 px : pas de rectangle net sur le fond.
+  const f = 26;
+  for (let q = 0; q < l * h; q++) {
+    const i = q % l, j = (q - i) / l;
+    // Pas de fondu du côté où la zone touche le bord de la slide.
+    const g = x <= 0 ? Infinity : i, dr = x + l >= L ? Infinity : l - 1 - i, hh = y <= 0 ? Infinity : j, b = y + h >= H ? Infinity : h - 1 - j;
+    const w = Math.min(1, (Math.min(g, dr, hh, b) + 1) / f);
+    for (let c = 0; c < 3; c++) d[q * 4 + c] = src[q * 3 + c] * w + d[q * 4 + c] * (1 - w);
+  }
+  ctx.putImageData(img, x, y);
 }
 async function remplacer(ctx: Ctx, [x, y, l, h]: Zone["box"], src: string) {
   const im = await image(src);
@@ -508,6 +537,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     } else if (z.type === "efface") {
       if (z.decalage) rapiecer(ctx, src, z.box, z.decalage);
       else if (z.encre) encre(ctx, z.box);
+      else if (z.couleur) { ctx.fillStyle = z.couleur; ctx.fillRect(...z.box); }
       else rangs(ctx, z.box);
     }
     else if (z.type === "calyra") {
@@ -516,7 +546,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     } else {
       const texte = t[z.id];
       if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-      const forme = viderPastille(ctx, z.box);
+      // sansFond : le fond est déjà propre (zone efface avant) ; on ne repeint rien, on écrit seulement.
+      const forme: Forme = z.sansFond ? { rose: [0, 0, 0], rangs: [] } : z.rose ? { rose: z.rose, rangs: [] } : viderPastille(ctx, z.box);
       ecrirePastilles(ctx, z, texte, forme, `${ou} ${z.id}`, langue);
     }
   }

@@ -1,0 +1,713 @@
+{
+ "id": "ym-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+  "vues": 70500,
+  "publie_le": "2026-10-27",
+  "accroche": "Under 350 kcal goodies at M&S bakery"
+ },
+ "titre": {
+  "en": "Under 350 kcal goodies at the bakery",
+  "hu": "350 kcal alatti finomságok a pékségben",
+  "sr": "Poslastice ispod 350 kcal iz pekare",
+  "it": "Bontà sotto le 350 kcal in panetteria",
+  "ro": "Bunătăți sub 350 kcal de la brutărie",
+  "pt-BR": "Gostosuras de padaria com menos de 350 kcal",
+  "tr": "Fırından 350 kcal altı lezzetler"
+ },
+ "legendes": {
+  "en": "Treats can fit, you just need to know the numbers 🥐\n\n#caloriedeficit #lowcalorie #bakery #weightlossjourney #balance",
+  "hu": "A nasi belefér, csak tudni kell a számokat 🥐\n\n#kaloriadeficit #alacsonykaloria #pekseg #fogyas #egyensuly",
+  "sr": "Poslastice mogu da se uklope, samo treba da znaš brojke 🥐\n\n#kalorijskideficit #niskokalorično #pekara #mrsavljenje #balans",
+  "it": "Gli sfizi ci stanno, basta conoscere i numeri 🥐\n\n#deficitcalorico #pochecalorie #panetteria #dimagrire #equilibrio",
+  "ro": "Răsfățurile încap, doar trebuie să știi cifrele 🥐\n\n#deficitcaloric #puținecalorii #brutarie #slabire #echilibru",
+  "pt-BR": "Os mimos cabem, só precisa saber os números 🥐\n\n#deficitcalorico #poucascalorias #padaria #emagrecimento #equilibrio",
+  "tr": "Tatlılar sığar, sadece rakamları bilmen gerek 🥐\n\n#kaloriaçığı #düşükkalori #fırın #zayıflama #denge"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7697163058250140449"
+ },
+ "notes": "Post prouvé (règle du 6/12, et du 9/12 : tous les posts, marques comprises) : « Under 350 kcal goodies at M&S bakery » (71 k, 27/10/2026), ses 10 photos de rayon. Remake SANS IA : ses photos gardées, ses pastilles roses réécrites dans chaque langue, l’enseigne retirée (« at the bakery »), son slogan d’enseigne et les étiquettes de prix lisibles floutés, sa pastille « The Yes Method » floutée. « Bakewell Tart » (nom de marque déposé en partie) devient « Almond Tart ». Ses calories gardées. Ajoutée en 6e : la slide Calyra sur une de ses slides au rose uni (images/source/7625580173139643670/2.jpg, son texte effacé).",
+ "images": {
+  "images/source/7701402300014710038/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 1
+  },
+  "images/source/7701402300014710038/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 2
+  },
+  "images/source/7701402300014710038/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 3
+  },
+  "images/source/7701402300014710038/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 4
+  },
+  "images/source/7701402300014710038/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 5
+  },
+  "images/source/7701402300014710038/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 6
+  },
+  "images/source/7701402300014710038/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 7
+  },
+  "images/source/7701402300014710038/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 8
+  },
+  "images/source/7701402300014710038/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 9
+  },
+  "images/source/7701402300014710038/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701402300014710038",
+   "slide": 10
+  },
+  "images/source/7625580173139643670/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625580173139643670",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701402300014710038/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      1120,
+      440,
+      230
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      300,
+      1105,
+      500,
+      120
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      146,
+      560,
+      812,
+      410
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Under 350 kcal\ngoodies at the\nbakery"
+   },
+   "hu": {
+    "p": "350 kcal alatti finomságok a pékségben"
+   },
+   "sr": {
+    "p": "Poslastice ispod 350 kcal iz pekare"
+   },
+   "it": {
+    "p": "Bontà sotto le 350 kcal in panetteria"
+   },
+   "ro": {
+    "p": "Bunătăți sub 350 kcal de la brutărie"
+   },
+   "pt-BR": {
+    "p": "Gostosuras de padaria com menos de 350 kcal"
+   },
+   "tr": {
+    "p": "Fırından 350 kcal altı lezzetler"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/2.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      0,
+      1160,
+      260,
+      190
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      116,
+      806,
+      782,
+      416
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Sprinkle Donut\n225 kcal"
+   },
+   "hu": {
+    "p": "Szórásos fánk\n225 kcal"
+   },
+   "sr": {
+    "p": "Krofna sa mrvicama\n225 kcal"
+   },
+   "it": {
+    "p": "Ciambella con codette\n225 kcal"
+   },
+   "ro": {
+    "p": "Gogoașă cu ornamente\n225 kcal"
+   },
+   "pt-BR": {
+    "p": "Rosquinha com granulado\n225 kcal"
+   },
+   "tr": {
+    "p": "Renkli şekerli donut\n225 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/3.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      620,
+      1070,
+      420,
+      280
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      86,
+      902,
+      884,
+      290
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Pain Au Chocolat\n313 kcal"
+   },
+   "hu": {
+    "p": "Csokis leveles tészta\n313 kcal"
+   },
+   "sr": {
+    "p": "Pain au chocolat\n313 kcal"
+   },
+   "it": {
+    "p": "Pain au chocolat\n313 kcal"
+   },
+   "ro": {
+    "p": "Pain au chocolat\n313 kcal"
+   },
+   "pt-BR": {
+    "p": "Pain au chocolat\n313 kcal"
+   },
+   "tr": {
+    "p": "Çikolatalı kruvasan\n313 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/4.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      460,
+      1180,
+      500,
+      170
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      182,
+      806,
+      806,
+      416
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Cheese + Onion\nTwist\n324 kcal"
+   },
+   "hu": {
+    "p": "Sajtos-hagymás csavart\n324 kcal"
+   },
+   "sr": {
+    "p": "Pletenica sa sirom i lukom\n324 kcal"
+   },
+   "it": {
+    "p": "Treccia formaggio e cipolla\n324 kcal"
+   },
+   "ro": {
+    "p": "Împletitură cu brânză și ceapă\n324 kcal"
+   },
+   "pt-BR": {
+    "p": "Trança de queijo e cebola\n324 kcal"
+   },
+   "tr": {
+    "p": "Peynirli soğanlı burgu\n324 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/5.jpg",
+   "zones": [
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      98,
+      932,
+      818,
+      290
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Pain Aux Raisin\n324 kcal"
+   },
+   "hu": {
+    "p": "Mazsolás csiga\n324 kcal"
+   },
+   "sr": {
+    "p": "Puž sa suvim grožđem\n324 kcal"
+   },
+   "it": {
+    "p": "Girella all’uvetta\n324 kcal"
+   },
+   "ro": {
+    "p": "Melc cu stafide\n324 kcal"
+   },
+   "pt-BR": {
+    "p": "Caracol de passas\n324 kcal"
+   },
+   "tr": {
+    "p": "Üzümlü rulo\n324 kcal"
+   }
+  },
+  {
+   "image": "images/source/7625580173139643670/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      600,
+      1048,
+      150
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How a bakery treat fits my day:\nI know what’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így fér bele a péksütemény a napomba: tudom, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako se poslastica iz pekare uklapa u moj dan: znam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così uno sfizio da panetteria ci sta nella mia giornata: so cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa încape un răsfăț de la brutărie în ziua mea: știu ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim um doce de padaria cabe no meu dia: sei o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Fırından bir tatlı günüme böyle sığıyor: tabağımda ne olduğunu biliyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      990,
+      210,
+      360
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      510,
+      1090,
+      470,
+      260
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      170,
+      902,
+      740,
+      290
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Almond Tart\n324 kcal"
+   },
+   "hu": {
+    "p": "Mandulás pite\n324 kcal"
+   },
+   "sr": {
+    "p": "Pita od badema\n324 kcal"
+   },
+   "it": {
+    "p": "Crostata alle mandorle\n324 kcal"
+   },
+   "ro": {
+    "p": "Tartă cu migdale\n324 kcal"
+   },
+   "pt-BR": {
+    "p": "Torta de amêndoas\n324 kcal"
+   },
+   "tr": {
+    "p": "Bademli tart\n324 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/7.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      1060,
+      260,
+      290
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      640,
+      990,
+      320,
+      230
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      182,
+      932,
+      530,
+      290
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Croissant\n283 kcal"
+   },
+   "hu": {
+    "p": "Croissant\n283 kcal"
+   },
+   "sr": {
+    "p": "Kroasan\n283 kcal"
+   },
+   "it": {
+    "p": "Cornetto\n283 kcal"
+   },
+   "ro": {
+    "p": "Croissant\n283 kcal"
+   },
+   "pt-BR": {
+    "p": "Croissant\n283 kcal"
+   },
+   "tr": {
+    "p": "Kruvasan\n283 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/8.jpg",
+   "zones": [
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      92,
+      734,
+      830,
+      284
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Chocolate Twist\n347 kcal"
+   },
+   "hu": {
+    "p": "Csokis csavart\n347 kcal"
+   },
+   "sr": {
+    "p": "Čokoladna pletenica\n347 kcal"
+   },
+   "it": {
+    "p": "Treccia al cioccolato\n347 kcal"
+   },
+   "ro": {
+    "p": "Împletitură cu ciocolată\n347 kcal"
+   },
+   "pt-BR": {
+    "p": "Trança de chocolate\n347 kcal"
+   },
+   "tr": {
+    "p": "Çikolatalı burgu\n347 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/9.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      240,
+      1130,
+      780,
+      220
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      170,
+      980,
+      770,
+      290
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "p": "Pastel De Nata\n193 kcal"
+   },
+   "hu": {
+    "p": "Pastel de nata\n193 kcal"
+   },
+   "sr": {
+    "p": "Pastel de nata\n193 kcal"
+   },
+   "it": {
+    "p": "Pastel de nata\n193 kcal"
+   },
+   "ro": {
+    "p": "Pastel de nata\n193 kcal"
+   },
+   "pt-BR": {
+    "p": "Pastel de nata\n193 kcal"
+   },
+   "tr": {
+    "p": "Pastel de nata\n193 kcal"
+   }
+  },
+  {
+   "image": "images/source/7701402300014710038/10.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      560,
+      1195,
+      520,
+      155
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      38,
+      152,
+      488,
+      284
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "largeur": 600
+    }
+   ],
+   "en": {
+    "p": "Palmier\n326 kcal"
+   },
+   "hu": {
+    "p": "Pillangó\n326 kcal"
+   },
+   "sr": {
+    "p": "Palmijer\n326 kcal"
+   },
+   "it": {
+    "p": "Ventaglio\n326 kcal"
+   },
+   "ro": {
+    "p": "Palmier\n326 kcal"
+   },
+   "pt-BR": {
+    "p": "Palmier\n326 kcal"
+   },
+   "tr": {
+    "p": "Palmiye\n326 kcal"
+   }
+  }
+ ]
+}

@@ -20,7 +20,12 @@
   "bg": "откъде наистина идва допаминът ти, класирано. последна част #допамин #mentalmaxxing #tierlist #саморазвитие",
   "nl": "waar je dopamine echt vandaan komt, gerankt. laatste deel #dopamine #mentalmaxxing #tierlist #zelfontwikkeling",
   "cs": "odkud tvůj dopamin opravdu pochází, seřazeno. poslední díl #dopamin #mentalmaxxing #tierlist #seberozvoj",
-  "lt": "iš kur iš tikrųjų ateina tavo dopaminas, reitingas. paskutinė dalis #dopaminas #mentalmaxxing #tierlist #saviugda"
+  "lt": "iš kur iš tikrųjų ateina tavo dopaminas, reitingas. paskutinė dalis #dopaminas #mentalmaxxing #tierlist #saviugda",
+  "el": "από πού έρχεται πραγματικά η ντοπαμίνη σου, σε κατάταξη. τελευταίο μέρος #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση",
+  "fi": "mistä dopamiinisi oikeasti tulee, järjestyksessä. viimeinen osa #dopamiini #mentalmaxxing #tierlist #itsensäkehittäminen",
+  "lv": "no kurienes tiešām nāk tavs dopamīns, reitingā. pēdējā daļa #dopamīns #mentalmaxxing #tierlist #pašattīstība",
+  "sv": "var din dopamin egentligen kommer ifrån, rankat. sista delen #dopamin #mentalmaxxing #tierlist #självutveckling",
+  "sk": "odkiaľ naozaj pochádza tvoj dopamín, zoradené. posledný diel #dopamin #mentalmaxxing #tierlist #sebarozvoj"
  },
  "couverture": {
   "mise": "classique",
@@ -49,7 +54,12 @@
    "bg": "откъде идва",
    "nl": "waar je",
    "cs": "odkud pochází",
-   "lt": "iš kur ateina"
+   "lt": "iš kur ateina",
+   "el": "από πού έρχεται",
+   "fi": "mistä tulee",
+   "lv": "no kurienes nāk",
+   "sv": "var kommer",
+   "sk": "odkiaľ pochádza"
   },
   "gros": {
    "en": "dopamine",
@@ -67,7 +77,12 @@
    "bg": "допаминът",
    "nl": "dopamine",
    "cs": "tvůj dopamin",
-   "lt": "dopaminas"
+   "lt": "dopaminas",
+   "el": "η ντοπαμίνη",
+   "fi": "dopamiinisi",
+   "lv": "dopamīns",
+   "sv": "din dopamin",
+   "sk": "tvoj dopamín"
   },
   "bas": {
    "en": "comes from (final)",
@@ -85,7 +100,12 @@
    "bg": "ти (финал)",
    "nl": "vandaan komt (finale)",
    "cs": "(finále)",
-   "lt": "(finalas)"
+   "lt": "(finalas)",
+   "el": "σου (φινάλε)",
+   "fi": "(finaali)",
+   "lv": "(fināls)",
+   "sv": "ifrån (final)",
+   "sk": "(finále)"
   },
   "edition": {
    "en": "final part",
@@ -103,7 +123,12 @@
    "bg": "последна част",
    "nl": "laatste deel",
    "cs": "poslední díl",
-   "lt": "paskutinė dalis"
+   "lt": "paskutinė dalis",
+   "el": "τελευταίο μέρος",
+   "fi": "viimeinen osa",
+   "lv": "pēdējā daļa",
+   "sv": "sista delen",
+   "sk": "posledný diel"
   },
   "par_langue": {
    "pt-BR": {
@@ -285,6 +310,66 @@
      ]
     },
     "mise": "collage"
+   },
+   "el": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "fi": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "collage"
+   },
+   "lv": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
+   },
+   "sv": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "classique"
+   },
+   "sk": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -304,7 +389,12 @@
   "bg": "финалното класиране",
   "nl": "de eindranking",
   "cs": "finální pořadí",
-  "lt": "galutinis reitingas"
+  "lt": "galutinis reitingas",
+  "el": "η τελική κατάταξη",
+  "fi": "lopullinen järjestys",
+  "lv": "galīgais reitings",
+  "sv": "den slutliga rankingen",
+  "sk": "konečné poradie"
  },
  "pied": {
   "en": "what did all 3 parts miss?",
@@ -322,7 +412,12 @@
   "bg": "какво пропуснаха и 3-те части?",
   "nl": "wat misten alle 3 de delen?",
   "cs": "co všechny 3 díly vynechaly?",
-  "lt": "ką praleido visos 3 dalys?"
+  "lt": "ką praleido visos 3 dalys?",
+  "el": "τι έχασαν και τα 3 μέρη;",
+  "fi": "mitä kaikki 3 osaa unohtivat?",
+  "lv": "ko palaida garām visas 3 daļas?",
+  "sv": "vad missade alla 3 delarna?",
+  "sk": "čo chýbalo vo všetkých 3 dieloch?"
  },
  "rangs": [
   {
@@ -345,7 +440,12 @@
     "bg": "истинско, заслужено",
     "nl": "echt, verdiend",
     "cs": "skutečné, zasloužené",
-    "lt": "tikra, užsitarnauta"
+    "lt": "tikra, užsitarnauta",
+    "el": "αληθινό, κερδισμένο",
+    "fi": "aito, ansaittu",
+    "lv": "īsts, nopelnīts",
+    "sv": "äkta, förtjänat",
+    "sk": "skutočné, zaslúžené"
    },
    "cases": [
     {
@@ -372,7 +472,12 @@
       "bg": "да овладееш|умение",
       "nl": "een skill|beheersen",
       "cs": "zvládnout|dovednost",
-      "lt": "įvaldyti|įgūdį"
+      "lt": "įvaldyti|įgūdį",
+      "el": "να κατακτήσεις|μια δεξιότητα",
+      "fi": "taidon|hallinta",
+      "lv": "apgūt|prasmi",
+      "sv": "bemästra|en färdighet",
+      "sk": "zvládnuť|zručnosť"
      }
     },
     {
@@ -402,7 +507,12 @@
       "bg": "нов рекорд",
       "nl": "een nieuw PR",
       "cs": "nový rekord",
-      "lt": "naujas rekordas"
+      "lt": "naujas rekordas",
+      "el": "νέο ρεκόρ",
+      "fi": "uusi ennätys",
+      "lv": "jauns rekords",
+      "sv": "nytt rekord",
+      "sk": "nový osobák"
      }
     },
     {
@@ -429,7 +539,12 @@
       "bg": "ден сред|природата",
       "nl": "een dag|in de natuur",
       "cs": "den|v přírodě",
-      "lt": "diena|gamtoje"
+      "lt": "diena|gamtoje",
+      "el": "μια μέρα|στη φύση",
+      "fi": "päivä|luonnossa",
+      "lv": "diena|dabā",
+      "sv": "en dag|i naturen",
+      "sk": "deň|v prírode"
      }
     }
    ]
@@ -454,7 +569,12 @@
     "bg": "силно",
     "nl": "sterk",
     "cs": "silné",
-    "lt": "stipru"
+    "lt": "stipru",
+    "el": "δυνατό",
+    "fi": "vahva",
+    "lv": "spēcīgi",
+    "sv": "starkt",
+    "sk": "silné"
    },
    "cases": [
     {
@@ -481,7 +601,12 @@
       "bg": "дълбок сън",
       "nl": "diepe slaap",
       "cs": "hluboký spánek",
-      "lt": "gilus miegas"
+      "lt": "gilus miegas",
+      "el": "βαθύς ύπνος",
+      "fi": "syvä uni",
+      "lv": "dziļš miegs",
+      "sv": "djup sömn",
+      "sk": "hlboký|spánok"
      }
     },
     {
@@ -508,7 +633,12 @@
       "bg": "разходка",
       "nl": "wandelen",
       "cs": "chůze",
-      "lt": "vaikščiojimas"
+      "lt": "vaikščiojimas",
+      "el": "περπάτημα",
+      "fi": "kävely",
+      "lv": "pastaigas",
+      "sv": "promenader",
+      "sk": "chôdza"
      }
     },
     {
@@ -535,7 +665,12 @@
       "bg": "медитация",
       "nl": "mediteren",
       "cs": "meditace",
-      "lt": "meditacija"
+      "lt": "meditacija",
+      "el": "διαλογισμός",
+      "fi": "meditaatio",
+      "lv": "meditācija",
+      "sv": "meditation",
+      "sk": "meditácia"
      }
     },
     {
@@ -562,7 +697,12 @@
       "bg": "студен душ",
       "nl": "koude douche",
       "cs": "studená sprcha",
-      "lt": "šaltas dušas"
+      "lt": "šaltas dušas",
+      "el": "κρύο ντους",
+      "fi": "kylmä suihku",
+      "lv": "auksta duša",
+      "sv": "kall dusch",
+      "sk": "studená|sprcha"
      }
     }
    ]
@@ -587,7 +727,12 @@
     "bg": "солидно",
     "nl": "solide",
     "cs": "solidní",
-    "lt": "solidu"
+    "lt": "solidu",
+    "el": "σταθερό",
+    "fi": "hyvä",
+    "lv": "stabili",
+    "sv": "stabilt",
+    "sk": "solídne"
    },
    "cases": [
     {
@@ -614,7 +759,12 @@
       "bg": "хубава храна",
       "nl": "goed eten",
       "cs": "dobré jídlo",
-      "lt": "geras maistas"
+      "lt": "geras maistas",
+      "el": "καλό φαγητό",
+      "fi": "hyvä ruoka",
+      "lv": "labs ēdiens",
+      "sv": "god mat",
+      "sk": "dobré jedlo"
      }
     },
     {
@@ -641,7 +791,12 @@
       "bg": "винил",
       "nl": "vinyl",
       "cs": "vinyl",
-      "lt": "vinilas"
+      "lt": "vinilas",
+      "el": "βινύλιο",
+      "fi": "vinyyli",
+      "lv": "vinils",
+      "sv": "vinyl",
+      "sk": "vinyl"
      }
     },
     {
@@ -668,7 +823,12 @@
       "bg": "готвене",
       "nl": "koken",
       "cs": "vaření",
-      "lt": "gaminimas"
+      "lt": "gaminimas",
+      "el": "μαγείρεμα",
+      "fi": "ruoanlaitto",
+      "lv": "gatavošana",
+      "sv": "matlagning",
+      "sk": "varenie"
      }
     },
     {
@@ -695,7 +855,12 @@
       "bg": "време с любимец",
       "nl": "tijd met je huisdier",
       "cs": "čas s mazlíčkem",
-      "lt": "laikas su augintiniu"
+      "lt": "laikas su augintiniu",
+      "el": "χρόνος με|κατοικίδιο",
+      "fi": "lemmikkiaika",
+      "lv": "laiks ar|mājdzīvnieku",
+      "sv": "tid med husdjur",
+      "sk": "čas|s miláčikom"
      }
     }
    ]
@@ -720,7 +885,12 @@
     "bg": "неутрално",
     "nl": "neutraal",
     "cs": "neutrální",
-    "lt": "neutralu"
+    "lt": "neutralu",
+    "el": "ουδέτερο",
+    "fi": "neutraali",
+    "lv": "neitrāli",
+    "sv": "neutralt",
+    "sk": "neutrálne"
    },
    "cases": [
     {
@@ -747,7 +917,12 @@
       "bg": "филми",
       "nl": "films",
       "cs": "filmy",
-      "lt": "filmai"
+      "lt": "filmai",
+      "el": "ταινίες",
+      "fi": "elokuvat",
+      "lv": "filmas",
+      "sv": "filmer",
+      "sk": "filmy"
      }
     },
     {
@@ -774,7 +949,12 @@
       "bg": "кафе",
       "nl": "koffie",
       "cs": "káva",
-      "lt": "kava"
+      "lt": "kava",
+      "el": "καφές",
+      "fi": "kahvi",
+      "lv": "kafija",
+      "sv": "kaffe",
+      "sk": "káva"
      }
     },
     {
@@ -801,7 +981,12 @@
       "bg": "пазаруване",
       "nl": "shoppen",
       "cs": "nakupování",
-      "lt": "apsipirkinėjimas"
+      "lt": "apsipirkinėjimas",
+      "el": "ψώνια",
+      "fi": "shoppailu",
+      "lv": "iepirkšanās",
+      "sv": "shopping",
+      "sk": "nakupovanie"
      }
     },
     {
@@ -828,7 +1013,12 @@
       "bg": "еспресо",
       "nl": "espresso",
       "cs": "espresso",
-      "lt": "espresas"
+      "lt": "espresas",
+      "el": "εσπρέσο",
+      "fi": "espresso",
+      "lv": "espresso",
+      "sv": "espresso",
+      "sk": "espresso"
      }
     }
    ]
@@ -853,7 +1043,12 @@
     "bg": "евтино",
     "nl": "goedkoop",
     "cs": "levné",
-    "lt": "pigu"
+    "lt": "pigu",
+    "el": "φτηνό",
+    "fi": "halpa",
+    "lv": "lēti",
+    "sv": "billigt",
+    "sk": "lacné"
    },
    "cases": [
     {
@@ -880,7 +1075,12 @@
       "bg": "youtube",
       "nl": "youtube",
       "cs": "youtube",
-      "lt": "youtube"
+      "lt": "youtube",
+      "el": "youtube",
+      "fi": "youtube",
+      "lv": "youtube",
+      "sv": "youtube",
+      "sk": "youtube"
      }
     },
     {
@@ -907,7 +1107,12 @@
       "bg": "лайкове",
       "nl": "likes",
       "cs": "lajky",
-      "lt": "laikai"
+      "lt": "laikai",
+      "el": "likes",
+      "fi": "tykkäykset",
+      "lv": "laiki",
+      "sv": "likes",
+      "sk": "lajky"
      }
     },
     {
@@ -934,7 +1139,12 @@
       "bg": "боклучава храна",
       "nl": "junkfood",
       "cs": "junk food",
-      "lt": "greitas maistas"
+      "lt": "greitas maistas",
+      "el": "πρόχειρο φαγητό",
+      "fi": "roskaruoka",
+      "lv": "neveselīgs ēdiens",
+      "sv": "skräpmat",
+      "sk": "nezdravé|jedlo"
      }
     },
     {
@@ -961,7 +1171,12 @@
       "bg": "гейминг",
       "nl": "gamen",
       "cs": "hraní her",
-      "lt": "žaidimai"
+      "lt": "žaidimai",
+      "el": "gaming",
+      "fi": "pelaaminen",
+      "lv": "spēlēšana",
+      "sv": "gaming",
+      "sk": "hranie hier"
      }
     }
    ]
@@ -987,7 +1202,12 @@
    "bg": "безполезно",
    "nl": "nutteloos",
    "cs": "k ničemu",
-   "lt": "beprasmiška"
+   "lt": "beprasmiška",
+   "el": "άχρηστο",
+   "fi": "hyödytön",
+   "lv": "bezjēdzīgi",
+   "sv": "meningslöst",
+   "sk": "zbytočné"
   },
   "cases": [
    {
@@ -1014,7 +1234,12 @@
      "bg": "безкрайни рийлс",
      "nl": "eindeloze reels",
      "cs": "nekonečné reels",
-     "lt": "begaliniai reels"
+     "lt": "begaliniai reels",
+     "el": "ατελείωτα reels",
+     "fi": "loputtomat reelsit",
+     "lv": "bezgalīgi reels",
+     "sv": "oändliga reels",
+     "sk": "nekonečné|reels"
     }
    },
    {
@@ -1041,7 +1266,12 @@
      "bg": "апове за залози",
      "nl": "gok-apps",
      "cs": "sázkové appky",
-     "lt": "lažybų|programėlės"
+     "lt": "lažybų|programėlės",
+     "el": "εφαρμογές|στοιχημάτων",
+     "fi": "vedonlyönti-|sovellukset",
+     "lv": "derību|aplikācijas",
+     "sv": "spelappar",
+     "sk": "stávkové|aplikácie"
     }
    },
    {
@@ -1068,7 +1298,12 @@
      "bg": "скролване|в 3 ч.",
      "nl": "scrollen om 3u",
      "cs": "scrollování|ve 3 ráno",
-     "lt": "skrolinimas|3 nakties"
+     "lt": "skrolinimas|3 nakties",
+     "el": "σκρολάρισμα|στις 3 τα ξημερώματα",
+     "fi": "skrollaus|kello 3 yöllä",
+     "lv": "skrollēšana|3 naktī",
+     "sv": "scrolla|klockan 3",
+     "sk": "scrollovanie|o 3 ráno"
     }
    },
    {
@@ -1095,7 +1330,12 @@
      "bg": "твоят вариант|(коментар)",
      "nl": "jouw optie|(comment)",
      "cs": "tvoje volba|(komentář)",
-     "lt": "tavo variantas|(komentuok)"
+     "lt": "tavo variantas|(komentuok)",
+     "el": "η επιλογή σου|(σχόλιο)",
+     "fi": "sinun vaihtoehto|(kommentoi)",
+     "lv": "tavs variants|(komentē)",
+     "sv": "ditt alternativ|(kommentera)",
+     "sk": "tvoja voľba|(komentár)"
     }
    }
   ]

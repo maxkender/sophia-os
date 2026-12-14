@@ -1,0 +1,748 @@
+{
+ "id": "il-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+  "vues": 11700,
+  "publie_le": "2026-11-09",
+  "accroche": "lo que NO te cuentan sobre el ACNÉ"
+ },
+ "titre": {
+  "es": "lo que NO te cuentan sobre el ACNÉ",
+  "en": "what NO ONE tells you about ACNE",
+  "hu": "amit NEM mondanak el az AKNÉRÓL",
+  "sr": "ono što ti NE kažu o AKNAMA",
+  "it": "quello che NON ti dicono sull'ACNE",
+  "pt-BR": "o que NINGUÉM te conta sobre ACNE",
+  "ro": "ce NU ți se spune despre ACNEE"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 12 k vues (09/11). Sa couverture et sa slide 2 (son visage) remplacées par des photos de la banque (une fille assise, le visage caché par ses cheveux ; l'ombre d'une fille au casque) ; les marques de ses produits (slides 3, 4, 5) floutées et le « creamy » de son tube effacé (teinte) ; sa slide 6 (une capture de son appli de skincare) retirée et sa liste renumérotée ; sa dernière slide (son appli) devenue la slide Calyra : une salade grecque de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7706168590105382177/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+   "slide": 1
+  },
+  "images/banque/fille-assise-cheveux.jpg": {
+   "source": "banque",
+   "banque": "0198ade3-5f4c-48a0-aa1d-565df77a9293"
+  },
+  "images/source/7706168590105382177/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+   "slide": 2
+  },
+  "images/banque/ombre-casque.jpg": {
+   "source": "banque",
+   "banque": "06a480f4-58f6-4c1c-8a10-e218981fde5f"
+  },
+  "images/source/7706168590105382177/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+   "slide": 3
+  },
+  "images/source/7706168590105382177/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+   "slide": 4
+  },
+  "images/source/7706168590105382177/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+   "slide": 5
+  },
+  "images/source/7706168590105382177/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7706168590105382177",
+   "slide": 7
+  },
+  "images/banque/salade-grecque.jpg": {
+   "source": "banque",
+   "banque": "45da8c3e-9f25-4f6b-84a9-8fe065dce6e1"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706168590105382177/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-assise-cheveux.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      150,
+      1191,
+      782,
+      150
+     ],
+     "ecrire": [
+      116,
+      1207,
+      850,
+      378
+     ],
+     "taille": 56.4,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "lo que NO te cuentan sobre el ACNÉ"
+   },
+   "en": {
+    "t": "what NO ONE tells you about ACNE"
+   },
+   "hu": {
+    "t": "amit NEM mondanak el az AKNÉRÓL"
+   },
+   "sr": {
+    "t": "ono što ti NE kažu o AKNAMA"
+   },
+   "it": {
+    "t": "quello che NON ti dicono sull'ACNE"
+   },
+   "pt-BR": {
+    "t": "o que NINGUÉM te conta sobre ACNE"
+   },
+   "ro": {
+    "t": "ce NU ți se spune despre ACNEE"
+   }
+  },
+  {
+   "image": "images/source/7706168590105382177/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/ombre-casque.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      195,
+      645,
+      685,
+      99
+     ],
+     "ecrire": [
+      161,
+      661,
+      752,
+      327
+     ],
+     "taille": 65.8,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "y sé de lo que hablo:"
+   },
+   "en": {
+    "t": "and i know what i'm talking about:"
+   },
+   "hu": {
+    "t": "és tudom, miről beszélek:"
+   },
+   "sr": {
+    "t": "i znam o čemu pričam:"
+   },
+   "it": {
+    "t": "e so di cosa parlo:"
+   },
+   "pt-BR": {
+    "t": "e eu sei do que tô falando:"
+   },
+   "ro": {
+    "t": "și știu despre ce vorbesc:"
+   }
+  },
+  {
+   "image": "images/source/7706168590105382177/3.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      386,
+      386,
+      562,
+      176
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      280,
+      560,
+      330,
+      700
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      560,
+      1180,
+      220,
+      480
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      386,
+      386,
+      562,
+      176
+     ],
+     "ecrire": [
+      352,
+      402,
+      630,
+      404
+     ],
+     "taille": 39.9,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "1. lavarte la cara 2 veces al día no siempre es necesario y puede irritarte la piel"
+   },
+   "en": {
+    "t": "1. washing your face twice a day isn't always necessary and can irritate your skin"
+   },
+   "hu": {
+    "t": "1. a napi kétszeri arcmosás nem mindig szükséges, és irritálhatja a bőrt"
+   },
+   "sr": {
+    "t": "1. umivanje dva puta dnevno nije uvek potrebno i može da iritira kožu"
+   },
+   "it": {
+    "t": "1. lavarti il viso 2 volte al giorno non è sempre necessario e può irritare la pelle"
+   },
+   "pt-BR": {
+    "t": "1. lavar o rosto 2 vezes por dia nem sempre é necessário e pode irritar a pele"
+   },
+   "ro": {
+    "t": "1. să te speli pe față de 2 ori pe zi nu e mereu necesar și poate irita pielea"
+   }
+  },
+  {
+   "image": "images/source/7706168590105382177/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      310,
+      700,
+      410,
+      430
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      160,
+      535,
+      760,
+      139
+     ],
+     "ecrire": [
+      126,
+      551,
+      828,
+      367
+     ],
+     "taille": 46.5,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "2. el ácido azelaico es uno de los activos más completos"
+   },
+   "en": {
+    "t": "2. azelaic acid is one of the most complete actives"
+   },
+   "hu": {
+    "t": "2. az azelainsav az egyik legsokoldalúbb hatóanyag"
+   },
+   "sr": {
+    "t": "2. azelainska kiselina je jedan od najkompletnijih aktivnih sastojaka"
+   },
+   "it": {
+    "t": "2. l'acido azelaico è uno degli attivi più completi"
+   },
+   "pt-BR": {
+    "t": "2. o ácido azelaico é um dos ativos mais completos"
+   },
+   "ro": {
+    "t": "2. acidul azelaic e unul dintre cele mai complete active"
+   }
+  },
+  {
+   "image": "images/source/7706168590105382177/5.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      188,
+      928,
+      704,
+      60
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      440,
+      850,
+      210,
+      240
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      240,
+      1250,
+      320,
+      210
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      870,
+      1490,
+      120,
+      330
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      380,
+      1460,
+      200,
+      110
+     ]
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      660,
+      1420,
+      110,
+      220
+     ]
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      10,
+      1470,
+      170,
+      100
+     ]
+    },
+    {
+     "id": "f7",
+     "type": "flou",
+     "box": [
+      420,
+      1530,
+      190,
+      110
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      100,
+      411,
+      878,
+      141
+     ],
+     "ecrire": [
+      66,
+      427,
+      946,
+      369
+     ],
+     "taille": 47.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      188,
+      928,
+      704,
+      60
+     ],
+     "ecrire": [
+      154,
+      944,
+      772,
+      288
+     ],
+     "taille": 29.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "3. cambiar de productos constantemente puede alterar tu piel",
+    "s": "espera al menos 3–6 semanas antes de cambiar"
+   },
+   "en": {
+    "t": "3. constantly switching products can throw off your skin",
+    "s": "wait at least 3–6 weeks before switching"
+   },
+   "hu": {
+    "t": "3. a termékek folyamatos cserélgetése felboríthatja a bőrödet",
+    "s": "várj legalább 3–6 hetet, mielőtt váltasz"
+   },
+   "sr": {
+    "t": "3. stalno menjanje proizvoda može da poremeti kožu",
+    "s": "sačekaj bar 3–6 nedelja pre nego što promeniš"
+   },
+   "it": {
+    "t": "3. cambiare prodotti di continuo può alterare la pelle",
+    "s": "aspetta almeno 3–6 settimane prima di cambiare"
+   },
+   "pt-BR": {
+    "t": "3. trocar de produto toda hora pode desregular sua pele",
+    "s": "espere pelo menos 3–6 semanas antes de trocar"
+   },
+   "ro": {
+    "t": "3. schimbarea constantă a produselor îți poate da peste cap pielea",
+    "s": "așteaptă cel puțin 3–6 săptămâni înainte să schimbi"
+   }
+  },
+  {
+   "image": "images/source/7706168590105382177/7.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "efface",
+     "efface": "teinte",
+     "box": [
+      260,
+      740,
+      500,
+      800
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      90,
+      190,
+      130,
+      220
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      340,
+      519,
+      640,
+      142
+     ],
+     "ecrire": [
+      306,
+      535,
+      708,
+      370
+     ],
+     "taille": 47.8,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "4. el protector solar es imprescindible en tu rutina"
+   },
+   "en": {
+    "t": "4. sunscreen is a must in your routine"
+   },
+   "hu": {
+    "t": "4. a fényvédő kihagyhatatlan a rutinodból"
+   },
+   "sr": {
+    "t": "4. krema za sunčanje je obavezna u tvojoj rutini"
+   },
+   "it": {
+    "t": "4. la crema solare è indispensabile nella tua routine"
+   },
+   "pt-BR": {
+    "t": "4. protetor solar é indispensável na sua rotina"
+   },
+   "ro": {
+    "t": "4. protecția solară e obligatorie în rutina ta"
+   }
+  },
+  {
+   "image": "images/banque/salade-grecque.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

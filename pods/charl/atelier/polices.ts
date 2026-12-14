@@ -23,3 +23,16 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Light.ttf"), POLICE.leger
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Regular.ttf"), POLICE.titre);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-SemiBold.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Bold.ttf"), POLICE.fort);
+
+// Le grec (09/12, langue ouverte pour le label) : Montserrat n'a pas de glyphes
+// grecs. Inter (SIL OFL, polices/OFL-Inter.txt) prend le relais pour toute la
+// slide en grec, aux mêmes graisses ; `policesPour(langue)` choisit la famille.
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Light.ttf"), "CF Texte Grec");
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Regular.ttf"), "CF Titre Grec");
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-SemiBold.ttf"), "CF Gras Grec");
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Bold.ttf"), "CF Fort Grec");
+const LATIN = { ...POLICE };
+const GREC = { leger: "CF Texte Grec", titre: "CF Titre Grec", gras: "CF Gras Grec", fort: "CF Fort Grec" } as const;
+export function policesPour(langue: string): void {
+  Object.assign(POLICE, langue === "el" ? GREC : LATIN);
+}

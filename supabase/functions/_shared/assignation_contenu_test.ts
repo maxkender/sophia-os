@@ -3759,6 +3759,24 @@ Deno.test("imageSlidePost : slide concurrente → image d'une autre slide du con
   assertEquals(imageSlidePost({ ...pub, media_id: "m4" }, structure, resolus, ok).media_id, "m4");
 });
 
+Deno.test("imageSlidePost : slide de fin d'une application (1078) → l'image de la banque et son exemple de placement", () => {
+  const structure = [1, 2, 3].map((p) => ({ position: p, media_id: `m${p}`, reference_url: `https://exemple.test/ref${p}.jpg` }));
+  const resolus = new Map(structure.map((s) => [s.position, s.media_id] as [number, string | null]));
+  const fin = {
+    position: 4, texte_overlay: "une appli comme Calyra", position_sophia: true, fin_app: true,
+    media_id: "banque-fin-fr", reference_url: "https://exemple.test/fin-exemple.png",
+  };
+  assertEquals(
+    imageSlidePost(fin, structure, resolus, new Set(["m1", "m2", "m3", "banque-fin-fr"])),
+    { media_id: "banque-fin-fr", reference_url: "https://exemple.test/fin-exemple.png" },
+  );
+  // Les autres slides gardent la photo d'origine comme exemple, comme avant.
+  assertEquals(
+    imageSlidePost({ position: 2, texte_overlay: "x", position_sophia: false }, structure, resolus, new Set(["m2"])),
+    { media_id: "m2", reference_url: "https://exemple.test/ref2.jpg" },
+  );
+});
+
 Deno.test("imageSlidePost : slide Sophia imposée (sans marque) → son image, comme avant", () => {
   const structure = [1, 2, 3].map((p) => ({
     position: p,

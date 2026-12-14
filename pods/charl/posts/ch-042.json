@@ -21,7 +21,8 @@
     "cs": "jak posílit svůj mozek (za 10 minut denně)",
     "sr": "kako da ojačaš svoj mozak (za 10 minuta dnevno)",
     "tr": "beynini güçlendir (günde 10 dakikayla)",
-    "es-419": "cómo fortalecer tu cerebro (en 10 minutos al día)"
+    "es-419": "cómo fortalecer tu cerebro (en 10 minutos al día)",
+    "el": "πώς να δυναμώσεις τον εγκεφαλο (σε 10 λεπτά τη μέρα)"
   },
   "legendes": {
     "es": "#cerebro #neurociencia #aprender #habitos #concentracion",
@@ -36,7 +37,8 @@
     "cs": "#mozek #neurovedy #uceni #navyky #soustredeni",
     "sr": "#mozak #neuronauka #ucenje #navike #koncentracija",
     "tr": "#beyin #norobilim #ogrenme #aliskanliklar #odaklanma",
-    "es-419": "#cerebro #neurociencia #aprender #habitos #concentracion"
+    "es-419": "#cerebro #neurociencia #aprender #habitos #concentracion",
+    "el": "#εγκέφαλος #νευροεπιστήμη #μάθηση #συνήθειες #συγκέντρωση"
   },
   "musique": {
     "titre": "sonido original",
@@ -130,6 +132,11 @@
         "haut": "cómo fortalecer tu",
         "mot": "CEREBRO",
         "note": "(en 10 minutos al día)"
+      },
+      "el": {
+        "haut": "πώς να δυναμώσεις τον",
+        "mot": "ΕΓΚΕΦΑΛΟ",
+        "note": "(σε 10 λεπτά τη μέρα)"
       }
     },
     {
@@ -246,6 +253,14 @@
           "en un estudio de 2014 en texas, unos adultos mayores **aprendieron fotografía digital o costura** durante tres meses. otros hacían solo **actividades sociales o fáciles**.",
           "los que aprendieron algo difícil **mejoraron su memoria**. los demás, **no**."
         ]
+      },
+      "el": {
+        "titre": "μάθε κάτι δύσκολο",
+        "paragraphes": [
+          "για να **ενεργοποιηθεί πραγματικά** ο εγκέφαλός σου, πρέπει να σου κοστίσει λίγο.",
+          "σε μια μελέτη του 2014 στο τέξας, ηλικιωμένοι **έμαθαν ψηφιακή φωτογραφία ή ραπτική** για τρεις μήνες. άλλοι έκαναν μόνο **κοινωνικές ή εύκολες δραστηριότητες**.",
+          "όσοι έμαθαν κάτι δύσκολο **βελτίωσαν τη μνήμη τους**. οι υπόλοιποι, **όχι**."
+        ]
       }
     },
     {
@@ -361,6 +376,14 @@
           "tras **quince meses**, los que tocaban tenían **cambios en el cerebro**, en zonas del oído y del movimiento de las manos.",
           "no hace falta ser un genio: **practicar cada día** ya cambia cosas."
         ]
+      },
+      "el": {
+        "titre": "παίξε ένα όργανο",
+        "paragraphes": [
+          "στη βοστώνη, παιδιά έξι ετών ξεκίνησαν **μαθήματα μουσικής**. άλλα όχι.",
+          "μετά από **δεκαπέντε μήνες**, όσα έπαιζαν είχαν **αλλαγές στον εγκέφαλο**, σε περιοχές της ακοής και της κίνησης των χεριών.",
+          "δεν χρειάζεται να είσαι ιδιοφυΐα: **η καθημερινή εξάσκηση** αλλάζει ήδη πράγματα."
+        ]
       }
     },
     {
@@ -472,6 +495,14 @@
           "tu cerebro se despierta con **lo que no conoce**.",
           "por la noche, en vez de abrir tiktok, elijo un tema que no sé en **la app Sophia**: historia, filosofía, geopolítica. **un curso corto cada vez**.",
           "**10 minutos y un quiz**: así entreno la curiosidad."
+        ]
+      },
+      "el": {
+        "titre": "ένα νέο θέμα κάθε μέρα",
+        "paragraphes": [
+          "ο εγκέφαλός σου ξυπνά με **ό,τι δεν γνωρίζει**.",
+          "το βράδυ, αντί να ανοίξω το tiktok, διαλέγω ένα θέμα που δεν ξέρω στην **εφαρμογή Sophia**: ιστορία, φιλοσοφία, γεωπολιτική. **ένα σύντομο μάθημα τη φορά**.",
+          "**10 λεπτά και ένα κουίζ**: έτσι εκπαιδεύω την περιέργεια."
         ]
       }
     },
@@ -588,6 +619,14 @@
           "en un estudio de 2011, unos estudiantes que creían que **la inteligencia se puede desarrollar** prestaron **más atención a sus errores**.",
           "y después de equivocarse, **acertaban más**.",
           "un error es **cuando más aprendes**: no huyas de él."
+        ]
+      },
+      "el": {
+        "titre": "κάνε λάθος.",
+        "paragraphes": [
+          "σε μια μελέτη του 2011, φοιτητές που πίστευαν ότι **η νοημοσύνη μπορεί να αναπτυχθεί** πρόσεχαν **περισσότερο τα λάθη τους**.",
+          "και μετά το λάθος, **απαντούσαν σωστά πιο συχνά**.",
+          "ένα λάθος είναι **όταν μαθαίνεις περισσότερο**: μην το αποφεύγεις."
         ]
       }
     },
@@ -713,6 +752,15 @@
           "aprende algo difícil, **practica cada día** y equivócate sin miedo.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **aprende algo difícil hoy**."
+        ]
+      },
+      "el": {
+        "titre": "ο εγκέφαλος εκπαιδεύεται.",
+        "paragraphes": [
+          "δεν είναι σταθερός: **αλλάζει με ό,τι κάνεις**.",
+          "μάθε κάτι δύσκολο, **εξασκήσου κάθε μέρα** και κάνε λάθη χωρίς φόβο.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **μάθε κάτι δύσκολο σήμερα**."
         ]
       }
     }

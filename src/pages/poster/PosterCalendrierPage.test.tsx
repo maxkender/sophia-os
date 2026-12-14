@@ -94,7 +94,7 @@ describe("calendrier poster : warm-up jusqu'au lundi", () => {
     afficher();
 
     expect(await screen.findByText(/Warm-up in progress: your first posts arrive on/)).toBeInTheDocument();
-    expect(screen.getAllByText(/Never post/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText(/Don't post anything before Monday/).length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText(/FIRST POSTS/)).toHaveLength(1);
     // Mardi 20 → dimanche 25 : 6 jours couverts.
     expect(screen.getAllByText("🔥", { exact: false }).length).toBeGreaterThanOrEqual(6);

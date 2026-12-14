@@ -1,0 +1,640 @@
+{
+  "id": "rt-064",
+  "format": "neuro",
+  "fond": "#FE0000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704964824538680606",
+    "vues": 270000,
+    "publie_le": "2026-12-03",
+    "accroche": "good vid (How to become addicted to Studying)"
+  },
+  "titre": {
+    "en": "how to become addicted to studying",
+    "pt-BR": "Como se viciar em estudar",
+    "ro": "Cum să devii dependent de studiu",
+    "sv": "Hur du blir beroende av att plugga",
+    "it": "come diventare dipendenti dallo studio",
+    "cs": "Jak se stát závislým na učení",
+    "tr": "Çalışmaya Nasıl Bağımlı Olunur",
+    "de": "Wie du süchtig nach Lernen wirst",
+    "el": "Πώς να γίνεις εθισμένος στη μελέτη",
+    "fr": "Comment devenir accro à l'étude",
+    "sr": "kako postati zavisan od učenja",
+    "hu": "hogyan szokj rá a tanulásra",
+    "pl": "Jak się uzależnić od nauki",
+    "sk": "Ako sa stať závislým od štúdia"
+  },
+  "legendes": {
+    "en": "studying gets easier when the brain starts to expect the reward. here's how the loop works.\n\nsave this and try one of these this week.\n\n#studying #neuroscience #dopamine #studytok #learning",
+    "pt-BR": "estudar fica mais fácil quando o cérebro passa a esperar a recompensa. veja como esse ciclo funciona.\n\nsalve este post e teste uma dessas ideias esta semana.\n\n#estudos #neurociência #dopamina #studytok #aprendizado",
+    "ro": "Studiatul devine mai ușor când creierul începe să se aștepte la recompensă. Iată cum funcționează bucla.\n\nSalvează postarea și încearcă una dintre metode săptămâna asta.\n\n#studiu #neuroscience #dopamina #studytok #invatare",
+    "sv": "Det blir lättare att plugga när hjärnan börjar vänta sig belöningen. Så fungerar loopen.\n\nSpara det här och testa ett av tipsen den här veckan.\n\n#plugga #neurovetenskap #dopamin #studietips #lärande",
+    "it": "studiare diventa più facile quando il cervello inizia ad aspettarsi la ricompensa. ecco come funziona il circolo.\n\nsalvalo e prova una di queste idee questa settimana.\n\n#studio #neuroscienze #dopamina #studytok #apprendimento",
+    "cs": "učení je snazší, když mozek začne očekávat odměnu. tady je, jak ta smyčka funguje.\n\nulož si to a tento týden zkus aspoň jednu z těchto věcí.\n\n#učení #neurovědy #dopamin #studytok #motivace",
+    "tr": "Öğrenmek, beyin ödülü beklemeye başladığında kolaylaşır. Döngü şöyle işliyor.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#çalışma #nörobilim #dopamin #studytok #öğrenme",
+    "de": "Lernen wird leichter, sobald das Gehirn die Belohnung erwartet. So funktioniert die Schleife.\n\nSpeicher dir das und probier diese Woche eine dieser Methoden aus.\n\n#lernen #neurowissenschaft #dopamin #studytok #gewohnheiten",
+    "el": "Η μελέτη γίνεται πιο εύκολη όταν ο εγκέφαλος αρχίζει να περιμένει την ανταμοιβή. Έτσι λειτουργεί ο κύκλος.\n\nΚάνε save και δοκίμασε ένα από αυτά μέσα στην εβδομάδα.\n\n#μελέτη #νευροεπιστήμη #ντοπαμίνη #studytok #μάθηση",
+    "fr": "Étudier devient plus facile quand le cerveau commence à anticiper la récompense. Voici comment fonctionne la boucle.\n\nEnregistre ce post et essaie l'un de ces conseils cette semaine.\n\n#étudier #neurosciences #dopamine #studytok #apprentissage",
+    "sr": "učenje postaje lakše kada mozak počne da očekuje nagradu. evo kako ta petlja radi.\n\nsačuvaj ovo i ove nedelje probaj jedno od ovoga.\n\n#učenje #neuronauka #dopamin #studytok #produktivnost",
+    "hu": "a tanulás könnyebb lesz, ha az agy már várja a jutalmat. így működik ez a kör.\n\nmentsd el, és próbálj ki egyet ezek közül a héten.\n\n#tanulás #idegtudomány #dopamin #studytok #produktivitás",
+    "pl": "Nauka staje się łatwiejsza, gdy mózg zaczyna oczekiwać nagrody. Oto jak działa ta pętla.\n\nZapisz ten post i wypróbuj jedną z tych rzeczy w tym tygodniu.\n\n#nauka #neuronauka #dopamina #studytok #uczenie",
+    "sk": "Štúdium sa uľahčuje, keď mozog začne očakávať odmenu. Takto funguje táto slučka.\n\nUlož si to a tento týždeň vyskúšaj niektorú z týchto vecí.\n\n#studium #neurovedy #dopamin #studytok #ucenie"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du 2e post prouvé de @bdnf.milly (270 k vues, 03/12, « How to become addicted to Studying ») : même accroche, mêmes trois pages dans le même ordre (Dopaminergic Habit Loops, Cognitive Flow States, Neural Plasticity Reinforcement), réécrites sans reprise de ses phrases ; deux pages ajoutées (Spaced Retrieval, Sleep and Memory) et la slide Sophia (4, cta B, LOGO, jamais une capture) pour atteindre les 7 slides du minimum de l'OS. Format neuro (atelier/neuro.ts) ; ses figures reprises de ses slides.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/stud-cover.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to become",
+          "addicted",
+          "to",
+          "Studying"
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "Como ficar",
+          "viciado",
+          "em",
+          "Estudar"
+        ]
+      },
+      "ro": {
+        "lignes": [
+          "Cum să devii",
+          "dependent",
+          "de",
+          "Studiu"
+        ]
+      },
+      "sv": {
+        "lignes": [
+          "Hur du blir",
+          "beroende",
+          "av",
+          "Plugg"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Come diventare",
+          "dipendenti",
+          "dallo",
+          "Studio"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Jak se stát",
+          "závislým",
+          "na",
+          "Učení"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Çalışmaya",
+          "nasıl",
+          "bağımlı",
+          "Olunur"
+        ]
+      },
+      "de": {
+        "lignes": [
+          "Wie du",
+          "süchtig",
+          "nach",
+          "Lernen"
+        ]
+      },
+      "el": {
+        "lignes": [
+          "Πώς να γίνεις",
+          "εθισμένος",
+          "στη",
+          "Μελέτη"
+        ]
+      },
+      "fr": {
+        "lignes": [
+          "Comment devenir",
+          "accro",
+          "à",
+          "l'étude"
+        ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako postati",
+          "zavisan",
+          "od",
+          "Učenja"
+        ]
+      },
+      "hu": {
+        "lignes": [
+          "Hogyan szokj rá",
+          "igazán",
+          "a",
+          "tanulásra"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Jak się",
+          "uzależnić",
+          "od",
+          "Nauki"
+        ]
+      },
+      "sk": {
+        "lignes": [
+          "Ako sa stať",
+          "závislým",
+          "od",
+          "štúdia"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-profil.jpg"
+        },
+        {
+          "image": "images/source/irm-frontal.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Dopamine Habit Loops",
+        "intro": "Studying turns into a habit when the brain links effort to reward. Each time u finish a small block of work, the reward system releases dopamine, and the brain learns to expect that feeling the next time u sit down.",
+        "suite": "So cut ur sessions into small milestones that give quick feedback: one chapter, ten flashcards, a single problem. Ending each block with a visible win trains the loop, and the urge to start the next block grows by itself."
+      },
+      "pt-BR": {
+        "titre": "Ciclos de Hábito e Dopamina",
+        "intro": "Estudar vira hábito quando o cérebro associa esforço a recompensa. Cada vez que você termina um pequeno bloco de trabalho, o sistema de recompensa libera dopamina, e o cérebro aprende a esperar essa sensação na próxima vez que você sentar para estudar.",
+        "suite": "Então divida suas sessões em pequenas metas que deem retorno rápido: um capítulo, dez flashcards, um único problema. Terminar cada bloco com uma vitória visível treina o ciclo, e a vontade de começar o próximo bloco cresce sozinha."
+      },
+      "ro": {
+        "titre": "Bucle de obișnuință și dopamină",
+        "intro": "Studiul devine obicei când creierul leagă efortul de recompensă. De fiecare dată când termini un mic bloc de lucru, sistemul de recompensă eliberează dopamină, iar creierul învață să aștepte senzația aceea la următoarea ședință.",
+        "suite": "Împarte-ți sesiunile în etape mici, cu feedback rapid: un capitol, zece fișe, o singură problemă. Dacă închei fiecare bloc cu o reușită vizibilă, antrenezi bucla, iar dorința de a începe următorul bloc crește de la sine."
+      },
+      "sv": {
+        "titre": "Dopaminets Vanloopar",
+        "intro": "Pluggandet blir en vana när hjärnan kopplar ihop ansträngning med belöning. Varje gång du klarar av ett litet arbetspass frigör belöningssystemet dopamin, och hjärnan lär sig att vänta sig den känslan nästa gång du sätter dig.",
+        "suite": "Dela därför upp passen i små delmål som ger snabb återkoppling: ett kapitel, tio kort, ett enda problem. Avsluta varje pass med en synlig framgång så tränar du loopen, och lusten att börja nästa pass växer av sig själv."
+      },
+      "it": {
+        "titre": "Circuiti dell'Abitudine",
+        "intro": "Studiare diventa un'abitudine quando il cervello collega lo sforzo alla ricompensa. Ogni volta che finisci un piccolo blocco di lavoro, il sistema della ricompensa rilascia dopamina, e il cervello impara ad aspettarsi quella sensazione la volta dopo, quando ti siedi.",
+        "suite": "Quindi dividi le sessioni in piccoli traguardi che danno un riscontro rapido: un capitolo, dieci flashcard, un solo problema. Chiudere ogni blocco con un risultato visibile allena il circuito, e la voglia di iniziare il successivo cresce da sola."
+      },
+      "cs": {
+        "titre": "Dopaminové smyčky návyků",
+        "intro": "Učení se mění v návyk, když mozek spojí námahu s odměnou. Pokaždé, když dokončíš malý blok práce, odměnový systém uvolní dopamin a mozek se naučí tento pocit čekat i příště, až si sedneš k učení.",
+        "suite": "Rozděl si proto učení na malé milníky s rychlou zpětnou vazbou: jedna kapitola, deset kartiček, jeden příklad. Když každý blok skončí viditelným úspěchem, smyčka se upevňuje a chuť začít další blok roste sama."
+      },
+      "tr": {
+        "titre": "Dopamin Alışkanlık Döngüleri",
+        "intro": "Beyin emeği ödülle ilişkilendirdiğinde çalışmak alışkanlığa dönüşür. Küçük bir çalışma bloğunu her bitirişinde ödül sistemi dopamin salgılar ve beyin, bir sonraki oturuşunda o hissi beklemeyi öğrenir.",
+        "suite": "O yüzden oturumlarını hızlı geri bildirim veren küçük hedeflere böl: bir bölüm, on bilgi kartı, tek bir problem. Her bloğu gözle görülür bir kazanımla bitirmek döngüyü eğitir ve sonraki bloğa başlama isteği kendiliğinden büyür."
+      },
+      "de": {
+        "titre": "Dopamin-Gewohnheitsschleifen",
+        "intro": "Lernen wird zur Gewohnheit, wenn das Gehirn Anstrengung mit Belohnung verknüpft. Jedes Mal, wenn du einen kleinen Arbeitsblock abschließt, schüttet das Belohnungssystem Dopamin aus, und das Gehirn lernt, dieses Gefühl beim nächsten Hinsetzen zu erwarten.",
+        "suite": "Teile deine Sitzungen deshalb in kleine Etappen mit schneller Rückmeldung: ein Kapitel, zehn Karteikarten, eine einzelne Aufgabe. Wenn jeder Block mit einem sichtbaren Erfolg endet, wird die Schleife trainiert, und die Lust auf den nächsten Block wächst von selbst."
+      },
+      "el": {
+        "titre": "Κύκλοι Συνήθειας με Ντοπαμίνη",
+        "intro": "Η μελέτη γίνεται συνήθεια όταν ο εγκέφαλος συνδέει την προσπάθεια με την ανταμοιβή. Κάθε φορά που ολοκληρώνεις ένα μικρό κομμάτι δουλειάς, το σύστημα ανταμοιβής απελευθερώνει ντοπαμίνη και ο εγκέφαλος μαθαίνει να περιμένει αυτό το συναίσθημα την επόμενη φορά που θα καθίσεις.",
+        "suite": "Χώρισε λοιπόν τις συνεδρίες σου σε μικρούς στόχους με γρήγορο αποτέλεσμα: ένα κεφάλαιο, δέκα κάρτες, ένα πρόβλημα. Αν κάθε μπλοκ τελειώνει με μια ορατή επιτυχία, ο κύκλος εκπαιδεύεται και η επιθυμία να ξεκινήσεις το επόμενο μεγαλώνει από μόνη της."
+      },
+      "fr": {
+        "titre": "Boucles d'habitude et dopamine",
+        "intro": "Étudier devient une habitude quand le cerveau relie l'effort à la récompense. À chaque petit bloc terminé, le système de récompense libère de la dopamine, et le cerveau apprend à anticiper cette sensation à ta prochaine séance.",
+        "suite": "Découpe donc tes séances en petites étapes qui donnent un retour rapide : un chapitre, dix fiches, un seul problème. Finir chaque bloc par une réussite visible entraîne la boucle, et l'envie d'enchaîner grandit d'elle-même."
+      },
+      "sr": {
+        "titre": "Dopaminske Petlje Navika",
+        "intro": "Učenje postaje navika kada mozak poveže trud sa nagradom. Svaki put kada završiš mali blok posla, sistem nagrade oslobađa dopamin, a mozak nauči da očekuje taj osećaj kada sledeći put sedneš za sto.",
+        "suite": "Zato podeli sesije na male etape koje brzo daju povratnu informaciju: jedno poglavlje, deset kartica, jedan zadatak. Kada svaki blok završiš vidljivom pobedom, petlja se uvežbava, a volja da počneš sledeći raste sama."
+      },
+      "hu": {
+        "titre": "Dopaminos Szokáskörök",
+        "intro": "A tanulás akkor válik szokássá, ha az agy összekapcsolja az erőfeszítést a jutalommal. Minden kis munkaszakasz befejezésekor a jutalmazó rendszer dopamint szabadít fel, és az agy megtanulja várni ezt az érzést, amikor legközelebb tanulni ülsz le.",
+        "suite": "Ezért bontsd a tanulást kis mérföldkövekre, amelyek gyors visszajelzést adnak: egy fejezet, tíz szókártya, egyetlen feladat. Ha minden szakaszt látható sikerrel zársz, edzed a kört, és a következő szakasz kezdése iránti vágy magától erősödik."
+      },
+      "pl": {
+        "titre": "Dopaminowe pętle nawyku",
+        "intro": "Nauka staje się nawykiem, gdy mózg wiąże wysiłek z nagrodą. Za każdym razem, gdy kończysz mały blok pracy, układ nagrody uwalnia dopaminę, a mózg uczy się oczekiwać tego uczucia przy następnym podejściu do nauki.",
+        "suite": "Tnij więc sesje na małe etapy, które dają szybką informację zwrotną: jeden rozdział, dziesięć fiszek, jedno zadanie. Kończenie każdego bloku widocznym sukcesem trenuje tę pętlę, a chęć na kolejny blok rośnie wtedy sama."
+      },
+      "sk": {
+        "titre": "Návykové dopamínové slučky",
+        "intro": "Štúdium sa mení na zvyk, keď mozog prepojí námahu s odmenou. Zakaždým, keď dokončíš malý blok práce, systém odmeny uvoľní dopamín a mozog sa naučí očakávať ten pocit pri ďalšom sadnutí si k učeniu.",
+        "suite": "Rozdeľ si preto sedenia na malé míľniky s rýchlou spätnou väzbou: jedna kapitola, desať kartičiek, jedna úloha. Keď každý blok skončí viditeľným úspechom, slučka sa posilňuje a chuť začať ďalší blok rastie sama."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-irm-a.jpg"
+        },
+        {
+          "image": "images/source/stud-irm-b.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Cognitive Flow States",
+        "intro": "Flow appears when the difficulty of a task matches ur current skill. At that point attention narrows, self-monitoring quiets down and the material is processed faster, which is why hours can feel like minutes.",
+        "suite": "Choose material just beyond what u can already do but still within reach. If it is too easy u get bored, and if it is too hard u get stuck. The narrow middle keeps u engaged and the work itself becomes rewarding."
+      },
+      "pt-BR": {
+        "titre": "Estados de Fluxo Cognitivo",
+        "intro": "O fluxo aparece quando a dificuldade da tarefa combina com a sua habilidade atual. Nesse ponto a atenção se estreita, a autocrítica se acalma e o conteúdo é processado mais rápido, e por isso horas podem parecer minutos.",
+        "suite": "Escolha um conteúdo um pouco além do que você já sabe fazer, mas ainda ao seu alcance. Se for fácil demais, você se entedia; se for difícil demais, trava. Esse meio-termo estreito mantém você envolvido e o próprio trabalho passa a ser recompensador."
+      },
+      "ro": {
+        "titre": "Stări de flux cognitiv",
+        "intro": "Fluxul apare când dificultatea unei sarcini se potrivește cu nivelul tău actual. Atunci atenția se îngustează, autocontrolul se liniștește, iar materia e procesată mai repede, de aceea orele pot părea minute.",
+        "suite": "Alege material puțin peste ce poți deja face, dar la îndemână. Dacă e prea ușor, te plictisești; dacă e prea greu, te blochezi. Zona îngustă din mijloc te ține implicat, iar munca devine ea însăși o recompensă."
+      },
+      "sv": {
+        "titre": "Flödestillstånd",
+        "intro": "Flow uppstår när uppgiftens svårighet matchar din nuvarande förmåga. Då smalnar uppmärksamheten av, självgranskningen tystnar och stoffet bearbetas snabbare, vilket är därför timmar kan kännas som minuter.",
+        "suite": "Välj material strax över det du redan klarar men ändå inom räckhåll. Är det för lätt blir du uttråkad, och är det för svårt kör du fast. Den smala mitten håller dig engagerad och arbetet blir belönande i sig."
+      },
+      "it": {
+        "titre": "Stati di Flusso",
+        "intro": "Il flusso compare quando la difficoltà di un compito è in linea con la tua abilità attuale. A quel punto l'attenzione si restringe, l'autocontrollo si placa e il materiale viene elaborato più in fretta, ed è per questo che le ore volano.",
+        "suite": "Scegli materiale appena oltre ciò che sai già fare, ma ancora alla tua portata. Se è troppo facile ti annoi, se è troppo difficile ti blocchi. La via di mezzo, stretta, ti mantiene concentrato e il lavoro stesso diventa gratificante."
+      },
+      "cs": {
+        "titre": "Stavy plynutí",
+        "intro": "Plynutí (flow) vzniká, když obtížnost úkolu odpovídá tvým současným schopnostem. Pozornost se zúží, sebekontrola utichne a látka se zpracovává rychleji, a proto hodiny někdy připadají jako minuty.",
+        "suite": "Vybírej látku kousek nad tím, co už umíš, ale stále v dosahu. Když je příliš snadná, nudíš se, a když je příliš těžká, zasekneš se. Úzké střední pásmo tě udrží v práci a odměnou se stane i ona sama."
+      },
+      "tr": {
+        "titre": "Bilişsel Akış Halleri",
+        "intro": "Akış, bir işin zorluğu şu andaki becerinle eşleştiğinde ortaya çıkar. O noktada dikkat daralır, öz denetim sessizleşir ve içerik daha hızlı işlenir; saatlerin dakika gibi geçmesinin sebebi budur.",
+        "suite": "Yapabildiğinin biraz ötesinde ama hâlâ ulaşılabilir bir içerik seç. Çok kolaysa sıkılırsın, çok zorsa takılırsın. Bu dar orta nokta seni işin içinde tutar ve çalışmanın kendisi ödüllendirici olur."
+      },
+      "de": {
+        "titre": "Kognitive Flow-Zustände",
+        "intro": "Flow entsteht, wenn der Schwierigkeitsgrad einer Aufgabe zu deinem aktuellen Können passt. Dann verengt sich die Aufmerksamkeit, die Selbstbeobachtung wird leiser und der Stoff wird schneller verarbeitet, weshalb Stunden sich wie Minuten anfühlen können.",
+        "suite": "Wähle Material, das knapp über deinem Können liegt, aber noch erreichbar ist. Ist es zu leicht, langweilst du dich, ist es zu schwer, kommst du nicht weiter. Die schmale Mitte hält dich bei der Sache, und die Arbeit selbst wird belohnend."
+      },
+      "el": {
+        "titre": "Καταστάσεις Ροής",
+        "intro": "Η ροή εμφανίζεται όταν η δυσκολία μιας εργασίας ταιριάζει με το τωρινό σου επίπεδο. Τότε η προσοχή στενεύει, η αυτοπαρακολούθηση ησυχάζει και το υλικό επεξεργάζεται πιο γρήγορα, γι' αυτό οι ώρες μπορεί να μοιάζουν με λεπτά.",
+        "suite": "Διάλεξε υλικό λίγο πιο πάνω από όσα ήδη μπορείς, αλλά ακόμη προσιτό. Αν είναι πολύ εύκολο βαριέσαι, αν είναι πολύ δύσκολο κολλάς. Η στενή μέση οδός σε κρατά συγκεντρωμένο και η ίδια η δουλειά γίνεται ανταμοιβή."
+      },
+      "fr": {
+        "titre": "Les états de flow",
+        "intro": "Le flow apparaît quand la difficulté d'une tâche correspond à ton niveau actuel. L'attention se resserre, l'auto-surveillance se calme et la matière est traitée plus vite : voilà pourquoi des heures passent comme des minutes.",
+        "suite": "Choisis une matière juste au-delà de ce que tu sais déjà faire, mais à ta portée. Trop facile, tu t'ennuies ; trop dur, tu bloques. Ce juste milieu étroit te garde engagé, et le travail devient lui-même gratifiant."
+      },
+      "sr": {
+        "titre": "Kognitivna Stanja Protoka",
+        "intro": "Protok se javlja kada se težina zadatka poklopi sa tvojom trenutnom veštinom. Tada se pažnja sužava, samonadgledanje utihne, a gradivo se obrađuje brže, zbog čega ti sati mogu delovati kao minuti.",
+        "suite": "Biraj gradivo tek iznad onoga što već umeš, ali još uvek na dohvat ruke. Ako je prelako, dosadiš se, a ako je pretežko, zaglaviš. Uska sredina te drži angažovanim i sam posao postaje nagrada."
+      },
+      "hu": {
+        "titre": "Kognitív Flow-állapotok",
+        "intro": "A flow akkor jelenik meg, amikor a feladat nehézsége megfelel a jelenlegi tudásodnak. Ilyenkor a figyelem beszűkül, az önellenőrzés elcsendesedik, és az anyag gyorsabban feldolgozódik, ezért tűnhet órának percnek.",
+        "suite": "Olyan anyagot válassz, amely kicsit meghaladja, amit már tudsz, de még elérhető. Ha túl könnyű, unatkozol, ha túl nehéz, elakadsz. A szűk középút leköt, és maga a munka válik jutalommá."
+      },
+      "pl": {
+        "titre": "Stany przepływu",
+        "intro": "Przepływ pojawia się, gdy trudność zadania odpowiada twoim obecnym umiejętnościom. Wtedy uwaga się zawęża, samoobserwacja cichnie, a materiał jest przetwarzany szybciej, dlatego godziny mogą wydawać się minutami.",
+        "suite": "Wybieraj materiał tuż ponad tym, co już umiesz, ale wciąż w zasięgu. Gdy jest zbyt łatwy, się nudzisz, a gdy zbyt trudny, grzęźniesz. Wąski środek utrzymuje zaangażowanie, a sama praca staje się nagrodą."
+      },
+      "sk": {
+        "titre": "Stavy kognitívneho flow",
+        "intro": "Flow vzniká, keď náročnosť úlohy zodpovedá tvojim aktuálnym schopnostiam. Vtedy sa pozornosť zúži, sebakontrola stíchne a látka sa spracúva rýchlejšie, preto sa hodiny môžu zdať ako minúty.",
+        "suite": "Vyber si látku tesne nad tým, čo už zvládaš, ale stále v dosahu. Ak je príliš ľahká, nudíš sa, ak je príliš ťažká, zasekneš sa. Úzky stred ťa drží zapojeného a samotná práca sa stáva odmenou."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "What I Read First",
+        "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "Each one is written by actual professors and ends with a little quiz. It keeps the habit alive."
+      },
+      "pt-BR": {
+        "titre": "O Que Eu Leio Primeiro",
+        "intro": "Antes de mergulhar em qualquer assunto, eu faço a lição de 10 minutos na Sophia. Uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "Cada uma é escrita por professores de verdade e termina com um quizinho. Isso mantém o hábito vivo."
+      },
+      "ro": {
+        "titre": "Ce citesc primul lucru",
+        "intro": "Înainte să mă pierd într-o gaură de iepure, fac lecția de 10 minute de pe Sophia. O lecție scurtă pe zi: istorie, filosofie, știință, geopolitică, literatură, economie.",
+        "suite": "Fiecare e scrisă de profesori adevărați și se termină cu un mic test. Așa obiceiul rămâne viu."
+      },
+      "sv": {
+        "titre": "Vad Jag Läser Först",
+        "intro": "Innan jag ger mig in i något kaninhål gör jag tiominuterslektionen på Sophia. En kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "Varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. Det håller vanan vid liv."
+      },
+      "it": {
+        "titre": "Cosa Leggo Prima",
+        "intro": "Prima di infilarmi in una tana del bianconiglio, faccio la lezione da 10 minuti su Sophia. Una breve lezione al giorno: storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "Ognuna è scritta da veri professori e finisce con un piccolo quiz. Tiene viva l'abitudine."
+      },
+      "cs": {
+        "titre": "Co čtu jako první",
+        "intro": "Než se pustím do nějaké králičí nory, udělám si desetiminutovou lekci v Sophia. Jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "Každou napsali skuteční profesoři a končí malým kvízem. Díky tomu návyk vydrží."
+      },
+      "tr": {
+        "titre": "Önce Ne Okuyorum",
+        "intro": "Bir konunun derinine dalmadan önce 10 dakikalık Sophia dersini yapıyorum. Günde tek kısa ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Her biri gerçek profesörler tarafından yazılıyor ve küçük bir testle bitiyor. Alışkanlığı canlı tutuyor."
+      },
+      "de": {
+        "titre": "Was ich zuerst lese",
+        "intro": "Bevor ich in einen Wissenskaninchenbau abtauche, mache ich die 10-Minuten-Lektion auf Sophia. Eine kurze Lektion am Tag: Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "Jede wird von echten Professoren geschrieben und endet mit einem kleinen Quiz. So bleibt die Gewohnheit bei mir am Leben."
+      },
+      "el": {
+        "titre": "Τι διαβάζω πρώτα",
+        "intro": "Πριν χαθώ σε κάποια άλλη αναζήτηση, κάνω το μάθημα των 10 λεπτών στο Sophia. Ένα σύντομο μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+        "suite": "Κάθε μάθημα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. Έτσι η συνήθεια μένει ζωντανή."
+      },
+      "fr": {
+        "titre": "Ce que je lis d'abord",
+        "intro": "Avant de me lancer dans un terrier de lecture, je fais la leçon de 10 minutes sur Sophia. Une courte leçon par jour : histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "Chacune est écrite par de vrais professeurs et se termine par un petit quiz. Ça maintient l'habitude."
+      },
+      "sr": {
+        "titre": "Šta Prvo Čitam",
+        "intro": "Pre nego što zaronim u neku temu, odradim lekciju od 10 minuta na platformi Sophia. Jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "Svaku pišu pravi profesori i završava se malim kvizom. Tako navika ostaje živa."
+      },
+      "hu": {
+        "titre": "Ezt Olvasom Először",
+        "intro": "Mielőtt elmerülök egy témában, megnézem a Sophia 10 perces leckéjét. Naponta egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+        "suite": "Mindegyiket igazi professzorok írják, és egy kis kvíz zárja. Így megmarad a szokás."
+      },
+      "pl": {
+        "titre": "Co czytam najpierw",
+        "intro": "Zanim wpadnę w króliczą norę, robię 10-minutową lekcję w aplikacji Sophia. Jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "Każdą piszą prawdziwi profesorowie i kończy ją mały quiz. Dzięki temu nawyk trwa."
+      },
+      "sk": {
+        "titre": "Čo si prečítam ako prvé",
+        "intro": "Skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. Jedna krátka lekcia denne: história, filozofia, veda, geopolitika, literatúra, ekonómia.",
+        "suite": "Každú napísali skutoční profesori a končí malým kvízom. Udržiava to zvyk nažive."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-neurone.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Neural Plasticity",
+        "intro": "Connections between neurons get stronger each time they are used together. That is why the same material feels faster and easier the more u revisit it, and why knowledge becomes more reliable over time.",
+        "suite": "Expect the first days to take real energy. After that the process starts sustaining itself, and thinking hard about a subject begins to feel like a normal part of the day instead of a chore."
+      },
+      "pt-BR": {
+        "titre": "Plasticidade Neural",
+        "intro": "As conexões entre os neurônios ficam mais fortes toda vez que são usadas em conjunto. É por isso que o mesmo conteúdo parece mais rápido e fácil quanto mais você o revisita, e por isso o conhecimento se torna mais confiável com o tempo.",
+        "suite": "Espere que os primeiros dias exijam energia de verdade. Depois disso o processo passa a se sustentar, e pensar a fundo sobre um assunto começa a parecer parte normal do dia, e não uma obrigação."
+      },
+      "ro": {
+        "titre": "Plasticitate neuronală",
+        "intro": "Conexiunile dintre neuroni se întăresc de fiecare dată când sunt folosite împreună. De aceea aceeași materie pare mai rapidă și mai ușoară cu cât o reiei mai des, iar cunoștințele devin tot mai de încredere în timp.",
+        "suite": "Primele zile cer energie reală. După aceea procesul începe să se susțină singur, iar gândirea intensă despre un subiect ajunge să pară o parte normală a zilei, nu o corvoadă."
+      },
+      "sv": {
+        "titre": "Neural Plasticitet",
+        "intro": "Kopplingarna mellan nervceller blir starkare varje gång de används tillsammans. Därför känns samma material snabbare och lättare ju oftare du återvänder till det, och därför blir kunskapen mer pålitlig med tiden.",
+        "suite": "Räkna med att de första dagarna tar riktig energi. Sedan börjar processen driva sig själv, och att tänka hårt på ett ämne börjar kännas som en naturlig del av dagen i stället för ett tvång."
+      },
+      "it": {
+        "titre": "Plasticità Neurale",
+        "intro": "Le connessioni tra i neuroni si rafforzano ogni volta che vengono usate insieme. Per questo lo stesso materiale sembra più rapido e facile quanto più lo riprendi, e la conoscenza diventa più affidabile col tempo.",
+        "suite": "Aspettati che i primi giorni richiedano una vera fatica. Dopo, il processo inizia a sostenersi da solo, e pensare intensamente a un argomento comincia a sembrare una parte normale della giornata invece di un peso."
+      },
+      "cs": {
+        "titre": "Neuroplasticita",
+        "intro": "Spojení mezi neurony se posilují pokaždé, když se používají společně. Proto se stejná látka zdá rychlejší a snazší, čím častěji se k ní vracíš, a proto se vědomosti časem stávají spolehlivějšími.",
+        "suite": "Počítej s tím, že prvních pár dní bude chtít opravdovou energii. Potom se celý proces začne udržovat sám a usilovné přemýšlení o tématu začne být normální součástí dne místo trápení."
+      },
+      "tr": {
+        "titre": "Sinirsel Plastisite",
+        "intro": "Nöronlar arasındaki bağlantılar birlikte kullanıldıkça güçlenir. Aynı konuya ne kadar çok dönersen o kadar hızlı ve kolay gelmesinin, bilginin zamanla daha sağlamlaşmasının nedeni budur.",
+        "suite": "İlk günlerin gerçek bir enerji gerektirmesini bekle. Sonrasında süreç kendi kendini sürdürmeye başlar ve bir konu üzerinde yoğun düşünmek angarya olmaktan çıkıp günün normal bir parçası gibi hissettirir."
+      },
+      "de": {
+        "titre": "Neuronale Plastizität",
+        "intro": "Verbindungen zwischen Neuronen werden stärker, je öfter sie gemeinsam genutzt werden. Deshalb fühlt sich derselbe Stoff schneller und leichter an, je öfter du ihn wiederholst, und deshalb wird Wissen mit der Zeit verlässlicher.",
+        "suite": "Rechne damit, dass die ersten Tage echte Energie kosten. Danach trägt sich der Prozess zunehmend selbst, und intensives Nachdenken über ein Thema fühlt sich eher wie ein normaler Teil des Tages an als wie eine Last."
+      },
+      "el": {
+        "titre": "Νευρωνική Πλαστικότητα",
+        "intro": "Οι συνδέσεις ανάμεσα στους νευρώνες δυναμώνουν κάθε φορά που χρησιμοποιούνται μαζί. Γι' αυτό το ίδιο υλικό φαίνεται πιο γρήγορο και εύκολο όσο το ξαναδιαβάζεις, και η γνώση γίνεται πιο αξιόπιστη με τον καιρό.",
+        "suite": "Περίμενε ότι οι πρώτες μέρες θα θέλουν πραγματική ενέργεια. Μετά η διαδικασία αρχίζει να τροφοδοτεί τον εαυτό της και το να σκέφτεσαι έντονα ένα θέμα μοιάζει φυσιολογικό κομμάτι της μέρας, όχι αγγαρεία."
+      },
+      "fr": {
+        "titre": "Plasticité neuronale",
+        "intro": "Les connexions entre neurones se renforcent chaque fois qu'elles sont utilisées ensemble. C'est pourquoi une même matière paraît plus rapide et plus facile à force de la revoir, et pourquoi le savoir devient plus fiable avec le temps.",
+        "suite": "Attends-toi à ce que les premiers jours demandent de l'énergie. Ensuite, le processus s'entretient de lui-même, et réfléchir intensément à un sujet finit par faire partie normale de la journée, plutôt qu'une corvée."
+      },
+      "sr": {
+        "titre": "Neuralna Plastičnost",
+        "intro": "Veze između neurona jačaju svaki put kada se koriste zajedno. Zato isto gradivo deluje brže i lakše što mu se češće vraćaš, i zato znanje s vremenom postaje pouzdanije.",
+        "suite": "Očekuj da će prvih nekoliko dana tražiti pravu energiju. Posle toga proces počinje sam sebe da održava, a naporno razmišljanje o temi postaje običan deo dana umesto obaveze."
+      },
+      "hu": {
+        "titre": "Neurális Plaszticitás",
+        "intro": "A neuronok közti kapcsolatok minden alkalommal erősödnek, amikor együtt működnek. Ezért tűnik ugyanaz az anyag egyre gyorsabbnak és könnyebbnek, minél többször átnézed, és ezért lesz a tudás idővel megbízhatóbb.",
+        "suite": "Az első napok valódi energiát kérnek. Utána a folyamat önfenntartóvá válik, és egy téma fölötti kemény gondolkodás a nap természetes részének kezd tűnni, nem pedig tehernek."
+      },
+      "pl": {
+        "titre": "Plastyczność neuronalna",
+        "intro": "Połączenia między neuronami wzmacniają się za każdym razem, gdy są używane razem. Dlatego ten sam materiał wydaje się szybszy i łatwiejszy, im częściej do niego wracasz, a wiedza z czasem staje się pewniejsza.",
+        "suite": "Spodziewaj się, że pierwsze dni pochłoną sporo energii. Potem proces zaczyna podtrzymywać się sam, a wytężone myślenie o temacie staje się zwykłą częścią dnia, a nie przykrym obowiązkiem."
+      },
+      "sk": {
+        "titre": "Neurálna plasticita",
+        "intro": "Spojenia medzi neurónmi sa posilňujú pri každom spoločnom použití. Preto sa tá istá látka zdá rýchlejšia a ľahšia, čím častejšie sa k nej vraciaš, a preto sú vedomosti časom spoľahlivejšie.",
+        "suite": "Počítaj s tým, že prvé dni budú vyžadovať skutočnú energiu. Potom sa proces začne udržiavať sám a intenzívne premýšľanie o téme sa stane bežnou súčasťou dňa namiesto povinnosti."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-plis.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Spaced Retrieval",
+        "intro": "Testing yourself works better than rereading. Trying to recall something strengthens the memory, and doing it again after a growing delay makes it last far longer.",
+        "suite": "After a lesson, close the notes and write down what u remember. Do it again tomorrow, then in three days, then in a week. The effort of remembering is exactly what makes it stick."
+      },
+      "pt-BR": {
+        "titre": "Recuperação Espaçada",
+        "intro": "Testar a si mesmo funciona melhor do que reler. Tentar lembrar de algo fortalece a memória, e repetir isso depois de intervalos cada vez maiores faz com que ela dure muito mais.",
+        "suite": "Depois de uma aula, feche as anotações e escreva o que você lembra. Repita amanhã, depois em três dias, depois em uma semana. O esforço de lembrar é justamente o que fixa o conteúdo."
+      },
+      "ro": {
+        "titre": "Reamintire eșalonată",
+        "intro": "Să te testezi funcționează mai bine decât să recitești. Încercarea de a-ți aminti ceva întărește amintirea, iar repetarea ei după pauze tot mai lungi o face să dureze mult mai mult.",
+        "suite": "După o lecție, închide notițele și scrie ce îți amintești. Repetă mâine, apoi peste trei zile, apoi peste o săptămână. Efortul de a-ți aminti este exact ceea ce fixează informația."
+      },
+      "sv": {
+        "titre": "Återkallning med Mellanrum",
+        "intro": "Att testa sig själv fungerar bättre än att läsa om. Försöket att minnas något stärker minnet, och när du gör det igen efter allt längre uppehåll håller det mycket längre.",
+        "suite": "Efter en lektion stänger du anteckningarna och skriver ner vad du minns. Gör om det i morgon, sedan om tre dagar, sedan om en vecka. Just ansträngningen att minnas gör att det fastnar."
+      },
+      "it": {
+        "titre": "Richiamo Dilazionato",
+        "intro": "Metterti alla prova funziona meglio che rileggere. Provare a ricordare qualcosa rafforza la memoria, e ripeterlo dopo un intervallo sempre più lungo la fa durare molto di più.",
+        "suite": "Dopo una lezione, chiudi gli appunti e scrivi ciò che ricordi. Rifallo domani, poi tra tre giorni, poi tra una settimana. È proprio la fatica di ricordare che fa restare le cose."
+      },
+      "cs": {
+        "titre": "Rozložené vybavování",
+        "intro": "Zkoušet se sám funguje lépe než látku jen znovu číst. Snaha si něco vybavit paměť posiluje a opakování po stále delších odstupech z ní dělá vzpomínku, která vydrží mnohem déle.",
+        "suite": "Po lekci zavři poznámky a napiš, co si pamatuješ. Zopakuj to zítra, pak za tři dny a pak za týden. Právě to úsilí při vybavování způsobí, že si věc zapamatuješ."
+      },
+      "tr": {
+        "titre": "Aralıklı Geri Çağırma",
+        "intro": "Kendini sınamak, tekrar tekrar okumaktan daha iyi sonuç verir. Bir şeyi hatırlamaya çalışmak anıyı güçlendirir; bunu giderek uzayan aralıklarla tekrarlamak kalıcılığı çok artırır.",
+        "suite": "Bir dersten sonra notları kapat ve hatırladıklarını yaz. Yarın tekrar yap, sonra üç gün sonra, sonra bir hafta sonra. Hatırlama çabası, bilgiyi kalıcı kılan şeyin tam kendisidir."
+      },
+      "de": {
+        "titre": "Abruf in Abständen",
+        "intro": "Sich selbst abzufragen wirkt besser als erneutes Lesen. Der Versuch, etwas abzurufen, festigt die Erinnerung, und wenn du es nach immer längeren Pausen wiederholst, bleibt sie deutlich länger im Gedächtnis.",
+        "suite": "Schließ nach einer Lektion die Notizen und schreib auf, woran du dich erinnerst. Wiederhole das morgen, dann in drei Tagen, dann in einer Woche. Genau die Mühe des Erinnerns sorgt dafür, dass es hängen bleibt."
+      },
+      "el": {
+        "titre": "Διαδοχική Ανάκληση",
+        "intro": "Το να δοκιμάζεις τον εαυτό σου λειτουργεί καλύτερα από το να ξαναδιαβάζεις. Η προσπάθεια να θυμηθείς κάτι ενισχύει τη μνήμη, και αν την επαναλάβεις μετά από όλο και μεγαλύτερα διαστήματα, κρατά πολύ περισσότερο.",
+        "suite": "Μετά από ένα μάθημα, κλείσε τις σημειώσεις και γράψε όσα θυμάσαι. Επανάλαβε αύριο, μετά σε τρεις μέρες, μετά σε μία εβδομάδα. Η προσπάθεια της ανάκλησης είναι ακριβώς αυτό που τα κάνει να μείνουν."
+      },
+      "fr": {
+        "titre": "Récupération espacée",
+        "intro": "Se tester fonctionne mieux que relire. Essayer de se rappeler renforce le souvenir, et recommencer après un délai croissant le fait durer bien plus longtemps.",
+        "suite": "Après une leçon, ferme tes notes et écris ce dont tu te souviens. Refais-le demain, puis dans trois jours, puis dans une semaine. C'est l'effort de se rappeler qui fait tenir le souvenir."
+      },
+      "sr": {
+        "titre": "Prizivanje u Razmacima",
+        "intro": "Samoprovera deluje bolje od ponovnog čitanja. Pokušaj da se nečega setiš jača sećanje, a ponavljanje posle sve dužeg odlaganja čini da ono traje mnogo duže.",
+        "suite": "Posle lekcije zatvori beleške i zapiši šta pamtiš. Ponovi sutra, zatim za tri dana, pa za nedelju dana. Upravo napor prisećanja čini da gradivo ostane u glavi."
+      },
+      "hu": {
+        "titre": "Időzített Felidézés",
+        "intro": "Ha magadat teszteled, az többet ér az újraolvasásnál. A felidézési kísérlet erősíti az emléket, és ha egyre hosszabb szünet után ismétled, sokkal tovább megmarad.",
+        "suite": "Egy lecke után csukd be a jegyzetet, és írd le, amire emlékszel. Holnap ismételd meg, aztán három nap múlva, majd egy hét múlva. Az emlékezés erőfeszítése tapad meg igazán."
+      },
+      "pl": {
+        "titre": "Powtarzanie z przerwami",
+        "intro": "Sprawdzanie siebie działa lepiej niż ponowne czytanie. Próba przypomnienia wzmacnia ślad pamięciowy, a powtarzanie jej po coraz dłuższych przerwach sprawia, że trwa on znacznie dłużej.",
+        "suite": "Po lekcji zamknij notatki i zapisz, co pamiętasz. Powtórz to jutro, potem za trzy dni, potem za tydzień. Właśnie wysiłek przypominania sprawia, że wiedza zostaje w głowie."
+      },
+      "sk": {
+        "titre": "Rozložené vybavovanie",
+        "intro": "Testovať sa je účinnejšie než čítať znova. Pokus o vybavenie si niečoho posilňuje pamäťovú stopu a opakovanie po čoraz dlhšej pauze ju udrží oveľa dlhšie.",
+        "suite": "Po lekcii zavri poznámky a napíš, čo si pamätáš. Zopakuj to zajtra, potom o tri dni, potom o týždeň. Práve úsilie pri vybavovaní spôsobuje, že sa to udrží."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-flux-a.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Sleep and Memory",
+        "intro": "During sleep the brain replays what u learned and moves it into longer term storage. Cutting sleep short to study more often ends up costing u what u just practiced.",
+        "suite": "Treat sleep as part of studying. Review the hardest material in the evening, then give the brain a full night to file it. u wake up with the topic clearer than u left it."
+      },
+      "pt-BR": {
+        "titre": "Sono e Memória",
+        "intro": "Durante o sono, o cérebro repassa o que você aprendeu e o move para um armazenamento de longo prazo. Cortar o sono para estudar mais acaba custando justamente aquilo que você acabou de praticar.",
+        "suite": "Trate o sono como parte do estudo. Revise o conteúdo mais difícil à noite e dê ao cérebro uma noite inteira para arquivá-lo. Você acorda com o assunto mais claro do que o deixou."
+      },
+      "ro": {
+        "titre": "Somnul și memoria",
+        "intro": "În timpul somnului, creierul reia ce ai învățat și mută informația în memoria de lungă durată. Dacă dormi mai puțin ca să studiezi mai mult, pierzi de fapt ce tocmai ai exersat.",
+        "suite": "Consideră somnul o parte a studiului. Recapitulează seara materialul cel mai greu, apoi lasă creierului o noapte întreagă să-l claseze. Te trezești cu subiectul mai clar decât l-ai lăsat."
+      },
+      "sv": {
+        "titre": "Sömn och Minne",
+        "intro": "Under sömnen spelar hjärnan upp det du lärt dig och flyttar det till långtidslagring. Att korta sömnen för att plugga mer kostar ofta det du nyss övat in.",
+        "suite": "Se sömnen som en del av pluggandet. Repetera det svåraste stoffet på kvällen och ge sedan hjärnan en hel natt att sortera det. Du vaknar med ämnet klarare än när du lämnade det."
+      },
+      "it": {
+        "titre": "Sonno e Memoria",
+        "intro": "Durante il sonno il cervello rivive ciò che hai imparato e lo sposta nella memoria a lungo termine. Dormire meno per studiare di più finisce spesso per costarti ciò che hai appena esercitato.",
+        "suite": "Considera il sonno parte dello studio. Ripassa il materiale più difficile la sera, poi lascia al cervello un'intera notte per archiviarlo. Ti svegli con l'argomento più chiaro di come l'avevi lasciato."
+      },
+      "cs": {
+        "titre": "Spánek a paměť",
+        "intro": "Během spánku mozek přehrává, co ses naučil, a přesouvá to do dlouhodobé paměti. Zkrácení spánku kvůli většímu učení tě nakonec často připraví o to, co sis právě nacvičil.",
+        "suite": "Počítej spánek za součást učení. Nejtěžší látku si projdi večer a pak dej mozku celou noc, aby ji uložil. Ráno se probudíš s tématem jasnějším, než jsi ho nechal."
+      },
+      "tr": {
+        "titre": "Uyku ve Hafıza",
+        "intro": "Uykuda beyin öğrendiklerini yeniden oynatır ve uzun süreli depolamaya taşır. Daha çok çalışmak için uykudan kısmak, çoğu zaman az önce çalıştığın şeyi kaybetmene yol açar.",
+        "suite": "Uykuyu çalışmanın bir parçası say. En zor konuları akşam tekrar et, sonra beyne bunları sınıflaması için tam bir gece ver. Konuyu bıraktığından daha net bir halde uyanırsın."
+      },
+      "de": {
+        "titre": "Schlaf und Gedächtnis",
+        "intro": "Im Schlaf spielt das Gehirn ab, was du gelernt hast, und überführt es in den Langzeitspeicher. Wer den Schlaf kürzt, um mehr zu lernen, verliert dadurch oft wieder, was er gerade geübt hat.",
+        "suite": "Sieh Schlaf als Teil des Lernens. Wiederhole den schwierigsten Stoff am Abend und gib dem Gehirn dann eine ganze Nacht, um ihn abzulegen. Du wachst mit einem klareren Bild des Themas auf, als du es am Abend verlassen hast."
+      },
+      "el": {
+        "titre": "Ύπνος και Μνήμη",
+        "intro": "Στον ύπνο ο εγκέφαλος ξαναπαίζει όσα έμαθες και τα μεταφέρει στη μακροπρόθεσμη αποθήκευση. Αν κόβεις τον ύπνο για να διαβάσεις περισσότερο, συχνά χάνεις όσα μόλις εξασκήθηκες.",
+        "suite": "Δες τον ύπνο ως μέρος της μελέτης. Διάβασε το πιο δύσκολο υλικό το βράδυ και δώσε στον εγκέφαλο μια ολόκληρη νύχτα να το αρχειοθετήσει. Ξυπνάς με το θέμα πιο καθαρό από ό,τι το άφησες."
+      },
+      "fr": {
+        "titre": "Sommeil et mémoire",
+        "intro": "Pendant le sommeil, le cerveau rejoue ce que tu as appris et le range dans une mémoire à plus long terme. Écourter ses nuits pour étudier plus finit par coûter ce qu'on vient de pratiquer.",
+        "suite": "Considère le sommeil comme une partie de l'étude. Révise la matière la plus difficile le soir, puis laisse au cerveau une nuit complète pour la classer. Tu te réveilles avec un sujet plus clair qu'à ton coucher."
+      },
+      "sr": {
+        "titre": "San i Pamćenje",
+        "intro": "Tokom sna mozak ponavlja ono što si naučio i premešta to u dugoročno skladište. Ako skraćuješ san da bi učio duže, često izgubiš ono što si upravo vežbao.",
+        "suite": "San tretiraj kao deo učenja. Najteže gradivo prođi uveče, a mozgu daj celu noć da ga složi. Ustaješ sa temom koja ti je jasnija nego kada si je ostavio."
+      },
+      "hu": {
+        "titre": "Alvás és Emlékezet",
+        "intro": "Alvás közben az agy újra lejátssza, amit tanultál, és hosszabb távú tárolásba helyezi. Ha több tanulás kedvéért rövidre vágod az alvást, gyakran éppen azt veszíted el, amit előtte gyakoroltál.",
+        "suite": "Az alvást is kezeld a tanulás részeként. A legnehezebb anyagot este nézd át, aztán hagyj az agynak egy teljes éjszakát az elrendezésre. Világosabb fejjel ébredsz a témáról, mint ahogy lefeküdtél."
+      },
+      "pl": {
+        "titre": "Sen i pamięć",
+        "intro": "Podczas snu mózg odtwarza to, czego się uczysz, i przenosi to do pamięci długotrwałej. Skracanie snu, by uczyć się dłużej, często oznacza stratę tego, co dopiero przećwiczono.",
+        "suite": "Traktuj sen jako część nauki. Najtrudniejszy materiał powtórz wieczorem, a potem daj mózgowi całą noc na jego uporządkowanie. Rano temat jest jaśniejszy niż wieczorem."
+      },
+      "sk": {
+        "titre": "Spánok a pamäť",
+        "intro": "Počas spánku mozog opakuje, čo si sa naučil, a presúva to do dlhodobejšieho úložiska. Skracovanie spánku kvôli väčšiemu štúdiu ťa často pripraví o to, čo si práve precvičil.",
+        "suite": "Ber spánok ako súčasť štúdia. Najťažšiu látku si prejdi večer a potom dopraj mozgu celú noc na uloženie. Ráno sa zobudíš s jasnejšou hlavou, než si išiel spať."
+      }
+    }
+  ]
+}

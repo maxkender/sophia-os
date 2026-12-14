@@ -15,7 +15,13 @@
     "de": "so entscheidest du besser (ohne endloses grübeln)",
     "ro": "cum să iei decizii mai bune (fără să te tot frămânți)",
     "hu": "hogyan dönts jobban (rágódás nélkül)",
-    "es-419": "cómo tomar mejores decisiones (sin darle mil vueltas)"
+    "es-419": "cómo tomar mejores decisiones (sin darle mil vueltas)",
+    "en": "how to make better decisions (without overthinking)",
+    "cs": "jak se lépe rozhodovat (bez dlouhého přemýšlení)",
+    "pl": "jak podejmować lepsze decyzje (bez roztrząsania)",
+    "sr": "kako da donosiš bolje odluke (bez preterivanja u razmišljanju)",
+    "el": "πώς να παίρνεις καλύτερες αποφασεις (χωρίς να το σκέφτεσαι χίλιες φορές)",
+    "tr": "daha iyi karar vermek (bin kere düşünmeden)"
   },
   "legendes": {
     "es": "#decisiones #mentalidad #productividad #habitos #exito",
@@ -25,7 +31,13 @@
     "de": "#entscheidungen #mindset #produktivitaet #gewohnheiten #erfolg",
     "ro": "#decizii #mentalitate #productivitate #obiceiuri #succes",
     "hu": "#dontesek #mentalitas #produktivitas #szokasok #siker",
-    "es-419": "#decisiones #mentalidad #productividad #habitos #exito"
+    "es-419": "#decisiones #mentalidad #productividad #habitos #exito",
+    "en": "#decisions #mindset #productivity #habits #success",
+    "cs": "#rozhodovani #mysleni #produktivita #navyky #uspech",
+    "pl": "#decyzje #mentalnosc #produktywnosc #nawyki #sukces",
+    "sr": "#odluke #mentalitet #produktivnost #navike #uspeh",
+    "el": "#αποφάσεις #νοοτροπία #παραγωγικότητα #συνήθειες #επιτυχία",
+    "tr": "#kararlar #zihniyet #verimlilik #aliskanlik #basari"
   },
   "musique": {
     "titre": "original sound",
@@ -94,6 +106,36 @@
         "haut": "cómo tomar mejores",
         "mot": "DECISIONES",
         "note": "(sin darle mil vueltas)"
+      },
+      "en": {
+        "haut": "how to make better",
+        "mot": "DECISIONS",
+        "note": "(without overthinking)"
+      },
+      "cs": {
+        "haut": "jak se lépe",
+        "mot": "ROZHODOVAT",
+        "note": "(bez dlouhého přemýšlení)"
+      },
+      "pl": {
+        "haut": "jak podejmować lepsze",
+        "mot": "DECYZJE",
+        "note": "(bez roztrząsania)"
+      },
+      "sr": {
+        "haut": "kako da donosiš bolje",
+        "mot": "ODLUKE",
+        "note": "(bez preterivanja u razmišljanju)"
+      },
+      "el": {
+        "haut": "πώς να παίρνεις καλύτερες",
+        "mot": "ΑΠΟΦΑΣΕΙΣ",
+        "note": "(χωρίς να το σκέφτεσαι χίλιες φορές)"
+      },
+      "tr": {
+        "haut": "daha iyi",
+        "mot": "KARAR VERMEK",
+        "note": "(bin kere düşünmeden)"
       }
     },
     {
@@ -170,6 +212,54 @@
           "pero estaban **menos satisfechos** con su elección.",
           "a veces, **«suficientemente bueno» es mejor**."
         ]
+      },
+      "en": {
+        "titre": "good enough works.",
+        "paragraphes": [
+          "in a 2006 study, university students were looking for their first job. those who **wanted the best option possible** got **salaries 20% higher**.",
+          "but they were **less satisfied** with their choice.",
+          "sometimes **\"good enough\" is better**."
+        ]
+      },
+      "cs": {
+        "titre": "stačí dost dobré.",
+        "paragraphes": [
+          "ve studii z roku 2006 hledali vysokoškoláci první práci. ti, kdo **chtěli nejlepší možnou volbu**, získali **o 20 % vyšší platy**.",
+          "ale byli se svou volbou **méně spokojení**.",
+          "někdy je **„dost dobré“ lepší**."
+        ]
+      },
+      "pl": {
+        "titre": "wystarczy dobrze.",
+        "paragraphes": [
+          "w badaniu z 2006 roku studenci szukali pierwszej pracy. ci, którzy **chcieli najlepszej możliwej opcji**, dostali **pensje o 20% wyższe**.",
+          "ale byli **mniej zadowoleni** ze swojego wyboru.",
+          "czasem **„wystarczająco dobre” jest lepsze**."
+        ]
+      },
+      "sr": {
+        "titre": "dovoljno je dobro.",
+        "paragraphes": [
+          "u studiji iz 2006. studenti su tražili prvi posao. oni koji su **hteli najbolju moguću opciju** dobili su **plate 20% veće**.",
+          "ali su bili **manje zadovoljni** svojim izborom.",
+          "ponekad je **„dovoljno dobro“ bolje**."
+        ]
+      },
+      "el": {
+        "titre": "αρκεί το καλό.",
+        "paragraphes": [
+          "σε μια μελέτη του 2006, φοιτητές έψαχναν την πρώτη τους δουλειά. όσοι **ήθελαν την καλύτερη δυνατή επιλογή** πήραν **μισθούς 20% υψηλότερους**.",
+          "αλλά ήταν **λιγότερο ικανοποιημένοι** με την επιλογή τους.",
+          "μερικές φορές **το «αρκετά καλό» είναι καλύτερο**."
+        ]
+      },
+      "tr": {
+        "titre": "yeterince iyi yeter.",
+        "paragraphes": [
+          "2006'daki bir çalışmada üniversite öğrencileri ilk işlerini arıyordu. **mümkün olan en iyi seçeneği isteyenler** **%20 daha yüksek maaş** aldı.",
+          "ama seçimlerinden **daha az memnundular**.",
+          "bazen **«yeterince iyi» daha iyidir**."
+        ]
       }
     },
     {
@@ -245,6 +335,54 @@
           "los que podían cambiar **quedaron menos contentos** con su foto.",
           "una vez decidido, **no lo reabras**."
         ]
+      },
+      "en": {
+        "titre": "decide and close",
+        "paragraphes": [
+          "at harvard, students chose a photo to keep: some were allowed to **change it later**, others weren't.",
+          "those who could change it **ended up less happy** with their photo.",
+          "once you've decided, **don't reopen it**."
+        ]
+      },
+      "cs": {
+        "titre": "rozhodni se a zavři",
+        "paragraphes": [
+          "na harvardu si studenti vybírali fotku, kterou si nechají: některým dovolili **později ji vyměnit**, jiným ne.",
+          "ti, kdo mohli vyměnit, **byli s fotkou méně spokojení**.",
+          "když se rozhodneš, **znovu to neotvírej**."
+        ]
+      },
+      "pl": {
+        "titre": "zdecyduj i zamknij",
+        "paragraphes": [
+          "na harvardzie studenci wybierali zdjęcie, które zatrzymają: jednym pozwolono **zmienić je później**, innym nie.",
+          "ci, którzy mogli zmienić, **byli mniej zadowoleni** ze zdjęcia.",
+          "gdy już zdecydujesz, **nie otwieraj tego znowu**."
+        ]
+      },
+      "sr": {
+        "titre": "odluči i zatvori",
+        "paragraphes": [
+          "na harvardu su studenti birali fotografiju koju će zadržati: nekima su dozvolili da je **kasnije promene**, drugima ne.",
+          "oni koji su mogli da menjaju **bili su manje zadovoljni** fotografijom.",
+          "kad jednom odlučiš, **ne otvaraj ponovo**."
+        ]
+      },
+      "el": {
+        "titre": "αποφάσισε και κλείσε",
+        "paragraphes": [
+          "στο χάρβαρντ, φοιτητές διάλεξαν μια φωτογραφία για να κρατήσουν: σε κάποιους επέτρεψαν **να την αλλάξουν αργότερα**, σε άλλους όχι.",
+          "όσοι μπορούσαν να την αλλάξουν **έμειναν λιγότερο ευχαριστημένοι** με τη φωτογραφία τους.",
+          "όταν αποφασίσεις, **μην το ξανανοίγεις**."
+        ]
+      },
+      "tr": {
+        "titre": "karar ver ve kapat",
+        "paragraphes": [
+          "harvard'da öğrenciler saklayacakları bir fotoğraf seçti: bazılarına **sonra değiştirme** hakkı verildi, bazılarına verilmedi.",
+          "değiştirebilenler fotoğraflarından **daha az memnun kaldı**.",
+          "karar verdikten sonra **tekrar açma**."
+        ]
       }
     },
     {
@@ -316,6 +454,54 @@
           "decides mejor cuando **sabes de más cosas**.",
           "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
           "historia, filosofía, economía: **otras formas de pensar** un problema."
+        ]
+      },
+      "en": {
+        "titre": "fill up on ideas",
+        "paragraphes": [
+          "you decide better when **you know about more things**.",
+          "i swapped the first scroll of the day for **a short lesson in the Sophia app**: 10 minutes and a quiz at the end.",
+          "history, philosophy, economics: **other ways of thinking** about a problem."
+        ]
+      },
+      "cs": {
+        "titre": "naplň se nápady",
+        "paragraphes": [
+          "rozhoduješ se líp, když **víš o víc věcech**.",
+          "první scrollování dne jsem vyměnil za **krátkou lekci v aplikaci Sophia**: 10 minut a na konci kvíz.",
+          "historie, filozofie, ekonomie: **jiné způsoby, jak přemýšlet** o problému."
+        ]
+      },
+      "pl": {
+        "titre": "napełnij się pomysłami",
+        "paragraphes": [
+          "lepiej decydujesz, gdy **wiesz więcej o świecie**.",
+          "pierwszy scroll dnia zamieniłem na **krótką lekcję w aplikacji Sophia**: 10 minut i quiz na końcu.",
+          "historia, filozofia, ekonomia: **inne sposoby myślenia** o problemie."
+        ]
+      },
+      "sr": {
+        "titre": "napuni se idejama",
+        "paragraphes": [
+          "bolje odlučuješ kad **znaš o više stvari**.",
+          "ja sam prvo skrolovanje dana zamenio **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz na kraju.",
+          "istorija, filozofija, ekonomija: **drugačiji načini razmišljanja** o problemu."
+        ]
+      },
+      "el": {
+        "titre": "γέμισε ιδέες",
+        "paragraphes": [
+          "αποφασίζεις καλύτερα όταν **ξέρεις περισσότερα πράγματα**.",
+          "εγώ άλλαξα το πρώτο scroll της ημέρας με **ένα σύντομο μάθημα στην εφαρμογή Sophia**: 10 λεπτά και ένα κουίζ στο τέλος.",
+          "ιστορία, φιλοσοφία, οικονομία: **άλλοι τρόποι σκέψης** για ένα πρόβλημα."
+        ]
+      },
+      "tr": {
+        "titre": "fikirlerle dol",
+        "paragraphes": [
+          "**daha çok şey bildiğinde** daha iyi karar verirsin.",
+          "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: 10 dakika ve sonunda bir test.",
+          "tarih, felsefe, ekonomi: bir soruna **başka türlü düşünme yolları**."
         ]
       }
     },
@@ -392,6 +578,54 @@
           "ante sus propios problemas, la gente razona **peor** que ante los de un amigo.",
           "en un estudio de 2014, cuando miraban su problema **como si le pasara a otro**, esa diferencia **desaparecía**.",
           "pregúntate: **¿qué le aconsejaría a un amigo?**"
+        ]
+      },
+      "en": {
+        "titre": "see it from outside.",
+        "paragraphes": [
+          "faced with their own problems, people reason **worse** than with a friend's.",
+          "in a 2014 study, when they looked at their problem **as if it were happening to someone else**, that difference **disappeared**.",
+          "ask yourself: **what would i advise a friend?**"
+        ]
+      },
+      "cs": {
+        "titre": "podívej se zvenčí.",
+        "paragraphes": [
+          "u vlastních problémů lidé uvažují **hůř** než u problémů kamaráda.",
+          "ve studii z roku 2014 ten rozdíl **zmizel**, když se na svůj problém dívali **jako by se stal někomu jinému**.",
+          "zeptej se: **co bych poradil kamarádovi?**"
+        ]
+      },
+      "pl": {
+        "titre": "spójrz z zewnątrz.",
+        "paragraphes": [
+          "przy własnych problemach ludzie rozumują **gorzej** niż przy problemach przyjaciela.",
+          "w badaniu z 2014 roku ta różnica **znikała**, gdy patrzyli na swój problem **jak na cudzy**.",
+          "zapytaj siebie: **co poradziłbym przyjacielowi?**"
+        ]
+      },
+      "sr": {
+        "titre": "pogledaj spolja.",
+        "paragraphes": [
+          "pred sopstvenim problemima ljudi rasuđuju **lošije** nego pred problemima prijatelja.",
+          "u studiji iz 2014. ta razlika je **nestajala** kad su svoj problem gledali **kao da se desio nekom drugom**.",
+          "pitaj se: **šta bih savetovao prijatelju?**"
+        ]
+      },
+      "el": {
+        "titre": "κοίτα το απ' έξω.",
+        "paragraphes": [
+          "μπροστά στα δικά τους προβλήματα, οι άνθρωποι σκέφτονται **χειρότερα** απ' ό,τι για ενός φίλου.",
+          "σε μια μελέτη του 2014, όταν έβλεπαν το πρόβλημά τους **σαν να συνέβαινε σε άλλον**, η διαφορά αυτή **εξαφανιζόταν**.",
+          "ρώτα τον εαυτό σου: **τι θα συμβούλευα έναν φίλο;**"
+        ]
+      },
+      "tr": {
+        "titre": "dışarıdan bak.",
+        "paragraphes": [
+          "insanlar kendi sorunlarında bir arkadaşınkinden **daha kötü** akıl yürütür.",
+          "2014'teki bir çalışmada sorunlarına **başkasının başına geliyormuş gibi** baktıklarında bu fark **ortadan kalktı**.",
+          "kendine sor: **bir arkadaşıma ne öğütlerdim?**"
         ]
       }
     },
@@ -472,6 +706,60 @@
           "no busques lo perfecto, **cierra la puerta** y mira tu problema desde fuera.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para **tu próxima decisión difícil**."
+        ]
+      },
+      "en": {
+        "titre": "deciding can be learned.",
+        "paragraphes": [
+          "don't wait for the perfect option: **pick a good one**.",
+          "don't look for perfect, **close the door** and look at your problem from outside.",
+          "which one will you try first? comment the number.",
+          "save it for **your next hard decision**."
+        ]
+      },
+      "cs": {
+        "titre": "rozhodovat se dá naučit.",
+        "paragraphes": [
+          "nečekej na dokonalou volbu: **vyber dobrou**.",
+          "nehledej dokonalé, **zavři dveře** a podívej se na svůj problém zvenčí.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to pro **své příští těžké rozhodnutí**."
+        ]
+      },
+      "pl": {
+        "titre": "decyzje to nauka.",
+        "paragraphes": [
+          "nie czekaj na idealną opcję: **wybierz dobrą**.",
+          "nie szukaj ideału, **zamknij drzwi** i spójrz na swój problem z zewnątrz.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na **następną trudną decyzję**."
+        ]
+      },
+      "sr": {
+        "titre": "odlučivanje se uči.",
+        "paragraphes": [
+          "ne čekaj savršenu opciju: **izaberi dobru**.",
+          "ne traži savršeno, **zatvori vrata** i pogledaj svoj problem spolja.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za **svoju sledeću tešku odluku**."
+        ]
+      },
+      "el": {
+        "titre": "οι αποφάσεις μαθαίνονται.",
+        "paragraphes": [
+          "μην περιμένεις την τέλεια επιλογή: **διάλεξε μια καλή**.",
+          "μην ψάχνεις το τέλειο, **κλείσε την πόρτα** και κοίτα το πρόβλημά σου απ' έξω.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το για **την επόμενη δύσκολη απόφασή σου**."
+        ]
+      },
+      "tr": {
+        "titre": "karar vermek öğrenilir.",
+        "paragraphes": [
+          "mükemmel seçeneği bekleme: **iyi bir tane seç**.",
+          "mükemmeli arama, **kapıyı kapat** ve sorununa dışarıdan bak.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet, **bir sonraki zor kararın için**."
         ]
       }
     }

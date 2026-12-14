@@ -12,6 +12,12 @@
  * 8/12 : les comptes modèles des podz du label s'affichent aussi quand il a des sources (corpse : sa source
  * @anngela830, arrêtée, cachait @corpseprize, d'où viennent ses remakes à faire), en violet, « modèle du podz ».
  * Un compte à la fois source et modèle n'apparaît qu'une fois, avec son étape.
+ *
+ * 10/12 (Adrien, sur corpse_sophia_art : « impossible d'ajouter un compte et y'a marqué arrêté ») : un label qui a
+ * un podz ET une source (même arrêtée, comme @anngela830) n'avait que des pastilles en lecture seule, donc pas de
+ * champ pour ajouter un compte modèle. Dès que le label a un podz, ses comptes modèles passent par
+ * `ModelesPodzLabel` (ajout, ✕, état du relevé), et les pastilles ne montrent plus que les sources qui ne sont pas
+ * des comptes modèles, avec leur étape.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -23,7 +29,7 @@ import { abrege } from "@/components/charts/echelle";
 import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 
-import { CLASSE_MODELE, type ContenuPodz, lireApercuPodz, type ModeleDuLabel, modelesDesPodz } from "./apercuPodz";
+import { type ContenuPodz, lireApercuPodz, modelesDesPodz } from "./apercuPodz";
 import { ModelesPodzLabel } from "./ModelesPodzLabel";
 
 /** Miniatures de la DA : assez pour voir le style, pas plus. */
@@ -36,25 +42,6 @@ function sourcesDuLabel(sources: SourceBible[], labelId: string): SourceBible[] 
   return sources
     .filter((s) => s.labels.some((l) => l.id === labelId))
     .sort((a, b) => Number(b.actif) - Number(a.actif) || (b.perf?.vuesMediane ?? -1) - (a.perf?.vuesMediane ?? -1) || a.handle.localeCompare(b.handle));
-}
-
-/** Un compte modèle d'un podz du label : « modèle du podz », et son étape s'il est aussi une source du label. */
-function PastilleModele({ modele, etape }: { modele: ModeleDuLabel; etape: string | null }) {
-  const { t } = useTranslation();
-  return (
-    <a
-      href={`https://www.tiktok.com/@${modele.handle}`}
-      target="_blank"
-      rel="noreferrer"
-      title={t("labelsPage.modeleDetail", { podz: modele.podz.join(", ") })}
-      data-testid="modele-podz"
-      className={cn("inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-xs", CLASSE_MODELE, !modele.actif && "opacity-60")}
-    >
-      @{modele.handle}
-      <span className="text-[10px] font-medium opacity-80">{t("labelsPage.podzModele")}</span>
-      {etape && <span className="text-[10px] text-muted-foreground">{etape}</span>}
-    </a>
-  );
 }
 
 /** La 1re slide de chaque source, puis les suivantes, jusqu'à `max` : une bande variée plutôt qu'un seul compte. */
@@ -113,12 +100,11 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
   const apercu = sansSource ? podz.data : undefined;
   const duPodz = Boolean(apercu && apercu.podz.length > 0);
   const modeles = React.useMemo(() => modelesDesPodz(podz.data?.podz ?? []), [podz.data]);
+  // 10/12 : le label a un podz : ses comptes modèles s'ajoutent ici, même s'il a aussi des sources.
+  const podzDuLabel = podz.data?.podz ?? [];
+  const avecAjout = podzDuLabel.length > 0;
   const handlesModeles = new Set(modeles.map((m) => m.handle.toLowerCase()));
   const sourcesSeules = sources.filter((s) => !handlesModeles.has(s.handle.toLowerCase()));
-  const etapeSource = (handle: string): string | null => {
-    const s = sources.find((x) => x.handle.toLowerCase() === handle.toLowerCase());
-    return s ? libelleEtape(s.etape) : null;
-  };
   const [ouvert, setOuvert] = React.useState<ContenuPodz | null>(null);
 
   if (donnees.isError) return <p className="text-xs text-destructive">{(donnees.error as Error).message}</p>;
@@ -184,12 +170,9 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
         {sources.length === 0 && modeles.length === 0 ? (
           <p className="text-xs text-muted-foreground">{t("labelsPage.referencesAucune")}</p>
         ) : (
+          <>
+          {sourcesSeules.length > 0 && (
           <ul className="flex flex-wrap gap-1.5">
-            {modeles.map((m) => (
-              <li key={`modele-${m.handle}`}>
-                <PastilleModele modele={m} etape={etapeSource(m.handle)} />
-              </li>
-            ))}
             {sourcesSeules.map((s) => (
               <li key={s.id}>
                 <a
@@ -208,6 +191,9 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
               </li>
             ))}
           </ul>
+          )}
+          {avecAjout && <ModelesPodzLabel labelId={labelId} podz={podzDuLabel} />}
+          </>
         )}
       </div>
       )}

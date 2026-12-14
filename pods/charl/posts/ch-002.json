@@ -14,7 +14,13 @@
     "de": "so trainierst du dein gedächtnis (wirklich)",
     "ro": "cum să-ți antrenezi memoria (pe bune)",
     "hu": "hogyan eddzd a memóriád (tényleg)",
-    "es-419": "cómo entrenar tu memoria (de verdad)"
+    "es-419": "cómo entrenar tu memoria (de verdad)",
+    "en": "how to train your memory (for real)",
+    "cs": "jak trénovat paměť (doopravdy)",
+    "pl": "jak trenować pamięć (naprawdę)",
+    "sr": "kako da treniraš pamćenje (stvarno)",
+    "el": "πώς να εκπαιδεύσεις τη μνημη (πραγματικά)",
+    "tr": "hafızanı nasıl eği̇ti̇rsi̇n (gerçekten)"
   },
   "legendes": {
     "es": "#memoria #estudiar #concentracion #productividad #disciplina",
@@ -24,7 +30,13 @@
     "de": "#gedaechtnis #lernen #konzentration #produktivitaet #disziplin",
     "ro": "#memorie #invatat #concentrare #productivitate #disciplina",
     "hu": "#memoria #tanulas #koncentracio #produktivitas #fegyelem",
-    "es-419": "#memoria #estudiar #concentracion #productividad #disciplina"
+    "es-419": "#memoria #estudiar #concentracion #productividad #disciplina",
+    "en": "#memory #studying #focus #productivity #discipline",
+    "cs": "#pamet #studium #soustredeni #produktivita #disciplina",
+    "pl": "#pamiec #nauka #koncentracja #produktywnosc #dyscyplina",
+    "sr": "#pamcenje #ucenje #koncentracija #produktivnost #disciplina",
+    "el": "#μνήμη #μελέτη #συγκέντρωση #παραγωγικότητα #πειθαρχία",
+    "tr": "#hafiza #calisma #odaklanma #verimlilik #disiplin"
   },
   "musique": {
     "titre": "original sound - ridgeclub",
@@ -93,6 +105,36 @@
         "haut": "cómo entrenar tu",
         "mot": "MEMORIA",
         "note": "(de verdad)"
+      },
+      "en": {
+        "haut": "how to train your",
+        "mot": "MEMORY",
+        "note": "(for real)"
+      },
+      "cs": {
+        "haut": "jak trénovat",
+        "mot": "PAMĚŤ",
+        "note": "(doopravdy)"
+      },
+      "pl": {
+        "haut": "jak trenować",
+        "mot": "PAMIĘĆ",
+        "note": "(naprawdę)"
+      },
+      "sr": {
+        "haut": "kako da treniraš",
+        "mot": "PAMĆENJE",
+        "note": "(stvarno)"
+      },
+      "el": {
+        "haut": "πώς να εκπαιδεύσεις τη",
+        "mot": "ΜΝΗΜΗ",
+        "note": "(πραγματικά)"
+      },
+      "tr": {
+        "haut": "hafızanı nasıl",
+        "mot": "EĞİTİRSİN",
+        "note": "(gerçekten)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "en 1885, **hermann ebbinghaus** se puso a medir cuánto olvidaba: al día siguiente ya había perdido **más de la mitad**. es lo normal.",
           "tu cerebro **borra lo que no usas**. la buena noticia: se le puede decir qué guardar."
         ]
+      },
+      "en": {
+        "titre": "it's not a bad memory.",
+        "paragraphes": [
+          "you study something, you understand it, and two days later nothing's left. and you think **you have a bad memory**.",
+          "in 1885, **hermann ebbinghaus** set out to measure how much he forgot: by the next day he'd lost **more than half**. that's normal.",
+          "your brain **erases what you don't use**. the good news: you can tell it what to keep."
+        ]
+      },
+      "cs": {
+        "titre": "není to špatná paměť.",
+        "paragraphes": [
+          "něco se naučíš, pochopíš to a za dva dny nezbyde nic. a myslíš si, že **máš špatnou paměť**.",
+          "v roce 1885 začal **hermann ebbinghaus** měřit, kolik zapomíná: už druhý den ztratil **víc než polovinu**. je to normální.",
+          "tvůj mozek **maže, co nepoužíváš**. dobrá zpráva: dá se mu říct, co si má nechat."
+        ]
+      },
+      "pl": {
+        "titre": "to nie zła pamięć.",
+        "paragraphes": [
+          "uczysz się czegoś, rozumiesz, a po dwóch dniach nic nie zostaje. i myślisz, że **masz złą pamięć**.",
+          "w 1885 roku **hermann ebbinghaus** zaczął mierzyć, ile zapomina: następnego dnia stracił **ponad połowę**. to normalne.",
+          "twój mózg **kasuje to, czego nie używasz**. dobra wiadomość: można mu powiedzieć, co zachować."
+        ]
+      },
+      "sr": {
+        "titre": "nije loše pamćenje.",
+        "paragraphes": [
+          "učiš nešto, razumeš, a posle dva dana ništa ne ostane. i misliš da **imaš loše pamćenje**.",
+          "1885. je **herman ebinghaus** počeo da meri koliko zaboravlja: već sutradan je izgubio **više od polovine**. to je normalno.",
+          "tvoj mozak **briše ono što ne koristiš**. dobra vest: može da mu se kaže šta da zadrži."
+        ]
+      },
+      "el": {
+        "titre": "δεν είναι κακή μνήμη.",
+        "paragraphes": [
+          "μελετάς κάτι, το καταλαβαίνεις, και σε δύο μέρες δεν μένει τίποτα. και νομίζεις ότι **έχεις κακή μνήμη**.",
+          "το 1885, ο **χέρμαν έμπινγχαους** άρχισε να μετρά πόσα ξεχνά: την επόμενη μέρα είχε ήδη χάσει **πάνω από τα μισά**. είναι φυσιολογικό.",
+          "ο εγκέφαλός σου **σβήνει ό,τι δεν χρησιμοποιείς**. καλά νέα: μπορείς να του πεις τι να κρατήσει."
+        ]
+      },
+      "tr": {
+        "titre": "kötü hafıza değil.",
+        "paragraphes": [
+          "bir şey çalışıyorsun, anlıyorsun ve iki gün sonra hiçbir şey kalmıyor. ve **kötü hafızan olduğunu** sanıyorsun.",
+          "1885'te **hermann ebbinghaus** ne kadar unuttuğunu ölçmeye başladı: ertesi gün zaten **yarıdan fazlasını** kaybetmişti. bu normal.",
+          "beynin **kullanmadığını siler**. iyi haber: ona neyi saklayacağını söyleyebilirsin."
+        ]
       }
     },
     {
@@ -243,6 +333,54 @@
           "en un experimento en san luis (estados unidos), unos estudiantes **releían un texto** y otros **se preguntaban a sí mismos** qué recordaban.",
           "una semana después, los que se habían preguntado recordaban **un 61%**. los que releían, un 40%.",
           "cierra el libro y **intenta recordarlo**. cuesta más, y por eso funciona."
+        ]
+      },
+      "en": {
+        "titre": "rereading doesn't work",
+        "paragraphes": [
+          "in an experiment in st. louis (united states), some students **reread a text** and others **quizzed themselves** on what they remembered.",
+          "a week later, those who had quizzed themselves remembered **61%**. those who reread, 40%.",
+          "close the book and **try to recall it**. it's harder, and that's why it works."
+        ]
+      },
+      "cs": {
+        "titre": "opakované čtení nestačí",
+        "paragraphes": [
+          "v experimentu v st. louis (usa) studenti **znovu četli text**, jiní **se sami zkoušeli**, co si pamatují.",
+          "o týden později si ti, kdo se zkoušeli, pamatovali **61 %**. ti, kdo četli znovu, 40 %.",
+          "zavři knihu a **zkus si to vybavit**. je to těžší, a proto to funguje."
+        ]
+      },
+      "pl": {
+        "titre": "czytanie nie wystarczy",
+        "paragraphes": [
+          "w eksperymencie w st. louis (stany zjednoczone) jedni studenci **czytali tekst ponownie**, a inni **sprawdzali siebie**, co pamiętają.",
+          "tydzień później ci, którzy się sprawdzali, pamiętali **61%**. ci, którzy czytali ponownie, 40%.",
+          "zamknij książkę i **spróbuj to sobie przypomnieć**. jest trudniej i dlatego to działa."
+        ]
+      },
+      "sr": {
+        "titre": "ponovno čitanje ne vredi",
+        "paragraphes": [
+          "u eksperimentu u sent luisu (sjedinjene države) neki studenti **ponovo su čitali tekst**, a drugi **su sebe ispitivali** šta pamte.",
+          "nedelju dana kasnije, oni koji su se ispitivali pamtili su **61%**. oni koji su ponovo čitali, 40%.",
+          "zatvori knjigu i **pokušaj da se setiš**. teže je i zato radi."
+        ]
+      },
+      "el": {
+        "titre": "η επανάγνωση δεν κάνει",
+        "paragraphes": [
+          "σε ένα πείραμα στο σεντ λούις (ηπα), κάποιοι φοιτητές **ξαναδιάβασαν ένα κείμενο** και άλλοι **ρωτούσαν τον εαυτό τους** τι θυμούνται.",
+          "μία εβδομάδα μετά, όσοι είχαν ρωτήσει τον εαυτό τους θυμούνταν **61%**. όσοι ξαναδιάβασαν, 40%.",
+          "κλείσε το βιβλίο και **προσπάθησε να το θυμηθείς**. κοστίζει περισσότερο, και γι' αυτό δουλεύει."
+        ]
+      },
+      "tr": {
+        "titre": "tekrar okumak yetmez",
+        "paragraphes": [
+          "st. louis'de (amerika birleşik devletleri) yapılan bir deneyde bazı öğrenciler **metni yeniden okudu**, diğerleri **kendilerini sınadı**.",
+          "bir hafta sonra kendini sınayanlar **%61**'ini hatırladı. yeniden okuyanlar %40'ını.",
+          "kitabı kapat ve **hatırlamaya çalış**. daha zor, bu yüzden işe yarıyor."
         ]
       }
     },
@@ -319,6 +457,54 @@
           "en 2006, unos investigadores revisaron **más de 300 experimentos**: repartir el repaso en **varios días** gana casi siempre.",
           "mejor **10 minutos cada día** que una tarde entera una vez a la semana."
         ]
+      },
+      "en": {
+        "titre": "little and often",
+        "paragraphes": [
+          "studying five hours the night before **seems effective**, but it's forgotten fast.",
+          "in 2006, researchers reviewed **more than 300 experiments**: spreading review over **several days** almost always wins.",
+          "better **10 minutes every day** than a whole afternoon once a week."
+        ]
+      },
+      "cs": {
+        "titre": "málo a často",
+        "paragraphes": [
+          "učit se pět hodin noc před zkouškou **vypadá účinně**, ale rychle se to zapomene.",
+          "v roce 2006 vědci prošli **více než 300 experimentů**: rozložit opakování na **několik dní** vyhrává skoro vždy.",
+          "lepší **10 minut každý den** než celé odpoledne jednou týdně."
+        ]
+      },
+      "pl": {
+        "titre": "mało, a często",
+        "paragraphes": [
+          "uczenie się pięć godzin w noc przed egzaminem **wygląda skutecznie**, ale szybko się zapomina.",
+          "w 2006 roku badacze przejrzeli **ponad 300 eksperymentów**: rozłożenie powtórek na **kilka dni** wygrywa prawie zawsze.",
+          "lepiej **10 minut dziennie** niż całe popołudnie raz w tygodniu."
+        ]
+      },
+      "sr": {
+        "titre": "malo, a često",
+        "paragraphes": [
+          "učiti pet sati noć pre ispita **deluje efikasno**, ali se brzo zaboravi.",
+          "2006. su istraživači pregledali **više od 300 eksperimenata**: raspoređivanje ponavljanja na **nekoliko dana** gotovo uvek pobeđuje.",
+          "bolje **10 minuta svaki dan** nego celo popodne jednom nedeljno."
+        ]
+      },
+      "el": {
+        "titre": "λίγο και συχνά",
+        "paragraphes": [
+          "το να μελετάς πέντε ώρες το βράδυ πριν **φαίνεται αποτελεσματικό**, αλλά ξεχνιέται γρήγορα.",
+          "το 2006, ερευνητές εξέτασαν **πάνω από 300 πειράματα**: το να μοιράζεις την επανάληψη σε **πολλές μέρες** κερδίζει σχεδόν πάντα.",
+          "καλύτερα **10 λεπτά κάθε μέρα** παρά ένα ολόκληρο απόγευμα μία φορά την εβδομάδα."
+        ]
+      },
+      "tr": {
+        "titre": "az ve sık",
+        "paragraphes": [
+          "sınavdan önceki gece beş saat çalışmak **etkili görünür** ama çabuk unutulur.",
+          "2006'da araştırmacılar **300'den fazla deneyi** inceledi: tekrarı **birkaç güne** yaymak neredeyse hep kazanıyor.",
+          "haftada bir bütün öğleden sonra yerine **her gün 10 dakika** daha iyi."
+        ]
       }
     },
     {
@@ -390,6 +576,54 @@
           "la memoria se entrena como un músculo: **un poco cada día**.",
           "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, geopolítica, literatura, economía.",
           "10 minutos y **un quiz al final**, justo lo que pide el punto 2: **recordar, no releer**."
+        ]
+      },
+      "en": {
+        "titre": "feed it something",
+        "paragraphes": [
+          "memory is trained like a muscle: **a little every day**.",
+          "at night, instead of opening tiktok, i do **the lesson of the day in the Sophia app**: history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes and **a quiz at the end**, exactly what point 2 asks for: **recall, don't reread**."
+        ]
+      },
+      "cs": {
+        "titre": "dej jí co si pamatovat",
+        "paragraphes": [
+          "paměť se trénuje jako sval: **trochu každý den**.",
+          "večer místo tiktoku dělám **lekci dne v aplikaci Sophia**: historie, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "10 minut a **kvíz na konci**, přesně to, co chce bod 2: **vybavovat si, ne číst znovu**."
+        ]
+      },
+      "pl": {
+        "titre": "daj jej co zapamiętać",
+        "paragraphes": [
+          "pamięć trenuje się jak mięsień: **po trochu każdego dnia**.",
+          "wieczorem zamiast otwierać tiktoka robię **lekcję dnia w aplikacji Sophia**: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "10 minut i **quiz na końcu**, dokładnie to, czego wymaga punkt 2: **przypominać, nie czytać od nowa**."
+        ]
+      },
+      "sr": {
+        "titre": "daj joj šta da pamti",
+        "paragraphes": [
+          "pamćenje se trenira kao mišić: **malo svaki dan**.",
+          "uveče umesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "10 minuta i **kviz na kraju**, upravo ono što traži tačka 2: **prisećati se, ne ponovo čitati**."
+        ]
+      },
+      "el": {
+        "titre": "δώσ' της κάτι να θυμάται",
+        "paragraphes": [
+          "η μνήμη εκπαιδεύεται σαν μυς: **λίγο κάθε μέρα**.",
+          "το βράδυ, αντί να ανοίξω το tiktok, κάνω **το μάθημα της ημέρας στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομία.",
+          "10 λεπτά και **ένα κουίζ στο τέλος**, ακριβώς αυτό που ζητά το σημείο 2: **να θυμάσαι, όχι να ξαναδιαβάζεις**."
+        ]
+      },
+      "tr": {
+        "titre": "ona hatırlanacak şey ver",
+        "paragraphes": [
+          "hafıza bir kas gibi eğitilir: **her gün biraz**.",
+          "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "10 dakika ve **sonunda bir test**, tam olarak 2. maddenin istediği: **hatırla, yeniden okuma**."
         ]
       }
     },
@@ -466,6 +700,54 @@
           "en 1924, en la universidad de cornell, vieron que **se olvida menos** si te duermes después de aprender que si sigues despierto.",
           "mientras duermes, tu cerebro **repasa y ordena** lo del día.",
           "repasa algo corto antes de dormir y **no recortes horas de sueño** para estudiar más."
+        ]
+      },
+      "en": {
+        "titre": "sleep on it.",
+        "paragraphes": [
+          "in 1924, at cornell university, they saw that **you forget less** if you fall asleep after learning than if you stay awake.",
+          "while you sleep, your brain **reviews and sorts** the day.",
+          "review something short before bed and **don't cut sleep hours** to study more."
+        ]
+      },
+      "cs": {
+        "titre": "vyspi se na tom.",
+        "paragraphes": [
+          "v roce 1924 na cornellu zjistili, že **se zapomíná míň**, když po učení usneš, než když zůstaneš vzhůru.",
+          "během spánku tvůj mozek **opakuje a třídí** to, co se za den stalo.",
+          "zopakuj si něco krátkého před spaním a **neukrajuj ze spánku**, abys se učil víc."
+        ]
+      },
+      "pl": {
+        "titre": "prześpij się z tym.",
+        "paragraphes": [
+          "w 1924 roku na uniwersytecie cornell zauważono, że **zapomina się mniej**, jeśli zaśniesz po nauce, niż gdy zostaniesz na jawie.",
+          "gdy śpisz, twój mózg **powtarza i porządkuje** to, co wydarzyło się w ciągu dnia.",
+          "powtórz coś krótkiego przed snem i **nie skracaj snu**, żeby uczyć się więcej."
+        ]
+      },
+      "sr": {
+        "titre": "prespavaj to.",
+        "paragraphes": [
+          "1924. su na univerzitetu kornel videli da **se manje zaboravlja** ako zaspiš posle učenja nego ako ostaneš budan.",
+          "dok spavaš, tvoj mozak **ponavlja i sređuje** ono što se dogodilo tokom dana.",
+          "ponovi nešto kratko pre spavanja i **ne skraćuj san** da bi učio više."
+        ]
+      },
+      "el": {
+        "titre": "κοιμήσου πάνω του.",
+        "paragraphes": [
+          "το 1924, στο πανεπιστήμιο κορνέλ, είδαν ότι **ξεχνάς λιγότερο** αν κοιμηθείς μετά τη μάθηση απ' ό,τι αν μείνεις ξύπνιος.",
+          "όσο κοιμάσαι, ο εγκέφαλός σου **επαναλαμβάνει και τακτοποιεί** όσα έγιναν τη μέρα.",
+          "επανέλαβε κάτι σύντομο πριν κοιμηθείς και **μην κόβεις ώρες ύπνου** για να μελετήσεις περισσότερο."
+        ]
+      },
+      "tr": {
+        "titre": "üzerine uyu.",
+        "paragraphes": [
+          "1924'te cornell üniversitesinde, öğrendikten sonra uyuyanların uyanık kalanlara göre **daha az unuttuğu** görüldü.",
+          "sen uyurken beynin günün olanlarını **tekrar edip düzenliyor**.",
+          "uyumadan önce kısa bir şeyi tekrar et ve daha çok çalışmak için **uykundan kısma**."
         ]
       }
     },
@@ -546,6 +828,60 @@
           "pregúntate, repasa en días distintos y duerme: **lo demás lo hace ella**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para tu próximo examen y **empieza esta noche**."
+        ]
+      },
+      "en": {
+        "titre": "your memory isn't bad.",
+        "paragraphes": [
+          "it just keeps what **you use often**.",
+          "quiz yourself, review on different days and sleep: **it does the rest**.",
+          "which one will you try first? comment the number.",
+          "save it for your next exam and **start tonight**."
+        ]
+      },
+      "cs": {
+        "titre": "tvoje paměť není špatná.",
+        "paragraphes": [
+          "jen si ukládá to, **co často používáš**.",
+          "zkoušej se, opakuj v různé dny a spi: **zbytek udělá sama**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to na příští zkoušku a **začni dnes večer**."
+        ]
+      },
+      "pl": {
+        "titre": "twoja pamięć nie jest zła.",
+        "paragraphes": [
+          "po prostu zapamiętuje to, **czego często używasz**.",
+          "sprawdzaj się, powtarzaj w różne dni i śpij: **resztę zrobi sama**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na najbliższy egzamin i **zacznij dziś wieczorem**."
+        ]
+      },
+      "sr": {
+        "titre": "tvoje pamćenje nije loše.",
+        "paragraphes": [
+          "samo čuva ono što **često koristiš**.",
+          "ispitaj se, ponavljaj u različite dane i spavaj: **ostalo radi samo**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za sledeći ispit i **počni večeras**."
+        ]
+      },
+      "el": {
+        "titre": "η μνήμη σου δεν είναι κακή.",
+        "paragraphes": [
+          "απλώς κρατά ό,τι **χρησιμοποιείς συχνά**.",
+          "ρώτα τον εαυτό σου, επανάλαβε σε διαφορετικές μέρες και κοιμήσου: **τα υπόλοιπα τα κάνει μόνη της**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το για την επόμενη εξέτασή σου και **ξεκίνα απόψε**."
+        ]
+      },
+      "tr": {
+        "titre": "hafızan kötü değil.",
+        "paragraphes": [
+          "sadece **sık kullandığını** saklıyor.",
+          "kendini sına, farklı günlerde tekrar et ve uyu: **gerisini o yapar**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet, bir sonraki sınavın için ve **bu gece başla**."
         ]
       }
     }

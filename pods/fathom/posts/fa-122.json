@@ -1,0 +1,193 @@
+{
+ "id": "fa-122",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7697779391455137056",
+  "vues": 272000
+ },
+ "titre": {
+  "en": "10/10 Skills That Make You Sound Like A Genius"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make You Sound Like A Genius #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "NO STRINGS ATTACHED",
+  "url": "https://www.tiktok.com/music/no-strings-attached-7338835818117679105"
+ },
+ "notes": "cta C, Sophia en 3e étape à la place de leur étape LockedIn (leur appli). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp, 2e compte modèle (« 10/10 Skills That Make You Sound Like A Genius », 272 k vues, 17/10) : leur « HOW TO » et un mot clé en couleur, la même vraie vidéo YouTube et leur phrase dessous ; leur slide de pub finale LockedIn retirée. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT MAKE YOU",
+     [
+      {
+       "t": "SOUND LIKE A GENIUS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ANSWER ANY QUESTION ON THE SPOT",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bhn71mwOjsA",
+     "titre": "How to Answer ANY Question (Even If You Don't Know The Answer!)",
+     "chaine": "Vinh Giang",
+     "vues": "2M views",
+     "date": "6 months ago",
+     "duree": "7:56",
+     "avatar": "https://yt3.ggpht.com/9tb3n5juqeflrf4pSonU3AMOyFpVxqmmuhhUR1ikjiFWAY5idhFBAXmRHPojPbb85zQNIEz5FA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Give the answer first, then one reason."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "EXPLAIN ANYTHING SIMPLY",
+       "couleur": "#2a8a8a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HrgqIkPRRuY",
+     "titre": "How to Explain Complicated Things in a Simple Way",
+     "chaine": "Exaltus Whiteboard Animation",
+     "vues": "65K views",
+     "date": "6 years ago",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ryoL4lygYgiLMTFg6sHVr2Zv8Qvk73xzxno3JOGfdjhFmV7vvxcnhr-w7AMxsXWgfgyCHcEv2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. Say it in two sentences."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "REMEMBER ANYONE'S NAME",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xPi6TD1BzWs",
+     "titre": "How to Remember Anyone's Name",
+     "chaine": "Vanessa Van Edwards",
+     "vues": "41K views",
+     "date": "7 years ago",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/dNtqjg7uwwrHzcErMS9AT7LLhtl8UQgYWZquoryn1wokKO_hnNn_9CBM1FXBToxdtqFMO5BQDw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Say their name back once."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "DO PERCENTAGES IN YOUR HEAD",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BahJGwmX730",
+     "titre": "How to work out percentages INSTANTLY",
+     "chaine": "tecmath",
+     "vues": "1.5M views",
+     "date": "3 years ago",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/JFKdbjL1CeCNSu2yM47hhExVXGMSElWHC6amiAF9sFA-MAM-hQr5fmGK2ToqXnf_QYQ1OjSO=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Try 15 percent of 80."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "REMEMBER WHAT YOU READ",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2y5NfYwoTeo",
+     "titre": "Why You Can't Explain What You Read",
+     "chaine": "Closed Stacks",
+     "vues": "2.3M views",
+     "date": "4 months ago",
+     "duree": "9:23",
+     "avatar": "https://yt3.ggpht.com/pRKSfzzhN134hlrCrWpGWSnxbbvZZfcS1HPegC0XRXG0C3iawCPfZ6qqCE8ewDAuxVzHdmaHsCU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. Write one line after each chapter."
+    ]
+   }
+  }
+ ]
+}

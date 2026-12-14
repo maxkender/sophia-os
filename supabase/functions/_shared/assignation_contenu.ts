@@ -2401,13 +2401,20 @@ interface SlideLangue {
    * recopiée (`imageSlidePost`).
    */
   image_concurrente?: boolean;
+  /**
+   * 1078 : slide de fin d'une application (deck_application.ts) : son image vient de la banque (`media_id`) et
+   * `reference_url` est l'exemple qui montre au poster où placer le texte.
+   */
+  reference_url?: string | null;
+  fin_app?: boolean;
 }
 
 /**
  * Image et photo d'origine d'une slide du post matérialisé.
  *
  * Deck livré (pod) : l'image de la langue prime, et le poster n'a pas de
- * « photo d'origine » à recopier — tout est déjà sur l'image. Sinon : l'image
+ * « photo d'origine » à recopier — tout est déjà sur l'image. Slide de fin
+ * d'une application (1078) : l'image de la banque, et son exemple de placement. Sinon : l'image
  * résolue de la position (stockée, ou tirée de la banque du label).
  *
  * Slide `image_concurrente` dont la position a une image STOCKÉE : cette image
@@ -2444,7 +2451,8 @@ export function imageSlidePost(
   }
   return {
     media_id: mid && mediaOk.has(mid) ? mid : null,
-    reference_url: livree ? null : (source?.reference_url ?? source?.raw_url ?? null),
+    // 1078 : la slide de fin porte son propre exemple (où placer le texte sur l'image de la banque).
+    reference_url: s.reference_url ?? (livree ? null : (source?.reference_url ?? source?.raw_url ?? null)),
   };
 }
 

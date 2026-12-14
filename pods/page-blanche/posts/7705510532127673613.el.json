@@ -1,0 +1,211 @@
+{
+ "post_id": "7705510532127673613",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 97,
+      "y": 120,
+      "l": 900,
+      "taille": 60,
+      "texte": "5 συνήθειες για να σταματήσεις να σπαταλάς τη ζωή σου",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 96,
+      "y": 442,
+      "l": 620,
+      "h": 620,
+      "source": "sources/os_0341ad9d.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 97,
+      "y": 1105,
+      "l": 900,
+      "taille": 34,
+      "texte": "(για χρόνιους αναβλητικούς)"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1.Do nothing or do the",
+      "work"
+     ],
+     "texte": "1. μην κάνεις τίποτα ή κάνε τη δουλειά"
+    },
+    "T2": {
+     "en": [
+      "If you don't feel like",
+      "working, that's fine.",
+      "But don't distract",
+      "yourself with your",
+      "phone. Just sit there",
+      "until working feels",
+      "better than being",
+      "bored."
+     ],
+     "texte": "δεν έχεις όρεξη για δουλειά; οκ. αλλά μην αποσπάσαι με το κινητό. κάτσε απλώς εκεί μέχρι η δουλειά να γίνει [[καλύτερη από τη βαρεμάρα]]."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_268143c0.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2.Pair boring tasks with",
+      "something fun"
+     ],
+     "texte": "2. συνδύασε τις βαρετές δουλειές με κάτι ωραίο"
+    },
+    "T2": {
+     "en": [
+      "Only listen to your",
+      "favorite podcast while",
+      "cleaning, walking, or",
+      "working out. Pairing",
+      "something enjoyable",
+      "with something",
+      "difficult makes it",
+      "easier to stick to."
+     ],
+     "texte": "άκου το αγαπημένο σου podcast [[μόνο]] όταν καθαρίζεις, περπατάς ή γυμνάζεσαι. όταν συνδυάζεις κάτι ευχάριστο με κάτι δύσκολο, το κρατάς πιο εύκολα."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_126a0f7f.jpg",
+      "boite": [
+       0,
+       0,
+       2160,
+       3840
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "3.Make your plan",
+      "impossible to ignore"
+     ],
+     "texte": "3. κάνε τα διαλείμματά σου [[χρήσιμα]]"
+    },
+    "T2": {
+     "en": [
+      "Try using planner apps",
+      "that keeps current tasks",
+      "visible on lock screen. It's",
+      "much easier to follow",
+      "your plan when it's",
+      "always right in front of",
+      "you."
+     ],
+     "texte": "παλιά έκανα scroll ανάμεσα στις δουλειές. τώρα, όταν πιάνω το κινητό από συνήθεια, μαθαίνω κάτι σε 5 λεπτά στην [[εφαρμογή Sophia]] και γυρνάω στη δουλειά."
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4.Record yourself working",
+      "or studying"
+     ],
+     "texte": "4. βιντεοσκόπησε τον εαυτό σου να δουλεύει"
+    },
+    "T2": {
+     "en": [
+      "Set up your phone",
+      "and record yourself",
+      "doing your tasks like",
+      "you're filming a vlog. It",
+      "can make boring tasks",
+      "more engaging while",
+      "keeping your phone",
+      "occupied."
+     ],
+     "texte": "στήσε το κινητό και τράβα τον εαυτό σου σαν να γυρίζεις vlog. οι βαρετές δουλειές γίνονται πιο ενδιαφέρουσες και το κινητό είναι [[απασχολημένο]]."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02cc93bc.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5.Make time audible"
+     ],
+     "texte": "5. κάνε τον χρόνο να [[ακούγεται]]"
+    },
+    "T2": {
+     "en": [
+      "Set a subtle sound to",
+      "play every 30 or 60",
+      "minutes. It reminds",
+      "you that time is",
+      "passing when you're",
+      "completely absorbed",
+      "in something."
+     ],
+     "texte": "βάλε έναν διακριτικό ήχο κάθε 30 ή 60 λεπτά. σου θυμίζει ότι ο χρόνος περνάει όταν είσαι εντελώς απορροφημένη σε κάτι."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0fae1159.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

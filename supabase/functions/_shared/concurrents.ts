@@ -48,9 +48,12 @@
  * « kodi » seul : « cheat kodi » veut dire « codes » en slovène et en croate.
  * « noctua » (« Noctua: Daily Insights », appli de micro-lecture de
  * @smarterhabitsdaily, sur la slide promo de presque tous ses posts, 21/10).
+ * « JournAI » (aussi « Journ AI ») : suivi de salle et de to-do contre
+ * David Goggins, la vitrine de @gymtipswithjournai (male_fit, 11/12), citée
+ * sur une slide de presque chaque post ; jamais « journal » ni « journaling ».
  */
 export const MOTIF_CONCURRENT =
-  /\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b/i;
+  /\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|unscroll|elqo|noctua|journ[\s-]?ai|kodi[\s-]+(?:a[il]|app)|(?<!self[\s-])actualize(?!\s+(?:your|my|our|their|his|her|its|the|a|an|yourself|myself|ourselves|themselves|oneself)\b))\b/i;
 
 /**
  * Concurrents d'Unswipe : ceux de Sophia + les applis de temps d'écran.

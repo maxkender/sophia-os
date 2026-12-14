@@ -316,7 +316,17 @@ tapé dans le texte, le fond coloré derrière le texte, ni le watermark TikTok
 - PUB : le sticker fait la promotion d'une app, d'une marque ou d'un site —
   carte App Store ou Google Play, icône ou logo d'app, logo de marque, capture
   de l'interface d'une app, bouton GET / Obtenir / Download, carte d'un site.
-  S'il y en a un, ne transcris rien et réponds exactement : (sticker pub)
+  S'il y en a un, ne transcris rien et réponds exactement UNE de ces trois lignes :
+  (slide pub) : la slide n'est QUE de la pub, ajoutée au diaporama. Elle ne porte
+    aucun conseil, aucun point ni aucune idée du post, seulement la promo : page
+    App Store, capture ou écran d'appli, carte de fin « link in bio » ou
+    « download », code promo, appli présentée seule.
+  (sticker pub) : la slide porte le contenu du post (une photo du post, un
+    conseil, un point numéroté, une phrase du post) et la pub n'en occupe qu'une
+    partie, moins de la moitié de l'image : une icône, une carte ou une petite
+    capture collée sur la photo ou sur le dessin.
+  (ecran pub) : la slide porte un conseil ou un point du post, mais l'écran ou
+    la capture de l'appli occupe la plus grande partie de l'image.
 - CONTENU : le sticker porte la recommandation elle-même — couverture de livre,
   capture d'une vidéo YouTube, d'un article ou d'un podcast, note ou liste
   collée. Transcris la slide normalement, puis ajoute une dernière ligne
@@ -343,10 +353,21 @@ export async function ocrFrame(imageUrl: string): Promise<string> {
 /** Sticker vu par l'OCR d'import : pub d'app ou de marque, ou porteur du contenu. */
 export type StickerImport = "pub" | "contenu" | null;
 
+/**
+ * La forme d'une pub lue à l'import (11/12, Max : « quand c'est vraiment juste une slide rajoutée, juste l'enlever ;
+ * sinon enlever le sticker, et si le sticker est trop gros, piocher un autre truc ») :
+ *  - `slide` : la slide n'est que de la pub, ajoutée au post : elle est retirée ;
+ *  - `sticker` : une icône, une carte, une petite capture collée sur une slide du post : le sticker est effacé ;
+ *  - `ecran` : l'écran de l'appli prend presque toute l'image d'une slide qui porte un conseil : l'image est remplacée.
+ */
+export type FormePub = "slide" | "sticker" | "ecran";
+
 export interface LectureImport {
   /** Texte de la slide ("" sans texte, ou pour une slide à sticker pub). */
   texte: string;
   sticker: StickerImport;
+  /** Sticker pub : la forme de la pub. */
+  forme?: FormePub;
 }
 
 /**
@@ -365,17 +386,32 @@ export async function ocrSlideImport(imageUrl: string): Promise<LectureImport> {
   return lireOcrImport(textOf(parts));
 }
 
-const MARQUE_PUB = "(sticker pub)";
 const MARQUE_CONTENU = "(sticker contenu)";
 
 /**
- * Réponse de l'OCR d'import → texte et sticker. Un « (sticker) » sans famille
- * (ancienne consigne) compte comme une pub : dans le doute, la règle rejette.
+ * Les marques d'une pub, et sa forme. « (sticker pub) » seul, ou un « (sticker) » sans famille (ancienne consigne),
+ * compte comme un sticker collé : son effacement est vérifié, et une autre photo prend sa place s'il rate.
  */
+const MARQUES_PUB: ReadonlyArray<[string, FormePub]> = [
+  ["(slide pub)", "slide"],
+  ["(ecran pub)", "ecran"],
+  ["(écran pub)", "ecran"],
+  ["(sticker pub)", "sticker"],
+  ["(sticker)", "sticker"],
+];
+
+/** Réponse de l'OCR d'import → texte, sticker et, pour une pub, sa forme. */
 export function lireOcrImport(reponse: string): LectureImport {
   const lignes = reponse.trim().split("\n");
   const marque = (m: string) => lignes.some((l) => l.trim().toLowerCase() === m);
-  if (marque(MARQUE_PUB) || marque("(sticker)")) return { texte: "", sticker: "pub" };
+  // La marque seule sur sa ligne, ou suivie de son explication (« (slide pub) : page App Store »).
+  const pub = MARQUES_PUB.find(([m]) =>
+    lignes.some((l) => {
+      const t = l.trim().toLowerCase();
+      return t === m || (t.startsWith(m) && /^[\s:—–-]/.test(t.slice(m.length)));
+    })
+  );
+  if (pub) return { texte: "", sticker: "pub", forme: pub[1] };
   const texte = lignes
     .filter((l) => l.trim().toLowerCase() !== MARQUE_CONTENU)
     .join("\n")
@@ -1032,6 +1068,104 @@ export async function texteRestant(base64: string, mime: string, original?: Part
     try {
       const reponse = await call(model, parts, { temperature: 0 });
       const verdict = lireVerdictTexte(textOf(reponse));
+      if (verdict) return verdict;
+    } catch {
+      // modèle suivant
+    }
+  }
+  return null;
+}
+
+/**
+ * 11/12 (Max : « pas possible de juste enlever le sticker + texte ? et si le sticker est trop gros, piocher un autre
+ * truc ») : le sticker pub d'une slide du post (icône, carte App Store, petite capture, écran d'appli dans la main)
+ * est effacé par un modèle d'image, la photo d'origine reste. Le flash d'abord (0,067 $), le pro s'il rate (0,134 $) :
+ * test du 11/12 sur 12 slides, 7 effacées au premier, 3 au second, 2 ratées.
+ */
+export const MODELES_EFFACEMENT_PUB = ["gemini-3.1-flash-image", "gemini-3-pro-image"];
+
+const CONSIGNE_EFFACEMENT_PUB = `Remove the advertising from this image: every pasted app screenshot, app icon or logo, ` +
+  `App Store / Google Play card, app widget, and the app shown on any phone screen (keep the phone itself, with a dark ` +
+  `switched-off screen). Remove ALL overlaid caption text as well. Reconstruct what is behind them so the picture ` +
+  `looks natural and untouched. Keep everything else exactly the same: same framing, same people, same objects, same ` +
+  `drawing style, same colors. Output only the edited image.`;
+
+/** Le contrôle d'un effacement : la pub est-elle partie, et l'image est-elle toujours la même ? */
+export const CONSIGNE_VERIF_EFFACEMENT_PUB = `Image 1 is a TikTok slide. Image 2 is the same slide after an edit that ` +
+  `should remove the app advertising (app screenshot, app icon or logo, App Store / Google Play card, app on a phone ` +
+  `screen) and the caption text.
+Answer ONLY with JSON, no text around it: {"pub_restante": true or false, "meme_image": true or false}
+- "pub_restante": image 2 still shows an app screenshot, an app icon or logo, an App Store / Google Play card, or a phone screen displaying an app.
+- "meme_image": image 2 is the same picture as image 1 (same scene, framing, people, objects or drawing), not a blank image or a different picture.`;
+
+/** Le verdict du contrôle, ou null s'il est illisible. Effacé = plus de pub ET même image. */
+export function lireVerifEffacement(reponse: string): { efface: boolean; raison: string } | null {
+  const debut = reponse.indexOf("{");
+  const fin = reponse.lastIndexOf("}");
+  if (debut < 0 || fin <= debut) return null;
+  try {
+    const o = JSON.parse(reponse.slice(debut, fin + 1)) as Record<string, unknown>;
+    if (typeof o.pub_restante !== "boolean" || typeof o.meme_image !== "boolean") return null;
+    if (o.pub_restante) return { efface: false, raison: "la pub est encore là" };
+    if (!o.meme_image) return { efface: false, raison: "image vide ou différente" };
+    return { efface: true, raison: "pub partie, même image" };
+  } catch {
+    return null;
+  }
+}
+
+export interface StickerEfface {
+  base64: string;
+  mime: string;
+  modele: string;
+}
+
+/**
+ * Efface le sticker pub d'une slide. Chaque modèle est contrôlé : image vide ou noire, pub encore là, autre image :
+ * le suivant prend la main. `null` : aucun n'a réussi, l'appelant prend une autre photo. `journal` reçoit le déroulé.
+ */
+export async function effacerStickerPub(imageUrl: string, journal: string[] = []): Promise<StickerEfface | null> {
+  const original = await fetchImageAsInline(imageUrl);
+  for (const modele of MODELES_EFFACEMENT_PUB) {
+    try {
+      const base64 = imageDataOf(await call(modele, [{ text: CONSIGNE_EFFACEMENT_PUB }, original], {
+        responseModalities: ["IMAGE"],
+      }));
+      if (!base64) {
+        journal.push(`${modele} : aucune image rendue (refus)`);
+        continue;
+      }
+      if (await sembleDegeneree(base64)) {
+        journal.push(`${modele} : image vide ou noire`);
+        continue;
+      }
+      const { mime } = mimeDepuisBase64(base64, "image/png");
+      const verdict = await verifierEffacement(original, { inline_data: { mime_type: mime, data: base64 } });
+      if (!verdict) {
+        journal.push(`${modele} : contrôle illisible`);
+        continue;
+      }
+      if (!verdict.efface) {
+        journal.push(`${modele} : ${verdict.raison}`);
+        continue;
+      }
+      journal.push(`${modele} : effacé (${verdict.raison})`);
+      return { base64, mime, modele };
+    } catch (e) {
+      journal.push(`${modele} : ${messageErreur(e).slice(0, 160)}`);
+    }
+  }
+  return null;
+}
+
+/** Le contrôle compare deux images : le flash d'abord, plus sûr que le lite sur une comparaison. */
+const MODELES_VERIF_EFFACEMENT = ["gemini-3.5-flash", "gemini-3.1-flash-lite"];
+
+async function verifierEffacement(original: Part, efface: Part): Promise<{ efface: boolean; raison: string } | null> {
+  for (const modele of MODELES_VERIF_EFFACEMENT) {
+    try {
+      const reponse = await call(modele, [{ text: CONSIGNE_VERIF_EFFACEMENT_PUB }, original, efface], { temperature: 0 });
+      const verdict = lireVerifEffacement(textOf(reponse));
       if (verdict) return verdict;
     } catch {
       // modèle suivant

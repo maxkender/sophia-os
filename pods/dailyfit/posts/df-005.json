@@ -1,0 +1,442 @@
+{
+ "id": "df-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+  "vues": 105400,
+  "publie_le": "2026-03-19",
+  "accroche": "Debloat Night Drinks (Wake up flatter and lighter)"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+ "titre": {
+  "en": "Debloat Night Drinks (Wake up flatter and lighter)",
+  "sr": "Večernja pića protiv nadutosti (Za ravniji i lakši stomak ujutru)",
+  "hu": "Esti italok puffadás ellen (Reggelre könnyebb, laposabb has)",
+  "it": "Bevande serali anti-gonfiore (Svegliati più sgonfia e leggera)",
+  "pt-BR": "Bebidas noturnas contra o inchaço (Acorde mais desinchada e leve)",
+  "ro": "Băuturi de seară anti-balonare (Dezumflată și ușoară dimineața)",
+  "el": "Βραδινά ροφήματα κατά του φουσκώματος (Ξύπνα πιο ξεφούσκωτη και ελαφριά)"
+ },
+ "legendes": {
+  "en": "Struggling with night bloating? Try these simple drinks tonight.\n\n#bloating #flatstomach #flatbelly #guthealth #fitness",
+  "sr": "Muči te nadutost uveče? Probaj ova jednostavna pića večeras.\n\n#nadutost #ravanstomak #stomak #zdravljecreva #fitnes",
+  "hu": "Esténként puffadsz? Próbáld ki ma este ezeket az egyszerű italokat.\n\n#puffadás #laposhas #has #bélegészség #fitness",
+  "it": "Gonfiore la sera? Prova stasera queste bevande semplici.\n\n#gonfiore #panciapiatta #addomepiatto #saluteintestinale #fitness",
+  "pt-BR": "Sofre com inchaço à noite? Experimente essas bebidas simples hoje.\n\n#inchaço #barrigachapada #barrigalisa #saudeintestinal #fitness",
+  "ro": "Te balonezi seara? Încearcă diseară aceste băuturi simple.\n\n#balonare #abdomenplat #burtaplata #sanatateintestinala #fitness",
+  "el": "Φουσκώνεις το βράδυ; Δοκίμασε απόψε αυτά τα απλά ροφήματα.\n\n#φούσκωμα #επίπεδηκοιλιά #κοιλιά #υγείαεντέρου #γυμναστική"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7618896722604936469/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+   "slide": 1
+  },
+  "images/source/7618896722604936469/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+   "slide": 2
+  },
+  "images/source/7618896722604936469/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+   "slide": 3
+  },
+  "images/source/7618896722604936469/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7618896722604936469/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+   "slide": 5
+  },
+  "images/source/7618896722604936469/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7618896722604936469",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Debloat Night Drinks (Wake up flatter and lighter) » (105,4 k vues, 1,7 k enregistrements, 19/03). Ses 6 slides au pixel près, son texte noir retiré sans IA (FSR) et réécrit à ses polices. Des tisanes et de l’eau, ni médicament ni complément. Un point ajouté au milieu (04, la slide Calyra) : « Track your dinner carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Son sous-titre traduit sans rien ajouter de plus fort ; aucune promesse ni conseil médical de notre part. 7 langues traduites à la main (10/12).",
+ "slides": [
+  {
+   "image": "images/source/7618896722604936469/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      95,
+      140,
+      890,
+      364
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 154,
+    "bas": 505,
+    "titre": {
+     "en": "Debloat Night Drinks",
+     "sr": "Večernja pića protiv nadutosti",
+     "hu": "Esti italok puffadás ellen",
+     "it": "Bevande serali anti-gonfiore",
+     "pt-BR": "Bebidas noturnas contra o inchaço",
+     "ro": "Băuturi de seară anti-balonare",
+     "el": "Βραδινά ροφήματα κατά του φουσκώματος"
+    },
+    "sous_titre": {
+     "en": "(Wake up flatter and lighter)",
+     "sr": "(Za ravniji i lakši stomak ujutru)",
+     "hu": "(Reggelre könnyebb, laposabb has)",
+     "it": "(Svegliati più sgonfia e leggera)",
+     "pt-BR": "(Acorde mais desinchada e leve)",
+     "ro": "(Dezumflată și ușoară dimineața)",
+     "el": "(Ξύπνα πιο ξεφούσκωτη και ελαφριά)"
+    },
+    "mise": {
+     "taille": 121,
+     "largeur": 880,
+     "pas": 0.95,
+     "taille_sous": 58,
+     "largeur_sous": 960,
+     "sous_une_ligne": true,
+     "ecart_sous": 0.5
+    }
+   },
+   "fond": "images/fond/7618896722604936469/1.jpg"
+  },
+  {
+   "image": "images/source/7618896722604936469/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      453
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 590,
+    "numero": "01",
+    "titre": {
+     "en": "Ginger tea",
+     "sr": "Čaj od đumbira",
+     "hu": "Gyömbértea",
+     "it": "Tisana allo zenzero",
+     "pt-BR": "Chá de gengibre",
+     "ro": "Ceai de ghimbir",
+     "el": "Τσάι τζίντζερ"
+    },
+    "phrase": {
+     "en": "One of the most effective natural remedies for bloating",
+     "sr": "Jedan od najdelotvornijih prirodnih načina protiv nadutosti",
+     "hu": "Az egyik leghatékonyabb természetes megoldás puffadásra",
+     "it": "Uno dei rimedi naturali più efficaci contro il gonfiore",
+     "pt-BR": "Um dos remédios naturais mais eficazes contra o inchaço",
+     "ro": "Unul dintre cele mai eficiente remedii naturale pentru balonare",
+     "el": "Από τις πιο αποτελεσματικές φυσικές λύσεις για το φούσκωμα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618896722604936469/2.jpg"
+  },
+  {
+   "image": "images/source/7618896722604936469/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      144,
+      960,
+      450
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 158,
+    "bas": 600,
+    "numero": "02",
+    "titre": {
+     "en": "Peppermint tea",
+     "sr": "Čaj od nane",
+     "hu": "Borsmentatea",
+     "it": "Tisana alla menta",
+     "pt-BR": "Chá de hortelã-pimenta",
+     "ro": "Ceai de mentă",
+     "el": "Τσάι μέντας"
+    },
+    "phrase": {
+     "en": "Perfect if you feel tight or gassy at night",
+     "sr": "Idealan ako uveče osećaš zategnutost ili gasove",
+     "hu": "Tökéletes, ha este feszül a hasad vagy gázos vagy",
+     "it": "Perfetta se la sera ti senti tesa o piena d’aria",
+     "pt-BR": "Perfeito se à noite você se sente estufada ou com gases",
+     "ro": "Perfect dacă seara te simți încordată sau ai gaze",
+     "el": "Ιδανικό αν το βράδυ νιώθεις σφίξιμο ή αέρια"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618896722604936469/3.jpg"
+  },
+  {
+   "image": "images/source/7618896722604936469/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      144,
+      960,
+      480
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 158,
+    "bas": 630,
+    "numero": "03",
+    "titre": {
+     "en": "Chamomile tea",
+     "sr": "Čaj od kamilice",
+     "hu": "Kamillatea",
+     "it": "Camomilla",
+     "pt-BR": "Chá de camomila",
+     "ro": "Ceai de mușețel",
+     "el": "Χαμομήλι"
+    },
+    "phrase": {
+     "en": "Reduces inflammation and calms your stomach",
+     "sr": "Smanjuje upalu i smiruje stomak",
+     "hu": "Csökkenti a gyulladást, és megnyugtatja a gyomrot",
+     "it": "Riduce l’infiammazione e calma lo stomaco",
+     "pt-BR": "Reduz a inflamação e acalma o estômago",
+     "ro": "Reduce inflamația și calmează stomacul",
+     "el": "Μειώνει τη φλεγμονή και ηρεμεί το στομάχι"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618896722604936469/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 790,
+    "numero": "04",
+    "titre": {
+     "en": "Track your dinner carbs",
+     "sr": "Prati ugljene hidrate u večeri",
+     "hu": "Figyeld a vacsora szénhidrátját",
+     "it": "Traccia i carboidrati a cena",
+     "pt-BR": "Registre o carboidrato do jantar",
+     "ro": "Notează carbohidrații de la cină",
+     "el": "Κατέγραψε τους υδατάνθρακες του δείπνου"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 850,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7618896722604936469/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      119,
+      960,
+      487
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 133,
+    "bas": 612,
+    "numero": "05",
+    "titre": {
+     "en": "Warm lemon water",
+     "sr": "Topla voda sa limunom",
+     "hu": "Langyos citromos víz",
+     "it": "Acqua tiepida e limone",
+     "pt-BR": "Água morna com limão",
+     "ro": "Apă caldă cu lămâie",
+     "el": "Χλιαρό νερό με λεμόνι"
+    },
+    "phrase": {
+     "en": "Supports digestion overnight",
+     "sr": "Podržava varenje tokom noći",
+     "hu": "Éjszaka támogatja az emésztést",
+     "it": "Aiuta la digestione durante la notte",
+     "pt-BR": "Ajuda a digestão durante a noite",
+     "ro": "Susține digestia peste noapte",
+     "el": "Βοηθά την πέψη όλη τη νύχτα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618896722604936469/5.jpg"
+  },
+  {
+   "image": "images/source/7618896722604936469/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      588
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 690,
+    "numero": "06",
+    "titre": {
+     "en": "Cucumber + mint water",
+     "sr": "Voda: krastavac + nana",
+     "hu": "Uborka + menta víz",
+     "it": "Acqua cetriolo + menta",
+     "pt-BR": "Água de pepino + hortelã",
+     "ro": "Apă cu castravete + mentă",
+     "el": "Νερό αγγούρι + μέντα"
+    },
+    "phrase": {
+     "en": "Mint soothes digestion, cucumber reduces water retention",
+     "sr": "Nana smiruje varenje, krastavac smanjuje zadržavanje vode",
+     "hu": "A menta nyugtatja az emésztést, az uborka csökkenti a vízvisszatartást",
+     "it": "La menta calma la digestione, il cetriolo riduce la ritenzione idrica",
+     "pt-BR": "A hortelã acalma a digestão, o pepino reduz a retenção de líquido",
+     "ro": "Menta calmează digestia, castravetele reduce retenția de apă",
+     "el": "Η μέντα ηρεμεί την πέψη, το αγγούρι μειώνει την κατακράτηση νερού"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7618896722604936469/6.jpg"
+  }
+ ]
+}

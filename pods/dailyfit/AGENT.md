@@ -106,6 +106,24 @@ en 5) est l'exemple complet. Les ids suivants : `df-002`, `df-003`…
      quels).
    La taille du texte baisse d'elle-même si une langue est plus longue ; s'il
    ne tient pas, raccourcis la traduction.
+   **Ses posts ne sont pas tous à la mise de df-001** (10/12) : `texte.mise`
+   reprend la sienne, mesurée sur SES slides. Couverture : `taille` (son
+   titre, 120-146 px), `largeur`, `pas`, `taille_sous`, `ecart_sous`,
+   `sous_une_ligne`. Point : `titre_haut` (du haut du numéro au haut du
+   titre, 138 chez df-001), `taille_titre`, `pas_titre`, `largeur_titre`,
+   `police: "sans"` (sa phrase en Open Sans, df-002), `taille_phrase` (44 chez
+   df-001, 48 dans la plupart des autres), `ecart_phrase`, `pas_phrase`,
+   `largeur_phrase`. Une phrase à puces (« • Banana ») garde sa liste alignée
+   à gauche (df-003). Compare toujours ton rendu `en` à ses slides côte à
+   côte avant de traduire.
+   **Le fond de la slide Calyra** quand ses illustrations sont trop larges
+   pour `effacer.tout` : ses fonds sont les mêmes dans tous ses posts (un seul
+   modèle), et sa couverture « Morning Habits That Prevent Bloating »
+   (`images/source/7616670308858219796/1.jpg`) n'a pas d'illustration :
+   `effacer: { zones: [[120, 440, 840, 580]], seuil: 215, dilate: 7, vide: true }`
+   en fait son fond nu (`…/1-vide.jpg`), comme pour df-002 à df-006.
+   Attention au contrôle de `livrer` : « precisa » (pt) contient « precis »,
+   dis-le autrement (« leva tempo »).
 4. `npm run fond -- df-NNN` (prérequis : `pip install
    opencv-contrib-python-headless` ; deux minutes environ) écrit les fonds
    sans son texte : regarde `sortie/fonds/`.
@@ -136,9 +154,42 @@ affichée.
 
 1. **La routine** de `pods/ROUTINE.md` : `npm run boite` donne d'abord les
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
-2. **Ses posts** : fait, **df-001** (« Signs of Bloating », 2,8 M, déposé le
-   09/12 dans les 7 langues). Puis la liste de `npm run boite` (« Causes of
-   Gas Bloating » 596 k, « Morning Habits That Prevent Bloating » 504 k…).
+2. **Ses posts** : faits, **df-001** (« Signs of Bloating », 2,8 M, 09/12),
+   puis le 10/12 **df-002** (« Causes of Gas Bloating », 596 k), **df-003**
+   (« Morning Habits That Prevent Bloating », 504 k), **df-004** (« Hidden
+   Bloating Habits », 211,8 k), **df-005** (« Debloat Night Drinks », 105,4 k)
+   et **df-006** (« Do you wake up like this? », 83,5 k), tous dans les 7
+   langues ; le 11/12 **df-007** à **df-009** (@fit.zone86 : « Gaining
+   weight? » 2,1 M, « 15 days weight loss challenge » 1,2 M, « 30 days, 30
+   weight loss tips — Day 3 » 493 k) et **df-010** (« Signs your Belly isn't
+   Fat », 79 k) ; le 12/12 **df-011** (@fit.zone86 « Best foods to eat for
+   weight loss », 266 k), **df-012** (« Debloat Breakfast Ideas »), **df-013**
+   (« 6 Foods That Reduce Bloating ») et **df-014** (« Post-Meal Debloat
+   Habits ») ; le 13/12 **df-015** (@fit.zone86 « Food Comparison », 201 k ;
+   son beurre à « 218 calories » pour 100 g corrigé à 717), **df-016**
+   (« Why Your Stomach Expands ») et **df-017** (« Night Habits That Cause
+   Bloating »). Puis la liste de `npm run boite`.
+   **Ses posts à 2 slides** (@fit.zone86 « Reasons why you're not losing
+   weight » 182 k, « Exercises for a Flat Stomach » 139 k) : avec la slide
+   Calyra ils n'en font que 3, sous le minimum de 4 de `npm run livrer` ;
+   ils restent dans la liste, passés (la décision est au chef des podz :
+   les accepter à 3 slides, ou non).
+   Ses illustrations trop larges pour `effacer.tout` : `effacer.telea`
+   (TELEA d'OpenCV) les vide, la carte Calyra posée par-dessus les couvre
+   (df-011). Un bloc centré qui s'élargit dans une langue longue glisse
+   tout seul pour rester dans la slide.
+   **@fit.zone86** (2e compte modèle, ajouté le 10/12) : ses slides sont
+   carrées, en 4:5 ou en 1080 × 1398 ; `npm run source` garde leur format
+   (1080 de large) et le rendu aussi. Son texte se refait en style `blocs`
+   (chaque bloc dans sa zone mesurée sur SA slide : police `jost` pour sa
+   Futura, `etroit`/`etroit_gras` pour PT Sans Narrow, `itim` pour ses listes,
+   `pinceau` ; `largeur_max`, `ombre`, `surligne`) ou `liste` (ses lignes à
+   gauche, ses icônes découpées dans SA slide recollées après chaque ligne
+   traduite). Sur son fond parfaitement uni, `effacer.aplat` le remet à sa
+   couleur (rapide, sans trace) ; `rects` (FSR plein) est trop lent sur de
+   grandes zones. Les scripts de df-007 à df-009 calent les tailles sur SES
+   largeurs de ligne (Jost Medium mesuré). Sa dernière slide « Daily Fit
+   Foodies » (son logo) ne se reprend jamais.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

@@ -1,0 +1,394 @@
+{
+  "id": "ma-002",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+    "vues": 94200,
+    "publie_le": "2026-11-28",
+    "accroche": "les habitudes bizarres qui sont en fait de la dépression"
+  },
+  "titre": {
+    "fr": "les habitudes bizarres qui sont en fait de la dépression",
+    "en": "the weird habits that are actually depression",
+    "hu": "a furcsa szokások, amik valójában depresszió",
+    "sr": "čudne navike koje su zapravo depresija",
+    "it": "le abitudini strane che in realtà sono depressione",
+    "pt-BR": "os hábitos estranhos que na verdade são depressão",
+    "ro": "obiceiurile ciudate care sunt de fapt depresie"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #fyp",
+    "it": "forza <3\n\n#salutementale #perte",
+    "pt-BR": "força <3\n\n#saudemental #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #fyp"
+  },
+  "musique": {
+    "titre": "Heart To Heart - Mac DeMarco",
+    "url": "https://www.tiktok.com/music/Heart-To-Heart-7077751437333416750"
+  },
+  "notes": "Son post à 94,2 k vues (28/11, 1 990 enregistrements), ses 7 slides blanches refaites au pixel près : sa photo de couverture (une fille de dos, sans visage) et son cœur en sucre d'orge recopiés de ses slides, ses textes gardés mot pour mot en français (seul « en remis » de son point 1, une coquille, devient « en vu »). Sujet lourd (la dépression) : ses mots exacts, rien d'ajouté, aucun conseil. Sa slide 4 (« 3.tu ressens plus que le négatif ») citait Delesta : elle devient la slide Artura, sa forme gardée (« perso … pour tout évacuer »), Delesta remplacée par la phrase vraie d'Artura, et « ça m'aide énormément » adouci en « ça m'aide » (témoignage, sans promesse) ; le logo d'Artura à la place de son icône (150 px, même endroit).",
+  "images": {
+    "images/source/7713305395342675239/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 1
+    },
+    "images/source/7713305395342675239/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 2
+    },
+    "images/source/7713305395342675239/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 3
+    },
+    "images/source/7713305395342675239/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 4
+    },
+    "images/source/7713305395342675239/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 5
+    },
+    "images/source/7713305395342675239/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 6
+    },
+    "images/source/7713305395342675239/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+      "slide": 7
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7713305395342675239/1.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            510,
+            537,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 9
+        }
+      ],
+      "fr": {
+        "t": "les habitudes bizarres qui sont en fait de la dépression",
+        "s": "par une fille qui est\npassée par là"
+      },
+      "en": {
+        "t": "the weird habits that are actually depression",
+        "s": "by a girl who's\nbeen there"
+      },
+      "hu": {
+        "t": "a furcsa szokások, amik valójában depresszió",
+        "s": "egy lánytól, aki\nmár átélte"
+      },
+      "sr": {
+        "t": "čudne navike koje su zapravo depresija",
+        "s": "od devojke koja je\nprošla kroz to"
+      },
+      "it": {
+        "t": "le abitudini strane che in realtà sono depressione",
+        "s": "da una ragazza che\nc'è passata"
+      },
+      "pt-BR": {
+        "t": "os hábitos estranhos que na verdade são depressão",
+        "s": "por uma garota que\njá passou por isso"
+      },
+      "ro": {
+        "t": "obiceiurile ciudate care sunt de fapt depresie",
+        "s": "de la o fată care\na trecut prin asta"
+      }
+    },
+    {
+      "image": "images/source/7713305395342675239/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.laisser des messages en vu pendant des jours",
+        "c": "c'est pas que tu t'en fiches. répondre, ça veut dire _faire semblant d'aller bien_.\n\nexister aux yeux des autres, c'est juste _trop lourd_."
+      },
+      "en": {
+        "t": "1.leaving messages on read for days",
+        "c": "it's not that you don't care. replying means _pretending to be okay_.\n\nexisting in other people's eyes is just _too heavy_."
+      },
+      "hu": {
+        "t": "1.napokig válasz nélkül hagyni az üzeneteket",
+        "c": "nem az, hogy nem érdekel. válaszolni annyi, mint _úgy tenni, mintha jól lennél_.\n\nlétezni mások szemében egyszerűen _túl nehéz_."
+      },
+      "sr": {
+        "t": "1.danima ostavljati poruke bez odgovora",
+        "c": "nije da te nije briga. odgovoriti znači _pretvarati se da si dobro_.\n\npostojati u tuđim očima je prosto _preteško_."
+      },
+      "it": {
+        "t": "1.lasciare i messaggi visualizzati per giorni",
+        "c": "non è che non ti importa. rispondere vuol dire _fingere di stare bene_.\n\nesistere agli occhi degli altri è solo\n_troppo pesante_."
+      },
+      "pt-BR": {
+        "t": "1.deixar mensagens no visto por dias",
+        "c": "não é que você não liga. responder significa _fingir que está bem_.\n\nexistir aos olhos dos outros é simplesmente _pesado demais_."
+      },
+      "ro": {
+        "t": "1.să lași mesajele fără răspuns zile întregi",
+        "c": "nu e că nu-ți pasă. să răspunzi înseamnă _să te prefaci că ești bine_.\n\nsă exiști în ochii celorlalți e pur și simplu\n_prea greu_."
+      }
+    },
+    {
+      "image": "images/source/7713305395342675239/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.te renseigner sur des trucs que tu feras jamais",
+        "c": "des voyages que tu réserveras pas, des recettes que tu cuisineras jamais.\n\nplanifier, c'est _vivre sans avoir à bouger_. dans ta tête, rien peut te décevoir."
+      },
+      "en": {
+        "t": "2.researching things you'll never do",
+        "c": "trips you'll never book, recipes you'll never cook.\n\nplanning is _living without having to move_. in your head, nothing can let you down."
+      },
+      "hu": {
+        "t": "2.utánanézni dolgoknak, amiket sosem csinálsz meg",
+        "c": "utak, amiket sosem foglalsz le, receptek, amiket sosem főzöl meg.\n\ntervezni annyi, mint _élni anélkül, hogy mozdulnod kéne_. a fejedben semmi sem okozhat csalódást."
+      },
+      "sr": {
+        "t": "2.istraživati stvari koje nikad nećeš uraditi",
+        "c": "putovanja koja nećeš rezervisati, recepti koje nikad nećeš skuvati.\n\nplanirati znači _živeti bez pomeranja_. u tvojoj glavi ništa ne može da te razočara."
+      },
+      "it": {
+        "t": "2.informarti su cose che non farai mai",
+        "c": "viaggi che non prenoterai, ricette che non cucinerai mai.\n\npianificare è _vivere senza doversi muovere_. nella tua testa, niente può deluderti."
+      },
+      "pt-BR": {
+        "t": "2.pesquisar coisas que você nunca vai fazer",
+        "c": "viagens que você não vai reservar, receitas que nunca vai cozinhar.\n\nplanejar é _viver sem precisar sair do lugar_. na sua cabeça, nada pode te decepcionar."
+      },
+      "ro": {
+        "t": "2.să cauți lucruri pe care n-o să le faci niciodată",
+        "c": "călătorii pe care n-o să le rezervi, rețete pe care n-o să le gătești niciodată.\n\nsă planifici înseamnă _să trăiești fără să te miști_. în mintea ta, nimic nu te poate dezamăgi."
+      }
+    },
+    {
+      "image": "images/source/7713305395342675239/4.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "3.tu ressens plus que le négatif",
+        "c": "les bons moments, tu les sens à peine. les pensées qui t'angoissent, elles, _reviennent toute la journée_.\n\nperso, pour tout évacuer, j'utilise l'app Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et _ça m'aide_."
+      },
+      "en": {
+        "t": "3.you only feel the negative",
+        "c": "you barely feel the good moments. the thoughts that make you anxious, though, _keep coming back all day_.\n\npersonally, to let it all out, i use the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and _it helps me_."
+      },
+      "hu": {
+        "t": "3.már csak a rosszat érzed",
+        "c": "a jó pillanatokat alig érzed. a gondolatok viszont, amik szorongatnak, _egész nap visszatérnek_.\n\nén, hogy mindent kiadjak magamból, az Artura appot használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel.\nés _ez segít_."
+      },
+      "sr": {
+        "t": "3.osećaš samo ono loše",
+        "c": "dobre trenutke jedva osetiš. a misli koje te muče _vraćaju se ceo dan_.\n\nja, da bih sve izbacila iz sebe, koristim aplikaciju Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i _pomaže mi_."
+      },
+      "it": {
+        "t": "3.senti solo il negativo",
+        "c": "i bei momenti li senti appena. i pensieri che ti angosciano, invece, _tornano tutto il giorno_.\n\nio, per sfogare tutto, uso l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e _mi aiuta_."
+      },
+      "pt-BR": {
+        "t": "3.você só sente o negativo",
+        "c": "os momentos bons você mal sente. já os pensamentos que te angustiam\n_voltam toda hora_.\n\neu, pra botar tudo pra fora, uso o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e _me ajuda_."
+      },
+      "ro": {
+        "t": "3.mai simți doar negativul",
+        "c": "momentele bune abia le simți. gândurile care te neliniștesc, în schimb, _revin toată ziua_.\n\neu, ca să scot totul din mine, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și chiar _mă ajută_."
+      }
+    },
+    {
+      "image": "images/source/7713305395342675239/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.regarder la même série en boucle",
+        "c": "rien de nouveau, aucune surprise, _rien à ressentir_.\n\ndécouvrir un truc nouveau demande une énergie que t'as pas, alors tu reviens à _ce qui te rassure_."
+      },
+      "en": {
+        "t": "4.rewatching the same show on repeat",
+        "c": "nothing new, no surprises, _nothing to feel_.\n\ndiscovering something new takes energy you don't have, so you go back to _what feels safe_."
+      },
+      "hu": {
+        "t": "4.ugyanazt a sorozatot nézni újra és újra",
+        "c": "semmi új, semmi meglepetés,\n_semmit sem kell érezni_.\n\nvalami újat felfedezni olyan energiát kíván, ami nincs meg benned, ezért _ahhoz térsz vissza,_\n_ami megnyugtat_."
+      },
+      "sr": {
+        "t": "4.gledati istu seriju u krug",
+        "c": "ništa novo, nikakvo iznenađenje,\n_ništa za osećati_.\n\notkriti nešto novo traži energiju koju nemaš, pa se vraćaš _onome što te smiruje_."
+      },
+      "it": {
+        "t": "4.guardare la stessa serie\nin loop",
+        "c": "niente di nuovo, nessuna sorpresa,\n_niente da sentire_.\n\nscoprire qualcosa di nuovo richiede un'energia che non hai, quindi torni a _ciò che ti rassicura_."
+      },
+      "pt-BR": {
+        "t": "4.rever a mesma série\nsem parar",
+        "c": "nada de novo, nenhuma surpresa,\n_nada pra sentir_.\n\ndescobrir algo novo exige uma energia que você não tem, então você volta _ao que te tranquiliza_."
+      },
+      "ro": {
+        "t": "4.să te uiți la același serial în buclă",
+        "c": "nimic nou, nicio surpriză, _nimic de simțit_.\n\nsă descoperi ceva nou cere o energie pe care n-o ai, așa că te întorci la _ce te liniștește_."
+      }
+    },
+    {
+      "image": "images/source/7713305395342675239/6.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "5.aller bien toute la journée puis craquer le soir",
+        "c": "tu tiens le coup au taf, sur le groupe, à la caisse du supermarché.\n\net à 23 h, plus personne devant qui faire semblant : le masque tombe et tu sais même pas _pourquoi t'es triste_."
+      },
+      "en": {
+        "t": "5.being fine all day and falling apart at night",
+        "c": "you hold it together at work, in the group chat, at the supermarket checkout.\n\nand at 11 pm, there's no one left to pretend for: the mask falls and you don't even know _why you're sad_."
+      },
+      "hu": {
+        "t": "5.egész nap jól lenni, aztán este összeomlani",
+        "c": "kitartasz a munkában, a csoportchatben, a szupermarket kasszájánál.\n\naztán este 11-kor már nincs ki előtt megjátszanod magad: lehull az álarc, és azt sem tudod, _miért vagy szomorú_."
+      },
+      "sr": {
+        "t": "5.biti dobro ceo dan pa se slomiti uveče",
+        "c": "izdržiš na poslu, u grupi, na kasi u supermarketu.\n\na u 23 h nema više nikog pred kim bi se pretvarala: maska pada, a ti ne znaš ni\n_zašto si tužna_."
+      },
+      "it": {
+        "t": "5.stare bene tutto il giorno e crollare la sera",
+        "c": "resisti al lavoro, nel gruppo, alla cassa\ndel supermercato.\n\ne alle 23, non c'è più nessuno davanti a cui fingere: la maschera cade e non sai nemmeno _perché sei triste_."
+      },
+      "pt-BR": {
+        "t": "5.ficar bem o dia todo e desabar à noite",
+        "c": "você segura a onda no trabalho, no grupo, no caixa do mercado.\n\ne às 23 h, não sobra ninguém pra quem fingir: a máscara cai e você nem sabe _por que tá triste_."
+      },
+      "ro": {
+        "t": "5.să fii bine toată ziua și să cedezi seara",
+        "c": "reziști la job, pe grup, la casa de la supermarket.\n\niar la 23, nu mai e nimeni în fața căruia să te prefaci: masca pică și nici nu știi _de ce ești tristă_."
+      }
+    },
+    {
+      "image": "images/source/7713305395342675239/7.jpg",
+      "x": 360,
+      "centre": 717.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            399,
+            525,
+            274,
+            243
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 44,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre-le pour les jours\ndifficiles, et abonne-toi <3"
+      },
+      "en": {
+        "c": "save this for the hard days,\nand follow <3"
+      },
+      "hu": {
+        "c": "mentsd el a nehéz napokra,\nés kövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj za teške dane,\ni zaprati <3"
+      },
+      "it": {
+        "c": "salvalo per i giorni difficili,\ne seguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pros dias difíceis,\ne me segue <3"
+      },
+      "ro": {
+        "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,737 @@
+{
+ "id": "tg-087",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "105cf8e3-0ed6-4aa3-91eb-0e808abe6d7e",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-046 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-087). Slide Calyra (repas 24777677, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-cosmos). Les autres : images existantes.",
+ "titre": {
+  "en": "5 things that make studying less painful with adhd",
+  "bg": "5 неща, които правят ученето по-малко мъчително с адхд",
+  "cs": "5 věcí, díky kterým je učení s adhd míň bolestivé",
+  "de": "5 dinge, die lernen mit adhs leichter machen",
+  "el": "5 πράγματα που κάνουν το διάβασμα πιο ανώδυνο με ΔΕΠΥ",
+  "es-419": "5 cosas que hacen que estudiar duela menos con tdah",
+  "fr": "5 choses qui rendent les révisions moins pénibles avec un tdah",
+  "hu": "5 dolog, ami kevésbé fájdalmassá teszi a tanulást adhd-val",
+  "it": "5 cose che rendono lo studio meno pesante con l'adhd",
+  "lv": "5 lietas, kas padara mācīšanos mazāk mokošu, ja ir adhd",
+  "pt-BR": "5 coisas que tornam estudar menos doloroso com tdah",
+  "ro": "5 lucruri care fac studiul mai puțin dureros cu adhd",
+  "sr": "5 stvari zbog kojih je učenje manje bolno uz adhd",
+  "tr": "dehb ile ders çalışmayı kolaylaştıran 5 şey"
+ },
+ "legendes": {
+  "en": "#adhd #studying #brain #studytips #neuroscience",
+  "bg": "#адхд #учене #мозък #съветизаучене #невронаука",
+  "cs": "#adhd #uceni #mozek #tipynauceni #neuroveda",
+  "de": "#adhs #lerntipps #fokus #gehirn #studium",
+  "el": "#adhd #διάβασμα #εγκέφαλος #συμβουλέςμελέτης #νευροεπιστήμη",
+  "es-419": "#tdah #tipsdeestudio #enfoque #cerebro #estudiante",
+  "fr": "#tdah #astucesrevision #concentration #cerveau #etudiant",
+  "hu": "#adhd #tanulás #agy #tanulástippek #idegtudomány",
+  "it": "#adhd #consiglistudio #concentrazione #cervello #studente",
+  "lv": "#adhd #macisanas #smadzenes #macibunoradijumi #neirozinatne",
+  "pt-BR": "#tdah #estudos #cerebro #dicasdeestudo #neurociencia",
+  "ro": "#adhd #studiu #creier #sfaturidestudiu #neurostiinta",
+  "sr": "#adhd #učenje #mozak #savetizaucenje #neuronauka",
+  "tr": "#dehb #dersçalışma #beyin #çalışmaipuçları #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-087.jpg": "24777677-dbf0-40c3-9044-9b67d908c320",
+  "images/banque/a-cosmos.jpg": "338985cb-4828-4bbf-8d45-e64a5527552d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-087.jpg",
+   "en": {
+    "titre": "5 things that make studying\nless painful with adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща, които правят ученето\nпо-малко мъчително с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, díky kterým je učení\ns adhd míň bolestivé",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge, die lernen mit\nadhs leichter machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα που κάνουν το\nδιάβασμα πιο ανώδυνο με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas que hacen que estudiar\nduela menos con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses qui rendent les\nrévisions moins pénibles",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog, ami könnyebbé teszi\na tanulást adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose che rendono lo studio\nmeno pesante con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, kas padara mācīšanos\nmazāk mokošu, ja ir adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que tornam estudar\nmenos doloroso com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri care fac studiul\nmai puțin dureros cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari zbog kojih je učenje\nmanje bolno uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile ders çalışmayı\nkolaylaştıran 5 şey",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/enceinte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "music without lyrics",
+    "accroche": "_sound_ without _words_",
+    "colonne": [
+     "instrumental music covers background noise without competing with what you're reading"
+    ],
+    "chute": "one long playlist, set once"
+   },
+   "bg": {
+    "nom": "музика без текст",
+    "accroche": "_звук_ без _думи_",
+    "colonne": [
+     "музиката без текст заглушава шума, без да се бори с това, което четеш"
+    ],
+    "chute": "един дълъг плейлист, направен веднъж"
+   },
+   "cs": {
+    "nom": "hudba bez textu",
+    "accroche": "_zvuk_ bez _slov_",
+    "colonne": [
+     "instrumentální hudba přehluší okolní hluk a nesoutěží s tím, co čteš"
+    ],
+    "chute": "jeden dlouhý playlist, nastavený jednou"
+   },
+   "de": {
+    "nom": "musik ohne text",
+    "accroche": "_klang_ ohne _worte_",
+    "colonne": [
+     "instrumentalmusik überdeckt den hintergrundlärm, ohne mit dem zu konkurrieren, was du liest"
+    ],
+    "chute": "eine lange playlist, einmal gestartet"
+   },
+   "el": {
+    "nom": "μουσική χωρίς στίχους",
+    "accroche": "_ήχος_ χωρίς _λέξεις_",
+    "colonne": [
+     "η μουσική χωρίς στίχους καλύπτει τον θόρυβο χωρίς να ανταγωνίζεται αυτό που διαβάζεις"
+    ],
+    "chute": "μία μεγάλη playlist, φτιαγμένη μία φορά"
+   },
+   "es-419": {
+    "nom": "música sin letra",
+    "accroche": "_sonido_ sin _palabras_",
+    "colonne": [
+     "la música instrumental tapa el ruido de fondo sin competir con lo que estás leyendo"
+    ],
+    "chute": "una playlist larga, puesta una sola vez"
+   },
+   "fr": {
+    "nom": "de la musique sans paroles",
+    "accroche": "du _son_ sans _mots_",
+    "colonne": [
+     "une musique instrumentale couvre le bruit de fond sans rivaliser avec ce que tu lis"
+    ],
+    "chute": "une longue playlist, lancée une fois"
+   },
+   "hu": {
+    "nom": "szöveg nélküli zene",
+    "accroche": "_hang_ _szavak_ nélkül",
+    "colonne": [
+     "a hangszeres zene eltakarja a háttérzajt anélkül, hogy versenyezne azzal, amit olvasol"
+    ],
+    "chute": "egy hosszú lejátszási lista, egyszer beállítva"
+   },
+   "it": {
+    "nom": "musica senza parole",
+    "accroche": "_suono_ senza _parole_",
+    "colonne": [
+     "la musica strumentale copre il rumore di fondo senza competere con quello che stai leggendo"
+    ],
+    "chute": "una playlist lunga, avviata una volta"
+   },
+   "lv": {
+    "nom": "mūzika bez vārdiem",
+    "accroche": "_skaņa_ bez _vārdiem_",
+    "colonne": [
+     "instrumentāla mūzika nosedz fona troksni un nekonkurē ar to, ko lasi"
+    ],
+    "chute": "viens garš atskaņošanas saraksts, uzlikts reizi"
+   },
+   "pt-BR": {
+    "nom": "música sem letra",
+    "accroche": "_som_ sem _palavras_",
+    "colonne": [
+     "música instrumental cobre o barulho de fundo sem competir com o que você está lendo"
+    ],
+    "chute": "uma playlist longa, configurada uma vez"
+   },
+   "ro": {
+    "nom": "muzică fără versuri",
+    "accroche": "_sunet_ fără _cuvinte_",
+    "colonne": [
+     "muzica instrumentală acoperă zgomotul de fond fără să concureze cu ce citești"
+    ],
+    "chute": "o listă lungă, setată o dată"
+   },
+   "sr": {
+    "nom": "muzika bez teksta",
+    "accroche": "_zvuk_ bez _reči_",
+    "colonne": [
+     "instrumentalna muzika prekriva pozadinsku buku a da se ne takmiči sa onim što čitaš"
+    ],
+    "chute": "jedna duga plejlista, podešena jednom"
+   },
+   "tr": {
+    "nom": "sözsüz müzik",
+    "accroche": "_söz_ olmayan _ses_",
+    "colonne": [
+     "sözsüz müzik arka plan gürültüsünü, okuduğunla yarışmadan örter"
+    ],
+    "chute": "bir kez kurulan uzun bir çalma listesi"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-087.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a proper lunch break",
+    "accroche": "a _real_ lunch beats _a snack at the desk_",
+    "colonne": [
+     "stepping away to eat properly gives your brain a reset, and the afternoon session goes better",
+     "i look at my plate with the calyra app to make sure lunch has some protein in it"
+    ],
+    "chute": "chicken, rice and something green"
+   },
+   "bg": {
+    "nom": "истинска обедна почивка",
+    "accroche": "_истински_ обяд бие _закуска на бюрото_",
+    "colonne": [
+     "да се откъснеш, за да ядеш както трябва, дава на мозъка рестарт и следобедното учене върви по-добре",
+     "поглеждам чинията си с приложението calyra, за да съм сигурен, че обядът има малко протеин"
+    ],
+    "chute": "пилешко, ориз и нещо зелено"
+   },
+   "cs": {
+    "nom": "pořádná pauza na oběd",
+    "accroche": "_skutečný_ oběd je lepší než _svačina u stolu_",
+    "colonne": [
+     "odejít a pořádně se najíst dá mozku restart a odpolední učení pak jde líp",
+     "prohlížím si svůj talíř v aplikaci calyra, abych se ujistil, že oběd obsahuje nějakou bílkovinu"
+    ],
+    "chute": "kuře, rýže a něco zeleného"
+   },
+   "de": {
+    "nom": "eine richtige mittagspause",
+    "accroche": "ein _echtes_ mittagessen schlägt _einen snack am schreibtisch_",
+    "colonne": [
+     "sich zum essen wirklich wegzusetzen setzt das gehirn zurück, und die nachmittagssession läuft besser",
+     "ich schaue mit der calyra-app auf meinen teller, damit das mittagessen etwas eiweiß enthält"
+    ],
+    "chute": "hähnchen, reis und etwas grünes"
+   },
+   "el": {
+    "nom": "σωστό διάλειμμα φαγητού",
+    "accroche": "ένα _κανονικό_ γεύμα νικά το _σνακ στο γραφείο_",
+    "colonne": [
+     "το να φεύγεις για να φας σωστά δίνει στον εγκέφαλο επανεκκίνηση, και το απογευματινό διάβασμα πάει καλύτερα",
+     "κοιτάζω το πιάτο μου με την εφαρμογή calyra για να έχει το γεύμα λίγη πρωτεΐνη"
+    ],
+    "chute": "κοτόπουλο, ρύζι και κάτι πράσινο"
+   },
+   "es-419": {
+    "nom": "una pausa de almuerzo real",
+    "accroche": "un almuerzo _de verdad_ le gana a _un snack en el escritorio_",
+    "colonne": [
+     "levantarte a comer bien reinicia el cerebro, y la sesión de la tarde sale mejor",
+     "miro mi plato con la app calyra para asegurarme de que el almuerzo lleve algo de proteína"
+    ],
+    "chute": "pollo, arroz y algo verde"
+   },
+   "fr": {
+    "nom": "une vraie pause déjeuner",
+    "accroche": "un _vrai_ déjeuner vaut mieux qu'_un en-cas au bureau_",
+    "colonne": [
+     "t'éloigner pour manger correctement remet le cerveau à zéro, et la séance de l'après-midi se passe mieux",
+     "je regarde mon assiette avec l'appli calyra pour vérifier que le déjeuner contient des protéines"
+    ],
+    "chute": "poulet, riz et quelque chose de vert"
+   },
+   "hu": {
+    "nom": "egy rendes ebédszünet",
+    "accroche": "a _rendes_ ebéd jobb, mint egy _snack az asztalnál_",
+    "colonne": [
+     "ha felkelsz rendesen enni, az agyad újraindul, és a délutáni tanulás jobban megy",
+     "a calyra alkalmazással nézem a tányéromat, van-e fehérje az ebédben"
+    ],
+    "chute": "csirke, rizs és valami zöld"
+   },
+   "it": {
+    "nom": "una vera pausa pranzo",
+    "accroche": "un _vero_ pranzo batte _uno snack alla scrivania_",
+    "colonne": [
+     "staccare per mangiare bene resetta il cervello, e la sessione del pomeriggio va meglio",
+     "guardo il mio piatto con l'app calyra per assicurarmi che il pranzo abbia un po' di proteine"
+    ],
+    "chute": "pollo, riso e qualcosa di verde"
+   },
+   "lv": {
+    "nom": "pienācīgs pusdienu pārtraukums",
+    "accroche": "_īstas_ pusdienas ir labākas par _našķi pie galda_",
+    "colonne": [
+     "atrauties un pavēlēt sev kārtīgi paēst dod smadzenēm atiestatīšanos, un pēcpusdienas mācības iet labāk",
+     "skatos savu šķīvi lietotnē calyra, lai pārliecinātos, ka pusdienās ir kāds olbaltumvielu avots"
+    ],
+    "chute": "vista, rīsi un kaut kas zaļš"
+   },
+   "pt-BR": {
+    "nom": "uma pausa de almoço de verdade",
+    "accroche": "um almoço _de verdade_ vence _um lanche na mesa_",
+    "colonne": [
+     "sair para comer direito dá um reinício ao cérebro, e a sessão da tarde rende mais",
+     "eu olho meu prato com o app calyra para ver se o almoço tem proteína"
+    ],
+    "chute": "frango, arroz e algo verde"
+   },
+   "ro": {
+    "nom": "o pauză de prânz adevărată",
+    "accroche": "un prânz _adevărat_ bate _o gustare la birou_",
+    "colonne": [
+     "să te ridici să mănânci cum trebuie îi dă creierului o resetare, iar sesiunea de după-amiază merge mai bine",
+     "mă uit la farfurie cu aplicația calyra ca să văd dacă prânzul are proteine"
+    ],
+    "chute": "pui, orez și ceva verde"
+   },
+   "sr": {
+    "nom": "prava pauza za ručak",
+    "accroche": "_pravi_ ručak je bolji od _užine za stolom_",
+    "colonne": [
+     "kad ustaneš da pojedeš kako treba, mozak se resetuje, a popodnevno učenje ide bolje",
+     "aplikacijom calyra pogledam tanjir da vidim ima li u ručku proteina"
+    ],
+    "chute": "piletina, pirinač i nešto zeleno"
+   },
+   "tr": {
+    "nom": "düzgün bir öğle molası",
+    "accroche": "_gerçek_ bir öğle yemeği, _masada atıştırmadan_ iyidir",
+    "colonne": [
+     "düzgün yemek için kalkmak beynini sıfırlar, öğleden sonraki ders daha iyi gider",
+     "öğle yemeğinde biraz protein olduğundan emin olmak için tabağıma calyra uygulamasıyla bakıyorum"
+    ],
+    "chute": "tavuk, pilav ve yeşil bir şey"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bureau-vide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a clear desk",
+    "accroche": "an _empty_ desk, an _easier_ start",
+    "colonne": [
+     "with only today's book on the table there's nothing else to wander off to"
+    ],
+    "chute": "clear it before you sit down"
+   },
+   "bg": {
+    "nom": "чисто бюро",
+    "accroche": "_празно_ бюро, _по-лесен_ старт",
+    "colonne": [
+     "само с днешната книга на масата няма нищо друго, към което да се отклониш"
+    ],
+    "chute": "разчисти го, преди да седнеш"
+   },
+   "cs": {
+    "nom": "uklizený stůl",
+    "accroche": "_prázdný_ stůl, _snazší_ start",
+    "colonne": [
+     "když je na stole jen dnešní kniha, není nic jiného, kam by ses mohl zatoulat"
+    ],
+    "chute": "uklidíš ho dřív, než si sedneš"
+   },
+   "de": {
+    "nom": "ein freier schreibtisch",
+    "accroche": "ein _leerer_ schreibtisch, ein _leichterer_ start",
+    "colonne": [
+     "mit nur dem heutigen buch auf dem tisch gibt es nichts anderes, wohin du abschweifen könntest"
+    ],
+    "chute": "räum ihn auf, bevor du dich setzt"
+   },
+   "el": {
+    "nom": "καθαρό γραφείο",
+    "accroche": "ένα _άδειο_ γραφείο, ένα _πιο εύκολο_ ξεκίνημα",
+    "colonne": [
+     "με μόνο το σημερινό βιβλίο στο τραπέζι δεν υπάρχει τίποτα άλλο να σε ξεστρατίσει"
+    ],
+    "chute": "καθάρισέ το πριν καθίσεις"
+   },
+   "es-419": {
+    "nom": "un escritorio despejado",
+    "accroche": "un escritorio _vacío_, un inicio _más fácil_",
+    "colonne": [
+     "con solo el libro de hoy sobre la mesa, no hay nada más a donde distraerte"
+    ],
+    "chute": "despéjalo antes de sentarte"
+   },
+   "fr": {
+    "nom": "un bureau dégagé",
+    "accroche": "un bureau _vide_, un départ _plus facile_",
+    "colonne": [
+     "avec seulement le livre du jour sur la table, rien d'autre ne t'attire ailleurs"
+    ],
+    "chute": "dégage-le avant de t'asseoir"
+   },
+   "hu": {
+    "nom": "üres asztal",
+    "accroche": "_üres_ asztal, _könnyebb_ kezdés",
+    "colonne": [
+     "ha csak a mai könyv van az asztalon, nincs mi másfelé vigyen"
+    ],
+    "chute": "pakold le, mielőtt leülsz"
+   },
+   "it": {
+    "nom": "una scrivania libera",
+    "accroche": "una scrivania _vuota_, un inizio _più facile_",
+    "colonne": [
+     "con solo il libro di oggi sul tavolo non c'è altro dove sviarsi"
+    ],
+    "chute": "liberala prima di sederti"
+   },
+   "lv": {
+    "nom": "tīrs galds",
+    "accroche": "_tukšs_ galds, _vieglāks_ sākums",
+    "colonne": [
+     "ja uz galda ir tikai šodienas grāmata, nav nekā cita, uz ko aiziet"
+    ],
+    "chute": "notīri to, pirms apsēdies"
+   },
+   "pt-BR": {
+    "nom": "uma mesa limpa",
+    "accroche": "mesa _vazia_, começo _mais fácil_",
+    "colonne": [
+     "com só o livro de hoje na mesa, não há mais nada para distrair"
+    ],
+    "chute": "limpe antes de sentar"
+   },
+   "ro": {
+    "nom": "un birou degajat",
+    "accroche": "birou _gol_, început _mai ușor_",
+    "colonne": [
+     "cu doar cartea de azi pe masă, nu mai ai ce să te distragă"
+    ],
+    "chute": "strânge-l înainte să te așezi"
+   },
+   "sr": {
+    "nom": "čist sto",
+    "accroche": "_prazan_ sto, _lakši_ početak",
+    "colonne": [
+     "kad je na stolu samo današnja knjiga, nema ničega drugog za šta bi odlutao"
+    ],
+    "chute": "raspremi pre nego što sedneš"
+   },
+   "tr": {
+    "nom": "boş bir masa",
+    "accroche": "_boş_ bir masa, _kolay_ bir başlangıç",
+    "colonne": [
+     "masada sadece bugünün kitabı varsa dağılacak başka bir şey kalmaz"
+    ],
+    "chute": "oturmadan önce topla"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cosmos.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "art as a reward",
+    "accroche": "a _small_ reward after _each block_",
+    "colonne": [
+     "finishing a block and then looking at one painting gives your brain something to look forward to",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one painting after every session"
+   },
+   "bg": {
+    "nom": "изкуство като награда",
+    "accroche": "малка _награда_ след _всеки блок_",
+    "colonne": [
+     "да завършиш блок и после да погледнеш една картина дава на мозъка нещо, към което да се стреми",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "една картина след всяка сесия"
+   },
+   "cs": {
+    "nom": "umění jako odměna",
+    "accroche": "_malá_ odměna po _každém bloku_",
+    "colonne": [
+     "dokončit blok a pak se podívat na jeden obraz dává mozku něco, na co se těšit",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jeden obraz po každé seanci"
+   },
+   "de": {
+    "nom": "kunst als belohnung",
+    "accroche": "eine _kleine_ belohnung nach _jedem block_",
+    "colonne": [
+     "einen block zu beenden und danach ein gemälde anzuschauen gibt dem gehirn etwas, auf das es sich freuen kann",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein gemälde nach jeder session"
+   },
+   "el": {
+    "nom": "τέχνη ως ανταμοιβή",
+    "accroche": "μια _μικρή_ ανταμοιβή μετά από _κάθε μπλοκ_",
+    "colonne": [
+     "το να τελειώνεις ένα μπλοκ και μετά να βλέπεις έναν πίνακα δίνει στον εγκέφαλο κάτι να περιμένει",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "ένας πίνακας μετά από κάθε συνεδρία"
+   },
+   "es-419": {
+    "nom": "el arte como premio",
+    "accroche": "un _pequeño_ premio después de _cada bloque_",
+    "colonne": [
+     "terminar un bloque y luego mirar un cuadro le da al cerebro algo que esperar con ganas",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "un cuadro después de cada sesión"
+   },
+   "fr": {
+    "nom": "l'art comme récompense",
+    "accroche": "une _petite_ récompense après _chaque bloc_",
+    "colonne": [
+     "finir un bloc puis regarder un tableau donne au cerveau quelque chose à attendre avec impatience",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "un tableau après chaque séance"
+   },
+   "hu": {
+    "nom": "a művészet mint jutalom",
+    "accroche": "egy _kis_ jutalom _minden blokk_ után",
+    "colonne": [
+     "ha befejezel egy blokkot, majd megnézel egy festményt, az agyadnak van mire várnia",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy festmény minden tanulás után"
+   },
+   "it": {
+    "nom": "l'arte come premio",
+    "accroche": "un _piccolo_ premio dopo _ogni blocco_",
+    "colonne": [
+     "finire un blocco e poi guardare un quadro dà al cervello qualcosa da aspettare con piacere",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "un quadro dopo ogni sessione"
+   },
+   "lv": {
+    "nom": "māksla kā balva",
+    "accroche": "_maza_ balva pēc _katra bloka_",
+    "colonne": [
+     "pēc pabeigta bloka paskatīties uz vienu gleznu dod smadzenēm kaut ko, uz ko tīkoties",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena glezna pēc katras sesijas"
+   },
+   "pt-BR": {
+    "nom": "arte como recompensa",
+    "accroche": "uma _pequena_ recompensa após _cada bloco_",
+    "colonne": [
+     "terminar um bloco e olhar uma pintura dá ao cérebro algo pelo que esperar",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "uma pintura depois de cada sessão"
+   },
+   "ro": {
+    "nom": "arta ca recompensă",
+    "accroche": "o _mică_ recompensă după _fiecare bloc_",
+    "colonne": [
+     "să termini un bloc și apoi să privești un tablou îi dă creierului ceva de așteptat",
+     "_sfat_: folosesc aplicația artura, o operă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "un tablou după fiecare sesiune"
+   },
+   "sr": {
+    "nom": "umetnost kao nagrada",
+    "accroche": "_mala_ nagrada posle _svakog bloka_",
+    "colonne": [
+     "kad završiš blok pa pogledaš jednu sliku, mozak ima čemu da se raduje",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna slika posle svake sesije"
+   },
+   "tr": {
+    "nom": "ödül olarak sanat",
+    "accroche": "_her bloktan_ sonra _küçük_ bir ödül",
+    "colonne": [
+     "bir bloğu bitirip sonra bir tabloya bakmak beynine sabırsızlıkla bekleyeceği bir şey verir",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "her çalışma oturumundan sonra bir tablo"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/explique-voix.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "explain it out loud",
+    "accroche": "teach it to _an empty room_",
+    "colonne": [
+     "saying a topic out loud shows you what you don't know yet, and keeps you awake"
+    ],
+    "chute": "two minutes, no notes"
+   },
+   "bg": {
+    "nom": "обясни го на глас",
+    "accroche": "преподай го на _празна стая_",
+    "colonne": [
+     "да кажеш тема на глас показва какво още не знаеш и те държи буден"
+    ],
+    "chute": "две минути, без бележки"
+   },
+   "cs": {
+    "nom": "vysvětli to nahlas",
+    "accroche": "uč to _prázdný pokoj_",
+    "colonne": [
+     "říct téma nahlas ukáže, co ještě nevíš, a drží tě vzhůru"
+    ],
+    "chute": "dvě minuty, bez poznámek"
+   },
+   "de": {
+    "nom": "laut erklären",
+    "accroche": "erklär es _einem leeren raum_",
+    "colonne": [
+     "ein thema laut auszusprechen zeigt dir, was du noch nicht weißt, und hält dich wach"
+    ],
+    "chute": "zwei minuten, ohne notizen"
+   },
+   "el": {
+    "nom": "εξήγησέ το φωναχτά",
+    "accroche": "δίδαξέ το σε ένα _άδειο δωμάτιο_",
+    "colonne": [
+     "το να λες ένα θέμα φωναχτά δείχνει τι δεν ξέρεις ακόμα, και σε κρατά ξύπνιο"
+    ],
+    "chute": "δύο λεπτά, χωρίς σημειώσεις"
+   },
+   "es-419": {
+    "nom": "explicarlo en voz alta",
+    "accroche": "enséñaselo a _un cuarto vacío_",
+    "colonne": [
+     "decir un tema en voz alta te muestra lo que aún no sabes, y te mantiene despierto"
+    ],
+    "chute": "dos minutos, sin apuntes"
+   },
+   "fr": {
+    "nom": "l'expliquer à voix haute",
+    "accroche": "enseigne-le à _une pièce vide_",
+    "colonne": [
+     "dire un sujet à voix haute montre ce que tu ne sais pas encore, et te garde éveillé"
+    ],
+    "chute": "deux minutes, sans notes"
+   },
+   "hu": {
+    "nom": "magyarázd hangosan",
+    "accroche": "taníts egy _üres szobának_",
+    "colonne": [
+     "ha hangosan elmondasz egy témát, kiderül, mit nem tudsz még, és ébren is tart"
+    ],
+    "chute": "két perc, jegyzet nélkül"
+   },
+   "it": {
+    "nom": "spiegarlo ad alta voce",
+    "accroche": "spiegalo a _una stanza vuota_",
+    "colonne": [
+     "dire un argomento ad alta voce ti mostra cosa non sai ancora, e ti tiene sveglio"
+    ],
+    "chute": "due minuti, senza appunti"
+   },
+   "lv": {
+    "nom": "izskaidro skaļi",
+    "accroche": "iemāci to _tukšai istabai_",
+    "colonne": [
+     "tēmas skaļa izrunāšana parāda, ko vēl nezini, un notur tevi nomodā"
+    ],
+    "chute": "divas minūtes, bez piezīmēm"
+   },
+   "pt-BR": {
+    "nom": "explicar em voz alta",
+    "accroche": "ensine para _uma sala vazia_",
+    "colonne": [
+     "dizer um assunto em voz alta mostra o que você ainda não sabe, e mantém você acordado"
+    ],
+    "chute": "dois minutos, sem anotações"
+   },
+   "ro": {
+    "nom": "explică cu voce tare",
+    "accroche": "predă-i _unei camere goale_",
+    "colonne": [
+     "să spui un subiect cu voce tare îți arată ce nu știi încă și te ține treaz"
+    ],
+    "chute": "două minute, fără notițe"
+   },
+   "sr": {
+    "nom": "objasni naglas",
+    "accroche": "predaj _praznoj sobi_",
+    "colonne": [
+     "kad temu izgovoriš naglas, vidiš šta još ne znaš, a i ostaješ budan"
+    ],
+    "chute": "dva minuta, bez beleški"
+   },
+   "tr": {
+    "nom": "yüksek sesle anlat",
+    "accroche": "boş bir _odaya_ öğret",
+    "colonne": [
+     "bir konuyu yüksek sesle anlatmak henüz neyi bilmediğini gösterir ve seni uyanık tutar"
+    ],
+    "chute": "iki dakika, not yok"
+   }
+  }
+ ]
+}

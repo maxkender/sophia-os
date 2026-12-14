@@ -1,0 +1,241 @@
+{
+  "id": "ak-003",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+    "vues": 222300,
+    "publie_le": "2026-12-02",
+    "accroche": "make it big"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+  "titre": {
+    "en": "make it big",
+    "sr": "uspeti u velikom stilu",
+    "hu": "nagyban csinálni",
+    "it": "farcela in grande",
+    "pt-BR": "chegar lá com tudo",
+    "ro": "să reușești în mare",
+    "el": "να τα καταφέρεις σε μεγάλο επίπεδο"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #moodboard #rimowa",
+    "sr": "#niche #targetaudience #ferrari #moodboard #rimowa",
+    "hu": "#niche #targetaudience #ferrari #moodboard #rimowa",
+    "it": "#niche #targetaudience #ferrari #moodboard #rimowa",
+    "pt-BR": "#niche #targetaudience #ferrari #moodboard #rimowa",
+    "ro": "#niche #targetaudience #ferrari #moodboard #rimowa",
+    "el": "#niche #targetaudience #ferrari #moodboard #rimowa"
+  },
+  "musique": {
+    "titre": "original sound - LaVish✞",
+    "url": "https://www.tiktok.com/music/original-sound-lavish-7707354784277351181"
+  },
+  "images": {
+    "images/source/7714843101474475278/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 1
+    },
+    "images/source/7714843101474475278/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 2
+    },
+    "images/source/7714843101474475278/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 3
+    },
+    "images/source/7714843101474475278/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 4
+    },
+    "images/source/7714843101474475278/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 5
+    },
+    "images/source/7714843101474475278/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 6
+    },
+    "images/source/7714843101474475278/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 7
+    },
+    "images/source/7714843101474475278/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714843101474475278",
+      "slide": 8
+    },
+    "images/tableaux/gifford-isola-bella.jpg": {
+      "source": "Isola Bella in Lago Maggiore, Sanford Robinson Gifford (1871), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10945"
+    }
+  },
+  "notes": "Remake de son post à 222 k vues (02/12), ses 8 slides au pixel près. Sa carte bleue (slide 1) : son texte couvert d'un aplat de son bleu exact, réécrit dans chaque langue à son style (Arimo étroite, blanche, à gauche). Son tweet (slide 5) devient une carte de citation : nom, @ et avatar retirés par un aplat blanc, la phrase réécrite en Arimo noir. Sa slide 3 (la platine DJ) devient la slide Artura : « Isola Bella in Lago Maggiore » de Gifford (le Met, domaine public) avec « My 5 minutes of art a day: Artura. ». Federer en 8 (célébrité permise).",
+  "slides": [
+    {
+      "image": "images/source/7714843101474475278/1.jpg",
+      "aplat": {
+        "couleur": "#0103f8",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#ffffff",
+        "x": 91,
+        "taille": 72,
+        "etroit": 0.83,
+        "largeur": 600,
+        "interligne": 1.29,
+        "textes": {
+          "en": "Forget all the reasons why it won’t work and believe in the one reason why it will.",
+          "sr": "Zaboravi sve razloge zašto neće uspeti i veruj u jedan razlog zašto hoće.",
+          "hu": "Felejtsd el az összes okot, amiért nem fog sikerülni, és higgy abban az egyben, amiért igen.",
+          "it": "Dimentica tutti i motivi per cui non funzionerà e credi nell’unico motivo per cui funzionerà.",
+          "pt-BR": "Esqueça todos os motivos pelos quais não vai dar certo e acredite no único motivo pelo qual vai.",
+          "ro": "Uită toate motivele pentru care n-o să meargă și crede în singurul motiv pentru care o să meargă.",
+          "el": "Ξέχνα όλους τους λόγους που δεν θα πετύχει και πίστεψε στον έναν λόγο που θα πετύχει."
+        }
+      }
+    },
+    {
+      "image": "images/source/7714843101474475278/2.jpg"
+    },
+    {
+      "image": "images/source/7714843101474475278/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/gifford-isola-bella.jpg",
+        "cadre": [
+          0.55,
+          0.5,
+          0.7
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "My 5 minutes of art a day: Artura.",
+          "sr": "Mojih 5 minuta umetnosti dnevno: Artura.",
+          "hu": "Napi 5 perc művészet: az Artura.",
+          "it": "I miei 5 minuti d’arte al giorno: Artura.",
+          "pt-BR": "Meus 5 minutos de arte por dia: Artura.",
+          "ro": "Cele 5 minute de artă pe zi ale mele: Artura.",
+          "el": "Τα 5 λεπτά τέχνης μου την ημέρα: Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7714843101474475278/4.jpg"
+    },
+    {
+      "image": "images/source/7714843101474475278/5.jpg",
+      "aplat": {
+        "couleur": "#fefefe",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#0f1419",
+        "x": 52,
+        "taille": 60,
+        "largeur": 978,
+        "interligne": 1.3,
+        "textes": {
+          "en": "worst case scenario I’ll make it. best case scenario I’ll make it big.",
+          "sr": "u najgorem slučaju uspeću. u najboljem slučaju uspeću u velikom stilu.",
+          "hu": "legrosszabb esetben is megcsinálom. legjobb esetben nagyban csinálom meg.",
+          "it": "nel peggiore dei casi ce la farò. nel migliore dei casi ce la farò in grande.",
+          "pt-BR": "na pior das hipóteses eu chego lá. na melhor das hipóteses eu chego lá com tudo.",
+          "ro": "în cel mai rău caz o să reușesc. în cel mai bun caz o să reușesc în mare.",
+          "el": "στη χειρότερη περίπτωση θα τα καταφέρω. στην καλύτερη θα τα καταφέρω σε μεγάλο επίπεδο."
+        }
+      }
+    },
+    {
+      "image": "images/source/7714843101474475278/6.jpg",
+      "flous": [
+        [
+          140,
+          1005,
+          125,
+          55
+        ],
+        [
+          140,
+          1005,
+          125,
+          55
+        ],
+        [
+          112,
+          1066,
+          585,
+          42
+        ],
+        [
+          112,
+          1066,
+          585,
+          42
+        ],
+        [
+          112,
+          1066,
+          585,
+          42
+        ],
+        [
+          660,
+          1068,
+          130,
+          40
+        ],
+        [
+          660,
+          1068,
+          130,
+          40
+        ],
+        [
+          660,
+          1068,
+          130,
+          40
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7714843101474475278/7.jpg"
+    },
+    {
+      "image": "images/source/7714843101474475278/8.jpg",
+      "flous": [
+        [
+          705,
+          1080,
+          60,
+          40
+        ]
+      ]
+    }
+  ]
+}

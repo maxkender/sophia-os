@@ -1,0 +1,387 @@
+{
+ "id": "bn-042",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7708629737287044359",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7708629737287044359",
+  "vues": 79200,
+  "publie_le": "2026-11-16",
+  "accroche": "6 RULES FOR MEN."
+ },
+ "titre": {
+  "en": "6 rules for men",
+  "hu": "6 szabály férfiaknak",
+  "it": "6 regole per uomini",
+  "de": "6 regeln für männer",
+  "el": "6 κανόνες για άντρες",
+  "ro": "6 reguli pentru bărbați",
+  "tr": "erkekler için 6 kural",
+  "es-419": "6 reglas para hombres",
+  "pl": "6 zasad dla mężczyzn",
+  "sr": "6 pravila za muškarce"
+ },
+ "legendes": {
+  "en": "which one do you need to hear today? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "hu": "melyiket kellett ma hallanod? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "it": "quale ti serviva sentire oggi? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "de": "welche musstest du heute hören? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "el": "ποιον χρειαζόσουν να ακούσεις σήμερα; #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "ro": "pe care aveai nevoie s-o auzi azi? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "tr": "bugün hangisini duymaya ihtiyacın vardı? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "es-419": "¿cuál necesitabas escuchar hoy? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "pl": "którą musiałeś dziś usłyszeć? #menrules #discipline #selfimprovement #tipsformen #masculinity",
+  "sr": "koje si danas trebao da čuješ? #menrules #discipline #selfimprovement #tipsformen #masculinity"
+ },
+ "musique": {
+  "titre": "Keep On Winning",
+  "url": "https://www.tiktok.com/music/keep-on-winning-7686584884982269978"
+ },
+ "notes": "Remake (0986, la règle du 6/12) du post prouvé « 6 RULES FOR MEN. » de @built.not.born61 (79,2 k vues, 2026-11-16) : même accroche, même structure (couverture, 6 règles, fin), son son, nos images (Seedream) et nos mots. Sa règle « Protect your attention » laisse la place à la slide Calyra (conseil 3 : « Own your body », pods/CALYRA.md). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-42.png",
+   "en": {
+    "titre": "6 RULES FOR MEN."
+   },
+   "hu": {
+    "titre": "6 SZABÁLY\nFÉRFIAKNAK."
+   },
+   "it": {
+    "titre": "6 REGOLE\nPER UOMINI."
+   },
+   "de": {
+    "titre": "6 REGELN\nFÜR MÄNNER."
+   },
+   "el": {
+    "titre": "6 ΚΑΝΟΝΕΣ\nΓΙΑ ΑΝΤΡΕΣ."
+   },
+   "ro": {
+    "titre": "6 REGULI\nPENTRU BĂRBAȚI."
+   },
+   "tr": {
+    "titre": "ERKEKLER İÇİN\n6 KURAL."
+   },
+   "es-419": {
+    "titre": "6 REGLAS\nPARA HOMBRES."
+   },
+   "pl": {
+    "titre": "6 ZASAD\nDLA MĘŻCZYZN."
+   },
+   "sr": {
+    "titre": "6 PRAVILA\nZA MUŠKARCE."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/couple.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "1. Never make a woman your purpose",
+    "texte": "A relationship should add to your life, not become the only reason for it."
+   },
+   "hu": {
+    "titre": "1. Ne egy nő legyen a célod",
+    "texte": "Egy kapcsolat gazdagítsa az életed, ne az legyen az egyetlen értelme."
+   },
+   "it": {
+    "titre": "1. Una donna non è il tuo scopo",
+    "texte": "Una relazione deve arricchire la tua vita, non diventarne l'unica ragione."
+   },
+   "de": {
+    "titre": "1. Mach keine Frau zu deinem Sinn",
+    "texte": "Eine Beziehung soll dein Leben bereichern, nicht sein einziger Grund werden."
+   },
+   "el": {
+    "titre": "1. Μην κάνεις μια γυναίκα σκοπό σου",
+    "texte": "Μια σχέση πρέπει να προσθέτει στη ζωή σου, όχι να γίνεται ο μόνος λόγος της."
+   },
+   "ro": {
+    "titre": "1. O femeie nu e scopul tău",
+    "texte": "O relație ar trebui să-ți completeze viața, nu să devină singurul ei motiv."
+   },
+   "tr": {
+    "titre": "1. Bir kadını amacın yapma",
+    "texte": "Bir ilişki hayatına bir şey katmalı, hayatının tek sebebi olmamalı."
+   },
+   "es-419": {
+    "titre": "1. Una mujer no es tu propósito",
+    "texte": "Una relación debe sumar a tu vida, no convertirse en su única razón."
+   },
+   "pl": {
+    "titre": "1. Kobieta to nie twój cel",
+    "texte": "Związek ma dodawać coś do twojego życia, a nie być jego jedynym powodem."
+   },
+   "sr": {
+    "titre": "1. Žena nije tvoja svrha",
+    "texte": "Veza treba da dopuni tvoj život, a ne da postane njegov jedini razlog."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-manteau.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "2. Learn to walk away",
+    "texte": "Not every battle deserves your energy. Leave what keeps costing you your peace."
+   },
+   "hu": {
+    "titre": "2. Tanulj meg továbblépni",
+    "texte": "Nem minden csata érdemli meg az energiádat. Hagyd ott, ami folyton a nyugalmadba kerül."
+   },
+   "it": {
+    "titre": "2. Impara ad andartene",
+    "texte": "Non ogni battaglia merita la tua energia. Lascia ciò che continua a costarti la pace."
+   },
+   "de": {
+    "titre": "2. Lern zu gehen",
+    "texte": "Nicht jeder Kampf verdient deine Energie. Verlass, was dich immer wieder deinen Frieden kostet."
+   },
+   "el": {
+    "titre": "2. Μάθε να φεύγεις",
+    "texte": "Δεν αξίζει κάθε μάχη την ενέργειά σου. Άφησε ό,τι σου κοστίζει συνέχεια την ηρεμία σου."
+   },
+   "ro": {
+    "titre": "2. Învață să pleci",
+    "texte": "Nu orice luptă îți merită energia. Lasă ce te tot costă liniștea."
+   },
+   "tr": {
+    "titre": "2. Gitmeyi öğren",
+    "texte": "Her savaş enerjini hak etmez. Huzurunu sürekli bozan şeyi bırak."
+   },
+   "es-419": {
+    "titre": "2. Aprende a irte",
+    "texte": "No toda batalla merece tu energía. Deja lo que siempre te cuesta tu paz."
+   },
+   "pl": {
+    "titre": "2. Naucz się odchodzić",
+    "texte": "Nie każda walka jest warta twojej energii. Odpuść to, co ciągle kosztuje cię spokój."
+   },
+   "sr": {
+    "titre": "2. Nauči da odeš",
+    "texte": "Ne zaslužuje svaka bitka tvoju energiju. Ostavi ono što te stalno košta mira."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Own your body",
+    "texte": "Your body shows your habits. Snap your meals on the Calyra app and see how much protein you really eat."
+   },
+   "hu": {
+    "titre": "3. Vállald a tested",
+    "texte": "A tested a szokásaidat mutatja. Fotózd le az étkezéseidet a Calyra alkalmazásban, és nézd meg, mennyi fehérjét eszel valójában."
+   },
+   "it": {
+    "titre": "3. Prenditi cura del corpo",
+    "texte": "Il tuo corpo mostra le tue abitudini. Fotografa i pasti nell'app Calyra e scopri quante proteine mangi davvero."
+   },
+   "de": {
+    "titre": "3. Steh zu deinem Körper",
+    "texte": "Dein Körper zeigt deine Gewohnheiten. Fotografier deine Mahlzeiten in der Calyra-App und sieh, wie viel Protein du wirklich isst."
+   },
+   "el": {
+    "titre": "3. Φρόντισε το σώμα σου",
+    "texte": "Το σώμα σου δείχνει τις συνήθειές σου. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες πόση πρωτεΐνη τρως."
+   },
+   "ro": {
+    "titre": "3. Asumă-ți corpul",
+    "texte": "Corpul îți arată obiceiurile. Fotografiază-ți mesele în aplicația Calyra și vezi câte proteine mănânci de fapt."
+   },
+   "tr": {
+    "titre": "3. Bedenine sahip çık",
+    "texte": "Bedenin alışkanlıklarını gösterir. Öğünlerinin fotoğrafını Calyra uygulaması ile çek, gerçekte ne kadar protein yediğini gör."
+   },
+   "es-419": {
+    "titre": "3. Hazte cargo de tu cuerpo",
+    "texte": "Tu cuerpo muestra tus hábitos. Tómale foto a tus comidas en la app Calyra y mira cuánta proteína comes de verdad."
+   },
+   "pl": {
+    "titre": "3. Zadbaj o swoje ciało",
+    "texte": "Twoje ciało pokazuje twoje nawyki. Rób zdjęcia posiłków w aplikacji Calyra i zobacz, ile białka naprawdę jesz."
+   },
+   "sr": {
+    "titre": "3. Brini o svom telu",
+    "texte": "Tvoje telo pokazuje tvoje navike. Slikaj obroke u aplikaciji Calyra i vidi koliko proteina zaista jedeš."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-banc.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "4. Stay disciplined",
+    "texte": "Motivation fades. Build routines that keep you moving even on the days you don't feel like it."
+   },
+   "hu": {
+    "titre": "4. Maradj fegyelmezett",
+    "texte": "A motiváció elmúlik. Építs rutinokat, amik akkor is visznek, amikor nincs kedved."
+   },
+   "it": {
+    "titre": "4. Resta disciplinato",
+    "texte": "La motivazione passa. Crea routine che ti fanno andare avanti anche quando non ne hai voglia."
+   },
+   "de": {
+    "titre": "4. Bleib diszipliniert",
+    "texte": "Motivation vergeht. Bau Routinen, die dich auch an Tagen ohne Lust weitertragen."
+   },
+   "el": {
+    "titre": "4. Μείνε πειθαρχημένος",
+    "texte": "Το κίνητρο σβήνει. Χτίσε ρουτίνες που σε κρατούν σε κίνηση ακόμα κι όταν δεν έχεις όρεξη."
+   },
+   "ro": {
+    "titre": "4. Rămâi disciplinat",
+    "texte": "Motivația trece. Construiește rutine care te țin în mișcare și în zilele fără chef."
+   },
+   "tr": {
+    "titre": "4. Disiplinli kal",
+    "texte": "Motivasyon geçer. Canının istemediği günlerde bile seni yürüten rutinler kur."
+   },
+   "es-419": {
+    "titre": "4. Mantente disciplinado",
+    "texte": "La motivación se va. Crea rutinas que te sigan moviendo incluso los días sin ganas."
+   },
+   "pl": {
+    "titre": "4. Bądź zdyscyplinowany",
+    "texte": "Motywacja mija. Zbuduj rutyny, które poniosą cię nawet w dni bez chęci."
+   },
+   "sr": {
+    "titre": "4. Ostani disciplinovan",
+    "texte": "Motivacija prolazi. Napravi rutine koje te guraju i danima kad ti se ne da."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/portefeuille.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "5. Have your own money",
+    "texte": "Depending on others limits your choices. Build skills, learn money and work toward independence."
+   },
+   "hu": {
+    "titre": "5. Legyen saját pénzed",
+    "texte": "Ha másoktól függsz, kevesebb a választásod. Szerezz tudást, értsd a pénzt, és dolgozz a függetlenségedért."
+   },
+   "it": {
+    "titre": "5. Abbi i tuoi soldi",
+    "texte": "Dipendere dagli altri limita le tue scelte. Impara competenze, capisci il denaro e lavora per essere indipendente."
+   },
+   "de": {
+    "titre": "5. Hab dein eigenes Geld",
+    "texte": "Abhängigkeit schränkt deine Entscheidungen ein. Lern Fähigkeiten, versteh Geld und arbeite auf Unabhängigkeit hin."
+   },
+   "el": {
+    "titre": "5. Έχε δικά σου λεφτά",
+    "texte": "Η εξάρτηση περιορίζει τις επιλογές σου. Μάθε δεξιότητες, κατάλαβε τα χρήματα και δούλεψε για την ανεξαρτησία σου."
+   },
+   "ro": {
+    "titre": "5. Ai banii tăi",
+    "texte": "Dependența îți limitează alegerile. Învață abilități, înțelege banii și muncește pentru independență."
+   },
+   "tr": {
+    "titre": "5. Kendi paran olsun",
+    "texte": "Başkalarına bağımlı olmak seçeneklerini kısıtlar. Beceri edin, parayı anla ve bağımsızlık için çalış."
+   },
+   "es-419": {
+    "titre": "5. Ten tu propio dinero",
+    "texte": "Depender de otros limita tus opciones. Aprende habilidades, entiende el dinero y trabaja por tu independencia."
+   },
+   "pl": {
+    "titre": "5. Miej własne pieniądze",
+    "texte": "Zależność od innych ogranicza wybory. Ucz się umiejętności, zrozum pieniądze i pracuj na niezależność."
+   },
+   "sr": {
+    "titre": "5. Imaj svoj novac",
+    "texte": "Zavisnost od drugih ti sužava izbore. Uči veštine, razumi novac i radi na nezavisnosti."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-debout.png",
+   "mode": "objet",
+   "taille": 560,
+   "en": {
+    "titre": "6. Take responsibility",
+    "texte": "You can't control every situation, but you control how you respond. Own your mistakes and move on."
+   },
+   "hu": {
+    "titre": "6. Vállalj felelősséget",
+    "texte": "Nem irányíthatsz minden helyzetet, de azt igen, hogyan reagálsz. Vállald a hibáidat, és lépj tovább."
+   },
+   "it": {
+    "titre": "6. Prenditi le tue responsabilità",
+    "texte": "Non controlli ogni situazione, ma controlli come reagisci. Ammetti i tuoi errori e vai avanti."
+   },
+   "de": {
+    "titre": "6. Übernimm Verantwortung",
+    "texte": "Du kontrollierst nicht jede Situation, aber deine Reaktion. Steh zu deinen Fehlern und mach weiter."
+   },
+   "el": {
+    "titre": "6. Ανάλαβε την ευθύνη",
+    "texte": "Δεν ελέγχεις κάθε κατάσταση, αλλά ελέγχεις πώς αντιδράς. Παραδέξου τα λάθη σου και προχώρα."
+   },
+   "ro": {
+    "titre": "6. Asumă-ți responsabilitatea",
+    "texte": "Nu controlezi orice situație, dar controlezi cum reacționezi. Asumă-ți greșelile și mergi mai departe."
+   },
+   "tr": {
+    "titre": "6. Sorumluluk al",
+    "texte": "Her durumu kontrol edemezsin ama nasıl tepki vereceğini edersin. Hatalarını sahiplen ve yoluna devam et."
+   },
+   "es-419": {
+    "titre": "6. Hazte responsable",
+    "texte": "No controlas cada situación, pero sí cómo respondes. Asume tus errores y sigue adelante."
+   },
+   "pl": {
+    "titre": "6. Bierz odpowiedzialność",
+    "texte": "Nie kontrolujesz każdej sytuacji, ale kontrolujesz reakcję. Przyznaj się do błędów i idź dalej."
+   },
+   "sr": {
+    "titre": "6. Preuzmi odgovornost",
+    "texte": "Ne kontrolišeš svaku situaciju, ali kontrolišeš kako reaguješ. Priznaj greške i idi dalje."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-10.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

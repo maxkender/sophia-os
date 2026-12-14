@@ -3,6 +3,7 @@
  * posts du lundi, et la phrase à envoyer au posteur s'il est en retard. Rien
  * ici ne touche la base.
  */
+import { CONSIGNE_WARMUP } from "@/features/onboarding/consigneWarmup";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
 
 import { FOLLOWS_WARMUP } from "../cohorte/dashboardHm";
@@ -96,11 +97,11 @@ export function phrasePosteur(
     case "tiktok":
       return `${bonjour} ${compte} isn't created on TikTok yet. Please create it today, then press "Start warmup" in the OS. ${fin}`;
     case "start":
-      return `${bonjour} Please press "Start warmup" in the OS for ${compte} today, then warm it up: scroll at least 10 minutes a day, like and follow accounts in your niche. ${fin}`;
+      return `${bonjour} Please press "Start warmup" in the OS for ${compte} today. ${CONSIGNE_WARMUP} ${fin}`;
     case "warmup":
-      return `${bonjour} The warm-up on ${compte} hasn't started yet: scroll at least 10 minutes a day, like and follow accounts in your niche. No warm-up = no pay. ${fin}`;
+      return `${bonjour} The warm-up on ${compte} hasn't started yet. ${CONSIGNE_WARMUP} No warm-up = no pay. ${fin}`;
     case "exigences":
-      return `${bonjour} Before Monday, on ${compte}: follow at least ${FOLLOWS_WARMUP} accounts (you have ${e.follows ?? 0}). ${fin}`;
+      return `${bonjour} Before Monday, on ${compte}: follow ${FOLLOWS_WARMUP} accounts (you have ${e.follows ?? 0}). ${fin}`;
     default:
       return null;
   }

@@ -1,0 +1,604 @@
+{
+ "id": "rn-037",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798",
+  "vues": 139600,
+  "publie_le": "2026-11-27",
+  "accroche": "clean meals inspo"
+ },
+ "titre": {
+  "en": "clean meals inspo",
+  "hu": "tiszta étkezés inspó",
+  "sr": "inspiracija za čiste obroke",
+  "it": "idee pasti sani",
+  "ro": "idei de mese curate",
+  "pt-BR": "inspiração de refeições limpas",
+  "tr": "temiz beslenme ilhamı"
+ },
+ "legendes": {
+  "en": "clean meals inspo 🎍💆🏾‍♀️ #cleaneats #mealinspo #food",
+  "hu": "tiszta étkezés inspó 🎍💆🏾‍♀️ #tisztaétkezés #ételinspiráció #étel",
+  "sr": "inspiracija za čiste obroke 🎍💆🏾‍♀️ #čistaishrana #inspiracijazaobroke #hrana",
+  "it": "idee pasti sani 🎍💆🏾‍♀️ #mangiaresano #ideepasti #cibo",
+  "ro": "idei de mese curate 🎍💆🏾‍♀️ #mancatcurat #ideimese #mancare",
+  "pt-BR": "inspiração de refeições limpas 🎍💆🏾‍♀️ #alimentacaolimpa #inspiracaoderefeicoes #comida",
+  "tr": "temiz beslenme ilhamı 🎍💆🏾‍♀️ #temizbeslenme #yemekilhamı #yemek"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798"
+ },
+ "notes": "Remake du post « clean meals inspo » de @whychloex (139,6 k vues, 27/11, posts prouvés de l'OS) : une couverture en trois photos, puis quatre bols avec leurs ingrédients. SANS IA : ses slides au pixel près ; sur sa couverture, ses deux photos d'elle (son visage, sa silhouette) remplacées par deux photos de la banque de l'OS (des palmiers de nuit, une prairie au matin), son émoji gardé dans la légende ; ses textes effacés par retouche et réécrits en Figtree / TikTok Sans dans les 7 langues ; les marques de deux sachets floutées. Sa 6e slide (la capture d'une autre appli) n'est PAS reprise : la page Calyra la remplace, à la fin.",
+ "images": {
+  "images/source/7712877903616150798/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798",
+   "slide": 1
+  },
+  "images/source/7712877903616150798/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798",
+   "slide": 2
+  },
+  "images/source/7712877903616150798/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798",
+   "slide": 3
+  },
+  "images/source/7712877903616150798/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798",
+   "slide": 4
+  },
+  "images/source/7712877903616150798/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@whychloex/photo/7712877903616150798",
+   "slide": 5
+  },
+  "images/banque/palmiers-nuit.jpg": {
+   "source": "banque",
+   "banque": "55b36320-ed75-4037-a107-8266965028cd"
+  },
+  "images/banque/prairie-matin.jpg": {
+   "source": "banque",
+   "banque": "23f2f5d4-db72-4995-bfe9-1ee66f26e4a7"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712877903616150798/1.jpg",
+   "zones": [
+    {
+     "id": "photo2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      639
+     ],
+     "src": "images/banque/palmiers-nuit.jpg"
+    },
+    {
+     "id": "photo3",
+     "type": "image",
+     "box": [
+      0,
+      1280,
+      1080,
+      640
+     ],
+     "src": "images/banque/prairie-matin.jpg"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      240,
+      884,
+      600,
+      220
+     ],
+     "align": "centre",
+     "taille": 46.7,
+     "pas": 1.22,
+     "trait": 0.02
+    }
+   ],
+   "en": {
+    "couv": "clean\nmeals\ninspo"
+   },
+   "hu": {
+    "couv": "tiszta\nétkezés\ninspó"
+   },
+   "sr": {
+    "couv": "inspiracija\nza čiste\nobroke"
+   },
+   "it": {
+    "couv": "idee\npasti\nsani"
+   },
+   "ro": {
+    "couv": "idei de\nmese\ncurate"
+   },
+   "pt-BR": {
+    "couv": "inspiração\nde refeições\nlimpas"
+   },
+   "tr": {
+    "couv": "temiz\nbeslenme\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7712877903616150798/2.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      262,
+      1183,
+      552,
+      120
+     ],
+     "ecrire": [
+      208,
+      1194,
+      660,
+      118
+     ],
+     "taille": 47.2,
+     "pas": 1.19,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "tomatoes, cucumber, red\npepper + feta"
+   },
+   "hu": {
+    "s": "paradicsom, uborka, piros paprika + feta"
+   },
+   "sr": {
+    "s": "paradajz, krastavac, crvena paprika + feta"
+   },
+   "it": {
+    "s": "pomodori, cetriolo, peperone rosso + feta"
+   },
+   "ro": {
+    "s": "roșii, castravete, ardei roșu + feta"
+   },
+   "pt-BR": {
+    "s": "tomate, pepino, pimentão vermelho + feta"
+   },
+   "tr": {
+    "s": "domates, salatalık, kırmızı biber + feta"
+   }
+  },
+  {
+   "image": "images/source/7712877903616150798/3.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      256,
+      866,
+      568,
+      125
+     ],
+     "ecrire": [
+      210,
+      877,
+      660,
+      123
+     ],
+     "taille": 48.9,
+     "pas": 1.21,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "yogurt, raspberries,\nblueberries, chia + honey"
+   },
+   "hu": {
+    "s": "joghurt, málna, áfonya, chia + méz"
+   },
+   "sr": {
+    "s": "jogurt, maline, borovnice, čija + med"
+   },
+   "it": {
+    "s": "yogurt, lamponi, mirtilli, chia + miele"
+   },
+   "ro": {
+    "s": "iaurt, zmeură, afine, chia + miere"
+   },
+   "pt-BR": {
+    "s": "iogurte, framboesas, mirtilos, chia + mel"
+   },
+   "tr": {
+    "s": "yoğurt, ahududu, yaban mersini, chia + bal"
+   }
+  },
+  {
+   "image": "images/source/7712877903616150798/4.jpg",
+   "zones": [
+    {
+     "id": "flou1",
+     "type": "flou",
+     "box": [
+      425,
+      1060,
+      100,
+      110
+     ]
+    },
+    {
+     "id": "flou2",
+     "type": "flou",
+     "box": [
+      430,
+      1258,
+      145,
+      30
+     ]
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      224,
+      858,
+      627,
+      120
+     ],
+     "ecrire": [
+      207,
+      869,
+      660,
+      127
+     ],
+     "taille": 50.7,
+     "pas": 1.2,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "tuna, rice, egg, tomatoes +\navocado"
+   },
+   "hu": {
+    "s": "tonhal, rizs, tojás, paradicsom + avokádó"
+   },
+   "sr": {
+    "s": "tunjevina, pirinač, jaje, paradajz + avokado"
+   },
+   "it": {
+    "s": "tonno, riso, uovo, pomodori + avocado"
+   },
+   "ro": {
+    "s": "ton, orez, ou, roșii + avocado"
+   },
+   "pt-BR": {
+    "s": "atum, arroz, ovo, tomate + abacate"
+   },
+   "tr": {
+    "s": "ton balığı, pirinç, yumurta, domates + avokado"
+   }
+  },
+  {
+   "image": "images/source/7712877903616150798/5.jpg",
+   "zones": [
+    {
+     "id": "flou1",
+     "type": "flou",
+     "box": [
+      712,
+      1122,
+      90,
+      42
+     ]
+    },
+    {
+     "id": "flou2",
+     "type": "flou",
+     "box": [
+      712,
+      1186,
+      124,
+      28
+     ]
+    },
+    {
+     "id": "flou3",
+     "type": "flou",
+     "box": [
+      712,
+      1276,
+      130,
+      22
+     ]
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      263,
+      853,
+      552,
+      119
+     ],
+     "ecrire": [
+      209,
+      864,
+      660,
+      116
+     ],
+     "taille": 45.4,
+     "pas": 1.23,
+     "graisse": 500,
+     "trait": 0.03,
+     "efface": "plein"
+    }
+   ],
+   "en": {
+    "s": "hummus, falafel, quinoa\ntabbouleh + pomegranate"
+   },
+   "hu": {
+    "s": "humusz, falafel, quinoás tabulé + gránátalma"
+   },
+   "sr": {
+    "s": "humus, falafel, tabule od kinoe + nar"
+   },
+   "it": {
+    "s": "hummus, falafel, tabbouleh di quinoa + melagrana"
+   },
+   "ro": {
+    "s": "humus, falafel, tabbouleh cu quinoa + rodie"
+   },
+   "pt-BR": {
+    "s": "homus, falafel, tabule de quinoa + romã"
+   },
+   "tr": {
+    "s": "humus, falafel, kinoalı tabule + nar"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

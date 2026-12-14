@@ -17,7 +17,10 @@
     "es-419": "cómo recargar tu energía (según la neurociencia)",
     "en": "how to recharge your energy (according to neuroscience)",
     "cs": "jak si dobít energii (podle neurovědy)",
-    "pl": "jak naładować energię (według neuronauki)"
+    "pl": "jak naładować energię (według neuronauki)",
+    "sr": "kako da napuniš energiju (prema neuronauci)",
+    "el": "πώς να ξαναγεμίσεις την ενεργεια (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "enerjini nasıl yeni̇lersi̇n (sinirbilime göre)"
   },
   "legendes": {
     "es": "#descanso #energia #detox #productividad #mente",
@@ -30,7 +33,10 @@
     "es-419": "#descanso #energia #detox #productividad #mente",
     "en": "#rest #energy #detox #productivity #mind",
     "cs": "#odpocinek #energie #detox #produktivita #mysl",
-    "pl": "#odpoczynek #energia #detox #produktywnosc #umysl"
+    "pl": "#odpoczynek #energia #detox #produktywnosc #umysl",
+    "sr": "#odmor #energija #detoks #produktivnost #um",
+    "el": "#ξεκούραση #ενέργεια #detox #παραγωγικότητα #μυαλό",
+    "tr": "#dinlenme #enerji #detoks #verimlilik #zihin"
   },
   "musique": {
     "titre": "original sound - Lock-In System™",
@@ -114,6 +120,21 @@
         "haut": "jak naładować",
         "mot": "ENERGIĘ",
         "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da napuniš",
+        "mot": "ENERGIJU",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να ξαναγεμίσεις την",
+        "mot": "ΕΝΕΡΓΕΙΑ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "enerjini nasıl",
+        "mot": "YENİLERSİN",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -194,8 +215,8 @@
       "en": {
         "titre": "you're not resting.",
         "paragraphes": [
-          "you end the day exhausted and lie down with your phone. an hour later, **you're just as tired**.",
-          "scrolling **isn't rest**: your attention keeps working, jumping from one video to another.",
+          "you finish the day exhausted and lie down with your phone. an hour later, **you're just as tired**.",
+          "scrolling **isn't rest**: your attention keeps working, jumping from one video to the next.",
           "your brain needs **a different kind of break**."
         ]
       },
@@ -213,6 +234,30 @@
           "kończysz dzień bez sił i kładziesz się z telefonem. godzinę później **czujesz się tak samo**.",
           "scrollowanie **to nie odpoczynek**: uwaga dalej pracuje, skacząc z filmu na film.",
           "twój mózg potrzebuje **innego rodzaju przerwy**."
+        ]
+      },
+      "sr": {
+        "titre": "ne odmaraš se.",
+        "paragraphes": [
+          "završiš dan iscrpljen i legneš sa telefonom. sat kasnije **isto si umoran**.",
+          "skrolovanje **nije odmor**: tvoja pažnja i dalje radi, skače sa snimka na snimak.",
+          "tvom mozgu treba **druga vrsta pauze**."
+        ]
+      },
+      "el": {
+        "titre": "δεν ξεκουράζεσαι.",
+        "paragraphes": [
+          "τελειώνεις τη μέρα εξαντλημένος και ξαπλώνεις με το κινητό. μία ώρα μετά, **είσαι το ίδιο κουρασμένος**.",
+          "το scroll **δεν είναι ξεκούραση**: η προσοχή σου συνεχίζει να δουλεύει, πηδώντας από βίντεο σε βίντεο.",
+          "ο εγκέφαλός σου χρειάζεται **άλλο είδος διαλείμματος**."
+        ]
+      },
+      "tr": {
+        "titre": "dinlenmiyorsun.",
+        "paragraphes": [
+          "günü bitkin bitirip telefonla uzanıyorsun. bir saat sonra **hâlâ aynı yorgunluktasın**.",
+          "kaydırmak **dinlenme değil**: dikkatin çalışmaya devam ediyor, videodan videoya atlıyor.",
+          "beynin **başka türlü bir moladan** yana."
         ]
       }
     },
@@ -293,9 +338,9 @@
       "en": {
         "titre": "nature recharges",
         "paragraphes": [
-          "at the university of michigan, people did an attention test, walked **for an hour** in a park or in the city, and repeated it.",
+          "at the university of michigan, people took an attention test, walked **an hour** in a park or in the city, and took it again.",
           "after the park, **they did better**. after the city, they didn't.",
-          "a walk among trees **recharges your attention**."
+          "a walk with trees **recharges your attention**."
         ]
       },
       "cs": {
@@ -312,6 +357,30 @@
           "na uniwersytecie michigan ludzie zrobili test uwagi, spacerowali **godzinę** po parku albo po mieście i powtórzyli test.",
           "po parku **poszło im lepiej**. po mieście nie.",
           "spacer wśród drzew **ładuje uwagę**."
+        ]
+      },
+      "sr": {
+        "titre": "priroda puni",
+        "paragraphes": [
+          "na univerzitetu mičigen ljudi su radili test pažnje, šetali **sat vremena** parkom ili gradom i ponovo radili test.",
+          "posle parka **bilo je bolje**. posle grada, ne.",
+          "šetnja kroz drveće **puni tvoju pažnju**."
+        ]
+      },
+      "el": {
+        "titre": "η φύση γεμίζει",
+        "paragraphes": [
+          "στο πανεπιστήμιο του μίσιγκαν, άνθρωποι έκαναν ένα τεστ προσοχής, περπάτησαν **μία ώρα** σε πάρκο ή στην πόλη και το επανέλαβαν.",
+          "μετά το πάρκο, **τα πήγαν καλύτερα**. μετά την πόλη, όχι.",
+          "μια βόλτα με δέντρα **ξαναγεμίζει την προσοχή σου**."
+        ]
+      },
+      "tr": {
+        "titre": "doğa yeniler",
+        "paragraphes": [
+          "michigan üniversitesinde insanlar bir dikkat testi yaptı, **bir saat** parkta ya da şehirde yürüdü ve testi tekrarladı.",
+          "parktan sonra **daha iyi yaptılar**. şehirden sonra yapmadılar.",
+          "ağaçlı bir yürüyüş **dikkatini yeniler**."
         ]
       }
     },
@@ -391,7 +460,7 @@
         "paragraphes": [
           "resting isn't doing nothing: it's **doing something different**.",
           "i swapped the first scroll of the day for **a short lesson in the Sophia app**: 10 minutes and a quiz at the end.",
-          "**then, phone away**. and i head outside."
+          "**then, phone away**. and i go outside."
         ]
       },
       "cs": {
@@ -408,6 +477,30 @@
           "odpoczynek to nie nicnierobienie: to **robienie czegoś innego**.",
           "pierwsze scrollowanie dnia zastępuję **krótką lekcją w aplikacji Sophia**: 10 minut i quiz na końcu.",
           "**potem telefon na bok**. i wychodzę na zewnątrz."
+        ]
+      },
+      "sr": {
+        "titre": "pauza koja te puni",
+        "paragraphes": [
+          "odmor nije ne raditi ništa: to je **raditi nešto drugo**.",
+          "ja sam prvo skrolovanje dana zamenio **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz na kraju.",
+          "**pa telefon sklonim**. i izađem napolje."
+        ]
+      },
+      "el": {
+        "titre": "ένα διάλειμμα που γεμίζει",
+        "paragraphes": [
+          "το να ξεκουραστείς δεν είναι να μην κάνεις τίποτα: είναι **να κάνεις κάτι διαφορετικό**.",
+          "εγώ άλλαξα το πρώτο scroll της ημέρας με **ένα σύντομο μάθημα στην εφαρμογή Sophia**: 10 λεπτά και ένα κουίζ στο τέλος.",
+          "**μετά, το κινητό μακριά**. και βγαίνω έξω."
+        ]
+      },
+      "tr": {
+        "titre": "seni dolduran bir mola",
+        "paragraphes": [
+          "dinlenmek hiçbir şey yapmamak değil: **farklı bir şey yapmak**.",
+          "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: 10 dakika ve sonunda bir test.",
+          "**sonra telefon uzakta**. ve dışarı çıkıyorum."
         ]
       }
     },
@@ -491,7 +584,7 @@
         "paragraphes": [
           "psychologist **sabine sonnentag** has studied it for years: people who **stop thinking about work** at the end of the day feel better the next one.",
           "and short breaks count too: in 2011, in illinois, **stepping away for a moment** from a long task helped keep attention up.",
-          "set an hour after which **you don't check email**."
+          "set a time after which **you don't check email**."
         ]
       },
       "cs": {
@@ -508,6 +601,30 @@
           "psycholożka **sabine sonnentag** bada to od lat: kto **przestaje myśleć o pracy** po jej zakończeniu, następnego dnia czuje się lepiej.",
           "krótkie przerwy też się liczą: w 2011 roku w illinois **chwilowe oderwanie się** od długiego zadania pomogło utrzymać uwagę.",
           "wyznacz godzinę, po której **nie sprawdzasz maila**."
+        ]
+      },
+      "sr": {
+        "titre": "isključi se.",
+        "paragraphes": [
+          "psihološkinja **sabine sonentag** to proučava godinama: ko **prestane da misli na posao** na kraju dana, sutradan se bolje oseća.",
+          "i kratke pauze se računaju: 2011. u ilinoisu, **kratko odmicanje** od dugog zadatka pomoglo je da se zadrži pažnja.",
+          "odredi sat posle kog **ne gledaš mejl**."
+        ]
+      },
+      "el": {
+        "titre": "αποσυνδέσου.",
+        "paragraphes": [
+          "η ψυχολόγος **ζαμπίνε ζόνενταγκ** το μελετά χρόνια: όποιος **σταματά να σκέφτεται τη δουλειά** στο τέλος της μέρας νιώθει καλύτερα την επόμενη.",
+          "και τα σύντομα διαλείμματα μετράνε: το 2011, στο ιλινόις, **το να απομακρυνθείς λίγο** από μια μακρά εργασία βοήθησε να κρατηθεί η προσοχή.",
+          "όρισε μια ώρα μετά την οποία **δεν κοιτάς το email**."
+        ]
+      },
+      "tr": {
+        "titre": "bağlantıyı kes.",
+        "paragraphes": [
+          "psikolog **sabine sonnentag** yıllardır bunu inceliyor: günün sonunda **işi düşünmeyi bırakanlar** ertesi gün kendini daha iyi hissediyor.",
+          "kısa molalar da sayılır: 2011'de illinois'de uzun bir işten **bir an uzaklaşmak** dikkati korumaya yardım etti.",
+          "bir saat belirle, ondan sonra **e-postaya bakma**."
         ]
       }
     },
@@ -591,7 +708,7 @@
         ]
       },
       "en": {
-        "titre": "rest can be learned.",
+        "titre": "resting can be learned.",
         "paragraphes": [
           "it's not lying down with your phone: **it's a change of air**.",
           "go out, walk and **let go of work**.",
@@ -615,6 +732,33 @@
           "wyjdź, przejdź się i **puść pracę z głowy**.",
           "którą spróbujesz najpierw? napisz numer w komentarzu.",
           "zapisz to na **dzisiejszy wieczór**."
+        ]
+      },
+      "sr": {
+        "titre": "odmor se uči.",
+        "paragraphes": [
+          "to nije ležanje sa telefonom: **to je promena vazduha**.",
+          "izađi, prošetaj i **pusti posao**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za **večeras**."
+        ]
+      },
+      "el": {
+        "titre": "η ξεκούραση μαθαίνεται.",
+        "paragraphes": [
+          "δεν είναι να ξαπλώνεις με το κινητό: **είναι να αλλάξεις περιβάλλον**.",
+          "βγες, περπάτα και **άφησε τη δουλειά**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το για **απόψε**."
+        ]
+      },
+      "tr": {
+        "titre": "dinlenmek öğrenilir.",
+        "paragraphes": [
+          "telefonla uzanmak değil: **ortam değiştirmek**.",
+          "dışarı çık, yürü ve **işi bırak**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet, **bu akşam için**."
         ]
       }
     }

@@ -19,6 +19,8 @@ import { BoutonDeclarer } from "@/features/onboarding/BoutonDeclarer";
 import { prochaineVerification } from "@/features/onboarding/cinqEtapes";
 import { lireMesDeclarations } from "@/features/onboarding/cinqEtapesApi";
 import { formaterJour } from "@/features/onboarding/datesRuul";
+import { IdentiteACopier } from "@/features/onboarding/IdentiteACopier";
+import { aUneIdentite } from "@/features/onboarding/identiteTiktok";
 import { StartWarmupHandle } from "@/features/onboarding/StartWarmupHandle";
 import { useRegles } from "@/features/regles/api";
 import type { MonOnboardingRuul } from "@/features/ruul/api";
@@ -49,6 +51,7 @@ export interface ProprietesEtapeMellow {
   warmupFini: boolean;
   /** Le jour des premiers posts (AAAA-MM-JJ), quand le warm-up a démarré. */
   premiersPostsLe: string | null;
+  /** Plus montrée depuis le 10/12 (une seule consigne de warm-up) ; gardée pour les appels existants. */
   niche?: string | null;
 }
 
@@ -64,7 +67,6 @@ function VueProchaineEtape({
   m,
   compte,
   premiersPostsLe,
-  niche,
   f,
   courante,
 }: ProprietesEtapeMellow & { f: Record<EtapeParcoursMellow, boolean>; courante: EtapeParcoursMellow }) {
@@ -80,6 +82,8 @@ function VueProchaineEtape({
     ? jourMoisMellow(new Date(new Date(`${o.cohorte_lundi}T12:00:00Z`).getTime() - 86_400_000).toISOString().slice(0, 10), langue)
     : null;
   const avantDepart = courante === "identite" || courante === "tiktok" || courante === "warmup";
+  // 10/12 (Max) : la photo, le nom et la bio en haut des étapes TikTok et Start warmup ; repliés sous les autres.
+  const identiteEnHaut = courante === "tiktok" || (courante === "warmup" && !o.warmup_lance);
 
   return (
     <Card className="border-2 border-primary/50 shadow-lifted" data-testid="prochaine-etape-mellow" data-etape={courante}>
@@ -87,11 +91,19 @@ function VueProchaineEtape({
         <p className="text-xs font-semibold uppercase tracking-wide text-primary">
           {t("mellow.etapes.prochaine")} · <span data-testid="etape-progression">{t("mellow.etapes.progression", { n: numero, total: ETAPES_PARCOURS_MELLOW.length })}</span>
         </p>
-        <ContenuEtape etape={courante} o={o} m={m} compte={compte} premiersPostsLe={premiersPostsLe} niche={niche ?? null} />
+        <ContenuEtape etape={courante} o={o} m={m} compte={compte} premiersPostsLe={premiersPostsLe} />
         {video && (
           <video className="w-full max-w-sm rounded-lg border" src={video} controls preload="metadata" playsInline data-testid="etape-video" />
         )}
         {avantDepart && date && dimanche && <p className="text-xs text-muted-foreground">{t("ruulOnboarding.avant", { date, dimanche })}</p>}
+        {!identiteEnHaut && courante !== "identite" && aUneIdentite(compte) && (
+          <details className="rounded-md border px-3 py-2 text-sm" data-testid="identite-tiktok-repliee">
+            <summary className="cursor-pointer text-muted-foreground">{t("mellow.etapes.identiteRepliee")}</summary>
+            <div className="mt-2">
+              <IdentiteACopier compte={compte} />
+            </div>
+          </details>
+        )}
         {!o.slack && regles.slack && (
           <p className="text-sm text-muted-foreground" data-testid="slack-facultatif">
             {t("mellow.etapes.slackFacultatif")}{" "}
@@ -138,14 +150,12 @@ function ContenuEtape({
   m,
   compte,
   premiersPostsLe,
-  niche,
 }: {
   etape: EtapeParcoursMellow;
   o: MonOnboardingRuul;
   m: MonMellow | null;
   compte: MonCompte | null;
   premiersPostsLe: string | null;
-  niche: string | null;
 }) {
   const { t, i18n } = useTranslation();
   const langue = i18n.language ?? "en";
@@ -157,6 +167,20 @@ function ContenuEtape({
         <Titre>{t("mellow.etapes.identite.titre")}</Titre>
         <Phrases lignes={[t("mellow.etapes.identite.texte1"), t("mellow.etapes.identite.texte2")]} />
         <FormIdentite o={o} />
+      </>
+    );
+  }
+
+  if (etape === "tiktok" && compte && aUneIdentite(compte)) {
+    // 10/12 (Max) : la photo (téléchargeable), le nom, le @ et la bio (copiables), puis « Start warmup » juste dessous.
+    return (
+      <>
+        <Titre>{t("mellow.etapes.tiktok.titre")}</Titre>
+        <p className="text-base">{t("mellow.etapes.tiktok.texteIdentite")}</p>
+        <IdentiteACopier compte={compte} aidePseudo={t("mellow.etapes.tiktok.texte2")} />
+        <p className="text-base">{t("mellow.etapes.tiktok.ensuite")}</p>
+        <StartWarmupHandle compteId={compte.id} handle={compte.handle_tiktok} confirmerSiIntrouvable />
+        <p className="text-sm text-muted-foreground" data-testid="consigne-warmup">{t("mellow.etapes.warmup.suivre")}</p>
       </>
     );
   }
@@ -180,13 +204,16 @@ function ContenuEtape({
   }
 
   if (etape === "warmup") {
-    const suivre = niche ? t("mellow.etapes.warmup.suivreNiche", { niche }) : t("mellow.etapes.warmup.suivre");
+    // 10/12 (Max) : une seule consigne de warm-up partout (suivre 5 comptes une fois, TikTok quelques minutes par jour).
+    const suivre = t("mellow.etapes.warmup.suivre");
     if (!o.warmup_lance) {
       return (
         <>
           <Titre>{t("mellow.etapes.warmup.titre")}</Titre>
-          <Phrases lignes={[t("mellow.etapes.warmup.texte1"), suivre]} />
+          {aUneIdentite(compte) && <IdentiteACopier compte={compte} aidePseudo={t("mellow.etapes.tiktok.texte2")} />}
+          <p className="text-base">{t("mellow.etapes.warmup.texte1")}</p>
           {compte && <StartWarmupHandle compteId={compte.id} handle={compte.handle_tiktok} confirmerSiIntrouvable />}
+          <p className="text-sm text-muted-foreground" data-testid="consigne-warmup">{suivre}</p>
         </>
       );
     }

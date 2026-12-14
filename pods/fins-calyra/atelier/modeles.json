@@ -1,0 +1,17 @@
+{
+  "_": "Les modèles de la slide de fin Calyra (1078) : une photo de plat (photos/) et la capture de Calyra, en téléphone (B) ou en carte (C), sans logo. Chaque modèle se rend dans les 32 langues de l'OS ; l'OS tire, pour chaque post coché, le modèle le moins servi. La clé ne change jamais (fins_app_modeles.cle).",
+  "modeles": [
+    { "cle": "tel-bol-saumon", "photo": "bol-saumon", "variante": "telephone", "rotation": 4 },
+    { "cle": "tel-steak-pommes", "photo": "pommes-de-terre-steak", "variante": "telephone", "rotation": -4 },
+    { "cle": "tel-salade-avocat", "photo": "salade-avocat", "variante": "telephone", "rotation": 4 },
+    { "cle": "tel-oeufs-jambon", "photo": "oeufs-durs-assiette", "variante": "telephone", "rotation": -4 },
+    { "cle": "tel-bol-fruits", "photo": "bol-baies-peche", "variante": "telephone", "rotation": 4 },
+    { "cle": "tel-smoothies", "photo": "smoothies-trois", "variante": "telephone", "rotation": -4 },
+    { "cle": "carte-poulet-planche", "photo": "poulet-grille-planche", "variante": "carte", "rotation": -3 },
+    { "cle": "carte-bol-quinoa", "photo": "bol-saumon-quinoa", "variante": "carte", "rotation": 3 },
+    { "cle": "carte-poulet-assiette", "photo": "poulet-grille", "variante": "carte", "rotation": -3 },
+    { "cle": "carte-yaourt-fraises", "photo": "yaourt-fraises", "variante": "carte", "rotation": 3 },
+    { "cle": "carte-fraises-kiwi", "photo": "bol-fraises-kiwi", "variante": "carte", "rotation": -3 },
+    { "cle": "carte-carottes-houmous", "photo": "carottes-houmous", "variante": "carte", "rotation": 3 }
+  ]
+}

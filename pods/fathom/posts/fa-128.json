@@ -1,0 +1,167 @@
+{
+ "id": "fa-128",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7703633222898355488",
+  "vues": 41600
+ },
+ "titre": {
+  "en": "10/10 Skills School Should Have Taught You"
+ },
+ "legendes": {
+  "en": "10/10 Skills School Should Have Taught You #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7441718875253394208"
+ },
+ "notes": "cta C, Sophia en 3e étape à la place de leur étape LockedIn (leur appli). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp, 2e compte modèle (« 10/10 Skills School Should Have Taught You », 41,6 k vues, 02/11) : leur « HOW TO » et un mot clé en couleur, la même vraie vidéo YouTube et leur phrase dessous ; leur slide de pub finale LockedIn retirée. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS SCHOOL SHOULD",
+     [
+      {
+       "t": "HAVE TAUGHT YOU",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "UNDERSTAND MONEY",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "A9Xq3FGjpZA",
+     "titre": "Explaining Basic Financial Concepts YOU Should Understand",
+     "chaine": "EverythingProfessor",
+     "vues": "2.7M views",
+     "date": "1 year ago",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/PVwMkne1VXtCkmz8p-yHAxfLWi1TPu9lXeInYatfa6sr_nN5Q4gnIQSteRjMn4VrrSMalZcF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. Taxes, interest, inflation and credit scores."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "NEGOTIATE",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yH5ChB7awcM",
+     "titre": "Former FBI Agent Explains How to Negotiate | WIRED",
+     "chaine": "WIRED",
+     "vues": "2M views",
+     "date": "5 years ago",
+     "duree": "12:24",
+     "avatar": "https://yt3.ggpht.com/3xLaRljIs8OZjbxyGnMlpHXtzrxY-keMiy9foklNwa9G5wzB2stC4ND56rZfZAuyLKmRLMm2cik=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. Plan first, let them vent, then ask."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "USE EXCEL",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Aed2nVhPuU",
+     "titre": "Learn Excel Essentials in Just 15 Minutes",
+     "chaine": "Kenji Explains",
+     "vues": "546K views",
+     "date": "2 years ago",
+     "duree": "15:45",
+     "avatar": "https://yt3.ggpht.com/ya0P7V6hzaGNc1UEkK8u8JR1FuqN_mwUyYpWhWlk5f1SHaEqqqrDbaSOgRJHRldsYT54yQJ5Jg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 minutes. Layout, formulas and charts from zero."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "THINK CRITICALLY",
+       "couleur": "#2a8a8a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NHjgKe7JMNE",
+     "titre": "Five simple strategies to sharpen your critical thinking | BBC Ideas",
+     "chaine": "BBC Ideas",
+     "vues": "1.8M views",
+     "date": "5 years ago",
+     "duree": "4:30",
+     "avatar": "https://yt3.ggpht.com/5WHFmAwJO1KXGUblwV9H7mCgo-6ffw24a_tnDJ6I20k3wc0N1z77ps0CJsc_XrCUTYH_nGi-Jw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Spot confirmation bias and bad sources."
+    ]
+   }
+  }
+ ]
+}

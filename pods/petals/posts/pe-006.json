@@ -1,0 +1,770 @@
+{
+  "id": "pe-006",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+    "vues": 38600,
+    "publie_le": "2026-10-18",
+    "accroche": "quiet ways to practice emotional detachment (when holding onto someone is costing your sanity)"
+  },
+  "titre": {
+    "en": "quiet ways to practice emotional detachment",
+    "hu": "csendes módok az érzelmi elengedésre",
+    "sr": "tihi načini da vežbaš emotivno odvajanje",
+    "it": "modi silenziosi per praticare il distacco emotivo",
+    "pt-BR": "jeitos silenciosos de praticar o desapego emocional",
+    "ro": "moduri liniștite de a exersa detașarea emoțională",
+    "el": "ήσυχοι τρόποι για συναισθηματική απόσταση"
+  },
+  "legendes": {
+    "en": "when holding onto someone is costing your sanity #anxiety #tips #detachment #love #letgo",
+    "hu": "amikor a ragaszkodás valakihez az épelméjűségedbe kerül\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "kad te držanje za nekoga košta zdravog razuma\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "quando restare aggrappata a qualcuno ti costa la serenità\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "quando se agarrar a alguém está custando sua sanidade\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "când să te agăți de cineva te costă liniștea minții\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "όταν το να κρατιέσαι από κάποιον σου κοστίζει τη λογική σου\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "Plage Coquillage",
+    "url": "https://www.tiktok.com/music/plage-coquillage-7359401949991897861"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7698008868760112414/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 1
+    },
+    "images/source/7698008868760112414/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 2
+    },
+    "images/source/7698008868760112414/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 3
+    },
+    "images/source/7698008868760112414/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 4
+    },
+    "images/source/7698008868760112414/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 5
+    },
+    "images/source/7698008868760112414/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 6
+    },
+    "images/source/7698008868760112414/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698008868760112414",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-iris.jpg": {
+      "musee": "The Met",
+      "id": "436528",
+      "titre": "Irises",
+      "artiste": "Vincent van Gogh",
+      "date": "1890",
+      "url": "https://www.metmuseum.org/art/collection/search/436528"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          80,
+          200,
+          925,
+          375
+        ]
+      ],
+      "obstacles": [
+        [
+          36,
+          612,
+          852,
+          726
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 541,
+          "base": 287.9,
+          "taille": 90.7,
+          "pas": 117,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 46.4,
+          "pas": 58,
+          "largeur": 1000,
+          "approche": -0.05,
+          "min": 0.72,
+          "base": 494.2,
+          "align": "centre",
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7698008868760112414/1.jpg",
+      "en": {
+        "t": "quiet ways to practice\nemotional detachment",
+        "s": "(when holding onto someone is\ncosting your sanity)"
+      },
+      "hu": {
+        "t": "csendes módok az\nérzelmi elengedésre",
+        "s": "(amikor a ragaszkodás valakihez\naz épelméjűségedbe kerül)"
+      },
+      "sr": {
+        "t": "tihi načini da vežbaš\nemotivno odvajanje",
+        "s": "(kad te držanje za nekoga\nkošta zdravog razuma)"
+      },
+      "it": {
+        "t": "modi silenziosi per praticare\nil distacco emotivo",
+        "s": "(quando restare aggrappata a qualcuno\nti costa la serenità)"
+      },
+      "pt-BR": {
+        "t": "jeitos silenciosos de praticar\no desapego emocional",
+        "s": "(quando se agarrar a alguém\nestá custando sua sanidade)"
+      },
+      "ro": {
+        "t": "moduri liniștite de a exersa\ndetașarea emoțională",
+        "s": "(când să te agăți de cineva\nte costă liniștea minții)"
+      },
+      "el": {
+        "t": "ήσυχοι τρόποι για\nσυναισθηματική απόσταση",
+        "s": "(όταν το να κρατιέσαι από κάποιον\nσου κοστίζει τη λογική σου)"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          228,
+          632,
+          835
+        ]
+      ],
+      "obstacles": [
+        [
+          660,
+          120,
+          342,
+          480
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 279.4,
+          "taille": 50.8,
+          "pas": 66,
+          "largeur": 600,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 590,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 429.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 590,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 66
+        }
+      ],
+      "image": "images/source/7698008868760112414/2.jpg",
+      "en": {
+        "t": "stop making excuses for\nprolonged silence",
+        "c": "when someone regularly leaves you guessing where you stand, that lack of response is the answer. stop inventing elaborate reasons for why they cannot show up. genuine reciprocity requires effort, not constant decoding.",
+        "l": "— someone who values your place will never leave it ambiguous\n— a lack of effort is an intentional decision\n— you cannot build safety on top of unanswered questions\n— choosing their comfort over your clarity always costs you"
+      },
+      "hu": {
+        "t": "ne keress kifogást\na hosszú hallgatásra",
+        "c": "ha valaki rendszeresen találgatni hagy, hol állsz nála, a válasz hiánya maga a válasz. ne találj ki bonyolult okokat arra, miért nem tud ott lenni. a valódi kölcsönösséghez erőfeszítés kell, nem állandó megfejtés.",
+        "l": "— aki becsüli a helyedet, sosem hagyja bizonytalanságban\n— az erőfeszítés hiánya tudatos döntés\n— megválaszolatlan kérdésekre nem lehet biztonságot építeni\n— ha az ő kényelmét választod a tisztánlátásod helyett, az mindig neked kerül"
+      },
+      "sr": {
+        "t": "prestani da praviš izgovore\nza dugo ćutanje",
+        "c": "kad te neko redovno ostavlja da pogađaš gde stojiš, taj izostanak odgovora jeste odgovor. prestani da izmišljaš složene razloge zašto ne može da se pojavi. prava uzajamnost traži trud, ne stalno dešifrovanje.",
+        "l": "— ko ceni tvoje mesto, nikad ga neće ostaviti nejasnim\n— manjak truda je namerna odluka\n— ne možeš da izgradiš sigurnost na neodgovorenim pitanjima\n— kad biraš njegov komfor umesto svoje jasnoće, to te uvek košta"
+      },
+      "it": {
+        "t": "smetti di trovare scuse\nper i silenzi lunghi",
+        "c": "quando qualcuno ti lascia spesso a indovinare dove ti trovi, quella mancanza di risposta è la risposta. smetti di inventare ragioni elaborate per cui non riesce a esserci. la vera reciprocità richiede impegno, non continue decifrazioni.",
+        "l": "— chi tiene al tuo posto non lo lascerà mai nel vago\n— la mancanza di impegno è una decisione\n— non puoi costruire sicurezza su domande senza risposta\n— scegliere la sua comodità invece della tua chiarezza ti costa sempre"
+      },
+      "pt-BR": {
+        "t": "pare de inventar desculpas\npara o silêncio longo",
+        "c": "quando alguém te deixa sempre adivinhando onde você está, essa falta de resposta é a resposta. pare de inventar motivos elaborados para a pessoa não aparecer. reciprocidade de verdade exige esforço, não decifração constante.",
+        "l": "— quem valoriza o seu lugar nunca o deixa ambíguo\n— falta de esforço é uma decisão intencional\n— não dá para construir segurança em cima de perguntas sem resposta\n— escolher o conforto dele em vez da sua clareza sempre te custa"
+      },
+      "ro": {
+        "t": "nu mai găsi scuze\npentru tăcerile lungi",
+        "c": "când cineva te lasă mereu să ghicești unde te afli, lipsa de răspuns e chiar răspunsul. nu mai inventa motive complicate pentru care nu poate să apară. reciprocitatea reală cere efort, nu descifrare continuă.",
+        "l": "— cine îți prețuiește locul nu-l lasă niciodată neclar\n— lipsa de efort e o decizie intenționată\n— nu poți construi siguranță pe întrebări fără răspuns\n— să-i alegi confortul în locul clarității tale te costă mereu"
+      },
+      "el": {
+        "t": "σταμάτα να δικαιολογείς\nτις μεγάλες σιωπές",
+        "c": "όταν κάποιος σε αφήνει συχνά να μαντεύεις πού στέκεσαι, η έλλειψη απάντησης είναι η απάντηση. σταμάτα να εφευρίσκεις περίπλοκους λόγους για τους οποίους δεν μπορεί να εμφανιστεί. η αληθινή αμοιβαιότητα θέλει προσπάθεια, όχι συνεχή αποκωδικοποίηση.",
+        "l": "— όποιος εκτιμά τη θέση σου δεν θα την αφήσει ποτέ αμφίσημη\n— η έλλειψη προσπάθειας είναι συνειδητή απόφαση\n— δεν χτίζεις ασφάλεια πάνω σε αναπάντητες ερωτήσεις\n— όταν διαλέγεις τη δική του άνεση αντί για τη δική σου διαύγεια, πάντα πληρώνεις"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          225,
+          665,
+          72
+        ],
+        [
+          20,
+          297,
+          620,
+          60
+        ],
+        [
+          20,
+          385,
+          620,
+          632
+        ],
+        [
+          20,
+          1013,
+          300,
+          40
+        ]
+      ],
+      "obstacles": [
+        [
+          648,
+          356,
+          348,
+          364
+        ],
+        [
+          330,
+          1020,
+          432,
+          216
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 276.4,
+          "taille": 50.8,
+          "pas": 66,
+          "largeur": 660,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 590,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 426.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 590,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        },
+        {
+          "id": "m",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 275,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "l",
+          "ecart": 45.6
+        }
+      ],
+      "image": "images/source/7698008868760112414/3.jpg",
+      "en": {
+        "t": "quit performing to earn basic\nconsideration",
+        "c": "you have spent so long adjusting your tone and shrinking your demands just to remain easy to keep around. observe how walking on eggshells has never actually deepened a bond. real closeness never requires you to disappear.",
+        "l": "— true presence cannot be bought by playing small\n— you never have to beg for a seat at a table meant for you\n— overextending yourself will never turn indifference into love\n— peace begins when you stop needing",
+        "m": "to prove your worth"
+      },
+      "hu": {
+        "t": "ne szerepelj azért, hogy\nminimális figyelmet kapj",
+        "c": "olyan sokáig igazítottad a hangodat és kicsinyítetted az igényeidet, hogy könnyű legyen megtartani. figyeld meg, hogy a tojáshéjon járás soha nem mélyített el egy kapcsolatot. az igazi közelséghez soha nem kell eltűnnöd.",
+        "l": "— az igazi jelenlétet nem lehet kicsinyítéssel megvenni\n— soha nem kell könyörögnöd egy helyért egy neked szánt asztalnál\n— a túlvállalás soha nem változtatja a közönyt szeretetté\n— a béke ott kezdődik, ahol már",
+        "m": "nem kell bizonyítanod az értékedet"
+      },
+      "sr": {
+        "t": "prestani da glumiš da bi\nzaslužila osnovnu pažnju",
+        "c": "toliko dugo si prilagođavala ton i smanjivala zahteve samo da bi ostala laka za održavanje. primeti da hodanje po jajima nikad nije produbilo nijednu vezu. prava bliskost nikad ne traži da nestaneš.",
+        "l": "— pravo prisustvo ne kupuje se time što se umanjuješ\n— nikad ne moraš da moliš za mesto za stolom namenjenim tebi\n— preterano davanje neće pretvoriti ravnodušnost u ljubav\n— mir počinje kad prestaneš",
+        "m": "da dokazuješ svoju vrednost"
+      },
+      "it": {
+        "t": "smetti di recitare per avere\nun minimo di attenzione",
+        "c": "hai passato tanto tempo ad aggiustare il tono e a ridurre le tue richieste per restare facile da tenere accanto. nota come camminare sulle uova non abbia mai reso più profondo un legame. la vera vicinanza non ti chiede mai di sparire.",
+        "l": "— la vera presenza non si compra facendosi piccole\n— non devi implorare un posto a una tavola pensata per te\n— dare troppo non trasformerà l'indifferenza in amore\n— la pace inizia quando smetti",
+        "m": "di dimostrare il tuo valore"
+      },
+      "pt-BR": {
+        "t": "pare de se apresentar para\nganhar o mínimo de atenção",
+        "c": "você passou tanto tempo ajustando o tom e diminuindo seus pedidos para continuar fácil de manter por perto. repare: pisar em ovos nunca aprofundou um vínculo. proximidade real nunca exige que você desapareça.",
+        "l": "— presença de verdade não se compra se diminuindo\n— não implore por um lugar numa mesa feita para você\n— se doar demais não transforma indiferença em amor\n— a paz começa quando você para",
+        "m": "de provar seu valor"
+      },
+      "ro": {
+        "t": "nu mai juca un rol ca să\nprimești minimul de atenție",
+        "c": "ai petrecut atât de mult timp ajustându-ți tonul și micșorându-ți cerințele doar ca să rămâi ușor de ținut aproape. observă cum mersul pe vârfuri n-a adâncit niciodată o legătură. apropierea reală nu-ți cere niciodată să dispari.",
+        "l": "— prezența adevărată nu se cumpără făcându-te mică\n— nu trebuie să implori un loc la o masă gândită pentru tine\n— să te întinzi prea mult nu face din indiferență iubire\n— pacea începe când nu mai simți",
+        "m": "nevoia să-ți dovedești valoarea"
+      },
+      "el": {
+        "t": "σταμάτα να παίζεις ρόλο\nγια λίγη προσοχή",
+        "c": "πέρασες τόσο καιρό αλλάζοντας τον τόνο σου και μικραίνοντας τις ανάγκες σου για να είσαι εύκολη. το να περπατάς στις μύτες δεν βάθυνε ποτέ έναν δεσμό. η αληθινή εγγύτητα δεν σου ζητά να εξαφανιστείς.",
+        "l": "— η αληθινή παρουσία δεν αγοράζεται με το να μικραίνεις\n— μην ικετεύεις για θέση σε τραπέζι φτιαγμένο για σένα\n— η υπερπροσφορά δεν κάνει την αδιαφορία αγάπη\n— η γαλήνη αρχίζει όταν",
+        "m": "σταματάς να αποδεικνύεις την αξία σου"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          165,
+          690,
+          140
+        ],
+        [
+          20,
+          305,
+          650,
+          450
+        ],
+        [
+          20,
+          755,
+          588,
+          245
+        ]
+      ],
+      "obstacles": [
+        [
+          625,
+          754,
+          383,
+          423
+        ],
+        [
+          382,
+          1049,
+          276,
+          280
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 217.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 590,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 367.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 570,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7698008868760112414/4.jpg",
+      "en": {
+        "t": "match their energy instead of\novercompensating",
+        "c": "step back and observe what happens when you cease carrying the entire weight of communication. let the stillness settle without rushing to fill the gap. the space will tell you everything you need to know about where you stand.",
+        "l": "— continuous reaching when no one meets you is self-abandonment\n— let silence expose the foundation of the relationship\n— matching energy is an act of self-preservation, not malice\n— you deserve connections that don't depend entirely on your fuel"
+      },
+      "hu": {
+        "t": "kövesd az energiájukat\ntúlkompenzálás helyett",
+        "c": "lépj hátra, és figyeld meg, mi történik, ha már nem te viszed a kommunikáció teljes súlyát. hagyd leülepedni a csendet, és ne rohanj kitölteni a rést. a tér mindent elmond arról, hol állsz.",
+        "l": "— ha folyton nyúlsz, de senki nem jön eléd, az önfeladás\n— hagyd, hogy a csend megmutassa a kapcsolat alapjait\n— az energia követése önvédelem, nem rosszindulat\n— olyan kapcsolatokat érdemelsz, amelyek nem csak a te üzemanyagodon futnak"
+      },
+      "sr": {
+        "t": "prati njihovu energiju umesto\nda preteruješ u davanju",
+        "c": "povuci se i posmatraj šta se dešava kad prestaneš da nosiš ceo teret komunikacije. pusti da se tišina slegne, bez žurbe da popuniš prazninu. taj prostor će ti reći sve što treba da znaš o tome gde stojiš.",
+        "l": "— stalno pružanje ruke kad ti niko ne izlazi u susret je napuštanje sebe\n— pusti da tišina otkrije temelj odnosa\n— uzvraćanje iste energije je čuvanje sebe, ne zloba\n— zaslužuješ veze koje ne zavise samo od tvog goriva"
+      },
+      "it": {
+        "t": "rispecchia la loro energia invece\ndi compensare troppo",
+        "c": "fai un passo indietro e osserva cosa succede quando smetti di portare tutto il peso della comunicazione. lascia che la quiete si posi senza correre a riempire il vuoto. quello spazio ti dirà tutto ciò che devi sapere su dove ti trovi.",
+        "l": "— cercare di continuo chi non ti viene incontro è abbandonare te stessa\n— lascia che il silenzio mostri le fondamenta della relazione\n— rispecchiare l'energia è protezione, non cattiveria\n— meriti legami che non dipendano solo dal tuo carburante"
+      },
+      "pt-BR": {
+        "t": "acompanhe a energia deles em vez\nde compensar demais",
+        "c": "dê um passo atrás e observe o que acontece quando você para de carregar todo o peso da comunicação. deixe a quietude assentar sem correr para preencher o vazio. esse espaço vai te dizer tudo o que você precisa saber sobre onde está.",
+        "l": "— procurar sem parar quem não vem ao seu encontro é se abandonar\n— deixe o silêncio mostrar a base da relação\n— acompanhar a energia é autoproteção, não maldade\n— você merece conexões que não dependam só do seu combustível"
+      },
+      "ro": {
+        "t": "potrivește-te cu energia lor în\nloc să compensezi prea mult",
+        "c": "fă un pas înapoi și observă ce se întâmplă când nu mai duci tot greul comunicării. lasă liniștea să se așeze fără să te grăbești să umpli golul. spațiul îți va spune tot ce trebuie să știi despre unde te afli.",
+        "l": "— să întinzi mereu mâna când nimeni nu vine spre tine e abandon de sine\n— lasă tăcerea să arate temelia relației\n— să răspunzi cu aceeași energie e grijă de sine, nu răutate\n— meriți legături care nu depind doar de combustibilul tău"
+      },
+      "el": {
+        "t": "ακολούθησε την ενέργειά τους\nαντί να υπεραναπληρώνεις",
+        "c": "κάνε ένα βήμα πίσω και δες τι γίνεται όταν σταματάς να κουβαλάς όλο το βάρος της επικοινωνίας. άφησε την ησυχία να κάτσει χωρίς να τρέχεις να γεμίσεις το κενό. ο χώρος θα σου πει ό,τι χρειάζεται να ξέρεις για το πού στέκεσαι.",
+        "l": "— όταν απλώνεις συνέχεια το χέρι και κανείς δεν έρχεται, εγκαταλείπεις τον εαυτό σου\n— άφησε τη σιωπή να δείξει τα θεμέλια της σχέσης\n— το να ακολουθείς την ενέργεια είναι αυτοπροστασία, όχι κακία\n— αξίζεις σχέσεις που δεν ζουν μόνο με τα δικά σου καύσιμα"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          90,
+          640,
+          830
+        ]
+      ],
+      "obstacles": [
+        [
+          240,
+          966,
+          600,
+          366
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 141.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 610,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 290.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 610,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 68
+        }
+      ],
+      "image": "images/source/7698008868760112414/5.jpg",
+      "en": {
+        "t": "stop mourning what could\nhave been",
+        "c": "endless mental replays keep you tied to an imagined version of a person who does not exist. you keep replaying old conversations hoping to uncover a different outcome. honoring reality is the only path back to yourself.",
+        "l": "— potential means nothing without consistent follow-through\n— do not let romanticized memories trap you in a painful present\n— release the version of them that lives only in your head\n— acceptance feels like a loss until it finally gives you your breath back"
+      },
+      "hu": {
+        "t": "ne gyászold azt, ami\nlehetett volna",
+        "c": "a végtelen fejben lejátszások egy olyan ember elképzelt változatához kötnek, aki nem létezik. újra és újra lejátszod a régi beszélgetéseket, hátha más véget találsz. a valóság tisztelete az egyetlen út vissza önmagadhoz.",
+        "l": "— a lehetőség semmit nem ér következetes tettek nélkül\n— ne hagyd, hogy a megszépített emlékek egy fájdalmas jelenben tartsanak\n— engedd el azt a változatukat, amely csak a fejedben él\n— az elfogadás veszteségnek tűnik, amíg végre vissza nem adja a lélegzetedet"
+      },
+      "sr": {
+        "t": "prestani da žališ za onim\nšto je moglo da bude",
+        "c": "beskrajna premotavanja u glavi drže te vezanom za zamišljenu verziju osobe koja ne postoji. iznova vrtiš stare razgovore nadajući se drugačijem kraju. poštovanje stvarnosti je jedini put nazad do sebe.",
+        "l": "— potencijal ne znači ništa bez doslednih postupaka\n— ne dozvoli da te ulepšana sećanja zarobe u bolnoj sadašnjosti\n— pusti verziju te osobe koja živi samo u tvojoj glavi\n— prihvatanje deluje kao gubitak dok ti konačno ne vrati dah"
+      },
+      "it": {
+        "t": "smetti di piangere ciò\nche poteva essere",
+        "c": "i continui replay mentali ti legano a una versione immaginaria di una persona che non esiste. continui a riascoltare vecchie conversazioni sperando di scoprire un finale diverso. onorare la realtà è l'unica strada per tornare a te stessa.",
+        "l": "— il potenziale non vale nulla senza costanza nei fatti\n— non lasciare che ricordi idealizzati ti intrappolino in un presente doloroso\n— lascia andare la versione di lui che vive solo nella tua testa\n— accettare sembra una perdita, poi un giorno ti restituisce il respiro"
+      },
+      "pt-BR": {
+        "t": "pare de lamentar o que\npoderia ter sido",
+        "c": "os replays mentais sem fim te prendem a uma versão imaginada de uma pessoa que não existe. você fica repassando conversas antigas esperando descobrir outro final. honrar a realidade é o único caminho de volta para você.",
+        "l": "— potencial não significa nada sem constância\n— não deixe memórias romantizadas te prenderem num presente doloroso\n— solte a versão dele que só existe na sua cabeça\n— aceitar parece uma perda até finalmente te devolver o fôlego"
+      },
+      "ro": {
+        "t": "nu mai jeli ce\nar fi putut fi",
+        "c": "reluările nesfârșite din minte te țin legată de o versiune imaginată a unui om care nu există. tot rulezi conversații vechi sperând să descoperi alt final. să onorezi realitatea e singurul drum înapoi spre tine.",
+        "l": "— potențialul nu înseamnă nimic fără fapte constante\n— nu lăsa amintirile idealizate să te prindă într-un prezent dureros\n— lasă să plece versiunea lui care trăiește doar în capul tău\n— acceptarea pare o pierdere până când îți dă, în sfârșit, aerul înapoi"
+      },
+      "el": {
+        "t": "σταμάτα να πενθείς αυτό\nπου θα μπορούσε να γίνει",
+        "c": "οι ατελείωτες επαναλήψεις στο μυαλό σε κρατούν δεμένη με μια φανταστική εκδοχή ενός ανθρώπου που δεν υπάρχει. ξαναπαίζεις παλιές κουβέντες ελπίζοντας να βρεις άλλο τέλος. το να τιμάς την πραγματικότητα είναι ο μόνος δρόμος πίσω σε σένα.",
+        "l": "— η δυνατότητα δεν σημαίνει τίποτα χωρίς συνέπεια\n— μην αφήνεις εξιδανικευμένες αναμνήσεις να σε κλειδώνουν σε ένα επώδυνο παρόν\n— άφησε την εκδοχή του που ζει μόνο στο κεφάλι σου\n— η αποδοχή μοιάζει με απώλεια μέχρι να σου δώσει πίσω την ανάσα σου"
+      }
+    },
+    {
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/vangogh-iris.jpg",
+        "a": [
+          220,
+          955,
+          600,
+          410
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "efface": [
+        [
+          20,
+          185,
+          665,
+          140
+        ],
+        [
+          20,
+          345,
+          600,
+          535
+        ],
+        [
+          180,
+          895,
+          720,
+          470
+        ]
+      ],
+      "obstacles": [
+        [
+          702,
+          156,
+          246,
+          408
+        ],
+        [
+          220,
+          955,
+          600,
+          410
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 235.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 640,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 560,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 384.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 560,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7698008868760112414/6.jpg",
+      "en": {
+        "t": "give your racing thoughts a\nbeautiful place to land",
+        "c": "ruminating over endless what-ifs fuels the emotional bond and keeps you drained. i started opening the Artura app whenever i felt the urge to chase, and learning one painting at a time gives my mind somewhere quiet to go. slowly, i'm becoming an expert in something that is only mine.",
+        "l": "— looking closely at a painting stops the urge to reach out\n— let your attention go to something that gives back"
+      },
+      "hu": {
+        "t": "adj a pörgő gondolataidnak\negy szép helyet",
+        "c": "ha a végtelen mi lett volna, ha-kon rágódsz, az táplálja a köteléket, és lemerít. elkezdtem megnyitni az Artura appot, valahányszor késztetést éreztem, hogy utána fussak, és egy-egy festmény csendes helyet ad a fejemnek. lassan szakértője leszek valaminek, ami csak az enyém.",
+        "l": "— egy festmény közelről elcsitítja a késztetést\n— add a figyelmed annak, ami vissza is ad"
+      },
+      "sr": {
+        "t": "daj svojim mislima\nlepo mesto da se smire",
+        "c": "vrtenje beskrajnih šta-ako hrani emotivnu vezu i drži te iscrpljenom. počela sam da otvaram aplikaciju Artura kad god osetim poriv da jurim, i kad učim jednu po jednu sliku, moj um ima gde da ode u tišini. polako postajem stručnjakinja za nešto što je samo moje.",
+        "l": "— kad pažljivo gledaš sliku, prođe ti poriv da se javiš\n— daj svoju pažnju nečemu što ti uzvraća"
+      },
+      "it": {
+        "t": "dai ai pensieri che corrono\nun bel posto dove posarsi",
+        "c": "rimuginare su infiniti e se alimenta il legame emotivo e ti lascia svuotata. ho iniziato ad aprire l'app Artura ogni volta che sentivo il bisogno di rincorrere, e imparare un dipinto alla volta dà alla mia mente un posto tranquillo dove andare. piano piano sto diventando esperta di qualcosa che è solo mio.",
+        "l": "— guardare da vicino un dipinto spegne la voglia di scrivere\n— dai la tua attenzione a qualcosa che ti restituisce"
+      },
+      "pt-BR": {
+        "t": "dê aos pensamentos acelerados\num lugar bonito para pousar",
+        "c": "ruminar infinitos e se alimenta o laço emocional e te deixa esgotada. comecei a abrir o app Artura sempre que sentia vontade de correr atrás, e aprender uma pintura de cada vez dá à minha mente um lugar quieto para ir. aos poucos, estou virando especialista em algo que é só meu.",
+        "l": "— olhar de perto para uma pintura acalma a vontade de mandar mensagem\n— dê sua atenção a algo que te devolve"
+      },
+      "ro": {
+        "t": "dă-le gândurilor tale grăbite\nun loc frumos unde să se așeze",
+        "c": "să rumegi la nesfârșit ce-ar fi fost dacă hrănește legătura emoțională și te lasă golită. am început să deschid aplicația Artura ori de câte ori simțeam nevoia să alerg după cineva, iar să învăț câte un tablou îi dă minții mele un loc liniștit unde să meargă. încet, devin expertă în ceva ce e doar al meu.",
+        "l": "— să privești de aproape un tablou îți taie pofta de a scrie\n— dă-ți atenția unui lucru care îți dă înapoi"
+      },
+      "el": {
+        "t": "δώσε στις σκέψεις που τρέχουν\nένα όμορφο μέρος να σταθούν",
+        "c": "το να αναμασάς ατελείωτα «κι αν» τροφοδοτεί τον δεσμό και σε αδειάζει. άρχισα να ανοίγω την εφαρμογή Artura όποτε ένιωθα την ανάγκη να κυνηγήσω, και ένας πίνακας τη φορά δίνει στο μυαλό μου ένα ήσυχο μέρος. σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου.",
+        "l": "— ένας πίνακας από κοντά σβήνει την ανάγκη να γράψεις\n— δώσε την προσοχή σου σε κάτι που σου δίνει πίσω"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          535,
+          598,
+          720
+        ]
+      ],
+      "obstacles": [
+        [
+          312,
+          156,
+          450,
+          300
+        ],
+        [
+          632,
+          900,
+          214,
+          228
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 587.4,
+          "taille": 50.8,
+          "pas": 66,
+          "largeur": 640,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.6,
+          "largeur": 575,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 738.3
+        }
+      ],
+      "image": "images/source/7698008868760112414/7.jpg",
+      "en": {
+        "t": "quiet reminders for finding\npeace",
+        "l": "— walking away without closure is sometimes the only closure you get\n— protecting your inner balance is never an act of selfishness\n— letting someone go is giving both of you room for honesty\n— stillness can feel unsettling simply because dysfunction was your normal\n— what is truly meant for your life will never require you to beg\n— empty your hands so they are open to receiving real peace"
+      },
+      "hu": {
+        "t": "csendes emlékeztetők\na békéhez",
+        "l": "— elmenni lezárás nélkül néha az egyetlen lezárás, amit kapsz\n— a belső egyensúlyod védelme soha nem önzés\n— elengedni valakit annyi, mint teret adni mindkettőtöknek az őszinteségre\n— a csend nyugtalanító lehet, egyszerűen mert a működésképtelenség volt a megszokott\n— ami igazán neked szól, azért soha nem kell könyörögnöd\n— ürítsd ki a kezed, hogy nyitva legyen a valódi békének"
+      },
+      "sr": {
+        "t": "tihi podsetnici za\npronalaženje mira",
+        "l": "— otići bez zatvaranja je ponekad jedino zatvaranje koje dobiješ\n— čuvanje unutrašnje ravnoteže nikad nije sebičnost\n— pustiti nekoga znači dati oboma prostor za iskrenost\n— mir može da te uznemiri samo zato što ti je haos bio normalan\n— ono što je zaista za tebe nikad neće tražiti da moliš\n— isprazni ruke da bi bile otvorene za pravi mir"
+      },
+      "it": {
+        "t": "promemoria silenziosi per\ntrovare la pace",
+        "l": "— andarsene senza chiusura a volte è l'unica chiusura che avrai\n— proteggere il tuo equilibrio non è mai egoismo\n— lasciar andare qualcuno è dare a entrambi spazio per la sincerità\n— la calma può inquietarti solo perché il caos era la tua normalità\n— ciò che è davvero per te non ti chiederà mai di implorare\n— svuota le mani, così restano aperte per accogliere la pace vera"
+      },
+      "pt-BR": {
+        "t": "lembretes silenciosos para\nencontrar paz",
+        "l": "— ir embora sem encerramento às vezes é o único encerramento que você tem\n— proteger seu equilíbrio nunca é egoísmo\n— deixar alguém ir é dar aos dois espaço para a sinceridade\n— a calma pode incomodar só porque o caos era o seu normal\n— o que é de verdade para você nunca vai exigir que você implore\n— esvazie as mãos para que fiquem abertas para a paz de verdade"
+      },
+      "ro": {
+        "t": "reamintiri liniștite pentru\na găsi pacea",
+        "l": "— să pleci fără încheiere e uneori singura încheiere pe care o primești\n— să-ți protejezi echilibrul nu e niciodată egoism\n— să lași pe cineva să plece înseamnă să le dai amândurora loc de sinceritate\n— liniștea te poate neliniști doar pentru că haosul era normalul tău\n— ce e cu adevărat pentru tine nu-ți va cere niciodată să implori\n— golește-ți mâinile ca să fie deschise pentru pacea adevărată"
+      },
+      "el": {
+        "t": "ήσυχες υπενθυμίσεις για\nνα βρεις γαλήνη",
+        "l": "— το να φεύγεις χωρίς κάθαρση είναι μερικές φορές η μόνη κάθαρση που παίρνεις\n— το να προστατεύεις την ισορροπία σου δεν είναι ποτέ εγωισμός\n— το να αφήνεις κάποιον είναι χώρος και για τους δύο να είστε ειλικρινείς\n— η ηρεμία μπορεί να σε ανησυχεί μόνο επειδή το χάος ήταν το κανονικό σου\n— ό,τι είναι πραγματικά για σένα δεν θα σου ζητήσει ποτέ να ικετεύσεις\n— άδειασε τα χέρια σου για να είναι ανοιχτά στην αληθινή γαλήνη"
+      }
+    }
+  ]
+}

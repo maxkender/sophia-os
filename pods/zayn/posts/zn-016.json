@@ -1,0 +1,549 @@
+{
+ "id": "zn-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@guiafitness69/photo/7713720743950880007",
+  "vues": 1200000,
+  "publie_le": "2026-11-29",
+  "accroche": "VENTAJAS DE SER UN ENDOMORFO"
+ },
+ "titre": {
+  "en": "Advantages of being an endomorph",
+  "hu": "Előnyök, ha endomorf vagy",
+  "sr": "Prednosti kad si endomorf",
+  "it": "I vantaggi di essere un endomorfo",
+  "ro": "Avantajele de a fi endomorf",
+  "pt-BR": "Vantagens de ser um endomorfo",
+  "tr": "Endomorf olmanın avantajları"
+ },
+ "legendes": {
+  "en": "Endomorph? Here's what your body type is good at 💪🔥 #endomorph #bodytype #somatotype #gym #strength",
+  "hu": "Endomorf vagy? Ebben erős a testalkatod 💪🔥 #endomorf #testalkat #szomatotipus #edzes #ero",
+  "sr": "Endomorf si? Evo u čemu je tvoj tip tela dobar 💪🔥 #endomorf #tiptela #somatotip #teretana #snaga",
+  "it": "Endomorfo? Ecco in cosa è forte il tuo tipo di corpo 💪🔥 #endomorfo #somatotipo #biotipo #palestra #forza",
+  "ro": "Endomorf? Iată la ce e bun tipul tău de corp 💪🔥 #endomorf #somatotip #tipcorp #sala #forta",
+  "pt-BR": "Endomorfo? Veja no que o seu biotipo é bom 💪🔥 #endomorfo #biotipo #somatotipo #academia #forca",
+  "tr": "Endomorf musun? Vücut tipinin güçlü yanları 💪🔥 #endomorf #vucuttipi #somatotip #spor #guc"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7532188713520335638"
+ },
+ "notes": "Le diaporama « VENTAJAS DE SER UN ENDOMORFO » de @guiafitness69 (29/11, 1,2 M vues), SANS IA : ses slides au pixel près, son personnage compris ; ses légendes en Barlow Bold (sa police) effacées et réécrites, son titre lumineux redessiné derrière la tête de son personnage (la tête redessinée par-dessus). Sa slide 3 (« aguantan mucho más tiempo 👉👌 », un sous-entendu sexuel) est retirée, la note « (poca probabilidad de lesiones) » aussi (rien de médical). Sa slide d'appli (une autre appli, en dernière) devient la page Calyra au milieu (4e sur 5) : sa page blanche, le logo, la phrase et la vraie capture de l'appli. Traduit à la main dans les 7 langues du palier 1.",
+ "images": {
+  "images/source/7713720743950880007/1.jpg": {
+   "source": "sa slide 1 (@guiafitness69), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7713720743950880007",
+   "slide": 1
+  },
+  "images/source/7713720743950880007/2.jpg": {
+   "source": "sa slide 2 (@guiafitness69), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7713720743950880007",
+   "slide": 2
+  },
+  "images/source/7713720743950880007/4.jpg": {
+   "source": "sa slide 4 (@guiafitness69), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7713720743950880007",
+   "slide": 4
+  },
+  "images/source/7713720743950880007/6.jpg": {
+   "source": "sa slide 6 (@guiafitness69), textes effacés et réécrits au rendu ; sa page d'appli vidée pour la page Calyra",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7713720743950880007",
+   "slide": 6
+  },
+  "images/source/7713720743950880007/5.jpg": {
+   "source": "sa slide 5 (@guiafitness69), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@guiafitness69/photo/7713720743950880007",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7713720743950880007/1.jpg",
+   "zones": [
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      150,
+      222,
+      760,
+      74
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      40,
+      316,
+      1002,
+      158
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "t1",
+     "type": "barlow",
+     "box": [
+      40,
+      231,
+      1000,
+      67
+     ],
+     "taille": 71,
+     "efface": "aucun",
+     "pas": 1.26,
+     "hex": "#FFFFFF"
+    },
+    {
+     "id": "t2",
+     "type": "barlow",
+     "box": [
+      20,
+      329,
+      1040,
+      158
+     ],
+     "taille": 166,
+     "efface": "aucun",
+     "pas": 1.26,
+     "hex": "#FFFFFF",
+     "lueur": 22,
+     "devant": [
+      467,
+      520,
+      483,
+      480,
+      510,
+      453,
+      540,
+      437,
+      563,
+      430,
+      587,
+      432,
+      617,
+      440,
+      647,
+      453,
+      673,
+      473,
+      693,
+      500,
+      700,
+      520
+     ]
+    }
+   ],
+   "en": {
+    "t1": "ADVANTAGES OF BEING AN",
+    "t2": "ENDOMORPH"
+   },
+   "hu": {
+    "t1": "ELŐNYÖK, HA",
+    "t2": "ENDOMORF VAGY"
+   },
+   "sr": {
+    "t1": "PREDNOSTI KAD SI",
+    "t2": "ENDOMORF"
+   },
+   "it": {
+    "t1": "I VANTAGGI DI ESSERE UN",
+    "t2": "ENDOMORFO"
+   },
+   "ro": {
+    "t1": "AVANTAJELE DE A FI",
+    "t2": "ENDOMORF"
+   },
+   "pt-BR": {
+    "t1": "VANTAGENS DE SER UM",
+    "t2": "ENDOMORFO"
+   },
+   "tr": {
+    "t1": "ENDOMORF OLMANIN",
+    "t2": "AVANTAJLARI"
+   }
+  },
+  {
+   "image": "images/source/7713720743950880007/2.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      412,
+      735,
+      526,
+      171
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "c",
+     "type": "barlow",
+     "box": [
+      292,
+      748,
+      768,
+      157
+     ],
+     "taille": 71,
+     "efface": "aucun",
+     "pas": 1.26,
+     "hex": "#151515"
+    }
+   ],
+   "en": {
+    "c": "STRENGTH\nTO SPARE"
+   },
+   "hu": {
+    "c": "BŐVEN VAN\nEREJE"
+   },
+   "sr": {
+    "c": "IMA SNAGE\nNA PRETEK"
+   },
+   "it": {
+    "c": "HA FORZA\nDA VENDERE"
+   },
+   "ro": {
+    "c": "ARE FORȚĂ\nCÂT CUPRINDE"
+   },
+   "pt-BR": {
+    "c": "TEM FORÇA\nDE SOBRA"
+   },
+   "tr": {
+    "c": "GÜCÜ\nBOL"
+   }
+  },
+  {
+   "image": "images/source/7713720743950880007/4.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      366,
+      724,
+      652,
+      182
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "c",
+     "type": "barlow",
+     "box": [
+      260,
+      748,
+      766,
+      157
+     ],
+     "taille": 71,
+     "efface": "aucun",
+     "pas": 1.26,
+     "hex": "#151515"
+    }
+   ],
+   "en": {
+    "c": "BUILDS MUSCLE\nEASILY"
+   },
+   "hu": {
+    "c": "KÖNNYEN\nÉPÍT IZMOT"
+   },
+   "sr": {
+    "c": "LAKO GRADI\nMIŠIĆE"
+   },
+   "it": {
+    "c": "METTE MUSCOLI\nCON FACILITÀ"
+   },
+   "ro": {
+    "c": "FACE MUȘCHI\nCU UȘURINȚĂ"
+   },
+   "pt-BR": {
+    "c": "GANHA MÚSCULO\nCOM FACILIDADE"
+   },
+   "tr": {
+    "c": "KOLAYCA\nKAS YAPAR"
+   }
+  },
+  {
+   "image": "images/source/7713720743950880007/6.jpg",
+   "zones": [
+    {
+     "id": "x_tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1443
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      450,
+      70,
+      180,
+      180
+     ]
+    },
+    {
+     "id": "t",
+     "type": "barlow",
+     "box": [
+      40,
+      308,
+      1000,
+      123
+     ],
+     "taille": 56,
+     "efface": "aucun",
+     "pas": 1.25,
+     "hex": "#151515"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      500,
+      480,
+      900
+     ]
+    }
+   ],
+   "en": {
+    "t": "I TRACK MY MEALS\nWITH THE CALYRA APP",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "KÖVETEM AZ ÉTKEZÉSEIM\nA CALYRA ALKALMAZÁSSAL",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "PRATIM SVOJE OBROKE\nUZ APLIKACIJU CALYRA",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "TENGO TRACCIA DEI PASTI\nCON L'APP CALYRA",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "ÎMI URMĂRESC MESELE\nCU APLICAȚIA CALYRA",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "ACOMPANHO MINHAS REFEIÇÕES\nCOM O APP CALYRA",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "ÖĞÜNLERİMİ TAKİP EDİYORUM\nCALYRA UYGULAMASIYLA",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7713720743950880007/5.jpg",
+   "zones": [
+    {
+     "id": "x_c",
+     "type": "efface",
+     "box": [
+      250,
+      656,
+      746,
+      136
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_r",
+     "type": "efface",
+     "box": [
+      398,
+      800,
+      414,
+      54
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_r2",
+     "type": "efface",
+     "box": [
+      515,
+      854,
+      197,
+      50
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "c",
+     "type": "barlow",
+     "box": [
+      255,
+      666,
+      728,
+      124
+     ],
+     "taille": 57,
+     "efface": "aucun",
+     "pas": 1.23,
+     "hex": "#151515"
+    }
+   ],
+   "en": {
+    "c": "DENSER BONES AND\nTHICKER TENDONS"
+   },
+   "hu": {
+    "c": "SŰRŰBB CSONTOK ÉS\nVASTAGABB INAK"
+   },
+   "sr": {
+    "c": "GUŠĆE KOSTI I\nDEBLJE TETIVE"
+   },
+   "it": {
+    "c": "OSSA PIÙ DENSE E\nTENDINI PIÙ SPESSI"
+   },
+   "ro": {
+    "c": "OASE MAI DENSE ȘI\nTENDOANE MAI GROASE"
+   },
+   "pt-BR": {
+    "c": "OSSOS MAIS DENSOS E\nTENDÕES MAIS GROSSOS"
+   },
+   "tr": {
+    "c": "DAHA YOĞUN KEMİKLER,\nDAHA KALIN TENDONLAR"
+   }
+  }
+ ]
+}

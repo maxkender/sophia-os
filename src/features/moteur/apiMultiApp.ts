@@ -35,6 +35,8 @@ export interface LienLabelApplicationRow {
   application_id: string;
   /** Seuil de pertinence à l'import pour cette application (0330, 50 par défaut). */
   pertinence_min?: number;
+  /** 1078 : chaque post importé attend « À cocher » (slide de fin de l'application). */
+  fin_app?: boolean;
 }
 
 export interface ReserveLabelApplication {
@@ -167,7 +169,7 @@ export async function creerApplication(input: { nom: string; slug: string }): Pr
 export async function listerLiensLabels(): Promise<LienLabelApplicationRow[]> {
   const { data, error } = await supabase
     .from("label_applications")
-    .select("label_id, application_id, pertinence_min")
+    .select("label_id, application_id, pertinence_min, fin_app")
     .order("created_at");
   if (error) throw error;
   return (data ?? []) as LienLabelApplicationRow[];
@@ -244,6 +246,19 @@ export async function definirSeuilPertinenceLabel(
   const { error } = await supabase
     .from("label_applications")
     .update({ pertinence_min: valeur })
+    .eq("label_id", labelId)
+    .eq("application_id", applicationId);
+  if (error) throw error;
+}
+
+/**
+ * 1078 : la slide de fin d'une application sur un label. Allumée, chaque nouveau post du label attend
+ * « À cocher » dans la Bible avant l'import (remplacer la dernière slide, en ajouter une, rien, écarter).
+ */
+export async function definirFinAppLabel(labelId: string, applicationId: string, actif: boolean): Promise<void> {
+  const { error } = await supabase
+    .from("label_applications")
+    .update({ fin_app: actif })
     .eq("label_id", labelId)
     .eq("application_id", applicationId);
   if (error) throw error;

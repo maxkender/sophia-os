@@ -23,7 +23,7 @@ export const H = 1440;
 const ENCRE = "#111111";
 const ICONE_SOPHIA = "assets/sophia/icone.jpg";
 
-export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "fin";
+export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "fin";
 export type Cadrage = { x?: number; y?: number };
 /** Une photo d'élément : `format` paysage (4:3, par défaut), carre, portrait (3:4). */
 export type Photo = { image: string; format?: "paysage" | "carre" | "portrait"; cadrage?: Cadrage };
@@ -37,7 +37,7 @@ export type Slide = {
   titre?: { cx?: number; base?: number };
   /** « liste » : la mise en page des listes de 50 de @growing.diaries (couverture à une photo,
    * slide Sophia centrée sur son logo). Absent : le style @polytay. */
-  mise?: "liste";
+  mise?: "liste" | "point";
   /** Une liste : des cases rondes devant chaque point (ses listes « 50 things… instead of scrolling »). */
   cases?: boolean;
   [langue: string]: unknown;
@@ -46,6 +46,12 @@ export type Slide = {
 export type TexteCouverture = { titre: string; sous?: string };
 /** Une liste : son titre (« your mind »), sa plage (« 1–10 »), dix points « 1. read 12 books »,
  * chacun avec une petite ligne grise dessous (facultative). */
+/** Un point de ses listes « 8 things » : « 01. Walk Every Morning », une petite ligne, trois puces, une chute. */
+export type TextePoint = { titre: string; sous: string; puces: string[]; chute: string };
+/** Une étude de ses « habits … (backed by actual studies) » (13/12) : « 1. they track their progress »,
+ * une phrase d'intro, la photo à gauche, deux ou trois paragraphes à droite, la source en petit.
+ * `_mots_` : souligné, comme chez elle. */
+export type TexteEtude = { titre: string; intro: string; paragraphes: string[]; source: string };
 export type TexteListe = { titre: string; plage: string; points: { t: string; s?: string }[] };
 export type TexteElement = { titre: string; paragraphes: string[] };
 export type TexteFin = { lignes?: [string, string] };
@@ -83,9 +89,17 @@ export function textesSlide(s: Slide, langue: string): string {
   const c = contenu<Record<string, unknown>>(s, langue);
   if (s.type === "couverture") return [(c as TexteCouverture).titre.replace(/\n/g, " "), (c as TexteCouverture).sous].filter(Boolean).join(" — ");
   if (s.type === "fin") return ((c as TexteFin).lignes ?? FIN_DEFAUT).join(" — ");
+  if (s.type === "point") {
+    const t = c as TextePoint;
+    return [t.titre, t.sous, ...t.puces, t.chute].join(" — ");
+  }
   if (s.type === "liste") {
     const t = c as TexteListe;
     return [t.titre, ...t.points.map((p) => (p.s ? `${p.t} (${p.s})` : p.t))].join(" — ");
+  }
+  if (s.type === "etude") {
+    const t = c as TexteEtude;
+    return [t.titre, t.intro, ...t.paragraphes, t.source].join(" — ").replace(/_/g, "");
   }
   const t = c as TexteElement;
   return [t.titre, ...t.paragraphes].join(" — ");
@@ -314,6 +328,142 @@ async function sophiaListe(ctx: Ctx, s: Slide, c: TexteElement) {
   if (y - 70 > 1390) throw new Error("slide Sophia (liste) : texte trop long");
 }
 
+
+// --- Ses listes « 8 things » (@growing.diaries, relevé du 11/12) ---------------------
+// Un point par slide : « 01. Walk Every Morning » en haut à gauche, une petite ligne
+// grise (« Twenty minutes: »), une photo carrée à gauche, trois puces à sa droite, puis
+// une chute centrée. La couverture : une photo en haut, l'accroche centrée dessous.
+
+const POINT = { x: 90, titre: { taille: 46, base: 330 }, sous: { taille: 29, base: 390 }, photo: { y: 440, l: 430, h: 500 }, puces: { x: 570, largeur: 420, taille: 30, pas: 42, entre: 22 }, chute: { taille: 31, base: 1040 } } as const;
+
+async function point(ctx: Ctx, s: Slide, c: TextePoint) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error(`point « ${c.titre} » : une photo`);
+  if (c.puces.length !== 3) throw new Error(`point « ${c.titre} » : trois puces`);
+  const P = POINT;
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `${P.titre.taille}px "${POLICE.texte}"`;
+  if (ctx.measureText(c.titre).width > L - 2 * P.x) throw new Error(`point « ${c.titre} » : titre trop long`);
+  ctx.fillText(c.titre, P.x, P.titre.base);
+  ctx.fillStyle = GRIS;
+  ctx.font = `${P.sous.taille}px "${POLICE.texte}"`;
+  ctx.fillText(c.sous, P.x, P.sous.base);
+  remplir(ctx, await image(photos[0].image), P.x, P.photo.y, P.photo.l, P.photo.h, photos[0].cadrage);
+  // Les puces, centrées verticalement sur la photo.
+  ctx.font = `${P.puces.taille}px "${POLICE.texte}"`;
+  const blocs = c.puces.map((t) => couper(ctx, t, P.puces.largeur - 30));
+  if (blocs.some((b) => b.length > 3)) throw new Error(`point « ${c.titre} » : une puce tient en trois lignes au plus`);
+  const hauteur = blocs.reduce((h, b) => h + b.length * P.puces.pas, 0) + (blocs.length - 1) * P.puces.entre;
+  let y = P.photo.y + (P.photo.h - hauteur) / 2 + P.puces.taille;
+  ctx.fillStyle = ENCRE;
+  for (const b of blocs) {
+    ctx.fillText("•", P.puces.x, y);
+    for (const l of b) {
+      ctx.fillText(l, P.puces.x + 30, y);
+      y += P.puces.pas;
+    }
+    y += P.puces.entre;
+  }
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#333333";
+  ctx.font = `${P.chute.taille}px "${POLICE.texte}"`;
+  const ch = couper(ctx, c.chute, L - 2 * P.x);
+  if (ch.length > 2) throw new Error(`point « ${c.titre} » : la chute tient en deux lignes`);
+  for (const [i, l] of ch.entries()) ctx.fillText(l, L / 2, P.chute.base + i * 44);
+}
+
+/** Sa couverture des « 8 things » : une photo en haut, l'accroche centrée dessous (trois lignes). */
+async function couverturePoint(ctx: Ctx, s: Slide, c: TexteCouverture) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error("couverture (point) : une photo");
+  remplir(ctx, await image(photos[0].image), 100, 250, 880, 600, photos[0].cadrage);
+  ctx.fillStyle = ENCRE;
+  ctx.textAlign = "center";
+  ctx.font = `40px "${POLICE.texte}"`;
+  const lignes = c.titre.split("\n");
+  if (lignes.length > 4) throw new Error("couverture (point) : quatre lignes au plus");
+  for (const [i, l] of lignes.entries()) {
+    if (ctx.measureText(l).width > 900) throw new Error(`couverture (point) : « ${l} » déborde`);
+    ctx.fillText(l, L / 2, 940 + i * 56);
+  }
+}
+
+
+// --- Ses « habits … (backed by actual studies) » (@growing.diaries, relevé du 13/12) -------
+// « 1. they track their progress » en haut à gauche, une phrase d'intro dessous, la photo à
+// gauche, le texte à droite, la référence de l'étude en petit en bas. Quelques mots soulignés.
+
+const ETUDE = { x: 55, titre: { taille: 44, base: 250, pas: 56 }, intro: { taille: 29, ecart: 70, pas: 40, largeur: 700 }, photo: { y: 470, l: 480, h: 400 }, colonne: { x: 575, largeur: 450, taille: 29, pas: 40, entre: 26 }, source: { taille: 19, base: 1040, pas: 26 }, fin: 1000 } as const;
+
+type Mot = { m: string; s: boolean };
+/** Coupe un texte à `_soulignés_` en lignes de mots (chacun sait s'il est souligné). */
+function couperSouligne(ctx: Ctx, t: string, largeur: number): Mot[][] {
+  const mots: Mot[] = [];
+  let dedans = false;
+  for (let m of t.split(/\s+/).filter(Boolean)) {
+    let s = dedans;
+    if (m.startsWith("_")) { s = true; dedans = true; m = m.slice(1); }
+    if (m.endsWith("_") || /_[.,;:!?»”"')]*$/.test(m)) { dedans = false; m = m.replace(/_(?=[.,;:!?»”"')]*$)/, ""); }
+    mots.push({ m, s });
+  }
+  const lignes: Mot[][] = [];
+  let cur: Mot[] = [];
+  const texte = (l: Mot[]) => l.map((w) => w.m).join(" ");
+  for (const w of mots) {
+    if (cur.length && ctx.measureText(texte([...cur, w])).width > largeur) { lignes.push(cur); cur = [w]; }
+    else cur.push(w);
+  }
+  if (cur.length) lignes.push(cur);
+  return lignes;
+}
+function ecrireSouligne(ctx: Ctx, ligne: Mot[], x: number, y: number, taille: number) {
+  const esp = ctx.measureText(" ").width;
+  let cx = x;
+  for (const [i, w] of ligne.entries()) {
+    const lw = ctx.measureText(w.m).width;
+    ctx.fillText(w.m, cx, y);
+    if (w.s) {
+      const suiv = ligne[i + 1]?.s;
+      ctx.fillRect(cx, y + taille * 0.14, lw + (suiv ? esp : 0), Math.max(2, taille / 16));
+    }
+    cx += lw + esp;
+  }
+}
+
+async function etude(ctx: Ctx, s: Slide, c: TexteEtude) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error(`étude « ${c.titre} » : une photo`);
+  const E = ETUDE;
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `${E.titre.taille}px "${POLICE.texte}"`;
+  const tl = couperSouligne(ctx, c.titre, L - 2 * E.x);
+  if (tl.length > 2) throw new Error(`étude « ${c.titre} » : titre en deux lignes au plus`);
+  let y: number = E.titre.base;
+  for (const l of tl) { ecrireSouligne(ctx, l, E.x, y, E.titre.taille); y += E.titre.pas; }
+  y += E.intro.ecart - E.titre.pas;
+  ctx.font = `${E.intro.taille}px "${POLICE.texte}"`;
+  const il = couperSouligne(ctx, c.intro, E.intro.largeur);
+  if (il.length > 3) throw new Error(`étude « ${c.titre} » : intro en trois lignes au plus`);
+  for (const l of il) { ecrireSouligne(ctx, l, E.x, y, E.intro.taille); y += E.intro.pas; }
+  const py = Math.max(E.photo.y, y + 30);
+  remplir(ctx, await image(photos[0].image), E.x, py, E.photo.l, E.photo.h, photos[0].cadrage);
+  ctx.font = `${E.colonne.taille}px "${POLICE.texte}"`;
+  let cy = py + E.colonne.taille;
+  for (const p of c.paragraphes) {
+    for (const l of couperSouligne(ctx, p, E.colonne.largeur)) { ecrireSouligne(ctx, l, E.colonne.x, cy, E.colonne.taille); cy += E.colonne.pas; }
+    cy += E.colonne.entre;
+  }
+  if (cy - E.colonne.entre - E.colonne.pas > E.fin) throw new Error(`étude « ${c.titre} » : texte de droite trop long`);
+  ctx.fillStyle = GRIS;
+  ctx.font = `${E.source.taille}px "${POLICE.texte}"`;
+  const sl = couper(ctx, c.source, L - 2 * E.x);
+  if (sl.length > 2) throw new Error(`étude « ${c.titre} » : source en deux lignes au plus`);
+  const sb = Math.max(E.source.base, py + E.photo.h + 70, cy + 30);
+  for (const [i, l] of sl.entries()) ctx.fillText(l, E.x, sb + i * E.source.pas);
+}
+
 // --- La couverture et la fin -------------------------------------------------------
 
 /** Ses mesures (« hobbies that make you / impossible to bore ») : la grande photo à
@@ -368,9 +518,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
-  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
+  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
   else if (s.type === "element") await element(ctx, s, c as TexteElement, false);
-  else if (s.type === "sophia") await (s.mise === "liste" ? sophiaListe(ctx, s, c as TexteElement) : element(ctx, s, c as TexteElement, true));
+  else if (s.type === "point") await point(ctx, s, c as TextePoint);
+  else if (s.type === "etude") await etude(ctx, s, c as TexteEtude);
+  else if (s.type === "sophia") await (s.mise === "liste" || s.mise === "point" ? sophiaListe(ctx, s, c as TexteElement) : element(ctx, s, c as TexteElement, true));
   else if (s.type === "liste") await liste(ctx, s, c as TexteListe);
   else if (s.type === "fin") fin(ctx, c as TexteFin);
   else throw new Error(`type de slide inconnu : ${s.type}`);

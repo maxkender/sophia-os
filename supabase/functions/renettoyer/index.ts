@@ -3,6 +3,7 @@ import {
   mimeDepuisBase64,
   type EvenementEtape,
 } from "../_shared/gemini.ts";
+import { estImageFinie } from "../_shared/image_finie.ts";
 import { reponseNdjson, veutStream } from "../_shared/nettoyage_etapes.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
@@ -38,12 +39,20 @@ Deno.serve(async (request) => {
   ) => {
     const { data: slide } = await supabase
       .from("post_slides")
-      .select("id, position, reference_url, post_id")
+      .select("id, position, reference_url, post_id, media_library(storage_path)")
       .eq("id", postSlideId)
       .single();
     if (!slide) {
       emit?.({ etape: "ready", statut: "echec", detail: "slide introuvable" });
       return { ok: false as const, nettoyee: false, motif: "slide introuvable" };
+    }
+    // Image finie (pod livré, slide de fin d'appli) : son texte est voulu.
+    // La nettoyer ou la remplacer effacerait la slide elle-même.
+    // deno-lint-ignore no-explicit-any
+    if (estImageFinie((slide as any).media_library?.storage_path)) {
+      const motif = "image finie (pod ou fin d'appli) : son texte est voulu";
+      emit?.({ etape: "ready", statut: "echec", detail: motif });
+      return { ok: false as const, nettoyee: false, motif };
     }
 
     const { data: post } = await supabase

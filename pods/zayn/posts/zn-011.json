@@ -1,0 +1,1843 @@
+{
+ "id": "zn-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7701127594913172768",
+  "vues": 732600,
+  "publie_le": "2026-10-26",
+  "accroche": "How to fix Anterior Pelvic Tilt"
+ },
+ "titre": {
+  "en": "Exercises for anterior pelvic tilt: hip flexors, lower back, glutes, abs",
+  "hu": "Gyakorlatok medence-előrebillenésre: csípőhajlítók, derék, farizom, has",
+  "sr": "Vežbe za prednji nagib karlice: kukovi, donji deo leđa, glutei, stomak",
+  "it": "Esercizi per l'antiversione del bacino: flessori, zona lombare, glutei, addome",
+  "ro": "Exerciții pentru bazinul înclinat în față: flexori, zona lombară, fesieri, abdomen",
+  "pt-BR": "Exercícios para anteversão pélvica: flexores, lombar, glúteos, abdômen",
+  "tr": "Anterior pelvik tilt için egzersizler: kalça fleksörleri, bel, kalça, karın"
+ },
+ "legendes": {
+  "en": "Stretch what's tight, strengthen what's weak. Save this routine 🧘‍♂️ #calisthenics #posture #mobility #stretching #workout",
+  "hu": "Nyújtsd, ami feszes, erősítsd, ami gyenge. Mentsd el ezt a rutint 🧘‍♂️ #kalisztenika #testtartas #mobilitas #nyujtas #edzes",
+  "sr": "Istegni ono što je zategnuto, ojačaj ono što je slabo. Sačuvaj rutinu 🧘‍♂️ #kalistenika #drzanje #mobilnost #istezanje #trening",
+  "it": "Allunga ciò che è rigido, rinforza ciò che è debole. Salva la routine 🧘‍♂️ #calisthenics #postura #mobilita #stretching #allenamento",
+  "ro": "Întinde ce e rigid, întărește ce e slab. Salvează rutina 🧘‍♂️ #calistenie #postura #mobilitate #stretching #antrenament",
+  "pt-BR": "Alonga o que tá tenso, fortalece o que tá fraco. Salva essa rotina 🧘‍♂️ #calistenia #postura #mobilidade #alongamento #treino",
+  "tr": "Gergin olanı esnet, zayıf olanı güçlendir. Bu rutini kaydet 🧘‍♂️ #kalistenik #duruş #mobilite #esneme #antrenman"
+ },
+ "musique": {
+  "titre": "MEANT TO BE (HARDSTYLE SLOWED)",
+  "url": "https://www.tiktok.com/music/meant-to-be-hardstyle-slowed-7652767270490097665"
+ },
+ "notes": "Son diaporama « How to fix Anterior Pelvic Tilt » (26/10, 732,6 k vues, 2e de « Posts prouvés à refaire »), SANS IA : sa couverture anatomique (bassin basculé / neutre, ses 12 étiquettes) et ses 4 planches (fléchisseurs de hanche, bas du dos, fessiers, abdos) au pixel près, son personnage compris ; titres (Inter Black), étiquettes et noms d'exercices (Inter Bold) effacés et réécrits, ses noms latins entre parenthèses gardés. Règle du conseil risqué (AGENT.md) : « How to fix » (une promesse de corriger une posture) devient « Exercises for Anterior Pelvic Tilt », même thème, sans promesse. Sa slide 6 « USE ABMAXX » (appli concurrente, en dernier) est remplacée, au milieu (4e), par la page Calyra de zn-004. Traduit à la main dans les 7 langues du palier 1.",
+ "images": {
+  "images/source/7701127594913172768/1.jpg": {
+   "source": "sa slide 1 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7701127594913172768",
+   "slide": 1
+  },
+  "images/source/7701127594913172768/2.jpg": {
+   "source": "sa slide 2 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7701127594913172768",
+   "slide": 2
+  },
+  "images/source/7701127594913172768/3.jpg": {
+   "source": "sa slide 3 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7701127594913172768",
+   "slide": 3
+  },
+  "images/source/7701127594913172768/4.jpg": {
+   "source": "sa slide 4 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7701127594913172768",
+   "slide": 4
+  },
+  "images/source/7701127594913172768/5.jpg": {
+   "source": "sa slide 5 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7701127594913172768",
+   "slide": 5
+  },
+  "images/source/7706675661141708064/5.jpg": {
+   "source": "sa slide 5 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701127594913172768/1.jpg",
+   "zones": [
+    {
+     "id": "x_l1",
+     "type": "efface",
+     "box": [
+      240,
+      18,
+      610,
+      120
+     ]
+    },
+    {
+     "id": "x_l2",
+     "type": "efface",
+     "box": [
+      76,
+      138,
+      936,
+      108
+     ]
+    },
+    {
+     "id": "x_A1",
+     "type": "efface",
+     "box": [
+      65,
+      600,
+      149,
+      87
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_A2",
+     "type": "efface",
+     "box": [
+      64,
+      804,
+      132,
+      59
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_A3",
+     "type": "efface",
+     "box": [
+      26,
+      1056,
+      143,
+      61
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_A4",
+     "type": "efface",
+     "box": [
+      489,
+      1123,
+      78,
+      54
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_A5",
+     "type": "efface",
+     "box": [
+      26,
+      1347,
+      85,
+      63
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_A6",
+     "type": "efface",
+     "box": [
+      412,
+      1405,
+      141,
+      54
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_B1",
+     "type": "efface",
+     "box": [
+      883,
+      378,
+      173,
+      56
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_B2",
+     "type": "efface",
+     "box": [
+      895,
+      596,
+      97,
+      62
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_B3",
+     "type": "efface",
+     "box": [
+      897,
+      800,
+      96,
+      57
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_B4",
+     "type": "efface",
+     "box": [
+      967,
+      1064,
+      103,
+      54
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_B5",
+     "type": "efface",
+     "box": [
+      598,
+      1367,
+      105,
+      62
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_B6",
+     "type": "efface",
+     "box": [
+      921,
+      1412,
+      140,
+      60
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_ab",
+     "type": "efface",
+     "box": [
+      968,
+      1122,
+      52,
+      22
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "l1",
+     "type": "titre",
+     "box": [
+      40,
+      24,
+      1000,
+      104
+     ],
+     "taille": 100,
+     "efface": "aucun"
+    },
+    {
+     "id": "l2",
+     "type": "titre",
+     "box": [
+      40,
+      140,
+      1000,
+      104
+     ],
+     "taille": 100,
+     "efface": "aucun"
+    },
+    {
+     "id": "A1",
+     "type": "gras",
+     "box": [
+      69,
+      601,
+      150,
+      88
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "A2",
+     "type": "gras",
+     "box": [
+      68,
+      805,
+      135,
+      60
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "A3",
+     "type": "gras",
+     "box": [
+      30,
+      1057,
+      150,
+      62
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "A4",
+     "type": "gras",
+     "box": [
+      493,
+      1124,
+      120,
+      55
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "A5",
+     "type": "gras",
+     "box": [
+      30,
+      1348,
+      110,
+      64
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "A6",
+     "type": "gras",
+     "box": [
+      416,
+      1406,
+      150,
+      55
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "B1",
+     "type": "gras",
+     "box": [
+      887,
+      379,
+      180,
+      57
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "B2",
+     "type": "gras",
+     "box": [
+      899,
+      597,
+      165,
+      63
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "B3",
+     "type": "gras",
+     "box": [
+      901,
+      801,
+      165,
+      58
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "B4",
+     "type": "gras",
+     "box": [
+      971,
+      1065,
+      104,
+      55
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "B5",
+     "type": "gras",
+     "box": [
+      602,
+      1368,
+      100,
+      63
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "B6",
+     "type": "gras",
+     "box": [
+      925,
+      1413,
+      148,
+      61
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "ab",
+     "type": "gras",
+     "box": [
+      971,
+      1123,
+      100,
+      22
+     ],
+     "taille": 18,
+     "align": "gauche",
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "l1": "Exercises for",
+    "l2": "Anterior Pelvic Tilt",
+    "A1": "Increased\nLower Back\nArch",
+    "A2": "Anterior\nPelvic Tilt",
+    "A3": "Tight\nHip Flexors",
+    "A4": "Weak\nGlutes",
+    "A5": "Tight\nQuads",
+    "A6": "Tight\nLower Back",
+    "B1": "Neutral\nHead Position",
+    "B2": "Neutral\nSpine",
+    "B3": "Neutral\nPelvis",
+    "B4": "Stronger\nCore",
+    "B5": "Stronger\nGlutes",
+    "B6": "Stronger\nHamstrings",
+    "ab": "(ABS)"
+   },
+   "hu": {
+    "l1": "Gyakorlatok",
+    "l2": "medence-előrebillenésre",
+    "A1": "Fokozott\nágyéki\nhomorulat",
+    "A2": "Medence-\nelőrebillenés",
+    "A3": "Feszes\ncsípőhajlítók",
+    "A4": "Gyenge\nfarizom",
+    "A5": "Feszes\ncombizom",
+    "A6": "Feszes\nderék",
+    "B1": "Semleges\nfejtartás",
+    "B2": "Semleges\ngerinc",
+    "B3": "Semleges\nmedence",
+    "B4": "Erősebb\ntörzs",
+    "B5": "Erősebb\nfarizom",
+    "B6": "Erősebb\ncombhajlítók",
+    "ab": "(HAS)"
+   },
+   "sr": {
+    "l1": "Vežbe za",
+    "l2": "prednji nagib karlice",
+    "A1": "Pojačan\nluk donjeg\ndela leđa",
+    "A2": "Prednji nagib\nkarlice",
+    "A3": "Zategnuti\npregibači kuka",
+    "A4": "Slabi\nglutei",
+    "A5": "Zategnuti\nkvadricepsi",
+    "A6": "Zategnut\ndonji deo leđa",
+    "B1": "Neutralan\npoložaj glave",
+    "B2": "Neutralna\nkičma",
+    "B3": "Neutralna\nkarlica",
+    "B4": "Jači\ncore",
+    "B5": "Jači\nglutei",
+    "B6": "Jače zadnje\nlože",
+    "ab": "(STOMAK)"
+   },
+   "it": {
+    "l1": "Esercizi per",
+    "l2": "l'antiversione del bacino",
+    "A1": "Lordosi\nlombare\naccentuata",
+    "A2": "Antiversione\ndel bacino",
+    "A3": "Flessori\ndell'anca rigidi",
+    "A4": "Glutei\ndeboli",
+    "A5": "Quadricipiti\nrigidi",
+    "A6": "Zona lombare\nrigida",
+    "B1": "Testa in\nposizione neutra",
+    "B2": "Colonna\nneutra",
+    "B3": "Bacino\nneutro",
+    "B4": "Core\npiù forte",
+    "B5": "Glutei\npiù forti",
+    "B6": "Femorali\npiù forti",
+    "ab": "(ADDOME)"
+   },
+   "ro": {
+    "l1": "Exerciții pentru",
+    "l2": "bazinul înclinat în față",
+    "A1": "Arcuire\nlombară\naccentuată",
+    "A2": "Bazin\nbasculat",
+    "A3": "Flexori de\nșold rigizi",
+    "A4": "Fesieri\nslabi",
+    "A5": "Cvadricepși\nrigizi",
+    "A6": "Zona lombară\nrigidă",
+    "B1": "Capul în\npoziție neutră",
+    "B2": "Coloană\nneutră",
+    "B3": "Bazin\nneutru",
+    "B4": "Core\nmai tare",
+    "B5": "Fesieri\nmai tari",
+    "B6": "Ischiogambieri\nmai puternici",
+    "ab": "(ABDOMEN)"
+   },
+   "pt-BR": {
+    "l1": "Exercícios para",
+    "l2": "anteversão pélvica",
+    "A1": "Arco\nlombar\naumentado",
+    "A2": "Anteversão\npélvica",
+    "A3": "Flexores\ndo quadril\ntensos",
+    "A4": "Glúteos\nfracos",
+    "A5": "Quadríceps\ntensos",
+    "A6": "Lombar\ntensa",
+    "B1": "Cabeça em\nposição neutra",
+    "B2": "Coluna\nneutra",
+    "B3": "Pelve\nneutra",
+    "B4": "Core\nmais forte",
+    "B5": "Glúteos\nfortes",
+    "B6": "Posteriores\nmais fortes",
+    "ab": "(ABDÔMEN)"
+   },
+   "tr": {
+    "l1": "Anterior pelvik tilt",
+    "l2": "için egzersizler",
+    "A1": "Artmış\nbel\nçukuru",
+    "A2": "Öne pelvik\neğim",
+    "A3": "Gergin kalça\nfleksörleri",
+    "A4": "Zayıf\nkalça",
+    "A5": "Gergin\nön bacak",
+    "A6": "Gergin\nbel",
+    "B1": "Nötr\nbaş pozisyonu",
+    "B2": "Nötr\nomurga",
+    "B3": "Nötr\npelvis",
+    "B4": "Güçlü\ncore",
+    "B5": "Güçlü\nkalça",
+    "B6": "Güçlü arka\nbacak",
+    "ab": "(KARIN)"
+   }
+  },
+  {
+   "image": "images/source/7701127594913172768/2.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      190,
+      19,
+      722,
+      150
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      68,
+      606,
+      465,
+      48
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      718,
+      607,
+      256,
+      39
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      176,
+      1074,
+      236,
+      47
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      638,
+      1074,
+      394,
+      47
+     ]
+    },
+    {
+     "id": "x_5",
+     "type": "efface",
+     "box": [
+      91,
+      1532,
+      385,
+      48
+     ]
+    },
+    {
+     "id": "x_6",
+     "type": "efface",
+     "box": [
+      676,
+      1533,
+      292,
+      39
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      24,
+      960,
+      142
+     ],
+     "taille": 132,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      51,
+      608,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      572,
+      609,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      44,
+      1076,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      572,
+      1076,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e5",
+     "type": "gras",
+     "box": [
+      34,
+      1534,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e6",
+     "type": "gras",
+     "box": [
+      572,
+      1535,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Hip Flexors",
+    "e1": "Kneeling Hip Flexor Stretch",
+    "e2": "Couch Stretch",
+    "e3": "Lunge Stretch",
+    "e4": "Standing Quad Stretch",
+    "e5": "Low Lunge with Reach",
+    "e6": "Runner’s Stretch"
+   },
+   "hu": {
+    "t": "Csípőhajlítók",
+    "e1": "Térdelő csípőhajlító-nyújtás",
+    "e2": "Kanapé nyújtás",
+    "e3": "Kitöréses nyújtás",
+    "e4": "Álló combfeszítő-nyújtás",
+    "e5": "Mély kitörés felnyújtással",
+    "e6": "Futónyújtás"
+   },
+   "sr": {
+    "t": "Pregibači kuka",
+    "e1": "Istezanje kuka na kolenu",
+    "e2": "Istezanje uz zid",
+    "e3": "Istezanje u iskoraku",
+    "e4": "Istezanje kvadricepsa",
+    "e5": "Duboki iskorak s rukom gore",
+    "e6": "Trkačko istezanje"
+   },
+   "it": {
+    "t": "Flessori dell'anca",
+    "e1": "Allungamento flessori in ginocchio",
+    "e2": "Couch stretch",
+    "e3": "Allungamento in affondo",
+    "e4": "Allungamento quadricipite",
+    "e5": "Affondo basso con braccio in alto",
+    "e6": "Allungamento del corridore"
+   },
+   "ro": {
+    "t": "Flexorii șoldului",
+    "e1": "Întinderea flexorilor din genunchi",
+    "e2": "Întindere la perete",
+    "e3": "Întindere în fandare",
+    "e4": "Întinderea cvadricepsului",
+    "e5": "Fandare joasă cu brațul sus",
+    "e6": "Întinderea alergătorului"
+   },
+   "pt-BR": {
+    "t": "Flexores do quadril",
+    "e1": "Alongamento do flexor ajoelhado",
+    "e2": "Alongamento na parede",
+    "e3": "Alongamento em avanço",
+    "e4": "Alongamento de quadríceps",
+    "e5": "Avanço baixo com braço estendido",
+    "e6": "Alongamento do corredor"
+   },
+   "tr": {
+    "t": "Kalça fleksörleri",
+    "e1": "Diz üstü kalça fleksör esnemesi",
+    "e2": "Duvarda kalça esnemesi",
+    "e3": "Hamle esnemesi",
+    "e4": "Ayakta ön bacak esnemesi",
+    "e5": "Kol yukarıda alçak hamle",
+    "e6": "Koşucu esnemesi"
+   }
+  },
+  {
+   "image": "images/source/7701127594913172768/3.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      154,
+      125,
+      807,
+      127
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      122,
+      618,
+      228,
+      40
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      639,
+      619,
+      301,
+      39
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      77,
+      957,
+      376,
+      39
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      671,
+      957,
+      280,
+      47
+     ]
+    },
+    {
+     "id": "x_5",
+     "type": "efface",
+     "box": [
+      89,
+      1338,
+      358,
+      39
+     ]
+    },
+    {
+     "id": "x_6",
+     "type": "efface",
+     "box": [
+      720,
+      1334,
+      226,
+      46
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      128,
+      960,
+      120
+     ],
+     "taille": 114,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      8,
+      620,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      540,
+      621,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      15,
+      959,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      561,
+      959,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e5",
+     "type": "gras",
+     "box": [
+      18,
+      1340,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e6",
+     "type": "gras",
+     "box": [
+      572,
+      1336,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Lower Back",
+    "e1": "Child’s Pose",
+    "e2": "Cat-Cow Stretch",
+    "e3": "Knee to Chest Stretch",
+    "e4": "Figure 4 Stretch",
+    "e5": "Seated Forward Fold",
+    "e6": "Supine Twist"
+   },
+   "hu": {
+    "t": "Derék",
+    "e1": "Gyermekpóz",
+    "e2": "Macska-tehén",
+    "e3": "Térd a mellkashoz",
+    "e4": "Négyes nyújtás",
+    "e5": "Ülő előrehajlás",
+    "e6": "Fekvő csavarás"
+   },
+   "sr": {
+    "t": "Donji deo leđa",
+    "e1": "Poza deteta",
+    "e2": "Mačka-krava",
+    "e3": "Koleno na grudi",
+    "e4": "Istezanje u obliku broja 4",
+    "e5": "Pretklon u sedu",
+    "e6": "Ležeći uvrtaj"
+   },
+   "it": {
+    "t": "Zona lombare",
+    "e1": "Posizione del bambino",
+    "e2": "Gatto-mucca",
+    "e3": "Ginocchio al petto",
+    "e4": "Stretching a figura 4",
+    "e5": "Piegamento in avanti da seduto",
+    "e6": "Torsione supina"
+   },
+   "ro": {
+    "t": "Zona lombară",
+    "e1": "Poziția copilului",
+    "e2": "Pisică-vacă",
+    "e3": "Genunchiul la piept",
+    "e4": "Întindere în forma cifrei 4",
+    "e5": "Aplecare în față din șezut",
+    "e6": "Răsucire din culcat"
+   },
+   "pt-BR": {
+    "t": "Lombar",
+    "e1": "Postura da criança",
+    "e2": "Gato-vaca",
+    "e3": "Joelho ao peito",
+    "e4": "Alongamento em 4",
+    "e5": "Flexão à frente sentado",
+    "e6": "Torção deitado"
+   },
+   "tr": {
+    "t": "Bel",
+    "e1": "Çocuk pozu",
+    "e2": "Kedi-inek",
+    "e3": "Diz göğse",
+    "e4": "4 esnemesi",
+    "e5": "Oturarak öne eğilme",
+    "e6": "Sırtüstü burgu"
+   }
+  },
+  {
+   "image": "images/source/7706675661141708064/5.jpg",
+   "zones": [
+    {
+     "id": "x_i1",
+     "type": "efface",
+     "box": [
+      16,
+      688,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i2",
+     "type": "efface",
+     "box": [
+      16,
+      1010,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i3",
+     "type": "efface",
+     "box": [
+      14,
+      1328,
+      256,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_titre",
+     "type": "efface",
+     "box": [
+      30,
+      9,
+      770,
+      310
+     ]
+    },
+    {
+     "id": "x_logo",
+     "type": "efface",
+     "box": [
+      812,
+      2,
+      240,
+      262
+     ]
+    },
+    {
+     "id": "x_lien",
+     "type": "efface",
+     "box": [
+      300,
+      316,
+      480,
+      80
+     ]
+    },
+    {
+     "id": "x_tel",
+     "type": "efface",
+     "box": [
+      282,
+      392,
+      600,
+      1220
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "grand",
+     "box": [
+      40,
+      60,
+      740,
+      106
+     ],
+     "efface": "aucun",
+     "taille": 106
+    },
+    {
+     "id": "t2",
+     "type": "grand",
+     "box": [
+      40,
+      194,
+      740,
+      112
+     ],
+     "couleur": "bleu",
+     "efface": "aucun",
+     "taille": 118
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      838,
+      22,
+      172,
+      172
+     ]
+    },
+    {
+     "id": "nom",
+     "type": "grand",
+     "box": [
+      815,
+      199,
+      230,
+      56
+     ],
+     "taille": 52,
+     "couleur": "bleu",
+     "efface": "aucun"
+    },
+    {
+     "id": "avec",
+     "type": "grand",
+     "box": [
+      200,
+      324,
+      680,
+      64
+     ],
+     "taille": 62,
+     "efface": "aucun"
+    },
+    {
+     "id": "i1",
+     "type": "grand",
+     "box": [
+      12,
+      684,
+      268,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i2",
+     "type": "grand",
+     "box": [
+      10,
+      1006,
+      272,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i3",
+     "type": "grand",
+     "box": [
+      10,
+      1324,
+      276,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      414,
+      560,
+      1185
+     ]
+    }
+   ],
+   "en": {
+    "t1": "TRACK",
+    "t2": "YOUR MEALS",
+    "nom": "CALYRA",
+    "avec": "WITH THE CALYRA APP",
+    "i1": "SNAP YOUR\nPLATE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "DAILY\nMEAL LOG",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "KÖVESD",
+    "t2": "AZ ÉTKEZÉSEID",
+    "nom": "CALYRA",
+    "avec": "A CALYRA ALKALMAZÁSSAL",
+    "i1": "FOTÓZD LE\nA TÁNYÉRT",
+    "i2": "KALÓRIA\nÉS MAKRÓK",
+    "i3": "NAPI\nÉTKEZÉSNAPLÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "PRATI",
+    "t2": "SVOJE OBROKE",
+    "nom": "CALYRA",
+    "avec": "SA APLIKACIJOM CALYRA",
+    "i1": "SLIKAJ\nTANJIR",
+    "i2": "KALORIJE\nI MAKROI",
+    "i3": "DNEVNIK\nOBROKA",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "TIENI TRACCIA",
+    "t2": "DEI TUOI PASTI",
+    "nom": "CALYRA",
+    "avec": "CON L'APP CALYRA",
+    "i1": "FOTOGRAFA\nIL PIATTO",
+    "i2": "CALORIE\nE MACRO",
+    "i3": "DIARIO\nDEI PASTI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "URMĂREȘTE",
+    "t2": "CE MĂNÂNCI",
+    "nom": "CALYRA",
+    "avec": "CU APLICAȚIA CALYRA",
+    "i1": "FOTOGRAFIAZĂ\nFARFURIA",
+    "i2": "CALORII\nȘI MACRO",
+    "i3": "JURNAL\nDE MESE",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "ACOMPANHE",
+    "t2": "SUAS REFEIÇÕES",
+    "nom": "CALYRA",
+    "avec": "COM O APP CALYRA",
+    "i1": "FOTOGRAFE\nO PRATO",
+    "i2": "CALORIAS\nE MACROS",
+    "i3": "DIÁRIO DE\nREFEIÇÕES",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "ÖĞÜNLERİNİ",
+    "t2": "TAKİP ET",
+    "nom": "CALYRA",
+    "avec": "CALYRA UYGULAMASIYLA",
+    "i1": "TABAĞININ\nFOTOĞRAFINI ÇEK",
+    "i2": "KALORİ\nVE MAKROLAR",
+    "i3": "GÜNLÜK\nÖĞÜN KAYDI",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701127594913172768/4.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      282,
+      16,
+      516,
+      141
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      173,
+      489,
+      204,
+      48
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      688,
+      489,
+      233,
+      48
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      80,
+      1002,
+      388,
+      49
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      742,
+      1004,
+      127,
+      47
+     ]
+    },
+    {
+     "id": "x_5",
+     "type": "efface",
+     "box": [
+      131,
+      1529,
+      282,
+      49
+     ]
+    },
+    {
+     "id": "x_6",
+     "type": "efface",
+     "box": [
+      752,
+      1532,
+      123,
+      47
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      22,
+      960,
+      132
+     ],
+     "taille": 124,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      25,
+      491,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      555,
+      491,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      24,
+      1004,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      556,
+      1006,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e5",
+     "type": "gras",
+     "box": [
+      22,
+      1531,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e6",
+     "type": "gras",
+     "box": [
+      564,
+      1534,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Glutes",
+    "e1": "Hip Thrust",
+    "e2": "Glute Bridge",
+    "e3": "Bulgarian Split Squat",
+    "e4": "Lunge",
+    "e5": "Single Leg RDL",
+    "e6": "Squat"
+   },
+   "hu": {
+    "t": "Farizom",
+    "e1": "Csípőemelés",
+    "e2": "Farizomhíd",
+    "e3": "Bolgár guggolás",
+    "e4": "Kitörés",
+    "e5": "Egylábas román felhúzás",
+    "e6": "Guggolás"
+   },
+   "sr": {
+    "t": "Glutei",
+    "e1": "Hip thrust",
+    "e2": "Glute most",
+    "e3": "Bugarski čučanj",
+    "e4": "Iskorak",
+    "e5": "Rumunsko dizanje na jednoj nozi",
+    "e6": "Čučanj"
+   },
+   "it": {
+    "t": "Glutei",
+    "e1": "Hip thrust",
+    "e2": "Ponte glutei",
+    "e3": "Squat bulgaro",
+    "e4": "Affondo",
+    "e5": "Stacco rumeno a una gamba",
+    "e6": "Squat"
+   },
+   "ro": {
+    "t": "Fesieri",
+    "e1": "Hip thrust",
+    "e2": "Pod fesier",
+    "e3": "Genuflexiuni bulgărești",
+    "e4": "Fandare",
+    "e5": "Îndreptări românești pe un picior",
+    "e6": "Genuflexiuni"
+   },
+   "pt-BR": {
+    "t": "Glúteos",
+    "e1": "Elevação pélvica",
+    "e2": "Ponte de glúteo",
+    "e3": "Agachamento búlgaro",
+    "e4": "Avanço",
+    "e5": "Stiff unilateral",
+    "e6": "Agachamento"
+   },
+   "tr": {
+    "t": "Kalça kasları",
+    "e1": "Hip thrust",
+    "e2": "Kalça köprüsü",
+    "e3": "Bulgar squat",
+    "e4": "Hamle",
+    "e5": "Tek bacak RDL",
+    "e6": "Squat"
+   }
+  },
+  {
+   "image": "images/source/7701127594913172768/5.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      336,
+      26,
+      407,
+      175
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      146,
+      595,
+      248,
+      43
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      711,
+      595,
+      219,
+      52
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      171,
+      1023,
+      193,
+      42
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      650,
+      1024,
+      334,
+      52
+     ]
+    },
+    {
+     "id": "x_5",
+     "type": "efface",
+     "box": [
+      207,
+      1447,
+      125,
+      42
+     ]
+    },
+    {
+     "id": "x_6",
+     "type": "efface",
+     "box": [
+      646,
+      1444,
+      371,
+      43
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      30,
+      960,
+      166
+     ],
+     "taille": 156,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      20,
+      597,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      571,
+      597,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      18,
+      1025,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      567,
+      1026,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e5",
+     "type": "gras",
+     "box": [
+      20,
+      1449,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    },
+    {
+     "id": "e6",
+     "type": "gras",
+     "box": [
+      572,
+      1446,
+      500,
+      42
+     ],
+     "taille": 37,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Abs",
+    "e1": "Hollow Hold",
+    "e2": "Leg Raises",
+    "e3": "Crunches",
+    "e4": "Bicycle Crunches",
+    "e5": "Plank",
+    "e6": "Mountain Climbers"
+   },
+   "hu": {
+    "t": "Hasizom",
+    "e1": "Hollow tartás",
+    "e2": "Lábemelés",
+    "e3": "Hasprés",
+    "e4": "Bicikliző hasprés",
+    "e5": "Plank",
+    "e6": "Hegymászó"
+   },
+   "sr": {
+    "t": "Trbušnjaci",
+    "e1": "Hollow držanje",
+    "e2": "Podizanje nogu",
+    "e3": "Krančevi",
+    "e4": "Bicikl kranč",
+    "e5": "Plank",
+    "e6": "Planinari"
+   },
+   "it": {
+    "t": "Addominali",
+    "e1": "Hollow hold",
+    "e2": "Sollevamento gambe",
+    "e3": "Crunch",
+    "e4": "Crunch bicicletta",
+    "e5": "Plank",
+    "e6": "Mountain climber"
+   },
+   "ro": {
+    "t": "Abdomen",
+    "e1": "Hollow hold",
+    "e2": "Ridicări de picioare",
+    "e3": "Abdomene",
+    "e4": "Abdomene bicicletă",
+    "e5": "Planșă",
+    "e6": "Alpiniști"
+   },
+   "pt-BR": {
+    "t": "Abdômen",
+    "e1": "Hollow hold",
+    "e2": "Elevação de pernas",
+    "e3": "Abdominais",
+    "e4": "Abdominal bicicleta",
+    "e5": "Prancha",
+    "e6": "Escalador"
+   },
+   "tr": {
+    "t": "Karın",
+    "e1": "Hollow tutuş",
+    "e2": "Bacak kaldırma",
+    "e3": "Crunch",
+    "e4": "Bisiklet crunch",
+    "e5": "Plank",
+    "e6": "Dağcı"
+   }
+  }
+ ]
+}

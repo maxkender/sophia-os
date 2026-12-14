@@ -1,0 +1,668 @@
+{
+ "id": "bm-030",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7717034417373449492",
+  "vues": 32400,
+  "publie_le": "2026-12-08",
+  "accroche": "(sans texte) profil voûté entouré de mauvaises habitudes / profil droit entouré de bonnes habitudes"
+ },
+ "titre": {
+  "en": "posture tierlist for optimal health",
+  "it": "tierlist della postura per la salute",
+  "hu": "testtartás tierlist az egészségért",
+  "sr": "tierlista držanja za zdravlje",
+  "ro": "tierlist postură pentru sănătate",
+  "de": "haltung tierlist für deine gesundheit",
+  "tr": "sağlık için duruş tier listesi"
+ },
+ "legendes": {
+  "en": "how are you sitting right now? 🧍 #posture #health #biohacking #biology #wellness",
+  "it": "come sei seduto adesso? 🧍 #postura #salute #biohacking #biologia #benessere",
+  "hu": "hogy ülsz most? 🧍 #testtartás #egészség #biohacking #biológia #wellness",
+  "sr": "kako sediš upravo sada? 🧍 #držanje #zdravlje #biohacking #biologija #wellness",
+  "ro": "cum stai acum pe scaun? 🧍 #postură #sănătate #biohacking #biologie #wellness",
+  "de": "wie sitzt du gerade? 🧍 #haltung #gesundheit #biohacking #biologie #wellness",
+  "tr": "şu an nasıl oturuyorsun? 🧍 #duruş #sağlık #biohacking #biyoloji #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 11/12 (règle du 09/12) du post prouvé de @evofaceprime 7717034417373449492 (32,4 k vues, 08/12), le premier de la boîte. Son format (collage sans texte sur fond bleu : profil voûté entouré de fast-food, viennoiseries, soda, maïs, jeux vidéo ; profil droit entouré de viande et poisson, haltères, eau, fruits, nature) est refait au gabarit exact de @thebiomechanic : même thème (la posture), en tier list F→S. Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 8, A tier) « Enough Protein Every Day » : photo de repas de la banque, sans logo, l'appli nommée une fois avec le mot appli, protéines estimées. Photos écartées : console portable montrant un personnage de jeu protégé (Spider-Man), plusieurs photos de célébrités et de scènes de séries. Faits : tête ~5 kg, charge sur le cou ~27 kg à 60° de flexion, environ cinq fois la charge en position neutre (Hansraj, Surgical Technology International 2014, modèle) ; écran au niveau des yeux ou juste en dessous, à une longueur de bras (OSHA, Computer Workstations eTool) ; pas de posture assise « correcte » qui protège mieux le dos (Slater et al., BJSM 2019, « Sit up straight: time to re-evaluate » ; Swain et al., J Physiother 2020, revue systématique) ; bureaux assis-debout, ~80 min de moins assis par jour à 12 mois (Edwardson et al., BMJ 2018, essai SMArT Work) ; programme de marche, rechute de lombalgie retardée, médiane 208 jours contre 112 (Pocovi et al., Lancet 2024, essai WalkBack) ; protéines 1,4 à 2 g/kg/jour pour les personnes qui s'entraînent (Jäger et al., JISSN 2017, position de l'ISSN) ; exercices de renforcement du haut du dos et étirements des pectoraux, amélioration de la tête en avant et des épaules enroulées (Sheikhhoseini et al., J Manipulative Physiol Ther 2018, revue et méta-analyse) ; « la meilleure posture est la suivante » (Slater et al. 2019). Rien de médical (pas de traitement, pas de diagnostic), aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/metiers.jpg",
+   "en": {
+    "lignes": [
+     "Posture Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Postura",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Testtartás Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Držanja",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Postură",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Haltung Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Duruş Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-laptop.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Hunched Over Screens For Hours",
+    "paragraphes": [
+     "Your head weighs about 5 kg, and the further it drifts toward the screen, the harder your neck muscles work to hold it up.",
+     "Raise the screen, sit back in your chair and let it support you."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Curvi sugli Schermi per Ore",
+    "paragraphes": [
+     "La tua testa pesa circa 5 kg, e più si sporge verso lo schermo, più i muscoli del collo devono lavorare per tenerla su.",
+     "Alza lo schermo, siediti in fondo alla sedia e lasciati sostenere dallo schienale."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Órákig Képernyő Fölé Görnyedve",
+    "paragraphes": [
+     "A fejed körülbelül 5 kg, és minél jobban előrebillen a képernyő felé, annál keményebben dolgoznak a nyakizmaid, hogy megtartsák.",
+     "Emeld meg a képernyőt, ülj hátra a széken, és hagyd, hogy a háttámla megtartson."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Satima Pogrbljen nad Ekranom",
+    "paragraphes": [
+     "Glava ti je teška oko 5 kg, i što se više naginje ka ekranu, to mišići vrata više rade da je drže.",
+     "Podigni ekran, sedni dublje u stolicu i pusti naslon da te drži."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Ore Întregi Cocoșat peste Ecrane",
+    "paragraphes": [
+     "Capul tău cântărește cam 5 kg, și cu cât se apleacă mai mult spre ecran, cu atât mușchii gâtului muncesc mai mult să-l țină.",
+     "Ridică ecranul, stai mai în spate pe scaun și lasă spătarul să te susțină."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Stundenlang Über Bildschirme Gebeugt",
+    "paragraphes": [
+     "Dein Kopf wiegt etwa 5 kg, und je weiter er Richtung Bildschirm wandert, desto härter arbeiten deine Nackenmuskeln, um ihn zu halten.",
+     "Stell den Bildschirm höher, setz dich nach hinten und lass dich von der Lehne stützen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Saatlerce Ekrana Kambur",
+    "paragraphes": [
+     "Başın yaklaşık 5 kg ağırlığındadır ve ekrana doğru ne kadar uzanırsa boyun kasların onu tutmak için o kadar çok çalışır.",
+     "Ekranı yükselt, sandalyede geriye otur ve sırtlığın seni desteklemesine izin ver."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-telephone.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Phone Neck",
+    "paragraphes": [
+     "Looking down at your phone at 60° puts about 27 kg of load on your neck, around five times what it carries when you look straight ahead.",
+     "Bring the phone up to your eyes instead of dropping your head to it."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Collo da Smartphone",
+    "paragraphes": [
+     "Guardare il telefono con la testa piegata a 60° mette circa 27 kg di carico sul collo, quasi cinque volte quello che porta quando guardi dritto.",
+     "Porta il telefono all'altezza degli occhi invece di abbassare la testa."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Telefonnyak",
+    "paragraphes": [
+     "Ha 60 fokban lehajtott fejjel nézed a telefonod, kb. 27 kg terhelés jut a nyakadra, nagyjából ötször annyi, mint amikor egyenesen előre nézel.",
+     "Emeld a telefont a szemed elé, ahelyett hogy a fejedet engednéd le hozzá."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Vrat od Telefona",
+    "paragraphes": [
+     "Kada gledaš u telefon sa glavom pognutom pod 60°, na vrat ide oko 27 kg opterećenja, oko pet puta više nego kad gledaš pravo.",
+     "Podigni telefon do očiju umesto da spuštaš glavu ka njemu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Gâtul de Telefon",
+    "paragraphes": [
+     "Când te uiți în telefon cu capul aplecat la 60°, gâtul duce cam 27 kg, de aproape cinci ori mai mult decât când privești drept înainte.",
+     "Ridică telefonul la nivelul ochilor, în loc să-ți cobori capul spre el."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Handynacken",
+    "paragraphes": [
+     "Schaust du mit 60° geneigtem Kopf aufs Handy, lasten etwa 27 kg auf deinem Nacken, rund fünfmal so viel wie beim Blick geradeaus.",
+     "Heb das Handy auf Augenhöhe, statt den Kopf zu senken."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Telefon Boynu",
+    "paragraphes": [
+     "Telefona başın 60° eğik bakmak boynuna yaklaşık 27 kg yük bindirir; bu, düz bakarken taşıdığının beş katı kadardır.",
+     "Başını telefona eğmek yerine telefonu göz hizana kaldır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-genoux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Laptop On Your Lap",
+    "paragraphes": [
+     "With a laptop on your lap the screen sits far below your eyes, so your head stays bent down the whole time.",
+     "Workplace guidelines put the top of the screen at or slightly below eye level, about an arm's length away."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Portatile sulle Gambe",
+    "paragraphes": [
+     "Con il portatile sulle gambe lo schermo è molto più in basso degli occhi, così la testa resta piegata tutto il tempo.",
+     "Le linee guida per il lavoro al computer mettono il bordo alto dello schermo all'altezza degli occhi o poco sotto, a circa un braccio di distanza."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Laptop az Öledben",
+    "paragraphes": [
+     "Ha az öledben van a laptop, a képernyő jóval a szemed alatt van, így a fejed végig lehajtva marad.",
+     "A munkahelyi ajánlások szerint a képernyő teteje szemmagasságban vagy kicsit alatta legyen, nagyjából karnyújtásnyira."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Laptop u Krilu",
+    "paragraphes": [
+     "Sa laptopom u krilu ekran je mnogo ispod očiju, pa ti glava sve vreme ostaje pognuta.",
+     "Smernice za rad za računarom stavljaju vrh ekrana u visinu očiju ili malo ispod, na oko dužinu ruke."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Laptopul în Brațe",
+    "paragraphes": [
+     "Cu laptopul în brațe, ecranul e mult sub nivelul ochilor, așa că îți ții capul aplecat tot timpul.",
+     "Ghidurile pentru munca la birou pun marginea de sus a ecranului la nivelul ochilor sau puțin sub, cam la o lungime de braț."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Laptop auf dem Schoß",
+    "paragraphes": [
+     "Mit dem Laptop auf dem Schoß liegt der Bildschirm weit unter deinen Augen, also bleibt dein Kopf die ganze Zeit gesenkt.",
+     "Arbeitsschutz-Empfehlungen setzen die Oberkante des Bildschirms auf oder knapp unter Augenhöhe, etwa eine Armlänge entfernt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Kucakta Dizüstü",
+    "paragraphes": [
+     "Dizüstü bilgisayar kucağındayken ekran gözlerinin çok altında kalır, bu yüzden başın sürekli eğik durur.",
+     "İş yeri önerileri ekranın üst kenarını göz hizasına ya da biraz altına, yaklaşık bir kol boyu uzağa koyar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-droit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Sitting Perfectly Straight",
+    "paragraphes": [
+     "There's no single correct way to sit: reviews of the research haven't found one posture that protects your back better than the others.",
+     "Forcing a stiff, perfect position for hours tires you out too. Comfortable and changing beats rigid."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Stare Seduti Perfettamente Dritti",
+    "paragraphes": [
+     "Non esiste un unico modo giusto di sedersi: le revisioni della ricerca non hanno trovato una postura che protegga la schiena meglio delle altre.",
+     "Anche forzare una posizione rigida e perfetta per ore stanca. Comodo e variabile batte rigido."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Tökéletesen Egyenesen Ülni",
+    "paragraphes": [
+     "Nincs egyetlen helyes ülésmód: a kutatások áttekintései nem találtak olyan testtartást, amely jobban védené a hátat a többinél.",
+     "Órákig erőltetni egy merev, tökéletes pozíciót is kifáraszt. A kényelmes és változó jobb a merevnél."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Sedeti Savršeno Pravo",
+    "paragraphes": [
+     "Ne postoji jedan ispravan način sedenja: pregledi istraživanja nisu našli držanje koje štiti leđa bolje od ostalih.",
+     "I nametanje krutog, savršenog položaja satima te umara. Udobno i promenljivo je bolje od krutog."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Să Stai Perfect Drept",
+    "paragraphes": [
+     "Nu există un singur mod corect de a sta: analizele cercetărilor nu au găsit o postură care să protejeze spatele mai bine decât celelalte.",
+     "Și să forțezi ore întregi o poziție rigidă și perfectă te obosește. Comod și variat e mai bine decât rigid."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Kerzengerade Sitzen",
+    "paragraphes": [
+     "Es gibt nicht die eine richtige Sitzhaltung: Übersichtsarbeiten fanden keine Haltung, die den Rücken besser schützt als die anderen.",
+     "Eine steife, perfekte Position stundenlang zu erzwingen, ermüdet auch. Bequem und wechselnd schlägt starr."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Dimdik Oturmak",
+    "paragraphes": [
+     "Tek bir doğru oturuş yok: araştırma derlemeleri sırtı diğerlerinden daha iyi koruyan bir duruş bulamadı.",
+     "Saatlerce sert ve kusursuz bir pozisyonu zorlamak da yorar. Rahat ve değişen duruş, katı olandan iyidir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-debout.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Standing For Part Of The Day",
+    "paragraphes": [
+     "In a UK trial, office workers who got sit-stand desks sat about 80 minutes less per day a year later.",
+     "Take calls on your feet, or walk while you talk."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Stare in Piedi Parte della Giornata",
+    "paragraphes": [
+     "In uno studio nel Regno Unito, gli impiegati che hanno ricevuto scrivanie regolabili in altezza stavano seduti circa 80 minuti in meno al giorno un anno dopo.",
+     "Fai le telefonate in piedi, o cammina mentre parli."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "A Nap Egy Részében Állni",
+    "paragraphes": [
+     "Egy brit vizsgálatban az irodai dolgozók, akik állítható magasságú asztalt kaptak, egy évvel később napi kb. 80 perccel kevesebbet ültek.",
+     "Telefonálj állva, vagy sétálj beszélgetés közben."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Stajanje Deo Dana",
+    "paragraphes": [
+     "U britanskoj studiji, kancelarijski radnici koji su dobili stolove za sedenje i stajanje sedeli su oko 80 minuta manje dnevno godinu dana kasnije.",
+     "Razgovaraj telefonom stojeći, ili hodaj dok pričaš."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Să Stai în Picioare o Parte din Zi",
+    "paragraphes": [
+     "Într-un studiu din Marea Britanie, angajații de birou care au primit birouri reglabile pe înălțime stăteau jos cu circa 80 de minute mai puțin pe zi după un an.",
+     "Vorbește la telefon în picioare sau plimbă-te cât vorbești."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Einen Teil des Tages Stehen",
+    "paragraphes": [
+     "In einer britischen Studie saßen Büroangestellte mit Sitz-Steh-Tischen ein Jahr später rund 80 Minuten weniger pro Tag.",
+     "Telefonier im Stehen oder geh beim Reden ein paar Schritte."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Günün Bir Kısmında Ayakta Durmak",
+    "paragraphes": [
+     "İngiltere'deki bir çalışmada oturup kalkılabilen masa verilen ofis çalışanları bir yıl sonra günde yaklaşık 80 dakika daha az oturuyordu.",
+     "Telefonla ayakta konuş ya da konuşurken yürü."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-marche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Walking Every Day",
+    "paragraphes": [
+     "In a 2024 trial, adults who followed a simple walking plan went almost twice as long before their back pain came back.",
+     "Walking keeps your spine moving and undoes a long day in the chair."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Camminare Ogni Giorno",
+    "paragraphes": [
+     "In uno studio del 2024, gli adulti che seguivano un semplice piano di camminate hanno passato quasi il doppio del tempo prima che il mal di schiena tornasse.",
+     "Camminare tiene in movimento la colonna e cancella una lunga giornata sulla sedia."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Minden Nap Sétálni",
+    "paragraphes": [
+     "Egy 2024-es vizsgálatban azok a felnőttek, akik egy egyszerű sétatervet követtek, majdnem kétszer annyi ideig voltak meg, mielőtt visszatért a hátfájásuk.",
+     "A séta mozgásban tartja a gerincet, és ellensúlyozza a széken töltött hosszú napot."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Hodanje Svaki Dan",
+    "paragraphes": [
+     "U studiji iz 2024, odrasli koji su pratili jednostavan plan hodanja izdržali su skoro duplo duže pre nego što im se bol u leđima vratio.",
+     "Hodanje drži kičmu u pokretu i poništava dug dan na stolici."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Mersul pe Jos Zilnic",
+    "paragraphes": [
+     "Într-un studiu din 2024, adulții care au urmat un plan simplu de mers pe jos au rezistat aproape de două ori mai mult până să le revină durerea de spate.",
+     "Mersul ține coloana în mișcare și compensează o zi lungă pe scaun."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Jeden Tag Gehen",
+    "paragraphes": [
+     "In einer Studie von 2024 dauerte es bei Erwachsenen mit einem einfachen Geh-Plan fast doppelt so lange, bis die Rückenschmerzen zurückkamen.",
+     "Gehen hält deine Wirbelsäule in Bewegung und gleicht einen langen Tag im Stuhl aus."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Her Gün Yürümek",
+    "paragraphes": [
+     "2024'teki bir çalışmada basit bir yürüyüş planı uygulayan yetişkinlerde bel ağrısının geri gelmesi neredeyse iki kat uzun sürdü.",
+     "Yürümek omurganı hareketli tutar ve sandalyede geçen uzun bir günü dengeler."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/po-repas.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Enough Protein Every Day",
+    "paragraphes": [
+     "The muscles that hold you upright are built from protein, and people who train need about 1.4 to 2 g per kg of body weight a day.",
+     "I check mine with the Calyra app: one photo of my plate and it estimates the protein, so I know when lunch fell short."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Abbastanza Proteine Ogni Giorno",
+    "paragraphes": [
+     "I muscoli che ti tengono dritto sono fatti di proteine, e chi si allena ha bisogno di circa 1,4-2 g per kg di peso al giorno.",
+     "Le controllo con l'app Calyra: una foto del piatto e stima le proteine, così so quando il pranzo non è bastato."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Elég Fehérje Minden Nap",
+    "paragraphes": [
+     "Az izmok, amelyek egyenesen tartanak, fehérjéből épülnek, és aki edz, annak naponta testsúlykilogrammonként kb. 1,4-2 g kell.",
+     "A Calyra alkalmazással ellenőrzöm: egy fotó a tányérról, és megbecsüli a fehérjét, így tudom, ha az ebéd kevés volt."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Dovoljno Proteina Svaki Dan",
+    "paragraphes": [
+     "Mišići koji te drže uspravno grade se od proteina, a onima koji treniraju treba oko 1,4 do 2 g po kg telesne težine dnevno.",
+     "Proveravam aplikacijom Calyra: jedna slika tanjira i ona proceni proteine, pa znam kad ručak nije bio dovoljan."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Destule Proteine Zilnic",
+    "paragraphes": [
+     "Mușchii care te țin drept sunt construiți din proteine, iar cei care se antrenează au nevoie de circa 1,4-2 g pe kg de greutate pe zi.",
+     "Le verific cu aplicația Calyra: o poză cu farfuria și estimează proteinele, așa știu când prânzul n-a fost de ajuns."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Jeden Tag Genug Eiweiß",
+    "paragraphes": [
+     "Die Muskeln, die dich aufrecht halten, bestehen aus Eiweiß, und wer trainiert, braucht etwa 1,4 bis 2 g pro kg Körpergewicht am Tag.",
+     "Ich prüfe das mit der Calyra-App: ein Foto vom Teller, sie schätzt das Eiweiß, und ich sehe, wenn das Mittagessen zu wenig hatte."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Gün Yeterli Protein",
+    "paragraphes": [
+     "Seni dik tutan kaslar proteinden yapılır ve antrenman yapanların günde kilogram başına yaklaşık 1,4-2 g proteine ihtiyacı vardır.",
+     "Calyra uygulamasıyla kontrol ederim: tabağın bir fotoğrafı, proteini tahmin eder ve öğle yemeğinin eksik kaldığını anlarım."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-dos.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Training Your Upper Back",
+    "paragraphes": [
+     "A review of exercise studies found that strengthening the upper back and stretching the chest improved forward head and rounded shoulder posture.",
+     "Rows, face pulls and band pull-aparts, two or three times a week."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Allenare la Parte Alta della Schiena",
+    "paragraphes": [
+     "Una revisione di studi sull'esercizio ha visto che rafforzare la parte alta della schiena e allungare il petto migliorava la testa in avanti e le spalle curve.",
+     "Rematori, face pull ed elastici aperti, due o tre volte a settimana."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "A Felső Hát Edzése",
+    "paragraphes": [
+     "Egy edzéses vizsgálatokat áttekintő elemzés szerint a felső hát erősítése és a mellkas nyújtása javította az előreeső fejtartást és a görnyedt vállakat.",
+     "Evezés, face pull és gumiszalagos széthúzás, hetente kétszer-háromszor."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Trening Gornjeg Dela Leđa",
+    "paragraphes": [
+     "Pregled studija o vežbanju pokazao je da jačanje gornjeg dela leđa i istezanje grudi popravlja glavu isturenu napred i pogrbljena ramena.",
+     "Veslanje, face pull i razvlačenje gume, dva ili tri puta nedeljno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Antrenarea Spatelui de Sus",
+    "paragraphes": [
+     "O analiză a studiilor despre exerciții a arătat că întărirea spatelui de sus și întinderea pieptului îmbunătățesc capul împins în față și umerii aduși.",
+     "Ramat, face pull și întinderi cu banda elastică, de două-trei ori pe săptămână."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Den Oberen Rücken Trainieren",
+    "paragraphes": [
+     "Eine Übersichtsarbeit fand, dass Kräftigen des oberen Rückens und Dehnen der Brust die nach vorn geschobene Kopfhaltung und runde Schultern verbesserte.",
+     "Rudern, Face Pulls und Band Pull-Aparts, zwei- bis dreimal pro Woche."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Üst Sırtı Çalıştırmak",
+    "paragraphes": [
+     "Egzersiz çalışmalarını inceleyen bir derleme, üst sırtı güçlendirmenin ve göğsü esnetmenin öne çıkık baş ve yuvarlak omuz duruşunu düzelttiğini buldu.",
+     "Row, face pull ve bantla açma hareketleri, haftada iki ya da üç kez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/po-bouger.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "S",
+    "nom": "Moving Every 30 Minutes",
+    "paragraphes": [
+     "Physiotherapists sum it up simply: your best posture is your next posture. Changing position often matters more than finding a perfect one.",
+     "Stand up, stretch, refill your water: a two-minute break every half hour is enough."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Muoversi Ogni 30 Minuti",
+    "paragraphes": [
+     "I fisioterapisti lo dicono in modo semplice: la tua postura migliore è la prossima. Cambiare spesso posizione conta più che trovarne una perfetta.",
+     "Alzati, allungati, riempi la borraccia: bastano due minuti di pausa ogni mezz'ora."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "30 Percenként Mozogni",
+    "paragraphes": [
+     "A gyógytornászok egyszerűen összefoglalják: a legjobb testtartásod a következő. A gyakori helyzetváltoztatás többet számít, mint a tökéletes póz.",
+     "Állj fel, nyújtózz, töltsd újra a vizes palackod: félóránként két perc szünet elég."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Kretanje na Svakih 30 Minuta",
+    "paragraphes": [
+     "Fizioterapeuti to kažu jednostavno: tvoje najbolje držanje je sledeće. Česta promena položaja važnija je od savršenog položaja.",
+     "Ustani, istegni se, dopuni flašicu vode: dovoljna su dva minuta pauze na svakih pola sata."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mișcare la Fiecare 30 de Minute",
+    "paragraphes": [
+     "Kinetoterapeuții o spun simplu: cea mai bună postură e următoarea. Să schimbi des poziția contează mai mult decât să găsești una perfectă.",
+     "Ridică-te, întinde-te, umple-ți sticla cu apă: ajung două minute de pauză la fiecare jumătate de oră."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Alle 30 Minuten Bewegen",
+    "paragraphes": [
+     "Physiotherapeuten sagen es einfach: Deine beste Haltung ist die nächste. Oft die Position zu wechseln, zählt mehr als die perfekte zu finden.",
+     "Steh auf, streck dich, füll deine Wasserflasche: Zwei Minuten Pause jede halbe Stunde reichen."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Her 30 Dakikada Hareket",
+    "paragraphes": [
+     "Fizyoterapistler bunu basitçe söyler: en iyi duruşun bir sonraki duruşundur. Sık pozisyon değiştirmek, mükemmel olanı bulmaktan daha önemlidir.",
+     "Kalk, esne, suyunu doldur: her yarım saatte iki dakikalık mola yeterli."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/po-laptop.jpg": "685aa510-21fe-4cae-af3a-e5ae077e09d2",
+  "images/banque/po-telephone.jpg": "26aa8a1c-6140-4d7e-a5f0-a50b9c9a40d1",
+  "images/banque/po-genoux.jpg": "33848f20-9adf-4fb4-b97b-248058c4b28c",
+  "images/banque/po-droit.jpg": "0584e674-a08d-4455-bed9-1659eb00e93b",
+  "images/banque/po-debout.jpg": "12090370-097c-466d-b889-984f43920e1f",
+  "images/banque/po-marche.jpg": "a021eb9a-4e76-4ee0-990f-a0452d74f5c7",
+  "images/banque/po-repas.jpg": "41800364-e997-4fd9-bf60-6ed8f9cea40e",
+  "images/banque/po-dos.jpg": "3404d7b1-8080-4759-bdff-eeb8fd6ba062",
+  "images/banque/po-bouger.jpg": "47088634-d5e1-46b0-b47d-f8d0c9079901"
+ }
+}

@@ -1,0 +1,737 @@
+{
+ "id": "tg-088",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ad4fd187-9056-40c0-9e32-5f26d5d4b797",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-051 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-088). Slide Calyra (repas 215e1155, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-bal). Les autres : images existantes.",
+ "titre": {
+  "en": "5 signs your brain is finally healing from brain rot",
+  "bg": "5 признака, че мозъкът ти оздравява от brain rot",
+  "cs": "5 znamení, že se tvůj mozek konečně léčí z brain rot",
+  "de": "5 anzeichen, dass dein gehirn sich endlich vom brain rot erholt",
+  "el": "5 σημάδια ότι ο εγκέφαλος αναρρώνει από brain rot",
+  "es-419": "5 señales de que tu cerebro por fin se recupera del brain rot",
+  "fr": "5 signes que ton cerveau se remet enfin du brain rot",
+  "hu": "5 jel, hogy az agyad végre gyógyul az agyrohadásból",
+  "it": "5 segni che il tuo cervello si sta finalmente riprendendo dal brain rot",
+  "lv": "5 pazīmes, ka smadzenes beidzot atveseļojas no brain rot",
+  "pt-BR": "5 sinais de que seu cérebro está se curando do brain rot",
+  "ro": "5 semne că creierul tău se vindecă de brain rot",
+  "sr": "5 znakova da se tvoj mozak oporavlja od brain rota",
+  "tr": "beynin brain rot'tan toparlandığının 5 işareti"
+ },
+ "legendes": {
+  "en": "#brainrot #focus #brain #selfimprovement #neuroscience",
+  "bg": "#brainrot #фокус #мозък #самоусъвършенстване #невронаука",
+  "cs": "#brainrot #soustredeni #mozek #sebezlepseni #neuroveda",
+  "de": "#brainrot #fokus #gehirn #selbstverbesserung #neurowissenschaft",
+  "el": "#brainrot #συγκέντρωση #εγκέφαλος #αυτοβελτίωση #νευροεπιστήμη",
+  "es-419": "#brainrot #enfoque #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#brainrot #concentration #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#agyrohadás #fókusz #agy #önfejlesztés #idegtudomány",
+  "it": "#brainrot #concentrazione #cervello #crescitapersonale #neuroscienze",
+  "lv": "#brainrot #fokuss #smadzenes #pasattistiba #neirozinatne",
+  "pt-BR": "#brainrot #foco #cerebro #autodesenvolvimento #neurociencia",
+  "ro": "#brainrot #concentrare #creier #dezvoltarepersonala #neurostiinta",
+  "sr": "#brainrot #fokus #mozak #samorazvoj #neuronauka",
+  "tr": "#brainrot #odak #beyin #kendinigeliştirme #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-088.jpg": "215e1155-909a-434a-bd6c-a8b2db5bbcec",
+  "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-088.jpg",
+   "en": {
+    "titre": "5 signs your brain is\nfinally healing from brain rot",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 признака, че мозъкът ти\nоздравява от brain rot",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 znamení, že se tvůj mozek\nkonečně léčí z brain rot",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 anzeichen, dass sich dein\ngehirn vom brain rot erholt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 σημάδια ότι ο εγκέφαλος\nαναρρώνει από brain rot",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 señales de que tu cerebro\nse recupera del brain rot",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 signes que ton cerveau\nse remet du brain rot",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 jel, hogy az agyad végre\ngyógyul az agyrohadásból",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 segni che il tuo cervello\nsi riprende dal brain rot",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka smadzenes\nbeidzot atveseļojas",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que seu cérebro\nestá se curando do brain rot",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 semne că creierul tău\nse vindecă de brain rot",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 znakova da se tvoj mozak\noporavlja od brain rota",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beynin brain rot'tan\ntoparlandığının 5 işareti",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/film-canape.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you sit through a film",
+    "accroche": "two hours and _no phone_ in hand",
+    "colonne": [
+     "following one story from start to end without reaching for your phone is a clear sign your attention is coming back"
+    ],
+    "chute": "notice how long you last this week"
+   },
+   "bg": {
+    "nom": "гледаш цял филм",
+    "accroche": "два часа и _без телефон_ в ръка",
+    "colonne": [
+     "да следиш една история от началото до края, без да посегнеш към телефона, е ясен знак, че вниманието ти се връща"
+    ],
+    "chute": "виж колко издържаш тази седмица"
+   },
+   "cs": {
+    "nom": "vydržíš celý film",
+    "accroche": "dvě hodiny a _žádný telefon_ v ruce",
+    "colonne": [
+     "sledovat jeden příběh od začátku do konce, aniž bys sáhl po telefonu, je jasné znamení, že se ti vrací pozornost"
+    ],
+    "chute": "všimni si, jak dlouho vydržíš tento týden"
+   },
+   "de": {
+    "nom": "du schaust einen ganzen film",
+    "accroche": "zwei stunden und _kein handy_ in der hand",
+    "colonne": [
+     "eine einzige geschichte von anfang bis ende zu verfolgen, ohne zum handy zu greifen, ist ein klares zeichen, dass deine aufmerksamkeit zurückkommt"
+    ],
+    "chute": "merk dir diese woche, wie lange du durchhältst"
+   },
+   "el": {
+    "nom": "βλέπεις ταινία ως το τέλος",
+    "accroche": "δύο ώρες και _χωρίς τηλέφωνο_ στο χέρι",
+    "colonne": [
+     "το να παρακολουθείς μία ιστορία από την αρχή ως το τέλος χωρίς να πιάσεις το τηλέφωνο δείχνει καθαρά ότι η προσοχή σου επιστρέφει"
+    ],
+    "chute": "δες πόσο αντέχεις αυτή την εβδομάδα"
+   },
+   "es-419": {
+    "nom": "ves una película completa",
+    "accroche": "dos horas y _sin celular_ en la mano",
+    "colonne": [
+     "seguir una sola historia de principio a fin sin agarrar el celular es una señal clara de que tu atención está volviendo"
+    ],
+    "chute": "fíjate cuánto aguantas esta semana"
+   },
+   "fr": {
+    "nom": "tu regardes un film en entier",
+    "accroche": "deux heures et _pas de téléphone_ en main",
+    "colonne": [
+     "suivre une seule histoire du début à la fin sans toucher ton téléphone, c'est un vrai signe que ton attention revient"
+    ],
+    "chute": "note combien de temps tu tiens cette semaine"
+   },
+   "hu": {
+    "nom": "végignézel egy filmet",
+    "accroche": "két óra, és _nincs telefon_ a kezedben",
+    "colonne": [
+     "végigkövetni egy történetet az elejétől a végéig a telefon elővétele nélkül egyértelmű jel, hogy visszatér a figyelmed"
+    ],
+    "chute": "figyeld meg, meddig bírod ezen a héten"
+   },
+   "it": {
+    "nom": "guardi un film intero",
+    "accroche": "due ore e _niente telefono_ in mano",
+    "colonne": [
+     "seguire una sola storia dall'inizio alla fine senza prendere il telefono è un chiaro segno che l'attenzione sta tornando"
+    ],
+    "chute": "nota quanto resisti questa settimana"
+   },
+   "lv": {
+    "nom": "tu noskaties filmu līdz galam",
+    "accroche": "divas stundas un _bez telefona_ rokā",
+    "colonne": [
+     "noskatīties vienu stāstu no sākuma līdz beigām, neķeroties pie telefona, ir skaidra pazīme, ka uzmanība atgriežas"
+    ],
+    "chute": "pamēģini šonedēļ ievērot, cik ilgi izturi"
+   },
+   "pt-BR": {
+    "nom": "você aguenta um filme inteiro",
+    "accroche": "duas horas e _nenhum celular_ na mão",
+    "colonne": [
+     "acompanhar uma história do começo ao fim sem pegar o celular é um sinal claro de que sua atenção está voltando"
+    ],
+    "chute": "veja quanto tempo você aguenta esta semana"
+   },
+   "ro": {
+    "nom": "reziști la un film întreg",
+    "accroche": "două ore și _niciun telefon_ în mână",
+    "colonne": [
+     "să urmărești o poveste de la cap la coadă fără să iei telefonul e un semn clar că atenția îți revine"
+    ],
+    "chute": "vezi cât reziști săptămâna asta"
+   },
+   "sr": {
+    "nom": "izdržiš ceo film",
+    "accroche": "dva sata i _nijedan telefon_ u ruci",
+    "colonne": [
+     "pratiti jednu priču od početka do kraja bez hvatanja telefona jasan je znak da ti se pažnja vraća"
+    ],
+    "chute": "vidi koliko izdržiš ove nedelje"
+   },
+   "tr": {
+    "nom": "filmi sonuna kadar izlersin",
+    "accroche": "iki saat ve elinde _telefon yok_",
+    "colonne": [
+     "telefona uzanmadan bir hikayeyi baştan sona takip etmek, dikkatinin geri geldiğinin net bir işareti"
+    ],
+    "chute": "bu hafta ne kadar dayandığına bak"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-088.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you want real food",
+    "accroche": "cravings for _real_ meals",
+    "colonne": [
+     "a brain that isn't chasing constant stimulation often starts wanting a proper plate too",
+     "i look at what's in my meals with the calyra app, and lately it's mostly things i cooked myself"
+    ],
+    "chute": "eggs and toast, made at home"
+   },
+   "bg": {
+    "nom": "искаш истинска храна",
+    "accroche": "желание за _истински_ ястия",
+    "colonne": [
+     "мозък, който не гони постоянна стимулация, често започва да иска и нормална чиния",
+     "гледам какво има в храната ми с приложението calyra и напоследък са най-вече неща, които аз съм сготвил"
+    ],
+    "chute": "яйца и тост, направени вкъщи"
+   },
+   "cs": {
+    "nom": "chceš skutečné jídlo",
+    "accroche": "chuť na _skutečná_ jídla",
+    "colonne": [
+     "mozek, který nehoní neustálé podněty, často začne chtít i pořádný talíř",
+     "v aplikaci calyra se dívám, co je v mých jídlech, a poslední dobou je to hlavně to, co jsem uvařil sám"
+    ],
+    "chute": "vejce a toast, udělané doma"
+   },
+   "de": {
+    "nom": "du willst echtes essen",
+    "accroche": "lust auf _echte_ mahlzeiten",
+    "colonne": [
+     "ein gehirn, das nicht ständig nach reizen jagt, will oft auch wieder einen richtigen teller",
+     "ich schaue mit der calyra-app, was in meinen mahlzeiten steckt, und zuletzt sind es meistens dinge, die ich selbst gekocht habe"
+    ],
+    "chute": "eier und toast, selbst gemacht"
+   },
+   "el": {
+    "nom": "θες κανονικό φαγητό",
+    "accroche": "λαχτάρα για _κανονικά_ γεύματα",
+    "colonne": [
+     "ένας εγκέφαλος που δεν κυνηγά συνεχώς ερεθίσματα συχνά αρχίζει να θέλει και ένα σωστό πιάτο",
+     "κοιτάζω τι έχουν τα γεύματά μου με την εφαρμογή calyra, και τελευταία είναι κυρίως πράγματα που μαγείρεψα εγώ"
+    ],
+    "chute": "αυγά και τοστ, φτιαγμένα στο σπίτι"
+   },
+   "es-419": {
+    "nom": "se te antoja comida de verdad",
+    "accroche": "antojos de comidas _de verdad_",
+    "colonne": [
+     "un cerebro que ya no persigue estímulos constantes muchas veces empieza a querer también un plato de verdad",
+     "miro qué hay en mis comidas con la app calyra, y últimamente son sobre todo cosas que cociné yo"
+    ],
+    "chute": "huevos y tostadas, hechos en casa"
+   },
+   "fr": {
+    "nom": "tu veux de la vraie nourriture",
+    "accroche": "des envies de _vrais_ repas",
+    "colonne": [
+     "un cerveau qui ne court plus après la stimulation permanente se met souvent à vouloir une vraie assiette aussi",
+     "je regarde ce que j'ai dans mes repas avec l'appli calyra, et en ce moment ce sont surtout des plats que j'ai cuisinés"
+    ],
+    "chute": "des œufs et du pain grillé, faits maison"
+   },
+   "hu": {
+    "nom": "igazi ételre vágysz",
+    "accroche": "_igazi_ étkezésekre vágyás",
+    "colonne": [
+     "az az agy, amely nem kergeti folyton az ingereket, gyakran rendes tányérra is vágyni kezd",
+     "a calyra alkalmazással nézem meg, mi van az étkezéseimben, és mostanában főleg magam főzte dolgok vannak"
+    ],
+    "chute": "tojás és pirítós, otthon főzve"
+   },
+   "it": {
+    "nom": "hai voglia di cibo vero",
+    "accroche": "voglia di pasti _veri_",
+    "colonne": [
+     "un cervello che non insegue più la stimolazione continua spesso comincia a volere anche un piatto vero",
+     "guardo cosa c'è nei miei pasti con l'app calyra, e ultimamente sono soprattutto cose che ho cucinato io"
+    ],
+    "chute": "uova e pane tostato, fatti in casa"
+   },
+   "lv": {
+    "nom": "tu gribi īstu ēdienu",
+    "accroche": "kāre pēc _īstām_ maltītēm",
+    "colonne": [
+     "smadzenes, kas vairs nemeklē pastāvīgu stimulāciju, bieži sāk gribēt arī normālu šķīvi",
+     "es skatos, kas ir manās maltītēs, lietotnē calyra, un pēdējā laikā tās galvenokārt ir pašgatavotas"
+    ],
+    "chute": "olas un tosts, gatavots mājās"
+   },
+   "pt-BR": {
+    "nom": "você quer comida de verdade",
+    "accroche": "vontade de refeições _de verdade_",
+    "colonne": [
+     "um cérebro que não corre atrás de estímulo constante muitas vezes passa a querer um prato decente também",
+     "olho o que tem nas minhas refeições com o app calyra, e hoje é quase tudo que eu mesmo cozinho"
+    ],
+    "chute": "ovos e torrada, feitos em casa"
+   },
+   "ro": {
+    "nom": "vrei mâncare adevărată",
+    "accroche": "poftă de mese _adevărate_",
+    "colonne": [
+     "un creier care nu mai fuge după stimulare constantă începe adesea să-și dorească și o farfurie ca lumea",
+     "mă uit la ce e în mesele mele cu aplicația calyra, și în ultima vreme sunt mai mult lucruri gătite de mine"
+    ],
+    "chute": "ouă și pâine prăjită, făcute acasă"
+   },
+   "sr": {
+    "nom": "želiš pravu hranu",
+    "accroche": "želja za _pravim_ obrocima",
+    "colonne": [
+     "mozak koji ne juri stalnu stimulaciju često počne da želi i pristojan tanjir",
+     "gledam šta je u mojim obrocima aplikacijom calyra, a u poslednje vreme to su uglavnom stvari koje sam sam skuvao"
+    ],
+    "chute": "jaja i tost, napravljeni kod kuće"
+   },
+   "tr": {
+    "nom": "gerçek yemek istersin",
+    "accroche": "_gerçek_ öğünlere özlem",
+    "colonne": [
+     "sürekli uyarana koşmayan bir beyin çoğu zaman düzgün bir tabak da istemeye başlar",
+     "öğünlerimde ne olduğuna calyra uygulamasıyla bakıyorum ve son zamanlarda çoğu kendi pişirdiklerim"
+    ],
+    "chute": "yumurta ve tost, evde yapılmış"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you enjoy the quiet",
+    "accroche": "an empty minute is _not scary_ anymore",
+    "colonne": [
+     "sitting by a window without grabbing your phone and just looking out means your brain tolerates quiet again"
+    ],
+    "chute": "next time you wait, leave it in your pocket"
+   },
+   "bg": {
+    "nom": "обичаш тишината",
+    "accroche": "празната минута вече _не плаши_",
+    "colonne": [
+     "да седиш до прозореца, без да грабваш телефона, и просто да гледаш навън значи, че мозъкът ти отново понася тишината"
+    ],
+    "chute": "следващия път, когато чакаш, остави го в джоба"
+   },
+   "cs": {
+    "nom": "užíváš si ticho",
+    "accroche": "prázdná minuta už _nestraší_",
+    "colonne": [
+     "sedět u okna, nesahat po telefonu a jen se dívat ven znamená, že mozek zase snáší ticho"
+    ],
+    "chute": "až budeš příště čekat, nech ho v kapse"
+   },
+   "de": {
+    "nom": "du genießt die ruhe",
+    "accroche": "eine leere minute ist _nicht mehr beängstigend_",
+    "colonne": [
+     "am fenster zu sitzen, ohne zum handy zu greifen, und einfach hinauszuschauen, zeigt, dass dein gehirn stille wieder aushält"
+    ],
+    "chute": "wenn du das nächste mal wartest, lass es in der tasche"
+   },
+   "el": {
+    "nom": "απολαμβάνεις την ησυχία",
+    "accroche": "ένα άδειο λεπτό _δεν φοβίζει_ πια",
+    "colonne": [
+     "το να κάθεσαι δίπλα σε ένα παράθυρο χωρίς να αρπάξεις το τηλέφωνο και απλώς να κοιτάς έξω δείχνει ότι ο εγκέφαλός σου αντέχει ξανά την ησυχία"
+    ],
+    "chute": "την επόμενη φορά που περιμένεις, άφησέ το στην τσέπη"
+   },
+   "es-419": {
+    "nom": "disfrutas el silencio",
+    "accroche": "un minuto vacío _ya no da miedo_",
+    "colonne": [
+     "sentarte junto a una ventana sin agarrar el celular, solo mirando afuera, significa que tu cerebro tolera el silencio otra vez"
+    ],
+    "chute": "la próxima vez que esperes, déjalo en el bolsillo"
+   },
+   "fr": {
+    "nom": "tu aimes le calme",
+    "accroche": "une minute vide ne te fait _plus peur_",
+    "colonne": [
+     "rester près d'une fenêtre sans attraper ton téléphone, juste à regarder dehors, montre que ton cerveau supporte de nouveau le calme"
+    ],
+    "chute": "la prochaine fois que tu attends, laisse-le dans ta poche"
+   },
+   "hu": {
+    "nom": "élvezed a csendet",
+    "accroche": "egy üres perc már _nem ijesztő_",
+    "colonne": [
+     "ha az ablaknál ülsz telefon nélkül, és csak kinézel, az agyad újra elviseli a csendet"
+    ],
+    "chute": "legközelebb várakozás közben hagyd a zsebedben"
+   },
+   "it": {
+    "nom": "ti piace il silenzio",
+    "accroche": "un minuto vuoto _non fa più paura_",
+    "colonne": [
+     "stare alla finestra senza prendere il telefono, guardando solo fuori, vuol dire che il tuo cervello sopporta di nuovo il silenzio"
+    ],
+    "chute": "la prossima volta che aspetti, lascialo in tasca"
+   },
+   "lv": {
+    "nom": "tev patīk klusums",
+    "accroche": "tukša minūte vairs _nebiedē_",
+    "colonne": [
+     "sēdēt pie loga, neķeroties pie telefona, un vienkārši skatīties ārā nozīmē, ka smadzenes atkal panes klusumu"
+    ],
+    "chute": "nākamreiz, kad gaidi, atstāj to kabatā"
+   },
+   "pt-BR": {
+    "nom": "você gosta do silêncio",
+    "accroche": "um minuto vazio _não assusta_ mais",
+    "colonne": [
+     "sentar perto da janela sem pegar o celular e só olhar para fora mostra que seu cérebro volta a tolerar o silêncio"
+    ],
+    "chute": "da próxima vez que esperar, deixe o celular no bolso"
+   },
+   "ro": {
+    "nom": "îți place liniștea",
+    "accroche": "un minut gol _nu mai sperie_",
+    "colonne": [
+     "să stai lângă fereastră fără să iei telefonul și să privești afară arată că creierul tău suportă iar liniștea"
+    ],
+    "chute": "data viitoare când aștepți, lasă-l în buzunar"
+   },
+   "sr": {
+    "nom": "uživaš u tišini",
+    "accroche": "prazan minut više _ne plaši_",
+    "colonne": [
+     "sedenje kraj prozora bez hvatanja telefona, samo gledanje napolje, znači da tvoj mozak opet podnosi tišinu"
+    ],
+    "chute": "sledeći put kad čekaš, ostavi ga u džepu"
+   },
+   "tr": {
+    "nom": "sessizlikten hoşlanırsın",
+    "accroche": "boş bir dakika artık _korkutmuyor_",
+    "colonne": [
+     "telefona atlamadan pencerenin yanında oturup sadece dışarı bakabiliyorsan beynin sessizliğe yeniden tahammül ediyor demektir"
+    ],
+    "chute": "bir dahaki beklemede onu cebinde bırak"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-bal.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you notice small details",
+    "accroche": "a _crowd_ becomes _a hundred stories_",
+    "colonne": [
+     "looking at a busy painting and spotting the little scenes inside it is something a scrolling brain can't do, and yours now can",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "find three people in the crowd"
+   },
+   "bg": {
+    "nom": "забелязваш детайлите",
+    "accroche": "една _тълпа_ става _сто истории_",
+    "colonne": [
+     "да гледаш оживена картина и да откриваш малките сцени в нея е нещо, което мозък, свикнал със скрол, не може, а твоят вече може",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "намери трима души в тълпата"
+   },
+   "cs": {
+    "nom": "všimneš si detailů",
+    "accroche": "_dav_ se mění ve _sto příběhů_",
+    "colonne": [
+     "prohlížet si rušný obraz a objevovat v něm malé scénky je něco, co scrollující mozek nezvládne, ale tvůj už ano",
+     "_tip_: artura mi každý den ukáže jeden obraz a jeho příběh, za pár minut"
+    ],
+    "chute": "najdi na obraze tři lidi"
+   },
+   "de": {
+    "nom": "du bemerkst kleine details",
+    "accroche": "eine _menschenmenge_ wird zu _hundert geschichten_",
+    "colonne": [
+     "ein volles gemälde anzuschauen und die kleinen szenen darin zu entdecken, kann ein scrollendes gehirn nicht, und deins jetzt schon",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und seine geschichte, in wenigen minuten"
+    ],
+    "chute": "finde drei personen in der menge"
+   },
+   "el": {
+    "nom": "προσέχεις τις λεπτομέρειες",
+    "accroche": "ένα _πλήθος_ γίνεται _εκατό ιστορίες_",
+    "colonne": [
+     "το να κοιτάς έναν πολυσύχναστο πίνακα και να εντοπίζεις τις μικρές σκηνές μέσα του είναι κάτι που ένας εγκέφαλος που κάνει scroll δεν μπορεί, και ο δικός σου πλέον μπορεί",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του, σε λίγα λεπτά"
+    ],
+    "chute": "βρες τρία άτομα μέσα στο πλήθος"
+   },
+   "es-419": {
+    "nom": "notas los detalles pequeños",
+    "accroche": "una _multitud_ se vuelve _cien historias_",
+    "colonne": [
+     "mirar un cuadro lleno de gente y encontrar las escenas pequeñas dentro es algo que un cerebro que hace scroll no puede, y el tuyo ahora sí",
+     "_tip extra_: artura me da un cuadro al día y su historia, en pocos minutos"
+    ],
+    "chute": "encuentra tres personas en la multitud"
+   },
+   "fr": {
+    "nom": "tu vois les petits détails",
+    "accroche": "une _foule_ devient _cent histoires_",
+    "colonne": [
+     "regarder un tableau chargé et repérer les petites scènes à l'intérieur, c'est ce qu'un cerveau qui scrolle ne sait pas faire, et le tien y arrive maintenant",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "trouve trois personnes dans la foule"
+   },
+   "hu": {
+    "nom": "észreveszed a részleteket",
+    "accroche": "a _tömegből_ _száz történet_ lesz",
+    "colonne": [
+     "egy zsúfolt festményen megtalálni a kis jeleneteket olyasmi, amire a görgető agy nem képes, a tiéd viszont most már igen",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "találj három embert a tömegben"
+   },
+   "it": {
+    "nom": "noti i piccoli dettagli",
+    "accroche": "una _folla_ diventa _cento storie_",
+    "colonne": [
+     "guardare un quadro affollato e scovare le piccole scene al suo interno è una cosa che un cervello che scrolla non sa fare, e il tuo ora sì",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "trova tre persone nella folla"
+   },
+   "lv": {
+    "nom": "tu pamani sīkumus",
+    "accroche": "_pūlis_ kļūst par _simts stāstiem_",
+    "colonne": [
+     "aplūkot rosīgu gleznu un pamanīt tajā mazās ainas ir tas, ko ritinošas smadzenes nespēj, bet tavas jau var",
+     "_padoms_: artura katru dienu parāda man vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "atrodi gleznā trīs cilvēkus"
+   },
+   "pt-BR": {
+    "nom": "você repara nos detalhes",
+    "accroche": "uma _multidão_ vira _cem histórias_",
+    "colonne": [
+     "olhar um quadro cheio de gente e achar as pequenas cenas dentro dele é algo que um cérebro de scroll não faz, e o seu agora faz",
+     "_dica_: o artura me dá um quadro por dia e a história por trás dele, em poucos minutos"
+    ],
+    "chute": "ache três pessoas na multidão"
+   },
+   "ro": {
+    "nom": "observi detaliile mici",
+    "accroche": "o _mulțime_ devine _o sută de povești_",
+    "colonne": [
+     "să privești un tablou aglomerat și să găsești scenele mici din el e ceva ce un creier de scroll nu poate, iar al tău acum poate",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "găsește trei oameni în mulțime"
+   },
+   "sr": {
+    "nom": "primećuješ sitne detalje",
+    "accroche": "_gomila_ postaje _sto priča_",
+    "colonne": [
+     "gledati prometnu sliku i otkrivati male scene u njoj nešto je što mozak koji skroluje ne može, a tvoj sada može",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ],
+    "chute": "pronađi troje ljudi u gomili"
+   },
+   "tr": {
+    "nom": "detayları fark edersin",
+    "accroche": "bir _kalabalık_ _yüz hikaye_ olur",
+    "colonne": [
+     "kalabalık bir tabloya bakıp içindeki küçük sahneleri fark etmek, sürekli kaydıran bir beynin yapamadığı şeydir, seninki artık yapabiliyor",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi veriyor, birkaç dakikada"
+    ],
+    "chute": "kalabalıkta üç kişi bul"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/banc-livre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you pick up a book again",
+    "accroche": "a _long_ page feels _good_",
+    "colonne": [
+     "reading past the first page without wandering off is one of the first things to come back"
+    ],
+    "chute": "ten pages tonight, phone in another room"
+   },
+   "bg": {
+    "nom": "отново четеш книга",
+    "accroche": "дългата _страница_ е _приятна_",
+    "colonne": [
+     "да четеш след първата страница, без да се разсейваш, е едно от първите неща, които се връщат"
+    ],
+    "chute": "десет страници довечера, телефонът в другата стая"
+   },
+   "cs": {
+    "nom": "zase sáhneš po knize",
+    "accroche": "_dlouhá_ stránka je _příjemná_",
+    "colonne": [
+     "přečíst víc než první stránku, aniž bys odbíhal myšlenkami, je jedna z prvních věcí, které se vracejí"
+    ],
+    "chute": "dnes večer deset stránek, telefon v jiné místnosti"
+   },
+   "de": {
+    "nom": "du liest wieder ein buch",
+    "accroche": "eine _lange_ seite fühlt sich _gut_ an",
+    "colonne": [
+     "über die erste seite hinaus zu lesen, ohne abzuschweifen, gehört zu den ersten dingen, die zurückkommen"
+    ],
+    "chute": "heute abend zehn seiten, handy in einem anderen zimmer"
+   },
+   "el": {
+    "nom": "ξαναπιάνεις ένα βιβλίο",
+    "accroche": "μια _μεγάλη_ σελίδα νιώθεις _ωραία_",
+    "colonne": [
+     "το να διαβάζεις πέρα από την πρώτη σελίδα χωρίς να αποσπάσαι είναι από τα πρώτα πράγματα που επιστρέφουν"
+    ],
+    "chute": "δέκα σελίδες απόψε, το τηλέφωνο σε άλλο δωμάτιο"
+   },
+   "es-419": {
+    "nom": "vuelves a agarrar un libro",
+    "accroche": "una página _larga_ se siente _bien_",
+    "colonne": [
+     "leer más allá de la primera página sin distraerte es de las primeras cosas que regresan"
+    ],
+    "chute": "diez páginas esta noche, celular en otro cuarto"
+   },
+   "fr": {
+    "nom": "tu rouvres un livre",
+    "accroche": "une _longue_ page fait _du bien_",
+    "colonne": [
+     "lire au-delà de la première page sans décrocher fait partie des premières choses qui reviennent"
+    ],
+    "chute": "dix pages ce soir, téléphone dans une autre pièce"
+   },
+   "hu": {
+    "nom": "újra könyvet veszel a kezedbe",
+    "accroche": "egy _hosszú_ oldal _jólesik_",
+    "colonne": [
+     "az első oldalon túl olvasni elkalandozás nélkül az egyik első dolog, ami visszatér"
+    ],
+    "chute": "tíz oldal ma este, a telefon másik szobában"
+   },
+   "it": {
+    "nom": "riprendi in mano un libro",
+    "accroche": "una pagina _lunga_ si sente _bene_",
+    "colonne": [
+     "leggere oltre la prima pagina senza distrarsi è una delle prime cose che tornano"
+    ],
+    "chute": "dieci pagine stasera, telefono in un'altra stanza"
+   },
+   "lv": {
+    "nom": "tu atkal paņem grāmatu",
+    "accroche": "_gara_ lappuse ir _patīkama_",
+    "colonne": [
+     "izlasīt vairāk par pirmo lappusi, nenomaldoties domās, ir viena no pirmajām lietām, kas atgriežas"
+    ],
+    "chute": "desmit lappuses šovakar, telefons citā istabā"
+   },
+   "pt-BR": {
+    "nom": "você pega um livro de novo",
+    "accroche": "uma página _longa_ é _gostosa_",
+    "colonne": [
+     "ler além da primeira página sem se distrair é uma das primeiras coisas que voltam"
+    ],
+    "chute": "dez páginas hoje à noite, celular em outro cômodo"
+   },
+   "ro": {
+    "nom": "iei din nou o carte",
+    "accroche": "o pagină _lungă_ face _bine_",
+    "colonne": [
+     "să citești dincolo de prima pagină fără să te pierzi e unul dintre primele lucruri care revin"
+    ],
+    "chute": "zece pagini diseară, telefonul în altă cameră"
+   },
+   "sr": {
+    "nom": "opet uzimaš knjigu",
+    "accroche": "_duga_ stranica prija",
+    "colonne": [
+     "čitati dalje od prve stranice bez lutanja jedna je od prvih stvari koje se vraćaju"
+    ],
+    "chute": "deset stranica večeras, telefon u drugoj sobi"
+   },
+   "tr": {
+    "nom": "yine kitap eline alırsın",
+    "accroche": "_uzun_ bir sayfa _iyi_ gelir",
+    "colonne": [
+     "ilk sayfadan sonra dağılmadan okumak, geri gelen ilk şeylerden biridir"
+    ],
+    "chute": "bu akşam on sayfa, telefon başka odada"
+   }
+  }
+ ]
+}

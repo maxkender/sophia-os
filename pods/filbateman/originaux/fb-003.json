@@ -1,0 +1,292 @@
+{
+  "source_id": "fb-003",
+  "compte": "filbateman",
+  "source": {
+    "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+    "vues": 20200,
+    "publie_le": "2026-12-04",
+    "accroche": "Day 29 Lock-in maxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+  "titre": "Day 29 #lockin #productivity #studentlife #finance #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "Originalton - realgymcore",
+  "musique_url": "https://www.tiktok.com/music/originalton-realgymcore-7403752728189094689",
+  "inspirations": [],
+  "notes": "Son Day 29 (20,2 k, 04/12, 11 slides), en MODE TEXTE. Ses photos recadrées en 9:16, son texte jaune effacé (masque jaune). Sa couverture (Bradley Cooper) est reprise (célébrités permises depuis le 08/12). Sa fin (Daniel Craig) : son texte laissait des contours sur le manteau sombre, donc sur l image propre seulement une photo de la banque (0ebdb014), la référence garde sa slide. Sa slide gym (la marque du rack et du sol lisible partout) : sur l image propre seulement, une photo de la banque (1784df3e), la référence garde sa slide. Sa slide comptabilité (son texte mal effacé au bord du carnet, le logo du laptop) : sur l image propre seulement, une photo de la banque (04b6c542). Ne sont pas reprises : sa slide networking (LinkedIn et JPMorgan à l écran), sa capture Zetamac, sa slide d échecs (chess.com), le mail de refus de Goldman Sachs (son prénom, la marque) et sa slide lecture (dos de American Psycho lisible, aucune photo de livre de la banque au niveau). Sa fin « gotta lock tf in » devient « gotta fully lock in ». Slide 4, juste après la gym : la slide Calyra (slide_app), une activité de sa journée, sur une assiette poulet grillé et salade de pâtes de la banque (8123ae59), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label. Sa référence est sa propre image.",
+  "images": {
+    "images/source/7715556546544995623/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+      "slide": 1
+    },
+    "images/source/7715556546544995623/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+      "slide": 2
+    },
+    "images/source/7715556546544995623/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+      "slide": 3
+    },
+    "images/source/7715556546544995623/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+      "slide": 4
+    },
+    "images/source/7715556546544995623/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+      "slide": 10
+    },
+    "images/source/7715556546544995623/11.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7715556546544995623",
+      "slide": 11
+    },
+    "images/banque/banc-barre.jpg": {
+      "source": "banque",
+      "banque": "1784df3e-a987-44c9-a3ef-0a5a6dc674e0"
+    },
+    "images/banque/assiette-poulet-salade-pates.jpg": {
+      "source": "banque",
+      "banque": "8123ae59-b226-42dd-8902-069c6be5fb6d"
+    },
+    "images/banque/bureau-carnet-tasse.jpg": {
+      "source": "banque",
+      "banque": "04b6c542-df00-44ed-9456-a7ea9dbd4e06"
+    },
+    "images/banque/ville-crepuscule.jpg": {
+      "source": "banque",
+      "banque": "0ebdb014-8c7a-4899-8bf8-9ade22b81350"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7715556546544995623/1.jpg",
+      "zones": [
+        {
+          "id": "jour",
+          "type": "masque",
+          "box": [
+            0,
+            355,
+            215,
+            85
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            0,
+            435,
+            1080,
+            170
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            390,
+            585,
+            660,
+            70
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "point",
+          "type": "efface",
+          "box": [
+            995,
+            555,
+            55,
+            50
+          ],
+          "efface": "motif",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Day 29\nLock-in maxxing\nAs a 19 yo uni student targeting finance",
+      "legende_banque": "a man with wavy hair in a white t-shirt leaning on a marble cafe table, looking at the camera",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/1.jpg",
+      "media_id": "dfac939f-1436-459a-89c9-8751964fea1e"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7715556546544995623/2.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            375,
+            745,
+            420,
+            100
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Morning fuel",
+      "legende_banque": "a glass of orange juice and two slices of toast with peanut butter and banana on a wooden board",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/2.jpg",
+      "media_id": "74075235-6a69-4553-a349-a6a3ccae8b93"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7715556546544995623/3.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/banc-barre.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Gym\nShoulders + legs\n+ 1.20 hrs",
+      "legende_banque": "a loaded barbell plate on a leg press machine in a dark gym",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/3.jpg",
+      "media_id": "61f1fb17-94c3-4733-91d0-cdb42e3a07b2"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/assiette-poulet-salade-pates.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a grey plate with two grilled chicken breasts, a pasta salad with avocado, spinach and feta, and a small pot of yogurt",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/4.jpg",
+      "media_id": "42ed5ae6-64e4-488e-9acd-27c30ed54946"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7715556546544995623/4.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            160,
+            370,
+            740,
+            110
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "duree",
+          "type": "masque",
+          "box": [
+            425,
+            515,
+            220,
+            80
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Microeconomics\n+ 2 hrs",
+      "legende_banque": "looking down at shoes and dark jeans on a cobbled pavement covered with autumn leaves at night",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/5.jpg",
+      "media_id": "6c859405-02c7-4d1a-803e-b220c546505c"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7715556546544995623/10.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bureau-carnet-tasse.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "logo-laptop",
+          "type": "flou",
+          "box": [
+            530,
+            1055,
+            130,
+            180
+          ],
+          "doux": 3,
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "Reviewed some accounting notes\n+ weekend schedule\n+ 1 hrs",
+      "legende_banque": "a white mug on a desk beside a laptop and a spiral notebook with handwritten notes and a pen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/6.jpg",
+      "media_id": "c508cf9f-58ba-47e8-aec5-8480b4e96fe4"
+    },
+    {
+      "position": 7,
+      "image": "images/source/7715556546544995623/11.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/ville-crepuscule.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Exam session is near, gotta fully lock in\nSee y'all tomorrow!",
+      "legende_banque": "a deep blue dusk sky over the city, old buildings on the right and distant lights below",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-003/7.jpg",
+      "media_id": "a655e785-0643-4d83-a85f-dfb31c384d54"
+    }
+  ]
+}

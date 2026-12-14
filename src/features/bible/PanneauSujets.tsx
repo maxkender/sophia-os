@@ -19,11 +19,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 import {
-  ajouterSujet, annulerSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
+  ajouterSujet, annulerSujet, lireLabelsSujet, NOMBRES_COMPTES, surLabelSeul, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
   minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, sujetIteration, sujetVersionSuivante, type SujetRecherche,
 } from "./sujets";
 
-const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null };
+const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null, labelId: null };
 const dollars = (n: number): string => `${n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} $`;
 const CHAMP = "h-8 rounded-lg border border-stone-200 bg-white px-2.5 text-xs text-stone-900 outline-none placeholder:text-stone-400 focus:border-stone-400 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100";
 
@@ -108,6 +108,7 @@ export function PanneauSujets() {
   const qc = useQueryClient();
   const sujets = useQuery({ queryKey: ["eclaireurs", "sujets"], queryFn: lireSujets });
   const budget = useQuery({ queryKey: ["eclaireurs", "budget"], queryFn: lireBudgetEclaireurs });
+  const labels = useQuery({ queryKey: ["eclaireurs", "labels"], queryFn: lireLabelsSujet, staleTime: 10 * 60_000 });
   const [n, setN] = React.useState<NouveauSujet>(VIDE);
   const [occupe, setOccupe] = React.useState(false);
   const [erreur, setErreur] = React.useState<string | null>(null);
@@ -173,19 +174,27 @@ export function PanneauSujets() {
       </p>
 
       <form onSubmit={envoyer} className="flex flex-wrap items-start gap-2" aria-label="Nouveau sujet de recherche">
-        <input className={cn(CHAMP, "min-w-[220px] flex-[2]")} placeholder="Le sujet : « l'art : tableaux, sculptures »" value={n.sujet} maxLength={200}
+        <input className={cn(CHAMP, "min-w-[220px] flex-[2]")} placeholder="Le sujet (ou rien : choisis juste un label)" value={n.sujet} maxLength={200}
           onChange={(e) => setN({ ...n, sujet: e.target.value })} aria-label="Sujet" />
         <input className={cn(CHAMP, "min-w-[220px] flex-[3]")} placeholder="Consigne (facultatif) : formats voulus, comptes modèles, ce qu'on ne veut pas" value={n.consigne}
           onChange={(e) => setN({ ...n, consigne: e.target.value })} aria-label="Consigne" />
         <input className={cn(CHAMP, "w-36")} placeholder="Langues : de, it… (vide : toutes)" value={n.langues}
           onChange={(e) => setN({ ...n, langues: e.target.value })} aria-label="Langues" />
+        <select className={cn(CHAMP, "w-44")} value={n.labelId ?? ""} aria-label="Label du sujet"
+          onChange={(e) => setN({ ...n, labelId: e.target.value || null })}>
+          <option value="">Label : tous</option>
+          {(labels.data ?? []).map((l) => <option key={l.id} value={l.id}>{l.nom}</option>)}
+        </select>
+        <select className={cn(CHAMP, "w-32")} value={n.cartesMax ?? ""} aria-label="Nombre de comptes"
+          onChange={(e) => setN({ ...n, cartesMax: e.target.value ? Number(e.target.value) : null })}>
+          <option value="">Comptes : 15</option>
+          {NOMBRES_COMPTES.map((k) => <option key={k} value={k}>{k} compte{k > 1 ? "s" : ""}</option>)}
+        </select>
         <input className={cn(CHAMP, "w-24")} inputMode="decimal" placeholder="Budget 12 $" value={n.budgetUsd ?? ""}
           onChange={(e) => setN({ ...n, budgetUsd: entier(e.target.value) })} aria-label="Budget en dollars" />
-        <input className={cn(CHAMP, "w-24")} inputMode="numeric" placeholder="15 cartes" value={n.cartesMax ?? ""}
-          onChange={(e) => setN({ ...n, cartesMax: entier(e.target.value) })} aria-label="Nombre de cartes" />
-        <button type="submit" disabled={occupe || n.sujet.trim().length < 3}
+        <button type="submit" disabled={occupe || (n.sujet.trim().length < 3 && !surLabelSeul(n))}
           className="inline-flex h-8 items-center gap-1 rounded-full border border-stone-900 bg-stone-900 px-3 text-xs font-medium text-white transition hover:bg-stone-800 disabled:opacity-50 dark:border-white dark:bg-white dark:text-stone-900">
-          <Plus className="size-3.5" aria-hidden />Donner le sujet
+          <Plus className="size-3.5" aria-hidden />{surLabelSeul(n) ? "Lancer sur ce label" : "Donner le sujet"}
         </button>
         <button type="button" disabled={occupe} onClick={() => void faire(lancerRechercheLibre)}
           title={`Met une recherche libre dans la file (${RECHERCHE_LIBRE.budgetUsd} $, ${RECHERCHE_LIBRE.cartesMax} cartes) : le prochain agent qui passe la prend.`}

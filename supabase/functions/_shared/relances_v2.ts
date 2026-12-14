@@ -331,7 +331,7 @@ export function ligneEtape(element: string | null | undefined): string {
     case "warmup":
       return "click \"Start warmup\" on your dashboard";
     case "follows":
-      return "follow at least 5 accounts with your TikTok account";
+      return "follow 5 accounts once with your TikTok account, then use TikTok for a few minutes a day (watch, like)";
     case "slack":
       return "join our Slack with your personal email";
     default:

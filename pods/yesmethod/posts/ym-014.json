@@ -1,0 +1,623 @@
+{
+ "id": "ym-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7701276829671230743",
+  "vues": 89400,
+  "publie_le": "2026-10-27",
+  "accroche": "Swaps that actually save a lot of calories"
+ },
+ "titre": {
+  "en": "Swaps that actually save a lot of calories",
+  "hu": "Cserék, amelyekkel tényleg sok kalóriát spórolsz",
+  "sr": "Zamene koje stvarno štede mnogo kalorija",
+  "it": "Scambi che fanno davvero risparmiare tante calorie",
+  "ro": "Înlocuiri care chiar economisesc multe calorii",
+  "pt-BR": "Trocas que realmente economizam muitas calorias",
+  "tr": "Gerçekten çok kalori kazandıran değişimler"
+ },
+ "legendes": {
+  "en": "Same food, fewer calories, no flavour lost 💕\n\n#caloriedeficit #foodswaps #lowcalorie #weightlossjourney #healthyhabits",
+  "hu": "Ugyanaz az étel, kevesebb kalória, ugyanaz az íz 💕\n\n#kaloriadeficit #egeszsegescserek #alacsonykaloria #fogyas #egeszsegesszokasok",
+  "sr": "Ista hrana, manje kalorija, isti ukus 💕\n\n#kalorijskideficit #zamene #niskokalorično #mrsavljenje #zdravenavike",
+  "it": "Stesso cibo, meno calorie, stesso gusto 💕\n\n#deficitcalorico #sostituzioni #pocheCalorie #dimagrire #abitudinisane",
+  "ro": "Aceeași mâncare, mai puține calorii, același gust 💕\n\n#deficitcaloric #inlocuiri #puținecalorii #slabire #obiceiurisanatoase",
+  "pt-BR": "Mesma comida, menos calorias, mesmo sabor 💕\n\n#deficitcalorico #trocasinteligentes #poucascalorias #emagrecimento #habitossaudaveis",
+  "tr": "Aynı yemek, daha az kalori, aynı lezzet 💕\n\n#kaloriaçığı #akıllıdeğişimler #düşükkalori #zayıflama #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7697055495554616078"
+ },
+ "notes": "Post prouvé (règle du 6/12, et du 9/12 : tous les posts, marques comprises) : « Swaps that actually save a lot of calories » (89 k, 27/10/2026), ses 4 slides de produits. Remake SANS IA : ses photos gardées, chaque marque floutée (étiquettes de mayonnaise, logo du pain, nom des saucisses, logos des canettes : flou doux, illisible), sa signature « The Yes Method » effacée (encre), son titre et ses étiquettes réécrits en League Spartan, sans aucun nom de marque. Ses calories gardées. Ajoutée en 3e : la slide Calyra sur une autre de ses slides au même rose (images/source/7625580173139643670/2.jpg, son texte effacé).",
+ "images": {
+  "images/source/7701276829671230743/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701276829671230743",
+   "slide": 1
+  },
+  "images/source/7701276829671230743/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701276829671230743",
+   "slide": 2
+  },
+  "images/source/7701276829671230743/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701276829671230743",
+   "slide": 3
+  },
+  "images/source/7701276829671230743/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7701276829671230743",
+   "slide": 4
+  },
+  "images/source/7625580173139643670/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625580173139643670",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701276829671230743/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      50,
+      1048,
+      210
+     ],
+     "taille": 72,
+     "pas": 1.33,
+     "largeur": 1040
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      180,
+      390,
+      286,
+      375
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      634,
+      410,
+      278,
+      342
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      170,
+      1075,
+      290,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      623,
+      1075,
+      290,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      80,
+      1255,
+      340,
+      80
+     ],
+     "encre": true
+    }
+   ],
+   "en": {
+    "t": "Swaps that actually save a\nlot of calories",
+    "a": "96 kcal\nfor 15g",
+    "b": "41 kcal\nfor 15g"
+   },
+   "hu": {
+    "t": "Cserék, amelyekkel tényleg sok kalóriát spórolsz",
+    "a": "96 kcal\n15 g-ra",
+    "b": "41 kcal\n15 g-ra"
+   },
+   "sr": {
+    "t": "Zamene koje stvarno štede mnogo kalorija",
+    "a": "96 kcal\nna 15 g",
+    "b": "41 kcal\nna 15 g"
+   },
+   "it": {
+    "t": "Scambi che fanno davvero risparmiare tante calorie",
+    "a": "96 kcal\nper 15 g",
+    "b": "41 kcal\nper 15 g"
+   },
+   "ro": {
+    "t": "Înlocuiri care chiar economisesc multe calorii",
+    "a": "96 kcal\nla 15 g",
+    "b": "41 kcal\nla 15 g"
+   },
+   "pt-BR": {
+    "t": "Trocas que realmente economizam muitas calorias",
+    "a": "96 kcal\na cada 15 g",
+    "b": "41 kcal\na cada 15 g"
+   },
+   "tr": {
+    "t": "Gerçekten çok kalori kazandıran değişimler",
+    "a": "96 kcal\n15 g için",
+    "b": "41 kcal\n15 g için"
+   }
+  },
+  {
+   "image": "images/source/7701276829671230743/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      50,
+      1048,
+      210
+     ],
+     "taille": 72,
+     "pas": 1.33,
+     "largeur": 1040
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      150,
+      370,
+      390,
+      320
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      526,
+      700,
+      370,
+      325
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      80,
+      695,
+      250,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      650,
+      1055,
+      310,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      80,
+      1255,
+      340,
+      80
+     ],
+     "encre": true
+    }
+   ],
+   "en": {
+    "t": "Swaps that actually save a\nlot of calories",
+    "a": "208 kcal\n2 slices",
+    "b": "100 kcal\n1 sandwich thin"
+   },
+   "hu": {
+    "t": "Cserék, amelyekkel tényleg sok kalóriát spórolsz",
+    "a": "208 kcal\n2 szelet",
+    "b": "100 kcal\n1 vékony zsemle"
+   },
+   "sr": {
+    "t": "Zamene koje stvarno štede mnogo kalorija",
+    "a": "208 kcal\n2 kriške",
+    "b": "100 kcal\n1 tanka zemička"
+   },
+   "it": {
+    "t": "Scambi che fanno davvero risparmiare tante calorie",
+    "a": "208 kcal\n2 fette",
+    "b": "100 kcal\n1 panino sottile"
+   },
+   "ro": {
+    "t": "Înlocuiri care chiar economisesc multe calorii",
+    "a": "208 kcal\n2 felii",
+    "b": "100 kcal\n1 chiflă subțire"
+   },
+   "pt-BR": {
+    "t": "Trocas que realmente economizam muitas calorias",
+    "a": "208 kcal\n2 fatias",
+    "b": "100 kcal\n1 pão fino"
+   },
+   "tr": {
+    "t": "Gerçekten çok kalori kazandıran değişimler",
+    "a": "208 kcal\n2 dilim",
+    "b": "100 kcal\n1 ince sandviç ekmeği"
+   }
+  },
+  {
+   "image": "images/source/7625580173139643670/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      600,
+      1048,
+      150
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I find my best swaps:\nI know what’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így találom meg a legjobb cseréket: tudom, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako nalazim najbolje zamene: znam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così trovo gli scambi migliori: so cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa găsesc cele mai bune înlocuiri: știu ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim acho as melhores trocas: sei o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "En iyi değişimleri böyle buluyorum: tabağımda ne olduğunu biliyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701276829671230743/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      50,
+      1048,
+      210
+     ],
+     "taille": 72,
+     "pas": 1.33,
+     "largeur": 1040
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      80,
+      370,
+      420,
+      230
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      600,
+      370,
+      420,
+      230
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      150,
+      1055,
+      290,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      660,
+      1055,
+      290,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      80,
+      1255,
+      340,
+      80
+     ],
+     "encre": true
+    }
+   ],
+   "en": {
+    "t": "Swaps that actually save a\nlot of calories",
+    "a": "137 kcal\nper sausage",
+    "b": "76 kcal\nper sausage"
+   },
+   "hu": {
+    "t": "Cserék, amelyekkel tényleg sok kalóriát spórolsz",
+    "a": "137 kcal\nkolbászonként",
+    "b": "76 kcal\nkolbászonként"
+   },
+   "sr": {
+    "t": "Zamene koje stvarno štede mnogo kalorija",
+    "a": "137 kcal\npo kobasici",
+    "b": "76 kcal\npo kobasici"
+   },
+   "it": {
+    "t": "Scambi che fanno davvero risparmiare tante calorie",
+    "a": "137 kcal\na salsiccia",
+    "b": "76 kcal\na salsiccia"
+   },
+   "ro": {
+    "t": "Înlocuiri care chiar economisesc multe calorii",
+    "a": "137 kcal\nper cârnat",
+    "b": "76 kcal\nper cârnat"
+   },
+   "pt-BR": {
+    "t": "Trocas que realmente economizam muitas calorias",
+    "a": "137 kcal\npor linguiça",
+    "b": "76 kcal\npor linguiça"
+   },
+   "tr": {
+    "t": "Gerçekten çok kalori kazandıran değişimler",
+    "a": "137 kcal\nsosis başına",
+    "b": "76 kcal\nsosis başına"
+   }
+  },
+  {
+   "image": "images/source/7701276829671230743/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      50,
+      1048,
+      210
+     ],
+     "taille": 72,
+     "pas": 1.33,
+     "largeur": 1040
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      70,
+      340,
+      430,
+      370
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      590,
+      350,
+      440,
+      360
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      147,
+      1055,
+      290,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      659,
+      1055,
+      290,
+      130
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 440
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      80,
+      1255,
+      340,
+      80
+     ],
+     "encre": true
+    }
+   ],
+   "en": {
+    "t": "Swaps that actually save a\nlot of calories",
+    "a": "139 kcal\n330ml can",
+    "b": "1 kcal\n330ml can"
+   },
+   "hu": {
+    "t": "Cserék, amelyekkel tényleg sok kalóriát spórolsz",
+    "a": "139 kcal\n330 ml-es doboz",
+    "b": "1 kcal\n330 ml-es doboz"
+   },
+   "sr": {
+    "t": "Zamene koje stvarno štede mnogo kalorija",
+    "a": "139 kcal\nlimenka 330 ml",
+    "b": "1 kcal\nlimenka 330 ml"
+   },
+   "it": {
+    "t": "Scambi che fanno davvero risparmiare tante calorie",
+    "a": "139 kcal\nlattina 330 ml",
+    "b": "1 kcal\nlattina 330 ml"
+   },
+   "ro": {
+    "t": "Înlocuiri care chiar economisesc multe calorii",
+    "a": "139 kcal\ndoză de 330 ml",
+    "b": "1 kcal\ndoză de 330 ml"
+   },
+   "pt-BR": {
+    "t": "Trocas que realmente economizam muitas calorias",
+    "a": "139 kcal\nlata de 330 ml",
+    "b": "1 kcal\nlata de 330 ml"
+   },
+   "tr": {
+    "t": "Gerçekten çok kalori kazandıran değişimler",
+    "a": "139 kcal\n330 ml kutu",
+    "b": "1 kcal\n330 ml kutu"
+   }
+  }
+ ]
+}

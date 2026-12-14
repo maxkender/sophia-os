@@ -1,0 +1,442 @@
+{
+ "id": "df-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+  "vues": 83500,
+  "publie_le": "2026-03-21",
+  "accroche": "Do you wake up like this? Here's what to do tonight"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+ "titre": {
+  "en": "Do you wake up like this? Here’s what to do tonight",
+  "sr": "Budiš li se ovako? Evo šta da uradiš večeras",
+  "hu": "Így ébredsz? Ezt csináld ma este",
+  "it": "Ti svegli così? Ecco cosa fare stasera",
+  "pt-BR": "Você acorda assim? Veja o que fazer hoje à noite",
+  "ro": "Te trezești așa? Iată ce să faci diseară",
+  "el": "Ξυπνάς έτσι; Δες τι να κάνεις απόψε"
+ },
+ "legendes": {
+  "en": "Simple night routine to reduce bloating by morning.\n\n#bloating #flatstomach #guthealth #fitness",
+  "sr": "Jednostavna večernja rutina za manje nadutosti do jutra.\n\n#nadutost #ravanstomak #zdravljecreva #fitnes",
+  "hu": "Egyszerű esti rutin, hogy reggelre kevésbé puffadj.\n\n#puffadás #laposhas #bélegészség #fitness",
+  "it": "Una semplice routine serale per sentirti meno gonfia al mattino.\n\n#gonfiore #panciapiatta #saluteintestinale #fitness",
+  "pt-BR": "Uma rotina noturna simples pra acordar menos inchada.\n\n#inchaço #barrigachapada #saudeintestinal #fitness",
+  "ro": "O rutină simplă de seară ca să fii mai puțin balonată dimineața.\n\n#balonare #abdomenplat #sanatateintestinala #fitness",
+  "el": "Μια απλή βραδινή ρουτίνα για λιγότερο φούσκωμα το πρωί.\n\n#φούσκωμα #επίπεδηκοιλιά #υγείαεντέρου #γυμναστική"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7504076213972699959"
+ },
+ "images": {
+  "images/source/7619635669572291860/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+   "slide": 1
+  },
+  "images/source/7619635669572291860/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+   "slide": 2
+  },
+  "images/source/7619635669572291860/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+   "slide": 3
+  },
+  "images/source/7619635669572291860/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7619635669572291860/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+   "slide": 5
+  },
+  "images/source/7619635669572291860/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619635669572291860",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Do you wake up like this? Here’s what to do tonight » (83,5 k vues, 21/03). Ses 6 slides au pixel près, son texte noir retiré sans IA (FSR) et réécrit à ses polices (ses deux phrases par point gardées sur deux lignes). Un point ajouté au milieu (04, la slide Calyra) : « Check your dinner carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (10/12).",
+ "slides": [
+  {
+   "image": "images/source/7619635669572291860/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      110,
+      140,
+      860,
+      356
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 155,
+    "bas": 522,
+    "titre": {
+     "en": "Do you wake up like this?",
+     "sr": "Budiš li se ovako?",
+     "hu": "Így ébredsz?",
+     "it": "Ti svegli così?",
+     "pt-BR": "Você acorda assim?",
+     "ro": "Te trezești așa?",
+     "el": "Ξυπνάς έτσι;"
+    },
+    "sous_titre": {
+     "en": "Here’s what to do tonight",
+     "sr": "Evo šta da uradiš večeras",
+     "hu": "Ezt csináld ma este",
+     "it": "Ecco cosa fare stasera",
+     "pt-BR": "Veja o que fazer hoje à noite",
+     "ro": "Iată ce să faci diseară",
+     "el": "Δες τι να κάνεις απόψε"
+    },
+    "mise": {
+     "taille": 122,
+     "largeur": 880,
+     "pas": 0.95,
+     "taille_sous": 56,
+     "largeur_sous": 960,
+     "ecart_sous": 0.5,
+     "sous_une_ligne": true
+    }
+   },
+   "fond": "images/fond/7619635669572291860/1.jpg"
+  },
+  {
+   "image": "images/source/7619635669572291860/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      539
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 640,
+    "numero": "01",
+    "titre": {
+     "en": "Eat a light dinner",
+     "sr": "Večeraj lagano",
+     "hu": "Vacsorázz könnyen",
+     "it": "Fai una cena leggera",
+     "pt-BR": "Jante leve",
+     "ro": "Mănâncă ușor la cină",
+     "el": "Φάε ελαφρύ βραδινό"
+    },
+    "phrase": {
+     "en": "Heavy meals slow digestion\nThey can cause bloating",
+     "sr": "Teški obroci usporavaju varenje\nMogu da izazovu nadutost",
+     "hu": "A nehéz ételek lassítják az emésztést\nPuffadást okozhatnak",
+     "it": "I pasti pesanti rallentano la digestione\nPossono causare gonfiore",
+     "pt-BR": "Refeições pesadas atrasam a digestão\nPodem causar inchaço",
+     "ro": "Mesele grele încetinesc digestia\nPot provoca balonare",
+     "el": "Τα βαριά γεύματα καθυστερούν την πέψη\nΜπορεί να προκαλέσουν φούσκωμα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 920,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619635669572291860/2.jpg"
+  },
+  {
+   "image": "images/source/7619635669572291860/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      611
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 712,
+    "numero": "02",
+    "titre": {
+     "en": "Walk for 10 minutes",
+     "sr": "Prošetaj 10 minuta",
+     "hu": "Sétálj 10 percet",
+     "it": "Cammina per 10 minuti",
+     "pt-BR": "Caminhe por 10 minutos",
+     "ro": "Plimbă-te 10 minute",
+     "el": "Περπάτα 10 λεπτά"
+    },
+    "phrase": {
+     "en": "It calms your stomach\nIt helps reduce bloating",
+     "sr": "Smiruje stomak\nPomaže da se smanji nadutost",
+     "hu": "Megnyugtatja a gyomrot\nSegít csökkenteni a puffadást",
+     "it": "Calma lo stomaco\nAiuta a ridurre il gonfiore",
+     "pt-BR": "Acalma o estômago\nAjuda a reduzir o inchaço",
+     "ro": "Îți calmează stomacul\nAjută la reducerea balonării",
+     "el": "Ηρεμεί το στομάχι\nΒοηθά να μειωθεί το φούσκωμα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619635669572291860/3.jpg"
+  },
+  {
+   "image": "images/source/7619635669572291860/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      549
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 650,
+    "numero": "03",
+    "titre": {
+     "en": "Drink peppermint tea",
+     "sr": "Popij čaj od nane",
+     "hu": "Igyál borsmentateát",
+     "it": "Bevi una tisana alla menta",
+     "pt-BR": "Tome chá de hortelã-pimenta",
+     "ro": "Bea ceai de mentă",
+     "el": "Πιες τσάι μέντας"
+    },
+    "phrase": {
+     "en": "It calms your stomach\nIt helps reduce bloating",
+     "sr": "Smiruje stomak\nPomaže da se smanji nadutost",
+     "hu": "Megnyugtatja a gyomrot\nSegít csökkenteni a puffadást",
+     "it": "Calma lo stomaco\nAiuta a ridurre il gonfiore",
+     "pt-BR": "Acalma o estômago\nAjuda a reduzir o inchaço",
+     "ro": "Îți calmează stomacul\nAjută la reducerea balonării",
+     "el": "Ηρεμεί το στομάχι\nΒοηθά να μειωθεί το φούσκωμα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619635669572291860/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 133,
+    "bas": 790,
+    "numero": "04",
+    "titre": {
+     "en": "Check your dinner carbs",
+     "sr": "Proveri ugljene hidrate u večeri",
+     "hu": "Nézd meg a vacsora szénhidrátját",
+     "it": "Controlla i carboidrati a cena",
+     "pt-BR": "Confira o carboidrato do jantar",
+     "ro": "Verifică carbohidrații de la cină",
+     "el": "Έλεγξε τους υδατάνθρακες του δείπνου"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 850,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7619635669572291860/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      119,
+      960,
+      580
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 133,
+    "bas": 705,
+    "numero": "05",
+    "titre": {
+     "en": "Stop eating 2–3 hours before bed",
+     "sr": "Ne jedi 2–3 sata pred spavanje",
+     "hu": "Ne egyél 2–3 órával lefekvés előtt",
+     "it": "Smetti di mangiare 2–3 ore prima di dormire",
+     "pt-BR": "Pare de comer 2–3 horas antes de dormir",
+     "ro": "Nu mai mânca cu 2–3 ore înainte de culcare",
+     "el": "Σταμάτα να τρως 2–3 ώρες πριν τον ύπνο"
+    },
+    "phrase": {
+     "en": "Your body needs time to digest",
+     "sr": "Telu treba vremena da svari",
+     "hu": "A testednek idő kell az emésztéshez",
+     "it": "Il corpo ha bisogno di tempo per digerire",
+     "pt-BR": "Seu corpo leva tempo pra digerir",
+     "ro": "Corpul are nevoie de timp să digere",
+     "el": "Το σώμα χρειάζεται χρόνο για να χωνέψει"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619635669572291860/5.jpg"
+  },
+  {
+   "image": "images/source/7619635669572291860/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      494
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 595,
+    "numero": "06",
+    "titre": {
+     "en": "Get proper sleep",
+     "sr": "Naspavaj se kako treba",
+     "hu": "Aludj eleget",
+     "it": "Dormi bene",
+     "pt-BR": "Durma bem",
+     "ro": "Dormi suficient",
+     "el": "Κοιμήσου σωστά"
+    },
+    "phrase": {
+     "en": "Your gut recovers at night",
+     "sr": "Creva se oporavljaju tokom noći",
+     "hu": "A beleid éjjel regenerálódnak",
+     "it": "L’intestino si rigenera di notte",
+     "pt-BR": "Seu intestino se recupera à noite",
+     "ro": "Intestinul se reface noaptea",
+     "el": "Το έντερο αναρρώνει τη νύχτα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619635669572291860/6.jpg"
+  }
+ ]
+}

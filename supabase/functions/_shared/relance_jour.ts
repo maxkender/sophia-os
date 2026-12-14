@@ -18,6 +18,7 @@
  * Prompt 25 v4 : l'étape 0, « Join Slack » (pas encore sur Slack, 24 h après
  * la bienvenue), s'ajoute à la prochaine étape dans le même message.
  */
+import { CONSIGNE_WARMUP_MINUSCULE } from "./consigne_warmup.ts";
 import { dateAnglaise, type DelaisAccueil, type EtatAccueil, FOLLOWS_MIN, type RecrueAccueil } from "./etapes.ts";
 import { instantLocal } from "./relances.ts";
 
@@ -102,8 +103,8 @@ export const TEXTES_RELANCE_DEFAUT: TextesRelance = {
   slack: "join our Slack: {slack}",
   // 1/11 : jamais de mot de passe (Upwork) : le lien personnel « Set my password », créé à l'envoi.
   connexion: "log in to your dashboard: {url} with your login {email} (first time: set your password with your personal link {lien_mot_de_passe})",
-  tiktok: "create your TikTok account @{handle} (how-to: {lien_etapes}), then click Start warmup on your dashboard and follow 5 accounts",
-  warmup: "click Start warmup on your dashboard ({url}), then follow 5 accounts with @{handle}",
+  tiktok: `create your TikTok account @{handle} (how-to: {lien_etapes}), then click Start warmup on your dashboard, ${CONSIGNE_WARMUP_MINUSCULE}`,
+  warmup: `click Start warmup on your dashboard ({url}) for @{handle}, then ${CONSIGNE_WARMUP_MINUSCULE}`,
   follows: "follow {follows} with @{handle} (Start warmup is done)",
 };
 

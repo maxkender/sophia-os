@@ -12,7 +12,11 @@
     "de": "so werden museen viel spannender",
     "tr": "müzeleri çok daha ilginç yapan konular",
     "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie",
-    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze"
+    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
+    "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
+    "cs": "témata, díky kterým je muzeum mnohem zajímavější",
+    "pt-BR": "temas que deixam os museus bem mais interessantes",
+    "el": "ιδέες που κάνουν τα μουσεία πολύ πιο ενδιαφέροντα"
   },
   "legendes": {
     "en": "most people walk through a museum in an hour and remember nothing. these make every room worth stopping in.\n\npaintings with a story, objects with a past, details to look for, the secrets behind the walls, and museums worth the trip.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -24,7 +28,11 @@
     "de": "die meisten laufen in einer stunde durch ein museum und merken sich nichts. mit diesen themen lohnt sich jeder raum.\n\ngemälde mit geschichte, objekte mit vergangenheit, details, auf die du achten kannst, die geheimnisse hinter den kulissen und museen, die die reise wert sind.\n\nspeicher dir das vor deinem nächsten museumstag.\n\n#studytok #learning #museum #kunstgeschichte #allgemeinwissen",
     "tr": "çoğu insan bir müzeyi bir saatte gezip hiçbir şey hatırlamıyor. bunlar her odayı durmaya değer kılıyor.\n\nhikâyesi olan tablolar, geçmişi olan eserler, bakılacak detaylar, duvarların ardındaki sırlar ve yolculuğa değer müzeler.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
     "sk": "väčšina ľudí prejde múzeom za hodinu a nezapamätá si nič. s týmito sa oplatí zastaviť v každej sále.\n\nobrazy s príbehom, predmety s minulosťou, detaily, ktoré treba hľadať, tajomstvá za múrmi a múzeá, ktoré stoja za cestu.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola",
-    "pl": "większość ludzi przechodzi przez muzeum w godzinę i nic nie pamięta. dzięki tym tematom przy każdej sali warto się zatrzymać.\n\nobrazy z historią, przedmioty z przeszłością, szczegóły, których warto szukać, sekrety za ścianami i muzea warte podróży.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki"
+    "pl": "większość ludzi przechodzi przez muzeum w godzinę i nic nie pamięta. dzięki tym tematom przy każdej sali warto się zatrzymać.\n\nobrazy z historią, przedmioty z przeszłością, szczegóły, których warto szukać, sekrety za ścianami i muzea warte podróży.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
+    "sr": "većina ljudi prođe kroz muzej za sat vremena i ne zapamti ništa. zbog ovoga se isplati stati u svakoj sali.\n\nslike sa pričom, predmeti sa prošlošću, detalji koje vredi tražiti, tajne iza zidova i muzeji vredni putovanja.\n\nsačuvaj ovo pre sledećeg dana u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej",
+    "cs": "většina lidí projde muzeem za hodinu a nezapamatuje si nic. díky těmhle má smysl zastavit se v každém sále.\n\nobrazy s příběhem, předměty s minulostí, detaily, na které se zaměřit, tajemství za zdmi a muzea, která stojí za cestu.\n\nulož si to před dalším dnem v muzeu.\n\n#studytok #learning #muzeum #dejinyumeni #zajimavosti",
+    "pt-BR": "a maioria das pessoas atravessa um museu em uma hora e não lembra de nada. essas coisas fazem cada sala valer uma parada.\n\nquadros com uma história, objetos com um passado, detalhes pra procurar, os segredos por trás das paredes e museus que valem a viagem.\n\nsalva isso antes do seu próximo dia de museu.\n\n#museum #arthistory #learning #curiosity #studytok #arte #museu #fyp",
+    "el": "οι περισσότεροι άνθρωποι περνούν από ένα μουσείο σε μία ώρα και δεν θυμούνται τίποτα. αυτά κάνουν κάθε αίθουσα να αξίζει μια στάση.\n\nπίνακες με ιστορία, αντικείμενα με παρελθόν, λεπτομέρειες για να ψάξεις, τα μυστικά πίσω από τους τοίχους και μουσεία που αξίζουν το ταξίδι.\n\nκράτα το πριν από την επόμενη μέρα σου στο μουσείο.\n\n#studytok #learning #μουσείο #ιστορίατέχνης #περιέργεια"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -83,6 +91,18 @@
       },
       "pl": {
         "titre": "tematy, przez które\nkażde muzeum jest\ndużo ciekawsze"
+      },
+      "sr": {
+        "titre": "teme zbog kojih su\nmuzeji mnogo\nzanimljiviji"
+      },
+      "cs": {
+        "titre": "témata, díky kterým\nje muzeum mnohem\nzajímavější"
+      },
+      "pt-BR": {
+        "titre": "temas que fazem os\nmuseus bem mais\ninteressantes"
+      },
+      "el": {
+        "titre": "ιδέες που κάνουν τα\nμουσεία πολύ πιο\nενδιαφέροντα"
       }
     },
     {
@@ -256,6 +276,74 @@
           "Lilie wodne",
           "Huśtawka"
         ]
+      },
+      "sr": {
+        "titre": "Slike sa pričom",
+        "sujets": [
+          "Kola sa senom",
+          "Smeli Temeraire",
+          "Putnik iznad mora magle",
+          "Veliki talas kod Kanagave",
+          "Nedelja popodne na ostrvu Grand Žat",
+          "Lovci u snegu",
+          "Noćne ptice",
+          "Američka gotika",
+          "Poljubac",
+          "Bal u Mulen de la Galet",
+          "Lokvanji",
+          "Ljuljaška"
+        ]
+      },
+      "cs": {
+        "titre": "Obrazy s příběhem",
+        "sujets": [
+          "Senný vůz",
+          "Temeraire",
+          "Poutník nad mořem mlhy",
+          "Velká vlna u Kanagawy",
+          "Nedělní odpoledne na ostrově Grande Jatte",
+          "Lovci ve sněhu",
+          "Noční ptáci",
+          "Americká gotika",
+          "Polibek",
+          "Bál v Moulin de la Galette",
+          "Lekníny",
+          "Houpačka"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quadros com uma história",
+        "sujets": [
+          "A Carroça de Feno",
+          "O Temerário",
+          "O Caminhante sobre o Mar de Névoa",
+          "A Grande Onda de Kanagawa",
+          "Um Domingo na Grande Jatte",
+          "Caçadores na Neve",
+          "Nighthawks",
+          "American Gothic",
+          "O Beijo",
+          "Baile no Moulin de la Galette",
+          "Ninfeias",
+          "O Balanço"
+        ]
+      },
+      "el": {
+        "titre": "Πίνακες με ιστορία",
+        "sujets": [
+          "Το κάρο με το σανό",
+          "Το Τεμεραίρ",
+          "Ο περιπλανώμενος πάνω από τη θάλασσα της ομίχλης",
+          "Το μεγάλο κύμα της Κανάγκαουα",
+          "Ένα απόγευμα Κυριακής στη Γκραντ Ζατ",
+          "Οι κυνηγοί στο χιόνι",
+          "Νυχτοπούλια",
+          "Αμερικανικό γκόθικ",
+          "Το Φιλί",
+          "Χορός στο Μουλέν ντε λα Γκαλέτ",
+          "Νούφαρα",
+          "Η κούνια"
+        ]
       }
     },
     {
@@ -419,6 +507,70 @@
           "Diament Hope",
           "Skarb z Cheapside"
         ]
+      },
+      "sr": {
+        "titre": "Predmeti sa prošlošću",
+        "sujets": [
+          "Fajstoski disk",
+          "Terakotna vojska",
+          "Zlatni plašt iz Molda",
+          "Portlandska vaza",
+          "Kirov cilindar",
+          "Vaza iz Uruka",
+          "Lavlji čovek",
+          "Drezdenski kodeks",
+          "Knjiga iz Kelsa",
+          "Dijamant Hope",
+          "Blago iz Čipsajda"
+        ]
+      },
+      "cs": {
+        "titre": "Předměty s minulostí",
+        "sujets": [
+          "Fajstský disk",
+          "Terakotová armáda",
+          "Zlatá pláštěnka z Moldu",
+          "Portlandská váza",
+          "Kýrův válec",
+          "Varkajská váza",
+          "Lví muž",
+          "Drážďanský kodex",
+          "Kniha z Kellsu",
+          "Diamant Hope",
+          "Poklad z Cheapside"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Objetos com um passado",
+        "sujets": [
+          "O Disco de Festo",
+          "O Exército de Terracota",
+          "A Capa de Ouro de Mold",
+          "O Vaso Portland",
+          "O Cilindro de Ciro",
+          "O Vaso de Warka",
+          "O Homem-Leão",
+          "O Códice de Dresden",
+          "O Livro de Kells",
+          "O Diamante Hope",
+          "O Tesouro de Cheapside"
+        ]
+      },
+      "el": {
+        "titre": "Αντικείμενα με παρελθόν",
+        "sujets": [
+          "Ο Δίσκος της Φαιστού",
+          "Ο Πήλινος Στρατός",
+          "Ο χρυσός μανδύας του Μολντ",
+          "Το Αγγείο του Πόρτλαντ",
+          "Ο Κύλινδρος του Κύρου",
+          "Το Αγγείο της Ουρούκ",
+          "Ο Λιονταράνθρωπος",
+          "Ο Κώδικας της Δρέσδης",
+          "Το Βιβλίο του Κελς",
+          "Το Διαμάντι Ελπίδα",
+          "Ο Θησαυρός του Τσίπσαϊντ"
+        ]
       }
     },
     {
@@ -491,6 +643,34 @@
         "paragraphes": [
           "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
           "każda napisana jest przez prawdziwych profesorów i kończy się małym quizem. teraz wiem, na co patrzeć, jeszcze zanim tam dotrę."
+        ]
+      },
+      "sr": {
+        "titre": "šta čitam prvo",
+        "paragraphes": [
+          "pre nego što zaronim u zečju rupu, odradim 10-minutnu lekciju u aplikaciji Sophia. jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "svaku pišu pravi profesori i završava se malim kvizom. sad već znam na šta da obratim pažnju pre nego što stignem tamo."
+        ]
+      },
+      "cs": {
+        "titre": "co čtu jako první",
+        "paragraphes": [
+          "než se pustím do králičí nory, udělám 10minutovou lekci v Sophia. jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "každou napsali skuteční profesoři a končí malým kvízem. už předem vím, na co se dívat."
+        ]
+      },
+      "pt-BR": {
+        "titre": "o que eu leio primeiro",
+        "paragraphes": [
+          "antes de cair num buraco de coelho, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
+          "cada uma é escrita por professores de verdade e termina com um quizinho. agora eu já sei o que procurar antes mesmo de chegar."
+        ]
+      },
+      "el": {
+        "titre": "τι διαβάζω πρώτα",
+        "paragraphes": [
+          "πριν πέσω σε κάποιο rabbit hole, κάνω το δεκάλεπτο μάθημα στη Sophia. ένα μικρό μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "το καθένα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. τώρα ξέρω τι να ψάξω πριν καν φτάσω εκεί."
         ]
       }
     },
@@ -655,6 +835,70 @@
           "Psy jako symbol wierności",
           "Martwe natury vanitas"
         ]
+      },
+      "sr": {
+        "titre": "Detalji koje vredi tražiti",
+        "sujets": [
+          "Skriveni autoportreti",
+          "Potpisi umetnika",
+          "Pentimenti",
+          "Krakelira",
+          "Podcrteži",
+          "Ispupčena ogledala",
+          "Naslikane muve",
+          "Oreoli",
+          "Ljiljani u Blagovestima",
+          "Psi kao simbol vernosti",
+          "Mrtve prirode vanitas"
+        ]
+      },
+      "cs": {
+        "titre": "Na jaké detaily se zaměřit",
+        "sujets": [
+          "Skryté autoportréty",
+          "Podpisy umělců",
+          "Pentimenti",
+          "Krakeláž",
+          "Podkresby",
+          "Vypouklá zrcadla",
+          "Namalované mouchy",
+          "Svatozáře",
+          "Lilie ve Zvěstováních",
+          "Psi jako symbol věrnosti",
+          "Vanitas zátiší"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Detalhes pra procurar",
+        "sujets": [
+          "Autorretratos escondidos",
+          "Assinaturas dos artistas",
+          "Pentimenti",
+          "Craquelê",
+          "Desenhos subjacentes",
+          "Espelhos convexos",
+          "Moscas pintadas",
+          "Auréolas",
+          "Lírios nas Anunciações",
+          "Cães como símbolo de lealdade",
+          "Naturezas-mortas vanitas"
+        ]
+      },
+      "el": {
+        "titre": "Λεπτομέρειες για να ψάξεις",
+        "sujets": [
+          "Κρυφές αυτοπροσωπογραφίες",
+          "Υπογραφές καλλιτεχνών",
+          "Πεντιμέντι",
+          "Κρακελούρ",
+          "Υποσχέδια",
+          "Κυρτοί καθρέφτες",
+          "Ζωγραφισμένες μύγες",
+          "Φωτοστέφανοι",
+          "Κρίνα στους Ευαγγελισμούς",
+          "Σκύλοι ως σύμβολο πίστης",
+          "Νεκρές φύσεις βανίτας"
+        ]
       }
     },
     {
@@ -807,6 +1051,66 @@
           "Dlaczego w muzeach nie wolno używać flesza",
           "Kontrola klimatu dla obrazów",
           "Koty z Ermitażu"
+        ]
+      },
+      "sr": {
+        "titre": "Iza zidova muzeja",
+        "sujets": [
+          "Restauracija umetničkih dela",
+          "Istraživanje porekla dela",
+          "Čuvene krivotvorine",
+          "Han van Megeren",
+          "Rendgenski snimci slika",
+          "Infracrvena reflektografija",
+          "Muzejski depoi",
+          "Zašto muzeji zabranjuju blic",
+          "Kontrola klime za slike",
+          "Mačke Ermitaža"
+        ]
+      },
+      "cs": {
+        "titre": "Za zdmi muzea",
+        "sujets": [
+          "Restaurování umění",
+          "Výzkum provenience",
+          "Slavné padělky",
+          "Han van Meegeren",
+          "Rentgeny obrazů",
+          "Infračervená reflektografie",
+          "Muzejní depozitáře",
+          "Proč muzea zakazují blesk",
+          "Klimatizace pro obrazy",
+          "Kočky z Ermitáže"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Por trás das paredes",
+        "sujets": [
+          "Restauração de arte",
+          "Pesquisa de proveniência",
+          "Falsificações famosas",
+          "Han van Meegeren",
+          "Raios X de pinturas",
+          "Reflectografia infravermelha",
+          "Reservas técnicas dos museus",
+          "Por que museus proíbem flash",
+          "Controle de clima para quadros",
+          "Os gatos do Hermitage"
+        ]
+      },
+      "el": {
+        "titre": "Πίσω από τους τοίχους",
+        "sujets": [
+          "Συντήρηση έργων τέχνης",
+          "Έρευνα προέλευσης",
+          "Διάσημες απομιμήσεις",
+          "Χαν φαν Μέχερεν",
+          "Ακτινογραφίες πινάκων",
+          "Ανακλασιογραφία υπερύθρων",
+          "Αποθήκες μουσείων",
+          "Γιατί τα μουσεία απαγορεύουν το φλας",
+          "Έλεγχος κλίματος για πίνακες",
+          "Οι γάτες του Ερμιτάζ"
         ]
       }
     },
@@ -971,6 +1275,70 @@
           "Mauritshuis",
           "Muzeum Sztuki Islamskiej w Doha"
         ]
+      },
+      "sr": {
+        "titre": "Muzeji vredni putovanja",
+        "sujets": [
+          "Muzej istorije umetnosti u Beču",
+          "Pergamonski muzej",
+          "Britanski muzej",
+          "Veliki egipatski muzej",
+          "Nacionalni muzej palate",
+          "Nacionalni muzej antropologije",
+          "Muzej Oranžerija",
+          "Tejt modern",
+          "Belvedere",
+          "Mauritshuis",
+          "Muzej islamske umetnosti u Dohi"
+        ]
+      },
+      "cs": {
+        "titre": "Muzea, která stojí za cestu",
+        "sujets": [
+          "Kunsthistorisches Museum",
+          "Pergamonmuseum",
+          "Britské muzeum",
+          "Velké egyptské muzeum",
+          "Národní palácové muzeum",
+          "Národní antropologické muzeum",
+          "Musée de l'Orangerie",
+          "Tate Modern",
+          "Belvedere",
+          "Mauritshuis",
+          "Muzeum islámského umění v Dauhá"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Museus que valem a viagem",
+        "sujets": [
+          "O Kunsthistorisches Museum",
+          "O Museu de Pérgamo",
+          "O British Museum",
+          "O Grande Museu Egípcio",
+          "O Museu do Palácio Nacional",
+          "O Museu Nacional de Antropologia",
+          "O Musée de l'Orangerie",
+          "A Tate Modern",
+          "O Belvedere",
+          "O Mauritshuis",
+          "O Museu de Arte Islâmica de Doha"
+        ]
+      },
+      "el": {
+        "titre": "Μουσεία που αξίζουν το ταξίδι",
+        "sujets": [
+          "Το Μουσείο Ιστορίας της Τέχνης της Βιέννης",
+          "Το Μουσείο της Περγάμου",
+          "Το Βρετανικό Μουσείο",
+          "Το Μεγάλο Αιγυπτιακό Μουσείο",
+          "Το Εθνικό Μουσείο του Παλατιού",
+          "Το Εθνικό Μουσείο Ανθρωπολογίας",
+          "Το Μουσείο της Οραντζερί",
+          "Η Tate Modern",
+          "Το Μπελβεντέρε",
+          "Το Μαουρίτσχαϊς",
+          "Το Μουσείο Ισλαμικής Τέχνης της Ντόχα"
+        ]
       }
     },
     {
@@ -1014,6 +1382,22 @@
       "pl": {
         "texte": "zapisz to i zabierz ze sobą na następną wizytę w muzeum. wybierz z tej listy trzy rzeczy i znajdź je na żywo.",
         "gras": "ALBO.. przebiegnij przez muzeum w godzinę i nic nie zapamiętaj."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i ponesi na sledeći dan u muzeju. izaberi tri stvari sa ove liste i pronađi ih uživo.",
+        "gras": "ILI.. protrči kroz muzej za sat vremena i ne zapamti ništa."
+      },
+      "cs": {
+        "texte": "ulož si to a vezmi si to na další den v muzeu. vyber z tohoto seznamu tři věci a běž je najít naživo.",
+        "gras": "NEBO.. proběhni to za hodinu a nezapamatuj si nic."
+      },
+      "pt-BR": {
+        "texte": "salva isso e leva pro seu próximo dia de museu. escolhe três coisas dessa lista e vai achar elas pessoalmente.",
+        "gras": "OU.. passa pelo museu inteiro numa hora e não lembra de nada."
+      },
+      "el": {
+        "texte": "κράτα το και πάρ' το μαζί σου στην επόμενη επίσκεψη σε μουσείο. διάλεξε τρία πράγματα από τη λίστα και πήγαινε να τα βρεις από κοντά.",
+        "gras": "Ή.. περνά το μουσείο τρέχοντας σε μία ώρα και μην θυμάσαι τίποτα."
       }
     }
   ]

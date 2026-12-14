@@ -1,0 +1,429 @@
+{
+ "id": "ym-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7698786956133567766",
+  "vues": 57200,
+  "publie_le": "2026-10-20",
+  "accroche": "These ‘protein’ Babybels have the same grams of protein as"
+ },
+ "titre": {
+  "en": "These ‘protein’ mini cheeses have the same grams of protein as the light ones",
+  "hu": "A „protein” mini sajtokban ugyanannyi fehérje van, mint a light változatban",
+  "sr": "„Proteinski” mini sirevi imaju isto proteina kao lagani",
+  "it": "I formaggini ‘proteici’ hanno le stesse proteine di quelli light",
+  "ro": "Brânzicile „proteice” au tot atâtea proteine ca cele light",
+  "pt-BR": "Os queijinhos ‘proteicos’ têm a mesma proteína que os light",
+  "tr": "‘Proteinli’ mini peynirlerde light olanlarla aynı protein var"
+ },
+ "legendes": {
+  "en": "Don’t pay extra for a word on the pack 💸\n\n#protein #caloriedeficit #foodlabels #weightlossjourney #healthyhabits",
+  "hu": "Ne fizess többet egy szóért a csomagoláson 💸\n\n#feherje #kaloriadeficit #cimkek #fogyas #egeszsegesszokasok",
+  "sr": "Ne plaćaj više zbog jedne reči na pakovanju 💸\n\n#proteini #kalorijskideficit #deklaracije #mrsavljenje #zdravenavike",
+  "it": "Non pagare di più per una parola sulla confezione 💸\n\n#proteine #deficitcalorico #etichette #dimagrire #abitudinisane",
+  "ro": "Nu plăti mai mult pentru un cuvânt de pe ambalaj 💸\n\n#proteine #deficitcaloric #etichete #slabire #obiceiurisanatoase",
+  "pt-BR": "Não pague mais por uma palavra na embalagem 💸\n\n#proteina #deficitcalorico #rotulos #emagrecimento #habitossaudaveis",
+  "tr": "Paketteki bir kelime için fazla para ödeme 💸\n\n#protein #kaloriaçığı #etiketler #zayıflama #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "Babydoll",
+  "url": "https://www.tiktok.com/music/babydoll-7665907954083810078"
+ },
+ "notes": "Post prouvé (règle du 6/12, et du 9/12 : tous les posts, marques comprises) : « These ‘protein’ Babybels have the same grams of protein as / These Babybels » (57 k, 20/10/2026), ses 3 slides. Remake SANS IA : ses photos gardées, les étiquettes et les filets floutés (la marque est imprimée partout), « mini cheeses » à la place du nom, ses valeurs gardées (alignées à droite comme les siennes), sa signature « The Yes Method » effacée (encre). Ajoutée en 3e, après ses deux slides de comparaison (sa phrase reste d’un seul tenant) : la slide Calyra sur une de ses slides au rose uni (images/source/7623701564095515926/2.jpg, son texte effacé).",
+ "images": {
+  "images/source/7698786956133567766/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7698786956133567766",
+   "slide": 1
+  },
+  "images/source/7698786956133567766/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7698786956133567766",
+   "slide": 2
+  },
+  "images/source/7698786956133567766/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7698786956133567766",
+   "slide": 3
+  },
+  "images/source/7623701564095515926/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7623701564095515926",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7698786956133567766/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      180,
+      360,
+      700,
+      290
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      460,
+      620,
+      520,
+      380
+     ]
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      70,
+      1222,
+      460,
+      85
+     ],
+     "encre": true
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      300
+     ],
+     "couleur": "#FDB4C7"
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      10,
+      60,
+      1060,
+      220
+     ],
+     "sansFond": true,
+     "taille": 64,
+     "pas": 1.37,
+     "largeur": 1080,
+     "aligne": "gauche",
+     "retrait": 40
+    },
+    {
+     "id": "v",
+     "type": "pastille",
+     "box": [
+      600,
+      1000,
+      385,
+      245
+     ],
+     "taille": 54,
+     "pas": 1.12,
+     "largeur": 560,
+     "aligne": "droite",
+     "retrait": 10
+    }
+   ],
+   "en": {
+    "a": "These ‘protein’ mini cheeses\nhave the same grams of protein as",
+    "v": "per cheese:\nkcal 48\nprotein 5.2g\nfat 3.1g"
+   },
+   "hu": {
+    "a": "Ezekben a „protein” mini sajtokban ugyanannyi gramm fehérje van, mint",
+    "v": "sajtonként:\nkcal 48\nfehérje 5,2 g\nzsír 3,1 g"
+   },
+   "sr": {
+    "a": "Ovi „proteinski” mini sirevi imaju isto grama proteina kao",
+    "v": "po sirću:\nkcal 48\nproteini 5,2 g\nmasti 3,1 g"
+   },
+   "it": {
+    "a": "Questi formaggini ‘proteici’ hanno gli stessi grammi di proteine di",
+    "v": "a formaggino:\nkcal 48\nproteine 5,2 g\ngrassi 3,1 g"
+   },
+   "ro": {
+    "a": "Brânzicile astea „proteice” au tot atâtea grame de proteine ca",
+    "v": "per brânzică:\nkcal 48\nproteine 5,2 g\ngrăsimi 3,1 g"
+   },
+   "pt-BR": {
+    "a": "Esses queijinhos ‘proteicos’ têm os mesmos gramas de proteína que",
+    "v": "por queijinho:\nkcal 48\nproteína 5,2 g\ngordura 3,1 g"
+   },
+   "tr": {
+    "a": "Bu ‘proteinli’ mini peynirlerde şunlarla aynı gram protein var:",
+    "v": "peynir başına:\nkcal 48\nprotein 5,2 g\nyağ 3,1 g"
+   }
+  },
+  {
+   "image": "images/source/7698786956133567766/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      130,
+      300,
+      720,
+      320
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      480,
+      580,
+      510,
+      420
+     ]
+    },
+    {
+     "id": "y",
+     "type": "efface",
+     "box": [
+      70,
+      1222,
+      460,
+      85
+     ],
+     "encre": true
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      250
+     ],
+     "couleur": "#FDB4C7"
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      10,
+      90,
+      1060,
+      150
+     ],
+     "sansFond": true,
+     "taille": 72,
+     "pas": 1.3,
+     "largeur": 1080,
+     "aligne": "gauche",
+     "retrait": 40
+    },
+    {
+     "id": "v",
+     "type": "pastille",
+     "box": [
+      600,
+      1000,
+      385,
+      245
+     ],
+     "taille": 54,
+     "pas": 1.12,
+     "largeur": 560,
+     "aligne": "droite",
+     "retrait": 10
+    }
+   ],
+   "en": {
+    "a": "These light mini cheeses",
+    "v": "per cheese:\nkcal 42\nprotein 5g\nfat 2.4g"
+   },
+   "hu": {
+    "a": "ezekben a light mini sajtokban",
+    "v": "sajtonként:\nkcal 42\nfehérje 5 g\nzsír 2,4 g"
+   },
+   "sr": {
+    "a": "ovi lagani mini sirevi",
+    "v": "po sirću:\nkcal 42\nproteini 5 g\nmasti 2,4 g"
+   },
+   "it": {
+    "a": "questi formaggini light",
+    "v": "a formaggino:\nkcal 42\nproteine 5 g\ngrassi 2,4 g"
+   },
+   "ro": {
+    "a": "brânzicile astea light",
+    "v": "per brânzică:\nkcal 42\nproteine 5 g\ngrăsimi 2,4 g"
+   },
+   "pt-BR": {
+    "a": "esses queijinhos light",
+    "v": "por queijinho:\nkcal 42\nproteína 5 g\ngordura 2,4 g"
+   },
+   "tr": {
+    "a": "bu light mini peynirler",
+    "v": "peynir başına:\nkcal 42\nprotein 5 g\nyağ 2,4 g"
+   }
+  },
+  {
+   "image": "images/source/7623701564095515926/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      560,
+      1048,
+      230
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "What I actually look at:\nwhat’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Amit valójában nézek: mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ono što stvarno gledam: šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Quello che guardo davvero: cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "La ce mă uit de fapt: ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "O que eu realmente olho: o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Asıl baktığım şey: tabağımda ne olduğu",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7698786956133567766/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      200,
+      1048,
+      980
+     ],
+     "taille": 74,
+     "pas": 1.3,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "a": "Ok there’s 0.2g less\nprotein in the second.\n\nBut believing that 0.2g\nmakes the difference is\nfeeding into our protein\nepidemic.\n\nYou’re too hot to be\nwasting money x"
+   },
+   "hu": {
+    "a": "Oké, a másodikban 0,2 g-mal kevesebb a fehérje.\n\nDe ha azt hiszed, hogy ez a 0,2 g számít, azzal csak a protein-őrületet táplálod.\n\nTúl dögös vagy ahhoz, hogy kidobd a pénzed x"
+   },
+   "sr": {
+    "a": "Okej, u drugom ima 0,2 g manje proteina.\n\nAli verovati da tih 0,2 g pravi razliku znači hraniti našu proteinsku pomamu.\n\nPreviše si zgodna da bacaš novac x"
+   },
+   "it": {
+    "a": "Ok, nel secondo ci sono 0,2 g di proteine in meno.\n\nMa credere che quei 0,2 g facciano la differenza alimenta la nostra fissa per le proteine.\n\nSei troppo bella per buttare soldi x"
+   },
+   "ro": {
+    "a": "Ok, în a doua sunt cu 0,2 g mai puține proteine.\n\nDar să crezi că 0,2 g fac diferența înseamnă să hrănești obsesia noastră pentru proteine.\n\nEști prea frumoasă ca să arunci banii x"
+   },
+   "pt-BR": {
+    "a": "Ok, o segundo tem 0,2 g a menos de proteína.\n\nMas acreditar que esses 0,2 g fazem diferença é alimentar a nossa obsessão por proteína.\n\nVocê é gata demais pra jogar dinheiro fora x"
+   },
+   "tr": {
+    "a": "Tamam, ikincisinde 0,2 g daha az protein var.\n\nAma bu 0,2 g’ın fark yarattığına inanmak protein çılgınlığımızı besliyor.\n\nParanı boşa harcamak için fazla güzelsin x"
+   }
+  }
+ ]
+}

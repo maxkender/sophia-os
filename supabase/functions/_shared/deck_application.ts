@@ -46,6 +46,7 @@ import { baseDeTraduction, estDeckPret } from "./deck_langue.ts";
 import { integrerApplication, MOT_SOPHIA } from "./placement_application.ts";
 import { promptAvecRetoursApplication } from "./corrections_natives.ts";
 import { deckLivreApplication, estContenuLivre } from "./pods.ts";
+import { positionSlidePromo } from "./nettoyage_stickers.ts";
 import { chargerPrompt, messageErreur } from "./supabase.ts";
 import {
   deckTexteVideo,
@@ -72,7 +73,93 @@ import {
 export type SlideDeckApplication = SlideLangue & {
   media_id?: string | null;
   image_concurrente?: boolean;
+  /**
+   * 1078 : la slide de fin de l'application (banque `fins_app_images`), ajoutée après la dernière slide de la base.
+   * Son `media_id` est l'image de la banque dans la langue du deck ; `reference_url`, l'exemple qui montre au
+   * poster où placer le texte.
+   */
+  fin_app?: boolean;
+  reference_url?: string | null;
 };
+
+/** 1078 : la slide de fin d'un contenu pour une application et une langue (`fin_app_slide`). */
+export interface SlideFin {
+  modele_id: string;
+  variante: "telephone" | "carte";
+  media_id: string;
+  reference_url: string | null;
+  /**
+   * 1084 (« remplacer_pub ») : la position de la slide qui faisait la pub d'une autre appli. La slide de
+   * l'application la remplace SUR PLACE au lieu de s'ajouter à la fin.
+   */
+  position?: number;
+}
+
+/** Les choix de fin qui posent une slide de l'application (1078, 1084). */
+const CHOIX_AVEC_SLIDE_FIN = new Set(["remplacer", "remplacer_pub", "ajouter"]);
+
+/** Ce que montre l'image de la slide de fin, dit au modèle qui écrit son texte. */
+export function visuelSlideFin(variante: SlideFin["variante"], nom: string): string {
+  return variante === "carte"
+    ? `un plat, avec par-dessus une capture de l'écran de l'appli ${nom}`
+    : `un plat, avec à côté un téléphone qui affiche l'écran de l'appli ${nom}`;
+}
+
+/**
+ * La slide de fin de `app` pour ce contenu dans cette langue : `null` quand elle ne s'applique pas (pas cochée
+ * « remplacer », « remplacer_pub » ou « ajouter », le label n'a pas la slide de fin de cette application, ou
+ * « remplacer_pub » sans slide pub repérée), `{ erreur }` quand elle s'applique mais manque (banque vide, langue
+ * absente). Une lecture en panne lève.
+ */
+export async function lireSlideFin(
+  supabase: Supabase,
+  contenu: { id: string; fin_app_choix?: string | null },
+  app: ApplicationMoteur,
+  langue: string,
+): Promise<SlideFin | { erreur: string } | null> {
+  if (!CHOIX_AVEC_SLIDE_FIN.has(contenu.fin_app_choix ?? "")) return null;
+  const { data, error } = await supabase.rpc("fin_app_slide", {
+    p_contenu: contenu.id,
+    p_application: app.id,
+    p_langue: langue,
+  });
+  if (error) throw new Error(`fin_app_slide : ${messageErreur(error)}`);
+  const r = (data ?? {}) as Record<string, unknown>;
+  if (!r.applicable) return null;
+  if (typeof r.erreur === "string") return { erreur: r.erreur };
+  if (typeof r.media_id !== "string" || typeof r.modele_id !== "string") return { erreur: "slide de fin illisible" };
+  return {
+    modele_id: r.modele_id,
+    variante: r.variante === "carte" ? "carte" : "telephone",
+    media_id: r.media_id,
+    reference_url: typeof r.reference_url === "string" ? r.reference_url : null,
+    ...(typeof r.position === "number" && Number.isFinite(r.position) ? { position: r.position } : {}),
+  };
+}
+
+/**
+ * Le deck en cache correspond-il au choix de fin ? Sans slide de fin : aucune slide `fin_app`. Avec : une slide
+ * `fin_app`, à la position de la slide pub quand elle est remplacée sur place (1084).
+ */
+export function finCoherente(slides: readonly SlideDeckApplication[], fin: SlideFin | null): boolean {
+  const posee = slides.filter((s) => s.fin_app);
+  if (!fin) return posee.length === 0;
+  if (posee.length !== 1) return false;
+  return fin.position === undefined || Number(posee[0].position) === fin.position;
+}
+
+/** Pose l'image et l'exemple de la slide de fin sur la slide `position` du deck (marquée `fin_app`). */
+export function poserSlideFin<T extends SlideLangue>(
+  deck: readonly T[],
+  position: number,
+  fin: SlideFin,
+): Array<T & SlideDeckApplication> {
+  return deck.map((s) =>
+    Number(s.position) === position
+      ? { ...s, fin_app: true, media_id: fin.media_id, reference_url: fin.reference_url }
+      : s
+  );
+}
 
 export type DeckApplicationResultat =
   | {
@@ -82,6 +169,9 @@ export type DeckApplicationResultat =
     cuit?: boolean;
   }
   | { statut: "ineligible" | "echec"; raison: string; cuit?: boolean };
+
+/** 1078 : la slide de fin cochée, mais une autre slide fait déjà la pub (d'un concurrent, ou de Sophia). */
+export const REFUS_FIN_DEUX_PUBS = "slide de fin cochée, mais une autre slide fait déjà une pub";
 
 /** Raison d'un échec par manque de temps : jamais mise en cache (rien à voir avec le contenu). */
 export const RAISON_BUDGET = "budget";
@@ -140,6 +230,8 @@ type Placement = {
    * en avait pas : le placement d'un deck sans angle s'écrit comme avant.
    */
   angle?: string;
+  /** 1078 : la slide de fin ajoutée (modèle de la banque, position). */
+  slideFin?: { modele_id: string; position: number };
 };
 
 type Cuisson =
@@ -208,19 +300,30 @@ export function analyserSophiaBase(
 }
 
 /**
- * Position imposée du placement : la slide concurrente, sinon la slide Sophia.
- * Deux emplacements de pub DIFFÉRENTS (un concurrent ici, Sophia là) feraient
- * un post à deux pubs une fois l'un remplacé : refus. `concurrente` dit d'où
- * vient la position (l'image d'une slide concurrente n'est pas reprise).
+ * Position imposée du placement : la slide concurrente, sinon la slide Sophia,
+ * sinon la slide promo lue à l'import (sticker pub, 11/12 : son texte est resté,
+ * le placement y met l'appli). Deux emplacements de pub DIFFÉRENTS (un concurrent
+ * ici, Sophia ou la slide promo là) feraient un post à deux pubs une fois l'un
+ * remplacé : refus. `concurrente` dit d'où vient la position : l'image d'une slide
+ * concurrente n'est pas reprise, sauf si c'est la slide promo, dont l'image a déjà
+ * été remplacée à l'import par une photo du label.
  */
-function positionPub(
+export function positionPub(
   concurrent: number | undefined,
   sophia: number | undefined,
+  promo?: number,
 ): { position?: number; concurrente?: boolean; refus?: string } {
   if (concurrent !== undefined && sophia !== undefined && concurrent !== sophia) {
     return { refus: "une slide Sophia et une slide concurrente" };
   }
-  return { position: concurrent ?? sophia, concurrente: concurrent !== undefined };
+  const autre = concurrent ?? sophia;
+  if (promo !== undefined && autre !== undefined && autre !== promo) {
+    return { refus: "une slide promo (sticker) et une autre slide de pub" };
+  }
+  return {
+    position: autre ?? promo,
+    concurrente: concurrent !== undefined && concurrent !== promo,
+  };
 }
 
 /**
@@ -469,6 +572,7 @@ type ContenuACuire = {
   compte_reference_id: string | null;
   structure_slides?: VisuelStructure[] | null;
   creation_mode?: string | null;
+  fin_app_choix?: string | null;
 };
 
 /** Le texte d'un deck d'une seule slide (vidéo « fond + texte »). */
@@ -598,6 +702,7 @@ async function cuire(
   langue: string,
   app: ApplicationMoteur,
   opts: OptionsDeckApplication = {},
+  fin: SlideFin | null = null,
 ): Promise<Cuisson> {
   if (estContenuVideo(contenu)) return await cuireVideo(supabase, contenu, ligne, langue, app, opts);
   const langueSource = contenu.langue_source ?? "fr";
@@ -621,10 +726,23 @@ async function cuire(
   const sophiaSource = analyserSophiaBase(base);
   if (sophiaSource.refus) return { statut: "ineligible", raison: sophiaSource.refus };
   const motif = motifConcurrentApplication(app.slug);
-  const pubSource = positionPub(positionConcurrent(base, motif), sophiaSource.position);
+  // 1084 : la slide pub remplacée sur place (« remplacer_pub ») est la seule slide de pub permise.
+  const surPlace = fin?.position;
+  // 11/12 : la slide promo de l'import (sticker pub) est la slide de pub du post ; avec « remplacer la slide pub »,
+  // c'est le repérage qui l'a déjà désignée (`surPlace`).
+  const promo = surPlace === undefined ? positionSlidePromo(contenu.structure_slides) : undefined;
+  const pubSource = positionPub(positionConcurrent(base, motif), sophiaSource.position, promo);
   if (pubSource.refus) return { statut: "ineligible", raison: pubSource.refus };
-  const refusSource = motifConcurrenceRefusee(base, pubSource.position, motif);
+  if (surPlace !== undefined && !base.some((s) => Number(s.position) === surPlace)) {
+    return { statut: "ineligible", raison: "slide pub repérée absente de la base" };
+  }
+  const refusSource = motifConcurrenceRefusee(base, pubSource.position ?? surPlace, motif);
   if (refusSource) return { statut: "ineligible", raison: refusSource };
+  // 1078 : avec la slide de fin, c'est elle la pub. Une slide qui cite encore un concurrent ou Sophia ferait un post
+  // à deux pubs (« ajouter » sur un post dont la dernière slide vante un concurrent : il fallait « remplacer »).
+  if (fin && pubSource.position !== undefined && pubSource.position !== surPlace) {
+    return { statut: "ineligible", raison: REFUS_FIN_DEUX_PUBS };
+  }
 
   // 2. Prompt de placement AVANT toute traduction : sans lui, rien ne sert de
   //    payer Gemini. Jamais de repli sur le texte Sophia.
@@ -681,11 +799,21 @@ async function cuire(
   const pubCible = positionPub(
     positionConcurrent(baseCible, motif) ?? positionConcurrent(base, motif),
     sophiaCible.position ?? sophiaSource.position,
+    promo,
   );
   if (pubCible.refus) return { statut: "ineligible", raison: `base ${langue} : ${pubCible.refus}` };
-  const positionImposee = pubCible.position;
-  const imposeeConcurrente = positionImposee !== undefined && Boolean(pubCible.concurrente);
-  const refusCible = motifConcurrenceRefusee(baseCible, positionImposee, motif);
+  if (fin && pubCible.position !== undefined && pubCible.position !== surPlace) {
+    return { statut: "ineligible", raison: `base ${langue} : ${REFUS_FIN_DEUX_PUBS}` };
+  }
+  // 1078 : la slide de fin s'ajoute après la dernière, sans texte, et c'est elle que le placement écrit.
+  // 1084 : ou elle prend sur place la slide pub repérée, dont le placement réécrit le texte.
+  const positionFin = fin ? surPlace ?? Math.max(...baseCible.map((s) => Number(s.position))) + 1 : undefined;
+  const basePlacement: SlideLangue[] = positionFin === undefined || surPlace !== undefined
+    ? baseCible
+    : [...baseCible, { position: positionFin, texte_overlay: "", position_sophia: false }];
+  const positionImposee = positionFin ?? pubCible.position;
+  const imposeeConcurrente = positionFin === undefined && positionImposee !== undefined && Boolean(pubCible.concurrente);
+  const refusCible = motifConcurrenceRefusee(baseCible, pubCible.position ?? surPlace, motif);
   if (refusCible) return { statut: "ineligible", raison: `base ${langue} : ${refusCible}` };
   // L'image de la slide concurrente ne part jamais : sans autre image du
   // contenu pour la remplacer, plutôt inéligible que la capture du concurrent.
@@ -710,12 +838,21 @@ async function cuire(
     // 0751 : les retours des relecteurs natifs propres à CETTE application dans
     // cette langue. Aucun retour retenu : prompt identique à celui d'avant.
     masterPrompt: await promptAvecRetoursApplication(supabase, masterPrompt, langue, app.id),
-    slides: baseCible.map((s) => ({ position: s.position, text: s.texte_overlay ?? "" })),
+    slides: basePlacement.map((s) => ({ position: s.position, text: s.texte_overlay ?? "" })),
     caption: contenu.titre ?? "",
     langue,
     application: { slug: app.slug, nom: app.nom },
     positionImposee,
     angle,
+    ...(fin && positionFin !== undefined
+      ? {
+        slideFin: {
+          position: positionFin,
+          visuel: visuelSlideFin(fin.variante, app.nom),
+          ...(surPlace !== undefined ? { remplace: true } : {}),
+        },
+      }
+      : {}),
   }, { echeance: opts.echeance });
   if (!placement) {
     return {
@@ -732,18 +869,27 @@ async function cuire(
     ...placement.variants.map((_, i) => i).filter((i) => i !== placement.bestIndex),
   ];
   for (const index of ordre) {
-    const deck = construireDeckPlace(baseCible, placement.chosenPosition, placement.variants[index]);
+    const deck = construireDeckPlace(basePlacement, placement.chosenPosition, placement.variants[index]);
     if (!deck) continue;
+    // La slide de fin n'est jamais ailleurs qu'à sa place (la position imposée y ramène le modèle).
+    if (positionFin !== undefined && placement.chosenPosition !== positionFin) continue;
     // Par sécurité : aucune mention de concurrent ne part, même si la slide
     // imposée n'a pas été celle remplacée.
     const propre = sansConcurrent(deck, motif).slides;
     return {
       statut: "pret",
-      // L'image source de la slide concurrente n'est jamais reprise.
-      slides: imposeeConcurrente ? marquerImageConcurrente(propre, positionImposee) : propre,
+      // L'image source de la slide concurrente n'est jamais reprise ; la slide de fin prend l'image de la banque.
+      slides: fin && positionFin !== undefined
+        ? poserSlideFin(propre, positionFin, fin)
+        : imposeeConcurrente
+        ? marquerImageConcurrente(propre, positionImposee!)
+        : propre,
       // Base des hashtags : sans pub ET sans la slide concurrente ou Sophia
       // gardée pour le modèle.
-      baseCible: sansConcurrent(baseCible, motif).slides.filter((s) => !porteSophia(s)),
+      // (1084 : ni la slide pub remplacée sur place.)
+      baseCible: sansConcurrent(baseCible, motif).slides.filter((s) =>
+        !porteSophia(s) && Number(s.position) !== surPlace
+      ),
       placement: {
         mode: placement.mode,
         variants: placement.variants,
@@ -753,6 +899,7 @@ async function cuire(
         imposeeConcurrente,
         prompt_cle: cle,
         ...traceAngle,
+        ...(fin && positionFin !== undefined ? { slideFin: { modele_id: fin.modele_id, position: positionFin } } : {}),
       },
     };
   }
@@ -792,11 +939,16 @@ export async function assurerDeckApplication(
 
   const { data: contenu, error: errContenu } = await supabase
     .from("contenus")
-    .select("id, titre, langue_source, compte_reference_id, structure_slides, creation_mode")
+    .select("id, titre, langue_source, compte_reference_id, structure_slides, creation_mode, fin_app_choix")
     .eq("id", contenuId)
     .maybeSingle();
   if (errContenu) throw new Error(`contenus : ${messageErreur(errContenu)}`);
   if (!contenu) return { statut: "echec", raison: "contenu introuvable" };
+
+  // 1078 : la slide de fin cochée pour ce contenu. Manquante (banque pas encore déposée dans cette langue) : échec
+  // sans cache ni « cuisson » — rien n'a été payé, et le deck se fera dès que la banque aura la langue.
+  const fin = await lireSlideFin(supabase, contenu, app, langue);
+  if (fin && "erreur" in fin) return { statut: "echec", raison: fin.erreur, cuit: false };
 
   const ligne = await assurerLigneLangue(supabase, contenuId, langue);
   if (!ligne) return { statut: "echec", raison: `langue ${langue} hors langues cibles` };
@@ -815,7 +967,8 @@ export async function assurerDeckApplication(
     // Un deck en cache qui cite un concurrent de l'application (motif élargi
     // depuis) est recuit plutôt que servi.
     const sansMention = !sansConcurrent(slides, motif).modifie;
-    if (cache.statut === "pret" && estDeckPret(slides) && sansMention) {
+    // 1078 : un deck cuit avec (ou sans) slide de fin qui ne correspond plus au choix est recuit.
+    if (cache.statut === "pret" && estDeckPret(slides) && sansMention && finCoherente(slides, fin)) {
       // Deck cuit avant `image_concurrente` : la slide concurrente imposée est
       // retrouvée (placement + base de la langue) pour que son image ne parte
       // pas, ou le contenu refusé s'il n'a pas d'autre image.
@@ -833,6 +986,9 @@ export async function assurerDeckApplication(
         if (refusImage) return { statut: "ineligible", raison: refusImage };
         slides = marquerImageConcurrente(slides, position);
       }
+      // L'image de la banque suit la banque (un modèle redessiné garde sa slide, avec sa nouvelle image).
+      const slideFinCache = slides.find((s) => s.fin_app);
+      if (fin && slideFinCache) slides = poserSlideFin(slides, Number(slideFinCache.position), fin);
       const hashtags = await hashtagsDe(supabase, ligne, baseHashtags(slides, ligne), contenu.titre, langue);
       return { statut: "pret", slides, hashtags };
     }
@@ -847,7 +1003,7 @@ export async function assurerDeckApplication(
     }
   }
 
-  const cuisson = await cuire(supabase, contenu, ligne, langue, app, opts);
+  const cuisson = await cuire(supabase, contenu, ligne, langue, app, opts, fin);
   // Un arrêt « budget » ne dit rien du contenu : pas de cache, on recuira.
   const parBudget = cuisson.statut === "echec" && cuisson.raison === RAISON_BUDGET;
   if (!parBudget) await enregistrer(supabase, ligne, contenuId, langue, app, cuisson);

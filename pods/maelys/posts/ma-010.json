@@ -1,0 +1,493 @@
+{
+  "id": "ma-010",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+    "vues": 1341,
+    "publie_le": "2026-12-11",
+    "accroche": "ta santé mentale va pas bien et tu le vois même pas"
+  },
+  "titre": {
+    "fr": "ta santé mentale va pas bien et tu le vois même pas",
+    "en": "your mental health isn't okay and you don't even see it",
+    "hu": "a mentális egészséged nincs rendben, és észre sem veszed",
+    "sr": "tvoje mentalno zdravlje nije dobro, a ti to ni ne vidiš",
+    "it": "la tua salute mentale non sta bene e non te ne accorgi nemmeno",
+    "pt-BR": "sua saúde mental não tá bem e você nem percebe",
+    "ro": "sănătatea ta mintală nu e bine și nici nu vezi"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "forza <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "son original",
+    "url": "https://www.tiktok.com/music/-7331594362121489153"
+  },
+  "notes": "Sa liste blanche du 11/12 (1,3 k vues, 2 % d'enregistrements), ses 9 slides refaites au pixel près : sa photo de couverture (une fille en manteau, la tête hors cadre) et celle de sa dernière slide (une tablette et un verre sur une table) recopiées, ses textes gardés mot pour mot (un point final ajouté). Sa slide 6 (« 5.tu overthink tout le temps ») citait Delesta : elle devient la slide Artura, sa forme gardée (« moi ce qui m'aide, c'est … ») ; « de les écrire pour les évacuer (j'utilise l'appli delesta, c'est top) », faux pour Artura, devient sa phrase vraie et le témoignage « et ça a marché pour moi » ; le logo d'Artura à la place de son icône.",
+  "images": {
+    "images/source/7718157372564327713/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 1
+    },
+    "images/source/7718157372564327713/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 2
+    },
+    "images/source/7718157372564327713/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 3
+    },
+    "images/source/7718157372564327713/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 4
+    },
+    "images/source/7718157372564327713/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 5
+    },
+    "images/source/7718157372564327713/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 6
+    },
+    "images/source/7718157372564327713/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 7
+    },
+    "images/source/7718157372564327713/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 8
+    },
+    "images/source/7718157372564327713/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 9
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7718157372564327713/1.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t",
+          "largeur": 880
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            510,
+            537,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 9
+        }
+      ],
+      "fr": {
+        "t": "ta santé mentale va pas bien et tu le vois même pas",
+        "s": "par une fille qui est\npassée par là"
+      },
+      "en": {
+        "t": "your mental health isn't okay and you don't even see it",
+        "s": "by a girl who's\nbeen there"
+      },
+      "hu": {
+        "t": "a lelki egészséged\nnincs rendben, és\nészre sem veszed",
+        "s": "egy lánytól, aki\nmár átélte"
+      },
+      "sr": {
+        "t": "tvoje mentalno zdravlje nije dobro, a ti to ni ne vidiš",
+        "s": "od devojke koja je\nprošla kroz to"
+      },
+      "it": {
+        "t": "la tua salute mentale non sta bene e non te ne\naccorgi nemmeno",
+        "s": "da una ragazza che\nc'è passata"
+      },
+      "pt-BR": {
+        "t": "sua saúde mental não tá bem e você nem percebe",
+        "s": "por uma garota que\njá passou por isso"
+      },
+      "ro": {
+        "t": "sănătatea ta mintală nu e bine și nici nu vezi",
+        "s": "de la o fată care\na trecut prin asta"
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.tu perds l'envie de faire ce que tu adorais avant",
+        "c": "les choses qui te rendaient heureuse _te paraissent nulles_ maintenant."
+      },
+      "en": {
+        "t": "1.you lose the urge to do what you used to love",
+        "c": "the things that used to make you happy _feel pointless_ now."
+      },
+      "hu": {
+        "t": "1.elmegy a kedved attól, amit régen imádtál",
+        "c": "ami régen boldoggá tett, _most semmit sem jelent_."
+      },
+      "sr": {
+        "t": "1.gubiš želju da radiš ono što si nekad obožavala",
+        "c": "stvari koje su te činile srećnom _sad ti_\n_deluju bezveze_."
+      },
+      "it": {
+        "t": "1.perdi la voglia di fare quello che adoravi prima",
+        "c": "le cose che ti rendevano felice _ora ti_\n_sembrano inutili_."
+      },
+      "pt-BR": {
+        "t": "1.você perde a vontade de fazer o que amava antes",
+        "c": "as coisas que te deixavam feliz _agora parecem sem graça_."
+      },
+      "ro": {
+        "t": "1.îți pierzi cheful de ce adorai înainte",
+        "c": "lucrurile care te făceau fericită _acum ți se par fără rost_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.tu dors trop ou pas assez",
+        "c": "et peu importe combien d'heures tu dors, _tu te réveilles épuisée_."
+      },
+      "en": {
+        "t": "2.you sleep too much or\nnot enough",
+        "c": "and no matter how many hours you sleep, _you wake up exhausted_."
+      },
+      "hu": {
+        "t": "2.túl sokat vagy túl\nkeveset alszol",
+        "c": "és mindegy, hány órát alszol,\n_kimerülten ébredsz_."
+      },
+      "sr": {
+        "t": "2.spavaš previše ili premalo",
+        "c": "i bez obzira koliko sati spavaš, _budiš_\n_se iscrpljena_."
+      },
+      "it": {
+        "t": "2.dormi troppo o\ntroppo poco",
+        "c": "e non importa quante ore dormi, _ti_\n_svegli esausta_."
+      },
+      "pt-BR": {
+        "t": "2.você dorme demais ou\nde menos",
+        "c": "e não importa quantas horas você dorme,\n_acorda exausta_."
+      },
+      "ro": {
+        "t": "2.dormi prea mult sau\nprea puțin",
+        "c": "și indiferent câte ore dormi, _te trezești epuizată_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.tu t'énerves pour un rien",
+        "c": "t'es tellement à bout que tout t'agace, et _après tu t'en veux_."
+      },
+      "en": {
+        "t": "3.you get angry over nothing",
+        "c": "you're so worn out that everything gets on your nerves, and _then you blame yourself_."
+      },
+      "hu": {
+        "t": "3.minden apróságon felhúzod magad",
+        "c": "annyira a végén jársz, hogy minden idegesít, _aztán hibáztatod magad_."
+      },
+      "sr": {
+        "t": "3.nerviraš se zbog sitnica",
+        "c": "toliko si na izmaku da te sve nervira, a _posle kriviš sebe_."
+      },
+      "it": {
+        "t": "3.ti arrabbi per niente",
+        "c": "sei così al limite che tutto ti irrita, e _poi te ne fai una colpa_."
+      },
+      "pt-BR": {
+        "t": "3.você se irrita por\nqualquer coisa",
+        "c": "você tá tão no limite que tudo te irrita, e _depois se culpa_."
+      },
+      "ro": {
+        "t": "3.te enervezi din orice",
+        "c": "ești atât de la capăt încât totul te enervează, și _apoi te învinovățești_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.tu te sens vide",
+        "c": "comme si plus rien n'arrivait à _te rendre vraiment heureuse_."
+      },
+      "en": {
+        "t": "4.you feel empty",
+        "c": "like nothing can _really make you happy_ anymore."
+      },
+      "hu": {
+        "t": "4.ürességet érzel",
+        "c": "mintha már semmi sem tudna _igazán_\n_boldoggá tenni_."
+      },
+      "sr": {
+        "t": "4.osećaš se prazno",
+        "c": "kao da više ništa ne može _zaista da te usreći_."
+      },
+      "it": {
+        "t": "4.ti senti vuota",
+        "c": "come se niente riuscisse più a _renderti_\n_davvero felice_."
+      },
+      "pt-BR": {
+        "t": "4.você se sente vazia",
+        "c": "como se nada mais conseguisse _te deixar feliz de verdade_."
+      },
+      "ro": {
+        "t": "4.te simți goală pe dinăuntru",
+        "c": "de parcă nimic nu te mai poate _face cu_\n_adevărat fericită_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/6.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "5.tu overthink tout le temps",
+        "c": "ta tête est remplie de pensées anxieuses, de doutes etc.. ça t'angoisse.\n\nmoi ce qui m'aide, c'est l'appli Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "5.you overthink all the time",
+        "c": "your head is full of anxious thoughts, doubts, etc.. it makes you anxious.\n\nwhat helps me is the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "5.mindent túlgondolsz",
+        "c": "a fejed tele van szorongó gondolatokkal, kétségekkel… és ez szorongat.\n\nnekem az Artura app segít: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "5.stalno previše razmišljaš",
+        "c": "glava ti je puna anksioznih misli, sumnji itd.. i to te uznemirava.\n\nmeni pomaže aplikacija Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene je upalilo."
+      },
+      "it": {
+        "t": "5.rimugini in continuazione",
+        "c": "la tua testa è piena di pensieri ansiosi, dubbi ecc.. e ti mette ansia.\n\na me aiuta l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "5.você pensa demais o tempo todo",
+        "c": "sua cabeça tá cheia de pensamentos ansiosos, dúvidas etc.. e isso te angustia.\n\no que me ajuda é o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "5.te gândești prea mult\ntot timpul",
+        "c": "mintea ta e plină de gânduri anxioase, îndoieli etc.. și asta te neliniștește.\n\npe mine mă ajută aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.tu oublies tout le temps des choses",
+        "c": "même les plus importantes, _ta tête est trop pleine_."
+      },
+      "en": {
+        "t": "6.you forget things all\nthe time",
+        "c": "even the most important ones, _your head is_\n_too full_."
+      },
+      "hu": {
+        "t": "6.folyton elfelejtesz dolgokat",
+        "c": "még a legfontosabbakat is, _túl tele van a fejed_."
+      },
+      "sr": {
+        "t": "6.stalno zaboravljaš stvari",
+        "c": "čak i one najvažnije, _glava ti je prepuna_."
+      },
+      "it": {
+        "t": "6.dimentichi sempre le cose",
+        "c": "anche le più importanti, _la tua testa è_\n_troppo piena_."
+      },
+      "pt-BR": {
+        "t": "6.você esquece as coisas o tempo todo",
+        "c": "até as mais importantes, _sua cabeça tá_\n_cheia demais_."
+      },
+      "ro": {
+        "t": "6.uiți mereu lucruri",
+        "c": "chiar și pe cele mai importante, _mintea ta e_\n_prea plină_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.une partie de toi est restée bloquée dans le passé",
+        "c": "tu repenses sans arrêt à ce qui s'est passé, et _t'arrives plus à profiter du moment_."
+      },
+      "en": {
+        "t": "7.part of you is still stuck in the past",
+        "c": "you keep replaying what happened, and _you can't enjoy the moment anymore_."
+      },
+      "hu": {
+        "t": "7.egy részed a\nmúltban ragadt",
+        "c": "folyton azon jár az eszed, ami történt, és _már nem tudod élvezni a pillanatot_."
+      },
+      "sr": {
+        "t": "7.deo tebe je ostao zaglavljen u prošlosti",
+        "c": "stalno razmišljaš o onome što se desilo, i _više ne uživaš u trenutku_."
+      },
+      "it": {
+        "t": "7.una parte di te è rimasta bloccata nel passato",
+        "c": "ripensi di continuo a quello che è successo, e _non riesci più a goderti il momento_."
+      },
+      "pt-BR": {
+        "t": "7.uma parte de você ficou presa no passado",
+        "c": "você fica relembrando o que aconteceu sem parar, e _não consegue mais curtir o momento_."
+      },
+      "ro": {
+        "t": "7.o parte din tine a rămas blocată în trecut",
+        "c": "te tot gândești la ce s-a întâmplat, și _nu mai reușești să te bucuri de moment_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/9.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre-le pour les jours\ndifficiles, et abonne-toi <3"
+      },
+      "en": {
+        "c": "save this for the hard days,\nand follow <3"
+      },
+      "hu": {
+        "c": "mentsd el a nehéz napokra,\nés kövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj za teške dane,\ni zaprati <3"
+      },
+      "it": {
+        "c": "salvalo per i giorni difficili,\ne seguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pros dias difíceis,\ne me segue <3"
+      },
+      "ro": {
+        "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      }
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import { envoyerSurUpwork } from "@/features/pipeline/api";
 import { OS_URL } from "@/features/recrutements/constantes";
 
 import { etapeCourante, type EtapeOnboarding, type RecrueOnboarding } from "./api";
+import { CONSIGNE_WARMUP } from "./consigneWarmup";
 
 export type Canal = "slack" | "upwork";
 
@@ -21,8 +22,9 @@ export const NUDGES_DEFAUT: Record<EtapeOnboarding, string> = {
   slack: "Hi {prenom}, you're not on our Slack yet. Join now: {slack}\nUse your PERSONAL email and your FULL NAME (first and last name).",
   connexion: "Hi {prenom}, you haven't logged in to your dashboard yet: {url}\nLogin: {email} · Password: 12345678 (unless you already changed it). Please log in today.",
   tiktok: "Hi {prenom}, please create your TikTok account today: @{handle} (use exactly this name and your personal email). Then click Start warmup on your dashboard: {url}",
-  warmup: "Hi {prenom}, your TikTok account @{handle} is ready? Click Start warmup on your dashboard ({url}), then warm it up: scroll a few minutes, like and follow accounts in the {niche} niche.",
-  pret: "Hi {prenom}, keep warming up @{handle}: scroll a few minutes, like and follow at least 5 accounts in the {niche} niche, and don't post anything yet. You start posting on Monday {cohorte}.",
+  // 10/12 (Max) : la consigne unique du warm-up (consigneWarmup.ts).
+  warmup: `Hi {prenom}, your TikTok account @{handle} is ready? Click Start warmup on your dashboard ({url}). ${CONSIGNE_WARMUP}`,
+  pret: `Hi {prenom}, keep warming up @{handle}. ${CONSIGNE_WARMUP} You start posting on Monday {cohorte}.`,
 };
 
 /** Les messages du réglage, complétés par ceux par défaut. */

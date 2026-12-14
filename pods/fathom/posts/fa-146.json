@@ -1,0 +1,134 @@
+{
+ "id": "fa-146",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7706222944174804246",
+  "vues": 10900
+ },
+ "titre": {
+  "en": "5 Pointless Skills That Make You Instantly Cooler"
+ },
+ "legendes": {
+  "en": "5 Pointless Skills That Make You Instantly Cooler #learnontiktok #selfmastery #goviral"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7587504405914716942"
+ },
+ "notes": "cta A, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Pointless Skills That Make You Instantly Cooler » (son post du 09/11), 10,9 k vues ; leur 3e compétence « Learn To Juggle » devient la carte Sophia, 5 étapes comme chez eux). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "POINTLESS SKILLS",
+     "THAT MAKE YOU",
+     [
+      {
+       "t": "INSTANTLY ",
+       "bronze": true
+      },
+      {
+       "t": "COOLER"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPIN A",
+     "BASKETBALL"
+    ],
+    "video": {
+     "id": "cctoNkvNMqc",
+     "titre": "How to Spin a Basketball on your Finger | Master in 3 EASY Steps ✅",
+     "chaine": "ShotMechanics",
+     "vues": "808K views",
+     "date": "4 years ago",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZFbc6eX978cmJyHgSaVNMuAqbhZ0xGNdt693QS9kwBFE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "BEATBOX"
+    ],
+    "video": {
+     "id": "X2bzi7sUnnM",
+     "titre": "How To Beatbox For Beginners: Learn The Basics (Part 1)",
+     "chaine": "TylaDubya",
+     "vues": "574K views",
+     "date": "2 years ago",
+     "duree": "8:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvNPBuANS8jGq7Lr3qypiNemKS_F1kBv6Zg-1V0CSL8w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "DROP A FUN FACT",
+     "ON ANY TOPIC"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO DO",
+     "A HANDSTAND"
+    ],
+    "video": {
+     "id": "aXDxa79u0xQ",
+     "titre": "How to Handstand - Absolute Beginners to Pro",
+     "chaine": "STRIQfit",
+     "vues": "825K views",
+     "date": "2 years ago",
+     "duree": "9:47",
+     "avatar": "https://yt3.ggpht.com/cqXuvL29dipm_0TrjdrHixGKQhLcfiJ9GODAcwsO3fHy3U4Oq5ZJ2rrzX0Znx8Kzdvdx0Hlq=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO DO",
+     "IMPRESSIONS"
+    ],
+    "video": {
+     "id": "BoJggcl3M7M",
+     "titre": "Jim Meskimen's How To Do Impressions #1",
+     "chaine": "Jimpressions",
+     "vues": "97K views",
+     "date": "12 years ago",
+     "duree": "4:01",
+     "avatar": "https://yt3.ggpht.com/tWUG2HCrlvzGPg3JVl-z5H4lW1aaBNeQPN7lpGRz-kY8wYWixcAY-Wo8QucNg57Z3fH1aaFpPA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

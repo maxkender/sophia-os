@@ -1,0 +1,641 @@
+{
+ "id": "tg-099",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "04a60ac1-8676-407c-81f1-45864cb4cfdd",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-042 (famille gagnante de la boîte du 14/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-099). Slide Calyra (repas 07dc393c, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-foret). Les autres : images existantes.",
+ "titre": {
+  "en": "10/10 sports that are easy to love with adhd",
+  "bg": "10/10 спорта, които е лесно да обичаш с adhd",
+  "cs": "10/10 sportů, které je snadné milovat s adhd",
+  "de": "10/10 sportarten, die man mit adhs leicht lieben lernt",
+  "es-419": "10/10 deportes fáciles de amar con tdah",
+  "fr": "10/10 sports faciles à aimer avec le tdah",
+  "hu": "10/10 sport, amit könnyű megszeretni adhd-val",
+  "it": "10/10 sport facili da amare con l'adhd",
+  "lv": "10/10 sporta veidi, ko viegli iemīlēt ar adhd",
+  "pt-BR": "10/10 esportes fáceis de amar com tdah",
+  "sr": "10/10 sportova koje je lako zavoleti uz adhd",
+  "tr": "adhd varken sevmesi kolay 10/10 spor"
+ },
+ "legendes": {
+  "en": "#adhd #sports #brain #selfimprovement #neuroscience",
+  "bg": "#adhd #спорт #мозък #саморазвитие #невронаука",
+  "cs": "#adhd #sport #mozek #sebezlepseni #neuroveda",
+  "de": "#adhs #sport #gehirn #selbstverbesserung #neurowissenschaft",
+  "es-419": "#tdah #deporte #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#tdah #sport #cerveau #developpementpersonnel #neurosciences",
+  "hu": "#adhd #sport #agy #önfejlesztés #idegtudomány",
+  "it": "#adhd #sport #cervello #crescitapersonale #neuroscienze",
+  "lv": "#adhd #sports #smadzenes #pašattīstība #neirozinatne",
+  "pt-BR": "#adhd #esportes #cerebro #desenvolvimentopessoal #neurociencia",
+  "sr": "#adhd #sport #mozak #samorazvoj #neuronauka",
+  "tr": "#adhd #spor #beyin #kendinigeliştir #nörobilim"
+ },
+ "banque": {
+  "images/banque/repas-099.jpg": "07dc393c-8247-41f8-bb7e-c24666a1d825",
+  "images/banque/a-foret.jpg": "337afc88-335f-48a2-83dc-ee85f921302b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-099.jpg",
+   "en": {
+    "titre": "10/10 sports that are easy\nto love with adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 спорта, които е\nлесно да обичаш с adhd",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 sportů, které je\nsnadné milovat s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 sportarten, die man mit\nadhs leicht lieben lernt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "es-419": {
+    "titre": "10/10 deportes fáciles de amar\ncon tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 sports faciles à aimer\navec le tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 sport, amit könnyű\nmegszeretni adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 sport facili da amare\ncon l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 sporta veidi, ko\nviegli iemīlēt ar adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 esportes fáceis\nde amar com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 sportova koje je lako\nzavoleti uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "adhd varken sevmesi\nkolay 10/10 spor",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tennis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tennis",
+    "accroche": "every _point_ is a _fresh start_",
+    "colonne": [
+     "points are short and the score resets the feeling, so a bad shot never lingers"
+    ],
+    "chute": "a public court is usually free"
+   },
+   "bg": {
+    "nom": "тенис",
+    "accroche": "всяка _точка_ е _нов старт_",
+    "colonne": [
+     "точките са кратки и резултатът връща усещането, така че лош удар не залежава"
+    ],
+    "chute": "общ корт обикновено е безплатен"
+   },
+   "cs": {
+    "nom": "tenis",
+    "accroche": "každý _bod_ je _nový start_",
+    "colonne": [
+     "body jsou krátké a skóre vrací pocit na nulu, takže špatný úder nezůstává"
+    ],
+    "chute": "veřejný kurt bývá zdarma"
+   },
+   "de": {
+    "nom": "tennis",
+    "accroche": "jeder _punkt_ ist ein _neuanfang_",
+    "colonne": [
+     "die ballwechsel sind kurz und der spielstand setzt das gefühl zurück, also bleibt ein schlechter schlag nie hängen"
+    ],
+    "chute": "ein öffentlicher platz ist meist kostenlos"
+   },
+   "es-419": {
+    "nom": "tenis",
+    "accroche": "cada _punto_ es un _nuevo comienzo_",
+    "colonne": [
+     "los puntos son cortos y el marcador reinicia la sensación, así que un mal tiro nunca se queda contigo"
+    ],
+    "chute": "una cancha pública suele ser gratis"
+   },
+   "fr": {
+    "nom": "le tennis",
+    "accroche": "chaque _point_ est un _nouveau départ_",
+    "colonne": [
+     "les points sont courts et le score remet le compteur à zéro, donc un mauvais coup ne s'attarde jamais"
+    ],
+    "chute": "un court public est souvent gratuit"
+   },
+   "hu": {
+    "nom": "tenisz",
+    "accroche": "minden _pont_ egy _új kezdet_",
+    "colonne": [
+     "a pontok rövidek, és az állás újraindítja az érzést, így egy rossz ütés nem marad veled"
+    ],
+    "chute": "a nyilvános pályák általában ingyenesek"
+   },
+   "it": {
+    "nom": "il tennis",
+    "accroche": "ogni _punto_ è un _nuovo inizio_",
+    "colonne": [
+     "i punti sono brevi e il punteggio azzera la sensazione, quindi un brutto colpo non resta mai addosso"
+    ],
+    "chute": "un campo pubblico di solito è gratis"
+   },
+   "lv": {
+    "nom": "teniss",
+    "accroche": "katrs _punkts_ ir _jauns sākums_",
+    "colonne": [
+     "punkti ir īsi, un rezultāts atiestata sajūtu, tāpēc slikts sitiens neturpinās"
+    ],
+    "chute": "publiskais laukums parasti ir bez maksas"
+   },
+   "pt-BR": {
+    "nom": "tênis",
+    "accroche": "cada _ponto_ é um _recomeço_",
+    "colonne": [
+     "os pontos são curtos e o placar zera a sensação, então uma jogada ruim não fica rondando"
+    ],
+    "chute": "quadras públicas costumam ser gratuitas"
+   },
+   "sr": {
+    "nom": "tenis",
+    "accroche": "svaki _poen_ je _novi početak_",
+    "colonne": [
+     "poeni su kratki, a rezultat resetuje osećaj, pa loš udarac ne ostaje s tobom"
+    ],
+    "chute": "javni tereni su obično besplatni"
+   },
+   "tr": {
+    "nom": "tenis",
+    "accroche": "her _sayı_ _yeni bir başlangıç_",
+    "colonne": [
+     "sayılar kısadır ve skor hissi sıfırlar, kötü bir vuruş uzun kalmaz"
+    ],
+    "chute": "halka açık kort genelde ücretsiz"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-099.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a meal before a match",
+    "accroche": "eat _early_, play _better_",
+    "colonne": [
+     "having a real meal a couple of hours before sport leaves you steady instead of heavy",
+     "i check my plate with the calyra app to see there's enough carbs and protein on it"
+    ],
+    "chute": "rice and fish a few hours before"
+   },
+   "bg": {
+    "nom": "ядене преди мач",
+    "accroche": "яж _рано_, играй _по-добре_",
+    "colonne": [
+     "истинско ядене няколко часа преди спорт те държи стабилен, а не натежал",
+     "гледам чинията си в приложението calyra, за да видя дали има достатъчно въглехидрати и протеин"
+    ],
+    "chute": "ориз и риба няколко часа преди"
+   },
+   "cs": {
+    "nom": "jídlo před zápasem",
+    "accroche": "jez _brzy_, hraj _lépe_",
+    "colonne": [
+     "pořádné jídlo pár hodin před sportem tě drží vyrovnaného, ne těžkého",
+     "v aplikaci calyra se dívám na talíř, jestli je na něm dost sacharidů a bílkovin"
+    ],
+    "chute": "rýže a ryba pár hodin předem"
+   },
+   "de": {
+    "nom": "eine mahlzeit vor dem spiel",
+    "accroche": "iss _früh_, spiel _besser_",
+    "colonne": [
+     "eine richtige mahlzeit ein paar stunden vor dem sport lässt dich stabil statt schwer fühlen",
+     "ich schaue mit der calyra-app auf meinen teller, ob genug kohlenhydrate und eiweiß drauf sind"
+    ],
+    "chute": "reis und fisch ein paar stunden vorher"
+   },
+   "es-419": {
+    "nom": "una comida antes de un partido",
+    "accroche": "come _temprano_, juega _mejor_",
+    "colonne": [
+     "una comida de verdad un par de horas antes del deporte te deja estable en vez de pesado",
+     "miro mi plato con la app calyra para ver si hay suficientes carbohidratos y proteína"
+    ],
+    "chute": "arroz y pescado unas horas antes"
+   },
+   "fr": {
+    "nom": "un repas avant un match",
+    "accroche": "mange _tôt_, joue _mieux_",
+    "colonne": [
+     "un vrai repas deux heures avant le sport te laisse stable plutôt que lourd",
+     "je regarde mon assiette avec l'appli calyra pour voir s'il y a assez de glucides et de protéines"
+    ],
+    "chute": "riz et poisson quelques heures avant"
+   },
+   "hu": {
+    "nom": "étkezés meccs előtt",
+    "accroche": "egyél _korán_, játssz _jobban_",
+    "colonne": [
+     "egy rendes étkezés pár órával a sport előtt stabilabbá, nem nehézzé tesz",
+     "a calyra alkalmazással nézem a tányéromat, hogy van-e rajta elég szénhidrát és fehérje"
+    ],
+    "chute": "rizs és hal pár órával előtte"
+   },
+   "it": {
+    "nom": "un pasto prima di una partita",
+    "accroche": "mangia _presto_, gioca _meglio_",
+    "colonne": [
+     "un pasto vero un paio d'ore prima dello sport ti lascia stabile invece che pesante",
+     "guardo il mio piatto con l'app calyra per vedere se ci sono abbastanza carboidrati e proteine"
+    ],
+    "chute": "riso e pesce qualche ora prima"
+   },
+   "lv": {
+    "nom": "maltīte pirms spēles",
+    "accroche": "ēd _agri_, spēlē _labāk_",
+    "colonne": [
+     "īsta maltīte pāris stundas pirms sporta dod stabilitāti, nevis smagumu",
+     "lietotnē calyra skatos savu šķīvi, vai tajā pietiek ogļhidrātu un olbaltumvielu"
+    ],
+    "chute": "rīsi un zivs pāris stundas pirms"
+   },
+   "pt-BR": {
+    "nom": "uma refeição antes do jogo",
+    "accroche": "coma _cedo_, jogue _melhor_",
+    "colonne": [
+     "uma refeição de verdade umas horas antes do esporte deixa você firme em vez de pesado",
+     "olho meu prato com o app calyra para ver se tem carboidrato e proteína suficientes"
+    ],
+    "chute": "arroz e peixe algumas horas antes"
+   },
+   "sr": {
+    "nom": "obrok pre meča",
+    "accroche": "jedi _rano_, igraj _bolje_",
+    "colonne": [
+     "pravi obrok nekoliko sati pre sporta čini te stabilnim, a ne teškim",
+     "gledam svoj tanjir aplikacijom calyra da vidim ima li dovoljno ugljenih hidrata i proteina"
+    ],
+    "chute": "pirinač i riba nekoliko sati ranije"
+   },
+   "tr": {
+    "nom": "maç öncesi öğün",
+    "accroche": "_erken_ ye, _daha iyi_ oyna",
+    "colonne": [
+     "sporundan birkaç saat önce gerçek bir öğün seni ağır değil, dengeli tutar",
+     "tabağıma calyra uygulamasıyla bakıp yeterli karbonhidrat ve protein olup olmadığını görüyorum"
+    ],
+    "chute": "birkaç saat önce pilav ve balık"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/roller.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "roller skating",
+    "accroche": "_glide_ and forget the _clock_",
+    "colonne": [
+     "rolling along a smooth path gives your mind something simple and rhythmic to follow"
+    ],
+    "chute": "rent skates for a first spin"
+   },
+   "bg": {
+    "nom": "ролери",
+    "accroche": "_плъзгай_ се и забрави _часовника_",
+    "colonne": [
+     "пързалянето по гладка пътека дава на ума нещо просто и ритмично, което да следва"
+    ],
+    "chute": "наеми ролери за първа обиколка"
+   },
+   "cs": {
+    "nom": "kolečkové brusle",
+    "accroche": "_klouzej_ a zapomeň na _hodiny_",
+    "colonne": [
+     "jízda po hladké stezce dá mysli něco jednoduchého a rytmického, čeho se držet"
+    ],
+    "chute": "půjč si brusle na první projížďku"
+   },
+   "de": {
+    "nom": "rollschuhlaufen",
+    "accroche": "_gleiten_ und die _uhr_ vergessen",
+    "colonne": [
+     "auf einem glatten weg zu rollen gibt deinem kopf etwas einfaches und rhythmisches zum folgen"
+    ],
+    "chute": "leih dir skates für die erste runde"
+   },
+   "es-419": {
+    "nom": "patinar sobre ruedas",
+    "accroche": "_deslizarte_ y olvidar el _reloj_",
+    "colonne": [
+     "rodar por un camino liso le da a tu mente algo simple y rítmico que seguir"
+    ],
+    "chute": "renta unos patines para una primera vuelta"
+   },
+   "fr": {
+    "nom": "le patin à roulettes",
+    "accroche": "_glisser_ et oublier l'_heure_",
+    "colonne": [
+     "rouler sur une piste lisse donne à ton esprit quelque chose de simple et de rythmé à suivre"
+    ],
+    "chute": "loue des patins pour un premier tour"
+   },
+   "hu": {
+    "nom": "görkorcsolya",
+    "accroche": "_siklás_, és az _óra_ megszűnik",
+    "colonne": [
+     "egy sima úton gurulni egyszerű, ritmikus feladatot ad az elmédnek"
+    ],
+    "chute": "bérelj korcsolyát egy első körre"
+   },
+   "it": {
+    "nom": "il pattinaggio a rotelle",
+    "accroche": "_scivolare_ e dimenticare l'_ora_",
+    "colonne": [
+     "scorrere su un percorso liscio dà alla tua mente qualcosa di semplice e ritmico da seguire"
+    ],
+    "chute": "noleggia dei pattini per un primo giro"
+   },
+   "lv": {
+    "nom": "skrituļošana",
+    "accroche": "_slīdi_ un aizmirsti _pulksteni_",
+    "colonne": [
+     "slīdēšana pa gludu celiņu dod prātam ko vienkāršu un ritmisku, kam sekot"
+    ],
+    "chute": "iznomā skrituļus pirmajam lokam"
+   },
+   "pt-BR": {
+    "nom": "patinação",
+    "accroche": "_deslize_ e esqueça o _relógio_",
+    "colonne": [
+     "rolar por um caminho liso dá à mente algo simples e rítmico para seguir"
+    ],
+    "chute": "alugue patins para um primeiro passeio"
+   },
+   "sr": {
+    "nom": "rolanje",
+    "accroche": "_klizi_ i zaboravi na _sat_",
+    "colonne": [
+     "vožnja po glatkoj stazi daje umu nešto jednostavno i ritmično da prati"
+    ],
+    "chute": "iznajmi koturaljke za prvu vožnju"
+   },
+   "tr": {
+    "nom": "paten",
+    "accroche": "_kay_ ve saati _unut_",
+    "colonne": [
+     "pürüzsüz bir yolda kaymak zihnine izlemesi için basit ve ritmik bir şey verir"
+    ],
+    "chute": "ilk tur için paten kirala"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-foret.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "sports in classic paintings",
+    "accroche": "a _wrestler_ on a _wall_",
+    "colonne": [
+     "old paintings show swimmers, runners and fencers, and spotting them makes your next game feel like part of a long story",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look for one athlete in a gallery"
+   },
+   "bg": {
+    "nom": "спорт в старите картини",
+    "accroche": "_борец_ на _стената_",
+    "colonne": [
+     "старите картини показват плувци, бегачи и фехтовачи, а да ги откриеш прави следващата ти игра част от дълга история",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ],
+    "chute": "намери един спортист в галерия"
+   },
+   "cs": {
+    "nom": "sport ve starých obrazech",
+    "accroche": "_zápasník_ na _zdi_",
+    "colonne": [
+     "staré obrazy ukazují plavce, běžce a šermíře a jejich hledání udělá z další hry součást dlouhého příběhu",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "najdi v galerii jednoho sportovce"
+   },
+   "de": {
+    "nom": "sport in alten gemälden",
+    "accroche": "ein _ringer_ an der _wand_",
+    "colonne": [
+     "alte gemälde zeigen schwimmer, läufer und fechter, und sie zu entdecken lässt dein nächstes spiel wie teil einer langen geschichte wirken",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ],
+    "chute": "such dir einen athleten in einer galerie"
+   },
+   "es-419": {
+    "nom": "el deporte en pinturas",
+    "accroche": "un _luchador_ en una _pared_",
+    "colonne": [
+     "las pinturas antiguas muestran nadadores, corredores y esgrimistas, y encontrarlos hace que tu próximo partido se sienta parte de una larga historia",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "busca a un atleta en una galería"
+   },
+   "fr": {
+    "nom": "le sport dans les tableaux",
+    "accroche": "un _lutteur_ sur un _mur_",
+    "colonne": [
+     "les vieux tableaux montrent des nageurs, des coureurs et des escrimeurs, et les repérer donne à ton prochain match un air de longue histoire",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ],
+    "chute": "cherche un athlète dans une galerie"
+   },
+   "hu": {
+    "nom": "sport klasszikus festményeken",
+    "accroche": "egy _birkózó_ a _falon_",
+    "colonne": [
+     "a régi festményeken úszók, futók és vívók vannak, és ha megkeresed őket, a következő meccsed egy hosszú történet részének tűnik",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "keress egy sportolót egy galériában"
+   },
+   "it": {
+    "nom": "lo sport nei quadri antichi",
+    "accroche": "un _lottatore_ su un _muro_",
+    "colonne": [
+     "i quadri antichi mostrano nuotatori, corridori e schermidori, e trovarli fa sembrare la tua prossima partita parte di una lunga storia",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ],
+    "chute": "cerca un atleta in una galleria"
+   },
+   "lv": {
+    "nom": "sports vecajās gleznās",
+    "accroche": "_cīnītājs_ uz _sienas_",
+    "colonne": [
+     "vecās gleznās redzami peldētāji, skrējēji un paukotāji, un tos atrast padara nākamo spēli par daļu no garā stāsta",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ],
+    "chute": "galerijā atrodi vienu sportistu"
+   },
+   "pt-BR": {
+    "nom": "esportes em quadros clássicos",
+    "accroche": "um _lutador_ na _parede_",
+    "colonne": [
+     "quadros antigos mostram nadadores, corredores e esgrimistas, e achá-los faz seu próximo jogo parecer parte de uma longa história",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "procure um atleta numa galeria"
+   },
+   "sr": {
+    "nom": "sport na klasičnim slikama",
+    "accroche": "_rvač_ na _zidu_",
+    "colonne": [
+     "stare slike prikazuju plivače, trkače i mačevaoce, a kad ih pronađeš, tvoja sledeća utakmica deluje kao deo duge priče",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "potraži jednog sportistu u galeriji"
+   },
+   "tr": {
+    "nom": "klasik tablolarda spor",
+    "accroche": "duvarda bir _güreşçi_",
+    "colonne": [
+     "eski tablolar yüzücüleri, koşucuları ve eskrimcileri gösterir, onları bulmak bir sonraki maçını uzun bir hikayenin parçası yapar",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ],
+    "chute": "galeride bir sporcu bul"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/trampoline.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "trampolining",
+    "accroche": "_bounce_ off the day",
+    "colonne": [
+     "bouncing burns energy fast, and it's hard to feel restless while you're in the air"
+    ],
+    "chute": "most cities have an indoor park"
+   },
+   "bg": {
+    "nom": "батут",
+    "accroche": "_отскочи_ от деня",
+    "colonne": [
+     "подскачането изразходва енергия бързо и трудно се чувстваш неспокоен във въздуха"
+    ],
+    "chute": "повечето градове имат закрит парк"
+   },
+   "cs": {
+    "nom": "trampolína",
+    "accroche": "_odraz se_ ode dne",
+    "colonne": [
+     "skákání rychle spálí energii a ve vzduchu se těžko cítíš neklidný"
+    ],
+    "chute": "většina měst má halový park"
+   },
+   "de": {
+    "nom": "trampolinspringen",
+    "accroche": "den tag _wegfedern_",
+    "colonne": [
+     "hüpfen verbraucht schnell energie, und in der luft ist es schwer, unruhig zu sein"
+    ],
+    "chute": "die meisten städte haben einen hallenpark"
+   },
+   "es-419": {
+    "nom": "brincar en trampolín",
+    "accroche": "_rebota_ el día fuera",
+    "colonne": [
+     "brincar gasta energía rápido, y es difícil sentirte inquieto en el aire"
+    ],
+    "chute": "la mayoría de las ciudades tiene un parque techado"
+   },
+   "fr": {
+    "nom": "le trampoline",
+    "accroche": "_rebondir_ loin de la journée",
+    "colonne": [
+     "rebondir brûle de l'énergie vite, et il est dur d'être agité en l'air"
+    ],
+    "chute": "la plupart des villes ont un parc couvert"
+   },
+   "hu": {
+    "nom": "trambulin",
+    "accroche": "_pattanj_ ki a napból",
+    "colonne": [
+     "az ugrálás gyorsan égeti az energiát, és a levegőben nehéz nyugtalannak lenni"
+    ],
+    "chute": "sok városban van fedett park"
+   },
+   "it": {
+    "nom": "il trampolino",
+    "accroche": "_rimbalza_ via la giornata",
+    "colonne": [
+     "rimbalzare brucia energia in fretta, ed è difficile essere irrequieti mentre sei in aria"
+    ],
+    "chute": "la maggior parte delle città ha un parco coperto"
+   },
+   "lv": {
+    "nom": "batuts",
+    "accroche": "_atlec_ no dienas",
+    "colonne": [
+     "lēkāšana ātri tērē enerģiju, un gaisā ir grūti justies nemierīgam"
+    ],
+    "chute": "lielākajā daļā pilsētu ir iekštelpu parks"
+   },
+   "pt-BR": {
+    "nom": "cama elástica",
+    "accroche": "_pule_ para fora do dia",
+    "colonne": [
+     "pular gasta energia rápido, e é difícil ficar inquieto enquanto você está no ar"
+    ],
+    "chute": "muitas cidades têm um parque coberto"
+   },
+   "sr": {
+    "nom": "trambolina",
+    "accroche": "_odskoči_ od dana",
+    "colonne": [
+     "skakanje brzo troši energiju, a teško je biti nemiran dok si u vazduhu"
+    ],
+    "chute": "mnogi gradovi imaju zatvoreni park"
+   },
+   "tr": {
+    "nom": "trambolin",
+    "accroche": "günden _zıpla_ çık",
+    "colonne": [
+     "zıplamak enerjiyi hızla yakar ve havadayken huzursuz olmak zor"
+    ],
+    "chute": "çoğu şehirde kapalı bir park var"
+   }
+  }
+ ]
+}

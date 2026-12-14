@@ -1,0 +1,234 @@
+{
+  "id": "sx-009",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7704013255005588768",
+    "vues": 89100,
+    "publie_le": "2026-11-03",
+    "accroche": "How to glow up (best softmaxxing products)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7704013255005588768",
+  "titre": "best softmaxxing products to glow up with 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7517781211297778437"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « best softmaxxing products to glow up with » (89,1 k vues, 03/11), le premier de « Posts prouvés à refaire » sans médicament (les précédents : trétinoïne, minoxidil, Lumify ; white guys, black guys et morning routine déjà refaits en sx-002, sx-003, sx-005). Liste de produits refaite seulement avec les slides sans marque : gardées « Black soap » et « Shea butter » (rien d’écrit sur les produits). Retirées : « Retinol » (texte de marque sur les deux tubes), « Azelaic acid » (Anua 10+ en grand sur le flacon), « Aquaphor » (la marque couvre tout le tube). Couverture : ses quatre visages (célébrités permises depuis le 08/12), les deux cases du haut recadrées au-dessus de son titre. Black soap : la case du haut à gauche recopiée de sa jumelle, celle du haut à droite (sa jumelle est cadrée autrement) recadrée sur sa partie propre. La slide de l’appli en 3e (ni couverture ni dernière) : sa grille de repas, le téléphone de Calyra en bas à gauche, le texte sans appli.",
+  "images": {
+    "images/source/7704013255005588768/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704013255005588768",
+      "slide": 1
+    },
+    "images/source/7704013255005588768/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704013255005588768",
+      "slide": 2
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7704013255005588768/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704013255005588768",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7704013255005588768/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            67.5,
+            0
+          ],
+          "echelle": 0.75
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            607.5,
+            0
+          ],
+          "echelle": 0.75
+        }
+      ],
+      "texte": "How to glow up\n(best softmaxxing products)",
+      "reference": "images/source/7704013255005588768/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men portraits: dark hair against a brick wall, a sunlit face with messy hair, curly hair on a dark grey background, a hoodie selfie in a car",
+        "media_id": "0ffe2784-9ea0-4e53-bdc0-89b5138c3740"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-009/1.jpg"
+    },
+    {
+      "image": "images/source/7704013255005588768/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            567,
+            0
+          ],
+          "echelle": 0.9
+        }
+      ],
+      "texte": "1. Black soap",
+      "reference": "images/source/7704013255005588768/2.jpg",
+      "banque": {
+        "legende": "four photo grid of foamy African black soap bars stacked on a bathroom counter and a black soap bar held in a hand",
+        "media_id": "71f04e64-9766-4830-b30b-13627b9fd1a6"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-009/2.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          80,
+          990,
+          400,
+          650
+        ],
+        "rotation": 4,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "c7d9bcce-79c6-4d1f-a7dc-e6be7d3901f0"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-009/3.jpg"
+    },
+    {
+      "image": "images/source/7704013255005588768/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. Shea butter",
+      "reference": "images/source/7704013255005588768/5.jpg",
+      "banque": {
+        "legende": "four photo grid of raw shea butter chunks in a wooden bowl and whipped shea butter in a white dish with shea nuts",
+        "media_id": "6d42a7bc-69dc-429d-8d72-e1d7184c0748"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-009/4.jpg"
+    }
+  ]
+}

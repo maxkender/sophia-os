@@ -1,0 +1,606 @@
+{
+ "id": "bm-037",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7717774785282936084",
+  "vues": 13000,
+  "publie_le": "2026-12-06",
+  "accroche": "5 Things to Do to Become Smarter (Play Chess, Read Every Day, Learn to Cook, Practice Sprinting, Nutrient-Rich Diet)"
+ },
+ "titre": {
+  "en": "smart habits tierlist for optimal health",
+  "it": "tierlist delle abitudini intelligenti",
+  "hu": "okos szokások tierlist az egészségért",
+  "sr": "tierlista pametnih navika za zdravlje",
+  "ro": "tierlist obiceiuri pentru minte",
+  "de": "schlaue gewohnheiten tierlist",
+  "tr": "zekâ alışkanlıkları tier listesi"
+ },
+ "legendes": {
+  "en": "which one are you starting this week? 🧠 #brain #learning #health #biohacking #productivity",
+  "it": "con quale inizi questa settimana? 🧠 #cervello #studio #salute #biohacking #produttività",
+  "hu": "melyikkel kezded a héten? 🧠 #agy #tanulás #egészség #biohacking #produktivitás",
+  "sr": "od čega počinješ ove nedelje? 🧠 #mozak #učenje #zdravlje #biohacking #produktivnost",
+  "ro": "cu ce începi săptămâna asta? 🧠 #creier #învățare #sănătate #biohacking #productivitate",
+  "de": "womit fängst du diese woche an? 🧠 #gehirn #lernen #gesundheit #biohacking #produktivität",
+  "tr": "bu hafta hangisiyle başlıyorsun? 🧠 #beyin #öğrenme #sağlık #biohacking #verimlilik"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 14/12 (règle du 09/12) du post prouvé de @evofaceprime 7717774785282936084 (13 k vues, 06/12, 6 slides). Son format (« 5 Things to Do to Become Smarter » : jouer aux échecs, lire tous les jours, apprendre à cuisiner, sprinter, alimentation riche en nutriments ; fond bleu, pictogrammes) est refait au gabarit exact de @thebiomechanic : mêmes habitudes, triées F→S avec les preuves (les échecs descendent en C, le sprint monte en A). Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 7, A tier) « A Nutrient-Rich Plate » (sa slide « Nutrient-Rich Diet ») : photo de repas de la banque, sans logo, l'appli nommée une fois avec le mot appli, calories et protéines estimées. Photos écartées : guitariste ressemblant à un acteur, deux photos floutées, un dessin, un sprinteur aux chaussures de marque. Faits : multitâches médias et filtrage des distractions (Ophir, Nass & Wagner, PNAS 2009, Stanford) ; entraînement cérébral, peu de transfert aux tâches de la vie quotidienne (Simons et al., Psychol Sci Public Interest 2016) ; enseignement des échecs, effet faible sur les compétences scolaires générales (Sala & Gobet, Educ Res Rev 2016) ; 20 min de lecture par jour ≈ 1,8 million de mots par an (Nagy & Herman 1987, estimation reprise par Cunningham & Stanovich) ; vocabulaire appris 20 % plus vite après des sprints intenses (Winter et al., Neurobiol Learn Mem 2007, Münster) ; le cerveau ~2 % du poids, ~20 % de l'énergie (Raichle & Gusnard, PNAS 2002) ; apprendre la photo numérique ou le quilting pendant 3 mois améliore la mémoire épisodique (Park et al., Psychological Science 2014) ; sommeil peu après l'apprentissage de vocabulaire, meilleure rétention (Gais et al., Learn Mem 2006). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/loisirs.jpg",
+   "en": {
+    "lignes": [
+     "Smart Habits Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Intelligenza",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Okos Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Pameti",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Minte",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Schlau Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Zekâ Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-telephone.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Phone Open While You Study",
+    "paragraphes": [
+     "In a Stanford study, heavy media multitaskers were worse at ignoring distractions than people who did one thing at a time.",
+     "Put the phone in another room for your focus blocks."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Telefono Aperto Mentre Studi",
+    "paragraphes": [
+     "In uno studio di Stanford, chi faceva tanto multitasking con i media era peggiore nell'ignorare le distrazioni di chi faceva una cosa alla volta.",
+     "Metti il telefono in un'altra stanza mentre ti concentri."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Telefon Tanulás Közben",
+    "paragraphes": [
+     "Egy stanfordi vizsgálatban azok, akik sokat váltogattak a médiák között, rosszabbul szűrték ki a zavaró dolgokat, mint akik egyszerre egy dolgot csináltak.",
+     "Koncentrált munka idejére tedd a telefont egy másik szobába."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Telefon Otvoren Dok Učiš",
+    "paragraphes": [
+     "U studiji sa Stanforda, ljudi koji stalno skaču između ekrana lošije su ignorisali ometanja od onih koji rade jednu stvar odjednom.",
+     "Dok se fokusiraš, ostavi telefon u drugoj sobi."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Telefonul Deschis Când Înveți",
+    "paragraphes": [
+     "Într-un studiu Stanford, cei care făceau mult multitasking cu ecranele ignorau mai greu distragerile decât cei care făceau un lucru odată.",
+     "Lasă telefonul în altă cameră cât timp te concentrezi."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Handy Offen Beim Lernen",
+    "paragraphes": [
+     "In einer Stanford-Studie konnten starke Medien-Multitasker Ablenkungen schlechter ausblenden als Menschen, die eine Sache nach der anderen machten.",
+     "Leg das Handy für deine Fokuszeiten in ein anderes Zimmer."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Ders Çalışırken Açık Telefon",
+    "paragraphes": [
+     "Stanford'daki bir çalışmada çok sayıda ekran arasında gidip gelenler, aynı anda tek iş yapanlara göre dikkat dağıtıcıları daha zor görmezden geldi.",
+     "Odaklandığın sürelerde telefonu başka bir odaya koy."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-jeux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "D",
+    "nom": "Brain Training Games",
+    "paragraphes": [
+     "A large review of brain-training research found people got better at the games, but rarely at anything else in daily life.",
+     "Practise the real skill you want instead."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Giochi di Allenamento Mentale",
+    "paragraphes": [
+     "Una grande revisione delle ricerche sull'allenamento mentale ha visto che si migliora nei giochi, ma di rado in altro nella vita di tutti i giorni.",
+     "Allena invece la vera abilità che vuoi."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Agytorna Játékok",
+    "paragraphes": [
+     "Az agytorna-kutatások nagy áttekintése szerint az emberek a játékokban fejlődtek, de a mindennapi élet más területein ritkán.",
+     "Inkább azt a valódi készséget gyakorold, amire vágysz."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Igre za Trening Mozga",
+    "paragraphes": [
+     "Veliki pregled istraživanja o treningu mozga pokazao je da ljudi postanu bolji u igrama, ali retko u bilo čemu drugom u svakodnevnom životu.",
+     "Umesto toga vežbaj pravu veštinu koju želiš."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Jocuri de Antrenament Mental",
+    "paragraphes": [
+     "O analiză amplă a cercetărilor despre antrenamentul mental a arătat că oamenii devin mai buni la jocuri, dar rar la altceva din viața de zi cu zi.",
+     "Exersează în schimb abilitatea reală pe care o vrei."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Gehirnjogging-Spiele",
+    "paragraphes": [
+     "Eine große Übersicht der Forschung zu Gehirntraining fand, dass Menschen in den Spielen besser wurden, aber selten in irgendetwas anderem im Alltag.",
+     "Übe lieber die echte Fähigkeit, die du willst."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Beyin Egzersizi Oyunları",
+    "paragraphes": [
+     "Beyin egzersizi araştırmalarını inceleyen büyük bir derleme, insanların oyunlarda geliştiğini ama günlük hayatta başka şeylerde nadiren geliştiğini buldu.",
+     "Bunun yerine istediğin gerçek beceriyi çalış."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-echecs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "C",
+    "nom": "Playing Chess",
+    "paragraphes": [
+     "Chess trains you to plan ahead, but a review of chess-teaching studies found little effect on general school skills like maths and reading.",
+     "Play it because you love it, not as a shortcut to being smarter."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Giocare a Scacchi",
+    "paragraphes": [
+     "Gli scacchi allenano a pianificare, ma una revisione degli studi sull'insegnamento degli scacchi ha trovato poco effetto su abilità scolastiche generali come matematica e lettura.",
+     "Giocaci perché ti piace, non come scorciatoia per diventare più intelligente."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Sakkozás",
+    "paragraphes": [
+     "A sakk az előretervezést edzi, de a sakkoktatási vizsgálatok áttekintése alig talált hatást az olyan általános iskolai készségekre, mint a matek és az olvasás.",
+     "Azért játssz, mert szereted, ne rövidítésként az okossághoz."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Igranje Šaha",
+    "paragraphes": [
+     "Šah te uči da planiraš unapred, ali pregled studija o učenju šaha našao je malo uticaja na opšte školske veštine kao što su matematika i čitanje.",
+     "Igraj ga jer ga voliš, a ne kao prečicu do pameti."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Jocul de Șah",
+    "paragraphes": [
+     "Șahul te învață să plănuiești dinainte, dar o analiză a studiilor despre predarea șahului a găsit un efect mic asupra abilităților școlare generale ca matematica și cititul.",
+     "Joacă-l pentru că îți place, nu ca scurtătură spre a fi mai deștept."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Schach Spielen",
+    "paragraphes": [
+     "Schach trainiert das Vorausplanen, aber eine Übersicht von Studien zum Schachunterricht fand kaum Effekte auf allgemeine Schulfähigkeiten wie Mathe und Lesen.",
+     "Spiel es, weil du es liebst, nicht als Abkürzung zum Klügersein."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Satranç Oynamak",
+    "paragraphes": [
+     "Satranç ileriyi planlamayı öğretir ama satranç eğitimi çalışmalarını inceleyen bir derleme, matematik ve okuma gibi genel okul becerilerine az etki buldu.",
+     "Sevdiğin için oyna, daha zeki olmanın kısayolu olarak değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-lecture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "B",
+    "nom": "Reading Every Day",
+    "paragraphes": [
+     "Researchers estimate that a child who reads 20 minutes a day meets about 1.8 million words a year.",
+     "Adults keep growing their vocabulary too: a few pages before bed add up."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Leggere Ogni Giorno",
+    "paragraphes": [
+     "I ricercatori stimano che un bambino che legge 20 minuti al giorno incontri circa 1,8 milioni di parole all'anno.",
+     "Anche gli adulti continuano ad arricchire il vocabolario: qualche pagina prima di dormire si somma."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Minden Nap Olvasni",
+    "paragraphes": [
+     "A kutatók becslése szerint az a gyerek, aki napi 20 percet olvas, évente kb. 1,8 millió szóval találkozik.",
+     "A felnőttek szókincse is tovább bővül: néhány oldal lefekvés előtt összeadódik."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Čitanje Svaki Dan",
+    "paragraphes": [
+     "Istraživači procenjuju da dete koje čita 20 minuta dnevno naiđe na oko 1,8 miliona reči godišnje.",
+     "I odrasli nastavljaju da šire rečnik: par strana pred spavanje se sabere."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Cititul în Fiecare Zi",
+    "paragraphes": [
+     "Cercetătorii estimează că un copil care citește 20 de minute pe zi întâlnește cam 1,8 milioane de cuvinte pe an.",
+     "Și adulții își tot îmbogățesc vocabularul: câteva pagini înainte de culcare se adună."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Jeden Tag Lesen",
+    "paragraphes": [
+     "Forscher schätzen, dass ein Kind, das 20 Minuten am Tag liest, rund 1,8 Millionen Wörtern im Jahr begegnet.",
+     "Auch Erwachsene erweitern ihren Wortschatz weiter: Ein paar Seiten vor dem Schlafen summieren sich."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Her Gün Okumak",
+    "paragraphes": [
+     "Araştırmacılar, günde 20 dakika okuyan bir çocuğun yılda yaklaşık 1,8 milyon kelimeyle karşılaştığını tahmin ediyor.",
+     "Yetişkinler de kelime dağarcığını büyütmeye devam eder: yatmadan önce birkaç sayfa birikir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-course.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Sprinting Before Learning",
+    "paragraphes": [
+     "In a German study, people learned new words 20 % faster after two short sprints than after resting.",
+     "A quick, hard workout before a study session is a real head start."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Scatti Prima di Studiare",
+    "paragraphes": [
+     "In uno studio tedesco, le persone hanno imparato parole nuove il 20 % più in fretta dopo due brevi scatti che dopo il riposo.",
+     "Un allenamento breve e intenso prima di studiare è un vero vantaggio."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Sprint Tanulás Előtt",
+    "paragraphes": [
+     "Egy német vizsgálatban az emberek két rövid sprint után 20 %-kal gyorsabban tanultak meg új szavakat, mint pihenés után.",
+     "Egy rövid, kemény edzés tanulás előtt valódi előny."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Sprint Pre Učenja",
+    "paragraphes": [
+     "U nemačkoj studiji, ljudi su posle dva kratka sprinta učili nove reči 20 % brže nego posle odmora.",
+     "Kratak, jak trening pre učenja je pravi start."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Sprinturi Înainte de Învățat",
+    "paragraphes": [
+     "Într-un studiu german, oamenii au învățat cuvinte noi cu 20 % mai repede după două sprinturi scurte decât după odihnă.",
+     "Un antrenament scurt și intens înainte de învățat e un avantaj real."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Sprinten Vor Dem Lernen",
+    "paragraphes": [
+     "In einer deutschen Studie lernten Menschen nach zwei kurzen Sprints neue Wörter 20 % schneller als nach einer Pause.",
+     "Ein kurzes, hartes Training vor dem Lernen ist ein echter Vorsprung."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Ders Çalışmadan Önce Sprint",
+    "paragraphes": [
+     "Almanya'daki bir çalışmada insanlar iki kısa sprintten sonra yeni kelimeleri dinlenmeye göre %20 daha hızlı öğrendi.",
+     "Ders çalışmadan önce kısa ve sert bir antrenman gerçek bir avantajdır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/sm-repas.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Nutrient-Rich Plate",
+    "paragraphes": [
+     "Your brain is about 2 % of your body weight but uses around 20 % of its energy, so what's on your plate matters.",
+     "I snap my lunch with the Calyra app: it estimates around 550 kcal and 35 g of protein, so I don't crash in the afternoon."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Piatto Ricco di Nutrienti",
+    "paragraphes": [
+     "Il cervello pesa circa il 2 % del corpo ma usa circa il 20 % della sua energia, quindi quello che hai nel piatto conta.",
+     "Fotografo il pranzo con l'app Calyra: stima circa 550 kcal e 35 g di proteine, così non crollo nel pomeriggio."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Tápanyagdús Tányér",
+    "paragraphes": [
+     "Az agyad a testsúlyod kb. 2 %-a, mégis az energia kb. 20 %-át használja, ezért számít, mi van a tányérodon.",
+     "Az ebédemet a Calyra alkalmazással fotózom le: kb. 550 kcal-ra és 35 g fehérjére becsüli, így délután nem esem le."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tanjir Pun Hranljivih Materija",
+    "paragraphes": [
+     "Mozak čini oko 2 % telesne težine, a troši oko 20 % energije, pa je važno šta ti je na tanjiru.",
+     "Slikam ručak aplikacijom Calyra: proceni oko 550 kcal i 35 g proteina, pa popodne ne padnem."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Farfurie Plină de Nutrienți",
+    "paragraphes": [
+     "Creierul are cam 2 % din greutatea corpului, dar folosește cam 20 % din energie, așa că ce ai în farfurie contează.",
+     "Îmi fotografiez prânzul cu aplicația Calyra: estimează cam 550 kcal și 35 g de proteine, așa nu mă prăbușesc după-amiaza."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Nährstoffreicher Teller",
+    "paragraphes": [
+     "Dein Gehirn macht etwa 2 % deines Körpergewichts aus, verbraucht aber rund 20 % der Energie, also zählt, was auf deinem Teller liegt.",
+     "Ich fotografiere mein Mittagessen mit der Calyra-App: Sie schätzt rund 550 kcal und 35 g Eiweiß, so falle ich am Nachmittag nicht ab."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Besin Dolu Bir Tabak",
+    "paragraphes": [
+     "Beynin vücut ağırlığının yaklaşık %2'si kadardır ama enerjisinin yaklaşık %20'sini kullanır, yani tabağında ne olduğu önemlidir.",
+     "Öğle yemeğimi Calyra uygulamasıyla fotoğraflarım: yaklaşık 550 kcal ve 35 g protein tahmin eder, böylece öğleden sonra çökmem."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-piano.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Learning A New Skill",
+    "paragraphes": [
+     "In a study of older adults, those who spent 3 months learning digital photography or quilting improved their memory more than those who did easy social activities.",
+     "Pick something hard and new: a language, an instrument, a craft."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Imparare Qualcosa di Nuovo",
+    "paragraphes": [
+     "In uno studio su adulti più anziani, chi ha passato 3 mesi a imparare fotografia digitale o patchwork ha migliorato la memoria più di chi faceva attività sociali facili.",
+     "Scegli qualcosa di difficile e nuovo: una lingua, uno strumento, un lavoro manuale."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Valami Új Megtanulása",
+    "paragraphes": [
+     "Egy idősebb felnőttekkel végzett vizsgálatban akik 3 hónapig digitális fotózást vagy foltvarrást tanultak, jobban javult a memóriájuk, mint akik könnyű társasági programokon vettek részt.",
+     "Válassz valami nehezet és újat: egy nyelvet, egy hangszert, egy kézműves dolgot."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Učenje Nove Veštine",
+    "paragraphes": [
+     "U studiji na starijim odraslima, oni koji su 3 meseca učili digitalnu fotografiju ili šivenje prekrivača poboljšali su pamćenje više od onih sa lakim društvenim aktivnostima.",
+     "Izaberi nešto teško i novo: jezik, instrument, zanat."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Să Înveți o Abilitate Nouă",
+    "paragraphes": [
+     "Într-un studiu pe adulți în vârstă, cei care au învățat 3 luni fotografie digitală sau quilting și-au îmbunătățit memoria mai mult decât cei cu activități sociale ușoare.",
+     "Alege ceva greu și nou: o limbă, un instrument, un meșteșug."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Etwas Neues Lernen",
+    "paragraphes": [
+     "In einer Studie mit älteren Erwachsenen verbesserten diejenigen, die 3 Monate lang Digitalfotografie oder Quilten lernten, ihr Gedächtnis stärker als jene mit leichten sozialen Aktivitäten.",
+     "Such dir etwas Schweres und Neues: eine Sprache, ein Instrument, ein Handwerk."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Yeni Bir Beceri Öğrenmek",
+    "paragraphes": [
+     "Yaşlı yetişkinlerle yapılan bir çalışmada 3 ay boyunca dijital fotoğrafçılık ya da yorgan dikişi öğrenenlerin hafızası, kolay sosyal etkinlikler yapanlardan daha çok gelişti.",
+     "Zor ve yeni bir şey seç: bir dil, bir enstrüman, bir el işi."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sm-sommeil.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Sleeping After You Learn",
+    "paragraphes": [
+     "Sleep is when the brain stores what you learned: in one study, people who slept soon after learning new words remembered more than those who stayed awake longer.",
+     "Review before bed, then sleep 7 to 9 hours."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Dormire Dopo Aver Imparato",
+    "paragraphes": [
+     "È nel sonno che il cervello fissa quello che hai imparato: in uno studio, chi dormiva poco dopo aver imparato parole nuove ricordava di più di chi restava sveglio più a lungo.",
+     "Ripassa prima di dormire, poi dormi 7-9 ore."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Alvás Tanulás Után",
+    "paragraphes": [
+     "Alvás közben rögzíti az agy, amit tanultál: egy vizsgálatban akik nem sokkal az új szavak megtanulása után aludtak, többre emlékeztek, mint akik tovább ébren maradtak.",
+     "Lefekvés előtt ismételj, aztán aludj 7-9 órát."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Spavanje Posle Učenja",
+    "paragraphes": [
+     "U snu mozak pamti ono što si naučio: u jednoj studiji, ljudi koji su zaspali ubrzo posle učenja novih reči zapamtili su više od onih koji su duže ostali budni.",
+     "Ponovi pre spavanja, pa spavaj 7 do 9 sati."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Somnul După Învățat",
+    "paragraphes": [
+     "Somnul e momentul în care creierul păstrează ce ai învățat: într-un studiu, cei care au dormit la scurt timp după ce au învățat cuvinte noi și-au amintit mai mult decât cei care au rămas treji mai mult.",
+     "Recapitulează înainte de culcare, apoi dormi 7-9 ore."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Schlafen Nach Dem Lernen",
+    "paragraphes": [
+     "Im Schlaf speichert das Gehirn, was du gelernt hast: In einer Studie erinnerten sich Menschen, die kurz nach dem Lernen neuer Wörter schliefen, an mehr als jene, die länger wach blieben.",
+     "Wiederhole vor dem Schlafen und schlaf dann 7 bis 9 Stunden."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Öğrendikten Sonra Uyumak",
+    "paragraphes": [
+     "Beyin öğrendiklerini uykuda saklar: bir çalışmada yeni kelimeleri öğrendikten kısa süre sonra uyuyanlar, daha uzun süre uyanık kalanlardan daha fazlasını hatırladı.",
+     "Yatmadan önce tekrar et, sonra 7-9 saat uyu."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/sm-telephone.jpg": "05a7020e-cfcd-4824-b57b-bd31d3869ce5",
+  "images/banque/sm-jeux.jpg": "b27907f8-363f-4708-8686-e6b2d964c26e",
+  "images/banque/sm-echecs.jpg": "19b7a1e9-09ee-4e50-8e79-0fe44e44c896",
+  "images/banque/sm-lecture.jpg": "11287cde-bde5-4354-bffe-38fcae4f606a",
+  "images/banque/sm-course.jpg": "2344439a-8b7b-4a63-a130-e10b42c2140d",
+  "images/banque/sm-repas.jpg": "5ded7800-684d-4a5d-8db9-1cd5bd241421",
+  "images/banque/sm-piano.jpg": "145c5ea0-e577-4b8c-b79e-9a1c1e93a4bb",
+  "images/banque/sm-sommeil.jpg": "6b621671-62f3-4336-9a14-bd4ed93d7aa6"
+ }
+}

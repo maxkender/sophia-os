@@ -1,0 +1,595 @@
+{
+ "post_id": "7702211236015934738",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_0e14e78f.jpg"
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_0208557a.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 16,
+      "y": 690,
+      "l": 1040,
+      "taille": 62,
+      "texte": "Anti-Vision-Board > Vision Board"
+     },
+     {
+      "t": "texte",
+      "x": 16,
+      "y": 790,
+      "l": 1040,
+      "taille": 34,
+      "texte": "(wenn dir ein bisschen Druck hilft)"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "Schritt 1"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 392,
+      "l": 880,
+      "taille": 38,
+      "texte": "fang mit 6 Feldern an: such dir 6 Lebensbereiche aus"
+     },
+     {
+      "t": "boite",
+      "x": 115.0,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "Schlaf",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 361.66666666666663,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "Kopf",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 608.3333333333333,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "Menschen",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 115.0,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "Körper",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 361.66666666666663,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "Geld",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 608.3333333333333,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "Arbeit",
+      "taille": 30
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "Schritt 2"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 440,
+      "l": 880,
+      "taille": 38,
+      "texte": "ein Bild pro Bereich: das Leben, vor dem du Angst hast"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_024621d9.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "Schritt 3"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 420,
+      "l": 880,
+      "taille": 38,
+      "texte": "eine ehrliche Zeile unter jedes"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "5 Wecker, trotzdem zu spät",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "Scrollen bis 2 Uhr, schon wieder",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "immer noch Leute, die dich auslaugen",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "schon wieder Lieferdienst um Mitternacht",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "Geld weg",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "du hasst deinen Job",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_024621d9.jpg"
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "Schritt 4"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 328,
+      "l": 880,
+      "taille": 38,
+      "texte": "mach ein zweites Board:\ndas Leben, das du stattdessen willst"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "ausgeschlafen aufwachen",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "ein ruhiger Kopf, Natur",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "Menschen, die dich besser machen",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "Bewegung, weil sie guttut",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "kein Geldstress",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "Arbeit, die du liebst",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_a5ee0f29.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_02de10d3.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4058ada5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_1a70cd64.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_8e47f586.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0c5fa775.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "Schritt 5"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 372,
+      "l": 900,
+      "taille": 36,
+      "texte": "kreis das ein, was dir am meisten Angst macht.\ngenau da fängst du diese Woche an"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_024621d9.jpg"
+     },
+     {
+      "t": "cercle",
+      "x": 731.6666666666666,
+      "y": 792,
+      "r": 150,
+      "epaisseur": 6
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_7303570c.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 690,
+      "l": 1000,
+      "taille": 40,
+      "texte": "das war's: ein klares Bild von beiden Zukünften"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 800,
+      "l": 1000,
+      "taille": 32,
+      "texte": "mein „Kopf“-Feld auf dem neuen Board: 5 Minuten am Tag in [[der Sophia-App]] statt Scrollen um 2 Uhr. Heute: was der Urknall eigentlich war"
+     },
+     {
+      "t": "image",
+      "x": 38,
+      "y": 1010,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+  "id": "ak-008",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+    "vues": 149300,
+    "publie_le": "2026-11-20",
+    "accroche": "don't trade your authenticity for approval"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+  "titre": {
+    "en": "don’t trade your authenticity for approval",
+    "sr": "ne menjaj svoju autentičnost za odobravanje",
+    "hu": "ne cseréld el a hitelességed elismerésre",
+    "it": "non scambiare la tua autenticità per l’approvazione",
+    "pt-BR": "não troque sua autenticidade por aprovação",
+    "ro": "nu-ți schimba autenticitatea pe aprobare",
+    "el": "μην ανταλλάζεις την αυθεντικότητά σου με επιδοκιμασία"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #lamborghini #nyc #ferrari",
+    "sr": "#niche #targetaudience #lamborghini #nyc #ferrari",
+    "hu": "#niche #targetaudience #lamborghini #nyc #ferrari",
+    "it": "#niche #targetaudience #lamborghini #nyc #ferrari",
+    "pt-BR": "#niche #targetaudience #lamborghini #nyc #ferrari",
+    "ro": "#niche #targetaudience #lamborghini #nyc #ferrari",
+    "el": "#niche #targetaudience #lamborghini #nyc #ferrari"
+  },
+  "musique": {
+    "titre": "Before The Flood - Ankhoï Remix",
+    "url": "https://www.tiktok.com/music/before-the-flood-ankhoi-remix-7221708068177790977"
+  },
+  "images": {
+    "images/source/7710293999508000014/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 1
+    },
+    "images/source/7710293999508000014/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 2
+    },
+    "images/source/7710293999508000014/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 3
+    },
+    "images/source/7710293999508000014/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 4
+    },
+    "images/source/7710293999508000014/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 5
+    },
+    "images/source/7710293999508000014/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 6
+    },
+    "images/source/7710293999508000014/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 7
+    },
+    "images/source/7710293999508000014/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7710293999508000014",
+      "slide": 8
+    },
+    "images/tableaux/pissarro-boulevard-montmartre.jpg": {
+      "source": "The Boulevard Montmartre on a Winter Morning, Camille Pissarro (1897), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437310"
+    }
+  },
+  "notes": "Remake de son post à 149 k vues (20/11), ses 8 slides au pixel près. Sa carte (slide 1, lettres blanches à la main sur papier bleu) : son texte et le tampon « MUSEUM OF » (une signature d'œuvre, jamais reprise) retirés sans IA (npm run fond) et réécrits dans chaque langue en Mynerve capitales blanches. Son tweet (slide 5) devient une carte de citation : nom, @, date et avatar retirés par un aplat blanc, la phrase réécrite en Arimo noir. Sa slide 3 (New York sous la pluie) devient la slide Artura : « The Boulevard Montmartre on a Winter Morning » de Pissarro (le Met, domaine public). L'enseigne du club (slide 8) floutée.",
+  "slides": [
+    {
+      "image": "images/source/7710293999508000014/1.jpg",
+      "effacer": [
+        {
+          "zone": [
+            120,
+            780,
+            830,
+            260
+          ],
+          "seuil": 150,
+          "dilate": 5
+        },
+        {
+          "zone": [
+            50,
+            1215,
+            195,
+            125
+          ],
+          "seuil": 56,
+          "dilate": 3
+        }
+      ],
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#ffffff",
+        "alignement": "centre",
+        "taille": 84,
+        "largeur": 860,
+        "interligne": 1.75,
+        "capitales": true,
+        "textes": {
+          "en": "I want to be\nso much more",
+          "sr": "Želim da budem\nmnogo više",
+          "hu": "Sokkal több\nakarok lenni",
+          "it": "Voglio essere\nmolto di più",
+          "pt-BR": "Eu quero ser\nmuito mais",
+          "ro": "Vreau să fiu\nmult mai mult",
+          "el": "ΘΕΛΩ ΝΑ ΕΙΜΑΙ\nΚΑΤΙ ΠΟΛΥ ΠΕΡΙΣΣΟΤΕΡΟ"
+        }
+      },
+      "fond": "images/fond/7710293999508000014/1.jpg"
+    },
+    {
+      "image": "images/source/7710293999508000014/2.jpg"
+    },
+    {
+      "image": "images/source/7710293999508000014/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/pissarro-boulevard-montmartre.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Rainy morning plan: learning Pissarro on Artura.",
+          "sr": "Plan za kišno jutro: učim Pisara na Arturi.",
+          "hu": "Esős reggeli terv: Pissarrót tanulok az Arturán.",
+          "it": "Piano per una mattina di pioggia: imparo Pissarro su Artura.",
+          "pt-BR": "Plano pra manhã de chuva: aprender Pissarro no Artura.",
+          "ro": "Plan de dimineață ploioasă: învăț Pissarro pe Artura.",
+          "el": "Σχέδιο για βροχερό πρωινό: μαθαίνω Πισαρό στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7710293999508000014/4.jpg"
+    },
+    {
+      "image": "images/source/7710293999508000014/5.jpg",
+      "aplat": {
+        "couleur": "#fdfdfd",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#0f1419",
+        "x": 48,
+        "taille": 56,
+        "largeur": 982,
+        "interligne": 1.3,
+        "textes": {
+          "en": "don’t trade your authenticity for approval",
+          "sr": "ne menjaj svoju autentičnost za odobravanje",
+          "hu": "ne cseréld el a hitelességed elismerésre",
+          "it": "non scambiare la tua autenticità per l’approvazione",
+          "pt-BR": "não troque sua autenticidade por aprovação",
+          "ro": "nu-ți schimba autenticitatea pe aprobare",
+          "el": "μην ανταλλάζεις την αυθεντικότητά σου με επιδοκιμασία"
+        }
+      }
+    },
+    {
+      "image": "images/source/7710293999508000014/6.jpg"
+    },
+    {
+      "image": "images/source/7710293999508000014/7.jpg"
+    },
+    {
+      "image": "images/source/7710293999508000014/8.jpg",
+      "flous": [
+        [
+          355,
+          600,
+          430,
+          115
+        ],
+        [
+          355,
+          600,
+          430,
+          115
+        ],
+        [
+          355,
+          600,
+          430,
+          115
+        ],
+        [
+          1005,
+          742,
+          75,
+          45
+        ],
+        [
+          1005,
+          742,
+          75,
+          45
+        ],
+        [
+          425,
+          1322,
+          150,
+          43
+        ],
+        [
+          425,
+          1322,
+          150,
+          43
+        ],
+        [
+          425,
+          1322,
+          150,
+          43
+        ],
+        [
+          430,
+          1338,
+          140,
+          27
+        ],
+        [
+          430,
+          1338,
+          140,
+          27
+        ],
+        [
+          430,
+          1338,
+          140,
+          27
+        ]
+      ]
+    }
+  ]
+}

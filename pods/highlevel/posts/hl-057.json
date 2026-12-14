@@ -30,7 +30,17 @@
     "sr": "Stvari koje devojke žele, ali ne traže.",
     "pt-BR": "Coisas que as meninas querem mas não pedem.",
     "sk": "Veci, ktoré dievčatá chcú, ale nepýtajú.",
-    "es": "Cosas que las chicas quieren pero no piden."
+    "es": "Cosas que las chicas quieren pero no piden.",
+    "de": "Dinge, die Mädchen sich wünschen, aber nicht erbitten.",
+    "cs": "Věci, které dívky chtějí, ale neřeknou.",
+    "lv": "Lietas, ko meitenes vēlas, bet neprasa.",
+    "pl": "Rzeczy, których dziewczyny chcą, ale o nie nie proszą.",
+    "hr": "Stvari koje djevojke žele, a ne traže.",
+    "lt": "Dalykai, kurių merginos nori, bet neprašo.",
+    "fr": "Ce que les filles veulent sans le demander.",
+    "fi": "Asioita, joita tytöt haluavat mutta eivät pyydä.",
+    "bg": "Неща, които момичетата искат, но не поискват.",
+    "sv": "Saker tjejer vill ha men inte ber om."
   },
   "legendes": {
     "en": "#adviceformen #relationshipgoals #datingtips ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "COSAS QUE\nLAS CHICAS QUIEREN\nPERO NO PIDEN."
+      },
+      "de": {
+        "titre": "DINGE, DIE MÄDCHEN\nSICH WÜNSCHEN, ABER\nNICHT ERBITTEN."
+      },
+      "cs": {
+        "titre": "VĚCI, KTERÉ DÍVKY\nCHTĚJÍ, ALE\nNEŘEKNOU."
+      },
+      "lv": {
+        "titre": "LIETAS, KO MEITENES\nVĒLAS, BET\nNEPRASA."
+      },
+      "pl": {
+        "titre": "RZECZY, KTÓRYCH\nDZIEWCZYNY CHCĄ,\nALE NIE PROSZĄ."
+      },
+      "hr": {
+        "titre": "STVARI KOJE\nDJEVOJKE ŽELE,\nA NE TRAŽE."
+      },
+      "lt": {
+        "titre": "DALYKAI, KURIŲ\nMERGINOS NORI,\nBET NEPRAŠO."
+      },
+      "fr": {
+        "titre": "CE QUE LES FILLES\nVEULENT SANS\nLE DEMANDER."
+      },
+      "fi": {
+        "titre": "ASIOITA, JOITA TYTÖT\nHALUAVAT MUTTA\nEIVÄT PYYDÄ."
+      },
+      "bg": {
+        "titre": "НЕЩА, КОИТО\nМОМИЧЕТАТА ИСКАТ,\nНО НЕ ПОИСКВАТ."
+      },
+      "sv": {
+        "titre": "SAKER TJEJER VILL\nHA MEN INTE\nBER OM."
       }
     },
     {
@@ -138,6 +188,76 @@
           "**No lo pedirá:**\nMás halagos.",
           "**Qué hacer:**\n“La verdad, eres muy graciosa.” Fíjate en algo más que su cara."
         ]
+      },
+      "de": {
+        "titre": "Komplimente jenseits des Aussehens.",
+        "paragraphes": [
+          "**Sie wird nicht bitten um:**\nMehr Komplimente.",
+          "**Was du tun kannst:**\n„Du bist eigentlich echt witzig.“\nSieh mehr als ihr Gesicht."
+        ]
+      },
+      "cs": {
+        "titre": "Komplimenty, které nejsou o vzhledu.",
+        "paragraphes": [
+          "**Nepožádá o:**\nDalší komplimenty.",
+          "**Co udělat:**\n„Ty jsi vlastně hodně vtipná.“\nVšimni si víc než jejího obličeje."
+        ]
+      },
+      "lv": {
+        "titre": "Komplimenti, kas nav par izskatu.",
+        "paragraphes": [
+          "**Viņa neprasīs:**\nVairāk komplimentu.",
+          "**Ko darīt:**\n„Tu patiesībā esi ļoti jautra.”\nPamani vairāk nekā viņas seju."
+        ]
+      },
+      "pl": {
+        "titre": "Komplementy niezwiązane z wyglądem.",
+        "paragraphes": [
+          "**Nie poprosi o:**\nWięcej komplementów.",
+          "**Co zrobić:**\n„Jesteś naprawdę zabawna.”\nZauważ więcej niż jej twarz."
+        ]
+      },
+      "hr": {
+        "titre": "Komplimenti koji nisu o izgledu.",
+        "paragraphes": [
+          "**Neće tražiti:**\nJoš komplimenata.",
+          "**Što učiniti:**\n„Zapravo si jako duhovita.”\nPrimijeti više od njezina lica."
+        ]
+      },
+      "lt": {
+        "titre": "Komplimentai ne apie išvaizdą.",
+        "paragraphes": [
+          "**Ji neprašys:**\nDaugiau komplimentų.",
+          "**Ką daryti:**\n„Tu iš tikrųjų labai juokinga.”\nPastebėk daugiau nei jos veidą."
+        ]
+      },
+      "fr": {
+        "titre": "Des compliments hors physique.",
+        "paragraphes": [
+          "**Elle ne demandera pas :**\nPlus de compliments.",
+          "**Ce que tu peux faire :**\n« Tu es vraiment drôle, en fait. »\nRemarque plus que son visage."
+        ]
+      },
+      "fi": {
+        "titre": "Muutakin kuin ulkonäöstä.",
+        "paragraphes": [
+          "**Hän ei pyydä:**\nLisää kohteliaisuuksia.",
+          "**Mitä tehdä:**\n”Olet itse asiassa tosi hauska.”\nHuomaa enemmän kuin hänen kasvonsa."
+        ]
+      },
+      "bg": {
+        "titre": "Комплименти не за външния вид.",
+        "paragraphes": [
+          "**Няма да поиска:**\nОще комплименти.",
+          "**Какво да направиш:**\n„Всъщност си много забавна.”\nЗабележи повече от лицето ѝ."
+        ]
+      },
+      "sv": {
+        "titre": "Komplimanger om mer än utseende.",
+        "paragraphes": [
+          "**Hon ber inte om:**\nFler komplimanger.",
+          "**Vad du kan göra:**\n”Du är faktiskt riktigt rolig.”\nLägg märke till mer än hennes ansikte."
+        ]
       }
     },
     {
@@ -203,6 +323,76 @@
         "paragraphes": [
           "**No lo pedirá:**\nUn plan.",
           "**Qué hacer:**\n“Sábado, 8 de la noche. Yo reservo.” No “¿qué haces el finde?”"
+        ]
+      },
+      "de": {
+        "titre": "Ein echter Plan.",
+        "paragraphes": [
+          "**Sie wird nicht bitten um:**\nEinen Plan.",
+          "**Was du tun kannst:**\n„Samstag, 20 Uhr. Ich reserviere.“\nNicht „was machst du am Wochenende?“"
+        ]
+      },
+      "cs": {
+        "titre": "Skutečný plán.",
+        "paragraphes": [
+          "**Nepožádá o:**\nPlán.",
+          "**Co udělat:**\n„Sobota, 20:00. Zarezervuju to.“\nNe „co děláš o víkendu?“"
+        ]
+      },
+      "lv": {
+        "titre": "Īsts plāns.",
+        "paragraphes": [
+          "**Viņa neprasīs:**\nPlānu.",
+          "**Ko darīt:**\n„Sestdien, 20:00. Es rezervēšu.”\nNevis „ko dari nedēļas nogalē?”"
+        ]
+      },
+      "pl": {
+        "titre": "Prawdziwy plan.",
+        "paragraphes": [
+          "**Nie poprosi o:**\nPlanu.",
+          "**Co zrobić:**\n„Sobota, 20:00. Zarezerwuję.”\nNie „co robisz w weekend?”"
+        ]
+      },
+      "hr": {
+        "titre": "Pravi plan.",
+        "paragraphes": [
+          "**Neće tražiti:**\nPlan.",
+          "**Što učiniti:**\n„Subota, 20 sati. Ja rezerviram.”\nNe „što radiš za vikend?”"
+        ]
+      },
+      "lt": {
+        "titre": "Tikras planas.",
+        "paragraphes": [
+          "**Ji neprašys:**\nPlano.",
+          "**Ką daryti:**\n„Šeštadienį, 20 val. Aš rezervuosiu.”\nNe „ką veiki savaitgalį?”"
+        ]
+      },
+      "fr": {
+        "titre": "Un vrai plan.",
+        "paragraphes": [
+          "**Elle ne demandera pas :**\nUn plan.",
+          "**Ce que tu peux faire :**\n« Samedi, 20 h. Je réserve. »\nPas « tu fais quoi ce week-end ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Oikea suunnitelma.",
+        "paragraphes": [
+          "**Hän ei pyydä:**\nSuunnitelmaa.",
+          "**Mitä tehdä:**\n”Lauantaina kello 20. Varaan pöydän.”\nEi ”mitä teet viikonloppuna?”"
+        ]
+      },
+      "bg": {
+        "titre": "Истински план.",
+        "paragraphes": [
+          "**Няма да поиска:**\nПлан.",
+          "**Какво да направиш:**\n„Събота, 20 ч. Аз резервирам.”\nНе „какво правиш през уикенда?”"
+        ]
+      },
+      "sv": {
+        "titre": "En riktig plan.",
+        "paragraphes": [
+          "**Hon ber inte om:**\nEn plan.",
+          "**Vad du kan göra:**\n”Lördag, klockan 20. Jag bokar.”\nInte ”vad gör du i helgen?”"
         ]
       }
     },
@@ -298,6 +488,106 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "Gespräche, die tiefer gehen.",
+        "avant": [
+          "**Sie wird nicht bitten um:** Tiefe.",
+          "**Was du tun kannst:** Ein Mann bekam die Anerkennung.\nEine Frau hat es gemalt."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Rozhovor, který jde hlouběji.",
+        "avant": [
+          "**Nepožádá o:** Hloubka.",
+          "**Co udělat:** Zásluhy získal muž.\nNamalovala to žena."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Saruna, kas iet dziļāk.",
+        "avant": [
+          "**Viņa neprasīs:** Dziļumu.",
+          "**Ko darīt:** Atzinību ieguva vīrietis.\nGleznoja sieviete."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "Rozmowa, która idzie głębiej.",
+        "avant": [
+          "**Nie poprosi o:** Głębi.",
+          "**Co zrobić:** Zasługę przypisano mężczyźnie.\nNamalowała to kobieta."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Razgovor koji ide dublje.",
+        "avant": [
+          "**Neće tražiti:** Dubinu.",
+          "**Što učiniti:** Zasluge je dobio muškarac.\nNaslikala je žena."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Pokalbis, kuris eina giliau.",
+        "avant": [
+          "**Ji neprašys:** Gilumos.",
+          "**Ką daryti:** Nuopelnai atiteko vyrui.\nNutapė moteris."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Une conversation plus profonde.",
+        "avant": [
+          "**Elle ne demandera pas :** De la profondeur.",
+          "**Ce que tu peux faire :** Un homme a eu le crédit.\nUne femme l'a peint."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Syvempi keskustelu.",
+        "avant": [
+          "**Hän ei pyydä:** Syvyyttä.",
+          "**Mitä tehdä:** Mies sai kunnian.\nNainen maalasi sen."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Разговор, който върви по-дълбоко.",
+        "avant": [
+          "**Няма да поиска:** Дълбочина.",
+          "**Какво да направиш:** Мъж получил признанието.\nЖена го е нарисувала."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Samtal som går djupare.",
+        "avant": [
+          "**Hon ber inte om:** Djup.",
+          "**Vad du kan göra:** En man fick äran.\nEn kvinna målade den."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -363,6 +653,76 @@
         "paragraphes": [
           "**No lo pedirá:**\nTu atención.",
           "**Qué hacer:**\nEl móvil boca abajo en la cena. Los ojos en ella, no en el lugar."
+        ]
+      },
+      "de": {
+        "titre": "Deine volle Aufmerksamkeit.",
+        "paragraphes": [
+          "**Sie wird nicht bitten um:**\nDeine Aufmerksamkeit.",
+          "**Was du tun kannst:**\nHandy beim Essen mit dem Display nach unten.\nBlick auf sie, nicht auf den Raum."
+        ]
+      },
+      "cs": {
+        "titre": "Tvoje plná pozornost.",
+        "paragraphes": [
+          "**Nepožádá o:**\nTvoji pozornost.",
+          "**Co udělat:**\nTelefon na večeři displejem dolů.\nOči na ní, ne po místnosti."
+        ]
+      },
+      "lv": {
+        "titre": "Tava pilnā uzmanība.",
+        "paragraphes": [
+          "**Viņa neprasīs:**\nTavu uzmanību.",
+          "**Ko darīt:**\nTelefons vakariņās ar ekrānu uz leju.\nAcis uz viņu, nevis uz telpu."
+        ]
+      },
+      "pl": {
+        "titre": "Twoja pełna uwaga.",
+        "paragraphes": [
+          "**Nie poprosi o:**\nTwojej uwagi.",
+          "**Co zrobić:**\nTelefon ekranem w dół przy kolacji.\nOczy na niej, nie na sali."
+        ]
+      },
+      "hr": {
+        "titre": "Tvoja puna pažnja.",
+        "paragraphes": [
+          "**Neće tražiti:**\nTvoju pažnju.",
+          "**Što učiniti:**\nMobitel licem prema dolje za večerom.\nOči na njoj, ne na prostoriji."
+        ]
+      },
+      "lt": {
+        "titre": "Visas tavo dėmesys.",
+        "paragraphes": [
+          "**Ji neprašys:**\nTavo dėmesio.",
+          "**Ką daryti:**\nTelefonas vakarienės metu ekranu žemyn.\nAkys į ją, ne į salę."
+        ]
+      },
+      "fr": {
+        "titre": "Toute ton attention.",
+        "paragraphes": [
+          "**Elle ne demandera pas :**\nTon attention.",
+          "**Ce que tu peux faire :**\nTéléphone face cachée au dîner.\nLes yeux sur elle, pas sur la salle."
+        ]
+      },
+      "fi": {
+        "titre": "Täysi huomiosi.",
+        "paragraphes": [
+          "**Hän ei pyydä:**\nHuomiotasi.",
+          "**Mitä tehdä:**\nPuhelin näyttö alaspäin illallisella.\nSilmät hänessä, ei huoneessa."
+        ]
+      },
+      "bg": {
+        "titre": "Пълното ти внимание.",
+        "paragraphes": [
+          "**Няма да поиска:**\nВниманието ти.",
+          "**Какво да направиш:**\nТелефон с екрана надолу на вечеря.\nОчи в нея, не в стаята."
+        ]
+      },
+      "sv": {
+        "titre": "Din fulla uppmärksamhet.",
+        "paragraphes": [
+          "**Hon ber inte om:**\nDin uppmärksamhet.",
+          "**Vad du kan göra:**\nMobilen med skärmen nedåt på middagen.\nBlicken på henne, inte på rummet."
         ]
       }
     },
@@ -430,6 +790,76 @@
           "**No lo pedirá:**\nQue la tranquilices.",
           "**Qué hacer:**\n“No me voy a ningún lado.”"
         ]
+      },
+      "de": {
+        "titre": "Bestätigung.",
+        "paragraphes": [
+          "**Sie wird nicht bitten um:**\nBestätigung.",
+          "**Was du tun kannst:**\n„Ich gehe nirgendwohin.“"
+        ]
+      },
+      "cs": {
+        "titre": "Ujištění.",
+        "paragraphes": [
+          "**Nepožádá o:**\nUjištění.",
+          "**Co udělat:**\n„Nikam nejdu.“"
+        ]
+      },
+      "lv": {
+        "titre": "Pārliecība.",
+        "paragraphes": [
+          "**Viņa neprasīs:**\nPārliecību.",
+          "**Ko darīt:**\n„Es nekur neeju.”"
+        ]
+      },
+      "pl": {
+        "titre": "Zapewnienie.",
+        "paragraphes": [
+          "**Nie poprosi o:**\nZapewnienia.",
+          "**Co zrobić:**\n„Nigdzie się nie wybieram.”"
+        ]
+      },
+      "hr": {
+        "titre": "Uvjeravanje.",
+        "paragraphes": [
+          "**Neće tražiti:**\nUvjeravanje.",
+          "**Što učiniti:**\n„Nikamo ne idem.”"
+        ]
+      },
+      "lt": {
+        "titre": "Patikinimas.",
+        "paragraphes": [
+          "**Ji neprašys:**\nPatikinimo.",
+          "**Ką daryti:**\n„Aš niekur nesidedu.”"
+        ]
+      },
+      "fr": {
+        "titre": "Être rassurée.",
+        "paragraphes": [
+          "**Elle ne demandera pas :**\nÊtre rassurée.",
+          "**Ce que tu peux faire :**\n« Je ne vais nulle part. »"
+        ]
+      },
+      "fi": {
+        "titre": "Varmuus.",
+        "paragraphes": [
+          "**Hän ei pyydä:**\nVarmuutta.",
+          "**Mitä tehdä:**\n”En ole menossa minnekään.”"
+        ]
+      },
+      "bg": {
+        "titre": "Увереност.",
+        "paragraphes": [
+          "**Няма да поиска:**\nУвереност.",
+          "**Какво да направиш:**\n„Не отивам никъде.”"
+        ]
+      },
+      "sv": {
+        "titre": "Försäkran.",
+        "paragraphes": [
+          "**Hon ber inte om:**\nFörsäkran.",
+          "**Vad du kan göra:**\n”Jag går ingenstans.”"
+        ]
       }
     },
     {
@@ -496,6 +926,76 @@
           "No lo pedirá porque quiere ver si lo haces por tu cuenta.",
           "**Cógela de la mano. Déjale el último bocado. Llega cuando dijiste.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Sie bittet nicht darum, weil sie sehen will,\nob du es von selbst tust.",
+          "**Halte öffentlich ihre Hand.**\n**Spar ihr den letzten Bissen auf.**\n**Sei da, wenn du es gesagt hast.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Nepožádá, protože chce vidět,\njestli to uděláš sám od sebe.",
+          "**Drž ji za ruku na veřejnosti.**\n**Nech jí poslední sousto.**\n**Přijď, když jsi to řekl.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Viņa neprasīs, jo grib redzēt,\nvai tu to izdarīsi pats.",
+          "**Tur viņu aiz rokas publiski.**\n**Atstāj viņai pēdējo kumosu.**\n**Ierodies, kad teici.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Nie poprosi, bo chce zobaczyć,\nczy zrobisz to sam z siebie.",
+          "**Trzymaj ją za rękę publicznie.**\n**Zostaw jej ostatni kęs.**\n**Przyjdź, kiedy obiecałeś.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Neće tražiti jer želi vidjeti\nhoćeš li to napraviti sam.",
+          "**Drži je za ruku u javnosti.**\n**Ostavi joj zadnji zalogaj.**\n**Dođi kad si rekao.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Ji neprašys, nes nori pamatyti,\nar tu padarysi pats.",
+          "**Laikyk jos ranką viešai.**\n**Palik jai paskutinį kąsnį.**\n**Pasirodyk, kai pasakei.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Elle ne demandera pas, car elle veut voir\nsi tu le feras de toi-même.",
+          "**Tiens-lui la main en public.**\n**Garde-lui la dernière bouchée.**\n**Sois là quand tu l'as dit.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Hän ei pyydä, koska hän haluaa nähdä,\ntekisitkö sen itse.",
+          "**Pidä häntä kädestä julkisesti.**\n**Säästä hänelle viimeinen suupala.**\n**Ilmesty paikalle, kun sanoit.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Няма да поиска, защото иска да види\nдали ще го направиш сам.",
+          "**Дръж ръката ѝ пред хората.**\n**Остави ѝ последната хапка.**\n**Дойди, когато си казал.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Hon ber inte, för hon vill se\nom du gör det av dig själv.",
+          "**Håll hennes hand offentligt.**\n**Spara sista tuggan åt henne.**\n**Dyk upp när du sa.**"
+        ]
       }
     },
     {
@@ -543,6 +1043,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

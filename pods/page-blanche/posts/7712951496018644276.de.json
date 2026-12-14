@@ -1,0 +1,285 @@
+{
+ "post_id": "7712951496018644276",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 113,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_459f1fb0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 113,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_0d107af2.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 113,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_03abcb19.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 52,
+      "texte": "10/10 Wege, um erstaunlich gut im kritischen Denken zu werden",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 26,
+      "texte": "(neurowissenschaftlich belegt)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 736,
+      "l": 562,
+      "h": 614,
+      "source": "sources/os_03b7033e.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play devil's advocate"
+     ],
+     "texte": "Spiel den Advocatus Diaboli"
+    },
+    "T2": {
+     "en": [
+      "Take something you",
+      "strongly believe and argue",
+      "against it. Look for the",
+      "strongest reasons you",
+      "might be wrong, not the",
+      "weak ones. You'll start",
+      "examining your beliefs",
+      "instead of defending them",
+      "on autopilot."
+     ],
+     "texte": "Nimm etwas, woran du fest glaubst, und argumentiere dagegen. Such die stärksten Gründe, warum du falschliegen könntest, nicht die schwächsten. So prüfst du deine Überzeugungen, statt sie auf Autopilot zu verteidigen."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_06734908.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Learn basic statistics"
+     ],
+     "texte": "Lern die Grundlagen der Statistik"
+    },
+    "T2": {
+     "en": [
+      "Get comfortable with",
+      "probability, averages,",
+      "sample sizes, standard",
+      "deviation and correlation.",
+      "You'll spot misleading",
+      "numbers a lot faster, and",
+      "make more sense of"
+     ],
+     "texte": "Mach dich mit Wahrscheinlichkeit, Mittelwerten, Stichprobengröße, Standardabweichung und Korrelation vertraut. Du erkennst irreführende Zahlen viel schneller und verstehst Studien besser."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_03c1b034.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play strategy games"
+     ],
+     "texte": "Spiel Strategiespiele"
+    },
+    "T2": {
+     "en": [
+      "Play chess, Go or anything that makes you think",
+      "several moves ahead. They teach you to anticipate",
+      "consequences and decide with limited information.",
+      "It counts as studying, sort of."
+     ],
+     "texte": "Schach, Go oder alles, was dich mehrere Züge vorausdenken lässt. Du lernst, Folgen abzuschätzen und mit wenig Infos zu entscheiden. Zählt irgendwie auch als Lernen."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_013ce982.jpg",
+      "boite": [
+       0,
+       0,
+       1664,
+       2496
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Learn Bayesian reasoning"
+     ],
+     "texte": "Lern bayessches Denken"
+    },
+    "T2": {
+     "en": [
+      "Stop treating things as completely true or",
+      "completely false. Ask how likely something is given",
+      "what you know, then shift that number when new"
+     ],
+     "texte": "Hör auf, Dinge als komplett wahr oder komplett falsch zu sehen. Frag dich, wie wahrscheinlich etwas ist, und pass die Zahl an, wenn neue Belege auftauchen."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0192fd8d.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Practice the Socratic",
+      "method"
+     ],
+     "texte": "Übe die sokratische Methode"
+    },
+    "T2": {
+     "en": [
+      "Whenever you hear an interesting claim, keep asking",
+      "questions. Why is it true, what evidence supports it,",
+      "and what assumptions does it depend on? Then ask",
+      "what happens if those assumptions are wrong."
+     ],
+     "texte": "Wenn du eine spannende Behauptung hörst, frag weiter. Warum stimmt sie, welche Belege stützen sie, auf welchen Annahmen beruht sie? Dann frag, was passiert, wenn diese Annahmen falsch sind."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_22018e2c.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 215,
+      "l": 960,
+      "taille": 48,
+      "texte": "Lern kognitive Verzerrungen kennen",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 59,
+      "y": 402,
+      "l": 540,
+      "taille": 29,
+      "texte": "Dein Gehirn nimmt Abkürzungen, und manche verzerren still dein Urteil. Lern den Bestätigungsfehler, den Ankereffekt, die Verfügbarkeitsheuristik und die Sunk-Cost-Falle, damit du sie mitten im Gedanken erwischst."
+     },
+     {
+      "t": "texte",
+      "x": 59,
+      "y": 800,
+      "l": 540,
+      "taille": 29,
+      "texte": "Eine Liste mit 20 Denkfehlern zu lesen ist der beste Weg, dir 2 zu merken. Ich lerne jeden Tag in 5 Minuten etwas Neues in [[der Sophia-App]]. Heute: was der Urknall eigentlich war"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 420,
+      "l": 360,
+      "h": 700,
+      "source": "assets/sophia/de/lecon.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1150,
+      "l": 360,
+      "h": 150,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

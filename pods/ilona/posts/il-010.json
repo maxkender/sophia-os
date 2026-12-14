@@ -1,0 +1,678 @@
+{
+ "id": "il-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+  "vues": 12500,
+  "publie_le": "2026-10-14",
+  "accroche": "« qué suerte tienes de tener esa piel »"
+ },
+ "titre": {
+  "es": "« qué suerte tienes de tener esa piel »",
+  "en": "« you're so lucky to have that skin »",
+  "hu": "« de szerencsés vagy, hogy ilyen bőröd van »",
+  "sr": "« baš imaš sreće što imaš takvu kožu »",
+  "it": "« che fortuna avere una pelle così »",
+  "pt-BR": "« que sorte você tem de ter essa pele »",
+  "ro": "« ce noroc ai să ai pielea asta »"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #habitos #acne",
+  "en": "#glowup #skincare #habits #acne",
+  "hu": "#glowup #skincare #szokások #akne",
+  "sr": "#glowup #negakože #navike #akne",
+  "it": "#glowup #skincare #abitudini #acne",
+  "pt-BR": "#glowup #skincare #habitos #acne",
+  "ro": "#glowup #skincare #obiceiuri #acnee"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-6838312657276193542"
+ },
+ "notes": "Remake de son post à 12,5 k vues (14/10). Sa couverture et sa slide 2 (son visage) remplacées par des photos de la banque (une fille qui lit sur un tapis, de dos ; une silhouette en méditation sur une plage) ; la marque de son tube (slide 4) floutée, son texte effacé d'abord ; ses slides 6 et 8 (des captures de son appli de skincare) retirées, la dernière devenue la slide Calyra : une assiette de poulet et concombre de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7696455183890435361/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+   "slide": 1
+  },
+  "images/banque/fille-lecture-tapis.jpg": {
+   "source": "banque",
+   "banque": "0bea7a84-3636-4092-afd0-13598492a82d"
+  },
+  "images/source/7696455183890435361/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+   "slide": 2
+  },
+  "images/banque/silhouette-plage.jpg": {
+   "source": "banque",
+   "banque": "0ed17eab-46da-49e9-9b94-f5fff7cf1b8d"
+  },
+  "images/source/7696455183890435361/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+   "slide": 3
+  },
+  "images/source/7696455183890435361/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+   "slide": 4
+  },
+  "images/source/7696455183890435361/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+   "slide": 5
+  },
+  "images/source/7696455183890435361/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696455183890435361",
+   "slide": 7
+  },
+  "images/banque/poulet-concombre.jpg": {
+   "source": "banque",
+   "banque": "464d54b6-6c6b-42b2-91c7-3dee54074634"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7696455183890435361/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-lecture-tapis.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      144,
+      1186,
+      734,
+      162
+     ],
+     "ecrire": [
+      110,
+      1202,
+      802,
+      390
+     ],
+     "taille": 51.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "« qué suerte tienes de tener esa piel »"
+   },
+   "en": {
+    "t": "« you're so lucky to have that skin »"
+   },
+   "hu": {
+    "t": "« de szerencsés vagy, hogy ilyen bőröd van »"
+   },
+   "sr": {
+    "t": "« baš imaš sreće što imaš takvu kožu »"
+   },
+   "it": {
+    "t": "« che fortuna avere una pelle così »"
+   },
+   "pt-BR": {
+    "t": "« que sorte você tem de ter essa pele »"
+   },
+   "ro": {
+    "t": "« ce noroc ai să ai pielea asta »"
+   }
+  },
+  {
+   "image": "images/source/7696455183890435361/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/silhouette-plage.jpg",
+     "cadrage": 0.15
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      319,
+      1215,
+      441,
+      93
+     ],
+     "ecrire": [
+      285,
+      1231,
+      508,
+      321
+     ],
+     "taille": 62.6,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      214,
+      1372,
+      652,
+      107
+     ],
+     "ecrire": [
+      180,
+      1388,
+      720,
+      335
+     ],
+     "taille": 35.9,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "¿¿¿suerte???",
+    "s": "déjame contarte lo que REALMENTE funciona"
+   },
+   "en": {
+    "t": "luck???",
+    "s": "let me tell you what ACTUALLY works"
+   },
+   "hu": {
+    "t": "szerencse???",
+    "s": "hadd mondjam el, mi működik IGAZÁN"
+   },
+   "sr": {
+    "t": "sreće???",
+    "s": "da ti kažem šta STVARNO pali"
+   },
+   "it": {
+    "t": "fortuna???",
+    "s": "lascia che ti dica cosa funziona DAVVERO"
+   },
+   "pt-BR": {
+    "t": "sorte???",
+    "s": "deixa eu te contar o que REALMENTE funciona"
+   },
+   "ro": {
+    "t": "noroc???",
+    "s": "lasă-mă să-ți spun ce funcționează CU ADEVĂRAT"
+   }
+  },
+  {
+   "image": "images/source/7696455183890435361/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      272,
+      917,
+      536,
+      78
+     ],
+     "ecrire": [
+      238,
+      933,
+      604,
+      306
+     ],
+     "taille": 56.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      144,
+      1218,
+      791,
+      98
+     ],
+     "ecrire": [
+      110,
+      1234,
+      858,
+      326
+     ],
+     "taille": 31.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "dormir boca arriba",
+    "s": "evita el contacto entre tu piel y las almohadas para reducir las bacterias"
+   },
+   "en": {
+    "t": "sleeping on my back",
+    "s": "it avoids contact between your skin and the pillow to reduce bacteria"
+   },
+   "hu": {
+    "t": "a hátamon alszom",
+    "s": "így a bőröd nem ér a párnához, kevesebb a baktérium"
+   },
+   "sr": {
+    "t": "spavam na leđima",
+    "s": "izbegavaš kontakt kože sa jastukom i smanjuješ bakterije"
+   },
+   "it": {
+    "t": "dormire a pancia in su",
+    "s": "eviti il contatto tra la pelle e il cuscino per ridurre i batteri"
+   },
+   "pt-BR": {
+    "t": "dormir de barriga pra cima",
+    "s": "evita o contato da pele com o travesseiro pra reduzir as bactérias"
+   },
+   "ro": {
+    "t": "dorm pe spate",
+    "s": "eviți contactul pielii cu perna ca să reduci bacteriile"
+   }
+  },
+  {
+   "image": "images/source/7696455183890435361/4.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      208,
+      923,
+      664,
+      68
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      370,
+      500,
+      360,
+      650
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      208,
+      923,
+      664,
+      68
+     ],
+     "ecrire": [
+      174,
+      939,
+      732,
+      296
+     ],
+     "taille": 46.5,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      340,
+      1186,
+      398,
+      62
+     ],
+     "ecrire": [
+      306,
+      1202,
+      466,
+      290
+     ],
+     "taille": 29.2,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "un sérum con ácido azelaico",
+    "s": "funciona súper súper bien"
+   },
+   "en": {
+    "t": "an azelaic acid serum",
+    "s": "it works sooo well"
+   },
+   "hu": {
+    "t": "azelainsavas szérum",
+    "s": "nagyon-nagyon jól működik"
+   },
+   "sr": {
+    "t": "serum sa azelainskom kiselinom",
+    "s": "radi super super dobro"
+   },
+   "it": {
+    "t": "un siero all'acido azelaico",
+    "s": "funziona super super bene"
+   },
+   "pt-BR": {
+    "t": "um sérum com ácido azelaico",
+    "s": "funciona super super bem"
+   },
+   "ro": {
+    "t": "un ser cu acid azelaic",
+    "s": "funcționează super super bine"
+   }
+  },
+  {
+   "image": "images/source/7696455183890435361/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      200,
+      593,
+      679,
+      69
+     ],
+     "ecrire": [
+      166,
+      609,
+      746,
+      297
+     ],
+     "taille": 45.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "shots de retinol cada mañana"
+   },
+   "en": {
+    "t": "retinol shots every morning"
+   },
+   "hu": {
+    "t": "retinol shotok minden reggel"
+   },
+   "sr": {
+    "t": "retinol šotovi svako jutro"
+   },
+   "it": {
+    "t": "shot di retinolo ogni mattina"
+   },
+   "pt-BR": {
+    "t": "shots de retinol toda manhã"
+   },
+   "ro": {
+    "t": "shoturi de retinol în fiecare dimineață"
+   }
+  },
+  {
+   "image": "images/source/7696455183890435361/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      241,
+      918,
+      596,
+      86
+     ],
+     "ecrire": [
+      207,
+      934,
+      664,
+      314
+     ],
+     "taille": 53.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "a diet rich in omega-3"
+   },
+   "en": {
+    "t": "a diet rich in omega-3"
+   },
+   "hu": {
+    "t": "omega-3-ban gazdag étrend"
+   },
+   "sr": {
+    "t": "ishrana bogata omega-3"
+   },
+   "it": {
+    "t": "una dieta ricca di omega-3"
+   },
+   "pt-BR": {
+    "t": "uma dieta rica em ômega-3"
+   },
+   "ro": {
+    "t": "o dietă bogată în omega-3"
+   }
+  },
+  {
+   "image": "images/banque/poulet-concombre.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

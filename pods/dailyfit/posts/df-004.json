@@ -1,0 +1,429 @@
+{
+ "id": "df-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+  "vues": 211800,
+  "publie_le": "2026-03-20",
+  "accroche": "Hidden Bloating Habits"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+ "titre": {
+  "en": "Hidden Bloating Habits",
+  "sr": "Skrivene navike koje izazivaju nadutost",
+  "hu": "Rejtett puffasztó szokások",
+  "it": "Abitudini nascoste che gonfiano",
+  "pt-BR": "Hábitos ocultos que causam inchaço",
+  "ro": "Obiceiuri ascunse care te balonează",
+  "el": "Κρυφές συνήθειες που φουσκώνουν"
+ },
+ "legendes": {
+  "en": "Fix these small habits to reduce bloating.\n\n#bloating #guthealth #flatstomach #flatbelly",
+  "sr": "Promeni ove male navike i smanji nadutost.\n\n#nadutost #zdravljecreva #ravanstomak #stomak",
+  "hu": "Változtass ezeken az apró szokásokon, és csökkentsd a puffadást.\n\n#puffadás #bélegészség #laposhas #has",
+  "it": "Correggi queste piccole abitudini per ridurre il gonfiore.\n\n#gonfiore #saluteintestinale #panciapiatta #addomepiatto",
+  "pt-BR": "Ajuste esses pequenos hábitos pra reduzir o inchaço.\n\n#inchaço #saudeintestinal #barrigachapada #barrigalisa",
+  "ro": "Corectează aceste mici obiceiuri ca să reduci balonarea.\n\n#balonare #sanatateintestinala #abdomenplat #burtaplata",
+  "el": "Διόρθωσε αυτές τις μικρές συνήθειες για λιγότερο φούσκωμα.\n\n#φούσκωμα #υγείαεντέρου #επίπεδηκοιλιά #κοιλιά"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7504076213972699959"
+ },
+ "images": {
+  "images/source/7619260520436075796/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+   "slide": 1
+  },
+  "images/source/7619260520436075796/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+   "slide": 2
+  },
+  "images/source/7619260520436075796/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+   "slide": 3
+  },
+  "images/source/7619260520436075796/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7619260520436075796/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+   "slide": 5
+  },
+  "images/source/7619260520436075796/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7619260520436075796",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Hidden Bloating Habits » (211,8 k vues, 20/03). Ses 6 slides au pixel près, son texte noir retiré sans IA (FSR) et réécrit à ses polices (ses « + », « = » et « → » gardés). Un point ajouté au milieu (04, la slide Calyra) : « Guessing your carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (10/12).",
+ "slides": [
+  {
+   "image": "images/source/7619260520436075796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      150,
+      148,
+      780,
+      386
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 162,
+    "bas": 528,
+    "titre": {
+     "en": "Hidden Bloating Habits",
+     "sr": "Skrivene navike koje izazivaju nadutost",
+     "hu": "Rejtett puffasztó szokások",
+     "it": "Abitudini nascoste che gonfiano",
+     "pt-BR": "Hábitos ocultos que causam inchaço",
+     "ro": "Obiceiuri ascunse care te balonează",
+     "el": "Κρυφές συνήθειες που φουσκώνουν"
+    },
+    "mise": {
+     "taille": 120,
+     "largeur": 880,
+     "pas": 0.97
+    }
+   },
+   "fond": "images/fond/7619260520436075796/1.jpg"
+  },
+  {
+   "image": "images/source/7619260520436075796/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      469
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 570,
+    "numero": "01",
+    "titre": {
+     "en": "Eating too fast",
+     "sr": "Prebrzo jedenje",
+     "hu": "Túl gyors evés",
+     "it": "Mangiare troppo in fretta",
+     "pt-BR": "Comer rápido demais",
+     "ro": "Mâncatul prea repede",
+     "el": "Τρως πολύ γρήγορα"
+    },
+    "phrase": {
+     "en": "Swallowing air + poor digestion = instant bloat",
+     "sr": "Gutanje vazduha + loše varenje = trenutna nadutost",
+     "hu": "Levegőnyelés + rossz emésztés = azonnali puffadás",
+     "it": "Aria ingoiata + digestione lenta = gonfiore immediato",
+     "pt-BR": "Engolir ar + digestão ruim = inchaço na hora",
+     "ro": "Aer înghițit + digestie slabă = balonare imediată",
+     "el": "Κατάποση αέρα + κακή πέψη = άμεσο φούσκωμα"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619260520436075796/2.jpg"
+  },
+  {
+   "image": "images/source/7619260520436075796/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      599
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 700,
+    "numero": "02",
+    "titre": {
+     "en": "Drinking through a straw",
+     "sr": "Pijenje na slamku",
+     "hu": "Szívószállal ivás",
+     "it": "Bere con la cannuccia",
+     "pt-BR": "Beber de canudinho",
+     "ro": "Băutul cu paiul",
+     "el": "Πίνεις με καλαμάκι"
+    },
+    "phrase": {
+     "en": "You’re also drinking air → trapped gas",
+     "sr": "Piješ i vazduh → zarobljeni gasovi",
+     "hu": "Levegőt is iszol → bennrekedt gázok",
+     "it": "Bevi anche aria → gas intrappolato",
+     "pt-BR": "Você também bebe ar → gases presos",
+     "ro": "Bei și aer → gaze blocate",
+     "el": "Πίνεις και αέρα → παγιδευμένα αέρια"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619260520436075796/3.jpg"
+  },
+  {
+   "image": "images/source/7619260520436075796/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      559
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 660,
+    "numero": "03",
+    "titre": {
+     "en": "Chewing gum often",
+     "sr": "Česte žvakaće gume",
+     "hu": "Gyakori rágógumizás",
+     "it": "Chewing gum troppo spesso",
+     "pt-BR": "Mascar chiclete toda hora",
+     "ro": "Guma de mestecat des",
+     "el": "Τσίχλα συχνά"
+    },
+    "phrase": {
+     "en": "Triggers air intake + fake hunger signals",
+     "sr": "Unosiš vazduh + lažni signali gladi",
+     "hu": "Levegőt nyelsz + hamis éhségjelek",
+     "it": "Fa entrare aria + falsi segnali di fame",
+     "pt-BR": "Faz entrar ar + falsos sinais de fome",
+     "ro": "Aduce aer + semnale false de foame",
+     "el": "Φέρνει αέρα + ψεύτικα σήματα πείνας"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619260520436075796/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 770,
+    "numero": "04",
+    "titre": {
+     "en": "Guessing your carbs",
+     "sr": "Nagađanje ugljenih hidrata",
+     "hu": "Szénhidrát találomra",
+     "it": "Carboidrati a occhio",
+     "pt-BR": "Chutar os carboidratos",
+     "ro": "Carbohidrați pe ghicite",
+     "el": "Υδατάνθρακες στα τυφλά"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 845,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7619260520436075796/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      618
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 720,
+    "numero": "05",
+    "titre": {
+     "en": "Sitting too long after eating",
+     "sr": "Dugo sedenje posle jela",
+     "hu": "Hosszú ülés evés után",
+     "it": "Stare seduti a lungo dopo mangiato",
+     "pt-BR": "Stare sentada muito tempo após comer",
+     "ro": "Statul mult jos după masă",
+     "el": "Πολύ κάθισμα μετά το φαγητό"
+    },
+    "phrase": {
+     "en": "Food moves slower → buildup in your gut",
+     "sr": "Hrana sporije prolazi → nakupljanje u crevima",
+     "hu": "Lassabban halad az étel → felgyűlik a beleidben",
+     "it": "Il cibo si muove più lento → accumulo nell’intestino",
+     "pt-BR": "A comida anda mais devagar → acúmulo no intestino",
+     "ro": "Mâncarea se mișcă mai încet → se adună în intestin",
+     "el": "Το φαγητό κινείται πιο αργά → συσσώρευση στο έντερο"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619260520436075796/5.jpg"
+  },
+  {
+   "image": "images/source/7619260520436075796/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      529
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 630,
+    "numero": "06",
+    "titre": {
+     "en": "Eating late at night",
+     "sr": "Kasno jedenje uveče",
+     "hu": "Késő esti evés",
+     "it": "Mangiare tardi la sera",
+     "pt-BR": "Comer tarde da noite",
+     "ro": "Mâncatul târziu seara",
+     "el": "Φαγητό αργά το βράδυ"
+    },
+    "phrase": {
+     "en": "Your digestion slows down before sleep",
+     "sr": "Varenje se usporava pred spavanje",
+     "hu": "Alvás előtt lelassul az emésztés",
+     "it": "Prima di dormire la digestione rallenta",
+     "pt-BR": "A digestão fica mais lenta antes de dormir",
+     "ro": "Digestia încetinește înainte de somn",
+     "el": "Η πέψη σου επιβραδύνεται πριν τον ύπνο"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7619260520436075796/6.jpg"
+  }
+ ]
+}

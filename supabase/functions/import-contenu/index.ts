@@ -18,6 +18,7 @@ import {
   STATUTS_REPRENABLES,
   traiterImportFile,
 } from "../_shared/import_contenu.ts";
+import { POSTS_PAR_PASSAGE, traiterSuggestionsFin } from "../_shared/fin_app_suggestion.ts";
 import { scoreRelevance } from "../_shared/gemini.ts";
 import {
   etatBackfillPertinence,
@@ -47,6 +48,8 @@ import { assertAuthorised, json, messageErreur, secretCronConnu, serviceClient }
  *   { backfillPertinence: { applicationId, actif } } → rattrapage de pertinence
  *     d'une application sur le stock (jamais Sophia), drainé par les workers oisifs
  *   { etatBackfillPertinence: { applicationId } } → actif, restants, faits, erreurs
+ *   { finAppSuggerer: true } → 1079 : la suggestion de fin (vision) de 3 posts à cocher, rechaîne tant
+ *     qu'il en reste (cron fin-app-suggestions, seulement s'il reste à suggérer)
  *   { contenuId } / {} → un pas (compat)
  *   { batchId, stats: true } → progression batch
  *
@@ -83,6 +86,13 @@ Deno.serve(async (request) => {
       // Une de prise : il peut en rester d'autres, on rechaîne. Aucune : la chaîne s'arrête là.
       if (r.prise) relancer(request, { sourcesNeuves: true }, 1);
       if ((r.enfilees ?? 0) > 0) kickWorkers(request, AMORCE_WORKERS);
+      return json({ ok: true, ...r });
+    }
+
+    // 1079 : la slide de fin proposée par vision aux posts à cocher (rien n'est coché ici).
+    if (body?.finAppSuggerer) {
+      const r = await traiterSuggestionsFin(supabase);
+      if (r.pris >= POSTS_PAR_PASSAGE) relancer(request, { finAppSuggerer: true }, 1);
       return json({ ok: true, ...r });
     }
 

@@ -12,7 +12,8 @@
   "de": "hobbys für ein gehirn, das sich nie langweilt",
   "sk": "hobby pre mozog, ktorý sa nikdy nenudí",
   "sv": "hobbys för en hjärna som aldrig blir uttråkad",
-  "hu": "hobbik egy agynak, ami sosem unatkozik"
+  "hu": "hobbik egy agynak, ami sosem unatkozik",
+  "sr": "hobiji za mozak kome nikad nije dosadno"
  },
  "legendes": {
   "en": "a busy brain just needs better things to chew on. save one for tonight <3 #girlblogger #hobbies #learning #cozy #booktok",
@@ -26,7 +27,8 @@
   "de": "ein unruhiger kopf braucht nur bessere dinge zum nachdenken. speicher dir eins für heute abend <3 #girlblogger #hobbys #lernen #cozy #booktok",
   "sk": "zaneprázdnený mozog len potrebuje lepšie veci na premýšľanie. jeden si ulož na dnes večer <3 #girlblogger #hobby #ucenie #cozy #booktok",
   "sv": "en upptagen hjärna behöver bara bättre saker att tugga på. spara en till ikväll <3 #girlblogger #hobbys #lärande #cozy #booktok",
-  "hu": "egy pörgő agynak csak jobb rágnivaló kell. ments el egyet ma estére <3 #girlblogger #hobbik #tanulás #cozy #booktok"
+  "hu": "egy pörgő agynak csak jobb rágnivaló kell. ments el egyet ma estére <3 #girlblogger #hobbik #tanulás #cozy #booktok",
+  "sr": "zauzetom mozgu treba samo nešto bolje za razmišljanje. sačuvaj jedan za večeras <3 #girlblogger #hobiji #ucenje #cozy #booktok"
  },
  "musique": {
   "titre": "bleu de nuit",
@@ -104,6 +106,9 @@
    },
    "hu": {
     "titre": "hobbik egy agynak,\nami sosem\nunatkozik"
+   },
+   "sr": {
+    "titre": "hobiji za mozak\nkome nikad nije\ndosadno"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Tanulj meg rendesen egy megnyitást, például az olasz játékot, és egy hónapig játszd minden partiban.",
      "Többé nem véletlenszerűen tologatod a bábukat, és az agyad három lépéssel előre kezd gondolkodni"
+    ]
+   },
+   "sr": {
+    "titre": "1. jedno šahovsko otvaranje",
+    "paragraphes": [
+     "Nauči jedno otvaranje kako treba, recimo italijansku partiju, i igraj ga u svakoj partiji mesec dana.",
+     "Prestaneš da pomeraš figure nasumično, a mozak počne da razmišlja tri poteza unapred"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "Tarts egy ezerdarabos kirakót az asztalon egész hónapban, és rakj tíz percet, valahányszor elmész mellette.",
      "Megnyugtatja a fejedet, és a szemed mindenhol mintázatokat kezd látni"
     ]
+   },
+   "sr": {
+    "titre": "2. slagalica na stolu",
+    "paragraphes": [
+     "Drži slagalicu od hiljadu delova na stolu ceo mesec i slaži po deset minuta svaki put kad prođeš.",
+     "Smiruje glavu, a oči počnu da vide obrasce svuda"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, tudomány, a végén egy kis kvízzel.",
      "Tíz perc, és az agyamnak végre van jobb gondolnivalója, mint a telefonom"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija svake večeri",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. istorija, filozofija, nauka, sa malim kvizom posle.",
+     "Deset minuta, i moj mozak konačno ima o čemu bolje da misli od telefona"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Válassz egy hatalmas klasszikust télre, például a háború és békét, és olvass belőle esténként húsz oldalt.",
      "Esténként húsz oldal, és tavaszra végzel egy óriással"
     ]
+   },
+   "sr": {
+    "titre": "4. jedan ogroman klasik",
+    "paragraphes": [
+     "Izaberi jedan ogroman klasik za zimu, kao rat i mir, i čitaj dvadeset strana svake večeri.",
+     "Dvadeset strana po večeri, i završiš diva pre proleća"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Valahányszor eltűnődsz valamin, írd be egy kis füzetbe. vasárnap nézz utána háromnak.",
      "A kíváncsiságod többé nem tűnik el, és mindig tudod, mit olvass legközelebb"
     ]
+   },
+   "sr": {
+    "titre": "5. sveska pitanja",
+    "paragraphes": [
+     "Kad god se nešto zapitaš, zapiši to u malu svesku. u nedelju potraži tri odgovora.",
+     "Radoznalost ti više ne nestaje, i uvek znaš šta sledeće da čitaš"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

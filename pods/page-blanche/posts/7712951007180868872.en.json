@@ -1,0 +1,309 @@
+{
+ "post_id": "7712951007180868872",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_14165ea4.jpg"
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_032e018c.jpg"
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 120,
+      "l": 232,
+      "h": 232,
+      "source": "sources/os_03a46d36.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 415,
+      "l": 960,
+      "taille": 62,
+      "texte": "10/10 habits to become smart again",
+      "align": "centre",
+      "interligne": 1.18
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 600,
+      "l": 960,
+      "taille": 28,
+      "texte": "(niche edition #2)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 258,
+      "y": 722,
+      "l": 562,
+      "h": 628,
+      "source": "sources/os_027656c7.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Study a painting for 10",
+      "minutes each week."
+     ],
+     "texte": "Study a painting for 10 minutes each week."
+    },
+    "T2": {
+     "en": [
+      "Pick a painting and stare at",
+      "it for 10 minutes. Examine",
+      "the colours, composition,",
+      "tiny details, symbolism, and",
+      "the things you probably",
+      "would've missed if you",
+      "glanced at it for three",
+      "seconds."
+     ],
+     "texte": "Pick a painting and stare at it for 10 minutes. Examine the colours, composition, tiny details, symbolism, and the things you probably would've missed if you glanced at it for [[three seconds.]]"
+    },
+    "T3": {
+     "en": [
+      "It teaches you to observe."
+     ],
+     "texte": "It teaches you to observe."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_25e6cba4.jpg",
+      "boite": [
+       0,
+       0,
+       2880,
+       3840
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Keep a “stupid things”",
+      "journal"
+     ],
+     "texte": "Keep a “stupid things” journal"
+    },
+    "T2": {
+     "en": [
+      "Whenever you come across something",
+      "you don't understand, write it down. Could",
+      "be a weird fact, an unfamiliar word, or why",
+      "elephants can't fly. Write em all down and",
+      "investigate at least one question every",
+      "week."
+     ],
+     "texte": "Whenever you come across something you don't understand, write it down. Could be a weird fact, an unfamiliar word, or why elephants can't jump. Write em all down and [[investigate at least one question every week.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00b3be1d.jpg",
+      "boite": [
+       0,
+       0,
+       1184,
+       880
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Read scientific papers",
+      "occasionally"
+     ],
+     "texte": "Read scientific papers occasionally"
+    },
+    "T2": {
+     "en": [
+      "Yeah, you probably won't",
+      "know what homeostasis or",
+      "morphogenesis means, but",
+      "that's the point. Pay attention",
+      "to the research question,",
+      "methodology, findings, and",
+      "whether the conclusions",
+      "make sense. And make sure",
+      "you get your thumbs ready"
+     ],
+     "texte": "Yeah, you probably won't know what homeostasis means, but that's the point. Pay attention to the research question, methodology, findings, and whether the conclusions make sense. And get your thumbs ready because [[you'll Google like hell.]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_341721da.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Read hard books"
+     ],
+     "texte": "Read hard books"
+    },
+    "T2": {
+     "en": [
+      "Pick up books that introduce unfamiliar concepts,",
+      "challenge your assumptions, or make you pause",
+      "every three paragraphs to figure out what the hell",
+      "you just read. The Communist Manifesto was the",
+      "first hard book I read, and I had to Google what",
+      "bourgeoisie meant every 5 minutes, lol."
+     ],
+     "texte": "Pick up books that introduce unfamiliar concepts, challenge your assumptions, or make you pause every three paragraphs to figure out what you just read. The Communist Manifesto was the first hard book I read, and I had to Google what bourgeoisie meant [[every 5 minutes]], lol."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04f592c7.jpg",
+      "boite": [
+       0,
+       0,
+       832,
+       1248
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Play strategy games"
+     ],
+     "texte": "Play strategy games"
+    },
+    "T2": {
+     "en": [
+      "If you're gonna have fun, at least get smarter when",
+      "you're at it. Play more chess, Go, bridge, or anything",
+      "that forces you to think several moves ahead. They",
+      "teach you to anticipate consequences, recognise",
+      "patterns, and consider possibilities before making",
+      "decisions."
+     ],
+     "texte": "If you're gonna have fun, at least get smarter while you're at it. Play chess, Go, bridge, or anything that forces you to think several moves ahead. They teach you to [[anticipate consequences]], recognise patterns, and consider possibilities before deciding."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1098d754.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "Microdose knowledge",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 352,
+      "l": 520,
+      "taille": 29,
+      "texte": "You probably have dozens of things you've been curious about but never got around to learning: ancient civilizations, quantum physics, how octopuses think."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 520,
+      "taille": 29,
+      "texte": "The problem is that learning something usually means digging through hours of videos and articles."
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 960,
+      "l": 520,
+      "taille": 29,
+      "texte": "Mine is a 5-minute lesson a day on [[the Sophia app.]] Today: why the Renaissance started in Italy."
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 420,
+      "l": 370,
+      "h": 710,
+      "source": "assets/sophia/en/lecon.jpg"
+     },
+     {
+      "t": "image",
+      "x": 640,
+      "y": 1160,
+      "l": 350,
+      "h": 140,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

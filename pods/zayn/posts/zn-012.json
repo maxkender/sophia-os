@@ -1,0 +1,1481 @@
+{
+ "id": "zn-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7708179165664628001",
+  "vues": 108400,
+  "publie_le": "2026-11-14",
+  "accroche": "How to Fix Body Asymmetry"
+ },
+ "titre": {
+  "en": "Exercises for a balanced body: legs, core, face, back",
+  "hu": "Gyakorlatok a kiegyensúlyozott testért: láb, törzs, arc, hát",
+  "sr": "Vežbe za uravnoteženo telo: noge, core, lice, leđa",
+  "it": "Esercizi per un corpo equilibrato: gambe, core, viso, schiena",
+  "ro": "Exerciții pentru un corp echilibrat: picioare, core, față, spate",
+  "pt-BR": "Exercícios para um corpo equilibrado: pernas, core, rosto, costas",
+  "tr": "Dengeli bir vücut için egzersizler: bacak, core, yüz, sırt"
+ },
+ "legendes": {
+  "en": "Train both sides the same way. Save this routine 💪 #calisthenics #posture #mobility #stretching #workout",
+  "hu": "Edzd mindkét oldalt ugyanúgy. Mentsd el ezt a rutint 💪 #kalisztenika #testtartas #mobilitas #nyujtas #edzes",
+  "sr": "Treniraj obe strane jednako. Sačuvaj ovu rutinu 💪 #kalistenika #drzanje #mobilnost #istezanje #trening",
+  "it": "Allena entrambi i lati allo stesso modo. Salva la routine 💪 #calisthenics #postura #mobilita #stretching #allenamento",
+  "ro": "Antrenează ambele părți la fel. Salvează rutina 💪 #calistenie #postura #mobilitate #stretching #antrenament",
+  "pt-BR": "Treina os dois lados do mesmo jeito. Salva essa rotina 💪 #calistenia #postura #mobilidade #alongamento #treino",
+  "tr": "İki tarafı da aynı şekilde çalıştır. Bu rutini kaydet 💪 #kalistenik #duruş #mobilite #esneme #antrenman"
+ },
+ "musique": {
+  "titre": "الصوت الأصلي",
+  "url": "https://www.tiktok.com/music/-7375115699137612577"
+ },
+ "notes": "Son diaporama « How to Fix Body Asymmetry » (14/11, 108,4 k vues, 3e de « Posts prouvés à refaire »), SANS IA : sa couverture (asymétrique / symétrique, ses 7 étiquettes) et ses 4 planches (jambes, gainage, visage, dos) au pixel près, son personnage compris ; titres (Inter Black), étiquettes et noms d'exercices (Inter Bold) effacés et réécrits. Règle du conseil risqué (AGENT.md) : « How to Fix Body Asymmetry » (une promesse de corriger le corps, jusqu'à la longueur des jambes) devient « Exercises for a Balanced Body », même thème, sans promesse. Sa slide 4 « USE MAXED AI » (appli concurrente) est remplacée, à la même place (4e), par la page Calyra de zn-004. Traduit à la main dans les 7 langues du palier 1.",
+ "images": {
+  "images/source/7708179165664628001/1.jpg": {
+   "source": "sa slide 1 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7708179165664628001",
+   "slide": 1
+  },
+  "images/source/7708179165664628001/2.jpg": {
+   "source": "sa slide 2 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7708179165664628001",
+   "slide": 2
+  },
+  "images/source/7708179165664628001/3.jpg": {
+   "source": "sa slide 3 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7708179165664628001",
+   "slide": 3
+  },
+  "images/source/7708179165664628001/5.jpg": {
+   "source": "sa slide 5 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7708179165664628001",
+   "slide": 5
+  },
+  "images/source/7708179165664628001/6.jpg": {
+   "source": "sa slide 6 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7708179165664628001",
+   "slide": 6
+  },
+  "images/source/7706675661141708064/5.jpg": {
+   "source": "sa slide 5 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708179165664628001/1.jpg",
+   "zones": [
+    {
+     "id": "x_l1",
+     "type": "efface",
+     "box": [
+      262,
+      4,
+      578,
+      116
+     ]
+    },
+    {
+     "id": "x_l2",
+     "type": "efface",
+     "box": [
+      88,
+      118,
+      920,
+      114
+     ]
+    },
+    {
+     "id": "x_h1",
+     "type": "efface",
+     "box": [
+      195,
+      252,
+      319,
+      58
+     ]
+    },
+    {
+     "id": "x_h2",
+     "type": "efface",
+     "box": [
+      697,
+      252,
+      294,
+      59
+     ]
+    },
+    {
+     "id": "x_fa",
+     "type": "efface",
+     "box": [
+      25,
+      399,
+      174,
+      67
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_us",
+     "type": "efface",
+     "box": [
+      26,
+      542,
+      160,
+      62
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_sc",
+     "type": "efface",
+     "box": [
+      50,
+      685,
+      95,
+      62
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_ua",
+     "type": "efface",
+     "box": [
+      42,
+      813,
+      122,
+      61
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_pt",
+     "type": "efface",
+     "box": [
+      59,
+      935,
+      93,
+      63
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_hh",
+     "type": "efface",
+     "box": [
+      29,
+      1054,
+      160,
+      95
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "x_ll",
+     "type": "efface",
+     "box": [
+      21,
+      1294,
+      156,
+      93
+     ],
+     "efface": "masque",
+     "couleur": "sombre"
+    },
+    {
+     "id": "l1",
+     "type": "titre",
+     "box": [
+      40,
+      24,
+      1000,
+      96
+     ],
+     "taille": 94,
+     "efface": "aucun"
+    },
+    {
+     "id": "l2",
+     "type": "titre",
+     "box": [
+      40,
+      122,
+      1000,
+      98
+     ],
+     "taille": 94,
+     "efface": "aucun"
+    },
+    {
+     "id": "h1",
+     "type": "gras",
+     "box": [
+      110,
+      256,
+      490,
+      50
+     ],
+     "taille": 46,
+     "efface": "aucun"
+    },
+    {
+     "id": "h2",
+     "type": "gras",
+     "box": [
+      600,
+      256,
+      470,
+      50
+     ],
+     "taille": 46,
+     "efface": "aucun"
+    },
+    {
+     "id": "fa",
+     "type": "gras",
+     "box": [
+      23,
+      400,
+      178,
+      65
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "us",
+     "type": "gras",
+     "box": [
+      24,
+      543,
+      164,
+      60
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "sc",
+     "type": "gras",
+     "box": [
+      48,
+      686,
+      99,
+      60
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "ua",
+     "type": "gras",
+     "box": [
+      40,
+      814,
+      126,
+      59
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "pt",
+     "type": "gras",
+     "box": [
+      57,
+      936,
+      97,
+      61
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "hh",
+     "type": "gras",
+     "box": [
+      27,
+      1055,
+      164,
+      93
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "ll",
+     "type": "gras",
+     "box": [
+      19,
+      1295,
+      160,
+      91
+     ],
+     "taille": 28,
+     "pas": 1.04,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "l1": "Exercises for a",
+    "l2": "Balanced Body",
+    "h1": "Asymmetrical",
+    "h2": "Symmetrical",
+    "fa": "Face\nAsymmetry",
+    "us": "Uneven\nShoulders",
+    "sc": "Spinal\nCurve",
+    "ua": "Uneven\nAbs",
+    "pt": "Pelvic\nTilt",
+    "hh": "Hip\nHeight\nDifference",
+    "ll": "Leg\nLength\nDifference"
+   },
+   "hu": {
+    "l1": "Gyakorlatok a",
+    "l2": "kiegyensúlyozott testért",
+    "h1": "Aszimmetrikus",
+    "h2": "Szimmetrikus",
+    "fa": "Arc-\naszimmetria",
+    "us": "Egyenetlen\nvállak",
+    "sc": "Gerinc-\ngörbület",
+    "ua": "Egyenetlen\nhas",
+    "pt": "Medence-\nbillenés",
+    "hh": "Eltérő\ncsípő-\nmagasság",
+    "ll": "Eltérő\nláb-\nhossz"
+   },
+   "sr": {
+    "l1": "Vežbe za",
+    "l2": "uravnoteženo telo",
+    "h1": "Asimetrično",
+    "h2": "Simetrično",
+    "fa": "Asimetrija\nlica",
+    "us": "Neravna\nramena",
+    "sc": "Krivina\nkičme",
+    "ua": "Neravni\nstomak",
+    "pt": "Nagib\nkarlice",
+    "hh": "Razlika u\nvisini\nkukova",
+    "ll": "Razlika u\ndužini\nnogu"
+   },
+   "it": {
+    "l1": "Esercizi per un",
+    "l2": "corpo equilibrato",
+    "h1": "Asimmetrico",
+    "h2": "Simmetrico",
+    "fa": "Asimmetria\ndel viso",
+    "us": "Spalle\nirregolari",
+    "sc": "Curva\nspinale",
+    "ua": "Addominali\nirregolari",
+    "pt": "Bacino\ninclinato",
+    "hh": "Fianchi\na diversa\naltezza",
+    "ll": "Gambe\ndi diversa\nlunghezza"
+   },
+   "ro": {
+    "l1": "Exerciții pentru",
+    "l2": "un corp echilibrat",
+    "h1": "Asimetric",
+    "h2": "Simetric",
+    "fa": "Asimetria\nfeței",
+    "us": "Umeri\ninegali",
+    "sc": "Curbura\ncoloanei",
+    "ua": "Abdomen\ninegal",
+    "pt": "Bazin\nînclinat",
+    "hh": "Șolduri\nla înălțimi\ndiferite",
+    "ll": "Picioare\nde lungimi\ndiferite"
+   },
+   "pt-BR": {
+    "l1": "Exercícios para",
+    "l2": "um corpo equilibrado",
+    "h1": "Assimétrico",
+    "h2": "Simétrico",
+    "fa": "Assimetria\nfacial",
+    "us": "Ombros\ndesnivelados",
+    "sc": "Curva da\ncoluna",
+    "ua": "Abdômen\ndesigual",
+    "pt": "Pelve\ninclinada",
+    "hh": "Quadril\ncom altura\ndiferente",
+    "ll": "Pernas\ncom tamanho\ndiferente"
+   },
+   "tr": {
+    "l1": "Dengeli bir vücut",
+    "l2": "için egzersizler",
+    "h1": "Asimetrik",
+    "h2": "Simetrik",
+    "fa": "Yüz\nasimetrisi",
+    "us": "Dengesiz\nomuzlar",
+    "sc": "Omurga\neğriliği",
+    "ua": "Dengesiz\nkarın",
+    "pt": "Pelvik\neğim",
+    "hh": "Kalça\nyüksekliği\nfarkı",
+    "ll": "Bacak\nuzunluğu\nfarkı"
+   }
+  },
+  {
+   "image": "images/source/7708179165664628001/2.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      343,
+      7,
+      395,
+      172
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      81,
+      554,
+      384,
+      53
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      603,
+      553,
+      394,
+      53
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      113,
+      1116,
+      310,
+      49
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      591,
+      1118,
+      391,
+      44
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      14,
+      960,
+      128
+     ],
+     "taille": 124,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      18,
+      556,
+      510,
+      49
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      545,
+      555,
+      510,
+      49
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      13,
+      1118,
+      510,
+      45
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      532,
+      1120,
+      510,
+      40
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Legs",
+    "e1": "Hip Flexor Stretch",
+    "e2": "Hamstring Stretch",
+    "e3": "Quad Stretch",
+    "e4": "Adductor Stretch"
+   },
+   "hu": {
+    "t": "Lábak",
+    "e1": "Csípőhajlító-nyújtás",
+    "e2": "Combhajlító-nyújtás",
+    "e3": "Combfeszítő-nyújtás",
+    "e4": "Adduktor-nyújtás"
+   },
+   "sr": {
+    "t": "Noge",
+    "e1": "Istezanje pregibača kuka",
+    "e2": "Istezanje zadnje lože",
+    "e3": "Istezanje kvadricepsa",
+    "e4": "Istezanje aduktora"
+   },
+   "it": {
+    "t": "Gambe",
+    "e1": "Allungamento flessori",
+    "e2": "Allungamento femorali",
+    "e3": "Allungamento quadricipiti",
+    "e4": "Allungamento adduttori"
+   },
+   "ro": {
+    "t": "Picioare",
+    "e1": "Întinderea flexorilor",
+    "e2": "Întinderea ischiogambierilor",
+    "e3": "Întinderea cvadricepsului",
+    "e4": "Întinderea adductorilor"
+   },
+   "pt-BR": {
+    "t": "Pernas",
+    "e1": "Alongamento do flexor",
+    "e2": "Alongamento posterior",
+    "e3": "Alongamento de quadríceps",
+    "e4": "Alongamento de adutores"
+   },
+   "tr": {
+    "t": "Bacaklar",
+    "e1": "Kalça fleksör esnemesi",
+    "e2": "Arka bacak esnemesi",
+    "e3": "Ön bacak esnemesi",
+    "e4": "Addüktör esnemesi"
+   }
+  },
+  {
+   "image": "images/source/7708179165664628001/3.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      334,
+      8,
+      413,
+      148
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      219,
+      534,
+      152,
+      47
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      668,
+      533,
+      260,
+      57
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      93,
+      1022,
+      424,
+      59
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      649,
+      1022,
+      351,
+      50
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      14,
+      960,
+      128
+     ],
+     "taille": 124,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      40,
+      536,
+      510,
+      43
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      543,
+      535,
+      510,
+      53
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      50,
+      1024,
+      510,
+      55
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      564,
+      1024,
+      510,
+      46
+     ],
+     "taille": 40,
+     "pas": 1.04,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Core",
+    "e1": "Plank",
+    "e2": "Leg Raises",
+    "e3": "Bicycle Crunches",
+    "e4": "Russian Twist"
+   },
+   "hu": {
+    "t": "Törzs",
+    "e1": "Plank",
+    "e2": "Lábemelés",
+    "e3": "Bicikliző hasprés",
+    "e4": "Orosz csavar"
+   },
+   "sr": {
+    "t": "Core",
+    "e1": "Plank",
+    "e2": "Podizanje nogu",
+    "e3": "Bicikl kranč",
+    "e4": "Ruski tvist"
+   },
+   "it": {
+    "t": "Core",
+    "e1": "Plank",
+    "e2": "Sollevamento gambe",
+    "e3": "Crunch bicicletta",
+    "e4": "Russian twist"
+   },
+   "ro": {
+    "t": "Core",
+    "e1": "Planșă",
+    "e2": "Ridicări de picioare",
+    "e3": "Abdomene bicicletă",
+    "e4": "Răsuciri rusești"
+   },
+   "pt-BR": {
+    "t": "Core",
+    "e1": "Prancha",
+    "e2": "Elevação de pernas",
+    "e3": "Abdominal bicicleta",
+    "e4": "Rotação russa"
+   },
+   "tr": {
+    "t": "Core",
+    "e1": "Plank",
+    "e2": "Bacak kaldırma",
+    "e3": "Bisiklet crunch",
+    "e4": "Rus twist"
+   }
+  },
+  {
+   "image": "images/source/7706675661141708064/5.jpg",
+   "zones": [
+    {
+     "id": "x_i1",
+     "type": "efface",
+     "box": [
+      16,
+      688,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i2",
+     "type": "efface",
+     "box": [
+      16,
+      1010,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i3",
+     "type": "efface",
+     "box": [
+      14,
+      1328,
+      256,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_titre",
+     "type": "efface",
+     "box": [
+      30,
+      9,
+      770,
+      310
+     ]
+    },
+    {
+     "id": "x_logo",
+     "type": "efface",
+     "box": [
+      812,
+      2,
+      240,
+      262
+     ]
+    },
+    {
+     "id": "x_lien",
+     "type": "efface",
+     "box": [
+      300,
+      316,
+      480,
+      80
+     ]
+    },
+    {
+     "id": "x_tel",
+     "type": "efface",
+     "box": [
+      282,
+      392,
+      600,
+      1220
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "grand",
+     "box": [
+      40,
+      60,
+      740,
+      106
+     ],
+     "efface": "aucun",
+     "taille": 106
+    },
+    {
+     "id": "t2",
+     "type": "grand",
+     "box": [
+      40,
+      194,
+      740,
+      112
+     ],
+     "couleur": "bleu",
+     "efface": "aucun",
+     "taille": 118
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      838,
+      22,
+      172,
+      172
+     ]
+    },
+    {
+     "id": "nom",
+     "type": "grand",
+     "box": [
+      815,
+      199,
+      230,
+      56
+     ],
+     "taille": 52,
+     "couleur": "bleu",
+     "efface": "aucun"
+    },
+    {
+     "id": "avec",
+     "type": "grand",
+     "box": [
+      200,
+      324,
+      680,
+      64
+     ],
+     "taille": 62,
+     "efface": "aucun"
+    },
+    {
+     "id": "i1",
+     "type": "grand",
+     "box": [
+      12,
+      684,
+      268,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i2",
+     "type": "grand",
+     "box": [
+      10,
+      1006,
+      272,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i3",
+     "type": "grand",
+     "box": [
+      10,
+      1324,
+      276,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      414,
+      560,
+      1185
+     ]
+    }
+   ],
+   "en": {
+    "t1": "TRACK",
+    "t2": "YOUR MEALS",
+    "nom": "CALYRA",
+    "avec": "WITH THE CALYRA APP",
+    "i1": "SNAP YOUR\nPLATE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "DAILY\nMEAL LOG",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "KÖVESD",
+    "t2": "AZ ÉTKEZÉSEID",
+    "nom": "CALYRA",
+    "avec": "A CALYRA ALKALMAZÁSSAL",
+    "i1": "FOTÓZD LE\nA TÁNYÉRT",
+    "i2": "KALÓRIA\nÉS MAKRÓK",
+    "i3": "NAPI\nÉTKEZÉSNAPLÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "PRATI",
+    "t2": "SVOJE OBROKE",
+    "nom": "CALYRA",
+    "avec": "SA APLIKACIJOM CALYRA",
+    "i1": "SLIKAJ\nTANJIR",
+    "i2": "KALORIJE\nI MAKROI",
+    "i3": "DNEVNIK\nOBROKA",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "TIENI TRACCIA",
+    "t2": "DEI TUOI PASTI",
+    "nom": "CALYRA",
+    "avec": "CON L'APP CALYRA",
+    "i1": "FOTOGRAFA\nIL PIATTO",
+    "i2": "CALORIE\nE MACRO",
+    "i3": "DIARIO\nDEI PASTI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "URMĂREȘTE",
+    "t2": "CE MĂNÂNCI",
+    "nom": "CALYRA",
+    "avec": "CU APLICAȚIA CALYRA",
+    "i1": "FOTOGRAFIAZĂ\nFARFURIA",
+    "i2": "CALORII\nȘI MACRO",
+    "i3": "JURNAL\nDE MESE",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "ACOMPANHE",
+    "t2": "SUAS REFEIÇÕES",
+    "nom": "CALYRA",
+    "avec": "COM O APP CALYRA",
+    "i1": "FOTOGRAFE\nO PRATO",
+    "i2": "CALORIAS\nE MACROS",
+    "i3": "DIÁRIO DE\nREFEIÇÕES",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "ÖĞÜNLERİNİ",
+    "t2": "TAKİP ET",
+    "nom": "CALYRA",
+    "avec": "CALYRA UYGULAMASIYLA",
+    "i1": "TABAĞININ\nFOTOĞRAFINI ÇEK",
+    "i2": "KALORİ\nVE MAKROLAR",
+    "i3": "GÜNLÜK\nÖĞÜN KAYDI",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708179165664628001/5.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      349,
+      9,
+      390,
+      132
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      129,
+      531,
+      314,
+      97
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      659,
+      530,
+      290,
+      97
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      121,
+      1053,
+      335,
+      97
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      640,
+      1055,
+      322,
+      95
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      16,
+      960,
+      120
+     ],
+     "taille": 116,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      31,
+      533,
+      510,
+      93
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      549,
+      532,
+      510,
+      93
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      34,
+      1055,
+      510,
+      93
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      546,
+      1057,
+      510,
+      91
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Face",
+    "e1": "Neck Stretch\n(Upward)",
+    "e2": "Neck Twist\n(Side to Side)",
+    "e3": "Cheek Stretch\n(Inflate & Hold)",
+    "e4": "Jaw Stretch\n(Open & Hold)"
+   },
+   "hu": {
+    "t": "Arc",
+    "e1": "Nyaknyújtás\n(felfelé)",
+    "e2": "Nyakfordítás\n(jobbra-balra)",
+    "e3": "Arcnyújtás\n(felfújva tartsd)",
+    "e4": "Állkapocs-nyújtás\n(nyitva tartsd)"
+   },
+   "sr": {
+    "t": "Lice",
+    "e1": "Istezanje vrata\n(nagore)",
+    "e2": "Okret vrata\n(levo-desno)",
+    "e3": "Istezanje obraza\n(naduj i drži)",
+    "e4": "Istezanje vilice\n(otvori i drži)"
+   },
+   "it": {
+    "t": "Viso",
+    "e1": "Allungamento collo\n(verso l'alto)",
+    "e2": "Rotazione del collo\n(da lato a lato)",
+    "e3": "Guance\n(gonfia e tieni)",
+    "e4": "Mascella\n(apri e tieni)"
+   },
+   "ro": {
+    "t": "Față",
+    "e1": "Întinderea gâtului\n(în sus)",
+    "e2": "Rotirea gâtului\n(stânga-dreapta)",
+    "e3": "Obrajii\n(umflă și ține)",
+    "e4": "Maxilarul\n(deschide și ține)"
+   },
+   "pt-BR": {
+    "t": "Rosto",
+    "e1": "Pescoço\n(para cima)",
+    "e2": "Giro do pescoço\n(lado a lado)",
+    "e3": "Bochechas\n(encha e segure)",
+    "e4": "Mandíbula\n(abra e segure)"
+   },
+   "tr": {
+    "t": "Yüz",
+    "e1": "Boyun esnemesi\n(yukarı)",
+    "e2": "Boyun çevirme\n(sağa sola)",
+    "e3": "Yanak esnemesi\n(şişir ve tut)",
+    "e4": "Çene esnemesi\n(aç ve tut)"
+   }
+  },
+  {
+   "image": "images/source/7708179165664628001/6.jpg",
+   "zones": [
+    {
+     "id": "x_t",
+     "type": "efface",
+     "box": [
+      326,
+      3,
+      443,
+      148
+     ]
+    },
+    {
+     "id": "x_1",
+     "type": "efface",
+     "box": [
+      147,
+      522,
+      296,
+      99
+     ]
+    },
+    {
+     "id": "x_2",
+     "type": "efface",
+     "box": [
+      633,
+      523,
+      386,
+      99
+     ]
+    },
+    {
+     "id": "x_3",
+     "type": "efface",
+     "box": [
+      90,
+      1039,
+      433,
+      106
+     ]
+    },
+    {
+     "id": "x_4",
+     "type": "efface",
+     "box": [
+      671,
+      1039,
+      295,
+      98
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      10,
+      960,
+      138
+     ],
+     "taille": 132,
+     "efface": "aucun"
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      40,
+      524,
+      510,
+      95
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      564,
+      525,
+      510,
+      95
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      52,
+      1041,
+      510,
+      102
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    },
+    {
+     "id": "e4",
+     "type": "gras",
+     "box": [
+      564,
+      1041,
+      510,
+      94
+     ],
+     "taille": 42,
+     "pas": 1.04,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "t": "Back",
+    "e1": "Child’s Pose\n(Lat Stretch)",
+    "e2": "Cat-Cow Stretch\n(Spine Mobility)",
+    "e3": "Thoracic Rotation\n(Upper Back)",
+    "e4": "Cross-Body\nLat Stretch"
+   },
+   "hu": {
+    "t": "Hát",
+    "e1": "Gyermekpóz\n(széles hátizom)",
+    "e2": "Macska-tehén\n(gerincmobilitás)",
+    "e3": "Háti rotáció\n(felső hát)",
+    "e4": "Keresztirányú\nhátizom-nyújtás"
+   },
+   "sr": {
+    "t": "Leđa",
+    "e1": "Poza deteta\n(latisimus)",
+    "e2": "Mačka-krava\n(pokretljivost kičme)",
+    "e3": "Rotacija grudnog dela\n(gornji deo leđa)",
+    "e4": "Istezanje leđa\npreko tela"
+   },
+   "it": {
+    "t": "Schiena",
+    "e1": "Posizione del bambino\n(dorsali)",
+    "e2": "Gatto-mucca\n(mobilità spinale)",
+    "e3": "Rotazione toracica\n(parte alta della schiena)",
+    "e4": "Allungamento dorsali\na braccio incrociato"
+   },
+   "ro": {
+    "t": "Spate",
+    "e1": "Poziția copilului\n(dorsali)",
+    "e2": "Pisică-vacă\n(mobilitatea coloanei)",
+    "e3": "Rotație toracică\n(spatele superior)",
+    "e4": "Întinderea dorsalilor\npeste corp"
+   },
+   "pt-BR": {
+    "t": "Costas",
+    "e1": "Postura da criança\n(dorsais)",
+    "e2": "Gato-vaca\n(mobilidade da coluna)",
+    "e3": "Rotação torácica\n(parte alta das costas)",
+    "e4": "Alongamento de dorsal\ncruzado"
+   },
+   "tr": {
+    "t": "Sırt",
+    "e1": "Çocuk pozu\n(kanat kası)",
+    "e2": "Kedi-inek\n(omurga mobilitesi)",
+    "e3": "Torasik rotasyon\n(üst sırt)",
+    "e4": "Çapraz kanat kası\nesnemesi"
+   }
+  }
+ ]
+}

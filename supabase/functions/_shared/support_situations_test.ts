@@ -1,7 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import { detecterCasMellow } from "./mellow_bot.ts";
-import { estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "./support_situations.ts";
+import { estReactiver2eCompte, estRienPrevu, estSuppressionCompte, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS, texteSuppressionCompte } from "./support_situations.ts";
 
 const cle = (m: string) => situationFixe(m)?.cle ?? null;
 
@@ -42,6 +42,15 @@ Deno.test("Ruul, test de l'app, avis, nom du compte", () => {
   assertEquals(cle("I've done one more additional work for you which is the testing the app."), "test_app");
   assertEquals(cle("Will I get a good review in upwork, if I end my contract first week"), "bon_avis");
   assertEquals(cle("Could you please change the name on my account? I've been assigned a feminine name"), "nom_compte");
+});
+
+Deno.test("handle_pris (12/12) : TikTok refuse le @ donné, ce n'est pas un changement de persona", () => {
+  assertEquals(cle("Hello, i can't change name on dasboard and tik tok. It has to be the same but on the tik tok is @antonio79527, and on the dasboard is @antonio79. Can you please change the name into @antonio79527"), "handle_pris");
+  assertEquals(cle("Hi, I cant change the username provided. Please advise how can I handle."), "handle_pris");
+  assertEquals(cle("I was not able to get in because the name i was given was not accepted"), "handle_pris");
+  assertEquals(cle("The username is already taken on TikTok"), "handle_pris");
+  assertEquals(cle("Could you please change the name on my account? I've been assigned a feminine name"), "nom_compte");
+  assertEquals(cle("Can I rename the persona to a male name?"), "nom_compte");
 });
 
 Deno.test("pas de faux positif", () => {
@@ -174,4 +183,24 @@ Deno.test("09/12 : le numéro fiscal de Mellow garde sa règle (jamais la répon
   assertEquals(detecterCasMellow("What is my tax number for Mellow?"), "numero_fiscal");
   assertEquals(detecterCasMellow("Which tax ID do I enter in Mellow?"), "numero_fiscal");
   assertEquals(detecterCasMellow("Mellow asks for my TIN, what do I put? I don't want to pay taxes twice"), "numero_fiscal");
+});
+
+Deno.test("« Delete my account » (10/12) : chaleureux, la fin confirmée, la raison demandée", async () => {
+  const { estDemandeArret } = await import("./support_regles.ts");
+  for (const m of ["Please delete my account", "Hi, can you delete my account?", "I want to close my profile", "remove me from your dashboard please", "Hesabımı sil lütfen", "Quiero eliminar mi cuenta"]) {
+    assert(estSuppressionCompte(m), m);
+  }
+  // Les messages qui ne demandent pas la suppression de son compte.
+  for (const m of ["Should I delete the post with the wrong sound?", "My TikTok account was deleted", "How do I close the app?"]) {
+    assert(!estSuppressionCompte(m), m);
+  }
+  // La fin elle-même passe toujours par la demande d'arrêt.
+  assert(estDemandeArret("Please delete my account"));
+  const t = texteSuppressionCompte("Your account is now closed and our collaboration ends today. Your last week will of course be paid on Monday, Dec 14.");
+  assert(t.startsWith("Of course, and thank you"));
+  assert(t.includes("Your account is now closed"));
+  assert(t.endsWith("could you tell us in a few words why you're leaving? It really helps us improve."));
+  assert(!/\b(bot|ai|automat)/i.test(t));
+  // Jamais une situation fixe qui fermerait sans la vraie fin.
+  assertEquals(situationFixe("Please delete my account"), null);
 });

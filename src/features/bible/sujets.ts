@@ -18,6 +18,8 @@ export interface SujetRecherche {
   consigne: string | null;
   /** Vide : toutes les langues, au choix de l'agent. */
   langues: string[];
+  /** 10/12 (Max) : le label choisi pour la recherche ; l'éclaireur cherche des comptes qui collent à son app. */
+  labelId?: string | null;
   labelNom: string | null;
   budgetUsd: number;
   cartesMax: number;
@@ -49,6 +51,17 @@ export interface NouveauSujet {
   langues: string;
   budgetUsd: number | null;
   cartesMax: number | null;
+  /** 10/12 (Max) : un label précis (vide : tous). */
+  labelId?: string | null;
+}
+
+export interface LabelChoix { id: string; nom: string }
+
+/** Les labels qu'on peut donner à un sujet, par ordre alphabétique. */
+export async function lireLabelsSujet(): Promise<LabelChoix[]> {
+  const { data, error } = await supabase.from("labels").select("id, nom").order("nom");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { id: string; nom: string }[]).map((l) => ({ id: String(l.id), nom: String(l.nom) }));
 }
 
 const nombre = (v: unknown): number => (typeof v === "number" ? v : Number(v ?? 0) || 0);
@@ -56,7 +69,7 @@ const nombre = (v: unknown): number => (typeof v === "number" ? v : Number(v ?? 
 export async function lireSujets(): Promise<SujetRecherche[]> {
   const { data, error } = await supabase
     .from("sources_sujets")
-    .select("id, sujet, consigne, langues, budget_usd, cartes_max, jour, statut, agent, pris_le, fait_le, compte_rendu, created_at, labels(nom), sources_recherches(cout_usd), sources_candidats(statut)")
+    .select("id, sujet, consigne, langues, label_id, budget_usd, cartes_max, jour, statut, agent, pris_le, fait_le, compte_rendu, created_at, labels(nom), sources_recherches(cout_usd), sources_candidats(statut)")
     .order("created_at", { ascending: false })
     .limit(60);
   if (error) throw new Error(error.message);
@@ -66,6 +79,7 @@ export async function lireSujets(): Promise<SujetRecherche[]> {
     sujet: String(l.sujet),
     consigne: (l.consigne as string | null) ?? null,
     langues: (l.langues as string[] | null) ?? [],
+    labelId: (l.label_id as string | null) ?? null,
     labelNom: l.labels?.nom ?? null,
     budgetUsd: nombre(l.budget_usd),
     cartesMax: nombre(l.cartes_max),
@@ -96,7 +110,7 @@ export function lireLangues(texte: string): string[] {
 /** Ce qui empêche d'envoyer le sujet, ou `null` s'il est bon. */
 export function erreurSujet(n: NouveauSujet): string | null {
   const s = n.sujet.trim();
-  if (s.length < 3) return "Écris le sujet en quelques mots.";
+  if (s.length < 3 && !(s.length === 0 && n.labelId)) return "Écris le sujet en quelques mots, ou choisis seulement un label.";
   if (s.length > 200) return "Le sujet tient en 200 caractères : le détail va dans la consigne.";
   if (n.consigne.length > 4000) return "La consigne est trop longue (4 000 caractères au plus).";
   if (n.budgetUsd !== null && !(n.budgetUsd > 0 && n.budgetUsd <= 50)) return "Le budget d'un sujet va de 1 à 50 $.";
@@ -104,14 +118,37 @@ export function erreurSujet(n: NouveauSujet): string | null {
   return null;
 }
 
+/**
+ * 10/12 (Max) : « lancer une recherche sur un label, sans explication ni rien ». Un label sans sujet : l'OS écrit
+ * la consigne (1056, `sources_sujet_label`) avec nos comptes du label, ses modèles, son app et ses langues ;
+ * l'éclaireur comprend le label en les regardant.
+ */
+export const surLabelSeul = (n: NouveauSujet): boolean => n.sujet.trim() === "" && !!n.labelId;
+
+/** 10/12 (Max) : « je veux 2 nouveaux comptes sur alpha_male » : le nombre de comptes se choisit dans un menu. */
+export const NOMBRES_COMPTES = [1, 2, 3, 5, 10, 15, 20, 30] as const;
+
+/** Sans budget écrit, un sujet de quelques comptes ne réserve pas 12 $ : 2,50 $ par compte demandé (3 $ au moins). */
+export function budgetParDefaut(n: NouveauSujet): number | null {
+  if (n.budgetUsd !== null) return n.budgetUsd;
+  if (n.cartesMax === null) return null;
+  return Math.min(50, Math.max(3, n.cartesMax * 2.5));
+}
+
 export async function ajouterSujet(n: NouveauSujet): Promise<void> {
   const erreur = erreurSujet(n);
   if (erreur) throw new Error(erreur);
+  if (surLabelSeul(n)) {
+    const { error } = await supabase.rpc("sources_sujet_label", { p_label: n.labelId, p_budget: budgetParDefaut(n), p_cartes: n.cartesMax });
+    if (error) throw new Error(error.message);
+    return;
+  }
   const { error } = await supabase.rpc("sources_sujet_ajouter", {
     p_sujet: n.sujet.trim(),
     p_consigne: n.consigne.trim() || null,
     p_langues: lireLangues(n.langues),
-    p_budget: n.budgetUsd,
+    p_label: n.labelId || null,
+    p_budget: budgetParDefaut(n),
     p_cartes: n.cartesMax,
   });
   if (error) throw new Error(error.message);
@@ -259,5 +296,6 @@ export function sujetIteration(s: SujetRecherche, demande: string, bilan: BilanS
     langues: s.langues.join(", "),
     budgetUsd: s.budgetUsd,
     cartesMax: s.cartesMax,
+    labelId: s.labelId ?? null,
   };
 }

@@ -26,14 +26,20 @@ const num = (f: string) => Number(f.match(/_(\d+)(\.\w+)?$/)?.[1]);
 for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
-  if (Math.abs(img.width / img.height - L / H) > 0.01) {
-    console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 9:16 : ignorée`);
-    continue;
-  }
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, L, H);
+  const pleine = Math.abs(img.width / img.height - L / H) <= 0.01;
+  if (pleine) ctx.drawImage(img, 0, 0, L, H);
+  else {
+    // Une slide hors 9:16 (1206 × 1990…) : TikTok l'affiche à pleine largeur, centrée sur du noir (10/12).
+    const e = Math.min(L / img.width, H / img.height);
+    const l = Math.round(img.width * e), h = Math.round(img.height * e);
+    ctx.fillStyle = "#000000";
+    ctx.fillRect(0, 0, L, H);
+    ctx.drawImage(img, Math.round((L - l) / 2), Math.round((H - h) / 2), l, h);
+    console.log(`slide ${n} : ${img.width} × ${img.height}, hors 9:16 : posée à pleine largeur sur du noir, comme TikTok`);
+  }
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
   console.log(`images/source/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ramenée à ${L} × ${H})` : ""}`);
 }

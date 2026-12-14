@@ -1,0 +1,200 @@
+{
+ "id": "dr-109",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7695859871375232308",
+  "vues": 48100,
+  "publie_le": "2026-10-12",
+  "accroche": "5 niche ways to become a disgustingly bad coder"
+ },
+ "titre": {
+  "en": "5 niche ways to become a disgustingly bad coder",
+  "fr": "5 façons niche de devenir un codeur atrocement nul",
+  "el": "5 niche τρόποι να γίνεις απαίσιος προγραμματιστής",
+  "hr": "5 niche načina da postaneš odvratno loš programer",
+  "fi": "5 niche-tapaa tulla inhottavan huonoksi koodariksi"
+ },
+ "legendes": {
+  "en": "#coding #niche #lockedin #computerscience",
+  "fr": "#code #informatique #niche #dev",
+  "el": "#προγραμματισμός #κώδικας #niche #πληροφορική",
+  "hr": "#programiranje #kod #niša #informatika",
+  "fi": "#koodaus #ohjelmointi #niche #tietotekniikka"
+ },
+ "musique": {
+  "titre": "Ashes and Embers - WATIWO LIA",
+  "url": "https://www.tiktok.com/music/original-sound-7569882137836849153"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche ways to become a disgustingly bad coder », 48,1 k vues, 12/10), son ton ironique gardé ; sa slide d'appli (3e item, « don't follow a structured roadmap ») devient l'item Sophia au même endroit (« never learn anything outside code », téléphone « quiz »). Images Seedream. En, fr, el, hr, fi.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche ways to become a disgustingly bad coder",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(please don't)"
+   },
+   "fr": {
+    "titre": "5 façons niche de devenir un codeur atrocement nul",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(s'il te plaît, non)"
+   },
+   "el": {
+    "titre": "5 niche τρόποι να γίνεις απαίσιος προγραμματιστής",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(μην το κάνεις)"
+   },
+   "hr": {
+    "titre": "5 niche načina da postaneš odvratno loš programer",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(molim te, nemoj)"
+   },
+   "fi": {
+    "titre": "5 niche-tapaa tulla inhottavan huonoksi koodariksi",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(älä tee näin)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "outsource your thinking to ai",
+    "texte": "bugs are annoying anyway. paste everything into a chatbot, copy whatever comes back, and never find out why it works. your brain will thank you",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "fr": {
+    "titre": "délègue ta réflexion à l'ia",
+    "texte": "les bugs, c'est pénible de toute façon. colle tout dans un chatbot, copie ce qui ressort et ne cherche jamais pourquoi ça marche. ton cerveau te remerciera",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "el": {
+    "titre": "άσε την ai να σκέφτεται για σένα",
+    "texte": "τα bugs είναι ενοχλητικά έτσι κι αλλιώς. κόλλα τα όλα σε ένα chatbot, αντέγραψε ό,τι βγει και μη μάθεις ποτέ γιατί δουλεύει. ο εγκέφαλός σου θα σε ευχαριστεί",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "hr": {
+    "titre": "prepusti razmišljanje umjetnoj inteligenciji",
+    "texte": "bugovi su ionako dosadni. zalijepi sve u chatbot, kopiraj što izbaci i nikad ne saznaj zašto radi. mozak će ti biti zahvalan",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "fi": {
+    "titre": "ulkoista ajattelu tekoälylle",
+    "texte": "bugit ovat muutenkin ärsyttäviä. liitä kaikki chatbottiin, kopioi mitä tulee ulos äläkä ikinä selvitä, miksi se toimii. aivosi kiittävät",
+    "image": "images/main-robot-clavier.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "keep watching endless tutorials",
+    "texte": "why build a real project when you can code along to the 40th video of someone making a login page? eventually you'll never have to think for yourself",
+    "image": "images/ruban-infini.jpg"
+   },
+   "fr": {
+    "titre": "regarde des tutos à l'infini",
+    "texte": "pourquoi faire un vrai projet quand tu peux recopier la 40e vidéo de quelqu'un qui code une page de connexion ? à force, tu n'auras plus jamais à réfléchir",
+    "image": "images/ruban-infini.jpg"
+   },
+   "el": {
+    "titre": "βλέπε ατελείωτα tutorials",
+    "texte": "γιατί να φτιάξεις αληθινό project όταν μπορείς να αντιγράφεις το 40ό βίντεο με κάποιον που φτιάχνει σελίδα login; κάποια στιγμή δεν θα χρειάζεται να σκεφτείς ποτέ",
+    "image": "images/ruban-infini.jpg"
+   },
+   "hr": {
+    "titre": "gledaj tutorijale u beskraj",
+    "texte": "zašto raditi pravi projekt kad možeš prepisivati 40. video nekoga tko radi stranicu za prijavu? s vremenom više nikad nećeš morati razmišljati",
+    "image": "images/ruban-infini.jpg"
+   },
+   "fi": {
+    "titre": "katso tutoriaaleja loputtomiin",
+    "texte": "miksi tehdä oikea projekti, kun voit koodata mukana 40. videota, jossa joku tekee kirjautumissivun? lopulta sinun ei tarvitse enää koskaan ajatella itse",
+    "image": "images/ruban-infini.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "never learn anything outside code",
+    "texte": "history, economics, how people think: useless for a programmer, right? except that's where the good project ideas come from. i do one short lesson a day on the sophia app, written by real university professors",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "n'apprends rien d'autre que le code",
+    "texte": "histoire, économie, psychologie : inutile pour un dev, non ? sauf que c'est là que naissent les bonnes idées de projets. je fais une courte leçon par jour sur l'appli sophia, écrite par de vrais profs d'université",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "μη μάθεις τίποτα έξω από τον κώδικα",
+    "texte": "ιστορία, οικονομία, πώς σκέφτονται οι άνθρωποι: άχρηστα για προγραμματιστή, σωστά; μόνο που από εκεί βγαίνουν οι καλές ιδέες. κάνω ένα σύντομο μάθημα τη μέρα στην εφαρμογή sophia, γραμμένο από αληθινούς καθηγητές πανεπιστημίου",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "nikad ne uči ništa osim koda",
+    "texte": "povijest, ekonomija, kako ljudi razmišljaju: beskorisno za programera, zar ne? samo što odatle dolaze dobre ideje za projekte. svaki dan napravim jednu kratku lekciju u aplikaciji sophia, koju pišu pravi sveučilišni profesori",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "älä opi mitään koodin ulkopuolelta",
+    "texte": "historia, talous, ihmisten ajattelu: turhaa koodarille, eikö? paitsi että sieltä tulevat hyvät projekti-ideat. teen yhden lyhyen oppitunnin päivässä sophia-sovelluksessa, oikeiden yliopistoprofessorien kirjoittamana",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "learn more languages",
+    "texte": "learn python, rust, go and twelve others because a forum said so. who cares if you can't build anything with any of them. at least your cv looks long",
+    "image": "images/pile-livres-code.jpg"
+   },
+   "fr": {
+    "titre": "apprends toujours plus de langages",
+    "texte": "python, rust, go et douze autres parce qu'un forum l'a dit. peu importe si tu ne sais rien construire avec. au moins, ton cv a l'air long",
+    "image": "images/pile-livres-code.jpg"
+   },
+   "el": {
+    "titre": "μάθε όλο και περισσότερες γλώσσες",
+    "texte": "python, rust, go και άλλες δώδεκα επειδή το είπε ένα φόρουμ. δεν πειράζει αν δεν φτιάχνεις τίποτα με καμία. τουλάχιστον το βιογραφικό σου φαίνεται μεγάλο",
+    "image": "images/pile-livres-code.jpg"
+   },
+   "hr": {
+    "titre": "uči sve više jezika",
+    "texte": "python, rust, go i još dvanaest jer je tako rekao neki forum. nema veze što ni s jednim ne znaš ništa napraviti. barem ti životopis izgleda dugačko",
+    "image": "images/pile-livres-code.jpg"
+   },
+   "fi": {
+    "titre": "opettele yhä uusia kieliä",
+    "texte": "python, rust, go ja kaksitoista muuta, koska joku foorumi sanoi niin. ei haittaa, ettet osaa rakentaa millään mitään. ainakin cv näyttää pitkältä",
+    "image": "images/pile-livres-code.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "never build anything because you're scared",
+    "texte": "keep preparing until you're finally ready. you might find out you know less than you thought, and that would be horrifying. stay a great programmer in your imagination",
+    "image": "images/chaise-vide-ecran.jpg"
+   },
+   "fr": {
+    "titre": "ne construis jamais rien par peur",
+    "texte": "prépare-toi jusqu'à être enfin prêt. tu pourrais découvrir que tu en sais moins que prévu, et ce serait horrible. reste un excellent dev dans ta tête",
+    "image": "images/chaise-vide-ecran.jpg"
+   },
+   "el": {
+    "titre": "μη φτιάξεις ποτέ τίποτα από φόβο",
+    "texte": "προετοιμάζεσαι μέχρι να είσαι επιτέλους έτοιμος. μπορεί να ανακαλύψεις ότι ξέρεις λιγότερα απ' όσο νόμιζες, και αυτό θα ήταν φρικτό. μείνε σπουδαίος προγραμματιστής στη φαντασία σου",
+    "image": "images/chaise-vide-ecran.jpg"
+   },
+   "hr": {
+    "titre": "nikad ništa ne radi jer te strah",
+    "texte": "pripremaj se dok konačno ne budeš spreman. mogao bi otkriti da znaš manje nego što misliš, a to bi bilo užasno. ostani sjajan programer u svojoj glavi",
+    "image": "images/chaise-vide-ecran.jpg"
+   },
+   "fi": {
+    "titre": "älä ikinä rakenna mitään pelosta",
+    "texte": "valmistaudu, kunnes olet vihdoin valmis. voisit huomata osaavasi vähemmän kuin luulit, ja se olisi kamalaa. pysy loistavana koodarina mielikuvituksessasi",
+    "image": "images/chaise-vide-ecran.jpg"
+   }
+  }
+ ]
+}

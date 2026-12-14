@@ -1,0 +1,638 @@
+{
+ "id": "il-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7686559251216469281",
+  "vues": 10900,
+  "publie_le": "2026-09-17",
+  "accroche": "estos SÍ en skincare"
+ },
+ "titre": {
+  "es": "estos SÍ en skincare",
+  "en": "these are a YES in skincare",
+  "hu": "ezek IGEN a skincare-ben",
+  "sr": "ovo DA u nezi kože",
+  "it": "questi SÌ nella skincare",
+  "pt-BR": "esses SIM no skincare",
+  "ro": "astea DA în skincare"
+ },
+ "legendes": {
+  "es": "#skincare #acne #rutina #tips",
+  "en": "#skincare #acne #routine #tips",
+  "hu": "#skincare #akne #rutin #tippek",
+  "sr": "#negakože #akne #rutina #saveti",
+  "it": "#skincare #acne #routine #consigli",
+  "pt-BR": "#skincare #acne #rotina #dicas",
+  "ro": "#skincare #acnee #rutina #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 10,9 k vues (17/09). Sa couverture (son visage) remplacée par une photo de la banque (une fille qui lit près d'une fenêtre) ; les marques de ses produits (slides 2, 3, 4) floutées, ses textes effacés d'abord ; ses slides 5 et 6 (des captures de son appli de skincare) retirées ; sa slide 7 (la boîte d'un sérum, couverte de sa marque) retirée ; la slide Calyra ajoutée à la fin : une salade de poulet de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7686559251216469281/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686559251216469281",
+   "slide": 1
+  },
+  "images/banque/fille-bureau-fenetre.jpg": {
+   "source": "banque",
+   "banque": "05406b17-4df1-4776-a785-23380a51b158"
+  },
+  "images/source/7686559251216469281/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686559251216469281",
+   "slide": 2
+  },
+  "images/source/7686559251216469281/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686559251216469281",
+   "slide": 3
+  },
+  "images/source/7686559251216469281/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7686559251216469281",
+   "slide": 4
+  },
+  "images/banque/salade-poulet-sauce.jpg": {
+   "source": "banque",
+   "banque": "1af85a53-3be1-4a3d-bed6-c416885daa67"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7686559251216469281/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-bureau-fenetre.jpg",
+     "cadrage": 0.45
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      381,
+      1089,
+      318,
+      150
+     ],
+     "ecrire": [
+      347,
+      1105,
+      386,
+      378
+     ],
+     "taille": 54.4,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "estos SÍ en skincare:"
+   },
+   "en": {
+    "t": "these are a YES in skincare:"
+   },
+   "hu": {
+    "t": "ezek IGEN a skincare-ben:"
+   },
+   "sr": {
+    "t": "ovo DA u nezi kože:"
+   },
+   "it": {
+    "t": "questi SÌ nella skincare:"
+   },
+   "pt-BR": {
+    "t": "esses SIM no skincare:"
+   },
+   "ro": {
+    "t": "astea DA în skincare:"
+   }
+  },
+  {
+   "image": "images/source/7686559251216469281/2.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      316,
+      633,
+      445,
+      80
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      248,
+      1155,
+      613,
+      61
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      340,
+      420,
+      380,
+      740
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      316,
+      633,
+      445,
+      80
+     ],
+     "ecrire": [
+      282,
+      649,
+      512,
+      308
+     ],
+     "taille": 50.2,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      248,
+      1155,
+      613,
+      61
+     ],
+     "ecrire": [
+      214,
+      1171,
+      680,
+      289
+     ],
+     "taille": 31.1,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "el ácido azelaico:",
+    "s": "perfecto si tienes acné activo y rojeces"
+   },
+   "en": {
+    "t": "azelaic acid:",
+    "s": "perfect if you have active acne and redness"
+   },
+   "hu": {
+    "t": "az azelainsav:",
+    "s": "tökéletes, ha aktív aknéd és bőrpírod van"
+   },
+   "sr": {
+    "t": "azelainska kiselina:",
+    "s": "savršena ako imaš aktivne akne i crvenilo"
+   },
+   "it": {
+    "t": "l'acido azelaico:",
+    "s": "perfetto se hai acne attiva e rossori"
+   },
+   "pt-BR": {
+    "t": "o ácido azelaico:",
+    "s": "perfeito se você tem acne ativa e vermelhidão"
+   },
+   "ro": {
+    "t": "acidul azelaic:",
+    "s": "perfect dacă ai acnee activă și roșeață"
+   }
+  },
+  {
+   "image": "images/source/7686559251216469281/3.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      369,
+      543,
+      337,
+      73
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      139,
+      909,
+      802,
+      102
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      410,
+      960,
+      290,
+      370
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      369,
+      543,
+      337,
+      73
+     ],
+     "ecrire": [
+      335,
+      559,
+      404,
+      301
+     ],
+     "taille": 47.2,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      139,
+      909,
+      802,
+      102
+     ],
+     "ecrire": [
+      105,
+      925,
+      870,
+      330
+     ],
+     "taille": 32.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "la vitamina C:",
+    "s": "perfecta si tienes manchas post-acné que quieres atenuar"
+   },
+   "en": {
+    "t": "vitamin C:",
+    "s": "perfect if you have post-acne marks you want to fade"
+   },
+   "hu": {
+    "t": "a C-vitamin:",
+    "s": "tökéletes, ha halványítanád az akné utáni foltokat"
+   },
+   "sr": {
+    "t": "vitamin C:",
+    "s": "savršen ako imaš fleke posle akni koje želiš da ublažiš"
+   },
+   "it": {
+    "t": "la vitamina C:",
+    "s": "perfetta se hai macchie post-acne da attenuare"
+   },
+   "pt-BR": {
+    "t": "a vitamina C:",
+    "s": "perfeita se você tem manchas pós-acne que quer clarear"
+   },
+   "ro": {
+    "t": "vitamina C:",
+    "s": "perfectă dacă ai pete post-acnee pe care vrei să le estompezi"
+   }
+  },
+  {
+   "image": "images/source/7686559251216469281/4.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      103,
+      760,
+      875,
+      128
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      89,
+      1152,
+      901,
+      99
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      340,
+      640,
+      300,
+      1060
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      103,
+      760,
+      875,
+      128
+     ],
+     "ecrire": [
+      69,
+      776,
+      942,
+      356
+     ],
+     "taille": 45.5,
+     "pas": 1.3,
+     "efface": "rien"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      89,
+      1152,
+      901,
+      99
+     ],
+     "ecrire": [
+      55,
+      1168,
+      968,
+      327
+     ],
+     "taille": 29.2,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "no te laves la cara por la mañana Y por la noche",
+    "s": "una vez al día suele ser suficiente. corres el riesgo de irritar tu piel más que limpiarla"
+   },
+   "en": {
+    "t": "don't wash your face in the morning AND at night",
+    "s": "once a day is usually enough. you risk irritating your skin more than cleaning it"
+   },
+   "hu": {
+    "t": "ne moss arcot reggel ÉS este is",
+    "s": "általában napi egyszer is elég. könnyen inkább irritálod a bőröd, mint tisztítod"
+   },
+   "sr": {
+    "t": "ne umivaj lice i ujutru I uveče",
+    "s": "jednom dnevno je obično dovoljno. rizikuješ da iritiraš kožu više nego što je čistiš"
+   },
+   "it": {
+    "t": "non lavarti il viso la mattina E la sera",
+    "s": "una volta al giorno di solito basta. rischi di irritare la pelle più che pulirla"
+   },
+   "pt-BR": {
+    "t": "não lave o rosto de manhã E à noite",
+    "s": "uma vez por dia costuma ser suficiente. você corre o risco de irritar a pele mais do que limpar"
+   },
+   "ro": {
+    "t": "nu te spăla pe față dimineața ȘI seara",
+    "s": "o dată pe zi e de obicei suficient. riști să-ți iriți pielea mai mult decât s-o cureți"
+   }
+  },
+  {
+   "image": "images/banque/salade-poulet-sauce.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

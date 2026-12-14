@@ -7,6 +7,7 @@
  * Ici, rien ne touche la base ni le réseau (testé dans relance_cohorte_test.ts). Les textes reprennent ceux des
  * emails du parcours (parcours_ruul.ts) : mêmes étapes, mêmes mots. Jamais « bot », « IA » ni « automatique ».
  */
+import { CONSIGNE_WARMUP } from "./consigne_warmup.ts";
 import { LIEN_RUUL, objetRelanceRuul, resteRuul } from "./parcours_ruul.ts";
 import { salutation } from "./ruul_rappel_reportes.ts";
 import type { TypeRelance } from "./whatsapp_relances.ts";
@@ -115,7 +116,7 @@ function sectionWarmup(d: DonneesRelanceCohorte, avecConnexion: boolean): string
       ? `2. If it's not done yet, create your TikTok account with this exact name: @${handle}. The name, bio and photo are on your dashboard.`
       : "2. If it's not done yet, create your TikTok account with the exact name shown on your dashboard.",
     "3. Click « Start warmup » on your dashboard.",
-    "4. Follow at least 5 accounts and use TikTok normally for a few minutes a day.",
+    `4. ${CONSIGNE_WARMUP}`,
   ].join("\n");
 }
 

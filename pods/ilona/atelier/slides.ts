@@ -69,7 +69,7 @@ export type Zone = {
   /** Contour de la couleur du texte (en em) pour l'épaissir : sa graisse tombe entre deux fichiers de police. */
   trait?: number;
   /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
-  police?: "arrondie";
+  police?: "arrondie" | "montserrat";
   /** Taille de départ ; sinon celle du type. */
   taille?: number;
   /** Pas entre deux lignes (× la taille) ; sinon celui du type. */
@@ -651,7 +651,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     if (z.type === "masque" || z.type === "efface" || (effaceSeul && s.image !== PAGE && !estBanque(s.image))) continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st0 = z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: z.type === "couverture" ? POLICE.appli : POLICE.bold } : z.graisse === 500 ? { ...STYLE[z.type], police: POLICE.texte } : STYLE[z.type];
+    const st0 = z.police === "montserrat" ? { ...STYLE[z.type], police: POLICE.montserrat, espace: 0 } : z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: z.type === "couverture" ? POLICE.appli : POLICE.bold } : z.graisse === 500 ? { ...STYLE[z.type], police: POLICE.texte } : STYLE[z.type];
     const st = z.espace !== undefined ? { ...st0, espace: z.espace } : st0;
     const [ex, ey, el, eh] = z.ecrire ?? z.box;
     if (ex < 0 || ey < 0 || ex + el > L || ey + eh > H) throw new Error(`${ou} : la zone d'écriture ${z.id} sort de la slide`);
@@ -666,6 +666,16 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       // Centré sur l'encre, comme ses textes ; à gauche, le bord de l'encre sur x.
       const lx = align === "centre" ? ex + (el - (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + m.actualBoundingBoxLeft : ex + m.actualBoundingBoxLeft;
       // Ses textes : le contour noir d'abord, puis le blanc par-dessus.
+      if (z.police === "montserrat") {
+        // Sa police Montserrat : blanc, sans contour, une ombre douce dessous.
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.55)";
+        ctx.shadowBlur = r.taille * 0.18;
+        ctx.shadowOffsetY = r.taille * 0.04;
+        ctx.fillText(ln, lx, base0 + i * r.taille * pas);
+        ctx.restore();
+        continue;
+      }
       if (z.type === "tiktok" || z.type === "sous") {
         ctx.strokeStyle = "#000000";
         ctx.lineWidth = r.taille * CONTOUR;

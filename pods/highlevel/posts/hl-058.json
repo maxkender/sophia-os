@@ -30,7 +30,17 @@
     "sr": "7 skrivenih znakova da si mnogo privlačniji.",
     "pt-BR": "7 sinais ocultos de que você é muito mais atraente.",
     "sk": "7 skrytých znakov, že si oveľa príťažlivejší.",
-    "es": "7 señales ocultas de que eres mucho más atractivo."
+    "es": "7 señales ocultas de que eres mucho más atractivo.",
+    "de": "7 versteckte Zeichen, dass du viel attraktiver bist.",
+    "cs": "7 skrytých znamení, že jsi mnohem přitažlivější.",
+    "lv": "7 slēptas zīmes, ka tu esi daudz pievilcīgāks.",
+    "pl": "7 ukrytych sygnałów, że jesteś znacznie bardziej atrakcyjny.",
+    "hr": "7 skrivenih znakova da si puno privlačniji.",
+    "lt": "7 paslėpti ženklai, kad esi daug patrauklesnis.",
+    "fr": "7 signes cachés que tu es bien plus attirant.",
+    "fi": "7 piilotettua merkkiä siitä, että olet paljon houkuttelevampi.",
+    "bg": "7 скрити знака, че си много по-привлекателен.",
+    "sv": "7 dolda tecken på att du är mycket mer attraktiv."
   },
   "legendes": {
     "en": "#lifeadvice #adviceformen #datingtips ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "7 SEÑALES\nOCULTAS DE QUE\nERES MUCHO MÁS\nATRACTIVO."
+      },
+      "de": {
+        "titre": "7 VERSTECKTE ZEICHEN,\nDASS DU VIEL\nATTRAKTIVER BIST."
+      },
+      "cs": {
+        "titre": "7 SKRYTÝCH ZNAMENÍ,\nŽE JSI MNOHEM\nPŘITAŽLIVĚJŠÍ."
+      },
+      "lv": {
+        "titre": "7 SLĒPTAS ZĪMES,\nKA TU ESI DAUDZ\nPIEVILCĪGĀKS."
+      },
+      "pl": {
+        "titre": "7 UKRYTYCH SYGNAŁÓW,\nŻE JESTEŚ ZNACZNIE\nBARDZIEJ ATRAKCYJNY."
+      },
+      "hr": {
+        "titre": "7 SKRIVENIH ZNAKOVA\nDA SI PUNO\nPRIVLAČNIJI."
+      },
+      "lt": {
+        "titre": "7 PASLĖPTI ŽENKLAI,\nKAD ESI DAUG\nPATRAUKLESNIS."
+      },
+      "fr": {
+        "titre": "7 SIGNES CACHÉS\nQUE TU ES BEAUCOUP\nPLUS ATTIRANT."
+      },
+      "fi": {
+        "titre": "7 PIILOTETTUA\nMERKKIÄ, ETTÄ OLET\nPALJON\nVETOVOIMAISEMPI."
+      },
+      "bg": {
+        "titre": "7 СКРИТИ ЗНАКА,\nЧЕ СИ МНОГО\nПО-ПРИВЛЕКАТЕЛЕН."
+      },
+      "sv": {
+        "titre": "7 DOLDA TECKEN\nPÅ ATT DU ÄR MYCKET\nMER ATTRAKTIV."
       }
     },
     {
@@ -137,6 +187,76 @@
         "paragraphes": [
           "Los desconocidos no apartan la vista. Algunos sonríen antes que tú.",
           "Les gusta lo que ven."
+        ]
+      },
+      "de": {
+        "titre": "1. Menschen halten deinen Blick",
+        "paragraphes": [
+          "Fremde schauen nicht weg.\nManche lächeln vor dir.",
+          "Ihnen gefällt, was sie sehen."
+        ]
+      },
+      "cs": {
+        "titre": "1. Lidé drží tvůj pohled",
+        "paragraphes": [
+          "Cizí lidé neodvracejí oči.\nNěkteří se usmějí dřív než ty.",
+          "Líbí se jim, co vidí."
+        ]
+      },
+      "lv": {
+        "titre": "1. Cilvēki notur tavu skatienu",
+        "paragraphes": [
+          "Svešinieki neatgriež skatienu.\nDaži pasmaida pirms tevis.",
+          "Viņiem patīk, ko viņi redz."
+        ]
+      },
+      "pl": {
+        "titre": "1. Ludzie utrzymują twoje spojrzenie",
+        "paragraphes": [
+          "Obcy nie odwracają wzroku.\nNiektórzy uśmiechają się pierwsi.",
+          "Podoba im się to, co widzą."
+        ]
+      },
+      "hr": {
+        "titre": "1. Ljudi ti drže pogled",
+        "paragraphes": [
+          "Stranci ne skreću pogled.\nNeki se nasmiješe prije tebe.",
+          "Sviđa im se što vide."
+        ]
+      },
+      "lt": {
+        "titre": "1. Žmonės išlaiko tavo žvilgsnį",
+        "paragraphes": [
+          "Nepažįstamieji nenusuka akių.\nKai kurie nusišypso pirmi.",
+          "Jiems patinka, ką mato."
+        ]
+      },
+      "fr": {
+        "titre": "1. Les gens soutiennent ton regard",
+        "paragraphes": [
+          "Les inconnus ne détournent pas les yeux.\nCertains sourient avant toi.",
+          "Ils aiment ce qu'ils voient."
+        ]
+      },
+      "fi": {
+        "titre": "1. Ihmiset pitävät katseesi",
+        "paragraphes": [
+          "Tuntemattomat eivät käännä katsetta.\nJotkut hymyilevät ennen sinua.",
+          "He pitävät näkemästään."
+        ]
+      },
+      "bg": {
+        "titre": "1. Хората задържат погледа ти",
+        "paragraphes": [
+          "Непознати не отместват поглед.\nНякои се усмихват преди теб.",
+          "Харесва им, което виждат."
+        ]
+      },
+      "sv": {
+        "titre": "1. Folk håller din blick",
+        "paragraphes": [
+          "Främlingar tittar inte bort.\nNågra ler före dig.",
+          "De gillar det de ser."
         ]
       }
     },
@@ -204,6 +324,76 @@
           "Te preguntan direcciones. Charlas en la cola.",
           "Pareces fácil de hablar."
         ]
+      },
+      "de": {
+        "titre": "2. Fremde sprechen dich an",
+        "paragraphes": [
+          "Sie fragen nach dem Weg.\nSmalltalk in der Schlange.",
+          "Du wirkst leicht ansprechbar."
+        ]
+      },
+      "cs": {
+        "titre": "2. Cizí lidé s tebou mluví",
+        "paragraphes": [
+          "Ptají se na cestu.\nSmalltalk ve frontě.",
+          "Vypadáš, že se s tebou dobře mluví."
+        ]
+      },
+      "lv": {
+        "titre": "2. Svešinieki ar tevi runā",
+        "paragraphes": [
+          "Jautā ceļu.\nSarunājas rindā.",
+          "Tu izskaties viegli pieejams."
+        ]
+      },
+      "pl": {
+        "titre": "2. Obcy z tobą rozmawiają",
+        "paragraphes": [
+          "Pytają o drogę.\nRozmowa w kolejce.",
+          "Wyglądasz na kogoś, z kim łatwo pogadać."
+        ]
+      },
+      "hr": {
+        "titre": "2. Stranci razgovaraju s tobom",
+        "paragraphes": [
+          "Pitaju za put.\nSmalltalk u redu.",
+          "Djeluješ lako za razgovor."
+        ]
+      },
+      "lt": {
+        "titre": "2. Nepažįstamieji su tavimi kalbasi",
+        "paragraphes": [
+          "Klausia kelio.\nPasikalba eilėje.",
+          "Atrodai lengvai prieinamas."
+        ]
+      },
+      "fr": {
+        "titre": "2. Les inconnus te parlent",
+        "paragraphes": [
+          "Ils demandent leur chemin.\nPetite conversation dans la file.",
+          "Tu as l'air facile d'accès."
+        ]
+      },
+      "fi": {
+        "titre": "2. Tuntemattomat puhuvat sinulle",
+        "paragraphes": [
+          "Kysyvät reittiä.\nSmalltalkia jonossa.",
+          "Vaikutat helposti lähestyttävältä."
+        ]
+      },
+      "bg": {
+        "titre": "2. Непознати говорят с теб",
+        "paragraphes": [
+          "Питат за посока.\nРазговор на опашката.",
+          "Изглеждаш лесен за разговор."
+        ]
+      },
+      "sv": {
+        "titre": "2. Främlingar pratar med dig",
+        "paragraphes": [
+          "Frågar efter vägen.\nSmalltalk i kön.",
+          "Du verkar lätt att prata med."
+        ]
       }
     },
     {
@@ -270,6 +460,76 @@
           "Por tu estilo, por tus citas.",
           "Solo bromean con quien respetan."
         ]
+      },
+      "de": {
+        "titre": "3. Deine Freunde ziehen dich auf",
+        "paragraphes": [
+          "Über deinen Stil, dein Liebesleben.",
+          "Sie scherzen nur mit Leuten,\ndie sie respektieren."
+        ]
+      },
+      "cs": {
+        "titre": "3. Kamarádi si z tebe dělají legraci",
+        "paragraphes": [
+          "Z tvého stylu, tvého randění.",
+          "Žertují jen s lidmi,\nkterých si váží."
+        ]
+      },
+      "lv": {
+        "titre": "3. Draugi tevi ķircina",
+        "paragraphes": [
+          "Par tavu stilu, tavu randiņu dzīvi.",
+          "Viņi jokojas tikai ar tiem,\nko cienī."
+        ]
+      },
+      "pl": {
+        "titre": "3. Znajomi się z ciebie nabijają",
+        "paragraphes": [
+          "Z twojego stylu, twojego życia randkowego.",
+          "Żartują tylko z tymi,\nktórych szanują."
+        ]
+      },
+      "hr": {
+        "titre": "3. Prijatelji te zafrkavaju",
+        "paragraphes": [
+          "Zbog tvog stila, tvog ljubavnog života.",
+          "Šale se samo s ljudima\nkoje poštuju."
+        ]
+      },
+      "lt": {
+        "titre": "3. Draugai iš tavęs šaiposi",
+        "paragraphes": [
+          "Iš tavo stiliaus, tavo pasimatymų.",
+          "Jie juokauja tik su tais,\nkuriuos gerbia."
+        ]
+      },
+      "fr": {
+        "titre": "3. Tes amis te taquinent",
+        "paragraphes": [
+          "Sur ton style, ta vie amoureuse.",
+          "Ils ne plaisantent qu'avec ceux\nqu'ils respectent."
+        ]
+      },
+      "fi": {
+        "titre": "3. Ystäväsi kiusoittelevat sinua",
+        "paragraphes": [
+          "Tyylistäsi, deittielämästäsi.",
+          "He vitsailevat vain niille,\njoita arvostavat."
+        ]
+      },
+      "bg": {
+        "titre": "3. Приятелите ти те дразнят",
+        "paragraphes": [
+          "За стила ти, за срещите ти.",
+          "Шегуват се само с хора,\nкоито уважават."
+        ]
+      },
+      "sv": {
+        "titre": "3. Dina vänner retas med dig",
+        "paragraphes": [
+          "Om din stil, ditt dejtingliv.",
+          "De skojar bara med dem\nde respekterar."
+        ]
       }
     },
     {
@@ -335,6 +595,76 @@
         "paragraphes": [
           "Tu nombre tras un solo encuentro. Algo que dijiste hace semanas.",
           "Dejaste huella."
+        ]
+      },
+      "de": {
+        "titre": "4. Menschen erinnern sich an dich",
+        "paragraphes": [
+          "An deinen Namen nach einem Treffen.\nAn etwas, das du vor Wochen sagtest.",
+          "Du hast Eindruck hinterlassen."
+        ]
+      },
+      "cs": {
+        "titre": "4. Lidé si tě pamatují",
+        "paragraphes": [
+          "Tvé jméno po jednom setkání.\nCo jsi řekl před týdny.",
+          "Zanechal jsi stopu."
+        ]
+      },
+      "lv": {
+        "titre": "4. Cilvēki tevi atceras",
+        "paragraphes": [
+          "Tavu vārdu pēc vienas tikšanās.\nKo tu teici pirms nedēļām.",
+          "Tu atstāji pēdas."
+        ]
+      },
+      "pl": {
+        "titre": "4. Ludzie cię pamiętają",
+        "paragraphes": [
+          "Twoje imię po jednym spotkaniu.\nCoś, co powiedziałeś tygodnie temu.",
+          "Zostawiłeś ślad."
+        ]
+      },
+      "hr": {
+        "titre": "4. Ljudi te pamte",
+        "paragraphes": [
+          "Tvoje ime nakon jednog susreta.\nNešto što si rekao prije tjedana.",
+          "Ostavio si trag."
+        ]
+      },
+      "lt": {
+        "titre": "4. Žmonės tave prisimena",
+        "paragraphes": [
+          "Tavo vardą po vieno susitikimo.\nTai, ką pasakei prieš savaites.",
+          "Palikai žymę."
+        ]
+      },
+      "fr": {
+        "titre": "4. Les gens se souviennent de toi",
+        "paragraphes": [
+          "Ton prénom après une seule rencontre.\nCe que tu as dit il y a des semaines.",
+          "Tu as laissé une trace."
+        ]
+      },
+      "fi": {
+        "titre": "4. Ihmiset muistavat sinut",
+        "paragraphes": [
+          "Nimesi yhden tapaamisen jälkeen.\nJotain, minkä sanoit viikkoja sitten.",
+          "Jätit jäljen."
+        ]
+      },
+      "bg": {
+        "titre": "4. Хората те помнят",
+        "paragraphes": [
+          "Името ти след една среща.\nНещо, което си казал преди седмици.",
+          "Оставил си следа."
+        ]
+      },
+      "sv": {
+        "titre": "4. Folk minns dig",
+        "paragraphes": [
+          "Ditt namn efter ett möte.\nNågot du sa för veckor sedan.",
+          "Du lämnade ett avtryck."
         ]
       }
     },
@@ -430,6 +760,106 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "de": {
+        "titre": "5. Sie fragen nach deinen Interessen",
+        "avant": [
+          "Sie wollen deine Meinung.\nDu hast immer eine Geschichte.",
+          "Homer malte das Meer von seinem\nHaus an der Küste von Maine.\nDu weißt, warum das zählt."
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "5. Lidé se ptají na tvé zájmy",
+        "avant": [
+          "Chtějí tvůj názor.\nVždycky máš nějaký příběh.",
+          "Homer maloval moře ze svého\ndomu na pobřeží Maine.\nVíš, proč na tom záleží."
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "5. Cilvēki jautā par tavām interesēm",
+        "avant": [
+          "Viņi grib tavu viedokli.\nTev vienmēr ir stāsts.",
+          "Homērs gleznoja jūru no savas\nmājas Meinas krastā.\nTu zini, kāpēc tas ir svarīgi."
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "5. Ludzie pytają o twoje zainteresowania",
+        "avant": [
+          "Chcą twojej opinii.\nZawsze masz jakąś historię.",
+          "Homer malował morze z domu\nna wybrzeżu Maine.\nWiesz, dlaczego to ważne."
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "5. Ljudi pitaju za tvoje interese",
+        "avant": [
+          "Žele tvoje mišljenje.\nUvijek imaš priču.",
+          "Homer je slikao more iz svoje\nkuće na obali Mainea.\nZnaš zašto je to važno."
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "5. Žmonės klausia apie tavo pomėgius",
+        "avant": [
+          "Jie nori tavo nuomonės.\nVisada turi istoriją.",
+          "Homeras tapė jūrą iš savo\nnamo Meino pakrantėje.\nŽinai, kodėl tai svarbu."
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "5. On te demande tes centres d'intérêt",
+        "avant": [
+          "On veut ton avis.\nTu as toujours une histoire.",
+          "Homer a peint la mer depuis sa\nmaison sur la côte du Maine.\nTu sais pourquoi c'est important."
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "5. Ihmiset kysyvät kiinnostuksistasi",
+        "avant": [
+          "He haluavat mielipiteesi.\nSinulla on aina tarina.",
+          "Homer maalasi merta kodistaan\nMainen rannikolla.\nTiedät, miksi se on tärkeää."
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "5. Хората питат за интересите ти",
+        "avant": [
+          "Искат мнението ти.\nВинаги имаш история.",
+          "Хомър рисувал морето от къщата\nси на брега на Мейн.\nЗнаеш защо е важно."
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "5. Folk frågar om dina intressen",
+        "avant": [
+          "De vill ha din åsikt.\nDu har alltid en historia.",
+          "Homer målade havet från sitt\nhus vid Maines kust.\nDu vet varför det spelar roll."
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -495,6 +925,76 @@
         "paragraphes": [
           "Tu postura. Tus frases. Tu estilo.",
           "Imitamos a quien admiramos."
+        ]
+      },
+      "de": {
+        "titre": "6. Menschen ahmen dich nach",
+        "paragraphes": [
+          "Wie du stehst. Deine Wendungen.\nDein Stil.",
+          "Man ahmt nach, wen man bewundert."
+        ]
+      },
+      "cs": {
+        "titre": "6. Lidé tě napodobují",
+        "paragraphes": [
+          "Jak stojíš. Tvé fráze.\nTvůj styl.",
+          "Napodobuje se ten, koho obdivují."
+        ]
+      },
+      "lv": {
+        "titre": "6. Cilvēki tevi atdarina",
+        "paragraphes": [
+          "Kā tu stāvi. Tavas frāzes.\nTavs stils.",
+          "Atdarina to, ko apbrīno."
+        ]
+      },
+      "pl": {
+        "titre": "6. Ludzie cię naśladują",
+        "paragraphes": [
+          "Jak stoisz. Twoje zwroty.\nTwój styl.",
+          "Naśladuje się tych, których się podziwia."
+        ]
+      },
+      "hr": {
+        "titre": "6. Ljudi te kopiraju",
+        "paragraphes": [
+          "Kako stojiš. Tvoje fraze.\nTvoj stil.",
+          "Kopira se onoga kome se divimo."
+        ]
+      },
+      "lt": {
+        "titre": "6. Žmonės tave kopijuoja",
+        "paragraphes": [
+          "Kaip stovi. Tavo frazes.\nTavo stilių.",
+          "Kopijuojami tie, kuriais žavimasi."
+        ]
+      },
+      "fr": {
+        "titre": "6. Les gens t'imitent",
+        "paragraphes": [
+          "Ta façon de te tenir. Tes expressions.\nTon style.",
+          "On imite ceux qu'on admire."
+        ]
+      },
+      "fi": {
+        "titre": "6. Ihmiset kopioivat sinua",
+        "paragraphes": [
+          "Miten seisot. Sanontasi.\nTyylisi.",
+          "Kopioidaan sitä, jota ihaillaan."
+        ]
+      },
+      "bg": {
+        "titre": "6. Хората те копират",
+        "paragraphes": [
+          "Как стоиш. Фразите ти.\nСтилът ти.",
+          "Копират се онези, на които се възхищаваме."
+        ]
+      },
+      "sv": {
+        "titre": "6. Folk kopierar dig",
+        "paragraphes": [
+          "Hur du står. Dina uttryck.\nDin stil.",
+          "Man kopierar dem man beundrar."
         ]
       }
     },
@@ -562,6 +1062,76 @@
           "Tu estilo. Tu risa. No lo dicen porque sí.",
           "**Eres más atractivo de lo que crees.**"
         ]
+      },
+      "de": {
+        "titre": "7. Spontane Komplimente",
+        "paragraphes": [
+          "Dein Stil. Dein Lachen.\nDas sagt man nicht grundlos.",
+          "**Du bist attraktiver,**\n**als du denkst.**"
+        ]
+      },
+      "cs": {
+        "titre": "7. Nečekané komplimenty",
+        "paragraphes": [
+          "Tvůj styl. Tvůj smích.\nBez důvodu to lidé neříkají.",
+          "**Jsi přitažlivější,**\n**než si myslíš.**"
+        ]
+      },
+      "lv": {
+        "titre": "7. Nejauši komplimenti",
+        "paragraphes": [
+          "Tavs stils. Tavi smiekli.\nPar velti tā nesaka.",
+          "**Tu esi pievilcīgāks,**\n**nekā domā.**"
+        ]
+      },
+      "pl": {
+        "titre": "7. Przypadkowe komplementy",
+        "paragraphes": [
+          "Twój styl. Twój śmiech.\nLudzie nie mówią tego bez powodu.",
+          "**Jesteś bardziej atrakcyjny,**\n**niż myślisz.**"
+        ]
+      },
+      "hr": {
+        "titre": "7. Slučajni komplimenti",
+        "paragraphes": [
+          "Tvoj stil. Tvoj smijeh.\nLjudi to ne kažu bez razloga.",
+          "**Privlačniji si**\n**nego što misliš.**"
+        ]
+      },
+      "lt": {
+        "titre": "7. Atsitiktiniai komplimentai",
+        "paragraphes": [
+          "Tavo stilius. Tavo juokas.\nŽmonės to nesako be priežasties.",
+          "**Esi patrauklesnis,**\n**nei galvoji.**"
+        ]
+      },
+      "fr": {
+        "titre": "7. Des compliments spontanés",
+        "paragraphes": [
+          "Ton style. Ton rire.\nOn ne dit pas ça pour rien.",
+          "**Tu es plus attirant**\n**que tu ne le crois.**"
+        ]
+      },
+      "fi": {
+        "titre": "7. Satunnaiset kohteliaisuudet",
+        "paragraphes": [
+          "Tyylisi. Naurusi.\nTuota ei sanota turhaan.",
+          "**Olet houkuttelevampi,**\n**kuin luulet.**"
+        ]
+      },
+      "bg": {
+        "titre": "7. Случайни комплименти",
+        "paragraphes": [
+          "Стилът ти. Смехът ти.\nХората не казват това без причина.",
+          "**По-привлекателен си,**\n**отколкото мислиш.**"
+        ]
+      },
+      "sv": {
+        "titre": "7. Slumpmässiga komplimanger",
+        "paragraphes": [
+          "Din stil. Ditt skratt.\nFolk säger inte det för ingenting.",
+          "**Du är mer attraktiv**\n**än du tror.**"
+        ]
       }
     },
     {
@@ -628,6 +1198,76 @@
           "La atracción no es solo físico. Es cómo se sienten los demás contigo.",
           "**Un niño espera que lo noten.**\n**Un hombre vale la pena notarlo.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Anziehung ist nicht nur Aussehen.\nEs ist, wie sich Menschen bei dir fühlen.",
+          "**Ein Junge wartet darauf, bemerkt zu werden.**\n**Einen Mann bemerkt man gern.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Přitažlivost není jen vzhled.\nJe to, jak se lidé cítí kolem tebe.",
+          "**Kluk čeká, až si ho někdo všimne.**\n**Muže stojí za to si všimnout.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Pievilcība nav tikai izskats.\nTā ir tas, kā cilvēki jūtas tev blakus.",
+          "**Zēns gaida, kad viņu pamanīs.**\n**Vīru ir vērts pamanīt.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Atrakcyjność to nie tylko wygląd.\nTo to, jak ludzie czują się przy tobie.",
+          "**Chłopiec czeka, aż ktoś go zauważy.**\n**Mężczyznę warto zauważyć.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Privlačnost nije samo izgled.\nTo je kako se ljudi osjećaju uz tebe.",
+          "**Dječak čeka da ga netko primijeti.**\n**Muškarca vrijedi primijetiti.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Trauka – ne tik išvaizda.\nTai, kaip žmonės jaučiasi šalia tavęs.",
+          "**Berniukas laukia, kol jį pastebės.**\n**Vyrą verta pastebėti.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "L'attirance, ce n'est pas que le physique.\nC'est ce que les gens ressentent près de toi.",
+          "**Un garçon attend d'être remarqué.**\n**Un homme mérite d'être remarqué.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Viehätys ei ole pelkkää ulkonäköä.\nSe on se, miltä ihmisistä tuntuu lähelläsi.",
+          "**Poika odottaa tulevansa huomatuksi.**\n**Mies on huomaamisen arvoinen.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Привлекателността не е само външен вид.\nТова е как се чувстват хората около теб.",
+          "**Момчето чака да го забележат.**\n**Мъжът си заслужава да бъде забелязан.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Attraktion är inte bara utseende.\nDet är hur folk känner sig runt dig.",
+          "**En pojke väntar på att bli sedd.**\n**En man är värd att lägga märke till.**"
+        ]
       }
     },
     {
@@ -675,6 +1315,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

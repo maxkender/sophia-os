@@ -50,7 +50,7 @@ export type Zone = {
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
   taille?: number;
-  align?: "gauche" | "centre";
+  align?: "gauche" | "centre" | "droite";
   /** `texte` : "haut" (défaut) ou "centre" dans la zone ; `titre` et `item` : "centre" (défaut) ou "haut". */
   vertical?: "haut" | "centre" | "bas";
   /** `texte` : en gras (Nunito Sans 700). */
@@ -62,7 +62,7 @@ export type Zone = {
   /** `titre` / `item` : garder la casse du texte (un nom d'appli : « Calyra »). */
   casse?: "libre";
   /** Une autre de ses polices : "serif" (le titre de sa couverture), "etiquette" (ses étiquettes noires), "titre" (une pastille en capitales condensées). */
-  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins" | "pinceau" | "main" | "carnet" | "carlito" | "oswald-600" | "oswald-700" | "nunito-600" | "nunito-italique" | "nunito-italique-gras" | "source-600";
+  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins" | "pinceau" | "main" | "carnet" | "carlito" | "oswald-600" | "oswald-700" | "nunito-600" | "nunito-italique" | "nunito-italique-gras" | "source-600" | "dm-italique" | "andika-gras" | "andika";
   /** L'espacement des lettres, en part de la taille (ses pastilles espacées : 0,12). */
   espace?: number;
   /** Aucun retour à la ligne automatique : seulement les `\n` (ses listes à puces, une ligne par puce). */
@@ -79,6 +79,8 @@ export type Zone = {
   contour?: number;
   /** Effacer seulement son encre (luminance sous ce seuil, élargie de 3 px) en la bouchant depuis les pixels voisins : sa bande rose et son papier restent. */
   encre?: number;
+  /** Comme `encre`, pour un texte CLAIR sur un fond foncé (son texte blanc sur un bandeau) : les pixels au-dessus de ce seuil sont bouchés depuis leurs voisins. */
+  encreClaire?: number;
   /** Une zone `efface` recouverte par son propre papier, pris à ce décalage [dx, dy] (un multiple du pas de son quadrillage). */
   depuis?: [number, number];
   /** L'effacement en fondu d'un bord à l'autre (son fond en léger dégradé). */
@@ -393,13 +395,15 @@ function coeur(ctx: Ctx, x: number, base: number, taille: number, couleur: strin
 }
 
 /** Son encre bouchée : les pixels sombres (et 3 px autour) remplis par diffusion depuis leurs voisins clairs. */
-function boucher(ctx: Ctx, [x, y, l, h]: Zone["box"], seuil: number) {
+function boucher(ctx: Ctx, [x, y, l, h]: Zone["box"], seuil: number, claire = false) {
   const img = ctx.getImageData(x, y, l, h);
   const d = img.data;
   const m = new Uint8Array(l * h);
   for (let j = 0; j < h; j++) for (let i = 0; i < l; i++) {
     const k = (j * l + i) * 4;
-    if (0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2] < seuil)
+    const lu = 0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2];
+    // Texte clair : son blanc a plus de bleu que le crème du papier (b − v > −6), le crème autour du pinceau reste.
+    if (claire ? lu > seuil && d[k + 2] - d[k + 1] > -6 : lu < seuil)
       for (let dj = -3; dj <= 3; dj++) for (let di = -3; di <= 3; di++) {
         const ii = i + di, jj = j + dj;
         if (ii >= 0 && jj >= 0 && ii < l && jj < h) m[jj * l + ii] = 1;
@@ -503,7 +507,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.putImageData(ctx.getImageData(x + dx, y + dy, l, h), x, y);
       if (z.type === "efface") continue;
     }
-    if (z.encre) boucher(ctx, z.box, z.encre);
+    if (z.encreClaire) boucher(ctx, z.box, z.encreClaire, true);
+    else if (z.encre) boucher(ctx, z.box, z.encre);
     else effacer(ctx, z.box, z.lisse);
     if (z.pois) pointiller(ctx, z.box, z.pois);
     if (z.type === "efface") continue;
@@ -522,7 +527,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.fixe ? { lignes: 20 } : {}), ...(z.min ? { min: z.min } : {}) };
     if (st.majuscules && z.casse !== "libre") texte = texte.toLocaleUpperCase(langue);
-    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, pinceau: POLICE.pinceau, main: POLICE.main, carnet: POLICE.carnet, carlito: z.gras ? POLICE.carlitoGras : POLICE.carlito, nunito: z.gras ? POLICE.gras : POLICE.texte, "oswald-600": POLICE.oswald600, "oswald-700": POLICE.oswald700, "nunito-600": z.gras ? POLICE.gras : POLICE.nunito600, "nunito-italique": POLICE.nunitoItal, "nunito-italique-gras": POLICE.nunitoItalGras, "source-600": z.gras ? POLICE.sourceGras : POLICE.source600 };
+    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, pinceau: POLICE.pinceau, main: POLICE.main, carnet: POLICE.carnet, carlito: z.gras ? POLICE.carlitoGras : POLICE.carlito, nunito: z.gras ? POLICE.gras : POLICE.texte, "oswald-600": POLICE.oswald600, "oswald-700": POLICE.oswald700, "nunito-600": z.gras ? POLICE.gras : POLICE.nunito600, "nunito-italique": POLICE.nunitoItal, "nunito-italique-gras": POLICE.nunitoItalGras, "source-600": z.gras ? POLICE.sourceGras : POLICE.source600, "dm-italique": POLICE.dmItal, "andika-gras": POLICE.andikaGras, andika: POLICE.andika };
     const nomPolice = z.police ? AUTRES[z.police] : z.type === "texte" && z.gras ? POLICE.gras : st.police;
     if (z.type === "pastille") {
       // Sa pastille rose, redessinée à la largeur du texte, calée à gauche.
@@ -533,7 +538,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const tw = ctx.measureText(r.lignes[0]).width - stp.espace * r.taille;
       const pw = tw + 56;
       const py = y + (h - ph) / 2;
-      const px = z.align === "centre" ? x + (l - pw) / 2 : x;
+      const px = z.align === "centre" ? x + (l - pw) / 2 : z.align === "droite" ? x + l - pw : x;
       rectArrondi(ctx, px, py, pw, ph, ph / 2);
       ctx.fillStyle = z.fond ?? C.pastille;
       ctx.fill();
@@ -561,12 +566,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const base = z.couleur?.startsWith("#") ? z.couleur : z.couleur === "noir" ? C.noir : z.type === "titre" ? (z.couleur === "rose" ? C.rose : C.bordeaux) : z.type === "item" ? C.bordeaux : z.couleur === "bordeaux" ? C.bordeaux : C.gris;
     for (const [i, ln] of r.lignes.entries()) {
       const largeur = ctx.measureText(nu(ln)).width * k;
-      let lx = z.align === "centre" ? x + (l - largeur) / 2 : x;
+      let lx = z.align === "centre" ? x + (l - largeur) / 2 : z.align === "droite" ? x + l - largeur : x;
       const ly = base0 + i * pasL;
       // `{…}` : l'autre couleur du titre ; `**…**` : en gras bordeaux dans un texte.
       const parts = z.type === "texte" ? morceaux(ln.replace(/[{}]/g, ""), "**", "**") : morceaux(ln.replace(/\*\*/g, ""), "{", "}");
       for (const p of parts) {
-        if (z.type === "texte") police(ctx, p.marque && !z.marque ? (z.police === "source" ? POLICE.sourceGras : POLICE.gras) : nomPolice, r.taille, st.espace);
+        if (z.type === "texte") police(ctx, p.marque && !z.marque ? (z.police === "source" ? POLICE.sourceGras : z.police === "playfair-normal" ? POLICE.playfairGras : z.police === "andika" ? POLICE.andikaGras : POLICE.gras) : nomPolice, r.taille, st.espace);
         else police(ctx, p.marque && z.police_accent ? AUTRES[z.police_accent] : nomPolice, r.taille, st.espace);
         ctx.fillStyle = p.marque ? (z.type === "texte" ? z.marque ?? C.bordeaux : z.accent ?? (base === C.rose ? C.bordeaux : C.rose)) : base;
         // « ♡ » : son petit cœur au trait, dessiné (aucune de ses polices ne l'a).

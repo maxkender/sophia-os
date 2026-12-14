@@ -1,0 +1,424 @@
+{
+ "id": "df-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+  "vues": 504000,
+  "publie_le": "2026-03-13",
+  "accroche": "Morning Habits That Prevent Bloating"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+ "titre": {
+  "en": "Morning Habits That Prevent Bloating",
+  "sr": "Jutarnje navike koje sprečavaju nadutost",
+  "hu": "Reggeli szokások a puffadás ellen",
+  "it": "Abitudini mattutine che prevengono il gonfiore",
+  "pt-BR": "Hábitos matinais que evitam o inchaço",
+  "ro": "Obiceiuri de dimineață care previn balonarea",
+  "el": "Πρωινές συνήθειες που προλαμβάνουν το φούσκωμα"
+ },
+ "legendes": {
+  "en": "#bloating #flatstomach #fitness #health",
+  "sr": "#nadutost #ravanstomak #fitnes #zdravlje",
+  "hu": "#puffadás #laposhas #fitness #egészség",
+  "it": "#gonfiore #panciapiatta #fitness #salute",
+  "pt-BR": "#inchaço #barrigachapada #fitness #saude",
+  "ro": "#balonare #abdomenplat #fitness #sanatate",
+  "el": "#φούσκωμα #επίπεδηκοιλιά #γυμναστική #υγεία"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7616670308858219796/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 2
+  },
+  "images/source/7616670308858219796/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 3
+  },
+  "images/source/7616670308858219796/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 5
+  },
+  "images/source/7616670308858219796/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Morning Habits That Prevent Bloating » (504 k vues, 6,8 k enregistrements, 13/03). Ses 6 slides au pixel près, son texte noir retiré sans IA (FSR) et réécrit à ses polices (sa liste à puces du 02 gardée). Un point ajouté au milieu (04, la slide Calyra) : « Track your breakfast carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture, sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (10/12).",
+ "slides": [
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 480,
+    "bas": 1010,
+    "titre": {
+     "en": "Morning Habits That Prevent Bloating",
+     "sr": "Jutarnje navike koje sprečavaju nadutost",
+     "hu": "Reggeli szokások a puffadás ellen",
+     "it": "Abitudini mattutine che prevengono il gonfiore",
+     "pt-BR": "Hábitos matinais que evitam o inchaço",
+     "ro": "Obiceiuri de dimineață care previn balonarea",
+     "el": "Πρωινές συνήθειες που προλαμβάνουν το φούσκωμα"
+    },
+    "mise": {
+     "taille": 123,
+     "largeur": 880,
+     "pas": 0.97
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      95,
+      960,
+      643
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 109,
+    "bas": 744,
+    "numero": "01",
+    "titre": {
+     "en": "Drink water first thing",
+     "sr": "Prvo popij vodu",
+     "hu": "Először igyál vizet",
+     "it": "Bevi acqua appena sveglia",
+     "pt-BR": "Beba água logo cedo",
+     "ro": "Bea apă la prima oră",
+     "el": "Πιες νερό πρώτα απ’ όλα"
+    },
+    "phrase": {
+     "en": "Your body gets dehydrated overnight. Drinking water helps kickstart digestion and reduce bloating.",
+     "sr": "Telo se tokom noći dehidrira. Voda pomaže da pokreneš varenje i smanjiš nadutost.",
+     "hu": "Éjszaka kiszárad a szervezeted. A víz segít beindítani az emésztést és csökkenteni a puffadást.",
+     "it": "Di notte il corpo si disidrata. L’acqua aiuta ad avviare la digestione e a ridurre il gonfiore.",
+     "pt-BR": "Seu corpo desidrata durante a noite. A água ajuda a dar a partida na digestão e a reduzir o inchaço.",
+     "ro": "Corpul se deshidratează peste noapte. Apa ajută la pornirea digestiei și reduce balonarea.",
+     "el": "Το σώμα αφυδατώνεται τη νύχτα. Το νερό βοηθά να ξεκινήσει η πέψη και να μειωθεί το φούσκωμα."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7616670308858219796/2.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      119,
+      960,
+      655
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 133,
+    "bas": 780,
+    "numero": "02",
+    "titre": {
+     "en": "Eat a light breakfast",
+     "sr": "Doručkuj lagano",
+     "hu": "Reggelizz könnyen",
+     "it": "Fai una colazione leggera",
+     "pt-BR": "Tome um café leve",
+     "ro": "Ia un mic-dejun ușor",
+     "el": "Φάε ελαφρύ πρωινό"
+    },
+    "phrase": {
+     "en": "Choose easy to digest foods like:\n• Banana\n• Greek yogurt\n• Oatmeal",
+     "sr": "Biraj hranu koja se lako vari:\n• Banana\n• Grčki jogurt\n• Ovsene pahuljice",
+     "hu": "Válassz könnyen emészthető ételeket, például:\n• Banán\n• Görög joghurt\n• Zabkása",
+     "it": "Scegli cibi facili da digerire, come:\n• Banana\n• Yogurt greco\n• Fiocchi d’avena",
+     "pt-BR": "Prefira alimentos leves, como:\n• Banana\n• Iogurte grego\n• Aveia",
+     "ro": "Alege alimente ușor digerabile:\n• Banane\n• Iaurt grecesc\n• Fulgi de ovăz",
+     "el": "Διάλεξε τροφές που χωνεύονται εύκολα, όπως:\n• Μπανάνα\n• Στραγγιστό γιαούρτι\n• Βρώμη"
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7616670308858219796/3.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      578
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 715,
+    "numero": "03",
+    "titre": {
+     "en": "Move your body",
+     "sr": "Pokreni telo",
+     "hu": "Mozogj egy kicsit",
+     "it": "Muovi il corpo",
+     "pt-BR": "Mexa o corpo",
+     "ro": "Mișcă-te",
+     "el": "Κουνήσου"
+    },
+    "phrase": {
+     "en": "A short walk or stretch helps stimulate digestion and prevents gas buildup.",
+     "sr": "Kratka šetnja ili istezanje podstiče varenje i sprečava nakupljanje gasova.",
+     "hu": "Egy rövid séta vagy nyújtás serkenti az emésztést, és megelőzi a gázok felgyűlését.",
+     "it": "Una breve camminata o un po’ di stretching stimola la digestione ed evita l’accumulo di gas.",
+     "pt-BR": "Uma caminhada curta ou um alongamento estimula a digestão e evita o acúmulo de gases.",
+     "ro": "O plimbare scurtă sau câteva întinderi stimulează digestia și previn acumularea gazelor.",
+     "el": "Ένας σύντομος περίπατος ή λίγες διατάσεις βοηθούν την πέψη και αποτρέπουν τη συσσώρευση αερίων."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7616670308858219796/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 790,
+    "numero": "04",
+    "titre": {
+     "en": "Track your breakfast carbs",
+     "sr": "Prati ugljene hidrate u doručku",
+     "hu": "Figyeld a reggeli szénhidrátot",
+     "it": "Traccia i carboidrati a colazione",
+     "pt-BR": "Registre o carboidrato do café",
+     "ro": "Notează carbohidrații de dimineață",
+     "el": "Κατέγραψε τους υδατάνθρακες του πρωινού"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 860,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      575
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 712,
+    "numero": "05",
+    "titre": {
+     "en": "Avoid drinking too fast",
+     "sr": "Ne pij prebrzo",
+     "hu": "Ne igyál túl gyorsan",
+     "it": "Non bere troppo in fretta",
+     "pt-BR": "Evite beber rápido demais",
+     "ro": "Nu bea prea repede",
+     "el": "Μην πίνεις πολύ γρήγορα"
+    },
+    "phrase": {
+     "en": "Drinking quickly can make you swallow air, which may cause bloating.",
+     "sr": "Kad piješ brzo, gutaš vazduh, što može da izazove nadutost.",
+     "hu": "A gyors ivástól levegőt nyelhetsz, ami puffadást okozhat.",
+     "it": "Bere in fretta ti fa ingoiare aria, e questo può causare gonfiore.",
+     "pt-BR": "Beber rápido pode fazer você engolir ar, o que pode causar inchaço.",
+     "ro": "Când bei repede, poți înghiți aer, ceea ce poate provoca balonare.",
+     "el": "Όταν πίνεις γρήγορα, μπορεί να καταπιείς αέρα και να φουσκώσεις."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7616670308858219796/5.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      660
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 762,
+    "numero": "06",
+    "titre": {
+     "en": "Eat slowly & mindfully",
+     "sr": "Jedi polako i svesno",
+     "hu": "Egyél lassan, figyelemmel",
+     "it": "Mangia piano e con calma",
+     "pt-BR": "Coma devagar e com atenção",
+     "ro": "Mănâncă încet și atent",
+     "el": "Τρώγε αργά και με προσοχή"
+    },
+    "phrase": {
+     "en": "Eating too fast can trap air in your stomach.\nSlow eating = better digestion and less bloating.",
+     "sr": "Prebrzo jedenje može da zarobi vazduh u stomaku.\nSporo jedenje = bolje varenje i manje nadutosti.",
+     "hu": "A túl gyors evéstől levegő szorulhat a gyomrodba.\nLassú evés = jobb emésztés, kevesebb puffadás.",
+     "it": "Mangiare troppo in fretta può intrappolare aria nello stomaco.\nMangiare piano = digestione migliore e meno gonfiore.",
+     "pt-BR": "Comer rápido demais pode prender ar no estômago.\nComer devagar = digestão melhor e menos inchaço.",
+     "ro": "Mâncatul prea repede poate prinde aer în stomac.\nMâncat încet = digestie mai bună și mai puțină balonare.",
+     "el": "Όταν τρως πολύ γρήγορα, μπορεί να εγκλωβιστεί αέρας στο στομάχι.\nΑργό φαγητό = καλύτερη πέψη και λιγότερο φούσκωμα."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72
+    }
+   },
+   "fond": "images/fond/7616670308858219796/6.jpg"
+  }
+ ]
+}

@@ -2,14 +2,14 @@ import * as React from "react";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { AlertTriangle, ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff } from "lucide-react";
+import { AlertTriangle, ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff, Pause } from "lucide-react";
 
 import { LogoApplication } from "@/components/brand/LogoApplication";
 import { abrege, exact } from "@/components/charts/echelle";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Segments } from "@/components/ui/segments";
-import { listerAnglesPlacement, listerLabels100Podz } from "@/features/moteur/apiAngles";
+import { listerAnglesPlacement, listerLabels100Podz, listerPodzDesLabels } from "@/features/moteur/apiAngles";
 import { nomApplication } from "@/features/moteur/applications";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
 import { anglesManquants, estLabelNeuf } from "@/features/moteur/multiapp/angles";
@@ -23,6 +23,7 @@ import {
   aTester,
   estLabelInactif,
   FENETRE_JOURS,
+  labelsEnPause,
   lireForme,
   lireGrilleLabels,
   lireRemakesLabels,
@@ -94,6 +95,7 @@ function CarteDuLabel({
   multi,
   sansAngle,
   inactif,
+  enPause,
 }: {
   label: LabelMoteur;
   carte: CarteLabel | undefined;
@@ -108,6 +110,8 @@ function CarteDuLabel({
   sansAngle: boolean;
   /** Ni post sur 30 jours ni compte actif : la carte est grisée et passe en fin de grille. */
   inactif: boolean;
+  /** 10/12 : les podz arrêtés d'un label en pause (100 % podz, aucun podz actif) ; nul sinon. Grisée comme inactive. */
+  enPause: string[] | null;
 }) {
   const { t, i18n } = useTranslation();
   const langue = localeDate(i18n.language);
@@ -123,10 +127,11 @@ function CarteDuLabel({
       data-testid={`carte-label-${label.nom}`}
       data-a-agir={aAgir ? "" : undefined}
       data-inactif={inactif ? "" : undefined}
+      data-en-pause={enPause ? "" : undefined}
       className={cn(
         "group flex flex-col overflow-hidden rounded-lg border bg-card transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         aAgir && "border-2 border-destructive bg-destructive/5 shadow-md ring-4 ring-destructive/20",
-        inactif && "border-dashed bg-muted/40 opacity-60 grayscale transition-opacity hover:opacity-100",
+        (inactif || enPause) && "border-dashed bg-muted/40 opacity-60 grayscale transition-opacity hover:opacity-100",
       )}
     >
       {aAgir && (
@@ -160,7 +165,19 @@ function CarteDuLabel({
           </span>
         )}
         <div className="absolute left-2 top-2 flex flex-wrap gap-1">
-          {inactif && (
+          {/* La pause dit déjà pourquoi le label ne poste plus : pas de badge « inactif » en plus. */}
+          {enPause ? (
+            <Badge
+              variant="neutral"
+              size="sm"
+              className="bg-foreground text-background"
+              title={t("labelsPage.enPauseAide", { podz: enPause.join(", ") })}
+              data-testid={`en-pause-${label.nom}`}
+            >
+              <Pause aria-hidden />
+              {t("labelsPage.enPause")}
+            </Badge>
+          ) : inactif && (
             <Badge variant="neutral" size="sm" title={t("labelsPage.grille.inactifAide", { jours: FENETRE_JOURS })} data-testid={`inactif-${label.nom}`}>
               {t("labelsPage.grille.inactif")}
             </Badge>
@@ -281,6 +298,12 @@ export function GrilleLabels({
   const cartes = useQuery({ queryKey: ["labels-grille"], queryFn: lireGrilleLabels, staleTime: 5 * 60_000 });
   const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement });
   const podz = useQuery({ queryKey: ["labels-100-podz"], queryFn: listerLabels100Podz });
+  // 10/12 : les podz de chaque label (même clé que le tableau), pour dire quels labels sont en pause.
+  const tousPodz = useQuery({ queryKey: ["labels-podz"], queryFn: listerPodzDesLabels });
+  const enPause = React.useMemo(
+    () => (podz.data && tousPodz.data ? labelsEnPause(tousPodz.data, podz.data) : new Map<string, string[]>()),
+    [podz.data, tousPodz.data],
+  );
   const stocks = useQuery({ queryKey: ["labels-stock"], queryFn: () => lireStocksLabels(), staleTime: 5 * 60_000 });
   // 1017 : les remakes des podz, lus à part (une seconde ou deux) ; sans eux, la grille reste telle quelle.
   const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
@@ -303,17 +326,27 @@ export function GrilleLabels({
         const rm = remakes.data?.find((x) => x.labelId === label.id);
         const carte = cartes.data?.get(label.id);
         const inactif = estLabelInactif(carte, label.created_at);
-        return { label, servies, sansAngle, centPodz, carte, inactif, stock: stocks.data?.get(label.id), remakes: rm };
+        const pause = enPause.get(label.id) ?? null;
+        return { label, servies, sansAngle, centPodz, carte, inactif, pause, stock: stocks.data?.get(label.id), remakes: rm };
       })
-      .filter((l) => (filtre === "toutes" ? true : filtre === "sans" ? l.servies.length === 0 : l.servies.includes(filtre)))
+      .filter((l) =>
+        filtre === "toutes"
+          ? true
+          : filtre === "sans"
+            ? l.servies.length === 0
+            : filtre === "pause"
+              ? l.pause !== null
+              : l.servies.includes(filtre),
+      )
       .filter((l) => !r || l.label.nom.toLowerCase().includes(r));
     const forme = (c: CarteLabel | undefined) => lireForme(c?.forme).ecart ?? -Infinity;
     const stock = (l: (typeof liste)[number]) => stockMin(l.label.id, l.servies, multi) ?? Infinity;
+    // Les labels en pause ou inactifs à la fin, quel que soit le tri (sauf par nom).
+    const enFin = (l: (typeof liste)[number]) => l.inactif || l.pause !== null;
     return liste.sort((a, b) => {
       const parNom = a.label.nom.localeCompare(b.label.nom);
       if (tri === "nom") return parNom;
-      // Les labels inactifs à la fin, quel que soit le tri (sauf par nom).
-      if (a.inactif !== b.inactif) return a.inactif ? 1 : -1;
+      if (enFin(a) !== enFin(b)) return enFin(a) ? 1 : -1;
       if (tri === "stock") return stock(a) - stock(b) || parNom;
       if (tri === "aTester") return (a.stock ? aTester(a.stock) : Infinity) - (b.stock ? aTester(b.stock) : Infinity) || parNom;
       // Les podz à agir d'abord, puis les moins de remakes ; les labels sans podz à la fin.
@@ -327,9 +360,10 @@ export function GrilleLabels({
       if (tri === "mediane") return (b.carte?.mediane ?? -1) - (a.carte?.mediane ?? -1) || parNom;
       return (b.carte?.vues ?? -1) - (a.carte?.vues ?? -1) || parNom;
     });
-  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, remakes.data, filtre, tri, recherche]);
+  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, remakes.data, enPause, filtre, tri, recherche]);
 
   const sansAppli = multi.liens ? labels.some((l) => applicationsDuLabel(l.id, multi.liens!).length === 0) : false;
+  const nbEnPause = labels.filter((l) => enPause.has(l.id)).length;
 
   return (
     <div className="space-y-4" data-testid="grille-labels">
@@ -351,6 +385,7 @@ export function GrilleLabels({
                 ),
               })),
               ...(sansAppli ? [{ cle: "sans", contenu: t("labelsPage.grille.sansAppli") }] : []),
+              ...(nbEnPause > 0 ? [{ cle: "pause", contenu: t("labelsPage.grille.enPauseFiltre", { n: nbEnPause }) }] : []),
             ]}
           />
         )}
@@ -388,6 +423,7 @@ export function GrilleLabels({
               multi={multi}
               sansAngle={l.sansAngle}
               inactif={l.inactif}
+              enPause={l.pause}
             />
           ))}
         </div>

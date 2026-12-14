@@ -1,0 +1,669 @@
+{
+ "id": "bm-029",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7712555213151866133",
+  "vues": 241900,
+  "publie_le": "2026-11-26",
+  "accroche": "(sans texte) squelette faible entouré de mauvaises habitudes / squelette fort entouré de bonnes habitudes"
+ },
+ "titre": {
+  "en": "bones tierlist for optimal health",
+  "it": "tierlist delle ossa per la salute",
+  "hu": "csont tierlist az egészségért",
+  "sr": "tierlista kostiju za zdravlje",
+  "ro": "tierlist oase pentru sănătate",
+  "de": "knochen tierlist für deine gesundheit",
+  "tr": "sağlık için kemik tier listesi"
+ },
+ "legendes": {
+  "en": "how strong are your bones? 🦴 #bones #health #biohacking #biology #wellness",
+  "it": "quanto sono forti le tue ossa? 🦴 #ossa #salute #biohacking #biologia #benessere",
+  "hu": "mennyire erősek a csontjaid? 🦴 #csontok #egészség #biohacking #biológia #wellness",
+  "sr": "koliko su jake tvoje kosti? 🦴 #kosti #zdravlje #biohacking #biologija #wellness",
+  "ro": "cât de puternice sunt oasele tale? 🦴 #oase #sănătate #biohacking #biologie #wellness",
+  "de": "wie stark sind deine knochen? 🦴 #knochen #gesundheit #biohacking #biologie #wellness",
+  "tr": "kemiklerin ne kadar güçlü? 🦴 #kemik #sağlık #biohacking #biyoloji #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 11/12 (règle du 09/12 : tous les remakes dans l'ordre de la boîte) du post prouvé de @evofaceprime 7712555213151866133 (241,9 k vues, 26/11), 2e compte modèle. Son format (collage sans texte sur fond bleu : squelette faible entouré de canapé, pain blanc, lait végétal, fast-food, cola, écran ; squelette fort entouré d'œufs, lait, viande et poisson, marche pieds nus, haltères, baies) est refait au gabarit exact de @thebiomechanic, l'atelier n'ayant pas de type collage : même thème (les os), habitudes reprises de ses deux slides en tier list F→S. Pas de type_bleo : c'est un remake, le lien du post en source. Élément Calyra (slide 8, A tier) « Protein At Every Meal » : photo de repas de la banque, sans logo, l'appli nommée une fois avec le mot appli, protéines estimées (pods/CALYRA.md). Photos écartées : canette « poppi » et canette Coca-Cola (marques lisibles), lait en briques Oatly (marque), silhouette fumant (possible scène de série). Faits : les astronautes perdent de la masse osseuse en apesanteur, environ 1 à 1,5 % par mois au niveau de la hanche (NASA) ; cola quotidien et densité minérale osseuse plus basse à la hanche chez les femmes, pas avec les autres sodas (Tucker et al., AJCN 2006, Framingham Osteoporosis Study) ; restriction calorique de ~25 % pendant 2 ans, petite baisse de densité osseuse hanche et rachis (Villareal et al., JBMR 2016, essai CALERIE) ; natation et densité osseuse, effet faible ou nul (Gómez-Bruton et al., PLoS One 2013, revue systématique) ; calcium du chou kale absorbé aussi bien que celui du lait (Heaney & Weaver, AJCN 1990), calcium des épinards très peu absorbé (Heaney et al., AJCN 1988) ; vitamine D produite par la peau au soleil et nécessaire à l'absorption du calcium (NIH Office of Dietary Supplements) ; un verre de lait ~300 mg de calcium, un yaourt nature 230 g ~ 300-400 mg, besoin adulte 1 000 mg (NIH ODS) ; les protéines forment environ la moitié du volume osseux et un apport suffisant est lié à une meilleure densité (Heaney & Layman, AJCN 2008 ; Wallace & Frankenfeld, J Am Coll Nutr 2017, méta-analyse) ; essai LIFTMOR, entraînement lourd 2 fois par semaine pendant 8 mois, densité osseuse rachis et col du fémur en hausse, groupe témoin en baisse (Watson et al., JBMR 2018). Rien de médical (aucune maladie nommée), aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/longevite.jpg",
+   "en": {
+    "lignes": [
+     "Bones Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Delle Ossa",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Csont Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Kostiju",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Oase",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Knochen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Kemik Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-assis.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Sitting All Day",
+    "paragraphes": [
+     "Bones get stronger when they carry load. Sitting all day gives them almost none, which is why astronauts in zero gravity lose bone fast.",
+     "Stand, walk, take the stairs: every step is a small signal to your skeleton."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Stare Seduti Tutto il Giorno",
+    "paragraphes": [
+     "Le ossa si rafforzano quando portano un carico. Stare seduti tutto il giorno non gliene dà quasi nessuno, ed è per questo che gli astronauti in assenza di gravità perdono osso in fretta.",
+     "Alzati, cammina, prendi le scale: ogni passo è un piccolo segnale per il tuo scheletro."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Egész Nap Ülni",
+    "paragraphes": [
+     "A csontok akkor erősödnek, ha terhet viselnek. Az egész napos ülés szinte semmit nem ad nekik, ezért veszítenek gyorsan csonttömeget az űrhajósok súlytalanságban.",
+     "Állj fel, sétálj, menj lépcsőn: minden lépés egy kis jel a csontvázadnak."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Sedenje Ceo Dan",
+    "paragraphes": [
+     "Kosti jačaju kada nose opterećenje. Sedenje ceo dan im ne daje skoro ništa, zato astronauti u bestežinskom stanju brzo gube kost.",
+     "Ustani, hodaj, idi stepenicama: svaki korak je mali signal tvom skeletu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Să Stai Jos Toată Ziua",
+    "paragraphes": [
+     "Oasele devin mai puternice când duc o greutate. Statul jos toată ziua nu le dă aproape deloc, de aceea astronauții fără gravitație pierd os repede.",
+     "Ridică-te, mergi, urcă pe scări: fiecare pas e un mic semnal pentru scheletul tău."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Den Ganzen Tag Sitzen",
+    "paragraphes": [
+     "Knochen werden stärker, wenn sie Last tragen. Den ganzen Tag sitzen gibt ihnen fast keine, deshalb verlieren Astronauten in der Schwerelosigkeit so schnell Knochenmasse.",
+     "Steh auf, geh, nimm die Treppe: Jeder Schritt ist ein kleines Signal an dein Skelett."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bütün Gün Oturmak",
+    "paragraphes": [
+     "Kemikler yük taşıdıkça güçlenir. Bütün gün oturmak onlara neredeyse hiç yük vermez, bu yüzden yer çekimsiz ortamdaki astronotlar hızla kemik kaybeder.",
+     "Kalk, yürü, merdiven çık: her adım iskeletine küçük bir sinyaldir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-cola.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "F",
+    "nom": "Cola Every Day",
+    "paragraphes": [
+     "In the Framingham study, women who drank cola every day had lower hip bone density than women who drank it less than once a month.",
+     "Other fizzy drinks didn't show the same link. Make water or milk your everyday drink."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Cola Ogni Giorno",
+    "paragraphes": [
+     "Nello studio Framingham, le donne che bevevano cola ogni giorno avevano una densità ossea dell'anca più bassa di quelle che la bevevano meno di una volta al mese.",
+     "Per le altre bibite gassate il legame non c'era. Fai dell'acqua o del latte la tua bevanda di tutti i giorni."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Kóla Minden Nap",
+    "paragraphes": [
+     "A Framingham-vizsgálatban azoknak a nőknek, akik minden nap kólát ittak, alacsonyabb volt a csípőcsont-sűrűségük, mint akik havonta egyszer sem.",
+     "A többi szénsavas üdítőnél nem volt ilyen összefüggés. Legyen a víz vagy a tej a mindennapi italod."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Kola Svaki Dan",
+    "paragraphes": [
+     "U studiji Framingham, žene koje su pile kolu svaki dan imale su manju gustinu kostiju kuka od onih koje su je pile ređe od jednom mesečno.",
+     "Ostala gazirana pića nisu pokazala istu vezu. Neka voda ili mleko budu tvoje svakodnevno piće."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Cola în Fiecare Zi",
+    "paragraphes": [
+     "În studiul Framingham, femeile care beau cola în fiecare zi aveau o densitate osoasă mai mică la șold decât cele care o beau mai rar de o dată pe lună.",
+     "Celelalte băuturi carbogazoase nu au arătat aceeași legătură. Fă din apă sau lapte băutura ta de zi cu zi."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Jeden Tag Cola",
+    "paragraphes": [
+     "In der Framingham-Studie hatten Frauen, die jeden Tag Cola tranken, eine geringere Knochendichte an der Hüfte als Frauen, die sie seltener als einmal im Monat tranken.",
+     "Andere Limonaden zeigten diesen Zusammenhang nicht. Mach Wasser oder Milch zu deinem Alltagsgetränk."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Gün Kola",
+    "paragraphes": [
+     "Framingham çalışmasında her gün kola içen kadınların kalça kemik yoğunluğu, ayda bir kereden az içenlerden daha düşüktü.",
+     "Diğer gazlı içeceklerde aynı bağlantı görülmedi. Günlük içeceğin su ya da süt olsun."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-regime.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Crash Dieting",
+    "paragraphes": [
+     "In a 2-year trial, adults who cut their calories by about 25 % lost a little bone density in the hip and spine.",
+     "Losing weight? Go slowly, keep your protein up and keep lifting."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Diete Drastiche",
+    "paragraphes": [
+     "In uno studio di 2 anni, gli adulti che hanno tagliato le calorie di circa il 25 % hanno perso un po' di densità ossea all'anca e alla colonna.",
+     "Vuoi dimagrire? Vai piano, tieni alte le proteine e continua con i pesi."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Villámdiéták",
+    "paragraphes": [
+     "Egy 2 éves vizsgálatban azoknál a felnőtteknél, akik kb. 25 %-kal csökkentették a kalóriabevitelüket, kissé csökkent a csípő és a gerinc csontsűrűsége.",
+     "Fogyni szeretnél? Lassan, sok fehérjével, és ne hagyd abba a súlyzózást."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Drastične Dijete",
+    "paragraphes": [
+     "U studiji od 2 godine, odrasli koji su smanjili kalorije za oko 25 % izgubili su malo gustine kostiju u kuku i kičmi.",
+     "Mršaviš? Polako, drži proteine visoko i nastavi sa tegovima."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Dietele Drastice",
+    "paragraphes": [
+     "Într-un studiu de 2 ani, adulții care și-au redus caloriile cu circa 25 % au pierdut puțin din densitatea osoasă la șold și coloană.",
+     "Vrei să slăbești? Mergi încet, ține proteinele sus și continuă cu greutățile."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Crash-Diäten",
+    "paragraphes": [
+     "In einer 2-jährigen Studie verloren Erwachsene, die ihre Kalorien um etwa 25 % senkten, etwas Knochendichte an Hüfte und Wirbelsäule.",
+     "Du willst abnehmen? Mach es langsam, halte dein Eiweiß hoch und trainier weiter mit Gewichten."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Şok Diyetler",
+    "paragraphes": [
+     "2 yıllık bir çalışmada kalorilerini yaklaşık %25 azaltan yetişkinlerin kalça ve omurga kemik yoğunluğu biraz azaldı.",
+     "Kilo mu veriyorsun? Yavaş git, proteinini yüksek tut ve ağırlık çalışmaya devam et."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-nage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "C",
+    "nom": "Swimming Only",
+    "paragraphes": [
+     "Swimming is great for your heart, but the water carries your weight, and a review of studies found it does little for bone density.",
+     "Love the pool? Keep it, and add some walking, running or lifting each week."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Solo Nuoto",
+    "paragraphes": [
+     "Il nuoto fa benissimo al cuore, ma l'acqua sostiene il tuo peso, e una revisione di studi ha visto che fa poco per la densità ossea.",
+     "Ami la piscina? Tienila, e aggiungi ogni settimana un po' di camminata, corsa o pesi."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak Úszás",
+    "paragraphes": [
+     "Az úszás remek a szívnek, de a víz megtartja a súlyodat, és egy tanulmány-áttekintés szerint keveset tesz a csontsűrűségért.",
+     "Imádod a medencét? Maradjon, de tegyél mellé minden héten egy kis sétát, futást vagy súlyzózást."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Samo Plivanje",
+    "paragraphes": [
+     "Plivanje je odlično za srce, ali voda nosi tvoju težinu, i pregled studija je pokazao da malo pomaže gustini kostiju.",
+     "Voliš bazen? Zadrži ga, i dodaj svake nedelje malo hodanja, trčanja ili tegova."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar Înot",
+    "paragraphes": [
+     "Înotul e excelent pentru inimă, dar apa îți poartă greutatea, iar o analiză a studiilor a arătat că ajută puțin densitatea osoasă.",
+     "Iubești piscina? Păstrează-o și adaugă în fiecare săptămână puțin mers, alergare sau greutăți."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Schwimmen",
+    "paragraphes": [
+     "Schwimmen ist super fürs Herz, aber das Wasser trägt dein Gewicht, und eine Übersichtsarbeit fand kaum Nutzen für die Knochendichte.",
+     "Du liebst das Becken? Bleib dabei und ergänze jede Woche etwas Gehen, Laufen oder Krafttraining."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece Yüzmek",
+    "paragraphes": [
+     "Yüzme kalbin için harikadır ama su ağırlığını taşır ve bir derleme çalışması kemik yoğunluğuna pek katkı sağlamadığını buldu.",
+     "Havuzu mu seviyorsun? Bırakma, ama her hafta biraz yürüyüş, koşu ya da ağırlık ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-brocoli.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Broccoli And Greens",
+    "paragraphes": [
+     "Broccoli, kale and bok choy bring calcium and vitamin K, and the calcium in kale is absorbed about as well as the calcium in milk.",
+     "Spinach is the exception: most of its calcium is locked up and barely absorbed."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Broccoli e Verdure",
+    "paragraphes": [
+     "Broccoli, cavolo riccio e pak choi portano calcio e vitamina K, e il calcio del cavolo riccio si assorbe più o meno come quello del latte.",
+     "Gli spinaci sono l'eccezione: gran parte del loro calcio resta bloccata e si assorbe pochissimo."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Brokkoli és Zöldek",
+    "paragraphes": [
+     "A brokkoli, a fodros kel és a pak choi kalciumot és K-vitamint ad, a fodros kel kalciuma pedig nagyjából olyan jól szívódik fel, mint a tejé.",
+     "A spenót a kivétel: kalciumának nagy része megkötött, és alig szívódik fel."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Brokoli i Zeleniš",
+    "paragraphes": [
+     "Brokoli, kelj i bok čoj donose kalcijum i vitamin K, a kalcijum iz kelja se upija skoro jednako dobro kao kalcijum iz mleka.",
+     "Spanać je izuzetak: većina njegovog kalcijuma je vezana i jedva se upija."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Broccoli și Verdețuri",
+    "paragraphes": [
+     "Broccoli, varza kale și pak choi aduc calciu și vitamina K, iar calciul din kale se absoarbe cam la fel de bine ca cel din lapte.",
+     "Spanacul e excepția: cea mai mare parte din calciul lui e blocată și abia se absoarbe."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Brokkoli und Grünes",
+    "paragraphes": [
+     "Brokkoli, Grünkohl und Pak Choi liefern Kalzium und Vitamin K, und das Kalzium aus Grünkohl wird etwa so gut aufgenommen wie das aus Milch.",
+     "Spinat ist die Ausnahme: Das meiste Kalzium darin ist gebunden und wird kaum aufgenommen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Brokoli ve Yeşillikler",
+    "paragraphes": [
+     "Brokoli, kara lahana ve bok choy kalsiyum ve K vitamini sağlar; kara lahanadaki kalsiyum da neredeyse sütteki kadar iyi emilir.",
+     "Ispanak istisnadır: kalsiyumunun çoğu bağlıdır ve neredeyse hiç emilmez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-soleil.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Daylight Outdoors",
+    "paragraphes": [
+     "Your skin makes vitamin D from sunlight, and your body needs vitamin D to absorb the calcium you eat.",
+     "A short walk outside in daylight helps more than you think. Just don't burn."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Luce del Sole all'Aperto",
+    "paragraphes": [
+     "La pelle produce vitamina D con la luce del sole, e il corpo ha bisogno di vitamina D per assorbire il calcio che mangi.",
+     "Una breve passeggiata fuori alla luce del giorno aiuta più di quanto pensi. Basta non scottarsi."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Napfény a Szabadban",
+    "paragraphes": [
+     "A bőröd napfényből D-vitamint termel, a szervezetednek pedig D-vitamin kell ahhoz, hogy felszívja az elfogyasztott kalciumot.",
+     "Egy rövid séta kint, nappali fényben többet segít, mint gondolnád. Csak le ne égj."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Dnevna Svetlost Napolju",
+    "paragraphes": [
+     "Tvoja koža pravi vitamin D od sunčeve svetlosti, a telu treba vitamin D da upije kalcijum koji jedeš.",
+     "Kratka šetnja napolju po danu pomaže više nego što misliš. Samo nemoj da izgoriš."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Lumină Naturală Afară",
+    "paragraphes": [
+     "Pielea ta produce vitamina D din lumina soarelui, iar corpul are nevoie de vitamina D ca să absoarbă calciul pe care îl mănânci.",
+     "O plimbare scurtă afară, la lumina zilei, ajută mai mult decât crezi. Doar să nu te arzi."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Tageslicht Draußen",
+    "paragraphes": [
+     "Deine Haut bildet mit Sonnenlicht Vitamin D, und dein Körper braucht Vitamin D, um das Kalzium aus dem Essen aufzunehmen.",
+     "Ein kurzer Spaziergang bei Tageslicht hilft mehr, als du denkst. Nur keinen Sonnenbrand."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Dışarıda Gün Işığı",
+    "paragraphes": [
+     "Cildin güneş ışığından D vitamini üretir ve vücudunun yediğin kalsiyumu emmesi için D vitamini gerekir.",
+     "Gün ışığında kısa bir yürüyüş düşündüğünden fazla işe yarar. Yeter ki güneşte yanma."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-yaourt.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Yogurt And Milk",
+    "paragraphes": [
+     "A bowl of yogurt or a glass of milk gives you close to a third of the calcium most adults need in a day.",
+     "Cheese counts too. Skipping dairy? Pick a plant drink with added calcium."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Yogurt e Latte",
+    "paragraphes": [
+     "Una ciotola di yogurt o un bicchiere di latte ti danno quasi un terzo del calcio che serve alla maggior parte degli adulti in un giorno.",
+     "Conta anche il formaggio. Niente latticini? Scegli una bevanda vegetale con calcio aggiunto."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Joghurt és Tej",
+    "paragraphes": [
+     "Egy tál joghurt vagy egy pohár tej közel harmadát adja annak a kalciumnak, amire a legtöbb felnőttnek naponta szüksége van.",
+     "A sajt is számít. Nem eszel tejterméket? Válassz hozzáadott kalciumos növényi italt."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Jogurt i Mleko",
+    "paragraphes": [
+     "Činija jogurta ili čaša mleka ti daju skoro trećinu kalcijuma koji većini odraslih treba dnevno.",
+     "Računa se i sir. Ne jedeš mlečne proizvode? Uzmi biljni napitak sa dodatim kalcijumom."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Iaurt și Lapte",
+    "paragraphes": [
+     "Un bol de iaurt sau un pahar de lapte îți dau aproape o treime din calciul de care au nevoie zilnic majoritatea adulților.",
+     "Contează și brânza. Nu mănânci lactate? Alege o băutură vegetală cu calciu adăugat."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Joghurt und Milch",
+    "paragraphes": [
+     "Eine Schale Joghurt oder ein Glas Milch liefern dir fast ein Drittel des Kalziums, das die meisten Erwachsenen am Tag brauchen.",
+     "Käse zählt auch. Keine Milchprodukte? Nimm einen Pflanzendrink mit zugesetztem Kalzium."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Yoğurt ve Süt",
+    "paragraphes": [
+     "Bir kase yoğurt ya da bir bardak süt, çoğu yetişkinin günlük kalsiyum ihtiyacının neredeyse üçte birini karşılar.",
+     "Peynir de sayılır. Süt ürünü yemiyor musun? Kalsiyum eklenmiş bir bitkisel içecek seç."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/os-repas.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Protein At Every Meal",
+    "paragraphes": [
+     "Protein makes up about half of your bone's volume, and studies link eating enough of it to better bone density.",
+     "I snap my plates with the Calyra app: it estimates the protein, so I can see if dinner gave me 30 g or barely 10."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Proteine a Ogni Pasto",
+    "paragraphes": [
+     "Le proteine formano circa metà del volume delle ossa, e gli studi collegano mangiarne abbastanza a una densità ossea migliore.",
+     "Fotografo i miei piatti con l'app Calyra: stima le proteine, così vedo se la cena me ne ha date 30 g o appena 10."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérje Minden Étkezéshez",
+    "paragraphes": [
+     "A csont térfogatának nagyjából felét fehérje adja, és a kutatások szerint az elég fehérje jobb csontsűrűséggel jár.",
+     "Lefotózom a tányéromat a Calyra alkalmazással: megbecsüli a fehérjét, így látom, hogy a vacsora 30 g-ot adott vagy alig 10-et."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Proteini u Svakom Obroku",
+    "paragraphes": [
+     "Proteini čine oko polovine zapremine kosti, a studije povezuju dovoljno proteina sa boljom gustinom kostiju.",
+     "Slikam svoje tanjire aplikacijom Calyra: proceni proteine, pa vidim da li mi je večera dala 30 g ili jedva 10."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Proteine la Fiecare Masă",
+    "paragraphes": [
+     "Proteinele formează cam jumătate din volumul osului, iar studiile leagă un aport suficient de o densitate osoasă mai bună.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează proteinele, așa văd dacă cina mi-a dat 30 g sau abia 10."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eiweiß zu Jeder Mahlzeit",
+    "paragraphes": [
+     "Eiweiß macht etwa die Hälfte des Knochenvolumens aus, und Studien verbinden genug Eiweiß mit einer besseren Knochendichte.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt das Eiweiß, so sehe ich, ob das Abendessen 30 g hatte oder kaum 10."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Öğünde Protein",
+    "paragraphes": [
+     "Protein kemiğin hacminin yaklaşık yarısını oluşturur ve araştırmalar yeterli protein almayı daha iyi kemik yoğunluğuyla ilişkilendirir.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: proteini tahmin eder, böylece akşam yemeğinin 30 g mı yoksa ancak 10 g mı verdiğini görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/os-squat.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Lifting Heavy",
+    "paragraphes": [
+     "In the LIFTMOR trial, women who lifted heavy twice a week for 8 months gained bone density in the spine and hip, while the light-exercise group lost some.",
+     "Squats, deadlifts and jumps: load is the language your bones understand."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Sollevare Pesi Pesanti",
+    "paragraphes": [
+     "Nello studio LIFTMOR, le donne che hanno sollevato pesi pesanti due volte a settimana per 8 mesi hanno aumentato la densità ossea di colonna e anca, mentre il gruppo con esercizi leggeri ne ha persa.",
+     "Squat, stacchi e salti: il carico è la lingua che le tue ossa capiscono."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Nehéz Súlyok Emelése",
+    "paragraphes": [
+     "A LIFTMOR-vizsgálatban azoknál a nőknél, akik 8 hónapig heti kétszer nehéz súlyokat emeltek, nőtt a gerinc és a csípő csontsűrűsége, a könnyű edzést végző csoportban viszont csökkent.",
+     "Guggolás, felhúzás és ugrások: a terhelés az a nyelv, amit a csontjaid értenek."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Dizanje Teških Tegova",
+    "paragraphes": [
+     "U studiji LIFTMOR, žene koje su 8 meseci dva puta nedeljno dizale teške tegove povećale su gustinu kostiju kičme i kuka, dok je grupa sa laganim vežbama izgubila deo.",
+     "Čučnjevi, mrtvo dizanje i skokovi: opterećenje je jezik koji tvoje kosti razumeju."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Ridicatul de Greutăți Mari",
+    "paragraphes": [
+     "În studiul LIFTMOR, femeile care au ridicat greutăți mari de două ori pe săptămână timp de 8 luni și-au crescut densitatea osoasă la coloană și șold, iar grupul cu exerciții ușoare a pierdut din ea.",
+     "Genuflexiuni, îndreptări și sărituri: greutatea e limba pe care o înțeleg oasele tale."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Schwer Heben",
+    "paragraphes": [
+     "In der LIFTMOR-Studie gewannen Frauen, die 8 Monate lang zweimal pro Woche schwer hoben, Knochendichte an Wirbelsäule und Hüfte, die Gruppe mit leichtem Training verlor dagegen.",
+     "Kniebeugen, Kreuzheben und Sprünge: Last ist die Sprache, die deine Knochen verstehen."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Ağır Kaldırmak",
+    "paragraphes": [
+     "LIFTMOR çalışmasında 8 ay boyunca haftada iki kez ağır kaldıran kadınların omurga ve kalça kemik yoğunluğu arttı, hafif egzersiz yapan grupta ise azaldı.",
+     "Squat, deadlift ve sıçramalar: yük, kemiklerinin anladığı dildir."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/os-assis.jpg": "5cda3b2f-55ec-4bc9-8353-e6cfb76747f7",
+  "images/banque/os-cola.jpg": "1dda9675-257d-4a3b-ae57-60a1b7fefcef",
+  "images/banque/os-regime.jpg": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1",
+  "images/banque/os-nage.jpg": "29af7197-009c-4d67-b211-436cf2c2f1b2",
+  "images/banque/os-brocoli.jpg": "4d0ecb2d-da88-4c58-8041-9a74ffc7043d",
+  "images/banque/os-soleil.jpg": "9e3ffa4a-b0ef-4b7c-adc2-a388a8719f07",
+  "images/banque/os-yaourt.jpg": "d4ca14b5-ab64-43e9-ab08-db1848361664",
+  "images/banque/os-repas.jpg": "8f64fb40-886a-4df4-ac68-3171a86306f7",
+  "images/banque/os-squat.jpg": "96f19282-aad3-416c-b20f-837827c9a1b6"
+ }
+}

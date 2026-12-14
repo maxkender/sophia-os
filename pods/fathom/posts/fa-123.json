@@ -1,0 +1,167 @@
+{
+ "id": "fa-123",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7704456854985772321",
+  "vues": 60700
+ },
+ "titre": {
+  "en": "10/10 Skills That Make People Assume You're Gifted"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make People Assume You're Gifted #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7627517043541068566"
+ },
+ "notes": "cta A, Sophia en 3e étape à la place de leur étape LockedIn (leur appli). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp, 2e compte modèle (« 10/10 Skills That Make People Assume You're Gifted », 60,7 k vues, 04/11) : leur « HOW TO » et un mot clé en couleur, la même vraie vidéo YouTube et leur phrase dessous ; leur slide de pub finale LockedIn retirée. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT MAKE PEOPLE",
+     [
+      {
+       "t": "ASSUME YOU'RE GIFTED",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MEMORIZE A CHAPTER",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mh9B5UJbbRg",
+     "titre": "How I memorized an entire chapter from “Moby Dick”",
+     "chaine": "Vox",
+     "vues": "1.5M views",
+     "date": "9 years ago",
+     "duree": "4:50",
+     "avatar": "https://yt3.ggpht.com/iak9xjDjDoQHn9UNWSvkobPuxAzK1ApefjPH7HGObwo71AbaiEqdafMjmUJCgOoBFWNKPS2t2eI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Memory is a skill you can train."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN ANY LANGUAGE",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E6588DlZW-c",
+     "titre": "learning a new language is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "4.3M views",
+     "date": "2 years ago",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Start with the words you use most."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN SOMETHING EVERY DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "NEGOTIATE LIKE A PRO",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yH5ChB7awcM",
+     "titre": "Former FBI Agent Explains How to Negotiate | WIRED",
+     "chaine": "WIRED",
+     "vues": "2M views",
+     "date": "5 years ago",
+     "duree": "12:24",
+     "avatar": "https://yt3.ggpht.com/3xLaRljIs8OZjbxyGnMlpHXtzrxY-keMiy9foklNwa9G5wzB2stC4ND56rZfZAuyLKmRLMm2cik=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. Ask a question before you answer."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SPEAK SO PEOPLE LISTEN",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-FOCpMAww28",
+     "titre": "TED's secret to great public speaking | Chris Anderson | TED",
+     "chaine": "TED",
+     "vues": "3.7M views",
+     "date": "10 years ago",
+     "duree": "7:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Share one idea, not five."
+    ]
+   }
+  }
+ ]
+}

@@ -48,14 +48,13 @@ export function lundiSuivant(jour: string): string {
 }
 
 /**
- * 09/12 (Max) : le lundi où commencerait à publier quelqu'un qui postule maintenant. L'API ne le donne qu'après
- * l'acceptation (la cohorte : le lundi qui suit l'acceptation, cohorteDe), et le premier post glisse d'une semaine
- * tant que le warm-up n'est pas fini la veille (premierPost) : candidature, contrat et quelques jours de warm-up
- * demandent au moins 7 jours. C'est donc le premier lundi à 7 jours ou plus d'aujourd'hui (heure de Paris) : un
- * mercredi 9 décembre, le lundi 21 décembre ; un lundi 14, le lundi 21.
+ * 11/12 (Max) : le lundi où commencerait à publier quelqu'un qui postule maintenant. Les candidatures jusqu'au
+ * samedi soir (heure de Paris) partent le lundi d'après ; celles du dimanche, le lundi de la semaine suivante.
+ * Même règle que cohorte_lundi_de en base : un vendredi 11 ou un samedi 12 décembre, le lundi 14 ; un dimanche 13
+ * ou un lundi 14, le lundi 21.
  */
 export function lundiDeDepart(maintenant = new Date()): string {
-  return lundiSuivant(ajouterJours(jourParis(maintenant), 6));
+  return lundiSuivant(ajouterJours(jourParis(maintenant), 1));
 }
 
 const CLE_SESSION = "join_presentation";

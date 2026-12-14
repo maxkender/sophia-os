@@ -64,36 +64,20 @@ describe("ecransPour", () => {
     expect(demande(ECRANS)).toEqual([]);
   });
 
-  it("19/11 : la niche du label du compte est nommée sur la 1re semaine et sur le warm-up", () => {
-    const ecrans = ecransPour({ cohorteRuul: false, emailRuul: null, niche: "running" });
-    // Mêmes écrans, dans le même ordre : la niche remplace, elle n'ajoute rien.
-    expect(ecrans.map((e) => e.cle)).toEqual(ECRANS.map((e) => e.cle));
-    expect(ecrans.filter((e, i) => e !== ECRANS[i]).map((e) => e.cle)).toEqual(["compte", "warmup"]);
-    const compte = texte(ecrans, "compte");
-    expect(compte).toContain("follow **5 accounts** in your niche (**running**).");
-    expect(compte).toContain("**in the niche you will post in**: **running**.");
-    expect(texte(ecrans, "warmup")).toContain("of scrolling, in your niche: **running**.");
-    // Le reste de l'écran du warm-up ne bouge pas (la vidéo, l'attente).
-    const warmup = ecrans.find((e) => e.cle === "warmup")!;
-    const standard = ECRANS.find((e) => e.cle === "warmup")!;
-    expect(warmup.attente).toBe(standard.attente);
-    expect(warmup.blocs.slice(1)).toEqual(standard.blocs.slice(1));
-    // Cohorte Ruul : pareil, en plus de ses écrans à elle.
-    const ruul = ecransPour({ cohorteRuul: true, emailRuul: null, niche: "study" });
-    expect(ruul.filter((e, i) => e !== ECRANS[i]).map((e) => e.cle)).toEqual(["slack", "paiements", "compte", "warmup"]);
-    expect(texte(ruul, "warmup")).toContain("in your niche: **study**.");
-  });
-
-  it("19/11 : niche inconnue (aperçu admin, label illisible) : « your niche », sans en nommer une", () => {
-    for (const niche of [undefined, null, " "]) {
+  it("10/12 : une seule consigne de warm-up, la même avec ou sans niche (1re semaine et écran du warm-up)", () => {
+    const consigne = "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.";
+    for (const niche of ["running", undefined, null, " "]) {
       const ecrans = ecransPour({ cohorteRuul: false, emailRuul: null, niche });
-      expect(ecrans.find((e) => e.cle === "warmup")).toBe(ECRANS.find((e) => e.cle === "warmup"));
+      // Mêmes écrans, dans le même ordre.
+      expect(ecrans.map((e) => e.cle)).toEqual(ECRANS.map((e) => e.cle));
       expect(texte(ecrans, "compte")).toBe(texte(ECRANS, "compte"));
+      expect(texte(ecrans, "warmup")).toBe(texte(ECRANS, "warmup"));
     }
-    expect(texte(ECRANS, "warmup")).toContain("of scrolling, in your niche.");
-    expect(texte(ECRANS, "compte")).toContain("follow **5 accounts** in your niche.");
-    expect(texte(ECRANS, "compte")).toContain("**in the niche you will post in**.");
-    // Aucune niche écrite en dur dans l'accueil : elle vient du label.
+    expect(texte(ECRANS, "compte")).toContain(consigne);
+    expect(texte(ECRANS, "compte")).toContain("**Follow 5 accounts once.**");
+    expect(texte(ECRANS, "warmup")).toContain("**Don't post anything before Monday.**");
+    // Plus les vieilles consignes contradictoires.
+    expect(JSON.stringify(ECRANS)).not.toMatch(/at least 10 minutes|at least 5 (people|accounts)/i);
     expect(JSON.stringify(ECRANS)).not.toMatch(/general knowledge/i);
   });
 
@@ -198,15 +182,15 @@ describe("accueil standard", () => {
     expect(texte(ECRANS, "posting")).toContain("Watch the demo carefully");
   });
 
-  it("le warm-up, en rouge vif : 10 min, 5 follows, sinon pas payé, avec sa vidéo", () => {
+  it("le warm-up, en rouge vif : la consigne unique, sinon pas payé, avec sa vidéo", () => {
     expect(cles.indexOf("warmup")).toBe(cles.indexOf("timing") + 1);
     expect(texte(ECRANS, "warmup")).toContain("WARM UP YOUR ACCOUNT BEFORE YOU START POSTING");
     const warmup = ECRANS.find((e) => e.cle === "warmup")!;
     const vif = warmup.blocs.find((b) => b.type === "alerte" && b.ton === "vif");
     expect(vif).toBeDefined();
     const t = texte(ECRANS, "warmup");
-    expect(t).toContain("At least 10 minutes");
-    expect(t).toContain("Follow at least 5 people");
+    expect(t).toContain("Follow 5 accounts once.");
+    expect(t).toContain("for a few minutes a day");
     expect(t).toContain("you will not be paid");
     expect(t).toContain("next Monday");
     expect(warmup.blocs).toContainEqual(expect.objectContaining({ type: "video", fichier: true, src: "/onboarding/warmup.mp4" }));

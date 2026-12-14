@@ -1,0 +1,550 @@
+{
+ "id": "at-060",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7712137631315840295",
+  "vues": 13400,
+  "publie_le": "2026-11-25",
+  "accroche": "manger pendant / que tu cours"
+ },
+ "titre": {
+  "en": "fueling on the run do and don’ts",
+  "fr": "manger en courant : les do & don’ts",
+  "de": "essen beim laufen: die do & don’ts",
+  "it": "mangiare mentre corri: i do & don’ts",
+  "es-419": "comer mientras corres: los do & don’ts",
+  "hu": "evés futás közben: a do & don’ts",
+  "ro": "să mănânci când alergi: do & don’ts",
+  "tr": "koşarken beslenme: do & don’ts",
+  "el": "φαγητό στο τρέξιμο: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #nutrition #runningtips #girlswhorun #longrun",
+  "fr": "#nutrition #courseapied #running #runneuse #runningtips",
+  "de": "#laufen #ernährung #running #girlswhorun #lauftipps",
+  "it": "#corsa #nutrizione #running #girlswhorun #consiglirunning",
+  "es-419": "#correr #nutricion #running #girlswhorun #tipsderunning",
+  "hu": "#futás #táplálkozás #running #girlswhorun #futótippek",
+  "ro": "#alergare #nutritie #running #girlswhorun #sfaturi",
+  "tr": "#koşu #beslenme #running #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #διατροφή #running #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « manger pendant que tu cours » (@hannah.run5, 13,4 k, 25/11), liste du 12/12, slides relevées avec Apify le 10/12 : ses 3 moments (moins d'1 h, plus d'1 h, après ta sortie) et leurs conseils, sa page Pacewell remplacée par une slide « la semaine d'avant » pour que la carte Calyra (au milieu des « Do » de « après ta sortie », slide 4) ne soit pas la dernière. Aucune marque (les siennes : Maurten, Mivo). Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-longue.png",
+   "en": {
+    "titre": "fueling on the run\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "manger en courant :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "essen beim laufen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "mangiare mentre corri:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "comer mientras corres:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "evés futás közben:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "să mănânci când alergi:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "koşarken beslenme:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "φαγητό στο τρέξιμο:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/verre-eau.png",
+    "images/objets/banane.png",
+    "images/objets/the.png"
+   ],
+   "dont": [
+    "images/objets/canette.png",
+    "images/objets/barre.png"
+   ],
+   "en": {
+    "titre": "under 1 hour",
+    "do": [
+     "just water",
+     "a snack\n1 h before",
+     "drink before\nyou go"
+    ],
+    "dont": [
+     "sports drinks\nfor 30 min",
+     "a bar while\nrunning"
+    ]
+   },
+   "fr": {
+    "titre": "moins d’1 h",
+    "do": [
+     "juste\nde l’eau",
+     "un en-cas\n1 h avant",
+     "boire avant\nde partir"
+    ],
+    "dont": [
+     "boisson sport\npour 30 min",
+     "une barre\nen courant"
+    ]
+   },
+   "de": {
+    "titre": "unter 1 stunde",
+    "do": [
+     "nur wasser",
+     "ein snack\n1 std vorher",
+     "vorher\ntrinken"
+    ],
+    "dont": [
+     "sportgetränk\nfür 30 min",
+     "ein riegel\nbeim laufen"
+    ]
+   },
+   "it": {
+    "titre": "meno di 1 ora",
+    "do": [
+     "solo acqua",
+     "uno spuntino\n1 h prima",
+     "bevi prima\ndi uscire"
+    ],
+    "dont": [
+     "sport drink\nper 30 min",
+     "una barretta\ncorrendo"
+    ]
+   },
+   "es-419": {
+    "titre": "menos de 1 hora",
+    "do": [
+     "solo agua",
+     "un snack\n1 h antes",
+     "toma antes\nde salir"
+    ],
+    "dont": [
+     "isotónicos\npara 30 min",
+     "una barra\ncorriendo"
+    ]
+   },
+   "hu": {
+    "titre": "1 óra alatt",
+    "do": [
+     "csak víz",
+     "uzsonna 1\nórával előtte",
+     "igyál\nindulás előtt"
+    ],
+    "dont": [
+     "sportital\n30 percre",
+     "szelet\nfutás közben"
+    ]
+   },
+   "ro": {
+    "titre": "sub o oră",
+    "do": [
+     "doar apă",
+     "o gustare\ncu 1 h înainte",
+     "bea înainte\nsă pleci"
+    ],
+    "dont": [
+     "băutură sport\npentru 30 min",
+     "un baton\nîn alergare"
+    ]
+   },
+   "tr": {
+    "titre": "1 saatten az",
+    "do": [
+     "sadece su",
+     "1 saat önce\natıştırmalık",
+     "çıkmadan\nönce iç"
+    ],
+    "dont": [
+     "30 dk için\nsporcu içeceği",
+     "koşarken\nbar"
+    ]
+   },
+   "el": {
+    "titre": "κάτω από 1 ώρα",
+    "do": [
+     "μόνο νερό",
+     "σνακ\n1 ώρα πριν",
+     "πιες πριν\nβγεις"
+    ],
+    "dont": [
+     "ισοτονικό\nγια 30 λεπτά",
+     "μπάρα ενώ\nτρέχεις"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bonbons.png",
+    "images/objets/gobelet.png",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/gel.png",
+    "images/objets/assiette-vide.png"
+   ],
+   "en": {
+    "titre": "over 1 hour",
+    "do": [
+     "gummies\nevery 40 min",
+     "electrolytes",
+     "sip\nregularly"
+    ],
+    "dont": [
+     "an untested\ngel",
+     "waiting to\nbe hungry"
+    ]
+   },
+   "fr": {
+    "titre": "plus d’1 h",
+    "do": [
+     "des gommes\nchaque 40 min",
+     "des\nélectrolytes",
+     "boire\nrégulièrement"
+    ],
+    "dont": [
+     "un gel\njamais testé",
+     "attendre\nd’avoir faim"
+    ]
+   },
+   "de": {
+    "titre": "über 1 stunde",
+    "do": [
+     "fruchtgummi\nalle 40 min",
+     "elektrolyte",
+     "regelmäßig\ntrinken"
+    ],
+    "dont": [
+     "ein neues\ngel",
+     "warten, bis\ndu hunger hast"
+    ]
+   },
+   "it": {
+    "titre": "più di 1 ora",
+    "do": [
+     "caramelle\nogni 40 min",
+     "elettroliti",
+     "bevi con\nregolarità"
+    ],
+    "dont": [
+     "un gel mai\nprovato",
+     "aspettare di\navere fame"
+    ]
+   },
+   "es-419": {
+    "titre": "más de 1 hora",
+    "do": [
+     "gomitas\ncada 40 min",
+     "electrolitos",
+     "toma agua\nseguido"
+    ],
+    "dont": [
+     "un gel que\nno probaste",
+     "esperar a\ntener hambre"
+    ]
+   },
+   "hu": {
+    "titre": "1 óra felett",
+    "do": [
+     "gumicukor\n40 percenként",
+     "elektrolitok",
+     "igyál\nrendszeresen"
+    ],
+    "dont": [
+     "nem tesztelt\nzselé",
+     "megvárni,\nhogy éhes légy"
+    ]
+   },
+   "ro": {
+    "titre": "peste o oră",
+    "do": [
+     "jeleuri\nla 40 min",
+     "electroliți",
+     "bea\nregulat"
+    ],
+    "dont": [
+     "un gel\nnetestat",
+     "să aștepți\nfoamea"
+    ]
+   },
+   "tr": {
+    "titre": "1 saatten fazla",
+    "do": [
+     "40 dk’da bir\nyumuşak şeker",
+     "elektrolit",
+     "düzenli\nyudumla"
+    ],
+    "dont": [
+     "denenmemiş\njel",
+     "acıkmayı\nbeklemek"
+    ]
+   },
+   "el": {
+    "titre": "πάνω από 1 ώρα",
+    "do": [
+     "ζελεδάκια\nανά 40 λεπτά",
+     "ηλεκτρολύτες",
+     "πίνε\nσυχνά"
+    ],
+    "dont": [
+     "τζελ που δεν\nδοκίμασες",
+     "να περιμένεις\nνα πεινάσεις"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bol-riz-poulet.png",
+    "calyra",
+    "images/objets/lait-chocolat.png"
+   ],
+   "dont": [
+    "images/objets/cafes.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "after your run",
+    "do": [
+     "protein +\ncarbs",
+     "your macros in\nthe calyra app",
+     "chocolate\nmilk"
+    ],
+    "dont": [
+     "coffee and\nnothing else",
+     "eating hours\nlater"
+    ]
+   },
+   "fr": {
+    "titre": "après ta sortie",
+    "do": [
+     "protéines +\nglucides",
+     "tes macros via\nl’appli calyra",
+     "du lait\nchocolaté"
+    ],
+    "dont": [
+     "un café et\nrien d’autre",
+     "manger des\nheures après"
+    ]
+   },
+   "de": {
+    "titre": "nach dem lauf",
+    "do": [
+     "protein +\ncarbs",
+     "makros in der\ncalyra-app",
+     "kakao"
+    ],
+    "dont": [
+     "nur kaffee",
+     "stunden später\nessen"
+    ]
+   },
+   "it": {
+    "titre": "dopo la corsa",
+    "do": [
+     "proteine +\ncarboidrati",
+     "i tuoi macro\nnell’app calyra",
+     "latte al\ncioccolato"
+    ],
+    "dont": [
+     "solo un\ncaffè",
+     "mangiare ore\ndopo"
+    ]
+   },
+   "es-419": {
+    "titre": "después de correr",
+    "do": [
+     "proteína +\ncarbos",
+     "tus macros en\nla app calyra",
+     "leche con\nchocolate"
+    ],
+    "dont": [
+     "solo un\ncafé",
+     "comer horas\ndespués"
+    ]
+   },
+   "hu": {
+    "titre": "futás után",
+    "do": [
+     "fehérje +\nszénhidrát",
+     "makrók a\ncalyra\nalkalmazásban",
+     "kakaó"
+    ],
+    "dont": [
+     "csak egy\nkávé",
+     "órákkal\nkésőbb enni"
+    ]
+   },
+   "ro": {
+    "titre": "după alergare",
+    "do": [
+     "proteine +\ncarbohidrați",
+     "macro-urile în\naplicația\ncalyra",
+     "lapte cu\ncacao"
+    ],
+    "dont": [
+     "doar o\ncafea",
+     "să mănânci\nore mai târziu"
+    ]
+   },
+   "tr": {
+    "titre": "koşudan sonra",
+    "do": [
+     "protein +\nkarbonhidrat",
+     "makrolar\ncalyra\nuygulamasında",
+     "kakaolu\nsüt"
+    ],
+    "dont": [
+     "sadece\nkahve",
+     "saatler sonra\nyemek"
+    ]
+   },
+   "el": {
+    "titre": "μετά το τρέξιμο",
+    "do": [
+     "πρωτεΐνη +\nυδατάνθρακες",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "σοκολατούχο\nγάλα"
+    ],
+    "dont": [
+     "μόνο καφές",
+     "να τρως\nώρες μετά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/pates.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/oeufs.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "the week before",
+    "do": [
+     "test fuel on\nlong runs",
+     "carbs the\nnight before",
+     "sleep well"
+    ],
+    "dont": [
+     "new breakfast\non race day",
+     "drinks the\nnight before"
+    ]
+   },
+   "fr": {
+    "titre": "la semaine d’avant",
+    "do": [
+     "tester tes\nravitos",
+     "des glucides\nla veille",
+     "bien dormir"
+    ],
+    "dont": [
+     "un petit-déj\nneuf le jour J",
+     "l’alcool\nla veille"
+    ]
+   },
+   "de": {
+    "titre": "die woche davor",
+    "do": [
+     "fuel beim\nlongrun testen",
+     "carbs am\nabend davor",
+     "gut schlafen"
+    ],
+    "dont": [
+     "ein neues\nfrühstück",
+     "alkohol am\nabend davor"
+    ]
+   },
+   "it": {
+    "titre": "la settimana prima",
+    "do": [
+     "prova i\nrifornimenti",
+     "carboidrati\nla sera prima",
+     "dormire bene"
+    ],
+    "dont": [
+     "una colazione\nnuova",
+     "alcol la\nsera prima"
+    ]
+   },
+   "es-419": {
+    "titre": "la semana antes",
+    "do": [
+     "prueba tu\nenergía",
+     "carbos la\nnoche antes",
+     "dormir bien"
+    ],
+    "dont": [
+     "un desayuno\nnuevo",
+     "alcohol la\nnoche antes"
+    ]
+   },
+   "hu": {
+    "titre": "az előtte lévő hét",
+    "do": [
+     "teszteld a\nfrissítést",
+     "szénhidrát\nelőző este",
+     "aludj jól"
+    ],
+    "dont": [
+     "új reggeli\nversenynapon",
+     "alkohol\nelőző este"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna dinainte",
+    "do": [
+     "testează\nalimentația",
+     "carbo\nseara dinainte",
+     "somn bun"
+    ],
+    "dont": [
+     "mic dejun nou\nîn ziua cursei",
+     "alcool cu o\nseară înainte"
+    ]
+   },
+   "tr": {
+    "titre": "önceki hafta",
+    "do": [
+     "uzun koşuda\nyakıt dene",
+     "önceki akşam\nkarbonhidrat",
+     "iyi uyu"
+    ],
+    "dont": [
+     "yarış günü\nyeni kahvaltı",
+     "önceki akşam\nalkol"
+    ]
+   },
+   "el": {
+    "titre": "την εβδομάδα πριν",
+    "do": [
+     "δοκίμασε\nτα καύσιμα",
+     "υδατάνθρακες\nτο βράδυ πριν",
+     "καλός ύπνος"
+    ],
+    "dont": [
+     "νέο πρωινό\nτη μέρα αγώνα",
+     "αλκοόλ\nτο βράδυ πριν"
+    ]
+   }
+  }
+ ]
+}

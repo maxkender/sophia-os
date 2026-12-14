@@ -1,0 +1,397 @@
+{
+ "id": "rn-033",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@primal_eur/photo/7698434263804349698",
+  "vues": 1500000,
+  "publie_le": "2026-10-19",
+  "accroche": "Eat Like a King / Not Like a Peasant"
+ },
+ "titre": {
+  "en": "eat like a king",
+  "hu": "egyél királyként",
+  "sr": "jedi kao kralj",
+  "it": "mangia come un re",
+  "ro": "mănâncă ca un rege",
+  "pt-BR": "coma como um rei",
+  "tr": "kral gibi beslen"
+ },
+ "legendes": {
+  "en": "#health #meat #fyp #king",
+  "hu": "#egészség #hús #fyp #király",
+  "sr": "#zdravlje #meso #fyp #kralj",
+  "it": "#salute #carne #fyp #re",
+  "ro": "#sanatate #carne #fyp #rege",
+  "pt-BR": "#saude #carne #fyp #rei",
+  "tr": "#sağlık #et #fyp #kral"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@primal_eur/photo/7698434263804349698"
+ },
+ "notes": "Remake du post « Eat Like a King / Not Like a Peasant » de @primal_eur (1,5 M vues, 19/10, posts prouvés de l'OS) : deux collages d'aliments détourés autour d'un buste, le texte en écriture classique de TikTok (blanc cerné de noir). SANS IA : ses 2 slides au pixel près, son texte effacé par retouche et réécrit en TikTok Sans cerné de noir dans les 7 langues. Slide 3 AJOUTÉE : la page Calyra de rn-001.",
+ "images": {
+  "images/source/7698434263804349698/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7698434263804349698",
+   "slide": 1
+  },
+  "images/source/7698434263804349698/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7698434263804349698",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7698434263804349698/1.jpg",
+   "zones": [
+    {
+     "id": "t_efface",
+     "type": "masque",
+     "box": [
+      305,
+      604,
+      470,
+      92
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      220,
+      621,
+      640,
+      170
+     ],
+     "align": "centre",
+     "taille": 62,
+     "pas": 1.12,
+     "graisse": 700,
+     "contour": "#000000",
+     "epaisseurContour": 0.24,
+     "trait": 0.05,
+     "espace": 0
+    }
+   ],
+   "en": {
+    "t": "Eat Like a King"
+   },
+   "hu": {
+    "t": "Egyél királyként"
+   },
+   "sr": {
+    "t": "Jedi kao kralj"
+   },
+   "it": {
+    "t": "Mangia come un re"
+   },
+   "ro": {
+    "t": "Mănâncă ca un rege"
+   },
+   "pt-BR": {
+    "t": "Coma como um rei"
+   },
+   "tr": {
+    "t": "Kral gibi beslen"
+   }
+  },
+  {
+   "image": "images/source/7698434263804349698/2.jpg",
+   "zones": [
+    {
+     "id": "t_efface",
+     "type": "masque",
+     "box": [
+      262,
+      667,
+      558,
+      75
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      220,
+      684,
+      640,
+      170
+     ],
+     "align": "centre",
+     "taille": 59.5,
+     "pas": 1.12,
+     "graisse": 700,
+     "contour": "#000000",
+     "epaisseurContour": 0.24,
+     "trait": 0.05,
+     "espace": 0
+    }
+   ],
+   "en": {
+    "t": "Not Like a Peasant"
+   },
+   "hu": {
+    "t": "Ne paraszt módra"
+   },
+   "sr": {
+    "t": "Ne kao seljak"
+   },
+   "it": {
+    "t": "Non da contadino"
+   },
+   "ro": {
+    "t": "Nu ca un țăran"
+   },
+   "pt-BR": {
+    "t": "Não como camponês"
+   },
+   "tr": {
+    "t": "Köylü gibi değil"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

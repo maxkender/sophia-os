@@ -4,7 +4,7 @@
 
 export const POD = "remakes_dailyfit";
 /** Le compte modèle : @dailyfitfoodies (en anglais, 29 posts relevés le 09/12), ses listes santé en 3:4 sur fond menthe à nuages : couverture en serif très grasse, puis un point numéroté par slide avec une illustration (2,8 M « Signs of Bloating (not belly fat) », 596 k « Causes of Gas Bloating », 504 k « Morning Habits That Prevent Bloating »). */
-export const COMPTES_SOURCE = ["dailyfitfoodies"] as const;
+export const COMPTES_SOURCE = ["dailyfitfoodies", "fit.zone86"] as const;
 /** L'appli servie : Calyra (calories et macros d'un repas à partir d'une photo), id du catalogue de l'OS. */
 export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**

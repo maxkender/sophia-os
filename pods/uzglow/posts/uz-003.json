@@ -1,0 +1,996 @@
+{
+  "id": "uz-003",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@uz.gllowup/photo/7713161516689788212",
+    "vues": 18100,
+    "publie_le": "2026-11-28",
+    "accroche": "Kışın cilt bariyeri — içeriden beslenme"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@uz.gllowup/photo/7713161516689788212",
+  "titre": {
+    "tr": "Kışın cilt bariyeri — içeriden beslenme",
+    "en": "Your winter skin barrier — fed from within",
+    "hu": "A bőr téli védőgátja — táplálás belülről",
+    "sr": "Barijera kože zimi — ishrana iznutra",
+    "it": "La pelle in inverno — nutrirla da dentro",
+    "pl": "Bariera skóry zimą — karm ją od środka",
+    "pt-BR": "A pele no inverno — nutrição de dentro"
+  },
+  "legendes": {
+    "tr": "Kışın cildin içeriden beslenir 🤍\n\n#glowup #ciltbakımı #beslenme #kemiksuyu #skincare",
+    "en": "Winter skin is fed from the inside 🤍\n\n#glowup #skincare #nutrition #bonebroth #guthealth",
+    "hu": "Télen a bőr belülről táplálkozik 🤍\n\n#glowup #bőrápolás #táplálkozás #csontleves #skincare",
+    "sr": "Zimi se koža hrani iznutra 🤍\n\n#glowup #negakože #ishrana #koštanasupa #skincare",
+    "it": "D’inverno la pelle si nutre da dentro 🤍\n\n#glowup #skincare #alimentazione #brododiossa #pelle",
+    "pl": "Zimą skóra karmi się od środka 🤍\n\n#glowup #pielęgnacja #odżywianie #bulion #skincare",
+    "pt-BR": "No inverno, a pele se nutre por dentro 🤍\n\n#glowup #skincare #alimentação #caldodeossos #pele"
+  },
+  "musique": {
+    "titre": "original sound - ℳℯ𝓁𝒾ℴ𝓇𝒶𝒟𝓇ℯ𝒶𝓂 ➳",
+    "url": "https://www.tiktok.com/music/original-sound-7700555233621068545"
+  },
+  "images": {
+    "images/source/7713161516689788212/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7713161516689788212",
+      "slide": 1
+    },
+    "images/source/7713161516689788212/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7713161516689788212",
+      "slide": 2
+    },
+    "images/source/7713161516689788212/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7713161516689788212",
+      "slide": 3
+    },
+    "images/source/7713161516689788212/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@uz.gllowup/photo/7713161516689788212",
+      "slide": 4
+    },
+    "images/banque/steak-oeuf-avocat.jpg": {
+      "source": "banque de l'OS (photo réelle, steak, œuf au plat et avocat)",
+      "banque": "2c30253f-dd40-4afc-bf67-df6e191ed61e"
+    }
+  },
+  "notes": "Son collage « Kışın cilt bariyeri » (18,1 k vues, 28/11/2026), 4 slides 9:16 sur blanc. Ses slides au pixel près, son texte et son @ retirés sans IA (blanc repeint, FSR sur les photos), les marques floutées (l'hydropulseur, le tube de crème solaire), son texte réécrit à ses polices (Archivo, Cormorant Garamond pour ses titres à empattements, Inter pour ses étiquettes droites) et à ses places dans chaque langue ; ses fautes corrigées (« temizliyci » → « temizleyici », « antranör » → « antrenör », « HAKEDEN » → « HAK EDEN », « İlkli » → « İlikli », « kılıflarını » → « kılıfları »). Une slide ajoutée en 4e (la slide Calyra) avant sa slide d'aliments : « PROTEİN HEDEFİNİ TAKİP ET », une vraie photo de la banque de l'OS, « Calyra uygulaması » qui estime protéines, calories et macros par photo, la vraie carte de l'appli (libellés traduits, colonne protéines entourée). 7 langues traduites à la main (12/12). full_test",
+  "slides": [
+    {
+      "image": "images/source/7713161516689788212/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            104,
+            404,
+            446,
+            172
+          ],
+          [
+            104,
+            586,
+            447,
+            90
+          ],
+          [
+            551,
+            586,
+            296,
+            88,
+            "photo",
+            151
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "etiquette",
+          "x": 108,
+          "y": 478,
+          "taille": 73,
+          "largeur": 760,
+          "lignes": 3,
+          "interligne": 1.23,
+          "capitales": true,
+          "textes": {
+            "tr": "KIŞIN CİLT\nBARİYERİ —\nİÇERİDEN BESLENME",
+            "en": "YOUR WINTER\nSKIN BARRIER —\nFED FROM WITHIN",
+            "hu": "A BŐR TÉLI\nVÉDŐGÁTJA —\nTÁPLÁLÁS BELÜLRŐL",
+            "sr": "BARIJERA KOŽE\nZIMI —\nISHRANA IZNUTRA",
+            "it": "LA PELLE\nIN INVERNO —\nNUTRIRLA DA DENTRO",
+            "pl": "BARIERA SKÓRY\nZIMĄ —\nKARM JĄ OD ŚRODKA",
+            "pt-BR": "A PELE NO\nINVERNO —\nNUTRIÇÃO DE DENTRO"
+          }
+        }
+      ],
+      "fond": "images/fond/7713161516689788212/1.jpg"
+    },
+    {
+      "image": "images/source/7713161516689788212/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            70,
+            414,
+            222,
+            42
+          ],
+          [
+            402,
+            322,
+            286,
+            80
+          ],
+          [
+            772,
+            474,
+            222,
+            78
+          ],
+          [
+            464,
+            592,
+            206,
+            78
+          ],
+          [
+            266,
+            700,
+            156,
+            45
+          ],
+          [
+            190,
+            808,
+            704,
+            130
+          ],
+          [
+            196,
+            1196,
+            232,
+            44
+          ],
+          [
+            795,
+            1172,
+            206,
+            78
+          ],
+          [
+            562,
+            1428,
+            178,
+            82
+          ],
+          [
+            140,
+            1568,
+            222,
+            40
+          ],
+          [
+            216,
+            1606,
+            178,
+            44
+          ],
+          [
+            800,
+            1778,
+            70,
+            42
+          ]
+        ],
+        "flouter": [
+          [
+            140,
+            86,
+            85,
+            24
+          ],
+          [
+            318,
+            553,
+            42,
+            16
+          ],
+          [
+            702,
+            520,
+            62,
+            160
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "etiquette",
+          "x": 177,
+          "y": 442,
+          "taille": 29.5,
+          "largeur": 300,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Hava temizleyici",
+            "en": "Air purifier",
+            "hu": "Légtisztító",
+            "sr": "Prečišćivač vazduha",
+            "it": "Purificatore d’aria",
+            "pl": "Oczyszczacz powietrza",
+            "pt-BR": "Purificador de ar"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 409,
+          "y": 353,
+          "taille": 30,
+          "largeur": 300,
+          "align": "gauche",
+          "lignes": 2,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Protein ağırlıklı\nkaliteli beslenmek",
+            "en": "Quality, high-\nprotein meals",
+            "hu": "Fehérjedús,\nminőségi étkezés",
+            "sr": "Kvalitetna ishrana\nbogata proteinima",
+            "it": "Pasti di qualità\nricchi di proteine",
+            "pl": "Dobre jedzenie\nbogate w białko",
+            "pt-BR": "Comida rica\nem proteína"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 778,
+          "y": 503,
+          "taille": 27.6,
+          "largeur": 280,
+          "align": "gauche",
+          "lignes": 2,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Kişisel antrenörle\nçalışmak",
+            "en": "Training with a\npersonal trainer",
+            "hu": "Edzés személyi\nedzővel",
+            "sr": "Trening sa\nličnim trenerom",
+            "it": "Allenarsi con un\npersonal trainer",
+            "pl": "Trening z trenerem\npersonalnym",
+            "pt-BR": "Treinar com\npersonal trainer"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 661,
+          "y": 623,
+          "taille": 30,
+          "largeur": 260,
+          "align": "droite",
+          "lignes": 2,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Kaliteli güneş\nkremleri",
+            "en": "Good\nsunscreen",
+            "hu": "Minőségi\nnaptej",
+            "sr": "Kvalitetna krema\nza sunčanje",
+            "it": "Una buona\ncrema solare",
+            "pl": "Dobry krem\nz filtrem",
+            "pt-BR": "Protetor solar\nde qualidade"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 343,
+          "y": 729,
+          "taille": 30,
+          "largeur": 300,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Ağız duşu",
+            "en": "Water flosser",
+            "hu": "Szájzuhany",
+            "sr": "Oralni tuš",
+            "it": "Idropulsore",
+            "pl": "Irygator",
+            "pt-BR": "Irrigador oral"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 196,
+          "y": 862,
+          "taille": 65,
+          "largeur": 760,
+          "lignes": 2,
+          "interligne": 0.87,
+          "capitales": true,
+          "textes": {
+            "tr": "PAHALI AMA PARASINI\nHAK EDEN ŞEYLER:",
+            "en": "EXPENSIVE BUT\nWORTH EVERY PENNY:",
+            "hu": "DRÁGA, DE MEGÉRI\nMINDEN FORINTJÁT:",
+            "sr": "SKUPO, ALI VREDI\nSVAKOG DINARA:",
+            "it": "COSTANO, MA\nNE VALGONO LA PENA:",
+            "pl": "DROGIE, ALE\nWARTE SWOJEJ CENY:",
+            "pt-BR": "CARO, MAS VALE\nCADA CENTAVO:"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 313,
+          "y": 1225,
+          "taille": 30.6,
+          "largeur": 330,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Seyahat etmek",
+            "en": "Travel",
+            "hu": "Utazás",
+            "sr": "Putovanja",
+            "it": "Viaggiare",
+            "pl": "Podróże",
+            "pt-BR": "Viajar"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 992,
+          "y": 1206,
+          "taille": 30,
+          "largeur": 270,
+          "align": "droite",
+          "lignes": 2,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Dermatolog\nişlemleri",
+            "en": "Dermatologist\ntreatments",
+            "hu": "Bőrgyógyászati\nkezelések",
+            "sr": "Dermatološki\ntretmani",
+            "it": "Trattamenti dal\ndermatologo",
+            "pl": "Zabiegi u\ndermatologa",
+            "pt-BR": "Procedimentos\ndermatológicos"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 652.5,
+          "y": 1464,
+          "taille": 30,
+          "largeur": 300,
+          "align": "centre",
+          "lignes": 2,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "İpek yastık\nkılıfları",
+            "en": "Silk\npillowcases",
+            "hu": "Selyem\npárnahuzat",
+            "sr": "Svilene\njastučnice",
+            "it": "Federe\ndi seta",
+            "pl": "Jedwabne\nposzewki",
+            "pt-BR": "Fronhas\nde seda"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 145,
+          "y": 1598,
+          "taille": 30,
+          "largeur": 320,
+          "align": "gauche",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Uyku ve sağlık",
+            "en": "Sleep and health",
+            "hu": "Alvás- és",
+            "sr": "Uređaj za praćenje",
+            "it": "Tracker di sonno",
+            "pl": "Opaska do śledzenia",
+            "pt-BR": "Monitor de sono"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 385,
+          "y": 1637,
+          "taille": 30,
+          "largeur": 320,
+          "align": "droite",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "takip cihazı",
+            "en": "tracker",
+            "hu": "egészségkövető",
+            "sr": "sna i zdravlja",
+            "it": "e salute",
+            "pl": "snu i zdrowia",
+            "pt-BR": "e saúde"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 835.5,
+          "y": 1806,
+          "taille": 30.8,
+          "largeur": 200,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Spa",
+            "en": "Spa",
+            "hu": "Spa",
+            "sr": "Spa",
+            "it": "Spa",
+            "pl": "Spa",
+            "pt-BR": "Spa"
+          }
+        }
+      ],
+      "fond": "images/fond/7713161516689788212/2.jpg"
+    },
+    {
+      "image": "images/source/7713161516689788212/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            90,
+            322,
+            800,
+            72
+          ],
+          [
+            90,
+            394,
+            502,
+            250
+          ],
+          [
+            670,
+            790,
+            236,
+            46
+          ],
+          [
+            132,
+            1044,
+            356,
+            44
+          ],
+          [
+            672,
+            1222,
+            282,
+            46
+          ],
+          [
+            168,
+            1560,
+            205,
+            42,
+            "texte",
+            "Inter-600.ttf",
+            29,
+            178,
+            1588,
+            "Havuçlu shot"
+          ],
+          [
+            600,
+            1595,
+            390,
+            45,
+            "texte",
+            "Inter-600.ttf",
+            30,
+            610,
+            1626,
+            "Ispanak ve portakallı shot"
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "serif",
+          "x": 95,
+          "y": 382,
+          "taille": 69.5,
+          "largeur": 800,
+          "lignes": 1,
+          "interligne": 1.17,
+          "capitales": true,
+          "textes": {
+            "tr": "MUTLU BİR BAĞIRSAK —",
+            "en": "A HAPPY GUT —",
+            "hu": "BOLDOG BÉL —",
+            "sr": "SREĆNA CREVA —",
+            "it": "UN INTESTINO FELICE —",
+            "pl": "SZCZĘŚLIWE JELITA —",
+            "pt-BR": "UM INTESTINO FELIZ —"
+          }
+        },
+        {
+          "police": "serif",
+          "x": 95,
+          "suite": true,
+          "taille": 69.5,
+          "largeur": 640,
+          "lignes": 3,
+          "interligne": 1.17,
+          "capitales": true,
+          "textes": {
+            "tr": "TEMİZ BİR CİLT\nSAĞLIĞININ\nKAYNAĞIDIR",
+            "en": "THE SOURCE\nOF CLEAR,\nHEALTHY SKIN",
+            "hu": "A TISZTA,\nEGÉSZSÉGES\nBŐR FORRÁSA",
+            "sr": "IZVOR ČISTE,\nZDRAVE\nKOŽE",
+            "it": "LA FONTE\nDI UNA PELLE\nSANA",
+            "pl": "ŹRÓDŁO CZYSTEJ,\nZDROWEJ\nSKÓRY",
+            "pt-BR": "A FONTE DE\nUMA PELE\nSAUDÁVEL"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 788,
+          "y": 825,
+          "taille": 30,
+          "largeur": 330,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "İlikli kemik suyu",
+            "en": "Bone broth",
+            "hu": "Csontleves",
+            "sr": "Koštana supa",
+            "it": "Brodo di ossa",
+            "pl": "Bulion na kościach",
+            "pt-BR": "Caldo de ossos"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 309.5,
+          "y": 1076,
+          "taille": 30,
+          "largeur": 420,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Limon + zeytinyağı shot",
+            "en": "Lemon + olive oil shot",
+            "hu": "Citrom + olívaolaj shot",
+            "sr": "Limun + maslinovo ulje",
+            "it": "Shot limone + olio",
+            "pl": "Shot cytryna + oliwa",
+            "pt-BR": "Shot de limão + azeite"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 812,
+          "y": 1253,
+          "taille": 30,
+          "largeur": 380,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Karanfil infüzyonu",
+            "en": "Clove infusion",
+            "hu": "Szegfűszeges tea",
+            "sr": "Čaj od karanfilića",
+            "it": "Infuso al garofano",
+            "pl": "Napar z goździków",
+            "pt-BR": "Infusão de cravo"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 269.8,
+          "y": 1588,
+          "taille": 29,
+          "largeur": 330,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Havuçlu shot",
+            "en": "Carrot shot",
+            "hu": "Répás shot",
+            "sr": "Šot od šargarepe",
+            "it": "Shot di carota",
+            "pl": "Shot z marchewki",
+            "pt-BR": "Shot de cenoura"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 795.1,
+          "y": 1626,
+          "taille": 30,
+          "largeur": 440,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Ispanak ve portakallı shot",
+            "en": "Spinach and orange shot",
+            "hu": "Spenótos-narancsos shot",
+            "sr": "Šot od spanaća i pomorandže",
+            "it": "Shot spinaci e arancia",
+            "pl": "Shot ze szpinaku i pomarańczy",
+            "pt-BR": "Shot de espinafre e laranja"
+          }
+        }
+      ],
+      "fond": "images/fond/7713161516689788212/3.jpg"
+    },
+    {
+      "image": "blanc",
+      "photos": [
+        {
+          "src": "images/banque/steak-oeuf-avocat.jpg",
+          "cadre": [
+            70,
+            420,
+            500,
+            690
+          ],
+          "recadrage": [
+            0,
+            300,
+            756,
+            1043
+          ]
+        }
+      ],
+      "blocs": [
+        {
+          "police": "gras",
+          "x": 70,
+          "y": 250,
+          "taille": 77.3,
+          "largeur": 940,
+          "capitales": true,
+          "lignes": 2,
+          "textes": {
+            "tr": "PROTEİN HEDEFİNİ\nTAKİP ET",
+            "en": "TRACK YOUR\nPROTEIN GOAL",
+            "hu": "KÖVESD A\nFEHÉRJECÉLOD",
+            "sr": "PRATI SVOJ\nCILJ ZA PROTEINE",
+            "it": "SEGUI IL TUO\nOBIETTIVO PROTEICO",
+            "pl": "ŚLEDŹ SWÓJ\nCEL BIAŁKOWY",
+            "pt-BR": "ACOMPANHE SUA\nMETA DE PROTEÍNA"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 610,
+          "y": 690,
+          "taille": 39.4,
+          "largeur": 420,
+          "capitales": true,
+          "lignes": 2,
+          "textes": {
+            "tr": "TABAĞININ\nFOTOĞRAFINI ÇEK:",
+            "en": "SNAP YOUR\nPLATE:",
+            "hu": "FOTÓZD LE\nA TÁNYÉROD:",
+            "sr": "SLIKAJ\nSVOJ TANJIR:",
+            "it": "FOTOGRAFA\nIL PIATTO:",
+            "pl": "FOTOGRAFUJ\nTALERZ:",
+            "pt-BR": "FOTOGRAFE\nSEU PRATO:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 610,
+          "suite": true,
+          "taille": 39.4,
+          "largeur": 420,
+          "lignes": 5,
+          "textes": {
+            "tr": "Calyra uygulaması proteini, kaloriyi ve diğer makroları fotoğraftan tahmin ediyor.",
+            "en": "The Calyra app estimates protein, calories and other macros from the photo.",
+            "hu": "A Calyra alkalmazás a fotóból megbecsüli a fehérjét, a kalóriát és a többi makrót.",
+            "sr": "Aplikacija Calyra sa fotografije procenjuje proteine, kalorije i ostale makroe.",
+            "it": "L’app Calyra stima dalla foto proteine, calorie e altri macro.",
+            "pl": "Aplikacja Calyra szacuje ze zdjęcia białko, kalorie i pozostałe makro.",
+            "pt-BR": "O app Calyra estima pela foto a proteína, as calorias e os outros macros."
+          }
+        },
+        {
+          "police": "gras",
+          "x": 70,
+          "y": 1350,
+          "taille": 39.4,
+          "largeur": 380,
+          "capitales": true,
+          "lignes": 3,
+          "textes": {
+            "tr": "HER ÖĞÜNDE\nPROTEİN:",
+            "en": "PROTEIN AT\nEVERY MEAL:",
+            "hu": "FEHÉRJE MINDEN\nÉTKEZÉSNÉL:",
+            "sr": "PROTEINI U\nSVAKOM OBROKU:",
+            "it": "PROTEINE\nA OGNI PASTO:",
+            "pl": "BIAŁKO W\nKAŻDYM POSIŁKU:",
+            "pt-BR": "PROTEÍNA EM\nCADA REFEIÇÃO:"
+          }
+        },
+        {
+          "police": "gras",
+          "x": 70,
+          "suite": true,
+          "taille": 39.4,
+          "largeur": 380,
+          "lignes": 5,
+          "textes": {
+            "tr": "Ne kadar protein aldığımı artık görüyorum.",
+            "en": "Now I can see how much protein I get.",
+            "hu": "Most már látom, mennyi fehérjét eszem.",
+            "sr": "Sada vidim koliko proteina unosim.",
+            "it": "Ora vedo quante proteine assumo.",
+            "pl": "Teraz widzę, ile białka jem.",
+            "pt-BR": "Agora vejo quanta proteína eu como."
+          }
+        }
+      ],
+      "calyra": {
+        "x": 480,
+        "y": 1270,
+        "largeur": 560,
+        "colonne": "proteines",
+        "carte": {
+          "tr": {
+            "calories": "Kalori",
+            "proteines": "Protein",
+            "lipides": "Yağ",
+            "glucides": "Karbonhidrat"
+          },
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pl": {
+            "calories": "Kalorie",
+            "proteines": "Białko",
+            "lipides": "Tłuszcze",
+            "glucides": "Węglowodany"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          }
+        }
+      }
+    },
+    {
+      "image": "images/source/7713161516689788212/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            84,
+            368,
+            646,
+            64
+          ],
+          [
+            84,
+            368,
+            725,
+            64,
+            "texte",
+            "CormorantGaramond-Regular.ttf",
+            63.5,
+            85,
+            427,
+            "MUTLU BİR BAĞIRSAK —"
+          ],
+          [
+            84,
+            432,
+            500,
+            232
+          ],
+          [
+            760,
+            432,
+            216,
+            44
+          ],
+          [
+            706,
+            790,
+            118,
+            44
+          ],
+          [
+            252,
+            1040,
+            222,
+            46
+          ],
+          [
+            725,
+            1532,
+            222,
+            46
+          ],
+          [
+            192,
+            1668,
+            292,
+            84
+          ]
+        ]
+      },
+      "blocs": [
+        {
+          "police": "serif",
+          "x": 85,
+          "y": 427,
+          "taille": 63.5,
+          "largeur": 720,
+          "lignes": 1,
+          "interligne": 1.17,
+          "capitales": true,
+          "textes": {
+            "tr": "MUTLU BİR BAĞIRSAK —",
+            "en": "A HAPPY GUT —",
+            "hu": "BOLDOG BÉL —",
+            "sr": "SREĆNA CREVA —",
+            "it": "UN INTESTINO FELICE —",
+            "pl": "SZCZĘŚLIWE JELITA —",
+            "pt-BR": "UM INTESTINO FELIZ —"
+          }
+        },
+        {
+          "police": "serif",
+          "x": 85,
+          "suite": true,
+          "taille": 63.5,
+          "largeur": 600,
+          "lignes": 3,
+          "interligne": 1.17,
+          "capitales": true,
+          "textes": {
+            "tr": "TEMİZ BİR CİLT\nSAĞLIĞININ\nKAYNAĞIDIR",
+            "en": "THE SOURCE\nOF CLEAR,\nHEALTHY SKIN",
+            "hu": "A TISZTA,\nEGÉSZSÉGES\nBŐR FORRÁSA",
+            "sr": "IZVOR ČISTE,\nZDRAVE\nKOŽE",
+            "it": "LA FONTE\nDI UNA PELLE\nSANA",
+            "pl": "ŹRÓDŁO CZYSTEJ,\nZDROWEJ\nSKÓRY",
+            "pt-BR": "A FONTE DE\nUMA PELE\nSAUDÁVEL"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 868,
+          "y": 461,
+          "taille": 29.4,
+          "largeur": 300,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Kırmızı pancar",
+            "en": "Beetroot",
+            "hu": "Cékla",
+            "sr": "Cvekla",
+            "it": "Barbabietola",
+            "pl": "Burak",
+            "pt-BR": "Beterraba"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 764.5,
+          "y": 822,
+          "taille": 29.4,
+          "largeur": 300,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Somon",
+            "en": "Salmon",
+            "hu": "Lazac",
+            "sr": "Losos",
+            "it": "Salmone",
+            "pl": "Łosoś",
+            "pt-BR": "Salmão"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 362,
+          "y": 1072,
+          "taille": 29.4,
+          "largeur": 380,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Tavuklu salata",
+            "en": "Chicken salad",
+            "hu": "Csirkés saláta",
+            "sr": "Salata sa piletinom",
+            "it": "Insalata di pollo",
+            "pl": "Sałatka z kurczakiem",
+            "pt-BR": "Salada de frango"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 836.5,
+          "y": 1565,
+          "taille": 29.4,
+          "largeur": 330,
+          "align": "centre",
+          "lignes": 1,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Havuç salatası",
+            "en": "Carrot salad",
+            "hu": "Répasaláta",
+            "sr": "Salata od šargarepe",
+            "it": "Insalata di carote",
+            "pl": "Sałatka z marchewki",
+            "pt-BR": "Salada de cenoura"
+          }
+        },
+        {
+          "police": "etiquette",
+          "x": 198,
+          "y": 1701,
+          "taille": 29.4,
+          "largeur": 360,
+          "align": "gauche",
+          "lignes": 2,
+          "interligne": 1.28,
+          "textes": {
+            "tr": "Soğan + sarımsak +\nkırmızı soğan",
+            "en": "Onion + garlic +\nred onion",
+            "hu": "Hagyma + fokhagyma +\nlilahagyma",
+            "sr": "Luk + beli luk +\ncrveni luk",
+            "it": "Cipolla + aglio +\ncipolla rossa",
+            "pl": "Cebula + czosnek +\nczerwona cebula",
+            "pt-BR": "Cebola + alho +\ncebola roxa"
+          }
+        }
+      ],
+      "fond": "images/fond/7713161516689788212/4.jpg"
+    }
+  ]
+}

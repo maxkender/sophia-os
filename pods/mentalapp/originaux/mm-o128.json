@@ -9,7 +9,9 @@
   "pl": "co po cichu zabija twoje skupienie, ranking #skupienie #mentalmaxxing #tierlist #produktywność",
   "es": "lo que mata tu foco en silencio, en ranking #concentracion #mentalmaxxing #tierlist #productividad",
   "ro": "ce îți omoară concentrarea pe ascuns, clasament #concentrare #mentalmaxxing #tierlist #productivitate",
-  "tr": "odağını sessizce öldürenler, sıralı #odak #mentalmaxxing #tierlist #verimlilik"
+  "tr": "odağını sessizce öldürenler, sıralı #odak #mentalmaxxing #tierlist #verimlilik",
+  "cs": "co ti potají zabíjí soustředění, seřazeno #soustredeni #mentalmaxxing #tierlist #produktivita",
+  "sk": "čo ti potajomky zabíja sústredenie, zoradené #sustredenie #mentalmaxxing #tierlist #produktivita"
  },
  "couverture": {
   "mise": "classique",
@@ -27,28 +29,36 @@
    "pl": "co po cichu",
    "es": "lo que mata",
    "ro": "ce îți omoară",
-   "tr": "odağını"
+   "tr": "odağını",
+   "cs": "co ti potají",
+   "sk": "čo ti potajomky"
   },
   "gros": {
    "en": "killing",
    "pl": "zabija",
    "es": "tu foco",
    "ro": "pe ascuns",
-   "tr": "sessizce"
+   "tr": "sessizce",
+   "cs": "zabíjí",
+   "sk": "zabíja"
   },
   "bas": {
    "en": "your focus",
    "pl": "twoje skupienie",
    "es": "en silencio",
    "ro": "concentrarea",
-   "tr": "öldürenler"
+   "tr": "öldürenler",
+   "cs": "soustředění",
+   "sk": "sústredenie"
   },
   "edition": {
    "en": "silent killers edition",
    "pl": "edycja cichych zabójców",
    "es": "edición asesinos silenciosos",
    "ro": "ediția ucigașilor tăcuți",
-   "tr": "sessiz katiller özel"
+   "tr": "sessiz katiller özel",
+   "cs": "tiší zabijáci",
+   "sk": "tichí zabijaci"
   },
   "par_langue": {
    "pl": {
@@ -98,6 +108,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "cs": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "sk": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -106,14 +140,18 @@
   "pl": "winny czy nie?",
   "es": "¿culpable o no?",
   "ro": "vinovat sau nu?",
-  "tr": "suçlu mu değil mi?"
+  "tr": "suçlu mu değil mi?",
+  "cs": "vinen, nebo ne?",
+  "sk": "vinný, alebo nie?"
  },
  "pied": {
   "en": "what killed your focus today?",
   "pl": "co dziś zabiło ci skupienie?",
   "es": "¿qué mató tu foco hoy?",
   "ro": "ce ți-a omorât focusul azi?",
-  "tr": "bugün odağını ne öldürdü?"
+  "tr": "bugün odağını ne öldürdü?",
+  "cs": "co ti dnes zabilo soustředění?",
+  "sk": "čo ti dnes zabilo sústredenie?"
  },
  "rangs": [
   {
@@ -125,7 +163,9 @@
     "pl": "chroni skupienie",
     "es": "a prueba de todo",
     "ro": "focus de fier",
-    "tr": "odak kalkanı"
+    "tr": "odak kalkanı",
+    "cs": "odolné",
+    "sk": "odolné"
    },
    "cases": [
     {
@@ -141,7 +181,9 @@
       "pl": "jeden jasny|cel",
       "es": "una meta|clara",
       "ro": "un scop|clar",
-      "tr": "tek net|hedef"
+      "tr": "tek net|hedef",
+      "cs": "jeden jasný|cíl",
+      "sk": "jeden jasný|cieľ"
      }
     },
     {
@@ -157,7 +199,9 @@
       "pl": "8h snu",
       "es": "8h de sueño",
       "ro": "8h de somn",
-      "tr": "8 saat uyku"
+      "tr": "8 saat uyku",
+      "cs": "8 h spánku",
+      "sk": "8 h spánku"
      }
     },
     {
@@ -176,7 +220,9 @@
       "pl": "telefon|w innym pokoju",
       "es": "móvil en|otra habitación",
       "ro": "telefonul în|altă cameră",
-      "tr": "telefon|başka odada"
+      "tr": "telefon|başka odada",
+      "cs": "mobil v jiné|místnosti",
+      "sk": "mobil v inej|izbe"
      }
     }
    ]
@@ -190,7 +236,9 @@
     "pl": "niegroźne",
     "es": "inofensivo",
     "ro": "inofensiv",
-    "tr": "zararsız"
+    "tr": "zararsız",
+    "cs": "neškodné",
+    "sk": "neškodné"
    },
    "cases": [
     {
@@ -206,7 +254,9 @@
       "pl": "czyste biurko",
       "es": "escritorio|ordenado",
       "ro": "birou|curat",
-      "tr": "düzenli|masa"
+      "tr": "düzenli|masa",
+      "cs": "uklizený|stůl",
+      "sk": "uprataný|stôl"
      }
     },
     {
@@ -222,7 +272,9 @@
       "pl": "picie wody",
       "es": "beber agua",
       "ro": "apă",
-      "tr": "su"
+      "tr": "su",
+      "cs": "voda",
+      "sk": "voda"
      }
     },
     {
@@ -238,7 +290,9 @@
       "pl": "cisza",
       "es": "silencio",
       "ro": "liniște",
-      "tr": "sessizlik"
+      "tr": "sessizlik",
+      "cs": "ticho",
+      "sk": "ticho"
      }
     },
     {
@@ -254,7 +308,9 @@
       "pl": "światło dzienne",
       "es": "luz del día",
       "ro": "lumina|zilei",
-      "tr": "gün ışığı"
+      "tr": "gün ışığı",
+      "cs": "denní|světlo",
+      "sk": "denné|svetlo"
      }
     }
    ]
@@ -268,7 +324,9 @@
     "pl": "mały wyciek",
     "es": "fuga pequeña",
     "ro": "pierdere mică",
-    "tr": "küçük sızıntı"
+    "tr": "küçük sızıntı",
+    "cs": "malý únik",
+    "sk": "malý únik"
    },
    "cases": [
     {
@@ -284,7 +342,9 @@
       "pl": "muzyka|ze słowami",
       "es": "música|con letra",
       "ro": "muzică|cu versuri",
-      "tr": "sözlü|müzik"
+      "tr": "sözlü|müzik",
+      "cs": "hudba|s textem",
+      "sk": "hudba|s textom"
      }
     },
     {
@@ -300,7 +360,9 @@
       "pl": "długie|drzemki",
       "es": "siestas|largas",
       "ro": "somnuri|lungi",
-      "tr": "uzun|şekerlemeler"
+      "tr": "uzun|şekerlemeler",
+      "cs": "dlouhé|šlofíky",
+      "sk": "dlhé|šlofíky"
      }
     },
     {
@@ -316,7 +378,9 @@
       "pl": "trzecia kawa",
       "es": "tercer café",
       "ro": "a treia|cafea",
-      "tr": "üçüncü kahve"
+      "tr": "üçüncü kahve",
+      "cs": "třetí káva",
+      "sk": "tretia káva"
      }
     },
     {
@@ -332,7 +396,9 @@
       "pl": "podjadanie",
       "es": "picotear",
       "ro": "ronțăit",
-      "tr": "atıştırmak"
+      "tr": "atıştırmak",
+      "cs": "ujídání",
+      "sk": "maškrtenie"
      }
     }
    ]
@@ -346,7 +412,9 @@
     "pl": "duży wyciek",
     "es": "fuga grande",
     "ro": "pierdere mare",
-    "tr": "büyük sızıntı"
+    "tr": "büyük sızıntı",
+    "cs": "velký únik",
+    "sk": "veľký únik"
    },
    "cases": [
     {
@@ -362,7 +430,9 @@
       "pl": "cukrowy|haj",
       "es": "subidón de azúcar",
       "ro": "val|de zahăr",
-      "tr": "şeker|patlaması"
+      "tr": "şeker|patlaması",
+      "cs": "cukrový|nával",
+      "sk": "cukrový|nával"
      }
     },
     {
@@ -378,7 +448,9 @@
       "pl": "zakupy|online",
       "es": "compras|online",
       "ro": "shopping|online",
-      "tr": "online|alışveriş"
+      "tr": "online|alışveriş",
+      "cs": "online|nákupy",
+      "sk": "online|nákupy"
      }
     },
     {
@@ -394,7 +466,9 @@
       "pl": "youtube|w tle",
       "es": "youtube|de fondo",
       "ro": "youtube|pe fundal",
-      "tr": "arka planda|youtube"
+      "tr": "arka planda|youtube",
+      "cs": "youtube|na pozadí",
+      "sk": "youtube|v pozadí"
      }
     },
     {
@@ -410,7 +484,9 @@
       "pl": "powiadomienia",
       "es": "notificaciones",
       "ro": "notificări",
-      "tr": "bildirimler"
+      "tr": "bildirimler",
+      "cs": "notifikace",
+      "sk": "notifikácie"
      }
     }
    ]
@@ -424,7 +500,9 @@
     "pl": "skupienie znika",
     "es": "foco perdido",
     "ro": "focus pierdut",
-    "tr": "odak gitti"
+    "tr": "odak gitti",
+    "cs": "soustředění pryč",
+    "sk": "sústredenie preč"
    },
    "cases": [
     {
@@ -440,7 +518,9 @@
       "pl": "czaty|grupowe",
       "es": "chats|de grupo",
       "ro": "grupuri|de chat",
-      "tr": "grup|sohbetleri"
+      "tr": "grup|sohbetleri",
+      "cs": "skupinové|chaty",
+      "sk": "skupinové|chaty"
      }
     },
     {
@@ -456,7 +536,9 @@
       "pl": "„jeden” mecz",
       "es": "“una” partida",
       "ro": "„un” meci",
-      "tr": "“tek” maç"
+      "tr": "“tek” maç",
+      "cs": "„jeden“|zápas",
+      "sk": "„jeden“|zápas"
      }
     },
     {
@@ -472,7 +554,9 @@
       "pl": "późne noce",
       "es": "trasnochar",
       "ro": "nopți|pierdute",
-      "tr": "geç yatmak"
+      "tr": "geç yatmak",
+      "cs": "ponocování",
+      "sk": "ponocovanie"
      }
     },
     {
@@ -488,7 +572,9 @@
       "pl": "serial|przy pracy",
       "es": "una serie|mientras trabajas",
       "ro": "un serial|la muncă",
-      "tr": "çalışırken|dizi"
+      "tr": "çalışırken|dizi",
+      "cs": "seriál|při práci",
+      "sk": "seriál|pri práci"
      }
     }
    ]
@@ -503,7 +589,9 @@
    "pl": "zabójca skupienia",
    "es": "asesino del foco",
    "ro": "ucigaș de focus",
-   "tr": "odak katili"
+   "tr": "odak katili",
+   "cs": "zabiják soustředění",
+   "sk": "zabijak sústredenia"
   },
   "cases": [
    {
@@ -519,7 +607,9 @@
      "pl": "reels bez końca",
      "es": "reels sin fin",
      "ro": "reels|la nesfârșit",
-     "tr": "sonsuz reels"
+     "tr": "sonsuz reels",
+     "cs": "nekonečné|reels",
+     "sk": "nekonečné|reels"
     }
    },
    {
@@ -535,7 +625,9 @@
      "pl": "doomscrolling",
      "es": "scroll infinito",
      "ro": "doomscrolling",
-     "tr": "doomscrolling"
+     "tr": "doomscrolling",
+     "cs": "doomscrolling",
+     "sk": "doomscrolling"
     }
    },
    {
@@ -551,7 +643,9 @@
      "pl": "bukmacherka",
      "es": "apps de apuestas",
      "ro": "aplicații|de pariuri",
-     "tr": "bahis|uygulamaları"
+     "tr": "bahis|uygulamaları",
+     "cs": "sázkové|aplikace",
+     "sk": "stávkové|aplikácie"
     }
    },
    {
@@ -567,7 +661,9 @@
      "pl": "twój typ|(skomentuj)",
      "es": "tu opción|(comenta)",
      "ro": "varianta ta|(comentează)",
-     "tr": "senin seçimin|(yorum yaz)"
+     "tr": "senin seçimin|(yorum yaz)",
+     "cs": "tvoje volba|(komentář)",
+     "sk": "tvoja voľba|(komentár)"
     }
    }
   ]

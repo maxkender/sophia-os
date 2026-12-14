@@ -114,12 +114,12 @@
         "sous_titre": "ať jsi kdokoli. je mi to fuk."
       },
       "pt-BR": {
-        "titre": "coisas que eu\nacho desrespeitosas",
+        "titre": "coisas que eu acho\ndesrespeitosas",
         "sous_titre": "não importa quem você seja. tô nem aí."
       },
       "el": {
-        "titre": "πράγματα που θεωρώ πολύ\nασεβή",
-        "sous_titre": "όποιος κι αν είσαι. δεν με νοιάζει."
+        "titre": "τα πράγματα που\nθεωρώ πολύ ασεβή",
+        "sous_titre": "όποιος κι αν είσαι. αδιαφορώ."
       }
     },
     {
@@ -512,14 +512,14 @@
         ]
       },
       "pt-BR": {
-        "titre": "postar uma foto que a pessoa pediu pra não postar",
+        "titre": "postar foto que pediram pra não postar",
         "paragraphes": [
           "a pessoa tirou a foto com você pra guardar de lembrança. talvez ela tenha seus motivos, talvez seja questão de privacidade.",
           "de qualquer jeito, respeita os limites dela."
         ]
       },
       "el": {
-        "titre": "να ανεβάζεις φωτογραφία που σου είπαν να μην ανεβάσεις",
+        "titre": "να ανεβάζεις φωτό παρά το «όχι»",
         "paragraphes": [
           "τράβηξαν τη φωτογραφία μαζί σου για ανάμνηση. ίσως έχουν τους λόγους τους, ίσως έχει να κάνει με την ιδιωτικότητα.",
           "όπως και να 'χει, σεβάσου τα όριά τους."
@@ -613,14 +613,14 @@
         ]
       },
       "pt-BR": {
-        "titre": "respeita seu tempo também",
+        "titre": "respeita seu tempo",
         "paragraphes": [
           "uma coisa que eu parei de fazer: gastar todo minuto livre rolando a tela. toda noite faço uma lição curta na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "são 10 minutos, com lições escritas por professores de verdade e um quizinho no final. parece uma forma de respeitar meu próprio cérebro."
         ]
       },
       "el": {
-        "titre": "σεβάσου και τον δικό σου χρόνο",
+        "titre": "σεβάσου τον χρόνο σου",
         "paragraphes": [
           "ένα πράγμα που σταμάτησα: να σπαταλάω κάθε ελεύθερο λεπτό σκρολάροντας. κάθε βράδυ κάνω ένα σύντομο μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
           "είναι 10 λεπτά, γραμμένα από πραγματικούς καθηγητές, με ένα μικρό κουίζ μετά. νιώθω ότι σέβομαι τον ίδιο μου τον εγκέφαλο."
@@ -815,14 +815,14 @@
         ]
       },
       "pt-BR": {
-        "titre": "fazer planos na frente de quem não foi convidado",
+        "titre": "fazer planos na frente de quem ficou de fora",
         "paragraphes": [
           "depende da situação, mas se não é importante, simplesmente não faz.",
           "você tá contando pra todo mundo o que rolou ou o que vai fazer no fim de semana, e quem tá sentado ali do lado se sente de fora."
         ]
       },
       "el": {
-        "titre": "να κάνεις πλάνα μπροστά σε όσους δεν έχουν κληθεί",
+        "titre": "πλάνα μπροστά σε όσους δεν κάλεσες",
         "paragraphes": [
           "εξαρτάται από την περίσταση, αλλά αν δεν είναι σημαντικό, απλώς μην το κάνεις.",
           "λες σε όλους τι έγινε ή τι κάνεις το επόμενο σαββατοκύριακο, και κάποιος που κάθεται ακριβώς εκεί νιώθει απέξω."

@@ -14,7 +14,9 @@
     "it": "Come smettere di fare doomscrolling",
     "de": "Wie du dem Doomscrolling entkommst",
     "sk": "ako sa zbaviť doomscrollingu",
-    "tr": "Doomscrolling Nasıl Bırakılır"
+    "tr": "Doomscrolling Nasıl Bırakılır",
+    "fr": "comment arrêter le doomscrolling",
+    "sv": "så slutar du med doomscrolling"
   },
   "legendes": {
     "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok",
@@ -22,7 +24,9 @@
     "it": "Il doomscrolling non è mancanza di disciplina. Il feed è fatto per farti controllare di continuo. Ecco come riprendere il controllo.\n\nSalvalo e prova una di queste idee oggi.\n\n#doomscrolling #tempodischermo #neuroscienze #concentrazione #studytok",
     "de": "Doomscrolling ist kein Mangel an Disziplin. Der Feed ist darauf gebaut, dass du immer wieder nachsiehst. So holst du dir die Kontrolle zurück.\n\nSpeicher dir das und probier heute eine dieser Methoden aus.\n\n#doomscrolling #bildschirmzeit #neurowissenschaft #fokus #studytok",
     "sk": "doomscrolling nie je nedostatok disciplíny. feed je vytvorený tak, aby ťa nútil stále kontrolovať. takto prevezmeš kontrolu späť.\n\nulož si to a dnes skús jednu z týchto vecí.\n\n#doomscrolling #screentime #neurovedy #sustredenie #studytok",
-    "tr": "Doomscrolling disiplin eksikliği değil. Akış, seni sürekli kontrol ettirmek için kurulmuş. İşte kontrolü geri almanın yolu.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#doomscrolling #ekranzamanı #nörobilim #odaklanma #studytok"
+    "tr": "Doomscrolling disiplin eksikliği değil. Akış, seni sürekli kontrol ettirmek için kurulmuş. İşte kontrolü geri almanın yolu.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#doomscrolling #ekranzamanı #nörobilim #odaklanma #studytok",
+    "fr": "Le doomscrolling n'est pas un manque de discipline. Le fil est conçu pour que tu continues de vérifier. Voici comment reprendre le contrôle.\n\nEnregistre ça et essaie l'un de ces conseils aujourd'hui.\n\n#doomscrolling #tempsdécran #neurosciences #concentration #studytok",
+    "sv": "doomscrolling handlar inte om bristande disciplin. flödet är byggt för att du ska fortsätta kolla. så här tar du tillbaka kontrollen.\n\nspara det här och testa ett av tipsen i dag.\n\n#doomscrolling #skärmtid #neurovetenskap #fokus #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -81,8 +85,24 @@
       "tr": {
         "lignes": [
           "Nasıl",
-          "bırakılır",
+          "kurtulunur",
           "şundan:",
+          "Doomscrolling"
+        ]
+      },
+      "fr": {
+        "lignes": [
+          "Comment",
+          "arrêter",
+          "le",
+          "Doomscrolling"
+        ]
+      },
+      "sv": {
+        "lignes": [
+          "Så",
+          "slutar du",
+          "med",
           "Doomscrolling"
         ]
       }
@@ -126,6 +146,16 @@
         "titre": "Dopamin Geri Bildirimi",
         "intro": "Akışlar ödülleri öngörülemeyen anlarda verir ve beyni sürekli kontrole iten de öngörülemeyen ödüllerdir. İçerik çoktan işe yaramaz hale gelse bile kaydırma isteği kendiliğinden yükselir.",
         "suite": "Döngüyü, istek ile ekran arasındaki aralığı uzatarak kır. Kilitli bir uygulama ya da başka odadaki telefon gibi birkaç saniyelik gecikme, prefrontal korteksin devreye girip kontrolü geri almasına zaman tanır."
+      },
+      "fr": {
+        "titre": "La Boucle de la Dopamine",
+        "intro": "Les fils distribuent des récompenses à des moments imprévisibles, et ce sont elles qui poussent le cerveau à revérifier. L'envie de scroller monte toute seule, même quand le contenu n'est plus utile depuis un moment.",
+        "suite": "Casse le cycle en allongeant le délai entre l'impulsion et l'écran. Quelques secondes de retard, comme une appli verrouillée ou un téléphone dans une autre pièce, donnent au cortex préfrontal le temps de reprendre la main."
+      },
+      "sv": {
+        "titre": "Dopaminets återkoppling",
+        "intro": "Flöden delar ut belöningar vid oförutsägbara tillfällen, och oförutsägbara belöningar är just de som får hjärnan att fortsätta kolla. Suget efter att scrolla växer av sig självt, även när innehållet för länge sedan slutat vara användbart.",
+        "suite": "Bryt cirkeln genom att förlänga tiden mellan impulsen och skärmen. Några sekunders fördröjning, som en låst app eller en telefon i ett annat rum, ger prefrontala cortex tid att kliva in och ta tillbaka kontrollen."
       }
     },
     {
@@ -164,6 +194,16 @@
         "titre": "Bilişsel Yükü Onarmak",
         "intro": "Sürekli kısa videolar dikkati küçük parçalara böler ve tek bir düşünceyi uzun süre tutmayı zorlaştırır. Zamanla beyin yüzeysel işlemeye alışır ve uzun görevler olduklarından daha ağır gelmeye başlar.",
         "suite": "Kaydırmanın yerine sürekli odak isteyen bir şey koy: bir kitap, uzun bir makale, uygulamalı bir proje ya da düzenli bir ders. Birkaç günlük bu çalışma, odaklanmanın normal sayılan düzeyini sıfırlar."
+      },
+      "fr": {
+        "titre": "Restaurer la Charge Cognitive",
+        "intro": "Les vidéos courtes en continu découpent l'attention et rendent plus difficile de garder une idée en tête. À la longue, le cerveau s'habitue au traitement superficiel et les tâches longues paraissent plus lourdes qu'elles ne le sont.",
+        "suite": "Remplace le scroll par une activité qui demande de la concentration : un livre, un long article, un projet manuel ou un cours structuré. Quelques jours suffisent à recalibrer ce qui te paraît normal."
+      },
+      "sv": {
+        "titre": "Återställ kognitiv belastning",
+        "intro": "Ständiga korta videor hackar upp uppmärksamheten i små bitar och gör det svårare att hålla kvar en tanke länge. Med tiden vänjer sig hjärnan vid ytlig bearbetning, och långa uppgifter börjar kännas tyngre än de är.",
+        "suite": "Byt ut scrollandet mot något som kräver långvarigt fokus: en bok, en lång artikel, ett praktiskt projekt eller en strukturerad lektion. Några dagar av det återställer hur mycket koncentration som känns normalt."
       }
     },
     {
@@ -197,6 +237,16 @@
         "titre": "Bunun Yerine Ne Yapıyorum",
         "intro": "Artık geceleri kaydırmıyorum. Her gece Sophia üzerinden kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
         "suite": "Dersleri gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Akışın eskiden doldurduğu boşluğu dolduruyor."
+      },
+      "fr": {
+        "titre": "Ce Que Je Fais à la Place",
+        "intro": "Je ne scrolle plus la nuit. Chaque soir, je fais une courte leçon sur Sophia : histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "Elles sont écrites par de vrais professeurs, avec un petit quiz à la fin. Ça comble le vide que laissait le fil."
+      },
+      "sv": {
+        "titre": "Det jag gör istället",
+        "intro": "Jag scrollar inte på kvällarna längre. Varje kväll gör jag en kort lektion på Sophia: historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "De är skrivna av riktiga professorer, med ett litet quiz efteråt. Det fyller tomrummet som flödet brukade ta."
       }
     },
     {
@@ -237,7 +287,17 @@
       "tr": {
         "titre": "Görsel Tetikleyici Kontrolü",
         "intro": "Parlak ve sürekli değişen görseller dikkati aşağıdan yukarıya işlemeyle çeker. Bildirim rozetleri ve yanıp sönen simgeler beynin belirginlik ağını harekete geçirir ve odaklanmaya karar verdiğin şeyi geçersiz kılar.",
-        "suite": "Tetikleyicileri kaldır. Ekranı gri tonlamaya al, bildirim rozetlerini gizle ve farkında olmadan açtığın uygulamaları ana ekrandan çıkar. Dikkat için yarışan ipucu azalınca telefonu eline almak otomatik olmaktan çıkar."
+        "suite": "Önce tetikleyicileri kaldır: ekranı gri tonlamaya al, bildirim rozetlerini gizle ve farkında olmadan açtığın uygulamaları ana ekrandan çıkar. Dikkati çekmek için yarışan ipucu azalınca telefonu eline almak otomatik olmaktan çıkar."
+      },
+      "fr": {
+        "titre": "Contrôler les Déclencheurs Visuels",
+        "intro": "Les images vives qui changent sans cesse attirent l'attention par un traitement ascendant. Les pastilles de notification et les icônes clignotantes activent le réseau de saillance du cerveau et écrasent ce sur quoi tu avais décidé de te concentrer.",
+        "suite": "Retire les déclencheurs. Passe l'écran en niveaux de gris, masque les pastilles de notification et sors de l'écran d'accueil les applis que tu ouvres sans réfléchir. Avec moins de signaux en concurrence, prendre le téléphone n'est plus un automatisme."
+      },
+      "sv": {
+        "titre": "Kontroll över visuella triggers",
+        "intro": "Starka, ständigt skiftande bilder drar till sig uppmärksamheten genom bottom-up-bearbetning. Notisprickar och blinkande ikoner aktiverar hjärnans salienznätverk och överröstar det du hade bestämt dig för att fokusera på.",
+        "suite": "Ta bort utlösarna. Sätt skärmen i gråskala, dölj notisprickar och flytta de appar du använder utan att tänka bort från startskärmen. Med färre signaler som slåss om uppmärksamheten blir det inte längre automatiskt att ta upp telefonen."
       }
     },
     {
@@ -276,6 +336,16 @@
         "titre": "Sürtünme ve Gecikme",
         "intro": "Çaba gerektiren davranışlar daha seyrek yapılır. Seninle akış arasına giren her fazladan adım alışkanlığı zayıflatır, çünkü beyin en az direnç gösteren yolu tercih eder.",
         "suite": "Her kullanımdan sonra oturumu kapat, kısayolu sil ve telefonu yatak odasının dışında şarj et. Hiçbiri irade istemez: fazladan adımlar senin yerine çalışır."
+      },
+      "fr": {
+        "titre": "Friction et Latence",
+        "intro": "Les comportements qui demandent un effort arrivent moins souvent. Chaque étape de plus entre toi et le fil affaiblit l'habitude, parce que le cerveau préfère le chemin de moindre résistance.",
+        "suite": "Déconnecte-toi après chaque usage, supprime le raccourci et charge le téléphone hors de la chambre. Rien de tout ça n'exige de volonté : les étapes en plus font le travail pour toi."
+      },
+      "sv": {
+        "titre": "Friktion och fördröjning",
+        "intro": "Beteenden som kräver ansträngning sker mer sällan. Varje extra steg mellan dig och flödet försvagar vanan, eftersom hjärnan föredrar vägen med minst motstånd.",
+        "suite": "Logga ut efter varje användning, ta bort genvägen och ladda telefonen utanför sovrummet. Inget av det kräver viljestyrka: de extra stegen gör jobbet åt dig."
       }
     },
     {
@@ -314,6 +384,16 @@
         "titre": "Yerine Konan Alışkanlıklar",
         "intro": "Bir alışkanlığı bırakmak boşluk yaratır ve beyin onu en yakındaki şeyle doldurur. İstek geldiğinde ne yapacağını önceden belirle, yoksa eski rutin varsayılan olarak kazanır.",
         "suite": "O anlar için koltukta bir kitap, masada bir defter ya da kısa bir yürüyüş hazır tut. Yapılmayı bekleyen başka bir şey varsa istek daha çabuk geçer."
+      },
+      "fr": {
+        "titre": "Habitudes de Remplacement",
+        "intro": "Supprimer une habitude laisse un vide, et le cerveau le comble avec ce qui est le plus proche. Décide à l'avance ce que tu feras quand l'envie surgira, sinon l'ancienne routine gagnera par défaut.",
+        "suite": "Garde un livre sur le canapé, un carnet sur le bureau ou une courte marche prête pour ces moments. L'envie retombe plus vite quand autre chose attend déjà d'être fait."
+      },
+      "sv": {
+        "titre": "Ersättningsvanor",
+        "intro": "När du tar bort en vana blir det ett tomrum, och hjärnan fyller det med det som ligger närmast. Bestäm i förväg vad du ska göra när suget dyker upp, annars vinner den gamla rutinen utan kamp.",
+        "suite": "Ha en bok på soffan, ett anteckningsblock på skrivbordet eller en kort promenad redo för de stunderna. Suget avtar snabbare när något annat redan väntar på att göras."
       }
     }
   ]

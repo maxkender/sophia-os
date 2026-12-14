@@ -1,6 +1,6 @@
 # BLEO · le flux tendu des posts chauds
 
-Spec du 9/12/2026, décidée par Adrien. **Étape 1 construite et allumée le 9/12 (migration 1046)**, sur go d'Adrien : appliquée à la main au plan du 10/12 le soir même (167 créneaux pour 65 contenus), puis à chaque tirage de 14 h. **Réservation par paliers (étape A du plan patate chaude) construite et allumée le 14/12 (1101)**, sur go d'Adrien ; premier plan concerné : le 16/12 (3.1 bis). Étapes 2 et 3 pas encore construites.
+Spec du 9/12/2026, décidée par Adrien. **Étape 1 construite et allumée le 9/12 (migration 1046)**, sur go d'Adrien : appliquée à la main au plan du 10/12 le soir même (167 créneaux pour 65 contenus), puis à chaque tirage de 14 h. **Réservation par paliers (étape A du plan patate chaude) construite et allumée le 14/12 (1103)**, sur go d'Adrien ; premier plan concerné : le 16/12 (3.1 bis). Étapes 2 et 3 pas encore construites.
 
 Le principe : **la demande crée l'offre**. Un post qui démarre fort est repéré grâce au relevé de la nuit. Au tirage de 14 h, son contenu réserve des créneaux dans les langues qui lui manquent, avant la loterie ; plus tard (étape 2), même là où sa traduction n'existe pas encore. Chaque créneau ainsi placé devient une commande, fabriquée l'après-midi et livrée avant minuit. Si elle n'est pas livrée, le système de remplacement qui existe déjà met un autre contenu sur le créneau : une promesse ratée ne coûte presque rien.
 
@@ -107,7 +107,7 @@ Pas vérifiés à la réservation : le budget de la famille (20 % des créneaux 
 
 **Essai à blanc sur le plan du 10/12** (tiré le 9/12 à 14 h, 1 772 créneaux), avec les 220 chauds des 10 derniers jours : 166 créneaux réservés pour 64 contenus, dans 32 langues. Créneaux pris : 118 récoltes et 28 gagnants déjà servis, à valeur basse (médiane 1,69), 15 chauds dans une langue déjà publiée, 8 non-gagnants. Le plafond de 25 % du label a joué 41 fois (alpha_male 38 créneaux, smart_girl 31). Sur 2 321 couples (chaud, langue neuve), 998 n'avaient aucun créneau de leur label dans cette langue au plan du lendemain : la réservation ne crée pas de créneaux, elle prend ceux qui existent.
 
-### 3.1 bis La réservation par paliers (étape A du plan patate chaude, construite : 1101)
+### 3.1 bis La réservation par paliers (étape A du plan patate chaude, construite : 1103)
 
 Mesuré sur les 255 posts réservés publiés les 10 et 11/12 : tout dépend de la patate. Fraîche (servie 1 ou 2 jours après le repérage) et déjà à 25 k au repérage : 39 % de 25 k ; fraîche à 10–25 k : 14 % ; plus vieille à 25 k : 15 % ; plus vieille à 10–25 k : 3,8 % ; sous 10 k : 0 sur 41. Et le créneau pris coûte de plus en plus (valeur médiane 1,72 au plan du 10/12, 2,83 au plan du 14/12). La règle simple ne regarde ni l'un ni l'autre.
 
@@ -178,7 +178,7 @@ Règles retenues le 14/12 : texte + banque d'abord (podz en mode texte compris) 
 ## 4. Dans quel ordre
 
 1. **Le repérage et la réservation (3.1). Construits le 9/12 (1046)** : base seulement, le tirage n'est pas touché. Allumés le 9/12 au soir (`reservation.actif = true`), sur go d'Adrien ; premier plan servi : le 10/12. Gain attendu : environ 166 créneaux le premier jour (les chauds des 10 derniers jours d'un coup), puis sans doute 100 à 150 par jour. Chacun passe d'environ 1,3 % de 25 k (le créneau pris) à 16 à 19 % (une langue neuve d'un chaud) : de l'ordre de +20 posts à 25 k par jour, si le taux des langues neuves tient quand on les sert plus tôt et en plus grand nombre, sur des comptes que la loterie n'aurait pas choisis. La mesure dira le vrai chiffre. La réservation teste aussi les livrés dans les langues où leur deck existe déjà, à plus grande échelle que les 89 posts d'aujourd'hui.
-1 bis. **La réservation par paliers (3.1 bis). Construite et allumée le 14/12 (1101)**, sur go d'Adrien (`reservation.regle = "paliers"`) ; premier tirage concerné : le 15/12 à 14 h, pour le plan du 16/12. Mesurée le 14/12 : les patates réservées font 13,3 % de 25 k, mais 39 % pour une A et 0 % sous 10 k ; à blanc sur le plan du 15/12, environ +9 posts à 25 k par jour attendus de plus que la règle simple, avec 58 créneaux de moins.
+1 bis. **La réservation par paliers (3.1 bis). Construite et allumée le 14/12 (1103)**, sur go d'Adrien (`reservation.regle = "paliers"`) ; premier tirage concerné : le 15/12 à 14 h, pour le plan du 16/12. Mesurée le 14/12 : les patates réservées font 13,3 % de 25 k, mais 39 % pour une A et 0 % sous 10 k ; à blanc sur le plan du 15/12, environ +9 posts à 25 k par jour attendus de plus que la règle simple, avec 58 créneaux de moins.
 2. **Les promesses et l'agent des commandes (3.2, 3.3).** Ils servent à fabriquer, dans l'après-midi, les langues qu'un livré chaud n'a pas encore. Ça ne vaut le coup que si un livré chaud rapporte vraiment dans une langue neuve. Le test : après l'étape 1, sur au moins 100 posts de livrés chauds dans une langue neuve, il faut au moins deux fois plus de 25 k que la moyenne de la langue (aujourd'hui 5,6 % sur 89 posts, à peine au-dessus). Sinon on n'y investit pas.
 3. **Les tribus (3.5)**, une fois la liste des tribus tranchée par Max et Adrien.
 
@@ -193,7 +193,7 @@ Règles retenues le 14/12 : texte + banque d'abord (podz en mode texte compris) 
 }
 ```
 
-Ajouté par 1101 dans `reservation`, sans toucher aux clés existantes (`bleo_chauds_regle()` les relit avec les valeurs de départ) :
+Ajouté par 1103 dans `reservation`, sans toucher aux clés existantes (`bleo_chauds_regle()` les relit avec les valeurs de départ) :
 
 ```json
 {
@@ -220,6 +220,6 @@ Plus tard : `promesses` (étape 2 : `actif`, `podz`, `max_jour` 20, `max_par_con
 - **Servis** : la part des créneaux réservés vraiment publiée (les autres sont remplis par `bleo_remplacants`).
 - **Promesses** (étape 2) : placées, tenues (deck prêt à minuit), remplacées. Arrêt si moins de la moitié sont tenues sur 7 jours.
 
-`bleo_chauds_bilan_paliers(jours)` (1101) : par palier et format (texte, livré), puis par plan et palier, les créneaux réservés du tirage suivi, servis, publiés, mûrs, à 25 k, les 25 k attendus des patates et des créneaux pris (barème), et le gain net (25 k obtenus − 25 k attendus des créneaux pris). Mûr = après le relevé de la 3e nuit (relevés à 4 h), le dernier, et non plus 72 h. Les réservations d'avant 1101 sont rangées dans leur palier après coup, avec la même règle. Sur les 14 jours au 14/12, en texte + banque : A 37,5 % de 25 k (48 posts mûrs), B 14,4 % (90), C 4,1 % (73), exclues 0 % (40).
+`bleo_chauds_bilan_paliers(jours)` (1103) : par palier et format (texte, livré), puis par plan et palier, les créneaux réservés du tirage suivi, servis, publiés, mûrs, à 25 k, les 25 k attendus des patates et des créneaux pris (barème), et le gain net (25 k obtenus − 25 k attendus des créneaux pris). Mûr = après le relevé de la 3e nuit (relevés à 4 h), le dernier, et non plus 72 h. Les réservations d'avant 1103 sont rangées dans leur palier après coup, avec la même règle. Sur les 14 jours au 14/12, en texte + banque : A 37,5 % de 25 k (48 posts mûrs), B 14,4 % (90), C 4,1 % (73), exclues 0 % (40).
 
 Retour arrière : `flux_tendu.reservation.actif = false`, effet au tirage suivant ; le repérage continue, il n'écrit que dans `bleo_chauds`. Pour tout enlever : reprendre `bleo_tirage_cron` de 0641.

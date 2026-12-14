@@ -1,4 +1,4 @@
--- 1101 : BLEO, flux tendu, étape A du plan patate chaude (« réservation affinée », 14/12). Une patate
+-- 1103 : BLEO, flux tendu, étape A du plan patate chaude (« réservation affinée », 14/12). Une patate
 -- ne prend un créneau que si elle rapporte plus que lui. Spec : docs/flux-tendu.md, 3.1 bis.
 --
 -- Pourquoi : les 255 posts réservés publiés les 10 et 11/12 ont fait 13,3 % de 25 k, mais très
@@ -44,13 +44,16 @@
 -- `bleo_chauds_bilan_paliers(jours)` : par palier et format (texte, livré), puis par plan et palier,
 -- les créneaux réservés du tirage suivi, servis, publiés, mûrs (après le relevé de la 3e nuit, le
 -- dernier : relevés à 4 h), à 25 k, et les 25 k attendus de la patate et du créneau pris (gain net =
--- 25 k obtenus − 25 k attendus des créneaux pris). Les réservations faites avant 1101 sont rangées
+-- 25 k obtenus − 25 k attendus des créneaux pris). Les réservations faites avant 1103 sont rangées
 -- dans leur palier après coup, avec la même règle. C'est la base du recalibrage chaque semaine.
 --
 -- Réglage : les nouvelles clés de `reservation` sont ajoutées sans toucher aux autres, avec
 -- `regle = "simple"` : rien ne change au tirage. L'allumer (go d'Adrien) :
 --   update reglages set valeur = jsonb_set(valeur, '{flux_tendu,reservation,regle}', '"paliers"') where cle = 'bleo';
 -- Retour arrière : `regle = "simple"`, effet au tirage suivant.
+--
+-- Numérotée 1103 : 1101 a été pris sur main par photos_couleurs_filtres. En base sous le nom
+-- « 1101_bleo_chauds_paliers ».
 --
 -- ✅ Appliquée le 2026-12-14 vers 14 h 30 (heure de Paris, MCP), sur go d'Adrien (« fais »), après le
 -- tirage de 14 h, règle laissée sur « simple ». À blanc sur le plan du 15/12 (run 779a66eb, déjà
@@ -96,13 +99,13 @@ alter table public.bleo_chauds_places
   add column if not exists chance numeric,
   add column if not exists chance_creneau numeric;
 comment on column public.bleo_chauds_places.regle is
-  'BLEO (1101) : la règle qui a réservé (paliers) ; vide = règle simple de 1046.';
+  'BLEO (1103) : la règle qui a réservé (paliers) ; vide = règle simple de 1046.';
 comment on column public.bleo_chauds_places.palier is
-  'BLEO (1101) : palier de la patate (A, B, C) au moment de la réservation.';
+  'BLEO (1103) : palier de la patate (A, B, C) au moment de la réservation.';
 comment on column public.bleo_chauds_places.chance is
-  'BLEO (1101) : chance de 25 k de la patate dans cette langue (taux du palier × facteur de la langue).';
+  'BLEO (1103) : chance de 25 k de la patate dans cette langue (taux du palier × facteur de la langue).';
 comment on column public.bleo_chauds_places.chance_creneau is
-  'BLEO (1101) : chance de 25 k du créneau pris, d''après le barème de sa valeur.';
+  'BLEO (1103) : chance de 25 k du créneau pris, d''après le barème de sa valeur.';
 
 -- 3. La règle complète : le réglage, avec les valeurs de départ pour les clés qui manquent.
 create or replace function public.bleo_chauds_regle()
@@ -131,7 +134,7 @@ $function$;
 
 revoke execute on function public.bleo_chauds_regle() from public, anon;
 comment on function public.bleo_chauds_regle() is
-  'BLEO (1101) : reglages.bleo.flux_tendu.reservation complété des valeurs de départ (paliers, barème, marge, facteur de langue).';
+  'BLEO (1103) : reglages.bleo.flux_tendu.reservation complété des valeurs de départ (paliers, barème, marge, facteur de langue).';
 
 -- 4. Le palier d'une patate : vues au repérage, jours entre le repérage et le jour du plan.
 create or replace function public.bleo_chauds_palier(p_vues numeric, p_jours integer, p_regle jsonb)
@@ -153,7 +156,7 @@ $function$;
 
 revoke execute on function public.bleo_chauds_palier(numeric, integer, jsonb) from public, anon;
 comment on function public.bleo_chauds_palier(numeric, integer, jsonb) is
-  'BLEO (1101) : A (fraîche et ≥ vues_fort), B (fraîche, ou ≥ vues_fort), C (le reste), null sous vues_min (exclue).';
+  'BLEO (1103) : A (fraîche et ≥ vues_fort), B (fraîche, ou ≥ vues_fort), C (le reste), null sous vues_min (exclue).';
 
 -- 5. La chance de 25 k d'un créneau, d'après le barème de sa valeur (vide = la tranche la plus basse).
 create or replace function public.bleo_chauds_bareme(p_valeur numeric, p_regle jsonb)
@@ -172,7 +175,7 @@ $function$;
 
 revoke execute on function public.bleo_chauds_bareme(numeric, jsonb) from public, anon;
 comment on function public.bleo_chauds_bareme(numeric, jsonb) is
-  'BLEO (1101) : chance de 25 k d''un créneau de la file valeur selon sa valeur_tirage (reservation.bareme : tranches « jusqua » exclu).';
+  'BLEO (1103) : chance de 25 k d''un créneau de la file valeur selon sa valeur_tirage (reservation.bareme : tranches « jusqua » exclu).';
 
 -- 6. La réservation par paliers.
 create or replace function public.bleo_chauds_reserver_paliers(p_run uuid default null, p_appliquer boolean default false)
@@ -417,7 +420,7 @@ $function$;
 
 revoke execute on function public.bleo_chauds_reserver_paliers(uuid, boolean) from public, anon;
 comment on function public.bleo_chauds_reserver_paliers(uuid, boolean) is
-  'BLEO (1101) : la réservation par paliers. Chaque patate (A, B, C) prend les créneaux de son label dans ses langues neuves par gain décroissant (chance du palier × langue − barème du créneau), tant que le gain dépasse la marge. p_appliquer = false : à blanc ; sur un plan déjà réservé, relu tel que le tirage l''a laissé.';
+  'BLEO (1103) : la réservation par paliers. Chaque patate (A, B, C) prend les créneaux de son label dans ses langues neuves par gain décroissant (chance du palier × langue − barème du créneau), tant que le gain dépasse la marge. p_appliquer = false : à blanc ; sur un plan déjà réservé, relu tel que le tirage l''a laissé.';
 
 -- 7. `bleo_chauds_reserver` (1046) choisit la règle. La règle simple ne change pas.
 create or replace function public.bleo_chauds_reserver(p_run uuid default null, p_appliquer boolean default false)
@@ -447,7 +450,7 @@ begin
   end if;
   select valeur into reg from reglages where cle = 'bleo';
   rv := coalesce(reg->'flux_tendu'->'reservation', '{}'::jsonb);
-  -- 1101 : la règle des paliers, si elle est allumée.
+  -- 1103 : la règle des paliers, si elle est allumée.
   if coalesce(rv->>'regle', 'simple') = 'paliers' then
     return public.bleo_chauds_reserver_paliers(p_run, p_appliquer);
   end if;
@@ -625,7 +628,7 @@ $function$;
 
 revoke execute on function public.bleo_chauds_reserver(uuid, boolean) from public, anon;
 comment on function public.bleo_chauds_reserver(uuid, boolean) is
-  'BLEO (1046, 1101) : dans le plan d''un tirage fini, les contenus chauds prennent des créneaux de leur label dans leurs langues neuves (reglages.bleo.flux_tendu.reservation). regle « simple » (1046) ou « paliers » (1101, bleo_chauds_reserver_paliers). p_appliquer = false : à blanc, rien n''est écrit.';
+  'BLEO (1046, 1103) : dans le plan d''un tirage fini, les contenus chauds prennent des créneaux de leur label dans leurs langues neuves (reglages.bleo.flux_tendu.reservation). regle « simple » (1046) ou « paliers » (1103, bleo_chauds_reserver_paliers). p_appliquer = false : à blanc, rien n''est écrit.';
 
 -- 8. Le bilan par palier.
 create or replace function public.bleo_chauds_bilan_paliers(p_jours integer default 14)
@@ -713,4 +716,4 @@ $function$;
 
 revoke execute on function public.bleo_chauds_bilan_paliers(integer) from public, anon;
 comment on function public.bleo_chauds_bilan_paliers(integer) is
-  'BLEO (1101) : les réservations du tirage suivi par palier et format, puis par plan et palier : servies, publiées, mûres (relevé de la 3e nuit), à 25 k, 25 k attendus des patates et des créneaux pris, gain net. Les réservations d''avant 1101 sont rangées dans leur palier après coup.';
+  'BLEO (1103) : les réservations du tirage suivi par palier et format, puis par plan et palier : servies, publiées, mûres (relevé de la 3e nuit), à 25 k, 25 k attendus des patates et des créneaux pris, gain net. Les réservations d''avant 1103 sont rangées dans leur palier après coup.';

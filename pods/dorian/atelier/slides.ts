@@ -47,6 +47,8 @@ export type CouvertureListe = {
   image: string;
   /** Sa petite légende entre parenthèses (« (neuroscience backed) », « (good luck) »). */
   legende?: string;
+  /** La taille du titre (72 par défaut) : une accroche longue reste sur deux lignes comme chez lui. */
+  taille?: number;
 };
 export type Item = {
   titre: string;
@@ -217,7 +219,8 @@ const COUV = { x: 72, base: 318, taille: 72, pas: 94, largeur: 940, ecartImage: 
 const ITEM = { x: 52, base: 305, taille: 68, pas: 86, largeur: 970, colonne: 470, image: { x: 575, l: 450, h: 720, y: 480 }, telephone: { x: 560, l: 470, y: 640 } };
 
 async function couvertureListe(ctx: Ctx, c: CouvertureListe) {
-  const bas = paragraphe(ctx, c.titre, { x: COUV.x, base: COUV.base, police: POLICE.titre, taille: COUV.taille, pas: COUV.pas, largeur: COUV.largeur });
+  const taille = c.taille ?? COUV.taille;
+  const bas = paragraphe(ctx, c.titre, { x: COUV.x, base: COUV.base, police: POLICE.titre, taille, pas: Math.round((COUV.pas * taille) / COUV.taille), largeur: COUV.largeur });
   const y = bas + COUV.ecartImage;
   const b = poser(ctx, await image(c.image), COUV.image.x, y, COUV.image.l, COUV.image.h);
   if (c.legende) {

@@ -51,6 +51,19 @@
 -- `regle = "simple"` : rien ne change au tirage. L'allumer (go d'Adrien) :
 --   update reglages set valeur = jsonb_set(valeur, '{flux_tendu,reservation,regle}', '"paliers"') where cle = 'bleo';
 -- Retour arrière : `regle = "simple"`, effet au tirage suivant.
+--
+-- ✅ Appliquée le 2026-12-14 vers 14 h 30 (heure de Paris, MCP), sur go d'Adrien (« fais »), après le
+-- tirage de 14 h, règle laissée sur « simple ». À blanc sur le plan du 15/12 (run 779a66eb, déjà
+-- réservé par la règle simple : 193 créneaux pour 69 contenus, valeur remplacée médiane 2,86),
+-- relu tel que le tirage l'avait laissé, 287 patates (A 14, B 135, C 103, exclues 35) :
+--   règle simple : 25,9 posts à 25 k attendus des patates, 14,1 des créneaux pris : gain +11,8 ;
+--                  89 créneaux pris à perte ou sous la marge (55 par des B, 17 par des C, 17 par des exclues) ;
+--   paliers      : 135 créneaux pour 42 contenus (A 53, B 77, C 5), valeur remplacée médiane 1,96 ;
+--                  28,1 attendus des patates, 6,8 des créneaux pris : gain +21,2 ; 1 label au plafond
+--                  (la règle simple l'atteignait 109 fois) ; 676 couples (patate, langue) sans créneau
+--                  qui vaille la marge.
+-- Le bilan par palier (14 jours, posts mûrs de la règle simple) retrouve les taux du plan : A 37,5 %
+-- (48 posts), B 14,4 % (90), C 4,1 % (73), exclues 0 % (40) en texte + banque.
 
 -- 1. Réglage : les clés qui manquent, sans écraser celles qui existent.
 update public.reglages

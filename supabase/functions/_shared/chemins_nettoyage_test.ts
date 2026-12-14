@@ -17,9 +17,10 @@ Deno.test("les essais alternent Replicate et Fal ; l'effaceur ne sert qu'au dern
   assertEquals([1, 2, 3].some((e) => cheminsPourEssai("replicate", e).includes("effaceur")), false);
 });
 
-Deno.test("Kontext rapide (14/12) : en tête du premier essai d'import seulement, puis le principal", () => {
-  assertEquals(cheminsPourEssai("replicate", 1, undefined, true), ["kontext", "replicate"]);
-  assertEquals(cheminsPourEssai("fal", 1, undefined, true), ["kontext", "fal"]);
+Deno.test("Kontext rapide (14/12) : en tête du premier essai d'import seulement, puis le principal et le second", () => {
+  // Le second reste : si Replicate bride ou refuse Kontext et text-removal, Fal reprend dans le même essai.
+  assertEquals(cheminsPourEssai("replicate", 1, undefined, true), ["kontext", "replicate", "fal"]);
+  assertEquals(cheminsPourEssai("fal", 1, undefined, true), ["kontext", "fal", "replicate"]);
   assertEquals(cheminsPourEssai("replicate", 2, undefined, true), ["fal", "replicate"]);
   assertEquals(cheminsPourEssai("replicate", 3, undefined, true), ["replicate", "fal"]);
   assertEquals(cheminsPourEssai("replicate", 4, undefined, true), ["effaceur"]);

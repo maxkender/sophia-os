@@ -91,9 +91,13 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 ## L'ordre de travail
 
-1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.
-2. **Puis ses familles d'accroches, en originaux** : d'abord « 10/10 hobbies that actually work if you have adhd » sur d'autres loisirs (son 705 k), puis « 10/10 niche hobbies… » (532 k), « 10/10 sports… » (la course en sport), « 10/10 hobbies for adhd brains that aren't the gym ».
-3. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
+1. **Les remakes de la liste « Posts prouvés à refaire »** de `npm run boite`, dans son ordre (`pods/ROUTINE.md`, règle du 6/12 et précisions du 14/12) : ils passent avant tout le reste.
+   - **@thementalhealthmouse, 2e compte modèle depuis le 10/12** : le 14/12, il tient les 15 premières places de la liste, et 765 de ses posts restent à refaire. Aucun n'a été refait : depuis le 11/12, le podz n'a livré que des déclinaisons (19).
+   - Tu relèves ses slides (`npm run veille -- --urls <ses liens de la liste>`), tu décris son format ici et tu montes son gabarit dans l'atelier.
+   - Ses posts se refont comme ceux de @traceygreen589, avec la slide Calyra ou Artura au milieu.
+2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : après les remakes du jour.
+3. **Puis ses familles d'accroches, en originaux** : d'abord « 10/10 hobbies that actually work if you have adhd » sur d'autres loisirs (son 705 k), puis « 10/10 niche hobbies… » (532 k), « 10/10 sports… » (la course en sport), « 10/10 hobbies for adhd brains that aren't the gym ».
+4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles
 

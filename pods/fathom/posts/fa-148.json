@@ -1,0 +1,167 @@
+{
+ "id": "fa-148",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7717644348715797799",
+  "vues": 40300
+ },
+ "titre": {
+  "en": "10/10 Skills That Make People Assume You're Gifted"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make People Assume You're Gifted #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "оригінальний аудіозапис – Vittoretti",
+  "url": "https://www.tiktok.com/music/vittoretti-7638717332575865608"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills That Make People Assume You're Gifted » (sa 3e version), 40,3 k vues, 10/12 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT MAKE PEOPLE",
+     [
+      {
+       "t": "ASSUME YOU'RE GIFTED",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "WRITE A GOOD ESSAY",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "d1zYBl3oAe0",
+     "titre": "how to write an excellent essay!",
+     "chaine": "Professor Tim Wilson",
+     "vues": "95K views",
+     "date": "12 years ago",
+     "duree": "14:14",
+     "avatar": "https://yt3.ggpht.com/JByRfK0LQSTk-SRY88K_JKVwwFAYMEqLjud00XLz__CpZ1tkBd65K5XpALoDjY8ehgdCEU8B=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Plan and write a clear essay."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "THINK LIKE A LAWYER",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xnAL69VN6UA",
+     "titre": "How to think like a lawyer | Zero-L from Harvard Law School",
+     "chaine": "Harvard Law School",
+     "vues": "433K views",
+     "date": "8 months ago",
+     "duree": "4:58",
+     "avatar": "https://yt3.ggpht.com/agbTnMYAPzxQvpXmh3mbXggdx6RHOgwy_Lqd3jbVl16LxUSIvhjB52bFRw-IkxdY5ZL3xE4cuA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. The five skills every lawyer needs."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN SOMETHING EVERY DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "DECIDE UNDER PRESSURE",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "h5sCj8ic1rM",
+     "titre": "The CIA method for making quick decisions under stress | Andrew Bustamante",
+     "chaine": "Big Think and Big Think Clips",
+     "vues": "1.5M views",
+     "date": "1 year ago",
+     "duree": "12:30",
+     "avatar": "https://yt3.ggpht.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. A former CIA officer's way to decide fast."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "THINK CRITICALLY",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qMrnVkDH2Ak",
+     "titre": "Casually Explained: Critical Thinking",
+     "chaine": "Casually Explained",
+     "vues": "4.2M views",
+     "date": "8 years ago",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAO_lHZfWaYLuWbSBxQzUkPLQ-2xRvPdSC8KpvfUWzfX4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. Question a claim before you believe it."
+    ]
+   }
+  }
+ ]
+}

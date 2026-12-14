@@ -1,0 +1,435 @@
+{
+ "id": "df-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+  "vues": 42500,
+  "publie_le": "2026-03-14",
+  "accroche": "Night Habits That Cause Bloating"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+ "titre": {
+  "en": "Night Habits That Cause Bloating",
+  "sr": "Večernje navike koje izazivaju nadutost",
+  "hu": "Esti szokások, amik puffadást okoznak",
+  "it": "Abitudini serali che causano gonfiore",
+  "pt-BR": "Hábitos noturnos que causam inchaço",
+  "ro": "Obiceiuri de seară care provoacă balonare",
+  "el": "Βραδινές συνήθειες που φέρνουν φούσκωμα"
+ },
+ "legendes": {
+  "en": "Night habits that might be causing your bloating without you realizing it. Fix these and your stomach will thank you.\n\n#bloating #flatstomach",
+  "sr": "Večernje navike koje možda izazivaju nadutost, a da to i ne primećuješ. Promeni ih i stomak će ti biti zahvalan.\n\n#nadutost #ravanstomak",
+  "hu": "Esti szokások, amik észrevétlenül is okozhatják a puffadást. Változtass rajtuk, és a hasad hálás lesz.\n\n#puffadás #laposhas",
+  "it": "Abitudini serali che potrebbero causarti gonfiore senza che te ne accorga. Correggile e la tua pancia ti ringrazierà.\n\n#gonfiore #panciapiatta",
+  "pt-BR": "Hábitos noturnos que podem estar causando seu inchaço sem você perceber. Mude isso e sua barriga agradece.\n\n#inchaço #barrigachapada",
+  "ro": "Obiceiuri de seară care îți pot provoca balonare fără să-ți dai seama. Schimbă-le și burta îți va mulțumi.\n\n#balonare #abdomenplat",
+  "el": "Βραδινές συνήθειες που ίσως σου φέρνουν φούσκωμα χωρίς να το καταλαβαίνεις. Άλλαξέ τες και η κοιλιά σου θα σε ευχαριστεί.\n\n#φούσκωμα #επίπεδηκοιλιά"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7617033749729250581/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+   "slide": 1
+  },
+  "images/source/7617033749729250581/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+   "slide": 2
+  },
+  "images/source/7617033749729250581/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+   "slide": 3
+  },
+  "images/source/7617033749729250581/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+   "slide": 4
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7617033749729250581/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+   "slide": 5
+  },
+  "images/source/7617033749729250581/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617033749729250581",
+   "slide": 6
+  }
+ },
+ "notes": "Son « Night Habits That Cause Bloating » (42,5 k vues, 14/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices (sa coquille « sparking » corrigée). Un point ajouté au milieu (04, la slide Calyra) : « Track your dinner carbs », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (13/12).",
+ "slides": [
+  {
+   "image": "images/source/7617033749729250581/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      525,
+      840,
+      410
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 541,
+    "bas": 960,
+    "titre": {
+     "en": "Night Habits That Cause Bloating",
+     "sr": "Večernje navike koje izazivaju nadutost",
+     "hu": "Esti szokások, amik puffadást okoznak",
+     "it": "Abitudini serali che causano gonfiore",
+     "pt-BR": "Hábitos noturnos que causam inchaço",
+     "ro": "Obiceiuri de seară care provoacă balonare",
+     "el": "Βραδινές συνήθειες που φέρνουν φούσκωμα"
+    },
+    "mise": {
+     "taille": 124,
+     "largeur": 860,
+     "pas": 0.97
+    }
+   },
+   "fond": "images/fond/7617033749729250581/1.jpg"
+  },
+  {
+   "image": "images/source/7617033749729250581/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      168,
+      960,
+      616
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 182,
+    "bas": 790,
+    "numero": "01",
+    "titre": {
+     "en": "Eating a heavy late night meal",
+     "sr": "Teška kasna večera",
+     "hu": "Kiadós késő esti vacsora",
+     "it": "Una cena pesante a tarda sera",
+     "pt-BR": "Jantar pesado tarde da noite",
+     "ro": "O cină grea, târziu",
+     "el": "Βαρύ φαγητό αργά το βράδυ"
+    },
+    "phrase": {
+     "en": "Large meals right before bed slow digestion.",
+     "sr": "Veliki obroci pred spavanje usporavaju varenje.",
+     "hu": "A nagy adag közvetlenül lefekvés előtt lassítja az emésztést.",
+     "it": "I pasti abbondanti prima di dormire rallentano la digestione.",
+     "pt-BR": "Refeições grandes logo antes de dormir deixam a digestão lenta.",
+     "ro": "Mesele mari chiar înainte de culcare încetinesc digestia.",
+     "el": "Τα μεγάλα γεύματα λίγο πριν τον ύπνο καθυστερούν την πέψη."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72,
+     "largeur_titre": 900
+    }
+   },
+   "fond": "images/fond/7617033749729250581/2.jpg"
+  },
+  {
+   "image": "images/source/7617033749729250581/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      623
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 760,
+    "numero": "02",
+    "titre": {
+     "en": "Drinking carbonated drinks",
+     "sr": "Gazirana pića",
+     "hu": "Szénsavas italok",
+     "it": "Bevande gassate",
+     "pt-BR": "Bebidas com gás",
+     "ro": "Băuturi carbogazoase",
+     "el": "Ανθρακούχα ποτά"
+    },
+    "phrase": {
+     "en": "Soda and sparkling drinks add extra gas in your stomach.",
+     "sr": "Sokovi i gazirana pića unose dodatni gas u stomak.",
+     "hu": "Az üdítők és a szénsavas italok plusz gázt visznek a gyomrodba.",
+     "it": "Bibite e bevande frizzanti portano gas in più nello stomaco.",
+     "pt-BR": "Refrigerantes e bebidas com gás colocam mais gás no estômago.",
+     "ro": "Sucurile și băuturile acidulate adaugă gaze în stomac.",
+     "el": "Τα αναψυκτικά και τα ανθρακούχα ποτά φέρνουν επιπλέον αέρια στο στομάχι."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72,
+     "largeur_titre": 900
+    }
+   },
+   "fond": "images/fond/7617033749729250581/3.jpg"
+  },
+  {
+   "image": "images/source/7617033749729250581/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      167,
+      960,
+      539
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 181,
+    "bas": 712,
+    "numero": "03",
+    "titre": {
+     "en": "Eating too fast at dinner",
+     "sr": "Prebrzo jedenje za večeru",
+     "hu": "Túl gyors vacsorázás",
+     "it": "Mangiare troppo in fretta a cena",
+     "pt-BR": "Jantar rápido demais",
+     "ro": "Mâncatul prea repede la cină",
+     "el": "Γρήγορο φαγητό στο δείπνο"
+    },
+    "phrase": {
+     "en": "When you eat quickly, you swallow more air.",
+     "sr": "Kad jedeš brzo, gutaš više vazduha.",
+     "hu": "Ha gyorsan eszel, több levegőt nyelsz.",
+     "it": "Quando mangi in fretta, ingoi più aria.",
+     "pt-BR": "Quando você come rápido, engole mais ar.",
+     "ro": "Când mănânci repede, înghiți mai mult aer.",
+     "el": "Όταν τρως γρήγορα, καταπίνεις περισσότερο αέρα."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72,
+     "largeur_titre": 900
+    }
+   },
+   "fond": "images/fond/7617033749729250581/4.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 790,
+    "numero": "04",
+    "titre": {
+     "en": "Track your dinner carbs",
+     "sr": "Prati ugljene hidrate u večeri",
+     "hu": "Figyeld a vacsora szénhidrátját",
+     "it": "Traccia i carboidrati a cena",
+     "pt-BR": "Registre o carboidrato do jantar",
+     "ro": "Notează carbohidrații de la cină",
+     "el": "Κατέγραφε τους υδατάνθρακες του δείπνου"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 880,
+     "pas_phrase": 72,
+     "largeur_titre": 900
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 850,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7617033749729250581/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      131,
+      960,
+      595
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 732,
+    "numero": "05",
+    "titre": {
+     "en": "Late night sugary snacks",
+     "sr": "Kasne slatke grickalice",
+     "hu": "Késő esti édes nassolás",
+     "it": "Snack dolci a tarda sera",
+     "pt-BR": "Docinhos tarde da noite",
+     "ro": "Gustări dulci seara târziu",
+     "el": "Γλυκά σνακ αργά το βράδυ"
+    },
+    "phrase": {
+     "en": "Cookies, ice cream, and sweets can ferment in the gut, causing stomach discomfort.",
+     "sr": "Keks, sladoled i slatkiši mogu da fermentišu u crevima i izazovu nelagodnost.",
+     "hu": "A keksz, a fagyi és az édességek erjedhetnek a belekben, és kellemetlenséget okoznak.",
+     "it": "Biscotti, gelato e dolci possono fermentare nell’intestino e dare fastidio allo stomaco.",
+     "pt-BR": "Biscoitos, sorvete e doces podem fermentar no intestino e causar desconforto.",
+     "ro": "Biscuiții, înghețata și dulciurile pot fermenta în intestin și pot da disconfort.",
+     "el": "Μπισκότα, παγωτό και γλυκά μπορεί να ζυμωθούν στο έντερο και να ενοχλήσουν το στομάχι."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72,
+     "largeur_titre": 900
+    }
+   },
+   "fond": "images/fond/7617033749729250581/5.jpg"
+  },
+  {
+   "image": "images/source/7617033749729250581/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      168,
+      960,
+      568
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 182,
+    "bas": 742,
+    "numero": "06",
+    "titre": {
+     "en": "Sleeping right after eating",
+     "sr": "Spavanje odmah posle jela",
+     "hu": "Alvás rögtön evés után",
+     "it": "Dormire subito dopo mangiato",
+     "pt-BR": "Dormir logo depois de comer",
+     "ro": "Somnul imediat după masă",
+     "el": "Ύπνος αμέσως μετά το φαγητό"
+    },
+    "phrase": {
+     "en": "Lying down immediately can slow digestion.",
+     "sr": "Ako legneš odmah, varenje može da se uspori.",
+     "hu": "Ha azonnal lefekszel, lelassulhat az emésztés.",
+     "it": "Sdraiarsi subito può rallentare la digestione.",
+     "pt-BR": "Deitar logo em seguida pode deixar a digestão lenta.",
+     "ro": "Dacă te întinzi imediat, digestia poate încetini.",
+     "el": "Αν ξαπλώσεις αμέσως, η πέψη μπορεί να καθυστερήσει."
+    },
+    "mise": {
+     "taille_phrase": 48,
+     "largeur_phrase": 760,
+     "pas_phrase": 72,
+     "largeur_titre": 900
+    }
+   },
+   "fond": "images/fond/7617033749729250581/6.jpg"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "fa-149",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7718853973054147879",
+  "vues": 11600
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Show Someone At The Table Tonight"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Show Someone At The Table Tonight #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Indigo Glissando",
+  "url": "https://www.tiktok.com/music/indigo-glissando-7685680707477293106"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills You Can Show Someone At The Table Tonight », 11,6 k vues, 13/12 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN SHOW",
+     "SOMEONE AT THE",
+     [
+      {
+       "t": "TABLE TONIGHT",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ROLL A COIN",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6_F97G88xTs",
+     "titre": "I Learned to Roll a Coin Across Knuckles",
+     "chaine": "Mike Shake",
+     "vues": "1.4M views",
+     "date": "6 years ago",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/hwvI1O8McRLvbbFfa_H2pz7tDjtps_xfVQcKe72O0Qqi8dPzliVJSoNcYeeFv6jpryIuqEeFFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Walk a coin over the backs of your fingers."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "WHISTLE WITH YOUR HANDS",
+       "couleur": "#2a8a8a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5Z8to2WBYIE",
+     "titre": "Hand Whistle Tutorial: Quick & Easy (It's Easier Than You Think!)",
+     "chaine": "Family Nonsense",
+     "vues": "864K views",
+     "date": "3 years ago",
+     "duree": "5:00",
+     "avatar": "https://yt3.ggpht.com/gBjpWsJicI8W002MX2MReHs7NZp3ZIv5xlXQEXNi9VIvvaKWRRG55IZRlQtbQK9Mfgu_qI7qedo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Make a whistle without putting fingers in your mouth."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ALWAYS HAVE A FUN FACT",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "FOLD A BOAT THAT FLOATS",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "a6V09L6OZwc",
+     "titre": "How to Make a Paper Boat (Canoe) for Kids that Floats - Origami Boat Tutorial",
+     "chaine": "Colors Paper",
+     "vues": "1.4M views",
+     "date": "8 years ago",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k15qKmSNcQnDvEWo4gMZ-9HzcY8ewpUBw0RkeZJ7BvDw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. Turn a square of paper into a tiny canoe."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "BEATBOX A FIRST BEAT",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EAHExoZIgjM",
+     "titre": "How To Beatbox Basics In 1 Minute",
+     "chaine": "Spencer X",
+     "vues": "13M views",
+     "date": "8 years ago",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/V5fk25aK3A3SXjyKAAcWBCUQ5IUYK-xw0Orme7ts5xLN5x9ET-AE1mCgfSWgvb9WMWiRDgUk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 minutes. Try the kick, hi-hat and snare out loud."
+    ]
+   }
+  }
+ ]
+}

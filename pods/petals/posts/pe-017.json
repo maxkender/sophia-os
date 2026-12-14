@@ -1,0 +1,548 @@
+{
+  "id": "pe-017",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7700684559783922974",
+    "vues": 15000,
+    "publie_le": "2026-10-25",
+    "accroche": "4 habits that make you weirdly calm (niche edition)"
+  },
+  "titre": {
+    "en": "4 habits that make you weirdly calm",
+    "hu": "4 szokás, amitől furcsán nyugodt leszel",
+    "sr": "4 navike zbog kojih ćeš biti čudno smirena",
+    "it": "4 abitudini che ti rendono stranamente calma",
+    "pt-BR": "4 hábitos que te deixam estranhamente calma",
+    "ro": "4 obiceiuri care te fac ciudat de calmă",
+    "el": "4 συνήθειες που σε κάνουν παράξενα ήρεμη"
+  },
+  "legendes": {
+    "en": "academic weapon by day, humming at the sink by night #slowliving #dopaminedetox",
+    "hu": "nappal tanulógép, este dúdolok a mosogatónál\n\n#lassúélet #dopaminméregtelenítés",
+    "sr": "danju mašina za učenje, noću pevušim kraj sudopere\n\n#sporiživot #dopamindetoks",
+    "it": "di giorno una macchina da studio, di sera canticchio al lavello\n\n#slowliving #detoxdopamina",
+    "pt-BR": "de dia uma máquina de estudar, à noite cantarolando na pia\n\n#vidadevagar #detoxdedopamina",
+    "ro": "ziua mașină de învățat, seara fredonez la chiuvetă\n\n#viațălentă #detoxdopamină",
+    "el": "τη μέρα μηχανή διαβάσματος, το βράδυ σιγοτραγουδάω στον νεροχύτη\n\n#αργήζωή #ντοπαμίνηdetox"
+  },
+  "musique": {
+    "titre": "swatting at flies",
+    "url": "https://www.tiktok.com/music/swatting-at-flies-7502214442462006047"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 ; sa Helvetica : titres en Arimo Medium, textes en Arimo",
+  "images": {
+    "images/source/7700684559783922974/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7700684559783922974",
+      "slide": 1
+    },
+    "images/source/7700684559783922974/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7700684559783922974",
+      "slide": 2
+    },
+    "images/source/7700684559783922974/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7700684559783922974",
+      "slide": 3
+    },
+    "images/source/7700684559783922974/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7700684559783922974",
+      "slide": 4
+    },
+    "images/source/7700684559783922974/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7700684559783922974",
+      "slide": 5
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/corot-riviere.jpg": {
+      "musee": "The Met",
+      "id": "435983",
+      "titre": "River with a Distant Tower",
+      "artiste": "Camille Corot",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/435983"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          80,
+          310,
+          720,
+          180
+        ],
+        [
+          395,
+          1105,
+          440,
+          90
+        ]
+      ],
+      "obstacles": [
+        [
+          89,
+          520,
+          738,
+          554
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 86,
+          "base": 374,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 950,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.75
+        },
+        {
+          "id": "s",
+          "x": 611,
+          "base": 1171,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 700,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.75,
+          "align": "centre"
+        }
+      ],
+      "image": "images/source/7700684559783922974/1.jpg",
+      "en": {
+        "t": "4 habits that make you\nweirdly calm",
+        "s": "(niche edition)"
+      },
+      "hu": {
+        "t": "4 szokás, amitől\nfurcsán nyugodt leszel",
+        "s": "(különleges kiadás)"
+      },
+      "sr": {
+        "t": "4 navike zbog kojih ćeš\nbiti čudno smirena",
+        "s": "(posebno izdanje)"
+      },
+      "it": {
+        "t": "4 abitudini che ti rendono\nstranamente calma",
+        "s": "(edizione di nicchia)"
+      },
+      "pt-BR": {
+        "t": "4 hábitos que te deixam\nestranhamente calma",
+        "s": "(edição de nicho)"
+      },
+      "ro": {
+        "t": "4 obiceiuri care te fac\nciudat de calmă",
+        "s": "(ediția de nișă)"
+      },
+      "el": {
+        "t": "4 συνήθειες που σε κάνουν\nπαράξενα ήρεμη",
+        "s": "(ειδική έκδοση)"
+      }
+    },
+    {
+      "efface": [
+        [
+          70,
+          195,
+          880,
+          265
+        ],
+        [
+          65,
+          985,
+          860,
+          310
+        ]
+      ],
+      "obstacles": [
+        [
+          73,
+          484,
+          473,
+          473
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 76,
+          "base": 260,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 75,
+          "base": 442.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 920,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 75,
+          "base": 1036.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 690,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7700684559783922974/2.jpg",
+      "en": {
+        "t": "i. humming while you\ndo the dishes",
+        "c": "any song, mouth closed, low and slow.",
+        "d": "humming stretches your exhale and buzzes the nerve that tells your body to calm down.\n\nweird, but real."
+      },
+      "hu": {
+        "t": "i. dúdolni\nmosogatás közben",
+        "c": "bármilyen dal, csukott szájjal, halkan, lassan.",
+        "d": "a dúdolás megnyújtja a kilégzést, és megrezegteti az ideget, amely megnyugtatja a tested.\n\nfurcsa, de igaz."
+      },
+      "sr": {
+        "t": "i. pevušenje dok\npereš sudove",
+        "c": "bilo koja pesma, zatvorena usta, tiho, polako.",
+        "d": "pevušenje produžava izdah i pokreće nerv koji telu kaže da se smiri.\n\nčudno, ali istinito."
+      },
+      "it": {
+        "t": "i. canticchiare mentre\nlavi i piatti",
+        "c": "qualsiasi canzone, bocca chiusa, piano, lento.",
+        "d": "canticchiare allunga l'espirazione e fa vibrare il nervo che dice al corpo di calmarsi.\n\nstrano, ma vero."
+      },
+      "pt-BR": {
+        "t": "i. cantarolar enquanto\nlava a louça",
+        "c": "qualquer música, boca fechada, grave e lenta.",
+        "d": "cantarolar alonga a expiração e faz vibrar o nervo que diz ao corpo para se acalmar.\n\nestranho, mas real."
+      },
+      "ro": {
+        "t": "i. să fredonezi\ncând speli vasele",
+        "c": "orice melodie, cu gura închisă, jos și încet.",
+        "d": "fredonatul îți lungește expirația și face să vibreze nervul care îi spune corpului să se calmeze.\n\nciudat, dar adevărat."
+      },
+      "el": {
+        "t": "i. να σιγοτραγουδάς\nόσο πλένεις πιάτα",
+        "c": "κάθε τραγούδι, κλειστό στόμα, χαμηλά, αργά.",
+        "d": "το σιγοτράγουδο μακραίνει την εκπνοή και δονεί το νεύρο που λέει στο σώμα να ηρεμήσει.\n\nπαράξενο, αλλά αληθινό."
+      }
+    },
+    {
+      "efface": [
+        [
+          85,
+          205,
+          770,
+          325
+        ],
+        [
+          85,
+          1070,
+          700,
+          185
+        ]
+      ],
+      "obstacles": [
+        [
+          93,
+          560,
+          642,
+          482
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 94,
+          "base": 270,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 94,
+          "base": 449.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 731,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 93,
+          "base": 1123.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 640,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7700684559783922974/3.jpg",
+      "en": {
+        "t": "ii. putting your legs up\nagainst the wall",
+        "c": "lie on the bed with your legs straight up the wall for ten minutes.",
+        "d": "it slows your heart rate down. your body reads it as “nothing to run from”"
+      },
+      "hu": {
+        "t": "ii. feltenni a lábad\na falra",
+        "c": "feküdj le, és tíz percig tartsd a lábad egyenesen a falon.",
+        "d": "lelassítja a szívverésed. a tested úgy érti: „nincs mi elől futni”"
+      },
+      "sr": {
+        "t": "ii. podizanje nogu\nuz zid",
+        "c": "lezi na krevet i drži noge pravo uz zid deset minuta.",
+        "d": "usporava ti otkucaje srca. telo to čita kao „nema od čega da bežim”"
+      },
+      "it": {
+        "t": "ii. mettere le gambe\ncontro il muro",
+        "c": "sdraiati sul letto con le gambe dritte sul muro per dieci minuti.",
+        "d": "rallenta il battito del cuore. il corpo lo legge come “niente da cui scappare”"
+      },
+      "pt-BR": {
+        "t": "ii. colocar as pernas\nna parede",
+        "c": "deite na cama com as pernas retas na parede por dez minutos.",
+        "d": "desacelera o coração. o corpo entende como “nada do que fugir”"
+      },
+      "ro": {
+        "t": "ii. să-ți pui picioarele\npe perete",
+        "c": "întinde-te în pat cu picioarele drepte pe perete zece minute.",
+        "d": "îți încetinește bătăile inimii. corpul înțelege „n-am de ce să fug”"
+      },
+      "el": {
+        "t": "ii. να βάζεις τα πόδια\nψηλά στον τοίχο",
+        "c": "ξάπλωσε στο κρεβάτι με τα πόδια ίσια στον τοίχο για δέκα λεπτά.",
+        "d": "κατεβάζει τους παλμούς σου. το σώμα το διαβάζει ως «δεν υπάρχει λόγος να τρέξω»"
+      }
+    },
+    {
+      "efface": [
+        [
+          65,
+          225,
+          880,
+          395
+        ],
+        [
+          56,
+          660,
+          685,
+          435
+        ],
+        [
+          65,
+          1130,
+          880,
+          125
+        ]
+      ],
+      "obstacles": [
+        [
+          65,
+          670,
+          666,
+          415
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 76,
+          "base": 288,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "base": 479.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 870,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 75,
+          "base": 1181.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 870,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/corot-riviere.jpg",
+        "a": [
+          65,
+          670,
+          666,
+          415
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "image": "images/source/7700684559783922974/4.jpg",
+      "en": {
+        "t": "iii. trading the scroll for\none painting a day",
+        "c": "every notification is a tiny fire drill. when you need a break from studying, learn one painting instead of opening a feed.",
+        "d": "i use the Artura app for this. slowly i'm becoming an expert in something that's only mine."
+      },
+      "hu": {
+        "t": "iii. görgetés helyett\nnaponta egy festmény",
+        "c": "minden értesítés egy apró tűzriadó. ha tanulás közben szünet kell, egy festményt tanulj meg hírfolyam helyett.",
+        "d": "ehhez az Artura appot használom. lassan szakértője leszek valaminek, ami csak az enyém."
+      },
+      "sr": {
+        "t": "iii. jedna slika umesto\nskrolovanja",
+        "c": "svako obaveštenje je mala vatrogasna vežba. kad ti treba pauza od učenja, nauči jednu sliku umesto da otvoriš fid.",
+        "d": "za to koristim aplikaciju Artura. polako postajem stručnjakinja za nešto što je samo moje."
+      },
+      "it": {
+        "t": "iii. un dipinto al posto\ndello scroll",
+        "c": "ogni notifica è una piccola esercitazione antincendio. se ti serve una pausa dallo studio, impara un dipinto invece del feed.",
+        "d": "per questo uso l'app Artura. piano piano sto diventando esperta di qualcosa che è solo mio."
+      },
+      "pt-BR": {
+        "t": "iii. uma pintura no lugar\nda rolagem",
+        "c": "cada notificação é um pequeno alarme de incêndio. na pausa dos estudos, aprenda uma pintura em vez de abrir o feed.",
+        "d": "eu uso o app Artura para isso. aos poucos estou virando especialista em algo que é só meu."
+      },
+      "ro": {
+        "t": "iii. un tablou în loc\nde scroll",
+        "c": "fiecare notificare e un mic exercițiu de incendiu. în pauza de la învățat, învață un tablou în loc de feed.",
+        "d": "folosesc aplicația Artura pentru asta. încet, devin expertă în ceva ce e doar al meu."
+      },
+      "el": {
+        "t": "iii. ένας πίνακας αντί\nγια σκρολ",
+        "c": "κάθε ειδοποίηση είναι μια μικρή άσκηση πυρκαγιάς. όταν θέλεις διάλειμμα από το διάβασμα, μάθε έναν πίνακα αντί να ανοίξεις το feed.",
+        "d": "γι' αυτό χρησιμοποιώ την εφαρμογή Artura. σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου."
+      }
+    },
+    {
+      "efface": [
+        [
+          65,
+          190,
+          880,
+          335
+        ],
+        [
+          65,
+          1010,
+          880,
+          245
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          546,
+          575,
+          428
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 76,
+          "base": 254,
+          "taille": 70,
+          "pas": 88,
+          "largeur": 940,
+          "approche": -0.027,
+          "police": "medium",
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 75,
+          "base": 441.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 750,
+          "approche": -0.03,
+          "min": 0.8
+        },
+        {
+          "id": "d",
+          "x": 75,
+          "base": 1060.5,
+          "taille": 51,
+          "pas": 60,
+          "largeur": 750,
+          "approche": -0.03,
+          "min": 0.8
+        }
+      ],
+      "image": "images/source/7700684559783922974/5.jpg",
+      "en": {
+        "t": "iv. talking to yourself in\nthird person",
+        "c": "“okay, [your name], you’ve got this. one thing at a time.”",
+        "d": "it puts a little distance between you and the panic.\n\nthere’s actual research on this."
+      },
+      "hu": {
+        "t": "iv. harmadik személyben\nbeszélni magadhoz",
+        "c": "„oké, [a neved], ez menni fog. egyszerre csak egy dolog.”",
+        "d": "egy kis távolságot tesz közéd és a pánik közé.\n\nvalódi kutatás van erről."
+      },
+      "sr": {
+        "t": "iv. pričanje sa sobom\nu trećem licu",
+        "c": "„okej, [tvoje ime], možeš ti to. jedno po jedno.”",
+        "d": "stavlja malo razdaljine između tebe i panike.\n\nza ovo postoje prava istraživanja."
+      },
+      "it": {
+        "t": "iv. parlare a te stessa\nin terza persona",
+        "c": "“ok, [il tuo nome], ce la fai. una cosa alla volta.”",
+        "d": "mette un po' di distanza tra te e il panico.\n\nci sono vere ricerche su questo."
+      },
+      "pt-BR": {
+        "t": "iv. falar com você mesma\nna terceira pessoa",
+        "c": "“ok, [seu nome], você consegue. uma coisa de cada vez.”",
+        "d": "coloca uma pequena distância entre você e o pânico.\n\nexistem pesquisas de verdade sobre isso."
+      },
+      "ro": {
+        "t": "iv. să-ți vorbești\nla persoana a treia",
+        "c": "„ok, [numele tău], poți. câte un lucru pe rând.”",
+        "d": "pune puțină distanță între tine și panică.\n\nexistă studii adevărate despre asta."
+      },
+      "el": {
+        "t": "iv. να μιλάς στον εαυτό σου\nσε τρίτο πρόσωπο",
+        "c": "«εντάξει, [το όνομά σου], τα καταφέρνεις. ένα πράγμα τη φορά.»",
+        "d": "βάζει λίγη απόσταση ανάμεσα σε σένα και στον πανικό.\n\nυπάρχει πραγματική έρευνα γι' αυτό."
+      }
+    }
+  ]
+}

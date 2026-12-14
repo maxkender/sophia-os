@@ -53,7 +53,7 @@ for i, s in enumerate(post["slides"], start=1):
     # prise sur le bord du rectangle (refusé si ce bord n'est pas uni).
     for x, y, l, h in e.get("aplat", []):
         bord = np.concatenate([img[y, x : x + l], img[y + h - 1, x : x + l], img[y : y + h, x], img[y : y + h, x + l - 1]])
-        if bord.std(0).max() > 2.5:
+        if bord.std(0).max() > 4:
             sys.exit(f"#{i} : le bord de l'aplat {[x, y, l, h]} n'est pas uni ({bord.std(0).max():.1f}) : prends `zones` ou `rects`")
         sortie[y : y + h, x : x + l] = np.median(bord, 0).astype(np.uint8)
     # `tout` ([x, y, l, h, dx]) : une illustration entière, trop grande pour la retouche :

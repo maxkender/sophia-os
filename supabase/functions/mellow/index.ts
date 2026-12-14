@@ -74,6 +74,7 @@ import { envoyerSuivi } from "../_shared/emails.ts";
 import { adresseDeConnexion } from "../_shared/ruul_adresses.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import { automationEnPause, bloquer, PAUSE } from "../_shared/pause.ts";
+import { lireTout } from "../_shared/lots.ts";
 import { alerterSlack } from "../_shared/slack.ts";
 import { decisionInvitationRecrue, posterIdValide } from "../_shared/mellow_invitation.ts";
 
@@ -462,10 +463,9 @@ async function sync() {
     if (!r.pagination?.pages || page >= r.pagination.pages) break;
   }
   const liste = indexerFreelances(tous);
-  const { data: suivis, error } = await supabase.from("mellow_posteurs")
-    .select("poster_id, email, freelancer_id, freelancer_uuid, inscrit, profil_complet, moyen_paiement, carte, blocages, pret, pret_at, lu_at, moyens_lu_at")
-    .limit(2000);
-  if (error) throw new Error(error.message);
+  // 14/12 : plus de 1 000 suivis → lecture paginée (un .limit(2000) est plafonné à 1 000 et la garde lève).
+  const suivis = await lirePosteursMellow<Suivi>(
+    "poster_id, email, freelancer_id, freelancer_uuid, inscrit, profil_complet, moyen_paiement, carte, blocages, pret, pret_at, lu_at, moyens_lu_at");
   // Les tâches créées et pas encore réglées : de quoi relire chez Mellow des blocages notés au moment de payer.
   const { data: taches, error: e2 } = await supabase.from("mellow_taches").select("poster_id, tache_uuid")
     .eq("statut", "creee").not("tache_uuid", "is", null).limit(2000);
@@ -587,6 +587,19 @@ async function sync() {
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
 const URL_RUUL = "https://mbikecieskoobeizixig.supabase.co/functions/v1/ruul";
 
+/**
+ * 14/12 : toute la table mellow_posteurs (1 288 lignes), page par page sur poster_id.
+ * Le plafond PostgREST est de 1 000 lignes : la sync levait « Lecture tronquée » depuis le 11/12.
+ */
+// deno-lint-ignore no-explicit-any
+async function lirePosteursMellow<T extends { poster_id: string }>(colonnes: string, filtrer: (q: any) => any = (q) => q): Promise<T[]> {
+  return await lireTout<T>("mellow_posteurs", (curseur, taille) => {
+    let q = filtrer(supabase.from("mellow_posteurs").select(colonnes)).order("poster_id").limit(taille);
+    if (curseur) q = q.gt("poster_id", curseur.poster_id);
+    return q;
+  }, { ancre: (l) => l.poster_id });
+}
+
 /** Par lots de 200 (la liste d'ids d'un .in() reste courte). */
 async function parLots<T>(ids: string[], lire: (lot: string[]) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>): Promise<T[]> {
   const tout: T[] = [];
@@ -692,13 +705,10 @@ async function relances(corps: Record<string, unknown>) {
     if (!dansFenetreMellow(maintenant)) return { ok: false, error: "hors de la fenêtre 9 h–20 h (Paris) : rien n'est parti" };
   }
   // 1. Les suivis Mellow invités et pas encore prêts.
-  let q = supabase.from("mellow_posteurs")
-    .select("poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, blocages")
-    .not("invite_at", "is", null).eq("pret", false);
   const filtre = Array.isArray(corps.poster_ids) ? corps.poster_ids.map(String) : null;
-  if (filtre) q = q.in("poster_id", filtre);
-  const { data: suivis, error } = await q;
-  if (error) throw new Error(error.message);
+  const suivis = await lirePosteursMellow<{ poster_id: string }>(
+    "poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, blocages",
+    (q) => { let r = q.not("invite_at", "is", null).eq("pret", false); if (filtre) r = r.in("poster_id", filtre); return r; });
   type Suivi = { poster_id: string; email: string; invite_at: string; inscrit: boolean; profil_complet: boolean; verifie: boolean; contrat_signe: boolean; pret: boolean; erreur: string | null; blocages: unknown };
   const liste = (suivis ?? []) as Suivi[];
   const ids = liste.map((s) => s.poster_id);
@@ -953,10 +963,9 @@ async function annonce(corps: Record<string, unknown>) {
   if (!/^[a-z0-9_:-]{3,60}$/i.test(cle) || !objet || !texte) return { ok: false, error: "cle, objet et corps requis" };
   const executer = corps.executer === true;
   const limite = Math.min(Math.max(Number(corps.limite ?? 120) || 120, 1), 200);
-  let q = supabase.from("mellow_posteurs").select("poster_id, email").not("invite_at", "is", null);
-  if (Array.isArray(corps.poster_ids)) q = q.in("poster_id", corps.poster_ids.map(String));
-  const { data: suivis, error } = await q;
-  if (error) throw new Error(error.message);
+  const filtreIds = Array.isArray(corps.poster_ids) ? corps.poster_ids.map(String) : null;
+  const suivis = await lirePosteursMellow<{ poster_id: string; email: string }>("poster_id, email",
+    (q) => { let r = q.not("invite_at", "is", null); if (filtreIds) r = r.in("poster_id", filtreIds); return r; });
   const liste = (suivis ?? []) as { poster_id: string; email: string }[];
   const ids = liste.map((s) => s.poster_id);
   const [profils, hubs, faits] = await Promise.all([

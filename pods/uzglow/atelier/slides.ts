@@ -10,7 +10,10 @@
 //     Garamond) ;
 //   - `etiquette` : ses légendes droites, sans italique (« Hava temizliyci »), et sa couverture
 //     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600 ;
-//   - `serifgras` : son titre à empattements gras (« HORMON , STRES — DÖNGÜSÜNDE », DM Serif Display).
+//   - `serifgras` : son titre à empattements gras (« HORMON , STRES — DÖNGÜSÜNDE », DM Serif Display) ;
+//   - `tiktok` : ses titres de partie droits (« BEYİN DOSTU BESLENME VE HİDRASYON », TikTok Sans
+//     Medium) ; `spartan` : son encadré gris (League Spartan 500) ; `tiktokgras` : le titre de l'article (TikTok Sans SemiBold) ; `tiktokbold` : ses collages « Aralık » (TikTok Sans Bold) ; `times` et
+//     `arimogras` : la page d'article qu'elle cite (Tinos, Arimo Bold).
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
 //     slide Calyra) avec `photos` : une photo de la banque de l'OS posée comme les siennes ;
@@ -41,9 +44,15 @@ GlobalFonts.registerFromPath(P("Anton-Regular.ttf"), "UzAffiche");
 GlobalFonts.registerFromPath(P("CormorantGaramond-Regular.ttf"), "UzSerif");
 GlobalFonts.registerFromPath(P("Inter-600.ttf"), "UzEtiquette");
 GlobalFonts.registerFromPath(P("DMSerifDisplay-400.ttf"), "UzSerifGras");
+GlobalFonts.registerFromPath(P("TikTokSans-Medium.ttf"), "UzTiktok");
+GlobalFonts.registerFromPath(P("LeagueSpartan-500.ttf"), "UzSpartan");
+GlobalFonts.registerFromPath(P("TikTokSans-SemiBold.ttf"), "UzTiktokGras");
+GlobalFonts.registerFromPath(P("TikTokSans-Bold.ttf"), "UzTiktokBold");
+GlobalFonts.registerFromPath(P("Tinos-Regular.ttf"), "UzTimes");
+GlobalFonts.registerFromPath(P("Arimo-Bold.ttf"), "UzArimoGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
-const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras" } as const;
+const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", times: "UzTimes", arimogras: "UzArimoGras" } as const;
 const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
 
 const NOIR = "#0A0A0A";
@@ -62,7 +71,10 @@ export type Bloc = {
   suite?: boolean;
   /** Taille de la police (px). */
   taille: number;
-  align?: "gauche" | "centre" | "droite";
+  /** `justifie` : chaque ligne d'un paragraphe (sauf la dernière) tendue à `largeur`, depuis `x`. */
+  align?: "gauche" | "centre" | "droite" | "justifie";
+  /** Avec `suite` : l'écart en plus entre ce bloc et le précédent (px), un blanc entre deux paragraphes. */
+  ecart?: number;
   /** Largeur maximale d'une ligne (px). */
   largeur: number;
   /** Nombre de lignes au plus avant de rapetisser ; ses retours « \n » comptent. */
@@ -154,10 +166,28 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, precedent: { y: numbe
   }
   ctx.font = police(b.police, taille);
   const pas = taille * (b.interligne ?? 0.95);
-  const y0 = b.suite && precedent ? precedent.y + Math.max(pas, precedent.pas) : (b.y ?? 0);
+  const y0 = b.suite && precedent ? precedent.y + Math.max(pas, precedent.pas) + (b.ecart ?? 0) : (b.y ?? 0);
   ctx.fillStyle = b.couleur ?? NOIR;
   ctx.textAlign = b.align === "centre" ? "center" : b.align === "droite" ? "right" : "left";
-  ls.forEach((l, i) => ctx.fillText(l, b.x, y0 + i * pas));
+  if (b.align === "justifie") {
+    // La dernière ligne de chaque paragraphe reste à gauche ; les autres sont tendues à `largeur`.
+    const fins = new Set<number>();
+    let n = 0;
+    for (const par of texte.split("\n")) {
+      n += couper(ctx, par, b.largeur).length;
+      fins.add(n - 1);
+    }
+    ls.forEach((l, i) => {
+      const mots = l.split(" ");
+      if (fins.has(i) || mots.length < 2) return ctx.fillText(l, b.x, y0 + i * pas);
+      const libre = (b.largeur - ctx.measureText(mots.join("")).width) / (mots.length - 1);
+      let x = b.x;
+      for (const m of mots) {
+        ctx.fillText(m, x, y0 + i * pas);
+        x += ctx.measureText(m).width + libre;
+      }
+    });
+  } else ls.forEach((l, i) => ctx.fillText(l, b.x, y0 + i * pas));
   return { y: y0 + (ls.length - 1) * pas, pas };
 }
 

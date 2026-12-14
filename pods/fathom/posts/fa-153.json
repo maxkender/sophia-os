@@ -1,0 +1,130 @@
+{
+ "id": "fa-153",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7700646540695620886",
+  "vues": 13800
+ },
+ "titre": {
+  "en": "5 Ways To Learn Anything Faster"
+ },
+ "legendes": {
+  "en": "5 Ways To Learn Anything Faster #selfmastery #goviral #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7172341092501768965"
+ },
+ "notes": "cta A, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Ways To Learn Anything Faster », 13,8 k vues, 25/10 ; leur slide Fathomly (au milieu chez eux) devient la carte Sophia, à la même place). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 WAYS",
+       "bronze": true
+      }
+     ],
+     "TO LEARN",
+     [
+      {
+       "t": "ANYTHING FASTER",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "BLURT"
+    ],
+    "video": {
+     "id": "t_Gl270AJW4",
+     "titre": "Exactly how to use BLURTING | explaining the neuroscience | the best study method I use every day",
+     "chaine": "erin meryl mcgurk",
+     "vues": "58K views",
+     "date": "9 months ago",
+     "duree": "9:25",
+     "avatar": "https://yt3.ggpht.com/XvmGAeD9vYbSsymmh95l1lwK3d0pfiEQOFmTtfvTPWjCTjcmgggMk5tzURa9TKB6TKfJHk9xZw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN THE CHUNKING",
+     "TECHNIQUE"
+    ],
+    "video": {
+     "id": "hydCdGLAh00",
+     "titre": "Chunking: Learning Technique for Better Memory",
+     "chaine": "Sprouts",
+     "vues": "508K views",
+     "date": "9 years ago",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN IN",
+     "5-MINUTE BITES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN THE POMODORO",
+     "TECHNIQUE"
+    ],
+    "video": {
+     "id": "mNBmG24djoY",
+     "titre": "POMODORO TECHNIQUE - My Favorite Tool to Improve Studying and Productivity",
+     "chaine": "Med School Insiders",
+     "vues": "2.7M views",
+     "date": "10 years ago",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/u-HzltuKtE_y3KqRS_ea2ThRDENTgFzDuRFQHPBVoZcmnriMBWc5u-1xHLh1QA9peeMs8HIS=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MASTER YOUR",
+     "SLEEP"
+    ],
+    "video": {
+     "id": "lIo9FcrljDk",
+     "titre": "Master Your Sleep & Be More Alert When Awake | Huberman Lab Essentials",
+     "chaine": "Andrew Huberman",
+     "vues": "1.1M views",
+     "date": "2 years ago",
+     "duree": "34:01",
+     "avatar": "https://yt3.ggpht.com/Y8lhyl8aHY42phxwoAwUqwLGDp-z8nmtj3Z7_JB-Oh4yIZ1OFYb-MlJRuz_oygqsYQU-VgGqiOM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

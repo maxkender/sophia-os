@@ -115,6 +115,11 @@ const PUB = /\bdownload|link in (my )?bio|\bfree\b|free trial|the best app|app s
 const pub = langues.filter((l) => PUB.test(tout(l)));
 if (pub.length) throw new Error(`${id} : formule de pub (download, link in bio, free, the best app, app store…) : ${pub.join(", ")} (« ${tout(pub[0]).match(PUB)?.[0]} »)`);
 
+// Un montant ne se coupe jamais en fin de ligne (« 200 / zł », « 1 / 200 ») ; en français, « : ? ! ; » se collent au mot par une espace insécable (13/12).
+const COUPE = /\d (\d{3}(?!\d)|€|%|zł|Kč|lei|de lei|lira|liralık|dinara|forint|Ft|km)(?=[\s.,;:!?)»”“]|$)|R\$ \d/;
+const coupes = langues.filter((l) => post.slides.some((s) => COUPE.test(textesSlide(s, l))) || (l === "fr" && post.slides.some((s) => / [:?!;»]|« /.test(textesSlide(s, l)))));
+if (coupes.length) throw new Error(`${id} : espace normale dans un montant ou avant « : ? ! ; » en français (${coupes.join(", ")}) : mets une espace insécable`);
+
 const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_sophia?: true }[] }> = {};
 for (const langue of langues) {
   const slides = [];

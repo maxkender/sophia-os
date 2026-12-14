@@ -1,0 +1,237 @@
+{
+ "post_id": "7704819370152725781",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people",
+      "everyone wants at the party"
+     ],
+     "texte": "10/10 habitudes des gens que tout le monde veut à la soirée"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(version niche)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. remember",
+      "everyone’s name"
+     ],
+     "texte": "1. retiens le prénom de chacun"
+    },
+    "T1b": {
+     "en": [
+      "say it back straight away"
+     ],
+     "texte": "répète-le tout de suite"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. leave while it’s still fun"
+     ],
+     "texte": "2. pars quand c'est encore drôle"
+    },
+    "T2": {
+     "en": [
+      "always leave them wanting more"
+     ],
+     "texte": "laisse-les toujours en vouloir plus"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask one more question"
+     ],
+     "texte": "3. pose une question de plus"
+    },
+    "T1b": {
+     "en": [
+      "people love being asked “then what?”"
+     ],
+     "texte": "on adore qu'on nous demande « et après ? »"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. say the",
+      "compliment out loud"
+     ],
+     "texte": "4. dis le compliment à voix haute"
+    },
+    "T1b": {
+     "en": [
+      "it lands better than you think"
+     ],
+     "texte": "ça touche plus que tu crois"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. tell stories, not facts"
+     ],
+     "texte": "5. raconte des histoires, pas des faits"
+    },
+    "T1b": {
+     "en": [
+      "start at the moment it went wrong"
+     ],
+     "texte": "commence au moment où tout a dérapé"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. be the one who",
+      "makes the plan"
+     ],
+     "texte": "6. sois la personne qui organise"
+    },
+    "T1b": {
+     "en": [
+      "“meet at 8” beats “what’s",
+      "everyone doing?”"
+     ],
+     "texte": "« rdv à 20 h » bat « vous faites quoi ? »"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. laugh first"
+     ],
+     "texte": "7. ris en premier"
+    },
+    "T1b": {
+     "en": [
+      "it gives everyone permission"
+     ],
+     "texte": "ça autorise tout le monde"
+    },
+    "T2": {
+     "en": [
+      "send this to who’s coming tonight"
+     ],
+     "texte": "envoie ça à ceux qui viennent ce soir"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "sois la personne qui a des histoires.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "une chose nouvelle par jour : 5 min sur [[l'appli Sophia.]] aujourd'hui : pourquoi camus imagine sisyphe heureux",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

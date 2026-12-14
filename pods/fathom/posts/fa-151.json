@@ -1,0 +1,130 @@
+{
+ "id": "fa-151",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7701321938886511894",
+  "vues": 14400
+ },
+ "titre": {
+  "en": "5 Ways To Be Unrecognisable Before Christmas"
+ },
+ "legendes": {
+  "en": "5 Ways To Be Unrecognisable Before Christmas #selfmastery #goviral #learnontiktok"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676936438453766929"
+ },
+ "notes": "cta B, Sophia en 4e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Ways To Be Unrecognisable By Christmas » (son post du 27/10), 14,4 k vues ; leur 4e étape « Learn New Skills Daily » (une vidéo TED sur Duolingo, une appli concurrente) devient la carte Sophia, 5 étapes comme chez eux ; « Delete Social Media » : Matt D'Avella à la place de Tadeo (miniature avec un enfant tiers), comme fa-111). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 WAYS",
+       "bronze": true
+      }
+     ],
+     "TO BE UNRECOGNISABLE",
+     [
+      {
+       "t": "BEFORE CHRISTMAS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DELETE",
+     "SOCIAL MEDIA"
+    ],
+    "video": {
+     "id": "9z8_YhWoq2o",
+     "titre": "I quit social media for 30 days",
+     "chaine": "Matt D'Avella",
+     "vues": "6.3M views",
+     "date": "8 years ago",
+     "duree": "8:43",
+     "avatar": "https://yt3.ggpht.com/Ldpkcur-En5Qn8rcowaWiU6xbNt_yMrs1mAVcSRBIOdq0tSyTmGGIALRcgfm1a8aGKgYiYDEIQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BUILD",
+     "MUSCLE"
+    ],
+    "video": {
+     "id": "lu_BObG6dj8",
+     "titre": "How To Build Muscle (Explained In 5 Levels)",
+     "chaine": "Jeff Nippard",
+     "vues": "9.9M views",
+     "date": "5 years ago",
+     "duree": "21:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3d_sCJXZcQk5KQTlFzdGMIJwJpZ9g2W07Z616E5DENGI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "TO COOK"
+    ],
+    "video": {
+     "id": "zhI7bQyTmHw",
+     "titre": "Learn To Cook In Less Than 1 Hour",
+     "chaine": "Nick DiGiovanni",
+     "vues": "21M views",
+     "date": "3 years ago",
+     "duree": "59:59",
+     "avatar": "https://yt3.ggpht.com/CofMW7AEzKvJogOyUg6_k_H0_jlaa4y2yC0mm-cbjvEpAv_IdOTxttHMIDFM3bD_pM6BBzS4Y44=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN NEW",
+     "SKILLS DAILY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PROBLEM",
+     "SOLVING"
+    ],
+    "video": {
+     "id": "CDZ9REOh2xA",
+     "titre": "Elon Musk's approach to problem-solving | Lex Fridman Podcast",
+     "chaine": "Lex Clips",
+     "vues": "385K views",
+     "date": "2 years ago",
+     "duree": "8:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqpG4xlDaXgYX1s4p2YLKke5KfakvFRmhPNXqT1VdpHaM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

@@ -26,7 +26,8 @@
   "bg": "Умения 10/10, които те превръщат в гений",
   "el": "Δεξιότητες 10/10 που σε κάνουν ιδιοφυΐα",
   "nl": "10/10 vaardigheden die je een genie maken",
-  "es": "Habilidades 10/10 que te convierten en un genio"
+  "es": "Habilidades 10/10 que te convierten en un genio",
+  "sv": "Färdigheter 10/10 som förvandlar dig till ett geni"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te transforment en génie #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -48,7 +49,8 @@
   "bg": "Умения 10/10, които те превръщат в гений #учисвтикток #саморазвитие #умения",
   "el": "Δεξιότητες 10/10 που σε κάνουν ιδιοφυΐα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
   "nl": "10/10 vaardigheden die je een genie maken #leerioptiktok #persoonlijkegroei #vaardigheden",
-  "es": "Habilidades 10/10 que te convierten en un genio #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "Habilidades 10/10 que te convierten en un genio #aprendeentiktok #desarrollopersonal #habilidades",
+  "sv": "Färdigheter 10/10 som förvandlar dig till ett geni undefined"
  },
  "musique": {
   "titre": "original sound - T07",
@@ -537,6 +539,30 @@
       "cap": 182
      }
     ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "SOM GÖR DIG",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "TILL ETT",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GENI",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
    }
   },
   {
@@ -999,6 +1025,27 @@
      "date": "hace 1 año",
      "duree": "12:14",
      "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "BLI",
+     [
+      {
+       "t": "BÄST PÅ",
+       "couleur": "#c04848"
+      }
+     ],
+     "HUVUDRÄKNING"
+    ],
+    "video": {
+     "id": "JReWxKgYCdw",
+     "titre": "Multiplikation 1   Huvudräkning och några knep",
+     "chaine": "Johan P",
+     "vues": "3 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lof1VeKPjTKV_Sj81eYwOU42J-Jx-dZWjv97FYlw8=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1563,6 +1610,32 @@
      "duree": "13:21",
      "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "LÄR DIG",
+       "couleur": "#6c5418"
+      }
+     ],
+     "SOM EN",
+     [
+      {
+       "t": "MASKIN",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "inHN3Ppn_lk",
+     "titre": "Studieteknik: 3 Steg Till Smartare Plugg",
+     "chaine": "Filip Falck",
+     "vues": "20 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "9:43",
+     "avatar": "https://yt3.ggpht.com/9eN3oGWUoK-H18mgr09UsjNWTJtFNvKTsTyzq0c2m4_2hftaem4D5U7OWQN5BEFcwlNHwqmdVA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1986,6 +2059,27 @@
     },
     "sous": [
      "5 min al día"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "TRÄNA",
+     [
+      {
+       "t": "DIN HJÄRNA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2450,6 +2544,27 @@
      "duree": "11:37",
      "avatar": "https://yt3.ggpht.com/SpCnWtGCgzS65JJTetZqeVuZJ8u3s2e9JyUh_rMT5XR4ncLwIONo8sZn84U_6a4SENq1dG4z9ok=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sv": {
+    "titre": [
+     "FÖRHANDLA",
+     [
+      {
+       "t": "OM ALLT",
+       "couleur": "#e41818"
+      }
+     ],
+     "DU VILL"
+    ],
+    "video": {
+     "id": "AOHFFT-k_5g",
+     "titre": "Förhandlingsteknik – 5 tips inför förhandlingar",
+     "chaine": "Organisation och Ledarskap Astrakan",
+     "vues": "8 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/AurCEQ9308h3J-b2W4iqfXSgB81tdSGx7GsZoth2WcOZZ3Ec8PTJavVph8_6EF0zpz0Py35DZw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2853,6 +2968,26 @@
      "duree": "52:36",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nhwBbKvR2M8JbYu55AWkfiH0C6VVVB_gC3Ffoic-Oseuw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sv": {
+    "titre": [
+     "LÖS EN",
+     [
+      {
+       "t": "RUBIKS KUB",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "A0F4O9h1aI0",
+     "titre": "HUR MAN LÖSER EN RUBIKS KUB! 100% ENKLASTE METODEN, HÖG KVALITÉ",
+     "chaine": "Daniel Tornvall",
+     "vues": "143 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "18:12",
+     "avatar": "https://yt3.ggpht.com/kxY4qHiZBTuZ4ddkIALU863kjMQQP-jgd6hWl6Q4aawgZa5zvKB3lvq0tpzxTkBSGQCpWZW5xg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -3255,6 +3390,26 @@
      "date": "hace 7 años",
      "duree": "5:29",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMfyp7vqjyrSplXE_NI7Wu2qCHIyNhbnJ_Y3WL_tc_3Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄS",
+     [
+      {
+       "t": "NOTER",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "R8rHLKwo_cY",
+     "titre": "Hur man läser noter - Notläsning del 1",
+     "chaine": "Oskar Forsberg",
+     "vues": "36 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "8:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nQXkBT5TnutYDpKZBgm5630xdsTlu5gTzO7cF8O6VUtWI=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

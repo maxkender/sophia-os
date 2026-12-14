@@ -166,7 +166,7 @@ async function image(chemin: string): Promise<Image> {
   return cache.get(f)!;
 }
 function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
-  ctx.font = `${taille}px "${nom}"`;
+  ctx.font = `${taille}px "${nom}", "RC Emoji"`;
   ctx.letterSpacing = `${espace * taille}px`;
 }
 // --- Effacer un texte, sans IA ------------------------------------------------

@@ -1,0 +1,701 @@
+{
+ "id": "il-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+  "vues": 15800,
+  "publie_le": "2026-04-08",
+  "accroche": "estos consejos que me habría gustado saber cuando tenía acné"
+ },
+ "titre": {
+  "es": "estos consejos que me habría gustado saber cuando tenía acné",
+  "en": "the tips i wish i'd known when i had acne",
+  "hu": "a tippek, amiket bárcsak tudtam volna, amikor aknés voltam",
+  "sr": "saveti koje bih volela da sam znala dok sam imala akne",
+  "it": "i consigli che avrei voluto sapere quando avevo l'acne",
+  "pt-BR": "as dicas que eu queria ter sabido quando eu tinha acne",
+  "ro": "sfaturile pe care mi-ar fi plăcut să le știu când aveam acnee"
+ },
+ "legendes": {
+  "es": "#skincare #acne #rutina #tips",
+  "en": "#skincare #acne #routine #tips",
+  "hu": "#skincare #akne #rutin #tippek",
+  "sr": "#negakože #akne #rutina #saveti",
+  "it": "#skincare #acne #routine #consigli",
+  "pt-BR": "#skincare #acne #rotina #dicas",
+  "ro": "#skincare #acnee #rutina #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7315852279827172128"
+ },
+ "notes": "Remake de son post à 15,8 k vues (08/04). Sa couverture (son visage) et sa slide 2 (sa peau d'avant) remplacées par des photos de la banque (une fille qui court dans un champ ; une fille en robe dans la montagne, de loin), le texte de la slide 2 sans renvoi à sa photo ; les marques de ses produits (slides 4, 5) et des disques de fonte (slide 7) floutées, son texte effacé d'abord ; sa slide 6 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : une salade au lit de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7626352270438911264/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+   "slide": 1
+  },
+  "images/banque/fille-champ-course.jpg": {
+   "source": "banque",
+   "banque": "00c8e0af-b9e9-4e7a-8189-16b363bda6c4"
+  },
+  "images/source/7626352270438911264/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+   "slide": 2
+  },
+  "images/banque/fille-robe-champ.jpg": {
+   "source": "banque",
+   "banque": "01b7ae7f-5c67-4e44-8cf2-609d38c57988"
+  },
+  "images/source/7626352270438911264/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+   "slide": 3
+  },
+  "images/source/7626352270438911264/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+   "slide": 4
+  },
+  "images/source/7626352270438911264/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+   "slide": 5
+  },
+  "images/source/7626352270438911264/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7626352270438911264",
+   "slide": 7
+  },
+  "images/banque/salade-lit.jpg": {
+   "source": "banque",
+   "banque": "15836936-c620-43c3-ace4-1c89de48ca70"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7626352270438911264/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-champ-course.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      179,
+      1169,
+      720,
+      109
+     ],
+     "ecrire": [
+      145,
+      1185,
+      788,
+      337
+     ],
+     "taille": 37.6,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "estos consejos que me habría gustado saber cuando tenía acné:"
+   },
+   "en": {
+    "t": "the tips i wish i'd known when i had acne:"
+   },
+   "hu": {
+    "t": "a tippek, amiket bárcsak tudtam volna, amikor aknés voltam:"
+   },
+   "sr": {
+    "t": "saveti koje bih volela da sam znala dok sam imala akne:"
+   },
+   "it": {
+    "t": "i consigli che avrei voluto sapere quando avevo l'acne:"
+   },
+   "pt-BR": {
+    "t": "as dicas que eu queria ter sabido quando eu tinha acne:"
+   },
+   "ro": {
+    "t": "sfaturile pe care mi-ar fi plăcut să le știu când aveam acnee:"
+   }
+  },
+  {
+   "image": "images/source/7626352270438911264/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-robe-champ.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      254,
+      1110,
+      557,
+      74
+     ],
+     "ecrire": [
+      220,
+      1126,
+      624,
+      302
+     ],
+     "taille": 41.9,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "mi piel tenía acné hace solo 3 meses:"
+   },
+   "en": {
+    "t": "my skin had acne just 3 months ago:"
+   },
+   "hu": {
+    "t": "a bőröm még 3 hónapja is aknés volt:"
+   },
+   "sr": {
+    "t": "moja koža je pre samo 3 meseca imala akne:"
+   },
+   "it": {
+    "t": "la mia pelle aveva l'acne solo 3 mesi fa:"
+   },
+   "pt-BR": {
+    "t": "minha pele tinha acne só 3 meses atrás:"
+   },
+   "ro": {
+    "t": "pielea mea avea acnee acum doar 3 luni:"
+   }
+  },
+  {
+   "image": "images/source/7626352270438911264/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      199,
+      922,
+      679,
+      69
+     ],
+     "ecrire": [
+      165,
+      938,
+      746,
+      297
+     ],
+     "taille": 35.5,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      362,
+      1448,
+      329,
+      61
+     ],
+     "ecrire": [
+      328,
+      1464,
+      396,
+      289
+     ],
+     "taille": 27.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "come antiinflamatorio en cada comida",
+    "s": "vitamina A, omega 3,..."
+   },
+   "en": {
+    "t": "eat anti-inflammatory at every meal",
+    "s": "vitamin A, omega 3,..."
+   },
+   "hu": {
+    "t": "egyél gyulladáscsökkentően minden étkezésnél",
+    "s": "A-vitamin, omega-3,..."
+   },
+   "sr": {
+    "t": "jedi antiinflamatorno uz svaki obrok",
+    "s": "vitamin A, omega 3,..."
+   },
+   "it": {
+    "t": "mangia antinfiammatorio a ogni pasto",
+    "s": "vitamina A, omega 3,..."
+   },
+   "pt-BR": {
+    "t": "coma anti-inflamatório em toda refeição",
+    "s": "vitamina A, ômega 3,..."
+   },
+   "ro": {
+    "t": "mănâncă antiinflamator la fiecare masă",
+    "s": "vitamina A, omega 3,..."
+   }
+  },
+  {
+   "image": "images/source/7626352270438911264/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      470,
+      350,
+      420,
+      520
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      169,
+      1109,
+      739,
+      82
+     ],
+     "ecrire": [
+      135,
+      1125,
+      806,
+      310
+     ],
+     "taille": 42.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "usa protector solar TODOS los días"
+   },
+   "en": {
+    "t": "wear sunscreen EVERY day"
+   },
+   "hu": {
+    "t": "használj fényvédőt MINDEN nap"
+   },
+   "sr": {
+    "t": "koristi kremu za sunčanje SVAKOG dana"
+   },
+   "it": {
+    "t": "usa la crema solare TUTTI i giorni"
+   },
+   "pt-BR": {
+    "t": "use protetor solar TODOS os dias"
+   },
+   "ro": {
+    "t": "folosește protecție solară ÎN FIECARE zi"
+   }
+  },
+  {
+   "image": "images/source/7626352270438911264/5.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      177,
+      666,
+      725,
+      118
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      60,
+      470,
+      860,
+      850
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      177,
+      666,
+      725,
+      118
+     ],
+     "ecrire": [
+      143,
+      682,
+      792,
+      346
+     ],
+     "taille": 37.6,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "encuentra productos que realmente se adapten a TU piel"
+   },
+   "en": {
+    "t": "find products that actually suit YOUR skin"
+   },
+   "hu": {
+    "t": "keress olyan termékeket, amik tényleg a TE bőrödhöz illenek"
+   },
+   "sr": {
+    "t": "pronađi proizvode koji stvarno odgovaraju TVOJOJ koži"
+   },
+   "it": {
+    "t": "trova prodotti che si adattino davvero alla TUA pelle"
+   },
+   "pt-BR": {
+    "t": "encontre produtos que realmente combinem com a SUA pele"
+   },
+   "ro": {
+    "t": "găsește produse care chiar se potrivesc pielii TALE"
+   }
+  },
+  {
+   "image": "images/source/7626352270438911264/7.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      190,
+      160,
+      170,
+      400
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      490,
+      60,
+      150,
+      460
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      470,
+      1440,
+      140,
+      90
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      360,
+      380,
+      240,
+      260
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      256,
+      896,
+      565,
+      124
+     ],
+     "ecrire": [
+      222,
+      912,
+      632,
+      352
+     ],
+     "taille": 44.3,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      238,
+      1223,
+      603,
+      58
+     ],
+     "ecrire": [
+      204,
+      1239,
+      670,
+      286
+     ],
+     "taille": 29.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último, haz deporte REGULARMENTE",
+    "s": "reduce tu cortisol y mejora tu circulación"
+   },
+   "en": {
+    "t": "and lastly, work out REGULARLY",
+    "s": "it lowers your cortisol and improves your circulation"
+   },
+   "hu": {
+    "t": "és végül: sportolj RENDSZERESEN",
+    "s": "csökkenti a kortizolt és javítja a keringést"
+   },
+   "sr": {
+    "t": "i na kraju, vežbaj REDOVNO",
+    "s": "smanjuje kortizol i poboljšava cirkulaciju"
+   },
+   "it": {
+    "t": "e infine, fai sport REGOLARMENTE",
+    "s": "riduce il cortisolo e migliora la circolazione"
+   },
+   "pt-BR": {
+    "t": "e por último, faça exercício REGULARMENTE",
+    "s": "reduz o cortisol e melhora a circulação"
+   },
+   "ro": {
+    "t": "și în final, fă sport REGULAT",
+    "s": "îți reduce cortizolul și îți îmbunătățește circulația"
+   }
+  },
+  {
+   "image": "images/banque/salade-lit.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

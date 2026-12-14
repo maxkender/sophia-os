@@ -20,7 +20,8 @@
   "pt-BR": "5 ideias da filosofia que batem diferente",
   "sk": "5 filozofických myšlienok, ktoré ťa trafia, keď ich pochopíš",
   "sr": "5 filozofskih ideja koje te pogode kad ih shvatiš",
-  "sv": "5 filosofiska idéer som slår till när du väl fattar dem"
+  "sv": "5 filosofiska idéer som slår till när du väl fattar dem",
+  "nl": "5 filosofische ideeën die echt binnenkomen"
  },
  "legendes": {
   "en": "#philosophy #stoicism #mindset #lockedin",
@@ -41,7 +42,8 @@
   "pt-BR": "#filosofia #estoicismo #mentalidade #conhecimento",
   "sk": "#filozofia #stoicizmus #myslenie #nika",
   "sr": "#filozofija #stoicizam #razmišljanje #znanje",
-  "sv": "#filosofi #stoicism #mindset #kunskap"
+  "sv": "#filosofi #stoicism #mindset #kunskap",
+  "nl": "#filosofie #stoïcisme #mindset #leren"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -145,6 +147,11 @@
     "titre": "5 filosofiska idéer som slår till när du väl fattar dem",
     "image": "images/cerveau-42.jpg",
     "legende": "(del sex)"
+   },
+   "nl": {
+    "titre": "5 filosofische ideeën die echt binnenkomen",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(deel zes)"
    }
   },
   {
@@ -243,6 +250,11 @@
     "titre": "Panta rhei",
     "texte": "herakleitos, runt 500 f.kr.: du kan inte kliva ner i samma flod två gånger, för det är inte samma vatten och du är inte samma person",
     "image": "images/riviere.jpg"
+   },
+   "nl": {
+    "titre": "Panta rhei",
+    "texte": "heraclitus, rond 500 v.chr.: je kunt niet twee keer in dezelfde rivier stappen, want het is niet hetzelfde water en jij bent niet dezelfde persoon",
+    "image": "images/riviere.jpg"
    }
   },
   {
@@ -340,6 +352,11 @@
    "sv": {
     "titre": "Jag tänker, alltså är jag",
     "texte": "1637 bestämde sig descartes för att tvivla på allt han kunde. det enda som stod kvar: att han tvivlade. alltså måste han finnas",
+    "image": "images/bougie-plume.jpg"
+   },
+   "nl": {
+    "titre": "Ik denk, dus ik ben",
+    "texte": "in 1637 besloot descartes aan alles te twijfelen wat hij kon. het enige wat overeind bleef: dat hij twijfelde. dus moest hij bestaan",
     "image": "images/bougie-plume.jpg"
    }
   },
@@ -440,6 +457,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "10 minuter, en lektion skriven av en riktig professor, sedan ett quiz så att det fastnar. en stor idé om dagen",
     "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag één les op Sophia",
+    "texte": "10 minuten, een les geschreven door een echte professor, daarna een quiz zodat het blijft hangen. één groot idee per dag",
+    "telephone": "cours"
    }
   },
   {
@@ -538,6 +560,11 @@
     "titre": "Enkla nöjen",
     "texte": "epikuros är känd för njutning, men levde på bröd och vatten och sa att en liten kruka ost var en fest. poängen: behöv mindre, njut mer",
     "image": "images/pain-eau.jpg"
+   },
+   "nl": {
+    "titre": "Simpele genoegens",
+    "texte": "epicurus staat bekend om genot, maar leefde van brood en water en noemde een potje kaas een feestmaal. zijn punt: minder nodig hebben, meer genieten",
+    "image": "images/pain-eau.jpg"
    }
   },
   {
@@ -635,6 +662,11 @@
    "sv": {
     "titre": "Lida i förväg",
     "texte": "seneca, brev 13: vi lider oftare i fantasin än i verkligheten. det mesta du är rädd för i kväll kommer inte att hända så som du föreställer dig",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "nl": {
+    "titre": "Vooraf lijden",
+    "texte": "seneca, brief 13: we lijden vaker in onze verbeelding dan in werkelijkheid. het meeste waar je vanavond bang voor bent, gebeurt niet zoals je het je voorstelt",
     "image": "images/lectrice-endormie.jpg"
    }
   }

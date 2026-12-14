@@ -14,7 +14,13 @@
     "de": "so findest du deine motivation (laut neurowissenschaft)",
     "ro": "cum să-ți recuperezi motivația (după neuroștiință)",
     "hu": "hogyan szerezd vissza a motivációd (az idegtudomány szerint)",
-    "es-419": "cómo recuperar tu motivación (según la neurociencia)"
+    "es-419": "cómo recuperar tu motivación (según la neurociencia)",
+    "en": "how to recover your motivation (according to neuroscience)",
+    "cs": "jak obnovit svou motivaci (podle neurovědy)",
+    "pl": "jak odzyskać motywację (według neuronauki)",
+    "sr": "kako da povratiš motivaciju (prema neuronauci)",
+    "el": "πώς να ανακτήσεις την κινητρο (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "motivasyonunu nasıl toparlarsin (sinirbilime göre)"
   },
   "legendes": {
     "es": "#motivacion #disciplina #habitos #productividad #exito",
@@ -24,7 +30,13 @@
     "de": "#motivation #disziplin #gewohnheiten #produktivitaet #erfolg",
     "ro": "#motivatie #disciplina #obiceiuri #productivitate #succes",
     "hu": "#motivacio #fegyelem #szokasok #produktivitas #siker",
-    "es-419": "#motivacion #disciplina #habitos #productividad #exito"
+    "es-419": "#motivacion #disciplina #habitos #productividad #exito",
+    "en": "#motivation #discipline #habits #productivity #success",
+    "cs": "#motivace #disciplina #navyky #produktivita #uspech",
+    "pl": "#motywacja #dyscyplina #nawyki #produktywnosc #sukces",
+    "sr": "#motivacija #disciplina #navike #produktivnost #uspeh",
+    "el": "#κίνητρο #πειθαρχία #συνήθειες #παραγωγικότητα #επιτυχία",
+    "tr": "#motivasyon #disiplin #aliskanlik #verimlilik #basari"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -103,6 +115,36 @@
         "haut": "cómo recuperar tu",
         "mot": "MOTIVACIÓN",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to recover your",
+        "mot": "MOTIVATION",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak obnovit svou",
+        "mot": "MOTIVACI",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak odzyskać",
+        "mot": "MOTYWACJĘ",
+        "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da povratiš",
+        "mot": "MOTIVACIJU",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να ανακτήσεις την",
+        "mot": "ΚΙΝΗΤΡΟ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "motivasyonunu nasıl",
+        "mot": "TOPARLARSIN",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -179,6 +221,54 @@
           "en los años 90, **wolfram schultz** vio que la dopamina se dispara **cuando esperas un premio**, no cuando lo tienes. es la molécula de las ganas, no del placer.",
           "si todo te aburre, **tu cerebro no espera nada**."
         ]
+      },
+      "en": {
+        "titre": "it's not motivation.",
+        "paragraphes": [
+          "you wait until you feel like it to start. and the feeling **never comes**.",
+          "in the 90s, **wolfram schultz** saw that dopamine spikes **when you expect a reward**, not when you get it. it's the molecule of wanting, not of pleasure.",
+          "if everything bores you, **your brain expects nothing**."
+        ]
+      },
+      "cs": {
+        "titre": "motivace ti nechybí.",
+        "paragraphes": [
+          "čekáš, až budeš mít chuť, a pak začneš. a chuť **nepřijde nikdy**.",
+          "v 90. letech **wolfram schultz** zjistil, že dopamin vyskočí, **když očekáváš odměnu**, ne když ji máš. je to molekula chtění, ne potěšení.",
+          "když tě všechno nudí, **tvůj mozek nic neočekává**."
+        ]
+      },
+      "pl": {
+        "titre": "to nie motywacja.",
+        "paragraphes": [
+          "czekasz, aż będziesz miał ochotę, żeby zacząć. a ochota **nie przychodzi nigdy**.",
+          "w latach 90. **wolfram schultz** zauważył, że dopamina skacze, **gdy oczekujesz nagrody**, a nie gdy ją dostajesz. to cząsteczka chcenia, nie przyjemności.",
+          "jeśli wszystko cię nudzi, **twój mózg niczego nie oczekuje**."
+        ]
+      },
+      "sr": {
+        "titre": "nije do motivacije.",
+        "paragraphes": [
+          "čekaš da ti se prohte da bi počeo. a želja **ne dolazi nikad**.",
+          "devedesetih je **volfram šulc** video da dopamin skoči **kad očekuješ nagradu**, a ne kad je dobiješ. to je molekul želje, a ne zadovoljstva.",
+          "ako ti je sve dosadno, **tvoj mozak ništa ne očekuje**."
+        ]
+      },
+      "el": {
+        "titre": "δεν σου λείπει κίνητρο.",
+        "paragraphes": [
+          "περιμένεις να έχεις όρεξη για να ξεκινήσεις. και η όρεξη **δεν έρχεται ποτέ**.",
+          "τη δεκαετία του '90, ο **βόλφραμ σουλτς** είδε ότι η ντοπαμίνη εκτοξεύεται **όταν περιμένεις μια ανταμοιβή**, όχι όταν την έχεις. είναι το μόριο της επιθυμίας, όχι της ηδονής.",
+          "αν όλα σε πληκτίζουν, **ο εγκέφαλός σου δεν περιμένει τίποτα**."
+        ]
+      },
+      "tr": {
+        "titre": "sorun bu değil.",
+        "paragraphes": [
+          "başlamak için canının istemesini bekliyorsun. ve istek **hiç gelmiyor**.",
+          "90'larda **wolfram schultz**, dopaminin ödülü aldığında değil, **ödülü beklediğinde** fırladığını gördü. zevk değil, isteme molekülü.",
+          "her şey seni sıkıyorsa, **beynin hiçbir şey beklemiyor**."
+        ]
       }
     },
     {
@@ -254,6 +344,54 @@
           "los días más motivados no eran los de grandes éxitos: eran los días en que **avanzaban un poco** en algo que les importaba.",
           "busca **una victoria pequeña** antes de las diez de la mañana."
         ]
+      },
+      "en": {
+        "titre": "small wins",
+        "paragraphes": [
+          "at harvard, **teresa amabile** read almost **12,000 diaries** from 238 workers.",
+          "the most motivated days weren't the ones with big successes: they were the days when people **made a little progress** on something that mattered to them.",
+          "look for **one small win** before ten in the morning."
+        ]
+      },
+      "cs": {
+        "titre": "malá vítězství",
+        "paragraphes": [
+          "na harvardu **teresa amabile** přečetla skoro **12 000 deníků** od 238 pracovníků.",
+          "nejmotivovanější dny nebyly ty s velkými úspěchy: byly to dny, kdy **trochu pokročili** v něčem, na čem jim záleželo.",
+          "hledej **jedno malé vítězství** před desátou ráno."
+        ]
+      },
+      "pl": {
+        "titre": "małe zwycięstwa",
+        "paragraphes": [
+          "na harvardzie **teresa amabile** przeczytała prawie **12 000 dzienników** 238 pracowników.",
+          "najbardziej motywujące dni nie były dniami wielkich sukcesów: to były dni, w których **posunęli się trochę do przodu** w czymś, co było dla nich ważne.",
+          "szukaj **jednego małego zwycięstwa** przed dziesiątą rano."
+        ]
+      },
+      "sr": {
+        "titre": "male pobede",
+        "paragraphes": [
+          "na harvardu je **tereza amabile** pročitala skoro **12.000 dnevnika** 238 radnika.",
+          "najmotivisaniji dani nisu bili oni sa velikim uspesima: bili su to dani kad su **malo napredovali** u nečemu što im je bilo važno.",
+          "potraži **jednu malu pobedu** pre deset ujutru."
+        ]
+      },
+      "el": {
+        "titre": "οι μικρές νίκες",
+        "paragraphes": [
+          "στο χάρβαρντ, η **τερέζα αμαμπάιλ** διάβασε σχεδόν **12.000 ημερολόγια** 238 εργαζομένων.",
+          "οι μέρες με το περισσότερο κίνητρο δεν ήταν αυτές με τις μεγάλες επιτυχίες: ήταν οι μέρες που **προχώρησαν λίγο** σε κάτι που τους ένοιαζε.",
+          "ψάξε **μία μικρή νίκη** πριν τις δέκα το πρωί."
+        ]
+      },
+      "tr": {
+        "titre": "küçük zaferler",
+        "paragraphes": [
+          "harvard'da **teresa amabile**, 238 çalışanın yaklaşık **12.000 günlüğünü** okudu.",
+          "en motive günler büyük başarıların olduğu günler değildi: önemsedikleri bir işte **biraz ilerledikleri** günlerdi.",
+          "sabah ondan önce **bir küçük zafer** ara."
+        ]
       }
     },
     {
@@ -325,6 +463,54 @@
           "si tu primera hora es scroll, el resto del día **va cuesta arriba**.",
           "yo cambié el primer scroll del día por **una lección corta en Sophia**, de 10 minutos y con un quiz al final.",
           "es pequeño, pero **lo termino**. y esa primera victoria arrastra las demás."
+        ]
+      },
+      "en": {
+        "titre": "start the day winning",
+        "paragraphes": [
+          "if your first hour is scrolling, the rest of the day **goes uphill**.",
+          "i swapped the first scroll of the day for **a short lesson in the Sophia app**, 10 minutes with a quiz at the end.",
+          "it's small, but **i finish it**. and that first win pulls the others along."
+        ]
+      },
+      "cs": {
+        "titre": "začni den vítězstvím",
+        "paragraphes": [
+          "když je tvá první hodina scroll, zbytek dne **jde do kopce**.",
+          "první scrollování dne jsem vyměnil za **krátkou lekci v aplikaci Sophia**, 10 minut s kvízem na konci.",
+          "je to malé, ale **dokončím to**. a to první vítězství táhne další."
+        ]
+      },
+      "pl": {
+        "titre": "zacznij od zwycięstwa",
+        "paragraphes": [
+          "jeśli twoja pierwsza godzina to scroll, reszta dnia **idzie pod górę**.",
+          "pierwszy scroll dnia zamieniłem na **krótką lekcję w aplikacji Sophia**, 10 minut z quizem na końcu.",
+          "to mało, ale **kończę to**. a to pierwsze zwycięstwo pociąga kolejne."
+        ]
+      },
+      "sr": {
+        "titre": "počni dan pobedom",
+        "paragraphes": [
+          "ako ti je prvi sat skrolovanje, ostatak dana **ide uzbrdo**.",
+          "ja sam prvo skrolovanje dana zamenio **kratkom lekcijom u aplikaciji Sophia**, 10 minuta sa kvizom na kraju.",
+          "malo je, ali **završim**. i ta prva pobeda povlači ostale."
+        ]
+      },
+      "el": {
+        "titre": "ξεκίνα τη μέρα νικώντας",
+        "paragraphes": [
+          "αν η πρώτη σου ώρα είναι scroll, η υπόλοιπη μέρα **πάει ανηφόρα**.",
+          "εγώ άλλαξα το πρώτο scroll της ημέρας με **ένα σύντομο μάθημα στην εφαρμογή Sophia**, 10 λεπτά με ένα κουίζ στο τέλος.",
+          "είναι μικρό, αλλά **το τελειώνω**. και αυτή η πρώτη νίκη τραβά τις υπόλοιπες."
+        ]
+      },
+      "tr": {
+        "titre": "güne kazanarak başla",
+        "paragraphes": [
+          "ilk saatin kaydırmaksa, günün geri kalanı **yokuş yukarı** gider.",
+          "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim, 10 dakika ve sonunda bir test.",
+          "küçük ama **bitiriyorum**. ve o ilk zafer diğerlerini peşinden getiriyor."
         ]
       }
     },
@@ -401,6 +587,54 @@
           "**peter gollwitzer** reunió 94 estudios sobre un truco simple: decidir antes **cuándo y dónde** vas a hacer algo.",
           "«si son las siete, **salgo a correr**». así cumples bastante más que con un simple «tengo que».",
           "no esperes las ganas: **ponles hora**."
+        ]
+      },
+      "en": {
+        "titre": "decide the when.",
+        "paragraphes": [
+          "**peter gollwitzer** gathered 94 studies on a simple trick: deciding beforehand **when and where** you'll do something.",
+          "\"if it's seven o'clock, **i go for a run**.\" you follow through a lot more than with a plain \"i have to\".",
+          "don't wait for the feeling: **give it a time**."
+        ]
+      },
+      "cs": {
+        "titre": "urči kdy.",
+        "paragraphes": [
+          "**peter gollwitzer** shrnul 94 studií o jednoduchém triku: předem se rozhodnout, **kdy a kde** něco uděláš.",
+          "„když je sedm, **jdu běhat**.“ splníš toho mnohem víc než s obyčejným „musím“.",
+          "nečekej na chuť: **dej jí čas**."
+        ]
+      },
+      "pl": {
+        "titre": "ustal kiedy.",
+        "paragraphes": [
+          "**peter gollwitzer** zebrał 94 badania o prostym triku: zdecyduj wcześniej, **kiedy i gdzie** coś zrobisz.",
+          "„jeśli jest siódma, **idę biegać**.” dotrzymujesz słowa znacznie częściej niż przy zwykłym „muszę”.",
+          "nie czekaj na ochotę: **wyznacz jej godzinę**."
+        ]
+      },
+      "sr": {
+        "titre": "odluči kada.",
+        "paragraphes": [
+          "**peter golvicer** je sakupio 94 studije o jednom jednostavnom triku: unapred odluči **kada i gde** ćeš nešto uraditi.",
+          "„ako je sedam sati, **idem da trčim**.“ ispuniš mnogo više nego sa običnim „moram“.",
+          "ne čekaj želju: **odredi joj sat**."
+        ]
+      },
+      "el": {
+        "titre": "όρισε το πότε.",
+        "paragraphes": [
+          "ο **πίτερ γκόλβιτσερ** συγκέντρωσε 94 μελέτες για ένα απλό τέχνασμα: να αποφασίσεις από πριν **πότε και πού** θα κάνεις κάτι.",
+          "«αν είναι επτά η ώρα, **βγαίνω για τρέξιμο**». το τηρείς πολύ περισσότερο απ' ό,τι ένα απλό «πρέπει».",
+          "μην περιμένεις την όρεξη: **βάλε της ώρα**."
+        ]
+      },
+      "tr": {
+        "titre": "zamanını belirle.",
+        "paragraphes": [
+          "**peter gollwitzer**, basit bir numara üzerine 94 çalışmayı bir araya getirdi: bir şeyi **ne zaman ve nerede** yapacağına önceden karar vermek.",
+          "«saat yediyse **koşuya çıkıyorum**.» düz bir «yapmalıyım»'dan çok daha fazla tutuyorsun.",
+          "isteği bekleme: **ona bir saat ver**."
         ]
       }
     },
@@ -481,6 +715,60 @@
           "cada victoria le enseña a tu cerebro que **vale la pena seguir**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **empieza mañana temprano**."
+        ]
+      },
+      "en": {
+        "titre": "motivation comes after.",
+        "paragraphes": [
+          "first you do something small. then **the feeling comes**.",
+          "every win teaches your brain that **it's worth continuing**.",
+          "which one will you try first? comment the number.",
+          "save it and **start early tomorrow**."
+        ]
+      },
+      "cs": {
+        "titre": "motivace přijde potom.",
+        "paragraphes": [
+          "nejdřív uděláš něco malého. pak **přijde chuť**.",
+          "každé vítězství učí tvůj mozek, že **se vyplatí pokračovat**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **začni zítra brzy**."
+        ]
+      },
+      "pl": {
+        "titre": "motywacja jest potem.",
+        "paragraphes": [
+          "najpierw robisz coś małego. potem **przychodzi ochota**.",
+          "każde zwycięstwo uczy twój mózg, że **warto kontynuować**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **zacznij jutro wcześnie**."
+        ]
+      },
+      "sr": {
+        "titre": "motivacija dolazi posle.",
+        "paragraphes": [
+          "prvo uradiš nešto malo. pa **dođe želja**.",
+          "svaka pobeda uči tvoj mozak da **vredi nastaviti**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **počni sutra rano**."
+        ]
+      },
+      "el": {
+        "titre": "το κίνητρο έρχεται μετά.",
+        "paragraphes": [
+          "πρώτα κάνεις κάτι μικρό. μετά **έρχεται η όρεξη**.",
+          "κάθε νίκη διδάσκει στον εγκέφαλό σου ότι **αξίζει να συνεχίσεις**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **ξεκίνα αύριο νωρίς**."
+        ]
+      },
+      "tr": {
+        "titre": "motivasyon sonra gelir.",
+        "paragraphes": [
+          "önce küçük bir şey yaparsın. sonra **istek gelir**.",
+          "her zafer beynine **devam etmeye değdiğini** öğretir.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **yarın erkenden başla**."
         ]
       }
     }

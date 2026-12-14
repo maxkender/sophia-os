@@ -1,0 +1,603 @@
+{
+ "id": "bm-036",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7718156562954505473",
+  "vues": 36600,
+  "publie_le": "2026-12-10",
+  "accroche": "(sans texte) squelette voûté entouré de burger, maïs, shaker de protéines, lait de soja, sucreries, jeu vidéo / squelette fort entouré de steak, œufs, tractions, lait, fruits, nature"
+ },
+ "titre": {
+  "en": "strength tierlist for optimal health",
+  "it": "tierlist della forza per la salute",
+  "hu": "erő tierlist az egészségért",
+  "sr": "tierlista snage za zdravlje",
+  "ro": "tierlist forță pentru sănătate",
+  "de": "kraft tierlist für deine gesundheit",
+  "tr": "sağlık için güç tier listesi"
+ },
+ "legendes": {
+  "en": "what's holding your lifts back? 💪 #strength #gym #health #biohacking #fitness",
+  "it": "cosa frena i tuoi carichi? 💪 #forza #palestra #salute #biohacking #fitness",
+  "hu": "mi fogja vissza az eredményeidet? 💪 #erő #edzés #egészség #biohacking #fitness",
+  "sr": "šta te koči na treningu? 💪 #snaga #teretana #zdravlje #biohacking #fitness",
+  "ro": "ce îți ține pe loc forța? 💪 #forță #sală #sănătate #biohacking #fitness",
+  "de": "was bremst deine kraft? 💪 #kraft #gym #gesundheit #biohacking #fitness",
+  "tr": "seni ne geri tutuyor? 💪 #güç #spor #sağlık #biohacking #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 14/12 (règle du 09/12) du post prouvé de @evofaceprime 7718156562954505473 (36,6 k vues, 10/12, le premier de la boîte). Son format (collage sans texte sur fond bleu : squelette voûté entouré d'un burger, de maïs, d'un pot de protéines de marque, de lait de soja de marque, de sucreries et d'un jeu vidéo ; squelette fort entouré de steak, d'œufs, de tractions, de lait, de fruits et de nature) est refait au gabarit exact de @thebiomechanic : thème de la force, en tier list F→S, sans les marques. Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 8, A tier) « Protein At Every Meal » : photo de repas de la banque (steak, avocat), sans logo, l'appli nommée une fois avec le mot appli, protéines estimées. Photos écartées : squat avec ceinture et disque de marque (RDX, Technogym, bandes de marque). Faits : privation partielle de sommeil et force maximale sur les mouvements polyarticulaires (Knowles et al., J Sci Med Sport 2018, revue) ; lait d'amande ~1 g de protéines par tasse, lait de vache ~8 g, lait de soja ~7 g (USDA FoodData Central) ; 49 essais, la supplémentation en protéines augmente les gains jusqu'à ~1,6 g/kg/jour, au-delà plus d'effet (Morton et al., BJSM 2018, méta-analyse) ; glucides + protéines après l'effort, resynthèse du glycogène plus rapide (Ivy et al., J Appl Physiol 2002) ; yaourt grec nature ~10 g de protéines pour 100 g, surtout de la caséine (USDA) ; œufs entiers vs blancs d'œufs après l'effort, synthèse protéique musculaire ~40 % plus élevée (van Vliet et al., AJCN 2017) ; surcharge progressive (American College of Sports Medicine, position stand 2009). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/cardio.jpg",
+   "en": {
+    "lignes": [
+     "Strength Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Forza",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Erő Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Snage",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Forță",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Kraft Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Güç Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-nuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Staying Up Until 3 AM",
+    "paragraphes": [
+     "A review of sleep studies found that one night of short sleep lowers your strength in big lifts like squats and bench press.",
+     "Muscle is built in the gym but repaired in bed: aim for 7 to 9 hours."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Restare Svegli Fino alle 3",
+    "paragraphes": [
+     "Una revisione di studi sul sonno ha visto che una sola notte corta riduce la forza negli esercizi grandi come squat e panca.",
+     "Il muscolo si costruisce in palestra ma si ripara a letto: punta a 7-9 ore."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Fennmaradni Hajnali 3-ig",
+    "paragraphes": [
+     "Alvásvizsgálatok áttekintése szerint egyetlen rövid éjszaka is csökkenti az erőt a nagy gyakorlatokban, például guggolásban és fekvenyomásban.",
+     "Az izom az edzőteremben épül, de az ágyban regenerálódik: célozd meg a 7-9 órát."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Budan do 3 Ujutru",
+    "paragraphes": [
+     "Pregled studija o snu pokazao je da samo jedna kratka noć smanjuje snagu u velikim vežbama kao što su čučanj i bench press.",
+     "Mišić se gradi u teretani, a oporavlja u krevetu: ciljaj 7 do 9 sati."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Treaz Până la 3 Noaptea",
+    "paragraphes": [
+     "O analiză a studiilor despre somn a arătat că o singură noapte scurtă îți scade forța la exerciții mari ca genuflexiunile și împinsul la piept.",
+     "Mușchiul se construiește la sală, dar se repară în pat: țintește 7-9 ore."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Bis 3 Uhr Wach Bleiben",
+    "paragraphes": [
+     "Eine Auswertung von Schlafstudien fand, dass schon eine kurze Nacht die Kraft bei großen Übungen wie Kniebeugen und Bankdrücken senkt.",
+     "Muskeln werden im Gym aufgebaut, aber im Bett repariert: Ziel sind 7 bis 9 Stunden."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece 3'e Kadar Uyanık Kalmak",
+    "paragraphes": [
+     "Uyku çalışmalarını inceleyen bir derleme, tek bir kısa gecenin bile squat ve bench press gibi büyük hareketlerde gücü düşürdüğünü buldu.",
+     "Kas spor salonunda yapılır ama yatakta onarılır: 7-9 saati hedefle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-amandes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Almond Milk For Protein",
+    "paragraphes": [
+     "A glass of almond milk has about 1 g of protein, against roughly 8 g in cow's milk and 7 g in soy milk.",
+     "If you skip dairy, soy milk is the plant drink that actually helps."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Latte di Mandorla per le Proteine",
+    "paragraphes": [
+     "Un bicchiere di latte di mandorla ha circa 1 g di proteine, contro circa 8 g nel latte vaccino e 7 g nel latte di soia.",
+     "Se eviti i latticini, il latte di soia è la bevanda vegetale che aiuta davvero."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Mandulatej a Fehérjéért",
+    "paragraphes": [
+     "Egy pohár mandulatejben kb. 1 g fehérje van, szemben a tehéntej kb. 8 g-jával és a szójatej 7 g-jával.",
+     "Ha nem iszol tejet, a szójaital az a növényi ital, amely tényleg segít."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Bademovo Mleko za Proteine",
+    "paragraphes": [
+     "Čaša bademovog mleka ima oko 1 g proteina, naspram otprilike 8 g u kravljem i 7 g u sojinom mleku.",
+     "Ako izbegavaš mlečno, sojino mleko je biljni napitak koji stvarno pomaže."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Lapte de Migdale pentru Proteine",
+    "paragraphes": [
+     "Un pahar de lapte de migdale are cam 1 g de proteine, față de circa 8 g în laptele de vacă și 7 g în cel de soia.",
+     "Dacă nu consumi lactate, laptele de soia e băutura vegetală care chiar ajută."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Mandelmilch Für Eiweiß",
+    "paragraphes": [
+     "Ein Glas Mandelmilch hat etwa 1 g Eiweiß, gegenüber rund 8 g in Kuhmilch und 7 g in Sojamilch.",
+     "Wenn du auf Milch verzichtest, ist Sojadrink der Pflanzendrink, der wirklich hilft."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Protein İçin Badem Sütü",
+    "paragraphes": [
+     "Bir bardak badem sütünde yaklaşık 1 g protein vardır; inek sütünde bu yaklaşık 8 g, soya sütünde 7 g'dır.",
+     "Süt ürünü tüketmiyorsan, gerçekten işe yarayan bitkisel içecek soya sütüdür."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-shaker.jpg",
+   "cadrage": {
+    "y": 0.15
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Protein Shakes Only",
+    "paragraphes": [
+     "A shake is just protein in a glass: in a review of 49 trials, what mattered for muscle was how much protein people ate in total, not where it came from.",
+     "Handy after training or on busy days, but real meals come first."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Solo Frullati Proteici",
+    "paragraphes": [
+     "Un frullato è solo proteine in un bicchiere: in una revisione di 49 studi, per i muscoli contava quante proteine si mangiavano in totale, non da dove venivano.",
+     "Comodo dopo l'allenamento o nelle giornate piene, ma prima vengono i pasti veri."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak Fehérjeturmix",
+    "paragraphes": [
+     "A turmix csak fehérje egy pohárban: 49 vizsgálat áttekintése szerint az izmok szempontjából az számított, mennyi fehérjét ettek összesen, nem az, hogy honnan.",
+     "Edzés után vagy rohanós napokon kényelmes, de az igazi étkezések az elsők."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Samo Proteinski Šejkovi",
+    "paragraphes": [
+     "Šejk je samo protein u čaši: u pregledu 49 studija, za mišiće je bilo važno koliko proteina je ukupno pojedeno, a ne odakle dolaze.",
+     "Zgodan posle treninga ili u gužvi, ali pravi obroci su na prvom mestu."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar Shake-uri Proteice",
+    "paragraphes": [
+     "Un shake e doar proteină într-un pahar: într-o analiză a 49 de studii, pentru mușchi a contat câte proteine s-au mâncat în total, nu de unde veneau.",
+     "Util după antrenament sau în zilele aglomerate, dar mesele adevărate sunt pe primul loc."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Proteinshakes",
+    "paragraphes": [
+     "Ein Shake ist nur Eiweiß im Glas: In einer Auswertung von 49 Studien zählte für die Muskeln, wie viel Eiweiß insgesamt gegessen wurde, nicht woher es kam.",
+     "Praktisch nach dem Training oder an vollen Tagen, aber echte Mahlzeiten kommen zuerst."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece Protein Shake",
+    "paragraphes": [
+     "Shake bardaktaki proteinden ibarettir: 49 çalışmayı inceleyen bir derlemede kaslar için önemli olan, proteinin nereden geldiği değil toplam ne kadar yendiğiydi.",
+     "Antrenman sonrası ya da yoğun günlerde pratik, ama önce gerçek öğünler gelir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-fruits.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Fruit After Training",
+    "paragraphes": [
+     "Your muscles burn stored carbs when you train, and pairing carbs with protein afterwards refills those stores faster than carbs alone.",
+     "A banana or a bowl of fruit with your yogurt does the job."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Frutta Dopo l'Allenamento",
+    "paragraphes": [
+     "Quando ti alleni i muscoli bruciano i carboidrati di riserva, e unire carboidrati e proteine dopo li ricarica più in fretta dei soli carboidrati.",
+     "Una banana o una ciotola di frutta con lo yogurt fanno il lavoro."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Gyümölcs Edzés Után",
+    "paragraphes": [
+     "Edzés közben az izmaid elégetik a tárolt szénhidrátot, és ha utána szénhidrátot fehérjével együtt eszel, gyorsabban töltődnek vissza, mint csak szénhidráttal.",
+     "Egy banán vagy egy tál gyümölcs a joghurtod mellé megoldja."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Voće Posle Treninga",
+    "paragraphes": [
+     "Kada treniraš, mišići troše zalihe ugljenih hidrata, a ugljeni hidrati sa proteinima posle treninga brže ih pune nego sami ugljeni hidrati.",
+     "Banana ili činija voća uz jogurt su dovoljne."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Fructe După Antrenament",
+    "paragraphes": [
+     "Când te antrenezi, mușchii ard carbohidrații din rezervă, iar carbohidrații împreună cu proteine după antrenament le refac mai repede decât carbohidrații singuri.",
+     "O banană sau un bol de fructe lângă iaurt fac treaba."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Obst Nach Dem Training",
+    "paragraphes": [
+     "Beim Training verbrennen deine Muskeln gespeicherte Kohlenhydrate, und Kohlenhydrate zusammen mit Eiweiß füllen die Speicher danach schneller auf als Kohlenhydrate allein.",
+     "Eine Banane oder eine Schale Obst zum Joghurt reicht."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Antrenmandan Sonra Meyve",
+    "paragraphes": [
+     "Antrenman yaparken kasların depolanmış karbonhidratı yakar; sonrasında karbonhidratı proteinle birlikte almak bu depoları tek başına karbonhidrattan daha hızlı doldurur.",
+     "Yoğurdunun yanında bir muz ya da bir kase meyve işini görür."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-yaourt.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Greek Yogurt After Training",
+    "paragraphes": [
+     "A 200 g pot of plain Greek yogurt gives you about 20 g of protein, mostly casein, which digests slowly.",
+     "Add fruit and you've got a full recovery snack."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Yogurt Greco Dopo l'Allenamento",
+    "paragraphes": [
+     "Un vasetto da 200 g di yogurt greco bianco ti dà circa 20 g di proteine, soprattutto caseina, che si digerisce lentamente.",
+     "Aggiungi frutta e hai uno spuntino di recupero completo."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Görög Joghurt Edzés Után",
+    "paragraphes": [
+     "Egy 200 g-os natúr görög joghurt kb. 20 g fehérjét ad, főleg kazeint, amely lassan emésztődik.",
+     "Tegyél hozzá gyümölcsöt, és kész a teljes regeneráló nasi."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Grčki Jogurt Posle Treninga",
+    "paragraphes": [
+     "Čaša od 200 g običnog grčkog jogurta daje oko 20 g proteina, uglavnom kazeina, koji se sporo vari.",
+     "Dodaj voće i imaš celu užinu za oporavak."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Iaurt Grecesc După Antrenament",
+    "paragraphes": [
+     "Un pahar de 200 g de iaurt grecesc simplu îți dă cam 20 g de proteine, mai ales cazeină, care se digeră încet.",
+     "Adaugă fructe și ai o gustare completă de recuperare."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Griechischer Joghurt Nach Dem Training",
+    "paragraphes": [
+     "Ein 200-g-Becher Naturjoghurt griechischer Art liefert etwa 20 g Eiweiß, vor allem Kasein, das langsam verdaut wird.",
+     "Mit Obst dazu hast du einen kompletten Recovery-Snack."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Antrenmandan Sonra Süzme Yoğurt",
+    "paragraphes": [
+     "200 g'lık sade süzme yoğurt yaklaşık 20 g protein verir; bunun çoğu yavaş sindirilen kazeindir.",
+     "Meyve ekle, tam bir toparlanma atıştırmalığın olsun."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-oeufs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Whole Eggs Over Egg Whites",
+    "paragraphes": [
+     "After training, eating whole eggs boosted muscle building about 40 % more than the same protein from egg whites.",
+     "The yolk isn't the enemy: keep it."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Uova Intere, Non Solo Albumi",
+    "paragraphes": [
+     "Dopo l'allenamento, mangiare uova intere ha aumentato la costruzione muscolare di circa il 40 % in più rispetto alle stesse proteine dai soli albumi.",
+     "Il tuorlo non è il nemico: tienilo."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egész Tojás, Nem Csak Fehérje",
+    "paragraphes": [
+     "Edzés után az egész tojás kb. 40 %-kal jobban serkentette az izomépítést, mint ugyanannyi fehérje tojásfehérjéből.",
+     "A sárgája nem ellenség: tartsd meg."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Cela Jaja, Ne Samo Belanca",
+    "paragraphes": [
+     "Posle treninga, cela jaja su podstakla izgradnju mišića oko 40 % više od iste količine proteina iz belanaca.",
+     "Žumance nije neprijatelj: zadrži ga."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Ouă Întregi, Nu Doar Albușuri",
+    "paragraphes": [
+     "După antrenament, ouăle întregi au stimulat construcția musculară cu circa 40 % mai mult decât aceleași proteine din albușuri.",
+     "Gălbenușul nu e inamicul: păstrează-l."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ganze Eier Statt Nur Eiklar",
+    "paragraphes": [
+     "Nach dem Training förderten ganze Eier den Muskelaufbau um etwa 40 % mehr als dieselbe Menge Protein aus Eiklar.",
+     "Das Eigelb ist nicht der Feind: Iss es mit."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Sadece Beyazı Değil, Bütün Yumurta",
+    "paragraphes": [
+     "Antrenmandan sonra bütün yumurta yemek, aynı miktarda proteini yumurta beyazından almaya göre kas yapımını yaklaşık %40 daha fazla artırdı.",
+     "Sarısı düşman değil: onu da ye."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/st-steak.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Protein At Every Meal",
+    "paragraphes": [
+     "Muscle gains level off at around 1.6 g of protein per kg of body weight a day, so hitting that number matters more than any single food.",
+     "I snap my plates with the Calyra app: it estimates the protein, so I can see if my steak dinner gave me 45 g or just 25."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Proteine a Ogni Pasto",
+    "paragraphes": [
+     "I guadagni muscolari si stabilizzano intorno a 1,6 g di proteine per kg di peso al giorno, quindi raggiungere quel numero conta più di qualsiasi singolo cibo.",
+     "Fotografo i miei piatti con l'app Calyra: stima le proteine, così vedo se la cena con la bistecca me ne ha date 45 g o solo 25."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérje Minden Étkezéshez",
+    "paragraphes": [
+     "Az izomgyarapodás napi kb. 1,6 g/testsúlykilogramm fehérjénél ér plafont, így ennek elérése többet számít bármelyik ételnél.",
+     "Lefotózom a tányérjaimat a Calyra alkalmazással: megbecsüli a fehérjét, így látom, hogy a steakes vacsora 45 g-ot adott vagy csak 25-öt."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Proteini u Svakom Obroku",
+    "paragraphes": [
+     "Rast mišića se zaustavlja oko 1,6 g proteina po kg telesne težine dnevno, pa je dostizanje tog broja važnije od bilo koje pojedinačne namirnice.",
+     "Slikam svoje tanjire aplikacijom Calyra: proceni proteine, pa vidim da li mi je večera sa stekom dala 45 g ili samo 25."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Proteine la Fiecare Masă",
+    "paragraphes": [
+     "Câștigul muscular se oprește în jur de 1,6 g de proteine pe kg corp pe zi, așa că să atingi acest număr contează mai mult decât orice aliment anume.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează proteinele, așa văd dacă cina cu friptură mi-a dat 45 g sau doar 25."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eiweiß Zu Jeder Mahlzeit",
+    "paragraphes": [
+     "Der Muskelzuwachs flacht bei etwa 1,6 g Eiweiß pro kg Körpergewicht am Tag ab, also zählt diese Zahl mehr als jedes einzelne Lebensmittel.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt das Eiweiß, so sehe ich, ob mein Steak-Abendessen 45 g hatte oder nur 25."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Öğünde Protein",
+    "paragraphes": [
+     "Kas kazanımı günde kilogram başına yaklaşık 1,6 g proteinde durur, bu yüzden bu sayıya ulaşmak herhangi bir tek besinden daha önemlidir.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: proteini tahmin eder, böylece biftekli akşam yemeğimin 45 g mı yoksa sadece 25 g mı verdiğini görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/st-halteres.jpg",
+   "cadrage": {
+    "y": 0.1
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Adding Weight Over Time",
+    "paragraphes": [
+     "Sports science guidelines agree: to keep getting stronger, your muscles need a little more load, reps or sets over time.",
+     "Write your lifts down and try to beat last week by one rep."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Aumentare il Carico nel Tempo",
+    "paragraphes": [
+     "Le linee guida di scienza dello sport sono d'accordo: per continuare a diventare più forte, i muscoli hanno bisogno di un po' più di carico, ripetizioni o serie nel tempo.",
+     "Annota i tuoi esercizi e prova a battere la settimana scorsa di una ripetizione."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Fokozatosan Több Súly",
+    "paragraphes": [
+     "A sporttudományi ajánlások egyetértenek: ahhoz, hogy erősödj, az izmaidnak idővel egy kicsit több súly, ismétlés vagy sorozat kell.",
+     "Írd fel az eredményeidet, és próbáld meg egy ismétléssel megverni a múlt hetet."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Postepeno Više Težine",
+    "paragraphes": [
+     "Smernice sportske nauke se slažu: da bi nastavio da jačaš, mišićima vremenom treba malo veće opterećenje, više ponavljanja ili serija.",
+     "Zapisuj vežbe i pokušaj da prošlu nedelju nadmašiš za jedno ponavljanje."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mai Multă Greutate în Timp",
+    "paragraphes": [
+     "Ghidurile din știința sportului sunt de acord: ca să devii tot mai puternic, mușchii au nevoie în timp de puțin mai multă greutate, repetări sau serii.",
+     "Notează-ți exercițiile și încearcă să bați săptămâna trecută cu o repetare."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Mit Der Zeit Mehr Gewicht",
+    "paragraphes": [
+     "Sportwissenschaftliche Empfehlungen sind sich einig: Um stärker zu werden, brauchen deine Muskeln mit der Zeit etwas mehr Last, Wiederholungen oder Sätze.",
+     "Schreib deine Übungen auf und versuch, letzte Woche um eine Wiederholung zu schlagen."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Zamanla Daha Fazla Ağırlık",
+    "paragraphes": [
+     "Spor bilimi önerileri aynı fikirde: güçlenmeye devam etmek için kaslarının zamanla biraz daha fazla yüke, tekrara ya da sete ihtiyacı vardır.",
+     "Hareketlerini not al ve geçen haftayı bir tekrarla geçmeye çalış."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/st-nuit.jpg": "04d9b40b-cde9-4ab4-af32-89185de72428",
+  "images/banque/st-amandes.jpg": "1d4a0840-992b-4146-a9cd-b979fba2035a",
+  "images/banque/st-shaker.jpg": "da80fe5d-07ff-444e-af9d-6e640891fd67",
+  "images/banque/st-fruits.jpg": "501c7a85-1c59-4c67-9d98-65d89d8fe62d",
+  "images/banque/st-yaourt.jpg": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c",
+  "images/banque/st-oeufs.jpg": "780146ce-397a-4284-8f80-d4bcf8577407",
+  "images/banque/st-steak.jpg": "109c90be-b1a2-4e76-bb5f-e3b764dbfecd",
+  "images/banque/st-halteres.jpg": "2c4eec00-8a20-4946-a942-40ffb64eb44d"
+ }
+}

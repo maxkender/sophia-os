@@ -1,0 +1,193 @@
+{
+ "id": "fa-152",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7701728599681797409",
+  "vues": 15000
+ },
+ "titre": {
+  "en": "10/10 Skills To Learn Before You Turn 25"
+ },
+ "legendes": {
+  "en": "10/10 Skills To Learn Before You Turn 25 #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Midnight Vibraphone Serenade",
+  "url": "https://www.tiktok.com/music/midnight-vibraphone-serenade-7684768554037790770"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills To Learn Before You Turn 25 », 15 k vues, 28/10 ; pas d'étape LockedIn au milieu chez eux : Sophia ajoutée en 3e étape, leur slide de pub finale retirée ; « learn anything fast » : la technique Feynman (The Infographics Show) à la place d'Older Brother (miniature « learn sh*t fast »)). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS TO LEARN",
+     [
+      {
+       "t": "BEFORE YOU TURN 25",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "TALK TO ANYONE",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "P2pGXdqI9s4",
+     "titre": "How to talk to Anyone, Anytime, Anywhere",
+     "chaine": "Newel of Knowledge",
+     "vues": "1.7M views",
+     "date": "2 years ago",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/YDM__UlL-3kAswQSgfx_RdCUq-ZluL9Ij-u4aBuDpYizhjI8vEYN7GgAxjYRDIhiXKqxtmtnig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Ask about them before you talk about you."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN ANYTHING FAST",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "87fVz6qHbdA",
+     "titre": "How To ACTUALLY Learn Anything (The Feynman Technique)",
+     "chaine": "The Infographics Show",
+     "vues": "685K views",
+     "date": "7 years ago",
+     "duree": "8:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXfGenrTAobxcy-fKXlzwvp7w2l7IlLOVk0jS7NUZZTGQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "6 minutes. Split the skill into small parts first."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "INVEST YOUR FIRST $100",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jds2CU0_N_k",
+     "titre": "Index Funds vs ETFs vs Mutual Funds - What's the Difference & Which One You Should Choose?",
+     "chaine": "Humphrey Yang",
+     "vues": "873K views",
+     "date": "6 years ago",
+     "duree": "9:13",
+     "avatar": "https://yt3.ggpht.com/G3iRyu9xe7F8ARD1zE5SSdKW2gCLKFwEqtuvyUvAJEvIPXMq11o6DbJPdEyxEAYhZI0JeK8T=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. Pick one index fund and set it to monthly."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SQUAT WITH GOOD FORM",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gcNh17Ckjgg",
+     "titre": "How to PROPERLY Squat for Growth (4 Easy Steps)",
+     "chaine": "Jeremy Ethier",
+     "vues": "4.8M views",
+     "date": "3 years ago",
+     "duree": "7:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgPUjjOwxY-qWIYhqSzQlS_ncT-zL0MHVgKnxxnfJ59QQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Film one squat from the side."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "WRITE A COLD EMAIL",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ydsMxs2yeos",
+     "titre": "Her Cold Email Strategy Has a 43% OPEN RATE!",
+     "chaine": "Apollo",
+     "vues": "469K views",
+     "date": "2 years ago",
+     "duree": "9:20",
+     "avatar": "https://yt3.ggpht.com/F-aH09BlVNGfAH9tDVXNBoJETSLkLrZ3JfC5UGqTM4XBBvUHBn7RrvNOP_6sUfvpvASCaRW_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. Put the ask in the first line."
+    ]
+   }
+  }
+ ]
+}

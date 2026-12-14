@@ -62,6 +62,12 @@ rejette est validée toute seule 5 h après son dépôt.
   - Ses cartes sont des documentaires précis (philosophie de la sorcellerie, Orwell, Dante, idéologies politiques, les Troubles, l'Antarctique tropical). Hors de l'anglais, on ne trouve presque que des chaînes doublées (ExtinctZoo / ZooExtinto / ZoológicoExtinto / WymarłeZoo, SYMPA, GENIAL, SONNENSEITE…).
   - À refaire seulement dans les langues où chaque sujet a une vraie vidéo native, en fr d'abord ; pas encore fait.
 - **Chaînes à titres traduits (13/12)** : 2Girls1CPU, Gian's Tech, Sofie Rozendaal, Mike Shake, Dr. Eric Berg (Türkçe). Jamais aucune de ces chaînes.
+- **14/12** : premier remake @thefeedfilter, sg-090, refait le post à 240,4 k « Videos to Watch Instead of Scrolling ».
+  - Ses 3 vidéos (pourquoi tout est devenu moche, l'économie expliquée, la 2de Guerre mondiale) sont devenues 3 étapes à notre format : le sujet en titre et son petit avis en sous-titre (« Incroyable. Rien à redire. »). Sa slide « notea » est remplacée par Sophia, cta C, en 3e étape sur 4.
+  - Livré en 11 langues. nl et ro n'ont pas de vidéo native sur l'architecture moderne.
+  - **Prochain cta : A.**
+  - Les autres posts @thefeedfilter se refont pareil quand leurs sujets sont assez larges. Ceux à documentaires très précis (sorcellerie, Dante, Antarctique) ne se refont pas : hors de l'anglais, on ne trouve que des chaînes doublées.
+- **Chaînes à titres traduits (14/12)** : Bilim 101, Kalapacs, Principles by Ray Dalio. Un Peu Mieux / Ein Bisschen Besser et Der Kommandant (toutes langues) sont des doublages. Jamais aucune de ces chaînes.
 
 ## Les règles d'un remake
 

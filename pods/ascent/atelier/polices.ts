@@ -28,6 +28,8 @@ export const POLICE = {
   papier: "AS Papier",
   /** Son gras du gabarit papier (« **Books like:** », 12/12) : Inter Display SemiBold. */
   papierGras: "AS Papier Gras",
+  /** Ses mots et leurs définitions sur photo (« words for the feelings », 13/12) : Cormorant Garamond Medium (en grec EB Garamond). */
+  cormorant: "AS Cormorant",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "InstrumentSerif-Regular.ttf"), POLICE.titre);
@@ -41,3 +43,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "CrimsonText-Regular.ttf"), POLICE.li
 GlobalFonts.registerFromPath(join(DOSSIER, "EBGaramond-Regular.ttf"), POLICE.livreGrec);
 GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-Regular.ttf"), POLICE.papier);
 GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-SemiBold.ttf"), POLICE.papierGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-Medium.ttf"), POLICE.cormorant);

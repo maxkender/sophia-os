@@ -1,0 +1,484 @@
+{
+  "id": "ma-013",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+    "vues": 94200,
+    "publie_le": "2026-11-28",
+    "accroche": "les habitudes bizarres qui sont en fait de la dépression"
+  },
+  "titre": {
+    "fr": "les habitudes bizarres qui sont en fait de la dépression",
+    "en": "the weird habits that are actually depression",
+    "hu": "a furcsa szokások, amik valójában depresszió",
+    "sr": "čudne navike koje su zapravo depresija",
+    "it": "le abitudini strane che in realtà sono depressione",
+    "pt-BR": "os hábitos estranhos que na verdade são depressão",
+    "ro": "obiceiurile ciudate care sunt de fapt depresie"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #fyp",
+    "it": "forza <3\n\n#salutementale #perte",
+    "pt-BR": "força <3\n\n#saudemental #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #fyp"
+  },
+  "musique": {
+    "titre": "Heart To Heart - Mac DeMarco",
+    "url": "https://www.tiktok.com/music/Heart-To-Heart-7077751437333416750"
+  },
+  "notes": "Deuxième déclinaison G1 de ma-002 (BLEO, la boîte du 13/12) : son titre mot pour mot, d'autres habitudes du quotidien que ma-002 et ma-009 (écrites sans diagnostic ni conseil), d'autres images : sa photo de deux filles à une table de café (sans visage) recopiée de « cinq habitudes bizarres… » (7712034318591200545) sur la couverture ; la dernière slide reprend sa photo de tablette (7718157372564327713, déjà dans ma-010 : aucune autre photo propre de ses listes blanches n'était libre) ; ses slides de 7715895543582559521 servent de canevas blanc. La slide Artura en 6, dans la forme de ma-002 (« perso, pour sortir de ma tête, j'utilise l'app Artura … et ça m'aide »).",
+  "images": {
+    "images/source/7712034318591200545/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 6
+    },
+    "images/source/7715895543582559521/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 2
+    },
+    "images/source/7715895543582559521/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 3
+    },
+    "images/source/7715895543582559521/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 4
+    },
+    "images/source/7715895543582559521/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 5
+    },
+    "images/source/7715895543582559521/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 6
+    },
+    "images/source/7715895543582559521/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 7
+    },
+    "images/source/7715895543582559521/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7715895543582559521",
+      "slide": 8
+    },
+    "images/source/7718157372564327713/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7718157372564327713",
+      "slide": 9
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7712034318591200545/6.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "photo",
+          "de": [
+            107,
+            568,
+            668,
+            433
+          ]
+        }
+      ],
+      "fr": {
+        "t": "les habitudes bizarres qui sont en fait de la dépression"
+      },
+      "en": {
+        "t": "the weird habits that are actually depression"
+      },
+      "hu": {
+        "t": "a furcsa szokások, amik valójában depresszió"
+      },
+      "sr": {
+        "t": "čudne navike koje su zapravo depresija"
+      },
+      "it": {
+        "t": "le abitudini strane che in realtà sono depressione"
+      },
+      "pt-BR": {
+        "t": "os hábitos estranhos que na verdade são depressão"
+      },
+      "ro": {
+        "t": "obiceiurile ciudate care sunt de fapt depresie"
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.ne plus ouvrir ton courrier ni tes mails",
+        "c": "les lettres s'empilent, les notifs aussi. _tout ouvrir paraît insurmontable_."
+      },
+      "en": {
+        "t": "1.not opening your mail or emails anymore",
+        "c": "the letters pile up, the notifications too. _opening them all feels impossible_."
+      },
+      "hu": {
+        "t": "1.már nem nyitod ki a leveleidet és az e-mailjeidet",
+        "c": "halmozódnak a levelek és az értesítések is. _mindent megnyitni leküzdhetetlennek tűnik_."
+      },
+      "sr": {
+        "t": "1.ne otvarati više poštu\nni mejlove",
+        "c": "pisma se gomilaju, a i obaveštenja. _otvoriti sve deluje nemoguće_."
+      },
+      "it": {
+        "t": "1.non aprire più la posta né le mail",
+        "c": "le lettere si accumulano, le notifiche pure. _aprire tutto sembra impossibile_."
+      },
+      "pt-BR": {
+        "t": "1.não abrir mais as cartas nem os e-mails",
+        "c": "as cartas se acumulam, as notificações também. _abrir tudo parece impossível_."
+      },
+      "ro": {
+        "t": "1.să nu-ți mai deschizi scrisorile și mailurile",
+        "c": "scrisorile se adună, notificările la fel. _să le deschizi pe toate pare imposibil_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.rester au lit\nmême réveillée",
+        "c": "t'es réveillée depuis longtemps, mais _te lever paraît impossible_."
+      },
+      "en": {
+        "t": "2.staying in bed even when you're awake",
+        "c": "you've been awake for ages, but _getting up_\n_feels impossible_."
+      },
+      "hu": {
+        "t": "2.ágyban maradni, pedig már ébren vagy",
+        "c": "már rég ébren vagy, de _felkelni_\n_lehetetlennek tűnik_."
+      },
+      "sr": {
+        "t": "2.ostajati u krevetu iako\nsi budna",
+        "c": "odavno si budna, ali _ustati deluje nemoguće_."
+      },
+      "it": {
+        "t": "2.restare a letto anche\nda sveglia",
+        "c": "sei sveglia da tanto, ma _alzarti_\n_sembra impossibile_."
+      },
+      "pt-BR": {
+        "t": "2.ficar na cama\nmesmo acordada",
+        "c": "você tá acordada há tempos, mas _levantar parece impossível_."
+      },
+      "ro": {
+        "t": "2.să rămâi în pat deși\nești trează",
+        "c": "ești trează de mult, dar _să te ridici pare imposibil_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.manger la même chose tous les jours",
+        "c": "choisir quoi manger te demande trop, alors _tu ne réfléchis plus_."
+      },
+      "en": {
+        "t": "3.eating the same thing every day",
+        "c": "choosing what to eat takes too much, so _you stop thinking about it_."
+      },
+      "hu": {
+        "t": "3.minden nap ugyanazt enni",
+        "c": "túl sok energia eldönteni, mit egyél, ezért _már nem is gondolkodsz rajta_."
+      },
+      "sr": {
+        "t": "3.jesti isto svaki dan",
+        "c": "biranje hrane ti oduzima previše, pa _više i_\n_ne razmišljaš_."
+      },
+      "it": {
+        "t": "3.mangiare la stessa cosa ogni giorno",
+        "c": "scegliere cosa mangiare ti costa troppo, quindi _non ci pensi più_."
+      },
+      "pt-BR": {
+        "t": "3.comer a mesma coisa todo dia",
+        "c": "escolher o que comer te cansa demais, então _você nem pensa mais_."
+      },
+      "ro": {
+        "t": "3.să mănânci același lucru în fiecare zi",
+        "c": "să alegi ce mănânci te costă prea mult, așa că _nu te mai gândești_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.t'excuser tout le temps",
+        "c": "t'as l'impression de _déranger juste en existant_."
+      },
+      "en": {
+        "t": "4.apologizing all the time",
+        "c": "you feel like _you're a bother just by existing_."
+      },
+      "hu": {
+        "t": "4.folyton bocsánatot kérni",
+        "c": "úgy érzed, _már azzal zavarsz, hogy létezel_."
+      },
+      "sr": {
+        "t": "4.stalno se izvinjavati",
+        "c": "imaš osećaj da _smetaš samim tim što postojiš_."
+      },
+      "it": {
+        "t": "4.chiedere scusa\nin continuazione",
+        "c": "hai l'impressione di _dare fastidio solo esistendo_."
+      },
+      "pt-BR": {
+        "t": "4.pedir desculpa o\ntempo todo",
+        "c": "você sente que _incomoda só por existir_."
+      },
+      "ro": {
+        "t": "4.să-ți ceri scuze tot timpul",
+        "c": "ai impresia că _deranjezi doar pentru că exiști_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/6.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "5.ne plus rien ressentir devant ce que t'aimais",
+        "c": "même tes séries ou ta musique _te_\n_laissent indifférente_.\n\nperso, pour sortir de ma tête, j'utilise l'app Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et _ça m'aide_."
+      },
+      "en": {
+        "t": "5.feeling nothing for the things you used to love",
+        "c": "even your shows or your music _leave you cold_.\n\npersonally, to get out of my head, i use the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and _it helps me_."
+      },
+      "hu": {
+        "t": "5.semmit sem érezni az iránt, amit szerettél",
+        "c": "még a sorozataid és a zenéd is\n_hidegen hagynak_.\n\nén, hogy kiszabaduljak a fejemből, az Artura appot használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és\n_ez segít_."
+      },
+      "sr": {
+        "t": "5.ne osećati ništa prema onome što si volela",
+        "c": "čak te i serije i muzika _ostavljaju ravnodušnom_.\n\nja, da bih izašla iz svoje glave, koristim aplikaciju Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i _pomaže mi_."
+      },
+      "it": {
+        "t": "5.non provare più niente per ciò che amavi",
+        "c": "anche le tue serie o la tua musica _ti_\n_lasciano indifferente_.\n\nio, per uscire dalla mia testa, uso l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e _mi aiuta_."
+      },
+      "pt-BR": {
+        "t": "5.não sentir mais nada pelo que você amava",
+        "c": "até suas séries ou sua música _não te dizem_\n_mais nada_.\n\neu, pra sair da minha cabeça, uso o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e _me ajuda_."
+      },
+      "ro": {
+        "t": "5.să nu mai simți nimic pentru ce iubeai",
+        "c": "chiar și serialele sau muzica ta _te lasă rece_.\n\neu, ca să ies din capul meu, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și chiar _mă ajută_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.perdre la notion du temps",
+        "c": "les jours se mélangent, _tu ne sais plus quel jour on est_."
+      },
+      "en": {
+        "t": "6.losing track of time",
+        "c": "the days blur together, _you don't even know what day it is_."
+      },
+      "hu": {
+        "t": "6.elveszíteni az időérzéked",
+        "c": "összefolynak a napok, _azt sem tudod, milyen_\n_nap van_."
+      },
+      "sr": {
+        "t": "6.gubiti osećaj za vreme",
+        "c": "dani se mešaju, _ne znaš ni koji je dan_."
+      },
+      "it": {
+        "t": "6.perdere la cognizione\ndel tempo",
+        "c": "i giorni si confondono, _non sai più che giorno è_."
+      },
+      "pt-BR": {
+        "t": "6.perder a noção do tempo",
+        "c": "os dias se misturam, _você nem sabe mais que dia é hoje_."
+      },
+      "ro": {
+        "t": "6.să pierzi noțiunea timpului",
+        "c": "zilele se amestecă, _nu mai știi ce zi e_."
+      }
+    },
+    {
+      "image": "images/source/7715895543582559521/8.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.dire « ça va » par réflexe",
+        "c": "parce qu'expliquer ce que tu ressens _prendrait trop d'énergie_."
+      },
+      "en": {
+        "t": "7.saying “i'm fine”\non autopilot",
+        "c": "because explaining how you feel _would take too much energy_."
+      },
+      "hu": {
+        "t": "7.reflexből azt mondani:\n„jól vagyok”",
+        "c": "mert elmagyarázni, mit érzel, _túl sok_\n_energiába kerülne_."
+      },
+      "sr": {
+        "t": "7.refleksno reći „dobro sam“",
+        "c": "jer bi objašnjavanje onoga što osećaš _uzelo previše energije_."
+      },
+      "it": {
+        "t": "7.dire «sto bene»\nper riflesso",
+        "c": "perché spiegare quello che provi _richiederebbe troppa energia_."
+      },
+      "pt-BR": {
+        "t": "7.dizer “tô bem”\nno automático",
+        "c": "porque explicar o que você sente _daria_\n_energia demais_."
+      },
+      "ro": {
+        "t": "7.să spui „sunt bine”\ndin reflex",
+        "c": "pentru că să explici ce simți _ar cere prea_\n_multă energie_."
+      }
+    },
+    {
+      "image": "images/source/7718157372564327713/9.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre-le pour les jours\ndifficiles, et abonne-toi <3"
+      },
+      "en": {
+        "c": "save this for the hard days,\nand follow <3"
+      },
+      "hu": {
+        "c": "mentsd el a nehéz napokra,\nés kövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj za teške dane,\ni zaprati <3"
+      },
+      "it": {
+        "c": "salvalo per i giorni difficili,\ne seguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pros dias difíceis,\ne me segue <3"
+      },
+      "ro": {
+        "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      }
+    }
+  ],
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "50d13593-8306-4862-9768-328fd893a169"
+}

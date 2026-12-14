@@ -1,0 +1,193 @@
+{
+ "id": "fa-154",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7702061940327206176",
+  "vues": 13600
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In 15 Minutes A Day"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In 15 Minutes A Day #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "NEO INDUSTRIAL",
+  "url": "https://www.tiktok.com/music/neo-industrial-7475454207745116161"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills You Can Learn In 15 Minutes A Day », 13,6 k vues, 29/10 ; pas d'étape LockedIn au milieu chez eux : Sophia ajoutée en 3e étape, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN LEARN",
+     [
+      {
+       "t": "IN 15 MINUTES A DAY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "STUDY WITH ACTIVE RECALL",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MSq-KGj_cnY",
+     "titre": "12 ways to Active Recall in 12 minutes",
+     "chaine": "Mike and Matty",
+     "vues": "1.2M views",
+     "date": "5 years ago",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/7Fm6BSLcRweeO9ty5vO6I0JPf4kJT0r4G8El4Gobe7YvyOhhuKwyCBZF_lPYhNueJpoz0NVobQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. Test yourself before you reread."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN SPANISH",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t7-nb1wlnyA",
+     "titre": "Learn Spanish in 10 Minutes - ALL the Basics You Need",
+     "chaine": "Learn Spanish with SpanishPod101.com",
+     "vues": "15M views",
+     "date": "9 years ago",
+     "duree": "10:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nETN81pzId9lMfANRhVzdqfL3eoMVa-O-yoKsAX9SHvwE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 minutes. Say five words out loud."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN SOMETHING EVERY DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN TO CODE",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I2wURDqiXdM",
+     "titre": "Learn PYTHON in 5 MINUTES",
+     "chaine": "howCode",
+     "vues": "948K views",
+     "date": "8 years ago",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nDc-HNMVFKNC9e2K4YrednHer2Ex1H5FCHpGU7FnWnEyc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Write one line of Python."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "DO A PERFECT PUSH UP",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I9fsqKE5XHo",
+     "titre": "Do Push-Ups with Proper Form!",
+     "chaine": "Upright Health",
+     "vues": "1.3M views",
+     "date": "4 years ago",
+     "duree": "6:51",
+     "avatar": "https://yt3.ggpht.com/DvxFkC_ASm6XDtaCDinylXUFcJMdfnjglgqSI1VvpkQ66fMmsLxoKush1HWskC2MM8MuCtRJM8Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Do 10 slow ones before breakfast."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "STACK NEW HABITS",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zjBhC4C-9KU",
+     "titre": "Habit Stacking - Create Your Perfect Routine",
+     "chaine": "Better Than Yesterday",
+     "vues": "279K views",
+     "date": "7 years ago",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/yr0VKTY_9n35A8n4czGjEIfyPFClg1NJ6VbNjwkNxhuvV9CQOh9tZ5w3r3gWNzCf8l3Oxh06=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Attach one habit to one you already do."
+    ]
+   }
+  }
+ ]
+}

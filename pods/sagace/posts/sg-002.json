@@ -28,7 +28,8 @@
   "fi": "10/10-taidot opittavaksi selaamisen sijaan",
   "bg": "10 умения 10/10 за научаване вместо скролване",
   "et": "10 oskust 10/10, mida õppida kerimise asemel",
-  "nl": "10 vaardigheden 10/10 om te leren in plaats van scrollen"
+  "nl": "10 vaardigheden 10/10 om te leren in plaats van scrollen",
+  "da": "10 færdigheder 10/10 at lære i stedet for at scrolle"
  },
  "legendes": {
   "fr": "10 compétences 10/10 à apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -52,7 +53,8 @@
   "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot",
   "bg": "10 умения 10/10 за научаване вместо скролване #учисвтикток #саморазвитие #умения",
   "et": "10 oskust 10/10, mida õppida kerimise asemel #õpitiktokis #eneseareng #oskused",
-  "nl": "10 vaardigheden 10/10 om te leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10 vaardigheden 10/10 om te leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10 færdigheder 10/10 at lære i stedet for at scrolle undefined"
  },
  "musique": {
   "titre": "original sound - m - m",
@@ -541,6 +543,28 @@
      },
      {
       "t": "SCROLLEN",
+      "couleur": "brun",
+      "cap": 188
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 138
+     },
+     {
+      "t": "AT LÆRE",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "I STEDET FOR",
+      "cap": 149
+     },
+     {
+      "t": "AT SCROLLE",
       "couleur": "brun",
       "cap": 188
      }
@@ -1130,6 +1154,30 @@
     },
     "sous": [
      "1-2 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LÆR",
+     [
+      {
+       "t": "AT SKÆRE",
+       "couleur": "#406f27"
+      }
+     ],
+     "GRØNTSAGER"
+    ],
+    "video": {
+     "id": "BCu8ybWuL5U",
+     "titre": "Sådan skærer du grøntsager i julienne på 3 måder | GoCook by Coop",
+     "chaine": "GoCook - 100% din ret",
+     "vues": "10 t. visninger",
+     "date": "4 år siden",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/hiWhfb4EpTqQ0vQD4KPo1HZnoXIprnkM6bVn6oBCmRClF6OJ4heSXsByJHw5ivnIJ_QDKn68zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 timer at lære"
     ]
    }
   },
@@ -1827,6 +1875,35 @@
     "sous": [
      "30 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "LÆR",
+       "couleur": "#66696f"
+      }
+     ],
+     "AT FÅ EN",
+     [
+      {
+       "t": "GOD HOLDNING",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "br3Hfr1eUxw",
+     "titre": "Bedre holdning del 1",
+     "chaine": "Abenth Fysioterapi",
+     "vues": "3,1 t. visninger",
+     "date": "9 år siden",
+     "duree": "4:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_loeaO3hVt2XkqWK4uWsj6coXyklZwoGbsDhc4ojPveJY4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
    }
   },
   {
@@ -2292,6 +2369,27 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "BLIV KLOGERE",
+     [
+      {
+       "t": "PÅ 5 MIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noget nyt",
+      "hver dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2878,6 +2976,30 @@
     },
     "sous": [
      "1-2 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LÆR",
+     [
+      {
+       "t": "AT FINDE",
+       "couleur": "#b131c4"
+      }
+     ],
+     "STJERNEBILLEDER"
+    ],
+    "video": {
+     "id": "OwcPuJPkEI0",
+     "titre": "15 stjernebilleder på 10 minutter (let metode)",
+     "chaine": "spejderliv",
+     "vues": "12 t. visninger",
+     "date": "5 år siden",
+     "duree": "11:20",
+     "avatar": "https://yt3.ggpht.com/RADwtlTLTn4HY9qGULuHtydpeUF3Z84vQpbRFxHOSLrW_Ev6awHteyXh8Wsi71WB2nBofoZRwg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 timer at lære"
     ]
    }
   },
@@ -3481,6 +3603,31 @@
      "2-3 uur per dag",
      "om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "LÆR",
+     "AT STÅ",
+     [
+      {
+       "t": "PÅ HÆNDER",
+       "couleur": "#e8322f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pwEtBagJ32A",
+     "titre": "LÆR AT STÅ PÅ HÆNDER",
+     "chaine": "Jasmin Lind",
+     "vues": "159 t. visninger",
+     "date": "6 år siden",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kneFqitiT4q7JxnRMvczGNEyjXYqzwci5zzMNvMqyBEIk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timer om dagen",
+     "at lære"
+    ]
    }
   },
   {
@@ -4066,6 +4213,30 @@
     },
     "sous": [
      "1-2 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LÆR",
+     [
+      {
+       "t": "DE 15 KNOB",
+       "couleur": "#c27a2c"
+      }
+     ],
+     "ALLE BØR KUNNE"
+    ],
+    "video": {
+     "id": "vNoBajoz9Ak",
+     "titre": "8 knob og stik på et øjeblik",
+     "chaine": "Friluftsliv Den frie Lærerskole",
+     "vues": "10 t. visninger",
+     "date": "7 år siden",
+     "duree": "5:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nY5og6Cemmp2cvg0yYg2gGNEbD-tRwguSLUisnRkK5_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 timer at lære"
     ]
    }
   }

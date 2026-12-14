@@ -1,0 +1,323 @@
+{
+ "id": "vk-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+  "vues": 120800,
+  "publie_le": "2026-11-10",
+  "accroche": "J'ai 47 ans. Si tu as moins de 40 ans, fais ça :"
+ },
+ "titre": {
+  "fr": "j’ai 47 ans. si tu as moins de 40 ans, fais ça",
+  "en": "i’m 47. if you’re under 40, do this",
+  "sr": "imam 47 godina. ako imaš manje od 40, uradi ovo",
+  "hu": "47 éves vagyok. ha még nem vagy 40, ezt csináld",
+  "it": "ho 47 anni. se ne hai meno di 40, fai questo",
+  "pt-BR": "tenho 47 anos. se você tem menos de 40, faça isso",
+  "el": "είμαι 47. αν είσαι κάτω από 40, κάνε αυτά"
+ },
+ "legendes": {
+  "fr": "j’ai 47 ans. si tu as moins de 40 ans, fais ça 📖 lequel tu trouves abusé ? #conseils #trentaine #habitudes #discipline",
+  "en": "i’m 47. if you’re under 40, do this 📖 which one feels too much? #advice #thirties #habits #discipline",
+  "sr": "imam 47 godina. ako imaš manje od 40, uradi ovo 📖 šta ti je preterano? #saveti #tridesete #navike #disciplina",
+  "hu": "47 éves vagyok. ha még nem vagy 40, ezt csináld 📖 melyiket érzed túlzásnak? #tanácsok #harmincas #szokások #fegyelem",
+  "it": "ho 47 anni. se ne hai meno di 40, fai questo 📖 quale ti sembra esagerato? #consigli #trentenni #abitudini #disciplina",
+  "pt-BR": "tenho 47 anos. se você tem menos de 40, faça isso 📖 qual você acha exagero? #conselhos #trintona #hábitos #disciplina",
+  "el": "είμαι 47. αν είσαι κάτω από 40, κάνε αυτά 📖 ποιο σου φαίνεται υπερβολικό; #συμβουλές #τριάντα #συνήθειες #πειθαρχία"
+ },
+ "musique": {
+  "titre": "Color Me Blue",
+  "url": "https://www.tiktok.com/music/color-me-blue-6907776349704816642"
+ },
+ "notes": "Remake de son post « j'ai 47 ans. si tu as moins de 40 ans, fais ça » (120,8 k vues, 10/11), 8 slides sur son papier gris (le gabarit de vk-002 : 49,7 px, sa couverture 56,7 px). Sans IA : ses 8 slides à leur taille, son texte effacé (son papier refait) et réécrit en Liberation Serif. Sa slide 5 (« 9. Sois debout à 5 h, dimanche compris », l'appli BedOut et son icône) devient la slide Sophia : « 9. Lis UN cours par jour, dimanche compris », la phrase vraie, sans logo ni capture ; l'icône BedOut est effacée avec son texte. Points de santé remplacés à la même place et dans la même forme (une règle, son âge, ce qui s'est passé) : 1 (prise de sang, cholestérol) → faire le point sur ses comptes ; 2 (dentiste) → relire son contrat de travail ; 3 (s'étirer, le dos) → ranger 10 minutes le soir ; 4 (l'alcool, le sommeil) → arrêter le shopping ; 5 (la cigarette) → le dernier ticket à gratter. Montants dans la monnaie de la langue. Son #bedout retiré de la légende.",
+ "images": {
+  "images/source/7706618294010236193/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 1
+  },
+  "images/source/7706618294010236193/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 2
+  },
+  "images/source/7706618294010236193/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 3
+  },
+  "images/source/7706618294010236193/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 4
+  },
+  "images/source/7706618294010236193/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 5
+  },
+  "images/source/7706618294010236193/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 6
+  },
+  "images/source/7706618294010236193/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 7
+  },
+  "images/source/7706618294010236193/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7706618294010236193",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706618294010236193/1.jpg",
+   "efface": [
+    [
+     83,
+     602,
+     490,
+     214
+    ]
+   ],
+   "bloc": {
+    "x": 101,
+    "y": 620,
+    "bas": 798,
+    "largeur": 520,
+    "taille": 56.7,
+    "pas": 1.145,
+    "para": 0,
+    "ancre": "centre"
+   },
+   "fr": "**J’ai 47 ans.** Si tu as\nmoins de 40 ans,\n**fais ça :**",
+   "en": "**I’m 47.** If you’re under 40, **do this:**",
+   "sr": "**Imam 47 godina.** Ako imaš manje od 40, **uradi ovo:**",
+   "hu": "**47 éves vagyok.** Ha még nem vagy 40, **ezt csináld:**",
+   "it": "**Ho 47 anni.** Se ne hai meno di 40, **fai questo:**",
+   "pt-BR": "**Tenho 47 anos.** Se você tem menos de 40, **faça isso:**",
+   "el": "**Είμαι 47.** Αν είσαι κάτω από 40, **κάνε αυτά:**"
+  },
+  {
+   "image": "images/source/7706618294010236193/2.jpg",
+   "efface": [
+    [
+     55,
+     387,
+     931,
+     632
+    ]
+   ],
+   "bloc": {
+    "x": 73,
+    "y": 405,
+    "bas": 1001,
+    "largeur": 935,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "centre"
+   },
+   "fr": "**1.** Fais le point sur tes comptes chaque année.\nÀ 41 ans, j’ai découvert que je payais deux\nassurances en double depuis des années.\n\n**2.** Relis ton contrat de travail tous les 6 mois.\nJ’ai arrêté à 30 ans, et à 38 ans j’ai découvert\n2 800 € de primes jamais réclamées.\n\n**3.** Range 10 minutes chaque soir.\nÀ 39 ans, j’ai passé un week-end entier à vider\nun placard plein de choses inutiles.",
+   "en": "**1.** Review your finances every year. At 41, I found out I’d been paying for two insurance policies twice for years.\n\n**2.** Reread your employment contract every 6 months. I stopped at 30, and at 38 I found $2,800 in bonuses I’d never claimed.\n\n**3.** Tidy up for 10 minutes every night. At 39, I spent a whole weekend emptying a closet full of useless stuff.",
+   "sr": "**1.** Svake godine pregledaj svoje finansije. Sa 41 sam otkrila da godinama plaćam dva ista osiguranja.\n\n**2.** Pročitaj ugovor o radu na svakih 6 meseci. Prestala sam sa 30, a sa 38 sam otkrila 330 000 dinara bonusa koje nikad nisam tražila.\n\n**3.** Sređuj 10 minuta svake večeri. Sa 39 sam ceo vikend praznila ormar pun nepotrebnih stvari.",
+   "hu": "**1.** Évente nézd át a pénzügyeidet. 41 évesen derült ki, hogy évek óta két biztosítást fizetek duplán.\n\n**2.** Félévente olvasd át a munkaszerződésedet. 30 évesen abbahagytam, és 38 évesen derült ki, hogy 1 millió forint jutalmat sosem kértem ki.\n\n**3.** Rakj rendet minden este 10 percig. 39 évesen egy egész hétvégét töltöttem egy fölösleges holmikkal teli szekrény kiürítésével.",
+   "it": "**1.** Fai il punto sui tuoi conti ogni anno. A 41 anni ho scoperto che pagavo due assicurazioni doppie da anni.\n\n**2.** Rileggi il tuo contratto di lavoro ogni 6 mesi. Ho smesso a 30 anni, e a 38 ho scoperto 2 800 € di premi mai richiesti.\n\n**3.** Metti in ordine 10 minuti ogni sera. A 39 anni ho passato un weekend intero a svuotare un armadio pieno di cose inutili.",
+   "pt-BR": "**1.** Revise suas finanças todo ano. Aos 41 anos, descobri que pagava dois seguros em dobro havia anos.\n\n**2.** Releia seu contrato de trabalho a cada 6 meses. Parei aos 30, e aos 38 descobri R$ 8 mil em bônus que nunca cobrei.\n\n**3.** Arrume as coisas por 10 minutos toda noite. Aos 39 anos, passei um fim de semana inteiro esvaziando um armário cheio de coisa inútil.",
+   "el": "**1.** Κάνε απολογισμό στα οικονομικά σου κάθε χρόνο. Στα 41 ανακάλυψα ότι πλήρωνα δύο ασφάλειες διπλές εδώ και χρόνια.\n\n**2.** Ξαναδιάβαζε τη σύμβαση εργασίας σου κάθε 6 μήνες. Σταμάτησα στα 30, και στα 38 ανακάλυψα 2 800 € μπόνους που δεν διεκδίκησα ποτέ.\n\n**3.** Τακτοποίησε 10 λεπτά κάθε βράδυ. Στα 39 πέρασα ένα ολόκληρο Σαββατοκύριακο αδειάζοντας μια ντουλάπα γεμάτη άχρηστα."
+  },
+  {
+   "image": "images/source/7706618294010236193/3.jpg",
+   "efface": [
+    [
+     53,
+     412,
+     881,
+     419
+    ]
+   ],
+   "bloc": {
+    "x": 71,
+    "y": 430,
+    "bas": 813,
+    "largeur": 885,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "centre"
+   },
+   "fr": "**4.** Arrête le shopping, même le petit achat du vendredi. J’ai arrêté à 44 ans, et je n’avais jamais eu autant d’argent de côté.\n\n**5.** Achète ton dernier ticket à gratter\naujourd’hui. Moi c’était à 36 ans, après\n25 000 € partis en fumée.",
+   "en": "**4.** Stop shopping, even the little Friday purchase. I stopped at 44, and I’d never had so much money saved.\n\n**5.** Buy your last scratch card today. Mine was at 36, after $25,000 went up in smoke.",
+   "sr": "**4.** Prestani sa šopingom, čak i sa sitnom kupovinom petkom. Prestala sam sa 44 i nikad nisam imala toliko ušteđenog novca.\n\n**5.** Kupi poslednju srećku danas. Moja je bila sa 36, posle 3 miliona dinara bačenih u vetar.",
+   "hu": "**4.** Hagyd abba a vásárlást, a pénteki apróságot is. 44 évesen hagytam abba, és még sosem volt ennyi pénzem félretéve.\n\n**5.** Ma vedd meg az utolsó kaparós sorsjegyedet. Nálam 36 évesen volt, miután 9 millió forint füstbe ment.",
+   "it": "**4.** Smetti con lo shopping, anche il piccolo acquisto del venerdì. Ho smesso a 44 anni, e non avevo mai avuto così tanti soldi da parte.\n\n**5.** Compra il tuo ultimo gratta e vinci oggi. Il mio è stato a 36 anni, dopo 25 000 € andati in fumo.",
+   "pt-BR": "**4.** Pare com as comprinhas, até a de sexta-feira. Parei aos 44 anos, e nunca tive tanto dinheiro guardado.\n\n**5.** Compre sua última raspadinha hoje. A minha foi aos 36 anos, depois de R$ 75 mil jogados fora.",
+   "el": "**4.** Σταμάτα τα ψώνια, ακόμα και τη μικρή αγορά της Παρασκευής. Σταμάτησα στα 44, και δεν είχα ποτέ τόσα λεφτά στην άκρη.\n\n**5.** Αγόρασε το τελευταίο σου ξυστό σήμερα. Το δικό μου ήταν στα 36, αφού 25 000 € έγιναν καπνός."
+  },
+  {
+   "image": "images/source/7706618294010236193/4.jpg",
+   "efface": [
+    [
+     41,
+     301,
+     957,
+     642
+    ]
+   ],
+   "bloc": {
+    "x": 59,
+    "y": 319,
+    "bas": 925,
+    "largeur": 961,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "centre"
+   },
+   "fr": "**6.** Commence à épargner pour ta retraite ce\nmois-ci, même 30 €. J’ai attendu 42 ans, et je\nne rattraperai jamais ces années.\n\n**7.** Écris ton testament, même à 35 ans.\nÀ 38 ans, j’ai perdu mon frère et on n’a\nretrouvé aucun papier.\n\n**8.** Garde ton téléphone 5 ans. Jusqu’à 37 ans,\nj’en changeais tous les 2 ans, pour prendre les\nmêmes photos.",
+   "en": "**6.** Start saving for retirement this month, even $30. I waited until 42, and I’ll never get those years back.\n\n**7.** Write your will, even at 35. At 38, I lost my brother and we never found any papers.\n\n**8.** Keep your phone for 5 years. Until 37, I changed it every 2 years, to take the same photos.",
+   "sr": "**6.** Počni da štediš za penziju ovog meseca, makar 3 500 dinara. Čekala sam do 42 i te godine nikad neću nadoknaditi.\n\n**7.** Napiši testament, čak i sa 35. Sa 38 sam izgubila brata i nismo našli nijedan papir.\n\n**8.** Drži telefon 5 godina. Do 37 sam ga menjala na svake 2 godine, da bih slikala iste fotografije.",
+   "hu": "**6.** Kezdj el nyugdíjra spórolni ebben a hónapban, akár 12 000 forinttal is. Én 42 éves koromig vártam, és ezeket az éveket sosem hozom be.\n\n**7.** Írd meg a végrendeletedet, akár 35 évesen is. 38 évesen elvesztettem a bátyámat, és egyetlen papírt sem találtunk.\n\n**8.** Tartsd meg a telefonodat 5 évig. 37 éves koromig kétévente cseréltem, hogy ugyanazokat a fotókat csináljam.",
+   "it": "**6.** Inizia a risparmiare per la pensione questo mese, anche 30 €. Io ho aspettato fino a 42 anni, e quegli anni non li recupererò mai.\n\n**7.** Fai testamento, anche a 35 anni. A 38 ho perso mio fratello e non abbiamo trovato nessun documento.\n\n**8.** Tieni il telefono 5 anni. Fino a 37 lo cambiavo ogni 2 anni, per fare le stesse foto.",
+   "pt-BR": "**6.** Comece a guardar pra aposentadoria este mês, nem que seja R$ 100. Esperei até os 42, e nunca vou recuperar esses anos.\n\n**7.** Faça seu testamento, mesmo aos 35. Aos 38, perdi meu irmão e não encontramos nenhum papel.\n\n**8.** Fique com o celular por 5 anos. Até os 37, eu trocava a cada 2 anos, pra tirar as mesmas fotos.",
+   "el": "**6.** Ξεκίνα να αποταμιεύεις για τη σύνταξή σου αυτόν τον μήνα, έστω 30 €. Περίμενα ως τα 42, και αυτά τα χρόνια δεν θα τα αναπληρώσω ποτέ.\n\n**7.** Κάνε διαθήκη, ακόμα και στα 35. Στα 38 έχασα τον αδερφό μου και δεν βρήκαμε κανένα χαρτί.\n\n**8.** Κράτα το κινητό σου 5 χρόνια. Ως τα 37 το άλλαζα κάθε 2 χρόνια, για να βγάζω τις ίδιες φωτογραφίες."
+  },
+  {
+   "image": "images/source/7706618294010236193/5.jpg",
+   "efface": [
+    [
+     54,
+     387,
+     838,
+     625
+    ]
+   ],
+   "bloc": {
+    "x": 72,
+    "y": 405,
+    "bas": 946,
+    "largeur": 930,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "haut"
+   },
+   "sophia": {
+    "logo": [
+     0,
+     0,
+     0
+    ],
+    "nom": 0
+   },
+   "fr": "**9.** Lis UN cours par jour, dimanche compris. À 35 ans, je n’apprenais plus rien de nouveau de toute l’année.\n\nMoi perso j’utilise l’appli Sophia : dix minutes par jour, de courtes leçons écrites par des profs, un quiz après chacune.",
+   "en": "**9.** Read ONE lesson a day, Sundays included. At 35, I wasn’t learning anything new all year.\n\nI use the Sophia app: ten minutes a day, short lessons written by teachers, a quiz after each one.",
+   "sr": "**9.** Čitaj JEDNU lekciju dnevno, i nedeljom. Sa 35 nisam naučila ništa novo cele godine.\n\nJa koristim aplikaciju Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, kviz posle svake.",
+   "hu": "**9.** Olvass el napi EGY leckét, vasárnap is. 35 évesen egész évben semmi újat nem tanultam.\n\nÉn a Sophia appot használom: napi tíz perc, tanárok által írt rövid leckék, mindegyik után egy kvíz.",
+   "it": "**9.** Leggi UNA lezione al giorno, domenica compresa. A 35 anni non imparavo niente di nuovo in tutto l’anno.\n\nIo uso l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, un quiz dopo ognuna.",
+   "pt-BR": "**9.** Leia UMA aula por dia, domingo incluído. Aos 35 anos, eu não aprendia nada de novo o ano inteiro.\n\nEu uso o app Sophia: dez minutos por dia, aulas curtas escritas por professores, um quiz depois de cada uma.",
+   "el": "**9.** Διάβαζε ΕΝΑ μάθημα την ημέρα, και την Κυριακή. Στα 35 δεν μάθαινα τίποτα καινούργιο όλη τη χρονιά.\n\nΕγώ χρησιμοποιώ την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από το καθένα."
+  },
+  {
+   "image": "images/source/7706618294010236193/6.jpg",
+   "efface": [
+    [
+     47,
+     327,
+     985,
+     642
+    ]
+   ],
+   "bloc": {
+    "x": 65,
+    "y": 345,
+    "bas": 951,
+    "largeur": 975,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "centre"
+   },
+   "fr": "**10.** Appelle tes parents tous les dimanches.\nJ’appelais mon père 2 fois par an, il est parti\nquand j’avais 43 ans.\n\n**11.** Garde 3 vrais amis et laisse partir les\nautres. À 40 ans, j’avais 900 contacts et\npersonne à appeler.\n\n**12.** Démissionne au moins une fois avant\n40 ans. J’ai passé 14 ans dans la même boîte, et\nà 38 ans je ne savais rien faire d’autre.",
+   "en": "**10.** Call your parents every Sunday. I called my dad twice a year, and he passed away when I was 43.\n\n**11.** Keep 3 real friends and let the others go. At 40, I had 900 contacts and nobody to call.\n\n**12.** Quit a job at least once before 40. I spent 14 years at the same company, and at 38 I didn’t know how to do anything else.",
+   "sr": "**10.** Zovi roditelje svake nedelje. Ja sam tatu zvala dva puta godišnje, a otišao je kad sam imala 43.\n\n**11.** Zadrži 3 prava prijatelja, a ostale pusti. Sa 40 sam imala 900 kontakata i nikoga da pozovem.\n\n**12.** Daj otkaz bar jednom pre 40. Provela sam 14 godina u istoj firmi, i sa 38 nisam znala ništa drugo da radim.",
+   "hu": "**10.** Hívd fel a szüleidet minden vasárnap. Én évente kétszer hívtam apámat, és elment, amikor 43 voltam.\n\n**11.** Tarts meg 3 igazi barátot, a többit engedd el. 40 évesen 900 névjegyem volt, és senki, akit felhívhattam volna.\n\n**12.** Mondj fel legalább egyszer 40 előtt. 14 évet töltöttem ugyanannál a cégnél, és 38 évesen semmi máshoz nem értettem.",
+   "it": "**10.** Chiama i tuoi genitori ogni domenica. Io chiamavo mio padre 2 volte l’anno, e se n’è andato quando avevo 43 anni.\n\n**11.** Tieni 3 veri amici e lascia andare gli altri. A 40 anni avevo 900 contatti e nessuno da chiamare.\n\n**12.** Licenziati almeno una volta prima dei 40. Ho passato 14 anni nella stessa azienda, e a 38 non sapevo fare nient’altro.",
+   "pt-BR": "**10.** Ligue pros seus pais todo domingo. Eu ligava pro meu pai 2 vezes por ano, e ele se foi quando eu tinha 43.\n\n**11.** Fique com 3 amigos de verdade e deixe os outros irem. Aos 40, eu tinha 900 contatos e ninguém pra ligar.\n\n**12.** Peça demissão pelo menos uma vez antes dos 40. Passei 14 anos na mesma empresa, e aos 38 eu não sabia fazer mais nada.",
+   "el": "**10.** Πάρε τους γονείς σου τηλέφωνο κάθε Κυριακή. Εγώ έπαιρνα τον πατέρα μου 2 φορές τον χρόνο, κι έφυγε όταν ήμουν 43.\n\n**11.** Κράτα 3 αληθινούς φίλους και άσε τους άλλους να φύγουν. Στα 40 είχα 900 επαφές και κανέναν να πάρω τηλέφωνο.\n\n**12.** Παραιτήσου τουλάχιστον μία φορά πριν τα 40. Πέρασα 14 χρόνια στην ίδια εταιρεία, και στα 38 δεν ήξερα να κάνω τίποτα άλλο."
+  },
+  {
+   "image": "images/source/7706618294010236193/7.jpg",
+   "efface": [
+    [
+     66,
+     329,
+     966,
+     642
+    ]
+   ],
+   "bloc": {
+    "x": 84,
+    "y": 347,
+    "bas": 953,
+    "largeur": 956,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "centre"
+   },
+   "fr": "**13.** Ne te marie pas avant d’avoir vécu seule\n2 ans. Je suis passée de chez mes parents à\nchez mon mari, et j’ai divorcé à 33 ans.\n\n**14.** Donne tout ce que tu n’as pas porté depuis\n1 an. À 44 ans, j’ai rempli 5 sacs de vêtements\nencore étiquetés.\n\n**15.** Paie-toi une formation tous les 5 ans.\nÀ 46 ans, j’ai changé de métier en 6 mois.\nJ’aurais pu le faire à 30 ans.",
+   "en": "**13.** Don’t get married before living alone for 2 years. I went straight from my parents’ place to my husband’s, and I got divorced at 33.\n\n**14.** Give away everything you haven’t worn in a year. At 44, I filled 5 bags with clothes that still had tags on.\n\n**15.** Pay for a course every 5 years. At 46, I changed careers in 6 months. I could have done it at 30.",
+   "sr": "**13.** Ne udaj se pre nego što živiš sama 2 godine. Iz roditeljske kuće sam prešla kod muža, i razvela se sa 33.\n\n**14.** Pokloni sve što nisi nosila godinu dana. Sa 44 sam napunila 5 kesa odeće koja je još imala etikete.\n\n**15.** Plati sebi kurs na svakih 5 godina. Sa 46 sam promenila zanimanje za 6 meseci. Mogla sam to sa 30.",
+   "hu": "**13.** Ne menj férjhez, amíg nem éltél egyedül 2 évet. A szüleimtől egyenesen a férjemhez költöztem, és 33 évesen elváltam.\n\n**14.** Add el vagy oda mindent, amit egy éve nem hordtál. 44 évesen 5 zsákot töltöttem meg címkés ruhákkal.\n\n**15.** Fizess be egy képzést ötévente. 46 évesen 6 hónap alatt pályát váltottam. Megtehettem volna 30 évesen is.",
+   "it": "**13.** Non sposarti prima di aver vissuto da sola 2 anni. Sono passata da casa dei miei a casa di mio marito, e ho divorziato a 33 anni.\n\n**14.** Regala tutto quello che non hai messo da un anno. A 44 anni ho riempito 5 sacchi di vestiti ancora con l’etichetta.\n\n**15.** Pagati un corso ogni 5 anni. A 46 anni ho cambiato mestiere in 6 mesi. Avrei potuto farlo a 30.",
+   "pt-BR": "**13.** Não se case antes de morar sozinha por 2 anos. Saí da casa dos meus pais direto pra casa do meu marido, e me divorciei aos 33.\n\n**14.** Doe tudo o que você não usa há 1 ano. Aos 44, enchi 5 sacos de roupas ainda com etiqueta.\n\n**15.** Pague um curso a cada 5 anos. Aos 46, mudei de profissão em 6 meses. Podia ter feito isso aos 30.",
+   "el": "**13.** Μην παντρευτείς πριν ζήσεις μόνη 2 χρόνια. Πήγα από το σπίτι των γονιών μου κατευθείαν στο σπίτι του άντρα μου, και χώρισα στα 33.\n\n**14.** Δώσε ό,τι δεν έχεις φορέσει έναν χρόνο. Στα 44 γέμισα 5 σακούλες με ρούχα που είχαν ακόμα ετικέτα.\n\n**15.** Πλήρωσε μια εκπαίδευση κάθε 5 χρόνια. Στα 46 άλλαξα επάγγελμα σε 6 μήνες. Θα μπορούσα να το είχα κάνει στα 30."
+  },
+  {
+   "image": "images/source/7706618294010236193/8.jpg",
+   "efface": [
+    [
+     86,
+     19,
+     851,
+     295
+    ]
+   ],
+   "bloc": {
+    "x": 104,
+    "y": 37,
+    "bas": 296,
+    "largeur": 855,
+    "taille": 49.7,
+    "tailleTitre": 56.2,
+    "pas": 1.177,
+    "pasTitre": 1.245,
+    "para": 50,
+    "ancre": "centre"
+   },
+   "fr": "À 30 ans, je pensais avoir le temps.\n\nÀ 47 ans, je sais que non.\n\nEnregistre, et choisis-en un pour demain.",
+   "en": "At 30, I thought I had time.\n\nAt 47, I know I didn’t.\n\nSave this, and pick one for tomorrow.",
+   "sr": "Sa 30 sam mislila da imam vremena.\n\nSa 47 znam da nisam.\n\nSačuvaj i izaberi jedno za sutra.",
+   "hu": "30 évesen azt hittem, van időm.\n\n47 évesen már tudom, hogy nem.\n\nMentsd el, és válassz egyet holnapra.",
+   "it": "A 30 anni pensavo di avere tempo.\n\nA 47 so che non è così.\n\nSalva, e scegline uno per domani.",
+   "pt-BR": "Aos 30, eu achava que tinha tempo.\n\nAos 47, sei que não.\n\nSalve, e escolha um pra amanhã.",
+   "el": "Στα 30 νόμιζα ότι είχα χρόνο.\n\nΣτα 47 ξέρω πως όχι.\n\nΑποθήκευσέ το και διάλεξε ένα για αύριο."
+  }
+ ]
+}

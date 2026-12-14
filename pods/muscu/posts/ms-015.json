@@ -41,10 +41,49 @@
    "source": "sa slide 2",
    "url": "https://www.tiktok.com/@muscusansmatos/photo/7643884689685613857",
    "slide": 2
+  },
+  "images/source/7642421113682660641/2.jpg": {
+   "source": "sa slide 2 (son programme de la semaine du 21/05, même planning)",
+   "url": "https://www.tiktok.com/@muscusansmatos/photo/7642421113682660641",
+   "slide": 2
   }
  },
- "notes": "Son programme de la semaine (21 k vues, 25/05/2026), 2 slides carrées sur fond crème (son planning du lundi au dimanche, sa fin). Ses slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses tailles : les jours en Anton, ses listes ligne par ligne dans une sans humaniste (Inter), ses nombres inchangés. Une slide ajoutée entre son planning et sa fin (2 sur 3, la slide Calyra) : « SUIS TES PROTÉINES » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli sur sa slide de fin vidée. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (14/12).",
+ "notes": "Son programme de la semaine (21 k vues, 25/05/2026), 2 slides carrées sur fond crème (son planning du lundi au dimanche, sa fin), précédées de sa slide noire « FAIS ÇA À LA MAISON >>>> » de son post du 21/05 qui ouvre le même planning (4 slides au moins). Ses slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses tailles : les jours en Anton, ses listes ligne par ligne dans une sans humaniste (Inter), ses nombres inchangés. Une slide ajoutée entre son planning et sa fin (2 sur 3, la slide Calyra) : « SUIS TES PROTÉINES » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli sur sa slide de fin vidée. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (14/12).",
  "slides": [
+  {
+   "image": "images/source/7642421113682660641/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      270,
+      455,
+      540,
+      105
+     ]
+    ],
+    "seuil": 60,
+    "dilate": 6
+   },
+   "blocs": [
+    {
+     "y": 533,
+     "taille": 63,
+     "couleur": "blanc",
+     "largeur": 1000,
+     "ombre": false,
+     "textes": {
+      "fr": "Fais ça à la maison",
+      "en": "Do this at home",
+      "sr": "Radi ovo kod kuće",
+      "hu": "Csináld ezt otthon",
+      "it": "Fai questo a casa",
+      "pt-BR": "Faz isso em casa",
+      "el": "Κάνε αυτό στο σπίτι"
+     }
+    }
+   ],
+   "fond": "images/fond/7642421113682660641/2.jpg"
+  },
   {
    "image": "images/source/7643884689685613857/1.jpg",
    "effacer": {

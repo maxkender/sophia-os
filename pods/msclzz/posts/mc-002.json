@@ -14,7 +14,8 @@
   "pt-BR": "Como fazer as pessoas amarem conversar com você",
   "es-419": "Cómo hacer que a la gente le encante hablar contigo",
   "pl": "Jak sprawić, żeby ludzie uwielbiali z tobą rozmawiać",
-  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali"
+  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali",
+  "tr": "İnsanların Seninle Konuşmayı Sevmesini Nasıl Sağlarsın"
  },
  "legendes": {
   "en": "Good conversations are about listening, not talking.\n\n#psychology #charisma #socialskills #communication #socialintelligence",
@@ -24,7 +25,8 @@
   "pt-BR": "Boas conversas são sobre ouvir, não sobre falar.\n\n#psicologia #carisma #habilidadessociais #comunicacao #comportamentohumano",
   "es-419": "Las buenas conversaciones se tratan de escuchar, no de hablar.\n\n#psicologia #carisma #habilidadessociales #comunicacion #comportamientohumano",
   "pl": "Dobra rozmowa to słuchanie, a nie mówienie.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozwojosobisty",
-  "cs": "Dobrý rozhovor je o naslouchání, ne o mluvení.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj"
+  "cs": "Dobrý rozhovor je o naslouchání, ne o mluvení.\n\n#psychologie #charisma #socialniinteligence #komunikace #osobnirozvoj",
+  "tr": "İyi sohbetler dinlemekle ilgilidir, konuşmakla değil.\n\n#psikoloji #karizma #sosyalbecerilar #iletisim #sosyalzeka"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -88,6 +90,9 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby si s tebou lidé {rádi povídali}"
+   },
+   "tr": {
+    "titre": "İnsanların {Seninle Konuşmayı Sevmesini} Nasıl Sağlarsın"
    }
   },
   {
@@ -173,7 +178,17 @@
      "[To, co to dělá, je přesně to, co lidi kazí, když se snaží vypadat zaujatě.]"
     ]
    },
-   "hauteur": 680
+   "hauteur": 680,
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Seninle on dakika geçiren biri, aylardır tanıdığı insanlardan bile sana daha yakın hisseder.",
+     "Üstelik kendin hakkında neredeyse hiç konuşmazsın.",
+     "Nedenini açıklayamazlar bile.",
+     "[Bunu yaptıran şey, insanların ilgili görünmeye çalışırken tam olarak berbat ettikleri şey.]"
+    ]
+   }
   },
   {
    "type": "etape",
@@ -274,7 +289,19 @@
      "Někdy se celý rozhovor schovává v jednom slově..."
     ]
    },
-   "hauteur": 570
+   "hauteur": 570,
+   "tr": {
+    "titre": "{CEVAP} TOPLAMAYI BIRAK",
+    "avant": [
+     "Sıkıcı bir sohbetin nasıl gittiğini bilirsin. Soru. Cevap. Sonraki soru. Cevap. Sonraki soru.",
+     "Aşırı kibar ve iş başvurusu formu doldurmak gibi hissettiriyor.",
+     "Sorun sorular değil."
+    ],
+    "apres": [
+     "{Her cevabın en güzel kısmını çöpe atıyorsun.}",
+     "Bazen bütün sohbet tek bir kelimenin içinde saklıdır..."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -383,7 +410,20 @@
      "Co řekneš dál, ho buď rozjede, nebo zabije."
     ]
    },
-   "hauteur": 520
+   "hauteur": 520,
+   "tr": {
+    "titre": "{HERKESİN ATLADIĞI} KELİME",
+    "avant": [
+     "Biri “geçen yıl neredeyse yurt dışına taşınıyordum” der. Herkes nereye diye sorar.",
+     "Yanlış kelime. Asıl kelime NEREDEYSE.",
+     "Bütün hayatını bırakmaya ramak kalmış ve bir şey onu durdurmuş. Hikâye bu.",
+     "Sen de sorarsın: “Seni ne durdurdu?”"
+    ],
+    "apres": [
+     "{Şimdi beklemediği bir sohbetin içinde.}",
+     "Sonra söylediğin şey onu ya yaşatır ya öldürür."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -492,7 +532,20 @@
      "{Splést se je zvláštně to nejlepší, co se může stát.}"
     ]
    },
-   "hauteur": 455
+   "hauteur": 455,
+   "tr": {
+    "titre": "İNSANLARIN {BERBAT ETTİĞİ} YER BURASI",
+    "avant": [
+     "Sana yeniden başlamaktan korktuğunu söylüyor.",
+     "İçgüdün başka bir soru atmak.",
+     "Atma. Sorgu havasına işte böyle dönüşür.",
+     "Onun yerine ona karşı çıkabileceği bir şey ver. “Kalmak daha cesurca bir karar gibi duruyor.”",
+     "Belki “evet” der. Belki “yok, yanlış anladın” der."
+    ],
+    "apres": [
+     "{Yanlış anlamak, garip biçimde olabilecek en iyi şey.}"
+    ]
+   }
   },
   {
    "type": "etape",
@@ -600,6 +653,19 @@
      "{Teď to stavíte spolu a přestane to připomínat práci.}",
      "Přimět někoho, aby se otevřel, je ale jen polovina."
     ]
+   },
+   "tr": {
+    "titre": "SENİ {DÜZELTMELERİNE} İZİN VER",
+    "avant": [
+     "Biri seni düzelttiğinde, gerçekte ne demek istediğini açıklamak zorunda kalır.",
+     "Herkese verdiği kısa versiyonu değil.",
+     "Gerçek olanı. Düşündüğü ama hiç yüksek sesle söylemediği şeyleri.",
+     "Zihnini okumaya çalışmıyorsun. Ona üzerinde çalışacağı bir şey veriyorsun."
+    ],
+    "apres": [
+     "{Şimdi ikiniz birlikte kuruyorsunuz ve artık iş gibi gelmiyor.}",
+     "Birini açmak işin yalnızca yarısı."
+    ]
    }
   },
   {
@@ -690,6 +756,17 @@
     "apres": [
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Teď i on dostane něco od tebe.}"
+    ]
+   },
+   "tr": {
+    "titre": "{GERİ BİR ŞEY} VER",
+    "avant": [
+     "Diğer yarısı, giderken yanında götürdüğü şey.",
+     "Tuhaf bir bilgi. Hiç duymadığı bir hikâye. “Dur, gerçekten mi?” dedirten bir şey."
+    ],
+    "apres": [
+     "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
+     "{Şimdi o da senden bir şey alıyor.}"
     ]
    }
   },
@@ -792,7 +869,19 @@
      "{Ať se lidi mají rádi, když mluví s tebou.}"
     ]
    },
-   "hauteur": 640
+   "hauteur": 640,
+   "tr": {
+    "titre": "{GERÇEKTEN ÖNEMLİ} OLAN KISIM",
+    "avant": [
+     "Kimse senin iyi sorularını sayarak ayrılmaz.",
+     "Seninle konuşmanın nasıl hissettirdiğini hatırlar.",
+     "Atlayacakları şeyi yakaladın. Derine inmesine izin verdin. Karşılığında bir şey verdin."
+    ],
+    "apres": [
+     "Çılgın hikâyelere ya da büyük bir kişiliğe ihtiyacın yok.",
+     "{İnsanlar seninle konuşurken kendi olmaktan hoşlansın.}"
+    ]
+   }
   }
  ]
 }

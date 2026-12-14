@@ -3988,8 +3988,12 @@ export const fr = {
       tribus: {
         titre: "Tribus",
         description:
-          "Les labels d'une même appli qui se passeront leurs patates chaudes dans les langues que leur label n'a pas, et les sens fermés entre deux labels. Rien ne lit encore ces réglages : la réservation des patates reste dans le label du contenu, et ne lira que les tribus actives.",
+          "Les labels qui se passeront leurs patates chaudes dans les langues que leur label n'a pas, d'une même appli ou cross-app, et les sens fermés entre deux labels. Rien ne lit encore ces réglages : la réservation des patates reste dans le label du contenu, et ne lira que les tribus actives.",
         appli: "Appli",
+        appliDe: "Appli de la tribu {{nom}}",
+        crossApp: "Cross-app (toutes les applis)",
+        horsAppli: "{{n}} label(s) ne servent pas {{appli}} : {{noms}}. Passe la tribu en cross-app ou retire-les.",
+        ajouterChoixCross: "Ajouter un label…",
         active: "Active",
         proposee: "Proposée",
         activerCourt: "Active",
@@ -4034,9 +4038,9 @@ export const fr = {
         nouvelle: {
           titre: "Nouvelle tribu",
           nom: "Nom de la tribu",
-          appli: "Appli…",
+          appli: "Cross-app (toutes les applis)",
           creer: "Créer",
-          aide: "Une appli par tribu : les patates partent avec l'appli du compte qui les poste.",
+          aide: "Sans appli, la tribu est cross-app. Une patate part toujours avec l'appli du compte qui la poste.",
         },
         matrice: {
           titre: "Qui poste quoi dans la tribu",

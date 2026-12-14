@@ -1,5 +1,5 @@
 // BLEO — tribus de labels et sens fermés (migration 1098), réglés sur /admin/bleo/tribus.
-// Une tribu groupe des labels d'une même appli qui se passent leurs patates chaudes ; un sens
+// Une tribu groupe des labels qui se passent leurs patates chaudes, d'une appli ou cross-app (1100) ; un sens
 // fermé (source → receveur) interdit aux comptes du receveur de poster les contenus de la source.
 // Rien ne lit encore ces tables : la réservation des patates reste dans le label du contenu.
 
@@ -8,7 +8,8 @@ import { supabase } from "@/lib/supabase/client";
 export interface Tribu {
   id: string;
   nom: string;
-  application_id: string;
+  /** L'appli de la tribu ; null = cross-app (1100), ouverte aux labels de toutes les applis. */
+  application_id: string | null;
   active: boolean;
   /** L'emoji qui représente la tribu (1099) ; null = aucun. */
   emoji: string | null;
@@ -81,12 +82,12 @@ export async function listerApplications(): Promise<Application[]> {
   return (data ?? []) as Application[];
 }
 
-export async function creerTribu(nom: string, applicationId: string, emoji: string | null = null): Promise<void> {
+export async function creerTribu(nom: string, applicationId: string | null, emoji: string | null = null): Promise<void> {
   const { error } = await supabase.from("bleo_tribus").insert({ nom: nom.trim(), application_id: applicationId, emoji });
   if (error) throw error;
 }
 
-export async function modifierTribu(id: string, changement: Partial<Pick<Tribu, "nom" | "active" | "emoji">>): Promise<void> {
+export async function modifierTribu(id: string, changement: Partial<Pick<Tribu, "nom" | "active" | "emoji" | "application_id">>): Promise<void> {
   const { error } = await supabase.from("bleo_tribus").update(changement).eq("id", id);
   if (error) throw error;
 }
@@ -132,6 +133,11 @@ export async function rouvrirSens(sourceId: string, receveurId: string): Promise
     .eq("label_source_id", sourceId)
     .eq("label_receveur_id", receveurId);
   if (error) throw error;
+}
+
+/** Un label entre dans une tribu cross-app (appli null), ou dans une tribu d'une appli qu'il sert. */
+export function entreDansTribu(label: Pick<LabelTribu, "applications">, appliSlug: string | null): boolean {
+  return appliSlug == null || label.applications.includes(appliSlug);
 }
 
 /** Des emojis proposés pour une tribu ; on peut aussi en taper un autre. */

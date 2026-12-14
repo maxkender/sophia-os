@@ -138,10 +138,10 @@ Rien à construire. Un créneau promis dont le deck n'est pas prêt n'est pas se
 
 ### 3.5 Les tribus (plus tard)
 
-Un contenu chaud de texte + banque devient candidat sur les comptes des autres labels de sa tribu, seulement dans les langues que son label n'a pas (jamais dans une langue déjà servie : 5,1 % de 25 k), avec sa valeur × 0,8 (transfert mesuré entre labels : r × 0,82). Même appli obligatoire : le deck est cuisiné pour l'appli du compte. Pour un livré, la même règle vaut dans les langues de son podz que son label n'a pas.
+Un contenu chaud de texte + banque devient candidat sur les comptes des autres labels de sa tribu, seulement dans les langues que son label n'a pas (jamais dans une langue déjà servie : 5,1 % de 25 k), avec sa valeur × 0,8 (transfert mesuré entre labels : r × 0,82). La patate part avec l'appli du compte qui la poste : le deck est cuisiné pour cette appli, et un contenu d'une autre appli doit y être éligible (`contenu_pertinences`). Une tribu peut être cross-app (1100, décision d'Adrien du 14/12). Pour un livré, la même règle vaut dans les langues de son podz que son label n'a pas.
 
 **Les données et la page existent (1098, 14/12)** ; rien ne les lit encore. Page `/admin/bleo/tribus` (admin) :
-- `bleo_tribus` : nom, appli, emoji (1099), `active` (une tribu proposée n'est pas lue). La coupe du 14/12 (appli + genre, 5 tribus, 64 labels) y est posée en tribus proposées, à corriger puis activer.
+- `bleo_tribus` : nom, appli (vide = cross-app, 1100 ; avec une appli, seuls les labels qui la servent entrent), emoji (1099), `active` (une tribu non active n'est pas lue). La coupe proposée du 14/12 a été retirée (1100) : Adrien fait les tribus à la main.
 - `bleo_tribu_labels` : un label dans une seule tribu ; `envoie` (ses patates partent vers la tribu) et `recoit` (ses comptes postent celles de la tribu). `recoit` vide = automatique : un label 100 % podz (`labels_100_podz`) ne reçoit pas, ses comptes jugent son podz (règle d'Adrien, 14/12).
 - `bleo_label_fermetures` : un sens fermé, tribu ou pas. (source, receveur) = les comptes du receveur ne postent jamais les contenus de la source ; l'autre sens reste ouvert.
 

@@ -22,7 +22,7 @@
 --    psycho → une ligne (source X, receveur psycho).
 -- 4. `bleo_tribus_labels()` : ce que la page affiche pour chaque label (appli servie, comptes
 --    actifs, langues, 100 % podz, tribu, réception effective). Admin seulement.
--- 5. La coupe proposée le 14/12 (appli + genre, calculée sur le plan du 14/12), en tribus
+-- 5. (Retirée par 1100 : Adrien fait les tribus à la main.) La coupe proposée le 14/12 (appli + genre, calculée sur le plan du 14/12), en tribus
 --    PROPOSÉES (active = false) : Adrien la corrige et l'active sur la page. Hors tribu : les
 --    labels à deux applis (tracey, corpse_sophia_art, ascent_sophia_art) et les autres labels.
 --

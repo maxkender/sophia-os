@@ -32,7 +32,17 @@
     "sr": "Kad te testira, reci ovo.",
     "pt-BR": "Quando ela te testar, diga isso.",
     "sk": "Keď ťa testuje, povedz toto.",
-    "es": "Cuando te ponga a prueba, di esto."
+    "es": "Cuando te ponga a prueba, di esto.",
+    "de": "Wenn sie dich testet, sag das.",
+    "cs": "Když tě zkouší, řekni tohle.",
+    "lv": "Kad viņa tevi pārbauda, saki šo.",
+    "pl": "Gdy cię testuje, powiedz to.",
+    "hr": "Kad te testira, reci ovo.",
+    "lt": "Kai ji tave tikrina, sakyk tai.",
+    "fr": "Quand elle te teste, dis ça.",
+    "fi": "Kun hän testaa sinua, sano tämä.",
+    "bg": "Когато тя те тества, кажи това.",
+    "sv": "När hon testar dig, säg det här."
   },
   "legendes": {
     "en": "#datingadvice #adviceformen #flirting ",
@@ -43,7 +53,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -74,6 +94,36 @@
       },
       "es": {
         "titre": "CUANDO TE\nPONGA A PRUEBA,\nDI ESTO."
+      },
+      "de": {
+        "titre": "WENN SIE DICH\nTESTET, SAG\nDAS."
+      },
+      "cs": {
+        "titre": "KDYŽ TĚ\nZKOUŠÍ,\nŘEKNI TOHLE."
+      },
+      "lv": {
+        "titre": "KAD VIŅA TEVI\nPĀRBAUDA,\nSAKI ŠO."
+      },
+      "pl": {
+        "titre": "GDY CIĘ\nTESTUJE,\nPOWIEDZ TO."
+      },
+      "hr": {
+        "titre": "KAD TE\nTESTIRA,\nREČI OVO."
+      },
+      "lt": {
+        "titre": "KAI JI\nTAVE TIKRINA,\nSAKYK TAI."
+      },
+      "fr": {
+        "titre": "QUAND ELLE\nTE TESTE,\nDIS ÇA."
+      },
+      "fi": {
+        "titre": "KUN HÄN\nTESTAA SINUA,\nSANO TÄMÄ."
+      },
+      "bg": {
+        "titre": "КОГАТО ТЯ\nТЕ ТЕСТВА,\nКАЖИ ТОВА."
+      },
+      "sv": {
+        "titre": "NÄR HON\nTESTAR DIG,\nSÄG DET HÄR."
       }
     },
     {
@@ -140,6 +190,76 @@
           "**Ella dice:**\n“Llegas tarde.”",
           "**Tú dices:**\n“Sí. Perdona. La primera copa la pago yo.”"
         ]
+      },
+      "de": {
+        "titre": "Wenn sie sagt, du kommst zu spät.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Du bist spät dran.“",
+          "**Du sagst:**\n„Stimmt. Tut mir leid.\nDer erste Drink geht auf mich.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když říká, že jdeš pozdě.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Jdeš pozdě.“",
+          "**Ty řekneš:**\n„Jo. Promiň.\nPrvní drink platím já.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka, ka tu kavē.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Tu kavē.”",
+          "**Tu saki:**\n„Jā. Piedod.\nPirmais dzēriens uz mana rēķina.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy mówi, że się spóźniłeś.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Spóźniłeś się.”",
+          "**Ty mówisz:**\n„Tak. Przepraszam.\nPierwszy drink na mój koszt.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad kaže da kasniš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Kasniš.”",
+          "**Ti kažeš:**\n„Kasnim. Oprosti.\nPrvo piće je na meni.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji sako, kad vėluoji.",
+        "paragraphes": [
+          "**Ji sako:**\n„Tu vėluoji.”",
+          "**Tu sakai:**\n„Taip. Atsiprašau.\nPirmas gėrimas mano.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle dit que tu es en retard.",
+        "paragraphes": [
+          "**Elle dit :**\n« Tu es en retard. »",
+          "**Tu dis :**\n« Oui. Désolé.\nLe premier verre est pour moi. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän sanoo sinun olevan myöhässä.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Olet myöhässä.”",
+          "**Sinä sanot:**\n”Olen. Anteeksi.\nEnsimmäinen juoma on minun.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато казва, че закъсняваш.",
+        "paragraphes": [
+          "**Тя казва:**\n„Закъсня.”",
+          "**Ти казваш:**\n„Да. Съжалявам.\nПървата напитка е от мен.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon säger att du är sen.",
+        "paragraphes": [
+          "**Hon säger:**\n”Du är sen.”",
+          "**Du säger:**\n”Det är jag. Förlåt.\nFörsta drinken bjuder jag på.”"
+        ]
       }
     },
     {
@@ -205,6 +325,76 @@
         "paragraphes": [
           "**Ella dice:**\n“Ese chiste ha sido terrible.”",
           "**Tú dices:**\n“Y aun así te has reído. Las pruebas son claras.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie sagt, dein Witz war schlecht.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Der Witz war schrecklich.“",
+          "**Du sagst:**\n„Und doch hast du gelacht.\nDie Beweislage ist klar.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když říká, že tvůj vtip byl špatný.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Ten vtip byl příšerný.“",
+          "**Ty řekneš:**\n„A přesto ses smála.\nDůkazy jsou jasné.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka, ka tavs joks bija slikts.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Tas joks bija briesmīgs.”",
+          "**Tu saki:**\n„Un tomēr tu smējies.\nPierādījumi ir skaidri.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy mówi, że twój żart był kiepski.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Ten żart był okropny.”",
+          "**Ty mówisz:**\n„A jednak się śmiałaś.\nDowody są jasne.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad kaže da je tvoja šala bila loša.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ta šala je bila užasna.”",
+          "**Ti kažeš:**\n„A ipak si se nasmijala.\nDokazi su jasni.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji sako, kad tavo pokštas buvo prastas.",
+        "paragraphes": [
+          "**Ji sako:**\n„Tas pokštas buvo siaubingas.”",
+          "**Tu sakai:**\n„Ir vis dėlto tu juokeisi.\nĮrodymai aiškūs.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle dit que ta blague était nulle.",
+        "paragraphes": [
+          "**Elle dit :**\n« Cette blague était nulle. »",
+          "**Tu dis :**\n« Et pourtant tu as ri.\nLes preuves sont claires. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän sanoo vitsisi olleen huono.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Tuo vitsi oli kamala.”",
+          "**Sinä sanot:**\n”Ja silti naurahdit.\nNäyttö on selvä.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато казва, че шегата ти е била лоша.",
+        "paragraphes": [
+          "**Тя казва:**\n„Тази шега беше ужасна.”",
+          "**Ти казваш:**\n„И все пак се засмя.\nДоказателствата са ясни.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon säger att ditt skämt var dåligt.",
+        "paragraphes": [
+          "**Hon säger:**\n”Det där skämtet var hemskt.”",
+          "**Du säger:**\n”Och ändå skrattade du.\nBevisen är tydliga.”"
         ]
       }
     },
@@ -300,6 +490,106 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "de": {
+        "titre": "Wenn sie fragt, worauf du stehst.",
+        "avant": [
+          "**Sie sagt:** „Und, worauf stehst du so?“",
+          "**Du sagst:** „Landschaften. Von El Greco gibt\nes nur zwei. Das ist eine.“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Když se ptá, co tě baví.",
+        "avant": [
+          "**Ona řekne:** „Tak co tě baví?“",
+          "**Ty řekneš:** „Krajiny. Z El Greca se\nzachovaly jen dvě.\nTohle je jedna z nich.“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa jautā, kas tevi interesē.",
+        "avant": [
+          "**Viņa saka:** „Un kas tevi interesē?”",
+          "**Tu saki:** „Ainavas. No Greko saglabājušās\ntikai divas. Šī ir viena no tām.”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Gdy pyta, co cię kręci.",
+        "avant": [
+          "**Ona mówi:** „No to co cię kręci?”",
+          "**Ty mówisz:** „Pejzaże. Z El Greca zachowały\nsię tylko dwa. To jeden z nich.”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Kad pita što te zanima.",
+        "avant": [
+          "**Ona kaže:** „Pa što te zanima?”",
+          "**Ti kažeš:** „Pejzaži. Od El Greca su\nostala samo dva. Ovo je jedan.”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji klausia, kuo domiesi.",
+        "avant": [
+          "**Ji sako:** „Tai kuo tu domiesi?”",
+          "**Tu sakai:** „Peizažais. Iš El Greko išliko\ntik du. Šis yra vienas iš jų.”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle demande ce que tu aimes.",
+        "avant": [
+          "**Elle dit :** « Alors, tu aimes quoi ? »",
+          "**Tu dis :** « Les paysages. Il n'en reste que\ndeux d'El Greco. En voici un. »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän kysyy, mistä pidät.",
+        "avant": [
+          "**Hän sanoo:** ”Mistä sinä oikein pidät?”",
+          "**Sinä sanot:** ”Maisemista. El Grecolta\non vain kaksi. Tämä on yksi.”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina."
+        ]
+      },
+      "bg": {
+        "titre": "Когато пита какво те интересува.",
+        "avant": [
+          "**Тя казва:** „И с какво се интересуваш?”",
+          "**Ти казваш:** „Пейзажи. От Ел Греко има\nсамо два. Това е един.”"
+        ],
+        "apres": [
+          "Уча по една картина на ден в Artura и винаги имам история."
+        ]
+      },
+      "sv": {
+        "titre": "När hon frågar vad du gillar.",
+        "avant": [
+          "**Hon säger:** ”Så vad gillar du?”",
+          "**Du säger:** ”Landskap. Bara två av\nEl Greco finns kvar.\nDet här är ett av dem.”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -365,6 +655,76 @@
         "paragraphes": [
           "**Ella dice:**\n“Mi ex hacía eso.”",
           "**Tú dices:**\n“Entonces estoy en buena compañía. O mala. Tú dime.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie ihren Ex erwähnt.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Mein Ex hat das auch gemacht.“",
+          "**Du sagst:**\n„Dann bin ich in guter Gesellschaft.\nOder schlechter. Sag du es mir.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když zmíní bývalého.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Můj bývalý tohle dělal.“",
+          "**Ty řekneš:**\n„Tak jsem v dobré společnosti.\nNebo ve špatné. Ty mi řekni.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa piemin bijušo.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Mans bijušais tā darīja.”",
+          "**Tu saki:**\n„Tad esmu labā sabiedrībā.\nVai sliktā. Pasaki tu.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy wspomina o byłym.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Mój były tak robił.”",
+          "**Ty mówisz:**\n„To jestem w dobrym towarzystwie.\nAlbo w złym. Ty mi powiedz.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad spomene bivšeg.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Moj bivši je to radio.”",
+          "**Ti kažeš:**\n„Onda sam u dobrom društvu.\nIli lošem. Ti reci.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji mini buvusįjį.",
+        "paragraphes": [
+          "**Ji sako:**\n„Mano buvęs taip darydavo.”",
+          "**Tu sakai:**\n„Tada esu geroje kompanijoje.\nAr blogoje. Pasakyk tu.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle parle de son ex.",
+        "paragraphes": [
+          "**Elle dit :**\n« Mon ex faisait ça. »",
+          "**Tu dis :**\n« Alors je suis en bonne compagnie.\nOu en mauvaise. À toi de me dire. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän mainitsee exänsä.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Exäni teki noin.”",
+          "**Sinä sanot:**\n”Sitten olen hyvässä seurassa.\nTai huonossa. Sano sinä.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато спомене бившия си.",
+        "paragraphes": [
+          "**Тя казва:**\n„Бившият ми правеше така.”",
+          "**Ти казваш:**\n„Тогава съм в добра компания.\nИли в лоша. Ти ми кажи.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon nämner sin före detta.",
+        "paragraphes": [
+          "**Hon säger:**\n”Min före detta brukade göra så.”",
+          "**Du säger:**\n”Då är jag i gott sällskap.\nEller dåligt. Säg du.”"
         ]
       }
     },
@@ -432,6 +792,76 @@
           "**Ella dice:**\n“¿Por qué sigues soltero?”",
           "**Tú dices:**\n“Estaba esperando a alguien que valiera la pena.”"
         ]
+      },
+      "de": {
+        "titre": "Wenn sie fragt, warum du Single bist.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Warum bist du noch Single?“",
+          "**Du sagst:**\n„Ich habe auf jemanden gewartet,\nder die Mühe wert ist.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když se ptá, proč jsi sám.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Proč jsi pořád sám?“",
+          "**Ty řekneš:**\n„Čekal jsem na někoho,\nkdo za to stojí.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa jautā, kāpēc esi viens.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Kāpēc tu joprojām esi viens?”",
+          "**Tu saki:**\n„Es gaidīju kādu,\nkas ir pūļu vērta.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy pyta, czemu jesteś sam.",
+        "paragraphes": [
+          "**Ona mówi:**\n„Czemu nadal jesteś sam?”",
+          "**Ty mówisz:**\n„Czekałem na kogoś,\nkto jest wart zachodu.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad pita zašto si sam.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Zašto si još sam?”",
+          "**Ti kažeš:**\n„Čekao sam nekoga\ntko vrijedi truda.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji klausia, kodėl esi vienas.",
+        "paragraphes": [
+          "**Ji sako:**\n„Kodėl vis dar vienas?”",
+          "**Tu sakai:**\n„Laukiau kažkokios,\nkuri verta pastangų.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle te demande pourquoi.",
+        "paragraphes": [
+          "**Elle dit :**\n« Pourquoi es-tu encore célibataire ? »",
+          "**Tu dis :**\n« J'attendais quelqu'un\nqui en vaille la peine. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän kysyy, miksi olet sinkku.",
+        "paragraphes": [
+          "**Hän sanoo:**\n”Miksi olet yhä sinkku?”",
+          "**Sinä sanot:**\n”Odotin jotakuta,\njoka on vaivan arvoinen.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато пита защо си сам.",
+        "paragraphes": [
+          "**Тя казва:**\n„Защо още си сам?”",
+          "**Ти казваш:**\n„Чаках някоя,\nкоято си струва усилието.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon frågar varför du är singel.",
+        "paragraphes": [
+          "**Hon säger:**\n”Varför är du fortfarande singel?”",
+          "**Du säger:**\n”Jag väntade på någon\nsom var värd besväret.”"
+        ]
       }
     },
     {
@@ -498,6 +928,76 @@
           "No quiere ganarte. Quiere ver quién eres.",
           "**Un niño se pone nervioso.**\n**Un hombre sigue siendo él.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Sie will dich nicht schlagen.\nSie will sehen, wer du bist.",
+          "**Ein Junge wird nervös.**\n**Ein Mann bleibt er selbst.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Nesnaží se tě porazit.\nChce vidět, kdo jsi.",
+          "**Kluk znervózní.**\n**Muž zůstane sám sebou.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Viņa necenšas tevi uzvarēt.\nViņa grib redzēt, kas tu esi.",
+          "**Zēns sanervozējas.**\n**Vīrs paliek pats.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Nie próbuje cię pokonać.\nChce zobaczyć, kim jesteś.",
+          "**Chłopiec się denerwuje.**\n**Mężczyzna pozostaje sobą.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne pokušava te pobijediti.\nŽeli vidjeti tko si.",
+          "**Dječak se uznemiri.**\n**Muškarac ostaje svoj.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Ji nesistengia tavęs nugalėti.\nJi nori pamatyti, kas esi.",
+          "**Berniukas sunerimsta.**\n**Vyras lieka savimi.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Elle n'essaie pas de te battre.\nElle veut voir qui tu es.",
+          "**Un garçon s'énerve.**\n**Un homme reste lui-même.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Hän ei yritä voittaa sinua.\nHän haluaa nähdä, kuka olet.",
+          "**Poika hermostuu.**\n**Mies pysyy omana itsenään.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Тя не се опитва да те победи.\nТя иска да види кой си.",
+          "**Момчето се изнервя.**\n**Мъжът остава себе си.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Hon försöker inte besegra dig.\nHon vill se vem du är.",
+          "**En pojke blir nervös.**\n**En man förblir sig själv.**"
+        ]
       }
     },
     {
@@ -545,6 +1045,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

@@ -8670,6 +8670,9 @@ export const fr = {
       nettoyageFalPremierAide: "Défaut. fal-ai/image-editing/text-removal → flux-kontext-apps/text-removal.",
       nettoyageReplicatePremier: "Replicate en premier (Fal en secours)",
       nettoyageReplicatePremierAide: "flux-kontext-apps/text-removal → fal-ai/image-editing/text-removal.",
+      nettoyageKontext: "Import : Kontext rapide en premier",
+      nettoyageKontextAide:
+        "prunaai/flux-kontext-fast, ≈ 0,01 $ l'image au lieu de 0,04 $. Gardé seulement si l'image reste proche de l'original (écart ≤ 25 sur 255) ; sinon le provider principal ci-dessous reprend la slide.",
       scoring: "Scoring & exploration",
       ewma: "EWMA α (comptes)",
       regularisation: "Régularisation k",
@@ -10150,6 +10153,7 @@ export const fr = {
       echec: "Échec — voir le message",
     },
     nettoyageEtapes: {
+      kontextRapide: "Kontext rapide",
       textRemoval: "Fal text-removal",
       replicateTextRemoval: "Replicate text-removal (fallback)",
       effaceurLama: "Effaceur (Gemini + LaMa)",

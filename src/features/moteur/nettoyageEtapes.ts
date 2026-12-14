@@ -1,5 +1,6 @@
 /** Étapes du pipeline de nettoyage (miroir du backend). */
 export type EtapeNettoyageId =
+  | "kontext_rapide"
   | "text_removal"
   | "replicate_text_removal"
   | "effaceur_lama"
@@ -9,7 +10,7 @@ export type EtapeNettoyageId =
 
 export type StatutEtape = "encours" | "ok" | "echec" | "saute" | "attente";
 
-export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama";
+export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama" | "kontext_rapide";
 
 /** Qui tourne en premier dans cleanImage (réglage `nettoyage.provider_principal`). */
 export type ProviderNettoyage = "fal" | "replicate";

@@ -1,0 +1,3267 @@
+{
+ "id": "ik-014",
+ "format": "remake",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0a5113ad-a0d4-43a5-ba49-9eaf27741341",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+  "vues": 2000000,
+  "publie_le": "2026-10-12",
+  "accroche": "ARE YOU AN ENDOMORPH?"
+ },
+ "titre": {
+  "en": "are you an endomorph? (lean plan)",
+  "hu": "endomorf vagy? (szálkásító terv)",
+  "sr": "da li si endomorf? (plan za definiciju)",
+  "it": "sei endomorfa? (piano per definirti)",
+  "ro": "ai corp de endomorf? (plan de definire)",
+  "pt-BR": "você é endomorfa? (plano para secar)",
+  "tr": "endomorf musun? (sıkılaşma planı)"
+ },
+ "legendes": {
+  "en": "take the wrist test first 💗 then the 4-day plan and what to eat to stay full. save it for monday\n\n#gymtok #gymgirl #endomorph #fitness #workoutplan",
+  "hu": "először a csuklóteszt 💗 aztán a 4 napos terv és hogy mit egyél, hogy jóllakott maradj. mentsd el hétfőre\n\n#fitness #edzés #endomorf #edzésterv #konditerem",
+  "sr": "prvo test zgloba 💗 pa plan od 4 dana i šta da jedeš da ostaneš sita. sačuvaj za ponedeljak\n\n#fitnes #trening #teretana #endomorf #plantreninga",
+  "it": "prima il test del polso 💗 poi il piano di 4 giorni e cosa mangiare per restare sazia. salvalo per lunedì\n\n#fitness #palestra #endomorfa #schedadallenamento #gymgirl",
+  "ro": "întâi testul încheieturii 💗 apoi planul de 4 zile și ce să mănânci ca să rămâi sătulă. salvează-l pentru luni\n\n#fitness #sala #endomorf #antrenament #gymgirl",
+  "pt-BR": "primeiro o teste do pulso 💗 depois o plano de 4 dias e o que comer pra ficar saciada. salva pra segunda\n\n#academia #treino #endomorfa #fitness #gymgirl",
+  "tr": "önce bilek testi 💗 sonra 4 günlük plan ve tok kalmak için ne yemeli. pazartesi için kaydet\n\n#fitness #spor #endomorf #antrenmanprogramı #gymgirl"
+ },
+ "musique": {
+  "titre": "Say It Right",
+  "url": "https://www.tiktok.com/music/say-it-right-6888701599418419201"
+ },
+ "notes": "Déclinaison G1 d'ik-009 (« are you an endomorph? (lean plan) », titre mot pour mot), famille #1 de la boîte du 14/12. Ses slides : le post de @tipsconlorena « IDENTIFICA TU TIPO DE CUERPO » (plan endomorphe, 951 k vues, 14/10, 9 slides en 3:4), refait sans IA : couverture (« ARE YOU AN ENDOMORPH? » comme son parent), test du poignet, profil endomorphe, que manger, 4 jours d'exercices ; sa slide de pub (une autre appli de musculation, son personnage qui montre son téléphone) devenue la slide Calyra en 5e, juste après sa slide nutrition. Ses dessins, cartes, photos de repas et séries gardés au pixel ; ses textes réécrits dans ses polices (Playfair, italique DM Serif, Nunito Sans), mesurés sur ses pixels.",
+ "images": {
+  "images/source/7696607788142742806/1.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 1
+  },
+  "images/source/7696607788142742806/2.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 2
+  },
+  "images/source/7696607788142742806/3.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 3
+  },
+  "images/source/7696607788142742806/4.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 4
+  },
+  "images/source/7696607788142742806/9.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 9
+  },
+  "images/source/7696607788142742806/5.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 5
+  },
+  "images/source/7696607788142742806/6.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 6
+  },
+  "images/source/7696607788142742806/7.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 7
+  },
+  "images/source/7696607788142742806/8.jpg": {
+   "source": "@tipsconlorena",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7696607788142742806/1.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      30,
+      62,
+      1020,
+      250
+     ],
+     "lisse": true
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "box": [
+      146,
+      73,
+      791,
+      105
+     ],
+     "ecrit": [
+      30,
+      79,
+      1020,
+      158
+     ],
+     "police": "playfair",
+     "taille": 120.1,
+     "etroit": 0.835,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      77,
+      181,
+      934,
+      108
+     ],
+     "ecrit": [
+      30,
+      192,
+      1020,
+      163
+     ],
+     "police": "playfair",
+     "taille": 124.3,
+     "etroit": 0.839,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "box": [
+      72,
+      1293,
+      245,
+      42
+     ],
+     "ecrit": [
+      50,
+      1301,
+      270,
+      48
+     ],
+     "police": "playfair-gras",
+     "taille": 34.7,
+     "etroit": 0.929,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.06,
+     "lisse": true
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "box": [
+      422,
+      1293,
+      244,
+      42
+     ],
+     "ecrit": [
+      410,
+      1301,
+      270,
+      48
+     ],
+     "police": "playfair-gras",
+     "taille": 34.7,
+     "etroit": 0.907,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.06,
+     "lisse": true
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "box": [
+      773,
+      1293,
+      245,
+      42
+     ],
+     "ecrit": [
+      765,
+      1301,
+      270,
+      48
+     ],
+     "police": "playfair-gras",
+     "taille": 34.7,
+     "etroit": 0.913,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.06,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t1": "ARE YOU AN",
+    "t2": "{ENDOMORPH}?",
+    "e1": "ECTOMORPH",
+    "e2": "MESOMORPH",
+    "e3": "ENDOMORPH"
+   },
+   "hu": {
+    "t1": "TE IS",
+    "t2": "{ENDOMORF} VAGY?",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF"
+   },
+   "sr": {
+    "t1": "DA LI SI",
+    "t2": "{ENDOMORF}?",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF"
+   },
+   "it": {
+    "t1": "SEI",
+    "t2": "{ENDOMORFA}?",
+    "e1": "ECTOMORFA",
+    "e2": "MESOMORFA",
+    "e3": "ENDOMORFA"
+   },
+   "ro": {
+    "t1": "AI CORP DE",
+    "t2": "{ENDOMORF}?",
+    "e1": "ECTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF"
+   },
+   "pt-BR": {
+    "t1": "VOCÊ É",
+    "t2": "{ENDOMORFA}?",
+    "e1": "ECTOMORFA",
+    "e2": "MESOMORFA",
+    "e3": "ENDOMORFA"
+   },
+   "tr": {
+    "t1": "SEN DE",
+    "t2": "{ENDOMORF} MUSUN?",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/2.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      275,
+      58,
+      556,
+      34
+     ],
+     "ecrit": [
+      262,
+      66,
+      556,
+      36
+     ],
+     "police": "nunito",
+     "taille": 24.7,
+     "etroit": 0.858,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      40,
+      126,
+      1000,
+      150
+     ],
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      54,
+      129,
+      978,
+      139
+     ],
+     "ecrit": [
+      30,
+      147,
+      1020,
+      203
+     ],
+     "police": "playfair",
+     "taille": 155.4,
+     "etroit": 0.767,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      52,
+      281,
+      979,
+      56
+     ],
+     "ecrit": [
+      30,
+      293,
+      1020,
+      54
+     ],
+     "police": "playfair-normal",
+     "taille": 39.2,
+     "etroit": 0.875,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "box": [
+      70,
+      1173,
+      272,
+      52
+     ],
+     "ecrit": [
+      70,
+      1181,
+      272,
+      65
+     ],
+     "police": "playfair-gras",
+     "taille": 48,
+     "etroit": 0.806,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "box": [
+      409,
+      1174,
+      270,
+      51
+     ],
+     "ecrit": [
+      408,
+      1182,
+      272,
+      64
+     ],
+     "police": "playfair-gras",
+     "taille": 46.7,
+     "etroit": 0.805,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "box": [
+      744,
+      1174,
+      275,
+      51
+     ],
+     "ecrit": [
+      745,
+      1182,
+      272,
+      64
+     ],
+     "police": "playfair-gras",
+     "taille": 46.7,
+     "etroit": 0.823,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      115,
+      1233,
+      184,
+      55
+     ],
+     "ecrit": [
+      72,
+      1243,
+      268,
+      55
+     ],
+     "police": "playfair-normal",
+     "taille": 39.8,
+     "etroit": 0.898,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      431,
+      1235,
+      227,
+      53
+     ],
+     "ecrit": [
+      410,
+      1244,
+      268,
+      53
+     ],
+     "police": "playfair-normal",
+     "taille": 38.5,
+     "etroit": 0.884,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      796,
+      1233,
+      162,
+      55
+     ],
+     "ecrit": [
+      747,
+      1243,
+      268,
+      54
+     ],
+     "police": "playfair-normal",
+     "taille": 39.4,
+     "etroit": 0.897,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "START WITH A 5-SECOND TEST",
+    "t": "Grab your {wrist}",
+    "s": "thumb and middle finger around it, right where you’d wear a watch",
+    "e1": "ECTOMORPH",
+    "e2": "MESOMORPH",
+    "e3": "ENDOMORPH",
+    "d1": "they overlap",
+    "d2": "they just touch",
+    "d3": "they don’t meet"
+   },
+   "hu": {
+    "h": "KEZDD EGY 5 MÁSODPERCES TESZTTEL",
+    "t": "Fogd meg a {csuklód}",
+    "s": "hüvelyk- és középujjal körbe, ott, ahol az órát hordanád",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF",
+    "d1": "átfedik egymást",
+    "d2": "épp összeérnek",
+    "d3": "nem érnek össze"
+   },
+   "sr": {
+    "h": "POČNI TESTOM OD 5 SEKUNDI",
+    "t": "Obuhvati {zglob}",
+    "s": "palcem i srednjim prstom, tačno gde bi nosila sat",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF",
+    "d1": "preklapaju se",
+    "d2": "jedva se dodiruju",
+    "d3": "ne dodiruju se"
+   },
+   "it": {
+    "h": "INIZIA CON UN TEST DI 5 SECONDI",
+    "t": "Stringi il {polso}",
+    "s": "pollice e medio intorno, proprio dove porteresti l’orologio",
+    "e1": "ECTOMORFA",
+    "e2": "MESOMORFA",
+    "e3": "ENDOMORFA",
+    "d1": "si sovrappongono",
+    "d2": "si toccano appena",
+    "d3": "non si toccano"
+   },
+   "ro": {
+    "h": "ÎNCEPE CU UN TEST DE 5 SECUNDE",
+    "t": "Prinde-ți {încheietura}",
+    "s": "cu degetul mare și cel mijlociu, chiar unde ai purta ceasul",
+    "e1": "ECTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF",
+    "d1": "se suprapun",
+    "d2": "abia se ating",
+    "d3": "nu se ating"
+   },
+   "pt-BR": {
+    "h": "COMECE COM UM TESTE DE 5 SEGUNDOS",
+    "t": "Segure o {pulso}",
+    "s": "polegar e dedo médio em volta, bem onde você usaria o relógio",
+    "e1": "ECTOMORFA",
+    "e2": "MESOMORFA",
+    "e3": "ENDOMORFA",
+    "d1": "se sobrepõem",
+    "d2": "se tocam",
+    "d3": "não se tocam"
+   },
+   "tr": {
+    "h": "5 SANİYELİK BİR TESTLE BAŞLA",
+    "t": "{Bileğini} kavra",
+    "s": "baş ve orta parmağınla, tam saat takacağın yerden",
+    "e1": "EKTOMORF",
+    "e2": "MEZOMORF",
+    "e3": "ENDOMORF",
+    "d1": "üst üste biniyor",
+    "d2": "tam değiyor",
+    "d3": "değmiyor"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      276,
+      45,
+      541,
+      37
+     ],
+     "ecrit": [
+      285,
+      53,
+      530,
+      34
+     ],
+     "police": "nunito",
+     "taille": 23.1,
+     "etroit": 0.97,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      50,
+      104,
+      830,
+      176
+     ],
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      61,
+      109,
+      824,
+      175
+     ],
+     "ecrit": [
+      70,
+      134,
+      970,
+      223
+     ],
+     "police": "playfair",
+     "taille": 170.9,
+     "etroit": 0.882,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "playfair",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      64,
+      276,
+      847,
+      65
+     ],
+     "ecrit": [
+      73,
+      282,
+      967,
+      74
+     ],
+     "police": "nunito-600",
+     "taille": 54.4,
+     "etroit": 0.87,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "i1",
+     "type": "texte",
+     "box": [
+      312,
+      440,
+      298,
+      58
+     ],
+     "ecrit": [
+      321,
+      452,
+      554,
+      59
+     ],
+     "police": "playfair-gras",
+     "taille": 42.9,
+     "etroit": 1,
+     "pas": 1.2,
+     "couleur": "#8A2234",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      231,
+      526,
+      376,
+      94
+     ],
+     "ecrit": [
+      240,
+      537,
+      635,
+      90
+     ],
+     "police": "playfair-normal",
+     "taille": 32.7,
+     "etroit": 0.948,
+     "pas": 1.367,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "i2",
+     "type": "texte",
+     "box": [
+      315,
+      743,
+      378,
+      95
+     ],
+     "ecrit": [
+      324,
+      755,
+      551,
+      100
+     ],
+     "police": "playfair-gras",
+     "taille": 39.3,
+     "etroit": 1,
+     "pas": 1.171,
+     "couleur": "#8A2234",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      229,
+      857,
+      422,
+      84
+     ],
+     "ecrit": [
+      238,
+      867,
+      637,
+      88
+     ],
+     "police": "playfair-normal",
+     "taille": 33.7,
+     "etroit": 0.869,
+     "pas": 1.209,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "i3",
+     "type": "texte",
+     "box": [
+      311,
+      1071,
+      385,
+      46
+     ],
+     "ecrit": [
+      320,
+      1081,
+      555,
+      52
+     ],
+     "police": "playfair-gras",
+     "taille": 37.5,
+     "etroit": 0.985,
+     "pas": 1.2,
+     "couleur": "#8A2234",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      228,
+      1153,
+      394,
+      94
+     ],
+     "ecrit": [
+      237,
+      1164,
+      638,
+      91
+     ],
+     "police": "playfair-normal",
+     "taille": 33.3,
+     "etroit": 0.915,
+     "pas": 1.32,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "IS THERE A GAP BETWEEN YOUR FINGERS?",
+    "t": "Endo{morph}",
+    "s": "soft curves, **gains weight easily**",
+    "i1": "Strength, 4 days",
+    "d1": "more muscle makes your\nprogress come sooner",
+    "i2": "Protein + filling\nmeals",
+    "d2": "feeling full makes the plan\neasy to stick to",
+    "i3": "Walks + light cardio",
+    "d3": "move every day without\ndraining your energy"
+   },
+   "hu": {
+    "h": "VAN RÉS AZ UJJAID KÖZÖTT?",
+    "t": "Endo{morf}",
+    "s": "lágy ívek, **könnyen hízik**",
+    "i1": "Erő, heti 4 nap",
+    "d1": "több izom, gyorsabb\nfejlődés",
+    "i2": "Fehérje + laktató\nételek",
+    "d2": "ha jóllakott vagy, a tervet\nkönnyű tartani",
+    "i3": "Séta + könnyű kardió",
+    "d3": "mozogj minden nap, de ne\nmerítsd ki magad"
+   },
+   "sr": {
+    "h": "IMA LI RAZMAKA IZMEĐU PRSTIJU?",
+    "t": "Endo{morf}",
+    "s": "meke obline, **lako se gojiš**",
+    "i1": "Snaga, 4 dana",
+    "d1": "više mišića donosi\nnapredak brže",
+    "i2": "Proteini + zasitni\nobroci",
+    "d2": "kad si sita, plan je\nlako ispoštovati",
+    "i3": "Šetnje + lagani kardio",
+    "d3": "kreći se svaki dan, a da\nse ne iscrpiš"
+   },
+   "it": {
+    "h": "C’È UNO SPAZIO TRA LE TUE DITA?",
+    "t": "Endo{morfa}",
+    "s": "curve morbide, **prende peso facilmente**",
+    "i1": "Forza, 4 giorni",
+    "d1": "più muscolo fa arrivare\nprima i progressi",
+    "i2": "Proteine + pasti\nsazianti",
+    "d2": "sentirti sazia rende il piano\nfacile da seguire",
+    "i3": "Camminate + cardio leggero",
+    "d3": "muoviti ogni giorno senza\nesaurire le energie"
+   },
+   "ro": {
+    "h": "AI UN SPAȚIU ÎNTRE DEGETE?",
+    "t": "Endo{morf}",
+    "s": "curbe moi, **pui ușor în greutate**",
+    "i1": "Forță, 4 zile",
+    "d1": "mai mult mușchi aduce\nprogresul mai repede",
+    "i2": "Proteine + mese\nsățioase",
+    "d2": "când ești sătulă, planul\ne ușor de ținut",
+    "i3": "Plimbări + cardio ușor",
+    "d3": "mișcă-te zilnic fără\nsă te epuizezi"
+   },
+   "pt-BR": {
+    "h": "TEM UM ESPAÇO ENTRE SEUS DEDOS?",
+    "t": "Endo{morfa}",
+    "s": "curvas suaves, **ganha peso com facilidade**",
+    "i1": "Força, 4 dias",
+    "d1": "mais músculo faz o\nprogresso chegar antes",
+    "i2": "Proteína + refeições\nque saciam",
+    "d2": "sentir-se saciada deixa o plano\nfácil de manter",
+    "i3": "Caminhadas + cardio leve",
+    "d3": "mexa-se todo dia sem\nesgotar sua energia"
+   },
+   "tr": {
+    "h": "PARMAKLARIN ARASINDA BOŞLUK VAR MI?",
+    "t": "Endo{morf}",
+    "s": "yumuşak hatlar, **kolay kilo alır**",
+    "i1": "Güç, haftada 4 gün",
+    "d1": "daha fazla kas, daha\nhızlı ilerleme",
+    "i2": "Protein + doyurucu\nöğünler",
+    "d2": "tok hissetmek planı\nsürdürmeyi kolaylaştırır",
+    "i3": "Yürüyüş + hafif kardiyo",
+    "d3": "enerjini tüketmeden\nher gün hareket et"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      337,
+      39,
+      460,
+      46
+     ],
+     "ecrit": [
+      300,
+      46,
+      520,
+      57
+     ],
+     "police": "nunito",
+     "taille": 41.1,
+     "etroit": 0.696,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      120,
+      92,
+      860,
+      178
+     ],
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      155,
+      100,
+      777,
+      156
+     ],
+     "ecrit": [
+      40,
+      120,
+      1000,
+      179
+     ],
+     "police": "playfair",
+     "taille": 136.6,
+     "etroit": 1,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      41,
+      266,
+      999,
+      61
+     ],
+     "ecrit": [
+      30,
+      278,
+      1020,
+      61
+     ],
+     "police": "playfair-normal",
+     "taille": 44.6,
+     "etroit": 0.87,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "k1",
+     "type": "texte",
+     "box": [
+      52,
+      391,
+      289,
+      64
+     ],
+     "ecrit": [
+      61,
+      409,
+      539,
+      68
+     ],
+     "police": "playfair-gras",
+     "taille": 50,
+     "etroit": 0.899,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.12,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      162,
+      485,
+      236,
+      107
+     ],
+     "ecrit": [
+      171,
+      496,
+      239,
+      107
+     ],
+     "police": "playfair-normal",
+     "taille": 42.9,
+     "etroit": 0.816,
+     "pas": 1.133,
+     "couleur": "#8A2234",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "k2",
+     "type": "texte",
+     "box": [
+      52,
+      728,
+      291,
+      53
+     ],
+     "ecrit": [
+      61,
+      736,
+      539,
+      67
+     ],
+     "police": "playfair-gras",
+     "taille": 49.3,
+     "etroit": 0.894,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.12,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      164,
+      815,
+      258,
+      96
+     ],
+     "ecrit": [
+      173,
+      825,
+      247,
+      103
+     ],
+     "police": "playfair-normal",
+     "taille": 40.4,
+     "etroit": 0.848,
+     "pas": 1.169,
+     "couleur": "#8A2234",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "k3",
+     "type": "texte",
+     "box": [
+      52,
+      1061,
+      528,
+      53
+     ],
+     "ecrit": [
+      61,
+      1069,
+      579,
+      67
+     ],
+     "police": "playfair-gras",
+     "taille": 49.3,
+     "etroit": 0.822,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.12,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "box": [
+      165,
+      1150,
+      351,
+      98
+     ],
+     "ecrit": [
+      174,
+      1161,
+      346,
+      106
+     ],
+     "police": "playfair-normal",
+     "taille": 42.4,
+     "etroit": 0.82,
+     "pas": 1.123,
+     "couleur": "#8A2234",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "ENDOMORPH · KEY 02",
+    "t": "What to {eat}",
+    "s": "easy options that keep you full for hours",
+    "k1": "PROTEIN",
+    "g1": "chicken, eggs,\ncottage cheese",
+    "k2": "CARBS",
+    "g2": "oats, sweet potato,\nrice",
+    "k3": "HEALTHY FATS",
+    "g3": "avocado, almonds,\nolive oil"
+   },
+   "hu": {
+    "h": "ENDOMORF · 02. KULCS",
+    "t": "Mit {egyél}",
+    "s": "könnyű ételek, amelyek órákig jóllakottan tartanak",
+    "k1": "FEHÉRJE",
+    "g1": "csirke, tojás,\ncottage cheese",
+    "k2": "SZÉNHIDRÁT",
+    "g2": "zab, édesburgonya,\nrizs",
+    "k3": "EGÉSZSÉGES ZSÍROK",
+    "g3": "avokádó, mandula,\nolívaolaj"
+   },
+   "sr": {
+    "h": "ENDOMORF · KLJUČ 02",
+    "t": "Šta {jesti}",
+    "s": "laki izbori koji te drže sitom satima",
+    "k1": "PROTEINI",
+    "g1": "piletina, jaja,\nsvež sir",
+    "k2": "UGLJENI HIDRATI",
+    "g2": "ovas, batat,\npirinač",
+    "k3": "ZDRAVE MASTI",
+    "g3": "avokado, bademi,\nmaslinovo ulje"
+   },
+   "it": {
+    "h": "ENDOMORFA · CHIAVE 02",
+    "t": "Cosa {mangiare}",
+    "s": "opzioni facili che ti tengono sazia per ore",
+    "k1": "PROTEINE",
+    "g1": "pollo, uova,\nfiocchi di latte",
+    "k2": "CARBOIDRATI",
+    "g2": "avena, patata dolce,\nriso",
+    "k3": "GRASSI BUONI",
+    "g3": "avocado, mandorle,\nolio d’oliva"
+   },
+   "ro": {
+    "h": "ENDOMORF · CHEIA 02",
+    "t": "Ce să {mănânci}",
+    "s": "variante simple care te țin sătulă ore întregi",
+    "k1": "PROTEINE",
+    "g1": "pui, ouă,\nbrânză cottage",
+    "k2": "CARBOHIDRAȚI",
+    "g2": "ovăz, cartof dulce,\norez",
+    "k3": "GRĂSIMI SĂNĂTOASE",
+    "g3": "avocado, migdale,\nulei de măsline"
+   },
+   "pt-BR": {
+    "h": "ENDOMORFA · CHAVE 02",
+    "t": "O que {comer}",
+    "s": "opções fáceis que te deixam saciada por horas",
+    "k1": "PROTEÍNA",
+    "g1": "frango, ovos,\nqueijo cottage",
+    "k2": "CARBOIDRATOS",
+    "g2": "aveia, batata-doce,\narroz",
+    "k3": "GORDURAS BOAS",
+    "g3": "abacate, amêndoas,\nazeite"
+   },
+   "tr": {
+    "h": "ENDOMORF · ANAHTAR 02",
+    "t": "Ne {yemeli}",
+    "s": "seni saatlerce tok tutan kolay seçenekler",
+    "k1": "PROTEİN",
+    "g1": "tavuk, yumurta,\nlor peyniri",
+    "k2": "KARBONHİDRAT",
+    "g2": "yulaf, tatlı patates,\npirinç",
+    "k3": "SAĞLIKLI YAĞLAR",
+    "g3": "avokado, badem,\nzeytinyağı"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/9.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      291,
+      45,
+      513,
+      38
+     ],
+     "ecrit": [
+      280,
+      53,
+      520,
+      35
+     ],
+     "police": "nunito",
+     "taille": 24.2,
+     "etroit": 0.956,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "box": [
+      126,
+      100,
+      835,
+      130
+     ],
+     "ecrit": [
+      65,
+      112,
+      980,
+      145
+     ],
+     "police": "playfair",
+     "taille": 110.2,
+     "etroit": 0.843,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      181,
+      197,
+      780,
+      114
+     ],
+     "ecrit": [
+      65,
+      216,
+      980,
+      161
+     ],
+     "police": "playfair",
+     "taille": 122.5,
+     "etroit": 0.732,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      243,
+      334,
+      810,
+      133
+     ],
+     "ecrit": [
+      255,
+      345,
+      790,
+      172
+     ],
+     "police": "playfair-normal",
+     "taille": 31.4,
+     "etroit": 0.852,
+     "pas": 1.355,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "tel",
+     "type": "efface",
+     "box": [
+      474,
+      503,
+      296,
+      594
+     ],
+     "lisse": true
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      480,
+      509,
+      284,
+      582
+     ]
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      314,
+      1141,
+      741,
+      213
+     ],
+     "ecrit": [
+      320,
+      1157,
+      730,
+      257
+     ],
+     "police": "playfair-normal",
+     "taille": 38.4,
+     "etroit": 0.823,
+     "pas": 1.329,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "ENDOMORPH? THIS IS FOR YOU",
+    "t1": "This plan won’t work",
+    "t2": "{if you skip this...}",
+    "p": "Muscle grows when you lift a little more each week, and it is built with what you eat: without enough protein, it’s hard to keep progressing.",
+    "b": "I use **the Calyra app**: one photo of my plate shows the calories, protein, carbs and fats, so I know if I’m eating enough to build muscle.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "ENDOMORF VAGY? EZ NEKED SZÓL",
+    "t1": "Ez a terv nem működik,",
+    "t2": "{ha ezt kihagyod...}",
+    "p": "Az izom akkor nő, ha hétről hétre kicsit többet emelsz, és abból épül, amit megeszel: elég fehérje nélkül nehéz tovább fejlődni.",
+    "b": "Én **a Calyra alkalmazást** használom: egy fotó a tányéromról megmutatja a kalóriát, a fehérjét, a szénhidrátot és a zsírt, így tudom, eleget eszem-e az izomépítéshez.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "ENDOMORF? OVO JE ZA TEBE",
+    "t1": "Ovaj plan neće delovati",
+    "t2": "{ako preskočiš ovo...}",
+    "p": "Mišić raste kada svake nedelje podigneš malo više, a gradi se od onoga što jedeš: bez dovoljno proteina, teško je napredovati.",
+    "b": "Koristim **aplikaciju Calyra**: jedna fotografija mog tanjira pokaže kalorije, proteine, ugljene hidrate i masti, pa znam da li jedem dovoljno za izgradnju mišića.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "ENDOMORFA? QUESTO È PER TE",
+    "t1": "Questo piano non funziona",
+    "t2": "{se salti questo...}",
+    "p": "Il muscolo cresce se ogni settimana sollevi un po’ di più, e si costruisce con quello che mangi: senza abbastanza proteine, è difficile continuare a progredire.",
+    "b": "Uso **l’app Calyra**: una foto del mio piatto mostra calorie, proteine, carboidrati e grassi, così so se mangio abbastanza per costruire muscolo.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "ENDOMORF? ASTA E PENTRU TINE",
+    "t1": "Planul ăsta nu funcționează",
+    "t2": "{dacă sari peste asta...}",
+    "p": "Mușchiul crește când ridici puțin mai mult în fiecare săptămână și se construiește din ce mănânci: fără destule proteine, e greu să progresezi.",
+    "b": "Folosesc **aplicația Calyra**: o poză cu farfuria mea arată caloriile, proteinele, carbohidrații și grăsimile, așa că știu dacă mănânc destul ca să construiesc mușchi.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "ENDOMORFA? ISSO É PRA VOCÊ",
+    "t1": "Esse plano não vai funcionar",
+    "t2": "{se você pular isso...}",
+    "p": "O músculo cresce quando você levanta um pouco mais a cada semana, e ele é construído com o que você come: sem proteína suficiente, fica difícil continuar evoluindo.",
+    "b": "Eu uso **o app Calyra**: uma foto do meu prato mostra as calorias, proteínas, carboidratos e gorduras, então sei se estou comendo o suficiente para ganhar músculo.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "h": "ENDOMORF MUSUN? BU SENİN İÇİN",
+    "t1": "Bu program işe yaramaz",
+    "t2": "{eğer bunu atlarsan...}",
+    "p": "Kas, her hafta biraz daha fazla kaldırdığında büyür ve yediklerinle inşa edilir: yeterli protein olmadan ilerlemek zordur.",
+    "b": "**Calyra uygulamasını** kullanıyorum: tabağımın tek bir fotoğrafı kaloriyi, proteini, karbonhidratı ve yağı gösteriyor, böylece kas yapmak için yeterince yiyip yemediğimi biliyorum.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      341,
+      31,
+      399,
+      37
+     ],
+     "ecrit": [
+      330,
+      44,
+      420,
+      32
+     ],
+     "police": "nunito",
+     "taille": 21.9,
+     "etroit": 0.994,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      201,
+      83,
+      681,
+      133
+     ],
+     "ecrit": [
+      40,
+      101,
+      1000,
+      165
+     ],
+     "police": "playfair",
+     "taille": 125.7,
+     "etroit": 0.854,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      183,
+      199,
+      717,
+      63
+     ],
+     "ecrit": [
+      40,
+      211,
+      1000,
+      63
+     ],
+     "police": "playfair-normal",
+     "taille": 46.1,
+     "etroit": 0.899,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "box": [
+      58,
+      302,
+      406,
+      45
+     ],
+     "ecrit": [
+      67,
+      309,
+      403,
+      55
+     ],
+     "police": "nunito",
+     "taille": 39.7,
+     "etroit": 0.835,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "box": [
+      60,
+      516,
+      430,
+      45
+     ],
+     "ecrit": [
+      69,
+      523,
+      401,
+      55
+     ],
+     "police": "nunito",
+     "taille": 39.7,
+     "etroit": 0.777,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "box": [
+      60,
+      739,
+      393,
+      45
+     ],
+     "ecrit": [
+      69,
+      746,
+      401,
+      55
+     ],
+     "police": "nunito",
+     "taille": 39.7,
+     "etroit": 0.816,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "box": [
+      58,
+      955,
+      430,
+      46
+     ],
+     "ecrit": [
+      67,
+      962,
+      403,
+      57
+     ],
+     "police": "nunito",
+     "taille": 41.1,
+     "etroit": 0.738,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "p4",
+     "type": "texte",
+     "box": [
+      89,
+      1039,
+      238,
+      52
+     ],
+     "ecrit": [
+      98,
+      1046,
+      229,
+      55
+     ],
+     "police": "nunito-600",
+     "taille": 40,
+     "etroit": 0.94,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "box": [
+      59,
+      1167,
+      363,
+      50
+     ],
+     "ecrit": [
+      68,
+      1182,
+      402,
+      49
+     ],
+     "police": "nunito",
+     "taille": 35.4,
+     "etroit": 0.893,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "p5",
+     "type": "texte",
+     "box": [
+      89,
+      1250,
+      360,
+      52
+     ],
+     "ecrit": [
+      98,
+      1257,
+      351,
+      55
+     ],
+     "police": "nunito-600",
+     "taille": 40,
+     "etroit": 0.931,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      198,
+      1364,
+      689,
+      42
+     ],
+     "ecrit": [
+      60,
+      1371,
+      960,
+      41
+     ],
+     "police": "nunito-600",
+     "taille": 28.9,
+     "etroit": 0.81,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "ENDOMORPH PLAN · DAY 01",
+    "t": "Lower {body}",
+    "s": "focus: legs and glutes, burning more",
+    "n1": "GOBLET SQUAT",
+    "n2": "ROMANIAN DEADLIFT",
+    "n3": "LEG PRESS",
+    "n4": "WALKING LUNGES",
+    "p4": "3 × 20 steps",
+    "n5": "FAST STEP-UPS",
+    "p5": "3 × 30 s per leg",
+    "f": "rest only 30–45 s between sets to keep your heart rate up"
+   },
+   "hu": {
+    "h": "ENDOMORF TERV · 01. NAP",
+    "t": "Alsó{test}",
+    "s": "fókusz: láb és farizom, több égetéssel",
+    "n1": "SERLEGGUGGOLÁS",
+    "n2": "ROMÁN FELHÚZÁS",
+    "n3": "LÁBTOLÓ",
+    "n4": "SÉTÁLÓ KITÖRÉS",
+    "p4": "3 × 20 lépés",
+    "n5": "GYORS FELLÉPÉS",
+    "p5": "3 × 30 mp lábanként",
+    "f": "csak 30–45 mp pihenő a sorozatok között, hogy magas maradjon a pulzusod"
+   },
+   "sr": {
+    "h": "ENDOMORF PLAN · DAN 01",
+    "t": "Donji {deo}",
+    "s": "fokus: noge i gluteusi, uz veću potrošnju",
+    "n1": "GOBLET ČUČANJ",
+    "n2": "RUMUNSKO MRTVO DIZANJE",
+    "n3": "NOŽNA PRESA",
+    "n4": "ISKORACI U HODU",
+    "p4": "3 × 20 koraka",
+    "n5": "BRZA PENJANJA",
+    "p5": "3 × 30 s po nozi",
+    "f": "odmor samo 30–45 s između serija, da puls ostane visok"
+   },
+   "it": {
+    "h": "PIANO ENDOMORFA · GIORNO 01",
+    "t": "Parte {bassa}",
+    "s": "focus: gambe e glutei, bruciando di più",
+    "n1": "GOBLET SQUAT",
+    "n2": "STACCO RUMENO",
+    "n3": "PRESSA",
+    "n4": "AFFONDI CAMMINANDO",
+    "p4": "3 × 20 passi",
+    "n5": "STEP-UP VELOCI",
+    "p5": "3 × 30 s per gamba",
+    "f": "riposa solo 30–45 s tra le serie per tenere alto il battito"
+   },
+   "ro": {
+    "h": "PLAN ENDOMORF · ZIUA 01",
+    "t": "Partea {inferioară}",
+    "s": "focus: picioare și fesieri, cu mai multă ardere",
+    "n1": "GOBLET SQUAT",
+    "n2": "ÎNDREPTĂRI ROMÂNEȘTI",
+    "n3": "PRESĂ PICIOARE",
+    "n4": "FANDĂRI ÎN MERS",
+    "p4": "3 × 20 de pași",
+    "n5": "URCĂRI RAPIDE",
+    "p5": "3 × 30 s pe picior",
+    "f": "pauză doar 30–45 s între serii, ca pulsul să rămână sus"
+   },
+   "pt-BR": {
+    "h": "PLANO ENDOMORFA · DIA 01",
+    "t": "Membros {inferiores}",
+    "s": "foco: pernas e glúteos, gastando mais",
+    "n1": "AGACHAMENTO GOBLET",
+    "n2": "TERRA ROMENO",
+    "n3": "LEG PRESS",
+    "n4": "AFUNDO ANDANDO",
+    "p4": "3 × 20 passos",
+    "n5": "STEP-UP RÁPIDO",
+    "p5": "3 × 30 s por perna",
+    "f": "descanse só 30–45 s entre as séries para manter o pulso alto"
+   },
+   "tr": {
+    "h": "ENDOMORF PLANI · 1. GÜN",
+    "t": "Alt {vücut}",
+    "s": "odak: bacak ve kalça, daha fazla yakarak",
+    "n1": "GOBLET SQUAT",
+    "n2": "ROMEN DEADLIFT",
+    "n3": "LEG PRESS",
+    "n4": "YÜRÜYEREK LUNGE",
+    "p4": "3 × 20 adım",
+    "n5": "HIZLI STEP-UP",
+    "p5": "3 × 30 sn her bacak",
+    "f": "nabzın yüksek kalsın diye setler arası sadece 30–45 sn dinlen"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/6.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      326,
+      27,
+      430,
+      41
+     ],
+     "ecrit": [
+      320,
+      40,
+      440,
+      37
+     ],
+     "police": "nunito",
+     "taille": 26,
+     "etroit": 0.902,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      195,
+      81,
+      700,
+      119
+     ],
+     "ecrit": [
+      40,
+      96,
+      1000,
+      165
+     ],
+     "police": "playfair",
+     "taille": 125.7,
+     "etroit": 0.825,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      120,
+      197,
+      840,
+      61
+     ],
+     "ecrit": [
+      30,
+      209,
+      1020,
+      60
+     ],
+     "police": "playfair-normal",
+     "taille": 44.1,
+     "etroit": 0.765,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "box": [
+      62,
+      301,
+      357,
+      57
+     ],
+     "ecrit": [
+      71,
+      318,
+      399,
+      59
+     ],
+     "police": "nunito",
+     "taille": 43.2,
+     "etroit": 0.824,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "box": [
+      66,
+      501,
+      373,
+      92
+     ],
+     "ecrit": [
+      75,
+      508,
+      395,
+      103
+     ],
+     "police": "nunito",
+     "taille": 42.5,
+     "etroit": 0.783,
+     "pas": 1.06,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "box": [
+      66,
+      717,
+      308,
+      90
+     ],
+     "ecrit": [
+      75,
+      724,
+      395,
+      101
+     ],
+     "police": "nunito",
+     "taille": 42.5,
+     "etroit": 0.765,
+     "pas": 1.013,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "box": [
+      67,
+      931,
+      412,
+      89
+     ],
+     "ecrit": [
+      76,
+      938,
+      404,
+      101
+     ],
+     "police": "nunito",
+     "taille": 43.8,
+     "etroit": 0.759,
+     "pas": 0.935,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "box": [
+      68,
+      1167,
+      282,
+      47
+     ],
+     "ecrit": [
+      77,
+      1174,
+      393,
+      58
+     ],
+     "police": "nunito",
+     "taille": 42.5,
+     "etroit": 0.761,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      229,
+      1350,
+      646,
+      40
+     ],
+     "ecrit": [
+      60,
+      1357,
+      960,
+      38
+     ],
+     "police": "nunito-600",
+     "taille": 26.7,
+     "etroit": 0.821,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "ENDOMORPH PLAN · DAY 02",
+    "t": "Upper {body}",
+    "s": "focus: back, chest, shoulders and arms, burning more",
+    "n1": "LAT PULLDOWN",
+    "n2": "DUMBBELL\nBENCH PRESS",
+    "n3": "SEATED\nCABLE ROW",
+    "n4": "FAST CIRCUIT\nSHOULDER PRESS",
+    "n5": "MOUNTAIN CLIMBERS",
+    "f": "rest only 30–45 s between sets to keep your heart rate up"
+   },
+   "hu": {
+    "h": "ENDOMORF TERV · 02. NAP",
+    "t": "Felső{test}",
+    "s": "fókusz: hát, mell, váll és kar, több égetéssel",
+    "n1": "LEHÚZÁS CSIGÁN",
+    "n2": "FEKVENYOMÁS\nKÉZISÚLYZÓVAL",
+    "n3": "EVEZÉS ÜLVE\nCSIGÁN",
+    "n4": "GYORS KÖRES\nVÁLLNYOMÁS",
+    "n5": "HEGYMÁSZÓ",
+    "f": "csak 30–45 mp pihenő a sorozatok között, hogy magas maradjon a pulzusod"
+   },
+   "sr": {
+    "h": "ENDOMORF PLAN · DAN 02",
+    "t": "Gornji {deo}",
+    "s": "fokus: leđa, grudi, ramena i ruke, uz veću potrošnju",
+    "n1": "LAT MAŠINA",
+    "n2": "POTISAK\nSA BUČICAMA",
+    "n3": "VESLANJE\nNA SAJLI",
+    "n4": "RAMENI POTISAK\nU BRZOM KRUGU",
+    "n5": "PENJAČI",
+    "f": "odmor samo 30–45 s između serija, da puls ostane visok"
+   },
+   "it": {
+    "h": "PIANO ENDOMORFA · GIORNO 02",
+    "t": "Parte {alta}",
+    "s": "focus: schiena, petto, spalle e braccia, bruciando di più",
+    "n1": "LAT MACHINE",
+    "n2": "PANCA PIANA\nCON MANUBRI",
+    "n3": "PULLEY\nBASSO",
+    "n4": "SHOULDER PRESS\nIN CIRCUITO VELOCE",
+    "n5": "MOUNTAIN CLIMBER",
+    "f": "riposa solo 30–45 s tra le serie per tenere alto il battito"
+   },
+   "ro": {
+    "h": "PLAN ENDOMORF · ZIUA 02",
+    "t": "Partea {superioară}",
+    "s": "focus: spate, piept, umeri și brațe, cu mai multă ardere",
+    "n1": "HELCOMETRU",
+    "n2": "ÎMPINGERI\nCU GANTERE",
+    "n3": "RAMAT\nLA SCRIPETE",
+    "n4": "PRESĂ UMERI\nÎN CIRCUIT RAPID",
+    "n5": "CĂȚĂRĂTORI",
+    "f": "pauză doar 30–45 s între serii, ca pulsul să rămână sus"
+   },
+   "pt-BR": {
+    "h": "PLANO ENDOMORFA · DIA 02",
+    "t": "Membros {superiores}",
+    "s": "foco: costas, peito, ombros e braços, gastando mais",
+    "n1": "PUXADA ALTA",
+    "n2": "SUPINO\nCOM HALTERES",
+    "n3": "REMADA\nBAIXA",
+    "n4": "DESENVOLVIMENTO\nEM CIRCUITO RÁPIDO",
+    "n5": "ESCALADOR",
+    "f": "descanse só 30–45 s entre as séries para manter o pulso alto"
+   },
+   "tr": {
+    "h": "ENDOMORF PLANI · 2. GÜN",
+    "t": "Üst {vücut}",
+    "s": "odak: sırt, göğüs, omuz ve kollar, daha fazla yakarak",
+    "n1": "LAT PULLDOWN",
+    "n2": "DAMBIL\nBENCH PRESS",
+    "n3": "KABLODA\nOTURARAK KÜREK",
+    "n4": "HIZLI DEVRE\nOMUZ PRESİ",
+    "n5": "MOUNTAIN CLIMBER",
+    "f": "nabzın yüksek kalsın diye setler arası sadece 30–45 sn dinlen"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/7.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      332,
+      25,
+      420,
+      40
+     ],
+     "ecrit": [
+      320,
+      38,
+      440,
+      36
+     ],
+     "police": "nunito",
+     "taille": 25,
+     "etroit": 0.917,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      183,
+      76,
+      723,
+      119
+     ],
+     "ecrit": [
+      40,
+      96,
+      1000,
+      165
+     ],
+     "police": "playfair",
+     "taille": 125.7,
+     "etroit": 0.89,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      172,
+      198,
+      743,
+      57
+     ],
+     "ecrit": [
+      40,
+      208,
+      1000,
+      57
+     ],
+     "police": "playfair-normal",
+     "taille": 41.4,
+     "etroit": 0.888,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "box": [
+      59,
+      291,
+      310,
+      83
+     ],
+     "ecrit": [
+      68,
+      298,
+      402,
+      91
+     ],
+     "police": "nunito",
+     "taille": 35.6,
+     "etroit": 0.954,
+     "pas": 1.151,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "box": [
+      60,
+      496,
+      399,
+      50
+     ],
+     "ecrit": [
+      69,
+      511,
+      401,
+      49
+     ],
+     "police": "nunito",
+     "taille": 35.4,
+     "etroit": 0.944,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "box": [
+      61,
+      694,
+      196,
+      42
+     ],
+     "ecrit": [
+      70,
+      701,
+      400,
+      50
+     ],
+     "police": "nunito",
+     "taille": 35.6,
+     "etroit": 0.931,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "box": [
+      60,
+      876,
+      209,
+      42
+     ],
+     "ecrit": [
+      69,
+      883,
+      401,
+      50
+     ],
+     "police": "nunito",
+     "taille": 35.6,
+     "etroit": 0.918,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "p4",
+     "type": "texte",
+     "box": [
+      88,
+      934,
+      242,
+      41
+     ],
+     "ecrit": [
+      97,
+      941,
+      233,
+      48
+     ],
+     "police": "nunito-600",
+     "taille": 34.2,
+     "etroit": 0.863,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "box": [
+      60,
+      1054,
+      359,
+      42
+     ],
+     "ecrit": [
+      69,
+      1061,
+      401,
+      50
+     ],
+     "police": "nunito",
+     "taille": 35.6,
+     "etroit": 0.885,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "box": [
+      60,
+      1228,
+      269,
+      42
+     ],
+     "ecrit": [
+      69,
+      1235,
+      401,
+      50
+     ],
+     "police": "nunito",
+     "taille": 35.6,
+     "etroit": 0.921,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      369,
+      1371,
+      347,
+      42
+     ],
+     "ecrit": [
+      240,
+      1381,
+      600,
+      37
+     ],
+     "police": "playfair-normal",
+     "taille": 25.7,
+     "etroit": 0.884,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "ENDOMORPH PLAN · DAY 03",
+    "t": "Cardio + {core}",
+    "s": "focus: a gentle burn and a strong core",
+    "n1": "INCLINE\nWALK",
+    "n2": "STATIONARY BIKE",
+    "n3": "PLANK",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 per side",
+    "n5": "BICYCLE CRUNCH",
+    "n6": "RUSSIAN TWISTS",
+    "f": "short rests, clean technique"
+   },
+   "hu": {
+    "h": "ENDOMORF TERV · 03. NAP",
+    "t": "Kardió + {core}",
+    "s": "fókusz: kíméletes égetés és erős has",
+    "n1": "SÉTA\nEMELKEDŐN",
+    "n2": "SZOBABICIKLI",
+    "n3": "PLANK",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 oldalanként",
+    "n5": "BICIKLIS HASPRÉS",
+    "n6": "OROSZ TWIST",
+    "f": "rövid pihenő, tiszta technika"
+   },
+   "sr": {
+    "h": "ENDOMORF PLAN · DAN 03",
+    "t": "Kardio + {core}",
+    "s": "fokus: blaga potrošnja i jak stomak",
+    "n1": "HOD\nUZBRDO",
+    "n2": "SOBNI BICIKL",
+    "n3": "PLANK",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 po strani",
+    "n5": "BICIKL TRBUŠNJACI",
+    "n6": "RUSKI TWIST",
+    "f": "kratke pauze, čista tehnika"
+   },
+   "it": {
+    "h": "PIANO ENDOMORFA · GIORNO 03",
+    "t": "Cardio + {core}",
+    "s": "focus: un consumo dolce e un addome forte",
+    "n1": "CAMMINATA\nIN SALITA",
+    "n2": "CYCLETTE",
+    "n3": "PLANK",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 per lato",
+    "n5": "CRUNCH BICICLETTA",
+    "n6": "RUSSIAN TWIST",
+    "f": "pause brevi, tecnica pulita"
+   },
+   "ro": {
+    "h": "PLAN ENDOMORF · ZIUA 03",
+    "t": "Cardio + {core}",
+    "s": "focus: ardere blândă și abdomen puternic",
+    "n1": "MERS\nÎN PANTĂ",
+    "n2": "BICICLETĂ FIXĂ",
+    "n3": "PLANȘĂ",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 pe parte",
+    "n5": "ABDOMENE BICICLETĂ",
+    "n6": "RĂSUCIRI RUSEȘTI",
+    "f": "pauze scurte, tehnică curată"
+   },
+   "pt-BR": {
+    "h": "PLANO ENDOMORFA · DIA 03",
+    "t": "Cardio + {core}",
+    "s": "foco: um gasto leve e um abdômen forte",
+    "n1": "CAMINHADA\nINCLINADA",
+    "n2": "BICICLETA ERGOMÉTRICA",
+    "n3": "PRANCHA",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 de cada lado",
+    "n5": "ABDOMINAL BICICLETA",
+    "n6": "GIRO RUSSO",
+    "f": "descansos curtos, técnica limpa"
+   },
+   "tr": {
+    "h": "ENDOMORF PLANI · 3. GÜN",
+    "t": "Kardiyo + {core}",
+    "s": "odak: hafif bir yakım ve güçlü bir karın",
+    "n1": "EĞİMLİ\nYÜRÜYÜŞ",
+    "n2": "KONDİSYON BİSİKLETİ",
+    "n3": "PLANK",
+    "n4": "DEAD BUG",
+    "p4": "3 × 10 her taraf",
+    "n5": "BİSİKLET CRUNCH",
+    "n6": "RUS TWIST",
+    "f": "kısa dinlenme, temiz teknik"
+   }
+  },
+  {
+   "image": "images/source/7696607788142742806/8.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      335,
+      26,
+      417,
+      38
+     ],
+     "ecrit": [
+      320,
+      39,
+      440,
+      33
+     ],
+     "police": "nunito",
+     "taille": 22.9,
+     "etroit": 0.993,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.18,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      96,
+      71,
+      891,
+      135
+     ],
+     "ecrit": [
+      30,
+      86,
+      1020,
+      156
+     ],
+     "police": "playfair",
+     "taille": 118.6,
+     "etroit": 0.753,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "casse": "libre",
+     "accent": "#8A2234",
+     "police_accent": "dm-italique",
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      357,
+      182,
+      364,
+      56
+     ],
+     "ecrit": [
+      40,
+      189,
+      1000,
+      62
+     ],
+     "police": "nunito-600",
+     "taille": 44.9,
+     "etroit": 0.858,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "box": [
+      65,
+      271,
+      216,
+      41
+     ],
+     "ecrit": [
+      74,
+      278,
+      396,
+      48
+     ],
+     "police": "nunito",
+     "taille": 34.2,
+     "etroit": 0.856,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "box": [
+      64,
+      442,
+      382,
+      47
+     ],
+     "ecrit": [
+      73,
+      457,
+      397,
+      45
+     ],
+     "police": "nunito",
+     "taille": 32.3,
+     "etroit": 0.892,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      89,
+      510,
+      284,
+      47
+     ],
+     "ecrit": [
+      98,
+      517,
+      275,
+      48
+     ],
+     "police": "nunito-600",
+     "taille": 34.4,
+     "etroit": 0.915,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "box": [
+      64,
+      621,
+      332,
+      88
+     ],
+     "ecrit": [
+      73,
+      636,
+      397,
+      87
+     ],
+     "police": "nunito",
+     "taille": 33.3,
+     "etroit": 0.846,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "box": [
+      89,
+      726,
+      285,
+      48
+     ],
+     "ecrit": [
+      98,
+      733,
+      276,
+      50
+     ],
+     "police": "nunito-600",
+     "taille": 35.6,
+     "etroit": 0.89,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "box": [
+      64,
+      832,
+      401,
+      46
+     ],
+     "ecrit": [
+      73,
+      847,
+      402,
+      44
+     ],
+     "police": "nunito",
+     "taille": 31.3,
+     "etroit": 0.777,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "box": [
+      64,
+      1021,
+      387,
+      52
+     ],
+     "ecrit": [
+      73,
+      1035,
+      402,
+      43
+     ],
+     "police": "nunito",
+     "taille": 30.8,
+     "etroit": 0.833,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "n6",
+     "type": "texte",
+     "box": [
+      64,
+      1209,
+      320,
+      40
+     ],
+     "ecrit": [
+      73,
+      1216,
+      397,
+      46
+     ],
+     "police": "nunito",
+     "taille": 32.9,
+     "etroit": 0.869,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "espace": 0.08,
+     "gras": true,
+     "lisse": true
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "box": [
+      356,
+      1374,
+      371,
+      37
+     ],
+     "ecrit": [
+      60,
+      1382,
+      960,
+      33
+     ],
+     "police": "nunito-600",
+     "taille": 22.3,
+     "etroit": 0.941,
+     "pas": 1.2,
+     "couleur": "#3A0409",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "h": "ENDOMORPH PLAN · DAY 04",
+    "t": "Glutes + {quads}",
+    "s": "focus: shape and strength",
+    "n1": "HIP THRUST",
+    "n2": "BULGARIAN SPLIT SQUAT",
+    "p2": "3 × 10 per leg",
+    "n3": "CABLE GLUTE\nKICKBACK",
+    "p3": "3 × 15 per leg",
+    "n4": "LEG EXTENSION",
+    "n5": "HIP ABDUCTION MACHINE",
+    "n6": "SUMO SQUAT",
+    "f": "slow and controlled on every rep"
+   },
+   "hu": {
+    "h": "ENDOMORF TERV · 04. NAP",
+    "t": "Farizom + {comb}",
+    "s": "fókusz: forma és erő",
+    "n1": "CSÍPŐEMELÉS",
+    "n2": "BOLGÁR GUGGOLÁS",
+    "p2": "3 × 10 lábanként",
+    "n3": "HÁTRARÚGÁS\nCSIGÁN",
+    "p3": "3 × 15 lábanként",
+    "n4": "LÁBNYÚJTÁS",
+    "n5": "CSÍPŐTÁVOLÍTÓ GÉP",
+    "n6": "SZUMÓ GUGGOLÁS",
+    "f": "lassan és kontrolláltan minden ismétlésnél"
+   },
+   "sr": {
+    "h": "ENDOMORF PLAN · DAN 04",
+    "t": "Gluteusi + {kvadricepsi}",
+    "s": "fokus: oblik i snaga",
+    "n1": "HIP THRUST",
+    "n2": "BUGARSKI ČUČANJ",
+    "p2": "3 × 10 po nozi",
+    "n3": "ZABAČAJ\nNA SAJLI",
+    "p3": "3 × 15 po nozi",
+    "n4": "OPRUŽANJE NOGU",
+    "n5": "MAŠINA ZA ABDUKCIJU",
+    "n6": "SUMO ČUČANJ",
+    "f": "polako i kontrolisano u svakom ponavljanju"
+   },
+   "it": {
+    "h": "PIANO ENDOMORFA · GIORNO 04",
+    "t": "Glutei + {quadricipiti}",
+    "s": "focus: forma e forza",
+    "n1": "HIP THRUST",
+    "n2": "SQUAT BULGARO",
+    "p2": "3 × 10 per gamba",
+    "n3": "SLANCI\nAL CAVO",
+    "p3": "3 × 15 per gamba",
+    "n4": "LEG EXTENSION",
+    "n5": "MACCHINA ABDUTTORI",
+    "n6": "SQUAT SUMO",
+    "f": "lento e controllato a ogni ripetizione"
+   },
+   "ro": {
+    "h": "PLAN ENDOMORF · ZIUA 04",
+    "t": "Fesieri + {cvadricepși}",
+    "s": "focus: formă și forță",
+    "n1": "HIP THRUST",
+    "n2": "GENUFLEXIUNI BULGĂREȘTI",
+    "p2": "3 × 10 pe picior",
+    "n3": "KICKBACK\nLA SCRIPETE",
+    "p3": "3 × 15 pe picior",
+    "n4": "EXTENSII PICIOARE",
+    "n5": "APARAT DE ABDUCȚIE",
+    "n6": "GENUFLEXIUNI SUMO",
+    "f": "lent și controlat la fiecare repetare"
+   },
+   "pt-BR": {
+    "h": "PLANO ENDOMORFA · DIA 04",
+    "t": "Glúteos + {quadríceps}",
+    "s": "foco: forma e força",
+    "n1": "ELEVAÇÃO PÉLVICA",
+    "n2": "AGACHAMENTO BÚLGARO",
+    "p2": "3 × 10 por perna",
+    "n3": "COICE\nNA POLIA",
+    "p3": "3 × 15 por perna",
+    "n4": "CADEIRA EXTENSORA",
+    "n5": "CADEIRA ABDUTORA",
+    "n6": "AGACHAMENTO SUMÔ",
+    "f": "devagar e controlado em cada repetição"
+   },
+   "tr": {
+    "h": "ENDOMORF PLANI · 4. GÜN",
+    "t": "Kalça + {ön bacak}",
+    "s": "odak: şekil ve güç",
+    "n1": "HIP THRUST",
+    "n2": "BULGAR SPLIT SQUAT",
+    "p2": "3 × 10 her bacak",
+    "n3": "KABLODA\nKICKBACK",
+    "p3": "3 × 15 her bacak",
+    "n4": "LEG EXTENSION",
+    "n5": "ABDUKTOR MAKİNESİ",
+    "n6": "SUMO SQUAT",
+    "f": "her tekrarda yavaş ve kontrollü"
+   }
+  }
+ ]
+}

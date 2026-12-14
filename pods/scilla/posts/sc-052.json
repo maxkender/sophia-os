@@ -7,10 +7,36 @@
   "accroche": "(4 slides ; légende sur les audios)"
  },
  "titre": {
-  "en": "5 paintings that will help you listen closely"
+  "en": "5 paintings that will help you listen closely",
+  "de": "5 Gemälde, die dir helfen, genau hinzuhören",
+  "fr": "5 tableaux pour tendre l'oreille",
+  "it": "5 quadri che ti aiutano ad ascoltare con attenzione",
+  "es": "5 cuadros que te ayudan a escuchar con atención",
+  "pt-BR": "5 quadros para te ajudar a ouvir com atenção",
+  "nl": "5 schilderijen waardoor je beter luistert",
+  "pl": "5 obrazów, które nauczą cię słuchać uważnie",
+  "tr": "Dikkatle dinlemene yardım edecek 5 tablo",
+  "sr": "5 slika koje će ti pomoći da slušaš pažljivo",
+  "hu": "5 festmény, ami megtanít figyelmesen hallgatni",
+  "ro": "5 tablouri care te ajută să asculți atent",
+  "lv": "5 gleznas, kas palīdz klausīties uzmanīgi",
+  "cs": "5 obrazů, které tě naučí pozorně poslouchat"
  },
  "legendes": {
-  "en": "turn the sound up 🎶\n#art #paintings #music #arthistory #slowliving"
+  "en": "turn the sound up 🎶\n#art #paintings #music #arthistory #slowliving",
+  "de": "dreh den Ton auf 🎶\n#art #paintings #music #arthistory #slowliving",
+  "fr": "monte le son 🎶\n#art #paintings #music #arthistory #slowliving",
+  "it": "alza il volume 🎶\n#art #paintings #music #arthistory #slowliving",
+  "es": "sube el volumen 🎶\n#art #paintings #music #arthistory #slowliving",
+  "pt-BR": "aumenta o som 🎶\n#art #paintings #music #arthistory #slowliving",
+  "nl": "zet het geluid harder 🎶\n#art #paintings #music #arthistory #slowliving",
+  "pl": "podgłośnij 🎶\n#art #paintings #music #arthistory #slowliving",
+  "tr": "sesi aç 🎶\n#art #paintings #music #arthistory #slowliving",
+  "sr": "pojačaj zvuk 🎶\n#art #paintings #music #arthistory #slowliving",
+  "hu": "hangosítsd fel 🎶\n#art #paintings #music #arthistory #slowliving",
+  "ro": "dă sunetul mai tare 🎶\n#art #paintings #music #arthistory #slowliving",
+  "lv": "pieliec skaņu skaļāk 🎶\n#art #paintings #music #arthistory #slowliving",
+  "cs": "zesil si zvuk 🎶\n#art #paintings #music #arthistory #slowliving"
  },
  "musique": {
   "titre": "Maggot Brain",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "5 paintings that will help you {listen closely}"
+   },
+   "de": {
+    "titre": "5 Gemälde, die dir helfen, {genau hinzuhören}"
+   },
+   "fr": {
+    "titre": "5 tableaux pour {tendre l'oreille}"
+   },
+   "it": {
+    "titre": "5 quadri che ti aiutano ad {ascoltare con attenzione}"
+   },
+   "es": {
+    "titre": "5 cuadros que te ayudan a {escuchar con atención}"
+   },
+   "pt-BR": {
+    "titre": "5 quadros para te ajudar a {ouvir com atenção}"
+   },
+   "nl": {
+    "titre": "5 schilderijen waardoor je {beter luistert}"
+   },
+   "pl": {
+    "titre": "5 obrazów, które nauczą cię {słuchać uważnie}"
+   },
+   "tr": {
+    "titre": "{Dikkatle dinlemene} yardım edecek 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika koje će ti pomoći da {slušaš pažljivo}"
+   },
+   "hu": {
+    "titre": "5 festmény, ami megtanít {figyelmesen hallgatni}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută să {asculți atent}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdz {klausīties uzmanīgi}"
+   },
+   "cs": {
+    "titre": "5 obrazů, které tě naučí {pozorně poslouchat}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "Lute Player",
     "texte": "A young man in a feathered hat plucks his lute with sheet music beside him. Valentin de Boulogne painted him mid-song."
+   },
+   "de": {
+    "titre": "Der Lautenspieler",
+    "texte": "Ein junger Mann mit Federhut zupft seine Laute, Noten neben sich. Valentin de Boulogne malte ihn mitten im Lied."
+   },
+   "fr": {
+    "titre": "Le Joueur de luth",
+    "texte": "Un jeune homme au chapeau à plumes gratte son luth, une partition à côté de lui. Valentin de Boulogne l'a peint en pleine chanson."
+   },
+   "it": {
+    "titre": "Il suonatore di liuto",
+    "texte": "Un giovane con un cappello piumato pizzica il liuto, con lo spartito accanto. Valentin de Boulogne l'ha dipinto in mezzo alla canzone."
+   },
+   "es": {
+    "titre": "El tañedor de laúd",
+    "texte": "Un joven con sombrero de plumas toca su laúd, con la partitura al lado. Valentin de Boulogne lo pintó en plena canción."
+   },
+   "pt-BR": {
+    "titre": "Tocador de Alaúde",
+    "texte": "Um jovem de chapéu com plumas dedilha o alaúde, com uma partitura ao lado. Valentin de Boulogne o pintou no meio da música."
+   },
+   "nl": {
+    "titre": "De luitspeler",
+    "texte": "Een jongeman met een hoed vol veren tokkelt op zijn luit, met bladmuziek naast zich. Valentin de Boulogne schilderde hem midden in het lied."
+   },
+   "pl": {
+    "titre": "Lutnista",
+    "texte": "Młody mężczyzna w kapeluszu z piórami szarpie struny lutni, obok leżą nuty. Valentin de Boulogne namalował go w środku piosenki."
+   },
+   "tr": {
+    "titre": "Lavta Çalan",
+    "texte": "Tüylü şapkalı genç bir adam, yanında nota kâğıdıyla lavtasını tıngırdatıyor. Valentin de Boulogne onu şarkının ortasında resmetti."
+   },
+   "sr": {
+    "titre": "Svirač lutnje",
+    "texte": "Mladić u šeširu s perjem trza lutnju, a pored njega su note. Valentin de Boulogne naslikao ga je usred pesme."
+   },
+   "hu": {
+    "titre": "A lantos",
+    "texte": "Egy tollas kalapos fiatalember pengeti a lantját, mellette kotta. Valentin de Boulogne a dal közepén festette meg."
+   },
+   "ro": {
+    "titre": "Cântărețul la lăută",
+    "texte": "Un tânăr cu pălărie cu pene ciupește coardele lăutei, cu partituri lângă el. Valentin de Boulogne l-a pictat în plin cântec."
+   },
+   "lv": {
+    "titre": "Lautas spēlētājs",
+    "texte": "Jauneklis ar spalvainu cepuri skandina lautu, blakus nošu lapas. Valentin de Boulogne viņu uzgleznoja dziesmas vidū."
+   },
+   "cs": {
+    "titre": "Loutnista",
+    "texte": "Mladík v klobouku s peřím drnká na loutnu, vedle něj noty. Valentin de Boulogne ho namaloval uprostřed písně."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "The Serenade",
     "texte": "A night scene, a lute and a warm glow on two faces. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Die Serenade",
+    "texte": "Eine Nachtszene, eine Laute und warmer Schein auf zwei Gesichtern. Ich sehe mir jeden Tag ein Gemälde auf Artura an, und jetzt fallen mir überall Details auf."
+   },
+   "fr": {
+    "titre": "La Sérénade",
+    "texte": "Une scène de nuit, un luth et une lueur chaude sur deux visages. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "La serenata",
+    "texte": "Una scena di notte, un liuto e una luce calda su due volti. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "La serenata",
+    "texte": "Una escena nocturna, un laúd y una luz cálida sobre dos rostros. Miro un cuadro al día en Artura, y ahora noto detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "A Serenata",
+    "texte": "Uma cena noturna, um alaúde e um brilho quente em dois rostos. Olho um quadro por dia no aplicativo Artura e agora percebo detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "De serenade",
+    "texte": "Een nachtelijk tafereel, een luit en een warme gloed op twee gezichten. Ik bekijk elke dag één schilderij in de app Artura en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Serenada",
+    "texte": "Nocna scena, lutnia i ciepły blask na dwóch twarzach. Oglądam jeden obraz dziennie w aplikacji Artura i teraz wszędzie łapię szczegóły."
+   },
+   "tr": {
+    "titre": "Serenat",
+    "texte": "Gece sahnesi, bir lavta ve iki yüzde sıcak bir ışık. Artura uygulamasında günde bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Serenada",
+    "texte": "Noćna scena, lutnja i topao sjaj na dva lica. Gledam po jednu sliku dnevno u aplikaciji Artura i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "A szerenád",
+    "texte": "Éjszakai jelenet, egy lant és meleg fény két arcon. Naponta egy festményt nézek az Artura alkalmazásban, és már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Serenada",
+    "texte": "Scenă de noapte, o lăută și o lumină caldă pe două chipuri. Mă uit zilnic la un tablou în aplicația Artura și acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Serenāde",
+    "texte": "Nakts aina, lauta un silta gaisma uz divām sejām. Katru dienu skatos vienu gleznu lietotnē Artura, un tagad detaļas pamanu visur."
+   },
+   "cs": {
+    "titre": "Serenáda",
+    "texte": "Noční scéna, loutna a teplé světlo na dvou tvářích. Každý den se dívám na jeden obraz v aplikaci Artura a teď si všímám detailů všude."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "Two Musicians",
     "texte": "One plays, one sings, heads almost touching. A painter from Utrecht painted two friends making music."
+   },
+   "de": {
+    "titre": "Zwei Musikanten",
+    "texte": "Einer spielt, einer singt, die Köpfe fast aneinander. Ein Maler aus Utrecht malte zwei Freunde beim Musizieren."
+   },
+   "fr": {
+    "titre": "Deux musiciens",
+    "texte": "L'un joue, l'autre chante, les têtes presque collées. Un peintre d'Utrecht a peint deux amis en train de faire de la musique."
+   },
+   "it": {
+    "titre": "Due musicisti",
+    "texte": "Uno suona, uno canta, le teste quasi unite. Un pittore di Utrecht ha dipinto due amici che fanno musica."
+   },
+   "es": {
+    "titre": "Dos músicos",
+    "texte": "Uno toca, otro canta, con las cabezas casi pegadas. Un pintor de Utrecht pintó a dos amigos haciendo música."
+   },
+   "pt-BR": {
+    "titre": "Dois Músicos",
+    "texte": "Um toca, o outro canta, cabeças quase coladas. Um pintor de Utrecht retratou dois amigos fazendo música."
+   },
+   "nl": {
+    "titre": "Twee muzikanten",
+    "texte": "De een speelt, de ander zingt, hoofden bijna tegen elkaar. Een schilder uit Utrecht schilderde twee vrienden die samen muziek maken."
+   },
+   "pl": {
+    "titre": "Dwóch muzyków",
+    "texte": "Jeden gra, drugi śpiewa, głowy prawie się stykają. Malarz z Utrechtu namalował dwóch przyjaciół, którzy razem muzykują."
+   },
+   "tr": {
+    "titre": "İki Müzisyen",
+    "texte": "Biri çalıyor, biri söylüyor, başları neredeyse birbirine değiyor. Utrechtli bir ressam müzik yapan iki arkadaşı resmetti."
+   },
+   "sr": {
+    "titre": "Dva muzičara",
+    "texte": "Jedan svira, drugi peva, glave skoro srasle. Slikar iz Utrehta naslikao je dva prijatelja kako muziciraju."
+   },
+   "hu": {
+    "titre": "Két zenész",
+    "texte": "Az egyik játszik, a másik énekel, a fejük majdnem összeér. Egy utrechti festő két barátot festett zenélés közben."
+   },
+   "ro": {
+    "titre": "Doi muzicieni",
+    "texte": "Unul cântă la instrument, celălalt cântă din gură, cu capetele aproape lipite. Un pictor din Utrecht a pictat doi prieteni făcând muzică."
+   },
+   "lv": {
+    "titre": "Divi mūziķi",
+    "texte": "Viens spēlē, otrs dzied, galvas gandrīz saskaras. Utrehtas gleznotājs uzgleznoja divus draugus muzicējam."
+   },
+   "cs": {
+    "titre": "Dva hudebníci",
+    "texte": "Jeden hraje, druhý zpívá, hlavy skoro u sebe. Utrechtský malíř namaloval dva přátele při hudbě."
    }
   }
  ]

@@ -16,7 +16,8 @@
     "sk": "ako sa zbaviť doomscrollingu",
     "tr": "Doomscrolling Nasıl Bırakılır",
     "fr": "comment arrêter le doomscrolling",
-    "sv": "så slutar du med doomscrolling"
+    "sv": "så slutar du med doomscrolling",
+    "pt-BR": "como parar com o doomscrolling"
   },
   "legendes": {
     "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok",
@@ -26,7 +27,8 @@
     "sk": "doomscrolling nie je nedostatok disciplíny. feed je vytvorený tak, aby ťa nútil stále kontrolovať. takto prevezmeš kontrolu späť.\n\nulož si to a dnes skús jednu z týchto vecí.\n\n#doomscrolling #screentime #neurovedy #sustredenie #studytok",
     "tr": "Doomscrolling disiplin eksikliği değil. Akış, seni sürekli kontrol ettirmek için kurulmuş. İşte kontrolü geri almanın yolu.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#doomscrolling #ekranzamanı #nörobilim #odaklanma #studytok",
     "fr": "Le doomscrolling n'est pas un manque de discipline. Le fil est conçu pour que tu continues de vérifier. Voici comment reprendre le contrôle.\n\nEnregistre ça et essaie l'un de ces conseils aujourd'hui.\n\n#doomscrolling #tempsdécran #neurosciences #concentration #studytok",
-    "sv": "doomscrolling handlar inte om bristande disciplin. flödet är byggt för att du ska fortsätta kolla. så här tar du tillbaka kontrollen.\n\nspara det här och testa ett av tipsen i dag.\n\n#doomscrolling #skärmtid #neurovetenskap #fokus #studytok"
+    "sv": "doomscrolling handlar inte om bristande disciplin. flödet är byggt för att du ska fortsätta kolla. så här tar du tillbaka kontrollen.\n\nspara det här och testa ett av tipsen i dag.\n\n#doomscrolling #skärmtid #neurovetenskap #fokus #studytok",
+    "pt-BR": "doomscrolling não é falta de disciplina. o feed é feito pra você ficar checando. veja como retomar o controle.\n\nsalva esse post e testa uma dessas ideias hoje.\n\n#doomscrolling #tempodetela #neurociencia #foco #estudos"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -105,6 +107,14 @@
           "med",
           "Doomscrolling"
         ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "Como",
+          "parar com",
+          "o",
+          "Doomscrolling"
+        ]
       }
     },
     {
@@ -156,6 +166,11 @@
         "titre": "Dopaminets återkoppling",
         "intro": "Flöden delar ut belöningar vid oförutsägbara tillfällen, och oförutsägbara belöningar är just de som får hjärnan att fortsätta kolla. Suget efter att scrolla växer av sig självt, även när innehållet för länge sedan slutat vara användbart.",
         "suite": "Bryt cirkeln genom att förlänga tiden mellan impulsen och skärmen. Några sekunders fördröjning, som en låst app eller en telefon i ett annat rum, ger prefrontala cortex tid att kliva in och ta tillbaka kontrollen."
+      },
+      "pt-BR": {
+        "titre": "O Ciclo de Feedback da Dopamina",
+        "intro": "Os feeds entregam recompensas em momentos imprevisíveis, e são as recompensas imprevisíveis que mantêm o cérebro checando. A vontade de rolar a tela cresce sozinha, mesmo quando o conteúdo deixou de ser útil faz tempo.",
+        "suite": "Quebre o ciclo aumentando o intervalo entre o impulso e a tela. Alguns segundos de espera, como um app bloqueado ou o celular em outro cômodo, dão ao córtex pré-frontal tempo para entrar em ação e retomar o controle."
       }
     },
     {
@@ -204,6 +219,11 @@
         "titre": "Återställ kognitiv belastning",
         "intro": "Ständiga korta videor hackar upp uppmärksamheten i små bitar och gör det svårare att hålla kvar en tanke länge. Med tiden vänjer sig hjärnan vid ytlig bearbetning, och långa uppgifter börjar kännas tyngre än de är.",
         "suite": "Byt ut scrollandet mot något som kräver långvarigt fokus: en bok, en lång artikel, ett praktiskt projekt eller en strukturerad lektion. Några dagar av det återställer hur mycket koncentration som känns normalt."
+      },
+      "pt-BR": {
+        "titre": "Restaurando a Carga Cognitiva",
+        "intro": "Vídeos curtos o tempo todo picotam a atenção e dificultam sustentar um único pensamento por muito tempo. Com o tempo o cérebro se acostuma ao processamento superficial, e tarefas longas passam a parecer mais pesadas do que são.",
+        "suite": "Troque a rolagem por algo que exija foco contínuo: um livro, um artigo longo, um projeto prático ou uma aula estruturada. Alguns dias assim reajustam o que parece normal em termos de concentração."
       }
     },
     {
@@ -247,6 +267,11 @@
         "titre": "Det jag gör istället",
         "intro": "Jag scrollar inte på kvällarna längre. Varje kväll gör jag en kort lektion på Sophia: historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
         "suite": "De är skrivna av riktiga professorer, med ett litet quiz efteråt. Det fyller tomrummet som flödet brukade ta."
+      },
+      "pt-BR": {
+        "titre": "O Que Eu Faço no Lugar",
+        "intro": "Eu não rolo mais a tela à noite. Toda noite faço uma lição curta na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "São escritas por professores de verdade, com um quizinho no final. Isso preenche o vazio que o feed ocupava."
       }
     },
     {
@@ -296,8 +321,13 @@
       },
       "sv": {
         "titre": "Kontroll över visuella triggers",
-        "intro": "Starka, ständigt skiftande bilder drar till sig uppmärksamheten genom bottom-up-bearbetning. Notisprickar och blinkande ikoner aktiverar hjärnans salienznätverk och överröstar det du hade bestämt dig för att fokusera på.",
-        "suite": "Ta bort utlösarna. Sätt skärmen i gråskala, dölj notisprickar och flytta de appar du använder utan att tänka bort från startskärmen. Med färre signaler som slåss om uppmärksamheten blir det inte längre automatiskt att ta upp telefonen."
+        "intro": "Ljusa, ständigt skiftande bilder fångar uppmärksamheten via bottom-up-bearbetning. Notisprickar och blinkande ikoner aktiverar hjärnans salienznätverk och överröstar det du hade bestämt dig för att fokusera på.",
+        "suite": "Ta bort utlösarna. Sätt skärmen i gråskala, dölj notisprickar och flytta bort från startskärmen de appar du öppnar utan att tänka. Med färre signaler som slåss om uppmärksamheten blir det inte längre automatiskt att ta upp telefonen."
+      },
+      "pt-BR": {
+        "titre": "Controle dos Gatilhos Visuais",
+        "intro": "Imagens brilhantes e em mudança constante puxam a atenção pelo processamento ascendente. Selos de notificação e ícones piscando ativam a rede de saliência do cérebro e atropelam aquilo em que você tinha decidido focar.",
+        "suite": "Tire os gatilhos. Deixe a tela em escala de cinza, esconda os selos de notificação e tire da tela inicial os apps que você usa no automático. Com menos estímulos disputando a atenção, pegar o celular deixa de ser automático."
       }
     },
     {
@@ -345,7 +375,12 @@
       "sv": {
         "titre": "Friktion och fördröjning",
         "intro": "Beteenden som kräver ansträngning sker mer sällan. Varje extra steg mellan dig och flödet försvagar vanan, eftersom hjärnan föredrar vägen med minst motstånd.",
-        "suite": "Logga ut efter varje användning, ta bort genvägen och ladda telefonen utanför sovrummet. Inget av det kräver viljestyrka: de extra stegen gör jobbet åt dig."
+        "suite": "Logga ut efter varje användning, ta bort genvägen och ladda telefonen utanför sovrummet. Inget av det kräver viljestyrka: de extra stegen gör jobbet."
+      },
+      "pt-BR": {
+        "titre": "Atrito e Latência",
+        "intro": "Comportamentos que exigem esforço acontecem menos. Cada passo extra entre você e o feed enfraquece o hábito, porque o cérebro prefere o caminho de menor resistência.",
+        "suite": "Saia da conta depois de cada uso, apague o atalho e carregue o celular fora do quarto. Nada disso exige força de vontade: os passos extras fazem o trabalho por você."
       }
     },
     {
@@ -394,6 +429,11 @@
         "titre": "Ersättningsvanor",
         "intro": "När du tar bort en vana blir det ett tomrum, och hjärnan fyller det med det som ligger närmast. Bestäm i förväg vad du ska göra när suget dyker upp, annars vinner den gamla rutinen utan kamp.",
         "suite": "Ha en bok på soffan, ett anteckningsblock på skrivbordet eller en kort promenad redo för de stunderna. Suget avtar snabbare när något annat redan väntar på att göras."
+      },
+      "pt-BR": {
+        "titre": "Hábitos de Substituição",
+        "intro": "Tirar um hábito deixa um vazio, e o cérebro o preenche com o que estiver mais perto. Decida de antemão o que você vai fazer quando a vontade aparecer, ou a rotina antiga vence por padrão.",
+        "suite": "Deixe um livro no sofá, um caderno na mesa ou uma caminhada curta pronta para esses momentos. A vontade passa mais rápido quando já há outra coisa esperando para ser feita."
       }
     }
   ]

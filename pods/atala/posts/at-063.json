@@ -1,0 +1,550 @@
+{
+ "id": "at-063",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7718814641773661479",
+  "vues": 16400,
+  "publie_le": "2026-12-13",
+  "accroche": "courir 2 fois / par semaine / et ça suffit pour progresser"
+ },
+ "titre": {
+  "en": "running twice a week do and don’ts",
+  "fr": "courir 2 fois par semaine : les do & don’ts",
+  "de": "2-mal pro woche laufen: die do & don’ts",
+  "it": "correre 2 volte a settimana: i do & don’ts",
+  "es-419": "correr 2 veces por semana: los do & don’ts",
+  "hu": "heti 2 futás: a do & don’ts",
+  "ro": "alergat de 2 ori pe săptămână: do & don’ts",
+  "tr": "haftada 2 koşu: do & don’ts",
+  "el": "τρέξιμο 2 φορές τη βδομάδα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #beginnerrunner #runnergirl #girlswhorun #runningtips",
+  "fr": "#running #debutante #runnergirl #courseapied #courir",
+  "de": "#laufen #running #laufanfänger #girlswhorun #lauftipps",
+  "it": "#corsa #running #principiante #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #principiante #girlswhorun #tipsderunning",
+  "hu": "#futás #running #kezdőfutó #girlswhorun #futótippek",
+  "ro": "#alergare #running #incepator #girlswhorun #sfaturi",
+  "tr": "#koşu #running #yenibaşlayan #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #αρχάριοι #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « courir 2 fois par semaine, et ça suffit pour progresser » (@hannah.run5, 16,4 k, 13/12), 1er de la liste du 14/12, slides relevées avec Apify. Son format (un semainier sur fond vert) n'est pas dans l'atelier : son accroche, sa semaine (25' facile, renfo 10', 35' long) et ses « pourquoi » sont refaits en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque (les siennes : Garmin, Hoka, Salomon). Carte Calyra au milieu des « Do » de « la récup » (slide 4), à côté de son « un vrai repas après » ; une slide « dans 10 semaines » ferme le post. Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "running twice a week\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir 2 fois par semaine :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "2-mal pro woche laufen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre 2 volte a settimana:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr 2 veces por semana:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "heti 2 futás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat de 2 ori pe săptămână:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "haftada 2 koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο 2 φορές τη βδομάδα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/halteres.png",
+    "images/objets/chaussures-trail.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/gel.png"
+   ],
+   "en": {
+    "titre": "your week",
+    "do": [
+     "25 min easy\non monday",
+     "10 min of\nstrength",
+     "35 min long\non saturday"
+    ],
+    "dont": [
+     "running two\ndays in a row",
+     "pushing every\nsingle run"
+    ]
+   },
+   "fr": {
+    "titre": "ta semaine",
+    "do": [
+     "25 min facile\nle lundi",
+     "10 min\nde renfo",
+     "35 min\nle samedi"
+    ],
+    "dont": [
+     "courir deux\njours de suite",
+     "forcer à\nchaque sortie"
+    ]
+   },
+   "de": {
+    "titre": "deine woche",
+    "do": [
+     "25 min locker\nam montag",
+     "10 min\nkraft",
+     "35 min lang\nam samstag"
+    ],
+    "dont": [
+     "zwei tage\nhintereinander",
+     "jeden lauf\nhart laufen"
+    ]
+   },
+   "it": {
+    "titre": "la tua settimana",
+    "do": [
+     "25 min facili\nil lunedì",
+     "10 min di\nrinforzo",
+     "35 min lunghi\nil sabato"
+    ],
+    "dont": [
+     "due giorni\ndi fila",
+     "spingere\nogni volta"
+    ]
+   },
+   "es-419": {
+    "titre": "tu semana",
+    "do": [
+     "25 min suave\nel lunes",
+     "10 min\nde fuerza",
+     "35 min largos\nel sábado"
+    ],
+    "dont": [
+     "dos días\nseguidos",
+     "forzar cada\nsalida"
+    ]
+   },
+   "hu": {
+    "titre": "a heted",
+    "do": [
+     "hétfőn 25\nperc laza",
+     "10 perc\nerősítés",
+     "szombaton\n35 perc"
+    ],
+    "dont": [
+     "két nap\negymás után",
+     "minden futást\nerőltetni"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna ta",
+    "do": [
+     "25 min ușor\nlunea",
+     "10 min\nde forță",
+     "35 min\nsâmbăta"
+    ],
+    "dont": [
+     "două zile\nla rând",
+     "să forțezi\nfiecare tură"
+    ]
+   },
+   "tr": {
+    "titre": "haftan",
+    "do": [
+     "pazartesi\n25 dk rahat",
+     "10 dk\nkuvvet",
+     "cumartesi\n35 dk"
+    ],
+    "dont": [
+     "üst üste\niki gün",
+     "her koşuda\nzorlamak"
+    ]
+   },
+   "el": {
+    "titre": "η εβδομάδα σου",
+    "do": [
+     "25 λεπτά\nχαλαρά δευτέρα",
+     "10 λεπτά\nενδυνάμωση",
+     "35 λεπτά\nτο σάββατο"
+    ],
+    "dont": [
+     "δύο μέρες\nσυνεχόμενα",
+     "ζόρι σε\nκάθε τρέξιμο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tortue.png",
+    "images/objets/carnet.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the plan",
+    "do": [
+     "easy enough\nto chat",
+     "+5 min\nevery week",
+     "a longer run\non weekends"
+    ],
+    "dont": [
+     "adding runs\ntoo soon",
+     "a plan you\ncan’t keep"
+    ]
+   },
+   "fr": {
+    "titre": "le plan",
+    "do": [
+     "assez lent\npour parler",
+     "+5 min\nchaque semaine",
+     "une plus\nlongue le w-e"
+    ],
+    "dont": [
+     "en ajouter\ntrop tôt",
+     "un plan\nintenable"
+    ]
+   },
+   "de": {
+    "titre": "der plan",
+    "do": [
+     "locker genug\nzum reden",
+     "+5 min\npro woche",
+     "ein längerer\nlauf am we"
+    ],
+    "dont": [
+     "zu früh mehr\nläufe",
+     "ein plan,\nder nicht hält"
+    ]
+   },
+   "it": {
+    "titre": "il piano",
+    "do": [
+     "lenta da\npoter parlare",
+     "+5 min\nogni settimana",
+     "una più\nlunga nel w-e"
+    ],
+    "dont": [
+     "troppe corse\ntroppo presto",
+     "un piano\nimpossibile"
+    ]
+   },
+   "es-419": {
+    "titre": "el plan",
+    "do": [
+     "lento como\npara hablar",
+     "+5 min\ncada semana",
+     "una más larga\nel finde"
+    ],
+    "dont": [
+     "sumar salidas\nmuy pronto",
+     "un plan que\nno sostienes"
+    ]
+   },
+   "hu": {
+    "titre": "a terv",
+    "do": [
+     "elég lassan\na beszédhez",
+     "+5 perc\nhetente",
+     "hétvégén\negy hosszabb"
+    ],
+    "dont": [
+     "túl korán\ntöbb futás",
+     "tarthatatlan\nterv"
+    ]
+   },
+   "ro": {
+    "titre": "planul",
+    "do": [
+     "lent cât\nsă vorbești",
+     "+5 min pe\nsăptămână",
+     "una mai lungă\nîn weekend"
+    ],
+    "dont": [
+     "prea multe\nture devreme",
+     "un plan\nimposibil"
+    ]
+   },
+   "tr": {
+    "titre": "plan",
+    "do": [
+     "konuşacak\nkadar yavaş",
+     "her hafta\n+5 dk",
+     "hafta sonu\nuzun koşu"
+    ],
+    "dont": [
+     "erkenden\nkoşu eklemek",
+     "sürmeyecek\nbir plan"
+    ]
+   },
+   "el": {
+    "titre": "το πλάνο",
+    "do": [
+     "αργά, να\nμιλάς άνετα",
+     "+5 λεπτά\nτη βδομάδα",
+     "ένα μεγάλο\nστο σ/κ"
+    ],
+    "dont": [
+     "βιασύνη\nστα τρεξίματα",
+     "πλάνο που\nδεν βγαίνει"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bol-riz-poulet.png",
+    "calyra",
+    "images/objets/rouleau.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/cafes.png"
+   ],
+   "en": {
+    "titre": "recovery",
+    "do": [
+     "a real meal\nafter",
+     "your macros in\nthe calyra app",
+     "foam roll\nyour calves"
+    ],
+    "dont": [
+     "skipping the\nmeal after",
+     "coffee instead\nof sleep"
+    ]
+   },
+   "fr": {
+    "titre": "la récup",
+    "do": [
+     "un vrai repas\naprès",
+     "tes macros via\nl’appli calyra",
+     "rouleau sur\nles mollets"
+    ],
+    "dont": [
+     "sauter le\nrepas d’après",
+     "du café au\nlieu de dormir"
+    ]
+   },
+   "de": {
+    "titre": "die erholung",
+    "do": [
+     "danach richtig\nessen",
+     "makros in der\ncalyra-app",
+     "waden\nausrollen"
+    ],
+    "dont": [
+     "das essen\nauslassen",
+     "kaffee statt\nschlaf"
+    ]
+   },
+   "it": {
+    "titre": "il recupero",
+    "do": [
+     "un vero pasto\ndopo",
+     "i tuoi macro\nnell’app calyra",
+     "rullo sui\npolpacci"
+    ],
+    "dont": [
+     "saltare il\npasto dopo",
+     "caffè invece\ndel sonno"
+    ]
+   },
+   "es-419": {
+    "titre": "la recuperación",
+    "do": [
+     "una comida\nreal después",
+     "tus macros en\nla app calyra",
+     "rodillo en\npantorrillas"
+    ],
+    "dont": [
+     "saltarte la\ncomida",
+     "café en vez\nde dormir"
+    ]
+   },
+   "hu": {
+    "titre": "a regeneráció",
+    "do": [
+     "utána egy\nrendes étel",
+     "makrók a\ncalyra\nalkalmazásban",
+     "görgőzd a\nvádlid"
+    ],
+    "dont": [
+     "kihagyni\naz evést",
+     "kávé alvás\nhelyett"
+    ]
+   },
+   "ro": {
+    "titre": "recuperarea",
+    "do": [
+     "o masă\nadevărată",
+     "macro-urile în\naplicația\ncalyra",
+     "rulou pe\ngambe"
+    ],
+    "dont": [
+     "să sari\npeste masă",
+     "cafea în loc\nde somn"
+    ]
+   },
+   "tr": {
+    "titre": "toparlanma",
+    "do": [
+     "sonra gerçek\nbir öğün",
+     "makrolar\ncalyra\nuygulamasında",
+     "baldıra\nrulo"
+    ],
+    "dont": [
+     "sonraki öğünü\natlamak",
+     "uyku yerine\nkahve"
+    ]
+   },
+   "el": {
+    "titre": "η αποκατάσταση",
+    "do": [
+     "ένα κανονικό\nγεύμα μετά",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ρολό στις\nγάμπες"
+    ],
+    "dont": [
+     "να μην\nτρως μετά",
+     "καφές αντί\nγια ύπνο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/medaille.png",
+    "images/objets/journal.png",
+    "images/objets/bouillotte.png"
+   ],
+   "dont": [
+    "images/objets/telephone.png",
+    "images/objets/casquette.png"
+   ],
+   "en": {
+    "titre": "in 10 weeks",
+    "do": [
+     "5 km in\n10 weeks",
+     "doable on\nbusy weeks",
+     "tendons get\ntime to adapt"
+    ],
+    "dont": [
+     "comparing\nyourself",
+     "quitting on\nbusy weeks"
+    ]
+   },
+   "fr": {
+    "titre": "dans 10 semaines",
+    "do": [
+     "5 km en\n10 semaines",
+     "ça tient\nmême débordée",
+     "tes tendons\ns’adaptent"
+    ],
+    "dont": [
+     "te comparer",
+     "lâcher quand\nc’est chargé"
+    ]
+   },
+   "de": {
+    "titre": "in 10 wochen",
+    "do": [
+     "5 km in\n10 wochen",
+     "machbar in\nvollen wochen",
+     "sehnen haben\nzeit"
+    ],
+    "dont": [
+     "dich\nvergleichen",
+     "aufhören bei\nvollen wochen"
+    ]
+   },
+   "it": {
+    "titre": "tra 10 settimane",
+    "do": [
+     "5 km in\n10 settimane",
+     "fattibile\nanche se piena",
+     "i tendini\nsi adattano"
+    ],
+    "dont": [
+     "confrontarti",
+     "mollare se\nsei piena"
+    ]
+   },
+   "es-419": {
+    "titre": "en 10 semanas",
+    "do": [
+     "5 km en\n10 semanas",
+     "sigues aunque\nestés ocupada",
+     "tus tendones\nse adaptan"
+    ],
+    "dont": [
+     "compararte",
+     "dejarlo en\nsemanas llenas"
+    ]
+   },
+   "hu": {
+    "titre": "10 hét múlva",
+    "do": [
+     "5 km\n10 hét alatt",
+     "kitartasz\nsűrű héten is",
+     "az inak\nalkalmazkodnak"
+    ],
+    "dont": [
+     "hasonlítgatni\nmagad",
+     "feladni\nsűrű héten"
+    ]
+   },
+   "ro": {
+    "titre": "în 10 săptămâni",
+    "do": [
+     "5 km în\n10 săptămâni",
+     "merge și\nîn zile pline",
+     "tendoanele\nse adaptează"
+    ],
+    "dont": [
+     "să te\ncompari",
+     "renunți când\nești prinsă"
+    ]
+   },
+   "tr": {
+    "titre": "10 hafta sonra",
+    "do": [
+     "10 haftada\n5 km",
+     "yoğun haftada\nda devam",
+     "tendonlar\nalışır"
+    ],
+    "dont": [
+     "kendini\nkıyaslamak",
+     "yoğun haftada\nbırakmak"
+    ]
+   },
+   "el": {
+    "titre": "σε 10 εβδομάδες",
+    "do": [
+     "5 χλμ σε\n10 εβδομάδες",
+     "βγαίνει και\nόταν τρέχεις",
+     "οι τένοντες\nπροσαρμόζονται"
+    ],
+    "dont": [
+     "να συγκρίνεσαι",
+     "τα παρατάς\nόταν πνίγεσαι"
+    ]
+   }
+  }
+ ]
+}

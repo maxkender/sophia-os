@@ -1,0 +1,613 @@
+{
+ "id": "rc-028",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+  "vues": 693300,
+  "publie_le": "2025-03-22",
+  "accroche": "sağlıksız beslenmek burjuva işidir"
+ },
+ "titre": {
+  "es": "comer mal es cosa de ricos",
+  "en": "eating junk is for the rich",
+  "hu": "egészségtelenül enni úri huncutság",
+  "sr": "jesti nezdravo je za bogataše",
+  "it": "mangiare male è roba da ricchi",
+  "ro": "să mănânci nesănătos e de bogați",
+  "pt-BR": "comer mal é coisa de rico"
+ },
+ "legendes": {
+  "es": "desliza hasta el final 😌\n\n#comidasaludable #recetassanas #ideasdecomida #comersano #dieta",
+  "en": "swipe to the end 😌\n\n#healthyeating #healthyrecipes #mealideas #eatclean #healthyhabits",
+  "hu": "lapozz a végéig 😌\n\n#egeszseges #receptek #etelotletek #egeszsegeseletmod #dieta",
+  "sr": "prevuci do kraja 😌\n\n#zdravahrana #recepti #idejezaobrok #zdravaishrana #dijeta",
+  "it": "scorri fino alla fine 😌\n\n#mangiaresano #ricettesane #ideepasti #cibosano #dieta",
+  "ro": "glisează până la final 😌\n\n#mancaresanatoasa #retete #ideidemancare #retetesanatoase #dieta",
+  "pt-BR": "arrasta até o final 😌\n\n#comidasaudavel #receitas #ideiasderefeicao #alimentacaosaudavel #dieta"
+ },
+ "musique": {
+  "titre": "yagzzvids - orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762"
+ },
+ "notes": "Remake de son post à 693,3 k vues (@diyetteyz, 22/03/2025, 8 slides, une assiette et un mot par slide : « sağlıksız / beslenmek / burjuva / işidir / biz / sağlıklı beslenen / zayıflamak isteyen / kızlarız »), SANS IA : ses photos au pixel près, ses mots en étiquettes blanches de TikTok qui couvrent chacun le sien. Sa phrase réécrite sans « zayıflamak isteyen » (qui veulent maigrir) : « comer mal es cosa de ricos, nosotras somos chicas que comen sano y se cuidan, así de simple ». Marques floutées en doux : l'étiquette du sachet de thé (slide 1), le logo du paquet de galettes (slide 4). Slide Calyra AJOUTÉE à la fin (des tartines d'avocat et banane de la banque, la vraie capture, libellés traduits). Musique : « yagzzvids - orijinal ses » (relevée par la veille), le lien du post en tient lieu.",
+ "images": {
+  "images/source/7484620951745727762/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 1
+  },
+  "images/source/7484620951745727762/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 2
+  },
+  "images/source/7484620951745727762/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 3
+  },
+  "images/source/7484620951745727762/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 4
+  },
+  "images/source/7484620951745727762/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 5
+  },
+  "images/source/7484620951745727762/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 6
+  },
+  "images/source/7484620951745727762/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 7
+  },
+  "images/source/7484620951745727762/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7484620951745727762",
+   "slide": 8
+  },
+  "images/banque/tostadas-aguacate-platano.jpg": {
+   "source": "banque",
+   "banque": "05c86077-4b9a-4ea2-ab49-2411e3e8008a"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7484620951745727762/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      760,
+      520,
+      110,
+      110
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      384,
+      672,
+      312,
+      104
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "comer mal"
+   },
+   "en": {
+    "t1": "eating junk"
+   },
+   "hu": {
+    "t1": "egészségtelenül enni"
+   },
+   "sr": {
+    "t1": "jesti nezdravo"
+   },
+   "it": {
+    "t1": "mangiare male"
+   },
+   "ro": {
+    "t1": "să mănânci nesănătos"
+   },
+   "pt-BR": {
+    "t1": "comer mal"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      336,
+      896,
+      408,
+      96
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "es cosa"
+   },
+   "en": {
+    "t1": "is"
+   },
+   "hu": {
+    "t1": "az"
+   },
+   "sr": {
+    "t1": "je"
+   },
+   "it": {
+    "t1": "è"
+   },
+   "ro": {
+    "t1": "e"
+   },
+   "pt-BR": {
+    "t1": "é"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      400,
+      672,
+      280,
+      104
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "de ricos,"
+   },
+   "en": {
+    "t1": "for the rich,"
+   },
+   "hu": {
+    "t1": "úri huncutság,"
+   },
+   "sr": {
+    "t1": "za bogataše,"
+   },
+   "it": {
+    "t1": "roba da ricchi,"
+   },
+   "ro": {
+    "t1": "de bogați,"
+   },
+   "pt-BR": {
+    "t1": "coisa de rico,"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      150,
+      670,
+      150,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      432,
+      904,
+      232,
+      120
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "nosotras"
+   },
+   "en": {
+    "t1": "we"
+   },
+   "hu": {
+    "t1": "mi"
+   },
+   "sr": {
+    "t1": "mi"
+   },
+   "it": {
+    "t1": "noi"
+   },
+   "ro": {
+    "t1": "noi"
+   },
+   "pt-BR": {
+    "t1": "nós"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      472,
+      888,
+      144,
+      96
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "somos chicas"
+   },
+   "en": {
+    "t1": "are girls"
+   },
+   "hu": {
+    "t1": "olyan lányok vagyunk,"
+   },
+   "sr": {
+    "t1": "smo devojke"
+   },
+   "it": {
+    "t1": "siamo ragazze"
+   },
+   "ro": {
+    "t1": "suntem fete"
+   },
+   "pt-BR": {
+    "t1": "somos meninas"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/6.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      264,
+      656,
+      552,
+      112
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "que comen sano"
+   },
+   "en": {
+    "t1": "who eat healthy"
+   },
+   "hu": {
+    "t1": "akik egészségesen esznek"
+   },
+   "sr": {
+    "t1": "koje jedu zdravo"
+   },
+   "it": {
+    "t1": "che mangiano sano"
+   },
+   "ro": {
+    "t1": "care mănâncă sănătos"
+   },
+   "pt-BR": {
+    "t1": "que comem saudável"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/7.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      184,
+      880,
+      600,
+      96
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "y se cuidan"
+   },
+   "en": {
+    "t1": "and take care"
+   },
+   "hu": {
+    "t1": "és vigyáznak magukra"
+   },
+   "sr": {
+    "t1": "i brinu o sebi"
+   },
+   "it": {
+    "t1": "e si prendono cura di sé"
+   },
+   "ro": {
+    "t1": "și au grijă de ele"
+   },
+   "pt-BR": {
+    "t1": "e se cuidam"
+   }
+  },
+  {
+   "image": "images/source/7484620951745727762/8.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      408,
+      680,
+      264,
+      96
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "así de simple"
+   },
+   "en": {
+    "t1": "simple as that"
+   },
+   "hu": {
+    "t1": "ennyi"
+   },
+   "sr": {
+    "t1": "i tačka"
+   },
+   "it": {
+    "t1": "punto"
+   },
+   "ro": {
+    "t1": "și gata"
+   },
+   "pt-BR": {
+    "t1": "simples assim"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/tostadas-aguacate-platano.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

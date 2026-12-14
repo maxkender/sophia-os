@@ -8,6 +8,7 @@
 // - les libellés de la capture de Calyra : TikTok Sans.
 
 import { GlobalFonts } from "@napi-rs/canvas";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 const DOSSIER = join(import.meta.dirname, "..", "polices");
@@ -25,3 +26,8 @@ GlobalFonts.registerFromPath(join(DOSSIER, "DMSerifDisplay-400.ttf"), POLICE.ser
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktok);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.gras);
+
+// Leurs emoji (❌ ✅ 💬 🥗 ☕) : la police couleur du système, en secours derrière
+// chacune des nôtres (police() l'ajoute), si elle est là.
+const EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf";
+export const EMOJI_OK = existsSync(EMOJI) && !!GlobalFonts.registerFromPath(EMOJI, "RC Emoji");

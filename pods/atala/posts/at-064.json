@@ -1,0 +1,550 @@
+{
+ "id": "at-064",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7715482033073524007",
+  "vues": 10000,
+  "publie_le": "2026-12-04",
+  "accroche": "si je reprenais / la course / après 6 mois d’arrêt"
+ },
+ "titre": {
+  "en": "back after 6 months off do and don’ts",
+  "fr": "reprendre après 6 mois : les do & don’ts",
+  "de": "nach 6 monaten pause: die do & don’ts",
+  "it": "ricominciare dopo 6 mesi: i do & don’ts",
+  "es-419": "volver tras 6 meses: los do & don’ts",
+  "hu": "újrakezdés 6 hónap után: a do & don’ts",
+  "ro": "revenirea după 6 luni: do & don’ts",
+  "tr": "6 ay aradan sonra: do & don’ts",
+  "el": "επιστροφή μετά από 6 μήνες: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #comeback #runnergirl #girlswhorun #runningtips",
+  "fr": "#courseapied #running #conseil #debutante #reprise",
+  "de": "#laufen #comeback #running #girlswhorun #lauftipps",
+  "it": "#corsa #ripresa #running #girlswhorun #consiglirunning",
+  "es-419": "#correr #regreso #running #girlswhorun #tipsderunning",
+  "hu": "#futás #újrakezdés #running #girlswhorun #futótippek",
+  "ro": "#alergare #revenire #running #girlswhorun #sfaturi",
+  "tr": "#koşu #geridönüş #running #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #επιστροφή #running #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « si je reprenais la course après 6 mois d'arrêt » (@hannah.run5, 10 k, 04/12), liste du 14/12, slides relevées avec Apify. Son format (kit en vignettes, semainier sur fond violet) n'est pas dans l'atelier : son kit, sa première semaine (marche 30', 1'/1' ×10, renfo 15') et « à ton rythme » refaits en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque (les siennes : Asics, Brooks, Garmin, Salomon, Shokz, Body Glide). « Courir 3 fois par semaine » (7717711928423894305, même gabarit que at-063) gardé pour demain. Carte Calyra au milieu des « Do » de « après chaque sortie » (slide 4) ; une slide « les semaines d'après » ferme le post. Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-pluie.png",
+   "en": {
+    "titre": "back after 6 months off\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "reprendre après 6 mois :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "nach 6 monaten pause:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "ricominciare dopo 6 mesi:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "volver tras 6 meses:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "újrakezdés 6 hónap után:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "revenirea după 6 luni:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "6 ay aradan sonra:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "επιστροφή μετά από 6 μήνες:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/chaussettes.png",
+    "images/objets/baume.png"
+   ],
+   "dont": [
+    "images/objets/montre.png",
+    "images/objets/vieilles-baskets.png"
+   ],
+   "en": {
+    "titre": "what I’d take",
+    "do": [
+     "cushioned\nshoes",
+     "new socks vs\nblisters",
+     "anti-chafe\nbalm"
+    ],
+    "dont": [
+     "staring at\nyour pace",
+     "old shoes\nfrom before"
+    ]
+   },
+   "fr": {
+    "titre": "ce que je prendrais",
+    "do": [
+     "des baskets\namorties",
+     "chaussettes\nanti-ampoules",
+     "un baume\nprotecteur"
+    ],
+    "dont": [
+     "regarder\nton allure",
+     "tes vieilles\nbaskets"
+    ]
+   },
+   "de": {
+    "titre": "was ich mitnehme",
+    "do": [
+     "gedämpfte\nschuhe",
+     "neue socken\ngegen blasen",
+     "anti-scheuer-\nbalsam"
+    ],
+    "dont": [
+     "aufs tempo\nstarren",
+     "die alten\nschuhe"
+    ]
+   },
+   "it": {
+    "titre": "cosa prenderei",
+    "do": [
+     "scarpe\nammortizzate",
+     "calze nuove\nanti vesciche",
+     "balsamo anti-\nsfregamento"
+    ],
+    "dont": [
+     "fissare\nil passo",
+     "le scarpe\nvecchie"
+    ]
+   },
+   "es-419": {
+    "titre": "lo que llevaría",
+    "do": [
+     "tenis con\namortiguación",
+     "calcetines\nanti ampollas",
+     "bálsamo\nantirrozaduras"
+    ],
+    "dont": [
+     "mirar el\nritmo",
+     "tus tenis\nviejos"
+    ]
+   },
+   "hu": {
+    "titre": "amit vinnék",
+    "do": [
+     "párnázott\ncipő",
+     "új zokni a\nhólyagok ellen",
+     "dörzsölés\nelleni balzsam"
+    ],
+    "dont": [
+     "a tempót\nbámulni",
+     "a régi\ncipő"
+    ]
+   },
+   "ro": {
+    "titre": "ce aș lua",
+    "do": [
+     "pantofi cu\namortizare",
+     "șosete noi\nanti-bășici",
+     "balsam\nanti-frecare"
+    ],
+    "dont": [
+     "să te uiți\nla ritm",
+     "pantofii\nvechi"
+    ]
+   },
+   "tr": {
+    "titre": "ne alırdım",
+    "do": [
+     "yastıklı\nayakkabı",
+     "su toplamasına\nkarşı çorap",
+     "sürtünme\nkremi"
+    ],
+    "dont": [
+     "tempoya\nbakmak",
+     "eski\nayakkabılar"
+    ]
+   },
+   "el": {
+    "titre": "τι θα έπαιρνα",
+    "do": [
+     "παπούτσια με\nαπορρόφηση",
+     "κάλτσες κατά\nτων φουσκάλων",
+     "βάλσαμο κατά\nτου τριψίματος"
+    ],
+    "dont": [
+     "να κοιτάς\nτον ρυθμό",
+     "τα παλιά\nπαπούτσια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/casquette.png",
+    "images/objets/chrono.png",
+    "images/objets/elastique.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "my first week",
+    "do": [
+     "a 30 min\nwalk",
+     "1 min run,\n1 min walk ×10",
+     "15 min of\nstrength"
+    ],
+    "dont": [
+     "chasing your\nold pace",
+     "running\nevery day"
+    ]
+   },
+   "fr": {
+    "titre": "ma 1re semaine",
+    "do": [
+     "30 min\nde marche",
+     "1’ course,\n1’ marche ×10",
+     "15 min\nde renfo"
+    ],
+    "dont": [
+     "ton allure\nd’avant",
+     "courir tous\nles jours"
+    ]
+   },
+   "de": {
+    "titre": "meine erste woche",
+    "do": [
+     "30 min\nspazieren",
+     "1’ laufen,\n1’ gehen ×10",
+     "15 min\nkraft"
+    ],
+    "dont": [
+     "dein altes\ntempo jagen",
+     "jeden tag\nlaufen"
+    ]
+   },
+   "it": {
+    "titre": "la mia prima settimana",
+    "do": [
+     "30 min di\ncamminata",
+     "1’ corsa,\n1’ passo ×10",
+     "15 min di\nrinforzo"
+    ],
+    "dont": [
+     "il passo\ndi prima",
+     "correre ogni\ngiorno"
+    ]
+   },
+   "es-419": {
+    "titre": "mi primera semana",
+    "do": [
+     "30 min de\ncaminata",
+     "1’ trote,\n1’ caminar ×10",
+     "15 min\nde fuerza"
+    ],
+    "dont": [
+     "tu ritmo\nde antes",
+     "correr todos\nlos días"
+    ]
+   },
+   "hu": {
+    "titre": "az első hetem",
+    "do": [
+     "30 perc\nséta",
+     "1’ futás,\n1’ séta ×10",
+     "15 perc\nerősítés"
+    ],
+    "dont": [
+     "a régi\ntempó",
+     "futás minden\nnap"
+    ]
+   },
+   "ro": {
+    "titre": "prima mea săptămână",
+    "do": [
+     "30 min\nde mers",
+     "1’ alergat,\n1’ mers ×10",
+     "15 min\nde forță"
+    ],
+    "dont": [
+     "ritmul\nde dinainte",
+     "alergat\nzilnic"
+    ]
+   },
+   "tr": {
+    "titre": "ilk haftam",
+    "do": [
+     "30 dk\nyürüyüş",
+     "1’ koşu,\n1’ yürüyüş ×10",
+     "15 dk\nkuvvet"
+    ],
+    "dont": [
+     "eski\ntempon",
+     "her gün\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "η 1η μου εβδομάδα",
+    "do": [
+     "30 λεπτά\nπερπάτημα",
+     "1’ τρέξιμο,\n1’ βάδισμα ×10",
+     "15 λεπτά\nενδυνάμωση"
+    ],
+    "dont": [
+     "ο παλιός\nρυθμός",
+     "τρέξιμο\nκάθε μέρα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/yaourt.png",
+    "calyra",
+    "images/objets/rouleau.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "after each run",
+    "do": [
+     "protein\nafter",
+     "your macros in\nthe calyra app",
+     "roll your\ncalves 5 min"
+    ],
+    "dont": [
+     "skipping the\nmeal after",
+     "wine as\nrecovery"
+    ]
+   },
+   "fr": {
+    "titre": "après chaque sortie",
+    "do": [
+     "des protéines\naprès",
+     "tes macros via\nl’appli calyra",
+     "5 min de\nrouleau"
+    ],
+    "dont": [
+     "sauter le\nrepas d’après",
+     "du vin pour\nrécupérer"
+    ]
+   },
+   "de": {
+    "titre": "nach jedem lauf",
+    "do": [
+     "protein\ndanach",
+     "makros in der\ncalyra-app",
+     "5 min waden\nrollen"
+    ],
+    "dont": [
+     "das essen\nauslassen",
+     "wein zur\nerholung"
+    ]
+   },
+   "it": {
+    "titre": "dopo ogni corsa",
+    "do": [
+     "proteine\ndopo",
+     "i tuoi macro\nnell’app calyra",
+     "5 min di rullo\nai polpacci"
+    ],
+    "dont": [
+     "saltare il\npasto dopo",
+     "vino per\nrecuperare"
+    ]
+   },
+   "es-419": {
+    "titre": "después de correr",
+    "do": [
+     "proteína\ndespués",
+     "tus macros en\nla app calyra",
+     "5 min rodillo\npantorrillas"
+    ],
+    "dont": [
+     "saltarte la\ncomida",
+     "vino para\nrecuperar"
+    ]
+   },
+   "hu": {
+    "titre": "minden futás után",
+    "do": [
+     "fehérje\nutána",
+     "makrók a\ncalyra\nalkalmazásban",
+     "5 perc vádli-\ngörgőzés"
+    ],
+    "dont": [
+     "kihagyni\naz evést",
+     "bor a\nregeneráláshoz"
+    ]
+   },
+   "ro": {
+    "titre": "după fiecare tură",
+    "do": [
+     "proteine\ndupă",
+     "macro-urile în\naplicația\ncalyra",
+     "5 min rulou\npe gambe"
+    ],
+    "dont": [
+     "să sari\npeste masă",
+     "vin ca\nrecuperare"
+    ]
+   },
+   "tr": {
+    "titre": "her koşudan sonra",
+    "do": [
+     "sonra\nprotein",
+     "makrolar\ncalyra\nuygulamasında",
+     "5 dk baldır\nrulosu"
+    ],
+    "dont": [
+     "sonraki öğünü\natlamak",
+     "toparlanmak\niçin şarap"
+    ]
+   },
+   "el": {
+    "titre": "μετά από κάθε τρέξιμο",
+    "do": [
+     "πρωτεΐνη\nμετά",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "5 λεπτά ρολό\nστις γάμπες"
+    ],
+    "dont": [
+     "να μην\nτρως μετά",
+     "κρασί για\nαποκατάσταση"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/ecouteurs.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "the next weeks",
+    "do": [
+     "add 1 min\nat a time",
+     "a podcast to\nslow you down",
+     "rest days\ncount"
+    ],
+    "dont": [
+     "rushing the\ncomeback",
+     "comparing to\nthe old you"
+    ]
+   },
+   "fr": {
+    "titre": "les semaines d’après",
+    "do": [
+     "1 min de plus\nà la fois",
+     "un podcast\npour ralentir",
+     "le repos\ncompte"
+    ],
+    "dont": [
+     "brûler\nles étapes",
+     "te comparer\nà avant"
+    ]
+   },
+   "de": {
+    "titre": "die wochen danach",
+    "do": [
+     "immer 1 min\nmehr",
+     "ein podcast\nzum bremsen",
+     "ruhetage\nzählen"
+    ],
+    "dont": [
+     "das comeback\nüberstürzen",
+     "vergleich\nmit früher"
+    ]
+   },
+   "it": {
+    "titre": "le settimane dopo",
+    "do": [
+     "1 min in più\nalla volta",
+     "un podcast\nper rallentare",
+     "il riposo\nconta"
+    ],
+    "dont": [
+     "avere fretta\ndi tornare",
+     "confrontarti\ncon prima"
+    ]
+   },
+   "es-419": {
+    "titre": "las semanas después",
+    "do": [
+     "1 min más\ncada vez",
+     "un podcast\npara ir lento",
+     "el descanso\ncuenta"
+    ],
+    "dont": [
+     "apresurar\nel regreso",
+     "compararte\ncon antes"
+    ]
+   },
+   "hu": {
+    "titre": "a következő hetek",
+    "do": [
+     "mindig 1\npercel több",
+     "podcast a\nlassításhoz",
+     "a pihenő\nis számít"
+    ],
+    "dont": [
+     "siettetni\naz újrakezdést",
+     "a régi\nönmagaddal"
+    ]
+   },
+   "ro": {
+    "titre": "săptămânile următoare",
+    "do": [
+     "câte 1 min\nîn plus",
+     "un podcast\npentru ritm",
+     "pauzele\ncontează"
+    ],
+    "dont": [
+     "să grăbești\nrevenirea",
+     "comparația cu\ntine de atunci"
+    ]
+   },
+   "tr": {
+    "titre": "sonraki haftalar",
+    "do": [
+     "her seferinde\n+1 dk",
+     "yavaşlatan\nbir podcast",
+     "dinlenme\nde sayılır"
+    ],
+    "dont": [
+     "dönüşte\nacele etmek",
+     "eski hâlinle\nkıyaslamak"
+    ]
+   },
+   "el": {
+    "titre": "οι επόμενες εβδομάδες",
+    "do": [
+     "1 λεπτό\nτη φορά",
+     "ένα podcast\nγια να κόψεις",
+     "η ξεκούραση\nμετράει"
+    ],
+    "dont": [
+     "να βιάζεσαι\nνα επιστρέψεις",
+     "σύγκριση με\nτο παλιό σου"
+    ]
+   }
+  }
+ ]
+}

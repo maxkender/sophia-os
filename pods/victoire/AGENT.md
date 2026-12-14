@@ -70,6 +70,8 @@ Faits au 11/12 : vk-002 à vk-006 déposés dans les sept langues (« j'ai 34 an
 
 Faits au 12/12 : vk-007 à vk-010 déposés dans les sept langues (« 5 choses que je ne raconte plus », « 30 règles d'amour », « à lire avant tes 30 ans », « mon grand-père de 91 ans »). « La classe… » ne remonte toujours pas par Apify (3e essai) : il reste en tête de liste sans pouvoir être refait. Le podz 54 a déjà traduit beaucoup de ses posts (`pods/pagine/posts/`, pg-001 à pg-031 : le taxi pg-030, le grand-père pg-021, les 30 règles d'amour pg-012…) : reprends ses traductions, refais seulement leur slide Sophia à notre idée et écris le grec. Gabarit « à lire avant tes 30 ans » : titre en gras 53 px (interligne 1,105), texte 50 px (1,15), 52 px entre le titre et le texte. Un `livrer` qui casse (erreur Node passagère) : relance-le une fois.
 
+Faits au 13/12 : vk-011 à vk-014 déposés dans les sept langues (« j'ai 35 ans… arrête de faire ça », « 8 défis à faire seule » refait pour janvier, « à 25 ans, il y a des choses qu'on arrête », « j'ai 47 ans… fais ça »). « La classe… » : 4e essai Apify sans résultat. Un post daté d'un mois passé (« en novembre ») se refait pour le mois qui vient (janvier), Noël et les saisons adaptés, comme pg-025 ; en pt-BR, janvier est l'été. Gabarit kraft (« Exemple : », sa flèche en bas à gauche à garder hors de `efface`) : titre 50 px (interligne 1,52), texte 42 px (1,476), 60 px entre les paragraphes, couverture centrée 59 px ; `zones` compte la flèche comme une ligne : exclus-la. Une couverture centrée : le bloc doit commencer dans la zone `efface` (`livrer` le contrôle) : x = le bord gauche de sa ligne la plus longue, largeur = deux fois l'écart au centre (540).
+
 ## Règles
 
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

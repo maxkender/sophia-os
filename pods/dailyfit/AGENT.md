@@ -165,7 +165,15 @@ affichée.
    Fat », 79 k) ; le 12/12 **df-011** (@fit.zone86 « Best foods to eat for
    weight loss », 266 k), **df-012** (« Debloat Breakfast Ideas »), **df-013**
    (« 6 Foods That Reduce Bloating ») et **df-014** (« Post-Meal Debloat
-   Habits »). Puis la liste de `npm run boite`.
+   Habits ») ; le 13/12 **df-015** (@fit.zone86 « Food Comparison », 201 k ;
+   son beurre à « 218 calories » pour 100 g corrigé à 717), **df-016**
+   (« Why Your Stomach Expands ») et **df-017** (« Night Habits That Cause
+   Bloating »). Puis la liste de `npm run boite`.
+   **Ses posts à 2 slides** (@fit.zone86 « Reasons why you're not losing
+   weight » 182 k, « Exercises for a Flat Stomach » 139 k) : avec la slide
+   Calyra ils n'en font que 3, sous le minimum de 4 de `npm run livrer` ;
+   ils restent dans la liste, passés (la décision est au chef des podz :
+   les accepter à 3 slides, ou non).
    Ses illustrations trop larges pour `effacer.tout` : `effacer.telea`
    (TELEA d'OpenCV) les vide, la carte Calyra posée par-dessus les couvre
    (df-011). Un bloc centré qui s'élargit dans une langue longue glisse

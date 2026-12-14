@@ -150,3 +150,4 @@ Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md` (c
 - **11/12** : besoin du label à 0 (les imports donnent 10,3 passages de test par jour), donc rien à livrer. Les 6 remakes du 09/12 sont en cours de publication (1 ou 2 passages chacun), pas encore mûrs.
 - **12/12** : besoin du label à 0, donc rien à livrer. Les remakes du 09/12 sont passés en rang C (de 1 à 2 passages publiés chacun), sans r mesuré pour l'instant.
 - **13/12** : besoin du label à 0 (5,8 semaines d'avance dans la boîte), donc rien à livrer. Toujours pas de r mûr sur les remakes du 09/12.
+- **14/12** : besoin du label à 0 (10,7 semaines d'avance dans la boîte), donc rien à livrer. Premiers passages des remakes du 09/12, entre r 0,4 et 1,42 : le meilleur est la fiche de paie (r 1,42), puis « en deux semaines » (1,14) et « ex-rh 5 phrases » (1,02, 1 628 vues de médiane).

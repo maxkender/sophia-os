@@ -1,0 +1,377 @@
+{
+ "id": "cp-016",
+ "format": "remake",
+ "chiffresSerif": true,
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7706149649102408982",
+  "vues": 401400,
+  "publie_le": "2026-11-09",
+  "accroche": "fun yet productive activities for bored people"
+ },
+ "titre": {
+  "en": "fun yet productive activities for bored people",
+  "hu": "szórakoztató, mégis hasznos programok unatkozóknak",
+  "sr": "zabavne a korisne aktivnosti za kad ti je dosadno",
+  "it": "attività divertenti ma produttive per chi si annoia",
+  "pt-BR": "atividades divertidas e produtivas pra quem tá entediado",
+  "ro": "activități distractive, dar productive pentru cei plictisiți",
+  "tr": "eğlenceli ama verimli aktiviteler canı sıkılanlar için"
+ },
+ "legendes": {
+  "en": "for the days you don't know what to do with yourself\n\n#hobby #activities #activity #journaling #educational",
+  "hu": "azokra a napokra, amikor nem tudod, mihez kezdj magaddal\n\n#hobbi #programok #ötletek #naplóírás #tanulás",
+  "sr": "za dane kad ne znaš šta ćeš sa sobom\n\n#hobi #aktivnosti #ideje #dnevnik #učenje",
+  "it": "per i giorni in cui non sai cosa fare\n\n#hobby #attività #idee #journaling #imparare",
+  "pt-BR": "pros dias em que você não sabe o que fazer\n\n#hobby #atividades #ideias #journaling #aprender",
+  "ro": "pentru zilele în care nu știi ce să faci cu tine\n\n#hobby #activitati #idei #jurnal #invatare",
+  "tr": "ne yapacağını bilemediğin günler için\n\n#hobi #aktiviteler #fikirler #günlük #öğrenmek"
+ },
+ "musique": {
+  "titre": "original sound - carnage",
+  "url": "https://www.tiktok.com/music/original-sound-carnage-7586150115530918676"
+ },
+ "couleurs": {
+  "fond": "#FAFAFA",
+  "titre": "#050404",
+  "sous": "#050404"
+ },
+ "notes": "Preuve : « fun yet productive activities for bored people » (401,4 k vues, publié le 09/11), 2e des posts prouvés de la boîte du 14/12 (écarté le 03/12, refait depuis la règle du 09/12). Son fond blanc (#FAFAFA), texte noir, ses chiffres en serif (`chiffresSerif`). Remake SANS IA de 2 de ses 6 slides (1, 2), ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés ; son gribouillis suit le titre. Le nom de l'artiste sur le livre de sa couverture flouté. En 2 : sa capture de liste anglaise « pretty words » retirée, son carnet gardé. Slides sautées : 3 (produits de marque), 4 (page d'interview, portraits), 5 (célébrités), 6 (son filigrane posé à travers le tableau du cygne, noir et crème : impossible à retirer proprement sans IA ; et son carnet aux images de film). Slide d'appli en 2 : Sophia sur SON carnet (slide 2), « learn something new » ; Artura sur « Sahurs Meadows in Morning Sun » de Sisley (1894, The Met 437683), « study one painting ». Traduit à la main.",
+ "images": {
+  "images/source/7706149649102408982/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706149649102408982",
+   "slide": 1
+  },
+  "images/source/7706149649102408982/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706149649102408982",
+   "slide": 2
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/sisley-prairies-sahurs.jpg": {
+   "musee": "The Met",
+   "id": "437683",
+   "titre": "Sahurs Meadows in Morning Sun",
+   "artiste": "Alfred Sisley",
+   "date": "1894",
+   "url": "https://www.metmuseum.org/art/collection/search/437683"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706149649102408982/1.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      725,
+      1095,
+      330,
+      60
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "encre",
+     "box": [
+      725,
+      781,
+      345,
+      12
+     ],
+     "seuil": 160
+    }
+   ],
+   "decor": {
+    "de": [
+     458,
+     722,
+     200,
+     62
+    ],
+    "ecart": 35,
+    "dy": -60
+   },
+   "efface": [
+    [
+     25,
+     595,
+     850,
+     185
+    ],
+    [
+     25,
+     780,
+     580,
+     95
+    ],
+    [
+     725,
+     742,
+     340,
+     40
+    ]
+   ],
+   "obstacles": [
+    [
+     210,
+     70,
+     880,
+     485
+    ],
+    [
+     620,
+     800,
+     460,
+     540
+    ]
+   ],
+   "bloc": {
+    "x": 36,
+    "base": 683,
+    "titre": 105,
+    "pas": 99,
+    "sous": 62.4,
+    "pasSous": 62,
+    "xSous": 41.6,
+    "ecart": 74,
+    "bas": 1000,
+    "min": 0.55,
+    "sousMin": 50
+   },
+   "en": {
+    "titre": "fun yet productive\nactivities",
+    "sous": "for bored people"
+   },
+   "hu": {
+    "titre": "szórakoztató, mégis hasznos programok",
+    "sous": "unatkozóknak"
+   },
+   "sr": {
+    "titre": "zabavne a korisne aktivnosti",
+    "sous": "za kad ti je dosadno"
+   },
+   "it": {
+    "titre": "attività divertenti ma produttive",
+    "sous": "per chi si annoia"
+   },
+   "pt-BR": {
+    "titre": "atividades divertidas e produtivas",
+    "sous": "pra quem tá entediado"
+   },
+   "ro": {
+    "titre": "activități distractive, dar productive",
+    "sous": "pentru cei plictisiți"
+   },
+   "tr": {
+    "titre": "eğlenceli ama verimli aktiviteler",
+    "sous": "canı sıkılanlar için"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7706149649102408982/2.jpg",
+     "box": [
+      500,
+      25,
+      580,
+      480
+     ],
+     "a": [
+      600,
+      90
+     ],
+     "echelle": 0.72
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/sisley-prairies-sahurs.jpg",
+     "a": [
+      600,
+      100,
+      440,
+      340
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     110,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     100,
+     360,
+     400
+    ],
+    [
+     580,
+     70,
+     480,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 55.2,
+    "base": 620,
+    "titre": 114,
+    "pas": 114,
+    "sous": 61.6,
+    "pasSous": 61.3,
+    "xSous": 50.6,
+    "ecart": 75,
+    "bas": 1300,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "sousMin": 50
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn something new",
+     "sous": "pick one topic you know nothing about. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "study one painting",
+     "sous": "look at it for a while and write down what you notice. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj valami újat",
+     "sous": "válassz egy témát, amiről semmit sem tudsz. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "tanulmányozz egy festményt",
+     "sous": "nézd egy darabig, és írd le, mit veszel észre. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "nauči nešto novo",
+     "sous": "izaberi temu o kojoj ništa ne znaš. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "prouči jednu sliku",
+     "sous": "gledaj je neko vreme i zapiši šta primećuješ. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara qualcosa di nuovo",
+     "sous": "scegli un argomento di cui non sai niente. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "studia un quadro",
+     "sous": "guardalo per un po' e scrivi cosa noti. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda algo novo",
+     "sous": "escolha um assunto que você não sabe nada. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "estude uma pintura",
+     "sous": "olhe pra ela um tempo e anote o que você percebe. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață ceva nou",
+     "sous": "alege un subiect despre care nu știi nimic. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "studiază o pictură",
+     "sous": "privește-o o vreme și notează ce observi. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "yeni bir şey öğren",
+     "sous": "hiçbir şey bilmediğin bir konu seç. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "bir tabloyu incele",
+     "sous": "bir süre bak ve fark ettiklerini yaz. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706149649102408982/2.jpg",
+   "efface": [
+    [
+     40,
+     485,
+     800,
+     375
+    ],
+    [
+     738,
+     790,
+     342,
+     560
+    ]
+   ],
+   "obstacles": [
+    [
+     500,
+     25,
+     580,
+     455
+    ]
+   ],
+   "bloc": {
+    "x": 55.2,
+    "base": 574,
+    "titre": 114,
+    "pas": 114,
+    "sous": 61.6,
+    "pasSous": 61.3,
+    "xSous": 50.6,
+    "ecart": 75,
+    "bas": 1300,
+    "droiteSous": 1045,
+    "min": 0.6,
+    "sousMin": 50
+   },
+   "en": {
+    "titre": "vocabulary",
+    "sous": "make a list of 10 words you\nwant to incorporate into your\nvocabulary and write a short\nstory including all of them"
+   },
+   "hu": {
+    "titre": "szókincs",
+    "sous": "írj egy listát 10 szóról, amit be szeretnél építeni a szókincsedbe, és írj egy rövid történetet, amiben mindegyik szerepel"
+   },
+   "sr": {
+    "titre": "rečnik",
+    "sous": "napravi listu od 10 reči koje želiš da ubaciš u svoj rečnik i napiši kratku priču u kojoj ćeš ih sve upotrebiti"
+   },
+   "it": {
+    "titre": "vocabolario",
+    "sous": "fai una lista di 10 parole che vuoi aggiungere al tuo vocabolario e scrivi un breve racconto che le contenga tutte"
+   },
+   "pt-BR": {
+    "titre": "vocabulário",
+    "sous": "faça uma lista de 10 palavras que você quer incorporar no seu vocabulário e escreva uma história curta usando todas elas"
+   },
+   "ro": {
+    "titre": "vocabular",
+    "sous": "fă o listă cu 10 cuvinte pe care vrei să le adaugi în vocabularul tău și scrie o poveste scurtă care să le conțină pe toate"
+   },
+   "tr": {
+    "titre": "kelime dağarcığı",
+    "sous": "kelime dağarcığına eklemek istediğin 10 kelimelik bir liste yap ve hepsini içeren kısa bir hikâye yaz"
+   }
+  }
+ ]
+}

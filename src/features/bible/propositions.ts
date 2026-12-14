@@ -21,78 +21,6 @@ export interface Proposition extends CandidatSource {
   sujetNom: string | null;
   /** 08/12 (veille 0b) : la fiche de style relevée par l'éclaireur (`sources_candidats.style_profile`), même grille que la Bible. */
   ficheStyle?: FicheStyle | null;
-  /** 14/12 (1107) : l'avis du tri sur la carte ; `null` : pas encore triée (déposée après le dernier tri). */
-  tri?: TriProposition | null;
-  /** 14/12 (1107) : ce qu'on attend d'une source de son label (`labels.attendu`), en une phrase. */
-  labelAttendu?: string | null;
-}
-
-/**
- * 14/12 (Max) : « mettre en évidence la distinction à valider / à regarder / à refuser ». Chaque carte a été relue
- * contre ce qui marche vraiment sur son label. C'est un avis, pas une décision : le statut ne bouge pas.
- */
-export type VerdictTri = "oui" | "a_voir" | "non";
-export interface TriProposition {
-  verdict: VerdictTri;
-  /** Le motif court : colle, irregulier, petit_ou_inactif, doublon, hors_app, pas_importable, modele_podz, label_plein, a_trier. */
-  motif: string | null;
-  /** La raison, en une phrase. */
-  raison: string | null;
-  /** Le compte (sans @) que la carte double, s'il y en a un. */
-  doublonDe: string | null;
-  /** Quand le tri a été fait. */
-  le: string | null;
-}
-
-export const VERDICTS: readonly { cle: VerdictTri; libelle: string }[] = [
-  { cle: "oui", libelle: "À valider" },
-  { cle: "a_voir", libelle: "À regarder" },
-  { cle: "non", libelle: "À refuser" },
-];
-
-/** Le libellé d'un motif de tri, en mots courts. */
-export const LIBELLE_MOTIF: Record<string, string> = {
-  colle: "colle au label",
-  irregulier: "vues irrégulières",
-  petit_ou_inactif: "trop petit ou inactif",
-  doublon: "doublon",
-  hors_app: "hors de l'app",
-  pas_importable: "pas importable",
-  modele_podz: "déjà modèle d'un podz",
-  label_plein: "label déjà plein",
-  a_trier: "à trier à la main",
-};
-
-const VERDICT_VALIDE = new Set<string>(["oui", "a_voir", "non"]);
-
-/** L'avis du tri tel que la base le rend : un verdict connu, sinon rien. */
-export function triDe(l: Record<string, unknown>): TriProposition | null {
-  const v = l.tri_verdict;
-  if (typeof v !== "string" || !VERDICT_VALIDE.has(v)) return null;
-  const t = (x: unknown) => (typeof x === "string" && x.trim() ? x.trim() : null);
-  return { verdict: v as VerdictTri, motif: t(l.tri_motif), raison: t(l.tri_raison), doublonDe: t(l.tri_doublon_de)?.replace(/^@+/, "") ?? null, le: t(l.tri_le) };
-}
-
-/** L'ordre d'une carte dans son label : à valider, à regarder, pas encore triée, à refuser. */
-export const rangDuVerdict = (p: Proposition): number => (p.tri ? { oui: 0, a_voir: 1, non: 3 }[p.tri.verdict] : 2);
-
-export type FiltreVerdict = VerdictTri | "sans" | "";
-
-/** Combien de cartes de chaque verdict (et sans verdict). */
-export function compterVerdicts(ps: readonly Proposition[]): Record<VerdictTri | "sans", number> {
-  const n = { oui: 0, a_voir: 0, non: 0, sans: 0 };
-  for (const p of ps) n[p.tri?.verdict ?? "sans"] += 1;
-  return n;
-}
-
-/** La raison enregistrée quand on refuse une carte « à refuser » sur l'avis du tri. */
-export const raisonDuTri = (p: Proposition): string => p.tri?.raison ?? "À refuser selon le tri.";
-
-/** Le jour du dernier tri, s'il y en a un. */
-export function dernierTri(ps: readonly Proposition[]): string | null {
-  let max: string | null = null;
-  for (const p of ps) if (p.tri?.le && (!max || p.tri.le > max)) max = p.tri.le;
-  return max;
 }
 
 /** La fiche telle que la base la rend : un objet, sinon rien. */
@@ -101,17 +29,14 @@ const ficheDe = (v: unknown): FicheStyle | null => (v && typeof v === "object" &
 export async function lirePropositions(): Promise<Proposition[]> {
   const { data, error } = await supabase
     .from("sources_candidats")
-    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, style_profile, tri_verdict, tri_motif, tri_raison, tri_doublon_de, tri_le, labels(nom, attendu), sources_sujets(sujet)")
+    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, style_profile, labels(nom), sources_sujets(sujet)")
     .in("statut", ["propose", "plus_tard"])
     .order("created_at", { ascending: false })
     .limit(2000);
   if (error) throw new Error(error.message);
-  type Ligne = Record<string, unknown> & { created_at: string; sujet_id: string | null; labels: { nom: string; attendu?: string | null } | null; sources_sujets: { sujet: string } | null; style_profile?: FicheStyle | null };
+  type Ligne = Record<string, unknown> & { created_at: string; sujet_id: string | null; labels: { nom: string } | null; sources_sujets: { sujet: string } | null; style_profile?: FicheStyle | null };
   return ((data ?? []) as unknown as Ligne[])
-    .map((l) => ({
-      ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null,
-      ficheStyle: ficheDe(l.style_profile), tri: triDe(l), labelAttendu: l.labels?.attendu?.trim() || null,
-    }));
+    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null, ficheStyle: ficheDe(l.style_profile) }));
 }
 
 /**
@@ -188,24 +113,18 @@ export const compterPropositions = (tous: Proposition[]): { toutes: number; a_de
 });
 
 /**
- * Les propositions rangées par jour, le plus récent d'abord, et dans un jour les cartes « à valider » d'abord (14/12),
- * puis le meilleur score.
+ * Les propositions rangées par jour, le plus récent d'abord, et dans un jour le meilleur score d'abord.
  * `sectionDe` donne l'app d'un label (filtre « app ») ; un concept sans label n'a pas d'app.
  */
-export interface FiltrePropositions {
-  statut: FiltreStatut; recherche: string; section: Section | "sans" | "";
-  /** 14/12 : un verdict du tri (« sans » : pas encore triées) ; vide ou absent : toutes. */
-  verdict?: FiltreVerdict;
-}
+export interface FiltrePropositions { statut: FiltreStatut; recherche: string; section: Section | "sans" | "" }
 
-/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé, verdict du tri). */
-export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
+/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé). */
+function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
   const q = filtre.recherche.trim().toLowerCase().replace(/^@/, "");
   const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : "sans");
   return tous.filter((p) =>
     (filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
     && (!filtre.section || sectionDeLa(p) === filtre.section)
-    && (!filtre.verdict || (p.tri?.verdict ?? "sans") === filtre.verdict)
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
 }
 
@@ -222,7 +141,7 @@ export function rangerPropositions(
   }
   return [...parJour.entries()]
     .sort((a, b) => b[0].localeCompare(a[0]))
-    .map(([jour, propositions]) => ({ jour, propositions: propositions.sort((a, b) => rangDuVerdict(a) - rangDuVerdict(b) || b.score - a.score || a.handle.localeCompare(b.handle)) }));
+    .map(([jour, propositions]) => ({ jour, propositions: propositions.sort((a, b) => b.score - a.score || a.handle.localeCompare(b.handle)) }));
 }
 
 /**
@@ -287,8 +206,6 @@ export interface GroupeLabel {
   nom: string;
   besoin: BesoinLabel | null;
   priorite: number;
-  /** 14/12 : ce qu'on attend d'une source de ce label (`labels.attendu`) ; `null` : rien d'écrit. */
-  attendu: string | null;
   propositions: Proposition[];
 }
 
@@ -296,8 +213,7 @@ export const CLE_CONCEPTS = "concepts";
 
 /**
  * Les propositions rangées par label : le plus en manque d'abord (à besoin égal, celui qui a le plus de cartes), et
- * dans un label les cartes « à valider » d'abord, puis « à regarder », celles pas encore triées et « à refuser » (14/12) ;
- * à verdict égal la meilleure carte, puis la plus récente. Les concepts nouveaux ferment la liste.
+ * dans un label la meilleure carte d'abord, puis la plus récente. Les concepts nouveaux ferment la liste.
  */
 export function rangerParLabel(
   tous: Proposition[],
@@ -312,14 +228,13 @@ export function rangerParLabel(
     let g = parLabel.get(cle);
     if (!g) {
       const besoin = labelId ? besoins.get(labelId) ?? null : null;
-      g = { cle, labelId, nom: labelId ? p.labelNom ?? "Label" : "Concepts nouveaux", besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, attendu: null, propositions: [] };
+      g = { cle, labelId, nom: labelId ? p.labelNom ?? "Label" : "Concepts nouveaux", besoin, priorite: labelId ? prioriteDuLabel(besoin) : -1, propositions: [] };
       parLabel.set(cle, g);
     }
-    if (labelId && !g.attendu && p.labelAttendu) g.attendu = p.labelAttendu;
     g.propositions.push(p);
   }
   for (const g of parLabel.values()) {
-    g.propositions.sort((a, b) => rangDuVerdict(a) - rangDuVerdict(b) || b.score - a.score || b.creeLe.localeCompare(a.creeLe) || a.handle.localeCompare(b.handle));
+    g.propositions.sort((a, b) => b.score - a.score || b.creeLe.localeCompare(a.creeLe) || a.handle.localeCompare(b.handle));
   }
   return [...parLabel.values()].sort((a, b) =>
     (a.labelId ? 0 : 1) - (b.labelId ? 0 : 1)

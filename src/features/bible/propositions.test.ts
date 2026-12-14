@@ -1,9 +1,8 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, compterVerdicts, dernierTri, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel,
-  parSujet, phraseBesoin, phraseReference, prioriteDuLabel, type Proposition, raisonDuTri, RAISONS_REFUS, rangerParLabel, rangerPropositions,
-  referencesParHandle, triDe,
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet, phraseBesoin,
+  phraseReference, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -188,51 +187,5 @@ describe("les propositions par label (11/12)", () => {
     expect(blocAutreIdees([bloc({ id: "c", nom: "divers", titre: " Autre " })])?.id).toBe("c");
     expect(blocAutreIdees([bloc({ id: "d", nom: "autre_idee", statut: "refuse" })])).toBeNull();
     expect(blocAutreIdees([])).toBeNull();
-  });
-});
-
-describe("le tri des propositions (14/12)", () => {
-  const tri = (verdict: "oui" | "a_voir" | "non", o: Partial<NonNullable<Proposition["tri"]>> = {}) => ({ verdict, motif: null, raison: null, doublonDe: null, le: "2026-12-14T11:00:00Z", ...o });
-  const filtre = { statut: "a_decider" as const, recherche: "", section: "" as const };
-
-  it("lit le verdict de la base : un verdict connu, la raison, le doublon sans @ ; sinon rien", () => {
-    expect(triDe({ tri_verdict: "non", tri_motif: "doublon", tri_raison: " Même format que @x. ", tri_doublon_de: "@x", tri_le: "2026-12-14T11:00:00Z" }))
-      .toEqual({ verdict: "non", motif: "doublon", raison: "Même format que @x.", doublonDe: "x", le: "2026-12-14T11:00:00Z" });
-    expect(triDe({ tri_verdict: null })).toBeNull();
-    expect(triDe({ tri_verdict: "peut-etre", tri_raison: "?" })).toBeNull();
-  });
-
-  it("dans un label, à valider puis à regarder, les cartes pas triées, et à refuser ; à verdict égal le meilleur score", () => {
-    const ps = [
-      proposition({ id: "a", handle: "refuse.fort", score: 95, tri: tri("non") }),
-      proposition({ id: "b", handle: "pas.trie", score: 70 }),
-      proposition({ id: "c", handle: "a.regarder", score: 60, tri: tri("a_voir") }),
-      proposition({ id: "d", handle: "valide.bas", score: 55, tri: tri("oui") }),
-      proposition({ id: "e", handle: "valide.haut", score: 80, tri: tri("oui") }),
-    ];
-    const [g] = rangerParLabel(ps, filtre, sectionDe, new Map());
-    expect(g.propositions.map((p) => p.handle)).toEqual(["valide.haut", "valide.bas", "a.regarder", "pas.trie", "refuse.fort"]);
-    expect(rangerPropositions(ps, filtre, sectionDe)[0].propositions.map((p) => p.handle)).toEqual(["valide.haut", "valide.bas", "a.regarder", "pas.trie", "refuse.fort"]);
-    expect(compterVerdicts(ps)).toEqual({ oui: 2, a_voir: 1, non: 1, sans: 1 });
-    expect(dernierTri(ps)).toBe("2026-12-14T11:00:00Z");
-  });
-
-  it("le filtre de verdict ne garde que ces cartes ; « sans » : celles pas encore triées", () => {
-    const ps = [
-      proposition({ id: "a", handle: "oui", tri: tri("oui") }),
-      proposition({ id: "b", handle: "non", tri: tri("non") }),
-      proposition({ id: "c", handle: "rien" }),
-    ];
-    const voit = (verdict: "" | "oui" | "non" | "sans") => rangerParLabel(ps, { ...filtre, verdict }, sectionDe, new Map()).flatMap((g) => g.propositions.map((p) => p.handle));
-    expect(voit("oui")).toEqual(["oui"]);
-    expect(voit("sans")).toEqual(["rien"]);
-    expect(voit("")).toEqual(["oui", "rien", "non"]);
-  });
-
-  it("ce qu'on attend d'un label vient de ses cartes ; la raison d'un refus selon le tri est celle de la carte", () => {
-    const ps = [proposition({ id: "a", labelAttendu: null }), proposition({ id: "b", labelAttendu: "Un fait court par slide." })];
-    expect(rangerParLabel(ps, filtre, sectionDe, new Map())[0].attendu).toBe("Un fait court par slide.");
-    expect(raisonDuTri(proposition({ tri: tri("non", { raison: "Hors de l'app." }) }))).toBe("Hors de l'app.");
-    expect(raisonDuTri(proposition({}))).toBe("À refuser selon le tri.");
   });
 });

@@ -14,7 +14,8 @@
   "pt-BR": "Como fazer qualquer pessoa mudar de ideia",
   "es-419": "Cómo hacer que cualquiera cambie de opinión",
   "pl": "Jak sprawić, żeby każdy zmienił zdanie",
-  "cs": "Jak přimět kohokoli změnit názor"
+  "cs": "Jak přimět kohokoli změnit názor",
+  "tr": "Herkesin Fikrini Değiştirmesini Nasıl Sağlarsın"
  },
  "legendes": {
   "en": "You can't argue anyone out of anything.\n\n#psychology #communication #socialskills #persuasion #selfimprovement",
@@ -24,7 +25,8 @@
   "pt-BR": "Ninguém muda de ideia numa discussão.\n\n#psicologia #comunicacao #habilidadessociais #persuasao #autoconhecimento",
   "es-419": "Nadie cambia de opinión en una discusión.\n\n#psicologia #comunicacion #habilidadessociales #persuasion #crecimientopersonal",
   "pl": "Nikogo nie przekonasz kłótnią.\n\n#psychologia #komunikacja #umiejetnoscispoleczne #perswazja #rozwojosobisty",
-  "cs": "Nikoho nepřesvědčíš hádkou.\n\n#psychologie #komunikace #socialniskills #presvedcovani #seberozvoj"
+  "cs": "Nikoho nepřesvědčíš hádkou.\n\n#psychologie #komunikace #socialniskills #presvedcovani #seberozvoj",
+  "tr": "Kimseyi tartışarak bir şeyden vazgeçiremezsin.\n\n#psikoloji #iletisim #sosyalbecerilar #ikna #kisiselgelisim"
  },
  "musique": {
   "titre": "оригинальный звук - he1zx",
@@ -84,6 +86,9 @@
    },
    "cs": {
     "titre": "Jak přimět kohokoli {změnit názor}"
+   },
+   "tr": {
+    "titre": "Herkesin {Fikrini Değiştirmesini} Nasıl Sağlarsın"
    }
   },
   {
@@ -184,6 +189,18 @@
     "apres": [
      "{Jakmile z toho je hádka, mít pravdu přestane být důležité. Záleží jen na výhře.}",
      "To, co funguje, bude působit, jako bys byl na jejich {straně...}"
+    ]
+   },
+   "tr": {
+    "titre": "GERÇEKLER İŞİ {KÖTÜLEŞTİRİR}",
+    "avant": [
+     "Ona gerçeklerle ve ekran görüntüleriyle yükleniyorsun. {“abi resmen googla.”}",
+     "Her gerçek ona bir {YUMRUK} gibi geliyor... o yüzden hepsini engelliyor.",
+     "Artık mesele konu değil. SANA kaybetmemek."
+    ],
+    "apres": [
+     "{Mesele kavgaya dönüştüğü an, haklı olmak önemini yitirir. Tek önemsedikleri kazanmaktır.}",
+     "İşe yarayan şey, onun {tarafındaymışsın} gibi hissettirecek..."
     ]
    }
   },
@@ -286,6 +303,18 @@
      "{Lidi nemění názor, když jim dokážeš, že se mýlí. Mění ho, když SAMI SEBE slyší, že nevědí.}",
      "Jedno slovo ale všechno zkazí..."
     ]
+   },
+   "tr": {
+    "titre": "ONDAN {SANA ANLATMASINI} İSTE",
+    "avant": [
+     "Tartışmayı bırak. Meraklı ol. {“tamam dur... anlat bana. bu gerçekte nasıl işleyecek?”}",
+     "Bırak anlatsın. Yolun yarısında açıklayamadığı bir yere takılır... ve sen tek kelime etmeden fark eder."
+    ],
+    "apres": [
+     "Beyni her şeyi anladığını sanıyordu. Yüksek sesle söylemek ona {BOŞLUKLARI} gösterir.",
+     "{İnsanlar haksız olduklarını kanıtladığında değil, KENDİLERİNİN bilmediğini duyduğunda fikir değiştirir.}",
+     "Tek bir kelime hepsini mahveder ama..."
+    ]
    }
   },
   {
@@ -387,7 +416,19 @@
      "Pak přijde chvíle, kterou většina lidí {pokazí...}"
     ]
    },
-   "hauteur": 470
+   "hauteur": 470,
+   "tr": {
+    "titre": "ASLA {“NEDEN”} DEME",
+    "avant": [
+     "“neden böyle düşünüyorsun?” aynı soru gibi geliyor. Tam TERSİ.",
+     "“Neden” onları sebepleri sıralamaya iter... ve yüksek sesle söyledikleri her sebep onları DAHA emin yapar.",
+     "“Nasıl” ise adımları açıklatır... ve {boşluklar} tam orada."
+    ],
+    "apres": [
+     "{“Neden” duvarını örer. “Nasıl” çatlakları bulur.}",
+     "Sonra çoğu insanın {mahvettiği} an gelir..."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -488,7 +529,19 @@
      "{Lidi radši zůstanou v omylu, než aby před tebou VYPADALI, že se mýlí.}"
     ]
    },
-   "hauteur": 480
+   "hauteur": 480,
+   "tr": {
+    "titre": "{GURURUNU KORUMASINA} İZİN VER",
+    "avant": [
+     "Tökezler ve susar. “hm... aslında bilmiyorum.”",
+     "{“GÖRDÜN MÜ? demiştim.”} diye atlama. Bu, az önce kaybettikleri bir kavgaya geri döndürür... ve sadece sana kaybetmemek için savunurlar.",
+     "Onun yerine bir çıkış ver. {“açıkçası ben de bir süre aynı şeyi düşündüm.”}"
+    ],
+    "apres": [
+     "Şimdi fikrini değiştirmek onu aptal göstermez.",
+     "{İnsanlar, senin önünde yanlış GÖRÜNMEKTENSE yanlış kalmayı tercih eder.}"
+    ]
+   }
   },
   {
    "type": "sophia",
@@ -578,6 +631,17 @@
     "apres": [
      "Každý den si projdu jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
      "{Za zvědavostí se jde snáz než za kázáním.}"
+    ]
+   },
+   "tr": {
+    "titre": "{SEN DE MERAKLI KAL}",
+    "avant": [
+     "Bu ancak işlerin nasıl yürüdüğünü gerçekten merak edersen işe yarar.",
+     "Meraklı insanlar daha iyi sorular sorar, çünkü yanıldıklarını öğrenmeye alışkındırlar."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} kısa bir ders öğreniyorum, böylece hep elimde bir tane oluyor.",
+     "{Merak, ders dinlemekten daha kolay takip edilir.}"
     ]
    }
   },
@@ -678,6 +742,18 @@
     "apres": [
      "{Nikomu nic nevymluvíš hádkou. Můžeš ho jen nechat, ať se z toho vysvětlí sám.}",
      "Vzpomeň si na člověka, se kterým se VŽDYCKY pohádáš. Příště se ho zeptej, jak to funguje."
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "Kendinden çok eminse tartışma. {“tamam dur... anlat bana. bu gerçekte nasıl işleyecek?”}",
+     "NASIL diye sor, asla neden değil. Sonraki adımı sormaya devam et.",
+     "Tökezlediğinde çıkışı ona uzat. {“açıkçası ben de bir süre aynı şeyi düşündüm.”}"
+    ],
+    "apres": [
+     "{Kimseyi tartışarak bir şeyden vazgeçiremezsin. Sadece kendini açıklayarak vazgeçmesine izin verebilirsin.}",
+     "HER ZAMAN tartışmaya girdiğin tek kişiyi düşün. Bir dahaki sefere ona nasıl işlediğini sor."
     ]
    }
   }

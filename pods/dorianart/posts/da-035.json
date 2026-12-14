@@ -1,0 +1,1098 @@
+{
+ "id": "da-035",
+ "type_bleo": "declinaison",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (clockwork edition)",
+  "es-419": "Iceberg de hobbies autistas (edición relojería)",
+  "tr": "Otistik hobiler buzdağı (saat işçiliği özel)",
+  "hu": "Autista hobbik jéghegye (órásmesteri kiadás)",
+  "ro": "Icebergul hobby-urilor autiste (ediția ceasornicărie)",
+  "cs": "Ledovec autistických koníčků (hodinářská edice)",
+  "sr": "Santa leda autističnih hobija (urarsko izdanje)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (ωρολογοποιία)",
+  "it": "Iceberg degli hobby autistici (edizione orologeria)",
+  "de": "Eisberg der autistischen Hobbys (Uhrwerk-Edition)",
+  "lv": "Aisbergs: autistu hobiji (pulksteņmeistara izdevums)",
+  "pt-BR": "Iceberg de hobbies autistas (edição relojoaria)",
+  "sk": "Ľadovec autistických koníčkov (hodinárska edícia)",
+  "hr": "Santa leda autističnih hobija (urarsko izdanje)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/pendule-1800.png": {
+   "musee": "The Met",
+   "id": "204556",
+   "titre": "Mantel clock",
+   "artiste": "Firm of John and Myles Brockbanks",
+   "date": "ca. 1791–1806",
+   "url": "https://www.metmuseum.org/art/collection/search/204556"
+  },
+  "images/objets/horloge-orrery.png": {
+   "musee": "The Met",
+   "id": "785846",
+   "titre": "Orrery clock",
+   "artiste": "Louis Thouverez",
+   "date": "1790",
+   "url": "https://www.metmuseum.org/art/collection/search/785846"
+  },
+  "images/objets/microscope-bronze.png": {
+   "musee": "The Met",
+   "id": "207549",
+   "titre": "Microscope",
+   "artiste": "Claude-Siméon Passemant",
+   "date": "ca. 1750",
+   "url": "https://www.metmuseum.org/art/collection/search/207549"
+  },
+  "images/objets/barometre-mural.png": {
+   "musee": "The Met",
+   "id": "206967",
+   "titre": "Wall barometer-thermometer",
+   "artiste": "Lange de Bourbon",
+   "date": "ca. 1760",
+   "url": "https://www.metmuseum.org/art/collection/search/206967"
+  },
+  "images/objets/poire-poudre.png": {
+   "musee": "The Met",
+   "id": "972397",
+   "titre": "Powder Flask",
+   "artiste": "",
+   "date": "ca. 1740",
+   "url": "https://www.metmuseum.org/art/collection/search/972397"
+  },
+  "images/objets/globe-celeste-2.png": {
+   "musee": "The Met",
+   "id": "207816",
+   "titre": "Celestial globe",
+   "artiste": "Willem Jansz Blaeu",
+   "date": "after 1621",
+   "url": "https://www.metmuseum.org/art/collection/search/207816"
+  },
+  "images/objets/pendule-xviii.png": {
+   "musee": "The Met",
+   "id": "200550",
+   "titre": "Mantel clock",
+   "artiste": "Martin",
+   "date": "mid-18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/200550"
+  },
+  "images/objets/montre-automate-2.png": {
+   "musee": "The Met",
+   "id": "206705",
+   "titre": "Pair-case automaton watch",
+   "artiste": "James Cox",
+   "date": "ca. 1770",
+   "url": "https://www.metmuseum.org/art/collection/search/206705"
+  },
+  "images/objets/pendule-1745.png": {
+   "musee": "The Met",
+   "id": "206981",
+   "titre": "Mantel clock",
+   "artiste": "Julien Le Roy",
+   "date": "ca. 1745–49",
+   "url": "https://www.metmuseum.org/art/collection/search/206981"
+  },
+  "images/objets/montre-astro.png": {
+   "musee": "The Met",
+   "id": "194101",
+   "titre": "Astronomical watch",
+   "artiste": "",
+   "date": "ca. 1580",
+   "url": "https://www.metmuseum.org/art/collection/search/194101"
+  },
+  "images/objets/montre-automate.png": {
+   "musee": "The Met",
+   "id": "187200",
+   "titre": "Watch with automaton",
+   "artiste": "Charles Clay",
+   "date": "ca. 1720",
+   "url": "https://www.metmuseum.org/art/collection/search/187200"
+  }
+ },
+ "notes": "Déclinaison G2 de da-020 « Iceberg of Autistic special interests (part 2) » (famille gagnante), 3e et dernière : accroche reformulée « (clockwork edition) », 11 instruments, horloges et objets précieux du Met jamais montrés chez nous. Artura au 3e étage : « art history on artura », cta A. Sans IA, 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*clockwork edition"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edición relojería"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*saat işçiliği özel"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*órásmesteri kiadás"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*ediția ceasornicărie"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*hodinářská edice"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*urarsko izdanje"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*ωρολογοποιία"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*edizione orologeria"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Uhrwerk-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*pulksteņmeistara izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edição relojoaria"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*hodinárska edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*urarsko izdanje"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "mantel clocks",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "orreries",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "microscopes",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometers",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "powder horns",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "celestial globes",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "silver clocks",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "jeweled watches",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "art history on artura",
+       "image": "artura"
+      },
+      {
+       "t": "porcelain clocks",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomical watches",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "automaton watches",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "relojes de repisa",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetarios",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "microscopios",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barómetros",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "cuernos de pólvora",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "globos celestes",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "relojes de plata",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "relojes con joyas",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "historia del arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "relojes de porcelana",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "relojes astronómicos",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "relojes autómata",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "şömine saatleri",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "gezegen modelleri",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroskoplar",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometreler",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "barut boynuzları",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "gök küreleri",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "gümüş saatler",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "mücevherli saatler",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "artura'da sanat tarihi",
+       "image": "artura"
+      },
+      {
+       "t": "porselen saatler",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomik saatler",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "otomat saatler",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "kandallóórák",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetáriumok",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroszkópok",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barométerek",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "puskaporszarvak",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "csillagglóbuszok",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "ezüstórák",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "ékköves órák",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "művészet (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "porcelánórák",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "csillagászati órák",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "automata órák",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "ceasuri de șemineu",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetarii",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "microscoape",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometre",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "pulberarii",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "globuri cerești",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "ceasuri de argint",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "ceasuri cu bijuterii",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "istoria artei pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "ceasuri de porțelan",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "ceasuri astronomice",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "ceasuri automat",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "krbové hodiny",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "orrery",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroskopy",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometry",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "střelný prach v rohu",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "nebeské globusy",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "stříbrné hodiny",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "drahokamové hodinky",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "dějiny umění (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "porcelánové hodiny",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomické hodinky",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "automatické hodinky",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "satovi za kamin",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetariji",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometri",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "rogovi za barut",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "nebeski globusi",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "srebrni satovi",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "satovi s draguljima",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "umetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "porculanski satovi",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomski satovi",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "satovi automati",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "ρολόγια τζακιού",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "πλανητάρια",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "μικροσκόπια",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "βαρόμετρα",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "πυριτιδοθήκες",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "ουράνιες σφαίρες",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "ασημένια ρολόγια",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "ρολόγια με κοσμήματα",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "τέχνη στο artura",
+       "image": "artura"
+      },
+      {
+       "t": "πορσελάνινα ρολόγια",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "αστρονομικά ρολόγια",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "ρολόγια αυτόματα",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "orologi da camino",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetari",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "microscopi",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometri",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "corni da polvere",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "globi celesti",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "orologi d'argento",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "orologi gioiello",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "orologi di porcellana",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "orologi astronomici",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "orologi automa",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Kaminuhren",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "Planetarien",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "Mikroskope",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "Barometer",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "Pulverhörner",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "Himmelsgloben",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "Silberuhren",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "Juwelenuhren",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Porzellanuhren",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomische Uhren",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "Automatenuhren",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "kamīna pulksteņi",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetāriji",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometri",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "pulvera ragi",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "debess globusi",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "sudraba pulksteņi",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "dārgakmeņu pulksteņi",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "porcelāna pulksteņi",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomiskie pulksteņi",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "automātu pulksteņi",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "relógios de lareira",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetários",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "microscópios",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barômetros",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "chifres de pólvora",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "globos celestes",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "relógios de prata",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "relógios com joias",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "relógios de porcelana",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "relógios astronômicos",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "relógios autômatos",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "krbové hodiny",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "orrery",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroskopy",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometre",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "pušné rohy",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "nebeské glóbusy",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "strieborné hodiny",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "drahokamové hodinky",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "porcelánové hodiny",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomické hodinky",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "automatické hodinky",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "satovi za kamin",
+       "image": "images/objets/pendule-1800.png"
+      },
+      {
+       "t": "planetariji",
+       "image": "images/objets/horloge-orrery.png"
+      },
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope-bronze.png"
+      },
+      {
+       "t": "barometri",
+       "image": "images/objets/barometre-mural.png"
+      }
+     ],
+     [
+      {
+       "t": "rogovi za barut",
+       "image": "images/objets/poire-poudre.png"
+      },
+      {
+       "t": "nebeski globusi",
+       "image": "images/objets/globe-celeste-2.png"
+      },
+      {
+       "t": "srebrni satovi",
+       "image": "images/objets/pendule-xviii.png"
+      },
+      {
+       "t": "satovi s draguljima",
+       "image": "images/objets/montre-automate-2.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "porculanski satovi",
+       "image": "images/objets/pendule-1745.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomski satovi",
+       "image": "images/objets/montre-astro.png"
+      }
+     ],
+     [
+      {
+       "t": "satovi automati",
+       "image": "images/objets/montre-automate.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ],
+ "parent_contenu_id": "dba6e6f9-1038-48f9-926a-103471b7b5ec"
+}

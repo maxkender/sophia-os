@@ -1,5 +1,5 @@
 /**
- * 1100 : la signature de couleurs d'une image, la proximité de deux signatures et le choix de la photo par la couleur.
+ * 1101 : la signature de couleurs d'une image, la proximité de deux signatures et le choix de la photo par la couleur.
  */
 import { assert, assertEquals } from "jsr:@std/assert@1";
 import {

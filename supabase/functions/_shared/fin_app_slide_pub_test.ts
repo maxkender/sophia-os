@@ -290,7 +290,7 @@ Deno.test("repérage à l'import (11/12) : les slides à effacer sont notées, s
   });
   assert(reperageFait(r));
   assertEquals(r.pub, 4);
-  // 3 (vue par la vision) s'efface ; 4 (sticker collé, mais la banque prend sa place : 14/12, 1100) et 5 (l'écran
+  // 3 (vue par la vision) s'efface ; 4 (sticker collé, mais la banque prend sa place : 14/12, 1101) et 5 (l'écran
   // prend toute l'image) prennent une photo.
   assertEquals(r.a_effacer, [3]);
   assertEquals(poses, [[4, "p1"], [5, "p2"]]);
@@ -302,7 +302,7 @@ Deno.test("repérage à l'import (11/12) : les slides à effacer sont notées, s
   assertEquals((maj.at(-1)?.fin_app_vision as { a_effacer?: number[] }).a_effacer, [3]);
 });
 
-Deno.test("repérage à l'import (1100) : « remplacer » → la slide pub reste dans le post, son sticker s'efface", async () => {
+Deno.test("repérage à l'import (1101) : « remplacer » → la slide pub reste dans le post, son sticker s'efface", async () => {
   const { supabase } = monde({ typeCompte: "bouffe" });
   const poses: [number, string][] = [];
   const slides = slidesGym().map((s) => s.position === 4 ? { ...s, sticker_pub: true, forme_pub: "sticker" as const } : s);

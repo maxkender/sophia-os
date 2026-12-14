@@ -136,7 +136,7 @@ Deno.test("fin d'import : le texte quitte les slides, la marque de la slide prom
   ]);
 });
 
-Deno.test("1100 : la slide que la banque remplace (« remplacer la slide pub », repérage fait) prend une photo, sans effacement", () => {
+Deno.test("1101 : la slide que la banque remplace (« remplacer la slide pub », repérage fait) prend une photo, sans effacement", () => {
   const vision = { fait: true, pub: 4, source: "sticker", montrent: [4], raison: "", essais: 1 };
   assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer_pub", fin_app_vision: vision }, 4), true);
   assertEquals(slideDeLaBanque({ fin_app_choix: "remplacer_pub", fin_app_vision: vision }, 3), false);

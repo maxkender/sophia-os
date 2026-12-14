@@ -310,7 +310,7 @@ export async function reperagerSlidePub(
   slides: SlideImport[],
   /**
    * `effacer` (import, 11/12) : les slides dont l'appli s'efface (`imageAEffacer`) ne prennent pas de photo ici ;
-   * elles sont notées dans `a_effacer`, le nettoyage efface leur appli. Sauf la slide que la banque remplace (1100).
+   * elles sont notées dans `a_effacer`, le nettoyage efface leur appli. Sauf la slide que la banque remplace (1101).
    */
   opts: { imagesOrigine: boolean; effacer?: boolean },
   deps: DepsReperage,
@@ -367,7 +367,7 @@ export async function reperagerSlidePub(
   };
 
   if (opts.effacer) {
-    // 14/12 (1100) : la slide que la banque remplace n'est jamais effacée (effacement payé pour une image qui ne sert
+    // 14/12 (1101) : la slide que la banque remplace n'est jamais effacée (effacement payé pour une image qui ne sert
     // qu'aux decks sans banque) : elle prend une photo, ci-dessous.
     const aEffacer = decision.montrent.filter((p) => {
       const slide = slides.find((s) => s.position === p);

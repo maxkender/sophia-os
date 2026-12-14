@@ -1,5 +1,5 @@
 /**
- * 1100 (14/12, Max : « on peut pas faire sans IA avec détection par couleur de ce qui correspondrait le plus ? ») :
+ * 1101 (14/12, Max : « on peut pas faire sans IA avec détection par couleur de ce qui correspondrait le plus ? ») :
  * la photo qui remplace une slide (slide promo, appli vue, nettoyage raté) est choisie par ses COULEURS, sans IA.
  *
  * La signature d'une image : l'image ramenée à une grille de 48 × 64 cases (la moyenne de chaque case), chaque case

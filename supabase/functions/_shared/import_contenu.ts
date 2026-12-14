@@ -2018,7 +2018,7 @@ async function executerPasImport(
           ok: false,
           lignes: [`slide #${slide.position} · ${slide.sticker_pub ? `slide promo (${slide.forme_pub ?? "sticker pub"})` : "appli vue par la vision"}`],
         };
-        // 14/12 (1100) : la slide de la banque prend la place de la slide pub : son image ne sert qu'aux decks sans
+        // 14/12 (1101) : la slide de la banque prend la place de la slide pub : son image ne sert qu'aux decks sans
         // banque. Une autre photo d'abord (pas d'effacement payé pour elle) ; aucune : on efface, comme avant.
         if (!imagesOrigine && slideDeLaBanque(contenu, slide.position)) {
           const remplacant = await tenterRemplacementLabel(supabase, contenu, slides, rapport);
@@ -2977,7 +2977,7 @@ async function stockerBrut(
 }
 
 /**
- * 1100 (14/12) : les couleurs du post, lues sur deux de ses autres slides (images brutes, quelques centaines de Ko),
+ * 1101 (14/12) : les couleurs du post, lues sur deux de ses autres slides (images brutes, quelques centaines de Ko),
  * une fois par passage. null : aucune lisible (le choix reste à la moins utilisée).
  */
 const COULEURS_POST = new WeakMap<object, Promise<number[] | null>>();
@@ -3011,7 +3011,7 @@ async function tenterRemplacementLabel(
   // 1084 : le compte a choisi un type de photo (repas, salle…) : la slide prend une photo de ce type d'abord.
   const type = await typePhotoCompte(supabase, contenu.compte_reference_id).catch(() => "label" as const);
   const typee = type === "label" ? null : await photoDuType(supabase, contenu.id, type, exclus).catch(() => null);
-  // 11/12 : sinon une photo d'un autre post du même compte (même style), puis une du label. 14/12 (1100) : la plus
+  // 11/12 : sinon une photo d'un autre post du même compte (même style), puis une du label. 14/12 (1101) : la plus
   // proche des couleurs du post (parmi les 3 plus proches, la moins utilisée).
   const couleurs = typee ? null : await couleursPost(contenu, slides, rapport.position);
   const memeCompte = typee ? null : await photoMemeCompte(supabase, contenu.id, exclus, couleurs).catch(() => null);

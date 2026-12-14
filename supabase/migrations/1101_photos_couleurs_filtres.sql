@@ -1,4 +1,4 @@
--- 1100 (14/12, Max : « on peut pas faire sans IA avec détection par couleur de ce qui correspondrait le plus ? … et
+-- 1101 (14/12, Max : « on peut pas faire sans IA avec détection par couleur de ce qui correspondrait le plus ? … et
 -- chaud pour ça : un filtre gratuit ») : la photo qui remplace une slide (slide promo, appli vue, nettoyage raté)
 -- est choisie par ses couleurs, et deux filtres gratuits écartent les photos à risque.
 --
@@ -18,11 +18,11 @@ alter table public.media_library
   add column if not exists texte_pub boolean not null default false;
 
 comment on column public.media_library.couleurs is
-  '1100 : signature de couleurs (125 cases Lab, pour mille, _shared/couleurs.ts), cron couleurs-medias. {} : illisible.';
+  '1101 : signature de couleurs (125 cases Lab, pour mille, _shared/couleurs.ts), cron couleurs-medias. {} : illisible.';
 comment on column public.media_library.couleurs_reserve_le is
-  '1100 : photo prise par un appel du cron couleurs-medias (rendue après 15 minutes).';
+  '1101 : photo prise par un appel du cron couleurs-medias (rendue après 15 minutes).';
 comment on column public.media_library.texte_pub is
-  '1100 : le texte de la slide d''origine citait un site ou disait download / link in bio : jamais en remplacement.';
+  '1101 : le texte de la slide d''origine citait un site ou disait download / link in bio : jamais en remplacement.';
 
 -- Le texte d'une slide fait-il de la pub (un site, « download », « link in bio ») ?
 create or replace function public.texte_fait_pub(p_texte text)

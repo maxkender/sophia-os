@@ -3,7 +3,7 @@ import { decoderImage } from "../_shared/doublons.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
 /**
- * Couleurs des photos de la banque (1100, cron chaque minute : `couleurs_medias_lancer`, quelques appels en même
+ * Couleurs des photos de la banque (1101, cron chaque minute : `couleurs_medias_lancer`, quelques appels en même
  * temps tant qu'il reste des photos sans couleurs).
  *
  * Calcule `media_library.couleurs` (`_shared/couleurs.ts`) des photos propres sans texte, les plus récentes d'abord.

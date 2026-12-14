@@ -33,7 +33,7 @@ Deno.test("photo de remplacement : les vraies photos restent (livre, carnet, tex
   ) assertEquals(captionAvecTexte(c), false, String(c));
 });
 
-Deno.test("1100 : sans description, écran / appli / logo, ou texte pub d'origine : jamais en remplacement", () => {
+Deno.test("1101 : sans description, écran / appli / logo, ou texte pub d'origine : jamais en remplacement", () => {
   const photo = "The image shows a bowl of mixed nuts on a white blanket.";
   assertEquals(photoRemplacante({ caption: photo }), true);
   assertEquals(photoRemplacante({ caption: photo, texte_pub: false }), true);
@@ -97,7 +97,7 @@ function fauxClient(medias: Array<Record<string, unknown>>, rpc?: (nom: string, 
 const sig = (i: number, poids = 1000) => Array.from({ length: 125 }, (_, k) => (k === i ? poids : 0));
 const decrit = "The image shows a cozy bedroom with a window.";
 
-Deno.test("1100 : photo du label — filtres, puis la moins utilisée des 3 plus proches du post", async () => {
+Deno.test("1101 : photo du label — filtres, puis la moins utilisée des 3 plus proches du post", async () => {
   const medias = [
     { id: "sans_desc", url: "u0", used_count: 0, caption: null, couleurs: sig(7) },
     { id: "pub", url: "u1", used_count: 0, caption: decrit, texte_pub: true, couleurs: sig(7) },
@@ -119,7 +119,7 @@ Deno.test("1100 : photo du label — filtres, puis la moins utilisée des 3 plus
   assertEquals(avecCouleurs.maj, [{ used_count: 4 }]);
 });
 
-Deno.test("1100 : photo du même compte — les couleurs du post vont à la RPC, seulement si lisibles", async () => {
+Deno.test("1101 : photo du même compte — les couleurs du post vont à la RPC, seulement si lisibles", async () => {
   const f = fauxClient([], () => ({ id: "M9", url: "u9" }));
   assertEquals(await photoMemeCompte(f.client, "C1", ["A", "", "A"], sig(3)), { id: "M9", url: "u9" });
   await photoMemeCompte(f.client, "C1", [], [1, 2, 3]);

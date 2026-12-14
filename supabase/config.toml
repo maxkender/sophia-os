@@ -95,7 +95,7 @@ verify_jwt = false
 [functions.empreintes]
 verify_jwt = false
 
-# 1100 : couleurs des photos de la banque (choix de la photo de remplacement) : cron chaque minute.
+# 1101 : couleurs des photos de la banque (choix de la photo de remplacement) : cron chaque minute.
 [functions.couleurs-medias]
 verify_jwt = false
 

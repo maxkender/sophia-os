@@ -47,7 +47,7 @@ export function captionAvecTexte(caption: string | null | undefined): boolean {
 }
 
 /**
- * 14/12 (1100, Max : « chaud pour ça : un filtre gratuit ») : la description parle d'un écran, d'une appli, d'un
+ * 14/12 (1101, Max : « chaud pour ça : un filtre gratuit ») : la description parle d'un écran, d'une appli, d'un
  * logo… Même liste en SQL dans `photo_meme_compte_choisir` et `fin_app_photo_choisir`.
  */
 const CAPTION_ECRAN = new RegExp(
@@ -65,7 +65,7 @@ export function captionAvecEcran(caption: string | null | undefined): boolean {
 /**
  * Une photo peut-elle remplacer une slide ? Pas sans description (on ne sait pas ce qu'elle montre), pas si la
  * description parle de texte, d'écran, d'appli ou de logo, pas si le texte de sa slide d'origine faisait de la pub
- * (`texte_pub` : un site, « download », « link in bio »… 1100).
+ * (`texte_pub` : un site, « download », « link in bio »… 1101).
  */
 export function photoRemplacante(m: { caption?: unknown; texte_pub?: unknown }): boolean {
   const caption = typeof m.caption === "string" ? m.caption.trim() : "";
@@ -91,7 +91,7 @@ const CANDIDATES_MAX = 200;
 
 /**
  * Choisit un visuel propre (sans texte) partageant au moins un label du contenu,
- * hors médias déjà utilisés dans la structure. Prefers least-used ; avec `couleurs` (celles du post, 1100), la moins
+ * hors médias déjà utilisés dans la structure. Prefers least-used ; avec `couleurs` (celles du post, 1101), la moins
  * utilisée des 3 plus proches.
  */
 export async function mediaPropreMemeLabel(
@@ -198,7 +198,7 @@ export async function mediaPropreMemeLabel(
 /**
  * 11/12 (Max : « les images de remplacement ne sont pas vraiment dans le même thème ») : une photo propre d'un AUTRE
  * post du même compte source (même style), sans écran ni texte (`photo_meme_compte_choisir`, 1087), hors `exclure`.
- * 14/12 (1100) : sans texte pub, et avec `couleurs` (celles du post), la moins utilisée des 3 plus proches.
+ * 14/12 (1101) : sans texte pub, et avec `couleurs` (celles du post), la moins utilisée des 3 plus proches.
  * Son compteur d'usage monte. null : aucune (l'appelant prend une photo du label).
  */
 export async function photoMemeCompte(

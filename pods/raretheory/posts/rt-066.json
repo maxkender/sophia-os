@@ -9,10 +9,20 @@
     "accroche": "unless ur watching my vids (How to quit Doomscrolling)"
   },
   "titre": {
-    "en": "how to quit doomscrolling"
+    "en": "how to quit doomscrolling",
+    "ro": "cum să renunți la doomscrolling",
+    "it": "Come smettere di fare doomscrolling",
+    "de": "Wie du dem Doomscrolling entkommst",
+    "sk": "ako sa zbaviť doomscrollingu",
+    "tr": "Doomscrolling Nasıl Bırakılır"
   },
   "legendes": {
-    "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok"
+    "en": "doomscrolling isn't a lack of discipline. the feed is built to keep u checking. here's how to take control back.\n\nsave this and try one of these today.\n\n#doomscrolling #screentime #neuroscience #focus #studytok",
+    "ro": "doomscrollingul nu înseamnă lipsă de disciplină. feedul e construit ca să te țină verificându-l. uite cum poți prelua controlul înapoi.\n\nsalvează postarea și încearcă una dintre ele astăzi.\n\n#doomscrolling #timpdeecran #neuroștiință #concentrare #studytok",
+    "it": "Il doomscrolling non è mancanza di disciplina. Il feed è fatto per farti controllare di continuo. Ecco come riprendere il controllo.\n\nSalvalo e prova una di queste idee oggi.\n\n#doomscrolling #tempodischermo #neuroscienze #concentrazione #studytok",
+    "de": "Doomscrolling ist kein Mangel an Disziplin. Der Feed ist darauf gebaut, dass du immer wieder nachsiehst. So holst du dir die Kontrolle zurück.\n\nSpeicher dir das und probier heute eine dieser Methoden aus.\n\n#doomscrolling #bildschirmzeit #neurowissenschaft #fokus #studytok",
+    "sk": "doomscrolling nie je nedostatok disciplíny. feed je vytvorený tak, aby ťa nútil stále kontrolovať. takto prevezmeš kontrolu späť.\n\nulož si to a dnes skús jednu z týchto vecí.\n\n#doomscrolling #screentime #neurovedy #sustredenie #studytok",
+    "tr": "Doomscrolling disiplin eksikliği değil. Akış, seni sürekli kontrol ettirmek için kurulmuş. İşte kontrolü geri almanın yolu.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#doomscrolling #ekranzamanı #nörobilim #odaklanma #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -35,6 +45,46 @@
           "quit",
           "Doomscrolling"
         ]
+      },
+      "ro": {
+        "lignes": [
+          "Cum să",
+          "renunți",
+          "la",
+          "Doomscrolling"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Come",
+          "smettere",
+          "di fare",
+          "Doomscrolling"
+        ]
+      },
+      "de": {
+        "lignes": [
+          "Wie du",
+          "dem",
+          "Doomscrolling",
+          "entkommst"
+        ]
+      },
+      "sk": {
+        "lignes": [
+          "Ako sa",
+          "zbaviť",
+          "chronického",
+          "doomscrollingu"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Nasıl",
+          "bırakılır",
+          "şundan:",
+          "Doomscrolling"
+        ]
       }
     },
     {
@@ -51,6 +101,31 @@
         "titre": "The Dopamine Feedback",
         "intro": "Feeds deliver rewards at unpredictable moments, and unpredictable rewards are the ones that keep the brain checking. The urge to scroll builds on its own, even when the content stopped being useful a while ago.",
         "suite": "Break the cycle by lengthening the gap between the impulse and the screen. A few seconds of delay, such as a locked app or a phone in another room, gives the prefrontal cortex time to step in and take back control."
+      },
+      "ro": {
+        "titre": "Bucla de feedback a dopaminei",
+        "intro": "Feedurile oferă recompense în momente imprevizibile, iar recompensele imprevizibile sunt cele care țin creierul în căutare. Impulsul de a derula crește de la sine, chiar dacă de mult conținutul nu-ți mai folosește la nimic.",
+        "suite": "Rupe ciclul mărind pauza dintre impuls și ecran. Câteva secunde de întârziere, de pildă o aplicație blocată sau telefonul în altă cameră, dau cortexului prefrontal timp să intervină și să preia controlul."
+      },
+      "it": {
+        "titre": "Il Circuito della Dopamina",
+        "intro": "I feed distribuiscono ricompense in momenti imprevedibili, e sono proprio quelle a tenere il cervello in allerta. La voglia di scrollare cresce da sola, anche quando i contenuti non servono più a niente da un pezzo.",
+        "suite": "Spezza il ciclo allungando la distanza tra impulso e schermo. Pochi secondi di ritardo, come un'app bloccata o il telefono in un'altra stanza, danno alla corteccia prefrontale il tempo di intervenire e riprendere il controllo."
+      },
+      "de": {
+        "titre": "Die Dopamin-Rückkopplung",
+        "intro": "Feeds verteilen Belohnungen zu unvorhersehbaren Zeitpunkten, und genau unvorhersehbare Belohnungen halten das Gehirn am Nachsehen. Der Drang zu scrollen baut sich von selbst auf, auch wenn der Inhalt schon lange nichts mehr bringt.",
+        "suite": "Durchbrich den Kreislauf, indem du die Lücke zwischen Impuls und Bildschirm verlängerst. Wenige Sekunden Verzögerung, etwa durch eine gesperrte App oder ein Handy im anderen Zimmer, geben dem präfrontalen Kortex Zeit, einzugreifen und die Kontrolle zurückzuholen."
+      },
+      "sk": {
+        "titre": "Dopamínová spätná väzba",
+        "intro": "Feedy dávajú odmeny v nepredvídateľných chvíľach a práve nepredvídateľné odmeny nútia mozog stále kontrolovať. Nutkanie scrollovať sa stupňuje samo, aj keď obsah už dávno prestal byť užitočný.",
+        "suite": "Cyklus prerušíš predĺžením medzery medzi impulzom a obrazovkou. Pár sekúnd oneskorenia, napríklad zamknutá aplikácia alebo telefón v inej miestnosti, dá prefrontálnej kôre čas zasiahnuť a prevziať kontrolu späť."
+      },
+      "tr": {
+        "titre": "Dopamin Geri Bildirimi",
+        "intro": "Akışlar ödülleri öngörülemeyen anlarda verir ve beyni sürekli kontrole iten de öngörülemeyen ödüllerdir. İçerik çoktan işe yaramaz hale gelse bile kaydırma isteği kendiliğinden yükselir.",
+        "suite": "Döngüyü, istek ile ekran arasındaki aralığı uzatarak kır. Kilitli bir uygulama ya da başka odadaki telefon gibi birkaç saniyelik gecikme, prefrontal korteksin devreye girip kontrolü geri almasına zaman tanır."
       }
     },
     {
@@ -64,6 +139,31 @@
         "titre": "Restoring Cognitive Load",
         "intro": "Constant short videos chop attention into small pieces and make it harder to hold one thought for long. Over time the brain gets used to shallow processing and long tasks start to feel heavier than they are.",
         "suite": "Replace the scroll with something that needs sustained focus: a book, a long article, a hands-on project or a structured lesson. A few days of this resets how much concentration feels normal."
+      },
+      "ro": {
+        "titre": "Refacerea încărcării cognitive",
+        "intro": "Videoclipurile scurte și continue taie atenția în bucăți mici și fac mai greu să ții o singură idee mult timp. Cu timpul, creierul se obișnuiește cu procesarea superficială, iar sarcinile lungi par mai grele decât sunt.",
+        "suite": "Înlocuiește scrollul cu ceva care cere concentrare susținută: o carte, un articol lung, un proiect practic sau o lecție structurată. Câteva zile așa resetează ce ți se pare normal ca nivel de concentrare."
+      },
+      "it": {
+        "titre": "Ripristinare il Carico Cognitivo",
+        "intro": "I video brevi e continui spezzettano l'attenzione e rendono più difficile mantenere un pensiero a lungo. Col tempo il cervello si abitua a un'elaborazione superficiale e i compiti lunghi sembrano più pesanti di quanto siano.",
+        "suite": "Sostituisci lo scroll con qualcosa che richiede concentrazione: un libro, un articolo lungo, un progetto pratico o una lezione. Pochi giorni così ridefiniscono quanta concentrazione ti sembra normale."
+      },
+      "de": {
+        "titre": "Kognitive Last zurückgewinnen",
+        "intro": "Ständige Kurzvideos zerhacken die Aufmerksamkeit in kleine Stücke und machen es schwerer, einen Gedanken lange zu halten. Mit der Zeit gewöhnt sich das Gehirn an oberflächliche Verarbeitung, und lange Aufgaben wirken schwerer, als sie sind.",
+        "suite": "Ersetze das Scrollen durch etwas, das anhaltenden Fokus braucht: ein Buch, einen langen Artikel, ein praktisches Projekt oder eine strukturierte Lektion. Schon wenige Tage davon verschieben, wie viel Konzentration sich normal anfühlt."
+      },
+      "sk": {
+        "titre": "Obnova kognitívnej záťaže",
+        "intro": "Neustále krátke videá rozsekávajú pozornosť na malé kúsky a sťažujú udržať jednu myšlienku dlhšie. Časom si mozog zvykne na povrchné spracovanie a dlhé úlohy sa zdajú ťažšie, než sú.",
+        "suite": "Scrollovanie nahraď niečím, čo vyžaduje trvalé sústredenie: knihou, dlhým článkom, praktickým projektom alebo štruktúrovanou lekciou. Pár dní takto zmení, koľko koncentrácie sa zdá normálne."
+      },
+      "tr": {
+        "titre": "Bilişsel Yükü Onarmak",
+        "intro": "Sürekli kısa videolar dikkati küçük parçalara böler ve tek bir düşünceyi uzun süre tutmayı zorlaştırır. Zamanla beyin yüzeysel işlemeye alışır ve uzun görevler olduklarından daha ağır gelmeye başlar.",
+        "suite": "Kaydırmanın yerine sürekli odak isteyen bir şey koy: bir kitap, uzun bir makale, uygulamalı bir proje ya da düzenli bir ders. Birkaç günlük bu çalışma, odaklanmanın normal sayılan düzeyini sıfırlar."
       }
     },
     {
@@ -72,6 +172,31 @@
         "titre": "What I Do Instead",
         "intro": "I don't scroll at night anymore. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
         "suite": "They're written by actual professors, with a little quiz after. It fills the gap the feed used to take."
+      },
+      "ro": {
+        "titre": "Ce fac în loc",
+        "intro": "Seara nu mai derulez deloc. În locul feedului fac în fiecare seară o lecție scurtă pe Sophia: istorie, filosofie, știință, geopolitică, literatură, economie.",
+        "suite": "Sunt scrise de profesori adevărați, cu un mic test la final. Umple golul pe care îl ocupa feedul."
+      },
+      "it": {
+        "titre": "Cosa Faccio Invece",
+        "intro": "Non scrollo più la sera. Seguo una breve lezione su Sophia: storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "Sono scritte da veri professori, con un piccolo quiz alla fine. Riempie il vuoto che prima occupava il feed."
+      },
+      "de": {
+        "titre": "Was ich stattdessen mache",
+        "intro": "Abends scrolle ich nicht mehr. Jede Nacht mache ich eine kurze Lektion auf Sophia: Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "Sie werden von echten Professoren geschrieben, mit einem kleinen Quiz danach. Sie füllen die Lücke, die vorher der Feed hatte."
+      },
+      "sk": {
+        "titre": "Čo robím namiesto toho",
+        "intro": "Večer už nescrollujem. Každý večer urobím jednu krátku lekciu v aplikácii Sophia: dejiny, filozofia, veda, geopolitika, literatúra, ekonómia.",
+        "suite": "Píšu ich skutoční profesori a nasleduje krátky kvíz. Vypĺňa to miesto, ktoré predtým zaberal feed."
+      },
+      "tr": {
+        "titre": "Bunun Yerine Ne Yapıyorum",
+        "intro": "Artık geceleri kaydırmıyorum. Her gece Sophia üzerinden kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Dersleri gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Akışın eskiden doldurduğu boşluğu dolduruyor."
       }
     },
     {
@@ -88,6 +213,31 @@
         "titre": "Visual Trigger Control",
         "intro": "Bright, constantly changing visuals pull attention through bottom up processing. Notification badges and flashing icons activate the brain's salience network and override what u had decided to focus on.",
         "suite": "Take away the triggers. Switch the screen to grayscale, hide notification badges and move the apps u use mindlessly off the home screen. With fewer cues competing for attention, picking up the phone stops being automatic."
+      },
+      "ro": {
+        "titre": "Controlul stimulilor vizuali",
+        "intro": "Imaginile strălucitoare, mereu schimbătoare, atrag atenția prin procesare de jos în sus. Insignele de notificare și pictogramele care clipesc activează rețeaua de saliență a creierului și anulează ce hotărâseși să urmărești.",
+        "suite": "Scoate declanșatorii. Treci ecranul pe tonuri de gri, ascunde insignele de notificare și mută de pe ecranul principal aplicațiile pe care le deschizi fără să te gândești. Cu mai puține indicii care se bat pe atenție, luatul telefonului nu mai e automat."
+      },
+      "it": {
+        "titre": "Controllo degli Stimoli Visivi",
+        "intro": "Immagini luminose e sempre in movimento attirano l'attenzione con un'elaborazione dal basso verso l'alto. Badge e icone lampeggianti attivano la rete della salienza e scavalcano ciò su cui avevi deciso di concentrarti.",
+        "suite": "Elimina gli stimoli. Metti lo schermo in scala di grigi, nascondi i badge delle notifiche e togli dalla schermata iniziale le app che usi senza pensarci. Con meno stimoli in competizione, prendere il telefono non è più un automatismo."
+      },
+      "de": {
+        "titre": "Kontrolle über visuelle Reize",
+        "intro": "Helle, ständig wechselnde Bilder ziehen die Aufmerksamkeit über die Verarbeitung von unten nach oben an. Benachrichtigungs-Badges und blinkende Symbole aktivieren das Salienznetzwerk des Gehirns und überschreiben, worauf du dich konzentrieren wolltest.",
+        "suite": "Nimm die Auslöser weg. Stell den Bildschirm auf Graustufen, blende Benachrichtigungs-Badges aus und schieb Apps, die du gedankenlos öffnest, vom Home-Bildschirm. Mit weniger Reizen greifst du nicht mehr automatisch zum Handy."
+      },
+      "sk": {
+        "titre": "Kontrola vizuálnych spúšťačov",
+        "intro": "Jasné, stále sa meniace obrazy ťahajú pozornosť cez spracovanie zdola nahor. Odznaky oznámení a blikajúce ikony aktivujú v mozgu sieť dôležitosti a prebijú tvoje rozhodnutie, na čo sa sústrediť.",
+        "suite": "Odstráň spúšťače. Prepni obrazovku na odtiene sivej, skry odznaky oznámení a presuň aplikácie, ktoré používaš bezmyšlienkovite, z domovskej obrazovky. Keď o pozornosť súperí menej podnetov, siahanie po telefóne prestane byť automatické."
+      },
+      "tr": {
+        "titre": "Görsel Tetikleyici Kontrolü",
+        "intro": "Parlak ve sürekli değişen görseller dikkati aşağıdan yukarıya işlemeyle çeker. Bildirim rozetleri ve yanıp sönen simgeler beynin belirginlik ağını harekete geçirir ve odaklanmaya karar verdiğin şeyi geçersiz kılar.",
+        "suite": "Tetikleyicileri kaldır. Ekranı gri tonlamaya al, bildirim rozetlerini gizle ve farkında olmadan açtığın uygulamaları ana ekrandan çıkar. Dikkat için yarışan ipucu azalınca telefonu eline almak otomatik olmaktan çıkar."
       }
     },
     {
@@ -101,6 +251,31 @@
         "titre": "Friction and Latency",
         "intro": "Behaviors that take effort happen less often. Every extra step between u and the feed makes the habit weaker, because the brain prefers the path of least resistance.",
         "suite": "Log out after each use, delete the shortcut and charge the phone outside the bedroom. None of it needs willpower: the extra steps do the work for u."
+      },
+      "ro": {
+        "titre": "Fricțiune și latență",
+        "intro": "Comportamentele care cer efort apar mai rar. Fiecare pas în plus dintre tine și feed slăbește obiceiul, pentru că creierul preferă drumul cu cea mai mică rezistență.",
+        "suite": "Deconectează-te după fiecare utilizare, șterge scurtătura și încarcă telefonul în afara dormitorului. Nimic din asta nu cere voință: pașii în plus fac treaba pentru tine."
+      },
+      "it": {
+        "titre": "Attrito e Latenza",
+        "intro": "I comportamenti che richiedono sforzo si ripetono meno. Ogni passaggio in più tra te e il feed indebolisce l'abitudine, perché il cervello preferisce la strada più facile.",
+        "suite": "Esci dall'account dopo ogni uso, elimina la scorciatoia e carica il telefono fuori dalla camera. Non serve forza di volontà: ci pensano i passaggi in più."
+      },
+      "de": {
+        "titre": "Reibung und Verzögerung",
+        "intro": "Verhalten, das Mühe kostet, kommt seltener vor. Jeder zusätzliche Schritt zwischen dir und dem Feed schwächt die Gewohnheit, denn das Gehirn bevorzugt den Weg des geringsten Widerstands.",
+        "suite": "Melde dich nach jeder Nutzung ab, lösche die Verknüpfung und lade das Handy außerhalb des Schlafzimmers. Nichts davon braucht Willenskraft: Die zusätzlichen Schritte erledigen die Arbeit für dich."
+      },
+      "sk": {
+        "titre": "Trenie a latencia",
+        "intro": "Správanie, ktoré si vyžaduje námahu, sa deje menej často. Každý ďalší krok medzi tebou a feedom návyk oslabuje, pretože mozog uprednostňuje cestu najmenšieho odporu.",
+        "suite": "Po každom použití sa odhlás, zmaž odkaz na ploche a nabíjaj telefón mimo spálne. Nič z toho nevyžaduje silu vôle: prácu za teba urobia kroky navyše."
+      },
+      "tr": {
+        "titre": "Sürtünme ve Gecikme",
+        "intro": "Çaba gerektiren davranışlar daha seyrek yapılır. Seninle akış arasına giren her fazladan adım alışkanlığı zayıflatır, çünkü beyin en az direnç gösteren yolu tercih eder.",
+        "suite": "Her kullanımdan sonra oturumu kapat, kısayolu sil ve telefonu yatak odasının dışında şarj et. Hiçbiri irade istemez: fazladan adımlar senin yerine çalışır."
       }
     },
     {
@@ -114,6 +289,31 @@
         "titre": "Replacement Habits",
         "intro": "Removing a habit leaves a gap, and the brain fills it with whatever is closest. Decide in advance what u will do when the urge shows up, or the old routine will win by default.",
         "suite": "Keep a book on the sofa, a notebook on the desk or a short walk ready for those moments. The urge fades faster when there is something else already waiting to be done."
+      },
+      "ro": {
+        "titre": "Obiceiuri de înlocuire",
+        "intro": "Dacă renunți la un obicei, rămâne un gol, iar creierul îl umple cu ce are mai aproape. Hotărăște dinainte ce faci când apare impulsul, altfel vechea rutină câștigă din oficiu.",
+        "suite": "Ține o carte pe canapea, un caiet pe birou sau o plimbare scurtă pregătită pentru astfel de momente. Impulsul slăbește mai repede când te așteaptă deja altceva de făcut."
+      },
+      "it": {
+        "titre": "Abitudini Sostitutive",
+        "intro": "Eliminare un'abitudine lascia un vuoto, e il cervello lo riempie con ciò che ha più a portata di mano. Decidi in anticipo cosa farai quando arriva la voglia, altrimenti vincerà la vecchia routine.",
+        "suite": "Tieni un libro sul divano, un quaderno sulla scrivania o una breve passeggiata pronta per quei momenti. La voglia passa più in fretta se c'è già qualcos'altro da fare."
+      },
+      "de": {
+        "titre": "Ersatzgewohnheiten",
+        "intro": "Wer eine Gewohnheit streicht, hinterlässt eine Lücke, und das Gehirn füllt sie mit dem, was am nächsten liegt. Lege vorher fest, was du tust, wenn der Drang kommt, sonst gewinnt die alte Routine automatisch.",
+        "suite": "Halte für solche Momente ein Buch auf dem Sofa, ein Notizbuch auf dem Schreibtisch oder einen kurzen Spaziergang bereit. Der Drang lässt schneller nach, wenn schon etwas anderes darauf wartet, erledigt zu werden."
+      },
+      "sk": {
+        "titre": "Náhradné návyky",
+        "intro": "Odstránenie návyku nechá medzeru a mozog ju vyplní tým, čo je najbližšie. Vopred sa rozhodni, čo budeš robiť, keď príde nutkanie, inak vyhrá stará rutina automaticky.",
+        "suite": "Maj pripravenú knihu na gauči, zápisník na stole alebo krátku prechádzku na takéto chvíle. Nutkanie slabne rýchlejšie, keď už čaká niečo iné."
+      },
+      "tr": {
+        "titre": "Yerine Konan Alışkanlıklar",
+        "intro": "Bir alışkanlığı bırakmak boşluk yaratır ve beyin onu en yakındaki şeyle doldurur. İstek geldiğinde ne yapacağını önceden belirle, yoksa eski rutin varsayılan olarak kazanır.",
+        "suite": "O anlar için koltukta bir kitap, masada bir defter ya da kısa bir yürüyüş hazır tut. Yapılmayı bekleyen başka bir şey varsa istek daha çabuk geçer."
       }
     }
   ]

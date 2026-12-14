@@ -14,7 +14,8 @@
     "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
     "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie",
     "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
-    "cs": "témata, díky kterým je muzeum mnohem zajímavější"
+    "cs": "témata, díky kterým je muzeum mnohem zajímavější",
+    "pt-BR": "temas que deixam os museus bem mais interessantes"
   },
   "legendes": {
     "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -28,7 +29,8 @@
     "pl": "muzeum jest o wiele lepsze, kiedy wiesz, na co patrzysz.\n\narcydzieła z bliska, skarby za szkłem, jak naprawdę patrzeć na obraz, historie samych muzeów i małe muzea warte objazdu.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
     "sk": "múzeum je oveľa lepšie, keď vieš, na čo sa pozeráš.\n\nmajstrovské diela zblízka, poklady za sklom, ako sa naozaj pozerať na obraz, príbehy samotných múzeí a malé múzeá, ktoré stoja za zachádzku.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola",
     "sr": "muzej je mnogo bolji kad znaš šta gledaš.\n\nremek-dela iz blizine, blaga iza stakla, kako zaista gledati sliku, priče o samim muzejima i mali muzeji vredni zaobilaska.\n\nsačuvaj ovo pre sledećeg dana u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej",
-    "cs": "muzeum je mnohem lepší, když víš, na co se díváš.\n\nmistrovská díla zblízka, poklady za sklem, jak se vlastně dívat na obraz, příběhy samotných muzeí a malá muzea, kvůli kterým stojí za to zajet.\n\nulož si to před dalším dnem v muzeu.\n\n#studytok #learning #muzeum #dejinyumeni #zajimavosti"
+    "cs": "muzeum je mnohem lepší, když víš, na co se díváš.\n\nmistrovská díla zblízka, poklady za sklem, jak se vlastně dívat na obraz, příběhy samotných muzeí a malá muzea, kvůli kterým stojí za to zajet.\n\nulož si to před dalším dnem v muzeu.\n\n#studytok #learning #muzeum #dejinyumeni #zajimavosti",
+    "pt-BR": "um museu é muito melhor quando vc sabe o que tá olhando.\n\nobras-primas de perto, tesouros atrás do vidro, como olhar um quadro de verdade, as histórias dos próprios museus e museus pequenos que valem o desvio.\n\nsalva isso antes do seu próximo dia de museu.\n\n#museum #arthistory #learning #curiosity #studytok #arte #museu #fyp"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -93,6 +95,9 @@
       },
       "cs": {
         "titre": "témata, díky kterým\nje muzeum mnohem\nzajímavější"
+      },
+      "pt-BR": {
+        "titre": "temas que fazem os\nmuseus bem mais\ninteressantes"
       }
     },
     {
@@ -288,6 +293,22 @@
           "Syn člověka",
           "Kompozice s červenou, modrou a žlutou"
         ]
+      },
+      "pt-BR": {
+        "titre": "Obras-primas de perto",
+        "sujets": [
+          "A Leiteira",
+          "Vista de Delft",
+          "A Rendeira",
+          "A Torre de Babel",
+          "As Respigadoras",
+          "Impressão, Nascer do Sol",
+          "Terraço do Café à Noite",
+          "Os Jogadores de Cartas",
+          "O Mundo de Christina",
+          "O Filho do Homem",
+          "Composição com Vermelho, Azul e Amarelo"
+        ]
       }
     },
     {
@@ -470,6 +491,21 @@
           "Tapiserie s jednorožcem",
           "Koruna princezny Blanky",
           "Královský zlatý pohár"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Tesouros atrás do vidro",
+        "sujets": [
+          "O Papiro de Hunefer",
+          "Os Marfins de Nimrud",
+          "O Cálice de Ardagh",
+          "O Broche de Tara",
+          "O Tesouro de Hoxne",
+          "O Tesouro de Mildenhall",
+          "O Díptico de Wilton",
+          "As Tapeçarias do Unicórnio",
+          "A Coroa da Princesa Branca",
+          "A Taça Real de Ouro"
         ]
       }
     },
@@ -654,6 +690,21 @@
           "Ikonografie",
           "Měřítko"
         ]
+      },
+      "pt-BR": {
+        "titre": "Como olhar um quadro",
+        "sujets": [
+          "Composição",
+          "Pontos focais",
+          "Linhas de direção",
+          "A regra dos terços",
+          "Temperatura de cor",
+          "Espaço negativo",
+          "Pinceladas",
+          "Fontes de luz",
+          "Iconografia",
+          "Escala"
+        ]
       }
     },
     {
@@ -740,6 +791,13 @@
         "paragraphes": [
           "Sophia mi dává jednu lekci denně, napsanou skutečnými profesory, a po ní malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
           "10 minut denně a teď už opravdu vím, na co se dívám."
+        ]
+      },
+      "pt-BR": {
+        "titre": "onde eu aprendo",
+        "paragraphes": [
+          "Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
+          "10 minutos por dia, e agora eu sei mesmo o que tô olhando."
         ]
       }
     },
@@ -899,6 +957,19 @@
           "Ztracená jantarová komnata",
           "Muzejní noci",
           "Dny volného vstupu"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Histórias de museus",
+        "sujets": [
+          "O Ashmolean, o primeiro museu público",
+          "Como o Louvre virou museu",
+          "A fundação do British Museum",
+          "O roubo do Museu Gardner",
+          "Operação Ronda Noturna",
+          "A Sala de Âmbar perdida",
+          "Noites nos museus",
+          "Dias de entrada liberada"
         ]
       }
     },
@@ -1083,6 +1154,21 @@
           "Muzeum Vasa",
           "Muzeum zlomených vztahů"
         ]
+      },
+      "pt-BR": {
+        "titre": "Museus pequenos que valem o desvio",
+        "sujets": [
+          "Sir John Soane's Museum",
+          "Pitt Rivers Museum",
+          "Wallace Collection",
+          "Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museu Sorolla",
+          "Teylers Museum",
+          "O Museu Vasa",
+          "O Museu das Relações Rompidas"
+        ]
       }
     },
     {
@@ -1134,6 +1220,10 @@
       "cs": {
         "texte": "ulož si to a vezmi si to na další den v muzeu. vyber z tohoto seznamu tři věci a běž je najít naživo.",
         "gras": "NEBO.. proběhni to za hodinu a nezapamatuj si nic."
+      },
+      "pt-BR": {
+        "texte": "salva isso e leva pro seu próximo dia de museu. escolhe três coisas dessa lista e vai achar elas pessoalmente.",
+        "gras": "OU.. passa pelo museu inteiro numa hora e não lembra de nada."
       }
     }
   ]

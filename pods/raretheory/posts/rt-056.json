@@ -14,7 +14,8 @@
     "sv": "myter som är bättre än alla filmer",
     "hu": "ősi mítoszok, amik jobbak bármi filmnél",
     "sr": "mitovi koji su bolji od bilo kog filma",
-    "cs": "mýty, co jsou lepší než jakýkoli film"
+    "cs": "mýty, co jsou lepší než jakýkoli film",
+    "pt-BR": "mitos melhores que qualquer filme"
   },
   "legendes": {
     "en": "some stories are so old that nobody knows who told them first. they're still better than most movies.\n\nlegends from the andes, from siberia and the arctic, from the pacific islands, from ancient india and from the british isles.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -28,7 +29,8 @@
     "sv": "vissa berättelser är så gamla att ingen vet vem som berättade dem först. de är fortfarande bättre än de flesta filmer.\n\nlegender från anderna, från sibirien och arktis, från stilla havets öar, från antikens indien och från brittiska öarna.\n\nvälj en och läs originalet i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #folktro #historia #learning #studytok",
     "hu": "van olyan történet, ami annyira régi, hogy senki nem tudja, ki mesélte el először. mégis jobb a legtöbb filmnél.\n\nlegendák az Andokból, Szibériából és az Északi-sarkvidékről, a csendes-óceáni szigetekről, az ókori Indiából és a Brit-szigetekről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
     "sr": "neke priče su toliko stare da niko ne zna ko ih je prvi ispričao. i dalje su bolje od većine filmova.\n\nlegende iz Anda, sa Sibira i Arktika, sa pacifičkih ostrva, iz stare Indije i sa Britanskih ostrva.\n\nizaberi jednu i večeras pročitaj original.\n\nsačuvaj ovo za sledeće noćno lutanje po netu.\n\n#mythology #folklore #history #curiosity #studytok #mitologija #istorija",
-    "cs": "některé příběhy jsou tak staré, že nikdo neví, kdo je vyprávěl první. pořád jsou lepší než většina filmů.\n\nlegendy z And, ze Sibiře a Arktidy, z tichomořských ostrovů, ze starověké Indie a z Britských ostrovů.\n\nvyber si jeden a přečti si dnes večer originál.\n\nulož si to na další noční králičí noru.\n\n#studytok #learning #mytologie #folklor #dejiny"
+    "cs": "některé příběhy jsou tak staré, že nikdo neví, kdo je vyprávěl první. pořád jsou lepší než většina filmů.\n\nlegendy z And, ze Sibiře a Arktidy, z tichomořských ostrovů, ze starověké Indie a z Britských ostrovů.\n\nvyber si jeden a přečti si dnes večer originál.\n\nulož si to na další noční králičí noru.\n\n#studytok #learning #mytologie #folklor #dejiny",
+    "pt-BR": "algumas histórias são tão antigas que ninguém sabe quem contou primeiro. e ainda assim são melhores que a maioria dos filmes.\n\nlendas dos Andes, da Sibéria e do Ártico, das ilhas do Pacífico, da Índia antiga e das ilhas britânicas.\n\nescolhe uma e lê o original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #curiosidades #fyp"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -105,6 +107,10 @@
       "cs": {
         "titre": "mýty, co jsou lepší\nnež jakýkoli film",
         "sous_titre": "předávané po staletí"
+      },
+      "pt-BR": {
+        "titre": "mitos melhores que\nqualquer filme",
+        "sous_titre": "passados adiante há séculos"
       }
     },
     {
@@ -287,6 +293,21 @@
           "Supay",
           "Ekeko",
           "Had Amaru"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Lendas dos Andes",
+        "sujets": [
+          "Viracocha e a criação",
+          "Manco Cápac e Mama Ocllo",
+          "Inti, o deus do Sol",
+          "Mama Quilla",
+          "Pachamama",
+          "A lenda do lago Titicaca",
+          "Illapa, o deus do trovão",
+          "Supay",
+          "Ekeko",
+          "A serpente Amaru"
         ]
       }
     },
@@ -471,6 +492,21 @@
           "Duchové sámského bubnu",
           "Legenda o půlnočním slunci"
         ]
+      },
+      "pt-BR": {
+        "titre": "Lendas da Sibéria e do Ártico",
+        "sujets": [
+          "O corvo que criou o mundo",
+          "Sedna",
+          "Nanook, o urso polar",
+          "A lenda da aurora boreal",
+          "Tulugaaq",
+          "As epopeias olonkho iacutas",
+          "Ulgen e Erlik",
+          "A Mãe Terra Umay",
+          "Os espíritos do tambor sami",
+          "A lenda do sol da meia-noite"
+        ]
       }
     },
     {
@@ -654,6 +690,21 @@
           "Legenda o Aitutaki",
           "Nafanua"
         ]
+      },
+      "pt-BR": {
+        "titre": "Mitos das ilhas do Pacífico",
+        "sujets": [
+          "Māui pescando as ilhas",
+          "Pele e Hi'iaka",
+          "Hina e a Lua",
+          "Tangaroa",
+          "Tāwhaki sobe ao céu",
+          "Rata e a canoa",
+          "Lono e o Makahiki",
+          "Ku e a árvore-do-pão",
+          "A lenda de Aitutaki",
+          "Nafanua"
+        ]
       }
     },
     {
@@ -740,6 +791,13 @@
         "paragraphes": [
           "Sophia mi dává jednu lekci denně, napsanou skutečnými profesory, a po ní malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
           "10 minut denně a k mýtům teď znám i jejich historii."
+        ]
+      },
+      "pt-BR": {
+        "titre": "onde eu aprendo",
+        "paragraphes": [
+          "Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
+          "10 minutos por dia, e os mitos vêm com a história deles."
         ]
       }
     },
@@ -924,6 +982,21 @@
           "Pančatantra",
           "Džátaky"
         ]
+      },
+      "pt-BR": {
+        "titre": "Lendas da Índia antiga",
+        "sujets": [
+          "A agitação do oceano",
+          "Savitri e Satyavan",
+          "Nala e Damayanti",
+          "Shakuntala",
+          "A lenda da descida do Ganges",
+          "Hanuman salta o oceano",
+          "Prahlada e Narasimha",
+          "A história de Markandeya",
+          "Os contos do Panchatantra",
+          "Os contos Jataka"
+        ]
       }
     },
     {
@@ -1107,6 +1180,21 @@
           "Herne Lovec",
           "Netvor z Loch Ness"
         ]
+      },
+      "pt-BR": {
+        "titre": "Lendas das ilhas britânicas",
+        "sujets": [
+          "Rei Artur e Excalibur",
+          "A lenda de Tristão e Isolda",
+          "Beowulf",
+          "Robin Hood",
+          "O Cavaleiro Verde",
+          "Lady Godiva",
+          "A lenda de Brân, o Abençoado",
+          "O Mabinogion",
+          "Herne, o Caçador",
+          "O monstro do Lago Ness"
+        ]
       }
     },
     {
@@ -1158,6 +1246,10 @@
       "cs": {
         "texte": "ulož si to a vyber si jeden mýtus na dnešní večer. najdi nejstarší verzi, kterou seženeš, ne tu z kresleného filmu.",
         "gras": "NEBO.. dál přeskakuj ty nejlepší příběhy, jaké kdy byly vyprávěny."
+      },
+      "pt-BR": {
+        "texte": "salva isso e escolhe um mito pra hoje à noite. acha a versão mais antiga que puder, não a do desenho animado.",
+        "gras": "OU.. continua passando direto pelas melhores histórias já contadas."
       }
     }
   ]

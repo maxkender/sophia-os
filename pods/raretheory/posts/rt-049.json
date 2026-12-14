@@ -18,7 +18,8 @@
     "sk": "veci, ktoré mi prídu neúctivé, nech si ktokoľvek (priatelia, blízki kamaráti, randenie, rodina). je mi to fuk.",
     "pl": "rzeczy, które uważam za brak szacunku, bez względu na to, kim jesteś (przyjaciele, bff, randki, rodzina). wisi mi.",
     "sr": "stvari koje smatram nepoštovanjem, bez obzira ko si (drugari, najbolji drugari, veze, porodica). briga me.",
-    "cs": "věci, které mi přijdou neuctivé, ať jsi kdokoli (kamarádi, bestie, randění, rodina). je mi to fuk."
+    "cs": "věci, které mi přijdou neuctivé, ať jsi kdokoli (kamarádi, bestie, randění, rodina). je mi to fuk.",
+    "pt-BR": "coisas que eu acho desrespeitosas, não importa quem você seja (amigos, melhores amigas, namoro, família). tô nem aí."
   },
   "legendes": {
     "en": "respect isn't something u should only show when u want something from someone.\n\nit's in the little things: how u treat people's time, respect their boundaries, listen when they talk, and think about how ur actions land.\n\nbeing close to someone doesn't mean u can skip the basics.\n\nsave this and send it to someone who needs it.\n\n#respect #friendship #selfimprovement #relationships #studytok",
@@ -32,7 +33,8 @@
     "sk": "rešpekt nie je niečo, čo by si mal ukazovať len vtedy, keď od niekoho niečo chceš.\n\nje v drobnostiach: ako zaobchádzaš s časom ľudí, rešpektuješ ich hranice, počúvaš, keď hovoria, a rozmýšľaš, ako dopadnú tvoje činy.\n\nbyť s niekým blízko neznamená, že môžeš preskočiť základy.\n\nulož si to a pošli to niekomu, kto to potrebuje.\n\n#respekt #priatelstvo #sebarozvoj #vztahy #studytok",
     "pl": "szacunek to nie coś, co okazujesz tylko wtedy, gdy czegoś od kogoś chcesz.\n\nkryje się w drobiazgach: jak traktujesz czas innych, szanujesz ich granice, słuchasz, gdy mówią, i myślisz o tym, jak odbierane są twoje działania.\n\nbliskość z kimś nie znaczy, że możesz pominąć podstawy.\n\nzapisz to i wyślij komuś, kto tego potrzebuje.\n\n#szacunek #przyjaźń #rozwójosobisty #relacje #studytok",
     "sr": "poštovanje nije nešto što pokazuješ samo kad nešto želiš od nekoga.\n\nono je u sitnicama: kako se odnosiš prema tuđem vremenu, poštuješ granice, slušaš kad neko priča i razmišljaš kako tvoja dela pogađaju druge.\n\nbiti blizak sa nekim ne znači da možeš da preskočiš osnove.\n\nsačuvaj ovo i pošalji nekome kome treba.\n\n#poštovanje #prijateljstvo #samousavršavanje #odnosi #studytok",
-    "cs": "respekt se nemá projevovat jen tehdy, když od někoho něco chceš.\n\nje v maličkostech: jak zacházíš s časem druhých, respektuješ jejich hranice, posloucháš, když mluví, a přemýšlíš, jak tvoje činy působí.\n\nbýt si s někým blízký neznamená, že můžeš přeskočit základy.\n\nulož si to a pošli to někomu, kdo to potřebuje.\n\n#respekt #pratelstvi #sebezdokonaleni #vztahy #studytok"
+    "cs": "respekt se nemá projevovat jen tehdy, když od někoho něco chceš.\n\nje v maličkostech: jak zacházíš s časem druhých, respektuješ jejich hranice, posloucháš, když mluví, a přemýšlíš, jak tvoje činy působí.\n\nbýt si s někým blízký neznamená, že můžeš přeskočit základy.\n\nulož si to a pošli to někomu, kdo to potřebuje.\n\n#respekt #pratelstvi #sebezdokonaleni #vztahy #studytok",
+    "pt-BR": "respeito não é uma coisa que você só mostra quando quer algo de alguém.\n\nestá nas pequenas coisas: como você trata o tempo das pessoas, respeita os limites delas, escuta quando elas falam e pensa em como suas ações chegam.\n\nser próximo de alguém não quer dizer que você pode pular o básico.\n\nsalva isso e manda pra alguém que precisa.\n\n#respect #friendship #selfimprovement #relationships #studytok #respeito #amizade #fyp"
   },
   "musique": {
     "titre": "Paper Moon Static - Marnie Cusk",
@@ -98,8 +100,8 @@
         "sous_titre": "nech si kto chceš. mne fuk."
       },
       "pl": {
-        "titre": "rzeczy, w których\nbrakuje szacunku",
-        "sous_titre": "bez względu na to, kim jesteś. wisi mi."
+        "titre": "rzeczy, które mam\nza brak szacunku",
+        "sous_titre": "kimkolwiek jesteś. wisi mi."
       },
       "sr": {
         "titre": "stvari koje smatram\nbaš nepoštovanjem",
@@ -108,6 +110,10 @@
       "cs": {
         "titre": "věci, které mi přijdou\nopravdu neuctivé",
         "sous_titre": "ať jsi kdokoli. je mi to fuk."
+      },
+      "pt-BR": {
+        "titre": "coisas que eu acho\nmuito\ndesrespeitosas",
+        "sous_titre": "não importa quem você seja. tô nem aí."
       }
     },
     {
@@ -194,6 +200,13 @@
         "paragraphes": [
           "jsme spolu a ty nedokážeš položit telefon ani na pět minut. otevíráš jednu appku za druhou bez důvodu, zatímco s tebou mluvím.",
           "zprávy počkají. já jsem tady."
+        ]
+      },
+      "pt-BR": {
+        "titre": "sempre no celular quando não é urgente",
+        "paragraphes": [
+          "a gente tá junto e você não consegue largar o celular por cinco minutos. abre todo app sem motivo enquanto eu falo com você.",
+          "as mensagens podem esperar. eu tô bem aqui."
         ]
       }
     },
@@ -282,6 +295,13 @@
           "nechat lidi čekat není roztomilá povahová vlastnost. nevíš, co mají naplánováno po setkání s tebou.",
           "važ si času druhých tak, jak chceš, aby si lidé vážili tvého."
         ]
+      },
+      "pt-BR": {
+        "titre": "sempre chegar atrasado",
+        "paragraphes": [
+          "fazer os outros esperarem não é uma característica fofa de personalidade. você não sabe o que a pessoa tem planejado depois de te ver.",
+          "respeita o tempo dos outros do jeito que você quer que respeitem o seu."
+        ]
       }
     },
     {
@@ -368,6 +388,13 @@
         "paragraphes": [
           "hlavně u věcí, které jsou pro někoho osobní nebo citlivé. nebo se s kyselým výrazem ptát: „proč jsi takhle oblečený?“",
           "já prostě tiše ustoupím, lol."
+        ]
+      },
+      "pt-BR": {
+        "titre": "julgar demais",
+        "paragraphes": [
+          "principalmente coisas pessoais ou sensíveis pra alguém. ou perguntar \"por que você tá vestido assim?\" com aquela cara.",
+          "eu só me afasto em silêncio, kkk."
         ]
       }
     },
@@ -456,6 +483,13 @@
           "vyfotili se s tebou na památku. možná mají své důvody, možná jde o soukromí.",
           "ať tak či onak, respektuj jejich hranice."
         ]
+      },
+      "pt-BR": {
+        "titre": "postar uma foto que a pessoa pediu pra não postar",
+        "paragraphes": [
+          "a pessoa tirou a foto com você pra guardar de lembrança. talvez ela tenha seus motivos, talvez seja questão de privacidade.",
+          "de qualquer jeito, respeita os limites dela."
+        ]
       }
     },
     {
@@ -542,6 +576,13 @@
         "paragraphes": [
           "jedna věc, kterou už nedělám: neplýtvám každou volnou minutou scrollováním. každý večer udělám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
           "je to 10 minut, napsali to skuteční profesoři a po lekci je malý kvíz. mám pocit, že tak respektuju vlastní mozek."
+        ]
+      },
+      "pt-BR": {
+        "titre": "respeita seu tempo também",
+        "paragraphes": [
+          "uma coisa que eu parei de fazer: gastar todo minuto livre rolando a tela. toda noite faço uma lição curta na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
+          "são 10 minutos, com lições escritas por professores de verdade e um quizinho no final. parece uma forma de respeitar meu próprio cérebro."
         ]
       }
     },
@@ -630,6 +671,13 @@
           "někdo ti něco řekne, ty pět sekund posloucháš a hned to stočíš zpátky na sebe. pořád dokola.",
           "občas přenech pozornost druhým. to je tolik chtít?"
         ]
+      },
+      "pt-BR": {
+        "titre": "fazer toda história girar em torno de si",
+        "paragraphes": [
+          "alguém te conta alguma coisa, você ouve por cinco segundos e já puxa pra você. de novo e de novo.",
+          "dá o holofote pros outros às vezes. é pedir demais?"
+        ]
       }
     },
     {
@@ -716,6 +764,13 @@
         "paragraphes": [
           "záleží na situaci, ale pokud to není důležité, prostě to nedělej.",
           "všem vyprávíš, co se stalo nebo co děláš příští víkend, a ten, kdo sedí hned vedle, se cítí odstrčený."
+        ]
+      },
+      "pt-BR": {
+        "titre": "fazer planos na frente de quem não foi convidado",
+        "paragraphes": [
+          "depende da situação, mas se não é importante, simplesmente não faz.",
+          "você tá contando pra todo mundo o que rolou ou o que vai fazer no fim de semana, e quem tá sentado ali do lado se sente de fora."
         ]
       }
     },
@@ -804,6 +859,13 @@
           "být milý je dobře. ale omlouvat se za všechno vede některé lidi k myšlence, že si na tebe můžou dovolit.",
           "omlouvej se, když to myslíš vážně. i ty si zasloužíš, aby se k tobě lidé chovali dobře."
         ]
+      },
+      "pt-BR": {
+        "titre": "pedir desculpa demais",
+        "paragraphes": [
+          "ser legal é bom. mas pedir desculpa por tudo faz algumas pessoas acharem que podem passar por cima de você.",
+          "pede desculpa quando você sentir de verdade. você também merece ser bem tratado."
+        ]
       }
     },
     {
@@ -855,6 +917,10 @@
       "cs": {
         "texte": "respekt je v maličkostech: jak posloucháš, jak se objevuješ a jak zacházíš s časem a důvěrou druhých.",
         "gras": "NEBO.. nedělej překvapeného, až lidé začnou odcházet."
+      },
+      "pt-BR": {
+        "texte": "o respeito está nas pequenas coisas: como você escuta, como você aparece e como trata o tempo e a confiança das pessoas.",
+        "gras": "OU.. não se surpreenda quando as pessoas começarem a se afastar."
       }
     }
   ]

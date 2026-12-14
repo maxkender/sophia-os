@@ -1,0 +1,90 @@
+{
+ "id": "sc-051",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7658836859287604493",
+  "vues": 216400,
+  "publie_le": "2026-07-05",
+  "accroche": "(4 slides ; légende #ego)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on how small the people are"
+ },
+ "legendes": {
+  "en": "how big do you feel in this one? 🌳\n#art #paintings #landscape #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "DUCKWORTH. Instrumental",
+  "url": "https://www.tiktok.com/music/duckworth-instrumental-7547655339601136400"
+ },
+ "oeuvres": {
+  "images/oeuvres/corot-bohemiens.jpg": {
+   "musee": "The Met",
+   "id": "435964",
+   "titre": "Landscape with Figures (Les Bohémiens)",
+   "artiste": "Camille Corot",
+   "date": "1872",
+   "url": "https://www.metmuseum.org/art/collection/search/435964"
+  },
+  "images/oeuvres/wilson-nemi.jpg": {
+   "musee": "The Met",
+   "id": "437941",
+   "titre": "Lake Nemi and Genzano from the Terrace of the Capuchin Monastery",
+   "artiste": "Richard Wilson",
+   "date": "ca. 1756–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437941"
+  },
+  "images/oeuvres/carus-oybin.jpg": {
+   "musee": "The Met",
+   "id": "439122",
+   "titre": "Gothic Windows in the Ruins of the Monastery at Oybin",
+   "artiste": "Carl Gustav Carus",
+   "date": "ca. 1828",
+   "url": "https://www.metmuseum.org/art/collection/search/439122"
+  },
+  "images/oeuvres/pater-concert.jpg": {
+   "musee": "The Met",
+   "id": "437256",
+   "titre": "Concert Champêtre",
+   "artiste": "Jean-Baptiste Joseph Pater",
+   "date": "ca. 1734",
+   "url": "https://www.metmuseum.org/art/collection/search/437256"
+  }
+ },
+ "notes": "Preuve : son post du 5/07 (216 k vues, 4 slides), en tête de la boîte du 14/12 : ici la famille « What … based on … », la taille des gens dans un paysage, jamais un mot sur l'ego ni une promesse. Couverture : Corot, Landscape with Figures (Les Bohémiens) (1872, Met 435964), un grand arbre, deux figures minuscules. Faits (visibles) : Lake Nemi and Genzano from the Terrace of the Capuchin Monastery (Richard Wilson, ca. 1756–57, Met 437941), des figures sur une terrasse devant un lac ; Gothic Windows in the Ruins of the Monastery at Oybin (Carus, ca. 1828, Met 439122), une fenêtre gothique sur un ciel, de la végétation ; Concert Champêtre (Pater, ca. 1734, Met 437256), un groupe sous les arbres d'un parc. Slide Artura (3, sur 4) : Carus avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/corot-bohemiens.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {how small the people are}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/wilson-nemi.jpg",
+   "en": {
+    "titre": "Small beside the view",
+    "texte": "You like a wide horizon. Wilson put a few figures on a terrace and gave the rest to a lake, a villa and a pale sky."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/carus-oybin.jpg",
+   "en": {
+    "titre": "Nobody at all",
+    "texte": "You like an empty room to think in. Carus painted a gothic window in a ruin, with only the sky and a few leaves. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/pater-concert.jpg",
+   "en": {
+    "titre": "A small circle",
+    "texte": "You like a few people close together. Pater painted a group sitting under big trees, with a whole park around them."
+   }
+  }
+ ]
+}

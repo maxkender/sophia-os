@@ -1,0 +1,90 @@
+{
+ "id": "sc-052",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7670660762745982221",
+  "vues": 171200,
+  "publie_le": "2026-08-05",
+  "accroche": "(4 slides ; légende sur les audios)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you listen closely"
+ },
+ "legendes": {
+  "en": "turn the sound up 🎶\n#art #paintings #music #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Maggot Brain",
+  "url": "https://www.tiktok.com/music/maggot-brain-7345663986014308353"
+ },
+ "oeuvres": {
+  "images/oeuvres/lerolle-orgue.jpg": {
+   "musee": "The Met",
+   "id": "436880",
+   "titre": "The Organ Rehearsal",
+   "artiste": "Henry Lerolle",
+   "date": "1885",
+   "url": "https://www.metmuseum.org/art/collection/search/436880"
+  },
+  "images/oeuvres/valentin-luth.jpg": {
+   "musee": "The Met",
+   "id": "439933",
+   "titre": "Lute Player",
+   "artiste": "Valentin de Boulogne",
+   "date": "ca. 1625–26",
+   "url": "https://www.metmuseum.org/art/collection/search/439933"
+  },
+  "images/oeuvres/vanmieris-serenade.jpg": {
+   "musee": "The Met",
+   "id": "437088",
+   "titre": "The Serenade",
+   "artiste": "Frans van Mieris the Elder",
+   "date": "ca. 1678–80",
+   "url": "https://www.metmuseum.org/art/collection/search/437088"
+  },
+  "images/oeuvres/deux-musiciens.jpg": {
+   "musee": "The Met",
+   "id": "459067",
+   "titre": "Two Musicians",
+   "artiste": "Dutch (Utrecht Caravaggist) Painter, 17th century",
+   "date": "17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/459067"
+  }
+ },
+ "notes": "Preuve : son post du 5/08 (171 k vues, 4 slides), deuxième de la boîte du 14/12 : ici la famille « 5 … that will help you … » (notre meilleure), des tableaux qui font écouter, jamais une promesse. Couverture : Henry Lerolle, The Organ Rehearsal (1885, Met 436880), une chanteuse en robe noire sur une tribune, des hommes autour de l'orgue. Faits (visibles) : Lute Player (Valentin de Boulogne, ca. 1625–26, Met 439933), un luth, une partition, un chapeau à plume ; The Serenade (Frans van Mieris, ca. 1678–80, Met 437088), une scène de nuit, une femme au luth et un homme ; Two Musicians (peintre caravagesque d'Utrecht, XVIIe siècle, Met 459067), un jeune homme au luth, un autre qui chante. Slide Artura (3, sur 4) : van Mieris avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/lerolle-orgue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you {listen closely}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/valentin-luth.jpg",
+   "en": {
+    "titre": "Lute Player",
+    "texte": "A young man in a feathered hat plucks his lute with sheet music beside him. Valentin de Boulogne painted him mid-song."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vanmieris-serenade.jpg",
+   "en": {
+    "titre": "The Serenade",
+    "texte": "A night scene, a lute and a warm glow on two faces. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/deux-musiciens.jpg",
+   "en": {
+    "titre": "Two Musicians",
+    "texte": "One plays, one sings, heads almost touching. A painter from Utrecht painted two friends making music."
+   }
+  }
+ ]
+}

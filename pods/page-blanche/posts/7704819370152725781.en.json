@@ -1,0 +1,237 @@
+{
+ "post_id": "7704819370152725781",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people",
+      "everyone wants at the party"
+     ],
+     "texte": "10/10 habits of people everyone wants at the party"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(niche edition)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. remember",
+      "everyone’s name"
+     ],
+     "texte": "1. remember everyone's name"
+    },
+    "T1b": {
+     "en": [
+      "say it back straight away"
+     ],
+     "texte": "say it back straight away"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. leave while it’s still fun"
+     ],
+     "texte": "2. leave while it's still fun"
+    },
+    "T2": {
+     "en": [
+      "always leave them wanting more"
+     ],
+     "texte": "always leave them wanting more"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask one more question"
+     ],
+     "texte": "3. ask one more question"
+    },
+    "T1b": {
+     "en": [
+      "people love being asked “then what?”"
+     ],
+     "texte": "people love being asked “then what?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. say the",
+      "compliment out loud"
+     ],
+     "texte": "4. say the compliment out loud"
+    },
+    "T1b": {
+     "en": [
+      "it lands better than you think"
+     ],
+     "texte": "it lands better than you think"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. tell stories, not facts"
+     ],
+     "texte": "5. tell stories, not facts"
+    },
+    "T1b": {
+     "en": [
+      "start at the moment it went wrong"
+     ],
+     "texte": "start at the moment it went wrong"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. be the one who",
+      "makes the plan"
+     ],
+     "texte": "6. be the one who makes the plan"
+    },
+    "T1b": {
+     "en": [
+      "“meet at 8” beats “what’s",
+      "everyone doing?”"
+     ],
+     "texte": "“meet at 8” beats “what's everyone doing?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. laugh first"
+     ],
+     "texte": "7. laugh first"
+    },
+    "T1b": {
+     "en": [
+      "it gives everyone permission"
+     ],
+     "texte": "it gives everyone permission"
+    },
+    "T2": {
+     "en": [
+      "send this to who’s coming tonight"
+     ],
+     "texte": "send this to who's coming tonight"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "be the one with the stories.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "one new thing a day: 5 min on [[the Sophia app.]] today: why the renaissance started in italy",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

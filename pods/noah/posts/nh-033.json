@@ -1,0 +1,573 @@
+{
+ "id": "nh-033",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+  "vues": 11100,
+  "publie_le": "2026-11-05",
+  "accroche": "5 sneaky things that are quietly frying your brain (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 sneaky things that are quietly frying your brain (neuroscience backed)",
+  "hu": "5 alattomos dolog, ami csendben kisüti az agyad (az idegtudomány szerint)",
+  "sr": "5 podmuklih stvari koje tiho prže tvoj mozak (potvrđeno neuronaukom)",
+  "it": "5 cose subdole che ti friggono il cervello (lo dicono le neuroscienze)",
+  "ro": "5 lucruri perfide care îți prăjesc creierul pe nesimțite (susținut de neuroștiință)",
+  "pt-BR": "5 coisas traiçoeiras que estão fritando seu cérebro (com base na neurociência)",
+  "tr": "beynini sessizce kızartan 5 sinsi şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "small fixes, quieter head. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "apró javítások, csendesebb fej. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "male popravke, mirnija glava. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "piccoli accorgimenti, testa più tranquilla. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "mici ajustări, minte mai liniștită. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "pequenos ajustes, cabeça mais calma. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "küçük düzeltmeler, daha sakin bir kafa. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "Still",
+  "url": "https://www.tiktok.com/music/still-7078688118743762945"
+ },
+ "images": {
+  "images/source/7704780673453788430/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+   "slide": 1
+  },
+  "images/source/7704780673453788430/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+   "slide": 2
+  },
+  "images/source/7704780673453788430/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+   "slide": 3
+  },
+  "images/source/7704780673453788430/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+   "slide": 4
+  },
+  "images/source/7704780673453788430/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+   "slide": 5
+  },
+  "images/source/7704780673453788430/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704780673453788430",
+   "slide": 6
+  },
+  "images/banque/homme-capuche-casque-tel.jpg": {
+   "source": "banque",
+   "banque": "7449bc12-c124-404e-bbca-a10a23822ccc"
+  },
+  "images/banque/homme-casque-selfie.jpg": {
+   "source": "banque",
+   "banque": "37add8bb-c663-4cbb-8099-b1ced48b3c3f"
+  },
+  "images/banque/homme-herbe-montagne.jpg": {
+   "source": "banque",
+   "banque": "12deed1a-f71b-4515-953b-1327dc49b52b"
+  },
+  "images/banque/homme-tel-mains.jpg": {
+   "source": "banque",
+   "banque": "8b3ab5c3-c93a-43c7-ae01-135a60aa5cfc"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 sneaky things that are quietly frying your brain » (11,1 k vues, 05/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2, 3 et 6) remplacées par des photos d'hommes de la banque (7449bc12, 37add8bb, 8b3ab5c3, 12deed1a) ; l'ordinateur sur le lit (slide 4) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7704780673453788430/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      524
+     ],
+     "src": "images/banque/homme-capuche-casque-tel.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      962,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 sneaky things that are\nquietly _frying your brain_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 alattomos dolog, ami _csendben kisüti az agyad_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 podmuklih stvari koje _tiho prže tvoj mozak_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose subdole che _ti friggono il cervello_",
+    "p": "(lo dicono le neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri perfide care _îți prăjesc creierul_ pe nesimțite",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas traiçoeiras que estão _fritando seu cérebro_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "_beynini sessizce kızartan_ 5 sinsi şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7704780673453788430/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      380
+     ],
+     "src": "images/banque/homme-casque-selfie.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. _background noise_ all day",
+    "s": "a podcast, a show, music. your brain never gets _a single quiet minute_",
+    "c": "take one walk a day with nothing in your ears"
+   },
+   "hu": {
+    "t": "1. egész nap _háttérzaj_",
+    "s": "egy podcast, egy sorozat, zene. az agyad _egyetlen csendes percet_ sem kap",
+    "c": "sétálj naponta egyet úgy, hogy semmi sincs a füledben"
+   },
+   "sr": {
+    "t": "1. _pozadinska buka_ ceo dan",
+    "s": "podkast, serija, muzika. mozak nikad ne dobije _ni minut tišine_",
+    "c": "prošetaj jednom dnevno bez ičega u ušima"
+   },
+   "it": {
+    "t": "1. _rumore di fondo_ tutto il giorno",
+    "s": "un podcast, una serie, la musica. il cervello non ha mai _un minuto di silenzio_",
+    "c": "fai una passeggiata al giorno senza niente nelle orecchie"
+   },
+   "ro": {
+    "t": "1. _zgomot de fundal_ toată ziua",
+    "s": "un podcast, un serial, muzică. creierul nu primește niciodată _un minut de liniște_",
+    "c": "fă o plimbare pe zi fără nimic în urechi"
+   },
+   "pt-BR": {
+    "t": "1. _barulho de fundo_ o dia todo",
+    "s": "um podcast, uma série, música. seu cérebro nunca tem _um minuto de silêncio_",
+    "c": "faça uma caminhada por dia sem nada no ouvido"
+   },
+   "tr": {
+    "t": "1. bütün gün _arka plan gürültüsü_",
+    "s": "bir podcast, bir dizi, müzik. beynin hiç _tek bir sessiz dakika_ bulamaz",
+    "c": "günde bir kez kulağında hiçbir şey olmadan yürü"
+   }
+  },
+  {
+   "image": "images/source/7704780673453788430/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      175
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      410,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      560,
+      518,
+      626
+     ],
+     "src": "images/banque/homme-tel-mains.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      570,
+      560,
+      466,
+      200
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. checking your phone _every 5_\n_minutes_",
+    "s": "each check feels tiny. 100 of them a day leave your attention _in pieces_",
+    "c": "check it at set times instead"
+   },
+   "hu": {
+    "t": "2. _5 percenként_\nránézel a telefonodra",
+    "s": "minden ránézés aprónak tűnik. napi 100 belőle _darabokra szedi_ a figyelmed",
+    "c": "inkább meghatározott időpontokban nézd meg"
+   },
+   "sr": {
+    "t": "2. proveravaš telefon\n_na svakih 5 minuta_",
+    "s": "svaka provera deluje sitno. 100 dnevno ostave tvoju pažnju _u komadima_",
+    "c": "umesto toga, proveravaj ga u određeno vreme"
+   },
+   "it": {
+    "t": "2. controllare il telefono\n_ogni 5 minuti_",
+    "s": "ogni controllo sembra niente. 100 al giorno lasciano la tua attenzione _a pezzi_",
+    "c": "controllalo invece a orari fissi"
+   },
+   "ro": {
+    "t": "2. să-ți verifici telefonul\n_la fiecare 5 minute_",
+    "s": "fiecare verificare pare mică. 100 pe zi îți lasă atenția _în bucăți_",
+    "c": "verifică-l în schimb la ore fixe"
+   },
+   "pt-BR": {
+    "t": "2. olhar o celular\n_a cada 5 minutos_",
+    "s": "cada olhada parece pequena. 100 por dia deixam sua atenção _em pedaços_",
+    "c": "olhe em horários fixos"
+   },
+   "tr": {
+    "t": "2. telefonuna\n_her 5 dakikada_ bakmak",
+    "s": "her bakış küçük gelir. günde 100 tanesi dikkatini _paramparça_ eder",
+    "c": "bunun yerine belirli saatlerde bak"
+   }
+  },
+  {
+   "image": "images/source/7704780673453788430/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      440,
+      220
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      220
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. _bright screens_ at midnight",
+    "s": "your brain thinks it's still daytime and holds off sleep",
+    "c": "tomorrow you're _foggy again_"
+   },
+   "hu": {
+    "t": "3. _vakító képernyő_ éjfélkor",
+    "s": "az agyad azt hiszi, még nappal van, és halogatja az alvást",
+    "c": "holnap _megint ködös_ leszel"
+   },
+   "sr": {
+    "t": "3. _jaki ekrani_ u ponoć",
+    "s": "mozak misli da je još dan i odlaže san",
+    "c": "sutra si _opet u magli_"
+   },
+   "it": {
+    "t": "3. _schermi luminosi_ a mezzanotte",
+    "s": "il cervello pensa che sia ancora giorno e rimanda il sonno",
+    "c": "domani sei _di nuovo annebbiato_"
+   },
+   "ro": {
+    "t": "3. _ecrane luminoase_ la miezul nopții",
+    "s": "creierul crede că e încă zi și amână somnul",
+    "c": "mâine ești _iar încețoșat_"
+   },
+   "pt-BR": {
+    "t": "3. _telas brilhantes_ à meia-noite",
+    "s": "seu cérebro acha que ainda é dia e adia o sono",
+    "c": "amanhã você tá _enevoado de novo_"
+   },
+   "tr": {
+    "t": "3. gece yarısı _parlak ekranlar_",
+    "s": "beynin hâlâ gündüz sanır ve uykuyu erteler",
+    "c": "yarın _yine bulanık_ olursun"
+   }
+  },
+  {
+   "image": "images/source/7704780673453788430/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. scrolling _while you rest_",
+    "s": "you think the couch and a feed is a break. your brain is _working harder_ than it does at your desk",
+    "c": "a real break for me now is one short lesson on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and i'm _not tired all the time_ anymore"
+   },
+   "hu": {
+    "t": "4. görgetsz, _miközben pihensz_",
+    "s": "azt hiszed, a kanapé és a hírfolyam pihenés. az agyad _keményebben dolgozik_, mint az íróasztalnál",
+    "c": "nálam most az igazi szünet egy rövid lecke a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és már _nem vagyok folyton fáradt_"
+   },
+   "sr": {
+    "t": "4. skroluješ _dok se odmaraš_",
+    "s": "misliš da su kauč i fid odmor. mozak _radi više_ nego za stolom",
+    "c": "pravi odmor mi je sada kratka lekcija u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i više _nisam stalno umoran_"
+   },
+   "it": {
+    "t": "4. scrollare _mentre riposi_",
+    "s": "pensi che divano e feed siano una pausa. il cervello _lavora più_ che alla scrivania",
+    "c": "per me ora una vera pausa è una lezione breve sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e _non sono più sempre stanco_"
+   },
+   "ro": {
+    "t": "4. dai scroll _cât te odihnești_",
+    "s": "crezi că canapeaua și feedul sunt o pauză. creierul _muncește mai mult_ decât la birou",
+    "c": "pentru mine o pauză adevărată acum e o lecție scurtă în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și _nu mai sunt obosit tot timpul_"
+   },
+   "pt-BR": {
+    "t": "4. rolar a tela _enquanto descansa_",
+    "s": "você acha que sofá e feed são uma pausa. seu cérebro _trabalha mais_ do que na mesa",
+    "c": "pra mim, uma pausa de verdade agora é uma lição curta no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e _não vivo mais cansado_"
+   },
+   "tr": {
+    "t": "4. _dinlenirken_ kaydırmak",
+    "s": "koltuk ve akışın mola olduğunu sanırsın. beynin masadakinden _daha çok çalışır_",
+    "c": "benim için artık gerçek mola, Sophia uygulamasında kısa bir ders: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve artık _sürekli yorgun değilim_"
+   }
+  },
+  {
+   "image": "images/source/7704780673453788430/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      430,
+      200
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      584
+     ],
+     "src": "images/banque/homme-herbe-montagne.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. _never going outside_",
+    "s": "no sun, no green, no fresh air. your brain _calms down_ outside in a way a screen can't fake",
+    "c": "10 minutes counts"
+   },
+   "hu": {
+    "t": "5. _sosem mész ki a szabadba_",
+    "s": "se nap, se zöld, se friss levegő. kint az agyad úgy _nyugszik meg_, ahogy egy képernyő sosem tudná",
+    "c": "10 perc is számít"
+   },
+   "sr": {
+    "t": "5. _nikad ne izlaziš napolje_",
+    "s": "bez sunca, zelenila i svežeg vazduha. napolju se mozak _smiri_ kako ekran nikad ne može",
+    "c": "i 10 minuta se računa"
+   },
+   "it": {
+    "t": "5. _non uscire mai all'aperto_",
+    "s": "niente sole, niente verde, niente aria fresca. fuori il cervello _si calma_ come nessuno schermo sa fare",
+    "c": "anche 10 minuti contano"
+   },
+   "ro": {
+    "t": "5. _nu ieși niciodată afară_",
+    "s": "fără soare, fără verde, fără aer curat. afară creierul _se liniștește_ cum niciun ecran nu poate",
+    "c": "și 10 minute contează"
+   },
+   "pt-BR": {
+    "t": "5. _nunca sair de casa_",
+    "s": "sem sol, sem verde, sem ar fresco. lá fora seu cérebro _se acalma_ de um jeito que nenhuma tela imita",
+    "c": "10 minutos já contam"
+   },
+   "tr": {
+    "t": "5. _hiç dışarı çıkmamak_",
+    "s": "güneş yok, yeşil yok, temiz hava yok. beynin dışarıda hiçbir ekranın yapamayacağı şekilde _sakinleşir_",
+    "c": "10 dakika bile sayılır"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1175 @@
+{
+ "id": "df-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+  "vues": 201100,
+  "publie_le": "2024-08-09",
+  "accroche": "30 days, 30 weight loss tips — Day 9: Food Comparison"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+ "titre": {
+  "en": "Food Comparison: 30 weight loss tips, day 9",
+  "sr": "Poređenje namirnica: 30 saveta, dan 9",
+  "hu": "Ételek összehasonlítása: 30 tipp, 9. nap",
+  "it": "Confronto tra alimenti: 30 consigli, giorno 9",
+  "pt-BR": "Comparação de alimentos: 30 dicas, dia 9",
+  "ro": "Comparație de alimente: 30 de sfaturi, ziua 9",
+  "el": "Σύγκριση τροφών: 30 συμβουλές, μέρα 9"
+ },
+ "legendes": {
+  "en": "#weightloss #tips #foodcomparison #fitness #foryoupage #fypage #tiktok",
+  "sr": "#mršavljenje #saveti #poređenjehrane #fitnes #foryoupage #fypage #tiktok",
+  "hu": "#fogyás #tippek #ételösszehasonlítás #fitness #foryoupage #fypage #tiktok",
+  "it": "#dimagrire #consigli #confrontocibi #fitness #foryoupage #fypage #tiktok",
+  "pt-BR": "#emagrecer #dicas #comparacaodealimentos #fitness #foryoupage #fypage #tiktok",
+  "ro": "#slabire #sfaturi #comparatiealimente #fitness #foryoupage #fypage #tiktok",
+  "el": "#αδυνάτισμα #συμβουλές #σύγκρισητροφών #γυμναστική #foryoupage #fypage #tiktok"
+ },
+ "musique": {
+  "titre": "Where'd All the Time Go?",
+  "url": null
+ },
+ "images": {
+  "images/source/7401282213712563462/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+   "slide": 1
+  },
+  "images/source/7401282213712563462/2.jpg": {
+   "source": "sa slide 2 (son fond nu, vidé de son texte, pour la slide Calyra)",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+   "slide": 2
+  },
+  "images/source/7401282213712563462/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+   "slide": 3
+  },
+  "images/source/7401282213712563462/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+   "slide": 4
+  },
+  "images/source/7401282213712563462/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7401282213712563462",
+   "slide": 5
+  }
+ },
+ "notes": "Son « 30 days, 30 weight loss tips — Day 9 : Food Comparison » (@fit.zone86, 201,1 k vues, 09/08/2024). Ses 5 slides au pixel près, son texte retiré sans IA (FSR, et l’aplat de son fond uni sous « Day 9 », son surlignage gris refait derrière la traduction), réécrit dans chaque langue (Jost pour sa Futura, Source Sans 3 Bold et Open Sans pour ses tableaux), aux tailles et places mesurées sur les siennes. Un chiffre corrigé : son beurre à « 218 calories » pour 100 g est faux (environ 717 kcal pour 100 g) ; le reste de ses valeurs est juste. Une slide ajoutée au milieu (5e, la slide Calyra) : « Track your carbs » / « I use the Calyra app. », sur sa slide « Food Comparison » vidée de son texte, avec la vraie carte calories et macros de l’appli, libellés traduits. 7 langues traduites à la main (13/12).",
+ "slides": [
+  {
+   "image": "images/source/7401282213712563462/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      314,
+      348,
+      453,
+      323
+     ],
+     [
+      563,
+      838,
+      235,
+      114
+     ],
+     [
+      599,
+      942,
+      159,
+      99
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5,
+    "aplat": [
+     [
+      548,
+      832,
+      262,
+      200
+     ]
+    ]
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       301,
+       356,
+       480,
+       311
+      ],
+      "police": "jost_fin",
+      "taille": 88.3,
+      "couleur": "#0D3B40",
+      "texte": {
+       "en": "30 days, 30 weight loss tips",
+       "sr": "30 dana, 30 saveta za mršavljenje",
+       "hu": "30 nap, 30 fogyókúrás tipp",
+       "it": "30 giorni, 30 consigli per dimagrire",
+       "pt-BR": "30 dias, 30 dicas para emagrecer",
+       "ro": "30 de zile, 30 de sfaturi de slăbit",
+       "el": "30 μέρες, 30 συμβουλές για απώλεια βάρους"
+      },
+      "align": "center",
+      "pas": 1.178,
+      "largeur_max": 560
+     },
+     {
+      "zone": [
+       566,
+       846,
+       229,
+       109
+      ],
+      "police": "jost_fin",
+      "taille": 93.4,
+      "couleur": "#0D3B40",
+      "texte": {
+       "en": "Day 9",
+       "sr": "Dan 9",
+       "hu": "9. nap",
+       "it": "Giorno 9",
+       "pt-BR": "Dia 9",
+       "ro": "Ziua 9",
+       "el": "Μέρα 9"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 500,
+      "surligne": [
+       "#BFBEBF",
+       12
+      ]
+     },
+     {
+      "zone": [
+       602,
+       950,
+       153,
+       94
+      ],
+      "police": "jost_fin",
+      "taille": 79.4,
+      "couleur": "#0D3B40",
+      "texte": {
+       "en": ">>>",
+       "sr": ">>>",
+       "hu": ">>>",
+       "it": ">>>",
+       "pt-BR": ">>>",
+       "ro": ">>>",
+       "el": ">>>"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 300,
+      "surligne": [
+       "#BFBEBF",
+       9
+      ]
+     }
+    ]
+   },
+   "fond": "images/fond/7401282213712563462/1.jpg"
+  },
+  {
+   "image": "images/source/7401282213712563462/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      45,
+      354,
+      993,
+      149
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       48,
+       362,
+       987,
+       145
+      ],
+      "police": "jost",
+      "taille": 127.1,
+      "couleur": "#0D3B40",
+      "texte": {
+       "en": "Food Comparison",
+       "sr": "Poređenje namirnica",
+       "hu": "Ételek összehasonlítása",
+       "it": "Confronto tra alimenti",
+       "pt-BR": "Comparação de alimentos",
+       "ro": "Comparație de alimente",
+       "el": "Σύγκριση τροφών"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 1000
+     }
+    ]
+   },
+   "fond": "images/fond/7401282213712563462/2.jpg"
+  },
+  {
+   "image": "images/source/7401282213712563462/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      85,
+      181,
+      207,
+      64
+     ],
+     [
+      152,
+      305,
+      251,
+      194
+     ],
+     [
+      661,
+      305,
+      275,
+      192
+     ],
+     [
+      76,
+      942,
+      224,
+      60
+     ],
+     [
+      82,
+      1022,
+      239,
+      61
+     ],
+     [
+      79,
+      1099,
+      433,
+      58
+     ],
+     [
+      593,
+      942,
+      225,
+      61
+     ],
+     [
+      592,
+      1022,
+      246,
+      60
+     ],
+     [
+      592,
+      1098,
+      462,
+      58
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       91,
+       189,
+       201,
+       56
+      ],
+      "police": "open",
+      "taille": 45.4,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "per 100g:",
+       "sr": "na 100 g:",
+       "hu": "100 g-ban:",
+       "it": "per 100 g:",
+       "pt-BR": "por 100 g:",
+       "ro": "la 100 g:",
+       "el": "ανά 100 g:"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 400
+     },
+     {
+      "zone": [
+       155,
+       313,
+       245,
+       182
+      ],
+      "police": "source_gras",
+      "taille": 80.5,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Greek Yogurt",
+       "sr": "Grčki jogurt",
+       "hu": "Görög joghurt",
+       "it": "Yogurt greco",
+       "pt-BR": "Iogurte grego",
+       "ro": "Iaurt grecesc",
+       "el": "Στραγγιστό γιαούρτι"
+      },
+      "align": "center",
+      "pas": 1.155,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       664,
+       313,
+       269,
+       181
+      ],
+      "police": "source_gras",
+      "taille": 79.0,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Regular Yogurt",
+       "sr": "Običan jogurt",
+       "hu": "Natúr joghurt",
+       "it": "Yogurt normale",
+       "pt-BR": "Iogurte natural",
+       "ro": "Iaurt simplu",
+       "el": "Απλό γιαούρτι"
+      },
+      "align": "center",
+      "pas": 1.177,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       82,
+       950,
+       218,
+       53
+      ],
+      "police": "open",
+      "taille": 42.3,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "73 calories",
+       "sr": "73 kalorija",
+       "hu": "73 kalória",
+       "it": "73 calorie",
+       "pt-BR": "73 calorias",
+       "ro": "73 calorii",
+       "el": "73 θερμίδες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       88,
+       1030,
+       233,
+       54
+      ],
+      "police": "open",
+      "taille": 43.0,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "10g protein",
+       "sr": "10 g proteina",
+       "hu": "10 g fehérje",
+       "it": "10 g di proteine",
+       "pt-BR": "10 g de proteína",
+       "ro": "10 g proteine",
+       "el": "10 g πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       85,
+       1107,
+       427,
+       50
+      ],
+      "police": "open",
+      "taille": 40.1,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "higher protein content",
+       "sr": "više proteina",
+       "hu": "több fehérje",
+       "it": "più proteine",
+       "pt-BR": "mais proteína",
+       "ro": "mai multe proteine",
+       "el": "περισσότερη πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       599,
+       950,
+       219,
+       53
+      ],
+      "police": "open",
+      "taille": 42.6,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "61 calories",
+       "sr": "61 kalorija",
+       "hu": "61 kalória",
+       "it": "61 calorie",
+       "pt-BR": "61 calorias",
+       "ro": "61 calorii",
+       "el": "61 θερμίδες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       598,
+       1030,
+       240,
+       52
+      ],
+      "police": "open",
+      "taille": 41.8,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "3.5g protein",
+       "sr": "3.5 g proteina",
+       "hu": "3.5 g fehérje",
+       "it": "3.5 g di proteine",
+       "pt-BR": "3.5 g de proteína",
+       "ro": "3.5 g proteine",
+       "el": "3.5 g πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       598,
+       1106,
+       456,
+       51
+      ],
+      "police": "open",
+      "taille": 40.2,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "probiotics for gut health",
+       "sr": "probiotici za zdrava creva",
+       "hu": "probiotikumok a bélnek",
+       "it": "probiotici per l’intestino",
+       "pt-BR": "probióticos para o intestino",
+       "ro": "probiotice pentru intestin",
+       "el": "προβιοτικά για το έντερο"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     }
+    ]
+   },
+   "fond": "images/fond/7401282213712563462/3.jpg"
+  },
+  {
+   "image": "images/source/7401282213712563462/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      86,
+      126,
+      207,
+      64
+     ],
+     [
+      112,
+      298,
+      314,
+      100
+     ],
+     [
+      703,
+      304,
+      239,
+      101
+     ],
+     [
+      72,
+      889,
+      252,
+      62
+     ],
+     [
+      72,
+      967,
+      214,
+      61
+     ],
+     [
+      73,
+      1042,
+      185,
+      62
+     ],
+     [
+      609,
+      886,
+      245,
+      60
+     ],
+     [
+      610,
+      966,
+      272,
+      60
+     ],
+     [
+      611,
+      1042,
+      246,
+      62
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       92,
+       134,
+       201,
+       56
+      ],
+      "police": "open",
+      "taille": 45.4,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "per 100g:",
+       "sr": "na 100 g:",
+       "hu": "100 g-ban:",
+       "it": "per 100 g:",
+       "pt-BR": "por 100 g:",
+       "ro": "la 100 g:",
+       "el": "ανά 100 g:"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 400
+     },
+     {
+      "zone": [
+       115,
+       306,
+       308,
+       89
+      ],
+      "police": "source_gras",
+      "taille": 79.9,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Avocado",
+       "sr": "Avokado",
+       "hu": "Avokádó",
+       "it": "Avocado",
+       "pt-BR": "Abacate",
+       "ro": "Avocado",
+       "el": "Αβοκάντο"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       706,
+       312,
+       233,
+       90
+      ],
+      "police": "source_gras",
+      "taille": 81.1,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Butter",
+       "sr": "Puter",
+       "hu": "Vaj",
+       "it": "Burro",
+       "pt-BR": "Manteiga",
+       "ro": "Unt",
+       "el": "Βούτυρο"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       78,
+       897,
+       246,
+       54
+      ],
+      "police": "open",
+      "taille": 43.4,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "160 calories",
+       "sr": "160 kalorija",
+       "hu": "160 kalória",
+       "it": "160 calorie",
+       "pt-BR": "160 calorias",
+       "ro": "160 calorii",
+       "el": "160 θερμίδες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       78,
+       975,
+       208,
+       53
+      ],
+      "police": "open",
+      "taille": 42.4,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "2g protein",
+       "sr": "2 g proteina",
+       "hu": "2 g fehérje",
+       "it": "2 g di proteine",
+       "pt-BR": "2 g de proteína",
+       "ro": "2 g proteine",
+       "el": "2 g πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       79,
+       1050,
+       179,
+       55
+      ],
+      "police": "open",
+      "taille": 44.2,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "9g carbs",
+       "sr": "9 g ugljenih hidrata",
+       "hu": "9 g szénhidrát",
+       "it": "9 g di carboidrati",
+       "pt-BR": "9 g de carboidratos",
+       "ro": "9 g carbohidrați",
+       "el": "9 g υδατάνθρακες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       615,
+       894,
+       239,
+       52
+      ],
+      "police": "open",
+      "taille": 41.7,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "717 calories",
+       "sr": "717 kalorija",
+       "hu": "717 kalória",
+       "it": "717 calorie",
+       "pt-BR": "717 calorias",
+       "ro": "717 calorii",
+       "el": "717 θερμίδες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       616,
+       974,
+       266,
+       53
+      ],
+      "police": "open",
+      "taille": 42.2,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "0.85g protein",
+       "sr": "0.85 g proteina",
+       "hu": "0.85 g fehérje",
+       "it": "0.85 g di proteine",
+       "pt-BR": "0.85 g de proteína",
+       "ro": "0.85 g proteine",
+       "el": "0.85 g πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       617,
+       1050,
+       240,
+       55
+      ],
+      "police": "open",
+      "taille": 44.0,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "0.06g carbs",
+       "sr": "0.06 g ugljenih hidrata",
+       "hu": "0.06 g szénhidrát",
+       "it": "0.06 g di carboidrati",
+       "pt-BR": "0.06 g de carboidratos",
+       "ro": "0.06 g carbohidrați",
+       "el": "0.06 g υδατάνθρακες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     }
+    ]
+   },
+   "fond": "images/fond/7401282213712563462/4.jpg"
+  },
+  {
+   "image": "images/source/7401282213712563462/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      45,
+      354,
+      993,
+      149
+     ],
+     [
+      460,
+      630,
+      230,
+      100
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5,
+    "vide": true
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       70,
+       220,
+       940,
+       260
+      ],
+      "police": "jost",
+      "taille": 108,
+      "couleur": "#0D3B40",
+      "texte": {
+       "en": "Track your carbs",
+       "sr": "Prati ugljene hidrate",
+       "hu": "Kövesd a szénhidrátot",
+       "it": "Traccia i carboidrati",
+       "pt-BR": "Registre seus carboidratos",
+       "ro": "Notează-ți carbohidrații",
+       "el": "Κατέγραφε υδατάνθρακες"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 940
+     },
+     {
+      "zone": [
+       90,
+       500,
+       900,
+       70
+      ],
+      "police": "jost_fin",
+      "taille": 52,
+      "couleur": "#0D3B40",
+      "texte": {
+       "en": "I use the Calyra app.",
+       "sr": "Ja koristim aplikaciju Calyra.",
+       "hu": "Én a Calyra alkalmazást használom.",
+       "it": "Io uso l’app Calyra.",
+       "pt-BR": "Eu uso o app Calyra.",
+       "ro": "Eu folosesc aplicația Calyra.",
+       "el": "Χρησιμοποιώ την εφαρμογή Calyra."
+      },
+      "largeur_max": 900
+     }
+    ]
+   },
+   "calyra": {
+    "x": 160,
+    "y": 660,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7401282213712563462/2-vide.jpg"
+  },
+  {
+   "image": "images/source/7401282213712563462/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      86,
+      114,
+      207,
+      64
+     ],
+     [
+      139,
+      286,
+      271,
+      98
+     ],
+     [
+      696,
+      285,
+      248,
+      99
+     ],
+     [
+      81,
+      874,
+      251,
+      61
+     ],
+     [
+      81,
+      952,
+      239,
+      61
+     ],
+     [
+      80,
+      1030,
+      317,
+      111
+     ],
+     [
+      624,
+      876,
+      230,
+      62
+     ],
+     [
+      623,
+      952,
+      240,
+      61
+     ],
+     [
+      623,
+      1030,
+      337,
+      111
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       92,
+       122,
+       201,
+       56
+      ],
+      "police": "open",
+      "taille": 45.4,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "per 100g:",
+       "sr": "na 100 g:",
+       "hu": "100 g-ban:",
+       "it": "per 100 g:",
+       "pt-BR": "por 100 g:",
+       "ro": "la 100 g:",
+       "el": "ανά 100 g:"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 400
+     },
+     {
+      "zone": [
+       142,
+       294,
+       265,
+       87
+      ],
+      "police": "source_gras",
+      "taille": 78.0,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Salmon",
+       "sr": "Losos",
+       "hu": "Lazac",
+       "it": "Salmone",
+       "pt-BR": "Salmão",
+       "ro": "Somon",
+       "el": "Σολομός"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       699,
+       293,
+       242,
+       88
+      ],
+      "police": "source_gras",
+      "taille": 78.8,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Tilapia",
+       "sr": "Tilapija",
+       "hu": "Tilápia",
+       "it": "Tilapia",
+       "pt-BR": "Tilápia",
+       "ro": "Tilapia",
+       "el": "Τιλάπια"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       87,
+       882,
+       245,
+       53
+      ],
+      "police": "open",
+      "taille": 42.8,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "208 calories",
+       "sr": "208 kalorija",
+       "hu": "208 kalória",
+       "it": "208 calorie",
+       "pt-BR": "208 calorias",
+       "ro": "208 calorii",
+       "el": "208 θερμίδες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       87,
+       960,
+       233,
+       53
+      ],
+      "police": "open",
+      "taille": 42.6,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "20g protein",
+       "sr": "20 g proteina",
+       "hu": "20 g fehérje",
+       "it": "20 g di proteine",
+       "pt-BR": "20 g de proteína",
+       "ro": "20 g proteine",
+       "el": "20 g πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       86,
+       1038,
+       311,
+       103
+      ],
+      "police": "open",
+      "taille": 42.5,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Rich in omega-3 fatty acids",
+       "sr": "Bogat omega-3 masnim kiselinama",
+       "hu": "Sok omega-3 zsírsav",
+       "it": "Ricco di acidi grassi omega-3",
+       "pt-BR": "Rico em ácidos graxos ômega-3",
+       "ro": "Bogat în acizi grași omega-3",
+       "el": "Πλούσιος σε ωμέγα-3 λιπαρά"
+      },
+      "align": "left",
+      "pas": 1.177,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       630,
+       884,
+       224,
+       54
+      ],
+      "police": "open",
+      "taille": 43.6,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "96 calories",
+       "sr": "96 kalorija",
+       "hu": "96 kalória",
+       "it": "96 calorie",
+       "pt-BR": "96 calorias",
+       "ro": "96 calorii",
+       "el": "96 θερμίδες"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       629,
+       960,
+       234,
+       53
+      ],
+      "police": "open",
+      "taille": 42.8,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "20g protein",
+       "sr": "20 g proteina",
+       "hu": "20 g fehérje",
+       "it": "20 g di proteine",
+       "pt-BR": "20 g de proteína",
+       "ro": "20 g proteine",
+       "el": "20 g πρωτεΐνη"
+      },
+      "align": "left",
+      "pas": 1.2,
+      "largeur_max": 470
+     },
+     {
+      "zone": [
+       629,
+       1038,
+       331,
+       103
+      ],
+      "police": "open",
+      "taille": 42.4,
+      "couleur": "#100D09",
+      "texte": {
+       "en": "Low-calorie, low-fat option",
+       "sr": "Malo kalorija i masti",
+       "hu": "Kevés kalória, kevés zsír",
+       "it": "Poche calorie e pochi grassi",
+       "pt-BR": "Pouca caloria e pouca gordura",
+       "ro": "Puține calorii și grăsimi",
+       "el": "Λίγες θερμίδες και λιπαρά"
+      },
+      "align": "left",
+      "pas": 1.178,
+      "largeur_max": 470
+     }
+    ]
+   },
+   "fond": "images/fond/7401282213712563462/5.jpg"
+  }
+ ]
+}

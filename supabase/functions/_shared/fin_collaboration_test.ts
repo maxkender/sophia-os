@@ -69,3 +69,14 @@ Deno.test("2e compte validé le jeudi (22/11) : Ruul → payé sur le même comp
   assert(t.endsWith("so you are paid more often."));
   assert(!texteDeuxiemeCompte({ handle: "x", label: null, lundi: "2026-11-30", tarif: 7, canal: "upwork" }).includes("Ruul"));
 });
+
+Deno.test("page de fin : coupé pour les vues en cours de semaine, la semaine est payée", () => {
+  const e = etat({ paie: [{ semaine: "2026-11-30", total: 14, statut: "paye", action: "payer", paye_at: "2026-12-07T10:00:00Z" }] });
+  const t = texteFin(e, "kill", "2026-12-12T17:00:00Z", "the account wasn't getting views");
+  assertEquals(t.split("\n")[2], "Payment: the week of 7 Dec is paid as usual, on Monday 14 Dec via Upwork.");
+  // Posts manquants : rien de promis.
+  assertEquals(texteFin(e, "kill", "2026-12-12T17:00:00Z", "posts were missing").split("\n")[2], "Payment: your last week has already been paid.");
+  // Semaine déjà calculée : la ligne habituelle.
+  const e2 = etat({ paie: [{ semaine: "2026-12-07", total: 10, statut: "a_payer", action: "payer", paye_at: null }] });
+  assertEquals(texteFin(e2, "kill", "2026-12-12T17:00:00Z", "the account wasn't getting views").split("\n")[2], "Payment: 10 $ for the week of 7 Dec, paid on Monday 14 Dec via Upwork.");
+});

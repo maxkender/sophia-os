@@ -1,0 +1,484 @@
+{
+  "id": "ma-012",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7714797129205550369",
+    "vues": 5404,
+    "publie_le": "2026-12-02",
+    "accroche": "les mensonges que ton anxiété te raconte"
+  },
+  "titre": {
+    "fr": "les mensonges que ton anxiété te raconte",
+    "en": "the lies your anxiety tells you",
+    "hu": "a hazugságok, amiket a szorongásod mesél",
+    "sr": "laži koje ti priča tvoja anksioznost",
+    "it": "le bugie che ti racconta la tua ansia",
+    "pt-BR": "as mentiras que a sua ansiedade te conta",
+    "ro": "minciunile pe care ți le spune anxietatea"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #anxiety #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #szorongás #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
+    "it": "forza <3\n\n#salutementale #ansia #perte",
+    "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7633277117433711380"
+  },
+  "notes": "Déclinaison G1 de ma-006 (BLEO, la boîte du 13/12 : it 14,9 k, sr 10,3 k) : son titre mot pour mot, d'autres pensées de l'anxiété (écrites sans diagnostic ni conseil médical), d'autres images. Le canevas blanc et les photos viennent de SES slides de « cinq habitudes bizarres pour être moins anxieuse » (7712034318591200545) : son bouquet sur la couverture et ses mains qui photographient des feuilles mortes sur la dernière slide, recopiés à leur x ; d'autres de ses slides (7711677130165341473) servent de canevas blanc. La slide Artura en 6, dans la forme de ma-006 (« moi, pour sortir de ma tête, j'utilise l'appli Artura … et ça a marché pour moi »).",
+  "images": {
+    "images/source/7712034318591200545/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 3
+    },
+    "images/source/7712034318591200545/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 1
+    },
+    "images/source/7712034318591200545/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 4
+    },
+    "images/source/7712034318591200545/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 5
+    },
+    "images/source/7712034318591200545/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 7
+    },
+    "images/source/7711677130165341473/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7711677130165341473",
+      "slide": 2
+    },
+    "images/source/7711677130165341473/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7711677130165341473",
+      "slide": 3
+    },
+    "images/source/7711677130165341473/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7711677130165341473",
+      "slide": 4
+    },
+    "images/source/7712034318591200545/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7712034318591200545",
+      "slide": 2
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7712034318591200545/3.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "photo",
+          "de": [
+            258,
+            454,
+            560,
+            432
+          ]
+        }
+      ],
+      "fr": {
+        "t": "les mensonges que ton anxiété te raconte"
+      },
+      "en": {
+        "t": "the lies your anxiety\ntells you"
+      },
+      "hu": {
+        "t": "a hazugságok, amiket a szorongásod mesél"
+      },
+      "sr": {
+        "t": "laži koje ti priča\ntvoja anksioznost"
+      },
+      "it": {
+        "t": "le bugie che ti racconta la tua ansia"
+      },
+      "pt-BR": {
+        "t": "as mentiras que a sua ansiedade te conta"
+      },
+      "ro": {
+        "t": "minciunile pe care ți le spune anxietatea"
+      }
+    },
+    {
+      "image": "images/source/7712034318591200545/1.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "1.« je dois être sûre avant d'agir »",
+        "c": "tu ne seras jamais sûre à cent pour cent. _avancer un peu, c'est déjà beaucoup_."
+      },
+      "en": {
+        "t": "1.“i have to be sure before\ni act”",
+        "c": "you'll never be a hundred percent sure. _moving forward a little is already a lot_."
+      },
+      "hu": {
+        "t": "1.„biztosnak kell lennem, mielőtt lépek”",
+        "c": "sosem leszel száz százalékig biztos. _már egy kis lépés is sokat jelent_."
+      },
+      "sr": {
+        "t": "1.„moram da budem sigurna pre nego što nešto uradim“",
+        "c": "nikad nećeš biti sto posto sigurna. _i mali korak napred je već mnogo_."
+      },
+      "it": {
+        "t": "1.«devo essere sicura prima di agire»",
+        "c": "non sarai mai sicura al cento per cento. _andare avanti un po' è già tanto_."
+      },
+      "pt-BR": {
+        "t": "1.“eu preciso ter certeza antes de agir”",
+        "c": "você nunca vai ter cem por cento de certeza. _andar um pouquinho já é muito_."
+      },
+      "ro": {
+        "t": "1.„trebuie să fiu sigură înainte să fac ceva”",
+        "c": "nu vei fi niciodată sigură sută la sută. _să înaintezi puțin e deja mult_."
+      }
+    },
+    {
+      "image": "images/source/7712034318591200545/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.« si je me repose, je prends du retard »",
+        "c": "le repos n'est pas une faute. _c'est ce qui te permet de tenir_."
+      },
+      "en": {
+        "t": "2.“if i rest, i'll fall behind”",
+        "c": "resting isn't a mistake. _it's what keeps you going_."
+      },
+      "hu": {
+        "t": "2.„ha pihenek, lemaradok”",
+        "c": "a pihenés nem hiba. _ettől bírod tovább_."
+      },
+      "sr": {
+        "t": "2.„ako se\nodmorim, zaostaću“",
+        "c": "odmor nije greška. _zbog njega izdržiš_."
+      },
+      "it": {
+        "t": "2.«se mi riposo,\nresto indietro»",
+        "c": "riposarsi non è una colpa. _è quello che ti fa andare avanti_."
+      },
+      "pt-BR": {
+        "t": "2.“se eu descansar, vou ficar pra trás”",
+        "c": "descansar não é erro. _é o que te faz aguentar_."
+      },
+      "ro": {
+        "t": "2.„dacă mă odihnesc, rămân în urmă”",
+        "c": "odihna nu e o greșeală. _ea te ține în picioare_."
+      }
+    },
+    {
+      "image": "images/source/7712034318591200545/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "3.« ils ont dit ça pour me blesser »",
+        "c": "la plupart du temps, _ce n'était pas contre toi_."
+      },
+      "en": {
+        "t": "3.“they said that to hurt me”",
+        "c": "most of the time, _it wasn't about you_."
+      },
+      "hu": {
+        "t": "3.„azért mondták,\nhogy megbántsanak”",
+        "c": "legtöbbször _nem ellened szólt_."
+      },
+      "sr": {
+        "t": "3.„rekli su to da bi\nme povredili“",
+        "c": "najčešće _to nije bilo protiv tebe_."
+      },
+      "it": {
+        "t": "3.«l'hanno detto per ferirmi»",
+        "c": "la maggior parte delle volte, _non era contro di te_."
+      },
+      "pt-BR": {
+        "t": "3.“eles falaram isso pra\nme magoar”",
+        "c": "na maioria das vezes, _não era contra você_."
+      },
+      "ro": {
+        "t": "3.„au spus asta ca să\nmă rănească”",
+        "c": "de cele mai multe ori, _nu era împotriva ta_."
+      }
+    },
+    {
+      "image": "images/source/7712034318591200545/7.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.« je vais forcément rater »",
+        "c": "t'as déjà réussi des choses que tu croyais impossibles. _ta peur n'est pas une prédiction_."
+      },
+      "en": {
+        "t": "4.“i'm definitely going to fail”",
+        "c": "you've already done things you thought were impossible. _your fear isn't a prediction_."
+      },
+      "hu": {
+        "t": "4.„biztosan el fogom rontani”",
+        "c": "csináltál már olyat, amit lehetetlennek hittél. _a félelmed nem jóslat_."
+      },
+      "sr": {
+        "t": "4.„sigurno ću da omanem“",
+        "c": "već si uspela u stvarima za koje si mislila da su nemoguće. _tvoj strah nije predviđanje_."
+      },
+      "it": {
+        "t": "4.«fallirò di sicuro»",
+        "c": "hai già fatto cose che credevi impossibili. _la tua paura non è una previsione_."
+      },
+      "pt-BR": {
+        "t": "4.“eu com certeza vou errar”",
+        "c": "você já conseguiu coisas que achava impossíveis. _seu medo não é uma previsão_."
+      },
+      "ro": {
+        "t": "4.„sigur o să dau greș”",
+        "c": "ai reușit deja lucruri pe care le credeai imposibile. _frica ta nu e o profeție_."
+      }
+    },
+    {
+      "image": "images/source/7711677130165341473/2.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 35
+        }
+      ],
+      "fr": {
+        "t": "5.« je dois tout garder pour moi »",
+        "c": "tout garder à l'intérieur, ça finit toujours\npar déborder.\n\nmoi, pour sortir de ma tête, j'utilise _l'appli Artura_ : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "5.“i have to keep it all\nto myself”",
+        "c": "keeping it all inside always ends up spilling over.\n\nme, to get out of my head, i use _the Artura app_: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "5.„mindent magamban\nkell tartanom”",
+        "c": "ha mindent magadban tartasz, az\nelőbb-utóbb kibukik.\n\nén, hogy kiszabaduljak a fejemből, _az Artura appot_ használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "5.„moram sve da držim\nu sebi“",
+        "c": "kad sve držiš u sebi, to uvek na kraju pukne.\n\nja, da bih izašla iz svoje glave, koristim _aplikaciju Artura_: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene\nje upalilo."
+      },
+      "it": {
+        "t": "5.«devo tenermi\ntutto dentro»",
+        "c": "tenersi tutto dentro finisce sempre\nper traboccare.\n\nio, per uscire dalla mia testa, uso _l'app Artura_: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "5.“eu preciso guardar tudo pra mim”",
+        "c": "guardar tudo por dentro sempre\nacaba transbordando.\n\neu, pra sair da minha cabeça, uso _o app Artura_: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "5.„trebuie să țin totul\npentru mine”",
+        "c": "când ții totul în tine, până la urmă se revarsă.\n\neu, ca să ies din capul meu, folosesc _aplicația Artura_: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7711677130165341473/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "6.« tout le monde s'en sort mieux que moi »",
+        "c": "tu compares ce que tu vis à l'intérieur _avec ce que les autres montrent_."
+      },
+      "en": {
+        "t": "6.“everyone is doing better than me”",
+        "c": "you're comparing what you live inside _with what others choose to show_."
+      },
+      "hu": {
+        "t": "6.„mindenki jobban boldogul, mint én”",
+        "c": "azt hasonlítod össze, amit belül élsz meg, _azzal, amit mások mutatnak_."
+      },
+      "sr": {
+        "t": "6.„svi se snalaze bolje\nod mene“",
+        "c": "porediš ono što proživljavaš iznutra _sa onim što drugi pokazuju_."
+      },
+      "it": {
+        "t": "6.«tutti se la cavano meglio di me»",
+        "c": "confronti quello che vivi dentro _con quello che gli altri mostrano_."
+      },
+      "pt-BR": {
+        "t": "6.“todo mundo tá se saindo melhor que eu”",
+        "c": "você compara o que vive por dentro _com o que os outros mostram_."
+      },
+      "ro": {
+        "t": "6.„toată lumea se descurcă mai bine ca mine”",
+        "c": "compari ce trăiești pe dinăuntru _cu ce_\n_arată ceilalți_."
+      }
+    },
+    {
+      "image": "images/source/7711677130165341473/4.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "7.« ça ne passera jamais »",
+        "c": "même les pires journées _finissent par_\n_se terminer_."
+      },
+      "en": {
+        "t": "7.“this will never pass”",
+        "c": "even the worst days _eventually come to an end_."
+      },
+      "hu": {
+        "t": "7.„ez sosem múlik el”",
+        "c": "még a legrosszabb napoknak is _egyszer_\n_vége lesz_."
+      },
+      "sr": {
+        "t": "7.„ovo nikad neće proći“",
+        "c": "čak se i najgori dani _na kraju završe_."
+      },
+      "it": {
+        "t": "7.«non passerà mai»",
+        "c": "anche le giornate peggiori _prima o poi finiscono_."
+      },
+      "pt-BR": {
+        "t": "7.“isso nunca vai passar”",
+        "c": "até os piores dias _uma hora terminam_."
+      },
+      "ro": {
+        "t": "7.„n-o să treacă niciodată”",
+        "c": "chiar și cele mai grele zile _se termină până_\n_la urmă_."
+      }
+    },
+    {
+      "image": "images/source/7712034318591200545/2.jpg",
+      "x": 232,
+      "centre": 675.5,
+      "largeur": 613,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            232,
+            574,
+            613,
+            445
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "souviens-toi de ça <3\nenregistre-le et abonne-toi"
+      },
+      "en": {
+        "c": "remember this <3\nsave it and follow"
+      },
+      "hu": {
+        "c": "emlékezz erre <3\nmentsd el és kövess be"
+      },
+      "sr": {
+        "c": "zapamti ovo <3\nsačuvaj i zaprati"
+      },
+      "it": {
+        "c": "ricordatelo <3\nsalvalo e seguimi"
+      },
+      "pt-BR": {
+        "c": "lembra disso <3\nsalva e me segue"
+      },
+      "ro": {
+        "c": "ține minte asta <3\nsalvează și dă follow"
+      }
+    }
+  ],
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6d8e24ca-e7c6-47a2-9c09-098499eb5f48"
+}

@@ -1,0 +1,237 @@
+{
+ "post_id": "7704819370152725781",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people",
+      "everyone wants at the party"
+     ],
+     "texte": "10/10 abitudini delle persone che tutti vogliono alla festa"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(edizione di nicchia)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. remember",
+      "everyone’s name"
+     ],
+     "texte": "1. ricorda il nome di tutti"
+    },
+    "T1b": {
+     "en": [
+      "say it back straight away"
+     ],
+     "texte": "ripetilo subito"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. leave while it’s still fun"
+     ],
+     "texte": "2. vai via finché è ancora divertente"
+    },
+    "T2": {
+     "en": [
+      "always leave them wanting more"
+     ],
+     "texte": "lasciali sempre con la voglia di altro"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask one more question"
+     ],
+     "texte": "3. fai una domanda in più"
+    },
+    "T1b": {
+     "en": [
+      "people love being asked “then what?”"
+     ],
+     "texte": "tutti adorano un “e poi?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. say the",
+      "compliment out loud"
+     ],
+     "texte": "4. dì il complimento ad alta voce"
+    },
+    "T1b": {
+     "en": [
+      "it lands better than you think"
+     ],
+     "texte": "arriva meglio di quanto pensi"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. tell stories, not facts"
+     ],
+     "texte": "5. racconta storie, non fatti"
+    },
+    "T1b": {
+     "en": [
+      "start at the moment it went wrong"
+     ],
+     "texte": "parti dal momento in cui è andato tutto storto"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. be the one who",
+      "makes the plan"
+     ],
+     "texte": "6. sii chi organizza"
+    },
+    "T1b": {
+     "en": [
+      "“meet at 8” beats “what’s",
+      "everyone doing?”"
+     ],
+     "texte": "“alle 8 a…” batte “che fanno tutti?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. laugh first"
+     ],
+     "texte": "7. ridi tu per primo"
+    },
+    "T1b": {
+     "en": [
+      "it gives everyone permission"
+     ],
+     "texte": "dà a tutti il permesso"
+    },
+    "T2": {
+     "en": [
+      "send this to who’s coming tonight"
+     ],
+     "texte": "manda questo a chi viene stasera"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "sii la persona con le storie.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "una cosa nuova al giorno: 5 minuti sull'[[app Sophia.]] oggi: perché la porpora era il colore dei re",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -36,7 +36,7 @@ import { type Canvas, createCanvas, loadImage, type Image } from "@napi-rs/canva
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { POLICE } from "./polices.ts";
+import { POLICE, SECOURS } from "./polices.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -182,7 +182,8 @@ async function image(chemin: string): Promise<Image> {
   return cache.get(f)!;
 }
 function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
-  ctx.font = `${taille}px "${nom}"`;
+  // (Une lettre que sa police n'a pas, le grec, vient de sa police de secours.)
+  ctx.font = SECOURS[nom] ? `${taille}px "${nom}", "${SECOURS[nom]}"` : `${taille}px "${nom}"`;
   ctx.letterSpacing = `${espace * taille}px`;
 }
 // --- Effacer un texte, sans IA ------------------------------------------------

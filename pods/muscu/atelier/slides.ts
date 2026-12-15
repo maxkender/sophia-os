@@ -64,6 +64,10 @@ export type Bloc = {
   largeur?: number;
   /** Nombre de lignes au plus avant de rapetisser ; 1 par défaut. */
   lignes?: number;
+  /** Largeur (px) que le texte doit atteindre en grandissant (jusqu'à +25 %) : recouvrir toute la bande de son texte. */
+  ajuste?: number;
+  /** Son ombre dure (ses titres sur photo) : le texte redessiné en noir, décalé de [dx, dy] px, sous ses lettres. */
+  ombreDure?: [number, number];
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
   ombre?: boolean;
   /** « texte » : sa police de texte (Poppins, ses étiquettes « Blanc de poulet ») au lieu d'Anton ; « inter » : ses listes en sans humaniste (son planning de la semaine). */
@@ -190,6 +194,13 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
     if (ls.length <= max && ls.every((l) => ctx.measureText(l.map((m) => m.t).join(" ")).width <= largeur)) break;
   }
   ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
+  if (b.ajuste && ls.length === 1) {
+    const larg = () => ctx.measureText(ls[0].map((m) => m.t).join(" ")).width;
+    while (larg() < b.ajuste && taille < b.taille * 1.25 && larg() < largeur) {
+      taille += 1;
+      ctx.font = police(langue, taille);
+    }
+  }
   const pas = taille * (b.interligne ?? 1.1);
   const cx = b.x ?? L / 2;
   const espace = ctx.measureText(" ").width;
@@ -206,8 +217,12 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
         ctx.shadowOffsetX = taille * 0.035;
         ctx.shadowOffsetY = taille * 0.035;
       }
-      ctx.fillStyle = couleur(m.accent && b.accent ? b.accent : b.couleur);
       ctx.textAlign = "left";
+      if (b.ombreDure) {
+        ctx.fillStyle = "#0B0B0B";
+        ctx.fillText(m.t, x + b.ombreDure[0], y + b.ombreDure[1]);
+      }
+      ctx.fillStyle = couleur(m.accent && b.accent ? b.accent : b.couleur);
       ctx.fillText(m.t, x, y);
       ctx.restore();
       x += ctx.measureText(m.t).width + espace;

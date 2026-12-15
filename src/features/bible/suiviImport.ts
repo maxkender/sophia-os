@@ -139,8 +139,12 @@ export function phaseDuContenu(c: LigneContenu): { phase: Phase; erreur: string 
   if (c.import_statut === "done") {
     return c.statut === "valide" ? { phase: "garde", erreur: null } : { phase: "ecarte", erreur: c.import_erreur ?? "rejeté" };
   }
-  if (c.import_statut === "failed" && (c.import_tentatives ?? 0) >= MAX_PIPELINE) {
-    return { phase: "abandon", erreur: c.import_erreur ?? "échecs répétés" };
+  // 15/12 : à `MAX_PIPELINE` passages, la file ne reprend plus le contenu, quel que soit son statut (le claim exige
+  // moins). Resté « pending » (606 TikToks remis en file le 11/12 avec le compteur à 8), il s'affichait « Lecture » et
+  // la carte annonçait une file arrêtée.
+  if ((c.import_tentatives ?? 0) >= MAX_PIPELINE) {
+    const motif = c.import_statut === "failed" ? "échecs répétés" : `${MAX_PIPELINE} passages sur ${MAX_PIPELINE}, la file ne le reprend plus`;
+    return { phase: "abandon", erreur: c.import_erreur ?? motif };
   }
   const erreur = c.import_statut === "failed" ? c.import_erreur ?? "erreur inconnue" : null;
   switch (etape) {
@@ -182,7 +186,7 @@ export function slideshowsDeLaSource(file: LigneFile[], contenus: LigneContenu[]
   const cleDeUrl = new Map<string, string>();
   for (const c of contenus) {
     const { phase, erreur } = phaseDuContenu(c);
-    const bloque = c.import_statut === "running" && Boolean(c.import_lease_until && Date.parse(c.import_lease_until) < maintenant);
+    const bloque = !estFinie(phase) && c.import_statut === "running" && Boolean(c.import_lease_until && Date.parse(c.import_lease_until) < maintenant);
     parCle.set(c.id, {
       cle: c.id, postUrl: c.source_url, phase, erreur,
       tentatives: c.import_tentatives ?? 0, plafond: MAX_PIPELINE, bloque, reporte: false,

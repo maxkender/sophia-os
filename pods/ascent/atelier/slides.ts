@@ -84,7 +84,7 @@ export type Bloc = {
   ombre?: boolean;
   /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
    *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter Display. */
-  police?: "livre" | "papier" | "cormorant" | "classique" | "tiktok";
+  police?: "livre" | "papier" | "cormorant" | "classique" | "tiktok" | "spartan";
   /** Son contour sombre autour des lettres (« words for the feelings », 13/12) : largeur et flou en multiples de la taille. */
   contour?: { couleur: string; largeur: number; flou: number };
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
@@ -134,7 +134,9 @@ export type Slide = {
   /** Son ornement pris d'une autre de SES slides du post (14/12 : « ·—✳—· » d'Hemingway sur la slide d'appli) :
    *  la pièce [x, y, l, h] de `image`, posée en `vers` [x, y] par multiplication (son encre sur ce papier-ci) ;
    *  `mode: "ecart"` sur son fond noir (son ornement clair) : l'écart à son noir ajouté. */
-  incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" }[];
+  incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" | "copie" | "grain"; rayon?: number }[];
+  /** Sa page recadrée [x, y, l, h] au format des autres slides du post. */
+  recadre?: Box;
   /** Son papier ramené à la teinte d'un autre de SES papiers (14/12 : la page rosée de REACHER au crème
    *  d'Hemingway) : chaque canal multiplié par cible / sa médiane. */
   teinte?: [number, number, number];
@@ -495,6 +497,7 @@ let grasMoyen = false;
 let classique = false;
 let tiktok = false;
 let classiqueMoyen = false;
+let spartan = false;
 let approcheTitre = 0;
 let approcheTexte = 0;
 function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
@@ -506,6 +509,7 @@ function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolea
   ctx.letterSpacing = `${serifTitre(m, titre) ? approcheTitre : approcheTexte}px`;
 }
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  if (spartan) return `${taille}px "${grec ? POLICE.papierGras : POLICE.spartan}"`;
   // Sa flèche « → » est fine (roadmap) : celle d'Inter Display, pas celle de TikTok Sans.
   if (tiktok) return `${taille}px "${(m as { mot?: string }).mot === "→" ? POLICE.papier : m.gras ? POLICE.tiktokMoyen : POLICE.tiktok}"`;
   if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : classiqueMoyen ? POLICE.classiqueMoyen : POLICE.classique}"`;
@@ -610,7 +614,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const t = texte(s, langue, app);
   if (!t?.trim()) throw new Error(`${ou} : texte manquant`);
   grec = langue === "el";
-  const { data, l: W, h: H } = await fondPropre(s);
+  const { data: data0, l: W0, h: H0 } = await fondPropre(s);
+  // `recadre` [x, y, l, h] : sa page d'un autre format recadrée au format de ce post (15/12 : Hemingway 1440 → 1350).
+  const [rx, ry, W, H] = s.recadre ?? [0, 0, W0, H0];
+  let data = data0;
+  if (s.recadre) {
+    data = new Uint8ClampedArray(W * H * 4);
+    for (let y = 0; y < H; y++) data.set(data0.subarray(((y + ry) * W0 + rx) * 4, ((y + ry) * W0 + rx + W) * 4), y * W * 4);
+  }
   const c = createCanvas(W, H);
   const ctx = c.getContext("2d");
   const im = ctx.createImageData(W, H);
@@ -656,10 +667,47 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
       return v[Math.floor(v.length / 2)];
     });
     const bg = ctx.getImageData(inc.vers[0], inc.vers[1], l, h);
+    // `mode: "grain"` (Marcus Aurelius, 15/12) : seulement le grain de son papier (ses fibres, ses plis) :
+    // sa pièce moins sa moyenne locale (flou en boîte de `rayon` px, deux passes), ajouté à ce papier-ci.
+    let moy: Float32Array | undefined;
+    if (inc.mode === "grain") {
+      const r = inc.rayon ?? 12;
+      moy = new Float32Array(l * h * 3);
+      for (let c = 0; c < 3; c++) {
+        let a = new Float32Array(l * h);
+        for (let i = 0; i < l * h; i++) a[i] = pd[i * 4 + c];
+        for (let passe = 0; passe < 2; passe++) {
+          const t = new Float32Array(l * h);
+          for (let y = 0; y < h; y++) {
+            let acc = 0;
+            for (let x = -r; x <= r; x++) acc += a[y * l + Math.min(l - 1, Math.max(0, x))];
+            for (let x = 0; x < l; x++) {
+              t[y * l + x] = acc / (2 * r + 1);
+              acc += a[y * l + Math.min(l - 1, x + r + 1)] - a[y * l + Math.max(0, x - r)];
+            }
+          }
+          const u = new Float32Array(l * h);
+          for (let x = 0; x < l; x++) {
+            let acc = 0;
+            for (let y = -r; y <= r; y++) acc += t[Math.min(h - 1, Math.max(0, y)) * l + x];
+            for (let y = 0; y < h; y++) {
+              u[y * l + x] = acc / (2 * r + 1);
+              acc += t[Math.min(h - 1, y + r + 1) * l + x] - t[Math.max(0, y - r) * l + x];
+            }
+          }
+          a = u;
+        }
+        for (let i = 0; i < l * h; i++) moy[i * 3 + c] = a[i];
+      }
+    }
     for (let i = 0; i < l * h; i++)
       for (let c = 0; c < 3; c++)
         bg.data[i * 4 + c] =
-          inc.mode === "ecart"
+          inc.mode === "copie"
+            ? pd[i * 4 + c]
+            : inc.mode === "grain"
+            ? Math.max(0, Math.min(255, Math.round(bg.data[i * 4 + c] + pd[i * 4 + c] - moy![i * 3 + c])))
+            : inc.mode === "ecart"
             ? Math.max(0, Math.min(255, bg.data[i * 4 + c] + pd[i * 4 + c] - papierInc[c]))
             : Math.min(255, Math.round((bg.data[i * 4 + c] * Math.min(pd[i * 4 + c], papierInc[c])) / papierInc[c]));
     ctx.putImageData(bg, inc.vers[0], inc.vers[1]);
@@ -698,6 +746,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
   grasMoyen = b.grasMoyen ?? false;
   classique = b.police === "classique";
   tiktok = b.police === "tiktok";
+  spartan = b.police === "spartan";
   classiqueMoyen = b.classiqueMoyen ?? false;
   approcheTexte = b.approche ?? 0;
   approcheTitre = b.approcheTitre ?? b.approche ?? 0;

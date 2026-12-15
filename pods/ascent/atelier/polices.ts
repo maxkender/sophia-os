@@ -38,6 +38,8 @@ export const POLICE = {
   classiqueMoyen: "AS Classique Moyen",
   /** Le texte TikTok de ses slides (roadmap, 15/12) : TikTok Sans Regular, Medium pour « **…** ». */
   tiktok: "AS TikTok",
+  /** Son attribution en gras géométrique (« Marcus Aurelius, Meditations, 5.1 », 15/12) : League Spartan Bold. */
+  spartan: "AS Spartan",
   tiktokMoyen: "AS TikTok Moyen",
   /** Ses mots et leurs définitions sur photo (« words for the feelings », 13/12) : Cormorant Garamond Medium (en grec EB Garamond). */
   cormorant: "AS Cormorant",
@@ -59,5 +61,6 @@ GlobalFonts.registerFromPath(join(DOSSIER, "GelasioLF-Bold.ttf"), POLICE.classiq
 GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-ExtraBold.ttf"), POLICE.classiqueGrec);
 GlobalFonts.registerFromPath(join(DOSSIER, "GelasioLF-Medium.ttf"), POLICE.classiqueMoyen);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "LeagueSpartan-Bold.ttf"), POLICE.spartan);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktokMoyen);
 GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-Medium.ttf"), POLICE.cormorant);

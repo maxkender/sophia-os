@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Signs Someone Might Be Developing Mood Disorder », 75000 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 09c052ba, sans logo ni « pro tip ») et la slide Artura (tableau a-chevalier).",
  "titre": {
-  "en": "5 Signs Someone Might Be Developing Mood Disorder"
+  "en": "5 Signs Someone Might Be Developing Mood Disorder",
+  "bg": "5 признака, че някой може да развива разстройство на настроението",
+  "cs": "5 příznaků, že se u někoho může rozvíjet porucha nálady",
+  "de": "5 Anzeichen, dass sich eine affektive Störung entwickeln könnte",
+  "es-419": "5 señales de que alguien podría estar desarrollando un trastorno del ánimo",
+  "fr": "5 signes qu'on développe peut-être un trouble de l'humeur",
+  "hu": "5 jel, hogy valakinél hangulatzavar alakulhat ki",
+  "it": "5 segnali che qualcuno potrebbe sviluppare un disturbo dell'umore",
+  "lv": "5 pazīmes, ka cilvēkam var veidoties garastāvokļa traucējumi",
+  "pt-BR": "5 sinais de que alguém pode estar desenvolvendo um transtorno de humor",
+  "sr": "5 znakova da neko možda razvija poremećaj raspoloženja",
+  "tr": "Birinde duygudurum bozukluğu gelişiyor olabileceğinin 5 işareti"
  },
  "legendes": {
-  "en": "#mooddisorder #mentalhealth #bipolar #depression #psychology"
+  "en": "#mooddisorder #mentalhealth #bipolar #depression #psychology",
+  "bg": "#настроение #психичноздраве #биполярно #депресия #психология",
+  "cs": "#nálada #duševnízdraví #bipolární #deprese #psychologie",
+  "de": "#affektivestörung #psychischegesundheit #bipolar #depression #psychologie",
+  "es-419": "#trastornodelanimo #saludmental #bipolar #depresion #psicologia",
+  "fr": "#troubledelhumeur #santementale #bipolaire #depression #psychologie",
+  "hu": "#mooddisorder #mentalhealth #bipolar #depression #psychology",
+  "it": "#disturbodellumore #salutementale #bipolare #depressione #psicologia",
+  "lv": "#garastāvoklis #garīgāveselība #bipolārs #depresija #psiholoģija",
+  "pt-BR": "#mooddisorder #mentalhealth #bipolar #depression #psychology",
+  "sr": "#mooddisorder #mentalhealth #bipolar #depression #psychology",
+  "tr": "#mooddisorder #mentalhealth #bipolar #depression #psychology"
  },
  "banque": {
   "images/banque/repas-104.jpg": "09c052ba-786a-45c3-aea6-0facbb435e64",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic104-0.jpg",
    "en": {
     "titre": "5 Signs Someone Might Be Developing Mood Disorder"
+   },
+   "bg": {
+    "titre": "5 признака, че някой може да развива разстройство на настроението"
+   },
+   "cs": {
+    "titre": "5 příznaků, že se u někoho může rozvíjet porucha nálady"
+   },
+   "de": {
+    "titre": "5 Anzeichen, dass sich eine affektive Störung entwickeln könnte"
+   },
+   "es-419": {
+    "titre": "5 señales de que alguien podría estar desarrollando un trastorno del ánimo"
+   },
+   "fr": {
+    "titre": "5 signes qu'on développe peut-être un trouble de l'humeur"
+   },
+   "hu": {
+    "titre": "5 jel, hogy valakinél hangulatzavar alakulhat ki"
+   },
+   "it": {
+    "titre": "5 segnali che qualcuno potrebbe sviluppare un disturbo dell'umore"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka cilvēkam var veidoties garastāvokļa traucējumi"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que alguém pode estar desenvolvendo um transtorno de humor"
+   },
+   "sr": {
+    "titre": "5 znakova da neko možda razvija poremećaj raspoloženja"
+   },
+   "tr": {
+    "titre": "Birinde duygudurum bozukluğu gelişiyor olabileceğinin 5 işareti"
    }
   },
   {
@@ -44,6 +99,116 @@
      "You may sleep very little.",
      "Take on many projects at once.",
      "Make decisions without thinking about the consequences."
+    ]
+   },
+   "bg": {
+    "nom": "Внезапни пристъпи на енергия",
+    "accroche": "",
+    "colonne": [
+     "¶ Понякога се чувстваш необичайно енергичен, приказлив или самоуверен.",
+     "Може да спиш много малко.",
+     "Захващаш много проекти наведнъж.",
+     "Вземаш решения, без да мислиш за последствията."
+    ]
+   },
+   "cs": {
+    "nom": "Náhlé návaly energie",
+    "accroche": "",
+    "colonne": [
+     "¶ Občas se cítíš neobvykle energický, hovorný nebo sebevědomý.",
+     "Můžeš spát velmi málo.",
+     "Pouštíš se do mnoha projektů naráz.",
+     "Rozhoduješ se bez ohledu na následky."
+    ]
+   },
+   "de": {
+    "nom": "Plötzliche Energieschübe",
+    "accroche": "",
+    "colonne": [
+     "¶ Du fühlst dich manchmal ungewöhnlich energiegeladen, gesprächig oder selbstsicher.",
+     "Du schläfst sehr wenig.",
+     "Du startest viele Projekte gleichzeitig.",
+     "Du entscheidest, ohne an die Folgen zu denken."
+    ]
+   },
+   "es-419": {
+    "nom": "Ráfagas repentinas de energía",
+    "accroche": "",
+    "colonne": [
+     "¶ A veces te sientes inusualmente enérgico, hablador o seguro.",
+     "Duermes muy poco.",
+     "Empiezas muchos proyectos a la vez.",
+     "Decides sin pensar en las consecuencias."
+    ]
+   },
+   "fr": {
+    "nom": "Des élans soudains d'énergie",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu te sens parfois anormalement énergique, bavard ou sûr de toi.",
+     "Tu dors très peu.",
+     "Tu lances plein de projets à la fois.",
+     "Tu décides sans penser aux conséquences."
+    ]
+   },
+   "hu": {
+    "nom": "Hirtelen energialöketek",
+    "accroche": "",
+    "colonne": [
+     "¶ Néha szokatlanul energikusnak, bőbeszédűnek vagy magabiztosnak érzed magad.",
+     "nagyon keveset alszol.",
+     "egyszerre sok projektbe vágsz.",
+     "döntesz, a következményekre nem gondolva."
+    ]
+   },
+   "it": {
+    "nom": "Improvvisi scatti di energia",
+    "accroche": "",
+    "colonne": [
+     "¶ A volte ti senti insolitamente carico, loquace o sicuro di te.",
+     "Dormi pochissimo.",
+     "Cominci molti progetti insieme.",
+     "Decidi senza pensare alle conseguenze."
+    ]
+   },
+   "lv": {
+    "nom": "Pēkšņi enerģijas uzplūdi",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažkārt jūties neparasti enerģisks, runīgs vai pašpārliecināts.",
+     "Tu vari gulēt ļoti maz.",
+     "Uzņemies daudz projektu vienlaikus.",
+     "Pieņem lēmumus, nedomājot par sekām."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Surtos repentinos de energia",
+    "accroche": "",
+    "colonne": [
+     "¶ Às vezes você se sente com energia, falante ou confiante demais.",
+     "Dormir muito pouco.",
+     "Assumir vários projetos de uma vez.",
+     "Decidir sem pensar nas consequências."
+    ]
+   },
+   "sr": {
+    "nom": "Iznenadni nalet energije",
+    "accroche": "",
+    "colonne": [
+     "¶ Povremeno si neobično energičan, brbljiv ili samouveren.",
+     "spavaš vrlo malo.",
+     "preuzimaš mnogo projekata odjednom.",
+     "odlučuješ ne misleći na posledice."
+    ]
+   },
+   "tr": {
+    "nom": "Ani enerji patlamaları",
+    "accroche": "",
+    "colonne": [
+     "¶ Ara sıra alışılmadık derecede enerjik, konuşkan ya da kendinden emin hissedersin.",
+     "çok az uyuyabilirsin.",
+     "aynı anda birçok projeye girebilirsin.",
+     "sonuçları düşünmeden karar verebilirsin."
     ]
    }
   },
@@ -62,6 +227,116 @@
      "I check what's on my plate with the calyra app, and note how i feel afterwards."
     ],
     "chute": "Meals don't cause mood disorders, but they can change how a day feels."
+   },
+   "bg": {
+    "nom": "Настроението и храненията ти",
+    "accroche": "",
+    "colonne": [
+     "¶ Пропуснатите хранения и скокове на захарта също могат да люшкат настроението.",
+     "Редовното хранене прави енергията по-равна.",
+     "Гледам чинията си в приложението calyra и си отбелязвам как се чувствам после."
+    ],
+    "chute": "Храненията не причиняват разстройства на настроението, но могат да променят усещането за деня."
+   },
+   "cs": {
+    "nom": "Nálada a jídlo",
+    "accroche": "",
+    "colonne": [
+     "¶ Vynechaná jídla a poklesy cukru mohou rozhoupat i náladu.",
+     "Pravidelné jídlo drží energii vyrovnanější.",
+     "V aplikaci calyra se dívám na svůj talíř a poznamenávám si, jak se pak cítím."
+    ],
+    "chute": "Jídlo poruchy nálady nezpůsobuje, ale může změnit, jak se den cítí."
+   },
+   "de": {
+    "nom": "Deine Stimmung und deine Mahlzeiten",
+    "accroche": "",
+    "colonne": [
+     "¶ Lange ohne Essen und Zuckertiefs können die Stimmung ebenfalls schwanken lassen.",
+     "Regelmäßige Essenszeiten halten die Energie stabiler.",
+     "Ich schaue mit der calyra-app auf meinen Teller und notiere, wie ich mich danach fühle."
+    ],
+    "chute": "Mahlzeiten verursachen keine affektive Störung, können aber verändern, wie sich ein Tag anfühlt."
+   },
+   "es-419": {
+    "nom": "Tu ánimo y tus comidas",
+    "accroche": "",
+    "colonne": [
+     "¶ Pasar horas sin comer y las bajas de azúcar también hacen oscilar el ánimo.",
+     "Comer a horas regulares mantiene la energía más estable.",
+     "Reviso mi plato con la app calyra y anoto cómo me siento después."
+    ],
+    "chute": "Las comidas no causan un trastorno del ánimo, pero cambian cómo se siente un día."
+   },
+   "fr": {
+    "nom": "Ton humeur et tes repas",
+    "accroche": "",
+    "colonne": [
+     "¶ Passer des heures sans manger et les coups de barre du sucre font aussi varier l'humeur.",
+     "Manger à heures régulières stabilise l'énergie.",
+     "Je regarde mon assiette avec l'appli calyra, et je note comment je me sens après."
+    ],
+    "chute": "Les repas ne causent pas un trouble de l'humeur, mais ils changent la couleur d'une journée."
+   },
+   "hu": {
+    "nom": "A hangulatod és az étkezéseid",
+    "accroche": "",
+    "colonne": [
+     "¶ A kihagyott étkezés és a cukorlöket is ingadoztatja a hangulatot.",
+     "A rendszeres étkezés kiegyensúlyozottabb energiát ad.",
+     "A calyra alkalmazással nézem a tányérom, és feljegyzem, hogy érzem magam utána."
+    ],
+    "chute": "Az étkezés nem okoz hangulatzavart, de változtathat a napon."
+   },
+   "it": {
+    "nom": "Il tuo umore e i tuoi pasti",
+    "accroche": "",
+    "colonne": [
+     "¶ Ore senza mangiare e cali di zucchero possono far oscillare anche l'umore.",
+     "Mangiare a orari regolari rende l'energia più stabile.",
+     "Guardo il mio piatto con l'app calyra e annoto come mi sento dopo."
+    ],
+    "chute": "I pasti non causano un disturbo dell'umore, ma cambiano come si sente una giornata."
+   },
+   "lv": {
+    "nom": "Tavs garastāvoklis un maltītes",
+    "accroche": "",
+    "colonne": [
+     "¶ Izlaistas maltītes un cukura kritumi var mētāt arī garastāvokli.",
+     "Regulāra ēšana padara enerģiju vienmērīgāku.",
+     "Lietotnē calyra skatos savu šķīvi un atzīmēju, kā jūtos pēc tam."
+    ],
+    "chute": "Maltītes neizraisa garastāvokļa traucējumus, bet var mainīt dienas sajūtu."
+   },
+   "pt-BR": {
+    "nom": "Seu humor e suas refeições",
+    "accroche": "",
+    "colonne": [
+     "¶ Pular refeições e picos de açúcar também mexem com o humor.",
+     "Comer em horários regulares deixa a energia mais estável.",
+     "Olho meu prato com o app calyra e anoto como me sinto depois."
+    ],
+    "chute": "Refeições não causam transtornos de humor, mas mudam como o dia parece."
+   },
+   "sr": {
+    "nom": "Raspoloženje i obroci",
+    "accroche": "",
+    "colonne": [
+     "¶ Preskočeni obroci i pad šećera takođe menjaju raspoloženje.",
+     "Redovno jelo drži energiju stabilnijom.",
+     "Gledam svoj tanjir aplikacijom calyra i beležim kako se osećam posle."
+    ],
+    "chute": "Obroci ne izazivaju poremećaje raspoloženja, ali mogu promeniti dan."
+   },
+   "tr": {
+    "nom": "Ruh halin ve öğünlerin",
+    "accroche": "",
+    "colonne": [
+     "¶ Atlanan öğünler ve şeker düşüşleri de ruh halini sallayabilir.",
+     "Düzenli saatlerde yemek enerjiyi daha dengeli tutar.",
+     "Tabağıma calyra uygulamasıyla bakıp sonrasında nasıl hissettiğimi not ediyorum."
+    ],
+    "chute": "Öğünler duygudurum bozukluğuna yol açmaz ama günün hissini değiştirebilir."
    }
   },
   {
@@ -76,6 +351,94 @@
     "colonne": [
      "¶ You begin feeling numb, empty or detached, even around people you care about.",
      "You may struggle to feel excitement, affection or happiness."
+    ]
+   },
+   "bg": {
+    "nom": "Емоционална откъснатост",
+    "accroche": "",
+    "colonne": [
+     "¶ Започваш да се чувстваш вцепенен, празен или отдалечен, дори сред близки хора.",
+     "Може да ти е трудно да усетиш вълнение, обич или щастие."
+    ]
+   },
+   "cs": {
+    "nom": "Emoční odpojenost",
+    "accroche": "",
+    "colonne": [
+     "¶ Začínáš se cítit otupělý, prázdný nebo odtržený, i mezi blízkými.",
+     "Může ti dělat potíže cítit nadšení, náklonnost nebo štěstí."
+    ]
+   },
+   "de": {
+    "nom": "Sich emotional abgetrennt fühlen",
+    "accroche": "",
+    "colonne": [
+     "¶ Du fühlst dich nach und nach taub, leer oder distanziert, auch unter Menschen, die dir wichtig sind.",
+     "Begeisterung, Zuneigung oder Freude zu spüren fällt dir schwer."
+    ]
+   },
+   "es-419": {
+    "nom": "Sentirse emocionalmente desconectado",
+    "accroche": "",
+    "colonne": [
+     "¶ Poco a poco te sientes entumecido, vacío o distante, incluso con gente que quieres.",
+     "Te cuesta sentir entusiasmo, cariño o felicidad."
+    ]
+   },
+   "fr": {
+    "nom": "Se sentir émotionnellement déconnecté",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu te sens peu à peu engourdi, vide ou distant, même avec des gens que tu aimes.",
+     "Tu as du mal à ressentir enthousiasme, affection ou joie."
+    ]
+   },
+   "hu": {
+    "nom": "Érzelmi elszakadás",
+    "accroche": "",
+    "colonne": [
+     "¶ Tompának, ürestnek, távolinak érzed magad, még szeretteid között is.",
+     "nehéz lehet örömöt vagy vonzalmat érezni."
+    ]
+   },
+   "it": {
+    "nom": "Sentirsi emotivamente staccati",
+    "accroche": "",
+    "colonne": [
+     "¶ Ti senti pian piano insensibile, vuoto o distante, anche con le persone a cui tieni.",
+     "Fai fatica a provare entusiasmo, affetto o felicità."
+    ]
+   },
+   "lv": {
+    "nom": "Emocionāla atsvešinātība",
+    "accroche": "",
+    "colonne": [
+     "¶ Sāc justies notrulis, tukšs vai atsvešināts, pat blakus tuviem cilvēkiem.",
+     "Tev var būt grūti just sajūsmu, mīlestību vai laimi."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sentir-se desconectado",
+    "accroche": "",
+    "colonne": [
+     "¶ Você começa a se sentir vazio ou distante, mesmo com quem ama.",
+     "Pode ser difícil sentir empolgação, carinho ou alegria."
+    ]
+   },
+   "sr": {
+    "nom": "Emotivna odvojenost",
+    "accroche": "",
+    "colonne": [
+     "¶ Počinješ da se osećaš prazno ili daleko, čak i među bliskima.",
+     "Teško ti je da osetiš uzbuđenje, nežnost ili radost."
+    ]
+   },
+   "tr": {
+    "nom": "Duygusal kopukluk",
+    "accroche": "",
+    "colonne": [
+     "¶ Sevdiklerinin yanında bile uyuşuk, boş ya da uzak hissetmeye başlarsın.",
+     "Heyecan, sevgi ya da mutluluk hissetmek zor olabilir."
     ]
    }
   },
@@ -93,6 +456,105 @@
      "Paintings can help: ask yourself what mood this one has.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "Забележи навреме какво чувстваш",
+    "accroche": "",
+    "colonne": [
+     "¶ Назоваването на чувството навреме го прави по-лесно за справяне.",
+     "Картините помагат: попитай се какво настроение има тази.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Včas si všimni, jak ti je",
+    "accroche": "",
+    "colonne": [
+     "¶ Pojmenovat pocit včas usnadňuje jeho zvládnutí.",
+     "Obrazy mohou pomoci: zeptej se, jakou náladu má tenhle.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Gefühle früh bemerken",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein Gefühl früh zu benennen, macht den Umgang leichter.",
+     "Gemälde können helfen: Frag dich, welche Stimmung dieses hat.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Notar pronto cómo te sientes",
+    "accroche": "",
+    "colonne": [
+     "¶ Ponerle nombre a una emoción a tiempo ayuda a manejarla.",
+     "Los cuadros pueden ayudar: pregúntate qué ánimo tiene este.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Repérer tôt ce qu'on ressent",
+    "accroche": "",
+    "colonne": [
+     "¶ Mettre un nom sur une émotion tôt aide à la gérer.",
+     "Un tableau peut aider : demande-toi quelle ambiance il a.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Korán észrevenni, mit érzel",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha korán megnevezed az érzést, könnyebb kezelni.",
+     "Egy festmény segíthet: milyen a hangulata?",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Accorgersi presto di come ti senti",
+    "accroche": "",
+    "colonne": [
+     "¶ Dare un nome a un'emozione presto aiuta a gestirla.",
+     "I quadri possono aiutare: chiediti che atmosfera ha questo.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Pamani savas jūtas laikus",
+    "accroche": "",
+    "colonne": [
+     "¶ Jūtu nosaukšana laikus palīdz ar to tikt galā.",
+     "Gleznas var palīdzēt: pajautā sev, kāds ir šīs garastāvoklis.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Notar cedo como você se sente",
+    "accroche": "",
+    "colonne": [
+     "¶ Dar nome a um sentimento cedo facilita lidar com ele.",
+     "Um quadro ajuda: que clima ele tem?",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Rano primeti kako se osećaš",
+    "accroche": "",
+    "colonne": [
+     "¶ Rano imenovanje osećanja olakšava snalaženje.",
+     "Slika može pomoći: kakvo raspoloženje ima?",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Nasıl hissettiğini erken fark et",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir duyguyu erken adlandırmak başa çıkmayı kolaylaştırır.",
+     "Bir tablo yardımcı olabilir: bunun havası nasıl?",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -109,6 +571,105 @@
      "You may imagine bad outcomes even when there's little reason to expect them."
     ],
     "chute": "These signs are not a diagnosis. If they worry you, talk to someone you trust or a professional."
+   },
+   "bg": {
+    "nom": "Постоянно преумисляне и очакване на най-лошото",
+    "accroche": "",
+    "colonne": [
+     "¶ Умът ти се изпълва с негативни мисли, прекомерна тревога или самокритика.",
+     "Може да си представяш лоши изходи, дори когато няма причина."
+    ],
+    "chute": "Тези признаци не са диагноза. Ако те тревожат, поговори с близък човек или специалист."
+   },
+   "cs": {
+    "nom": "Neustálé přemýšlení a očekávání nejhoršího",
+    "accroche": "",
+    "colonne": [
+     "¶ Mysl se plní negativními myšlenkami, přehnanými obavami nebo sebekritikou.",
+     "Můžeš si představovat špatný konec, i když k tomu není důvod."
+    ],
+    "chute": "Tyto příznaky nejsou diagnóza. Pokud tě znepokojují, promluv si s někým blízkým nebo s odborníkem."
+   },
+   "de": {
+    "nom": "Ständiges Grübeln und das Schlimmste erwarten",
+    "accroche": "",
+    "colonne": [
+     "¶ Dein Kopf ist voll von negativen Gedanken, übermäßigen Sorgen oder Selbstkritik.",
+     "Du malst dir schlimme Ausgänge aus, auch wenn es kaum Grund dafür gibt."
+    ],
+    "chute": "Diese Zeichen sind keine Diagnose. Wenn sie dich beunruhigen, sprich mit einer vertrauten Person oder einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Darle vueltas a todo y esperar lo peor",
+    "accroche": "",
+    "colonne": [
+     "¶ Tu mente se llena de pensamientos negativos, preocupación excesiva o autocrítica.",
+     "Imaginas malos resultados aunque haya pocas razones para esperarlos."
+    ],
+    "chute": "Estas señales no son un diagnóstico. Si te preocupan, habla con alguien de confianza o con un profesional."
+   },
+   "fr": {
+    "nom": "Ressasser et s'attendre au pire",
+    "accroche": "",
+    "colonne": [
+     "¶ Ton esprit est envahi de pensées négatives, d'inquiétudes excessives ou d'autocritique.",
+     "Tu imagines le pire même quand rien ne le laisse penser."
+    ],
+    "chute": "Ces signes ne sont pas un diagnostic. S'ils t'inquiètent, parles-en à quelqu'un de confiance ou à un professionnel."
+   },
+   "hu": {
+    "nom": "Állandó túlgondolás, a legrosszabb várása",
+    "accroche": "",
+    "colonne": [
+     "¶ Az elmédet negatív gondolatok, túlzott aggódás vagy önkritika tölti ki.",
+     "Rossz kimenetelt képzelsz, ok nélkül is."
+    ],
+    "chute": "Ez nem diagnózis. Ha aggaszt, beszélj bizalmas emberrel vagy szakemberrel."
+   },
+   "it": {
+    "nom": "Rimuginare e aspettarsi il peggio",
+    "accroche": "",
+    "colonne": [
+     "¶ La tua mente è invasa da pensieri negativi, preoccupazioni eccessive o autocritica.",
+     "Immagini esiti brutti anche quando ci sono pochi motivi."
+    ],
+    "chute": "Questi segnali non sono una diagnosi. Se ti preoccupano, parlane con qualcuno di cui ti fidi o con un professionista."
+   },
+   "lv": {
+    "nom": "Pastāvīga pārdomāšana un sliktākā gaidīšana",
+    "accroche": "",
+    "colonne": [
+     "¶ Prātu pārņem negatīvas domas, pārmērīgas raizes vai paškritika.",
+     "Tu vari iztēloties sliktu iznākumu, pat ja nav pamata."
+    ],
+    "chute": "Šīs pazīmes nav diagnoze. Ja tās uztrauc, parunā ar uzticamu cilvēku vai speciālistu."
+   },
+   "pt-BR": {
+    "nom": "Pensar demais e esperar o pior",
+    "accroche": "",
+    "colonne": [
+     "¶ Sua mente é tomada por pensamentos negativos, preocupação excessiva ou autocrítica.",
+     "Você imagina o pior mesmo sem motivo."
+    ],
+    "chute": "Isso não é um diagnóstico. Se te preocupa, converse com alguém de confiança ou um profissional."
+   },
+   "sr": {
+    "nom": "Stalno premišljanje i očekivanje najgoreg",
+    "accroche": "",
+    "colonne": [
+     "¶ Um ti prožimaju negativne misli, preterana briga ili samokritika.",
+     "Zamišljaš loš ishod i bez razloga."
+    ],
+    "chute": "Ovo nije dijagnoza. Ako brine, razgovaraj sa bliskom osobom ili stručnjakom."
+   },
+   "tr": {
+    "nom": "Sürekli düşünüp en kötüsünü beklemek",
+    "accroche": "",
+    "colonne": [
+     "¶ Zihnini olumsuz düşünceler, aşırı endişe ya da kendini eleştirme kaplar.",
+     "Pek neden yokken de kötü sonuçlar hayal edersin."
+    ],
+    "chute": "Bu bir tanı değildir. Endişelendiriyorsa güvendiğin biriyle ya da bir uzmanla konuş."
    }
   }
  ]

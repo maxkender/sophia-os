@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Disorders That Can Make Someone Seem Heartless », 28100 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 15b7e369, sans logo ni « pro tip ») et la slide Artura (tableau a-ophelie).",
  "titre": {
-  "en": "5 Disorders That Can Make Someone Seem Heartless"
+  "en": "5 Disorders That Can Make Someone Seem Heartless",
+  "bg": "5 разстройства, заради които човек изглежда безчувствен",
+  "cs": "5 poruch, kvůli kterým může člověk působit bezcitně",
+  "de": "5 Störungen, durch die jemand herzlos wirken kann",
+  "es-419": "5 trastornos que pueden hacer que alguien parezca sin corazón",
+  "fr": "5 troubles qui peuvent donner l'impression qu'on n'a pas de cœur",
+  "hu": "5 zavar, amitől valaki szívtelennek tűnhet",
+  "it": "5 disturbi che possono far sembrare qualcuno senza cuore",
+  "lv": "5 traucējumi, kuru dēļ cilvēks šķiet bezsirdīgs",
+  "pt-BR": "5 transtornos que podem fazer alguém parecer sem coração",
+  "sr": "5 poremećaja zbog kojih neko deluje bezdušno",
+  "tr": "Birini kalpsiz gösterebilen 5 bozukluk"
  },
  "legendes": {
-  "en": "#autism #ptsd #depression #mentalhealth #psychology"
+  "en": "#autism #ptsd #depression #mentalhealth #psychology",
+  "bg": "#аутизъм #ptsd #депресия #психичноздраве #психология",
+  "cs": "#autismus #ptsd #deprese #duševnízdraví #psychologie",
+  "de": "#autismus #ptbs #depression #psychischegesundheit #psychologie",
+  "es-419": "#autismo #tept #depresion #saludmental #psicologia",
+  "fr": "#autisme #tspt #depression #santementale #psychologie",
+  "hu": "#autism #ptsd #depression #mentalhealth #psychology",
+  "it": "#autismo #ptsd #depressione #salutementale #psicologia",
+  "lv": "#autisms #ptsd #depresija #garīgāveselība #psiholoģija",
+  "pt-BR": "#autism #ptsd #depression #mentalhealth #psychology",
+  "sr": "#autism #ptsd #depression #mentalhealth #psychology",
+  "tr": "#autism #ptsd #depression #mentalhealth #psychology"
  },
  "banque": {
   "images/banque/repas-102.jpg": "15b7e369-42bb-406c-925d-1d297b949f29",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic102-0.jpg",
    "en": {
     "titre": "5 Disorders That Can Make Someone Seem Heartless"
+   },
+   "bg": {
+    "titre": "5 разстройства, заради които човек изглежда безчувствен"
+   },
+   "cs": {
+    "titre": "5 poruch, kvůli kterým může člověk působit bezcitně"
+   },
+   "de": {
+    "titre": "5 Störungen, durch die jemand herzlos wirken kann"
+   },
+   "es-419": {
+    "titre": "5 trastornos que pueden hacer que alguien parezca sin corazón"
+   },
+   "fr": {
+    "titre": "5 troubles qui peuvent donner l'impression qu'on n'a pas de cœur"
+   },
+   "hu": {
+    "titre": "5 zavar, amitől valaki szívtelennek tűnhet"
+   },
+   "it": {
+    "titre": "5 disturbi che possono far sembrare qualcuno senza cuore"
+   },
+   "lv": {
+    "titre": "5 traucējumi, kuru dēļ cilvēks šķiet bezsirdīgs"
+   },
+   "pt-BR": {
+    "titre": "5 transtornos que podem fazer alguém parecer sem coração"
+   },
+   "sr": {
+    "titre": "5 poremećaja zbog kojih neko deluje bezdušno"
+   },
+   "tr": {
+    "titre": "Birini kalpsiz gösterebilen 5 bozukluk"
    }
   },
   {
@@ -46,6 +101,127 @@
      "Need more time to process intense conversations.",
      "Care a lot, but show it in other ways."
     ]
+   },
+   "bg": {
+    "nom": "Разстройство от аутистичния спектър",
+    "accroche": "",
+    "colonne": [
+     "¶ Аутистичните хора може да възприемат социалните сигнали по различен начин. Те може да:",
+     "Пропускат фини изражения и тон.",
+     "Трудно разчитат неписаните емоционални правила.",
+     "Имат нужда от повече време за интензивни разговори.",
+     "Държат много, но го показват другояче."
+    ]
+   },
+   "cs": {
+    "nom": "Porucha autistického spektra (ASD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Autističtí lidé mohou vnímat sociální signály jinak. Mohou:",
+     "Přehlédnout jemné výrazy tváře či tón.",
+     "Mít potíže číst nepsaná emoční pravidla.",
+     "Potřebovat více času na intenzivní rozhovory.",
+     "Hodně záleží, ale dávat to najevo jinak."
+    ]
+   },
+   "de": {
+    "nom": "Autismus-Spektrum-Störung (ASS)",
+    "accroche": "",
+    "colonne": [
+     "¶ Autistische Menschen verarbeiten soziale Signale oft anders. Sie können:",
+     "Feine Mimik oder Tonfall übersehen.",
+     "Unausgesprochene emotionale Regeln schwer lesen.",
+     "Nach intensiven Gesprächen mehr Zeit brauchen.",
+     "Viel fühlen, es aber anders zeigen."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno del espectro autista (TEA)",
+    "accroche": "",
+    "colonne": [
+     "¶ Las personas autistas pueden procesar distinto las señales sociales. Pueden:",
+     "No notar expresiones faciales o tonos sutiles.",
+     "Tener dificultad para leer reglas emocionales no dichas.",
+     "Necesitar más tiempo tras conversaciones intensas.",
+     "Sentir mucho, pero mostrarlo de otra forma."
+    ]
+   },
+   "fr": {
+    "nom": "Trouble du spectre de l'autisme (TSA)",
+    "accroche": "",
+    "colonne": [
+     "¶ Les personnes autistes peuvent décoder autrement les signaux sociaux. Elles peuvent :",
+     "Rater une expression du visage ou un ton subtil.",
+     "Avoir du mal à lire les règles émotionnelles implicites.",
+     "Avoir besoin de plus de temps après une conversation intense.",
+     "Tenir beaucoup aux autres, mais le montrer autrement."
+    ]
+   },
+   "hu": {
+    "nom": "Autizmus spektrumzavar (ASD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Az autista emberek másként dolgozhatják fel a társas jelzéseket. Előfordulhat, hogy:",
+     "nem veszik észre a finom arckifejezést.",
+     "nehezen olvassák a ki nem mondott szabályokat.",
+     "több időt kérnek a nehéz beszélgetésekhez.",
+     "sokat törődnek, de másképp mutatják."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo dello spettro autistico (ASD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Le persone autistiche possono elaborare i segnali sociali in modo diverso. Possono:",
+     "Non cogliere espressioni del viso o toni sottili.",
+     "Faticare a leggere le regole emotive non dette.",
+     "Aver bisogno di più tempo dopo conversazioni intense.",
+     "Tenerci molto, ma mostrarlo in altri modi."
+    ]
+   },
+   "lv": {
+    "nom": "Autisma spektra traucējumi (ASD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Autisti cilvēki sociālos signālus var uztvert citādi. Viņi var:",
+     "Palaist garām smalkas sejas izteiksmes un toni.",
+     "Grūti nolasīt nerakstītos emocionālos noteikumus.",
+     "Vajadzēt vairāk laika saspringtām sarunām.",
+     "Ļoti rūpēties, bet to parādīt citādi."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtorno do Espectro Autista",
+    "accroche": "",
+    "colonne": [
+     "¶ Pessoas autistas podem processar sinais sociais de outro jeito. Elas podem:",
+     "Não notar expressões ou tom sutis.",
+     "Ter dificuldade com regras emocionais não ditas.",
+     "Precisar de mais tempo em conversas intensas.",
+     "Se importar muito, mas mostrar de outro jeito."
+    ]
+   },
+   "sr": {
+    "nom": "Poremećaj iz spektra autizma (ASD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Autistične osobe mogu drugačije obrađivati društvene signale. Mogu:",
+     "da ne primete fine izraze lica ili ton.",
+     "da teško čitaju neizrečena pravila.",
+     "da im treba više vremena za teške razgovore.",
+     "da puno brinu, ali to pokazuju drugačije."
+    ]
+   },
+   "tr": {
+    "nom": "Otizm spektrum bozukluğu (OSB)",
+    "accroche": "",
+    "colonne": [
+     "¶ Otistik kişiler sosyal ipuçlarını farklı işleyebilir. Şunları yapabilirler:",
+     "ince yüz ifadelerini kaçırabilirler.",
+     "söylenmemiş duygusal kuralları okumakta zorlanabilirler.",
+     "yoğun konuşmalar için daha çok zamana ihtiyaç duyabilirler.",
+     "çok önemseyip bunu başka yollarla gösterebilirler."
+    ]
    }
   },
   {
@@ -63,6 +239,116 @@
      "I check what's on my plate with the calyra app, so i notice when i've gone too long without eating."
     ],
     "chute": "Be kind to yourself and to the people around you."
+   },
+   "bg": {
+    "nom": "Гладът може да ни направи студени",
+    "accroche": "",
+    "colonne": [
+     "¶ Пропуснатите хранения правят хората раздразнителни, безразлични и далечни.",
+     "Редовната чиния помага на мнозина да се чувстват себе си.",
+     "Гледам чинията си в приложението calyra и усещам кога е минало твърде много време без храна."
+    ],
+    "chute": "Бъди добър към себе си и към хората около теб."
+   },
+   "cs": {
+    "nom": "Hlad může působit chladně",
+    "accroche": "",
+    "colonne": [
+     "¶ Vynechaná jídla mohou lidi udělat podrážděnými, odtažitými a vzdálenými.",
+     "Pravidelný talíř mnoha lidem pomáhá cítit se víc sami sebou.",
+     "V aplikaci calyra se dívám na svůj talíř a hlídám, aby mezi jídly neuplynulo příliš času."
+    ],
+    "chute": "Buď hodný na sebe i na lidi kolem."
+   },
+   "de": {
+    "nom": "Hunger kann kalt wirken lassen",
+    "accroche": "",
+    "colonne": [
+     "¶ Zu lange nichts zu essen kann gereizt, flach und distanziert machen.",
+     "Ein regelmäßiger Teller hilft vielen, sich wieder mehr wie sie selbst zu fühlen.",
+     "Ich schaue mit der calyra-app auf meinen Teller und merke, wenn ich zu lange nichts gegessen habe."
+    ],
+    "chute": "Sei freundlich zu dir und zu den Menschen um dich herum."
+   },
+   "es-419": {
+    "nom": "El hambre puede hacerte parecer frío",
+    "accroche": "",
+    "colonne": [
+     "¶ Pasar demasiado tiempo sin comer puede volver a alguien irritable, apagado y distante.",
+     "Un plato regular ayuda a sentirte más tú.",
+     "Reviso mi plato con la app calyra, para notar cuándo llevo demasiado sin comer."
+    ],
+    "chute": "Sé amable contigo y con quienes te rodean."
+   },
+   "fr": {
+    "nom": "La faim peut donner l'air froid",
+    "accroche": "",
+    "colonne": [
+     "¶ Rester trop longtemps sans manger peut rendre irritable, éteint et distant.",
+     "Une assiette régulière aide à se sentir plus soi-même.",
+     "Je regarde mon assiette avec l'appli calyra, pour voir quand j'ai trop attendu avant de manger."
+    ],
+    "chute": "Sois doux avec toi et avec ceux qui t'entourent."
+   },
+   "hu": {
+    "nom": "Az éhség hidegnek mutathat",
+    "accroche": "",
+    "colonne": [
+     "¶ A kihagyott étkezés ingerlékennyé és távolivá tehet.",
+     "A rendszeres étkezés sokaknak segít önmaguknak lenni.",
+     "A calyra alkalmazással nézem a tányérom, hogy észrevegyem, ha túl sokáig nem ettem."
+    ],
+    "chute": "Légy kedves magaddal és a környezeteddel."
+   },
+   "it": {
+    "nom": "La fame può farti sembrare freddo",
+    "accroche": "",
+    "colonne": [
+     "¶ Stare troppo senza mangiare può rendere irritabili, spenti e distanti.",
+     "Un piatto regolare aiuta a sentirsi più se stessi.",
+     "Guardo il mio piatto con l'app calyra, per accorgermi di quando ho aspettato troppo a mangiare."
+    ],
+    "chute": "Sii gentile con te e con chi ti sta intorno."
+   },
+   "lv": {
+    "nom": "Izsalkums var likt šķist vēsam",
+    "accroche": "",
+    "colonne": [
+     "¶ Izlaistas maltītes var padarīt cilvēkus aizkaitinātus, vienaldzīgus un tālus.",
+     "Regulāra maltīte daudziem palīdz justies pašiem.",
+     "Lietotnē calyra skatos savu šķīvi, lai pamanītu, ka maltīte jau sen nav bijusi."
+    ],
+    "chute": "Esi laipns pret sevi un citiem."
+   },
+   "pt-BR": {
+    "nom": "Fome pode fazer alguém parecer frio",
+    "accroche": "",
+    "colonne": [
+     "¶ Pular refeições pode deixar as pessoas irritadas, apáticas e distantes.",
+     "Um prato regular ajuda muita gente a se sentir mais ela mesma.",
+     "Olho meu prato com o app calyra, para notar quando passei tempo demais sem comer."
+    ],
+    "chute": "Seja gentil com você e com quem está ao redor."
+   },
+   "sr": {
+    "nom": "Glad može da deluje hladno",
+    "accroche": "",
+    "colonne": [
+     "¶ Preskočeni obroci čine ljude razdražljivim i dalekim.",
+     "Redovan tanjir mnogima pomaže da se osećaju bolje.",
+     "Gledam svoj tanjir aplikacijom calyra, da primetim kad predugo nisam jeo."
+    ],
+    "chute": "Budi nežan prema sebi i ljudima oko sebe."
+   },
+   "tr": {
+    "nom": "Açlık insanı soğuk gösterebilir",
+    "accroche": "",
+    "colonne": [
+     "¶ Atlanan öğünler insanı huysuz ve uzak yapabilir.",
+     "Düzenli bir tabak birçok kişinin kendine gelmesine yardım eder.",
+     "Çok uzun süre yemediğimi fark etmek için tabağıma calyra uygulamasıyla bakıyorum."
+    ],
+    "chute": "Kendine ve çevrendekilere nazik ol."
    }
   },
   {
@@ -81,6 +367,127 @@
      "Going quiet when overwhelmed.",
      "Finding it hard to show warmth you do feel."
     ]
+   },
+   "bg": {
+    "nom": "Посттравматично стресово разстройство",
+    "accroche": "",
+    "colonne": [
+     "¶ След травма умът може да изключи чувствата, за да се справи. Това може да изглежда така:",
+     "Изглеждане вцепенен или безчувствен.",
+     "Избягване на близост и трудни разговори.",
+     "Мълчание, когато стане твърде много.",
+     "Трудно показваш топлина, която всъщност чувстваш."
+    ]
+   },
+   "cs": {
+    "nom": "Posttraumatická stresová porucha (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Po traumatu může mysl vypnout pocity, aby to zvládla. Může to vypadat takto:",
+     "Působit otupěle či bez emocí.",
+     "Vyhýbat se blízkosti a těžkým rozhovorům.",
+     "Zmlknout, když je toho moc.",
+     "Těžko dávat najevo vřelost, kterou cítíš."
+    ]
+   },
+   "de": {
+    "nom": "Posttraumatische Belastungsstörung (PTBS)",
+    "accroche": "",
+    "colonne": [
+     "¶ Nach einem Trauma kann der Geist Gefühle abschalten, um durchzuhalten. Das kann so aussehen:",
+     "Taub oder flach wirken.",
+     "Nähe oder schwierige Gespräche vermeiden.",
+     "Still werden, wenn alles zu viel ist.",
+     "Wärme, die man fühlt, kaum zeigen können."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastorno de estrés postraumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "¶ Tras un trauma, la mente puede apagar las emociones para aguantar. Puede verse así:",
+     "Parecer insensible o apagado.",
+     "Evitar la cercanía o las conversaciones difíciles.",
+     "Quedarse callado cuando todo abruma.",
+     "Costar mostrar una calidez que sí sientes."
+    ]
+   },
+   "fr": {
+    "nom": "Trouble de stress post-traumatique (TSPT)",
+    "accroche": "",
+    "colonne": [
+     "¶ Après un trauma, l'esprit peut couper les émotions pour tenir. Cela peut ressembler à :",
+     "Paraître insensible ou éteint.",
+     "Éviter la proximité ou les conversations difficiles.",
+     "Se taire quand tout déborde.",
+     "Avoir du mal à montrer une chaleur bien réelle."
+    ]
+   },
+   "hu": {
+    "nom": "Poszttraumás stressz (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Trauma után a lélek lekapcsolhatja az érzéseket. Ez így tűnhet fel:",
+     "tompaság, laposság.",
+     "a közelség és a nehéz beszélgetések kerülése.",
+     "elhallgatás, ha túl sok minden.",
+     "nehéz megmutatni a meglévő melegséget."
+    ]
+   },
+   "it": {
+    "nom": "Disturbo da stress post-traumatico (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Dopo un trauma la mente può spegnere le emozioni per resistere. Può sembrare così:",
+     "Sembrare insensibili o spenti.",
+     "Evitare la vicinanza o le conversazioni difficili.",
+     "Chiudersi nel silenzio quando è troppo.",
+     "Faticare a mostrare un calore che invece si prova."
+    ]
+   },
+   "lv": {
+    "nom": "Posttraumatiskā stresa traucējumi (PTSS)",
+    "accroche": "",
+    "colonne": [
+     "¶ Pēc traumas prāts var izslēgt jūtas, lai tiktu galā. Tas var izskatīties šādi:",
+     "Šķist notrulis vai vienaldzīgs.",
+     "Izvairīšanās no tuvības un grūtām sarunām.",
+     "Apklust, kad kļūst par daudz.",
+     "Grūti parādīt siltumu, ko tomēr jūti."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Estresse pós-traumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "¶ Após um trauma, a mente pode desligar os sentimentos para se proteger. Pode parecer:",
+     "Estar entorpecido ou apático.",
+     "Evitar proximidade ou conversas difíceis.",
+     "Ficar em silêncio quando sobrecarregado.",
+     "Ter dificuldade de mostrar o carinho que sente."
+    ]
+   },
+   "sr": {
+    "nom": "Posttraumatski stres (PTSP)",
+    "accroche": "",
+    "colonne": [
+     "¶ Posle traume um može da ugasi osećanja. Može izgledati ovako:",
+     "utrnulost ili zatupljenost.",
+     "izbegavanje bliskosti i teških razgovora.",
+     "ćutanje kad je previše.",
+     "teško pokazivanje topline koju osećaš."
+    ]
+   },
+   "tr": {
+    "nom": "Travma sonrası stres (TSSB)",
+    "accroche": "",
+    "colonne": [
+     "¶ Travmadan sonra zihin başa çıkmak için duyguları kapatabilir. Şöyle görünebilir:",
+     "donuk ve düz biri olmak.",
+     "yakınlıktan ve zor konuşmalardan kaçınmak.",
+     "bunalınca susmak.",
+     "hissettiğin sıcaklığı göstermekte zorlanmak."
+    ]
    }
   },
   {
@@ -96,6 +503,105 @@
      "¶ Some people have feelings they can't put into words.",
      "Looking slowly at a painting is a gentle way to notice them.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   },
+   "bg": {
+    "nom": "Изкуството казва, което думите не могат",
+    "accroche": "",
+    "colonne": [
+     "¶ Някои хора имат чувства, които не могат да изразят с думи.",
+     "Бавното взиране в картина е нежен начин да ги забележиш.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Umění řekne, co slova nedokážou",
+    "accroche": "",
+    "colonne": [
+     "¶ Někteří lidé mají pocity, které nedokážou vyjádřit slovy.",
+     "Pomalé dívání se na obraz je jemný způsob, jak si jich všimnout.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Kunst sagt, was Worte nicht sagen",
+    "accroche": "",
+    "colonne": [
+     "¶ Manche Gefühle lassen sich nicht in Worte fassen.",
+     "Ein Gemälde langsam anzusehen, hilft sanft, sie zu bemerken.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "El arte dice lo que las palabras no",
+    "accroche": "",
+    "colonne": [
+     "¶ Hay emociones que no se pueden decir con palabras.",
+     "Mirar un cuadro despacio ayuda con suavidad a notarlas.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "L'art dit ce que les mots ne disent pas",
+    "accroche": "",
+    "colonne": [
+     "¶ Certaines émotions ne se mettent pas en mots.",
+     "Regarder lentement un tableau aide doucement à les remarquer.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "A művészet kimondja, amit a szavak nem",
+    "accroche": "",
+    "colonne": [
+     "¶ Van, aki nem találja a szavakat az érzéseire.",
+     "Egy festményt lassan nézni szelíd módja a felismerésüknek.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "L'arte dice ciò che le parole non dicono",
+    "accroche": "",
+    "colonne": [
+     "¶ Ci sono emozioni che non si riescono a dire.",
+     "Guardare un quadro lentamente aiuta con dolcezza a notarle.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Māksla var pateikt to, ko vārdi nespēj",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažiem cilvēkiem ir jūtas, ko nevar pateikt vārdos.",
+     "Lēna skatīšanās uz gleznu ir maigs veids tās pamanīt.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "A arte diz o que as palavras não dizem",
+    "accroche": "",
+    "colonne": [
+     "¶ Algumas pessoas têm sentimentos que não conseguem pôr em palavras.",
+     "Olhar um quadro devagar é um jeito gentil de percebê-los.",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Umetnost kaže ono što reči ne mogu",
+    "accroche": "",
+    "colonne": [
+     "¶ Neki ljudi imaju osećanja koja ne umeju da izraze.",
+     "Polako gledati sliku je nežan način da ih primetiš.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Sanat kelimelerin diyemediğini söyler",
+    "accroche": "",
+    "colonne": [
+     "¶ Bazı insanlar duygularını kelimelere dökemez.",
+     "Bir tabloya yavaşça bakmak onları fark etmenin nazik bir yoludur.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
     ]
    }
   },
@@ -116,6 +622,138 @@
      "Lack the energy to give emotional support."
     ],
     "chute": "Seeming cold is a symptom, not a lack of care."
+   },
+   "bg": {
+    "nom": "Голяма депресия",
+    "accroche": "",
+    "colonne": [
+     "¶ Депресията не винаги е тъга. Може да е вцепенение и затваряне. Хората може да:",
+     "Се дърпат от близките си.",
+     "Трудно откликват на другите.",
+     "Стават раздразнителни.",
+     "Нямат сили да подкрепят."
+    ],
+    "chute": "Студенината е симптом, не липса на грижа."
+   },
+   "cs": {
+    "nom": "Velká depresivní porucha",
+    "accroche": "",
+    "colonne": [
+     "¶ Deprese nemusí vypadat jako smutek. Může to být otupělost a stažení se. Lidé mohou:",
+     "Stahovat se od přátel a rodiny.",
+     "Mít potíže emočně reagovat na druhé.",
+     "Být podráždění nebo netrpěliví.",
+     "Nemít sílu poskytnout emoční oporu."
+    ],
+    "chute": "Chlad je příznak, ne nedostatek péče."
+   },
+   "de": {
+    "nom": "Schwere depressive Störung",
+    "accroche": "",
+    "colonne": [
+     "¶ Depression wirkt nicht immer traurig, oft eher taub und zurückgezogen. Betroffene können:",
+     "Sich von Freunden zurückziehen.",
+     "Kaum auf andere reagieren.",
+     "Gereizt oder ungeduldig werden.",
+     "Keine Kraft für andere haben."
+    ],
+    "chute": "Kalt wirken ist ein Symptom, kein Mangel an Zuneigung."
+   },
+   "es-419": {
+    "nom": "Trastorno depresivo mayor",
+    "accroche": "",
+    "colonne": [
+     "¶ La depresión no siempre parece tristeza. Puede parecer entumecimiento y aislamiento. Se puede:",
+     "Alejarse de amigos y familia.",
+     "Reaccionar poco a las emociones de otros.",
+     "Volverse irritable o impaciente.",
+     "No tener energía para apoyar a otros."
+    ],
+    "chute": "Parecer frío es un síntoma, no falta de cariño."
+   },
+   "fr": {
+    "nom": "Trouble dépressif majeur",
+    "accroche": "",
+    "colonne": [
+     "¶ La dépression ne ressemble pas toujours à de la tristesse. Elle peut ressembler à de l'engourdissement et du repli. On peut :",
+     "S'éloigner de ses amis et de sa famille.",
+     "Réagir peu aux émotions des autres.",
+     "Devenir irritable ou impatient.",
+     "Manquer d'énergie pour soutenir les autres."
+    ],
+    "chute": "Paraître froid est un symptôme, pas un manque d'affection."
+   },
+   "hu": {
+    "nom": "Major depresszió",
+    "accroche": "",
+    "colonne": [
+     "¶ A depresszió nem mindig szomorúság. Lehet érzelmi tompaság és visszahúzódás. Az érintett:",
+     "elhúzódik barátoktól, családtól.",
+     "nehezen reagál másokra.",
+     "ingerlékeny vagy türelmetlen lehet.",
+     "nincs ereje érzelmi támaszt adni."
+    ],
+    "chute": "A hidegség tünet, nem a törődés hiánya."
+   },
+   "it": {
+    "nom": "Disturbo depressivo maggiore",
+    "accroche": "",
+    "colonne": [
+     "¶ La depressione non sempre sembra tristezza. Può sembrare torpore e chiusura. Si può:",
+     "Allontanarsi da amici e famiglia.",
+     "Reagire poco alle emozioni degli altri.",
+     "Diventare irritabili o impazienti.",
+     "Non avere energia per sostenere gli altri."
+    ],
+    "chute": "Sembrare freddi è un sintomo, non mancanza di affetto."
+   },
+   "lv": {
+    "nom": "Depresīvais traucējums",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresija ne vienmēr izskatās pēc skumjām. Tā var būt notrulums un atsvešināšanās. Cilvēki var:",
+     "Atrauties no draugiem un ģimenes.",
+     "Grūti emocionāli atsaukties citiem.",
+     "Kļūt aizkaitināti vai nepacietīgi.",
+     "Trūkst spēka sniegt emocionālu atbalstu."
+    ],
+    "chute": "Vēsums ir simptoms, nevis rūpju trūkums."
+   },
+   "pt-BR": {
+    "nom": "Transtorno depressivo maior",
+    "accroche": "",
+    "colonne": [
+     "¶ A depressão nem sempre parece tristeza. Pode parecer apatia e isolamento. A pessoa pode:",
+     "Se afastar de amigos e família.",
+     "Ter dificuldade de reagir aos outros.",
+     "Ficar irritada ou impaciente.",
+     "Não ter energia para apoiar os outros."
+    ],
+    "chute": "Parecer frio é um sintoma, não falta de carinho."
+   },
+   "sr": {
+    "nom": "Velika depresija",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresija nije uvek tuga. Može biti utrnulost i povlačenje. Osoba može:",
+     "da se udalji od prijatelja i porodice.",
+     "da teško reaguje na druge.",
+     "da bude razdražljiva ili nestrpljiva.",
+     "da nema snage za emotivnu podršku."
+    ],
+    "chute": "Hladnoća je simptom, a ne nedostatak brige."
+   },
+   "tr": {
+    "nom": "Majör depresif bozukluk",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresyon her zaman üzüntü gibi görünmez. Uyuşukluk ve içine kapanma olabilir. Kişi:",
+     "arkadaş ve aileden uzaklaşabilir.",
+     "başkalarına duygusal tepki vermekte zorlanabilir.",
+     "huysuz ya da sabırsız olabilir.",
+     "duygusal destek verecek enerjiyi bulamayabilir."
+    ],
+    "chute": "Soğuk görünmek bir belirtidir, ilgisizlik değil."
    }
   }
  ]

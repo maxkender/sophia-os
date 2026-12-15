@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Mental Health Disorders That Can Make It Difficult to Think », 44300 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 38d13088, sans logo ni « pro tip ») et la slide Artura (tableau a-nature-morte).",
  "titre": {
-  "en": "5 Mental Health Disorders That Can Make It Difficult to Think"
+  "en": "5 Mental Health Disorders That Can Make It Difficult to Think",
+  "bg": "5 психични разстройства, които затрудняват мисленето",
+  "cs": "5 psychických poruch, které ztěžují myšlení",
+  "de": "5 psychische Störungen, die das Denken schwer machen können",
+  "es-419": "5 trastornos mentales que pueden dificultar pensar",
+  "fr": "5 troubles de santé mentale qui peuvent rendre la réflexion difficile",
+  "hu": "5 mentális zavar, ami megnehezítheti a gondolkodást",
+  "it": "5 disturbi mentali che possono rendere difficile pensare",
+  "lv": "5 garīgās veselības traucējumi, kas apgrūtina domāšanu",
+  "pt-BR": "5 transtornos mentais que podem dificultar o pensamento",
+  "sr": "5 mentalnih poremećaja koji otežavaju razmišljanje",
+  "tr": "Düşünmeyi zorlaştırabilen 5 ruhsal bozukluk"
  },
  "legendes": {
-  "en": "#mentalhealth #depression #anxiety #ptsd #brain"
+  "en": "#mentalhealth #depression #anxiety #ptsd #brain",
+  "bg": "#психичноздраве #депресия #тревожност #ptsd #мозък",
+  "cs": "#duševnízdraví #deprese #úzkost #ptsd #mozek",
+  "de": "#psychischegesundheit #depression #angst #ptbs #gehirn",
+  "es-419": "#saludmental #depresion #ansiedad #tept #cerebro",
+  "fr": "#santementale #depression #anxiete #tspt #cerveau",
+  "hu": "#mentalhealth #depression #anxiety #ptsd #brain",
+  "it": "#salutementale #depressione #ansia #ptsd #cervello",
+  "lv": "#garīgāveselība #depresija #trauksme #ptss #smadzenes",
+  "pt-BR": "#mentalhealth #depression #anxiety #ptsd #brain",
+  "sr": "#mentalhealth #depression #anxiety #ptsd #brain",
+  "tr": "#mentalhealth #depression #anxiety #ptsd #brain"
  },
  "banque": {
   "images/banque/repas-103.jpg": "38d13088-f607-47cb-a6d4-b6b7fa1d7bc0",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic103-0.jpg",
    "en": {
     "titre": "5 Mental Health Disorders That Can Make It Difficult to Think"
+   },
+   "bg": {
+    "titre": "5 психични разстройства, които затрудняват мисленето"
+   },
+   "cs": {
+    "titre": "5 psychických poruch, které ztěžují myšlení"
+   },
+   "de": {
+    "titre": "5 psychische Störungen, die das Denken schwer machen können"
+   },
+   "es-419": {
+    "titre": "5 trastornos mentales que pueden dificultar pensar"
+   },
+   "fr": {
+    "titre": "5 troubles de santé mentale qui peuvent rendre la réflexion difficile"
+   },
+   "hu": {
+    "titre": "5 mentális zavar, ami megnehezítheti a gondolkodást"
+   },
+   "it": {
+    "titre": "5 disturbi mentali che possono rendere difficile pensare"
+   },
+   "lv": {
+    "titre": "5 garīgās veselības traucējumi, kas apgrūtina domāšanu"
+   },
+   "pt-BR": {
+    "titre": "5 transtornos mentais que podem dificultar o pensamento"
+   },
+   "sr": {
+    "titre": "5 mentalnih poremećaja koji otežavaju razmišljanje"
+   },
+   "tr": {
+    "titre": "Düşünmeyi zorlaştırabilen 5 ruhsal bozukluk"
    }
   },
   {
@@ -46,6 +101,127 @@
      "Slower thinking and processing.",
      "Trouble making decisions."
     ]
+   },
+   "bg": {
+    "nom": "Депресия",
+    "accroche": "",
+    "colonne": [
+     "¶ Депресията е повече от тъга. Може да направи мисленето изтощително. Чести признаци:",
+     "Трудно концентриране.",
+     "Забравяне и проблеми с паметта.",
+     "По-бавно мислене и обработка.",
+     "Трудно вземане на решения."
+    ]
+   },
+   "cs": {
+    "nom": "Deprese",
+    "accroche": "",
+    "colonne": [
+     "¶ Deprese je víc než smutek. Může udělat z myšlení vyčerpávající věc. Časté příznaky:",
+     "Potíže se soustředit.",
+     "Zapomnětlivost a problémy s pamětí.",
+     "Pomalejší myšlení a zpracování.",
+     "Potíže s rozhodováním."
+    ]
+   },
+   "de": {
+    "nom": "Depression",
+    "accroche": "",
+    "colonne": [
+     "¶ Depression ist mehr als Traurigkeit. Denken kann sich erschöpfend anfühlen. Häufige Zeichen:",
+     "Schwierigkeiten, sich zu konzentrieren.",
+     "Vergesslichkeit und Gedächtnisprobleme.",
+     "Langsameres Denken und Verarbeiten.",
+     "Mühe, Entscheidungen zu treffen."
+    ]
+   },
+   "es-419": {
+    "nom": "Depresión",
+    "accroche": "",
+    "colonne": [
+     "¶ La depresión es más que tristeza. Pensar puede sentirse agotador. Señales comunes:",
+     "Dificultad para concentrarse.",
+     "Olvidos y problemas de memoria.",
+     "Pensamiento y procesamiento más lentos.",
+     "Dificultad para tomar decisiones."
+    ]
+   },
+   "fr": {
+    "nom": "Dépression",
+    "accroche": "",
+    "colonne": [
+     "¶ La dépression, c'est plus que de la tristesse. Penser peut devenir épuisant. Signes courants :",
+     "Difficulté à se concentrer.",
+     "Oublis et problèmes de mémoire.",
+     "Pensée et traitement plus lents.",
+     "Mal à prendre des décisions."
+    ]
+   },
+   "hu": {
+    "nom": "Depresszió",
+    "accroche": "",
+    "colonne": [
+     "¶ A depresszió több mint szomorúság. A gondolkodás kimerítő lehet. Gyakori jelek:",
+     "nehéz a koncentráció.",
+     "feledékenység, memóriaproblémák.",
+     "lassabb gondolkodás.",
+     "nehéz döntést hozni."
+    ]
+   },
+   "it": {
+    "nom": "Depressione",
+    "accroche": "",
+    "colonne": [
+     "¶ La depressione è più della tristezza. Pensare può diventare faticoso. Segnali comuni:",
+     "Difficoltà a concentrarsi.",
+     "Dimenticanze e problemi di memoria.",
+     "Pensiero ed elaborazione più lenti.",
+     "Fatica a prendere decisioni."
+    ]
+   },
+   "lv": {
+    "nom": "Depresija",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresija ir vairāk nekā skumjas. Tā var padarīt domāšanu nogurdinošu. Biežas pazīmes:",
+     "Grūtības koncentrēties.",
+     "Aizmāršība un atmiņas problēmas.",
+     "Lēnāka domāšana un apstrāde.",
+     "Grūtības pieņemt lēmumus."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Depressão",
+    "accroche": "",
+    "colonne": [
+     "¶ A depressão é mais que tristeza. Pode tornar o pensar cansativo. Sinais comuns:",
+     "Dificuldade de concentração.",
+     "Esquecimento e problemas de memória.",
+     "Raciocínio mais lento.",
+     "Dificuldade para tomar decisões."
+    ]
+   },
+   "sr": {
+    "nom": "Depresija",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresija je više od tuge. Razmišljanje može biti iscrpljujuće. Česti znaci:",
+     "teško zadržavanje pažnje.",
+     "zaboravnost i problemi s pamćenjem.",
+     "sporije razmišljanje.",
+     "teško donošenje odluka."
+    ]
+   },
+   "tr": {
+    "nom": "Depresyon",
+    "accroche": "",
+    "colonne": [
+     "¶ Depresyon üzüntüden fazlasıdır. Düşünmek yorucu hissettirebilir. Sık görülen işaretler:",
+     "odaklanmakta zorluk.",
+     "unutkanlık ve hafıza sorunları.",
+     "daha yavaş düşünme.",
+     "karar vermekte zorluk."
+    ]
    }
   },
   {
@@ -63,6 +239,116 @@
      "I look at my meals with the calyra app, to check i'm eating enough through the day."
     ],
     "chute": "Not a cure, just one small thing you can control."
+   },
+   "bg": {
+    "nom": "Мъглява глава и празна чиния",
+    "accroche": "",
+    "colonne": [
+     "¶ Пропуснатите хранения могат да замъглят и забавят всекиго.",
+     "Редовното хранене дава на мозъка ти постоянно гориво.",
+     "Гледам храненията си в приложението calyra, за да следя дали ям достатъчно през деня."
+    ],
+    "chute": "Не е лек, а само едно малко нещо, което можеш да контролираш."
+   },
+   "cs": {
+    "nom": "Mlha v hlavě a prázdný talíř",
+    "accroche": "",
+    "colonne": [
+     "¶ Vynechávání jídel může kohokoli zamlžit a zpomalit.",
+     "Pravidelné jídlo dává mozku stálé palivo.",
+     "V aplikaci calyra si prohlížím jídla a kontroluji, jestli přes den jím dost."
+    ],
+    "chute": "Není to zázrak, jen jedna malá věc, kterou můžeš ovlivnit."
+   },
+   "de": {
+    "nom": "Benebelter Kopf, leerer Teller",
+    "accroche": "",
+    "colonne": [
+     "¶ Zu wenig zu essen kann jeden benommen und langsam machen.",
+     "Regelmäßig zu essen gibt deinem Gehirn gleichmäßigen Treibstoff.",
+     "Ich schaue mit der calyra-app auf meine Mahlzeiten, um zu prüfen, ob ich über den Tag genug esse."
+    ],
+    "chute": "Kein Heilmittel, nur eine kleine Sache, die du selbst in der Hand hast."
+   },
+   "es-419": {
+    "nom": "Cabeza nublada, plato vacío",
+    "accroche": "",
+    "colonne": [
+     "¶ Comer muy poco puede nublar y ralentizar a cualquiera.",
+     "Comer con regularidad le da a tu cerebro un combustible estable.",
+     "Reviso mis comidas con la app calyra, para checar que como lo suficiente durante el día."
+    ],
+    "chute": "No es una cura, solo algo pequeño que sí puedes controlar."
+   },
+   "fr": {
+    "nom": "Tête embrumée, assiette vide",
+    "accroche": "",
+    "colonne": [
+     "¶ Manger trop peu peut embrumer et ralentir n'importe qui.",
+     "Manger régulièrement donne à ton cerveau un carburant stable.",
+     "Je regarde mes repas avec l'appli calyra, pour vérifier que je mange assez dans la journée."
+    ],
+    "chute": "Ce n'est pas un remède, juste un petit levier à ta portée."
+   },
+   "hu": {
+    "nom": "Ködös fej, üres tányér",
+    "accroche": "",
+    "colonne": [
+     "¶ A kihagyott étkezés bárkit ködössé és lassúvá tehet.",
+     "A rendszeres evés egyenletes üzemanyag az agynak.",
+     "A calyra alkalmazással nézem az étkezéseimet, eleget eszem-e napközben."
+    ],
+    "chute": "Nem gyógymód, csak egy kis dolog, ami rajtad áll."
+   },
+   "it": {
+    "nom": "Testa annebbiata, piatto vuoto",
+    "accroche": "",
+    "colonne": [
+     "¶ Mangiare troppo poco può annebbiare e rallentare chiunque.",
+     "Mangiare con regolarità dà al cervello un carburante stabile.",
+     "Guardo i miei pasti con l'app calyra, per controllare di mangiare abbastanza durante il giorno."
+    ],
+    "chute": "Non è una cura, solo una piccola cosa che puoi controllare."
+   },
+   "lv": {
+    "nom": "Miglaina galva un tukšs šķīvis",
+    "accroche": "",
+    "colonne": [
+     "¶ Izlaistas maltītes jebkuram var radīt miglu galvā un lēnumu.",
+     "Regulāra ēšana dod smadzenēm vienmērīgu degvielu.",
+     "Lietotnē calyra skatos savas maltītes, lai redzētu, vai dienā ēdu pietiekami."
+    ],
+    "chute": "Nav brīnumlīdzeklis, tikai viena maza lieta, ko vari kontrolēt."
+   },
+   "pt-BR": {
+    "nom": "Cabeça confusa, prato vazio",
+    "accroche": "",
+    "colonne": [
+     "¶ Pular refeições pode deixar qualquer um confuso e lento.",
+     "Comer com regularidade dá ao cérebro um combustível constante.",
+     "Olho minhas refeições com o app calyra, para ver se comi o bastante ao longo do dia."
+    ],
+    "chute": "Não é cura, só algo pequeno que você controla."
+   },
+   "sr": {
+    "nom": "Magla u glavi i prazan tanjir",
+    "accroche": "",
+    "colonne": [
+     "¶ Preskakanje obroka svakoga može učiniti sporim i smeteni.",
+     "Redovno jelo daje mozgu stalno gorivo.",
+     "Gledam svoje obroke aplikacijom calyra, da vidim jedem li dovoljno tokom dana."
+    ],
+    "chute": "Nije lek, samo nešto malo što možeš da kontrolišeš."
+   },
+   "tr": {
+    "nom": "Sisli kafa, boş tabak",
+    "accroche": "",
+    "colonne": [
+     "¶ Öğün atlamak herkesi sisli ve yavaş hissettirebilir.",
+     "Düzenli yemek beyne sürekli yakıt verir.",
+     "Gün boyu yeterince yiyip yemediğimi görmek için öğünlerime calyra uygulamasıyla bakıyorum."
+    ],
+    "chute": "Çare değil, sadece kontrol edebileceğin küçük bir şey."
    }
   },
   {
@@ -81,6 +367,127 @@
      "Overthinking simple situations.",
      "Trouble remembering information."
     ]
+   },
+   "bg": {
+    "nom": "Тревожни разстройства",
+    "accroche": "",
+    "colonne": [
+     "¶ Тревожността държи мозъка в постоянна бдителност и трудно се фокусираш. Може да причини:",
+     "Препускащи мисли.",
+     "Трудно концентриране.",
+     "Преумисляне на прости ситуации.",
+     "Трудно запомняне на информация."
+    ]
+   },
+   "cs": {
+    "nom": "Úzkostné poruchy",
+    "accroche": "",
+    "colonne": [
+     "¶ Úzkost může držet mozek v neustálé pohotovosti a ztěžovat soustředění. Může způsobit:",
+     "Rozjeté myšlenky.",
+     "Potíže se soustředit.",
+     "Přemýšlení nad jednoduchými situacemi.",
+     "Potíže si zapamatovat informace."
+    ]
+   },
+   "de": {
+    "nom": "Angststörungen",
+    "accroche": "",
+    "colonne": [
+     "¶ Angst kann das Gehirn in ständiger Alarmbereitschaft halten und Konzentration erschweren. Sie kann auslösen:",
+     "Rasende Gedanken.",
+     "Konzentrationsschwierigkeiten.",
+     "Grübeln über einfache Situationen.",
+     "Mühe, sich Dinge zu merken."
+    ]
+   },
+   "es-419": {
+    "nom": "Trastornos de ansiedad",
+    "accroche": "",
+    "colonne": [
+     "¶ La ansiedad puede mantener al cerebro en alerta y dificultar concentrarse. Puede causar:",
+     "Pensamientos acelerados.",
+     "Dificultad para concentrarse.",
+     "Darle vueltas a situaciones simples.",
+     "Problemas para recordar información."
+    ]
+   },
+   "fr": {
+    "nom": "Troubles anxieux",
+    "accroche": "",
+    "colonne": [
+     "¶ L'anxiété peut garder le cerveau en alerte et rendre la concentration difficile. Elle peut causer :",
+     "Des pensées qui s'emballent.",
+     "Des difficultés à se concentrer.",
+     "Du ressassement sur des situations simples.",
+     "Du mal à retenir les informations."
+    ]
+   },
+   "hu": {
+    "nom": "Szorongásos zavarok",
+    "accroche": "",
+    "colonne": [
+     "¶ A szorongás állandó készültségben tartja az agyat, nehéz a fókusz. Okozhat:",
+     "száguldó gondolatokat.",
+     "koncentrációs nehézséget.",
+     "egyszerű helyzetek túlgondolását.",
+     "gondot az információk megjegyzésével."
+    ]
+   },
+   "it": {
+    "nom": "Disturbi d'ansia",
+    "accroche": "",
+    "colonne": [
+     "¶ L'ansia può tenere il cervello in allerta e rendere difficile concentrarsi. Può causare:",
+     "Pensieri che corrono.",
+     "Difficoltà di concentrazione.",
+     "Rimuginare su situazioni semplici.",
+     "Fatica a ricordare le informazioni."
+    ]
+   },
+   "lv": {
+    "nom": "Trauksmes traucējumi",
+    "accroche": "",
+    "colonne": [
+     "¶ Trauksme var turēt smadzenes pastāvīgā modrībā, un grūti koncentrēties. Tā var radīt:",
+     "Joņojošas domas.",
+     "Grūtības koncentrēties.",
+     "Vienkāršu situāciju pārdomāšana.",
+     "Grūtības atcerēties informāciju."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Transtornos de ansiedade",
+    "accroche": "",
+    "colonne": [
+     "¶ A ansiedade pode manter o cérebro em alerta constante e atrapalhar o foco. Pode causar:",
+     "Pensamentos acelerados.",
+     "Dificuldade de concentração.",
+     "Pensar demais em coisas simples.",
+     "Dificuldade de lembrar informações."
+    ]
+   },
+   "sr": {
+    "nom": "Anksiozni poremećaji",
+    "accroche": "",
+    "colonne": [
+     "¶ Anksioznost drži mozak u stalnoj pripravnosti i otežava fokus. Može izazvati:",
+     "jurnjavu misli.",
+     "teško zadržavanje pažnje.",
+     "preterano razmišljanje o običnim stvarima.",
+     "teško pamćenje informacija."
+    ]
+   },
+   "tr": {
+    "nom": "Anksiyete bozuklukları",
+    "accroche": "",
+    "colonne": [
+     "¶ Anksiyete beyni sürekli teyakkuzda tutar ve odaklanmayı zorlaştırır. Şunlara yol açabilir:",
+     "yarışan düşünceler.",
+     "konsantrasyon güçlüğü.",
+     "basit durumları fazla düşünmek.",
+     "bilgileri hatırlamakta zorluk."
+    ]
    }
   },
   {
@@ -96,6 +503,105 @@
      "¶ A busy mind sometimes needs one quiet thing to look at.",
      "Studying a single painting for a few minutes can slow your thoughts down.",
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   },
+   "bg": {
+    "nom": "Спокойно място за забързан ум",
+    "accroche": "",
+    "colonne": [
+     "¶ Зает ум понякога има нужда от нещо тихо, на което да се вгледа.",
+     "Няколко минути с една картина могат да забавят мислите ти.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Klidné místo pro rušnou mysl",
+    "accroche": "",
+    "colonne": [
+     "¶ Rušná mysl někdy potřebuje jednu klidnou věc, na kterou se dívat.",
+     "Pár minut s jedním obrazem může zpomalit tvé myšlenky.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Ein ruhiger Ort für einen unruhigen Kopf",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein unruhiger Kopf braucht manchmal etwas Ruhiges zum Anschauen.",
+     "Ein einziges Gemälde einige Minuten zu betrachten, kann die Gedanken bremsen.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Un lugar tranquilo para una mente inquieta",
+    "accroche": "",
+    "colonne": [
+     "¶ A una mente inquieta a veces le sirve algo tranquilo para mirar.",
+     "Estudiar un solo cuadro unos minutos puede frenar los pensamientos.",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "fr": {
+    "nom": "Un endroit calme pour un esprit agité",
+    "accroche": "",
+    "colonne": [
+     "¶ Un esprit agité a parfois besoin d'une chose tranquille à regarder.",
+     "Étudier un seul tableau quelques minutes peut ralentir les pensées.",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ]
+   },
+   "hu": {
+    "nom": "Nyugodt hely a zsúfolt elmének",
+    "accroche": "",
+    "colonne": [
+     "¶ A zsúfolt elmének néha kell valami csendes, amit nézhet.",
+     "Pár perc egyetlen festmény lelassíthatja a gondolatokat.",
+     "_pro tip_: az artura alkalmazás napi egy festményt ad a mögötte álló történettel, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Un posto calmo per una mente agitata",
+    "accroche": "",
+    "colonne": [
+     "¶ Una mente agitata a volte ha bisogno di una cosa tranquilla da guardare.",
+     "Studiare un solo quadro per qualche minuto può rallentare i pensieri.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ]
+   },
+   "lv": {
+    "nom": "Mierīga vieta nemierīgam prātam",
+    "accroche": "",
+    "colonne": [
+     "¶ Aizņemtam prātam reizēm vajag vienu mierīgu lietu, uz ko skatīties.",
+     "Dažas minūtes pie vienas gleznas var palēnināt domas.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Um lugar calmo para a mente agitada",
+    "accroche": "",
+    "colonne": [
+     "¶ Uma mente agitada às vezes precisa de algo tranquilo para olhar.",
+     "Olhar um único quadro por alguns minutos pode desacelerar os pensamentos.",
+     "_dica_: o artura me dá uma obra por dia e a história por trás dela, em poucos minutos"
+    ]
+   },
+   "sr": {
+    "nom": "Miran kutak za zauzet um",
+    "accroche": "",
+    "colonne": [
+     "¶ Zauzetom umu ponekad treba nešto tiho za gledanje.",
+     "Nekoliko minuta uz jednu sliku može usporiti misli.",
+     "_pro tip_: aplikacija artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ]
+   },
+   "tr": {
+    "nom": "Meşgul zihin için sakin bir köşe",
+    "accroche": "",
+    "colonne": [
+     "¶ Meşgul bir zihin bazen bakacağı sakin bir şeye ihtiyaç duyar.",
+     "Tek bir tabloya birkaç dakika bakmak düşünceleri yavaşlatabilir.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
     ]
    }
   },
@@ -116,6 +622,138 @@
      "Feeling mentally disconnected."
     ],
     "chute": "If thinking feels hard for a long time, talking to a professional can help."
+   },
+   "bg": {
+    "nom": "Посттравматично стресово разстройство",
+    "accroche": "",
+    "colonne": [
+     "¶ ПТСР може да се появи след преживяно или видяно травмиращо събитие. Възможни ефекти:",
+     "Трудно фокусиране.",
+     "Натрапчиви спомени.",
+     "Забравяне.",
+     "Чувство на психическа откъснатост."
+    ],
+    "chute": "Ако мисленето е трудно дълго време, разговор със специалист може да помогне."
+   },
+   "cs": {
+    "nom": "Posttraumatická stresová porucha (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ PTSD se může objevit po prožití nebo spatření traumatické události. Možné následky:",
+     "Potíže se soustředit.",
+     "Vtíravé vzpomínky.",
+     "Zapomnětlivost.",
+     "Pocit psychického odpojení."
+    ],
+    "chute": "Pokud je myšlení dlouho těžké, může pomoci rozhovor s odborníkem."
+   },
+   "de": {
+    "nom": "Posttraumatische Belastungsstörung",
+    "accroche": "",
+    "colonne": [
+     "¶ PTBS kann nach einem traumatischen Ereignis entstehen. Mögliche Folgen:",
+     "Konzentrationsprobleme.",
+     "Sich aufdrängende Erinnerungen.",
+     "Vergesslichkeit.",
+     "Das Gefühl, innerlich abgeschnitten zu sein."
+    ],
+    "chute": "Wenn Denken lange schwerfällt, hilft ein Gespräch mit einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Trastorno de estrés postraumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "¶ El TEPT puede aparecer tras vivir o presenciar un evento traumático. Posibles efectos:",
+     "Dificultad para concentrarse.",
+     "Recuerdos intrusivos.",
+     "Olvidos.",
+     "Sensación de desconexión mental."
+    ],
+    "chute": "Si pensar sigue siendo difícil por mucho tiempo, hablar con un profesional puede ayudar."
+   },
+   "fr": {
+    "nom": "Trouble de stress post-traumatique (TSPT)",
+    "accroche": "",
+    "colonne": [
+     "¶ Le TSPT peut apparaître après un événement traumatisant vécu ou vu. Effets possibles :",
+     "Difficulté à se concentrer.",
+     "Souvenirs envahissants.",
+     "Oublis.",
+     "Sensation de déconnexion mentale."
+    ],
+    "chute": "Si penser reste difficile longtemps, en parler à un professionnel peut aider."
+   },
+   "hu": {
+    "nom": "Poszttraumás stressz (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ A PTSD traumatikus esemény átélése vagy látása után alakulhat ki. Lehetséges hatások:",
+     "nehéz a fókusz.",
+     "tolakodó emlékek.",
+     "feledékenység.",
+     "mentális elszakadás érzése."
+    ],
+    "chute": "Ha sokáig nehéz gondolkodni, segíthet egy szakember."
+   },
+   "it": {
+    "nom": "Disturbo da stress post-traumatico (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Il PTSD può comparire dopo aver vissuto o assistito a un evento traumatico. Possibili effetti:",
+     "Difficoltà a concentrarsi.",
+     "Ricordi intrusivi.",
+     "Dimenticanze.",
+     "Sensazione di distacco mentale."
+    ],
+    "chute": "Se pensare resta difficile a lungo, parlarne con un professionista può aiutare."
+   },
+   "lv": {
+    "nom": "Posttraumatiskā stresa traucējumi (PTSS)",
+    "accroche": "",
+    "colonne": [
+     "¶ PTSS var attīstīties pēc traumatiska notikuma pieredzes vai novērošanas. Iespējamās sekas:",
+     "Grūtības koncentrēties.",
+     "Uzmācīgas atmiņas.",
+     "Aizmāršība.",
+     "Garīga atsvešinātība."
+    ],
+    "chute": "Ja domāšana ilgi ir grūta, var palīdzēt saruna ar speciālistu."
+   },
+   "pt-BR": {
+    "nom": "Estresse pós-traumático (TEPT)",
+    "accroche": "",
+    "colonne": [
+     "¶ O TEPT pode surgir após viver ou presenciar um evento traumático. Possíveis efeitos:",
+     "Dificuldade de foco.",
+     "Lembranças intrusivas.",
+     "Esquecimento.",
+     "Sensação de desconexão mental."
+    ],
+    "chute": "Se pensar está difícil há muito tempo, conversar com um profissional pode ajudar."
+   },
+   "sr": {
+    "nom": "Posttraumatski stres (PTSP)",
+    "accroche": "",
+    "colonne": [
+     "¶ PTSP može da se javi posle traumatičnog događaja. Mogući efekti:",
+     "teška koncentracija.",
+     "nametljive uspomene.",
+     "zaboravnost.",
+     "osećaj mentalne odvojenosti."
+    ],
+    "chute": "Ako je razmišljanje dugo teško, može pomoći razgovor sa stručnjakom."
+   },
+   "tr": {
+    "nom": "Travma sonrası stres (TSSB)",
+    "accroche": "",
+    "colonne": [
+     "¶ TSSB, travmatik bir olayı yaşadıktan ya da gördükten sonra gelişebilir. Olası etkiler:",
+     "odaklanma güçlüğü.",
+     "istenmeyen anılar.",
+     "unutkanlık.",
+     "zihinsel kopukluk hissi."
+    ],
+    "chute": "Düşünmek uzun süre zorsa, bir uzmanla konuşmak yardımcı olabilir."
    }
   }
  ]

@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Examples Of Dopamine Chasing (a common part of ADHD) », 555600 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 057c98e4, sans logo ni « pro tip ») et la slide Artura (tableau a-nuit-bleue).",
  "titre": {
-  "en": "5 Examples Of Dopamine Chasing (a common part of ADHD)"
+  "en": "5 Examples Of Dopamine Chasing (a common part of ADHD)",
+  "bg": "5 примера за преследване на допамин (честа част от ADHD)",
+  "cs": "5 příkladů honby za dopaminem (častá součást ADHD)",
+  "de": "5 Beispiele für Dopamin-Jagd (häufig bei ADHS)",
+  "es-419": "5 ejemplos de perseguir dopamina (algo común con el TDAH)",
+  "fr": "5 exemples de quête de dopamine (fréquente avec le TDAH)",
+  "hu": "5 példa a dopaminvadászatra (az ADHD gyakori része)",
+  "it": "5 esempi di caccia alla dopamina (comune con l'ADHD)",
+  "lv": "5 dopamīna meklēšanas piemēri (bieža ADHD daļa)",
+  "pt-BR": "5 exemplos de busca por dopamina (comum no TDAH)",
+  "sr": "5 primera jurnjave za dopaminom (čest deo ADHD-a)",
+  "tr": "Dopamin avının 5 örneği (DEHB'nin yaygın bir parçası)"
  },
  "legendes": {
-  "en": "#adhd #dopamine #bored #hobbies #brain"
+  "en": "#adhd #dopamine #bored #hobbies #brain",
+  "bg": "#adhd #допамин #скука #хобита #мозък",
+  "cs": "#adhd #dopamin #nuda #koníčky #mozek",
+  "de": "#adhs #dopamin #langeweile #hobbys #gehirn",
+  "es-419": "#tdah #dopamina #aburrimiento #pasatiempos #cerebro",
+  "fr": "#tdah #dopamine #ennui #hobbies #cerveau",
+  "hu": "#adhd #dopamine #bored #hobbies #brain",
+  "it": "#adhd #dopamina #noia #hobby #cervello",
+  "lv": "#adhd #dopamīns #garlaicība #hobiji #smadzenes",
+  "pt-BR": "#adhd #dopamine #bored #hobbies #brain",
+  "sr": "#adhd #dopamine #bored #hobbies #brain",
+  "tr": "#adhd #dopamine #bored #hobbies #brain"
  },
  "banque": {
   "images/banque/repas-106.jpg": "057c98e4-c7ce-431b-9252-c5fa011bdb50",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic106-0.jpg",
    "en": {
     "titre": "5 Examples Of Dopamine Chasing (a common part of ADHD)"
+   },
+   "bg": {
+    "titre": "5 примера за преследване на допамин (честа част от ADHD)"
+   },
+   "cs": {
+    "titre": "5 příkladů honby za dopaminem (častá součást ADHD)"
+   },
+   "de": {
+    "titre": "5 Beispiele für Dopamin-Jagd (häufig bei ADHS)"
+   },
+   "es-419": {
+    "titre": "5 ejemplos de perseguir dopamina (algo común con el TDAH)"
+   },
+   "fr": {
+    "titre": "5 exemples de quête de dopamine (fréquente avec le TDAH)"
+   },
+   "hu": {
+    "titre": "5 példa a dopaminvadászatra (az ADHD gyakori része)"
+   },
+   "it": {
+    "titre": "5 esempi di caccia alla dopamina (comune con l'ADHD)"
+   },
+   "lv": {
+    "titre": "5 dopamīna meklēšanas piemēri (bieža ADHD daļa)"
+   },
+   "pt-BR": {
+    "titre": "5 exemplos de busca por dopamina (comum no TDAH)"
+   },
+   "sr": {
+    "titre": "5 primera jurnjave za dopaminom (čest deo ADHD-a)"
+   },
+   "tr": {
+    "titre": "Dopamin avının 5 örneği (DEHB'nin yaygın bir parçası)"
    }
   },
   {
@@ -44,6 +99,116 @@
      "Struggling to sit in silence.",
      "Watching TV while scrolling on your phone.",
      "Finding ordinary activities painfully boring."
+    ]
+   },
+   "bg": {
+    "nom": "Копнеж за постоянно забавление",
+    "accroche": "",
+    "colonne": [
+     "Винаги ти трябва музика, подкаст, телевизия или фонов шум.",
+     "Трудно седиш в тишина.",
+     "Гледаш телевизия и скролваш телефона.",
+     "Обикновените занимания ти се струват мъчително скучни."
+    ]
+   },
+   "cs": {
+    "nom": "Touha po stálé zábavě",
+    "accroche": "",
+    "colonne": [
+     "Pořád potřebuješ hudbu, podcasty, televizi nebo hluk na pozadí.",
+     "Těžko vydržíš v tichu.",
+     "Díváš se na televizi a zároveň scrolluješ telefon.",
+     "Běžné činnosti ti připadají k zešílení nudné."
+    ]
+   },
+   "de": {
+    "nom": "Ständiges Bedürfnis nach Unterhaltung",
+    "accroche": "",
+    "colonne": [
+     "Immer Musik, Podcasts, Fernseher oder Hintergrundgeräusche brauchen.",
+     "Stille schwer aushalten.",
+     "Fernsehen und nebenbei aufs Handy schauen.",
+     "Alltägliche Dinge schmerzhaft langweilig finden."
+    ]
+   },
+   "es-419": {
+    "nom": "Necesidad constante de entretenimiento",
+    "accroche": "",
+    "colonne": [
+     "Necesitar siempre música, podcasts, tele o ruido de fondo.",
+     "Costarte estar en silencio.",
+     "Ver la tele mientras scrolleas el celular.",
+     "Encontrar las actividades normales terriblemente aburridas."
+    ]
+   },
+   "fr": {
+    "nom": "Besoin constant de divertissement",
+    "accroche": "",
+    "colonne": [
+     "Toujours avoir besoin de musique, de podcasts, de télé ou de bruit.",
+     "Avoir du mal à rester en silence.",
+     "Regarder la télé en scrollant sur ton téléphone.",
+     "Trouver les activités ordinaires terriblement ennuyeuses."
+    ]
+   },
+   "hu": {
+    "nom": "Állandó szórakozás utáni vágy",
+    "accroche": "",
+    "colonne": [
+     "mindig kell zene, podcast, tévé vagy zaj.",
+     "nehéz csendben ülni.",
+     "tévénézés telefongörgetés közben.",
+     "a hétköznapi dolgok fájdalmasan unalmasak."
+    ]
+   },
+   "it": {
+    "nom": "Bisogno costante di intrattenimento",
+    "accroche": "",
+    "colonne": [
+     "Aver sempre bisogno di musica, podcast, TV o rumore di fondo.",
+     "Faticare a stare in silenzio.",
+     "Guardare la TV mentre scorri il telefono.",
+     "Trovare le attività normali tremendamente noiose."
+    ]
+   },
+   "lv": {
+    "nom": "Pastāvīga izklaides kāre",
+    "accroche": "",
+    "colonne": [
+     "Vienmēr vajag mūziku, podkāstus, TV vai fona troksni.",
+     "Grūti sēdēt klusumā.",
+     "Skaties TV, vienlaikus ritinot tālruni.",
+     "Ikdienišķas darbības šķiet mokoši garlaicīgas."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Desejo de entretenimento constante",
+    "accroche": "",
+    "colonne": [
+     "Precisar sempre de música, podcast, TV ou barulho.",
+     "Ter dificuldade de ficar em silêncio.",
+     "Ver TV enquanto rola o celular.",
+     "Achar atividades comuns um tédio enorme."
+    ]
+   },
+   "sr": {
+    "nom": "Žudnja za stalnom zabavom",
+    "accroche": "",
+    "colonne": [
+     "uvek treba muzika, podkast, TV ili buka.",
+     "teško sedenje u tišini.",
+     "gledanje TV-a uz skrolovanje telefona.",
+     "obične aktivnosti su bolno dosadne."
+    ]
+   },
+   "tr": {
+    "nom": "Sürekli eğlence isteği",
+    "accroche": "",
+    "colonne": [
+     "hep müzik, podcast, TV ya da gürültü gerekir.",
+     "sessizlikte oturmak zordur.",
+     "telefonda gezinirken TV izlemek.",
+     "sıradan işler çekilmez sıkıcıdır."
     ]
    }
   },
@@ -62,6 +227,116 @@
      "Feeling a crash a little later.",
      "I look at what i snack on with the calyra app, and it shows me the pattern."
     ]
+   },
+   "bg": {
+    "nom": "Похапване за бърз тласък",
+    "accroche": "",
+    "colonne": [
+     "Посягаш към сладки неща, когато ти е скучно.",
+     "Ядеш, докато правиш нещо друго.",
+     "Малко по-късно усещаш спад.",
+     "Гледам какво похапвам в приложението calyra и така виждам модела."
+    ]
+   },
+   "cs": {
+    "nom": "Svačina pro rychlý nášup",
+    "accroche": "",
+    "colonne": [
+     "Sáhnout po sladkém, když se nudíš.",
+     "Jíst a přitom dělat něco jiného.",
+     "O chvíli později pocítit propad.",
+     "V aplikaci calyra se dívám, co si dávám na svačinu, a vidím vzorec."
+    ]
+   },
+   "de": {
+    "nom": "Naschen für den schnellen Kick",
+    "accroche": "",
+    "colonne": [
+     "Zu Süßem greifen, wenn dir langweilig ist.",
+     "Essen und nebenbei etwas anderes machen.",
+     "Etwas später ein Tief spüren.",
+     "Ich schaue mit der calyra-app, was ich nasche, und sehe so das Muster."
+    ]
+   },
+   "es-419": {
+    "nom": "Picar algo para un empujón rápido",
+    "accroche": "",
+    "colonne": [
+     "Buscar botanas dulces cuando te aburres.",
+     "Comer mientras haces otra cosa.",
+     "Sentir un bajón poco después.",
+     "Reviso lo que pico con la app calyra, y me muestra el patrón."
+    ]
+   },
+   "fr": {
+    "nom": "Grignoter pour un petit coup de boost",
+    "accroche": "",
+    "colonne": [
+     "Piocher dans les snacks sucrés quand tu t'ennuies.",
+     "Manger en faisant autre chose.",
+     "Sentir un coup de barre un peu plus tard.",
+     "Je regarde ce que je grignote avec l'appli calyra, et ça me montre le schéma."
+    ]
+   },
+   "hu": {
+    "nom": "Nassolás a gyors löketért",
+    "accroche": "",
+    "colonne": [
+     "édesség unalomból.",
+     "evés valami más közben.",
+     "egy kis idő múlva jön a visszaesés.",
+     "A calyra alkalmazással nézem, mit nassolok, és látom a mintát."
+    ]
+   },
+   "it": {
+    "nom": "Sgranocchiare per una spinta veloce",
+    "accroche": "",
+    "colonne": [
+     "Cercare snack zuccherati quando ti annoi.",
+     "Mangiare mentre fai altro.",
+     "Sentire un calo poco dopo.",
+     "Guardo cosa sgranocchio con l'app calyra, e mi mostra lo schema."
+    ]
+   },
+   "lv": {
+    "nom": "Uzkodas ātram uzlādes brīdim",
+    "accroche": "",
+    "colonne": [
+     "Tiecies pēc saldumiem, kad garlaicīgi.",
+     "Ēst, darot kaut ko citu.",
+     "Mazliet vēlāk sajust kritumu.",
+     "Lietotnē calyra skatos, ko uzkožu, un tā parāda likumsakarību."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Beliscar por um empurrãozinho",
+    "accroche": "",
+    "colonne": [
+     "Pegar doces quando está entediado.",
+     "Comer fazendo outra coisa.",
+     "Sentir uma queda pouco depois.",
+     "Olho o que belisco com o app calyra, e ele mostra o padrão."
+    ]
+   },
+   "sr": {
+    "nom": "Grickanje za brzi podsticaj",
+    "accroche": "",
+    "colonne": [
+     "slatkiši kad ti je dosadno.",
+     "jelo uz neku drugu aktivnost.",
+     "pad energije malo kasnije.",
+     "Gledam šta grickam aplikacijom calyra, i vidim obrazac."
+    ]
+   },
+   "tr": {
+    "nom": "Hızlı bir kıpırtı için atıştırmak",
+    "accroche": "",
+    "colonne": [
+     "sıkılınca tatlıya uzanmak.",
+     "başka bir şey yaparken yemek.",
+     "kısa süre sonra düşüş hissetmek.",
+     "Neler atıştırdığıma calyra uygulamasıyla bakıyorum, düzeni gösteriyor."
+    ]
    }
   },
   {
@@ -79,6 +354,116 @@
      "Losing interest as soon as the excitement wears off.",
      "Moving on to the next exciting thing."
     ]
+   },
+   "bg": {
+    "nom": "Започваш нови хобита, но не ги довършваш",
+    "accroche": "",
+    "colonne": [
+     "Обсебваш се от ново хоби за една нощ.",
+     "Купуваш цялото оборудване.",
+     "Губиш интерес, щом вълнението отшуми.",
+     "Преминаваш към следващото вълнуващо нещо."
+    ]
+   },
+   "cs": {
+    "nom": "Nové koníčky, které nikdy nedokončíš",
+    "accroche": "",
+    "colonne": [
+     "Přes noc se do nového koníčku zamilovat.",
+     "Koupit všechno vybavení.",
+     "Ztratit zájem, jakmile nadšení opadne.",
+     "Přejít k další vzrušující věci."
+    ]
+   },
+   "de": {
+    "nom": "Neue Hobbys anfangen, aber nie beenden",
+    "accroche": "",
+    "colonne": [
+     "Über Nacht von einem neuen Hobby besessen sein.",
+     "Die ganze Ausrüstung kaufen.",
+     "Das Interesse verlieren, sobald die Aufregung nachlässt.",
+     "Zur nächsten spannenden Sache weiterziehen."
+    ]
+   },
+   "es-419": {
+    "nom": "Empezar pasatiempos nuevos y nunca terminarlos",
+    "accroche": "",
+    "colonne": [
+     "Obsesionarte con un pasatiempo de un día para otro.",
+     "Comprar todo el equipo y los materiales.",
+     "Perder el interés en cuanto baja la emoción.",
+     "Pasar a la siguiente cosa emocionante."
+    ]
+   },
+   "fr": {
+    "nom": "Commencer des hobbies sans jamais les finir",
+    "accroche": "",
+    "colonne": [
+     "Se passionner pour un hobby du jour au lendemain.",
+     "Acheter tout le matériel et les fournitures.",
+     "Perdre l'intérêt dès que l'excitation retombe.",
+     "Passer à la prochaine nouveauté."
+    ]
+   },
+   "hu": {
+    "nom": "Új hobbik, amiket nem fejezel be",
+    "accroche": "",
+    "colonne": [
+     "egyik napról a másikra rajongsz egy hobbiért.",
+     "megveszel hozzá minden felszerelést.",
+     "elveszíted az érdeklődést, ha a láz elmúlik.",
+     "jöhet a következő izgalmas dolog."
+    ]
+   },
+   "it": {
+    "nom": "Iniziare nuovi hobby senza mai finirli",
+    "accroche": "",
+    "colonne": [
+     "Appassionarti a un hobby da un giorno all'altro.",
+     "Comprare tutta l'attrezzatura.",
+     "Perdere interesse appena l'entusiasmo cala.",
+     "Passare alla prossima cosa entusiasmante."
+    ]
+   },
+   "lv": {
+    "nom": "Jauni hobiji, kas nekad netiek pabeigti",
+    "accroche": "",
+    "colonne": [
+     "Vienas nakts laikā apsēsties ar jaunu hobiju.",
+     "Nopirkt visu aprīkojumu.",
+     "Zaudēt interesi, tiklīdz sajūsma noplok.",
+     "Pāriet pie nākamās aizraujošās lietas."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Hobbies novos que nunca terminam",
+    "accroche": "",
+    "colonne": [
+     "Se empolgar com um hobby novo da noite para o dia.",
+     "Comprar todo o equipamento.",
+     "Perder o interesse quando a empolgação passa.",
+     "Partir para a próxima novidade."
+    ]
+   },
+   "sr": {
+    "nom": "Novi hobiji koje ne završiš",
+    "accroche": "",
+    "colonne": [
+     "preko noći te hvata novi hobi.",
+     "kupuješ svu opremu.",
+     "interesovanje nestaje kad prođe uzbuđenje.",
+     "pređeš na sledeću zanimljivu stvar."
+    ]
+   },
+   "tr": {
+    "nom": "Yeni hobiler, hiç bitmeyenler",
+    "accroche": "",
+    "colonne": [
+     "bir gecede yeni bir hobiye kapılmak.",
+     "tüm malzemeyi almak.",
+     "heyecan geçince ilgiyi kaybetmek.",
+     "sıradaki heyecanlı şeye geçmek."
+    ]
    }
   },
   {
@@ -94,6 +479,105 @@
      "The opposite of chasing is looking slowly.",
      "One painting, five minutes, no scrolling, trains patience.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   },
+   "bg": {
+    "nom": "Нарочно забавяне",
+    "accroche": "",
+    "colonne": [
+     "Обратното на гонитбата е бавното гледане.",
+     "Една картина, пет минути, без скролване — тренира търпението.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Zpomalit schválně",
+    "accroche": "",
+    "colonne": [
+     "Opakem honby je pomalé dívání.",
+     "Jeden obraz, pět minut, bez scrollování trénuje trpělivost.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Bewusst langsamer werden",
+    "accroche": "",
+    "colonne": [
+     "Das Gegenteil von Jagen ist langsames Hinsehen.",
+     "Ein Gemälde, fünf Minuten, kein Scrollen: das trainiert Geduld.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Bajar el ritmo a propósito",
+    "accroche": "",
+    "colonne": [
+     "Lo contrario de perseguir es mirar despacio.",
+     "Un cuadro, cinco minutos, sin scroll: entrena la paciencia.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Ralentir exprès",
+    "accroche": "",
+    "colonne": [
+     "Le contraire de la quête, c'est regarder lentement.",
+     "Un tableau, cinq minutes, sans scroller : ça entraîne la patience.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Lassítás szándékosan",
+    "accroche": "",
+    "colonne": [
+     "A hajsza ellentéte a lassú nézés.",
+     "Egy festmény, öt perc, görgetés nélkül: türelmet edz.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Rallentare di proposito",
+    "accroche": "",
+    "colonne": [
+     "Il contrario della caccia è guardare con calma.",
+     "Un quadro, cinque minuti, niente scroll: allena la pazienza.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Apzināta palēnināšanās",
+    "accroche": "",
+    "colonne": [
+     "Dzīšanās pretstats ir lēna skatīšanās.",
+     "Viena glezna, piecas minūtes, bez ritināšanas trenē pacietību.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Desacelerar de propósito",
+    "accroche": "",
+    "colonne": [
+     "O contrário de buscar é olhar devagar.",
+     "Um quadro, cinco minutos, sem rolar, treina a paciência.",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Namerno usporavanje",
+    "accroche": "",
+    "colonne": [
+     "Suprotnost jurnjavi je sporo gledanje.",
+     "Jedna slika, pet minuta, bez skrolovanja, vežba strpljenje.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Bilerek yavaşlamak",
+    "accroche": "",
+    "colonne": [
+     "Kovalamanın tersi yavaş bakmaktır.",
+     "Bir tablo, beş dakika, kaydırmadan: sabrı eğitir.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
     ]
    }
   },
@@ -111,6 +595,116 @@
      "Scrolling videos and feeds for hours.",
      "Switching between apps because one isn't stimulating enough.",
      "Feeling restless when there's nothing new to look at."
+    ]
+   },
+   "bg": {
+    "nom": "Постоянно проверяваш телефона",
+    "accroche": "",
+    "colonne": [
+     "Вземаш го на всеки няколко минути, дори без известия.",
+     "Скролваш видеа и емисии с часове.",
+     "Превключваш между приложения, защото едно не стимулира достатъчно.",
+     "Неспокойство, когато няма нищо ново за гледане."
+    ]
+   },
+   "cs": {
+    "nom": "Neustálé kontrolování telefonu",
+    "accroche": "",
+    "colonne": [
+     "Brát ho do ruky každých pár minut, i bez notifikací.",
+     "Hodiny scrollovat videa a feedy.",
+     "Přepínat mezi aplikacemi, protože jedna nestimuluje dost.",
+     "Neklid, když není na co nového koukat."
+    ]
+   },
+   "de": {
+    "nom": "Ständig aufs Handy schauen",
+    "accroche": "",
+    "colonne": [
+     "Alle paar Minuten danach greifen, auch ohne Benachrichtigung.",
+     "Stundenlang Videos und Feeds durchscrollen.",
+     "Zwischen Apps wechseln, weil keine genug reizt.",
+     "Unruhig sein, wenn es nichts Neues zu sehen gibt."
+    ]
+   },
+   "es-419": {
+    "nom": "Revisar el celular todo el tiempo",
+    "accroche": "",
+    "colonne": [
+     "Agarrarlo cada pocos minutos, aunque no haya notificaciones.",
+     "Scrollear videos y feeds por horas.",
+     "Cambiar de app porque ninguna estimula lo suficiente.",
+     "Sentirte inquieto cuando no hay nada nuevo que ver."
+    ]
+   },
+   "fr": {
+    "nom": "Vérifier sans cesse son téléphone",
+    "accroche": "",
+    "colonne": [
+     "Le prendre toutes les quelques minutes, même sans notification.",
+     "Scroller des vidéos et des fils pendant des heures.",
+     "Changer d'appli parce qu'aucune ne stimule assez.",
+     "Être agité quand il n'y a rien de nouveau à regarder."
+    ]
+   },
+   "hu": {
+    "nom": "Állandó telefonnézegetés",
+    "accroche": "",
+    "colonne": [
+     "pár percenként a kezedbe veszed, értesítés nélkül is.",
+     "órákig görgetsz videókat és hírfolyamokat.",
+     "appot váltasz, mert az egyik nem elég ingerlő.",
+     "nyugtalan vagy, ha nincs semmi új."
+    ]
+   },
+   "it": {
+    "nom": "Controllare sempre il telefono",
+    "accroche": "",
+    "colonne": [
+     "Prenderlo ogni pochi minuti, anche senza notifiche.",
+     "Scorrere video e feed per ore.",
+     "Passare da un'app all'altra perché nessuna stimola abbastanza.",
+     "Sentirti agitato quando non c'è niente di nuovo da guardare."
+    ]
+   },
+   "lv": {
+    "nom": "Pastāvīga tālruņa pārbaude",
+    "accroche": "",
+    "colonne": [
+     "Paņemt to ik pēc dažām minūtēm, pat bez paziņojumiem.",
+     "Stundām ritināt videoklipus un plūsmas.",
+     "Pārslēgties starp lietotnēm, jo viena nestimulē pietiekami.",
+     "Nemiers, kad nav nekā jauna, ko skatīties."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Conferir o celular o tempo todo",
+    "accroche": "",
+    "colonne": [
+     "Pegar a cada poucos minutos, sem notificação.",
+     "Rolar vídeos e feeds por horas.",
+     "Trocar de app porque um não estimula o bastante.",
+     "Ficar inquieto sem nada novo para ver."
+    ]
+   },
+   "sr": {
+    "nom": "Stalno proveravanje telefona",
+    "accroche": "",
+    "colonne": [
+     "uzimaš ga na par minuta, i bez obaveštenja.",
+     "skroluješ video-snimke satima.",
+     "menjaš aplikacije jer jedna ne stimuliše dovoljno.",
+     "nemir kad nema ničeg novog."
+    ]
+   },
+   "tr": {
+    "nom": "Sürekli telefona bakmak",
+    "accroche": "",
+    "colonne": [
+     "bildirim olmasa da birkaç dakikada bir eline almak.",
+     "saatlerce video ve akış kaydırmak.",
+     "biri yeterince uyarmadığı için uygulama değiştirmek.",
+     "yeni bir şey yokken huzursuz olmak."
     ]
    }
   }

@@ -8,18 +8,19 @@ const BUCKET = "medias";
 /**
  * Nettoyage de TEST, non destructif.
  *
- *   { url, stream?: true, chemins?: ["replicate" | "fal" | "effaceur", …], upscale?: true }
+ *   { url, stream?: true, chemins?: ["kontext" | "replicate" | "fal" | "effaceur", …], upscale?: true }
  *     → JSON { ok, url, moteur, etapes, duree_ms }
  *     → ou NDJSON si stream=true (une ligne / étape, puis ready + url)
  *
  * `chemins` (24/11) : impose les moteurs, dans l'ordre, pour comparer un moteur à un autre sur la même image.
  * `upscale` : passe aussi par SeedVR, comme l'import.
+ * « kontext » (14/12) : Kontext rapide, avec son contrôle d'écart à l'original (au-delà de 25, le chemin suivant).
  *
  *   { verifier: [url, …] }  (24/11, 30 au plus)
  *     → JSON { verdicts: [{ url, reste, extrait }] } : reste-t-il du texte sur ces images déjà nettoyées ?
  *       Ne nettoie rien ; `reste: null` = pas de réponse lisible.
  */
-const CHEMINS: CheminNettoyage[] = ["replicate", "fal", "effaceur"];
+const CHEMINS: CheminNettoyage[] = ["kontext", "replicate", "fal", "effaceur"];
 Deno.serve(async (request) => {
   const denied = await assertAuthorised(request);
   if (denied) return denied;

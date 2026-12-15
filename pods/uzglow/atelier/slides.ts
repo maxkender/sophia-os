@@ -5,7 +5,15 @@
 //   - `titre` : sa couverture, des capitales droites (Archivo semi-condensée 600) ;
 //   - `gras` : ses légendes et ses titres de slide, gras et italiques (Archivo semi-condensée
 //     italique 850), en minuscules (« D vitamini almak ») ou en capitales (« KORTİZOL ALMAK ») ;
-//   - `affiche` : son titre condensé (« PROTEİN ALMAK », Anton).
+//   - `affiche` : son titre condensé (« PROTEİN ALMAK », Anton) ;
+//   - `serif` : son titre à empattements en capitales fines (« MUTLU BİR BAĞIRSAK — », Cormorant
+//     Garamond) ;
+//   - `etiquette` : ses légendes droites, sans italique (« Hava temizliyci »), et sa couverture
+//     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600 ;
+//   - `serifgras` : son titre à empattements gras (« HORMON , STRES — DÖNGÜSÜNDE », DM Serif Display) ;
+//   - `tiktok` : ses titres de partie droits (« BEYİN DOSTU BESLENME VE HİDRASYON », TikTok Sans
+//     Medium) ; `spartan` : son encadré gris (League Spartan 500) ; `tiktokgras` : le titre de l'article (TikTok Sans SemiBold) ; `tiktokbold` : ses collages « Aralık » (TikTok Sans Bold) ; `figtree`, `poppins5`, `poppins4`, `dejavugras`, `garamond`, `garamondgras`, `didone` : sa compilation « bu yaz için ; glowup » (uz-007) ; `times` et
+//     `arimogras` : la page d'article qu'elle cite (Tinos, Arimo Bold).
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
 //     slide Calyra) avec `photos` : une photo de la banque de l'OS posée comme les siennes ;
@@ -33,9 +41,25 @@ const P = (f: string) => join(RACINE, "polices", f);
 GlobalFonts.registerFromPath(P("Archivo-SemiCondensed-600.ttf"), "UzTitre");
 GlobalFonts.registerFromPath(P("Archivo-SemiCondensed-850-Italic.ttf"), "UzGras");
 GlobalFonts.registerFromPath(P("Anton-Regular.ttf"), "UzAffiche");
+GlobalFonts.registerFromPath(P("CormorantGaramond-Regular.ttf"), "UzSerif");
+GlobalFonts.registerFromPath(P("Inter-600.ttf"), "UzEtiquette");
+GlobalFonts.registerFromPath(P("DMSerifDisplay-400.ttf"), "UzSerifGras");
+GlobalFonts.registerFromPath(P("TikTokSans-Medium.ttf"), "UzTiktok");
+GlobalFonts.registerFromPath(P("LeagueSpartan-500.ttf"), "UzSpartan");
+GlobalFonts.registerFromPath(P("TikTokSans-SemiBold.ttf"), "UzTiktokGras");
+GlobalFonts.registerFromPath(P("TikTokSans-Bold.ttf"), "UzTiktokBold");
+GlobalFonts.registerFromPath(P("Figtree-700.ttf"), "UzFigtree");
+GlobalFonts.registerFromPath(P("Poppins-500.ttf"), "UzPoppins5");
+GlobalFonts.registerFromPath(P("Poppins-400.ttf"), "UzPoppins4");
+GlobalFonts.registerFromPath(P("DejaVuSerif-Bold.ttf"), "UzDejavuGras");
+GlobalFonts.registerFromPath(P("EBGaramond-500.ttf"), "UzGaramond");
+GlobalFonts.registerFromPath(P("EBGaramond-600.ttf"), "UzGaramondGras");
+GlobalFonts.registerFromPath(P("NotoSerifDisplay-Regular.ttf"), "UzDidone");
+GlobalFonts.registerFromPath(P("Tinos-Regular.ttf"), "UzTimes");
+GlobalFonts.registerFromPath(P("Arimo-Bold.ttf"), "UzArimoGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
-const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche" } as const;
+const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", figtree: "UzFigtree", poppins5: "UzPoppins5", poppins4: "UzPoppins4", dejavugras: "UzDejavuGras", garamond: "UzGaramond", garamondgras: "UzGaramondGras", didone: "UzDidone", times: "UzTimes", arimogras: "UzArimoGras" } as const;
 const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
 
 const NOIR = "#0A0A0A";
@@ -54,7 +78,10 @@ export type Bloc = {
   suite?: boolean;
   /** Taille de la police (px). */
   taille: number;
-  align?: "gauche" | "centre" | "droite";
+  /** `justifie` : chaque ligne d'un paragraphe (sauf la dernière) tendue à `largeur`, depuis `x`. */
+  align?: "gauche" | "centre" | "droite" | "justifie";
+  /** Avec `suite` : l'écart en plus entre ce bloc et le précédent (px), un blanc entre deux paragraphes. */
+  ecart?: number;
   /** Largeur maximale d'une ligne (px). */
   largeur: number;
   /** Nombre de lignes au plus avant de rapetisser ; ses retours « \n » comptent. */
@@ -64,6 +91,13 @@ export type Bloc = {
   /** En capitales (dans la langue). */
   capitales?: boolean;
   couleur?: string;
+  /** Un contour sous la lettre (ses textes TikTok blancs cerclés de noir) : sa couleur et son épaisseur (px). */
+  /** Le retrait (px) des lignes de suite d'une puce « • », et des lignes qui commencent par une tabulation. */
+  retrait?: number;
+  /** L'espacement des lettres (px, négatif pour serrer : son texte TikTok). */
+  espacement?: number;
+  contour?: string;
+  epaisseur?: number;
   textes: ParLangue;
 };
 /** Une photo de la banque de l'OS posée sur son blanc : le cadre [x, y, l, h] et le recadrage de la photo. */
@@ -139,17 +173,64 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, precedent: { y: numbe
   const max = b.lignes ?? texte.split("\n").length;
   let taille = b.taille;
   let ls: string[] = [];
+  let dx: number[] = [];
+  // `retrait` : ses puces à retrait suspendu, les lignes de suite d'une puce (et celles qui commencent par une tabulation) décalées de `retrait` px.
+  const decoupe = () => {
+    if (!b.retrait) {
+      ls = couper(ctx, texte, b.largeur);
+      dx = ls.map(() => 0);
+      return;
+    }
+    ls = [];
+    dx = [];
+    for (const par of texte.split("\n")) {
+      const suite = par.startsWith("\t");
+      const puce = /^\s*•/.test(par);
+      couper(ctx, par, b.largeur - (suite ? b.retrait : 0)).forEach((l, k) => {
+        ls.push(l);
+        dx.push(suite || (puce && k > 0) ? b.retrait! : 0);
+      });
+    }
+  };
+  ctx.letterSpacing = `${b.espacement ?? 0}px`;
   for (; taille >= b.taille * 0.6; taille -= 0.5) {
     ctx.font = police(b.police, taille);
-    ls = couper(ctx, texte, b.largeur);
-    if (ls.length <= max && ls.every((l) => ctx.measureText(l).width <= b.largeur)) break;
+    decoupe();
+    if (ls.length <= max && ls.every((l, i) => ctx.measureText(l).width + dx[i] <= b.largeur)) break;
   }
   ctx.font = police(b.police, taille);
   const pas = taille * (b.interligne ?? 0.95);
-  const y0 = b.suite && precedent ? precedent.y + Math.max(pas, precedent.pas) : (b.y ?? 0);
+  const y0 = b.suite && precedent ? precedent.y + Math.max(pas, precedent.pas) + (b.ecart ?? 0) : (b.y ?? 0);
   ctx.fillStyle = b.couleur ?? NOIR;
   ctx.textAlign = b.align === "centre" ? "center" : b.align === "droite" ? "right" : "left";
-  ls.forEach((l, i) => ctx.fillText(l, b.x, y0 + i * pas));
+  if (b.align === "justifie") {
+    // La dernière ligne de chaque paragraphe reste à gauche ; les autres sont tendues à `largeur`.
+    const fins = new Set<number>();
+    let n = 0;
+    for (const par of texte.split("\n")) {
+      n += couper(ctx, par, b.largeur).length;
+      fins.add(n - 1);
+    }
+    ls.forEach((l, i) => {
+      const mots = l.split(" ");
+      if (fins.has(i) || mots.length < 2) return ctx.fillText(l, b.x, y0 + i * pas);
+      const libre = (b.largeur - ctx.measureText(mots.join("")).width) / (mots.length - 1);
+      let x = b.x;
+      for (const m of mots) {
+        ctx.fillText(m, x, y0 + i * pas);
+        x += ctx.measureText(m).width + libre;
+      }
+    });
+  } else {
+    if (b.contour) {
+      ctx.strokeStyle = b.contour;
+      ctx.lineWidth = 2 * (b.epaisseur ?? 2);
+      ctx.lineJoin = "round";
+      ls.forEach((l, i) => ctx.strokeText(l, b.x + dx[i], y0 + i * pas));
+    }
+    ls.forEach((l, i) => ctx.fillText(l, b.x + dx[i], y0 + i * pas));
+  }
+  ctx.letterSpacing = "0px";
   return { y: y0 + (ls.length - 1) * pas, pas };
 }
 
@@ -243,14 +324,17 @@ async function carteCalyra(ctx: SKRSContext2D, c: NonNullable<Slide["calyra"]>, 
   ctx.restore();
 }
 
-/** Une slide rendue dans une langue : JPEG 1080 × 1922 (son format), sans métadonnées. */
+/** Une slide rendue dans une langue : JPEG 1080 de large à SON format (1080 × 1922 pour ses collages), sans métadonnées. */
 export async function rendreSlide(_post: Post, s: Slide, langue: string): Promise<Buffer> {
-  const c = createCanvas(L, H_SLIDE);
+  // Sa slide garde SON format (9:16, 4:5 ou carré : 1080 de large) ; la slide Calyra est en 9:16.
+  const fond = s.image !== "blanc" ? await loadImage(readFileSync(join(RACINE, s.fond ?? s.image))) : null;
+  const H = fond ? Math.round((fond.height * L) / fond.width) : H_SLIDE;
+  const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
   ctx.fillStyle = BLANC;
-  ctx.fillRect(0, 0, L, H_SLIDE);
-  if (s.image !== "blanc") ctx.drawImage(await loadImage(readFileSync(join(RACINE, s.fond ?? s.image))), 0, 0, L, H_SLIDE);
+  ctx.fillRect(0, 0, L, H);
+  if (fond) ctx.drawImage(fond, 0, 0, L, H);
   for (const p of s.photos ?? []) {
     const img = await loadImage(readFileSync(join(RACINE, p.src)));
     const [sx, sy, sl, sh] = p.recadrage ?? [0, 0, img.width, img.height];

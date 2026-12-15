@@ -16,7 +16,18 @@
   "nl": "10/10 skills voor wie zich overal bij verveelt",
   "pt-BR": "habilidades 10/10 pra quem enjoa de tudo",
   "sv": "10/10-färdigheter för dig som tröttnar på allt",
-  "sr": "10/10 veštine za one kojima sve brzo dosadi"
+  "sr": "10/10 veštine za one kojima sve brzo dosadi",
+  "bg": "10/10 умения за хора, на които всичко им омръзва",
+  "cs": "10/10 dovedností pro lidi, které všechno omrzí",
+  "el": "10/10 δεξιότητες για όσους βαριούνται τα πάντα",
+  "es-419": "10/10 habilidades para gente que se aburre de todo",
+  "fi": "10/10 taitoa ihmisille, joita kaikki kyllästyttää",
+  "fr": "10/10 compétences pour ceux qui se lassent de tout",
+  "hr": "10/10 vještina za ljude kojima sve dosadi",
+  "lt": "10/10 įgūdžių tiems, kam viskas atsibosta",
+  "lv": "10/10 prasmes tiem, kam viss apnīk",
+  "pl": "10/10 umiejętności dla ludzi, których wszystko nudzi",
+  "sk": "10/10 zručností pre ľudí, ktorých všetko omrzí"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -27,7 +38,18 @@
   "nl": "#skills #zelfontwikkeling #leren #hobbys",
   "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
   "sv": "#färdigheter #självutveckling #lärande #hobby",
-  "sr": "#veštine #samorazvoj #učenje #hobiji"
+  "sr": "#veštine #samorazvoj #učenje #hobiji",
+  "bg": "#ниша #умения #развитие #учене",
+  "cs": "#nika #dovednosti #seberozvoj #učení",
+  "el": "#niche #δεξιότητες #αυτοβελτίωση #μάθηση",
+  "es-419": "#nicho #habilidades #superación #aprender",
+  "fi": "#niche #taidot #itsensäkehittäminen #oppiminen",
+  "fr": "#niche #compétences #développementpersonnel #apprendre",
+  "hr": "#niša #vještine #samorazvoj #učenje",
+  "lt": "#niša #įgūdžiai #saviugda #mokymasis",
+  "lv": "#niša #prasmes #pašattīstība #mācības",
+  "pl": "#nisza #umiejętności #rozwój #nauka",
+  "sk": "#nika #zručnosti #sebarozvoj #učenie"
  },
  "musique": {
   "titre": "QUANTUM (Slowed) - PHNKR & dnvn & Phonk King",
@@ -81,6 +103,61 @@
     "titre": "10/10 veštine za one kojima sve brzo dosadi",
     "image": "images/cerveau-32.jpg",
     "legende": "(svaka za jedan vikend)"
+   },
+   "bg": {
+    "titre": "10/10 умения за хора, на които всичко им омръзва",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(по един уикенд всяко)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností pro lidi, které všechno omrzí",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(na každou jeden víkend)"
+   },
+   "el": {
+    "titre": "10/10 δεξιότητες για όσους βαριούνται τα πάντα",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(ένα σαββατοκύριακο η καθεμία)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades para gente que se aburre de todo",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(un fin de semana cada una)"
+   },
+   "fi": {
+    "titre": "10/10 taitoa ihmisille, joita kaikki kyllästyttää",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(yksi viikonloppu kuhunkin)"
+   },
+   "fr": {
+    "titre": "10/10 compétences pour ceux qui se lassent de tout",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(un week-end chacune)"
+   },
+   "hr": {
+    "titre": "10/10 vještina za ljude kojima sve dosadi",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(jedan vikend za svaku)"
+   },
+   "lt": {
+    "titre": "10/10 įgūdžių tiems, kam viskas atsibosta",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(po vieną savaitgalį)"
+   },
+   "lv": {
+    "titre": "10/10 prasmes tiem, kam viss apnīk",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(katrai viena nedēļas nogale)"
+   },
+   "pl": {
+    "titre": "10/10 umiejętności dla ludzi, których wszystko nudzi",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(jeden weekend na każdą)"
+   },
+   "sk": {
+    "titre": "10/10 zručností pre ľudí, ktorých všetko omrzí",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(na každú jeden víkend)"
    }
   },
   {
@@ -129,6 +206,61 @@
     "titre": "Žongliranje",
     "texte": "tri loptice, jedan vikend. studija iz 2004. pokazala je da tri meseca učenja žongliranja povećavaju sivu masu u delovima mozga koji prate pokret",
     "image": "images/objets/jonglage.png"
+   },
+   "bg": {
+    "titre": "Жонглиране",
+    "texte": "три топки, един уикенд. изследване от 2004 г. показва, че три месеца жонглиране увеличават сивото вещество в зоните на мозъка, които следят движението",
+    "image": "images/objets/jonglage.png"
+   },
+   "cs": {
+    "titre": "Žonglování",
+    "texte": "tři míčky, jeden víkend. studie z roku 2004 zjistila, že tři měsíce učení žonglování zvětšily šedou hmotu v oblastech mozku, které sledují pohyb",
+    "image": "images/objets/jonglage.png"
+   },
+   "el": {
+    "titre": "Ζογκλέρ",
+    "texte": "τρία μπαλάκια, ένα σαββατοκύριακο. μια μελέτη του 2004 βρήκε ότι τρεις μήνες ζογκλέρ αύξησαν τη φαιά ουσία σε περιοχές του εγκεφάλου που παρακολουθούν την κίνηση",
+    "image": "images/objets/jonglage.png"
+   },
+   "es-419": {
+    "titre": "Malabares",
+    "texte": "tres pelotas, un fin de semana. un estudio de 2004 encontró que tres meses aprendiendo malabares aumentaron la materia gris en zonas del cerebro que siguen el movimiento",
+    "image": "images/objets/jonglage.png"
+   },
+   "fi": {
+    "titre": "Jongleeraus",
+    "texte": "kolme palloa, yksi viikonloppu. vuoden 2004 tutkimuksessa kolme kuukautta jongleerauksen opettelua kasvatti harmaata ainetta liikettä seuraavilla aivoalueilla",
+    "image": "images/objets/jonglage.png"
+   },
+   "fr": {
+    "titre": "Jonglage",
+    "texte": "trois balles, un week-end. une étude de 2004 a montré que trois mois d'apprentissage du jonglage augmentaient la matière grise dans les zones du cerveau qui suivent le mouvement",
+    "image": "images/objets/jonglage.png"
+   },
+   "hr": {
+    "titre": "Žongliranje",
+    "texte": "tri loptice, jedan vikend. studija iz 2004. pokazala je da tri mjeseca učenja žongliranja povećavaju sivu tvar u dijelovima mozga koji prate pokret",
+    "image": "images/objets/jonglage.png"
+   },
+   "lt": {
+    "titre": "Žongliravimas",
+    "texte": "trys kamuoliukai, vienas savaitgalis. 2004 m. tyrimas parodė, kad trys mėnesiai žongliravimo padidino pilkąją medžiagą smegenų srityse, kurios seka judesį",
+    "image": "images/objets/jonglage.png"
+   },
+   "lv": {
+    "titre": "Žonglēšana",
+    "texte": "trīs bumbiņas, viena nedēļas nogale. 2004. gada pētījumā trīs mēneši žonglēšanas palielināja pelēko vielu smadzeņu zonās, kas seko kustībai",
+    "image": "images/objets/jonglage.png"
+   },
+   "pl": {
+    "titre": "Żonglowanie",
+    "texte": "trzy piłki, jeden weekend. badanie z 2004 roku wykazało, że trzy miesiące nauki żonglowania zwiększyły istotę szarą w obszarach mózgu śledzących ruch",
+    "image": "images/objets/jonglage.png"
+   },
+   "sk": {
+    "titre": "Žonglovanie",
+    "texte": "tri loptičky, jeden víkend. štúdia z roku 2004 zistila, že tri mesiace učenia žonglovania zväčšili šedú hmotu v oblastiach mozgu, ktoré sledujú pohyb",
+    "image": "images/objets/jonglage.png"
    }
   },
   {
@@ -176,6 +308,61 @@
    "sr": {
     "titre": "Morzeova azbuka",
     "texte": "26 slova od tačaka i crta. sos je tri kratka, tri duga, tri kratka. uči je po zvuku, ne po izgledu, i čitaćeš je za nedelju dana",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "bg": {
+    "titre": "Морзова азбука",
+    "texte": "26 букви от точки и тирета. sos е три къси, три дълги, три къси. учи я на слух, не с очи, и до седмица ще я четеш",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "cs": {
+    "titre": "Morseovka",
+    "texte": "26 písmen z teček a čárek. sos jsou tři krátké, tři dlouhé, tři krátké. uč se ji podle zvuku, ne očima, a do týdne ji budeš číst",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "el": {
+    "titre": "Κώδικας μορς",
+    "texte": "26 γράμματα από τελείες και παύλες. το sos είναι τρία σύντομα, τρία μακριά, τρία σύντομα. μάθε τον από τον ήχο, όχι με τα μάτια, και σε μια βδομάδα θα τον διαβάζεις",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "es-419": {
+    "titre": "Código morse",
+    "texte": "26 letras de puntos y rayas. sos es tres cortos, tres largos, tres cortos. apréndelo por el sonido, no por la vista, y en una semana lo vas a leer",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "fi": {
+    "titre": "Morsekoodi",
+    "texte": "26 kirjainta pisteistä ja viivoista. sos on kolme lyhyttä, kolme pitkää, kolme lyhyttä. opettele se korvalla, ei silmällä, niin luet sitä viikossa",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "fr": {
+    "titre": "Le morse",
+    "texte": "26 lettres en points et en traits. sos, c'est trois courts, trois longs, trois courts. apprends-le à l'oreille, pas à l'œil, et tu le liras en une semaine",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "hr": {
+    "titre": "Morseov kod",
+    "texte": "26 slova od točkica i crtica. sos je tri kratka, tri duga, tri kratka. uči ga po zvuku, ne očima, i za tjedan dana ćeš ga čitati",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "lt": {
+    "titre": "Morzės abėcėlė",
+    "texte": "26 raidės iš taškų ir brūkšnių. sos yra trys trumpi, trys ilgi, trys trumpi. mokykis iš garso, ne akimis, ir per savaitę ją skaitysi",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "lv": {
+    "titre": "Morzes ābece",
+    "texte": "26 burti no punktiem un svītrām. sos ir trīs īsi, trīs gari, trīs īsi. mācies to pēc skaņas, ne ar acīm, un nedēļas laikā to lasīsi",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "pl": {
+    "titre": "Alfabet morse'a",
+    "texte": "26 liter z kropek i kresek. sos to trzy krótkie, trzy długie, trzy krótkie. ucz się go ze słuchu, nie wzrokiem, a w tydzień będziesz go czytać",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "sk": {
+    "titre": "Morzeovka",
+    "texte": "26 písmen z bodiek a čiarok. sos sú tri krátke, tri dlhé, tri krátke. uč sa ju podľa zvuku, nie očami, a do týždňa ju budeš čítať",
     "image": "images/objets/manipulateur-morse.png"
    }
   },
@@ -226,6 +413,61 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. nikad ista tema dva dana zaredom",
     "telephone": "accueil"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "това отварям вместо да скролвам: един урок, един куиз, готово. никога една и съща тема два дни поред",
+    "telephone": "accueil"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. nikdy stejné téma dva dny po sobě",
+    "telephone": "accueil"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. ποτέ το ίδιο θέμα δύο μέρες στη σειρά",
+    "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. nunca el mismo tema dos días seguidos",
+    "telephone": "accueil"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "tämän avaan scrollaamisen sijaan: yksi oppitunti, yksi visa, valmis. ei koskaan samaa aihetta kahtena päivänä peräkkäin",
+    "telephone": "accueil"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. jamais le même sujet deux jours de suite",
+    "telephone": "accueil"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ovo otvaram umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. nikad ista tema dva dana zaredom",
+    "telephone": "accueil"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "tai atsidarau vietoj naršymo: viena pamoka, viena viktorina, ir viskas. niekada ta pati tema dvi dienas iš eilės",
+    "telephone": "accueil"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "to atveru skrollēšanas vietā: viena nodarbība, viens tests, gatavs. nekad viena tēma divas dienas pēc kārtas",
+    "telephone": "accueil"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "to otwieram zamiast scrollować: jedna lekcja, jeden quiz, koniec. nigdy ten sam temat dwa dni z rzędu",
+    "telephone": "accueil"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. nikdy rovnaká téma dva dni po sebe",
+    "telephone": "accueil"
    }
   },
   {
@@ -274,6 +516,61 @@
     "titre": "Kucanje naslepo",
     "texte": "mala ispupčenja na f i j postoje da bi prsti našli svoje mesto bez gledanja. nekoliko nedelja vežbe i više nikad nećeš gledati u tastaturu",
     "image": "images/objets/machine-ecrire.png"
+   },
+   "bg": {
+    "titre": "Слепо писане",
+    "texte": "малките издатини на f и j са там, за да намират пръстите мястото си, без да гледаш. няколко седмици упражнения и вече няма да гледаш клавишите",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "cs": {
+    "titre": "Psaní všemi deseti",
+    "texte": "malé výstupky na f a j tam jsou, aby prsty našly místo bez dívání. pár týdnů cviku a na klávesy už se nepodíváš",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "el": {
+    "titre": "Τυφλό σύστημα",
+    "texte": "τα μικρά εξογκώματα στο f και στο j υπάρχουν για να βρίσκουν τα δάχτυλα τη θέση τους χωρίς να κοιτάς. λίγες βδομάδες εξάσκηση και δεν θα ξανακοιτάξεις τα πλήκτρα",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "es-419": {
+    "titre": "Mecanografía",
+    "texte": "los relieves de la f y la j están para que tus dedos encuentren su lugar sin mirar. unas semanas de práctica y no vuelves a mirar las teclas",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "fi": {
+    "titre": "Kymmensormijärjestelmä",
+    "texte": "f- ja j-näppäinten pienet kohoumat auttavat sormia löytämään paikkansa katsomatta. muutama viikko harjoitusta, etkä enää katso näppäimiä",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "fr": {
+    "titre": "Taper sans regarder",
+    "texte": "les petits reliefs sur f et j servent à tes doigts à retrouver leur place sans regarder. quelques semaines d'entraînement et tu ne regardes plus jamais le clavier",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "hr": {
+    "titre": "Slijepo tipkanje",
+    "texte": "mala izbočenja na f i j tu su da prsti nađu mjesto bez gledanja. nekoliko tjedana vježbe i više nikad nećeš gledati tipke",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "lt": {
+    "titre": "Aklasis rašymas",
+    "texte": "maži iškilimai ant f ir j skirti tam, kad pirštai rastų vietą nežiūrint. kelios savaitės praktikos ir į klavišus nebežiūrėsi",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "lv": {
+    "titre": "Aklā rakstīšana",
+    "texte": "mazie izciļņi uz f un j ir tur, lai pirksti atrastu vietu bez skatīšanās. dažas nedēļas treniņa, un uz taustiņiem vairs neskatīsies",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "pl": {
+    "titre": "Pisanie bezwzrokowe",
+    "texte": "małe wypustki na f i j są po to, żeby palce znalazły miejsce bez patrzenia. kilka tygodni ćwiczeń i nie spojrzysz już na klawisze",
+    "image": "images/objets/machine-ecrire.png"
+   },
+   "sk": {
+    "titre": "Písanie všetkými desiatimi",
+    "texte": "malé výstupky na f a j sú tam, aby prsty našli miesto bez pozerania. pár týždňov cviku a na klávesy sa už nepozrieš",
+    "image": "images/objets/machine-ecrire.png"
    }
   },
   {
@@ -321,6 +618,61 @@
    "sr": {
     "titre": "Skiciranje",
     "texte": "crtaj jedan pravi predmet svaki dan 30 dana. ne učiš da crtaš, učiš da gledaš",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "bg": {
+    "titre": "Скициране",
+    "texte": "рисувай по един истински предмет всеки ден 30 дни. не се учиш да рисуваш, учиш се да виждаш",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "cs": {
+    "titre": "Skicování",
+    "texte": "nakresli jeden skutečný předmět každý den po 30 dní. neučíš se kreslit, učíš se vidět",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "el": {
+    "titre": "Σκίτσο",
+    "texte": "ζωγράφιζε ένα πραγματικό αντικείμενο κάθε μέρα για 30 μέρες. δεν μαθαίνεις να ζωγραφίζεις, μαθαίνεις να βλέπεις",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "es-419": {
+    "titre": "Dibujo rápido",
+    "texte": "dibuja un objeto real cada día durante 30 días. no estás aprendiendo a dibujar, estás aprendiendo a ver",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "fi": {
+    "titre": "Luonnostelu",
+    "texte": "piirrä yksi oikea esine joka päivä 30 päivän ajan. et opettele piirtämään, opettelet näkemään",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "fr": {
+    "titre": "Le croquis",
+    "texte": "dessine un vrai objet chaque jour pendant 30 jours. tu n'apprends pas à dessiner, tu apprends à voir",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "hr": {
+    "titre": "Skiciranje",
+    "texte": "nacrtaj jedan stvarni predmet svaki dan 30 dana. ne učiš crtati, učiš gledati",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "lt": {
+    "titre": "Eskizai",
+    "texte": "kasdien 30 dienų nupiešk po vieną tikrą daiktą. mokaisi ne piešti, o matyti",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "lv": {
+    "titre": "Skicēšana",
+    "texte": "zīmē vienu īstu priekšmetu katru dienu 30 dienas. tu nemācies zīmēt, tu mācies redzēt",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "pl": {
+    "titre": "Szkicowanie",
+    "texte": "rysuj jeden prawdziwy przedmiot dziennie przez 30 dni. nie uczysz się rysować, uczysz się widzieć",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "sk": {
+    "titre": "Skicovanie",
+    "texte": "nakresli jeden skutočný predmet každý deň počas 30 dní. neučíš sa kresliť, učíš sa vidieť",
     "image": "images/objets/carnet-croquis.png"
    }
   }

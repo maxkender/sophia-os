@@ -162,7 +162,26 @@ affichée.
    langues ; le 11/12 **df-007** à **df-009** (@fit.zone86 : « Gaining
    weight? » 2,1 M, « 15 days weight loss challenge » 1,2 M, « 30 days, 30
    weight loss tips — Day 3 » 493 k) et **df-010** (« Signs your Belly isn't
-   Fat », 79 k). Puis la liste de `npm run boite`.
+   Fat », 79 k) ; le 12/12 **df-011** (@fit.zone86 « Best foods to eat for
+   weight loss », 266 k), **df-012** (« Debloat Breakfast Ideas »), **df-013**
+   (« 6 Foods That Reduce Bloating ») et **df-014** (« Post-Meal Debloat
+   Habits ») ; le 13/12 **df-015** (@fit.zone86 « Food Comparison », 201 k ;
+   son beurre à « 218 calories » pour 100 g corrigé à 717), **df-016**
+   (« Why Your Stomach Expands ») et **df-017** (« Night Habits That Cause
+   Bloating ») ; le 14/12 **df-018** (« Types of Bloating »), **df-019**
+   (« Worst Drinks for Bloating », 34,8 k) et **df-020** (« Hormonal Bloating
+   Signs », 32,5 k). Puis la liste de `npm run boite`.
+   Une zone de `effacer.zones` s'écrit [x, y, largeur, hauteur] (pas x1, y1) :
+   trop haute, elle efface le haut de son illustration (vu sur df-020).
+   **Ses posts à 2 slides** (@fit.zone86 « Reasons why you're not losing
+   weight » 182 k, « Exercises for a Flat Stomach » 139 k) : avec la slide
+   Calyra ils n'en font que 3, sous le minimum de 4 de `npm run livrer` ;
+   ils restent dans la liste, passés (la décision est au chef des podz :
+   les accepter à 3 slides, ou non).
+   Ses illustrations trop larges pour `effacer.tout` : `effacer.telea`
+   (TELEA d'OpenCV) les vide, la carte Calyra posée par-dessus les couvre
+   (df-011). Un bloc centré qui s'élargit dans une langue longue glisse
+   tout seul pour rester dans la slide.
    **@fit.zone86** (2e compte modèle, ajouté le 10/12) : ses slides sont
    carrées, en 4:5 ou en 1080 × 1398 ; `npm run source` garde leur format
    (1080 de large) et le rendu aussi. Son texte se refait en style `blocs`

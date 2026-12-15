@@ -1,0 +1,2399 @@
+{
+ "id": "mx-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+  "vues": 36000,
+  "publie_le": "2026-12-09",
+  "accroche": "HOW YOUR FACE CHANGES WITH COLOUR (And what colour you should wear more)"
+ },
+ "papier": "images/source/7717370060385357078/papier.jpg",
+ "titre": {
+  "en": "How your face changes with colour",
+  "hu": "Így változik az arcod a színekkel",
+  "sr": "Kako se lice menja sa bojom",
+  "it": "Come cambia il tuo viso con il colore",
+  "pt-BR": "Como seu rosto muda com a cor",
+  "tr": "Yüzün renkle nasıl değişir",
+  "de": "So verändert Farbe dein Gesicht"
+ },
+ "legendes": {
+  "en": "And what colour you should wear more 🎨 #mensstyle #colour #glowup #selfimprovement #outfit",
+  "hu": "És milyen színt hordj többet 🎨 #ferfistilus #szinek #glowup #onfejlesztes #outfit",
+  "sr": "I koju boju treba više da nosiš 🎨 #muskistil #boje #glowup #samorazvoj #outfit",
+  "it": "E che colore dovresti indossare di più 🎨 #stileuomo #colori #glowup #crescitapersonale #outfit",
+  "pt-BR": "E que cor você deveria usar mais 🎨 #estilomasculino #cores #glowup #autocuidado #outfit",
+  "tr": "Ve hangi rengi daha çok giymelisin 🎨 #erkekstili #renkler #glowup #kişiselgelişim #kombin",
+  "de": "Und welche Farbe du öfter tragen solltest 🎨 #maennerstil #farben #glowup #selbstverbesserung #outfit"
+ },
+ "musique": {
+  "titre": "original lyd",
+  "url": "https://www.tiktok.com/music/original-lyd-7708374740277398295"
+ },
+ "notes": "Son post du 09/12 (36 k vues), 6 slides : couverture, BLACK, WHITE, RED, NAVY (ses cinq visages notés, son paragraphe, son tableau Suits / Avoid / Signals), fin. Le point Calyra est AJOUTÉ en 5e, après RED, sur son papier recomposé, dans le gabarit de ses couleurs (« ORANGE », « the colour you eat, not wear », la vraie capture de l'appli à la place des visages, SANS logo ni nom de l'appli, sans célébrité ; son tableau Eat / Why / Track ; ses filets et sa flèche repris de sa slide 2 ; sa slide RED dit « SLIDE FOR ORANGE »). Ses notes /10 gardées telles quelles. Sa fin « DM me SKOOL … community » (pub de sa communauté) retirée. Tableaux en Arimo Regular (OFL), son « rated for… » en Arimo Italic.",
+ "images": {
+  "images/source/7717370060385357078/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slide": 1
+  },
+  "images/source/7717370060385357078/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slide": 2
+  },
+  "images/source/7717370060385357078/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slide": 3
+  },
+  "images/source/7717370060385357078/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slide": 4
+  },
+  "images/source/7717370060385357078/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slide": 5
+  },
+  "images/source/7717370060385357078/6.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slide": 6
+  },
+  "images/source/7717370060385357078/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7717370060385357078",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717370060385357078/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      110,
+      248,
+      860,
+      492
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      120,
+      756,
+      820,
+      115
+     ]
+    },
+    {
+     "id": "e_sl",
+     "type": "efface",
+     "box": [
+      300,
+      1680,
+      480,
+      90
+     ],
+     "efface": "masque",
+     "teinte": "clair"
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      254,
+      960,
+      500
+     ],
+     "taille": 158,
+     "espace": 0.04,
+     "pas": 1.16,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      762,
+      960,
+      120
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.21,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "sl",
+     "type": "blanc",
+     "box": [
+      260,
+      1698,
+      560,
+      56
+     ],
+     "taille": 51,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "blanc"
+    }
+   ],
+   "en": {
+    "t": "HOW YOUR FACE\nCHANGES WITH\n*COLOUR*",
+    "s": "(And what colour you should\nwear more)",
+    "sl": "slide to learn →",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY VÁLTOZIK\nAZ ARCOD A\n*SZÍNEKKEL*",
+    "s": "(És milyen színt hordj\ntöbbet)",
+    "sl": "lapozz tovább →",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO SE LICE\nMENJA SA\n*BOJOM*",
+    "s": "(I koju boju treba više\nda nosiš)",
+    "sl": "prevuci dalje →",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME CAMBIA\nIL TUO VISO\nCON IL *COLORE*",
+    "s": "(E che colore dovresti\nindossare di più)",
+    "sl": "scorri e scopri →",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO SEU ROSTO\nMUDA COM A\n*COR*",
+    "s": "(E que cor você deveria\nusar mais)",
+    "sl": "arraste e veja →",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜN RENKLE\nNASIL\n*DEĞİŞİR*",
+    "s": "(Ve hangi rengi daha çok\ngiymelisin)",
+    "sl": "kaydır ve öğren →",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO VERÄNDERT\nFARBE DEIN\n*GESICHT*",
+    "s": "(Und welche Farbe du öfter\ntragen solltest)",
+    "sl": "wisch weiter →",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717370060385357078/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      370,
+      236,
+      345,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      296,
+      400,
+      488,
+      34
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      88,
+      772,
+      904,
+      258
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      90,
+      1070,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      90,
+      1260,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      90,
+      1450,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      150,
+      1640,
+      660,
+      62
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      243,
+      960,
+      130
+     ],
+     "taille": 153,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "it",
+     "type": "italique",
+     "box": [
+      60,
+      404,
+      960,
+      40
+     ],
+     "taille": 30,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      100,
+      779,
+      880,
+      250
+     ],
+     "taille": 41,
+     "espace": 0.07,
+     "pas": 1.27,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    },
+    {
+     "id": "l1",
+     "type": "cellule",
+     "box": [
+      97,
+      1077,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "vert"
+    },
+    {
+     "id": "v1",
+     "type": "cellule",
+     "box": [
+      301,
+      1077,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l2",
+     "type": "cellule",
+     "box": [
+      97,
+      1267,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "rouge"
+    },
+    {
+     "id": "v2",
+     "type": "cellule",
+     "box": [
+      301,
+      1267,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l3",
+     "type": "cellule",
+     "box": [
+      97,
+      1457,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "v3",
+     "type": "cellule",
+     "box": [
+      301,
+      1457,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "BLACK",
+    "it": "rated for contrast on each skin tone",
+    "p": "Black reflects almost no light under your chin, so pale skin can look *drained*. On tanned or darker skin, the same contrast gives a ~sharper jaw~ and brighter eyes.",
+    "l1": "Suits",
+    "v1": "Tan, olive and deep skin. Strong contrast sharpens features.",
+    "l2": "Avoid",
+    "v2": "Very fair or tired skin. It drains colour from the face.",
+    "l3": "Signals",
+    "v3": "Authority and formality. Reads serious, never casual.",
+    "f": "SLIDE TO SEE WHITE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "FEKETE",
+    "it": "kontraszt szerint értékelve minden bőrtónuson",
+    "p": "A fekete alig ver fényt az állad alá, így a sápadt bőr *fakónak* tűnhet. Barna vagy sötét bőrön ugyanez a kontraszt ~élesebb állkapcsot~ és élénkebb szemet ad.",
+    "l1": "Illik",
+    "v1": "Barna, olíva és sötét bőr. Az erős kontraszt kiemeli a vonásokat.",
+    "l2": "Kerüld",
+    "v2": "Nagyon világos vagy fáradt bőr. Kiszívja a színt az arcból.",
+    "l3": "Üzenet",
+    "v3": "Tekintély és formalitás. Komoly, sosem laza.",
+    "f": "LAPOZZ: FEHÉR",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "CRNA",
+    "it": "ocenjeno po kontrastu za svaki ton kože",
+    "p": "Crna skoro ne odbija svetlo ispod brade, pa bleda koža može da deluje *iscrpljeno*. Na preplanuloj ili tamnijoj koži isti kontrast daje ~oštriju vilicu~ i svetlije oči.",
+    "l1": "Pristaje",
+    "v1": "Preplanula, maslinasta i tamna koža. Jak kontrast izoštrava crte.",
+    "l2": "Izbegni",
+    "v2": "Vrlo svetla ili umorna koža. Izvlači boju iz lica.",
+    "l3": "Poruka",
+    "v3": "Autoritet i formalnost. Deluje ozbiljno, nikad ležerno.",
+    "f": "PREVUCI ZA BELU",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "NERO",
+    "it": "voto sul contrasto per ogni tono di pelle",
+    "p": "Il nero non riflette quasi luce sotto il mento: la pelle chiara può sembrare *spenta*. Sulla pelle abbronzata o scura dà una ~mascella più netta~ e occhi più luminosi.",
+    "l1": "Ideale",
+    "v1": "Pelle abbronzata, olivastra e scura. Il contrasto definisce i tratti.",
+    "l2": "Evita",
+    "v2": "Pelle molto chiara o stanca. Toglie colore al viso.",
+    "l3": "Segnale",
+    "v3": "Autorità e formalità. Serio, mai casual.",
+    "f": "SCORRI PER IL BIANCO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "PRETO",
+    "it": "nota de contraste para cada tom de pele",
+    "p": "O preto quase não reflete luz sob o queixo: a pele clara pode parecer *abatida*. Na pele morena ou escura, dá um ~maxilar mais marcado~ e olhos mais vivos.",
+    "l1": "Combina",
+    "v1": "Pele morena, oliva e escura. O contraste marca os traços.",
+    "l2": "Evite",
+    "v2": "Pele muito clara ou cansada. Tira a cor do rosto.",
+    "l3": "Passa",
+    "v3": "Autoridade e formalidade. Sério, nunca casual.",
+    "f": "ARRASTE PARA O BRANCO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SİYAH",
+    "it": "her ten rengi için kontrasta göre puan",
+    "p": "Siyah çenenin altına neredeyse hiç ışık yansıtmaz, bu yüzden açık ten *solgun* görünebilir. Bronz ya da koyu tende aynı kontrast ~daha keskin bir çene~ ve daha parlak gözler verir.",
+    "l1": "Uyar",
+    "v1": "Bronz, buğday ve koyu ten. Güçlü kontrast hatları keskinleştirir.",
+    "l2": "Kaçın",
+    "v2": "Çok açık ya da yorgun ten. Yüzün rengini çeker.",
+    "l3": "Mesaj",
+    "v3": "Otorite ve resmiyet. Ciddi, asla rahat değil.",
+    "f": "BEYAZ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SCHWARZ",
+    "it": "Kontrast-Wertung für jeden Hautton",
+    "p": "Schwarz wirft fast kein Licht unter dein Kinn, so kann helle Haut *fahl* wirken. Auf gebräunter oder dunkler Haut gibt der gleiche Kontrast einen ~schärferen Kiefer~ und hellere Augen.",
+    "l1": "Passt",
+    "v1": "Gebräunte, olive und dunkle Haut. Kontrast schärft die Züge.",
+    "l2": "Meide",
+    "v2": "Sehr helle oder müde Haut. Es zieht Farbe aus dem Gesicht.",
+    "l3": "Wirkung",
+    "v3": "Autorität und Förmlichkeit. Wirkt ernst, nie lässig.",
+    "f": "WISCH WEITER ZU WEISS",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717370060385357078/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      296,
+      400,
+      488,
+      34
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      88,
+      772,
+      904,
+      258
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      90,
+      1070,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      90,
+      1260,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      90,
+      1450,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      150,
+      1640,
+      660,
+      62
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "e_t",
+     "type": "efface",
+     "box": [
+      332,
+      246,
+      418,
+      136
+     ],
+     "efface": "masque",
+     "teinte": "clair"
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      330,
+      262,
+      420,
+      120
+     ],
+     "taille": 130,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "blanc"
+    },
+    {
+     "id": "it",
+     "type": "italique",
+     "box": [
+      60,
+      404,
+      960,
+      40
+     ],
+     "taille": 30,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      100,
+      779,
+      880,
+      250
+     ],
+     "taille": 41,
+     "espace": 0.07,
+     "pas": 1.27,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    },
+    {
+     "id": "l1",
+     "type": "cellule",
+     "box": [
+      97,
+      1077,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "vert"
+    },
+    {
+     "id": "v1",
+     "type": "cellule",
+     "box": [
+      301,
+      1077,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l2",
+     "type": "cellule",
+     "box": [
+      97,
+      1267,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "rouge"
+    },
+    {
+     "id": "v2",
+     "type": "cellule",
+     "box": [
+      301,
+      1267,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l3",
+     "type": "cellule",
+     "box": [
+      97,
+      1457,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "v3",
+     "type": "cellule",
+     "box": [
+      301,
+      1457,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "WHITE",
+    "it": "rated for contrast on each skin tone",
+    "p": "White bounces light up under your face, so pale skin can look *washed out*. On tanned or olive skin it gives a ~warmer glow~ and fills eye shadows.",
+    "l1": "Suits",
+    "v1": "Tan and deep skin. The contrast makes skin look richer.",
+    "l2": "Avoid",
+    "v2": "Very pale skin. It can wash you out.",
+    "l3": "Signals",
+    "v3": "Clean, open, approachable. Reads fresh and trustworthy.",
+    "f": "SLIDE TO SEE RED",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "FEHÉR",
+    "it": "kontraszt szerint értékelve minden bőrtónuson",
+    "p": "A fehér fényt ver vissza az arcodra, így a sápadt bőr *fakónak* tűnhet. Barna vagy olíva bőrön ~melegebb ragyogást~ ad, és kitölti a szem alatti árnyékot.",
+    "l1": "Illik",
+    "v1": "Barna és sötét bőr. A kontraszt gazdagabbá teszi a bőrt.",
+    "l2": "Kerüld",
+    "v2": "Nagyon sápadt bőr. Kifakíthat.",
+    "l3": "Üzenet",
+    "v3": "Tiszta, nyitott, barátságos. Friss és megbízható.",
+    "f": "LAPOZZ: PIROS",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "BELA",
+    "it": "ocenjeno po kontrastu za svaki ton kože",
+    "p": "Bela odbija svetlo nagore ka licu, pa bleda koža može da deluje *isprano*. Na preplanuloj ili maslinastoj koži daje ~topliji sjaj~ i popunjava senke ispod očiju.",
+    "l1": "Pristaje",
+    "v1": "Preplanula i tamna koža. Kontrast čini kožu bogatijom.",
+    "l2": "Izbegni",
+    "v2": "Vrlo bleda koža. Može da te ispere.",
+    "l3": "Poruka",
+    "v3": "Čisto, otvoreno, pristupačno. Sveže i pouzdano.",
+    "f": "PREVUCI ZA CRVENU",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "BIANCO",
+    "it": "voto sul contrasto per ogni tono di pelle",
+    "p": "Il bianco rimanda luce verso il viso, così la pelle chiara può sembrare *slavata*. Sulla pelle abbronzata o olivastra dà un ~colorito più caldo~ e schiarisce le occhiaie.",
+    "l1": "Ideale",
+    "v1": "Pelle abbronzata e scura. Il contrasto la rende più ricca.",
+    "l2": "Evita",
+    "v2": "Pelle molto pallida. Può sbiadirti.",
+    "l3": "Segnale",
+    "v3": "Pulito, aperto, alla mano. Fresco e affidabile.",
+    "f": "SCORRI PER IL ROSSO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "BRANCO",
+    "it": "nota de contraste para cada tom de pele",
+    "p": "O branco joga luz para cima no rosto, então a pele clara pode parecer *apagada*. Na pele bronzeada ou oliva dá um ~brilho mais quente~ e clareia as olheiras.",
+    "l1": "Combina",
+    "v1": "Pele morena e escura. O contraste deixa a pele mais rica.",
+    "l2": "Evite",
+    "v2": "Pele muito pálida. Pode te apagar.",
+    "l3": "Passa",
+    "v3": "Limpo, aberto, acessível. Fresco e confiável.",
+    "f": "ARRASTE PARA O VERMELHO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "BEYAZ",
+    "it": "her ten rengi için kontrasta göre puan",
+    "p": "Beyaz ışığı yüzüne doğru yansıtır, bu yüzden açık ten *soluk* görünebilir. Bronz ya da buğday tende ~daha sıcak bir ışıltı~ verir ve göz altı gölgelerini doldurur.",
+    "l1": "Uyar",
+    "v1": "Bronz ve koyu ten. Kontrast teni daha canlı gösterir.",
+    "l2": "Kaçın",
+    "v2": "Çok solgun ten. Seni soldurabilir.",
+    "l3": "Mesaj",
+    "v3": "Temiz, açık, samimi. Taze ve güvenilir.",
+    "f": "KIRMIZI İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WEISS",
+    "it": "Kontrast-Wertung für jeden Hautton",
+    "p": "Weiß wirft Licht ins Gesicht, so kann helle Haut *blass* wirken. Auf gebräunter oder oliver Haut gibt es einen ~wärmeren Glow~ und hellt Augenschatten auf.",
+    "l1": "Passt",
+    "v1": "Gebräunte und dunkle Haut. Der Kontrast lässt sie satter wirken.",
+    "l2": "Meide",
+    "v2": "Sehr blasse Haut. Es kann dich verwaschen.",
+    "l3": "Wirkung",
+    "v3": "Sauber, offen, nahbar. Frisch und vertrauenswürdig.",
+    "f": "WISCH WEITER ZU ROT",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717370060385357078/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      370,
+      236,
+      345,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      296,
+      400,
+      488,
+      34
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      88,
+      772,
+      904,
+      258
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      90,
+      1070,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      90,
+      1260,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      90,
+      1450,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      150,
+      1640,
+      660,
+      62
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      243,
+      960,
+      130
+     ],
+     "taille": 153,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "rouge"
+    },
+    {
+     "id": "it",
+     "type": "italique",
+     "box": [
+      60,
+      404,
+      960,
+      40
+     ],
+     "taille": 30,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      100,
+      779,
+      880,
+      250
+     ],
+     "taille": 41,
+     "espace": 0.07,
+     "pas": 1.27,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    },
+    {
+     "id": "l1",
+     "type": "cellule",
+     "box": [
+      97,
+      1077,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "vert"
+    },
+    {
+     "id": "v1",
+     "type": "cellule",
+     "box": [
+      301,
+      1077,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l2",
+     "type": "cellule",
+     "box": [
+      97,
+      1267,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "rouge"
+    },
+    {
+     "id": "v2",
+     "type": "cellule",
+     "box": [
+      301,
+      1267,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l3",
+     "type": "cellule",
+     "box": [
+      97,
+      1457,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "v3",
+     "type": "cellule",
+     "box": [
+      301,
+      1457,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "RED",
+    "it": "rated for contrast on each skin tone",
+    "p": "Red sits close to the colour of blood in your skin, so it can exaggerate *redness*. On tanned or olive skin it lifts colour and looks ~healthier~. The effect is small.",
+    "l1": "Suits",
+    "v1": "Olive, tan and deep skin. It lifts colour into the face.",
+    "l2": "Avoid",
+    "v2": "Fair or ruddy skin. It exaggerates redness.",
+    "l3": "Signals",
+    "v3": "Energy, confidence, attraction. Reads as bold, even aggressive.",
+    "f": "SLIDE FOR ORANGE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "PIROS",
+    "it": "kontraszt szerint értékelve minden bőrtónuson",
+    "p": "A piros közel áll a bőrödben lévő vér színéhez, így felnagyíthatja a *pirosságot*. Barna vagy olíva bőrön színt ad, és ~egészségesebbnek~ hat. A hatás kicsi.",
+    "l1": "Illik",
+    "v1": "Olíva, barna és sötét bőr. Színt visz az arcba.",
+    "l2": "Kerüld",
+    "v2": "Világos vagy pirospozsgás bőr. Felnagyítja a pirosságot.",
+    "l3": "Üzenet",
+    "v3": "Energia, magabiztosság, vonzerő. Merész, akár agresszív.",
+    "f": "LAPOZZ: NARANCS",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "CRVENA",
+    "it": "ocenjeno po kontrastu za svaki ton kože",
+    "p": "Crvena je blizu boje krvi u koži, pa može da pojača *crvenilo*. Na preplanuloj ili maslinastoj koži podiže boju i deluje ~zdravije~. Efekat je mali.",
+    "l1": "Pristaje",
+    "v1": "Maslinasta, preplanula i tamna koža. Unosi boju u lice.",
+    "l2": "Izbegni",
+    "v2": "Svetla ili rumena koža. Pojačava crvenilo.",
+    "l3": "Poruka",
+    "v3": "Energija, samopouzdanje, privlačnost. Smelo, čak agresivno.",
+    "f": "PREVUCI ZA NARANDŽASTU",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "ROSSO",
+    "it": "voto sul contrasto per ogni tono di pelle",
+    "p": "Il rosso è vicino al colore del sangue nella pelle, così può accentuare il *rossore*. Sulla pelle abbronzata o olivastra ravviva il colorito e sembra ~più sano~. L'effetto è piccolo.",
+    "l1": "Ideale",
+    "v1": "Pelle olivastra, abbronzata e scura. Porta colore al viso.",
+    "l2": "Evita",
+    "v2": "Pelle chiara o arrossata. Accentua il rossore.",
+    "l3": "Segnale",
+    "v3": "Energia, sicurezza, attrazione. Audace, persino aggressivo.",
+    "f": "SCORRI PER L'ARANCIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "VERMELHO",
+    "it": "nota de contraste para cada tom de pele",
+    "p": "O vermelho fica perto da cor do sangue na pele, então pode exagerar a *vermelhidão*. Na pele bronzeada ou oliva ele dá cor e parece ~mais saudável~. O efeito é pequeno.",
+    "l1": "Combina",
+    "v1": "Pele oliva, morena e escura. Leva cor ao rosto.",
+    "l2": "Evite",
+    "v2": "Pele clara ou avermelhada. Exagera a vermelhidão.",
+    "l3": "Passa",
+    "v3": "Energia, confiança, atração. Ousado, até agressivo.",
+    "f": "ARRASTE PARA O LARANJA",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KIRMIZI",
+    "it": "her ten rengi için kontrasta göre puan",
+    "p": "Kırmızı tendeki kanın rengine yakındır, bu yüzden *kızarıklığı* abartabilir. Bronz ya da buğday tende renk katar ve ~daha sağlıklı~ görünür. Etkisi küçüktür.",
+    "l1": "Uyar",
+    "v1": "Buğday, bronz ve koyu ten. Yüze renk katar.",
+    "l2": "Kaçın",
+    "v2": "Açık ya da kırmızımsı ten. Kızarıklığı abartır.",
+    "l3": "Mesaj",
+    "v3": "Enerji, özgüven, çekicilik. Cesur, hatta agresif.",
+    "f": "TURUNCU İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ROT",
+    "it": "Kontrast-Wertung für jeden Hautton",
+    "p": "Rot liegt nah an der Farbe des Bluts in der Haut und kann *Rötungen* betonen. Auf gebräunter oder oliver Haut bringt es Farbe und wirkt ~gesünder~. Der Effekt ist klein.",
+    "l1": "Passt",
+    "v1": "Olive, gebräunte und dunkle Haut. Bringt Farbe ins Gesicht.",
+    "l2": "Meide",
+    "v2": "Helle oder rötliche Haut. Es betont Rötungen.",
+    "l3": "Wirkung",
+    "v3": "Energie, Selbstvertrauen, Anziehung. Mutig, fast aggressiv.",
+    "f": "WISCH WEITER ZU ORANGE",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7717370060385357078/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      243,
+      960,
+      130
+     ],
+     "taille": 153,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "orange"
+    },
+    {
+     "id": "it",
+     "type": "italique",
+     "box": [
+      60,
+      404,
+      960,
+      40
+     ],
+     "taille": 30,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      455,
+      480,
+      560
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "r1",
+     "type": "piece",
+     "box": [
+      90,
+      1030,
+      900,
+      8
+     ],
+     "de": "images/source/7717370060385357078/2.jpg"
+    },
+    {
+     "id": "r2",
+     "type": "piece",
+     "box": [
+      90,
+      1220,
+      900,
+      8
+     ],
+     "de": "images/source/7717370060385357078/2.jpg"
+    },
+    {
+     "id": "r4",
+     "type": "piece",
+     "box": [
+      90,
+      1600,
+      900,
+      8
+     ],
+     "de": "images/source/7717370060385357078/2.jpg"
+    },
+    {
+     "id": "pfl",
+     "type": "piece",
+     "box": [
+      818,
+      1638,
+      184,
+      64
+     ],
+     "de": "images/source/7717370060385357078/2.jpg"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    },
+    {
+     "id": "l1",
+     "type": "cellule",
+     "box": [
+      97,
+      1077,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "vert"
+    },
+    {
+     "id": "v1",
+     "type": "cellule",
+     "box": [
+      301,
+      1077,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l2",
+     "type": "cellule",
+     "box": [
+      97,
+      1267,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "v2",
+     "type": "cellule",
+     "box": [
+      301,
+      1267,
+      630,
+      310
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "ORANGE",
+    "it": "the colour you eat, not wear",
+    "l1": "Eat",
+    "v1": "Carrots, tomatoes, mango: their pigments warm the skin tone.",
+    "l2": "Track",
+    "f": "SLIDE TO SEE NAVY",
+    "v2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "NARANCS",
+    "it": "a szín, amit megeszel, nem hordasz",
+    "l1": "Edd",
+    "v1": "Répa, paradicsom, mangó: a pigmentjeik melegítik a bőrtónust.",
+    "l2": "Kövesd",
+    "f": "LAPOZZ: SÖTÉTKÉK",
+    "v2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "NARANDŽASTA",
+    "it": "boja koju jedeš, ne nosiš",
+    "l1": "Jedi",
+    "v1": "Šargarepa, paradajz, mango: pigmenti otopljavaju ten.",
+    "l2": "Prati",
+    "f": "PREVUCI ZA TEGET",
+    "v2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "ARANCIONE",
+    "it": "il colore che mangi, non che indossi",
+    "l1": "Mangia",
+    "v1": "Carote, pomodori, mango: i loro pigmenti scaldano il colorito.",
+    "l2": "Segui",
+    "f": "SCORRI PER IL BLU",
+    "v2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "LARANJA",
+    "it": "a cor que você come, não veste",
+    "l1": "Coma",
+    "v1": "Cenoura, tomate, manga: aquecem o tom da pele.",
+    "l2": "Anote",
+    "f": "ARRASTE PARA O AZUL-MARINHO",
+    "v2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "TURUNCU",
+    "it": "giydiğin değil, yediğin renk",
+    "l1": "Ye",
+    "v1": "Havuç, domates, mango: pigmentleri ten rengini ısıtır.",
+    "l2": "Takip",
+    "f": "LACİVERT İÇİN KAYDIR",
+    "v2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "ORANGE",
+    "it": "die Farbe, die du isst, nicht trägst",
+    "l1": "Iss",
+    "v1": "Karotten, Tomaten, Mango: ihre Pigmente wärmen den Hautton.",
+    "l2": "Tracke",
+    "f": "WISCH WEITER ZU NAVY",
+    "v2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7717370060385357078/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      370,
+      236,
+      345,
+      124
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      296,
+      400,
+      488,
+      34
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      88,
+      772,
+      904,
+      258
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      90,
+      1070,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      90,
+      1260,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      90,
+      1450,
+      900,
+      108
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      150,
+      1640,
+      660,
+      62
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      243,
+      960,
+      130
+     ],
+     "taille": 153,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "marine"
+    },
+    {
+     "id": "it",
+     "type": "italique",
+     "box": [
+      60,
+      404,
+      960,
+      40
+     ],
+     "taille": 30,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "gris"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      100,
+      779,
+      880,
+      250
+     ],
+     "taille": 41,
+     "espace": 0.07,
+     "pas": 1.27,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    },
+    {
+     "id": "l1",
+     "type": "cellule",
+     "box": [
+      97,
+      1077,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "vert"
+    },
+    {
+     "id": "v1",
+     "type": "cellule",
+     "box": [
+      301,
+      1077,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l2",
+     "type": "cellule",
+     "box": [
+      97,
+      1267,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "rouge"
+    },
+    {
+     "id": "v2",
+     "type": "cellule",
+     "box": [
+      301,
+      1267,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l3",
+     "type": "cellule",
+     "box": [
+      97,
+      1457,
+      200,
+      60
+     ],
+     "taille": 43,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "v3",
+     "type": "cellule",
+     "box": [
+      301,
+      1457,
+      630,
+      125
+     ],
+     "taille": 43,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "NAVY",
+    "it": "rated for contrast on each skin tone",
+    "p": "Navy keeps contrast near your face without black's harsh drop-off. On a sallow face it can look *grey*. On fair or olive skin it gives a ~cleaner, brighter face~.",
+    "l1": "Suits",
+    "v1": "Fair skin and most complexions. Contrast without harshness.",
+    "l2": "Avoid",
+    "v2": "Very deep skin. Low contrast, so features can blend in.",
+    "l3": "Signals",
+    "v3": "Trust, calm, competence. The colour of suits and uniforms.",
+    "f": "SLIDE FOR THE FINISH",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "SÖTÉTKÉK",
+    "it": "kontraszt szerint értékelve minden bőrtónuson",
+    "p": "A sötétkék megtartja a kontrasztot az arcod körül, a fekete kemény esése nélkül. Fakó arcon *szürkének* tűnhet. Világos vagy olíva bőrön ~tisztább, világosabb arcot~ ad.",
+    "l1": "Illik",
+    "v1": "Világos bőr és a legtöbb arcszín. Kontraszt keménység nélkül.",
+    "l2": "Kerüld",
+    "v2": "Nagyon sötét bőr. Kevés a kontraszt, a vonások elmosódnak.",
+    "l3": "Üzenet",
+    "v3": "Bizalom, nyugalom, hozzáértés. Az öltönyök és egyenruhák színe.",
+    "f": "LAPOZZ A VÉGÉÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TEGET",
+    "it": "ocenjeno po kontrastu za svaki ton kože",
+    "p": "Teget drži kontrast oko lica bez oštrog pada crne. Na bledom licu može da deluje *sivo*. Na svetloj ili maslinastoj koži daje ~čistije, svetlije lice~.",
+    "l1": "Pristaje",
+    "v1": "Svetla koža i većina tenova. Kontrast bez oštrine.",
+    "l2": "Izbegni",
+    "v2": "Vrlo tamna koža. Malo kontrasta, crte se stapaju.",
+    "l3": "Poruka",
+    "v3": "Poverenje, mir, stručnost. Boja odela i uniformi.",
+    "f": "PREVUCI ZA KRAJ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "BLU",
+    "it": "voto sul contrasto per ogni tono di pelle",
+    "p": "Il blu scuro tiene il contrasto vicino al viso senza lo stacco duro del nero. Su un viso spento può sembrare *grigio*. Sulla pelle chiara o olivastra dà un ~viso più pulito e luminoso~.",
+    "l1": "Ideale",
+    "v1": "Pelle chiara e quasi tutti i toni. Contrasto senza durezza.",
+    "l2": "Evita",
+    "v2": "Pelle molto scura. Poco contrasto, i tratti si confondono.",
+    "l3": "Segnale",
+    "v3": "Fiducia, calma, competenza. Il colore di abiti e divise.",
+    "f": "SCORRI PER LA FINE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "AZUL-MARINHO",
+    "it": "nota de contraste para cada tom de pele",
+    "p": "O azul-marinho mantém o contraste perto do rosto sem a queda dura do preto. Num rosto amarelado pode parecer *cinza*. Na pele clara ou oliva dá um ~rosto mais limpo e claro~.",
+    "l1": "Combina",
+    "v1": "Pele clara e a maioria dos tons. Contraste sem dureza.",
+    "l2": "Evite",
+    "v2": "Pele muito escura. Pouco contraste, os traços somem.",
+    "l3": "Passa",
+    "v3": "Confiança, calma, competência. A cor de ternos e uniformes.",
+    "f": "ARRASTE PARA O FINAL",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "LACİVERT",
+    "it": "her ten rengi için kontrasta göre puan",
+    "p": "Lacivert, siyahın sertliği olmadan yüzde kontrastı korur. Solgun bir yüzde *gri* görünebilir. Açık ya da buğday tende ~daha temiz, aydınlık bir yüz~ verir.",
+    "l1": "Uyar",
+    "v1": "Açık ten ve çoğu ten rengi. Sertlik olmadan kontrast.",
+    "l2": "Kaçın",
+    "v2": "Çok koyu ten. Kontrast az, hatlar kaybolur.",
+    "l3": "Mesaj",
+    "v3": "Güven, sakinlik, yetkinlik. Takım elbise ve üniforma rengi.",
+    "f": "SON İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "NAVY",
+    "it": "Kontrast-Wertung für jeden Hautton",
+    "p": "Navy hält Kontrast am Gesicht ohne die Härte von Schwarz. Auf fahler Haut kann es *grau* wirken. Auf heller oder oliver Haut gibt es ein ~klareres, helleres Gesicht~.",
+    "l1": "Passt",
+    "v1": "Helle Haut und die meisten Hauttöne. Kontrast ohne Härte.",
+    "l2": "Meide",
+    "v2": "Sehr dunkle Haut. Wenig Kontrast, Züge verschwimmen.",
+    "l3": "Wirkung",
+    "v3": "Vertrauen, Ruhe, Kompetenz. Farbe von Anzug und Uniform.",
+    "f": "WISCH WEITER ZUM SCHLUSS",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7717370060385357078/6.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      110,
+      412,
+      860,
+      268
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      150,
+      794,
+      780,
+      124
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      180,
+      968,
+      720,
+      84
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      120,
+      1104,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      150,
+      1446,
+      780,
+      118
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      419,
+      900,
+      330
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      100,
+      800,
+      880,
+      130
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1050,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "SAME FACE.\nDIFFERENT COLOUR.",
+    "r": "(SEND THIS TO SOMEONE WHO ONLY WEARS BLACK)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "UGYANAZ AZ ARC.\nMÁS SZÍN.",
+    "r": "(KÜLDD EL ANNAK, AKI CSAK FEKETÉT HORD)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ISTO LICE.\nDRUGA BOJA.",
+    "r": "(POŠALJI OVO NEKOM KO NOSI SAMO CRNO)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "STESSO VISO.\nALTRO COLORE.",
+    "r": "(MANDALO A CHI SI VESTE SOLO DI NERO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "MESMO ROSTO.\nOUTRA COR.",
+    "r": "(MANDE PARA QUEM SÓ USA PRETO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "AYNI YÜZ.\nFARKLI RENK.",
+    "r": "(SADECE SİYAH GİYEN BİRİNE GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "GLEICHES GESICHT.\nANDERE FARBE.",
+    "r": "(SCHICK DAS JEMANDEM, DER NUR SCHWARZ TRÄGT)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

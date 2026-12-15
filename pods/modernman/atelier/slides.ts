@@ -75,6 +75,8 @@ const STYLE: Record<TypeTexte, Style> = {
   intertitre: { police: POLICE.arimo, taille: 51, espace: 0, pas: 1.2, min: 0.6, lignes: 2, cap: 0.69, trait: [0.065, 0.065] },
   texte: { police: POLICE.arimo, taille: 37.5, espace: 0, pas: 1.21, min: 0.7, lignes: 5, cap: 0.69, trait: [0.065, 0.065] },
   corps: { police: POLICE.lato, taille: 38, espace: 0, pas: 1.4, min: 0.7, lignes: 6, cap: 0.72, trait: [0.08, 0.06] },
+  cellule: { police: POLICE.arimoR, taille: 38, espace: 0, pas: 1.48, min: 0.7, lignes: 3, cap: 0.716, trait: [0.08, 0.06] },
+  italique: { police: POLICE.arimoI, taille: 30, espace: 0, pas: 1.2, min: 0.6, lignes: 1, cap: 0.716, trait: [0.08, 0.06] },
   liste: { police: POLICE.entete, gras: POLICE.sous, taille: 40, espace: 0.04, pas: 1.22, min: 0.7, lignes: 6, cap: 0.7, trait: [0.08, 0.06] },
 };
 /** Ses couleurs (cœur des lettres, relevé du 02/12). */
@@ -86,11 +88,13 @@ export const COULEURS = {
   gris: "#444340",
   grisfonce: "#3C3B38",
   blanc: "#F5F4F2",
+  marine: "#152849",
+  orange: "#E06A1B",
 } as const;
 export type Couleur = keyof typeof COULEURS;
 
-type TypeTexte = "titre" | "entete" | "sous" | "pied" | "blanc" | "intertitre" | "texte" | "corps" | "liste";
-const TEXTES = new Set<string>(["titre", "entete", "sous", "pied", "blanc", "intertitre", "texte", "corps", "liste"]);
+type TypeTexte = "titre" | "entete" | "sous" | "pied" | "blanc" | "intertitre" | "texte" | "corps" | "liste" | "cellule" | "italique";
+const TEXTES = new Set<string>(["titre", "entete", "sous", "pied", "blanc", "intertitre", "texte", "corps", "liste", "cellule", "italique"]);
 export type Effacement = "papier" | "masque" | "miroir" | "rangs" | "aucun" | [number, number];
 export type Partie = {
   cle: string;
@@ -530,7 +534,7 @@ function regle(z: Zone | Partie, type: TypeTexte, base?: Zone): Regle {
     accent: COULEURS[zz.accent ?? base?.accent ?? "rouge"],
     accent2: COULEURS[zz.accent2 ?? base?.accent2 ?? "vert"],
     souligne: !!z.souligne,
-    align: zz.align ?? base?.align ?? (type === "intertitre" || type === "texte" || type === "corps" || type === "liste" ? "gauche" : "centre"),
+    align: zz.align ?? base?.align ?? (type === "intertitre" || type === "texte" || type === "corps" || type === "liste" || type === "cellule" ? "gauche" : "centre"),
   };
 }
 const casse = (r: Regle, texte: string, langue: string) => (r.casse === "majuscules" ? texte.toLocaleUpperCase(langue === "sr" ? "sr-Latn" : langue) : texte);
@@ -555,7 +559,7 @@ function ecrire(ctx: Ctx, z: Zone, texte: string, langue: string, ou: string, su
     } else ls = (type === "titre" || type === "sous") && !z.remplir ? coupeEgale(ctx, paras, l) : coupe(ctx, paras, l);
     const bloc = (ls.length - 1) * t * r.pas + r.cap * t;
     if (ls.some((x) => largeur(ctx, x) - r.espace * t > l - ret) || ls.length > r.lignes || bloc > h) continue;
-    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous" || type === "corps" || type === "liste") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
+    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous" || type === "corps" || type === "liste" || type === "cellule") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
     const valign = z.valign ?? "centre";
     const haut = valign === "haut" ? y : valign === "bas" ? y + h - bloc : y + (h - bloc) / 2;
     for (const [i, ln] of ls.entries()) {

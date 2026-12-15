@@ -30,7 +30,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { APPLICATIONS, type App } from "./api.ts";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { POLICE } from "./polices.ts";
+import { CHIFFRES, POLICE } from "./polices.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -50,7 +50,9 @@ const MARGE_DROITE = 34;
 export type Box = [number, number, number, number];
 export type Retouche =
   | { type: "efface"; box: Box; couleur?: "auto" | "fond" | string }
-  | { type: "flou"; box: Box; rayon?: number; pas?: number };
+  | { type: "flou"; box: Box; rayon?: number; pas?: number }
+  /** Ses lettres sombres posées sur un fond clair varié (le bec d'une théière) : seuls les pixels sombres prennent la couleur claire voisine. */
+  | { type: "encre"; box: Box; seuil?: number };
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`, penché de `angle` degrés. */
@@ -76,6 +78,8 @@ export type Bloc = {
   droiteSous?: number;
   /** Réduction permise (défaut 0,72). */
   min?: number;
+  /** Son titre en gras (« unique date ideas », « boardgame »). */
+  titreGras?: boolean;
   /** Son sous-titre en gras (sa couverture « simple ways to / make life exiting »). */
   sousGras?: boolean;
   /** Le sous-titre ne descend pas sous cette taille quand le bloc se réduit (px). */
@@ -109,7 +113,7 @@ export type Slide = {
   /** La slide d'appli : l'image d'une variante (Artura : un tableau), à la place de `colle`. */
   oeuvre?: Partial<Record<App, Oeuvre>>;
   /** Ses couleurs sur cette slide (son titre change de couleur d'une slide à l'autre), à la place de celles du post. */
-  couleurs?: { fond?: string; titre?: string; sous?: string };
+  couleurs?: { fond?: string; titre?: string; sous?: string; sur?: string };
   [langue: string]: unknown;
 };
 export type Provenance = { source: string; url: string; slide: number };
@@ -128,6 +132,8 @@ export type Post = {
   slides: Slide[];
   /** Ses couleurs quand ce ne sont pas celles par défaut (ses posts roses : fond rose pâle, titre rose, sous-titre noir). */
   couleurs?: { fond?: string; titre?: string; sous?: string };
+  /** Ses chiffres en serif (Liberation Serif) dans le texte sans serif. */
+  chiffresSerif?: boolean;
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -172,8 +178,10 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
+/** Ses chiffres en serif (posts avec `chiffresSerif`) : posé par rendreSlide. */
+let chiffresSerif = false;
 function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
-  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
+  ctx.font = `${taille}px ${chiffresSerif ? `"${CHIFFRES}", ` : ""}"${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
 }
 function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
@@ -238,6 +246,34 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
   ctx.filter = "none";
 }
 
+/** Remplace, de proche en proche, chaque pixel sombre (luminance < seuil) par la moyenne de ses voisins clairs. */
+function effacerEncre(ctx: Ctx, [x, y, l, h]: Box, seuil = 140) {
+  const m = 4;
+  const x0 = Math.max(0, x - m), y0 = Math.max(0, y - m), W = Math.min(L, x + l + m) - x0, Hh = Math.min(H, y + h + m) - y0;
+  const img = ctx.getImageData(x0, y0, W, Hh);
+  const d = img.data;
+  const lum = (i: number) => 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+  const sombre = new Uint8Array(W * Hh);
+  for (let yy = y - y0; yy < y - y0 + h; yy++) for (let xx = x - x0; xx < x - x0 + l; xx++) if (lum((yy * W + xx) * 4) < seuil) sombre[yy * W + xx] = 1;
+  for (let passe = 0; passe < 40; passe++) {
+    const faits: [number, number, number, number][] = [];
+    for (let k = 0; k < W * Hh; k++) {
+      if (!sombre[k]) continue;
+      const xx = k % W, yy = (k / W) | 0;
+      let r = 0, g = 0, b = 0, n = 0;
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        const X = xx + dx, Y = yy + dy;
+        if (X < 0 || Y < 0 || X >= W || Y >= Hh || sombre[Y * W + X]) continue;
+        const i = (Y * W + X) * 4; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++;
+      }
+      if (n) faits.push([k, r / n, g / n, b / n]);
+    }
+    if (!faits.length) break;
+    for (const [k, r, g, b] of faits) { d[k * 4] = r; d[k * 4 + 1] = g; d[k * 4 + 2] = b; sombre[k] = 0; }
+  }
+  ctx.putImageData(img, x0, y0);
+}
+
 // --- Le bloc de texte : titre puis sous-titre, qui coulent entre ses images --
 
 type Ligne = { texte: string; taille: number; base: number; x: number; approche: number; gras?: boolean; puce?: boolean };
@@ -281,7 +317,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
   const min = b.min ?? 0.72;
   for (let k = 1; k >= min - 1e-9; k -= 0.01) {
     const tt = b.titre * k;
-    police(ctx, tt, APPROCHE.titre);
+    police(ctx, tt, APPROCHE.titre, b.titreGras);
     // Réduit, le bloc garde le haut de son premier titre.
     let base = b.base - ASC * b.titre * (1 - k);
     const lignes: Ligne[] = [];
@@ -289,6 +325,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     for (const para of t.titre.split("\n")) {
       const ls = couler(ctx, s, para, tt, APPROCHE.titre, b.x, base, b.pas * k);
       if (!ls) { ok = false; break; }
+      if (b.titreGras) for (const l of ls) l.gras = true;
       lignes.push(...ls);
       base = (ls.at(-1)?.base ?? base) + b.pas * k;
     }
@@ -297,7 +334,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     // Son gribouillis suit le dernier titre : le bloc se réduit jusqu'à ce qu'il tienne aussi.
     if (s.decor) {
       const der = lignes[nTitre - 1];
-      police(ctx, der.taille, der.approche);
+      police(ctx, der.taille, der.approche, der.gras);
       const gx = der.x + ctx.measureText(der.texte).width + s.decor.ecart * k;
       const gy = der.base + s.decor.dy * k;
       if (gx + s.decor.de[2] > largeurLibre(s, b.x, gy, gy + s.decor.de[3]) + b.x) continue;
@@ -310,7 +347,7 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
       // Son écart est mesuré sur SES titres ; un dernier titre à jambages (g, p, y, ç, ș…) pousse le sous-titre de `jambage`.
       // Seuls comptent les jambages au-dessus du sous-titre (à droite de son retrait).
       const der = lignes[nTitre - 1];
-      police(ctx, der.taille, der.approche);
+      police(ctx, der.taille, der.approche, der.gras);
       const xs = b.xSous ?? b.x;
       const sousLeJambage = [...der.texte].some(
         (ch, i) => JAMBAGES.test(ch) && der.x + ctx.measureText(der.texte.slice(0, i + 1)).width > xs,
@@ -416,6 +453,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const ou = `${post.id} ${langue}${estSlideApp(s) ? ` ${app}` : ""} #${n}`;
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
+  chiffresSerif = !!post.chiffresSerif;
   const couleurs = { ...post.couleurs, ...s.couleurs };
   const fond = couleurs.fond ?? FOND;
   if (s.image === "fond") {
@@ -438,6 +476,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   for (const r of s.retouches ?? []) {
     dansLaSlide(r.box, `${ou} ${r.type}`);
     if (r.type === "flou") flouter(c, ctx, r.box, r.rayon, r.pas);
+    else if (r.type === "encre") effacerEncre(ctx, r.box, r.seuil);
     else {
       ctx.fillStyle = !r.couleur || r.couleur === "auto" ? couleurPourtour(ctx, r.box) : r.couleur === "fond" ? fond : r.couleur;
       ctx.fillRect(...r.box);
@@ -468,7 +507,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   if (!t || !t.titre?.trim()) throw new Error(`${ou} : textes manquants`);
   const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
   for (const [i, ln] of lignes.entries()) {
-    ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
+    ctx.fillStyle = i === 0 && s.bloc.sur && couleurs.sur ? couleurs.sur : i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
     police(ctx, ln.taille, ln.approche, ln.gras);
     ctx.fillText(ln.texte, ln.x, ln.base);
     if (ln.puce && s.bloc.formePuce === "etoile") {
@@ -493,7 +532,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   }
   if (decor && s.decor) {
     const der = lignes[nTitre - 1];
-    police(ctx, der.taille, der.approche);
+    police(ctx, der.taille, der.approche, der.gras);
     const fin = der.x + ctx.measureText(der.texte).width;
     const gx = Math.round(fin + s.decor.ecart * k);
     const gy = Math.round(der.base + s.decor.dy * k);

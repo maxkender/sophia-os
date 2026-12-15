@@ -1,0 +1,498 @@
+{
+  "id": "df-011",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+    "vues": 266400,
+    "publie_le": "2024-07-24",
+    "accroche": "Best foods to eat for weight loss"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+  "titre": {
+    "en": "Best foods to eat for weight loss",
+    "sr": "Najbolja hrana za mršavljenje",
+    "hu": "A legjobb ételek fogyáshoz",
+    "it": "I migliori cibi per dimagrire",
+    "pt-BR": "Os melhores alimentos para emagrecer",
+    "ro": "Cele mai bune alimente pentru slăbit",
+    "el": "Οι καλύτερες τροφές για απώλεια βάρους"
+  },
+  "legendes": {
+    "en": "#healthyfood #lossfat #weightloss #foryoupage #fypage #tiktok",
+    "sr": "#zdravahrana #mršavljenje #gubitakkilograma #foryoupage #fypage #tiktok",
+    "hu": "#egészségesétel #fogyás #fogyókúra #foryoupage #fypage #tiktok",
+    "it": "#ciboSano #dimagrire #perderepeso #foryoupage #fypage #tiktok",
+    "pt-BR": "#comidasaudavel #emagrecer #perderpeso #foryoupage #fypage #tiktok",
+    "ro": "#mancaresanatoasa #slabire #pierdereingreutate #foryoupage #fypage #tiktok",
+    "el": "#υγιεινόφαγητό #αδυνάτισμα #απώλειαβάρους #foryoupage #fypage #tiktok"
+  },
+  "musique": {
+    "titre": "Chk Chk Boom",
+    "url": "https://www.tiktok.com/music/chk-chk-boom-7386600276567115777"
+  },
+  "images": {
+    "images/source/7395264245799095558/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 1
+    },
+    "images/source/7395264245799095558/2.jpg": {
+      "source": "sa slide 2 (son fond nu, vidé de son texte, pour la slide Calyra)",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 2
+    },
+    "images/source/7395264245799095558/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 3
+    },
+    "images/source/7395264245799095558/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 4
+    },
+    "images/source/7395264245799095558/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 5
+    },
+    "images/source/7395264245799095558/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 6
+    },
+    "images/source/7395264245799095558/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7395264245799095558",
+      "slide": 7
+    }
+  },
+  "notes": "Son « Best foods to eat for weight loss » (@fit.zone86, 266,4 k vues, 24/07/2024). Ses 7 slides au pixel près, son texte retiré sans IA (FSR) et réécrit dans chaque langue (Source Sans 3 Bold pour sa couverture, Andika pour ses libellés), aux tailles et places mesurées sur les siennes. Un aliment ajouté au milieu (5e slide, la slide Calyra) : « 4-track your carbs » / « I use the Calyra app. », sur sa slide « 1-eggs » vidée de son texte et de son panier (TELEA d’OpenCV, sans modèle appris), avec la vraie carte calories et macros de l’appli par-dessus, libellés traduits ; ses points 4 à 6 renumérotés 5 à 7. Aucune promesse chiffrée. 7 langues traduites à la main (12/12).",
+  "slides": [
+    {
+      "image": "images/source/7395264245799095558/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            20,
+            220,
+            1010,
+            315
+          ]
+        ],
+        "seuil": 165,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              24,
+              230,
+              1002,
+              298
+            ],
+            "police": "source_gras",
+            "taille": 137.4,
+            "couleur": "#7C9458",
+            "texte": {
+              "en": "Best foods to eat for weight loss",
+              "sr": "Najbolja hrana za mršavljenje",
+              "hu": "A legjobb ételek fogyáshoz",
+              "it": "I migliori cibi per dimagrire",
+              "pt-BR": "Os melhores alimentos para emagrecer",
+              "ro": "Cele mai bune alimente pentru slăbit",
+              "el": "Οι καλύτερες τροφές για απώλεια βάρους"
+            },
+            "pas": 1.099,
+            "largeur_max": 1040
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/1.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            101,
+            136,
+            290,
+            115
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              105,
+              146,
+              282,
+              107
+            ],
+            "police": "andika",
+            "taille": 90.9,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "1-eggs",
+              "sr": "1-jaja",
+              "hu": "1-tojás",
+              "it": "1-uova",
+              "pt-BR": "1-ovos",
+              "ro": "1-ouă",
+              "el": "1-αυγά"
+            },
+            "pas": 1.2,
+            "largeur_max": 700
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/2.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            114,
+            91,
+            401,
+            199
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              118,
+              101,
+              393,
+              191
+            ],
+            "police": "andika",
+            "taille": 88.9,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "2-chicken breast",
+              "sr": "2-pileća prsa",
+              "hu": "2-csirkemell",
+              "it": "2-petto di pollo",
+              "pt-BR": "2-peito de frango",
+              "ro": "2-piept de pui",
+              "el": "2-στήθος κοτόπουλο"
+            },
+            "pas": 0.967,
+            "largeur_max": 700
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/3.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            21,
+            104,
+            828,
+            222
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              25,
+              114,
+              820,
+              213
+            ],
+            "police": "andika",
+            "taille": 82.5,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "3-potatoes and other root vegetables",
+              "sr": "3-krompir i drugo korenasto povrće",
+              "hu": "3-burgonya és más gyökérzöldségek",
+              "it": "3-patate e altri tuberi",
+              "pt-BR": "3-batata e outros tubérculos",
+              "ro": "3-cartofi și alte rădăcinoase",
+              "el": "3-πατάτες και άλλα ριζώδη λαχανικά"
+            },
+            "pas": 1.394,
+            "largeur_max": 860
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/4.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            101,
+            136,
+            290,
+            115
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6,
+        "telea": [
+          [
+            150,
+            515,
+            670,
+            610
+          ]
+        ],
+        "vide": true
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              39,
+              186,
+              730,
+              98
+            ],
+            "police": "andika",
+            "taille": 82.4,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "4-track your carbs",
+              "sr": "4-prati ugljene hidrate",
+              "hu": "4-kövesd a szénhidrátot",
+              "it": "4-traccia i carboidrati",
+              "pt-BR": "4-anote os carboidratos",
+              "ro": "4-notează carbohidrații",
+              "el": "4-κατέγραφε υδατάνθρακες"
+            },
+            "pas": 1.2,
+            "largeur_max": 900
+          },
+          {
+            "zone": [
+              144,
+              330,
+              792,
+              97
+            ],
+            "police": "andika",
+            "taille": 65.4,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "I use the Calyra app.",
+              "sr": "Ja koristim aplikaciju Calyra.",
+              "hu": "Én a Calyra alkalmazást használom.",
+              "it": "Io uso l’app Calyra.",
+              "pt-BR": "Eu uso o app Calyra.",
+              "ro": "Eu folosesc aplicația Calyra.",
+              "el": "Χρησιμοποιώ την εφαρμογή Calyra."
+            },
+            "pas": 1.2,
+            "largeur_max": 1000
+          }
+        ]
+      },
+      "calyra": {
+        "x": 80,
+        "y": 512,
+        "largeur": 920,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7395264245799095558/2-vide.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            35,
+            176,
+            738,
+            106
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              39,
+              186,
+              730,
+              98
+            ],
+            "police": "andika",
+            "taille": 82.4,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "5-fish and sea food",
+              "sr": "5-riba i morski plodovi",
+              "hu": "5-hal és tenger gyümölcsei",
+              "it": "5-pesce e frutti di mare",
+              "pt-BR": "5-peixe e frutos do mar",
+              "ro": "5-pește și fructe de mare",
+              "el": "5-ψάρι και θαλασσινά"
+            },
+            "pas": 1.2,
+            "largeur_max": 860
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/5.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/6.jpg",
+      "effacer": {
+        "zones": [
+          [
+            58,
+            134,
+            599,
+            110
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              62,
+              144,
+              591,
+              101
+            ],
+            "police": "andika",
+            "taille": 85.3,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "6-greek yogurt",
+              "sr": "6-grčki jogurt",
+              "hu": "6-görög joghurt",
+              "it": "6-yogurt greco",
+              "pt-BR": "6-iogurte grego",
+              "ro": "6-iaurt grecesc",
+              "el": "6-στραγγιστό γιαούρτι"
+            },
+            "pas": 1.2,
+            "largeur_max": 860
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/6.jpg"
+    },
+    {
+      "image": "images/source/7395264245799095558/7.jpg",
+      "effacer": {
+        "zones": [
+          [
+            73,
+            82,
+            498,
+            226
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              77,
+              92,
+              490,
+              218
+            ],
+            "police": "andika",
+            "taille": 86.7,
+            "couleur": "#3F443B",
+            "texte": {
+              "en": "7-beans and legumes",
+              "sr": "7-pasulj i mahunarke",
+              "hu": "7-bab és hüvelyesek",
+              "it": "7-fagioli e legumi",
+              "pt-BR": "7-feijão e leguminosas",
+              "ro": "7-fasole și leguminoase",
+              "el": "7-φασόλια και όσπρια"
+            },
+            "pas": 1.326,
+            "largeur_max": 700
+          }
+        ]
+      },
+      "fond": "images/fond/7395264245799095558/7.jpg"
+    }
+  ]
+}

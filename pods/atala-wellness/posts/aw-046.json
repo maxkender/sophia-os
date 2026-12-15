@@ -1,0 +1,537 @@
+{
+ "id": "aw-046",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7657300560823012641",
+  "vues": 85000,
+  "publie_le": "2026-06-30",
+  "accroche": "five weird habits that help digestion"
+ },
+ "titre": {
+  "en": "my weird little habits that help digestion",
+  "fr": "mes petites habitudes bizarres pour bien digérer",
+  "de": "meine seltsamen kleinen gewohnheiten für eine gute verdauung",
+  "it": "le mie piccole abitudini strane per digerire meglio",
+  "hu": "furcsa kis szokásaim a jó emésztésért",
+  "ro": "micile mele obiceiuri ciudate pentru o digestie bună",
+  "el": "οι παράξενες μικρές μου συνήθειες για καλή χώνεψη"
+ },
+ "legendes": {
+  "en": "weird habits to boost digestion 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl",
+  "fr": "des habitudes bizarres pour mieux digérer 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl",
+  "de": "seltsame gewohnheiten für die verdauung 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl",
+  "it": "abitudini strane per digerire meglio 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl",
+  "hu": "furcsa szokások az emésztésért 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl",
+  "ro": "obiceiuri ciudate pentru digestie 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl",
+  "el": "παράξενες συνήθειες για τη χώνεψη 🪷 #wellness #digestion #guthealth #healthyhabits #thatgirl"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « five weird habits that help digestion » (85 k, 30/06, 1er de la liste ce jour, 7 slides). Famille d'Emma « my weird little habits that actually work ». Ses habitudes reprises (fredonner ou respirer avant de manger, le côté gauche après un gros repas, l'eau froide sur les poignets, le massage du ventre dans le sens des aiguilles, les jambes contre le mur après manger), sans sa slide sur la position aux toilettes ; slide Calyra en 5e (V30 : des repas pas trop lourds). Sans ses allégations (« ton estomac se vide mieux », « circulation », nerf vague) : seulement ce qui est vrai. Faits : les repas riches en graisses ralentissent la vidange gastrique ; le massage abdominal dans le sens du côlon (Lämås et al., International Journal of Nursing Studies 2009). Photos : banque de l'OS, sans célébrité, ni visage, ni marque lisible.",
+ "banque": {
+  "images/banque/dg-couv-a.jpg": "5d65952c-704d-4238-8aeb-f7c3c93c4fcf",
+  "images/banque/dg-couv-b.jpg": "04214e77-f324-4e59-a4d6-3ee67cc5c6e9",
+  "images/banque/dg-souffle.jpg": "234945d2-cc4c-48e6-992e-b0c93d095118",
+  "images/banque/dg-gauche.jpg": "08340823-3148-4758-8db7-b569aeb0455d",
+  "images/banque/dg-poignets.jpg": "10162c5c-b0a5-4aae-89d6-36760baa96e2",
+  "images/banque/repas-46.jpg": "ebad5957-ff8c-4530-b0cf-be0ab6bc5300",
+  "images/banque/dg-massage.jpg": "0a47b022-9d06-4256-b532-11c339625dde",
+  "images/banque/dg-jambes.jpg": "00272880-6026-4703-9976-2ccb96d5ea3a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/dg-couv-a.jpg",
+    "images/banque/dg-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "my weird little habits that help digestion",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "mes petites habitudes bizarres pour bien digérer",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "meine seltsamen kleinen gewohnheiten für eine gute verdauung",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "le mie piccole abitudini strane per digerire meglio",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "furcsa kis szokásaim a jó emésztésért",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "micile mele obiceiuri ciudate pentru o digestie bună",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "οι παράξενες μικρές μου συνήθειες για καλή χώνεψη",
+    "note": "(που πραγματικά δουλεύουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/dg-souffle.jpg",
+   "en": {
+    "titre": "1. _humming_ before meals",
+    "intro": "or a few _slow, deep breaths_",
+    "paragraphes": [
+     "it's my signal to slow down and _switch into eating mode_",
+     "eyes closed, _one minute_"
+    ],
+    "chute": "hum, _then eat_"
+   },
+   "fr": {
+    "titre": "1. _fredonner_ avant de manger",
+    "intro": "ou quelques _respirations lentes_",
+    "paragraphes": [
+     "c'est mon signal pour ralentir et _passer en mode repas_",
+     "yeux fermés, _une minute_"
+    ],
+    "chute": "fredonne, _puis mange_"
+   },
+   "de": {
+    "titre": "1. _summen_ vor dem essen",
+    "intro": "oder ein paar _langsame atemzüge_",
+    "paragraphes": [
+     "das ist mein signal, langsamer zu werden und _in den essmodus_ zu schalten",
+     "augen zu, _eine minute_"
+    ],
+    "chute": "summen, _dann essen_"
+   },
+   "it": {
+    "titre": "1. _canticchiare_ prima dei pasti",
+    "intro": "o qualche _respiro lento_",
+    "paragraphes": [
+     "è il mio segnale per rallentare e _passare in modalità pasto_",
+     "occhi chiusi, _un minuto_"
+    ],
+    "chute": "canticchia, _poi mangia_"
+   },
+   "hu": {
+    "titre": "1. _dúdolás_ evés előtt",
+    "intro": "vagy néhány _lassú, mély levegő_",
+    "paragraphes": [
+     "ez a jelem, hogy lassítsak és _étkezős üzemmódba_ váltsak",
+     "szem lehunyva, _egy perc_"
+    ],
+    "chute": "dúdolj, _aztán egyél_"
+   },
+   "ro": {
+    "titre": "1. _fredonat_ înainte de masă",
+    "intro": "sau câteva _respirații lente_",
+    "paragraphes": [
+     "e semnalul meu să încetinesc și _să trec în modul masă_",
+     "ochii închiși, _un minut_"
+    ],
+    "chute": "fredonează, _apoi mănâncă_"
+   },
+   "el": {
+    "titre": "1. _σιγοτραγούδισμα_ πριν το φαγητό",
+    "intro": "ή μερικές _αργές ανάσες_",
+    "paragraphes": [
+     "είναι το σήμα μου να χαλαρώσω και _να μπω σε mode φαγητού_",
+     "μάτια κλειστά, _ένα λεπτό_"
+    ],
+    "chute": "τραγούδα, _μετά φάε_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/dg-gauche.jpg",
+   "en": {
+    "titre": "2. lying on _your left side_",
+    "intro": "after a _big meal_",
+    "paragraphes": [
+     "so many people find this side _more comfortable_ when they feel full",
+     "10 minutes, _then up_"
+    ],
+    "chute": "rest left, _feel lighter_"
+   },
+   "fr": {
+    "titre": "2. s'allonger _sur le côté gauche_",
+    "intro": "après un _gros repas_",
+    "paragraphes": [
+     "plein de gens trouvent ce côté _plus confortable_ quand ils se sentent pleins",
+     "10 minutes, _puis debout_"
+    ],
+    "chute": "à gauche, _plus légère_"
+   },
+   "de": {
+    "titre": "2. auf _der linken seite_ liegen",
+    "intro": "nach einem _großen essen_",
+    "paragraphes": [
+     "viele finden diese seite _angenehmer_, wenn sie sich voll fühlen",
+     "10 minuten, _dann aufstehen_"
+    ],
+    "chute": "links ruhen, _leichter fühlen_"
+   },
+   "it": {
+    "titre": "2. sdraiata _sul fianco sinistro_",
+    "intro": "dopo un _pasto abbondante_",
+    "paragraphes": [
+     "tantissime persone trovano questo lato _più comodo_ quando si sentono piene",
+     "10 minuti, _poi in piedi_"
+    ],
+    "chute": "a sinistra, _più leggera_"
+   },
+   "hu": {
+    "titre": "2. _a bal oldaladon_ fekve",
+    "intro": "egy _nagy étkezés_ után",
+    "paragraphes": [
+     "sokan _kényelmesebbnek_ érzik ezt az oldalt, amikor tele vannak",
+     "10 perc, _aztán fel_"
+    ],
+    "chute": "balra pihenj, _könnyebb leszel_"
+   },
+   "ro": {
+    "titre": "2. întinsă _pe partea stângă_",
+    "intro": "după o _masă mare_",
+    "paragraphes": [
+     "multă lume găsește partea asta _mai comodă_ când se simte plină",
+     "10 minute, _apoi sus_"
+    ],
+    "chute": "pe stânga, _mai ușoară_"
+   },
+   "el": {
+    "titre": "2. ξαπλωμένη _στο αριστερό πλευρό_",
+    "intro": "μετά από _μεγάλο γεύμα_",
+    "paragraphes": [
+     "πολλοί βρίσκουν αυτό το πλευρό _πιο άνετο_ όταν είναι φουσκωμένοι",
+     "10 λεπτά, _μετά πάνω_"
+    ],
+    "chute": "αριστερά, _πιο ελαφριά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/dg-poignets.jpg",
+   "en": {
+    "titre": "3. _cold water_ on your wrists",
+    "intro": "when you _feel bloated_",
+    "paragraphes": [
+     "sounds random, but it's my quick way _to calm down_",
+     "30 seconds, _deep breath_"
+    ],
+    "chute": "cool wrists, _calm belly_"
+   },
+   "fr": {
+    "titre": "3. de _l'eau froide_ sur les poignets",
+    "intro": "quand tu te sens _gonflée_",
+    "paragraphes": [
+     "ça paraît bizarre, mais c'est mon truc rapide _pour me calmer_",
+     "30 secondes, _grande inspiration_"
+    ],
+    "chute": "poignets frais, _ventre calme_"
+   },
+   "de": {
+    "titre": "3. _kaltes wasser_ auf die handgelenke",
+    "intro": "wenn du dich _aufgebläht_ fühlst",
+    "paragraphes": [
+     "klingt zufällig, ist aber mein schneller trick, _um runterzukommen_",
+     "30 sekunden, _tief atmen_"
+    ],
+    "chute": "kühle handgelenke, _ruhiger bauch_"
+   },
+   "it": {
+    "titre": "3. _acqua fredda_ sui polsi",
+    "intro": "quando ti senti _gonfia_",
+    "paragraphes": [
+     "sembra strano, ma è il mio trucco veloce _per calmarmi_",
+     "30 secondi, _respiro profondo_"
+    ],
+    "chute": "polsi freschi, _pancia calma_"
+   },
+   "hu": {
+    "titre": "3. _hideg víz_ a csuklóra",
+    "intro": "amikor _puffadtnak_ érzed magad",
+    "paragraphes": [
+     "furcsán hangzik, de ez a gyors trükköm, _hogy megnyugodjak_",
+     "30 másodperc, _mély levegő_"
+    ],
+    "chute": "hűs csukló, _nyugodt has_"
+   },
+   "ro": {
+    "titre": "3. _apă rece_ pe încheieturi",
+    "intro": "când te simți _balonată_",
+    "paragraphes": [
+     "sună ciudat, dar e trucul meu rapid _ca să mă calmez_",
+     "30 de secunde, _o respirație adâncă_"
+    ],
+    "chute": "încheieturi reci, _burtă liniștită_"
+   },
+   "el": {
+    "titre": "3. _κρύο νερό_ στους καρπούς",
+    "intro": "όταν νιώθεις _φουσκωμένη_",
+    "paragraphes": [
+     "ακούγεται περίεργο, αλλά είναι το γρήγορο κόλπο μου _για να ηρεμήσω_",
+     "30 δευτερόλεπτα, _βαθιά ανάσα_"
+    ],
+    "chute": "δροσεροί καρποί, _ήρεμη κοιλιά_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-46.jpg",
+   "en": {
+    "titre": "4. meals that _aren't too heavy_",
+    "intro": "huge, greasy plates _slow everything down_",
+    "paragraphes": [
+     "rich, fatty meals take longer to leave the stomach, so i keep mine _balanced_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my bowl from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. des repas _pas trop lourds_",
+    "intro": "les énormes assiettes grasses _ralentissent tout_",
+    "paragraphes": [
+     "les repas très gras restent plus longtemps dans l'estomac, alors je garde les miens _équilibrés_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon bol à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. mahlzeiten, die _nicht zu schwer_ sind",
+    "intro": "riesige, fettige teller _bremsen alles aus_",
+    "paragraphes": [
+     "sehr fettige mahlzeiten bleiben länger im magen, also halte ich meine _ausgewogen_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meiner bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. pasti _non troppo pesanti_",
+    "intro": "piatti enormi e unti _rallentano tutto_",
+    "paragraphes": [
+     "i pasti molto grassi restano più a lungo nello stomaco, quindi tengo i miei _bilanciati_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ della mia bowl da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. _nem túl nehéz_ étkezések",
+    "intro": "a hatalmas, zsíros tányérok _mindent lelassítanak_",
+    "paragraphes": [
+     "a nagyon zsíros ételek tovább maradnak a gyomorban, ezért az enyéim _kiegyensúlyozottak_",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tálam kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. mese _nu prea grele_",
+    "intro": "farfuriile uriașe și grase _încetinesc totul_",
+    "paragraphes": [
+     "mesele foarte grase stau mai mult în stomac, așa că le țin pe ale mele _echilibrate_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din bol dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. γεύματα _όχι πολύ βαριά_",
+    "intro": "τεράστια, λιπαρά πιάτα _τα καθυστερούν όλα_",
+    "paragraphes": [
+     "τα πολύ λιπαρά γεύματα μένουν περισσότερο στο στομάχι, γι' αυτό κρατάω τα δικά μου _ισορροπημένα_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του μπολ μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/dg-massage.jpg",
+   "en": {
+    "titre": "5. a _clockwise_ belly massage",
+    "intro": "slow circles, _warm hands_",
+    "paragraphes": [
+     "clockwise follows the direction of your digestive tract _and helps things along_",
+     "5 minutes, _lying down_"
+    ],
+    "chute": "gentle hands, _happy gut_"
+   },
+   "fr": {
+    "titre": "5. masser le ventre _en cercles_",
+    "intro": "dans le sens _des aiguilles d'une montre_",
+    "paragraphes": [
+     "ce sens suit le trajet de ton tube digestif _et aide à faire avancer_",
+     "5 minutes, _allongée_"
+    ],
+    "chute": "mains douces, _ventre content_"
+   },
+   "de": {
+    "titre": "5. bauchmassage _im uhrzeigersinn_",
+    "intro": "langsame kreise, _warme hände_",
+    "paragraphes": [
+     "im uhrzeigersinn folgt sie dem verlauf deines darms _und hilft, dass es weitergeht_",
+     "5 minuten, _im liegen_"
+    ],
+    "chute": "sanfte hände, _froher bauch_"
+   },
+   "it": {
+    "titre": "5. massaggio alla pancia _in senso orario_",
+    "intro": "cerchi lenti, _mani calde_",
+    "paragraphes": [
+     "il senso orario segue il percorso dell'intestino _e aiuta a far scorrere_",
+     "5 minuti, _sdraiata_"
+    ],
+    "chute": "mani gentili, _pancia felice_"
+   },
+   "hu": {
+    "titre": "5. hasmasszázs _óra irányban_",
+    "intro": "lassú körök, _meleg kéz_",
+    "paragraphes": [
+     "ez az irány követi a béled útját, _és segít, hogy haladjon_",
+     "5 perc, _fekve_"
+    ],
+    "chute": "gyengéd kéz, _boldog has_"
+   },
+   "ro": {
+    "titre": "5. masaj pe burtă _în sens orar_",
+    "intro": "cercuri lente, _mâini calde_",
+    "paragraphes": [
+     "sensul acesta urmează traseul intestinului _și ajută lucrurile să avanseze_",
+     "5 minute, _întinsă_"
+    ],
+    "chute": "mâini blânde, _burtă fericită_"
+   },
+   "el": {
+    "titre": "5. μασάζ κοιλιάς _δεξιόστροφα_",
+    "intro": "αργοί κύκλοι, _ζεστά χέρια_",
+    "paragraphes": [
+     "η δεξιόστροφη κίνηση ακολουθεί τη διαδρομή του εντέρου _και βοηθά να κινηθούν τα πράγματα_",
+     "5 λεπτά, _ξαπλωμένη_"
+    ],
+    "chute": "απαλά χέρια, _χαρούμενη κοιλιά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/dg-jambes.jpg",
+   "en": {
+    "titre": "6. _legs up the wall_",
+    "intro": "10 minutes, _after dinner_",
+    "paragraphes": [
+     "my favourite way to unwind _while the food settles_",
+     "a pillow _under your hips_"
+    ],
+    "chute": "feet up, _slow down_"
+   },
+   "fr": {
+    "titre": "6. _les jambes contre le mur_",
+    "intro": "10 minutes, _après le dîner_",
+    "paragraphes": [
+     "ma façon préférée de décompresser _pendant que le repas se pose_",
+     "un coussin _sous les hanches_"
+    ],
+    "chute": "pieds en l'air, _ralentis_"
+   },
+   "de": {
+    "titre": "6. _beine an die wand_",
+    "intro": "10 minuten, _nach dem abendessen_",
+    "paragraphes": [
+     "mein liebster weg zu entspannen, _während das essen sich setzt_",
+     "ein kissen _unter der hüfte_"
+    ],
+    "chute": "füße hoch, _runterfahren_"
+   },
+   "it": {
+    "titre": "6. _gambe al muro_",
+    "intro": "10 minuti, _dopo cena_",
+    "paragraphes": [
+     "il mio modo preferito per rilassarmi _mentre il pasto si assesta_",
+     "un cuscino _sotto i fianchi_"
+    ],
+    "chute": "piedi su, _rallenta_"
+   },
+   "hu": {
+    "titre": "6. _lábak fel a falra_",
+    "intro": "10 perc, _vacsora után_",
+    "paragraphes": [
+     "a kedvenc módom a lazításra, _amíg leülepszik az étel_",
+     "egy párna _a csípőd alá_"
+    ],
+    "chute": "lábak fel, _lassíts_"
+   },
+   "ro": {
+    "titre": "6. _picioarele pe perete_",
+    "intro": "10 minute, _după cină_",
+    "paragraphes": [
+     "felul meu preferat de a mă relaxa _cât se așază masa_",
+     "o pernă _sub șolduri_"
+    ],
+    "chute": "picioarele sus, _încetinește_"
+   },
+   "el": {
+    "titre": "6. _πόδια στον τοίχο_",
+    "intro": "10 λεπτά, _μετά το βραδινό_",
+    "paragraphes": [
+     "ο αγαπημένος μου τρόπος να χαλαρώνω _όσο κάθεται το φαγητό_",
+     "ένα μαξιλάρι _κάτω από τους γοφούς_"
+    ],
+    "chute": "πόδια πάνω, _χαλάρωσε_"
+   }
+  }
+ ]
+}

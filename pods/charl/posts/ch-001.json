@@ -14,7 +14,13 @@
     "de": "so bekommst du deinen fokus zurück (laut neurowissenschaft)",
     "ro": "cum să-ți recuperezi atenția (după neuroștiință)",
     "hu": "hogyan szerezd vissza a figyelmed (az idegtudomány szerint)",
-    "es-419": "cómo recuperar tu atención (según la neurociencia)"
+    "es-419": "cómo recuperar tu atención (según la neurociencia)",
+    "en": "how to recover your attention (according to neuroscience)",
+    "cs": "jak obnovit svou pozornost (podle neurovědy)",
+    "pl": "jak odzyskać uwagę (według neuronauki)",
+    "sr": "kako da povratiš pažnju (prema neuronauci)",
+    "el": "πώς να ανακτήσεις την προσοχη (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "dikkatini nasıl toplarsin (sinirbilime göre)"
   },
   "legendes": {
     "es": "#atencion #concentracion #productividad #disciplina #detox",
@@ -24,7 +30,13 @@
     "de": "#fokus #konzentration #produktivitaet #disziplin #detox",
     "ro": "#atentie #concentrare #productivitate #disciplina #detox",
     "hu": "#figyelem #koncentracio #produktivitas #fegyelem #detox",
-    "es-419": "#atencion #concentracion #productividad #disciplina #detox"
+    "es-419": "#atencion #concentracion #productividad #disciplina #detox",
+    "en": "#attention #focus #productivity #discipline #detox",
+    "cs": "#pozornost #soustredeni #produktivita #disciplina #detox",
+    "pl": "#uwaga #koncentracja #produktywnosc #dyscyplina #detoks",
+    "sr": "#paznja #koncentracija #produktivnost #disciplina #detoks",
+    "el": "#προσοχή #συγκέντρωση #παραγωγικότητα #πειθαρχία #detox",
+    "tr": "#dikkat #odaklanma #verimlilik #disiplin #detoks"
   },
   "musique": {
     "titre": "original sound",
@@ -102,6 +114,36 @@
         "haut": "cómo recuperar tu",
         "mot": "ATENCIÓN",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to recover your",
+        "mot": "ATTENTION",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak obnovit svou",
+        "mot": "POZORNOST",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak odzyskać",
+        "mot": "UWAGĘ",
+        "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da povratiš",
+        "mot": "PAŽNJU",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να ανακτήσεις την",
+        "mot": "ΠΡΟΣΟΧΗ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "dikkatini nasıl",
+        "mot": "TOPLARSIN",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -178,6 +220,54 @@
           "la investigadora **gloria mark** lleva veinte años midiendo cuánto aguantamos en una pantalla antes de cambiar: en 2004 eran **dos minutos y medio**. hoy, **47 segundos**.",
           "no estás roto. **tu atención está entrenada para saltar**, y se puede volver a entrenar."
         ]
+      },
+      "en": {
+        "titre": "it's not you.",
+        "paragraphes": [
+          "you sit down to study or work and two minutes later you're looking at your phone. and you think **you lack willpower**.",
+          "researcher **gloria mark** has spent twenty years measuring how long we stay on a screen before switching: in 2004 it was **two and a half minutes**. today, **47 seconds**.",
+          "you're not broken. **your attention is trained to jump**, and it can be trained again."
+        ]
+      },
+      "cs": {
+        "titre": "nejde o tebe.",
+        "paragraphes": [
+          "sedneš si studovat nebo pracovat a za dvě minuty se díváš do telefonu. a myslíš si, že **ti chybí síla vůle**.",
+          "vědkyně **gloria mark** už dvacet let měří, jak dlouho vydržíme na obrazovce, než přepneme: v roce 2004 to byly **dvě a půl minuty**. dnes **47 sekund**.",
+          "nejsi rozbitý. **tvoje pozornost je natrénovaná skákat** a dá se natrénovat znovu."
+        ]
+      },
+      "pl": {
+        "titre": "to nie ty.",
+        "paragraphes": [
+          "siadasz uczyć się albo pracować i po dwóch minutach patrzysz w telefon. i myślisz, że **brakuje ci silnej woli**.",
+          "badaczka **gloria mark** od dwudziestu lat mierzy, jak długo wytrzymujemy na ekranie, zanim przełączymy: w 2004 roku było to **dwie i pół minuty**. dziś **47 sekund**.",
+          "nie jesteś zepsuty. **twoja uwaga jest wytrenowana do skakania** i można ją wytrenować na nowo."
+        ]
+      },
+      "sr": {
+        "titre": "nisi ti.",
+        "paragraphes": [
+          "sedneš da učiš ili radiš i posle dva minuta već gledaš telefon. i misliš da **ti nedostaje jaka volja**.",
+          "istraživačica **gloria mark** dvadeset godina meri koliko izdržimo na ekranu pre nego što pređemo na drugi: 2004. bilo je **dva i po minuta**. danas **47 sekundi**.",
+          "nisi pokvaren. **tvoja pažnja je istrenirana da skače** i može ponovo da se istrenira."
+        ]
+      },
+      "el": {
+        "titre": "δεν φταις εσύ.",
+        "paragraphes": [
+          "κάθεσαι να διαβάσεις ή να δουλέψεις και σε δύο λεπτά κοιτάς ήδη το κινητό. και νομίζεις ότι **σου λείπει θέληση**.",
+          "η ερευνήτρια **γκλόρια μαρκ** μετρά εδώ και είκοσι χρόνια πόσο αντέχουμε σε μια οθόνη πριν αλλάξουμε: το 2004 ήταν **δυόμισι λεπτά**. σήμερα, **47 δευτερόλεπτα**.",
+          "δεν είσαι χαλασμένος. **η προσοχή σου έχει εκπαιδευτεί να πηδά** και μπορεί να εκπαιδευτεί ξανά."
+        ]
+      },
+      "tr": {
+        "titre": "sen değilsin.",
+        "paragraphes": [
+          "ders çalışmaya ya da işe oturuyorsun, iki dakika sonra telefona bakıyorsun. ve **irade gücün yok** sanıyorsun.",
+          "araştırmacı **gloria mark** yirmi yıldır ekranda ne kadar kaldığımızı ölçüyor: 2004'te **iki buçuk dakika**ydı. bugün **47 saniye**.",
+          "bozuk değilsin. **dikkatin atlamaya alıştırılmış** ve yeniden eğitilebilir."
+        ]
       }
     },
     {
@@ -252,6 +342,54 @@
           "en un experimento de la universidad de texas, unas 800 personas hicieron pruebas de memoria y concentración con el celular **en la mesa, en el bolsillo o en otra habitación**.",
           "los que lo tenían **en otra habitación** sacaron mejores resultados. y eso que el celular estaba en silencio.",
           "solo tenerlo cerca **gasta parte de tu atención** en no mirarlo."
+        ]
+      },
+      "en": {
+        "titre": "your phone steals",
+        "paragraphes": [
+          "in an experiment at the university of texas, about 800 people took memory and focus tests with their phone **on the desk, in their pocket or in another room**.",
+          "those who had it **in another room** scored better. and the phone was on silent.",
+          "just having it nearby **spends part of your attention** on not looking at it."
+        ]
+      },
+      "cs": {
+        "titre": "telefon ti krade",
+        "paragraphes": [
+          "v experimentu univerzity v texasu dělalo asi 800 lidí testy paměti a soustředění s telefonem **na stole, v kapse nebo v jiné místnosti**.",
+          "ti, kdo ho měli **v jiné místnosti**, dopadli líp. a telefon byl ztlumený.",
+          "už jen to, že ho máš nablízku, **spotřebuje část pozornosti** na to, abys na něj nekoukal."
+        ]
+      },
+      "pl": {
+        "titre": "telefon cię okrada",
+        "paragraphes": [
+          "w eksperymencie uniwersytetu w teksasie około 800 osób robiło testy pamięci i koncentracji z telefonem **na biurku, w kieszeni lub w innym pokoju**.",
+          "ci, którzy mieli go **w innym pokoju**, wypadli lepiej. a telefon był wyciszony.",
+          "samo trzymanie go blisko **zużywa część twojej uwagi** na niepatrzenie."
+        ]
+      },
+      "sr": {
+        "titre": "telefon ti krade",
+        "paragraphes": [
+          "u eksperimentu univerziteta u teksasu oko 800 ljudi radilo je testove pamćenja i koncentracije sa telefonom **na stolu, u džepu ili u drugoj sobi**.",
+          "oni koji su ga imali **u drugoj sobi** postigli su bolje rezultate. a telefon je bio utišan.",
+          "samo to što je blizu **troši deo tvoje pažnje** na to da ne gledaš."
+        ]
+      },
+      "el": {
+        "titre": "το κινητό σου κλέβει",
+        "paragraphes": [
+          "σε ένα πείραμα του πανεπιστημίου του τέξας, περίπου 800 άτομα έκαναν τεστ μνήμης και συγκέντρωσης με το κινητό **στο τραπέζι, στην τσέπη ή σε άλλο δωμάτιο**.",
+          "όσοι το είχαν **σε άλλο δωμάτιο** πήγαν καλύτερα. και το κινητό ήταν στο αθόρυβο.",
+          "μόνο που το έχεις κοντά **ξοδεύει μέρος της προσοχής σου** στο να μην το κοιτάς."
+        ]
+      },
+      "tr": {
+        "titre": "telefon çalıyor",
+        "paragraphes": [
+          "texas üniversitesinde yapılan bir deneyde yaklaşık 800 kişi hafıza ve odak testlerini telefon **masada, cepte ya da başka odada** iken yaptı.",
+          "telefonu **başka odada** olanlar daha iyi sonuç aldı. üstelik telefon sessizdeydi.",
+          "yakında olması bile **dikkatinin bir kısmını** ona bakmamaya harcatıyor."
         ]
       }
     },
@@ -328,6 +466,54 @@
           "mirar una notificación «solo un segundo» no cuesta un segundo: **te deja a medias** un buen rato.",
           "por eso **terminar algo** antes de cambiar, aunque sea pequeño, ya es entrenar tu atención."
         ]
+      },
+      "en": {
+        "titre": "the residue",
+        "paragraphes": [
+          "every time you jump from one task to another, **part of your mind stays on the previous one**. in 2009 a researcher called it **attention residue**.",
+          "looking at a notification \"just for a second\" doesn't cost a second: **it leaves you half-focused** for a good while.",
+          "that's why **finishing something** before switching, even something small, is already training your attention."
+        ]
+      },
+      "cs": {
+        "titre": "zbytek",
+        "paragraphes": [
+          "pokaždé, když přeskočíš z jednoho úkolu na druhý, **část hlavy zůstane u předchozího**. v roce 2009 to jedna vědkyně nazvala **zbytkem pozornosti**.",
+          "podívat se na oznámení „jen na vteřinu“ nestojí vteřinu: **na dlouho tě to rozptýlí**.",
+          "proto je **dokončit něco** před přepnutím, i malé, už trénink pozornosti."
+        ]
+      },
+      "pl": {
+        "titre": "pozostałość",
+        "paragraphes": [
+          "za każdym razem, gdy przeskakujesz z jednego zadania do drugiego, **część głowy zostaje przy poprzednim**. w 2009 roku badaczka nazwała to **pozostałością uwagi**.",
+          "spojrzenie na powiadomienie „tylko na sekundę” nie kosztuje sekundy: **rozprasza cię na dłuższą chwilę**.",
+          "dlatego **skończenie czegoś** przed zmianą, nawet małego, to już trening uwagi."
+        ]
+      },
+      "sr": {
+        "titre": "ostatak",
+        "paragraphes": [
+          "svaki put kad preskočiš sa jednog zadatka na drugi, **deo glave ostane na prethodnom**. 2009. ga je jedna istraživačica nazvala **ostatak pažnje**.",
+          "pogledati obaveštenje „samo na sekund“ ne košta sekund: **razbija te na dugo**.",
+          "zato je **završiti nešto** pre promene, makar sitnicu, već trening pažnje."
+        ]
+      },
+      "el": {
+        "titre": "το υπόλειμμα",
+        "paragraphes": [
+          "κάθε φορά που πηδάς από μια εργασία σε άλλη, **ένα κομμάτι του μυαλού σου μένει στην προηγούμενη**. το 2009 μια ερευνήτρια το ονόμασε **υπόλειμμα προσοχής**.",
+          "το να κοιτάξεις μια ειδοποίηση «μόνο για ένα δευτερόλεπτο» δεν κοστίζει ένα δευτερόλεπτο: **σε αφήνει μισό** για αρκετή ώρα.",
+          "γι' αυτό το **να τελειώσεις κάτι** πριν αλλάξεις, ακόμα και μικρό, είναι ήδη εκπαίδευση της προσοχής."
+        ]
+      },
+      "tr": {
+        "titre": "artık",
+        "paragraphes": [
+          "bir işten diğerine atladığın her seferde **aklının bir kısmı öncekinde kalır**. 2009'da bir araştırmacı buna **dikkat artığı** dedi.",
+          "bildirime «bir saniyeliğine» bakmak bir saniyeye mal olmaz: **seni uzun süre yarım bırakır**.",
+          "bu yüzden değiştirmeden önce **bir şeyi bitirmek**, küçük de olsa, dikkatini eğitmektir."
+        ]
       }
     },
     {
@@ -399,6 +585,54 @@
           "el scroll no desaparece si dejas el hueco vacío. **llénalo con algo que te aporte**.",
           "yo cambié el primer scroll del día por **una lección corta en Sophia**: historia, filosofía, ciencia, geopolítica, literatura, economía.",
           "**10 minutos y un quiz al final**. empiezo el día terminando algo, no saltando de vídeo en vídeo."
+        ]
+      },
+      "en": {
+        "titre": "give it something better",
+        "paragraphes": [
+          "the scroll doesn't disappear if you leave the gap empty. **fill it with something that gives you something**.",
+          "i swapped the first scroll of the day for **a short lesson in the Sophia app**: history, philosophy, science, geopolitics, literature, economics.",
+          "**10 minutes and a quiz at the end**. i start the day finishing something, not jumping from video to video."
+        ]
+      },
+      "cs": {
+        "titre": "dej jí něco lepšího",
+        "paragraphes": [
+          "scroll nezmizí, když necháš místo prázdné. **vyplň ho něčím, co ti něco dá**.",
+          "první scrollování dne jsem vyměnil za **krátkou lekci v aplikaci Sophia**: historie, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "**10 minut a na konci kvíz**. den začínám dokončením něčeho, ne skákáním z videa na video."
+        ]
+      },
+      "pl": {
+        "titre": "daj jej coś lepszego",
+        "paragraphes": [
+          "scroll nie zniknie, jeśli zostawisz pustkę. **wypełnij ją czymś, co coś ci daje**.",
+          "pierwszy scroll dnia zamieniłem na **krótką lekcję w aplikacji Sophia**: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "**10 minut i quiz na końcu**. zaczynam dzień od skończenia czegoś, a nie skakania z filmiku na filmik."
+        ]
+      },
+      "sr": {
+        "titre": "daj joj nešto bolje",
+        "paragraphes": [
+          "skrolovanje ne nestaje ako ostaviš prazninu. **ispuni je nečim što ti nešto daje**.",
+          "ja sam prvo skrolovanje dana zamenio **kratkom lekcijom u aplikaciji Sophia**: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "**10 minuta i kviz na kraju**. dan počinjem završavanjem nečega, a ne skakanjem sa snimka na snimak."
+        ]
+      },
+      "el": {
+        "titre": "δώσε της κάτι καλύτερο",
+        "paragraphes": [
+          "το scroll δεν φεύγει αν αφήσεις το κενό. **γέμισέ το με κάτι που σου προσφέρει**.",
+          "εγώ άλλαξα το πρώτο scroll της ημέρας με **ένα σύντομο μάθημα στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομία.",
+          "**10 λεπτά και ένα κουίζ στο τέλος**. ξεκινώ τη μέρα τελειώνοντας κάτι, όχι πηδώντας από βίντεο σε βίντεο."
+        ]
+      },
+      "tr": {
+        "titre": "ona daha iyisini ver",
+        "paragraphes": [
+          "boşluğu boş bırakırsan kaydırma gitmez. **ona sana bir şey katan bir şey koy**.",
+          "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "**10 dakika ve sonunda bir test**. güne bir şeyi bitirerek başlıyorum, videodan videoya atlayarak değil."
         ]
       }
     },
@@ -475,6 +709,54 @@
           "elige **una sola tarea** y ponte un bloque corto: 25 minutos para empezar. el celular, **en otra habitación** o en un cajón.",
           "cuando acabe el bloque, descansa 5 minutos **sin pantalla**. y vuelta a empezar.",
           "al principio te costará muchísimo (es normal). cada bloque que terminas **te demuestra que puedes aguantar**."
+        ]
+      },
+      "en": {
+        "titre": "one thing at a time.",
+        "paragraphes": [
+          "pick **a single task** and set a short block: 25 minutes to start. the phone **in another room** or in a drawer.",
+          "when the block ends, rest 5 minutes **without a screen**. then start again.",
+          "at first it will be really hard (that's normal). every block you finish **shows you that you can hold on**."
+        ]
+      },
+      "cs": {
+        "titre": "jedna věc najednou.",
+        "paragraphes": [
+          "vyber si **jediný úkol** a dej si krátký blok: pro začátek 25 minut. telefon **v jiné místnosti** nebo v šuplíku.",
+          "až blok skončí, odpočiň si 5 minut **bez obrazovky**. a znovu.",
+          "zpočátku to bude hrozně těžké (to je normální). každý dokončený blok **ti ukáže, že to zvládneš**."
+        ]
+      },
+      "pl": {
+        "titre": "jedna rzecz naraz.",
+        "paragraphes": [
+          "wybierz **jedno zadanie** i ustaw krótki blok: 25 minut na początek. telefon **w innym pokoju** albo w szufladzie.",
+          "gdy blok się skończy, odpocznij 5 minut **bez ekranu**. i od nowa.",
+          "na początku będzie bardzo trudno (to normalne). każdy skończony blok **pokazuje ci, że wytrzymasz**."
+        ]
+      },
+      "sr": {
+        "titre": "jedna stvar odjednom.",
+        "paragraphes": [
+          "izaberi **jedan zadatak** i postavi kratak blok: za početak 25 minuta. telefon **u drugoj sobi** ili u fioci.",
+          "kad blok prođe, odmori 5 minuta **bez ekrana**. pa ponovo.",
+          "u početku će ti biti veoma teško (to je normalno). svaki završeni blok **pokazuje ti da možeš da izdržiš**."
+        ]
+      },
+      "el": {
+        "titre": "ένα πράγμα τη φορά.",
+        "paragraphes": [
+          "διάλεξε **μία μόνο εργασία** και βάλε ένα σύντομο μπλοκ: 25 λεπτά για αρχή. το κινητό **σε άλλο δωμάτιο** ή σε συρτάρι.",
+          "όταν τελειώσει το μπλοκ, ξεκουράσου 5 λεπτά **χωρίς οθόνη**. και ξανά από την αρχή.",
+          "στην αρχή θα σου είναι πολύ δύσκολο (είναι φυσιολογικό). κάθε μπλοκ που τελειώνεις **σου δείχνει ότι μπορείς να αντέξεις**."
+        ]
+      },
+      "tr": {
+        "titre": "bir seferde bir şey.",
+        "paragraphes": [
+          "**tek bir iş** seç ve kısa bir blok koy: başlamak için 25 dakika. telefon **başka odada** ya da çekmecede.",
+          "blok bitince **ekransız** 5 dakika dinlen. sonra yeniden başla.",
+          "başta çok zor gelecek (normal). bitirdiğin her blok **dayanabildiğini gösterir**."
         ]
       }
     },
@@ -555,6 +837,60 @@
           "cada vez que eliges quedarte en una sola cosa, **le cuesta un poco menos**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para cuando lo necesites y **empieza hoy**."
+        ]
+      },
+      "en": {
+        "titre": "your attention isn't broken.",
+        "paragraphes": [
+          "it just got used to **jumping every few seconds**.",
+          "every time you choose to stay with one thing, **it gets a little easier**.",
+          "which one will you try first? comment the number.",
+          "save it for when you need it and **start today**."
+        ]
+      },
+      "cs": {
+        "titre": "tvoje pozornost není rozbitá.",
+        "paragraphes": [
+          "jen si zvykla **skákat každých pár vteřin**.",
+          "pokaždé, když zůstaneš u jediné věci, **jde to o trochu snáz**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to na chvíli, kdy to budeš potřebovat, a **začni dnes**."
+        ]
+      },
+      "pl": {
+        "titre": "twoja uwaga nie jest zepsuta.",
+        "paragraphes": [
+          "po prostu przyzwyczaiła się **skakać co kilka sekund**.",
+          "za każdym razem, gdy zostajesz przy jednej rzeczy, **jest trochę łatwiej**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na moment, gdy będzie potrzebne, i **zacznij dziś**."
+        ]
+      },
+      "sr": {
+        "titre": "tvoja pažnja nije pokvarena.",
+        "paragraphes": [
+          "samo se navikla da **skače na svakih nekoliko sekundi**.",
+          "svaki put kad izabereš da ostaneš na jednoj stvari, **malo ti je lakše**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za kad ti zatreba i **počni danas**."
+        ]
+      },
+      "el": {
+        "titre": "η προσοχή δεν χάλασε.",
+        "paragraphes": [
+          "απλώς συνήθισε να **πηδά κάθε λίγα δευτερόλεπτα**.",
+          "κάθε φορά που επιλέγεις να μείνεις σε ένα πράγμα, **γίνεται λίγο πιο εύκολο**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το για όταν το χρειαστείς και **ξεκίνα σήμερα**."
+        ]
+      },
+      "tr": {
+        "titre": "dikkatin bozuk değil.",
+        "paragraphes": [
+          "sadece **birkaç saniyede bir atlamaya** alıştı.",
+          "tek bir şeyde kalmayı seçtiğin her seferde **biraz daha kolaylaşır**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet, ihtiyacın olduğunda bak ve **bugün başla**."
         ]
       }
     }

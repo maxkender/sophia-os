@@ -1,0 +1,635 @@
+{
+ "id": "mc-044",
+ "source": {
+  "url": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+  "vues": 200200,
+  "publie_le": "2026-10-09",
+  "accroche": "How To Make People Love Talking To You"
+ },
+ "titre": {
+  "en": "How To Make People Love Talking To You",
+  "de": "So reden Menschen gern mit dir",
+  "it": "Come far amare alle persone parlare con te",
+  "fr": "Comment donner envie aux gens de te parler",
+  "pt-BR": "Como fazer as pessoas amarem conversar com você",
+  "es-419": "Cómo hacer que a la gente le encante hablar contigo",
+  "pl": "Jak sprawić, żeby ludzie uwielbiali z tobą rozmawiać",
+  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali"
+ },
+ "legendes": {
+  "en": "A better question gets a better conversation.\n\n#psychology #charisma #socialskills #communication #conversation",
+  "de": "Eine bessere Frage ergibt ein besseres Gespräch.\n\n#psychologie #charisma #socialskills #kommunikation #gespraech",
+  "it": "Una domanda migliore dà una conversazione migliore.\n\n#psicologia #carisma #socialskills #comunicazione #conversazione",
+  "fr": "Une meilleure question donne une meilleure conversation.\n\n#psychologie #charisme #socialskills #communication #conversation",
+  "pt-BR": "Uma pergunta melhor dá uma conversa melhor.\n\n#psicologia #carisma #habilidadessociais #comunicacao #conversa",
+  "es-419": "Una mejor pregunta da una mejor conversación.\n\n#psicologia #carisma #habilidadessociales #comunicacion #conversacion",
+  "pl": "Lepsze pytanie to lepsza rozmowa.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozmowa",
+  "cs": "Lepší otázka znamená lepší rozhovor.\n\n#psychologie #charisma #socialniinteligence #komunikace #rozhovor"
+ },
+ "musique": {
+  "titre": "son original - Trendformusic",
+  "url": "https://www.tiktok.com/music/son-original-7501723046605671223"
+ },
+ "compte": {
+  "images/compte/lions.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7697369614828801302",
+   "slide": 6
+  },
+  "images/compte/homme-masque.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 4
+  },
+  "images/compte/visage-fragmente.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 2
+  },
+  "images/compte/radio-papillons.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 6
+  },
+  "images/compte/sourire.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 4
+  },
+  "images/compte/etoile-vitruve.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 3
+  }
+ },
+ "notes": "Deuxième déclinaison G1 de mc-002 (200 k vues) : même titre mot pour mot, autres étapes que mc-039 (sauter « how are you », suivre la digression, réagir avec le visage, finir sur l'autre), autres images, cta C. Texte de nous dans sa voix et son gabarit ; aucune manipulation. Images de la banque `compte` (aucune IA).",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Make People {Love Talking To You}"
+   },
+   "image": "images/compte/lions.jpg",
+   "de": {
+    "titre": "So reden Menschen {gern mit dir}"
+   },
+   "it": {
+    "titre": "Come far amare alle persone {parlare con te}"
+   },
+   "fr": {
+    "titre": "Comment donner envie aux gens {de te parler}"
+   },
+   "pt-BR": {
+    "titre": "Como fazer as pessoas {amarem conversar com você}"
+   },
+   "es-419": {
+    "titre": "Cómo hacer que a la gente le encante {hablar contigo}"
+   },
+   "pl": {
+    "titre": "Jak sprawić, żeby ludzie {uwielbiali z tobą rozmawiać}"
+   },
+   "cs": {
+    "titre": "Jak zařídit, aby si s tebou lidé {rádi povídali}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU USE IT",
+    "avant": [
+     "Most conversations die in the first thirty seconds.",
+     "Not because people are boring. Because the questions are.",
+     "“How are you?” gets an autopilot answer every single time.",
+     "[Here's how to get a real one.]"
+    ]
+   },
+   "image": "images/compte/homme-masque.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU ES BENUTZT",
+    "avant": [
+     "Die meisten Gespräche sterben in den ersten dreißig Sekunden.",
+     "Nicht, weil Menschen langweilig sind. Sondern die Fragen.",
+     "„Wie geht's?“ bekommt jedes Mal eine Autopilot-Antwort.",
+     "[So bekommst du eine echte.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI USARLO",
+    "avant": [
+     "La maggior parte delle conversazioni muore nei primi trenta secondi.",
+     "Non perché le persone siano noiose. Perché lo sono le domande.",
+     "“Come stai?” riceve ogni volta una risposta in automatico.",
+     "[Ecco come ottenerne una vera.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT DE L'UTILISER",
+    "avant": [
+     "La plupart des conversations meurent dans les trente premières secondes.",
+     "Pas parce que les gens sont ennuyeux. Parce que les questions le sont.",
+     "« Ça va ? » reçoit une réponse automatique à chaque fois.",
+     "[Voici comment en obtenir une vraie.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE USAR",
+    "avant": [
+     "A maioria das conversas morre nos primeiros trinta segundos.",
+     "Não porque as pessoas sejam chatas. Porque as perguntas são.",
+     "“Tudo bem?” recebe uma resposta no automático toda vez.",
+     "[Veja como conseguir uma resposta de verdade.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE USARLO",
+    "avant": [
+     "La mayoría de las conversaciones mueren en los primeros treinta segundos.",
+     "No porque la gente sea aburrida. Sino porque las preguntas lo son.",
+     "“¿Cómo estás?” recibe una respuesta en automático cada vez.",
+     "[Así consigues una de verdad.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM TEGO UŻYJESZ",
+    "avant": [
+     "Większość rozmów umiera w pierwszych trzydziestu sekundach.",
+     "Nie dlatego, że ludzie są nudni. Dlatego, że pytania są nudne.",
+     "„Jak się masz?” za każdym razem dostaje odpowiedź na autopilocie.",
+     "[Oto jak dostać prawdziwą.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ TO POUŽIJEŠ",
+    "avant": [
+     "Většina rozhovorů umírá v prvních třiceti sekundách.",
+     "Ne proto, že jsou lidé nudní. Ale proto, že jsou nudné otázky.",
+     "Na „jak se máš?“ přijde pokaždé odpověď na autopilota.",
+     "[Takhle získáš skutečnou odpověď.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SKIP {“HOW ARE YOU?”}",
+    "avant": [
+     "Everyone answers “good, you?” without thinking.",
+     "Try: “what was the best part of your week?”",
+     "People light up when a question needs a real answer."
+    ],
+    "apres": [
+     "{A better question gets a better conversation.}"
+    ]
+   },
+   "image": "images/compte/visage-fragmente.jpg",
+   "de": {
+    "titre": "LASS {„WIE GEHT'S?“} WEG",
+    "avant": [
+     "Alle antworten „gut, und dir?“ ohne nachzudenken.",
+     "Probier: „Was war das Beste an deiner Woche?“",
+     "Menschen blühen auf, wenn eine Frage eine echte Antwort braucht."
+    ],
+    "apres": [
+     "{Eine bessere Frage ergibt ein besseres Gespräch.}"
+    ]
+   },
+   "it": {
+    "titre": "SALTA {“COME STAI?”}",
+    "avant": [
+     "Tutti rispondono “bene, tu?” senza pensarci.",
+     "Prova: “qual è stata la parte migliore della tua settimana?”",
+     "Le persone si accendono quando una domanda richiede una risposta vera."
+    ],
+    "apres": [
+     "{Una domanda migliore dà una conversazione migliore.}"
+    ]
+   },
+   "fr": {
+    "titre": "OUBLIE {« ÇA VA ? »}",
+    "avant": [
+     "Tout le monde répond « bien, et toi ? » sans réfléchir.",
+     "Essaie : « c'était quoi le meilleur moment de ta semaine ? »",
+     "Les gens s'illuminent quand une question demande une vraie réponse."
+    ],
+    "apres": [
+     "{Une meilleure question donne une meilleure conversation.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "PULE {“TUDO BEM?”}",
+    "avant": [
+     "Todo mundo responde “bem, e você?” sem pensar.",
+     "Tente: “qual foi a melhor parte da sua semana?”",
+     "As pessoas se animam quando uma pergunta pede uma resposta de verdade."
+    ],
+    "apres": [
+     "{Uma pergunta melhor dá uma conversa melhor.}"
+    ]
+   },
+   "es-419": {
+    "titre": "SALTA {“¿CÓMO ESTÁS?”}",
+    "avant": [
+     "Todos responden “bien, ¿tú?” sin pensar.",
+     "Prueba: “¿cuál fue lo mejor de tu semana?”",
+     "La gente se ilumina cuando una pregunta pide una respuesta real."
+    ],
+    "apres": [
+     "{Una mejor pregunta da una mejor conversación.}"
+    ]
+   },
+   "pl": {
+    "titre": "POMIŃ {„JAK SIĘ MASZ?”}",
+    "avant": [
+     "Wszyscy odpowiadają „dobrze, a ty?” bez zastanowienia.",
+     "Spróbuj: „co było najlepsze w twoim tygodniu?”",
+     "Ludzie się rozjaśniają, gdy pytanie wymaga prawdziwej odpowiedzi."
+    ],
+    "apres": [
+     "{Lepsze pytanie to lepsza rozmowa.}"
+    ]
+   },
+   "cs": {
+    "titre": "VYNECH {„JAK SE MÁŠ?“}",
+    "avant": [
+     "Všichni odpovídají „dobře, a ty?“ bez přemýšlení.",
+     "Zkus: „co bylo nejlepší na tvém týdnu?“",
+     "Lidé se rozzáří, když otázka vyžaduje skutečnou odpověď."
+    ],
+    "apres": [
+     "{Lepší otázka znamená lepší rozhovor.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "FOLLOW {THE TANGENT}",
+    "avant": [
+     "They mention a side detail. “...when I lived in Lisbon.”",
+     "Go there: “wait, you lived in Lisbon? how come?”",
+     "Tangents are where the real stories hide."
+    ],
+    "apres": [
+     "{The main topic is the script. The tangent is the person.}"
+    ]
+   },
+   "image": "images/compte/radio-papillons.jpg",
+   "de": {
+    "titre": "FOLGE {DEM ABSTECHER}",
+    "avant": [
+     "Sie erwähnen ein Nebendetail. „...als ich in Lissabon gewohnt habe.“",
+     "Geh darauf ein: „Warte, du hast in Lissabon gewohnt? Wie kam das?“",
+     "In den Abstechern verstecken sich die echten Geschichten."
+    ],
+    "apres": [
+     "{Das Hauptthema ist das Skript. Der Abstecher ist der Mensch.}"
+    ]
+   },
+   "it": {
+    "titre": "SEGUI {LA DIGRESSIONE}",
+    "avant": [
+     "Accennano a un dettaglio di lato. “...quando vivevo a Lisbona.”",
+     "Vacci: “aspetta, hai vissuto a Lisbona? come mai?”",
+     "Le digressioni sono dove si nascondono le storie vere."
+    ],
+    "apres": [
+     "{L'argomento principale è il copione. La digressione è la persona.}"
+    ]
+   },
+   "fr": {
+    "titre": "SUIS {LA DIGRESSION}",
+    "avant": [
+     "Ils mentionnent un détail en passant. « ...quand j'habitais à Lisbonne. »",
+     "Vas-y : « attends, tu as habité à Lisbonne ? pourquoi ? »",
+     "Les digressions, c'est là que se cachent les vraies histoires."
+    ],
+    "apres": [
+     "{Le sujet principal, c'est le script. La digression, c'est la personne.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SIGA {A TANGENTE}",
+    "avant": [
+     "Elas mencionam um detalhe de lado. “...quando eu morava em Lisboa.”",
+     "Vá por aí: “espera, você morou em Lisboa? como assim?”",
+     "As tangentes são onde as histórias de verdade se escondem."
+    ],
+    "apres": [
+     "{O assunto principal é o roteiro. A tangente é a pessoa.}"
+    ]
+   },
+   "es-419": {
+    "titre": "SIGUE {LA TANGENTE}",
+    "avant": [
+     "Mencionan un detalle de pasada. “...cuando vivía en Lisboa.”",
+     "Ve por ahí: “espera, ¿viviste en Lisboa? ¿cómo así?”",
+     "Las tangentes son donde se esconden las historias de verdad."
+    ],
+    "apres": [
+     "{El tema principal es el guion. La tangente es la persona.}"
+    ]
+   },
+   "pl": {
+    "titre": "IDŹ ZA {DYGRESJĄ}",
+    "avant": [
+     "Wspominają o bocznym szczególe. „...kiedy mieszkałem w Lizbonie.”",
+     "Idź tam: „czekaj, mieszkałeś w Lizbonie? jak to się stało?”",
+     "W dygresjach kryją się prawdziwe historie."
+    ],
+    "apres": [
+     "{Główny temat to scenariusz. Dygresja to człowiek.}"
+    ]
+   },
+   "cs": {
+    "titre": "JDI ZA {ODBOČKOU}",
+    "avant": [
+     "Zmíní vedlejší detail. „...když jsem bydlel v Lisabonu.“",
+     "Jdi tam: „počkej, ty jsi bydlel v Lisabonu? jak to?“",
+     "V odbočkách se skrývají skutečné příběhy."
+    ],
+    "apres": [
+     "{Hlavní téma je scénář. Odbočka je člověk.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "REACT {WITH YOUR FACE}",
+    "avant": [
+     "Let your eyebrows move. Laugh when it's funny. Wince when it hurts.",
+     "A blank face makes people stop mid-sentence.",
+     "People keep talking to a face that listens."
+    ],
+    "apres": [
+     "{Your reaction is the reward for opening up.}"
+    ]
+   },
+   "image": "images/compte/sourire.jpg",
+   "de": {
+    "titre": "REAGIERE {MIT DEM GESICHT}",
+    "avant": [
+     "Lass die Augenbrauen sich bewegen. Lach, wenn es lustig ist. Zuck zusammen, wenn es weh tut.",
+     "Ein leeres Gesicht lässt Leute mitten im Satz verstummen.",
+     "Menschen reden weiter mit einem Gesicht, das zuhört."
+    ],
+    "apres": [
+     "{Deine Reaktion ist die Belohnung dafür, dass sie sich öffnen.}"
+    ]
+   },
+   "it": {
+    "titre": "REAGISCI {CON LA FACCIA}",
+    "avant": [
+     "Lascia muovere le sopracciglia. Ridi quando fa ridere. Fai una smorfia quando fa male.",
+     "Una faccia vuota fa smettere di parlare a metà frase.",
+     "Le persone continuano a parlare a una faccia che ascolta."
+    ],
+    "apres": [
+     "{La tua reazione è il premio per essersi aperti.}"
+    ]
+   },
+   "fr": {
+    "titre": "RÉAGIS {AVEC TON VISAGE}",
+    "avant": [
+     "Laisse tes sourcils bouger. Ris quand c'est drôle. Grimace quand ça fait mal.",
+     "Un visage vide fait s'arrêter les gens en pleine phrase.",
+     "On continue de parler à un visage qui écoute."
+    ],
+    "apres": [
+     "{Ta réaction est la récompense de s'être ouvert.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "REAJA {COM O ROSTO}",
+    "avant": [
+     "Deixe as sobrancelhas se mexerem. Ria quando for engraçado. Faça uma careta quando doer.",
+     "Um rosto vazio faz as pessoas pararem no meio da frase.",
+     "As pessoas continuam falando com um rosto que escuta."
+    ],
+    "apres": [
+     "{Sua reação é a recompensa por se abrirem.}"
+    ]
+   },
+   "es-419": {
+    "titre": "REACCIONA {CON LA CARA}",
+    "avant": [
+     "Deja que se muevan tus cejas. Ríete cuando sea gracioso. Haz una mueca cuando duela.",
+     "Una cara en blanco hace que la gente se detenga a media frase.",
+     "La gente sigue hablándole a una cara que escucha."
+    ],
+    "apres": [
+     "{Tu reacción es el premio por abrirse.}"
+    ]
+   },
+   "pl": {
+    "titre": "REAGUJ {TWARZĄ}",
+    "avant": [
+     "Pozwól brwiom się ruszać. Śmiej się, gdy jest śmiesznie. Skrzyw się, gdy boli.",
+     "Pusta twarz sprawia, że ludzie milkną w pół zdania.",
+     "Ludzie dalej mówią do twarzy, która słucha."
+    ],
+    "apres": [
+     "{Twoja reakcja to nagroda za otwarcie się.}"
+    ]
+   },
+   "cs": {
+    "titre": "REAGUJ {OBLIČEJEM}",
+    "avant": [
+     "Nech obočí hýbat se. Směj se, když je to vtipné. Ušklíbni se, když to bolí.",
+     "Prázdný obličej způsobí, že lidé umlknou uprostřed věty.",
+     "Lidé mluví dál k obličeji, který poslouchá."
+    ],
+    "apres": [
+     "{Tvoje reakce je odměna za to, že se otevřeli.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{BRING SOMETHING} BACK",
+    "avant": [
+     "Conversations stay alive when you have a few odd facts to offer in return.",
+     "Listening plus one good fact beats ten polite questions."
+    ],
+    "apres": [
+     "I read one lesson a day on {Sophia.} Curious people are easy to remember.",
+     "{Good talkers trade. They don't interview.}"
+    ]
+   },
+   "de": {
+    "titre": "{BRING ETWAS} ZURÜCK",
+    "avant": [
+     "Gespräche bleiben lebendig, wenn du ein paar seltsame Fakten zum Tausch hast.",
+     "Zuhören plus ein guter Fakt schlägt zehn höfliche Fragen."
+    ],
+    "apres": [
+     "Ich lese jeden Tag eine Lektion auf {Sophia.} Neugierige Menschen bleiben im Gedächtnis.",
+     "{Gute Redner tauschen. Sie interviewen nicht.}"
+    ]
+   },
+   "it": {
+    "titre": "{PORTA QUALCOSA} IN CAMBIO",
+    "avant": [
+     "Le conversazioni restano vive quando hai qualche fatto strano da offrire in cambio.",
+     "Ascoltare più un buon fatto batte dieci domande educate."
+    ],
+    "apres": [
+     "Leggo una lezione al giorno su {Sophia.} Le persone curiose sono facili da ricordare.",
+     "{I bravi conversatori scambiano. Non intervistano.}"
+    ]
+   },
+   "fr": {
+    "titre": "{RAPPORTE QUELQUE CHOSE} EN RETOUR",
+    "avant": [
+     "Les conversations restent vivantes quand tu as quelques faits bizarres à offrir en retour.",
+     "Écouter plus un bon fait vaut mieux que dix questions polies."
+    ],
+    "apres": [
+     "Je lis une leçon par jour sur {Sophia.} Les gens curieux sont faciles à retenir.",
+     "{Les bons interlocuteurs échangent. Ils n'interrogent pas.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{TRAGA ALGO} EM TROCA",
+    "avant": [
+     "Conversas continuam vivas quando você tem alguns fatos curiosos pra oferecer em troca.",
+     "Ouvir mais um bom fato vale mais que dez perguntas educadas."
+    ],
+    "apres": [
+     "Eu leio uma lição por dia no {Sophia.} Pessoas curiosas são fáceis de lembrar.",
+     "{Bons de papo trocam. Não entrevistam.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{TRAE ALGO} A CAMBIO",
+    "avant": [
+     "Las conversaciones siguen vivas cuando tienes algunos datos raros que ofrecer a cambio.",
+     "Escuchar más un buen dato vale más que diez preguntas educadas."
+    ],
+    "apres": [
+     "Leo una lección al día en {Sophia.} A la gente curiosa es fácil recordarla.",
+     "{Los buenos conversadores intercambian. No entrevistan.}"
+    ]
+   },
+   "pl": {
+    "titre": "{PRZYNIEŚ COŚ} W ZAMIAN",
+    "avant": [
+     "Rozmowy żyją, gdy masz kilka dziwnych faktów do zaoferowania w zamian.",
+     "Słuchanie plus jeden dobry fakt bije dziesięć grzecznych pytań."
+    ],
+    "apres": [
+     "Czytam jedną lekcję dziennie w {Sophia.} Ciekawych ludzi łatwo zapamiętać.",
+     "{Dobrzy rozmówcy wymieniają się. Nie przepytują.}"
+    ]
+   },
+   "cs": {
+    "titre": "{PŘINES NĚCO} NA OPLÁTKU",
+    "avant": [
+     "Rozhovory zůstávají živé, když máš pár zvláštních faktů, které můžeš nabídnout na oplátku.",
+     "Poslouchat a přidat jeden dobrý fakt je lepší než deset zdvořilých otázek."
+    ],
+    "apres": [
+     "Každý den si přečtu jednu lekci na {Sophia.} Zvědavé lidi je snadné si zapamatovat.",
+     "{Dobří mluvčí si vyměňují. Nevyslýchají.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "END {ON THEM} (SAVE THIS)",
+    "avant": [
+     "Your last line is what they carry home.",
+     "“I loved hearing about that.” “Tell me how it ends next time.”",
+     "People remember how a conversation ended."
+    ],
+    "apres": [
+     "{Try one real question in your next conversation.}"
+    ]
+   },
+   "image": "images/compte/etoile-vitruve.jpg",
+   "de": {
+    "titre": "ENDE {BEI IHNEN} (SPEICHER DAS)",
+    "avant": [
+     "Dein letzter Satz ist das, was sie mit nach Hause nehmen.",
+     "„Ich habe gern zugehört.“ „Erzähl mir nächstes Mal, wie es ausgeht.“",
+     "Menschen erinnern sich daran, wie ein Gespräch endete."
+    ],
+    "apres": [
+     "{Probier im nächsten Gespräch eine echte Frage.}"
+    ]
+   },
+   "it": {
+    "titre": "FINISCI {SU DI LORO} (SALVALO)",
+    "avant": [
+     "La tua ultima frase è quella che si portano a casa.",
+     "“Mi è piaciuto ascoltarti.” “La prossima volta dimmi come va a finire.”",
+     "Le persone ricordano come è finita una conversazione."
+    ],
+    "apres": [
+     "{Prova una domanda vera nella tua prossima conversazione.}"
+    ]
+   },
+   "fr": {
+    "titre": "FINIS {SUR EUX} (GARDE ÇA)",
+    "avant": [
+     "Ta dernière phrase, c'est ce qu'ils ramènent chez eux.",
+     "« J'ai adoré t'écouter. » « Dis-moi comment ça finit la prochaine fois. »",
+     "On se souvient de la façon dont une conversation s'est terminée."
+    ],
+    "apres": [
+     "{Essaie une vraie question dans ta prochaine conversation.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "TERMINE {NELES} (SALVA ISSO)",
+    "avant": [
+     "Sua última frase é o que elas levam pra casa.",
+     "“Adorei ouvir isso.” “Me conta como termina da próxima vez.”",
+     "As pessoas lembram de como a conversa terminou."
+    ],
+    "apres": [
+     "{Teste uma pergunta de verdade na sua próxima conversa.}"
+    ]
+   },
+   "es-419": {
+    "titre": "TERMINA {EN ELLOS} (GUARDA ESTO)",
+    "avant": [
+     "Tu última frase es lo que se llevan a casa.",
+     "“Me encantó escucharte.” “La próxima vez cuéntame cómo termina.”",
+     "La gente recuerda cómo terminó una conversación."
+    ],
+    "apres": [
+     "{Prueba una pregunta real en tu próxima conversación.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAKOŃCZ {NA NICH} (ZAPISZ TO)",
+    "avant": [
+     "Twoje ostatnie zdanie to to, co zabierają do domu.",
+     "„Uwielbiałem tego słuchać.” „Następnym razem opowiedz, jak się skończyło.”",
+     "Ludzie pamiętają, jak rozmowa się skończyła."
+    ],
+    "apres": [
+     "{Spróbuj jednego prawdziwego pytania w następnej rozmowie.}"
+    ]
+   },
+   "cs": {
+    "titre": "SKONČI {U NICH} (ULOŽ SI TO)",
+    "avant": [
+     "Tvoje poslední věta je to, co si odnesou domů.",
+     "„Moc rád jsem tě poslouchal.“ „Příště mi řekni, jak to dopadlo.“",
+     "Lidé si pamatují, jak rozhovor skončil."
+    ],
+    "apres": [
+     "{Zkus v dalším rozhovoru jednu skutečnou otázku.}"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "1813a5cd-a702-4337-a51f-a45831ad468a"
+}

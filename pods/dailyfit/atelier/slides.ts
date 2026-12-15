@@ -37,6 +37,8 @@ GlobalFonts.registerFromPath(P("Vollkorn-Regular.ttf"), "Phrase");
 GlobalFonts.registerFromPath(P("OpenSans-400.ttf"), "PhraseSans");
 // @fit.zone86 (2e compte modèle, 11/12) : Jost (sa Futura), PT Sans Narrow, Caveat Brush ; le grec en Didact Gothic et Roboto Condensed (repli glyphe par glyphe).
 GlobalFonts.registerFromPath(P("Jost-500.ttf"), "Jost");
+GlobalFonts.registerFromPath(P("Jost-400.ttf"), "JostFin");
+GlobalFonts.registerFromPath(P("Jost-600.ttf"), "JostGras");
 GlobalFonts.registerFromPath(P("DidactGothic-Regular.ttf"), "Didact");
 GlobalFonts.registerFromPath(P("PTSansNarrow-Bold.ttf"), "EtroitGras");
 GlobalFonts.registerFromPath(P("PTSansNarrow-Regular.ttf"), "Etroit");
@@ -44,6 +46,9 @@ GlobalFonts.registerFromPath(P("RobotoCondensed-700.ttf"), "RobotoEtroitGras");
 GlobalFonts.registerFromPath(P("RobotoCondensed-400.ttf"), "RobotoEtroit");
 GlobalFonts.registerFromPath(P("CaveatBrush-400.ttf"), "Pinceau");
 GlobalFonts.registerFromPath(P("Itim-Regular.ttf"), "Itim");
+GlobalFonts.registerFromPath(P("Andika-Regular.ttf"), "Andika");
+GlobalFonts.registerFromPath(P("OpenSans-700.ttf"), "OpenGras");
+GlobalFonts.registerFromPath(P("SourceSans3-700.ttf"), "SourceGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 
@@ -74,7 +79,7 @@ export type MisePoint = {
 /** Un bloc de SON texte, là où il était (style « blocs », @fit.zone86) : son rectangle [x, y, l, h] (y = le haut de ses lettres), sa police, sa taille, sa couleur. */
 export type Bloc = {
   zone: [number, number, number, number];
-  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim";
+  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim" | "andika" | "source_gras" | "jost_fin" | "jost_gras" | "open";
   taille: number;
   couleur: string;
   align?: "center" | "left";
@@ -105,7 +110,7 @@ export type Slide = {
   image: string;
   fond?: string;
   /** Pour `npm run fond` : les rectangles où retirer son texte sombre ([x, y, l, h] sur 1080 × 1440), le seuil de clarté, et `tout` pour retirer TOUT le rectangle (une illustration). */
-  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: [number, number, number, number][]; vide?: boolean; /** Des rectangles retouchés EN ENTIER (FSR) : ses icônes sur son fond uni. */ rects?: [number, number, number, number][]; /** Des rectangles remplis de la couleur de SON fond quand il est parfaitement uni. */ aplat?: [number, number, number, number][] };
+  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: [number, number, number, number][]; vide?: boolean; /** Des rectangles retouchés EN ENTIER (FSR) : ses icônes sur son fond uni. */ rects?: [number, number, number, number][]; /** Des rectangles remplis de la couleur de SON fond quand il est parfaitement uni. */ aplat?: [number, number, number, number][]; /** Des rectangles retouchés par TELEA (OpenCV, rapide, sans modèle appris) : une illustration sous la carte Calyra. */ telea?: [number, number, number, number][] };
   texte?: Texte;
   /** La slide Calyra : la carte (x, y de son coin, largeur), ses libellés par langue. */
   calyra?: { x: number; y: number; largeur: number; carte: Record<string, Carte> };
@@ -283,13 +288,18 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
 }
 
 /** Le haut des lettres hautes (k, b, d, H) au-dessus de la ligne de base, en fraction de la taille. */
-const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72 };
+const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72, andika: 0.79, source_gras: 0.71, jost_fin: 0.78, jost_gras: 0.78, open: 0.76 };
 const POLICES: Record<Bloc["police"], string> = {
   jost: "Jost, Didact",
   etroit: "Etroit, RobotoEtroit",
   etroit_gras: "EtroitGras, RobotoEtroitGras",
   pinceau: "Pinceau, TitreItalique",
   itim: "Itim, Didact",
+  andika: "Andika, Didact",
+  source_gras: "SourceGras, OpenGras",
+  jost_fin: "JostFin, Didact",
+  jost_gras: "JostGras, Didact",
+  open: "PhraseSans",
 };
 /** Ses blocs de texte (@fit.zone86) : chacun dans sa zone, à sa taille ; la taille baisse d'elle-même si une langue est plus longue. */
 function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue: string) {
@@ -314,7 +324,12 @@ function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue
         const x = b.align === "left" ? b.zone[0] : b.zone[0] + l / 2 - lw / 2;
         const y0 = (b.vertical === "centre" ? y + (h - haut) / 2 : y) + tt * asc;
         ctx.textAlign = b.align === "left" ? "left" : "center";
-        const xt = b.align === "left" ? x : x + lw / 2;
+        let xt = b.align === "left" ? x : x + lw / 2;
+        // Jamais hors de la slide : le bloc glisse pour garder 24 px de marge.
+        const wmax = Math.max(...ls.map((s) => ctx.measureText(s).width));
+        const g = b.align === "left" ? xt : xt - wmax / 2, dr = g + wmax, W = ctx.canvas.width;
+        if (g < 24) xt += 24 - g;
+        else if (dr > W - 24) xt -= dr - (W - 24);
         ls.forEach((s, i) => {
           if (b.surligne) {
             const w = ctx.measureText(s).width;

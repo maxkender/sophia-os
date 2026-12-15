@@ -23,7 +23,8 @@
   "lv": "Prasmes 10/10, ko pārvalda apdāvinātie",
   "bg": "Умения 10/10, които владеят надарените",
   "fi": "10/10 taidot, jotka lahjakkaat hallitsevat",
-  "lt": "10/10 įgūdžiai, kuriuos įvaldę gabūs žmonės"
+  "lt": "10/10 įgūdžiai, kuriuos įvaldę gabūs žmonės",
+  "nl": "10/10-vaardigheden die hoogbegaafden beheersen"
  },
  "legendes": {
   "fr": "Compétences 10/10 que maîtrisent les surdoués #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +47,8 @@
   "lv": "Prasmes 10/10, ko pārvalda apdāvinātie #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, които владеят надарените #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, jotka lahjakkaat hallitsevat #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "10/10 įgūdžiai, kuriuos įvaldę gabūs žmonės #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "10/10 įgūdžiai, kuriuos įvaldę gabūs žmonės #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "10/10-vaardigheden die hoogbegaafden beheersen #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - T07",
@@ -450,6 +452,25 @@
      },
      {
       "t": "GABŪS ŽMONĖS",
+      "couleur": "brun",
+      "cap": 160
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "DIE HOOGBEGAAFDEN",
+      "couleur": "noir",
+      "cap": 100
+     },
+     {
+      "t": "BEHEERSEN",
       "couleur": "brun",
       "cap": 160
      }
@@ -940,6 +961,29 @@
     "sous": [
      "2-3 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     "SPEEL",
+     [
+      {
+       "t": "SCHAAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WRTbgf6Vg7o",
+     "titre": "LEREN SCHAKEN MET MEESTER JUUL",
+     "chaine": "Meester Juul",
+     "vues": "43K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "15:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrRJbZq8_TTCE6ufjN9phiLatbL1a47DouBsvZs08f7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
    }
   },
   {
@@ -1426,6 +1470,29 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     "BOUW EEN",
+     [
+      {
+       "t": "GEHEUGENPALEIS",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6t9Jl7zomyM",
+     "titre": "Geheugenpaleis bouwen: Snel begrippen onthouden voor VMBO",
+     "chaine": "Meneer Kramer",
+     "vues": "919 weergaven",
+     "date": "3 jaar geleden",
+     "duree": "4:04",
+     "avatar": "https://yt3.ggpht.com/8CVvEvEqIJmJrqm9m7tVcq-mDBH3pEcH4ERRuXfUjgsb1Ef8Nnoc0v_a-5qnCNmv0d397AqNYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -1870,6 +1937,27 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "VOED",
+     [
+      {
+       "t": "JE GEEST",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lessen geschreven",
+      "door echte docenten."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2357,6 +2445,29 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     "BEGRIJP",
+     [
+      {
+       "t": "DE BEURS",
+       "couleur": "#3a8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_htPF65hF68",
+     "titre": "Beleggen voor Beginners Afl.1: Beleggen uitgelegd #Beursspel2021",
+     "chaine": "RTL Z",
+     "vues": "30K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/y4U_P8QPBGtNh7H_tZnvtA1Z4BcTPmQnEXyxM1qG41VTJbUjnF9cDQSyPNsERTSucuA5OMROXzQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -2843,6 +2954,29 @@
     "sous": [
      "15 min mokymosi"
     ]
+   },
+   "nl": {
+    "titre": [
+     "MAAK EEN",
+     [
+      {
+       "t": "MINDMAP",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-cJhrTWC94U",
+     "titre": "Mindmap maken? Zo maak je een mindmap in 7 stappen",
+     "chaine": "Jij Bent Een Superheld",
+     "vues": "200K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mIWQr6_3tEd6Avi3KWDBSiix7NPRRTwGFh5spumkh1Ug=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
    }
   },
   {
@@ -3328,6 +3462,29 @@
     },
     "sous": [
      "kelių dienų treniruotė"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "SPEEL",
+     [
+      {
+       "t": "PIANO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ndfYvhJnloE",
+     "titre": "Piano Leren Spelen - Les 1 van 10 (Beginnersles)",
+     "chaine": "PianoPro.nl",
+     "vues": "438K weergaven",
+     "date": "13 jaar geleden",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mttDb7ywJZJYii1P_tLMnnTPisTRMdrfTajho_zwiiNg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Dagen oefenen"
     ]
    }
   }

@@ -52,6 +52,34 @@ rejette est validée toute seule 5 h après son dépôt.
 - **12/12** : sg-087 refait le post @for.xylp à 1,5 M (« 10/10 SKILLS TO LEARN INSTEAD DOOMSCROLLING » : rêve lucide, salto arrière, lancer un business, self-défense, cta C) en 15 langues, avec une couverture fr un peu variée (« PLUTÔT QUE DE ») pour ne pas reposter celle de sg-085. sg-088 refait « 10/10 Skills that makes you instantly cooler » (Rubik's cube, ballon sur le doigt, stylo, siffler avec les doigts, cta A) en 8 langues (fr, en, de, it, pt-BR, es, tr, pl). **Prochain cta : B.** Restent à refaire : son repost à 372,7 k (7676929019597589792, mêmes slides que sg-087) et le post à 11,4 k (7697274834459413793, mêmes compétences que sg-085). Ce sont presque des doublons, la même famille que sg-085 et sg-087 : un seul par jour, et jamais le même jour qu'un rattrapage de la famille « au lieu de scroller ».
 - **Rattrapages bloqués** : quand le haut de la liste n'a pas de vidéo native (sg-019 et sg-002 en et / lt), prends les suivants (#5, #6) pour faire tes 4 rattrapages du jour. Livrer seulement une partie des langues est permis : le reste revient dans la boîte.
 - **Chaînes à titres traduits (12/12)** : Brasil Trix, Basquete pra vida, Prosto z tablicy, Tekenen en Schilderen met Toon Nagtegaal, Buvesa, Family Nonsense, Howcast (hors en), Kirsche. Tony Jeffries Español, Psych2Go Español et UN POCO MEJOR / UM POUCO MELHOR / TrochuLepší / Un po' di più sont des doublages. Jamais aucune de ces chaînes.
+- **13/12** :
+  - Les langues du label ont changé (23 comptes) : sr, es-419, sv et da sont ajoutées, cs n'y est plus. Un post neuf part dans les langues de `npm run boite`.
+  - sg-089 refait le post @for.xylp à 11,4 k (rêve lucide, poirier, ours, argent à 15 ans, cta B) en 13 langues ; nl a été retirée faute de vidéo native sur l'ours.
+  - **Prochain cta : C.**
+  - Les deux posts @for.xylp qui restent sont des reposts de ce qu'on a déjà fait : 7676929019597589792 (372,7 k) a les mêmes slides que sg-087, et 7677272853175078176 (254,7 k) a le même Glow Up que sg-086. Ne les refais pas en double tant que la boîte ne l'exige pas ; si elle bloque, demande au chef de les écarter.
+- **@thefeedfilter** (relevé avec `npm run veille -- --comptes thefeedfilter`, sortie/veille/2026-12-13) :
+  - Format : fond crème, police à empattements, 3 ou 4 cartes YouTube avec un avis d'une ligne, et une slide d'appli à la fin (« notea », concurrente).
+  - Ses cartes sont des documentaires précis (philosophie de la sorcellerie, Orwell, Dante, idéologies politiques, les Troubles, l'Antarctique tropical). Hors de l'anglais, on ne trouve presque que des chaînes doublées (ExtinctZoo / ZooExtinto / ZoológicoExtinto / WymarłeZoo, SYMPA, GENIAL, SONNENSEITE…).
+  - À refaire seulement dans les langues où chaque sujet a une vraie vidéo native, en fr d'abord ; pas encore fait.
+- **Chaînes à titres traduits (13/12)** : 2Girls1CPU, Gian's Tech, Sofie Rozendaal, Mike Shake, Dr. Eric Berg (Türkçe). Jamais aucune de ces chaînes.
+- **14/12** : premier remake @thefeedfilter, sg-090, refait le post à 240,4 k « Videos to Watch Instead of Scrolling ».
+  - Ses 3 vidéos (pourquoi tout est devenu moche, l'économie expliquée, la 2de Guerre mondiale) sont devenues 3 étapes à notre format : le sujet en titre et son petit avis en sous-titre (« Incroyable. Rien à redire. »). Sa slide « notea » est remplacée par Sophia, cta C, en 3e étape sur 4.
+  - Livré en 11 langues. nl et ro n'ont pas de vidéo native sur l'architecture moderne.
+  - **Prochain cta : A.**
+  - Les autres posts @thefeedfilter se refont pareil. Ceux à documentaires très précis se refont aussi, dans les seules langues à vidéos natives (voir 15/12).
+- **Chaînes à titres traduits (14/12)** : Bilim 101, Kalapacs, Principles by Ray Dalio. Un Peu Mieux / Ein Bisschen Besser et Der Kommandant (toutes langues) sont des doublages. Jamais aucune de ces chaînes.
+- **15/12 : précisions de ROUTINE (#3274), elles passent avant ce qui précède.**
+  - Tu n'écartes rien toi-même : reposts et posts « impossibles » (documentaires précis de @thefeedfilter compris) se refont, dans les langues où chaque sujet a une vraie vidéo native.
+  - Un post peut attendre seulement si le travail dépasse la journée. Il passe alors en premier le lendemain, jamais deux jours de suite.
+  - **16/12, en premier : le @thefeedfilter à 365,3 k** (idéologies politiques, les Troubles, l'Antarctique tropical), reporté le 15/12. L'Antarctique n'a que des chaînes doublées hors de l'anglais : chercher « Antarctique forêt / fossiles / climat passé » par langue sur des chaînes natives (ARTE, radio, télé publique, vulgarisateurs du pays).
+- **15/12, remakes** :
+  - sg-091 refait le repost @for.xylp à 372,7 k, cta A, 12 langues.
+  - sg-092 refait le repost Glow Up à 255,3 k, cta B, 6 langues.
+  - sg-093 refait le @thefeedfilter à 489,7 k, cta C, 5 langues (fr, en, it, es, pt-BR).
+  - Les reposts ont des vidéos différentes de sg-087 et sg-086.
+  - **Prochain cta : A.**
+- **15/12, rattrapages** : sg-075 → da, nl, et ; sg-056 → nl (il n'y a pas de vidéo da « palais de mémoire ») ; sg-004 → da. sg-001 (el, et, fi, lt, lv, sk) attend : il y a trop peu de vidéos natives en fi.
+- **Chaînes à titres traduits ou doublées (15/12)** : Noisulli Fécond, Madame Intentionnelle, Estranha História, JouwWeb (nl), Sprouts (toutes langues), Philosophy Origins, Sadhguru Français. Le réseau Histoire et Mythologie (La Minute d'Histoire et Mythologie, Storia e Mitologia, Geschichte und Mythologie) est doublé. Jamais aucune de ces chaînes.
 
 ## Les règles d'un remake
 

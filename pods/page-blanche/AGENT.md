@@ -223,3 +223,11 @@ Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche editio
 - **Slovaque (sk)** : un compte du label ; les rattrapages sk se font en copiant `posts/<id>.lt.json` (mêmes images) et en traduisant `texte`. Appli : « aplikácia Sophia ».
 - **`npm run photos`** : chercher par mots simples (« notebook », « window ») ; les expressions rendent souvent 0. Son compteur « utilisée 0× » ne voit pas l'usage dans nos posts : vérifier avec `grep -l os_<id> posts/*.json` avant de prendre une image.
 - **Dépôt en 500** (`bleo_verifier_depot … statement timeout`) : relancer, c'est passager (le 3e essai a répondu).
+
+### Notes de routine (13/12)
+- Schéma : `cercle` (entourer une case) et `boite` avec `"epaisseur": 0` (pas de cadre) pour poser une étiquette traduite PAR-DESSUS un texte incrusté dans une image d'origine (ex. `posts/7715183246430014728.schema.py`, le terrier : image gardée, 16 étiquettes couvertes).
+- Photos d'origine sans personne ni marque (gros plans de thé…) : on peut les garder en les recadrant (`image` avec `boite` = zone de la slide d'origine, trouvée par bbox des pixels non blancs) ; modèle `posts/7699800819348016402.schema.py`.
+
+### Notes de routine (14/12)
+- Rattrapage sur machine neuve : prends comme base (`posts/<id>.<base>.json`) une langue dont toutes les photos `sources/os_…` sont présentes, ou remplace les absentes par thème ; les scripts `apply`/`img` du 14/12 font ça (textes par clé `slide.T`, photo recadrée sur l'image entière).
+- Remake dont le compte modèle cite son appli sur la dernière slide sans slide d'appli (@detourdares, @trydetour) : la dernière slide est refaite en schéma, leur photo à gauche et la capture Sophia à droite, + l'App Store (modèle `posts/remakes-14-12.schema.py`). Lundi : veille légère `npm run sources -- --compte amayareading --max 15`.

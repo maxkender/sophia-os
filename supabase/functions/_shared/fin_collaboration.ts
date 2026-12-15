@@ -48,9 +48,33 @@ export function lignePaiement(e: EtatReel): string {
   return e.paie.some((p) => p.paye_at) ? "your last week has already been paid." : "there is no payment due for your last weeks.";
 }
 
+/** Le lundi (AAAA-MM-JJ) de la semaine d'une date, heure de Paris. */
+export function lundiDe(iso: string): string {
+  const jour = new Date(iso.length <= 10 ? `${iso}T12:00:00Z` : iso).toLocaleDateString("en-CA", { timeZone: "Europe/Paris" });
+  const d = new Date(`${jour}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+
+/** Une raison de fin qui coupe la paie de la semaine (posts manquants, jamais posté, aucune activité). */
+const RAISON_SANS_PAIE = /missing|no post|first week|no activity/i;
+
+/**
+ * 13/12 (Max) : un posteur coupé pour les vues en cours de semaine est payé pour cette semaine, qui n'est pas encore
+ * calculée : la ligne le dit (avant : « there is no payment due », faux, et beaucoup ont cru perdre la semaine).
+ */
+export function lignePaiementFin(e: EtatReel, cas: CasFin, le: string, raison: string | null): string {
+  const enCours = lundiDe(le);
+  if (cas !== "kill" || RAISON_SANS_PAIE.test(raison ?? "") || e.paie.some((p) => p.semaine === enCours)) return lignePaiement(e);
+  const s = situation(e);
+  const avant = s.a_payer.length ? `${lignePaiement(e).replace(/\.$/, "")}; ` : "";
+  const quand = e.canal_paie === "ruul" ? "via Ruul with your next payment" : `on Monday ${dateCourte(lundiDePaie(enCours))} via ${e.canal_paie === "mellow" ? "Mellow" : "Upwork"}`;
+  return `${avant}the week of ${dateCourte(enCours)} is paid as usual, ${quand}.`;
+}
+
 /** La page « collaboration terminée » (et le message de fin, mot pour mot). */
 export function texteFin(e: EtatReel, cas: CasFin, le: string, raison: string | null): string {
-  const paiement = `Payment: ${lignePaiement(e)}`;
+  const paiement = `Payment: ${lignePaiementFin(e, cas, le, raison)}`;
   const fin = "You no longer need to post. Thank you for your work.";
   if (cas === "demande") return [`Your contract ended at your request on ${dateCourte(le)}.`, paiement, fin].join("\n");
   return [

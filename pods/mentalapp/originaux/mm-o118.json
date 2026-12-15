@@ -23,7 +23,8 @@
   "el": "πράγματα που σπαταλούν τα 20 σου, σε κατάταξη #20 #mentalmaxxing #tierlist #αυτοβελτίωση",
   "fi": "asiat, jotka tuhlaavat 20-vuotiaana, järjestyksessä #parikymppiset #mentalmaxxing #tierlist #itsensäkehittäminen",
   "lv": "lietas, kas izšķiež tavus 20 gadus, reitingā #20 #mentalmaxxing #tierlist #pašattīstība",
-  "sv": "saker som slösar bort dina 20-år, rankat #20 #mentalmaxxing #tierlist #självutveckling"
+  "sv": "saker som slösar bort dina 20-år, rankat #20 #mentalmaxxing #tierlist #självutveckling",
+  "sk": "veci, ktoré ti premárnia dvadsiatku, zoradené #dvadsiatka #mentalmaxxing #tierlist #sebarozvoj"
  },
  "couverture": {
   "mise": "classique",
@@ -56,7 +57,8 @@
    "el": "πράγματα που",
    "fi": "asiat, jotka",
    "lv": "lietas, kas",
-   "sv": "saker som"
+   "sv": "saker som",
+   "sk": "veci, ktoré"
   },
   "gros": {
    "en": "waste",
@@ -78,7 +80,8 @@
    "el": "σπαταλούν",
    "fi": "tuhlaavat",
    "lv": "izšķiež",
-   "sv": "slösar bort"
+   "sv": "slösar bort",
+   "sk": "premárnia"
   },
   "bas": {
    "en": "your 20s",
@@ -100,7 +103,8 @@
    "el": "τα 20 σου",
    "fi": "parikymppisi",
    "lv": "tavus 20 gadus",
-   "sv": "dina 20-år"
+   "sv": "dina 20-år",
+   "sk": "tvoju dvadsiatku"
   },
   "edition": {
    "en": "no regrets edition",
@@ -122,7 +126,8 @@
    "el": "έκδοση: χωρίς τύψεις",
    "fi": "ei kadu -painos",
    "lv": "bez nožēlas izdevums",
-   "sv": "ingen ånger-upplagan"
+   "sv": "ingen ånger-upplagan",
+   "sk": "bez ľútosti"
   },
   "par_langue": {
    "fr": {
@@ -352,6 +357,18 @@
      ]
     },
     "mise": "collage"
+   },
+   "sk": {
+    "image": {
+     "src": "7692811167261248775/1",
+     "boite": [
+      134,
+      280,
+      746,
+      588
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -375,7 +392,8 @@
   "el": "απόδειξέ μου ότι κάνω λάθος",
   "fi": "todista, että olen väärässä",
   "lv": "pierādi, ka kļūdos",
-  "sv": "bevisa att jag har fel"
+  "sv": "bevisa att jag har fel",
+  "sk": "dokáž, že sa mýlim"
  },
  "pied": {
   "en": "what are you doing with your 20s?",
@@ -397,7 +415,8 @@
   "el": "τι κάνεις με τα 20 σου;",
   "fi": "mitä teet parikymppisenä?",
   "lv": "ko tu dari savos 20 gados?",
-  "sv": "vad gör du med dina 20-år?"
+  "sv": "vad gör du med dina 20-år?",
+  "sk": "čo robíš so svojou dvadsiatkou?"
  },
  "rangs": [
   {
@@ -424,7 +443,8 @@
     "el": "η καλύτερη επένδυση",
     "fi": "paras sijoitus",
     "lv": "labākā investīcija",
-    "sv": "bästa investeringen"
+    "sv": "bästa investeringen",
+    "sk": "najlepšia investícia"
    },
    "cases": [
     {
@@ -455,7 +475,8 @@
       "el": "να μάθεις|μια δεξιότητα",
       "fi": "uuden taidon|oppiminen",
       "lv": "apgūt|prasmi",
-      "sv": "lära sig|en färdighet"
+      "sv": "lära sig|en färdighet",
+      "sk": "učiť sa|zručnosť"
      }
     },
     {
@@ -489,7 +510,8 @@
       "el": "road trip",
       "fi": "road trip",
       "lv": "ceļojums|ar auto",
-      "sv": "roadtrip"
+      "sv": "roadtrip",
+      "sk": "road trip"
      }
     },
     {
@@ -520,7 +542,8 @@
       "el": "βάρη",
       "fi": "salitreeni",
       "lv": "trenažieru zāle",
-      "sv": "styrketräning"
+      "sv": "styrketräning",
+      "sk": "posilňovanie"
      }
     }
    ]
@@ -549,7 +572,8 @@
     "el": "έξυπνο",
     "fi": "fiksua",
     "lv": "gudri",
-    "sv": "smart"
+    "sv": "smart",
+    "sk": "múdre"
    },
    "cases": [
     {
@@ -580,7 +604,8 @@
       "el": "διάβασμα",
       "fi": "lukeminen",
       "lv": "lasīšana",
-      "sv": "läsa"
+      "sv": "läsa",
+      "sk": "čítanie"
      }
     },
     {
@@ -611,7 +636,8 @@
       "el": "μαγείρεμα",
       "fi": "ruoanlaitto",
       "lv": "gatavošana",
-      "sv": "matlagning"
+      "sv": "matlagning",
+      "sk": "varenie"
      }
     },
     {
@@ -642,7 +668,8 @@
       "el": "πεζοπορία",
       "fi": "vaellus",
       "lv": "pārgājieni",
-      "sv": "vandring"
+      "sv": "vandring",
+      "sk": "turistika"
      }
     },
     {
@@ -673,7 +700,8 @@
       "el": "να κρατάς|τον λόγο σου",
       "fi": "sanansa|pitäminen",
       "lv": "turēt|vārdu",
-      "sv": "hålla|vad du lovar"
+      "sv": "hålla|vad du lovar",
+      "sk": "dodržať|slovo"
      }
     }
    ]
@@ -702,7 +730,8 @@
     "el": "οκ",
     "fi": "ok",
     "lv": "normāli",
-    "sv": "okej"
+    "sv": "okej",
+    "sk": "v pohode"
    },
    "cases": [
     {
@@ -733,7 +762,8 @@
       "el": "σκάκι",
       "fi": "shakki",
       "lv": "šahs",
-      "sv": "schack"
+      "sv": "schack",
+      "sk": "šach"
      }
     },
     {
@@ -764,7 +794,8 @@
       "el": "φτιάχνω PC",
       "fi": "PC:n kasaus",
       "lv": "datora salikšana",
-      "sv": "bygga dator"
+      "sv": "bygga dator",
+      "sk": "stavba PC"
      }
     },
     {
@@ -795,7 +826,8 @@
       "el": "ένα podcast",
       "fi": "podcast",
       "lv": "podkāsts",
-      "sv": "en podd"
+      "sv": "en podd",
+      "sk": "podcast"
      }
     },
     {
@@ -826,7 +858,8 @@
       "el": "γιόγκα",
       "fi": "jooga",
       "lv": "joga",
-      "sv": "yoga"
+      "sv": "yoga",
+      "sk": "joga"
      }
     }
    ]
@@ -855,7 +888,8 @@
     "el": "μεχ",
     "fi": "meh",
     "lv": "tā nekas",
-    "sv": "meh"
+    "sv": "meh",
+    "sk": "nič moc"
    },
    "cases": [
     {
@@ -886,7 +920,8 @@
       "el": "μια σειρά",
       "fi": "sarja",
       "lv": "seriāls",
-      "sv": "en serie"
+      "sv": "en serie",
+      "sk": "seriál"
      }
     },
     {
@@ -917,7 +952,8 @@
       "el": "καφές",
       "fi": "kahvi",
       "lv": "kafija",
-      "sv": "kaffe"
+      "sv": "kaffe",
+      "sk": "káva"
      }
     },
     {
@@ -948,7 +984,8 @@
       "el": "νέο outfit",
       "fi": "uusi asu",
       "lv": "jauns tērps",
-      "sv": "ny outfit"
+      "sv": "ny outfit",
+      "sk": "nový outfit"
      }
     },
     {
@@ -979,7 +1016,8 @@
       "el": "δισκάδικο",
       "fi": "levykauppa",
       "lv": "plašu veikals",
-      "sv": "skivbutik"
+      "sv": "skivbutik",
+      "sk": "obchod|s platňami"
      }
     }
    ]
@@ -1008,7 +1046,8 @@
     "el": "χαμένος χρόνος",
     "fi": "hukkaaika",
     "lv": "izšķiests laiks",
-    "sv": "bortkastad tid"
+    "sv": "bortkastad tid",
+    "sk": "stratený čas"
    },
    "cases": [
     {
@@ -1039,7 +1078,8 @@
       "el": "gaming|όλη μέρα",
       "fi": "pelaamista|koko päivä",
       "lv": "spēlēšana|visu dienu",
-      "sv": "gaming|hela dagen"
+      "sv": "gaming|hela dagen",
+      "sk": "hranie|celý deň"
      }
     },
     {
@@ -1070,7 +1110,8 @@
       "el": "έλεγχος για likes",
       "fi": "tykkäysten|tarkistelu",
       "lv": "laiku pārbaude",
-      "sv": "kolla likes"
+      "sv": "kolla likes",
+      "sk": "kontrola lajkov"
      }
     },
     {
@@ -1101,7 +1142,8 @@
       "el": "ξύπνημα αργά",
       "fi": "myöhään|nukkuminen",
       "lv": "ilga gulēšana",
-      "sv": "sovmorgon"
+      "sv": "sovmorgon",
+      "sk": "vyspávanie"
      }
     },
     {
@@ -1132,7 +1174,8 @@
       "el": "youtube|μαραθώνιος",
       "fi": "youtube-|maraton",
       "lv": "youtube|maratons",
-      "sv": "youtube-|maraton"
+      "sv": "youtube-|maraton",
+      "sk": "youtube|maratón"
      }
     }
    ]
@@ -1162,7 +1205,8 @@
    "el": "χαμένη δεκαετία",
    "fi": "hukattu vuosikymmen",
    "lv": "izšķiesta desmitgade",
-   "sv": "bortkastat decennium"
+   "sv": "bortkastat decennium",
+   "sk": "stratená dekáda"
   },
   "cases": [
    {
@@ -1193,7 +1237,8 @@
      "el": "doomscrolling",
      "fi": "doomscrollaus",
      "lv": "doomscrolling",
-     "sv": "doomscrolling"
+     "sv": "doomscrolling",
+     "sk": "doomscrolling"
     }
    },
    {
@@ -1224,7 +1269,8 @@
      "el": "εφαρμογές|στοιχημάτων",
      "fi": "vedonlyönti-|sovellukset",
      "lv": "derību|aplikācijas",
-     "sv": "spelappar"
+     "sv": "spelappar",
+     "sk": "stávkové|aplikácie"
     }
    },
    {
@@ -1255,7 +1301,8 @@
      "el": "ατελείωτα reels",
      "fi": "loputtomat reelsit",
      "lv": "bezgalīgi reels",
-     "sv": "oändliga reels"
+     "sv": "oändliga reels",
+     "sk": "nekonečné|reels"
     }
    },
    {
@@ -1286,7 +1333,8 @@
      "el": "η επιλογή σου|(σχόλιο)",
      "fi": "sinun vaihtoehto|(kommentoi)",
      "lv": "tavs variants|(komentē)",
-     "sv": "ditt alternativ|(kommentera)"
+     "sv": "ditt alternativ|(kommentera)",
+     "sk": "tvoja voľba|(komentár)"
     }
    }
   ]

@@ -116,16 +116,63 @@ export const compterPropositions = (tous: Proposition[]): { toutes: number; a_de
  * Les propositions rangées par jour, le plus récent d'abord, et dans un jour le meilleur score d'abord.
  * `sectionDe` donne l'app d'un label (filtre « app ») ; un concept sans label n'a pas d'app.
  */
-export interface FiltrePropositions { statut: FiltreStatut; recherche: string; section: Section | "sans" | "" }
+export interface FiltrePropositions {
+  statut: FiltreStatut; recherche: string; section: Section | "sans" | "";
+  /** 14/12 (Max) : un seul label (son id), ou `CLE_CONCEPTS` pour les concepts nouveaux ; vide ou absent : tous. */
+  label?: string;
+  /**
+   * 14/12 (Max) : le résultat d'une recherche (un sujet, libre ou donné) : ses cartes à décider et celles mises à plus
+   * tard, ensemble ; vide ou absent : toutes les recherches.
+   */
+  sujetId?: string;
+}
 
-/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé). */
-function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
+/** La clé de label d'une proposition : l'id de son label, ou « concepts » pour un concept nouveau. */
+export const cleLabelDe = (p: Proposition): string => (p.sorte === "label" && p.labelId ? p.labelId : CLE_CONCEPTS);
+
+/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé, label, recherche d'origine). */
+export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
   const q = filtre.recherche.trim().toLowerCase().replace(/^@/, "");
   const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : "sans");
   return tous.filter((p) =>
-    (filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
+    (filtre.sujetId
+      ? p.sujetId === filtre.sujetId
+      : filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
     && (!filtre.section || sectionDeLa(p) === filtre.section)
+    && (!filtre.label || cleLabelDe(p) === filtre.label)
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
+}
+
+/**
+ * 14/12 (Max) : les labels qu'on peut choisir dans l'onglet, avec leur nombre de cartes, par ordre alphabétique ; les
+ * concepts nouveaux à la fin. Le label choisi reste dans la liste même quand il n'a plus de carte.
+ */
+export function labelsDesPropositions(ps: readonly Proposition[], choisi = ""): { cle: string; nom: string; n: number }[] {
+  const m = new Map<string, { cle: string; nom: string; n: number }>();
+  for (const p of ps) {
+    const cle = cleLabelDe(p);
+    const x = m.get(cle) ?? { cle, nom: cle === CLE_CONCEPTS ? "Concepts nouveaux" : p.labelNom ?? "Label", n: 0 };
+    x.n += 1;
+    m.set(cle, x);
+  }
+  if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: choisi === CLE_CONCEPTS ? "Concepts nouveaux" : "Label choisi", n: 0 });
+  return [...m.values()].sort((a, b) =>
+    (a.cle === CLE_CONCEPTS ? 1 : 0) - (b.cle === CLE_CONCEPTS ? 1 : 0) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
+}
+
+/** 14/12 : les cartes d'une recherche déjà décidées (validées ou refusées), qui ne sont plus dans l'onglet. */
+export interface CarteDecidee { handle: string; statut: "valide" | "refuse"; labelNom: string | null }
+
+export async function lireCartesDecideesDuSujet(sujetId: string): Promise<CarteDecidee[]> {
+  const { data, error } = await supabase
+    .from("sources_candidats")
+    .select("handle_tiktok, statut, labels(nom)")
+    .eq("sujet_id", sujetId)
+    .in("statut", ["valide", "refuse"])
+    .order("created_at", { ascending: true });
+  if (error) throw new Error(error.message);
+  type Ligne = { handle_tiktok: string; statut: "valide" | "refuse"; labels: { nom: string } | null };
+  return ((data ?? []) as unknown as Ligne[]).map((l) => ({ handle: String(l.handle_tiktok).replace(/^@+/, ""), statut: l.statut, labelNom: l.labels?.nom ?? null }));
 }
 
 export function rangerPropositions(

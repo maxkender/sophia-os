@@ -1,0 +1,314 @@
+{
+ "post_id": "7715183246430014728",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#592625",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 40,
+      "y": 140,
+      "l": 1000,
+      "taille": 96,
+      "texte": "Rabbit hole of",
+      "align": "centre",
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "image",
+      "x": 278,
+      "y": 310,
+      "l": 515,
+      "h": 772,
+      "source": "sources/7715183246430014728_1.jpg",
+      "boite": [
+       278,
+       310,
+       515,
+       772
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 30,
+      "y": 1130,
+      "l": 1020,
+      "taille": 92,
+      "texte": "autistic interests",
+      "align": "centre",
+      "couleur": "#ffffff"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#b1b1b1",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 1080,
+      "h": 1440,
+      "source": "sources/7715183246430014728_2.jpg",
+      "boite": [
+       0,
+       0,
+       1080,
+       1440
+      ]
+     },
+     {
+      "t": "boite",
+      "x": 80,
+      "y": 202,
+      "l": 230,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Trains",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 325,
+      "y": 202,
+      "l": 230,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Astronomy",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 582,
+      "y": 202,
+      "l": 230,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Geography",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 828,
+      "y": 202,
+      "l": 230,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Computers",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 87,
+      "y": 458,
+      "l": 220,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Planets",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 311,
+      "y": 458,
+      "l": 260,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Programming",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 615,
+      "y": 458,
+      "l": 230,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Dinosaurs",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 841,
+      "y": 458,
+      "l": 210,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Chess",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 95,
+      "y": 707,
+      "l": 240,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Cartography",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 362,
+      "y": 707,
+      "l": 220,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Electronics",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 621,
+      "y": 688,
+      "l": 180,
+      "h": 110,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Geo\ncaching",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 827,
+      "y": 707,
+      "l": 190,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Politics",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 124,
+      "y": 975,
+      "l": 260,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Cephalopods",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 486,
+      "y": 973,
+      "l": 170,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Tetris",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 737,
+      "y": 975,
+      "l": 280,
+      "h": 60,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Coin collecting",
+      "taille": 30,
+      "couleur": "#ffffff"
+     },
+     {
+      "t": "boite",
+      "x": 412,
+      "y": 1305,
+      "l": 250,
+      "h": 110,
+      "epaisseur": 0,
+      "fond": "#3a2a1f",
+      "texte": "Voynich\nmanuscript",
+      "taille": 30,
+      "couleur": "#ffffff"
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#b1b1b1",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 40,
+      "y": 60,
+      "l": 1000,
+      "taille": 66,
+      "texte": "Go down any rabbit hole\nwith Sophia",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 300,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 980,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 40,
+      "y": 1190,
+      "l": 1000,
+      "taille": 44,
+      "texte": "(link in bio)",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

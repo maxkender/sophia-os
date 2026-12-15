@@ -1,0 +1,581 @@
+{
+ "id": "ym-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7617955471890156822",
+  "vues": 349200,
+  "publie_le": "2026-03-16",
+  "accroche": "Treating yourself / Also treating yourself"
+ },
+ "titre": {
+  "en": "This is your sign to write a list of treats you’d love that aren’t food/drink",
+  "hu": "Ez a jel, hogy írj egy listát azokról a jutalmakról, amik nem étel vagy ital",
+  "sr": "Ovo je tvoj znak da napišeš listu nagrada koje voliš, a nisu hrana ni piće",
+  "it": "Questo è il tuo segnale per scrivere una lista di premi che ami e che non sono cibo né bevande",
+  "ro": "Acesta e semnul tău să scrii o listă de răsfățuri care nu sunt mâncare sau băutură",
+  "pt-BR": "Esse é o seu sinal pra escrever uma lista de mimos que você ama e que não são comida nem bebida",
+  "tr": "Bu, yiyecek ya da içecek olmayan ödüllerin listesini yazman için işaret"
+ },
+ "legendes": {
+  "en": "your sign to start your treat list ✨\n\n#selfcare #weightlossjourney #healthyhabits #mindseteating #glowup",
+  "hu": "ez a jel, hogy elkezdd a jutalomlistád ✨\n\n#onfejlesztes #fogyas #egeszsegesszokasok #onszeretet #glowup",
+  "sr": "tvoj znak da počneš listu nagrada ✨\n\n#brigaosebi #mrsavljenje #zdravenavike #motivacija #glowup",
+  "it": "il tuo segnale per iniziare la lista dei premi ✨\n\n#prendersicuradise #dimagrire #abitudinisane #motivazione #glowup",
+  "ro": "semnul tău să-ți începi lista de răsfățuri ✨\n\n#ingrijirepersonala #slabire #obiceiurisanatoase #motivatie #glowup",
+  "pt-BR": "seu sinal pra começar sua lista de mimos ✨\n\n#autocuidado #emagrecimento #habitossaudaveis #motivacao #glowup",
+  "tr": "ödül listene başlaman için işaret ✨\n\n#kendinebakım #zayıflama #sağlıklıalışkanlıklar #motivasyon #glowup"
+ },
+ "musique": {
+  "titre": "Unwritten",
+  "url": "https://www.tiktok.com/music/unwritten-6927704121047549953"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « Treating yourself / Also treating yourself » (349,2 k, 16/03/2026), sa liste de récompenses qui ne se mangent pas. Remake SANS IA : ses 3 slides gardées, le logo de la pizzeria, le soin du visage et la boîte de pizza floutés, ses textes repeints à son rose uni et réécrits dans chaque langue sans marque (« Large Dominos Pepperoni Pizza » devient « Large takeaway pepperoni pizza », « Pizza + Pores » devient « Pizza + skincare »), ses calories et ses prix gardés. Slide Calyra en 3e (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7617955471890156822/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7617955471890156822",
+   "slide": 1
+  },
+  "images/source/7617955471890156822/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7617955471890156822",
+   "slide": 2
+  },
+  "images/source/7617955471890156822/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7617955471890156822",
+   "slide": 3
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7617955471890156822/1.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      80,
+      180,
+      350,
+      185
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      565,
+      180,
+      470,
+      185
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      80,
+      960,
+      410,
+      250
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      620,
+      960,
+      420,
+      275
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      265,
+      385,
+      225,
+      225
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      670,
+      355,
+      290,
+      265
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      635,
+      620,
+      350,
+      345
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      265,
+      385,
+      225,
+      225
+     ]
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      670,
+      355,
+      290,
+      265
+     ]
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      635,
+      620,
+      350,
+      345
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      185,
+      420,
+      170
+     ],
+     "taille": 64,
+     "pas": 1.22,
+     "largeur": 440
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      560,
+      185,
+      480,
+      170
+     ],
+     "taille": 64,
+     "pas": 1.22,
+     "largeur": 480
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      70,
+      965,
+      450,
+      240
+     ],
+     "taille": 42,
+     "pas": 1.45,
+     "largeur": 460
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      600,
+      965,
+      460,
+      265
+     ],
+     "taille": 42,
+     "pas": 1.45,
+     "largeur": 460
+    }
+   ],
+   "en": {
+    "a": "Treating\nyourself",
+    "b": "Also treating\nyourself",
+    "c": "Large takeaway\npepperoni pizza\n2164 kcal\n£25.99",
+    "d": "Pizza + skincare\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   },
+   "hu": {
+    "a": "Kényeztetés",
+    "b": "Ez is\nkényeztetés",
+    "c": "Nagy elviteles\nszalámis pizza\n2164 kcal\n£25.99",
+    "d": "Pizza + bőrápolás\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   },
+   "sr": {
+    "a": "Častiš\nsebe",
+    "b": "I ovo je\nčašćenje",
+    "c": "Velika pica sa\npepperonijem\n2164 kcal\n£25.99",
+    "d": "Pica + nega kože\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   },
+   "it": {
+    "a": "Coccolarsi",
+    "b": "Anche questo\nè coccolarsi",
+    "c": "Pizza grande\nal salamino\n2164 kcal\n£25.99",
+    "d": "Pizza + skincare\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   },
+   "ro": {
+    "a": "Te\nrăsfeți",
+    "b": "Și asta e\nrăsfăț",
+    "c": "Pizza mare\ncu pepperoni\n2164 kcal\n£25.99",
+    "d": "Pizza + îngrijire\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   },
+   "pt-BR": {
+    "a": "Se mimar",
+    "b": "Também é\nse mimar",
+    "c": "Pizza grande\nde pepperoni\n2164 kcal\n£25.99",
+    "d": "Pizza + skincare\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   },
+   "tr": {
+    "a": "Kendini\nşımartmak",
+    "b": "Bu da kendini\nşımartmak",
+    "c": "Büyük boy\nsucuklu pizza\n2164 kcal\n£25.99",
+    "d": "Pizza + cilt bakımı\n441 kcal\n£21.99 + £3.80\n= £25.79"
+   }
+  },
+  {
+   "image": "images/source/7617955471890156822/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      440,
+      1000,
+      460
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      460,
+      960,
+      420
+     ],
+     "taille": 76,
+     "pas": 1.27,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "This is your sign to write a list of treats you’d love that aren’t food/drink"
+   },
+   "hu": {
+    "t": "Ez a jel, hogy írj egy listát azokról a jutalmakról, amik nem étel vagy ital"
+   },
+   "sr": {
+    "t": "Ovo je tvoj znak da napišeš listu nagrada koje voliš, a nisu hrana ni piće"
+   },
+   "it": {
+    "t": "Questo è il tuo segnale per scrivere una lista di premi che ami e che non sono cibo né bevande"
+   },
+   "ro": {
+    "t": "Acesta e semnul tău să scrii o listă de răsfățuri care nu sunt mâncare sau băutură"
+   },
+   "pt-BR": {
+    "t": "Esse é o seu sinal pra escrever uma lista de mimos que você ama e que não são comida nem bebida"
+   },
+   "tr": {
+    "t": "Bu, yiyecek ya da içecek olmayan ödüllerin listesini yazman için işaret"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7617955471890156822/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      265,
+      1000,
+      890
+     ]
+    },
+    {
+     "id": "t0",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      240,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      405,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      603,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t3",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      800,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "t4",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      998,
+      1000,
+      140
+     ],
+     "taille": 50,
+     "pas": 1.3,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t0": "Keep the list in your phone",
+    "t1": "Use it when cravings are really about comfort, not hunger",
+    "t2": "Pick one after a consistent week, not a perfect one",
+    "t3": "Let treats support your goals instead of sabotaging them",
+    "t4": "Remember: rewards don’t have to be edible to be satisfying"
+   },
+   "hu": {
+    "t0": "Tartsd a listát a telefonodban",
+    "t1": "Akkor használd, amikor a sóvárgás vigaszról szól, nem éhségről",
+    "t2": "Egy kitartó hét után válassz egyet, ne egy tökéletes után",
+    "t3": "A jutalmak segítsék a céljaidat, ne rontsák el őket",
+    "t4": "Ne feledd: egy jutalomnak nem kell ehetőnek lennie, hogy jólessen"
+   },
+   "sr": {
+    "t0": "Drži listu u telefonu",
+    "t1": "Koristi je kad ti zapravo\ntreba uteha, a ne hrana",
+    "t2": "Izaberi jednu posle dosledne\nnedelje, ne savršene",
+    "t3": "Neka nagrade podrže tvoje ciljeve umesto da ih sabotiraju",
+    "t4": "Zapamti: nagrada ne mora\nda se jede da bi prijala"
+   },
+   "it": {
+    "t0": "Tieni la lista nel telefono",
+    "t1": "Usala quando la voglia è di\nconforto, non di fame",
+    "t2": "Scegline uno dopo una settimana costante, non perfetta",
+    "t3": "Fai in modo che i premi aiutino i tuoi obiettivi invece di sabotarli",
+    "t4": "Ricorda: un premio non deve essere commestibile per darti soddisfazione"
+   },
+   "ro": {
+    "t0": "Păstrează lista în telefon",
+    "t1": "Folosește-o când pofta e de fapt nevoie de confort, nu foame",
+    "t2": "Alege unul după o săptămână constantă, nu una perfectă",
+    "t3": "Lasă răsfățurile să-ți susțină obiectivele, nu să le saboteze",
+    "t4": "Ține minte: o recompensă nu trebuie să fie comestibilă ca să te bucure"
+   },
+   "pt-BR": {
+    "t0": "Guarde a lista no celular",
+    "t1": "Use quando a vontade for de conforto, não de fome",
+    "t2": "Escolha um depois de uma semana constante, não perfeita",
+    "t3": "Deixe os mimos ajudarem suas metas em vez de sabotá-las",
+    "t4": "Lembre: uma recompensa não precisa ser comestível pra satisfazer"
+   },
+   "tr": {
+    "t0": "Listeyi telefonunda tut",
+    "t1": "İsteğin aslında açlık değil teselli olduğunda kullan",
+    "t2": "Mükemmel değil, istikrarlı bir haftanın ardından birini seç",
+    "t3": "Ödüller hedeflerini sabote etmesin, desteklesin",
+    "t4": "Unutma: bir ödülün tatmin etmesi için yenebilir olması gerekmez"
+   }
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "id": "as-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+  "vues": 5948,
+  "publie_le": "2026-02-18",
+  "accroche": "Words for Intellectual Longing"
+ },
+ "titre": {
+  "en": "Words for intellectual longing",
+  "hu": "Szavak a szellemi vágyakozásra",
+  "sr": "Reči za intelektualnu čežnju",
+  "it": "Parole per una sete intellettuale",
+  "pt-BR": "Palavras para uma sede intelectual",
+  "el": "Λέξεις για τη διανοητική λαχτάρα",
+  "ro": "Cuvinte pentru dorul intelectual"
+ },
+ "legendes": {
+  "en": "#darkacademia #vocabulary #studytok #focus #vocabularybuilding",
+  "hu": "#darkacademia #szókincs #tanulás #fókusz #szavak",
+  "sr": "#darkacademia #vokabular #učenje #fokus #reči",
+  "it": "#darkacademia #vocabolario #studio #concentrazione #parole",
+  "pt-BR": "#darkacademia #vocabulário #estudos #foco #palavras",
+  "el": "#darkacademia #λεξιλόγιο #διάβασμα #συγκέντρωση #λέξεις",
+  "ro": "#darkacademia #vocabular #studiu #concentrare #cuvinte"
+ },
+ "musique": {
+  "titre": "Idea 25",
+  "url": "https://www.tiktok.com/music/idea-25-7442592939413227536"
+ },
+ "notes": "Remake de « Words for Intellectual Longing » (5,9 k vues), 7 slides photo retouchées par npm run fond : son mot en Instrument Serif italique 72,5 px, sa définition en capitales Inter Display Medium 44 px (approche 2,7 px), centrés, une ombre douce ; sa couverture « WORDS FOR *Intellectual* LONGING » (capitales Inter 44 px et italique Instrument 66 px sur la même ligne). Chaque langue a ses mots de même sens (Querencia, mot espagnol, gardé tel quel ; pt-BR Querência). La slide d’appli s’ajoute en 6e (après Catharsis), sur la photo de la slide 6 de « 5 words to make you seem more intelligent than you are » (son texte déjà retiré par as-011), au même format mot + définition, SANS LOGO : Sophia « Philomath », Artura « Stendhal syndrome ».",
+ "images": {
+  "images/source/7608320909555944735/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 1
+  },
+  "images/source/7608320909555944735/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 2
+  },
+  "images/source/7608320909555944735/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 3
+  },
+  "images/source/7608320909555944735/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 4
+  },
+  "images/source/7608320909555944735/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 5
+  },
+  "images/source/7608320909555944735/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 6
+  },
+  "images/source/7608320909555944735/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7608320909555944735",
+   "slide": 7
+  },
+  "images/source/7594327438096616734/6.jpg": {
+   "source": "sa slide (photo de son post « 5 words to make you seem more intelligent than you are », 17 k vues ; son texte retiré par as-011)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7608320909555944735/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      235,
+      652,
+      609,
+      72
+     ],
+     [
+      415,
+      730,
+      249,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 428,
+    "bas": 1028,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 66,
+    "pas": 1.341,
+    "pasTitre": 0.894,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400,
+    "capsTitre": 0.6666666666666666
+   },
+   "en": "## WORDS FOR *Intellectual*\nLONGING",
+   "hu": "## SZAVAK A *Szellemi*\nVÁGYAKOZÁSRA",
+   "sr": "## REČI ZA *Intelektualnu*\nČEŽNJU",
+   "it": "## PAROLE PER UNA *Sete*\nINTELLETTUALE",
+   "pt-BR": "## PALAVRAS PARA UMA *Sede*\nINTELECTUAL",
+   "el": "## ΛΕΞΕΙΣ ΓΙΑ ΤΗ *Διανοητική*\nΛΑΧΤΑΡΑ",
+   "ro": "## CUVINTE PENTRU *Dorul*\nINTELECTUAL",
+   "fond": "images/fond/7608320909555944735/1.jpg"
+  },
+  {
+   "image": "images/source/7608320909555944735/2.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      418,
+      610,
+      243,
+      92
+     ],
+     [
+      219,
+      715,
+      641,
+      52
+     ],
+     [
+      318,
+      774,
+      443,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## *Erudite*\n\nDEEPLY KNOWLEDGEABLE\nTHROUGH STUDY",
+   "hu": "## *Művelt*\n\nTANULÁS RÉVÉN\nMÉLYEN TÁJÉKOZOTT",
+   "sr": "## *Eruditan*\n\nDUBOKO UPUĆEN\nZAHVALJUJUĆI UČENJU",
+   "it": "## *Erudito*\n\nPROFONDAMENTE COLTO\nGRAZIE ALLO STUDIO",
+   "pt-BR": "## *Erudito*\n\nPROFUNDAMENTE CULTO\nGRAÇAS AO ESTUDO",
+   "el": "## *Λόγιος*\n\nβαθιά καταρτισμένος\nμέσα από τη μελέτη",
+   "ro": "## *Erudit*\n\nprofund cunoscător\nprin studiu",
+   "fond": "images/fond/7608320909555944735/2.jpg"
+  },
+  {
+   "image": "images/source/7608320909555944735/3.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      421,
+      610,
+      237,
+      92
+     ],
+     [
+      282,
+      715,
+      516,
+      52
+     ],
+     [
+      337,
+      774,
+      406,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## *Reverie*\n\nA DREAMY STATE OF\nLOST THOUGHT",
+   "hu": "## *Ábránd*\n\nÁLMODOZÓ, ELVESZETT\nGONDOLATOK ÁLLAPOTA",
+   "sr": "## *Sanjarenje*\n\nSANJIVO STANJE\nIZGUBLJENE MISLI",
+   "it": "## *Fantasticheria*\n\nUNO STATO SOGNANTE\nDI PENSIERO PERDUTO",
+   "pt-BR": "## *Devaneio*\n\nUM ESTADO SONHADOR\nDE PENSAMENTO PERDIDO",
+   "el": "## *Ρεμβασμός*\n\nμια ονειρική κατάσταση\nχαμένης σκέψης",
+   "ro": "## *Visare*\n\no stare visătoare\nde gând pierdut",
+   "fond": "images/fond/7608320909555944735/3.jpg"
+  },
+  {
+   "image": "images/source/7608320909555944735/4.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      396,
+      610,
+      288,
+      92
+     ],
+     [
+      193,
+      715,
+      693,
+      52
+     ],
+     [
+      277,
+      774,
+      526,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## *Soliloquy*\n\nSPEAKING YOUR THOUGHTS\nALOUD WHEN ALONE",
+   "hu": "## *Magánbeszéd*\n\nHANGOSAN GONDOLKODNI,\nAMIKOR EGYEDÜL VAGY",
+   "sr": "## *Monolog*\n\nGLASNO IZGOVARANJE\nMISLI KAD SI SAM",
+   "it": "## *Soliloquio*\n\nDIRE AD ALTA VOCE I PROPRI\nPENSIERI QUANDO SI È SOLI",
+   "pt-BR": "## *Solilóquio*\n\nDIZER SEUS PENSAMENTOS EM\nVOZ ALTA QUANDO ESTÁ SOZINHO",
+   "el": "## *Μονόλογος*\n\nνα λες φωναχτά τις σκέψεις\nσου όταν είσαι μόνος",
+   "ro": "## *Solilocviu*\n\nsă-ți spui gândurile cu\nvoce tare când ești singur",
+   "fond": "images/fond/7608320909555944735/4.jpg"
+  },
+  {
+   "image": "images/source/7608320909555944735/5.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      395,
+      610,
+      290,
+      92
+     ],
+     [
+      232,
+      715,
+      615,
+      52
+     ],
+     [
+      329,
+      774,
+      421,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## *Catharsis*\n\nAN EMOTIONAL RELEASE\nTHAT CLEANSES",
+   "hu": "## *Katarzis*\n\nÉRZELMI FELSZABADULÁS,\nAMELY MEGTISZTÍT",
+   "sr": "## *Katarza*\n\nEMOTIVNO OSLOBAĐANJE\nKOJE PROČIŠĆAVA",
+   "it": "## *Catarsi*\n\nUNA LIBERAZIONE EMOTIVA\nCHE PURIFICA",
+   "pt-BR": "## *Catarse*\n\nUMA LIBERAÇÃO EMOCIONAL\nQUE PURIFICA",
+   "el": "## *Κάθαρση*\n\nμια συναισθηματική\nαπελευθέρωση που εξαγνίζει",
+   "ro": "## *Catharsis*\n\no eliberare emoțională\ncare purifică",
+   "fond": "images/fond/7608320909555944735/5.jpg"
+  },
+  {
+   "image": "images/source/7594327438096616734/6.jpg",
+   "efface": [],
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## *Stendhal syndrome*\n\nBEING OVERWHELMED BY\nTHE BEAUTY OF ART\n\nI USE THE Artura APP:\nONE MASTERPIECE A DAY AND\nTHE STORY BEHIND IT,\nIN A FEW MINUTES",
+    "hu": "## *Stendhal-szindróma*\n\nAMIKOR ELÁRASZT\nA MŰVÉSZET SZÉPSÉGE\n\nÉN AZ Artura APPOT HASZNÁLOM:\nNAPI EGY REMEKMŰ ÉS A\nMÖGÖTTE ÁLLÓ TÖRTÉNET,\nPÁR PERC ALATT",
+    "sr": "## *Stendalov sindrom*\n\nPREPLAVLJENOST\nLEPOTOM UMETNOSTI\n\nJA KORISTIM APLIKACIJU Artura:\nJEDNO REMEK-DELO DNEVNO\nI PRIČU IZA NJEGA,\nZA PAR MINUTA",
+    "it": "## *Sindrome di Stendhal*\n\nESSERE TRAVOLTI DALLA\nBELLEZZA DELL’ARTE\n\nIO USO L’APP Artura:\nUN CAPOLAVORO AL GIORNO\nE LA STORIA CHE C’È DIETRO,\nIN POCHI MINUTI",
+    "pt-BR": "## *Síndrome de Stendhal*\n\nSER TOMADO PELA\nBELEZA DA ARTE\n\nEU USO O APP Artura:\nUMA OBRA-PRIMA POR DIA\nE A HISTÓRIA POR TRÁS DELA,\nEM POUCOS MINUTOS",
+    "el": "## *Σύνδρομο Στεντάλ*\n\nη συγκλόνιση από την\nομορφιά της τέχνης\n\nχρησιμοποιώ την εφαρμογή Artura:\nένα αριστούργημα την ημέρα\nκαι την ιστορία πίσω του,\nσε λίγα λεπτά",
+    "ro": "## *Sindromul Stendhal*\n\ncopleșirea de\nfrumusețea artei\n\neu folosesc aplicația Artura:\no capodoperă pe zi\nși povestea din spatele ei,\nîn câteva minute"
+   },
+   "en": "## *Philomath*\n\nA LOVER OF LEARNING\n\nI USE THE Sophia APP:\nSHORT LESSONS WRITTEN BY\nTEACHERS, A QUIZ AFTER\nEACH ONE, TEN MINUTES A DAY",
+   "hu": "## *Tudásvágy*\n\nA TANULÁS IRÁNTI VÁGY\n\nÉN A Sophia APPOT HASZNÁLOM:\nTANÁROK ÁLTAL ÍRT RÖVID\nLECKÉK, MINDEGYIK UTÁN\nEGY KVÍZ, NAPI TÍZ PERC",
+   "sr": "## *Ljubopitljiv*\n\nKOJI VOLI DA UČI\n\nJA KORISTIM APLIKACIJU Sophia:\nKRATKE LEKCIJE KOJE PIŠU\nPROFESORI, KVIZ POSLE\nSVAKE, DESET MINUTA DNEVNO",
+   "it": "## *Studioso*\n\nCHI AMA IMPARARE\n\nIO USO L’APP Sophia:\nBREVI LEZIONI SCRITTE DA\nPROFESSORI, UN QUIZ DOPO\nOGNUNA, DIECI MINUTI AL GIORNO",
+   "pt-BR": "## *Estudioso*\n\nQUEM AMA APRENDER\n\nEU USO O APP Sophia:\nAULAS CURTAS ESCRITAS POR\nPROFESSORES, UM QUIZ DEPOIS\nDE CADA UMA, DEZ MINUTOS POR DIA",
+   "el": "## *Φιλομαθής*\n\nαυτός που αγαπά να μαθαίνει\n\nχρησιμοποιώ την εφαρμογή Sophia:\nσύντομα μαθήματα γραμμένα\nαπό καθηγητές, ένα κουίζ μετά\nαπό καθένα, δέκα λεπτά την ημέρα",
+   "ro": "## *Studios*\n\ncare iubește învățatul\n\neu folosesc aplicația Sophia:\nlecții scurte scrise de\nprofesori, un quiz după\nfiecare, zece minute pe zi",
+   "fond": "images/fond/7594327438096616734/6.jpg"
+  },
+  {
+   "image": "images/source/7608320909555944735/6.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      382,
+      610,
+      316,
+      92
+     ],
+     [
+      213,
+      715,
+      654,
+      52
+     ],
+     [
+      267,
+      774,
+      545,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## *Querencia*\n\nA PLACE WHERE YOU FEEL\nMOST LIKE YOURSELF",
+   "hu": "## *Querencia*\n\nEGY HELY, AHOL LEGINKÁBB\nÖNMAGADNAK ÉRZED MAGAD",
+   "sr": "## *Querencia*\n\nMESTO GDE SE OSEĆAŠ\nNAJVIŠE KAO SVOJ",
+   "it": "## *Querencia*\n\nUN LUOGO IN CUI TI SENTI\nPIÙ TE STESSO",
+   "pt-BR": "## *Querência*\n\nUM LUGAR ONDE VOCÊ SE\nSENTE MAIS VOCÊ MESMO",
+   "el": "## *Querencia*\n\nένα μέρος όπου νιώθεις\nπιο πολύ εαυτός σου",
+   "ro": "## *Querencia*\n\nun loc în care te simți\ncel mai mult tu însuți",
+   "fond": "images/fond/7608320909555944735/6.jpg"
+  },
+  {
+   "image": "images/source/7608320909555944735/7.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      341,
+      581,
+      397,
+      92
+     ],
+     [
+      209,
+      686,
+      661,
+      52
+     ],
+     [
+      250,
+      743,
+      580,
+      52
+     ],
+     [
+      271,
+      800,
+      538,
+      52
+     ]
+    ],
+    "seuil": 100,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "capitales": true,
+    "x": 40,
+    "y": 420,
+    "bas": 1020,
+    "largeur": 1000,
+    "taille": 44,
+    "tailleTitre": 72.5,
+    "pas": 1.341,
+    "pasTitre": 1.0,
+    "para": 23,
+    "ancre": "centre",
+    "align": "centre",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "police": "papier",
+    "moyen": true,
+    "approche": 2.7,
+    "approcheTitre": 0,
+    "ombre": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## *Labyrinthine*\n\nINTRICATE AND MAZE-LIKE\nIN COMPLEXITY (LIKE A\nMAZE OF THOUGHTS)",
+   "hu": "## *Labirintusszerű*\n\nBONYOLULT ÉS ÚTVESZTŐS\n(MINT A GONDOLATOK\nÚTVESZTŐJE)",
+   "sr": "## *Lavirintski*\n\nZAMRŠEN I SLOŽEN\nKAO LAVIRINT (KAO\nLAVIRINT MISLI)",
+   "it": "## *Labirintico*\n\nINTRICATO E COMPLESSO\nCOME UN LABIRINTO (COME\nUN LABIRINTO DI PENSIERI)",
+   "pt-BR": "## *Labiríntico*\n\nINTRINCADO E COMPLEXO\nCOMO UM LABIRINTO (COMO\nUM LABIRINTO DE IDEIAS)",
+   "el": "## *Λαβυρινθώδης*\n\nπολύπλοκος σαν λαβύρινθος\n(σαν ένας λαβύρινθος\nσκέψεων)",
+   "ro": "## *Labirintic*\n\nîncâlcit și complex\nca un labirint (ca un\nlabirint de gânduri)",
+   "fond": "images/fond/7608320909555944735/7.jpg"
+  }
+ ]
+}

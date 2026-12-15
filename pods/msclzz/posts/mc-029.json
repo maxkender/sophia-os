@@ -14,7 +14,8 @@
   "pt-BR": "Como saber se alguém gosta de você em segredo",
   "es-419": "Cómo saber si alguien te quiere en secreto",
   "pl": "Jak poznać, że ktoś potajemnie cię lubi",
-  "cs": "Jak poznat, že se někomu tajně líbíš"
+  "cs": "Jak poznat, že se někomu tajně líbíš",
+  "tr": "Birinin Gizlice Senden Hoşlanıp Hoşlanmadığını Nasıl Anlarsın"
  },
  "legendes": {
   "en": "The first look after a laugh tells you everything.\n\n#psychology #crush #bodylanguage #relationships #socialskills",
@@ -24,7 +25,8 @@
   "pt-BR": "O primeiro olhar depois de uma risada diz tudo.\n\n#psicologia #crush #linguagemcorporal #relacionamentos #habilidadessociais",
   "es-419": "La primera mirada después de una risa lo dice todo.\n\n#psicologia #crush #lenguajecorporal #relaciones #habilidadessociales",
   "pl": "Pierwsze spojrzenie po śmiechu mówi wszystko.\n\n#psychologia #crush #mowaciala #relacje #umiejetnoscispoleczne",
-  "cs": "První pohled po smíchu prozradí všechno.\n\n#psychologie #crush #recttela #vztahy #socialniskills"
+  "cs": "První pohled po smíchu prozradí všechno.\n\n#psychologie #crush #recttela #vztahy #socialniskills",
+  "tr": "Bir kahkahadan sonraki ilk bakış her şeyi söyler.\n\n#psikoloji #crush #bedendili #iliskiler #sosyalbecerilar"
  },
  "musique": {
   "titre": "original sound - user63604177032",
@@ -84,6 +86,9 @@
    },
    "cs": {
     "titre": "Jak poznat, že se {někomu tajně líbíš}"
+   },
+   "tr": {
+    "titre": "Birinin {Gizlice Senden Hoşlanıp} Hoşlanmadığını Nasıl Anlarsın"
    }
   },
   {
@@ -169,7 +174,17 @@
      "[Pozor. Jakmile to uvidíš, už to nepřestaneš vidět... a někdy to není ten, v koho jsi doufal.]"
     ]
    },
-   "hauteur": 500
+   "hauteur": 500,
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Birinin sana ilgi duyup duymadığını gösteren iki saniyelik bir an var... herhangi bir mesajdan çok daha fazlasını söyleyen.",
+     "Neredeyse her arkadaş toplantısında yaşanıyor ve bunu yaptıklarının HİÇ farkında değiller.",
+     "Çoğu insan bütün gece [yanlış şeye] bakıyor.",
+     "[Dikkat. Bir kez görürsen bir daha görmemezlikten gelemezsin... ve bazen umduğun kişi olmaz.]"
+    ]
+   }
   },
   {
    "type": "etape",
@@ -268,6 +283,18 @@
     "apres": [
      "{Cokoli má člověk čas promyslet, to může předstírat.}",
      "Skutečné znamení se stane moc rychle, než aby se dalo {ovládat...}"
+    ]
+   },
+   "tr": {
+    "titre": "MESAJLARINI {OKUMAYI} BIRAK",
+    "avant": [
+     "Konuşmanın ekran görüntüsünü arkadaşlarına atıyorsun.",
+     "Cevap süresi, emojiler, {“neden iki y ile heyy yazdı.”}",
+     "Mesajlar YALAN söyleyebilir. Her kelimeyi düşünmek için bolca zamanları vardı."
+    ],
+    "apres": [
+     "{Birinin düşünmek için zamanı olan her şeyi sahte olabilir.}",
+     "Gerçek ipucu {kontrol edilemeyecek} kadar hızlı olur..."
     ]
    }
   },
@@ -369,6 +396,18 @@
      "{Když jejich oči přistanou nejdřív na TOBĚ, ten obličej jsi ty.}",
      "Jeden pohled sám o sobě ale moc neznamená..."
     ]
+   },
+   "tr": {
+    "titre": "KİME {BAKTIĞINA} DİKKAT ET",
+    "avant": [
+     "Bir dahaki sefere herkes kahkahaya boğulduğunda, şakayı yapana bakma. {GÖZLERE} bak.",
+     "Bir kahkahanın hemen ardından neredeyse herkes önce TEK bir kişiye bakar. En yakın hissettiği kişiye... ya da olmak istediğine.",
+     "Bir şey komik olduğunda paylaşmak isteriz. Gözler, tepkisi gerçekten kendileri için {önemli olan} yüzü arar."
+    ],
+    "apres": [
+     "{Gözleri önce SENİN üzerine düşüyorsa, o yüz sensin.}",
+     "Tek bir bakış tek başına pek bir şey ifade etmez ama..."
+    ]
    }
   },
   {
@@ -462,6 +501,17 @@
     "apres": [
      "{Jednou je to náhoda. Pokaždé je to znamení.}"
     ]
+   },
+   "tr": {
+    "titre": "SADECE {BAŞKASI} KOMİK OLDUĞUNDA SAY",
+    "avant": [
+     "Şakayı sen yaptıysan herkes sana bakar. Bu bir ipucu değil, şakanın geldiği yer.",
+     "Ancak herkesi BAŞKASI güldürdüğünde ve yine de önce SENİN yüzüne baktığında sayılır.",
+     "Bir kez şans olabilir. Gece boyunca birkaç kez izle."
+    ],
+    "apres": [
+     "{Bir kez tesadüftür. Her seferinde bir ipucudur.}"
+    ]
    }
   },
   {
@@ -552,6 +602,17 @@
     "apres": [
      "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
      "{Kdo si všímá víc, toho si všímají víc.}"
+    ]
+   },
+   "tr": {
+    "titre": "{FARK ET,} BAŞKALARININ KAÇIRDIĞINI",
+    "avant": [
+     "İnsanları okumak diğer her şey gibi bir beceri.",
+     "Zihinlerin nasıl çalıştığını ne kadar çok öğrenirsen, o kadar çok küçük şey fark etmeye başlarsın."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} bir ders okuyorum. Meraklı insanlar akılda kalır.",
+     "{Daha çok fark edenler daha çok fark edilir.}"
     ]
    }
   },
@@ -645,6 +706,17 @@
     "apres": [
      "{Zprávy můžou lhát. První pohled po smíchu ne.}",
      "Vzpomeň si na toho jednoho člověka, kterého nemůžeš prokouknout. Až se skupina příště zasměje, sleduj, kam jdou jeho oči... a všimni si, kam jdou nejdřív ty {TVOJE.}"
+    ]
+   },
+   "tr": {
+    "titre": "YAKALADIĞINI {YAKALASINLAR} (BUNU KAYDET)",
+    "avant": [
+     "Bir kahkahadan sonra gözleri sana düşüyor. Sadece bir saniye tut, küçük bir gülümseme... sonra önce sen başka yere bak.",
+     "Şimdi senin fark ettiğini biliyor. Beyni {“dur... bunu gördü mü?”} diyor ve bütün gece seni kontrol etmeye devam ediyor."
+    ],
+    "apres": [
+     "{Mesajlar yalan söyleyebilir. Kahkahadan sonraki ilk bakış söyleyemez.}",
+     "Çözemediğin o tek kişiyi düşün. Grup bir dahaki sefere güldüğünde gözlerinin nereye gittiğini izle... ve {SENİN} gözlerinin önce nereye gittiğini fark et."
     ]
    }
   }

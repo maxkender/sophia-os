@@ -1,0 +1,469 @@
+{
+ "id": "ps-034",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7586268507080248598",
+  "vues": 63100,
+  "publie_le": "2025-12-21",
+  "accroche": "things to do this winter"
+ },
+ "titre": {
+  "en": "things to do this winter",
+  "hu": "mit csinálj ezen a télen",
+  "sr": "šta da radiš ove zime",
+  "it": "cose da fare quest'inverno",
+  "ro": "ce să faci iarna asta",
+  "pt-BR": "coisas para fazer neste inverno",
+  "tr": "bu kış yapılacaklar"
+ },
+ "legendes": {
+  "en": "what's first on your winter list?\n\n#thingstodo #winter #slowliving",
+  "hu": "mi az első a téli listádon?\n\n#teendők #tél #lassúélet",
+  "sr": "šta je prvo na tvojoj zimskoj listi?\n\n#stvarizaraditi #zima #sporiživot",
+  "it": "cosa c'è per primo nella tua lista invernale?\n\n#cosedafare #inverno #slowliving",
+  "ro": "ce e primul pe lista ta de iarnă?\n\n#lucruridefacut #iarna #slowliving",
+  "pt-BR": "o que vem primeiro na sua lista de inverno?\n\n#coisasparafazer #inverno #slowliving",
+  "tr": "kış listende ilk sırada ne var?\n\n#yapılacaklar #kış #yavaşyaşam"
+ },
+ "musique": {
+  "titre": "Flowers In December (sa musique)",
+  "url": "https://www.tiktok.com/music/flowers-in-december-6930649589604780033"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7570296051882593558/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « things to do this winter » (63,1 k vues, 21/12/2025). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses idées ; « get back to your hobbies or pick up something new » devient la slide Sophia, remontée au milieu (5e sur 7) pour ne pas être la dernière. Sa rue sous la pluie (enseignes floutées), son salon baroque, ses vieux livres du 2/10 et du 13/10. Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "things to do\nthis winter"
+   },
+   "hu": {
+    "c": "mit csinálj\nezen a télen"
+   },
+   "sr": {
+    "c": "šta da radiš\nove zime"
+   },
+   "it": {
+    "c": "cose da fare\nquest'inverno"
+   },
+   "ro": {
+    "c": "ce să faci\niarna asta"
+   },
+   "pt-BR": {
+    "c": "coisas para fazer\nneste inverno"
+   },
+   "tr": {
+    "c": "bu kış\nyapılacaklar"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/2.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "take a walk before it gets dark"
+   },
+   "hu": {
+    "d": "sétálj egyet, mielőtt besötétedik"
+   },
+   "sr": {
+    "d": "prošetaj pre nego što padne mrak"
+   },
+   "it": {
+    "d": "fai una passeggiata prima che faccia buio"
+   },
+   "ro": {
+    "d": "fă o plimbare înainte să se întunece"
+   },
+   "pt-BR": {
+    "d": "faça uma caminhada antes de escurecer"
+   },
+   "tr": {
+    "d": "hava kararmadan yürüyüşe çık"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "visit a museum or an art exhibition on a chilly day"
+   },
+   "hu": {
+    "d": "egy hideg napon menj el egy múzeumba vagy egy kiállításra"
+   },
+   "sr": {
+    "d": "po hladnom danu poseti muzej ili izložbu"
+   },
+   "it": {
+    "d": "in una giornata fredda visita un museo o una mostra"
+   },
+   "ro": {
+    "d": "într-o zi rece, vizitează un muzeu sau o expoziție"
+   },
+   "pt-BR": {
+    "d": "num dia frio, visite um museu ou uma exposição de arte"
+   },
+   "tr": {
+    "d": "soğuk bir günde bir müzeyi ya da sergiyi gez"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "write a short story set on a wintry evening"
+   },
+   "hu": {
+    "d": "írj egy novellát, ami egy téli estén játszódik"
+   },
+   "sr": {
+    "d": "napiši kratku priču koja se dešava jedne zimske večeri"
+   },
+   "it": {
+    "d": "scrivi un racconto ambientato in una sera d'inverno"
+   },
+   "ro": {
+    "d": "scrie o povestire care se petrece într-o seară de iarnă"
+   },
+   "pt-BR": {
+    "d": "escreva um conto que se passe numa noite de inverno"
+   },
+   "tr": {
+    "d": "bir kış akşamında geçen kısa bir öykü yaz"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "pick up something new to learn",
+    "d": "Ten minutes a day with the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "kezdj el tanulni valami újat",
+    "d": "Napi tíz perc a Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel."
+   },
+   "sr": {
+    "t": "počni da učiš nešto novo",
+    "d": "Deset minuta dnevno uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "inizia a imparare qualcosa di nuovo",
+    "d": "Dieci minuti al giorno con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "apucă-te să înveți ceva nou",
+    "d": "Zece minute pe zi cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "comece a aprender algo novo",
+    "d": "Dez minutos por dia com o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "öğrenmek için yeni bir şeye başla",
+    "d": "Sophia uygulamasıyla günde on dakika: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "bake something new you've been wanting to try"
+   },
+   "hu": {
+    "d": "süss valami újat, amit már régóta ki akartál próbálni"
+   },
+   "sr": {
+    "d": "ispeci nešto novo što odavno želiš da probaš"
+   },
+   "it": {
+    "d": "prepara un dolce nuovo che volevi provare da tempo"
+   },
+   "ro": {
+    "d": "coace ceva nou pe care voiai de mult să-l încerci"
+   },
+   "pt-BR": {
+    "d": "asse algo novo que você estava querendo experimentar"
+   },
+   "tr": {
+    "d": "uzun zamandır denemek istediğin yeni bir şey pişir"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "go to a café and order something completely out of your comfort zone"
+   },
+   "hu": {
+    "d": "ülj be egy kávézóba, és rendelj valamit, ami teljesen kívül esik a komfortzónádon"
+   },
+   "sr": {
+    "d": "idi u kafić i naruči nešto potpuno izvan svoje zone komfora"
+   },
+   "it": {
+    "d": "vai in un caffè e ordina qualcosa di completamente fuori dalla tua zona di comfort"
+   },
+   "ro": {
+    "d": "du-te la o cafenea și comandă ceva complet în afara zonei tale de confort"
+   },
+   "pt-BR": {
+    "d": "vá a um café e peça algo completamente fora da sua zona de conforto"
+   },
+   "tr": {
+    "d": "bir kafeye git ve konfor alanının tamamen dışında bir şey sipariş et"
+   }
+  }
+ ]
+}

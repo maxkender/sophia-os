@@ -1,0 +1,221 @@
+{
+  "id": "ak-020",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+    "vues": 99100,
+    "publie_le": "2026-11-15",
+    "accroche": "can't stop thinking"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+  "titre": {
+    "en": "can’t stop thinking",
+    "sr": "ne mogu da prestanem da mislim",
+    "hu": "nem tudok nem gondolni rá",
+    "it": "non riesco a smettere di pensare",
+    "pt-BR": "não consigo parar de pensar",
+    "ro": "nu mă pot opri din gândit",
+    "el": "δεν μπορώ να σταματήσω να σκέφτομαι"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #moodboard #dream",
+    "sr": "#niche #targetaudience #ferrari #moodboard #dream",
+    "hu": "#niche #targetaudience #ferrari #moodboard #dream",
+    "it": "#niche #targetaudience #ferrari #moodboard #dream",
+    "pt-BR": "#niche #targetaudience #ferrari #moodboard #dream",
+    "ro": "#niche #targetaudience #ferrari #moodboard #dream",
+    "el": "#niche #targetaudience #ferrari #moodboard #dream"
+  },
+  "musique": {
+    "titre": "Juno Love",
+    "url": "https://www.tiktok.com/music/juno-love-7208329063578994689"
+  },
+  "images": {
+    "images/source/7708182961203547423/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 5
+    },
+    "images/source/7708182961203547423/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 2
+    },
+    "images/source/7708182961203547423/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 3
+    },
+    "images/source/7708182961203547423/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 4
+    },
+    "images/source/7708182961203547423/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 6
+    },
+    "images/source/7708182961203547423/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 7
+    },
+    "images/source/7708182961203547423/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708182961203547423",
+      "slide": 8
+    },
+    "images/tableaux/rico-on-the-seine.jpg": {
+      "source": "On the Seine, Martín Rico y Ortega (1869), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/437461"
+    }
+  },
+  "notes": "Remake de son post à 99 k vues (15/11). Sa couverture (« Act like the person you want to become », lettrage dessiné sur New York) ne se traduit pas : elle est remplacée, comme le dit l'AGENT.md, par sa carte de citation faite de son tweet (slide 5 : nom, @, date et chiffres retirés par un aplat blanc, la phrase réécrite en Arimo noir). Sa slide 4 devient la slide Artura : « On the Seine » de Martín Rico (le Met, domaine public) avec « Still awake at 1 am: Rico's Seine on Artura. ». L'enseigne de la boutique (slide 6) floutée. 7 slides au lieu de 8.",
+  "slides": [
+    {
+      "image": "images/source/7708182961203547423/5.jpg",
+      "aplat": {
+        "couleur": "#fcfbfd",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#0f1419",
+        "x": 42,
+        "taille": 58,
+        "largeur": 988,
+        "interligne": 1.3,
+        "textes": {
+          "en": "It’s 1 am and I can’t stop thinking about myself.",
+          "sr": "Jedan je sat posle ponoći i ne mogu da prestanem da mislim o sebi.",
+          "hu": "Hajnali egy óra van, és nem tudok nem magamra gondolni.",
+          "it": "È l’una di notte e non riesco a smettere di pensare a me stesso.",
+          "pt-BR": "É 1 da manhã e eu não consigo parar de pensar em mim mesmo.",
+          "ro": "E ora 1 noaptea și nu mă pot opri din a mă gândi la mine.",
+          "el": "Είναι 1 τα ξημερώματα και δεν μπορώ να σταματήσω να σκέφτομαι τον εαυτό μου."
+        }
+      }
+    },
+    {
+      "image": "images/source/7708182961203547423/2.jpg"
+    },
+    {
+      "image": "images/source/7708182961203547423/3.jpg"
+    },
+    {
+      "image": "images/source/7708182961203547423/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/rico-on-the-seine.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.75
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Still awake at 1 am: Rico's Seine on Artura.",
+          "sr": "Budan u 1 posle ponoći: Rikova Sena na Arturi.",
+          "hu": "Hajnali egykor még ébren: Rico Szajnája az Arturán.",
+          "it": "Ancora sveglio all'una: la Senna di Rico su Artura.",
+          "pt-BR": "Acordado à 1 da manhã: o Sena de Rico no Artura.",
+          "ro": "Încă treaz la 1 noaptea: Sena lui Rico pe Artura.",
+          "el": "Ξύπνιος στη 1 τα ξημερώματα: ο Σηκουάνας του Ρίκο στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7708182961203547423/6.jpg",
+      "flous": [
+        [
+          0,
+          715,
+          145,
+          90
+        ],
+        [
+          0,
+          715,
+          145,
+          90
+        ],
+        [
+          0,
+          715,
+          145,
+          90
+        ],
+        [
+          225,
+          710,
+          200,
+          95
+        ],
+        [
+          225,
+          710,
+          200,
+          95
+        ],
+        [
+          225,
+          710,
+          200,
+          95
+        ],
+        [
+          530,
+          695,
+          225,
+          100
+        ],
+        [
+          530,
+          695,
+          225,
+          100
+        ],
+        [
+          530,
+          695,
+          225,
+          100
+        ],
+        [
+          855,
+          700,
+          225,
+          70
+        ],
+        [
+          855,
+          700,
+          225,
+          70
+        ],
+        [
+          855,
+          700,
+          225,
+          70
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7708182961203547423/7.jpg"
+    },
+    {
+      "image": "images/source/7708182961203547423/8.jpg"
+    }
+  ]
+}

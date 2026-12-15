@@ -330,9 +330,11 @@ function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: st
   }
   // 3. Sinon, un seul bloc arrondi qui contient sa forme et tout notre texte : propre, sans reste de la sienne.
   const pas = pasDefaut;
-  const bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
-  const bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
-  const by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
+  let bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
+  let bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
+  let by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
+  // rose (sa pastille sous un flou) : notre bloc couvre au moins toute la zone, son halo flouté dessous.
+  if (z.rose) { bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x + l); by0 = Math.min(by0, y); by1 = Math.max(by1, y + h); }
   rectArrondi(ctx, bx0, by0, bx1 - bx0, by1 - by0, Math.min(t * 0.45, 34));
   if (!z.sansFond) ctx.fill();
   ctx.fillStyle = z.couleur ?? NOIR;

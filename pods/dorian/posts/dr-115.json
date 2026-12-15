@@ -1,0 +1,293 @@
+{
+ "id": "dr-115",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7693273755929398548",
+  "vues": 210200,
+  "publie_le": "2026-10-05",
+  "accroche": "5 niche projects that will make you disgustingly good at coding"
+ },
+ "titre": {
+  "en": "5 niche projects that will make you disgustingly good at coding",
+  "es-419": "5 proyectos nicho para volverte un crack programando",
+  "tr": "seni iğrenç derecede iyi bir yazılımcı yapacak 5 niş proje",
+  "pt-BR": "5 projetos de nicho pra ficar absurdo em programação",
+  "de": "5 nischen-projekte, die dich widerlich gut im coden machen"
+ },
+ "legendes": {
+  "en": "#coding #niche #lockedin #computerscience",
+  "es-419": "#programación #código #informática #nicho",
+  "tr": "#yazılım #kodlama #niş #bilgisayar",
+  "pt-BR": "#programação #código #tecnologia #nicho",
+  "de": "#coding #informatik #nische #programmieren"
+ },
+ "musique": {
+  "titre": "three tabs by chromas - thisischromas",
+  "url": "https://www.tiktok.com/music/original-sound-7370815708128496416"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche projects that will make you disgustingly good at coding », 210,2 k vues, 05/10) : ses cinq projets (difficulté /20, phrase en bleu-vert, « you'll learn ») réécrits ; sa slide d'appli (la dernière) devient l'item Sophia « Knowing more » au milieu (3e), téléphone « accueil ». Images Seedream sans logo. En, es-419, tr, pt-BR, de.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche projects that will make you disgustingly good at coding",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(save for later)",
+    "taille": 60
+   },
+   "es-419": {
+    "titre": "5 proyectos nicho para volverte un crack programando",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(guárdalo para después)",
+    "taille": 60
+   },
+   "tr": {
+    "titre": "seni iğrenç derecede iyi bir yazılımcı yapacak 5 niş proje",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(sonra için kaydet)",
+    "taille": 60
+   },
+   "pt-BR": {
+    "titre": "5 projetos de nicho pra ficar absurdo em programação",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(salva pra depois)",
+    "taille": 60
+   },
+   "de": {
+    "titre": "5 nischen-projekte, die dich widerlich gut im coden machen",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(für später speichern)",
+    "taille": 60
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "url shortener",
+    "difficulte": "6/20",
+    "citation": "turn long links into short ones that redirect.",
+    "texte": "you'll learn: apis, databases, routing, redirects, authentication",
+    "image": "images/maillons-chaine.jpg"
+   },
+   "es-419": {
+    "titre": "acortador de urls",
+    "difficulte": "6/20",
+    "citation": "convierte links largos en cortos que redirigen.",
+    "texte": "vas a aprender: apis, bases de datos, rutas, redirecciones, autenticación",
+    "image": "images/maillons-chaine.jpg"
+   },
+   "tr": {
+    "titre": "url kısaltıcı",
+    "difficulte": "6/20",
+    "citation": "uzun linkleri yönlendiren kısa linklere çevir.",
+    "texte": "öğreneceklerin: api'ler, veritabanları, yönlendirme, redirect, kimlik doğrulama",
+    "image": "images/maillons-chaine.jpg"
+   },
+   "pt-BR": {
+    "titre": "encurtador de links",
+    "difficulte": "6/20",
+    "citation": "transforme links longos em curtos que redirecionam.",
+    "texte": "você vai aprender: apis, bancos de dados, rotas, redirecionamentos, autenticação",
+    "image": "images/maillons-chaine.jpg"
+   },
+   "de": {
+    "titre": "url-shortener",
+    "difficulte": "6/20",
+    "citation": "mach aus langen links kurze, die weiterleiten.",
+    "texte": "du lernst: apis, datenbanken, routing, redirects, authentifizierung",
+    "image": "images/maillons-chaine.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "local shared docs",
+    "difficulte": "13/20",
+    "citation": "a stripped-down shared editor that syncs across devices on your local network.",
+    "texte": "you'll learn: real-time collaboration, websockets, databases, state management",
+    "image": "images/deux-laptops-doc.jpg"
+   },
+   "es-419": {
+    "titre": "docs compartidos locales",
+    "difficulte": "13/20",
+    "citation": "un editor compartido sencillo que se sincroniza entre dispositivos de tu red local.",
+    "texte": "vas a aprender: colaboración en tiempo real, websockets, bases de datos, manejo de estado",
+    "image": "images/deux-laptops-doc.jpg"
+   },
+   "tr": {
+    "titre": "yerel ortak doküman",
+    "difficulte": "13/20",
+    "citation": "yerel ağındaki cihazlar arasında senkronize olan sade bir ortak editör.",
+    "texte": "öğreneceklerin: gerçek zamanlı işbirliği, websocket, veritabanları, state yönetimi",
+    "image": "images/deux-laptops-doc.jpg"
+   },
+   "pt-BR": {
+    "titre": "docs compartilhado local",
+    "difficulte": "13/20",
+    "citation": "um editor compartilhado simples que sincroniza entre aparelhos da sua rede local.",
+    "texte": "você vai aprender: colaboração em tempo real, websockets, bancos de dados, gerenciamento de estado",
+    "image": "images/deux-laptops-doc.jpg"
+   },
+   "de": {
+    "titre": "lokale geteilte docs",
+    "difficulte": "13/20",
+    "citation": "ein abgespeckter gemeinsamer editor, der geräte in deinem lokalen netz synchronisiert.",
+    "texte": "du lernst: echtzeit-zusammenarbeit, websockets, datenbanken, state-management",
+    "image": "images/deux-laptops-doc.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "difficulte": "4/20",
+    "citation": "the best project ideas come from outside code.",
+    "texte": "i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Saber más",
+    "difficulte": "4/20",
+    "citation": "las mejores ideas de proyectos vienen de fuera del código.",
+    "texte": "leo un curso corto al día en la app sophia, escrito por profesores universitarios de verdad",
+    "telephone": "accueil"
+   },
+   "tr": {
+    "titre": "Daha fazlasını bilmek",
+    "difficulte": "4/20",
+    "citation": "en iyi proje fikirleri kodun dışından gelir.",
+    "texte": "sophia uygulamasında her gün gerçek üniversite profesörlerinin yazdığı kısa bir ders okuyorum",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Saber mais",
+    "difficulte": "4/20",
+    "citation": "as melhores ideias de projeto vêm de fora do código.",
+    "texte": "leio um curso curto por dia no app sophia, escrito por professores universitários de verdade",
+    "telephone": "accueil"
+   },
+   "de": {
+    "titre": "Mehr wissen",
+    "difficulte": "4/20",
+    "citation": "die besten projektideen kommen von außerhalb des codes.",
+    "texte": "ich lese jeden tag einen kurzen kurs in der sophia-app, geschrieben von echten uni-professoren",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "multiplayer game",
+    "difficulte": "15/20",
+    "citation": "any game works, even rock, paper, scissors. just build it.",
+    "texte": "you'll learn: networking, websockets, servers, concurrency, real-time communication",
+    "image": "images/manettes-jeu.jpg"
+   },
+   "es-419": {
+    "titre": "juego multijugador",
+    "difficulte": "15/20",
+    "citation": "cualquier juego sirve, hasta piedra, papel o tijera. solo hazlo.",
+    "texte": "vas a aprender: redes, websockets, servidores, concurrencia, comunicación en tiempo real",
+    "image": "images/manettes-jeu.jpg"
+   },
+   "tr": {
+    "titre": "çok oyunculu oyun",
+    "difficulte": "15/20",
+    "citation": "hangi oyun olursa, taş kağıt makas bile olur. sadece yap.",
+    "texte": "öğreneceklerin: ağ, websocket, sunucular, eşzamanlılık, gerçek zamanlı iletişim",
+    "image": "images/manettes-jeu.jpg"
+   },
+   "pt-BR": {
+    "titre": "jogo multiplayer",
+    "difficulte": "15/20",
+    "citation": "qualquer jogo serve, até pedra, papel e tesoura. só faz.",
+    "texte": "você vai aprender: redes, websockets, servidores, concorrência, comunicação em tempo real",
+    "image": "images/manettes-jeu.jpg"
+   },
+   "de": {
+    "titre": "multiplayer-spiel",
+    "difficulte": "15/20",
+    "citation": "egal welches spiel, sogar schere, stein, papier. bau es einfach.",
+    "texte": "du lernst: netzwerke, websockets, server, nebenläufigkeit, echtzeit-kommunikation",
+    "image": "images/manettes-jeu.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "password manager",
+    "difficulte": "16/20",
+    "citation": "store passwords locally, encrypt them, unlock everything with one master password.",
+    "texte": "you'll learn: encryption, authentication, secure storage, cryptography",
+    "image": "images/cadenas-cles.jpg"
+   },
+   "es-419": {
+    "titre": "gestor de contraseñas",
+    "difficulte": "16/20",
+    "citation": "guarda contraseñas en local, cífralas y desbloquea todo con una contraseña maestra.",
+    "texte": "vas a aprender: cifrado, autenticación, almacenamiento seguro, criptografía",
+    "image": "images/cadenas-cles.jpg"
+   },
+   "tr": {
+    "titre": "şifre yöneticisi",
+    "difficulte": "16/20",
+    "citation": "şifreleri yerelde sakla, şifrele, hepsini tek bir ana şifreyle aç.",
+    "texte": "öğreneceklerin: şifreleme, kimlik doğrulama, güvenli depolama, kriptografi",
+    "image": "images/cadenas-cles.jpg"
+   },
+   "pt-BR": {
+    "titre": "gerenciador de senhas",
+    "difficulte": "16/20",
+    "citation": "guarde senhas localmente, criptografe e libere tudo com uma senha mestra.",
+    "texte": "você vai aprender: criptografia, autenticação, armazenamento seguro, criptologia",
+    "image": "images/cadenas-cles.jpg"
+   },
+   "de": {
+    "titre": "passwort-manager",
+    "difficulte": "16/20",
+    "citation": "speichere passwörter lokal, verschlüssle sie, entsperre alles mit einem master-passwort.",
+    "texte": "du lernst: verschlüsselung, authentifizierung, sichere speicherung, kryptografie",
+    "image": "images/cadenas-cles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "your own programming language",
+    "difficulte": "19/20",
+    "citation": "good luck. (you'll need it)",
+    "texte": "you'll learn: lexing, parsing, interpreters, compilers, language design",
+    "image": "images/curseur-terminal.jpg"
+   },
+   "es-419": {
+    "titre": "tu propio lenguaje de programación",
+    "difficulte": "19/20",
+    "citation": "suerte. (la vas a necesitar)",
+    "texte": "vas a aprender: análisis léxico, parsing, intérpretes, compiladores, diseño de lenguajes",
+    "image": "images/curseur-terminal.jpg"
+   },
+   "tr": {
+    "titre": "kendi programlama dilin",
+    "difficulte": "19/20",
+    "citation": "bol şans. (lazım olacak)",
+    "texte": "öğreneceklerin: lexing, parsing, yorumlayıcılar, derleyiciler, dil tasarımı",
+    "image": "images/curseur-terminal.jpg"
+   },
+   "pt-BR": {
+    "titre": "sua própria linguagem de programação",
+    "difficulte": "19/20",
+    "citation": "boa sorte. (você vai precisar)",
+    "texte": "você vai aprender: análise léxica, parsing, interpretadores, compiladores, design de linguagens",
+    "image": "images/curseur-terminal.jpg"
+   },
+   "de": {
+    "titre": "deine eigene programmiersprache",
+    "difficulte": "19/20",
+    "citation": "viel glück. (brauchst du)",
+    "texte": "du lernst: lexing, parsing, interpreter, compiler, sprachdesign",
+    "image": "images/curseur-terminal.jpg"
+   }
+  }
+ ]
+}

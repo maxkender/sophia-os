@@ -997,6 +997,18 @@
     4,
     5
    ]
+  },
+  {
+   "id": "7711431940032777504",
+   "url": "https://www.tiktok.com/@msclzz/photo/7711431940032777504",
+   "compte": "msclzz",
+   "publie_le": "2026-11-23",
+   "vues": 10300,
+   "refait": "mc-045",
+   "slides_reprenables": [
+    2,
+    4
+   ]
   }
  ],
  "note_veille_30_11": "Veille du 30/11 : ses 20 derniers posts (20 au 29/11) font tous moins de 10 k vues ; aucun ne vaut preuve, le manifeste ne change pas.",
@@ -1006,5 +1018,6 @@
   "releve_complet_le": "2026-12-06"
  },
  "note_remakes_07_12": "Règle du 6/12 (remakes des posts prouvés d'abord) : la liste de npm run boite commence par ses posts de manipulation (7703262649676516611, 7696974279384075542, 7702878583785639190, 7698090752676482326, 7705073697966640406, 7697657131415129347, 7696118667158850838) ; on les saute (AGENT.md, « jamais la manipulation ») et on prend les suivants.",
- "note_remakes_11_12": "11/12 : plus de post du manifeste refaisable dans le gabarit noir hors manipulation (restent : #darkpsychology/#manipulation, ou formats photos bleues/texte sur photo sans découpe possible ; les posts de mars ne sont plus récupérables par la veille). Journée faite en deux déclinaisons G1 de la boîte (mc-039 de mc-002, mc-040 de mc-003)."
+ "note_remakes_11_12": "11/12 : plus de post du manifeste refaisable dans le gabarit noir hors manipulation (restent : #darkpsychology/#manipulation, ou formats photos bleues/texte sur photo sans découpe possible ; les posts de mars ne sont plus récupérables par la veille). Journée faite en deux déclinaisons G1 de la boîte (mc-039 de mc-002, mc-040 de mc-003).",
+ "note_14_12": "14/12 : turc (tr) ajouté à LANGUES (api.ts) ; ğ/Ğ du texte dessinés avec une brève (le Golos Text du dépôt a un gbreve sans la marque). Rattrapage tr livré pour mc-002, mc-003, mc-005, mc-018, mc-029 ; restent mc-014 et mc-040. mc-046 (déclinaison de mc-014) écrit mais pas déposé : accroche_voisine (« How To Make Anyone Like You » livré en tr le jour même), à déposer un autre jour."
 }

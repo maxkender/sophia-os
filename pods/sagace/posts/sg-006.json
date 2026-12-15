@@ -28,7 +28,9 @@
   "bg": "Умения 10/10, които можеш да научиш за един ден",
   "et": "Oskused 10/10, mida saad õppida ühe päevaga",
   "lt": "Įgūdžiai 10/10, kuriuos gali išmokti per vieną dieną",
-  "nl": "Skills 10/10 die je in één dag kunt leren"
+  "nl": "Skills 10/10 die je in één dag kunt leren",
+  "da": "10/10 færdigheder, du kan lære på én dag",
+  "sv": "10/10 färdigheter du kan lära dig på en dag"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -52,7 +54,9 @@
   "bg": "Умения 10/10, които можеш да научиш за един ден #учисвтикток #саморазвитие #умения",
   "et": "Oskused 10/10, mida saad õppida ühe päevaga #õpitiktokis #eneseareng #oskused",
   "lt": "Įgūdžiai 10/10, kuriuos gali išmokti per vieną dieną #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "Skills 10/10 die je in één dag kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "Skills 10/10 die je in één dag kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10/10 færdigheder, du kan lære på én dag undefined",
+  "sv": "10/10 färdigheter du kan lära dig på en dag undefined"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -512,6 +516,48 @@
      },
      {
       "t": "IN ÉÉN DAG",
+      "cap": 118
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 138
+     },
+     {
+      "t": "DU KAN",
+      "cap": 120
+     },
+     {
+      "t": "LÆRE",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PÅ ÉN DAG",
+      "cap": 118
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 138
+     },
+     {
+      "t": "DU KAN",
+      "cap": 120
+     },
+     {
+      "t": "LÄRA DIG",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PÅ EN DAG",
       "cap": 118
      }
     ]
@@ -1023,6 +1069,52 @@
     },
     "sous": [
      "2-3 uur om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "SÅDAN",
+     [
+      {
+       "t": "LÆSER DU SKYERNE",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oS0Ov7lPLqc",
+     "titre": "Skyer i Danmark",
+     "chaine": "UniversetsUdvikling2016",
+     "vues": "1,8 t. visninger",
+     "date": "10 år siden",
+     "duree": "8:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kyeX_epHOtGgL4hM2bslAnTf9lDTqiUqPrPLukyB0e=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timer at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SÅ",
+     [
+      {
+       "t": "LÄSER DU MOLNEN",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BrDxcRAOdGI",
+     "titre": "Olika sorters moln",
+     "chaine": "Hedvig Francke",
+     "vues": "5,9 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "6:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCl54gP_UNS1vl8NuoFXhHHPttZgOaRrd6wI4yk2dZQjU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timmar att lära sig"
     ]
    }
   },
@@ -1554,6 +1646,54 @@
     "sous": [
      "3-4 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "BLIV",
+     [
+      {
+       "t": "VILDT HURTIG",
+       "couleur": "#e0262b"
+      }
+     ],
+     "TIL HOVEDREGNING"
+    ],
+    "video": {
+     "id": "usqTp7iFQ0s",
+     "titre": "Hovedregning... Hvordan?",
+     "chaine": "Kvadratroden",
+     "vues": "1 t. visninger",
+     "date": "4 år siden",
+     "duree": "20:18",
+     "avatar": "https://yt3.ggpht.com/hm7PDBR59WkeUiuIDv91e5PfDyTcG4NNsx-PJrymIHquoAnLibatCXNstUPamBN9tjdiRVBzMg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 timer at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BLI",
+     [
+      {
+       "t": "SJUKT SNABB",
+       "couleur": "#e0262b"
+      }
+     ],
+     "PÅ HUVUDRÄKNING"
+    ],
+    "video": {
+     "id": "T-DthgJFPc4",
+     "titre": "Huvudräkning addition och subtraktion, lite knep",
+     "chaine": "Linda Fleck",
+     "vues": "2,4 tn visningar",
+     "date": "för 13 år sedan",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kwUt-Pr2AnrFFIZjXFCOOWyVNWbFW70UwoZtgEY4rowjU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 timmar att lära sig"
+    ]
    }
   },
   {
@@ -2019,6 +2159,48 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "FODR",
+     [
+      {
+       "t": "DIN HJERNE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det, jeg åbner",
+      "i stedet for at scrolle."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "MATA",
+     [
+      {
+       "t": "DIN HJÄRNA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2529,6 +2711,52 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "FIND VEJ",
+     [
+      {
+       "t": "I SKOVEN",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NOf3zqqUfmU",
+     "titre": "How-to video: Kort og kompas",
+     "chaine": "Spejder.dk",
+     "vues": "36 t. visninger",
+     "date": "12 år siden",
+     "duree": "1:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m1PFQ98ZHuDuzV-7gkSvWK4QulGFo9artL-Mx_WJZz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HITTA RÄTT",
+     [
+      {
+       "t": "I SKOGEN",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OK2pVJhIY3A",
+     "titre": "Hur du använder karta och kompass",
+     "chaine": "Svenska Turistföreningen",
+     "vues": "60 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBaLOittHpUyotQQ4jPO5G-Gv_M_IwDiUzfeD9zL0fbns=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
    }
   },
   {
@@ -3037,6 +3265,52 @@
     },
     "sous": [
      "30 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LAV EN OMELET",
+     [
+      {
+       "t": "SOM EN KOK",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nDdVmwM7QE8",
+     "titre": "Omelet - trin for trin guide",
+     "chaine": "Madens Verden",
+     "vues": "18 t. visninger",
+     "date": "5 år siden",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/T3vFvAzcyO1UWIXuF5JbcjXKFUA4dqgOtTuxMHywc7VDCNfNTx1SffqnY7IWpyjWNvCDKjlYfA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖR OMELETT",
+     [
+      {
+       "t": "SOM EN KOCK",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "foEZtTBHeag",
+     "titre": "Godaste omeletten - så blir det perfekt varje gång!",
+     "chaine": "ICA-köket",
+     "vues": "19 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "0:49",
+     "avatar": "https://yt3.ggpht.com/B9KHqIzLraCWhrx4FWarEdciGVLoZU0b1uEFB6RwTApUigVQpR5q1cLTYi6oLAa0KS3IGT0-YQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
     ]
    }
   },
@@ -3553,6 +3827,52 @@
     },
     "sous": [
      "15 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "SÅDAN",
+     [
+      {
+       "t": "BINDER DU ET SLIPS",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ezxmgKd5mRM",
+     "titre": "Hvordan binder man et slips?",
+     "chaine": "Sjölin Denmark",
+     "vues": "63 t. visninger",
+     "date": "6 år siden",
+     "duree": "1:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWLjqsd2o5V2XoklD0JGPjHSEAqeaqkQZJ40sQJ8ghwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SÅ",
+     [
+      {
+       "t": "KNYTER DU SLIPS",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Aws3bMgm62s",
+     "titre": "La Chemise lär dig knyta en slips i 4 steg.",
+     "chaine": "LaChemiseStockholm",
+     "vues": "356 tn visningar",
+     "date": "för 12 år sedan",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/nSRiZi96Q84SekwbU3KwdE772zJxI-ibDcImIiX5Tm7zxFC5awWRi7hijpHp3jQsxjh2zQZ8Ig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
     ]
    }
   }

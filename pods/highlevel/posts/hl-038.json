@@ -41,7 +41,8 @@
     "lt": "Jos testai, tavo atsakymai.",
     "fr": "Ses tests, tes réponses.",
     "fi": "Hänen testinsä, sinun vastauksesi.",
-    "bg": "Нейните тестове, твоите отговори."
+    "bg": "Нейните тестове, твоите отговори.",
+    "sv": "Hennes tester, dina svar."
   },
   "legendes": {
     "en": "#datingadvice #adviceformen #humor ",
@@ -61,7 +62,8 @@
     "lt": "#pasimatymai #patarimaivyrams #santykiai ",
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
-    "bg": "#срещи #съветизамъже #връзки "
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -119,6 +121,9 @@
       },
       "bg": {
         "titre": "НЕЙНИТЕ ТЕСТОВЕ,\nТВОИТЕ ОТГОВОРИ."
+      },
+      "sv": {
+        "titre": "HENNES TESTER,\nDINA SVAR."
       }
     },
     {
@@ -248,6 +253,13 @@
           "**Тя казва:**\n„Пишеш много.”",
           "**Ти казваш:**\n„Отбелязано. По едно хубаво на ден. Това е то.”"
         ]
+      },
+      "sv": {
+        "titre": "När hon säger att du smsar mycket.",
+        "paragraphes": [
+          "**Hon säger:**\n”Du smsar mycket.”",
+          "**Du säger:**\n”Noterat. Ett bra om dagen.\nDet här är det.”"
+        ]
       }
     },
     {
@@ -376,6 +388,13 @@
         "paragraphes": [
           "**Тя казва:**\n„Ти си сваляч, нали?”",
           "**Ти казваш:**\n„Тук съм с теб. Това е цялата ми игра.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon kallar dig player.",
+        "paragraphes": [
+          "**Hon säger:**\n”Du är en player, eller hur?”",
+          "**Du säger:**\n”Jag är här med dig.\nDet är hela mitt spel.”"
         ]
       }
     },
@@ -579,6 +598,17 @@
           "Artura ми дава по едно творение на ден и историята му.",
           "Десет минути и си най-интересният."
         ]
+      },
+      "sv": {
+        "titre": "När hon kallar konst tråkigt.",
+        "avant": [
+          "**Hon säger:** ”Konst är tråkigt.”",
+          "**Du säger:** ”Turner målade stormen\nsom sjuttioåring. Tråkigt?”"
+        ],
+        "apres": [
+          "Artura ger mig ett konstverk om dagen och dess historia.",
+          "Tio minuter, och du är den mest intressanta mannen i rummet."
+        ]
       }
     },
     {
@@ -707,6 +737,13 @@
         "paragraphes": [
           "**Тя казва:**\n„Мен ме е трудно да впечатлиш.”",
           "**Ти казваш:**\n„Добре. Аз и не се опитвам да те впечатлявам.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon är svår att imponera på.",
+        "paragraphes": [
+          "**Hon säger:**\n”Jag är svår att imponera på.”",
+          "**Du säger:**\n”Bra. Jag försöker inte\nimponera på dig.”"
         ]
       }
     },
@@ -837,6 +874,13 @@
           "**Тя казва:**\n„Може би не ме интересува.”",
           "**Ти казваш:**\n„Всичко е наред. Хареса ми да разговарям с теб.”"
         ]
+      },
+      "sv": {
+        "titre": "När hon inte är intresserad.",
+        "paragraphes": [
+          "**Hon säger:**\n”Kanske är jag inte intresserad.”",
+          "**Du säger:**\n”Det är okej. Jag gillade\natt prata med dig.”"
+        ]
       }
     },
     {
@@ -966,6 +1010,13 @@
           "Правилният отговор рядко е хитър. Той е спокоен, топъл и искрен.",
           "**Момчето се кара.**\n**Мъжът се усмихва.**"
         ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Rätt svar är sällan fyndigt.\nDet är lugnt, varmt och ärligt.",
+          "**En pojke käbblar.**\n**En man ler.**"
+        ]
       }
     },
     {
@@ -1058,6 +1109,11 @@
         "gras": "Последвай ме,",
         "milieu": " за да не пропуснеш",
         "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

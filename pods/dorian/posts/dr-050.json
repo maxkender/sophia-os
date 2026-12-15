@@ -26,7 +26,8 @@
   "lt": "Senelio pomėgių ledkalnis",
   "lv": "Vectēva hobiju aisbergs",
   "pl": "Góra lodowa hobby dziadka",
-  "sk": "Ľadovec dedových koníčkov"
+  "sk": "Ľadovec dedových koníčkov",
+  "es-419": "El iceberg de hobbies de abuelo"
  },
  "legendes": {
   "en": "#iceberg #hobbies #grandpa #oldsoul #selfimprovement",
@@ -47,7 +48,8 @@
   "lt": "#ledkalnis #pomėgiai #senelis #savitobulėjimas",
   "lv": "#aisbergs #hobiji #vectēvs #pašattīstība",
   "pl": "#góralodowa #hobby #dziadek #rozwój",
-  "sk": "#ľadovec #koníčky #dedo #sebarozvoj"
+  "sk": "#ľadovec #koníčky #dedo #sebarozvoj",
+  "es-419": "#iceberg #hobbies #abuelo #crecimientopersonal"
  },
  "musique": {
   "titre": "Loving machine slowed instrumental - ew, gif",
@@ -151,6 +153,11 @@
     "haut": "Ľadovec",
     "bas": "dedových koníčkov",
     "variante": 3
+   },
+   "es-419": {
+    "haut": "El iceberg de",
+    "bas": "hobbies de abuelo",
+    "variante": 4
    }
   },
   {
@@ -1656,6 +1663,85 @@
      ]
     ],
     "question": "nesúhlasíš?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "crucigramas",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "ajedrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "té en la mañana",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "caminatas largas",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia diario",
+       "image": "sophia"
+      },
+      {
+       "t": "pesca",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "noticias en la radio",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "historias con pipa",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "conservas",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "jardinería",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "arregla todo",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "barcos a escala",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "palomas mensajeras",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "cartas",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "cámaras viejas",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "cartas a mano",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "¿no estás de acuerdo?"
    }
   }
  ]

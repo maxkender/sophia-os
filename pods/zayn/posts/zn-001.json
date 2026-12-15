@@ -14,7 +14,8 @@
   "it": "Come eliminare il gonfiore del viso",
   "ro": "Cum scapi de fața umflată",
   "pt-BR": "Como acabar com o inchaço do rosto",
-  "tr": "Yüz şişkinliği nasıl geçer"
+  "tr": "Yüz şişkinliği nasıl geçer",
+  "sk": "Ako na opuchnutú tvár"
  },
  "legendes": {
   "en": "5 minutes a day for a less puffy face 🔥 #face #debloat #morningroutine #faceexercises #glowup",
@@ -23,7 +24,8 @@
   "it": "5 minuti al giorno per un viso meno gonfio 🔥 #viso #ginnasticafacciale #routinemattutina #glowup #crescitapersonale",
   "ro": "5 minute pe zi pentru o față mai puțin umflată 🔥 #fata #exercitiifaciale #rutinademimineata #glowup #dezvoltarepersonala",
   "pt-BR": "5 minutos por dia para um rosto menos inchado 🔥 #rosto #exerciciosfaciais #rotinamatinal #glowup #autocuidado",
-  "tr": "Daha az şiş bir yüz için günde 5 dakika 🔥 #yüz #yüzegzersizleri #sabahrutini #glowup #kişiselgelişim"
+  "tr": "Daha az şiş bir yüz için günde 5 dakika 🔥 #yüz #yüzegzersizleri #sabahrutini #glowup #kişiselgelişim",
+  "sk": "5 minút denne pre menej opuchnutú tvár 🔥 #tvar #rannarutina #cvikynatvar #glowup #debloat"
  },
  "musique": {
   "titre": "original sound",
@@ -99,6 +101,9 @@
    },
    "tr": {
     "t": "Yüz şişkinliği\nnasıl geçer"
+   },
+   "sk": {
+    "t": "Ako na\nopuchnutú tvár"
    }
   },
   {
@@ -307,6 +312,17 @@
     "s3": "3 × 15 sn",
     "p4": "Yanak bastırma",
     "s4": "3 × 20 sn (her taraf)"
+   },
+   "sk": {
+    "t": "Líca",
+    "p1": "Zadržanie vzduchu",
+    "s1": "3 × 30s",
+    "p2": "Zdvih brady",
+    "s2": "3 × 15s",
+    "p3": "Rybia tvár",
+    "s3": "3 × 15s",
+    "p4": "Tlak na líca",
+    "s4": "3 × 20s (každá strana)"
    }
   },
   {
@@ -515,6 +531,17 @@
     "s3": "3 × 20 sn",
     "p4": "Çene direnci",
     "s4": "3 × 15 sn (her taraf)"
+   },
+   "sk": {
+    "t": "Čeľusť",
+    "p1": "Zdvih brady",
+    "s1": "3 × 15s",
+    "p2": "Čeľusť dopredu",
+    "s2": "3 × 15s",
+    "p3": "Zovretie čeľuste",
+    "s3": "3 × 20s",
+    "p4": "Odpor čeľuste",
+    "s4": "3 × 15s (každá strana)"
    }
   },
   {
@@ -859,6 +886,34 @@
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
     }
+   },
+   "sk": {
+    "nom": "CALYRA",
+    "t2": "SVOJE JEDLÁ",
+    "i1": "ODFOŤ SI\nTANIER",
+    "t1": "SLEDUJ",
+    "i3": "DENNÍK\nJEDÁL",
+    "avec": "S APLIKÁCIOU CALYRA",
+    "i2": "KALÓRIE\nA MAKRÁ",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Všetko",
+     "calcium": "Vápnik"
+    }
    }
   },
   {
@@ -1077,6 +1132,17 @@
     "s3": "3 × 15 tekrar",
     "p4": "Göz çevirme",
     "s4": "3 × 10 tekrar (her yön)"
+   },
+   "sk": {
+    "t": "Oči",
+    "p1": "Stlačenie očí",
+    "s1": "3 × 10s",
+    "p2": "Pohľad vľavo-vpravo",
+    "s2": "3 × 15 opak.",
+    "p3": "Pohľad hore-dole",
+    "s3": "3 × 15 opak.",
+    "p4": "Krúženie očami",
+    "s4": "3 × 10 opak. (každý smer)"
    }
   },
   {
@@ -1285,6 +1351,17 @@
     "s3": "3 × 15 sn",
     "p4": "Dudak bastırma",
     "s4": "3 × 15 sn"
+   },
+   "sk": {
+    "t": "Ústa",
+    "p1": "Tvar O",
+    "s1": "3 × 15s",
+    "p2": "Nafúknuté líca",
+    "s2": "3 × 10s",
+    "p3": "Široký úsmev",
+    "s3": "3 × 15s",
+    "p4": "Stlačenie pier",
+    "s4": "3 × 15s"
    }
   }
  ]

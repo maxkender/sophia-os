@@ -14,7 +14,8 @@
   "pt-BR": "Como fazer qualquer pessoa se apegar a você",
   "es-419": "Cómo hacer que cualquiera se apegue a ti",
   "pl": "Jak sprawić, żeby ktoś się do ciebie przywiązał",
-  "cs": "Jak zařídit, aby si k tobě kdokoli vytvořil pouto"
+  "cs": "Jak zařídit, aby si k tobě kdokoli vytvořil pouto",
+  "tr": "Herkesin Sana Bağlanmasını Nasıl Sağlarsın"
  },
  "legendes": {
   "en": "Nobody gets attached to a compliment.\n\n#psychology #socialskills #friendship #relationships #connection",
@@ -24,7 +25,8 @@
   "pt-BR": "Ninguém se apega a um elogio.\n\n#psicologia #habilidadessociais #amizade #relacionamentos #comportamentohumano",
   "es-419": "Nadie se apega a un cumplido.\n\n#psicologia #habilidadessociales #amistad #relaciones #comportamientohumano",
   "pl": "Nikt nie przywiązuje się do komplementu.\n\n#psychologia #umiejetnoscispoleczne #przyjazn #relacje #rozwojosobisty",
-  "cs": "Nikdo si nevytvoří pouto ke komplimentu.\n\n#psychologie #socialniinteligence #pratelstvi #vztahy #osobnirozvoj"
+  "cs": "Nikdo si nevytvoří pouto ke komplimentu.\n\n#psychologie #socialniinteligence #pratelstvi #vztahy #osobnirozvoj",
+  "tr": "Kimse bir iltifata bağlanmaz.\n\n#psikoloji #sosyalbecerilar #arkadaslik #iliskiler #baglanti"
  },
  "musique": {
   "titre": "original sound - Georgie",
@@ -84,6 +86,9 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby si k tobě {kdokoli vytvořil pouto}"
+   },
+   "tr": {
+    "titre": "Herkesin {Sana Bağlanmasını} Nasıl Sağlarsın"
    }
   },
   {
@@ -167,6 +172,16 @@
      "Nikdy jsi mu nesložil kompliment.",
      "Prostě bude mít pocit, že [patří] k tobě... a nebude vědět, odkud se to vzalo.",
      "[Je to jedna věta. Zní jako nic... a přesně proto to nikdo nevidí přicházet.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Birkaç hafta önce tanıştığın biri sana İLK o yazmaya başlıyor... bir şeyleri “senin için” saklıyor... adeta yıllardır tanışıyormuşsunuz gibi davranıyor.",
+     "Ona bir kez bile iltifat etmedin.",
+     "Sadece yanında olması [gerektiğini] hissedecek... ve bunun nereden geldiğini bilmeyecek.",
+     "[Tek bir cümle. Hiçbir şey gibi duyuluyor... kimsenin görmemesinin sebebi tam da bu.]"
     ]
    }
   },
@@ -277,6 +292,19 @@
      "{Kompliment je dárek a dárky se zapomínají.}",
      "To, co lidi opravdu drží, je mnohem {jednodušší...}"
     ]
+   },
+   "tr": {
+    "titre": "İLTİFATLAR {KİMSEYİ TUTMAZ}",
+    "avant": [
+     "Yaklaşmak için onu göklere çıkarıyorsun.",
+     "{“çok komiksin.” “gerçekten en iyisisin.”}",
+     "Beş saniye güzel hissettiriyor... sonra GİDİYOR.",
+     "İltifat, seni onu nasıl gördüğünle ilgili. Kalması için tek bir sebep vermiyor."
+    ],
+    "apres": [
+     "{İltifat bir hediyedir ve hediyeler unutulur.}",
+     "İnsanları gerçekten tutan şey çok daha {basit...}"
+    ]
    }
   },
   {
@@ -385,6 +413,19 @@
      "{Kompliment jim říká, kdo jsou.}",
      "{Role jim říká, kam PATŘÍ... k tobě.}"
     ]
+   },
+   "tr": {
+    "titre": "ONA BİR {ROL} VER",
+    "avant": [
+     "Ona ne OLDUĞUNU söyleme. Senin İÇİN ne olduğunu söyle.",
+     "{“tamam, sen sonsuza kadar müziğin başındasın. kimse dokunamaz.”}",
+     "{“resmen yemek mekânı sorumlusu sensin, sana sormadan hiçbir yerde yemek yemiyorum.”}",
+     "Ne olduğuna bak. Önümüzdeki hafta kimsenin istemediği bir şarkı yolluyor. {İŞİNİ} yapıyor."
+    ],
+    "apres": [
+     "{İltifat ona kim olduğunu söyler.}",
+     "{Rol ise nereye AİT olduğunu söyler... seninle.}"
+    ]
    }
   },
   {
@@ -475,6 +516,17 @@
     "apres": [
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Teď jsi jeho člověk na „věděl jsi, že“.}"
+    ]
+   },
+   "tr": {
+    "titre": "{SEN DE BİR ROL AL}",
+    "avant": [
+     "Roller iki yönlü çalışır.",
+     "Hep tuhaf bir bilgiyle ya da kimsenin duymadığı bir hikâyeyle gelen arkadaş ol."
+    ],
+    "apres": [
+     "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
+     "{Artık onların “biliyor muydun” kişisisin.}"
     ]
    }
   },
@@ -577,6 +629,18 @@
     "apres": [
      "{Správná role je kompliment, který může pořád dokazovat.}"
     ]
+   },
+   "tr": {
+    "titre": "{ONUN İŞİ} OLSUN, ASLA BİR İYİLİK DEĞİL",
+    "avant": [
+     "“sen benim bilgisayarcımsın, laptopumu düzelt” bir rol değil. Maaşsız çalışan bu... ve bunu hissederler.",
+     "Rol, gurur duydukları bir şey olmalı. Zevkleri, mizahları, fikirleri.",
+     "İşini yaptığında, önemliymiş gibi tepki ver.",
+     "{“yok bu şarkı gerçekten çılgın... işte bu yüzden bu senin işin.”}"
+    ],
+    "apres": [
+     "{Doğru rol, durmadan kanıtlayabilecekleri bir iltifattır.}"
+    ]
    }
   },
   {
@@ -677,6 +741,18 @@
     "apres": [
      "{Lidé, které nikdy neztratíš, jsou ti, se kterými máš ROLI.}",
      "Máš někoho, koho si chceš udržet? Dej mu práci, kterou umí jen {on.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "İyi olduğu şeyi seç ve hayatındaki işi yap.",
+     "{“artık müzik sende. kimse dokunamaz.”}",
+     "Gurur duyacağı bir şey olsun, asla angarya değil. İşini yaptığında coşkuyla karşıla."
+    ],
+    "apres": [
+     "{Hiç bırakmadığın insanlar, seninle bir ROLÜ olan insanlardır.}",
+     "Yanında tutmak istediğin biri mi var? Ona sadece {onun} yapabileceği bir iş ver."
     ]
    }
   }

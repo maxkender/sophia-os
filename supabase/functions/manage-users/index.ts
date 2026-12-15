@@ -202,6 +202,12 @@ async function gererRequete(request: Request): Promise<Response> {
     return await lienMotDePasse(supabase, body);
   }
 
+  // 14/12 : la page de connexion accepte aussi l'email perso (beaucoup se connectaient avec lui et voyaient
+  // « Incorrect email or password »). Le login @sophia.com n'est jamais renvoyé : seulement la session, si le mot de passe est bon.
+  if (body.action === "connexion_email_perso") {
+    return await connexionEmailPerso(supabase, body);
+  }
+
   // Start warmup : le créateur lui-même (ou admin). Plus le HM.
   if (body.action === "start_warmup") {
     const acces = await assertRole(request, ["admin", "poster"]);
@@ -2309,6 +2315,32 @@ async function referenceLibre(
     (a, b) => rang(a) - rang(b) || String(a.created_at).localeCompare(String(b.created_at)),
   );
   return libres[0].id;
+}
+
+/**
+ * 14/12 : connexion avec l'email perso (celui donné sur « Set my password ») : si un seul posteur actif
+ * l'a, on tente son login @sophia.com avec ce mot de passe. Ne rend que la session, jamais le login.
+ */
+// deno-lint-ignore no-explicit-any
+async function connexionEmailPerso(supabase: Supabase, body: any): Promise<Response> {
+  const email = String(body.email ?? "").trim().toLowerCase();
+  const motDePasse = String(body.password ?? "");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.endsWith(`@${DOMAINE}`) || !motDePasse) return json({ ok: false });
+  const { data } = await supabase.from("profiles").select("email").eq("email_perso", email).eq("is_active", true).limit(2);
+  const lignes = (data ?? []) as { email: string | null }[];
+  if (lignes.length !== 1 || !lignes[0].email) return json({ ok: false });
+  const url = Deno.env.get("SUPABASE_URL");
+  const anon = Deno.env.get("SUPABASE_ANON_KEY");
+  if (!url || !anon) return json({ ok: false });
+  const r = await fetch(`${url}/auth/v1/token?grant_type=password`, {
+    method: "POST",
+    headers: { "content-type": "application/json", apikey: anon },
+    body: JSON.stringify({ email: lignes[0].email, password: motDePasse }),
+  });
+  if (!r.ok) return json({ ok: false });
+  const s = await r.json() as { access_token?: string; refresh_token?: string };
+  if (!s.access_token || !s.refresh_token) return json({ ok: false });
+  return json({ ok: true, access_token: s.access_token, refresh_token: s.refresh_token });
 }
 
 /**

@@ -348,6 +348,26 @@
       626
      ],
      "src": "images/banque/homme-capuche-ordi.jpg"
+    },
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      850,
+      1035,
+      65,
+      70
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      770,
+      980,
+      90,
+      30
+     ]
     }
    ],
    "en": {

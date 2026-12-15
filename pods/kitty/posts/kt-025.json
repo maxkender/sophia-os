@@ -1,0 +1,545 @@
+{
+  "id": "kt-025",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+    "vues": 13800,
+    "publie_le": "2026-10-02",
+    "accroche": "4 tiny habits quietly fueling your acne"
+  },
+  "titre": {
+    "en": "4 small habits secretly feeding your breakouts",
+    "hu": "4 apró szokás, ami titokban táplálja a pattanásaidat",
+    "sr": "4 sitne navike koje ti potajno hrane bubuljice",
+    "it": "4 piccole abitudini che nutrono di nascosto i brufoli",
+    "ro": "4 obiceiuri mici care îți hrănesc pe ascuns coșurile",
+    "pt-BR": "4 hábitos pequenos que alimentam suas espinhas",
+    "tr": "sivilcelerini gizlice besleyen 4 küçük alışkanlık"
+  },
+  "legendes": {
+    "en": "4 tiny habits i wish someone had told me about sooner ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "4 apró szokás, amiről bárcsak hamarabb szólt volna valaki ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "4 sitne navike za koje bih volela da sam ranije saznala ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "4 piccole abitudini che avrei voluto sapere prima ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "4 obiceiuri mici despre care aș fi vrut să aflu mai devreme ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "4 hábitos pequenos que eu queria ter sabido antes ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "keşke biri daha önce söyleseydi dediğim 4 küçük alışkanlık ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7638443555777694484"
+  },
+  "notes": "Remake de son post à 13,8 k (02/10, « 4 tiny habits quietly fueling your acne », sous-titre « as a girly with acne since 15 », 6 slides), premier de « Posts prouvés à refaire ». Elle ne cite aucune étude dans ce post : ses conseils sont des gestes de bon sens (lunettes, joue dans la main, mains propres, bandeaux), réécrits sans chiffre ni promesse. SANS IA : ses slides au pixel près. Slide 4 (sa slide où elle cite Acnera, au milieu) devenue la slide Calyra : son conseil gardé, sa phrase d'appli devient celle de kt-003 (« checking beats guessing, on my plate too… »), rien sur la peau ; elle n'avait pas de carte, la vraie carte calories et macros et le logo sont posés sous le texte ; sa photo de joue crémée → une assiette steak, œufs, avocat. Couverture : sa photo d'une fille au visage reconnaissable → une nuque dans la pénombre (recadrée sans l'enseigne de marque) ; son chaton posé dessus repris de SA slide 6 (nouveau type de zone `autocollant` : détouré du blanc relié aux bords, reposé à la même place ; l'ancien chaton effacé sur le blanc). Gardés : son ventre, ses célébrités (slides 2, 3 et 5, permises depuis le 08/12, aucune sur la slide d'appli), son dessin, ses cœurs, son chaton. « follow for more! ».",
+  "images": {
+    "images/source/7691868719336672543/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+      "slide": 1
+    },
+    "images/source/7691868719336672543/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+      "slide": 2
+    },
+    "images/source/7691868719336672543/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+      "slide": 3
+    },
+    "images/source/7691868719336672543/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+      "slide": 4
+    },
+    "images/source/7691868719336672543/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+      "slide": 5
+    },
+    "images/source/7691868719336672543/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7691868719336672543",
+      "slide": 6
+    },
+    "images/banque/nuque-sombre.jpg": {
+      "source": "banque",
+      "banque": "194e0fae-d10e-4148-a7b1-58a2db7fb8b1"
+    },
+    "images/banque/steak-oeufs-avocat.jpg": {
+      "source": "banque",
+      "banque": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7691868719336672543/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            588,
+            960,
+            210
+          ],
+          "taille": 62,
+          "pas": 1.45
+        },
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            906,
+            521,
+            423
+          ],
+          "src": "images/banque/nuque-sombre.jpg",
+          "cadre": [
+            280,
+            0,
+            931,
+            756
+          ]
+        },
+        {
+          "id": "chat1",
+          "type": "efface",
+          "box": [
+            519,
+            812,
+            90,
+            345
+          ]
+        },
+        {
+          "id": "chat2",
+          "type": "efface",
+          "box": [
+            378,
+            812,
+            141,
+            94
+          ]
+        },
+        {
+          "id": "chat",
+          "type": "autocollant",
+          "box": [
+            385,
+            822,
+            210,
+            324
+          ],
+          "src": "images/source/7691868719336672543/6.jpg",
+          "cadre": [
+            321,
+            302,
+            439,
+            674
+          ]
+        },
+        {
+          "id": "g",
+          "type": "petit",
+          "box": [
+            30,
+            1340,
+            380,
+            70
+          ],
+          "taille": 44
+        },
+        {
+          "id": "d",
+          "type": "petit",
+          "box": [
+            560,
+            1340,
+            480,
+            70
+          ],
+          "taille": 44
+        }
+      ],
+      "en": {
+        "t": "4 small habits secretly\nfeeding your breakouts",
+        "g": "from a girl",
+        "d": "with acne since 15"
+      },
+      "hu": {
+        "t": "4 apró szokás, ami titokban\ntáplálja a pattanásaidat",
+        "g": "egy lánytól, aki",
+        "d": "15 éves kora óta pattanásos"
+      },
+      "sr": {
+        "t": "4 sitne navike koje ti\npotajno hrane bubuljice",
+        "g": "od devojke koja",
+        "d": "ima akne od 15. godine"
+      },
+      "it": {
+        "t": "4 piccole abitudini che\nnutrono di nascosto i brufoli",
+        "g": "da una ragazza",
+        "d": "con l'acne dai 15 anni"
+      },
+      "ro": {
+        "t": "4 obiceiuri mici care îți\nhrănesc pe ascuns coșurile",
+        "g": "de la o fată",
+        "d": "cu acnee de la 15 ani"
+      },
+      "pt-BR": {
+        "t": "4 hábitos pequenos que\nalimentam suas espinhas",
+        "g": "de uma garota",
+        "d": "com acne desde os 15"
+      },
+      "tr": {
+        "t": "sivilcelerini gizlice\nbesleyen 4 küçük alışkanlık",
+        "g": "15 yaşından beri",
+        "d": "akneli bir kızdan"
+      }
+    },
+    {
+      "image": "images/source/7691868719336672543/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            380
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1105,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "your sunglasses go from your hair straight to your nose",
+        "c": "the frames pick up oil and product from your scalp, then press it right onto your nose and temples the next time you wear them.\n\n**a quick wipe of the frames breaks the cycle.**"
+      },
+      "hu": {
+        "t": "a napszemüveged a hajadból egyenesen az orrodra kerül",
+        "c": "a keret felszedi a fejbőröd zsírját és a hajtermékeket, aztán legközelebb pont az orrodra és a halántékodra nyomja.\n\n**egy gyors áttörlés megszakítja a kört.**"
+      },
+      "sr": {
+        "t": "naočare za sunce ti idu sa kose pravo na nos",
+        "c": "okvir pokupi masnoću i proizvode sa kože glave, pa ih sledeći put utisne pravo na nos i slepoočnice.\n\n**brzo brisanje okvira prekida taj krug.**"
+      },
+      "it": {
+        "t": "gli occhiali da sole passano dai capelli dritti al naso",
+        "c": "la montatura raccoglie sebo e prodotti dal cuoio capelluto e poi li preme dritti su naso e tempie la volta dopo.\n\n**una passata veloce alla montatura spezza il giro.**"
+      },
+      "ro": {
+        "t": "ochelarii de soare îți trec din păr direct pe nas",
+        "c": "rama adună sebum și produse de pe scalp, apoi le apasă direct pe nas și pe tâmple data viitoare când îi porți.\n\n**o ștergere rapidă a ramei rupe cercul.**"
+      },
+      "pt-BR": {
+        "t": "seus óculos de sol vão do cabelo direto pro nariz",
+        "c": "a armação pega a oleosidade e os produtos do couro cabeludo e depois aperta tudo direto no nariz e nas têmporas da próxima vez.\n\n**uma limpada rápida na armação quebra o ciclo.**"
+      },
+      "tr": {
+        "t": "güneş gözlüğün saçından doğruca burnuna gidiyor",
+        "c": "çerçeve saç derindeki yağı ve ürünleri toplar, bir sonraki takışında da doğrudan burnuna ve şakaklarına bastırır.\n\n**çerçeveyi hızlıca silmek bu döngüyü kırar.**"
+      }
+    },
+    {
+      "image": "images/source/7691868719336672543/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            226,
+            445,
+            330
+          ],
+          "taille": 56,
+          "pas": 1.2
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1035,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "you study with your cheek squashed into your palm",
+        "c": "it means pressure, heat and contact on the same spot for hours, especially during long work or study sessions.\n\n**most people only notice once someone points it out.**"
+      },
+      "hu": {
+        "t": "úgy tanulsz, hogy a tenyeredbe nyomod az arcod",
+        "c": "ez órákig tartó nyomást, hőt és érintkezést jelent ugyanazon a ponton, főleg hosszú munka vagy tanulás közben.\n\n**a legtöbben csak akkor veszik észre, ha valaki szól.**"
+      },
+      "sr": {
+        "t": "učiš sa obrazom zgnječenim u dlanu",
+        "c": "to znači pritisak, toplotu i dodir na istom mestu satima, naročito tokom dugog rada ili učenja.\n\n**većina primeti tek kad im neko kaže.**"
+      },
+      "it": {
+        "t": "studi con la guancia schiacciata nel palmo",
+        "c": "vuol dire pressione, calore e contatto sullo stesso punto per ore, soprattutto durante lunghe sessioni di lavoro o studio.\n\n**quasi tutti se ne accorgono solo quando qualcuno glielo fa notare.**"
+      },
+      "ro": {
+        "t": "înveți cu obrazul strivit în palmă",
+        "c": "asta înseamnă presiune, căldură și contact în același loc ore întregi, mai ales când lucrezi sau înveți mult.\n\n**cei mai mulți observă abia când le spune cineva.**"
+      },
+      "pt-BR": {
+        "t": "você estuda com a bochecha amassada na mão",
+        "c": "isso é pressão, calor e contato no mesmo lugar por horas, principalmente em longas sessões de trabalho ou estudo.\n\n**a maioria só percebe quando alguém aponta.**"
+      },
+      "tr": {
+        "t": "yanağını avucuna gömüp ders çalışıyorsun",
+        "c": "bu, aynı noktada saatlerce baskı, sıcaklık ve temas demek; özellikle uzun çalışma ya da ders seanslarında.\n\n**çoğu insan bunu ancak biri söyleyince fark eder.**"
+      }
+    },
+    {
+      "image": "images/source/7691868719336672543/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            240
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            591,
+            492,
+            408
+          ],
+          "src": "images/banque/steak-oeufs-avocat.jpg",
+          "cadre": [
+            0,
+            450,
+            756,
+            627
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1045,
+            857,
+            455
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1505,
+            960,
+            270
+          ]
+        }
+      ],
+      "en": {
+        "t": "you reapply sunscreen with the fingers that were just on your phone",
+        "c": "whatever is on your fingers gets mixed into the product before it reaches your face. **clean hands count for every reapplication, not just the first one.**\n\n**checking beats guessing, on my plate too: i use the Calyra app to see what i'm actually eating. one photo and it estimates the calories and macros.**",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "ugyanazokkal az ujjakkal kensz fényvédőt, amikkel a telefonodat nyomkodtad",
+        "c": "ami az ujjadon van, belekeveredik a termékbe, mielőtt az arcodra kerül. **a tiszta kéz minden újrakenésnél számít, nem csak az elsőnél.**\n\n**ellenőrizni jobb, mint találgatni, a tányéromon is: én a Calyra alkalmazással nézem meg, mit eszem valójában. egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "kremu za sunčanje nanosiš prstima kojima si upravo dirala telefon",
+        "c": "šta god ti je na prstima, umeša se u proizvod pre nego što stigne do lica. **čiste ruke su važne pri svakom ponovnom nanošenju, ne samo prvom.**\n\n**bolje proveriti nego nagađati, i na tanjiru: ja koristim aplikaciju Calyra da vidim šta zaista jedem. jedna fotografija i ona proceni kalorije i makroe.**",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "rimetti la protezione solare con le dita che erano appena sul telefono",
+        "c": "quello che hai sulle dita si mescola al prodotto prima di arrivare sul viso. **le mani pulite contano a ogni nuova applicazione, non solo alla prima.**\n\n**controllare è meglio che tirare a indovinare, anche nel piatto: io uso l'app Calyra per vedere cosa mangio davvero. una foto e stima le calorie e i macro.**",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "îți reaplici protecția solară cu degetele care tocmai erau pe telefon",
+        "c": "orice ai pe degete se amestecă în produs înainte să ajungă pe față. **mâinile curate contează la fiecare reaplicare, nu doar la prima.**\n\n**mai bine verifici decât să ghicești, și în farfurie: eu folosesc aplicația Calyra ca să văd ce mănânc de fapt. o poză și îmi estimează caloriile și macro-urile.**",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "você reaplica o protetor com os dedos que acabaram de tocar no celular",
+        "c": "o que estiver nos seus dedos se mistura ao produto antes de chegar no rosto. **mãos limpas contam em toda reaplicação, não só na primeira.**\n\n**conferir é melhor que chutar, no prato também: eu uso o app Calyra pra ver o que eu realmente como. uma foto e ele estima as calorias e os macros.**",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "güneş kremini az önce telefondaki parmaklarınla yeniden sürüyorsun",
+        "c": "parmaklarında ne varsa yüzüne ulaşmadan ürüne karışır. **temiz eller sadece ilk sürüşte değil, her yeniden sürüşte önemli.**\n\n**tahmin etmek yerine kontrol etmek daha iyi, tabakta da: gerçekte ne yediğimi görmek için Calyra uygulamasını kullanıyorum. bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7691868719336672543/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            420
+          ]
+        }
+      ],
+      "en": {
+        "t": "your headbands and scrunchies soak up oily hair",
+        "c": "hair products and scalp oil build up on the fabric, **and it all lands back on your forehead and hairline every time you put them on.**\n\nwash them like you wash your pillowcase."
+      },
+      "hu": {
+        "t": "a hajpántjaid és hajgumijaid felszívják a hajad zsírját",
+        "c": "a hajtermékek és a fejbőr zsírja lerakódik az anyagon, **és minden felvételkor visszakerül a homlokodra és a hajvonaladra.**\n\nmosd őket úgy, ahogy a párnahuzatodat."
+      },
+      "sr": {
+        "t": "trake i gumice za kosu ti upijaju masnoću sa kose",
+        "c": "proizvodi za kosu i masnoća sa kože glave skupljaju se na tkanini, **i sve se vrati na čelo i liniju kose svaki put kad ih staviš.**\n\nperi ih kao što pereš jastučnicu."
+      },
+      "it": {
+        "t": "fasce ed elastici assorbono il sebo dei capelli",
+        "c": "prodotti per capelli e sebo del cuoio capelluto si accumulano sul tessuto, **e finiscono di nuovo su fronte e attaccatura ogni volta che li rimetti.**\n\nlavali come lavi la federa."
+      },
+      "ro": {
+        "t": "bentițele și elasticele de păr absorb sebumul din păr",
+        "c": "produsele de păr și sebumul de pe scalp se adună pe material, **și ajung înapoi pe frunte și pe linia părului de fiecare dată când le porți.**\n\nspală-le cum îți speli fața de pernă."
+      },
+      "pt-BR": {
+        "t": "suas faixas e xuxinhas absorvem a oleosidade do cabelo",
+        "c": "produtos de cabelo e oleosidade do couro cabeludo se acumulam no tecido, **e voltam pra testa e pra linha do cabelo toda vez que você usa.**\n\nlave como você lava a fronha."
+      },
+      "tr": {
+        "t": "saç bantların ve tokaların saçındaki yağı emiyor",
+        "c": "saç ürünleri ve saç derisi yağı kumaşta birikir **ve her taktığında alnına ve saç çizgine geri döner.**\n\nonları yastık kılıfını yıkadığın gibi yıka."
+      }
+    },
+    {
+      "image": "images/source/7691868719336672543/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

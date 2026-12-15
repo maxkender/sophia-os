@@ -36,7 +36,33 @@ genre "track your macros" »
 - **Ses polices** (`polices/`, relevées sur ses slides) : `titre`, Archivo
   semi-condensée 600 (sa couverture) ; `gras`, Archivo semi-condensée
   italique 850 (ses légendes, ses titres de slide, ses paragraphes) ;
-  `affiche`, Anton (son titre condensé « PROTEİN ALMAK »).
+  `affiche`, Anton (son titre condensé « PROTEİN ALMAK ») ; `serif`, Cormorant
+  Garamond (ses titres fins en capitales « MUTLU BİR BAĞIRSAK — », ses
+  légendes et ses recettes à empattements) ; `serifgras`, DM Serif Display
+  (son titre gras « HORMON, STRES — DÖNGÜSÜNDE ») ; `etiquette`, Inter 600
+  (ses légendes droites « Hava temizleyici » et sa couverture droite « KIŞIN
+  CİLT BARİYERİ ») ; `tiktok`, TikTok Sans Medium (ses titres de partie
+  « MEDİTASYON VE NAMAZ », uz-005) ; `tiktokbold`, TikTok Sans Bold (tout
+  « Aralık 2026 », uz-006 : fait depuis les fichiers OFL de Fontsource,
+  latin + latin-ext fusionnés) ; `spartan`, League Spartan 500 (son encadré
+  gris) ; `times` et `arimogras`, Tinos et Arimo Bold (la page d'article
+  qu'elle cite) ; uz-007 : `figtree` (Figtree 700, sa capture de tweet),
+  `poppins5` / `poppins4` (ses fiches « KİLO ALMAK İÇİN »), `dejavugras`
+  (DejaVu Serif Bold, ses fiches grises), `garamond` / `garamondgras` (EB
+  Garamond 500 et 600, sa page d'article), `didone` (Noto Serif Display, son
+  titre d'article). Les blocs prennent aussi `couleur` (son gris #363232),
+  `contour` + `epaisseur` + `espacement` (son texte TikTok blanc cerclé de
+  noir) et `retrait` (ses puces à retrait suspendu ; une ligne de suite
+  commence par une tabulation). Une police Fontsource fusionnée (latin +
+  latin-ext) peut se casser (Poppins : les « E » sortaient en « L ») : prends
+  d'abord le fichier complet d'un autre podz. Mesure l'encre : si la sienne est plus noire de 10 % que la
+  nôtre, prends la graisse au-dessus. Une police inconnue : essaie celles des autres podz
+  (`pods/*/polices/`) et garde celle qui recouvre le mieux ses lettres, à
+  l'œil sur un calque (ses lettres en rouge, les nôtres en bleu).
+- **Ses formats** : ses slides gardent leur format au rendu (9:16, 4:5 ou
+  carré, 1080 de large) ; la slide Calyra est en 9:16. Sa slide Calyra suit
+  le style du post (Archivo italique pour ses collages gras, DM Serif et
+  Cormorant pour ses collages à empattements, uz-004).
 - **La slide Calyra** (une seule, ni la couverture ni la dernière) : **une
   slide ajoutée** à son collage, sur son blanc, à son style, sur « track your
   macros » : un titre en capitales gras italique (« MAKROLARINI TAKİP ET »),
@@ -94,7 +120,13 @@ slide Calyra ajoutée en 4) est l'exemple complet. Les ids suivants : `uz-002`,
      repeint son blanc (son texte sur le blanc) ; `[x, y, l, h, "photo"]`
      retire par FSR les lettres posées sur une photo ; `[x, y, l, h,
      "copier", dy]` recopie la photo prise `dy` px plus bas (son @ sur un
-     ciel ou une mer) ; `flouter` floute une marque ;
+     ciel ou une mer) ; `[x, y, l, h, "photo", 151]` : la médiane du
+     voisinage sur 151 px (ses grandes lettres noires sur un ciel, un
+     visage) ; `[x, y, l, h, "clair", 15]` : des lettres BLANCHES sur une
+     photo (un modèle TikTok « oluşturuldu ») ; `[x, y, l, h, "texte",
+     "<police>.ttf", taille, x, y, "son texte"]` : le masque est son texte
+     retracé à sa place (ses lettres sur des bouchons noirs, un placard
+     brun) ; `flouter` floute une marque ;
    - `blocs: [{ police, x, y, taille, largeur, align, lignes, interligne,
      capitales, textes }]` : `"\n"` garde ses retours à la ligne ; un bloc
      `suite: true` commence sous le précédent (son titre de paragraphe, puis
@@ -109,7 +141,10 @@ slide Calyra ajoutée en 4) est l'exemple complet. Les ids suivants : `uz-002`,
 5. `npm run rendu -- uz-NNN --langues tr` : compare côte à côte à ses slides,
    puis toutes les langues (`npm run rendu -- uz-NNN`) : la planche, puis la
    couverture, la slide Calyra et le texte le plus long en taille réelle.
-6. `npm run livrer -- uz-NNN --essai <dossier>`, puis le dépôt **en deux
+6. `npm run livrer -- uz-NNN --essai <dossier>` (**le dossier est
+   obligatoire** : sans lui, `--essai` est ignoré et le post est déposé pour
+   de bon, ce qui est arrivé à uz-006 le 13/12, passé en un seul envoi des
+   sept), puis le dépôt **en deux
    fois** (un seul envoi des sept dépasse le stockage) :
    `npm run livrer -- uz-NNN --langues tr,en,hu,sr`, puis
    `npm run livrer -- uz-NNN --langues it,pl,pt-BR --complement`.
@@ -137,8 +172,26 @@ sortie affichée.
 
 1. **La routine** de `pods/ROUTINE.md` : `npm run boite` donne d'abord les
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
-2. **Ses posts** : fait, **uz-001** (« Bağırsak - cilt ekseni », 31,5 k,
-   déposé le 11/12 dans les 7 langues). Puis la liste de `npm run boite`.
+2. **Ses posts** : faits, **uz-001** (« Bağırsak - cilt ekseni », 31,5 k,
+   11/12), **uz-002** (« Hormon denge ekseni », 11,1 k), **uz-003** (« Kışın
+   cilt bariyeri », 18,1 k) et **uz-004** (« Hormon, stres döngüsünde cilt »,
+   6,2 k), déposés le 12/12 dans les 7 langues ; **uz-005** (« Beyni
+   geliştirmek », 8,3 k) et **uz-006** (« Aralık 2026 — kış aylarında cilt
+   sorunlarını düzeltme », 5,6 k), déposés le 13/12. Puis la liste de `npm run
+   boite`. Au 12/12, les posts à 10 k et plus qui restent en tête sont des
+   compilations 2023-2025 : les cartes d'autres comptes (@dyt.gkc,
+   @selfbybella, @bloggerliik…), des pages de texte denses, des marques en
+   gros plan (Elseve, NYX, Huda Beauty, La Roche-Posay). L'atelier ne les
+   refait pas encore au niveau : passe au suivant et dis-le. Au 13/12, ses
+   récents sont tous faits. **Depuis le 14/12, refais TOUS les posts de la
+   boîte, dans l'ordre, compilations comprises** (`pods/ROUTINE.md`, Adrien
+   09/12) : marques floutées, @ d'autres comptes retirés, formats nouveaux
+   ajoutés à l'atelier. **uz-007** (« bu yaz için ; glowup », 2,1 M, 13
+   slides) déposé le 14/12 : ses deux fiches de collation retirées, car
+   `livrer` plafonne à 12 slides avec la slide Calyra. Suivant : 1,3 M
+   (7495429608196623623, 11 slides de produits de marque, la carte
+   @selfgrowthblog, une capture @bloggerliik). Les planches des 15 posts
+   restants sont dans `sortie/veille/2026-12-14/` (`npm run veille -- --urls …`).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

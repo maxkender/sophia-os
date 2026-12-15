@@ -1,0 +1,240 @@
+{
+ "post_id": "7708926837610630420",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people who",
+      "always have the best stories"
+     ],
+     "texte": "her zaman en iyi hikâyeleri olan insanların 10/10 alışkanlığı"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_01dfd86f.jpg",
+      "boite": [
+       0,
+       500,
+       1888,
+       1408
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. they say yes first."
+     ],
+     "texte": "1. önce [[evet]] derler."
+    },
+    "T1b": {
+     "en": [
+      "the late swim, the last-minute trip, the",
+      "“one drink”. decide after."
+     ],
+     "texte": "gece yarısı yüzme, son dakika gezisi, “tek bir içki”. sonra karar ver."
+    }
+   },
+   "scissions": {
+    "T1": 1
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_144673c5.jpg",
+      "boite": [
+       0,
+       1450,
+       1504,
+       1120
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "2. they talk to strangers."
+     ],
+     "texte": "2. [[yabancılarla]] konuşurlar."
+    },
+    "T1b": {
+     "en": [
+      "the bus driver, the waiter, the barista. ask",
+      "them “where would you go tonight?”"
+     ],
+     "texte": "otobüs şoförü, garson, barista. onlara sor: “bu akşam sen nereye giderdin?”"
+    }
+   },
+   "scissions": {
+    "T1": 1
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02830765.jpg",
+      "boite": [
+       0,
+       0,
+       2496,
+       1664
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. they ditch the uber and",
+      "walk the long way home."
+     ],
+     "texte": "3. taksiyi bırakıp [[eve uzun yoldan yürürler]]."
+    },
+    "T1b": {
+     "en": [
+      "get off one stop early. walk a street you’ve",
+      "never been down."
+     ],
+     "texte": "bir durak önce in. hiç geçmediğin bir sokaktan yürü."
+    }
+   },
+   "scissions": {
+    "T1": 2
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_001f9af2.jpg",
+      "boite": [
+       0,
+       900,
+       1760,
+       1310
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. they find the restaurant",
+      "where an 8 year old takes",
+      "your order."
+     ],
+     "texte": "4. [[siparişini 8 yaşında bir çocuğun aldığı]] restoranı bulurlar."
+    },
+    "T1b": {
+     "en": [
+      "handwritten menu, no website, a kid",
+      "doing homework in the corner. that’s the",
+      "one."
+     ],
+     "texte": "elle yazılmış menü, web sitesi yok, köşede ödev yapan bir çocuk. işte orası."
+    }
+   },
+   "scissions": {
+    "T1": 3
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0092d872.jpg",
+      "boite": [
+       0,
+       400,
+       1888,
+       1408
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. they go alone sometimes."
+     ],
+     "texte": "5. bazen [[yalnız]] giderler."
+    },
+    "T1b": {
+     "en": [
+      "a movie, a gig, a park with a book. solo",
+      "plans always happen."
+     ],
+     "texte": "bir film, bir konser, kitapla bir park. tek kişilik planlar her zaman gerçekleşir."
+    }
+   },
+   "scissions": {
+    "T1": 1
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_01dbabca.jpg",
+      "boite": [
+       0,
+       1000,
+       1504,
+       1120
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. they do one new thing a",
+      "day."
+     ],
+     "texte": "6. günde [[yeni bir şey]] öğrenirler."
+    },
+    "T1b": {
+     "en": [
+      "mine comes from the detour app. i just",
+      "say yes to whatever it sends."
+     ],
+     "texte": "benimki [[Sophia uygulamasından]] geliyor. 5 dk tarih ya da sanat, ve her zaman anlatacak bir hikâyem oluyor."
+    },
+    "T2": {
+     "en": [
+      "it’s free and launches in melbourne 22.11.",
+      "waitlist in bio xoxo"
+     ],
+     "texte": ""
+    }
+   },
+   "scissions": {
+    "T1": 2
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       90,
+       320,
+       745,
+       556
+      ]
+     }
+    },
+    "I2": "sophia_appstore"
+   }
+  }
+ }
+}

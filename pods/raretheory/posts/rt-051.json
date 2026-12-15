@@ -12,7 +12,11 @@
     "hu": "így lesz a múzeum sokkal izgalmasabb",
     "fr": "sujets qui rendent les musées vraiment plus intéressants",
     "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
-    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie"
+    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie",
+    "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
+    "cs": "témata, díky kterým je muzeum mnohem zajímavější",
+    "pt-BR": "temas que deixam os museus bem mais interessantes",
+    "el": "ιδέες που κάνουν τα μουσεία πολύ πιο ενδιαφέροντα"
   },
   "legendes": {
     "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -24,7 +28,11 @@
     "hu": "egy múzeum sokkal jobb, ha tudod, mit nézel.\n\nremekművek közelről, kincsek üveg mögött, hogyan nézz meg igazán egy festményt, maguknak a múzeumoknak a története, és kis múzeumok, amikért megéri kitérőt tenni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
     "fr": "un musée, c'est tellement mieux quand tu sais ce que tu regardes.\n\ndes chefs-d'œuvre de près, des trésors derrière les vitrines, comment vraiment regarder un tableau, l'histoire des musées eux-mêmes, et des petits musées qui valent le détour.\n\nenregistre ça avant ta prochaine journée au musée.\n\n#musee #histoiredelart #apprendresurtiktok #studytok #learning",
     "pl": "muzeum jest o wiele lepsze, kiedy wiesz, na co patrzysz.\n\narcydzieła z bliska, skarby za szkłem, jak naprawdę patrzeć na obraz, historie samych muzeów i małe muzea warte objazdu.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
-    "sk": "múzeum je oveľa lepšie, keď vieš, na čo sa pozeráš.\n\nmajstrovské diela zblízka, poklady za sklom, ako sa naozaj pozerať na obraz, príbehy samotných múzeí a malé múzeá, ktoré stoja za zachádzku.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola"
+    "sk": "múzeum je oveľa lepšie, keď vieš, na čo sa pozeráš.\n\nmajstrovské diela zblízka, poklady za sklom, ako sa naozaj pozerať na obraz, príbehy samotných múzeí a malé múzeá, ktoré stoja za zachádzku.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola",
+    "sr": "muzej je mnogo bolji kad znaš šta gledaš.\n\nremek-dela iz blizine, blaga iza stakla, kako zaista gledati sliku, priče o samim muzejima i mali muzeji vredni zaobilaska.\n\nsačuvaj ovo pre sledećeg dana u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej",
+    "cs": "muzeum je mnohem lepší, když víš, na co se díváš.\n\nmistrovská díla zblízka, poklady za sklem, jak se vlastně dívat na obraz, příběhy samotných muzeí a malá muzea, kvůli kterým stojí za to zajet.\n\nulož si to před dalším dnem v muzeu.\n\n#studytok #learning #muzeum #dejinyumeni #zajimavosti",
+    "pt-BR": "um museu é muito melhor quando vc sabe o que tá olhando.\n\nobras-primas de perto, tesouros atrás do vidro, como olhar um quadro de verdade, as histórias dos próprios museus e museus pequenos que valem o desvio.\n\nsalva isso antes do seu próximo dia de museu.\n\n#museum #arthistory #learning #curiosity #studytok #arte #museu #fyp",
+    "el": "ένα μουσείο είναι πολύ καλύτερο όταν ξέρεις τι κοιτάς.\n\nαριστουργήματα από κοντά, θησαυροί πίσω από το τζάμι, πώς να κοιτάς πραγματικά έναν πίνακα, οι ιστορίες των ίδιων των μουσείων και μικρά μουσεία που αξίζει να ψάξεις.\n\nκράτα το πριν από την επόμενη μέρα σου στο μουσείο.\n\n#studytok #learning #μουσείο #ιστορίατέχνης #περιέργεια"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -83,6 +91,18 @@
       },
       "sk": {
         "titre": "témy, vďaka ktorým\nsú múzeá fakt oveľa\nzaujímavejšie"
+      },
+      "sr": {
+        "titre": "teme zbog kojih su\nmuzeji mnogo\nzanimljiviji"
+      },
+      "cs": {
+        "titre": "témata, díky kterým\nje muzeum mnohem\nzajímavější"
+      },
+      "pt-BR": {
+        "titre": "temas que fazem os\nmuseus bem mais\ninteressantes"
+      },
+      "el": {
+        "titre": "ιδέες που κάνουν τα\nμουσεία πολύ πιο\nενδιαφέροντα"
       }
     },
     {
@@ -246,6 +266,70 @@
           "Syn človeka",
           "Kompozícia s červenou, modrou a žltou"
         ]
+      },
+      "sr": {
+        "titre": "Remek-dela iz blizine",
+        "sujets": [
+          "Mlekarica",
+          "Pogled na Delft",
+          "Čipkarica",
+          "Vavilonska kula",
+          "Skupljačice klasja",
+          "Impresija, izlazak sunca",
+          "Noćna terasa kafea",
+          "Igrači karata",
+          "Kristinin svet",
+          "Čovekov sin",
+          "Kompozicija sa crvenom, plavom i žutom"
+        ]
+      },
+      "cs": {
+        "titre": "Mistrovská díla zblízka",
+        "sujets": [
+          "Mlékařka",
+          "Pohled na Delft",
+          "Krajkářka",
+          "Babylonská věž",
+          "Sběračky klasů",
+          "Dojem, vycházející slunce",
+          "Terasa kavárny v noci",
+          "Hráči karet",
+          "Christinin svět",
+          "Syn člověka",
+          "Kompozice s červenou, modrou a žlutou"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Obras-primas de perto",
+        "sujets": [
+          "A Leiteira",
+          "Vista de Delft",
+          "A Rendeira",
+          "A Torre de Babel",
+          "As Respigadoras",
+          "Impressão, Nascer do Sol",
+          "Terraço do Café à Noite",
+          "Os Jogadores de Cartas",
+          "O Mundo de Christina",
+          "O Filho do Homem",
+          "Composição com Vermelho, Azul e Amarelo"
+        ]
+      },
+      "el": {
+        "titre": "Αριστουργήματα από κοντά",
+        "sujets": [
+          "Η γαλατού",
+          "Άποψη του Ντελφτ",
+          "Η δαντελάρισσα",
+          "Ο Πύργος της Βαβέλ",
+          "Οι σταχυολογήτριες",
+          "Εντύπωση, ανατέλλων ήλιος",
+          "Βεράντα καφέ τη νύχτα",
+          "Οι χαρτοπαίκτες",
+          "Ο κόσμος της Κριστίνα",
+          "Ο Υιός του Ανθρώπου",
+          "Σύνθεση με κόκκινο, μπλε και κίτρινο"
+        ]
       }
     },
     {
@@ -398,6 +482,66 @@
           "Tapiserie s jednorožcom",
           "Koruna princeznej Blanky",
           "Kráľovský zlatý pohár"
+        ]
+      },
+      "sr": {
+        "titre": "Blaga iza stakla",
+        "sujets": [
+          "Papirus Hunefera",
+          "Slonovača iz Nimruda",
+          "Kalež iz Ardaha",
+          "Broš iz Tare",
+          "Blago iz Hoksna",
+          "Blago iz Mildenhola",
+          "Viltonski diptih",
+          "Tapiserije sa jednorogom",
+          "Kruna princeze Blanš",
+          "Kraljevski zlatni pehar"
+        ]
+      },
+      "cs": {
+        "titre": "Poklady za sklem",
+        "sujets": [
+          "Huneferův papyrus",
+          "Nimrúdské slonoviny",
+          "Kalich z Ardaghu",
+          "Brož z Tary",
+          "Poklad z Hoxne",
+          "Poklad z Mildenhallu",
+          "Wiltonský diptych",
+          "Tapiserie s jednorožcem",
+          "Koruna princezny Blanky",
+          "Královský zlatý pohár"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Tesouros atrás do vidro",
+        "sujets": [
+          "O Papiro de Hunefer",
+          "Os Marfins de Nimrud",
+          "O Cálice de Ardagh",
+          "O Broche de Tara",
+          "O Tesouro de Hoxne",
+          "O Tesouro de Mildenhall",
+          "O Díptico de Wilton",
+          "As Tapeçarias do Unicórnio",
+          "A Coroa da Princesa Branca",
+          "A Taça Real de Ouro"
+        ]
+      },
+      "el": {
+        "titre": "Θησαυροί πίσω από το τζάμι",
+        "sujets": [
+          "Ο Πάπυρος του Χουνεφέρ",
+          "Τα ελεφαντοστά της Νιμρούντ",
+          "Το Δισκοπότηρο του Άρνταχ",
+          "Η καρφίτσα της Τάρα",
+          "Ο Θησαυρός του Χόξνι",
+          "Ο Θησαυρός του Μίλντενχολ",
+          "Το Δίπτυχο του Γουίλτον",
+          "Οι ταπισερί του Μονόκερου",
+          "Το στέμμα της πριγκίπισσας Μπλανς",
+          "Το Βασιλικό Χρυσό Κύπελλο"
         ]
       }
     },
@@ -552,6 +696,66 @@
           "Ikonografia",
           "Mierka"
         ]
+      },
+      "sr": {
+        "titre": "Kako gledati sliku",
+        "sujets": [
+          "Kompozicija",
+          "Žižne tačke",
+          "Vodeće linije",
+          "Pravilo trećina",
+          "Temperatura boja",
+          "Negativni prostor",
+          "Rad kistom",
+          "Izvori svetlosti",
+          "Ikonografija",
+          "Razmera"
+        ]
+      },
+      "cs": {
+        "titre": "Jak se dívat na obraz",
+        "sujets": [
+          "Kompozice",
+          "Ohniska pozornosti",
+          "Vodicí linie",
+          "Pravidlo třetin",
+          "Teplota barev",
+          "Negativní prostor",
+          "Práce štětcem",
+          "Zdroje světla",
+          "Ikonografie",
+          "Měřítko"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Como olhar um quadro",
+        "sujets": [
+          "Composição",
+          "Pontos focais",
+          "Linhas de direção",
+          "A regra dos terços",
+          "Temperatura de cor",
+          "Espaço negativo",
+          "Pinceladas",
+          "Fontes de luz",
+          "Iconografia",
+          "Escala"
+        ]
+      },
+      "el": {
+        "titre": "Πώς να κοιτάς έναν πίνακα",
+        "sujets": [
+          "Σύνθεση",
+          "Εστιακά σημεία",
+          "Γραμμές καθοδήγησης",
+          "Ο κανόνας του τρίτου",
+          "Θερμοκρασία χρώματος",
+          "Αρνητικός χώρος",
+          "Πινελιά",
+          "Πηγές φωτός",
+          "Εικονογραφία",
+          "Κλίμακα"
+        ]
       }
     },
     {
@@ -624,6 +828,34 @@
         "paragraphes": [
           "Sophia mi dáva jednu lekciu denne, píšu ich skutoční profesori a po každej je malý kvíz. ide o dejepis, filozofiu, vedu, geopolitiku, literatúru a ekonómiu.",
           "10 minút denne a teraz fakt viem, na čo sa v múzeu pozerám."
+        ]
+      },
+      "sr": {
+        "titre": "gde ovo učim",
+        "paragraphes": [
+          "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori, a posle sledi mali kviz. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "10 minuta dnevno, i sad stvarno znam na šta gledam."
+        ]
+      },
+      "cs": {
+        "titre": "kde se to učím",
+        "paragraphes": [
+          "Sophia mi dává jednu lekci denně, napsanou skutečnými profesory, a po ní malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "10 minut denně a teď už opravdu vím, na co se dívám."
+        ]
+      },
+      "pt-BR": {
+        "titre": "onde eu aprendo",
+        "paragraphes": [
+          "Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
+          "10 minutos por dia, e agora eu sei mesmo o que tô olhando."
+        ]
+      },
+      "el": {
+        "titre": "εκεί που τα μαθαίνω",
+        "paragraphes": [
+          "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ στο τέλος. ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "10 λεπτά τη μέρα, και τώρα ξέρω πραγματικά τι κοιτάζω."
         ]
       }
     },
@@ -757,6 +989,58 @@
           "Stratená Jantárová komnata",
           "Noc v múzeách",
           "Dni bez vstupného"
+        ]
+      },
+      "sr": {
+        "titre": "Priče o muzejima",
+        "sujets": [
+          "Ešmolijan, prvi javni muzej",
+          "Kako je Luvr postao muzej",
+          "Osnivanje Britanskog muzeja",
+          "Pljačka muzeja Gardner",
+          "Operacija Noćna straža",
+          "Izgubljena Ćilibarska soba",
+          "Muzejske noći",
+          "Dani otvorenih vrata"
+        ]
+      },
+      "cs": {
+        "titre": "Příběhy muzeí",
+        "sujets": [
+          "Ashmolean, první veřejné muzeum",
+          "Jak se Louvre stal muzeem",
+          "Založení Britského muzea",
+          "Loupež v Gardnerově muzeu",
+          "Operace Noční hlídka",
+          "Ztracená jantarová komnata",
+          "Muzejní noci",
+          "Dny volného vstupu"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Histórias de museus",
+        "sujets": [
+          "O Ashmolean, o primeiro museu público",
+          "Como o Louvre virou museu",
+          "A fundação do British Museum",
+          "O roubo do Museu Gardner",
+          "Operação Ronda Noturna",
+          "A Sala de Âmbar perdida",
+          "Noites nos museus",
+          "Dias de entrada liberada"
+        ]
+      },
+      "el": {
+        "titre": "Ιστορίες μουσείων",
+        "sujets": [
+          "Το Ασμόλιαν, το πρώτο δημόσιο μουσείο",
+          "Πώς το Λούβρο έγινε μουσείο",
+          "Η ίδρυση του Βρετανικού Μουσείου",
+          "Η κλοπή στο Μουσείο Γκάρντνερ",
+          "Επιχείρηση Νυχτερινή Περίπολος",
+          "Το χαμένο Κεχριμπαρένιο Δωμάτιο",
+          "Νύχτες των Μουσείων",
+          "Μέρες με ελεύθερη είσοδο"
         ]
       }
     },
@@ -911,6 +1195,66 @@
           "Múzeum Vasa",
           "Múzeum zlomených vzťahov"
         ]
+      },
+      "sr": {
+        "titre": "Mali muzeji vredni zaobilaska",
+        "sujets": [
+          "Muzej Sir Džona Soana",
+          "Muzej Pit Riversa",
+          "Kolekcija Valas",
+          "Kolekcija Frik",
+          "Muzej Rodena",
+          "Muzej Žakmar-Andre",
+          "Muzej Sorolja",
+          "Tejlerov muzej",
+          "Muzej Vasa",
+          "Muzej slomljenih veza"
+        ]
+      },
+      "cs": {
+        "titre": "Malá muzea, která stojí za zajížďku",
+        "sujets": [
+          "Muzeum sira Johna Soanea",
+          "Pitt Rivers Museum",
+          "Wallace Collection",
+          "Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museo Sorolla",
+          "Teylers Museum",
+          "Muzeum Vasa",
+          "Muzeum zlomených vztahů"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Museus pequenos que valem o desvio",
+        "sujets": [
+          "Sir John Soane's Museum",
+          "Pitt Rivers Museum",
+          "Wallace Collection",
+          "Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museu Sorolla",
+          "Teylers Museum",
+          "O Museu Vasa",
+          "O Museu das Relações Rompidas"
+        ]
+      },
+      "el": {
+        "titre": "Μικρά μουσεία που αξίζουν μια παράκαμψη",
+        "sujets": [
+          "Το Μουσείο του Σερ Τζον Σόουν",
+          "Το Μουσείο Πιτ Ρίβερς",
+          "Η Συλλογή Γουάλας",
+          "Η Συλλογή Φρικ",
+          "Μουσείο Ροντέν",
+          "Μουσείο Ζακμάρ-Αντρέ",
+          "Μουσείο Σορόγια",
+          "Το Μουσείο Τέιλερς",
+          "Το Μουσείο Βάσα",
+          "Το Μουσείο των Διαλυμένων Σχέσεων"
+        ]
       }
     },
     {
@@ -954,6 +1298,22 @@
       "sk": {
         "texte": "ulož si to a vezmi so sebou na ďalší deň v múzeu. vyber si tri veci zo zoznamu a choď ich nájsť naživo.",
         "gras": "ALEBO.. prejdi to za hodinu a nezapamätaj si nič."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i ponesi na sledeći dan u muzeju. izaberi tri stvari sa ove liste i pronađi ih uživo.",
+        "gras": "ILI.. protrči kroz muzej za sat vremena i ne zapamti ništa."
+      },
+      "cs": {
+        "texte": "ulož si to a vezmi si to na další den v muzeu. vyber z tohoto seznamu tři věci a běž je najít naživo.",
+        "gras": "NEBO.. proběhni to za hodinu a nezapamatuj si nic."
+      },
+      "pt-BR": {
+        "texte": "salva isso e leva pro seu próximo dia de museu. escolhe três coisas dessa lista e vai achar elas pessoalmente.",
+        "gras": "OU.. passa pelo museu inteiro numa hora e não lembra de nada."
+      },
+      "el": {
+        "texte": "κράτα το και πάρ' το μαζί σου στην επόμενη επίσκεψη σε μουσείο. διάλεξε τρία πράγματα από τη λίστα και πήγαινε να τα βρεις από κοντά.",
+        "gras": "Ή.. περνά το μουσείο τρέχοντας σε μία ώρα και μην θυμάσαι τίποτα."
       }
     }
   ]

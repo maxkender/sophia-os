@@ -1,0 +1,295 @@
+{
+ "id": "bn-050",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@basarc.fr/photo/7703904897204227360",
+ "source": {
+  "url": "https://www.tiktok.com/@basarc.fr/photo/7703904897204227360",
+  "vues": 43200,
+  "publie_le": "2026-11-03",
+  "accroche": "Les sports qui te rendent beau."
+ },
+ "titre": {
+  "en": "sports that make you more attractive pt. 2",
+  "hu": "sportok, amik vonzóbbá tesznek 2. rész",
+  "it": "sport che ti rendono più attraente pt. 2",
+  "de": "sportarten, die dich attraktiver machen teil 2",
+  "el": "αθλήματα που σε κάνουν πιο ελκυστικό μέρος 2",
+  "ro": "sporturi care te fac mai atrăgător pt. 2",
+  "tr": "seni daha çekici yapan sporlar 2. bölüm",
+  "es-419": "deportes que te hacen más atractivo pt. 2",
+  "pl": "sporty, które czynią cię atrakcyjniejszym cz. 2",
+  "sr": "sportovi koji te čine privlačnijim 2. deo"
+ },
+ "legendes": {
+  "en": "which sport do you play? #sport #glowupformen #football #hiking #tipsformen",
+  "hu": "te melyik sportot űzöd? #sport #glowupformen #football #hiking #tipsformen",
+  "it": "tu che sport pratichi? #sport #glowupformen #football #hiking #tipsformen",
+  "de": "welchen sport machst du? #sport #glowupformen #football #hiking #tipsformen",
+  "el": "εσύ ποιο άθλημα κάνεις; #sport #glowupformen #football #hiking #tipsformen",
+  "ro": "tu ce sport practici? #sport #glowupformen #football #hiking #tipsformen",
+  "tr": "sen hangi sporu yapıyorsun? #sport #glowupformen #football #hiking #tipsformen",
+  "es-419": "¿tú qué deporte practicas? #sport #glowupformen #football #hiking #tipsformen",
+  "pl": "a ty jaki sport uprawiasz? #sport #glowupformen #football #hiking #tipsformen",
+  "sr": "koji sport ti treniraš? #sport #glowupformen #football #hiking #tipsformen"
+ },
+ "musique": {
+  "titre": "Shock The World - Slowed-Melody Version",
+  "url": "https://www.tiktok.com/music/shock-the-world-slowed-melody-version-7577568010464315393"
+ },
+ "notes": "Remake (0986, règle du 6/12 et précisions du 14/12) du post prouvé « Les sports qui te rendent beau. » de @basarc.fr (43,2 k vues, 2026-11-03), son 1er volet (foot, escalade, rando) ; son 2e volet (rugby, natation, foot US, 120 k) est bn-041, d'où « PT. 2 » au titre. Notre gabarit, en anglais d'abord, son son, nos images (Seedream, aucun joueur connu ni maillot de club) et nos mots ; ses phrases sur les hormones et le visage ne sont pas reprises telles quelles (pas sûres), la rando garde le soleil et le rythme du sommeil. La slide Calyra s'ajoute en conseil 3 (pods/CALYRA.md). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-50.png",
+   "en": {
+    "titre": "SPORTS THAT MAKE\nYOU MORE\nATTRACTIVE PT. 2"
+   },
+   "hu": {
+    "titre": "SPORTOK, AMIK\nVONZÓBBÁ\nTESZNEK 2. RÉSZ"
+   },
+   "it": {
+    "titre": "SPORT CHE TI\nRENDONO PIÙ\nATTRAENTE PT. 2"
+   },
+   "de": {
+    "titre": "SPORTARTEN, DIE\nDICH ATTRAKTIVER\nMACHEN TEIL 2"
+   },
+   "el": {
+    "titre": "ΑΘΛΗΜΑΤΑ ΠΟΥ ΣΕ\nΚΑΝΟΥΝ ΠΙΟ\nΕΛΚΥΣΤΙΚΟ ΜΕΡΟΣ 2"
+   },
+   "ro": {
+    "titre": "SPORTURI CARE\nTE FAC MAI\nATRĂGĂTOR PT. 2"
+   },
+   "tr": {
+    "titre": "SENİ DAHA\nÇEKİCİ YAPAN\nSPORLAR 2. BÖLÜM"
+   },
+   "es-419": {
+    "titre": "DEPORTES QUE TE\nHACEN MÁS\nATRACTIVO PT. 2"
+   },
+   "pl": {
+    "titre": "SPORTY, KTÓRE\nCZYNIĄ CIĘ\nATRAKCYJNIEJSZYM 2"
+   },
+   "sr": {
+    "titre": "SPORTOVI KOJI\nTE ČINE\nPRIVLAČNIJIM 2. DEO"
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ballon-foot.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "1. Football",
+    "texte": "Constant running and sprints keep you lean and athletic. And football style keeps inspiring fashion."
+   },
+   "hu": {
+    "titre": "1. Foci",
+    "texte": "A folyamatos futás és a sprintek szálkásan és atletikusan tartanak. A foci stílusa ráadásul a divatot is inspirálja."
+   },
+   "it": {
+    "titre": "1. Calcio",
+    "texte": "Corsa continua e scatti ti tengono asciutto e atletico. E lo stile del calcio continua a ispirare la moda."
+   },
+   "de": {
+    "titre": "1. Fußball",
+    "texte": "Ständiges Laufen und Sprints halten dich schlank und athletisch. Und der Fußball-Style prägt die Mode."
+   },
+   "el": {
+    "titre": "1. Ποδόσφαιρο",
+    "texte": "Το συνεχές τρέξιμο και τα σπριντ σε κρατούν λιτό και αθλητικό. Και το στιλ του ποδοσφαίρου εμπνέει τη μόδα."
+   },
+   "ro": {
+    "titre": "1. Fotbal",
+    "texte": "Alergarea continuă și sprinturile te țin suplu și atletic. Iar stilul fotbalului inspiră moda."
+   },
+   "tr": {
+    "titre": "1. Futbol",
+    "texte": "Sürekli koşu ve sprintler seni fit ve atletik tutar. Futbol tarzı da modaya ilham vermeye devam ediyor."
+   },
+   "es-419": {
+    "titre": "1. Fútbol",
+    "texte": "Correr sin parar y los sprints te mantienen marcado y atlético. Y el estilo del fútbol inspira la moda."
+   },
+   "pl": {
+    "titre": "1. Piłka nożna",
+    "texte": "Ciągłe bieganie i sprinty trzymają cię w szczupłej, atletycznej formie. A piłkarski styl inspiruje modę."
+   },
+   "sr": {
+    "titre": "1. Fudbal",
+    "texte": "Stalno trčanje i sprintevi te drže suvim i atletskim. A fudbalski stil inspiriše modu."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/sac-magnesie.png",
+   "mode": "objet",
+   "taille": 360,
+   "en": {
+    "titre": "2. Climbing",
+    "texte": "It builds a strong back, shoulders and grip. Climbers have some of the most balanced physiques."
+   },
+   "hu": {
+    "titre": "2. Mászás",
+    "texte": "Erős hátat, vállat és szorítást épít. A mászóknak van az egyik legarányosabb testalkata."
+   },
+   "it": {
+    "titre": "2. Arrampicata",
+    "texte": "Costruisce schiena, spalle e presa forti. Gli scalatori hanno alcuni dei fisici più armoniosi."
+   },
+   "de": {
+    "titre": "2. Klettern",
+    "texte": "Baut einen starken Rücken, Schultern und Griffkraft. Kletterer haben mit die ausgewogensten Körper."
+   },
+   "el": {
+    "titre": "2. Αναρρίχηση",
+    "texte": "Χτίζει δυνατή πλάτη, ώμους και λαβή. Οι αναρριχητές έχουν από τα πιο ισορροπημένα σώματα."
+   },
+   "ro": {
+    "titre": "2. Escaladă",
+    "texte": "Construiește un spate, umeri și o prindere puternice. Cățărătorii au unele dintre cele mai echilibrate fizicuri."
+   },
+   "tr": {
+    "titre": "2. Tırmanış",
+    "texte": "Güçlü bir sırt, omuz ve kavrama yapar. Tırmanıcılar en dengeli vücutlara sahip olanlardandır."
+   },
+   "es-419": {
+    "titre": "2. Escalada",
+    "texte": "Construye espalda, hombros y agarre fuertes. Los escaladores tienen de los físicos más equilibrados."
+   },
+   "pl": {
+    "titre": "2. Wspinaczka",
+    "texte": "Buduje mocne plecy, barki i chwyt. Wspinacze mają jedne z najbardziej proporcjonalnych sylwetek."
+   },
+   "sr": {
+    "titre": "2. Penjanje",
+    "texte": "Gradi jaka leđa, ramena i stisak. Penjači imaju neka od najskladnijih tela."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/repas-prep.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Eat for the shape",
+    "texte": "Sport builds the body, food reveals it. Snap your meals on the Calyra app and see their calories and protein."
+   },
+   "hu": {
+    "titre": "3. Egyél a formáért",
+    "texte": "A sport építi a testet, az étel mutatja meg. Fotózd le az étkezéseidet a Calyra alkalmazásban, és lásd a kalóriát és a fehérjét."
+   },
+   "it": {
+    "titre": "3. Mangia per la forma",
+    "texte": "Lo sport costruisce il corpo, il cibo lo rivela. Fotografa i pasti nell'app Calyra e guarda calorie e proteine."
+   },
+   "de": {
+    "titre": "3. Iss für die Form",
+    "texte": "Sport baut den Körper, Essen zeigt ihn. Fotografier deine Mahlzeiten in der Calyra-App und sieh Kalorien und Protein."
+   },
+   "el": {
+    "titre": "3. Φάε για τη φόρμα",
+    "texte": "Το άθλημα χτίζει το σώμα, το φαγητό το αναδεικνύει. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες θερμίδες και πρωτεΐνη."
+   },
+   "ro": {
+    "titre": "3. Mănâncă pentru formă",
+    "texte": "Sportul construiește corpul, mâncarea îl scoate la iveală. Fotografiază-ți mesele în aplicația Calyra și vezi caloriile și proteinele."
+   },
+   "tr": {
+    "titre": "3. Form için ye",
+    "texte": "Spor vücudu yapar, yemek ortaya çıkarır. Öğünlerinin fotoğrafını Calyra uygulaması ile çek, kalori ve proteinini gör."
+   },
+   "es-419": {
+    "titre": "3. Come para la forma",
+    "texte": "El deporte construye el cuerpo, la comida lo revela. Tómale foto a tus comidas en la app Calyra y mira calorías y proteína."
+   },
+   "pl": {
+    "titre": "3. Jedz pod sylwetkę",
+    "texte": "Sport buduje ciało, jedzenie je odsłania. Rób zdjęcia posiłków w aplikacji Calyra i sprawdzaj kalorie i białko."
+   },
+   "sr": {
+    "titre": "3. Jedi za formu",
+    "texte": "Sport gradi telo, hrana ga otkriva. Slikaj obroke u aplikaciji Calyra i vidi kalorije i proteine."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/chaussures-rando.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "4. Hiking",
+    "texte": "Walking in nature lowers stress and gets you sunlight, which helps set your sleep rhythm."
+   },
+   "hu": {
+    "titre": "4. Túrázás",
+    "texte": "A természetben sétálás csökkenti a stresszt, és napfényt kapsz, ami segít beállítani az alvási ritmusod."
+   },
+   "it": {
+    "titre": "4. Escursionismo",
+    "texte": "Camminare nella natura riduce lo stress e ti dà luce solare, che aiuta a regolare il ritmo del sonno."
+   },
+   "de": {
+    "titre": "4. Wandern",
+    "texte": "Gehen in der Natur senkt Stress und bringt dir Sonnenlicht, das deinen Schlafrhythmus stabilisiert."
+   },
+   "el": {
+    "titre": "4. Πεζοπορία",
+    "texte": "Το περπάτημα στη φύση μειώνει το άγχος και σου δίνει ήλιο, που βοηθά να ρυθμιστεί ο ύπνος σου."
+   },
+   "ro": {
+    "titre": "4. Drumeții",
+    "texte": "Mersul prin natură reduce stresul și îți dă lumină naturală, care te ajută să-ți reglezi somnul."
+   },
+   "tr": {
+    "titre": "4. Doğa yürüyüşü",
+    "texte": "Doğada yürümek stresi azaltır ve güneş ışığı almanı sağlar; bu da uyku düzenine yardımcı olur."
+   },
+   "es-419": {
+    "titre": "4. Senderismo",
+    "texte": "Caminar en la naturaleza baja el estrés y te da luz solar, que ayuda a regular tu ritmo de sueño."
+   },
+   "pl": {
+    "titre": "4. Wędrówki",
+    "texte": "Chodzenie po naturze obniża stres i daje światło słoneczne, które pomaga ustawić rytm snu."
+   },
+   "sr": {
+    "titre": "4. Planinarenje",
+    "texte": "Šetnja u prirodi smanjuje stres i daje ti sunčevu svetlost, koja pomaže da uskladiš ritam spavanja."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-6.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

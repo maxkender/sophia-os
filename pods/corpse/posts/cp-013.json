@@ -1,0 +1,503 @@
+{
+ "id": "cp-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7707713517071420694",
+  "vues": 584800,
+  "publie_le": "2026-11-13",
+  "accroche": "low effort activities to do instead of doomscrolling"
+ },
+ "titre": {
+  "en": "low effort activities to do instead of doomscrolling",
+  "hu": "könnyű elfoglaltságok görgetés helyett",
+  "sr": "aktivnosti bez mnogo truda umesto beskonačnog skrolovanja",
+  "it": "attività senza sforzo da fare invece di scrollare",
+  "pt-BR": "atividades de baixo esforço pra fazer em vez de rolar o feed",
+  "ro": "activități fără efort în loc să dai scroll",
+  "tr": "sonsuz kaydırmak yerine az emek isteyen aktiviteler"
+ },
+ "legendes": {
+  "en": "for the evenings you have zero energy\n\n#hobby #hobbies #activity #activities #inspiration",
+  "hu": "azokra az estékre, amikor nulla az energiád\n\n#hobbi #elfoglaltság #ötletek #inspiráció #görgetéshelyett",
+  "sr": "za večeri kad nemaš nimalo energije\n\n#hobi #aktivnosti #ideje #inspiracija #bezskrolovanja",
+  "it": "per le sere in cui hai zero energie\n\n#hobby #attività #idee #ispirazione #menoscroll",
+  "pt-BR": "pras noites em que você tá sem energia nenhuma\n\n#hobby #atividades #ideias #inspiracao #menosscroll",
+  "ro": "pentru serile în care n-ai deloc energie\n\n#hobby #activitati #idei #inspiratie #farascroll",
+  "tr": "hiç enerjin olmayan akşamlar için\n\n#hobi #aktivite #fikirler #ilham #kaydırmayıbırak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7628376344515857183"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#040303",
+  "sous": "#EB85B7"
+ },
+ "notes": "Preuve : « low effort activities to do instead of doomscrolling » (584,8 k vues, publié le 13/11), en tête des posts prouvés de la boîte du 12/12 (écarté le 03/12 pour ses captures, refait depuis la règle du 09/12). Son post rose (fond #FBF0F4), titres noirs, texte rose #EB85B7 ; « sudoku, tea and jazz » en rose #F67DB9. Remake SANS IA de 3 de ses 7 slides (1, 3, 7), ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés, son gribouillis suit le titre. Slides sautées : 2 (Wikiracer, capture de site), 4 (capture Spotify, autre appli), 5 (« post it on pinterest », autre appli), 6 (capture d'écran de téléphone pleine d'applis, liste anglaise). Slide 3 : ses deux captures d'articles anglais (Wikipédia, journal) retirées, son agenda gardé. Slide 7 : sa photo d'ordinateur (écran Spotify, livre au portrait de chanteuse) retirée, la marque et les petits textes du magazine de sudoku floutés ; le « e » de son filigrane posé sur le bec de la théière effacé pixel par pixel (nouvelle retouche « encre »). Slide d'appli en 3 : Sophia sur SON plateau à thé (slide 7), « learn one small thing » ; Artura sur « Still Life with Apples and a Pot of Primroses » de Cézanne (vers 1890, The Met 435882), « look at one painting ». Traduit à la main.",
+ "images": {
+  "images/source/7707713517071420694/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7707713517071420694",
+   "slide": 1
+  },
+  "images/source/7707713517071420694/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7707713517071420694",
+   "slide": 3
+  },
+  "images/source/7707713517071420694/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7707713517071420694",
+   "slide": 7
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/cezanne-pommes-primeveres.jpg": {
+   "musee": "The Met",
+   "id": "435882",
+   "titre": "Still Life with Apples and a Pot of Primroses",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1890",
+   "url": "https://www.metmuseum.org/art/collection/search/435882"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7707713517071420694/1.jpg",
+   "couleurs": {
+    "sous": "#040303"
+   },
+   "decor": {
+    "de": [
+     503,
+     655,
+     190,
+     68
+    ],
+    "ecart": 3,
+    "dy": -113
+   },
+   "efface": [
+    [
+     25,
+     545,
+     605,
+     100
+    ],
+    [
+     25,
+     645,
+     700,
+     200
+    ],
+    [
+     372,
+     874,
+     335,
+     42
+    ]
+   ],
+   "obstacles": [
+    [
+     630,
+     75,
+     420,
+     560
+    ],
+    [
+     740,
+     630,
+     70,
+     90
+    ],
+    [
+     215,
+     910,
+     600,
+     290
+    ]
+   ],
+   "bloc": {
+    "x": 34,
+    "base": 646,
+    "titre": 126.7,
+    "pas": 122,
+    "sous": 46.3,
+    "pasSous": 46,
+    "xSous": 50.7,
+    "ecart": 56,
+    "bas": 860,
+    "min": 0.55,
+    "sousMin": 38,
+    "jambage": 26
+   },
+   "en": {
+    "titre": "low effort\nactivities",
+    "sous": "to do instead of doomscrolling"
+   },
+   "hu": {
+    "titre": "könnyű\nötletek",
+    "sous": "görgetés helyett"
+   },
+   "sr": {
+    "titre": "aktivnosti\nbez truda",
+    "sous": "umesto beskonačnog skrolovanja"
+   },
+   "it": {
+    "titre": "attività\nfacili",
+    "sous": "da fare invece di scrollare"
+   },
+   "pt-BR": {
+    "titre": "atividades\nleves",
+    "sous": "pra fazer em vez de rolar o feed"
+   },
+   "ro": {
+    "titre": "activități\nfără efort",
+    "sous": "în loc să dai scroll la nesfârșit"
+   },
+   "tr": {
+    "titre": "kolay\naktiviteler",
+    "sous": "sonsuz kaydırmak yerine"
+   }
+  },
+  {
+   "image": "images/source/7707713517071420694/3.jpg",
+   "efface": [
+    [
+     30,
+     60,
+     1050,
+     880
+    ]
+   ],
+   "obstacles": [
+    [
+     465,
+     980,
+     600,
+     260
+    ]
+   ],
+   "bloc": {
+    "x": 44.3,
+    "base": 623,
+    "titre": 105.1,
+    "pas": 105,
+    "sous": 55.9,
+    "pasSous": 55.5,
+    "xSous": 47.7,
+    "ecart": 72,
+    "bas": 1300,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "low effort research",
+    "sous": "list every niche and specific topic\nyou’re interested in, pick one and set a\ntimer of 30 minutes to research it,\nthen write a 1-3 sentence summary of\nthe most interesting fact you found"
+   },
+   "hu": {
+    "titre": "könnyű kutatás",
+    "sous": "írd össze az összes szűk és konkrét témát, ami érdekel, válassz egyet, és állíts be 30 perces időzítőt, hogy utánanézz. utána írj egy 1-3 mondatos összefoglalót a legérdekesebb tényről, amit találtál"
+   },
+   "sr": {
+    "titre": "lagano istraživanje",
+    "sous": "napiši svaku usku i konkretnu temu koja te zanima, izaberi jednu i podesi tajmer na 30 minuta da je istražiš. onda napiši sažetak od 1-3 rečenice o najzanimljivijoj činjenici koju si našla"
+   },
+   "it": {
+    "titre": "ricerca senza sforzo",
+    "sous": "elenca ogni argomento di nicchia e specifico che ti interessa, scegline uno e imposta un timer di 30 minuti per fare ricerca. poi scrivi un riassunto di 1-3 frasi sul fatto più interessante che hai trovato"
+   },
+   "pt-BR": {
+    "titre": "pesquisa sem esforço",
+    "sous": "liste todo assunto de nicho e bem específico que te interessa, escolha um e coloque um timer de 30 minutos pra pesquisar. depois escreva um resumo de 1 a 3 frases do fato mais interessante que você achou"
+   },
+   "ro": {
+    "titre": "cercetare fără efort",
+    "sous": "fă o listă cu toate subiectele de nișă care te interesează, alege unul și pune un timer de 30 de minute ca să-l cercetezi. apoi scrie un rezumat de 1-3 propoziții despre cel mai interesant lucru pe care l-ai aflat"
+   },
+   "tr": {
+    "titre": "zahmetsiz araştırma",
+    "sous": "ilgini çeken tüm niş ve spesifik konuları listele, birini seç ve araştırmak için 30 dakikalık bir zamanlayıcı kur. sonra bulduğun en ilginç bilgiyi 1-3 cümleyle özetle"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7707713517071420694/7.jpg",
+     "box": [
+      515,
+      842,
+      545,
+      395
+     ],
+     "a": [
+      545,
+      110
+     ],
+     "echelle": 0.85
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/cezanne-pommes-primeveres.jpg",
+     "a": [
+      580,
+      90,
+      440,
+      360
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     110,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     100,
+     360,
+     400
+    ],
+    [
+     530,
+     70,
+     530,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 44.3,
+    "base": 620,
+    "titre": 105.1,
+    "pas": 105,
+    "sous": 55.9,
+    "pasSous": 55.5,
+    "xSous": 47.7,
+    "ecart": 72,
+    "bas": 1300,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn one small thing",
+     "sous": "ten minutes instead of scrolling. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "look at one painting",
+     "sous": "a few quiet minutes instead of scrolling. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj valami apróságot",
+     "sous": "tíz perc görgetés helyett. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "nézz meg egy festményt",
+     "sous": "pár csendes perc görgetés helyett. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "nauči nešto malo",
+     "sous": "deset minuta umesto skrolovanja. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "pogledaj jednu sliku",
+     "sous": "par mirnih minuta umesto skrolovanja. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara una piccola cosa",
+     "sous": "dieci minuti invece di scrollare. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "guarda un quadro",
+     "sous": "qualche minuto tranquillo invece di scrollare. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda uma coisinha",
+     "sous": "dez minutos em vez de rolar o feed. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "olhe uma pintura",
+     "sous": "uns minutinhos de calma em vez de rolar o feed. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață un lucru mic",
+     "sous": "zece minute în loc de scroll. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "privește o pictură",
+     "sous": "câteva minute liniștite în loc de scroll. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "küçük bir şey öğren",
+     "sous": "kaydırmak yerine on dakika. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "bir tabloya bak",
+     "sous": "kaydırmak yerine birkaç sakin dakika. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7707713517071420694/7.jpg",
+   "couleurs": {
+    "titre": "#F67DB9"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      255,
+      250,
+      210,
+      72
+     ],
+     "rayon": 7
+    },
+    {
+     "type": "flou",
+     "box": [
+      378,
+      308,
+      100,
+      130
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      343,
+      496,
+      140,
+      34
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "encre",
+     "box": [
+      894,
+      808,
+      30,
+      22
+     ]
+    },
+    {
+     "type": "encre",
+     "box": [
+      892,
+      806,
+      14,
+      22
+     ],
+     "seuil": 236
+    },
+    {
+     "type": "encre",
+     "box": [
+      906,
+      806,
+      18,
+      12
+     ],
+     "seuil": 200
+    }
+   ],
+   "efface": [
+    [
+     505,
+     80,
+     522,
+     452
+    ],
+    [
+     428,
+     80,
+     80,
+     160
+    ],
+    [
+     60,
+     595,
+     600,
+     235
+    ],
+    [
+     530,
+     795,
+     368,
+     46
+    ],
+    [
+     892,
+     795,
+     34,
+     19
+    ]
+   ],
+   "obstacles": [
+    [
+     45,
+     235,
+     520,
+     320
+    ],
+    [
+     510,
+     815,
+     560,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 68.2,
+    "base": 686,
+    "titre": 115.6,
+    "pas": 113,
+    "bas": 1300,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "sudoku, tea\nand jazz"
+   },
+   "hu": {
+    "titre": "szudoku, tea\nés jazz"
+   },
+   "sr": {
+    "titre": "sudoku, čaj i džez"
+   },
+   "it": {
+    "titre": "sudoku, tè e jazz"
+   },
+   "pt-BR": {
+    "titre": "sudoku, chá e jazz"
+   },
+   "ro": {
+    "titre": "sudoku, ceai și jazz"
+   },
+   "tr": {
+    "titre": "sudoku, çay ve caz"
+   }
+  }
+ ]
+}

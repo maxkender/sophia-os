@@ -1,0 +1,167 @@
+{
+ "id": "fa-144",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7707283258312101153",
+  "vues": 12200
+ },
+ "titre": {
+  "en": "10/10 Skills That Make Exams Feel Easy"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make Exams Feel Easy #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "dreamcore",
+  "url": "https://www.tiktok.com/music/dreamcore-7569984589713606657"
+ },
+ "notes": "cta A, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills That Make Exams Feel Easy », 12,2 k vues, 12/11 ; leur étape LockedIn (leur appli) devient la carte Sophia à la même place, leur slide de pub finale retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT MAKE",
+     [
+      {
+       "t": "EXAMS FEEL EASY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "USE ACTIVE RECALL",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mzexJPoXBCM",
+     "titre": "How to Study & Learn Using Active Recall | Dr. Cal Newport & Dr. Andrew Huberman",
+     "chaine": "Huberman Lab Clips",
+     "vues": "1.2M views",
+     "date": "2 years ago",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/QG1pXMniOcWnJhTcGl3etDb9m8pZn5TsISM1qrQklZd6ExIlhArVOJ-MffOB9jgRl78BybHAdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Test yourself instead of rereading."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "TAKE BETTER NOTES",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UAhRf3U50lM",
+     "titre": "How to Take Great Notes",
+     "chaine": "watchwellcast",
+     "vues": "2.7M views",
+     "date": "14 years ago",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kWOo2ZIG4u6h4gIm-TKpmyfXoKquZlA3NwrlyKNK0eqd4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Notes you can actually study from."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN IN 5-MINUTE BITES",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MEMORIZE ANYTHING",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kntcUApUBoM",
+     "titre": "The Ultimate Guide to Memorization (Student Edition)",
+     "chaine": "Mike and Matty",
+     "vues": "1M views",
+     "date": "4 years ago",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/7Fm6BSLcRweeO9ty5vO6I0JPf4kJT0r4G8El4Gobe7YvyOhhuKwyCBZF_lPYhNueJpoz0NVobQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Three steps to lock a fact in."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN FASTER",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B9SptdjpJBQ",
+     "titre": "How To Learn Faster",
+     "chaine": "AsapSCIENCE",
+     "vues": "6M views",
+     "date": "9 years ago",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNsIkKkqyNZp2IEAcBxbULIIHDDBi49kvEk2mRmOHwjF0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Study smarter, not longer."
+    ]
+   }
+  }
+ ]
+}

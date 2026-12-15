@@ -1,0 +1,550 @@
+{
+ "id": "at-061",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7709251435854187806",
+  "vues": 18100,
+  "publie_le": "2026-11-17",
+  "accroche": "cold weather running mistakes / and how to fix them"
+ },
+ "titre": {
+  "en": "cold weather running mistakes do and don’ts",
+  "fr": "courir par grand froid : les do & don’ts",
+  "de": "laufen bei kälte: die do & don’ts",
+  "it": "correre col freddo: i do & don’ts",
+  "es-419": "correr con frío: los do & don’ts",
+  "hu": "futás hidegben: a do & don’ts",
+  "ro": "alergat pe frig: do & don’ts",
+  "tr": "soğukta koşu: do & don’ts",
+  "el": "τρέξιμο στο κρύο: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #winterrunning #runnergirl #runningtips #coldrun",
+  "fr": "#courseapied #hiver #froid #girlswhorun #conseil",
+  "de": "#laufen #winterlaufen #kälte #girlswhorun #lauftipps",
+  "it": "#corsa #inverno #freddo #girlswhorun #consiglirunning",
+  "es-419": "#correr #invierno #frio #girlswhorun #tipsderunning",
+  "hu": "#futás #tél #hideg #girlswhorun #futótippek",
+  "ro": "#alergare #iarna #frig #girlswhorun #sfaturi",
+  "tr": "#koşu #kış #soğuk #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #χειμώνας #κρύο #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « cold weather running mistakes and how to fix them » (@katrina.run, 18,1 k, 17/11), liste du 13/12 (« ventre gonflé », 1er, toujours sauté : trop proche de at-038), slides relevées avec Apify : ses paires erreur / solution en do & don'ts de leur tube (les couches, avant de partir, au retour, les jours de verglas), sa page Pacewell retirée, aucune marque. Carte Calyra au milieu des « Do » de « au retour » (slide 4), ni la couverture ni la dernière. Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-neige.png",
+   "en": {
+    "titre": "cold weather running mistakes\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir par grand froid :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufen bei kälte:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre col freddo:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr con frío:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futás hidegben:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat pe frig:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "soğukta koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο στο κρύο:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/coupe-vent.png",
+    "images/objets/chaussettes.png",
+    "images/objets/bandeau.png"
+   ],
+   "dont": [
+    "images/objets/tshirt-coton.png",
+    "images/objets/doudoune.png"
+   ],
+   "en": {
+    "titre": "your layers",
+    "do": [
+     "a light\nwind layer",
+     "merino\nsocks",
+     "a headband\nfor your ears"
+    ],
+    "dont": [
+     "cotton\nlayers",
+     "dressing\ntoo warm"
+    ]
+   },
+   "fr": {
+    "titre": "tes couches",
+    "do": [
+     "un coupe-vent\nléger",
+     "chaussettes\nmérinos",
+     "un bandeau\nanti-froid"
+    ],
+    "dont": [
+     "des couches\nen coton",
+     "trop te\ncouvrir"
+    ]
+   },
+   "de": {
+    "titre": "deine schichten",
+    "do": [
+     "leichte\nwindjacke",
+     "merino-\nsocken",
+     "ein stirnband\nfür die ohren"
+    ],
+    "dont": [
+     "baumwoll-\nschichten",
+     "zu warm\nanziehen"
+    ]
+   },
+   "it": {
+    "titre": "i tuoi strati",
+    "do": [
+     "un antivento\nleggero",
+     "calze in\nmerino",
+     "fascia per\nle orecchie"
+    ],
+    "dont": [
+     "strati di\ncotone",
+     "vestirti\ntroppo"
+    ]
+   },
+   "es-419": {
+    "titre": "tus capas",
+    "do": [
+     "una capa\nligera",
+     "calcetines\nde merino",
+     "una banda\nen las orejas"
+    ],
+    "dont": [
+     "capas de\nalgodón",
+     "abrigarte\nde más"
+    ]
+   },
+   "hu": {
+    "titre": "a rétegeid",
+    "do": [
+     "könnyű\nszéldzseki",
+     "merinó\nzokni",
+     "fejpánt\na fülednek"
+    ],
+    "dont": [
+     "pamut\nrétegek",
+     "túl melegen\nöltözni"
+    ]
+   },
+   "ro": {
+    "titre": "straturile tale",
+    "do": [
+     "o geacă\nde vânt",
+     "șosete\nmerinos",
+     "o bentiță\npentru urechi"
+    ],
+    "dont": [
+     "straturi\nde bumbac",
+     "prea gros\nîmbrăcată"
+    ]
+   },
+   "tr": {
+    "titre": "katmanların",
+    "do": [
+     "ince\nrüzgarlık",
+     "merinos\nçorap",
+     "kulaklar için\nbant"
+    ],
+    "dont": [
+     "pamuklu\nkatmanlar",
+     "çok kalın\ngiyinmek"
+    ]
+   },
+   "el": {
+    "titre": "τα στρώματά σου",
+    "do": [
+     "ελαφρύ\nαντιανεμικό",
+     "μάλλινες\nκάλτσες",
+     "κορδέλα\nγια τα αυτιά"
+    ],
+    "dont": [
+     "βαμβακερά\nστρώματα",
+     "πολύ ζεστά\nρούχα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tapis-yoga.png",
+    "images/objets/bonnet.png",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/montre.png"
+   ],
+   "en": {
+    "titre": "before you go",
+    "do": [
+     "warm up\nindoors",
+     "feel cold for\n5 minutes",
+     "water, even\nin the cold"
+    ],
+    "dont": [
+     "skipping the\nwarm-up",
+     "your usual\npace"
+    ]
+   },
+   "fr": {
+    "titre": "avant de partir",
+    "do": [
+     "s’échauffer\ndedans",
+     "avoir froid\n5 minutes",
+     "de l’eau,\nmême l’hiver"
+    ],
+    "dont": [
+     "zapper\nl’échauffement",
+     "ton allure\nhabituelle"
+    ]
+   },
+   "de": {
+    "titre": "vor dem start",
+    "do": [
+     "drinnen\naufwärmen",
+     "5 minuten\nfrieren",
+     "wasser, auch\nbei kälte"
+    ],
+    "dont": [
+     "kein\naufwärmen",
+     "dein übliches\ntempo"
+    ]
+   },
+   "it": {
+    "titre": "prima di uscire",
+    "do": [
+     "scaldarti\nin casa",
+     "5 minuti\nal freddo",
+     "acqua anche\ncol freddo"
+    ],
+    "dont": [
+     "saltare il\nriscaldamento",
+     "il solito\npasso"
+    ]
+   },
+   "es-419": {
+    "titre": "antes de salir",
+    "do": [
+     "calentar\nadentro",
+     "frío los\nprimeros 5 min",
+     "agua aunque\nhaga frío"
+    ],
+    "dont": [
+     "no calentar",
+     "tu ritmo\nde siempre"
+    ]
+   },
+   "hu": {
+    "titre": "indulás előtt",
+    "do": [
+     "bent\nbemelegíteni",
+     "5 percig\nfázni",
+     "víz akkor\nis, ha hideg"
+    ],
+    "dont": [
+     "bemelegítés\nnélkül",
+     "a szokásos\ntempó"
+    ]
+   },
+   "ro": {
+    "titre": "înainte să pleci",
+    "do": [
+     "încălzire\nînăuntru",
+     "frig primele\n5 minute",
+     "apă și\npe frig"
+    ],
+    "dont": [
+     "fără\nîncălzire",
+     "ritmul\nobișnuit"
+    ]
+   },
+   "tr": {
+    "titre": "çıkmadan önce",
+    "do": [
+     "içeride\nısın",
+     "5 dakika\nüşümek",
+     "soğukta\nbile su"
+    ],
+    "dont": [
+     "ısınmayı\natlamak",
+     "her zamanki\ntempo"
+    ]
+   },
+   "el": {
+    "titre": "πριν βγεις",
+    "do": [
+     "ζέσταμα\nμέσα",
+     "κρύο για\n5 λεπτά",
+     "νερό και\nστο κρύο"
+    ],
+    "dont": [
+     "χωρίς\nζέσταμα",
+     "ο συνηθισμένος\nρυθμός"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tenue.png",
+    "calyra",
+    "images/objets/soupe.png"
+   ],
+   "dont": [
+    "images/objets/canette.png",
+    "images/objets/assiette-vide.png"
+   ],
+   "en": {
+    "titre": "back home",
+    "do": [
+     "change\nright away",
+     "your macros in\nthe calyra app",
+     "something\nwarm"
+    ],
+    "dont": [
+     "ice-cold\ndrinks",
+     "skipping the\nmeal after"
+    ]
+   },
+   "fr": {
+    "titre": "au retour",
+    "do": [
+     "te changer\ntout de suite",
+     "tes macros via\nl’appli calyra",
+     "un truc\nchaud"
+    ],
+    "dont": [
+     "des boissons\nglacées",
+     "sauter le\nrepas d’après"
+    ]
+   },
+   "de": {
+    "titre": "zurück daheim",
+    "do": [
+     "sofort\numziehen",
+     "makros in der\ncalyra-app",
+     "etwas\nwarmes"
+    ],
+    "dont": [
+     "eiskalte\ngetränke",
+     "das essen\nauslassen"
+    ]
+   },
+   "it": {
+    "titre": "al rientro",
+    "do": [
+     "cambiarti\nsubito",
+     "i tuoi macro\nnell’app calyra",
+     "qualcosa\ndi caldo"
+    ],
+    "dont": [
+     "bevande\nghiacciate",
+     "saltare il\npasto dopo"
+    ]
+   },
+   "es-419": {
+    "titre": "de vuelta",
+    "do": [
+     "cambiarte\nde inmediato",
+     "tus macros en\nla app calyra",
+     "algo\ncaliente"
+    ],
+    "dont": [
+     "bebidas\nheladas",
+     "saltarte la\ncomida"
+    ]
+   },
+   "hu": {
+    "titre": "otthon",
+    "do": [
+     "azonnal\nátöltözni",
+     "makrók a\ncalyra\nalkalmazásban",
+     "valami\nmeleg"
+    ],
+    "dont": [
+     "jéghideg\nitalok",
+     "kihagyni\naz evést"
+    ]
+   },
+   "ro": {
+    "titre": "acasă",
+    "do": [
+     "schimbă-te\nimediat",
+     "macro-urile în\naplicația\ncalyra",
+     "ceva\ncald"
+    ],
+    "dont": [
+     "băuturi\nreci",
+     "să sari\npeste masă"
+    ]
+   },
+   "tr": {
+    "titre": "eve dönünce",
+    "do": [
+     "hemen\nüstünü değiş",
+     "makrolar\ncalyra\nuygulamasında",
+     "sıcak\nbir şey"
+    ],
+    "dont": [
+     "buz gibi\niçecekler",
+     "sonraki öğünü\natlamak"
+    ]
+   },
+   "el": {
+    "titre": "στο σπίτι",
+    "do": [
+     "άλλαξε\nαμέσως",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "κάτι\nζεστό"
+    ],
+    "dont": [
+     "παγωμένα\nποτά",
+     "να μην\nτρως μετά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tortue.png",
+    "images/objets/tapis.png",
+    "images/objets/chaussures-trail.png"
+   ],
+   "dont": [
+    "images/objets/masque.png",
+    "images/objets/vieilles-baskets.png"
+   ],
+   "en": {
+    "titre": "icy days",
+    "do": [
+     "slow down\non ice",
+     "the treadmill\ninstead",
+     "grippy\nshoes"
+    ],
+    "dont": [
+     "skipping runs\nall winter",
+     "worn soles\non ice"
+    ]
+   },
+   "fr": {
+    "titre": "les jours de verglas",
+    "do": [
+     "ralentir\nsur la glace",
+     "le tapis\nà la place",
+     "des semelles\nqui accrochent"
+    ],
+    "dont": [
+     "ne plus courir\nde l’hiver",
+     "semelles usées\nsur le verglas"
+    ]
+   },
+   "de": {
+    "titre": "eisige tage",
+    "do": [
+     "langsamer\nauf eis",
+     "stattdessen\nlaufband",
+     "griffige\nschuhe"
+    ],
+    "dont": [
+     "im winter\nnie laufen",
+     "abgelaufene\nsohlen auf eis"
+    ]
+   },
+   "it": {
+    "titre": "giorni di ghiaccio",
+    "do": [
+     "rallenta\nsul ghiaccio",
+     "il tapis\nroulant",
+     "scarpe\naderenti"
+    ],
+    "dont": [
+     "niente corse\nin inverno",
+     "suole lisce\nsul ghiaccio"
+    ]
+   },
+   "es-419": {
+    "titre": "días de hielo",
+    "do": [
+     "más lento\nen el hielo",
+     "la caminadora",
+     "tenis con\nbuen agarre"
+    ],
+    "dont": [
+     "no correr\nen invierno",
+     "suelas lisas\nen hielo"
+    ]
+   },
+   "hu": {
+    "titre": "jeges napok",
+    "do": [
+     "lassíts\na jégen",
+     "futópad\nhelyette",
+     "jól tapadó\ncipő"
+    ],
+    "dont": [
+     "egész télen\nkihagyni",
+     "kopott talp\njégen"
+    ]
+   },
+   "ro": {
+    "titre": "zile cu polei",
+    "do": [
+     "încetinește\npe gheață",
+     "banda de\nalergare",
+     "pantofi\ncu aderență"
+    ],
+    "dont": [
+     "pauză toată\niarna",
+     "tălpi uzate\npe gheață"
+    ]
+   },
+   "tr": {
+    "titre": "buzlu günler",
+    "do": [
+     "buzda\nyavaşla",
+     "koşu bandı",
+     "kaymayan\nayakkabı"
+    ],
+    "dont": [
+     "bütün kış\nkoşmamak",
+     "buzda eskimiş\ntaban"
+    ]
+   },
+   "el": {
+    "titre": "μέρες με πάγο",
+    "do": [
+     "πιο αργά\nστον πάγο",
+     "διάδρομος\nαντί γι’ αυτό",
+     "παπούτσια\nπου κρατάνε"
+    ],
+    "dont": [
+     "διακοπή όλο\nτον χειμώνα",
+     "φθαρμένες\nσόλες σε πάγο"
+    ]
+   }
+  }
+ ]
+}

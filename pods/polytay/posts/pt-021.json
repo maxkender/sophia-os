@@ -12,7 +12,8 @@
   "de": "was in deine woche gehört, damit du immer etwas neues zu erzählen hast",
   "sk": "čo pridať do týždňa, aby si mala vždy o čom rozprávať",
   "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om",
-  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned"
+  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned",
+  "sr": "stvari koje treba da ubaciš u nedelju da uvek imaš o čemu da pričaš"
  },
  "legendes": {
   "en": "seven small things, one week, endless conversations. save the week <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
@@ -26,7 +27,8 @@
   "de": "eine kleine sache am tag und dir gehen nie die themen aus. speicher dir die woche <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
   "sk": "jedna malá vec denne a nikdy ti nedôjdu témy. ulož si týždeň <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
   "sv": "en liten sak om dagen och du står aldrig utan samtalsämne. spara veckan <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
-  "hu": "hét apró dolog, egy hét, végtelen beszélgetés. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl"
+  "hu": "hét apró dolog, egy hét, végtelen beszélgetés. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl",
+  "sr": "sedam malih stvari, jedna nedelja, beskrajni razgovori. sačuvaj nedelju <3 #girlblogger #licnirazvoj #ucenje #studytok #thatgirl"
  },
  "musique": {
   "titre": "life is moving",
@@ -104,6 +106,9 @@
    },
    "hu": {
     "titre": "dolgok, amiket a\nhetedbe tehetsz,\nhogy mindig legyen\nmiről beszélned"
+   },
+   "sr": {
+    "titre": "stvari koje treba da\nubaciš u nedelju da\nuvek imaš o čemu\nda pričaš"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Válassz egy várost, ahová valószínűleg sosem jutsz el, és olvass róla tíz percig. kiotóban több mint ezer templom van.",
      "Pont az a fajta tény, amiből egy egész beszélgetés indul az utazásról"
+    ]
+   },
+   "sr": {
+    "titre": "1. ponedeljak: jedan grad",
+    "paragraphes": [
+     "Izaberi jedan grad koji verovatno nikad nećeš posetiti i čitaj o njemu deset minuta. kjoto ima više od hiljadu hramova.",
+     "To je činjenica koja pokrene ceo razgovor o putovanjima"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "Olvass el egy rövid verset, és írd ki a kedvenc soradat a jegyzeteidbe. nézz utána, ki és mikor írta.",
      "Egy sor minden alkalomra, és mindig jobban hangzik, mint egy idézet a feedből"
     ]
+   },
+   "sr": {
+    "titre": "2. utorak: jedna pesma",
+    "paragraphes": [
+     "Pročitaj jednu kratku pesmu i prepiši omiljeni stih u beleške. saznaj ko ju je napisao i kada.",
+     "Jedan stih spreman za svaki trenutak, i uvek zvuči bolje od citata sa feeda"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. a szerdait mindig csütörtökön mesélem el.",
      "Tíz perc, és a hét közepének hirtelen története lesz"
+    ]
+   },
+   "sr": {
+    "titre": "3. sreda: jedna lekcija",
+    "paragraphes": [
+     "Jedna lekcija dnevno na Sophiji, na primer zašto sanjamo, sa malim kvizom posle. onu iz srede uvek pomenem u četvrtak.",
+     "Deset minuta, i sredina nedelje odjednom ima priču"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Olvasd el egy tudós életét. marie curie volt az első ember, aki két különböző tudományágban kapott nobel-díjat.",
      "Az igazi életek jobbak bármelyik sorozatnál, és mindenki hallani akarja őket"
     ]
+   },
+   "sr": {
+    "titre": "4. četvrtak: jedan naučnik",
+    "paragraphes": [
+     "Pročitaj život jednog naučnika. marija kiri je prva osoba koja je dobila nobelove nagrade iz dve različite nauke.",
+     "Pravi životi su bolji od bilo koje serije, i svi žele da ih čuju"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Válassz egy régi dalt, amit szeretsz, és nézz utána a történetének: ki írta, kinek, melyik évben.",
      "Soha többé nem hallod ugyanúgy, és a barátaid sem"
     ]
+   },
+   "sr": {
+    "titre": "5. petak: priča jedne pesme",
+    "paragraphes": [
+     "Izaberi jednu staru pesmu koju voliš i potraži priču iza nje: ko ju je napisao, za koga, koje godine.",
+     "Nikad je više nećeš čuti isto, a ni tvoji prijatelji"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

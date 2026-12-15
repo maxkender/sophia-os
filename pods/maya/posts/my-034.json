@@ -1,0 +1,503 @@
+{
+ "id": "my-034",
+ "format": "jour",
+ "source": {
+  "url": "https://www.tiktok.com/@kenziefit7/photo/7706404266524577054",
+  "vues": 133100,
+  "publie_le": "2026-11-10",
+  "accroche": "Back day — best exercises"
+ },
+ "titre": {
+  "fr": "Jour dos : Les meilleurs exercices",
+  "en": "Back day : Best exercises",
+  "sr": "Dan za leđa : Najbolje vežbe",
+  "hu": "Hátnap : A legjobb gyakorlatok",
+  "it": "Giorno schiena : I migliori esercizi",
+  "ro": "Ziua spatelui : Cele mai bune exerciții",
+  "de": "Rückentag : Die besten Übungen"
+ },
+ "legendes": {
+  "fr": "enregistre cette séance dos 🫶 #backday #seancedos #gymgirls",
+  "en": "save this back day 🫶 #backday #backworkout #gymgirls",
+  "sr": "sačuvaj ovaj trening leđa 🫶 #backday #trening #gymgirls",
+  "hu": "mentsd el ezt a hátedzést 🫶 #backday #hatedzes #gymgirls",
+  "it": "salva questo allenamento schiena 🫶 #backday #allenamentoschiena #gymgirls",
+  "ro": "salvează acest antrenament de spate 🫶 #backday #antrenamentspate #gymgirls",
+  "de": "speicher dir dieses Rückentraining 🫶 #backday #rückentraining #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (12/12) de son post prouvé du 10/11 (133 k vues, « Back day, best exercises » de @kenziefit7, compte modèle ajouté), dans la boîte des posts à refaire : son format (une salle sombre, un exercice par slide dans une carte blanche, une puce pêche avec le nom, les séries et les reps), nos exercices (rendus 3D de la banque, aucun de ses visuels), la slide Calyra au milieu à la place de sa slide d'appli (carte et phrase neuves, sur la même salle sombre). Fonds : salles sombres vides générées (Seedream), sans personne, marque ni texte. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/fond-salle-b-4.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-c-1.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, squat racks, a bench press area and a mirror wall, black walls, warm small ceiling spotlights, dark rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-a-4.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, wide view with rows of black dumbbells on racks, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-c-3.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, squat racks, a bench press area and a mirror wall, black walls, warm small ceiling spotlights, dark rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-b-2.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-c-4.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, squat racks, a bench press area and a mirror wall, black walls, warm small ceiling spotlights, dark rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-a-1.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, wide view with rows of black dumbbells on racks, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/fond-salle-b-3.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty luxury dark gym interior, cable machines and flat benches, black walls, warm small ceiling spotlights, black rubber floor, moody and cinematic, equipment completely plain and unbranded, no people at all. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "deux petits textes de machines floutés (12/12)"
+  },
+  "images/exercices/tirage-vertical-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a wide-grip lat pulldown seated at a plain cable machine, bar pulled to the upper chest, viewed from behind, the latissimus dorsi in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-poulie-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition full body, seated on a low cable row machine with feet on the foot plate and knees slightly bent, torso upright, pulling a V handle to the stomach with elbows back and shoulder blades squeezed, side view, the middle back between the shoulder blades (rhomboids and middle trapezius) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-haltere-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a one-arm dumbbell row: left knee and left hand resting on a flat bench, right foot on the floor, back flat and parallel to the floor, right hand pulling a dumbbell up to the hip with the elbow close to the body, side view, the latissimus dorsi (side of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/face-pull-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a cable face pull with a rope, standing, pulling the rope toward her face with elbows high, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4966346a-c8ce-4e85-8b2a-ed368192a79e"
+  },
+  "images/exercices/pec-deck-inverse.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated facing a pec deck machine performing a reverse fly, arms opening backwards, viewed from behind. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "6f79e68e-0b6d-4f3b-b85b-0419b2d898ff"
+  },
+  "images/exercices/hyperextension.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a back extension on a 45-degree hyperextension bench, seen from the side: her body faces DOWN toward the floor, her hips rest on the hip pad, her heels are hooked under the rear ankle pads, her torso rises until head, back and legs form one straight diagonal line, arms crossed on her chest, the lower back in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "jour": true,
+   "image": "images/photos/fond-salle-b-4.jpg",
+   "texte_y": 830,
+   "fr": {
+    "texte": "Jour dos",
+    "sous": "Les meilleurs exercices"
+   },
+   "en": {
+    "texte": "Back day",
+    "sous": "Best exercises"
+   },
+   "sr": {
+    "texte": "Dan za leđa",
+    "sous": "Najbolje vežbe"
+   },
+   "hu": {
+    "texte": "Hátnap",
+    "sous": "A legjobb gyakorlatok"
+   },
+   "it": {
+    "texte": "Giorno schiena",
+    "sous": "I migliori esercizi"
+   },
+   "ro": {
+    "texte": "Ziua spatelui",
+    "sous": "Cele mai bune exerciții"
+   },
+   "de": {
+    "texte": "Rückentag",
+    "sous": "Die besten Übungen"
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-c-1.jpg",
+   "exo": "images/exercices/tirage-vertical-3d.jpg",
+   "fr": {
+    "nom": "Tirage vertical",
+    "muscle": "grand dorsal · biceps",
+    "series": "4 séries • 10-12 reps"
+   },
+   "en": {
+    "nom": "Lat pulldown",
+    "muscle": "lats · biceps",
+    "series": "4 sets • 10-12 reps"
+   },
+   "sr": {
+    "nom": "Povlačenje na lat mašini",
+    "muscle": "široki mišić leđa · bicepsi",
+    "series": "4 serije • 10-12 pon."
+   },
+   "hu": {
+    "nom": "Széles lehúzás",
+    "muscle": "széles hátizom · bicepsz",
+    "series": "4 sorozat • 10-12 ism."
+   },
+   "it": {
+    "nom": "Lat machine",
+    "muscle": "dorsali · bicipiti",
+    "series": "4 serie • 10-12 rip."
+   },
+   "ro": {
+    "nom": "Tracțiuni la helcometru",
+    "muscle": "dorsali · bicepși",
+    "series": "4 serii • 10-12 rep."
+   },
+   "de": {
+    "nom": "Latziehen",
+    "muscle": "Latissimus · Bizeps",
+    "series": "4 Sätze • 10-12 Wdh."
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-a-4.jpg",
+   "exo": "images/exercices/rowing-poulie-3d.jpg",
+   "fr": {
+    "nom": "Rowing poulie basse",
+    "muscle": "milieu du dos · omoplates",
+    "series": "3 séries • 12-15 reps"
+   },
+   "en": {
+    "nom": "Seated cable row",
+    "muscle": "mid back · shoulder blades",
+    "series": "3 sets • 12-15 reps"
+   },
+   "sr": {
+    "nom": "Veslanje na sajli sedeći",
+    "muscle": "sredina leđa · lopatice",
+    "series": "3 serije • 12-15 pon."
+   },
+   "hu": {
+    "nom": "Ülő evezés csigán",
+    "muscle": "hát közepe · lapockák",
+    "series": "3 sorozat • 12-15 ism."
+   },
+   "it": {
+    "nom": "Pulley basso",
+    "muscle": "centro schiena · scapole",
+    "series": "3 serie • 12-15 rip."
+   },
+   "ro": {
+    "nom": "Ramat la scripete",
+    "muscle": "mijlocul spatelui · omoplați",
+    "series": "3 serii • 12-15 rep."
+   },
+   "de": {
+    "nom": "Rudern am Kabelzug",
+    "muscle": "mittlerer Rücken · Schulterblätter",
+    "series": "3 Sätze • 12-15 Wdh."
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fond": "images/photos/fond-salle-c-3.jpg",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Un dos qui se construit, c’est aussi de la nourriture : des protéines à chaque repas. Je photographie mes repas avec **l’appli Calyra** pour voir mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "A back that grows is also built with food: protein at every meal. I snap my meals with **the Calyra app** to see my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Leđa koja rastu grade se i hranom: proteini u svakom obroku. Slikam obroke u **aplikaciji Calyra** da vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A növekvő hátat az étel is építi: fehérje minden étkezésnél. Lefotózom az étkezéseimet a **Calyra alkalmazásban**, hogy lássam a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Una schiena che cresce si costruisce anche a tavola: proteine a ogni pasto. Fotografo i pasti con l’**app Calyra** per vedere proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Un spate care crește se construiește și cu mâncare: proteine la fiecare masă. Îmi fotografiez mesele cu **aplicația Calyra** ca să-mi văd proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Ein Rücken, der wächst, wird auch mit Essen aufgebaut: Protein zu jeder Mahlzeit. Ich fotografiere meine Mahlzeiten mit der **Calyra-App**, um Protein und Makros zu sehen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-b-2.jpg",
+   "exo": "images/exercices/rowing-haltere-3d.jpg",
+   "fr": {
+    "nom": "Rowing haltère",
+    "muscle": "milieu du dos · omoplates",
+    "series": "3 séries • 10-12 reps / jambe"
+   },
+   "en": {
+    "nom": "Dumbbell row",
+    "muscle": "mid back · shoulder blades",
+    "series": "3 sets • 10-12 reps / leg"
+   },
+   "sr": {
+    "nom": "Veslanje bučicom",
+    "muscle": "sredina leđa · lopatice",
+    "series": "3 serije • 10-12 pon. / nogu"
+   },
+   "hu": {
+    "nom": "Egykezes evezés",
+    "muscle": "hát közepe · lapockák",
+    "series": "3 sorozat • 10-12 ism. / láb"
+   },
+   "it": {
+    "nom": "Rematore con manubrio",
+    "muscle": "centro schiena · scapole",
+    "series": "3 serie • 10-12 rip. / gamba"
+   },
+   "ro": {
+    "nom": "Ramat cu gantera",
+    "muscle": "mijlocul spatelui · omoplați",
+    "series": "3 serii • 10-12 rep. / picior"
+   },
+   "de": {
+    "nom": "Kurzhantelrudern",
+    "muscle": "mittlerer Rücken · Schulterblätter",
+    "series": "3 Sätze • 10-12 Wdh. / Bein"
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-c-4.jpg",
+   "exo": "images/exercices/face-pull-3d.jpg",
+   "fr": {
+    "nom": "Face pull",
+    "muscle": "arrière des épaules · haut du dos",
+    "series": "3 séries • 12-15 reps"
+   },
+   "en": {
+    "nom": "Face pull",
+    "muscle": "rear delts · upper back",
+    "series": "3 sets • 12-15 reps"
+   },
+   "sr": {
+    "nom": "Face pull",
+    "muscle": "zadnja ramena · gornja leđa",
+    "series": "3 serije • 12-15 pon."
+   },
+   "hu": {
+    "nom": "Face pull",
+    "muscle": "hátsó váll · felső hát",
+    "series": "3 sorozat • 12-15 ism."
+   },
+   "it": {
+    "nom": "Face pull",
+    "muscle": "spalle posteriori · alto schiena",
+    "series": "3 serie • 12-15 rip."
+   },
+   "ro": {
+    "nom": "Face pull",
+    "muscle": "deltoizi posteriori · spate sus",
+    "series": "3 serii • 12-15 rep."
+   },
+   "de": {
+    "nom": "Face Pull",
+    "muscle": "hintere Schultern · oberer Rücken",
+    "series": "3 Sätze • 12-15 Wdh."
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-a-1.jpg",
+   "exo": "images/exercices/pec-deck-inverse.jpg",
+   "fr": {
+    "nom": "Pec deck inversé",
+    "muscle": "arrière des épaules · haut du dos",
+    "series": "3 séries • 12-15 reps"
+   },
+   "en": {
+    "nom": "Reverse pec deck",
+    "muscle": "rear delts · upper back",
+    "series": "3 sets • 12-15 reps"
+   },
+   "sr": {
+    "nom": "Obrnuti pec deck",
+    "muscle": "zadnja ramena · gornja leđa",
+    "series": "3 serije • 12-15 pon."
+   },
+   "hu": {
+    "nom": "Fordított pec deck",
+    "muscle": "hátsó váll · felső hát",
+    "series": "3 sorozat • 12-15 ism."
+   },
+   "it": {
+    "nom": "Pec deck inverso",
+    "muscle": "spalle posteriori · alto schiena",
+    "series": "3 serie • 12-15 rip."
+   },
+   "ro": {
+    "nom": "Pec deck invers",
+    "muscle": "deltoizi posteriori · spate sus",
+    "series": "3 serii • 12-15 rep."
+   },
+   "de": {
+    "nom": "Reverse Butterfly",
+    "muscle": "hintere Schultern · oberer Rücken",
+    "series": "3 Sätze • 12-15 Wdh."
+   }
+  },
+  {
+   "type": "exercice",
+   "fond": "images/photos/fond-salle-b-3.jpg",
+   "exo": "images/exercices/hyperextension.jpg",
+   "fr": {
+    "nom": "Extension lombaire",
+    "muscle": "bas du dos · fessiers",
+    "series": "3 séries • 10-12 reps"
+   },
+   "en": {
+    "nom": "Back extension",
+    "muscle": "lower back · glutes",
+    "series": "3 sets • 10-12 reps"
+   },
+   "sr": {
+    "nom": "Hiperekstenzije",
+    "muscle": "donja leđa · gluteusi",
+    "series": "3 serije • 10-12 pon."
+   },
+   "hu": {
+    "nom": "Hiperextenzió",
+    "muscle": "ágyék · farizom",
+    "series": "3 sorozat • 10-12 ism."
+   },
+   "it": {
+    "nom": "Hyperextension",
+    "muscle": "zona lombare · glutei",
+    "series": "3 serie • 10-12 rip."
+   },
+   "ro": {
+    "nom": "Hiperextensii",
+    "muscle": "zona lombară · fesieri",
+    "series": "3 serii • 10-12 rep."
+   },
+   "de": {
+    "nom": "Rückenstrecker",
+    "muscle": "unterer Rücken · Po",
+    "series": "3 Sätze • 10-12 Wdh."
+   }
+  }
+ ]
+}

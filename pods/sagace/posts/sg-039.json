@@ -30,7 +30,9 @@
   "bg": "Умения 10/10, които можеш да научиш за един ден",
   "et": "10/10 oskused, mida saad õppida ühe päevaga",
   "lt": "10/10 įgūdžių, kurių gali išmokti per vieną dieną",
-  "nl": "10/10 vaardigheden die je in één dag kunt leren"
+  "nl": "10/10 vaardigheden die je in één dag kunt leren",
+  "da": "Færdigheder 10/10, du kan lære på én dag",
+  "sv": "Färdigheter 10/10 du kan lära dig på en dag"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -54,7 +56,9 @@
   "bg": "Умения 10/10, които можеш да научиш за един ден #учисвтикток #саморазвитие #умения",
   "et": "10/10 oskused, mida saad õppida ühe päevaga #õpitiktokis #eneseareng #oskused",
   "lt": "10/10 įgūdžių, kurių gali išmokti per vieną dieną #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "10/10 vaardigheden die je in één dag kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10/10 vaardigheden die je in één dag kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "Færdigheder 10/10, du kan lære på én dag undefined",
+  "sv": "Färdigheter 10/10 du kan lära dig på en dag undefined"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -514,6 +518,48 @@
      },
      {
       "t": "KUNT LEREN",
+      "cap": 118
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 138
+     },
+     {
+      "t": "DU KAN LÆRE",
+      "cap": 120
+     },
+     {
+      "t": "PÅ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ÉN DAG",
+      "cap": 118
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 138
+     },
+     {
+      "t": "DU KAN LÄRA DIG",
+      "cap": 120
+     },
+     {
+      "t": "PÅ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "EN DAG",
       "cap": 118
      }
     ]
@@ -1026,6 +1072,52 @@
     "sous": [
      "15 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "POCHÉR",
+       "couleur": "#f2a516"
+      }
+     ],
+     "ET ÆG"
+    ],
+    "video": {
+     "id": "peQwxHIEGV0",
+     "titre": "Sådan laver du det perfekte pocherede æg | Coop.dk MAD",
+     "chaine": "Coop MAD",
+     "vues": "80 t. visninger",
+     "date": "9 år siden",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCdyAcnnv-uPBp964Qom_2oDWwjKp4gpDlRi3kbcNTMg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "POCHERA",
+       "couleur": "#f2a516"
+      }
+     ],
+     "ETT ÄGG"
+    ],
+    "video": {
+     "id": "09VML3Avp2c",
+     "titre": "Pochera ägg som ett proffs med hjälp av Tommy Myllymäkis dundertips!",
+     "chaine": "Köket",
+     "vues": "39 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "1:28",
+     "avatar": "https://yt3.ggpht.com/shX0wVow2LGlhD0JlIJssWEeOE7eCYrJonP65LJVpswv0H4Z8qS_isJAUNKHiwyZYbzBl3wbog=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
    }
   },
   {
@@ -1535,6 +1627,52 @@
     "sous": [
      "30 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "AFLÅST",
+     [
+      {
+       "t": "SIDELEJE",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JT0I4ib0YTw",
+     "titre": "Aflåst sideleje",
+     "chaine": "Dansk Folkehjælp",
+     "vues": "34 t. visninger",
+     "date": "17 år siden",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n5XpQAe45BtG3K4euWmiOiYklAlVXV1cPE9EI1BGyd7Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "STABILT",
+     [
+      {
+       "t": "SIDOLÄGE",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ioZbMuV_lOU",
+     "titre": "Stabilt sidoläge VUXEN – så här gör du steg för steg!",
+     "chaine": "Hjärtochlungräddning.se",
+     "vues": "16 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "0:35",
+     "avatar": "https://yt3.ggpht.com/WQvwZerPlXcbsOChN5e5OMxdukbVfBHDngtIyvyIdWBTPbGwKepYpj-2fkluFxLFsFQYq1mFrNs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
    }
   },
   {
@@ -2000,6 +2138,48 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "BLIV",
+     [
+      {
+       "t": "UOVERVINDELIG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noget nyt",
+      "hver dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BLI",
+     [
+      {
+       "t": "OSLAGBAR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2510,6 +2690,52 @@
     "sous": [
      "10 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "LAV",
+     [
+      {
+       "t": "HJEMMELAVET MAYO",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6ZWclNts5TQ",
+     "titre": "Hjemmelavet mayonnaise / majonæse i blender",
+     "chaine": "Kvalimad",
+     "vues": "92 t. visninger",
+     "date": "17 år siden",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWCHR8D0y53u0WhP7rbQpiGyC4Mq9ZpOn_BMwsF-OXgw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖR",
+     [
+      {
+       "t": "EGEN MAJONNÄS",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uxrETZj3ADw",
+     "titre": "Se & gör: Så slår du en majonnäs",
+     "chaine": "Köket",
+     "vues": "31 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/shX0wVow2LGlhD0JlIJssWEeOE7eCYrJonP65LJVpswv0H4Z8qS_isJAUNKHiwyZYbzBl3wbog=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
    }
   },
   {
@@ -3019,6 +3245,52 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "LAV",
+     [
+      {
+       "t": "ET KORTTRICK",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HKQxeOgNSkg",
+     "titre": "Lær et SIMPELT Kort trick, der snyder ALLE!",
+     "chaine": "lærtryl.dk",
+     "vues": "182 t. visninger",
+     "date": "8 år siden",
+     "duree": "12:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbsJr7ma7rx1TD7GEu3A_V3ht71F7CHSQbvgPZzKWxBg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖR",
+     [
+      {
+       "t": "ETT KORTTRICK",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4FZA9PgdO4s",
+     "titre": "LÄR DIG GRYMMA KORTTRICK",
+     "chaine": "Douglas Nordenbelt",
+     "vues": "67 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "12:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPPqDaGgNcgsSt1roPcZkAXbf0rb3M82Y9iYLQSJp6ZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
    }
   },
   {
@@ -3527,6 +3799,52 @@
     },
     "sous": [
      "5 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "SKÆR",
+     [
+      {
+       "t": "EN ANANAS",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N5OlOpoAy54",
+     "titre": "Sådan skærer du nemt en ananas - nemlig.com",
+     "chaine": "nemlig",
+     "vues": "19 t. visninger",
+     "date": "5 år siden",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/jlQ2RbxzbVc-ZOypjKgvkLFr0O16p4g6ZPuNcZUhCxCEKnlJk5H2v2rB3is8zgpJdai4l8WOgw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SKÄR",
+     [
+      {
+       "t": "EN ANANAS",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "M9eAffrp8Lk",
+     "titre": "Skära ananas - så gör du",
+     "chaine": "ICA",
+     "vues": "106 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "0:34",
+     "avatar": "https://yt3.ggpht.com/yiiD4QsAq9Zc4DSGFKFWBAvNgTbGY9wCy7Yhr-M8IcpxdQhntYfOKUyZjHm9vZzRm_ZL0yqFRQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min att lära sig"
     ]
    }
   }

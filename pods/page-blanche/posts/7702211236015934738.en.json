@@ -1,0 +1,595 @@
+{
+ "post_id": "7702211236015934738",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_0e14e78f.jpg"
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_0208557a.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 16,
+      "y": 690,
+      "l": 1040,
+      "taille": 62,
+      "texte": "anti-vision board > vision board"
+     },
+     {
+      "t": "texte",
+      "x": 16,
+      "y": 790,
+      "l": 1040,
+      "taille": 34,
+      "texte": "(if a little pressure helps you)"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "step 1"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 392,
+      "l": 880,
+      "taille": 38,
+      "texte": "start with 6 squares: pick any 6 life areas"
+     },
+     {
+      "t": "boite",
+      "x": 115.0,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "sleep",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 361.66666666666663,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "mind",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 608.3333333333333,
+      "y": 675,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "people",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 115.0,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "body",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 361.66666666666663,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "money",
+      "taille": 30
+     },
+     {
+      "t": "boite",
+      "x": 608.3333333333333,
+      "y": 928,
+      "l": 246.66666666666666,
+      "h": 253,
+      "epaisseur": 2,
+      "texte": "work",
+      "taille": 30
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "step 2"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 440,
+      "l": 880,
+      "taille": 38,
+      "texte": "one image per area: the life you fear"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 675,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 930,
+      "l": 245,
+      "h": 253,
+      "source": "sources/os_024621d9.jpg"
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "step 3"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 420,
+      "l": 880,
+      "taille": 38,
+      "texte": "honest line under each"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "5 alarms, still late",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "scrolling till 2am, again",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "still around people who drain you",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "takeout again at midnight",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "money gone",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "hate your job",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 662,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 918,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_024621d9.jpg"
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "step 4"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 328,
+      "l": 880,
+      "taille": 38,
+      "texte": "make a second board:\nthe life you want instead"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "waking up rested",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "a quiet mind, nature",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 598,
+      "l": 247,
+      "taille": 19,
+      "texte": "people who make you better",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 115,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "moving because it feels good",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 362,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "no money stress",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 608,
+      "y": 1194,
+      "l": 247,
+      "taille": 19,
+      "texte": "work you love",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_a5ee0f29.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_02de10d3.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 668,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4058ada5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_1a70cd64.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_8e47f586.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 924,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0c5fa775.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 232,
+      "l": 400,
+      "taille": 42,
+      "texte": "step 5"
+     },
+     {
+      "t": "texte",
+      "x": 108,
+      "y": 372,
+      "l": 900,
+      "taille": 36,
+      "texte": "circle the one that scares you most.\nthat's where you start this week"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_0392cbc5.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_001cd438.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 664,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_03f972f0.jpg"
+     },
+     {
+      "t": "image",
+      "x": 115,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_2d9f540b.jpg"
+     },
+     {
+      "t": "image",
+      "x": 362,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_4623cc34.jpg"
+     },
+     {
+      "t": "image",
+      "x": 608,
+      "y": 920,
+      "l": 245,
+      "h": 254,
+      "source": "sources/os_024621d9.jpg"
+     },
+     {
+      "t": "cercle",
+      "x": 731.6666666666666,
+      "y": 792,
+      "r": 150,
+      "epaisseur": 6
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 542,
+      "y": 0,
+      "l": 538,
+      "h": 648,
+      "source": "sources/os_7303570c.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 690,
+      "l": 1000,
+      "taille": 40,
+      "texte": "that's it! a clear picture of both futures"
+     },
+     {
+      "t": "texte",
+      "x": 38,
+      "y": 800,
+      "l": 1000,
+      "taille": 32,
+      "texte": "my “mind” square on the new board: 5 min a day on [[the Sophia app]] instead of scrolling at 2am. today: why the renaissance started in italy"
+     },
+     {
+      "t": "image",
+      "x": 38,
+      "y": 1010,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -17,3 +17,10 @@ export const POLICE = {
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Regular.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Bold.ttf"), POLICE.gras);
+
+// Ses chiffres sont en serif (« 2026 recap », « 30 minutes ») : un sous-ensemble
+// 0-9 de Liberation Serif (SIL OFL 1.1, métriques de Times), placé devant Arimo
+// dans la pile de polices des posts qui ont `chiffresSerif` : seuls les chiffres
+// le prennent, le reste retombe sur Arimo.
+export const CHIFFRES = "CP Chiffres";
+GlobalFonts.registerFromPath(join(DOSSIER, "LiberationSerif-Chiffres.ttf"), CHIFFRES);

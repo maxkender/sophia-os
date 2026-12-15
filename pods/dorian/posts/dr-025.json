@@ -16,7 +16,18 @@
   "it": "5 problemi di matematica difficili da c*zzo",
   "nl": "5 wiskundeproblemen die echt verdomd moeilijk zijn",
   "sv": "5 matteproblem som är sjukt jävla svåra",
-  "sr": "5 matematičkih problema koji su stvarno j*beno teški"
+  "sr": "5 matematičkih problema koji su stvarno j*beno teški",
+  "bg": "5 математически задачи, които са ш*бано трудни",
+  "cs": "5 matematických problémů, které jsou fakt k*revsky těžké",
+  "el": "5 μαθηματικά προβλήματα που είναι γ*μημένα δύσκολα",
+  "es-419": "5 problemas de matemáticas jodidamente difíciles",
+  "fi": "5 matikan ongelmaa, jotka ovat oikeasti v*tun vaikeita",
+  "fr": "5 problèmes de maths vraiment p*tain de difficiles",
+  "hr": "5 matematičkih problema koji su stvarno j*beno teški",
+  "lt": "5 matematikos problemos, kurios tikrai prakeiktai sunkios",
+  "lv": "5 matemātikas problēmas, kas tiešām ir sasodīti grūtas",
+  "pl": "5 zadań z matematyki, które są k*rewsko trudne",
+  "sk": "5 matematických problémov, ktoré sú fakt k*rva ťažké"
  },
  "legendes": {
   "en": "#niche #math #smarttok #lockedin",
@@ -27,7 +38,18 @@
   "it": "#matematica #scienza #curiosità #nicchia",
   "nl": "#wiskunde #wetenschap #weetjes #leren",
   "sv": "#matte #vetenskap #kunskap #lärande",
-  "sr": "#matematika #nauka #znanje #zanimljivosti"
+  "sr": "#matematika #nauka #znanje #zanimljivosti",
+  "bg": "#математика #наука #знание #факти",
+  "cs": "#matematika #věda #fakta #nika",
+  "el": "#μαθηματικά #επιστήμη #γνώση #γεγονότα",
+  "es-419": "#matemáticas #ciencia #datos #nicho",
+  "fi": "#matematiikka #tiede #tieto #faktat",
+  "fr": "#maths #science #culturegénérale #niche",
+  "hr": "#matematika #znanost #znanje #činjenice",
+  "lt": "#matematika #mokslas #žinios #faktai",
+  "lv": "#matemātika #zinātne #zināšanas #fakti",
+  "pl": "#matematyka #nauka #ciekawostki #wiedza",
+  "sk": "#matematika #veda #fakty #nika"
  },
  "musique": {
   "titre": "original sound - splexedits",
@@ -81,6 +103,61 @@
     "titre": "5 matematičkih problema koji su stvarno j*beno teški",
     "image": "images/cerveau-22.jpg",
     "legende": "(i dalje nerešeni)"
+   },
+   "bg": {
+    "titre": "5 математически задачи, които са ш*бано трудни",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(още нерешени)"
+   },
+   "cs": {
+    "titre": "5 matematických problémů, které jsou fakt k*revsky těžké",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(pořád nevyřešené)"
+   },
+   "el": {
+    "titre": "5 μαθηματικά προβλήματα που είναι γ*μημένα δύσκολα",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(ακόμα άλυτα)"
+   },
+   "es-419": {
+    "titre": "5 problemas de matemáticas jodidamente difíciles",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(siguen sin resolverse)"
+   },
+   "fi": {
+    "titre": "5 matikan ongelmaa, jotka ovat oikeasti v*tun vaikeita",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(yhä ratkaisematta)"
+   },
+   "fr": {
+    "titre": "5 problèmes de maths vraiment p*tain de difficiles",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(toujours pas résolus)"
+   },
+   "hr": {
+    "titre": "5 matematičkih problema koji su stvarno j*beno teški",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(još neriješeni)"
+   },
+   "lt": {
+    "titre": "5 matematikos problemos, kurios tikrai prakeiktai sunkios",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(vis dar neišspręstos)"
+   },
+   "lv": {
+    "titre": "5 matemātikas problēmas, kas tiešām ir sasodīti grūtas",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(joprojām neatrisinātas)"
+   },
+   "pl": {
+    "titre": "5 zadań z matematyki, które są k*rewsko trudne",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(wciąż nierozwiązane)"
+   },
+   "sk": {
+    "titre": "5 matematických problémov, ktoré sú fakt k*rva ťažké",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(stále nevyriešené)"
    }
   },
   {
@@ -138,6 +215,72 @@
     "difficulte": "41/50",
     "texte": "svaki paran broj veći od 2 je zbir dva prosta broja. 10 = 3 + 7. kompjuteri su je proverili do 4 × 10¹⁸, a niko je nije dokazao od 1742",
     "image": "images/homme-chapeau.jpg"
+   },
+   "bg": {
+    "titre": "Хипотезата на голдбах",
+    "difficulte": "41/50",
+    "texte": "всяко четно число над 2 е сбор на две прости. 10 = 3 + 7. проверено с компютър до 4 × 10¹⁸, недоказано от 1742 г.",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "cs": {
+    "titre": "Goldbachova hypotéza",
+    "difficulte": "41/50",
+    "texte": "každé sudé číslo větší než 2 je součtem dvou prvočísel. 10 = 3 + 7. počítačem ověřeno do 4 × 10¹⁸, nedokázáno od roku 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "el": {
+    "titre": "Η εικασία του goldbach",
+    "difficulte": "41/50",
+    "texte": "κάθε άρτιος αριθμός πάνω από το 2 είναι άθροισμα δύο πρώτων. 10 = 3 + 7. ελεγμένο με υπολογιστή ως το 4 × 10¹⁸, αναπόδεικτο από το 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "es-419": {
+    "titre": "La conjetura de goldbach",
+    "difficulte": "41/50",
+    "texte": "todo número par mayor que 2 es la suma de dos primos. 10 = 3 + 7. comprobado por computadora hasta 4 × 10¹⁸, sin demostrar desde 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "fi": {
+    "titre": "Goldbachin konjektuuri",
+    "difficulte": "41/50",
+    "texte": "jokainen 2:ta suurempi parillinen luku on kahden alkuluvun summa. 10 = 3 + 7. tarkistettu tietokoneella 4 × 10¹⁸:aan asti, todistamatta vuodesta 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "fr": {
+    "titre": "La conjecture de goldbach",
+    "difficulte": "41/50",
+    "texte": "tout nombre pair supérieur à 2 est la somme de deux premiers. 10 = 3 + 7. vérifiée par ordinateur jusqu'à 4 × 10¹⁸, jamais démontrée depuis 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "hr": {
+    "titre": "Goldbachova slutnja",
+    "difficulte": "41/50",
+    "texte": "svaki paran broj veći od 2 zbroj je dvaju prostih. 10 = 3 + 7. računalom provjereno do 4 × 10¹⁸, nedokazano od 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "lt": {
+    "titre": "Goldbacho hipotezė",
+    "difficulte": "41/50",
+    "texte": "kiekvienas lyginis skaičius, didesnis už 2, yra dviejų pirminių suma. 10 = 3 + 7. kompiuteriu patikrinta iki 4 × 10¹⁸, neįrodyta nuo 1742 m.",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "lv": {
+    "titre": "Goldbaha hipotēze",
+    "difficulte": "41/50",
+    "texte": "katrs pāra skaitlis, lielāks par 2, ir divu pirmskaitļu summa. 10 = 3 + 7. ar datoru pārbaudīts līdz 4 × 10¹⁸, nepierādīts kopš 1742. gada",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "pl": {
+    "titre": "Hipoteza goldbacha",
+    "difficulte": "41/50",
+    "texte": "każda liczba parzysta większa od 2 jest sumą dwóch pierwszych. 10 = 3 + 7. sprawdzona komputerem do 4 × 10¹⁸, nieudowodniona od 1742",
+    "image": "images/homme-chapeau.jpg"
+   },
+   "sk": {
+    "titre": "Goldbachova hypotéza",
+    "difficulte": "41/50",
+    "texte": "každé párne číslo väčšie ako 2 je súčtom dvoch prvočísel. 10 = 3 + 7. počítačom overené do 4 × 10¹⁸, nedokázané od roku 1742",
+    "image": "images/homme-chapeau.jpg"
    }
   },
   {
@@ -194,6 +337,72 @@
     "titre": "Kolacova hipoteza",
     "difficulte": "44/50",
     "texte": "uzmi bilo koji broj. paran: podeli ga sa 2. neparan: pomnoži sa 3 i dodaj 1. ponavljaj. uvek kao da stigneš do 1. niko ne može to da dokaže. a razume je i dete",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "bg": {
+    "titre": "Хипотезата на колац",
+    "difficulte": "44/50",
+    "texte": "вземи число. четно: раздели го на две. нечетно: умножи по 3 и добави 1. повтаряй. винаги стигаш до 1. никой не може да го докаже. дете може да го разбере",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "cs": {
+    "titre": "Collatzova hypotéza",
+    "difficulte": "44/50",
+    "texte": "vezmi číslo. sudé: vyděl dvěma. liché: vynásob třemi a přičti 1. opakuj. vždycky se dostaneš k 1. nikdo to neumí dokázat. pochopí to i dítě",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "el": {
+    "titre": "Η εικασία του collatz",
+    "difficulte": "44/50",
+    "texte": "πάρε έναν αριθμό. άρτιος: μισό. περιττός: επί 3 συν 1. επανάλαβε. πάντα φαίνεται να φτάνεις στο 1. κανείς δεν το έχει αποδείξει. ένα παιδί μπορεί να το καταλάβει",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "es-419": {
+    "titre": "La conjetura de collatz",
+    "difficulte": "44/50",
+    "texte": "toma un número. si es par: divídelo entre 2. si es impar: multiplícalo por 3 y súmale 1. repite. siempre parece llegar a 1. nadie lo ha podido demostrar. un niño lo entiende",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "fi": {
+    "titre": "Collatzin konjektuuri",
+    "difficulte": "44/50",
+    "texte": "ota luku. parillinen: jaa kahdella. pariton: kerro kolmella ja lisää 1. toista. aina näytät päätyvän ykköseen. kukaan ei osaa todistaa sitä. lapsikin ymmärtää sen",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "fr": {
+    "titre": "La conjecture de syracuse",
+    "difficulte": "44/50",
+    "texte": "prends un nombre. pair : divise-le par 2. impair : multiplie-le par 3 et ajoute 1. recommence. tu sembles toujours tomber sur 1. personne ne sait le prouver. un enfant peut le comprendre",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "hr": {
+    "titre": "Collatzova slutnja",
+    "difficulte": "44/50",
+    "texte": "uzmi broj. paran: podijeli s 2. neparan: pomnoži s 3 i dodaj 1. ponavljaj. uvijek se čini da stigneš do 1. nitko to ne zna dokazati. i dijete to razumije",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "lt": {
+    "titre": "Collatzo hipotezė",
+    "difficulte": "44/50",
+    "texte": "imk skaičių. lyginis: padalink iš 2. nelyginis: padaugink iš 3 ir pridėk 1. kartok. visada atrodo, kad prieini 1. niekas negali to įrodyti. suprastų net vaikas",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "lv": {
+    "titre": "Kolaca hipotēze",
+    "difficulte": "44/50",
+    "texte": "ņem skaitli. pāra: dali ar 2. nepāra: reizini ar 3 un pieskaiti 1. atkārto. vienmēr šķiet, ka nonāc pie 1. neviens to nespēj pierādīt. to saprastu pat bērns",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "pl": {
+    "titre": "Problem collatza",
+    "difficulte": "44/50",
+    "texte": "weź liczbę. parzysta: podziel przez 2. nieparzysta: pomnóż przez 3 i dodaj 1. powtarzaj. zawsze wydajesz się dochodzić do 1. nikt nie umie tego udowodnić. zrozumie to dziecko",
+    "image": "images/tete-philosophe.jpg"
+   },
+   "sk": {
+    "titre": "Collatzova hypotéza",
+    "difficulte": "44/50",
+    "texte": "zober číslo. párne: vydeľ dvoma. nepárne: vynásob troma a pripočítaj 1. opakuj. vždy sa zdá, že prídeš k 1. nikto to nevie dokázať. pochopí to aj dieťa",
     "image": "images/tete-philosophe.jpg"
    }
   },
@@ -253,6 +462,72 @@
     "difficulte": "5/50",
     "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. i matematika i nauka su tu",
     "telephone": "quiz"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "difficulte": "5/50",
+    "texte": "какво отварям вместо да скролвам: един урок, един куиз, готово. математиката и науката също са вътре",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "difficulte": "5/50",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. matematika a věda jsou tam taky",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "difficulte": "5/50",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. έχει και μαθηματικά και επιστήμη",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "5/50",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. también hay matemáticas y ciencia",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "difficulte": "5/50",
+    "texte": "tämän avaan selaamisen sijaan: yksi oppitunti, yksi visa, valmis. matikkaa ja tiedettä on mukana",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "difficulte": "5/50",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. il y a aussi des maths et des sciences",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "5/50",
+    "texte": "što otvorim umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. ima i matematike i znanosti",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "5/50",
+    "texte": "ką atsidarau vietoj naršymo: viena pamoka, vienas testas, ir viskas. yra ir matematikos, ir mokslo",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "5/50",
+    "texte": "ko atveru ritināšanas vietā: viena nodarbība, viens tests, gatavs. ir arī matemātika un zinātne",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "difficulte": "5/50",
+    "texte": "co otwieram zamiast scrollowania: jedna lekcja, jeden quiz, gotowe. matematyka i nauka też tam są",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "difficulte": "5/50",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. matematika a veda sú tam tiež",
+    "telephone": "quiz"
    }
   },
   {
@@ -309,6 +584,72 @@
     "titre": "Prosti blizanci",
     "difficulte": "46/50",
     "texte": "parovi prostih brojeva koji se razlikuju za dva, kao 11 i 13. ima li ih beskonačno mnogo? 2013. jitang džang je dokazao da ima beskonačno mnogo parova na razmaku manjem od 70 miliona. rekord je sada 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "bg": {
+    "titre": "Простите близнаци",
+    "difficulte": "46/50",
+    "texte": "двойки прости числа през 2, като 11 и 13. безброй ли са? през 2013 г. итан джан доказва, че има безброй двойки на разстояние под 70 милиона. рекордът вече е 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "cs": {
+    "titre": "Prvočíselná dvojčata",
+    "difficulte": "46/50",
+    "texte": "dvojice prvočísel s rozdílem 2, jako 11 a 13. je jich nekonečně mnoho? v roce 2013 yitang zhang dokázal, že je nekonečně mnoho dvojic vzdálených méně než 70 milionů. rekord je teď 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "el": {
+    "titre": "Οι δίδυμοι πρώτοι",
+    "difficulte": "46/50",
+    "texte": "ζεύγη πρώτων με διαφορά 2, όπως 11 και 13. είναι άπειρα; το 2013 ο yitang zhang απέδειξε ότι υπάρχουν άπειρα ζεύγη με απόσταση κάτω από 70 εκατομμύρια. το ρεκόρ είναι τώρα 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "es-419": {
+    "titre": "Los primos gemelos",
+    "difficulte": "46/50",
+    "texte": "pares de primos separados por 2, como 11 y 13. ¿son infinitos? en 2013 yitang zhang demostró que hay infinitos pares a menos de 70 millones de distancia. el récord ahora es 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "fi": {
+    "titre": "Alkulukukaksoset",
+    "difficulte": "46/50",
+    "texte": "alkulukuparit, joiden ero on 2, kuten 11 ja 13. onko niitä äärettömästi? vuonna 2013 yitang zhang todisti, että pareja, joiden ero on alle 70 miljoonaa, on äärettömästi. ennätys on nyt 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "fr": {
+    "titre": "Les nombres premiers jumeaux",
+    "difficulte": "46/50",
+    "texte": "des paires de premiers écartés de 2, comme 11 et 13. y en a-t-il une infinité ? en 2013, yitang zhang a prouvé qu'il existe une infinité de paires écartées de moins de 70 millions. le record est aujourd'hui de 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "hr": {
+    "titre": "Prosti blizanci",
+    "difficulte": "46/50",
+    "texte": "parovi prostih brojeva s razlikom 2, kao 11 i 13. ima li ih beskonačno? 2013. yitang zhang dokazao je da postoji beskonačno parova na udaljenosti manjoj od 70 milijuna. rekord je sada 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "lt": {
+    "titre": "Pirminiai dvyniai",
+    "difficulte": "46/50",
+    "texte": "pirminių skaičių poros, besiskiriančios 2, kaip 11 ir 13. ar jų be galo daug? 2013 m. yitang zhang įrodė, kad porų, nutolusių mažiau nei 70 milijonų, yra be galo daug. rekordas dabar 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "lv": {
+    "titre": "Pirmskaitļu dvīņi",
+    "difficulte": "46/50",
+    "texte": "pirmskaitļu pāri ar starpību 2, kā 11 un 13. vai to ir bezgalīgi daudz? 2013. gadā jitans džans pierādīja, ka pāru ar starpību zem 70 miljoniem ir bezgalīgi daudz. rekords tagad ir 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "pl": {
+    "titre": "Liczby pierwsze bliźniacze",
+    "difficulte": "46/50",
+    "texte": "pary liczb pierwszych różniących się o 2, jak 11 i 13. czy jest ich nieskończenie wiele? w 2013 yitang zhang udowodnił, że par oddalonych o mniej niż 70 milionów jest nieskończenie wiele. rekord to teraz 246",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "sk": {
+    "titre": "Prvočíselné dvojčatá",
+    "difficulte": "46/50",
+    "texte": "dvojice prvočísel s rozdielom 2, ako 11 a 13. je ich nekonečne veľa? v roku 2013 yitang zhang dokázal, že dvojíc vzdialených menej ako 70 miliónov je nekonečne veľa. rekord je teraz 246",
     "image": "images/vieil-homme-livre.jpg"
    }
   },
@@ -367,6 +708,72 @@
     "difficulte": "49/50",
     "texte": "riman ju je postavio 1859. opisuje kako su prosti brojevi raspoređeni. dokaži je i institut kli ti plaća milion dolara",
     "image": "images/heraclite-sphere.jpg"
+   },
+   "bg": {
+    "titre": "Хипотезата на риман",
+    "difficulte": "49/50",
+    "texte": "риман я предлага през 1859 г. тя описва как са разпределени простите числа. докажи я и институтът клей ти плаща 1 милион долара",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "cs": {
+    "titre": "Riemannova hypotéza",
+    "difficulte": "49/50",
+    "texte": "riemann ji navrhl v roce 1859. popisuje, jak jsou rozmístěná prvočísla. dokaž ji a clayův institut ti zaplatí milion dolarů",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "el": {
+    "titre": "Η υπόθεση του riemann",
+    "difficulte": "49/50",
+    "texte": "ο riemann την πρότεινε το 1859. περιγράφει πώς κατανέμονται οι πρώτοι αριθμοί. απόδειξέ την και το ινστιτούτο clay σου δίνει 1 εκατομμύριο δολάρια",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "es-419": {
+    "titre": "La hipótesis de riemann",
+    "difficulte": "49/50",
+    "texte": "riemann la propuso en 1859. describe cómo se reparten los números primos. demuéstrala y el instituto clay te paga 1 millón de dólares",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "fi": {
+    "titre": "Riemannin hypoteesi",
+    "difficulte": "49/50",
+    "texte": "riemann esitti sen 1859. se kuvaa, miten alkuluvut jakautuvat. todista se, niin clay-instituutti maksaa miljoona dollaria",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "fr": {
+    "titre": "L'hypothèse de riemann",
+    "difficulte": "49/50",
+    "texte": "riemann l'a proposée en 1859. elle décrit comment les nombres premiers sont répartis. démontre-la et l'institut clay te verse 1 million de dollars",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "hr": {
+    "titre": "Riemannova hipoteza",
+    "difficulte": "49/50",
+    "texte": "riemann ju je predložio 1859. opisuje kako su raspoređeni prosti brojevi. dokaži je i clayev institut plaća ti milijun dolara",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "lt": {
+    "titre": "Riemanno hipotezė",
+    "difficulte": "49/50",
+    "texte": "riemannas ją iškėlė 1859 m. ji aprašo, kaip pasiskirstę pirminiai skaičiai. įrodyk ją ir clay institutas sumokės milijoną dolerių",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "lv": {
+    "titre": "Rīmaņa hipotēze",
+    "difficulte": "49/50",
+    "texte": "rīmanis to izvirzīja 1859. gadā. tā apraksta, kā sadalās pirmskaitļi. pierādi to, un kleja institūts tev samaksās miljonu dolāru",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "pl": {
+    "titre": "Hipoteza riemanna",
+    "difficulte": "49/50",
+    "texte": "riemann postawił ją w 1859. opisuje, jak rozkładają się liczby pierwsze. udowodnij ją, a instytut claya zapłaci ci milion dolarów",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "sk": {
+    "titre": "Riemannova hypotéza",
+    "difficulte": "49/50",
+    "texte": "riemann ju navrhol v roku 1859. opisuje, ako sú rozložené prvočísla. dokáž ju a clayov inštitút ti zaplatí milión dolárov",
+    "image": "images/heraclite-sphere.jpg"
    }
   },
   {
@@ -423,6 +830,72 @@
     "titre": "P protiv NP",
     "difficulte": "50/50",
     "texte": "ako se rešenje brzo proverava, da li se uvek i brzo nalazi? još jedna nagrada od milion dolara. ako je odgovor da, mnogo današnjeg šifrovanja moglo bi da padne",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "bg": {
+    "titre": "P срещу NP",
+    "difficulte": "50/50",
+    "texte": "ако едно решение се проверява бързо, винаги ли се намира бързо? още 1 милион долара награда. ако отговорът е да, голяма част от съвременното криптиране може да падне",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "cs": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "když jde řešení rychle ověřit, jde ho vždycky i rychle najít? další milion dolarů. pokud je odpověď ano, mohla by padnout spousta moderního šifrování",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "el": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "αν μια λύση ελέγχεται γρήγορα, βρίσκεται πάντα και γρήγορα; άλλο ένα βραβείο 1 εκατομμυρίου. αν η απάντηση είναι ναι, μεγάλο μέρος της σύγχρονης κρυπτογράφησης μπορεί να σπάσει",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "es-419": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "si una solución se comprueba rápido, ¿siempre se encuentra rápido? otro premio de 1 millón. si la respuesta es sí, mucho del cifrado moderno podría romperse",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "fi": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "jos ratkaisun voi tarkistaa nopeasti, voiko sen aina myös löytää nopeasti? toinen miljoonan palkinto. jos vastaus on kyllä, iso osa nykysalauksesta voisi murtua",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "fr": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "si une solution se vérifie vite, peut-on toujours la trouver vite ? encore 1 million à la clé. si la réponse est oui, une grande partie du chiffrement moderne pourrait tomber",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "hr": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "ako se rješenje brzo provjeri, može li se uvijek i brzo naći? još jedna nagrada od milijun. ako je odgovor da, velik dio moderne enkripcije mogao bi pasti",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "lt": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "jei sprendinį galima greitai patikrinti, ar jį visada galima ir greitai rasti? dar vienas milijono prizas. jei atsakymas taip, didelė dalis šiuolaikinio šifravimo galėtų griūti",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "lv": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "ja risinājumu var ātri pārbaudīt, vai to vienmēr var arī ātri atrast? vēl viena miljona balva. ja atbilde ir jā, liela daļa mūsdienu šifrēšanas varētu sabrukt",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "pl": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "jeśli rozwiązanie da się szybko sprawdzić, czy zawsze da się je też szybko znaleźć? kolejny milion nagrody. jeśli odpowiedź brzmi tak, duża część współczesnego szyfrowania może upaść",
+    "image": "images/portrait-raeburn.jpg"
+   },
+   "sk": {
+    "titre": "P vs NP",
+    "difficulte": "50/50",
+    "texte": "ak sa dá riešenie rýchlo overiť, dá sa vždy aj rýchlo nájsť? ďalší milión odmeny. ak je odpoveď áno, veľká časť moderného šifrovania by mohla padnúť",
     "image": "images/portrait-raeburn.jpg"
    }
   }

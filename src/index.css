@@ -47,6 +47,7 @@
   --color-app-atala: var(--app-atala);
   --color-app-artura: var(--app-artura);
   --color-app-calyra: var(--app-calyra);
+  --color-app-bovary: var(--app-bovary);
   --color-app-autre: var(--app-autre);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -141,6 +142,7 @@
   --app-atala: #1f8f61;
   --app-artura: #b8780f;
   --app-calyra: #0e8f9c;
+  --app-bovary: #1430ff;
   --app-autre: #898781;
 }
 
@@ -185,6 +187,7 @@
   --app-atala: #35b07c;
   --app-artura: #e0a43a;
   --app-calyra: #3fc1cc;
+  --app-bovary: #6040ff;
   --app-autre: #6b6a66;
 }
 

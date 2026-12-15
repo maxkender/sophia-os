@@ -15,7 +15,17 @@
     "sr": "Kako da je zaintrigiraš.",
     "pt-BR": "Como deixar ela curiosa sobre você.",
     "es": "Cómo hacer que sienta curiosidad por ti.",
-    "sk": "Ako v nej prebudiť zvedavosť."
+    "sk": "Ako v nej prebudiť zvedavosť.",
+    "de": "So machst du sie neugierig auf dich.",
+    "cs": "Jak v ní vyvolat zvědavost tebou.",
+    "lv": "Kā izraisīt viņas zinātkāri par tevi.",
+    "pl": "Jak sprawić, by była ciebie ciekawa.",
+    "hr": "Kako da bude znatiželjna za tobom.",
+    "lt": "Kaip sukelti jos smalsumą tavimi.",
+    "fr": "Comment la rendre curieuse de toi.",
+    "fi": "Näin herätät hänen uteliaisuutensa.",
+    "bg": "Как да я накараш да е любопитна за теб.",
+    "sv": "Så gör du henne nyfiken på dig."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #attraction ",
@@ -26,7 +36,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
-    "sk": "#vztahy #radyprechlapov #randenie "
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "musique": {
     "titre": "original sound",
@@ -72,6 +92,36 @@
       },
       "sk": {
         "titre": "AKO V NEJ\nPREBUDIŤ\nZVEDAVOSŤ."
+      },
+      "de": {
+        "titre": "SO MACHST DU SIE\nNEUGIERIG\nAUF DICH."
+      },
+      "cs": {
+        "titre": "JAK V NÍ\nVYVOLAT ZVĚDAVOST\nTEBOU."
+      },
+      "lv": {
+        "titre": "KĀ IZRAISĪT\nVIŅAS ZINĀTKĀRI\nPAR TEVI."
+      },
+      "pl": {
+        "titre": "JAK SPRAWIĆ,\nBY BYŁA\nCIEBIE CIEKAWA."
+      },
+      "hr": {
+        "titre": "KAKO ONA\nPOSTAJE\nZNATIŽELJNA\nZA TOBOM."
+      },
+      "lt": {
+        "titre": "KAIP SUKELTI\nJOS SMALSUMĄ\nTAVIMI."
+      },
+      "fr": {
+        "titre": "COMMENT LA RENDRE\nCURIEUSE\nDE TOI."
+      },
+      "fi": {
+        "titre": "NÄIN HERÄTÄT\nHÄNEN\nUTELIAISUUTENSA."
+      },
+      "bg": {
+        "titre": "КАК ДА Я НАКАРАШ\nДА Е ЛЮБОПИТНА\nЗА ТЕБ."
+      },
+      "sv": {
+        "titre": "SÅ GÖR DU HENNE\nNYFIKEN\nPÅ DIG."
       }
     },
     {
@@ -138,6 +188,76 @@
           "Nie celý svoj životný príbeh. Daj jej jednu kapitolu.",
           "Nech sa spýta na ďalšiu."
         ]
+      },
+      "de": {
+        "titre": "Erzähl ihr nicht alles.",
+        "paragraphes": [
+          "Nicht deine ganze Lebensgeschichte.\nGib ihr ein Kapitel.",
+          "Lass sie nach dem nächsten fragen."
+        ]
+      },
+      "cs": {
+        "titre": "Neříkej jí všechno.",
+        "paragraphes": [
+          "Ne celý životní příběh.\nDej jí jednu kapitolu.",
+          "Nech ji zeptat se na další."
+        ]
+      },
+      "lv": {
+        "titre": "Nestāsti viņai visu.",
+        "paragraphes": [
+          "Ne visu savu dzīvesstāstu.\nDod viņai vienu nodaļu.",
+          "Ļauj viņai pajautāt par nākamo."
+        ]
+      },
+      "pl": {
+        "titre": "Nie mów jej wszystkiego.",
+        "paragraphes": [
+          "Nie całej historii życia.\nDaj jej jeden rozdział.",
+          "Niech zapyta o następny."
+        ]
+      },
+      "hr": {
+        "titre": "Ne govori joj sve.",
+        "paragraphes": [
+          "Ne cijelu životnu priču.\nDaj joj jedno poglavlje.",
+          "Neka ona pita za sljedeće."
+        ]
+      },
+      "lt": {
+        "titre": "Nepasakok jai visko.",
+        "paragraphes": [
+          "Ne visos gyvenimo istorijos.\nDuok jai vieną skyrių.",
+          "Tegul ji paklausia apie kitą."
+        ]
+      },
+      "fr": {
+        "titre": "Ne lui dis pas tout.",
+        "paragraphes": [
+          "Pas toute l'histoire de ta vie.\nDonne-lui un chapitre.",
+          "Laisse-la demander le suivant."
+        ]
+      },
+      "fi": {
+        "titre": "Älä kerro hänelle kaikkea.",
+        "paragraphes": [
+          "Ei koko elämäntarinaasi.\nAnna hänelle yksi luku.",
+          "Anna hänen kysyä seuraavaa."
+        ]
+      },
+      "bg": {
+        "titre": "Не ѝ казвай всичко.",
+        "paragraphes": [
+          "Не цялата си житейска история.\nДай ѝ една глава.",
+          "Нека тя попита за следващата."
+        ]
+      },
+      "sv": {
+        "titre": "Berätta inte allt för henne.",
+        "paragraphes": [
+          "Inte hela din livshistoria.\nGe henne ett kapitel.",
+          "Låt henne be om nästa."
+        ]
       }
     },
     {
@@ -203,6 +323,76 @@
         "paragraphes": [
           "„Neviem, ako chceš“ sa ľahko zabudne.",
           "Vyber si stranu. Obháj ju s úsmevom."
+        ]
+      },
+      "de": {
+        "titre": "Hab eine Meinung.",
+        "paragraphes": [
+          "„Keine Ahnung, was du willst“\nist vergessbar.",
+          "Wähle eine Seite. Verteidige sie mit einem Lächeln."
+        ]
+      },
+      "cs": {
+        "titre": "Měj názory.",
+        "paragraphes": [
+          "„Nevím, co chceš ty“\nse zapomíná.",
+          "Zvol stranu. Obhajuj ji s úsměvem."
+        ]
+      },
+      "lv": {
+        "titre": "Ir viedoklis.",
+        "paragraphes": [
+          "„Nezinu, kā tu vēlies”\nir aizmirstams.",
+          "Izvēlies pusi. Aizstāvi to ar smaidu."
+        ]
+      },
+      "pl": {
+        "titre": "Miej zdanie.",
+        "paragraphes": [
+          "„Nie wiem, co chcesz”\nsię zapomina.",
+          "Wybierz stronę. Broń jej z uśmiechem."
+        ]
+      },
+      "hr": {
+        "titre": "Imaj mišljenje.",
+        "paragraphes": [
+          "„Ne znam, što god ti želiš”\nse zaboravlja.",
+          "Odaberi stranu. Brani je s osmijehom."
+        ]
+      },
+      "lt": {
+        "titre": "Turėk nuomonę.",
+        "paragraphes": [
+          "„Nežinau, ko tu nori”\nužmirštama.",
+          "Pasirink pusę. Gink ją su šypsena."
+        ]
+      },
+      "fr": {
+        "titre": "Aie des opinions.",
+        "paragraphes": [
+          "« Je sais pas, ce que tu veux »\nest oubliable.",
+          "Choisis un camp. Défends-le avec le sourire."
+        ]
+      },
+      "fi": {
+        "titre": "Pidä mielipiteitä.",
+        "paragraphes": [
+          "”En tiedä, mitä vain haluat”\non unohdettava.",
+          "Valitse puoli. Puolusta sitä hymyillen."
+        ]
+      },
+      "bg": {
+        "titre": "Имай мнение.",
+        "paragraphes": [
+          "„Не знам, каквото искаш ти”\nсе забравя.",
+          "Избери страна. Защитавай я с усмивка."
+        ]
+      },
+      "sv": {
+        "titre": "Ha åsikter.",
+        "paragraphes": [
+          "”Jag vet inte, vad du vill”\när bortglömt.",
+          "Välj sida. Försvara den med ett leende."
         ]
       }
     },
@@ -298,6 +488,106 @@
           "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
           "Desať minút, a si najzaujímavejší chlap v miestnosti."
         ]
+      },
+      "de": {
+        "titre": "Kenne ein Gemälde auswendig.",
+        "avant": [
+          "1961 wurde dieser Rembrandt für 2,3 Mio. $ verkauft, ein Rekord.\nSag es ihr davor."
+        ],
+        "apres": [
+          "Artura gibt mir jeden Tag ein Kunstwerk und seine Geschichte.",
+          "Zehn Minuten, und du bist der interessanteste Mann im Raum."
+        ]
+      },
+      "cs": {
+        "titre": "Znej zpaměti jeden obraz.",
+        "avant": [
+          "V roce 1961 se tento Rembrandt prodal za 2,3 mil. $, rekord.\nŘekni jí to před ním."
+        ],
+        "apres": [
+          "Artura mi každý den dá jedno umělecké dílo a jeho příběh.",
+          "Deset minut, a jsi nejzajímavější chlap v místnosti."
+        ]
+      },
+      "lv": {
+        "titre": "Zini vienu gleznu no galvas.",
+        "avant": [
+          "1961. gadā šis Rembrants tika pārdots par 2,3 miljoniem $, rekords.\nPastāsti viņai to tās priekšā."
+        ],
+        "apres": [
+          "Artura man katru dienu dod vienu mākslas darbu un tā stāstu.",
+          "Desmit minūtes, un tu esi interesantākais vīrietis telpā."
+        ]
+      },
+      "pl": {
+        "titre": "Znaj jeden obraz na pamięć.",
+        "avant": [
+          "W 1961 ten Rembrandt sprzedano za 2,3 mln $, rekord.\nPowiedz jej to przed nim."
+        ],
+        "apres": [
+          "Artura daje mi jedno dzieło dziennie i jego historię.",
+          "Dziesięć minut, a jesteś najciekawszym mężczyzną w pokoju."
+        ]
+      },
+      "hr": {
+        "titre": "Znaj jednu sliku napamet.",
+        "avant": [
+          "1961. ovaj je Rembrandt prodan za 2,3 milijuna $, rekord.\nReci joj to ispred njega."
+        ],
+        "apres": [
+          "Artura mi svaki dan daje jedno djelo i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u prostoriji."
+        ]
+      },
+      "lt": {
+        "titre": "Mokėk vieną paveikslą mintinai.",
+        "avant": [
+          "1961 m. šis Rembrantas parduotas už 2,3 mln. $, rekordas.\nPapasakok jai tai prieš jį."
+        ],
+        "apres": [
+          "Artura kasdien duoda man po vieną kūrinį ir jo istoriją.",
+          "Dešimt minučių, ir tu esi įdomiausias vyras kambaryje."
+        ]
+      },
+      "fr": {
+        "titre": "Connais un tableau par cœur.",
+        "avant": [
+          "En 1961, ce Rembrandt s'est vendu 2,3 M$, un record.\nDis-le-lui devant lui."
+        ],
+        "apres": [
+          "Artura me donne une œuvre par jour et son histoire.",
+          "Dix minutes, et tu es l'homme le plus intéressant de la pièce."
+        ]
+      },
+      "fi": {
+        "titre": "Tunne yksi maalaus ulkoa.",
+        "avant": [
+          "Vuonna 1961 tämä Rembrandt myytiin 2,3 miljoonalla dollarilla.\nKerro se hänelle sen edessä."
+        ],
+        "apres": [
+          "Artura antaa minulle joka päivä yhden teoksen ja sen tarinan.",
+          "Kymmenen minuuttia, ja olet huoneen kiinnostavin."
+        ]
+      },
+      "bg": {
+        "titre": "Знай една картина наизуст.",
+        "avant": [
+          "През 1961 г. този Рембранд е продаден за 2,3 млн. $.\nКажи ѝ го пред него."
+        ],
+        "apres": [
+          "Artura ми дава произведение на ден и историята му.",
+          "Десет минути и си най-интересният мъж."
+        ]
+      },
+      "sv": {
+        "titre": "Kunna en målning utantill.",
+        "avant": [
+          "1961 såldes den här Rembrandt för 2,3 miljoner $, ett rekord.\nBerätta det för henne framför den."
+        ],
+        "apres": [
+          "Artura ger mig ett konstverk om dagen och dess historia.",
+          "Tio minuter, och du är den mest intressanta mannen i rummet."
+        ]
       }
     },
     {
@@ -363,6 +653,76 @@
         "paragraphes": [
           "Ten istý bar, tie isté otázky: takéto rande už zažila.",
           "Vezmi ju niekam, kde ešte nebola."
+        ]
+      },
+      "de": {
+        "titre": "Sei ein wenig unberechenbar.",
+        "paragraphes": [
+          "Dieselbe Bar, dieselben Fragen:\nDas Date kennt sie schon.",
+          "Nimm sie mit an einen Ort, den sie nicht kennt."
+        ]
+      },
+      "cs": {
+        "titre": "Buď trochu nepředvídatelný.",
+        "paragraphes": [
+          "Stejný bar, stejné otázky:\ntakové rande už měla.",
+          "Vezmi ji někam, kde ještě nebyla."
+        ]
+      },
+      "lv": {
+        "titre": "Esi mazliet neprognozējams.",
+        "paragraphes": [
+          "Tas pats bārs, tie paši jautājumi:\nšādu randiņu viņa jau ir piedzīvojusi.",
+          "Aizved viņu uz vietu, kur viņa nav bijusi."
+        ]
+      },
+      "pl": {
+        "titre": "Bądź trochę nieprzewidywalny.",
+        "paragraphes": [
+          "Ten sam bar, te same pytania:\ntaką randkę już miała.",
+          "Zabierz ją tam, gdzie jeszcze nie była."
+        ]
+      },
+      "hr": {
+        "titre": "Budi pomalo nepredvidiv.",
+        "paragraphes": [
+          "Isti bar, ista pitanja:\ntakav spoj već je imala.",
+          "Odvedi je negdje gdje još nije bila."
+        ]
+      },
+      "lt": {
+        "titre": "Būk šiek tiek nenuspėjamas.",
+        "paragraphes": [
+          "Tas pats baras, tie patys klausimai:\ntokį pasimatymą ji jau turėjo.",
+          "Nuvesk ją ten, kur ji dar nebuvo."
+        ]
+      },
+      "fr": {
+        "titre": "Sois un peu imprévisible.",
+        "paragraphes": [
+          "Même bar, mêmes questions :\nelle a déjà eu ce rendez-vous.",
+          "Emmène-la là où elle n'est jamais allée."
+        ]
+      },
+      "fi": {
+        "titre": "Ole hieman arvaamaton.",
+        "paragraphes": [
+          "Sama baari, samat kysymykset:\nsellaiset treffit hänellä on jo ollut.",
+          "Vie hänet paikkaan, jossa hän ei ole käynyt."
+        ]
+      },
+      "bg": {
+        "titre": "Бъди малко непредсказуем.",
+        "paragraphes": [
+          "Същият бар, същите въпроси:\nтакава среща вече е имала.",
+          "Заведи я там, където не е била."
+        ]
+      },
+      "sv": {
+        "titre": "Var lite oförutsägbar.",
+        "paragraphes": [
+          "Samma bar, samma frågor:\nden dejten har hon haft förut.",
+          "Ta henne någonstans hon aldrig varit."
         ]
       }
     },
@@ -430,6 +790,76 @@
           "Nie „Tak čo robíš?“",
           "Ale „V čom si nečakane dobrá?“"
         ]
+      },
+      "de": {
+        "titre": "Stell bessere Fragen.",
+        "paragraphes": [
+          "Nicht „Und was machst du so?“",
+          "Sondern „Worin bist du seltsam gut?“"
+        ]
+      },
+      "cs": {
+        "titre": "Ptej se lépe.",
+        "paragraphes": [
+          "Ne „Tak čím se živíš?“",
+          "Ale „V čem jsi zvláštně dobrý?“"
+        ]
+      },
+      "lv": {
+        "titre": "Uzdod labākus jautājumus.",
+        "paragraphes": [
+          "Nevis „Un ar ko tu nodarbojies?”",
+          "Bet „Kur tu esi dīvaini laba?”"
+        ]
+      },
+      "pl": {
+        "titre": "Zadawaj lepsze pytania.",
+        "paragraphes": [
+          "Nie „No to czym się zajmujesz?”",
+          "Ale „W czym jesteś dziwnie dobry?”"
+        ]
+      },
+      "hr": {
+        "titre": "Postavljaj bolja pitanja.",
+        "paragraphes": [
+          "Ne „Pa čime se baviš?”",
+          "Nego „U čemu si neobično dobar?”"
+        ]
+      },
+      "lt": {
+        "titre": "Klausk geresnių klausimų.",
+        "paragraphes": [
+          "Ne „Tai ką veiki?”",
+          "O „Kuo keistai gerai sekiesi?”"
+        ]
+      },
+      "fr": {
+        "titre": "Pose de meilleures questions.",
+        "paragraphes": [
+          "Pas « Alors, tu fais quoi ? »",
+          "Mais « Dans quoi es-tu bizarrement douée ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Kysy parempia kysymyksiä.",
+        "paragraphes": [
+          "Ei ”Mitä teet työksesi?”",
+          "Vaan ”Missä olet oudon hyvä?”"
+        ]
+      },
+      "bg": {
+        "titre": "Задавай по-добри въпроси.",
+        "paragraphes": [
+          "Не „И с какво се занимаваш?”",
+          "А „В какво си странно добър?”"
+        ]
+      },
+      "sv": {
+        "titre": "Ställ bättre frågor.",
+        "paragraphes": [
+          "Inte ”Så vad jobbar du med?”",
+          "Utan ”Vad är du konstigt bra på?”"
+        ]
       }
     },
     {
@@ -496,6 +926,76 @@
           "Zvedavosť si treba zaslúžiť, nie vypýtať.",
           "**Chlapec všetko vysvetľuje.**\n**Muž nechá priestor na otázky.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Neugier verdient man, man erbittet sie nicht.",
+          "**Ein Junge erklärt sich.**\n**Ein Mann lässt Raum zum Staunen.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Zvědavost se zaslouží, nežádá.",
+          "**Kluk se vysvětluje.**\n**Muž nechává prostor k otázkám.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Zinātkāre tiek nopelnīta, nevis prasīta.",
+          "**Zēns skaidrojas.**\n**Vīrs atstāj vietu brīnumam.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Ciekawość się zdobywa, nie prosi o nią.",
+          "**Chłopiec się tłumaczy.**\n**Mężczyzna zostawia miejsce na domysły.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Radoznalost se zaslužuje, ne traži.",
+          "**Dječak se objašnjava.**\n**Muškarac ostavlja prostor za čuđenje.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Smalsumas užsitarnaujamas, o ne prašomas.",
+          "**Berniukas aiškinasi.**\n**Vyras palieka vietos stebėtis.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "La curiosité se mérite, elle ne se demande pas.",
+          "**Un garçon s'explique.**\n**Un homme laisse de la place au mystère.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Uteliaisuus ansaitaan, sitä ei pyydetä.",
+          "**Poika selittää itseään.**\n**Mies jättää tilaa ihmetellä.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Любопитството се заслужава, не се иска.",
+          "**Момчето се обяснява.**\n**Мъжът оставя място за почуда.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Nyfikenhet förtjänas, den ber man inte om.",
+          "**En pojke förklarar sig.**\n**En man lämnar utrymme att undra.**"
+        ]
       }
     },
     {
@@ -543,6 +1043,56 @@
         "gras": "Sleduj ma,",
         "milieu": " nech ti neujde",
         "suite": "ďalšia časť."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

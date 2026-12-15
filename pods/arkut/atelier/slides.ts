@@ -45,6 +45,10 @@ export type Texte = {
   style: "carte" | "sous-titre" | "libre";
   /** « libre » : police, couleur (#fff par défaut), alignement, x (gauche, ou centre si « centre »), largeur, interligne (× taille), etroit (échelle horizontale), capitales ; y = ligne de base de la 1re ligne, ou le bloc centré dans la bande sans y. */
   police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras";
+  /** Une police en italique (son sous-titre « start over. »). */
+  italique?: boolean;
+  /** « libre » : l'épaisseur d'un contour de la même couleur (px), pour son feutre épais (« Everything I want… »). */
+  epais?: number;
   /** « libre » : un dégradé vertical du haut au bas du bloc de texte, à la place de `couleur`. */
   degrade?: [string, string];
   couleur?: string;
@@ -209,7 +213,15 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
           const blanc = (large - plein) / (mots.length - 1);
           let x = x0;
           for (const m of mots) (ctx.fillText(m, x, haut + i * pas), (x += ctx.measureText(m).width + blanc));
-        } else ctx.fillText(ligne, x0, haut + i * pas);
+        } else {
+          if (t.epais) {
+            ctx.lineWidth = t.epais / e;
+            ctx.lineJoin = "round";
+            ctx.strokeStyle = ctx.fillStyle;
+            ctx.strokeText(ligne, x0, haut + i * pas);
+          }
+          ctx.fillText(ligne, x0, haut + i * pas);
+        }
       });
       ctx.restore();
     } else if (t.style === "carte") {
@@ -221,13 +233,15 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
       ls.forEach((ligne, i) => ctx.fillText(ligne, L / 2, haut + i * pas));
     } else {
       const taille = t.taille ?? 36;
-      ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
+      ctx.font = `${t.italique ? "italic " : ""}${taille}px ${t.police ?? "Arimo"}`;
+      ctx.fillStyle = t.couleur ?? "#ffffff";
       ctx.shadowColor = "rgba(0,0,0,0.55)";
       ctx.shadowBlur = 6;
       ctx.shadowOffsetY = 1;
       const ls = lignes(ctx, texte, 900);
       const base = t.y ?? 1322;
-      ls.forEach((ligne, i) => ctx.fillText(ligne, L / 2, base - (ls.length - 1 - i) * taille * 1.25));
+      // `x` : le centre de son sous-titre quand il n'est pas au milieu (« I am more. »).
+      ls.forEach((ligne, i) => ctx.fillText(ligne, t.x ?? L / 2, base - (ls.length - 1 - i) * taille * 1.25));
       ctx.shadowColor = "transparent";
     }
   }

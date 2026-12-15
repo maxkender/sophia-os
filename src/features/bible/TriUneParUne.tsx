@@ -10,9 +10,12 @@
  * L'ordre est celui de « Par label » (le label le plus en manque d'abord, ses meilleures cartes en tête), avec les
  * mêmes filtres (label, recherche, résultat d'une recherche). Un seul cadre TikTok monté à la fois.
  * Le clavier ne marche pas quand le curseur est dans le cadre TikTok (TikTok garde les touches) : cliquer à côté.
+ * 15/12 (Max) : « pouvoir choisir le label dans lequel faire le tri ». « Label à trier » en tête (le même filtre que
+ * « Filtrer par label » de la page), les labels dans l'ordre de « Par label » avec leurs cartes à décider ; un label
+ * fini propose le suivant.
  */
 import * as React from "react";
-import { ArrowDown, ArrowRight, ArrowUp, BookMarked, PenLine, RotateCcw, SkipForward } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUp, BookMarked, PenLine, RotateCcw, SkipForward, Tag } from "lucide-react";
 
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
@@ -30,9 +33,42 @@ function Touche({ children }: { children: React.ReactNode }) {
 
 type Fait = { id: string; sorte: "passee" | "decidee" };
 
-export function TriUneParUne({ ps, actions, occupes, handlesBible, references, onQuitter }: {
+/** Un label à trier : sa clé (id du label, ou « concepts »), son nom, son application, ses cartes à décider. */
+export interface LabelATrier { cle: string; nom: string; app: string | null; n: number }
+
+function ChoixLabel({ labels, label, total, onLabel }: { labels: LabelATrier[]; label: string; total: number; onLabel: (cle: string) => void }) {
+  // Un label trié jusqu'au bout sort de la liste : il garde son nom dans le choix.
+  const noms = React.useRef(new Map<string, string>());
+  for (const l of labels) noms.current.set(l.cle, l.nom);
+  const choisiAbsent = label && !labels.some((l) => l.cle === label);
+  return (
+    <label className="flex flex-wrap items-center gap-2 text-sm font-medium text-stone-800 dark:text-stone-100">
+      <Tag className="size-4 text-stone-400" aria-hidden />
+      Label à trier
+      <select
+        value={label}
+        onChange={(e) => onLabel(e.target.value)}
+        aria-label="Label à trier"
+        className={cn(
+          "h-9 min-w-[16rem] max-w-full rounded-lg border bg-white px-2 text-sm outline-none focus:border-stone-500 dark:bg-stone-900",
+          label ? "border-stone-900 font-semibold text-stone-900 dark:border-white dark:text-white" : "border-stone-300 text-stone-700 dark:border-stone-700 dark:text-stone-200",
+        )}
+      >
+        <option value="">Tous les labels ({total})</option>
+        {labels.map((l) => <option key={l.cle} value={l.cle}>{l.nom}{l.app ? ` · ${l.app}` : ""} ({l.n})</option>)}
+        {choisiAbsent && <option value={label}>{noms.current.get(label) ?? "Label choisi"} (0)</option>}
+      </select>
+    </label>
+  );
+}
+
+export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, handlesBible, references, onQuitter }: {
   /** Les cartes visibles, dans l'ordre de « Par label ». */
   ps: Proposition[];
+  /** Les labels qu'on peut trier (dans l'ordre de « Par label »), le label choisi (« » : tous), et le choix. */
+  labels: LabelATrier[];
+  label: string;
+  onLabel: (cle: string) => void;
   actions: ActionsProposition;
   occupes: Set<string>;
   handlesBible: Set<string>;
@@ -106,15 +142,28 @@ export function TriUneParUne({ ps, actions, occupes, handlesBible, references, o
   const decidees = faits.filter((f) => f.sorte === "decidee").length
     + new Set(envoyees.filter((id) => !ps.some((p) => p.id === id))).size;
 
+  const total = labels.reduce((n, l) => n + l.n, 0);
+  const choix = <ChoixLabel labels={labels} label={label} total={total} onLabel={onLabel} />;
+  const suivant = label ? labels.find((l) => l.cle !== label && l.n > 0) : undefined;
+
   if (!c) {
     return (
-      <section className="space-y-3 rounded-xl border border-stone-200 bg-white px-5 py-10 text-center dark:border-stone-800 dark:bg-stone-900" data-testid="une-par-une">
-        <p className="text-sm text-stone-700 dark:text-stone-200">
+      <section className="space-y-4 rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900" data-testid="une-par-une">
+        {choix}
+        <p className="pt-6 text-center text-sm text-stone-700 dark:text-stone-200">
           {ps.length === 0 && decidees === 0
             ? "Aucune proposition ici."
-            : `Toutes les cartes sont vues : ${decidees} décidée${decidees > 1 ? "s" : ""} ici${passees ? `, ${passees} passée${passees > 1 ? "s" : ""} (toujours à décider)` : ""}.`}
+            : `Toutes les cartes${label ? " de ce label" : ""} sont vues : ${decidees} décidée${decidees > 1 ? "s" : ""} ici${passees ? `, ${passees} passée${passees > 1 ? "s" : ""} (toujours à décider)` : ""}.`}
         </p>
-        <div className="flex justify-center gap-2">
+        <div className="flex flex-wrap justify-center gap-2 pb-6">
+          {suivant && (
+            <button type="button" onClick={() => onLabel(suivant.cle)} className={cn(CLASSE, "border-stone-900 bg-stone-900 text-white hover:bg-stone-800 dark:border-white dark:bg-white dark:text-stone-900")}>
+              <ArrowRight className="size-4" aria-hidden />Label suivant : {suivant.nom} ({suivant.n})
+            </button>
+          )}
+          {label && (
+            <button type="button" onClick={() => onLabel("")} className={cn(CLASSE, CLASSE_REPOS)}>Tous les labels</button>
+          )}
           {passees > 0 && (
             <button type="button" onClick={() => setFaits((f) => f.filter((x) => x.sorte !== "passee"))} className={cn(CLASSE, CLASSE_REPOS)}>
               <RotateCcw className="size-4" aria-hidden />Revoir les cartes passées
@@ -130,6 +179,7 @@ export function TriUneParUne({ ps, actions, occupes, handlesBible, references, o
   const chiffres = ligneChiffres(c);
   return (
     <section className="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900" data-testid="une-par-une" data-proposition-ouverte={c.handle}>
+      <div className="mb-3 border-b border-stone-100 pb-3 dark:border-stone-800">{choix}</div>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <p className="text-sm text-stone-600 dark:text-stone-300" data-testid="une-par-une-compte">
           <b className="text-stone-900 dark:text-white">{reste.length}</b> carte{reste.length > 1 ? "s" : ""} à voir

@@ -476,6 +476,9 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
       {rangement === "une" ? (
         <TriUneParUne
           ps={groupes.flatMap((g) => g.propositions)}
+          labels={rangerParLabel(propositions, { ...filtre, label: "" }, sectionDe, besoins ?? new Map())
+            .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}
+          label={label} onLabel={setLabel}
           actions={actions} occupes={occupes} handlesBible={handlesBible} references={references}
           onQuitter={() => setRangement("label")}
         />

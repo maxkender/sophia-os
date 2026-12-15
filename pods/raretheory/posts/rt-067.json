@@ -10,10 +10,28 @@
     "accroche": "How to start working when you don't feel like it (work work work)"
   },
   "titre": {
-    "en": "how to start working when you don't feel like it"
+    "en": "how to start working when you don't feel like it",
+    "pt-BR": "como começar a trabalhar quando você não está a fim",
+    "it": "Come mettersi al lavoro quando non ne hai voglia",
+    "fr": "Comment se mettre au travail quand on n'a pas envie",
+    "sv": "så börjar du jobba när du inte har lust",
+    "ro": "cum să începi să lucrezi când nu ai chef",
+    "sk": "ako začať pracovať, keď sa ti nechce",
+    "de": "Wie du loslegst, wenn du keine Lust hast",
+    "hu": "Hogyan kezdj munkához, ha nincs hozzá kedved",
+    "el": "Πώς να ξεκινάς δουλειά όταν δεν έχεις όρεξη"
   },
   "legendes": {
-    "en": "starting is the hardest part. here's what the brain is doing and how to make it easier.\n\nsave this and try one of these today.\n\n#productivity #motivation #neuroscience #focus #studytok"
+    "en": "starting is the hardest part. here's what the brain is doing and how to make it easier.\n\nsave this and try one of these today.\n\n#productivity #motivation #neuroscience #focus #studytok",
+    "pt-BR": "começar é a parte mais difícil. veja o que o cérebro está fazendo e como deixar isso mais fácil.\n\nsalva esse post e testa uma dessas ideias hoje.\n\n#produtividade #motivacao #neurociencia #foco #estudos",
+    "it": "iniziare è la parte più difficile. ecco cosa fa il cervello e come renderla più facile.\n\nSalvalo e prova una di queste idee oggi.\n\n#produttività #motivazione #neuroscienze #concentrazione #studytok",
+    "fr": "Commencer, c'est le plus dur. Voici ce que fait le cerveau et comment te faciliter la tâche.\n\nEnregistre ce post et essaie l'un de ces conseils aujourd'hui.\n\n#productivité #motivation #neurosciences #concentration #studytok",
+    "sv": "att komma igång är det svåraste. så här jobbar hjärnan och så gör du det lättare.\n\nspara det här och testa ett av tipsen idag.\n\n#produktivitet #motivation #neurovetenskap #fokus #studytok",
+    "ro": "începutul e partea cea mai grea. uite ce face creierul și cum poți să ți-l ușurezi.\n\nsalvează postarea și încearcă una dintre ele astăzi.\n\n#productivitate #motivație #neuroștiință #concentrare #studytok",
+    "sk": "začať je najťažšie. takto pracuje mozog a takto si to uľahčíš.\n\nulož si to a dnes skús jednu z týchto vecí.\n\n#produktivita #motivácia #neurovedy #sústredenie #studytok",
+    "de": "Der Anfang ist der schwerste Teil. Das macht dein Gehirn dabei, und so wird es leichter.\n\nSpeicher dir das und probier heute eines davon aus.\n\n#produktivität #motivation #neurowissenschaft #fokus #studytok",
+    "hu": "A kezdés a legnehezebb rész. Ezt csinálja az agy, és így teheted könnyebbé.\n\nMentsd el, és próbálj ki ma egyet ezek közül.\n\n#produktivitás #motiváció #idegtudomány #fókusz #studytok",
+    "el": "Το να ξεκινήσεις είναι το πιο δύσκολο κομμάτι. Να τι κάνει ο εγκέφαλος και πώς να το κάνεις πιο εύκολο.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#παραγωγικότητα #κίνητρο #νευροεπιστήμη #συγκέντρωση #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +54,78 @@
           "you don't",
           "feel like it"
         ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "Como começar",
+          "a trabalhar",
+          "sem estar",
+          "a fim"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Come mettersi",
+          "al lavoro quando",
+          "non ne",
+          "hai voglia"
+        ]
+      },
+      "fr": {
+        "lignes": [
+          "Comment se mettre",
+          "au travail quand",
+          "tu n'as pas",
+          "Envie"
+        ]
+      },
+      "sv": {
+        "lignes": [
+          "Så börjar du",
+          "jobba när",
+          "du inte",
+          "har lust"
+        ]
+      },
+      "ro": {
+        "lignes": [
+          "Cum să începi",
+          "să lucrezi când",
+          "nu ai",
+          "chef"
+        ]
+      },
+      "sk": {
+        "lignes": [
+          "Ako začať",
+          "pracovať, keď",
+          "sa ti",
+          "nechce"
+        ]
+      },
+      "de": {
+        "lignes": [
+          "Wie du",
+          "loslegst, wenn",
+          "du keine",
+          "Lust hast"
+        ]
+      },
+      "hu": {
+        "lignes": [
+          "Hogyan kezdj",
+          "munkához, ha",
+          "nincs hozzá",
+          "kedved"
+        ]
+      },
+      "el": {
+        "lignes": [
+          "Πώς να ξεκινάς",
+          "δουλειά όταν",
+          "δεν έχεις",
+          "όρεξη"
+        ]
       }
     },
     {
@@ -52,7 +142,52 @@
         {
           "image": "images/source/v1-irm-b.jpg"
         }
-      ]
+      ],
+      "pt-BR": {
+        "titre": "Entendendo o Início de uma Tarefa",
+        "intro": "Começar uma tarefa depende do córtex cingulado anterior, uma região que pesa o esforço contra a possível recompensa. Ela ajuda você a comparar o custo imediato de começar com o ganho de longo prazo de terminar.",
+        "suite": "Quando você sente resistência, essa área costuma preferir o conforto de agora às metas de depois. Só perceber essa tensão já ajuda a passar do primeiro obstáculo mental."
+      },
+      "it": {
+        "titre": "Capire l'Avvio di un Compito",
+        "intro": "Iniziare un compito dipende dalla corteccia cingolata anteriore, una regione che mette a confronto lo sforzo e la possibile ricompensa. Ti aiuta a paragonare il costo immediato di iniziare con il vantaggio di finire, che arriva solo più avanti.",
+        "suite": "Quando senti resistenza, quest'area spesso preferisce il comfort di adesso agli obiettivi di domani. Accorgerti di quella tensione ti aiuta a superare il primo ostacolo mentale."
+      },
+      "fr": {
+        "titre": "Comprendre le Démarrage d'une Tâche",
+        "intro": "Démarrer une tâche dépend du cortex cingulaire antérieur, une région qui met l'effort en balance avec la récompense possible. Elle t'aide à comparer le coût immédiat du départ et le bénéfice à long terme de l'avoir fini.",
+        "suite": "Quand tu sens de la résistance, cette zone favorise souvent le confort tout de suite plutôt que les objectifs plus tard. Repérer cette tension t'aide à franchir le premier obstacle mental."
+      },
+      "sv": {
+        "titre": "Att förstå hur man påbörjar en uppgift",
+        "intro": "Att påbörja en uppgift beror på främre cingulära cortex, ett område som väger ansträngning mot möjlig belöning. Det hjälper dig jämföra den omedelbara kostnaden för att börja med vinsten på lång sikt av att bli klar.",
+        "suite": "När du känner motstånd väljer det här området ofta bekvämlighet nu framför mål senare. Att bara lägga märke till spänningen hjälper dig ta dig över det första mentala hindret."
+      },
+      "ro": {
+        "titre": "Înțelegerea inițierii sarcinii",
+        "intro": "Începutul unei sarcini depinde de cortexul cingulat anterior, o zonă care cântărește efortul în raport cu o posibilă recompensă. Te ajută să compari costul imediat al începutului cu câștigul pe termen lung al finalizării.",
+        "suite": "Când simți rezistență, zona aceasta favorizează adesea confortul de acum în fața obiectivelor de mai târziu. Doar să observi tensiunea te ajută să treci de primul obstacol mental."
+      },
+      "sk": {
+        "titre": "Pochopenie začiatku úlohy",
+        "intro": "Začatie úlohy závisí od prednej cingulárnej kôry, oblasti, ktorá porovnáva námahu s možnou odmenou. Pomáha ti zvážiť okamžitú cenu začiatku a dlhodobý zisk z dokončenia.",
+        "suite": "Keď cítiš odpor, táto oblasť často uprednostňuje pohodlie teraz pred cieľmi neskôr. Už samotné všimnutie si toho napätia ti pomôže prekročiť prvú mentálnu prekážku."
+      },
+      "de": {
+        "titre": "Den Start Verstehen",
+        "intro": "Der Start einer Aufgabe hängt vom anterioren cingulären Kortex ab, einer Region, die Aufwand und mögliche Belohnung abwägt. Sie hilft dir, die Kosten des Anfangs mit dem langfristigen Gewinn des Abschlusses zu vergleichen.",
+        "suite": "Spürst du Widerstand, bevorzugt dieses Areal oft die Bequemlichkeit jetzt gegenüber Zielen später. Diese Spannung zu bemerken hilft dir über die erste Hürde im Kopf."
+      },
+      "hu": {
+        "titre": "A feladatindítás megértése",
+        "intro": "A feladat elkezdése az elülső övi kéregtől függ, attól a területtől, amely a ráfordítást veti össze a lehetséges jutalommal. Segít összevetni a kezdés azonnali árát a befejezés hosszú távú hasznával.",
+        "suite": "Amikor ellenállást érzel, ez a terület gyakran a mostani kényelmet részesíti előnyben a későbbi célokkal szemben. Már az is segít átlépni az első mentális akadályon, ha észreveszed ezt a feszültséget."
+      },
+      "el": {
+        "titre": "Κατανοώντας την Έναρξη",
+        "intro": "Η έναρξη μιας εργασίας εξαρτάται από τον πρόσθιο προσαγώγιο φλοιό, μια περιοχή που ζυγίζει την προσπάθεια απέναντι στην πιθανή ανταμοιβή. Σε βοηθά να συγκρίνεις το άμεσο κόστος της έναρξης με το μακροπρόθεσμο όφελος της ολοκλήρωσης.",
+        "suite": "Όταν νιώθεις αντίσταση, αυτή η περιοχή συχνά προτιμά την άνεση τώρα από τους στόχους αργότερα. Και μόνο που προσέχεις αυτή την ένταση, σε βοηθά να περάσεις το πρώτο νοητικό εμπόδιο."
+      }
     },
     {
       "type": "point",
@@ -68,7 +203,52 @@
         {
           "image": "images/source/v1-schema.jpg"
         }
-      ]
+      ],
+      "pt-BR": {
+        "titre": "Reduzindo o Atrito Mental",
+        "intro": "A inércia mental costuma vir de enxergar uma tarefa grande como um bloco enorme. Cortá-la em pedaços minúsculos reduz o esforço que o cérebro espera e facilita o primeiro movimento.",
+        "suite": "Esse método de microetapas tira a atenção da meta final e a leva para a próxima ação. Uma carga mental mais leve significa uma barreira menor para começar o projeto seguinte."
+      },
+      "it": {
+        "titre": "Ridurre l'Attrito Mentale",
+        "intro": "L'inerzia mentale nasce spesso dal vedere un compito grande come un unico blocco enorme. Spezzarlo in piccoli pezzi riduce lo sforzo che il cervello si aspetta e rende più facile cominciare a muoversi.",
+        "suite": "Questo metodo a micropassi sposta l'attenzione dall'obiettivo finale alla prossima azione. Un carico mentale più leggero abbassa la soglia per iniziare il progetto successivo."
+      },
+      "fr": {
+        "titre": "Réduire la Friction Mentale",
+        "intro": "L'inertie mentale vient souvent du fait qu'on voit une grande tâche comme un seul bloc énorme. La découper en minuscules morceaux réduit l'effort que le cerveau anticipe et facilite le démarrage.",
+        "suite": "Cette approche par micro-étapes déplace l'attention de l'objectif final vers la prochaine action. Une charge mentale plus légère abaisse la barrière avant le projet suivant."
+      },
+      "sv": {
+        "titre": "Minska den mentala friktionen",
+        "intro": "Mental tröghet kommer ofta av att man ser en stor uppgift som ett enda jättelikt block. Delar du upp den i små bitar minskar ansträngningen som hjärnan väntar sig, och det blir lättare att sätta igång.",
+        "suite": "Med mikrosteg flyttas uppmärksamheten från slutmålet till nästa handling. En lättare mental last ger lägre tröskel för att börja på nästa projekt."
+      },
+      "ro": {
+        "titre": "Reducerea fricțiunii mentale",
+        "intro": "Inerția mentală vine adesea din faptul că vezi o sarcină mare ca pe un singur bloc uriaș. Dacă o tai în bucăți mici, scade efortul pe care îl așteaptă creierul și îți e mai ușor să te pui în mișcare.",
+        "suite": "Abordarea în micropași mută atenția de la obiectivul final la următoarea acțiune. O încărcare mentală mai mică înseamnă o barieră mai joasă pentru următorul proiect."
+      },
+      "sk": {
+        "titre": "Zníženie mentálneho trenia",
+        "intro": "Mentálna zotrvačnosť často vzniká z pohľadu na veľkú úlohu ako na jeden obrovský blok. Rozdelenie na drobné kúsky znižuje námahu, ktorú mozog očakáva, a uľahčuje rozbehnutie.",
+        "suite": "Tento prístup malých krokov presúva pozornosť od cieľa k nasledujúcej činnosti. Menšia mentálna záťaž znamená nižšiu bariéru pre začatie ďalšieho projektu."
+      },
+      "de": {
+        "titre": "Mentale Reibung Verringern",
+        "intro": "Mentale Trägheit entsteht oft, wenn man eine große Aufgabe als einen riesigen Block sieht. Zerlegst du sie in winzige Teile, sinkt der Aufwand, den das Gehirn erwartet, und der Einstieg fällt leichter.",
+        "suite": "Dieser Mikroschritt-Ansatz lenkt die Aufmerksamkeit vom Endziel auf die nächste Handlung. Weniger mentale Last heißt eine niedrigere Hürde für das nächste Projekt."
+      },
+      "hu": {
+        "titre": "A mentális súrlódás csökkentése",
+        "intro": "A mentális tehetetlenség gyakran abból jön, hogy egy nagy feladatot egyetlen hatalmas tömbnek látunk. Ha apró darabokra vágod, csökken az az erőfeszítés, amire az agy számít, és könnyebb elindulni.",
+        "suite": "Ez a mikrolépéses módszer a végcélról a következő cselekvésre tereli a figyelmet. Könnyebb mentális teher alacsonyabb belépési küszöböt jelent a következő projekthez."
+      },
+      "el": {
+        "titre": "Μείωση της Νοητικής Τριβής",
+        "intro": "Η νοητική αδράνεια προέρχεται συχνά από το ότι βλέπεις μια μεγάλη εργασία σαν ένα τεράστιο μπλοκ. Αν τη χωρίσεις σε μικροσκοπικά κομμάτια, μειώνεται η προσπάθεια που περιμένει ο εγκέφαλος και ξεκινάς πιο εύκολα.",
+        "suite": "Αυτή η προσέγγιση των μικρών βημάτων μεταφέρει την προσοχή από τον τελικό στόχο στην επόμενη ενέργεια. Λιγότερο νοητικό φορτίο σημαίνει χαμηλότερο εμπόδιο για να ξεκινήσεις το επόμενο project."
+      }
     },
     {
       "type": "sophia",
@@ -76,6 +256,51 @@
         "titre": "What I Do First",
         "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
         "suite": "Each one is written by actual professors and ends with a little quiz. It gets me moving on days I don't feel like it."
+      },
+      "pt-BR": {
+        "titre": "O Que Eu Faço Primeiro",
+        "intro": "Antes de me perder em qualquer toca de coelho, eu faço a lição de 10 minutos na Sophia. Uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "Cada uma é escrita por professores de verdade e termina com um quizinho. Isso me coloca em movimento nos dias em que não estou a fim."
+      },
+      "it": {
+        "titre": "Cosa Faccio Prima",
+        "intro": "Prima di perdermi in mille distrazioni, faccio la lezione da 10 minuti su Sophia. Una breve lezione al giorno: storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "Ognuna è scritta da veri professori e finisce con un piccolo quiz. Mi mette in moto nei giorni in cui non ho voglia."
+      },
+      "fr": {
+        "titre": "Ce Que Je Fais en Premier",
+        "intro": "Avant de me perdre dans mes recherches, je fais la leçon de 10 minutes sur Sophia. Une courte leçon par jour : histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "Chacune est écrite par de vrais professeurs et se termine par un petit quiz. Ça me met en route les jours où je n'ai pas envie."
+      },
+      "sv": {
+        "titre": "Det här gör jag först",
+        "intro": "Innan jag försvinner ner i ett kaninhål gör jag tiominuterslektionen på Sophia. En kort lektion om dagen: historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "Varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. Den får mig igång de dagar jag inte har lust."
+      },
+      "ro": {
+        "titre": "Ce fac mai întâi",
+        "intro": "Înainte să mă pierd într-o gaură de iepure, fac lecția de 10 minute pe Sophia. O lecție scurtă pe zi: istorie, filosofie, știință, geopolitică, literatură, economie.",
+        "suite": "Fiecare e scrisă de profesori adevărați și se termină cu un mic test. Mă pune în mișcare în zilele în care nu am chef."
+      },
+      "sk": {
+        "titre": "Čo robím ako prvé",
+        "intro": "Skôr než sa pustím do nekonečného zaberania, urobím 10-minútovú lekciu v aplikácii Sophia. Jedna krátka lekcia denne: dejiny, filozofia, veda, geopolitika, literatúra, ekonómia.",
+        "suite": "Každú napísali skutoční profesori a končí krátkym kvízom. Rozhýbe ma aj v dňoch, keď sa mi nechce."
+      },
+      "de": {
+        "titre": "Was ich Zuerst Mache",
+        "intro": "Bevor ich in einem Kaninchenbau versinke, mache ich die 10-Minuten-Lektion auf Sophia. Eine kurze Lektion am Tag: Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "Jede wird von echten Professoren geschrieben und endet mit einem kleinen Quiz. Sie bringt mich in Gang, wenn ich keine Lust habe."
+      },
+      "hu": {
+        "titre": "Amit először csinálok",
+        "intro": "Mielőtt elmerülnék valamiben, megcsinálom a 10 perces leckét a Sophia appban. Naponta egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+        "suite": "Mindegyiket igazi professzorok írják, és egy kis kvízzel végződik. Beindít azokon a napokon, amikor semmi kedvem."
+      },
+      "el": {
+        "titre": "Τι Κάνω Πρώτο",
+        "intro": "Πριν χαθώ σε κάποιο ατελείωτο ψάξιμο, κάνω το μάθημα των 10 λεπτών στη Sophia. Ένα σύντομο μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+        "suite": "Κάθε μάθημα το γράφουν πραγματικοί καθηγητές και τελειώνει με ένα μικρό κουίζ. Με κινητοποιεί τις μέρες που δεν έχω όρεξη."
       }
     },
     {
@@ -89,7 +314,52 @@
         {
           "image": "images/source/v1-circuit.jpg"
         }
-      ]
+      ],
+      "pt-BR": {
+        "titre": "Criando um Impulso Confiável",
+        "intro": "Sinais externos ajudam a vencer a resistência interna. Simplifique seu espaço de trabalho e tire as distrações, e o cérebro entra no modo de trabalho com mais facilidade.",
+        "suite": "Comece com uma tarefa bem pequena para criar impulso de verdade. Repetir esses micro inícios cria um ciclo de retroalimentação que deixa o próximo começo menos pesado."
+      },
+      "it": {
+        "titre": "Costruire uno Slancio Affidabile",
+        "intro": "Gli stimoli esterni aiutano a vincere la resistenza interna. Semplifica il tuo spazio di lavoro e togli le distrazioni, e il cervello entra più facilmente in modalità lavoro.",
+        "suite": "Comincia da un compito piccolissimo per creare uno slancio vero. Ripetere questi micro avvii crea un circolo che rende il successivo meno pesante."
+      },
+      "fr": {
+        "titre": "Bâtir un Élan Fiable",
+        "intro": "Des repères extérieurs aident à vaincre la résistance intérieure. Simplifie ton espace de travail et retire les distractions : le cerveau passe plus facilement en mode travail.",
+        "suite": "Commence par une toute petite tâche pour créer un vrai élan. En répétant ces micro-départs, tu crées une boucle qui rend le suivant moins lourd."
+      },
+      "sv": {
+        "titre": "Att bygga ett pålitligt momentum",
+        "intro": "Yttre signaler hjälper till att övervinna det inre motståndet. Förenkla din arbetsplats och ta bort distraktioner, så glider hjärnan lättare in i arbetsläge.",
+        "suite": "Börja med en mycket liten uppgift för att bygga verkligt momentum. När du upprepar de små starterna skapas en återkopplingsloop som gör nästa start mindre tung."
+      },
+      "ro": {
+        "titre": "Construirea unui elan sigur",
+        "intro": "Indiciile din exterior ajută să depășești rezistența dinăuntru. Simplifică-ți spațiul de lucru și elimină distragerile, iar creierul intră mai ușor în modul de lucru.",
+        "suite": "Începe cu o sarcină foarte mică pentru a prinde un elan real. Repetarea acestor starturi mici creează o buclă de feedback care face ca următorul start să pară mai puțin greu."
+      },
+      "sk": {
+        "titre": "Budovanie spoľahlivého rozbehu",
+        "intro": "Vonkajšie podnety pomáhajú prekonať vnútorný odpor. Zjednoduš si pracovný priestor a odstráň rušivé vplyvy a mozog sa ľahšie prepne do pracovného režimu.",
+        "suite": "Začni veľmi malou úlohou, aby si vybudoval skutočný rozbeh. Opakovanie týchto mikrozačiatkov vytvára spätnú väzbu, vďaka ktorej sa ďalší začiatok zdá menej ťažký."
+      },
+      "de": {
+        "titre": "Verlässlichen Schwung Aufbauen",
+        "intro": "Äußere Reize helfen, inneren Widerstand zu überwinden. Räum deinen Arbeitsplatz auf und entferne Ablenkungen, dann schaltet das Gehirn leichter in den Arbeitsmodus.",
+        "suite": "Beginne mit einer sehr kleinen Aufgabe, um echten Schwung aufzubauen. Wiederholte Mikrostarts erzeugen eine Rückkopplung, die den nächsten Start weniger schwer macht."
+      },
+      "hu": {
+        "titre": "A tartós lendület felépítése",
+        "intro": "A külső jelzések segítenek legyőzni a belső ellenállást. Egyszerűsítsd a munkahelyedet, és szüntesd meg a zavaró tényezőket, és az agy könnyebben átkapcsol munkamódba.",
+        "suite": "Kezdj egy nagyon kicsi feladattal, hogy valódi lendületet építs. Ezeknek a mikroindításoknak az ismétlése visszacsatolási kört hoz létre, amitől a következő kezdés kevésbé érződik nehéznek."
+      },
+      "el": {
+        "titre": "Χτίζοντας Σταθερή Ορμή",
+        "intro": "Τα εξωτερικά σήματα βοηθούν να υπερνικήσεις την εσωτερική αντίσταση. Απλοποίησε τον χώρο σου και αφαίρεσε τους περισπασμούς, και ο εγκέφαλος μπαίνει πιο εύκολα σε λειτουργία δουλειάς.",
+        "suite": "Ξεκίνα με μια πολύ μικρή εργασία για να χτίσεις πραγματική ορμή. Οι επαναλαμβανόμενες μικρές εκκινήσεις δημιουργούν έναν κύκλο που κάνει την επόμενη να φαίνεται λιγότερο βαριά."
+      }
     },
     {
       "type": "point",
@@ -97,6 +367,51 @@
         "titre": "The Two Minute Start",
         "intro": "A start that takes two minutes is hard to argue with. Open the document, put on the shoes, write one sentence. The brain finds it much easier to continue than to begin.",
         "suite": "Tell urself u will only do two minutes. Most of the time u will keep going, and if not, u still kept the habit alive."
+      },
+      "pt-BR": {
+        "titre": "O Começo de Dois Minutos",
+        "intro": "Um começo que dura dois minutos é difícil de recusar. Abra o documento, calce o tênis, escreva uma frase. Para o cérebro, continuar é muito mais fácil do que começar.",
+        "suite": "Diga a si mesmo que vai fazer só dois minutos. Na maioria das vezes você continua, e, se não, o hábito continua vivo do mesmo jeito."
+      },
+      "it": {
+        "titre": "L'Avvio da Due Minuti",
+        "intro": "Un avvio che dura due minuti è difficile da rifiutare. Apri il documento, metti le scarpe, scrivi una frase. Per il cervello è molto più facile continuare che iniziare.",
+        "suite": "Dì a te stesso che farai solo due minuti. Quasi sempre andrai avanti, e se no, hai comunque tenuto viva l'abitudine."
+      },
+      "fr": {
+        "titre": "Le Départ de Deux Minutes",
+        "intro": "Un départ de deux minutes est difficile à contester. Ouvre le document, mets tes chaussures, écris une phrase. Pour le cerveau, continuer est bien plus facile que commencer.",
+        "suite": "Dis-toi que tu ne feras que deux minutes. Le plus souvent, tu continueras, et sinon, tu as quand même gardé l'habitude vivante."
+      },
+      "sv": {
+        "titre": "Tvåminutersstarten",
+        "intro": "Det är svårt att argumentera mot en start som tar två minuter. Öppna dokumentet, ta på dig skorna, skriv en mening. Hjärnan har mycket lättare för att fortsätta än för att börja.",
+        "suite": "Säg till dig själv att du bara ska hålla på i två minuter. Oftast fortsätter du ändå, och om inte har du i alla fall hållit vanan vid liv."
+      },
+      "ro": {
+        "titre": "Startul de două minute",
+        "intro": "Un start de două minute e greu de refuzat. Deschide documentul, încalță-te, scrie o propoziție. Creierului îi vine mult mai ușor să continue decât să înceapă.",
+        "suite": "Spune-ți că vei lucra doar două minute. De cele mai multe ori vei continua, iar dacă nu, tot ai ținut obiceiul în viață."
+      },
+      "sk": {
+        "titre": "Dvojminútový začiatok",
+        "intro": "Začiatok, ktorý trvá dve minúty, je ťažké odmietnuť. Otvor dokument, obuj si topánky, napíš jednu vetu. Mozgu je oveľa ľahšie pokračovať, než začať.",
+        "suite": "Povedz si, že urobíš len dve minúty. Väčšinou budeš pokračovať, a ak nie, návyk si aj tak udržal nažive."
+      },
+      "de": {
+        "titre": "Der Zwei-Minuten-Start",
+        "intro": "Gegen einen Start, der zwei Minuten dauert, lässt sich schwer argumentieren. Öffne das Dokument, zieh die Schuhe an, schreib einen Satz. Dem Gehirn fällt das Weitermachen viel leichter als das Anfangen.",
+        "suite": "Sag dir, dass du nur zwei Minuten machst. Meistens machst du weiter, und wenn nicht, hast du die Gewohnheit trotzdem am Leben gehalten."
+      },
+      "hu": {
+        "titre": "A kétperces kezdés",
+        "intro": "Egy kétperces kezdés ellen nehéz érvelni. Nyisd meg a dokumentumot, húzd fel a cipőt, írj le egy mondatot. Az agynak sokkal könnyebb folytatni, mint elkezdeni.",
+        "suite": "Mondd magadnak, hogy csak két percig csinálod. Legtöbbször úgyis folytatod, és ha nem, a szokást akkor is életben tartottad."
+      },
+      "el": {
+        "titre": "Η Εκκίνηση των Δύο Λεπτών",
+        "intro": "Μια εκκίνηση που κρατά δύο λεπτά είναι δύσκολο να την αρνηθείς. Άνοιξε το έγγραφο, φόρεσε τα παπούτσια, γράψε μία πρόταση. Ο εγκέφαλος βρίσκει πολύ πιο εύκολο το να συνεχίσει παρά να αρχίσει.",
+        "suite": "Πες στον εαυτό σου ότι θα κάνεις μόνο δύο λεπτά. Τις περισσότερες φορές θα συνεχίσεις, κι αν όχι, πάλι κράτησες ζωντανή τη συνήθεια."
       }
     },
     {
@@ -105,6 +420,51 @@
         "titre": "Rewarding the Start",
         "intro": "The brain learns from what happens right after an action. If starting is followed by something pleasant, the next start gets easier.",
         "suite": "Pair the first minutes with something small u enjoy, like a favorite playlist or a good drink. Over time, sitting down becomes the part that feels good."
+      },
+      "pt-BR": {
+        "titre": "Recompensando o Começo",
+        "intro": "O cérebro aprende com o que acontece logo depois de uma ação. Se o começo é seguido de algo agradável, o próximo começo fica mais fácil.",
+        "suite": "Associe os primeiros minutos a algo pequeno de que você goste, como uma playlist favorita ou uma bebida gostosa. Com o tempo, sentar para trabalhar vira a parte boa."
+      },
+      "it": {
+        "titre": "Premiare l'Avvio",
+        "intro": "Il cervello impara da ciò che succede subito dopo un'azione. Se all'inizio segue qualcosa di piacevole, quello dopo diventa più facile.",
+        "suite": "Abbina i primi minuti a qualcosa che ti piace, come la tua playlist preferita o una bella bevanda. Col tempo, sederti diventa la parte piacevole."
+      },
+      "fr": {
+        "titre": "Récompenser le Départ",
+        "intro": "Le cerveau apprend de ce qui se passe juste après une action. Si le départ est suivi de quelque chose d'agréable, le prochain devient plus facile.",
+        "suite": "Associe les premières minutes à un petit plaisir, comme une playlist préférée ou une bonne boisson. Avec le temps, s'asseoir devient le moment agréable."
+      },
+      "sv": {
+        "titre": "Att belöna starten",
+        "intro": "Hjärnan lär sig av det som händer direkt efter en handling. Om starten följs av något trevligt blir nästa start lättare.",
+        "suite": "Koppla ihop de första minuterna med något litet du gillar, som en favoritspellista eller en god dryck. Med tiden blir själva stunden då du sätter dig ner den som känns bra."
+      },
+      "ro": {
+        "titre": "Recompensarea startului",
+        "intro": "Creierul învață din ce se întâmplă imediat după o acțiune. Dacă după start urmează ceva plăcut, următorul start devine mai ușor.",
+        "suite": "Asociază primele minute cu ceva mic care îți place, de pildă o playlist preferată sau o băutură bună. Cu timpul, momentul în care te așezi devine partea care îți face bine."
+      },
+      "sk": {
+        "titre": "Odmena za začiatok",
+        "intro": "Mozog sa učí z toho, čo nasleduje hneď po činnosti. Ak po začiatku príde niečo príjemné, ďalší začiatok bude ľahší.",
+        "suite": "Prvé minúty spáruj s niečím malým, čo ťa teší, napríklad s obľúbeným playlistom alebo dobrým nápojom. Časom sa dobre začne cítiť samotné sadnutie si k práci."
+      },
+      "de": {
+        "titre": "Den Start Belohnen",
+        "intro": "Das Gehirn lernt aus dem, was direkt nach einer Handlung passiert. Folgt auf den Start etwas Angenehmes, wird der nächste Start leichter.",
+        "suite": "Verbinde die ersten Minuten mit etwas Kleinem, das du magst, etwa einer Lieblings-Playlist oder einem guten Getränk. Mit der Zeit fühlt sich schon das Hinsetzen gut an."
+      },
+      "hu": {
+        "titre": "A kezdés megjutalmazása",
+        "intro": "Az agy abból tanul, ami közvetlenül egy cselekvés után történik. Ha a kezdést valami kellemes követi, a következő kezdés könnyebb lesz.",
+        "suite": "Az első perceket párosítsd valami kicsivel, amit szeretsz, például egy kedvenc lejátszási listával vagy egy jó itallal. Idővel az leülés lesz az a rész, ami jó érzés."
+      },
+      "el": {
+        "titre": "Ανταμοιβή της Εκκίνησης",
+        "intro": "Ο εγκέφαλος μαθαίνει από ό,τι συμβαίνει αμέσως μετά από μια πράξη. Αν μετά την έναρξη ακολουθεί κάτι ευχάριστο, η επόμενη έναρξη γίνεται πιο εύκολη.",
+        "suite": "Συνδύασε τα πρώτα λεπτά με κάτι μικρό που σου αρέσει, όπως μια αγαπημένη playlist ή ένα καλό ρόφημα. Με τον καιρό, το να κάτσεις να δουλέψεις γίνεται το κομμάτι που σε ευχαριστεί."
       }
     }
   ]

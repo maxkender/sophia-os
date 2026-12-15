@@ -1,0 +1,194 @@
+{
+ "id": "fa-163",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7688499187855461664",
+  "vues": 1900000
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In One Day"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In One Day #learnontiktok #learning #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7128378588704836358"
+ },
+ "notes": "cta C, Sophia en 3e étape (leur post n'a ni étape LockedIn ni slide de pub ; titres d'étape sans « HOW TO » comme chez eux). « Memorize A Long Number » : vidéo de Nelson Dellis (le système majeur) à la place de celle de WIRED, dont la miniature montre un tiers. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills You Can Learn In One Day », 1900 k vues, 22/09). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU",
+     "CAN LEARN",
+     [
+      {
+       "t": "IN ONE DAY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MEMORIZE",
+     [
+      {
+       "t": "A LONG NUMBER",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nJGMXUJCB-4",
+     "titre": "THE MAJOR SYSTEM (MEMORIZING NUMBERS) // RANDOM MEMORY TIPS #003",
+     "chaine": "Nelson Dellis",
+     "vues": "163K views",
+     "date": "9 years ago",
+     "duree": "9:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nS0O7OXvAbyGxVeXbWLbajNRw78ziPM-PBhKkehHLzObo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. One image per two digits."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TAP OUT",
+     [
+      {
+       "t": "MORSE CODE",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D8tPkb98Fkk",
+     "titre": "LEARN MORSE CODE from a MEMORY CHAMP (in 15 minutes)",
+     "chaine": "Nelson Dellis",
+     "vues": "10M views",
+     "date": "7 years ago",
+     "duree": "15:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nS0O7OXvAbyGxVeXbWLbajNRw78ziPM-PBhKkehHLzObo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 minutes. One chart."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "A NEW FACT EVERY DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CHESS",
+     [
+      {
+       "t": "OPENINGS",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8IlJ3v8I4Z8",
+     "titre": "Basic Chess Openings Explained",
+     "chaine": "GothamChess",
+     "vues": "5.4M views",
+     "date": "6 years ago",
+     "duree": "8:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ4RQwl-WnWQ_3AgLxvPrLkVdfLHPCRKMxUtLJnjUkhkg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. One board."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "JUGGLE",
+     [
+      {
+       "t": "THREE BALLS",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p4_IUMS4yc8",
+     "titre": "How to Juggle 3 Balls IN TWO MINUTES (Step by Step Tutorial)",
+     "chaine": "Juggleboy",
+     "vues": "1.3M views",
+     "date": "8 years ago",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mJbpfGIvh7brJHJrAh0QtK9rWmml7BnKXGTCAa0vYs_tw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 minutes. One ball first."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TYPE",
+     [
+      {
+       "t": "WITHOUT LOOKING",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "4M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Any keyboard."
+    ]
+   }
+  }
+ ]
+}

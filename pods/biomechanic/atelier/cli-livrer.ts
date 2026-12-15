@@ -63,7 +63,8 @@ for (const l of langues) {
   if (!["A", "S"].includes(tierApp ?? "")) throw new Error(`${id} (${l}) : la slide Calyra est en A ou S tier (trouvé ${tierApp})`);
 }
 // Rien de médical : ni complément, ni médicament, ni dosage (ses posts en parlent, jamais les nôtres).
-const MEDICAL = /supplement|nootropic|creatine|magnesium|melatonin pill|ashwagandha|tretinoin|retinol|caffeine pill|\bmg\b|dose|dosage|prescription|nicotine|nic[o0]t!?ne|peptide|ghk|testosterone/i;
+// « testosterone » n'est plus bloqué (14/12, pods/ROUTINE.md : ses posts hormones se refont, avec des habitudes de vie sourcées).
+const MEDICAL = /supplement|nootropic|creatine|magnesium|melatonin pill|ashwagandha|tretinoin|retinol|caffeine pill|\bmg\b|dose|dosage|prescription|nicotine|nic[o0]t!?ne|peptide|ghk/i;
 const medical = post.slides.flatMap((s, i) => (langues.some((l) => MEDICAL.test(textesSlide(s, l))) ? [i + 1] : []));
 if (medical.length) throw new Error(`${id} : rien de médical (complément, médicament, dosage) : slides ${medical.join(", ")}`);
 // Chaque photo vient de la banque de l'OS (`banque` : chemin → id), jamais deux fois dans le post.

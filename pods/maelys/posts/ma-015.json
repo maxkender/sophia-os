@@ -1,0 +1,395 @@
+{
+  "id": "ma-015",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+    "vues": 5622,
+    "publie_le": "2026-11-19",
+    "accroche": "les signes que t'as le blues de l'hiver (et pas juste la flemme)"
+  },
+  "titre": {
+    "fr": "les signes que t'as le blues de l'hiver (et pas juste la flemme)",
+    "en": "signs you've got the winter blues (and it's not just laziness)",
+    "hu": "a jelek, hogy téli lehangoltságod van (és nem csak lustaság)",
+    "sr": "znaci da imaš zimsku setu (a ne samo lenjost)",
+    "it": "i segnali che hai la malinconia dell'inverno (e non solo pigrizia)",
+    "pt-BR": "os sinais de que você tá com a tristeza do inverno (e não é só preguiça)",
+    "ro": "semnele că ai melancolia iernii (și nu doar lene)"
+  },
+  "legendes": {
+    "fr": "courage <3\n\n#santementale #pourtoi",
+    "en": "hang in there <3\n\n#mentalhealth #fyp",
+    "hu": "kitartás <3\n\n#mentálisegészség #fyp",
+    "sr": "drži se <3\n\n#mentalnozdravlje #fyp",
+    "it": "forza <3\n\n#salutementale #perte",
+    "pt-BR": "força <3\n\n#saudemental #fyp",
+    "ro": "curaj <3\n\n#sanatatemintala #fyp"
+  },
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7379494235573062406"
+  },
+  "notes": "Sa liste blanche du 19/11 (5,6 k vues), trouvée à la veille profonde du 14/12 ; ses 7 slides refaites au pixel près : sa photo de couverture (une fille au lit avec une tasse, le visage hors cadre au-dessus de la bouche) et celle de sa dernière slide (une fille de dos dans une rue éclairée la nuit) recopiées, ses textes gardés mot pour mot (« seul-e » gardé au féminin, « seule »). Sa slide 4 (« 3.le soir, tout remonte ») citait Delesta : elle devient la slide Artura, sa forme gardée (« moi … sur l'app … ») ; « j'écris ce qui me tracasse … puis je réponds à sa question du jour », faux pour Artura, devient « pour évacuer ce qui me tracasse, j'utilise l'app Artura » et sa phrase vraie ; « je me couche l'esprit plus léger » devient le témoignage « et ça a marché pour moi ».",
+  "images": {
+    "images/source/7709981128156810528/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 1
+    },
+    "images/source/7709981128156810528/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 2
+    },
+    "images/source/7709981128156810528/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 3
+    },
+    "images/source/7709981128156810528/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 4
+    },
+    "images/source/7709981128156810528/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 5
+    },
+    "images/source/7709981128156810528/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 6
+    },
+    "images/source/7709981128156810528/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7709981128156810528",
+      "slide": 7
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7709981128156810528/1.jpg",
+      "x": 107,
+      "centre": 681.5,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "rangee",
+          "photo": [
+            510,
+            580,
+            460,
+            460
+          ],
+          "id": "s",
+          "largeur": 390,
+          "marge": 9
+        }
+      ],
+      "fr": {
+        "t": "les signes que t'as le blues de l'hiver (et pas juste la flemme)",
+        "s": "par une fille qui\ndéprime chaque hiver"
+      },
+      "en": {
+        "t": "signs you've got the winter blues (and it's not\njust laziness)",
+        "s": "by a girl who gets\nlow every winter"
+      },
+      "hu": {
+        "t": "a jelek, hogy téli lehangoltságod van (és nem csak lustaság)",
+        "s": "egy lánytól,\naki minden\ntélen lehangolt"
+      },
+      "sr": {
+        "t": "znaci da imaš zimsku setu (a ne samo lenjost)",
+        "s": "od devojke koja je\nsvake zime tužna"
+      },
+      "it": {
+        "t": "i segnali che hai la malinconia dell'inverno (e non solo pigrizia)",
+        "s": "da una ragazza che\nogni inverno è giù"
+      },
+      "pt-BR": {
+        "t": "os sinais de que você tá com a tristeza do inverno (e não é só preguiça)",
+        "s": "por uma garota que\nfica pra baixo\ntodo inverno"
+      },
+      "ro": {
+        "t": "semnele că ai melancolia iernii (și nu doar lene)",
+        "s": "de la o fată care\ne tristă în fiecare iarnă"
+      }
+    },
+    {
+      "image": "images/source/7709981128156810528/2.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "largeur": 880
+        }
+      ],
+      "fr": {
+        "t": "1.tu dors 10 h et tu te réveilles épuisée",
+        "c": "c'est de lumière que ton corps manque, pas de sommeil. ce qui m'aide : 20 minutes dehors avant midi, _même quand le ciel est gris_."
+      },
+      "en": {
+        "t": "1.you sleep 10 hours and wake up exhausted",
+        "c": "your body is missing light, not sleep. what helps me: 20 minutes outside before noon, _even when the sky is gray_."
+      },
+      "hu": {
+        "t": "1.10 órát alszol, és kimerülten ébredsz",
+        "c": "a testednek fény hiányzik, nem alvás. nekem az segít, ha dél előtt 20 percet kint vagyok, _még borús időben is_."
+      },
+      "sr": {
+        "t": "1.spavaš 10 sati i budiš\nse iscrpljena",
+        "c": "tvom telu nedostaje svetlo, a ne san. meni pomaže 20 minuta napolju pre podneva, _čak i kad je nebo sivo_."
+      },
+      "it": {
+        "t": "1.dormi 10 ore e ti\nsvegli esausta",
+        "c": "al tuo corpo manca la luce, non il sonno. a me aiutano 20 minuti fuori prima di mezzogiorno, _anche quando il cielo è grigio_."
+      },
+      "pt-BR": {
+        "t": "1.você dorme 10 horas e acorda exausta",
+        "c": "o que falta pro seu corpo é luz, não sono. o que me ajuda: 20 minutos lá fora antes do meio-dia, _mesmo com o céu cinza_."
+      },
+      "ro": {
+        "t": "1.dormi 10 ore și te\ntrezești epuizată",
+        "c": "corpului tău îi lipsește lumina, nu somnul. pe mine mă ajută 20 de minute afară înainte de prânz, _chiar și când cerul e gri_."
+      }
+    },
+    {
+      "image": "images/source/7709981128156810528/3.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "2.tu annules tes plans à la dernière minute",
+        "c": "pas parce que t'as pas envie de les voir, juste parce que sortir de chez toi te paraît _une montagne_.\n\ngarde au moins un petit plan par semaine. tu rentres toujours _plus légère qu'en partant_."
+      },
+      "en": {
+        "t": "2.you cancel your plans at the last minute",
+        "c": "not because you don't want to see them, just because leaving the house feels like _a mountain_.\n\nkeep at least one small plan a week. you always come home _lighter than you left_."
+      },
+      "hu": {
+        "t": "2.az utolsó pillanatban lemondod a programjaidat",
+        "c": "nem azért, mert nem akarod látni őket, hanem mert kimozdulni otthonról _hegymászásnak tűnik_.\n\nhetente legalább egy kis programot tarts meg. mindig _könnyebben jössz haza, mint_\n_ahogy elindultál_."
+      },
+      "sr": {
+        "t": "2.otkazuješ planove u poslednjem trenutku",
+        "c": "ne zato što ne želiš da ih vidiš, nego zato što ti izlazak iz kuće deluje kao _planina_.\n\nzadrži bar jedan mali plan nedeljno. uvek se vratiš _lakša nego što si otišla_."
+      },
+      "it": {
+        "t": "2.annulli i tuoi piani\nall'ultimo minuto",
+        "c": "non perché non hai voglia di vederli, ma perché uscire di casa ti sembra _una montagna_.\n\ntieni almeno un piccolo piano a settimana. torni sempre _più leggera di quando sei uscita_."
+      },
+      "pt-BR": {
+        "t": "2.você cancela seus planos em cima da hora",
+        "c": "não porque você não quer ver as pessoas, mas porque sair de casa parece _uma montanha_.\n\nmantenha pelo menos um planinho por semana. você sempre volta _mais leve do que saiu_."
+      },
+      "ro": {
+        "t": "2.îți anulezi planurile în ultimul moment",
+        "c": "nu pentru că n-ai chef să-i vezi, ci pentru că să ieși din casă ți se pare _un munte_.\n\npăstrează măcar un plan mic pe săptămână. te întorci mereu _mai ușoară decât ai plecat_."
+      }
+    },
+    {
+      "image": "images/source/7709981128156810528/4.jpg",
+      "x": 107,
+      "centre": 681,
+      "largeur": 858,
+      "app": true,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        },
+        {
+          "type": "logo",
+          "taille": 150,
+          "avant": 39
+        }
+      ],
+      "fr": {
+        "t": "3.le soir, tout remonte",
+        "c": "la journée ça va, mais dès que tu te retrouves seule, tu rumines et angoisses.\n\nmoi, pour évacuer ce qui me tracasse, j'utilise l'app Artura : elle a été créée pour réduire l'anxiété en apprenant l'art, un tableau à la fois. et ça a marché pour moi."
+      },
+      "en": {
+        "t": "3.at night, it all comes\nback up",
+        "c": "during the day it's fine, but as soon as you're alone, you overthink and spiral.\n\nme, to let out what's bothering me, i use the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me."
+      },
+      "hu": {
+        "t": "3.este minden előjön",
+        "c": "napközben megvagy, de amint egyedül maradsz, rágódni és szorongani kezdesz.\n\nén, hogy kiadjam magamból, ami nyomaszt, az Artura appot használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált."
+      },
+      "sr": {
+        "t": "3.uveče sve izađe\nna površinu",
+        "c": "preko dana je dobro, ali čim ostaneš sama, premišljaš i brineš.\n\nja, da bih izbacila ono što me muči, koristim aplikaciju Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene je upalilo."
+      },
+      "it": {
+        "t": "3.la sera, riaffiora tutto",
+        "c": "di giorno va bene, ma appena resti da sola, rimugini e ti agiti.\n\nio, per sfogare quello che mi preoccupa, uso l'app Artura: è stata creata per ridurre l'ansia imparando l'arte, un quadro alla volta. e con me ha funzionato."
+      },
+      "pt-BR": {
+        "t": "3.à noite, tudo volta",
+        "c": "de dia tá tudo bem, mas assim que você fica sozinha, remói e se angustia.\n\neu, pra botar pra fora o que me preocupa, uso o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim."
+      },
+      "ro": {
+        "t": "3.seara, totul iese\nla suprafață",
+        "c": "ziua e bine, dar cum rămâi singură, rumegi și\nte neliniștești.\n\neu, ca să scot din mine ce mă frământă, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      }
+    },
+    {
+      "image": "images/source/7709981128156810528/5.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "4.même les petits trucs te paraissent lourds",
+        "c": "travailler, ranger, cuisiner : tout te demande deux fois plus d'énergie. bouge 10 minutes, une marche, des étirements, _ton corps se relance_."
+      },
+      "en": {
+        "t": "4.even the little things\nfeel heavy",
+        "c": "working, tidying, cooking: everything takes twice the energy. move for 10 minutes, a walk, some stretches, _your body gets going again_."
+      },
+      "hu": {
+        "t": "4.még az apróságok is nehéznek tűnnek",
+        "c": "dolgozni, rendet rakni, főzni: mindenhez kétszer annyi energia kell. mozogj 10 percet, egy séta, egy kis nyújtás, _és a tested újraindul_."
+      },
+      "sr": {
+        "t": "4.čak i sitnice deluju teško",
+        "c": "rad, sređivanje, kuvanje: sve ti traži duplo više energije. pokreni se 10 minuta, šetnja, istezanje, _telo ti se pokrene_."
+      },
+      "it": {
+        "t": "4.anche le piccole cose ti sembrano pesanti",
+        "c": "lavorare, mettere in ordine, cucinare: tutto ti chiede il doppio dell'energia. muoviti 10 minuti, una passeggiata, un po' di stretching, _il tuo_\n_corpo riparte_."
+      },
+      "pt-BR": {
+        "t": "4.até as coisas pequenas parecem pesadas",
+        "c": "trabalhar, arrumar, cozinhar: tudo exige o dobro de energia. se mexe 10 minutos, uma caminhada, um alongamento, _seu corpo volta_\n_a funcionar_."
+      },
+      "ro": {
+        "t": "4.chiar și lucrurile mici ți se par grele",
+        "c": "munca, curățenia, gătitul: totul îți cere de două ori mai multă energie. mișcă-te 10 minute, o plimbare, niște întinderi, _corpul tău repornește_."
+      }
+    },
+    {
+      "image": "images/source/7709981128156810528/6.jpg",
+      "x": 107,
+      "centre": 682,
+      "largeur": 858,
+      "elements": [
+        {
+          "type": "titre",
+          "id": "t"
+        },
+        {
+          "type": "texte",
+          "id": "c"
+        }
+      ],
+      "fr": {
+        "t": "5.tes messages attendent des jours",
+        "c": "tu les lis, tu te promets d'y répondre plus tard, et _tu culpabilises_. envoie juste « ça va ? » à une amie.\nle blues grossit quand _tu restes seule avec lui_."
+      },
+      "en": {
+        "t": "5.your messages wait\nfor days",
+        "c": "you read them, promise yourself you'll reply later, and _feel guilty_. just send “how are you?” to\na friend.\nthe blues grows when _you stay alone with it_."
+      },
+      "hu": {
+        "t": "5.az üzeneteid\nnapokig várnak",
+        "c": "elolvasod őket, megígéred magadnak, hogy később válaszolsz, és _bűntudatod lesz_. csak írj egy barátnődnek: „hogy vagy?”\na lehangoltság attól nő, ha _egyedül_\n_maradsz vele_."
+      },
+      "sr": {
+        "t": "5.poruke ti čekaju danima",
+        "c": "pročitaš ih, obećaš sebi da ćeš odgovoriti kasnije, i _osećaš krivicu_. samo pošalji drugarici „kako si?“\nseta raste kad _ostaneš sama s njom_."
+      },
+      "it": {
+        "t": "5.i tuoi messaggi\naspettano giorni",
+        "c": "li leggi, ti prometti di rispondere più tardi, e _ti senti in colpa_. manda solo «come stai?»\na un'amica.\nla malinconia cresce quando _resti da sola con lei_."
+      },
+      "pt-BR": {
+        "t": "5.suas mensagens\nesperam dias",
+        "c": "você lê, promete responder depois, e _se sente culpada_. manda só um “tudo bem?” pra\numa amiga.\na tristeza cresce quando _você fica sozinha_\n_com ela_."
+      },
+      "ro": {
+        "t": "5.mesajele tale așteaptă\nzile întregi",
+        "c": "le citești, îți promiți că răspunzi mai târziu și _te simți vinovată_. trimite doar „ce faci?”\nunei prietene.\nmelancolia crește când _rămâi singură cu ea_."
+      }
+    },
+    {
+      "image": "images/source/7709981128156810528/7.jpg",
+      "x": 360,
+      "centre": 675.5,
+      "largeur": 660,
+      "elements": [
+        {
+          "type": "photo",
+          "de": [
+            360,
+            441,
+            360,
+            351
+          ]
+        },
+        {
+          "type": "texte",
+          "id": "c",
+          "avant": 20,
+          "pas": 53
+        }
+      ],
+      "fr": {
+        "c": "enregistre-le pour l'hiver\net abonne-toi <3"
+      },
+      "en": {
+        "c": "save this for the winter\nand follow <3"
+      },
+      "hu": {
+        "c": "mentsd el télire\nés kövess be <3"
+      },
+      "sr": {
+        "c": "sačuvaj za zimu\ni zaprati <3"
+      },
+      "it": {
+        "c": "salvalo per l'inverno\ne seguimi <3"
+      },
+      "pt-BR": {
+        "c": "salva pro inverno\ne me segue <3"
+      },
+      "ro": {
+        "c": "salvează-l pentru iarnă\nși dă follow <3"
+      }
+    }
+  ]
+}

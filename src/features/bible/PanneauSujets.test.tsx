@@ -143,4 +143,24 @@ describe("le panneau des sujets de recherche", () => {
     expect(await screen.findByTestId("sujets-info")).toHaveTextContent("Relancé : les éclaireurs le prennent au prochain passage");
     expect(api.lireSujets).toHaveBeenCalledTimes(2);
   });
+
+  it("14/12 : « Voir les N cartes » sur une recherche rendue ; un second clic referme ; rien sans carte", async () => {
+    api.lireSujets.mockResolvedValue([
+      sujet({ id: "libre", sujet: "Recherche libre", statut: "fait", agent: "eclaireur-3", faitLe: "2026-12-14T16:10:00Z", compteRendu: "5 cartes.", cartes: 5 }),
+      sujet({ id: "vide", sujet: "Recherche libre", statut: "fait", agent: "eclaireur-1", faitLe: "2026-12-14T09:10:00Z", compteRendu: "Rien trouvé.", cartes: 0 }),
+    ]);
+    const onVoirCartes = vi.fn();
+    const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+    const { rerender } = render(<QueryClientProvider client={client}><PanneauSujets onVoirCartes={onVoirCartes} sujetVu={null} /></QueryClientProvider>);
+    const rendus = await screen.findByTestId("sujets-rendus");
+    const libre = rendus.querySelector<HTMLElement>('[data-sujet="libre"]')!;
+    expect(within(rendus.querySelector<HTMLElement>('[data-sujet="vide"]')!).queryByRole("button", { name: /Voir/ })).toBeNull();
+    fireEvent.click(within(libre).getByRole("button", { name: "Voir les 5 cartes" }));
+    expect(onVoirCartes).toHaveBeenLastCalledWith(expect.objectContaining({ id: "libre" }));
+    rerender(<QueryClientProvider client={client}><PanneauSujets onVoirCartes={onVoirCartes} sujetVu="libre" /></QueryClientProvider>);
+    const affiche = within(screen.getByTestId("sujets-rendus").querySelector<HTMLElement>('[data-sujet="libre"]')!).getByRole("button", { name: "Cartes affichées" });
+    expect(affiche).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(affiche);
+    expect(onVoirCartes).toHaveBeenLastCalledWith(null);
+  });
 });

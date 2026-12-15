@@ -104,6 +104,7 @@ export const APP_VERS_NOTION: Readonly<Record<string, string>> = Object.freeze({
   atala: "Atala",
   artura: "Artura",
   calyra: "Calyra",
+  bovary: "Bovary",
 });
 
 export interface LigneOs {

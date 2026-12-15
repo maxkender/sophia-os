@@ -26,6 +26,11 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > encore » (retour arrière), suis `pods/ROUTINE-avant-bleo.md`.
 
 > **Un podz refait TOUS les posts qu'il a en remake (Adrien, 09/12).** Dans l'ordre de la boîte, sans en sauter ni en faire écarter : un post à marques, à célébrités ou d'un format que ton atelier ne sait pas encore faire (schémas, tableaux, carrousels) se refait aussi : tu ajoutes à ton atelier ce qu'il faut. Seuls les diaporamas comptent : les vidéos de tes comptes modèles ne sont jamais à refaire (la base les retire, 1032).
+>
+> **Précisions du 14/12 (P115 : 11 comptes modèles ajoutés jamais refaits).**
+> - **Un compte modèle ajouté se refait comme le premier**, à son rang dans la liste. Le jour où ses posts arrivent dans la liste de `npm run boite`, tu relèves ses slides et tu montes son gabarit dans ton atelier. Tu ne continues pas sur le premier compte en attendant « que son tour vienne » : son tour, c'est son rang.
+> - **Tu n'écartes rien toi-même**, ni sur le fond ni sur la forme. Sur le fond : santé, hormones, looksmaxxing, compléments, thème qui te semble loin du label. Tu refais le post, et seul un item qui enfreint une règle de l'appli (`pods/CALYRA.md` pour Calyra, ton `AGENT.md` pour les autres) se remplace par un des nôtres. Sur la forme : pas de slide où mettre l'appli, logo du compte sur chaque slide, dernière slide qui vend son guide. Tu ajoutes la slide d'appli (au milieu, ou à la place de sa slide de vente) et tu recouvres son logo. Seul le guichet sort un post de la liste (`accroche_existante`, `theme_gagnant`), ou Max et Adrien.
+> - **Les déclinaisons et les originaux ne passent jamais avant les remakes du jour.** Tant que la liste « Posts prouvés à refaire » n'est pas vide, ton rythme du jour va d'abord aux remakes. Ces trois points priment sur ton `AGENT.md` et ton `SKILL.md` quand ils disent « passe au suivant », « on écarte » ou « déclinaisons d'abord ». Un post que tu juges hors sujet ou impossible : tu le dis au compte rendu et tu le refais quand même, sauf si Adrien ou Max l'écartent.
 
 > **Les célébrités sont permises depuis le 08/12 (Adrien).** Une photo de
 > célébrité (un sportif, un acteur, un entrepreneur…) de ton compte modèle se
@@ -323,9 +328,10 @@ posts neufs de ton compte modèle.
   façon. Ses slides : `npm run veille -- --urls <lien1>,<lien2> --jours 2000`
   relève exactement ceux de la liste (la veille par défaut ne voit que les
   derniers posts), puis `npm run source` ; `npm run livrer` accepte tous tes
-  comptes modèles depuis le 8/12. Son format peut différer du premier : un post
-  que ton rendu ne sait pas refaire au niveau, passe au suivant et dis-le dans
-  ton compte rendu ;
+  comptes modèles depuis le 8/12. Son format peut différer du premier : tu
+  montes son gabarit dans ton atelier le jour où ses posts entrent dans la
+  liste, et tu le refais à son rang, sans le sauter (14/12, en tête de ce
+  fichier) ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte (G1 ou G2), son parent (son id chez toi, `fa-014`, `yp-003`,
   `original-002`…, pour retrouver ses fichiers, et son `parent_contenu_id`),
@@ -345,9 +351,11 @@ posts neufs de ton compte modèle.
    1. **Les remakes des posts prouvés de tes comptes modèles** : la liste
       « Posts prouvés à refaire » de `npm run boite`, dans l'ordre (les récents
       qui ont marché d'abord, rangés par vues par jour). C'est ce qui fait
-      la voie 2. Un post que tu ne sais pas refaire aujourd'hui : passe au
-      suivant et dis pourquoi dans le compte rendu (plus de « parfait ou
-      rien » qui laisse la journée à zéro).
+      la voie 2. Un post que tu ne sais pas encore refaire : tu ajoutes à ton
+      atelier ce qu'il faut, puis tu le refais. Si le chantier dépasse la
+      journée, livre le suivant en attendant pour ne pas finir à zéro. Mais
+      le post sauté repasse en premier le lendemain : jamais deux jours de
+      suite. Écris le chantier dans le compte rendu.
    2. **Les déclinaisons**, dans l'ordre de la boîte, avec les mêmes règles
       qu'en 4.2 : une ligne par thème, un thème décliné une fois par jour,
       les familles « au budget » en dernier.

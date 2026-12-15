@@ -1,0 +1,271 @@
+{
+  "id": "ak-019",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+    "vues": 191600,
+    "publie_le": "2026-10-26",
+    "accroche": "are you still you?"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+  "titre": {
+    "en": "are you still you?",
+    "sr": "jesi li još uvek ti?",
+    "hu": "még mindig önmagad vagy?",
+    "it": "sei ancora tu?",
+    "pt-BR": "você ainda é você?",
+    "ro": "mai ești tu?",
+    "el": "είσαι ακόμα εσύ;"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #housemusic #paris #lamborghini",
+    "sr": "#niche #targetaudience #housemusic #paris #lamborghini",
+    "hu": "#niche #targetaudience #housemusic #paris #lamborghini",
+    "it": "#niche #targetaudience #housemusic #paris #lamborghini",
+    "pt-BR": "#niche #targetaudience #housemusic #paris #lamborghini",
+    "ro": "#niche #targetaudience #housemusic #paris #lamborghini",
+    "el": "#niche #targetaudience #housemusic #paris #lamborghini"
+  },
+  "musique": {
+    "titre": "Feel The Love",
+    "url": "https://www.tiktok.com/music/feel-the-love-7360962976622020625"
+  },
+  "images": {
+    "images/source/7701055324022639885/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 1
+    },
+    "images/source/7701055324022639885/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 2
+    },
+    "images/source/7701055324022639885/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 3
+    },
+    "images/source/7701055324022639885/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 4
+    },
+    "images/source/7701055324022639885/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 5
+    },
+    "images/source/7701055324022639885/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 6
+    },
+    "images/source/7701055324022639885/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 7
+    },
+    "images/source/7701055324022639885/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701055324022639885",
+      "slide": 8
+    },
+    "images/tableaux/ryder-moonlight-marine.jpg": {
+      "source": "Moonlight Marine, Albert Pinkham Ryder (1870–90), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11979"
+    }
+  },
+  "notes": "Remake de son post à 192 k vues (26/10), ses 8 slides au pixel près. Sa carte en dégradé (slide 1, lettres blanches au pinceau) : son texte retiré sans IA (npm run fond) et réécrit en Mynerve capitales blanches épaissies. Son sous-titre en italique (slide 5) retiré et réécrit. Sa slide 3 (une boîte de nuit) devient la slide Artura : « Moonlight Marine » de Ryder (le Met, domaine public) avec « Still me, just with better taste: learning art on Artura. ». Le nom de la maison de ventes (slide 7) flouté.",
+  "slides": [
+    {
+      "image": "images/source/7701055324022639885/1.jpg",
+      "effacer": {
+        "zone": [
+          355,
+          855,
+          380,
+          225
+        ],
+        "seuil": 205,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#ffffff",
+        "alignement": "centre",
+        "taille": 88,
+        "epais": 4,
+        "largeur": 640,
+        "interligne": 1.08,
+        "capitales": true,
+        "textes": {
+          "en": "Are you\nstill you?",
+          "sr": "JESI LI\nJOŠ UVEK TI?",
+          "hu": "MÉG MINDIG\nÖNMAGAD VAGY?",
+          "it": "SEI\nANCORA TU?",
+          "pt-BR": "VOCÊ AINDA\nÉ VOCÊ?",
+          "ro": "MAI EȘTI\nTU?",
+          "el": "ΕΙΣΑΙ ΑΚΟΜΑ\nΕΣΥ;"
+        }
+      },
+      "fond": "images/fond/7701055324022639885/1.jpg"
+    },
+    {
+      "image": "images/source/7701055324022639885/2.jpg"
+    },
+    {
+      "image": "images/source/7701055324022639885/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/ryder-moonlight-marine.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Still me, just with better taste: learning art on Artura.",
+          "sr": "I dalje ja, samo sa boljim ukusom: učim umetnost na Arturi.",
+          "hu": "Még mindig én vagyok, csak jobb ízléssel: művészetet tanulok az Arturán.",
+          "it": "Sempre io, solo con più gusto: imparo l'arte su Artura.",
+          "pt-BR": "Ainda sou eu, só com mais bom gosto: aprendendo arte no Artura.",
+          "ro": "Tot eu, doar cu gust mai bun: învăț artă pe Artura.",
+          "el": "Ακόμα εγώ, απλώς με καλύτερο γούστο: μαθαίνω τέχνη στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7701055324022639885/4.jpg"
+    },
+    {
+      "image": "images/source/7701055324022639885/5.jpg",
+      "effacer": {
+        "zone": [
+          440,
+          1288,
+          200,
+          42
+        ],
+        "seuil": 200,
+        "dilate": 4
+      },
+      "texte": {
+        "style": "sous-titre",
+        "italique": true,
+        "taille": 37,
+        "y": 1323,
+        "textes": {
+          "en": "start over.",
+          "sr": "počni ispočetka.",
+          "hu": "kezdd újra.",
+          "it": "ricomincia.",
+          "pt-BR": "recomece.",
+          "ro": "ia-o de la capăt.",
+          "el": "ξεκίνα από την αρχή."
+        }
+      },
+      "fond": "images/fond/7701055324022639885/5.jpg"
+    },
+    {
+      "image": "images/source/7701055324022639885/6.jpg"
+    },
+    {
+      "image": "images/source/7701055324022639885/7.jpg",
+      "flous": [
+        [
+          0,
+          570,
+          115,
+          70
+        ],
+        [
+          0,
+          570,
+          115,
+          70
+        ],
+        [
+          0,
+          570,
+          115,
+          70
+        ],
+        [
+          148,
+          650,
+          130,
+          62
+        ],
+        [
+          148,
+          650,
+          130,
+          62
+        ],
+        [
+          148,
+          650,
+          130,
+          62
+        ],
+        [
+          815,
+          595,
+          170,
+          68
+        ],
+        [
+          815,
+          595,
+          170,
+          68
+        ],
+        [
+          815,
+          595,
+          170,
+          68
+        ],
+        [
+          695,
+          965,
+          120,
+          48
+        ],
+        [
+          695,
+          965,
+          120,
+          48
+        ],
+        [
+          695,
+          965,
+          120,
+          48
+        ],
+        [
+          1020,
+          1010,
+          60,
+          35
+        ],
+        [
+          1020,
+          1010,
+          60,
+          35
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7701055324022639885/8.jpg"
+    }
+  ]
+}

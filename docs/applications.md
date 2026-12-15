@@ -1,7 +1,7 @@
 # Applications et labels : le mode d'emploi
 
 L'OS fabrique des slideshows qui font la promotion d'une application. Il en
-connaît six. Ce document dit comment une application est décrite dans l'OS,
+connaît sept. Ce document dit comment une application est décrite dans l'OS,
 comment en ajouter une, et comment ajouter un label. Le détail du moteur
 (répartition par compte, replis, decks, tiers) reste dans
 `docs/multi-applications.md`.
@@ -9,7 +9,7 @@ comment en ajouter une, et comment ajouter un label. Le détail du moteur
 ## 1. Le modèle, en six phrases
 
 1. Une **application** est ce qu'on promeut (Sophia, micabo, Unswipe, Atala,
-   Artura, Calyra).
+   Artura, Calyra, Bovary).
 2. Un **label** est une famille de contenus et de comptes (`smart_girl`,
    `clean_study`, `male_run`). Il sert **une** application, parfois deux.
 3. Un **compte** porte un label. C'est le label qui dit ce que le compte peut
@@ -37,6 +37,7 @@ application (Atala + Artura), voir `docs/multi-applications.md`.
 | Atala | `atala` | `…0004` | course à pied (running) | 4, inactive |
 | Artura | `artura` | `…0005` | histoire de l'art (une œuvre par jour) | 0, inactive (23/11) |
 | Calyra | `calyra` | `…0006` | compteur de calories (une photo de l'assiette) | 0, inactive (29/11) |
+| Bovary | `bovary` | `…0007` | vocabulaire (un mot par jour) | 0, inactive (14/12) |
 
 La liste de référence est **le catalogue** :
 `src/features/moteur/catalogueApplications.ts` (et sa copie pour les fonctions
@@ -81,7 +82,7 @@ application à moitié déclarée et disent ce qui manque
 (`catalogueApplications.test.ts`, `concurrents_test.ts`).
 
 1. **Le catalogue** : une ligne dans `catalogueApplications.ts`, à la fin, avec
-   un id fixe (`…0007` pour la suivante). Recopier le corps du fichier dans
+   un id fixe (`…0008` pour la suivante). Recopier le corps du fichier dans
    `_shared/catalogue_applications.ts`.
 2. **Le logo et la couleur** : `src/assets/applications/<slug>.png` (128 × 128,
    plein cadre, l'arrondi vient du CSS), une ligne dans `LOGOS`
@@ -491,7 +492,53 @@ publient dès le lendemain.
   la première nuit, ils sont servis comme « comptes absents du plan »
   (remplaçants BLEO, puis tierlist).
 
-## 10. Pièges connus
+## 10. Bovary : où on en est (14/12)
+
+Bovary enrichit le vocabulaire dans SA langue, un mot par jour, en une minute
+(éditeur Vik Studios SAS, iPhone, 25 langues, abonnement « Bovary Premium »
+annuel avec 3 jours d'essai). Pour chaque mot : définition, exemple,
+synonymes, origine, prononciation, parfois une citation d'un classique ; des
+quiz, des thèmes (émotions, business, sciences, littérature…), une série
+quotidienne et un widget. Pitch relevé le 14/12 sur sa fiche App Store 1.0.1.
+
+Fait :
+- l'application en base (`…0007`), **inactive**, toutes langues (1106) ;
+- ses deux prompts, écrits avec le vrai pitch : pas de ligne `[BROUILLON …]`,
+  mais à relire avant l'activation. Le placement suit la version de
+  `placement_calyra` en base au 14/12 (angle de label, pont logique, pas de
+  demi-cadratin) ;
+- le catalogue, le logo (son icône, le profil de femme sur fond bleu), la
+  couleur (bleu outremer, `#1430ff` en clair, `#6040ff` en sombre : le bleu de
+  son icône est trop proche de celui de micabo ; validée contre les six autres
+  couleurs, daltonisme compris), le nom Notion ;
+- ses concurrents : WordUp, Vocabulary.com, Magoosh, Elevate, l'appli
+  « Vocabulary » (plus ceux de Sophia). PAS les dictionnaires, Grammarly ni
+  les applis de langues étrangères (Duolingo, Babbel…) : des outils du conseil
+  ou des mèmes. Liste écrite avant tout stock ;
+- le lien à 1 000 abonnés : `taap.it/bovary`.
+
+**Voisine de Sophia.** Bovary et Sophia parlent au même public (culture,
+« smart girl », self-improvement intellectuel). Les deux prompts de Bovary
+rappellent que Bovary, c'est les mots, et qu'elle enrichit sa propre langue :
+ce n'est ni un cours de langue étrangère, ni un dictionnaire, ni une IA.
+
+**L'identité de ses comptes.** Aucun thème « mots » n'existe encore (§ 5) :
+un label Bovary qui contient `smart`, `girl` ou `beau` prend l'identité
+« lecture et culture » (niche du warm-up « books and culture »), qui lui va ;
+un autre nom donne « culture générale ». Un thème dédié se code dans
+`NICHE_PAR_THEME` (`label_theme.ts` et `themeLabel.ts`), à décider avant de
+recruter.
+
+Reste à faire, à l'écran :
+1. Relire `pertinence_bovary` et `placement_bovary`.
+2. Créer le lien `taap.it/bovary` (ou corriger le lien dans Réglages).
+3. Créer ses labels et leurs sources (Labels & applications → Labels, groupe
+   Bovary).
+4. Écrire sa fiche (Fiches), ajouter l'option « Bovary » au select « App » du
+   suivi Notion.
+5. L'activer, avant le lundi où ses premières recrues sortent du warm-up.
+
+## 11. Pièges connus
 
 - **Ne pas décocher Sophia d'un label existant** pour le donner à une autre
   application : tous ses comptes changeraient d'application. Créer un label.

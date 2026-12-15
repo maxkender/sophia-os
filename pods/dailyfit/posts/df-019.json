@@ -1,0 +1,435 @@
+{
+  "id": "df-019",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+    "vues": 34800,
+    "publie_le": "2026-03-24",
+    "accroche": "Worst Drinks for Bloating"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+  "titre": {
+    "en": "Worst Drinks for Bloating",
+    "sr": "Najgora pića za nadutost",
+    "hu": "A legrosszabb italok puffadásra",
+    "it": "Le bevande peggiori per il gonfiore",
+    "pt-BR": "Piores bebidas para o inchaço",
+    "ro": "Cele mai rele băuturi pentru balonare",
+    "el": "Τα χειρότερα ποτά για το φούσκωμα"
+  },
+  "legendes": {
+    "en": "Many everyday drinks can quietly trigger bloating, so being mindful of what you sip can make a noticeable difference.\n\n#bloating #guthealth #flatstomach",
+    "sr": "Mnoga svakodnevna pića mogu neprimetno da izazovu nadutost, pa pažnja na to šta piješ može mnogo da promeni.\n\n#nadutost #zdravljecreva #ravanstomak",
+    "hu": "Sok hétköznapi ital észrevétlenül okozhat puffadást, ezért sokat számít, mit kortyolgatsz.\n\n#puffadás #bélegészség #laposhas",
+    "it": "Molte bevande di tutti i giorni possono causare gonfiore senza che te ne accorga: fare attenzione a cosa bevi fa la differenza.\n\n#gonfiore #saluteintestinale #panciapiatta",
+    "pt-BR": "Muitas bebidas do dia a dia podem causar inchaço sem você perceber, então prestar atenção no que você bebe faz diferença.\n\n#inchaço #saudeintestinal #barrigachapada",
+    "ro": "Multe băuturi de zi cu zi pot provoca balonare pe nesimțite, așa că atenția la ce bei face diferența.\n\n#balonare #sanatateintestinala #abdomenplat",
+    "el": "Πολλά καθημερινά ποτά μπορεί να φέρνουν φούσκωμα χωρίς να το καταλάβεις, γι’ αυτό η προσοχή σε ό,τι πίνεις κάνει διαφορά.\n\n#φούσκωμα #υγείαεντέρου #επίπεδηκοιλιά"
+  },
+  "musique": {
+    "titre": "Little Things - Adrián Berenguer",
+    "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+  },
+  "images": {
+    "images/source/7620744428457594133/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+      "slide": 1
+    },
+    "images/source/7620744428457594133/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+      "slide": 2
+    },
+    "images/source/7620744428457594133/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+      "slide": 3
+    },
+    "images/source/7620744428457594133/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+      "slide": 4
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7620744428457594133/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+      "slide": 5
+    },
+    "images/source/7620744428457594133/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620744428457594133",
+      "slide": 6
+    }
+  },
+  "notes": "Son « Worst Drinks for Bloating » (34,8 k vues, 24/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices ; son petit « (on empty stomach) » sous « Iced coffee » passé dans la phrase. Un point ajouté au milieu (04, la slide Calyra) : « Sugary drinks you don’t track », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (14/12).",
+  "slides": [
+    {
+      "image": "images/source/7620744428457594133/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            100,
+            225,
+            880,
+            270
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 238,
+        "bas": 488,
+        "titre": {
+          "en": "Worst Drinks for Bloating",
+          "sr": "Najgora pića za nadutost",
+          "hu": "A legrosszabb italok puffadásra",
+          "it": "Le bevande peggiori per il gonfiore",
+          "pt-BR": "Piores bebidas para o inchaço",
+          "ro": "Cele mai rele băuturi pentru balonare",
+          "el": "Τα χειρότερα ποτά για το φούσκωμα"
+        },
+        "mise": {
+          "taille": 122,
+          "largeur": 880,
+          "pas": 0.97
+        }
+      },
+      "fond": "images/fond/7620744428457594133/1.jpg"
+    },
+    {
+      "image": "images/source/7620744428457594133/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            589
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 690,
+        "numero": "01",
+        "titre": {
+          "en": "Carbonated drinks",
+          "sr": "Gazirana pića",
+          "hu": "Szénsavas italok",
+          "it": "Bevande gassate",
+          "pt-BR": "Bebidas com gás",
+          "ro": "Băuturi carbogazoase",
+          "el": "Ανθρακούχα ποτά"
+        },
+        "phrase": {
+          "en": "Soda and sparkling drinks trap gas in your stomach, leading to bloating.",
+          "sr": "Sokovi i gazirana pića zadržavaju gas u stomaku i izazivaju nadutost.",
+          "hu": "Az üdítők és a szénsavas italok gázt zárnak a gyomrodba, ami puffadáshoz vezet.",
+          "it": "Bibite e bevande frizzanti intrappolano gas nello stomaco e causano gonfiore.",
+          "pt-BR": "Refrigerantes e bebidas com gás prendem gases no estômago e causam inchaço.",
+          "ro": "Sucurile și băuturile acidulate blochează gaze în stomac și duc la balonare.",
+          "el": "Τα αναψυκτικά και τα ανθρακούχα ποτά παγιδεύουν αέρια στο στομάχι και φέρνουν φούσκωμα."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620744428457594133/2.jpg"
+    },
+    {
+      "image": "images/source/7620744428457594133/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            504
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 605,
+        "numero": "02",
+        "titre": {
+          "en": "Alcohol",
+          "sr": "Alkohol",
+          "hu": "Alkohol",
+          "it": "Alcol",
+          "pt-BR": "Álcool",
+          "ro": "Alcool",
+          "el": "Αλκοόλ"
+        },
+        "phrase": {
+          "en": "Alcohol can irritate your gut and cause water retention, making bloating worse.",
+          "sr": "Alkohol može da iritira creva i izazove zadržavanje vode, pa je nadutost veća.",
+          "hu": "Az alkohol irritálhatja a beleidet és vízvisszatartást okozhat, ami rontja a puffadást.",
+          "it": "L’alcol può irritare l’intestino e causare ritenzione idrica, peggiorando il gonfiore.",
+          "pt-BR": "O álcool pode irritar o intestino e causar retenção de líquido, piorando o inchaço.",
+          "ro": "Alcoolul îți poate irita intestinul și poate provoca retenție de apă, agravând balonarea.",
+          "el": "Το αλκοόλ μπορεί να ερεθίσει το έντερο και να προκαλέσει κατακράτηση, χειροτερεύοντας το φούσκωμα."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620744428457594133/3.jpg"
+    },
+    {
+      "image": "images/source/7620744428457594133/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            519
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 620,
+        "numero": "03",
+        "titre": {
+          "en": "High-sugar juices",
+          "sr": "Sokovi puni šećera",
+          "hu": "Cukros gyümölcslevek",
+          "it": "Succhi molto zuccherati",
+          "pt-BR": "Sucos cheios de açúcar",
+          "ro": "Sucuri pline de zahăr",
+          "el": "Χυμοί με πολλή ζάχαρη"
+        },
+        "phrase": {
+          "en": "Too much sugar can ferment in your gut and cause bloating.",
+          "sr": "Previše šećera može da fermentiše u crevima i izazove nadutost.",
+          "hu": "A sok cukor erjedhet a beleidben és puffadást okozhat.",
+          "it": "Troppo zucchero può fermentare nell’intestino e causare gonfiore.",
+          "pt-BR": "Açúcar demais pode fermentar no intestino e causar inchaço.",
+          "ro": "Prea mult zahăr poate fermenta în intestin și provoca balonare.",
+          "el": "Η πολλή ζάχαρη μπορεί να ζυμωθεί στο έντερο και να φέρει φούσκωμα."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620744428457594133/4.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 760,
+        "numero": "04",
+        "titre": {
+          "en": "Sugary drinks you don’t track",
+          "sr": "Slatka pića koja ne pratiš",
+          "hu": "Édes italok, amiket nem számolsz",
+          "it": "Bevande dolci che non conti",
+          "pt-BR": "Bebidas doces que você não conta",
+          "ro": "Băuturi dulci pe care nu le numeri",
+          "el": "Γλυκά ποτά που δεν μετράς"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 880,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "calyra": {
+        "x": 160,
+        "y": 830,
+        "largeur": 760,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7620744428457594133/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            488
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 590,
+        "numero": "05",
+        "titre": {
+          "en": "Energy drinks",
+          "sr": "Energetska pića",
+          "hu": "Energiaitalok",
+          "it": "Energy drink",
+          "pt-BR": "Energéticos",
+          "ro": "Băuturi energizante",
+          "el": "Ενεργειακά ποτά"
+        },
+        "phrase": {
+          "en": "Often carbonated and high in caffeine, which can irritate your stomach.",
+          "sr": "Često su gazirana i puna kofeina, što može da iritira stomak.",
+          "hu": "Gyakran szénsavasak és sok bennük a koffein, ami irritálhatja a gyomrot.",
+          "it": "Spesso gassati e ricchi di caffeina, che può irritare lo stomaco.",
+          "pt-BR": "Muitas vezes têm gás e muita cafeína, o que pode irritar o estômago.",
+          "ro": "Adesea sunt acidulate și pline de cofeină, care îți poate irita stomacul.",
+          "el": "Συχνά είναι ανθρακούχα και με πολλή καφεΐνη, που μπορεί να ερεθίσει το στομάχι."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620744428457594133/5.jpg"
+    },
+    {
+      "image": "images/source/7620744428457594133/6.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            474
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 575,
+        "numero": "06",
+        "titre": {
+          "en": "Iced coffee",
+          "sr": "Ledena kafa",
+          "hu": "Jeges kávé",
+          "it": "Caffè freddo",
+          "pt-BR": "Café gelado",
+          "ro": "Cafea cu gheață",
+          "el": "Παγωμένος καφές"
+        },
+        "phrase": {
+          "en": "On an empty stomach, it can increase acidity and lead to digestive discomfort.",
+          "sr": "Na prazan stomak može da poveća kiselost i izazove nelagodnost pri varenju.",
+          "hu": "Éhgyomorra fokozhatja a savasságot és emésztési panaszokat okozhat.",
+          "it": "A stomaco vuoto può aumentare l’acidità e dare fastidi digestivi.",
+          "pt-BR": "Em jejum, pode aumentar a acidez e causar desconforto digestivo.",
+          "ro": "Pe stomacul gol poate crește aciditatea și provoca disconfort digestiv.",
+          "el": "Με άδειο στομάχι μπορεί να αυξήσει την οξύτητα και να φέρει δυσφορία."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620744428457594133/6.jpg"
+    }
+  ]
+}

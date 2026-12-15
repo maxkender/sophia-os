@@ -315,6 +315,30 @@ post parfait laisse un jour à zéro, et personne ne le voit. Toi, tu le vois.
   Puis poste une ligne dans #podz :
   `🤖 Podz à zéro aujourd'hui à 17 h : <podz> (<n> j de suite), relancés.`
   Personne à zéro : rien à poster.
+- **Un compte modèle jamais refait** (14/12, P115 : 11 comptes ajoutés aux labels
+  100 % podz n'avaient jamais été refaits, l'agent passant au suivant, les
+  écartant ou faisant des déclinaisons à la place) : un compte relevé depuis
+  plus de 2 jours, avec des posts prouvés à refaire, et aucun remake.
+  ```sql
+  with m as (
+    select pm.pod, pm.compte, min(pm.premier_releve_le) as ajoute_le,
+           count(*) filter (where pm.retenu and pm.vues >= public.podz_seuil_remake() and pm.ecarte is null) as prouves
+      from podz_posts_modeles pm join pods p on p.slug = pm.pod and p.actif
+     group by 1, 2),
+  r as (select x.pod, pm.compte, count(*) as refaits
+          from public.podz_posts_refaits() x
+          join podz_posts_modeles pm on pm.pod = x.pod and pm.tiktok_id = x.tiktok_id
+         group by 1, 2)
+  select m.pod, m.compte, (m.ajoute_le at time zone 'Europe/Paris')::date as ajoute_le, m.prouves
+    from m left join r using (pod, compte)
+   where coalesce(r.refaits, 0) = 0 and m.prouves > 0 and m.ajoute_le < now() - interval '2 days'
+   order by m.ajoute_le, m.pod;
+  ```
+  Un podz d'originaux sans besoin (`besoin_par_jour` = 0 dans `podz_remakes()`)
+  ne livre pas : pas de relance. Pour chaque autre ligne, envoie à la session du
+  podz (tableau des Repères) :
+  `🤖 Chef des podz : ton compte modèle @<compte> (ajouté le <date>, <n> posts prouvés) n'a jamais été refait. Il se refait à son rang dans « Posts prouvés à refaire » : relève ses slides, monte son gabarit aujourd'hui, ne saute et n'écarte aucun de ses posts (pods/ROUTINE.md, précisions du 14/12).`
+  Mets-le au point (ligne « Jamais refaits »), chaque matin où c'est vrai.
 - **Les PR « Bloqué : … »** des podz (une commande que leur session n'a pas
   pu lancer) : `gh api 'repos/maxkender/sophia-os/pulls?state=open&per_page=100'`,
   celles dont le titre commence par « Bloqué ». Mets-les au point avec la
@@ -391,6 +415,7 @@ post parfait laisse un jour à zéro, et personne ne le voit. Toi, tu le vois.
 • Remakes : alerte <podz> (<n> à refaire, ~<j> j, le podz va passer en full test) · … ; plus de remake : <podz> (full tests).
 • Besoin des originaux : <podz> <n>/j (<raison en quelques mots>) · …
 • À zéro hier : <podz> (<n> j de suite) · … — relancés à 17 h s'ils le restent.
+• Jamais refaits : @<compte> (<podz>, ajouté le <date>, <n> prouvés) · … — podz relancés.
 • Bloqués : <podz> « <commande> » → <lien de la PR>.
 • À surveiller : <podz> ne perce pas depuis 14 jours (répondez « pause » dans ce fil pour l'arrêter).
 ```

@@ -84,7 +84,7 @@ export type Bloc = {
   ombre?: boolean;
   /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
    *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter Display. */
-  police?: "livre" | "papier" | "cormorant" | "classique";
+  police?: "livre" | "papier" | "cormorant" | "classique" | "tiktok";
   /** Son contour sombre autour des lettres (« words for the feelings », 13/12) : largeur et flou en multiples de la taille. */
   contour?: { couleur: string; largeur: number; flou: number };
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
@@ -105,6 +105,10 @@ export type Bloc = {
   moyen?: boolean;
   /** Son gras (« **…** ») en Inter Display Medium plutôt que SemiBold (« Load Bearing Subjects », 15/12). */
   grasMoyen?: boolean;
+  /** Sa boîte TikTok derrière chaque ligne : `marge` (côtés), `haut` (au-dessus de la ligne de base), `bas`, `rayon`, en em. */
+  /** `police: "classique"` en Gelasio Medium (ses intertitres de la roadmap). */
+  classiqueMoyen?: boolean;
+  surligne?: { couleur: string; marge: number; haut: number; bas: number; rayon: number };
   /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
   capitales?: boolean;
   /** Ses listes à niveaux : une ligne qui commence par `marque` a sa puce (ou, `numero`, le mot suivant : « 1. »)
@@ -489,6 +493,8 @@ let moyen = false;
 let grasMoyen = false;
 /** Le serif gras de sa boîte de titre TikTok (« 5 YouTube videos… », 15/12) : Gelasio Bold à chiffres alignés. */
 let classique = false;
+let tiktok = false;
+let classiqueMoyen = false;
 let approcheTitre = 0;
 let approcheTexte = 0;
 function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
@@ -500,7 +506,9 @@ function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolea
   ctx.letterSpacing = `${serifTitre(m, titre) ? approcheTitre : approcheTexte}px`;
 }
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
-  if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : POLICE.classique}"`;
+  // Sa flèche « → » est fine (roadmap) : celle d'Inter Display, pas celle de TikTok Sans.
+  if (tiktok) return `${taille}px "${(m as { mot?: string }).mot === "→" ? POLICE.papier : m.gras ? POLICE.tiktokMoyen : POLICE.tiktok}"`;
+  if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : classiqueMoyen ? POLICE.classiqueMoyen : POLICE.classique}"`;
   const droit = m.gras ? (grasMoyen ? POLICE.papierMoyen : POLICE.papierGras) : moyen ? POLICE.papierMoyen : POLICE.papier;
   if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
   if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
@@ -689,6 +697,8 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
   moyen = b.moyen ?? false;
   grasMoyen = b.grasMoyen ?? false;
   classique = b.police === "classique";
+  tiktok = b.police === "tiktok";
+  classiqueMoyen = b.classiqueMoyen ?? false;
   approcheTexte = b.approche ?? 0;
   approcheTitre = b.approcheTitre ?? b.approche ?? 0;
   const couleur = b.couleur ?? "rgb(236,232,226)";
@@ -723,6 +733,20 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
       throw new Error(`${ou} : le texte ne tient pas (de ${Math.round(haut)} à ${Math.round(basBloc)}, limite ${limite}), même réduit à 85 %`);
     }
     if (k < 0.995 && !b.ajuste) console.warn(`  ${ou} : texte réduit à ${Math.round(k * 100)} %`);
+    // Sa boîte de texte TikTok, une par ligne (« The modern polymaths roadmap », 15/12), sous toutes ses lignes.
+    if (b.surligne) {
+      const S = b.surligne;
+      // Un seul tracé pour toutes les lignes : deux boîtes translucides qui se touchent ne s'additionnent pas.
+      ctx.fillStyle = S.couleur;
+      ctx.beginPath();
+      for (const [i, li] of lignes.entries()) {
+        const w = largeurMots(ctx, li.mots, li.taille, li.titre);
+        const x0 = b.align === "centre" ? b.x + (b.largeur - w) / 2 : b.x + (li.retrait ?? 0);
+        const yb = haut + asc0 + pos[i];
+        ctx.roundRect(x0 - S.marge * li.taille, yb - S.haut * li.taille, w + 2 * S.marge * li.taille, (S.haut + S.bas) * li.taille, S.rayon * li.taille);
+      }
+      ctx.fill("nonzero");
+    }
     for (const [i, li] of lignes.entries()) {
       let x = b.x + (li.retrait ?? 0);
       if (b.align === "centre") x = b.x + (b.largeur - largeurMots(ctx, li.mots, li.taille, li.titre)) / 2;

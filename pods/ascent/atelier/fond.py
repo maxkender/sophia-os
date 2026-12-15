@@ -40,6 +40,28 @@ for i, s in enumerate(post["slides"], start=1):
         s["fond"] = os.path.relpath(deja, racine)
         print(f"#{i} : déjà retouchée → {s['fond']}")
         continue
+    if "pile" in e:
+        # `pile` (roadmap, 15/12) : toutes ses slides sont la MÊME photo, ses textes posés à des places
+        # différentes. Sa photo propre : pixel par pixel, sa slide la plus sombre là où elles diffèrent (ses
+        # textes et ses boîtes sont plus clairs que sa photo), leur médiane ailleurs. `pile` : les zones
+        # [n, x, y, l, h] où le texte de sa slide n est plus SOMBRE que la photo (sa boîte blanche à lettres noires).
+        dossier = os.path.dirname(os.path.join(racine, s["image"]))
+        noms = sorted((f for f in os.listdir(dossier) if f.endswith(".jpg")), key=lambda f: int(f.split(".")[0]))
+        pile = np.stack([cv2.imread(os.path.join(dossier, f)).astype(np.int32) for f in noms])
+        lum = pile.sum(axis=3).astype(np.float64)
+        for n, x, y, l, h in e["pile"]:
+            lum[n - 1, y : y + h, x : x + l] = np.nan
+        ecart = np.nanmax(lum, axis=0) - np.nanmin(lum, axis=0)
+        plus_sombre = np.nanargmin(np.where(np.isnan(lum), np.inf, lum), axis=0)
+        sombre = np.take_along_axis(pile, plus_sombre[None, ..., None].repeat(3, axis=3), axis=0)[0]
+        mediane = np.median(pile, axis=0)
+        propre = np.where((ecart < e.get("seuil", 60))[..., None], mediane, sombre).astype(np.uint8)
+        fp = os.path.join(racine, s["image"].replace("images/source/", "images/fond/"))
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        cv2.imwrite(fp, propre, [cv2.IMWRITE_JPEG_QUALITY, 95])
+        s["fond"] = os.path.relpath(fp, racine)
+        print(f"#{i} : sa photo propre, tirée de ses {len(noms)} slides → {s['fond']}")
+        continue
     img = cv2.imread(os.path.join(racine, s["image"]))
     masque = np.zeros(img.shape[:2], np.uint8)
     for x, y, l, h, *propre in e.get("zones", []):

@@ -1,0 +1,514 @@
+{
+  "id": "sx-015",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7717388026493603111",
+    "vues": 52700,
+    "publie_le": "2026-12-09",
+    "accroche": "How to get glass skin (best products to do it)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7717388026493603111",
+  "titre": "best way to get glass skin and best products to do it 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7715338968330128141"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « best way to get glass skin and best products to do it » (52,7 k vues, 09/12), à son rang dans « Posts prouvés à refaire » (précisions du 14/12 : rien d'écarté). Sa structure est gardée : cinq étapes avec leur fréquence. Deux items enfreignent la règle Calyra « pas de médicament » et sont remplacés par deux des nôtres, déjà propres : « Azelaic acid twice a day » devient « Ice your face every morning » (la grille de glace de sx-014) et « Adapalene three times a week » devient « Drink 3L of water a day » (la grille de la gourde de sx-013). « Dr. Althea 345 » devient « Soothing cream » : ses textes de marque sont effacés sur le tube et la boîte. « Microneedling » est gardé avec son gros plan de la cartouche, sans marque (sa table aux sérums de marque n'est pas reprise). « Sunscreen » est gardé, ses marques effacées. Couverture : ses quatre visages, les cases du haut recadrées au-dessus de son titre. La slide de l'appli est en 4e : sa grille de repas, le téléphone de Calyra en haut à droite, le texte sans appli.",
+  "images": {
+    "images/source/7717388026493603111/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7717388026493603111",
+      "slide": 1
+    },
+    "images/source/7679482226156784929/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+      "slide": 2
+    },
+    "images/source/7704759396911287585/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+      "slide": 2
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7717388026493603111/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7717388026493603111",
+      "slide": 4
+    },
+    "images/source/7717388026493603111/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7717388026493603111",
+      "slide": 5
+    },
+    "images/source/7717388026493603111/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7717388026493603111",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7717388026493603111/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            59.99,
+            0
+          ],
+          "echelle": 0.7778
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            599.99,
+            0
+          ],
+          "echelle": 0.7778
+        },
+        {
+          "id": "tr-tshirt",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7717388026493603111/cellule-tshirt.jpg"
+        }
+      ],
+      "texte": "How to get glass skin\n(best products to do it)",
+      "reference": "images/source/7717388026493603111/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men: a mirror selfie in a navy shirt, a gym mirror selfie in a white t-shirt, sitting on a brick step with a coffee, standing in a doorway in a brown jacket",
+        "media_id": "cd56b132-6da8-4280-be84-21328420e1ae"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/1.jpg"
+    },
+    {
+      "image": "images/source/7679482226156784929/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "1. Ice your face every morning",
+      "reference": "images/source/7679482226156784929/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a glass bowl of ice cubes with a spoon on a marble counter, and a close-up of a man pressing an ice cube under his eye",
+        "media_id": "e46f8248-ec3b-4a5b-9d20-b6b28b5ff5c4"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/2.jpg"
+    },
+    {
+      "image": "images/source/7704759396911287585/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. Drink 3L of water a day",
+      "reference": "images/source/7704759396911287585/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a frosted reusable water bottle with time markings on white bed sheets and held in a hand outdoors",
+        "media_id": "b5d15af6-4bc9-4724-90e2-01af1fb519c7"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          600,
+          300,
+          400,
+          650
+        ],
+        "rotation": -3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "47f8948a-0d7f-452a-834e-0606a2961ca4"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/4.jpg"
+    },
+    {
+      "image": "images/source/7717388026493603111/4.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7717388026493603111/cellule-creme-1.jpg"
+        },
+        {
+          "id": "tr-propre",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7717388026493603111/cellule-creme-2.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "3. Soothing cream every day",
+      "reference": "images/source/7717388026493603111/4.jpg",
+      "banque": {
+        "legende": "four photo grid: a white tube of soothing cream and its white box on a soft white blanket",
+        "media_id": "bf239097-51da-4cb3-92b6-cc28b15a455f"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/5.jpg"
+    },
+    {
+      "image": "images/source/7717388026493603111/5.jpg",
+      "zones": [
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "tl-gros",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            80,
+            780
+          ],
+          "echelle": 0.72
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "4. Microneedling once a month",
+      "reference": "images/source/7717388026493603111/5.jpg",
+      "banque": {
+        "legende": "four photo grid: close-ups of a microneedling pen cartridge with fine needles against a soft blurred background",
+        "media_id": "60b3b3f7-3902-4575-b2b5-cce15003a59c"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/6.jpg"
+    },
+    {
+      "image": "images/source/7717388026493603111/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7717388026493603111/cellule-ecran-1.jpg"
+        },
+        {
+          "id": "tr-propre",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7717388026493603111/cellule-ecran-2.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "5. Sunscreen every morning",
+      "reference": "images/source/7717388026493603111/6.jpg",
+      "banque": {
+        "legende": "four photo grid: a white sunscreen tube and its box on grey bed sheets",
+        "media_id": "580fa360-84d5-40d2-8c5c-8ffba1a5c506"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-015/7.jpg"
+    }
+  ]
+}

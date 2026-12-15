@@ -1,0 +1,122 @@
+{
+ "id": "tg-102",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7718444481036487975",
+  "vues": 28100,
+  "publie_le": "2026-12-12",
+  "accroche": "5 disorders that can make someone seem heartless"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Disorders That Can Make Someone Seem Heartless », 28100 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 15b7e369, sans logo ni « pro tip ») et la slide Artura (tableau a-ophelie).",
+ "titre": {
+  "en": "5 Disorders That Can Make Someone Seem Heartless"
+ },
+ "legendes": {
+  "en": "#autism #ptsd #depression #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-102.jpg": "15b7e369-42bb-406c-925d-1d297b949f29",
+  "images/banque/a-ophelie.jpg": "1d822618-ae0b-4948-bfcd-d705f6d91e8b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic102-0.jpg",
+   "en": {
+    "titre": "5 Disorders That Can Make Someone Seem Heartless"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic102-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Autism Spectrum Disorder (ASD)",
+    "accroche": "",
+    "colonne": [
+     "¶ Autistic people may process social cues differently. They may:",
+     "Miss subtle facial expressions or tone.",
+     "Find unspoken emotional rules hard to read.",
+     "Need more time to process intense conversations.",
+     "Care a lot, but show it in other ways."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-102.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hunger Can Make Anyone Seem Cold",
+    "accroche": "",
+    "colonne": [
+     "¶ Skipped meals can leave people irritable, flat and distant.",
+     "A steady plate helps many people feel more like themselves.",
+     "I check what's on my plate with the calyra app, so i notice when i've gone too long without eating."
+    ],
+    "chute": "Be kind to yourself and to the people around you."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic102-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Post-Traumatic Stress Disorder (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ After trauma, the mind can shut feelings down to cope. It may look like:",
+     "Seeming numb or flat.",
+     "Avoiding closeness or hard conversations.",
+     "Going quiet when overwhelmed.",
+     "Finding it hard to show warmth you do feel."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-ophelie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Art Can Say What Words Can't",
+    "accroche": "",
+    "colonne": [
+     "¶ Some people have feelings they can't put into words.",
+     "Looking slowly at a painting is a gentle way to notice them.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic102-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Major Depressive Disorder",
+    "accroche": "",
+    "colonne": [
+     "¶ Depression doesn't always look like sadness. It can look like numbness and withdrawal. People may:",
+     "Pull away from friends and family.",
+     "Struggle to respond emotionally to others.",
+     "Become irritable or impatient.",
+     "Lack the energy to give emotional support."
+    ],
+    "chute": "Seeming cold is a symptom, not a lack of care."
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "tg-104",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7716697784660872481",
+  "vues": 75000,
+  "publie_le": "2026-12-07",
+  "accroche": "5 signs someone might be developing mood disorder"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Signs Someone Might Be Developing Mood Disorder », 75000 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 09c052ba, sans logo ni « pro tip ») et la slide Artura (tableau a-chevalier).",
+ "titre": {
+  "en": "5 Signs Someone Might Be Developing Mood Disorder"
+ },
+ "legendes": {
+  "en": "#mooddisorder #mentalhealth #bipolar #depression #psychology"
+ },
+ "banque": {
+  "images/banque/repas-104.jpg": "09c052ba-786a-45c3-aea6-0facbb435e64",
+  "images/banque/a-chevalier.jpg": "523ffc00-4b1c-4bac-a7b2-584d61f04028"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic104-0.jpg",
+   "en": {
+    "titre": "5 Signs Someone Might Be Developing Mood Disorder"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic104-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Experiencing Sudden Bursts of Energy",
+    "accroche": "",
+    "colonne": [
+     "¶ You occasionally feel unusually energetic, talkative or confident.",
+     "You may sleep very little.",
+     "Take on many projects at once.",
+     "Make decisions without thinking about the consequences."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-104.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Your Mood and Your Meals",
+    "accroche": "",
+    "colonne": [
+     "¶ Skipped meals and sugar crashes can swing your mood too.",
+     "Eating at regular times keeps your energy steadier.",
+     "I check what's on my plate with the calyra app, and note how i feel afterwards."
+    ],
+    "chute": "Meals don't cause mood disorders, but they can change how a day feels."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic104-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling Emotionally Disconnected",
+    "accroche": "",
+    "colonne": [
+     "¶ You begin feeling numb, empty or detached, even around people you care about.",
+     "You may struggle to feel excitement, affection or happiness."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-chevalier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Noticing How You Feel Early",
+    "accroche": "",
+    "colonne": [
+     "¶ Naming a feeling early makes it easier to handle.",
+     "Paintings can help: ask yourself what mood this one has.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic104-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Constantly Overthinking and Expecting the Worst",
+    "accroche": "",
+    "colonne": [
+     "¶ Your mind becomes consumed by negative thoughts, excessive worry or self-criticism.",
+     "You may imagine bad outcomes even when there's little reason to expect them."
+    ],
+    "chute": "These signs are not a diagnosis. If they worry you, talk to someone you trust or a professional."
+   }
+  }
+ ]
+}

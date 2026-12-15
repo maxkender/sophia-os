@@ -1,0 +1,118 @@
+{
+ "id": "tg-106",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7703855888930442529",
+  "vues": 555600,
+  "publie_le": "2026-11-03",
+  "accroche": "5 examples of dopamine chasing (a common part of adhd)"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Examples Of Dopamine Chasing (a common part of ADHD) », 555600 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 057c98e4, sans logo ni « pro tip ») et la slide Artura (tableau a-nuit-bleue).",
+ "titre": {
+  "en": "5 Examples Of Dopamine Chasing (a common part of ADHD)"
+ },
+ "legendes": {
+  "en": "#adhd #dopamine #bored #hobbies #brain"
+ },
+ "banque": {
+  "images/banque/repas-106.jpg": "057c98e4-c7ce-431b-9252-c5fa011bdb50",
+  "images/banque/a-nuit-bleue.jpg": "04d8273e-151e-4558-bc6b-acdfeffbb44a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic106-0.jpg",
+   "en": {
+    "titre": "5 Examples Of Dopamine Chasing (a common part of ADHD)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic106-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Craving Constant Entertainment",
+    "accroche": "",
+    "colonne": [
+     "Always needing music, podcasts, TV or background noise.",
+     "Struggling to sit in silence.",
+     "Watching TV while scrolling on your phone.",
+     "Finding ordinary activities painfully boring."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-106.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Snacking for a Quick Boost",
+    "accroche": "",
+    "colonne": [
+     "Reaching for sugary snacks when you're bored.",
+     "Eating while doing something else.",
+     "Feeling a crash a little later.",
+     "I look at what i snack on with the calyra app, and it shows me the pattern."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic106-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Starting New Hobbies but Never Finishing Them",
+    "accroche": "",
+    "colonne": [
+     "Getting obsessed with a new hobby overnight.",
+     "Buying all the equipment and supplies.",
+     "Losing interest as soon as the excitement wears off.",
+     "Moving on to the next exciting thing."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nuit-bleue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Slowing Down on Purpose",
+    "accroche": "",
+    "colonne": [
+     "The opposite of chasing is looking slowly.",
+     "One painting, five minutes, no scrolling, trains patience.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic106-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Constantly Checking Your Phone",
+    "accroche": "",
+    "colonne": [
+     "Picking it up every few minutes, even without notifications.",
+     "Scrolling videos and feeds for hours.",
+     "Switching between apps because one isn't stimulating enough.",
+     "Feeling restless when there's nothing new to look at."
+    ]
+   }
+  }
+ ]
+}

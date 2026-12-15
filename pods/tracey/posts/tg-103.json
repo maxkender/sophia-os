@@ -1,0 +1,122 @@
+{
+ "id": "tg-103",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7717733890911145255",
+  "vues": 44300,
+  "publie_le": "2026-12-10",
+  "accroche": "5 mental health disorders that can make it difficult to think"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Mental Health Disorders That Can Make It Difficult to Think », 44300 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 38d13088, sans logo ni « pro tip ») et la slide Artura (tableau a-nature-morte).",
+ "titre": {
+  "en": "5 Mental Health Disorders That Can Make It Difficult to Think"
+ },
+ "legendes": {
+  "en": "#mentalhealth #depression #anxiety #ptsd #brain"
+ },
+ "banque": {
+  "images/banque/repas-103.jpg": "38d13088-f607-47cb-a6d4-b6b7fa1d7bc0",
+  "images/banque/a-nature-morte.jpg": "be30dcac-29d9-485a-8396-2e4e38c456b1"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic103-0.jpg",
+   "en": {
+    "titre": "5 Mental Health Disorders That Can Make It Difficult to Think"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic103-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Depression",
+    "accroche": "",
+    "colonne": [
+     "¶ Depression is more than feeling sad. It can make thinking feel exhausting. Common signs:",
+     "Difficulty concentrating.",
+     "Forgetfulness and memory problems.",
+     "Slower thinking and processing.",
+     "Trouble making decisions."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-103.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Foggy Head and an Empty Plate",
+    "accroche": "",
+    "colonne": [
+     "¶ Skipping meals can make anyone feel foggy and slow.",
+     "Eating regularly gives your brain steady fuel to work with.",
+     "I look at my meals with the calyra app, to check i'm eating enough through the day."
+    ],
+    "chute": "Not a cure, just one small thing you can control."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic103-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Anxiety Disorders",
+    "accroche": "",
+    "colonne": [
+     "¶ Anxiety can keep the brain on constant alert, making it hard to focus. It can cause:",
+     "Racing thoughts.",
+     "Difficulty concentrating.",
+     "Overthinking simple situations.",
+     "Trouble remembering information."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nature-morte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Calm Place for a Busy Mind",
+    "accroche": "",
+    "colonne": [
+     "¶ A busy mind sometimes needs one quiet thing to look at.",
+     "Studying a single painting for a few minutes can slow your thoughts down.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic103-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Post-Traumatic Stress Disorder (PTSD)",
+    "accroche": "",
+    "colonne": [
+     "¶ PTSD can develop after experiencing or witnessing a traumatic event. Possible effects:",
+     "Difficulty focusing.",
+     "Intrusive memories.",
+     "Forgetfulness.",
+     "Feeling mentally disconnected."
+    ],
+    "chute": "If thinking feels hard for a long time, talking to a professional can help."
+   }
+  }
+ ]
+}

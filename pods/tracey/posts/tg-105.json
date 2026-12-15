@@ -1,0 +1,118 @@
+{
+ "id": "tg-105",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7708842442249817376",
+  "vues": 347900,
+  "publie_le": "2026-11-16",
+  "accroche": "5 unhealthy habits that could be trauma responses (part 2)"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Unhealthy Habits That Could Be Trauma Responses (Part 2) », 347900 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 0370970a, sans logo ni « pro tip ») et la slide Artura (tableau a-amandier).",
+ "titre": {
+  "en": "5 Unhealthy Habits That Could Be Trauma Responses (Part 2)"
+ },
+ "legendes": {
+  "en": "#trauma #traumaresponse #healing #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-105.jpg": "0370970a-f86c-4960-8ba7-488524d7d5fa",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic105-0.jpg",
+   "en": {
+    "titre": "5 Unhealthy Habits That Could Be Trauma Responses (Part 2)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic105-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Laughing When You're Uncomfortable or Hurt",
+    "accroche": "",
+    "colonne": [
+     "Laughing when someone insults you.",
+     "Making jokes about painful experiences.",
+     "Smiling when you're actually upset."
+    ],
+    "chute": "Possible trauma response: humour as a defence. You may have learned to hide pain because showing it wasn't safe."
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-105.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Forgetting to Eat, or Eating on Autopilot",
+    "accroche": "",
+    "colonne": [
+     "Skipping meals when you're stressed.",
+     "Eating fast, without noticing what or how much.",
+     "I look at my plate with the calyra app, to slow down and notice what i'm eating."
+    ],
+    "chute": "Possible trauma response: stress can drown out your body's signals."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic105-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Constantly Apologising",
+    "accroche": "",
+    "colonne": [
+     "Saying sorry even when you've done nothing wrong.",
+     "Feeling responsible for other people's emotions.",
+     "Feeling uncomfortable when someone is upset."
+    ],
+    "chute": "Possible trauma response: fawning. You may have learned that keeping everyone happy was the easiest way to avoid conflict."
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Letting Yourself Feel Slowly",
+    "accroche": "",
+    "colonne": [
+     "Looking at one painting, without a goal, is a gentle way to feel.",
+     "Notice what it brings up, and let it be.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic105-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling Guilty When You Rest",
+    "accroche": "",
+    "colonne": [
+     "Feeling like you're being lazy when you do nothing.",
+     "Struggling to enjoy free time.",
+     "Always needing to be productive."
+    ],
+    "chute": "Possible trauma response: a learned belief that your worth depends on what you do."
+   }
+  }
+ ]
+}

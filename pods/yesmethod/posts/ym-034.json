@@ -1,0 +1,876 @@
+{
+ "id": "ym-034",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7625216615205899542",
+  "vues": 141600,
+  "publie_le": "2026-04-05",
+  "accroche": "Things that are ok / not ok to eat on Easter Sunday"
+ },
+ "titre": {
+  "en": "Things that are ok to eat on Easter Sunday",
+  "hu": "Amit szabad megenni húsvétvasárnap",
+  "sr": "Šta je u redu jesti na Uskrs",
+  "it": "Cose che va bene mangiare a Pasqua",
+  "ro": "Ce e ok să mănânci de Paște",
+  "pt-BR": "O que pode comer no domingo de Páscoa",
+  "tr": "Paskalya Pazarı yenebilecekler"
+ },
+ "legendes": {
+  "en": "happy Easter, back to the deficit tomorrow 🐣\n\n#easter #caloriedeficit #weightloss #chocolate #funny",
+  "hu": "boldog húsvétot, holnap vissza a deficitbe 🐣\n\n#husvet #kaloriadeficit #fogyas #csoki #vicces",
+  "sr": "srećan Uskrs, sutra nazad u deficit 🐣\n\n#uskrs #kalorijskideficit #mrsavljenje #cokolada #smesno",
+  "it": "buona Pasqua, domani si torna in deficit 🐣\n\n#pasqua #deficitcalorico #dimagrire #cioccolato #divertente",
+  "ro": "Paște fericit, mâine înapoi în deficit 🐣\n\n#paste #deficitcaloric #slabire #ciocolata #amuzant",
+  "pt-BR": "feliz Páscoa, amanhã de volta ao déficit 🐣\n\n#pascoa #deficitcalorico #emagrecimento #chocolate #engracado",
+  "tr": "mutlu Paskalyalar, yarın açığa geri dönüş 🐣\n\n#paskalya #kaloriaçığı #zayıflama #çikolata #komik"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7597787722924821262"
+ },
+ "notes": "Post prouvé (règle du 9/12, précisée le 14/12 : rien ne s'écarte, un item qui enfreint une règle de l'appli se remplace par un des nôtres) : « Things that are ok / not ok to eat on Easter Sunday » (141,6 k, 05/04/2026). Remake SANS IA : ses 2 slides gardées, les boîtes de chocolat à marque floutées, ses titres et étiquettes repeints à son rose uni et réécrits dans chaque langue. Ses items à sous-entendu sexuel (l'œuf pour adulte et son jouet, « vibrating eggs », « the person that cooked the dinner », « your ex ») et le sachet de pâtes à marque sont remplacés par des nôtres, de vraies photos de la banque de l'OS : gâteau au chocolat, chocolat du partenaire, pâte à brownie crue, œufs crus, plaque de cookies, cake au chocolat. Slide Calyra en 2e, entre ses deux slides (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7625216615205899542/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625216615205899542",
+   "slide": 1
+  },
+  "images/source/7625216615205899542/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625216615205899542",
+   "slide": 2
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  },
+  "images/banque/gateau-chocolat.jpg": {
+   "source": "banque de l'OS",
+   "banque": "158da13a-5e8f-4d93-b731-8b0619b46815"
+  },
+  "images/banque/morceaux-chocolat.jpg": {
+   "source": "banque de l'OS",
+   "banque": "7a43fe53-9d76-4a8f-9692-af30ccdd438c"
+  },
+  "images/banque/pate-brownie.jpg": {
+   "source": "banque de l'OS",
+   "banque": "234af692-9d82-4ed4-a6b7-e83b2144e57e"
+  },
+  "images/banque/oeufs-crus.jpg": {
+   "source": "banque de l'OS",
+   "banque": "ba8ca7a1-2de8-4617-a77e-89c90b971df7"
+  },
+  "images/banque/plaque-cookies.jpg": {
+   "source": "banque de l'OS",
+   "banque": "1400edc0-55d2-4462-8e4b-1e9b294e88c5"
+  },
+  "images/banque/cake-chocolat.jpg": {
+   "source": "banque de l'OS",
+   "banque": "312a92b5-e27b-41f6-9095-9360b900ab81"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7625216615205899542/1.jpg",
+   "zones": [
+    {
+     "id": "et",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      30,
+      55,
+      1020,
+      180
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      30,
+      240,
+      330,
+      80
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      700,
+      250,
+      320,
+      60
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      360,
+      650,
+      390,
+      90
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      25,
+      770,
+      230,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      60,
+      815,
+      350,
+      385
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      425,
+      910,
+      305,
+      160
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      345,
+      1055,
+      465,
+      195
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      735,
+      1030,
+      340,
+      150
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      495,
+      350,
+      220,
+      300
+     ]
+    },
+    {
+     "id": "f1b",
+     "type": "flou",
+     "box": [
+      495,
+      350,
+      220,
+      300
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      785,
+      310,
+      225,
+      370
+     ]
+    },
+    {
+     "id": "f2b",
+     "type": "flou",
+     "box": [
+      785,
+      310,
+      225,
+      370
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      740,
+      745,
+      330,
+      275
+     ]
+    },
+    {
+     "id": "f3b",
+     "type": "flou",
+     "box": [
+      740,
+      745,
+      330,
+      275
+     ]
+    },
+    {
+     "id": "i1",
+     "type": "image",
+     "src": "images/banque/gateau-chocolat.jpg",
+     "box": [
+      70,
+      850,
+      300,
+      330
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "image",
+     "src": "images/banque/morceaux-chocolat.jpg",
+     "box": [
+      420,
+      1070,
+      330,
+      200
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      65,
+      1000,
+      165
+     ],
+     "taille": 80,
+     "pas": 1.0,
+     "largeur": 1060
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      30,
+      240,
+      330,
+      80
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 390
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      690,
+      255,
+      340,
+      50
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 400
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      350,
+      655,
+      410,
+      80
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 470
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      25,
+      770,
+      400,
+      60
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 460
+    },
+    {
+     "id": "e",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      410,
+      905,
+      340,
+      170
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 400
+    },
+    {
+     "id": "g",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      730,
+      1030,
+      350,
+      155
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 360
+    }
+   ],
+   "en": {
+    "t": "Things that are ok to eat\non Easter Sunday",
+    "a": "A dinner that\nrivals Christmas",
+    "b": "Chocolate eggs",
+    "c": "Chocolate before\nbrushing your teeth",
+    "d": "Chocolate cake for breakfast",
+    "e": "Your partner’s\nchocolate (sorry\nin advance)",
+    "g": "Your child’s egg\nhunt bounty whilst\nthe dinner cooks"
+   },
+   "hu": {
+    "t": "Amit szabad megenni\nhúsvétvasárnap",
+    "a": "Karácsonyi\nszintű ebéd",
+    "b": "Csokitojás",
+    "c": "Csoki\nfogmosás előtt",
+    "d": "Csokitorta reggelire",
+    "e": "A párod\ncsokija (előre\nis bocs)",
+    "g": "A gyerek\ntojászsákmánya,\namíg fő az ebéd"
+   },
+   "sr": {
+    "t": "Šta je u redu jesti\nna Uskrs",
+    "a": "Ručak dostojan\nBožića",
+    "b": "Čokoladna jaja",
+    "c": "Čokolada pre\npranja zuba",
+    "d": "Čokoladna torta za doručak",
+    "e": "Čokolada tvog\npartnera (izvini\nunapred)",
+    "g": "Plen deteta iz\nlova na jaja dok\nse ručak kuva"
+   },
+   "it": {
+    "t": "Cose che va bene\nmangiare a Pasqua",
+    "a": "Un pranzo che\nsfida il Natale",
+    "b": "Uova di cioccolato",
+    "c": "Cioccolato prima di\nlavarti i denti",
+    "d": "Torta al cioccolato a colazione",
+    "e": "Il cioccolato del\npartner (scusa\nin anticipo)",
+    "g": "Il bottino delle\nuova di tuo figlio\nprima di pranzo"
+   },
+   "ro": {
+    "t": "Ce e ok să mănânci\nde Paște",
+    "a": "O masă care\nîntrece Crăciunul",
+    "b": "Ouă de ciocolată",
+    "c": "Ciocolată înainte\nde spălatul pe dinți",
+    "d": "Tort de ciocolată la micul dejun",
+    "e": "Ciocolata\npartenerului (scuze\ndin timp)",
+    "g": "Ouăle găsite\nde copil, cât\nse gătește masa"
+   },
+   "pt-BR": {
+    "t": "O que pode comer no\ndomingo de Páscoa",
+    "a": "Um almoço à\naltura do Natal",
+    "b": "Ovos de chocolate",
+    "c": "Chocolate antes de\nescovar os dentes",
+    "d": "Bolo de chocolate no café",
+    "e": "O chocolate do\nmozão (desculpa\nadiantada)",
+    "g": "Os ovos que seu\nfilho achou, antes\ndo almoço"
+   },
+   "tr": {
+    "t": "Paskalya Pazarı\nyenebilecekler",
+    "a": "Yılbaşını aratmayan\nbir sofra",
+    "b": "Çikolata yumurtalar",
+    "c": "Dişleri fırçalamadan\nönce çikolata",
+    "d": "Kahvaltıda çikolatalı kek",
+    "e": "Sevgilinin\nçikolatası (şimdiden\nözür dilerim)",
+    "g": "Yemek pişerken\nçocuğunun\nyumurta ganimeti"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7625216615205899542/2.jpg",
+   "zones": [
+    {
+     "id": "et",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      30,
+      55,
+      1020,
+      180
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      20,
+      255,
+      600,
+      420
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      240,
+      655,
+      380,
+      125
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      470,
+      282,
+      380,
+      52
+     ],
+     "encre": true
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      705,
+      620,
+      295,
+      120
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      795,
+      728,
+      285,
+      365
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      495,
+      795,
+      265,
+      170
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      790,
+      330,
+      430
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      450,
+      955,
+      420,
+      330
+     ]
+    },
+    {
+     "id": "f1b",
+     "type": "flou",
+     "box": [
+      450,
+      955,
+      420,
+      330
+     ]
+    },
+    {
+     "id": "i1",
+     "type": "image",
+     "src": "images/banque/pate-brownie.jpg",
+     "box": [
+      30,
+      280,
+      200,
+      330
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "image",
+     "src": "images/banque/oeufs-crus.jpg",
+     "box": [
+      290,
+      380,
+      300,
+      260
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "image",
+     "src": "images/banque/plaque-cookies.jpg",
+     "box": [
+      810,
+      760,
+      240,
+      300
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "image",
+     "src": "images/banque/cake-chocolat.jpg",
+     "box": [
+      70,
+      800,
+      260,
+      330
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      65,
+      1000,
+      165
+     ],
+     "taille": 80,
+     "pas": 1.0,
+     "largeur": 1060
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      15,
+      628,
+      225,
+      90
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 260
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      235,
+      655,
+      400,
+      125
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 460
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      460,
+      285,
+      400,
+      50
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 460
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      700,
+      620,
+      310,
+      120
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 370
+    },
+    {
+     "id": "e",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      490,
+      790,
+      280,
+      175
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 340
+    },
+    {
+     "id": "g",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      40,
+      1140,
+      330,
+      70
+     ],
+     "taille": 38,
+     "pas": 0.98,
+     "largeur": 390
+    }
+   ],
+   "en": {
+    "t": "Things that are not ok to\neat on Easter Sunday",
+    "a": "Raw brownie\nbatter",
+    "b": "Raw eggs (still\ncan’t work out\nthe appeal)",
+    "c": "Easter egg wrapper",
+    "d": "A whole tray\nof cookies\nbefore lunch",
+    "e": "Easter eggs\nyou’ve devoured\nbefore today\n(I see you)",
+    "g": "The whole cake\nbefore dinner"
+   },
+   "hu": {
+    "t": "Amit nem szabad megenni\nhúsvétvasárnap",
+    "a": "Nyers\nbrownie-tészta",
+    "b": "Nyers tojás (még\nmindig nem értem,\nmi benne a jó)",
+    "c": "A tojás csomagolása",
+    "d": "Egy egész tálca\nkeksz ebéd\nelőtt",
+    "e": "Húsvéti tojások,\namiket már\nbefaltál ma előtt\n(látlak ám)",
+    "g": "Az egész süti\nebéd előtt"
+   },
+   "sr": {
+    "t": "Šta nije u redu jesti\nna Uskrs",
+    "a": "Sirovo testo\nza braunije",
+    "b": "Sirova jaja (i dalje\nne kapiram šta\nje tu dobro)",
+    "c": "Omot uskršnjeg jajeta",
+    "d": "Ceo pleh\nkolačića pre\nručka",
+    "e": "Uskršnja jaja\nkoja si smazala\npre danas\n(vidim te)",
+    "g": "Ceo kolač\npre ručka"
+   },
+   "it": {
+    "t": "Cose che non va bene\nmangiare a Pasqua",
+    "a": "Impasto crudo\ndei brownie",
+    "b": "Uova crude (ancora\nnon capisco cosa\nci sia di buono)",
+    "c": "L’involucro dell’uovo",
+    "d": "Una teglia intera\ndi biscotti prima\ndi pranzo",
+    "e": "Le uova di Pasqua\nche hai divorato\nprima di oggi\n(ti vedo)",
+    "g": "Il plumcake intero\nprima di pranzo"
+   },
+   "ro": {
+    "t": "Ce nu e ok să mănânci\nde Paște",
+    "a": "Aluat crud\nde brownie",
+    "b": "Ouă crude (tot\nnu înțeleg ce\nau bun)",
+    "c": "Ambalajul oului",
+    "d": "O tavă întreagă\nde fursecuri\nînainte de prânz",
+    "e": "Ouăle de Paște\npe care le-ai\ndevorat deja\n(te văd)",
+    "g": "Tot checul\nînainte de masă"
+   },
+   "pt-BR": {
+    "t": "O que não pode comer\nno domingo de Páscoa",
+    "a": "Massa crua\nde brownie",
+    "b": "Ovo cru (ainda\nnão entendi\na graça)",
+    "c": "O papel do ovo",
+    "d": "Uma forma inteira\nde cookies antes\ndo almoço",
+    "e": "Os ovos de Páscoa\nque você devorou\nantes de hoje\n(tô de olho)",
+    "g": "O bolo inteiro\nantes do almoço"
+   },
+   "tr": {
+    "t": "Paskalya Pazarı\nyenmeyecekler",
+    "a": "Çiğ brownie\nhamuru",
+    "b": "Çiğ yumurta (hâlâ\nneyi sevdiklerini\nanlamadım)",
+    "c": "Yumurtanın ambalajı",
+    "d": "Öğle yemeğinden\nönce bir tepsi\nkurabiye",
+    "e": "Bugünden önce\nmideye indirdiğin\nyumurtalar\n(görüyorum seni)",
+    "g": "Öğle yemeğinden\nönce bütün kek"
+   }
+  }
+ ]
+}

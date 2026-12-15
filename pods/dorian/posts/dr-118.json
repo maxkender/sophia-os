@@ -1,0 +1,200 @@
+{
+ "id": "dr-118",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7692086210554121492",
+  "vues": 22600,
+  "publie_le": "2026-10-02",
+  "accroche": "5 niche apps that will make you disgustingly smart"
+ },
+ "titre": {
+  "en": "5 niche apps that will make you disgustingly smart",
+  "de": "5 Nischen-Apps, die dich widerlich schlau machen",
+  "it": "5 app di nicchia che ti renderanno un genio",
+  "tr": "seni iğrenç derecede zeki yapacak 5 niş uygulama",
+  "pt-BR": "5 apps de nicho que vão te deixar inteligente demais"
+ },
+ "legendes": {
+  "en": "#niche #lockedin #smarttok #college",
+  "de": "#nische #lernen #wissen #studium",
+  "it": "#nicchia #studio #cultura #università",
+  "tr": "#niş #öğrenme #bilgi #üniversite",
+  "pt-BR": "#nicho #estudos #conhecimento #faculdade"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7441703012826909470"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche apps that will make you disgustingly smart », 22,6 k vues, 02/10) : sa liste d'applis (nom en titre, texte noir en paragraphes, image dessous). Wondering (2e) devient Sophia, téléphone « accueil » ; BeFreed et Brilliant, applis d'apprentissage concurrentes, deviennent Libby (livres empruntés à la bibliothèque) et Desmos (calculatrice graphique) ; Anki et Obsidian gardés. Pas de logo d'appli (nom seul) ; images Seedream sans logo ni personnage (son Flash devient des fiches, son portail Minecraft un portail d'obsidienne), le Penseur de Rodin déjà en banque. En, de, it, tr, pt-BR.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche apps that will make you disgustingly smart",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(save for later)"
+   },
+   "de": {
+    "titre": "5 Nischen-Apps, die dich widerlich schlau machen",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(für später speichern)"
+   },
+   "it": {
+    "titre": "5 app di nicchia che ti renderanno un genio",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(salvalo per dopo)"
+   },
+   "tr": {
+    "titre": "seni iğrenç derecede zeki yapacak 5 niş uygulama",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(sonra için kaydet)"
+   },
+   "pt-BR": {
+    "titre": "5 apps de nicho que vão te deixar inteligente demais",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(salva pra depois)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Libby",
+    "texte": "are you a book lover who can't afford all the books you want? me too :)\n\nlibby lets you borrow ebooks and audiobooks from your local library, right on your phone. you just need a library card.\n\nbeen using it for years. haven't bought a book since.",
+    "image": "images/chaines-couchant.jpg"
+   },
+   "de": {
+    "titre": "Libby",
+    "texte": "du liest gern, kannst dir aber nicht alle bücher leisten? same :)\n\nmit libby leihst du e-books und hörbücher aus deiner bibliothek direkt aufs handy. du brauchst nur einen bibliotheksausweis.\n\nnutze es seit jahren. seitdem kein buch mehr gekauft.",
+    "image": "images/chaines-couchant.jpg"
+   },
+   "it": {
+    "titre": "Libby",
+    "texte": "ami i libri ma non puoi permetterti tutti quelli che vuoi? anch'io :)\n\ncon libby prendi in prestito ebook e audiolibri dalla tua biblioteca, direttamente sul telefono. ti basta la tessera.\n\nlo uso da anni. da allora non ho più comprato un libro.",
+    "image": "images/chaines-couchant.jpg"
+   },
+   "tr": {
+    "titre": "Libby",
+    "texte": "kitap kurdusun ama istediğin her kitabı alamıyor musun? ben de :)\n\nlibby ile e-kitap ve sesli kitapları kütüphaneden doğrudan telefonuna ödünç alıyorsun. sadece kütüphane kartı lazım.\n\nyıllardır kullanıyorum. o günden beri kitap satın almadım.",
+    "image": "images/chaines-couchant.jpg"
+   },
+   "pt-BR": {
+    "titre": "Libby",
+    "texte": "ama livros mas não consegue comprar todos que quer? eu também :)\n\ncom o libby você pega e-books e audiolivros emprestados da sua biblioteca, direto no celular. só precisa da carteirinha.\n\nuso há anos. nunca mais comprei um livro.",
+    "image": "images/chaines-couchant.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Sophia",
+    "texte": "you know when you randomly think: \"wait, how the heck does that work?\"\n\nsophia has short lessons written by real professors: history, philosophy, science, economics.\n\n10 minutes a day, then a quiz so it actually sticks.",
+    "telephone": "accueil"
+   },
+   "de": {
+    "titre": "Sophia",
+    "texte": "kennst du das, wenn du plötzlich denkst: „moment, wie funktioniert das eigentlich?“\n\nsophia hat kurze lektionen von echten professoren: geschichte, philosophie, wissenschaft, wirtschaft.\n\n10 minuten am tag, dann ein quiz, damit es hängen bleibt.",
+    "telephone": "accueil"
+   },
+   "it": {
+    "titre": "Sophia",
+    "texte": "hai presente quando all'improvviso pensi: \"aspetta, ma come diavolo funziona?\"\n\nsophia ha lezioni brevi scritte da veri professori: storia, filosofia, scienze, economia.\n\n10 minuti al giorno, poi un quiz così ti resta davvero.",
+    "telephone": "accueil"
+   },
+   "tr": {
+    "titre": "Sophia",
+    "texte": "bazen aniden \"dur, bu nasıl çalışıyor ya?\" diye düşünürsün ya.\n\nsophia'da gerçek profesörlerin yazdığı kısa dersler var: tarih, felsefe, bilim, ekonomi.\n\ngünde 10 dakika, sonra akılda kalsın diye bir quiz.",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Sophia",
+    "texte": "sabe quando do nada você pensa: \"pera, como diabos isso funciona?\"\n\no sophia tem aulas curtas escritas por professores de verdade: história, filosofia, ciência, economia.\n\n10 minutos por dia, depois um quiz pra fixar de verdade.",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Desmos",
+    "texte": "the problem with math class is that you never see what an equation actually does.\n\ndesmos is a graphing calculator where you drag a slider and watch the curve move.\n\nyou stop memorising formulas and start seeing why they work.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "de": {
+    "titre": "Desmos",
+    "texte": "das problem am matheunterricht: du siehst nie, was eine gleichung eigentlich macht.\n\ndesmos ist ein grafikrechner, bei dem du einen regler ziehst und die kurve sich bewegt.\n\ndu lernst formeln nicht mehr auswendig, du siehst, warum sie stimmen.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "it": {
+    "titre": "Desmos",
+    "texte": "il problema delle lezioni di matematica è che non vedi mai cosa fa davvero un'equazione.\n\ndesmos è una calcolatrice grafica: trascini un cursore e guardi la curva muoversi.\n\nsmetti di imparare le formule a memoria e inizi a vedere perché funzionano.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "tr": {
+    "titre": "Desmos",
+    "texte": "matematik dersinin sorunu, bir denklemin aslında ne yaptığını hiç görmemen.\n\ndesmos bir grafik hesap makinesi: kaydırıcıyı çekiyorsun, eğri hareket ediyor.\n\nformülleri ezberlemeyi bırakıp neden işe yaradıklarını görmeye başlıyorsun.",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "pt-BR": {
+    "titre": "Desmos",
+    "texte": "o problema da aula de matemática é que você nunca vê o que uma equação faz de verdade.\n\no desmos é uma calculadora gráfica: você arrasta um controle e vê a curva se mexer.\n\nvocê para de decorar fórmulas e começa a ver por que elas funcionam.",
+    "image": "images/penseur-bronze.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Anki",
+    "texte": "learning something is easy.\n\nbut remembering it 1 week later gets pretty tricky.\n\nanki uses spaced repetition to help you fix it. it's a flashcard app, and a pretty good one that doesn't drown you in ads.",
+    "image": "images/fiches-memoire.jpg"
+   },
+   "de": {
+    "titre": "Anki",
+    "texte": "etwas zu lernen ist leicht.\n\nes eine woche später noch zu wissen, ist schwer.\n\nanki nutzt verteilte wiederholung, um genau das zu lösen. eine karteikarten-app, und zwar eine gute, die dich nicht mit werbung zuschüttet.",
+    "image": "images/fiches-memoire.jpg"
+   },
+   "it": {
+    "titre": "Anki",
+    "texte": "imparare qualcosa è facile.\n\nricordarlo una settimana dopo è un'altra storia.\n\nanki usa la ripetizione dilazionata per risolverlo. è un'app di flashcard, e pure buona, che non ti sommerge di pubblicità.",
+    "image": "images/fiches-memoire.jpg"
+   },
+   "tr": {
+    "titre": "Anki",
+    "texte": "bir şeyi öğrenmek kolay.\n\nama bir hafta sonra hâlâ hatırlamak zor.\n\nanki bunu aralıklı tekrarla çözüyor. bir bilgi kartı uygulaması, hem de seni reklama boğmayan iyi bir tane.",
+    "image": "images/fiches-memoire.jpg"
+   },
+   "pt-BR": {
+    "titre": "Anki",
+    "texte": "aprender algo é fácil.\n\nlembrar uma semana depois é que complica.\n\no anki usa repetição espaçada pra resolver isso. é um app de flashcards, e dos bons, que não te afoga em anúncio.",
+    "image": "images/fiches-memoire.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Obsidian",
+    "texte": "how can a note app make you any smarter?\n\ni know, it sounds dumb, but obsidian's pretty good. your notes stay on your own device and you can link them together.\n\nit's basically your own mini wikipedia.",
+    "image": "images/portail-obsidienne.jpg"
+   },
+   "de": {
+    "titre": "Obsidian",
+    "texte": "wie soll dich eine notiz-app klüger machen?\n\nklingt dumm, aber obsidian ist echt gut. deine notizen bleiben auf deinem gerät und du kannst sie miteinander verlinken.\n\nim grunde dein eigenes mini-wikipedia.",
+    "image": "images/portail-obsidienne.jpg"
+   },
+   "it": {
+    "titre": "Obsidian",
+    "texte": "come può un'app di note renderti più intelligente?\n\nlo so, sembra stupido, ma obsidian è davvero buona. le note restano sul tuo dispositivo e puoi collegarle tra loro.\n\nin pratica è la tua mini wikipedia.",
+    "image": "images/portail-obsidienne.jpg"
+   },
+   "tr": {
+    "titre": "Obsidian",
+    "texte": "bir not uygulaması seni nasıl daha zeki yapabilir?\n\nbiliyorum, saçma geliyor ama obsidian gerçekten iyi. notların kendi cihazında kalıyor ve onları birbirine bağlayabiliyorsun.\n\nkısacası kendi mini vikipedin.",
+    "image": "images/portail-obsidienne.jpg"
+   },
+   "pt-BR": {
+    "titre": "Obsidian",
+    "texte": "como um app de notas pode te deixar mais inteligente?\n\neu sei, parece bobo, mas o obsidian é muito bom. suas notas ficam no seu aparelho e dá pra ligar uma na outra.\n\né basicamente sua própria mini wikipédia.",
+    "image": "images/portail-obsidienne.jpg"
+   }
+  }
+ ]
+}

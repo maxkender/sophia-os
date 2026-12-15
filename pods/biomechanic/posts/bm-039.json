@@ -1,0 +1,603 @@
+{
+ "id": "bm-039",
+ "source": {
+  "url": "https://www.tiktok.com/@katana_959/photo/7712462930184277269",
+  "vues": 158400,
+  "publie_le": "2026-11-26",
+  "accroche": "Testosteronemaxxing (collage : coton, sport, cholestérol, steak, sans stress, lait cru et colostrum, soleil, sprint, sommeil, sans huiles de graines, combat)"
+ },
+ "titre": {
+  "en": "testosterone tierlist for optimal health",
+  "it": "tierlist del testosterone per la salute",
+  "hu": "tesztoszteron tierlist az egészségért",
+  "sr": "tierlista testosterona za zdravlje",
+  "ro": "tierlist testosteron pentru sănătate",
+  "de": "testosteron tierlist für deine gesundheit",
+  "tr": "sağlık için testosteron tier listesi"
+ },
+ "legendes": {
+  "en": "which habit are you fixing first? 🦍 #menshealth #health #biohacking #gym #sleep",
+  "it": "quale abitudine sistemi per prima? 🦍 #salute #biohacking #palestra #sonno #uomini",
+  "hu": "melyik szokáson javítasz először? 🦍 #férfiegészség #egészség #biohacking #edzés #alvás",
+  "sr": "koju naviku prvo menjaš? 🦍 #muškozdravlje #zdravlje #biohacking #teretana #san",
+  "ro": "ce obicei repari primul? 🦍 #sănătate #biohacking #sală #somn #bărbați",
+  "de": "welche gewohnheit änderst du zuerst? 🦍 #männergesundheit #gesundheit #biohacking #gym #schlaf",
+  "tr": "önce hangi alışkanlığını düzeltiyorsun? 🦍 #erkeksağlığı #sağlık #biohacking #spor #uyku"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 15/12 (pods/ROUTINE.md, précisions du 14/12 : rien ne s'écarte, hormones comprises) du post prouvé de @katana_959 7712462930184277269 (158,4 k vues, 26/11), 2e de la boîte. Son collage « Testosteronemaxxing » (sous-vêtements en coton, sport, cholestérol, steak, sans stress, lait cru et colostrum, soleil, sprint, sommeil, sans huiles de graines, combat) est refait au gabarit exact de @thebiomechanic, en tier list F→S d'habitudes de vie sourcées. Le lait cru et le colostrum ne sont pas repris (sécurité sanitaire), aucun complément ni dosage. `atelier/cli-livrer.ts` ne bloque plus le mot « testosterone » (14/12). Couverture hongroise « T-szint Tierlist » et serbe « Testosteron Tierlista » (les formes longues dépassaient 1000 px). Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 8, A tier) « Enough Food To Train On » : photo de repas de la banque recadrée sous le shaker de marque, sans logo, l'appli nommée une fois avec le mot appli, calories et protéines estimées. Faits : une semaine à 5 h de sommeil, testostérone diurne −10 à −15 % chez des hommes jeunes (Leproult & Van Cauter, JAMA 2011) ; ~300 kcal/j pendant 7 jours, testostérone −44 % chez des Marines (Berryman et al., Physiol Rep 2022) ; pas d'étude humaine solide liant huiles de graines et testostérone ; type de sous-vêtement sans lien avec la testostérone, 656 hommes (Mínguez-Alarcón et al., Hum Reprod 2018) ; vitamine D basse et testostérone plus basse, études observationnelles (Wehr et al., Clin Endocrinol 2010) ; hausse aiguë de la testostérone après exercices polyarticulaires lourds à repos courts (Kraemer & Ratamess, Sports Med 2005) ; perte de poids et hausse de la testostérone chez les hommes en surpoids (Corona et al., Eur J Endocrinol 2013, méta-analyse) ; libération nocturne liée au sommeil (Luboshitzky et al., J Clin Endocrinol Metab 2001). Rien de médical (aucun traitement, aucun complément), aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/stress.jpg",
+   "en": {
+    "lignes": [
+     "Testosterone Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Testosterone",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "T-szint Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Testosteron Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Testosteron",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Testosteron Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Testosteron Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-reveil.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Sleeping 5 Hours",
+    "paragraphes": [
+     "In a University of Chicago study, young men who slept 5 hours a night for one week had 10 to 15 % lower daytime testosterone.",
+     "The researchers compared it to 10 to 15 years of ageing. Protect your 7 to 9 hours."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Dormire 5 Ore",
+    "paragraphes": [
+     "In uno studio dell'Università di Chicago, i giovani uomini che hanno dormito 5 ore a notte per una settimana avevano il testosterone diurno più basso del 10-15 %.",
+     "I ricercatori l'hanno paragonato a 10-15 anni di invecchiamento. Proteggi le tue 7-9 ore."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "5 Óra Alvás",
+    "paragraphes": [
+     "Egy Chicagói Egyetemen végzett vizsgálatban azoknál a fiatal férfiaknál, akik egy hétig éjjelente 5 órát aludtak, 10-15 %-kal alacsonyabb volt a nappali tesztoszteronszint.",
+     "A kutatók ezt 10-15 év öregedéshez hasonlították. Védd a 7-9 órádat."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Spavanje 5 Sati",
+    "paragraphes": [
+     "U studiji Univerziteta u Čikagu, mladi muškarci koji su nedelju dana spavali 5 sati noću imali su 10 do 15 % niži dnevni testosteron.",
+     "Istraživači su to uporedili sa 10 do 15 godina starenja. Čuvaj svojih 7 do 9 sati."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Somn de 5 Ore",
+    "paragraphes": [
+     "Într-un studiu al Universității din Chicago, bărbații tineri care au dormit 5 ore pe noapte timp de o săptămână au avut testosteronul din timpul zilei cu 10-15 % mai mic.",
+     "Cercetătorii l-au comparat cu 10-15 ani de îmbătrânire. Păstrează-ți cele 7-9 ore."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "5 Stunden Schlaf",
+    "paragraphes": [
+     "In einer Studie der University of Chicago hatten junge Männer, die eine Woche lang 5 Stunden pro Nacht schliefen, tagsüber 10 bis 15 % weniger Testosteron.",
+     "Die Forscher verglichen das mit 10 bis 15 Jahren Altern. Schütz deine 7 bis 9 Stunden."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "5 Saat Uyku",
+    "paragraphes": [
+     "Chicago Üniversitesi'nin bir çalışmasında bir hafta boyunca gecede 5 saat uyuyan genç erkeklerin gündüz testosteronu %10-15 daha düşüktü.",
+     "Araştırmacılar bunu 10-15 yıllık yaşlanmaya benzetti. 7-9 saatini koru."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-salade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Crash Dieting",
+    "paragraphes": [
+     "In a study of US Marines eating about 300 calories a day for 7 days, testosterone dropped by 44 %.",
+     "Under-eating hits your hormones hard. Lose fat slowly instead."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Diete Drastiche",
+    "paragraphes": [
+     "In uno studio su Marines americani che mangiavano circa 300 calorie al giorno per 7 giorni, il testosterone è sceso del 44 %.",
+     "Mangiare troppo poco colpisce duro gli ormoni. Perdi grasso lentamente."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Villámdiéták",
+    "paragraphes": [
+     "Egy vizsgálatban amerikai tengerészgyalogosoknál, akik 7 napig napi kb. 300 kalóriát ettek, 44 %-kal esett a tesztoszteron.",
+     "Az alulevés erősen megviseli a hormonjaidat. Inkább lassan adj le zsírt."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Drastične Dijete",
+    "paragraphes": [
+     "U studiji na američkim marincima koji su 7 dana jeli oko 300 kalorija dnevno, testosteron je pao za 44 %.",
+     "Premalo hrane jako udara na hormone. Bolje skidaj masnoću polako."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Dietele Drastice",
+    "paragraphes": [
+     "Într-un studiu pe pușcași marini americani care au mâncat cam 300 de calorii pe zi timp de 7 zile, testosteronul a scăzut cu 44 %.",
+     "Să mănânci prea puțin îți lovește tare hormonii. Mai bine slăbește încet."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Crash-Diäten",
+    "paragraphes": [
+     "In einer Studie mit US-Marines, die 7 Tage lang etwa 300 Kalorien am Tag aßen, sank das Testosteron um 44 %.",
+     "Zu wenig essen trifft deine Hormone hart. Bau Fett lieber langsam ab."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Şok Diyetler",
+    "paragraphes": [
+     "7 gün boyunca günde yaklaşık 300 kalori yiyen ABD'li deniz piyadeleriyle yapılan bir çalışmada testosteron %44 düştü.",
+     "Çok az yemek hormonlarını ağır vurur. Yağı yavaş ver."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-huile.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Cutting Out All Seed Oils",
+    "paragraphes": [
+     "There's no good human study showing that cooking oils like sunflower or rapeseed lower testosterone.",
+     "Eat less fried food for other reasons, but don't fear the oil in your salad."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Eliminare Tutti gli Oli di Semi",
+    "paragraphes": [
+     "Non c'è nessuno studio serio sull'uomo che mostri che oli come quello di girasole o di colza abbassino il testosterone.",
+     "Mangia meno fritti per altri motivi, ma non temere l'olio nell'insalata."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Az Összes Magolaj Elhagyása",
+    "paragraphes": [
+     "Nincs olyan jó, embereken végzett vizsgálat, amely szerint az étolajok, például a napraforgó- vagy repceolaj, csökkentenék a tesztoszteront.",
+     "Egyél kevesebb sült ételt más okokból, de a salátádban lévő olajtól ne félj."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Izbacivanje Ulja od Semenki",
+    "paragraphes": [
+     "Ne postoji dobra studija na ljudima koja pokazuje da ulja poput suncokretovog ili repičinog snižavaju testosteron.",
+     "Jedi manje pržene hrane iz drugih razloga, ali se ne plaši ulja u salati."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Fără Uleiuri din Semințe",
+    "paragraphes": [
+     "Nu există niciun studiu bun pe oameni care să arate că uleiuri ca cel de floarea-soarelui sau de rapiță scad testosteronul.",
+     "Mănâncă mai puține prăjeli din alte motive, dar nu te teme de uleiul din salată."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Alle Samenöle Streichen",
+    "paragraphes": [
+     "Es gibt keine gute Studie am Menschen, die zeigt, dass Öle wie Sonnenblumen- oder Rapsöl das Testosteron senken.",
+     "Iss aus anderen Gründen weniger Frittiertes, aber hab keine Angst vor dem Öl im Salat."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Tüm Tohum Yağlarını Bırakmak",
+    "paragraphes": [
+     "Ayçiçek ya da kanola gibi yağların testosteronu düşürdüğünü gösteren iyi bir insan çalışması yok.",
+     "Başka sebeplerle daha az kızartma ye ama salatandaki yağdan korkma."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-linge.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Boxers Over Briefs",
+    "paragraphes": [
+     "A Harvard study of 656 men found no link between the type of underwear they wore and their testosterone.",
+     "Wear whatever feels comfortable."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Boxer al Posto degli Slip",
+    "paragraphes": [
+     "Uno studio di Harvard su 656 uomini non ha trovato alcun legame tra il tipo di biancheria e il loro testosterone.",
+     "Indossa quello che ti è comodo."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Boxeralsó Slip Helyett",
+    "paragraphes": [
+     "Egy 656 férfival végzett harvardi vizsgálat nem talált összefüggést a viselt alsónemű és a tesztoszteronszint között.",
+     "Hordd azt, ami kényelmes."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Bokserice Umesto Slipova",
+    "paragraphes": [
+     "Harvardova studija na 656 muškaraca nije našla vezu između vrste donjeg veša i njihovog testosterona.",
+     "Nosi ono što ti je udobno."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Boxeri în Loc de Slipi",
+    "paragraphes": [
+     "Un studiu Harvard pe 656 de bărbați nu a găsit nicio legătură între tipul de lenjerie și testosteronul lor.",
+     "Poartă ce ți se pare comod."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Boxershorts Statt Slips",
+    "paragraphes": [
+     "Eine Harvard-Studie mit 656 Männern fand keinen Zusammenhang zwischen der Art ihrer Unterwäsche und ihrem Testosteron.",
+     "Trag, was bequem ist."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Slip Yerine Boxer",
+    "paragraphes": [
+     "Harvard'ın 656 erkekle yaptığı bir çalışma, giyilen iç çamaşırı türü ile testosteron arasında bir bağlantı bulmadı.",
+     "Rahat olanı giy."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-soleil.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Time In The Sun",
+    "paragraphes": [
+     "Your skin makes vitamin D in sunlight, and in observational studies men with low vitamin D tended to have lower testosterone.",
+     "Get daylight on your skin most days, without burning."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Tempo al Sole",
+    "paragraphes": [
+     "La pelle produce vitamina D con la luce del sole, e negli studi osservazionali gli uomini con poca vitamina D tendevano ad avere meno testosterone.",
+     "Prendi luce del giorno sulla pelle quasi ogni giorno, senza scottarti."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Idő a Napon",
+    "paragraphes": [
+     "A bőröd napfényből D-vitamint termel, és megfigyeléses vizsgálatokban az alacsony D-vitamin-szintű férfiaknak általában alacsonyabb volt a tesztoszteronjuk.",
+     "A legtöbb nap érje napfény a bőrödet, leégés nélkül."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Vreme na Suncu",
+    "paragraphes": [
+     "Koža pravi vitamin D na suncu, a u opservacionim studijama muškarci sa niskim vitaminom D obično su imali niži testosteron.",
+     "Većinu dana izloži kožu dnevnoj svetlosti, bez izgorevanja."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Timp la Soare",
+    "paragraphes": [
+     "Pielea produce vitamina D la soare, iar în studiile observaționale bărbații cu vitamina D scăzută tindeau să aibă testosteronul mai mic.",
+     "Lasă lumina zilei pe piele în majoritatea zilelor, fără să te arzi."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Zeit In Der Sonne",
+    "paragraphes": [
+     "Deine Haut bildet im Sonnenlicht Vitamin D, und in Beobachtungsstudien hatten Männer mit wenig Vitamin D tendenziell weniger Testosteron.",
+     "Hol dir an den meisten Tagen Tageslicht auf die Haut, ohne Sonnenbrand."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Güneşte Vakit",
+    "paragraphes": [
+     "Cildin güneşte D vitamini üretir ve gözlemsel çalışmalarda D vitamini düşük olan erkeklerin testosteronu genelde daha düşüktü.",
+     "Çoğu gün cildine gün ışığı değsin, yanmadan."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-muscu.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Lifting Heavy",
+    "paragraphes": [
+     "Heavy compound lifts with short rests trigger a clear, short-lived rise in testosterone after the session.",
+     "More importantly, they build muscle, which keeps working for you all day."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Sollevare Pesi Pesanti",
+    "paragraphes": [
+     "Gli esercizi multiarticolari pesanti con recuperi brevi provocano un aumento chiaro e breve del testosterone dopo la seduta.",
+     "Soprattutto costruiscono muscolo, che continua a lavorare per te tutto il giorno."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Nehéz Súlyok",
+    "paragraphes": [
+     "A rövid pihenőkkel végzett nehéz, összetett gyakorlatok edzés után egyértelmű, rövid ideig tartó tesztoszteron-emelkedést okoznak.",
+     "Ami még fontosabb, izmot építenek, amely egész nap dolgozik neked."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Dizanje Teških Tegova",
+    "paragraphes": [
+     "Teške složene vežbe sa kratkim odmorima izazivaju jasan, kratkotrajan rast testosterona posle treninga.",
+     "Još važnije, grade mišiće koji rade za tebe ceo dan."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Greutăți Mari",
+    "paragraphes": [
+     "Exercițiile compuse grele, cu pauze scurte, provoacă o creștere clară și de scurtă durată a testosteronului după antrenament.",
+     "Mai important, construiesc mușchi, care lucrează pentru tine toată ziua."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Schwer Heben",
+    "paragraphes": [
+     "Schwere Grundübungen mit kurzen Pausen lösen nach dem Training einen deutlichen, kurzen Testosteronanstieg aus.",
+     "Noch wichtiger: Sie bauen Muskeln auf, die den ganzen Tag für dich arbeiten."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Ağır Kaldırmak",
+    "paragraphes": [
+     "Kısa dinlenmeli ağır bileşik hareketler, antrenmandan sonra testosteronda belirgin ve kısa süreli bir artışa yol açar.",
+     "Daha önemlisi, gün boyu senin için çalışan kas yapar."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/ts-steak.jpg",
+   "cadrage": {
+    "y": 1.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Enough Food To Train On",
+    "paragraphes": [
+     "Men carrying extra fat usually see their testosterone rise as they slim down, as long as they still eat enough.",
+     "I log my meals with the Calyra app: it estimates around 2,500 kcal and 150 g of protein on training days, so I lose fat without under-eating."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Abbastanza Cibo per Allenarsi",
+    "paragraphes": [
+     "Gli uomini con grasso in eccesso di solito vedono salire il testosterone mentre dimagriscono, purché mangino ancora abbastanza.",
+     "Registro i pasti con l'app Calyra: stima circa 2.500 kcal e 150 g di proteine nei giorni di allenamento, così perdo grasso senza mangiare troppo poco."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Elég Étel az Edzéshez",
+    "paragraphes": [
+     "A felesleges zsírt hordozó férfiaknál fogyás közben általában emelkedik a tesztoszteron, ha közben továbbra is eleget esznek.",
+     "A Calyra alkalmazással rögzítem az étkezéseimet: edzésnapokon kb. 2500 kcal-ra és 150 g fehérjére becsüli, így alulevés nélkül adok le zsírt."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Dovoljno Hrane za Trening",
+    "paragraphes": [
+     "Muškarcima sa viškom masnoće testosteron obično raste dok mršave, sve dok i dalje jedu dovoljno.",
+     "Beležim obroke aplikacijom Calyra: proceni oko 2.500 kcal i 150 g proteina u danima treninga, pa gubim masnoću bez gladovanja."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Destulă Mâncare pentru Antrenament",
+    "paragraphes": [
+     "Bărbații cu grăsime în plus văd de obicei cum le crește testosteronul pe măsură ce slăbesc, atâta timp cât mănâncă în continuare destul.",
+     "Îmi notez mesele cu aplicația Calyra: estimează cam 2.500 kcal și 150 g de proteine în zilele de antrenament, așa slăbesc fără să mănânc prea puțin."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Genug Essen Fürs Training",
+    "paragraphes": [
+     "Bei Männern mit überschüssigem Fett steigt das Testosteron beim Abnehmen meist an, solange sie weiter genug essen.",
+     "Ich erfasse meine Mahlzeiten mit der Calyra-App: Sie schätzt an Trainingstagen rund 2.500 kcal und 150 g Eiweiß, so baue ich Fett ab, ohne zu wenig zu essen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Antrenman İçin Yeterli Yemek",
+    "paragraphes": [
+     "Fazla yağı olan erkeklerin testosteronu, yeterince yemeye devam ettikleri sürece zayıfladıkça genellikle yükselir.",
+     "Öğünlerimi Calyra uygulamasıyla kaydederim: antrenman günlerinde yaklaşık 2.500 kcal ve 150 g protein tahmin eder, böylece az yemeden yağ veririm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ts-sommeil.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "7 To 9 Hours Every Night",
+    "paragraphes": [
+     "Most of your daily testosterone is released while you sleep, rising through the night and peaking in the morning.",
+     "A regular bedtime is the cheapest hormone habit there is."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Dormire 7-9 Ore Ogni Notte",
+    "paragraphes": [
+     "La maggior parte del testosterone quotidiano viene rilasciata mentre dormi: sale durante la notte e raggiunge il picco al mattino.",
+     "Un orario regolare per andare a letto è l'abitudine ormonale più economica che ci sia."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Minden Éjjel 7-9 Óra",
+    "paragraphes": [
+     "A napi tesztoszteron nagy része alvás közben szabadul fel: éjszaka emelkedik, és reggel tetőzik.",
+     "A rendszeres lefekvési idő a legolcsóbb hormonbarát szokás."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "7 do 9 Sati Svake Noći",
+    "paragraphes": [
+     "Najveći deo dnevnog testosterona oslobađa se dok spavaš: raste tokom noći i dostiže vrhunac ujutru.",
+     "Redovno vreme odlaska na spavanje je najjeftinija hormonska navika."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "7-9 Ore în Fiecare Noapte",
+    "paragraphes": [
+     "Cea mai mare parte din testosteronul zilnic se eliberează în timp ce dormi: crește peste noapte și atinge vârful dimineața.",
+     "O oră fixă de culcare e cel mai ieftin obicei pentru hormoni."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Jede Nacht 7 Bis 9 Stunden",
+    "paragraphes": [
+     "Der Großteil deines täglichen Testosterons wird im Schlaf ausgeschüttet: Es steigt über die Nacht und erreicht morgens seinen Höchststand.",
+     "Eine feste Schlafenszeit ist die günstigste Hormon-Gewohnheit überhaupt."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Her Gece 7-9 Saat",
+    "paragraphes": [
+     "Günlük testosteronunun çoğu uyurken salınır: gece boyunca yükselir ve sabah zirve yapar.",
+     "Düzenli bir yatma saati, var olan en ucuz hormon alışkanlığıdır."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/ts-reveil.jpg": "b6b0e375-d19c-495a-88ff-c72e370406ed",
+  "images/banque/ts-salade.jpg": "9bdb4175-2f43-4337-8bff-4460d70d46fe",
+  "images/banque/ts-huile.jpg": "5802c783-3207-4a13-b4bd-cb629a86faaa",
+  "images/banque/ts-linge.jpg": "b6362a28-8972-4f77-b49f-3c6660981c0b",
+  "images/banque/ts-soleil.jpg": "3da6b9dd-98fa-4e51-8432-42bf02310fe7",
+  "images/banque/ts-muscu.jpg": "1428de3e-f69e-46ff-9335-985c52bf2bac",
+  "images/banque/ts-steak.jpg": "202bca05-d925-4973-a49f-78226467df49",
+  "images/banque/ts-sommeil.jpg": "8d21ae9a-dc94-4ab9-9b7d-09755f141a00"
+ }
+}

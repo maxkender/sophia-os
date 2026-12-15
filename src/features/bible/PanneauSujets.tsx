@@ -8,10 +8,13 @@
  *
  * 08/12 (Max) : « Améliorer la recherche » sur chaque sujet : l'admin dit ce qu'il faut changer, le sujet repart en
  * nouvelle version avec le bilan de la précédente (comptes validés, refusés, déjà proposés).
+ *
+ * 14/12 (Max) : « voir le résultat des recherches libres ». « Voir les N cartes » sur un sujet (libre ou donné) ne
+ * montre, dans l'onglet, que les cartes de cette recherche ; les derniers sujets rendus vont jusqu'à 20.
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { Play, Plus, RefreshCw, X } from "lucide-react";
+import { Eye, Play, Plus, RefreshCw, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
@@ -27,11 +30,20 @@ const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: nu
 const dollars = (n: number): string => `${n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} $`;
 const CHAMP = "h-8 rounded-lg border border-stone-200 bg-white px-2.5 text-xs text-stone-900 outline-none placeholder:text-stone-400 focus:border-stone-400 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100";
 
-function LigneSujet({ s, onAnnuler, onAmeliorer, occupe }: { s: SujetRecherche; onAnnuler?: () => void; onAmeliorer: () => void; occupe: boolean }) {
+/** Combien de sujets rendus le panneau garde sous la main (les plus récents). */
+export const SUJETS_RENDUS_MAX = 20;
+
+function LigneSujet({ s, onAnnuler, onAmeliorer, occupe, onVoirCartes, vu }: {
+  s: SujetRecherche; onAnnuler?: () => void; onAmeliorer: () => void; occupe: boolean;
+  /** 14/12 : ne montrer que les cartes de ce sujet dans l'onglet (absent : pas de bouton). */
+  onVoirCartes?: (s: SujetRecherche) => void;
+  /** Ses cartes sont celles affichées. */
+  vu?: boolean;
+}) {
   const [ouvert, setOuvert] = React.useState(false);
   const detail = s.statut === "fait" ? s.compteRendu : s.consigne;
   return (
-    <li className="rounded-lg border border-stone-200/80 bg-white px-3 py-2 dark:border-stone-800 dark:bg-stone-900" data-sujet={s.id}>
+    <li className={cn("rounded-lg border bg-white px-3 py-2 dark:bg-stone-900", vu ? "border-sky-400 ring-1 ring-sky-200 dark:border-sky-700 dark:ring-sky-900" : "border-stone-200/80 dark:border-stone-800")} data-sujet={s.id}>
       <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
         <span className={cn(
           "rounded-full px-1.5 py-px text-[10px] font-medium ring-1",
@@ -44,6 +56,11 @@ function LigneSujet({ s, onAnnuler, onAmeliorer, occupe }: { s: SujetRecherche; 
           {s.langues.length > 0 ? s.langues.join(", ") : "toutes langues"}{s.labelNom ? ` · pour ${s.labelNom}` : ""} · {dollars(s.depenseUsd)} sur {dollars(s.budgetUsd)} · {s.cartes} carte{s.cartes > 1 ? "s" : ""} sur {s.cartesMax}
         </span>
         <span className="ml-auto flex gap-2">
+          {onVoirCartes && s.cartes > 0 && (
+            <button type="button" aria-pressed={Boolean(vu)} className={cn("inline-flex items-center gap-0.5 text-[11px] font-medium underline-offset-2 hover:underline", vu ? "text-sky-700 dark:text-sky-300" : "text-stone-800 dark:text-stone-100")} onClick={() => onVoirCartes(s)}>
+              <Eye className="size-3" aria-hidden />{vu ? "Cartes affichées" : `Voir ${s.cartes === 1 ? "la carte" : `les ${s.cartes} cartes`}`}
+            </button>
+          )}
           {detail && <button type="button" className="text-[11px] text-stone-500 underline-offset-2 hover:underline" onClick={() => setOuvert((o) => !o)}>{ouvert ? "Replier" : s.statut === "fait" ? "Compte rendu" : "Consigne"}</button>}
           <button type="button" disabled={occupe} className="inline-flex items-center gap-0.5 text-[11px] text-stone-700 underline-offset-2 hover:underline disabled:opacity-50 dark:text-stone-200" onClick={onAmeliorer}>
             <RefreshCw className="size-3" aria-hidden />Améliorer la recherche
@@ -104,7 +121,12 @@ function DialogueAmeliorer({ s, onFermer, onRelancer }: { s: SujetRecherche | nu
   );
 }
 
-export function PanneauSujets() {
+export function PanneauSujets({ onVoirCartes, sujetVu }: {
+  /** 14/12 : « Voir les N cartes » d'un sujet ; un second clic sur le sujet affiché le referme. */
+  onVoirCartes?: (s: SujetRecherche | null) => void;
+  /** L'id du sujet dont les cartes sont affichées. */
+  sujetVu?: string | null;
+} = {}) {
   const qc = useQueryClient();
   const sujets = useQuery({ queryKey: ["eclaireurs", "sujets"], queryFn: lireSujets });
   const budget = useQuery({ queryKey: ["eclaireurs", "budget"], queryFn: lireBudgetEclaireurs });
@@ -122,7 +144,8 @@ export function PanneauSujets() {
     return () => window.clearInterval(t);
   }, []);
 
-  const { ouverts, rendus } = rangerSujets(sujets.data ?? []);
+  const { ouverts, rendus } = rangerSujets(sujets.data ?? [], SUJETS_RENDUS_MAX);
+  const voir = onVoirCartes ? (s: SujetRecherche) => onVoirCartes(s.id === sujetVu ? null : s) : undefined;
   const engage = engageUsd(ouverts);
   const faire = async (action: () => Promise<void>) => {
     setOccupe(true);
@@ -214,7 +237,7 @@ export function PanneauSujets() {
       {ouverts.length > 0 && (
         <ul className="space-y-1.5" data-testid="sujets-ouverts">
           {ouverts.map((s) => (
-            <LigneSujet key={s.id} s={s} occupe={occupe} onAmeliorer={() => setAAmeliorer(s)} onAnnuler={() => {
+            <LigneSujet key={s.id} s={s} occupe={occupe} onVoirCartes={voir} vu={s.id === sujetVu} onAmeliorer={() => setAAmeliorer(s)} onAnnuler={() => {
               if (window.confirm(`Annuler le sujet « ${s.sujet} » ?${s.statut === "pris" ? ` ${s.agent} s'arrêtera à sa prochaine étape ; ses cartes déjà déposées restent.` : ""}`)) void faire(() => annulerSujet(s.id));
             }} />
           ))}
@@ -222,10 +245,10 @@ export function PanneauSujets() {
       )}
       {sujets.data && ouverts.length === 0 && <p className="text-[11px] text-stone-500" data-testid="sujets-vide">Aucun sujet en attente : les agents cherchent librement.</p>}
       {rendus.length > 0 && (
-        <details className="text-[11px] text-stone-500">
+        <details className="text-[11px] text-stone-500" open={rendus.some((s) => s.id === sujetVu) || undefined}>
           <summary className="cursor-pointer select-none">Derniers sujets rendus ({rendus.length})</summary>
           <ul className="mt-1.5 space-y-1.5" data-testid="sujets-rendus">
-            {rendus.map((s) => <LigneSujet key={s.id} s={s} occupe={occupe} onAmeliorer={() => setAAmeliorer(s)} />)}
+            {rendus.map((s) => <LigneSujet key={s.id} s={s} occupe={occupe} onVoirCartes={voir} vu={s.id === sujetVu} onAmeliorer={() => setAAmeliorer(s)} />)}
           </ul>
         </details>
       )}

@@ -1,0 +1,1462 @@
+{
+ "id": "pa-038",
+ "format": "remake",
+ "qualite": 74,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+  "vues": 764800,
+  "publie_le": "2026-10-26",
+  "accroche": "My favorite BACK workout structure (for a REAL definition)"
+ },
+ "titre": {
+  "fr": "Ma structure préférée pour le dos (pour une vraie définition)",
+  "en": "My favorite back workout structure (for a real definition)",
+  "hu": "A kedvenc hátedzés-felépítésem",
+  "sr": "Moja omiljena struktura treninga za leđa",
+  "it": "La mia struttura preferita per la schiena",
+  "ro": "Structura mea preferată pentru spate",
+  "pt-BR": "Minha estrutura favorita de treino de costas"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance dos 🔥\n\n#dos #muscu #gymgirl #salledesport #pourtoi",
+  "en": "save it for your next back day 🔥\n\n#backworkout #gymgirl #gymtok #girlswholift #gymgirls",
+  "hu": "mentsd el a következő hátedzésedre 🔥\n\n#hátedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening leđa 🔥\n\n#leđa #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento schiena 🔥\n\n#schiena #palestra #gymgirl #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de spate 🔥\n\n#spate #sala #gymgirl #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de costas 🔥\n\n#costas #academia #gymgirl #fitness #fyp"
+ },
+ "musique": {
+  "titre": "Amnesia X No Hands",
+  "url": "https://www.tiktok.com/music/amnesia-x-no-hands-7620616287584045838"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « My favorite BACK workout structure (for a REAL definition) » (765 k vues, 49 k enregistrements, 26/10/2026), son post le plus vu. SANS IA : ses 6 premières slides au pixel près ; ses textes blancs et ses étiquettes pêche retirés par retouche FSR (npm run fond), réécrits dans les 7 langues (Google Sans Flex OFL, sa flèche prise à TikTok Sans ; ses étiquettes en Poppins Bold détourée) ; ses autocollants de dos, ses encarts sombres, ses flèches dessinées et ses ✨ gardés. Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7700787257040456974/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+   "slide": 1
+  },
+  "images/source/7700787257040456974/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+   "slide": 2
+  },
+  "images/source/7700787257040456974/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+   "slide": 3
+  },
+  "images/source/7700787257040456974/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+   "slide": 4
+  },
+  "images/source/7700787257040456974/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+   "slide": 5
+  },
+  "images/source/7700787257040456974/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700787257040456974",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7700787257040456974/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      200,
+      262,
+      690,
+      145
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      330,
+      408,
+      436,
+      56
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      80,
+      870,
+      116,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      880,
+      966,
+      84,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      160,
+      1086,
+      126,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      746,
+      1296,
+      116,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700787257040456974/1.jpg",
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      150,
+      255,
+      780,
+      155
+     ],
+     "taille": 54,
+     "police": "gsans",
+     "pas": 1.1
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      300,
+      405,
+      480,
+      58
+     ],
+     "taille": 38,
+     "police": "gsans"
+    },
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      0,
+      866,
+      196,
+      46
+     ],
+     "taille": 32,
+     "police": "gsans",
+     "align": "droite"
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      884,
+      962,
+      192,
+      46
+     ],
+     "taille": 32,
+     "police": "gsans",
+     "align": "gauche"
+    },
+    {
+     "id": "m",
+     "type": "couverture",
+     "box": [
+      0,
+      1082,
+      284,
+      46
+     ],
+     "taille": 32,
+     "police": "gsans",
+     "align": "droite"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      748,
+      1292,
+      300,
+      46
+     ],
+     "taille": 32,
+     "police": "gsans",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "q": "Ma structure préférée pour le DOS",
+    "w": "(pour une VRAIE définition)",
+    "u": "Haut",
+    "l": "Dorsaux",
+    "m": "Milieu",
+    "b": "Bas"
+   },
+   "en": {
+    "q": "My favorite BACK workout structure",
+    "w": "(for a REAL definition)",
+    "u": "Upper",
+    "l": "Lats",
+    "m": "Middle",
+    "b": "Lower"
+   },
+   "hu": {
+    "q": "A kedvenc HÁTEDZÉS-felépítésem",
+    "w": "(az IGAZI kidolgozottságért)",
+    "u": "Felső",
+    "l": "Széles hát",
+    "m": "Középső",
+    "b": "Alsó"
+   },
+   "sr": {
+    "q": "Moja omiljena struktura treninga za LEĐA",
+    "w": "(za PRAVU definiciju)",
+    "u": "Gornji",
+    "l": "Latovi",
+    "m": "Srednji",
+    "b": "Donji"
+   },
+   "it": {
+    "q": "La mia struttura preferita per la SCHIENA",
+    "w": "(per una VERA definizione)",
+    "u": "Alta",
+    "l": "Dorsali",
+    "m": "Media",
+    "b": "Bassa"
+   },
+   "ro": {
+    "q": "Structura mea preferată pentru SPATE",
+    "w": "(pentru o definire ADEVĂRATĂ)",
+    "u": "Sus",
+    "l": "Dorsali",
+    "m": "Mijloc",
+    "b": "Jos"
+   },
+   "pt-BR": {
+    "q": "Minha estrutura favorita de treino de COSTAS",
+    "w": "(para uma definição DE VERDADE)",
+    "u": "Superior",
+    "l": "Dorsais",
+    "m": "Meio",
+    "b": "Lombar"
+   }
+  },
+  {
+   "image": "images/source/7700787257040456974/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      56,
+      350,
+      336,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      60,
+      420,
+      526,
+      52
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      62,
+      548,
+      690,
+      204
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      104,
+      803,
+      410,
+      70
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      764,
+      590,
+      276,
+      62
+     ],
+     "seuil": 0,
+     "dilate": 2
+    }
+   ],
+   "retouche": "images/retouche/7700787257040456974/2.jpg",
+   "zones": [
+    {
+     "id": "sec",
+     "type": "texte",
+     "box": [
+      56,
+      346,
+      340,
+      52
+     ],
+     "taille": 36,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "ch",
+     "type": "texte",
+     "box": [
+      58,
+      416,
+      530,
+      58
+     ],
+     "taille": 55,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "li",
+     "type": "texte",
+     "box": [
+      64,
+      546,
+      676,
+      206
+     ],
+     "taille": 38,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.4,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "fo",
+     "type": "texte",
+     "box": [
+      106,
+      800,
+      600,
+      76
+     ],
+     "taille": 30,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "lab",
+     "type": "texte",
+     "box": [
+      740,
+      586,
+      330,
+      70
+     ],
+     "taille": 50,
+     "police": "poppins_lourd",
+     "espace": -0.03,
+     "pas": 1.05,
+     "couleur": "#3C2614",
+     "contour": true,
+     "contour_couleur": "#F2DEC6",
+     "contour_epais": 0.16,
+     "align": "centre"
+    }
+   ],
+   "fr": {
+    "sec": "LARGEUR (forme en V)",
+    "ch": "Choisis 1-2 exercices",
+    "li": "1. Tirage vertical prise large → 3–4 x 8–12\n2. Tractions assistées → 3 x 6–10\n3. Tirage vertical prise neutre → 3 x 10–15\n4. Rowing machine buste appuyé → 3 x 10–12",
+    "fo": "Focus : garde les coudes vers le bas\net pas en arrière",
+    "lab": "HAUT DU DOS"
+   },
+   "en": {
+    "sec": "WIDTH (V-shape)",
+    "ch": "Choose 1-2 exercises",
+    "li": "1. Wide grip lat pulldown → 3–4 x 8–12\n2. Assisted pull-ups → 3 x 6–10\n3. Neutral grip lat pulldown → 3 x 10–15\n4. Machine chest-supported rows → 3 x 10–12",
+    "fo": "Focus: keep your elbows down\nand not back",
+    "lab": "UPPER BACK"
+   },
+   "hu": {
+    "sec": "SZÉLESSÉG (V-forma)",
+    "ch": "Válassz 1-2 gyakorlatot",
+    "li": "1. Széles fogású lehúzás → 3–4 x 8–12\n2. Segített húzódzkodás → 3 x 6–10\n3. Semleges fogású lehúzás → 3 x 10–15\n4. Gépi evezés mellkastámasszal → 3 x 10–12",
+    "fo": "Fókusz: a könyököd lefelé húzd,\nne hátra",
+    "lab": "FELSŐ HÁT"
+   },
+   "sr": {
+    "sec": "ŠIRINA (V-oblik)",
+    "ch": "Izaberi 1-2 vežbe",
+    "li": "1. Lat povlačenje širokim hvatom → 3–4 x 8–12\n2. Asistirani zgibovi → 3 x 6–10\n3. Lat povlačenje neutralnim hvatom → 3 x 10–15\n4. Veslanje na mašini uz oslonac → 3 x 10–12",
+    "fo": "Fokus: laktovi nadole,\na ne unazad",
+    "lab": "GORNJA LEĐA"
+   },
+   "it": {
+    "sec": "LARGHEZZA (forma a V)",
+    "ch": "Scegli 1-2 esercizi",
+    "li": "1. Lat machine presa larga → 3–4 x 8–12\n2. Trazioni assistite → 3 x 6–10\n3. Lat machine presa neutra → 3 x 10–15\n4. Rematore alla macchina → 3 x 10–12",
+    "fo": "Focus: gomiti verso il basso\ne non indietro",
+    "lab": "SCHIENA ALTA"
+   },
+   "ro": {
+    "sec": "LĂȚIME (formă de V)",
+    "ch": "Alege 1-2 exerciții",
+    "li": "1. Helcometru priză largă → 3–4 x 8–12\n2. Tracțiuni asistate → 3 x 6–10\n3. Helcometru priză neutră → 3 x 10–15\n4. Ramat la aparat cu sprijin → 3 x 10–12",
+    "fo": "Atenție: coatele în jos,\nnu în spate",
+    "lab": "SPATE SUS"
+   },
+   "pt-BR": {
+    "sec": "LARGURA (formato em V)",
+    "ch": "Escolha 1-2 exercícios",
+    "li": "1. Puxada aberta → 3–4 x 8–12\n2. Barra fixa assistida → 3 x 6–10\n3. Puxada pegada neutra → 3 x 10–15\n4. Remada na máquina com apoio → 3 x 10–12",
+    "fo": "Foco: cotovelos para baixo\ne não para trás",
+    "lab": "COSTAS ALTAS"
+   }
+  },
+  {
+   "image": "images/source/7700787257040456974/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      55,
+      466,
+      218,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      62,
+      527,
+      545,
+      52
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      76,
+      658,
+      636,
+      204
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      102,
+      1292,
+      100,
+      34
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      48,
+      1330,
+      296,
+      40
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      845,
+      630,
+      146,
+      66
+     ],
+     "seuil": 0,
+     "dilate": 2
+    }
+   ],
+   "retouche": "images/retouche/7700787257040456974/3.jpg",
+   "zones": [
+    {
+     "id": "sec",
+     "type": "texte",
+     "box": [
+      55,
+      462,
+      440,
+      52
+     ],
+     "taille": 36,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "ch",
+     "type": "texte",
+     "box": [
+      62,
+      523,
+      560,
+      58
+     ],
+     "taille": 55,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "li",
+     "type": "texte",
+     "box": [
+      78,
+      656,
+      656,
+      206
+     ],
+     "taille": 38,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.4,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "fo1",
+     "type": "texte",
+     "box": [
+      104,
+      1290,
+      300,
+      36
+     ],
+     "taille": 30,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "fo2",
+     "type": "texte",
+     "box": [
+      56,
+      1328,
+      600,
+      42
+     ],
+     "taille": 30,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "lab",
+     "type": "texte",
+     "box": [
+      790,
+      626,
+      256,
+      74
+     ],
+     "taille": 52,
+     "police": "poppins_lourd",
+     "espace": -0.03,
+     "pas": 1.05,
+     "couleur": "#3C2614",
+     "contour": true,
+     "contour_couleur": "#F2DEC6",
+     "contour_epais": 0.16,
+     "align": "centre"
+    }
+   ],
+   "fr": {
+    "sec": "(Profondeur du dos)",
+    "ch": "Choisis 1-2 exercices",
+    "li": "1. Tirage vertical prise serrée → 3-4 x 8-12\n2. Tirage vertical prise neutre → 3 x 10–12\n3. Rowing prise serrée → 3 x 10-12\n4. Tirage vertical à un bras → 3 x 10-12",
+    "fo1": "Focus :",
+    "fo2": "tire vers tes hanches",
+    "lab": "DORSAUX"
+   },
+   "en": {
+    "sec": "(Back depth)",
+    "ch": "Choose 1-2 exercises",
+    "li": "1. Close-grip lat pulldown → 3-4 x 8-12\n2. Neutral-grip lat pulldown → 3 x 10–12\n3. Close-grip row → 3 x 10-12\n4. Single-arm lat pulldown → 3 x 10-12",
+    "fo1": "Focus:",
+    "fo2": "pull toward your hips",
+    "lab": "LATS"
+   },
+   "hu": {
+    "sec": "(Háti mélység)",
+    "ch": "Válassz 1-2 gyakorlatot",
+    "li": "1. Szűk fogású lehúzás → 3-4 x 8-12\n2. Semleges fogású lehúzás → 3 x 10–12\n3. Szűk fogású evezés → 3 x 10-12\n4. Egykezes lehúzás → 3 x 10-12",
+    "fo1": "Fókusz:",
+    "fo2": "a csípőd felé húzd",
+    "lab": "SZÉLES HÁT"
+   },
+   "sr": {
+    "sec": "(Dubina leđa)",
+    "ch": "Izaberi 1-2 vežbe",
+    "li": "1. Lat povlačenje uskim hvatom → 3-4 x 8-12\n2. Povlačenje neutralnim hvatom → 3 x 10–12\n3. Veslanje uskim hvatom → 3 x 10-12\n4. Lat povlačenje jednom rukom → 3 x 10-12",
+    "fo1": "Fokus:",
+    "fo2": "vuci ka kukovima",
+    "lab": "LATOVI"
+   },
+   "it": {
+    "sec": "(Profondità della schiena)",
+    "ch": "Scegli 1-2 esercizi",
+    "li": "1. Lat machine presa stretta → 3-4 x 8-12\n2. Lat machine presa neutra → 3 x 10–12\n3. Rematore presa stretta → 3 x 10-12\n4. Lat machine a un braccio → 3 x 10-12",
+    "fo1": "Focus:",
+    "fo2": "tira verso i fianchi",
+    "lab": "DORSALI"
+   },
+   "ro": {
+    "sec": "(Profunzimea spatelui)",
+    "ch": "Alege 1-2 exerciții",
+    "li": "1. Helcometru priză îngustă → 3-4 x 8-12\n2. Helcometru priză neutră → 3 x 10–12\n3. Ramat priză îngustă → 3 x 10-12\n4. Helcometru cu un braț → 3 x 10-12",
+    "fo1": "Atenție:",
+    "fo2": "trage spre șolduri",
+    "lab": "DORSALI"
+   },
+   "pt-BR": {
+    "sec": "(Profundidade das costas)",
+    "ch": "Escolha 1-2 exercícios",
+    "li": "1. Puxada pegada fechada → 3-4 x 8-12\n2. Puxada pegada neutra → 3 x 10–12\n3. Remada pegada fechada → 3 x 10-12\n4. Puxada unilateral → 3 x 10-12",
+    "fo1": "Foco:",
+    "fo2": "puxe em direção ao quadril",
+    "lab": "DORSAIS"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7700787257040456974/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      110,
+      568,
+      252,
+      62
+     ],
+     "seuil": 0,
+     "dilate": 2
+    },
+    {
+     "zone": [
+      70,
+      890,
+      200,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      82,
+      958,
+      520,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      208,
+      1091,
+      718,
+      222
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      162,
+      1392,
+      452,
+      92
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700787257040456974/4.jpg",
+   "zones": [
+    {
+     "id": "lab",
+     "type": "texte",
+     "box": [
+      60,
+      564,
+      360,
+      70
+     ],
+     "taille": 50,
+     "police": "poppins_lourd",
+     "espace": -0.03,
+     "pas": 1.05,
+     "couleur": "#3C2614",
+     "contour": true,
+     "contour_couleur": "#F2DEC6",
+     "contour_epais": 0.16,
+     "align": "centre"
+    },
+    {
+     "id": "sec",
+     "type": "texte",
+     "box": [
+      70,
+      886,
+      420,
+      52
+     ],
+     "taille": 36,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "ch",
+     "type": "texte",
+     "box": [
+      82,
+      954,
+      540,
+      58
+     ],
+     "taille": 55,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "li",
+     "type": "texte",
+     "box": [
+      210,
+      1090,
+      715,
+      224
+     ],
+     "taille": 38,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.58,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "fo",
+     "type": "texte",
+     "box": [
+      164,
+      1390,
+      600,
+      96
+     ],
+     "taille": 30,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "lab": "MILIEU DU DOS",
+    "sec": "(Épaisseur)",
+    "ch": "Choisis 1-2 exercices",
+    "li": "1. Rowing barre → 3–4 x 6–10\n2. Rowing buste appuyé → 3 x 8–12\n3. Rowing assis poulie → 3 x 10–12\n4. Rowing T-bar → 3 x 8–12",
+    "fo": "Focus : serre\ntes omoplates"
+   },
+   "en": {
+    "lab": "MID BACK",
+    "sec": "(Thickness)",
+    "ch": "Choose 1-2 exercises",
+    "li": "1. Barbell row → 3–4 x 6–10\n2. Chest-supported row → 3 x 8–12\n3. Seated cable row → 3 x 10–12\n4. T-bar row → 3 x 8–12",
+    "fo": "Focus: squeeze\nyour shoulder blades together"
+   },
+   "hu": {
+    "lab": "KÖZÉPSŐ HÁT",
+    "sec": "(Vastagság)",
+    "ch": "Válassz 1-2 gyakorlatot",
+    "li": "1. Döntött törzsű evezés → 3–4 x 6–10\n2. Evezés mellkastámasszal → 3 x 8–12\n3. Ülő kábeles evezés → 3 x 10–12\n4. T-rudas evezés → 3 x 8–12",
+    "fo": "Fókusz: húzd össze\na lapockáidat"
+   },
+   "sr": {
+    "lab": "SREDNJA LEĐA",
+    "sec": "(Debljina)",
+    "ch": "Izaberi 1-2 vežbe",
+    "li": "1. Veslanje šipkom → 3–4 x 6–10\n2. Veslanje uz oslonac → 3 x 8–12\n3. Sedeće veslanje na sajli → 3 x 10–12\n4. T-bar veslanje → 3 x 8–12",
+    "fo": "Fokus: stegni\nlopatice"
+   },
+   "it": {
+    "lab": "SCHIENA MEDIA",
+    "sec": "(Spessore)",
+    "ch": "Scegli 1-2 esercizi",
+    "li": "1. Rematore con bilanciere → 3–4 x 6–10\n2. Rematore con appoggio → 3 x 8–12\n3. Pulley basso → 3 x 10–12\n4. Rematore T-bar → 3 x 8–12",
+    "fo": "Focus: stringi\nle scapole"
+   },
+   "ro": {
+    "lab": "SPATE MIJLOC",
+    "sec": "(Grosime)",
+    "ch": "Alege 1-2 exerciții",
+    "li": "1. Ramat cu bara → 3–4 x 6–10\n2. Ramat cu sprijin → 3 x 8–12\n3. Ramat așezat la cablu → 3 x 10–12\n4. Ramat T-bar → 3 x 8–12",
+    "fo": "Atenție: strânge\nomoplații"
+   },
+   "pt-BR": {
+    "lab": "MEIO DAS COSTAS",
+    "sec": "(Espessura)",
+    "ch": "Escolha 1-2 exercícios",
+    "li": "1. Remada curvada → 3–4 x 6–10\n2. Remada com apoio → 3 x 8–12\n3. Remada baixa → 3 x 10–12\n4. Remada cavalinho → 3 x 8–12",
+    "fo": "Foco: aperte\nas escápulas"
+   }
+  },
+  {
+   "image": "images/source/7700787257040456974/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      728,
+      614,
+      312,
+      214
+     ],
+     "seuil": 0,
+     "dilate": 2
+    },
+    {
+     "zone": [
+      57,
+      895,
+      392,
+      52
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      56,
+      968,
+      510,
+      48
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      114,
+      1098,
+      880,
+      216
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      115,
+      1420,
+      316,
+      96
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700787257040456974/5.jpg",
+   "zones": [
+    {
+     "id": "lab",
+     "type": "texte",
+     "box": [
+      690,
+      606,
+      390,
+      226
+     ],
+     "taille": 47,
+     "police": "poppins_lourd",
+     "espace": -0.03,
+     "pas": 1.06,
+     "couleur": "#3C2614",
+     "contour": true,
+     "contour_couleur": "#F2DEC6",
+     "contour_epais": 0.16,
+     "align": "centre"
+    },
+    {
+     "id": "sec",
+     "type": "texte",
+     "box": [
+      57,
+      892,
+      520,
+      56
+     ],
+     "taille": 36,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "ch",
+     "type": "texte",
+     "box": [
+      56,
+      964,
+      540,
+      56
+     ],
+     "taille": 55,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "li",
+     "type": "texte",
+     "box": [
+      116,
+      1096,
+      870,
+      220
+     ],
+     "taille": 38,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.47,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "fo",
+     "type": "texte",
+     "box": [
+      116,
+      1418,
+      600,
+      100
+     ],
+     "taille": 30,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "lab": "MILIEU DU DOS\n+\nBAS DU DOS\n(LOMBAIRES)",
+    "sec": "DÉTAIL (Symétrie)",
+    "ch": "Choisis 1-2 exercices",
+    "li": "1. Rowing poulie à un bras → 3 x 10–12 par côté\n2. Rowing haltère à un bras → 3 x 10–12 par côté\n3. Rowing machine (type Meadows) → 3 x 8–10\n4. Rowing machine à un bras → 3 x 10–12",
+    "fo": "Focus : étirement complet\nà chaque répétition"
+   },
+   "en": {
+    "lab": "MID BACK\n+\nLOWER BACK\n(DORSAL)",
+    "sec": "DETAIL (Symmetry)",
+    "ch": "Choose 1-2 exercises",
+    "li": "1. Single-arm cable row → 3 x 10–12 each side\n2. Single-arm dumbbell row → 3 x 10–12 each side\n3. Machine row (Meadows-type) → 3 x 8–10\n4. Single-arm machine row → 3 x 10–12",
+    "fo": "Focus: full stretch\nin each repetition"
+   },
+   "hu": {
+    "lab": "KÖZÉPSŐ HÁT\n+\nALSÓ HÁT\n(DORZÁLIS)",
+    "sec": "RÉSZLETEK (Szimmetria)",
+    "ch": "Válassz 1-2 gyakorlatot",
+    "li": "1. Egykezes kábeles evezés → 3 x 10–12 oldalanként\n2. Egykezes súlyzós evezés → 3 x 10–12 oldalanként\n3. Gépi evezés (Meadows-típus) → 3 x 8–10\n4. Egykezes gépi evezés → 3 x 10–12",
+    "fo": "Fókusz: teljes nyújtás\nminden ismétlésnél"
+   },
+   "sr": {
+    "lab": "SREDNJA LEĐA\n+\nDONJA LEĐA\n(DORZALNO)",
+    "sec": "DETALJ (Simetrija)",
+    "ch": "Izaberi 1-2 vežbe",
+    "li": "1. Veslanje na sajli jednom rukom → 3 x 10–12 po strani\n2. Veslanje bučicom jednom rukom → 3 x 10–12 po strani\n3. Veslanje na mašini (Meadows) → 3 x 8–10\n4. Veslanje na mašini jednom rukom → 3 x 10–12",
+    "fo": "Fokus: puno istezanje\nu svakom ponavljanju"
+   },
+   "it": {
+    "lab": "SCHIENA MEDIA\n+\nZONA LOMBARE\n(DORSALE)",
+    "sec": "DETTAGLIO (Simmetria)",
+    "ch": "Scegli 1-2 esercizi",
+    "li": "1. Rematore al cavo a un braccio → 3 x 10–12 per lato\n2. Rematore con manubrio → 3 x 10–12 per lato\n3. Rematore alla macchina (Meadows) → 3 x 8–10\n4. Rematore alla macchina a un braccio → 3 x 10–12",
+    "fo": "Focus: allungamento completo\na ogni ripetizione"
+   },
+   "ro": {
+    "lab": "SPATE MIJLOC\n+\nSPATE JOS\n(DORSAL)",
+    "sec": "DETALII (Simetrie)",
+    "ch": "Alege 1-2 exerciții",
+    "li": "1. Ramat la cablu cu un braț → 3 x 10–12 pe parte\n2. Ramat cu gantera → 3 x 10–12 pe parte\n3. Ramat la aparat (tip Meadows) → 3 x 8–10\n4. Ramat la aparat cu un braț → 3 x 10–12",
+    "fo": "Atenție: întindere completă\nla fiecare repetare"
+   },
+   "pt-BR": {
+    "lab": "MEIO DAS COSTAS\n+\nLOMBAR\n(DORSAL)",
+    "sec": "DETALHE (Simetria)",
+    "ch": "Escolha 1-2 exercícios",
+    "li": "1. Remada unilateral na polia → 3 x 10–12 cada lado\n2. Remada unilateral com halter → 3 x 10–12 cada lado\n3. Remada na máquina (Meadows) → 3 x 8–10\n4. Remada unilateral na máquina → 3 x 10–12",
+    "fo": "Foco: alongamento completo\nem cada repetição"
+   }
+  },
+  {
+   "image": "images/source/7700787257040456974/6.jpg",
+   "effacer": [
+    {
+     "zone": [
+      110,
+      518,
+      230,
+      138
+     ],
+     "seuil": 0,
+     "dilate": 2
+    },
+    {
+     "zone": [
+      77,
+      660,
+      310,
+      84
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      80,
+      845,
+      494,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      196,
+      991,
+      596,
+      226
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      141,
+      1316,
+      330,
+      116
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700787257040456974/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      562,
+      1338,
+      104,
+      44
+     ]
+    },
+    {
+     "id": "lab",
+     "type": "texte",
+     "box": [
+      40,
+      514,
+      370,
+      146
+     ],
+     "taille": 52,
+     "police": "poppins_lourd",
+     "espace": -0.03,
+     "pas": 1.12,
+     "couleur": "#3C2614",
+     "contour": true,
+     "contour_couleur": "#F2DEC6",
+     "contour_epais": 0.16,
+     "align": "centre"
+    },
+    {
+     "id": "sub",
+     "type": "texte",
+     "box": [
+      30,
+      656,
+      420,
+      90
+     ],
+     "taille": 31,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.25,
+     "couleur": "#FFFFFF",
+     "align": "centre"
+    },
+    {
+     "id": "ch",
+     "type": "texte",
+     "box": [
+      80,
+      842,
+      520,
+      56
+     ],
+     "taille": 55,
+     "police": "gsans_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "li",
+     "type": "texte",
+     "box": [
+      198,
+      990,
+      616,
+      228
+     ],
+     "taille": 38,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.55,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    },
+    {
+     "id": "fo",
+     "type": "texte",
+     "box": [
+      143,
+      1314,
+      560,
+      120
+     ],
+     "taille": 30,
+     "police": "gsans_texte",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "lab": "BAS\nDU DOS",
+    "sub": "(Focus sur le bas\ndu dos)",
+    "ch": "Choisis 1-2 exercices",
+    "li": "1. Soulevé de terre roumain → 3 x 8–10\n2. Extension du dos → 3 x 12–15\n3. Hyperextension → 3 x 12–15\n4. Good mornings → 3 x 8–10",
+    "fo": "Focus : bascule depuis\nles hanches, sans arrondir\nle bas du dos"
+   },
+   "en": {
+    "lab": "LOWER\nBACK",
+    "sub": "(Focus on the lower\npart of the back)",
+    "ch": "Choose 1-2 exercises",
+    "li": "1. Romanian deadlift → 3 x 8–10\n2. Back extension → 3 x 12–15\n3. Hyperextension → 3 x 12–15\n4. Good mornings → 3 x 8–10",
+    "fo": "Focus: hinge at\nthe hips, don’t round\nthe lower back"
+   },
+   "hu": {
+    "lab": "ALSÓ\nHÁT",
+    "sub": "(Fókuszban a hát\nalsó része)",
+    "ch": "Válassz 1-2 gyakorlatot",
+    "li": "1. Román felhúzás → 3 x 8–10\n2. Hátnyújtás → 3 x 12–15\n3. Hiperextenzió → 3 x 12–15\n4. Good morning → 3 x 8–10",
+    "fo": "Fókusz: csípőből\nhajolj, ne görbítsd\nbe a derekad"
+   },
+   "sr": {
+    "lab": "DONJA\nLEĐA",
+    "sub": "(Fokus na donji\ndeo leđa)",
+    "ch": "Izaberi 1-2 vežbe",
+    "li": "1. Rumunsko mrtvo dizanje → 3 x 8–10\n2. Ekstenzija leđa → 3 x 12–15\n3. Hiperekstenzija → 3 x 12–15\n4. Good morning → 3 x 8–10",
+    "fo": "Fokus: savij se u\nkukovima, ne krivi\ndonja leđa"
+   },
+   "it": {
+    "lab": "ZONA\nLOMBARE",
+    "sub": "(Focus sulla parte\nbassa della schiena)",
+    "ch": "Scegli 1-2 esercizi",
+    "li": "1. Stacco rumeno → 3 x 8–10\n2. Estensione della schiena → 3 x 12–15\n3. Iperestensione → 3 x 12–15\n4. Good morning → 3 x 8–10",
+    "fo": "Focus: piegati\ndalle anche, non curvare\nla zona lombare"
+   },
+   "ro": {
+    "lab": "SPATE\nJOS",
+    "sub": "(Accent pe partea\nde jos a spatelui)",
+    "ch": "Alege 1-2 exerciții",
+    "li": "1. Îndreptări românești → 3 x 8–10\n2. Extensie de spate → 3 x 12–15\n3. Hiperextensie → 3 x 12–15\n4. Good mornings → 3 x 8–10",
+    "fo": "Atenție: îndoaie-te\ndin șold, nu rotunji\nzona lombară"
+   },
+   "pt-BR": {
+    "lab": "LOMBAR",
+    "sub": "(Foco na parte\nbaixa das costas)",
+    "ch": "Escolha 1-2 exercícios",
+    "li": "1. Stiff → 3 x 8–10\n2. Extensão lombar → 3 x 12–15\n3. Hiperextensão → 3 x 12–15\n4. Good morning → 3 x 8–10",
+    "fo": "Foco: dobre no\nquadril, sem curvar\na lombar"
+   }
+  }
+ ]
+}

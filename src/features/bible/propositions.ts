@@ -4,7 +4,7 @@
  * De là, un compte passe dans « À importer » ou directement dans « Prochain batch » (0766) : il devient un compte
  * de la Bible, sous la carte de son label, et suit le chemin comme les autres.
  */
-import { type CandidatSource, deciderCandidatSource, versCandidat } from "@/features/moteur/candidatsSources";
+import { type CandidatSource, deciderCandidatSource, versCandidat, vuesCourtes } from "@/features/moteur/candidatsSources";
 import { supabase } from "@/lib/supabase/client";
 
 import type { FicheStyle } from "./ficheStyle";
@@ -116,16 +116,63 @@ export const compterPropositions = (tous: Proposition[]): { toutes: number; a_de
  * Les propositions rangées par jour, le plus récent d'abord, et dans un jour le meilleur score d'abord.
  * `sectionDe` donne l'app d'un label (filtre « app ») ; un concept sans label n'a pas d'app.
  */
-export interface FiltrePropositions { statut: FiltreStatut; recherche: string; section: Section | "sans" | "" }
+export interface FiltrePropositions {
+  statut: FiltreStatut; recherche: string; section: Section | "sans" | "";
+  /** 14/12 (Max) : un seul label (son id), ou `CLE_CONCEPTS` pour les concepts nouveaux ; vide ou absent : tous. */
+  label?: string;
+  /**
+   * 14/12 (Max) : le résultat d'une recherche (un sujet, libre ou donné) : ses cartes à décider et celles mises à plus
+   * tard, ensemble ; vide ou absent : toutes les recherches.
+   */
+  sujetId?: string;
+}
 
-/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé). */
-function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
+/** La clé de label d'une proposition : l'id de son label, ou « concepts » pour un concept nouveau. */
+export const cleLabelDe = (p: Proposition): string => (p.sorte === "label" && p.labelId ? p.labelId : CLE_CONCEPTS);
+
+/** Les propositions que les filtres laissent voir (statut, recherche, app du label proposé, label, recherche d'origine). */
+export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositions, sectionDe: (labelId: string) => Section): Proposition[] {
   const q = filtre.recherche.trim().toLowerCase().replace(/^@/, "");
   const sectionDeLa = (p: Proposition): Section | "sans" => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : "sans");
   return tous.filter((p) =>
-    (filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
+    (filtre.sujetId
+      ? p.sujetId === filtre.sujetId
+      : filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
     && (!filtre.section || sectionDeLa(p) === filtre.section)
+    && (!filtre.label || cleLabelDe(p) === filtre.label)
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
+}
+
+/**
+ * 14/12 (Max) : les labels qu'on peut choisir dans l'onglet, avec leur nombre de cartes, par ordre alphabétique ; les
+ * concepts nouveaux à la fin. Le label choisi reste dans la liste même quand il n'a plus de carte.
+ */
+export function labelsDesPropositions(ps: readonly Proposition[], choisi = ""): { cle: string; nom: string; n: number }[] {
+  const m = new Map<string, { cle: string; nom: string; n: number }>();
+  for (const p of ps) {
+    const cle = cleLabelDe(p);
+    const x = m.get(cle) ?? { cle, nom: cle === CLE_CONCEPTS ? "Concepts nouveaux" : p.labelNom ?? "Label", n: 0 };
+    x.n += 1;
+    m.set(cle, x);
+  }
+  if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: choisi === CLE_CONCEPTS ? "Concepts nouveaux" : "Label choisi", n: 0 });
+  return [...m.values()].sort((a, b) =>
+    (a.cle === CLE_CONCEPTS ? 1 : 0) - (b.cle === CLE_CONCEPTS ? 1 : 0) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
+}
+
+/** 14/12 : les cartes d'une recherche déjà décidées (validées ou refusées), qui ne sont plus dans l'onglet. */
+export interface CarteDecidee { handle: string; statut: "valide" | "refuse"; labelNom: string | null }
+
+export async function lireCartesDecideesDuSujet(sujetId: string): Promise<CarteDecidee[]> {
+  const { data, error } = await supabase
+    .from("sources_candidats")
+    .select("handle_tiktok, statut, labels(nom)")
+    .eq("sujet_id", sujetId)
+    .in("statut", ["valide", "refuse"])
+    .order("created_at", { ascending: true });
+  if (error) throw new Error(error.message);
+  type Ligne = { handle_tiktok: string; statut: "valide" | "refuse"; labels: { nom: string } | null };
+  return ((data ?? []) as unknown as Ligne[]).map((l) => ({ handle: String(l.handle_tiktok).replace(/^@+/, ""), statut: l.statut, labelNom: l.labels?.nom ?? null }));
 }
 
 export function rangerPropositions(
@@ -247,6 +294,18 @@ export function rangerParLabel(
  * 11/12 : refuser en un clic. Les raisons qui reviennent, en phrases entières : l'agent éclaireur les relit
  * (`raison_refus`) et en fait des règles. « Autre raison… » reste possible, en texte libre.
  */
+/** La ligne de chiffres d'une carte : slideshows, médiane, pic, posts à 100 k ou plus, abonnés. */
+export function ligneChiffres(p: Proposition): string {
+  const c = p.chiffres;
+  return [
+    c.slideshows != null ? `${c.slideshows} slideshow${c.slideshows > 1 ? "s" : ""}${c.posts != null ? ` sur ${c.posts} posts` : ""}` : null,
+    c.vuesMediane != null ? `méd. ${vuesCourtes(c.vuesMediane)}` : null,
+    c.vuesMax != null ? `pic ${vuesCourtes(c.vuesMax)}` : null,
+    c.posts100k ? `${c.posts100k} à 100 k ou plus` : null,
+    c.abonnes != null ? `${vuesCourtes(c.abonnes)} abonnés` : null,
+  ].filter(Boolean).join(" · ");
+}
+
 export const RAISONS_REFUS: readonly { libelle: string; raison: string }[] = [
   { libelle: "Ne colle pas à l'app", raison: "Ne colle pas à l'app du label : ses sujets ou son public ne mènent pas vers l'app." },
   { libelle: "Trop proche d'un compte qu'on a", raison: "Trop proche d'une source ou d'un compte qu'on a déjà : il n'apporte rien de nouveau." },

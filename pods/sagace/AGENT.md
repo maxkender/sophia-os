@@ -66,8 +66,20 @@ rejette est validée toute seule 5 h après son dépôt.
   - Ses 3 vidéos (pourquoi tout est devenu moche, l'économie expliquée, la 2de Guerre mondiale) sont devenues 3 étapes à notre format : le sujet en titre et son petit avis en sous-titre (« Incroyable. Rien à redire. »). Sa slide « notea » est remplacée par Sophia, cta C, en 3e étape sur 4.
   - Livré en 11 langues. nl et ro n'ont pas de vidéo native sur l'architecture moderne.
   - **Prochain cta : A.**
-  - Les autres posts @thefeedfilter se refont pareil quand leurs sujets sont assez larges. Ceux à documentaires très précis (sorcellerie, Dante, Antarctique) ne se refont pas : hors de l'anglais, on ne trouve que des chaînes doublées.
+  - Les autres posts @thefeedfilter se refont pareil. Ceux à documentaires très précis se refont aussi, dans les seules langues à vidéos natives (voir 15/12).
 - **Chaînes à titres traduits (14/12)** : Bilim 101, Kalapacs, Principles by Ray Dalio. Un Peu Mieux / Ein Bisschen Besser et Der Kommandant (toutes langues) sont des doublages. Jamais aucune de ces chaînes.
+- **15/12 : précisions de ROUTINE (#3274), elles passent avant ce qui précède.**
+  - Tu n'écartes rien toi-même : reposts et posts « impossibles » (documentaires précis de @thefeedfilter compris) se refont, dans les langues où chaque sujet a une vraie vidéo native.
+  - Un post peut attendre seulement si le travail dépasse la journée. Il passe alors en premier le lendemain, jamais deux jours de suite.
+  - **16/12, en premier : le @thefeedfilter à 365,3 k** (idéologies politiques, les Troubles, l'Antarctique tropical), reporté le 15/12. L'Antarctique n'a que des chaînes doublées hors de l'anglais : chercher « Antarctique forêt / fossiles / climat passé » par langue sur des chaînes natives (ARTE, radio, télé publique, vulgarisateurs du pays).
+- **15/12, remakes** :
+  - sg-091 refait le repost @for.xylp à 372,7 k, cta A, 12 langues.
+  - sg-092 refait le repost Glow Up à 255,3 k, cta B, 6 langues.
+  - sg-093 refait le @thefeedfilter à 489,7 k, cta C, 5 langues (fr, en, it, es, pt-BR).
+  - Les reposts ont des vidéos différentes de sg-087 et sg-086.
+  - **Prochain cta : A.**
+- **15/12, rattrapages** : sg-075 → da, nl, et ; sg-056 → nl (il n'y a pas de vidéo da « palais de mémoire ») ; sg-004 → da. sg-001 (el, et, fi, lt, lv, sk) attend : il y a trop peu de vidéos natives en fi.
+- **Chaînes à titres traduits ou doublées (15/12)** : Noisulli Fécond, Madame Intentionnelle, Estranha História, JouwWeb (nl), Sprouts (toutes langues), Philosophy Origins, Sadhguru Français. Le réseau Histoire et Mythologie (La Minute d'Histoire et Mythologie, Storia e Mitologia, Geschichte und Mythologie) est doublé. Jamais aucune de ces chaînes.
 
 ## Les règles d'un remake
 

@@ -17,7 +17,8 @@
   "hr": "tier list izvora dopamina, zadnji dio #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "ro": "tier list cu surse de dopamină, ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
   "sr": "tier lista izvora dopamina, poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj",
-  "cs": "zdroje dopaminu, tier list, poslední díl #dopamin #mentalmaxxing #tierlist #seberozvoj"
+  "cs": "zdroje dopaminu, tier list, poslední díl #dopamin #mentalmaxxing #tierlist #seberozvoj",
+  "lt": "dopamino šaltiniai, tier list, paskutinė dalis #dopaminas #mentalmaxxing #tierlist #savitobulejimas"
  },
  "couverture": {
   "image": {
@@ -42,7 +43,8 @@
    "hr": "tier list:",
    "ro": "tier list:",
    "sr": "tier lista:",
-   "cs": "tier list:"
+   "cs": "tier list:",
+   "lt": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -57,7 +59,8 @@
    "hr": "Izvori",
    "ro": "Surse",
    "sr": "Izvori",
-   "cs": "Zdroje"
+   "cs": "Zdroje",
+   "lt": "Dopamino"
   },
   "bas": {
    "en": "sources pt3 (final)",
@@ -72,7 +75,8 @@
    "hr": "dopamina pt3 kraj",
    "ro": "de dopamină pt3",
    "sr": "dopamina pt3 kraj",
-   "cs": "dopaminu 3 (finále)"
+   "cs": "dopaminu 3 (finále)",
+   "lt": "šaltiniai 3 (finalas)"
   },
   "mise": "collage",
   "par_langue": {
@@ -218,6 +222,18 @@
      ]
     },
     "mise": "collage"
+   },
+   "lt": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -234,7 +250,8 @@
   "hr": "ocijeni moj poredak",
   "ro": "notează-mi clasamentul",
   "sr": "oceni moj poredak",
-  "cs": "ohodnoť můj žebříček"
+  "cs": "ohodnoť můj žebříček",
+  "lt": "įvertink mano reitingą"
  },
  "pied": {
   "en": "what’s missing from all 3 parts?",
@@ -249,7 +266,8 @@
   "hr": "što fali u sva 3 dijela?",
   "ro": "ce lipsește din cele 3 părți?",
   "sr": "šta fali u sva 3 dela?",
-  "cs": "co chybí ve všech 3 dílech?"
+  "cs": "co chybí ve všech 3 dílech?",
+  "lt": "ko trūksta visose 3 dalyse?"
  },
  "rangs": [
   {
@@ -269,7 +287,8 @@
     "hr": "pravo, zasluženo",
     "ro": "real, câștigat",
     "sr": "pravo, zasluženo",
-    "cs": "skutečné, zasloužené"
+    "cs": "skutečné, zasloužené",
+    "lt": "tikra, užsitarnauta"
    },
    "cases": [
     {
@@ -293,7 +312,8 @@
       "hr": "novi PR",
       "ro": "un PR nou",
       "sr": "novi PR",
-      "cs": "nový osobák"
+      "cs": "nový osobák",
+      "lt": "naujas|rekordas"
      }
     },
     {
@@ -317,7 +337,8 @@
       "hr": "dan|u prirodi",
       "ro": "o zi|în natură",
       "sr": "dan|u prirodi",
-      "cs": "den|v přírodě"
+      "cs": "den|v přírodě",
+      "lt": "diena|gamtoje"
      }
     },
     {
@@ -341,7 +362,8 @@
       "hr": "savladati|vještinu",
       "ro": "să stăpânești|un skill",
       "sr": "savladati|veštinu",
-      "cs": "zvládnout|dovednost"
+      "cs": "zvládnout|dovednost",
+      "lt": "įvaldyti|įgūdį"
      }
     },
     {
@@ -366,7 +388,8 @@
     "hr": "jako",
     "ro": "puternic",
     "sr": "jako",
-    "cs": "silné"
+    "cs": "silné",
+    "lt": "stipru"
    },
    "cases": [
     {
@@ -390,7 +413,8 @@
       "hr": "šetnja",
       "ro": "plimbări",
       "sr": "šetnja",
-      "cs": "chůze"
+      "cs": "chůze",
+      "lt": "vaikščiojimas"
      }
     },
     {
@@ -414,7 +438,8 @@
       "hr": "dubok san",
       "ro": "somn profund",
       "sr": "dubok san",
-      "cs": "hluboký|spánek"
+      "cs": "hluboký|spánek",
+      "lt": "gilus|miegas"
      }
     },
     {
@@ -438,7 +463,8 @@
       "hr": "meditacija",
       "ro": "meditație",
       "sr": "meditacija",
-      "cs": "meditace"
+      "cs": "meditace",
+      "lt": "meditacija"
      }
     },
     {
@@ -462,7 +488,8 @@
       "hr": "hladni tuš",
       "ro": "duș rece",
       "sr": "hladan tuš",
-      "cs": "studená|sprcha"
+      "cs": "studená|sprcha",
+      "lt": "šaltas|dušas"
      }
     }
    ]
@@ -484,7 +511,8 @@
     "hr": "solidno",
     "ro": "solid",
     "sr": "solidno",
-    "cs": "solidní"
+    "cs": "solidní",
+    "lt": "solidu"
    },
    "cases": [
     {
@@ -508,7 +536,8 @@
       "hr": "vrijeme|s ljubimcem",
       "ro": "timp cu|animalul tău",
       "sr": "vreme sa ljubimcem",
-      "cs": "čas|s mazlíčkem"
+      "cs": "čas|s mazlíčkem",
+      "lt": "laikas|su augintiniu"
      }
     },
     {
@@ -532,7 +561,8 @@
       "hr": "dobra hrana",
       "ro": "mâncare bună",
       "sr": "dobra hrana",
-      "cs": "dobré jídlo"
+      "cs": "dobré jídlo",
+      "lt": "geras maistas"
      }
     },
     {
@@ -556,7 +586,8 @@
       "hr": "kuhanje",
       "ro": "gătit",
       "sr": "kuvanje",
-      "cs": "vaření"
+      "cs": "vaření",
+      "lt": "gaminimas"
      }
     },
     {
@@ -580,7 +611,8 @@
       "hr": "vinili",
       "ro": "viniluri",
       "sr": "vinil",
-      "cs": "vinyl"
+      "cs": "vinyl",
+      "lt": "vinilas"
      }
     }
    ]
@@ -602,7 +634,8 @@
     "hr": "neutralno",
     "ro": "neutru",
     "sr": "neutralno",
-    "cs": "neutrální"
+    "cs": "neutrální",
+    "lt": "neutralu"
    },
    "cases": [
     {
@@ -626,7 +659,8 @@
       "hr": "kava",
       "ro": "cafea",
       "sr": "kafa",
-      "cs": "káva"
+      "cs": "káva",
+      "lt": "kava"
      }
     },
     {
@@ -650,7 +684,8 @@
       "hr": "filmovi",
       "ro": "filme",
       "sr": "filmovi",
-      "cs": "filmy"
+      "cs": "filmy",
+      "lt": "filmai"
      }
     },
     {
@@ -674,7 +709,8 @@
       "hr": "espresso",
       "ro": "espresso",
       "sr": "espreso",
-      "cs": "espresso"
+      "cs": "espresso",
+      "lt": "espresas"
      }
     },
     {
@@ -698,7 +734,8 @@
       "hr": "šoping",
       "ro": "shopping",
       "sr": "šoping",
-      "cs": "nakupování"
+      "cs": "nakupování",
+      "lt": "apsipirkimas"
      }
     }
    ]
@@ -720,7 +757,8 @@
     "hr": "jeftino",
     "ro": "ieftin",
     "sr": "jeftino",
-    "cs": "levné"
+    "cs": "levné",
+    "lt": "pigu"
    },
    "cases": [
     {
@@ -744,7 +782,8 @@
       "hr": "brza hrana",
       "ro": "junk food",
       "sr": "brza hrana",
-      "cs": "nezdravé|jídlo"
+      "cs": "nezdravé|jídlo",
+      "lt": "greitas|maistas"
      }
     },
     {
@@ -768,7 +807,8 @@
       "hr": "gaming",
       "ro": "gaming",
       "sr": "gejming",
-      "cs": "hraní her"
+      "cs": "hraní her",
+      "lt": "žaidimai"
      }
     },
     {
@@ -792,7 +832,8 @@
       "hr": "lajkovi",
       "ro": "like-uri",
       "sr": "lajkovi",
-      "cs": "lajky"
+      "cs": "lajky",
+      "lt": "patiktukai"
      }
     },
     {
@@ -816,7 +857,8 @@
       "hr": "youtube",
       "ro": "youtube",
       "sr": "youtube",
-      "cs": "youtube"
+      "cs": "youtube",
+      "lt": "youtube"
      }
     }
    ]
@@ -839,7 +881,8 @@
    "hr": "beskorisno",
    "ro": "inutil",
    "sr": "beskorisno",
-   "cs": "k ničemu"
+   "cs": "k ničemu",
+   "lt": "beprasmiška"
   },
   "cases": [
    {
@@ -863,7 +906,8 @@
      "hr": "beskonačni|reelsi",
      "ro": "reels-uri|la nesfârșit",
      "sr": "beskrajni rilsovi",
-     "cs": "nekonečné|reels"
+     "cs": "nekonečné|reels",
+     "lt": "begaliniai|reels"
     }
    },
    {
@@ -887,7 +931,8 @@
      "hr": "kladioničke|aplikacije",
      "ro": "aplicații|de pariuri",
      "sr": "kladioničke apke",
-     "cs": "sázkové|aplikace"
+     "cs": "sázkové|aplikace",
+     "lt": "lažybų|programėlės"
     }
    },
    {
@@ -911,7 +956,8 @@
      "hr": "skrolanje|u 3 ujutro",
      "ro": "scroll|la 3 noaptea",
      "sr": "skrolovanje u 3 ujutru",
-     "cs": "scrollování|ve 3 ráno"
+     "cs": "scrollování|ve 3 ráno",
+     "lt": "naršymas|3 nakties"
     }
    },
    {
@@ -935,7 +981,8 @@
      "hr": "tvoj izbor|(komentiraj)",
      "ro": "opțiunea ta|(comentează)",
      "sr": "tvoj izbor|(komentariši)",
-     "cs": "tvoje volba|(komentář)"
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentaras)"
     }
    }
   ]

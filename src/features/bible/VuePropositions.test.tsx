@@ -3,11 +3,14 @@ import { fireEvent, render, screen, waitFor, within } from "@testing-library/rea
 import type * as React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import type { Proposition } from "./propositions";
+import { type Proposition, RAISONS_REFUS } from "./propositions";
+import type { SujetRecherche } from "./sujets";
 import type { TweetVeille } from "./tweets";
 
 const tw = vi.hoisted(() => ({ lireTweets: vi.fn(), deciderTweet: vi.fn() }));
 vi.mock("./tweets", async (orig) => ({ ...(await orig<typeof import("./tweets")>()), ...tw }));
+const pr = vi.hoisted(() => ({ lireCartesDecideesDuSujet: vi.fn() }));
+vi.mock("./propositions", async (orig) => ({ ...(await orig<typeof import("./propositions")>()), ...pr }));
 
 import { type ActionsProposition, VuePropositions } from "./VuePropositions";
 
@@ -110,5 +113,183 @@ describe("onglet « Propositions » : fiche de style et Twitter", () => {
     expect([...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition)).toEqual(["a.decider"]);
     expect(screen.queryByRole("button", { name: "Idées → Autre" })).toBeNull();
     expect(screen.queryByRole("button", { name: "smart_girl" })).toBeNull();
+  });
+});
+
+describe("onglet « Propositions » : chercher par label, résultat d'une recherche (14/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+    pr.lireCartesDecideesDuSujet.mockResolvedValue([]);
+  });
+  const enLabel = (labelId: string, labelNom: string) => ({ sorte: "label" as const, labelId, labelNom, concept: null });
+  const ps = [
+    proposition({ id: "a", handle: "minuto.desalud", score: 84, sujetId: "libre", ...enLabel("L1", "dailyfit_calyra") }),
+    proposition({ id: "b", handle: "femiqe.health", score: 78, sujetId: "libre", ...enLabel("L2", "radiant_calyra") }),
+    proposition({ id: "c", handle: "noxstrip", score: 72, sujetId: "libre" }),
+    proposition({ id: "d", handle: "autre.compte", score: 90, ...enLabel("L1", "dailyfit_calyra") }),
+    proposition({ id: "e", handle: "plus.tard", score: 60, statut: "plus_tard", sujetId: "libre", ...enLabel("L2", "radiant_calyra") }),
+  ];
+  const affichees = () => [...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition).sort();
+  const sujet: SujetRecherche = {
+    id: "libre", sujet: "Recherche libre", consigne: null, langues: [], labelNom: null, budgetUsd: 5, cartesMax: 5, jour: "2026-12-14", statut: "fait",
+    agent: "eclaireur-3", prisLe: "2026-12-14T15:40:00Z", faitLe: "2026-12-14T16:10:00Z", compteRendu: "5 cartes.", creeLe: "2026-12-14T15:30:00Z", depenseUsd: 3.03, cartes: 6,
+  };
+
+  it("le choix d'un label ne montre que ses cartes, avec le nombre de cartes de chaque label", () => {
+    rendre(ps);
+    const choix = screen.getByRole("combobox", { name: "Filtrer par label" });
+    expect([...choix.querySelectorAll("option")].map((o) => o.textContent)).toEqual(["Tous les labels", "dailyfit_calyra (2)", "radiant_calyra (1)", "Concepts nouveaux (1)"]);
+    fireEvent.change(choix, { target: { value: "L1" } });
+    expect(affichees()).toEqual(["autre.compte", "minuto.desalud"]);
+    fireEvent.change(choix, { target: { value: "concepts" } });
+    expect(affichees()).toEqual(["noxstrip"]);
+    fireEvent.change(choix, { target: { value: "" } });
+    expect(affichees()).toHaveLength(4);
+  });
+
+  it("le résultat d'une recherche : ses cartes (plus tard comprises), celles déjà décidées, et « Revenir »", async () => {
+    pr.lireCartesDecideesDuSujet.mockResolvedValue([{ handle: "deja.pris", statut: "valide", labelNom: "dailyfit_calyra" }, { handle: "non.merci", statut: "refuse", labelNom: null }]);
+    const onFermerSujet = vi.fn();
+    rendre(ps, { sujet, onFermerSujet });
+    expect(affichees()).toEqual(["femiqe.health", "minuto.desalud", "noxstrip", "plus.tard"]);
+    const cadre = screen.getByTestId("resultat-recherche");
+    expect(cadre).toHaveTextContent("Recherche libre");
+    expect(cadre).toHaveTextContent("eclaireur-3 · 14 déc. · 6 cartes");
+    expect(cadre).toHaveTextContent("4 cartes à décider ou mises à plus tard, ci-dessous.");
+    await waitFor(() => expect(cadre).toHaveTextContent("Validée : @deja.pris (dailyfit_calyra). Refusée : @non.merci."));
+    expect(pr.lireCartesDecideesDuSujet).toHaveBeenCalledWith("libre");
+    fireEvent.click(within(cadre).getByRole("button", { name: /Revenir à toutes les propositions/ }));
+    expect(onFermerSujet).toHaveBeenCalled();
+  });
+});
+
+describe("onglet « Propositions » : le TikTok sur place (14/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+
+  it("un clic sur un post le lit ici, dans le lecteur officiel ; un seul lecteur, on change de post et on décide sans fermer", async () => {
+    const ex = (n: number) => ({ url: `https://www.tiktok.com/@minuto.desalud/photo/75000000000000000${n}`, vues: 1000 * n, accroche: `post ${n}`, miniature: `https://img.test/${n}.jpg` });
+    const p = proposition({ handle: "minuto.desalud", exemples: [ex(1), ex(2), ex(3)] });
+    rendre([p]);
+    fireEvent.click(screen.getByAltText("@minuto.desalud, TikTok 2").closest("button")!);
+
+    const dialogue = screen.getByRole("dialog");
+    expect(within(dialogue).getByText("@minuto.desalud sur TikTok")).toBeInTheDocument();
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/750000000000000002");
+    expect(within(dialogue).getByRole("button", { name: /Post 2/ })).toHaveAttribute("aria-pressed", "true");
+
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Post 3/ }));
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/750000000000000003");
+    expect(within(dialogue).getByRole("link", { name: /tiktok\.com/ })).toHaveAttribute("href", "https://www.tiktok.com/@minuto.desalud");
+
+    fireEvent.click(within(dialogue).getByRole("button", { name: /À importer/ }));
+    expect(actions.onPasser).toHaveBeenCalledWith(p, "a_importer");
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+  });
+
+  it("« profil » sur la carte montre le module profil de TikTok du compte, un seul cadre ; on passe ensuite à un post", () => {
+    const p = proposition({ handle: "femiqe.health", exemples: [{ url: "https://www.tiktok.com/@femiqe.health/photo/7500000000000000004", vues: 352000, accroche: "Hoog cortisol" }] });
+    rendre([p]);
+    fireEvent.click(screen.getByRole("button", { name: "Voir le profil de @femiqe.health ici" }));
+    const dialogue = screen.getByRole("dialog");
+    expect(within(dialogue).getByRole("button", { name: /Le profil/ })).toHaveAttribute("aria-pressed", "true");
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(within(dialogue).getByTitle("Profil de @femiqe.health sur TikTok")).toHaveAttribute("src", "https://www.tiktok.com/embed/@femiqe.health");
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Post 1/ }));
+    expect(dialogue.querySelectorAll("iframe")).toHaveLength(1);
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/7500000000000000004");
+  });
+
+  it("l'accroche d'un post l'ouvre aussi ; « Plus tard » depuis le lecteur", async () => {
+    const p = proposition({ handle: "noxstrip", exemples: [{ url: "https://www.tiktok.com/@noxstrip/video/7500000000000000009", vues: 219000, accroche: "Dingen die je nachts doet" }] });
+    rendre([p]);
+    fireEvent.click(screen.getByRole("button", { name: "Dingen die je nachts doet" }));
+    const dialogue = screen.getByRole("dialog");
+    expect(dialogue.querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/7500000000000000009");
+    fireEvent.click(within(dialogue).getByRole("button", { name: /Plus tard/ }));
+    expect(actions.onDecider).toHaveBeenCalledWith(p, "plus_tard");
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+  });
+});
+
+describe("onglet « Propositions » : « Une par une » (15/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+  const ex = (h: string, n: number) => ({ url: `https://www.tiktok.com/@${h}/photo/76000000000000000${n}`, vues: 10000 * n, accroche: `post ${n}` });
+  const cartes = [
+    proposition({ id: "a", handle: "alpha", score: 90, exemples: [ex("alpha", 1)] }),
+    proposition({ id: "b", handle: "bravo", score: 80 }),
+    proposition({ id: "c", handle: "charlie", score: 70 }),
+    proposition({ id: "d", handle: "delta", score: 60 }),
+  ];
+  const ouverte = () => screen.getByTestId("une-par-une").getAttribute("data-proposition-ouverte");
+
+  it("les cartes s'ouvrent l'une après l'autre, profil TikTok ouvert ; on décide au clavier et la suivante arrive", () => {
+    const vue = rendre(cartes);
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    expect(ouverte()).toBe("alpha");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("4 cartes à voir");
+    expect(screen.getByTitle("Profil de @alpha sur TikTok")).toHaveAttribute("src", "https://www.tiktok.com/embed/@alpha");
+    expect(screen.getByTestId("une-par-une").querySelectorAll("iframe")).toHaveLength(1);
+
+    // Un post d'exemple à un clic, puis la carte suivante rouvre sur son profil.
+    fireEvent.click(screen.getByRole("button", { name: /Post 1/ }));
+    expect(screen.getByTestId("une-par-une").querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/760000000000000001");
+
+    fireEvent.keyDown(window, { key: "ArrowDown" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[0], "plus_tard");
+    expect(ouverte()).toBe("bravo");
+    expect(screen.getByTitle("Profil de @bravo sur TikTok")).toBeInTheDocument();
+
+    fireEvent.keyDown(window, { key: "2" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[1], "refuse", RAISONS_REFUS[1].raison);
+    expect(ouverte()).toBe("charlie");
+
+    // → : la fenêtre du label s'ouvre (côté page) ; la carte reste jusqu'à ce qu'elle quitte la liste.
+    fireEvent.keyDown(window, { key: "ArrowRight" });
+    expect(actions.onPasser).toHaveBeenCalledWith(cartes[2], "a_importer");
+    expect(ouverte()).toBe("charlie");
+    vue.rerender(
+      <QueryClientProvider client={new QueryClient()}>
+        <VuePropositions propositions={[cartes[3]]} recherche="" section="" sectionDe={() => "sophia"} handlesBible={new Set()} actions={actions} occupes={new Set()} />
+      </QueryClientProvider>,
+    );
+    expect(ouverte()).toBe("delta");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("1 carte à voir · 3 décidées, 0 passée ici");
+  });
+
+  it("Passer garde la carte à décider ; à la fin, « Revoir les cartes passées » ; les boutons font pareil", () => {
+    rendre(cartes.slice(0, 2));
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    fireEvent.keyDown(window, { key: " " });
+    expect(ouverte()).toBe("bravo");
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    fireEvent.click(within(screen.getByRole("group", { name: "Refuser @bravo" })).getByRole("button", { name: /Images pas réutilisables/ }));
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[1], "refuse", RAISONS_REFUS[2].raison);
+    expect(screen.getByTestId("une-par-une")).toHaveTextContent("Toutes les cartes sont vues : 1 décidée ici, 1 passée (toujours à décider).");
+    fireEvent.click(screen.getByRole("button", { name: /Revoir les cartes passées/ }));
+    expect(ouverte()).toBe("alpha");
+  });
+
+  it("le clavier ne décide rien quand une fenêtre est ouverte (choix du label) ou qu'on écrit dans un champ", () => {
+    rendre(cartes.slice(0, 1));
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    fireEvent.keyDown(screen.getByRole("combobox", { name: "Filtrer par label" }), { key: "ArrowDown" });
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    const fenetre = document.createElement("div");
+    fenetre.setAttribute("role", "dialog");
+    document.body.appendChild(fenetre);
+    fireEvent.keyDown(window, { key: "1" });
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    fenetre.remove();
+    fireEvent.keyDown(window, { key: "1" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[0], "refuse", RAISONS_REFUS[0].raison);
   });
 });

@@ -36,6 +36,7 @@ export interface PipelineAction {
 /** Cleaning — `cleanImage` (_shared/gemini.ts + fal/replicate). */
 export function schemaCleaning(
   principal: "fal" | "replicate" = "fal",
+  kontext = true,
 ): PipelineAction {
   const second = principal === "fal" ? "replicate" : "fal";
   const fal = {
@@ -50,6 +51,18 @@ export function schemaCleaning(
   const b = principal === "fal" ? replicate : fal;
   const nomA = principal === "fal" ? "Fal" : "Replicate";
   const nomB = second === "fal" ? "Fal" : "Replicate";
+  // 14/12 : à l'import, Kontext rapide passe avant le principal au premier essai.
+  const etapeKontext: PipelineStep = {
+    id: "kontext",
+    rang: "⓪",
+    label: "Kontext rapide (import, 1er essai)",
+    kind: "api",
+    api: "prunaai/flux-kontext-fast",
+    env: "REPLICATE_API_TOKEN",
+    onFail: `Écart > 25 sur 255 avec l'original, erreur ou sortie noire → ${nomA}`,
+    detail: "≈ 0,01 $ l'image. Écart : niveaux de gris, 180 px de large, flou σ 1,2 (_shared/ecart_images.ts)",
+    reglage: "nettoyage.kontext_rapide",
+  };
 
   return {
     id: "cleaning",
@@ -58,6 +71,7 @@ export function schemaCleaning(
     description:
       "Retrait de texte, puis (import TikTok) upscale Fal SeedVR, puis strip C2PA. Ordre Fal↔Replicate configurable.",
     steps: [
+      ...(kontext ? [etapeKontext] : []),
       {
         id: "principal",
         rang: "①",

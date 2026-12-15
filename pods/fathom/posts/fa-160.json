@@ -1,0 +1,194 @@
+{
+ "id": "fa-160",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7701030180894068000",
+  "vues": 10400
+ },
+ "titre": {
+  "en": "10/10 Study Skills That Beat Cramming"
+ },
+ "legendes": {
+  "en": "10/10 Study Skills That Beat Cramming #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7515913503778114334"
+ },
+ "notes": "cta C, Sophia en 3e étape (pas d'étape LockedIn au milieu chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Study Skills That Beat Cramming », 10,4 k vues, 26/10 ; leur slide de pub finale LockedIn retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "STUDY SKILLS",
+     "THAT BEAT",
+     [
+      {
+       "t": "CRAMMING",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "REMEMBER WHAT YOU READ",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ie-__POGl8Q",
+     "titre": "How I ACE my Exams with the ACTIVE RECALL STUDY METHOD",
+     "chaine": "Mike and Matty",
+     "vues": "304K views",
+     "date": "6 years ago",
+     "duree": "5:05",
+     "avatar": "https://yt3.ggpht.com/7Fm6BSLcRweeO9ty5vO6I0JPf4kJT0r4G8El4Gobe7YvyOhhuKwyCBZF_lPYhNueJpoz0NVobQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Close the notes and write what you remember."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SPACE OUT YOUR REVISION",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p3-o0pxDrL0",
+     "titre": "How to use Flash Cards - Study Tips -  Spaced Repetition",
+     "chaine": "Socratica",
+     "vues": "630K views",
+     "date": "10 years ago",
+     "duree": "5:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlQXdvRf6MAxtAI_K012Y74lTmud915EMTOQ8xvMLFmTI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "6 minutes. Review it tomorrow, then in three days."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN SOMETHING EVERY DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "TAKE NOTES THAT STICK",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "njstk6xlrh0",
+     "titre": "How I take notes - Tips for neat and efficient note taking | Studytee",
+     "chaine": "studytee",
+     "vues": "18M views",
+     "date": "7 years ago",
+     "duree": "7:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kFCEDqNu2YJXp6yQt2qlyu3zcrIaYM0YSpGu1OUoCNLVw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Write the question first, answer under it."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "PUT YOUR PHONE AWAY",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B2IPxfoHwp8",
+     "titre": "Phone Addict? (Start this tonight)",
+     "chaine": "Sahil Bloom",
+     "vues": "1.9M views",
+     "date": "8 months ago",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/NE5WU7OE4hSeKEfSYi4kclWiB84zCZ0uyre9k55Mevx8Y0E1UabJ6ftPdUbZiGxloJemK0oYA9E=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Leave it in another room before you start."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "STOP PUTTING IT OFF",
+       "couleur": "#2a8a8a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "48jlHaxZnig",
+     "titre": "How to Stop Procrastination & Increase Motivation | Dr. Andrew Huberman",
+     "chaine": "Huberman Lab Clips",
+     "vues": "1.5M views",
+     "date": "3 years ago",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/QG1pXMniOcWnJhTcGl3etDb9m8pZn5TsISM1qrQklZd6ExIlhArVOJ-MffOB9jgRl78BybHAdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "7 minutes. Open the book and do just two minutes."
+    ]
+   }
+  }
+ ]
+}

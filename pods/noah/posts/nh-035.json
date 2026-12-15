@@ -1,0 +1,551 @@
+{
+ "id": "nh-035",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+  "vues": 12100,
+  "publie_le": "2026-11-22",
+  "accroche": "10/10 toxic behaviours every man should have (20s edition)"
+ },
+ "titre": {
+  "en": "10/10 toxic behaviours every man should have (20s edition)",
+  "hu": "10/10 toxikus szokás, ami minden férfinak kell (huszonévesek kiadás)",
+  "sr": "10/10 toksičnih navika za svakog muškarca (izdanje za dvadesete)",
+  "it": "10/10 comportamenti tossici che ogni uomo dovrebbe avere (versione vent'anni)",
+  "ro": "10/10 comportamente toxice pentru orice bărbat (ediția anilor 20)",
+  "pt-BR": "10/10 comportamentos tóxicos que todo homem deveria ter (edição 20 e poucos)",
+  "tr": "Her erkekte olması gereken 10/10 toksik davranış (20'li yaşlar versiyonu)"
+ },
+ "legendes": {
+  "en": "toxic, but make it productive. save this.\n\n#selfimprovement #discipline #masculinity #lockedin #mindset",
+  "hu": "toxikus, de produktív módon. mentsd el.\n\n#önfejlesztés #fegyelem #férfiak #fókusz #mindset",
+  "sr": "toksično, ali produktivno. sačuvaj ovo.\n\n#samorazvoj #disciplina #muškarci #fokus #mindset",
+  "it": "tossico, ma in modo produttivo. salvalo.\n\n#crescitapersonale #disciplina #uomini #focus #mindset",
+  "ro": "toxic, dar productiv. salvează asta.\n\n#dezvoltarepersonala #disciplina #barbati #focus #mindset",
+  "pt-BR": "tóxico, mas do jeito produtivo. salva isso.\n\n#autodesenvolvimento #disciplina #masculinidade #foco #mindset",
+  "tr": "toksik ama verimli şekilde. bunu kaydet.\n\n#kişiselgelişim #disiplin #erkek #odak #mindset"
+ },
+ "musique": {
+  "titre": "Solitude - Slowed",
+  "url": "https://www.tiktok.com/music/solitude-slowed-7414756247739172881"
+ },
+ "images": {
+  "images/source/7711116557686000902/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 1
+  },
+  "images/source/7711116557686000902/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 2
+  },
+  "images/source/7711116557686000902/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 3
+  },
+  "images/source/7711116557686000902/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 4
+  },
+  "images/source/7711116557686000902/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 5
+  },
+  "images/source/7711116557686000902/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 6
+  },
+  "images/source/7711116557686000902/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711116557686000902",
+   "slide": 7
+  },
+  "images/banque/homme-miroir-evier.jpg": {
+   "source": "banque",
+   "banque": "63560741-0b5e-4f8e-ac57-90cfc258e3cb"
+  },
+  "images/banque/homme-miroir-rond.jpg": {
+   "source": "banque",
+   "banque": "96cdd479-38b5-4f7a-9591-4088a56a8810"
+  },
+  "images/banque/lion-regard.jpg": {
+   "source": "banque",
+   "banque": "eb21b8bd-7079-40e8-b0a1-0575b703820e"
+  }
+ },
+ "notes": "Remake de son post « 10/10 toxic behaviours every man should have (20s edition) » (12,1 k vues, 22/11), en tête de sa liste depuis des jours : ses slides sont en 3:4 (1200 × 1600) et l'atelier les refusait ; cli-source les pose maintenant sans rien couper au centre de son fond blanc. SANS IA : ses 7 slides au pixel près (images/source/7711116557686000902), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : sa scène de film (l'homme au miroir) remplacée par un homme penché devant son miroir (banque), son étiquette « Egoist » (une marque) par un lion (banque) ; son symbole biohazard et son moine restent. Slide 3 : la même scène de film remplacée par un homme devant un miroir rond (banque). Slide 7 (sa slide Wondering) : sa capture et sa carte App Store effacées, le logo de Sophia à la place ; sa phrase sur Wondering devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7711116557686000902/1.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "image",
+     "src": "images/banque/homme-miroir-evier.jpg",
+     "box": [
+      388,
+      112,
+      262,
+      244
+     ]
+    },
+    {
+     "id": "l",
+     "type": "image",
+     "src": "images/banque/lion-regard.jpg",
+     "box": [
+      664,
+      118,
+      274,
+      238
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      90,
+      398,
+      900,
+      196
+     ],
+     "largeur": 880
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 31,
+     "box": [
+      300,
+      588,
+      480,
+      52
+     ]
+    }
+   ],
+   "en": {
+    "t": "10/10 toxic behaviours\nevery man should have",
+    "p": "(20s edition)"
+   },
+   "hu": {
+    "t": "10/10 toxikus szokás,\nami minden férfinak kell",
+    "p": "(huszonévesek kiadás)"
+   },
+   "sr": {
+    "t": "10/10 toksičnih navika\nza svakog muškarca",
+    "p": "(izdanje za dvadesete)"
+   },
+   "it": {
+    "t": "10/10 comportamenti tossici\nche ogni uomo dovrebbe avere",
+    "p": "(versione vent'anni)"
+   },
+   "ro": {
+    "t": "10/10 comportamente toxice\npentru orice bărbat",
+    "p": "(ediția anilor 20)"
+   },
+   "pt-BR": {
+    "t": "10/10 comportamentos tóxicos\nque todo homem deveria ter",
+    "p": "(edição 20 e poucos)"
+   },
+   "tr": {
+    "t": "Her erkekte olması gereken\n10/10 toksik davranış",
+    "p": "(20'li yaşlar versiyonu)"
+   }
+  },
+  {
+   "image": "images/source/7711116557686000902/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 76,
+     "box": [
+      80,
+      192,
+      940,
+      215
+     ],
+     "largeur": 840
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 36,
+     "box": [
+      95,
+      430,
+      905,
+      445
+     ]
+    }
+   ],
+   "en": {
+    "t": "stop telling people\nyour plans",
+    "c": "You don't need to announce every little thing you're about to do. Keep some things to yourself and let people find out when there's actually something to show. You'll save yourself unnecessary opinions, pressure, and the temptation to mistake talking about your goals for making progress."
+   },
+   "hu": {
+    "t": "ne mondd el senkinek\na terveidet",
+    "c": "Nem kell bejelentened minden apróságot, amire készülsz. Tarts meg néhány dolgot magadnak, és hadd tudják meg az emberek akkor, amikor tényleg van mit mutatni. Megspórolsz magadnak egy csomó felesleges véleményt, nyomást, és azt a csapdát, hogy a céljaidról való beszélgetést összetéveszd a haladással."
+   },
+   "sr": {
+    "t": "prestani da pričaš ljudima\no svojim planovima",
+    "c": "Ne moraš da najavljuješ svaku sitnicu koju planiraš. Zadrži neke stvari za sebe i pusti ljude da saznaju kad stvarno bude imalo šta da se pokaže. Uštedećeš sebi nepotrebna mišljenja, pritisak i iskušenje da pričanje o ciljevima pomešaš sa napretkom."
+   },
+   "it": {
+    "t": "smetti di raccontare\ni tuoi piani",
+    "c": "Non devi annunciare ogni piccola cosa che stai per fare. Tieni qualcosa per te e lascia che la gente lo scopra quando c'è davvero qualcosa da mostrare. Ti risparmierai opinioni inutili, pressione e la tentazione di scambiare il parlare dei tuoi obiettivi per fare progressi."
+   },
+   "ro": {
+    "t": "nu le mai spune oamenilor\nplanurile tale",
+    "c": "Nu trebuie să anunți fiecare lucru mărunt pe care urmează să-l faci. Păstrează unele lucruri pentru tine și lasă-i pe oameni să afle când chiar ai ceva de arătat. Îți scutești păreri inutile, presiune și tentația de a confunda vorbitul despre obiective cu progresul."
+   },
+   "pt-BR": {
+    "t": "pare de contar\nseus planos pras pessoas",
+    "c": "Você não precisa anunciar cada coisinha que vai fazer. Guarde algumas coisas pra você e deixe as pessoas descobrirem quando tiver algo pra mostrar de verdade. Você se poupa de opiniões desnecessárias, de pressão e da tentação de confundir falar dos seus objetivos com progredir."
+   },
+   "tr": {
+    "t": "planlarını insanlara\nanlatmayı bırak",
+    "c": "Yapacağın her küçük şeyi duyurmak zorunda değilsin. Bazı şeyleri kendine sakla ve insanlar gerçekten gösterecek bir şey olduğunda öğrensin. Kendini gereksiz fikirlerden, baskıdan ve hedeflerin hakkında konuşmayı ilerleme sanma tuzağından kurtarırsın."
+   }
+  },
+  {
+   "image": "images/source/7711116557686000902/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 76,
+     "box": [
+      76,
+      190,
+      944,
+      215
+     ],
+     "largeur": 840
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 36,
+     "box": [
+      80,
+      440,
+      905,
+      440
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "src": "images/banque/homme-miroir-rond.jpg",
+     "box": [
+      532,
+      892,
+      454,
+      382
+     ]
+    }
+   ],
+   "en": {
+    "t": "be egoistic and\ndelusional",
+    "c": "Have an almost unreasonable amount of belief in what you can achieve. Apply for the opportunity you think you're underqualified for. Start the business you have no idea how to run yet. Set goals that make your current circumstances look ridiculous.\n\nObviously, you still need to do the work. But a little delusion can take you places excessive realism won't."
+   },
+   "hu": {
+    "t": "légy egoista és\nirreálisan magabiztos",
+    "c": "Higgy egészen észszerűtlen mértékben abban, amit el tudsz érni. Jelentkezz arra a lehetőségre, amire szerinted nem vagy elég képzett. Indítsd el a vállalkozást, amiről még fogalmad sincs, hogyan kell vezetni. Tűzz ki olyan célokat, amelyek mellett a mostani helyzeted nevetségesnek tűnik.\n\nPersze a munkát így is el kell végezned. De egy kis önámítás olyan helyekre is elvisz, ahová a túlzott realizmus nem."
+   },
+   "sr": {
+    "t": "budi egoista i\nnerealno samouveren",
+    "c": "Veruj gotovo nerazumno mnogo u ono što možeš da postigneš. Prijavi se za priliku za koju misliš da nisi dovoljno kvalifikovan. Pokreni posao za koji još nemaš pojma kako se vodi. Postavi ciljeve zbog kojih tvoja trenutna situacija izgleda smešno.\n\nNaravno, i dalje moraš da radiš. Ali malo zablude može da te odvede tamo gde preterani realizam neće."
+   },
+   "it": {
+    "t": "sii egoista e\nun po' illuso",
+    "c": "Abbi una fiducia quasi irragionevole in quello che puoi ottenere. Candidati per l'opportunità per cui pensi di non essere abbastanza qualificato. Avvia l'attività che ancora non hai idea di come gestire. Fissa obiettivi che fanno sembrare ridicola la tua situazione attuale.\n\nOvviamente il lavoro devi farlo lo stesso. Ma un po' di illusione ti porta dove il realismo eccessivo non arriva."
+   },
+   "ro": {
+    "t": "fii egoist și\npuțin delirant",
+    "c": "Ai o încredere aproape nerezonabilă în ce poți realiza. Aplică pentru oportunitatea pentru care crezi că nu ești suficient de calificat. Pornește afacerea pe care încă nu știi cum s-o conduci. Pune-ți obiective care fac situația ta de acum să pară ridicolă.\n\nEvident, tot trebuie să muncești. Dar puțină iluzie te duce unde realismul exagerat nu te duce."
+   },
+   "pt-BR": {
+    "t": "seja egoísta e\nmeio delirante",
+    "c": "Tenha uma confiança quase irracional no que você consegue alcançar. Se candidate pra oportunidade pra qual você acha que não tem qualificação. Comece o negócio que você ainda nem sabe como tocar. Defina metas que façam sua situação atual parecer ridícula.\n\nÉ claro que você ainda precisa trabalhar. Mas um pouco de delírio te leva a lugares onde realismo demais não leva."
+   },
+   "tr": {
+    "t": "bencil ve biraz\nhayalperest ol",
+    "c": "Neler başarabileceğine neredeyse mantıksız bir inancın olsun. Yeterince nitelikli olmadığını düşündüğün fırsata başvur. Nasıl yönetileceğini henüz bilmediğin işi kur. Şu anki durumunu gülünç gösteren hedefler koy.\n\nTabii ki işi yine de yapman gerekiyor. Ama biraz hayalperestlik, aşırı gerçekçiliğin götüremeyeceği yerlere götürür."
+   }
+  },
+  {
+   "image": "images/source/7711116557686000902/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 76,
+     "box": [
+      75,
+      200,
+      945,
+      215
+     ],
+     "largeur": 840
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 36,
+     "box": [
+      80,
+      440,
+      905,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "be selfish with\nyour time",
+    "c": "Stop treating your time like it's a public resource. You don't have to attend every event, entertain every conversation, or drop everything because someone needs a favour. Spend more of it doing things that actually matter to you."
+   },
+   "hu": {
+    "t": "légy önző\naz időddel",
+    "c": "Ne kezeld az idődet közkincsként. Nem kell elmenned minden eseményre, belemenned minden beszélgetésbe, vagy mindent eldobnod, mert valakinek szívesség kell. Töltsd több idődet olyasmivel, ami neked tényleg számít."
+   },
+   "sr": {
+    "t": "budi sebičan\nsa svojim vremenom",
+    "c": "Prestani da se ponašaš prema svom vremenu kao da je javno dobro. Ne moraš da ideš na svaki događaj, upuštaš se u svaki razgovor ili ostavljaš sve jer nekome treba usluga. Više ga troši na stvari koje su tebi zaista važne."
+   },
+   "it": {
+    "t": "sii egoista\ncol tuo tempo",
+    "c": "Smetti di trattare il tuo tempo come se fosse un bene pubblico. Non devi andare a ogni evento, stare dietro a ogni conversazione o mollare tutto perché qualcuno ha bisogno di un favore. Passane di più a fare cose che contano davvero per te."
+   },
+   "ro": {
+    "t": "fii egoist\ncu timpul tău",
+    "c": "Nu-ți mai trata timpul ca pe o resursă publică. Nu trebuie să mergi la fiecare eveniment, să întreții fiecare conversație sau să lași totul baltă pentru că cineva are nevoie de o favoare. Petrece mai mult din el făcând lucruri care contează cu adevărat pentru tine."
+   },
+   "pt-BR": {
+    "t": "seja egoísta\ncom seu tempo",
+    "c": "Pare de tratar seu tempo como se fosse um recurso público. Você não precisa ir a todo evento, dar corda pra toda conversa ou largar tudo porque alguém precisa de um favor. Use mais dele fazendo coisas que realmente importam pra você."
+   },
+   "tr": {
+    "t": "zamanın konusunda\nbencil ol",
+    "c": "Zamanına herkesin ortak malıymış gibi davranmayı bırak. Her etkinliğe gitmek, her sohbeti sürdürmek ya da biri iyilik istedi diye her şeyi bırakmak zorunda değilsin. Onu daha çok senin için gerçekten önemli olan şeylere harca."
+   }
+  },
+  {
+   "image": "images/source/7711116557686000902/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 76,
+     "box": [
+      97,
+      205,
+      943,
+      215
+     ],
+     "largeur": 840
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 36,
+     "box": [
+      100,
+      448,
+      430,
+      800
+     ]
+    }
+   ],
+   "en": {
+    "t": "refuse to explain every\ndecision you make",
+    "c": "Not everyone needs a detailed explanation for why you made a particular choice. Sometimes you don't want to go out. Sometimes you don't agree. Sometimes you just don't feel like doing something.\n\nYou can be respectful without turning every decision into a courtroom defence."
+   },
+   "hu": {
+    "t": "ne magyarázd meg\nminden döntésedet",
+    "c": "Nem mindenkinek jár részletes magyarázat arról, miért döntöttél valahogy. Néha nincs kedved elmenni. Néha nem értesz egyet. Néha egyszerűen nincs kedved valamihez.\n\nLehetsz tisztelettudó anélkül, hogy minden döntésedből tárgyalótermi védőbeszéd legyen."
+   },
+   "sr": {
+    "t": "odbij da objašnjavaš\nsvaku svoju odluku",
+    "c": "Ne treba svima detaljno objašnjenje zašto si nešto izabrao. Nekad ne želiš da izađeš. Nekad se ne slažeš. Nekad ti se jednostavno ne radi nešto.\n\nMožeš da budeš pristojan, a da svaku odluku ne pretvoriš u odbranu na sudu."
+   },
+   "it": {
+    "t": "rifiutati di spiegare\nogni decisione che prendi",
+    "c": "Non tutti hanno bisogno di una spiegazione dettagliata sul perché hai fatto una certa scelta. A volte non hai voglia di uscire. A volte non sei d'accordo. A volte semplicemente non ti va di fare qualcosa.\n\nPuoi essere rispettoso senza trasformare ogni decisione in un'arringa in tribunale."
+   },
+   "ro": {
+    "t": "refuză să explici\nfiecare decizie pe care o iei",
+    "c": "Nu toată lumea are nevoie de o explicație detaliată de ce ai făcut o anumită alegere. Uneori nu vrei să ieși. Uneori nu ești de acord. Uneori pur și simplu n-ai chef să faci ceva.\n\nPoți fi respectuos fără să transformi fiecare decizie într-o pledoarie la tribunal."
+   },
+   "pt-BR": {
+    "t": "se recuse a explicar\ncada decisão sua",
+    "c": "Nem todo mundo precisa de uma explicação detalhada de por que você fez uma escolha. Às vezes você não quer sair. Às vezes você não concorda. Às vezes você só não está a fim de fazer alguma coisa.\n\nDá pra ser respeitoso sem transformar cada decisão numa defesa de tribunal."
+   },
+   "tr": {
+    "t": "verdiğin her kararı\naçıklamayı reddet",
+    "c": "Herkesin belli bir seçimi neden yaptığına dair ayrıntılı bir açıklamaya ihtiyacı yok. Bazen dışarı çıkmak istemezsin. Bazen katılmazsın. Bazen sadece bir şeyi yapmak içinden gelmez.\n\nHer kararını bir mahkeme savunmasına çevirmeden de saygılı olabilirsin."
+   }
+  },
+  {
+   "image": "images/source/7711116557686000902/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 76,
+     "box": [
+      100,
+      205,
+      940,
+      215
+     ],
+     "largeur": 840
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 36,
+     "box": [
+      100,
+      448,
+      430,
+      800
+     ]
+    }
+   ],
+   "en": {
+    "t": "make your peace non-\nnegotiable",
+    "c": "Stop willingly entertaining things that keep disturbing your peace. Constant drama, unnecessary arguments, people who drain you, and situations you already know aren't good for you.\n\nNot everything deserves your attention. Some things are better left alone."
+   },
+   "hu": {
+    "t": "a lelki békéd\nnem alku tárgya",
+    "c": "Ne engedd be önként azt, ami folyton felborítja a nyugalmadat. Állandó dráma, felesleges viták, emberek, akik leszívnak, és helyzetek, amelyekről már tudod, hogy nem tesznek jót.\n\nNem minden érdemli meg a figyelmedet. Néhány dolgot jobb békén hagyni."
+   },
+   "sr": {
+    "t": "tvoj mir nije\npredmet pregovora",
+    "c": "Prestani da svojevoljno trpiš stvari koje ti stalno remete mir. Stalne drame, nepotrebne svađe, ljude koji te iscrpljuju i situacije za koje već znaš da ti ne prijaju.\n\nNe zaslužuje sve tvoju pažnju. Neke stvari je bolje ostaviti na miru."
+   },
+   "it": {
+    "t": "rendi la tua pace\nnon negoziabile",
+    "c": "Smetti di dare spazio di tua volontà a cose che continuano a disturbare la tua pace. Drammi continui, discussioni inutili, persone che ti prosciugano e situazioni che sai già che non ti fanno bene.\n\nNon tutto merita la tua attenzione. Certe cose è meglio lasciarle stare."
+   },
+   "ro": {
+    "t": "fă-ți liniștea\nnenegociabilă",
+    "c": "Nu mai primi de bunăvoie lucruri care îți tot strică liniștea. Drame constante, certuri inutile, oameni care te storc de energie și situații despre care știi deja că nu-ți fac bine.\n\nNu totul merită atenția ta. Unele lucruri e mai bine să le lași în pace."
+   },
+   "pt-BR": {
+    "t": "torne sua paz\ninegociável",
+    "c": "Pare de dar espaço por vontade própria pra coisas que vivem tirando sua paz. Drama constante, discussões desnecessárias, pessoas que te sugam e situações que você já sabe que não te fazem bem.\n\nNem tudo merece sua atenção. Algumas coisas é melhor deixar quieto."
+   },
+   "tr": {
+    "t": "huzurunu pazarlık\nkonusu yapma",
+    "c": "Huzurunu sürekli bozan şeylere kendi isteğinle yer açmayı bırak. Bitmeyen dramlar, gereksiz tartışmalar, enerjini emen insanlar ve sana iyi gelmediğini zaten bildiğin durumlar.\n\nHer şey dikkatini hak etmez. Bazı şeyleri kendi hâline bırakmak daha iyidir."
+   }
+  },
+  {
+   "image": "images/source/7711116557686000902/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      270,
+      1060,
+      310,
+      135
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      95,
+      385,
+      470,
+      50
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 76,
+     "box": [
+      100,
+      205,
+      960,
+      222
+     ],
+     "largeur": 900
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 36,
+     "box": [
+      100,
+      430,
+      440,
+      800
+     ]
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      560,
+      430,
+      500,
+      790
+     ]
+    }
+   ],
+   "en": {
+    "t": "be obsessed with learning",
+    "c": "Well, this one's not particularly toxic but... You can't be toxic and dumb, bro. Every day I do one short lesson on Sophia, written by teachers.\n\nHistory, philosophy, science, with a quiz after each lesson so it actually sticks. 10 minutes a day."
+   },
+   "hu": {
+    "t": "légy megszállottja a tanulásnak",
+    "c": "Oké, ez nem különösebben toxikus, de... Nem lehetsz toxikus és buta is, tesó. Én minden nap csinálok egy rövid leckét a Sophia alkalmazásban, tanárok írják.\n\nTörténelem, filozófia, tudomány, minden lecke után egy kvíz, hogy tényleg megmaradjon. Napi 10 perc."
+   },
+   "sr": {
+    "t": "budi opsednut učenjem",
+    "c": "Dobro, ova baš i nije toksična, ali... Ne možeš da budeš i toksičan i glup, brate. Ja svaki dan uradim jednu kratku lekciju u aplikaciji Sophia, pišu ih profesori.\n\nIstorija, filozofija, nauka, sa kvizom posle svake lekcije da ti stvarno ostane u glavi. 10 minuta dnevno."
+   },
+   "it": {
+    "t": "sii ossessionato dall'imparare",
+    "c": "Ok, questa non è proprio tossica, però... Non puoi essere tossico e ignorante, fra. Ogni giorno faccio una lezione breve su Sophia, scritta da professori.\n\nStoria, filosofia, scienze, con un quiz dopo ogni lezione così ti resta davvero. 10 minuti al giorno."
+   },
+   "ro": {
+    "t": "fii obsedat de învățat",
+    "c": "Bine, asta nu e chiar toxică, dar... Nu poți fi și toxic, și prost, frate. Eu fac în fiecare zi o lecție scurtă pe Sophia, scrisă de profesori.\n\nIstorie, filozofie, științe, cu un quiz după fiecare lecție ca să-ți rămână chiar în cap. 10 minute pe zi."
+   },
+   "pt-BR": {
+    "t": "seja obcecado por aprender",
+    "c": "Tá, essa não é tão tóxica assim, mas... Você não pode ser tóxico e burro, mano. Todo dia eu faço uma lição curta no Sophia, escrita por professores.\n\nHistória, filosofia, ciências, com um quiz depois de cada lição pra fixar de verdade. 10 minutos por dia."
+   },
+   "tr": {
+    "t": "öğrenmeye takıntılı ol",
+    "c": "Tamam, bu pek toksik sayılmaz ama... Hem toksik hem cahil olamazsın kanka. Ben her gün Sophia'da öğretmenlerin yazdığı kısa bir ders yapıyorum.\n\nTarih, felsefe, bilim; her dersten sonra gerçekten akılda kalsın diye kısa bir test. Günde 10 dakika."
+   }
+  }
+ ]
+}

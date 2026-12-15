@@ -1,0 +1,1037 @@
+{
+ "id": "my-042",
+ "format": "cartes",
+ "source": {
+  "url": "https://www.tiktok.com/@kenziefit7/photo/7705600037425843487",
+  "vues": 344900,
+  "publie_le": "2026-11-08",
+  "accroche": "screenshots every gym girl needs in her camera roll >>>"
+ },
+ "titre": {
+  "fr": "les captures d’écran que toute gym girl devrait avoir dans sa galerie",
+  "en": "screenshots every gym girl should have in her camera roll",
+  "sr": "screenshotovi koje svaka gym girl treba da ima u galeriji",
+  "hu": "képernyőképek, amiket minden gym girlnek el kellene mentenie",
+  "it": "gli screenshot che ogni gym girl dovrebbe avere in galleria",
+  "ro": "capturile de ecran pe care orice gym girl ar trebui să le aibă în galerie",
+  "de": "Screenshots, die jede Gym Girl in ihrer Galerie haben sollte"
+ },
+ "legendes": {
+  "fr": "enregistre-les pour plus tard 🎀 #gymgirls #conseilsmuscu #fitness",
+  "en": "save these for later 🎀 #gymgirls #gymtips #fitness",
+  "sr": "sačuvaj za kasnije 🎀 #gymgirls #saveti #fitnes",
+  "hu": "mentsd el későbbre 🎀 #gymgirls #edzestippek #fitnesz",
+  "it": "salvali per dopo 🎀 #gymgirls #consiglipalestra #fitness",
+  "ro": "salvează-le pentru mai târziu 🎀 #gymgirls #sfaturisala #fitness",
+  "de": "speicher sie dir für später 🎀 #gymgirls #fitnesstipps #fitness"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (15/12) de son post prouvé du 08/11 (345 k vues, « screenshots every gym girl needs in her camera roll », ses infographies de @kenziefit7, compte modèle ajouté), à son rang dans la liste : son format cartes (une photo de couverture, des infographies qui se sauvegardent : qui fait quoi pour les fessiers, pourquoi elles ne poussent pas, la récupération, le cardio avant ou après), nos sujets, nos textes et nos exercices (rendus 3D de la banque), la slide Calyra au milieu à la place de sa slide d’appli (carte et phrase neuves). Couverture neuve (Seedream), vue de dessus, sans visage ni marque. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/couverture-carte-b.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, overhead point-of-view photo looking down at white sneakers on a dark gym rubber floor next to a plain cream over-ear headphones, a plain pink water bottle with no label and a folded plain beige hoodie, only feet in black leggings visible, nothing written anywhere, no dumbbells. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/exercices/hip-thrust.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell hip thrust, upper back resting on a flat bench, barbell across the hips, side view. The gluteus maximus muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/machine-abducteurs.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a hip abduction gym machine, pushing the pads outward with the knees, front view. The upper side of the glutes (gluteus medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-carte-b.jpg",
+   "texte_y": 230,
+   "fr": {
+    "texte": "les captures d’écran que toute gym girl devrait avoir dans sa galerie >>>"
+   },
+   "en": {
+    "texte": "screenshots every gym girl should have in her camera roll >>>"
+   },
+   "sr": {
+    "texte": "screenshotovi koje svaka gym girl treba da ima u galeriji >>>"
+   },
+   "hu": {
+    "texte": "képernyőképek, amiket minden gym girlnek el kellene mentenie >>>"
+   },
+   "it": {
+    "texte": "gli screenshot che ogni gym girl dovrebbe avere in galleria >>>"
+   },
+   "ro": {
+    "texte": "capturile de ecran pe care orice gym girl ar trebui să le aibă în galerie >>>"
+   },
+   "de": {
+    "texte": "Screenshots, die jede Gym Girl in ihrer Galerie haben sollte >>>"
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "lignes",
+   "items": [
+    {
+     "image": "images/exercices/hip-thrust.jpg"
+    },
+    {
+     "image": "images/exercices/souleve-de-terre-roumain.jpg"
+    },
+    {
+     "image": "images/exercices/machine-abducteurs.jpg"
+    }
+   ],
+   "fr": {
+    "focus": "connais tes exercices",
+    "titre": [
+     "fessiers",
+     "qui fait quoi"
+    ],
+    "sous": "trois muscles, trois rôles",
+    "lignes": [
+     {
+      "titre": "grand fessier",
+      "texte": "hip thrust : le travail le plus direct"
+     },
+     {
+      "titre": "ischios + fessiers",
+      "texte": "soulevé de terre roumain : un long étirement sous charge"
+     },
+     {
+      "titre": "fessier latéral",
+      "texte": "machine abducteurs : le galbe sur les côtés"
+     }
+    ]
+   },
+   "en": {
+    "focus": "know your exercises",
+    "titre": [
+     "glutes",
+     "what works what"
+    ],
+    "sous": "three muscles, three jobs",
+    "lignes": [
+     {
+      "titre": "big glute",
+      "texte": "hip thrust: the most direct work for the glutes"
+     },
+     {
+      "titre": "hamstrings + glutes",
+      "texte": "romanian deadlift: a long stretch under load"
+     },
+     {
+      "titre": "side glute",
+      "texte": "abductor machine: the shape of your hips"
+     }
+    ]
+   },
+   "sr": {
+    "focus": "upoznaj svoje vežbe",
+    "titre": [
+     "gluteusi",
+     "šta radi šta"
+    ],
+    "sous": "tri mišića, tri uloge",
+    "lignes": [
+     {
+      "titre": "veliki gluteus",
+      "texte": "hip thrust: najdirektniji rad za gluteuse"
+     },
+     {
+      "titre": "zadnja loža + gluteusi",
+      "texte": "rumunsko mrtvo dizanje: dugo istezanje pod opterećenjem"
+     },
+     {
+      "titre": "bočni gluteus",
+      "texte": "mašina za abduktore: oblik bokova sa strane"
+     }
+    ]
+   },
+   "hu": {
+    "focus": "ismerd a gyakorlataidat",
+    "titre": [
+     "farizom",
+     "mi mire jó"
+    ],
+    "sous": "három izom, három szerep",
+    "lignes": [
+     {
+      "titre": "nagy farizom",
+      "texte": "hip thrust: a legközvetlenebb munka a farizomnak"
+     },
+     {
+      "titre": "combhajlító + farizom",
+      "texte": "román felhúzás: hosszú nyújtás terhelés alatt"
+     },
+     {
+      "titre": "oldalsó farizom",
+      "texte": "combtávolító gép: a csípő oldalsó íve"
+     }
+    ]
+   },
+   "it": {
+    "focus": "conosci i tuoi esercizi",
+    "titre": [
+     "glutei",
+     "cosa fa cosa"
+    ],
+    "sous": "tre muscoli, tre ruoli",
+    "lignes": [
+     {
+      "titre": "grande gluteo",
+      "texte": "hip thrust: il lavoro più diretto per i glutei"
+     },
+     {
+      "titre": "femorali + glutei",
+      "texte": "stacco rumeno: un lungo allungamento sotto carico"
+     },
+     {
+      "titre": "gluteo laterale",
+      "texte": "macchina abduttori: la forma sui fianchi"
+     }
+    ]
+   },
+   "ro": {
+    "focus": "cunoaște-ți exercițiile",
+    "titre": [
+     "fesieri",
+     "ce face ce"
+    ],
+    "sous": "trei mușchi, trei roluri",
+    "lignes": [
+     {
+      "titre": "fesier mare",
+      "texte": "hip thrust: cea mai directă lucrare pentru fesieri"
+     },
+     {
+      "titre": "femurali + fesieri",
+      "texte": "îndreptări românești: o întindere lungă sub greutate"
+     },
+     {
+      "titre": "fesier lateral",
+      "texte": "aparat abductori: forma șoldurilor în lateral"
+     }
+    ]
+   },
+   "de": {
+    "focus": "kenne deine Übungen",
+    "titre": [
+     "Po",
+     "was wirkt wo"
+    ],
+    "sous": "drei Muskeln, drei Aufgaben",
+    "lignes": [
+     {
+      "titre": "großer Gesäßmuskel",
+      "texte": "Hip Thrust: die direkteste Arbeit für den Po"
+     },
+     {
+      "titre": "Beinbeuger + Po",
+      "texte": "Rumänisches Kreuzheben: eine lange Dehnung unter Last"
+     },
+     {
+      "titre": "seitlicher Po",
+      "texte": "Abduktorenmaschine: die Form an den Hüften"
+     }
+    ]
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "lignes",
+   "fr": {
+    "focus": "vérifie d’abord ça",
+    "titre": [
+     "fessiers",
+     "qui ne poussent pas ?"
+    ],
+    "sous": "six causes fréquentes",
+    "lignes": [
+     {
+      "titre": "pas de surcharge progressive",
+      "texte": "mêmes charges, mêmes reps, chaque semaine"
+     },
+     {
+      "titre": "des exercices au hasard",
+      "texte": "choisis-en quelques-uns et répète-les"
+     },
+     {
+      "titre": "pas de régularité",
+      "texte": "un plan a besoin de semaines, pas de jours"
+     },
+     {
+      "titre": "pas assez de protéines",
+      "texte": "le muscle a besoin de matière pour se construire"
+     },
+     {
+      "titre": "pas assez de récupération",
+      "texte": "le sommeil et les jours de repos comptent"
+     },
+     {
+      "titre": "une routine qui change sans cesse",
+      "texte": "répète-la pour voir des progrès"
+     }
+    ]
+   },
+   "en": {
+    "focus": "check these first",
+    "titre": [
+     "glutes",
+     "not growing?"
+    ],
+    "sous": "six common causes",
+    "lignes": [
+     {
+      "titre": "no progressive overload",
+      "texte": "same weights, same reps, every week"
+     },
+     {
+      "titre": "random exercises",
+      "texte": "pick a few and repeat them"
+     },
+     {
+      "titre": "no consistency",
+      "texte": "a plan needs weeks, not days"
+     },
+     {
+      "titre": "too little protein",
+      "texte": "muscle needs building material"
+     },
+     {
+      "titre": "too little recovery",
+      "texte": "sleep and rest days count"
+     },
+     {
+      "titre": "changing the routine too often",
+      "texte": "repeat it to see progress"
+     }
+    ]
+   },
+   "sr": {
+    "focus": "proveri prvo ovo",
+    "titre": [
+     "gluteusi",
+     "ne rastu?"
+    ],
+    "sous": "šest čestih uzroka",
+    "lignes": [
+     {
+      "titre": "bez progresivnog opterećenja",
+      "texte": "iste težine, ista ponavljanja, svake nedelje"
+     },
+     {
+      "titre": "nasumične vežbe",
+      "texte": "izaberi nekoliko i ponavljaj ih"
+     },
+     {
+      "titre": "bez doslednosti",
+      "texte": "planu trebaju nedelje, ne dani"
+     },
+     {
+      "titre": "premalo proteina",
+      "texte": "mišiću treba materijal za izgradnju"
+     },
+     {
+      "titre": "premalo oporavka",
+      "texte": "san i dani odmora se računaju"
+     },
+     {
+      "titre": "rutina koja se stalno menja",
+      "texte": "ponavljaj je da vidiš napredak"
+     }
+    ]
+   },
+   "hu": {
+    "focus": "ezt ellenőrizd először",
+    "titre": [
+     "farizom",
+     "nem nő?"
+    ],
+    "sous": "hat gyakori ok",
+    "lignes": [
+     {
+      "titre": "nincs fokozatos terhelés",
+      "texte": "ugyanazok a súlyok és ismétlések minden héten"
+     },
+     {
+      "titre": "random gyakorlatok",
+      "texte": "válassz párat, és ismételd őket"
+     },
+     {
+      "titre": "nincs következetesség",
+      "texte": "egy tervhez hetek kellenek, nem napok"
+     },
+     {
+      "titre": "kevés fehérje",
+      "texte": "az izomnak építőanyag kell"
+     },
+     {
+      "titre": "kevés regeneráció",
+      "texte": "az alvás és a pihenőnapok is számítanak"
+     },
+     {
+      "titre": "állandóan változó rutin",
+      "texte": "ismételd, hogy lásd a fejlődést"
+     }
+    ]
+   },
+   "it": {
+    "focus": "controlla prima questo",
+    "titre": [
+     "glutei",
+     "non crescono?"
+    ],
+    "sous": "sei cause comuni",
+    "lignes": [
+     {
+      "titre": "nessun sovraccarico progressivo",
+      "texte": "stessi pesi, stesse ripetizioni, ogni settimana"
+     },
+     {
+      "titre": "esercizi a caso",
+      "texte": "scegline pochi e ripetili"
+     },
+     {
+      "titre": "poca costanza",
+      "texte": "un piano ha bisogno di settimane, non di giorni"
+     },
+     {
+      "titre": "poche proteine",
+      "texte": "il muscolo ha bisogno di materiale per costruirsi"
+     },
+     {
+      "titre": "poco recupero",
+      "texte": "sonno e giorni di riposo contano"
+     },
+     {
+      "titre": "una routine che cambia sempre",
+      "texte": "ripetila per vedere i progressi"
+     }
+    ]
+   },
+   "ro": {
+    "focus": "verifică mai întâi asta",
+    "titre": [
+     "fesieri",
+     "nu cresc?"
+    ],
+    "sous": "șase cauze frecvente",
+    "lignes": [
+     {
+      "titre": "fără supraîncărcare progresivă",
+      "texte": "aceleași greutăți, aceleași repetări, în fiecare săptămână"
+     },
+     {
+      "titre": "exerciții la întâmplare",
+      "texte": "alege câteva și repetă-le"
+     },
+     {
+      "titre": "fără constanță",
+      "texte": "un plan are nevoie de săptămâni, nu de zile"
+     },
+     {
+      "titre": "prea puține proteine",
+      "texte": "mușchiul are nevoie de material de construcție"
+     },
+     {
+      "titre": "prea puțină recuperare",
+      "texte": "somnul și zilele de odihnă contează"
+     },
+     {
+      "titre": "o rutină care se schimbă mereu",
+      "texte": "repet-o ca să vezi progres"
+     }
+    ]
+   },
+   "de": {
+    "focus": "prüfe zuerst das",
+    "titre": [
+     "Po",
+     "wächst nicht?"
+    ],
+    "sous": "sechs häufige Ursachen",
+    "lignes": [
+     {
+      "titre": "keine progressive Belastung",
+      "texte": "gleiche Gewichte, gleiche Wiederholungen, jede Woche"
+     },
+     {
+      "titre": "zufällige Übungen",
+      "texte": "wähle ein paar und wiederhole sie"
+     },
+     {
+      "titre": "keine Beständigkeit",
+      "texte": "ein Plan braucht Wochen, keine Tage"
+     },
+     {
+      "titre": "zu wenig Protein",
+      "texte": "Muskeln brauchen Baumaterial"
+     },
+     {
+      "titre": "zu wenig Erholung",
+      "texte": "Schlaf und Ruhetage zählen"
+     },
+     {
+      "titre": "ständig wechselnde Routine",
+      "texte": "wiederhole sie, um Fortschritt zu sehen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Les cartes, c’est bien ; l’assiette, c’est ce qui les fait marcher : des protéines à chaque repas. Je photographie mes repas avec **l’appli Calyra** pour voir mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Cards are great, but your plate is what makes them work: protein at every meal. I snap my meals with **the Calyra app** to see my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Kartice su super, ali tanjir je ono što ih čini delotvornim: proteini u svakom obroku. Slikam obroke u **aplikaciji Calyra** da vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A kártyák jók, de a tányér az, ami működővé teszi őket: fehérje minden étkezésnél. Lefotózom az étkezéseimet a **Calyra alkalmazásban**, hogy lássam a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Le schede sono utili, ma è il piatto a farle funzionare: proteine a ogni pasto. Fotografo i pasti con l’**app Calyra** per vedere proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Fișele sunt utile, dar farfuria e cea care le face să funcționeze: proteine la fiecare masă. Îmi fotografiez mesele cu **aplicația Calyra** ca să-mi văd proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Karten sind gut, aber dein Teller sorgt dafür, dass sie wirken: Protein zu jeder Mahlzeit. Ich fotografiere meine Mahlzeiten mit der **Calyra-App**, um Protein und Makros zu sehen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "tuiles",
+   "fr": {
+    "focus": "pas glamour, mais ça marche",
+    "titre": [
+     "récupération",
+     "les bases"
+    ],
+    "sous": "six habitudes qui comptent",
+    "tuiles": [
+     {
+      "titre": "sommeil",
+      "texte": "vise 7 à 9 heures"
+     },
+     {
+      "titre": "protéines",
+      "texte": "répartis-les sur ta journée"
+     },
+     {
+      "titre": "manger assez",
+      "texte": "récupérer demande de l’énergie"
+     },
+     {
+      "titre": "s’hydrater",
+      "texte": "l’eau aide à tout"
+     },
+     {
+      "titre": "jours de repos",
+      "texte": "un entraînement dur demande des jours calmes"
+     },
+     {
+      "titre": "mouvement doux",
+      "texte": "une marche fait du bien"
+     }
+    ]
+   },
+   "en": {
+    "focus": "boring, but it works",
+    "titre": [
+     "recovery",
+     "the basics"
+    ],
+    "sous": "six habits that count",
+    "tuiles": [
+     {
+      "titre": "sleep",
+      "texte": "aim for 7-9 hours"
+     },
+     {
+      "titre": "protein",
+      "texte": "spread it across your day"
+     },
+     {
+      "titre": "eat enough",
+      "texte": "recovery needs energy"
+     },
+     {
+      "titre": "hydrate",
+      "texte": "water helps everything"
+     },
+     {
+      "titre": "rest days",
+      "texte": "hard training needs easy days"
+     },
+     {
+      "titre": "light movement",
+      "texte": "a walk helps you feel good"
+     }
+    ]
+   },
+   "sr": {
+    "focus": "nije glamurozno, ali radi",
+    "titre": [
+     "oporavak",
+     "osnove"
+    ],
+    "sous": "šest navika koje se računaju",
+    "tuiles": [
+     {
+      "titre": "san",
+      "texte": "cilja na 7 do 9 sati"
+     },
+     {
+      "titre": "proteini",
+      "texte": "rasporedi ih tokom dana"
+     },
+     {
+      "titre": "jedi dovoljno",
+      "texte": "oporavku treba energija"
+     },
+     {
+      "titre": "hidratacija",
+      "texte": "voda pomaže u svemu"
+     },
+     {
+      "titre": "dani odmora",
+      "texte": "težak trening traži lake dane"
+     },
+     {
+      "titre": "lagano kretanje",
+      "texte": "šetnja prija telu"
+     }
+    ]
+   },
+   "hu": {
+    "focus": "nem látványos, de működik",
+    "titre": [
+     "regeneráció",
+     "az alapok"
+    ],
+    "sous": "hat szokás, ami számít",
+    "tuiles": [
+     {
+      "titre": "alvás",
+      "texte": "célozz 7-9 órát"
+     },
+     {
+      "titre": "fehérje",
+      "texte": "oszd el a nap folyamán"
+     },
+     {
+      "titre": "egyél eleget",
+      "texte": "a regenerációhoz energia kell"
+     },
+     {
+      "titre": "hidratálás",
+      "texte": "a víz mindenben segít"
+     },
+     {
+      "titre": "pihenőnapok",
+      "texte": "a kemény edzéshez könnyű napok kellenek"
+     },
+     {
+      "titre": "könnyű mozgás",
+      "texte": "egy séta jót tesz"
+     }
+    ]
+   },
+   "it": {
+    "focus": "poco glamour, ma funziona",
+    "titre": [
+     "recupero",
+     "le basi"
+    ],
+    "sous": "sei abitudini che contano",
+    "tuiles": [
+     {
+      "titre": "sonno",
+      "texte": "punta a 7-9 ore"
+     },
+     {
+      "titre": "proteine",
+      "texte": "distribuiscile nel corso della giornata"
+     },
+     {
+      "titre": "mangia abbastanza",
+      "texte": "il recupero richiede energia"
+     },
+     {
+      "titre": "idratazione",
+      "texte": "l’acqua aiuta in tutto"
+     },
+     {
+      "titre": "giorni di riposo",
+      "texte": "un allenamento duro richiede giorni leggeri"
+     },
+     {
+      "titre": "movimento leggero",
+      "texte": "una camminata fa bene"
+     }
+    ]
+   },
+   "ro": {
+    "focus": "nu e spectaculos, dar funcționează",
+    "titre": [
+     "recuperare",
+     "bazele"
+    ],
+    "sous": "șase obiceiuri care contează",
+    "tuiles": [
+     {
+      "titre": "somn",
+      "texte": "țintește 7-9 ore"
+     },
+     {
+      "titre": "proteine",
+      "texte": "împarte-le pe parcursul zilei"
+     },
+     {
+      "titre": "mănâncă suficient",
+      "texte": "recuperarea cere energie"
+     },
+     {
+      "titre": "hidratare",
+      "texte": "apa ajută la toate"
+     },
+     {
+      "titre": "zile de odihnă",
+      "texte": "un antrenament greu cere zile ușoare"
+     },
+     {
+      "titre": "mișcare ușoară",
+      "texte": "o plimbare te face să te simți bine"
+     }
+    ]
+   },
+   "de": {
+    "focus": "unspektakulär, aber es wirkt",
+    "titre": [
+     "Erholung",
+     "die Basics"
+    ],
+    "sous": "sechs Gewohnheiten, die zählen",
+    "tuiles": [
+     {
+      "titre": "Schlaf",
+      "texte": "peile 7 bis 9 Stunden an"
+     },
+     {
+      "titre": "Protein",
+      "texte": "verteile es über den Tag"
+     },
+     {
+      "titre": "genug essen",
+      "texte": "Erholung braucht Energie"
+     },
+     {
+      "titre": "Trinken",
+      "texte": "Wasser hilft bei allem"
+     },
+     {
+      "titre": "Ruhetage",
+      "texte": "hartes Training braucht leichte Tage"
+     },
+     {
+      "titre": "leichte Bewegung",
+      "texte": "ein Spaziergang tut gut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "carte",
+   "mode": "colonnes",
+   "fr": {
+    "focus": "ça dépend de ta priorité",
+    "titre": [
+     "cardio",
+     "avant ou après ?"
+    ],
+    "sous": "muscu et cardio dans la même séance",
+    "colonnes": [
+     {
+      "titre": "avant la muscu",
+      "puces": [
+       "si le cardio est ta priorité",
+       "reste facile, 5 à 10 minutes",
+       "un échauffement léger avant tes charges"
+      ]
+     },
+     {
+      "titre": "après la muscu",
+      "puces": [
+       "si la force est ta priorité",
+       "une façon douce de finir ta séance",
+       "garde ton énergie pour les charges"
+      ]
+     }
+    ],
+    "verdict": "les deux ? sépare-les quand tu peux"
+   },
+   "en": {
+    "focus": "depends on your priority",
+    "titre": [
+     "cardio",
+     "before or after?"
+    ],
+    "sous": "lifting and cardio in one session",
+    "colonnes": [
+     {
+      "titre": "before lifting",
+      "puces": [
+       "best when cardio is the priority",
+       "keep it easy, 5 to 10 minutes",
+       "a light warm-up for your lifts"
+      ]
+     },
+     {
+      "titre": "after lifting",
+      "puces": [
+       "best when strength is the priority",
+       "an easy way to finish your session",
+       "keep your energy for the weights"
+      ]
+     }
+    ],
+    "verdict": "want both? separate them when you can"
+   },
+   "sr": {
+    "focus": "zavisi od tvog prioriteta",
+    "titre": [
+     "kardio",
+     "pre ili posle?"
+    ],
+    "sous": "tegovi i kardio u jednom treningu",
+    "colonnes": [
+     {
+      "titre": "pre tegova",
+      "puces": [
+       "kad ti je kardio prioritet",
+       "neka bude lagano, 5 do 10 minuta",
+       "lako zagrevanje pre tegova"
+      ]
+     },
+     {
+      "titre": "posle tegova",
+      "puces": [
+       "kad ti je snaga prioritet",
+       "lagan način da završiš trening",
+       "sačuvaj energiju za tegove"
+      ]
+     }
+    ],
+    "verdict": "želiš oba? razdvoji ih kad možeš"
+   },
+   "hu": {
+    "focus": "a prioritásodtól függ",
+    "titre": [
+     "kardió",
+     "előtt vagy után?"
+    ],
+    "sous": "súlyzó és kardió egy edzésen",
+    "colonnes": [
+     {
+      "titre": "súlyzó előtt",
+      "puces": [
+       "ha a kardió a prioritás",
+       "maradjon könnyű, 5-10 perc",
+       "könnyű bemelegítés a súlyok előtt"
+      ]
+     },
+     {
+      "titre": "súlyzó után",
+      "puces": [
+       "ha az erő a prioritás",
+       "könnyű módja az edzés lezárásának",
+       "tartogasd az energiád a súlyokra"
+      ]
+     }
+    ],
+    "verdict": "mindkettő kell? válaszd szét, ha tudod"
+   },
+   "it": {
+    "focus": "dipende dalla tua priorità",
+    "titre": [
+     "cardio",
+     "prima o dopo?"
+    ],
+    "sous": "pesi e cardio nella stessa sessione",
+    "colonnes": [
+     {
+      "titre": "prima dei pesi",
+      "puces": [
+       "se il cardio è la priorità",
+       "resta leggero, 5-10 minuti",
+       "un riscaldamento leggero prima dei carichi"
+      ]
+     },
+     {
+      "titre": "dopo i pesi",
+      "puces": [
+       "se la forza è la priorità",
+       "un modo tranquillo per finire",
+       "conserva l’energia per i carichi"
+      ]
+     }
+    ],
+    "verdict": "vuoi entrambi? separali quando puoi"
+   },
+   "ro": {
+    "focus": "depinde de prioritatea ta",
+    "titre": [
+     "cardio",
+     "înainte sau după?"
+    ],
+    "sous": "greutăți și cardio în aceeași ședință",
+    "colonnes": [
+     {
+      "titre": "înainte de greutăți",
+      "puces": [
+       "dacă prioritatea e cardio",
+       "rămâi ușor, 5-10 minute",
+       "o încălzire ușoară înainte de greutăți"
+      ]
+     },
+     {
+      "titre": "după greutăți",
+      "puces": [
+       "dacă prioritatea e forța",
+       "un mod ușor de a încheia",
+       "păstrează-ți energia pentru greutăți"
+      ]
+     }
+    ],
+    "verdict": "le vrei pe amândouă? separă-le când poți"
+   },
+   "de": {
+    "focus": "kommt auf deine Priorität an",
+    "titre": [
+     "Cardio",
+     "davor oder danach?"
+    ],
+    "sous": "Gewichte und Cardio in einer Einheit",
+    "colonnes": [
+     {
+      "titre": "vor den Gewichten",
+      "puces": [
+       "wenn Cardio die Priorität ist",
+       "bleib locker, 5 bis 10 Minuten",
+       "ein leichtes Aufwärmen vor den Gewichten"
+      ]
+     },
+     {
+      "titre": "nach den Gewichten",
+      "puces": [
+       "wenn Kraft die Priorität ist",
+       "ein sanfter Abschluss deiner Einheit",
+       "spar deine Energie für die Gewichte"
+      ]
+     }
+    ],
+    "verdict": "beides? trenne sie, wenn du kannst"
+   }
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "id": "dr-117",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7695530391448472853",
+  "vues": 37000,
+  "publie_le": "2026-10-11",
+  "accroche": "5 non-niche AI projects that'll make you dangerously cracked"
+ },
+ "titre": {
+  "en": "5 non-niche AI projects that'll make you dangerously cracked",
+  "nl": "5 AI-projecten die je gevaarlijk goed maken",
+  "sr": "5 AI projekata koji će te učiniti opasno dobrim",
+  "pl": "5 projektów AI, które zrobią z ciebie potwora",
+  "fr": "5 projets d'IA qui vont faire de toi un monstre"
+ },
+ "legendes": {
+  "en": "#ai #computerscience #selfimprovement #lockedin",
+  "nl": "#ai #programmeren #informatica #zelfontwikkeling",
+  "sr": "#ai #programiranje #informatika #samorazvoj",
+  "pl": "#ai #programowanie #informatyka #rozwój",
+  "fr": "#ia #informatique #développementpersonnel #lockedin"
+ },
+ "musique": {
+  "titre": "QUANTUM",
+  "url": "https://www.tiktok.com/music/quantum-7550638270103996417"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 non-niche AI projects that'll make you dangerously cracked », 37 k vues, 11/10) : ses cinq projets (difficulté /41, phrase en bleu-vert, « what you'll learn ») réécrits ; sa slide d'appli (la dernière) devient l'item Sophia « Knowing more » au milieu (3e), téléphone « accueil ». Images Seedream sans logo (sa boîte de conserve de marque devient une boîte aux lettres pleine). En, nl, sr, pl, fr.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 non-niche AI projects that'll make you dangerously cracked",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(save them)",
+    "taille": 60
+   },
+   "nl": {
+    "titre": "5 AI-projecten die je gevaarlijk goed maken",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(bewaar ze)"
+   },
+   "sr": {
+    "titre": "5 AI projekata koji će te učiniti opasno dobrim",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(sačuvaj ih)"
+   },
+   "pl": {
+    "titre": "5 projektów AI, które zrobią z ciebie potwora",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(zapisz je)"
+   },
+   "fr": {
+    "titre": "5 projets d'IA qui vont faire de toi un monstre",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(garde-les)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "spam detection",
+    "difficulte": "9/41",
+    "citation": "train a model to spot spam messages using labelled examples. teach it the difference between an email from a nigerian prince and an actual message from your mate.",
+    "texte": "you'll learn: text preprocessing, classification, supervised learning",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "nl": {
+    "titre": "spamdetectie",
+    "difficulte": "9/41",
+    "citation": "train een model om spam te herkennen met gelabelde voorbeelden. leer het het verschil tussen een mail van een nigeriaanse prins en een echt bericht van je maat.",
+    "texte": "je leert: tekstvoorbewerking, classificatie, supervised learning",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "sr": {
+    "titre": "prepoznavanje spama",
+    "difficulte": "9/41",
+    "citation": "istreniraj model da prepoznaje spam pomoću označenih primera. nauči ga razliku između mejla nigerijskog princa i prave poruke od drugara.",
+    "texte": "naučićeš: obrada teksta, klasifikacija, nadgledano učenje",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "pl": {
+    "titre": "wykrywanie spamu",
+    "difficulte": "9/41",
+    "citation": "wytrenuj model, który rozpoznaje spam na podstawie oznaczonych przykładów. naucz go różnicy między mailem od nigeryjskiego księcia a prawdziwą wiadomością od kumpla.",
+    "texte": "nauczysz się: przetwarzanie tekstu, klasyfikacja, uczenie nadzorowane",
+    "image": "images/boite-lettres-pleine.jpg"
+   },
+   "fr": {
+    "titre": "détection de spam",
+    "difficulte": "9/41",
+    "citation": "entraîne un modèle à repérer les spams avec des exemples étiquetés. apprends-lui la différence entre le mail d'un prince nigérian et un vrai message de ton pote.",
+    "texte": "tu apprendras : prétraitement de texte, classification, apprentissage supervisé",
+    "image": "images/boite-lettres-pleine.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "semantic search",
+    "difficulte": "15/41",
+    "citation": "build a search engine that understands what you mean, not just what you type. search for \"ways to learn faster\" and find documents about spaced repetition, even if they never use those exact words.",
+    "texte": "you'll learn: embeddings, vector databases, similarity search",
+    "image": "images/reseau-noeuds-bleu.jpg"
+   },
+   "nl": {
+    "titre": "semantisch zoeken",
+    "difficulte": "15/41",
+    "citation": "bouw een zoekmachine die snapt wat je bedoelt, niet alleen wat je typt. zoek op \"sneller leren\" en vind teksten over gespreide herhaling, ook als die woorden er niet in staan.",
+    "texte": "je leert: embeddings, vectordatabases, similarity search",
+    "image": "images/reseau-noeuds-bleu.jpg"
+   },
+   "sr": {
+    "titre": "semantička pretraga",
+    "difficulte": "15/41",
+    "citation": "napravi pretraživač koji razume šta misliš, a ne samo šta kucaš. traži \"kako brže učiti\" i nađi tekstove o raspoređenom ponavljanju, čak i kad te reči nisu u njima.",
+    "texte": "naučićeš: embedinzi, vektorske baze, pretraga po sličnosti",
+    "image": "images/reseau-noeuds-bleu.jpg"
+   },
+   "pl": {
+    "titre": "wyszukiwanie semantyczne",
+    "difficulte": "15/41",
+    "citation": "zbuduj wyszukiwarkę, która rozumie, co masz na myśli, a nie tylko co wpisujesz. wpisz \"jak szybciej się uczyć\" i znajdź teksty o powtórkach rozłożonych w czasie, nawet bez tych słów.",
+    "texte": "nauczysz się: embeddingi, wektorowe bazy danych, wyszukiwanie podobieństw",
+    "image": "images/reseau-noeuds-bleu.jpg"
+   },
+   "fr": {
+    "titre": "recherche sémantique",
+    "difficulte": "15/41",
+    "citation": "construis un moteur de recherche qui comprend ce que tu veux dire, pas juste ce que tu tapes. cherche \"apprendre plus vite\" et trouve des textes sur la répétition espacée, même sans ces mots.",
+    "texte": "tu apprendras : embeddings, bases vectorielles, recherche par similarité",
+    "image": "images/reseau-noeuds-bleu.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "difficulte": "4/41",
+    "citation": "the best ai projects come from knowing about more than ai.",
+    "texte": "i read one short course a day on the sophia app, written by real university professors",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "Meer weten",
+    "difficulte": "4/41",
+    "citation": "de beste ai-projecten komen van wie meer weet dan alleen ai.",
+    "texte": "ik lees elke dag een korte cursus in de sophia-app, geschreven door echte universiteitsprofessoren",
+    "telephone": "accueil"
+   },
+   "sr": {
+    "titre": "Znati više",
+    "difficulte": "4/41",
+    "citation": "najbolji ai projekti dolaze od onih koji znaju više od samog ai-ja.",
+    "texte": "svaki dan pročitam jedan kratak kurs u aplikaciji sophia, koji pišu pravi univerzitetski profesori",
+    "telephone": "accueil"
+   },
+   "pl": {
+    "titre": "Wiedzieć więcej",
+    "difficulte": "4/41",
+    "citation": "najlepsze projekty ai robią ludzie, którzy wiedzą więcej niż samo ai.",
+    "texte": "codziennie czytam jeden krótki kurs w aplikacji sophia, napisany przez prawdziwych profesorów uniwersytetu",
+    "telephone": "accueil"
+   },
+   "fr": {
+    "titre": "En savoir plus",
+    "difficulte": "4/41",
+    "citation": "les meilleurs projets d'ia viennent de ceux qui connaissent plus que l'ia.",
+    "texte": "je lis un cours court par jour sur l'appli sophia, écrit par de vrais profs d'université",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "ai second brain",
+    "difficulte": "22/41",
+    "citation": "give an ai access to your pdfs, notes and documents so it can answer questions using your own files.",
+    "texte": "you'll learn: rag, document retrieval, language model integration",
+    "image": "images/mains-cerveau-holo.jpg"
+   },
+   "nl": {
+    "titre": "ai tweede brein",
+    "difficulte": "22/41",
+    "citation": "geef een ai toegang tot je pdf's, notities en documenten, zodat hij vragen beantwoordt met je eigen bestanden.",
+    "texte": "je leert: rag, documenten ophalen, taalmodellen koppelen",
+    "image": "images/mains-cerveau-holo.jpg"
+   },
+   "sr": {
+    "titre": "ai drugi mozak",
+    "difficulte": "22/41",
+    "citation": "daj ai-ju pristup tvojim pdf-ovima, beleškama i dokumentima da odgovara na pitanja iz tvojih fajlova.",
+    "texte": "naučićeš: rag, pronalaženje dokumenata, povezivanje jezičkih modela",
+    "image": "images/mains-cerveau-holo.jpg"
+   },
+   "pl": {
+    "titre": "drugi mózg z ai",
+    "difficulte": "22/41",
+    "citation": "daj ai dostęp do swoich pdf-ów, notatek i dokumentów, żeby odpowiadało na pytania z twoich plików.",
+    "texte": "nauczysz się: rag, wyszukiwanie dokumentów, integracja modeli językowych",
+    "image": "images/mains-cerveau-holo.jpg"
+   },
+   "fr": {
+    "titre": "un second cerveau ia",
+    "difficulte": "22/41",
+    "citation": "donne à une ia l'accès à tes pdf, tes notes et tes documents pour qu'elle réponde avec tes propres fichiers.",
+    "texte": "tu apprendras : rag, recherche de documents, intégration de modèles de langage",
+    "image": "images/mains-cerveau-holo.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "autonomous ai agents",
+    "difficulte": "27/41",
+    "citation": "give an ai tools so it can search the web, run code or call apis. then let it plan a task, check the results and try again when things go wrong.",
+    "texte": "you'll learn: tool calling, planning loops, api integration, error handling",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "nl": {
+    "titre": "autonome ai-agents",
+    "difficulte": "27/41",
+    "citation": "geef een ai tools om het web te doorzoeken, code te draaien of api's aan te roepen. laat hem dan een taak plannen, de resultaten checken en opnieuw proberen als het misgaat.",
+    "texte": "je leert: tool calling, planningslussen, api-integratie, foutafhandeling",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "sr": {
+    "titre": "autonomni ai agenti",
+    "difficulte": "27/41",
+    "citation": "daj ai-ju alate da pretražuje web, pokreće kod ili poziva api-je. onda ga pusti da planira zadatak, proveri rezultate i pokuša ponovo kad nešto krene naopako.",
+    "texte": "naučićeš: pozivanje alata, petlje planiranja, api integracija, obrada grešaka",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "pl": {
+    "titre": "autonomiczni agenci ai",
+    "difficulte": "27/41",
+    "citation": "daj ai narzędzia, żeby szukało w sieci, uruchamiało kod albo wołało api. potem niech zaplanuje zadanie, sprawdzi wyniki i spróbuje ponownie, gdy coś pójdzie nie tak.",
+    "texte": "nauczysz się: wywoływanie narzędzi, pętle planowania, integracja api, obsługa błędów",
+    "image": "images/main-robot-clavier.jpg"
+   },
+   "fr": {
+    "titre": "agents ia autonomes",
+    "difficulte": "27/41",
+    "citation": "donne à une ia des outils pour chercher sur le web, lancer du code ou appeler des api. puis laisse-la planifier une tâche, vérifier les résultats et réessayer quand ça rate.",
+    "texte": "tu apprendras : appels d'outils, boucles de planification, intégration d'api, gestion d'erreurs",
+    "image": "images/main-robot-clavier.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "tiny language models",
+    "difficulte": "36/41",
+    "citation": "train a miniature language model on your own dataset and watch it learn to write. it won't replace the big ones anytime soon, but you'll see what happens under the hood.",
+    "texte": "you'll learn: tokenisation, neural networks, model training",
+    "image": "images/petit-robot-machine.jpg"
+   },
+   "nl": {
+    "titre": "mini-taalmodellen",
+    "difficulte": "36/41",
+    "citation": "train een piepklein taalmodel op je eigen dataset en kijk hoe het leert schrijven. het vervangt de grote niet snel, maar je ziet wat er onder de motorkap gebeurt.",
+    "texte": "je leert: tokenisatie, neurale netwerken, modellen trainen",
+    "image": "images/petit-robot-machine.jpg"
+   },
+   "sr": {
+    "titre": "mali jezički modeli",
+    "difficulte": "36/41",
+    "citation": "istreniraj minijaturni jezički model na svom skupu podataka i gledaj kako uči da piše. neće skoro zameniti velike, ali videćeš šta se dešava ispod haube.",
+    "texte": "naučićeš: tokenizacija, neuronske mreže, treniranje modela",
+    "image": "images/petit-robot-machine.jpg"
+   },
+   "pl": {
+    "titre": "małe modele językowe",
+    "difficulte": "36/41",
+    "citation": "wytrenuj miniaturowy model językowy na własnych danych i patrz, jak uczy się pisać. nie zastąpi wielkich, ale zobaczysz, co dzieje się pod maską.",
+    "texte": "nauczysz się: tokenizacja, sieci neuronowe, trenowanie modeli",
+    "image": "images/petit-robot-machine.jpg"
+   },
+   "fr": {
+    "titre": "mini modèles de langage",
+    "difficulte": "36/41",
+    "citation": "entraîne un petit modèle de langage sur tes propres données et regarde-le apprendre à écrire. il ne remplacera pas les gros de sitôt, mais tu verras ce qui se passe sous le capot.",
+    "texte": "tu apprendras : tokenisation, réseaux de neurones, entraînement de modèles",
+    "image": "images/petit-robot-machine.jpg"
+   }
+  }
+ ]
+}

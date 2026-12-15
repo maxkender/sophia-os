@@ -55,6 +55,7 @@ import { BarrePliage } from "./Pli";
 import { usePliage } from "./pliage";
 import { PanneauLabel } from "./PanneauLabel";
 import { PanneauSujets } from "./PanneauSujets";
+import type { SujetRecherche } from "./sujets";
 import {
   type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, referencesParHandle,
   sansApercu,
@@ -97,6 +98,8 @@ export function PageBible() {
   const modelesTous = useQuery({ queryKey: ["pods", "modeles-tous"], queryFn: lireModelesTousPodz, staleTime: 5 * 60_000 });
   const [vue, setVue] = React.useState<Vue>("a_importer");
   const [recherche, setRecherche] = React.useState("");
+  // 14/12 : la recherche (sujet des éclaireurs) dont on regarde les cartes dans « Propositions » ; rien : toutes.
+  const [sujetVu, setSujetVu] = React.useState<SujetRecherche | null>(null);
   const [section, setSection] = React.useState<Section | "sans" | "">("");
   const [podzer, setPodzer] = React.useState(false);
   const [ajout, setAjout] = React.useState(false);
@@ -655,7 +658,7 @@ export function PageBible() {
       {(comptes.isLoading || cartes.isLoading || (estVueSource(vue) && donnees.isLoading) || (estVuePropositions(vue) && propositions.isLoading)) && <p className="text-sm text-stone-500">Chargement…</p>}
       {estVuePropositions(vue) && propositions.isError && <p className="text-sm text-destructive">Les propositions n'ont pas pu être lues : {(propositions.error as Error).message}</p>}
       {donnees.isError && <p className="text-sm text-destructive">Les sources n'ont pas pu être lues : {(donnees.error as Error).message}</p>}
-      {vue === "propositions" && <PanneauSujets />}
+      {vue === "propositions" && <PanneauSujets onVoirCartes={setSujetVu} sujetVu={sujetVu?.id ?? null} />}
 
       {estVuePropositions(vue) ? (
         propositions.data && (
@@ -670,6 +673,8 @@ export function PageBible() {
             references={references}
             actions={actionsProposition}
             occupes={occupes}
+            sujet={vue === "propositions" ? sujetVu : null}
+            onFermerSujet={() => setSujetVu(null)}
           />
         )
       ) : estVueSource(vue) ? (

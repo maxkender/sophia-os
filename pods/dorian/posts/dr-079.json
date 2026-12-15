@@ -15,7 +15,19 @@
   "it": "5 lingue su cui sbattono anche i poliglotti",
   "nl": "5 talen waar zelfs polyglotten mee worstelen",
   "pt-BR": "5 idiomas que até poliglotas sofrem pra aprender",
-  "tr": "poliglotların bile zorlandığı 5 dil"
+  "tr": "poliglotların bile zorlandığı 5 dil",
+  "bg": "5 езика, с които и полиглотите се мъчат",
+  "cs": "5 jazyků, se kterými bojují i polygloti",
+  "el": "5 γλώσσες που δυσκολεύουν και τους πολύγλωσσους",
+  "es-419": "5 idiomas que hasta a los políglotas les cuestan",
+  "fi": "5 kieltä, joiden kanssa polyglotitkin tuskailevat",
+  "fr": "5 langues qui font galérer même les polyglottes",
+  "hr": "5 jezika s kojima se muče i poligloti",
+  "lt": "5 kalbos, su kuriomis kankinasi net poliglotai",
+  "lv": "5 valodas, ar kurām mokās pat poligloti",
+  "pl": "5 języków, z którymi męczą się nawet poligloci",
+  "sk": "5 jazykov, s ktorými bojujú aj polygloti",
+  "sv": "5 språk som till och med polyglotter kämpar med"
  },
  "legendes": {
   "en": "#niche #languagelearning #polyglot #lockedin",
@@ -25,7 +37,19 @@
   "it": "#lingue #imparare #poliglotta #nicchia",
   "nl": "#talenleren #talen #polyglot #leren",
   "pt-BR": "#idiomas #aprender #poliglota #nicho",
-  "tr": "#dilöğrenmek #yabancıdil #poliglot #niş"
+  "tr": "#dilöğrenmek #yabancıdil #poliglot #niş",
+  "bg": "#езици #полиглот #учене #ниша",
+  "cs": "#jazyky #polyglot #učení #nika",
+  "el": "#γλώσσες #πολύγλωσσος #μάθηση #niche",
+  "es-419": "#idiomas #políglota #aprender #nicho",
+  "fi": "#kielet #polyglotti #oppiminen #niche",
+  "fr": "#langues #polyglotte #apprendre #niche",
+  "hr": "#jezici #poliglot #učenje #niša",
+  "lt": "#kalbos #poliglotas #mokymasis #niša",
+  "lv": "#valodas #poliglots #mācības #niša",
+  "pl": "#języki #poliglota #nauka #nisza",
+  "sk": "#jazyky #polyglot #učenie #nika",
+  "sv": "#språk #polyglott #lärande #nisch"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -74,6 +98,66 @@
     "titre": "poliglotların bile zorlandığı 5 dil",
     "image": "images/cerveau-38.jpg",
     "legende": "(dürüst ol)"
+   },
+   "bg": {
+    "titre": "5 езика, с които и полиглотите се мъчат",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(бъди честен)"
+   },
+   "cs": {
+    "titre": "5 jazyků, se kterými bojují i polygloti",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(buď upřímný)"
+   },
+   "el": {
+    "titre": "5 γλώσσες που δυσκολεύουν και τους πολύγλωσσους",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(πες την αλήθεια)"
+   },
+   "es-419": {
+    "titre": "5 idiomas que hasta a los políglotas les cuestan",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(sé honesto)"
+   },
+   "fi": {
+    "titre": "5 kieltä, joiden kanssa polyglotitkin tuskailevat",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(ole rehellinen)"
+   },
+   "fr": {
+    "titre": "5 langues qui font galérer même les polyglottes",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(sois honnête)"
+   },
+   "hr": {
+    "titre": "5 jezika s kojima se muče i poligloti",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(budi iskren)"
+   },
+   "lt": {
+    "titre": "5 kalbos, su kuriomis kankinasi net poliglotai",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(būk sąžiningas)"
+   },
+   "lv": {
+    "titre": "5 valodas, ar kurām mokās pat poligloti",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(esi godīgs)"
+   },
+   "pl": {
+    "titre": "5 języków, z którymi męczą się nawet poligloci",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(bądź szczery)"
+   },
+   "sk": {
+    "titre": "5 jazykov, s ktorými bojujú aj polygloti",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(buď úprimný)"
+   },
+   "sv": {
+    "titre": "5 språk som till och med polyglotter kämpar med",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(var ärlig)"
    }
   },
   {
@@ -125,6 +209,78 @@
     "difficulte": "29/50",
     "texte": "mutasyonlar: \"cath\" (kedi), önündeki kelimeye göre \"gath\", \"nghath\" ya da \"chath\" olabilir. kelimelerin başı sürekli değişir",
     "image": "images/pays-galles.jpg"
+   },
+   "bg": {
+    "titre": "Уелски",
+    "difficulte": "29/50",
+    "texte": "мутации: „cath“ (котка) може да стане „gath“, „nghath“ или „chath“ според думата преди нея. началото на думите все се променя",
+    "image": "images/pays-galles.jpg"
+   },
+   "cs": {
+    "titre": "Velština",
+    "difficulte": "29/50",
+    "texte": "mutace: „cath“ (kočka) se může změnit na „gath“, „nghath“ nebo „chath“ podle slova před ním. začátky slov se pořád mění",
+    "image": "images/pays-galles.jpg"
+   },
+   "el": {
+    "titre": "Ουαλικά",
+    "difficulte": "29/50",
+    "texte": "μεταλλάξεις: το „cath“ (γάτα) γίνεται „gath“, „nghath“ ή „chath“ ανάλογα με τη λέξη πριν. η αρχή των λέξεων αλλάζει συνέχεια",
+    "image": "images/pays-galles.jpg"
+   },
+   "es-419": {
+    "titre": "Galés",
+    "difficulte": "29/50",
+    "texte": "mutaciones: \"cath\" (gato) puede volverse \"gath\", \"nghath\" o \"chath\" según la palabra anterior. el inicio de las palabras no para de cambiar",
+    "image": "images/pays-galles.jpg"
+   },
+   "fi": {
+    "titre": "Kymri",
+    "difficulte": "29/50",
+    "texte": "mutaatiot: ”cath” (kissa) voi muuttua muotoon ”gath”, ”nghath” tai ”chath” edellisen sanan mukaan. sanojen alku muuttuu koko ajan",
+    "image": "images/pays-galles.jpg"
+   },
+   "fr": {
+    "titre": "Gallois",
+    "difficulte": "29/50",
+    "texte": "les mutations : « cath » (chat) peut devenir « gath », « nghath » ou « chath » selon le mot d'avant. le début des mots change sans arrêt",
+    "image": "images/pays-galles.jpg"
+   },
+   "hr": {
+    "titre": "Velški",
+    "difficulte": "29/50",
+    "texte": "mutacije: „cath“ (mačka) može postati „gath“, „nghath“ ili „chath“ ovisno o riječi ispred. početak riječi se stalno mijenja",
+    "image": "images/pays-galles.jpg"
+   },
+   "lt": {
+    "titre": "Valų",
+    "difficulte": "29/50",
+    "texte": "mutacijos: „cath“ (katė) gali virsti „gath“, „nghath“ ar „chath“ pagal ankstesnį žodį. žodžių pradžia vis keičiasi",
+    "image": "images/pays-galles.jpg"
+   },
+   "lv": {
+    "titre": "Velsiešu",
+    "difficulte": "29/50",
+    "texte": "mutācijas: „cath“ (kaķis) var kļūt par „gath“, „nghath“ vai „chath“ atkarībā no vārda pirms tā. vārdu sākums mainās visu laiku",
+    "image": "images/pays-galles.jpg"
+   },
+   "pl": {
+    "titre": "Walijski",
+    "difficulte": "29/50",
+    "texte": "mutacje: „cath” (kot) może zmienić się w „gath”, „nghath” albo „chath” zależnie od słowa przed nim. początek słów ciągle się zmienia",
+    "image": "images/pays-galles.jpg"
+   },
+   "sk": {
+    "titre": "Waleština",
+    "difficulte": "29/50",
+    "texte": "mutácie: „cath“ (mačka) sa môže zmeniť na „gath“, „nghath“ alebo „chath“ podľa slova pred ním. začiatky slov sa stále menia",
+    "image": "images/pays-galles.jpg"
+   },
+   "sv": {
+    "titre": "Kymriska",
+    "difficulte": "29/50",
+    "texte": "mutationer: ”cath” (katt) kan bli ”gath”, ”nghath” eller ”chath” beroende på ordet före. början på orden ändras hela tiden",
+    "image": "images/pays-galles.jpg"
    }
   },
   {
@@ -175,6 +331,78 @@
     "titre": "Amharca",
     "difficulte": "34/50",
     "texte": "her işaretin bir ünsüz artı bir ünlü olduğu bir yazıyla yazılır. 200'den fazla işaret var",
+    "image": "images/ethiopie.jpg"
+   },
+   "bg": {
+    "titre": "Амхарски",
+    "difficulte": "34/50",
+    "texte": "пише се с писменост, в която всеки знак е съгласна плюс гласна. знаците са над 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "cs": {
+    "titre": "Amharština",
+    "difficulte": "34/50",
+    "texte": "píše se písmem, kde každý znak je souhláska plus samohláska. těch znaků je přes 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "el": {
+    "titre": "Αμχαρικά",
+    "difficulte": "34/50",
+    "texte": "γράφονται με γραφή όπου κάθε σύμβολο είναι σύμφωνο μαζί με φωνήεν. τα σύμβολα είναι πάνω από 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "es-419": {
+    "titre": "Amárico",
+    "difficulte": "34/50",
+    "texte": "se escribe con un sistema donde cada símbolo es una consonante más una vocal. hay más de 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "fi": {
+    "titre": "Amhara",
+    "difficulte": "34/50",
+    "texte": "kirjoitetaan kirjaimistolla, jossa jokainen merkki on konsonantti ja vokaali yhdessä. merkkejä on yli 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "fr": {
+    "titre": "Amharique",
+    "difficulte": "34/50",
+    "texte": "il s'écrit avec un alphabet où chaque signe est une consonne plus une voyelle. il y en a plus de 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "hr": {
+    "titre": "Amharski",
+    "difficulte": "34/50",
+    "texte": "piše se pismom u kojem je svaki znak suglasnik plus samoglasnik. znakova ima više od 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "lt": {
+    "titre": "Amharų",
+    "difficulte": "34/50",
+    "texte": "rašoma raštu, kur kiekvienas ženklas yra priebalsis ir balsis. ženklų yra daugiau nei 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "lv": {
+    "titre": "Amharu",
+    "difficulte": "34/50",
+    "texte": "raksta ar rakstību, kur katra zīme ir līdzskanis kopā ar patskani. zīmju ir vairāk nekā 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "pl": {
+    "titre": "Amharski",
+    "difficulte": "34/50",
+    "texte": "zapisuje się go pismem, w którym każdy znak to spółgłoska plus samogłoska. znaków jest ponad 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "sk": {
+    "titre": "Amharčina",
+    "difficulte": "34/50",
+    "texte": "píše sa písmom, kde každý znak je spoluhláska plus samohláska. tých znakov je vyše 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "sv": {
+    "titre": "Amhariska",
+    "difficulte": "34/50",
+    "texte": "skrivs med en skrift där varje tecken är en konsonant plus en vokal. det finns över 200 av dem",
     "image": "images/ethiopie.jpg"
    }
   },
@@ -228,6 +456,78 @@
     "difficulte": "4/50",
     "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. bu listedeki en kolay şey",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "difficulte": "4/50",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. най-лесното в този списък",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "difficulte": "4/50",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. nejsnazší věc na tomhle seznamu",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "difficulte": "4/50",
+    "texte": "10 λεπτά, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ για να μείνει. το πιο εύκολο σε αυτή τη λίστα",
+    "telephone": "cours"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutos, una lección escrita por un profesor de verdad y luego un quiz para que se quede. lo más fácil de esta lista",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "difficulte": "4/50",
+    "texte": "10 minuuttia, oikean professorin kirjoittama oppitunti ja sitten visa, jotta se jää mieleen. listan helpoin juttu",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutes, une leçon écrite par un vrai professeur, puis un quiz pour que ça reste. le plus facile de cette liste",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane. najlakše na ovom popisu",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minučių, tikro profesoriaus parašyta pamoka, tada viktorina, kad įsimintų. lengviausia šiame sąraše",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minūtes, īsta profesora rakstīta nodarbība, tad tests, lai paliek prātā. vieglākais šajā sarakstā",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "difficulte": "4/50",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało. najłatwiejsza rzecz na tej liście",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "difficulte": "4/50",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. najľahšia vec na tomto zozname",
+    "telephone": "cours"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minuter, en lektion skriven av en riktig professor, sedan ett quiz så att det fastnar. det enklaste på listan",
+    "telephone": "cours"
    }
   },
   {
@@ -278,6 +578,78 @@
     "titre": "Grönlandca",
     "difficulte": "40/50",
     "texte": "kelimeler ekler üst üste eklenerek kurulur, yani tek bir kelime bütün bir cümlenin anlattığını anlatabilir",
+    "image": "images/groenland.jpg"
+   },
+   "bg": {
+    "titre": "Гренландски",
+    "difficulte": "40/50",
+    "texte": "думите се строят с наслагване на наставки, така че една дума казва това, за което на английски трябва цяло изречение",
+    "image": "images/groenland.jpg"
+   },
+   "cs": {
+    "titre": "Grónština",
+    "difficulte": "40/50",
+    "texte": "slova se skládají vršením přípon, takže jedno slovo řekne, na co angličtina potřebuje celou větu",
+    "image": "images/groenland.jpg"
+   },
+   "el": {
+    "titre": "Γροιλανδικά",
+    "difficulte": "40/50",
+    "texte": "οι λέξεις χτίζονται στοιβάζοντας καταλήξεις, οπότε μία λέξη λέει ό,τι στα αγγλικά θέλει ολόκληρη πρόταση",
+    "image": "images/groenland.jpg"
+   },
+   "es-419": {
+    "titre": "Groenlandés",
+    "difficulte": "40/50",
+    "texte": "las palabras se arman apilando sufijos, así que una sola palabra dice lo que en inglés necesita una oración entera",
+    "image": "images/groenland.jpg"
+   },
+   "fi": {
+    "titre": "Grönlanti",
+    "difficulte": "40/50",
+    "texte": "sanat rakennetaan pinoamalla päätteitä, joten yksi sana sanoo sen, mihin englanti tarvitsee kokonaisen lauseen",
+    "image": "images/groenland.jpg"
+   },
+   "fr": {
+    "titre": "Groenlandais",
+    "difficulte": "40/50",
+    "texte": "les mots se construisent en empilant des suffixes, donc un seul mot dit ce qu'il faut une phrase entière pour dire en anglais",
+    "image": "images/groenland.jpg"
+   },
+   "hr": {
+    "titre": "Grenlandski",
+    "difficulte": "40/50",
+    "texte": "riječi se grade slaganjem nastavaka, pa jedna riječ kaže ono za što engleskom treba cijela rečenica",
+    "image": "images/groenland.jpg"
+   },
+   "lt": {
+    "titre": "Grenlandų",
+    "difficulte": "40/50",
+    "texte": "žodžiai statomi kraunant priesagas, tad vienas žodis pasako tai, kam anglų kalbai reikia viso sakinio",
+    "image": "images/groenland.jpg"
+   },
+   "lv": {
+    "titre": "Grenlandiešu",
+    "difficulte": "40/50",
+    "texte": "vārdus būvē, krājot piedēkļus, tāpēc viens vārds pasaka to, kam angļu valodā vajag veselu teikumu",
+    "image": "images/groenland.jpg"
+   },
+   "pl": {
+    "titre": "Grenlandzki",
+    "difficulte": "40/50",
+    "texte": "słowa buduje się, doklejając przyrostki, więc jedno słowo mówi to, na co angielski potrzebuje całego zdania",
+    "image": "images/groenland.jpg"
+   },
+   "sk": {
+    "titre": "Grónčina",
+    "difficulte": "40/50",
+    "texte": "slová sa skladajú vrstvením prípon, takže jedno slovo povie, na čo angličtina potrebuje celú vetu",
+    "image": "images/groenland.jpg"
+   },
+   "sv": {
+    "titre": "Grönländska",
+    "difficulte": "40/50",
+    "texte": "ord byggs genom att stapla suffix, så ett enda ord säger det som engelskan behöver en hel mening till",
     "image": "images/groenland.jpg"
    }
   },
@@ -330,6 +702,78 @@
     "difficulte": "43/50",
     "texte": "15'ten fazla tık ünsüzü var; dil dişlere, damağa ya da ağzın yanına vurularak çıkarılır",
     "image": "images/cap-oriental.jpg"
+   },
+   "bg": {
+    "titre": "Коса",
+    "difficulte": "43/50",
+    "texte": "над 15 цъкащи съгласни, с езика към зъбите, небцето или страната на устата",
+    "image": "images/cap-oriental.jpg"
+   },
+   "cs": {
+    "titre": "Xhoština",
+    "difficulte": "43/50",
+    "texte": "přes 15 mlaskavých souhlásek, jazykem o zuby, o patro nebo o stranu úst",
+    "image": "images/cap-oriental.jpg"
+   },
+   "el": {
+    "titre": "Κόσα",
+    "difficulte": "43/50",
+    "texte": "πάνω από 15 κλικ σύμφωνα, με τη γλώσσα στα δόντια, στον ουρανίσκο ή στο πλάι του στόματος",
+    "image": "images/cap-oriental.jpg"
+   },
+   "es-419": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "más de 15 consonantes de clic, hechas con la lengua contra los dientes, el paladar o el costado de la boca",
+    "image": "images/cap-oriental.jpg"
+   },
+   "fi": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "yli 15 naksutuskonsonanttia, kieli hampaita, kitalakea tai suun sivua vasten",
+    "image": "images/cap-oriental.jpg"
+   },
+   "fr": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "plus de 15 consonnes à clic, faites avec la langue contre les dents, le palais ou le côté de la bouche",
+    "image": "images/cap-oriental.jpg"
+   },
+   "hr": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "više od 15 mljaskavih suglasnika, jezikom o zube, nepce ili bok usta",
+    "image": "images/cap-oriental.jpg"
+   },
+   "lt": {
+    "titre": "Kosų",
+    "difficulte": "43/50",
+    "texte": "daugiau nei 15 spragsinčių priebalsių, liežuviu į dantis, gomurį ar burnos šoną",
+    "image": "images/cap-oriental.jpg"
+   },
+   "lv": {
+    "titre": "Khosu",
+    "difficulte": "43/50",
+    "texte": "vairāk nekā 15 klikšķu līdzskaņu, ar mēli pret zobiem, aukslējām vai mutes sānu",
+    "image": "images/cap-oriental.jpg"
+   },
+   "pl": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "ponad 15 spółgłosek mlaskowych, językiem o zęby, podniebienie albo bok ust",
+    "image": "images/cap-oriental.jpg"
+   },
+   "sk": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "vyše 15 mľaskavých spoluhlások, jazykom o zuby, podnebie alebo bok úst",
+    "image": "images/cap-oriental.jpg"
+   },
+   "sv": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "över 15 klickljud, gjorda med tungan mot tänderna, gommen eller sidan av munnen",
+    "image": "images/cap-oriental.jpg"
    }
   },
   {
@@ -380,6 +824,78 @@
     "titre": "Navajo",
     "difficulte": "47/50",
     "texte": "fiiller anlamın çoğunu taşır ve karmaşık şekillerde biçim değiştirir. ikinci dünya savaşında abd navajo şifre konuşmacılarını kullandı ve şifre hiç çözülemedi",
+    "image": "images/monument-valley.jpg"
+   },
+   "bg": {
+    "titre": "Навахо",
+    "difficulte": "47/50",
+    "texte": "глаголите носят по-голямата част от смисъла и се менят по сложни начини. през втората световна война сащ използват шифровчици навахо и шифърът така и не е разбит",
+    "image": "images/monument-valley.jpg"
+   },
+   "cs": {
+    "titre": "Navažština",
+    "difficulte": "47/50",
+    "texte": "slovesa nesou většinu významu a mění tvar složitými způsoby. za druhé světové války usa nasadily navažské šifranty a jejich kód nikdo nerozluštil",
+    "image": "images/monument-valley.jpg"
+   },
+   "el": {
+    "titre": "Ναβάχο",
+    "difficulte": "47/50",
+    "texte": "τα ρήματα κουβαλούν το μεγαλύτερο μέρος του νοήματος και αλλάζουν μορφή με περίπλοκους τρόπους. στον β΄ παγκόσμιο οι ηπα χρησιμοποίησαν κρυπτογράφους ναβάχο και ο κώδικας δεν έσπασε ποτέ",
+    "image": "images/monument-valley.jpg"
+   },
+   "es-419": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "los verbos cargan casi todo el significado y cambian de forma de maneras complejas. en la segunda guerra mundial ee. uu. usó a los code talkers navajo y su código nunca se descifró",
+    "image": "images/monument-valley.jpg"
+   },
+   "fi": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "verbit kantavat suurimman osan merkityksestä ja taipuvat monimutkaisesti. toisessa maailmansodassa yhdysvallat käytti navajo-koodipuhujia, eikä koodia koskaan murrettu",
+    "image": "images/monument-valley.jpg"
+   },
+   "fr": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "les verbes portent l'essentiel du sens et changent de forme de façon complexe. pendant la seconde guerre mondiale, les états-unis ont utilisé des code talkers navajos, et leur code n'a jamais été cassé",
+    "image": "images/monument-valley.jpg"
+   },
+   "hr": {
+    "titre": "Navaho",
+    "difficulte": "47/50",
+    "texte": "glagoli nose većinu značenja i mijenjaju oblik na složene načine. u drugom svjetskom ratu sad je koristio navaho šifrante i njihov kod nikad nije razbijen",
+    "image": "images/monument-valley.jpg"
+   },
+   "lt": {
+    "titre": "Navajų",
+    "difficulte": "47/50",
+    "texte": "veiksmažodžiai neša didžiąją prasmės dalį ir keičiasi sudėtingai. per antrąjį pasaulinį karą jav naudojo navajų šifruotojus, ir jų kodas taip ir nebuvo įveiktas",
+    "image": "images/monument-valley.jpg"
+   },
+   "lv": {
+    "titre": "Navaho",
+    "difficulte": "47/50",
+    "texte": "darbības vārdi nes lielāko daļu nozīmes un mainās sarežģīti. otrajā pasaules karā asv izmantoja navaho šifrētājus, un viņu kodu tā arī neuzlauza",
+    "image": "images/monument-valley.jpg"
+   },
+   "pl": {
+    "titre": "Navaho",
+    "difficulte": "47/50",
+    "texte": "czasowniki niosą większość znaczenia i zmieniają się w złożony sposób. w ii wojnie światowej usa używały szyfrantów navaho i ich kodu nigdy nie złamano",
+    "image": "images/monument-valley.jpg"
+   },
+   "sk": {
+    "titre": "Navaho",
+    "difficulte": "47/50",
+    "texte": "slovesá nesú väčšinu významu a menia tvar zložitými spôsobmi. počas druhej svetovej vojny usa nasadili navažských šifrantov a ich kód nikto nerozlúštil",
+    "image": "images/monument-valley.jpg"
+   },
+   "sv": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "verben bär det mesta av betydelsen och böjs på komplicerade sätt. under andra världskriget använde usa navajo-kodtalare, och koden knäcktes aldrig",
     "image": "images/monument-valley.jpg"
    }
   }

@@ -1,0 +1,695 @@
+{
+ "id": "cp-017",
+ "format": "remake",
+ "police": "montserrat",
+ "source": {
+  "url": "https://www.tiktok.com/@anngela830/photo/7713764017478700296",
+  "vues": 62600,
+  "publie_le": "2026-11-30",
+  "accroche": "Cosas que puedes hacer en la primer semana de Diciembre"
+ },
+ "titre": {
+  "en": "Things you can do in the first week of December",
+  "hu": "Dolgok, amiket megtehetsz az első héten: December",
+  "sr": "Stvari koje možeš da radiš prve nedelje Decembra",
+  "it": "Cose che puoi fare nella prima settimana di Dicembre",
+  "pt-BR": "Coisas que você pode fazer na primeira semana de Dezembro",
+  "ro": "Lucruri pe care le poți face în prima săptămână din Decembrie",
+  "tr": "Ayın ilk haftasında yapabileceğin şeyler: Aralık"
+ },
+ "legendes": {
+  "en": "Little things to make the first days of December feel special 💌\n\n#december #christmas #cozy #winter #ideas",
+  "hu": "Apróságok, hogy különlegesek legyenek december első napjai 💌\n\n#december #karácsony #hangulat #tél #ötletek",
+  "sr": "Sitnice da prvi dani decembra budu posebni 💌\n\n#decembar #božić #zima #ugođaj #ideje",
+  "it": "Piccole cose per rendere speciali i primi giorni di dicembre 💌\n\n#dicembre #natale #inverno #cozy #idee",
+  "pt-BR": "Pequenas coisas pra deixar os primeiros dias de dezembro especiais 💌\n\n#dezembro #natal #aconchego #inverno #ideias",
+  "ro": "Lucruri mici ca primele zile din decembrie să fie speciale 💌\n\n#decembrie #craciun #iarna #cozy #idei",
+  "tr": "Aralık'ın ilk günlerini özel hissettirecek küçük şeyler 💌\n\n#aralık #yılbaşı #kış #huzur #fikirler"
+ },
+ "musique": {
+  "titre": "My Starlight Angel",
+  "url": "https://www.tiktok.com/music/my-starlight-angel-7708279803559839753"
+ },
+ "couleurs": {
+  "fond": "#FCFEFB",
+  "titre": "#111111",
+  "sous": "#111111"
+ },
+ "notes": "Premier remake de @anngela830 (2e compte modèle, demande du chef des podz du 15/12) : « Cosas que puedes hacer en la primer semana de Diciembre » (62,6 k vues, 30/11), en espagnol chez elle, traduit à la main dans nos 7 langues (anglais compris). Nouveau gabarit dans l'atelier : sa grotesque ronde (Montserrat, `police: \"montserrat\"` pour le post), son script « Diciembre » (Great Vibes, `police: \"script\"` sur un bloc), plusieurs blocs par slide (`blocs` : ses jours « 01 DE DICIEMBRE » + paragraphe), paragraphes justifiés (`justifie`). Remake SANS IA de ses 3 slides, ses textes effacés et réécrits à leurs places (superposées), ses étoiles, rubans et arabesques gardés. Slide d'appli en 2, à son style : Sophia sur SA photo bougie et carnet (slide 2), « A SMALL DAILY RITUAL » ; Artura sur « Rue Eugène Moussoir at Moret: Winter » de Sisley (1891, The Met 437686).",
+ "images": {
+  "images/source/7713764017478700296/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@anngela830/photo/7713764017478700296",
+   "slide": 1
+  },
+  "images/source/7713764017478700296/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@anngela830/photo/7713764017478700296",
+   "slide": 2
+  },
+  "images/source/7713764017478700296/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@anngela830/photo/7713764017478700296",
+   "slide": 3
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/sisley-moret-hiver.jpg": {
+   "musee": "The Met",
+   "id": "437686",
+   "titre": "Rue Eugène Moussoir at Moret: Winter",
+   "artiste": "Alfred Sisley",
+   "date": "1891",
+   "url": "https://www.metmuseum.org/art/collection/search/437686"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7713764017478700296/1.jpg",
+   "efface": [
+    [
+     145,
+     160,
+     683,
+     600
+    ],
+    [
+     828,
+     352,
+     45,
+     93
+    ],
+    [
+     140,
+     770,
+     690,
+     205
+    ]
+   ],
+   "obstacles": [
+    [
+     870,
+     230,
+     60,
+     100
+    ],
+    [
+     945,
+     370,
+     60,
+     70
+    ],
+    [
+     875,
+     470,
+     50,
+     60
+    ],
+    [
+     295,
+     975,
+     480,
+     360
+    ]
+   ],
+   "bloc": {
+    "x": 152,
+    "base": 255,
+    "titre": 104,
+    "pas": 164.7,
+    "bas": 770,
+    "min": 0.5,
+    "droite": 1046
+   },
+   "blocs": [
+    {
+     "x": 142,
+     "base": 913,
+     "titre": 191,
+     "pas": 190,
+     "bas": 975,
+     "min": 0.5,
+     "police": "script"
+    }
+   ],
+   "en": {
+    "titre": "Things you can do in the first week of",
+    "blocs": [
+     {
+      "titre": "December"
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Dolgok, amiket megtehetsz az első héten:",
+    "blocs": [
+     {
+      "titre": "December"
+     }
+    ]
+   },
+   "sr": {
+    "titre": "Stvari koje možeš da radiš prve nedelje",
+    "blocs": [
+     {
+      "titre": "Decembra"
+     }
+    ]
+   },
+   "it": {
+    "titre": "Cose che puoi fare nella prima settimana di",
+    "blocs": [
+     {
+      "titre": "Dicembre"
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Coisas que você pode fazer na primeira semana de",
+    "blocs": [
+     {
+      "titre": "Dezembro"
+     }
+    ]
+   },
+   "ro": {
+    "titre": "Lucruri pe care le poți face în prima săptămână din",
+    "blocs": [
+     {
+      "titre": "Decembrie"
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Ayın ilk haftasında yapabileceğin şeyler:",
+    "blocs": [
+     {
+      "titre": "Aralık"
+     }
+    ]
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7713764017478700296/2.jpg",
+     "box": [
+      144,
+      996,
+      366,
+      282
+     ],
+     "a": [
+      560,
+      330
+     ],
+     "echelle": 1.2
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/sisley-moret-hiver.jpg",
+     "a": [
+      560,
+      320,
+      440,
+      345
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     140,
+     320,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     120,
+     310,
+     360,
+     400
+    ],
+    [
+     540,
+     300,
+     500,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 109,
+    "base": 820,
+    "titre": 32.2,
+    "pas": 52,
+    "sous": 32.2,
+    "pasSous": 52,
+    "xSous": 109,
+    "ecart": 52,
+    "bas": 1250,
+    "droiteSous": 1001,
+    "droite": 1001,
+    "justifie": true,
+    "min": 0.75
+   },
+   "en": {
+    "sophia": {
+     "titre": "A SMALL DAILY RITUAL",
+     "sous": "Learn something new before bed. I use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "A SMALL DAILY RITUAL",
+     "sous": "Look at one painting with your hot chocolate. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "EGY KIS NAPI RITUÁLÉ",
+     "sous": "Tanulj valami újat lefekvés előtt. Én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "EGY KIS NAPI RITUÁLÉ",
+     "sous": "Nézz meg egy festményt a forró csokid mellett. Én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "MALI SVAKODNEVNI RITUAL",
+     "sous": "Nauči nešto novo pre spavanja. Ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "MALI SVAKODNEVNI RITUAL",
+     "sous": "Pogledaj jednu sliku uz toplu čokoladu. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "UN PICCOLO RITUALE QUOTIDIANO",
+     "sous": "Impara qualcosa di nuovo prima di dormire. Io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "UN PICCOLO RITUALE QUOTIDIANO",
+     "sous": "Guarda un quadro con la tua cioccolata calda. Io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "UM PEQUENO RITUAL DIÁRIO",
+     "sous": "Aprenda algo novo antes de dormir. Eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "UM PEQUENO RITUAL DIÁRIO",
+     "sous": "Olhe uma pintura com seu chocolate quente. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "UN MIC RITUAL ZILNIC",
+     "sous": "Învață ceva nou înainte de culcare. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "UN MIC RITUAL ZILNIC",
+     "sous": "Privește o pictură lângă ciocolata ta caldă. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "KÜÇÜK BİR GÜNLÜK RİTÜEL",
+     "sous": "Yatmadan önce yeni bir şey öğren. Ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "KÜÇÜK BİR GÜNLÜK RİTÜEL",
+     "sous": "Sıcak çikolatanı içerken bir tabloya bak. Ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7713764017478700296/2.jpg",
+   "efface": [
+    [
+     90,
+     264,
+     920,
+     200
+    ],
+    [
+     85,
+     570,
+     920,
+     150
+    ],
+    [
+     85,
+     822,
+     920,
+     150
+    ]
+   ],
+   "obstacles": [
+    [
+     140,
+     990,
+     375,
+     295
+    ]
+   ],
+   "bloc": {
+    "x": 109,
+    "base": 294,
+    "titre": 32.2,
+    "pas": 52,
+    "sous": 32.2,
+    "pasSous": 52,
+    "xSous": 109,
+    "ecart": 52,
+    "bas": 560,
+    "droiteSous": 1001,
+    "droite": 1001,
+    "justifie": true,
+    "min": 0.75
+   },
+   "blocs": [
+    {
+     "x": 95,
+     "base": 600,
+     "titre": 32.2,
+     "pas": 52,
+     "sous": 32.2,
+     "pasSous": 52,
+     "xSous": 95,
+     "ecart": 52,
+     "bas": 815,
+     "droiteSous": 986,
+     "droite": 986,
+     "justifie": true,
+     "min": 0.75
+    },
+    {
+     "x": 95,
+     "base": 853,
+     "titre": 32.2,
+     "pas": 52,
+     "sous": 32.2,
+     "pasSous": 52,
+     "xSous": 95,
+     "ecart": 52,
+     "bas": 990,
+     "droiteSous": 986,
+     "droite": 986,
+     "justifie": true,
+     "min": 0.75
+    }
+   ],
+   "en": {
+    "titre": "DECEMBER 01",
+    "sous": "Write about your intentions for this month, how you want to feel at the end of the year, what you want to finish, what new habits you want to start",
+    "blocs": [
+     {
+      "titre": "DECEMBER 02",
+      "sous": "Change your wallpapers to something that feels like the season"
+     },
+     {
+      "titre": "DECEMBER 03",
+      "sous": "Do one kind/positive thing in your day (very small things can make someone's day)"
+     }
+    ]
+   },
+   "hu": {
+    "titre": "DECEMBER 1.",
+    "sous": "Írj a hónapra vonatkozó szándékaidról: hogyan szeretnéd érezni magad az év végén, mit szeretnél befejezni, milyen új szokásokat szeretnél bevezetni",
+    "blocs": [
+     {
+      "titre": "DECEMBER 2.",
+      "sous": "Cseréld le a háttérképeidet valamire, ami az évszakot idézi"
+     },
+     {
+      "titre": "DECEMBER 3.",
+      "sous": "Tegyél valami jót/kedveset ma (apró dolgok is feldobhatják valaki napját)"
+     }
+    ]
+   },
+   "sr": {
+    "titre": "1. DECEMBAR",
+    "sous": "Piši o svojim namerama za ovaj mesec, kako želiš da se osećaš na kraju godine, šta želiš da završiš, koje nove navike želiš da uvedeš",
+    "blocs": [
+     {
+      "titre": "2. DECEMBAR",
+      "sous": "Promeni pozadine na telefonu u nešto što podseća na ovo doba godine"
+     },
+     {
+      "titre": "3. DECEMBAR",
+      "sous": "Uradi nešto lepo/dobro danas (sitnice nekome mogu da ulepšaju dan)"
+     }
+    ]
+   },
+   "it": {
+    "titre": "01 DICEMBRE",
+    "sous": "Scrivi le tue intenzioni per questo mese, come vuoi sentirti alla fine dell'anno, cosa vuoi finire, quali nuove abitudini vuoi iniziare",
+    "blocs": [
+     {
+      "titre": "02 DICEMBRE",
+      "sous": "Cambia gli sfondi con qualcosa che ricordi la stagione"
+     },
+     {
+      "titre": "03 DICEMBRE",
+      "sous": "Fai un gesto gentile/positivo nella tua giornata (anche le cose piccolissime possono rallegrare la giornata a qualcuno)"
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "01 DE DEZEMBRO",
+    "sous": "Escreva sobre suas intenções para este mês, como você quer se sentir no fim do ano, o que quer terminar, que hábitos novos quer começar",
+    "blocs": [
+     {
+      "titre": "02 DE DEZEMBRO",
+      "sous": "Troque seus papéis de parede por algo que lembre a estação"
+     },
+     {
+      "titre": "03 DE DEZEMBRO",
+      "sous": "Faça um gesto positivo/gentil no seu dia (coisas bem pequenas podem alegrar o dia de alguém)"
+     }
+    ]
+   },
+   "ro": {
+    "titre": "01 DECEMBRIE",
+    "sous": "Scrie despre intențiile tale pentru luna asta, cum vrei să te simți la finalul anului, ce vrei să termini, ce obiceiuri noi vrei să începi",
+    "blocs": [
+     {
+      "titre": "02 DECEMBRIE",
+      "sous": "Schimbă-ți imaginile de fundal cu ceva care amintește de sezon"
+     },
+     {
+      "titre": "03 DECEMBRIE",
+      "sous": "Fă un gest bun/frumos azi (lucrurile foarte mici pot înveseli ziua cuiva)"
+     }
+    ]
+   },
+   "tr": {
+    "titre": "01 ARALIK",
+    "sous": "Bu ay için niyetlerini yaz: yılın sonunda nasıl hissetmek istiyorsun, neleri bitirmek istiyorsun, hangi yeni alışkanlıkları başlatmak istiyorsun",
+    "blocs": [
+     {
+      "titre": "02 ARALIK",
+      "sous": "Duvar kâğıtlarını mevsimi hissettiren bir şeyle değiştir"
+     },
+     {
+      "titre": "03 ARALIK",
+      "sous": "Gün içinde iyi/olumlu bir şey yap (çok küçük şeyler bile birinin gününü güzelleştirebilir)"
+     }
+    ]
+   }
+  },
+  {
+   "image": "images/source/7713764017478700296/3.jpg",
+   "efface": [
+    [
+     85,
+     320,
+     930,
+     95
+    ],
+    [
+     85,
+     522,
+     930,
+     150
+    ],
+    [
+     85,
+     780,
+     930,
+     145
+    ],
+    [
+     428,
+     298,
+     24,
+     22
+    ]
+   ],
+   "obstacles": [
+    [
+     655,
+     100,
+     350,
+     222
+    ],
+    [
+     100,
+     955,
+     430,
+     325
+    ]
+   ],
+   "bloc": {
+    "x": 110,
+    "base": 346,
+    "titre": 32.2,
+    "pas": 52,
+    "sous": 32.2,
+    "pasSous": 52,
+    "xSous": 110,
+    "ecart": 52,
+    "bas": 520,
+    "droiteSous": 998,
+    "droite": 998,
+    "justifie": true,
+    "min": 0.75
+   },
+   "blocs": [
+    {
+     "x": 110,
+     "base": 554,
+     "titre": 32.2,
+     "pas": 52,
+     "sous": 32.2,
+     "pasSous": 52,
+     "xSous": 110,
+     "ecart": 52,
+     "bas": 775,
+     "droiteSous": 998,
+     "droite": 998,
+     "justifie": true,
+     "min": 0.75
+    },
+    {
+     "x": 110,
+     "base": 813,
+     "titre": 32.2,
+     "pas": 52,
+     "sous": 32.2,
+     "pasSous": 52,
+     "xSous": 110,
+     "ecart": 52,
+     "bas": 955,
+     "droiteSous": 998,
+     "droite": 998,
+     "justifie": true,
+     "min": 0.75
+    }
+   ],
+   "en": {
+    "titre": "DECEMBER 04",
+    "sous": "Bake a dessert you've always wanted to try",
+    "blocs": [
+     {
+      "titre": "DECEMBER 05",
+      "sous": "Spend the morning outside, go to a park nearby and take 3 photos of what you like most"
+     },
+     {
+      "titre": "DECEMBER 06",
+      "sous": "Make yourself a hot chocolate and watch a Christmas movie"
+     }
+    ]
+   },
+   "hu": {
+    "titre": "DECEMBER 4.",
+    "sous": "Süss meg egy desszertet, amit mindig is ki akartál próbálni",
+    "blocs": [
+     {
+      "titre": "DECEMBER 5.",
+      "sous": "Töltsd a délelőttöt a szabadban, menj el egy közeli parkba, és készíts 3 fotót arról, ami a legjobban tetszik"
+     },
+     {
+      "titre": "DECEMBER 6.",
+      "sous": "Készíts magadnak egy forró csokit, és nézz meg egy karácsonyi filmet"
+     }
+    ]
+   },
+   "sr": {
+    "titre": "4. DECEMBAR",
+    "sous": "Ispeci desert koji si oduvek želela da probaš",
+    "blocs": [
+     {
+      "titre": "5. DECEMBAR",
+      "sous": "Provedi jutro napolju, idi u obližnji park i napravi 3 fotografije onoga što ti se najviše sviđa"
+     },
+     {
+      "titre": "6. DECEMBAR",
+      "sous": "Napravi sebi toplu čokoladu i pogledaj neki božićni film"
+     }
+    ]
+   },
+   "it": {
+    "titre": "04 DICEMBRE",
+    "sous": "Prepara un dolce che hai sempre voluto provare",
+    "blocs": [
+     {
+      "titre": "05 DICEMBRE",
+      "sous": "Passa la mattina all'aperto, vai in un parco vicino e scatta 3 foto di quello che ti piace di più"
+     },
+     {
+      "titre": "06 DICEMBRE",
+      "sous": "Preparati una cioccolata calda e guarda un film di Natale"
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "04 DE DEZEMBRO",
+    "sous": "Faça uma sobremesa que você sempre quis testar",
+    "blocs": [
+     {
+      "titre": "05 DE DEZEMBRO",
+      "sous": "Passe a manhã ao ar livre, vá a um parque perto e tire 3 fotos do que você mais gostar"
+     },
+     {
+      "titre": "06 DE DEZEMBRO",
+      "sous": "Faça um chocolate quente e assista a um filme de Natal"
+     }
+    ]
+   },
+   "ro": {
+    "titre": "04 DECEMBRIE",
+    "sous": "Coace un desert pe care ai vrut mereu să-l încerci",
+    "blocs": [
+     {
+      "titre": "05 DECEMBRIE",
+      "sous": "Petrece dimineața afară, mergi într-un parc din apropiere și fă 3 poze cu ce îți place cel mai mult"
+     },
+     {
+      "titre": "06 DECEMBRIE",
+      "sous": "Fă-ți o ciocolată caldă și uită-te la un film de Crăciun"
+     }
+    ]
+   },
+   "tr": {
+    "titre": "04 ARALIK",
+    "sous": "Hep denemek istediğin bir tatlıyı yap",
+    "blocs": [
+     {
+      "titre": "05 ARALIK",
+      "sous": "Sabahı dışarıda geçir, yakındaki bir parka git ve en çok sevdiğin şeylerin 3 fotoğrafını çek"
+     },
+     {
+      "titre": "06 ARALIK",
+      "sous": "Kendine sıcak çikolata yap ve bir Noel filmi izle"
+     }
+    ]
+   }
+  }
+ ]
+}

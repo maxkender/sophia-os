@@ -74,9 +74,13 @@ Regarde **toujours** les deux slides en taille réelle avec l'outil Read, avant 
 
 ## L'ordre de travail
 
-1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.
-2. **Puis ses deux familles, en alternance** : « Iceberg of Autistic hobbies » (son 2,1 M), « Iceberg of ADHD hobbies » (1,1 M), puis leurs variantes.
-3. **Le lundi**, la veille : ses nouveaux icebergs entrent dans le manifeste.
+1. **Les remakes de la liste « Posts prouvés à refaire »** de `npm run boite`, dans son ordre (`pods/ROUTINE.md`, règle du 6/12 et précisions du 14/12) : ils passent avant tout le reste.
+   - **@minding.co, 2e compte modèle depuis le 8/12** : le 14/12, il tient les 5 premières places de la liste (2,1 M, 45 k, 32 k, 259 k, 80 k), et 20 de ses posts restent à refaire. Aucun n'a été refait : le podz n'a livré que des déclinaisons (7).
+   - Tu relèves ses slides (`npm run veille -- --comptes minding.co --jours 400`), tu décris son format ici et tu montes son gabarit dans l'atelier.
+   - Ses posts se refont comme ceux de @dorian.frog, avec Artura dedans.
+2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : après les remakes du jour.
+3. **Puis ses deux familles, en alternance** : « Iceberg of Autistic hobbies » (son 2,1 M), « Iceberg of ADHD hobbies » (1,1 M), puis leurs variantes.
+4. **Le lundi**, la veille : ses nouveaux icebergs entrent dans le manifeste.
 
 ## Règles
 

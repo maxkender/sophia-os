@@ -14,7 +14,7 @@ import {
 import { Field, FieldLabel } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { SophiaLogo } from "@/components/brand/SophiaLogo";
-import { signInWithPassword } from "./api";
+import { signInWithPassword, signInWithPersonalEmail } from "./api";
 import { AideSetPassword } from "./SetPasswordPage";
 
 type AccessKey = "admin" | "headOfOps" | "manager" | "creator";
@@ -53,7 +53,9 @@ export function LoginPage() {
     setSubmitting(true);
     setError(null);
 
-    const { error: signInError } = await signInWithPassword(email, password);
+    const { error: premiereErreur } = await signInWithPassword(email, password);
+    // 14/12 : l'email perso marche aussi (essayé seulement si la connexion directe a échoué).
+    const signInError = premiereErreur && (await signInWithPersonalEmail(email, password).catch(() => false)) ? null : premiereErreur;
 
     setSubmitting(false);
     if (signInError) {

@@ -1,0 +1,492 @@
+{
+ "id": "at-065",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7708386613612563745",
+  "vues": 31700,
+  "publie_le": "2026-11-15",
+  "accroche": "courir avec le / *ventre gonflé*"
+ },
+ "titre": {
+  "en": "running with a bloated belly",
+  "fr": "courir avec le ventre gonflé : ce qui aide vraiment",
+  "de": "laufen mit blähbauch",
+  "it": "correre con la pancia gonfia",
+  "es-419": "correr con el vientre inflado",
+  "hu": "futás puffadt hassal",
+  "ro": "alergat cu burta balonată",
+  "tr": "şişkin karınla koşmak",
+  "el": "τρέξιμο με φούσκωμα"
+ },
+ "legendes": {
+  "en": "#running #bloating #runnergirl #runningtips #girlswhorun",
+  "fr": "#courir #running #courseapied #runnergirl #ventregonflé",
+  "de": "#laufen #running #blähbauch #girlswhorun #lauftipps",
+  "it": "#corsa #running #gonfiore #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #inflamacion #girlswhorun #tipsderunning",
+  "hu": "#futás #running #puffadás #girlswhorun #futótippek",
+  "ro": "#alergare #running #balonare #girlswhorun #sfaturi",
+  "tr": "#koşu #running #şişkinlik #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #φούσκωμα #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « courir avec le ventre gonflé, ce qui aide vraiment » (@hannah.run5, 31,7 k, 15/11), en tête de la liste depuis le 10/12 : sauté jusqu'au 14/12 car proche de at-038 (« bloated runs », d'après un autre de ses posts) ; refait le 15/12 selon la règle du 14/12 (rien ne s'écarte). Premier post au format **grille** de l'atelier, son gabarit exact : couverture, « à éviter avant de courir » (9 vignettes), « pour courir léger » (9 vignettes, la carte Calyra au milieu, à la place de sa papaye), et « après ta sortie » (9 vignettes) à la place de sa page Pacewell, pour que Calyra ne soit pas la dernière. Aucune marque (les siennes : Coca-Cola, Chobani). Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "running with a\n*bloated belly*"
+   },
+   "fr": {
+    "titre": "courir avec le\n*ventre gonflé*"
+   },
+   "de": {
+    "titre": "laufen mit\n*blähbauch*"
+   },
+   "it": {
+    "titre": "correre con la\n*pancia gonfia*"
+   },
+   "es-419": {
+    "titre": "correr con el\n*vientre inflado*"
+   },
+   "hu": {
+    "titre": "futás\n*puffadt hassal*"
+   },
+   "ro": {
+    "titre": "alergat cu\n*burta balonată*"
+   },
+   "tr": {
+    "titre": "*şişkin karınla*\nkoşmak"
+   },
+   "el": {
+    "titre": "τρέξιμο με\n*φούσκωμα*"
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/canette.png",
+    "images/objets/soupe.png",
+    "images/objets/salade.png",
+    "images/objets/barre.png",
+    "images/objets/cafes.png",
+    "images/objets/verre-eau.png",
+    "images/objets/reveil.png",
+    "images/objets/burger.png",
+    "images/objets/chewing-gum.png"
+   ],
+   "en": {
+    "titre": "*to avoid* before a run",
+    "legendes": [
+     "fizzy\ndrinks",
+     "beans and\nlentils",
+     "raw\nveggies",
+     "a protein\nbar",
+     "a sweet\nlatte",
+     "chugging\nwater",
+     "eating right\nbefore",
+     "greasy\nfood",
+     "chewing\ngum"
+    ]
+   },
+   "fr": {
+    "titre": "*à éviter* avant de courir",
+    "legendes": [
+     "l’eau\ngazeuse",
+     "les\nlégumineuses",
+     "les\ncrudités",
+     "une barre\nprotéinée",
+     "un latte\nsucré",
+     "boire d’un\ncoup",
+     "manger juste\navant",
+     "le gras",
+     "le chewing-\ngum"
+    ]
+   },
+   "de": {
+    "titre": "*vermeiden* vor dem lauf",
+    "legendes": [
+     "sprudel-\nwasser",
+     "bohnen und\nlinsen",
+     "rohkost",
+     "ein protein-\nriegel",
+     "ein süßer\nlatte",
+     "auf einmal\ntrinken",
+     "kurz vorher\nessen",
+     "fettiges\nessen",
+     "kaugummi"
+    ]
+   },
+   "it": {
+    "titre": "*da evitare* prima di correre",
+    "legendes": [
+     "acqua\ngassata",
+     "legumi",
+     "verdure\ncrude",
+     "una barretta\nproteica",
+     "un latte\nzuccherato",
+     "bere tutto\nd’un fiato",
+     "mangiare\nsubito prima",
+     "cibi\ngrassi",
+     "il chewing\ngum"
+    ]
+   },
+   "es-419": {
+    "titre": "*evitar* antes de correr",
+    "legendes": [
+     "agua con\ngas",
+     "frijoles y\nlentejas",
+     "verduras\ncrudas",
+     "una barra de\nproteína",
+     "un latte\ndulce",
+     "tomar todo\nde golpe",
+     "comer justo\nantes",
+     "comida\ngrasosa",
+     "el chicle"
+    ]
+   },
+   "hu": {
+    "titre": "*kerüld* futás előtt",
+    "legendes": [
+     "szénsavas\nital",
+     "bab és\nlencse",
+     "nyers\nzöldség",
+     "fehérje-\nszelet",
+     "édes\nlatte",
+     "egy hajtásra\ninni",
+     "közvetlen\nelőtte enni",
+     "zsíros\nétel",
+     "rágógumi"
+    ]
+   },
+   "ro": {
+    "titre": "*de evitat* înainte",
+    "legendes": [
+     "apă\nminerală",
+     "fasole și\nlinte",
+     "legume\ncrude",
+     "un baton\nproteic",
+     "un latte\ndulce",
+     "să bei\ndintr-odată",
+     "să mănânci\nchiar înainte",
+     "mâncare\ngrasă",
+     "guma de\nmestecat"
+    ]
+   },
+   "tr": {
+    "titre": "koşmadan önce *kaçın*",
+    "legendes": [
+     "gazlı\niçecek",
+     "fasulye ve\nmercimek",
+     "çiğ\nsebze",
+     "protein\nbar",
+     "şekerli\nlatte",
+     "bir dikişte\niçmek",
+     "hemen önce\nyemek",
+     "yağlı\nyemek",
+     "sakız"
+    ]
+   },
+   "el": {
+    "titre": "*απόφυγε* πριν τρέξεις",
+    "legendes": [
+     "ανθρακούχο\nνερό",
+     "όσπρια",
+     "ωμά\nλαχανικά",
+     "μπάρα\nπρωτεΐνης",
+     "γλυκό\nlatte",
+     "νερό\nμονορούφι",
+     "φαγητό\nλίγο πριν",
+     "λιπαρά",
+     "τσίχλα"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/the.png",
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/gourde.png",
+    "images/objets/tortue.png",
+    "images/objets/bol-riz-poulet.png",
+    "images/objets/fruits-rouges.png",
+    "images/objets/oeufs.png",
+    "images/objets/epinards.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "to run *light*",
+    "legendes": [
+     "ginger\ntea",
+     "a banana\n1 h before",
+     "your macros\nin the\ncalyra app",
+     "small\nsips",
+     "an easy\npace",
+     "a light meal\n2-3 h before",
+     "soft\nfruit",
+     "eggs",
+     "cooked\ngreens"
+    ]
+   },
+   "fr": {
+    "titre": "pour courir *léger*",
+    "legendes": [
+     "tisane\ngingembre",
+     "une banane\n1 h avant",
+     "tes macros\nvia l’appli\ncalyra",
+     "boire par\npetites\ngorgées",
+     "une allure\ntranquille",
+     "repas léger\n2-3 h avant",
+     "des fruits\nrouges",
+     "des œufs",
+     "des légumes\ncuits"
+    ]
+   },
+   "de": {
+    "titre": "*leicht* laufen",
+    "legendes": [
+     "ingwertee",
+     "banane\n1 std vorher",
+     "makros in der\ncalyra-app",
+     "kleine\nschlucke",
+     "ein ruhiges\ntempo",
+     "leicht essen,\n2-3 std vorher",
+     "beeren",
+     "eier",
+     "gegartes\ngemüse"
+    ]
+   },
+   "it": {
+    "titre": "per correre *leggera*",
+    "legendes": [
+     "tisana allo\nzenzero",
+     "una banana\n1 h prima",
+     "i tuoi macro\nnell’app\ncalyra",
+     "piccoli\nsorsi",
+     "un passo\ntranquillo",
+     "pasto leggero\n2-3 h prima",
+     "frutti\nrossi",
+     "uova",
+     "verdure\ncotte"
+    ]
+   },
+   "es-419": {
+    "titre": "para correr *ligera*",
+    "legendes": [
+     "té de\njengibre",
+     "un plátano\n1 h antes",
+     "tus macros en\nla app calyra",
+     "sorbos\npequeños",
+     "un ritmo\ntranquilo",
+     "comida ligera\n2-3 h antes",
+     "frutos\nrojos",
+     "huevos",
+     "verduras\ncocidas"
+    ]
+   },
+   "hu": {
+    "titre": "*könnyed* futáshoz",
+    "legendes": [
+     "gyömbér-\ntea",
+     "banán 1\nórával előtte",
+     "makrók a\ncalyra\nalkalmazásban",
+     "apró\nkortyok",
+     "nyugodt\ntempó",
+     "könnyű étel\n2-3 órával",
+     "bogyós\ngyümölcs",
+     "tojás",
+     "párolt\nzöldség"
+    ]
+   },
+   "ro": {
+    "titre": "ca să alergi *ușor*",
+    "legendes": [
+     "ceai de\nghimbir",
+     "o banană\n1 h înainte",
+     "macro-urile\nîn aplicația\ncalyra",
+     "guri\nmici",
+     "un ritm\nliniștit",
+     "masă ușoară\n2-3 h înainte",
+     "fructe de\npădure",
+     "ouă",
+     "legume\ngătite"
+    ]
+   },
+   "tr": {
+    "titre": "*hafif* koşmak için",
+    "legendes": [
+     "zencefil\nçayı",
+     "1 saat önce\nmuz",
+     "makrolar\ncalyra\nuygulamasında",
+     "küçük\nyudumlar",
+     "sakin\ntempo",
+     "2-3 saat önce\nhafif öğün",
+     "orman\nmeyveleri",
+     "yumurta",
+     "pişmiş\nsebze"
+    ]
+   },
+   "el": {
+    "titre": "για *ελαφρύ* τρέξιμο",
+    "legendes": [
+     "τσάι\nτζίντζερ",
+     "μπανάνα\n1 ώρα πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "μικρές\nγουλιές",
+     "ήρεμος\nρυθμός",
+     "ελαφρύ γεύμα\n2-3 ώρες πριν",
+     "μούρα",
+     "αυγά",
+     "μαγειρεμένα\nλαχανικά"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/yaourt.png",
+    "images/objets/chaussures.png",
+    "images/objets/tapis-yoga.png",
+    "images/objets/bouillotte.png",
+    "images/objets/masque.png",
+    "images/objets/gobelet.png",
+    "images/objets/rouleau.png",
+    "images/objets/carnet.png",
+    "images/objets/pates.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "*after* your run",
+    "legendes": [
+     "greek\nyogurt",
+     "a 5 min\nwalk",
+     "gentle\nstretches",
+     "heat on\nyour belly",
+     "a real\nrest",
+     "water in\nsmall sips",
+     "a gentle\nfoam roll",
+     "note what\nbloats you",
+     "plain pasta\nor rice"
+    ]
+   },
+   "fr": {
+    "titre": "*après* ta sortie",
+    "legendes": [
+     "yaourt\ngrec",
+     "marcher\n5 min",
+     "étirements\ndoux",
+     "du chaud sur\nle ventre",
+     "du vrai\nrepos",
+     "de l’eau\npar gorgées",
+     "un peu de\nrouleau",
+     "noter ce qui\nte gonfle",
+     "pâtes ou\nriz nature"
+    ]
+   },
+   "de": {
+    "titre": "*nach* dem lauf",
+    "legendes": [
+     "griechischer\njoghurt",
+     "5 min\ngehen",
+     "sanftes\ndehnen",
+     "wärme auf\nden bauch",
+     "echte\nruhe",
+     "wasser in\nschlucken",
+     "sanft\nausrollen",
+     "notieren, was\ndich bläht",
+     "nudeln oder\nreis pur"
+    ]
+   },
+   "it": {
+    "titre": "*dopo* la corsa",
+    "legendes": [
+     "yogurt\ngreco",
+     "camminare\n5 min",
+     "stretching\nleggero",
+     "caldo sulla\npancia",
+     "vero\nriposo",
+     "acqua a\nsorsi",
+     "un po’ di\nrullo",
+     "annota cosa\nti gonfia",
+     "pasta o\nriso bianco"
+    ]
+   },
+   "es-419": {
+    "titre": "*después* de correr",
+    "legendes": [
+     "yogur\ngriego",
+     "caminar\n5 min",
+     "estiramiento\nsuave",
+     "calor en\nel vientre",
+     "descanso\nreal",
+     "agua a\nsorbos",
+     "un poco de\nrodillo",
+     "anota qué\nte infla",
+     "pasta o\narroz blanco"
+    ]
+   },
+   "hu": {
+    "titre": "futás *után*",
+    "legendes": [
+     "görög\njoghurt",
+     "5 perc\nséta",
+     "lágy\nnyújtás",
+     "meleg a\nhasra",
+     "igazi\npihenés",
+     "víz\nkortyonként",
+     "egy kis\nhengerezés",
+     "írd fel, mi\npuffaszt",
+     "sima tészta\nvagy rizs"
+    ]
+   },
+   "ro": {
+    "titre": "*după* alergare",
+    "legendes": [
+     "iaurt\ngrecesc",
+     "5 min\nde mers",
+     "stretching\nblând",
+     "căldură pe\nburtă",
+     "odihnă\nadevărată",
+     "apă în\nguri mici",
+     "puțin\nrulou",
+     "notează ce\nte balonează",
+     "paste sau\norez simplu"
+    ]
+   },
+   "tr": {
+    "titre": "koşudan *sonra*",
+    "legendes": [
+     "yoğurt",
+     "5 dk\nyürüyüş",
+     "hafif\nesneme",
+     "karna\nsıcak",
+     "gerçek\ndinlenme",
+     "yudum yudum\nsu",
+     "biraz\nrulo",
+     "seni şişireni\nnot et",
+     "sade makarna\nya da pilav"
+    ]
+   },
+   "el": {
+    "titre": "*μετά* το τρέξιμο",
+    "legendes": [
+     "ελληνικό\nγιαούρτι",
+     "5 λεπτά\nπερπάτημα",
+     "ήπιες\nδιατάσεις",
+     "ζέστη στην\nκοιλιά",
+     "πραγματική\nξεκούραση",
+     "νερό σε\nγουλιές",
+     "λίγο\nρολό",
+     "σημείωσε τι\nσε φουσκώνει",
+     "σκέτο ρύζι\nή μακαρόνια"
+    ]
+   }
+  }
+ ]
+}

@@ -14,7 +14,11 @@
   "pt-BR": "Como fazer qualquer pessoa mudar de ideia",
   "es-419": "Cómo hacer que cualquiera cambie de opinión",
   "pl": "Jak sprawić, żeby każdy zmienił zdanie",
-  "cs": "Jak přimět kohokoli změnit názor"
+  "cs": "Jak přimět kohokoli změnit názor",
+  "tr": "Herkesin Fikrini Değiştirmesini Nasıl Sağlarsın",
+  "hu": "Hogyan változtassa meg bárki a véleményét",
+  "sr": "Kako učiniti da bilo ko promeni mišljenje",
+  "el": "Πώς να κάνεις οποιονδήποτε να αλλάξει γνώμη"
  },
  "legendes": {
   "en": "You can't argue anyone out of anything.\n\n#psychology #communication #socialskills #persuasion #selfimprovement",
@@ -24,7 +28,11 @@
   "pt-BR": "Ninguém muda de ideia numa discussão.\n\n#psicologia #comunicacao #habilidadessociais #persuasao #autoconhecimento",
   "es-419": "Nadie cambia de opinión en una discusión.\n\n#psicologia #comunicacion #habilidadessociales #persuasion #crecimientopersonal",
   "pl": "Nikogo nie przekonasz kłótnią.\n\n#psychologia #komunikacja #umiejetnoscispoleczne #perswazja #rozwojosobisty",
-  "cs": "Nikoho nepřesvědčíš hádkou.\n\n#psychologie #komunikace #socialniskills #presvedcovani #seberozvoj"
+  "cs": "Nikoho nepřesvědčíš hádkou.\n\n#psychologie #komunikace #socialniskills #presvedcovani #seberozvoj",
+  "tr": "Kimseyi tartışarak bir şeyden vazgeçiremezsin.\n\n#psikoloji #iletisim #sosyalbecerilar #ikna #kisiselgelisim",
+  "hu": "Senkit sem vitatkozhatsz ki valamiből.\n\n#pszichologia #kommunikacio #tarsasagikeszsegek #meggyozes #onfejlesztes",
+  "sr": "Nikoga ne možeš raspravom odvratiti od bilo čega.\n\n#psihologija #komunikacija #socijalnevestine #ubedjivanje #samorazvoj",
+  "el": "Δεν μπορείς να πείσεις κανέναν με επιχειρήματα να αλλάξει.\n\n#ψυχολογία #επικοινωνία #κοινωνικεςδεξιοτητες #πειθώ #αυτοβελτίωση"
  },
  "musique": {
   "titre": "оригинальный звук - he1zx",
@@ -84,6 +92,18 @@
    },
    "cs": {
     "titre": "Jak přimět kohokoli {změnit názor}"
+   },
+   "tr": {
+    "titre": "Herkesin {Fikrini Değiştirmesini} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {változtassa meg} bárki a véleményét"
+   },
+   "sr": {
+    "titre": "Kako učiniti da bilo ko {promeni mišljenje}"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις οποιονδήποτε να {αλλάξει γνώμη}"
    }
   },
   {
@@ -184,6 +204,54 @@
     "apres": [
      "{Jakmile z toho je hádka, mít pravdu přestane být důležité. Záleží jen na výhře.}",
      "To, co funguje, bude působit, jako bys byl na jejich {straně...}"
+    ]
+   },
+   "tr": {
+    "titre": "GERÇEKLER İŞİ {KÖTÜLEŞTİRİR}",
+    "avant": [
+     "Ona gerçeklerle ve ekran görüntüleriyle yükleniyorsun. {“abi resmen googla.”}",
+     "Her gerçek ona bir {YUMRUK} gibi geliyor... o yüzden hepsini engelliyor.",
+     "Artık mesele konu değil. SANA kaybetmemek."
+    ],
+    "apres": [
+     "{Mesele kavgaya dönüştüğü an, haklı olmak önemini yitirir. Tek önemsedikleri kazanmaktır.}",
+     "İşe yarayan şey, onun {tarafındaymışsın} gibi hissettirecek..."
+    ]
+   },
+   "hu": {
+    "titre": "A TÉNYEK {ROSSZABBÁ TESZIK}",
+    "avant": [
+     "Tényekkel és képernyőképekkel támadod. {„bro, szó szerint guglizd ki.”}",
+     "Minden tény {ÜTÉSNEK} érződik neki... ezért kizárja.",
+     "Most már nem a témáról szól. Arról, hogy ne veszítsen TE ellened."
+    ],
+    "apres": [
+     "{Amint vitává fajul, az igazad már nem számít. Csak a győzelem érdekli őket.}",
+     "Ami működik, az úgy fog érződni, mintha az {ő oldalán állnál...}"
+    ]
+   },
+   "sr": {
+    "titre": "ČINJENICE {POGORŠAVAJU STVAR}",
+    "avant": [
+     "Udaraš ga činjenicama i snimcima ekrana. {„brate bukvalno guglaj.“}",
+     "Svaka činjenica mu deluje kao {UDARAC...} pa to blokira.",
+     "Sad više nije do teme. Nego do toga da ne izgubi od TEBE."
+    ],
+    "apres": [
+     "{Čim se pretvori u svađu, biti u pravu više ne važi. Važi samo pobeda.}",
+     "Ono što radi osećaće se kao da si na {njegovoj strani...}"
+    ]
+   },
+   "el": {
+    "titre": "ΤΑ ΓΕΓΟΝΟΤΑ ΤΟ {ΧΕΙΡΟΤΕΡΕΥΟΥΝ}",
+    "avant": [
+     "Του ρίχνεις γεγονότα και screenshots. {«ρε φίλε, γκούγκλαρε το κυριολεκτικά.»}",
+     "Κάθε γεγονός μοιάζει με {ΜΠΑΤΣΟ...} οπότε τα μπλοκάρει.",
+     "Τώρα δεν έχει να κάνει με το θέμα. Έχει να κάνει με το να μη χάσει από ΕΣΕΝΑ."
+    ],
+    "apres": [
+     "{Μόλις γίνει καβγάς, το να έχεις δίκιο παύει να μετράει. Μόνο η νίκη τους νοιάζει.}",
+     "Αυτό που δουλεύει θα νιώθεις ότι είσαι με το μέρος {τους...}"
     ]
    }
   },
@@ -286,6 +354,54 @@
      "{Lidi nemění názor, když jim dokážeš, že se mýlí. Mění ho, když SAMI SEBE slyší, že nevědí.}",
      "Jedno slovo ale všechno zkazí..."
     ]
+   },
+   "tr": {
+    "titre": "ONDAN {SANA ANLATMASINI} İSTE",
+    "avant": [
+     "Tartışmayı bırak. Meraklı ol. {“tamam dur... anlat bana. bu gerçekte nasıl işleyecek?”}",
+     "Bırak anlatsın. Yolun yarısında açıklayamadığı bir yere takılır... ve sen tek kelime etmeden fark eder."
+    ],
+    "apres": [
+     "Beyni her şeyi anladığını sanıyordu. Yüksek sesle söylemek ona {BOŞLUKLARI} gösterir.",
+     "{İnsanlar haksız olduklarını kanıtladığında değil, KENDİLERİNİN bilmediğini duyduğunda fikir değiştirir.}",
+     "Tek bir kelime hepsini mahveder ama..."
+    ]
+   },
+   "hu": {
+    "titre": "KÉRD, HOGY {VEZESSEN VÉGIG RAJTA}",
+    "avant": [
+     "Hagyd abba a vitát. Légy kíváncsi. {„oké, várj... magyarázd el. hogyan működne ez valójában?”}",
+     "Hagyd, hogy elmagyarázza. Félúton olyan részhez ér, amit NEM tud megmagyarázni... és te egy szót sem szólsz, mégis észreveszi."
+    ],
+    "apres": [
+     "Az agya azt hitte, érti az egészet. Hangosan kimondva megmutatja neki a {HIÁNYOKAT.}",
+     "{Az emberek nem attól változtatják meg a véleményüket, hogy bebizonyítod a tévedésüket. Attól, hogy hallják, ÖNMAGUK nem tudják.}",
+     "Egyetlen szó tönkreteszi az egészt, bár..."
+    ]
+   },
+   "sr": {
+    "titre": "ZAMOLI GA DA {TE VODI KROZ TO}",
+    "avant": [
+     "Prestani da raspravljaš. Budi radoznao. {„dobro čekaj... vodi me kroz to. kako bi to zapravo funkcionisalo?“}",
+     "Pusti ga da objasni. U pola puta stigne do dela koji NE MOŽE da objasni... i primeti to pre nego što ti i reč kažeš."
+    ],
+    "apres": [
+     "Njegov mozak je mislio da razume sve. Izgovoreno naglas pokazuje mu {PRAZNINE.}",
+     "{Ljudi ne menjaju mišljenje kad im dokažeš da greše. Menjaju ga kad čuju SEBE kako ne znaju.}",
+     "Ipak, jedna reč sve pokvari..."
+    ]
+   },
+   "el": {
+    "titre": "ΖΗΤΑ ΤΟΥ {ΝΑ ΣΕ ΟΔΗΓΗΣΕΙ ΒΗΜΑ ΒΗΜΑ}",
+    "avant": [
+     "Σταμάτα να μαλώνεις. Γίνε περίεργος. {«οκ στάσου... οδήγησέ με. πώς θα δούλευε αυτό στην πράξη;»}",
+     "Άφησέ τον να εξηγήσει. Στα μισά βρίσκει ένα σημείο που ΔΕΝ μπορεί να εξηγήσει... και το καταλαβαίνει πριν πεις λέξη."
+    ],
+    "apres": [
+     "Το μυαλό του νόμιζε ότι τα καταλάβαινε όλα. Το να το πει φωναχτά του δείχνει τα {ΚΕΝΑ.}",
+     "{Οι άνθρωποι δεν αλλάζουν γνώμη όταν τους αποδεικνύεις ότι κάνουν λάθος. Την αλλάζουν όταν ακούν ΤΟΝ ΕΑΥΤΟ ΤΟΥΣ να μην ξέρει.}",
+     "Μία λέξη τα χαλάει όλα όμως..."
+    ]
    }
   },
   {
@@ -387,7 +503,55 @@
      "Pak přijde chvíle, kterou většina lidí {pokazí...}"
     ]
    },
-   "hauteur": 470
+   "hauteur": 470,
+   "tr": {
+    "titre": "ASLA {“NEDEN”} DEME",
+    "avant": [
+     "“neden böyle düşünüyorsun?” aynı soru gibi geliyor. Tam TERSİ.",
+     "“Neden” onları sebepleri sıralamaya iter... ve yüksek sesle söyledikleri her sebep onları DAHA emin yapar.",
+     "“Nasıl” ise adımları açıklatır... ve {boşluklar} tam orada."
+    ],
+    "apres": [
+     "{“Neden” duvarını örer. “Nasıl” çatlakları bulur.}",
+     "Sonra çoğu insanın {mahvettiği} an gelir..."
+    ]
+   },
+   "hu": {
+    "titre": "SOHA NE KÉRDEZD, {„MIÉRT”}",
+    "avant": [
+     "„miért gondolod ezt?” ugyanannak a kérdésnek hangzik. Pont az ELLENKEZŐJE.",
+     "A „miért” indokok felsorolására készteti... és minden hangosan kimondott indok MÉG BIZTOSABBÁ teszi.",
+     "A „hogyan” lépések magyarázatára készteti... és ott vannak a {lyukak.}"
+    ],
+    "apres": [
+     "{A „miért” felépíti a falat. A „hogyan” megtalálja a repedéseket.}",
+     "Aztán jön az a pillanat, amikor a legtöbben {elrontják...}"
+    ]
+   },
+   "sr": {
+    "titre": "NIKAD NE PITAJ {„ZAŠTO“}",
+    "avant": [
+     "„zašto tako misliš?“ zvuči kao isto pitanje. Upravo je SUPROTNO.",
+     "„Zašto“ ih tera da nabrajaju razloge... a svaki razlog koji izgovore naglas čini ih JOŠ sigurnijim.",
+     "„Kako“ ih tera da objašnjavaju korake... i tu su {rupe.}"
+    ],
+    "apres": [
+     "{„Zašto“ gradi njihov zid. „Kako“ nalazi pukotine.}",
+     "Onda dolazi trenutak u kom većina ljudi {to pokvari...}"
+    ]
+   },
+   "el": {
+    "titre": "ΜΗΝ ΡΩΤΑΣ ΠΟΤΕ {«ΓΙΑΤΙ»}",
+    "avant": [
+     "«γιατί το πιστεύεις αυτό;» ακούγεται η ίδια ερώτηση. Είναι το ΑΝΤΙΘΕΤΟ.",
+     "Το «γιατί» τους κάνει να απαριθμούν λόγους... και κάθε λόγος που λένε φωναχτά τους κάνει ΠΙΟ βέβαιους.",
+     "Το «πώς» τους κάνει να εξηγούν τα βήματα... κι εκεί είναι τα {κενά.}"
+    ],
+    "apres": [
+     "{Το «γιατί» χτίζει τον τοίχο τους. Το «πώς» βρίσκει τις ρωγμές.}",
+     "Μετά έρχεται η στιγμή που οι περισσότεροι {τη χαλάνε...}"
+    ]
+   }
   },
   {
    "type": "etape",
@@ -488,7 +652,55 @@
      "{Lidi radši zůstanou v omylu, než aby před tebou VYPADALI, že se mýlí.}"
     ]
    },
-   "hauteur": 480
+   "hauteur": 300,
+   "tr": {
+    "titre": "{GURURUNU KORUMASINA} İZİN VER",
+    "avant": [
+     "Tökezler ve susar. “hm... aslında bilmiyorum.”",
+     "{“GÖRDÜN MÜ? demiştim.”} diye atlama. Bu, az önce kaybettikleri bir kavgaya geri döndürür... ve sadece sana kaybetmemek için savunurlar.",
+     "Onun yerine bir çıkış ver. {“açıkçası ben de bir süre aynı şeyi düşündüm.”}"
+    ],
+    "apres": [
+     "Şimdi fikrini değiştirmek onu aptal göstermez.",
+     "{İnsanlar, senin önünde yanlış GÖRÜNMEKTENSE yanlış kalmayı tercih eder.}"
+    ]
+   },
+   "hu": {
+    "titre": "HAGYD, HOGY {MEGMENTSE A BÜSZKESÉGÉT}",
+    "avant": [
+     "Megbotlik és elhallgat. „hm... igazából nem tudom.”",
+     "Ne ugorj rá azzal, hogy {„LÁTOD? megmondtam.”} Ettől újra olyan vita lesz, amit épp elveszített... és csak azért védi, hogy ne veszítsen ellened.",
+     "Adj neki inkább kiutat. {„őszintén, én is így gondoltam egy ideig.”}"
+    ],
+    "apres": [
+     "Most a véleményváltoztatás nem teszi hülyévé.",
+     "{Az emberek inkább maradnak tévedésben, mint hogy TÉVEDÉSBEN LÁSSÁK őket előtted.}"
+    ]
+   },
+   "sr": {
+    "titre": "DOZVOLI MU DA {SAČUVA PONOS}",
+    "avant": [
+     "Posrne i zaćuti. „hm... zapravo ne znam.“",
+     "Nemoj da skočiš sa {„VIDIŠ? rekao sam ti.“} To ga vraća u svađu koju je upravo izgubio... i braniće to samo da ne izgubi od tebe.",
+     "Daj mu umesto toga izlaz. {„iskreno, i ja sam tako mislio neko vreme.“}"
+    ],
+    "apres": [
+     "Sad ga promena mišljenja ne čini glupim.",
+     "{Ljudi radije ostanu u zabludi nego da pred tobom IZGLEDAJU kao da greše.}"
+    ]
+   },
+   "el": {
+    "titre": "ΑΦΗΣΕ ΤΟΥΣ {ΝΑ ΣΩΣΟΥΝ ΤΗΝ ΑΞΙΟΠΡΕΠΕΙΑ ΤΟΥΣ}",
+    "avant": [
+     "Σκοντάφτουν και σωπαίνουν. «χμ... στην πραγματικότητα δεν ξέρω.»",
+     "Μην πηδήξεις με {«ΒΛΕΠΕΙΣ; στο έλεγα.»} Αυτό το γυρίζει σε καβγά που μόλις έχασαν... και θα το υπερασπίζονται μόνο και μόνο για να μη χάσουν από σένα.",
+     "Δώσε τους μια έξοδο αντί γι' αυτό. {«ειλικρινά κι εγώ το ίδιο σκεφτόμουν για καιρό.»}"
+    ],
+    "apres": [
+     "Τώρα το να αλλάξουν γνώμη δεν τους κάνει να φαίνονται ανόητοι.",
+     "{Οι άνθρωποι προτιμούν να μείνουν στο λάθος παρά να ΦΑΝΟΥΝ ότι κάνουν λάθος μπροστά σου.}"
+    ]
+   }
   },
   {
    "type": "sophia",
@@ -578,6 +790,50 @@
     "apres": [
      "Každý den si projdu jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
      "{Za zvědavostí se jde snáz než za kázáním.}"
+    ]
+   },
+   "tr": {
+    "titre": "{SEN DE MERAKLI KAL}",
+    "avant": [
+     "Bu ancak işlerin nasıl yürüdüğünü gerçekten merak edersen işe yarar.",
+     "Meraklı insanlar daha iyi sorular sorar, çünkü yanıldıklarını öğrenmeye alışkındırlar."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} kısa bir ders öğreniyorum, böylece hep elimde bir tane oluyor.",
+     "{Merak, ders dinlemekten daha kolay takip edilir.}"
+    ]
+   },
+   "hu": {
+    "titre": "{LÉGY KÍVÁNCSI} TE IS",
+    "avant": [
+     "Ez csak akkor működik, ha tényleg tudni akarod, hogyan működnek a dolgok.",
+     "A kíváncsi emberek jobb kérdéseket tesznek fel, mert hozzászoktak, hogy kiderül, tévedtek."
+    ],
+    "apres": [
+     "Minden nap tanulok egy rövid leckét a {Sophia} appon, így mindig van kéznél egy.",
+     "{A kíváncsiságot könnyebb követni, mint egy előadást.}"
+    ]
+   },
+   "sr": {
+    "titre": "{BUDI I TI} RADOZNAO",
+    "avant": [
+     "Ovo funkcioniše samo ako zaista želiš da znaš kako stvari rade.",
+     "Radoznali ljudi postavljaju bolja pitanja, jer su navikli da otkriju da su grešili."
+    ],
+    "apres": [
+     "Svaki dan naučim po jednu kratku lekciju na {Sophia,} pa uvek imam jednu pri ruci.",
+     "{Radoznalost je lakše pratiti nego predavanje.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΜΕΙΝΕ ΠΕΡΙΕΡΓΟΣ} ΚΙ ΕΣΥ",
+    "avant": [
+     "Αυτό δουλεύει μόνο αν θες πραγματικά να μάθεις πώς λειτουργούν τα πράγματα.",
+     "Οι περίεργοι άνθρωποι κάνουν καλύτερες ερωτήσεις, επειδή έχουν συνηθίσει να ανακαλύπτουν ότι έκαναν λάθος."
+    ],
+    "apres": [
+     "Μαθαίνω κάθε μέρα ένα σύντομο μάθημα στο {Sophia,} ώστε να έχω πάντα ένα έτοιμο.",
+     "{Η περιέργεια ακολουθείται πιο εύκολα από μια διάλεξη.}"
     ]
    }
   },
@@ -678,6 +934,54 @@
     "apres": [
      "{Nikomu nic nevymluvíš hádkou. Můžeš ho jen nechat, ať se z toho vysvětlí sám.}",
      "Vzpomeň si na člověka, se kterým se VŽDYCKY pohádáš. Příště se ho zeptej, jak to funguje."
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} SONRAYA KALSIN",
+    "avant": [
+     "Kendinden çok eminse tartışma. {“tamam dur... anlat bana. bu gerçekte nasıl işleyecek?”}",
+     "NASIL diye sor, asla neden değil. Sonraki adımı sormaya devam et.",
+     "Tökezlediğinde çıkışı ona uzat. {“açıkçası ben de bir süre aynı şeyi düşündüm.”}"
+    ],
+    "apres": [
+     "{Kimseyi tartışarak bir şeyden vazgeçiremezsin. Sadece kendini açıklayarak vazgeçmesine izin verebilirsin.}",
+     "HER ZAMAN tartışmaya girdiğin tek kişiyi düşün. Bir dahaki sefere ona nasıl işlediğini sor."
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL} KÉSŐBBRE",
+    "avant": [
+     "Ha halálbiztos benne, ne vitatkozz. {„oké, várj... magyarázd el. hogyan működne ez valójában?”}",
+     "Mindig HOGYAN-t kérdezz, soha ne miértet. Kérdezd tovább a következő lépést.",
+     "Amikor megbotlik, nyújts neki kiutat. {„őszintén, én is így gondoltam egy ideig.”}"
+    ],
+    "apres": [
+     "{Nem lehet kivitatkozni valakit valamiből. Csak hagyni lehet, hogy ő maga magyarázza ki magát belőle.}",
+     "Gondolj arra az egy emberre, akivel MINDIG vitatkozol. Legközelebb kérdezd meg, hogyan működik."
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO} ZA KASNIJE",
+    "avant": [
+     "Kad je potpuno siguran, ne raspravljaj. {„dobro čekaj... vodi me kroz to. kako bi to zapravo funkcionisalo?“}",
+     "Pitaj KAKO, nikad zašto. Nastavi da pitaš za sledeći korak.",
+     "Kad posrne, pruži mu izlaz. {„iskreno, i ja sam tako mislio neko vreme.“}"
+    ],
+    "apres": [
+     "{Ne možeš nekoga raspravom odvratiti od nečega. Možeš samo da mu dozvoliš da sam sebe razuveri.}",
+     "Pomisli na jednu osobu s kojom UVEK završiš u svađi. Sledeći put pitaj je kako to funkcioniše."
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ} ΓΙΑ ΑΡΓΟΤΕΡΑ",
+    "avant": [
+     "Όταν είναι απολύτως σίγουροι, μην μαλώνεις. {«οκ στάσου... οδήγησέ με. πώς θα δούλευε αυτό στην πράξη;»}",
+     "Ρώτα ΠΩΣ, ποτέ γιατί. Συνέχισε να ρωτάς το επόμενο βήμα.",
+     "Όταν σκοντάφτουν, δώσε τους την έξοδο. {«ειλικρινά κι εγώ το ίδιο σκεφτόμουν για καιρό.»}"
+    ],
+    "apres": [
+     "{Δεν μπορείς να πείσεις κάποιον να αλλάξει με επιχειρήματα. Μπορείς μόνο να τον αφήσεις να εξηγήσει τον εαυτό του έξω από αυτό.}",
+     "Σκέψου τον έναν άνθρωπο με τον οποίο ΠΑΝΤΑ καταλήγεις να μαλώνεις. Την επόμενη φορά, ρώτα τον πώς λειτουργεί."
     ]
    }
   }

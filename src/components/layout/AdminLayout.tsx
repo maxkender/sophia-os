@@ -32,6 +32,7 @@ import {
   MoonStar,
   PenLine,
   Boxes,
+  Network,
   Radar,
   Scale,
   Settings,
@@ -198,6 +199,12 @@ export function AdminLayout() {
               icon: GitBranch,
               description: t("navDesc.bleoFamilles"),
               end: false,
+            },
+            {
+              to: "/admin/bleo/tribus",
+              label: t("nav.bleoTribus"),
+              icon: Network,
+              description: t("navDesc.bleoTribus"),
             },
             // Podz (liste, validation, chiffres avec la boîte BLEO) et Allocation.
             {

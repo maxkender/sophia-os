@@ -20,6 +20,12 @@
 //   effacée) laisse la place à un VRAI tableau du domaine public (`oeuvre`,
 //   le Met, `npm run oeuvre`), posé droit comme ses photos. Jamais de logo ni
 //   de capture de l'appli (Adrien, 08/12 : « sans logo artura »).
+// Ses posts sur photo pleine page (15/12 : « the power of being unbothered »,
+// « rules of emotional sobriety », « the art of not needing them back ») : son
+// texte blanc en TikTok Sans (le texte « Classique » de TikTok) est effacé sur
+// sa photo (`effaceBlanc` : ses lettres, plus claires que la photo, élargies,
+// refaites par retouche par exemples, `retouche.ts`, aucun modèle), puis
+// réécrit en blanc (`couleur`) dans sa police (`police: "tiktok"`).
 // Les coordonnées sont celles de sa slide (1080 × 1440), la sortie aussi.
 
 import { createCanvas, loadImage, type Canvas, type Image } from "@napi-rs/canvas";
@@ -27,6 +33,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
 import { POLICE } from "./polices.ts";
+import { inpainter } from "./retouche.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -47,7 +54,7 @@ export type Retouche =
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
 /** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`. `cadrage` : 0 à 1, où garder le tableau quand on le recadre (0,5 : le centre). */
-export type Oeuvre = { de: string; a: Box; cadrage?: [number, number] };
+export type Oeuvre = { de: string; a: Box; cadrage?: [number, number]; rogne?: number };
 export type Bloc = {
   /** L'id du texte dans les langues de la slide (`t`, `c`…). */
   id: string;
@@ -76,12 +83,20 @@ export type Bloc = {
   /** Son soulignement, en em : écart sous la ligne de base et épaisseur (défaut [0,11 ; 0,055]). */
   souligne?: [number, number];
   /** Sa police : Arimo (défaut), Arimo Medium (`medium`, ses titres en Helvetica Medium) ou Archivo Narrow (`archivo`, ses posts en grotesque étroite ; le grec en Fira Sans Condensed). */
-  police?: "arimo" | "archivo" | "medium";
+  police?: "arimo" | "archivo" | "medium" | "tiktok" | "tiktokDemi";
+  /** Sa couleur (défaut noir ; blanc sur ses photos pleine page). */
+  couleur?: string;
 };
 export type Slide = {
   /** Une de ses slides (images/source/<son post>/<n>.jpg). */
   image: string;
   efface?: Box[];
+  /** Ses textes blancs sur sa photo : seules leurs lettres (plus claires que `seuilBlanc`, défaut 200), élargies, sont refaites à partir de la photo autour. */
+  effaceBlanc?: Box[];
+  seuilBlanc?: number;
+  /** Ses textes noirs sur sa photo (un ciel clair) : les pixels plus sombres que `seuilNoir` (défaut 80), même retouche. */
+  effaceNoir?: Box[];
+  seuilNoir?: number;
   retouches?: Retouche[];
   colle?: Colle[];
   oeuvre?: Oeuvre;
@@ -149,6 +164,8 @@ function police(ctx: Ctx, taille: number, approche = 0, gras = false, et = 1, fa
   ctx.font =
     famille === "archivo" ? `${taille}px "${POLICE.archivo}", "${POLICE.archivoGrec}"`
     : famille === "medium" ? `${taille}px "${POLICE.medium}"`
+    : famille === "tiktok" ? `${taille}px "${POLICE.tiktok}"`
+    : famille === "tiktokDemi" ? `${taille}px "${POLICE.tiktokDemi}"`
     : `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
   etroit = et;
@@ -201,6 +218,31 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
   ctx.drawImage(avant, 0, 0);
   ctx.restore();
   ctx.filter = "none";
+}
+
+const RETOUCHEES = new Map<string, ReturnType<Ctx["getImageData"]>>();
+/** Ses lettres blanches sur sa photo : masque des pixels clairs de la zone, élargi de 4 px (leur liseré), refait par exemples pris autour (marge de 90 px). */
+function effacerBlanc(ctx: Ctx, [x, y, l, h]: Box, seuil: number, sombre = false) {
+  const M = 90;
+  const X = Math.max(0, x - M), Y = Math.max(0, y - M);
+  const W = Math.min(L, x + l + M) - X, Hh = Math.min(H, y + h + M) - Y;
+  const img = ctx.getImageData(X, Y, W, Hh);
+  const d = img.data;
+  const masque = new Uint8Array(W * Hh);
+  for (let j = y - Y; j < y - Y + h; j++)
+    for (let i = x - X; i < x - X + l; i++) {
+      const k = (j * W + i) * 4;
+      const lu = 0.299 * d[k] + 0.587 * d[k + 1] + 0.114 * d[k + 2];
+      if (sombre ? lu < seuil : lu > seuil && Math.min(d[k], d[k + 1], d[k + 2]) > seuil - 40) masque[j * W + i] = 1;
+    }
+  for (let pass = 0; pass < 4; pass++) {
+    const avant = masque.slice();
+    for (let j = 1; j < Hh - 1; j++)
+      for (let i = 1; i < W - 1; i++)
+        if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) masque[j * W + i] = 1;
+  }
+  inpainter(d, masque, W, Hh);
+  ctx.putImageData(img, X, Y);
 }
 
 // --- Les blocs de texte ------------------------------------------------------
@@ -303,11 +345,14 @@ function poser(ctx: Ctx, s: Slide, t: Record<string, string>, ou: string): Pose[
 async function poserOeuvre(ctx: Ctx, o: Oeuvre) {
   const im = await image(o.de);
   const [x, y, l, h] = o.a;
-  const k = Math.max(l / im.width, h / im.height);
+  // `rogne` : la part du tableau ôtée sur chaque bord avant de recadrer (le liseré de son cadre sur la photo du musée).
+  const r = o.rogne ?? 0;
+  const iw = im.width * (1 - 2 * r), ih = im.height * (1 - 2 * r);
+  const k = Math.max(l / iw, h / ih);
   const sl = l / k;
   const sh = h / k;
   const [cx, cy] = o.cadrage ?? [0.5, 0.5];
-  ctx.drawImage(im, (im.width - sl) * cx, (im.height - sh) * cy, sl, sh, x, y, l, h);
+  ctx.drawImage(im, im.width * r + (iw - sl) * cx, im.height * r + (ih - sh) * cy, sl, sh, x, y, l, h);
 }
 
 // ---------------------------------------------------------------------------
@@ -333,6 +378,23 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     ctx.fillStyle = FOND;
     ctx.fillRect(...e);
   }
+  if (s.effaceBlanc?.length || s.effaceNoir?.length) {
+    // La retouche est longue (quelques secondes par zone) et la même dans chaque langue : gardée par slide.
+    const cle = JSON.stringify([s.image, s.retouches, s.efface, s.effaceBlanc, s.seuilBlanc, s.effaceNoir, s.seuilNoir]);
+    const deja = RETOUCHEES.get(cle);
+    if (deja) ctx.putImageData(deja, 0, 0);
+    else {
+      for (const e of s.effaceBlanc ?? []) {
+        dansLaSlide(e, `${ou} effaceBlanc`);
+        effacerBlanc(ctx, e, s.seuilBlanc ?? 200);
+      }
+      for (const e of s.effaceNoir ?? []) {
+        dansLaSlide(e, `${ou} effaceNoir`);
+        effacerBlanc(ctx, e, s.seuilNoir ?? 80, true);
+      }
+      RETOUCHEES.set(cle, ctx.getImageData(0, 0, L, H));
+    }
+  }
   if (s.oeuvre) {
     dansLaSlide(s.oeuvre.a, `${ou} oeuvre`);
     await poserOeuvre(ctx, s.oeuvre);
@@ -346,8 +408,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   }
   const t = textes(s, langue);
   if (!t) throw new Error(`${ou} : textes manquants`);
-  ctx.fillStyle = NOIR;
   for (const p of poser(ctx, s, t, ou)) {
+    ctx.fillStyle = p.bloc.couleur ?? NOIR;
     const taille = p.bloc.taille * p.k;
     police(ctx, taille, p.bloc.approche ?? 0, p.bloc.gras, p.bloc.etroit, p.bloc.police);
     for (const ln of p.lignes) {

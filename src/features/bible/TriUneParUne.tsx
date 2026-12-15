@@ -1,0 +1,226 @@
+/**
+ * 15/12 (Max) : « un mode où les cartes s'ouvrent l'une après l'autre, module profil ouvert, genre Tinder, pour trier
+ * rapidement ». « Une par une » dans Bible → Propositions : la carte en grand, le profil TikTok du compte ouvert à côté
+ * (les posts d'exemple à un clic), et la décision au clavier ou aux boutons ; la carte suivante s'ouvre aussitôt.
+ *  - → À importer, ↑ Prochain batch : la fenêtre du label et de la langue s'ouvre comme depuis la carte ; la carte
+ *    reste affichée jusqu'à ce qu'elle soit passée (annuler la fenêtre la laisse à décider, sous les yeux).
+ *  - ↓ Plus tard (ou « Remettre à décider » dans Sorties → Plus tard), 1 à 6 : refuser avec cette raison ; la page
+ *    garde son « Annuler ».
+ *  - Espace : passer, la carte reste à décider. « Revoir les cartes passées » les remet dans la file.
+ * L'ordre est celui de « Par label » (le label le plus en manque d'abord, ses meilleures cartes en tête), avec les
+ * mêmes filtres (label, recherche, résultat d'une recherche). Un seul cadre TikTok monté à la fois.
+ * Le clavier ne marche pas quand le curseur est dans le cadre TikTok (TikTok garde les touches) : cliquer à côté.
+ */
+import * as React from "react";
+import { ArrowDown, ArrowRight, ArrowUp, BookMarked, PenLine, RotateCcw, SkipForward } from "lucide-react";
+
+import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
+import { cn } from "@/lib/utils";
+
+import { CadreTiktok, ChoixTiktok, LienCompteTiktok, type VueTiktok } from "./DialogueTiktok";
+import { ligneChiffres, phraseReference, type Proposition, RAISONS_REFUS, type ReferenceCompte } from "./propositions";
+import type { ActionsProposition } from "./VuePropositions";
+
+const CLASSE = "inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border px-3 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50";
+const CLASSE_REPOS = "border-stone-200 bg-white text-stone-800 hover:bg-stone-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100 dark:hover:bg-stone-800";
+
+function Touche({ children }: { children: React.ReactNode }) {
+  return <kbd className="rounded border border-current/30 px-1 font-sans text-[10px] font-normal opacity-70">{children}</kbd>;
+}
+
+type Fait = { id: string; sorte: "passee" | "decidee" };
+
+export function TriUneParUne({ ps, actions, occupes, handlesBible, references, onQuitter }: {
+  /** Les cartes visibles, dans l'ordre de « Par label ». */
+  ps: Proposition[];
+  actions: ActionsProposition;
+  occupes: Set<string>;
+  handlesBible: Set<string>;
+  references?: ReadonlyMap<string, ReferenceCompte>;
+  onQuitter: () => void;
+}) {
+  const [faits, setFaits] = React.useState<Fait[]>([]);
+  // Les cartes envoyées vers « À importer » ou le prochain batch : elles comptent une fois sorties de la liste.
+  const [envoyees, setEnvoyees] = React.useState<string[]>([]);
+  const vus = React.useMemo(() => new Set(faits.map((f) => f.id)), [faits]);
+  const reste = ps.filter((p) => !vus.has(p.id));
+  const c = reste[0] ?? null;
+  const [vue, setVue] = React.useState<VueTiktok>("profil");
+  const [refus, setRefus] = React.useState(false);
+  // Chaque carte s'ouvre sur son profil.
+  React.useEffect(() => { setVue("profil"); setRefus(false); }, [c?.id]);
+
+  const occupe = c ? occupes.has(c.id) : false;
+  const noter = (id: string, sorte: Fait["sorte"]) => setFaits((f) => [...f, { id, sorte }]);
+  const ordres = {
+    importer: () => {
+      if (!c || occupe) return;
+      setEnvoyees((e) => [...e, c.id]);
+      actions.onPasser(c, "a_importer");
+    },
+    batch: () => {
+      if (!c || occupe) return;
+      setEnvoyees((e) => [...e, c.id]);
+      actions.onPasser(c, "prochain_batch");
+    },
+    tard: () => {
+      if (!c || occupe) return;
+      noter(c.id, "decidee");
+      actions.onDecider(c, c.statut === "plus_tard" ? "propose" : "plus_tard");
+    },
+    refuser: (raison: string) => {
+      if (!c || occupe) return;
+      noter(c.id, "decidee");
+      actions.onDecider(c, "refuse", raison);
+    },
+    passer: () => { if (c) noter(c.id, "passee"); },
+  };
+  const ordresRef = React.useRef(ordres);
+  ordresRef.current = ordres;
+
+  // Le clavier, tant qu'une carte est ouverte et qu'aucune fenêtre (choix du label…) ni champ n'a la main.
+  React.useEffect(() => {
+    if (!c) return;
+    const surTouche = (e: KeyboardEvent) => {
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+      const cible = e.target instanceof HTMLElement ? e.target : null;
+      if (cible?.closest("input, textarea, select, [contenteditable='true'], [role='menu']")) return;
+      if (document.querySelector("[role='dialog']")) return;
+      const o = ordresRef.current;
+      const n = Number(e.key);
+      if (e.key === "ArrowRight") o.importer();
+      else if (e.key === "ArrowUp") o.batch();
+      else if (e.key === "ArrowDown") o.tard();
+      else if (e.key === "ArrowLeft") setRefus(true);
+      else if (e.key === "Escape") setRefus(false);
+      else if (e.key === " ") o.passer();
+      else if (Number.isInteger(n) && n >= 1 && n <= RAISONS_REFUS.length) o.refuser(RAISONS_REFUS[n - 1].raison);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener("keydown", surTouche);
+    return () => window.removeEventListener("keydown", surTouche);
+  }, [c]);
+
+  const passees = faits.filter((f) => f.sorte === "passee" && ps.some((p) => p.id === f.id)).length;
+  const decidees = faits.filter((f) => f.sorte === "decidee").length
+    + new Set(envoyees.filter((id) => !ps.some((p) => p.id === id))).size;
+
+  if (!c) {
+    return (
+      <section className="space-y-3 rounded-xl border border-stone-200 bg-white px-5 py-10 text-center dark:border-stone-800 dark:bg-stone-900" data-testid="une-par-une">
+        <p className="text-sm text-stone-700 dark:text-stone-200">
+          {ps.length === 0 && decidees === 0
+            ? "Aucune proposition ici."
+            : `Toutes les cartes sont vues : ${decidees} décidée${decidees > 1 ? "s" : ""} ici${passees ? `, ${passees} passée${passees > 1 ? "s" : ""} (toujours à décider)` : ""}.`}
+        </p>
+        <div className="flex justify-center gap-2">
+          {passees > 0 && (
+            <button type="button" onClick={() => setFaits((f) => f.filter((x) => x.sorte !== "passee"))} className={cn(CLASSE, CLASSE_REPOS)}>
+              <RotateCcw className="size-4" aria-hidden />Revoir les cartes passées
+            </button>
+          )}
+          <button type="button" onClick={onQuitter} className={cn(CLASSE, CLASSE_REPOS)}>Retour par label</button>
+        </div>
+      </section>
+    );
+  }
+
+  const enReference = phraseReference(references?.get(c.handle.trim().replace(/^@+/, "").toLowerCase()));
+  const chiffres = ligneChiffres(c);
+  return (
+    <section className="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900" data-testid="une-par-une" data-proposition-ouverte={c.handle}>
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+        <p className="text-sm text-stone-600 dark:text-stone-300" data-testid="une-par-une-compte">
+          <b className="text-stone-900 dark:text-white">{reste.length}</b> carte{reste.length > 1 ? "s" : ""} à voir
+          {(decidees > 0 || passees > 0) && <> · {decidees} décidée{decidees > 1 ? "s" : ""}, {passees} passée{passees > 1 ? "s" : ""} ici</>}
+        </p>
+        <p className="text-[11px] text-stone-500">
+          Clavier : → À importer · ↑ Prochain batch · ↓ Plus tard · ← puis 1 à 6 Refuser · Espace Passer. Clique hors du cadre TikTok pour reprendre la main.
+        </p>
+      </div>
+
+      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
+        <div className="flex h-[min(780px,78vh)] flex-col">
+          <CadreTiktok p={c} vue={vue} />
+        </div>
+
+        <div className="flex min-w-0 flex-col gap-3">
+          <div>
+            <div className="flex items-center justify-between gap-2">
+              <h3 className="min-w-0 truncate text-lg font-semibold text-stone-900 dark:text-white">@{c.handle}</h3>
+              <span className="shrink-0 text-lg" title={nomLangue(c.langue)}>{drapeauLangue(c.langue)}</span>
+            </div>
+            <div className="mt-1 flex flex-wrap gap-1">
+              {c.sorte === "label" && c.labelNom
+                ? <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[11px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {c.labelNom}</span>
+                : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[11px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
+              {c.sujetNom && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[11px] font-medium text-sky-700 ring-1 ring-sky-200">{c.sujetNom}</span>}
+              {handlesBible.has(c.handle) && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[11px] font-medium text-sky-700 ring-1 ring-sky-200">déjà dans la Bible</span>}
+            </div>
+          </div>
+          {enReference && (
+            <p className="flex items-start gap-1 rounded-md bg-amber-50 px-1.5 py-1 text-xs font-medium leading-snug text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">
+              <BookMarked className="mt-px size-3 shrink-0" aria-hidden />{enReference}
+            </p>
+          )}
+          {chiffres && <p className="text-xs leading-snug tabular-nums text-stone-700 dark:text-stone-200">{chiffres}</p>}
+          {c.concept && <p className="text-sm font-medium leading-snug text-stone-800 dark:text-stone-100">{c.concept}</p>}
+          {c.pourquoi && <p className="text-xs leading-snug text-stone-600 dark:text-stone-300">{c.pourquoi}</p>}
+          {c.risques && <p className="rounded-md bg-amber-50 px-1.5 py-1 text-xs leading-snug text-amber-800 dark:bg-amber-950/40 dark:text-amber-200">À savoir : {c.risques}</p>}
+
+          <div className="grid grid-cols-2 gap-1.5" role="group" aria-label={`Décider de @${c.handle}`}>
+            <button type="button" disabled={occupe} onClick={ordres.importer} className={cn(CLASSE, "border-stone-900 bg-stone-900 text-white hover:bg-stone-800 dark:border-white dark:bg-white dark:text-stone-900")}>
+              <ArrowRight className="size-4" aria-hidden />À importer <Touche>→</Touche>
+            </button>
+            <button type="button" disabled={occupe} onClick={ordres.batch} className={cn(CLASSE, CLASSE_REPOS)}>
+              <ArrowUp className="size-4" aria-hidden />Prochain batch <Touche>↑</Touche>
+            </button>
+            <button type="button" disabled={occupe} onClick={ordres.tard} className={cn(CLASSE, CLASSE_REPOS)}>
+              {c.statut === "plus_tard"
+                ? <><RotateCcw className="size-4" aria-hidden />Remettre à décider <Touche>↓</Touche></>
+                : <><ArrowDown className="size-4" aria-hidden />Plus tard <Touche>↓</Touche></>}
+            </button>
+            <button type="button" onClick={ordres.passer} className={cn(CLASSE, CLASSE_REPOS)}>
+              <SkipForward className="size-4" aria-hidden />Passer <Touche>Espace</Touche>
+            </button>
+          </div>
+
+          <div className={cn("rounded-lg border p-2 transition", refus ? "border-rose-300 bg-rose-50/60 dark:border-rose-800 dark:bg-rose-950/30" : "border-stone-200 dark:border-stone-700")}>
+            <p className="mb-1.5 text-xs font-medium text-rose-800 dark:text-rose-200">
+              {refus ? "Refuser : quelle raison ? (1 à 6, Échap pour annuler)" : "Refuser, avec la raison :"}
+            </p>
+            <div className="flex flex-wrap gap-1" role="group" aria-label={`Refuser @${c.handle}`}>
+              {RAISONS_REFUS.map((r, i) => (
+                <button
+                  key={r.libelle}
+                  type="button"
+                  disabled={occupe}
+                  title={r.raison}
+                  onClick={() => ordres.refuser(r.raison)}
+                  className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-white px-2 py-0.5 text-[11px] font-medium text-rose-800 hover:bg-rose-50 disabled:opacity-50 dark:border-rose-900 dark:bg-stone-900 dark:text-rose-200"
+                >
+                  <Touche>{i + 1}</Touche>{r.libelle}
+                </button>
+              ))}
+              <button
+                type="button"
+                disabled={occupe}
+                onClick={() => {
+                  const raison = window.prompt(`Pourquoi refuser @${c.handle} ? L'agent éclaireur relit la raison pour mieux chercher.`, "");
+                  if (raison) ordres.refuser(raison);
+                }}
+                className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-white px-2 py-0.5 text-[11px] font-medium text-rose-800 hover:bg-rose-50 disabled:opacity-50 dark:border-rose-900 dark:bg-stone-900 dark:text-rose-200"
+              >
+                <PenLine className="size-3" aria-hidden />Autre raison…
+              </button>
+            </div>
+          </div>
+
+          <ChoixTiktok p={c} vue={vue} onVue={setVue} />
+          <LienCompteTiktok handle={c.handle} />
+        </div>
+      </div>
+    </section>
+  );
+}

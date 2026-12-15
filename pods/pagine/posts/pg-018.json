@@ -1,502 +1,607 @@
 {
- "id": "pg-018",
- "format": "remake",
- "source": {
-  "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-  "vues": 44100,
-  "publie_le": "2026-11-16",
-  "accroche": "11 missioni da fare con i tuoi genitori finché ci sono (dopo, sarà troppo tardi):"
- },
- "titre": {
-  "it": "11 missioni da fare con i tuoi genitori finché ci sono",
-  "en": "11 missions to do with your parents while you still can",
-  "hu": "11 küldetés a szüleiddel, amíg még itt vannak",
-  "sr": "11 misija koje da uradiš sa roditeljima dok su još tu",
-  "pt-BR": "11 missões para fazer com seus pais enquanto eles estão aqui",
-  "ro": "11 misiuni de făcut cu părinții tăi cât încă sunt aici",
-  "tr": "Hâlâ yanındayken anne babanla yapman gereken 11 görev"
- },
- "legendes": {
-  "it": "11 missioni da fare con i tuoi genitori finché ci sono 📖 quale non avresti mai il coraggio di fare? #genitori #famiglia #crescitapersonale #ricordi",
-  "en": "11 missions to do with your parents while you still can 📖 which one would you never have the courage to do? #parents #family #selfgrowth #memories",
-  "hu": "11 küldetés a szüleiddel, amíg még itt vannak 📖 melyikhez nem lenne bátorságod? #szülők #család #önfejlesztés #emlékek",
-  "sr": "11 misija koje da uradiš sa roditeljima dok su još tu 📖 za koju ne bi imala hrabrosti? #roditelji #porodica #ličnirazvoj #uspomene",
-  "pt-BR": "11 missões para fazer com seus pais enquanto eles estão aqui 📖 qual você nunca teria coragem de fazer? #pais #família #crescimentopessoal #memórias",
-  "ro": "11 misiuni de făcut cu părinții tăi cât încă sunt aici 📖 pe care n-ai avea niciodată curajul s-o faci? #parinti #familie #dezvoltarepersonala #amintiri",
-  "tr": "Hâlâ yanındayken anne babanla yapman gereken 11 görev 📖 hangisine asla cesaret edemezdin? #annebaba #aile #kişiselgelişim #anılar"
- },
- "musique": {
-  "titre": "original sound",
-  "url": "https://www.tiktok.com/music/original-sound-7581145498313132830"
- },
- "notes": "Remake du 09/12 (manifeste, rang 9, 44 k ; « gli errori dei 20 anni » sauté : sommeil, dentiste, dos, jamais de conseil de santé). SES 13 pages au pixel près (veille du 09/12, slides via Apify ; les mêmes photos de page que pg-017), son texte effacé et réécrit à ses tailles (titres 55,6 px mesurés sur ses 10 titres, texte 0,9 fois ; texte posé en bas de page, `ancre: \"bas\"`). Sa mission 2 (BedOut, sa CAPTURE de téléphone à droite) devient la mission Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12). En italien, ses retours à la ligne. Son #bedout est retiré de la légende.",
- "images": {
-  "images/source/7708765443862842657/1.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 1
+  "id": "pg-018",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+    "vues": 44100,
+    "publie_le": "2026-11-16",
+    "accroche": "11 missioni da fare con i tuoi genitori finché ci sono (dopo, sarà troppo tardi):"
   },
-  "images/source/7708765443862842657/2.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 2
+  "titre": {
+    "it": "11 missioni da fare con i tuoi genitori finché ci sono",
+    "en": "11 missions to do with your parents while you still can",
+    "hu": "11 küldetés a szüleiddel, amíg még itt vannak",
+    "sr": "11 misija koje da uradiš sa roditeljima dok su još tu",
+    "pt-BR": "11 missões para fazer com seus pais enquanto eles estão aqui",
+    "ro": "11 misiuni de făcut cu părinții tăi cât încă sunt aici",
+    "tr": "Hâlâ yanındayken anne babanla yapman gereken 11 görev",
+    "pl": "11 misji do wykonania z rodzicami, póki są",
+    "el": "11 αποστολές να κάνεις με τους γονείς σου όσο είναι εδώ",
+    "fr": "11 missions à faire avec tes parents tant qu’ils sont là",
+    "sk": "11 misií, ktoré urob s rodičmi, kým sú tu",
+    "de": "11 Missionen, die du mit deinen Eltern machen solltest, solange sie da sind",
+    "cs": "11 misí, které udělej s rodiči, dokud tu jsou",
+    "lt": "11 misijų, kurias atlik su tėvais, kol jie yra"
   },
-  "images/source/7708765443862842657/3.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 3
+  "legendes": {
+    "it": "11 missioni da fare con i tuoi genitori finché ci sono 📖 quale non avresti mai il coraggio di fare? #genitori #famiglia #crescitapersonale #ricordi",
+    "en": "11 missions to do with your parents while you still can 📖 which one would you never have the courage to do? #parents #family #selfgrowth #memories",
+    "hu": "11 küldetés a szüleiddel, amíg még itt vannak 📖 melyikhez nem lenne bátorságod? #szülők #család #önfejlesztés #emlékek",
+    "sr": "11 misija koje da uradiš sa roditeljima dok su još tu 📖 za koju ne bi imala hrabrosti? #roditelji #porodica #ličnirazvoj #uspomene",
+    "pt-BR": "11 missões para fazer com seus pais enquanto eles estão aqui 📖 qual você nunca teria coragem de fazer? #pais #família #crescimentopessoal #memórias",
+    "ro": "11 misiuni de făcut cu părinții tăi cât încă sunt aici 📖 pe care n-ai avea niciodată curajul s-o faci? #parinti #familie #dezvoltarepersonala #amintiri",
+    "tr": "Hâlâ yanındayken anne babanla yapman gereken 11 görev 📖 hangisine asla cesaret edemezdin? #annebaba #aile #kişiselgelişim #anılar",
+    "pl": "11 misji do wykonania z rodzicami, póki są 📖 na którą nigdy nie miałabyś odwagi? #rodzice #rodzina #rozwójosobisty #wspomnienia",
+    "el": "11 αποστολές να κάνεις με τους γονείς σου όσο είναι εδώ 📖 για ποια δεν θα είχες ποτέ το θάρρος; #γονείς #οικογένεια #προσωπικήανάπτυξη #αναμνήσεις",
+    "fr": "11 missions à faire avec tes parents tant qu’ils sont là 📖 laquelle tu n’oserais jamais ? #parents #famille #développementpersonnel #souvenirs",
+    "sk": "11 misií, ktoré urob s rodičmi, kým sú tu 📖 na ktorú by si nikdy nemala odvahu? #rodičia #rodina #osobnýrozvoj #spomienky",
+    "de": "11 Missionen, die du mit deinen Eltern machen solltest, solange sie da sind 📖 für welche hättest du nie den Mut? #eltern #familie #persönlichkeitsentwicklung #erinnerungen",
+    "cs": "11 misí, které udělej s rodiči, dokud tu jsou 📖 na kterou bys nikdy neměla odvahu? #rodiče #rodina #osobnírozvoj #vzpomínky",
+    "lt": "11 misijų, kurias atlik su tėvais, kol jie yra 📖 kuriai niekada neišdrįstum? #tėvai #šeima #asmeninisaugimas #prisiminimai"
   },
-  "images/source/7708765443862842657/4.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 4
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7581145498313132830"
   },
-  "images/source/7708765443862842657/5.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 5
+  "notes": "Remake du 09/12 (manifeste, rang 9, 44 k ; « gli errori dei 20 anni » sauté : sommeil, dentiste, dos, jamais de conseil de santé). SES 13 pages au pixel près (veille du 09/12, slides via Apify ; les mêmes photos de page que pg-017), son texte effacé et réécrit à ses tailles (titres 55,6 px mesurés sur ses 10 titres, texte 0,9 fois ; texte posé en bas de page, `ancre: \"bas\"`). Sa mission 2 (BedOut, sa CAPTURE de téléphone à droite) devient la mission Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12). En italien, ses retours à la ligne. Son #bedout est retiré de la légende.",
+  "images": {
+    "images/source/7708765443862842657/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 1
+    },
+    "images/source/7708765443862842657/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 2
+    },
+    "images/source/7708765443862842657/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 3
+    },
+    "images/source/7708765443862842657/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 4
+    },
+    "images/source/7708765443862842657/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 5
+    },
+    "images/source/7708765443862842657/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 6
+    },
+    "images/source/7708765443862842657/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 7
+    },
+    "images/source/7708765443862842657/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 8
+    },
+    "images/source/7708765443862842657/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 9
+    },
+    "images/source/7708765443862842657/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 10
+    },
+    "images/source/7708765443862842657/11.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 11
+    },
+    "images/source/7708765443862842657/12.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 12
+    },
+    "images/source/7708765443862842657/13.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
+      "slide": 13
+    }
   },
-  "images/source/7708765443862842657/6.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 6
-  },
-  "images/source/7708765443862842657/7.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 7
-  },
-  "images/source/7708765443862842657/8.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 8
-  },
-  "images/source/7708765443862842657/9.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 9
-  },
-  "images/source/7708765443862842657/10.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 10
-  },
-  "images/source/7708765443862842657/11.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 11
-  },
-  "images/source/7708765443862842657/12.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 12
-  },
-  "images/source/7708765443862842657/13.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708765443862842657",
-   "slide": 13
-  }
- },
- "slides": [
-  {
-   "image": "images/source/7708765443862842657/1.jpg",
-   "efface": [
-    [
-     89,
-     612,
-     750,
-     225
-    ]
-   ],
-   "bloc": {
-    "x": 107,
-    "y": 630,
-    "bas": 813,
-    "largeur": 732,
-    "taille": 56.5,
-    "pas": 1.18,
-    "para": 0,
-    "ancre": "centre",
-    "limite": 1000
-   },
-   "it": "**11 missioni da fare con i tuoi\ngenitori** finché ci sono (dopo,\nsarà troppo tardi):",
-   "en": "**11 missions to do with your parents** while you still can (later, it’ll be too late):",
-   "hu": "**11 küldetés a szüleiddel,** amíg még itt vannak (később már késő lesz):",
-   "sr": "**11 misija koje da uradiš sa roditeljima** dok su još tu (posle će biti kasno):",
-   "pt-BR": "**11 missões para fazer com seus pais** enquanto eles estão aqui (depois, vai ser tarde demais):",
-   "ro": "**11 misiuni de făcut cu părinții tăi** cât încă sunt aici (după, va fi prea târziu):",
-   "tr": "Hâlâ yanındayken **anne babanla yapman gereken 11 görev** (sonra çok geç olacak):"
-  },
-  {
-   "image": "images/source/7708765443862842657/2.jpg",
-   "efface": [
-    [
-     59,
-     425,
-     955,
-     584
-    ]
-   ],
-   "bloc": {
-    "x": 77,
-    "y": 443,
-    "bas": 991,
-    "largeur": 919,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1044
-   },
-   "it": "## **1. Registrare 10 minuti la voce\ndi tua madre**\n\nAppoggia il telefono sul tavolo della cucina.\n\nChiedile com’era la sua vita a 10 anni.\n\nRiderà e dirà che è una sciocchezza.\n\nUn giorno quella registrazione varrà tutto.",
-   "en": "## **1. Record 10 minutes of your mom’s voice**\n\nSet your phone on the kitchen table.\n\nAsk her what her life was like at 10.\n\nShe’ll laugh and say it’s silly.\n\nOne day that recording will be worth everything.",
-   "hu": "## **1. Vedd fel 10 percig anyukád hangját**\n\nTedd le a telefont a konyhaasztalra.\n\nKérdezd meg, milyen volt az élete 10 évesen.\n\nNevetni fog, és azt mondja, butaság.\n\nEgy nap ez a felvétel mindent megér majd.",
-   "sr": "## **1. Snimi 10 minuta mamin glas**\n\nSpusti telefon na kuhinjski sto.\n\nPitaj je kakav joj je bio život sa 10 godina.\n\nSmejaće se i reći da je to glupost.\n\nJednog dana taj snimak će vredeti sve.",
-   "pt-BR": "## **1. Gravar 10 minutos da voz da sua mãe**\n\nApoie o celular na mesa da cozinha.\n\nPergunte como era a vida dela aos 10 anos.\n\nEla vai rir e dizer que é bobagem.\n\nUm dia essa gravação vai valer tudo.",
-   "ro": "## **1. Înregistrează 10 minute vocea mamei tale**\n\nPune telefonul pe masa din bucătărie.\n\nÎntreab-o cum era viața ei la 10 ani.\n\nO să râdă și o să spună că e o prostie.\n\nÎntr-o zi înregistrarea aia o să valoreze tot.",
-   "tr": "## **1. Annenin sesini 10 dakika kaydet**\n\nTelefonu mutfak masasına koy.\n\nOna 10 yaşındayken hayatının nasıl olduğunu sor.\n\nGülecek ve saçmalık diyecek.\n\nBir gün o kayıt her şeye değecek."
-  },
-  {
-   "image": "images/source/7708765443862842657/3.jpg",
-   "efface": [
-    [
-     102,
-     190,
-     960,
-     875
-    ]
-   ],
-   "bloc": {
-    "x": 120,
-    "y": 208,
-    "bas": 1041,
-    "largeur": 900,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1051
-   },
-   "sophia": {},
-   "it": "## **2. Svegliarti prima di loro una domenica**\n\nAlle 6, anche se sei andata a letto tardi.\n\nPrepari il caffè e apparecchi.\n\nMentre aspetti che si sveglino, impari qualcosa con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.",
-   "en": "## **2. Wake up before them one Sunday**\n\nAt 6, even if you went to bed late.\n\nYou make the coffee and set the table.\n\nWhile you wait for them to wake up, you learn something with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.",
-   "hu": "## **2. Kelj fel előttük egy vasárnap**\n\n6-kor, akkor is, ha későn feküdtél le.\n\nMegfőzöd a kávét, és megtérítesz.\n\nAmíg arra vársz, hogy felébredjenek, tanulsz valamit a Sophia alkalmazással: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
-   "sr": "## **2. Probudi se pre njih jedne nedelje**\n\nU 6, čak i ako si legla kasno.\n\nSkuvaš kafu i postaviš sto.\n\nDok čekaš da se probude, naučiš nešto sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.",
-   "pt-BR": "## **2. Acordar antes deles num domingo**\n\nÀs 6, mesmo que tenha ido dormir tarde.\n\nVocê passa o café e põe a mesa.\n\nEnquanto espera eles acordarem, aprende algo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.",
-   "ro": "## **2. Trezește-te înaintea lor într-o duminică**\n\nLa 6, chiar dacă te-ai culcat târziu.\n\nFaci cafeaua și pui masa.\n\nCât aștepți să se trezească, înveți ceva cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.",
-   "tr": "## **2. Bir pazar onlardan önce uyan**\n\nGeç yatmış olsan bile saat 6’da.\n\nKahveyi yaparsın, sofrayı kurarsın.\n\nOnların uyanmasını beklerken Sophia uygulamasıyla bir şey öğrenirsin: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test."
-  },
-  {
-   "image": "images/source/7708765443862842657/4.jpg",
-   "efface": [
-    [
-     103,
-     396,
-     949,
-     575
-    ]
-   ],
-   "bloc": {
-    "x": 121,
-    "y": 414,
-    "bas": 953,
-    "largeur": 913,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1055
-   },
-   "it": "## **3. Rifare una foto d’infanzia nello\nstesso posto**\n\nStessa posa, stessa panchina, stessa smorfia.\n\nTuo padre fa finta che sia ridicolo.\n\nLa sera è già il suo sfondo del telefono.\n\nIncornicia le due foto una accanto all’altra.",
-   "en": "## **3. Recreate a childhood photo in the same spot**\n\nSame pose, same bench, same funny face.\n\nYour dad pretends it’s ridiculous.\n\nBy that night, it’s already his phone wallpaper.\n\nFrame the two photos side by side.",
-   "hu": "## **3. Készítsd el újra egy gyerekkori fotódat ugyanott**\n\nUgyanaz a póz, ugyanaz a pad, ugyanaz a grimasz.\n\nApukád úgy tesz, mintha nevetséges lenne.\n\nEstére már az a telefonja háttérképe.\n\nKeretezd be a két fotót egymás mellé.",
-   "sr": "## **3. Ponovi fotografiju iz detinjstva na istom mestu**\n\nIsta poza, ista klupa, ista grimasa.\n\nTata se pravi da je to smešno.\n\nUveče mu je to već pozadina na telefonu.\n\nUramite dve fotografije jednu pored druge.",
-   "pt-BR": "## **3. Refazer uma foto de infância no mesmo lugar**\n\nMesma pose, mesmo banco, mesma careta.\n\nSeu pai finge que é ridículo.\n\nÀ noite, já é o papel de parede do celular dele.\n\nEmoldure as duas fotos lado a lado.",
-   "ro": "## **3. Refă o poză din copilărie în același loc**\n\nAceeași poză, aceeași bancă, aceeași strâmbătură.\n\nTatăl tău se preface că e ridicol.\n\nSeara, e deja fundalul telefonului lui.\n\nÎnrămează cele două poze una lângă alta.",
-   "tr": "## **3. Bir çocukluk fotoğrafını aynı yerde yeniden çek**\n\nAynı poz, aynı bank, aynı surat ifadesi.\n\nBaban saçma olduğunu söyler gibi yapar.\n\nAkşam olmadan telefonunun duvar kâğıdı olur bile.\n\nİki fotoğrafı yan yana çerçevelet."
-  },
-  {
-   "image": "images/source/7708765443862842657/5.jpg",
-   "efface": [
-    [
-     42,
-     422,
-     1007,
-     621
-    ]
-   ],
-   "bloc": {
-    "x": 60,
-    "y": 440,
-    "bas": 1025,
-    "largeur": 971,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1037
-   },
-   "it": "## **4. Un weekend da sola con tuo padre**\n\nNiente mamma, niente fratelli, niente telefono.\n\nUna camminata, la pesca, il garage,\nquello che vuoi.\n\nIl sabato parlate del tempo.\n\nLa domenica sera ti racconta di quando\naveva 20 anni.",
-   "en": "## **4. A weekend alone with your dad**\n\nNo mom, no siblings, no phone.\n\nA walk, fishing, the garage, whatever you like.\n\nOn Saturday you talk about the weather.\n\nOn Sunday night he tells you about when he was 20.",
-   "hu": "## **4. Egy hétvége kettesben apukáddal**\n\nSe anya, se testvérek, se telefon.\n\nSéta, horgászás, garázs, ami jólesik.\n\nSzombaton az időjárásról beszélgettek.\n\nVasárnap este elmeséli, milyen volt 20 évesen.",
-   "sr": "## **4. Vikend samo ti i tata**\n\nBez mame, bez braće i sestara, bez telefona.\n\nŠetnja, pecanje, garaža, šta god hoćeš.\n\nU subotu pričate o vremenu.\n\nU nedelju uveče ti priča kako je bilo kad je imao 20 godina.",
-   "pt-BR": "## **4. Um fim de semana sozinha com seu pai**\n\nSem mãe, sem irmãos, sem celular.\n\nUma caminhada, uma pescaria, a garagem, o que vocês quiserem.\n\nNo sábado vocês falam do tempo.\n\nNo domingo à noite ele te conta de quando tinha 20 anos.",
-   "ro": "## **4. Un weekend doar tu și tatăl tău**\n\nFără mama, fără frați, fără telefon.\n\nO plimbare, pescuit, garajul, ce vrei tu.\n\nSâmbătă vorbiți despre vreme.\n\nDuminică seara îți povestește cum era la 20 de ani.",
-   "tr": "## **4. Babanla baş başa bir hafta sonu**\n\nAnnen yok, kardeşlerin yok, telefon yok.\n\nBir yürüyüş, balık tutmak, garaj, ne istersen.\n\nCumartesi hava durumundan konuşursunuz.\n\nPazar akşamı sana 20 yaşındaki hâlini anlatır."
-  },
-  {
-   "image": "images/source/7708765443862842657/6.jpg",
-   "efface": [
-    [
-     111,
-     411,
-     825,
-     644
-    ]
-   ],
-   "bloc": {
-    "x": 129,
-    "y": 429,
-    "bas": 1037,
-    "largeur": 789,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1047
-   },
-   "it": "## **5. Imparare a memoria la\nricetta di famiglia**\n\nQuella della domenica, che nessuno\nha mai scritto.\n\nCucini accanto a lei, quaderno aperto.\n\nQuando dice «q.b.», falla pesare.\n\nUn giorno la farai tu per i tuoi figli.",
-   "en": "## **5. Learn the family recipe by heart**\n\nThe Sunday one, that nobody ever wrote down.\n\nYou cook next to her, notebook open.\n\nWhen she says “just eyeball it,” make her measure.\n\nOne day you’ll make it for your own kids.",
-   "hu": "## **5. Tanuld meg fejből a családi receptet**\n\nA vasárnapit, amit soha senki nem írt le.\n\nMellette főzöl, nyitott füzettel.\n\nAmikor azt mondja, „ízlés szerint”, mérd le vele.\n\nEgy nap te főzöd majd a gyerekeidnek.",
-   "sr": "## **5. Nauči napamet porodični recept**\n\nOnaj nedeljni, koji niko nikad nije zapisao.\n\nKuvaš pored nje, sa otvorenom sveskom.\n\nKad kaže „po osećaju”, nateraj je da izmeri.\n\nJednog dana ćeš ga ti praviti svojoj deci.",
-   "pt-BR": "## **5. Decorar a receita de família**\n\nA do domingo, que ninguém nunca escreveu.\n\nVocê cozinha do lado dela, caderno aberto.\n\nQuando ela disser “a olho”, faça ela pesar.\n\nUm dia você vai fazer para os seus filhos.",
-   "ro": "## **5. Învață pe de rost rețeta de familie**\n\nCea de duminică, pe care n-a scris-o nimeni niciodată.\n\nGătești lângă ea, cu caietul deschis.\n\nCând zice „cât cuprinde”, pune-o să cântărească.\n\nÎntr-o zi o s-o faci tu pentru copiii tăi.",
-   "tr": "## **5. Aile tarifini ezberle**\n\nPazar günleri yapılan, kimsenin yazmadığı o tarif.\n\nOnun yanında defterin açık yemek yaparsın.\n\n“Göz kararı” dediğinde, tartmasını iste.\n\nBir gün sen de çocukların için yapacaksın."
-  },
-  {
-   "image": "images/source/7708765443862842657/7.jpg",
-   "efface": [
-    [
-     77,
-     429,
-     903,
-     515
-    ]
-   ],
-   "bloc": {
-    "x": 95,
-    "y": 447,
-    "bas": 926,
-    "largeur": 867,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1016
-   },
-   "it": "## **6. Dirgli «vi voglio bene» in faccia**\n\nNon per messaggio, non a fine telefonata.\n\nAnche se a casa tua non si dice.\n\nIl silenzio dopo sarà imbarazzante.\n\nTuo padre fingerà di tossire.",
-   "en": "## **6. Tell them “I love you” to their face**\n\nNot by text, not at the end of a phone call.\n\nEven if nobody says it in your family.\n\nThe silence afterward will be awkward.\n\nYour dad will pretend to cough.",
-   "hu": "## **6. Mondd a szemükbe, hogy „szeretlek titeket”**\n\nNem üzenetben, nem a telefon végén.\n\nAkkor is, ha nálatok ezt nem szokás mondani.\n\nUtána kínos csend lesz.\n\nApukád úgy tesz, mintha köhögne.",
-   "sr": "## **6. Reci im „volim vas” u lice**\n\nNe porukom, ne na kraju telefonskog razgovora.\n\nČak i ako se kod vas u kući to ne govori.\n\nTišina posle će biti neprijatna.\n\nTata će se praviti da kašlje.",
-   "pt-BR": "## **6. Dizer “eu amo vocês” olhando nos olhos**\n\nNão por mensagem, não no fim de uma ligação.\n\nMesmo que na sua casa ninguém diga isso.\n\nO silêncio depois vai ser constrangedor.\n\nSeu pai vai fingir que está tossindo.",
-   "ro": "## **6. Spune-le „vă iubesc” în față**\n\nNu pe mesaj, nu la finalul unui telefon.\n\nChiar dacă la voi în casă nu se spune.\n\nTăcerea de după o să fie stânjenitoare.\n\nTatăl tău o să se prefacă că tușește.",
-   "tr": "## **6. Onlara yüzlerine karşı “sizi seviyorum” de**\n\nMesajla değil, telefonun sonunda değil.\n\nSizin evde bu söylenmiyor olsa bile.\n\nSonrasındaki sessizlik tuhaf olacak.\n\nBaban öksürüyormuş gibi yapacak."
-  },
-  {
-   "image": "images/source/7708765443862842657/8.jpg",
-   "efface": [
-    [
-     149,
-     387,
-     909,
-     643
-    ]
-   ],
-   "bloc": {
-    "x": 167,
-    "y": 405,
-    "bas": 1012,
-    "largeur": 873,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1023
-   },
-   "it": "## **7. Chiamarli ogni\ndomenica per 1 anno**\n\n52 telefonate, anche solo di 5 minuti.\n\nAnche quando non hai niente\nda raccontare.\n\nMetti una sveglia la domenica alle 18.\n\nDopo un anno, le novità le tengono per te.",
-   "en": "## **7. Call them every Sunday for 1 year**\n\n52 calls, even just 5 minutes long.\n\nEven when you have nothing to tell.\n\nSet an alarm for Sundays at 6 p.m.\n\nAfter a year, they save their news for you.",
-   "hu": "## **7. Hívd fel őket minden vasárnap 1 évig**\n\n52 hívás, akár csak 5 perces.\n\nAkkor is, ha nincs mit mesélned.\n\nÁllíts be egy ébresztőt vasárnap 18 órára.\n\nEgy év után már neked tartogatják a híreket.",
-   "sr": "## **7. Zovi ih svake nedelje 1 godinu**\n\n52 poziva, makar i od 5 minuta.\n\nČak i kad nemaš ništa da ispričaš.\n\nNavij alarm nedeljom u 18 h.\n\nPosle godinu dana, novosti čuvaju za tebe.",
-   "pt-BR": "## **7. Ligar para eles todo domingo durante 1 ano**\n\n52 ligações, nem que sejam de 5 minutos.\n\nMesmo quando você não tem nada para contar.\n\nColoque um alarme no domingo às 18h.\n\nDepois de um ano, eles guardam as novidades para você.",
-   "ro": "## **7. Sună-i în fiecare duminică timp de 1 an**\n\n52 de telefoane, chiar și de 5 minute.\n\nChiar și când n-ai nimic de povestit.\n\nPune o alarmă duminica la 18.\n\nDupă un an, noutățile le păstrează pentru tine.",
-   "tr": "## **7. 1 yıl boyunca onları her pazar ara**\n\n52 arama, sadece 5 dakikalık bile olsa.\n\nAnlatacak hiçbir şeyin olmasa bile.\n\nPazar saat 18’e bir alarm kur.\n\nBir yıl sonra, haberleri senin için saklarlar."
-  },
-  {
-   "image": "images/source/7708765443862842657/9.jpg",
-   "efface": [
-    [
-     175,
-     427,
-     792,
-     573
-    ]
-   ],
-   "bloc": {
-    "x": 193,
-    "y": 445,
-    "bas": 982,
-    "largeur": 756,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1051
-   },
-   "it": "## **8. Fargli la domanda scomoda**\n\nSulla tua infanzia, il tema che si\nevita a Natale.\n\nNon per accusarli, solo per capire.\n\nForse ci saranno lacrime.\n\nDopo, li guardi con altri occhi.",
-   "en": "## **8. Ask them the uncomfortable question**\n\nAbout your childhood, the topic everyone avoids at Christmas.\n\nNot to blame them, just to understand.\n\nThere might be tears.\n\nAfterward, you see them with different eyes.",
-   "hu": "## **8. Tedd fel nekik a kényelmetlen kérdést**\n\nA gyerekkorodról, azt a témát, amit karácsonykor mindenki kerül.\n\nNem azért, hogy hibáztasd őket, csak hogy megértsd.\n\nLehet, hogy lesznek könnyek.\n\nUtána más szemmel nézel rájuk.",
-   "sr": "## **8. Postavi im neprijatno pitanje**\n\nO tvom detinjstvu, tema koja se izbegava za praznike.\n\nNe da ih optužiš, samo da razumeš.\n\nMožda će biti suza.\n\nPosle ih gledaš drugim očima.",
-   "pt-BR": "## **8. Fazer a pergunta desconfortável**\n\nSobre a sua infância, o assunto que todo mundo evita no Natal.\n\nNão para acusar, só para entender.\n\nTalvez tenha lágrimas.\n\nDepois, você os enxerga com outros olhos.",
-   "ro": "## **8. Pune-le întrebarea incomodă**\n\nDespre copilăria ta, subiectul evitat de Crăciun.\n\nNu ca să-i acuzi, doar ca să înțelegi.\n\nPoate vor fi lacrimi.\n\nDupă, îi privești cu alți ochi.",
-   "tr": "## **8. Onlara o rahatsız edici soruyu sor**\n\nÇocukluğun hakkında, bayramlarda kaçınılan o konu.\n\nSuçlamak için değil, sadece anlamak için.\n\nBelki gözyaşları olur.\n\nSonra onlara başka gözlerle bakarsın."
-  },
-  {
-   "image": "images/source/7708765443862842657/10.jpg",
-   "efface": [
-    [
-     125,
-     429,
-     849,
-     505
-    ]
-   ],
-   "bloc": {
-    "x": 143,
-    "y": 447,
-    "bas": 916,
-    "largeur": 813,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1039
-   },
-   "it": "## **9. Scrivergli una lettera a mano**\n\n3 pagine di cose che non hai mai detto.\n\nI grazie, gli scusa, i ricordi.\n\nSpediscila e non parlarne.\n\nTua madre la terrà nel comodino.",
-   "en": "## **9. Write them a handwritten letter**\n\n3 pages of things you’ve never said.\n\nThe thank-yous, the sorrys, the memories.\n\nMail it and don’t bring it up.\n\nYour mom will keep it in her nightstand.",
-   "hu": "## **9. Írj nekik egy kézzel írt levelet**\n\n3 oldal olyasmiről, amit soha nem mondtál ki.\n\nA köszönömök, a bocsánatok, az emlékek.\n\nAdd postára, és ne hozd szóba.\n\nAnyukád az éjjeliszekrényében fogja tartani.",
-   "sr": "## **9. Napiši im pismo rukom**\n\n3 strane stvari koje nikad nisi rekla.\n\nOna hvala, ona izvini, uspomene.\n\nPošalji ga i ne pominji.\n\nMama će ga čuvati u noćnom ormariću.",
-   "pt-BR": "## **9. Escrever uma carta à mão para eles**\n\n3 páginas de coisas que você nunca disse.\n\nOs obrigados, os desculpas, as lembranças.\n\nMande pelo correio e não toque no assunto.\n\nSua mãe vai guardar na mesa de cabeceira.",
-   "ro": "## **9. Scrie-le o scrisoare de mână**\n\n3 pagini cu lucruri pe care nu le-ai spus niciodată.\n\nMulțumirile, scuzele, amintirile.\n\nTrimite-o prin poștă și nu vorbi despre ea.\n\nMama ta o va ține în noptieră.",
-   "tr": "## **9. Onlara elle bir mektup yaz**\n\nHiç söylemediğin şeylerle dolu 3 sayfa.\n\nTeşekkürler, özürler, anılar.\n\nPostala ve hiç açma konuyu.\n\nAnnen onu komodinin çekmecesinde saklayacak."
-  },
-  {
-   "image": "images/source/7708765443862842657/11.jpg",
-   "efface": [
-    [
-     98,
-     429,
-     950,
-     515
-    ]
-   ],
-   "bloc": {
-    "x": 116,
-    "y": 447,
-    "bas": 926,
-    "largeur": 914,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1076
-   },
-   "it": "## **10. Un viaggio solo voi tre**\n\nNel posto di una vecchia foto delle vacanze.\n\nStavolta guidi tu.\n\nLitigano ancora sulla strada.\n\nE ti accorgi che ti era mancato.",
-   "en": "## **10. A trip with just the three of you**\n\nTo the place in an old vacation photo.\n\nThis time, you drive.\n\nThey still argue about the route.\n\nAnd you realize you missed it.",
-   "hu": "## **10. Egy utazás csak hármatoknak**\n\nOda, ahol egy régi nyaralós fotó készült.\n\nMost te vezetsz.\n\nMég mindig vitatkoznak az útvonalon.\n\nÉs rájössz, hogy ez hiányzott.",
-   "sr": "## **10. Putovanje samo vas troje**\n\nNa mesto sa stare fotografije sa letovanja.\n\nOvog puta ti voziš.\n\nI dalje se svađaju oko puta.\n\nI shvatiš da ti je to nedostajalo.",
-   "pt-BR": "## **10. Uma viagem só vocês três**\n\nPara o lugar de uma foto antiga das férias.\n\nDesta vez, quem dirige é você.\n\nEles ainda discutem sobre o caminho.\n\nE você percebe que sentia falta disso.",
-   "ro": "## **10. O călătorie doar voi trei**\n\nÎn locul dintr-o poză veche din vacanță.\n\nDe data asta conduci tu.\n\nTot se ceartă pe drum.\n\nȘi îți dai seama că ți-a lipsit.",
-   "tr": "## **10. Sadece üçünüz bir yolculuk**\n\nEski bir tatil fotoğrafındaki o yere.\n\nBu sefer arabayı sen sürüyorsun.\n\nHâlâ yol yüzünden tartışıyorlar.\n\nVe bunu ne kadar özlediğini fark ediyorsun."
-  },
-  {
-   "image": "images/source/7708765443862842657/12.jpg",
-   "efface": [
-    [
-     106,
-     428,
-     934,
-     623
-    ]
-   ],
-   "bloc": {
-    "x": 124,
-    "y": 446,
-    "bas": 1033,
-    "largeur": 898,
-    "taille": 50,
-    "tailleTitre": 55.6,
-    "pas": 1.19,
-    "pasTitre": 1.286,
-    "para": 49.4,
-    "ancre": "bas",
-    "limite": 1051
-   },
-   "it": "## **11. Una notte da loro, senza telefono**\n\nNella tua vecchia camera, nel\nletto da ragazzina.\n\nCarte sul tavolo della cucina fino\na mezzanotte.\n\nTua madre viene a darti la buonanotte.\n\nPer una notte, torni la loro bambina.",
-   "en": "## **11. A night at their place, no phone**\n\nIn your old room, in your childhood bed.\n\nCards on the kitchen table until midnight.\n\nYour mom comes in to say goodnight.\n\nFor one night, you’re their little girl again.",
-   "hu": "## **11. Egy éjszaka náluk, telefon nélkül**\n\nA régi szobádban, a kislánykori ágyadban.\n\nKártya a konyhaasztalon éjfélig.\n\nAnyukád bejön jó éjszakát kívánni.\n\nEgy éjszakára újra a kislányuk vagy.",
-   "sr": "## **11. Jedna noć kod njih, bez telefona**\n\nU tvojoj staroj sobi, u krevetu iz detinjstva.\n\nKarte na kuhinjskom stolu do ponoći.\n\nMama dođe da ti poželi laku noć.\n\nNa jednu noć, opet si njihova devojčica.",
-   "pt-BR": "## **11. Uma noite na casa deles, sem celular**\n\nNo seu quarto antigo, na sua cama de menina.\n\nBaralho na mesa da cozinha até meia-noite.\n\nSua mãe vem te dar boa noite.\n\nPor uma noite, você volta a ser a menininha deles.",
-   "ro": "## **11. O noapte la ei, fără telefon**\n\nÎn camera ta veche, în patul de când erai mică.\n\nCărți de joc pe masa din bucătărie până la miezul nopții.\n\nMama vine să-ți spună noapte bună.\n\nPentru o noapte, redevii fetița lor.",
-   "tr": "## **11. Telefonsuz, onlarda bir gece**\n\nEski odanda, çocukluk yatağında.\n\nGece yarısına kadar mutfak masasında kâğıt oyunu.\n\nAnnen gelip sana iyi geceler der.\n\nBir geceliğine yeniden onların küçük kızı olursun."
-  },
-  {
-   "image": "images/source/7708765443862842657/13.jpg",
-   "efface": [
-    [
-     89,
-     421,
-     955,
-     320
-    ]
-   ],
-   "bloc": {
-    "x": 107,
-    "y": 439,
-    "bas": 717,
-    "largeur": 919,
-    "taille": 49.3,
-    "pas": 1.19,
-    "para": 29,
-    "ancre": "centre",
-    "limite": 1000
-   },
-   "it": "Un giorno daresti qualsiasi cosa per un’altra\ndomenica con loro.\n\nQuel giorno non si potrà più.\n\nSalva il post e chiamali stasera.",
-   "en": "One day you’d give anything for one more Sunday with them.\n\nThat day, it won’t be possible anymore.\n\nSave this post and call them tonight.",
-   "hu": "Egy nap bármit odaadnál egy újabb vasárnapért velük.\n\nAzon a napon már nem lesz rá lehetőség.\n\nMentsd el a posztot, és hívd fel őket ma este.",
-   "sr": "Jednog dana bi dala sve za još jednu nedelju sa njima.\n\nTog dana to više neće biti moguće.\n\nSačuvaj objavu i pozovi ih večeras.",
-   "pt-BR": "Um dia você daria qualquer coisa por mais um domingo com eles.\n\nNesse dia, não vai dar mais.\n\nSalve o post e ligue para eles hoje à noite.",
-   "ro": "Într-o zi ai da orice pentru încă o duminică cu ei.\n\nÎn ziua aceea nu se va mai putea.\n\nSalvează postarea și sună-i diseară.",
-   "tr": "Bir gün onlarla bir pazar daha geçirmek için her şeyini verirsin.\n\nO gün artık mümkün olmayacak.\n\nGönderiyi kaydet ve bu akşam onları ara."
-  }
- ]
+  "slides": [
+    {
+      "image": "images/source/7708765443862842657/1.jpg",
+      "efface": [
+        [
+          89,
+          612,
+          750,
+          225
+        ]
+      ],
+      "bloc": {
+        "x": 107,
+        "y": 630,
+        "bas": 813,
+        "largeur": 732,
+        "taille": 56.5,
+        "pas": 1.18,
+        "para": 0,
+        "ancre": "centre",
+        "limite": 1000
+      },
+      "it": "**11 missioni da fare con i tuoi\ngenitori** finché ci sono (dopo,\nsarà troppo tardi):",
+      "en": "**11 missions to do with your parents** while you still can (later, it’ll be too late):",
+      "hu": "**11 küldetés a szüleiddel,** amíg még itt vannak (később már késő lesz):",
+      "sr": "**11 misija koje da uradiš sa roditeljima** dok su još tu (posle će biti kasno):",
+      "pt-BR": "**11 missões para fazer com seus pais** enquanto eles estão aqui (depois, vai ser tarde demais):",
+      "ro": "**11 misiuni de făcut cu părinții tăi** cât încă sunt aici (după, va fi prea târziu):",
+      "tr": "Hâlâ yanındayken **anne babanla yapman gereken 11 görev** (sonra çok geç olacak):",
+      "pl": "**11 misji do wykonania z rodzicami,** póki są (potem będzie za późno):",
+      "el": "**11 αποστολές να κάνεις με τους γονείς σου** όσο είναι εδώ (μετά θα είναι αργά):",
+      "fr": "**11 missions à faire avec tes parents** tant qu’ils sont là (après, ce sera trop tard) :",
+      "sk": "**11 misií, ktoré urob s rodičmi,** kým sú tu (potom bude neskoro):",
+      "de": "**11 Missionen mit deinen Eltern,** solange sie noch da sind (danach ist es zu spät):",
+      "cs": "**11 misí, které udělej s rodiči,** dokud tu jsou (potom bude pozdě):",
+      "lt": "**11 misijų, kurias atlik su tėvais,** kol jie yra (vėliau bus per vėlu):"
+    },
+    {
+      "image": "images/source/7708765443862842657/2.jpg",
+      "efface": [
+        [
+          59,
+          425,
+          955,
+          584
+        ]
+      ],
+      "bloc": {
+        "x": 77,
+        "y": 443,
+        "bas": 991,
+        "largeur": 919,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1044
+      },
+      "it": "## **1. Registrare 10 minuti la voce\ndi tua madre**\n\nAppoggia il telefono sul tavolo della cucina.\n\nChiedile com’era la sua vita a 10 anni.\n\nRiderà e dirà che è una sciocchezza.\n\nUn giorno quella registrazione varrà tutto.",
+      "en": "## **1. Record 10 minutes of your mom’s voice**\n\nSet your phone on the kitchen table.\n\nAsk her what her life was like at 10.\n\nShe’ll laugh and say it’s silly.\n\nOne day that recording will be worth everything.",
+      "hu": "## **1. Vedd fel 10 percig anyukád hangját**\n\nTedd le a telefont a konyhaasztalra.\n\nKérdezd meg, milyen volt az élete 10 évesen.\n\nNevetni fog, és azt mondja, butaság.\n\nEgy nap ez a felvétel mindent megér majd.",
+      "sr": "## **1. Snimi 10 minuta mamin glas**\n\nSpusti telefon na kuhinjski sto.\n\nPitaj je kakav joj je bio život sa 10 godina.\n\nSmejaće se i reći da je to glupost.\n\nJednog dana taj snimak će vredeti sve.",
+      "pt-BR": "## **1. Gravar 10 minutos da voz da sua mãe**\n\nApoie o celular na mesa da cozinha.\n\nPergunte como era a vida dela aos 10 anos.\n\nEla vai rir e dizer que é bobagem.\n\nUm dia essa gravação vai valer tudo.",
+      "ro": "## **1. Înregistrează 10 minute vocea mamei tale**\n\nPune telefonul pe masa din bucătărie.\n\nÎntreab-o cum era viața ei la 10 ani.\n\nO să râdă și o să spună că e o prostie.\n\nÎntr-o zi înregistrarea aia o să valoreze tot.",
+      "tr": "## **1. Annenin sesini 10 dakika kaydet**\n\nTelefonu mutfak masasına koy.\n\nOna 10 yaşındayken hayatının nasıl olduğunu sor.\n\nGülecek ve saçmalık diyecek.\n\nBir gün o kayıt her şeye değecek.",
+      "pl": "## **1. Nagraj 10 minut głosu swojej mamy**\n\nPołóż telefon na kuchennym stole.\n\nZapytaj ją, jak wyglądało jej życie, kiedy miała 10 lat.\n\nZaśmieje się i powie, że to głupie.\n\nKiedyś to nagranie będzie warte wszystko.",
+      "el": "## **1. Ηχογράφησε 10 λεπτά τη φωνή της μαμάς σου**\n\nΒάλε το κινητό σου στο τραπέζι της κουζίνας.\n\nΡώτα τη πώς ήταν η ζωή της στα 10.\n\nΘα γελάσει και θα πει ότι είναι χαζό.\n\nΜια μέρα αυτή η ηχογράφηση θα αξίζει τα πάντα.",
+      "fr": "## **1. Enregistre 10 minutes de la voix de ta mère**\n\nPose ton téléphone sur la table de la cuisine.\n\nDemande-lui comment était sa vie à 10 ans.\n\nElle va rire et dire que c’est bête.\n\nUn jour, cet enregistrement vaudra tout.",
+      "sk": "## **1. Nahraj 10 minút hlasu svojej mamy**\n\nPolož telefón na kuchynský stôl.\n\nSpýtaj sa jej, aký bol jej život, keď mala 10.\n\nZasmeje sa a povie, že je to hlúposť.\n\nRaz bude tá nahrávka cennejšia ako čokoľvek.",
+      "de": "## **1. Nimm 10 Minuten die Stimme deiner Mutter auf**\n\nLeg dein Handy auf den Küchentisch.\n\nFrag sie, wie ihr Leben mit 10 war.\n\nSie wird lachen und sagen, das sei albern.\n\nEines Tages ist diese Aufnahme alles wert.",
+      "cs": "## **1. Nahraj 10 minut hlasu své mámy**\n\nPolož telefon na kuchyňský stůl.\n\nZeptej se jí, jaký byl její život, když jí bylo 10.\n\nZasměje se a řekne, že je to hloupost.\n\nJednou bude ta nahrávka cennější než cokoli.",
+      "lt": "## **1. Įrašyk 10 minučių savo mamos balso**\n\nPadėk telefoną ant virtuvės stalo.\n\nPaklausk, koks buvo jos gyvenimas, kai jai buvo 10.\n\nJi nusijuoks ir pasakys, kad tai kvaila.\n\nVieną dieną tas įrašas bus vertas visko."
+    },
+    {
+      "image": "images/source/7708765443862842657/3.jpg",
+      "efface": [
+        [
+          102,
+          190,
+          960,
+          875
+        ]
+      ],
+      "bloc": {
+        "x": 120,
+        "y": 208,
+        "bas": 1041,
+        "largeur": 900,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1051
+      },
+      "sophia": {},
+      "it": "## **2. Svegliarti prima di loro una domenica**\n\nAlle 6, anche se sei andata a letto tardi.\n\nPrepari il caffè e apparecchi.\n\nMentre aspetti che si sveglino, impari qualcosa con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.",
+      "en": "## **2. Wake up before them one Sunday**\n\nAt 6, even if you went to bed late.\n\nYou make the coffee and set the table.\n\nWhile you wait for them to wake up, you learn something with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.",
+      "hu": "## **2. Kelj fel előttük egy vasárnap**\n\n6-kor, akkor is, ha későn feküdtél le.\n\nMegfőzöd a kávét, és megtérítesz.\n\nAmíg arra vársz, hogy felébredjenek, tanulsz valamit a Sophia alkalmazással: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
+      "sr": "## **2. Probudi se pre njih jedne nedelje**\n\nU 6, čak i ako si legla kasno.\n\nSkuvaš kafu i postaviš sto.\n\nDok čekaš da se probude, naučiš nešto sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.",
+      "pt-BR": "## **2. Acordar antes deles num domingo**\n\nÀs 6, mesmo que tenha ido dormir tarde.\n\nVocê passa o café e põe a mesa.\n\nEnquanto espera eles acordarem, aprende algo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.",
+      "ro": "## **2. Trezește-te înaintea lor într-o duminică**\n\nLa 6, chiar dacă te-ai culcat târziu.\n\nFaci cafeaua și pui masa.\n\nCât aștepți să se trezească, înveți ceva cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.",
+      "tr": "## **2. Bir pazar onlardan önce uyan**\n\nGeç yatmış olsan bile saat 6’da.\n\nKahveyi yaparsın, sofrayı kurarsın.\n\nOnların uyanmasını beklerken Sophia uygulamasıyla bir şey öğrenirsin: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test.",
+      "pl": "## **2. Wstań przed nimi w jakąś niedzielę**\n\nO 6, nawet jeśli poszłaś spać późno.\n\nRobisz kawę i nakrywasz do stołu.\n\nZanim się obudzą, uczysz się czegoś w aplikacji Sophia: dziesięć minut dziennie, krótkie lekcje pisane przez nauczycieli i quiz po każdej.",
+      "el": "## **2. Ξύπνα πριν από αυτούς μια Κυριακή**\n\nΣτις 6, κι ας κοιμήθηκες αργά.\n\nΦτιάχνεις καφέ και στρώνεις το τραπέζι.\n\nΌσο περιμένεις να ξυπνήσουν, μαθαίνεις κάτι με την εφαρμογή Sophia: δέκα λεπτά την ημέρα, σύντομα μαθήματα γραμμένα από καθηγητές και ένα κουίζ μετά από το καθένα.",
+      "fr": "## **2. Lève-toi avant eux un dimanche**\n\nÀ 6 h, même si tu t’es couchée tard.\n\nTu fais le café et tu mets la table.\n\nEn attendant qu’ils se réveillent, tu apprends quelque chose avec l’appli Sophia : dix minutes par jour, de courtes leçons écrites par des profs, et un quiz après chacune.",
+      "sk": "## **2. Vstaň jednu nedeľu skôr ako oni**\n\nO 6:00, aj keď si išla spať neskoro.\n\nUvaríš kávu a prestrieš stôl.\n\nKým čakáš, kým sa zobudia, učíš sa niečo v aplikácii Sophia: desať minút denne, krátke lekcie písané učiteľmi a po každej kvíz.",
+      "de": "## **2. Steh an einem Sonntag vor ihnen auf**\n\nUm 6, auch wenn es spät geworden ist.\n\nDu machst Kaffee und deckst den Tisch.\n\nWährend du wartest, bis sie aufwachen, lernst du etwas mit der App Sophia: zehn Minuten am Tag, kurze Lektionen von Lehrkräften und ein Quiz nach jeder.",
+      "cs": "## **2. Vstaň jednu neděli dřív než oni**\n\nV 6:00, i když jsi šla spát pozdě.\n\nUvaříš kávu a prostřeš stůl.\n\nZatímco čekáš, až se probudí, učíš se něco v aplikaci Sophia: deset minut denně, krátké lekce psané učiteli a po každé kvíz.",
+      "lt": "## **2. Vieną sekmadienį atsikelk anksčiau už juos**\n\n6 valandą, net jei atsigulei vėlai.\n\nIšverdi kavą ir padengi stalą.\n\nLaukdama, kol jie atsibus, ko nors mokaisi su programėle Sophia: dešimt minučių per dieną, mokytojų parašytos trumpos pamokos ir viktorina po kiekvienos."
+    },
+    {
+      "image": "images/source/7708765443862842657/4.jpg",
+      "efface": [
+        [
+          103,
+          396,
+          949,
+          575
+        ]
+      ],
+      "bloc": {
+        "x": 121,
+        "y": 414,
+        "bas": 953,
+        "largeur": 913,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1055
+      },
+      "it": "## **3. Rifare una foto d’infanzia nello\nstesso posto**\n\nStessa posa, stessa panchina, stessa smorfia.\n\nTuo padre fa finta che sia ridicolo.\n\nLa sera è già il suo sfondo del telefono.\n\nIncornicia le due foto una accanto all’altra.",
+      "en": "## **3. Recreate a childhood photo in the same spot**\n\nSame pose, same bench, same funny face.\n\nYour dad pretends it’s ridiculous.\n\nBy that night, it’s already his phone wallpaper.\n\nFrame the two photos side by side.",
+      "hu": "## **3. Készítsd el újra egy gyerekkori fotódat ugyanott**\n\nUgyanaz a póz, ugyanaz a pad, ugyanaz a grimasz.\n\nApukád úgy tesz, mintha nevetséges lenne.\n\nEstére már az a telefonja háttérképe.\n\nKeretezd be a két fotót egymás mellé.",
+      "sr": "## **3. Ponovi fotografiju iz detinjstva na istom mestu**\n\nIsta poza, ista klupa, ista grimasa.\n\nTata se pravi da je to smešno.\n\nUveče mu je to već pozadina na telefonu.\n\nUramite dve fotografije jednu pored druge.",
+      "pt-BR": "## **3. Refazer uma foto de infância no mesmo lugar**\n\nMesma pose, mesmo banco, mesma careta.\n\nSeu pai finge que é ridículo.\n\nÀ noite, já é o papel de parede do celular dele.\n\nEmoldure as duas fotos lado a lado.",
+      "ro": "## **3. Refă o poză din copilărie în același loc**\n\nAceeași poză, aceeași bancă, aceeași strâmbătură.\n\nTatăl tău se preface că e ridicol.\n\nSeara, e deja fundalul telefonului lui.\n\nÎnrămează cele două poze una lângă alta.",
+      "tr": "## **3. Bir çocukluk fotoğrafını aynı yerde yeniden çek**\n\nAynı poz, aynı bank, aynı surat ifadesi.\n\nBaban saçma olduğunu söyler gibi yapar.\n\nAkşam olmadan telefonunun duvar kâğıdı olur bile.\n\nİki fotoğrafı yan yana çerçevelet.",
+      "pl": "## **3. Odtwórz zdjęcie z dzieciństwa w tym samym miejscu**\n\nTa sama poza, ta sama ławka, ta sama mina.\n\nTata udaje, że to śmieszne.\n\nWieczorem to już jego tapeta w telefonie.\n\nOprawcie oba zdjęcia obok siebie.",
+      "el": "## **3. Ξανάφτιαξε μια παιδική φωτογραφία στο ίδιο σημείο**\n\nΊδια πόζα, ίδιο παγκάκι, ίδια γκριμάτσα.\n\nΟ μπαμπάς σου κάνει πως είναι γελοίο.\n\nΤο ίδιο βράδυ είναι ήδη η ταπετσαρία του κινητού του.\n\nΚορνιζάρετε τις δύο φωτογραφίες δίπλα δίπλα.",
+      "fr": "## **3. Refais une photo d’enfance au même endroit**\n\nMême pose, même banc, même grimace.\n\nTon père fait semblant de trouver ça ridicule.\n\nLe soir même, c’est déjà son fond d’écran.\n\nEncadrez les deux photos côte à côte.",
+      "sk": "## **3. Zopakuj fotku z detstva na tom istom mieste**\n\nTá istá póza, tá istá lavička, tá istá grimasa.\n\nOtec sa tvári, že je to smiešne.\n\nV ten večer ju už má ako tapetu v mobile.\n\nZarámujte obe fotky vedľa seba.",
+      "de": "## **3. Stell ein Kinderfoto am selben Ort nach**\n\nGleiche Pose, gleiche Bank, gleiche Grimasse.\n\nDein Vater tut so, als wäre es albern.\n\nAm selben Abend ist es sein Handyhintergrund.\n\nRahmt beide Fotos nebeneinander ein.",
+      "cs": "## **3. Zopakuj fotku z dětství na stejném místě**\n\nStejná póza, stejná lavička, stejný šklebík.\n\nTáta dělá, že je to směšné.\n\nTen večer ji už má jako tapetu v mobilu.\n\nZarámujte obě fotky vedle sebe.",
+      "lt": "## **3. Atkurk vaikystės nuotrauką toje pačioje vietoje**\n\nTa pati poza, tas pats suoliukas, ta pati grimasa.\n\nTėtis apsimeta, kad tai juokinga.\n\nTą patį vakarą ji jau jo telefono fone.\n\nĮrėminkite abi nuotraukas greta."
+    },
+    {
+      "image": "images/source/7708765443862842657/5.jpg",
+      "efface": [
+        [
+          42,
+          422,
+          1007,
+          621
+        ]
+      ],
+      "bloc": {
+        "x": 60,
+        "y": 440,
+        "bas": 1025,
+        "largeur": 971,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1037
+      },
+      "it": "## **4. Un weekend da sola con tuo padre**\n\nNiente mamma, niente fratelli, niente telefono.\n\nUna camminata, la pesca, il garage,\nquello che vuoi.\n\nIl sabato parlate del tempo.\n\nLa domenica sera ti racconta di quando\naveva 20 anni.",
+      "en": "## **4. A weekend alone with your dad**\n\nNo mom, no siblings, no phone.\n\nA walk, fishing, the garage, whatever you like.\n\nOn Saturday you talk about the weather.\n\nOn Sunday night he tells you about when he was 20.",
+      "hu": "## **4. Egy hétvége kettesben apukáddal**\n\nSe anya, se testvérek, se telefon.\n\nSéta, horgászás, garázs, ami jólesik.\n\nSzombaton az időjárásról beszélgettek.\n\nVasárnap este elmeséli, milyen volt 20 évesen.",
+      "sr": "## **4. Vikend samo ti i tata**\n\nBez mame, bez braće i sestara, bez telefona.\n\nŠetnja, pecanje, garaža, šta god hoćeš.\n\nU subotu pričate o vremenu.\n\nU nedelju uveče ti priča kako je bilo kad je imao 20 godina.",
+      "pt-BR": "## **4. Um fim de semana sozinha com seu pai**\n\nSem mãe, sem irmãos, sem celular.\n\nUma caminhada, uma pescaria, a garagem, o que vocês quiserem.\n\nNo sábado vocês falam do tempo.\n\nNo domingo à noite ele te conta de quando tinha 20 anos.",
+      "ro": "## **4. Un weekend doar tu și tatăl tău**\n\nFără mama, fără frați, fără telefon.\n\nO plimbare, pescuit, garajul, ce vrei tu.\n\nSâmbătă vorbiți despre vreme.\n\nDuminică seara îți povestește cum era la 20 de ani.",
+      "tr": "## **4. Babanla baş başa bir hafta sonu**\n\nAnnen yok, kardeşlerin yok, telefon yok.\n\nBir yürüyüş, balık tutmak, garaj, ne istersen.\n\nCumartesi hava durumundan konuşursunuz.\n\nPazar akşamı sana 20 yaşındaki hâlini anlatır.",
+      "pl": "## **4. Weekend tylko z tatą**\n\nBez mamy, bez rodzeństwa, bez telefonu.\n\nSpacer, ryby, garaż, co lubicie.\n\nW sobotę rozmawiacie o pogodzie.\n\nW niedzielę wieczorem opowiada ci, jak miał 20 lat.",
+      "el": "## **4. Ένα Σαββατοκύριακο μόνη με τον μπαμπά σου**\n\nΧωρίς μαμά, χωρίς αδέρφια, χωρίς κινητό.\n\nΒόλτα, ψάρεμα, γκαράζ, ό,τι σας αρέσει.\n\nΤο Σάββατο μιλάτε για τον καιρό.\n\nΤην Κυριακή το βράδυ σου λέει πώς ήταν στα 20.",
+      "fr": "## **4. Un week-end seule avec ton père**\n\nSans ta mère, sans frères et sœurs, sans téléphone.\n\nUne balade, la pêche, le garage, ce que vous aimez.\n\nLe samedi, vous parlez de la météo.\n\nLe dimanche soir, il te raconte ses 20 ans.",
+      "sk": "## **4. Víkend len s otcom**\n\nBez mamy, bez súrodencov, bez telefónu.\n\nPrechádzka, ryby, garáž, čo máte radi.\n\nV sobotu sa rozprávate o počasí.\n\nV nedeľu večer ti rozpráva, aký bol v 20.",
+      "de": "## **4. Ein Wochenende allein mit deinem Vater**\n\nOhne Mutter, ohne Geschwister, ohne Handy.\n\nEin Spaziergang, Angeln, die Garage, was ihr mögt.\n\nAm Samstag redet ihr übers Wetter.\n\nAm Sonntagabend erzählt er dir, wie er mit 20 war.",
+      "cs": "## **4. Víkend jen s tátou**\n\nBez mámy, bez sourozenců, bez telefonu.\n\nProcházka, ryby, garáž, co máte rádi.\n\nV sobotu se bavíte o počasí.\n\nV neděli večer ti vypráví, jaký byl ve 20.",
+      "lt": "## **4. Savaitgalis vien su tėčiu**\n\nBe mamos, be brolių ir seserų, be telefono.\n\nPasivaikščiojimas, žvejyba, garažas, kas jums patinka.\n\nŠeštadienį kalbatės apie orą.\n\nSekmadienio vakarą jis papasakoja, koks buvo būdamas 20."
+    },
+    {
+      "image": "images/source/7708765443862842657/6.jpg",
+      "efface": [
+        [
+          111,
+          411,
+          825,
+          644
+        ]
+      ],
+      "bloc": {
+        "x": 129,
+        "y": 429,
+        "bas": 1037,
+        "largeur": 789,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1047
+      },
+      "it": "## **5. Imparare a memoria la\nricetta di famiglia**\n\nQuella della domenica, che nessuno\nha mai scritto.\n\nCucini accanto a lei, quaderno aperto.\n\nQuando dice «q.b.», falla pesare.\n\nUn giorno la farai tu per i tuoi figli.",
+      "en": "## **5. Learn the family recipe by heart**\n\nThe Sunday one, that nobody ever wrote down.\n\nYou cook next to her, notebook open.\n\nWhen she says “just eyeball it,” make her measure.\n\nOne day you’ll make it for your own kids.",
+      "hu": "## **5. Tanuld meg fejből a családi receptet**\n\nA vasárnapit, amit soha senki nem írt le.\n\nMellette főzöl, nyitott füzettel.\n\nAmikor azt mondja, „ízlés szerint”, mérd le vele.\n\nEgy nap te főzöd majd a gyerekeidnek.",
+      "sr": "## **5. Nauči napamet porodični recept**\n\nOnaj nedeljni, koji niko nikad nije zapisao.\n\nKuvaš pored nje, sa otvorenom sveskom.\n\nKad kaže „po osećaju”, nateraj je da izmeri.\n\nJednog dana ćeš ga ti praviti svojoj deci.",
+      "pt-BR": "## **5. Decorar a receita de família**\n\nA do domingo, que ninguém nunca escreveu.\n\nVocê cozinha do lado dela, caderno aberto.\n\nQuando ela disser “a olho”, faça ela pesar.\n\nUm dia você vai fazer para os seus filhos.",
+      "ro": "## **5. Învață pe de rost rețeta de familie**\n\nCea de duminică, pe care n-a scris-o nimeni niciodată.\n\nGătești lângă ea, cu caietul deschis.\n\nCând zice „cât cuprinde”, pune-o să cântărească.\n\nÎntr-o zi o s-o faci tu pentru copiii tăi.",
+      "tr": "## **5. Aile tarifini ezberle**\n\nPazar günleri yapılan, kimsenin yazmadığı o tarif.\n\nOnun yanında defterin açık yemek yaparsın.\n\n“Göz kararı” dediğinde, tartmasını iste.\n\nBir gün sen de çocukların için yapacaksın.",
+      "pl": "## **5. Naucz się na pamięć rodzinnego przepisu**\n\nTego niedzielnego, którego nikt nigdy nie zapisał.\n\nGotujesz obok niej, z otwartym zeszytem.\n\nKiedy mówi „na oko”, każ jej odmierzyć.\n\nKiedyś zrobisz go dla swoich dzieci.",
+      "el": "## **5. Μάθε απέξω την οικογενειακή συνταγή**\n\nΑυτή της Κυριακής, που δεν την έγραψε ποτέ κανείς.\n\nΜαγειρεύεις δίπλα της, με το τετράδιο ανοιχτό.\n\nΌταν λέει «με το μάτι», βάλ’ τη να μετρήσει.\n\nΜια μέρα θα τη φτιάξεις για τα δικά σου παιδιά.",
+      "fr": "## **5. Apprends la recette de famille par cœur**\n\nCelle du dimanche, que personne n’a jamais écrite.\n\nTu cuisines à côté d’elle, carnet ouvert.\n\nQuand elle dit « à vue d’œil », fais-la mesurer.\n\nUn jour, tu la feras pour tes enfants.",
+      "sk": "## **5. Nauč sa rodinný recept naspamäť**\n\nTen nedeľný, ktorý nikto nikdy nezapísal.\n\nVaríš vedľa nej s otvoreným zošitom.\n\nKeď povie „od oka“, nech to odmeria.\n\nRaz ho uvaríš svojim deťom.",
+      "de": "## **5. Lern das Familienrezept auswendig**\n\nDas vom Sonntag, das nie jemand aufgeschrieben hat.\n\nDu kochst neben ihr, das Heft offen.\n\nWenn sie „nach Gefühl“ sagt, lass sie abmessen.\n\nEines Tages kochst du es für deine Kinder.",
+      "cs": "## **5. Nauč se rodinný recept nazpaměť**\n\nTen nedělní, který nikdy nikdo nezapsal.\n\nVaříš vedle ní s otevřeným sešitem.\n\nKdyž řekne „od oka“, ať to odměří.\n\nJednou ho uvaříš svým dětem.",
+      "lt": "## **5. Išmok šeimos receptą mintinai**\n\nTą sekmadienio, kurio niekas niekada neužrašė.\n\nGamini šalia jos su atverstu sąsiuviniu.\n\nKai ji sako „iš akies“, priversk ją pamatuoti.\n\nVieną dieną pagaminsi jį savo vaikams."
+    },
+    {
+      "image": "images/source/7708765443862842657/7.jpg",
+      "efface": [
+        [
+          77,
+          429,
+          903,
+          515
+        ]
+      ],
+      "bloc": {
+        "x": 95,
+        "y": 447,
+        "bas": 926,
+        "largeur": 867,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1016
+      },
+      "it": "## **6. Dirgli «vi voglio bene» in faccia**\n\nNon per messaggio, non a fine telefonata.\n\nAnche se a casa tua non si dice.\n\nIl silenzio dopo sarà imbarazzante.\n\nTuo padre fingerà di tossire.",
+      "en": "## **6. Tell them “I love you” to their face**\n\nNot by text, not at the end of a phone call.\n\nEven if nobody says it in your family.\n\nThe silence afterward will be awkward.\n\nYour dad will pretend to cough.",
+      "hu": "## **6. Mondd a szemükbe, hogy „szeretlek titeket”**\n\nNem üzenetben, nem a telefon végén.\n\nAkkor is, ha nálatok ezt nem szokás mondani.\n\nUtána kínos csend lesz.\n\nApukád úgy tesz, mintha köhögne.",
+      "sr": "## **6. Reci im „volim vas” u lice**\n\nNe porukom, ne na kraju telefonskog razgovora.\n\nČak i ako se kod vas u kući to ne govori.\n\nTišina posle će biti neprijatna.\n\nTata će se praviti da kašlje.",
+      "pt-BR": "## **6. Dizer “eu amo vocês” olhando nos olhos**\n\nNão por mensagem, não no fim de uma ligação.\n\nMesmo que na sua casa ninguém diga isso.\n\nO silêncio depois vai ser constrangedor.\n\nSeu pai vai fingir que está tossindo.",
+      "ro": "## **6. Spune-le „vă iubesc” în față**\n\nNu pe mesaj, nu la finalul unui telefon.\n\nChiar dacă la voi în casă nu se spune.\n\nTăcerea de după o să fie stânjenitoare.\n\nTatăl tău o să se prefacă că tușește.",
+      "tr": "## **6. Onlara yüzlerine karşı “sizi seviyorum” de**\n\nMesajla değil, telefonun sonunda değil.\n\nSizin evde bu söylenmiyor olsa bile.\n\nSonrasındaki sessizlik tuhaf olacak.\n\nBaban öksürüyormuş gibi yapacak.",
+      "pl": "## **6. Powiedz im „kocham was” prosto w oczy**\n\nNie w wiadomości, nie na koniec rozmowy przez telefon.\n\nNawet jeśli w twojej rodzinie nikt tego nie mówi.\n\nCisza po wszystkim będzie niezręczna.\n\nTata będzie udawał, że kaszle.",
+      "el": "## **6. Πες τους «σας αγαπώ» κατάμουτρα**\n\nΌχι με μήνυμα, όχι στο τέλος ενός τηλεφωνήματος.\n\nΑκόμα κι αν στην οικογένειά σου δεν το λέει κανείς.\n\nΗ σιωπή μετά θα είναι αμήχανη.\n\nΟ μπαμπάς σου θα κάνει πως βήχει.",
+      "fr": "## **6. Dis-leur « je vous aime » en face**\n\nPas par message, pas à la fin d’un appel.\n\nMême si personne ne le dit dans ta famille.\n\nLe silence d’après sera gênant.\n\nTon père fera semblant de tousser.",
+      "sk": "## **6. Povedz im „ľúbim vás“ do očí**\n\nNie v správe, nie na konci telefonátu.\n\nAj keď to vo vašej rodine nikto nehovorí.\n\nTicho potom bude trápne.\n\nOtec bude predstierať, že kašle.",
+      "de": "## **6. Sag ihnen „Ich hab euch lieb“ ins Gesicht**\n\nNicht per Nachricht, nicht am Ende eines Anrufs.\n\nAuch wenn es in deiner Familie niemand sagt.\n\nDie Stille danach wird peinlich.\n\nDein Vater wird so tun, als müsse er husten.",
+      "cs": "## **6. Řekni jim „mám vás ráda“ do očí**\n\nNe ve zprávě, ne na konci telefonátu.\n\nI když to ve vaší rodině nikdo neříká.\n\nTicho potom bude trapné.\n\nTáta bude předstírat, že kašle.",
+      "lt": "## **6. Pasakyk jiems „myliu jus“ į akis**\n\nNe žinute, ne skambučio pabaigoje.\n\nNet jei jūsų šeimoje niekas to nesako.\n\nTyla po to bus nejauki.\n\nTėtis apsimes, kad kosti."
+    },
+    {
+      "image": "images/source/7708765443862842657/8.jpg",
+      "efface": [
+        [
+          149,
+          387,
+          909,
+          643
+        ]
+      ],
+      "bloc": {
+        "x": 167,
+        "y": 405,
+        "bas": 1012,
+        "largeur": 873,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1023
+      },
+      "it": "## **7. Chiamarli ogni\ndomenica per 1 anno**\n\n52 telefonate, anche solo di 5 minuti.\n\nAnche quando non hai niente\nda raccontare.\n\nMetti una sveglia la domenica alle 18.\n\nDopo un anno, le novità le tengono per te.",
+      "en": "## **7. Call them every Sunday for 1 year**\n\n52 calls, even just 5 minutes long.\n\nEven when you have nothing to tell.\n\nSet an alarm for Sundays at 6 p.m.\n\nAfter a year, they save their news for you.",
+      "hu": "## **7. Hívd fel őket minden vasárnap 1 évig**\n\n52 hívás, akár csak 5 perces.\n\nAkkor is, ha nincs mit mesélned.\n\nÁllíts be egy ébresztőt vasárnap 18 órára.\n\nEgy év után már neked tartogatják a híreket.",
+      "sr": "## **7. Zovi ih svake nedelje 1 godinu**\n\n52 poziva, makar i od 5 minuta.\n\nČak i kad nemaš ništa da ispričaš.\n\nNavij alarm nedeljom u 18 h.\n\nPosle godinu dana, novosti čuvaju za tebe.",
+      "pt-BR": "## **7. Ligar para eles todo domingo durante 1 ano**\n\n52 ligações, nem que sejam de 5 minutos.\n\nMesmo quando você não tem nada para contar.\n\nColoque um alarme no domingo às 18h.\n\nDepois de um ano, eles guardam as novidades para você.",
+      "ro": "## **7. Sună-i în fiecare duminică timp de 1 an**\n\n52 de telefoane, chiar și de 5 minute.\n\nChiar și când n-ai nimic de povestit.\n\nPune o alarmă duminica la 18.\n\nDupă un an, noutățile le păstrează pentru tine.",
+      "tr": "## **7. 1 yıl boyunca onları her pazar ara**\n\n52 arama, sadece 5 dakikalık bile olsa.\n\nAnlatacak hiçbir şeyin olmasa bile.\n\nPazar saat 18’e bir alarm kur.\n\nBir yıl sonra, haberleri senin için saklarlar.",
+      "pl": "## **7. Dzwoń do nich w każdą niedzielę przez rok**\n\n52 telefony, choćby po 5 minut.\n\nNawet kiedy nie masz nic do opowiedzenia.\n\nUstaw przypomnienie na niedzielę na 18.\n\nPo roku zachowują nowiny specjalnie dla ciebie.",
+      "el": "## **7. Πάρ’ τους τηλέφωνο κάθε Κυριακή για 1 χρόνο**\n\n52 τηλεφωνήματα, έστω και 5 λεπτών.\n\nΑκόμα κι όταν δεν έχεις τίποτα να πεις.\n\nΒάλε υπενθύμιση την Κυριακή στις 6 το απόγευμα.\n\nΜετά από έναν χρόνο, κρατάνε τα νέα τους για σένα.",
+      "fr": "## **7. Appelle-les chaque dimanche pendant 1 an**\n\n52 appels, même de 5 minutes.\n\nMême quand tu n’as rien à raconter.\n\nMets une alarme le dimanche à 18 h.\n\nAu bout d’un an, ils gardent leurs nouvelles pour toi.",
+      "sk": "## **7. Volaj im každú nedeľu celý rok**\n\n52 hovorov, aj keď len 5-minútových.\n\nAj keď nemáš čo povedať.\n\nNastav si pripomienku na nedeľu o 18:00.\n\nPo roku si novinky šetria pre teba.",
+      "de": "## **7. Ruf sie 1 Jahr lang jeden Sonntag an**\n\n52 Anrufe, auch nur 5 Minuten lang.\n\nAuch wenn du nichts zu erzählen hast.\n\nStell dir einen Wecker für sonntags um 18 Uhr.\n\nNach einem Jahr heben sie ihre Neuigkeiten für dich auf.",
+      "cs": "## **7. Volej jim každou neděli celý rok**\n\n52 hovorů, i kdyby jen 5minutových.\n\nI když nemáš co vyprávět.\n\nNastav si připomínku na neděli v 18:00.\n\nPo roce si novinky šetří pro tebe.",
+      "lt": "## **7. Skambink jiems kiekvieną sekmadienį metus**\n\n52 skambučiai, nors ir po 5 minutes.\n\nNet kai neturi ką papasakoti.\n\nNusistatyk priminimą sekmadieniui 18 valandą.\n\nPo metų jie naujienas taupo tau."
+    },
+    {
+      "image": "images/source/7708765443862842657/9.jpg",
+      "efface": [
+        [
+          175,
+          427,
+          792,
+          573
+        ]
+      ],
+      "bloc": {
+        "x": 193,
+        "y": 445,
+        "bas": 982,
+        "largeur": 756,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1051
+      },
+      "it": "## **8. Fargli la domanda scomoda**\n\nSulla tua infanzia, il tema che si\nevita a Natale.\n\nNon per accusarli, solo per capire.\n\nForse ci saranno lacrime.\n\nDopo, li guardi con altri occhi.",
+      "en": "## **8. Ask them the uncomfortable question**\n\nAbout your childhood, the topic everyone avoids at Christmas.\n\nNot to blame them, just to understand.\n\nThere might be tears.\n\nAfterward, you see them with different eyes.",
+      "hu": "## **8. Tedd fel nekik a kényelmetlen kérdést**\n\nA gyerekkorodról, azt a témát, amit karácsonykor mindenki kerül.\n\nNem azért, hogy hibáztasd őket, csak hogy megértsd.\n\nLehet, hogy lesznek könnyek.\n\nUtána más szemmel nézel rájuk.",
+      "sr": "## **8. Postavi im neprijatno pitanje**\n\nO tvom detinjstvu, tema koja se izbegava za praznike.\n\nNe da ih optužiš, samo da razumeš.\n\nMožda će biti suza.\n\nPosle ih gledaš drugim očima.",
+      "pt-BR": "## **8. Fazer a pergunta desconfortável**\n\nSobre a sua infância, o assunto que todo mundo evita no Natal.\n\nNão para acusar, só para entender.\n\nTalvez tenha lágrimas.\n\nDepois, você os enxerga com outros olhos.",
+      "ro": "## **8. Pune-le întrebarea incomodă**\n\nDespre copilăria ta, subiectul evitat de Crăciun.\n\nNu ca să-i acuzi, doar ca să înțelegi.\n\nPoate vor fi lacrimi.\n\nDupă, îi privești cu alți ochi.",
+      "tr": "## **8. Onlara o rahatsız edici soruyu sor**\n\nÇocukluğun hakkında, bayramlarda kaçınılan o konu.\n\nSuçlamak için değil, sadece anlamak için.\n\nBelki gözyaşları olur.\n\nSonra onlara başka gözlerle bakarsın.",
+      "pl": "## **8. Zadaj im niewygodne pytanie**\n\nO twoje dzieciństwo, temat, którego wszyscy unikają w święta.\n\nNie po to, by oskarżać, tylko żeby zrozumieć.\n\nMoże będą łzy.\n\nPotem patrzysz na nich inaczej.",
+      "el": "## **8. Κάνε τους την άβολη ερώτηση**\n\nΓια τα παιδικά σου χρόνια, το θέμα που όλοι αποφεύγουν τα Χριστούγεννα.\n\nΌχι για να τους κατηγορήσεις, μόνο για να καταλάβεις.\n\nΊσως υπάρξουν δάκρυα.\n\nΜετά τους βλέπεις με άλλα μάτια.",
+      "fr": "## **8. Pose-leur la question qui gêne**\n\nSur ton enfance, le sujet que tout le monde évite à Noël.\n\nPas pour accuser, juste pour comprendre.\n\nIl y aura peut-être des larmes.\n\nAprès, tu les vois autrement.",
+      "sk": "## **8. Polož im nepríjemnú otázku**\n\nO tvojom detstve, o téme, ktorej sa všetci na Vianoce vyhýbajú.\n\nNie aby si ich obviňovala, len aby si pochopila.\n\nMožno budú slzy.\n\nPotom ich vidíš inými očami.",
+      "de": "## **8. Stell ihnen die unangenehme Frage**\n\nÜber deine Kindheit, das Thema, das an Weihnachten alle meiden.\n\nNicht um sie anzuklagen, nur um zu verstehen.\n\nVielleicht gibt es Tränen.\n\nDanach siehst du sie mit anderen Augen.",
+      "cs": "## **8. Polož jim nepříjemnou otázku**\n\nO tvém dětství, o tématu, kterému se o Vánocích všichni vyhýbají.\n\nNe abys je obviňovala, jen abys pochopila.\n\nMožná budou slzy.\n\nPak je vidíš jinýma očima.",
+      "lt": "## **8. Užduok jiems nepatogų klausimą**\n\nApie tavo vaikystę, temą, kurios per Kalėdas visi vengia.\n\nNe kad apkaltintum, tik kad suprastum.\n\nGali būti ašarų.\n\nPo to į juos žiūri kitomis akimis."
+    },
+    {
+      "image": "images/source/7708765443862842657/10.jpg",
+      "efface": [
+        [
+          125,
+          429,
+          849,
+          505
+        ]
+      ],
+      "bloc": {
+        "x": 143,
+        "y": 447,
+        "bas": 916,
+        "largeur": 813,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1039
+      },
+      "it": "## **9. Scrivergli una lettera a mano**\n\n3 pagine di cose che non hai mai detto.\n\nI grazie, gli scusa, i ricordi.\n\nSpediscila e non parlarne.\n\nTua madre la terrà nel comodino.",
+      "en": "## **9. Write them a handwritten letter**\n\n3 pages of things you’ve never said.\n\nThe thank-yous, the sorrys, the memories.\n\nMail it and don’t bring it up.\n\nYour mom will keep it in her nightstand.",
+      "hu": "## **9. Írj nekik egy kézzel írt levelet**\n\n3 oldal olyasmiről, amit soha nem mondtál ki.\n\nA köszönömök, a bocsánatok, az emlékek.\n\nAdd postára, és ne hozd szóba.\n\nAnyukád az éjjeliszekrényében fogja tartani.",
+      "sr": "## **9. Napiši im pismo rukom**\n\n3 strane stvari koje nikad nisi rekla.\n\nOna hvala, ona izvini, uspomene.\n\nPošalji ga i ne pominji.\n\nMama će ga čuvati u noćnom ormariću.",
+      "pt-BR": "## **9. Escrever uma carta à mão para eles**\n\n3 páginas de coisas que você nunca disse.\n\nOs obrigados, os desculpas, as lembranças.\n\nMande pelo correio e não toque no assunto.\n\nSua mãe vai guardar na mesa de cabeceira.",
+      "ro": "## **9. Scrie-le o scrisoare de mână**\n\n3 pagini cu lucruri pe care nu le-ai spus niciodată.\n\nMulțumirile, scuzele, amintirile.\n\nTrimite-o prin poștă și nu vorbi despre ea.\n\nMama ta o va ține în noptieră.",
+      "tr": "## **9. Onlara elle bir mektup yaz**\n\nHiç söylemediğin şeylerle dolu 3 sayfa.\n\nTeşekkürler, özürler, anılar.\n\nPostala ve hiç açma konuyu.\n\nAnnen onu komodinin çekmecesinde saklayacak.",
+      "pl": "## **9. Napisz do nich list odręcznie**\n\n3 strony rzeczy, których nigdy nie powiedziałaś.\n\nPodziękowania, przeprosiny, wspomnienia.\n\nWyślij go i nie wracaj do tematu.\n\nMama schowa go w szafce nocnej.",
+      "el": "## **9. Γράψε τους ένα γράμμα με το χέρι**\n\n3 σελίδες με όσα δεν είπες ποτέ.\n\nΤα ευχαριστώ, τα συγγνώμη, τις αναμνήσεις.\n\nΣτείλ’ το και μην το αναφέρεις.\n\nΗ μαμά σου θα το κρατήσει στο κομοδίνο.",
+      "fr": "## **9. Écris-leur une lettre à la main**\n\n3 pages de choses que tu n’as jamais dites.\n\nLes mercis, les pardons, les souvenirs.\n\nPoste-la et n’en parle pas.\n\nTa mère la gardera dans sa table de chevet.",
+      "sk": "## **9. Napíš im list rukou**\n\n3 strany vecí, ktoré si nikdy nepovedala.\n\nPoďakovania, ospravedlnenia, spomienky.\n\nPošli ho a nespomínaj ho.\n\nMama si ho odloží do nočného stolíka.",
+      "de": "## **9. Schreib ihnen einen Brief von Hand**\n\n3 Seiten mit Dingen, die du nie gesagt hast.\n\nDas Danke, das Entschuldigung, die Erinnerungen.\n\nSchick ihn ab und sprich ihn nicht an.\n\nDeine Mutter wird ihn im Nachttisch aufbewahren.",
+      "cs": "## **9. Napiš jim dopis rukou**\n\n3 strany věcí, které jsi nikdy neřekla.\n\nPoděkování, omluvy, vzpomínky.\n\nPošli ho a nezmiňuj se o něm.\n\nMáma si ho schová do nočního stolku.",
+      "lt": "## **9. Parašyk jiems laišką ranka**\n\n3 puslapiai to, ko niekada nepasakei.\n\nPadėkos, atsiprašymai, prisiminimai.\n\nIšsiųsk ir apie jį nekalbėk.\n\nMama jį laikys naktinėje spintelėje."
+    },
+    {
+      "image": "images/source/7708765443862842657/11.jpg",
+      "efface": [
+        [
+          98,
+          429,
+          950,
+          515
+        ]
+      ],
+      "bloc": {
+        "x": 116,
+        "y": 447,
+        "bas": 926,
+        "largeur": 914,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1076
+      },
+      "it": "## **10. Un viaggio solo voi tre**\n\nNel posto di una vecchia foto delle vacanze.\n\nStavolta guidi tu.\n\nLitigano ancora sulla strada.\n\nE ti accorgi che ti era mancato.",
+      "en": "## **10. A trip with just the three of you**\n\nTo the place in an old vacation photo.\n\nThis time, you drive.\n\nThey still argue about the route.\n\nAnd you realize you missed it.",
+      "hu": "## **10. Egy utazás csak hármatoknak**\n\nOda, ahol egy régi nyaralós fotó készült.\n\nMost te vezetsz.\n\nMég mindig vitatkoznak az útvonalon.\n\nÉs rájössz, hogy ez hiányzott.",
+      "sr": "## **10. Putovanje samo vas troje**\n\nNa mesto sa stare fotografije sa letovanja.\n\nOvog puta ti voziš.\n\nI dalje se svađaju oko puta.\n\nI shvatiš da ti je to nedostajalo.",
+      "pt-BR": "## **10. Uma viagem só vocês três**\n\nPara o lugar de uma foto antiga das férias.\n\nDesta vez, quem dirige é você.\n\nEles ainda discutem sobre o caminho.\n\nE você percebe que sentia falta disso.",
+      "ro": "## **10. O călătorie doar voi trei**\n\nÎn locul dintr-o poză veche din vacanță.\n\nDe data asta conduci tu.\n\nTot se ceartă pe drum.\n\nȘi îți dai seama că ți-a lipsit.",
+      "tr": "## **10. Sadece üçünüz bir yolculuk**\n\nEski bir tatil fotoğrafındaki o yere.\n\nBu sefer arabayı sen sürüyorsun.\n\nHâlâ yol yüzünden tartışıyorlar.\n\nVe bunu ne kadar özlediğini fark ediyorsun.",
+      "pl": "## **10. Podróż tylko we troje**\n\nDo miejsca ze starego zdjęcia z wakacji.\n\nTym razem to ty prowadzisz.\n\nOni dalej kłócą się o trasę.\n\nI zdajesz sobie sprawę, że ci tego brakowało.",
+      "el": "## **10. Ένα ταξίδι μόνο οι τρεις σας**\n\nΣτο μέρος μιας παλιάς φωτογραφίας από διακοπές.\n\nΑυτή τη φορά οδηγείς εσύ.\n\nΕκείνοι ακόμα μαλώνουν για τον δρόμο.\n\nΚαι καταλαβαίνεις ότι σου είχε λείψει.",
+      "fr": "## **10. Un voyage rien que vous trois**\n\nÀ l’endroit d’une vieille photo de vacances.\n\nCette fois, c’est toi qui conduis.\n\nEux se disputent encore pour l’itinéraire.\n\nEt tu te rends compte que ça t’avait manqué.",
+      "sk": "## **10. Výlet len vy traja**\n\nNa miesto zo starej fotky z dovolenky.\n\nTentoraz šoféruješ ty.\n\nOni sa stále hádajú o cestu.\n\nA uvedomíš si, že ti to chýbalo.",
+      "de": "## **10. Eine Reise nur zu dritt**\n\nAn den Ort eines alten Urlaubsfotos.\n\nDiesmal fährst du.\n\nSie streiten immer noch über die Route.\n\nUnd du merkst, dass dir das gefehlt hat.",
+      "cs": "## **10. Výlet jen vy tři**\n\nNa místo ze staré fotky z dovolené.\n\nTentokrát řídíš ty.\n\nOni se pořád hádají o cestu.\n\nA uvědomíš si, že ti to chybělo.",
+      "lt": "## **10. Kelionė tik jūsų trijų**\n\nĮ vietą iš senos atostogų nuotraukos.\n\nŠį kartą vairuoji tu.\n\nJie vis dar ginčijasi dėl maršruto.\n\nIr supranti, kad to pasiilgai."
+    },
+    {
+      "image": "images/source/7708765443862842657/12.jpg",
+      "efface": [
+        [
+          106,
+          428,
+          934,
+          623
+        ]
+      ],
+      "bloc": {
+        "x": 124,
+        "y": 446,
+        "bas": 1033,
+        "largeur": 898,
+        "taille": 50,
+        "tailleTitre": 55.6,
+        "pas": 1.19,
+        "pasTitre": 1.286,
+        "para": 49.4,
+        "ancre": "bas",
+        "limite": 1051
+      },
+      "it": "## **11. Una notte da loro, senza telefono**\n\nNella tua vecchia camera, nel\nletto da ragazzina.\n\nCarte sul tavolo della cucina fino\na mezzanotte.\n\nTua madre viene a darti la buonanotte.\n\nPer una notte, torni la loro bambina.",
+      "en": "## **11. A night at their place, no phone**\n\nIn your old room, in your childhood bed.\n\nCards on the kitchen table until midnight.\n\nYour mom comes in to say goodnight.\n\nFor one night, you’re their little girl again.",
+      "hu": "## **11. Egy éjszaka náluk, telefon nélkül**\n\nA régi szobádban, a kislánykori ágyadban.\n\nKártya a konyhaasztalon éjfélig.\n\nAnyukád bejön jó éjszakát kívánni.\n\nEgy éjszakára újra a kislányuk vagy.",
+      "sr": "## **11. Jedna noć kod njih, bez telefona**\n\nU tvojoj staroj sobi, u krevetu iz detinjstva.\n\nKarte na kuhinjskom stolu do ponoći.\n\nMama dođe da ti poželi laku noć.\n\nNa jednu noć, opet si njihova devojčica.",
+      "pt-BR": "## **11. Uma noite na casa deles, sem celular**\n\nNo seu quarto antigo, na sua cama de menina.\n\nBaralho na mesa da cozinha até meia-noite.\n\nSua mãe vem te dar boa noite.\n\nPor uma noite, você volta a ser a menininha deles.",
+      "ro": "## **11. O noapte la ei, fără telefon**\n\nÎn camera ta veche, în patul de când erai mică.\n\nCărți de joc pe masa din bucătărie până la miezul nopții.\n\nMama vine să-ți spună noapte bună.\n\nPentru o noapte, redevii fetița lor.",
+      "tr": "## **11. Telefonsuz, onlarda bir gece**\n\nEski odanda, çocukluk yatağında.\n\nGece yarısına kadar mutfak masasında kâğıt oyunu.\n\nAnnen gelip sana iyi geceler der.\n\nBir geceliğine yeniden onların küçük kızı olursun.",
+      "pl": "## **11. Noc u nich, bez telefonu**\n\nW twoim dawnym pokoju, w łóżku z dzieciństwa.\n\nKarty na kuchennym stole do północy.\n\nMama przychodzi powiedzieć ci dobranoc.\n\nNa jedną noc znowu jesteś ich małą dziewczynką.",
+      "el": "## **11. Ένα βράδυ στο σπίτι τους, χωρίς κινητό**\n\nΣτο παλιό σου δωμάτιο, στο παιδικό σου κρεβάτι.\n\nΧαρτιά στο τραπέζι της κουζίνας ως τα μεσάνυχτα.\n\nΗ μαμά σου έρχεται να σου πει καληνύχτα.\n\nΓια ένα βράδυ είσαι ξανά το κοριτσάκι τους.",
+      "fr": "## **11. Une nuit chez eux, sans téléphone**\n\nDans ton ancienne chambre, dans ton lit d’enfant.\n\nDes cartes sur la table de la cuisine jusqu’à minuit.\n\nTa mère vient te dire bonne nuit.\n\nPour une nuit, tu redeviens leur petite fille.",
+      "sk": "## **11. Noc u nich, bez telefónu**\n\nV tvojej starej izbe, v posteli z detstva.\n\nKarty na kuchynskom stole do polnoci.\n\nMama ti príde povedať dobrú noc.\n\nNa jednu noc si zase ich malé dievčatko.",
+      "de": "## **11. Eine Nacht bei ihnen, ohne Handy**\n\nIn deinem alten Zimmer, in deinem Kinderbett.\n\nKarten auf dem Küchentisch bis Mitternacht.\n\nDeine Mutter kommt, um dir gute Nacht zu sagen.\n\nFür eine Nacht bist du wieder ihr kleines Mädchen.",
+      "cs": "## **11. Noc u nich, bez telefonu**\n\nVe tvém starém pokoji, v posteli z dětství.\n\nKarty na kuchyňském stole do půlnoci.\n\nMáma ti přijde popřát dobrou noc.\n\nNa jednu noc jsi zase jejich malá holčička.",
+      "lt": "## **11. Naktis pas juos, be telefono**\n\nTavo senajame kambaryje, vaikystės lovoje.\n\nKortos ant virtuvės stalo iki vidurnakčio.\n\nMama ateina palinkėti labanakt.\n\nVienai nakčiai vėl esi jų mažoji mergaitė."
+    },
+    {
+      "image": "images/source/7708765443862842657/13.jpg",
+      "efface": [
+        [
+          89,
+          421,
+          955,
+          320
+        ]
+      ],
+      "bloc": {
+        "x": 107,
+        "y": 439,
+        "bas": 717,
+        "largeur": 919,
+        "taille": 49.3,
+        "pas": 1.19,
+        "para": 29,
+        "ancre": "centre",
+        "limite": 1000
+      },
+      "it": "Un giorno daresti qualsiasi cosa per un’altra\ndomenica con loro.\n\nQuel giorno non si potrà più.\n\nSalva il post e chiamali stasera.",
+      "en": "One day you’d give anything for one more Sunday with them.\n\nThat day, it won’t be possible anymore.\n\nSave this post and call them tonight.",
+      "hu": "Egy nap bármit odaadnál egy újabb vasárnapért velük.\n\nAzon a napon már nem lesz rá lehetőség.\n\nMentsd el a posztot, és hívd fel őket ma este.",
+      "sr": "Jednog dana bi dala sve za još jednu nedelju sa njima.\n\nTog dana to više neće biti moguće.\n\nSačuvaj objavu i pozovi ih večeras.",
+      "pt-BR": "Um dia você daria qualquer coisa por mais um domingo com eles.\n\nNesse dia, não vai dar mais.\n\nSalve o post e ligue para eles hoje à noite.",
+      "ro": "Într-o zi ai da orice pentru încă o duminică cu ei.\n\nÎn ziua aceea nu se va mai putea.\n\nSalvează postarea și sună-i diseară.",
+      "tr": "Bir gün onlarla bir pazar daha geçirmek için her şeyini verirsin.\n\nO gün artık mümkün olmayacak.\n\nGönderiyi kaydet ve bu akşam onları ara.",
+      "pl": "Kiedyś oddałabyś wszystko za jeszcze jedną niedzielę z nimi.\n\nTego dnia nie będzie to już możliwe.\n\nZapisz ten post i zadzwoń do nich dziś wieczorem.",
+      "el": "Μια μέρα θα έδινες τα πάντα για μία ακόμα Κυριακή μαζί τους.\n\nΕκείνη τη μέρα δεν θα γίνεται πια.\n\nΑποθήκευσε το post και πάρ’ τους τηλέφωνο απόψε.",
+      "fr": "Un jour, tu donnerais tout pour un dimanche de plus avec eux.\n\nCe jour-là, ce ne sera plus possible.\n\nEnregistre ce post et appelle-les ce soir.",
+      "sk": "Raz by si dala všetko za ešte jednu nedeľu s nimi.\n\nV ten deň to už nebude možné.\n\nUlož si tento post a zavolaj im dnes večer.",
+      "de": "Eines Tages würdest du alles für einen weiteren Sonntag mit ihnen geben.\n\nAn dem Tag wird es nicht mehr gehen.\n\nSpeicher diesen Post und ruf sie heute Abend an.",
+      "cs": "Jednou bys dala cokoli za ještě jednu neděli s nimi.\n\nTen den už to nebude možné.\n\nUlož si tenhle post a zavolej jim dnes večer.",
+      "lt": "Vieną dieną atiduotum viską už dar vieną sekmadienį su jais.\n\nTą dieną to nebebus įmanoma.\n\nIšsisaugok šį įrašą ir paskambink jiems šįvakar."
+    }
+  ]
 }

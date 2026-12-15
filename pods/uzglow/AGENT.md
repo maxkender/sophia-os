@@ -50,7 +50,13 @@ genre "track your macros" »
   `poppins5` / `poppins4` (ses fiches « KİLO ALMAK İÇİN »), `dejavugras`
   (DejaVu Serif Bold, ses fiches grises), `garamond` / `garamondgras` (EB
   Garamond 500 et 600, sa page d'article), `didone` (Noto Serif Display, son
-  titre d'article). Les blocs prennent aussi `couleur` (son gris #363232),
+  titre d'article) ; uz-008 : `italiana` (son « Gün: », Italiana ; ses
+  lettres manquantes passent en Lexend), `montserrat`, `figtree8` / `figtree5`
+  / `figtree4`, `lexend3` (ses encadrés), `garamond4` (ses étiquettes sur
+  fourrure), `lora6` (« Morning Flow »). Une marque reste lisible sous un
+  flou simple : répète la zone dans `flouter` (`3 * [[…]]`) et regarde-la
+  en taille réelle. Les blocs prennent aussi `gras` (les passages entre
+  `**` dans une autre famille), et `couleur` (son gris #363232),
   `contour` + `epaisseur` + `espacement` (son texte TikTok blanc cerclé de
   noir) et `retrait` (ses puces à retrait suspendu ; une ligne de suite
   commence par une tabulation). Une police Fontsource fusionnée (latin +
@@ -188,9 +194,10 @@ sortie affichée.
    09/12) : marques floutées, @ d'autres comptes retirés, formats nouveaux
    ajoutés à l'atelier. **uz-007** (« bu yaz için ; glowup », 2,1 M, 13
    slides) déposé le 14/12 : ses deux fiches de collation retirées, car
-   `livrer` plafonne à 12 slides avec la slide Calyra. Suivant : 1,3 M
-   (7495429608196623623, 11 slides de produits de marque, la carte
-   @selfgrowthblog, une capture @bloggerliik). Les planches des 15 posts
+   `livrer` plafonne à 12 slides avec la slide Calyra. **uz-008** (« glowup »,
+   1,3 M, 11 slides) déposé le 15/12. Suivant : 1,1 M (7494317108915096839 :
+   la carte « Gün: 3 », une capture de tweet aux promesses médicales à
+   réécrire sans « soigne », des produits de marque). Les planches des 15 posts
    restants sont dans `sortie/veille/2026-12-14/` (`npm run veille -- --urls …`).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

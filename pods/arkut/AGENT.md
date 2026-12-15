@@ -151,7 +151,15 @@ sortie affichée.
    Faits le 13/12 : **ak-015** « only dead fish go with the flow », **ak-016**
    « cause you're free », **ak-017** « just dream » (« you create you » attend
    toujours).
+   Faits le 14/12 : **ak-018** « I'm lost without your love », **ak-019** « are
+   you still you? », **ak-020** « can't stop thinking » (sa couverture lettrée
+   remplacée par son tweet en carte). En attente : « you create you »
+   (lettrage peint), « can't rush greatness » (7703732200159595789 : sa carte
+   en lettres tamponnées usées), et les posts de **@futureunreleased** (ses
+   slides sont en paysage 16:9 : l'atelier ne sait faire que sa bande 4:3 sur
+   un fond 9:16).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
    sous-titre décentré : `x` (son centre) sur `sous-titre`.
    Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;

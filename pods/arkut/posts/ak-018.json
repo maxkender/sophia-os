@@ -1,0 +1,139 @@
+{
+  "id": "ak-018",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+    "vues": 27000,
+    "publie_le": "2026-12-12",
+    "accroche": "I'm lost without your love"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+  "titre": {
+    "en": "I’m lost without your love",
+    "sr": "izgubljen sam bez tvoje ljubavi",
+    "hu": "elveszett vagyok a szerelmed nélkül",
+    "it": "sono perso senza il tuo amore",
+    "pt-BR": "eu tô perdido sem o seu amor",
+    "ro": "sunt pierdut fără iubirea ta",
+    "el": "είμαι χαμένος χωρίς την αγάπη σου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "sr": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "hu": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "it": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "ro": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "el": "#niche #targetaudience #ferrari #nyc #moodboard"
+  },
+  "musique": {
+    "titre": "eredeti hang",
+    "url": "https://www.tiktok.com/music/eredeti-hang-7605826540781980438"
+  },
+  "images": {
+    "images/source/7718497534007594254/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+      "slide": 1
+    },
+    "images/source/7718497534007594254/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+      "slide": 2
+    },
+    "images/source/7718497534007594254/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+      "slide": 3
+    },
+    "images/source/7718497534007594254/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+      "slide": 4
+    },
+    "images/source/7718497534007594254/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+      "slide": 5
+    },
+    "images/source/7718497534007594254/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7718497534007594254",
+      "slide": 6
+    },
+    "images/tableaux/guardi-grand-canal-rialto.jpg": {
+      "source": "The Grand Canal above the Rialto, Francesco Guardi (late 1760s), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/436599"
+    }
+  },
+  "notes": "Remake de son post le plus récent (12/12, 27 k vues en deux jours), ses 6 slides au pixel près. Son tweet noir (slide 1) devient une carte de citation : nom, @ et avatar retirés par un aplat noir, la phrase réécrite en Arimo blanc. Sa slide 4 (un loft sur l'East River) devient la slide Artura : « The Grand Canal above the Rialto » de Guardi (le Met, domaine public) avec « Window seat, coffee, and today's painting on Artura. ». Federer en 5 (célébrité permise).",
+  "slides": [
+    {
+      "image": "images/source/7718497534007594254/1.jpg",
+      "aplat": {
+        "couleur": "#000000",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#ffffff",
+        "x": 38,
+        "taille": 55,
+        "largeur": 992,
+        "interligne": 1.32,
+        "textes": {
+          "en": "I’ve always had a desire to do things people wouldn’t even think to do",
+          "sr": "Oduvek sam želeo da radim stvari kojih se ljudi ne bi ni setili",
+          "hu": "Mindig is olyan dolgokat akartam csinálni, amikre mások nem is gondolnának",
+          "it": "Ho sempre avuto il desiderio di fare cose che la gente non penserebbe nemmeno di fare",
+          "pt-BR": "Eu sempre tive vontade de fazer coisas que as pessoas nem pensariam em fazer",
+          "ro": "Mereu mi-am dorit să fac lucruri la care oamenii nici nu s-ar gândi",
+          "el": "Πάντα ήθελα να κάνω πράγματα που οι άλλοι ούτε καν θα σκέφτονταν"
+        }
+      }
+    },
+    {
+      "image": "images/source/7718497534007594254/2.jpg"
+    },
+    {
+      "image": "images/source/7718497534007594254/3.jpg"
+    },
+    {
+      "image": "images/source/7718497534007594254/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/guardi-grand-canal-rialto.jpg",
+        "cadre": [
+          0.55,
+          0.52,
+          0.72
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Window seat, coffee, and today's painting on Artura.",
+          "sr": "Mesto kraj prozora, kafa i današnja slika na Arturi.",
+          "hu": "Ablak melletti hely, kávé és a mai festmény az Arturán.",
+          "it": "Posto vicino alla finestra, caffè e il quadro di oggi su Artura.",
+          "pt-BR": "Cantinho na janela, café e a pintura de hoje no Artura.",
+          "ro": "Loc la fereastră, cafea și tabloul de azi pe Artura.",
+          "el": "Θέση στο παράθυρο, καφές και ο σημερινός πίνακας στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7718497534007594254/5.jpg"
+    },
+    {
+      "image": "images/source/7718497534007594254/6.jpg"
+    }
+  ]
+}

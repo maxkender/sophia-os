@@ -168,7 +168,11 @@ affichée.
    Habits ») ; le 13/12 **df-015** (@fit.zone86 « Food Comparison », 201 k ;
    son beurre à « 218 calories » pour 100 g corrigé à 717), **df-016**
    (« Why Your Stomach Expands ») et **df-017** (« Night Habits That Cause
-   Bloating »). Puis la liste de `npm run boite`.
+   Bloating ») ; le 14/12 **df-018** (« Types of Bloating »), **df-019**
+   (« Worst Drinks for Bloating », 34,8 k) et **df-020** (« Hormonal Bloating
+   Signs », 32,5 k). Puis la liste de `npm run boite`.
+   Une zone de `effacer.zones` s'écrit [x, y, largeur, hauteur] (pas x1, y1) :
+   trop haute, elle efface le haut de son illustration (vu sur df-020).
    **Ses posts à 2 slides** (@fit.zone86 « Reasons why you're not losing
    weight » 182 k, « Exercises for a Flat Stomach » 139 k) : avec la slide
    Calyra ils n'en font que 3, sous le minimum de 4 de `npm run livrer` ;

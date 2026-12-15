@@ -1,0 +1,448 @@
+{
+  "id": "df-018",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+    "vues": 40700,
+    "publie_le": "2026-03-22",
+    "accroche": "Types of Bloating (Not All Bloat is the Same)"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+  "titre": {
+    "en": "Types of Bloating (Not All Bloat is the Same)",
+    "sr": "Vrste nadutosti (Nije svaka nadutost ista)",
+    "hu": "A puffadás típusai (Nem minden puffadás egyforma)",
+    "it": "Tipi di gonfiore (Non tutto il gonfiore è uguale)",
+    "pt-BR": "Tipos de inchaço (Nem todo inchaço é igual)",
+    "ro": "Tipuri de balonare (Nu orice balonare e la fel)",
+    "el": "Τύποι φουσκώματος (Δεν είναι όλα τα φουσκώματα ίδια)"
+  },
+  "legendes": {
+    "en": "Understanding your bloating type helps you fix it more effectively.\n\n#bloating #guthealth #flatstomach",
+    "sr": "Kad razumeš kakvu nadutost imaš, lakše je rešavaš.\n\n#nadutost #zdravljecreva #ravanstomak",
+    "hu": "Ha érted, milyen típusú a puffadásod, hatékonyabban kezelheted.\n\n#puffadás #bélegészség #laposhas",
+    "it": "Capire che tipo di gonfiore hai ti aiuta a risolverlo meglio.\n\n#gonfiore #saluteintestinale #panciapiatta",
+    "pt-BR": "Entender seu tipo de inchaço ajuda a resolver de um jeito mais eficaz.\n\n#inchaço #saudeintestinal #barrigachapada",
+    "ro": "Când înțelegi ce tip de balonare ai, o poți rezolva mai ușor.\n\n#balonare #sanatateintestinala #abdomenplat",
+    "el": "Όταν καταλαβαίνεις τι φούσκωμα έχεις, το αντιμετωπίζεις πιο αποτελεσματικά.\n\n#φούσκωμα #υγείαεντέρου #επίπεδηκοιλιά"
+  },
+  "musique": {
+    "titre": "Little Things - Adrián Berenguer",
+    "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+  },
+  "images": {
+    "images/source/7620052972801690901/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+      "slide": 1
+    },
+    "images/source/7620052972801690901/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+      "slide": 2
+    },
+    "images/source/7620052972801690901/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+      "slide": 3
+    },
+    "images/source/7620052972801690901/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+      "slide": 4
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7620052972801690901/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+      "slide": 5
+    },
+    "images/source/7620052972801690901/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7620052972801690901",
+      "slide": 6
+    }
+  },
+  "notes": "Son « Types of Bloating (Not All Bloat is the Same) » (40,7 k vues, 22/03). Ses 6 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices. Un type ajouté au milieu (04, la slide Calyra, le point de df-001) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Ses phrases traduites sans rien ajouter de plus fort ; aucun conseil médical de notre part. 7 langues traduites à la main (14/12).",
+  "slides": [
+    {
+      "image": "images/source/7620052972801690901/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            200,
+            192,
+            680,
+            352
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 207,
+        "bas": 560,
+        "titre": {
+          "en": "Types of Bloating",
+          "sr": "Vrste nadutosti",
+          "hu": "A puffadás típusai",
+          "it": "Tipi di gonfiore",
+          "pt-BR": "Tipos de inchaço",
+          "ro": "Tipuri de balonare",
+          "el": "Τύποι φουσκώματος"
+        },
+        "sous_titre": {
+          "en": "(Not All Bloat is the Same)",
+          "sr": "(Nije svaka nadutost ista)",
+          "hu": "(Nem minden puffadás egyforma)",
+          "it": "(Non tutto il gonfiore è uguale)",
+          "pt-BR": "(Nem todo inchaço é igual)",
+          "ro": "(Nu orice balonare e la fel)",
+          "el": "(Δεν είναι όλα τα φουσκώματα ίδια)"
+        },
+        "mise": {
+          "taille": 128,
+          "largeur": 700,
+          "pas": 0.98,
+          "taille_sous": 52,
+          "largeur_sous": 900,
+          "ecart_sous": 0.5,
+          "sous_une_ligne": true
+        }
+      },
+      "fond": "images/fond/7620052972801690901/1.jpg"
+    },
+    {
+      "image": "images/source/7620052972801690901/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            115,
+            960,
+            519
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 129,
+        "bas": 640,
+        "numero": "01",
+        "titre": {
+          "en": "Food bloating",
+          "sr": "Nadutost od hrane",
+          "hu": "Ételtől puffadás",
+          "it": "Gonfiore da cibo",
+          "pt-BR": "Inchaço por alimentos",
+          "ro": "Balonare de la mâncare",
+          "el": "Φούσκωμα από τροφές"
+        },
+        "phrase": {
+          "en": "Caused by certain foods like beans, dairy, or carbonated drinks.",
+          "sr": "Izazivaju je određene namirnice, poput pasulja, mlečnih proizvoda ili gaziranih pića.",
+          "hu": "Bizonyos ételek okozzák, például a bab, a tejtermékek vagy a szénsavas italok.",
+          "it": "Causato da alcuni cibi, come legumi, latticini o bevande gassate.",
+          "pt-BR": "Causado por certos alimentos, como feijão, laticínios ou bebidas com gás.",
+          "ro": "Provocată de anumite alimente, ca fasolea, lactatele sau băuturile carbogazoase.",
+          "el": "Το προκαλούν ορισμένες τροφές, όπως όσπρια, γαλακτοκομικά ή ανθρακούχα ποτά."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620052972801690901/2.jpg"
+    },
+    {
+      "image": "images/source/7620052972801690901/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            559
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 660,
+        "numero": "02",
+        "titre": {
+          "en": "Gas bloating",
+          "sr": "Nadutost od gasova",
+          "hu": "Gázos puffadás",
+          "it": "Gonfiore da gas",
+          "pt-BR": "Inchaço por gases",
+          "ro": "Balonare cu gaze",
+          "el": "Φούσκωμα από αέρια"
+        },
+        "phrase": {
+          "en": "This happens when air gets trapped in your digestive system, leading to a tight and gassy feeling.",
+          "sr": "Dešava se kad vazduh ostane zarobljen u sistemu za varenje, pa osećaš zategnutost i gasove.",
+          "hu": "Akkor jelentkezik, amikor levegő reked az emésztőrendszeredben, és feszülő, gázos érzést okoz.",
+          "it": "Succede quando l’aria resta intrappolata nell’apparato digerente e la pancia si sente tesa e piena di gas.",
+          "pt-BR": "Acontece quando o ar fica preso no sistema digestivo, dando uma sensação de aperto e gases.",
+          "ro": "Apare când aerul rămâne prins în sistemul digestiv și simți burta încordată și cu gaze.",
+          "el": "Συμβαίνει όταν παγιδεύεται αέρας στο πεπτικό, με αίσθηση σφιξίματος και αερίων."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620052972801690901/3.jpg"
+    },
+    {
+      "image": "images/source/7620052972801690901/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            95,
+            960,
+            611
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 109,
+        "bas": 712,
+        "numero": "03",
+        "titre": {
+          "en": "Constipation bloating",
+          "sr": "Nadutost od zatvora",
+          "hu": "Székrekedéses puffadás",
+          "it": "Gonfiore da stitichezza",
+          "pt-BR": "Inchaço por prisão de ventre",
+          "ro": "Balonare de la constipație",
+          "el": "Φούσκωμα από δυσκοιλιότητα"
+        },
+        "phrase": {
+          "en": "This happens when digestion slows down, causing buildup in the gut and a heavy, full feeling.",
+          "sr": "Dešava se kad se varenje uspori, pa se sadržaj nakuplja u crevima i osećaš težinu.",
+          "hu": "Akkor jelentkezik, amikor lelassul az emésztés, és nehéz, teli érzést okoz.",
+          "it": "Succede quando la digestione rallenta, con accumulo nell’intestino e una sensazione di pesantezza.",
+          "pt-BR": "Acontece quando a digestão fica lenta, causando acúmulo no intestino e sensação de peso.",
+          "ro": "Apare când digestia încetinește și simți greutate și plinătate.",
+          "el": "Συμβαίνει όταν η πέψη επιβραδύνεται, με αίσθηση βάρους και φουσκώματος."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620052972801690901/4.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 760,
+        "numero": "04",
+        "titre": {
+          "en": "Bloated after carb-heavy meals",
+          "sr": "Nadutost posle mnogo ugljenih hidrata",
+          "hu": "Puffadás szénhidrátdús étkezés után",
+          "it": "Gonfiore dopo pasti ricchi di carboidrati",
+          "pt-BR": "Inchaço depois de muito carboidrato",
+          "ro": "Balonare după mese bogate în carbohidrați",
+          "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 880,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "calyra": {
+        "x": 160,
+        "y": 830,
+        "largeur": 760,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7620052972801690901/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            610
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 712,
+        "numero": "05",
+        "titre": {
+          "en": "Hormonal bloating",
+          "sr": "Hormonska nadutost",
+          "hu": "Hormonális puffadás",
+          "it": "Gonfiore ormonale",
+          "pt-BR": "Inchaço hormonal",
+          "ro": "Balonare hormonală",
+          "el": "Ορμονικό φούσκωμα"
+        },
+        "phrase": {
+          "en": "This is common before or during your period due to changes in hormone levels.",
+          "sr": "Česta je pre ili tokom menstruacije zbog promena u nivou hormona.",
+          "hu": "Gyakori menstruáció előtt vagy alatt a hormonszint változása miatt.",
+          "it": "È comune prima o durante il ciclo, per i cambiamenti ormonali.",
+          "pt-BR": "É comum antes ou durante a menstruação, por causa das mudanças hormonais.",
+          "ro": "E frecventă înainte sau în timpul menstruației, din cauza schimbărilor hormonale.",
+          "el": "Είναι συχνό πριν ή κατά την περίοδο, λόγω αλλαγών στις ορμόνες."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620052972801690901/5.jpg"
+    },
+    {
+      "image": "images/source/7620052972801690901/6.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            666
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 768,
+        "numero": "06",
+        "titre": {
+          "en": "Stress bloating",
+          "sr": "Nadutost od stresa",
+          "hu": "Stressz okozta puffadás",
+          "it": "Gonfiore da stress",
+          "pt-BR": "Inchaço por estresse",
+          "ro": "Balonare de la stres",
+          "el": "Φούσκωμα από άγχος"
+        },
+        "phrase": {
+          "en": "High stress levels can slow down digestion and increase gut sensitivity, which can lead to bloating.",
+          "sr": "Mnogo stresa može da uspori varenje i učini creva osetljivijim, što može da dovede do nadutosti.",
+          "hu": "A sok stressz lelassíthatja az emésztést és érzékenyebbé teheti a beleket, ami puffadáshoz vezethet.",
+          "it": "Molto stress può rallentare la digestione e rendere l’intestino più sensibile, causando gonfiore.",
+          "pt-BR": "Muito estresse pode deixar a digestão lenta e o intestino mais sensível, o que pode causar inchaço.",
+          "ro": "Stresul mare poate încetini digestia și crește sensibilitatea intestinului, ceea ce poate duce la balonare.",
+          "el": "Το πολύ άγχος μπορεί να επιβραδύνει την πέψη και να κάνει το έντερο πιο ευαίσθητο, προκαλώντας φούσκωμα."
+        },
+        "mise": {
+          "taille_phrase": 48,
+          "largeur_phrase": 780,
+          "pas_phrase": 72,
+          "largeur_titre": 880
+        }
+      },
+      "fond": "images/fond/7620052972801690901/6.jpg"
+    }
+  ]
+}

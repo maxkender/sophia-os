@@ -1,0 +1,1406 @@
+{
+ "id": "pa-035",
+ "format": "remake",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+  "vues": 40300,
+  "publie_le": "2026-10-14",
+  "accroche": "Once I understood THIS, my ABS finally started to show"
+ },
+ "titre": {
+  "fr": "Quand j’ai compris ÇA, mes ABDOS ont enfin commencé à se voir",
+  "en": "Once I understood THIS, my ABS finally started to show",
+  "hu": "Amikor EZT megértettem, végre kezdett látszani a HASIZMOM",
+  "sr": "Kad sam shvatila OVO, TRBUŠNJACI su konačno počeli da se vide",
+  "it": "Quando ho capito QUESTO, i miei ADDOMINALI hanno finalmente iniziato a vedersi",
+  "ro": "Când am înțeles ASTA, ABDOMENUL a început în sfârșit să se vadă",
+  "pt-BR": "Quando eu entendi ISSO, meu ABDÔMEN finalmente começou a aparecer"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance abdos 🔥\n\n#abdos #muscu #gymgirl #ventreplat #pourtoi",
+  "en": "save it for your next ab day 🔥\n\n#absworkout #gymgirls #gymtok #gymtips #gymgirl",
+  "hu": "mentsd el a következő hasizomedzésedre 🔥\n\n#hasizom #edzés #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening stomaka 🔥\n\n#trbušnjaci #trening #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento addominali 🔥\n\n#addominali #palestra #gymgirl #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de abdomen 🔥\n\n#abdomen #sala #gymgirl #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de abdômen 🔥\n\n#abdomen #academia #gymgirl #fitness #fyp"
+ },
+ "musique": {
+  "titre": "Off The Leash! - Slowed",
+  "url": "https://www.tiktok.com/music/off-the-leash-slowed-7320635943757514753"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « Once I understood THIS, my ABS finally started to show » (40 k vues, 2,1 k enregistrements, 14/10/2026). SANS IA : ses 6 premières slides au pixel près ; ses textes blancs sur photo retirés par retouche FSR (npm run fond), ses textes sur fond noir effacés (`uni`), tous réécrits dans les 7 langues (TikTok Sans, son détouré ; Google Sans Flex OFL pour ses pages noires) ; ses autocollants d’abdos et ses puces gardés ; les marques floutées (haltères, disque, bouteille). Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 5e, au milieu, dans son style noir : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7696664640155045133/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+   "slide": 1
+  },
+  "images/source/7696664640155045133/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+   "slide": 2
+  },
+  "images/source/7696664640155045133/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+   "slide": 3
+  },
+  "images/source/7696664640155045133/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+   "slide": 4
+  },
+  "images/source/7696664640155045133/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+   "slide": 5
+  },
+  "images/source/7696664640155045133/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696664640155045133",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7696664640155045133/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      170,
+      790,
+      740,
+      230
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      488,
+      1120,
+      105,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      116,
+      1160,
+      78,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      478,
+      1204,
+      92,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      68,
+      1254,
+      104,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7696664640155045133/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      978,
+      468,
+      75,
+      115
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      125,
+      505,
+      50,
+      70
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      190,
+      780,
+      700,
+      250
+     ],
+     "taille": 60
+    },
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      496,
+      1118,
+      300,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche"
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      0,
+      1158,
+      188,
+      46
+     ],
+     "taille": 33,
+     "align": "droite"
+    },
+    {
+     "id": "d",
+     "type": "couverture",
+     "box": [
+      486,
+      1202,
+      300,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche"
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      0,
+      1252,
+      168,
+      46
+     ],
+     "taille": 33,
+     "align": "droite"
+    }
+   ],
+   "fr": {
+    "q": "Quand j’ai compris ÇA, mes ABDOS ont enfin commencé à se voir",
+    "u": "Haut",
+    "s": "Côtés",
+    "d": "Profonds",
+    "w": "Bas"
+   },
+   "en": {
+    "q": "Once I understood THIS,\nmy ABS finally started\nto show",
+    "u": "Upper",
+    "s": "Side",
+    "d": "Deep",
+    "w": "Lower"
+   },
+   "hu": {
+    "q": "Amikor EZT megértettem, végre kezdett látszani a HASIZMOM",
+    "u": "Felső",
+    "s": "Oldalsó",
+    "d": "Mély",
+    "w": "Alsó"
+   },
+   "sr": {
+    "q": "Kad sam shvatila OVO, TRBUŠNJACI su konačno počeli da se vide",
+    "u": "Gornji",
+    "s": "Bočni",
+    "d": "Duboki",
+    "w": "Donji"
+   },
+   "it": {
+    "q": "Quando ho capito QUESTO, i miei ADDOMINALI hanno finalmente iniziato a vedersi",
+    "u": "Alti",
+    "s": "Laterali",
+    "d": "Profondi",
+    "w": "Bassi"
+   },
+   "ro": {
+    "q": "Când am înțeles ASTA, ABDOMENUL a început în sfârșit să se vadă",
+    "u": "Superiori",
+    "s": "Laterali",
+    "d": "Profunzi",
+    "w": "Inferiori"
+   },
+   "pt-BR": {
+    "q": "Quando eu entendi ISSO, meu ABDÔMEN finalmente começou a aparecer",
+    "u": "Superior",
+    "s": "Laterais",
+    "d": "Profundo",
+    "w": "Inferior"
+   }
+  },
+  {
+   "image": "images/source/7696664640155045133/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      140,
+      385,
+      810,
+      235
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      205,
+      1022,
+      285,
+      74
+     ],
+     "seuil": 238,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      585,
+      1022,
+      280,
+      70
+     ],
+     "seuil": 238,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      235,
+      1502,
+      250,
+      76
+     ],
+     "seuil": 238,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      650,
+      1496,
+      150,
+      76
+     ],
+     "seuil": 238,
+     "dilate": 6
+    }
+   ],
+   "retouche": "images/retouche/7696664640155045133/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      270,
+      80,
+      80,
+      120
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      370,
+      50,
+      80,
+      90
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      50,
+      90,
+      100,
+      90
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      790,
+      60,
+      100,
+      90
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      850,
+      0,
+      90,
+      70
+     ]
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      0,
+      190,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      95,
+      640,
+      200,
+      60
+     ]
+    },
+    {
+     "id": "f7",
+     "type": "flou",
+     "box": [
+      100,
+      730,
+      90,
+      40
+     ]
+    },
+    {
+     "id": "f8",
+     "type": "flou",
+     "box": [
+      585,
+      610,
+      105,
+      50
+     ]
+    },
+    {
+     "id": "f9",
+     "type": "flou",
+     "box": [
+      460,
+      590,
+      80,
+      90
+     ]
+    },
+    {
+     "id": "f10",
+     "type": "flou",
+     "box": [
+      830,
+      540,
+      120,
+      80
+     ]
+    },
+    {
+     "id": "f11",
+     "type": "flou",
+     "box": [
+      990,
+      510,
+      90,
+      90
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "flou",
+     "box": [
+      105,
+      1270,
+      150,
+      190
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      150,
+      375,
+      780,
+      250
+     ],
+     "taille": 58
+    },
+    {
+     "id": "a",
+     "type": "titre",
+     "box": [
+      170,
+      1020,
+      360,
+      80
+     ],
+     "taille": 50,
+     "contour": true,
+     "couleur": "#FFFFFF",
+     "police": "gras",
+     "espace": -0.02
+    },
+    {
+     "id": "b",
+     "type": "titre",
+     "box": [
+      555,
+      1020,
+      340,
+      80
+     ],
+     "taille": 50,
+     "contour": true,
+     "couleur": "#FFFFFF",
+     "police": "gras",
+     "espace": -0.02
+    },
+    {
+     "id": "c",
+     "type": "titre",
+     "box": [
+      180,
+      1500,
+      360,
+      80
+     ],
+     "taille": 50,
+     "contour": true,
+     "couleur": "#FFFFFF",
+     "police": "gras",
+     "espace": -0.02
+    },
+    {
+     "id": "d",
+     "type": "titre",
+     "box": [
+      560,
+      1494,
+      330,
+      80
+     ],
+     "taille": 50,
+     "contour": true,
+     "couleur": "#FFFFFF",
+     "police": "gras",
+     "espace": -0.02
+    }
+   ],
+   "fr": {
+    "q": "Pour avoir une sangle solide, tu dois entraîner les 4 parties de tes abdos",
+    "a": "Abdos hauts",
+    "b": "Abdos bas",
+    "c": "Obliques",
+    "d": "Profonds"
+   },
+   "en": {
+    "q": "To have a strong core,\nyou need to train all 4 parts\nof your abs",
+    "a": "Upper abs",
+    "b": "Lower abs",
+    "c": "Obliques",
+    "d": "Deep"
+   },
+   "hu": {
+    "q": "Az erős törzshöz a hasizmod mind a 4 részét edzened kell",
+    "a": "Felső has",
+    "b": "Alsó has",
+    "c": "Ferdék",
+    "d": "Mély"
+   },
+   "sr": {
+    "q": "Za jak trup moraš da treniraš sva 4 dela trbušnjaka",
+    "a": "Gornji",
+    "b": "Donji",
+    "c": "Kosi",
+    "d": "Duboki"
+   },
+   "it": {
+    "q": "Per avere un core forte, devi allenare tutte e 4 le parti degli addominali",
+    "a": "Alti",
+    "b": "Bassi",
+    "c": "Obliqui",
+    "d": "Profondi"
+   },
+   "ro": {
+    "q": "Ca să ai un abdomen puternic, trebuie să antrenezi toate cele 4 părți",
+    "a": "Superiori",
+    "b": "Inferiori",
+    "c": "Oblici",
+    "d": "Profunzi"
+   },
+   "pt-BR": {
+    "q": "Para ter um core forte, você precisa treinar as 4 partes do abdômen",
+    "a": "Superior",
+    "b": "Inferior",
+    "c": "Oblíquos",
+    "d": "Profundo"
+   }
+  },
+  {
+   "image": "images/source/7696664640155045133/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      60,
+      346,
+      960,
+      128
+     ],
+     "taille": 112,
+     "police": "gsans",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni"
+    },
+    {
+     "id": "i0",
+     "type": "titre",
+     "box": [
+      278,
+      1126,
+      782,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "titre",
+     "box": [
+      278,
+      1204,
+      782,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "titre",
+     "box": [
+      278,
+      1285,
+      782,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "titre",
+     "box": [
+      278,
+      1364,
+      782,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "titre",
+     "box": [
+      278,
+      1444,
+      782,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "Abdos hauts",
+    "i0": "Crunchs",
+    "i1": "Crunch sur banc décliné",
+    "i2": "Crunch à la poulie",
+    "i3": "Relevés de genoux suspendue",
+    "i4": "Chaise romaine"
+   },
+   "en": {
+    "h": "Upper Abs",
+    "i0": "Crunches",
+    "i1": "Decline bench crunch",
+    "i2": "Cable crunch",
+    "i3": "Hanging knee raises",
+    "i4": "Captain’s chair"
+   },
+   "hu": {
+    "h": "Felső has",
+    "i0": "Hasprés",
+    "i1": "Hasprés lejtős padon",
+    "i2": "Kábeles hasprés",
+    "i3": "Függő térdemelés",
+    "i4": "Térdemelés támaszban"
+   },
+   "sr": {
+    "h": "Gornji trbušnjaci",
+    "i0": "Krančevi",
+    "i1": "Krančevi na kosoj klupi",
+    "i2": "Krančevi na sajli",
+    "i3": "Podizanje kolena u visu",
+    "i4": "Kapetanska stolica"
+   },
+   "it": {
+    "h": "Addominali alti",
+    "i0": "Crunch",
+    "i1": "Crunch su panca declinata",
+    "i2": "Crunch al cavo",
+    "i3": "Ginocchia al petto alla sbarra",
+    "i4": "Sedia del capitano"
+   },
+   "ro": {
+    "h": "Abdomen superior",
+    "i0": "Crunch-uri",
+    "i1": "Crunch pe banca declinată",
+    "i2": "Crunch la cablu",
+    "i3": "Genunchi la piept la bară",
+    "i4": "Scaunul căpitanului"
+   },
+   "pt-BR": {
+    "h": "Abdômen superior",
+    "i0": "Abdominal",
+    "i1": "Abdominal no banco declinado",
+    "i2": "Abdominal na polia",
+    "i3": "Elevação de joelhos na barra",
+    "i4": "Cadeira do capitão"
+   }
+  },
+  {
+   "image": "images/source/7696664640155045133/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      60,
+      348,
+      960,
+      128
+     ],
+     "taille": 112,
+     "police": "gsans",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni"
+    },
+    {
+     "id": "i0",
+     "type": "titre",
+     "box": [
+      280,
+      1083,
+      780,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "titre",
+     "box": [
+      280,
+      1159,
+      780,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "titre",
+     "box": [
+      280,
+      1235,
+      780,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "titre",
+     "box": [
+      280,
+      1312,
+      780,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "titre",
+     "box": [
+      280,
+      1386,
+      780,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "Abdos bas",
+    "i0": "Crunchs inversés",
+    "i1": "Relevés de jambes",
+    "i2": "Relevés de jambes suspendue",
+    "i3": "Relevés sur banc décliné",
+    "i4": "Crunch à la poulie (à genoux)"
+   },
+   "en": {
+    "h": "Lower Abs",
+    "i0": "Reverse crunches",
+    "i1": "Leg raises",
+    "i2": "Hanging leg raises",
+    "i3": "Decline leg raises",
+    "i4": "Cable crunch (kneeling)"
+   },
+   "hu": {
+    "h": "Alsó has",
+    "i0": "Fordított hasprés",
+    "i1": "Lábemelés",
+    "i2": "Függő lábemelés",
+    "i3": "Lábemelés lejtős padon",
+    "i4": "Kábeles hasprés (térdelve)"
+   },
+   "sr": {
+    "h": "Donji trbušnjaci",
+    "i0": "Obrnuti krančevi",
+    "i1": "Podizanje nogu",
+    "i2": "Podizanje nogu u visu",
+    "i3": "Podizanje nogu na kosoj klupi",
+    "i4": "Krančevi na sajli (klečeći)"
+   },
+   "it": {
+    "h": "Addominali bassi",
+    "i0": "Crunch inversi",
+    "i1": "Sollevamento gambe",
+    "i2": "Gambe alla sbarra",
+    "i3": "Gambe su panca declinata",
+    "i4": "Crunch al cavo (in ginocchio)"
+   },
+   "ro": {
+    "h": "Abdomen inferior",
+    "i0": "Crunch invers",
+    "i1": "Ridicări de picioare",
+    "i2": "Picioare la bară",
+    "i3": "Picioare pe banca declinată",
+    "i4": "Crunch la cablu (în genunchi)"
+   },
+   "pt-BR": {
+    "h": "Abdômen inferior",
+    "i0": "Abdominal invertido",
+    "i1": "Elevação de pernas",
+    "i2": "Elevação de pernas na barra",
+    "i3": "Elevação no banco declinado",
+    "i4": "Abdominal na polia (ajoelhada)"
+   }
+  },
+  {
+   "fond": "#000000",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7696664640155045133/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      60,
+      330,
+      960,
+      128
+     ],
+     "taille": 112,
+     "police": "gsans",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni"
+    },
+    {
+     "id": "i0",
+     "type": "titre",
+     "box": [
+      286,
+      1052,
+      774,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "titre",
+     "box": [
+      286,
+      1134,
+      774,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "titre",
+     "box": [
+      286,
+      1213,
+      774,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "titre",
+     "box": [
+      286,
+      1294,
+      774,
+      152
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "titre",
+     "box": [
+      286,
+      1445,
+      774,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "Obliques",
+    "i0": "Russian twists",
+    "i1": "Woodchoppers à la poulie",
+    "i2": "Gainage latéral",
+    "i3": "Relevés de genoux suspendue\n(sur le côté)",
+    "i4": "Crunchs vélo"
+   },
+   "en": {
+    "h": "Obliques",
+    "i0": "Russian twists",
+    "i1": "Cable woodchoppers",
+    "i2": "Side planks",
+    "i3": "Hanging knee raises\n(to the side)",
+    "i4": "Bicycle crunches"
+   },
+   "hu": {
+    "h": "Ferde hasizom",
+    "i0": "Orosz csavarás",
+    "i1": "Kábeles favágás",
+    "i2": "Oldalplank",
+    "i3": "Függő térdemelés\n(oldalra)",
+    "i4": "Bicikliző hasprés"
+   },
+   "sr": {
+    "h": "Kosi mišići",
+    "i0": "Ruski tvist",
+    "i1": "Drvoseča na sajli",
+    "i2": "Bočni plank",
+    "i3": "Podizanje kolena u visu\n(u stranu)",
+    "i4": "Bicikl krančevi"
+   },
+   "it": {
+    "h": "Obliqui",
+    "i0": "Russian twist",
+    "i1": "Woodchopper al cavo",
+    "i2": "Plank laterale",
+    "i3": "Ginocchia alla sbarra\n(di lato)",
+    "i4": "Crunch a bicicletta"
+   },
+   "ro": {
+    "h": "Oblici",
+    "i0": "Russian twists",
+    "i1": "Woodchopper la cablu",
+    "i2": "Planșă laterală",
+    "i3": "Genunchi la piept la bară\n(în lateral)",
+    "i4": "Crunch bicicletă"
+   },
+   "pt-BR": {
+    "h": "Oblíquos",
+    "i0": "Russian twist",
+    "i1": "Lenhador na polia",
+    "i2": "Prancha lateral",
+    "i3": "Joelhos na barra\n(para o lado)",
+    "i4": "Abdominal bicicleta"
+   }
+  },
+  {
+   "image": "images/source/7696664640155045133/6.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "titre",
+     "box": [
+      60,
+      339,
+      960,
+      128
+     ],
+     "taille": 112,
+     "police": "gsans",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni"
+    },
+    {
+     "id": "i0",
+     "type": "titre",
+     "box": [
+      271,
+      1094,
+      789,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i1",
+     "type": "titre",
+     "box": [
+      271,
+      1170,
+      789,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "titre",
+     "box": [
+      271,
+      1249,
+      789,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "titre",
+     "box": [
+      271,
+      1327,
+      789,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "titre",
+     "box": [
+      271,
+      1405,
+      789,
+      74
+     ],
+     "taille": 60,
+     "police": "gsans",
+     "espace": 0,
+     "pas": 1.2,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h": "Abdos profonds",
+    "i0": "Vacuum (tenues)",
+    "i1": "Dead bugs",
+    "i2": "Gainage (tenues longues)",
+    "i3": "Hollow body (tenues)",
+    "i4": "Mountain climbers (lents)"
+   },
+   "en": {
+    "h": "Deep Abs",
+    "i0": "Vacuum holds",
+    "i1": "Dead bugs",
+    "i2": "Plank (long holds)",
+    "i3": "Hollow body holds",
+    "i4": "Mountain climbers (slow)"
+   },
+   "hu": {
+    "h": "Mély hasizom",
+    "i0": "Vákuum tartás",
+    "i1": "Dead bug",
+    "i2": "Plank (hosszú tartás)",
+    "i3": "Hollow body tartás",
+    "i4": "Hegymászó (lassan)"
+   },
+   "sr": {
+    "h": "Duboki trbušnjaci",
+    "i0": "Vakuum zadržavanje",
+    "i1": "Dead bug",
+    "i2": "Plank (dugo zadržavanje)",
+    "i3": "Hollow body zadržavanje",
+    "i4": "Planinari (sporo)"
+   },
+   "it": {
+    "h": "Addominali profondi",
+    "i0": "Vacuum addominale",
+    "i1": "Dead bug",
+    "i2": "Plank (tenute lunghe)",
+    "i3": "Hollow body hold",
+    "i4": "Mountain climber (lenti)"
+   },
+   "ro": {
+    "h": "Abdomen profund",
+    "i0": "Vacuum abdominal",
+    "i1": "Dead bugs",
+    "i2": "Planșă (menținere lungă)",
+    "i3": "Hollow body hold",
+    "i4": "Mountain climbers (lent)"
+   },
+   "pt-BR": {
+    "h": "Abdômen profundo",
+    "i0": "Vácuo abdominal",
+    "i1": "Dead bug",
+    "i2": "Prancha (isometria longa)",
+    "i3": "Hollow body",
+    "i4": "Escalador (lento)"
+   }
+  }
+ ]
+}

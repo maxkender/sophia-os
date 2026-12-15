@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import type { EvenementEtape, EtapeNettoyageId } from "@/features/moteur/nettoyageEtapes";
 
 const LABEL_KEY: Record<EtapeNettoyageId, string> = {
+  kontext_rapide: "nettoyageEtapes.kontextRapide",
   text_removal: "nettoyageEtapes.textRemoval",
   replicate_text_removal: "nettoyageEtapes.replicateTextRemoval",
   effaceur_lama: "nettoyageEtapes.effaceurLama",

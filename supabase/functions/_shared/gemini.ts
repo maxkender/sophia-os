@@ -6,7 +6,9 @@ import { construirePromptModelePlacement, estModelePlacement, lireReponseModeleP
 import { messageErreur } from "./supabase.ts";
 import { dimensionsImage, effacerTexte, type Zone } from "./inpaint.ts";
 import { nettoyerViaFalTextRemoval } from "./fal_text_removal.ts";
-import { nettoyerViaReplicateTextRemoval } from "./replicate_text_removal.ts";
+import { nettoyerViaReplicateTextRemoval, type ReplicateProgress } from "./replicate_text_removal.ts";
+import { nettoyerViaKontextRapide } from "./kontext_rapide.ts";
+import { ecartJpeg, SEUIL_ECART_KONTEXT } from "./ecart_images.ts";
 import { type CheminNettoyage, cheminsPourEssai } from "./chemins_nettoyage.ts";
 import { CONSIGNE_VERIF_TEXTE, CONSIGNE_VERIF_TEXTE_COMPAREE, lireVerdictTexte, MODELES_VERIF_TEXTE, type VerdictTexte } from "./verif_texte.ts";
 import { upscaleViaSeedVr } from "./fal_seedvr_upscale.ts";
@@ -1002,12 +1004,13 @@ async function luminanceMoyenne(bytes: Uint8Array): Promise<number | null> {
 }
 
 /** Moteur effectivement utilisé pour un nettoyage réussi. */
-export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama";
+export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama" | "kontext_rapide";
 
 export type ProviderNettoyage = "fal" | "replicate";
 
 /** Identifiants d'étapes exposés au front (timeline de chargement). */
 export type EtapeNettoyageId =
+  | "kontext_rapide"
   | "text_removal"
   | "replicate_text_removal"
   | "effaceur_lama"
@@ -1190,7 +1193,11 @@ async function nettoyerViaEffaceur(
   return resultat;
 }
 
-async function lireProviderPrincipal(): Promise<ProviderNettoyage> {
+/**
+ * Le réglage `nettoyage` : qui passe en premier (Fal ou Replicate), et Kontext rapide en tête du premier essai
+ * d'import (14/12 ; `kontext_rapide: false` le coupe, absent = actif).
+ */
+async function lireReglageNettoyage(): Promise<{ principal: ProviderNettoyage; kontext: boolean }> {
   try {
     const sb = serviceClient();
     const { data } = await sb
@@ -1198,16 +1205,18 @@ async function lireProviderPrincipal(): Promise<ProviderNettoyage> {
       .select("valeur")
       .eq("cle", "nettoyage")
       .maybeSingle();
-    const v = (data?.valeur ?? {}) as { provider_principal?: string };
-    return v.provider_principal === "replicate" ? "replicate" : "fal";
+    const v = (data?.valeur ?? {}) as { provider_principal?: string; kontext_rapide?: unknown };
+    return { principal: v.provider_principal === "replicate" ? "replicate" : "fal", kontext: v.kontext_rapide !== false };
   } catch {
-    return "fal";
+    return { principal: "fal", kontext: true };
   }
 }
 
 /**
  * Nettoyage : Fal + Replicate (ordre configurable via réglage `nettoyage`),
  * optionnellement SeedVR (import), puis retrait Content Credentials (C2PA).
+ * 14/12 : à l'import, le premier essai passe d'abord par Kontext rapide (≈ 0,01 $ l'image au lieu de 0,04 $), gardé
+ * seulement si son image reste proche de l'original (écart ≤ 25 sur 255, ecart_images.ts).
  *
  * `onEtape` permet au front de tracer le déroulé en direct (stream NDJSON).
  */
@@ -1222,11 +1231,29 @@ export async function cleanImage(
     await onEtape?.(e);
   };
 
-  const premier = await lireProviderPrincipal();
-  const chaine: CheminNettoyage[] = opts?.chemins?.length ? opts.chemins : cheminsPourEssai(premier, opts?.essai);
+  const { principal: premier, kontext } = await lireReglageNettoyage();
+  const chaine: CheminNettoyage[] = opts?.chemins?.length
+    ? opts.chemins
+    : cheminsPourEssai(premier, opts?.essai, undefined, kontext);
   // L'original, pour que le contrôle ne compte que la légende ajoutée (pas le texte de la scène).
   const original: Part | null = opts?.verifierTexte ? await fetchImageAsInline(imageUrl).catch(() => null) : null;
-  const NOMS: Record<CheminNettoyage, string> = { fal: "Fal", replicate: "Replicate", effaceur: "Effaceur (Gemini + LaMa)" };
+  const NOMS: Record<CheminNettoyage, string> = {
+    kontext: "Kontext rapide",
+    fal: "Fal",
+    replicate: "Replicate",
+    effaceur: "Effaceur (Gemini + LaMa)",
+  };
+  // Les octets de l'original, lus une fois, pour le contrôle « même image » de Kontext rapide.
+  let octetsOriginal: Promise<Uint8Array | null> | null = null;
+  const ecartAvecOriginal = async (resultat: string): Promise<number | null> => {
+    octetsOriginal ??= (async () => {
+      const enLigne = original?.inline_data?.data;
+      if (enLigne) return octetsDepuisBase64(enLigne);
+      return await downloadImage(imageUrl).catch(() => null);
+    })();
+    const octets = await octetsOriginal;
+    return octets ? ecartJpeg(octets, octetsDepuisBase64(resultat)) : null;
+  };
 
   let base64: string | null = null;
   let moteur: MoteurNettoyage | null = null;
@@ -1237,8 +1264,13 @@ export async function cleanImage(
     const rang = i + 1;
     const estPremier = i === 0;
     const autre = chaine[i + 1] ? NOMS[chaine[i + 1]!] : "aucun";
-    const etapeId: EtapeNettoyageId =
-      provider === "fal" ? "text_removal" : provider === "replicate" ? "replicate_text_removal" : "effaceur_lama";
+    const etapeId: EtapeNettoyageId = provider === "kontext"
+      ? "kontext_rapide"
+      : provider === "fal"
+      ? "text_removal"
+      : provider === "replicate"
+      ? "replicate_text_removal"
+      : "effaceur_lama";
     const nom = NOMS[provider];
 
     if (base64) {
@@ -1259,6 +1291,20 @@ export async function cleanImage(
     });
 
     let polls = 0;
+    // Suivi d'une prédiction Replicate (text-removal ou Kontext rapide).
+    const suiviReplicate: ReplicateProgress = async (p) => {
+      if (typeof p.polls === "number") polls = p.polls;
+      const prefixe = `${rang === 1 ? "①" : "②"} ${nom}`;
+      if (p.phase === "submit") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: submit (${p.detail ?? "ok"})` });
+      } else if (p.phase === "poll") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: poll #${p.polls} statut=${p.statut ?? "?"}` });
+      } else if (p.phase === "result") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: succeeded après ${polls} polls — fetch` });
+      } else if (p.phase === "download") {
+        await emit({ etape: etapeId, statut: "encours", detail: `${prefixe}: téléchargement résultat` });
+      }
+    };
     try {
       const resultat =
         provider === "effaceur"
@@ -1294,40 +1340,28 @@ export async function cleanImage(
                 });
               }
             })
-          : await nettoyerViaReplicateTextRemoval(imageUrl, async (p) => {
-              if (typeof p.polls === "number") polls = p.polls;
-              if (p.phase === "submit") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: submit (${p.detail ?? "ok"})`,
-                });
-              } else if (p.phase === "poll") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: poll #${p.polls} statut=${p.statut ?? "?"}`,
-                });
-              } else if (p.phase === "result") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: succeeded après ${polls} polls — fetch`,
-                });
-              } else if (p.phase === "download") {
-                await emit({
-                  etape: etapeId,
-                  statut: "encours",
-                  detail: `${rang === 1 ? "①" : "②"} ${nom}: téléchargement résultat`,
-                });
-              }
-            });
+          : provider === "kontext"
+          ? await nettoyerViaKontextRapide(imageUrl, suiviReplicate)
+          : await nettoyerViaReplicateTextRemoval(imageUrl, suiviReplicate);
 
       const degeneree = resultat ? await sembleDegeneree(resultat) : false;
-      const verdict = resultat && !degeneree && opts?.verifierTexte
+      // Kontext rapide redessine toute l'image : trop loin de l'original (recadrée, agrandie, fond repeint, photo
+      // inventée), elle n'est pas gardée et le moteur suivant prend la main. Écart illisible : pas gardée non plus.
+      const ecart = resultat && !degeneree && provider === "kontext" ? await ecartAvecOriginal(resultat) : undefined;
+      const tropLoin = ecart !== undefined && (ecart === null || ecart > SEUIL_ECART_KONTEXT);
+      const verdict = resultat && !degeneree && !tropLoin && opts?.verifierTexte
         ? await texteRestant(resultat, mimeDepuisBase64(resultat, "image/png").mime, original)
         : null;
-      if (verdict?.reste) {
+      if (tropLoin) {
+        const mesure = ecart === null
+          ? "écart avec l'original illisible"
+          : `écart ${ecart.toFixed(1)} sur 255 avec l'original (seuil ${SEUIL_ECART_KONTEXT})`;
+        await emit({
+          etape: etapeId,
+          statut: "echec",
+          detail: `${rang === 1 ? "①" : "②"} ${nom}: ${mesure}${chaine[i + 1] ? ` → ${autre}` : ""}`,
+        });
+      } else if (verdict?.reste) {
         await emit({
           etape: etapeId,
           statut: "echec",
@@ -1335,11 +1369,17 @@ export async function cleanImage(
         });
       } else if (resultat && !degeneree) {
         base64 = resultat;
-        moteur = etapeId === "text_removal" ? "text_removal" : etapeId === "replicate_text_removal" ? "replicate_text_removal" : "effaceur_lama";
+        moteur = etapeId === "text_removal"
+          ? "text_removal"
+          : etapeId === "replicate_text_removal"
+          ? "replicate_text_removal"
+          : etapeId === "kontext_rapide"
+          ? "kontext_rapide"
+          : "effaceur_lama";
         await emit({
           etape: etapeId,
           statut: "ok",
-          detail: `${rang === 1 ? "①" : "②"} ${nom} OK (${polls} polls)`,
+          detail: `${rang === 1 ? "①" : "②"} ${nom} OK (${polls} polls${typeof ecart === "number" ? `, écart ${ecart.toFixed(1)}` : ""})`,
         });
       } else if (resultat) {
         await emit({

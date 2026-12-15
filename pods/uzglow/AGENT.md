@@ -46,7 +46,16 @@ genre "track your macros" »
   « Aralık 2026 », uz-006 : fait depuis les fichiers OFL de Fontsource,
   latin + latin-ext fusionnés) ; `spartan`, League Spartan 500 (son encadré
   gris) ; `times` et `arimogras`, Tinos et Arimo Bold (la page d'article
-  qu'elle cite). Mesure l'encre : si la sienne est plus noire de 10 % que la
+  qu'elle cite) ; uz-007 : `figtree` (Figtree 700, sa capture de tweet),
+  `poppins5` / `poppins4` (ses fiches « KİLO ALMAK İÇİN »), `dejavugras`
+  (DejaVu Serif Bold, ses fiches grises), `garamond` / `garamondgras` (EB
+  Garamond 500 et 600, sa page d'article), `didone` (Noto Serif Display, son
+  titre d'article). Les blocs prennent aussi `couleur` (son gris #363232),
+  `contour` + `epaisseur` + `espacement` (son texte TikTok blanc cerclé de
+  noir) et `retrait` (ses puces à retrait suspendu ; une ligne de suite
+  commence par une tabulation). Une police Fontsource fusionnée (latin +
+  latin-ext) peut se casser (Poppins : les « E » sortaient en « L ») : prends
+  d'abord le fichier complet d'un autre podz. Mesure l'encre : si la sienne est plus noire de 10 % que la
   nôtre, prends la graisse au-dessus. Une police inconnue : essaie celles des autres podz
   (`pods/*/polices/`) et garde celle qui recouvre le mieux ses lettres, à
   l'œil sur un calque (ses lettres en rouge, les nôtres en bleu).
@@ -174,8 +183,15 @@ sortie affichée.
    @selfbybella, @bloggerliik…), des pages de texte denses, des marques en
    gros plan (Elseve, NYX, Huda Beauty, La Roche-Posay). L'atelier ne les
    refait pas encore au niveau : passe au suivant et dis-le. Au 13/12, ses
-   récents sont tous faits : attends ses nouveaux posts (relevé du lundi et
-   du jeudi).
+   récents sont tous faits. **Depuis le 14/12, refais TOUS les posts de la
+   boîte, dans l'ordre, compilations comprises** (`pods/ROUTINE.md`, Adrien
+   09/12) : marques floutées, @ d'autres comptes retirés, formats nouveaux
+   ajoutés à l'atelier. **uz-007** (« bu yaz için ; glowup », 2,1 M, 13
+   slides) déposé le 14/12 : ses deux fiches de collation retirées, car
+   `livrer` plafonne à 12 slides avec la slide Calyra. Suivant : 1,3 M
+   (7495429608196623623, 11 slides de produits de marque, la carte
+   @selfgrowthblog, une capture @bloggerliik). Les planches des 15 posts
+   restants sont dans `sortie/veille/2026-12-14/` (`npm run veille -- --urls …`).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

@@ -1,0 +1,168 @@
+{
+ "id": "fa-157",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7703633340636630305",
+  "vues": 10600
+ },
+ "titre": {
+  "en": "10/10 Videos That Organize Your Entire Life"
+ },
+ "legendes": {
+  "en": "10/10 Videos That Organize Your Entire Life #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Think Different",
+  "url": "https://www.tiktok.com/music/think-different-6906245246296786946"
+ },
+ "notes": "cta C, leur 3e étape LockedIn (« Lock In On One Task ») devient la carte Sophia, à la même place. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Videos That Organize Your Entire Life », 10,6 k vues, 02/11 ; leur slide de pub finale LockedIn retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VIDEOS THAT",
+     "ORGANIZE YOUR",
+     [
+      {
+       "t": "ENTIRE LIFE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "PLAN YOUR WEEK",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jozNEpY8iik",
+     "titre": "How to Plan Your Week Effectively",
+     "chaine": "The Art of Improvement",
+     "vues": "2.5M views",
+     "date": "4 years ago",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nYAwHYtVBFY-dzVDS62B_df0bwjrOyJs1cRLnyxdfj6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "8 minutes. Five tips to plan a week you actually keep."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "USE GOOGLE CALENDAR",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sZhwCenZVDg",
+     "titre": "ORGANIZE YOUR LIFE with Google Calendar!",
+     "chaine": "Sab Yang",
+     "vues": "691K views",
+     "date": "3 years ago",
+     "duree": "16:20",
+     "avatar": "https://yt3.ggpht.com/O8PXWq1PDyVEc1MeOitsEdBQuowAkjz4u3f1lnLALt76EWyqtFGCQoIwSzzVYBjh4vcDPslGFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "16 minutes. Color-coded calendars, tasks and shortcuts."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "LEARN ONE THING A DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ORGANIZE YOUR FILES",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MM-MPS57qKA",
+     "titre": "This Simple File Management System Changed My Life!",
+     "chaine": "Jeff Su",
+     "vues": "2.6M views",
+     "date": "3 years ago",
+     "duree": "9:27",
+     "avatar": "https://yt3.ggpht.com/fHDMaIjQYS0XTz17AL-iIxdfyrGJfLliAJTQmJE931P1OareLsLIvFeJDcDtI3QpkD9HLnvI7Gw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. One folder system and a naming rule."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "BULLET JOURNAL",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GDMmxmn-p8I",
+     "titre": "How I Organize My Entire Life Using Just One Notebook",
+     "chaine": "Bullet Journal",
+     "vues": "1.7M views",
+     "date": "9 months ago",
+     "duree": "10:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kK-jo_wF_UW1vu0Eqeu8o2uOJnsDoRAwSPOwKoRBoKYw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 minutes. One notebook for tasks, notes and plans."
+    ]
+   }
+  }
+ ]
+}

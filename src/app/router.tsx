@@ -94,6 +94,7 @@ import { AdminBleoTableauPage } from "@/pages/admin/AdminBleoTableauPage";
 import { AdminBleoFamillesPage } from "@/pages/admin/AdminBleoFamillesPage";
 import { AdminBleoFamillePage } from "@/pages/admin/AdminBleoFamillePage";
 import { AdminBleoReglagesPage } from "@/pages/admin/AdminBleoReglagesPage";
+import { AdminBleoTribusPage } from "@/pages/admin/AdminBleoTribusPage";
 import { PosterCalendrierPage } from "@/pages/poster/PosterCalendrierPage";
 import { PosterLierSlackPage } from "@/pages/poster/PosterLierSlackPage";
 import { PosterParrainerPage } from "@/pages/poster/PosterParrainerPage";
@@ -237,6 +238,8 @@ export function AppRouter() {
               <Route path="/admin/bleo/plan" element={<AdminBleoPlanPage />} />
               <Route path="/admin/bleo/familles" element={<AdminBleoFamillesPage />} />
               <Route path="/admin/bleo/familles/:id" element={<AdminBleoFamillePage />} />
+              {/* Tribus et sens fermés (1098), réglés à la main ; admin seulement (RLS). */}
+              <Route path="/admin/bleo/tribus" element={<AdminBleoTribusPage />} />
               {/* La boîte des podz vit en bas de la page Pods. */}
               <Route path="/admin/bleo/podz" element={<Navigate to="/admin/pods#boite-podz" replace />} />
               <Route path="/admin/bleo/reglages" element={<AdminBleoReglagesPage />} />

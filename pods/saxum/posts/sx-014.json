@@ -1,0 +1,341 @@
+{
+  "id": "sx-014",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+    "vues": 122200,
+    "publie_le": "2026-08-29",
+    "accroche": "How to glow up (eye area edition)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+  "titre": "how to improve / glow up your eye area easily 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7352555204486449925"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « how to improve / glow up your eye area easily » (122 k vues, 29/08), plus haut que les posts de la boîte, qui sont tous des listes de produits à marques ou à médicaments. Il garde 3 de ses 5 étapes : « Ice your eyes », « Sleep 8 hours » et « Castor oil » (devenues 1 à 3), avec leurs marques effacées. Retirées : « Under eye serum » (Beauty of Joseon : la boîte et le tube sont couverts de texte) et « Aquaphor » (le nom de la marque est le produit). Couverture : ses quatre visages (célébrités permises depuis le 08/12), les cases du haut recadrées au-dessus de son titre. La slide de l'appli est en 4e : sa grille de repas, le téléphone de Calyra en bas à droite, le texte sans appli.",
+  "images": {
+    "images/source/7679482226156784929/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+      "slide": 1
+    },
+    "images/source/7679482226156784929/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+      "slide": 2
+    },
+    "images/source/7679482226156784929/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+      "slide": 5
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7679482226156784929/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7679482226156784929",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7679482226156784929/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            50.63,
+            0
+          ],
+          "echelle": 0.8125
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            590.63,
+            0
+          ],
+          "echelle": 0.8125
+        },
+        {
+          "id": "br-propre",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7679482226156784929/cellule-sourire.jpg"
+        }
+      ],
+      "texte": "How to glow up\n(eye area edition)",
+      "reference": "images/source/7679482226156784929/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men portraits: curly hair against a light wall, dark hair on a beige sofa, short hair in a grey jacket, shaggy hair with a big smile",
+        "media_id": "76a2a16a-b488-458d-ab75-ea6a22ce67fd"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-014/1.jpg"
+    },
+    {
+      "image": "images/source/7679482226156784929/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "1. Ice your eyes",
+      "reference": "images/source/7679482226156784929/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a glass bowl of ice cubes with a spoon on a marble counter, and a close-up of a man pressing an ice cube under his eye",
+        "media_id": "2fea40f7-1be3-4b03-bf46-c6b388fc82cc"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-014/2.jpg"
+    },
+    {
+      "image": "images/source/7679482226156784929/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. Sleep 8 hours",
+      "reference": "images/source/7679482226156784929/5.jpg",
+      "banque": {
+        "legende": "four photo grid: a man asleep under a white duvet in a bed with white pillows",
+        "media_id": "3c436cfc-fbc7-4e51-9d19-66f6fb80c3de"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-014/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          620,
+          1000,
+          400,
+          650
+        ],
+        "rotation": 4,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "cb538610-6a6a-47d0-bf4d-b166812a86db"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-014/4.jpg"
+    },
+    {
+      "image": "images/source/7679482226156784929/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7679482226156784929/cellule-ricin-1.jpg"
+        },
+        {
+          "id": "tr-propre",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7679482226156784929/cellule-ricin-2.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "3. Castor oil",
+      "reference": "images/source/7679482226156784929/6.jpg",
+      "banque": {
+        "legende": "four photo grid: an amber dropper bottle of castor oil held in a hand and standing on a marble counter next to a lash spoolie",
+        "media_id": "349fdceb-4a88-4b2b-b81c-92604455590e"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-014/5.jpg"
+    }
+  ]
+}

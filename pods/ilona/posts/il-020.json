@@ -1,0 +1,643 @@
+{
+ "id": "il-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7691369772935843104",
+  "vues": 6718,
+  "publie_le": "2026-09-30",
+  "accroche": "estas 5 cosas que me ayudan a tener una PIEL BONITA:"
+ },
+ "titre": {
+  "es": "estas 5 cosas que me ayudan a tener una PIEL BONITA:",
+  "en": "these 5 things help me have PRETTY SKIN:",
+  "hu": "ez az 5 dolog segít, hogy SZÉP BŐRÖM legyen:",
+  "sr": "ovih 5 stvari mi pomaže da imam LEPU KOŽU:",
+  "it": "queste 5 cose mi aiutano ad avere una PELLE BELLA:",
+  "pt-BR": "essas 5 coisas me ajudam a ter uma PELE BONITA:",
+  "ro": "aceste 5 lucruri mă ajută să am o PIELE FRUMOASĂ:"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7561112458656598817"
+ },
+ "notes": "Remake de son post à 6,7 k vues (30/09), dans SON style « bulle » (texte noir sur une bulle blanche arrondie par ligne, ajouté à l'atelier le 14/12 : zone `bulle: true`). Sa couverture (son visage) remplacée par une photo de la banque (une ombre de fille sur un mur) ; ses bulles effacées (`fond`) puis redessinées ; sa slide 5 (une capture de son appli de skincare) retirée et sa liste renumérotée ; la slide Calyra ajoutée à la fin : une salade de maïs et concombre de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7691369772935843104/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691369772935843104",
+   "slide": 1
+  },
+  "images/banque/ombre-fille-mur.jpg": {
+   "source": "banque",
+   "banque": "12500ce7-e720-4ff9-8b53-bd371129f4dd"
+  },
+  "images/source/7691369772935843104/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691369772935843104",
+   "slide": 2
+  },
+  "images/source/7691369772935843104/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691369772935843104",
+   "slide": 3
+  },
+  "images/source/7691369772935843104/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691369772935843104",
+   "slide": 4
+  },
+  "images/source/7691369772935843104/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7691369772935843104",
+   "slide": 6
+  },
+  "images/banque/salade-saladier.jpg": {
+   "source": "banque",
+   "banque": "1a0bb89f-c848-42e4-971e-297abc2e43fc"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7691369772935843104/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/ombre-fille-mur.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      91,
+      394,
+      895,
+      144
+     ],
+     "ecrire": [
+      57,
+      410,
+      962,
+      372
+     ],
+     "taille": 49.1,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "estas 5 cosas que me ayudan a tener una PIEL BONITA:"
+   },
+   "en": {
+    "t": "these 5 things help me have PRETTY SKIN:"
+   },
+   "hu": {
+    "t": "ez az 5 dolog segít, hogy SZÉP BŐRÖM legyen:"
+   },
+   "sr": {
+    "t": "ovih 5 stvari mi pomaže da imam LEPU KOŽU:"
+   },
+   "it": {
+    "t": "queste 5 cose mi aiutano ad avere una PELLE BELLA:"
+   },
+   "pt-BR": {
+    "t": "essas 5 coisas me ajudam a ter uma PELE BONITA:"
+   },
+   "ro": {
+    "t": "aceste 5 lucruri mă ajută să am o PIELE FRUMOASĂ:"
+   }
+  },
+  {
+   "image": "images/source/7691369772935843104/2.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "efface": "fond",
+     "box": [
+      135,
+      905,
+      810,
+      110
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      161,
+      909,
+      755,
+      102
+     ],
+     "ecrire": [
+      127,
+      925,
+      822,
+      330
+     ],
+     "taille": 49.6,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      305,
+      1327,
+      508,
+      127
+     ],
+     "ecrire": [
+      271,
+      1343,
+      576,
+      355
+     ],
+     "taille": 40.8,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "1. NUNCA como comida rápida",
+    "s": "súper inflamatoria, acné asegurado después"
+   },
+   "en": {
+    "t": "1. i NEVER eat fast food",
+    "s": "super inflammatory, guaranteed breakouts after"
+   },
+   "hu": {
+    "t": "1. SOHA nem eszem gyorskaját",
+    "s": "nagyon gyulladáskeltő, utána biztos a pattanás"
+   },
+   "sr": {
+    "t": "1. NIKAD ne jedem brzu hranu",
+    "s": "veoma upalna, bubuljice zagarantovane posle"
+   },
+   "it": {
+    "t": "1. non mangio MAI fast food",
+    "s": "super infiammatorio, brufoli assicurati dopo"
+   },
+   "pt-BR": {
+    "t": "1. NUNCA como fast food",
+    "s": "super inflamatório, espinha garantida depois"
+   },
+   "ro": {
+    "t": "1. nu mănânc NICIODATĂ fast food",
+    "s": "super inflamator, coșuri garantate după"
+   }
+  },
+  {
+   "image": "images/source/7691369772935843104/3.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "efface": "fond",
+     "box": [
+      55,
+      848,
+      980,
+      222
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      84,
+      853,
+      912,
+      215
+     ],
+     "ecrire": [
+      50,
+      869,
+      980,
+      443
+     ],
+     "taille": 48.0,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      227,
+      1379,
+      624,
+      166
+     ],
+     "ecrire": [
+      193,
+      1395,
+      692,
+      394
+     ],
+     "taille": 37.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "2. estar en la cama todos los días a las 21:30 (no negociable)",
+    "s": "tu sueño es más reparador antes de las 2:00, es cuando más se regenera tu piel"
+   },
+   "en": {
+    "t": "2. being in bed every day by 9:30 pm (non-negotiable)",
+    "s": "your sleep is most restorative before 2 am, that's when your skin regenerates most"
+   },
+   "hu": {
+    "t": "2. minden nap 21:30-kor ágyban lenni (nem alku tárgya)",
+    "s": "az alvás hajnali 2 előtt a legpihentetőbb, ekkor regenerálódik leginkább a bőröd"
+   },
+   "sr": {
+    "t": "2. biti u krevetu svaki dan u 21:30 (o tome se ne pregovara)",
+    "s": "san je najokrepljujući pre 2:00, tada se koža najviše obnavlja"
+   },
+   "it": {
+    "t": "2. essere a letto tutti i giorni alle 21:30 (non negoziabile)",
+    "s": "il sonno è più ristoratore prima delle 2:00, è quando la pelle si rigenera di più"
+   },
+   "pt-BR": {
+    "t": "2. estar na cama todo dia às 21:30 (inegociável)",
+    "s": "o sono é mais reparador antes das 2:00, é quando sua pele mais se regenera"
+   },
+   "ro": {
+    "t": "2. să fiu în pat în fiecare zi la 21:30 (nenegociabil)",
+    "s": "somnul e cel mai odihnitor înainte de ora 2:00, atunci se regenerează cel mai mult pielea"
+   }
+  },
+  {
+   "image": "images/source/7691369772935843104/4.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "efface": "fond",
+     "box": [
+      125,
+      592,
+      840,
+      160
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      146,
+      598,
+      774,
+      149
+     ],
+     "ecrire": [
+      112,
+      614,
+      842,
+      377
+     ],
+     "taille": 48.6,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    }
+   ],
+   "es": {
+    "t": "3. al menos 30 min de actividad física / día"
+   },
+   "en": {
+    "t": "3. at least 30 min of exercise / day"
+   },
+   "hu": {
+    "t": "3. legalább napi 30 perc mozgás"
+   },
+   "sr": {
+    "t": "3. bar 30 min fizičke aktivnosti / dan"
+   },
+   "it": {
+    "t": "3. almeno 30 min di attività fisica / giorno"
+   },
+   "pt-BR": {
+    "t": "3. pelo menos 30 min de atividade física / dia"
+   },
+   "ro": {
+    "t": "3. cel puțin 30 min de activitate fizică / zi"
+   }
+  },
+  {
+   "image": "images/source/7691369772935843104/6.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "efface": "fond",
+     "box": [
+      130,
+      722,
+      830,
+      175
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      154,
+      731,
+      772,
+      163
+     ],
+     "ecrire": [
+      120,
+      747,
+      840,
+      391
+     ],
+     "taille": 54.0,
+     "pas": 1.3,
+     "efface": "rien",
+     "bulle": true
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      185,
+      1337,
+      709,
+      127
+     ],
+     "ecrire": [
+      151,
+      1353,
+      776,
+      355
+     ],
+     "taille": 37.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "4. no como nada con AZÚCAR, solo 1 postre / mes",
+    "s": "pico de insulina = producción de sebo = acné"
+   },
+   "en": {
+    "t": "4. i don't eat anything with SUGAR, just 1 dessert / month",
+    "s": "insulin spike = sebum production = acne"
+   },
+   "hu": {
+    "t": "4. semmi CUKROSAT nem eszem, csak havi 1 desszertet",
+    "s": "inzulincsúcs = faggyútermelés = akné"
+   },
+   "sr": {
+    "t": "4. ne jedem ništa sa ŠEĆEROM, samo 1 desert / mesec",
+    "s": "skok insulina = lučenje sebuma = akne"
+   },
+   "it": {
+    "t": "4. non mangio niente con lo ZUCCHERO, solo 1 dolce / mese",
+    "s": "picco di insulina = produzione di sebo = acne"
+   },
+   "pt-BR": {
+    "t": "4. não como nada com AÇÚCAR, só 1 sobremesa / mês",
+    "s": "pico de insulina = produção de sebo = acne"
+   },
+   "ro": {
+    "t": "4. nu mănânc nimic cu ZAHĂR, doar 1 desert / lună",
+    "s": "vârf de insulină = producție de sebum = acnee"
+   }
+  },
+  {
+   "image": "images/banque/salade-saladier.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

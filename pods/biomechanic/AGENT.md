@@ -154,6 +154,13 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - pièges de la banque : certaines photos sont floutées en partie (guitare, balcon) ou dessinées (manga), et les photos de salle de sport portent souvent des marques (RDX, Technogym, chaussures à bandes). Ouvre chaque photo gardée avant de rendre.
 
   Les photos `st-*` et `sm-*` ne reviennent pas avant le 28/12. `22087d09` et `348fc5cc` (07/12) ne reviennent pas avant le 21/12.
+- **Le 15/12** :
+  - livrés : bm-038 Looks (le sapin « ascend » de @evofaceprime, 139 k) et bm-039 Testosterone (« Testosteronemaxxing » de @katana_959, 158 k), les deux premiers de la boîte. Les pratiques du milieu (bone smashing, mewing) sont classées par les preuves, et les items à risque (lait cru, colostrum) sont remplacés.
+  - `atelier/cli-livrer.ts` ne bloque plus le mot `testosterone`. Il bloque toujours compléments, médicaments et dosages.
+  - `free` est refusé même dans « your best face is free » : écris « costs nothing ».
+  - Couvertures trop longues : « Looksmaxxing Tierlist » devient « Looks Tierlist », « Tesztoszteron Tierlist » devient « T-szint Tierlist », « Tierlista Testosterona » devient « Testosteron Tierlista ».
+  - Prochains de la liste : @testo.cat 127 k (« Things that cook your TESTOSTERONE tier list », chats détourés), @testo.cat 50 k, puis le #supplements de @thebiomechanic (187 k).
+  - Les photos `lk-*` et `ts-*` ne reviennent pas avant le 29/12.
 - **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail

@@ -1,0 +1,168 @@
+{
+ "id": "fa-159",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7702809735354993953",
+  "vues": 10400
+ },
+ "titre": {
+  "en": "10/10 Skills That Make You Seem Smart"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make You Seem Smart #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "moths (slowed + reverb)",
+  "url": "https://www.tiktok.com/music/moths-slowed-reverb-7473436904315979792"
+ },
+ "notes": "cta A, leur 3e étape LockedIn (« Lock In On One Task ») devient la carte Sophia, à la même place. Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills That Make You Seem Smart », 10,4 k vues, 31/10 ; leur slide de pub finale LockedIn retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT",
+     "MAKE YOU",
+     [
+      {
+       "t": "SEEM SMART",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ARTICULATE YOUR THOUGHTS",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QZXE2-sFWxQ",
+     "titre": "How to Articulate Your Thoughts More Clearly Than 99% of People",
+     "chaine": "Leila Hormozi",
+     "vues": "5.2M views",
+     "date": "1 year ago",
+     "duree": "12:01",
+     "avatar": "https://yt3.ggpht.com/kW3IBBCqYDJwnML9rubaYEZZsxQ0SFmSXPNj5lHyHbQ8IYuRyevOwVXvVAfoq71FdI7HTHicxA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "12 minutes. Say your point first, then the reason."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "EXPLAIN ANYTHING SIMPLY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NYSe2Ln0Tf4",
+     "titre": "The Feynman Technique — Stop Memorizing, Start Understanding",
+     "chaine": "Feynman Archives",
+     "vues": "197K views",
+     "date": "1 year ago",
+     "duree": "14:46",
+     "avatar": "https://yt3.ggpht.com/00HmWVLwWKg3MXvwAoAoyhLUt1g_Mp7aIaAyhgQD0aWn-eptQGICcWpy5WlTqnXehJjMMfeiEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 minutes. Explain it like the listener is 12."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "REMEMBER WHAT YOU READ",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pR7GvkrO2sY",
+     "titre": "How to Remember Everything You Read (The Ultimate Memory Hack!)",
+     "chaine": "The Peak Circuit",
+     "vues": "1.5M views",
+     "date": "1 year ago",
+     "duree": "4:12",
+     "avatar": "https://yt3.ggpht.com/3exp28uuCMIPFhbB_nl6A4P_HkVR5z8ddumID7YEm8eHyeeWoLGwoBaSC1HCktpGV9BzgeVq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Close the book, then write what you remember."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "THINK CLEARLY",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tDmjz6HB-yw",
+     "titre": "Sam Altman's Method for Clear Thinking",
+     "chaine": "David Perell",
+     "vues": "2.1M views",
+     "date": "1 year ago",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/vDkPifhhRhM32rCLoOgGbXxEBV2099imDxF0FVB8j8tFCkbOm2Ue3lFK6qsZPr_-Ev6D8u0V2rY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Write it down before you decide."
+    ]
+   }
+  }
+ ]
+}

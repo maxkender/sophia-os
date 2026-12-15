@@ -1,0 +1,278 @@
+{
+ "id": "vk-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+  "vues": 15200,
+  "publie_le": "2026-12-12",
+  "accroche": "10 règles que je donnerais à ma fille le jour de ses 18 ans (j'ai compris la 4e à 30 ans) :"
+ },
+ "titre": {
+  "fr": "ce que j’aurais aimé qu’on me dise à 18 ans",
+  "en": "what i wish someone had told me at 18",
+  "sr": "ono što bih volela da mi je neko rekao sa 18",
+  "hu": "amit bárcsak valaki elmondott volna nekem 18 évesen",
+  "it": "quello che avrei voluto sentirmi dire a 18 anni",
+  "pt-BR": "o que eu queria que tivessem me dito aos 18",
+  "el": "όσα θα ήθελα να μου είχε πει κάποιος στα 18"
+ },
+ "legendes": {
+  "fr": "ce que j’aurais aimé qu’on me dise à 18 ans 🤍 laquelle tu ne suivras jamais ? #conseilsdefille #confianceensoi #18ans #regles",
+  "en": "what i wish someone had told me at 18 🤍 which one will you never follow? #girladvice #selfconfidence #18 #rules",
+  "sr": "ono što bih volela da mi je neko rekao sa 18 🤍 koje nikad nećeš poštovati? #saveti #samopouzdanje #18 #pravila",
+  "hu": "amit bárcsak valaki elmondott volna nekem 18 évesen 🤍 melyiket nem fogod soha betartani? #tanácsok #önbizalom #18 #szabályok",
+  "it": "quello che avrei voluto sentirmi dire a 18 anni 🤍 quale non seguirai mai? #consiglidaragazza #autostima #18anni #regole",
+  "pt-BR": "o que eu queria que tivessem me dito aos 18 🤍 qual você nunca vai seguir? #conselhosdeamiga #autoestima #18anos #regras",
+  "el": "όσα θα ήθελα να μου είχε πει κάποιος στα 18 🤍 ποιον δεν θα ακολουθήσεις ποτέ; #συμβουλές #αυτοπεποίθηση #18 #κανόνες"
+ },
+ "musique": {
+  "titre": "alkuperäinen ääni",
+  "url": "https://www.tiktok.com/music/alkupera-inen-a-a-ni-7175535599809874693"
+ },
+ "notes": "Remake de son post « ce que j'aurais aimé qu'on me dise à 18 ans » (15,2 k vues, 12/12), 7 slides sur son papier froissé, le gabarit de vk-017 (une règle en gras et son explication dessous, 49,7 px ; sa couverture 46 px ; sa fin surlignée, « !! »). Sans IA : ses 7 slides à leur taille, son texte effacé (son papier refait) et réécrit en Liberation Serif. Sa slide 3 (« 3. Lève-toi avant toute la maison, même le samedi », l'appli BedOut et son icône) devient la slide Sophia : « 3. Lis UN cours par jour, même le samedi », dix minutes par jour rien qu'à toi, la phrase vraie, sans logo ni capture ; l'icône BedOut est effacée avec son texte. Points de santé remplacés à la même place et dans la même forme : 7 (pas de téléphone au lit, TikTok et le sommeil) → pas de téléphone au dîner ; 8 (jamais de régime pour un garçon) → ne change jamais de style pour un garçon. Son #bedout retiré de la légende.",
+ "images": {
+  "images/source/7718402265106746657/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 1
+  },
+  "images/source/7718402265106746657/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 2
+  },
+  "images/source/7718402265106746657/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 3
+  },
+  "images/source/7718402265106746657/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 4
+  },
+  "images/source/7718402265106746657/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 5
+  },
+  "images/source/7718402265106746657/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 6
+  },
+  "images/source/7718402265106746657/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@victoire.km24/photo/7718402265106746657",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718402265106746657/1.jpg",
+   "efface": [
+    [
+     92,
+     642,
+     700,
+     179
+    ]
+   ],
+   "bloc": {
+    "x": 110,
+    "y": 660,
+    "bas": 803,
+    "largeur": 680,
+    "taille": 46,
+    "pas": 1.11,
+    "para": 0,
+    "ancre": "centre"
+   },
+   "fr": "**10 règles que je donnerais à ma\nfille le jour de ses 18 ans (j’ai\ncompris la 4e à 30 ans) :**",
+   "en": "**10 rules I’d give my daughter on her 18th birthday (I understood number 4 at 30):**",
+   "sr": "**10 pravila koja bih dala ćerki na 18. rođendan (četvrto sam shvatila sa 30):**",
+   "hu": "**10 szabály, amit a lányomnak adnék a 18. születésnapján (a 4.-et 30 évesen értettem meg):**",
+   "it": "**10 regole che darei a mia figlia il giorno dei suoi 18 anni (la 4ª l’ho capita a 30):**",
+   "pt-BR": "**10 regras que eu daria pra minha filha no dia dos 18 anos dela (entendi a 4ª aos 30):**",
+   "el": "**10 κανόνες που θα έδινα στην κόρη μου στα 18α γενέθλιά της (τον 4ο τον κατάλαβα στα 30):**"
+  },
+  {
+   "image": "images/source/7718402265106746657/2.jpg",
+   "efface": [
+    [
+     85,
+     114,
+     960,
+     615
+    ]
+   ],
+   "bloc": {
+    "x": 103,
+    "y": 132,
+    "bas": 711,
+    "largeur": 937,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**1. Ouvre un compte à ton nom, et ne\ndonne le code à personne.**\nMême pas à ton copain. Même pas à moi.\nMets 10 % de chaque paie dessus avant de\npayer quoi que ce soit.\n\n**2. Ne t’installe pas avec un garçon\navant 25 ans.**\nVis seule au moins un an. Il faut que tu\nsaches que tu t’en sors sans personne.",
+   "en": "**1. Open an account in your name, and don’t give the PIN to anyone.**\nNot even your boyfriend. Not even me. Put 10% of every paycheck in it before you pay for anything.\n\n**2. Don’t move in with a guy before 25.**\nLive alone for at least a year. You need to know you can make it without anyone.",
+   "sr": "**1. Otvori račun na svoje ime i nikome ne daj PIN.**\nČak ni dečku. Čak ni meni. Uplati 10 % svake plate pre nego što bilo šta platiš.\n\n**2. Ne useljavaj se s momkom pre 25.**\nŽivi sama bar godinu dana. Moraš da znaš da možeš i bez ikoga.",
+   "hu": "**1. Nyiss egy számlát a saját nevedre, és senkinek ne add meg a PIN-kódot.**\nMég a barátodnak sem. Még nekem sem. Minden fizetésed 10 %-át tedd rá, mielőtt bármit kifizetnél.\n\n**2. Ne költözz össze egy pasival 25 előtt.**\nÉlj egyedül legalább egy évig. Tudnod kell, hogy boldogulsz egyedül is.",
+   "it": "**1. Apri un conto a tuo nome, e non dare il PIN a nessuno.**\nNemmeno al tuo ragazzo. Nemmeno a me. Mettici il 10 % di ogni stipendio prima di pagare qualsiasi cosa.\n\n**2. Non andare a vivere con un ragazzo prima dei 25 anni.**\nVivi da sola almeno un anno. Devi sapere che te la cavi senza nessuno.",
+   "pt-BR": "**1. Abra uma conta no seu nome, e não dê a senha pra ninguém.**\nNem pro seu namorado. Nem pra mim. Coloque 10 % de cada salário nela antes de pagar qualquer coisa.\n\n**2. Não vá morar com um cara antes dos 25.**\nMore sozinha pelo menos um ano. Você precisa saber que se vira sem ninguém.",
+   "el": "**1. Άνοιξε έναν λογαριασμό στο όνομά σου και μη δώσεις το PIN σε κανέναν.**\nΟύτε στον σύντροφό σου. Ούτε σε μένα. Βάζε εκεί το 10 % κάθε μισθού πριν πληρώσεις οτιδήποτε.\n\n**2. Μη μείνεις με κάποιον πριν τα 25.**\nΖήσε μόνη τουλάχιστον έναν χρόνο. Πρέπει να ξέρεις ότι τα βγάζεις πέρα χωρίς κανέναν."
+  },
+  {
+   "image": "images/source/7718402265106746657/3.jpg",
+   "efface": [
+    [
+     86,
+     281,
+     960,
+     735
+    ]
+   ],
+   "bloc": {
+    "x": 104,
+    "y": 299,
+    "bas": 948,
+    "largeur": 936,
+    "taille": 54.5,
+    "tailleTitre": 54.5,
+    "pas": 1.21,
+    "pasTitre": 1.19,
+    "para": 50,
+    "ancre": "haut"
+   },
+   "sophia": {
+    "logo": [
+     0,
+     0,
+     0
+    ],
+    "nom": 0
+   },
+   "fr": "## **3. Lis UN cours par jour, même\nle samedi.**\n\nDix minutes par jour rien qu’à toi, avant que quelqu’un te demande quelque chose. Moi j’ai fini par prendre l’appli Sophia : de courtes leçons écrites par des profs, **un quiz après chacune.**",
+   "en": "## **3. Read ONE lesson a day, even on Saturdays.**\n\nTen minutes a day just for you, before anyone asks you for anything. I ended up using the Sophia app: short lessons written by teachers, **a quiz after each one.**",
+   "sr": "## **3. Čitaj JEDNU lekciju dnevno, čak i subotom.**\n\nDeset minuta dnevno samo za tebe, pre nego što ti neko nešto zatraži. Ja sam na kraju uzela aplikaciju Sophia: kratke lekcije koje pišu profesori, **kviz posle svake.**",
+   "hu": "## **3. Olvass el napi EGY leckét, szombaton is.**\n\nNapi tíz perc csak neked, mielőtt bárki kérne tőled valamit. Végül elkezdtem használni a Sophia appot: tanárok által írt rövid leckék, **mindegyik után egy kvíz.**",
+   "it": "## **3. Leggi UNA lezione al giorno, anche il sabato.**\n\nDieci minuti al giorno tutti per te, prima che qualcuno ti chieda qualcosa. Alla fine ho preso l’app Sophia: brevi lezioni scritte da professori, **un quiz dopo ognuna.**",
+   "pt-BR": "## **3. Leia UMA aula por dia, até no sábado.**\n\nDez minutos por dia só seus, antes que alguém te peça alguma coisa. No fim eu comecei a usar o app Sophia: aulas curtas escritas por professores, **um quiz depois de cada uma.**",
+   "el": "## **3. Διάβαζε ΕΝΑ μάθημα την ημέρα, ακόμα και το Σάββατο.**\n\nΔέκα λεπτά την ημέρα μόνο για σένα, πριν σου ζητήσει κάποιος κάτι. Τελικά άρχισα να χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, **ένα κουίζ μετά από το καθένα.**"
+  },
+  {
+   "image": "images/source/7718402265106746657/4.jpg",
+   "efface": [
+    [
+     88,
+     113,
+     957,
+     901
+    ]
+   ],
+   "bloc": {
+    "x": 106,
+    "y": 131,
+    "bas": 996,
+    "largeur": 934,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**4. Garde tes amies, même quand tu\nes amoureuse.**\nUne amitié de 10 ans vaut plus qu’une\nhistoire de 6 mois. Je l’ai compris à 30 ans,\nquand je n’avais plus personne à appeler.\n\n**5. Ne donne jamais le code de ton\ntéléphone à un garçon.**\nS’il a besoin de fouiller, c’est qu’il n’a\npas confiance.\n\n**6. Ne fais jamais d’heures sup non payées\npour te faire bien voir.**\nPersonne ne te dira merci. On s’y\nhabituera, c’est tout.",
+   "en": "**4. Keep your friends, even when you’re in love.**\nA 10-year friendship is worth more than a 6-month fling. I understood that at 30, when I had no one left to call.\n\n**5. Never give a guy your phone passcode.**\nIf he needs to snoop, it means he doesn’t trust you.\n\n**6. Never work unpaid overtime to look good.**\nNobody will thank you. They’ll just get used to it.",
+   "sr": "**4. Čuvaj drugarice, čak i kad si zaljubljena.**\nPrijateljstvo od 10 godina vredi više od veze od 6 meseci. Shvatila sam to sa 30, kad nisam imala koga da pozovem.\n\n**5. Nikad ne daj momku šifru telefona.**\nAko mora da prekopava, znači da nema poverenja.\n\n**6. Nikad ne radi besplatan prekovremeni da bi ostavila utisak.**\nNiko ti neće reći hvala. Samo će se navići.",
+   "hu": "**4. Tartsd meg a barátnőidet, akkor is, ha szerelmes vagy.**\nEgy 10 éves barátság többet ér egy 6 hónapos kapcsolatnál. 30 évesen értettem meg, amikor már nem volt kit felhívnom.\n\n**5. Soha ne add meg egy pasinak a telefonod kódját.**\nHa kutakodnia kell, akkor nem bízik benned.\n\n**6. Soha ne túlórázz fizetés nélkül, hogy jó színben tűnj fel.**\nSenki nem fogja megköszönni. Csak megszokják.",
+   "it": "**4. Tieniti le amiche, anche quando sei innamorata.**\nUn’amicizia di 10 anni vale più di una storia di 6 mesi. L’ho capito a 30 anni, quando non avevo più nessuno da chiamare.\n\n**5. Non dare mai a un ragazzo il codice del tuo telefono.**\nSe ha bisogno di frugare, vuol dire che non si fida.\n\n**6. Non fare mai straordinari non pagati per farti notare.**\nNessuno ti dirà grazie. Ci si abituerà, tutto qui.",
+   "pt-BR": "**4. Mantenha suas amigas, mesmo quando estiver apaixonada.**\nUma amizade de 10 anos vale mais que um caso de 6 meses. Entendi isso aos 30, quando não tinha mais ninguém pra ligar.\n\n**5. Nunca dê a senha do seu celular pra um cara.**\nSe ele precisa fuçar, é porque não confia.\n\n**6. Nunca faça hora extra sem receber pra ficar bem na fita.**\nNinguém vai te agradecer. Só vão se acostumar.",
+   "el": "**4. Κράτα τις φίλες σου, ακόμα κι όταν είσαι ερωτευμένη.**\nΜια φιλία 10 χρόνων αξίζει περισσότερο από μια σχέση 6 μηνών. Το κατάλαβα στα 30, όταν δεν είχα πια κανέναν να πάρω τηλέφωνο.\n\n**5. Μη δώσεις ποτέ τον κωδικό του κινητού σου σε κάποιον.**\nΑν χρειάζεται να ψάχνει, σημαίνει ότι δεν σε εμπιστεύεται.\n\n**6. Μην κάνεις ποτέ απλήρωτες υπερωρίες για να φανείς.**\nΚανείς δεν θα σου πει ευχαριστώ. Απλώς θα το συνηθίσουν."
+  },
+  {
+   "image": "images/source/7718402265106746657/5.jpg",
+   "efface": [
+    [
+     60,
+     114,
+     985,
+     495
+    ]
+   ],
+   "bloc": {
+    "x": 78,
+    "y": 132,
+    "bas": 591,
+    "largeur": 962,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**7. Pas de téléphone au dîner.**\n20 minutes de scroll à table, c’est une\nconversation en moins. Ta table sert à parler.\n\n**8. Ne change jamais de style\npour un garçon.**\nS’il veut que tu changes de look,\nchange de garçon.",
+   "en": "**7. No phone at dinner.**\n20 minutes of scrolling at the table is one less conversation. Your table is for talking.\n\n**8. Never change your style for a guy.**\nIf he wants you to change your look, change guys.",
+   "sr": "**7. Bez telefona za večerom.**\nDvadeset minuta skrolovanja za stolom je jedan razgovor manje. Sto služi za razgovor.\n\n**8. Nikad ne menjaj stil zbog momka.**\nAko želi da promeniš izgled, promeni momka.",
+   "hu": "**7. Semmi telefon vacsoránál.**\n20 perc görgetés az asztalnál egy beszélgetéssel kevesebb. Az asztal a beszélgetésé.\n\n**8. Soha ne változtass a stílusodon egy pasi kedvéért.**\nHa azt akarja, hogy máshogy nézz ki, cseréld le a pasit.",
+   "it": "**7. Niente telefono a cena.**\n20 minuti di scroll a tavola sono una conversazione in meno. La tavola serve a parlare.\n\n**8. Non cambiare mai stile per un ragazzo.**\nSe vuole che cambi look, cambia ragazzo.",
+   "pt-BR": "**7. Nada de celular no jantar.**\n20 minutos rolando a tela na mesa é uma conversa a menos. A mesa serve pra conversar.\n\n**8. Nunca mude seu estilo por um cara.**\nSe ele quer que você mude o visual, mude de cara.",
+   "el": "**7. Όχι κινητό στο βραδινό.**\n20 λεπτά σκρολάρισμα στο τραπέζι είναι μια συζήτηση λιγότερη. Το τραπέζι είναι για να μιλάτε.\n\n**8. Μην αλλάξεις ποτέ στιλ για κάποιον.**\nΑν θέλει να αλλάξεις εμφάνιση, άλλαξε εκείνον."
+  },
+  {
+   "image": "images/source/7718402265106746657/6.jpg",
+   "efface": [
+    [
+     74,
+     114,
+     971,
+     555
+    ]
+   ],
+   "bloc": {
+    "x": 92,
+    "y": 132,
+    "bas": 651,
+    "largeur": 948,
+    "taille": 49.7,
+    "pas": 1.21,
+    "para": 55,
+    "ancre": "haut"
+   },
+   "fr": "**9. Tu n’es pas obligée d’aller à tous les\nrepas de famille.**\nUne tante qui critique ton corps à chaque\nNoël, tu as le droit de ne plus la voir.\n\n**10. Parle de ton salaire, même avec\ntes collègues.**\nLe secret sur les salaires arrange surtout\nceux qui te paient moins.",
+   "en": "**9. You don’t have to go to every family dinner.**\nAn aunt who criticizes your body every Christmas, you have the right to stop seeing her.\n\n**10. Talk about your salary, even with your coworkers.**\nKeeping salaries secret mostly helps the people who pay you less.",
+   "sr": "**9. Nisi obavezna da ideš na svaki porodični ručak.**\nTetka koja ti kritikuje telo svakog Božića, imaš pravo da je više ne viđaš.\n\n**10. Pričaj o plati, čak i sa kolegama.**\nTajna o platama najviše odgovara onima koji te manje plaćaju.",
+   "hu": "**9. Nem kötelező elmenned minden családi ebédre.**\nEgy nagynénit, aki minden karácsonykor a testedet kritizálja, jogod van többé nem látni.\n\n**10. Beszélj a fizetésedről, a kollégáiddal is.**\nA fizetések titkossága főleg azoknak kedvez, akik kevesebbet fizetnek neked.",
+   "it": "**9. Non sei obbligata ad andare a tutti i pranzi di famiglia.**\nUna zia che critica il tuo corpo a ogni Natale, hai il diritto di non vederla più.\n\n**10. Parla del tuo stipendio, anche con i colleghi.**\nIl segreto sugli stipendi conviene soprattutto a chi ti paga meno.",
+   "pt-BR": "**9. Você não é obrigada a ir a todos os almoços de família.**\nUma tia que critica seu corpo todo Natal, você tem o direito de não ver mais.\n\n**10. Fale do seu salário, até com os colegas.**\nO segredo sobre salários favorece principalmente quem te paga menos.",
+   "el": "**9. Δεν είσαι υποχρεωμένη να πηγαίνεις σε όλα τα οικογενειακά τραπέζια.**\nΜια θεία που κρίνει το σώμα σου κάθε Χριστούγεννα, έχεις το δικαίωμα να μην τη βλέπεις πια.\n\n**10. Μίλα για τον μισθό σου, ακόμα και με συναδέλφους.**\nΗ μυστικότητα για τους μισθούς βολεύει κυρίως όσους σε πληρώνουν λιγότερο."
+  },
+  {
+   "image": "images/source/7718402265106746657/7.jpg",
+   "efface": [
+    [
+     38,
+     42,
+     1000,
+     309
+    ]
+   ],
+   "bloc": {
+    "x": 56,
+    "y": 60,
+    "bas": 333,
+    "largeur": 960,
+    "taille": 49.7,
+    "pas": 1.22,
+    "para": 45,
+    "ancre": "centre"
+   },
+   "fr": "Je te les écris maintenant pour que tu\nn’attendes pas 30 ans comme moi.\n\n!! Enregistre-le, et dis-moi laquelle tu\ntrouves trop dure.",
+   "en": "I’m writing them down now so you don’t wait until 30 like I did.\n\n!! Save this, and tell me which one you find too harsh.",
+   "sr": "Pišem ti ih sada da ne bi čekala 30 godina kao ja.\n\n!! Sačuvaj i reci mi koje ti je prestrogo.",
+   "hu": "Most leírom őket, hogy ne várj 30 éves korodig, mint én.\n\n!! Mentsd el, és mondd meg, melyiket találod túl szigorúnak.",
+   "it": "Te le scrivo adesso perché tu non aspetti 30 anni come me.\n\n!! Salvalo, e dimmi quale trovi troppo dura.",
+   "pt-BR": "Escrevo agora pra você não esperar 30 anos como eu.\n\n!! Salve, e me diz qual você acha dura demais.",
+   "el": "Σ’ τα γράφω τώρα για να μην περιμένεις ως τα 30 όπως εγώ.\n\n!! Αποθήκευσέ το και πες μου ποιον βρίσκεις πολύ σκληρό."
+  }
+ ]
+}

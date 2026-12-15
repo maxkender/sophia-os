@@ -21,8 +21,9 @@
     "hu": "A szokás, amitől függővé válsz a produktivitástól",
     "el": "Η συνήθεια που σε κάνει εθισμένο στην παραγωγικότητα",
     "sr": "navika zbog koje postaješ zavisan od produktivnosti",
-    "pl": "Nawyk, który uzależnia cię od produktywności",
-    "cs": "návyk, který z tebe udělá závislého na produktivitě"
+    "pl": "Nawyk, który zamienia twoją produktywność w nałóg",
+    "cs": "návyk, který z tebe udělá závislého na produktivitě",
+    "tr": "Seni Üretkenlik Bağımlısı Yapan Alışkanlık"
   },
   "legendes": {
     "en": "no pill makes u productive. a few habits that train the brain's drive do.\n\nsave this and try one of these this week.\n\n#productivity #habits #neuroscience #focus #studytok",
@@ -37,7 +38,8 @@
     "el": "Κανένα χάπι δεν σε κάνει παραγωγικό. Λίγες συνήθειες που εκπαιδεύουν την κινητήρια δύναμη του εγκεφάλου, ναι.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#παραγωγικότητα #συνήθειες #νευροεπιστήμη #συγκέντρωση #studytok",
     "sr": "nijedna pilula te ne čini produktivnim. nekoliko navika koje treniraju moždani pogon to ipak rade.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#produktivnost #navike #neuronauka #fokus #studytok",
     "pl": "Żadna pigułka nie czyni cię produktywnym. Robi to kilka nawyków, które trenują napęd mózgu.\n\nZapisz to i wypróbuj w tym tygodniu jedną z tych rzeczy.\n\n#produktywność #nawyki #neuronauka #skupienie #studytok",
-    "cs": "žádná pilulka z tebe produktivního člověka neudělá. udělá to pár návyků, které trénují hnací sílu mozku.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#produktivita #navyky #neurovedy #soustredeni #studytok"
+    "cs": "žádná pilulka z tebe produktivního člověka neudělá. udělá to pár návyků, které trénují hnací sílu mozku.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#produktivita #navyky #neurovedy #soustredeni #studytok",
+    "tr": "Hiçbir hap seni üretken yapmaz. Beynin itici gücünü eğiten birkaç alışkanlık yapar.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#üretkenlik #alışkanlık #nörobilim #odaklanma #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -144,9 +146,9 @@
       "pl": {
         "lignes": [
           "Nawyk, który",
-          "uzależnia cię",
-          "od",
-          "produktywności"
+          "zamienia w nałóg",
+          "twoją",
+          "produktywność"
         ]
       },
       "cs": {
@@ -155,6 +157,14 @@
           "tě udělá",
           "závislým na",
           "produktivitě"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Seni",
+          "üretkenlik",
+          "bağımlısı yapan",
+          "Alışkanlık"
         ]
       }
     },
@@ -220,7 +230,7 @@
       },
       "sr": {
         "titre": "Ciljanje Moždanog Pogona",
-        "intro": "Moždana oblast koja ti pomaže da planiraš i započneš složene zadatke je prefrontalni korteks. Oslanja se na dopamin da učvrsti ponašanje usmereno ka cilju i motivaciju.",
+        "intro": "Moždana oblast koja ti pomaže da planiraš i počneš složene zadatke je prefrontalni korteks. Oslanja se na dopamin da učvrsti motivaciju i ponašanje usmereno ka ciljevima.",
         "suite": "Kad želiš intenzivan fokus, hrani taj sistem malim, stalnim nagradama: jasnim ciljevima, vidljivim napretkom i završenim zadacima. Tako se gradi pogon."
       },
       "pl": {
@@ -232,6 +242,11 @@
         "titre": "Cílení na nervový pohon",
         "intro": "Oblast mozku, která ti pomáhá plánovat a začínat složité úkoly, je prefrontální kůra. K posílení cílevědomého chování a motivace využívá dopamin.",
         "suite": "Když chceš intenzivní soustředění, krm ten systém malými, stálými odměnami: jasnými cíli, viditelným pokrokem a hotovými úkoly. Tak se pohon buduje."
+      },
+      "tr": {
+        "titre": "Sinirsel İtici Gücü Hedeflemek",
+        "intro": "Karmaşık görevleri planlamana ve başlatmana yardım eden beyin bölgesi prefrontal kortekstir. Hedefe yönelik davranışı ve motivasyonu pekiştirmek için dopamine dayanır.",
+        "suite": "Yoğun odak istediğinde bu sistemi küçük ve düzenli ödüllerle besle: net hedefler, görünür ilerleme, biten görevler. İtici güç böyle kurulur."
       }
     },
     {
@@ -308,6 +323,11 @@
         "titre": "Proč zkratky selhávají",
         "intro": "Rychlá řešení slibují soustředění bez námahy, ale přeskakují trénink, který ho buduje. Pozornost závislá na vnější stimulaci slábne, když stimulace přestane.",
         "suite": "Skutečná stálost vychází z praxe: pravidelný čas začátku, jeden úkol po druhém, pauzy, které obnovují energii. Nic vnějšího toto opakování nenahradí."
+      },
+      "tr": {
+        "titre": "Kestirmeler Neden Başarısız Olur",
+        "intro": "Çabuk çözümler çabasız odak vaat eder ama odağı kuran eğitimi atlar. Dış uyarana dayanan dikkat, uyaran bitince sönüp gider.",
+        "suite": "Gerçek tutarlılık pratikten gelir: düzenli bir başlangıç saati, her seferinde tek görev, enerjiyi yenileyen molalar. Hiçbir dış şey bu tekrarın yerini tutmaz."
       }
     },
     {
@@ -376,6 +396,11 @@
         "titre": "Jedna lekce denně",
         "intro": "Sophia mi dává jednu lekci denně, kterou napsali skuteční profesoři, a po ní malý kvíz. Dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
         "suite": "10 minut denně a soustředění už nepřipadá jako boj."
+      },
+      "tr": {
+        "titre": "Günde Bir Ders",
+        "intro": "Sophia bana günde bir ders veriyor, gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Günde 10 dakika ve odaklanmak artık bir savaş gibi gelmiyor."
       }
     },
     {
@@ -449,6 +474,11 @@
         "titre": "Konstruktivní návyky produktivity",
         "intro": "Skutečnou stálost málokdy najdeš v rychlém řešení. Naučit se ovládat pozornost znamená trénovat vnitřní podněty, ne honit vnější stimulaci.",
         "suite": "Změň pohled na situaci a ochráníš duševní energii. Trvalé návyky tě k cílům dovedou, aniž by závisely na zkratkách, které nemusí vydržet."
+      },
+      "tr": {
+        "titre": "Yapıcı Üretkenlik Alışkanlıkları",
+        "intro": "Gerçek tutarlılığı hızlı bir çözümde bulmak nadirdir. Dikkati kontrol etmeyi öğrenmek, dış uyaranın peşinden koşmak yerine iç ipuçlarını eğitmek demektir.",
+        "suite": "Zihinsel enerjiyi korumak için bir duruma bakış biçimini değiştir. Kalıcı alışkanlıklar, uzun sürmeyebilecek kestirmelere yaslanmadan seni hedeflerine götürür."
       }
     },
     {
@@ -500,13 +530,13 @@
       },
       "el": {
         "titre": "Ύπνος και Ανάρρωση",
-        "intro": "Ένας ξεκούραστος εγκέφαλος συγκεντρώνεται καλύτερα. Στον ύπνο ο εγκέφαλος ξαναπαίζει όσα έμαθες και τα αποθηκεύει, και τότε χτίζεται η αυριανή συγκέντρωση.",
+        "intro": "Ένας ξεκούραστος εγκέφαλος συγκεντρώνεται καλύτερα. Στον ύπνο ο εγκέφαλος ξαναπαίζει όσα έμαθες και τα αποθηκεύει, και τότε χτίζεται η αυριανή σου συγκέντρωση.",
         "suite": "Κράτα σταθερή ώρα ύπνου και σταμάτα τη δουλειά αρκετά νωρίς για να χαλαρώσεις. Είναι η λιγότερο συναρπαστική συνήθεια παραγωγικότητας και μία από τις πιο αποτελεσματικές."
       },
       "sr": {
         "titre": "Spavanje i Oporavak",
         "intro": "Odmoran mozak bolje se fokusira. U snu mozak ponavlja ono što si naučio i pohranjuje to, a tada se gradi sutrašnja koncentracija.",
-        "suite": "Drži redovno vreme za spavanje i prestani s radom dovoljno rano da se opustiš. To je najmanje uzbudljiva navika produktivnosti i jedna od najdelotvornijih."
+        "suite": "Drži redovno vreme za spavanje i prestani s radom dovoljno rano da se opustiš. To je najmanje uzbudljiva navika produktivnosti i jedna od najboljih."
       },
       "pl": {
         "titre": "Sen i regeneracja",
@@ -517,6 +547,11 @@
         "titre": "Spánek a zotavení",
         "intro": "Odpočatý mozek se soustředí lépe. Během spánku mozek přehrává nové poznatky a ukládá je, a právě tehdy se buduje zítřejší soustředění.",
         "suite": "Choď spát v pravidelnou dobu a skonči s prací dost brzy, ať máš čas na uvolnění. Je to nejméně vzrušující návyk produktivity a jeden z nejúčinnějších."
+      },
+      "tr": {
+        "titre": "Uyku ve Toparlanma",
+        "intro": "Dinlenmiş bir beyin daha iyi odaklanır. Uykuda beyin öğrendiklerini tekrar oynatıp depolar; yarınki konsantrasyon da bu sırada kurulur.",
+        "suite": "Düzenli bir yatış saatin olsun ve gevşemeye yetecek kadar erken bırak işi. En az heyecan verici üretkenlik alışkanlığı, aynı zamanda en etkililerinden biri."
       }
     },
     {
@@ -585,6 +620,11 @@
         "titre": "Jeden úkol po druhém",
         "intro": "Přepínání mezi úkoly stojí pokaždé čas i energii. Práce na jedné věci udržuje prefrontální kůru soustředěnou a pokrok je lépe vidět.",
         "suite": "Vyber jeden úkol, nastav časovač na pětadvacet minut a ztlum všechno ostatní. Až zazvoní, dej si pět minut pauzu a pak zase vyber."
+      },
+      "tr": {
+        "titre": "Tek Göreve Odaklanmak",
+        "intro": "Görevler arasında geçiş yapmak her seferinde zaman ve enerji harcatır. Aynı anda tek işle uğraşmak prefrontal korteksi işe kilitli tutar ve ilerlemeyi görmeyi kolaylaştırır.",
+        "suite": "Tek bir görev seç, yirmi beş dakikaya zamanlayıcı kur ve geri kalan her şeyi sustur. Çaldığında beş dakika ara ver, sonra yeniden seç."
       }
     }
   ]

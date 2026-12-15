@@ -22,7 +22,8 @@
     "el": "Πώς να συγκεντρώνεσαι για πάνω από 10 ώρες",
     "sr": "kako da se fokusiraš 10+ sati",
     "pl": "Jak skupić się przez 10+ godzin",
-    "cs": "jak se soustředit 10+ hodin"
+    "cs": "jak se soustředit 10+ hodin",
+    "tr": "10+ Saat Boyunca Nasıl Odaklanılır"
   },
   "legendes": {
     "en": "ten hours of focus isn't about willpower. here's how the brain actually sustains it.\n\nsave this and try one of these this week.\n\n#focus #deepwork #neuroscience #productivity #studytok",
@@ -37,7 +38,8 @@
     "el": "Δέκα ώρες συγκέντρωσης δεν είναι θέμα θέλησης. Να πώς τις διατηρεί πραγματικά ο εγκέφαλος.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#συγκέντρωση #deepwork #νευροεπιστήμη #παραγωγικότητα #studytok",
     "sr": "deset sati fokusa nije pitanje jake volje. evo kako ga mozak zaista održava.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#fokus #dubokirad #neuronauka #produktivnost #studytok",
     "pl": "Dziesięć godzin skupienia to nie kwestia siły woli. Oto jak mózg naprawdę to utrzymuje.\n\nZapisz to i wypróbuj w tym tygodniu jedną z tych rzeczy.\n\n#skupienie #deepwork #neuronauka #produktywność #studytok",
-    "cs": "deset hodin soustředění není otázka síly vůle. tady je, jak ho mozek doopravdy udrží.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#soustredeni #hlubokaprace #neurovedy #produktivita #studytok"
+    "cs": "deset hodin soustředění není otázka síly vůle. tady je, jak ho mozek doopravdy udrží.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#soustredeni #hlubokaprace #neurovedy #produktivita #studytok",
+    "tr": "On saat odaklanmak irade meselesi değil. Beynin bunu gerçekte nasıl sürdürdüğü burada.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#odaklanma #derinçalışma #nörobilim #üretkenlik #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -156,6 +158,14 @@
           "10+",
           "Hodin"
         ]
+      },
+      "tr": {
+        "lignes": [
+          "Nasıl",
+          "10+ saat",
+          "boyunca",
+          "Odaklanılır"
+        ]
       }
     },
     {
@@ -205,7 +215,7 @@
       },
       "de": {
         "titre": "Anhaltende Kognitive Last",
-        "intro": "Zehn Stunden intensiven Fokus zu halten erfordert ein sorgfältiges Gleichgewicht im präfrontalen Kortex. Die Motivation muss oben bleiben, während Ablenkungen leise bleiben, sonst übernehmen Aufgabenwechsel und Müdigkeit.",
+        "intro": "Zehn Stunden intensiven Fokus zu halten verlangt ein sorgfältiges Gleichgewicht im präfrontalen Kortex. Die Motivation muss oben bleiben, während Ablenkungen leise bleiben, sonst übernehmen ständige Aufgabenwechsel und geistige Müdigkeit.",
         "suite": "Tiefer Fokus beruht darauf, das Default-Mode-Netzwerk abzuschalten, das System hinter dem Abschweifen der Gedanken. Deep-Work-Blöcke mit kurzen Erholungspausen helfen dem Gehirn, seine Energie über den Tag zu verteilen."
       },
       "hu": {
@@ -232,6 +242,11 @@
         "titre": "Trvalá kognitivní zátěž",
         "intro": "Udržet intenzivní soustředění deset hodin vyžaduje pečlivou rovnováhu v prefrontální kůře. Motivace musí zůstat vysoko a rušivé vlivy tiše, jinak převládne přepínání úkolů a mentální únava.",
         "suite": "Hluboké soustředění závisí na vypnutí sítě výchozího režimu, systému za bloudícími myšlenkami. Bloky hluboké práce s krátkými pauzami pomáhají mozku hospodařit s energií přes den."
+      },
+      "tr": {
+        "titre": "Sürekli Bilişsel Yük",
+        "intro": "On saat boyunca yoğun odağı korumak, prefrontal kortekste dikkatli bir denge ister. Motivasyon yüksek kalmalı, dikkat dağıtıcılar sessiz kalmalı; yoksa görev değiştirme ve zihinsel yorgunluk devralır.",
+        "suite": "Derin odak, zihin gezintisinin ardındaki sistem olan varsayılan mod ağının kapanmasına dayanır. Kısa toparlanma molalı derin çalışma blokları, beynin gün boyu enerjisini yönetmesini sağlar."
       }
     },
     {
@@ -300,6 +315,11 @@
         "titre": "Protokoly hluboké práce",
         "intro": "Protokol hluboké práce je jednoduchý: pevný blok soustředěné práce, krátká pauza a další blok. Rytmus chrání pozornost a dlouhý den se zdá zvládnutelný.",
         "suite": "Začni devadesáti minutami na jednom úkolu, pak deset minut odpočívej mimo obrazovky. Opakuj třikrát až čtyřikrát a nejtěžší práci dej do prvního bloku."
+      },
+      "tr": {
+        "titre": "Derin Çalışma Protokolleri",
+        "intro": "Derin çalışma protokolü basittir: sabit bir odaklı çalışma bloğu, kısa bir mola, sonra bir blok daha. Bu ritim dikkati korur ve uzun bir günü yönetilebilir kılar.",
+        "suite": "Tek bir görevde doksan dakikayla başla, sonra ekranlardan uzakta on dakika dinlen. Üç ya da dört kez tekrarla ve en zor işi ilk bloğa koy."
       }
     },
     {
@@ -368,6 +388,11 @@
         "titre": "Lekce každý večer",
         "intro": "Tohle všechno nezjišťuji od nuly. Každý večer projdu jednu krátkou lekci v aplikaci Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
         "suite": "Píšou je skuteční profesoři a následuje malý kvíz. Díky tomu den zakončím s něčím novým v hlavě."
+      },
+      "tr": {
+        "titre": "Her Gece Bir Ders",
+        "intro": "Bütün bunları sıfırdan araştırmıyorum. Her gece Sophia ile kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Dersleri gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Günü bir şey öğrenmiş olarak bitirmeme yardım ediyor."
       }
     },
     {
@@ -441,6 +466,11 @@
         "titre": "Realita výkonu",
         "intro": "Dlouhý kognitivní výkon omezuje zásoba energie mozku a cirkadiánní rytmus. Vynucovat deset hodin vrcholného soustředění se obvykle vymstí a rozhodování i pozornost se zhorší.",
         "suite": "Uprav prostředí a řaď úkoly podle priority, ať chráníš mentální zdroje, místo honby za vytrvalostí. Stálé výsledky přinášejí dobré návyky a dostatek odpočinku."
+      },
+      "tr": {
+        "titre": "Performans Gerçeği",
+        "intro": "Uzun süreli bilişsel performansı beynin enerji kaynağı ve sirkadiyen ritim sınırlar. On saat kesintisiz zirve odak zorlamak genellikle ters teper; kararlar ve dikkat kötüleşir.",
+        "suite": "Dayanıklılığın peşinden koşmak yerine ortamı tasarla ve görevleri önceliklendirerek zihinsel kaynaklarını koru. İstikrarlı sonuç, iyi alışkanlıklardan ve yeterli dinlenmeden gelir."
       }
     },
     {
@@ -509,6 +539,11 @@
         "titre": "Mapování energie",
         "intro": "Bdělost během dne stoupá a klesá. Když zjistíš, kdy se soustředíš nejlépe, nejtěžší úkoly zařadíš do těchto oken a ty snadné do útlumů.",
         "suite": "Po týden si každé dvě hodiny zapiš, jak ostře se cítíš. Pak si zítřek naplánuj podle vzorce, který uvidíš."
+      },
+      "tr": {
+        "titre": "Enerji Haritası",
+        "intro": "Uyanıklık gün boyu inip çıkar. En iyi ne zaman odaklandığını fark etmek, en zor görevleri o aralıklara, kolay olanları çukurlara yerleştirmeni sağlar.",
+        "suite": "Bir hafta boyunca iki saatte bir ne kadar zinde hissettiğini not al. Sonra yarını gördüğün örüntüye göre planla."
       }
     },
     {
@@ -577,6 +612,11 @@
         "titre": "Plánované zotavení",
         "intro": "Zotavení patří k dlouhému soustředění. Chůze, dobré jídlo a odchod od obrazovek doplní energii, kterou hluboká práce spotřebuje.",
         "suite": "Pauzy plánuj jako schůzky. Opravdová desetiminutová přestávka po devadesáti minutách udrží poslední hodinu skoro stejně ostrou jako první."
+      },
+      "tr": {
+        "titre": "Planlı Toparlanma",
+        "intro": "Toparlanma uzun odağın bir parçasıdır. Yürümek, iyi beslenmek ve ekranlardan uzaklaşmak derin çalışmanın tükettiği enerjiyi yeniden doldurur.",
+        "suite": "Molaları toplantı gibi planla. Her doksan dakikada bir gerçek on dakikalık ara, son saatini ilk saat kadar keskin tutar."
       }
     }
   ]

@@ -22,7 +22,8 @@
     "el": "Πώς να ξεκινάς δουλειά όταν δεν έχεις όρεξη",
     "sr": "kako da počneš da radiš kad ti se ne radi",
     "pl": "Jak zacząć pracę, gdy ci się nie chce",
-    "cs": "jak začít pracovat, když se ti nechce"
+    "cs": "jak začít pracovat, když se ti nechce",
+    "tr": "Canın İstemediğinde İşe Nasıl Başlanır"
   },
   "legendes": {
     "en": "starting is the hardest part. here's what the brain is doing and how to make it easier.\n\nsave this and try one of these today.\n\n#productivity #motivation #neuroscience #focus #studytok",
@@ -37,7 +38,8 @@
     "el": "Το να ξεκινήσεις είναι το πιο δύσκολο κομμάτι. Να τι κάνει ο εγκέφαλος και πώς να το κάνεις πιο εύκολο.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#παραγωγικότητα #κίνητρο #νευροεπιστήμη #συγκέντρωση #studytok",
     "sr": "početak je najteži deo. evo šta mozak radi i kako da ti bude lakše.\n\nsačuvaj ovo i probaj jedno od ovoga danas.\n\n#produktivnost #motivacija #neuronauka #fokus #studytok",
     "pl": "Zaczynanie jest najtrudniejsze. Oto co robi wtedy mózg i jak to sobie ułatwić.\n\nZapisz to i wypróbuj dziś jedną z tych rzeczy.\n\n#produktywność #motywacja #neuronauka #skupienie #studytok",
-    "cs": "začít je nejtěžší. tady je, co dělá mozek a jak mu to usnadnit.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#produktivita #motivace #neurovedy #soustredeni #studytok"
+    "cs": "začít je nejtěžší. tady je, co dělá mozek a jak mu to usnadnit.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#produktivita #motivace #neurovedy #soustredeni #studytok",
+    "tr": "Başlamak en zor kısım. Beynin o sırada ne yaptığı ve bunu nasıl kolaylaştırabileceğin burada.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#üretkenlik #motivasyon #nörobilim #odaklanma #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -156,6 +158,14 @@
           "se ti",
           "nechce"
         ]
+      },
+      "tr": {
+        "lignes": [
+          "Canın",
+          "istemediğinde",
+          "işe nasıl",
+          "Başlanır"
+        ]
       }
     },
     {
@@ -232,6 +242,11 @@
         "titre": "Pochopení zahájení úkolu",
         "intro": "Zahájení úkolu závisí na přední cingulární kůře, oblasti, která poměřuje námahu s možnou odměnou. Pomáhá ti srovnat okamžitou cenu začátku s dlouhodobým ziskem z dokončení.",
         "suite": "Když cítíš odpor, tato oblast často upřednostňuje pohodlí teď před cíli později. Už samotné všimnutí si toho napětí ti pomůže překročit první mentální překážku."
+      },
+      "tr": {
+        "titre": "Göreve Başlamayı Anlamak",
+        "intro": "Bir göreve başlamak, çabayı olası ödülle tartan bir bölge olan anterior singulat kortekse bağlıdır. Başlamanın anlık bedeliyle bitirmenin uzun vadeli kazancını kıyaslamana yardım eder.",
+        "suite": "Direnç hissettiğinde bu bölge çoğu zaman hedeflerden çok şimdiki rahatı tercih eder. Bu gerilimi fark etmek bile ilk zihinsel engeli aşmana yardımcı olur."
       }
     },
     {
@@ -308,6 +323,11 @@
         "titre": "Snížení mentálního tření",
         "intro": "Mentální setrvačnost často vzniká tím, že vidíš velký úkol jako jeden obrovský blok. Rozdělení na drobné kousky snižuje námahu, kterou mozek očekává, a usnadňuje se rozjet.",
         "suite": "Tento přístup mikrokroků přesouvá pozornost od konečného cíle k další činnosti. Lehčí mentální zátěž znamená nižší bariéru pro začátek dalšího projektu."
+      },
+      "tr": {
+        "titre": "Zihinsel Sürtünmeyi Azaltmak",
+        "intro": "Zihinsel atalet çoğu zaman büyük bir işi tek koca blok olarak görmekten gelir. Onu küçük parçalara bölmek, beynin beklediği çabayı düşürür ve harekete geçmeyi kolaylaştırır.",
+        "suite": "Bu mikro adım yaklaşımı dikkati nihai hedeften sıradaki eyleme kaydırır. Daha hafif bir zihinsel yük, bir sonraki projeye başlamanın önündeki engelin düşmesi demektir."
       }
     },
     {
@@ -364,7 +384,7 @@
       },
       "sr": {
         "titre": "Šta Radim Prvo",
-        "intro": "Pre nego što odlutam u nešto drugo, odradim lekciju od 10 minuta u aplikaciji Sophia. Jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "intro": "Pre nego što odlutam u nešto drugo, odradim lekciju od 10 minuta u aplikaciji Sophia. Jedna lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
         "suite": "Svaku pišu pravi profesori i završava se malim kvizom. Pokrene me i onih dana kad mi se ne radi."
       },
       "pl": {
@@ -376,6 +396,11 @@
         "titre": "S čím začínám",
         "intro": "Než se zakopu do králičí nory, dám si desetiminutovou lekci v aplikaci Sophia. Jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
         "suite": "Každou napsali skuteční profesoři a končí malým kvízem. Rozpohybuje mě to i v dny, kdy se mi nechce."
+      },
+      "tr": {
+        "titre": "İlk Yaptığım Şey",
+        "intro": "Konuya dalıp gitmeden önce Sophia ile 10 dakikalık dersimi yapıyorum. Günde bir kısa ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Her biri gerçek profesörler tarafından yazılıyor ve küçük bir quizle bitiyor. Canım istemeyen günlerde beni harekete geçiriyor."
       }
     },
     {
@@ -449,6 +474,11 @@
         "titre": "Budování stálého tempa",
         "intro": "Vnější podněty pomáhají překonat vnitřní odpor. Zjednoduš si pracovní prostor a odstraň rušivé vlivy, a mozek se snáz přepne do pracovního režimu.",
         "suite": "Začni velmi malým úkolem a vybuduj si skutečný rozjezd. Opakování takových mikrostartů vytváří zpětnovazební smyčku, díky které se další začátek zdá méně těžký."
+      },
+      "tr": {
+        "titre": "Sağlam Bir İvme Kurmak",
+        "intro": "Dış ipuçları iç direnci aşmaya yardım eder. Çalışma alanını sadeleştir ve dikkat dağıtıcıları kaldır; beyin iş moduna daha kolay geçer.",
+        "suite": "Gerçek bir ivme için çok küçük bir görevle başla. Bu mikro başlangıçları tekrarlamak, bir sonrakini daha az ağır hissettiren bir geri bildirim döngüsü yaratır."
       }
     },
     {
@@ -517,6 +547,11 @@
         "titre": "Start na dvě minuty",
         "intro": "Proti startu na dvě minuty se těžko argumentuje. Otevři dokument, obuj si boty, napiš jednu větu. Mozku je mnohem snazší pokračovat, než začít.",
         "suite": "Řekni si, že uděláš jen dvě minuty. Většinou budeš pokračovat, a když ne, návyk ti stejně zůstal."
+      },
+      "tr": {
+        "titre": "İki Dakikalık Başlangıç",
+        "intro": "İki dakika süren bir başlangıca itiraz etmek zordur. Belgeyi aç, ayakkabıları giy, tek bir cümle yaz. Beyin devam etmeyi, başlamaktan çok daha kolay bulur.",
+        "suite": "Kendine yalnızca iki dakika çalışacağını söyle. Çoğu zaman devam edersin, etmesen bile alışkanlığı canlı tutmuş olursun."
       }
     },
     {
@@ -559,7 +594,7 @@
       "de": {
         "titre": "Den Start Belohnen",
         "intro": "Das Gehirn lernt aus dem, was direkt nach einer Handlung passiert. Folgt auf den Start etwas Angenehmes, wird der nächste Start leichter.",
-        "suite": "Verbinde die ersten Minuten mit etwas Kleinem, das du magst, etwa einer Lieblings-Playlist oder einem guten Getränk. Mit der Zeit wird schon das Hinsetzen zum guten Teil."
+        "suite": "Verbinde die ersten Minuten mit etwas Kleinem, das du magst, etwa einer Lieblings-Playlist oder einem guten Getränk. Mit der Zeit wird schon das Hinsetzen zu dem Teil, der sich gut anfühlt."
       },
       "hu": {
         "titre": "A kezdés megjutalmazása",
@@ -585,6 +620,11 @@
         "titre": "Odměna za začátek",
         "intro": "Mozek se učí z toho, co se stane hned po činnosti. Když po začátku přijde něco příjemného, další začátek je snazší.",
         "suite": "Spoj první minuty s něčím malým, co si užíváš, třeba s oblíbeným playlistem nebo dobrým nápojem. Časem se z usednutí k práci stane ta příjemná část."
+      },
+      "tr": {
+        "titre": "Başlangıcı Ödüllendirmek",
+        "intro": "Beyin, bir eylemden hemen sonra olanlardan öğrenir. Başlamanın ardından hoş bir şey geliyorsa sonraki başlangıç kolaylaşır.",
+        "suite": "İlk dakikaları sevdiğin küçük bir şeyle eşle: favori bir çalma listesi ya da güzel bir içecek gibi. Zamanla masaya oturmak iyi hissettiren kısım olur."
       }
     }
   ]

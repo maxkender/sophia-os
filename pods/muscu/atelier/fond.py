@@ -152,6 +152,18 @@ for i, s in enumerate(post["slides"], start=1):
         img[trou] = doux[trou]
         print(f"#{i} : {int(trou.sum())} px repris de son collage, de part et d'autre de la couture")
         masque[:] = 0
+    # une zone marquée « v » (6e élément) se remplit colonne par colonne même sans `vertical` ;
+    # le reste de la slide garde la retouche FSR
+    zones_v = [z for z in e.get("zones", []) if len(z) > 5 and z[5] == "v"]
+    reste = None
+    if zones_v and not e.get("vertical"):
+        dans = np.zeros(masque.shape, bool)
+        for z in zones_v:
+            dans[z[1] : z[1] + z[3], z[0] : z[0] + z[2]] = True
+        reste = masque.copy()
+        reste[dans] = 0
+        masque[~dans] = 0
+        e = dict(e, vertical="fondu")
     if e.get("vertical") and masque.any():
         img = img.copy()
         # les petits écarts entre deux trous d'une même colonne se ferment : sa chambre se lit au-dessus et au-dessous de tout le texte
@@ -195,6 +207,8 @@ for i, s in enumerate(post["slides"], start=1):
         img[trou] = doux[trou]
         print(f"#{i} : {int(trou.sum())} px repris de sa chambre au-dessus")
         masque[:] = 0
+    if reste is not None:
+        masque = reste
     sortie = img.copy()
     mode = cv2.xphoto.INPAINT_FSR_FAST if rapide else cv2.xphoto.INPAINT_FSR_BEST
     if masque.any():

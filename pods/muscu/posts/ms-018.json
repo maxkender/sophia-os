@@ -20,7 +20,7 @@
   },
   "legendes": {
     "fr": "Exos rapides pour des abdos en béton ! 🔥\n• Mountain climber : 45 s\n• Lever de jambes : 45 s\n• Essuie-glace : 45 s\n• Rameur : 45 s\n• Pike-to-plank : 45 s\n• Superman : 45 s\n• Gainage de côté : 45 s\n15 s de repos entre chaque 👊\n\n#abdos #gainage #homeworkout #sansmatériel #musculation",
-    "en": "Quick exercises for rock-solid abs! 🔥\n• Mountain climbers: 45 s\n• Leg raises: 45 s\n• Windshield wipers: 45 s\n• Rowers: 45 s\n• Pike-to-plank: 45 s\n• Superman: 45 s\n• Side plank: 45 s\n15 s rest between each 👊\n\n#abs #core #homeworkout #noequipment #calisthenics",
+    "en": "Quick exercises for rock-solid abs! 🔥\n• Mountain climbers: 45 s\n• Leg raises: 45 s\n• Windshield wipers: 45 s\n• Rowers: 45 s\n• Pike-to-plank: 45 s\n• Superman: 45 s\n• Side plank: 45 s\n15 sec of rest between each 👊\n\n#abs #core #homeworkout #noequipment #calisthenics",
     "sr": "Brze vežbe za čelične trbušnjake! 🔥\n• Planinari: 45 s\n• Podizanje nogu: 45 s\n• Brisači: 45 s\n• Veslanje: 45 s\n• Pike u plank: 45 s\n• Superman: 45 s\n• Bočni plank: 45 s\n15 s odmora između svake 👊\n\n#trbušnjaci #plank #kucnitrening #bezopreme #trening",
     "hu": "Gyors gyakorlatok kőkemény hasizomért! 🔥\n• Hegymászó: 45 mp\n• Lábemelés: 45 mp\n• Ablaktörlő: 45 mp\n• Evezés: 45 mp\n• Pike-ból plank: 45 mp\n• Superman: 45 mp\n• Oldalsó plank: 45 mp\n15 mp pihenő a gyakorlatok között 👊\n\n#hasizom #plank #otthoniedzés #eszköznélkül #edzés",
     "it": "Esercizi veloci per addominali d’acciaio! 🔥\n• Mountain climber: 45 s\n• Sollevamento gambe: 45 s\n• Tergicristallo: 45 s\n• Rematore: 45 s\n• Pike to plank: 45 s\n• Superman: 45 s\n• Plank laterale: 45 s\n15 s di riposo tra ognuno 👊\n\n#addominali #plank #allenamentoacasa #corpolibero #workout",
@@ -87,8 +87,14 @@
           [
             200,
             15,
-            620,
-            268
+            680,
+            105
+          ],
+          [
+            280,
+            135,
+            520,
+            150
           ]
         ],
         "seuil": 60,
@@ -127,7 +133,8 @@
             "el": "κοιλιά;"
           }
         }
-      ]
+      ],
+      "fond": "images/fond/7541852043972054294/1.jpg"
     },
     {
       "image": "images/source/7541852043972054294/2.jpg",
@@ -509,7 +516,8 @@
             "glucides": "Υδατάνθρακες"
           }
         }
-      }
+      },
+      "fond": "images/fond/7541852043972054294/1-vide.jpg"
     },
     {
       "image": "images/source/7541852043972054294/6.jpg",
@@ -733,21 +741,24 @@
             30,
             790,
             150,
-            "noir"
+            "noir",
+            "v"
           ],
           [
             180,
             195,
             270,
             125,
-            "corail"
+            "corail",
+            "v"
           ],
           [
             595,
             195,
             345,
             125,
-            "corail"
+            "corail",
+            "v"
           ],
           [
             110,
@@ -772,13 +783,14 @@
           "largeur": 1000,
           "textes": {
             "fr": "15 s de repos",
-            "en": "15 s rest",
+            "en": "15 sec of rest",
             "sr": "15 s odmora",
             "hu": "15 mp pihenő",
             "it": "15 s di riposo",
             "pt-BR": "15 s de descanso",
             "el": "15 δευτ. ξεκούραση"
-          }
+          },
+          "ajuste": 702
         },
         {
           "y": 304,
@@ -848,7 +860,8 @@
             "el": "προπονήσεις"
           }
         }
-      ]
+      ],
+      "fond": "images/fond/7541852043972054294/9.jpg"
     }
   ]
 }

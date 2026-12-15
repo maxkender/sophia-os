@@ -60,6 +60,7 @@ def masque_de(s):
         ecart = np.abs(morceau - fond).sum(axis=2)
         masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], (ecart > e.get("seuil", 90)).astype(np.uint8) * 255)
     # `ombre_portee` : [dx, dy] : son ombre, décalée sous ses lettres, est retirée avec elles
+    lettres = masque.copy()
     if e.get("ombre_portee"):
         ox, oy = e["ombre_portee"]
         for k in range(1, max(abs(ox), abs(oy)) + 1):
@@ -69,9 +70,10 @@ def masque_de(s):
     d = e.get("dilate", 6)
     large = cv2.dilate(masque, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
     # `garder` : des rectangles (une tête sous son texte) où seuls ses pixels de texte, à peine
-    # élargis, sont retirés : ses cheveux autour restent les siens.
+    # élargis, sont retirés : ses cheveux autour restent les siens (son ombre translucide y reste,
+    # sous la nôtre).
     for x, y, l, h in e.get("garder", []):
-        large[y : y + h, x : x + l] = cv2.dilate(masque, np.ones((5, 5), np.uint8))[y : y + h, x : x + l]
+        large[y : y + h, x : x + l] = cv2.dilate(lettres, np.ones((5, 5), np.uint8))[y : y + h, x : x + l]
     return img, large
 
 

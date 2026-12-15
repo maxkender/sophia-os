@@ -1,0 +1,550 @@
+{
+ "id": "at-066",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7717711928423894305",
+  "vues": 13500,
+  "publie_le": "2026-12-10",
+  "accroche": "courir 3 fois / par semaine / pas plus, pas moins"
+ },
+ "titre": {
+  "en": "running 3 times a week do and don’ts",
+  "fr": "courir 3 fois par semaine : les do & don’ts",
+  "de": "3-mal pro woche laufen: die do & don’ts",
+  "it": "correre 3 volte a settimana: i do & don’ts",
+  "es-419": "correr 3 veces por semana: los do & don’ts",
+  "hu": "heti 3 futás: a do & don’ts",
+  "ro": "alergat de 3 ori pe săptămână: do & don’ts",
+  "tr": "haftada 3 koşu: do & don’ts",
+  "el": "τρέξιμο 3 φορές τη βδομάδα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runnergirl #girlswhorun #runningtips #trainingplan",
+  "fr": "#courir #courseapied #running #debutante #runnergirl",
+  "de": "#laufen #running #trainingsplan #girlswhorun #lauftipps",
+  "it": "#corsa #running #allenamento #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #entrenamiento #girlswhorun #tipsderunning",
+  "hu": "#futás #running #edzésterv #girlswhorun #futótippek",
+  "ro": "#alergare #running #antrenament #girlswhorun #sfaturi",
+  "tr": "#koşu #running #antrenman #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #προπόνηση #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « courir 3 fois par semaine, pas plus, pas moins » (@hannah.run5, 13,5 k, 10/12), 1er de la liste du 15/12 (gardé du 14/12 pour ne pas doubler at-063 le même jour). Son semainier (25' facile, renfo 10', 25' accél., 40' long, balade) et ses « pourquoi 3 fois » refaits en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque (les siennes : Garmin, Hoka, Salomon). Carte Calyra au milieu des « Do » de « la récup » (slide 4), à côté de son « tu manges assez » ; une slide « dans 3 mois » ferme le post. Pas d'angle de placement (relevé du 11/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-longue.png",
+   "en": {
+    "titre": "running 3 times a week\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir 3 fois par semaine :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "3-mal pro woche laufen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre 3 volte a settimana:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr 3 veces por semana:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "heti 3 futás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat de 3 ori pe săptămână:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "haftada 3 koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο 3 φορές τη βδομάδα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/chrono.png",
+    "images/objets/chaussures-trail.png"
+   ],
+   "dont": [
+    "images/objets/reveil.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "your week",
+    "do": [
+     "25 min\neasy",
+     "25 min with\npick-ups",
+     "40 min long\non saturday"
+    ],
+    "dont": [
+     "3 days in\na row",
+     "a 4th run\njust because"
+    ]
+   },
+   "fr": {
+    "titre": "ta semaine",
+    "do": [
+     "25 min\nfacile",
+     "25 min avec\naccélérations",
+     "40 min\nle samedi"
+    ],
+    "dont": [
+     "3 jours\nde suite",
+     "une 4e sortie\npour rien"
+    ]
+   },
+   "de": {
+    "titre": "deine woche",
+    "do": [
+     "25 min\nlocker",
+     "25 min mit\nsteigerungen",
+     "40 min lang\nam samstag"
+    ],
+    "dont": [
+     "3 tage\nam stück",
+     "ein 4. lauf\neinfach so"
+    ]
+   },
+   "it": {
+    "titre": "la tua settimana",
+    "do": [
+     "25 min\nfacili",
+     "25 min con\nallunghi",
+     "40 min lunghi\nil sabato"
+    ],
+    "dont": [
+     "3 giorni\ndi fila",
+     "una 4ª corsa\ncosì"
+    ]
+   },
+   "es-419": {
+    "titre": "tu semana",
+    "do": [
+     "25 min\nsuave",
+     "25 min con\ncambios",
+     "40 min largos\nel sábado"
+    ],
+    "dont": [
+     "3 días\nseguidos",
+     "una 4ª salida\nporque sí"
+    ]
+   },
+   "hu": {
+    "titre": "a heted",
+    "do": [
+     "25 perc\nlaza",
+     "25 perc\ngyorsításokkal",
+     "szombaton\n40 perc"
+    ],
+    "dont": [
+     "3 nap\negymás után",
+     "egy 4. futás\ncsak úgy"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna ta",
+    "do": [
+     "25 min\nușor",
+     "25 min cu\naccelerări",
+     "40 min\nsâmbăta"
+    ],
+    "dont": [
+     "3 zile\nla rând",
+     "o a 4-a tură\ndegeaba"
+    ]
+   },
+   "tr": {
+    "titre": "haftan",
+    "do": [
+     "25 dk\nrahat",
+     "25 dk\nhızlanmalı",
+     "cumartesi\n40 dk"
+    ],
+    "dont": [
+     "üst üste\n3 gün",
+     "bir 4. koşu\nöylesine"
+    ]
+   },
+   "el": {
+    "titre": "η εβδομάδα σου",
+    "do": [
+     "25 λεπτά\nχαλαρά",
+     "25 λεπτά με\nεπιταχύνσεις",
+     "40 λεπτά\nτο σάββατο"
+    ],
+    "dont": [
+     "3 μέρες\nστη σειρά",
+     "4ο τρέξιμο\nέτσι απλά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/masque.png",
+    "images/objets/tortue.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/gourde.png"
+   ],
+   "en": {
+    "titre": "why 3",
+    "do": [
+     "rest makes\nyou progress",
+     "1 easy run\nfor breathing",
+     "1 faster run\nto improve"
+    ],
+    "dont": [
+     "3 hard\nruns",
+     "skipping the\nlong one"
+    ]
+   },
+   "fr": {
+    "titre": "pourquoi 3 fois",
+    "do": [
+     "le repos fait\nprogresser",
+     "1 facile\npour le fond",
+     "1 rapide\npour avancer"
+    ],
+    "dont": [
+     "3 sorties\ndures",
+     "zapper\nla longue"
+    ]
+   },
+   "de": {
+    "titre": "warum 3-mal",
+    "do": [
+     "pausen machen\ndich besser",
+     "1 lockerer\nfürs atmen",
+     "1 schneller\nfürs tempo"
+    ],
+    "dont": [
+     "3 harte\nläufe",
+     "den langen\nweglassen"
+    ]
+   },
+   "it": {
+    "titre": "perché 3 volte",
+    "do": [
+     "il riposo\nfa migliorare",
+     "1 facile\nper il fiato",
+     "1 più veloce\nper migliorare"
+    ],
+    "dont": [
+     "3 corse\ndure",
+     "saltare\nil lungo"
+    ]
+   },
+   "es-419": {
+    "titre": "por qué 3",
+    "do": [
+     "descansar\nte mejora",
+     "1 suave\npara el aire",
+     "1 más rápida\npara mejorar"
+    ],
+    "dont": [
+     "3 salidas\nduras",
+     "saltarte\nla larga"
+    ]
+   },
+   "hu": {
+    "titre": "miért 3",
+    "do": [
+     "a pihenés\nfejleszt",
+     "1 laza\na légzésért",
+     "1 gyorsabb\na fejlődésért"
+    ],
+    "dont": [
+     "3 kemény\nfutás",
+     "kihagyni\na hosszút"
+    ]
+   },
+   "ro": {
+    "titre": "de ce 3",
+    "do": [
+     "pauza te\nface mai bună",
+     "1 ușoară\npentru suflu",
+     "1 rapidă\npentru progres"
+    ],
+    "dont": [
+     "3 ture\ngrele",
+     "să sari\ntura lungă"
+    ]
+   },
+   "tr": {
+    "titre": "neden 3",
+    "do": [
+     "dinlenmek\ngeliştirir",
+     "nefes için\n1 rahat",
+     "gelişmek için\n1 hızlı"
+    ],
+    "dont": [
+     "3 zor\nkoşu",
+     "uzunu\natlamak"
+    ]
+   },
+   "el": {
+    "titre": "γιατί 3",
+    "do": [
+     "η ξεκούραση\nσε βελτιώνει",
+     "1 χαλαρό\nγια ανάσα",
+     "1 γρήγορο\nγια πρόοδο"
+    ],
+    "dont": [
+     "3 δύσκολα\nτρεξίματα",
+     "να παραλείπεις\nτο μεγάλο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bol-riz-poulet.png",
+    "calyra",
+    "images/objets/rouleau.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/cafes.png"
+   ],
+   "en": {
+    "titre": "recovery",
+    "do": [
+     "eating\nenough",
+     "your macros in\nthe calyra app",
+     "roll your\nlegs"
+    ],
+    "dont": [
+     "under-\neating",
+     "coffee\nas lunch"
+    ]
+   },
+   "fr": {
+    "titre": "la récup",
+    "do": [
+     "manger\nassez",
+     "tes macros via\nl’appli calyra",
+     "rouleau sur\nles jambes"
+    ],
+    "dont": [
+     "manger\ntrop peu",
+     "un café en\nguise de repas"
+    ]
+   },
+   "de": {
+    "titre": "die erholung",
+    "do": [
+     "genug\nessen",
+     "makros in der\ncalyra-app",
+     "beine\nausrollen"
+    ],
+    "dont": [
+     "zu wenig\nessen",
+     "kaffee als\nmittagessen"
+    ]
+   },
+   "it": {
+    "titre": "il recupero",
+    "do": [
+     "mangiare\nabbastanza",
+     "i tuoi macro\nnell’app calyra",
+     "rullo sulle\ngambe"
+    ],
+    "dont": [
+     "mangiare\ntroppo poco",
+     "caffè come\npranzo"
+    ]
+   },
+   "es-419": {
+    "titre": "la recuperación",
+    "do": [
+     "comer\nsuficiente",
+     "tus macros en\nla app calyra",
+     "rodillo en\nlas piernas"
+    ],
+    "dont": [
+     "comer\nmuy poco",
+     "café como\nalmuerzo"
+    ]
+   },
+   "hu": {
+    "titre": "a regeneráció",
+    "do": [
+     "elég\nevés",
+     "makrók a\ncalyra\nalkalmazásban",
+     "görgőzd a\nlábad"
+    ],
+    "dont": [
+     "túl kevés\nevés",
+     "kávé\nebéd helyett"
+    ]
+   },
+   "ro": {
+    "titre": "recuperarea",
+    "do": [
+     "să mănânci\ndestul",
+     "macro-urile în\naplicația\ncalyra",
+     "rulou pe\npicioare"
+    ],
+    "dont": [
+     "să mănânci\nprea puțin",
+     "cafea în loc\nde prânz"
+    ]
+   },
+   "tr": {
+    "titre": "toparlanma",
+    "do": [
+     "yeterince\nyemek",
+     "makrolar\ncalyra\nuygulamasında",
+     "bacaklara\nrulo"
+    ],
+    "dont": [
+     "çok az\nyemek",
+     "öğle yemeği\nyerine kahve"
+    ]
+   },
+   "el": {
+    "titre": "η αποκατάσταση",
+    "do": [
+     "να τρως\nαρκετά",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ρολό στα\nπόδια"
+    ],
+    "dont": [
+     "να τρως\nπολύ λίγο",
+     "καφές για\nμεσημεριανό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/medaille.png",
+    "images/objets/carnet.png",
+    "images/objets/casquette.png"
+   ],
+   "dont": [
+    "images/objets/sac-sport.png",
+    "images/objets/journal.png"
+   ],
+   "en": {
+    "titre": "in 3 months",
+    "do": [
+     "10 km in\n3 months",
+     "it fits a\nreal life",
+     "a sunday\nwalk"
+    ],
+    "dont": [
+     "cramming runs\ninto weekends",
+     "quitting after\na bad week"
+    ]
+   },
+   "fr": {
+    "titre": "dans 3 mois",
+    "do": [
+     "10 km en\n3 mois",
+     "ça rentre dans\nune vraie vie",
+     "une balade\nle dimanche"
+    ],
+    "dont": [
+     "tout caser\nle week-end",
+     "lâcher après\nun coup dur"
+    ]
+   },
+   "de": {
+    "titre": "in 3 monaten",
+    "do": [
+     "10 km in\n3 monaten",
+     "passt in ein\nechtes leben",
+     "sonntags\nspazieren"
+    ],
+    "dont": [
+     "alles aufs\nwochenende",
+     "aufgeben nach\nmieser woche"
+    ]
+   },
+   "it": {
+    "titre": "tra 3 mesi",
+    "do": [
+     "10 km in\n3 mesi",
+     "sta in una\nvita vera",
+     "passeggiata\nla domenica"
+    ],
+    "dont": [
+     "tutto nel\nweekend",
+     "mollare\nal primo stop"
+    ]
+   },
+   "es-419": {
+    "titre": "en 3 meses",
+    "do": [
+     "10 km en\n3 meses",
+     "cabe en una\nvida real",
+     "un paseo\nel domingo"
+    ],
+    "dont": [
+     "todo el\nfin de semana",
+     "rendirte tras\nmala semana"
+    ]
+   },
+   "hu": {
+    "titre": "3 hónap múlva",
+    "do": [
+     "10 km\n3 hónap alatt",
+     "belefér egy\nigazi életbe",
+     "vasárnapi\nséta"
+    ],
+    "dont": [
+     "mindent\nhétvégére",
+     "feladni egy\nrossz hét után"
+    ]
+   },
+   "ro": {
+    "titre": "în 3 luni",
+    "do": [
+     "10 km în\n3 luni",
+     "încape într-o\nviață reală",
+     "o plimbare\nduminica"
+    ],
+    "dont": [
+     "totul în\nweekend",
+     "să renunți\nla primul eșec"
+    ]
+   },
+   "tr": {
+    "titre": "3 ay sonra",
+    "do": [
+     "3 ayda\n10 km",
+     "gerçek hayata\nsığar",
+     "pazar\nyürüyüşü"
+    ],
+    "dont": [
+     "hepsi hafta\nsonuna",
+     "kötü haftadan\nsonra bırakmak"
+    ]
+   },
+   "el": {
+    "titre": "σε 3 μήνες",
+    "do": [
+     "10 χλμ σε\n3 μήνες",
+     "χωράει σε\nαληθινή ζωή",
+     "βόλτα την\nκυριακή"
+    ],
+    "dont": [
+     "όλα το\nσαββατοκύριακο",
+     "παραίτηση σε\nκακή βδομάδα"
+    ]
+   }
+  }
+ ]
+}

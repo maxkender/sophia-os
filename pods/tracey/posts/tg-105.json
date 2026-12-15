@@ -1,0 +1,712 @@
+{
+ "id": "tg-105",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7708842442249817376",
+  "vues": 347900,
+  "publie_le": "2026-11-16",
+  "accroche": "5 unhealthy habits that could be trauma responses (part 2)"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Unhealthy Habits That Could Be Trauma Responses (Part 2) », 347900 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 0370970a, sans logo ni « pro tip ») et la slide Artura (tableau a-amandier).",
+ "titre": {
+  "en": "5 Unhealthy Habits That Could Be Trauma Responses (Part 2)",
+  "bg": "5 нездравословни навика, които може да са реакции на травма (част 2)",
+  "cs": "5 nezdravých návyků, které mohou být reakcí na trauma (část 2)",
+  "de": "5 ungesunde Gewohnheiten, die Traumareaktionen sein könnten (Teil 2)",
+  "es-419": "5 hábitos poco saludables que podrían ser respuestas al trauma (parte 2)",
+  "fr": "5 habitudes malsaines qui pourraient être des réponses au trauma (partie 2)",
+  "hu": "5 egészségtelen szokás, ami traumareakció lehet (2. rész)",
+  "it": "5 abitudini poco sane che potrebbero essere risposte al trauma (parte 2)",
+  "lv": "5 neveselīgi ieradumi, kas var būt traumas reakcijas (2. daļa)",
+  "pt-BR": "5 hábitos nada saudáveis que podem ser respostas ao trauma (Parte 2)",
+  "sr": "5 nezdravih navika koje mogu biti reakcije na traumu (2. deo)",
+  "tr": "Travma tepkisi olabilecek 5 sağlıksız alışkanlık (2. bölüm)"
+ },
+ "legendes": {
+  "en": "#trauma #traumaresponse #healing #mentalhealth #psychology",
+  "bg": "#травма #реакцииотравма #изцеление #психичноздраве #психология",
+  "cs": "#trauma #reakcenatrauma #uzdravení #duševnízdraví #psychologie",
+  "de": "#trauma #traumareaktion #heilung #psychischegesundheit #psychologie",
+  "es-419": "#trauma #respuestaaltrauma #sanacion #saludmental #psicologia",
+  "fr": "#trauma #reponseautrauma #guerison #santementale #psychologie",
+  "hu": "#trauma #traumaresponse #healing #mentalhealth #psychology",
+  "it": "#trauma #rispostaaltrauma #guarigione #salutementale #psicologia",
+  "lv": "#trauma #traumasreakcija #dziedināšana #garīgāveselība #psiholoģija",
+  "pt-BR": "#trauma #traumaresponse #healing #mentalhealth #psychology",
+  "sr": "#trauma #traumaresponse #healing #mentalhealth #psychology",
+  "tr": "#trauma #traumaresponse #healing #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-105.jpg": "0370970a-f86c-4960-8ba7-488524d7d5fa",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic105-0.jpg",
+   "en": {
+    "titre": "5 Unhealthy Habits That Could Be Trauma Responses (Part 2)"
+   },
+   "bg": {
+    "titre": "5 нездравословни навика, които може да са реакции на травма (част 2)"
+   },
+   "cs": {
+    "titre": "5 nezdravých návyků, které mohou být reakcí na trauma (část 2)"
+   },
+   "de": {
+    "titre": "5 ungesunde Gewohnheiten, die Traumareaktionen sein könnten (Teil 2)"
+   },
+   "es-419": {
+    "titre": "5 hábitos poco saludables que podrían ser respuestas al trauma (parte 2)"
+   },
+   "fr": {
+    "titre": "5 habitudes malsaines qui pourraient être des réponses au trauma (partie 2)"
+   },
+   "hu": {
+    "titre": "5 egészségtelen szokás, ami traumareakció lehet (2. rész)"
+   },
+   "it": {
+    "titre": "5 abitudini poco sane che potrebbero essere risposte al trauma (parte 2)"
+   },
+   "lv": {
+    "titre": "5 neveselīgi ieradumi, kas var būt traumas reakcijas (2. daļa)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos nada saudáveis que podem ser respostas ao trauma (Parte 2)"
+   },
+   "sr": {
+    "titre": "5 nezdravih navika koje mogu biti reakcije na traumu (2. deo)"
+   },
+   "tr": {
+    "titre": "Travma tepkisi olabilecek 5 sağlıksız alışkanlık (2. bölüm)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic105-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Laughing When You're Uncomfortable or Hurt",
+    "accroche": "",
+    "colonne": [
+     "Laughing when someone insults you.",
+     "Making jokes about painful experiences.",
+     "Smiling when you're actually upset."
+    ],
+    "chute": "Possible trauma response: humour as a defence. You may have learned to hide pain because showing it wasn't safe."
+   },
+   "bg": {
+    "nom": "Смях, когато ти е неприятно или те боли",
+    "accroche": "",
+    "colonne": [
+     "Смях, когато някой те обижда.",
+     "Шеги за болезнени преживявания.",
+     "Усмивка, когато всъщност си разстроен."
+    ],
+    "chute": "Възможна реакция на травма: хуморът като защита. Може да си се научил да криеш болката, защото показването ѝ не е било безопасно."
+   },
+   "cs": {
+    "nom": "Smích, když je ti nepříjemně nebo tě něco bolí",
+    "accroche": "",
+    "colonne": [
+     "Smát se, když tě někdo uráží.",
+     "Vtipkování o bolestných zážitcích.",
+     "Úsměv, když jsi ve skutečnosti rozrušený."
+    ],
+    "chute": "Možná reakce na trauma: humor jako obrana. Možná ses naučil skrývat bolest, protože ukázat ji nebylo bezpečné."
+   },
+   "de": {
+    "nom": "Lachen, wenn dir unwohl ist oder du verletzt bist",
+    "accroche": "",
+    "colonne": [
+     "Lachen, wenn dich jemand beleidigt.",
+     "Witze über schmerzhafte Erlebnisse machen.",
+     "Lächeln, obwohl du eigentlich aufgewühlt bist."
+    ],
+    "chute": "Mögliche Traumareaktion: Humor als Schutz. Vielleicht hast du gelernt, Schmerz zu verstecken, weil es nicht sicher war, ihn zu zeigen."
+   },
+   "es-419": {
+    "nom": "Reír cuando estás incómodo o herido",
+    "accroche": "",
+    "colonne": [
+     "Reír cuando alguien te insulta.",
+     "Bromear sobre experiencias dolorosas.",
+     "Sonreír cuando en realidad estás molesto."
+    ],
+    "chute": "Posible respuesta al trauma: el humor como defensa. Quizá aprendiste a esconder el dolor porque mostrarlo no era seguro."
+   },
+   "fr": {
+    "nom": "Rire quand on est mal à l'aise ou blessé",
+    "accroche": "",
+    "colonne": [
+     "Rire quand quelqu'un t'insulte.",
+     "Plaisanter sur des expériences douloureuses.",
+     "Sourire alors que tu es contrarié."
+    ],
+    "chute": "Réponse au trauma possible : l'humour comme défense. Tu as peut-être appris à cacher ta douleur parce que la montrer n'était pas sûr."
+   },
+   "hu": {
+    "nom": "Nevetés, ha kínos vagy fáj",
+    "accroche": "",
+    "colonne": [
+     "nevetés, ha valaki sértegetett.",
+     "viccelődés fájdalmas élményeken.",
+     "mosoly, amikor valójában dühös vagy."
+    ],
+    "chute": "Lehetséges traumareakció: a humor mint védekezés. Talán megtanultad, hogy a fájdalmat nem biztonságos mutatni."
+   },
+   "it": {
+    "nom": "Ridere quando si è a disagio o feriti",
+    "accroche": "",
+    "colonne": [
+     "Ridere quando qualcuno ti insulta.",
+     "Fare battute su esperienze dolorose.",
+     "Sorridere quando in realtà sei turbato."
+    ],
+    "chute": "Possibile risposta al trauma: l'umorismo come difesa. Forse hai imparato a nascondere il dolore perché mostrarlo non era sicuro."
+   },
+   "lv": {
+    "nom": "Smiekli, kad jūties neērti vai sāp",
+    "accroche": "",
+    "colonne": [
+     "Smiekli, kad kāds tevi apvaino.",
+     "Jokošana par sāpīgiem pārdzīvojumiem.",
+     "Smaidīšana, kad patiesībā esi sarūgtināts."
+    ],
+    "chute": "Iespējama traumas reakcija: humors kā aizsardzība. Iespējams, esi iemācījies slēpt sāpes, jo tās parādīt nebija droši."
+   },
+   "pt-BR": {
+    "nom": "Rir quando está desconfortável",
+    "accroche": "",
+    "colonne": [
+     "Rir quando alguém te insulta.",
+     "Fazer piada de experiências dolorosas.",
+     "Sorrir quando está chateado."
+    ],
+    "chute": "Possível resposta ao trauma: humor como defesa. Talvez você tenha aprendido a esconder a dor porque mostrá-la não era seguro."
+   },
+   "sr": {
+    "nom": "Smeh kad ti je neprijatno",
+    "accroche": "",
+    "colonne": [
+     "smeh kad te neko vređa.",
+     "šale na račun bolnih iskustava.",
+     "osmeh kad si zapravo uznemiren."
+    ],
+    "chute": "Moguća reakcija na traumu: humor kao odbrana. Možda si naučio da skrivaš bol jer nije bilo bezbedno da je pokažeš."
+   },
+   "tr": {
+    "nom": "Rahatsızken ya da kırılmışken gülmek",
+    "accroche": "",
+    "colonne": [
+     "biri hakaret edince gülmek.",
+     "acı deneyimlerle ilgili şaka yapmak.",
+     "aslında üzgünken gülümsemek."
+    ],
+    "chute": "Olası travma tepkisi: savunma olarak mizah. Acını göstermek güvenli olmadığı için saklamayı öğrenmiş olabilirsin."
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-105.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Forgetting to Eat, or Eating on Autopilot",
+    "accroche": "",
+    "colonne": [
+     "Forgetting meals when you're stressed.",
+     "Eating fast, without noticing what or how much.",
+     "I look at my plate with the calyra app, to slow down and notice what i'm eating."
+    ],
+    "chute": "Possible trauma response: stress can drown out your body's signals."
+   },
+   "bg": {
+    "nom": "Забравяне да ядеш или ядене на автопилот",
+    "accroche": "",
+    "colonne": [
+     "Пропускане на хранения, когато си стресиран.",
+     "Бързо ядене, без да забелязваш какво и колко.",
+     "Гледам чинията си в приложението calyra, за да забавя и да забележа какво ям."
+    ],
+    "chute": "Възможна реакция на травма: стресът може да заглуши сигналите на тялото."
+   },
+   "cs": {
+    "nom": "Zapomínání jíst nebo jídlo na autopilota",
+    "accroche": "",
+    "colonne": [
+     "Vynechávání jídel ve stresu.",
+     "Rychlé jídlo bez povšimnutí, co a kolik.",
+     "V aplikaci calyra se dívám na talíř, což mě zpomalí a pomůže mi vnímat, co jím."
+    ],
+    "chute": "Možná reakce na trauma: stres může přehlušit signály těla."
+   },
+   "de": {
+    "nom": "Essen vergessen oder im Autopilot essen",
+    "accroche": "",
+    "colonne": [
+     "Bei Stress nicht mehr ans Essen denken.",
+     "Schnell essen, ohne zu merken, was und wie viel.",
+     "Ich schaue mit der calyra-app auf meinen Teller, um langsamer zu werden und zu merken, was ich esse."
+    ],
+    "chute": "Mögliche Traumareaktion: Stress übertönt die Signale deines Körpers."
+   },
+   "es-419": {
+    "nom": "Olvidar comer, o comer en piloto automático",
+    "accroche": "",
+    "colonne": [
+     "Dejar de pensar en comer cuando estás estresado.",
+     "Comer rápido, sin notar qué ni cuánto.",
+     "Reviso mi plato con la app calyra, para ir más despacio y notar qué estoy comiendo."
+    ],
+    "chute": "Posible respuesta al trauma: el estrés tapa las señales del cuerpo."
+   },
+   "fr": {
+    "nom": "Oublier de manger, ou manger en pilote automatique",
+    "accroche": "",
+    "colonne": [
+     "Ne plus penser à manger quand tu es stressé.",
+     "Manger vite, sans remarquer quoi ni combien.",
+     "Je regarde mon assiette avec l'appli calyra, pour ralentir et remarquer ce que je mange."
+    ],
+    "chute": "Réponse au trauma possible : le stress couvre les signaux du corps."
+   },
+   "hu": {
+    "nom": "Evés kimaradása vagy robotpilóta",
+    "accroche": "",
+    "colonne": [
+     "kihagyott étkezés stressz idején.",
+     "gyors evés, anélkül hogy észrevennéd, mit.",
+     "A calyra alkalmazással nézem a tányérom, hogy lassítsak és észrevegyem, mit eszem."
+    ],
+    "chute": "Lehetséges traumareakció: a stressz elnyomja a test jelzéseit."
+   },
+   "it": {
+    "nom": "Dimenticare di mangiare o mangiare col pilota automatico",
+    "accroche": "",
+    "colonne": [
+     "Non pensare più al cibo quando sei stressato.",
+     "Mangiare in fretta, senza accorgerti di cosa e quanto.",
+     "Guardo il mio piatto con l'app calyra, per rallentare e accorgermi di cosa mangio."
+    ],
+    "chute": "Possibile risposta al trauma: lo stress copre i segnali del corpo."
+   },
+   "lv": {
+    "nom": "Aizmirst ēst vai ēst uz autopilota",
+    "accroche": "",
+    "colonne": [
+     "Izlaist maltītes stresa brīžos.",
+     "Ēst ātri, nepamanot, ko un cik daudz.",
+     "Lietotnē calyra skatos savu šķīvi, lai palēninātu tempu un pamanītu, ko ēdu."
+    ],
+    "chute": "Iespējama traumas reakcija: stress var apslāpēt ķermeņa signālus."
+   },
+   "pt-BR": {
+    "nom": "Esquecer de comer ou comer no piloto automático",
+    "accroche": "",
+    "colonne": [
+     "Pular refeições quando está estressado.",
+     "Comer rápido, sem notar o quê ou quanto.",
+     "Olho meu prato com o app calyra, para desacelerar e notar o que como."
+    ],
+    "chute": "Possível resposta ao trauma: o estresse abafa os sinais do corpo."
+   },
+   "sr": {
+    "nom": "Zaboravljanje jela ili jelo bez pažnje",
+    "accroche": "",
+    "colonne": [
+     "preskakanje obroka kad si pod stresom.",
+     "brzo jedenje bez primećivanja šta jedeš.",
+     "Gledam tanjir aplikacijom calyra, da uspore i primetim šta jedem."
+    ],
+    "chute": "Moguća reakcija na traumu: stres zaglušuje signale tela."
+   },
+   "tr": {
+    "nom": "Yemeyi unutmak ya da otomatikte yemek",
+    "accroche": "",
+    "colonne": [
+     "stresliyken öğün atlamak.",
+     "neyi ne kadar yediğini fark etmeden hızlı yemek.",
+     "Yavaşlayıp ne yediğimi fark etmek için tabağıma calyra uygulamasıyla bakıyorum."
+    ],
+    "chute": "Olası travma tepkisi: stres bedenin sinyallerini bastırır."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic105-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Constantly Apologising",
+    "accroche": "",
+    "colonne": [
+     "Saying sorry even when you've done nothing wrong.",
+     "Feeling responsible for other people's emotions.",
+     "Feeling uncomfortable when someone is upset."
+    ],
+    "chute": "Possible trauma response: fawning. You may have learned that keeping everyone happy was the easiest way to avoid conflict."
+   },
+   "bg": {
+    "nom": "Постоянно се извиняваш",
+    "accroche": "",
+    "colonne": [
+     "Казваш „съжалявам“, дори когато не си сгрешил.",
+     "Чувстваш се отговорен за емоциите на другите.",
+     "Неудобство, когато някой е разстроен."
+    ],
+    "chute": "Възможна реакция на травма: угодничене. Може да си научил, че най-лесният начин да избегнеш конфликт е да държиш всички доволни."
+   },
+   "cs": {
+    "nom": "Neustálé omlouvání",
+    "accroche": "",
+    "colonne": [
+     "Říkat „promiň“, i když jsi nic špatného neudělal.",
+     "Cítit se zodpovědný za emoce druhých.",
+     "Nepohodlí, když je někdo rozrušený."
+    ],
+    "chute": "Možná reakce na trauma: přizpůsobování se. Možná ses naučil, že nejsnazší způsob, jak se vyhnout konfliktu, je udržet všechny spokojené."
+   },
+   "de": {
+    "nom": "Ständig entschuldigen",
+    "accroche": "",
+    "colonne": [
+     "Sich entschuldigen, obwohl du nichts falsch gemacht hast.",
+     "Dich für die Gefühle anderer verantwortlich fühlen.",
+     "Dich unwohl fühlen, wenn jemand aufgebracht ist."
+    ],
+    "chute": "Mögliche Traumareaktion: Fawning, also Beschwichtigen. Vielleicht hast du gelernt, dass es am einfachsten war, alle glücklich zu halten, um Streit zu vermeiden."
+   },
+   "es-419": {
+    "nom": "Pedir perdón todo el tiempo",
+    "accroche": "",
+    "colonne": [
+     "Decir perdón aunque no hiciste nada.",
+     "Sentirte responsable de las emociones de los demás.",
+     "Sentirte incómodo cuando alguien está molesto."
+    ],
+    "chute": "Posible respuesta al trauma: complacer (fawning). Quizá aprendiste que contentar a todos era lo más fácil para evitar el conflicto."
+   },
+   "fr": {
+    "nom": "S'excuser sans cesse",
+    "accroche": "",
+    "colonne": [
+     "Dire pardon alors que tu n'as rien fait.",
+     "Te sentir responsable des émotions des autres.",
+     "Être mal à l'aise quand quelqu'un est contrarié."
+    ],
+    "chute": "Réponse au trauma possible : l'apaisement (fawn). Tu as peut-être appris que contenter tout le monde était le plus simple pour éviter le conflit."
+   },
+   "hu": {
+    "nom": "Folyamatos bocsánatkérés",
+    "accroche": "",
+    "colonne": [
+     "bocsánatkérés, ha nem tettél semmit.",
+     "mások érzelmeiért érzett felelősség.",
+     "kényelmetlenség, ha valaki kiborult."
+    ],
+    "chute": "Lehetséges traumareakció: megfelelés. Talán megtanultad, hogy mindenki boldoggá tétele a legkönnyebb út a konfliktus elkerülésére."
+   },
+   "it": {
+    "nom": "Scusarsi di continuo",
+    "accroche": "",
+    "colonne": [
+     "Dire scusa anche quando non hai fatto niente.",
+     "Sentirti responsabile delle emozioni degli altri.",
+     "Sentirti a disagio quando qualcuno è turbato."
+    ],
+    "chute": "Possibile risposta al trauma: il compiacere (fawning). Forse hai imparato che accontentare tutti era il modo più facile per evitare il conflitto."
+   },
+   "lv": {
+    "nom": "Pastāvīga atvainošanās",
+    "accroche": "",
+    "colonne": [
+     "Teikt „piedod“ pat tad, kad nekas nav noticis.",
+     "Justies atbildīgam par citu emocijām.",
+     "Neērtība, kad kāds ir sarūgtināts."
+    ],
+    "chute": "Iespējama traumas reakcija: pielīšana. Iespējams, esi iemācījies, ka vieglākais veids izvairīties no konflikta ir turēt visus apmierinātus."
+   },
+   "pt-BR": {
+    "nom": "Pedir desculpas o tempo todo",
+    "accroche": "",
+    "colonne": [
+     "Pedir desculpas sem ter feito nada errado.",
+     "Sentir-se responsável pelas emoções dos outros.",
+     "Sentir desconforto quando alguém está chateado."
+    ],
+    "chute": "Possível resposta ao trauma: agradar. Talvez você tenha aprendido que deixar todos felizes era o jeito mais fácil de evitar conflito."
+   },
+   "sr": {
+    "nom": "Stalno izvinjavanje",
+    "accroche": "",
+    "colonne": [
+     "izvinjavanje kad nisi ništa pogrešio.",
+     "osećaj odgovornosti za tuđe emocije.",
+     "nelagoda kad je neko uznemiren."
+    ],
+    "chute": "Moguća reakcija na traumu: udovoljavanje. Možda si naučio da je prijatni mir najlakši put da izbegneš sukob."
+   },
+   "tr": {
+    "nom": "Sürekli özür dilemek",
+    "accroche": "",
+    "colonne": [
+     "yanlış yapmadığın halde özür dilemek.",
+     "başkalarının duygularından kendini sorumlu hissetmek.",
+     "biri üzgünken rahatsız olmak."
+    ],
+    "chute": "Olası travma tepkisi: herkesi memnun etme. Herkesi mutlu etmenin çatışmadan kaçmanın en kolay yolu olduğunu öğrenmiş olabilirsin."
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Letting Yourself Feel Slowly",
+    "accroche": "",
+    "colonne": [
+     "Looking at one painting, without a goal, is a gentle way to feel.",
+     "Notice what it brings up, and let it be.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   },
+   "bg": {
+    "nom": "Позволи си да чувстваш бавно",
+    "accroche": "",
+    "colonne": [
+     "Гледането на една картина без цел е нежен начин да чувстваш.",
+     "Забележи какво предизвиква и го остави да бъде.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Dopřej si cítit pomalu",
+    "accroche": "",
+    "colonne": [
+     "Dívat se na jeden obraz bez cíle je jemný způsob, jak cítit.",
+     "Všimni si, co v tobě vyvolává, a nech to být.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Sich langsam fühlen lassen",
+    "accroche": "",
+    "colonne": [
+     "Ein Gemälde ohne Ziel anzusehen, ist ein sanfter Weg, zu fühlen.",
+     "Bemerke, was es in dir weckt, und lass es sein.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in wenigen minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Dejarte sentir con calma",
+    "accroche": "",
+    "colonne": [
+     "Mirar un cuadro, sin meta, es una forma suave de sentir.",
+     "Nota qué te despierta, y déjalo estar.",
+     "_tip extra_: artura me da un cuadro al día y la historia detrás, en pocos minutos"
+    ]
+   },
+   "fr": {
+    "nom": "Se laisser ressentir doucement",
+    "accroche": "",
+    "colonne": [
+     "Regarder un tableau, sans but, est une façon douce de ressentir.",
+     "Remarque ce que ça fait remonter, et laisse faire.",
+     "_petite astuce_: artura me donne un tableau par jour et l'histoire derrière, en quelques minutes"
+    ]
+   },
+   "hu": {
+    "nom": "Lassan engedd magad érezni",
+    "accroche": "",
+    "colonne": [
+     "Egy festményt cél nélkül nézni szelíd módja az érzésnek.",
+     "Figyeld meg, mit hoz elő, és hagyd.",
+     "_pro tip_: az artura alkalmazás napi egy festményt ad a mögötte álló történettel, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Lasciarsi sentire con calma",
+    "accroche": "",
+    "colonne": [
+     "Guardare un quadro, senza uno scopo, è un modo dolce di sentire.",
+     "Nota cosa ti fa emergere e lascia che sia.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la storia dietro, in pochi minuti"
+    ]
+   },
+   "lv": {
+    "nom": "Ļauj sev just lēnām",
+    "accroche": "",
+    "colonne": [
+     "Skatīšanās uz vienu gleznu bez mērķa ir maigs veids just.",
+     "Pamani, ko tā izraisa, un ļauj tam būt.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sentir devagar, sem pressa",
+    "accroche": "",
+    "colonne": [
+     "Olhar um quadro, sem objetivo, é um jeito gentil de sentir.",
+     "Note o que surge e deixe estar.",
+     "_dica_: o artura me dá uma obra por dia e a história por trás dela, em poucos minutos"
+    ]
+   },
+   "sr": {
+    "nom": "Dozvoli sebi da osetiš polako",
+    "accroche": "",
+    "colonne": [
+     "Gledati jednu sliku bez cilja je nežan način da osetiš.",
+     "Primeti šta budi i pusti da bude.",
+     "_pro tip_: aplikacija artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ]
+   },
+   "tr": {
+    "nom": "Yavaşça hissetmene izin ver",
+    "accroche": "",
+    "colonne": [
+     "Amaçsızca bir tabloya bakmak hissetmenin nazik bir yoludur.",
+     "Neyi çağırdığını fark et ve olmasına izin ver.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic105-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Feeling Guilty When You Rest",
+    "accroche": "",
+    "colonne": [
+     "Feeling like you're being lazy when you do nothing.",
+     "Struggling to enjoy free time.",
+     "Always needing to be productive."
+    ],
+    "chute": "Possible trauma response: a learned belief that your worth depends on what you do."
+   },
+   "bg": {
+    "nom": "Вина, когато си почиваш",
+    "accroche": "",
+    "colonne": [
+     "Чувство, че си мързелив, когато не правиш нищо.",
+     "Трудно се радваш на свободното време.",
+     "Постоянна нужда да си продуктивен."
+    ],
+    "chute": "Възможна реакция на травма: научено вярване, че стойността ти зависи от това, което правиш."
+   },
+   "cs": {
+    "nom": "Vina, když odpočíváš",
+    "accroche": "",
+    "colonne": [
+     "Pocit, že jsi líný, když nic neděláš.",
+     "Těžko si užíváš volný čas.",
+     "Neustálá potřeba být produktivní."
+    ],
+    "chute": "Možná reakce na trauma: naučené přesvědčení, že tvoje hodnota závisí na tom, co děláš."
+   },
+   "de": {
+    "nom": "Schuldgefühle beim Ausruhen",
+    "accroche": "",
+    "colonne": [
+     "Dich faul fühlen, wenn du nichts tust.",
+     "Freie Zeit kaum genießen können.",
+     "Immer produktiv sein müssen."
+    ],
+    "chute": "Mögliche Traumareaktion: ein erlernter Glaube, dass dein Wert davon abhängt, was du leistest."
+   },
+   "es-419": {
+    "nom": "Sentirte culpable por descansar",
+    "accroche": "",
+    "colonne": [
+     "Sentirte flojo cuando no haces nada.",
+     "Costarte disfrutar el tiempo libre.",
+     "Sentir que siempre tienes que ser productivo."
+    ],
+    "chute": "Posible respuesta al trauma: una creencia aprendida de que tu valor depende de lo que haces."
+   },
+   "fr": {
+    "nom": "Se sentir coupable de se reposer",
+    "accroche": "",
+    "colonne": [
+     "Te sentir paresseux quand tu ne fais rien.",
+     "Avoir du mal à profiter du temps libre.",
+     "Toujours avoir besoin d'être productif."
+    ],
+    "chute": "Réponse au trauma possible : une croyance apprise selon laquelle ta valeur dépend de ce que tu fais."
+   },
+   "hu": {
+    "nom": "Bűntudat pihenéskor",
+    "accroche": "",
+    "colonne": [
+     "lustának érzed magad, ha nem csinálsz semmit.",
+     "nehéz élvezni a szabadidőt.",
+     "mindig produktívnak kell lenni."
+    ],
+    "chute": "Lehetséges traumareakció: a tanult hit, hogy az értéked azon múlik, mit teszel."
+   },
+   "it": {
+    "nom": "Sentirsi in colpa quando ci si riposa",
+    "accroche": "",
+    "colonne": [
+     "Sentirti pigro quando non fai nulla.",
+     "Faticare a godere del tempo libero.",
+     "Sentire sempre di dover essere produttivo."
+    ],
+    "chute": "Possibile risposta al trauma: una convinzione appresa che il tuo valore dipenda da ciò che fai."
+   },
+   "lv": {
+    "nom": "Vainas sajūta, kad atpūties",
+    "accroche": "",
+    "colonne": [
+     "Sajūta, ka esi slinks, kad neko nedari.",
+     "Grūti baudīt brīvo laiku.",
+     "Pastāvīga vajadzība būt produktīvam."
+    ],
+    "chute": "Iespējama traumas reakcija: iemācīts uzskats, ka tava vērtība ir atkarīga no tā, ko tu dari."
+   },
+   "pt-BR": {
+    "nom": "Culpa ao descansar",
+    "accroche": "",
+    "colonne": [
+     "Sentir-se preguiçoso quando não faz nada.",
+     "Ter dificuldade de curtir o tempo livre.",
+     "Precisar ser sempre produtivo."
+    ],
+    "chute": "Possível resposta ao trauma: a crença aprendida de que seu valor depende do que você faz."
+   },
+   "sr": {
+    "nom": "Krivica kad se odmaraš",
+    "accroche": "",
+    "colonne": [
+     "osećaj lenjosti kad ništa ne radiš.",
+     "teško uživanje u slobodnom vremenu.",
+     "uvek mora da se bude produktivan."
+    ],
+    "chute": "Moguća reakcija na traumu: naučeno verovanje da vrediš koliko radiš."
+   },
+   "tr": {
+    "nom": "Dinlenirken suçlu hissetmek",
+    "accroche": "",
+    "colonne": [
+     "hiçbir şey yapmazken tembel hissetmek.",
+     "boş zamanın tadını çıkaramamak.",
+     "hep üretken olmak zorunda hissetmek."
+    ],
+    "chute": "Olası travma tepkisi: değerinin yaptıklarına bağlı olduğu öğrenilmiş inancı."
+   }
+  }
+ ]
+}

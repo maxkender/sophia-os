@@ -1,0 +1,220 @@
+{
+ "post_id": "7705553636423634196",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "gym’s done. it’s 11am.",
+      "now what?"
+     ],
+     "texte": "Training fertig. 11 Uhr. und jetzt?"
+    },
+    "T1b": {
+     "en": [
+      "(don’t go home first)"
+     ],
+     "texte": "(geh nicht erst heim)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. get a coffee",
+      "somewhere new"
+     ],
+     "texte": "1. trink einen Kaffee an einem neuen Ort"
+    },
+    "T1b": {
+     "en": [
+      "you’re already out"
+     ],
+     "texte": "du bist eh schon draußen"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "2. text your gym",
+      "mate: “breakfast?”"
+     ],
+     "texte": "2. schreib deinem Gym-Buddy: „Frühstück?“"
+    },
+    "T1b": {
+     "en": [
+      "don’t go home first"
+     ],
+     "texte": "geh nicht erst heim"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. go for a swim"
+     ],
+     "texte": "3. geh schwimmen"
+    },
+    "T1b": {
+     "en": [
+      "the sea, not the gym pool"
+     ],
+     "texte": "im Meer, nicht im Gym-Pool"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. walk a part of",
+      "town you never go to"
+     ],
+     "texte": "4. lauf durch ein Viertel, in das du nie gehst"
+    },
+    "T1b": {
+     "en": [
+      "you’re warmed up anyway"
+     ],
+     "texte": "du bist eh aufgewärmt"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. join a pickup game"
+     ],
+     "texte": "5. spiel bei einem offenen Spiel mit"
+    },
+    "T1b": {
+     "en": [
+      "basketball, soccer, anything"
+     ],
+     "texte": "Basketball, Fußball, egal"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. go to a market"
+     ],
+     "texte": "6. geh auf einen Markt"
+    },
+    "T1b": {
+     "en": [
+      "eat your protein there"
+     ],
+     "texte": "iss dein Protein dort"
+    },
+    "T2": {
+     "en": [
+      "send this to your gym mate"
+     ],
+     "texte": "schick das deinem Gym-Buddy"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "das sind 6. es gibt 365.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "jeden Tag etwas Neues: 5 Minuten in [[der Sophia-App.]] heute: wie der Urknall ablief",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

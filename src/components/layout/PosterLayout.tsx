@@ -2,7 +2,7 @@ import { PageSure } from "@/components/erreurs/PageSure";
 import { SectionSure } from "@/components/erreurs/SectionSure";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { CalendarDays, CircleHelp, Gift, Languages, LifeBuoy, MessageSquareQuote, Wallet } from "lucide-react";
+import { CalendarDays, CircleHelp, Gift, Languages, LifeBuoy, Clapperboard, MessageSquareQuote, Wallet } from "lucide-react";
 
 import { BoutonGuideNotion, GUIDE_NOTION_POSTER } from "@/features/documents/BoutonGuideNotion";
 import { lireCohorteAccueil } from "@/features/moteur/api";
@@ -39,6 +39,8 @@ export function PosterLayout() {
     { to: "/calendrier", label: t("nav.calendrier"), icon: CalendarDays },
     ...(cohorte.data?.cohorteRuul ? [{ to: "/createur/paiements", label: t("nav.paiementsRuul"), icon: Wallet }] : []),
     { to: "/createur/retours", label: t("nav.retours"), icon: MessageSquareQuote },
+    // 15/12 : gigs vidéo (questionnaire pour tous, commandes pour les invités).
+    { to: "/createur/gigs", label: t("nav.gigs"), icon: Clapperboard },
     // 6/11 : les réponses officielles validées par Max.
     { to: "/createur/faq", label: t("nav.faqPosteur"), icon: CircleHelp },
     // 11/11 (0671) : Help, poser une question ou signaler un problème.

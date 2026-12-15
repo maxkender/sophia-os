@@ -10,7 +10,7 @@ import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { H, L, RACINE } from "./slides.ts";
+import { H, L, PAYSAGE, RACINE } from "./slides.ts";
 
 const id = process.argv[2];
 if (!id || !/^\d{15,22}$/.test(id)) throw new Error("usage : npm run source -- <id de son post> (les chiffres de https://www.tiktok.com/@arkutstudios/photo/<id>)");
@@ -23,14 +23,17 @@ const num = (f: string) => Number(f.match(/_(\d+)(\.\w+)?$/)?.[1]);
 for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
-  if (Math.abs(img.width / img.height - L / H) > 0.03) {
-    console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 9:16 : ignorée`);
+  // 9:16 (1080 × 1920) ou paysage 16:9 (1920 × 1080, @futureunreleased).
+  const paysage = Math.abs(img.width / img.height - PAYSAGE.L / PAYSAGE.H) <= 0.03;
+  if (!paysage && Math.abs(img.width / img.height - L / H) > 0.03) {
+    console.warn(`slide ${n} : ${img.width} × ${img.height}, ni 9:16 ni 16:9 : ignorée`);
     continue;
   }
-  const c = createCanvas(L, H);
+  const [w, h] = paysage ? [PAYSAGE.L, PAYSAGE.H] : [L, H];
+  const c = createCanvas(w, h);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, L, H);
+  ctx.drawImage(img, 0, 0, w, h);
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
   console.log(`images/source/${id}/${n}.jpg`);
 }

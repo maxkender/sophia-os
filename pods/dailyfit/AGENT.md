@@ -170,14 +170,25 @@ affichée.
    (« Why Your Stomach Expands ») et **df-017** (« Night Habits That Cause
    Bloating ») ; le 14/12 **df-018** (« Types of Bloating »), **df-019**
    (« Worst Drinks for Bloating », 34,8 k) et **df-020** (« Hormonal Bloating
-   Signs », 32,5 k). Puis la liste de `npm run boite`.
+   Signs », 32,5 k) ; le 15/12 df-021 à df-023 (ci-dessous). Puis la liste
+   de `npm run boite`.
    Une zone de `effacer.zones` s'écrit [x, y, largeur, hauteur] (pas x1, y1) :
    trop haute, elle efface le haut de son illustration (vu sur df-020).
    **Ses posts à 2 slides** (@fit.zone86 « Reasons why you're not losing
-   weight » 182 k, « Exercises for a Flat Stomach » 139 k) : avec la slide
-   Calyra ils n'en font que 3, sous le minimum de 4 de `npm run livrer` ;
-   ils restent dans la liste, passés (la décision est au chef des podz :
-   les accepter à 3 slides, ou non).
+   weight » 182 k, « Exercises for a Flat Stomach » 139 k) : refaits le 15/12
+   (**df-021**, **df-022**), à 3 slides avec la slide Calyra au milieu
+   (ROUTINE du 14/12 : rien ne s'écarte) ; `npm run livrer` accepte 3 slides
+   quand les siennes sont 2. Le 15/12 aussi **df-023** (« If You Don't Poop
+   Daily… part 2 », 26,5 k).
+   **Ses polices ajoutées le 15/12** (style `blocs`) : `main` (Patrick Hand,
+   sa main), `pochoir` (Allerta Stencil), `bd` (Bangers, ses légendes en
+   capitales penchées), `plume` (Mountains of Christmas, son titre à la plume),
+   `zilla` (Zilla Slab Bold), `questrial`, `amatic`, `oswald`, `encre`.
+   `police_lg` : une autre police pour une langue que la sienne n'écrit pas
+   (`{"ro": "amatic"}` : ș ț ă manquent à Mountains of Christmas). La phrase
+   sans-serif d'un point retombe sur Andika pour « → » (Open Sans ne l'a pas).
+   Sur un fond blanc uni, `aplat` plutôt que FSR : le FSR y laisse un fantôme
+   de son texte clair (« Losing weight » orange, df-021).
    Ses illustrations trop larges pour `effacer.tout` : `effacer.telea`
    (TELEA d'OpenCV) les vide, la carte Calyra posée par-dessus les couvre
    (df-011). Un bloc centré qui s'élargit dans une langue longue glisse

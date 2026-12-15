@@ -93,3 +93,9 @@ Deno.test("1re milestone seule : 1 $ retiré seulement à 15, 11 ou 8 $ ; à 14,
   // Un tarif à 9 $ n'est pas un bonus : 9 $.
   assertEquals(deduireTarif([j("Week 44", 9, "Active")]).tarif_compte, 9);
 });
+
+Deno.test("15/12 : un contrat US à 30 $ par semaine (1 compte) est payé chaque semaine, pas « à vérifier »", () => {
+  const t = deduireTarif([j("Week 50", 30, "Active"), j("Week 51", 30, "NotFunded")]);
+  assertEquals([t.rythme, t.montant, t.tarif_compte], ["hebdo", 30, 30]);
+  assertEquals(deduireTarif([j("Week 50", 25, "Active")]).rythme, "a_verifier");
+});

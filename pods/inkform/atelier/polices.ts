@@ -58,6 +58,9 @@ export const POLICE = {
   dmItal: "IK DM Serif Display Italic",
   andikaGras: "IK Andika Bold",
   andika: "IK Andika",
+  noto: "IK Noto Sans",
+  notoGras: "IK Noto Sans Bold",
+  notoItalNoir: "IK Noto Sans Black Italic",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -96,5 +99,8 @@ const fichiers: Record<string, string> = {
   [POLICE.dmItal]: "DMSerifDisplay-400i.ttf",
   [POLICE.andikaGras]: "Andika-700.ttf",
   [POLICE.andika]: "Andika-400.ttf",
+  [POLICE.noto]: "NotoSans-400.ttf",
+  [POLICE.notoGras]: "NotoSans-700.ttf",
+  [POLICE.notoItalNoir]: "NotoSans-900i.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

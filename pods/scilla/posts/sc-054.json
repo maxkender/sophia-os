@@ -1,0 +1,90 @@
+{
+ "id": "sc-054",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7691401038674414861",
+  "vues": 76100,
+  "publie_le": "2026-09-30",
+  "accroche": "(4 slides ; légende #trigger)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on where people stop"
+ },
+ "legendes": {
+  "en": "where would you stop? 🌉\n#art #paintings #arthistory #slowliving #pause"
+ },
+ "musique": {
+  "titre": "original sound - 🎧",
+  "url": "https://www.tiktok.com/music/original-sound-7643504020048333599"
+ },
+ "oeuvres": {
+  "images/oeuvres/pissarro-lavandiere.jpg": {
+   "musee": "The Met",
+   "id": "437305",
+   "titre": "A Washerwoman at Eragny",
+   "artiste": "Camille Pissarro",
+   "date": "1893",
+   "url": "https://www.metmuseum.org/art/collection/search/437305"
+  },
+  "images/oeuvres/seurat-parapet.jpg": {
+   "musee": "The Met",
+   "id": "438123",
+   "titre": "A Man Leaning on a Parapet",
+   "artiste": "Georges Seurat",
+   "date": "ca. 1881",
+   "url": "https://www.metmuseum.org/art/collection/search/438123"
+  },
+  "images/oeuvres/daumier-lavandiere.jpg": {
+   "musee": "The Met",
+   "id": "436091",
+   "titre": "The Laundress",
+   "artiste": "Honoré Daumier",
+   "date": "186[3?]",
+   "url": "https://www.metmuseum.org/art/collection/search/436091"
+  },
+  "images/oeuvres/seurat-gris.jpg": {
+   "musee": "The Met",
+   "id": "438015",
+   "titre": "Gray Weather, Grande Jatte",
+   "artiste": "Georges Seurat",
+   "date": "ca. 1886–88",
+   "url": "https://www.metmuseum.org/art/collection/search/438015"
+  }
+ },
+ "notes": "Preuve : son post du 30/09 (76 k vues, 4 slides), deuxième de la boîte du 15/12 : ici la famille « What … based on … », où les gens s'arrêtent dans un tableau, jamais un mot sur les déclencheurs ni une promesse. Couverture : Pissarro, A Washerwoman at Eragny (1893, Met 437305), une femme penchée sur un baquet dans un jardin vert. Faits (visibles) : A Man Leaning on a Parapet (Seurat, ca. 1881, Met 438123), une silhouette sombre appuyée à un mur ; The Laundress (Daumier, 186[3?], Met 436091), une femme et un enfant sur un escalier, des immeubles dorés derrière ; Gray Weather, Grande Jatte (Seurat, ca. 1886–88, Met 438015), une rive, un bateau, des arbres en petits points. Slide Artura (3, sur 4) : Daumier avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/pissarro-lavandiere.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "titre": "What a painting tells you based on {where people stop}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/seurat-parapet.jpg",
+   "en": {
+    "titre": "At a wall",
+    "texte": "A dark figure leans on a parapet and looks out. Seurat painted him almost as a shadow."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/daumier-lavandiere.jpg",
+   "en": {
+    "titre": "On the steps",
+    "texte": "A woman holds a child's hand on a stair, with a golden city glowing behind them. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/seurat-gris.jpg",
+   "en": {
+    "titre": "By the water",
+    "texte": "No one stops here, but the whole river does. Seurat painted a bank, a boat and a row of trees in tiny dots of color."
+   }
+  }
+ ]
+}

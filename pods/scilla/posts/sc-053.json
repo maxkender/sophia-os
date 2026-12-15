@@ -1,0 +1,90 @@
+{
+ "id": "sc-053",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7467772057409899822",
+  "vues": 899500,
+  "publie_le": "2025-02-05",
+  "accroche": "(3 slides ; légende #energy #frequency)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on the color you look at first"
+ },
+ "legendes": {
+  "en": "which color did you see first? 🎨\n#art #paintings #color #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Alright (Instrumental Version)",
+  "url": "https://www.tiktok.com/music/alright-originally-performed-by-kendrick-lamar-instrumental-version-7160872355483535362"
+ },
+ "oeuvres": {
+  "images/oeuvres/vangogh-tournesols.jpg": {
+   "musee": "The Met",
+   "id": "436524",
+   "titre": "Sunflowers",
+   "artiste": "Vincent van Gogh",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/436524"
+  },
+  "images/oeuvres/vangogh-roses.jpg": {
+   "musee": "The Met",
+   "id": "436534",
+   "titre": "Roses",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436534"
+  },
+  "images/oeuvres/vangogh-cypres.jpg": {
+   "musee": "The Met",
+   "id": "437980",
+   "titre": "Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/437980"
+  },
+  "images/oeuvres/monticelli-vase.jpg": {
+   "musee": "The Met",
+   "id": "437148",
+   "titre": "Flowers in a Blue Vase",
+   "artiste": "Adolphe Monticelli",
+   "date": "1879–1883",
+   "url": "https://www.metmuseum.org/art/collection/search/437148"
+  }
+ },
+ "notes": "Preuve : son post du 5/02/2025 (900 k vues, 3 slides), en tête de la boîte du 15/12 : ici la famille « What … based on … », la couleur qu'on regarde d'abord, jamais un mot sur l'énergie ni les fréquences ni une promesse. Couverture : Van Gogh, Sunflowers (1887, Met 436524), deux tournesols sur un fond bleu. Faits (visibles) : Roses (Van Gogh, 1890, Met 436534), des roses claires dans un vase vert sur un fond vert pâle ; Cypresses (Van Gogh, 1889, Met 437980), un grand cyprès, un ciel turquoise tourbillonnant, des montagnes bleues ; Flowers in a Blue Vase (Monticelli, 1879–83, Met 437148), un bouquet jaune et orangé dans un vase bleu foncé. Slide Artura (3, sur 4) : Van Gogh (Cypresses) avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/vangogh-tournesols.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {the color you look at first}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vangogh-roses.jpg",
+   "en": {
+    "titre": "If it's the green",
+    "texte": "You're looking for something fresh. Van Gogh painted pale roses in a green vase against a green wall."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vangogh-cypres.jpg",
+   "en": {
+    "titre": "If it's the blue",
+    "texte": "You're looking for room to move. Van Gogh gave a single cypress a swirling turquoise sky and blue mountains behind it. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/monticelli-vase.jpg",
+   "en": {
+    "titre": "If it's the yellow",
+    "texte": "You're looking for warmth. Monticelli painted a bouquet in yellow and orange, in thick strokes, in a dark blue vase."
+   }
+  }
+ ]
+}

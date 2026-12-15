@@ -28,7 +28,10 @@
   "lv": "10/10 prasmes, ko apgūt vienā pēcpusdienā",
   "bg": "Умения 10/10, които усвояваш за един следобед",
   "fi": "10/10 taidot, jotka opit yhdessä iltapäivässä",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi per vieną popietę"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per vieną popietę",
+  "da": "10/10-færdigheder, du kan lære på en eftermiddag",
+  "nl": "10/10-vaardigheden die je in één middag leert",
+  "et": "10/10 oskused, mida õpid ühe pärastlõunaga"
  },
  "legendes": {
   "fr": "Compétences 10/10 à acquérir en un après-midi #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -51,7 +54,10 @@
   "lv": "10/10 prasmes, ko apgūt vienā pēcpusdienā #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, които усвояваш за един следобед #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, jotka opit yhdessä iltapäivässä #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "10/10 įgūdžiai, kuriuos išmoksi per vieną popietę #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per vieną popietę #mokykistiktoke #saviugda #įgūdžiai",
+  "da": "10/10-færdigheder, du kan lære på en eftermiddag undefined",
+  "nl": "10/10-vaardigheden die je in één middag leert #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "et": "10/10 oskused, mida õpid ühe pärastlõunaga #õpitiktokis #eneseareng #oskused"
  },
  "slides": [
   {
@@ -501,6 +507,72 @@
      },
      {
       "t": "POPIETĘ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 122
+     },
+     {
+      "t": "DU KAN LÆRE",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "PÅ EN",
+      "cap": 150
+     },
+     {
+      "t": "EFTERMIDDAG",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 122
+     },
+     {
+      "t": "DIE JE LEERT",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "IN ÉÉN",
+      "cap": 150
+     },
+     {
+      "t": "MIDDAG",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 122
+     },
+     {
+      "t": "MIDA ÕPID",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ÜHE",
+      "cap": 150
+     },
+     {
+      "t": "PÄRASTLÕUNAGA",
       "cap": 198,
       "couleur": "brun"
      }
@@ -991,6 +1063,75 @@
     "sous": [
      "30 min mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "LAVE EN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VWwcZZUHXcU",
+     "titre": "PowerPoint kursus for begyndere",
+     "chaine": "Proximo",
+     "vues": "1,4 t. visninger",
+     "date": "3 år siden",
+     "duree": "1:53",
+     "avatar": "https://yt3.ggpht.com/YbdM-c2Vs1NSEvwSnzcMUUHKm2J_WQbMWxOurGuHRKsvIFrxHPwob9ias2eqPsJUm89NoBYRjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "MAAK EEN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J1JTARH4zVo",
+     "titre": "Hoe maak je een PowerPoint presentatie? PowerPoint Training",
+     "chaine": "TimeToGuide",
+     "vues": "50K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "14:36",
+     "avatar": "https://yt3.ggpht.com/247Ulvr55ILLVKzshDKyVve7BY8pUDjdrSK4kdNYQITEevbyubg210uGF9cVvY3iO1ekBT1qSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nVFP3bgy4tA",
+     "titre": "10 soovitust PowerPointi slaidide koostamiseks",
+     "chaine": "Kunter Tätte",
+     "vues": "11 tuh vaatamist",
+     "date": "12 aasta eest",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k41r3KfhYDlrVuy_URbaheHpBZMLg6nbn9tRwb_Q0P4ek3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppida"
+    ]
    }
   },
   {
@@ -1476,6 +1617,75 @@
     },
     "sous": [
      "10 min mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LAVE EN",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1_zJM3IjhuA",
+     "titre": "Super sund grøn smoothie med broccoli | Mads Bo laver Kondidrik på sin Vitamix TNC 5200",
+     "chaine": "High on Life by Mads Bo",
+     "vues": "7,4 t. visninger",
+     "date": "8 år siden",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/ue2DkIWSWFylL6XiWAHqdCr_4qt5H3aLMEFHoWQMQsLo_LvELHqxdGusf_ddX_UaHWMSj7sgTQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "MAAK EEN",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UPpwtrMflhc",
+     "titre": "Instructievideo: Fruitsmoothie maken",
+     "chaine": "Jumbo Supermarkten",
+     "vues": "89K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "1:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKFyAh9WuJsdUfQg4T_VWPpB8ZfCl1z23aWRoSdami_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min om te leren"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "SMUUTI",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6QGmRH9SemI",
+     "titre": "Õuna smuuti tervisliku toitumise austajatele",
+     "chaine": "retseptid24 ee",
+     "vues": "1,2 tuh vaatamist",
+     "date": "8 aasta eest",
+     "duree": "1:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcJqtaOrdn79Ygcj9a9JNP-JYgrAgBZNz1CH_9QqTKeQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min õppida"
     ]
    }
   },
@@ -1963,6 +2173,75 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "MESTRE",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pzkc0tv1zlI",
+     "titre": "Canva for begyndere - videovejledning",
+     "chaine": "Kristian Hoffmann Ringkjøbing Madsen (Sabro-Korsvejskolen)",
+     "vues": "2 t. visninger",
+     "date": "8 år siden",
+     "duree": "11:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6CDL2Z7pws4V6UlBm2C2tt4V_RhR3V5MrcGvC_i-SIOI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BEHEERS",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q4bF2K6djmY",
+     "titre": "Canva voor beginners",
+     "chaine": "Wietse Karkdijk",
+     "vues": "55K weergaven",
+     "date": "2 jaar geleden",
+     "duree": "11:18",
+     "avatar": "https://yt3.ggpht.com/HrokMTRabvAfHCMe4xoTAV_aFpCj5GMY39O6AE0B5uK5OAlK-QJjDhl2JRcYh-xkKPnTioXNUQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
+   },
+   "et": {
+    "titre": [
+     "VALDA",
+     [
+      {
+       "t": "CANVAT",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9LIlmsirJ2M",
+     "titre": "Canva (juhend)",
+     "chaine": "Ingrid Maadvere",
+     "vues": "9,9 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "9:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1TuUytCbOjY9YS1wikuPaMIkbS6f4m3kaiMpZvGCTtqY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppida"
+    ]
    }
   },
   {
@@ -2407,6 +2686,69 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "da": {
+    "titre": [
+     "VÆKKE",
+     [
+      {
+       "t": "NYSGERRIGHEDEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det, jeg åbner",
+      "i stedet for at scrolle."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "WEK JE",
+     [
+      {
+       "t": "NIEUWSGIERIGHEID",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÄRATA",
+     [
+      {
+       "t": "UUDISHIMU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "see, mida avan",
+      "kerimise asemel."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2894,6 +3236,75 @@
     "sous": [
      "2 val. mokymosi"
     ]
+   },
+   "da": {
+    "titre": [
+     "BYGGE EN",
+     [
+      {
+       "t": "HJEMMESIDE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0twWd4Ed9lo",
+     "titre": "Sådan laver du en hjemmeside",
+     "chaine": "wearemono",
+     "vues": "4 t. visninger",
+     "date": "16 år siden",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMSIdJqbSNDYGL70QOiQ498LUCD0Cv3zWn0V3i_kySLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timer at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BOUW EEN",
+     [
+      {
+       "t": "WEBSITE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UZKI_CRgZEk",
+     "titre": "WordPress website maken? Ik laat het je zien! | 2020",
+     "chaine": "WPLounge",
+     "vues": "154K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "9:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moclOeH_99e-9FFyHVTimBbd_fQkNLXa7FuhH3kOPQXQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 uur om te leren"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "KODULEHT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "twqa5iTnxTU",
+     "titre": "Lihtne WordPress kodulehe tegemine (2025)",
+     "chaine": "Veebimajutus.ee",
+     "vues": "31 tuh vaatamist",
+     "date": "3 aasta eest",
+     "duree": "1:02:11",
+     "avatar": "https://yt3.ggpht.com/9ejtYChIPe73MTtbIzbA3pUupEYOa4qNDNGjF6LervNORt9Chctt3HxcKHU9zceQM4TIKCz3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tundi õppida"
+    ]
    }
   },
   {
@@ -3379,6 +3790,75 @@
     },
     "sous": [
      "15 min mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LAVE",
+     [
+      {
+       "t": "LEMONADE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yMwyqFOXTdg",
+     "titre": "Hjemmelavet lemonade med mynte | Foodfanatic",
+     "chaine": "Coop Opskrifter",
+     "vues": "11 t. visninger",
+     "date": "10 år siden",
+     "duree": "1:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lF4OMNns3JToFxfZtlImJdoa-cFrEGOknkypj3gcUSv_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "MAAK",
+     [
+      {
+       "t": "LIMONADE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bXNczCY0fL0",
+     "titre": "DIY - Limonade",
+     "chaine": "njam!",
+     "vues": "11K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "6:26",
+     "avatar": "https://yt3.ggpht.com/48afVtwvz3z6Pj9nJWdr3i0oiRp_StBlT2kJVRjXrBM8-n8Uf0EkZtjnHVyJPazH4Oj6gIyLi6Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "LIMONAADI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sa35QfPcYJ4",
+     "titre": "Koolilapse kokakool: kodune limonaad",
+     "chaine": "Õhtuleht",
+     "vues": "307 vaatamist",
+     "date": "7 aasta eest",
+     "duree": "0:53",
+     "avatar": "https://yt3.ggpht.com/t6mH4Gd4tNJEiOMGo5AyDuiZv6Norya11n2DsO-czytkaBmWkaOYRL6m2BhiFqrvAem9J93H=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min õppida"
     ]
    }
   }

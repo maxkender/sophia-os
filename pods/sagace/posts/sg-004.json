@@ -29,7 +29,8 @@
   "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш",
   "et": "10 oskust 10/10, mida saad õppida kerimise asemel",
   "lt": "10 įgūdžių 10/10, kurių gali išmokti vietoj naršymo",
-  "nl": "10 skills 10/10 die je kunt leren in plaats van scrollen"
+  "nl": "10 skills 10/10 die je kunt leren in plaats van scrollen",
+  "da": "10 færdigheder 10/10, du kan lære i stedet for at scrolle"
  },
  "legendes": {
   "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -54,7 +55,8 @@
   "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш #учисвтикток #саморазвитие #умения",
   "et": "10 oskust 10/10, mida saad õppida kerimise asemel #õpitiktokis #eneseareng #oskused",
   "lt": "10 įgūdžių 10/10, kurių gali išmokti vietoj naršymo #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "10 skills 10/10 die je kunt leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10 skills 10/10 die je kunt leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10 færdigheder 10/10, du kan lære i stedet for at scrolle undefined"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -565,6 +567,28 @@
      },
      {
       "t": "SCROLLEN",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 110
+     },
+     {
+      "t": "DU KAN LÆRE",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "I STEDET FOR",
+      "cap": 118
+     },
+     {
+      "t": "AT SCROLLE",
       "cap": 152,
       "couleur": "#f7b955"
      }
@@ -1101,6 +1125,29 @@
     "sous": [
      "2-3 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "BLIV",
+     [
+      {
+       "t": "VELTALENDE",
+       "couleur": "#74563a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AlJZj04rvS8",
+     "titre": "Retorik og argumentation: Appelformer - etos, logos og patos",
+     "chaine": "Søren Vrist Christensen",
+     "vues": "16 t. visninger",
+     "date": "4 år siden",
+     "duree": "15:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nzqtb8Nb9VZ2_q6NUnVOm9Qas_Uer1zGreYf6rgkb6Osc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timer at lære"
+    ]
    }
   },
   {
@@ -1633,6 +1680,29 @@
     "sous": [
      "30 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "FALD I SØVN",
+     [
+      {
+       "t": "PÅ 2 MINUTTER",
+       "couleur": "#cf1b14"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0b9kNB2PGcU",
+     "titre": "5 tips til bedre søvn fra videnskaben",
+     "chaine": "Videnskab․dk",
+     "vues": "5,5 t. visninger",
+     "date": "3 år siden",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/f2HQwympHedpME2Hr_9NpYas9FsJUw9fOukjIJXKdVXvN4PN_Pox00N5HMOwHpyQAwWfQQ6R_EU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
    }
   },
   {
@@ -2119,6 +2189,27 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "TAL OM",
+     [
+      {
+       "t": "ALT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lektioner skrevet",
+      "af rigtige lærere."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2652,6 +2743,29 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "LØB",
+       "couleur": "#a5877b"
+      }
+     ],
+     "UDEN SKADER"
+    ],
+    "video": {
+     "id": "GicRyptLXpc",
+     "titre": "4 løbeteknik øvelser der forbedre din løbestil",
+     "chaine": "Peter Liljensten",
+     "vues": "32 t. visninger",
+     "date": "10 år siden",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/4jQDOJyZ9J5evVtHdBvBaCkdJ2ZSOCTlE36yFfWc1AntsHqYdsVGRVI2Dp_5PuUkUjwCf9SdMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
    }
   },
   {
@@ -3184,6 +3298,29 @@
     "sous": [
      "15 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "LAV",
+     [
+      {
+       "t": "GOD KAFFE",
+       "couleur": "#f2ce27"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NkgLHiA_DK8",
+     "titre": "Sådan brygger du kaffe i en stempelkande",
+     "chaine": "Samvirke",
+     "vues": "29 t. visninger",
+     "date": "14 år siden",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCVenkk9AbCtK5-5L5iYPUi_45quhHPPQC6PfL7uHceOU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
    }
   },
   {
@@ -3715,6 +3852,29 @@
     },
     "sous": [
      "15 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "STRYG",
+       "couleur": "#bd6851"
+      }
+     ],
+     "EN SKJORTE"
+    ],
+    "video": {
+     "id": "ixDy9mThmh0",
+     "titre": "Tøjeksperten guider - sådan stryger du en skjorte - stryg en skjorte hurtigt og nemt",
+     "chaine": "Tøjeksperten",
+     "vues": "50 t. visninger",
+     "date": "8 år siden",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBPNDmdeiPVAqYY5uP4ysEvaPehHvKCwTG9SNU9Kia=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
     ]
    }
   }

@@ -84,7 +84,7 @@ export type Bloc = {
   ombre?: boolean;
   /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
    *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter Display. */
-  police?: "livre" | "papier" | "cormorant";
+  police?: "livre" | "papier" | "cormorant" | "classique";
   /** Son contour sombre autour des lettres (« words for the feelings », 13/12) : largeur et flou en multiples de la taille. */
   contour?: { couleur: string; largeur: number; flou: number };
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
@@ -118,6 +118,11 @@ export type Slide = {
   bloc: Bloc;
   /** Son second bloc (sa définition sous son mot, 13/12) : le texte de la langue après « === ». */
   bloc2?: Bloc;
+  /** D'autres blocs encore, dans l'ordre : le texte coupé par « === » en autant de morceaux (15/12). */
+  blocs?: Bloc[];
+  /** Ses cartes pleines (sa boîte blanche de titre, 15/12), dessinées sur la photo avant le texte ; une
+   *  carte qui recouvre une de ses captures d'une autre appli la remplace par du texte (sans capture). */
+  cartes?: { x: number; y: number; l: number; h: number; couleur: string; rayon?: number }[];
   /** Sa slide sans son texte, écrite par `npm run fond` (sa couverture sur photo). */
   fond?: string;
   /** Son ornement pris d'une autre de SES slides du post (14/12 : « ·—✳—· » d'Hemingway sur la slide d'appli) :
@@ -479,6 +484,8 @@ let cormorant = false;
 /** Dans un titre `capsTitre` (14/12 : « WORDS FOR *Intellectual* LONGING ») : ses mots droits en Inter Display, plus petits. */
 let capsTitre: number | undefined;
 let moyen = false;
+/** Le serif gras de sa boîte de titre TikTok (« 5 YouTube videos… », 15/12) : Gelasio Bold à chiffres alignés. */
+let classique = false;
 let approcheTitre = 0;
 let approcheTexte = 0;
 function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
@@ -490,6 +497,7 @@ function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolea
   ctx.letterSpacing = `${serifTitre(m, titre) ? approcheTitre : approcheTexte}px`;
 }
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : POLICE.classique}"`;
   const droit = m.gras ? POLICE.papierGras : moyen ? POLICE.papierMoyen : POLICE.papier;
   if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
   if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
@@ -645,11 +653,17 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
             : Math.min(255, Math.round((bg.data[i * 4 + c] * Math.min(pd[i * 4 + c], papierInc[c])) / papierInc[c]));
     ctx.putImageData(bg, inc.vers[0], inc.vers[1]);
   }
-  // Un ou deux blocs (`bloc2` : son mot en haut, sa définition plus bas ; le texte après « === »).
-  const parts = s.bloc2 ? t.split(/\n\s*===\s*\n/) : [t];
-  if (s.bloc2 && parts.length !== 2) throw new Error(`${ou} : deux blocs (« === » entre les deux)`);
-  dessinerBloc(ctx, parts[0].trim(), s.bloc, H, ou);
-  if (s.bloc2) dessinerBloc(ctx, parts[1].trim(), s.bloc2, H, ou);
+  for (const k of s.cartes ?? []) {
+    ctx.fillStyle = k.couleur;
+    ctx.beginPath();
+    ctx.roundRect(k.x, k.y, k.l, k.h, k.rayon ?? 0);
+    ctx.fill();
+  }
+  // Un ou plusieurs blocs (`bloc2` : son mot en haut, sa définition plus bas ; `blocs` ensuite ; le texte coupé par « === »).
+  const liste = [s.bloc, ...(s.bloc2 ? [s.bloc2] : []), ...(s.blocs ?? [])];
+  const parts = liste.length > 1 ? t.split(/\n\s*===\s*\n/) : [t];
+  if (parts.length !== liste.length) throw new Error(`${ou} : ${liste.length} blocs (« === » entre eux), ${parts.length} morceaux`);
+  for (const [i, b] of liste.entries()) dessinerBloc(ctx, parts[i].trim(), b, H, ou);
   // SANS LOGO (Adrien, 10/12 : « sans montrer les logos ») : seule la phrase vraie nomme l'appli.
   return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
 }
@@ -670,6 +684,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
   cormorant = b.police === "cormorant";
   capsTitre = b.capsTitre;
   moyen = b.moyen ?? false;
+  classique = b.police === "classique";
   approcheTexte = b.approche ?? 0;
   approcheTitre = b.approcheTitre ?? b.approche ?? 0;
   const couleur = b.couleur ?? "rgb(236,232,226)";

@@ -68,6 +68,8 @@ export type Zone = {
   espace?: number;
   /** Contour de la couleur du texte (en em) pour l'épaissir : sa graisse tombe entre deux fichiers de police. */
   trait?: number;
+  /** `tiktok` : son style « bulle » (texte noir sur une bulle blanche arrondie par ligne, le fond « Texte » de TikTok ; 14/12). */
+  bulle?: boolean;
   /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
   police?: "arrondie" | "montserrat";
   /** Taille de départ ; sinon celle du type. */
@@ -666,6 +668,20 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       // Centré sur l'encre, comme ses textes ; à gauche, le bord de l'encre sur x.
       const lx = align === "centre" ? ex + (el - (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + m.actualBoundingBoxLeft : ex + m.actualBoundingBoxLeft;
       // Ses textes : le contour noir d'abord, puis le blanc par-dessus.
+      if (z.bulle) {
+        // Sa bulle : un rectangle blanc arrondi par ligne, le texte noir dessus, sans contour.
+        const lg = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+        const px = r.taille * 0.3, haut = r.taille * 1.18, y0 = base0 + i * r.taille * pas - r.taille * 0.92;
+        ctx.save();
+        ctx.fillStyle = "#FFFFFF";
+        ctx.beginPath();
+        ctx.roundRect(lx - m.actualBoundingBoxLeft - px, y0, lg + 2 * px, haut, r.taille * 0.22);
+        ctx.fill();
+        ctx.fillStyle = "#000000";
+        ctx.fillText(ln, lx, base0 + i * r.taille * pas);
+        ctx.restore();
+        continue;
+      }
       if (z.police === "montserrat") {
         // Sa police Montserrat : blanc, sans contour, une ombre douce dessous.
         ctx.save();

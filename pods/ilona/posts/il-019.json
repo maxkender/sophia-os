@@ -1,0 +1,806 @@
+{
+ "id": "il-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+  "vues": 9249,
+  "publie_le": "2026-07-31",
+  "accroche": "« lo siento, tienes demasiado acné »"
+ },
+ "titre": {
+  "es": "« lo siento, tienes demasiado acné »",
+  "en": "« sorry, you have too much acne »",
+  "hu": "« bocs, de túl aknés vagy »",
+  "sr": "« izvini, imaš previše akni »",
+  "it": "« scusa, hai troppa acne »",
+  "pt-BR": "« desculpa, você tem acne demais »",
+  "ro": "« scuze, ai prea multă acnee »"
+ },
+ "legendes": {
+  "es": "#acne #skincare #dermatologa #tips",
+  "en": "#acne #skincare #dermatologist #tips",
+  "hu": "#akne #skincare #bőrgyógyász #tippek",
+  "sr": "#akne #negakože #dermatolog #saveti",
+  "it": "#acne #skincare #dermatologa #consigli",
+  "pt-BR": "#acne #skincare #dermatologista #dicas",
+  "ro": "#acnee #skincare #dermatolog #sfaturi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7626419915255270176"
+ },
+ "notes": "Remake de son post à 9,2 k vues (31/07). Sa couverture et sa slide 2 (son visage, avant puis après) remplacées par des photos de la banque (une fille dans un salon, le visage baissé ; une fille de dos devant un pupitre), sans la ligne « mi piel 5 meses después » ; les marques de ses produits (slides 4, 5, 7) floutées, ses textes effacés d'abord ; la slide Calyra ajoutée à la fin : une salade de patate douce de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7668629667305278753/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 1
+  },
+  "images/banque/fille-salon-sac.jpg": {
+   "source": "banque",
+   "banque": "4f214c5d-582d-48aa-97a9-e37022b205d6"
+  },
+  "images/source/7668629667305278753/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 2
+  },
+  "images/banque/fille-pupitre-dos.jpg": {
+   "source": "banque",
+   "banque": "10046687-48dc-43bc-bfc8-060cf4d11386"
+  },
+  "images/source/7668629667305278753/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 3
+  },
+  "images/source/7668629667305278753/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 4
+  },
+  "images/source/7668629667305278753/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 5
+  },
+  "images/source/7668629667305278753/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 6
+  },
+  "images/source/7668629667305278753/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7668629667305278753",
+   "slide": 7
+  },
+  "images/banque/salade-patate-douce.jpg": {
+   "source": "banque",
+   "banque": "1dda9675-257d-4a3b-ae57-60a1b7fefcef"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7668629667305278753/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-salon-sac.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      238,
+      1205,
+      605,
+      117
+     ],
+     "ecrire": [
+      204,
+      1221,
+      672,
+      345
+     ],
+     "taille": 40.3,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "« lo siento, tienes demasiado acné »"
+   },
+   "en": {
+    "t": "« sorry, you have too much acne »"
+   },
+   "hu": {
+    "t": "« bocs, de túl aknés vagy »"
+   },
+   "sr": {
+    "t": "« izvini, imaš previše akni »"
+   },
+   "it": {
+    "t": "« scusa, hai troppa acne »"
+   },
+   "pt-BR": {
+    "t": "« desculpa, você tem acne demais »"
+   },
+   "ro": {
+    "t": "« scuze, ai prea multă acnee »"
+   }
+  },
+  {
+   "image": "images/source/7668629667305278753/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-pupitre-dos.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      166,
+      1182,
+      671,
+      121
+     ],
+     "ecrire": [
+      132,
+      1198,
+      738,
+      349
+     ],
+     "taille": 38.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "déjame decirte lo que REALMENTE funciona:"
+   },
+   "en": {
+    "t": "let me tell you what ACTUALLY works:"
+   },
+   "hu": {
+    "t": "hadd mondjam el, mi működik IGAZÁN:"
+   },
+   "sr": {
+    "t": "da ti kažem šta STVARNO pali:"
+   },
+   "it": {
+    "t": "lascia che ti dica cosa funziona DAVVERO:"
+   },
+   "pt-BR": {
+    "t": "deixa eu te contar o que REALMENTE funciona:"
+   },
+   "ro": {
+    "t": "lasă-mă să-ți spun ce funcționează CU ADEVĂRAT:"
+   }
+  },
+  {
+   "image": "images/source/7668629667305278753/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      216,
+      902,
+      647,
+      111
+     ],
+     "ecrire": [
+      182,
+      918,
+      714,
+      339
+     ],
+     "taille": 38.2,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      364,
+      1333,
+      326,
+      62
+     ],
+     "ecrire": [
+      330,
+      1349,
+      394,
+      290
+     ],
+     "taille": 27.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "come alimentos antiinflamatorios TODOS LOS DÍAS",
+    "s": "omega 3, vitamina A..."
+   },
+   "en": {
+    "t": "eat anti-inflammatory foods EVERY DAY",
+    "s": "omega 3, vitamin A..."
+   },
+   "hu": {
+    "t": "egyél gyulladáscsökkentő ételeket MINDEN NAP",
+    "s": "omega-3, A-vitamin..."
+   },
+   "sr": {
+    "t": "jedi antiinflamatornu hranu SVAKI DAN",
+    "s": "omega 3, vitamin A..."
+   },
+   "it": {
+    "t": "mangia cibi antinfiammatori TUTTI I GIORNI",
+    "s": "omega 3, vitamina A..."
+   },
+   "pt-BR": {
+    "t": "coma alimentos anti-inflamatórios TODOS OS DIAS",
+    "s": "ômega 3, vitamina A..."
+   },
+   "ro": {
+    "t": "mănâncă alimente antiinflamatoare ÎN FIECARE ZI",
+    "s": "omega 3, vitamina A..."
+   }
+  },
+  {
+   "image": "images/source/7668629667305278753/4.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      207,
+      1026,
+      664,
+      61
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      470,
+      940,
+      260,
+      500
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      196,
+      602,
+      688,
+      123
+     ],
+     "ecrire": [
+      162,
+      618,
+      756,
+      351
+     ],
+     "taille": 43.8,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      207,
+      1026,
+      664,
+      61
+     ],
+     "ecrire": [
+      173,
+      1042,
+      732,
+      289
+     ],
+     "taille": 29.5,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "usa protector solar TODAS LAS MAÑANAS.",
+    "s": "ayuda a reducir las marcas postinflamatorias"
+   },
+   "en": {
+    "t": "wear sunscreen EVERY MORNING.",
+    "s": "it helps fade post-inflammatory marks"
+   },
+   "hu": {
+    "t": "használj fényvédőt MINDEN REGGEL.",
+    "s": "segít halványítani a gyulladás utáni foltokat"
+   },
+   "sr": {
+    "t": "koristi kremu za sunčanje SVAKO JUTRO.",
+    "s": "pomaže da se smanje fleke posle upale"
+   },
+   "it": {
+    "t": "usa la crema solare TUTTE LE MATTINE.",
+    "s": "aiuta a ridurre i segni post-infiammatori"
+   },
+   "pt-BR": {
+    "t": "use protetor solar TODA MANHÃ.",
+    "s": "ajuda a reduzir as marcas pós-inflamatórias"
+   },
+   "ro": {
+    "t": "folosește protecție solară ÎN FIECARE DIMINEAȚĂ.",
+    "s": "ajută la estomparea petelor post-inflamatorii"
+   }
+  },
+  {
+   "image": "images/source/7668629667305278753/5.jpg",
+   "zones": [
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      140,
+      1063,
+      797,
+      99
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      40,
+      1060,
+      860,
+      380
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      176,
+      713,
+      726,
+      118
+     ],
+     "ecrire": [
+      142,
+      729,
+      794,
+      346
+     ],
+     "taille": 42.3,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      140,
+      1063,
+      797,
+      99
+     ],
+     "ecrire": [
+      106,
+      1079,
+      864,
+      327
+     ],
+     "taille": 29.3,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "usa productos adecuados para TU piel",
+    "s": "si no, solo estarás tratando los síntomas sin resolver el problema"
+   },
+   "en": {
+    "t": "use products made for YOUR skin",
+    "s": "otherwise you're only treating the symptoms without fixing the problem"
+   },
+   "hu": {
+    "t": "a TE bőrödhöz illő termékeket használj",
+    "s": "különben csak a tüneteket kezeled, a problémát nem oldod meg"
+   },
+   "sr": {
+    "t": "koristi proizvode prilagođene TVOJOJ koži",
+    "s": "inače samo tretiraš simptome, a ne rešavaš problem"
+   },
+   "it": {
+    "t": "usa prodotti adatti alla TUA pelle",
+    "s": "altrimenti tratterai solo i sintomi senza risolvere il problema"
+   },
+   "pt-BR": {
+    "t": "use produtos adequados pra SUA pele",
+    "s": "senão você só vai tratar os sintomas sem resolver o problema"
+   },
+   "ro": {
+    "t": "folosește produse potrivite pentru pielea TA",
+    "s": "altfel doar tratezi simptomele fără să rezolvi problema"
+   }
+  },
+  {
+   "image": "images/source/7668629667305278753/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      136,
+      897,
+      807,
+      129
+     ],
+     "ecrire": [
+      102,
+      913,
+      874,
+      357
+     ],
+     "taille": 43.3,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      114,
+      1421,
+      851,
+      95
+     ],
+     "ecrire": [
+      80,
+      1437,
+      918,
+      323
+     ],
+     "taille": 29.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "come alimentos NATURALES siempre que puedas",
+    "s": "si no, puedes alterar tu microbiota intestinal, lo que puede favorecer el acné"
+   },
+   "en": {
+    "t": "eat NATURAL foods whenever you can",
+    "s": "otherwise you can throw off your gut microbiome, which can make acne worse"
+   },
+   "hu": {
+    "t": "egyél TERMÉSZETES ételeket, amikor csak tudsz",
+    "s": "különben felboríthatod a bélflórádat, ami kedvez az aknénak"
+   },
+   "sr": {
+    "t": "jedi PRIRODNU hranu kad god možeš",
+    "s": "inače možeš poremetiti crevnu mikrobiotu, što može da pogoduje aknama"
+   },
+   "it": {
+    "t": "mangia cibi NATURALI ogni volta che puoi",
+    "s": "altrimenti puoi alterare il microbiota intestinale, il che può favorire l'acne"
+   },
+   "pt-BR": {
+    "t": "coma alimentos NATURAIS sempre que puder",
+    "s": "senão você pode desregular sua microbiota intestinal, o que pode favorecer a acne"
+   },
+   "ro": {
+    "t": "mănâncă alimente NATURALE ori de câte ori poți",
+    "s": "altfel îți poți dezechilibra microbiota intestinală, ceea ce poate favoriza acneea"
+   }
+  },
+  {
+   "image": "images/source/7668629667305278753/7.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      160,
+      1010,
+      300,
+      250
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      138,
+      900,
+      802,
+      125
+     ],
+     "ecrire": [
+      104,
+      916,
+      870,
+      353
+     ],
+     "taille": 40.9,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      296,
+      1258,
+      487,
+      61
+     ],
+     "ecrire": [
+      262,
+      1274,
+      554,
+      289
+     ],
+     "taille": 29.0,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "y por último, deja de lavarte la cara con agua caliente",
+    "s": "usa agua tibia y una toalla limpia"
+   },
+   "en": {
+    "t": "and lastly, stop washing your face with hot water",
+    "s": "use lukewarm water and a clean towel"
+   },
+   "hu": {
+    "t": "és végül: ne moss arcot forró vízzel",
+    "s": "használj langyos vizet és tiszta törölközőt"
+   },
+   "sr": {
+    "t": "i na kraju, prestani da umivaš lice vrućom vodom",
+    "s": "koristi mlaku vodu i čist peškir"
+   },
+   "it": {
+    "t": "e infine, smetti di lavarti il viso con l'acqua calda",
+    "s": "usa acqua tiepida e un asciugamano pulito"
+   },
+   "pt-BR": {
+    "t": "e por último, para de lavar o rosto com água quente",
+    "s": "use água morna e uma toalha limpa"
+   },
+   "ro": {
+    "t": "și în final, nu te mai spăla pe față cu apă fierbinte",
+    "s": "folosește apă călduță și un prosop curat"
+   }
+  },
+  {
+   "image": "images/banque/salade-patate-douce.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

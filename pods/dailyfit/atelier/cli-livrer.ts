@@ -45,7 +45,10 @@ if (!completes.includes(LANGUE_SOURCE)) throw new Error(`${id} : le deck ${LANGU
 if (!complement && !langues.includes(LANGUE_SOURCE)) throw new Error(`${id} : le deck ${LANGUE_SOURCE} part toujours avec un post neuf, ajoute-le à --langues`);
 if (!langues.length) throw new Error(`${id} : aucune langue à livrer`);
 if (post.format !== "remake") throw new Error(`${id} : format « remake »`);
-if (post.slides.length < 4 || post.slides.length > 12) throw new Error(`${id} : 4 à 12 slides, comme les siennes (trouvé ${post.slides.length})`);
+// 4 à 12 slides, comme les siennes ; un post à lui de 2 slides (@fit.zone86) en fait 3 avec la slide Calyra (ROUTINE 14/12 : rien ne s'écarte).
+const siennes = new Set(Object.values(post.images ?? {}).map((i: any) => i.slide)).size;
+const mini = siennes === 2 ? 3 : 4;
+if (post.slides.length < mini || post.slides.length > 12) throw new Error(`${id} : ${mini} à 12 slides, comme les siennes (trouvé ${post.slides.length})`);
 
 // La slide Calyra : une seule, au milieu, la carte de l'appli, une phrase qui nomme l'appli avec le mot « appli » de la langue.
 const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));

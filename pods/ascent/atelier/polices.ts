@@ -30,6 +30,17 @@ export const POLICE = {
   papierGras: "AS Papier Gras",
   /** Ses définitions en capitales sur photo (« Words for Intellectual Longing », 14/12) : Inter Display Medium (opsz 32, wght 500). */
   papierMoyen: "AS Papier Moyen",
+  /** Sa boîte de titre TikTok en serif gras (« 5 YouTube videos for beginner polymaths », 15/12) : Gelasio Bold, chiffres alignés. */
+  classique: "AS Classique",
+  /** En grec (Gelasio n'en a pas) : Noto Serif Display ExtraBold. */
+  classiqueGrec: "AS Classique Grec",
+  /** Ses intertitres en boîte grise (roadmap, 15/12) : Gelasio Medium, chiffres alignés (épaissi au rendu par `contour`). */
+  classiqueMoyen: "AS Classique Moyen",
+  /** Le texte TikTok de ses slides (roadmap, 15/12) : TikTok Sans Regular, Medium pour « **…** ». */
+  tiktok: "AS TikTok",
+  /** Son attribution en gras géométrique (« Marcus Aurelius, Meditations, 5.1 », 15/12) : League Spartan Bold. */
+  spartan: "AS Spartan",
+  tiktokMoyen: "AS TikTok Moyen",
   /** Ses mots et leurs définitions sur photo (« words for the feelings », 13/12) : Cormorant Garamond Medium (en grec EB Garamond). */
   cormorant: "AS Cormorant",
 } as const;
@@ -46,4 +57,10 @@ GlobalFonts.registerFromPath(join(DOSSIER, "EBGaramond-Regular.ttf"), POLICE.liv
 GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-Regular.ttf"), POLICE.papier);
 GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-SemiBold.ttf"), POLICE.papierGras);
 GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-Medium.ttf"), POLICE.papierMoyen);
+GlobalFonts.registerFromPath(join(DOSSIER, "GelasioLF-Bold.ttf"), POLICE.classique);
+GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-ExtraBold.ttf"), POLICE.classiqueGrec);
+GlobalFonts.registerFromPath(join(DOSSIER, "GelasioLF-Medium.ttf"), POLICE.classiqueMoyen);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "LeagueSpartan-Bold.ttf"), POLICE.spartan);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktokMoyen);
 GlobalFonts.registerFromPath(join(DOSSIER, "CormorantGaramond-Medium.ttf"), POLICE.cormorant);

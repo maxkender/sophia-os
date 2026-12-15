@@ -1,0 +1,1644 @@
+{
+ "id": "pa-037",
+ "format": "remake",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+  "vues": 29000,
+  "publie_le": "2026-11-19",
+  "accroche": "Every part of your BACK matters (train each area)"
+ },
+ "titre": {
+  "fr": "Chaque partie de ton dos compte (entraîne chaque zone)",
+  "en": "Every part of your back matters (train each area)",
+  "hu": "A hátad minden része számít",
+  "sr": "Svaki deo leđa je bitan",
+  "it": "Ogni parte della tua schiena conta",
+  "ro": "Fiecare parte a spatelui contează",
+  "pt-BR": "Cada parte das suas costas importa"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance dos 🔥\n\n#dos #muscu #gymgirl #tailledeguêpe #pourtoi",
+  "en": "save it for your next back day 🔥\n\n#backworkout #girlswholift #gymtok #gymgirl #smallwaist",
+  "hu": "mentsd el a következő hátedzésedre 🔥\n\n#hátedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening leđa 🔥\n\n#leđa #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento schiena 🔥\n\n#schiena #palestra #gymgirl #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de spate 🔥\n\n#spate #sala #gymgirl #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de costas 🔥\n\n#costas #academia #gymgirl #fitness #fyp"
+ },
+ "musique": {
+  "titre": "WARNING (Sped Up)",
+  "url": "https://www.tiktok.com/music/warning-sped-up-7525267710466115585"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « Every part of your BACK matters (train each area) » (29 k vues, 19/11/2026). SANS IA : ses 6 premières slides au pixel près ; ses textes blancs sur photo retirés par retouche FSR (npm run fond), ses textes sur fond noir et dans ses étiquettes blanches effacés (`uni`), tous réécrits dans les 7 langues (TikTok Sans ; Inter OFL pour ses pages noires) ; ses illustrations, leurs cadres et ses tirets gardés. Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 5e, au milieu, dans son style noir : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7709925434510593294/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+   "slide": 1
+  },
+  "images/source/7709925434510593294/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+   "slide": 2
+  },
+  "images/source/7709925434510593294/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+   "slide": 3
+  },
+  "images/source/7709925434510593294/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+   "slide": 4
+  },
+  "images/source/7709925434510593294/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+   "slide": 5
+  },
+  "images/source/7709925434510593294/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7709925434510593294",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7709925434510593294/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      226,
+      262,
+      632,
+      176
+     ],
+     "seuil": 200,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      334,
+      442,
+      414,
+      68
+     ],
+     "seuil": 200,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      490,
+      856,
+      100,
+      38
+     ],
+     "seuil": 200,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      182,
+      1042,
+      66,
+      38
+     ],
+     "seuil": 200,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      582,
+      1024,
+      72,
+      40
+     ],
+     "seuil": 200,
+     "dilate": 6
+    },
+    {
+     "zone": [
+      434,
+      1274,
+      100,
+      38
+     ],
+     "seuil": 200,
+     "dilate": 6
+    }
+   ],
+   "retouche": "images/retouche/7709925434510593294/1.jpg",
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      190,
+      255,
+      700,
+      185
+     ],
+     "taille": 70,
+     "pas": 1.22
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      200,
+      440,
+      680,
+      72
+     ],
+     "taille": 46,
+     "police": "moyen"
+    },
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      420,
+      852,
+      240,
+      44
+     ],
+     "taille": 30,
+     "police": "moyen"
+    },
+    {
+     "id": "m",
+     "type": "couverture",
+     "box": [
+      10,
+      1040,
+      226,
+      44
+     ],
+     "taille": 30,
+     "police": "moyen",
+     "align": "droite"
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      582,
+      1022,
+      260,
+      44
+     ],
+     "taille": 30,
+     "police": "moyen",
+     "align": "gauche"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      364,
+      1270,
+      240,
+      44
+     ],
+     "taille": 30,
+     "police": "moyen"
+    }
+   ],
+   "fr": {
+    "q": "Chaque partie de ton DOS compte",
+    "w": "(entraîne chaque zone)",
+    "u": "Haut",
+    "m": "Milieu",
+    "l": "Dorsaux",
+    "b": "Bas"
+   },
+   "en": {
+    "q": "Every part of your BACK matters",
+    "w": "(train each area)",
+    "u": "Upper",
+    "m": "Mid",
+    "l": "Lats",
+    "b": "Lower"
+   },
+   "hu": {
+    "q": "A HÁTAD minden része számít",
+    "w": "(edzd minden részét)",
+    "u": "Felső",
+    "m": "Középső",
+    "l": "Széles hát",
+    "b": "Alsó"
+   },
+   "sr": {
+    "q": "Svaki deo LEĐA je bitan",
+    "w": "(treniraj svaku zonu)",
+    "u": "Gornji",
+    "m": "Srednji",
+    "l": "Latovi",
+    "b": "Donji"
+   },
+   "it": {
+    "q": "Ogni parte della tua SCHIENA conta",
+    "w": "(allena ogni zona)",
+    "u": "Alta",
+    "m": "Media",
+    "l": "Dorsali",
+    "b": "Bassa"
+   },
+   "ro": {
+    "q": "Fiecare parte a SPATELUI contează",
+    "w": "(antrenează fiecare zonă)",
+    "u": "Sus",
+    "m": "Mijloc",
+    "l": "Dorsali",
+    "b": "Jos"
+   },
+   "pt-BR": {
+    "q": "Cada parte das suas COSTAS importa",
+    "w": "(treine cada área)",
+    "u": "Superior",
+    "m": "Meio",
+    "l": "Dorsais",
+    "b": "Lombar"
+   }
+  },
+  {
+   "image": "images/source/7709925434510593294/2.jpg",
+   "zones": [
+    {
+     "id": "h0",
+     "type": "titre",
+     "box": [
+      178,
+      751,
+      320,
+      56
+     ],
+     "taille": 44,
+     "police": "inter_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "d0",
+     "type": "texte",
+     "box": [
+      172,
+      810,
+      330,
+      118
+     ],
+     "taille": 29,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.34,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      560,
+      751,
+      362,
+      56
+     ],
+     "taille": 44,
+     "police": "inter_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      562,
+      810,
+      358,
+      118
+     ],
+     "taille": 29,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.34,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      178,
+      1462,
+      320,
+      56
+     ],
+     "taille": 44,
+     "police": "inter_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      188,
+      1523,
+      300,
+      118
+     ],
+     "taille": 29,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.34,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "h3",
+     "type": "titre",
+     "box": [
+      560,
+      1462,
+      362,
+      56
+     ],
+     "taille": 44,
+     "police": "inter_gras",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      578,
+      1523,
+      330,
+      118
+     ],
+     "taille": 29,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.34,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "centre"
+    }
+   ],
+   "fr": {
+    "h0": "Haut du dos",
+    "d0": "Aide à construire un haut du dos plus fort et plus dessiné.",
+    "h1": "Bas du dos",
+    "d1": "Renforce le bas du dos et améliore la stabilité du tronc.",
+    "h2": "Dorsaux",
+    "d2": "Élargit le dos et améliore la force de tirage.",
+    "h3": "Dos profond",
+    "d3": "Stabilise ta colonne et aide ta posture et tes mouvements."
+   },
+   "en": {
+    "h0": "Upper back",
+    "d0": "Helps build a stronger,\nmore defined\nupper back.",
+    "h1": "Lower back",
+    "d1": "Helps strengthen the lower\nback and improve\ncore stability.",
+    "h2": "Lats",
+    "d2": "Helps create a wider\nback and improves\npulling strength.",
+    "h3": "Deep back",
+    "d3": "Stabilizes your spine\nand helps with posture\nand movement."
+   },
+   "hu": {
+    "h0": "Felső hát",
+    "d0": "Erősebb, kidolgozottabb felső hátat épít.",
+    "h1": "Alsó hát",
+    "d1": "Erősíti a derekat és javítja a törzs stabilitását.",
+    "h2": "Széles hátizom",
+    "d2": "Szélesebb hátat ad és javítja a húzóerőt.",
+    "h3": "Mély hátizmok",
+    "d3": "Stabilizálja a gerincet, segíti a tartást és a mozgást."
+   },
+   "sr": {
+    "h0": "Gornja leđa",
+    "d0": "Gradi jača i izraženija gornja leđa.",
+    "h1": "Donja leđa",
+    "d1": "Jača donja leđa i poboljšava stabilnost trupa.",
+    "h2": "Latovi",
+    "d2": "Daju šira leđa i jačaju snagu povlačenja.",
+    "h3": "Duboka leđa",
+    "d3": "Stabilizuju kičmu i pomažu držanju i pokretu."
+   },
+   "it": {
+    "h0": "Schiena alta",
+    "d0": "Rende la schiena alta più forte e definita.",
+    "h1": "Schiena bassa",
+    "d1": "Rinforza la zona lombare e migliora la stabilità del core.",
+    "h2": "Dorsali",
+    "d2": "Allargano la schiena e migliorano la forza di tirata.",
+    "h3": "Schiena profonda",
+    "d3": "Stabilizza la colonna e aiuta postura e movimento."
+   },
+   "ro": {
+    "h0": "Spatele superior",
+    "d0": "Construiește un spate superior mai puternic și mai definit.",
+    "h1": "Spatele inferior",
+    "d1": "Întărește zona lombară și îmbunătățește stabilitatea trunchiului.",
+    "h2": "Dorsali",
+    "d2": "Lărgesc spatele și cresc forța de tracțiune.",
+    "h3": "Spatele profund",
+    "d3": "Stabilizează coloana și ajută postura și mișcarea."
+   },
+   "pt-BR": {
+    "h0": "Costas superiores",
+    "d0": "Ajuda a construir costas superiores mais fortes e definidas.",
+    "h1": "Lombar",
+    "d1": "Fortalece a lombar e melhora a estabilidade do core.",
+    "h2": "Dorsais",
+    "d2": "Deixam as costas mais largas e melhoram a força de puxada.",
+    "h3": "Costas profundas",
+    "d3": "Estabiliza a coluna e ajuda na postura e no movimento."
+   }
+  },
+  {
+   "image": "images/source/7709925434510593294/3.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      722,
+      878,
+      92,
+      50
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "lab",
+     "type": "titre",
+     "box": [
+      395,
+      915,
+      290,
+      80
+     ],
+     "taille": 64,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#111111",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "t0",
+     "type": "titre",
+     "box": [
+      40,
+      793,
+      296,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s0",
+     "type": "texte",
+     "box": [
+      68,
+      836,
+      308,
+      80
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      598,
+      792,
+      346,
+      40
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s1",
+     "type": "texte",
+     "box": [
+      624,
+      834,
+      416,
+      44
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      39,
+      1552,
+      456,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s2",
+     "type": "texte",
+     "box": [
+      69,
+      1596,
+      471,
+      80
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t3",
+     "type": "titre",
+     "box": [
+      598,
+      1552,
+      368,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s3",
+     "type": "texte",
+     "box": [
+      627,
+      1596,
+      423,
+      80
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "lab": "Haut",
+    "t0": "Face pulls",
+    "s0": "travaille le haut du dos",
+    "t1": "Rowing sur banc incliné",
+    "s1": "développe le haut du dos",
+    "t2": "Rowing assis prise large",
+    "s2": "cible le haut du dos",
+    "t3": "Pec deck inversé",
+    "s3": "isole le haut du dos"
+   },
+   "en": {
+    "lab": "Upper",
+    "t0": "Face pulls",
+    "s0": "works the upper\nback",
+    "t1": "Incline bench row",
+    "s1": "develops the upper back",
+    "t2": "Seated row with wide grip",
+    "s2": "focuses on the upper\nback",
+    "t3": "Reverse pec deck fly",
+    "s3": "isolates the upper\nback"
+   },
+   "hu": {
+    "lab": "Felső",
+    "t0": "Face pull",
+    "s0": "a felső hátat dolgoztatja",
+    "t1": "Evezés ferde padon",
+    "s1": "a felső hátat fejleszti",
+    "t2": "Ülő evezés széles fogással",
+    "s2": "a felső hátra fókuszál",
+    "t3": "Fordított pec deck",
+    "s3": "a felső hátat izolálja"
+   },
+   "sr": {
+    "lab": "Gornja",
+    "t0": "Face pull",
+    "s0": "radi gornja leđa",
+    "t1": "Veslanje na kosoj klupi",
+    "s1": "razvija gornja leđa",
+    "t2": "Sedeće veslanje širokim hvatom",
+    "s2": "cilja gornja leđa",
+    "t3": "Obrnuti pec deck",
+    "s3": "izoluje gornja leđa"
+   },
+   "it": {
+    "lab": "Alta",
+    "t0": "Face pull",
+    "s0": "lavora la schiena alta",
+    "t1": "Rematore inclinato",
+    "s1": "sviluppa la schiena alta",
+    "t2": "Pulley presa larga",
+    "s2": "mirato alla schiena alta",
+    "t3": "Pec deck inverso",
+    "s3": "isola la schiena alta"
+   },
+   "ro": {
+    "lab": "Sus",
+    "t0": "Face pull",
+    "s0": "lucrează spatele superior",
+    "t1": "Ramat pe banca înclinată",
+    "s1": "dezvoltă spatele superior",
+    "t2": "Ramat așezat priză largă",
+    "s2": "țintește spatele superior",
+    "t3": "Pec deck invers",
+    "s3": "izolează spatele superior"
+   },
+   "pt-BR": {
+    "lab": "Superior",
+    "t0": "Face pull",
+    "s0": "trabalha as costas superiores",
+    "t1": "Remada inclinada",
+    "s1": "desenvolve as costas superiores",
+    "t2": "Remada sentada pegada aberta",
+    "s2": "foca nas costas superiores",
+    "t3": "Crucifixo inverso",
+    "s3": "isola as costas superiores"
+   }
+  },
+  {
+   "image": "images/source/7709925434510593294/4.jpg",
+   "zones": [
+    {
+     "id": "lab",
+     "type": "titre",
+     "box": [
+      385,
+      912,
+      310,
+      80
+     ],
+     "taille": 64,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#111111",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "t0",
+     "type": "titre",
+     "box": [
+      42,
+      790,
+      290,
+      40
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s0",
+     "type": "texte",
+     "box": [
+      69,
+      835,
+      303,
+      74
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      715,
+      789,
+      186,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s1",
+     "type": "texte",
+     "box": [
+      722,
+      834,
+      308,
+      88
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      45,
+      1552,
+      478,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s2",
+     "type": "texte",
+     "box": [
+      73,
+      1600,
+      471,
+      79
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t3",
+     "type": "titre",
+     "box": [
+      643,
+      1551,
+      276,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s3",
+     "type": "texte",
+     "box": [
+      666,
+      1598,
+      386,
+      78
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "lab": "Bas",
+    "t0": "Extensions du dos",
+    "s0": "travaille le bas du dos",
+    "t1": "Superman",
+    "s1": "cible le bas du dos",
+    "t2": "Hyperextensions chaise romaine",
+    "s2": "renforce le bas du dos",
+    "t3": "Good mornings",
+    "s3": "développe le bas du dos"
+   },
+   "en": {
+    "lab": "Lower",
+    "t0": "Back extensions",
+    "s0": "works the lower\nback",
+    "t1": "Superman",
+    "s1": "focuses on the lower\nback",
+    "t2": "Roman chair hyperextensions",
+    "s2": "strengthens the lower\nback",
+    "t3": "Good mornings",
+    "s3": "develops the lower\nback"
+   },
+   "hu": {
+    "lab": "Alsó",
+    "t0": "Hátnyújtás",
+    "s0": "az alsó hátat dolgoztatja",
+    "t1": "Superman",
+    "s1": "az alsó hátra fókuszál",
+    "t2": "Hiperextenzió római széken",
+    "s2": "erősíti az alsó hátat",
+    "t3": "Good morning",
+    "s3": "fejleszti az alsó hátat"
+   },
+   "sr": {
+    "lab": "Donja",
+    "t0": "Ekstenzije leđa",
+    "s0": "rade donja leđa",
+    "t1": "Superman",
+    "s1": "cilja donja leđa",
+    "t2": "Hiperekstenzije na rimskoj stolici",
+    "s2": "jačaju donja leđa",
+    "t3": "Good morning",
+    "s3": "razvija donja leđa"
+   },
+   "it": {
+    "lab": "Bassa",
+    "t0": "Estensioni schiena",
+    "s0": "lavorano la zona lombare",
+    "t1": "Superman",
+    "s1": "mirato alla zona lombare",
+    "t2": "Iperestensioni alla panca romana",
+    "s2": "rinforzano la zona lombare",
+    "t3": "Good morning",
+    "s3": "sviluppa la zona lombare"
+   },
+   "ro": {
+    "lab": "Jos",
+    "t0": "Extensii de spate",
+    "s0": "lucrează zona lombară",
+    "t1": "Superman",
+    "s1": "țintește zona lombară",
+    "t2": "Hiperextensii pe scaunul roman",
+    "s2": "întăresc zona lombară",
+    "t3": "Good mornings",
+    "s3": "dezvoltă zona lombară"
+   },
+   "pt-BR": {
+    "lab": "Lombar",
+    "t0": "Extensão lombar",
+    "s0": "trabalha a lombar",
+    "t1": "Super-homem",
+    "s1": "foca na lombar",
+    "t2": "Hiperextensão no banco romano",
+    "s2": "fortalece a lombar",
+    "t3": "Good morning",
+    "s3": "desenvolve a lombar"
+   }
+  },
+  {
+   "fond": "#000000",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7709925434510593294/5.jpg",
+   "zones": [
+    {
+     "id": "lab",
+     "type": "titre",
+     "box": [
+      400,
+      912,
+      280,
+      80
+     ],
+     "taille": 64,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#111111",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "t0",
+     "type": "titre",
+     "box": [
+      44,
+      809,
+      258,
+      48
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s0",
+     "type": "texte",
+     "box": [
+      70,
+      854,
+      312,
+      42
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      666,
+      809,
+      312,
+      40
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s1",
+     "type": "texte",
+     "box": [
+      694,
+      853,
+      350,
+      35
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      44,
+      1593,
+      426,
+      40
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s2",
+     "type": "texte",
+     "box": [
+      73,
+      1637,
+      469,
+      42
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t3",
+     "type": "titre",
+     "box": [
+      611,
+      1593,
+      156,
+      48
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s3",
+     "type": "texte",
+     "box": [
+      632,
+      1637,
+      402,
+      36
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "lab": "Dorsaux",
+    "t0": "Tirage vertical",
+    "s0": "cible les dorsaux",
+    "t1": "Rowing assis poulie",
+    "s1": "donne de l’épaisseur au dos",
+    "t2": "Rowing haltère à un bras",
+    "s2": "cible les dorsaux",
+    "t3": "Tractions",
+    "s3": "activent les dorsaux au max"
+   },
+   "en": {
+    "lab": "Lats",
+    "t0": "Lat pulldowns",
+    "s0": "targets the lats",
+    "t1": "Seated cable row",
+    "s1": "builds back thickness",
+    "t2": "One-arm dumbbell row",
+    "s2": "targets the lats",
+    "t3": "Pull-ups",
+    "s3": "maximizes lat activation"
+   },
+   "hu": {
+    "lab": "Széles hát",
+    "t0": "Lehúzás",
+    "s0": "a széles hátizmot célozza",
+    "t1": "Ülő kábeles evezés",
+    "s1": "vastagabb hátat épít",
+    "t2": "Egykezes súlyzós evezés",
+    "s2": "a széles hátizmot célozza",
+    "t3": "Húzódzkodás",
+    "s3": "maximális aktiválás"
+   },
+   "sr": {
+    "lab": "Latovi",
+    "t0": "Lat povlačenje",
+    "s0": "cilja latove",
+    "t1": "Sedeće veslanje na sajli",
+    "s1": "gradi debljinu leđa",
+    "t2": "Veslanje jednom rukom",
+    "s2": "cilja latove",
+    "t3": "Zgibovi",
+    "s3": "maksimalno aktiviraju latove"
+   },
+   "it": {
+    "lab": "Dorsali",
+    "t0": "Lat machine",
+    "s0": "mirata ai dorsali",
+    "t1": "Pulley basso",
+    "s1": "dà spessore alla schiena",
+    "t2": "Rematore con manubrio",
+    "s2": "mirato ai dorsali",
+    "t3": "Trazioni",
+    "s3": "massima attivazione dei dorsali"
+   },
+   "ro": {
+    "lab": "Dorsali",
+    "t0": "Tracțiuni la helcometru",
+    "s0": "țintesc dorsalii",
+    "t1": "Ramat așezat la cablu",
+    "s1": "dă grosime spatelui",
+    "t2": "Ramat cu gantera",
+    "s2": "țintește dorsalii",
+    "t3": "Tracțiuni la bară",
+    "s3": "activare maximă a dorsalilor"
+   },
+   "pt-BR": {
+    "lab": "Dorsais",
+    "t0": "Puxada alta",
+    "s0": "foca nos dorsais",
+    "t1": "Remada baixa",
+    "s1": "dá espessura às costas",
+    "t2": "Remada unilateral com halter",
+    "s2": "foca nos dorsais",
+    "t3": "Barra fixa",
+    "s3": "ativação máxima dos dorsais"
+   }
+  },
+  {
+   "image": "images/source/7709925434510593294/6.jpg",
+   "zones": [
+    {
+     "id": "lab",
+     "type": "titre",
+     "box": [
+      366,
+      918,
+      348,
+      76
+     ],
+     "taille": 64,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#111111",
+     "efface": "uni",
+     "align": "centre"
+    },
+    {
+     "id": "t0",
+     "type": "titre",
+     "box": [
+      43,
+      806,
+      322,
+      40
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s0",
+     "type": "texte",
+     "box": [
+      64,
+      852,
+      284,
+      84
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      723,
+      806,
+      284,
+      40
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s1",
+     "type": "texte",
+     "box": [
+      748,
+      851,
+      290,
+      84
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      53,
+      1532,
+      336,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s2",
+     "type": "texte",
+     "box": [
+      70,
+      1578,
+      482,
+      77
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "t3",
+     "type": "titre",
+     "box": [
+      650,
+      1532,
+      152,
+      46
+     ],
+     "taille": 37,
+     "police": "inter_demi",
+     "espace": 0,
+     "pas": 1.0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s3",
+     "type": "texte",
+     "box": [
+      669,
+      1578,
+      369,
+      116
+     ],
+     "taille": 33,
+     "police": "inter",
+     "espace": 0,
+     "pas": 1.3,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "lab": "Dos profond",
+    "t0": "Soulevé roumain",
+    "s0": "cible les muscles profonds du dos",
+    "t1": "Extensions du dos",
+    "s1": "renforcent le bas du dos",
+    "t2": "Pull-through poulie",
+    "s2": "active les muscles profonds du dos",
+    "t3": "Bird dog",
+    "s3": "améliore la stabilité des muscles profonds du dos"
+   },
+   "en": {
+    "lab": "Deep Back",
+    "t0": "Romanian deadlift",
+    "s0": "targets the deep\nback muscles",
+    "t1": "Back extensions",
+    "s1": "strengthens the\nlower back",
+    "t2": "Cable pull-through",
+    "s2": "activates the deep\nback muscles",
+    "t3": "Bird dog",
+    "s3": "improves the stability\nof the deep back\nmuscles"
+   },
+   "hu": {
+    "lab": "Mély hát",
+    "t0": "Román felhúzás",
+    "s0": "a mély hátizmokat célozza",
+    "t1": "Hátnyújtás",
+    "s1": "erősíti az alsó hátat",
+    "t2": "Kábeles pull-through",
+    "s2": "aktiválja a mély hátizmokat",
+    "t3": "Bird dog",
+    "s3": "javítja a mély hátizmok stabilitását"
+   },
+   "sr": {
+    "lab": "Duboka leđa",
+    "t0": "Rumunsko mrtvo",
+    "s0": "cilja duboke mišiće leđa",
+    "t1": "Ekstenzije leđa",
+    "s1": "jačaju donja leđa",
+    "t2": "Pull-through na sajli",
+    "s2": "aktivira duboke mišiće leđa",
+    "t3": "Bird dog",
+    "s3": "poboljšava stabilnost dubokih mišića leđa"
+   },
+   "it": {
+    "lab": "Profonda",
+    "t0": "Stacco rumeno",
+    "s0": "mirato ai muscoli profondi della schiena",
+    "t1": "Estensioni schiena",
+    "s1": "rinforzano la zona lombare",
+    "t2": "Pull-through al cavo",
+    "s2": "attiva i muscoli profondi della schiena",
+    "t3": "Bird dog",
+    "s3": "migliora la stabilità dei muscoli profondi"
+   },
+   "ro": {
+    "lab": "Spate profund",
+    "t0": "Îndreptări românești",
+    "s0": "țintesc mușchii profunzi ai spatelui",
+    "t1": "Extensii de spate",
+    "s1": "întăresc zona lombară",
+    "t2": "Pull-through la cablu",
+    "s2": "activează mușchii profunzi ai spatelui",
+    "t3": "Bird dog",
+    "s3": "îmbunătățește stabilitatea mușchilor profunzi"
+   },
+   "pt-BR": {
+    "lab": "Profundas",
+    "t0": "Stiff",
+    "s0": "foca nos músculos profundos das costas",
+    "t1": "Extensão lombar",
+    "s1": "fortalece a lombar",
+    "t2": "Pull-through na polia",
+    "s2": "ativa os músculos profundos das costas",
+    "t3": "Perdigueiro",
+    "s3": "melhora a estabilidade dos músculos profundos"
+   }
+  }
+ ]
+}

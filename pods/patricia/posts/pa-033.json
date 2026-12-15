@@ -1,0 +1,1091 @@
+{
+ "id": "pa-033",
+ "format": "remake",
+ "qualite": 76,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+  "vues": 43400,
+  "publie_le": "2026-11-10",
+  "accroche": "5 glute exercises that actually grew my booty"
+ },
+ "titre": {
+  "fr": "5 exos fessiers qui ont vraiment fait pousser mes fesses",
+  "en": "5 glute exercises that actually grew my booty",
+  "hu": "5 fenékgyakorlat, ami tényleg megnövelte a fenekem",
+  "sr": "5 vežbi od kojih mi je zadnjica stvarno porasla",
+  "it": "5 esercizi che mi hanno davvero fatto crescere il sedere",
+  "ro": "5 exerciții care chiar mi-au crescut fundul",
+  "pt-BR": "5 exercícios que realmente fizeram meu bumbum crescer"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#glutesworkout #gymgirl #girlswholift #gymtips #gymtok",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "sexy",
+  "url": "https://www.tiktok.com/music/sexy-7382965627600046097"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « 5 glute exercises that actually grew my booty » (43 k vues, 10/11/2026). SANS IA : ses 6 premières slides au pixel près, ses textes blancs retirés par retouche FSR (npm run fond) et réécrits dans les 7 langues (TikTok Sans, ombre) ; ses autocollants, leurs cadres et ses étiquettes latines Med / Min / Max gardés ; les marques floutées (machines, plaque, chaussures, gourde, haltère, enseigne). Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7706341875908644109/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+   "slide": 1
+  },
+  "images/source/7706341875908644109/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+   "slide": 2
+  },
+  "images/source/7706341875908644109/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+   "slide": 3
+  },
+  "images/source/7706341875908644109/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+   "slide": 4
+  },
+  "images/source/7706341875908644109/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+   "slide": 5
+  },
+  "images/source/7706341875908644109/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7706341875908644109",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706341875908644109/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      170,
+      500,
+      750,
+      160
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7706341875908644109/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      580,
+      0,
+      130,
+      95
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      15,
+      160,
+      165,
+      60
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      730,
+      1220,
+      90,
+      120
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      160,
+      490,
+      760,
+      180
+     ],
+     "taille": 62
+    }
+   ],
+   "fr": {
+    "q": "5 exos fessiers qui ont vraiment fait pousser mes fesses"
+   },
+   "en": {
+    "q": "5 glute exercises that actually grew my booty"
+   },
+   "hu": {
+    "q": "5 fenékgyakorlat, ami tényleg megnövelte a fenekem"
+   },
+   "sr": {
+    "q": "5 vežbi za gluteus od kojih mi je zadnjica stvarno porasla"
+   },
+   "it": {
+    "q": "5 esercizi per i glutei che mi hanno davvero fatto crescere il sedere"
+   },
+   "ro": {
+    "q": "5 exerciții pentru fesieri care chiar mi-au crescut fundul"
+   },
+   "pt-BR": {
+    "q": "5 exercícios de glúteo que realmente fizeram meu bumbum crescer"
+   }
+  },
+  {
+   "image": "images/source/7706341875908644109/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      280,
+      538,
+      510,
+      82
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      140,
+      695,
+      800,
+      178
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      300,
+      925,
+      470,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      420,
+      1424,
+      240,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7706341875908644109/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      830,
+      305,
+      185,
+      55
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      915,
+      1665,
+      165,
+      150
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      100,
+      535,
+      880,
+      90
+     ],
+     "taille": 60
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      140,
+      690,
+      800,
+      185
+     ],
+     "taille": 60
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      100,
+      920,
+      880,
+      100
+     ],
+     "taille": 60
+    },
+    {
+     "id": "l0",
+     "type": "couverture",
+     "box": [
+      300,
+      1420,
+      480,
+      50
+     ],
+     "taille": 28
+    }
+   ],
+   "fr": {
+    "t": "1. Abducteurs",
+    "a": "→ cible l’extérieur des fessiers pour la largeur et la stabilité des hanches",
+    "s": "4 séries, 12 reps",
+    "l0": "Petit / moyen fessier"
+   },
+   "en": {
+    "t": "1. Hip abductors",
+    "a": "→ targets outer glutes for width and hip stability",
+    "s": "4 sets, 12 reps",
+    "l0": "Glute min /med"
+   },
+   "hu": {
+    "t": "1. Csípőtávolítás",
+    "a": "→ a külső farizmot célozza a szélességért és a csípő stabilitásáért",
+    "s": "4 sorozat, 12 ismétlés",
+    "l0": "Kis / középső farizom"
+   },
+   "sr": {
+    "t": "1. Abduktori",
+    "a": "→ cilja spoljni deo gluteusa za širinu i stabilnost kukova",
+    "s": "4 serije, 12 ponavljanja",
+    "l0": "Mali / srednji gluteus"
+   },
+   "it": {
+    "t": "1. Abduttori",
+    "a": "→ lavora sull’esterno dei glutei per larghezza e stabilità dell’anca",
+    "s": "4 serie, 12 ripetizioni",
+    "l0": "Piccolo / medio gluteo"
+   },
+   "ro": {
+    "t": "1. Abductori",
+    "a": "→ lucrează partea exterioară a fesierilor pentru lățime și stabilitatea șoldului",
+    "s": "4 serii, 12 repetări",
+    "l0": "Fesier mic / mijlociu"
+   },
+   "pt-BR": {
+    "t": "1. Abdutores",
+    "a": "→ foca a parte de fora do glúteo para largura e estabilidade do quadril",
+    "s": "4 séries, 12 repetições",
+    "l0": "Glúteo mínimo / médio"
+   }
+  },
+  {
+   "image": "images/source/7706341875908644109/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      320,
+      545,
+      440,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      110,
+      690,
+      860,
+      170
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      320,
+      925,
+      440,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      360,
+      1424,
+      210,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7706341875908644109/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      80,
+      490,
+      150,
+      110
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      100,
+      540,
+      880,
+      100
+     ],
+     "taille": 60
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      130,
+      685,
+      820,
+      180
+     ],
+     "taille": 60
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      100,
+      920,
+      880,
+      100
+     ],
+     "taille": 60
+    },
+    {
+     "id": "l0",
+     "type": "couverture",
+     "box": [
+      300,
+      1420,
+      340,
+      50
+     ],
+     "taille": 28
+    }
+   ],
+   "fr": {
+    "t": "2. Hip thrusts",
+    "a": "→ top pour la force des fessiers et pour les arrondir",
+    "s": "4 séries, 8 reps",
+    "l0": "Tout le fessier"
+   },
+   "en": {
+    "t": "2. Hip thrusts",
+    "a": "→ good for glutes strength and rounder",
+    "s": "4 sets, 8 reps",
+    "l0": "Entire glute"
+   },
+   "hu": {
+    "t": "2. Hip thrust",
+    "a": "→ jó a farizom erejéhez és a kerekebb formához",
+    "s": "4 sorozat, 8 ismétlés",
+    "l0": "Az egész farizom"
+   },
+   "sr": {
+    "t": "2. Hip thrust",
+    "a": "→ dobar za snagu gluteusa i okrugliji oblik",
+    "s": "4 serije, 8 ponavljanja",
+    "l0": "Ceo gluteus"
+   },
+   "it": {
+    "t": "2. Hip thrust",
+    "a": "→ ottimo per la forza dei glutei e per arrotondarli",
+    "s": "4 serie, 8 ripetizioni",
+    "l0": "Tutto il gluteo"
+   },
+   "ro": {
+    "t": "2. Hip thrust",
+    "a": "→ bun pentru forța fesierilor și o formă mai rotundă",
+    "s": "4 serii, 8 repetări",
+    "l0": "Tot fesierul"
+   },
+   "pt-BR": {
+    "t": "2. Elevação pélvica",
+    "a": "→ ótima para a força do glúteo e para arredondar",
+    "s": "4 séries, 8 repetições",
+    "l0": "Glúteo inteiro"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706341875908644109/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      340,
+      592,
+      390,
+      92
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      140,
+      715,
+      800,
+      165
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      320,
+      925,
+      440,
+      92
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      225,
+      1349,
+      115,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      565,
+      1347,
+      125,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7706341875908644109/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      1005,
+      200,
+      75,
+      70
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      870,
+      1010,
+      210,
+      140
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      100,
+      585,
+      880,
+      100
+     ],
+     "taille": 60
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      100,
+      705,
+      880,
+      180
+     ],
+     "taille": 60
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      100,
+      915,
+      880,
+      100
+     ],
+     "taille": 60
+    },
+    {
+     "id": "l0",
+     "type": "couverture",
+     "box": [
+      228,
+      1347,
+      300,
+      48
+     ],
+     "taille": 28,
+     "align": "gauche"
+    },
+    {
+     "id": "l1",
+     "type": "couverture",
+     "box": [
+      568,
+      1345,
+      300,
+      48
+     ],
+     "taille": 28,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "3. Presse à cuisses",
+    "a": "→ croissance globale des fessiers et des quadriceps",
+    "s": "4 séries, 8 reps",
+    "l0": "Fessiers",
+    "l1": "Quadriceps"
+   },
+   "en": {
+    "t": "3. Leg Press",
+    "a": "→ overall glutes and quad growth",
+    "s": "4 sets, 8 reps",
+    "l0": "Glutes",
+    "l1": "Quads"
+   },
+   "hu": {
+    "t": "3. Lábtolás",
+    "a": "→ a farizom és a combfeszítő általános növekedéséért",
+    "s": "4 sorozat, 8 ismétlés",
+    "l0": "Farizom",
+    "l1": "Combfeszítő"
+   },
+   "sr": {
+    "t": "3. Leg press",
+    "a": "→ ukupan rast gluteusa i kvadricepsa",
+    "s": "4 serije, 8 ponavljanja",
+    "l0": "Gluteus",
+    "l1": "Kvadriceps"
+   },
+   "it": {
+    "t": "3. Leg press",
+    "a": "→ crescita generale di glutei e quadricipiti",
+    "s": "4 serie, 8 ripetizioni",
+    "l0": "Glutei",
+    "l1": "Quadricipiti"
+   },
+   "ro": {
+    "t": "3. Presa de picioare",
+    "a": "→ creștere generală a fesierilor și a cvadricepșilor",
+    "s": "4 serii, 8 repetări",
+    "l0": "Fesieri",
+    "l1": "Cvadricepși"
+   },
+   "pt-BR": {
+    "t": "3. Leg press",
+    "a": "→ crescimento geral de glúteos e quadríceps",
+    "s": "4 séries, 8 repetições",
+    "l0": "Glúteos",
+    "l1": "Quadríceps"
+   }
+  },
+  {
+   "image": "images/source/7706341875908644109/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      425,
+      788,
+      250,
+      68
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      115,
+      925,
+      860,
+      150
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      345,
+      1128,
+      400,
+      80
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      188,
+      364,
+      110,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7706341875908644109/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      470,
+      1858,
+      130,
+      60
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      280,
+      792,
+      470,
+      72
+     ],
+     "taille": 60
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      100,
+      915,
+      880,
+      165
+     ],
+     "taille": 60
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      100,
+      1120,
+      880,
+      95
+     ],
+     "taille": 60
+    },
+    {
+     "id": "l0",
+     "type": "couverture",
+     "box": [
+      192,
+      362,
+      300,
+      46
+     ],
+     "taille": 28,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "4. Soulevé roumain",
+    "a": "→ développe fessiers et ischios grâce à un étirement profond",
+    "s": "4 séries, 8 reps",
+    "l0": "Ischios"
+   },
+   "en": {
+    "t": "4. RDLS",
+    "a": "→ build glutes and hamstrings through a deep stretch",
+    "s": "4 sets, 8 reps",
+    "l0": "Hams"
+   },
+   "hu": {
+    "t": "4. Román felhúzás",
+    "a": "→ mély nyújtással építi a farizmot és a combhajlítót",
+    "s": "4 sorozat, 8 ismétlés",
+    "l0": "Combhajlító"
+   },
+   "sr": {
+    "t": "4. Rumunsko mrtvo",
+    "a": "→ gradi gluteus i zadnju ložu kroz duboko istezanje",
+    "s": "4 serije, 8 ponavljanja",
+    "l0": "Zadnja loža"
+   },
+   "it": {
+    "t": "4. Stacchi rumeni",
+    "a": "→ costruisce glutei e femorali con un allungamento profondo",
+    "s": "4 serie, 8 ripetizioni",
+    "l0": "Femorali"
+   },
+   "ro": {
+    "t": "4. Îndreptări",
+    "a": "→ construiește fesierii și femuralii printr-o întindere profundă",
+    "s": "4 serii, 8 repetări",
+    "l0": "Femurali"
+   },
+   "pt-BR": {
+    "t": "4. Stiff",
+    "a": "→ constrói glúteos e posteriores com um alongamento profundo",
+    "s": "4 séries, 8 repetições",
+    "l0": "Posteriores"
+   }
+  },
+  {
+   "image": "images/source/7706341875908644109/6.jpg",
+   "effacer": [
+    {
+     "zone": [
+      265,
+      676,
+      550,
+      80
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      115,
+      822,
+      860,
+      80
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      330,
+      962,
+      420,
+      80
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7706341875908644109/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      835,
+      640,
+      140,
+      320
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      100,
+      665,
+      880,
+      100
+     ],
+     "taille": 60
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      100,
+      815,
+      880,
+      95
+     ],
+     "taille": 60
+    },
+    {
+     "id": "s",
+     "type": "couverture",
+     "box": [
+      100,
+      950,
+      880,
+      100
+     ],
+     "taille": 60
+    }
+   ],
+   "fr": {
+    "t": "5. Kickbacks à la poulie",
+    "a": "→ isole les fessiers pour les sculpter",
+    "s": "4 séries, 10 reps"
+   },
+   "en": {
+    "t": "5. Cable kick backs",
+    "a": "→ isolates the glutes for shape",
+    "s": "4 sets, 10 reps"
+   },
+   "hu": {
+    "t": "5. Kábeles hátrarúgás",
+    "a": "→ izolálja a farizmot a formáért",
+    "s": "4 sorozat, 10 ismétlés"
+   },
+   "sr": {
+    "t": "5. Kickback na sajli",
+    "a": "→ izoluje gluteus za lepši oblik",
+    "s": "4 serije, 10 ponavljanja"
+   },
+   "it": {
+    "t": "5. Kickback al cavo",
+    "a": "→ isola i glutei per dargli forma",
+    "s": "4 serie, 10 ripetizioni"
+   },
+   "ro": {
+    "t": "5. Kickback la cablu",
+    "a": "→ izolează fesierii pentru formă",
+    "s": "4 serii, 10 repetări"
+   },
+   "pt-BR": {
+    "t": "5. Coice na polia",
+    "a": "→ isola o glúteo para dar formato",
+    "s": "4 séries, 10 repetições"
+   }
+  }
+ ]
+}

@@ -66,8 +66,8 @@ export type Bloc = {
   lignes?: number;
   /** Largeur (px) que le texte doit atteindre en grandissant (jusqu'à +25 %) : recouvrir toute la bande de son texte. */
   ajuste?: number;
-  /** Son ombre dure (ses titres sur photo) : le texte redessiné en noir, décalé de [dx, dy] px, sous ses lettres. */
-  ombreDure?: [number, number];
+  /** Son ombre dure (ses titres sur photo) : le texte redessiné en noir, décalé de [dx, dy] px, sous ses lettres ; un 3e nombre la rend translucide (opacité du noir, ex. 0.38 : son fond assombri). */
+  ombreDure?: [number, number] | [number, number, number];
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
   ombre?: boolean;
   /** « texte » : sa police de texte (Poppins, ses étiquettes « Blanc de poulet ») au lieu d'Anton ; « inter » : ses listes en sans humaniste (son planning de la semaine). */
@@ -219,7 +219,7 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
       }
       ctx.textAlign = "left";
       if (b.ombreDure) {
-        ctx.fillStyle = "#0B0B0B";
+        ctx.fillStyle = b.ombreDure.length > 2 ? `rgba(0,0,0,${b.ombreDure[2]})` : "#0B0B0B";
         ctx.fillText(m.t, x + b.ombreDure[0], y + b.ombreDure[1]);
       }
       ctx.fillStyle = couleur(m.accent && b.accent ? b.accent : b.couleur);

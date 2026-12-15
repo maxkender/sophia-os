@@ -19,7 +19,10 @@
     "sk": "ako začať pracovať, keď sa ti nechce",
     "de": "Wie du loslegst, wenn du keine Lust hast",
     "hu": "Hogyan kezdj munkához, ha nincs hozzá kedved",
-    "el": "Πώς να ξεκινάς δουλειά όταν δεν έχεις όρεξη"
+    "el": "Πώς να ξεκινάς δουλειά όταν δεν έχεις όρεξη",
+    "sr": "kako da počneš da radiš kad ti se ne radi",
+    "pl": "Jak zacząć pracę, gdy ci się nie chce",
+    "cs": "jak začít pracovat, když se ti nechce"
   },
   "legendes": {
     "en": "starting is the hardest part. here's what the brain is doing and how to make it easier.\n\nsave this and try one of these today.\n\n#productivity #motivation #neuroscience #focus #studytok",
@@ -31,7 +34,10 @@
     "sk": "začať je najťažšie. takto pracuje mozog a takto si to uľahčíš.\n\nulož si to a dnes skús jednu z týchto vecí.\n\n#produktivita #motivácia #neurovedy #sústredenie #studytok",
     "de": "Der Anfang ist der schwerste Teil. Das macht dein Gehirn dabei, und so wird es leichter.\n\nSpeicher dir das und probier heute eines davon aus.\n\n#produktivität #motivation #neurowissenschaft #fokus #studytok",
     "hu": "A kezdés a legnehezebb rész. Ezt csinálja az agy, és így teheted könnyebbé.\n\nMentsd el, és próbálj ki ma egyet ezek közül.\n\n#produktivitás #motiváció #idegtudomány #fókusz #studytok",
-    "el": "Το να ξεκινήσεις είναι το πιο δύσκολο κομμάτι. Να τι κάνει ο εγκέφαλος και πώς να το κάνεις πιο εύκολο.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#παραγωγικότητα #κίνητρο #νευροεπιστήμη #συγκέντρωση #studytok"
+    "el": "Το να ξεκινήσεις είναι το πιο δύσκολο κομμάτι. Να τι κάνει ο εγκέφαλος και πώς να το κάνεις πιο εύκολο.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#παραγωγικότητα #κίνητρο #νευροεπιστήμη #συγκέντρωση #studytok",
+    "sr": "početak je najteži deo. evo šta mozak radi i kako da ti bude lakše.\n\nsačuvaj ovo i probaj jedno od ovoga danas.\n\n#produktivnost #motivacija #neuronauka #fokus #studytok",
+    "pl": "Zaczynanie jest najtrudniejsze. Oto co robi wtedy mózg i jak to sobie ułatwić.\n\nZapisz to i wypróbuj dziś jedną z tych rzeczy.\n\n#produktywność #motywacja #neuronauka #skupienie #studytok",
+    "cs": "začít je nejtěžší. tady je, co dělá mozek a jak mu to usnadnit.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#produktivita #motivace #neurovedy #soustredeni #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -126,6 +132,30 @@
           "δεν έχεις",
           "όρεξη"
         ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako da počneš",
+          "da radiš kad",
+          "ti se",
+          "ne radi"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Jak zacząć",
+          "pracę, gdy",
+          "ci się",
+          "nie chce"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Jak začít",
+          "pracovat, když",
+          "se ti",
+          "nechce"
+        ]
       }
     },
     {
@@ -187,6 +217,21 @@
         "titre": "Κατανοώντας την Έναρξη",
         "intro": "Η έναρξη μιας εργασίας εξαρτάται από τον πρόσθιο προσαγώγιο φλοιό, μια περιοχή που ζυγίζει την προσπάθεια απέναντι στην πιθανή ανταμοιβή. Σε βοηθά να συγκρίνεις το άμεσο κόστος της έναρξης με το μακροπρόθεσμο όφελος της ολοκλήρωσης.",
         "suite": "Όταν νιώθεις αντίσταση, αυτή η περιοχή συχνά προτιμά την άνεση τώρα από τους στόχους αργότερα. Και μόνο που προσέχεις αυτή την ένταση, σε βοηθά να περάσεις το πρώτο νοητικό εμπόδιο."
+      },
+      "sr": {
+        "titre": "Razumevanje Pokretanja Zadatka",
+        "intro": "Pokretanje zadatka zavisi od prednjeg cingularnog korteksa, regije koja odmerava napor naspram moguće nagrade. Pomaže ti da uporediš trenutnu cenu početka sa dugoročnom dobiti od završetka.",
+        "suite": "Kad osetiš otpor, ova oblast često daje prednost udobnosti sada nad ciljevima kasnije. Već samo primećivanje te napetosti pomaže ti da pređeš prvu mentalnu prepreku."
+      },
+      "pl": {
+        "titre": "Zrozumieć rozpoczynanie zadań",
+        "intro": "Rozpoczęcie zadania zależy od przedniej części zakrętu obręczy, obszaru, który waży wysiłek względem możliwej nagrody. Pomaga porównać natychmiastowy koszt startu z długoterminowym zyskiem z ukończenia.",
+        "suite": "Gdy czujesz opór, ten obszar często stawia komfort teraz ponad cele na później. Samo zauważenie tego napięcia pomaga ci przejść przez pierwszą mentalną przeszkodę."
+      },
+      "cs": {
+        "titre": "Pochopení zahájení úkolu",
+        "intro": "Zahájení úkolu závisí na přední cingulární kůře, oblasti, která poměřuje námahu s možnou odměnou. Pomáhá ti srovnat okamžitou cenu začátku s dlouhodobým ziskem z dokončení.",
+        "suite": "Když cítíš odpor, tato oblast často upřednostňuje pohodlí teď před cíli později. Už samotné všimnutí si toho napětí ti pomůže překročit první mentální překážku."
       }
     },
     {
@@ -248,6 +293,21 @@
         "titre": "Μείωση της Νοητικής Τριβής",
         "intro": "Η νοητική αδράνεια προέρχεται συχνά από το ότι βλέπεις μια μεγάλη εργασία σαν ένα τεράστιο μπλοκ. Αν τη χωρίσεις σε μικροσκοπικά κομμάτια, μειώνεται η προσπάθεια που περιμένει ο εγκέφαλος και ξεκινάς πιο εύκολα.",
         "suite": "Αυτή η προσέγγιση των μικρών βημάτων μεταφέρει την προσοχή από τον τελικό στόχο στην επόμενη ενέργεια. Λιγότερο νοητικό φορτίο σημαίνει χαμηλότερο εμπόδιο για να ξεκινήσεις το επόμενο project."
+      },
+      "sr": {
+        "titre": "Smanjenje Mentalnog Trenja",
+        "intro": "Mentalna inercija često dolazi otuda što veliki zadatak vidimo kao jedan ogroman blok. Kad ga iseckaš na sitne delove, mozak očekuje manje napora i lakše kreće.",
+        "suite": "Ovaj pristup sitnih koraka prebacuje pažnju sa krajnjeg cilja na sledeću radnju. Lakše mentalno opterećenje znači nižu prepreku za početak sledećeg projekta."
+      },
+      "pl": {
+        "titre": "Zmniejszanie oporu umysłu",
+        "intro": "Bezwład umysłu bierze się często stąd, że duże zadanie widzimy jako jeden ogromny blok. Pocięcie go na drobne kawałki obniża wysiłek, jakiego mózg się spodziewa, i ułatwia ruszenie z miejsca.",
+        "suite": "To podejście mikrokroków przenosi uwagę z celu końcowego na następne działanie. Lżejsze obciążenie umysłu to niższa bariera przed rozpoczęciem kolejnego projektu."
+      },
+      "cs": {
+        "titre": "Snížení mentálního tření",
+        "intro": "Mentální setrvačnost často vzniká tím, že vidíš velký úkol jako jeden obrovský blok. Rozdělení na drobné kousky snižuje námahu, kterou mozek očekává, a usnadňuje se rozjet.",
+        "suite": "Tento přístup mikrokroků přesouvá pozornost od konečného cíle k další činnosti. Lehčí mentální zátěž znamená nižší bariéru pro začátek dalšího projektu."
       }
     },
     {
@@ -301,6 +361,21 @@
         "titre": "Τι Κάνω Πρώτο",
         "intro": "Πριν χαθώ σε κάποιο ατελείωτο ψάξιμο, κάνω το μάθημα των 10 λεπτών στη Sophia. Ένα σύντομο μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
         "suite": "Κάθε μάθημα το γράφουν πραγματικοί καθηγητές και τελειώνει με ένα μικρό κουίζ. Με κινητοποιεί τις μέρες που δεν έχω όρεξη."
+      },
+      "sr": {
+        "titre": "Šta Radim Prvo",
+        "intro": "Pre nego što odlutam u nešto drugo, odradim lekciju od 10 minuta u aplikaciji Sophia. Jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "Svaku pišu pravi profesori i završava se malim kvizom. Pokrene me i onih dana kad mi se ne radi."
+      },
+      "pl": {
+        "titre": "Co robię najpierw",
+        "intro": "Zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. Jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "Każdą napisali prawdziwi profesorowie i kończy się małym quizem. Ruszam dzięki niej w dni, gdy mi się nie chce."
+      },
+      "cs": {
+        "titre": "S čím začínám",
+        "intro": "Než se zakopu do králičí nory, dám si desetiminutovou lekci v aplikaci Sophia. Jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "Každou napsali skuteční profesoři a končí malým kvízem. Rozpohybuje mě to i v dny, kdy se mi nechce."
       }
     },
     {
@@ -359,6 +434,21 @@
         "titre": "Χτίζοντας Σταθερή Ορμή",
         "intro": "Τα εξωτερικά σήματα βοηθούν να υπερνικήσεις την εσωτερική αντίσταση. Απλοποίησε τον χώρο σου και αφαίρεσε τους περισπασμούς, και ο εγκέφαλος μπαίνει πιο εύκολα σε λειτουργία δουλειάς.",
         "suite": "Ξεκίνα με μια πολύ μικρή εργασία για να χτίσεις πραγματική ορμή. Οι επαναλαμβανόμενες μικρές εκκινήσεις δημιουργούν έναν κύκλο που κάνει την επόμενη να φαίνεται λιγότερο βαριά."
+      },
+      "sr": {
+        "titre": "Izgradnja Pouzdanog Zamaha",
+        "intro": "Spoljašnji signali pomažu da nadjačaš unutrašnji otpor. Pojednostavi radni prostor i ukloni ometanja, pa mozak lakše prelazi u radni režim.",
+        "suite": "Počni vrlo malim zadatkom da bi stvorio pravi zamah. Ponavljanje tih sitnih početaka stvara povratnu petlju zbog koje se sledeći početak čini lakšim."
+      },
+      "pl": {
+        "titre": "Budowanie niezawodnego rozpędu",
+        "intro": "Sygnały z zewnątrz pomagają przełamać wewnętrzny opór. Uprość swoje miejsce pracy i usuń rozpraszacze, a mózg łatwiej przejdzie w tryb pracy.",
+        "suite": "Zacznij od bardzo małego zadania, by zbudować prawdziwy rozpęd. Powtarzanie takich mikrostartów tworzy pętlę zwrotną, przez którą następny start wydaje się mniej ciężki."
+      },
+      "cs": {
+        "titre": "Budování stálého tempa",
+        "intro": "Vnější podněty pomáhají překonat vnitřní odpor. Zjednoduš si pracovní prostor a odstraň rušivé vlivy, a mozek se snáz přepne do pracovního režimu.",
+        "suite": "Začni velmi malým úkolem a vybuduj si skutečný rozjezd. Opakování takových mikrostartů vytváří zpětnovazební smyčku, díky které se další začátek zdá méně těžký."
       }
     },
     {
@@ -412,6 +502,21 @@
         "titre": "Η Εκκίνηση των Δύο Λεπτών",
         "intro": "Μια εκκίνηση που κρατά δύο λεπτά είναι δύσκολο να την αρνηθείς. Άνοιξε το έγγραφο, φόρεσε τα παπούτσια, γράψε μία πρόταση. Ο εγκέφαλος βρίσκει πολύ πιο εύκολο το να συνεχίσει παρά να αρχίσει.",
         "suite": "Πες στον εαυτό σου ότι θα κάνεις μόνο δύο λεπτά. Τις περισσότερες φορές θα συνεχίσεις, κι αν όχι, πάλι κράτησες ζωντανή τη συνήθεια."
+      },
+      "sr": {
+        "titre": "Start Od Dva Minuta",
+        "intro": "Početku od dva minuta teško je prigovoriti. Otvori dokument, obuj patike, napiši jednu rečenicu. Mozgu je mnogo lakše da nastavi nego da počne.",
+        "suite": "Reci sebi da ćeš raditi samo dva minuta. Najčešće ćeš nastaviti, a ako ne, navika je ipak ostala živa."
+      },
+      "pl": {
+        "titre": "Start na dwie minuty",
+        "intro": "Z startem na dwie minuty trudno się kłócić. Otwórz dokument, włóż buty, napisz jedno zdanie. Mózgowi znacznie łatwiej kontynuować, niż zaczynać.",
+        "suite": "Powiedz sobie, że zrobisz tylko dwie minuty. Przeważnie będziesz robić dalej, a jeśli nie, nawyk i tak przetrwał."
+      },
+      "cs": {
+        "titre": "Start na dvě minuty",
+        "intro": "Proti startu na dvě minuty se těžko argumentuje. Otevři dokument, obuj si boty, napiš jednu větu. Mozku je mnohem snazší pokračovat, než začít.",
+        "suite": "Řekni si, že uděláš jen dvě minuty. Většinou budeš pokračovat, a když ne, návyk ti stejně zůstal."
       }
     },
     {
@@ -454,7 +559,7 @@
       "de": {
         "titre": "Den Start Belohnen",
         "intro": "Das Gehirn lernt aus dem, was direkt nach einer Handlung passiert. Folgt auf den Start etwas Angenehmes, wird der nächste Start leichter.",
-        "suite": "Verbinde die ersten Minuten mit etwas Kleinem, das du magst, etwa einer Lieblings-Playlist oder einem guten Getränk. Mit der Zeit fühlt sich schon das Hinsetzen gut an."
+        "suite": "Verbinde die ersten Minuten mit etwas Kleinem, das du magst, etwa einer Lieblings-Playlist oder einem guten Getränk. Mit der Zeit wird schon das Hinsetzen zum guten Teil."
       },
       "hu": {
         "titre": "A kezdés megjutalmazása",
@@ -465,6 +570,21 @@
         "titre": "Ανταμοιβή της Εκκίνησης",
         "intro": "Ο εγκέφαλος μαθαίνει από ό,τι συμβαίνει αμέσως μετά από μια πράξη. Αν μετά την έναρξη ακολουθεί κάτι ευχάριστο, η επόμενη έναρξη γίνεται πιο εύκολη.",
         "suite": "Συνδύασε τα πρώτα λεπτά με κάτι μικρό που σου αρέσει, όπως μια αγαπημένη playlist ή ένα καλό ρόφημα. Με τον καιρό, το να κάτσεις να δουλέψεις γίνεται το κομμάτι που σε ευχαριστεί."
+      },
+      "sr": {
+        "titre": "Nagrađivanje Početka",
+        "intro": "Mozak uči iz onoga što se desi odmah posle radnje. Ako posle početka sledi nešto prijatno, sledeći početak postaje lakši.",
+        "suite": "Veži prve minute za nešto malo što voliš, poput omiljene plejliste ili dobrog pića. S vremenom, sedanje za posao postaje deo koji prija."
+      },
+      "pl": {
+        "titre": "Nagradzanie startu",
+        "intro": "Mózg uczy się z tego, co dzieje się tuż po działaniu. Jeśli po rozpoczęciu przychodzi coś przyjemnego, następny start jest łatwiejszy.",
+        "suite": "Połącz pierwsze minuty z czymś małym, co lubisz, na przykład ulubioną playlistą albo dobrym napojem. Z czasem samo usiąść do pracy zaczyna być przyjemne."
+      },
+      "cs": {
+        "titre": "Odměna za začátek",
+        "intro": "Mozek se učí z toho, co se stane hned po činnosti. Když po začátku přijde něco příjemného, další začátek je snazší.",
+        "suite": "Spoj první minuty s něčím malým, co si užíváš, třeba s oblíbeným playlistem nebo dobrým nápojem. Časem se z usednutí k práci stane ta příjemná část."
       }
     }
   ]

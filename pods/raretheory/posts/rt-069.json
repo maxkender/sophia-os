@@ -19,7 +19,10 @@
     "sk": "ako sa sústrediť 10+ hodín",
     "de": "So bleibst du 10+ Stunden im Fokus",
     "hu": "Hogyan maradj 10+ órán át fókuszban",
-    "el": "Πώς να συγκεντρώνεσαι για πάνω από 10 ώρες"
+    "el": "Πώς να συγκεντρώνεσαι για πάνω από 10 ώρες",
+    "sr": "kako da se fokusiraš 10+ sati",
+    "pl": "Jak skupić się przez 10+ godzin",
+    "cs": "jak se soustředit 10+ hodin"
   },
   "legendes": {
     "en": "ten hours of focus isn't about willpower. here's how the brain actually sustains it.\n\nsave this and try one of these this week.\n\n#focus #deepwork #neuroscience #productivity #studytok",
@@ -31,7 +34,10 @@
     "sk": "desať hodín sústredenia nie je o sile vôle. takto ho mozog v skutočnosti udrží.\n\nulož si to a tento týždeň skús jednu z týchto vecí.\n\n#sústredenie #hlbokápráca #neurovedy #produktivita #studytok",
     "de": "Zehn Stunden Fokus sind keine Frage der Willenskraft. So hält das Gehirn ihn tatsächlich durch.\n\nSpeicher dir das und probier diese Woche eines davon aus.\n\n#fokus #deepwork #neurowissenschaft #produktivität #studytok",
     "hu": "A tízórás fókusz nem akaraterő kérdése. Így tartja fenn az agy valójában.\n\nMentsd el, és próbálj ki ezek közül egyet a héten.\n\n#fókusz #mélymunka #idegtudomány #produktivitás #studytok",
-    "el": "Δέκα ώρες συγκέντρωσης δεν είναι θέμα θέλησης. Να πώς τις διατηρεί πραγματικά ο εγκέφαλος.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#συγκέντρωση #deepwork #νευροεπιστήμη #παραγωγικότητα #studytok"
+    "el": "Δέκα ώρες συγκέντρωσης δεν είναι θέμα θέλησης. Να πώς τις διατηρεί πραγματικά ο εγκέφαλος.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#συγκέντρωση #deepwork #νευροεπιστήμη #παραγωγικότητα #studytok",
+    "sr": "deset sati fokusa nije pitanje jake volje. evo kako ga mozak zaista održava.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#fokus #dubokirad #neuronauka #produktivnost #studytok",
+    "pl": "Dziesięć godzin skupienia to nie kwestia siły woli. Oto jak mózg naprawdę to utrzymuje.\n\nZapisz to i wypróbuj w tym tygodniu jedną z tych rzeczy.\n\n#skupienie #deepwork #neuronauka #produktywność #studytok",
+    "cs": "deset hodin soustředění není otázka síly vůle. tady je, jak ho mozek doopravdy udrží.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#soustredeni #hlubokaprace #neurovedy #produktivita #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -126,6 +132,30 @@
           "για πάνω από 10",
           "Ώρες"
         ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako da",
+          "se fokusiraš",
+          "10+",
+          "Sati"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Jak",
+          "skupić się",
+          "przez 10+",
+          "godzin"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Jak se",
+          "soustředit",
+          "10+",
+          "Hodin"
+        ]
       }
     },
     {
@@ -175,7 +205,7 @@
       },
       "de": {
         "titre": "Anhaltende Kognitive Last",
-        "intro": "Zehn Stunden intensiven Fokus zu halten erfordert ein sorgfältiges Gleichgewicht im präfrontalen Kortex. Die Motivation muss oben bleiben, während Ablenkungen leise bleiben, sonst übernehmen Aufgabenwechsel und mentale Erschöpfung.",
+        "intro": "Zehn Stunden intensiven Fokus zu halten erfordert ein sorgfältiges Gleichgewicht im präfrontalen Kortex. Die Motivation muss oben bleiben, während Ablenkungen leise bleiben, sonst übernehmen Aufgabenwechsel und Müdigkeit.",
         "suite": "Tiefer Fokus beruht darauf, das Default-Mode-Netzwerk abzuschalten, das System hinter dem Abschweifen der Gedanken. Deep-Work-Blöcke mit kurzen Erholungspausen helfen dem Gehirn, seine Energie über den Tag zu verteilen."
       },
       "hu": {
@@ -187,6 +217,21 @@
         "titre": "Διαρκές Γνωστικό Φορτίο",
         "intro": "Το να κρατήσεις έντονη συγκέντρωση για δέκα ώρες απαιτεί λεπτή ισορροπία στον προμετωπιαίο φλοιό. Το κίνητρο πρέπει να μένει ψηλά και οι περισπασμοί σιωπηλοί, αλλιώς επικρατούν η εναλλαγή εργασιών και η νοητική κόπωση.",
         "suite": "Η βαθιά συγκέντρωση στηρίζεται στο να σβήνει το δίκτυο προεπιλεγμένης λειτουργίας, το σύστημα πίσω από τη νοητική περιπλάνηση. Τα μπλοκ βαθιάς δουλειάς με σύντομα διαλείμματα αφήνουν τον εγκέφαλο να μοιράζει την ενέργειά του μέσα στη μέρα."
+      },
+      "sr": {
+        "titre": "Dugotrajno Kognitivno Opterećenje",
+        "intro": "Držati intenzivan fokus deset sati traži pažljivu ravnotežu u prefrontalnom korteksu. Motivacija mora ostati visoka dok ometanja ostaju tiha, inače preuzimaju prebacivanje zadataka i mentalni umor.",
+        "suite": "Duboki fokus oslanja se na gašenje mreže podrazumevanog režima, sistema koji stoji iza lutanja uma. Blokovi dubokog rada s kratkim pauzama za oporavak omogućavaju mozgu da rasporedi energiju tokom dana."
+      },
+      "pl": {
+        "titre": "Długotrwałe obciążenie poznawcze",
+        "intro": "Utrzymanie intensywnego skupienia przez dziesięć godzin wymaga starannej równowagi w korze przedczołowej. Motywacja musi trwać, a rozpraszacze milczeć, inaczej górę biorą przełączanie zadań i zmęczenie umysłu.",
+        "suite": "Głębokie skupienie opiera się na wyłączeniu sieci trybu domyślnego, układu odpowiedzialnego za błądzenie myślami. Bloki głębokiej pracy z krótkimi przerwami pozwalają mózgowi rozkładać energię na cały dzień."
+      },
+      "cs": {
+        "titre": "Trvalá kognitivní zátěž",
+        "intro": "Udržet intenzivní soustředění deset hodin vyžaduje pečlivou rovnováhu v prefrontální kůře. Motivace musí zůstat vysoko a rušivé vlivy tiše, jinak převládne přepínání úkolů a mentální únava.",
+        "suite": "Hluboké soustředění závisí na vypnutí sítě výchozího režimu, systému za bloudícími myšlenkami. Bloky hluboké práce s krátkými pauzami pomáhají mozku hospodařit s energií přes den."
       }
     },
     {
@@ -240,6 +285,21 @@
         "titre": "Πρωτόκολλα Βαθιάς Δουλειάς",
         "intro": "Ένα πρωτόκολλο βαθιάς δουλειάς είναι απλό: ένα σταθερό μπλοκ συγκεντρωμένης δουλειάς, ένα σύντομο διάλειμμα, και μετά άλλο ένα μπλοκ. Ο ρυθμός προστατεύει την προσοχή και κάνει μια μεγάλη μέρα να φαίνεται διαχειρίσιμη.",
         "suite": "Ξεκίνα με ενενήντα λεπτά σε μία εργασία και ξεκουράσου δέκα μακριά από οθόνες. Επανάλαβε τρεις ή τέσσερις φορές και βάλε την πιο δύσκολη δουλειά στο πρώτο μπλοκ."
+      },
+      "sr": {
+        "titre": "Protokoli Dubokog Rada",
+        "intro": "Protokol dubokog rada je jednostavan: fiksni blok fokusiranog rada, kratka pauza, pa novi blok. Taj ritam štiti pažnju i čini dug dan podnošljivim.",
+        "suite": "Počni sa devedeset minuta na jednom zadatku, pa deset minuta odmora daleko od ekrana. Ponovi tri ili četiri puta, a najteži posao stavi u prvi blok."
+      },
+      "pl": {
+        "titre": "Protokoły głębokiej pracy",
+        "intro": "Protokół głębokiej pracy jest prosty: ustalony blok skupionej pracy, krótka przerwa, potem kolejny blok. Taki rytm chroni uwagę i sprawia, że długi dzień wydaje się do ogarnięcia.",
+        "suite": "Zacznij od dziewięćdziesięciu minut nad jednym zadaniem, potem odpocznij dziesięć minut z dala od ekranów. Powtórz trzy lub cztery razy, a najtrudniejszą pracę daj do pierwszego bloku."
+      },
+      "cs": {
+        "titre": "Protokoly hluboké práce",
+        "intro": "Protokol hluboké práce je jednoduchý: pevný blok soustředěné práce, krátká pauza a další blok. Rytmus chrání pozornost a dlouhý den se zdá zvládnutelný.",
+        "suite": "Začni devadesáti minutami na jednom úkolu, pak deset minut odpočívej mimo obrazovky. Opakuj třikrát až čtyřikrát a nejtěžší práci dej do prvního bloku."
       }
     },
     {
@@ -293,6 +353,21 @@
         "titre": "Ένα Μάθημα τη Νύχτα",
         "intro": "Δεν τα ψάχνω όλα αυτά από το μηδέν. Κάθε βράδυ κάνω ένα σύντομο μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
         "suite": "Τα γράφουν πραγματικοί καθηγητές, με ένα μικρό κουίζ μετά. Με βοηθά να κλείνω τη μέρα έχοντας μάθει κάτι."
+      },
+      "sr": {
+        "titre": "Jedna Lekcija Svake Noći",
+        "intro": "Ne istražujem sve ovo od nule. Svake noći odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "Pišu ih pravi profesori, a posle ide mali kviz. Pomaže mi da dan završim nečim naučenim."
+      },
+      "pl": {
+        "titre": "Jedna lekcja na noc",
+        "intro": "Nie badam tego wszystkiego od zera. Co wieczór robię jedną krótką lekcję w apce Sophia: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "Napisali je prawdziwi profesorowie, a na końcu czeka mały quiz. Dzięki temu kończę dzień z czymś, czego się nauczyłam."
+      },
+      "cs": {
+        "titre": "Lekce každý večer",
+        "intro": "Tohle všechno nezjišťuji od nuly. Každý večer projdu jednu krátkou lekci v aplikaci Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "Píšou je skuteční profesoři a následuje malý kvíz. Díky tomu den zakončím s něčím novým v hlavě."
       }
     },
     {
@@ -351,6 +426,21 @@
         "titre": "Η Πραγματικότητα της Απόδοσης",
         "intro": "Η μακρά γνωστική απόδοση περιορίζεται από την ενεργειακή τροφοδοσία του εγκεφάλου και από τον κιρκάδιο ρυθμό. Το να επιβάλεις δέκα συνεχόμενες ώρες κορυφαίας συγκέντρωσης συνήθως γυρίζει μπούμερανγκ, και οι αποφάσεις και η προσοχή χειροτερεύουν.",
         "suite": "Σχεδίασε το περιβάλλον και ιεράρχησε τις εργασίες ώστε να προστατεύεις τους νοητικούς πόρους αντί να κυνηγάς αντοχή. Τα σταθερά αποτελέσματα προέρχονται από καλές συνήθειες και αρκετή ξεκούραση."
+      },
+      "sr": {
+        "titre": "Realnost Učinka",
+        "intro": "Dugotrajni kognitivni učinak ograničen je dotokom energije u mozgu i cirkadijalnim ritmom. Forsiranje deset sati vrhunskog fokusa obično se izjalovi, pa odluke i pažnja postaju lošiji.",
+        "suite": "Oblikuj okruženje i odredi prioritete zadataka da sačuvaš mentalne resurse umesto da juriš izdržljivost. Stabilni rezultati dolaze od dobrih navika i dovoljno odmora."
+      },
+      "pl": {
+        "titre": "Realia wydajności",
+        "intro": "Długą wydajność poznawczą ograniczają zasoby energii mózgu i rytm dobowy. Wymuszanie dziesięciu godzin szczytowego skupienia z rzędu zwykle się mści, a decyzje i uwaga się pogarszają.",
+        "suite": "Zaprojektuj otoczenie i ustal priorytety zadań, by chronić zasoby umysłu zamiast gonić za wytrzymałością. Stabilne wyniki dają dobre nawyki i dość odpoczynku."
+      },
+      "cs": {
+        "titre": "Realita výkonu",
+        "intro": "Dlouhý kognitivní výkon omezuje zásoba energie mozku a cirkadiánní rytmus. Vynucovat deset hodin vrcholného soustředění se obvykle vymstí a rozhodování i pozornost se zhorší.",
+        "suite": "Uprav prostředí a řaď úkoly podle priority, ať chráníš mentální zdroje, místo honby za vytrvalostí. Stálé výsledky přinášejí dobré návyky a dostatek odpočinku."
       }
     },
     {
@@ -392,7 +482,7 @@
       },
       "de": {
         "titre": "Energie Kartieren",
-        "intro": "Die Wachheit steigt und fällt im Lauf des Tages. Wer merkt, wann er sich am besten konzentriert, kann die schwersten Aufgaben in diese Phasen legen und die leichten in die Tiefs.",
+        "intro": "Die Wachheit schwankt im Lauf des Tages. Wer merkt, wann er sich am besten konzentriert, kann die schwersten Aufgaben in diese Phasen legen und die leichten in die Tiefs.",
         "suite": "Notiere eine Woche lang alle zwei Stunden, wie klar du dich fühlst. Plane dann den nächsten Tag um das Muster, das du siehst."
       },
       "hu": {
@@ -404,6 +494,21 @@
         "titre": "Χαρτογράφηση Ενέργειας",
         "intro": "Η εγρήγορση ανεβοκατεβαίνει μέσα στη μέρα. Όταν προσέχεις πότε συγκεντρώνεσαι καλύτερα, βάζεις τις πιο δύσκολες εργασίες σε αυτά τα παράθυρα και τις εύκολες στις χαμηλές ώρες.",
         "suite": "Για μία εβδομάδα, σημείωνε κάθε δύο ώρες πόσο διαυγής νιώθεις. Μετά σχεδίασε το αύριο γύρω από το μοτίβο που βλέπεις."
+      },
+      "sr": {
+        "titre": "Mapiranje Energije",
+        "intro": "Budnost raste i pada tokom dana. Kad primetiš kada se najbolje fokusiraš, najteže zadatke možeš da stavljaš u te prozore, a lake u padove.",
+        "suite": "Nedelju dana beleži na svaka dva sata koliko si oštar. Zatim isplaniraj sutrašnji dan prema obrascu koji vidiš."
+      },
+      "pl": {
+        "titre": "Mapa energii",
+        "intro": "Czujność rośnie i spada w ciągu dnia. Gdy zauważysz, kiedy skupiasz się najlepiej, możesz stawiać najtrudniejsze zadania w tych oknach, a łatwe w spadkach.",
+        "suite": "Przez tydzień co dwie godziny zapisuj, jak bardzo przytomny jest twój umysł. Potem zaplanuj jutro wokół wzoru, który zobaczysz."
+      },
+      "cs": {
+        "titre": "Mapování energie",
+        "intro": "Bdělost během dne stoupá a klesá. Když zjistíš, kdy se soustředíš nejlépe, nejtěžší úkoly zařadíš do těchto oken a ty snadné do útlumů.",
+        "suite": "Po týden si každé dvě hodiny zapiš, jak ostře se cítíš. Pak si zítřek naplánuj podle vzorce, který uvidíš."
       }
     },
     {
@@ -457,6 +562,21 @@
         "titre": "Προγραμματισμένη Ανάρρωση",
         "intro": "Η ανάρρωση είναι μέρος της μακράς συγκέντρωσης. Το περπάτημα, το καλό φαγητό και η απομάκρυνση από τις οθόνες αναπληρώνουν την ενέργεια που καταναλώνει η βαθιά δουλειά.",
         "suite": "Βάλε τα διαλείμματα στο πρόγραμμα σαν συναντήσεις. Ένα πραγματικό διάλειμμα δέκα λεπτών κάθε ενενήντα κρατά την τελευταία ώρα σχεδόν το ίδιο διαυγή με την πρώτη."
+      },
+      "sr": {
+        "titre": "Planirani Oporavak",
+        "intro": "Oporavak je deo dugog fokusa. Šetnja, dobra ishrana i odmak od ekrana vraćaju energiju koju dubok rad troši.",
+        "suite": "Zakazuj pauze kao sastanke. Prava pauza od deset minuta na svakih devedeset minuta čuva poslednji sat gotovo oštrim kao prvi."
+      },
+      "pl": {
+        "titre": "Zaplanowana regeneracja",
+        "intro": "Regeneracja jest częścią długiego skupienia. Spacer, dobre jedzenie i odejście od ekranów uzupełniają energię, którą zużywa głęboka praca.",
+        "suite": "Planuj przerwy jak spotkania. Prawdziwa dziesięciominutowa pauza co dziewięćdziesiąt minut sprawia, że ostatnia godzina jest prawie tak wydajna jak pierwsza."
+      },
+      "cs": {
+        "titre": "Plánované zotavení",
+        "intro": "Zotavení patří k dlouhému soustředění. Chůze, dobré jídlo a odchod od obrazovek doplní energii, kterou hluboká práce spotřebuje.",
+        "suite": "Pauzy plánuj jako schůzky. Opravdová desetiminutová přestávka po devadesáti minutách udrží poslední hodinu skoro stejně ostrou jako první."
       }
     }
   ]

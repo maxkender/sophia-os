@@ -19,7 +19,10 @@
     "sk": "návyk, ktorý ťa spraví závislým od produktivity",
     "de": "Die Gewohnheit, die dich nach Produktivität süchtig macht",
     "hu": "A szokás, amitől függővé válsz a produktivitástól",
-    "el": "Η συνήθεια που σε κάνει εθισμένο στην παραγωγικότητα"
+    "el": "Η συνήθεια που σε κάνει εθισμένο στην παραγωγικότητα",
+    "sr": "navika zbog koje postaješ zavisan od produktivnosti",
+    "pl": "Nawyk, który uzależnia cię od produktywności",
+    "cs": "návyk, který z tebe udělá závislého na produktivitě"
   },
   "legendes": {
     "en": "no pill makes u productive. a few habits that train the brain's drive do.\n\nsave this and try one of these this week.\n\n#productivity #habits #neuroscience #focus #studytok",
@@ -31,7 +34,10 @@
     "sk": "žiadna tabletka z teba neurobí produktívneho človeka. niekoľko návykov, ktoré trénujú motivačný systém mozgu, to dokáže.\n\nulož si to a tento týždeň skús jednu z týchto vecí.\n\n#produktivita #návyky #neurovedy #sústredenie #studytok",
     "de": "Keine Pille macht dich produktiv. Ein paar Gewohnheiten, die den Antrieb des Gehirns trainieren, schon.\n\nSpeicher dir das und probier diese Woche eine davon aus.\n\n#produktivität #gewohnheiten #neurowissenschaft #fokus #studytok",
     "hu": "Nincs olyan pirula, amitől produktív leszel. Néhány szokás viszont edzi az agy hajtóerejét.\n\nMentsd el, és próbálj ki ezek közül egyet a héten.\n\n#produktivitás #szokások #idegtudomány #fókusz #studytok",
-    "el": "Κανένα χάπι δεν σε κάνει παραγωγικό. Λίγες συνήθειες που εκπαιδεύουν την κινητήρια δύναμη του εγκεφάλου, ναι.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#παραγωγικότητα #συνήθειες #νευροεπιστήμη #συγκέντρωση #studytok"
+    "el": "Κανένα χάπι δεν σε κάνει παραγωγικό. Λίγες συνήθειες που εκπαιδεύουν την κινητήρια δύναμη του εγκεφάλου, ναι.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#παραγωγικότητα #συνήθειες #νευροεπιστήμη #συγκέντρωση #studytok",
+    "sr": "nijedna pilula te ne čini produktivnim. nekoliko navika koje treniraju moždani pogon to ipak rade.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#produktivnost #navike #neuronauka #fokus #studytok",
+    "pl": "Żadna pigułka nie czyni cię produktywnym. Robi to kilka nawyków, które trenują napęd mózgu.\n\nZapisz to i wypróbuj w tym tygodniu jedną z tych rzeczy.\n\n#produktywność #nawyki #neuronauka #skupienie #studytok",
+    "cs": "žádná pilulka z tebe produktivního člověka neudělá. udělá to pár návyků, které trénují hnací sílu mozku.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#produktivita #navyky #neurovedy #soustredeni #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -121,10 +127,34 @@
       },
       "el": {
         "lignes": [
-          "Η συνήθεια",
-          "που σε κάνει",
-          "εθισμένο στην",
-          "Παραγωγικότητα"
+          "Η συνήθεια που",
+          "σε κάνει εθισμένο",
+          "στη",
+          "Δουλειά"
+        ]
+      },
+      "sr": {
+        "lignes": [
+          "Navika",
+          "zbog koje postaješ",
+          "zavisan od",
+          "produktivnosti"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Nawyk, który",
+          "uzależnia cię",
+          "od",
+          "produktywności"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Návyk, který",
+          "tě udělá",
+          "závislým na",
+          "produktivitě"
         ]
       }
     },
@@ -187,6 +217,21 @@
         "titre": "Στοχεύοντας την Εγκεφαλική Ορμή",
         "intro": "Η περιοχή του εγκεφάλου που σε βοηθά να σχεδιάζεις και να ξεκινάς σύνθετες εργασίες είναι ο προμετωπιαίος φλοιός. Στηρίζεται στη ντοπαμίνη για να ενισχύει τη στοχευμένη συμπεριφορά και το κίνητρο.",
         "suite": "Όταν θέλεις έντονη συγκέντρωση, τάισε αυτό το σύστημα με μικρές, σταθερές ανταμοιβές: καθαρούς στόχους, ορατή πρόοδο και ολοκληρωμένες εργασίες. Έτσι χτίζεται η ορμή."
+      },
+      "sr": {
+        "titre": "Ciljanje Moždanog Pogona",
+        "intro": "Moždana oblast koja ti pomaže da planiraš i započneš složene zadatke je prefrontalni korteks. Oslanja se na dopamin da učvrsti ponašanje usmereno ka cilju i motivaciju.",
+        "suite": "Kad želiš intenzivan fokus, hrani taj sistem malim, stalnim nagradama: jasnim ciljevima, vidljivim napretkom i završenim zadacima. Tako se gradi pogon."
+      },
+      "pl": {
+        "titre": "Wzmacnianie napędu mózgu",
+        "intro": "Obszar mózgu, który pomaga ci planować i zaczynać złożone zadania, to kora przedczołowa. Opiera się na dopaminie, by wzmacniać zachowania nastawione na cel i motywację.",
+        "suite": "Gdy chcesz intensywnego skupienia, karm ten układ małymi, regularnymi nagrodami: jasnymi celami, widocznym postępem i skończonymi zadaniami. Tak buduje się napęd."
+      },
+      "cs": {
+        "titre": "Cílení na nervový pohon",
+        "intro": "Oblast mozku, která ti pomáhá plánovat a začínat složité úkoly, je prefrontální kůra. K posílení cílevědomého chování a motivace využívá dopamin.",
+        "suite": "Když chceš intenzivní soustředění, krm ten systém malými, stálými odměnami: jasnými cíli, viditelným pokrokem a hotovými úkoly. Tak se pohon buduje."
       }
     },
     {
@@ -248,6 +293,21 @@
         "titre": "Γιατί Αποτυγχάνουν οι Συντομεύσεις",
         "intro": "Οι γρήγορες λύσεις υπόσχονται συγκέντρωση χωρίς κόπο, αλλά παρακάμπτουν την εξάσκηση που τη χτίζει. Η προσοχή που εξαρτάται από εξωτερικό ερεθισμό εξασθενεί όταν εξασθενεί και το ερέθισμα.",
         "suite": "Η πραγματική συνέπεια προέρχεται από την εξάσκηση: σταθερή ώρα έναρξης, μία εργασία τη φορά, διαλείμματα που αποκαθιστούν την ενέργεια. Τίποτα εξωτερικό δεν αντικαθιστά αυτή την επανάληψη."
+      },
+      "sr": {
+        "titre": "Zašto Prečice Ne Rade",
+        "intro": "Brza rešenja obećavaju fokus bez napora, ali preskaču trening koji ga gradi. Pažnja koja zavisi od spoljašnje stimulacije bledi čim stimulacija nestane.",
+        "suite": "Prava doslednost dolazi iz vežbe: redovno vreme početka, jedan zadatak odjednom, pauze koje vraćaju energiju. Ništa spoljašnje ne zamenjuje to ponavljanje."
+      },
+      "pl": {
+        "titre": "Dlaczego skróty zawodzą",
+        "intro": "Szybkie sposoby obiecują skupienie bez wysiłku, ale pomijają trening, który je buduje. Uwaga zależna od zewnętrznej stymulacji słabnie, gdy ona znika.",
+        "suite": "Prawdziwa konsekwencja bierze się z praktyki: stałej godziny startu, jednego zadania naraz, przerw, które odnawiają energię. Nic z zewnątrz nie zastąpi tego powtarzania."
+      },
+      "cs": {
+        "titre": "Proč zkratky selhávají",
+        "intro": "Rychlá řešení slibují soustředění bez námahy, ale přeskakují trénink, který ho buduje. Pozornost závislá na vnější stimulaci slábne, když stimulace přestane.",
+        "suite": "Skutečná stálost vychází z praxe: pravidelný čas začátku, jeden úkol po druhém, pauzy, které obnovují energii. Nic vnějšího toto opakování nenahradí."
       }
     },
     {
@@ -301,6 +361,21 @@
         "titre": "Ένα Μάθημα τη Μέρα",
         "intro": "Η Sophia μου δίνει ένα μάθημα τη μέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ στο τέλος. Ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
         "suite": "10 λεπτά τη μέρα, και η συγκέντρωση παύει να μοιάζει με μάχη."
+      },
+      "sr": {
+        "titre": "Lekcija Dnevno",
+        "intro": "Sophia mi daje jednu lekciju dnevno, a pišu je pravi profesori, uz mali kviz posle. Istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "10 minuta dnevno, i fokus prestaje da liči na borbu."
+      },
+      "pl": {
+        "titre": "Lekcja dziennie",
+        "intro": "Sophia daje mi jedną lekcję dziennie, napisaną przez prawdziwych profesorów, z małym quizem na koniec. Historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "10 minut dziennie i skupienie przestaje być walką."
+      },
+      "cs": {
+        "titre": "Jedna lekce denně",
+        "intro": "Sophia mi dává jednu lekci denně, kterou napsali skuteční profesoři, a po ní malý kvíz. Dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "10 minut denně a soustředění už nepřipadá jako boj."
       }
     },
     {
@@ -356,9 +431,24 @@
         "suite": "Változtass azon, hogyan látsz egy helyzetet, hogy megóvd a mentális energiádat. A tartós szokások úgy visznek a célodhoz, hogy nem függsz olyan rövidítésektől, amelyek talán nem tartanak ki."
       },
       "el": {
-        "titre": "Εποικοδομητικές Συνήθειες Παραγωγικότητας",
+        "titre": "Παραγωγικές Συνήθειες",
         "intro": "Η αληθινή συνέπεια σπάνια βρίσκεται σε μια γρήγορη λύση. Το να μάθεις να ελέγχεις την προσοχή σημαίνει να εκπαιδεύεις εσωτερικά σήματα, όχι να κυνηγάς εξωτερικό ερεθισμό.",
         "suite": "Άλλαξε τον τρόπο που βλέπεις μια κατάσταση για να προστατεύεις τη νοητική ενέργεια. Οι ανθεκτικές συνήθειες σε φέρνουν στους στόχους σου χωρίς να εξαρτώνται από συντομεύσεις που ίσως δεν κρατήσουν."
+      },
+      "sr": {
+        "titre": "Konstruktivne Navike Produktivnosti",
+        "intro": "Prava doslednost retko se nalazi u brzom rešenju. Učiti kontrolu pažnje znači trenirati unutrašnje signale, a ne juriti spoljašnju stimulaciju.",
+        "suite": "Promeni kako vidiš situaciju da sačuvaš mentalnu energiju. Trajne navike te vode do cilja bez oslanjanja na prečice koje možda neće potrajati."
+      },
+      "pl": {
+        "titre": "Konstruktywne nawyki produktywności",
+        "intro": "Prawdziwa konsekwencja rzadko bierze się z szybkiego sposobu. Nauka kontrolowania uwagi to trenowanie wewnętrznych sygnałów zamiast gonienia za zewnętrzną stymulacją.",
+        "suite": "Zmień sposób patrzenia na sytuację, by chronić energię umysłu. Trwałe nawyki prowadzą do celów bez polegania na skrótach, które mogą nie wytrzymać."
+      },
+      "cs": {
+        "titre": "Konstruktivní návyky produktivity",
+        "intro": "Skutečnou stálost málokdy najdeš v rychlém řešení. Naučit se ovládat pozornost znamená trénovat vnitřní podněty, ne honit vnější stimulaci.",
+        "suite": "Změň pohled na situaci a ochráníš duševní energii. Trvalé návyky tě k cílům dovedou, aniž by závisely na zkratkách, které nemusí vydržet."
       }
     },
     {
@@ -412,6 +502,21 @@
         "titre": "Ύπνος και Ανάρρωση",
         "intro": "Ένας ξεκούραστος εγκέφαλος συγκεντρώνεται καλύτερα. Στον ύπνο ο εγκέφαλος ξαναπαίζει όσα έμαθες και τα αποθηκεύει, και τότε χτίζεται η αυριανή συγκέντρωση.",
         "suite": "Κράτα σταθερή ώρα ύπνου και σταμάτα τη δουλειά αρκετά νωρίς για να χαλαρώσεις. Είναι η λιγότερο συναρπαστική συνήθεια παραγωγικότητας και μία από τις πιο αποτελεσματικές."
+      },
+      "sr": {
+        "titre": "Spavanje i Oporavak",
+        "intro": "Odmoran mozak bolje se fokusira. U snu mozak ponavlja ono što si naučio i pohranjuje to, a tada se gradi sutrašnja koncentracija.",
+        "suite": "Drži redovno vreme za spavanje i prestani s radom dovoljno rano da se opustiš. To je najmanje uzbudljiva navika produktivnosti i jedna od najdelotvornijih."
+      },
+      "pl": {
+        "titre": "Sen i regeneracja",
+        "intro": "Wypoczęty mózg lepiej się skupia. Podczas snu mózg odtwarza i utrwala nową wiedzę, i właśnie wtedy buduje się jutrzejsza koncentracja.",
+        "suite": "Chodź spać o stałej porze i kończ pracę na tyle wcześnie, by się wyciszyć. To najmniej ekscytujący nawyk produktywności i jeden z najskuteczniejszych."
+      },
+      "cs": {
+        "titre": "Spánek a zotavení",
+        "intro": "Odpočatý mozek se soustředí lépe. Během spánku mozek přehrává nové poznatky a ukládá je, a právě tehdy se buduje zítřejší soustředění.",
+        "suite": "Choď spát v pravidelnou dobu a skonči s prací dost brzy, ať máš čas na uvolnění. Je to nejméně vzrušující návyk produktivity a jeden z nejúčinnějších."
       }
     },
     {
@@ -465,6 +570,21 @@
         "titre": "Μία Εργασία τη Φορά",
         "intro": "Το πέρασμα από εργασία σε εργασία κοστίζει κάθε φορά χρόνο και ενέργεια. Όταν δουλεύεις σε ένα πράγμα τη φορά, ο προμετωπιαίος φλοιός μένει κλειδωμένος και η πρόοδος φαίνεται πιο εύκολα.",
         "suite": "Διάλεξε μία εργασία, βάλε χρονόμετρο για είκοσι πέντε λεπτά και σίγασε όλα τα υπόλοιπα. Όταν χτυπήσει, κάνε πέντε λεπτά διάλειμμα και μετά διάλεξε ξανά."
+      },
+      "sr": {
+        "titre": "Jedan Zadatak Odjednom",
+        "intro": "Prebacivanje između zadataka svaki put košta vreme i energiju. Rad na jednoj stvari odjednom drži prefrontalni korteks usmerenim i olakšava da se vidi napredak.",
+        "suite": "Izaberi jedan zadatak, podesi tajmer na dvadeset pet minuta i utišaj sve ostalo. Kad zazvoni, odmori pet minuta pa ponovo biraj."
+      },
+      "pl": {
+        "titre": "Jedno zadanie naraz",
+        "intro": "Przełączanie się między zadaniami za każdym razem kosztuje czas i energię. Praca nad jedną rzeczą naraz utrzymuje korę przedczołową w skupieniu i ułatwia dostrzeżenie postępów.",
+        "suite": "Wybierz jedno zadanie, nastaw minutnik na dwadzieścia pięć minut i wycisz wszystko inne. Gdy zadzwoni, zrób pięć minut przerwy, a potem wybierz znowu."
+      },
+      "cs": {
+        "titre": "Jeden úkol po druhém",
+        "intro": "Přepínání mezi úkoly stojí pokaždé čas i energii. Práce na jedné věci udržuje prefrontální kůru soustředěnou a pokrok je lépe vidět.",
+        "suite": "Vyber jeden úkol, nastav časovač na pětadvacet minut a ztlum všechno ostatní. Až zazvoní, dej si pět minut pauzu a pak zase vyber."
       }
     }
   ]

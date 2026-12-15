@@ -16,6 +16,8 @@
  * Et un choix de label ne montre que les cartes d'un label (ou les concepts nouveaux).
  * 14/12 (Max) : un post d'une carte se lit sur place, dans le lecteur officiel de TikTok (DialogueTiktok), sans ouvrir
  * TikTok ni passer son captcha ; on décide du compte sans fermer.
+ * 15/12 (Max) : « Une par une » (TriUneParUne) : les cartes s'ouvrent l'une après l'autre, profil TikTok ouvert, pour
+ * trier vite, aux boutons ou au clavier.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -27,12 +29,13 @@ import { cn } from "@/lib/utils";
 
 import { DialogueFicheStyle } from "./DialogueFicheStyle";
 import { DialogueTiktok } from "./DialogueTiktok";
+import { TriUneParUne } from "./TriUneParUne";
 import { aUneFiche } from "./ficheStyle";
 import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import {
   type BesoinLabel, compterPropositions, filtrerPropositions, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions,
-  lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel,
+  ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel,
   rangerPropositions, type ReferenceCompte,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
@@ -53,10 +56,11 @@ export interface ActionsProposition {
 /** Les propositions affichées : à décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
 export type MisePropositions = "a_decider" | "plus_tard";
 
-type Rangement = "label" | "jour";
+type Rangement = "label" | "jour" | "une";
 const RANGEMENTS: { cle: Rangement; libelle: string }[] = [
   { cle: "label", libelle: "Par label" },
   { cle: "jour", libelle: "Par jour" },
+  { cle: "une", libelle: "Une par une" },
 ];
 
 /** Les cartes d'un label montrées d'emblée ; les autres se déplient. */
@@ -126,14 +130,7 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
   parLabel?: boolean;
 }) {
   const enReference = phraseReference(reference);
-  const c = p.chiffres;
-  const chiffres = [
-    c.slideshows != null ? `${c.slideshows} slideshow${c.slideshows > 1 ? "s" : ""}${c.posts != null ? ` sur ${c.posts} posts` : ""}` : null,
-    c.vuesMediane != null ? `méd. ${vuesCourtes(c.vuesMediane)}` : null,
-    c.vuesMax != null ? `pic ${vuesCourtes(c.vuesMax)}` : null,
-    c.posts100k ? `${c.posts100k} à 100 k ou plus` : null,
-    c.abonnes != null ? `${vuesCourtes(c.abonnes)} abonnés` : null,
-  ].filter(Boolean).join(" · ");
+  const chiffres = ligneChiffres(p);
   // L'aperçu, comme sur les autres onglets : les 3 posts d'exemple (les plus vus), en miniatures cliquables.
   // 14/12 : un clic les lit ici, dans le lecteur officiel de TikTok, au lieu d'ouvrir TikTok.
   const apercus = p.exemples.slice(0, 3);
@@ -413,7 +410,7 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const sansLabel = filtrerPropositions(propositions, { ...filtre, label: "" }, sectionDe);
   const labelsAChoisir = labelsDesPropositions(sansLabel, label);
   const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
-  const groupes = rangement === "label" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
+  const groupes = rangement !== "jour" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
   const tuile = (p: Proposition) => (
     <TuileProposition
       key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} reference={references?.get(p.handle.trim().replace(/^@+/, "").toLowerCase())}
@@ -476,7 +473,13 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
 
       {sujet && <ResultatRecherche sujet={sujet} aDecider={propositions.filter((p) => p.sujetId === sujet.id).length} onFermer={onFermerSujet} />}
 
-      {rangement === "label" ? (
+      {rangement === "une" ? (
+        <TriUneParUne
+          ps={groupes.flatMap((g) => g.propositions)}
+          actions={actions} occupes={occupes} handlesBible={handlesBible} references={references}
+          onQuitter={() => setRangement("label")}
+        />
+      ) : rangement === "label" ? (
         <div className="space-y-4" data-testid="propositions-par-label">
           {groupes.length === 0 && <p className="py-10 text-center text-sm text-stone-500">Aucune proposition ici.</p>}
           {groupes.length > 0 && (

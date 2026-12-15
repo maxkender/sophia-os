@@ -1,0 +1,537 @@
+{
+ "id": "aw-048",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7663099330697415968",
+  "vues": 57500,
+  "publie_le": "2026-07-16",
+  "accroche": "five wellness habits i wish i started earlier"
+ },
+ "titre": {
+  "en": "6 wellness habits i wish i started earlier",
+  "fr": "6 habitudes wellness que j'aurais dû commencer plus tôt",
+  "de": "6 wellness-gewohnheiten, die ich früher hätte anfangen sollen",
+  "it": "6 abitudini wellness che vorrei aver iniziato prima",
+  "hu": "6 wellness szokás, amit bárcsak korábban kezdtem volna",
+  "ro": "6 obiceiuri wellness pe care aș fi vrut să le încep mai devreme",
+  "el": "6 wellness συνήθειες που θα ήθελα να είχα ξεκινήσει νωρίτερα"
+ },
+ "legendes": {
+  "en": "my wellness tips 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp",
+  "fr": "mes astuces wellness 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp",
+  "de": "meine wellness-tipps 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp",
+  "it": "i miei consigli wellness 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp",
+  "hu": "a wellness tippjeim 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp",
+  "ro": "sfaturile mele wellness 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp",
+  "el": "τα wellness tips μου 🎎💌 #wellness #guthealth #healthyhabits #yoga #fyp"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « my wellness tips » (57,5 k, 16/07, 1er de la liste ce jour, couverture « five wellness habits i wish i started earlier »). Ses 5 habitudes reprises dans l'ordre (yoga pour le ressenti, ne plus craindre les bons gras, une ligne de journal le soir, pas de téléphone la 1re et la dernière heure, un loisir sans but) au format des notes d'Emma ; une assiette protéines + bons gras devient la slide Calyra en 5e (V31), d'où « 6 » au titre. « not to burn calories » réécrit sans « burn » (filtre l'extrême). Faits vérifiés : les vitamines A, D, E, K sont liposolubles et les hormones stéroïdes sont fabriquées à partir du cholestérol (manuels de nutrition, NIH ODS). Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque lisible, jamais utilisées dans le label.",
+ "banque": {
+  "images/banque/w8-couv-a.jpg": "08341bc2-fd91-4547-b841-0a05537382db",
+  "images/banque/w8-couv-b.jpg": "027eb5cc-1ce1-4932-8eb4-bdd007ed5b7f",
+  "images/banque/w8-yoga.jpg": "071706ea-3a46-4264-a471-4cf64b75d442",
+  "images/banque/w8-gras.jpg": "001d9228-39a9-42e9-8e64-3e1551b974de",
+  "images/banque/w8-journal.jpg": "11b8c61f-c202-40e5-9697-0b6fef32c8c2",
+  "images/banque/repas-48.jpg": "234582ad-c356-4600-ad42-15f9c466b990",
+  "images/banque/w8-soir.jpg": "01681f8e-6557-4596-b458-e90658143a9e",
+  "images/banque/w8-loisir.jpg": "39ba8b51-8e07-4488-bf20-da743a3e120a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/w8-couv-a.jpg",
+    "images/banque/w8-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits i wish i started earlier",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness que j'aurais dû commencer plus tôt",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten, die ich früher hätte anfangen sollen",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness che vorrei aver iniziato prima",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amit bárcsak korábban kezdtem volna",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness pe care aș fi vrut să le încep mai devreme",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες που θα ήθελα να είχα ξεκινήσει νωρίτερα",
+    "note": "(που πραγματικά δουλεύουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/w8-yoga.jpg",
+   "en": {
+    "titre": "1. yoga just for _how it feels_",
+    "intro": "not to count anything, just to move",
+    "paragraphes": [
+     "slow stretching on a mat changed how i feel about _moving my body_",
+     "10 minutes is _plenty_"
+    ],
+    "chute": "move for _the feeling_"
+   },
+   "fr": {
+    "titre": "1. le yoga juste _pour le ressenti_",
+    "intro": "sans rien compter, juste pour bouger",
+    "paragraphes": [
+     "m'étirer doucement sur un tapis a changé mon rapport _à mon corps_",
+     "10 minutes, _c'est assez_"
+    ],
+    "chute": "bouge pour _le ressenti_"
+   },
+   "de": {
+    "titre": "1. yoga nur _fürs gefühl_",
+    "intro": "nichts zählen, einfach bewegen",
+    "paragraphes": [
+     "langsames dehnen auf der matte hat verändert, wie ich _bewegung erlebe_",
+     "10 minuten _reichen_"
+    ],
+    "chute": "beweg dich _fürs gefühl_"
+   },
+   "it": {
+    "titre": "1. yoga solo _per come ti fa sentire_",
+    "intro": "senza contare niente, solo per muoversi",
+    "paragraphes": [
+     "allungarmi piano sul tappetino ha cambiato il mio rapporto _col movimento_",
+     "10 minuti _bastano_"
+    ],
+    "chute": "muoviti _per sentirti bene_"
+   },
+   "hu": {
+    "titre": "1. jóga csak _az érzésért_",
+    "intro": "semmit sem számolok, csak mozgok",
+    "paragraphes": [
+     "a lassú nyújtás a matracon megváltoztatta, hogyan érzem _a mozgást_",
+     "10 perc _bőven elég_"
+    ],
+    "chute": "mozogj _az érzésért_"
+   },
+   "ro": {
+    "titre": "1. yoga doar _pentru senzație_",
+    "intro": "fără să număr nimic, doar ca să mă mișc",
+    "paragraphes": [
+     "întinderile lente pe saltea mi-au schimbat relația _cu mișcarea_",
+     "10 minute _sunt destule_"
+    ],
+    "chute": "mișcă-te _pentru senzație_"
+   },
+   "el": {
+    "titre": "1. yoga μόνο _για το συναίσθημα_",
+    "intro": "χωρίς να μετράω τίποτα, μόνο για κίνηση",
+    "paragraphes": [
+     "οι αργές διατάσεις στο στρώμα άλλαξαν το πώς νιώθω _την κίνηση_",
+     "10 λεπτά _αρκούν_"
+    ],
+    "chute": "κινήσου _για το συναίσθημα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/w8-gras.jpg",
+   "en": {
+    "titre": "2. no more fear of _healthy fats_",
+    "intro": "avocado, olive oil, almonds, sardines",
+    "paragraphes": [
+     "your body needs fat to absorb vitamins A, D, E and K _and to make some hormones_",
+     "a drizzle, a handful, _half an avocado_"
+    ],
+    "chute": "good fats, _happy body_"
+   },
+   "fr": {
+    "titre": "2. fini la peur des _bons gras_",
+    "intro": "avocat, huile d'olive, amandes, sardines",
+    "paragraphes": [
+     "ton corps a besoin de gras pour absorber les vitamines A, D, E et K _et fabriquer certaines hormones_",
+     "un filet, une poignée, _un demi-avocat_"
+    ],
+    "chute": "bons gras, _corps content_"
+   },
+   "de": {
+    "titre": "2. keine angst mehr vor _guten fetten_",
+    "intro": "avocado, olivenöl, mandeln, sardinen",
+    "paragraphes": [
+     "dein körper braucht fett, um die vitamine A, D, E und K aufzunehmen _und manche hormone zu bilden_",
+     "ein schuss, eine handvoll, _eine halbe avocado_"
+    ],
+    "chute": "gute fette, _froher körper_"
+   },
+   "it": {
+    "titre": "2. niente più paura dei _grassi buoni_",
+    "intro": "avocado, olio d'oliva, mandorle, sardine",
+    "paragraphes": [
+     "il corpo ha bisogno di grassi per assorbire le vitamine A, D, E e K _e produrre alcuni ormoni_",
+     "un filo, una manciata, _mezzo avocado_"
+    ],
+    "chute": "grassi buoni, _corpo felice_"
+   },
+   "hu": {
+    "titre": "2. nem félek többé a _jó zsíroktól_",
+    "intro": "avokádó, olívaolaj, mandula, szardínia",
+    "paragraphes": [
+     "a testednek zsír kell az A-, D-, E- és K-vitamin felszívásához _és egyes hormonok előállításához_",
+     "egy csepp, egy marék, _fél avokádó_"
+    ],
+    "chute": "jó zsírok, _boldog test_"
+   },
+   "ro": {
+    "titre": "2. gata cu frica de _grăsimile bune_",
+    "intro": "avocado, ulei de măsline, migdale, sardine",
+    "paragraphes": [
+     "corpul are nevoie de grăsimi ca să absoarbă vitaminele A, D, E și K _și să producă unii hormoni_",
+     "un strop, o mână, _jumătate de avocado_"
+    ],
+    "chute": "grăsimi bune, _corp fericit_"
+   },
+   "el": {
+    "titre": "2. τέλος ο φόβος για τα _καλά λιπαρά_",
+    "intro": "αβοκάντο, ελαιόλαδο, αμύγδαλα, σαρδέλες",
+    "paragraphes": [
+     "το σώμα χρειάζεται λιπαρά για να απορροφά τις βιταμίνες A, D, E και K _και να φτιάχνει κάποιες ορμόνες_",
+     "λίγο λάδι, μια χούφτα, _μισό αβοκάντο_"
+    ],
+    "chute": "καλά λιπαρά, _χαρούμενο σώμα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/w8-journal.jpg",
+   "en": {
+    "titre": "3. one line in a journal _at night_",
+    "intro": "instead of a whole page",
+    "paragraphes": [
+     "something small is better than nothing, _and i actually kept it up_",
+     "one line about _the day_"
+    ],
+    "chute": "small habit, _kept habit_"
+   },
+   "fr": {
+    "titre": "3. une ligne de journal _le soir_",
+    "intro": "au lieu d'une page entière",
+    "paragraphes": [
+     "un petit truc vaut mieux que rien, _et je l'ai vraiment gardé_",
+     "une ligne sur _la journée_"
+    ],
+    "chute": "petite habitude, _habitude gardée_"
+   },
+   "de": {
+    "titre": "3. eine zeile tagebuch _am abend_",
+    "intro": "statt einer ganzen seite",
+    "paragraphes": [
+     "etwas kleines ist besser als nichts, _und ich bin wirklich dabeigeblieben_",
+     "eine zeile über _den tag_"
+    ],
+    "chute": "kleine gewohnheit, _die bleibt_"
+   },
+   "it": {
+    "titre": "3. una riga di diario _la sera_",
+    "intro": "invece di una pagina intera",
+    "paragraphes": [
+     "qualcosa di piccolo è meglio di niente, _e l'ho davvero mantenuto_",
+     "una riga sulla _giornata_"
+    ],
+    "chute": "piccola abitudine, _che resta_"
+   },
+   "hu": {
+    "titre": "3. egy sor napló _esténként_",
+    "intro": "egy egész oldal helyett",
+    "paragraphes": [
+     "valami kicsi jobb, mint a semmi, _és tényleg kitartottam_",
+     "egy sor _a napról_"
+    ],
+    "chute": "kis szokás, _ami marad_"
+   },
+   "ro": {
+    "titre": "3. un rând în jurnal _seara_",
+    "intro": "în loc de o pagină întreagă",
+    "paragraphes": [
+     "ceva mic e mai bine decât nimic, _și chiar am continuat_",
+     "un rând despre _ziua ta_"
+    ],
+    "chute": "obicei mic, _obicei păstrat_"
+   },
+   "el": {
+    "titre": "3. μία γραμμή ημερολόγιο _το βράδυ_",
+    "intro": "αντί για ολόκληρη σελίδα",
+    "paragraphes": [
+     "κάτι μικρό είναι καλύτερο από το τίποτα, _και πραγματικά το κράτησα_",
+     "μία γραμμή για _τη μέρα_"
+    ],
+    "chute": "μικρή συνήθεια, _που μένει_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-48.jpg",
+   "en": {
+    "titre": "4. plates with _protein and good fats_",
+    "intro": "salmon, rice, a fresh salad",
+    "paragraphes": [
+     "a balanced plate keeps me full _for longer_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. des assiettes _protéines et bons gras_",
+    "intro": "saumon, riz, une salade fraîche",
+    "paragraphes": [
+     "une assiette équilibrée me cale _plus longtemps_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. teller mit _protein und guten fetten_",
+    "intro": "lachs, reis, ein frischer salat",
+    "paragraphes": [
+     "ein ausgewogener teller hält mich _länger satt_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. piatti con _proteine e grassi buoni_",
+    "intro": "salmone, riso, un'insalata fresca",
+    "paragraphes": [
+     "un piatto bilanciato mi sazia _più a lungo_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. tányér _fehérjével és jó zsírral_",
+    "intro": "lazac, rizs, friss saláta",
+    "paragraphes": [
+     "egy kiegyensúlyozott tányér _tovább_ tart jóllakottan",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. farfurii cu _proteine și grăsimi bune_",
+    "intro": "somon, orez, o salată proaspătă",
+    "paragraphes": [
+     "o farfurie echilibrată mă ține sătulă _mai mult timp_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. πιάτα με _πρωτεΐνη και καλά λιπαρά_",
+    "intro": "σολομός, ρύζι, μια φρέσκια σαλάτα",
+    "paragraphes": [
+     "ένα ισορροπημένο πιάτο με χορταίνει _για περισσότερο_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/w8-soir.jpg",
+   "en": {
+    "titre": "5. no phone _first and last hour_",
+    "intro": "sounds small, but it changed a lot",
+    "paragraphes": [
+     "my mornings feel calmer and _i fall asleep easier_",
+     "a real alarm clock _by the bed_"
+    ],
+    "chute": "phone down, _head up_"
+   },
+   "fr": {
+    "titre": "5. pas de téléphone _1re et dernière heure_",
+    "intro": "ça a l'air petit, mais ça change tout",
+    "paragraphes": [
+     "mes matins sont plus calmes et _je m'endors plus facilement_",
+     "un vrai réveil _près du lit_"
+    ],
+    "chute": "téléphone posé, _tête levée_"
+   },
+   "de": {
+    "titre": "5. kein handy _erste und letzte stunde_",
+    "intro": "klingt klein, hat aber viel verändert",
+    "paragraphes": [
+     "meine morgen sind ruhiger und _ich schlafe leichter ein_",
+     "ein echter wecker _neben dem bett_"
+    ],
+    "chute": "handy weg, _kopf hoch_"
+   },
+   "it": {
+    "titre": "5. niente telefono _prima e ultima ora_",
+    "intro": "sembra poco, ma ha cambiato tanto",
+    "paragraphes": [
+     "le mie mattine sono più calme e _mi addormento più facilmente_",
+     "una vera sveglia _vicino al letto_"
+    ],
+    "chute": "telefono giù, _testa su_"
+   },
+   "hu": {
+    "titre": "5. nincs telefon _az első és utolsó órában_",
+    "intro": "kicsinek tűnik, de sokat változtatott",
+    "paragraphes": [
+     "nyugodtabbak a reggeleim, és _könnyebben alszom el_",
+     "egy igazi ébresztőóra _az ágy mellett_"
+    ],
+    "chute": "telefon le, _fej fel_"
+   },
+   "ro": {
+    "titre": "5. fără telefon _prima și ultima oră_",
+    "intro": "pare puțin, dar a schimbat mult",
+    "paragraphes": [
+     "diminețile mele sunt mai calme și _adorm mai ușor_",
+     "un ceas deșteptător adevărat _lângă pat_"
+    ],
+    "chute": "telefonul jos, _capul sus_"
+   },
+   "el": {
+    "titre": "5. χωρίς κινητό _1η και τελευταία ώρα_",
+    "intro": "ακούγεται μικρό, αλλά άλλαξε πολλά",
+    "paragraphes": [
+     "τα πρωινά μου είναι πιο ήρεμα και _κοιμάμαι πιο εύκολα_",
+     "ένα κανονικό ξυπνητήρι _δίπλα στο κρεβάτι_"
+    ],
+    "chute": "κινητό κάτω, _κεφάλι ψηλά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/w8-loisir.jpg",
+   "en": {
+    "titre": "6. a hobby with _zero goal_",
+    "intro": "no getting better, no posting it",
+    "paragraphes": [
+     "a puzzle on a slow sunday, _just because i like it_",
+     "no pressure, _just fun_"
+    ],
+    "chute": "play like _a kid again_"
+   },
+   "fr": {
+    "titre": "6. un loisir _sans aucun but_",
+    "intro": "pas pour progresser, pas pour poster",
+    "paragraphes": [
+     "un puzzle un dimanche tranquille, _juste parce que j'aime ça_",
+     "zéro pression, _juste du fun_"
+    ],
+    "chute": "joue comme _une enfant_"
+   },
+   "de": {
+    "titre": "6. ein hobby _ganz ohne ziel_",
+    "intro": "nicht besser werden, nichts posten",
+    "paragraphes": [
+     "ein puzzle an einem ruhigen sonntag, _einfach weil ich es mag_",
+     "kein druck, _nur spaß_"
+    ],
+    "chute": "spiel wie _ein kind_"
+   },
+   "it": {
+    "titre": "6. un hobby _senza obiettivi_",
+    "intro": "non per migliorare, non per postarlo",
+    "paragraphes": [
+     "un puzzle in una domenica lenta, _solo perché mi piace_",
+     "zero pressione, _solo divertimento_"
+    ],
+    "chute": "gioca come _una bambina_"
+   },
+   "hu": {
+    "titre": "6. egy hobbi _cél nélkül_",
+    "intro": "nem a fejlődésért, nem a posztért",
+    "paragraphes": [
+     "egy puzzle egy lassú vasárnapon, _csak mert szeretem_",
+     "semmi nyomás, _csak öröm_"
+    ],
+    "chute": "játssz, mint _egy gyerek_"
+   },
+   "ro": {
+    "titre": "6. un hobby _fără niciun scop_",
+    "intro": "nu ca să progresez, nu ca să postez",
+    "paragraphes": [
+     "un puzzle într-o duminică liniștită, _doar pentru că îmi place_",
+     "zero presiune, _doar distracție_"
+    ],
+    "chute": "joacă-te ca _un copil_"
+   },
+   "el": {
+    "titre": "6. ένα χόμπι _χωρίς κανένα στόχο_",
+    "intro": "όχι για να βελτιωθώ, όχι για να το ανεβάσω",
+    "paragraphes": [
+     "ένα παζλ μια ήσυχη Κυριακή, _απλώς επειδή μου αρέσει_",
+     "καμία πίεση, _μόνο χαρά_"
+    ],
+    "chute": "παίξε σαν _παιδί_"
+   }
+  }
+ ]
+}

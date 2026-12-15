@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet, phraseBesoin,
-  phraseReference, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions,
+  manquesDuLabel, parSujet, phraseBesoin, phraseReference, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
+  referencesParHandle,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -187,5 +188,39 @@ describe("les propositions par label (11/12)", () => {
     expect(blocAutreIdees([bloc({ id: "c", nom: "divers", titre: " Autre " })])?.id).toBe("c");
     expect(blocAutreIdees([bloc({ id: "d", nom: "autre_idee", statut: "refuse" })])).toBeNull();
     expect(blocAutreIdees([])).toBeNull();
+  });
+});
+
+describe("chercher par label et voir le résultat d'une recherche (14/12)", () => {
+  const ps = [
+    proposition({ id: "a", handle: "fille.smart", labelId: "L1", labelNom: "smart_girl", sujetId: "s1" }),
+    proposition({ id: "b", handle: "etude", labelId: "L2", labelNom: "classic_study" }),
+    proposition({ id: "c", handle: "de.cote", labelId: "L2", labelNom: "classic_study", statut: "plus_tard", sujetId: "s1" }),
+    proposition({ id: "d", handle: "idee", sorte: "concept", labelId: null, labelNom: null, concept: "Un format neuf", sujetId: "s1" }),
+    proposition({ id: "e", handle: "beau", labelId: "L4", labelNom: "beau_smart_girl" }),
+  ];
+  const base = { statut: "a_decider" as const, recherche: "", section: "" as const };
+  const voit = (f: Partial<Parameters<typeof filtrerPropositions>[1]>) => filtrerPropositions(ps, { ...base, ...f }, sectionDe).map((p) => p.handle);
+
+  it("un label ne garde que ses cartes ; « concepts » les concepts nouveaux", () => {
+    expect(voit({ label: "L2" })).toEqual(["etude"]);
+    expect(voit({ label: CLE_CONCEPTS })).toEqual(["idee"]);
+    expect(voit({ label: "" })).toEqual(["fille.smart", "etude", "idee", "beau"]);
+  });
+
+  it("les labels à choisir : par ordre alphabétique avec leur nombre de cartes, les concepts à la fin, le choisi gardé à 0", () => {
+    expect(labelsDesPropositions(filtrerPropositions(ps, base, sectionDe))).toEqual([
+      { cle: "L4", nom: "beau_smart_girl", n: 1 },
+      { cle: "L2", nom: "classic_study", n: 1 },
+      { cle: "L1", nom: "smart_girl", n: 1 },
+      { cle: CLE_CONCEPTS, nom: "Concepts nouveaux", n: 1 },
+    ]);
+    expect(labelsDesPropositions([], "L3")).toEqual([{ cle: "L3", nom: "Label choisi", n: 0 }]);
+  });
+
+  it("le résultat d'une recherche : ses cartes à décider et celles mises à plus tard, les autres filtres en plus", () => {
+    expect(voit({ sujetId: "s1" })).toEqual(["fille.smart", "de.cote", "idee"]);
+    expect(voit({ sujetId: "s1", label: "L2" })).toEqual(["de.cote"]);
+    expect(rangerParLabel(ps, { ...base, sujetId: "s1" }, sectionDe, new Map()).map((g) => g.cle)).toEqual(["L2", "L1", CLE_CONCEPTS]); // à besoin égal, le label qui a le plus de cartes
   });
 });

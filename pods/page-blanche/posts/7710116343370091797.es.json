@@ -1,0 +1,199 @@
+{
+ "post_id": "7710116343370091797",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people who",
+      "always have plans"
+     ],
+     "texte": "10/10 hábitos de la gente que [[siempre tiene planes]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. they text first."
+     ],
+     "texte": "1. escriben [[primero.]]"
+    },
+    "T1b": {
+     "en": [
+      "they’re the one who sends “who’s free",
+      "tonight?” at 4pm. someone always is."
+     ],
+     "texte": "son quienes mandan “¿quién está libre esta noche?” a las 4. siempre hay alguien."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. they send a time, not a “we",
+      "should”."
+     ],
+     "texte": "2. ponen una [[hora,]] no un “tenemos que quedar”."
+    },
+    "T2": {
+     "en": [
+      "“thursday, 7pm, hakata gensuke on russell",
+      "st.” no poll, no “when works for everyone”."
+     ],
+     "texte": "“jueves, 7 de la tarde, el ramen de la esquina.” sin encuestas, sin “¿cuándo le va bien a todos?”"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. they keep it easy."
+     ],
+     "texte": "3. lo hacen [[fácil.]]"
+    },
+    "T1b": {
+     "en": [
+      "a sunset walk along the yarra, a $5 coffee",
+      "and a lap of the tan. low effort means it",
+      "actually happens."
+     ],
+     "texte": "un paseo al atardecer, un café barato y una vuelta al parque. poco esfuerzo significa que de verdad pasa."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. they keep a list."
+     ],
+     "texte": "4. tienen una [[lista.]]"
+    },
+    "T1b": {
+     "en": [
+      "a notes app list of every bar, gig and café",
+      "someone mentioned. “idk what to do” never",
+      "happens."
+     ],
+     "texte": "una lista en las notas con cada bar, concierto y café que alguien mencionó. el “no sé qué hacer” nunca pasa."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. they go small and often."
+     ],
+     "texte": "5. van a lo [[pequeño]] y seguido."
+    },
+    "T1b": {
+     "en": [
+      "tuesday trivia, a thursday walk, sunday",
+      "markets. small plans every week beat one big",
+      "trip a year."
+     ],
+     "texte": "trivia el martes, un paseo el jueves, mercadillo el domingo. planes pequeños cada semana ganan a un gran viaje al año."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 940,
+      "taille": 50,
+      "texte": "sé la persona con [[el plan.]]"
+     },
+     {
+      "t": "texte",
+      "x": 86,
+      "y": 270,
+      "l": 900,
+      "taille": 30,
+      "texte": "mis ideas salen de [[la app Sophia:]] 5 min de historia o arte al día, así que siempre tengo un sitio que proponer.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 440,
+      "l": 460,
+      "h": 600,
+      "source": "sources/7710116343370091797_7.jpg",
+      "boite": [
+       150,
+       361,
+       470,
+       600
+      ]
+     },
+     {
+      "t": "image",
+      "x": 566,
+      "y": 440,
+      "l": 440,
+      "h": 600,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 1080,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

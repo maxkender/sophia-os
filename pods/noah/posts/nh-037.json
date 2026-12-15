@@ -1,0 +1,580 @@
+{
+ "id": "nh-037",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+  "vues": 10000,
+  "publie_le": "2026-11-04",
+  "accroche": "5 sneaky things that are quietly making you forgetful (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 sneaky things that are quietly making you forgetful (neuroscience backed)",
+  "hu": "5 alattomos dolog, ami csendben feledékennyé tesz (idegtudomány alapján)",
+  "sr": "5 podmuklih stvari koje te tiho čine zaboravnim (potvrđeno neuronaukom)",
+  "it": "5 cose subdole che ti stanno rendendo smemorato (basato sulle neuroscienze)",
+  "ro": "5 lucruri subtile care încet te fac să uiți (susținut de neuroștiință)",
+  "pt-BR": "5 coisas sorrateiras que estão te deixando esquecido (com base na neurociência)",
+  "tr": "seni sessizce unutkan yapan 5 sinsi şey (nörobilim destekli)"
+ },
+ "legendes": {
+  "en": "your memory isn't broken. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "nem a memóriád romlott el. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "pamćenje ti nije pokvareno. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "la tua memoria non è rotta. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "memoria ta nu e stricată. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "sua memória não está quebrada. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "hafızan bozuk değil. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7692104086480505632"
+ },
+ "images": {
+  "images/source/7704381863476940046/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+   "slide": 1
+  },
+  "images/source/7704381863476940046/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+   "slide": 2
+  },
+  "images/source/7704381863476940046/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+   "slide": 3
+  },
+  "images/source/7704381863476940046/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+   "slide": 4
+  },
+  "images/source/7704381863476940046/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+   "slide": 5
+  },
+  "images/source/7704381863476940046/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7704381863476940046",
+   "slide": 6
+  },
+  "images/banque/bureau-nuit-ville.jpg": {
+   "source": "banque",
+   "banque": "07be87d8-55d7-455c-baa8-efbee0aa0dac"
+  },
+  "images/banque/ordi-calculatrice.jpg": {
+   "source": "banque",
+   "banque": "057091a3-ac96-468b-ae88-c0c6a49ce4b4"
+  },
+  "images/banque/homme-metro-sombre.jpg": {
+   "source": "banque",
+   "banque": "1fa4704d-faa9-437b-8b4d-84b47cea9d87"
+  },
+  "images/banque/homme-casque-haut.jpg": {
+   "source": "banque",
+   "banque": "7e9f4557-7ae9-42c6-9d1a-dc81b21fe993"
+  },
+  "images/banque/main-ecrit-carnet.jpg": {
+   "source": "banque",
+   "banque": "045f1f7b-5048-46a6-acea-687e59742792"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 sneaky things that are quietly making you forgetful » (10 k vues, 04/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, avec les gobelets d'une marque, slides 2, 4 et 6) remplacées par des photos de la banque (un bureau de nuit, un ordinateur et une calculatrice, un homme au casque, une main qui écrit), recadrées ; son métro plein de femmes (slide 3) par un homme seul dans le métro. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7704381863476940046/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      566
+     ],
+     "src": "images/banque/bureau-nuit-ville.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      995,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 sneaky things that are\nquietly _making you forgetful_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 alattomos dolog, ami\ncsendben _feledékennyé tesz_",
+    "p": "(idegtudomány alapján)"
+   },
+   "sr": {
+    "t": "5 podmuklih stvari koje te\ntiho _čine zaboravnim_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose subdole che ti\nstanno _rendendo smemorato_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri subtile care\nîncet _te fac să uiți_",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas sorrateiras que estão\nte deixando _esquecido_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "seni sessizce _unutkan yapan_\n5 sinsi şey",
+    "p": "(nörobilim destekli)"
+   }
+  },
+  {
+   "image": "images/source/7704381863476940046/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      428
+     ],
+     "src": "images/banque/ordi-calculatrice.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. _googling everything_",
+    "s": "your brain stops storing what it knows it can _look up in 2 seconds_",
+    "c": "try to remember first,\nthen check"
+   },
+   "hu": {
+    "t": "1. _mindent kiguglizol_",
+    "s": "az agyad nem tárolja el, amiről tudja, hogy _2 másodperc alatt kikeresheted_",
+    "c": "előbb próbálj emlékezni, aztán ellenőrizd"
+   },
+   "sr": {
+    "t": "1. _guglaš sve_",
+    "s": "mozak prestaje da pamti ono što zna da možeš _da nađeš za 2 sekunde_",
+    "c": "prvo pokušaj da se setiš, pa onda proveri"
+   },
+   "it": {
+    "t": "1. _cercare tutto su google_",
+    "s": "il cervello smette di memorizzare ciò che sa di poter _trovare in 2 secondi_",
+    "c": "prima prova a ricordare, poi controlla"
+   },
+   "ro": {
+    "t": "1. _cauți totul pe google_",
+    "s": "creierul nu mai reține ce știe că poți _găsi în 2 secunde_",
+    "c": "încearcă întâi să-ți amintești, apoi verifică"
+   },
+   "pt-BR": {
+    "t": "1. _pesquisar tudo no google_",
+    "s": "seu cérebro para de guardar o que ele sabe que dá pra _achar em 2 segundos_",
+    "c": "tente lembrar primeiro, depois confira"
+   },
+   "tr": {
+    "t": "1. _her şeyi googlelamak_",
+    "s": "beynin, _2 saniyede bulabileceğini_ bildiği şeyleri saklamayı bırakır",
+    "c": "önce hatırlamaya çalış, sonra kontrol et"
+   }
+  },
+  {
+   "image": "images/source/7704381863476940046/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      488,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-metro-sombre.jpg"
+    }
+   ],
+   "en": {
+    "t": "2. never _being bored_",
+    "s": "the bus, the queue, the walk home. fill them all and your brain never gets the quiet it needs to _file away your day_"
+   },
+   "hu": {
+    "t": "2. _soha nem unatkozol_",
+    "s": "a busz, a sor, a hazaút. ha mindet kitöltöd, az agyad sosem kapja meg a csendet, ami ahhoz kell, hogy _elrendezze a napodat_"
+   },
+   "sr": {
+    "t": "2. _nikad ti nije dosadno_",
+    "s": "autobus, red, šetnja do kuće. ako sve to popuniš, mozak nikad ne dobije tišinu koja mu treba da _složi tvoj dan_"
+   },
+   "it": {
+    "t": "2. non _annoiarti_ mai",
+    "s": "il bus, la fila, la strada di casa. riempili tutti e il cervello non ha mai il silenzio che gli serve per _archiviare la giornata_"
+   },
+   "ro": {
+    "t": "2. să nu _te plictisești_ niciodată",
+    "s": "autobuzul, coada, drumul spre casă. umple-le pe toate și creierul nu primește liniștea de care are nevoie ca _să-ți claseze ziua_"
+   },
+   "pt-BR": {
+    "t": "2. nunca _ficar entediado_",
+    "s": "o ônibus, a fila, a volta pra casa. preencha tudo e seu cérebro nunca tem o silêncio que precisa pra _arquivar o seu dia_"
+   },
+   "tr": {
+    "t": "2. _hiç sıkılmamak_",
+    "s": "otobüs, sıra, eve yürüyüş. hepsini doldurursan beynin, _gününü yerine koymak_ için gereken sessizliği hiç bulamaz"
+   }
+  },
+  {
+   "image": "images/source/7704381863476940046/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      555,
+      250
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      550,
+      250
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      590,
+      440,
+      452,
+      626
+     ],
+     "src": "images/banque/homme-casque-haut.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. doing _three things at once_",
+    "s": "you can't remember what you only _half noticed_",
+    "c": "pick one thing and finish it"
+   },
+   "hu": {
+    "t": "3. _három dolgot csinálsz egyszerre_",
+    "s": "nem emlékezhetsz arra, amit _csak félig vettél észre_",
+    "c": "válassz ki egy dolgot, és fejezd be"
+   },
+   "sr": {
+    "t": "3. radiš _tri stvari odjednom_",
+    "s": "ne možeš da zapamtiš ono što si _samo napola primetio_",
+    "c": "izaberi jednu stvar i završi je"
+   },
+   "it": {
+    "t": "3. fare _tre cose insieme_",
+    "s": "non puoi ricordare ciò che hai _notato solo a metà_",
+    "c": "scegli una cosa e finiscila"
+   },
+   "ro": {
+    "t": "3. faci _trei lucruri deodată_",
+    "s": "nu poți ține minte ce ai _observat doar pe jumătate_",
+    "c": "alege un lucru și termină-l"
+   },
+   "pt-BR": {
+    "t": "3. fazer _três coisas ao mesmo tempo_",
+    "s": "você não lembra do que só _percebeu pela metade_",
+    "c": "escolha uma coisa e termine"
+   },
+   "tr": {
+    "t": "3. _aynı anda üç iş_ yapmak",
+    "s": "_yarım yamalak fark ettiğin_ şeyi hatırlayamazsın",
+    "c": "bir şey seç ve onu bitir"
+   }
+  },
+  {
+   "image": "images/source/7704381863476940046/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _10 hours_ on your phone",
+    "s": "a thousand clips a day and none of them stick. your brain gets trained to _forget on purpose_",
+    "c": "i swapped part of that scroll for one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and things actually _stay in my head_ now"
+   },
+   "hu": {
+    "t": "4. _napi 10 óra_ a telefonon",
+    "s": "napi ezer videó, és egy sem marad meg. az agyad arra edződik, hogy _szándékosan felejtsen_",
+    "c": "a görgetés egy részét lecseréltem napi egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és most már tényleg _megmaradnak a dolgok_"
+   },
+   "sr": {
+    "t": "4. _10 sati_ na telefonu",
+    "s": "hiljadu klipova dnevno i nijedan ne ostane. mozak se trenira da _namerno zaboravlja_",
+    "c": "deo tog skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i stvari mi sad stvarno _ostaju u glavi_"
+   },
+   "it": {
+    "t": "4. _10 ore_ al telefono",
+    "s": "mille clip al giorno e nessuna resta. il cervello si allena a _dimenticare apposta_",
+    "c": "ho sostituito un po' di quello scroll con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e ora le cose _mi restano in testa_"
+   },
+   "ro": {
+    "t": "4. _10 ore_ pe telefon",
+    "s": "o mie de clipuri pe zi și niciunul nu rămâne. creierul e antrenat _să uite intenționat_",
+    "c": "am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și acum lucrurile chiar _îmi rămân în cap_"
+   },
+   "pt-BR": {
+    "t": "4. _10 horas_ no celular",
+    "s": "mil vídeos por dia e nenhum fica. seu cérebro é treinado pra _esquecer de propósito_",
+    "c": "troquei parte desse scroll por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e agora as coisas _ficam na cabeça_ de verdade"
+   },
+   "tr": {
+    "t": "4. telefonda _10 saat_",
+    "s": "günde bin video ve hiçbiri akılda kalmıyor. beynin _bilerek unutmaya_ alışıyor",
+    "c": "o kaydırmanın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve artık şeyler gerçekten _aklımda kalıyor_"
+   }
+  },
+  {
+   "image": "images/source/7704381863476940046/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      440,
+      250
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      250
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      590
+     ],
+     "src": "images/banque/main-ecrit-carnet.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. never _writing things down_",
+    "s": "writing by hand makes your brain _process it twice_",
+    "c": "a notebook beats\ntyping it every time"
+   },
+   "hu": {
+    "t": "5. _soha nem írsz le semmit_",
+    "s": "a kézírás miatt az agyad _kétszer dolgozza fel_",
+    "c": "a füzet mindig jobb, mint a gépelés"
+   },
+   "sr": {
+    "t": "5. _nikad ništa ne zapisuješ_",
+    "s": "pisanje rukom tera mozak da _to obradi dvaput_",
+    "c": "sveska svaki put pobeđuje kucanje"
+   },
+   "it": {
+    "t": "5. non _scrivere mai le cose_",
+    "s": "scrivere a mano fa _elaborare tutto due volte_ al cervello",
+    "c": "un quaderno batte la tastiera ogni volta"
+   },
+   "ro": {
+    "t": "5. să nu _notezi niciodată nimic_",
+    "s": "scrisul de mână face creierul _să proceseze de două ori_",
+    "c": "un caiet bate tastatura de fiecare dată"
+   },
+   "pt-BR": {
+    "t": "5. nunca _anotar as coisas_",
+    "s": "escrever à mão faz seu cérebro _processar duas vezes_",
+    "c": "um caderno ganha de digitar toda vez"
+   },
+   "tr": {
+    "t": "5. _hiçbir şeyi not almamak_",
+    "s": "elle yazmak beynine _her şeyi iki kez işletir_",
+    "c": "defter her seferinde klavyeyi yener"
+   }
+  }
+ ]
+}

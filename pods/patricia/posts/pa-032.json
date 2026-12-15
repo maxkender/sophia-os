@@ -1,0 +1,1072 @@
+{
+ "id": "pa-032",
+ "format": "remake",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7708421242046401806",
+  "vues": 124300,
+  "publie_le": "2026-11-15",
+  "accroche": "If all your glute exercises feel similar, you’re probably missing this:"
+ },
+ "titre": {
+  "fr": "Si tous tes exos fessiers te semblent pareils, il te manque ça",
+  "en": "If all your glute exercises feel similar, you’re probably missing this",
+  "hu": "Ha minden fenékgyakorlatod egyformának tűnik, ez hiányzik",
+  "sr": "Ako ti se sve vežbe za gluteus čine isto, nedostaje ti ovo",
+  "it": "Se i tuoi esercizi per i glutei ti sembrano uguali, ti manca questo",
+  "ro": "Dacă exercițiile pentru fesieri par la fel, îți lipsește asta",
+  "pt-BR": "Se seus exercícios de glúteo parecem iguais, falta isso"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#girlswholift #gymtok #glutesworkout #glutegrowth #gymgirl",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "Amnesia X No Hands",
+  "url": "https://www.tiktok.com/music/amnesia-x-no-hands-7620616287584045838"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « If all your glute exercises feel similar, you’re probably missing this: » (124 k vues, 4,5 k enregistrements, 15/11/2026). SANS IA : ses 3 premières slides au pixel près ; le texte blanc de sa couverture retiré par retouche FSR (npm run fond), ses textes sur fond noir effacés (`uni`) et réécrits dans les 7 langues avec ses polices (TikTok Sans, Roboto Bold, Tinos pour son Times, Poppins ; toutes OFL) ; ses illustrations, ses numéros, son ✅ et son 🍑 gardés ; les marques floutées (les haltères). Sa 4e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 3e, entre son infographie et sa liste, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7708421242046401806/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7708421242046401806",
+   "slide": 1
+  },
+  "images/source/7708421242046401806/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7708421242046401806",
+   "slide": 2
+  },
+  "images/source/7708421242046401806/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7708421242046401806",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708421242046401806/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      200,
+      695,
+      690,
+      275
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      330,
+      1008,
+      420,
+      115
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7708421242046401806/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      95,
+      20,
+      175,
+      55
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      430,
+      12,
+      135,
+      75
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      640,
+      38,
+      155,
+      55
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      935,
+      18,
+      145,
+      62
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      125,
+      168,
+      90,
+      35
+     ]
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      295,
+      168,
+      80,
+      35
+     ]
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      185,
+      400,
+      120,
+      38
+     ]
+    },
+    {
+     "id": "f7",
+     "type": "flou",
+     "box": [
+      205,
+      483,
+      100,
+      40
+     ]
+    },
+    {
+     "id": "f8",
+     "type": "flou",
+     "box": [
+      435,
+      412,
+      120,
+      38
+     ]
+    },
+    {
+     "id": "f9",
+     "type": "flou",
+     "box": [
+      440,
+      478,
+      115,
+      42
+     ]
+    },
+    {
+     "id": "f10",
+     "type": "flou",
+     "box": [
+      640,
+      405,
+      130,
+      38
+     ]
+    },
+    {
+     "id": "f11",
+     "type": "flou",
+     "box": [
+      645,
+      468,
+      125,
+      38
+     ]
+    },
+    {
+     "id": "f12",
+     "type": "flou",
+     "box": [
+      0,
+      415,
+      75,
+      45
+     ]
+    },
+    {
+     "id": "f13",
+     "type": "flou",
+     "box": [
+      0,
+      515,
+      65,
+      45
+     ]
+    },
+    {
+     "id": "f14",
+     "type": "flou",
+     "box": [
+      945,
+      365,
+      115,
+      45
+     ]
+    },
+    {
+     "id": "f15",
+     "type": "flou",
+     "box": [
+      945,
+      435,
+      90,
+      45
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      190,
+      690,
+      700,
+      440
+     ],
+     "taille": 62
+    }
+   ],
+   "fr": {
+    "q": "Si tous tes exos fessiers te semblent pareils, tu passes sûrement\n\nà côté de ça :"
+   },
+   "en": {
+    "q": "If all your glute exercises feel similar, you’re probably\n\nmissing this:"
+   },
+   "hu": {
+    "q": "Ha minden fenékgyakorlatod egyformának tűnik, valószínűleg\n\nez hiányzik:"
+   },
+   "sr": {
+    "q": "Ako ti se sve vežbe za gluteus čine isto, verovatno ti\n\nnedostaje ovo:"
+   },
+   "it": {
+    "q": "Se tutti i tuoi esercizi per i glutei ti sembrano uguali, probabilmente\n\nti manca questo:"
+   },
+   "ro": {
+    "q": "Dacă toate exercițiile tale pentru fesieri par la fel, probabil\n\nîți lipsește asta:"
+   },
+   "pt-BR": {
+    "q": "Se todos os seus exercícios de glúteo parecem iguais, provavelmente\n\nestá faltando isso:"
+   }
+  },
+  {
+   "image": "images/source/7708421242046401806/2.jpg",
+   "zones": [
+    {
+     "id": "h1",
+     "type": "titre",
+     "box": [
+      140,
+      240,
+      800,
+      64
+     ],
+     "taille": 58,
+     "police": "moyen",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni"
+    },
+    {
+     "id": "h2",
+     "type": "titre",
+     "box": [
+      270,
+      314,
+      780,
+      64
+     ],
+     "taille": 58,
+     "police": "moyen",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "n0",
+     "type": "titre",
+     "box": [
+      105,
+      526,
+      345,
+      34
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "d0",
+     "type": "texte",
+     "box": [
+      105,
+      566,
+      318,
+      96
+     ],
+     "taille": 32,
+     "police": "tinos",
+     "espace": 0,
+     "pas": 0.97,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "n1",
+     "type": "titre",
+     "box": [
+      105,
+      779,
+      345,
+      34
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      105,
+      819,
+      318,
+      104
+     ],
+     "taille": 32,
+     "police": "tinos",
+     "espace": 0,
+     "pas": 0.97,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "n2",
+     "type": "titre",
+     "box": [
+      105,
+      1056,
+      345,
+      34
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      105,
+      1094,
+      318,
+      78
+     ],
+     "taille": 32,
+     "police": "tinos",
+     "espace": 0,
+     "pas": 0.97,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "n3",
+     "type": "titre",
+     "box": [
+      105,
+      1320,
+      345,
+      36
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      105,
+      1348,
+      318,
+      60
+     ],
+     "taille": 32,
+     "police": "tinos",
+     "espace": 0,
+     "pas": 0.97,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "n4",
+     "type": "titre",
+     "box": [
+      105,
+      1565,
+      345,
+      34
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "d4",
+     "type": "texte",
+     "box": [
+      105,
+      1605,
+      318,
+      106
+     ],
+     "taille": 32,
+     "police": "tinos",
+     "espace": 0,
+     "pas": 0.97,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "h1": "Ne choisis pas 5 exercices",
+    "h2": "Choisis 5 FONCTIONS",
+    "n0": "HIP THRUST",
+    "d0": "Travaille le fessier en position raccourcie (contraction maximale).",
+    "n1": "CHARNIÈRE DE HANCHE",
+    "d1": "Travaille le fessier en position allongée (étirement).",
+    "n2": "UNILATÉRAL",
+    "d2": "Stabilité + travail sur une jambe.",
+    "n3": "EXTENSION DE HANCHE",
+    "d3": "Isolation du fessier.",
+    "n4": "ABDUCTION",
+    "d4": "Travaille le moyen fessier et donne plus de forme."
+   },
+   "en": {
+    "h1": "Don’t choose 5 exercises",
+    "h2": "Choose 5 FUNCTIONS",
+    "n0": "HIP THRUST",
+    "d0": "Works the glute in a\nshortened position\n(maximum contraction).",
+    "n1": "HIP HINGE",
+    "d1": "Works the glute in a\nlengthened position\n(stretch).",
+    "n2": "UNILATERAL",
+    "d2": "Stability +\nsingle-leg work.",
+    "n3": "HIP EXTENSION",
+    "d3": "Glute isolation.",
+    "n4": "ABDUCTION",
+    "d4": "Works the glute\nmedius and adds\nmore shape."
+   },
+   "hu": {
+    "h1": "Ne 5 gyakorlatot válassz",
+    "h2": "Válassz 5 FUNKCIÓT",
+    "n0": "HIP THRUST",
+    "d0": "Rövidült helyzetben dolgoztat (maximális összehúzódás).",
+    "n1": "CSÍPŐBŐL HAJLÁS",
+    "d1": "Nyújtott helyzetben dolgoztat (nyújtás).",
+    "n2": "EGYOLDALI",
+    "d2": "Stabilitás + egylábas munka.",
+    "n3": "CSÍPŐNYÚJTÁS",
+    "d3": "A farizom izolálása.",
+    "n4": "ABDUKCIÓ",
+    "d4": "A középső farizmot dolgoztatja, és több formát ad."
+   },
+   "sr": {
+    "h1": "Ne biraj 5 vežbi",
+    "h2": "Izaberi 5 FUNKCIJA",
+    "n0": "HIP THRUST",
+    "d0": "Radi gluteus u skraćenom položaju (maksimalna kontrakcija).",
+    "n1": "PREGIB U KUKOVIMA",
+    "d1": "Radi gluteus u izduženom položaju (istezanje).",
+    "n2": "UNILATERALNO",
+    "d2": "Stabilnost + rad na jednoj nozi.",
+    "n3": "EKSTENZIJA KUKA",
+    "d3": "Izolacija gluteusa.",
+    "n4": "ABDUKCIJA",
+    "d4": "Radi srednji gluteus i daje više oblika."
+   },
+   "it": {
+    "h1": "Non scegliere 5 esercizi",
+    "h2": "Scegli 5 FUNZIONI",
+    "n0": "HIP THRUST",
+    "d0": "Lavora il gluteo in posizione accorciata (massima contrazione).",
+    "n1": "HIP HINGE",
+    "d1": "Lavora il gluteo in posizione allungata (stretching).",
+    "n2": "UNILATERALE",
+    "d2": "Stabilità + lavoro su una gamba.",
+    "n3": "ESTENSIONE DELL’ANCA",
+    "d3": "Isolamento del gluteo.",
+    "n4": "ABDUZIONE",
+    "d4": "Lavora il medio gluteo e dà più forma."
+   },
+   "ro": {
+    "h1": "Nu alege 5 exerciții",
+    "h2": "Alege 5 FUNCȚII",
+    "n0": "HIP THRUST",
+    "d0": "Lucrează fesierul în poziție scurtată (contracție maximă).",
+    "n1": "HIP HINGE",
+    "d1": "Lucrează fesierul în poziție alungită (întindere).",
+    "n2": "UNILATERAL",
+    "d2": "Stabilitate + lucru pe un picior.",
+    "n3": "EXTENSIE DE ȘOLD",
+    "d3": "Izolarea fesierului.",
+    "n4": "ABDUCȚIE",
+    "d4": "Lucrează fesierul mijlociu și dă mai multă formă."
+   },
+   "pt-BR": {
+    "h1": "Não escolha 5 exercícios",
+    "h2": "Escolha 5 FUNÇÕES",
+    "n0": "ELEVAÇÃO PÉLVICA",
+    "d0": "Trabalha o glúteo em posição encurtada (contração máxima).",
+    "n1": "HIP HINGE",
+    "d1": "Trabalha o glúteo em posição alongada (alongamento).",
+    "n2": "UNILATERAL",
+    "d2": "Estabilidade + trabalho com uma perna.",
+    "n3": "EXTENSÃO DE QUADRIL",
+    "d3": "Isolamento do glúteo.",
+    "n4": "ABDUÇÃO",
+    "d4": "Trabalha o glúteo médio e dá mais formato."
+   }
+  },
+  {
+   "fond": "#000000",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708421242046401806/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      125,
+      244,
+      940,
+      78
+     ],
+     "taille": 52,
+     "police": "poppins_gras",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "i",
+     "type": "texte",
+     "box": [
+      125,
+      398,
+      945,
+      48
+     ],
+     "taille": 28,
+     "police": "poppins",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s0",
+     "type": "titre",
+     "box": [
+      125,
+      497,
+      900,
+      40
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "l0",
+     "type": "texte",
+     "box": [
+      203,
+      541,
+      867,
+      136
+     ],
+     "taille": 29,
+     "police": "poppins",
+     "espace": 0,
+     "pas": 1.53,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s1",
+     "type": "titre",
+     "box": [
+      125,
+      724,
+      900,
+      40
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      203,
+      768,
+      867,
+      181
+     ],
+     "taille": 29,
+     "police": "poppins",
+     "espace": 0,
+     "pas": 1.53,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s2",
+     "type": "titre",
+     "box": [
+      125,
+      996,
+      900,
+      40
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      203,
+      1038,
+      867,
+      181
+     ],
+     "taille": 29,
+     "police": "poppins",
+     "espace": 0,
+     "pas": 1.53,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s3",
+     "type": "titre",
+     "box": [
+      125,
+      1270,
+      900,
+      40
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      203,
+      1315,
+      867,
+      136
+     ],
+     "taille": 29,
+     "police": "poppins",
+     "espace": 0,
+     "pas": 1.53,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "s4",
+     "type": "titre",
+     "box": [
+      125,
+      1497,
+      900,
+      40
+     ],
+     "taille": 30,
+     "police": "roboto",
+     "espace": 0,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    },
+    {
+     "id": "l4",
+     "type": "texte",
+     "box": [
+      203,
+      1541,
+      867,
+      181
+     ],
+     "taille": 29,
+     "police": "poppins",
+     "espace": 0,
+     "pas": 1.53,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "Comment construire ta routine fessiers",
+    "i": "Choisis un exercice par fonction et progresse dessus",
+    "s0": "1- HIP THRUST",
+    "l0": "Hip thrust 2x6-8\nPont fessier 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- CHARNIÈRE DE HANCHE",
+    "l1": "Soulevé de terre roumain 2x3-6\nHyperextension 2x6-8\nGood morning 2x6-8\nPull through (poulie) 2x6-8",
+    "s2": "3- UNILATÉRAL",
+    "l2": "Fente bulgare 2x6-8 (chaque jambe)\nStep up 2x6-8 (chaque jambe)\nFente 2x6-8 (chaque jambe)\nSplit squat 2x6-8 (chaque jambe)",
+    "s3": "4- EXTENSION DE HANCHE",
+    "l3": "Kickback à la poulie 2x6-8\nKickback à la machine 2x6-8\nPull through (poulie) 2x6-8",
+    "s4": "5- ABDUCTION",
+    "l4": "Abduction à la machine 2x6-8\nAbduction à la poulie 2x6-8\nAbduction allongée sur le côté 2x6-8\nMarche latérale à l’élastique 2x6-8"
+   },
+   "en": {
+    "t": "How to build your glute routine",
+    "i": "Choose one exercise from each function and progress on it",
+    "s0": "1- HIP THRUST",
+    "l0": "Hip thrust 2x6-8\nGlute bridge 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- HIP HINGE",
+    "l1": "Romanian deadlift 2x3-6\nHyperextension 2x6-8\nGood morning 2x6-8\nPull through (cable) 2x6-8",
+    "s2": "3- UNILATERAL",
+    "l2": "Bulgarian split squat 2x6-8 (each leg)\nStep up 2x6-8 (each leg)\nLunge 2x6-8 (each leg)\nSplit squat 2x6-8 (each leg)",
+    "s3": "4- HIP EXTENSION",
+    "l3": "Cable glute kickback 2x6-8\nMachine kickback 2x6-8\nPull through (cable) 2x6-8",
+    "s4": "5- ABDUCTION",
+    "l4": "Machine abduction 2x6-8\nCable abduction 2x6-8\nSide-lying abduction 2x6-8\nLateral walk with band 2x6-8"
+   },
+   "hu": {
+    "t": "Így építsd fel a fenékedzésedet",
+    "i": "Válassz egy gyakorlatot minden funkcióból, és fejlődj benne",
+    "s0": "1- HIP THRUST",
+    "l0": "Hip thrust 2x6-8\nCsípőemelés 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- CSÍPŐBŐL HAJLÁS",
+    "l1": "Román felhúzás 2x3-6\nHiperextenzió 2x6-8\nGood morning 2x6-8\nPull through (kábel) 2x6-8",
+    "s2": "3- EGYOLDALI",
+    "l2": "Bolgár guggolás 2x6-8 (lábanként)\nFellépés 2x6-8 (lábanként)\nKitörés 2x6-8 (lábanként)\nSplit squat 2x6-8 (lábanként)",
+    "s3": "4- CSÍPŐNYÚJTÁS",
+    "l3": "Kábeles hátrarúgás 2x6-8\nGépes hátrarúgás 2x6-8\nPull through (kábel) 2x6-8",
+    "s4": "5- ABDUKCIÓ",
+    "l4": "Gépes abdukció 2x6-8\nKábeles abdukció 2x6-8\nOldalfekvéses abdukció 2x6-8\nOldalazás gumiszalaggal 2x6-8"
+   },
+   "sr": {
+    "t": "Kako da složiš svoj trening za gluteus",
+    "i": "Izaberi jednu vežbu iz svake funkcije i napreduj u njoj",
+    "s0": "1- HIP THRUST",
+    "l0": "Hip thrust 2x6-8\nGlute most 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- PREGIB U KUKOVIMA",
+    "l1": "Rumunsko mrtvo dizanje 2x3-6\nHiperekstenzija 2x6-8\nGood morning 2x6-8\nPull through (sajla) 2x6-8",
+    "s2": "3- UNILATERALNO",
+    "l2": "Bugarski čučanj 2x6-8 (svaka noga)\nStep up 2x6-8 (svaka noga)\nIskorak 2x6-8 (svaka noga)\nSplit čučanj 2x6-8 (svaka noga)",
+    "s3": "4- EKSTENZIJA KUKA",
+    "l3": "Kickback na sajli 2x6-8\nKickback na mašini 2x6-8\nPull through (sajla) 2x6-8",
+    "s4": "5- ABDUKCIJA",
+    "l4": "Abdukcija na mašini 2x6-8\nAbdukcija na sajli 2x6-8\nAbdukcija u bočnom ležanju 2x6-8\nBočni hod sa trakom 2x6-8"
+   },
+   "it": {
+    "t": "Come costruire la tua routine glutei",
+    "i": "Scegli un esercizio per ogni funzione e progredisci su quello",
+    "s0": "1- HIP THRUST",
+    "l0": "Hip thrust 2x6-8\nPonte glutei 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- HIP HINGE",
+    "l1": "Stacco rumeno 2x3-6\nIperestensione 2x6-8\nGood morning 2x6-8\nPull through (cavo) 2x6-8",
+    "s2": "3- UNILATERALE",
+    "l2": "Affondo bulgaro 2x6-8 (per gamba)\nStep up 2x6-8 (per gamba)\nAffondo 2x6-8 (per gamba)\nSplit squat 2x6-8 (per gamba)",
+    "s3": "4- ESTENSIONE DELL’ANCA",
+    "l3": "Kickback al cavo 2x6-8\nKickback alla macchina 2x6-8\nPull through (cavo) 2x6-8",
+    "s4": "5- ABDUZIONE",
+    "l4": "Abduzione alla macchina 2x6-8\nAbduzione al cavo 2x6-8\nAbduzione sdraiata sul fianco 2x6-8\nCamminata laterale con elastico 2x6-8"
+   },
+   "ro": {
+    "t": "Cum să-ți construiești rutina de fesieri",
+    "i": "Alege câte un exercițiu din fiecare funcție și progresează la el",
+    "s0": "1- HIP THRUST",
+    "l0": "Hip thrust 2x6-8\nPod fesier 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- HIP HINGE",
+    "l1": "Îndreptări românești 2x3-6\nHiperextensie 2x6-8\nGood morning 2x6-8\nPull through (cablu) 2x6-8",
+    "s2": "3- UNILATERAL",
+    "l2": "Fandare bulgărească 2x6-8 (fiecare picior)\nStep up 2x6-8 (fiecare picior)\nFandare 2x6-8 (fiecare picior)\nSplit squat 2x6-8 (fiecare picior)",
+    "s3": "4- EXTENSIE DE ȘOLD",
+    "l3": "Kickback la cablu 2x6-8\nKickback la aparat 2x6-8\nPull through (cablu) 2x6-8",
+    "s4": "5- ABDUCȚIE",
+    "l4": "Abducție la aparat 2x6-8\nAbducție la cablu 2x6-8\nAbducție culcat pe o parte 2x6-8\nMers lateral cu banda 2x6-8"
+   },
+   "pt-BR": {
+    "t": "Como montar seu treino de glúteo",
+    "i": "Escolha um exercício de cada função e evolua nele",
+    "s0": "1- ELEVAÇÃO PÉLVICA",
+    "l0": "Elevação pélvica 2x6-8\nPonte de glúteo 2x6-8\nFrog pump 2x6-8",
+    "s1": "2- HIP HINGE",
+    "l1": "Stiff 2x3-6\nHiperextensão 2x6-8\nGood morning 2x6-8\nPull through (polia) 2x6-8",
+    "s2": "3- UNILATERAL",
+    "l2": "Agachamento búlgaro 2x6-8 (cada perna)\nSubida no banco 2x6-8 (cada perna)\nAvanço 2x6-8 (cada perna)\nAfundo 2x6-8 (cada perna)",
+    "s3": "4- EXTENSÃO DE QUADRIL",
+    "l3": "Coice na polia 2x6-8\nCoice na máquina 2x6-8\nPull through (polia) 2x6-8",
+    "s4": "5- ABDUÇÃO",
+    "l4": "Abdução na máquina 2x6-8\nAbdução na polia 2x6-8\nAbdução deitada de lado 2x6-8\nCaminhada lateral com elástico 2x6-8"
+   }
+  }
+ ]
+}

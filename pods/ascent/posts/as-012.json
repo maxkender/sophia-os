@@ -1,0 +1,529 @@
+{
+ "id": "as-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+  "vues": 6276,
+  "publie_le": "2026-11-10",
+  "accroche": "Hemingway always quit writing mid-thought. Here's why."
+ },
+ "titre": {
+  "en": "Hemingway always quit writing mid-thought. Here’s why.",
+  "hu": "Hemingway mindig egy gondolat közepén állt le. Íme, miért.",
+  "sr": "Hemingvej je uvek stajao usred misli. Evo zašto.",
+  "it": "Hemingway si fermava sempre a metà pensiero. Ecco perché.",
+  "pt-BR": "Hemingway sempre parava no meio de uma ideia. Veja por quê.",
+  "el": "Ο Χέμινγουεϊ σταματούσε πάντα στη μέση μιας σκέψης. Να γιατί.",
+  "ro": "Hemingway se oprea mereu la jumătatea unui gând. Iată de ce."
+ },
+ "legendes": {
+  "en": "#hemingway #writing #literature #philosophy #darkacademiaaesthetic",
+  "hu": "#hemingway #írás #irodalom #filozófia #darkacademia",
+  "sr": "#hemingvej #pisanje #književnost #filozofija #darkacademia",
+  "it": "#hemingway #scrittura #letteratura #filosofia #darkacademia",
+  "pt-BR": "#hemingway #escrita #literatura #filosofia #darkacademia",
+  "el": "#χέμινγουεϊ #γράψιμο #λογοτεχνία #φιλοσοφία #darkacademia",
+  "ro": "#hemingway #scris #literatură #filozofie #darkacademia"
+ },
+ "musique": {
+  "titre": "False memory syndrome",
+  "url": "https://www.tiktok.com/music/false-memory-syndrome-7323713965485492226"
+ },
+ "notes": "Remake de « Hemingway always quit writing mid-thought. Here's why. » (6,3 k vues), 6 slides : sa couverture (statue d'Hemingway, titre blanc Instrument Serif 147 px, effacé par npm run fond ligne par ligne), puis 5 pages de son papier crème, gabarit « livre » : titre Instrument Serif 68,6 px justifié au-dessus de son ornement « ·—✳—· » (gardé à sa place), texte Crimson Text 34,8 px justifié dessous, encre brun-gris. « That's free thinking time » devient « That's thinking time » (le mot free est refusé par npm run livrer). La slide d'appli s'ajoute en 5e (après « An unfinished task keeps your brain working »), sur le papier de la slide 2 de « How to Deduce Like REACHER » (tout son texte effacé), avec son ornement repris de sa slide 2 (incrusté par multiplication), SANS LOGO : Sophia « Ten minutes is enough to start », Artura « One painting, then stop ».",
+ "images": {
+  "images/source/7706437738253290765/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 1
+  },
+  "images/source/7706437738253290765/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 2
+  },
+  "images/source/7706437738253290765/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 3
+  },
+  "images/source/7706437738253290765/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 4
+  },
+  "images/source/7706437738253290765/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 5
+  },
+  "images/source/7706437738253290765/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 6
+  },
+  "images/source/7675871346252942623/2.jpg": {
+   "source": "sa slide (papier de son post « How to Deduce Like REACHER », 4,5 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7675871346252942623",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706437738253290765/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      185,
+      388,
+      600,
+      152
+     ],
+     [
+      185,
+      522,
+      565,
+      152
+     ],
+     [
+      185,
+      656,
+      580,
+      152
+     ],
+     [
+      185,
+      790,
+      690,
+      152
+     ],
+     [
+      185,
+      925,
+      555,
+      145
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 193,
+    "y": 394,
+    "largeur": 860,
+    "approche": -3,
+    "taille": 147,
+    "tailleTitre": 147,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## Hemingway\nalways quit\nwriting\nmid-thought.\nHere’s why.",
+   "hu": "## Hemingway\nmindig egy\ngondolat\nközepén állt le.\nÍme, miért.",
+   "sr": "## Hemingvej je\nuvek stajao\nusred misli.\nEvo zašto.",
+   "it": "## Hemingway\nsi fermava\nsempre a metà\npensiero.\nEcco perché.",
+   "pt-BR": "## Hemingway\nsempre parava\nno meio de\numa ideia.\nVeja por quê.",
+   "el": "## Ο Χέμινγουεϊ\nσταματούσε\nπάντα στη\nμέση μιας\nσκέψης.\nΝα γιατί.",
+   "ro": "## Hemingway\nse oprea mereu\nla jumătatea\nunui gând.\nIată de ce.",
+   "fond": "images/fond/7706437738253290765/1.jpg"
+  },
+  {
+   "image": "images/source/7706437738253290765/2.jpg",
+   "efface": [
+    [
+     220,
+     343,
+     650,
+     344
+    ],
+    [
+     220,
+     738,
+     650,
+     254
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 343,
+    "bas": 650,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(72,63,51)",
+    "couleurTitre": "rgb(72,63,51)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 770,
+    "largeur": 619,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(73,65,52)",
+    "couleurTitre": "rgb(73,65,52)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 0.55,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## He stopped while he still knew what came next\n===\nHemingway had a simple rule: quit for the day while the writing is going well and you know what happens next. That way he never woke up to a blank page. He just sat down and picked up where he left off.",
+   "hu": "## Abbahagyta, amíg még tudta, mi jön\n===\nHemingwaynek egyszerű szabálya volt: akkor hagyd abba aznapra, amikor jól megy az írás, és tudod, mi következik. Így sosem üres lapra ébredt. Csak leült, és ott folytatta, ahol abbahagyta.",
+   "sr": "## Stao je dok je još znao šta sledi\n===\nHemingvej je imao jednostavno pravilo: prekini za taj dan dok pisanje dobro ide i znaš šta se dalje dešava. Tako se nikad nije budio pred praznom stranom. Samo bi seo i nastavio tamo gde je stao.",
+   "it": "## Si fermava quando sapeva ancora cosa veniva dopo\n===\nHemingway aveva una regola semplice: smettere per la giornata quando la scrittura va bene e sai cosa succede dopo. Così non si svegliava mai davanti a una pagina bianca. Si sedeva e riprendeva da dove si era fermato.",
+   "pt-BR": "## Ele parava quando ainda sabia o que vinha depois\n===\nHemingway tinha uma regra simples: parar por hoje enquanto a escrita vai bem e você sabe o que acontece a seguir. Assim ele nunca acordava diante de uma página em branco. Só se sentava e continuava de onde tinha parado.",
+   "el": "## Σταματούσε όσο ήξερε ακόμα τι ακολουθεί\n===\nΟ Χέμινγουεϊ είχε έναν απλό κανόνα: σταμάτα για σήμερα όσο το γράψιμο πάει καλά και ξέρεις τι γίνεται μετά. Έτσι δεν ξυπνούσε ποτέ μπροστά σε λευκή σελίδα. Απλώς καθόταν και συνέχιζε από εκεί που είχε μείνει.",
+   "ro": "## Se oprea cât încă știa ce urmează\n===\nHemingway avea o regulă simplă: te oprești pe ziua aceea cât scrisul merge bine și știi ce urmează. Așa nu se trezea niciodată în fața unei pagini goale. Doar se așeza și continua de unde rămăsese."
+  },
+  {
+   "image": "images/source/7706437738253290765/3.jpg",
+   "efface": [
+    [
+     220,
+     282,
+     650,
+     344
+    ],
+    [
+     220,
+     678,
+     650,
+     374
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 282,
+    "bas": 589,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(72,63,51)",
+    "couleurTitre": "rgb(72,63,51)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 709,
+    "largeur": 619,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(73,65,52)",
+    "couleurTitre": "rgb(73,65,52)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 0.55,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Psychology has a name for this\n===\nIn the 1920s, Kurt Lewin noticed something about a waiter in a Berlin café. The waiter could remember every unpaid order, then forgot them as soon as the bill was settled. His student Bluma Zeigarnik tested this in the lab and found people remembered interrupted tasks better than finished ones. It became known as the Zeigarnik effect.",
+   "hu": "## A pszichológiának neve is van erre\n===\nAz 1920-as években Kurt Lewin felfigyelt valamire egy berlini kávéház pincérénél. A pincér minden kifizetetlen rendelésre emlékezett, aztán elfelejtette őket, amint rendezték a számlát. Tanítványa, Bluma Zeigarnik laborban is kipróbálta, és azt találta, hogy az emberek jobban emlékeznek a félbeszakított feladatokra, mint a befejezettekre. Ez lett a Zeigarnik-hatás.",
+   "sr": "## Psihologija ima ime za ovo\n===\nDvadesetih godina prošlog veka Kurt Levin je primetio nešto kod konobara u jednom berlinskom kafeu. Konobar je pamtio svaku neplaćenu porudžbinu, a onda ih zaboravljao čim bi račun bio plaćen. Njegova studentkinja Bluma Zejgarnik proverila je to u laboratoriji i otkrila da ljudi bolje pamte prekinute zadatke nego završene. To je postalo poznato kao Zejgarnik efekat.",
+   "it": "## La psicologia ha un nome per questo\n===\nNegli anni Venti Kurt Lewin notò qualcosa in un cameriere di un caffè di Berlino. Il cameriere ricordava ogni ordinazione non pagata, poi la dimenticava appena il conto era saldato. La sua allieva Bluma Zeigarnik lo verificò in laboratorio e scoprì che le persone ricordavano i compiti interrotti meglio di quelli finiti. Divenne noto come effetto Zeigarnik.",
+   "pt-BR": "## A psicologia tem um nome para isso\n===\nNos anos 1920, Kurt Lewin reparou numa coisa sobre um garçom de um café de Berlim. O garçom lembrava de cada pedido não pago e esquecia todos assim que a conta era fechada. Sua aluna Bluma Zeigarnik testou isso em laboratório e descobriu que as pessoas lembravam mais das tarefas interrompidas do que das concluídas. Isso ficou conhecido como efeito Zeigarnik.",
+   "el": "## Η ψυχολογία έχει όνομα γι’ αυτό\n===\nΤη δεκαετία του 1920 ο Κουρτ Λέβιν πρόσεξε κάτι σε έναν σερβιτόρο ενός καφέ στο Βερολίνο. Ο σερβιτόρος θυμόταν κάθε απλήρωτη παραγγελία και την ξεχνούσε μόλις εξοφλούνταν ο λογαριασμός. Η μαθήτριά του Μπλούμα Ζεϊγκάρνικ το δοκίμασε στο εργαστήριο και βρήκε ότι οι άνθρωποι θυμούνταν καλύτερα τις διακοπτόμενες εργασίες από τις ολοκληρωμένες. Έγινε γνωστό ως φαινόμενο Ζεϊγκάρνικ.",
+   "ro": "## Psihologia are un nume pentru asta\n===\nÎn anii 1920, Kurt Lewin a observat ceva la un chelner dintr-o cafenea din Berlin. Chelnerul ținea minte fiecare comandă neplătită, apoi le uita imediat ce nota era achitată. Studenta lui, Bluma Zeigarnik, a testat asta în laborator și a descoperit că oamenii își aminteau mai bine sarcinile întrerupte decât pe cele terminate. A devenit cunoscut drept efectul Zeigarnik."
+  },
+  {
+   "image": "images/source/7706437738253290765/4.jpg",
+   "efface": [
+    [
+     220,
+     322,
+     650,
+     344
+    ],
+    [
+     220,
+     719,
+     650,
+     292
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 322,
+    "bas": 629,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(72,63,51)",
+    "couleurTitre": "rgb(72,63,51)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 749,
+    "largeur": 619,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(73,65,52)",
+    "couleurTitre": "rgb(73,65,52)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 0.55,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## An unfinished task keeps your brain working\n===\nOnce something is done, your mind lets it go. Leave it open and part of you keeps chewing on it, on walks, in the shower, while you're falling asleep. That's thinking time you'd lose by tying everything up neatly.",
+   "hu": "## A befejezetlen feladat dolgoztatja az agyad\n===\nHa valami kész, az elméd elengedi. Ha nyitva hagyod, egy részed tovább rágódik rajta, sétán, zuhany alatt, elalvás közben. Ezt a gondolkodási időt veszítenéd el, ha mindent szépen lezárnál.",
+   "sr": "## Nezavršen zadatak tera mozak da radi\n===\nKad je nešto gotovo, um to pušta. Ostavi ga otvorenim i deo tebe nastavlja da ga vrti, u šetnji, pod tušem, dok toneš u san. To je vreme za razmišljanje koje bi izgubio da sve uredno zaokružiš.",
+   "it": "## Un compito incompiuto fa lavorare il cervello\n===\nQuando una cosa è finita, la mente la lascia andare. Lasciala aperta e una parte di te continua a rimuginarci, a passeggio, sotto la doccia, mentre ti addormenti. È tempo per pensare che perderesti chiudendo tutto per bene.",
+   "pt-BR": "## Uma tarefa inacabada mantém o cérebro trabalhando\n===\nQuando algo termina, a mente deixa para lá. Deixe em aberto e uma parte de você continua remoendo, na caminhada, no banho, enquanto você pega no sono. É tempo de pensar que você perderia fechando tudo certinho.",
+   "el": "## Μια ημιτελής εργασία κρατά τον εγκέφαλο σε λειτουργία\n===\nΜόλις κάτι τελειώσει, το μυαλό σου το αφήνει. Άφησέ το ανοιχτό και ένα κομμάτι σου συνεχίζει να το σκέφτεται, στη βόλτα, στο ντους, την ώρα που σε παίρνει ο ύπνος. Είναι χρόνος σκέψης που θα έχανες αν τα έκλεινες όλα τακτοποιημένα.",
+   "ro": "## O sarcină neterminată îți ține creierul la lucru\n===\nCând ceva e gata, mintea îl lasă să plece. Lasă-l deschis și o parte din tine continuă să-l rumege, la plimbare, la duș, în timp ce adormi. E timp de gândire pe care l-ai pierde dacă ai închide totul frumos."
+  },
+  {
+   "image": "images/source/7675871346252942623/2.jpg",
+   "efface": [
+    [
+     190,
+     440,
+     720,
+     560
+    ]
+   ],
+   "bord": 2,
+   "teinte": [
+    242,
+    234,
+    222
+   ],
+   "incruste": [
+    {
+     "image": "images/source/7706437738253290765/2.jpg",
+     "zone": [
+      222,
+      686,
+      162,
+      32
+     ],
+     "vers": [
+      222,
+      665
+     ]
+    }
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 450,
+    "bas": 629,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(72,63,51)",
+    "couleurTitre": "rgb(72,63,51)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 749,
+    "largeur": 619,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(73,65,52)",
+    "couleurTitre": "rgb(73,65,52)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 0.55,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## One painting, then stop\n===\nThe same trick works for curiosity: stop while you still want more. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Egy festmény, aztán állj meg\n===\nUgyanez a trükk a kíváncsiságnál is működik: akkor állj meg, amikor még többet akarsz. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Jedna slika, pa stani\n===\nIsti trik radi i za radoznalost: stani dok još želiš više. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## Un quadro, poi fermati\n===\nLo stesso trucco funziona per la curiosità: fermati quando ne vuoi ancora. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## Uma pintura, e pare\n===\nO mesmo truque funciona para a curiosidade: pare enquanto ainda quer mais. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Ένας πίνακας, και σταμάτα\n===\nΤο ίδιο κόλπο πιάνει και με την περιέργεια: σταμάτα όσο θέλεις ακόμα. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Un tablou, apoi te oprești\n===\nAcelași truc merge și cu curiozitatea: oprește-te cât încă vrei mai mult. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## Ten minutes is enough to start\n===\nMomentum is easier to keep than to build. I keep a small daily habit going with the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Tíz perc elég a kezdéshez\n===\nA lendületet könnyebb megtartani, mint felépíteni. Egy kis napi szokást a Sophia appal tartok életben: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Deset minuta je dovoljno za početak\n===\nZamah je lakše održati nego izgraditi. Malu dnevnu naviku održavam uz aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Dieci minuti bastano per cominciare\n===\nLo slancio è più facile da mantenere che da costruire. Tengo viva una piccola abitudine quotidiana con l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Dez minutos bastam para começar\n===\nÉ mais fácil manter o embalo do que criá-lo. Mantenho um pequeno hábito diário com o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Δέκα λεπτά φτάνουν για να ξεκινήσεις\n===\nΗ φόρα διατηρείται πιο εύκολα απ’ ό,τι χτίζεται. Κρατάω μια μικρή καθημερινή συνήθεια με την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Zece minute sunt de ajuns ca să începi\n===\nElanul e mai ușor de păstrat decât de construit. Țin vie o mică obișnuință zilnică cu aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7706437738253290765/5.jpg",
+   "efface": [
+    [
+     220,
+     369,
+     650,
+     252
+    ],
+    [
+     220,
+     673,
+     650,
+     286
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 369,
+    "bas": 584,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(72,63,51)",
+    "couleurTitre": "rgb(72,63,51)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 704,
+    "largeur": 619,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(73,65,52)",
+    "couleurTitre": "rgb(73,65,52)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 0.55,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## How to use it\n===\nEnd your study session halfway through a problem. Leave the last paragraph of your essay unwritten. Jot one line about what comes next so you know exactly where to start. Tomorrow, getting going takes seconds instead of half an hour.",
+   "hu": "## Hogyan használd\n===\nA tanulást egy feladat közepén hagyd abba. Az esszéd utolsó bekezdését hagyd megíratlanul. Írj fel egy sort arról, mi jön ezután, hogy pontosan tudd, hol kezdd. Másnap másodpercek alatt belejössz, nem fél óra alatt.",
+   "sr": "## Kako to da iskoristiš\n===\nZavrši učenje na pola zadatka. Ostavi poslednji pasus eseja nenapisanim. Zapiši jedan red o tome šta sledi, da tačno znaš odakle da kreneš. Sutra ti za početak trebaju sekunde umesto pola sata.",
+   "it": "## Come usarlo\n===\nChiudi la sessione di studio a metà di un problema. Lascia non scritto l’ultimo paragrafo del tuo saggio. Annota una riga su cosa viene dopo, così sai esattamente da dove ripartire. Domani per iniziare ti bastano secondi, non mezz’ora.",
+   "pt-BR": "## Como usar\n===\nTermine a sessão de estudo no meio de um problema. Deixe o último parágrafo da redação por escrever. Anote uma linha sobre o que vem depois para saber exatamente por onde começar. Amanhã, engrenar leva segundos em vez de meia hora.",
+   "el": "## Πώς να το χρησιμοποιήσεις\n===\nΣταμάτα το διάβασμα στη μέση μιας άσκησης. Άφησε άγραφη την τελευταία παράγραφο της εργασίας σου. Σημείωσε μία γραμμή για το τι ακολουθεί, ώστε να ξέρεις ακριβώς από πού να ξεκινήσεις. Αύριο θα ξεκινήσεις σε δευτερόλεπτα αντί για μισή ώρα.",
+   "ro": "## Cum să-l folosești\n===\nOprește sesiunea de studiu la jumătatea unei probleme. Lasă nescris ultimul paragraf al eseului. Notează un rând despre ce urmează, ca să știi exact de unde să începi. Mâine, ca să pornești îți trebuie câteva secunde, nu o jumătate de oră."
+  },
+  {
+   "image": "images/source/7706437738253290765/6.jpg",
+   "efface": [
+    [
+     220,
+     323,
+     650,
+     343
+    ],
+    [
+     220,
+     719,
+     650,
+     293
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 323,
+    "bas": 629,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(72,63,51)",
+    "couleurTitre": "rgb(72,63,51)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 749,
+    "largeur": 619,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(73,65,52)",
+    "couleurTitre": "rgb(73,65,52)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 0.55,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Don't leave everything open\n===\nToo many loose ends turn into background anxiety. One study found that just writing a specific plan for an unfinished task was enough to stop it nagging at you. So keep one loop open on purpose, and give everything else a plan.",
+   "hu": "## Ne hagyj mindent nyitva\n===\nA túl sok elvarratlan szál háttérszorongássá válik. Egy kutatás szerint már az is elég volt, ha a befejezetlen feladathoz konkrét tervet írtak, hogy ne nyugtalanítson tovább. Tarts tehát nyitva szándékosan egy szálat, minden másnak pedig adj tervet.",
+   "sr": "## Ne ostavljaj sve otvoreno\n===\nPreviše nedovršenih stvari pretvara se u tihu anksioznost. Jedno istraživanje je pokazalo da je dovoljno napisati konkretan plan za nezavršen zadatak da prestane da te muči. Zato namerno ostavi jednu stvar otvorenu, a za sve ostalo napravi plan.",
+   "it": "## Non lasciare tutto aperto\n===\nTroppe questioni in sospeso diventano un’ansia di sottofondo. Uno studio ha scoperto che bastava scrivere un piano preciso per un compito incompiuto perché smettesse di tormentarti. Quindi tieni aperta di proposito una sola cosa, e dai un piano a tutto il resto.",
+   "pt-BR": "## Não deixe tudo em aberto\n===\nPontas soltas demais viram uma ansiedade de fundo. Um estudo descobriu que só escrever um plano específico para uma tarefa inacabada já bastava para ela parar de incomodar. Então deixe uma coisa em aberto de propósito e dê um plano a todo o resto.",
+   "el": "## Μην αφήνεις τα πάντα ανοιχτά\n===\nΠάρα πολλές εκκρεμότητες γίνονται άγχος στο παρασκήνιο. Μια μελέτη βρήκε ότι αρκούσε να γράψεις ένα συγκεκριμένο σχέδιο για μια ημιτελή εργασία για να σταματήσει να σε τρώει. Κράτα λοιπόν σκόπιμα ανοιχτό ένα μόνο πράγμα και δώσε σε όλα τα άλλα ένα σχέδιο.",
+   "ro": "## Nu lăsa totul deschis\n===\nPrea multe lucruri neterminate se transformă într-o anxietate de fond. Un studiu a arătat că era suficient să scrii un plan concret pentru o sarcină neterminată ca să nu te mai rodă. Așa că lasă intenționat un singur lucru deschis și dă-le tuturor celorlalte un plan."
+  }
+ ]
+}

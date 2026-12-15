@@ -1,6 +1,7 @@
 // Usage :
 //   npm run image -- <nom> "<la scène, en anglais>" [--n 2]     une photo de loisir (4:3)
 //   npm run image -- <nom> "<la vue, en anglais>" --scan        une image de cerveau pour la couverture
+//   npm run image -- <nom> "<la scène, en anglais>" --clipart    une illustration à plat sur fond blanc (gabarit « carte »)
 //
 // Une image neuve avec Seedream v4 sur fal (0,03 $ l'image). La clé vient de
 // l'environnement (FAL_API) et ne s'affiche jamais. Réencodée sans
@@ -26,10 +27,13 @@ if (!nom || !scene || !/^[a-z0-9-]{2,50}$/.test(nom)) throw new Error('usage : i
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const n = Math.min(Math.max(Number(opt("--n") ?? 1) || 1, 1), 4);
 const scan = args.includes("--scan");
-const prompt = scan
+const clipart = args.includes("--clipart");
+const prompt = clipart
+  ? `${scene}. Flat cute illustration in the style of simple Japanese clip art (irasutoya), soft pastel colours, clean outlines, isolated on a pure white background, centered, no shadow. No text, no letters, no watermark.`
+  : scan
   ? `${scene}. Medical MRI brain scan images on a pure black background, grayscale anatomy with a few bright orange and yellow activation spots, clinical research figure style. No text, no letters, no labels, no watermark.`
   : `${scene}. Candid realistic photo, natural light, slightly soft, like a stock photo for a blog. No visible faces in close-up, no text, no letters, no brand logo, no watermark.`;
-const taille = { width: 1600, height: 1200 };
+const taille = clipart ? { width: 1280, height: 1280 } : { width: 1600, height: 1200 };
 
 const cle = process.env.FAL_API;
 if (!cle) throw new Error("FAL_API manquant dans l'environnement");

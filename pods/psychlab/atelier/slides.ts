@@ -49,6 +49,8 @@ export type Zone = {
   taille?: number;
   /** `texte` : « haut » pose la première ligne en haut de la zone ; sinon le bloc est centré (comme chez lui). */
   ancre?: "haut" | "centre";
+  /** Couleur du texte (ex. un texte sombre sur une carte claire) ; sinon celle du type. */
+  couleur?: string;
 };
 export type Slide = {
   image: string;
@@ -255,7 +257,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const pasL = r.taille * st.pas;
     const bloc = (r.lignes.length - 1) * pasL + r.taille;
     const base0 = (z.ancre === "haut" ? y : y + (h - bloc) / 2) + r.taille * 0.78;
-    ctx.fillStyle = st.couleur;
+    ctx.fillStyle = z.couleur ?? st.couleur;
     for (const [i, ln] of r.lignes.entries()) {
       const w = ctx.measureText(ln).width;
       ctx.fillText(ln, x + (l - w) / 2, base0 + i * pasL);

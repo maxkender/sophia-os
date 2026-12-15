@@ -1,0 +1,420 @@
+{
+ "id": "ps-037",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+  "vues": 507900,
+  "publie_le": "2025-10-16",
+  "accroche": "psychology videos to watch instead of doomscrolling"
+ },
+ "titre": {
+  "en": "psychology topics to explore instead of doomscrolling",
+  "hu": "pszichológiai témák görgetés helyett",
+  "sr": "teme iz psihologije umesto skrolovanja",
+  "it": "temi di psicologia invece di scrollare",
+  "ro": "teme de psihologie în loc să dai scroll",
+  "pt-BR": "temas de psicologia em vez de rolar o feed",
+  "tr": "kaydırmak yerine psikoloji konuları"
+ },
+ "legendes": {
+  "en": "which one are you starting with?\n\n#psychology #psychologystudent #mentalhealth",
+  "hu": "melyikkel kezded?\n\n#pszichológia #pszichológushallgató #mentálisegészség",
+  "sr": "od koje ćeš početi?\n\n#psihologija #studentpsihologije #mentalnozdravlje",
+  "it": "da quale inizi?\n\n#psicologia #studentedipsicologia #salutementale",
+  "ro": "cu care începi?\n\n#psihologie #studentlapsihologie #sanatatemintala",
+  "pt-BR": "por qual você vai começar?\n\n#psicologia #estudantedepsicologia #saudemental",
+  "tr": "hangisiyle başlıyorsun?\n\n#psikoloji #psikolojiöğrencisi #ruhsağlığı"
+ },
+ "musique": {
+  "titre": "Dove Doll ver. (sa musique)",
+  "url": "https://www.tiktok.com/music/dove-doll-ver-7394979456869501742"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7561848911275494678/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 2
+  },
+  "images/fond/carte-16oct-2.jpg": {
+   "source": "sa slide (@psychlab0), sa miniature YouTube recouverte d'une carte unie (sans IA)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 2
+  },
+  "images/source/7561848911275494678/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 3
+  },
+  "images/fond/carte-16oct-3.jpg": {
+   "source": "sa slide (@psychlab0), sa miniature YouTube recouverte d'une carte unie (sans IA)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 3
+  },
+  "images/source/7561848911275494678/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 4
+  },
+  "images/fond/carte-16oct-4.jpg": {
+   "source": "sa slide (@psychlab0), sa miniature YouTube recouverte d'une carte unie (sans IA)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 4
+  },
+  "images/source/7561848911275494678/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 5
+  },
+  "images/fond/carte-16oct-5.jpg": {
+   "source": "sa slide (@psychlab0), sa miniature YouTube recouverte d'une carte unie (sans IA)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7561848911275494678",
+   "slide": 5
+  }
+ },
+ "notes": "Remake de son post du 16/10 (507,9 k vues), refait depuis la règle du 14/12 (rien ne s'écarte). Ses slides au pixel près : sa couverture (même collage que celle du 13/10, son texte réécrit sur son fond propre) et ses quatre étagères. Ses quatre miniatures YouTube enfreignent nos règles (une autre appli, des chaînes, ses vidéos) : chacune est recouverte d'une carte unie, sans IA, qui porte un des nôtres (un sujet de psychologie, titre et une phrase). L'accroche devient « psychology topics to explore instead of doomscrolling ». La 3e carte est la slide Sophia (son LOGO, la phrase vraie), 4e sur 5 comme chez lui. « Stop explaining yourself » laisse sa place à la slide Sophia. Aucune célébrité (ses miniatures de Jung disparaissent), aucun chiffre en Cormorant.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology topics to explore\ninstead of doomscrolling"
+   },
+   "hu": {
+    "c": "pszichológiai témák\ngörgetés helyett"
+   },
+   "sr": {
+    "c": "teme iz psihologije\numesto skrolovanja"
+   },
+   "it": {
+    "c": "temi di psicologia\ninvece di scrollare"
+   },
+   "ro": {
+    "c": "teme de psihologie\nîn loc să dai scroll"
+   },
+   "pt-BR": {
+    "c": "temas de psicologia\nem vez de rolar o feed"
+   },
+   "tr": {
+    "c": "kaydırmak yerine\npsikoloji konuları"
+   }
+  },
+  {
+   "image": "images/source/7561848911275494678/2.jpg",
+   "fond": "images/fond/carte-16oct-2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      150,
+      650,
+      780,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      215,
+      800,
+      650,
+      140
+     ],
+     "taille": 52,
+     "couleur": "rgb(52,38,30)"
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      215,
+      955,
+      650,
+      260
+     ],
+     "taille": 42,
+     "ancre": "haut",
+     "couleur": "rgb(52,38,30)"
+    }
+   ],
+   "en": {
+    "t": "why we overthink",
+    "d": "what rumination is, and simple ways to step out of the loop"
+   },
+   "hu": {
+    "t": "miért agyalunk túl",
+    "d": "mi az a rágódás, és hogyan léphetsz ki egyszerűen a körből"
+   },
+   "sr": {
+    "t": "zašto previše razmišljamo",
+    "d": "šta je vrtenje istih misli i kako jednostavno izaći iz tog kruga"
+   },
+   "it": {
+    "t": "perché pensiamo troppo",
+    "d": "cos'è la ruminazione e qualche modo semplice per uscire dal circolo"
+   },
+   "ro": {
+    "t": "de ce gândim prea mult",
+    "d": "ce este ruminația și câteva moduri simple de a ieși din cerc"
+   },
+   "pt-BR": {
+    "t": "por que pensamos demais",
+    "d": "o que é ruminação e jeitos simples de sair desse ciclo"
+   },
+   "tr": {
+    "t": "neden fazla düşünürüz",
+    "d": "aynı düşünceleri evirip çevirmek nedir ve bu döngüden çıkmanın basit yolları"
+   }
+  },
+  {
+   "image": "images/source/7561848911275494678/3.jpg",
+   "fond": "images/fond/carte-16oct-3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      150,
+      650,
+      780,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      215,
+      800,
+      650,
+      140
+     ],
+     "taille": 52,
+     "couleur": "rgb(52,38,30)"
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      215,
+      955,
+      650,
+      260
+     ],
+     "taille": 42,
+     "ancre": "haut",
+     "couleur": "rgb(52,38,30)"
+    }
+   ],
+   "en": {
+    "t": "what endless scrolling does to your focus",
+    "d": "why short videos make long tasks feel harder, and how to rebuild your attention"
+   },
+   "hu": {
+    "t": "mit tesz a végtelen görgetés a figyelmeddel",
+    "d": "miért tűnnek nehezebbnek a hosszú feladatok a rövid videók után, és hogyan építsd újra a figyelmed"
+   },
+   "sr": {
+    "t": "šta beskonačno skrolovanje radi tvojoj pažnji",
+    "d": "zašto posle kratkih videa dugi zadaci deluju teže i kako da povratiš pažnju"
+   },
+   "it": {
+    "t": "cosa fa lo scroll infinito alla tua concentrazione",
+    "d": "perché dopo i video brevi i compiti lunghi sembrano più pesanti, e come ricostruire l'attenzione"
+   },
+   "ro": {
+    "t": "ce face scrollul fără sfârșit concentrării tale",
+    "d": "de ce, după clipuri scurte, sarcinile lungi par mai grele și cum îți refaci atenția"
+   },
+   "pt-BR": {
+    "t": "o que a rolagem infinita faz com o seu foco",
+    "d": "por que tarefas longas parecem mais difíceis depois de vídeos curtos, e como reconstruir a atenção"
+   },
+   "tr": {
+    "t": "sonsuz kaydırma odağına ne yapar",
+    "d": "kısa videolardan sonra uzun işler neden daha zor gelir ve dikkatini nasıl yeniden kurarsın"
+   }
+  },
+  {
+   "image": "images/source/7561848911275494678/4.jpg",
+   "fond": "images/fond/carte-16oct-4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      150,
+      650,
+      780,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      480,
+      745,
+      120,
+      120
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      215,
+      885,
+      650,
+      70
+     ],
+     "taille": 44,
+     "couleur": "rgb(52,38,30)"
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      215,
+      970,
+      650,
+      260
+     ],
+     "taille": 37,
+     "ancre": "haut",
+     "couleur": "rgb(52,38,30)"
+    }
+   ],
+   "en": {
+    "t": "learn something real instead",
+    "d": "I use the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "tanulj inkább valami igazit",
+    "d": "A Sophia alkalmazást használom: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "nauči radije nešto pravo",
+    "d": "Koristim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara qualcosa di vero",
+    "d": "Uso l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață ceva adevărat",
+    "d": "Folosesc aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda algo de verdade",
+    "d": "Eu uso o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "bunun yerine gerçek bir şey öğren",
+    "d": "Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7561848911275494678/5.jpg",
+   "fond": "images/fond/carte-16oct-5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      150,
+      650,
+      780,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      215,
+      800,
+      650,
+      140
+     ],
+     "taille": 52,
+     "couleur": "rgb(52,38,30)"
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      215,
+      955,
+      650,
+      260
+     ],
+     "taille": 42,
+     "ancre": "haut",
+     "couleur": "rgb(52,38,30)"
+    }
+   ],
+   "en": {
+    "t": "famous psychology experiments",
+    "d": "the stories behind the studies on obedience, conformity and self-control"
+   },
+   "hu": {
+    "t": "híres pszichológiai kísérletek",
+    "d": "az engedelmességről, a konformitásról és az önuralomról szóló kutatások története"
+   },
+   "sr": {
+    "t": "čuveni psihološki eksperimenti",
+    "d": "priče iza istraživanja o poslušnosti, konformizmu i samokontroli"
+   },
+   "it": {
+    "t": "famosi esperimenti di psicologia",
+    "d": "le storie dietro gli studi su obbedienza, conformismo e autocontrollo"
+   },
+   "ro": {
+    "t": "experimente celebre din psihologie",
+    "d": "poveștile din spatele studiilor despre ascultare, conformism și autocontrol"
+   },
+   "pt-BR": {
+    "t": "experimentos famosos da psicologia",
+    "d": "as histórias por trás dos estudos sobre obediência, conformidade e autocontrole"
+   },
+   "tr": {
+    "t": "ünlü psikoloji deneyleri",
+    "d": "itaat, uyma davranışı ve öz denetim üzerine yapılan çalışmaların hikâyeleri"
+   }
+  }
+ ]
+}

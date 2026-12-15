@@ -38,7 +38,7 @@ def masque_de(s):
         morceau = img[y : y + h, x : x + l].astype(np.int32)
         if len(z) > 4:
             # Sur une chambre (fond qui n'est pas uni) : seulement les pixels de SES couleurs de texte
-            # (« noir », « corail », « vert », joints par +), leur ombre prise par l'élargissement.
+            # (« noir », « corail », « vert », « blanc », joints par +), leur ombre prise par l'élargissement.
             b, g, r = morceau[..., 0], morceau[..., 1], morceau[..., 2]
             sel = np.zeros(morceau.shape[:2], bool)
             for c in z[4].split("+"):
@@ -47,7 +47,9 @@ def masque_de(s):
                 elif c == "corail":
                     sel |= (r > 190) & (r - g > 70) & (r - b > 90)
                 elif c == "vert":
-                    sel |= (g > 140) & (g - r > 60)
+                    sel |= (g > 140) & (g - r > 60) & (g - b > 40)
+                elif c == "blanc":
+                    sel |= (r > 225) & (g > 225) & (b > 225)
                 elif c == "ombre":
                     # son ombre portée, semi-transparente : nettement plus sombre que son mur
                     sel |= (r + g + b) < 360

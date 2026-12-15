@@ -1,0 +1,541 @@
+{
+ "id": "ps-038",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7628666343092391190",
+  "vues": 29000,
+  "publie_le": "2026-04-14",
+  "accroche": "things to learn instead of scrolling"
+ },
+ "titre": {
+  "en": "things to learn instead of scrolling",
+  "hu": "mit tanulj meg görgetés helyett",
+  "sr": "šta da naučiš umesto skrolovanja",
+  "it": "cose da imparare invece di scrollare",
+  "ro": "lucruri de învățat în loc să dai scroll",
+  "pt-BR": "coisas para aprender em vez de rolar o feed",
+  "tr": "kaydırmak yerine öğrenebileceğin şeyler"
+ },
+ "legendes": {
+  "en": "part two, which one are you learning first?\n\n#thingstolearn #selfeducation #hobbies",
+  "hu": "második rész: melyiket tanulod meg először?\n\n#tanulnivalók #önképzés #hobbi",
+  "sr": "drugi deo: šta ćeš prvo naučiti?\n\n#stvarizaučenje #samoobrazovanje #hobi",
+  "it": "seconda parte: quale impari per prima?\n\n#cosedaimparare #cultura #hobby",
+  "ro": "partea a doua: pe care o înveți primul?\n\n#lucruridebinvatat #educatie #hobby",
+  "pt-BR": "parte dois: qual você vai aprender primeiro?\n\n#coisasparaaprender #autodidata #hobbies",
+  "tr": "ikinci bölüm: ilk hangisini öğreneceksin?\n\n#öğrenilecekler #kendinigeliştir #hobi"
+ },
+ "musique": {
+  "titre": "The Rivers Of Belief (sa musique)",
+  "url": "https://www.tiktok.com/music/the-rivers-of-belief-extended-version-6929003464760494081"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7570296051882593558/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7560793699752348950/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « things to learn instead of scrolling » (29 k vues, 14/4/2026). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses sept idées ; « random facts about your favourite authors/directors » devient la slide Sophia (la vie des écrivains), au milieu, 5e sur 8 ; « herbal medicine » devient « herbal teas » (aucune promesse de santé). Sa couverture du 8/11, ses vieux livres du 2/10 et du 13/10, son salon baroque, sa rue sous la pluie (enseignes floutées). Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "things to learn\ninstead of scrolling"
+   },
+   "hu": {
+    "c": "mit tanulj meg\ngörgetés helyett"
+   },
+   "sr": {
+    "c": "šta da naučiš\numesto skrolovanja"
+   },
+   "it": {
+    "c": "cose da imparare\ninvece di scrollare"
+   },
+   "ro": {
+    "c": "lucruri de învățat\nîn loc să dai scroll"
+   },
+   "pt-BR": {
+    "c": "coisas para aprender\nem vez de rolar o feed"
+   },
+   "tr": {
+    "c": "kaydırmak yerine\nöğrenebileceğin şeyler"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "the lyrics to your favourite album"
+   },
+   "hu": {
+    "d": "a kedvenc albumod dalszövegei"
+   },
+   "sr": {
+    "d": "tekstovi tvog omiljenog albuma"
+   },
+   "it": {
+    "d": "i testi del tuo album preferito"
+   },
+   "ro": {
+    "d": "versurile albumului tău preferat"
+   },
+   "pt-BR": {
+    "d": "as letras do seu álbum favorito"
+   },
+   "tr": {
+    "d": "en sevdiğin albümün şarkı sözleri"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "making a perfect cup of coffee"
+   },
+   "hu": {
+    "d": "hogyan főzz tökéletes kávét"
+   },
+   "sr": {
+    "d": "kako da skuvaš savršenu šolju kafe"
+   },
+   "it": {
+    "d": "preparare una tazza di caffè perfetta"
+   },
+   "ro": {
+    "d": "cum să faci o cafea perfectă"
+   },
+   "pt-BR": {
+    "d": "fazer uma xícara de café perfeita"
+   },
+   "tr": {
+    "d": "mükemmel bir fincan kahve yapmak"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/2.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "altering clothes"
+   },
+   "hu": {
+    "d": "ruhák átalakítása"
+   },
+   "sr": {
+    "d": "prepravljanje odeće"
+   },
+   "it": {
+    "d": "modificare i vestiti"
+   },
+   "ro": {
+    "d": "să-ți ajustezi hainele"
+   },
+   "pt-BR": {
+    "d": "ajustar as próprias roupas"
+   },
+   "tr": {
+    "d": "kıyafetleri tadil etmek"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "the lives of your favourite writers",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "a kedvenc íróid élete",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "životi tvojih omiljenih pisaca",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "la vita dei tuoi scrittori preferiti",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "viețile scriitorilor tăi preferați",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "a vida dos seus escritores favoritos",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "en sevdiğin yazarların hayatları",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "cursive writing"
+   },
+   "hu": {
+    "d": "folyóírás"
+   },
+   "sr": {
+    "d": "pisanje rukopisnim slovima"
+   },
+   "it": {
+    "d": "la scrittura in corsivo"
+   },
+   "ro": {
+    "d": "scrisul de mână legat"
+   },
+   "pt-BR": {
+    "d": "letra cursiva"
+   },
+   "tr": {
+    "d": "bitişik el yazısı"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "herbal teas, and what each plant is"
+   },
+   "hu": {
+    "d": "gyógyteák, és hogy melyik növény micsoda"
+   },
+   "sr": {
+    "d": "biljni čajevi i šta je koja biljka"
+   },
+   "it": {
+    "d": "le tisane, e cosa sia ogni pianta"
+   },
+   "ro": {
+    "d": "ceaiurile din plante și ce e fiecare plantă"
+   },
+   "pt-BR": {
+    "d": "chás de ervas e o que é cada planta"
+   },
+   "tr": {
+    "d": "bitki çayları ve her bitkinin ne olduğu"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "cutting your own hair"
+   },
+   "hu": {
+    "d": "a saját hajad levágása"
+   },
+   "sr": {
+    "d": "kako da sama sebi podšišaš kosu"
+   },
+   "it": {
+    "d": "tagliarti i capelli da sola"
+   },
+   "ro": {
+    "d": "să-ți tai singură părul"
+   },
+   "pt-BR": {
+    "d": "cortar o próprio cabelo"
+   },
+   "tr": {
+    "d": "kendi saçını kesmek"
+   }
+  }
+ ]
+}

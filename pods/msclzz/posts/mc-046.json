@@ -15,7 +15,10 @@
   "es-419": "Cómo hacer que cualquiera sienta que te conoce de toda la vida",
   "pl": "Jak sprawić, żeby każdy czuł, że znacie się od zawsze",
   "cs": "Jak zařídit, aby měl kdokoli pocit, že tě zná odjakživa",
-  "tr": "Herkesin Seni Yıllardır Tanıdığını Hissetmesini Nasıl Sağlarsın"
+  "tr": "Herkesin Seni Yıllardır Tanıdığını Hissetmesini Nasıl Sağlarsın",
+  "hu": "Hogyan érezze bárki úgy, hogy ezer éve ismer",
+  "sr": "Kako učiniti da bilo ko oseća da te poznaje oduvek",
+  "el": "Πώς να κάνεις οποιονδήποτε να νιώθει ότι σε ξέρει από πάντα"
  },
  "legendes": {
   "en": "Familiarity isn't about time. It's about tempo, memory and a nickname.\n\n#psychology #friendship #socialskills #connection #communication",
@@ -26,7 +29,10 @@
   "es-419": "La familiaridad no depende del tiempo. Depende del ritmo, la memoria y un apodo.\n\n#psicologia #amistad #habilidadessociales #conexion #comunicacion",
   "pl": "Bliskość nie zależy od czasu. Zależy od tempa, pamięci i przezwiska.\n\n#psychologia #przyjazn #umiejetnoscispoleczne #relacje #komunikacja",
   "cs": "Důvěrnost nezávisí na čase. Záleží na tempu, paměti a přezdívce.\n\n#psychologie #pratelstvi #socialniinteligence #spojeni #komunikace",
-  "tr": "Yakınlık zamanla ilgili değil. Tempo, hafıza ve bir lakapla ilgili.\n\n#psikoloji #arkadaslik #sosyalbecerilar #baglanti #iletisim"
+  "tr": "Yakınlık zamanla ilgili değil. Tempo, hafıza ve bir lakapla ilgili.\n\n#psikoloji #arkadaslik #sosyalbecerilar #baglanti #iletisim",
+  "hu": "A bizalmasság nem az időn múlik. A tempón, az emlékezeten és egy becenéven.\n\n#pszichologia #baratsag #tarsasagikeszsegek #kapcsolat #kommunikacio",
+  "sr": "Bliskost ne zavisi od vremena. Zavisi od tempa, pamćenja i nadimka.\n\n#psihologija #prijateljstvo #socijalnevestine #povezanost #komunikacija",
+  "el": "Η οικειότητα δεν έχει να κάνει με τον χρόνο. Έχει να κάνει με τον ρυθμό, τη μνήμη και ένα παρατσούκλι.\n\n#ψυχολογία #φιλία #κοινωνικεςδεξιοτητες #σύνδεση #επικοινωνία"
  },
  "musique": {
   "titre": "son original - L O R E N Z O",
@@ -89,6 +95,15 @@
    },
    "tr": {
     "titre": "Herkesin Seni {Yıllardır Tanıdığını} Hissetmesini Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan érezze bárki úgy, hogy {ezer éve ismer}"
+   },
+   "sr": {
+    "titre": "Kako učiniti da bilo ko oseća da te {poznaje oduvek}"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις οποιονδήποτε να νιώθει ότι {σε ξέρει από πάντα}"
    }
   },
   {
@@ -182,6 +197,36 @@
      "Bunun söylediklerinle çok az ilgisi var.",
      "Çoğunlukla [tempo,] hafıza ve minik bir lakapla ilgili.",
      "Hiçbiri zor değil."
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Vannak, akik egy óra után olyanok, mint a régi barátok.",
+     "Ennek nagyon kevés köze van ahhoz, amit mondasz.",
+     "Főleg a [tempóról,] az emlékezetről és egy apró becenévről szól.",
+     "Egyik sem nehéz."
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Neki ljudi posle sat vremena deluju kao stari prijatelji.",
+     "To ima vrlo malo veze sa onim što kažeš.",
+     "Uglavnom su to [tempo,] pamćenje i sićušan nadimak.",
+     "Ništa od toga nije teško."
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Κάποιοι άνθρωποι μοιάζουν παλιοί φίλοι μετά από μία ώρα.",
+     "Έχει πολύ λίγη σχέση με αυτό που λες.",
+     "Είναι κυρίως [ρυθμός,] μνήμη και ένα μικροσκοπικό παρατσούκλι.",
+     "Τίποτα από αυτά δεν είναι δύσκολο."
     ]
    }
   },
@@ -277,6 +322,36 @@
     "apres": [
      "{Aynı hız, aynı dalga boyu gibi hissettirir.}"
     ]
+   },
+   "hu": {
+    "titre": "IGAZODJ A {TEMPÓJUKHOZ}",
+    "avant": [
+     "Figyeld meg, milyen gyorsan beszélnek, mennyi ideig hallgatnak, milyen hangosan nevetnek.",
+     "Közelíts hozzá egy kicsit. Lassíts, ha ők lassúak. Légy vidám, ha ők azok."
+    ],
+    "apres": [
+     "{Az azonos tempó azonos hullámhosszként érződik.}"
+    ]
+   },
+   "sr": {
+    "titre": "PRILAGODI SE NJIHOVOM {TEMPU}",
+    "avant": [
+     "Primeti koliko brzo govore, koliko dugo ćute, koliko glasno se smeju.",
+     "Približi im se malo. Uspori ako su spori. Razvedri se ako su vedri."
+    ],
+    "apres": [
+     "{Isti tempo deluje kao ista talasna dužina.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΡΟΣΑΡΜΟΣΤΗΚΕ ΣΤΟΝ {ΡΥΘΜΟ ΤΟΥΣ}",
+    "avant": [
+     "Πρόσεξε πόσο γρήγορα μιλούν, πόσο κρατούν οι παύσεις, πόσο δυνατά γελούν.",
+     "Πλησίασε λίγο. Πήγαινε πιο αργά αν είναι αργοί. Φώτισε αν είναι φωτεινοί."
+    ],
+    "apres": [
+     "{Ο ίδιος ρυθμός μοιάζει με το ίδιο μήκος κύματος.}"
+    ]
    }
   },
   {
@@ -370,6 +445,36 @@
     ],
     "apres": [
      "{Ortak bir geçmiş beş dakikalık olabilir.}"
+    ]
+   },
+   "hu": {
+    "titre": "MONDD KORÁN: {„EMLÉKSZEL, AMIKOR”}",
+    "avant": [
+     "Egy óra után is: „várj, emlékszel, amikor azt mondtad, hogy utálod a reggeleket?”",
+     "Ha visszautalsz valamire öt perccel korábbról, közös múltat építesz."
+    ],
+    "apres": [
+     "{A közös múlt lehet öt perces is.}"
+    ]
+   },
+   "sr": {
+    "titre": "REČI RANO {„SEĆAŠ LI SE“}",
+    "avant": [
+     "Čak i posle sat vremena: „čekaj, sećaš li se kad si rekao da mrziš jutra?“",
+     "Vraćanje na nešto od pre pet minuta gradi zajedničku prošlost."
+    ],
+    "apres": [
+     "{Zajednička prošlost može biti stara pet minuta.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΕΣ ΝΩΡΙΣ {«ΘΥΜΑΣΑΙ ΟΤΑΝ»}",
+    "avant": [
+     "Ακόμη και μετά από μία ώρα: «στάσου, θυμάσαι όταν είπες ότι μισείς τα πρωινά;»",
+     "Να επιστρέφεις σε κάτι από πριν πέντε λεπτά χτίζει κοινό παρελθόν."
+    ],
+    "apres": [
+     "{Ένα κοινό παρελθόν μπορεί να είναι πέντε λεπτών.}"
     ]
    }
   },
@@ -472,6 +577,39 @@
     "apres": [
      "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
      "{Kafanda ne kadar çok şey varsa, bağlayacak o kadar çok şey var.}"
+    ]
+   },
+   "hu": {
+    "titre": "{GYŰJTS} VALAMIT, AMIRE VISSZAUTALHATSZ",
+    "avant": [
+     "Csak arra utalhatsz vissza, amit befogadtál.",
+     "A furcsa tények és a jó történetek több összekapcsolnivalót adnak."
+    ],
+    "apres": [
+     "Minden reggel tíz perc a {Sophia} appon, és sosem fogynak ki a beszélgetéstémák.",
+     "{Minél több van a fejedben, annál több az összekapcsolható.}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAKUPLJAJ} NEŠTO NA ŠTA ĆEŠ SE VRATITI",
+    "avant": [
+     "Možeš se vratiti samo na ono što si upio.",
+     "Čudne činjenice i dobre priče daju ti više toga da povežeš."
+    ],
+    "apres": [
+     "Deset minuta na {Sophia} svakog jutra, i nikad mi ne ponestane tema za razgovor.",
+     "{Što više imaš u glavi, to više možeš da povežeš.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΣΥΛΛΕΞΕ} ΚΑΤΙ ΓΙΑ ΝΑ ΕΠΙΣΤΡΕΨΕΙΣ",
+    "avant": [
+     "Μπορείς να επιστρέψεις μόνο σε ό,τι έχεις απορροφήσει.",
+     "Παράξενα στοιχεία και καλές ιστορίες σου δίνουν περισσότερα να συνδέσεις."
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
+     "{Περισσότερα στο μυαλό σημαίνει περισσότερα να συνδέσεις.}"
     ]
    }
   },
@@ -576,6 +714,39 @@
     "apres": [
      "{Sana lakap takanlar ancak seni tanıyanlardır.}"
     ]
+   },
+   "hu": {
+    "titre": "ADJ NEKIK {EGY BECENEVET}",
+    "avant": [
+     "Valami apróság abból, amit meséltek. „A lisszaboni srác.” „A kávékirálynő.”",
+     "Mosolyogva mondd, soha ne címkeként.",
+     "Ha tetszik nekik, visszahasználják."
+    ],
+    "apres": [
+     "{Csak az ismerősöd ad becenevet.}"
+    ]
+   },
+   "sr": {
+    "titre": "DAJ IM {NADIMAK}",
+    "avant": [
+     "Nešto malo iz onoga što su ti ispričali. „Lisabonac.“ „Kraljica kafe.“",
+     "Reci to uz osmeh, nikad kao etiketu.",
+     "Ako im se svidi, koristiće ga nazad."
+    ],
+    "apres": [
+     "{Nadimak ti daje samo onaj ko te poznaje.}"
+    ]
+   },
+   "el": {
+    "titre": "ΔΩΣΕ ΤΟΥΣ {ΕΝΑ ΠΑΡΑΤΣΟΥΚΛΙ}",
+    "avant": [
+     "Κάτι μικρό από όσα σου είπαν. «Ο Λισαβονέζος.» «Η βασίλισσα του καφέ.»",
+     "Πες το με χαμόγελο, ποτέ σαν ταμπέλα.",
+     "Αν τους αρέσει, θα το χρησιμοποιήσουν κι εκείνοι."
+    ],
+    "apres": [
+     "{Μόνο όποιος σε ξέρει σου δίνει παρατσούκλι.}"
+    ]
    }
   },
   {
@@ -669,6 +840,36 @@
     ],
     "apres": [
      "{Üçünden birini bir sonraki sohbetinde dene.}"
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL} KÉSŐBBRE",
+    "avant": [
+     "Igazodj a tempóhoz. Utalj vissza valamire. Adj egy kedves becenevet.",
+     "Gondolj valakire, akihez közelebb szeretnél kerülni."
+    ],
+    "apres": [
+     "{Próbáld ki a hármat közül az egyiket a következő beszélgetésedben.}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO} ZA KASNIJE",
+    "avant": [
+     "Prilagodi tempo. Vrati se na nešto. Daj nežan nadimak.",
+     "Pomisli na nekoga kome bi želeo da budeš bliži."
+    ],
+    "apres": [
+     "{Probaj jedno od ta tri u svom sledećem razgovoru.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ} ΓΙΑ ΑΡΓΟΤΕΡΑ",
+    "avant": [
+     "Προσαρμόσου στον ρυθμό. Επέστρεψε σε κάτι. Δώσε ένα τρυφερό παρατσούκλι.",
+     "Σκέψου κάποιον με τον οποίο θα ήθελες να νιώθεις πιο κοντά."
+    ],
+    "apres": [
+     "{Δοκίμασε ένα από τα τρία στην επόμενη συζήτησή σου.}"
     ]
    }
   }

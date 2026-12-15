@@ -103,6 +103,8 @@ export type Bloc = {
   capsTitre?: number;
   /** Son texte droit en Inter Display Medium (gabarit « papier »). */
   moyen?: boolean;
+  /** Son gras (« **…** ») en Inter Display Medium plutôt que SemiBold (« Load Bearing Subjects », 15/12). */
+  grasMoyen?: boolean;
   /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
   capitales?: boolean;
   /** Ses listes à niveaux : une ligne qui commence par `marque` a sa puce (ou, `numero`, le mot suivant : « 1. »)
@@ -484,6 +486,7 @@ let cormorant = false;
 /** Dans un titre `capsTitre` (14/12 : « WORDS FOR *Intellectual* LONGING ») : ses mots droits en Inter Display, plus petits. */
 let capsTitre: number | undefined;
 let moyen = false;
+let grasMoyen = false;
 /** Le serif gras de sa boîte de titre TikTok (« 5 YouTube videos… », 15/12) : Gelasio Bold à chiffres alignés. */
 let classique = false;
 let approcheTitre = 0;
@@ -498,7 +501,7 @@ function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolea
 }
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
   if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : POLICE.classique}"`;
-  const droit = m.gras ? POLICE.papierGras : moyen ? POLICE.papierMoyen : POLICE.papier;
+  const droit = m.gras ? (grasMoyen ? POLICE.papierMoyen : POLICE.papierGras) : moyen ? POLICE.papierMoyen : POLICE.papier;
   if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
   if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
   if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
@@ -684,6 +687,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
   cormorant = b.police === "cormorant";
   capsTitre = b.capsTitre;
   moyen = b.moyen ?? false;
+  grasMoyen = b.grasMoyen ?? false;
   classique = b.police === "classique";
   approcheTexte = b.approche ?? 0;
   approcheTitre = b.approcheTitre ?? b.approche ?? 0;

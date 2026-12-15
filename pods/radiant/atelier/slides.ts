@@ -87,6 +87,8 @@ export type Zone = {
   espace?: number;
   /** Contour de la couleur du texte (en em) pour l'épaissir : sa graisse tombe entre deux fichiers de police. */
   trait?: number;
+  /** Couleur du texte propre à la zone (ses titres gris très foncé, #2a2a2a), à la place de celle du type. */
+  couleur?: string;
   /** Couleur du cerne sous le texte (écriture classique de TikTok, blanc cerné de noir), et son épaisseur totale en em. */
   contour?: string;
   epaisseurContour?: number;
@@ -659,7 +661,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st0 = z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: z.type === "couverture" ? POLICE.appli : POLICE.bold } : z.graisse === 500 ? { ...STYLE[z.type], police: POLICE.texte } : STYLE[z.type];
-    const st = z.espace !== undefined ? { ...st0, espace: z.espace } : st0;
+    const st1 = z.espace !== undefined ? { ...st0, espace: z.espace } : st0;
+    const st = z.couleur ? { ...st1, couleur: z.couleur } : st1;
     const [ex, ey, el, eh] = z.ecrire ?? z.box;
     if (ex < 0 || ey < 0 || ex + el > L || ey + eh > H) throw new Error(`${ou} : la zone d'écriture ${z.id} sort de la slide`);
     const pas = z.pas ?? st.pas;

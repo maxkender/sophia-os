@@ -1,0 +1,417 @@
+{
+ "id": "ps-036",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7593002543291125014",
+  "vues": 41500,
+  "publie_le": "2026-01-08",
+  "accroche": "5 ways to learn a new language"
+ },
+ "titre": {
+  "en": "5 ways to learn a new language",
+  "hu": "5 módszer egy új nyelv tanulására",
+  "sr": "5 načina da naučiš novi jezik",
+  "it": "5 modi per imparare una nuova lingua",
+  "ro": "5 moduri de a învăța o limbă nouă",
+  "pt-BR": "5 jeitos de aprender um idioma novo",
+  "tr": "yeni bir dil öğrenmenin 5 yolu"
+ },
+ "legendes": {
+  "en": "which language are you learning?\n\n#languagelearning #studying #learning",
+  "hu": "melyik nyelvet tanulod?\n\n#nyelvtanulás #tanulás #tanulok",
+  "sr": "koji jezik učiš?\n\n#učenjejezika #učenje #studiranje",
+  "it": "che lingua stai imparando?\n\n#imparareunalingua #studio #imparare",
+  "ro": "ce limbă înveți?\n\n#învățareaunorlimbi #studiu #învățare",
+  "pt-BR": "qual idioma você está aprendendo?\n\n#aprenderidiomas #estudos #aprendizado",
+  "tr": "hangi dili öğreniyorsun?\n\n#dilöğrenmek #ders #öğrenmek"
+ },
+ "musique": {
+  "titre": "original sound (sa musique)",
+  "url": "https://www.tiktok.com/music/original-sound-7497776110575340331"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7560793699752348950/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 5
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7570296051882593558/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « 5 ways to learn a new language » (41,5 k vues, 8/1/2026). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses cinq moyens moins « listen to music », remplacé par la slide Sophia au milieu (4e sur 6), qui ne promet pas de cours de langue : l'histoire du pays dont on apprend la langue. Ses vieux livres du 2/10 et du 13/10, son salon baroque, sa rue sous la pluie (enseignes floutées). Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "5 ways to learn\na new language"
+   },
+   "hu": {
+    "c": "5 módszer\negy új nyelv tanulására"
+   },
+   "sr": {
+    "c": "5 načina da naučiš\nnovi jezik"
+   },
+   "it": {
+    "c": "5 modi per imparare\nuna nuova lingua"
+   },
+   "ro": {
+    "c": "5 moduri de a învăța\no limbă nouă"
+   },
+   "pt-BR": {
+    "c": "5 jeitos de aprender\num idioma novo"
+   },
+   "tr": {
+    "c": "yeni bir dil öğrenmenin\n5 yolu"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "read easy books, ones you've already read or children's books: it improves grammar and vocabulary"
+   },
+   "hu": {
+    "d": "olvass könnyű könyveket, olyanokat, amiket már ismersz, vagy gyerekkönyveket: fejleszti a nyelvtant és a szókincset"
+   },
+   "sr": {
+    "d": "čitaj lake knjige, one koje si već pročitao/la ili dečje knjige: popravlja gramatiku i rečnik"
+   },
+   "it": {
+    "d": "leggi libri facili, già letti o per bambini: migliora grammatica e vocabolario"
+   },
+   "ro": {
+    "d": "citește cărți ușoare, pe care le-ai mai citit sau cărți pentru copii: îți îmbunătățește gramatica și vocabularul"
+   },
+   "pt-BR": {
+    "d": "leia livros fáceis, que você já leu ou infantis: melhora a gramática e o vocabulário"
+   },
+   "tr": {
+    "d": "kolay kitaplar oku, daha önce okuduklarını ya da çocuk kitaplarını: dilbilgisini ve kelime dağarcığını geliştirir"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "watch films and shows with subtitles, in your language or in the one you're learning: it helps with pronunciation and spoken language"
+   },
+   "hu": {
+    "d": "nézz filmeket és sorozatokat felirattal, a saját nyelveden vagy azon, amit tanulsz: segít a kiejtésben és a beszélt nyelvben"
+   },
+   "sr": {
+    "d": "gledaj filmove i serije sa titlovima, na svom jeziku ili na onom koji učiš: pomaže izgovoru i govornom jeziku"
+   },
+   "it": {
+    "d": "guarda film e serie con i sottotitoli, nella tua lingua o in quella che studi: aiuta la pronuncia e la lingua parlata"
+   },
+   "ro": {
+    "d": "uită-te la filme și seriale cu subtitrare, în limba ta sau în cea pe care o înveți: te ajută la pronunție și la limba vorbită"
+   },
+   "pt-BR": {
+    "d": "assista a filmes e séries com legenda, no seu idioma ou no que você está aprendendo: ajuda na pronúncia e na língua falada"
+   },
+   "tr": {
+    "d": "altyazılı film ve dizi izle, kendi dilinde ya da öğrendiğin dilde: telaffuza ve konuşma diline yardımcı olur"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learn the history of the country whose language you study",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "ismerd meg annak az országnak a történelmét, amelynek a nyelvét tanulod",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "nauči istoriju zemlje čiji jezik učiš",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara la storia del paese di cui studi la lingua",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață istoria țării a cărei limbă o studiezi",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda a história do país cujo idioma você estuda",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "dilini öğrendiğin ülkenin tarihini öğren",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/2.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "talk with native speakers once your vocabulary and grammar are good enough: it teaches you slang, tone and rhythm"
+   },
+   "hu": {
+    "d": "beszélgess anyanyelvi beszélőkkel, amint elég jó a szókincsed és a nyelvtanod: megtanít a szlengre, a hangsúlyra és a ritmusra"
+   },
+   "sr": {
+    "d": "razgovaraj sa izvornim govornicima kad ti rečnik i gramatika budu dovoljno dobri: naučićeš sleng, ton i ritam"
+   },
+   "it": {
+    "d": "parla con madrelingua quando vocabolario e grammatica sono abbastanza buoni: impari lo slang, il tono e il ritmo"
+   },
+   "ro": {
+    "d": "vorbește cu vorbitori nativi când vocabularul și gramatica sunt destul de bune: înveți argoul, tonul și ritmul"
+   },
+   "pt-BR": {
+    "d": "converse com nativos quando seu vocabulário e sua gramática estiverem bons o bastante: você aprende gírias, tom e ritmo"
+   },
+   "tr": {
+    "d": "kelime bilgin ve dilbilgin yeterince iyi olunca anadili konuşanlarla sohbet et: argoyu, tonlamayı ve ritmi öğrenirsin"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "write one new phrase in a notebook every day: it helps you explore new sentence structures"
+   },
+   "hu": {
+    "d": "írj minden nap egy új kifejezést egy füzetbe: segít felfedezni új mondatszerkezeteket"
+   },
+   "sr": {
+    "d": "svaki dan zapiši jedan novi izraz u svesku: pomaže ti da istražiš nove strukture rečenica"
+   },
+   "it": {
+    "d": "scrivi ogni giorno una frase nuova su un quaderno: ti aiuta a scoprire nuove strutture"
+   },
+   "ro": {
+    "d": "scrie în fiecare zi o expresie nouă într-un caiet: te ajută să descoperi structuri noi de propoziții"
+   },
+   "pt-BR": {
+    "d": "escreva uma frase nova num caderno todo dia: ajuda a explorar novas estruturas de frase"
+   },
+   "tr": {
+    "d": "her gün bir deftere yeni bir ifade yaz: yeni cümle yapılarını keşfetmene yardımcı olur"
+   }
+  }
+ ]
+}

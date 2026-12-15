@@ -1,0 +1,168 @@
+{
+ "id": "fa-162",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7689222080155438369",
+  "vues": 2500000
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In One Day"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In One Day #learnontiktok #learning #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "NO STRINGS ATTACHED",
+  "url": "https://www.tiktok.com/music/no-strings-attached-7338835818117679105"
+ },
+ "notes": "cta A, Sophia en 3e étape (leur post n'a ni étape LockedIn ni slide de pub ; titres d'étape sans « HOW TO » comme chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Skills You Can Learn In One Day », 2500 k vues, 24/09). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU",
+     "CAN LEARN",
+     [
+      {
+       "t": "IN ONE DAY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MULTIPLY",
+     [
+      {
+       "t": "IN YOUR HEAD",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1wAr2Kbe-GM",
+     "titre": "How to Calculate Faster than a Calculator - Mental Math #1",
+     "chaine": "Brain Station",
+     "vues": "8.1M views",
+     "date": "2 years ago",
+     "duree": "5:05",
+     "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Starts with ×11."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "COUNT TO 1,000",
+     [
+      {
+       "t": "ON TWO HANDS",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UixU1oRW64Q",
+     "titre": "How high can you count on your fingers? (Spoiler: much higher than 10) - James Tanton",
+     "chaine": "TED-Ed",
+     "vues": "4.6M views",
+     "date": "9 years ago",
+     "duree": "4:30",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Ten fingers."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "A NEW FACT EVERY DAY",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FIND NORTH",
+     [
+      {
+       "t": "WITHOUT A COMPASS",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kZL0qGkoJIk",
+     "titre": "Find North with Sticks and Shadows - The Primitive Compass",
+     "chaine": "AlfieAesthetics",
+     "vues": "1.9M views",
+     "date": "13 years ago",
+     "duree": "2:05",
+     "avatar": "https://yt3.ggpht.com/83EWH5hCTud0cLEzg79Wl_sv-cD7vsCWefMiCFCe9plK1-G1S4IGKY7MA4ZekGCQ8EVYMMKw_9s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 minutes. A stick and the sun."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "READ THE CLOUDS",
+     [
+      {
+       "t": "LIKE A FORECAST",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I00vcHLJXCc",
+     "titre": "How To Predict The Weather By Looking At The Clouds",
+     "chaine": "ZoneA",
+     "vues": "1.7M views",
+     "date": "9 years ago",
+     "duree": "6:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nTFRoLT0pyRLNXVTgATr2_Hiasoc8K0xsyH6M9g4a4nZY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "6 minutes. Eight clouds."
+    ]
+   }
+  }
+ ]
+}

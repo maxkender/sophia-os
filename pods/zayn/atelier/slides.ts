@@ -76,6 +76,8 @@ export type Zone = {
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
   taille?: number;
+  /** Nombre de lignes au plus (sinon celui du style) : ses légendes sur trois lignes. */
+  lignes?: number;
   /** Interligne propre à la zone (sinon celui du style) : de l'air pour les accents d'une 2e ligne en capitales. */
   pas?: number;
   /** Comment effacer son texte (voir plus haut). */
@@ -778,7 +780,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = z.pas ? { ...STYLE[z.type], pas: z.pas } : STYLE[z.type];
+    const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.lignes ? { lignes: z.lignes } : {}) };
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
     // (Dans une pastille, le texte garde une marge de 5 % de chaque côté : il ne touche jamais le pinceau.)
     const marge = z.type === "pilule" ? l * 0.05 : 0;

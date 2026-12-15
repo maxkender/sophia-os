@@ -1,0 +1,295 @@
+{
+ "id": "as-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7675871346252942623",
+  "vues": 4522,
+  "publie_le": "2026-08-19",
+  "accroche": "How to Deduce Like REACHER"
+ },
+ "titre": {
+  "en": "How to Deduce Like REACHER",
+  "hu": "Gondolkodj úgy, mint REACHER",
+  "sr": "Kako da zaključuješ kao REACHER",
+  "it": "Come dedurre come REACHER",
+  "pt-BR": "Como deduzir como REACHER",
+  "el": "Σκέψου σαν τον REACHER",
+  "ro": "Cum să deduci ca REACHER"
+ },
+ "legendes": {
+  "en": "He’s usually right. In investigations, details matter. Coincidences are rare. #jackreacher #reacher #selfimprovement #sherlocktraining",
+  "hu": "Általában igaza van. A nyomozásban a részletek számítanak. A véletlen ritka. #jackreacher #reacher #önfejlesztés #sherlock",
+  "sr": "Obično je u pravu. U istragama su detalji važni. Slučajnosti su retke. #jackreacher #reacher #samorazvoj #sherlok",
+  "it": "Di solito ha ragione. Nelle indagini contano i dettagli. Le coincidenze sono rare. #jackreacher #reacher #crescitapersonale #sherlock",
+  "pt-BR": "Ele geralmente está certo. Em investigações, detalhes importam. Coincidências são raras. #jackreacher #reacher #autodesenvolvimento #sherlock",
+  "el": "Συνήθως έχει δίκιο. Στις έρευνες μετράνε οι λεπτομέρειες. Οι συμπτώσεις είναι σπάνιες. #jackreacher #reacher #αυτοβελτίωση #σέρλοκ",
+  "ro": "De obicei are dreptate. În anchete, detaliile contează. Coincidențele sunt rare. #jackreacher #reacher #dezvoltarepersonala #sherlock"
+ },
+ "musique": {
+  "titre": "Epilogue",
+  "url": "https://www.tiktok.com/music/epilogue-6799426609175611393"
+ },
+ "notes": "Remake de « How to Deduce Like REACHER » (4,5 k vues), 3 slides : sa couverture (route, titre blanc Instrument Serif 150 px, « REACHER » en italique corail, effacé par npm run fond ligne par ligne), puis ses deux pages de papier rosé, Crimson Text 34,9 px, interligne 44 px, encre brun-gris ; sa liste à deux niveaux (numéros puis puces en retrait) refaite avec `niveaux`. La slide d’appli s’ajoute en 3e (entre ses deux pages), sur le papier de la slide 4 d’Hemingway (tout son texte effacé, ramené à la teinte de son papier rosé), SANS LOGO : Sophia « Train it every day », Artura « Train your eye on paintings ».",
+ "images": {
+  "images/source/7675871346252942623/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7675871346252942623",
+   "slide": 1
+  },
+  "images/source/7675871346252942623/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7675871346252942623",
+   "slide": 2
+  },
+  "images/source/7675871346252942623/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7675871346252942623",
+   "slide": 3
+  },
+  "images/source/7706437738253290765/4.jpg": {
+   "source": "sa slide (papier de son post « Hemingway always quit writing mid-thought », 6,3 k vues ; tout son texte effacé, ramené à la teinte de ce papier-ci)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7675871346252942623/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      268,
+      428,
+      390,
+      145,
+      40
+     ],
+     [
+      268,
+      572,
+      405,
+      145
+     ],
+     [
+      268,
+      716,
+      240,
+      145
+     ],
+     [
+      258,
+      862,
+      560,
+      145
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 280,
+    "y": 440,
+    "largeur": 780,
+    "taille": 150,
+    "tailleTitre": 150,
+    "pas": 0.96,
+    "pasTitre": 0.96,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "accent": "rgb(241,177,142)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## How to\nDeduce\nLike\n*REACHER*",
+   "hu": "## Gondolkodj\núgy, mint\n*REACHER*",
+   "sr": "## Kako da\nzaključuješ\nkao\n*REACHER*",
+   "it": "## Come\ndedurre\ncome\n*REACHER*",
+   "pt-BR": "## Como\ndeduzir\ncomo\n*REACHER*",
+   "el": "## Σκέψου\nσαν τον\n*REACHER*",
+   "ro": "## Cum să\ndeduci\nca\n*REACHER*",
+   "fond": "images/fond/7675871346252942623/1.jpg"
+  },
+  {
+   "image": "images/source/7675871346252942623/2.jpg",
+   "efface": [
+    [
+     195,
+     440,
+     720,
+     560
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 465,
+    "largeur": 664,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(84,74,66)",
+    "couleurTitre": "rgb(84,74,66)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.54,
+      "retrait": 1.43
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "decalage": 0.5,
+      "retrait": 1.43
+     },
+     {
+      "marque": "◦",
+      "puce": "•",
+      "decalage": 1.89,
+      "retrait": 2.86
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "The Reacher Mental Algorithm:\n\nWhen you encounter a person or situation, run:\n\nOBSERVE → CLASSIFY → HYPOTHESIZE\n→ CONNECT → PREDICT → VERIFY\n\nPut more simply, ask:\n• What do I know?\n• What could explain it?\n• What else should I see?\n• Can I test it?",
+   "hu": "Reacher gondolkodási algoritmusa:\n\nHa egy emberrel vagy helyzettel találkozol, futtasd le:\n\nMEGFIGYELÉS → BESOROLÁS\n→ HIPOTÉZIS → ÖSSZEKÖTÉS\n→ ELŐREJELZÉS → ELLENŐRZÉS\n\nEgyszerűbben, kérdezd meg:\n• Mit tudok?\n• Mi magyarázhatja?\n• Mit kellene még látnom?\n• Ki tudom próbálni?",
+   "sr": "Reacherov misaoni algoritam:\n\nKad naiđeš na osobu ili situaciju, pokreni:\n\nPOSMATRAJ → RAZVRSTAJ\n→ PRETPOSTAVI → POVEŽI\n→ PREDVIDI → PROVERI\n\nJednostavnije, pitaj se:\n• Šta znam?\n• Šta bi to moglo da objasni?\n• Šta još treba da vidim?\n• Mogu li to da proverim?",
+   "it": "L’algoritmo mentale di Reacher:\n\nQuando incontri una persona o una situazione, esegui:\n\nOSSERVA → CLASSIFICA → IPOTIZZA\n→ COLLEGA → PREVEDI → VERIFICA\n\nPiù semplicemente, chiediti:\n• Che cosa so?\n• Che cosa potrebbe spiegarlo?\n• Che cos’altro dovrei vedere?\n• Posso verificarlo?",
+   "pt-BR": "O algoritmo mental de Reacher:\n\nQuando encontrar uma pessoa ou situação, rode:\n\nOBSERVAR → CLASSIFICAR\n→ HIPOTETIZAR → CONECTAR\n→ PREVER → VERIFICAR\n\nDe forma mais simples, pergunte:\n• O que eu sei?\n• O que poderia explicar isso?\n• O que mais eu deveria ver?\n• Posso testar isso?",
+   "el": "Ο νοητικός αλγόριθμος του Reacher:\n\nΌταν συναντάς ένα πρόσωπο ή μια κατάσταση, τρέξε:\n\nΠΑΡΑΤΗΡΗΣΗ → ΤΑΞΙΝΟΜΗΣΗ\n→ ΥΠΟΘΕΣΗ → ΣΥΝΔΕΣΗ\n→ ΠΡΟΒΛΕΨΗ → ΕΠΑΛΗΘΕΥΣΗ\n\nΠιο απλά, ρώτα:\n• Τι ξέρω;\n• Τι θα μπορούσε να το εξηγεί;\n• Τι άλλο πρέπει να δω;\n• Μπορώ να το ελέγξω;",
+   "ro": "Algoritmul mental al lui Reacher:\n\nCând întâlnești o persoană sau o situație, rulează:\n\nOBSERVĂ → CLASIFICĂ → IPOTEZĂ\n→ LEAGĂ → PREZICE → VERIFICĂ\n\nMai simplu, întreabă-te:\n• Ce știu?\n• Ce ar putea explica asta?\n• Ce altceva ar trebui să văd?\n• Pot să testez asta?"
+  },
+  {
+   "image": "images/source/7706437738253290765/4.jpg",
+   "efface": [
+    [
+     190,
+     380,
+     700,
+     650
+    ]
+   ],
+   "teinte": [
+    242,
+    228,
+    217
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 465,
+    "largeur": 664,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(84,74,66)",
+    "couleurTitre": "rgb(84,74,66)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.54,
+      "retrait": 1.43
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "decalage": 0.5,
+      "retrait": 1.43
+     },
+     {
+      "marque": "◦",
+      "puce": "•",
+      "decalage": 1.89,
+      "retrait": 2.86
+     }
+    ],
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "Train your eye on paintings:\n\nA great painting is full of details waiting to be noticed. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "Edzd a szemed festményeken:\n\nEgy nagy festmény tele van észrevételre váró részletekkel. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "Izoštri oko na slikama:\n\nVelika slika je puna detalja koji čekaju da ih primetiš. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "Allena l’occhio sui dipinti:\n\nUn grande dipinto è pieno di dettagli che aspettano di essere notati. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "Treine o olhar com pinturas:\n\nUma grande pintura está cheia de detalhes esperando para ser notados. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "Γύμνασε το μάτι σου στους πίνακες:\n\nΈνας μεγάλος πίνακας είναι γεμάτος λεπτομέρειες που περιμένουν να τις προσέξεις. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "Antrenează-ți ochiul pe tablouri:\n\nUn tablou mare e plin de detalii care așteaptă să fie observate. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "Train it every day:\n\nDeduction is a skill like any other: it grows with small daily practice. I use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "Gyakorold minden nap:\n\nA következtetés is készség: kis napi gyakorlással fejlődik. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "Vežbaj svaki dan:\n\nZaključivanje je veština kao i svaka druga: raste uz malo svakodnevne vežbe. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "Allenala ogni giorno:\n\nLa deduzione è un’abilità come le altre: cresce con un po’ di pratica quotidiana. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "Treine todo dia:\n\nDedução é uma habilidade como qualquer outra: cresce com um pouco de prática diária. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "Εξάσκησέ το κάθε μέρα:\n\nΗ συμπερασματική σκέψη είναι δεξιότητα όπως όλες: μεγαλώνει με λίγη καθημερινή εξάσκηση. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "Exersează în fiecare zi:\n\nDeducția e o abilitate ca oricare alta: crește cu puțin exercițiu zilnic. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7675871346252942623/3.jpg",
+   "efface": [
+    [
+     195,
+     315,
+     720,
+     820
+    ]
+   ],
+   "bloc": {
+    "x": 211,
+    "y": 333,
+    "largeur": 657,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(84,74,66)",
+    "couleurTitre": "rgb(84,74,66)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.54,
+      "retrait": 1.43
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "decalage": 0.5,
+      "retrait": 1.43
+     },
+     {
+      "marque": "◦",
+      "puce": "•",
+      "decalage": 1.89,
+      "retrait": 2.86
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "Follow these steps to read people and\nsituations:\n\n№ 1. Observe: Separate fact from fiction\n◦ Notice, record, look for anomalies and things that are difficult to fake\n№ 2. Infer: Go from clues to probabilities\n◦ Generate hypotheses from clusters of clues\n№ 3. Connect: Find the story\n◦ Wear and tear → behavior, mismatch → history, absence (what’s missing), etc\n◦ Build a causal chain\n№ 4. Verify: Don’t get attached to your first assumptions\n◦ Try to disprove your theory in real time, update conclusions using a confidence score (%)",
+   "hu": "Kövesd ezeket a lépéseket, hogy olvass az emberekből és a helyzetekből:\n\n№ 1. Megfigyelés: Válaszd szét a tényt a fikciótól\n◦ Vedd észre, jegyezd meg, keresd a rendellenességeket és azt, amit nehéz megjátszani\n№ 2. Következtetés: A nyomoktól a valószínűségekig\n◦ Állíts fel hipotéziseket a nyomok csoportjaiból\n№ 3. Összekötés: Találd meg a történetet\n◦ Kopás → viselkedés, ellentmondás → előzmények, hiány (mi hiányzik) stb.\n◦ Építs ok-okozati láncot\n№ 4. Ellenőrzés: Ne ragaszkodj az első feltevéseidhez\n◦ Próbáld valós időben megcáfolni az elméleted, és frissítsd a következtetéseid egy bizonyossági pontszámmal (%)",
+   "sr": "Prati ove korake da bi čitao ljude i situacije:\n\n№ 1. Posmatraj: Odvoji činjenice od izmišljotina\n◦ Uočavaj, beleži, traži nepravilnosti i ono što je teško odglumiti\n№ 2. Zaključi: Od tragova do verovatnoća\n◦ Postavljaj pretpostavke iz grupa tragova\n№ 3. Poveži: Pronađi priču\n◦ Habanje → ponašanje, nesklad → prošlost, odsustvo (šta nedostaje), itd.\n◦ Izgradi uzročni lanac\n№ 4. Proveri: Ne vezuj se za prve pretpostavke\n◦ Pokušaj da u stvarnom vremenu opovrgneš svoju teoriju i ažuriraj zaključke uz ocenu sigurnosti (%)",
+   "it": "Segui questi passi per leggere le persone e le situazioni:\n\n№ 1. Osserva: Separa i fatti dalla finzione\n◦ Nota, registra, cerca le anomalie e ciò che è difficile fingere\n№ 2. Deduci: Dagli indizi alle probabilità\n◦ Formula ipotesi a partire da gruppi di indizi\n№ 3. Collega: Trova la storia\n◦ Usura → comportamento, incongruenza → passato, assenza (cosa manca), ecc.\n◦ Costruisci una catena di cause\n№ 4. Verifica: Non affezionarti alle prime ipotesi\n◦ Prova a smentire la tua teoria in tempo reale, aggiorna le conclusioni con un grado di fiducia (%)",
+   "pt-BR": "Siga estes passos para ler pessoas e situações:\n\n№ 1. Observe: Separe fato de ficção\n◦ Repare, registre, procure anomalias e coisas difíceis de fingir\n№ 2. Deduza: Das pistas às probabilidades\n◦ Gere hipóteses a partir de grupos de pistas\n№ 3. Conecte: Encontre a história\n◦ Desgaste → comportamento, incoerência → passado, ausência (o que falta), etc.\n◦ Monte uma cadeia de causas\n№ 4. Verifique: Não se apegue às primeiras suposições\n◦ Tente derrubar sua teoria em tempo real, atualize as conclusões com um grau de confiança (%)",
+   "el": "Ακολούθησε αυτά τα βήματα για να διαβάζεις ανθρώπους και καταστάσεις:\n\n№ 1. Παρατήρησε: Ξεχώρισε το γεγονός από τη φαντασία\n◦ Πρόσεξε, κατάγραψε, ψάξε ανωμαλίες και ό,τι είναι δύσκολο να προσποιηθεί κανείς\n№ 2. Συμπέρανε: Από τα ίχνη στις πιθανότητες\n◦ Κάνε υποθέσεις από ομάδες ενδείξεων\n№ 3. Σύνδεσε: Βρες την ιστορία\n◦ Φθορά → συμπεριφορά, ασυμφωνία → παρελθόν, απουσία (τι λείπει) κ.λπ.\n◦ Χτίσε μια αλυσίδα αιτίων\n№ 4. Επαλήθευσε: Μην δένεσαι με τις πρώτες σου υποθέσεις\n◦ Προσπάθησε να διαψεύσεις τη θεωρία σου σε πραγματικό χρόνο, ανανέωσε τα συμπεράσματα με έναν βαθμό βεβαιότητας (%)",
+   "ro": "Urmează acești pași ca să citești oamenii și situațiile:\n\n№ 1. Observă: Separă faptele de ficțiune\n◦ Remarcă, notează, caută anomaliile și ce e greu de prefăcut\n№ 2. Deduce: De la indicii la probabilități\n◦ Formulează ipoteze din grupuri de indicii\n№ 3. Leagă: Găsește povestea\n◦ Uzură → comportament, nepotrivire → trecut, absență (ce lipsește) etc.\n◦ Construiește un lanț cauzal\n№ 4. Verifică: Nu te atașa de primele presupuneri\n◦ Încearcă să-ți infirmi teoria în timp real, actualizează concluziile cu un grad de încredere (%)"
+  }
+ ]
+}

@@ -45,6 +45,8 @@ export type Texte = {
   style: "carte" | "sous-titre" | "libre";
   /** « libre » : police, couleur (#fff par défaut), alignement, x (gauche, ou centre si « centre »), largeur, interligne (× taille), etroit (échelle horizontale), capitales ; y = ligne de base de la 1re ligne, ou le bloc centré dans la bande sans y. */
   police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras";
+  /** Une police en italique (son sous-titre « start over. »). */
+  italique?: boolean;
   /** « libre » : l'épaisseur d'un contour de la même couleur (px), pour son feutre épais (« Everything I want… »). */
   epais?: number;
   /** « libre » : un dégradé vertical du haut au bas du bloc de texte, à la place de `couleur`. */
@@ -231,7 +233,7 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
       ls.forEach((ligne, i) => ctx.fillText(ligne, L / 2, haut + i * pas));
     } else {
       const taille = t.taille ?? 36;
-      ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
+      ctx.font = `${t.italique ? "italic " : ""}${taille}px ${t.police ?? "Arimo"}`;
       ctx.fillStyle = t.couleur ?? "#ffffff";
       ctx.shadowColor = "rgba(0,0,0,0.55)";
       ctx.shadowBlur = 6;

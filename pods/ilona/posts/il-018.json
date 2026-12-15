@@ -1,0 +1,718 @@
+{
+ "id": "il-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+  "vues": 5034,
+  "publie_le": "2026-10-13",
+  "accroche": "los trucos de belleza que solo comparto con mis seres queridos"
+ },
+ "titre": {
+  "es": "los trucos de belleza que solo comparto con mis seres queridos",
+  "en": "the beauty tricks i only share with the people i love",
+  "hu": "a szépségtrükkök, amiket csak a szeretteimmel osztok meg",
+  "sr": "trikovi za lepotu koje delim samo sa najdražima",
+  "it": "i trucchi di bellezza che condivido solo con le persone care",
+  "pt-BR": "os truques de beleza que eu só conto pra quem eu amo",
+  "ro": "trucurile de frumusețe pe care le spun doar celor dragi"
+ },
+ "legendes": {
+  "es": "#glowup #belleza #trucos #habitos",
+  "en": "#glowup #beauty #tricks #habits",
+  "hu": "#glowup #szépség #trükkök #szokások",
+  "sr": "#glowup #lepota #trikovi #navike",
+  "it": "#glowup #bellezza #trucchi #abitudini",
+  "pt-BR": "#glowup #beleza #truques #habitos",
+  "ro": "#glowup #frumusete #trucuri #obiceiuri"
+ },
+ "musique": {
+  "titre": "Enough For Me",
+  "url": "https://www.tiktok.com/music/enough-for-me-7592457263563573264"
+ },
+ "notes": "Remake de son post à 5 k vues (13/10). Sa couverture (son visage) remplacée par une photo de la banque (une fille de dos en robe noire) ; les marques de son parfum (slide 2), de sa serviette (slide 6) et de son huile (slide 7) floutées ; sa slide 5 (une capture de son appli de skincare) retirée ; la slide Calyra ajoutée à la fin : un bol de fraises et granola de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7696149593574133024/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 1
+  },
+  "images/banque/fille-robe-noire-dos.jpg": {
+   "source": "banque",
+   "banque": "2ad24f00-58a1-4cbd-af51-64a9268f7723"
+  },
+  "images/source/7696149593574133024/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 2
+  },
+  "images/source/7696149593574133024/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 3
+  },
+  "images/source/7696149593574133024/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 4
+  },
+  "images/source/7696149593574133024/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 6
+  },
+  "images/source/7696149593574133024/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 7
+  },
+  "images/source/7696149593574133024/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7696149593574133024",
+   "slide": 8
+  },
+  "images/banque/bol-fraises-granola.jpg": {
+   "source": "banque",
+   "banque": "28f6692a-67db-441a-8cda-371e47237963"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7696149593574133024/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/fille-robe-noire-dos.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      185,
+      993,
+      711,
+      202
+     ],
+     "ecrire": [
+      151,
+      1009,
+      778,
+      430
+     ],
+     "taille": 47.1,
+     "pas": 1.3,
+     "efface": "rien"
+    }
+   ],
+   "es": {
+    "t": "los trucos de belleza que solo comparto con mis seres queridos"
+   },
+   "en": {
+    "t": "the beauty tricks i only share with the people i love"
+   },
+   "hu": {
+    "t": "a szépségtrükkök, amiket csak a szeretteimmel osztok meg"
+   },
+   "sr": {
+    "t": "trikovi za lepotu koje delim samo sa najdražima"
+   },
+   "it": {
+    "t": "i trucchi di bellezza che condivido solo con le persone care"
+   },
+   "pt-BR": {
+    "t": "os truques de beleza que eu só conto pra quem eu amo"
+   },
+   "ro": {
+    "t": "trucurile de frumusețe pe care le spun doar celor dragi"
+   }
+  },
+  {
+   "image": "images/source/7696149593574133024/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      270,
+      890,
+      360,
+      270
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      154,
+      500,
+      773,
+      87
+     ],
+     "ecrire": [
+      120,
+      516,
+      840,
+      315
+     ],
+     "taille": 53.4,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      195,
+      1128,
+      690,
+      170
+     ],
+     "ecrire": [
+      161,
+      1144,
+      758,
+      398
+     ],
+     "taille": 38.2,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "ponerte perfume en las cejas",
+    "s": "es uno de mis trucos favoritos: cada vez que un chico se acerque a darte dos besos, notará el perfume"
+   },
+   "en": {
+    "t": "putting perfume on your eyebrows",
+    "s": "one of my favorite tricks: every time someone leans in to greet you with a kiss on the cheek, they'll notice the scent"
+   },
+   "hu": {
+    "t": "parfüm a szemöldöködre",
+    "s": "az egyik kedvenc trükköm: amikor valaki puszival köszön, érezni fogja az illatot"
+   },
+   "sr": {
+    "t": "parfem na obrve",
+    "s": "jedan od mojih omiljenih trikova: kad god ti se neko približi da te poljubi u obraz, osetiće parfem"
+   },
+   "it": {
+    "t": "mettere il profumo sulle sopracciglia",
+    "s": "è uno dei miei trucchi preferiti: ogni volta che un ragazzo si avvicina per salutarti con due baci, sentirà il profumo"
+   },
+   "pt-BR": {
+    "t": "passar perfume nas sobrancelhas",
+    "s": "é um dos meus truques favoritos: toda vez que um menino chegar perto pra te dar dois beijinhos, vai sentir o perfume"
+   },
+   "ro": {
+    "t": "să-ți dai cu parfum pe sprâncene",
+    "s": "e unul dintre trucurile mele preferate: de fiecare dată când un băiat se apropie să te salute cu doi pupici, va simți parfumul"
+   }
+  },
+  {
+   "image": "images/source/7696149593574133024/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      329,
+      690,
+      422,
+      82
+     ],
+     "ecrire": [
+      295,
+      706,
+      490,
+      310
+     ],
+     "taille": 49.1,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      188,
+      1104,
+      703,
+      201
+     ],
+     "ecrire": [
+      154,
+      1120,
+      770,
+      429
+     ],
+     "taille": 35.0,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "congelar tu pelo",
+    "s": "¡sí! si tienes problemas con el encrespamiento, llena un bol con agua y hielo, mete el pelo durante 1 minuto y sácalo. ¡lo soluciona todo!"
+   },
+   "en": {
+    "t": "freezing your hair",
+    "s": "yes! if you struggle with frizz, fill a bowl with water and ice, dip your hair in for 1 minute and take it out. it fixes everything!"
+   },
+   "hu": {
+    "t": "fagyaszd le a hajad",
+    "s": "igen! ha göndörödik a hajad, tölts meg egy tálat vízzel és jéggel, mártsd bele a hajad 1 percre, aztán vedd ki. mindent megold!"
+   },
+   "sr": {
+    "t": "zamrzni kosu",
+    "s": "da! ako ti se kosa kovrdža, napuni činiju vodom i ledom, potopi kosu na 1 minut i izvadi je. sve rešava!"
+   },
+   "it": {
+    "t": "congelare i capelli",
+    "s": "sì! se hai problemi di crespo, riempi una ciotola d'acqua e ghiaccio, immergi i capelli per 1 minuto e tirali fuori. risolve tutto!"
+   },
+   "pt-BR": {
+    "t": "congelar o cabelo",
+    "s": "sim! se você tem problema com frizz, enche uma tigela com água e gelo, mergulha o cabelo por 1 minuto e tira. resolve tudo!"
+   },
+   "ro": {
+    "t": "să-ți îngheți părul",
+    "s": "da! dacă ai probleme cu părul electrizat, umple un bol cu apă și gheață, ține părul în el 1 minut și scoate-l. rezolvă tot!"
+   }
+  },
+  {
+   "image": "images/source/7696149593574133024/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      100,
+      893,
+      879,
+      137
+     ],
+     "ecrire": [
+      66,
+      909,
+      946,
+      365
+     ],
+     "taille": 44.7,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "hacerte un análisis de colorimetría para elegir tu ropa"
+   },
+   "en": {
+    "t": "getting a color analysis to pick your clothes"
+   },
+   "hu": {
+    "t": "csináltass színtípus-elemzést a ruháidhoz"
+   },
+   "sr": {
+    "t": "uradi analizu boja da biraš odeću"
+   },
+   "it": {
+    "t": "fare un'analisi dell'armocromia per scegliere i vestiti"
+   },
+   "pt-BR": {
+    "t": "fazer uma análise de coloração pra escolher suas roupas"
+   },
+   "ro": {
+    "t": "să-ți faci o analiză cromatică ca să-ți alegi hainele"
+   }
+  },
+  {
+   "image": "images/source/7696149593574133024/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      590,
+      1090,
+      170,
+      90
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      164,
+      887,
+      753,
+      138
+     ],
+     "ecrire": [
+      130,
+      903,
+      820,
+      366
+     ],
+     "taille": 49.6,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "el truco de la toalla para afinar tu cintura"
+   },
+   "en": {
+    "t": "the towel trick for a snatched waist"
+   },
+   "hu": {
+    "t": "a törölközős trükk a karcsúbb derékért"
+   },
+   "sr": {
+    "t": "trik sa peškirom za uži struk"
+   },
+   "it": {
+    "t": "il trucco dell'asciugamano per un punto vita più sottile"
+   },
+   "pt-BR": {
+    "t": "o truque da toalha pra afinar a cintura"
+   },
+   "ro": {
+    "t": "trucul cu prosopul pentru o talie mai subțire"
+   }
+  },
+  {
+   "image": "images/source/7696149593574133024/7.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      320,
+      950,
+      400,
+      520
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      193,
+      749,
+      693,
+      198
+     ],
+     "ecrire": [
+      159,
+      765,
+      760,
+      426
+     ],
+     "taille": 46.4,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "acostúmbrate a aplicar aceite corporal un día sí y otro no, notarás la diferencia en tu piel"
+   },
+   "en": {
+    "t": "get used to applying body oil every other day, you'll notice the difference in your skin"
+   },
+   "hu": {
+    "t": "szokd meg, hogy kétnaponta testolajat használsz, látni fogod a különbséget a bőrödön"
+   },
+   "sr": {
+    "t": "navikni se da nanosiš ulje za telo svaki drugi dan, primetićeš razliku na koži"
+   },
+   "it": {
+    "t": "abituati ad applicare l'olio corpo un giorno sì e uno no, noterai la differenza sulla pelle"
+   },
+   "pt-BR": {
+    "t": "acostuma a passar óleo corporal dia sim, dia não, você vai notar a diferença na pele"
+   },
+   "ro": {
+    "t": "obișnuiește-te să aplici ulei de corp o zi da, una nu, o să vezi diferența pe piele"
+   }
+  },
+  {
+   "image": "images/source/7696149593574133024/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      290,
+      917,
+      500,
+      78
+     ],
+     "ecrire": [
+      256,
+      933,
+      568,
+      306
+     ],
+     "taille": 56.2,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      119,
+      1384,
+      843,
+      119
+     ],
+     "ecrire": [
+      85,
+      1400,
+      910,
+      347
+     ],
+     "taille": 41.3,
+     "pas": 1.3
+    }
+   ],
+   "es": {
+    "t": "el truco de la silla",
+    "s": "perfecto para trabajar los glúteos incluso mientras estás sentada"
+   },
+   "en": {
+    "t": "the chair trick",
+    "s": "perfect for working your glutes even while you're sitting"
+   },
+   "hu": {
+    "t": "a széktrükk",
+    "s": "tökéletes a fenék edzésére, még ülés közben is"
+   },
+   "sr": {
+    "t": "trik sa stolicom",
+    "s": "savršeno za rad na gluteusu čak i dok sediš"
+   },
+   "it": {
+    "t": "il trucco della sedia",
+    "s": "perfetto per allenare i glutei anche mentre sei seduta"
+   },
+   "pt-BR": {
+    "t": "o truque da cadeira",
+    "s": "perfeito pra trabalhar os glúteos mesmo sentada"
+   },
+   "ro": {
+    "t": "trucul cu scaunul",
+    "s": "perfect pentru fesieri chiar și când stai jos"
+   }
+  },
+  {
+   "image": "images/banque/bol-fraises-granola.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

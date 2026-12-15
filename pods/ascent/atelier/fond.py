@@ -42,7 +42,9 @@ for i, s in enumerate(post["slides"], start=1):
         continue
     img = cv2.imread(os.path.join(racine, s["image"]))
     masque = np.zeros(img.shape[:2], np.uint8)
-    for x, y, l, h in e.get("zones", []):
+    for x, y, l, h, *propre in e.get("zones", []):
+        # Une zone peut avoir son propre seuil (5e nombre) : son blanc sur un ciel clair (REACHER, 14/12).
+        seuil = propre[0] if propre else e.get("seuil", 120)
         morceau = img[y : y + h, x : x + l].astype(np.int32)
         if e.get("contour"):
             # Son texte blanc cerné de noir (« words for the feelings », 13/12) : les blancs collés à du noir,
@@ -60,9 +62,9 @@ for i, s in enumerate(post["slides"], start=1):
         if e.get("local"):
             voisin = cv2.medianBlur(img[y : y + h, x : x + l], 51).astype(np.int32)
             ecart = morceau - voisin
-            clair = ecart.sum(axis=2) > e.get("seuil", 120)
+            clair = ecart.sum(axis=2) > seuil
             b_, g_, r_ = morceau[..., 0], morceau[..., 1], morceau[..., 2]
-            corail = (r_ > 170) & (r_ - g_ > 70) & (r_ - b_ > 60) & (np.abs(ecart).sum(axis=2) > e.get("seuil", 120) / 2)
+            corail = (r_ > 170) & (r_ - g_ > 70) & (r_ - b_ > 60) & (np.abs(ecart).sum(axis=2) > seuil / 2)
             masque[y : y + h, x : x + l] = np.maximum(masque[y : y + h, x : x + l], (clair | corail).astype(np.uint8) * 255)
             continue
         bord = np.concatenate([morceau[:4].reshape(-1, 3), morceau[-4:].reshape(-1, 3), morceau[:, :4].reshape(-1, 3), morceau[:, -4:].reshape(-1, 3)])

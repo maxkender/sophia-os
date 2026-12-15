@@ -1,0 +1,433 @@
+{
+ "id": "ym-032",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7645004244604685590",
+  "vues": 115800,
+  "publie_le": "2026-05-28",
+  "accroche": "Treating yourself / Also treating yourself"
+ },
+ "titre": {
+  "en": "Treating yourself / Also treating yourself",
+  "hu": "Kényeztetés / Ez is kényeztetés",
+  "sr": "Častiš sebe / I ovo je čašćenje",
+  "it": "Coccolarsi / Anche questo è coccolarsi",
+  "ro": "Te răsfeți / Și asta e răsfăț",
+  "pt-BR": "Se mimar / Também é se mimar",
+  "tr": "Kendini şımartmak / Bu da kendini şımartmak"
+ },
+ "legendes": {
+  "en": "a good time without eating 🕯️\n\n#selfcare #weightlossjourney #healthyhabits #mindseteating #glowup",
+  "hu": "jó idő evés nélkül 🕯️\n\n#onfejlesztes #fogyas #egeszsegesszokasok #onszeretet #glowup",
+  "sr": "lepo vreme bez jela 🕯️\n\n#brigaosebi #mrsavljenje #zdravenavike #motivacija #glowup",
+  "it": "divertirsi senza mangiare 🕯️\n\n#prendersicuradise #dimagrire #abitudinisane #motivazione #glowup",
+  "ro": "distracție fără mâncare 🕯️\n\n#ingrijirepersonala #slabire #obiceiurisanatoase #motivatie #glowup",
+  "pt-BR": "se divertir sem comer 🕯️\n\n#autocuidado #emagrecimento #habitossaudaveis #motivacao #glowup",
+  "tr": "yemeden keyif yapmak 🕯️\n\n#kendinebakım #zayıflama #sağlıklıalışkanlıklar #motivasyon #glowup"
+ },
+ "musique": {
+  "titre": "Midnight Sun (Girls Trip)",
+  "url": "https://www.tiktok.com/music/midnight-sun-girls-trip-7633944416449939472"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « Treating yourself / Also treating yourself » (115,8 k, 28/05/2026), son menu de restauration rapide contre une récompense qui ne se mange pas. Remake SANS IA : ses 2 slides gardées, le menu (boîte et gobelet à marque) flouté, son objet pour adulte remplacé par une vraie photo de bougies de la banque de l'OS (images/banque/bougies.jpg, 0d6e12d8) : un compte d'appli ne montre pas d'objet sexuel ; ses textes repeints à son rose uni et réécrits dans chaque langue sans marque, ses calories et son prix du menu gardés (le prix de son objet retiré, il ne vaut pas pour les bougies). Slide Calyra en 2e, entre ses deux slides (images/source/7588124463682604310/3.jpg, comme ym-021).",
+ "images": {
+  "images/source/7645004244604685590/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7645004244604685590",
+   "slide": 1
+  },
+  "images/source/7645004244604685590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7645004244604685590",
+   "slide": 2
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  },
+  "images/banque/bougies.jpg": {
+   "source": "banque de l'OS",
+   "banque": "0d6e12d8-a533-4f34-b025-522d7dc69450"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7645004244604685590/1.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      90,
+      60,
+      380,
+      170
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      570,
+      60,
+      450,
+      170
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      60,
+      1070,
+      460,
+      230
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      600,
+      1070,
+      400,
+      230
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      40,
+      505,
+      460,
+      315
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      40,
+      505,
+      460,
+      315
+     ]
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "src": "images/banque/bougies.jpg",
+     "box": [
+      585,
+      290,
+      435,
+      735
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      70,
+      440,
+      150
+     ],
+     "taille": 64,
+     "pas": 1.22,
+     "largeur": 440
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      560,
+      70,
+      480,
+      150
+     ],
+     "taille": 64,
+     "pas": 1.22,
+     "largeur": 480
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      50,
+      1075,
+      480,
+      220
+     ],
+     "taille": 42,
+     "pas": 1.45,
+     "largeur": 470
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      580,
+      1075,
+      450,
+      220
+     ],
+     "taille": 42,
+     "pas": 1.45,
+     "largeur": 440
+    }
+   ],
+   "en": {
+    "a": "Treating\nyourself",
+    "b": "Also treating\nyourself",
+    "c": "Large fried\nchicken meal\n1136 kcal\n£13.19",
+    "d": "Scented candles\nNot one-time use\n0 kcal"
+   },
+   "hu": {
+    "a": "Kényeztetés",
+    "b": "Ez is\nkényeztetés",
+    "c": "Nagy rántott\ncsirkés menü\n1136 kcal\n£13.19",
+    "d": "Illatgyertyák\nTöbbször használható\n0 kcal"
+   },
+   "sr": {
+    "a": "Častiš\nsebe",
+    "b": "I ovo je\nčašćenje",
+    "c": "Veliki meni s pohovanom piletinom\n1136 kcal\n£13.19",
+    "d": "Mirisne sveće\nTraju više puta\n0 kcal"
+   },
+   "it": {
+    "a": "Coccolarsi",
+    "b": "Anche questo\nè coccolarsi",
+    "c": "Menu grande di\npollo fritto\n1136 kcal\n£13.19",
+    "d": "Candele profumate\nNon monouso\n0 kcal"
+   },
+   "ro": {
+    "a": "Te\nrăsfeți",
+    "b": "Și asta e\nrăsfăț",
+    "c": "Meniu mare\ncu pui prăjit\n1136 kcal\n£13.19",
+    "d": "Lumânări parfumate\nSe folosesc\nde multe ori\n0 kcal"
+   },
+   "pt-BR": {
+    "a": "Se mimar",
+    "b": "Também é\nse mimar",
+    "c": "Combo grande\nde frango frito\n1136 kcal\n£13.19",
+    "d": "Velas aromáticas\nDá pra usar\nvárias vezes\n0 kcal"
+   },
+   "tr": {
+    "a": "Kendini\nşımartmak",
+    "b": "Bu da kendini\nşımartmak",
+    "c": "Büyük kızarmış\ntavuk menüsü\n1136 kcal\n£13.19",
+    "d": "Kokulu mumlar\nTek kullanımlık değil\n0 kcal"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check my day:\nmy plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a napom: a tányéraimmal",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam svoj dan: tanjirima",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo la mia giornata: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific ziua: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meu dia: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Günümü böyle kontrol ediyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7645004244604685590/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      60,
+      200,
+      960,
+      950
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      220,
+      960,
+      400
+     ],
+     "taille": 76,
+     "pas": 1.3,
+     "largeur": 960
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      720,
+      960,
+      400
+     ],
+     "taille": 76,
+     "pas": 1.3,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "p1": "This is your sign to write a\nlist of treats you’d love to\nhave that aren’t food/drink.",
+    "p2": "Because you deserve\nto treat yourself, without\ncompromising your\ncalorie deficit."
+   },
+   "hu": {
+    "p1": "Ez a jel, hogy írj egy listát azokról a jutalmakról, amik nem étel vagy ital.",
+    "p2": "Mert megérdemled, hogy kényeztesd magad, a kalóriadeficited feláldozása nélkül."
+   },
+   "sr": {
+    "p1": "Ovo je tvoj znak da\nnapišeš listu nagrada\nkoje bi volela, a nisu\nhrana ni piće.",
+    "p2": "Jer zaslužuješ da se počastiš, a da ne ugroziš kalorijski deficit."
+   },
+   "it": {
+    "p1": "Questo è il tuo segnale per scrivere una lista di premi che ami e che non sono cibo né bevande.",
+    "p2": "Perché meriti di coccolarti, senza compromettere il tuo deficit calorico."
+   },
+   "ro": {
+    "p1": "Acesta e semnul tău să scrii o listă de răsfățuri care nu sunt mâncare sau băutură.",
+    "p2": "Pentru că meriți să te răsfeți, fără să-ți strici deficitul caloric."
+   },
+   "pt-BR": {
+    "p1": "Esse é o seu sinal pra\nescrever uma lista de\nmimos que você ama e que\nnão são comida nem bebida.",
+    "p2": "Porque você merece se mimar, sem comprometer seu déficit calórico."
+   },
+   "tr": {
+    "p1": "Bu, yiyecek ya da içecek olmayan ödüllerin listesini yazman için işaret.",
+    "p2": "Çünkü kalori açığını bozmadan kendini şımartmayı hak ediyorsun."
+   }
+  }
+ ]
+}

@@ -30,7 +30,17 @@
     "sr": "Oženi je ako ima ovih 10 zelenih zastavica.",
     "pt-BR": "Case com ela se ela tem estes 10 green flags.",
     "sk": "Vezmi si ju, ak má týchto 10 zelených vlajok.",
-    "es": "Cásate con ella si tiene estas 10 banderas verdes."
+    "es": "Cásate con ella si tiene estas 10 banderas verdes.",
+    "de": "Heirate sie, wenn sie diese 10 Green Flags hat.",
+    "cs": "Ožeň se s ní, pokud má těchto 10 zelených vlajek.",
+    "lv": "Precies viņu, ja viņai ir šie 10 zaļie karodziņi.",
+    "pl": "Ożeń się z nią, jeśli ma te 10 zielonych flag.",
+    "hr": "Oženi se njom ako ima ovih 10 zelenih zastavica.",
+    "lt": "Vesk ją, jei ji turi šias 10 žalių vėliavėlių.",
+    "fr": "Épouse-la si elle a ces 10 green flags.",
+    "fi": "Nai hänet, jos hänellä on nämä 10 vihreää lippua.",
+    "bg": "Ожени се за нея, ако има тези 10 зелени флага.",
+    "sv": "Gift dig med henne om hon har de här 10 gröna flaggorna."
   },
   "legendes": {
     "en": "#greenflagsinwomen #tipsformen #datingadvice ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "CÁSATE CON ELLA\nSI TIENE ESTAS\n10 BANDERAS\nVERDES."
+      },
+      "de": {
+        "titre": "HEIRATE SIE, WENN SIE\nDIESE 10\nGREEN FLAGS HAT."
+      },
+      "cs": {
+        "titre": "OŽEŇ SE S NÍ, POKUD\nMÁ TĚCHTO 10\nZELENÝCH VLAJEK."
+      },
+      "lv": {
+        "titre": "PRECIES VIŅU, JA VIŅAI\nIR ŠIE 10\nZAĻIE KARODZIŅI."
+      },
+      "pl": {
+        "titre": "OŻEŃ SIĘ Z NIĄ,\nJEŚLI MA TE 10\nZIELONYCH FLAG."
+      },
+      "hr": {
+        "titre": "OŽENI SE NJOM AKO\nIMA OVIH 10\nZELENIH ZASTAVICA."
+      },
+      "lt": {
+        "titre": "VEDYK JĄ, JEI JI TURI\nŠIUOS 10\nŽALIAS VĖLIAVĖLES."
+      },
+      "fr": {
+        "titre": "ÉPOUSE-LA SI ELLE A\nCES 10\nGREEN FLAGS."
+      },
+      "fi": {
+        "titre": "NAI HÄNET, JOS\nHÄNELLÄ ON NÄMÄ 10\nVIHREÄÄ LIPPUA."
+      },
+      "bg": {
+        "titre": "ОЖЕНИ СЕ ЗА НЕЯ, АКО\nИМА ТЕЗИ 10\nЗЕЛЕНИ ФЛАГА."
+      },
+      "sv": {
+        "titre": "GIFT DIG MED HENNE\nOM HON HAR DE HÄR\n10 GRÖNA FLAGGORNA."
       }
     },
     {
@@ -155,6 +205,96 @@
           "**La paz es un regalo.**",
           "**2. Está de tu lado.**",
           "Confía en tu criterio, incluso antes de saber toda la historia."
+        ]
+      },
+      "de": {
+        "titre": "1. Sie macht dein Leben friedlich",
+        "paragraphes": [
+          "Du kommst heim und atmest auf.",
+          "**Frieden ist ein Geschenk.**",
+          "**2. Sie steht auf deiner Seite.**",
+          "Sie vertraut deinem Urteil,\nauch vor der ganzen Geschichte."
+        ]
+      },
+      "cs": {
+        "titre": "1. Dělá tvůj život klidným",
+        "paragraphes": [
+          "Přijdeš domů a vydechneš.",
+          "**Klid je dar.**",
+          "**2. Je na tvé straně.**",
+          "Věří tvému úsudku,\ni dřív než zná celý příběh."
+        ]
+      },
+      "lv": {
+        "titre": "1. Viņa dara tavu dzīvi mierīgu",
+        "paragraphes": [
+          "Tu pārnāc mājās un uzelpo.",
+          "**Miers ir dāvana.**",
+          "**2. Viņa ir tavā pusē.**",
+          "Viņa uzticas tavam spriedumam,\npat pirms zina visu stāstu."
+        ]
+      },
+      "pl": {
+        "titre": "1. Sprawia, że życie jest spokojne",
+        "paragraphes": [
+          "Wracasz do domu i wypuszczasz oddech.",
+          "**Spokój to dar.**",
+          "**2. Jest po twojej stronie.**",
+          "Ufa twojemu osądowi,\nnawet zanim pozna całą historię."
+        ]
+      },
+      "hr": {
+        "titre": "1. Čini tvoj život mirnim",
+        "paragraphes": [
+          "Dođeš kući i odahneš.",
+          "**Mir je dar.**",
+          "**2. Na tvojoj je strani.**",
+          "Vjeruje tvojoj procjeni,\nčak i prije cijele priče."
+        ]
+      },
+      "lt": {
+        "titre": "1. Ji daro tavo gyvenimą ramų",
+        "paragraphes": [
+          "Grįžti namo ir atsikvepi.",
+          "**Ramybė yra dovana.**",
+          "**2. Ji tavo pusėje.**",
+          "Ji pasitiki tavo sprendimu,\nnet nežinodama visos istorijos."
+        ]
+      },
+      "fr": {
+        "titre": "1. Elle apaise ta vie",
+        "paragraphes": [
+          "Tu rentres et tu souffles.",
+          "**La paix est un cadeau.**",
+          "**2. Elle est de ton côté.**",
+          "Elle fait confiance à ton jugement,\nmême avant d'avoir toute l'histoire."
+        ]
+      },
+      "fi": {
+        "titre": "1. Hän tekee elämästäsi rauhallista",
+        "paragraphes": [
+          "Tulet kotiin ja hengität ulos.",
+          "**Rauha on lahja.**",
+          "**2. Hän on puolellasi.**",
+          "Hän luottaa arvioosi,\nvaikka ei tietäisi koko tarinaa."
+        ]
+      },
+      "bg": {
+        "titre": "1. Прави живота ти спокоен",
+        "paragraphes": [
+          "Прибираш се и въздъхваш.",
+          "**Спокойствието е дар.**",
+          "**2. Тя е на твоя страна.**",
+          "Вярва на преценката ти,\nдори преди да знае цялата история."
+        ]
+      },
+      "sv": {
+        "titre": "1. Hon gör ditt liv lugnt",
+        "paragraphes": [
+          "Du kommer hem och andas ut.",
+          "**Lugn är en gåva.**",
+          "**2. Hon står på din sida.**",
+          "Hon litar på ditt omdöme,\nän innan hon hört hela historien."
         ]
       }
     },
@@ -240,6 +380,96 @@
           "**4. Asume sus errores.**",
           "Puede decir “me equivoqué”."
         ]
+      },
+      "de": {
+        "titre": "3. Sie ist ehrlich",
+        "paragraphes": [
+          "Keine Lügen, keine Spielchen.",
+          "**Wahrheit fühlt sich sicher an.**",
+          "**4. Sie steht zu ihren Fehlern.**",
+          "Sie kann sagen: „Ich lag falsch.“"
+        ]
+      },
+      "cs": {
+        "titre": "3. Je upřímná",
+        "paragraphes": [
+          "Žádné lži, žádné hry.",
+          "**Pravda působí bezpečně.**",
+          "**4. Přiznává své chyby.**",
+          "Umí říct „Mýlila jsem se.“"
+        ]
+      },
+      "lv": {
+        "titre": "3. Viņa ir godīga",
+        "paragraphes": [
+          "Bez meliem, bez spēlēm.",
+          "**Patiesība šķiet droša.**",
+          "**4. Viņa atzīst savas kļūdas.**",
+          "Viņa spēj teikt „Es kļūdījos.”"
+        ]
+      },
+      "pl": {
+        "titre": "3. Jest szczera",
+        "paragraphes": [
+          "Bez kłamstw, bez gierek.",
+          "**Prawda daje poczucie bezpieczeństwa.**",
+          "**4. Przyznaje się do błędów.**",
+          "Potrafi powiedzieć „Myliłam się.”"
+        ]
+      },
+      "hr": {
+        "titre": "3. Iskrena je",
+        "paragraphes": [
+          "Bez laži, bez igrica.",
+          "**Istina djeluje sigurno.**",
+          "**4. Priznaje svoje pogreške.**",
+          "Može reći „Pogriješila sam.”"
+        ]
+      },
+      "lt": {
+        "titre": "3. Ji sąžininga",
+        "paragraphes": [
+          "Jokių melų, jokių žaidimų.",
+          "**Tiesa jaučiasi saugiai.**",
+          "**4. Ji pripažįsta savo klaidas.**",
+          "Ji gali pasakyti „Klydau.”"
+        ]
+      },
+      "fr": {
+        "titre": "3. Elle est honnête",
+        "paragraphes": [
+          "Pas de mensonges, pas de jeux.",
+          "**La vérité rassure.**",
+          "**4. Elle assume ses erreurs.**",
+          "Elle sait dire « J'avais tort. »"
+        ]
+      },
+      "fi": {
+        "titre": "3. Hän on rehellinen",
+        "paragraphes": [
+          "Ei valheita, ei pelejä.",
+          "**Totuus tuntuu turvalliselta.**",
+          "**4. Hän myöntää virheensä.**",
+          "Hän osaa sanoa ”Olin väärässä.”"
+        ]
+      },
+      "bg": {
+        "titre": "3. Честна е",
+        "paragraphes": [
+          "Без лъжи, без игри.",
+          "**Истината е сигурна.**",
+          "**4. Признава грешките си.**",
+          "Може да каже „Грешах.”"
+        ]
+      },
+      "sv": {
+        "titre": "3. Hon är ärlig",
+        "paragraphes": [
+          "Inga lögner, inga spel.",
+          "**Sanning känns tryggt.**",
+          "**4. Hon står för sina misstag.**",
+          "Hon kan säga ”Jag hade fel.”"
+        ]
       }
     },
     {
@@ -323,6 +553,96 @@
           "**Nunca te pide que te achiques.**",
           "**6. Tiene sus propias metas.**",
           "Ella también trabaja en sí misma."
+        ]
+      },
+      "de": {
+        "titre": "5. Sie respektiert deine Mission",
+        "paragraphes": [
+          "Sie unterstützt deinen Fokus.",
+          "**Sie verlangt nie, dass du kleiner wirst.**",
+          "**6. Sie hat eigene Ziele.**",
+          "Sie arbeitet auch an sich."
+        ]
+      },
+      "cs": {
+        "titre": "5. Respektuje tvé poslání",
+        "paragraphes": [
+          "Podporuje tvé soustředění.",
+          "**Nikdy nechce, abys byl menší.**",
+          "**6. Má vlastní cíle.**",
+          "Pracuje i na sobě."
+        ]
+      },
+      "lv": {
+        "titre": "5. Viņa cienī tavu misiju",
+        "paragraphes": [
+          "Viņa atbalsta tavu fokusu.",
+          "**Viņa nekad neprasa tev sarukt.**",
+          "**6. Viņai ir savi mērķi.**",
+          "Viņa strādā arī pie sevis."
+        ]
+      },
+      "pl": {
+        "titre": "5. Szanuje twoją misję",
+        "paragraphes": [
+          "Wspiera twoje skupienie.",
+          "**Nigdy nie każe ci się pomniejszać.**",
+          "**6. Ma własne cele.**",
+          "Pracuje też nad sobą."
+        ]
+      },
+      "hr": {
+        "titre": "5. Poštuje tvoju misiju",
+        "paragraphes": [
+          "Podržava tvoj fokus.",
+          "**Nikad ne traži da se smanjiš.**",
+          "**6. Ima vlastite ciljeve.**",
+          "Radi i na sebi."
+        ]
+      },
+      "lt": {
+        "titre": "5. Ji gerbia tavo misiją",
+        "paragraphes": [
+          "Ji palaiko tavo susitelkimą.",
+          "**Ji niekada neprašo tavęs mažėti.**",
+          "**6. Ji turi savų tikslų.**",
+          "Ji dirba ir su savimi."
+        ]
+      },
+      "fr": {
+        "titre": "5. Elle respecte ta mission",
+        "paragraphes": [
+          "Elle soutient ta concentration.",
+          "**Elle ne te demande jamais de te faire petit.**",
+          "**6. Elle a ses propres objectifs.**",
+          "Elle travaille aussi sur elle."
+        ]
+      },
+      "fi": {
+        "titre": "5. Hän kunnioittaa tehtävääsi",
+        "paragraphes": [
+          "Hän tukee keskittymistäsi.",
+          "**Hän ei koskaan pyydä sinua pienenemään.**",
+          "**6. Hänellä on omat tavoitteet.**",
+          "Hän työstää myös itseään."
+        ]
+      },
+      "bg": {
+        "titre": "5. Уважава мисията ти",
+        "paragraphes": [
+          "Подкрепя фокуса ти.",
+          "**Никога не иска да се смаляваш.**",
+          "**6. Има свои цели.**",
+          "Работи и върху себе си."
+        ]
+      },
+      "sv": {
+        "titre": "5. Hon respekterar ditt uppdrag",
+        "paragraphes": [
+          "Hon stöttar ditt fokus.",
+          "**Hon ber dig aldrig bli mindre.**",
+          "**6. Hon har egna mål.**",
+          "Hon arbetar på sig själv också."
         ]
       }
     },
@@ -409,6 +729,96 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "7. Sie ist neugierig auf die Welt",
+        "avant": [
+          "Van Gogh malte Madame Ginoux,\ndie in Arles ein Café führte.\nFrag sie, wen sie malen würde."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "7. Je zvědavá na svět",
+        "avant": [
+          "Van Gogh namaloval madame Ginouxovou,\nkterá vedla kavárnu v Arles.\nZeptej se jí, koho by namalovala."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "7. Viņai interesē pasaule",
+        "avant": [
+          "Van Gogs gleznoja madāmu Žinū,\nkas Arlā vadīja kafejnīcu.\nPajautā, ko viņa gleznotu."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "7. Jest ciekawa świata",
+        "avant": [
+          "Van Gogh namalował madame Ginoux,\nktóra prowadziła kawiarnię w Arles.\nZapytaj ją, kogo by namalowała."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "7. Znatiželjna je za svijet",
+        "avant": [
+          "Van Gogh je naslikao madame Ginoux,\nkoja je vodila kafić u Arlesu.\nPitaj je koga bi ona naslikala."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "7. Ji smalsi pasauliui",
+        "avant": [
+          "Van Gogas nutapė madam Ginu,\nvadovavusią kavinei Arlyje.\nPaklausk, ką ji pati nutapytų."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "7. Elle est curieuse du monde",
+        "avant": [
+          "Van Gogh a peint Madame Ginoux,\nqui tenait un café à Arles.\nDemande-lui qui elle peindrait."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "7. Hän on utelias maailmasta",
+        "avant": [
+          "Van Gogh maalasi madame Ginoux’n,\njoka piti kahvilaa Arlesissa.\nKysy, ketä hän maalaisi."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "7. Любопитна е към света",
+        "avant": [
+          "Ван Гог нарисувал мадам Жину,\nкоято държала кафене в Арл.\nПитай я кого би нарисувала."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "7. Hon är nyfiken på världen",
+        "avant": [
+          "Van Gogh målade madame Ginoux,\nsom drev ett kafé i Arles.\nFråga vem hon skulle måla."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -493,6 +903,96 @@
           "**9. Es amable con todos.**",
           "El camarero, tu madre, un desconocido."
         ]
+      },
+      "de": {
+        "titre": "8. Sie zeigt Zuneigung",
+        "paragraphes": [
+          "Eine Umarmung, ein Zettel, eine Hand auf deinem Arm.",
+          "**Du fühlst dich gewollt.**",
+          "**9. Sie ist zu allen freundlich.**",
+          "Der Kellner, deine Mutter, ein Fremder."
+        ]
+      },
+      "cs": {
+        "titre": "8. Projevuje city",
+        "paragraphes": [
+          "Objetí, vzkaz, ruka na tvé paži.",
+          "**Cítíš se chtěný.**",
+          "**9. Je milá ke všem.**",
+          "K číšníkovi, tvé mámě, cizímu člověku."
+        ]
+      },
+      "lv": {
+        "titre": "8. Viņa izrāda maigumu",
+        "paragraphes": [
+          "Apskāviens, zīmīte, roka uz tava elkoņa.",
+          "**Tu jūties vēlams.**",
+          "**9. Viņa ir laipna pret visiem.**",
+          "Viesmīli, tavu mammu, svešinieku."
+        ]
+      },
+      "pl": {
+        "titre": "8. Okazuje czułość",
+        "paragraphes": [
+          "Uścisk, karteczka, dłoń na twoim ramieniu.",
+          "**Czujesz się chciany.**",
+          "**9. Jest miła dla wszystkich.**",
+          "Dla kelnera, twojej mamy, obcego."
+        ]
+      },
+      "hr": {
+        "titre": "8. Pokazuje nježnost",
+        "paragraphes": [
+          "Zagrljaj, bilješka, ruka na tvojoj ruci.",
+          "**Osjećaš se željenim.**",
+          "**9. Ljubazna je prema svima.**",
+          "Prema konobaru, tvojoj majci, strancu."
+        ]
+      },
+      "lt": {
+        "titre": "8. Ji rodo švelnumą",
+        "paragraphes": [
+          "Apkabinimas, raštelis, ranka ant tavo rankos.",
+          "**Jautiesi trokštamas.**",
+          "**9. Ji maloni visiems.**",
+          "Padavėjui, tavo mamai, nepažįstamajam."
+        ]
+      },
+      "fr": {
+        "titre": "8. Elle montre son affection",
+        "paragraphes": [
+          "Un câlin, un mot, une main sur ton bras.",
+          "**Tu te sens désiré.**",
+          "**9. Elle est gentille avec tous.**",
+          "Le serveur, ta mère, un inconnu."
+        ]
+      },
+      "fi": {
+        "titre": "8. Hän osoittaa hellyyttä",
+        "paragraphes": [
+          "Halaus, lappu, käsi käsivarrellasi.",
+          "**Tunnet olevasi haluttu.**",
+          "**9. Hän on ystävällinen kaikille.**",
+          "Tarjoilijalle, äidillesi, tuntemattomalle."
+        ]
+      },
+      "bg": {
+        "titre": "8. Показва обич",
+        "paragraphes": [
+          "Прегръдка, бележка, ръка на ръката ти.",
+          "**Чувстваш се желан.**",
+          "**9. Мила е с всички.**",
+          "Със сервитьора, майка ти, непознат."
+        ]
+      },
+      "sv": {
+        "titre": "8. Hon visar tillgivenhet",
+        "paragraphes": [
+          "En kram, en lapp, en hand på din arm.",
+          "**Du känner dig önskad.**",
+          "**9. Hon är snäll mot alla.**",
+          "Servitören, din mamma, en främling."
+        ]
       }
     },
     {
@@ -558,6 +1058,76 @@
         "paragraphes": [
           "Metas en común. Quiere que triunfes.",
           "**No te frena. Te impulsa.**"
+        ]
+      },
+      "de": {
+        "titre": "10. Sie will gemeinsam wachsen",
+        "paragraphes": [
+          "Gemeinsame Ziele. Sie will, dass du Erfolg hast.",
+          "**Sie bremst dich nicht.**\n**Sie hebt dich.**"
+        ]
+      },
+      "cs": {
+        "titre": "10. Chce růst společně",
+        "paragraphes": [
+          "Společné cíle. Chce, abys uspěl.",
+          "**Nebrzdí tě.**\n**Zvedá tě.**"
+        ]
+      },
+      "lv": {
+        "titre": "10. Viņa grib augt kopā",
+        "paragraphes": [
+          "Kopīgi mērķi. Viņa grib, lai tev izdodas.",
+          "**Viņa tevi nebremzē.**\n**Viņa tevi paceļ.**"
+        ]
+      },
+      "pl": {
+        "titre": "10. Chce rozwijać się razem",
+        "paragraphes": [
+          "Wspólne cele. Chce, żebyś odniósł sukces.",
+          "**Nie spowalnia cię.**\n**Podnosi cię.**"
+        ]
+      },
+      "hr": {
+        "titre": "10. Želi rasti zajedno",
+        "paragraphes": [
+          "Zajednički ciljevi. Želi da uspiješ.",
+          "**Ne koči te.**\n**Podiže te.**"
+        ]
+      },
+      "lt": {
+        "titre": "10. Ji nori augti kartu",
+        "paragraphes": [
+          "Bendri tikslai. Ji nori, kad tau sektųsi.",
+          "**Ji tavęs nestabdo.**\n**Ji tave kelia.**"
+        ]
+      },
+      "fr": {
+        "titre": "10. Elle veut grandir ensemble",
+        "paragraphes": [
+          "Des objectifs communs. Elle veut que tu réussisses.",
+          "**Elle ne te freine pas.**\n**Elle te porte.**"
+        ]
+      },
+      "fi": {
+        "titre": "10. Hän haluaa kasvaa yhdessä",
+        "paragraphes": [
+          "Yhteiset tavoitteet. Hän haluaa sinun onnistuvan.",
+          "**Hän ei hidasta sinua.**\n**Hän nostaa sinua.**"
+        ]
+      },
+      "bg": {
+        "titre": "10. Иска да растете заедно",
+        "paragraphes": [
+          "Общи цели. Иска ти да успееш.",
+          "**Не те бави.**\n**Издига те.**"
+        ]
+      },
+      "sv": {
+        "titre": "10. Hon vill växa tillsammans",
+        "paragraphes": [
+          "Gemensamma mål. Hon vill att du lyckas.",
+          "**Hon bromsar dig inte.**\n**Hon lyfter dig.**"
         ]
       }
     },
@@ -625,6 +1195,76 @@
           "Las banderas verdes no gritan. Aparecen cada día.",
           "**Encuéntrala. Y sé tú también su bandera verde.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Green Flags schreien nicht.\nSie zeigen sich jeden Tag.",
+          "**Finde sie. Dann sei auch ihre Green Flag.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Zelené vlajky nekřičí.\nUkazují se každý den.",
+          "**Najdi ji. Pak buď i ty její zelenou vlajkou.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Zaļie karodziņi nekliedz.\nTie parādās katru dienu.",
+          "**Atrodi viņu. Tad esi arī tu viņas zaļais karodziņš.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Zielone flagi nie krzyczą.\nPojawiają się każdego dnia.",
+          "**Znajdź ją. Potem sam bądź jej zieloną flagą.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Zelene zastavice ne viču.\nPojavljuju se svaki dan.",
+          "**Pronađi je. Zatim budi i ti njezina zelena zastavica.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Žaliosios vėliavėlės nešaukia.\nJos rodosi kasdien.",
+          "**Surask ją. Tada pats būk jos žalia vėliavėlė.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Les green flags ne crient pas.\nElles se montrent chaque jour.",
+          "**Trouve-la. Puis sois aussi sa green flag.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Vihreät liput eivät huuda.\nNe näkyvät joka päivä.",
+          "**Löydä hänet. Ole sitten itsekin hänen vihreä lippunsa.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Зелените флагове не крещят.\nПоявяват се всеки ден.",
+          "**Намери я. После бъди и ти нейният зелен флаг.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Gröna flaggor skriker inte.\nDe dyker upp varje dag.",
+          "**Hitta henne. Var sedan också hennes gröna flagga.**"
+        ]
       }
     },
     {
@@ -672,6 +1312,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

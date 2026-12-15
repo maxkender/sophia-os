@@ -1,0 +1,783 @@
+{
+  "id": "pe-022",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+    "vues": 10500,
+    "publie_le": "2026-12-12",
+    "accroche": "10/10 habits to make you quietly mysterious"
+  },
+  "titre": {
+    "en": "10/10 habits to make you quietly mysterious",
+    "hu": "10/10 szokás, amitől csendesen titokzatos leszel",
+    "sr": "10/10 navika da budeš tiho tajanstvena",
+    "it": "10/10 abitudini per diventare silenziosamente misteriosa",
+    "pt-BR": "10/10 hábitos para ficar silenciosamente misteriosa",
+    "ro": "10/10 obiceiuri care te fac liniștit de misterioasă",
+    "el": "10/10 συνήθειες για να γίνεις ήσυχα μυστηριώδης"
+  },
+  "legendes": {
+    "en": "didn't post a single thing all weekend and three people asked me where i'd been #slowliving #selfimprovement",
+    "hu": "egész hétvégén semmit sem posztoltam, és hárman kérdezték, hol voltam\n\n#lassúélet #önfejlesztés",
+    "sr": "ceo vikend nisam ništa objavila i troje me je pitalo gde sam bila\n\n#sporiživot #samorazvoj",
+    "it": "non ho postato niente tutto il weekend e in tre mi hanno chiesto dove fossi\n\n#slowliving #crescitapersonale",
+    "pt-BR": "não postei nada o fim de semana inteiro e três pessoas perguntaram onde eu estava\n\n#vidadevagar #autoconhecimento",
+    "ro": "n-am postat nimic tot weekendul și trei oameni m-au întrebat unde am fost\n\n#viațălentă #dezvoltarepersonală",
+    "el": "δεν ανέβασα τίποτα όλο το σαββατοκύριακο και τρεις με ρώτησαν πού ήμουν\n\n#αργήζωή #αυτοβελτίωση"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7392007547152059168"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 ; sa police étroite (Arial Narrow) en Arimo resserré",
+  "images": {
+    "images/source/7718526599880133918/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+      "slide": 1
+    },
+    "images/source/7718526599880133918/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+      "slide": 2
+    },
+    "images/source/7718526599880133918/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+      "slide": 3
+    },
+    "images/source/7718526599880133918/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+      "slide": 4
+    },
+    "images/source/7718526599880133918/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+      "slide": 5
+    },
+    "images/source/7718526599880133918/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7718526599880133918",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/degas-danse.jpg": {
+      "musee": "The Met",
+      "id": "438817",
+      "titre": "The Dance Class",
+      "artiste": "Edgar Degas",
+      "date": "1874",
+      "url": "https://www.metmuseum.org/art/collection/search/438817"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          70,
+          405,
+          850,
+          200
+        ]
+      ],
+      "obstacles": [
+        [
+          89,
+          625,
+          546,
+          410
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 480,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 950,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.75
+        }
+      ],
+      "image": "images/source/7718526599880133918/1.jpg",
+      "en": {
+        "t": "10/10 habits to make you\nquietly mysterious"
+      },
+      "hu": {
+        "t": "10/10 szokás, amitől\ncsendesen titokzatos leszel"
+      },
+      "sr": {
+        "t": "10/10 navika da budeš\ntiho tajanstvena"
+      },
+      "it": {
+        "t": "10/10 abitudini per diventare\nsilenziosamente misteriosa"
+      },
+      "pt-BR": {
+        "t": "10/10 hábitos para ficar\nsilenciosamente misteriosa"
+      },
+      "ro": {
+        "t": "10/10 obiceiuri care te fac\nliniștit de misterioasă"
+      },
+      "el": {
+        "t": "10/10 συνήθειες για να γίνεις\nήσυχα μυστηριώδης"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          340,
+          880,
+          265
+        ],
+        [
+          535,
+          670,
+          420,
+          240
+        ],
+        [
+          60,
+          985,
+          880,
+          130
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          618,
+          443,
+          335
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 416,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 514,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 723,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 360,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1035,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7718526599880133918/2.jpg",
+      "en": {
+        "t": "i. live more than you post",
+        "c": "go somewhere great and don't post it. not even a story.",
+        "s": "_people get curious about what they can't see_, and you get to just enjoy it.",
+        "d": "keep one good thing a week just for you. _let them wonder._"
+      },
+      "hu": {
+        "t": "i. élj többet, posztolj kevesebbet",
+        "c": "menj el valahova csodás helyre, és ne posztold. még sztoriban se.",
+        "s": "_az emberek kíváncsiak arra, amit nem látnak_, te pedig egyszerűen élvezed.",
+        "d": "tarts meg egy jó dolgot hetente csak magadnak. _hadd találgassanak._"
+      },
+      "sr": {
+        "t": "i. živi više nego što objavljuješ",
+        "c": "idi negde divno i ne objavi to. čak ni u storiju.",
+        "s": "_ljudi postanu radoznali za ono što ne vide_, a ti samo uživaš.",
+        "d": "zadrži jednu lepu stvar nedeljno samo za sebe. _neka se pitaju._"
+      },
+      "it": {
+        "t": "i. vivi più di quanto posti",
+        "c": "vai in un posto bellissimo e non postarlo. nemmeno una storia.",
+        "s": "_la gente è curiosa di ciò che non vede_, e tu te lo godi e basta.",
+        "d": "tieni una cosa bella a settimana solo per te. _lasciali chiedersi._"
+      },
+      "pt-BR": {
+        "t": "i. viva mais do que posta",
+        "c": "vá a um lugar incrível e não poste. nem um story.",
+        "s": "_as pessoas ficam curiosas com o que não veem_, e você só aproveita.",
+        "d": "guarde uma coisa boa por semana só para você. _deixe que imaginem._"
+      },
+      "ro": {
+        "t": "i. trăiește mai mult decât postezi",
+        "c": "mergi undeva minunat și nu posta. nici măcar un story.",
+        "s": "_oamenii devin curioși de ce nu văd_, iar tu doar te bucuri.",
+        "d": "păstrează un lucru bun pe săptămână doar pentru tine. _lasă-i să se întrebe._"
+      },
+      "el": {
+        "t": "i. ζήσε πιο πολύ, δείξε λιγότερα",
+        "c": "πήγαινε κάπου υπέροχα και μην το ανεβάσεις. ούτε καν story.",
+        "s": "_οι άλλοι περιεργάζονται ό,τι δεν βλέπουν_, κι εσύ απλώς το απολαμβάνεις.",
+        "d": "κράτα ένα ωραίο πράγμα την εβδομάδα μόνο για σένα. _άσ' τους να αναρωτιούνται._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          325,
+          880,
+          345
+        ],
+        [
+          535,
+          745,
+          420,
+          240
+        ],
+        [
+          60,
+          1060,
+          880,
+          75
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          692,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 397,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 587,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 760,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 550,
+          "base": 796,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 77,
+          "base": 1108,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7718526599880133918/3.jpg",
+      "en": {
+        "t": "ii. have a hobby nobody\nknows about",
+        "c": "pottery on tuesdays, a language on the train. something you just don't mention.",
+        "s": "_a little private life makes you more interesting_ when it finally comes up.",
+        "d": "start one this month. _tell people in march._"
+      },
+      "hu": {
+        "t": "ii. legyen egy hobbid,\namiről senki sem tud",
+        "c": "kedden fazekasság, a vonaton egy nyelv. valami, amit egyszerűen nem említesz.",
+        "s": "_egy kis magánélettől érdekesebb leszel_, amikor végül szóba kerül.",
+        "d": "kezdj bele egybe ebben a hónapban. _márciusban mondd el._"
+      },
+      "sr": {
+        "t": "ii. imaj hobi za koji\nniko ne zna",
+        "c": "grnčarstvo utorkom, jezik u vozu. nešto što jednostavno ne pominješ.",
+        "s": "_malo privatnog života čini te zanimljivijom_ kad se konačno pomene.",
+        "d": "počni nešto ovog meseca. _reci ljudima u martu._"
+      },
+      "it": {
+        "t": "ii. avere un hobby che\nnessuno conosce",
+        "c": "ceramica il martedì, una lingua sul treno. qualcosa che semplicemente non nomini.",
+        "s": "_un po' di vita privata ti rende più interessante_ quando finalmente salta fuori.",
+        "d": "iniziane uno questo mese. _dillo a marzo._"
+      },
+      "pt-BR": {
+        "t": "ii. tenha um hobby que\nninguém conhece",
+        "c": "cerâmica às terças, um idioma no trem. algo que você só não menciona.",
+        "s": "_um pouco de vida privada te deixa mais interessante_ quando finalmente aparece.",
+        "d": "comece um este mês. _conte em março._"
+      },
+      "ro": {
+        "t": "ii. ai un hobby despre\ncare nu știe nimeni",
+        "c": "olărit marțea, o limbă în tren. ceva ce pur și simplu nu pomenești.",
+        "s": "_puțină viață privată te face mai interesantă_ când în sfârșit iese la iveală.",
+        "d": "începe unul luna asta. _spune-le în martie._"
+      },
+      "el": {
+        "t": "ii. να έχεις ένα χόμπι\nπου δεν ξέρει κανείς",
+        "c": "κεραμική την τρίτη, μια γλώσσα στο τρένο. κάτι που απλώς δεν αναφέρεις.",
+        "s": "_λίγη ιδιωτική ζωή σε κάνει πιο ενδιαφέρουσα_ όταν τελικά βγει στην κουβέντα.",
+        "d": "ξεκίνα ένα αυτόν τον μήνα. _πες το τον μάρτιο._"
+      }
+    },
+    {
+      "efface": [
+        [
+          65,
+          195,
+          880,
+          440
+        ],
+        [
+          56,
+          662,
+          620,
+          375
+        ],
+        [
+          65,
+          1085,
+          880,
+          180
+        ]
+      ],
+      "obstacles": [
+        [
+          64,
+          671,
+          604,
+          358
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 86,
+          "base": 266,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 84,
+          "base": 460,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 760,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 86,
+          "base": 1133,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 760,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/degas-danse.jpg",
+        "a": [
+          64,
+          671,
+          604,
+          358
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "image": "images/source/7718526599880133918/4.jpg",
+      "en": {
+        "t": "iii. keep your phone in\nyour bag at parties",
+        "c": "the person who's actually in the room _is the one everyone notices_. i used to fill every quiet second at a party with my screen.",
+        "d": "at home i open the Artura app instead and learn one painting at a time. _slowly i'm becoming an expert in something that's only mine._"
+      },
+      "hu": {
+        "t": "iii. hagyd a telefonod a\ntáskádban a bulikon",
+        "c": "aki tényleg jelen van a szobában, _azt veszi észre mindenki_. régen minden csendes másodpercet a képernyőmmel töltöttem ki egy buliban.",
+        "d": "otthon inkább megnyitom az Artura appot, és egyszerre egy festményt tanulok meg. _lassan szakértője leszek valaminek, ami csak az enyém._"
+      },
+      "sr": {
+        "t": "iii. drži telefon u\ntorbi na žurkama",
+        "c": "osoba koja je zaista prisutna u sobi _je ona koju svi primete_. ranije sam svaku tihu sekundu na žurci popunjavala ekranom.",
+        "d": "kod kuće umesto toga otvorim aplikaciju Artura i učim jednu po jednu sliku. _polako postajem stručnjakinja za nešto što je samo moje._"
+      },
+      "it": {
+        "t": "iii. tieni il telefono in\nborsa alle feste",
+        "c": "chi è davvero presente nella stanza _è quella che tutti notano_. riempivo ogni secondo di silenzio a una festa con lo schermo.",
+        "d": "a casa invece apro l'app Artura e imparo un dipinto alla volta. _piano piano sto diventando esperta di qualcosa che è solo mio._"
+      },
+      "pt-BR": {
+        "t": "iii. deixe o celular na\nbolsa nas festas",
+        "c": "quem está realmente presente na sala _é quem todo mundo nota_. eu preenchia cada segundo de silêncio numa festa com a tela.",
+        "d": "em casa, abro o app Artura e aprendo uma pintura de cada vez. _aos poucos estou virando especialista em algo que é só meu._"
+      },
+      "ro": {
+        "t": "iii. ține telefonul în\ngeantă la petreceri",
+        "c": "cea care e cu adevărat prezentă în cameră _e cea pe care o observă toți_. umpleam fiecare secundă de liniște la o petrecere cu ecranul.",
+        "d": "acasă deschid în schimb aplicația Artura și învăț câte un tablou. _încet, devin expertă în ceva ce e doar al meu._"
+      },
+      "el": {
+        "t": "iii. κράτα το κινητό στην\nτσάντα στα πάρτι",
+        "c": "αυτή που είναι πραγματικά παρούσα στο δωμάτιο _είναι αυτή που προσέχουν όλοι_. γέμιζα κάθε ήσυχο δευτερόλεπτο σε ένα πάρτι με την οθόνη μου.",
+        "d": "στο σπίτι ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά. _σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          340,
+          880,
+          265
+        ],
+        [
+          535,
+          670,
+          420,
+          240
+        ],
+        [
+          60,
+          985,
+          880,
+          130
+        ]
+      ],
+      "obstacles": [
+        [
+          73,
+          619,
+          444,
+          333
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 416,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 514,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 550,
+          "base": 723,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1035,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7718526599880133918/5.jpg",
+      "en": {
+        "t": "iv. answer with a little less",
+        "c": "\"what did you do this weekend?\" \"oh, a few things.\" smile.",
+        "s": "_leaving a little out makes people ask more_, and they actually listen.",
+        "d": "save the full story for whoever asks twice. _they earned it._"
+      },
+      "hu": {
+        "t": "iv. válaszolj kicsit kevesebbel",
+        "c": "„mit csináltál a hétvégén?” „ó, ezt-azt.” mosoly.",
+        "s": "_ha kihagysz egy keveset, többet kérdeznek_, és tényleg figyelnek.",
+        "d": "a teljes történetet annak tartogasd, aki kétszer kérdez. _kiérdemelte._"
+      },
+      "sr": {
+        "t": "iv. odgovori sa malo manje",
+        "c": "„šta si radila za vikend?” „ma, svašta nešto.” osmeh.",
+        "s": "_kad izostaviš ponešto, ljudi pitaju više_, i zaista slušaju.",
+        "d": "celu priču sačuvaj za onoga ko pita dvaput. _zaslužio je._"
+      },
+      "it": {
+        "t": "iv. rispondi con un po' meno",
+        "c": "“cosa hai fatto nel weekend?” “oh, un po' di cose.” sorriso.",
+        "s": "_lasciare fuori qualcosa fa fare più domande_, e ascoltano davvero.",
+        "d": "tieni la storia intera per chi chiede due volte. _se l'è guadagnata._"
+      },
+      "pt-BR": {
+        "t": "iv. responda um pouco menos",
+        "c": "“o que você fez no fim de semana?” “ah, umas coisas.” sorriso.",
+        "s": "_deixar um pouco de fora faz perguntarem mais_, e eles escutam de verdade.",
+        "d": "guarde a história inteira para quem perguntar duas vezes. _mereceu._"
+      },
+      "ro": {
+        "t": "iv. răspunde cu ceva mai puțin",
+        "c": "„ce ai făcut în weekend?” „a, câte ceva.” zâmbet.",
+        "s": "_când lași ceva pe dinafară, oamenii întreabă mai mult_ și chiar ascultă.",
+        "d": "păstrează povestea întreagă pentru cine întreabă de două ori. _a meritat-o._"
+      },
+      "el": {
+        "t": "iv. απάντα με λίγο λιγότερα",
+        "c": "«τι έκανες το σαββατοκύριακο;» «α, διάφορα.» χαμόγελο.",
+        "s": "_όταν αφήνεις κάτι απέξω, ρωτούν περισσότερα_, και ακούν στ' αλήθεια.",
+        "d": "κράτα όλη την ιστορία για όποιον ρωτήσει δύο φορές. _το κέρδισε._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          300,
+          880,
+          340
+        ],
+        [
+          535,
+          715,
+          420,
+          240
+        ],
+        [
+          60,
+          1030,
+          880,
+          130
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          665,
+          442,
+          333
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 72,
+          "base": 370,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 75,
+          "base": 560,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 760,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 550,
+          "base": 769,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1081,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 830,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7718526599880133918/6.jpg",
+      "en": {
+        "t": "v. get weirdly good at one\nthing",
+        "c": "chess, birds, old films, fixing bikes. one deep, slightly odd skill.",
+        "s": "_nobody expects it_, which is why it's so fun when it finally shows up.",
+        "d": "pick the thing you already like most and go deep. _nerd is the new mysterious._"
+      },
+      "hu": {
+        "t": "v. legyél furcsán jó\nvalamiben",
+        "c": "sakk, madarak, régi filmek, biciklijavítás. egy mély, kicsit fura tudás.",
+        "s": "_senki sem számít rá_, ezért olyan jó, amikor végre kiderül.",
+        "d": "válaszd azt, amit már most a legjobban szeretsz, és merülj el benne. _a kocka az új titokzatos._"
+      },
+      "sr": {
+        "t": "v. postani čudno dobra\nu jednoj stvari",
+        "c": "šah, ptice, stari filmovi, popravka bicikala. jedna duboka, pomalo čudna veština.",
+        "s": "_niko to ne očekuje_, zato je tako zabavno kad konačno ispliva.",
+        "d": "izaberi ono što već najviše voliš i idi u dubinu. _štreber je novo tajanstveno._"
+      },
+      "it": {
+        "t": "v. diventa stranamente brava\nin una cosa",
+        "c": "scacchi, uccelli, vecchi film, aggiustare bici. un'abilità profonda e un po' strana.",
+        "s": "_nessuno se lo aspetta_, ed è per questo che è così bello quando salta fuori.",
+        "d": "scegli la cosa che già ami di più e vai a fondo. _essere nerd è il nuovo mistero._"
+      },
+      "pt-BR": {
+        "t": "v. fique estranhamente boa\nem uma coisa",
+        "c": "xadrez, pássaros, filmes antigos. uma habilidade funda e meio estranha.",
+        "s": "_ninguém espera_, e é por isso que é tão divertido quando aparece.",
+        "d": "escolha o que você já mais gosta e vá fundo. _nerd é o novo misterioso._"
+      },
+      "ro": {
+        "t": "v. fii ciudat de bună\nla un singur lucru",
+        "c": "șah, păsări, filme vechi, reparat biciclete. o abilitate profundă, puțin ciudată.",
+        "s": "_nimeni nu se așteaptă_, de asta e așa amuzant când iese la iveală.",
+        "d": "alege ce îți place deja cel mai mult și mergi în profunzime. _tocilara e noua misterioasă._"
+      },
+      "el": {
+        "t": "v. γίνε παράξενα καλή\nσε ένα πράγμα",
+        "c": "σκάκι, πουλιά, παλιές ταινίες. μια βαθιά, λίγο παράξενη γνώση.",
+        "s": "_κανείς δεν το περιμένει_, γι' αυτό είναι τόσο ωραίο όταν τελικά φανεί.",
+        "d": "διάλεξε αυτό που ήδη σου αρέσει πιο πολύ και πήγαινε βαθιά. _το nerd είναι το νέο μυστήριο._"
+      }
+    }
+  ]
+}

@@ -89,8 +89,25 @@ export type Bloc = {
   contour?: { couleur: string; largeur: number; flou: number };
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
   motSeul?: boolean;
+  /** Son texte justifié (Hemingway, 14/12) : chaque ligne pleine étirée à la largeur, la dernière d'un paragraphe à gauche. */
+  justifie?: boolean;
   /** Gabarit « livre » : ses titres en Instrument Serif (« ## »), son texte en Crimson Text (Sherlock, 12/12). */
   titrePolice?: "serif";
+  /** L'approche de ses lettres, en px (14/12 : sa couverture d'Hemingway, −3). */
+  approche?: number;
+  /** Justifié : l'étirement maximal d'une espace, en em (0,4 par défaut). */
+  justifieMax?: number;
+  /** L'approche de ses titres en Instrument Serif, si elle diffère de `approche` (son texte). */
+  approcheTitre?: number;
+  /** Ses mots droits d'un titre en Inter Display à `capsTitre` × la taille du titre (ses italiques restent en Instrument). */
+  capsTitre?: number;
+  /** Son texte droit en Inter Display Medium (gabarit « papier »). */
+  moyen?: boolean;
+  /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
+  capitales?: boolean;
+  /** Ses listes à niveaux : une ligne qui commence par `marque` a sa puce (ou, `numero`, le mot suivant : « 1. »)
+   *  à `decalage` em du bord, son texte à `retrait` em. */
+  niveaux?: { marque: string; puce?: string; numero?: boolean; decalage: number; retrait: number }[];
 };
 export type Slide = {
   image: string;
@@ -103,6 +120,15 @@ export type Slide = {
   bloc2?: Bloc;
   /** Sa slide sans son texte, écrite par `npm run fond` (sa couverture sur photo). */
   fond?: string;
+  /** Son ornement pris d'une autre de SES slides du post (14/12 : « ·—✳—· » d'Hemingway sur la slide d'appli) :
+   *  la pièce [x, y, l, h] de `image`, posée en `vers` [x, y] par multiplication (son encre sur ce papier-ci) ;
+   *  `mode: "ecart"` sur son fond noir (son ornement clair) : l'écart à son noir ajouté. */
+  incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" }[];
+  /** Son papier ramené à la teinte d'un autre de SES papiers (14/12 : la page rosée de REACHER au crème
+   *  d'Hemingway) : chaque canal multiplié par cible / sa médiane. */
+  teinte?: [number, number, number];
+  /** Son liseré blanc de scan (REACHER, 1 px) : les `bord` px du tour repris de la rangée juste à l'intérieur. */
+  bord?: number;
   /** La slide d'appli : Sophia dans la langue (`en`…), Artura dans `artura`. */
   app?: true;
   artura?: Record<string, string>;
@@ -442,7 +468,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; italique: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string; xPuce?: number; finLigne?: boolean };
 
 // Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
 let grec = false;
@@ -450,14 +476,29 @@ let livre = false;
 let titreSerif = false;
 let papier = false;
 let cormorant = false;
+/** Dans un titre `capsTitre` (14/12 : « WORDS FOR *Intellectual* LONGING ») : ses mots droits en Inter Display, plus petits. */
+let capsTitre: number | undefined;
+let moyen = false;
+let approcheTitre = 0;
+let approcheTexte = 0;
+function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
+  return titre && !cormorant && !(livre && !titreSerif) && !(capsTitre && !m.italique);
+}
+/** La police du mot et l'approche de ses lettres (ses titres en Instrument Serif : `approcheTitre`). */
+function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): void {
+  ctx.font = fonte(m, titre, taille);
+  ctx.letterSpacing = `${serifTitre(m, titre) ? approcheTitre : approcheTexte}px`;
+}
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  const droit = m.gras ? POLICE.papierGras : moyen ? POLICE.papierMoyen : POLICE.papier;
+  if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
   if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
   if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
   if (titre) {
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
     return `${taille}px "${nom}"`;
   }
-  if (papier) return `${taille}px "${m.gras ? POLICE.papierGras : POLICE.papier}"`;
+  if (papier) return `${taille}px "${droit}"`;
   return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
 }
 
@@ -490,7 +531,7 @@ function mots(paragraphe: string): Mot[][] {
 function largeurMots(ctx: Ctx, ms: Mot[], taille: number, titre: boolean): number {
   let w = 0;
   for (const [i, m] of ms.entries()) {
-    ctx.font = fonte(m, titre, taille);
+    regler(ctx, m, titre, taille);
     if (i > 0 && !ms[i - 1].colle) w += ctx.measureText(" ").width;
     w += ctx.measureText(m.mot).width;
   }
@@ -505,11 +546,14 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
     const forcees = mots(titre ? p.slice(3) : p);
     for (const [fi, ms0] of forcees.entries()) {
       // Une ligne qui commence par « • » : une puce, ses lignes suivantes en retrait (comme les siennes).
-      const puce = ms0[0]?.mot === "•";
-      const numero = puce && bloc.puce === "numéro";
-      const etiquette = numero ? ms0[1]?.mot : undefined;
+      // Ses listes à niveaux (REACHER, 14/12) : la marque du niveau en tête de ligne (« № 1. », « ◦ »).
+      const niv = bloc.niveaux?.find((n) => ms0[0]?.mot === n.marque);
+      const puce = !!niv || ms0[0]?.mot === "•";
+      const numero = niv ? !!niv.numero : puce && bloc.puce === "numéro";
+      const etiquette = numero ? ms0[1]?.mot : niv?.puce;
       const ms = puce ? ms0.slice(numero ? 2 : 1) : ms0;
-      const retrait = puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
+      const retrait = niv ? niv.retrait * taille : puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
+      const xPuce = niv ? niv.decalage * taille : undefined;
       const largeur = bloc.largeur - retrait;
       const coupees: Mot[][] = [];
       let cur: Mot[] = [];
@@ -532,7 +576,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       }
       for (const [ci, c] of coupees.entries()) {
         if (largeurMots(ctx, c, taille, titre) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined });
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined, xPuce, finLigne: ci === coupees.length - 1 });
       }
     }
   }
@@ -552,7 +596,55 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const ctx = c.getContext("2d");
   const im = ctx.createImageData(W, H);
   im.data.set(data);
+  if (s.bord) {
+    const d = im.data;
+    const e = s.bord;
+    for (let y = 0; y < H; y++)
+      for (let x = 0; x < W; x++) {
+        if (x >= e && y >= e && x < W - e && y < H - e) continue;
+        const X = Math.min(W - 1 - e, Math.max(e, x));
+        const Y = Math.min(H - 1 - e, Math.max(e, y));
+        for (let c = 0; c < 4; c++) d[(y * W + x) * 4 + c] = d[(Y * W + X) * 4 + c];
+      }
+  }
+  if (s.teinte) {
+    const d = im.data;
+    const med = [0, 1, 2].map((c) => {
+      const v: number[] = [];
+      for (let i = c; i < d.length; i += 4 * 97) v.push(d[i]);
+      v.sort((a, b) => a - b);
+      return v[Math.floor(v.length / 2)];
+    });
+    const gain = s.teinte.map((t, c) => t / med[c]);
+    for (let i = 0; i < d.length; i += 4) for (let c = 0; c < 3; c++) d[i + c] = Math.min(255, Math.round(d[i + c] * gain[c]));
+  }
   ctx.putImageData(im, 0, 0);
+  for (const inc of s.incruste ?? []) {
+    const [x, y, l, h] = inc.zone;
+    const pc = createCanvas(l, h);
+    const p = pc.getContext("2d");
+    p.drawImage(await image(inc.image), -x, -y);
+    const pd = p.getImageData(0, 0, l, h).data;
+    // Son papier autour de l'ornement : la médiane du bord de la pièce, canal par canal.
+    const papierInc = [0, 1, 2].map((c) => {
+      const v: number[] = [];
+      for (let i = 0; i < l * h; i++) {
+        const X = i % l;
+        const Y = Math.floor(i / l);
+        if (X < 2 || Y < 2 || X >= l - 2 || Y >= h - 2) v.push(pd[i * 4 + c]);
+      }
+      v.sort((a, b) => a - b);
+      return v[Math.floor(v.length / 2)];
+    });
+    const bg = ctx.getImageData(inc.vers[0], inc.vers[1], l, h);
+    for (let i = 0; i < l * h; i++)
+      for (let c = 0; c < 3; c++)
+        bg.data[i * 4 + c] =
+          inc.mode === "ecart"
+            ? Math.max(0, Math.min(255, bg.data[i * 4 + c] + pd[i * 4 + c] - papierInc[c]))
+            : Math.min(255, Math.round((bg.data[i * 4 + c] * Math.min(pd[i * 4 + c], papierInc[c])) / papierInc[c]));
+    ctx.putImageData(bg, inc.vers[0], inc.vers[1]);
+  }
   // Un ou deux blocs (`bloc2` : son mot en haut, sa définition plus bas ; le texte après « === »).
   const parts = s.bloc2 ? t.split(/\n\s*===\s*\n/) : [t];
   if (s.bloc2 && parts.length !== 2) throw new Error(`${ou} : deux blocs (« === » entre les deux)`);
@@ -562,11 +654,24 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
 }
 
+/** En capitales ; en grec sans accents (la règle des capitales grecques), le tréma gardé. */
+function enCapitales(p: string): string {
+  return p
+    .toUpperCase()
+    .normalize("NFD")
+    .replace(/([\u0370-\u03ff]\u0308?)\u0301/g, "$1")
+    .normalize("NFC");
+}
 function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void {
+  if (b.capitales) t = t.split(/(\n\s*\n)/).map((p) => (p.startsWith("## ") ? p : enCapitales(p))).join("");
   livre = b.police === "livre";
   titreSerif = b.titrePolice === "serif";
   papier = b.police === "papier";
   cormorant = b.police === "cormorant";
+  capsTitre = b.capsTitre;
+  moyen = b.moyen ?? false;
+  approcheTexte = b.approche ?? 0;
+  approcheTitre = b.approcheTitre ?? b.approche ?? 0;
   const couleur = b.couleur ?? "rgb(236,232,226)";
   const limite = b.limite ?? H - 16;
   // Le bloc à sa taille, réduit jusqu'à 85 % s'il dépasse sa limite.
@@ -607,11 +712,19 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
       if (li.puce) {
         ctx.font = fonte({ gras: false, italique: false }, false, li.taille);
         ctx.fillStyle = coul;
-        ctx.fillText(li.etiquette ?? b.puce ?? "·", b.x + (b.decalagePuce ?? 0.25) * li.taille, y);
+        ctx.fillText(li.etiquette ?? b.puce ?? "·", b.x + (li.xPuce ?? (b.decalagePuce ?? 0.25) * li.taille), y);
+      }
+      // Justifié : l'espace manquant réparti entre les mots (sauf la dernière ligne d'une ligne forcée).
+      let extra = 0;
+      if (b.justifie && !li.finLigne && li.mots.length > 1) {
+        const libre = b.largeur - (li.retrait ?? 0) - largeurMots(ctx, li.mots, li.taille, li.titre);
+        const trous = li.mots.slice(0, -1).filter((m) => !m.colle).length;
+        // Pas d'étirement plus large que `justifieMax` em par espace (un titre de trois mots) : la ligne reste à gauche.
+        if (trous > 0 && libre > 0 && libre / trous <= (b.justifieMax ?? 0.4) * li.taille) extra = libre / trous;
       }
       for (const [j, m] of li.mots.entries()) {
-        ctx.font = fonte(m, li.titre, li.taille);
-        if (j > 0 && !li.mots[j - 1].colle) x += ctx.measureText(" ").width;
+        regler(ctx, m, li.titre, li.taille);
+        if (j > 0 && !li.mots[j - 1].colle) x += ctx.measureText(" ").width + extra;
         ctx.fillStyle = m.italique && b.accent ? b.accent : coul;
         if (b.contour) {
           ctx.save();

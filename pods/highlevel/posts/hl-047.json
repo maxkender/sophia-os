@@ -32,7 +32,17 @@
     "sr": "Poruke zbog kojih će se nasmejati.",
     "pt-BR": "Mensagens que fazem ela sorrir.",
     "sk": "Správy, ktoré ju rozosmejú.",
-    "es": "Mensajes que la hacen sonreír."
+    "es": "Mensajes que la hacen sonreír.",
+    "de": "Nachrichten, die sie zum Lächeln bringen.",
+    "cs": "Zprávy, po kterých se usmívá.",
+    "lv": "Ziņas, kas viņu pamudina pasmaidīt.",
+    "pl": "Wiadomości, które sprawiają, że się uśmiecha.",
+    "hr": "Poruke koje je nasmijavaju.",
+    "lt": "Žinutės, kurios ją prašypsina.",
+    "fr": "Des messages qui la font sourire.",
+    "fi": "Viestit, jotka saavat hänet hymyilemään.",
+    "bg": "Съобщения, които я карат да се усмихне.",
+    "sv": "Sms som får henne att le."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #texting ",
@@ -43,7 +53,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -74,6 +94,36 @@
       },
       "es": {
         "titre": "MENSAJES QUE\nLA HACEN SONREÍR."
+      },
+      "de": {
+        "titre": "SMS, DIE SIE\nZUM LÄCHELN\nBRINGEN."
+      },
+      "cs": {
+        "titre": "ZPRÁVY, PO KTERÝCH\nSE USMĚJE."
+      },
+      "lv": {
+        "titre": "ZIŅAS, KAS VIŅU\nPAMUDINA\nPASMAIDĒT."
+      },
+      "pl": {
+        "titre": "WIADOMOŚCI,\nKTÓRE SPRAWIAJĄ,\nŻE SIĘ UŚMIECHA."
+      },
+      "hr": {
+        "titre": "PORUKE KOJE JU\nNASMIJAVAJU."
+      },
+      "lt": {
+        "titre": "ŽINUTĖS, KURIOS\nJĄ PRAŠYPSINA."
+      },
+      "fr": {
+        "titre": "DES MESSAGES\nQUI LA FONT\nSOURIRE."
+      },
+      "fi": {
+        "titre": "VIESTIT, JOTKA\nSAAVAT HÄNET\nHYMYILEMÄÄN."
+      },
+      "bg": {
+        "titre": "СЪОБЩЕНИЯ,\nКОИТО Я КАРАТ\nДА СЕ УСМИХНЕ."
+      },
+      "sv": {
+        "titre": "SMS SOM FÅR\nHENNE ATT\nLE."
       }
     },
     {
@@ -140,6 +190,76 @@
           "**En vez de:**\n“bonito”",
           "**Dile:**\n“¿Dónde es eso? Parece irreal.”"
         ]
+      },
+      "de": {
+        "titre": "Wenn sie ein Foto schickt.",
+        "paragraphes": [
+          "**Statt:**\n„nice“",
+          "**Schreib:**\n„Wo ist das?\nSieht unwirklich aus.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když pošle fotku.",
+        "paragraphes": [
+          "**Místo:**\n„pěkný“",
+          "**Napiš:**\n„Kde to je?\nVypadá to neskutečně.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa atsūta foto.",
+        "paragraphes": [
+          "**Nevis:**\n„forši”",
+          "**Raksti:**\n„Kur tas ir?\nIzskatās nereāli.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy wysyła zdjęcie.",
+        "paragraphes": [
+          "**Zamiast:**\n„ładne”",
+          "**Napisz:**\n„Gdzie to jest?\nWygląda nierealnie.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad pošalje fotku.",
+        "paragraphes": [
+          "**Umjesto:**\n„lijepo”",
+          "**Napiši:**\n„Gdje je to?\nIzgleda nestvarno.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji atsiunčia nuotrauką.",
+        "paragraphes": [
+          "**Vietoj to:**\n„gražu”",
+          "**Parašyk:**\n„Kur tai?\nAtrodo nerealu.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle envoie une photo.",
+        "paragraphes": [
+          "**Au lieu de :**\n« sympa »",
+          "**Écris :**\n« C'est où ?\nÇa a l'air irréel. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän lähettää kuvan.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”nätti”",
+          "**Kirjoita:**\n”Missä se on?\nNäyttää epätodelliselta.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато изпрати снимка.",
+        "paragraphes": [
+          "**Вместо:**\n„хубаво”",
+          "**Напиши:**\n„Къде е това?\nИзглежда нереално.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon skickar ett foto.",
+        "paragraphes": [
+          "**I stället för:**\n”snyggt”",
+          "**Säg:**\n”Var är det?\nDet ser overkligt ut.”"
+        ]
       }
     },
     {
@@ -205,6 +325,76 @@
         "paragraphes": [
           "**En vez de:**\n“aburrido”",
           "**Dile:**\n“Pregunta rápida: ¿pizza o tacos para nuestra próxima cita?”"
+        ]
+      },
+      "de": {
+        "titre": "An einem ruhigen Nachmittag.",
+        "paragraphes": [
+          "**Statt:**\n„langweilig“",
+          "**Schreib:**\n„Kurze Frage: Pizza oder Tacos\nfürs nächste Date?“"
+        ]
+      },
+      "cs": {
+        "titre": "Za pomalého odpoledne.",
+        "paragraphes": [
+          "**Místo:**\n„nuda“",
+          "**Napiš:**\n„Rychlá otázka: pizza, nebo tacos\nna příští rande?“"
+        ]
+      },
+      "lv": {
+        "titre": "Lēnā pēcpusdienā.",
+        "paragraphes": [
+          "**Nevis:**\n„garlaicīgi”",
+          "**Raksti:**\n„Ātrs jautājums: pica vai tako\nnākamajā randiņā?”"
+        ]
+      },
+      "pl": {
+        "titre": "W leniwe popołudnie.",
+        "paragraphes": [
+          "**Zamiast:**\n„nudzi mi się”",
+          "**Napisz:**\n„Szybkie pytanie: pizza czy tacos\nna następną randkę?”"
+        ]
+      },
+      "hr": {
+        "titre": "U sporo popodne.",
+        "paragraphes": [
+          "**Umjesto:**\n„dosadno”",
+          "**Napiši:**\n„Brzo pitanje: pizza ili tacosi\nza sljedeći spoj?”"
+        ]
+      },
+      "lt": {
+        "titre": "Lėtą popietę.",
+        "paragraphes": [
+          "**Vietoj to:**\n„nuobodu”",
+          "**Parašyk:**\n„Greitas klausimas: pica ar tako\nkitam pasimatymui?”"
+        ]
+      },
+      "fr": {
+        "titre": "Un après-midi tranquille.",
+        "paragraphes": [
+          "**Au lieu de :**\n« je m'ennuie »",
+          "**Écris :**\n« Petite question : pizza ou tacos\npour notre prochain rendez-vous ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Hitaana iltapäivänä.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”tylsää”",
+          "**Kirjoita:**\n”Pikakysymys: pizza vai tacot\nseuraaville treffeille?”"
+        ]
+      },
+      "bg": {
+        "titre": "В муден следобед.",
+        "paragraphes": [
+          "**Вместо:**\n„скучно”",
+          "**Напиши:**\n„Бърз въпрос: пица или тако\nза следващата ни среща?”"
+        ]
+      },
+      "sv": {
+        "titre": "En lugn eftermiddag.",
+        "paragraphes": [
+          "**I stället för:**\n”uttråkad”",
+          "**Säg:**\n”Snabb fråga: pizza eller tacos\ntill nästa dejt?”"
         ]
       }
     },
@@ -300,6 +490,106 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "de": {
+        "titre": "Schick ihr eine Geschichte.",
+        "avant": [
+          "**Statt:** „was geht“",
+          "**Schreib:** „Van Gogh malte hier einen\nZola-Roman: Die Lebensfreude.“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Pošli jí příběh.",
+        "avant": [
+          "**Místo:** „co děláš“",
+          "**Napiš:** „Van Gogh tu namaloval Zolův\nromán: Radost ze života.“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Nosūti viņai stāstu.",
+        "avant": [
+          "**Nevis:** „ko dari”",
+          "**Raksti:** „Van Gogs šeit uzgleznoja Zolā\nromānu: Dzīves prieks.”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Wyślij jej historię.",
+        "avant": [
+          "**Zamiast:** „co tam”",
+          "**Napisz:** „Van Gogh namalował tu powieść\nZoli: Radość życia.”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Pošalji joj priču.",
+        "avant": [
+          "**Umjesto:** „što radiš”",
+          "**Napiši:** „Van Gogh je ovdje naslikao Zolin\nroman: Radost življenja.”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Nusiųsk jai istoriją.",
+        "avant": [
+          "**Vietoj to:** „ką veiki”",
+          "**Parašyk:** „Van Gogas čia nutapė Zolio\nromaną: Gyvenimo džiaugsmas.”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Envoie-lui une histoire.",
+        "avant": [
+          "**Au lieu de :** « tu fais quoi »",
+          "**Écris :** « Van Gogh a peint ici un roman\nde Zola : La Joie de vivre. »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Lähetä hänelle tarina.",
+        "avant": [
+          "**Älä kirjoita:** ”mitä teet”",
+          "**Kirjoita:** ”Van Gogh maalasi tähän Zolan\nromaanin: Elämän ilo.”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Изпрати ѝ история.",
+        "avant": [
+          "**Вместо:** „какво правиш”",
+          "**Напиши:** „Ван Гог е нарисувал тук роман\nна Зола: Радостта от живота.”"
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
+      },
+      "sv": {
+        "titre": "Skicka henne en historia.",
+        "avant": [
+          "**I stället för:** ”vad gör du”",
+          "**Säg:** ”Van Gogh målade en Zola-roman\nhär: Livets glädje.”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -365,6 +655,76 @@
         "paragraphes": [
           "**En vez de:**\n“ok”",
           "**Dile:**\n“Eso es enorme. Cuéntamelo todo esta noche.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie gute Neuigkeiten teilt.",
+        "paragraphes": [
+          "**Statt:**\n„k“",
+          "**Schreib:**\n„Das ist riesig.\nErzähl mir heute Abend alles.“"
+        ]
+      },
+      "cs": {
+        "titre": "Když sdílí dobrou zprávu.",
+        "paragraphes": [
+          "**Místo:**\n„k“",
+          "**Napiš:**\n„To je skvělé.\nVšechno mi dnes večer řekni.“"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa dalās labās ziņās.",
+        "paragraphes": [
+          "**Nevis:**\n„k”",
+          "**Raksti:**\n„Tas ir lieliski.\nPastāsti man visu šovakar.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy dzieli się dobrą wiadomością.",
+        "paragraphes": [
+          "**Zamiast:**\n„k”",
+          "**Napisz:**\n„To ogromne.\nOpowiedz mi wszystko dziś wieczorem.”"
+        ]
+      },
+      "hr": {
+        "titre": "Nakon dobre vijesti.",
+        "paragraphes": [
+          "**Umjesto:**\n„k”",
+          "**Napiši:**\n„To je ogromno.\nIspričaj mi sve večeras.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji pasidalija gera naujiena.",
+        "paragraphes": [
+          "**Vietoj to:**\n„k”",
+          "**Parašyk:**\n„Tai nuostabu.\nPapasakok man viską šįvakar.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle partage une bonne nouvelle.",
+        "paragraphes": [
+          "**Au lieu de :**\n« k »",
+          "**Écris :**\n« C'est énorme.\nRaconte-moi tout ce soir. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän jakaa hyviä uutisia.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n”k”",
+          "**Kirjoita:**\n”Se on valtavaa.\nKerro kaikki tänä iltana.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато сподели добра новина.",
+        "paragraphes": [
+          "**Вместо:**\n„k”",
+          "**Напиши:**\n„Това е огромно.\nРазкажи ми всичко довечера.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon delar goda nyheter.",
+        "paragraphes": [
+          "**I stället för:**\n”k”",
+          "**Säg:**\n”Det är stort.\nBerätta allt ikväll.”"
         ]
       }
     },
@@ -432,6 +792,76 @@
           "**En vez de:**\nNada.",
           "**Dile:**\n“Hoy he pensado en ti. Eso es todo. Ese es el mensaje.”"
         ]
+      },
+      "de": {
+        "titre": "Einfach so.",
+        "paragraphes": [
+          "**Statt:**\nNichts.",
+          "**Schreib:**\n„Hab heute an dich gedacht.\nDas ist alles. Das ist die Nachricht.“"
+        ]
+      },
+      "cs": {
+        "titre": "Jen tak.",
+        "paragraphes": [
+          "**Místo:**\nNic.",
+          "**Napiš:**\n„Dnes jsem na tebe myslel.\nTo je všechno. To je ta zpráva.“"
+        ]
+      },
+      "lv": {
+        "titre": "Vienkārši tāpat.",
+        "paragraphes": [
+          "**Nevis:**\nNekas.",
+          "**Raksti:**\n„Šodien domāju par tevi.\nTas arī viss. Tā ir ziņa.”"
+        ]
+      },
+      "pl": {
+        "titre": "Tak po prostu.",
+        "paragraphes": [
+          "**Zamiast:**\nNic.",
+          "**Napisz:**\n„Myślałem dziś o tobie.\nTo wszystko. To cała wiadomość.”"
+        ]
+      },
+      "hr": {
+        "titre": "Samo tako.",
+        "paragraphes": [
+          "**Umjesto:**\nNišta.",
+          "**Napiši:**\n„Mislio sam danas na tebe.\nTo je to. To je poruka.”"
+        ]
+      },
+      "lt": {
+        "titre": "Tiesiog šiaip.",
+        "paragraphes": [
+          "**Vietoj to:**\nNieko.",
+          "**Parašyk:**\n„Šiandien galvojau apie tave.\nTai viskas. Tai ir yra žinutė.”"
+        ]
+      },
+      "fr": {
+        "titre": "Juste comme ça.",
+        "paragraphes": [
+          "**Au lieu de :**\nRien.",
+          "**Écris :**\n« J'ai pensé à toi aujourd'hui.\nC'est tout. C'est le message. »"
+        ]
+      },
+      "fi": {
+        "titre": "Ihan vain.",
+        "paragraphes": [
+          "**Älä kirjoita:**\nEi mitään.",
+          "**Kirjoita:**\n”Ajattelin sinua tänään.\nSe siitä. Se on viesti.”"
+        ]
+      },
+      "bg": {
+        "titre": "Просто така.",
+        "paragraphes": [
+          "**Вместо:**\nНищо.",
+          "**Напиши:**\n„Мислих си за теб днес.\nТова е. Това е съобщението.”"
+        ]
+      },
+      "sv": {
+        "titre": "Bara sådär.",
+        "paragraphes": [
+          "**I stället för:**\nIngenting.",
+          "**Säg:**\n”Tänkte på dig idag.\nDet var allt. Det är meddelandet.”"
+        ]
       }
     },
     {
@@ -498,6 +928,76 @@
           "Los mejores mensajes no son ingeniosos. Muestran que piensas en ella.",
           "**Un niño espera que ella escriba.**\n**Un hombre la hace sonreír primero.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Die besten Nachrichten sind nicht clever.\nSie zeigen, dass sie dir im Kopf ist.",
+          "**Ein Junge wartet auf ihre Nachricht.**\n**Ein Mann bringt sie zuerst zum Lächeln.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Nejlepší zprávy nejsou vtipné.\nUkazují, že na ni myslíš.",
+          "**Kluk čeká, až mu napíše.**\n**Muž ji rozesměje jako první.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Labākās ziņas nav asprātīgas.\nTās parāda, ka viņa ir tavās domās.",
+          "**Zēns gaida, kad viņa uzrakstīs.**\n**Vīrs liek viņai pasmaidīt pirmais.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Najlepsze wiadomości nie są dowcipne.\nPokazują, że jest w twoich myślach.",
+          "**Chłopiec czeka, aż ona napisze.**\n**Mężczyzna rozśmiesza ją pierwszy.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Najbolje poruke nisu duhovite.\nPokazuju da je u tvojim mislima.",
+          "**Dječak čeka da ona piše.**\n**Muškarac je prvi nasmije.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Geriausios žinutės nėra gudrios.\nJos parodo, kad ji tavo mintyse.",
+          "**Berniukas laukia, kol ji parašys.**\n**Vyras prajuokina ją pirmas.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Les meilleurs messages ne sont pas malins.\nIls montrent qu'elle est dans tes pensées.",
+          "**Un garçon attend qu'elle écrive.**\n**Un homme la fait sourire en premier.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Parhaat viestit eivät ole nokkelia.\nNe osoittavat, että hän on mielessäsi.",
+          "**Poika odottaa hänen kirjoittavan.**\n**Mies naurattaa häntä ensin.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Най-добрите съобщения не са хитри.\nТе показват, че е в мислите ти.",
+          "**Момчето чака тя да пише.**\n**Мъжът я кара да се усмихне пръв.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "De bästa meddelandena är inte fyndiga.\nDe visar att hon finns i dina tankar.",
+          "**En pojke väntar på att hon ska höra av sig.**\n**En man får henne att le först.**"
+        ]
       }
     },
     {
@@ -545,6 +1045,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

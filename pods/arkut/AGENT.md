@@ -151,7 +151,15 @@ sortie affichée.
    Faits le 13/12 : **ak-015** « only dead fish go with the flow », **ak-016**
    « cause you're free », **ak-017** « just dream » (« you create you » attend
    toujours).
+   Faits le 14/12 : **ak-018** « I'm lost without your love », **ak-019** « are
+   you still you? », **ak-020** « can't stop thinking » (sa couverture lettrée
+   remplacée par son tweet en carte). En attente : « you create you »
+   (lettrage peint), « can't rush greatness » (7703732200159595789 : sa carte
+   en lettres tamponnées usées), et les posts de **@futureunreleased** (ses
+   slides sont en paysage 16:9 : l'atelier ne sait faire que sa bande 4:3 sur
+   un fond 9:16).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
    sous-titre décentré : `x` (son centre) sur `sous-titre`.
    Un sous-titre à contour sombre : `dilate` 7 à 10 pour emporter le contour ;
@@ -167,7 +175,17 @@ sortie affichée.
    `interligne` ; la taille baisse seule quand une langue est plus longue).
    Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
    deux ou trois fois pour un texte bien lisible.
-3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
+3. **@futureunreleased, 3e compte modèle (ajouté le 10/12), d'abord** : le
+   14/12, son post de 13 k est 1er de la liste « Posts prouvés à refaire », et
+   49 de ses posts restent à refaire. Aucun n'a été refait, et ses slides n'ont
+   jamais été relevées. Il se refait comme @arkutstudios, à son rang dans la
+   liste (`pods/ROUTINE.md`, précisions du 14/12). Tu relèves ses slides
+   (`npm run veille -- --urls <ses liens de la liste>`), tu décris son format
+   ici et tu ajoutes à l'atelier ce qui manque. On ne continue pas sur
+   @arkutstudios en attendant.
+   « you create you » attend depuis le 12/12 : un post sauté repasse en
+   premier le lendemain, jamais plus d'un jour (`pods/ROUTINE.md` §5.2).
+4. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 
 ## Règles

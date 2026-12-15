@@ -146,12 +146,38 @@ function couper(ctx: Ctx, ms: Mot[], largeur: number): Mot[][] {
   return lignes;
 }
 
+/**
+ * Un mot ; dans la police du texte (Golos Text), « ğ » et « Ğ » sont des g sans brève (la police
+ * du dépôt a le glyphe sans la marque) : on écrit g / G et on trace la brève au-dessus (turc).
+ */
+function ecrireMot(ctx: Ctx, t: string, x: number, y: number) {
+  if (!/[ğĞ]/.test(t) || !ctx.font.includes(POLICE.texte)) return void ctx.fillText(t, x, y);
+  const nu = t.replace(/ğ/g, "g").replace(/Ğ/g, "G");
+  ctx.fillText(nu, x, y);
+  const taille = parseFloat(ctx.font);
+  ctx.save();
+  ctx.strokeStyle = ctx.fillStyle;
+  ctx.lineWidth = taille * 0.075;
+  ctx.lineCap = "round";
+  for (const [i, ch] of [...t].entries()) {
+    if (ch !== "ğ" && ch !== "Ğ") continue;
+    const avant = ctx.measureText(nu.slice(0, i)).width;
+    const largeur = ctx.measureText(nu[i]).width;
+    const haut = ch === "Ğ" ? 0.712 : 0.54;
+    const r = taille * 0.115;
+    ctx.beginPath();
+    ctx.arc(x + avant + largeur / 2, y - (haut + 0.085) * taille - r, r, 0.12 * Math.PI, 0.88 * Math.PI);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
 function ecrireLigne(ctx: Ctx, ms: Mot[], x: number, y: number) {
   let cx = x;
   const espace = ctx.measureText(" ").width;
   for (const m of ms) {
     ctx.fillStyle = COULEURS[m.c];
-    ctx.fillText(m.t, cx, y);
+    ecrireMot(ctx, m.t, cx, y);
     cx += ctx.measureText(m.t).width + espace;
   }
 }

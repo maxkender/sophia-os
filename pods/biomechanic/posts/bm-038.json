@@ -1,0 +1,603 @@
+{
+ "id": "bm-038",
+ "source": {
+  "url": "https://www.tiktok.com/@evofaceprime/photo/7714001337175837973",
+  "vues": 139100,
+  "publie_le": "2026-11-30",
+  "accroche": "(sans texte) un sapin décoré de traits « ascend » : 1,85 m, regard, mains, mâchoire, clavicules"
+ },
+ "titre": {
+  "en": "looksmaxxing tierlist for optimal health",
+  "it": "tierlist looksmaxxing per la salute",
+  "hu": "looksmaxxing tierlist az egészségért",
+  "sr": "looksmaxxing tierlista za zdravlje",
+  "ro": "tierlist looksmaxxing pentru sănătate",
+  "de": "looksmaxxing tierlist für deine gesundheit",
+  "tr": "sağlık için looksmaxxing tier listesi"
+ },
+ "legendes": {
+  "en": "what actually works? 🗿 #looksmaxxing #glowup #health #biohacking #gym",
+  "it": "cosa funziona davvero? 🗿 #looksmaxxing #glowup #salute #biohacking #palestra",
+  "hu": "mi működik tényleg? 🗿 #looksmaxxing #glowup #egészség #biohacking #edzés",
+  "sr": "šta zaista radi? 🗿 #looksmaxxing #glowup #zdravlje #biohacking #teretana",
+  "ro": "ce funcționează de fapt? 🗿 #looksmaxxing #glowup #sănătate #biohacking #sală",
+  "de": "was funktioniert wirklich? 🗿 #looksmaxxing #glowup #gesundheit #biohacking #gym",
+  "tr": "gerçekten ne işe yarıyor? 🗿 #looksmaxxing #glowup #sağlık #biohacking #spor"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 15/12 (pods/ROUTINE.md, précisions du 14/12 : rien ne s'écarte) du post prouvé de @evofaceprime 7714001337175837973 (139,1 k vues, 30/11), premier de la boîte. Son format (collage sans texte : un sapin décoré de traits « ascend » — 1,85 m, regard, mains, mâchoire, clavicules) est refait au gabarit exact de @thebiomechanic : thème looksmaxxing, en tier list F→S, les pratiques du milieu (bone smashing, mewing, étirements pour grandir) classées selon les preuves. Couverture raccourcie en « Looks Tierlist » (« Looksmaxxing Tierlist » dépassait 1000 px). Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 8, A tier) « A Deficit You Tracked » : photo de repas de la banque, sans logo, l'appli nommée une fois avec le mot appli, calories estimées, déficit modéré (~400 kcal), aucune promesse. Photo de célébrité (barbe) hors slide Calyra, permise depuis le 08/12. Faits : le « bone smashing » n'a aucune base et expose à des fractures et lésions nerveuses (mises en garde de chirurgiens maxillo-faciaux relayées par la presse médicale, 2023) ; mewing, pas de preuve d'effet sur le visage adulte (British Orthodontic Society, 2019-2023) ; fermeture des cartilages de croissance en fin d'adolescence, la taille adulte ne change plus (NIH MedlinePlus) ; chewing-gum dur et muscles masticateurs (Kiliaridis et al., Eur J Orthod 1995) ; barbe de quelques jours jugée la plus attirante, barbe pleine la plus masculine (Dixson & Brooks, Evol Hum Behav 2013) ; adiposité faciale et santé perçue (Coetzee et al., Perception 2009) ; deux nuits de 4 h, visages jugés moins attirants et moins sains, envie moindre de les fréquenter (Sundelin et al., R Soc Open Sci 2017) ; la force du haut du corps explique plus de 70 % de l'attrait corporel masculin (Sell et al., Proc R Soc B 2017). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/debutant.jpg",
+   "en": {
+    "lignes": [
+     "Looks Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Looks",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Looks Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Looks Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Looks",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Looks Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Looks Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-visage.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Tapping your face with hard objects won't reshape your bones, and doctors warn it can crack them and damage nerves.",
+     "Your jawline shows when body fat drops, not when you hit it."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Colpirsi il viso con oggetti duri non rimodella le ossa, e i medici avvertono che può incrinarle e danneggiare i nervi.",
+     "La mascella si vede quando scende il grasso corporeo, non quando la colpisci."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Ha kemény tárgyakkal ütögeted az arcod, nem formálod át a csontjaidat, az orvosok szerint viszont megrepedhetnek, és sérülhetnek az idegek.",
+     "Az állkapcsod akkor látszik, ha csökken a testzsírod, nem ha ütöd."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Udaranje lica tvrdim predmetima neće preoblikovati kosti, a lekari upozoravaju da može da ih napukne i ošteti nerve.",
+     "Vilica se vidi kad masnoće padnu, a ne kad je udaraš."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Să-ți lovești fața cu obiecte tari nu îți remodelează oasele, iar medicii avertizează că le poate fisura și poate afecta nervii.",
+     "Maxilarul se vede când scade grăsimea corporală, nu când îl lovești."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Sich mit harten Gegenständen ins Gesicht zu klopfen formt keine Knochen um, und Ärzte warnen, dass es sie anbrechen und Nerven verletzen kann.",
+     "Deine Kieferlinie zeigt sich, wenn der Körperfettanteil sinkt, nicht wenn du draufschlägst."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bone Smashing",
+    "paragraphes": [
+     "Yüzüne sert cisimlerle vurmak kemiklerini yeniden şekillendirmez; doktorlar bunun kemikleri çatlatabileceği ve sinirlere zarar verebileceği konusunda uyarıyor.",
+     "Çene hattın vücut yağın azalınca görünür, ona vurunca değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-miroir.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "Mewing means pressing your tongue to the roof of your mouth, and orthodontists' groups say there's no good evidence it reshapes an adult face.",
+     "Good tongue and neck posture won't hurt, but don't expect a new jaw."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "Il mewing consiste nel premere la lingua contro il palato, e le associazioni di ortodontisti dicono che non ci sono buone prove che rimodelli il viso di un adulto.",
+     "Tenere bene lingua e collo non fa male, ma non aspettarti una mascella nuova."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "A mewing azt jelenti, hogy a nyelvedet a szájpadlásodhoz nyomod, és a fogszabályozó szakorvosok szervezetei szerint nincs jó bizonyíték arra, hogy átformálná egy felnőtt arcát.",
+     "A nyelv és a nyak jó tartása nem árt, de ne várj új állkapcsot."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "Mewing znači pritiskanje jezika uz nepce, a udruženja ortodonata kažu da nema dobrih dokaza da menja lice odrasle osobe.",
+     "Dobar položaj jezika i vrata ne škodi, ali ne očekuj novu vilicu."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "Mewing înseamnă să-ți apeși limba pe cerul gurii, iar asociațiile de ortodonți spun că nu există dovezi bune că remodelează fața unui adult.",
+     "O poziție bună a limbii și a gâtului nu strică, dar nu te aștepta la un maxilar nou."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "Beim Mewing drückst du die Zunge an den Gaumen, und Kieferorthopäden-Verbände sagen, dass es keine guten Belege gibt, dass es das Gesicht eines Erwachsenen verändert.",
+     "Eine gute Haltung von Zunge und Nacken schadet nicht, aber erwarte keinen neuen Kiefer."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Mewing",
+    "paragraphes": [
+     "Mewing, dilini damağına bastırmak demektir ve ortodontist dernekleri bunun bir yetişkinin yüzünü değiştirdiğine dair iyi bir kanıt olmadığını söylüyor.",
+     "Dilini ve boynunu doğru tutmak zarar vermez ama yeni bir çene bekleme."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-taille.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Stretching To Grow Taller",
+    "paragraphes": [
+     "Once the growth plates in your bones close, usually by the end of your teens, no stretch or food can make you taller.",
+     "Standing tall and training your back help you carry the height you have."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Stretching per Diventare Più Alti",
+    "paragraphes": [
+     "Quando le cartilagini di accrescimento delle ossa si chiudono, di solito entro la fine dell'adolescenza, nessun allungamento o cibo può farti crescere in altezza.",
+     "Stare dritto e allenare la schiena ti aiutano a portare bene l'altezza che hai."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Nyújtás a Magasságért",
+    "paragraphes": [
+     "Amint a csontok növekedési lemezei bezáródnak, általában a tinédzserkor végére, semmilyen nyújtás vagy étel nem tesz magasabbá.",
+     "Az egyenes tartás és a hátizmok edzése segít jól viselni a magasságodat."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Istezanje za Veću Visinu",
+    "paragraphes": [
+     "Kada se zone rasta u kostima zatvore, obično do kraja tinejdžerskih godina, nikakvo istezanje ni hrana ne mogu da te učine višim.",
+     "Uspravno držanje i trening leđa pomažu ti da dobro nosiš visinu koju imaš."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Stretching ca Să Crești",
+    "paragraphes": [
+     "Odată ce cartilajele de creștere din oase se închid, de obicei până la finalul adolescenței, niciun stretching și niciun aliment nu te mai fac mai înalt.",
+     "O ținută dreaptă și antrenarea spatelui te ajută să-ți porți bine înălțimea."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Dehnen Für Mehr Größe",
+    "paragraphes": [
+     "Sobald sich die Wachstumsfugen in den Knochen schließen, meist bis zum Ende der Teenagerjahre, macht dich kein Dehnen und kein Essen mehr größer.",
+     "Aufrecht stehen und den Rücken trainieren hilft dir, deine Größe gut zu tragen."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Uzamak İçin Esneme",
+    "paragraphes": [
+     "Kemiklerdeki büyüme plakaları genellikle ergenliğin sonunda kapandıktan sonra hiçbir esneme ya da yiyecek seni uzatamaz.",
+     "Dik durmak ve sırtını çalıştırmak, sahip olduğun boyu iyi taşımana yardım eder."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-barbe.jpg",
+   "cadrage": {
+    "y": 0.2
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Growing A Full Beard",
+    "paragraphes": [
+     "In one rating study, a full beard looked more masculine, but heavy stubble was rated the most attractive.",
+     "Try a few lengths and keep what suits your face."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Farsi Crescere la Barba Lunga",
+    "paragraphes": [
+     "In uno studio sulle valutazioni, la barba piena sembrava più maschile, ma la barba di qualche giorno era giudicata la più attraente.",
+     "Prova qualche lunghezza e tieni quella che sta meglio al tuo viso."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Hosszú Szakáll",
+    "paragraphes": [
+     "Egy értékelési vizsgálatban a teljes szakáll férfiasabbnak tűnt, de a néhány napos borostát látták a legvonzóbbnak.",
+     "Próbálj ki néhány hosszt, és tartsd meg, ami illik az arcodhoz."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Puštanje Pune Brade",
+    "paragraphes": [
+     "U jednoj studiji ocenjivanja, puna brada je delovala muževnije, ali je brada od nekoliko dana ocenjena kao najprivlačnija.",
+     "Probaj nekoliko dužina i zadrži onu koja ti stoji."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Barbă Lungă",
+    "paragraphes": [
+     "Într-un studiu de evaluare, barba plină părea mai masculină, dar barba de câteva zile a fost considerată cea mai atrăgătoare.",
+     "Încearcă câteva lungimi și păstrează ce ți se potrivește."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Vollbart Wachsen Lassen",
+    "paragraphes": [
+     "In einer Bewertungsstudie wirkte ein Vollbart männlicher, aber kräftige Stoppeln wurden als am attraktivsten bewertet.",
+     "Probier ein paar Längen aus und behalte, was zu deinem Gesicht passt."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Gür Sakal Bırakmak",
+    "paragraphes": [
+     "Bir değerlendirme çalışmasında gür sakal daha erkeksi göründü ama birkaç günlük sakal en çekici bulundu.",
+     "Birkaç uzunluk dene ve yüzüne yakışanı koru."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-abdos.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Lower Body Fat",
+    "paragraphes": [
+     "In face studies, people rated faces carrying less fat as healthier and more attractive.",
+     "Slow fat loss with enough protein keeps your muscle while your face sharpens."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Meno Grasso Corporeo",
+    "paragraphes": [
+     "Negli studi sui volti, le persone giudicavano più sani e attraenti i visi con meno grasso.",
+     "Perdere grasso piano e con abbastanza proteine mantiene i muscoli mentre il viso si definisce."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kevesebb Testzsír",
+    "paragraphes": [
+     "Arcokkal végzett vizsgálatokban az emberek a kevésbé zsíros arcokat egészségesebbnek és vonzóbbnak látták.",
+     "A lassú, elég fehérjével kísért zsírvesztés megőrzi az izmot, miközben az arcod élesebb lesz."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Manje Masnoće",
+    "paragraphes": [
+     "U studijama o licima, ljudi su lica sa manje masnoće ocenjivali kao zdravija i privlačnija.",
+     "Sporo skidanje masnoće uz dovoljno proteina čuva mišiće dok se lice oštri."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Mai Puțină Grăsime Corporală",
+    "paragraphes": [
+     "În studiile despre fețe, oamenii au considerat fețele cu mai puțină grăsime mai sănătoase și mai atrăgătoare.",
+     "Slăbitul lent, cu destule proteine, îți păstrează mușchii în timp ce fața se definește."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Weniger Körperfett",
+    "paragraphes": [
+     "In Gesichtsstudien bewerteten Menschen Gesichter mit weniger Fett als gesünder und attraktiver.",
+     "Langsamer Fettabbau mit genug Eiweiß erhält die Muskeln, während dein Gesicht markanter wird."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Daha Az Vücut Yağı",
+    "paragraphes": [
+     "Yüz çalışmalarında insanlar daha az yağlı yüzleri daha sağlıklı ve çekici buldu.",
+     "Yeterli proteinle yavaş yağ kaybı, yüzün belirginleşirken kaslarını korur."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-sommeil.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Sleeping 7 To 9 Hours",
+    "paragraphes": [
+     "After two nights of only 4 hours of sleep, people's faces were rated less attractive and less healthy, and others wanted to spend less time with them.",
+     "Your best face costs nothing: go to bed on time."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Dormire 7-9 Ore",
+    "paragraphes": [
+     "Dopo due notti di sole 4 ore di sonno, i volti delle persone venivano giudicati meno attraenti e meno sani, e gli altri volevano passare meno tempo con loro.",
+     "Il tuo viso migliore è gratis: vai a letto in orario."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "7-9 Óra Alvás",
+    "paragraphes": [
+     "Két, csak 4 órás alvással töltött éjszaka után az emberek arcát kevésbé vonzónak és egészségesnek látták, és mások kevesebb időt akartak velük tölteni.",
+     "A legjobb arcod ingyen van: feküdj le időben."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Spavanje 7 do 9 Sati",
+    "paragraphes": [
+     "Posle dve noći sa samo 4 sata sna, lica ljudi su ocenjena kao manje privlačna i manje zdrava, a drugi su želeli da provode manje vremena sa njima.",
+     "Tvoje najbolje lice je besplatno: idi na spavanje na vreme."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Somn de 7-9 Ore",
+    "paragraphes": [
+     "După două nopți cu doar 4 ore de somn, fețele oamenilor au fost considerate mai puțin atrăgătoare și mai puțin sănătoase, iar alții voiau să petreacă mai puțin timp cu ei.",
+     "Cea mai bună față a ta e gratis: culcă-te la timp."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "7 Bis 9 Stunden Schlaf",
+    "paragraphes": [
+     "Nach zwei Nächten mit nur 4 Stunden Schlaf wurden Gesichter als weniger attraktiv und weniger gesund bewertet, und andere wollten weniger Zeit mit diesen Menschen verbringen.",
+     "Dein bestes Gesicht kostet nichts: Geh rechtzeitig ins Bett."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "7-9 Saat Uyku",
+    "paragraphes": [
+     "Sadece 4 saat uyunan iki gecenin ardından insanların yüzleri daha az çekici ve daha az sağlıklı bulundu, başkaları da onlarla daha az vakit geçirmek istedi.",
+     "En iyi yüzün bedava: zamanında yat."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/lk-repas.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Deficit You Tracked",
+    "paragraphes": [
+     "A sharper jawline comes from losing body fat, and that needs a calorie deficit, not a face trick.",
+     "I snap my meals with the Calyra app: it estimates the calories, so I can stay around 400 kcal under my daily needs without guessing."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Deficit Tracciato",
+    "paragraphes": [
+     "Una mascella più definita arriva perdendo grasso, e per questo serve un deficit calorico, non un trucco per il viso.",
+     "Fotografo i pasti con l'app Calyra: stima le calorie, così resto circa 400 kcal sotto il mio fabbisogno senza tirare a indovinare."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Követett Kalóriadeficit",
+    "paragraphes": [
+     "Az élesebb állkapocsvonal zsírvesztésből jön, ahhoz pedig kalóriadeficit kell, nem arctrükk.",
+     "Lefotózom az étkezéseimet a Calyra alkalmazással: megbecsüli a kalóriát, így találgatás nélkül maradok kb. 400 kcal-val a napi szükségletem alatt."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Deficit Koji Pratiš",
+    "paragraphes": [
+     "Oštrija vilica dolazi od gubitka masnoće, a za to treba kalorijski deficit, ne trik za lice.",
+     "Slikam obroke aplikacijom Calyra: proceni kalorije, pa ostajem oko 400 kcal ispod dnevnih potreba bez nagađanja."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Un Deficit Urmărit",
+    "paragraphes": [
+     "Un maxilar mai conturat vine din pierderea grăsimii, iar pentru asta ai nevoie de un deficit caloric, nu de un truc pentru față.",
+     "Îmi fotografiez mesele cu aplicația Calyra: estimează caloriile, așa rămân cu cam 400 kcal sub necesarul zilnic fără să ghicesc."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Erfasstes Defizit",
+    "paragraphes": [
+     "Eine markantere Kieferlinie kommt vom Fettabbau, und dafür brauchst du ein Kaloriendefizit, keinen Gesichtstrick.",
+     "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt die Kalorien, so bleibe ich ohne Raten etwa 400 kcal unter meinem Tagesbedarf."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Takip Ettiğin Bir Açık",
+    "paragraphes": [
+     "Daha belirgin bir çene hattı yağ kaybından gelir ve bunun için bir yüz numarası değil, kalori açığı gerekir.",
+     "Öğünlerimi Calyra uygulamasıyla fotoğraflarım: kaloriyi tahmin eder, böylece tahmin yürütmeden günlük ihtiyacımın yaklaşık 400 kcal altında kalırım."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lk-dos.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Upper-Body Strength",
+    "paragraphes": [
+     "In a study of men's bodies, upper-body strength explained more than 70 % of how attractive their bodies were rated.",
+     "Presses, rows and pull-ups build the shoulders and back that frame everything else."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Forza della Parte Superiore",
+    "paragraphes": [
+     "In uno studio sul corpo maschile, la forza della parte superiore spiegava più del 70 % di quanto il corpo venisse giudicato attraente.",
+     "Distensioni, rematori e trazioni costruiscono spalle e schiena che fanno da cornice a tutto il resto."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Felsőtest-erő",
+    "paragraphes": [
+     "Egy férfi testekről szóló vizsgálatban a felsőtest ereje több mint 70 %-ban magyarázta, mennyire látták vonzónak a testet.",
+     "A nyomások, evezések és húzódzkodások építik a vállat és a hátat, amelyek keretet adnak minden másnak."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Snaga Gornjeg Dela Tela",
+    "paragraphes": [
+     "U studiji o muškim telima, snaga gornjeg dela tela objasnila je više od 70 % toga koliko je telo ocenjeno kao privlačno.",
+     "Potisci, veslanja i zgibovi grade ramena i leđa koji uokviruju sve ostalo."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Forța Părții de Sus",
+    "paragraphes": [
+     "Într-un studiu despre corpurile bărbaților, forța părții de sus a explicat peste 70 % din cât de atrăgător a fost considerat corpul.",
+     "Împinsul, ramatul și tracțiunile construiesc umerii și spatele care încadrează tot restul."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Oberkörperkraft",
+    "paragraphes": [
+     "In einer Studie über Männerkörper erklärte die Oberkörperkraft mehr als 70 % davon, wie attraktiv die Körper bewertet wurden.",
+     "Drücken, Rudern und Klimmzüge bauen die Schultern und den Rücken, die alles andere einrahmen."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Üst Vücut Gücü",
+    "paragraphes": [
+     "Erkek vücutları üzerine bir çalışmada üst vücut gücü, vücudun ne kadar çekici bulunduğunun %70'inden fazlasını açıkladı.",
+     "Press, row ve barfiks, her şeyi çerçeveleyen omuzları ve sırtı inşa eder."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/lk-visage.jpg": "0a92d10e-4384-4b94-a49c-aa2c3ffe9f8b",
+  "images/banque/lk-miroir.jpg": "032da1b4-e4b2-4871-a184-8d94775ec220",
+  "images/banque/lk-taille.jpg": "13747c04-8577-4ee5-ac69-b416ef6e2558",
+  "images/banque/lk-barbe.jpg": "016402ce-dfb3-4b3e-b729-fe54e567508b",
+  "images/banque/lk-abdos.jpg": "0a2d5d77-70ce-4daa-9f1a-486bcbe20c8d",
+  "images/banque/lk-sommeil.jpg": "88028941-472b-4cab-8aa2-1e20e3750697",
+  "images/banque/lk-repas.jpg": "12f356d9-7ba9-4335-b20d-66dcf623c80e",
+  "images/banque/lk-dos.jpg": "10386933-37c7-45a5-99f0-35c38172c1c9"
+ }
+}

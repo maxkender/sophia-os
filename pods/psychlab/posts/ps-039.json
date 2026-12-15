@@ -1,0 +1,646 @@
+{
+ "id": "ps-039",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7620158908413299990",
+  "vues": 31300,
+  "publie_le": "2026-03-22",
+  "accroche": "creative things to do instead of scrolling"
+ },
+ "titre": {
+  "en": "creative things to do instead of scrolling",
+  "hu": "kreatív dolgok görgetés helyett",
+  "sr": "kreativne stvari umesto skrolovanja",
+  "it": "cose creative da fare invece di scrollare",
+  "ro": "lucruri creative în loc să dai scroll",
+  "pt-BR": "coisas criativas em vez de rolar o feed",
+  "tr": "kaydırmak yerine yaratıcı şeyler"
+ },
+ "legendes": {
+  "en": "save this for a rainy afternoon\n\n#creativethingstodo #diy #hobbies",
+  "hu": "mentsd el egy esős délutánra\n\n#kreatív #csináldmagad #hobbi",
+  "sr": "sačuvaj ovo za kišno popodne\n\n#kreativno #uradisam #hobi",
+  "it": "salvalo per un pomeriggio di pioggia\n\n#cosecreative #faidate #hobby",
+  "ro": "salvează asta pentru o după-amiază ploioasă\n\n#creativ #diy #hobby",
+  "pt-BR": "salve para uma tarde chuvosa\n\n#coisascriativas #facavocemesmo #hobbies",
+  "tr": "bunu yağmurlu bir öğleden sonra için kaydet\n\n#yaratıcı #kendinyap #hobi"
+ },
+ "musique": {
+  "titre": "the word hurricane by air (sa musique)",
+  "url": "https://www.tiktok.com/music/the-word-hurricane-by-air-7153709575408585478"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7570296051882593558/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 3
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  },
+  "images/source/7570296051882593558/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « creative things to do instead of scrolling » (31,3 k vues, 22/3/2026). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses idées ; « make latte art » (déjà dans ps-031) devient la slide Sophia, au milieu, 6e sur 10 ; ses écouteurs et sa tablette sans leur marque. Ses vieux livres du 2/10 et du 13/10, son salon baroque, sa rue sous la pluie (enseignes floutées). Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "creative things to do\ninstead of scrolling"
+   },
+   "hu": {
+    "c": "kreatív dolgok\ngörgetés helyett"
+   },
+   "sr": {
+    "c": "kreativne stvari\numesto skrolovanja"
+   },
+   "it": {
+    "c": "cose creative da fare\ninvece di scrollare"
+   },
+   "ro": {
+    "c": "lucruri creative\nîn loc să dai scroll"
+   },
+   "pt-BR": {
+    "c": "coisas criativas\nem vez de rolar o feed"
+   },
+   "tr": {
+    "c": "kaydırmak yerine\nyaratıcı şeyler"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "find a penpal from a different culture than you"
+   },
+   "hu": {
+    "d": "keress levelezőtársat egy másik kultúrából"
+   },
+   "sr": {
+    "d": "nađi dopisnika iz neke druge kulture"
+   },
+   "it": {
+    "d": "trova un amico di penna di un'altra cultura"
+   },
+   "ro": {
+    "d": "găsește-ți un prieten de corespondență dintr-o altă cultură"
+   },
+   "pt-BR": {
+    "d": "arranje um amigo por correspondência de outra cultura"
+   },
+   "tr": {
+    "d": "farklı bir kültürden bir mektup arkadaşı bul"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "make a bookmark"
+   },
+   "hu": {
+    "d": "készíts könyvjelzőt"
+   },
+   "sr": {
+    "d": "napravi obeleživač za knjige"
+   },
+   "it": {
+    "d": "crea un segnalibro"
+   },
+   "ro": {
+    "d": "fă-ți un semn de carte"
+   },
+   "pt-BR": {
+    "d": "faça um marcador de livro"
+   },
+   "tr": {
+    "d": "bir kitap ayracı yap"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/3.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "personalise your hairbrush and other things"
+   },
+   "hu": {
+    "d": "díszítsd ki a hajkefédet és más tárgyaidat"
+   },
+   "sr": {
+    "d": "ukrasi svoju četku za kosu i druge stvari"
+   },
+   "it": {
+    "d": "personalizza la tua spazzola e altre cose"
+   },
+   "ro": {
+    "d": "personalizează-ți peria de păr și alte lucruri"
+   },
+   "pt-BR": {
+    "d": "personalize sua escova de cabelo e outras coisas"
+   },
+   "tr": {
+    "d": "saç fırçanı ve başka eşyalarını kişiselleştir"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "make tiramisu and decorate it beautifully"
+   },
+   "hu": {
+    "d": "készíts tiramisut, és díszítsd ki szépen"
+   },
+   "sr": {
+    "d": "napravi tiramisu i lepo ga ukrasi"
+   },
+   "it": {
+    "d": "prepara un tiramisù e decoralo con cura"
+   },
+   "ro": {
+    "d": "fă tiramisu și decorează-l frumos"
+   },
+   "pt-BR": {
+    "d": "faça tiramisù e decore com capricho"
+   },
+   "tr": {
+    "d": "tiramisu yap ve onu güzelce süsle"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "learn something new before bed",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "tanulj valami újat lefekvés előtt",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "nauči nešto novo pre spavanja",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara qualcosa di nuovo prima di dormire",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață ceva nou înainte de culcare",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda algo novo antes de dormir",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "yatmadan önce yeni bir şey öğren",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "polka dot your earphones"
+   },
+   "hu": {
+    "d": "pöttyözd ki a fülhallgatódat"
+   },
+   "sr": {
+    "d": "oboji slušalice na tačkice"
+   },
+   "it": {
+    "d": "decora i tuoi auricolari a pois"
+   },
+   "ro": {
+    "d": "fă-ți căștile cu buline"
+   },
+   "pt-BR": {
+    "d": "pinte bolinhas nos seus fones"
+   },
+   "tr": {
+    "d": "kulaklığını puantiyeli yap"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "embroider your jeans"
+   },
+   "hu": {
+    "d": "hímezd ki a farmeredet"
+   },
+   "sr": {
+    "d": "izvezi svoje farmerke"
+   },
+   "it": {
+    "d": "ricama i tuoi jeans"
+   },
+   "ro": {
+    "d": "brodează-ți blugii"
+   },
+   "pt-BR": {
+    "d": "borde sua calça jeans"
+   },
+   "tr": {
+    "d": "kotuna nakış işle"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/4.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "bedazzle your tablet or phone case"
+   },
+   "hu": {
+    "d": "díszítsd strasszal a tablet- vagy telefontokodat"
+   },
+   "sr": {
+    "d": "ukrasi kamenčićima maskicu za tablet ili telefon"
+   },
+   "it": {
+    "d": "decora con strass la cover del tablet o del telefono"
+   },
+   "ro": {
+    "d": "împodobește cu strasuri husa tabletei sau a telefonului"
+   },
+   "pt-BR": {
+    "d": "decore com strass a capinha do tablet ou do celular"
+   },
+   "tr": {
+    "d": "tablet ya da telefon kılıfını taşlarla süsle"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "paint a watercolour on a napkin"
+   },
+   "hu": {
+    "d": "fess akvarellt egy szalvétára"
+   },
+   "sr": {
+    "d": "naslikaj akvarel na salveti"
+   },
+   "it": {
+    "d": "dipingi un acquerello su un tovagliolo"
+   },
+   "ro": {
+    "d": "pictează o acuarelă pe un șervețel"
+   },
+   "pt-BR": {
+    "d": "pinte uma aquarela num guardanapo"
+   },
+   "tr": {
+    "d": "bir peçeteye suluboya resim yap"
+   }
+  }
+ ],
+ "qualite_jpeg": 76
+}

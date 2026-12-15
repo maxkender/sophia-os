@@ -1,0 +1,1081 @@
+{
+ "id": "pa-036",
+ "format": "remake",
+ "qualite": 74,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+  "vues": 28400,
+  "publie_le": "2026-10-24",
+  "accroche": "The order in which you train your GLUTES can change your results"
+ },
+ "titre": {
+  "fr": "L’ordre dans lequel tu entraînes tes fessiers peut changer tes résultats",
+  "en": "The order in which you train your glutes can change your results",
+  "hu": "A sorrend, ahogy a feneked edzed, megváltoztathatja az eredményt",
+  "sr": "Redosled kojim treniraš gluteus može da promeni rezultate",
+  "it": "L’ordine in cui alleni i glutei può cambiare i risultati",
+  "ro": "Ordinea în care îți antrenezi fesierii îți poate schimba rezultatele",
+  "pt-BR": "A ordem em que você treina o glúteo pode mudar seus resultados"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#gymgirl #gymtok #glutesworkout #glutesgrowth #girlswholift",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "MAFIA",
+  "url": "https://www.tiktok.com/music/mafia-7630118852708255745"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « The order in which you train your GLUTES can change your results » (28 k vues, 24/10/2026). SANS IA : ses 6 premières slides au pixel près, ses textes blancs retirés par retouche FSR (npm run fond) et réécrits dans les 7 langues (TikTok Sans, ombre) ; ses autocollants, son « >>> » et son étiquette latine Max gardés ; ses deux 🔥 de fin de phrase tombent avec ses phrases ; les marques floutées (chaussures, étiquette de machine). Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7700365853648358670/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+   "slide": 1
+  },
+  "images/source/7700365853648358670/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+   "slide": 2
+  },
+  "images/source/7700365853648358670/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+   "slide": 3
+  },
+  "images/source/7700365853648358670/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+   "slide": 4
+  },
+  "images/source/7700365853648358670/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+   "slide": 5
+  },
+  "images/source/7700365853648358670/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7700365853648358670",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7700365853648358670/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      250,
+      765,
+      580,
+      300
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700365853648358670/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      890,
+      1630,
+      120,
+      60
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      230,
+      760,
+      620,
+      310
+     ],
+     "taille": 62,
+     "police": "gras",
+     "pas": 1.25
+    }
+   ],
+   "fr": {
+    "q": "L’ordre dans lequel tu entraînes tes FESSIERS peut changer tes résultats"
+   },
+   "en": {
+    "q": "The order in which you train your GLUTES can change your results"
+   },
+   "hu": {
+    "q": "Az, hogy milyen sorrendben edzed a FENEKED, megváltoztathatja az eredményeidet"
+   },
+   "sr": {
+    "q": "Redosled kojim treniraš GLUTEUS može da promeni tvoje rezultate"
+   },
+   "it": {
+    "q": "L’ordine in cui alleni i GLUTEI può cambiare i tuoi risultati"
+   },
+   "ro": {
+    "q": "Ordinea în care îți antrenezi FESIERII îți poate schimba rezultatele"
+   },
+   "pt-BR": {
+    "q": "A ordem em que você treina os GLÚTEOS pode mudar seus resultados"
+   }
+  },
+  {
+   "image": "images/source/7700365853648358670/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      186,
+      270,
+      730,
+      175
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      176,
+      505,
+      745,
+      175
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      424,
+      738,
+      246,
+      58
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      290,
+      1124,
+      270,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      804,
+      616,
+      60,
+      60
+     ],
+     "seuil": 0,
+     "dilate": 1
+    }
+   ],
+   "retouche": "images/retouche/7700365853648358670/2.jpg",
+   "zones": [
+    {
+     "id": "p1",
+     "type": "couverture",
+     "box": [
+      180,
+      265,
+      720,
+      185
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "couverture",
+     "box": [
+      170,
+      500,
+      740,
+      185
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "n",
+     "type": "couverture",
+     "box": [
+      240,
+      734,
+      600,
+      62
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      200,
+      1122,
+      450,
+      48
+     ],
+     "taille": 32,
+     "police": "moyen",
+     "pas": 1.36
+    }
+   ],
+   "fr": {
+    "p1": "Je le fais toujours au début, avec assez de charge mais sans sacrifier la technique.",
+    "p2": "Tiens 2 secondes en haut et contracte tes fessiers, en gardant la connexion esprit-muscle",
+    "n": "Hip Thrust",
+    "l": "Fessier complet"
+   },
+   "en": {
+    "p1": "I always do it at the beginning, with enough weight but without compromising form.",
+    "p2": "Hold for 2 seconds at the top and squeeze your glutes, keeping the mind-muscle connection",
+    "n": "Hip Thrust",
+    "l": "Complete Glutes"
+   },
+   "hu": {
+    "p1": "Mindig az elején csinálom, elég súllyal, de a technika feláldozása nélkül.",
+    "p2": "Tartsd meg 2 másodpercig fent, és szorítsd össze a farizmod, megtartva az izom-agy kapcsolatot",
+    "n": "Hip Thrust",
+    "l": "Az egész farizom"
+   },
+   "sr": {
+    "p1": "Uvek je radim na početku, sa dovoljno težine, ali bez narušavanja tehnike.",
+    "p2": "Zadrži 2 sekunde gore i stegni gluteus, uz dobru vezu uma i mišića",
+    "n": "Hip Thrust",
+    "l": "Ceo gluteus"
+   },
+   "it": {
+    "p1": "Lo faccio sempre all’inizio, con abbastanza peso ma senza compromettere la tecnica.",
+    "p2": "Tieni 2 secondi in alto e stringi i glutei, mantenendo la connessione mente-muscolo",
+    "n": "Hip Thrust",
+    "l": "Glutei completi"
+   },
+   "ro": {
+    "p1": "Îl fac mereu la început, cu greutate suficientă, dar fără să stric tehnica.",
+    "p2": "Ține 2 secunde sus și strânge fesierii, păstrând conexiunea minte-mușchi",
+    "n": "Hip Thrust",
+    "l": "Tot fesierul"
+   },
+   "pt-BR": {
+    "p1": "Sempre faço no começo, com carga suficiente mas sem comprometer a execução.",
+    "p2": "Segure 2 segundos no alto e contraia o glúteo, mantendo a conexão mente-músculo",
+    "n": "Elevação pélvica",
+    "l": "Glúteo completo"
+   }
+  },
+  {
+   "image": "images/source/7700365853648358670/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      130,
+      355,
+      820,
+      100
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      62,
+      495,
+      966,
+      104
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      200,
+      635,
+      690,
+      106
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      132,
+      770,
+      186,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      492,
+      790,
+      96,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      248,
+      1392,
+      116,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700365853648358670/3.jpg",
+   "zones": [
+    {
+     "id": "p1",
+     "type": "couverture",
+     "box": [
+      125,
+      350,
+      830,
+      110
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "couverture",
+     "box": [
+      40,
+      490,
+      1000,
+      115
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "p3",
+     "type": "couverture",
+     "box": [
+      80,
+      630,
+      920,
+      115
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      132,
+      768,
+      300,
+      46
+     ],
+     "taille": 32,
+     "police": "moyen",
+     "pas": 1.36,
+     "align": "gauche"
+    },
+    {
+     "id": "n",
+     "type": "couverture",
+     "box": [
+      340,
+      786,
+      400,
+      52
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "g",
+     "type": "couverture",
+     "box": [
+      200,
+      1390,
+      210,
+      46
+     ],
+     "taille": 32,
+     "police": "moyen",
+     "pas": 1.36
+    }
+   ],
+   "fr": {
+    "p1": "Je continue avec cet exercice très bon mais délicat côté technique.",
+    "p2": "Si tu mets trop de charge ou que tu ne fais pas attention à ta posture, tu peux facilement te blesser le bas du dos.",
+    "p3": "—> Beaucoup de concentration, et ajoute la charge progressivement (très peu à la fois)",
+    "h": "Ischios",
+    "n": "Soulevé de terre roumain",
+    "g": "Fessiers"
+   },
+   "en": {
+    "p1": "I continue with this exercise that is very good but delicate in terms of technique.",
+    "p2": "If you use too much weight or don’t take care of your posture, you can easily harm your lower back.",
+    "p3": "—> A lot of focus and add the weight progressively (very little by little)",
+    "h": "Hamstrings",
+    "n": "RDL",
+    "g": "Glutes"
+   },
+   "hu": {
+    "p1": "Ezzel a gyakorlattal folytatom: nagyon jó, de technikailag kényes.",
+    "p2": "Ha túl nagy súlyt használsz, vagy nem figyelsz a testtartásodra, könnyen megsértheted a derekad.",
+    "p3": "—> Sok koncentráció, a súlyt fokozatosan növeld",
+    "h": "Combhajlító",
+    "n": "Román felhúzás",
+    "g": "Farizom"
+   },
+   "sr": {
+    "p1": "Nastavljam ovom vežbom koja je odlična, ali tehnički zahtevna.",
+    "p2": "Ako koristiš preveliku težinu ili ne paziš na držanje, lako možeš da povrediš donji deo leđa.",
+    "p3": "—> Mnogo fokusa, a težinu dodaj postepeno",
+    "h": "Zadnja loža",
+    "n": "Rumunsko mrtvo dizanje",
+    "g": "Gluteus"
+   },
+   "it": {
+    "p1": "Continuo con questo esercizio, ottimo ma delicato dal punto di vista tecnico.",
+    "p2": "Se usi troppo peso o non curi la postura, puoi farti male facilmente alla zona lombare.",
+    "p3": "—> Tanta concentrazione e aggiungi il peso gradualmente (pochissimo alla volta)",
+    "h": "Femorali",
+    "n": "Stacco rumeno",
+    "g": "Glutei"
+   },
+   "ro": {
+    "p1": "Continui cu exercițiul ăsta, foarte bun, dar delicat ca tehnică.",
+    "p2": "Dacă folosești prea multă greutate sau nu ai grijă la postură, îți poți răni ușor zona lombară.",
+    "p3": "—> Multă concentrare și adaugă greutatea treptat (foarte puțin câte puțin)",
+    "h": "Femurali",
+    "n": "Îndreptări românești",
+    "g": "Fesieri"
+   },
+   "pt-BR": {
+    "p1": "Continuo com este exercício, muito bom mas delicado na técnica.",
+    "p2": "Se usar carga demais ou não cuidar da postura, você pode machucar a lombar com facilidade.",
+    "p3": "—> Muito foco e aumente a carga aos poucos (bem devagar)",
+    "h": "Posteriores",
+    "n": "Stiff",
+    "g": "Glúteos"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7700365853648358670/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      184,
+      355,
+      712,
+      166
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      156,
+      567,
+      770,
+      152
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      310,
+      795,
+      466,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      196,
+      1146,
+      112,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700365853648358670/4.jpg",
+   "zones": [
+    {
+     "id": "p1",
+     "type": "couverture",
+     "box": [
+      175,
+      350,
+      730,
+      175
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "couverture",
+     "box": [
+      150,
+      562,
+      780,
+      160
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "n",
+     "type": "couverture",
+     "box": [
+      200,
+      790,
+      680,
+      60
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      140,
+      1144,
+      230,
+      46
+     ],
+     "taille": 32,
+     "police": "moyen",
+     "pas": 1.36
+    }
+   ],
+   "fr": {
+    "p1": "Puis un exercice unilatéral pour travailler chaque jambe séparément sans être encore trop fatiguée",
+    "p2": "(C’est un de mes exos préférés : il ne sculpte pas que les fessiers, il développe aussi la force des quadriceps)",
+    "n": "Fentes bulgares",
+    "q": "Quadriceps"
+   },
+   "en": {
+    "p1": "After a unilateral exercise to work each leg separately without being too tired yet",
+    "p2": "(This is one of my favorite exercises because it not only shapes the glutes but also develops quadriceps strength)",
+    "n": "Bulgarian Split Squats",
+    "q": "Quads"
+   },
+   "hu": {
+    "p1": "Utána egy egyoldali gyakorlat, hogy külön dolgozzon mindkét láb, mielőtt túl fáradt lennék",
+    "p2": "(Ez az egyik kedvenc gyakorlatom, mert nemcsak a farizmot formálja, hanem a combfeszítő erejét is fejleszti)",
+    "n": "Bolgár guggolás",
+    "q": "Combfeszítő"
+   },
+   "sr": {
+    "p1": "Zatim unilateralna vežba da radim svaku nogu posebno dok još nisam previše umorna",
+    "p2": "(Ovo je jedna od mojih omiljenih vežbi jer ne oblikuje samo gluteus, već razvija i snagu kvadricepsa)",
+    "n": "Bugarski čučanj",
+    "q": "Kvadriceps"
+   },
+   "it": {
+    "p1": "Poi un esercizio unilaterale per lavorare ogni gamba separatamente senza essere ancora troppo stanca",
+    "p2": "(È uno dei miei esercizi preferiti perché non solo modella i glutei ma sviluppa anche la forza dei quadricipiti)",
+    "n": "Affondi bulgari",
+    "q": "Quadricipiti"
+   },
+   "ro": {
+    "p1": "Apoi un exercițiu unilateral, ca să lucrez fiecare picior separat fără să fiu încă prea obosită",
+    "p2": "(E unul dintre exercițiile mele preferate: nu doar modelează fesierii, ci dezvoltă și forța cvadricepșilor)",
+    "n": "Fandări bulgărești",
+    "q": "Cvadricepși"
+   },
+   "pt-BR": {
+    "p1": "Depois um exercício unilateral para treinar cada perna separadamente sem estar cansada demais",
+    "p2": "(É um dos meus exercícios favoritos porque não só modela o glúteo como também desenvolve a força do quadríceps)",
+    "n": "Agachamento búlgaro",
+    "q": "Quadríceps"
+   }
+  },
+  {
+   "image": "images/source/7700365853648358670/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      126,
+      335,
+      850,
+      150
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      204,
+      535,
+      690,
+      100
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      450,
+      705,
+      196,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      156,
+      1006,
+      114,
+      40
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      828,
+      584,
+      58,
+      54
+     ],
+     "seuil": 0,
+     "dilate": 1
+    }
+   ],
+   "retouche": "images/retouche/7700365853648358670/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      595,
+      1405,
+      140,
+      100
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "couverture",
+     "box": [
+      120,
+      330,
+      840,
+      160
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "p2",
+     "type": "couverture",
+     "box": [
+      195,
+      530,
+      700,
+      110
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "n",
+     "type": "couverture",
+     "box": [
+      260,
+      702,
+      560,
+      52
+     ],
+     "taille": 40,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      110,
+      1003,
+      210,
+      46
+     ],
+     "taille": 32,
+     "police": "moyen",
+     "pas": 1.36
+    }
+   ],
+   "fr": {
+    "p1": "Une fois les exos lourds faits, je passe à l’isolation des fessiers en cherchant une bonne connexion esprit-muscle.",
+    "p2": "Tiens 2 secondes en position contractée et serre tes fessiers",
+    "n": "Abducteurs",
+    "u": "Haut"
+   },
+   "en": {
+    "p1": "When the heavy exercises are already done, I move on to isolate the glutes and look for a good mind-muscle connection.",
+    "p2": "Hold for 2 seconds in the contracted position and squeeze your glutes",
+    "n": "Abductor",
+    "u": "Upper"
+   },
+   "hu": {
+    "p1": "Ha a nehéz gyakorlatok már megvannak, áttérek a farizom izolálására, és jó izom-agy kapcsolatra törekszem.",
+    "p2": "Tartsd meg 2 másodpercig összehúzott helyzetben, és szorítsd a farizmod",
+    "n": "Csípőtávolító",
+    "u": "Felső"
+   },
+   "sr": {
+    "p1": "Kad su teške vežbe gotove, prelazim na izolaciju gluteusa i tražim dobru vezu uma i mišića.",
+    "p2": "Zadrži 2 sekunde u kontrahovanom položaju i stegni gluteus",
+    "n": "Abduktori",
+    "u": "Gornji"
+   },
+   "it": {
+    "p1": "Quando gli esercizi pesanti sono fatti, passo a isolare i glutei cercando una buona connessione mente-muscolo.",
+    "p2": "Tieni 2 secondi in contrazione e stringi i glutei",
+    "n": "Abduttori",
+    "u": "Alto"
+   },
+   "ro": {
+    "p1": "După exercițiile grele, trec la izolarea fesierilor și caut o conexiune minte-mușchi bună.",
+    "p2": "Ține 2 secunde în contracție și strânge fesierii",
+    "n": "Abductori",
+    "u": "Sus"
+   },
+   "pt-BR": {
+    "p1": "Quando os exercícios pesados já foram, passo a isolar o glúteo buscando uma boa conexão mente-músculo.",
+    "p2": "Segure 2 segundos na contração e aperte o glúteo",
+    "n": "Abdutora",
+    "u": "Superior"
+   }
+  },
+  {
+   "image": "images/source/7700365853648358670/6.jpg",
+   "effacer": [
+    {
+     "zone": [
+      206,
+      450,
+      674,
+      156
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      206,
+      655,
+      674,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7700365853648358670/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      750,
+      1250,
+      90,
+      40
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "couverture",
+     "box": [
+      195,
+      445,
+      690,
+      165
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    },
+    {
+     "id": "n",
+     "type": "couverture",
+     "box": [
+      80,
+      650,
+      920,
+      60
+     ],
+     "taille": 44,
+     "police": "moyen",
+     "pas": 1.36
+    }
+   ],
+   "fr": {
+    "p1": "Après un exo où je travaille chaque jambe séparément sans trop fatiguer mes fessiers",
+    "n": "Hyperextension / Kickback à la poulie"
+   },
+   "en": {
+    "p1": "After a workout where I can work each leg separately without getting my glutes too tired",
+    "n": "Hyperextension / Cable Kickback"
+   },
+   "hu": {
+    "p1": "Egy olyan gyakorlat után, ahol külön dolgozhat mindkét láb anélkül, hogy túlfárasztanám a farizmom",
+    "n": "Hiperextenzió / Kábeles hátrarúgás"
+   },
+   "sr": {
+    "p1": "Posle vežbe gde radim svaku nogu posebno, a da previše ne zamorim gluteus",
+    "n": "Hiperekstenzija / Kickback na sajli"
+   },
+   "it": {
+    "p1": "Dopo un esercizio in cui lavoro ogni gamba separatamente senza stancare troppo i glutei",
+    "n": "Iperestensione / Kickback al cavo"
+   },
+   "ro": {
+    "p1": "După un exercițiu în care lucrez fiecare picior separat fără să-mi obosesc prea tare fesierii",
+    "n": "Hiperextensie / Kickback la cablu"
+   },
+   "pt-BR": {
+    "p1": "Depois de um exercício em que treino cada perna separadamente sem cansar demais o glúteo",
+    "n": "Hiperextensão / Coice na polia"
+   }
+  }
+ ]
+}

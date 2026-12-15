@@ -1,0 +1,801 @@
+{
+ "id": "pa-031",
+ "format": "remake",
+ "qualite": 76,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696297364117622029",
+  "vues": 153900,
+  "publie_le": "2026-10-13",
+  "accroche": "Your glutes won’t grow until you understand this"
+ },
+ "titre": {
+  "fr": "Tes fessiers ne pousseront pas tant que tu n’as pas compris ça",
+  "en": "Your glutes won’t grow until you understand this",
+  "hu": "A feneked nem fog nőni, amíg ezt meg nem érted",
+  "sr": "Gluteusi ti neće rasti dok ne shvatiš ovo",
+  "it": "I tuoi glutei non cresceranno finché non capisci questo",
+  "ro": "Fesierii tăi nu vor crește până nu înțelegi asta",
+  "pt-BR": "Seu glúteo não vai crescer até você entender isso"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance fessiers 🍑\n\n#fessiers #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your next glute day 🍑\n\n#gymgirls #gymtok #glutesworkout #glutegrowth #gymtips",
+  "hu": "mentsd el a következő fenékedzésedre 🍑\n\n#fenékedzés #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening zadnjice 🍑\n\n#gluteus #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑\n\n#glutei #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑\n\n#fesieri #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de glúteo 🍑\n\n#gluteo #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "Basement Glass",
+  "url": "https://www.tiktok.com/music/basement-glass-7678028600871847978"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « Your glutes won’t grow until you understand this » (154 k vues, 5,6 k enregistrements, 13/10/2026). SANS IA : ses 5 premières slides au pixel près, ses textes blancs retirés par retouche FSR (npm run fond) et réécrits dans les 7 langues (TikTok Sans, ombre ; en page 2 son texte détouré, `contour`) ; ses autocollants d’anatomie et ses étiquettes latines gardés ; les marques floutées (chaussures, gourde). Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7696297364117622029/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696297364117622029",
+   "slide": 1
+  },
+  "images/source/7696297364117622029/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696297364117622029",
+   "slide": 2
+  },
+  "images/source/7696297364117622029/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696297364117622029",
+   "slide": 3
+  },
+  "images/source/7696297364117622029/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696297364117622029",
+   "slide": 4
+  },
+  "images/source/7696297364117622029/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7696297364117622029",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7696297364117622029/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      180,
+      570,
+      720,
+      170
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7696297364117622029/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      255,
+      965,
+      140,
+      215
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      545,
+      1425,
+      100,
+      160
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      180,
+      555,
+      720,
+      200
+     ],
+     "taille": 57
+    }
+   ],
+   "fr": {
+    "q": "Tes fessiers ne pousseront pas tant que tu n’as pas compris ça"
+   },
+   "en": {
+    "q": "Your glutes won’t grow until you understand this"
+   },
+   "hu": {
+    "q": "A feneked addig nem fog nőni, amíg ezt meg nem érted"
+   },
+   "sr": {
+    "q": "Gluteusi ti neće rasti dok ne shvatiš ovo"
+   },
+   "it": {
+    "q": "I tuoi glutei non cresceranno finché non capisci questo"
+   },
+   "ro": {
+    "q": "Fesierii tăi nu vor crește până nu înțelegi asta"
+   },
+   "pt-BR": {
+    "q": "Seu glúteo não vai crescer até você entender isso"
+   }
+  },
+  {
+   "image": "images/source/7696297364117622029/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      170,
+      305,
+      740,
+      185
+     ],
+     "taille": 76,
+     "efface": "uni",
+     "police": "gras",
+     "espace": -0.055,
+     "pas": 1.0,
+     "contour": true
+    },
+    {
+     "id": "u",
+     "type": "texte",
+     "box": [
+      120,
+      1372,
+      840,
+      212
+     ],
+     "taille": 58,
+     "efface": "uni",
+     "police": "gras",
+     "espace": -0.055,
+     "pas": 1.03,
+     "contour": true
+    }
+   ],
+   "fr": {
+    "t": "Tes fessiers ne sont PAS qu’un seul muscle...",
+    "u": "Ce sont trois muscles différents et chacun doit être entraîné d’une façon précise."
+   },
+   "en": {
+    "t": "Your glutes are NOT just one muscle...",
+    "u": "They are three different muscles and each one needs to be trained in a specific way."
+   },
+   "hu": {
+    "t": "A farizmod NEM csak egy izom...",
+    "u": "Három különböző izomról van szó, és mindegyiket a maga módján kell edzeni."
+   },
+   "sr": {
+    "t": "Tvoji gluteusi NISU samo jedan mišić...",
+    "u": "To su tri različita mišića i svaki treba trenirati na poseban način."
+   },
+   "it": {
+    "t": "I tuoi glutei NON sono un solo muscolo...",
+    "u": "Sono tre muscoli diversi e ognuno va allenato in modo specifico."
+   },
+   "ro": {
+    "t": "Fesierii tăi NU sunt un singur mușchi...",
+    "u": "Sunt trei mușchi diferiți și fiecare trebuie antrenat într-un mod anume."
+   },
+   "pt-BR": {
+    "t": "Seu glúteo NÃO é um músculo só...",
+    "u": "São três músculos diferentes e cada um precisa ser treinado de um jeito específico."
+   }
+  },
+  {
+   "image": "images/source/7696297364117622029/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      195,
+      610,
+      700,
+      100
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      425,
+      745,
+      450,
+      210
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      375,
+      1495,
+      345,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7696297364117622029/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      210,
+      1145,
+      120,
+      200
+     ]
+    },
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      60,
+      600,
+      960,
+      120
+     ],
+     "taille": 62
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      430,
+      740,
+      620,
+      225
+     ],
+     "taille": 50,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      200,
+      1490,
+      680,
+      110
+     ],
+     "taille": 50
+    }
+   ],
+   "fr": {
+    "h": "GRAND FESSIER :",
+    "l": "- soulevés de terre\n- hip thrusts\n- hyperextensions",
+    "c": "(choisis-en 1 ou 2)"
+   },
+   "en": {
+    "h": "GLUTEUS MAXIMUS:",
+    "l": "- deadlifts\n- hip thrusts\n- hyperextensions",
+    "c": "(choose 1-2)"
+   },
+   "hu": {
+    "h": "NAGY FARIZOM:",
+    "l": "- felhúzás\n- hip thrust\n- hiperextenzió",
+    "c": "(válassz 1-2-t)"
+   },
+   "sr": {
+    "h": "VELIKI GLUTEUS:",
+    "l": "- mrtvo dizanje\n- hip thrust\n- hiperekstenzije",
+    "c": "(izaberi 1-2)"
+   },
+   "it": {
+    "h": "GRANDE GLUTEO:",
+    "l": "- stacchi\n- hip thrust\n- iperestensioni",
+    "c": "(scegline 1-2)"
+   },
+   "ro": {
+    "h": "FESIERUL MARE:",
+    "l": "- îndreptări\n- hip thrust\n- hiperextensii",
+    "c": "(alege 1-2)"
+   },
+   "pt-BR": {
+    "h": "GLÚTEO MÁXIMO:",
+    "l": "- levantamento terra\n- elevação pélvica\n- hiperextensão",
+    "c": "(escolha 1-2)"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7696297364117622029/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      240,
+      595,
+      610,
+      90
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      240,
+      745,
+      600,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      300,
+      812,
+      480,
+      150
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      395,
+      1475,
+      290,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7696297364117622029/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      115,
+      985,
+      90,
+      110
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      240,
+      1350,
+      60,
+      50
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      675,
+      1865,
+      70,
+      55
+     ]
+    },
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      60,
+      585,
+      960,
+      110
+     ],
+     "taille": 62
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      60,
+      740,
+      960,
+      225
+     ],
+     "taille": 50,
+     "pas": 1.25
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      200,
+      1470,
+      680,
+      110
+     ],
+     "taille": 50
+    }
+   ],
+   "fr": {
+    "h": "MOYEN FESSIER :",
+    "l": "- fentes bulgares\n- presse à une jambe\n- kickbacks à la poulie",
+    "c": "(choisis-en 1)"
+   },
+   "en": {
+    "h": "MEDIUM GLUTES:",
+    "l": "- Bulgarian split squats\n- single leg press\n- cable kickbacks",
+    "c": "(choose 1)"
+   },
+   "hu": {
+    "h": "KÖZÉPSŐ FARIZOM:",
+    "l": "- bolgár guggolás\n- egylábas lábtolás\n- kábeles hátrarúgás",
+    "c": "(válassz 1-et)"
+   },
+   "sr": {
+    "h": "SREDNJI GLUTEUS:",
+    "l": "- bugarski čučanj\n- leg press jednom nogom\n- kickback na sajli",
+    "c": "(izaberi 1)"
+   },
+   "it": {
+    "h": "MEDIO GLUTEO:",
+    "l": "- affondi bulgari\n- leg press a una gamba\n- kickback al cavo",
+    "c": "(scegline 1)"
+   },
+   "ro": {
+    "h": "FESIERUL MIJLOCIU:",
+    "l": "- fandări bulgărești\n- presă cu un picior\n- kickback la cablu",
+    "c": "(alege 1)"
+   },
+   "pt-BR": {
+    "h": "GLÚTEO MÉDIO:",
+    "l": "- agachamento búlgaro\n- leg press unilateral\n- coice na polia",
+    "c": "(escolha 1)"
+   }
+  },
+  {
+   "image": "images/source/7696297364117622029/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      290,
+      570,
+      550,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      355,
+      722,
+      440,
+      205
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      435,
+      1475,
+      275,
+      95
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7696297364117622029/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      280,
+      1305,
+      60,
+      110
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      805,
+      1305,
+      70,
+      110
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      895,
+      1370,
+      50,
+      40
+     ]
+    },
+    {
+     "id": "h",
+     "type": "couverture",
+     "box": [
+      60,
+      560,
+      960,
+      110
+     ],
+     "taille": 62
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      355,
+      715,
+      690,
+      225
+     ],
+     "taille": 50,
+     "pas": 1.25,
+     "align": "gauche"
+    },
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      200,
+      1470,
+      680,
+      110
+     ],
+     "taille": 50
+    }
+   ],
+   "fr": {
+    "h": "PETIT FESSIER :",
+    "l": "- abductions de hanche\n- kicks latéraux à la poulie\n- clamshells",
+    "c": "(choisis-en 1)"
+   },
+   "en": {
+    "h": "GLUTE MINIMUS:",
+    "l": "- hip abductions\n- cable side kicks\n- clamshells",
+    "c": "(choose 1)"
+   },
+   "hu": {
+    "h": "KIS FARIZOM:",
+    "l": "- csípőabdukció\n- kábeles oldalrúgás\n- kagylónyitás",
+    "c": "(válassz 1-et)"
+   },
+   "sr": {
+    "h": "MALI GLUTEUS:",
+    "l": "- abdukcija kuka\n- bočni zamah na sajli\n- školjka",
+    "c": "(izaberi 1)"
+   },
+   "it": {
+    "h": "PICCOLO GLUTEO:",
+    "l": "- abduzioni dell’anca\n- slanci laterali al cavo\n- clamshell",
+    "c": "(scegline 1)"
+   },
+   "ro": {
+    "h": "FESIERUL MIC:",
+    "l": "- abducții de șold\n- lovituri laterale la cablu\n- clamshells",
+    "c": "(alege 1)"
+   },
+   "pt-BR": {
+    "h": "GLÚTEO MÍNIMO:",
+    "l": "- abdução de quadril\n- abdução na polia\n- concha",
+    "c": "(escolha 1)"
+   }
+  }
+ ]
+}

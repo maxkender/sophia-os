@@ -14,7 +14,13 @@
     "de": "was gerade dein gehirn (zerstört, und zwar schnell)",
     "ro": "lucruri care îți distrug creierul (rapid)",
     "hu": "ami tönkreteszi az agyad (gyorsan)",
-    "es-419": "lo que está destruyendo tu cerebro (rápidamente)"
+    "es-419": "lo que está destruyendo tu cerebro (rápidamente)",
+    "en": "what's destroying your brain (fast)",
+    "cs": "co ničí tvůj mozek (rychle)",
+    "pl": "co niszczy twój mózg (szybko)",
+    "sr": "šta uništava tvoj mozak (brzo)",
+    "el": "τι καταστρέφει τον εγκεφαλο (γρήγορα)",
+    "tr": "beynini yok eden şey (hızla)"
   },
   "legendes": {
     "es": "#cerebro #productividad #detox #phoneaddiction #focus",
@@ -24,7 +30,13 @@
     "de": "#gehirn #produktivitaet #detox #bildschirm #fokus",
     "ro": "#creier #productivitate #detox #ecrane #focus",
     "hu": "#agy #produktivitas #detox #kepernyo #fokusz",
-    "es-419": "#cerebro #productividad #detox #phoneaddiction #focus"
+    "es-419": "#cerebro #productividad #detox #phoneaddiction #focus",
+    "en": "#brain #productivity #detox #phoneaddiction #focus",
+    "cs": "#mozek #produktivita #detox #phoneaddiction #soustredeni",
+    "pl": "#mozg #produktywnosc #detoks #phoneaddiction #skupienie",
+    "sr": "#mozak #produktivnost #detoks #phoneaddiction #fokus",
+    "el": "#εγκέφαλος #παραγωγικότητα #detox #phoneaddiction #συγκέντρωση",
+    "tr": "#beyin #verimlilik #detoks #phoneaddiction #odak"
   },
   "musique": {
     "titre": "Restless (Instrumental)",
@@ -93,6 +105,36 @@
         "haut": "lo que está destruyendo tu",
         "mot": "CEREBRO",
         "note": "(rápidamente)"
+      },
+      "en": {
+        "haut": "what's destroying your",
+        "mot": "BRAIN",
+        "note": "(fast)"
+      },
+      "cs": {
+        "haut": "co ničí tvůj",
+        "mot": "MOZEK",
+        "note": "(rychle)"
+      },
+      "pl": {
+        "haut": "co niszczy twój",
+        "mot": "MÓZG",
+        "note": "(szybko)"
+      },
+      "sr": {
+        "haut": "šta uništava tvoj",
+        "mot": "MOZAK",
+        "note": "(brzo)"
+      },
+      "el": {
+        "haut": "τι καταστρέφει τον",
+        "mot": "ΕΓΚΕΦΑΛΟ",
+        "note": "(γρήγορα)"
+      },
+      "tr": {
+        "haut": "beynini",
+        "mot": "YOK EDEN ŞEY",
+        "note": "(hızla)"
       }
     },
     {
@@ -169,6 +211,54 @@
           "en un estudio de 2017, quienes habían usado internet para responder unas preguntas **volvían a buscar** incluso las fáciles **que ya sabían**.",
           "no todo hay que buscarlo: **a veces hay que pensarlo**."
         ]
+      },
+      "en": {
+        "titre": "googling everything.",
+        "paragraphes": [
+          "a question pops up and **in two seconds you have the answer**.",
+          "in a 2017 study, people who had used the internet to answer some questions **went back to search** even the easy ones **they already knew**.",
+          "not everything needs searching: **sometimes you have to think it through**."
+        ]
+      },
+      "cs": {
+        "titre": "všechno si vygooglit.",
+        "paragraphes": [
+          "napadne tě otázka a **za dvě vteřiny máš odpověď**.",
+          "ve studii z roku 2017 lidé, kteří na otázky odpovídali pomocí internetu, **hledali znovu** i ty snadné, **které už znali**.",
+          "ne všechno se musí hledat: **někdy je třeba to promyslet**."
+        ]
+      },
+      "pl": {
+        "titre": "googlować wszystko.",
+        "paragraphes": [
+          "przychodzi ci pytanie i **po dwóch sekundach masz odpowiedź**.",
+          "w badaniu z 2017 roku ludzie, którzy odpowiadali na pytania z pomocą internetu, **szukali ponownie** nawet łatwych rzeczy, **które już znali**.",
+          "nie wszystko trzeba szukać: **czasem trzeba to przemyśleć**."
+        ]
+      },
+      "sr": {
+        "titre": "guglati sve.",
+        "paragraphes": [
+          "javi ti se pitanje i **za dve sekunde imaš odgovor**.",
+          "u studiji iz 2017. ljudi koji su internetom odgovarali na pitanja **ponovo su tražili** čak i lake stvari **koje su već znali**.",
+          "ne mora sve da se traži: **ponekad treba razmisliti**."
+        ]
+      },
+      "el": {
+        "titre": "όλα στο γκουγκλ.",
+        "paragraphes": [
+          "σου έρχεται μια απορία και **σε δύο δευτερόλεπτα έχεις την απάντηση**.",
+          "σε μια μελέτη του 2017, όσοι είχαν χρησιμοποιήσει το ίντερνετ για να απαντήσουν σε ερωτήσεις **ξαναέψαχναν** ακόμα και τις εύκολες, **που ήδη ήξεραν**.",
+          "δεν χρειάζεται να τα ψάχνεις όλα: **κάποιες φορές πρέπει να το σκεφτείς**."
+        ]
+      },
+      "tr": {
+        "titre": "her şeyi googlamak.",
+        "paragraphes": [
+          "aklına bir soru geliyor ve **iki saniyede cevabı buluyorsun**.",
+          "2017'deki bir çalışmada soruları cevaplamak için interneti kullananlar, **zaten bildikleri** kolay soruları bile **yeniden aradı**.",
+          "her şeyi aramak gerekmez: **bazen düşünmek gerekir**."
+        ]
       }
     },
     {
@@ -244,6 +334,54 @@
           "de media, aguantaban **menos de 6 minutos** sin distraerse. y los que entraban en redes **sacaban peores notas**.",
           "cada vistazo **rompe lo que estabas pensando**."
         ]
+      },
+      "en": {
+        "titre": "studying with a phone",
+        "paragraphes": [
+          "researchers in california watched how students studied for 15 minutes.",
+          "on average, they lasted **less than 6 minutes** without getting distracted. and those who went on social media **got worse grades**.",
+          "every glance **breaks what you were thinking**."
+        ]
+      },
+      "cs": {
+        "titre": "učení s telefonem",
+        "paragraphes": [
+          "vědci v kalifornii sledovali, jak se studenti 15 minut učí.",
+          "v průměru vydrželi **méně než 6 minut**, aniž by se nechali rozptýlit. a ti, kdo šli na sítě, **měli horší známky**.",
+          "každý pohled **přeruší to, na co jsi myslel**."
+        ]
+      },
+      "pl": {
+        "titre": "nauka z telefonem",
+        "paragraphes": [
+          "badacze w kalifornii obserwowali, jak studenci uczyli się przez 15 minut.",
+          "średnio wytrzymywali **mniej niż 6 minut** bez rozproszenia. a ci, którzy wchodzili w sieci, **mieli gorsze oceny**.",
+          "każde zerknięcie **przerywa to, o czym myślałeś**."
+        ]
+      },
+      "sr": {
+        "titre": "učenje sa telefonom",
+        "paragraphes": [
+          "istraživači u kaliforniji pratili su kako studenti uče 15 minuta.",
+          "u proseku su izdržali **manje od 6 minuta** bez ometanja. a oni koji su ulazili na mreže **imali su lošije ocene**.",
+          "svaki pogled **prekida ono o čemu si mislio**."
+        ]
+      },
+      "el": {
+        "titre": "μελέτη με κινητό",
+        "paragraphes": [
+          "ερευνητές στην καλιφόρνια παρατήρησαν πώς μελετούσαν φοιτητές για 15 λεπτά.",
+          "κατά μέσο όρο, άντεχαν **λιγότερο από 6 λεπτά** χωρίς να αποσπαστούν. και όσοι έμπαιναν στα social **έβγαζαν χειρότερους βαθμούς**.",
+          "κάθε ματιά **κόβει αυτό που σκεφτόσουν**."
+        ]
+      },
+      "tr": {
+        "titre": "telefonla çalışmak",
+        "paragraphes": [
+          "kaliforniya'daki araştırmacılar öğrencilerin 15 dakika boyunca nasıl çalıştığını izledi.",
+          "ortalama **6 dakikadan az** dikkatleri dağılmadan dayandılar. sosyal medyaya girenler **daha düşük not aldı**.",
+          "her bakış **düşündüğünü böler**."
+        ]
       }
     },
     {
@@ -315,6 +453,54 @@
           "tu cerebro se ha acostumbrado a **cambiar de cosa cada pocos segundos**.",
           "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
           "**un solo tema**, de principio a fin: así se vuelve a entrenar la atención."
+        ]
+      },
+      "en": {
+        "titre": "one thing a day",
+        "paragraphes": [
+          "your brain has gotten used to **switching every few seconds**.",
+          "i swapped the first scroll of the day for **a short lesson in the Sophia app**: 10 minutes and a quiz at the end.",
+          "**a single topic**, start to finish: that's how attention gets trained again."
+        ]
+      },
+      "cs": {
+        "titre": "jedna věc denně",
+        "paragraphes": [
+          "tvůj mozek si zvykl **přepínat každých pár vteřin**.",
+          "první scrollování dne jsem vyměnil za **krátkou lekci v aplikaci Sophia**: 10 minut a na konci kvíz.",
+          "**jedno téma**, od začátku do konce: tak se pozornost trénuje znovu."
+        ]
+      },
+      "pl": {
+        "titre": "jedna rzecz dziennie",
+        "paragraphes": [
+          "twój mózg przyzwyczaił się **zmieniać co kilka sekund**.",
+          "pierwszy scroll dnia zamieniłem na **krótką lekcję w aplikacji Sophia**: 10 minut i quiz na końcu.",
+          "**jeden temat**, od początku do końca: tak znów trenuje się uwagę."
+        ]
+      },
+      "sr": {
+        "titre": "jedna stvar dnevno",
+        "paragraphes": [
+          "tvoj mozak se navikao da **menja stvar svakih nekoliko sekundi**.",
+          "ja sam prvo skrolovanje dana zamenio **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz na kraju.",
+          "**jedna tema**, od početka do kraja: tako se pažnja ponovo trenira."
+        ]
+      },
+      "el": {
+        "titre": "ένα πράγμα τη μέρα",
+        "paragraphes": [
+          "ο εγκέφαλός σου έχει συνηθίσει **να αλλάζει κάθε λίγα δευτερόλεπτα**.",
+          "εγώ άλλαξα το πρώτο scroll της ημέρας με **ένα σύντομο μάθημα στην εφαρμογή Sophia**: 10 λεπτά και ένα κουίζ στο τέλος.",
+          "**ένα θέμα**, από την αρχή ως το τέλος: έτσι εκπαιδεύεται ξανά η προσοχή."
+        ]
+      },
+      "tr": {
+        "titre": "günde bir şey",
+        "paragraphes": [
+          "beynin **birkaç saniyede bir değiştirmeye** alıştı.",
+          "ben günün ilk kaydırmasını **Sophia uygulamasında kısa bir derse** çevirdim: 10 dakika ve sonunda bir test.",
+          "**tek bir konu**, baştan sona: dikkat böyle yeniden eğitilir."
         ]
       }
     },
@@ -391,6 +577,54 @@
           "trabajar con el celular al lado, comer viendo vídeos, **mil pestañas abiertas**.",
           "en stanford vieron que quienes más saltan de pantalla en pantalla tienen **más despistes** y **recuerdan peor**.",
           "una cosa cada vez, y **la terminas antes y mejor**."
+        ]
+      },
+      "en": {
+        "titre": "doing it all at once.",
+        "paragraphes": [
+          "working with your phone next to you, eating while watching videos, **a thousand tabs open**.",
+          "at stanford they saw that those who jump the most from screen to screen are **more absent-minded** and **remember worse**.",
+          "one thing at a time, and **you finish it sooner and better**."
+        ]
+      },
+      "cs": {
+        "titre": "dělat vše najednou.",
+        "paragraphes": [
+          "pracovat s telefonem vedle sebe, jíst u videí, **tisíc otevřených záložek**.",
+          "na stanfordu zjistili, že ti, kdo nejvíc přeskakují z obrazovky na obrazovku, jsou **roztržitější** a **hůř si pamatují**.",
+          "jedna věc po druhé a **dokončíš ji dřív a líp**."
+        ]
+      },
+      "pl": {
+        "titre": "robić wszystko naraz.",
+        "paragraphes": [
+          "praca z telefonem obok, jedzenie przy filmikach, **tysiąc otwartych kart**.",
+          "na stanfordzie zauważono, że ci, którzy najczęściej skaczą z ekranu na ekran, są **bardziej roztargnieni** i **gorzej pamiętają**.",
+          "jedna rzecz naraz i **kończysz ją szybciej i lepiej**."
+        ]
+      },
+      "sr": {
+        "titre": "sve odjednom.",
+        "paragraphes": [
+          "raditi sa telefonom pored sebe, jesti uz snimke, **hiljadu otvorenih kartica**.",
+          "na stanfordu su videli da oni koji najviše skaču sa ekrana na ekran **češće su rasejani** i **gore pamte**.",
+          "jedna stvar po jedna i **završiš je pre i bolje**."
+        ]
+      },
+      "el": {
+        "titre": "όλα μαζί.",
+        "paragraphes": [
+          "δουλειά με το κινητό δίπλα, φαγητό με βίντεο, **χίλιες ανοιχτές καρτέλες**.",
+          "στο στάνφορντ είδαν ότι όσοι πηδούν συχνότερα από οθόνη σε οθόνη είναι **πιο αφηρημένοι** και **θυμούνται χειρότερα**.",
+          "ένα πράγμα τη φορά, και **το τελειώνεις γρηγορότερα και καλύτερα**."
+        ]
+      },
+      "tr": {
+        "titre": "hepsini birden.",
+        "paragraphes": [
+          "telefon yanında çalışmak, video izleyerek yemek, **bin açık sekme**.",
+          "stanford'da ekrandan ekrana en çok atlayanların **daha dalgın** olduğu ve **daha kötü hatırladığı** görüldü.",
+          "bir seferde bir şey, ve **daha erken ve daha iyi bitirirsin**."
         ]
       }
     },
@@ -471,6 +705,60 @@
           "piensa antes de buscar, **estudia sin celular** y haz una cosa cada vez.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **cierra hoy esas pestañas**."
+        ]
+      },
+      "en": {
+        "titre": "your brain recovers.",
+        "paragraphes": [
+          "it's not broken: **it's badly used to this**.",
+          "think before you search, **study without your phone** and do one thing at a time.",
+          "which one will you try first? comment the number.",
+          "save it and **close those tabs today**."
+        ]
+      },
+      "cs": {
+        "titre": "tvůj mozek se zotaví.",
+        "paragraphes": [
+          "není rozbitý: **je špatně zvyklý**.",
+          "přemýšlej, než začneš hledat, **uč se bez telefonu** a dělej jednu věc po druhé.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **zavři dnes ty záložky**."
+        ]
+      },
+      "pl": {
+        "titre": "twój mózg się odbuduje.",
+        "paragraphes": [
+          "nie jest zepsuty: **jest źle przyzwyczajony**.",
+          "pomyśl, zanim zaczniesz szukać, **ucz się bez telefonu** i rób jedną rzecz naraz.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **zamknij dziś te karty**."
+        ]
+      },
+      "sr": {
+        "titre": "tvoj mozak se oporavlja.",
+        "paragraphes": [
+          "nije pokvaren: **loše je naviknut**.",
+          "razmisli pre nego što tražiš, **uči bez telefona** i radi jednu stvar po jednu.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **zatvori danas te kartice**."
+        ]
+      },
+      "el": {
+        "titre": "ο εγκέφαλος ανακάμπτει.",
+        "paragraphes": [
+          "δεν είναι χαλασμένος: **είναι κακά συνηθισμένος**.",
+          "σκέψου πριν ψάξεις, **μελέτα χωρίς κινητό** και κάνε ένα πράγμα τη φορά.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **κλείσε σήμερα αυτές τις καρτέλες**."
+        ]
+      },
+      "tr": {
+        "titre": "beynin toparlanır.",
+        "paragraphes": [
+          "bozuk değil: **kötü alışmış**.",
+          "aramadan önce düşün, **telefonsuz çalış** ve bir seferde bir şey yap.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün o sekmeleri kapat**."
         ]
       }
     }

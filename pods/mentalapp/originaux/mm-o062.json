@@ -17,7 +17,8 @@
   "ro": "shot-uri de dopamină, de la cele reale la cele ieftine #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
   "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "hr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
-  "cs": "dopaminové dávky, od skutečných po levné #dopamin #mentalmaxxing #tierlist #seberozvoj"
+  "cs": "dopaminové dávky, od skutečných po levné #dopamin #mentalmaxxing #tierlist #seberozvoj",
+  "lt": "dopamino dozės, nuo tikrų iki pigių #dopaminas #mentalmaxxing #tierlist #savitobulejimas"
  },
  "couverture": {
   "image": {
@@ -42,7 +43,8 @@
    "ro": "tier list cu",
    "sr": "tier lista:",
    "hr": "tier lista:",
-   "cs": "tier list:"
+   "cs": "tier list:",
+   "lt": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -57,7 +59,8 @@
    "ro": "shot-uri de",
    "sr": "Dopamin",
    "hr": "Dopamin",
-   "cs": "Dopaminové"
+   "cs": "Dopaminové",
+   "lt": "Dopamino"
   },
   "bas": {
    "en": "hits",
@@ -72,7 +75,8 @@
    "ro": "dopamină",
    "sr": "udari",
    "hr": "udari",
-   "cs": "dávky"
+   "cs": "dávky",
+   "lt": "dozės"
   },
   "par_langue": {
    "ro": {
@@ -122,6 +126,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "lt": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -138,7 +154,8 @@
   "ro": "dovedește-mi că greșesc",
   "sr": "dokaži da grešim",
   "hr": "dokaži da griješim",
-  "cs": "dokaž, že nemám pravdu"
+  "cs": "dokaž, že nemám pravdu",
+  "lt": "įrodyk, kad klystu"
  },
  "pied": {
   "en": "which one is your daily hit?",
@@ -153,7 +170,8 @@
   "ro": "care e shot-ul tău zilnic?",
   "sr": "koji je tvoj dnevni udar?",
   "hr": "koji je tvoj dnevni udar?",
-  "cs": "která je tvoje denní dávka?"
+  "cs": "která je tvoje denní dávka?",
+  "lt": "kokia tavo kasdienė dozė?"
  },
  "rangs": [
   {
@@ -173,7 +191,8 @@
     "ro": "meritat, durează",
     "sr": "zarađeno, traje",
     "hr": "zarađeno, traje",
-    "cs": "zasloužené, vydrží"
+    "cs": "zasloužené, vydrží",
+    "lt": "užsitarnauta, ilgam"
    },
    "cases": [
     {
@@ -200,7 +219,8 @@
       "ro": "antrenament|greu",
       "sr": "težak|trening",
       "hr": "težak|trening",
-      "cs": "tvrdý|trénink"
+      "cs": "tvrdý|trénink",
+      "lt": "sunki|treniruotė"
      }
     },
     {
@@ -224,7 +244,8 @@
       "ro": "un obiectiv|atins",
       "sr": "ostvaren|cilj",
       "hr": "ostvaren|cilj",
-      "cs": "splněný|cíl"
+      "cs": "splněný|cíl",
+      "lt": "pasiektas|tikslas"
      }
     },
     {
@@ -248,7 +269,8 @@
       "ro": "să înveți|ceva nou",
       "sr": "učenje|veštine",
       "hr": "učenje|vještine",
-      "cs": "učit se|dovednost"
+      "cs": "učit se|dovednost",
+      "lt": "mokytis|įgūdžio"
      }
     }
    ]
@@ -270,7 +292,8 @@
     "ro": "puternic",
     "sr": "jako",
     "hr": "jako",
-    "cs": "silné"
+    "cs": "silné",
+    "lt": "stipru"
    },
    "cases": [
     {
@@ -294,7 +317,8 @@
       "ro": "soare",
       "sr": "sunce",
       "hr": "sunce",
-      "cs": "sluneční|světlo"
+      "cs": "sluneční|světlo",
+      "lt": "saulės|šviesa"
      }
     },
     {
@@ -318,7 +342,8 @@
       "ro": "o plimbare|lungă",
       "sr": "duga šetnja",
       "hr": "duga šetnja",
-      "cs": "dlouhá|procházka"
+      "cs": "dlouhá|procházka",
+      "lt": "ilgas|pasivaikščiojimas"
      }
     },
     {
@@ -342,7 +367,8 @@
       "ro": "meditație",
       "sr": "meditacija",
       "hr": "meditacija",
-      "cs": "meditace"
+      "cs": "meditace",
+      "lt": "meditacija"
      }
     },
     {
@@ -366,7 +392,8 @@
       "ro": "o carte bună",
       "sr": "dobra knjiga",
       "hr": "dobra knjiga",
-      "cs": "dobrá kniha"
+      "cs": "dobrá kniha",
+      "lt": "gera knyga"
      }
     }
    ]
@@ -388,7 +415,8 @@
     "ro": "solid",
     "sr": "solidno",
     "hr": "solidno",
-    "cs": "solidní"
+    "cs": "solidní",
+    "lt": "solidu"
    },
    "cases": [
     {
@@ -412,7 +440,8 @@
       "ro": "muzică",
       "sr": "muzika",
       "hr": "glazba",
-      "cs": "hudba"
+      "cs": "hudba",
+      "lt": "muzika"
      }
     },
     {
@@ -436,7 +465,8 @@
       "ro": "un mic dejun|bun",
       "sr": "dobar|doručak",
       "hr": "dobar|doručak",
-      "cs": "dobrá|snídaně"
+      "cs": "dobrá|snídaně",
+      "lt": "geri|pusryčiai"
      }
     },
     {
@@ -460,7 +490,8 @@
       "ro": "șah",
       "sr": "šah",
       "hr": "šah",
-      "cs": "šachy"
+      "cs": "šachy",
+      "lt": "šachmatai"
      }
     },
     {
@@ -484,7 +515,8 @@
       "ro": "un pui|de somn",
       "sr": "dremka",
       "hr": "drijemež",
-      "cs": "šlofík"
+      "cs": "šlofík",
+      "lt": "pogulis"
      }
     }
    ]
@@ -506,7 +538,8 @@
     "ro": "împrumutat",
     "sr": "na pozajmicu",
     "hr": "na posudbu",
-    "cs": "vypůjčené"
+    "cs": "vypůjčené",
+    "lt": "pasiskolinta"
    },
    "cases": [
     {
@@ -530,7 +563,8 @@
       "ro": "espresso",
       "sr": "espreso",
       "hr": "espresso",
-      "cs": "espresso"
+      "cs": "espresso",
+      "lt": "espresas"
      }
     },
     {
@@ -554,7 +588,8 @@
       "ro": "un serial",
       "sr": "serija",
       "hr": "serija",
-      "cs": "seriál"
+      "cs": "seriál",
+      "lt": "serialas"
      }
     },
     {
@@ -578,7 +613,8 @@
       "ro": "shopping",
       "sr": "šoping",
       "hr": "šoping",
-      "cs": "nakupování"
+      "cs": "nakupování",
+      "lt": "apsipirkimas"
      }
     },
     {
@@ -602,7 +638,8 @@
       "ro": "playlisturi|vechi",
       "sr": "stare plejliste",
       "hr": "stare playliste",
-      "cs": "staré|playlisty"
+      "cs": "staré|playlisty",
+      "lt": "seni|grojaraščiai"
      }
     }
    ]
@@ -624,7 +661,8 @@
     "ro": "ieftin",
     "sr": "jeftino",
     "hr": "jeftino",
-    "cs": "levné"
+    "cs": "levné",
+    "lt": "pigu"
    },
    "cases": [
     {
@@ -648,7 +686,8 @@
       "ro": "fast food",
       "sr": "brza hrana",
       "hr": "brza hrana",
-      "cs": "fast food"
+      "cs": "fast food",
+      "lt": "greitas maistas"
      }
     },
     {
@@ -672,7 +711,8 @@
       "ro": "maratoane|de gaming",
       "sr": "gejming|maratoni",
       "hr": "gaming|maratoni",
-      "cs": "herní|maratony"
+      "cs": "herní|maratony",
+      "lt": "žaidimų|maratonai"
      }
     },
     {
@@ -696,7 +736,8 @@
       "ro": "să verifici|like-urile",
       "sr": "provera|lajkova",
       "hr": "provjera|lajkova",
-      "cs": "kontrola|lajků"
+      "cs": "kontrola|lajků",
+      "lt": "patiktukų|tikrinimas"
      }
     },
     {
@@ -720,7 +761,8 @@
       "ro": "autoplay",
       "sr": "autoplay",
       "hr": "autoplay",
-      "cs": "autoplay"
+      "cs": "autoplay",
+      "lt": "autoplay"
      }
     }
    ]
@@ -743,7 +785,8 @@
    "ro": "te golește",
    "sr": "crpi te",
    "hr": "crpi te",
-   "cs": "vysává tě"
+   "cs": "vysává tě",
+   "lt": "išsunkia"
   },
   "cases": [
    {
@@ -767,7 +810,8 @@
      "ro": "reels|la nesfârșit",
      "sr": "beskrajni rilsi",
      "hr": "beskrajni reelsi",
-     "cs": "nekonečné|reels"
+     "cs": "nekonečné|reels",
+     "lt": "begaliniai|reels"
     }
    },
    {
@@ -791,7 +835,8 @@
      "ro": "aplicații|de pariuri",
      "sr": "aplikacije za klađenje",
      "hr": "kladionice",
-     "cs": "sázkové|aplikace"
+     "cs": "sázkové|aplikace",
+     "lt": "lažybų|programėlės"
     }
    },
    {
@@ -815,7 +860,8 @@
      "ro": "scroll|la 3 noaptea",
      "sr": "skrolovanje u 3h",
      "hr": "skrolanje u 3h",
-     "cs": "scrollování|ve 3 ráno"
+     "cs": "scrollování|ve 3 ráno",
+     "lt": "naršymas|3 nakties"
     }
    },
    {
@@ -839,7 +885,8 @@
      "ro": "opțiunea ta|(comentează)",
      "sr": "tvoj izbor|(komentar)",
      "hr": "tvoj izbor|(komentar)",
-     "cs": "tvoje volba|(komentář)"
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentaras)"
     }
    }
   ]

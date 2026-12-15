@@ -9,7 +9,8 @@
   "fr": "comment apprendre n’importe quoi plus vite, classé #apprendre #mentalmaxxing #tierlist #developpementpersonnel",
   "ro": "cum să înveți orice mai repede, clasament #invatare #mentalmaxxing #tierlist #dezvoltarepersonala",
   "hu": "hogyan tanulj bármit gyorsabban, rangsorolva #tanulás #mentalmaxxing #tierlist #önfejlesztés",
-  "cs": "jak se naučit cokoli rychleji, seřazeno #uceni #mentalmaxxing #tierlist #studijnitipy"
+  "cs": "jak se naučit cokoli rychleji, seřazeno #uceni #mentalmaxxing #tierlist #studijnitipy",
+  "lt": "kaip greičiau išmokti bet ką, surikiuota #mokymasis #mentalmaxxing #tierlist #studijupatarimai"
  },
  "couverture": {
   "mise": "classique",
@@ -28,7 +29,8 @@
    "fr": "comment apprendre",
    "ro": "cum să înveți",
    "hu": "hogyan tanulj",
-   "cs": "jak se naučit"
+   "cs": "jak se naučit",
+   "lt": "kaip greičiau"
   },
   "gros": {
    "en": "anything",
@@ -36,7 +38,8 @@
    "fr": "n’importe quoi",
    "ro": "orice",
    "hu": "bármit",
-   "cs": "cokoli"
+   "cs": "cokoli",
+   "lt": "išmokti"
   },
   "bas": {
    "en": "faster",
@@ -44,7 +47,8 @@
    "fr": "plus vite",
    "ro": "mai repede",
    "hu": "gyorsabban",
-   "cs": "rychleji"
+   "cs": "rychleji",
+   "lt": "bet ką"
   },
   "edition": {
    "en": "speedrun edition",
@@ -52,7 +56,8 @@
    "fr": "édition speedrun",
    "ro": "ediția speedrun",
    "hu": "speedrun kiadás",
-   "cs": "speedrun edice"
+   "cs": "speedrun edice",
+   "lt": "speedrun leidimas"
   },
   "par_langue": {
    "pl": {
@@ -114,6 +119,18 @@
      ]
     },
     "mise": "collage"
+   },
+   "lt": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -123,7 +140,8 @@
   "fr": "note mes astuces",
   "ro": "notează-mi trucurile",
   "hu": "értékeld a trükkjeim",
-  "cs": "ohodnoť moje triky"
+  "cs": "ohodnoť moje triky",
+  "lt": "įvertink mano gudrybes"
  },
  "pied": {
   "en": "what are you learning right now?",
@@ -131,7 +149,8 @@
   "fr": "tu apprends quoi en ce moment ?",
   "ro": "ce înveți acum?",
   "hu": "mit tanulsz most?",
-  "cs": "co se právě učíš?"
+  "cs": "co se právě učíš?",
+  "lt": "ko dabar mokaisi?"
  },
  "rangs": [
   {
@@ -144,7 +163,8 @@
     "fr": "2x plus vite",
     "ro": "de 2x mai repede",
     "hu": "2x gyorsabban",
-    "cs": "2× rychlejší učení"
+    "cs": "2× rychlejší učení",
+    "lt": "mokaisi 2× greičiau"
    },
    "cases": [
     {
@@ -164,7 +184,8 @@
       "fr": "apprendre|des trucs durs",
       "ro": "să înveți|lucruri grele",
       "hu": "nehéz dolgok|tanulása",
-      "cs": "učit se|těžké věci"
+      "cs": "učit se|těžké věci",
+      "lt": "mokytis|sunkių dalykų"
      }
     },
     {
@@ -181,7 +202,8 @@
       "fr": "8h de sommeil",
       "ro": "8h de somn",
       "hu": "8 óra alvás",
-      "cs": "8 h spánku"
+      "cs": "8 h spánku",
+      "lt": "8 val. miego"
      }
     },
     {
@@ -198,7 +220,8 @@
       "fr": "téléphone dans|une autre pièce",
       "ro": "telefonul|în altă cameră",
       "hu": "telefon|másik szobában",
-      "cs": "mobil v jiné|místnosti"
+      "cs": "mobil v jiné|místnosti",
+      "lt": "telefonas kitame|kambaryje"
      }
     }
    ]
@@ -213,7 +236,8 @@
     "fr": "marche",
     "ro": "merge",
     "hu": "működik",
-    "cs": "funguje"
+    "cs": "funguje",
+    "lt": "veikia"
    },
    "cases": [
     {
@@ -230,7 +254,8 @@
       "fr": "pomodoro",
       "ro": "pomodoro",
       "hu": "pomodoro",
-      "cs": "pomodoro"
+      "cs": "pomodoro",
+      "lt": "pomodoro"
      }
     },
     {
@@ -247,7 +272,8 @@
       "fr": "travail concentré",
       "ro": "muncă|profundă",
       "hu": "fókuszmunka",
-      "cs": "hluboká|práce"
+      "cs": "hluboká|práce",
+      "lt": "gilus|darbas"
      }
     },
     {
@@ -264,7 +290,8 @@
       "fr": "une petite|marche",
       "ro": "o plimbare|scurtă",
       "hu": "rövid séta",
-      "cs": "krátká|procházka"
+      "cs": "krátká|procházka",
+      "lt": "trumpas|pasivaikščiojimas"
      }
     },
     {
@@ -281,7 +308,8 @@
       "fr": "méditation",
       "ro": "meditație",
       "hu": "meditáció",
-      "cs": "meditace"
+      "cs": "meditace",
+      "lt": "meditacija"
      }
     }
    ]
@@ -296,7 +324,8 @@
     "fr": "aide",
     "ro": "ajută",
     "hu": "segít",
-    "cs": "pomáhá"
+    "cs": "pomáhá",
+    "lt": "padeda"
    },
    "cases": [
     {
@@ -313,7 +342,8 @@
       "fr": "boire de l’eau",
       "ro": "apă",
       "hu": "vízivás",
-      "cs": "voda"
+      "cs": "voda",
+      "lt": "vanduo"
      }
     },
     {
@@ -330,7 +360,8 @@
       "fr": "un thé",
       "ro": "ceai",
       "hu": "tea",
-      "cs": "čaj"
+      "cs": "čaj",
+      "lt": "arbata"
      }
     },
     {
@@ -347,7 +378,8 @@
       "fr": "pièce calme",
       "ro": "cameră liniștită",
       "hu": "csendes szoba",
-      "cs": "tichá|místnost"
+      "cs": "tichá|místnost",
+      "lt": "tylus|kambarys"
      }
     },
     {
@@ -364,7 +396,8 @@
       "fr": "un objectif|clair",
       "ro": "un obiectiv|clar",
       "hu": "egy világos|cél",
-      "cs": "jeden jasný|cíl"
+      "cs": "jeden jasný|cíl",
+      "lt": "vienas aiškus|tikslas"
      }
     }
    ]
@@ -379,7 +412,8 @@
     "fr": "bof",
     "ro": "meh",
     "hu": "meh",
-    "cs": "nic moc"
+    "cs": "nic moc",
+    "lt": "taip sau"
    },
    "cases": [
     {
@@ -396,7 +430,8 @@
       "fr": "musique|avec paroles",
       "ro": "muzică|cu versuri",
       "hu": "zene|szöveggel",
-      "cs": "hudba|s textem"
+      "cs": "hudba|s textem",
+      "lt": "muzika|su žodžiais"
      }
     },
     {
@@ -413,7 +448,8 @@
       "fr": "vidéos|study with me",
       "ro": "clipuri|study with me",
       "hu": "study with me|videók",
-      "cs": "study-with-me|videa"
+      "cs": "study-with-me|videa",
+      "lt": "study-with-me|vaizdo įrašai"
      }
     },
     {
@@ -430,7 +466,8 @@
       "fr": "jolies notes|pour insta",
       "ro": "notițe drăguțe|pentru insta",
       "hu": "szép jegyzetek|instára",
-      "cs": "hezké poznámky|na insta"
+      "cs": "hezké poznámky|na insta",
+      "lt": "gražūs užrašai|instagramui"
      }
     },
     {
@@ -447,7 +484,8 @@
       "fr": "troisième café",
       "ro": "a treia|cafea",
       "hu": "harmadik|kávé",
-      "cs": "třetí káva"
+      "cs": "třetí káva",
+      "lt": "trečia kava"
      }
     }
    ]
@@ -462,7 +500,8 @@
     "fr": "te freine",
     "ro": "te încetinește",
     "hu": "lelassít",
-    "cs": "zpomaluje"
+    "cs": "zpomaluje",
+    "lt": "lėtina"
    },
    "cases": [
     {
@@ -479,7 +518,8 @@
       "fr": "shoot de sucre",
       "ro": "val de zahăr",
       "hu": "cukorlöket",
-      "cs": "cukrový|nával"
+      "cs": "cukrový|nával",
+      "lt": "cukraus|šuolis"
      }
     },
     {
@@ -496,7 +536,8 @@
       "fr": "gaming|toute la nuit",
       "ro": "gaming|toată noaptea",
       "hu": "egész éjjeli|gaming",
-      "cs": "hraní|celou noc"
+      "cs": "hraní|celou noc",
+      "lt": "žaidimai|visą naktį"
      }
     },
     {
@@ -513,7 +554,8 @@
       "fr": "nuits courtes",
       "ro": "nopți|târzii",
       "hu": "késői|lefekvés",
-      "cs": "ponocování"
+      "cs": "ponocování",
+      "lt": "vėlyvos naktys"
      }
     },
     {
@@ -530,7 +572,8 @@
       "fr": "groupes|de discussion",
       "ro": "chaturi|de grup",
       "hu": "csoportos|chatek",
-      "cs": "skupinové|chaty"
+      "cs": "skupinové|chaty",
+      "lt": "grupiniai|pokalbiai"
      }
     }
    ]
@@ -546,7 +589,8 @@
    "fr": "t’apprends rien",
    "ro": "nu înveți nimic",
    "hu": "semmit se tanulsz",
-   "cs": "nenaučíš se nic"
+   "cs": "nenaučíš se nic",
+   "lt": "nieko neišmoksi"
   },
   "cases": [
    {
@@ -563,7 +607,8 @@
      "fr": "scroller sans fin",
      "ro": "doomscrolling",
      "hu": "doomscrolling",
-     "cs": "doomscrolling"
+     "cs": "doomscrolling",
+     "lt": "doomscrolling"
     }
    },
    {
@@ -580,7 +625,8 @@
      "fr": "reels au lit",
      "ro": "reels în pat",
      "hu": "reels az ágyban",
-     "cs": "reels|v posteli"
+     "cs": "reels|v posteli",
+     "lt": "reels|lovoje"
     }
    },
    {
@@ -597,7 +643,8 @@
      "fr": "reels à l’infini",
      "ro": "reels|la nesfârșit",
      "hu": "végtelen reels",
-     "cs": "nekonečné|reels"
+     "cs": "nekonečné|reels",
+     "lt": "begaliniai|reels"
     }
    },
    {
@@ -614,7 +661,8 @@
      "fr": "ton choix|(commente)",
      "ro": "opțiunea ta|(comentează)",
      "hu": "a te tipped|(kommenteld)",
-     "cs": "tvoje volba|(komentář)"
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentaras)"
     }
    }
   ]

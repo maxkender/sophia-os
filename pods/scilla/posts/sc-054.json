@@ -7,10 +7,36 @@
   "accroche": "(4 slides ; légende #trigger)"
  },
  "titre": {
-  "en": "What a painting tells you based on where people stop"
+  "en": "What a painting tells you based on where people stop",
+  "de": "Was ein Gemälde über dich verrät, je nachdem wo Menschen stehen bleiben",
+  "fr": "Ce qu'un tableau dit de toi selon l'endroit où l'on s'arrête",
+  "it": "Cosa ti dice un quadro in base a dove ci si ferma",
+  "es": "Lo que un cuadro dice de ti según dónde se detiene la gente",
+  "pt-BR": "O que um quadro diz sobre você pelo lugar onde as pessoas param",
+  "nl": "Wat een schilderij over je zegt, volgens waar mensen stoppen",
+  "pl": "Co obraz mówi o tobie, zależnie od miejsca, w którym ludzie się zatrzymują",
+  "tr": "Bir tablo, insanların durduğu yere göre sana ne söyler",
+  "sr": "Šta ti slika govori na osnovu mesta gde ljudi staju",
+  "hu": "Mit árul el egy festmény attól, hol állnak meg az emberek",
+  "ro": "Ce îți spune un tablou după unde se opresc oamenii",
+  "lv": "Ko glezna stāsta par tevi pēc tā, kur cilvēki apstājas",
+  "cs": "Co ti obraz řekne podle toho, kde se lidé zastaví"
  },
  "legendes": {
-  "en": "where would you stop? 🌉\n#art #paintings #arthistory #slowliving #pause"
+  "en": "where would you stop? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "de": "wo würdest du stehen bleiben? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "fr": "où t'arrêterais-tu ? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "it": "dove ti fermeresti? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "es": "¿dónde te detendrías? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "pt-BR": "onde você pararia? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "nl": "waar zou jij stoppen? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "pl": "gdzie Ty byś się zatrzymał(a)? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "tr": "sen nerede dururdun? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "sr": "gde bi se ti zaustavio/la? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "hu": "hol állnál meg? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "ro": "unde te-ai opri? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "lv": "kur tu apstātos? 🌉\n#art #paintings #arthistory #slowliving #pause",
+  "cs": "kde se zastavíš ty? 🌉\n#art #paintings #arthistory #slowliving #pause"
  },
  "musique": {
   "titre": "original sound - 🎧",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "What a painting tells you based on {where people stop}"
+   },
+   "de": {
+    "titre": "Was ein Gemälde über dich verrät, je nachdem {wo Menschen stehen bleiben}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau dit de toi selon {l'endroit où l'on s'arrête}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un quadro in base a {dove ci si ferma}"
+   },
+   "es": {
+    "titre": "Lo que un cuadro dice de ti según {dónde se detiene la gente}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro diz sobre você pelo {lugar onde as pessoas param}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij over je zegt, volgens {waar mensen stoppen}"
+   },
+   "pl": {
+    "titre": "Co obraz mówi o tobie, zależnie od {miejsca, w którym ludzie się zatrzymują}"
+   },
+   "tr": {
+    "titre": "Bir tablo, {insanların durduğu yere} göre sana ne söyler"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori na osnovu {mesta gde ljudi staju}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy festmény attól, {hol állnak meg az emberek}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou după {unde se opresc oamenii}"
+   },
+   "lv": {
+    "titre": "Ko glezna stāsta par tevi pēc tā, {kur cilvēki apstājas}"
+   },
+   "cs": {
+    "titre": "Co ti obraz řekne podle toho, {kde se lidé zastaví}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "At a wall",
     "texte": "A dark figure leans on a parapet and looks out. Seurat painted him almost as a shadow."
+   },
+   "de": {
+    "titre": "An einer Mauer",
+    "texte": "Eine dunkle Gestalt lehnt an einer Brüstung und schaut hinaus. Seurat malte sie fast als Schatten."
+   },
+   "fr": {
+    "titre": "Devant un mur",
+    "texte": "Une silhouette sombre s'appuie sur un parapet et regarde au loin. Seurat l'a peinte presque comme une ombre."
+   },
+   "it": {
+    "titre": "Davanti a un muro",
+    "texte": "Una figura scura si appoggia a un parapetto e guarda lontano. Seurat la dipinse quasi come un'ombra."
+   },
+   "es": {
+    "titre": "Junto a un muro",
+    "texte": "Una figura oscura se apoya en un parapeto y mira a lo lejos. Seurat la pintó casi como una sombra."
+   },
+   "pt-BR": {
+    "titre": "Num muro",
+    "texte": "Uma figura escura se apoia num parapeito e olha pra longe. Seurat a pintou quase como uma sombra."
+   },
+   "nl": {
+    "titre": "Bij een muur",
+    "texte": "Een donkere figuur leunt op een borstwering en kijkt uit. Seurat schilderde hem bijna als een schaduw."
+   },
+   "pl": {
+    "titre": "Przy murze",
+    "texte": "Ciemna postać opiera się o balustradę i patrzy w dal. Seurat namalował ją prawie jak cień."
+   },
+   "tr": {
+    "titre": "Bir duvarın yanında",
+    "texte": "Koyu renkli bir figür korkuluğa yaslanıp uzaklara bakıyor. Seurat onu neredeyse bir gölge gibi çizdi."
+   },
+   "sr": {
+    "titre": "Kraj zida",
+    "texte": "Tamna figura se oslanja na ogradu i gleda u daljinu. Sera ju je naslikao skoro kao senku."
+   },
+   "hu": {
+    "titre": "Egy falnál",
+    "texte": "Egy sötét alak a mellvédre támaszkodik, és kinéz. Seurat szinte árnyékként festette meg."
+   },
+   "ro": {
+    "titre": "La un zid",
+    "texte": "O siluetă întunecată se sprijină de parapet și privește în depărtare. Seurat a pictat-o aproape ca pe o umbră."
+   },
+   "lv": {
+    "titre": "Pie sienas",
+    "texte": "Tumša figūra atspiežas pret margām un skatās tālumā. Seurat uzgleznoja viņu gandrīz kā ēnu."
+   },
+   "cs": {
+    "titre": "U zdi",
+    "texte": "Tmavá postava se opírá o zábradlí a dívá se do dálky. Seurat ji namaloval skoro jako stín."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "On the steps",
     "texte": "A woman holds a child's hand on a stair, with a golden city glowing behind them. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Auf der Treppe",
+    "texte": "Eine Frau hält auf einer Treppe die Hand eines Kindes, hinter ihnen leuchtet eine goldene Stadt. Auf Artura habe ich gelernt, wieder hinzuschauen, ein Gemälde nach dem anderen."
+   },
+   "fr": {
+    "titre": "Sur les marches",
+    "texte": "Une femme tient la main d'un enfant dans un escalier, avec une ville dorée qui brille derrière eux. J'ai appris à regarder à nouveau, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Sui gradini",
+    "texte": "Una donna tiene la mano di un bambino su una scala, con una città dorata che brilla dietro di loro. Ho imparato a guardare di nuovo, un quadro alla volta, su Artura."
+   },
+   "es": {
+    "titre": "En las escaleras",
+    "texte": "Una mujer sostiene la mano de un niño en una escalera, con una ciudad dorada brillando detrás. Aprendí a mirar de nuevo, un cuadro a la vez, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Na escadaria",
+    "texte": "Uma mulher segura a mão de uma criança numa escada, com uma cidade dourada brilhando atrás. Aprendi a olhar de novo, um quadro por vez, no app Artura."
+   },
+   "nl": {
+    "titre": "Op de trap",
+    "texte": "Een vrouw houdt de hand van een kind vast op een trap, met een gouden stad die erachter gloeit. Ik leerde opnieuw kijken, schilderij voor schilderij, in de Artura-app."
+   },
+   "pl": {
+    "titre": "Na schodach",
+    "texte": "Kobieta trzyma dziecko za rękę na schodach, a za nimi lśni złote miasto. Uczę się patrzeć na nowo, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Merdivenlerde",
+    "texte": "Bir kadın merdivende bir çocuğun elini tutuyor, arkalarında altın rengi bir şehir parlıyor. Tekrar bakmayı, her seferinde bir tabloyla, Artura uygulamasında öğrendim."
+   },
+   "sr": {
+    "titre": "Na stepenicama",
+    "texte": "Žena drži dete za ruku na stepeništu, a iza njih sija zlatni grad. Naučila sam da ponovo gledam, jednu po jednu sliku, u aplikaciji Artura."
+   },
+   "hu": {
+    "titre": "A lépcsőn",
+    "texte": "Egy nő gyerekkezet fog a lépcsőn, mögöttük aranyló város ragyog. Az Artura alkalmazásban tanultam meg újra nézni, egyszerre egy festményt."
+   },
+   "ro": {
+    "titre": "Pe scări",
+    "texte": "O femeie ține un copil de mână pe o scară, iar în spatele lor strălucește un oraș auriu. În aplicația Artura am învățat să mă uit din nou, un tablou pe rând."
+   },
+   "lv": {
+    "titre": "Uz kāpnēm",
+    "texte": "Sieviete uz kāpnēm tur bērna roku, un aiz viņiem spīd zelta pilsēta. Lietotnē Artura es iemācījos skatīties no jauna, pa vienai gleznai."
+   },
+   "cs": {
+    "titre": "Na schodech",
+    "texte": "Žena drží dítě za ruku na schodech a za nimi září zlaté město. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "By the water",
     "texte": "No one stops here, but the whole river does. Seurat painted a bank, a boat and a row of trees in tiny dots of color."
+   },
+   "de": {
+    "titre": "Am Wasser",
+    "texte": "Hier bleibt niemand stehen, aber der ganze Fluss. Seurat malte ein Ufer, ein Boot und eine Baumreihe in winzigen Farbpunkten."
+   },
+   "fr": {
+    "titre": "Au bord de l'eau",
+    "texte": "Personne ne s'arrête ici, mais tout le fleuve, si. Seurat a peint une rive, un bateau et une rangée d'arbres en minuscules points de couleur."
+   },
+   "it": {
+    "titre": "Vicino all'acqua",
+    "texte": "Qui non si ferma nessuno, ma si ferma tutto il fiume. Seurat dipinse una riva, una barca e una fila di alberi con minuscoli punti di colore."
+   },
+   "es": {
+    "titre": "Junto al agua",
+    "texte": "Aquí no se detiene nadie, pero sí todo el río. Seurat pintó una orilla, un bote y una hilera de árboles con diminutos puntos de color."
+   },
+   "pt-BR": {
+    "titre": "Perto da água",
+    "texte": "Ninguém para aqui, mas o rio inteiro para. Seurat pintou uma margem, um barco e uma fileira de árvores em pontinhos de cor."
+   },
+   "nl": {
+    "titre": "Aan het water",
+    "texte": "Hier stopt niemand, maar de hele rivier wel. Seurat schilderde een oever, een boot en een rij bomen in kleine kleurpuntjes."
+   },
+   "pl": {
+    "titre": "Nad wodą",
+    "texte": "Nikt się tu nie zatrzymuje, ale cała rzeka tak. Seurat namalował brzeg, łódź i rząd drzew w maleńkich kropkach koloru."
+   },
+   "tr": {
+    "titre": "Su kenarında",
+    "texte": "Burada kimse durmaz ama bütün nehir durur. Seurat bir kıyıyı, bir tekneyi ve bir sıra ağacı küçücük renk noktalarıyla çizdi."
+   },
+   "sr": {
+    "titre": "Pored vode",
+    "texte": "Ovde niko ne staje, ali cela reka staje. Sera je naslikao obalu, čamac i red drveća sitnim tačkicama boje."
+   },
+   "hu": {
+    "titre": "A víz mellett",
+    "texte": "Itt senki nem áll meg, de az egész folyó igen. Seurat egy partot, egy csónakot és egy fasort festett apró színpontokból."
+   },
+   "ro": {
+    "titre": "Lângă apă",
+    "texte": "Aici nu se oprește nimeni, dar tot râul se oprește. Seurat a pictat un mal, o barcă și un rând de copaci din puncte mici de culoare."
+   },
+   "lv": {
+    "titre": "Pie ūdens",
+    "texte": "Šeit neviens neapstājas, bet visa upe apstājas. Seurat uzgleznoja krastu, laivu un koku rindu sīkos krāsu punktos."
+   },
+   "cs": {
+    "titre": "U vody",
+    "texte": "Tady se nikdo nezastaví, ale celá řeka ano. Seurat namaloval břeh, loď a řadu stromů drobnými barevnými tečkami."
    }
   }
  ]

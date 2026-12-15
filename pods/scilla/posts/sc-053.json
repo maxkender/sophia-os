@@ -7,10 +7,36 @@
   "accroche": "(3 slides ; légende #energy #frequency)"
  },
  "titre": {
-  "en": "What a painting tells you based on the color you look at first"
+  "en": "What a painting tells you based on the color you look at first",
+  "de": "Was ein Gemälde über dich verrät, je nachdem welche Farbe du zuerst siehst",
+  "fr": "Ce qu'un tableau dit de toi selon la couleur que tu regardes en premier",
+  "it": "Cosa ti dice un quadro in base a il colore che guardi per primo",
+  "es": "Lo que un cuadro dice de ti según el color que miras primero",
+  "pt-BR": "O que um quadro diz sobre você pela primeira cor que você olha",
+  "nl": "Wat een schilderij over je zegt, volgens de kleur waar je eerst naar kijkt",
+  "pl": "Co obraz mówi o tobie, zależnie od koloru, na który patrzysz najpierw",
+  "tr": "Bir tablo, önce baktığın renge göre sana ne söyler",
+  "sr": "Šta ti slika govori na osnovu boje na koju prvo gledaš",
+  "hu": "Mit árul el egy festmény attól, melyik színt nézed meg először",
+  "ro": "Ce îți spune un tablou după culoarea pe care o vezi prima",
+  "lv": "Ko glezna stāsta par tevi pēc tā, kādu krāsu ieraugi pirmo",
+  "cs": "Co ti obraz řekne podle toho, jakou barvu uvidíš první"
  },
  "legendes": {
-  "en": "which color did you see first? 🎨\n#art #paintings #color #arthistory #slowliving"
+  "en": "which color did you see first? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "de": "welche Farbe hast du zuerst gesehen? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "fr": "quelle couleur as-tu vue en premier ? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "it": "che colore hai visto per primo? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "es": "¿qué color viste primero? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "pt-BR": "qual cor você viu primeiro? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "nl": "welke kleur zag je als eerste? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "pl": "jaki kolor rzucił Ci się w oczy najpierw? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "tr": "önce hangi rengi gördün? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "sr": "koju boju si prvu video? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "hu": "melyik színt láttad meg először? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "ro": "ce culoare ai văzut prima? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "lv": "kuru krāsu tu ieraudzīji pirmo? 🎨\n#art #paintings #color #arthistory #slowliving",
+  "cs": "která barva ti padla do oka jako první? 🎨\n#art #paintings #color #arthistory #slowliving"
  },
  "musique": {
   "titre": "Alright (Instrumental Version)",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "What a painting tells you based on {the color you look at first}"
+   },
+   "de": {
+    "titre": "Was ein Gemälde über dich verrät, je nachdem {welche Farbe du zuerst siehst}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau dit de toi selon {la couleur que tu regardes en premier}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un quadro in base a {il colore che guardi per primo}"
+   },
+   "es": {
+    "titre": "Lo que un cuadro dice de ti según {el color que miras primero}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro diz sobre você pela {primeira cor que você olha}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij over je zegt, volgens {de kleur waar je eerst naar kijkt}"
+   },
+   "pl": {
+    "titre": "Co obraz mówi o tobie, zależnie od {koloru, na który patrzysz najpierw}"
+   },
+   "tr": {
+    "titre": "Bir tablo, {önce baktığın renge} göre sana ne söyler"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori na osnovu {boje na koju prvo gledaš}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy festmény attól, {melyik színt nézed meg először}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou după {culoarea pe care o vezi prima}"
+   },
+   "lv": {
+    "titre": "Ko glezna stāsta par tevi pēc tā, {kādu krāsu ieraugi pirmo}"
+   },
+   "cs": {
+    "titre": "Co ti obraz řekne podle toho, {jakou barvu uvidíš první}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "If it's the green",
     "texte": "You're looking for something fresh. Van Gogh painted pale roses in a green vase against a green wall."
+   },
+   "de": {
+    "titre": "Wenn es das Grün ist",
+    "texte": "Du suchst etwas Frisches. Van Gogh malte blassrosa Rosen in einer grünen Vase vor einer grünen Wand."
+   },
+   "fr": {
+    "titre": "Si c'est le vert",
+    "texte": "Tu cherches quelque chose de frais. Van Gogh a peint des roses pâles dans un vase vert, devant un mur vert."
+   },
+   "it": {
+    "titre": "Se è il verde",
+    "texte": "Cerchi qualcosa di fresco. Van Gogh dipinse rose pallide in un vaso verde davanti a una parete verde."
+   },
+   "es": {
+    "titre": "Si es el verde",
+    "texte": "Buscas algo fresco. Van Gogh pintó rosas pálidas en un jarrón verde frente a una pared verde."
+   },
+   "pt-BR": {
+    "titre": "Se foi o verde",
+    "texte": "Você procura algo fresco. Van Gogh pintou rosas pálidas num vaso verde contra uma parede verde."
+   },
+   "nl": {
+    "titre": "Als het groen is",
+    "texte": "Je zoekt iets fris. Van Gogh schilderde bleke rozen in een groene vaas voor een groene muur."
+   },
+   "pl": {
+    "titre": "Jeśli zieleń",
+    "texte": "Szukasz czegoś świeżego. Van Gogh namalował blade róże w zielonym wazonie na tle zielonej ściany."
+   },
+   "tr": {
+    "titre": "Yeşilse",
+    "texte": "Ferah bir şey arıyorsun. Van Gogh, yeşil bir duvarın önünde yeşil bir vazoda soluk gülleri çizdi."
+   },
+   "sr": {
+    "titre": "Ako je zelena",
+    "texte": "Tražiš nešto sveže. Van Gog je naslikao blede ruže u zelenoj vazi ispred zelenog zida."
+   },
+   "hu": {
+    "titre": "Ha a zöld az első",
+    "texte": "Valami frisset keresel. Van Gogh halvány rózsákat festett zöld vázában, zöld fal előtt."
+   },
+   "ro": {
+    "titre": "Dacă e verdele",
+    "texte": "Cauți ceva proaspăt. Van Gogh a pictat trandafiri pali într-o vază verde, în fața unui perete verde."
+   },
+   "lv": {
+    "titre": "Ja tā ir zaļā",
+    "texte": "Tu meklē kaut ko svaigu. Van Gogh gleznoja bālas rozes zaļā vāzē uz zaļas sienas."
+   },
+   "cs": {
+    "titre": "Když je to zelená",
+    "texte": "Hledáš něco svěžího. Van Gogh namaloval bledé růže v zelené váze před zelenou stěnou."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "If it's the blue",
     "texte": "You're looking for room to move. Van Gogh gave a single cypress a swirling turquoise sky and blue mountains behind it. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "de": {
+    "titre": "Wenn es das Blau ist",
+    "texte": "Du suchst Raum zum Bewegen. Van Gogh gab einer einzelnen Zypresse einen wirbelnden türkisen Himmel und blaue Berge dahinter. Artura gibt mir jeden Tag ein Gemälde und die Geschichte dahinter. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Si c'est le bleu",
+    "texte": "Tu cherches de la place pour bouger. Van Gogh a donné à un cyprès solitaire un ciel turquoise tourbillonnant et des montagnes bleues derrière. Artura me donne un tableau par jour et l'histoire qui va avec. Dix minutes tranquilles."
+   },
+   "it": {
+    "titre": "Se è il blu",
+    "texte": "Cerchi spazio per muoverti. Van Gogh diede a un cipresso solitario un cielo turchese in movimento e montagne blu alle spalle. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti tranquilli."
+   },
+   "es": {
+    "titre": "Si es el azul",
+    "texte": "Buscas espacio para moverte. Van Gogh le dio a un solo ciprés un cielo turquesa en remolino y montañas azules detrás. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos tranquilos."
+   },
+   "pt-BR": {
+    "titre": "Se foi o azul",
+    "texte": "Você procura espaço pra se mexer. Van Gogh deu a um único cipreste um céu turquesa em redemoinho e montanhas azuis atrás. No app Artura, eu recebo um quadro por dia e a história por trás dele. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Als het blauw is",
+    "texte": "Je zoekt ruimte om te bewegen. Van Gogh gaf één cipres een kolkende turquoise lucht en blauwe bergen erachter. In de Artura-app krijg ik elke dag één schilderij met het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Jeśli błękit",
+    "texte": "Szukasz przestrzeni do ruchu. Van Gogh dał jednemu cyprysowi wirujące turkusowe niebo i niebieskie góry w tle. W aplikacji Artura dostaję jeden obraz dziennie i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Maviyse",
+    "texte": "Hareket edecek alan arıyorsun. Van Gogh tek bir selvinin üzerine dönen turkuaz bir gökyüzü, arkasına mavi dağlar koydu. Artura uygulamasında günde bir tablo ve arkasındaki hikâyeyi alıyorum. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Ako je plava",
+    "texte": "Tražiš prostor za pokret. Van Gog je jednom čempresu dao uskovitlano tirkizno nebo i plave planine iza njega. U aplikaciji Artura dobijam jednu sliku dnevno i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Ha a kék az első",
+    "texte": "Mozgásteret keresel. Van Gogh egyetlen ciprusnak kavargó türkiz eget és kék hegyeket festett mögé. Az Artura alkalmazásban naponta egy festményt kapok, és a története is jár hozzá. Tíz csendes perc."
+   },
+   "ro": {
+    "titre": "Dacă e albastrul",
+    "texte": "Cauți loc de mișcare. Van Gogh i-a pus unui singur chiparos un cer turcoaz învolburat și munți albaștri în spate. În aplicația Artura primesc câte un tablou pe zi și povestea din spatele lui. Zece minute liniștite."
+   },
+   "lv": {
+    "titre": "Ja tā ir zilā",
+    "texte": "Tu meklē vietu, kur kustēties. Van Gogh vienai cipresei uzgleznoja virpuļojošas turkīza debesis un aiz tās zilus kalnus. Lietotnē Artura katru dienu saņemu vienu gleznu un stāstu par to. Desmit mierīgas minūtes."
+   },
+   "cs": {
+    "titre": "Když je to modrá",
+    "texte": "Hledáš prostor k pohybu. Van Gogh dal jedinému cypřiši vířivou tyrkysovou oblohu a modré hory za ním. V aplikaci Artura dostávám každý den jeden obraz a příběh k němu. Deset klidných minut."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "If it's the yellow",
     "texte": "You're looking for warmth. Monticelli painted a bouquet in yellow and orange, in thick strokes, in a dark blue vase."
+   },
+   "de": {
+    "titre": "Wenn es das Gelb ist",
+    "texte": "Du suchst Wärme. Monticelli malte einen Strauß in Gelb und Orange, in dicken Strichen, in einer dunkelblauen Vase."
+   },
+   "fr": {
+    "titre": "Si c'est le jaune",
+    "texte": "Tu cherches de la chaleur. Monticelli a peint un bouquet en jaune et orange, à gros traits, dans un vase bleu foncé."
+   },
+   "it": {
+    "titre": "Se è il giallo",
+    "texte": "Cerchi calore. Monticelli dipinse un mazzo di fiori in giallo e arancione, a pennellate dense, in un vaso blu scuro."
+   },
+   "es": {
+    "titre": "Si es el amarillo",
+    "texte": "Buscas calidez. Monticelli pintó un ramo en amarillo y naranja, a pinceladas gruesas, en un jarrón azul oscuro."
+   },
+   "pt-BR": {
+    "titre": "Se foi o amarelo",
+    "texte": "Você procura calor. Monticelli pintou um buquê em amarelo e laranja, com pinceladas grossas, num vaso azul-escuro."
+   },
+   "nl": {
+    "titre": "Als het geel is",
+    "texte": "Je zoekt warmte. Monticelli schilderde een boeket in geel en oranje, met dikke penseelstreken, in een donkerblauwe vaas."
+   },
+   "pl": {
+    "titre": "Jeśli żółć",
+    "texte": "Szukasz ciepła. Monticelli namalował bukiet w żółci i pomarańczy, grubymi pociągnięciami, w ciemnoniebieskim wazonie."
+   },
+   "tr": {
+    "titre": "Sarıysa",
+    "texte": "Sıcaklık arıyorsun. Monticelli, koyu mavi bir vazoda sarı ve turuncu bir buketi kalın fırça darbeleriyle çizdi."
+   },
+   "sr": {
+    "titre": "Ako je žuta",
+    "texte": "Tražiš toplinu. Montičeli je naslikao buket u žutoj i narandžastoj, debelim potezima, u tamnoplavoj vazi."
+   },
+   "hu": {
+    "titre": "Ha a sárga az első",
+    "texte": "Melegséget keresel. Monticelli csokrot festett sárga és narancs színekben, vastag ecsetvonásokkal, sötétkék vázában."
+   },
+   "ro": {
+    "titre": "Dacă e galbenul",
+    "texte": "Cauți căldură. Monticelli a pictat un buchet în galben și portocaliu, cu tușe groase, într-o vază albastru închis."
+   },
+   "lv": {
+    "titre": "Ja tā ir dzeltenā",
+    "texte": "Tu meklē siltumu. Monticelli gleznoja pušķi dzeltenos un oranžos toņos, biezām triepieniem, tumši zilā vāzē."
+   },
+   "cs": {
+    "titre": "Když je to žlutá",
+    "texte": "Hledáš teplo. Monticelli namaloval kytici ve žluté a oranžové, tlustými tahy, v tmavě modré váze."
    }
   }
  ]

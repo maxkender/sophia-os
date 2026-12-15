@@ -62,6 +62,8 @@ export type Post = {
   banque?: Record<string, string>;
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
+  /** `carte` : le gabarit de @thementalhealthmouse (illustration, titre gras, puces) au lieu de celui de @traceygreen589. */
+  gabarit?: "carte";
   parent_contenu_id?: string;
 };
 
@@ -273,6 +275,98 @@ async function couverture(ctx: Ctx, s: Slide, c: TexteCouverture) {
   }
 }
 
+
+// --- Le gabarit « carte » (@thementalhealthmouse, 2e compte modèle depuis le 10/12) ---
+// Des cartes blanches : une illustration à plat en haut, un titre gras centré,
+// une phrase d'intro facultative (`accroche`), des puces (`colonne`) et un
+// paragraphe facultatif (`chute`, centré). La couverture : le titre gras centré
+// et une grande illustration dessous. Son logo (une souris) n'est jamais repris ;
+// la slide Artura porte le logo d'Artura à la même place (en haut à droite).
+const CARTE = {
+  illus: { y: 50, h: 440 },
+  titre: { taille: 58, pas: 68, largeur: 920, base: 615 },
+  texte: { taille: 44, pas: 58, x: 100, retrait: 36, largeur: 880 },
+  fin: 1360,
+  logo: { cote: 130, marge: 50 },
+} as const;
+/** Une image entière (sans rogner), centrée dans une boîte. */
+async function contenir(ctx: Ctx, chemin: string, x: number, y: number, l: number, h: number) {
+  const img = await image(chemin);
+  const k = Math.min(l / img.width, h / img.height);
+  const w = img.width * k;
+  const hh = img.height * k;
+  ctx.drawImage(img, x + (l - w) / 2, y + (h - hh) / 2, w, hh);
+}
+function centre(ctx: Ctx, t: string, base: number, largeur: number, taille: number, pas: number): number {
+  ctx.font = `${taille}px "${POLICE.texte}"`;
+  const ls = couper(ctx, t, largeur);
+  ctx.textAlign = "center";
+  for (const [i, l] of ls.entries()) ctx.fillText(l.map((m) => m.t.replace(/_/g, "")).join(" "), L / 2, base + i * pas);
+  ctx.textAlign = "left";
+  return base + (ls.length - 1) * pas;
+}
+async function carte(ctx: Ctx, s: Slide, c: TexteLoisir) {
+  if (!s.photo) throw new Error(`« ${c.nom} » : pas d'illustration`);
+  ctx.fillStyle = ENCRE;
+  if (s.photo.startsWith("images/banque/")) {
+    // Une photo de la banque (le repas Calyra, le tableau Artura) : recadrée, dans un cadre arrondi.
+    const l = 600;
+    ctx.save();
+    rectArrondi(ctx, (L - l) / 2, CARTE.illus.y, l, CARTE.illus.h, 28);
+    ctx.clip();
+    remplir(ctx, await image(s.photo), (L - l) / 2, CARTE.illus.y, l, CARTE.illus.h, s.cadrage);
+    ctx.restore();
+  } else await contenir(ctx, s.photo, 0, CARTE.illus.y, L, CARTE.illus.h);
+  const appli = appliDeSlide(s);
+  const fichierLogo = appli ? APPLIS[appli].logo : null;
+  if (appli && fichierLogo) {
+    const { cote, marge } = CARTE.logo;
+    const xl = L - cote - marge;
+    ctx.save();
+    rectArrondi(ctx, xl, marge, cote, cote, cote * 0.2237);
+    ctx.clip();
+    const logo = await image(fichierLogo);
+    const r = APPLIS[appli].rogne * logo.width;
+    ctx.drawImage(logo, r, r, logo.width - 2 * r, logo.height - 2 * r, xl, marge, cote, cote);
+    ctx.restore();
+    ctx.fillStyle = ENCRE;
+  }
+  ctx.font = `bold ${CARTE.titre.taille}px "${POLICE.gras}"`;
+  const lt = couper(ctx, c.nom, CARTE.titre.largeur);
+  if (lt.length > 2) throw new Error(`« ${c.nom} » : titre trop long`);
+  ctx.textAlign = "center";
+  for (const [i, l] of lt.entries()) ctx.fillText(l.map((m) => m.t).join(" "), L / 2, CARTE.titre.base + i * CARTE.titre.pas);
+  ctx.textAlign = "left";
+  let y: number = CARTE.titre.base + (lt.length - 1) * CARTE.titre.pas + 84;
+  if (c.accroche) y = centre(ctx, c.accroche, y, CARTE.texte.largeur + 60, CARTE.texte.taille, CARTE.texte.pas) + 70;
+  const { x, retrait, largeur, taille, pas } = CARTE.texte;
+  for (const p of c.colonne) {
+    const estPuce = !p.startsWith("¶ ");
+    const texte = estPuce ? p : p.slice(2);
+    ctx.font = `${taille}px "${POLICE.texte}"`;
+    if (estPuce) {
+      ctx.fillText("•", x - 14, y);
+      y = bloc(ctx, texte, x + retrait, y, largeur - retrait, taille, pas) + pas + 10;
+    } else {
+      y = centre(ctx, texte, y + 14, largeur + 40, taille, pas) + pas + 10;
+    }
+  }
+  if (c.chute) y = centre(ctx, c.chute, y + 26, largeur + 40, taille, pas) + pas;
+  if (y - pas > CARTE.fin) throw new Error(`« ${c.nom} » : trop long (le texte finit à y = ${Math.round(y - pas)}) : raccourcis`);
+}
+async function couvertureCarte(ctx: Ctx, s: Slide, c: TexteCouverture) {
+  if (!s.photo) throw new Error("couverture : pas d'illustration");
+  ctx.fillStyle = ENCRE;
+  ctx.font = `bold 66px "${POLICE.gras}"`;
+  const lignes = couper(ctx, c.titre.replace(/\n/g, " "), 880);
+  if (lignes.length > 4) throw new Error("couverture : quatre lignes au plus");
+  ctx.textAlign = "center";
+  for (const [i, l] of lignes.entries()) ctx.fillText(l.map((m) => m.t).join(" "), L / 2, 230 + i * 84);
+  ctx.textAlign = "left";
+  const yi = 230 + (lignes.length - 1) * 84 + 90;
+  await contenir(ctx, s.photo, 0, yi, L, 1360 - yi);
+}
+
 // ---------------------------------------------------------------------------
 
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
@@ -283,7 +377,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
-  if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture);
+  if (post.gabarit === "carte") {
+    if (s.type === "couverture") await couvertureCarte(ctx, s, c as TexteCouverture);
+    else await carte(ctx, s, c as TexteLoisir);
+  } else if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture);
   else if (s.type === "loisir" || appliDeSlide(s)) await loisir(ctx, s, c as TexteLoisir);
   else throw new Error(`type de slide inconnu : ${s.type}`);
   return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));

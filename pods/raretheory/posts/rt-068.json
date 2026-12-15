@@ -1,0 +1,111 @@
+{
+  "id": "rt-068",
+  "format": "neuro",
+  "fond": "#FFBE00",
+  "encre": "#000000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7710078591400250655",
+    "vues": 12900,
+    "publie_le": "2026-12-09",
+    "accroche": "The nootropic that makes you addicted to productivity"
+  },
+  "titre": {
+    "en": "the habit that makes you addicted to productivity"
+  },
+  "legendes": {
+    "en": "no pill makes u productive. a few habits that train the brain's drive do.\n\nsave this and try one of these this week.\n\n#productivity #habits #neuroscience #focus #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (12,9 k vues, 09/12, « The nootropic that makes you addicted to productivity », fond jaune). Même mise en page et mêmes trois pages dans le même ordre (Targeting Neural Drive, une page sur les risques des raccourcis, Constructive Productivity Habits), réécrites. Seul item remplacé (règle de l'AGENT.md : jamais de médicament ni de complément) : le « nootropic » devient « the habit », et la page « Potential Risks » devient « Why Shortcuts Fail », sans aucune substance citée. Deux pages ajoutées (Sleep and Recovery, Single Tasking) et la slide Sophia (4, cta C, LOGO).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v2-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "The habit",
+          "that makes you",
+          "addicted to",
+          "productivity"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Targeting Neural Drive",
+        "intro": "The brain area that helps u plan and start complex tasks is the prefrontal cortex. It relies on dopamine to reinforce goal directed behavior and motivation.",
+        "suite": "When u want intense focus, feed that system with small, steady rewards: clear goals, visible progress and finished tasks. That is how drive gets built."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-cerveau.jpg"
+        },
+        {
+          "image": "images/source/v2-irm.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Why Shortcuts Fail",
+        "intro": "Quick fixes promise focus without effort, but they skip the training that builds it. Attention that depends on outside stimulation fades when the stimulation does.",
+        "suite": "Real consistency comes from practice: a regular start time, one task at a time, breaks that restore energy. Nothing external replaces that repetition."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-synapse.jpg"
+        },
+        {
+          "image": "images/source/v2-voie.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "A Lesson a Day",
+        "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "10 minutes a day, and focus stops feeling like a fight."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Constructive Productivity Habits",
+        "intro": "True consistency is rarely found in a quick fix. Learning to control attention means training internal cues rather than chasing outside stimulation.",
+        "suite": "Change how u see a situation to protect mental energy. Durable habits get u to ur goals without depending on shortcuts that may not last."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-courbe.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Sleep and Recovery",
+        "intro": "A rested brain focuses better. During sleep the brain replays what u learned and stores it, which is when tomorrow's concentration is built.",
+        "suite": "Keep a regular bedtime and stop work early enough to unwind. It is the least exciting productivity habit and one of the most effective."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Single Tasking",
+        "intro": "Switching between tasks costs time and energy every time. Working on one thing at a time keeps the prefrontal cortex locked on and makes progress easier to see.",
+        "suite": "Pick one task, set a timer for twenty five minutes and silence everything else. When it rings, take five minutes off, then choose again."
+      }
+    }
+  ]
+}

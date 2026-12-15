@@ -1,0 +1,103 @@
+{
+  "id": "rt-069",
+  "format": "neuro",
+  "fond": "#FE0000",
+  "encre": "#000000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704964597131857183",
+    "vues": 71300,
+    "publie_le": "2026-11-18",
+    "accroche": "How to focus for 10+ Hours (sleep sleep sleep)"
+  },
+  "titre": {
+    "en": "how to focus for 10+ hours"
+  },
+  "legendes": {
+    "en": "ten hours of focus isn't about willpower. here's how the brain actually sustains it.\n\nsave this and try one of these this week.\n\n#focus #deepwork #neuroscience #productivity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (71,3 k vues, 18/11, « How to focus for 10+ Hours », fond rouge). Même accroche et mêmes pages dans le même ordre (Sustained Cognitive Load, page du milieu, Performance Reality), réécrites. Seul item remplacé (AGENT.md : jamais de médicament ni de complément ; la page « Nootropics » citait deux médicaments) : elle devient « Deep Work Protocols », sans aucune substance. Deux pages ajoutées (Energy Mapping, Planned Recovery) et la slide Sophia (4, cta A, LOGO).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v3-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to",
+          "focus",
+          "for 10+",
+          "Hours"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Sustained Cognitive Load",
+        "intro": "Holding intense focus for ten hours takes careful balance in the prefrontal cortex. Motivation has to stay up while distractions stay quiet, or task switching and mental fatigue take over.",
+        "suite": "Deep focus relies on switching off the default mode network, the system behind mind wandering. Deep work blocks with short recovery breaks let the brain manage its energy across the day."
+      },
+      "photos": [
+        {
+          "image": "images/source/v3-struct.jpg"
+        },
+        {
+          "image": "images/source/v3-irm.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Deep Work Protocols",
+        "intro": "A deep work protocol is simple: a fixed block of focused work, a short break, then another block. The rhythm protects attention and makes a long day feel manageable.",
+        "suite": "Start with ninety minutes on one task, then rest for ten away from screens. Repeat three or four times, and put the hardest work in the first block."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "One Lesson a Night",
+        "intro": "I don't research all of this from scratch. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "They're written by actual professors, with a little quiz after. It helps me end the day with something learned."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Performance Reality",
+        "intro": "Long cognitive performance is limited by the brain's energy supply and by circadian rhythm. Forcing ten straight hours of peak focus usually backfires, and decisions and attention get worse.",
+        "suite": "Design the environment and prioritize tasks to protect mental resources instead of chasing endurance. Steady results come from good habits and enough rest."
+      },
+      "photos": [
+        {
+          "image": "images/source/v3-coupe.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Energy Mapping",
+        "intro": "Alertness rises and falls through the day. Noticing when u focus best lets u place the hardest tasks in those windows and the easy ones in the dips.",
+        "suite": "For a week, note every two hours how sharp u feel. Then plan tomorrow around the pattern u see."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Planned Recovery",
+        "intro": "Recovery is part of long focus. Walking, eating well and stepping away from screens refill the energy that deep work uses up.",
+        "suite": "Schedule breaks like meetings. A real ten minute pause every ninety minutes keeps the last hour nearly as sharp as the first."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "rt-067",
+  "format": "neuro",
+  "fond": "#800000",
+  "encre": "#FFFFFF",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7710077272425893151",
+    "vues": 47400,
+    "publie_le": "2026-11-29",
+    "accroche": "How to start working when you don't feel like it (work work work)"
+  },
+  "titre": {
+    "en": "how to start working when you don't feel like it"
+  },
+  "legendes": {
+    "en": "starting is the hardest part. here's what the brain is doing and how to make it easier.\n\nsave this and try one of these today.\n\n#productivity #motivation #neuroscience #focus #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (47,4 k vues, 29/11, « How to start working when you don't feel like it », fond rouge sombre, texte blanc) : même accroche, mêmes trois pages dans le même ordre (Understanding Task Initiation, Reducing Mental Friction, Building Reliable Momentum), réécrites ; deux pages ajoutées (The Two Minute Start, Rewarding the Start) et la slide Sophia (4, cta B, LOGO) pour les 7 slides. Format neuro (atelier/neuro.ts, champ encre ajouté pour le texte blanc).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v1-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to start",
+          "working when",
+          "you don't",
+          "feel like it"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Understanding Task Initiation",
+        "intro": "Starting a task depends on the anterior cingulate cortex, a region that weighs effort against possible reward. It helps u compare the immediate cost of starting with the long term gain of finishing.",
+        "suite": "When u feel resistance, this area is often favoring comfort now over goals later. Just noticing that tension helps u step past the first mental hurdle."
+      },
+      "photos": [
+        {
+          "image": "images/source/v1-irm-a.jpg"
+        },
+        {
+          "image": "images/source/v1-irm-b.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Reducing Mental Friction",
+        "intro": "Mental inertia often comes from seeing a big task as one huge block. Cutting it into tiny pieces lowers the effort the brain expects and makes it easier to begin moving.",
+        "suite": "This microstep approach moves attention from the end goal to the next action. A lighter mental load means a lower barrier to starting the next project."
+      },
+      "photos": [
+        {
+          "image": "images/source/v1-cortex.jpg"
+        },
+        {
+          "image": "images/source/v1-schema.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "What I Do First",
+        "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "Each one is written by actual professors and ends with a little quiz. It gets me moving on days I don't feel like it."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Building Reliable Momentum",
+        "intro": "Outside cues help override inner resistance. Simplify ur workspace and remove distractions, and the brain slips into work mode more easily.",
+        "suite": "Begin with a very small task to build real momentum. Repeating these micro starts creates a feedback loop that makes the next start feel less heavy."
+      },
+      "photos": [
+        {
+          "image": "images/source/v1-circuit.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "The Two Minute Start",
+        "intro": "A start that takes two minutes is hard to argue with. Open the document, put on the shoes, write one sentence. The brain finds it much easier to continue than to begin.",
+        "suite": "Tell urself u will only do two minutes. Most of the time u will keep going, and if not, u still kept the habit alive."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Rewarding the Start",
+        "intro": "The brain learns from what happens right after an action. If starting is followed by something pleasant, the next start gets easier.",
+        "suite": "Pair the first minutes with something small u enjoy, like a favorite playlist or a good drink. Over time, sitting down becomes the part that feels good."
+      }
+    }
+  ]
+}

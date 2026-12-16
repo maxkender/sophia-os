@@ -1,0 +1,311 @@
+{
+  "id": "ak-021",
+  "format": "remake",
+  "cadre": "16:9",
+  "source": {
+    "url": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+    "vues": 29000,
+    "publie_le": "2026-12-13",
+    "accroche": "I don't want this unless you want it too"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+  "titre": {
+    "en": "unless you want it too",
+    "sr": "osim ako i ti to želiš",
+    "hu": "csak ha te is akarod",
+    "it": "a meno che tu non lo voglia",
+    "pt-BR": "só se você também quiser",
+    "ro": "doar dacă și tu vrei",
+    "el": "μόνο αν το θέλεις κι εσύ"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #rangerover #lifestyle",
+    "sr": "#niche #targetaudience #moodboard #rangerover #lifestyle",
+    "hu": "#niche #targetaudience #moodboard #rangerover #lifestyle",
+    "it": "#niche #targetaudience #moodboard #rangerover #lifestyle",
+    "pt-BR": "#niche #targetaudience #moodboard #rangerover #lifestyle",
+    "ro": "#niche #targetaudience #moodboard #rangerover #lifestyle",
+    "el": "#niche #targetaudience #moodboard #rangerover #lifestyle"
+  },
+  "musique": {
+    "titre": "original sound - LaVish✞",
+    "url": "https://www.tiktok.com/music/original-sound-lavish-7707354784277351181"
+  },
+  "images": {
+    "images/source/7718785984741018919/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+      "slide": 1
+    },
+    "images/source/7718785984741018919/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+      "slide": 2
+    },
+    "images/source/7718785984741018919/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+      "slide": 3
+    },
+    "images/source/7718785984741018919/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+      "slide": 4
+    },
+    "images/source/7718785984741018919/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@futureunreleased/photo/7718785984741018919",
+      "slide": 5
+    },
+    "images/tableaux/bierstadt-rocky-mountains.jpg": {
+      "source": "The Rocky Mountains, Lander's Peak, Albert Bierstadt (1863), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10154"
+    }
+  },
+  "notes": "Premier remake de @futureunreleased (3e compte modèle, ajouté le 10/12), son post du 13/12 (29 k vues), ses 5 slides au pixel près, EN PAYSAGE 16:9 comme les siennes (`cadre: \"16:9\"`, 1920 × 1080, sa photo plein cadre). Son sous-titre (slide 1, célébrité permise) retiré sans IA (npm run fond) et réécrit. Sa slide 3 (des sandales à la marque gravée) devient la slide Artura : « The Rocky Mountains, Lander's Peak » de Bierstadt (le Met, domaine public) plein cadre avec « Only if it's worth it: one painting a day on Artura. ». L'enseigne de la boutique (slide 2), le logo du volant (slide 4) et l'imprimé du sweat (slide 5) floutés.",
+  "slides": [
+    {
+      "image": "images/source/7718785984741018919/1.jpg",
+      "effacer": {
+        "zone": [
+          545,
+          925,
+          905,
+          68
+        ],
+        "seuil": 190,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 50,
+        "y": 978,
+        "textes": {
+          "en": "I don't want this unless you want it too.",
+          "sr": "Ne želim ovo osim ako i ti to želiš.",
+          "hu": "Nem akarom ezt, csak ha te is akarod.",
+          "it": "Non lo voglio, a meno che tu non lo voglia.",
+          "pt-BR": "Eu não quero isso, a não ser que você também queira.",
+          "ro": "Nu vreau asta decât dacă și tu vrei.",
+          "el": "Δεν το θέλω αυτό, εκτός αν το θέλεις κι εσύ."
+        }
+      },
+      "fond": "images/fond/7718785984741018919/1.jpg"
+    },
+    {
+      "image": "images/source/7718785984741018919/2.jpg",
+      "flous": [
+        [
+          1030,
+          0,
+          420,
+          48
+        ],
+        [
+          1030,
+          0,
+          420,
+          48
+        ],
+        [
+          1030,
+          0,
+          420,
+          48
+        ],
+        [
+          1640,
+          0,
+          280,
+          48
+        ],
+        [
+          1640,
+          0,
+          280,
+          48
+        ],
+        [
+          1640,
+          0,
+          280,
+          48
+        ],
+        [
+          1740,
+          50,
+          180,
+          75
+        ],
+        [
+          1740,
+          50,
+          180,
+          75
+        ],
+        [
+          1740,
+          50,
+          180,
+          75
+        ],
+        [
+          1855,
+          0,
+          65,
+          42
+        ],
+        [
+          1855,
+          0,
+          65,
+          42
+        ],
+        [
+          1855,
+          0,
+          65,
+          42
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7718785984741018919/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/bierstadt-rocky-mountains.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Only if it's worth it: one painting a day on Artura.",
+          "sr": "Samo ako vredi: jedna slika dnevno na Arturi.",
+          "hu": "Csak ha megéri: napi egy festmény az Arturán.",
+          "it": "Solo se ne vale la pena: un quadro al giorno su Artura.",
+          "pt-BR": "Só se valer a pena: uma pintura por dia no Artura.",
+          "ro": "Doar dacă merită: un tablou pe zi pe Artura.",
+          "el": "Μόνο αν αξίζει: ένας πίνακας την ημέρα στο Artura."
+        },
+        "taille": 48
+      }
+    },
+    {
+      "image": "images/source/7718785984741018919/4.jpg",
+      "flous": [
+        [
+          768,
+          598,
+          140,
+          46
+        ],
+        [
+          768,
+          598,
+          140,
+          46
+        ],
+        [
+          768,
+          598,
+          140,
+          46
+        ],
+        [
+          815,
+          700,
+          60,
+          28
+        ],
+        [
+          815,
+          700,
+          60,
+          28
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7718785984741018919/5.jpg",
+      "flous": [
+        [
+          270,
+          240,
+          800,
+          520
+        ],
+        [
+          270,
+          240,
+          800,
+          520
+        ],
+        [
+          270,
+          240,
+          800,
+          520
+        ],
+        [
+          270,
+          240,
+          800,
+          520
+        ],
+        [
+          270,
+          240,
+          800,
+          520
+        ],
+        [
+          270,
+          240,
+          800,
+          520
+        ],
+        [
+          1490,
+          220,
+          220,
+          420
+        ],
+        [
+          1490,
+          220,
+          220,
+          420
+        ],
+        [
+          1490,
+          220,
+          220,
+          420
+        ],
+        [
+          1490,
+          220,
+          220,
+          420
+        ],
+        [
+          1440,
+          130,
+          90,
+          70
+        ],
+        [
+          1440,
+          130,
+          90,
+          70
+        ]
+      ]
+    }
+  ]
+}

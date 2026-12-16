@@ -74,6 +74,8 @@ Faits au 13/12 : vk-011 à vk-014 déposés dans les sept langues (« j'ai 35 an
 
 Faits au 14/12 (veille du lundi, 60 posts, 0,10 $) : vk-015 à vk-018 déposés dans les sept langues (« 6 choses que je raconte plus au boulot », « ta façon de dormir en dit long sur toi », « 12 règles que je donnerais à ma petite sœur », « ce que j'aurais aimé qu'on me dise à 18 ans »). `livrer` refuse les mots de pub dans TOUT le texte, pas seulement la slide Sophia : « gratuit », « gratis », « ingyen », « letölt », « baixe »… (heures sup « non payées », « commencé à utiliser l'appli »). Gabarit « règle en gras + explication dessous » (vk-017, vk-018) : 49,7 px, interligne 1,21, 55 px entre deux règles, ancré en haut ; sa slide Sophia en 54,5 px. Sur ses pages au texte qui touche le bord droit, élargis `efface` jusqu'à x = 1045 : sinon une langue plus courte laisse voir ses fins de lignes.
 
+Faits au 15/12 : vk-019 à vk-021 déposés dans les sept langues (« la classe, c'est surtout ce qu'on ne fait pas », « une infirmière de 84 ans », « 8 défis en solo »). « La classe » (16/10) ne remontait pas par son lien direct : la veille du compte en remonte autant de posts qu'on lui en demande (`npm run veille -- --posts 230 --jours 400 --top 80` est allé jusqu'au 21/09, 0,39 $). Pour un post plus ancien que la dernière veille, élargis `--posts` plutôt que de relancer `--urls`. Rien ne s'écarte (ROUTINE.md, 14/12) : un post sauté repasse en premier le lendemain.
+
 ## Règles
 
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

@@ -22,6 +22,10 @@ export const POLICE = {
   medium: "PE Arimo Medium",
   archivo: "PE Archivo Narrow",
   archivoGrec: "PE Fira Cond",
+  // Le texte « Classique » de TikTok, posé par elle sur ses photos pleine page
+  // (15/12) : TikTok Sans (SIL OFL 1.1, polices/OFL-TikTokSans.txt).
+  tiktok: "PE TikTok Sans Medium",
+  tiktokDemi: "PE TikTok Sans SemiBold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Regular.ttf"), POLICE.texte);
@@ -29,3 +33,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Bold.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "ArchivoNarrow-Regular.ttf"), POLICE.archivo);
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Regular.ttf"), POLICE.archivoGrec);
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Medium.ttf"), POLICE.medium);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Medium.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.tiktokDemi);

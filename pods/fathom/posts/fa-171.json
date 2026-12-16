@@ -1,0 +1,168 @@
+{
+ "id": "fa-171",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7690557430454947104",
+  "vues": 740600
+ },
+ "titre": {
+  "en": "10/10 Ways To Be Unrecognizable In 6 Months"
+ },
+ "legendes": {
+  "en": "10/10 Ways To Be Unrecognizable In 6 Months #selfimprovement #learnontiktok #skills #discipline"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7677622090972678930"
+ },
+ "notes": "cta A, Sophia en 3e étape, leur slide de pub finale LockedIn retirée (« 10/10 Ways To Be Unrecognizable In 6 Months », 740,6 k vues, 28/09). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "WAYS TO BE",
+     "UNRECOGNIZABLE",
+     [
+      {
+       "t": "IN 6 MONTHS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "COOK THE",
+     [
+      {
+       "t": "FIVE BASICS",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "sous": [
+     "8 minutes. One knife."
+    ],
+    "video": {
+     "id": "ZJy1ajvMU1k",
+     "titre": "How To Master 5 Basic Cooking Skills | Gordon Ramsay",
+     "chaine": "Gordon Ramsay",
+     "vues": "39M views",
+     "date": "10 years ago",
+     "duree": "7:40",
+     "avatar": "https://yt3.ggpht.com/iu8M-gugkNvz-lHxC1sMEfAlL7ONWbP91c5SM9bb98oCJAcYUl0HIAMZFFR2Dd-soGag1Y1y8A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPEAK SO",
+     [
+      {
+       "t": "PEOPLE LISTEN",
+       "couleur": "#1f3a8a"
+      }
+     ]
+    ],
+    "sous": [
+     "64 minutes. MIT lecture."
+    ],
+    "video": {
+     "id": "Unzc731iCUY",
+     "titre": "How to Speak",
+     "chaine": "MIT OpenCourseWare",
+     "vues": "23M views",
+     "date": "6 years ago",
+     "duree": "1:03:43",
+     "avatar": "https://yt3.ggpht.com/swNtJDBP8xHP_zwrbL4tCUQt02B-7Mr8XggFMBjANHn_Q5aUtPmxPs8f8Ag3wO2O-rJpsQQGpA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "SOMETHING NEW",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HAVE A BETTER",
+     [
+      {
+       "t": "CONVERSATION",
+       "couleur": "#b0122a"
+      }
+     ]
+    ],
+    "sous": [
+     "12 minutes. Rule one: listen."
+    ],
+    "video": {
+     "id": "R1vskiVDwl4",
+     "titre": "Celeste Headlee: 10 ways to have a better conversation | TED",
+     "chaine": "TED",
+     "vues": "16M views",
+     "date": "10 years ago",
+     "duree": "11:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WRITE SO",
+     [
+      {
+       "t": "PEOPLE READ IT",
+       "couleur": "#8a6a1e"
+      }
+     ]
+    ],
+    "sous": [
+     "82 minutes. UChicago lecture."
+    ],
+    "video": {
+     "id": "vtIzMaLkCaM",
+     "titre": "LEADERSHIP LAB: The Craft of Writing Effectively",
+     "chaine": "UChicago Social Sciences",
+     "vues": "9.3M views",
+     "date": "12 years ago",
+     "duree": "1:21:52",
+     "avatar": "https://yt3.ggpht.com/1JO8NNHX1L49ik8YN4PrpRnTpZ_EaCH5t9r5cedmfkTEourlgxlC5148KJmWomPjibUuHUsu1gE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

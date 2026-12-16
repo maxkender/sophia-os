@@ -40,7 +40,7 @@ export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 export type Slide = {
-  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir" | "exercice" | "plan" | "carte";
+  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir" | "exercice" | "plan" | "carte" | "photo";
   /** Format « cartes » (infographies de @kenziefit7) : la disposition de la carte. */
   mode?: "lignes" | "tuiles" | "colonnes";
   /** Format « jour » (leg day, back day) : la couverture en puces sur une salle sombre. */
@@ -78,7 +78,7 @@ export type Source = { source: string; modele?: string; prompt?: string; id?: st
 
 export type Post = {
   id: string;
-  format: "programme" | "liste" | "collage" | "jour" | "plan" | "cartes";
+  format: "programme" | "liste" | "collage" | "jour" | "plan" | "cartes" | "photos";
   source?: { url: string; vues: number; publie_le?: string; accroche: string };
   titre: Record<string, string>;
   legendes: Record<string, string>;
@@ -471,6 +471,8 @@ function bulle(ctx: Ctx, x: number, y: number, l: number, h: number) {
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
   const n = post.slides.indexOf(s) + 1;
   const ou = `${post.id} slide ${n} (${langue})`;
+  // Les posts en photos pleine page pèsent lourd : le dépôt refuse (546) au-delà d'environ 30 Mo en tout.
+  const QJ = post.format === "photos" ? 74 : 92;
   const canvas = createCanvas(L, H);
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = FOND;
@@ -485,7 +487,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (s.photos) {
       await collage(ctx, s.photos, ou);
       texteTiktok(ctx, c.texte, s.texte_y ?? H / 2, ou, "la couverture");
-      return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
+      return retirerMetadonnees(canvas.toBuffer("image/jpeg", QJ));
     }
     if (!s.image) throw new Error(`${ou} : la photo de couverture`);
     const img = await image(s.image);
@@ -515,7 +517,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.stroke();
       ctx.restore();
       for (const b of textes) if (b.x < 16 || b.x + b.l > L - 16) throw new Error(`${ou} : ${b.quoi} sort de la slide : raccourcis`);
-      return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
+      return retirerMetadonnees(canvas.toBuffer("image/jpeg", QJ));
     }
     // Le texte natif de TikTok : blanc, centré, une ombre légère.
     const st: Style = { normal: POLICE.tiktok, taille: 50, couleur: "#FFFFFF" };
@@ -951,6 +953,17 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         textes.push(...ecrire(ctx, vs, vl, L / 2, cy + chh - 190 + 78 - (vl.length - 1) * 24, 52, "centre", "le verdict"));
       }
     }
+  } else if (s.type === "photo") {
+    // Format « photos » (journal en photos) : une photo plein cadre, son texte natif de TikTok.
+    const c = contenu<TexteCouverture>(s, langue);
+    if (!c?.texte) throw new Error(`${ou} : le texte de la photo`);
+    if (!s.image) throw new Error(`${ou} : l'image de la photo`);
+    const img = await image(s.image);
+    const k = Math.max(L / img.width, H / img.height);
+    ctx.drawImage(img, (L - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k);
+    ctx.fillStyle = "rgba(0,0,0,0.18)";
+    ctx.fillRect(0, 0, L, H);
+    textes.push(...texteTiktok(ctx, c.texte, s.texte_y ?? 300, ou, "le texte de la photo", 56));
   } else if (s.type === "exercice") {
     const c = contenu<TexteExercice>(s, langue);
     if (!c?.nom || !c.muscle || !c.series) throw new Error(`${ou} : le nom, le muscle et les séries de l'exercice`);
@@ -979,5 +992,5 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       if (b.x < i.x + i.l - 4 && b.x + b.l > i.x + 4 && b.y < i.y + i.h - 4 && b.y + b.h > i.y + 4) throw new Error(`${ou} : ${b.quoi} touche ${i.quoi} : raccourcis`);
     }
   }
-  return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
+  return retirerMetadonnees(canvas.toBuffer("image/jpeg", QJ));
 }

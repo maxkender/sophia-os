@@ -49,6 +49,16 @@ GlobalFonts.registerFromPath(P("Itim-Regular.ttf"), "Itim");
 GlobalFonts.registerFromPath(P("Andika-Regular.ttf"), "Andika");
 GlobalFonts.registerFromPath(P("OpenSans-700.ttf"), "OpenGras");
 GlobalFonts.registerFromPath(P("SourceSans3-700.ttf"), "SourceGras");
+GlobalFonts.registerFromPath(P("PatrickHand-Regular.ttf"), "Main");
+GlobalFonts.registerFromPath(P("AllertaStencil-Regular.ttf"), "Pochoir");
+GlobalFonts.registerFromPath(P("SairaStencilOne-Regular.ttf"), "PochoirCarre");
+GlobalFonts.registerFromPath(P("JollyLodger-Regular.ttf"), "Encre");
+GlobalFonts.registerFromPath(P("AmaticSC-Bold.ttf"), "Amatic");
+GlobalFonts.registerFromPath(P("Oswald-600.ttf"), "Oswald");
+GlobalFonts.registerFromPath(P("ZillaSlab-Bold.ttf"), "Zilla");
+GlobalFonts.registerFromPath(P("Questrial-Regular.ttf"), "Questrial");
+GlobalFonts.registerFromPath(P("Bangers-Regular.ttf"), "BD");
+GlobalFonts.registerFromPath(P("MountainsofChristmas-Bold.ttf"), "Plume");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 
@@ -79,7 +89,9 @@ export type MisePoint = {
 /** Un bloc de SON texte, là où il était (style « blocs », @fit.zone86) : son rectangle [x, y, l, h] (y = le haut de ses lettres), sa police, sa taille, sa couleur. */
 export type Bloc = {
   zone: [number, number, number, number];
-  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim" | "andika" | "source_gras" | "jost_fin" | "jost_gras" | "open";
+  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim" | "andika" | "source_gras" | "jost_fin" | "jost_gras" | "open" | "main" | "pochoir" | "pochoir_carre" | "encre" | "amatic" | "oswald" | "zilla" | "questrial" | "bd" | "plume";
+  /** Une autre police pour une langue que la sienne n'écrit pas (ses lettres grecques, ș ț roumains…). */
+  police_lg?: Record<string, Bloc["police"]>;
   taille: number;
   couleur: string;
   align?: "center" | "left";
@@ -239,7 +251,7 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
   const phrase = t.phrase?.[langue] ?? "";
   const m = t.mise ?? {};
   const sans = m.police === "sans";
-  const policeP = sans ? "PhraseSans" : "Phrase";
+  const policeP = sans ? "PhraseSans, Andika" : "Phrase";
   const espP = sans ? 0 : 0.06;
   for (let k = 1; k > 0.55; k -= 0.03) {
     const tn = 62, tt = (m.taille_titre ?? 92) * k, tp = (m.taille_phrase ?? 44) * Math.max(k, 0.8);
@@ -288,7 +300,7 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
 }
 
 /** Le haut des lettres hautes (k, b, d, H) au-dessus de la ligne de base, en fraction de la taille. */
-const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72, andika: 0.79, source_gras: 0.71, jost_fin: 0.78, jost_gras: 0.78, open: 0.76 };
+const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72, andika: 0.79, source_gras: 0.71, jost_fin: 0.78, jost_gras: 0.78, open: 0.76, main: 0.71, pochoir: 0.76, pochoir_carre: 0.74, encre: 0.73, amatic: 0.76, oswald: 0.81, zilla: 0.69, questrial: 0.7, bd: 0.72, plume: 0.8 };
 const POLICES: Record<Bloc["police"], string> = {
   jost: "Jost, Didact",
   etroit: "Etroit, RobotoEtroit",
@@ -300,20 +312,31 @@ const POLICES: Record<Bloc["police"], string> = {
   jost_fin: "JostFin, Didact",
   jost_gras: "JostGras, Didact",
   open: "PhraseSans",
+  main: "Main, Didact",
+  pochoir: "Pochoir, OpenGras",
+  pochoir_carre: "PochoirCarre, OpenGras",
+  encre: "Encre, RobotoEtroitGras",
+  amatic: "Amatic, RobotoEtroitGras",
+  oswald: "Oswald, RobotoEtroitGras",
+  zilla: "Zilla, OpenGras",
+  questrial: "Questrial, Didact",
+  bd: "BD, RobotoEtroitGras",
+  plume: "Plume, RobotoEtroitGras",
 };
 /** Ses blocs de texte (@fit.zone86) : chacun dans sa zone, à sa taille ; la taille baisse d'elle-même si une langue est plus longue. */
 function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue: string) {
   for (const b of t.blocs) {
     const [, y, l, h] = b.zone;
     const texte = b.texte[langue];
+    const pol = b.police_lg?.[langue] ?? b.police;
     let fait = false;
     const largeurs: number[] = [];
     for (let w = l; w < (b.largeur_max ?? l); w += 40) largeurs.push(w);
     largeurs.push(b.largeur_max ?? l);
     for (let k = 1; k > 0.45 && !fait; k -= 0.03) {
       const tt = b.taille * k;
-      ctx.font = `${tt}px ${POLICES[b.police]}`;
-      const asc = ASC[b.police];
+      ctx.font = `${tt}px ${POLICES[pol]}`;
+      const asc = ASC[pol];
       const pas = tt * (b.pas ?? 1.2);
       // La plus petite largeur où le texte tient, sans mot court laissé seul sur une ligne ; sinon la taille baisse.
       for (const lw of largeurs) {

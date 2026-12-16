@@ -96,6 +96,13 @@ const APPLI: Record<string, RegExp> = {
   it: /\bapp\b|\bapplicazion/i,
   "pt-BR": /\bapp\b|\baplicativo/i,
   ro: /\baplicați|\baplicati|\bapp\b/i,
+  tr: /\buygulama/i,
+  pl: /\baplikacj/i,
+  el: /εφαρμογ/i,
+  sk: /\baplikáci|\baplikacia/i,
+  de: /\bapp\b/i,
+  cs: /\baplikac/i,
+  "es-419": /\bapp\b|\baplicación/i,
 };
 for (const l of langues) {
   const t = textesSlide(sApp, l);
@@ -114,14 +121,14 @@ const AUTRES = /\b(Calm|Headspace|Petit BamBou|BetterHelp|Talkspace|Insight Time
 const conc = langues.filter((l) => AUTRES.test(tout(l)));
 if (conc.length) throw new Error(`${id} : une autre appli est citée (${conc.join(", ")} : « ${tout(conc[0]).match(AUTRES)?.[0]} ») : seulement Artura, sur sa slide`);
 // Sur la slide Artura : un témoignage, jamais une promesse de guérison, de soin ni de garantie.
-const PROMESSE = /\bcure[sd]?\b|\bheal(s|ed|ing)?\b|guarant|therap|treatment|\bforever\b|\d+ ?%|guéri|garanti|thérap|traitement|\bsoign|pour toujours|gyógy|garant|terápi|kezelés|örökre|\bleči|izleč|lečenj|terapij|zauvek|guari|terapi|trattament|per sempre|\bcura[rd]?\b|curou|tratament|para sempre|vindec|pentru totdeauna/i;
+const PROMESSE = /\bcure[sd]?\b|\bheal(s|ed|ing)?\b|guarant|therap|treatment|\bforever\b|\d+ ?%|guéri|garanti|thérap|traitement|\bsoign|pour toujours|gyógy|garant|terápi|kezelés|örökre|\bleči|izleč|lečenj|terapij|zauvek|guari|terapi|trattament|per sempre|\bcura[rd]?\b|curou|tratament|para sempre|vindec|pentru totdeauna|tedavi|iyileştir|sonsuza|wylecz|leczeni|na zawsze|θεραπ|εγγυ|για πάντα|vylieč|liečb|navždy|vylé[čc]|léčb|\bheil|behandl|für immer|\bcura\b|curó|tratamiento|para siempre/i;
 const promesse = langues.filter((l) => PROMESSE.test(textesSlide(sApp, l)));
 if (promesse.length) throw new Error(`${id} : la slide Artura promet (${promesse.join(", ")} : « ${textesSlide(sApp, promesse[0]).match(PROMESSE)?.[0]} ») : un témoignage seulement (« et ça a marché pour moi »)`);
 // Jamais un @ ni son nom.
 const arobase = langues.filter((l) => /@|maelys|maëlys/i.test(tout(l)));
 if (arobase.length) throw new Error(`${id} : aucun @ ni son nom (${arobase.join(", ")})`);
 // Jamais une formule de pub.
-const PUB = /\bdownload|link in (my )?bio|\bfor free\b|\bfree (app|trial|download)|\bit.?s free\b|the best app|télécharg|lien en bio|gratuit|la meilleure app|let[öo]lt|ingyenes|preuzmi|besplatn|najbolja aplikacija|scarica|gratis|la migliore app|descarc[ăa]|cea mai bun[ăa] aplica|baixe|baixar|grátis|link na bio|melhor app/i;
+const PUB = /\bdownload|link in (my )?bio|\bfor free\b|\bfree (app|trial|download)|\bit.?s free\b|the best app|télécharg|lien en bio|gratuit|la meilleure app|let[öo]lt|ingyenes|preuzmi|besplatn|najbolja aplikacija|scarica|gratis|la migliore app|descarc[ăa]|cea mai bun[ăa] aplica|baixe|baixar|grátis|link na bio|melhor app|\bindir|ücretsiz|en iyi uygulama|pobierz|za darmo|darmow|κατέβασ|δωρεάν|stiahni|zadarmo|bezplatn|stáhni|zdarma|herunterlad|runterlad|kostenlos|beste app|descarga|link en (la )?bio|la mejor app/i;
 const pub = langues.filter((l) => PUB.test(tout(l)));
 if (pub.length) throw new Error(`${id} : formule de pub (${pub.join(", ")} : « ${tout(pub[0]).match(PUB)?.[0]} »)`);
 

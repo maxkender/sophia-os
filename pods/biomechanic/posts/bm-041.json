@@ -1,0 +1,540 @@
+{
+ "id": "bm-041",
+ "source": {
+  "url": "https://www.tiktok.com/@testo.cat/photo/7713648770767916321",
+  "vues": 50300,
+  "publie_le": "2026-11-29",
+  "accroche": "LOW vs HIGH testosterone MORNINGS (explained by testo cat)"
+ },
+ "titre": {
+  "en": "morning tierlist for optimal health",
+  "it": "tierlist mattutina per la salute",
+  "hu": "reggeli tierlist az egészségért",
+  "sr": "jutarnja tierlista za zdravlje",
+  "ro": "tierlist dimineață pentru sănătate",
+  "de": "morgen tierlist für deine gesundheit",
+  "tr": "sağlık için sabah tier listesi"
+ },
+ "legendes": {
+  "en": "how does your morning start? ☀️ #morningroutine #health #biohacking #productivity #wellness",
+  "it": "come inizia la tua mattina? ☀️ #routinemattutina #salute #biohacking #produttività #benessere",
+  "hu": "hogy indul a reggeled? ☀️ #reggelirutin #egészség #biohacking #produktivitás #wellness",
+  "sr": "kako ti počinje jutro? ☀️ #jutarnjarutina #zdravlje #biohacking #produktivnost #wellness",
+  "ro": "cum îți începe dimineața? ☀️ #rutinadedimineata #sănătate #biohacking #productivitate #wellness",
+  "de": "wie startet dein morgen? ☀️ #morgenroutine #gesundheit #biohacking #produktivität #wellness",
+  "tr": "sabahın nasıl başlıyor? ☀️ #sabahrutini #sağlık #biohacking #verimlilik #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 16/12 (pods/ROUTINE.md, précisions du 14/12) du post prouvé de @testo.cat 7713648770767916321 (50,3 k vues, 29/11, « LOW vs HIGH testosterone MORNINGS »), refait au gabarit exact de @thebiomechanic en tier list F→S de matinées. Sources : F mails au lit — Kushlev & Dunn, Comput Hum Behav 2015 (mails 3 fois par jour, moins de stress) ; D rideaux fermés — Wright et al., Curr Biol 2013 (camping, horloge avancée d'environ 2 h) ; C café avant l'eau — Killer et al., PLoS One 2014 (4 tasses/j hydratent autant que l'eau) ; B fin de douche froide — Buijze et al., PLoS One 2016 (3 018 participants, −29 % d'arrêts maladie) ; A série au poids du corps — Jenkins et al., Appl Physiol Nutr Metab 2019 (3 × 20 s d'escaliers, 3 fois/sem, 6 sem, VO2max +5 %) ; A Calyra petit-déjeuner protéiné — Leidy et al., Am J Clin Nutr 2013 (moins de grignotage gras le soir), chiffres estimés par l'app ; S planifier sa journée — Gollwitzer & Sheeran, Adv Exp Soc Psychol 2006 (94 études, intentions de mise en œuvre).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/reveil.jpg",
+   "en": {
+    "lignes": [
+     "Morning Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Mattutina",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Reggeli Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Jutarnja Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Dimineață",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Morgen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Sabah Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mm-lit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "F",
+    "nom": "Work Emails In Bed",
+    "paragraphes": [
+     "In a study, people who checked email only three times a day felt clearly less stressed than when they checked it all the time.",
+     "Start the day at the table, not in your inbox."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Email di Lavoro a Letto",
+    "paragraphes": [
+     "In uno studio, le persone che controllavano la posta solo tre volte al giorno si sentivano chiaramente meno stressate di quando la controllavano di continuo.",
+     "Inizia la giornata a tavola, non nella casella di posta."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Munkahelyi E-mailek az Ágyban",
+    "paragraphes": [
+     "Egy vizsgálatban azok, akik naponta csak háromszor nézték meg az e-mailjeiket, egyértelműen kevésbé voltak stresszesek, mint amikor folyamatosan nézték.",
+     "Az asztalnál kezdd a napot, ne a postafiókban."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Poslovni Mejlovi u Krevetu",
+    "paragraphes": [
+     "U jednoj studiji, ljudi koji su proveravali mejl samo tri puta dnevno osećali su se primetno manje pod stresom nego kad su ga stalno proveravali.",
+     "Počni dan za stolom, a ne u sandučetu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Emailuri de Serviciu în Pat",
+    "paragraphes": [
+     "Într-un studiu, oamenii care își verificau emailul doar de trei ori pe zi se simțeau vizibil mai puțin stresați decât atunci când îl verificau încontinuu.",
+     "Începe ziua la masă, nu în inbox."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Arbeitsmails Im Bett",
+    "paragraphes": [
+     "In einer Studie fühlten sich Menschen, die nur dreimal am Tag ihre Mails checkten, deutlich weniger gestresst als beim ständigen Nachsehen.",
+     "Beginn den Tag am Tisch, nicht im Posteingang."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Yatakta İş E-postaları",
+    "paragraphes": [
+     "Bir çalışmada e-postalarını günde sadece üç kez kontrol eden kişiler, sürekli kontrol ettikleri zamana göre belirgin şekilde daha az stresli hissetti.",
+     "Güne gelen kutusunda değil, masada başla."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mm-rideaux.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Curtains Shut All Morning",
+    "paragraphes": [
+     "After a week of camping with only natural light, people's body clocks shifted about 2 hours earlier, and they felt sleepy at a normal bedtime.",
+     "Open the curtains or step outside within your first 10 minutes."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Tende Chiuse Tutta la Mattina",
+    "paragraphes": [
+     "Dopo una settimana in campeggio con la sola luce naturale, l'orologio biologico delle persone si è spostato di circa 2 ore prima, e sentivano sonno a un orario normale.",
+     "Apri le tende o esci entro i primi 10 minuti."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Behúzott Függöny Egész Délelőtt",
+    "paragraphes": [
+     "Egy hét csak természetes fénnyel töltött kempingezés után az emberek belső órája kb. 2 órával korábbra tolódott, és normális lefekvési időben lettek álmosak.",
+     "Az első 10 percben húzd el a függönyt, vagy lépj ki a szabadba."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Zatvorene Zavese Celo Jutro",
+    "paragraphes": [
+     "Posle nedelju dana kampovanja samo uz prirodnu svetlost, biološki sat ljudi pomerio se oko 2 sata ranije, pa su se osećali pospano u normalno vreme za spavanje.",
+     "Otvori zavese ili izađi napolje u prvih 10 minuta."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Draperii Trase Toată Dimineața",
+    "paragraphes": [
+     "După o săptămână de camping doar cu lumină naturală, ceasul biologic al oamenilor s-a mutat cu cam 2 ore mai devreme, iar seara le era somn la o oră normală.",
+     "Trage draperiile sau ieși afară în primele 10 minute."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Vorhänge Den Ganzen Morgen Zu",
+    "paragraphes": [
+     "Nach einer Woche Camping nur mit natürlichem Licht verschob sich die innere Uhr der Menschen um etwa 2 Stunden nach vorn, und sie wurden zur normalen Schlafenszeit müde.",
+     "Zieh in den ersten 10 Minuten die Vorhänge auf oder geh kurz raus."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Bütün Sabah Kapalı Perdeler",
+    "paragraphes": [
+     "Sadece doğal ışıkla geçen bir haftalık kamptan sonra insanların biyolojik saati yaklaşık 2 saat öne kaydı ve normal yatma saatinde uykuları geldi.",
+     "İlk 10 dakika içinde perdeleri aç ya da dışarı çık."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mm-cafe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Coffee Before Any Water",
+    "paragraphes": [
+     "Coffee doesn't dehydrate you: in a study of regular coffee drinkers, 4 cups a day hydrated them about as well as water.",
+     "Still, a glass of water first is an easy win after 8 hours without drinking."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Caffè Prima dell'Acqua",
+    "paragraphes": [
+     "Il caffè non disidrata: in uno studio su bevitori abituali, 4 tazze al giorno idratavano più o meno come l'acqua.",
+     "Comunque, un bicchiere d'acqua prima è una vittoria facile dopo 8 ore senza bere."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Kávé Víz Előtt",
+    "paragraphes": [
+     "A kávé nem szárít ki: rendszeres kávéivókkal végzett vizsgálatban napi 4 csésze nagyjából úgy hidratált, mint a víz.",
+     "Azért egy pohár víz először könnyű győzelem 8 óra ivás nélkül."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Kafa Pre Vode",
+    "paragraphes": [
+     "Kafa ne dehidrira: u studiji na redovnim ljubiteljima kafe, 4 šolje dnevno hidrirale su ih skoro kao voda.",
+     "Ipak, čaša vode prvo je laka pobeda posle 8 sati bez pića."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Cafea Înaintea Apei",
+    "paragraphes": [
+     "Cafeaua nu te deshidratează: într-un studiu pe băutori obișnuiți de cafea, 4 căni pe zi i-au hidratat cam la fel de bine ca apa.",
+     "Totuși, un pahar de apă mai întâi e un câștig ușor după 8 ore fără să bei."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Kaffee Vor Dem Wasser",
+    "paragraphes": [
+     "Kaffee trocknet nicht aus: In einer Studie mit regelmäßigen Kaffeetrinkern versorgten 4 Tassen am Tag sie etwa so gut mit Flüssigkeit wie Wasser.",
+     "Trotzdem ist ein Glas Wasser zuerst ein leichter Gewinn nach 8 Stunden ohne Trinken."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sudan Önce Kahve",
+    "paragraphes": [
+     "Kahve susuz bırakmaz: düzenli kahve içenlerle yapılan bir çalışmada günde 4 fincan, neredeyse su kadar iyi sıvı sağladı.",
+     "Yine de 8 saat içmeden geçen gecenin ardından önce bir bardak su kolay bir kazanç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mm-douche.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Ending With 30 Seconds Cold",
+    "paragraphes": [
+     "In a Dutch trial with 3,000 people, those who ended their hot shower with 30 to 90 seconds of cold took 29 % fewer sick days off work.",
+     "Start with 30 seconds and build up."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Finire con 30 Secondi di Freddo",
+    "paragraphes": [
+     "In uno studio olandese su 3.000 persone, chi finiva la doccia calda con 30-90 secondi di acqua fredda prendeva il 29 % in meno di giorni di malattia.",
+     "Inizia con 30 secondi e aumenta piano."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "30 Másodperc Hideggel Zárni",
+    "paragraphes": [
+     "Egy 3000 fős holland vizsgálatban azok, akik a meleg zuhanyt 30-90 másodperc hideggel zárták, 29 %-kal kevesebb betegszabadságot vettek ki.",
+     "Kezdd 30 másodperccel, és fokozatosan növeld."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Završi sa 30 Sekundi Hladne",
+    "paragraphes": [
+     "U holandskoj studiji sa 3.000 ljudi, oni koji su toplo tuširanje završavali sa 30 do 90 sekundi hladne vode uzimali su 29 % manje bolovanja.",
+     "Počni sa 30 sekundi i postepeno povećavaj."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Final cu 30 de Secunde Rece",
+    "paragraphes": [
+     "Într-un studiu olandez cu 3.000 de oameni, cei care își încheiau dușul cald cu 30-90 de secunde de apă rece și-au luat cu 29 % mai puține zile de concediu medical.",
+     "Începe cu 30 de secunde și crește treptat."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "30 Sekunden Kalt Zum Schluss",
+    "paragraphes": [
+     "In einer niederländischen Studie mit 3.000 Menschen meldeten sich jene, die ihre warme Dusche mit 30 bis 90 Sekunden kalt beendeten, 29 % seltener krank.",
+     "Fang mit 30 Sekunden an und steigere dich."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "30 Saniye Soğukla Bitirmek",
+    "paragraphes": [
+     "3.000 kişiyle yapılan bir Hollanda çalışmasında sıcak duşu 30-90 saniye soğuk suyla bitirenler işe %29 daha az hastalık izni aldı.",
+     "30 saniyeyle başla ve yavaş yavaş artır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mm-escalier.jpg",
+   "cadrage": {
+    "y": 0.7
+   },
+   "en": {
+    "tier": "A",
+    "nom": "A Quick Bodyweight Set",
+    "paragraphes": [
+     "In a 6-week study, three 20-second stair sprints, three times a week, raised fitness by about 5 %.",
+     "Ten squats and ten push-ups before your shower count."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Serie Veloce a Corpo Libero",
+    "paragraphes": [
+     "In uno studio di 6 settimane, tre scatti di 20 secondi sulle scale, tre volte a settimana, hanno aumentato la forma fisica di circa il 5 %.",
+     "Dieci squat e dieci piegamenti prima della doccia contano."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Gyors Saját Testsúlyos Kör",
+    "paragraphes": [
+     "Egy 6 hetes vizsgálatban heti háromszor három 20 másodperces lépcsősprint kb. 5 %-kal javította az állóképességet.",
+     "Tíz guggolás és tíz fekvőtámasz zuhany előtt is számít."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Brza Serija sa Sopstvenom Težinom",
+    "paragraphes": [
+     "U studiji od 6 nedelja, tri sprinta uz stepenice od po 20 sekundi, tri puta nedeljno, podigla su kondiciju za oko 5 %.",
+     "Deset čučnjeva i deset sklekova pre tuširanja se računa."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Serie Rapidă cu Greutatea Corpului",
+    "paragraphes": [
+     "Într-un studiu de 6 săptămâni, trei sprinturi de 20 de secunde pe scări, de trei ori pe săptămână, au crescut forma fizică cu circa 5 %.",
+     "Zece genuflexiuni și zece flotări înainte de duș contează."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Kurzer Satz Mit Eigengewicht",
+    "paragraphes": [
+     "In einer 6-wöchigen Studie steigerten drei 20-Sekunden-Treppensprints, dreimal pro Woche, die Fitness um etwa 5 %.",
+     "Zehn Kniebeugen und zehn Liegestütze vor der Dusche zählen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Kısa Bir Vücut Ağırlığı Seti",
+    "paragraphes": [
+     "6 haftalık bir çalışmada haftada üç kez yapılan üç adet 20 saniyelik merdiven sprinti, kondisyonu yaklaşık %5 artırdı.",
+     "Duştan önce on squat ve on şınav da sayılır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/mm-petitdej.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Protein Breakfast",
+    "paragraphes": [
+     "In a study, a high-protein breakfast cut evening snacking on high-fat foods compared with skipping breakfast.",
+     "I snap my breakfast with the Calyra app: it estimates around 30 g of protein for eggs and yogurt, so I know my morning is covered."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Colazione Proteica",
+    "paragraphes": [
+     "In uno studio, una colazione ricca di proteine ha ridotto gli spuntini serali di cibi grassi rispetto a saltare la colazione.",
+     "Fotografo la colazione con l'app Calyra: stima circa 30 g di proteine per uova e yogurt, così so che la mattina è coperta."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérjedús Reggeli",
+    "paragraphes": [
+     "Egy vizsgálatban a fehérjedús reggeli csökkentette az esti zsíros nassolást ahhoz képest, mint amikor kihagyták a reggelit.",
+     "A reggelimet a Calyra alkalmazással fotózom le: a tojásra és a joghurtra kb. 30 g fehérjét becsül, így tudom, hogy a délelőttöm rendben van."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Proteinski Doručak",
+    "paragraphes": [
+     "U jednoj studiji, doručak bogat proteinima smanjio je večernje grickanje masne hrane u poređenju sa preskakanjem doručka.",
+     "Slikam doručak aplikacijom Calyra: za jaja i jogurt proceni oko 30 g proteina, pa znam da je jutro pokriveno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Un Mic Dejun Proteic",
+    "paragraphes": [
+     "Într-un studiu, un mic dejun bogat în proteine a redus ronțăitul de seară cu alimente grase, față de sărirea micului dejun.",
+     "Îmi fotografiez micul dejun cu aplicația Calyra: estimează cam 30 g de proteine pentru ouă și iaurt, așa știu că dimineața e acoperită."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Eiweißreiches Frühstück",
+    "paragraphes": [
+     "In einer Studie verringerte ein eiweißreiches Frühstück das abendliche Naschen fettreicher Snacks im Vergleich zum ausgelassenen Frühstück.",
+     "Ich fotografiere mein Frühstück mit der Calyra-App: Sie schätzt etwa 30 g Eiweiß für Eier und Joghurt, so weiß ich, dass mein Morgen abgedeckt ist."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Proteinli Bir Kahvaltı",
+    "paragraphes": [
+     "Bir çalışmada proteinli bir kahvaltı, kahvaltıyı atlamaya göre akşamları yağlı atıştırmalıkları azalttı.",
+     "Kahvaltımı Calyra uygulamasıyla fotoğraflarım: yumurta ve yoğurt için yaklaşık 30 g protein tahmin eder, böylece sabahımın tamam olduğunu bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mm-agenda.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "S",
+    "nom": "5 Minutes Planning Your Day",
+    "paragraphes": [
+     "A review of 94 studies found that writing a concrete plan, when and where you'll do something, makes you much more likely to follow through.",
+     "Five minutes at the table with a pen beats an hour of scrolling."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "5 Minuti per Pianificare",
+    "paragraphes": [
+     "Una revisione di 94 studi ha visto che scrivere un piano concreto, quando e dove farai una cosa, rende molto più probabile che tu la faccia davvero.",
+     "Cinque minuti a tavola con una penna battono un'ora di scroll."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "5 Perc Napi Tervezés",
+    "paragraphes": [
+     "94 vizsgálat áttekintése szerint ha konkrét tervet írsz, hogy mikor és hol csinálsz meg valamit, sokkal valószínűbb, hogy tényleg megcsinálod.",
+     "Öt perc az asztalnál egy tollal többet ér egy óra görgetésnél."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "5 Minuta Planiranja Dana",
+    "paragraphes": [
+     "Pregled 94 studije pokazao je da zapisivanje konkretnog plana, kada i gde ćeš nešto uraditi, znatno povećava šanse da to zaista uradiš.",
+     "Pet minuta za stolom sa olovkom bolje je od sata skrolovanja."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "5 Minute de Planificat Ziua",
+    "paragraphes": [
+     "O analiză a 94 de studii a arătat că dacă scrii un plan concret, când și unde vei face ceva, ai mult mai multe șanse să-l duci la capăt.",
+     "Cinci minute la masă cu un pix bat o oră de scroll."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "5 Minuten Tagesplanung",
+    "paragraphes": [
+     "Eine Auswertung von 94 Studien fand, dass ein konkreter schriftlicher Plan, wann und wo du etwas tust, die Chance stark erhöht, es wirklich zu tun.",
+     "Fünf Minuten am Tisch mit einem Stift schlagen eine Stunde Scrollen."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Günü Planlamak İçin 5 Dakika",
+    "paragraphes": [
+     "94 çalışmayı inceleyen bir derleme, bir şeyi ne zaman ve nerede yapacağına dair somut bir plan yazmanın onu gerçekten yapma olasılığını çok artırdığını buldu.",
+     "Masada kalemle beş dakika, bir saatlik kaydırmaktan iyidir."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/mm-lit.jpg": "128fcbb9-e424-4eee-9aab-2d2c8549b62c",
+  "images/banque/mm-rideaux.jpg": "76bf2322-d793-4765-b35c-2730408e82c7",
+  "images/banque/mm-cafe.jpg": "0533b54d-6e5e-4bb1-870f-10754ee7d6ea",
+  "images/banque/mm-douche.jpg": "091b128b-487f-477a-b434-c78d51009bf4",
+  "images/banque/mm-escalier.jpg": "2ba271c7-c367-4881-9b80-d99576ac9f21",
+  "images/banque/mm-petitdej.jpg": "3147bf81-92a5-492b-95c4-61f1eee43176",
+  "images/banque/mm-agenda.jpg": "0cee0d54-9a86-4203-b1fb-d2188025def9"
+ }
+}

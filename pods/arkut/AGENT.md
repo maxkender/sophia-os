@@ -158,6 +158,21 @@ sortie affichée.
    en lettres tamponnées usées), et les posts de **@futureunreleased** (ses
    slides sont en paysage 16:9 : l'atelier ne sait faire que sa bande 4:3 sur
    un fond 9:16).
+   Faits le 15/12 : **ak-021**, le premier de **@futureunreleased** (en
+   paysage), **ak-022** « you create you » (son fond peint recopié par motifs),
+   **ak-023** « can't rush greatness » (sa carte tamponnée refaite). Plus rien
+   n'attend.
+   **@futureunreleased** : ses slides sont des photos en **paysage 16:9**
+   (1920 × 1080 après `npm run source`), plein cadre, sans fond blanc ; ses
+   textes sont des sous-titres de film. Le post porte `"cadre": "16:9"` :
+   le rendu se fait en 1920 × 1080, le tableau Artura plein cadre, le
+   sous-titre à 50 px du bas (`taille` 48 à 50).
+   Un fond peint ou texturé sous son texte : `methode: "texture"` dans
+   `effacer` (INPAINT_SHIFTMAP d'OpenCV, recopie de motifs, sans IA).
+   Sa carte tamponnée en grotesque très étroite : `police: "FiraEtroite"`
+   (Fira Sans Extra Condensed Black, SIL OFL 1.1), `hauteur` (étirement
+   vertical), `usure` (encre usée, grain fixe), `interligne` 1,2 au moins pour
+   les accents.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
    Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un
@@ -175,16 +190,10 @@ sortie affichée.
    `interligne` ; la taille baisse seule quand une langue est plus longue).
    Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
    deux ou trois fois pour un texte bien lisible.
-3. **@futureunreleased, 3e compte modèle (ajouté le 10/12), d'abord** : le
-   14/12, son post de 13 k est 1er de la liste « Posts prouvés à refaire », et
-   49 de ses posts restent à refaire. Aucun n'a été refait, et ses slides n'ont
-   jamais été relevées. Il se refait comme @arkutstudios, à son rang dans la
-   liste (`pods/ROUTINE.md`, précisions du 14/12). Tu relèves ses slides
-   (`npm run veille -- --urls <ses liens de la liste>`), tu décris son format
-   ici et tu ajoutes à l'atelier ce qui manque. On ne continue pas sur
-   @arkutstudios en attendant.
-   « you create you » attend depuis le 12/12 : un post sauté repasse en
-   premier le lendemain, jamais plus d'un jour (`pods/ROUTINE.md` §5.2).
+3. **@futureunreleased, 3e compte modèle (ajouté le 10/12)** : son gabarit
+   paysage est monté depuis le 15/12 (ak-021, voir plus haut). Ses posts se
+   refont à leur rang dans la liste, comme ceux de @arkutstudios et
+   @aleo.g (`pods/ROUTINE.md`, précisions du 14/12).
 4. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 

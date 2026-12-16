@@ -1,0 +1,886 @@
+{
+ "id": "ym-035",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+  "vues": 37700,
+  "publie_le": "2026-09-23",
+  "accroche": "5 food that have lower calories than this salad"
+ },
+ "titre": {
+  "en": "Foods with fewer calories than this salad",
+  "hu": "Ételek, amikben kevesebb kalória van, mint ebben a salátában",
+  "sr": "Hrana s manje kalorija od ove salate",
+  "it": "Cibi con meno calorie di questa insalata",
+  "ro": "Alimente cu mai puține calorii decât salata asta",
+  "pt-BR": "Comidas com menos calorias que essa salada",
+  "tr": "Bu salatadan daha az kalorili yiyecekler"
+ },
+ "legendes": {
+  "en": "“salad” doesn’t always mean light 🥗\n\n#lowcaloriesnacks #caloriedeficit #weightloss #snackideas #healthyhabits",
+  "hu": "a „saláta” nem mindig könnyű 🥗\n\n#alacsonykaloria #kaloriadeficit #fogyas #nasiotletek #egeszsegesszokasok",
+  "sr": "„salata” ne znači uvek lagano 🥗\n\n#niskokalorijsko #kalorijskideficit #mrsavljenje #grickalice #zdravenavike",
+  "it": "«insalata» non vuol dire sempre leggero 🥗\n\n#snackipocalorici #deficitcalorico #dimagrire #ideesnack #abitudinisane",
+  "ro": "„salată” nu înseamnă mereu ușor 🥗\n\n#gustarihipocalorice #deficitcaloric #slabire #ideigustari #obiceiurisanatoase",
+  "pt-BR": "“salada” nem sempre é leve 🥗\n\n#lanchesdebaixacaloria #deficitcalorico #emagrecimento #ideiasdelanche #habitossaudaveis",
+  "tr": "“salata” her zaman hafif demek değil 🥗\n\n#düşükkalori #kaloriaçığı #zayıflama #atıştırmalık #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "rather be x better off alone",
+  "url": "https://www.tiktok.com/music/rather-be-x-better-off-alone-7647790102181153567"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « 5 food that have lower calories than this salad in Tesco » (37,7 k, 23/09/2026), sa salade à 457 kcal et ses 7 produits moins caloriques. Remake SANS IA comme ym-022 : ses photos gardées et floutées (paquets, rayons, enseigne illisibles), ses pastilles repeintes à son rose, l'enseigne retirée, chaque produit nommé sans marque, ses calories et portions gardées ; « 5 food » devient « foods » (elle en montre 7). Sa dernière slide (texte sur son rose uni) gardée et traduite. Slide Calyra en 6e (images/source/7588124463682604310/3.jpg).",
+ "images": {
+  "images/source/7688812772326444310/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 1
+  },
+  "images/source/7688812772326444310/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 2
+  },
+  "images/source/7688812772326444310/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 3
+  },
+  "images/source/7688812772326444310/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 4
+  },
+  "images/source/7688812772326444310/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 5
+  },
+  "images/source/7688812772326444310/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 6
+  },
+  "images/source/7688812772326444310/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 7
+  },
+  "images/source/7688812772326444310/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 8
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  },
+  "images/source/7688812772326444310/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688812772326444310",
+   "slide": 9
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7688812772326444310/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      165,
+      920,
+      900,
+      340
+     ],
+     "taille": 80,
+     "pas": 1.22,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    },
+    {
+     "id": "s",
+     "type": "pastille",
+     "box": [
+      40,
+      250,
+      390,
+      160
+     ],
+     "taille": 80,
+     "pas": 1.2,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "t": "Foods with fewer\ncalories than\nthis salad",
+    "s": "457 kcal"
+   },
+   "hu": {
+    "t": "Ételek, amikben\nkevesebb kalória van,\nmint ebben a salátában",
+    "s": "457 kcal"
+   },
+   "sr": {
+    "t": "Hrana s manje\nkalorija od\nove salate",
+    "s": "457 kcal"
+   },
+   "it": {
+    "t": "Cibi con meno\ncalorie di\nquesta insalata",
+    "s": "457 kcal"
+   },
+   "ro": {
+    "t": "Alimente cu mai\npuține calorii\ndecât salata asta",
+    "s": "457 kcal"
+   },
+   "pt-BR": {
+    "t": "Comidas com menos\ncalorias que\nessa salada",
+    "s": "457 kcal"
+   },
+   "tr": {
+    "t": "Bu salatadan daha\naz kalorili\nyiyecekler",
+    "s": "457 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Christmas chocolate selection box\nwhole pack\n389 kcal"
+   },
+   "hu": {
+    "p": "Karácsonyi csokiválogatás\naz egész csomag\n389 kcal"
+   },
+   "sr": {
+    "p": "Novogodišnji izbor čokolada\ncelo pakovanje\n389 kcal"
+   },
+   "it": {
+    "p": "Selezione di cioccolatini natalizi\ntutta la confezione\n389 kcal"
+   },
+   "ro": {
+    "p": "Selecție de ciocolată de Crăciun\ntot pachetul\n389 kcal"
+   },
+   "pt-BR": {
+    "p": "Kit de chocolates de Natal\no pacote inteiro\n389 kcal"
+   },
+   "tr": {
+    "p": "Yılbaşı çikolata seçkisi\npaketin tamamı\n389 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/3.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Steak pastry bake\n1 bake\n409 kcal"
+   },
+   "hu": {
+    "p": "Marhahúsos táska\n1 db\n409 kcal"
+   },
+   "sr": {
+    "p": "Pita s junetinom\n1 komad\n409 kcal"
+   },
+   "it": {
+    "p": "Sfoglia al manzo\n1 sfoglia\n409 kcal"
+   },
+   "ro": {
+    "p": "Foietaj cu vită\n1 bucată\n409 kcal"
+   },
+   "pt-BR": {
+    "p": "Folhado de carne\n1 unidade\n409 kcal"
+   },
+   "tr": {
+    "p": "Etli milföy\n1 adet\n409 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/4.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Chicken, bacon & stuffing sandwich\n447 kcal"
+   },
+   "hu": {
+    "p": "Csirkés-baconös töltelékes szendvics\n447 kcal"
+   },
+   "sr": {
+    "p": "Sendvič s piletinom, slaninom i filom\n447 kcal"
+   },
+   "it": {
+    "p": "Tramezzino pollo, bacon e ripieno\n447 kcal"
+   },
+   "ro": {
+    "p": "Sandviș cu pui, bacon și umplutură\n447 kcal"
+   },
+   "pt-BR": {
+    "p": "Sanduíche de frango, bacon e recheio\n447 kcal"
+   },
+   "tr": {
+    "p": "Tavuklu, baconlı iç harçlı sandviç\n447 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/5.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Twisted cheese strings\nall 4\n244 kcal"
+   },
+   "hu": {
+    "p": "Csavart sajtrudak\nmind a 4\n244 kcal"
+   },
+   "sr": {
+    "p": "Uvrnuti štapići sira\nsva 4\n244 kcal"
+   },
+   "it": {
+    "p": "Bastoncini di formaggio intrecciati\ntutti e 4\n244 kcal"
+   },
+   "ro": {
+    "p": "Batoane de brânză împletite\ntoate 4\n244 kcal"
+   },
+   "pt-BR": {
+    "p": "Palitos de queijo trançados\nos 4\n244 kcal"
+   },
+   "tr": {
+    "p": "Burgu çubuk peynirler\n4’ü birden\n244 kcal"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check\nmy snacks",
+    "b": "I snap my snack in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a nasikat",
+    "b": "Lefotózom a nasit a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam grickalice",
+    "b": "Slikam grickalicu u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo i miei snack",
+    "b": "Fotografo lo snack con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific gustările",
+    "b": "Îmi fotografiez gustarea în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meus lanchinhos",
+    "b": "Tiro foto do lanchinho no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Atıştırmalıklarımı böyle kontrol ediyorum",
+    "b": "Atıştırmalığımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/6.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Deep dish pepperoni pizza\n1 pizza\n433 kcal"
+   },
+   "hu": {
+    "p": "Vastag tésztás szalámis pizza\n1 pizza\n433 kcal"
+   },
+   "sr": {
+    "p": "Pica s debelim testom i pepperonijem\n1 pica\n433 kcal"
+   },
+   "it": {
+    "p": "Pizza alta al salamino\n1 pizza\n433 kcal"
+   },
+   "ro": {
+    "p": "Pizza pufoasă cu pepperoni\n1 pizza\n433 kcal"
+   },
+   "pt-BR": {
+    "p": "Pizza de massa grossa de pepperoni\n1 pizza\n433 kcal"
+   },
+   "tr": {
+    "p": "Kalın hamurlu sucuklu pizza\n1 pizza\n433 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/7.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Chicken satay lunch box\n434 kcal"
+   },
+   "hu": {
+    "p": "Szatés csirkés ebéddoboz\n434 kcal"
+   },
+   "sr": {
+    "p": "Obrok s piletinom u satej sosu\n434 kcal"
+   },
+   "it": {
+    "p": "Pranzo pollo satay\n434 kcal"
+   },
+   "ro": {
+    "p": "Prânz cu pui satay\n434 kcal"
+   },
+   "pt-BR": {
+    "p": "Marmita de frango satay\n434 kcal"
+   },
+   "tr": {
+    "p": "Satay soslu tavuk öğle yemeği\n434 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/8.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      415,
+      1032,
+      315,
+      182
+     ],
+     "taille": 54,
+     "pas": 1.25,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Mini cheeses\nall 6\n354 kcal"
+   },
+   "hu": {
+    "p": "Mini sajtok\nmind a 6\n354 kcal"
+   },
+   "sr": {
+    "p": "Mini sirevi\nsvih 6\n354 kcal"
+   },
+   "it": {
+    "p": "Formaggini\ntutti e 6\n354 kcal"
+   },
+   "ro": {
+    "p": "Mini brânzeturi\ntoate 6\n354 kcal"
+   },
+   "pt-BR": {
+    "p": "Mini queijos\nos 6\n354 kcal"
+   },
+   "tr": {
+    "p": "Mini peynirler\n6’sı birden\n354 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688812772326444310/9.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "couleur": "#FDB4C7",
+     "box": [
+      40,
+      420,
+      1000,
+      500
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "sansFond": true,
+     "bloc": true,
+     "box": [
+      60,
+      440,
+      960,
+      460
+     ],
+     "taille": 52,
+     "pas": 1.3,
+     "largeur": 940
+    }
+   ],
+   "en": {
+    "t": "I’m not saying don’t eat the salad. I’m saying don’t assume ‘salad’ automatically means lower calorie. Check what’s actually in it."
+   },
+   "hu": {
+    "t": "Nem azt mondom, hogy ne edd\nmeg a salátát. Azt mondom,\nne hidd, hogy a „saláta”\nautomatikusan kevesebb\nkalóriát jelent. Nézd meg,\nmi van benne."
+   },
+   "sr": {
+    "t": "Ne kažem da ne jedeš salatu. Kažem da ne pretpostavljaš da „salata” automatski znači manje kalorija. Proveri šta je zaista u njoj."
+   },
+   "it": {
+    "t": "Non dico di non mangiare l’insalata. Dico di non dare per scontato che «insalata» voglia dire meno calorie. Controlla cosa c’è dentro."
+   },
+   "ro": {
+    "t": "Nu spun să nu mănânci salata. Spun să nu presupui că „salată” înseamnă automat mai puține calorii. Verifică ce conține de fapt."
+   },
+   "pt-BR": {
+    "t": "Não tô dizendo pra não comer a salada. Tô dizendo pra não achar que “salada” quer dizer menos calorias. Confira o que tem nela."
+   },
+   "tr": {
+    "t": "Salatayı yeme demiyorum. “Salata” otomatik olarak daha az kalori demek sanma diyorum. İçinde gerçekte ne olduğuna bak."
+   }
+  }
+ ]
+}

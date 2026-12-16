@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-11",
+ "maj": "2026-12-16",
  "podz": {
   "originaux_adhd": [
    {
@@ -112,6 +112,14 @@
     "application": "calyra",
     "maj": "2026-12-01",
     "texte": "The Calyra slide is the 4-meal grid in the middle of the list (its image: his meals and the real app screen). Make it one more glow-up tip in his voice: \"eat healthy and track your carbs\", snap your plate and the app estimates the carbs, protein and fat. Short and casual like his other tips, never a guaranteed result."
+   }
+  ],
+  "remakes_typisktadhd": [
+   {
+    "label": "typiskt_art",
+    "application": "artura",
+    "maj": "2026-12-15",
+    "texte": "The Artura slide REPLACES the model's last slide (the blue ad slide: \"Om du vill veta mer\", a website or e-book), at the same place and in the same style: its blue background, an underlined white title, white text, the little cartoon character copied from that slide, and the Artura logo instead of the book. The message, in first person, short and honest: \"learning about art helped me reduce my anxiety\" (the ADHD list itself stays the model's). Title like \"What helped me\", then: \"learning about art helped me reduce my anxiety. i use the Artura app: one painting and its story a day, a few minutes, and my head calms down.\" Name Artura only there, with the word for \"app\" in the language. A testimony, never a promise or a treatment: no cure, no therapy, no doctor, no study, no download, no link, no price, no other app named."
    }
   ]
  }

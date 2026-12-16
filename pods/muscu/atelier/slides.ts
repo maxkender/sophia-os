@@ -68,6 +68,10 @@ export type Bloc = {
   ajuste?: number;
   /** Son ombre dure (ses titres sur photo) : le texte redessiné en noir, décalé de [dx, dy] px, sous ses lettres ; un 3e nombre la rend translucide (opacité du noir, ex. 0.38 : son fond assombri). */
   ombreDure?: [number, number] | [number, number, number];
+  /** L'espace entre ses mots, en part de celle de la police (ses titres serrés : 0,4). */
+  espace?: number;
+  /** Ses lignes étirées en largeur (sa couverture) : une ligne plus étroite que ce nombre de px est étirée horizontalement jusqu'à lui (×1,25 au plus), autour de son centre. */
+  etireA?: number;
   /** Son contour noir autour des lettres (ses titres blancs sur photo), en px d'épaisseur. */
   contour?: number;
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
@@ -205,14 +209,16 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   }
   const pas = taille * (b.interligne ?? 1.1);
   const cx = b.x ?? L / 2;
-  const espace = ctx.measureText(" ").width;
+  const espace = ctx.measureText(" ").width * (b.espace ?? 1);
   const ombre = b.ombre ?? b.couleur === "noir";
   ls.forEach((l, i) => {
     const y = (b.ys ? (b.ys[langue] ?? b.y) : b.y + dy) + i * pas;
-    const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
+    const w = l.reduce((a, m) => a + ctx.measureText(m.t).width, 0) + espace * (l.length - 1);
     let x = b.aligne === "gauche" ? cx : cx - w / 2;
+    const sx = b.etireA && w < b.etireA ? Math.min(b.etireA / w, 1.25) : 1;
     for (const m of l) {
       ctx.save();
+      if (sx !== 1) ctx.transform(sx, 0, 0, 1, cx * (1 - sx), 0);
       if (ombre) {
         ctx.shadowColor = "rgba(70,55,35,0.55)";
         ctx.shadowBlur = taille * 0.04;

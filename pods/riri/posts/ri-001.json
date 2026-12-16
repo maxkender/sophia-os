@@ -1,0 +1,853 @@
+{
+ "id": "ri-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+  "vues": 410900,
+  "publie_le": "2025-07-05",
+  "accroche": "Want to gain weight healthy? i got you !!"
+ },
+ "titre": {
+  "en": "Want to gain weight healthy? i got you !!",
+  "hu": "Egészségesen híznál? segítek !!",
+  "tr": "Sağlıklı kilo almak mı istiyorsun? al sana !!",
+  "sr": "Želiš da se ugojiš zdravo? tu sam !!",
+  "it": "Vuoi prendere peso in modo sano? ci penso io !!",
+  "pt-BR": "Quer ganhar peso com saúde? deixa comigo !!",
+  "pl": "Chcesz zdrowo przytyć? mam coś dla ciebie !!"
+ },
+ "legendes": {
+  "en": "healthy weight gain, the easy way 🍌🥜 #weightgain #healthyweightgain #glowup #smoothie #fyp",
+  "hu": "egészséges hízás, egyszerűen 🍌🥜 #hízás #egészséges #glowup #turmix #fyp",
+  "tr": "sağlıklı kilo almanın kolay yolu 🍌🥜 #kiloalmak #sağlıklıbeslenme #glowup #smoothie #keşfet",
+  "sr": "zdravo gojenje, na lak način 🍌🥜 #gojenje #zdravaishrana #glowup #smuti #fyp",
+  "it": "prendere peso in modo sano, facile 🍌🥜 #prenderepeso #alimentazionesana #glowup #frullati #perte",
+  "pt-BR": "ganhar peso com saúde, do jeito fácil 🍌🥜 #ganhodepeso #alimentacaosaudavel #glowup #smoothie #fyp",
+  "pl": "zdrowe przytycie, po prostu 🍌🥜 #przytycie #zdroweodżywianie #glowup #smoothie #dlaciebie"
+ },
+ "musique": {
+  "titre": "888",
+  "url": "https://www.tiktok.com/music/888-7275272688648588034"
+ },
+ "notes": "Pilote (16/12). Son « Want to gain weight healthy? i got you !! » (411 k) : sa couverture, sa liste « Food that will make you gain weight », puis LA slide Calyra ajoutée au milieu (son titre serif « How i make sure i eat enough », une vraie photo de la banque, la vraie carte Calyra, protéines entourées), puis ses cinq smoothies (ses cliparts gardés au pixel près). Son pseudo « ♡ ririlvrx ♡ » effacé partout.",
+ "images": {
+  "images/source/7523703451151371542/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 1
+  },
+  "images/source/7523703451151371542/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 2
+  },
+  "images/source/7523703451151371542/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 3
+  },
+  "images/source/7523703451151371542/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 4
+  },
+  "images/source/7523703451151371542/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 5
+  },
+  "images/source/7523703451151371542/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 6
+  },
+  "images/source/7523703451151371542/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ririlvrx/photo/7523703451151371542",
+   "slide": 7
+  },
+  "images/banque/steak-oeuf-avocat.jpg": {
+   "source": "banque de l'OS (photo réelle, steak, œufs et avocat)",
+   "banque": "2c30253f-dd40-4afc-bf67-df6e191ed61e"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7523703451151371542/1.jpg",
+   "effacer": [
+    [
+     365,
+     826,
+     350,
+     48
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 82,
+     "pas": 88,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 980,
+     "base": 1025,
+     "ancre": "bas",
+     "min": 600,
+     "max": 1500,
+     "zone": [
+      60,
+      868,
+      960,
+      190
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want to gain weight\nhealthy? i got you !!"
+   },
+   "hu": {
+    "titre": "Egészségesen\nhíznál? segítek !!"
+   },
+   "tr": {
+    "titre": "Sağlıklı kilo almak mı\nistiyorsun? al sana !!"
+   },
+   "sr": {
+    "titre": "Želiš da se ugojiš\nzdravo? tu sam !!"
+   },
+   "it": {
+    "titre": "Vuoi prendere peso\nin modo sano?\nci penso io !!"
+   },
+   "pt-BR": {
+    "titre": "Quer ganhar peso\ncom saúde?\ndeixa comigo !!"
+   },
+   "pl": {
+    "titre": "Chcesz zdrowo przytyć?\nmam coś dla ciebie !!"
+   }
+  },
+  {
+   "image": "images/source/7523703451151371542/2.jpg",
+   "effacer": [
+    [
+     365,
+     145,
+     350,
+     50
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 74,
+     "pas": 78,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 274,
+     "ancre": "haut",
+     "min": 150,
+     "max": 490,
+     "zone": [
+      60,
+      205,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "liste",
+     "taille": 72,
+     "pas": 81.5,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 576,
+     "ancre": "haut",
+     "min": 480,
+     "max": 1820,
+     "zone": [
+      60,
+      505,
+      960,
+      1080
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Food that will make\nyou gain weight",
+    "liste": "- Avocado\n- Eggs\n- Milk\n- Chicken\n- bananas\n- dark chocolate\n- Yogurt\n- cheese\n- white bread\n- salmon\n- tofu\n- olive oil\n- potatoes"
+   },
+   "hu": {
+    "titre": "Ételek, amelyektől\nhízni fogsz",
+    "liste": "- Avokádó\n- Tojás\n- Tej\n- Csirke\n- banán\n- étcsokoládé\n- Joghurt\n- sajt\n- fehér kenyér\n- lazac\n- tofu\n- olívaolaj\n- burgonya"
+   },
+   "tr": {
+    "titre": "Kilo aldıracak\nyiyecekler",
+    "liste": "- Avokado\n- Yumurta\n- Süt\n- Tavuk\n- muz\n- bitter çikolata\n- Yoğurt\n- peynir\n- beyaz ekmek\n- somon\n- tofu\n- zeytinyağı\n- patates"
+   },
+   "sr": {
+    "titre": "Hrana od koje\nćeš se ugojiti",
+    "liste": "- Avokado\n- Jaja\n- Mleko\n- Piletina\n- banane\n- crna čokolada\n- Jogurt\n- sir\n- beli hleb\n- losos\n- tofu\n- maslinovo ulje\n- krompir"
+   },
+   "it": {
+    "titre": "Cibi che ti fanno\nprendere peso",
+    "liste": "- Avocado\n- Uova\n- Latte\n- Pollo\n- banane\n- cioccolato fondente\n- Yogurt\n- formaggio\n- pane bianco\n- salmone\n- tofu\n- olio d’oliva\n- patate"
+   },
+   "pt-BR": {
+    "titre": "Alimentos que vão\nte fazer ganhar peso",
+    "liste": "- Abacate\n- Ovos\n- Leite\n- Frango\n- bananas\n- chocolate amargo\n- Iogurte\n- queijo\n- pão branco\n- salmão\n- tofu\n- azeite\n- batatas"
+   },
+   "pl": {
+    "titre": "Jedzenie, po którym\nprzytyjesz",
+    "liste": "- Awokado\n- Jajka\n- Mleko\n- Kurczak\n- banany\n- gorzka czekolada\n- Jogurt\n- ser\n- biały chleb\n- łosoś\n- tofu\n- oliwa z oliwek\n- ziemniaki"
+   }
+  },
+  {
+   "image": "blanc",
+   "app": true,
+   "photos": [
+    {
+     "src": "images/banque/steak-oeuf-avocat.jpg",
+     "cadre": [
+      290,
+      420,
+      500,
+      560
+     ],
+     "recadrage": [
+      0,
+      250,
+      756,
+      847
+     ],
+     "rayon": 34
+    }
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 400,
+     "zone": [
+      60,
+      190,
+      960,
+      10
+     ]
+    },
+    {
+     "id": "phrase",
+     "taille": 66,
+     "pas": 77,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 900,
+     "base": 1480,
+     "ancre": "haut",
+     "min": 1400,
+     "max": 1800,
+     "zone": [
+      60,
+      1410,
+      960,
+      10
+     ]
+    }
+   ],
+   "calyra": {
+    "x": 210,
+    "y": 905,
+    "largeur": 660,
+    "colonne": "proteines",
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "tr": {
+      "calories": "Kalori",
+      "proteines": "Protein",
+      "lipides": "Yağ",
+      "glucides": "Karbonhidrat"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "pl": {
+      "calories": "Kalorie",
+      "proteines": "Białko",
+      "lipides": "Tłuszcze",
+      "glucides": "Węglowodany"
+     }
+    }
+   },
+   "en": {
+    "titre": "How i make sure\ni eat enough",
+    "phrase": "i snap my plate and the Calyra app estimates the calories and protein"
+   },
+   "hu": {
+    "titre": "Így figyelek rá,\nhogy eleget egyek",
+    "phrase": "lefotózom a tányérom, és a Calyra alkalmazás megbecsüli a kalóriát és a fehérjét"
+   },
+   "tr": {
+    "titre": "Yeterince yediğimden\nböyle emin oluyorum",
+    "phrase": "tabağımın fotoğrafını çekiyorum, Calyra uygulaması kaloriyi ve proteini tahmin ediyor"
+   },
+   "sr": {
+    "titre": "Ovako znam da\njedem dovoljno",
+    "phrase": "slikam tanjir, a aplikacija Calyra procenjuje kalorije i proteine"
+   },
+   "it": {
+    "titre": "Così so che\nmangio abbastanza",
+    "phrase": "fotografo il piatto e l’app Calyra stima calorie e proteine"
+   },
+   "pt-BR": {
+    "titre": "Assim eu sei que\ncomo o suficiente",
+    "phrase": "tiro foto do prato e o app Calyra estima as calorias e a proteína"
+   },
+   "pl": {
+    "titre": "Tak sprawdzam, czy\njem wystarczająco",
+    "phrase": "robię zdjęcie talerza, a aplikacja Calyra szacuje kalorie i białko"
+   }
+  },
+  {
+   "image": "images/source/7523703451151371542/3.jpg",
+   "effacer": [
+    [
+     365,
+     145,
+     350,
+     50
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 814,
+     "zone": [
+      60,
+      195,
+      960,
+      165
+     ]
+    },
+    {
+     "id": "sous_titre",
+     "taille": 74,
+     "pas": 79,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 945,
+     "ancre": "haut",
+     "min": 844,
+     "max": 1223.87,
+     "zone": [
+      60,
+      864,
+      960,
+      359
+     ]
+    },
+    {
+     "id": "ingredients",
+     "taille": 81,
+     "pas": 89.5,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 1323,
+     "ancre": "haut",
+     "min": 1233.87,
+     "max": 1830,
+     "zone": [
+      60,
+      1238,
+      960,
+      581
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Weight gain\nsmoothies",
+    "sous_titre": "Banana- Peanut\nbutter smoothie",
+    "ingredients": "Banana\nPeanut butter\nmilk"
+   },
+   "hu": {
+    "titre": "Turmixok\nhízáshoz",
+    "sous_titre": "Banán-mogyoróvajas\nturmix",
+    "ingredients": "Banán\nMogyoróvaj\ntej"
+   },
+   "tr": {
+    "titre": "Kilo aldıran\nsmoothieler",
+    "sous_titre": "Muzlu fıstık\nezmeli smoothie",
+    "ingredients": "Muz\nFıstık ezmesi\nsüt"
+   },
+   "sr": {
+    "titre": "Smutiji za\ngojenje",
+    "sous_titre": "Smuti od banane i\nputera od kikirikija",
+    "ingredients": "Banana\nPuter od kikirikija\nmleko"
+   },
+   "it": {
+    "titre": "Frullati per\nprendere peso",
+    "sous_titre": "Frullato banana e\nburro di arachidi",
+    "ingredients": "Banana\nBurro di arachidi\nlatte"
+   },
+   "pt-BR": {
+    "titre": "Smoothies para\nganhar peso",
+    "sous_titre": "Smoothie de banana com\npasta de amendoim",
+    "ingredients": "Banana\nPasta de amendoim\nleite"
+   },
+   "pl": {
+    "titre": "Smoothie na\nprzytycie",
+    "sous_titre": "Smoothie z bananem\ni masłem orzechowym",
+    "ingredients": "Banan\nMasło orzechowe\nmleko"
+   }
+  },
+  {
+   "image": "images/source/7523703451151371542/4.jpg",
+   "effacer": [
+    [
+     365,
+     145,
+     350,
+     50
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 804,
+     "zone": [
+      60,
+      195,
+      960,
+      165
+     ]
+    },
+    {
+     "id": "sous_titre",
+     "taille": 74,
+     "pas": 79,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 945,
+     "ancre": "haut",
+     "min": 834,
+     "max": 1105.33,
+     "zone": [
+      60,
+      854,
+      960,
+      249
+     ]
+    },
+    {
+     "id": "ingredients",
+     "taille": 79,
+     "pas": 87.5,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 1203,
+     "ancre": "haut",
+     "min": 1115.33,
+     "max": 1830,
+     "zone": [
+      60,
+      1120,
+      960,
+      699
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Weight gain\nsmoothies",
+    "sous_titre": "Chocolate- Peanut\nbutter smoothie",
+    "ingredients": "Milk\nHoney\nCocoa powder\nChocolate protein bar\npeanut butter"
+   },
+   "hu": {
+    "titre": "Turmixok\nhízáshoz",
+    "sous_titre": "Csokis-mogyoróvajas\nturmix",
+    "ingredients": "Tej\nMéz\nKakaópor\nCsokis fehérjeszelet\nmogyoróvaj"
+   },
+   "tr": {
+    "titre": "Kilo aldıran\nsmoothieler",
+    "sous_titre": "Çikolatalı fıstık\nezmeli smoothie",
+    "ingredients": "Süt\nBal\nKakao tozu\nÇikolatalı protein bar\nfıstık ezmesi"
+   },
+   "sr": {
+    "titre": "Smutiji za\ngojenje",
+    "sous_titre": "Smuti od čokolade i\nputera od kikirikija",
+    "ingredients": "Mleko\nMed\nKakao prah\nProteinska pločica\nputer od kikirikija"
+   },
+   "it": {
+    "titre": "Frullati per\nprendere peso",
+    "sous_titre": "Frullato cioccolato e\nburro di arachidi",
+    "ingredients": "Latte\nMiele\nCacao in polvere\nBarretta proteica\nburro di arachidi"
+   },
+   "pt-BR": {
+    "titre": "Smoothies para\nganhar peso",
+    "sous_titre": "Smoothie de chocolate\ncom pasta de amendoim",
+    "ingredients": "Leite\nMel\nCacau em pó\nBarrinha de proteína\npasta de amendoim"
+   },
+   "pl": {
+    "titre": "Smoothie na\nprzytycie",
+    "sous_titre": "Smoothie z czekoladą\ni masłem orzechowym",
+    "ingredients": "Mleko\nMiód\nKakao\nBaton proteinowy\nmasło orzechowe"
+   }
+  },
+  {
+   "image": "images/source/7523703451151371542/5.jpg",
+   "effacer": [
+    [
+     365,
+     145,
+     350,
+     50
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 799,
+     "zone": [
+      60,
+      195,
+      960,
+      165
+     ]
+    },
+    {
+     "id": "sous_titre",
+     "taille": 82,
+     "pas": 89,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 990,
+     "ancre": "haut",
+     "min": 829,
+     "max": 1129.49,
+     "zone": [
+      60,
+      849,
+      960,
+      284
+     ]
+    },
+    {
+     "id": "ingredients",
+     "taille": 87,
+     "pas": 99,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 1233,
+     "ancre": "haut",
+     "min": 1139.49,
+     "max": 1830,
+     "zone": [
+      60,
+      1144,
+      960,
+      675
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Weight gain\nsmoothies",
+    "sous_titre": "Avocado smoothie",
+    "ingredients": "Greek yogurt\nAvocado\nChia seeds\nCoconut oil"
+   },
+   "hu": {
+    "titre": "Turmixok\nhízáshoz",
+    "sous_titre": "Avokádós turmix",
+    "ingredients": "Görög joghurt\nAvokádó\nChia mag\nKókuszolaj"
+   },
+   "tr": {
+    "titre": "Kilo aldıran\nsmoothieler",
+    "sous_titre": "Avokadolu smoothie",
+    "ingredients": "Süzme yoğurt\nAvokado\nChia tohumu\nHindistan cevizi yağı"
+   },
+   "sr": {
+    "titre": "Smutiji za\ngojenje",
+    "sous_titre": "Smuti od avokada",
+    "ingredients": "Grčki jogurt\nAvokado\nČija semenke\nKokosovo ulje"
+   },
+   "it": {
+    "titre": "Frullati per\nprendere peso",
+    "sous_titre": "Frullato all’avocado",
+    "ingredients": "Yogurt greco\nAvocado\nSemi di chia\nOlio di cocco"
+   },
+   "pt-BR": {
+    "titre": "Smoothies para\nganhar peso",
+    "sous_titre": "Smoothie de abacate",
+    "ingredients": "Iogurte grego\nAbacate\nSementes de chia\nÓleo de coco"
+   },
+   "pl": {
+    "titre": "Smoothie na\nprzytycie",
+    "sous_titre": "Smoothie z awokado",
+    "ingredients": "Jogurt grecki\nAwokado\nNasiona chia\nOlej kokosowy"
+   }
+  },
+  {
+   "image": "images/source/7523703451151371542/6.jpg",
+   "effacer": [
+    [
+     365,
+     145,
+     350,
+     50
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 830,
+     "zone": [
+      60,
+      195,
+      960,
+      165
+     ]
+    },
+    {
+     "id": "sous_titre",
+     "taille": 80,
+     "pas": 89,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 945,
+     "ancre": "haut",
+     "min": 860,
+     "max": 1214.06,
+     "zone": [
+      60,
+      880,
+      960,
+      331
+     ]
+    },
+    {
+     "id": "ingredients",
+     "taille": 78,
+     "pas": 86,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 1311,
+     "ancre": "haut",
+     "min": 1224.06,
+     "max": 1830,
+     "zone": [
+      60,
+      1229,
+      960,
+      590
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Weight gain\nsmoothies",
+    "sous_titre": "Strawberry cream\nsmoothie",
+    "ingredients": "Strawberry\nCashew nuts\nFresh cream"
+   },
+   "hu": {
+    "titre": "Turmixok\nhízáshoz",
+    "sous_titre": "Epres-tejszínes\nturmix",
+    "ingredients": "Eper\nKesudió\nTejszín"
+   },
+   "tr": {
+    "titre": "Kilo aldıran\nsmoothieler",
+    "sous_titre": "Çilekli kremalı\nsmoothie",
+    "ingredients": "Çilek\nKaju\nKrema"
+   },
+   "sr": {
+    "titre": "Smutiji za\ngojenje",
+    "sous_titre": "Smuti od jagoda\ni pavlake",
+    "ingredients": "Jagode\nIndijski orah\nSlatka pavlaka"
+   },
+   "it": {
+    "titre": "Frullati per\nprendere peso",
+    "sous_titre": "Frullato fragole\ne panna",
+    "ingredients": "Fragole\nAnacardi\nPanna fresca"
+   },
+   "pt-BR": {
+    "titre": "Smoothies para\nganhar peso",
+    "sous_titre": "Smoothie de morango\ncom creme",
+    "ingredients": "Morango\nCastanha de caju\nCreme de leite"
+   },
+   "pl": {
+    "titre": "Smoothie na\nprzytycie",
+    "sous_titre": "Smoothie truskawkowe\nze śmietanką",
+    "ingredients": "Truskawki\nNerkowce\nŚmietanka"
+   }
+  },
+  {
+   "image": "images/source/7523703451151371542/7.jpg",
+   "effacer": [
+    [
+     365,
+     145,
+     350,
+     50
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "titre",
+     "taille": 80,
+     "pas": 87,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 260,
+     "ancre": "haut",
+     "min": 150,
+     "max": 832,
+     "zone": [
+      60,
+      195,
+      960,
+      165
+     ]
+    },
+    {
+     "id": "sous_titre",
+     "taille": 82,
+     "pas": 89,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 990,
+     "ancre": "haut",
+     "min": 862,
+     "max": 1165.22,
+     "zone": [
+      60,
+      882,
+      960,
+      286
+     ]
+    },
+    {
+     "id": "ingredients",
+     "taille": 86,
+     "pas": 97,
+     "couleur": "#030303",
+     "cx": 540,
+     "largeur": 940,
+     "base": 1268,
+     "ancre": "haut",
+     "min": 1175.22,
+     "max": 1830,
+     "zone": [
+      60,
+      1180,
+      960,
+      639
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Weight gain\nsmoothies",
+    "sous_titre": "Walnut smoothie",
+    "ingredients": "Walnuts\nApple\nBanana\nMilk"
+   },
+   "hu": {
+    "titre": "Turmixok\nhízáshoz",
+    "sous_titre": "Diós turmix",
+    "ingredients": "Dió\nAlma\nBanán\nTej"
+   },
+   "tr": {
+    "titre": "Kilo aldıran\nsmoothieler",
+    "sous_titre": "Cevizli smoothie",
+    "ingredients": "Ceviz\nElma\nMuz\nSüt"
+   },
+   "sr": {
+    "titre": "Smutiji za\ngojenje",
+    "sous_titre": "Smuti od oraha",
+    "ingredients": "Orasi\nJabuka\nBanana\nMleko"
+   },
+   "it": {
+    "titre": "Frullati per\nprendere peso",
+    "sous_titre": "Frullato alle noci",
+    "ingredients": "Noci\nMela\nBanana\nLatte"
+   },
+   "pt-BR": {
+    "titre": "Smoothies para\nganhar peso",
+    "sous_titre": "Smoothie de nozes",
+    "ingredients": "Nozes\nMaçã\nBanana\nLeite"
+   },
+   "pl": {
+    "titre": "Smoothie na\nprzytycie",
+    "sous_titre": "Smoothie z orzechami",
+    "ingredients": "Orzechy włoskie\nJabłko\nBanan\nMleko"
+   }
+  }
+ ]
+}

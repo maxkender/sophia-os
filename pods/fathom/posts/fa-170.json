@@ -1,0 +1,228 @@
+{
+ "id": "fa-170",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7669380819382717718",
+  "vues": 1300000
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In A Month!"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In A Month! #learning #learnontiktok #goviral"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
+ },
+ "notes": "cta C, Sophia en 3e étape ; « Learn To Negotiate » : vidéo animée de Productivity Game (« Never Split The Difference ») à la place de celle de WIRED, dont la miniature montre un tiers (« 10/10 Skills You Can Learn In A Month! », 1,3 M vues, 02/08). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN",
+     "LEARN IN",
+     [
+      {
+       "t": "A MONTH",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     [
+      {
+       "t": "NEGOTIATE",
+       "couleur": "#d4161c"
+      }
+     ]
+    ],
+    "sous": [
+     "3 hours a day",
+     "for a month — 90 hours."
+    ],
+    "video": {
+     "id": "QIRk382yJm4",
+     "titre": "How to Negotiate: NEVER SPLIT THE DIFFERENCE by Chris Voss | Core Message",
+     "chaine": "Productivity Game",
+     "vues": "1.8M views",
+     "date": "8 years ago",
+     "duree": "7:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nI7YeF9MWZxiZviyrtSIu5ecxPF1p3GrHlmmlZ2RAOaA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     [
+      {
+       "t": "VISUALISE",
+       "couleur": "#d4161c"
+      }
+     ],
+     [
+      {
+       "t": "A MENTAL "
+      },
+      {
+       "t": "ABACUS",
+       "couleur": "#d4161c"
+      }
+     ]
+    ],
+    "sous": [
+     "2 hours a day",
+     "for a month — 60 hours."
+    ],
+    "video": {
+     "id": "cZZ4feDHYLI",
+     "titre": "How to Calculate Extremely FAST (In Your Head!)",
+     "chaine": "Mr. Beano",
+     "vues": "278K views",
+     "date": "11 months ago",
+     "duree": "9:04",
+     "avatar": "https://yt3.ggpht.com/2uU7aCZawVSkFT3ZfXo8M8mtlYf8-MHDXxtpI-gWU4Ea65YgUgRNdavQ8KMrFI15Hqs1V1YV=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "A BIT OF",
+       "couleur": "#c9a227"
+      }
+     ],
+     [
+      {
+       "t": "EVERYTHING",
+       "couleur": "#c9a227"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO READ",
+     [
+      {
+       "t": "FINANCIAL",
+       "couleur": "#c9a227"
+      }
+     ],
+     "STATEMENTS"
+    ],
+    "sous": [
+     "2 hours a day",
+     "for a month — 60 hours."
+    ],
+    "video": {
+     "id": "Fi1wkUczuyk",
+     "titre": "FINANCIAL STATEMENTS: all the basics in 8 MINS!",
+     "chaine": "Accounting Stuff",
+     "vues": "1.6M views",
+     "date": "4 years ago",
+     "duree": "9:06",
+     "avatar": "https://yt3.ggpht.com/cUf1lQq_tQ6vcI8y9Es6FvGg85sN0novGefe2hgOGukJ3WvNrXXaqR7GgKDLP9pEDgz0Wz5g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "PERFECT ",
+       "couleur": "#7a3fc9"
+      },
+      {
+       "t": "PITCH",
+       "couleur": "#1f4fc4"
+      }
+     ]
+    ],
+    "sous": [
+     "4 hours a day",
+     "for a month — 120 hours."
+    ],
+    "video": {
+     "id": "GCu97AQMtJI",
+     "titre": "Perfect Pitch Training | Imprint Notes In Your Brain | Absolute Pitch",
+     "chaine": "Jacobs Vocal Academy",
+     "vues": "411K views",
+     "date": "6 years ago",
+     "duree": "6:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOb1HRv-w9pCi1nFxCt_MoDApuS6o1ztQuPEWdI5v9Og=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ARGUE",
+       "couleur": "#d4161c"
+      }
+     ],
+     [
+      {
+       "t": "LIKE A "
+      },
+      {
+       "t": "LAWYER",
+       "couleur": "#c9a227"
+      }
+     ]
+    ],
+    "sous": [
+     "2 hours a day",
+     "for a month — 60 hours."
+    ],
+    "video": {
+     "id": "ZWS_7BqKb7A",
+     "titre": "How to Argue Like a Lawyer (and WIN) with 4-Step Formula",
+     "chaine": "Matthew Harris Law, PLLC",
+     "vues": "1.6M views",
+     "date": "3 years ago",
+     "duree": "6:37",
+     "avatar": "https://yt3.ggpht.com/kQ-ZC88eKUQZ4YE7m0oNsQhuHb9OvYmZYyC3vjQJq9sT6RWlQJRYxW3YsMp6BMn6bprLg9wXcQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

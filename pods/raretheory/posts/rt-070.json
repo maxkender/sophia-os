@@ -10,10 +10,26 @@
     "accroche": "How to become the best public speaker you know (speak. more.)"
   },
   "titre": {
-    "en": "how to become the best public speaker you know"
+    "en": "how to become the best public speaker you know",
+    "fr": "comment devenir le meilleur orateur que tu connaisses",
+    "it": "Come diventare il miglior oratore che conosci",
+    "pl": "Jak zostać najlepszym mówcą, jakiego znasz",
+    "pt-BR": "como se tornar o melhor orador que você conhece",
+    "ro": "cum să devii cel mai bun orator pe care îl cunoști",
+    "cs": "jak se stát nejlepším řečníkem, kterého znáš",
+    "tr": "Tanıdığın En İyi Hatip Nasıl Olunur",
+    "el": "Πώς να γίνεις ο καλύτερος ομιλητής που ξέρεις"
   },
   "legendes": {
-    "en": "good speakers aren't born, they practice. here's what the brain is doing and how to train it.\n\nsave this and try one of these this week.\n\n#publicspeaking #communication #neuroscience #confidence #studytok"
+    "en": "good speakers aren't born, they practice. here's what the brain is doing and how to train it.\n\nsave this and try one of these this week.\n\n#publicspeaking #communication #neuroscience #confidence #studytok",
+    "fr": "Les bons orateurs ne naissent pas comme ça, ils s'entraînent. Voici ce que fait le cerveau et comment l'entraîner.\n\nEnregistre ça et essaie l'un de ces conseils cette semaine.\n\n#paroleenpublic #communication #neurosciences #confiance #studytok",
+    "it": "Chi parla bene non è nato così, si allena. Ecco cosa fa il cervello e come allenarlo.\n\nSalvalo e prova una di queste idee questa settimana.\n\n#parlareinpubblico #comunicazione #neuroscienze #sicurezza #studytok",
+    "pl": "Dobrych mówców nie rodzi się z talentem, oni ćwiczą. Oto, co robi mózg i jak go trenować.\n\nZapisz to i wypróbuj jedną z tych rzeczy w tym tygodniu.\n\n#wystapieniapubliczne #komunikacja #neuronauka #pewnoscsiebie #studytok",
+    "pt-BR": "bons oradores não nascem prontos, eles praticam. veja o que o cérebro faz e como treiná-lo.\n\nsalva esse post e testa uma dessas ideias esta semana.\n\n#falaremppublico #comunicacao #neurociencia #confianca #estudos",
+    "ro": "oratorii buni nu se nasc, ci se antrenează. uite ce face creierul și cum îl poți antrena.\n\nsalvează postarea și încearcă una dintre ele săptămâna asta.\n\n#vorbitinpublic #comunicare #neuroștiință #încredere #studytok",
+    "cs": "dobří řečníci se nerodí, trénují. tady je, co dělá mozek a jak ho natrénovat.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#verejneprojevy #komunikace #neurovedy #sebevedomi #studytok",
+    "tr": "İyi konuşmacılar doğuştan gelmez, çalışarak yetişir. İşte konuşurken beynin ne yaptığı ve onu nasıl eğitebileceğin.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#hitabet #iletişim #nörobilim #özgüven #studytok",
+    "el": "Οι καλοί ομιλητές δεν γεννιούνται, εξασκούνται. Να τι κάνει ο εγκέφαλος και πώς να τον εκπαιδεύσεις.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#δημόσιοςλόγος #επικοινωνία #νευροεπιστήμη #αυτοπεποίθηση #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +52,70 @@
           "public speaker",
           "you know"
         ]
+      },
+      "fr": {
+        "lignes": [
+          "Comment devenir",
+          "le meilleur orateur",
+          "que tu",
+          "connaisses"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Come diventare",
+          "il miglior",
+          "oratore",
+          "che conosci"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Jak zostać",
+          "najlepszym",
+          "mówcą,",
+          "jakiego znasz"
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "Como se tornar o",
+          "melhor orador",
+          "que você",
+          "conhece"
+        ]
+      },
+      "ro": {
+        "lignes": [
+          "Cum să devii",
+          "cel mai bun",
+          "orator",
+          "din jur"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Jak se stát",
+          "nejlepším",
+          "řečníkem",
+          "kterého znáš"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Nasıl olunur",
+          "tanıdığın",
+          "en iyi",
+          "hatip"
+        ]
+      },
+      "el": {
+        "lignes": [
+          "Πώς να γίνεις",
+          "ο καλύτερος",
+          "ομιλητής",
+          "που ξέρεις"
+        ]
       }
     },
     {
@@ -52,7 +132,47 @@
         {
           "image": "images/source/w1-irm-a.jpg"
         }
-      ]
+      ],
+      "fr": {
+        "titre": "Gérer la Charge Cognitive",
+        "intro": "Bien parler demande des fonctions exécutives : tu gardes tes idées en mémoire de travail, tu les mets en ordre et tu observes le public en même temps. Le cerveau ne peut jongler qu'avec un nombre limité de choses à la fois.",
+        "suite": "Dessine ton discours sur papier avant de parler : trois points principaux et leur ordre. Avec la structure déjà prête, tu n'as pas à l'inventer en direct, et le passage d'un point à l'autre paraît fluide."
+      },
+      "it": {
+        "titre": "Gestire il Carico Cognitivo",
+        "intro": "Parlare bene richiede funzioni esecutive: tieni le idee nella memoria di lavoro, le metti in ordine e intanto osservi il pubblico. Il cervello può gestire solo un certo numero di cose insieme.",
+        "suite": "Schematizza il discorso su carta prima di parlare: tre punti principali e il loro ordine. Con la struttura già pronta non devi inventarla dal vivo e il passaggio da un punto all'altro scorre."
+      },
+      "pl": {
+        "titre": "Zarządzanie obciążeniem poznawczym",
+        "intro": "Dobre mówienie wymaga funkcji wykonawczych: trzymasz pomysły w pamięci roboczej, układasz je po kolei i jednocześnie obserwujesz publiczność. Mózg potrafi żonglować tylko ograniczoną liczbą rzeczy naraz.",
+        "suite": "Rozpisz wystąpienie na kartce, zanim zaczniesz mówić: trzy główne punkty i ich kolejność. Gdy struktura już stoi, nie musisz jej wymyślać na żywo, a przejścia między punktami wychodzą płynnie."
+      },
+      "pt-BR": {
+        "titre": "Gerenciando a Carga Cognitiva",
+        "intro": "Falar bem exige função executiva: você mantém as ideias na memória de trabalho, organiza tudo em ordem e ainda observa o público. O cérebro só consegue malabarizar uma certa quantidade de coisas ao mesmo tempo.",
+        "suite": "Desenhe sua fala no papel antes de falar: três pontos principais e a ordem deles. Com a estrutura pronta, você não precisa inventá-la ao vivo, e a passagem de um ponto a outro fica natural."
+      },
+      "ro": {
+        "titre": "Gestionarea încărcării cognitive",
+        "intro": "Să vorbești bine cere funcție executivă: ții ideile în memoria de lucru, le pui în ordine și urmărești publicul în același timp. Creierul poate jongla doar cu o cantitate limitată deodată.",
+        "suite": "Schițează-ți discursul pe hârtie înainte să vorbești: trei puncte principale și ordinea lor. Cu structura deja făcută, nu trebuie s-o inventezi pe loc, iar trecerea de la un punct la altul curge firesc."
+      },
+      "cs": {
+        "titre": "Řízení kognitivní zátěže",
+        "intro": "Dobrý projev vyžaduje exekutivní funkce: v pracovní paměti držíš své nápady, řadíš je za sebe a zároveň sleduješ publikum. Mozek zvládne žonglovat jen s omezeným množstvím věcí najednou.",
+        "suite": "Před vystoupením si projev nakresli na papír: tři hlavní body a jejich pořadí. Když je struktura hotová, nemusíš ji vymýšlet za pochodu a přechody mezi body plynou hladce."
+      },
+      "tr": {
+        "titre": "Bilişsel Yükü Yönetmek",
+        "intro": "İyi konuşmak yürütücü işlev ister: fikirlerini çalışma belleğinde tutar, sıraya koyar ve aynı anda dinleyiciyi izlersin. Beyin aynı anda ancak bu kadar şeyi idare edebilir.",
+        "suite": "Konuşmadan önce konuşmanı kâğıt üzerinde planla: üç ana nokta ve sırası. Yapı hazırsa onu canlı canlı uydurman gerekmez, noktalar arası geçişler de akıcı olur."
+      },
+      "el": {
+        "titre": "Διαχείριση Γνωστικού Φορτίου",
+        "intro": "Για να μιλήσεις καλά χρειάζονται εκτελεστικές λειτουργίες: κρατάς τις ιδέες σου στην ενεργό μνήμη, τις βάζεις σε σειρά και παρακολουθείς ταυτόχρονα το κοινό. Ο εγκέφαλος μπορεί να χειριστεί μόνο ορισμένα πράγματα μαζί.",
+        "suite": "Σχεδίασε την ομιλία σου σε χαρτί πριν μιλήσεις: τρία βασικά σημεία και η σειρά τους. Με έτοιμη δομή, δεν χρειάζεται να την επινοείς επί τόπου, και η μετάβαση από σημείο σε σημείο γίνεται ομαλά."
+      }
     },
     {
       "type": "point",
@@ -68,7 +188,47 @@
         {
           "image": "images/source/w1-irm-b.jpg"
         }
-      ]
+      ],
+      "fr": {
+        "titre": "Fluidité Verbale",
+        "intro": "Les orateurs à l'aise choisissent vite leurs mots et laissent filer les mauvais. Ils écartent les formulations maladroites avant qu'elles ne sortent, ce qui explique qu'ils fassent moins de pauses et de mots parasites.",
+        "suite": "Exerce-toi à dire tes idées à voix haute avec une limite de temps : explique un sujet en une minute, puis en trente secondes. La répétition accélère l'accès aux mots et affine les formulations."
+      },
+      "it": {
+        "titre": "Fluidità Verbale",
+        "intro": "Chi parla con fluidità sceglie le parole in fretta e lascia andare quelle sbagliate. Scarta le frasi goffe prima che escano: per questo fa meno pause e meno intercalari inutili.",
+        "suite": "Esercitati a dire le idee ad alta voce con un limite di tempo: spiega un argomento in un minuto, poi in trenta secondi. Ripetere velocizza l'accesso alle parole e rende le frasi più nitide."
+      },
+      "pl": {
+        "titre": "Płynność słowna",
+        "intro": "Płynni mówcy szybko dobierają słowa i odrzucają te niewłaściwe. Zanim słowa padną, odsiewają niezgrabne sformułowania, dlatego robią mniej pauz i używają mniej wypełniaczy.",
+        "suite": "Ćwicz mówienie pomysłów na głos z limitem czasu: wyjaśnij temat w minutę, potem w trzydzieści sekund. Powtarzanie przyspiesza dostęp do słów i wyostrza sformułowania."
+      },
+      "pt-BR": {
+        "titre": "Fluência Verbal",
+        "intro": "Quem fala com fluência escolhe as palavras rápido e deixa as erradas de lado. Filtra as frases desajeitadas antes de falar, e por isso faz menos pausas e usa menos vícios de linguagem.",
+        "suite": "Pratique dizer as ideias em voz alta com tempo limitado: explique um assunto em um minuto, depois em trinta segundos. A repetição acelera o acesso às palavras e deixa a fala mais precisa."
+      },
+      "ro": {
+        "titre": "Fluența verbală",
+        "intro": "Vorbitorii fluenți aleg repede cuvintele și le lasă deoparte pe cele nepotrivite. Ei elimină formulările stângace înainte ca vorbele să iasă, de aceea fac mai puține pauze și folosesc mai puține cuvinte de umplutură.",
+        "suite": "Exersează spunând ideile cu voce tare, într-un timp limitat: explică un subiect într-un minut, apoi în treizeci de secunde. Repetiția aduce acces mai rapid la cuvinte și formulări mai clare."
+      },
+      "cs": {
+        "titre": "Slovní plynulost",
+        "intro": "Plynulí řečníci rychle vybírají slova a ta nevhodná pouštějí z hlavy. Neobratné formulace odfiltrují dřív, než zazní, a proto méně váhají a používají méně vycpávkových slov.",
+        "suite": "Cvič vyslovování myšlenek nahlas s časovým limitem: vysvětli téma za minutu, potom za třicet vteřin. Opakování zrychluje přístup ke slovům a zpřesňuje formulace."
+      },
+      "tr": {
+        "titre": "Sözel Akıcılık",
+        "intro": "Akıcı konuşanlar kelimeleri hızlı seçer, yanlış olanları bırakır. Beceriksiz ifadeleri ağızlarından çıkmadan eler, bu yüzden daha az duraklar ve daha az dolgu sözcüğü kullanırlar.",
+        "suite": "Fikirleri süre sınırıyla yüksek sesle anlatmayı dene: bir konuyu bir dakikada, sonra otuz saniyede açıkla. Tekrar, kelimelere daha hızlı ulaşmayı ve ifadeyi netleştirmeyi sağlar."
+      },
+      "el": {
+        "titre": "Ευφράδεια Λόγου",
+        "intro": "Οι άνθρωποι με ευφράδεια διαλέγουν γρήγορα τις λέξεις και αφήνουν στην άκρη τις λάθος. Φιλτράρουν τις αδέξιες διατυπώσεις πριν βγουν οι λέξεις, γι' αυτό κάνουν λιγότερες παύσεις και λιγότερα φατικά.",
+        "suite": "Εξασκήσου να λες ιδέες δυνατά με χρονικό όριο: εξήγησε ένα θέμα σε ένα λεπτό και μετά σε τριάντα δευτερόλεπτα. Η επανάληψη χτίζει ταχύτερη πρόσβαση στις λέξεις και πιο καθαρή διατύπωση."
+      }
     },
     {
       "type": "sophia",
@@ -76,6 +236,46 @@
         "titre": "What I Do First",
         "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
         "suite": "Each one is written by actual professors and ends with a little quiz. It also gives me things worth talking about."
+      },
+      "fr": {
+        "titre": "Ce Que Je Fais d'Abord",
+        "intro": "Avant de me perdre dans un terrier de lapin, je fais la leçon de 10 minutes sur Sophia. Une courte leçon par jour : histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "Chacune est écrite par de vrais professeurs et se termine par un petit quiz. Ça me donne aussi des choses dont j'ai envie de parler."
+      },
+      "it": {
+        "titre": "Cosa Faccio Prima di Tutto",
+        "intro": "Prima di buttarmi a capofitto in un argomento, faccio la lezione da 10 minuti su Sophia. Una breve lezione al giorno: storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "Ognuna è scritta da veri professori e finisce con un piccolo quiz. Mi dà anche cose di cui vale la pena parlare."
+      },
+      "pl": {
+        "titre": "Od czego zaczynam",
+        "intro": "Zanim wpadnę w króliczą norę, robię 10-minutową lekcję w aplikacji Sophia. Jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "Każdą piszą prawdziwi profesorowie i kończy się małym quizem. Dostaję też tematy, o których warto rozmawiać."
+      },
+      "pt-BR": {
+        "titre": "O Que Eu Faço Primeiro",
+        "intro": "Antes de cair num buraco de pesquisa, faço a lição de 10 minutos na Sophia. Uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "Cada uma é escrita por professores de verdade e termina com um quizinho. Também me dá assunto bom para conversar."
+      },
+      "ro": {
+        "titre": "Ce fac mai întâi",
+        "intro": "Înainte să mă scufund în vreun subiect, fac lecția de 10 minute de pe Sophia. O lecție scurtă pe zi: istorie, filosofie, știință, geopolitică, literatură, economie.",
+        "suite": "Fiecare e scrisă de profesori adevărați și se încheie cu un mic test. Mă ajută și să am despre ce vorbi."
+      },
+      "cs": {
+        "titre": "Co dělám jako první",
+        "intro": "Než se zavrtám do králičí nory, udělám si desetiminutovou lekci v Sophia. Jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "Každou napsali skuteční profesoři a končí malým kvízem. Dává mi to i věci, o kterých stojí za to mluvit."
+      },
+      "tr": {
+        "titre": "Önce Ne Yapıyorum",
+        "intro": "Bir konuya dalmadan önce Sophia üzerinden 10 dakikalık dersimi yapıyorum. Günde bir kısa ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Bana konuşmaya değer şeyler de kazandırıyor."
+      },
+      "el": {
+        "titre": "Τι Κάνω Πρώτο",
+        "intro": "Πριν χαθώ σε μια τρύπα του κουνελιού, κάνω το μάθημα των 10 λεπτών στη Sophia. Ένα σύντομο μάθημα την ημέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+        "suite": "Το καθένα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. Μου δίνει και πράγματα που αξίζει να πω."
       }
     },
     {
@@ -89,7 +289,47 @@
         {
           "image": "images/source/w1-schema.jpg"
         }
-      ]
+      ],
+      "fr": {
+        "titre": "Les Limites Sous Pression",
+        "intro": "Parler devant des gens augmente ta vigilance. Un peu aide la concentration, mais trop rend les mots plus difficiles à trouver. Repérer les signes, comme un cœur qui s'accélère, est le premier pas pour les calmer.",
+        "suite": "Les bons orateurs s'observent et s'ajustent : ralentir, respirer, faire une pause. L'objectif est d'être clair, et les petites erreurs font partie de la parole en direct."
+      },
+      "it": {
+        "titre": "I Limiti sotto Pressione",
+        "intro": "Parlare davanti agli altri aumenta il livello di allerta. Un po' aiuta la concentrazione, ma troppo rende più difficile trovare le parole. Accorgersi dei segnali, come il battito accelerato, è il primo passo per calmarli.",
+        "suite": "Chi parla bene si osserva e si regola: rallenta, respira, fa una pausa. L'obiettivo è la chiarezza, e i piccoli errori sono normali quando si parla dal vivo."
+      },
+      "pl": {
+        "titre": "Granice występowania pod presją",
+        "intro": "Mówienie przed ludźmi podnosi twoją czujność. Odrobina poprawia skupienie, ale zbyt dużo utrudnia znalezienie słów. Zauważenie sygnałów, takich jak szybkie bicie serca, to pierwszy krok do ich uspokojenia.",
+        "suite": "Dobrzy mówcy obserwują siebie i dostosowują tempo: zwalniają, oddychają, robią pauzę. Celem jest jasność, a drobne błędy są normalną częścią mówienia na żywo."
+      },
+      "pt-BR": {
+        "titre": "Limites sob Pressão",
+        "intro": "Falar diante de pessoas aumenta o seu estado de alerta. Um pouco melhora o foco, mas demais dificulta achar as palavras. Perceber os sinais, como o coração acelerado, é o primeiro passo para acalmá-los.",
+        "suite": "Bons oradores se observam e se ajustam: falam mais devagar, respiram, fazem pausas. O objetivo é a clareza, e pequenos erros são normais numa fala ao vivo."
+      },
+      "ro": {
+        "titre": "Limitele performanței sub presiune",
+        "intro": "Vorbitul în fața oamenilor îți crește starea de alertă. Puțină alertă îmbunătățește concentrarea, dar prea multă îți îngreunează găsirea cuvintelor. Să observi semnele, cum ar fi bătăile rapide ale inimii, e primul pas ca să te calmezi.",
+        "suite": "Vorbitorii buni se observă și se ajustează: încetinesc, respiră, fac o pauză. Scopul e claritatea, iar micile greșeli sunt normale când vorbești în direct."
+      },
+      "cs": {
+        "titre": "Meze výkonu pod tlakem",
+        "intro": "Mluvit před lidmi zvyšuje tvou bdělost. Trochu pomáhá soustředění, ale příliš ztěžuje hledání slov. Všimnout si příznaků, třeba rychlého tepu, je první krok k jejich zklidnění.",
+        "suite": "Dobří řečníci se sledují a upravují se: zpomalí, nadechnou se, odmlčí se. Cílem je srozumitelnost a malé chyby k mluvení naživo patří."
+      },
+      "tr": {
+        "titre": "Baskı Altında Performans",
+        "intro": "İnsanların önünde konuşmak uyanıklığını artırır. Biraz odağı iyileştirir ama fazlası kelime bulmayı zorlaştırır. Hızlanan kalp atışı gibi işaretleri fark etmek, onları yatıştırmanın ilk adımıdır.",
+        "suite": "İyi konuşmacılar kendilerini izler ve ayar yapar: yavaşlar, nefes alır, duraklar. Amaç netliktir; küçük hatalar canlı konuşmanın olağan bir parçasıdır."
+      },
+      "el": {
+        "titre": "Όρια Απόδοσης Υπό Πίεση",
+        "intro": "Όταν μιλάς μπροστά σε κόσμο, η εγρήγορσή σου ανεβαίνει. Λίγη βελτιώνει την προσοχή, αλλά η πολλή κάνει τις λέξεις πιο δύσκολες να βρεθούν. Το να προσέξεις τα σημάδια, όπως οι γρήγοροι χτύποι της καρδιάς, είναι το πρώτο βήμα για να τα ηρεμήσεις.",
+        "suite": "Οι καλοί ομιλητές παρατηρούν τον εαυτό τους και προσαρμόζονται: πιο αργά, βαθιά αναπνοή, παύση. Στόχος είναι η σαφήνεια, και τα μικρά λάθη είναι φυσιολογικά στον ζωντανό λόγο."
+      }
     },
     {
       "type": "point",
@@ -97,6 +337,46 @@
         "titre": "Practice Out Loud",
         "intro": "Reading a script silently isn't practice. Saying the words out loud trains the mouth, the memory and the timing together, and shows u which sentences are hard to say.",
         "suite": "Record yourself once a week and listen back. Look for rushing, filler words and flat endings, and fix one thing at a time."
+      },
+      "fr": {
+        "titre": "S'Entraîner à Voix Haute",
+        "intro": "Lire un texte en silence n'est pas s'entraîner. Dire les mots à voix haute travaille ensemble la bouche, la mémoire et le rythme, et te montre quelles phrases sont difficiles à dire.",
+        "suite": "Enregistre-toi une fois par semaine et réécoute. Repère la précipitation, les mots parasites et les fins plates, puis corrige un seul défaut à la fois."
+      },
+      "it": {
+        "titre": "Esercitarsi ad Alta Voce",
+        "intro": "Leggere un testo in silenzio non è esercizio. Dire le parole ad alta voce allena insieme bocca, memoria e tempi, e ti mostra quali frasi sono difficili da pronunciare.",
+        "suite": "Registrati una volta a settimana e riascoltati. Cerca la fretta, gli intercalari e le fini di frase spente, e correggi una cosa alla volta."
+      },
+      "pl": {
+        "titre": "Ćwiczenie na głos",
+        "intro": "Ciche czytanie scenariusza to nie ćwiczenie. Wypowiadanie słów na głos trenuje jednocześnie usta, pamięć i wyczucie czasu oraz pokazuje, które zdania trudno wymówić.",
+        "suite": "Nagraj się raz w tygodniu i odsłuchaj. Zwróć uwagę na pośpiech, wypełniacze i płaskie zakończenia, a poprawiaj po jednej rzeczy naraz."
+      },
+      "pt-BR": {
+        "titre": "Praticar em Voz Alta",
+        "intro": "Ler o roteiro em silêncio não é treino. Dizer as palavras em voz alta exercita a boca, a memória e o tempo juntos, e mostra quais frases são difíceis de falar.",
+        "suite": "Grave a si mesmo uma vez por semana e escute depois. Procure pressa, vícios de linguagem e finais sem energia, e corrija uma coisa de cada vez."
+      },
+      "ro": {
+        "titre": "Exersează cu voce tare",
+        "intro": "Să citești un text în gând nu înseamnă să exersezi. Spus cu voce tare, textul antrenează gura, memoria și ritmul deodată și îți arată ce propoziții sunt greu de rostit.",
+        "suite": "Înregistrează-te o dată pe săptămână și ascultă-te. Caută graba, cuvintele de umplutură și finalurile șterse și corectează câte un singur lucru."
+      },
+      "cs": {
+        "titre": "Trénink nahlas",
+        "intro": "Číst si text potichu není trénink. Když slova říkáš nahlas, trénuješ najednou ústa, paměť i načasování a zjistíš, které věty se špatně vyslovují.",
+        "suite": "Jednou týdně se nahraj a poslechni si to. Hledej uspěchanost, vycpávková slova a ochablé konce vět a opravuj vždy jednu věc."
+      },
+      "tr": {
+        "titre": "Yüksek Sesle Pratik",
+        "intro": "Bir metni sessizce okumak pratik sayılmaz. Kelimeleri yüksek sesle söylemek ağzı, hafızayı ve zamanlamayı birlikte eğitir; hangi cümlelerin söylemesi zor olduğunu da gösterir.",
+        "suite": "Haftada bir kez kendini kaydet ve dinle. Acele etmeye, dolgu sözcüklerine ve düz biten cümlelere bak, bir seferde tek şeyi düzelt."
+      },
+      "el": {
+        "titre": "Εξάσκηση Φωναχτά",
+        "intro": "Το να διαβάζεις ένα κείμενο σιωπηλά δεν είναι εξάσκηση. Όταν λες τις λέξεις φωναχτά, εκπαιδεύονται μαζί το στόμα, η μνήμη και ο ρυθμός, και φαίνεται ποιες προτάσεις είναι δύσκολες στη διατύπωση.",
+        "suite": "Ηχογράφησε τον εαυτό σου μία φορά την εβδομάδα και άκουσέ τον. Πρόσεξε τη βιασύνη, τα φατικά και τα άτονα τελειώματα, και διόρθωνε ένα πράγμα τη φορά."
       }
     },
     {
@@ -105,6 +385,46 @@
         "titre": "Reading the Room",
         "intro": "Strong speakers treat the audience as feedback. Faces and reactions tell u when to slow down, repeat or move on, and noticing them keeps attention off ur own nerves.",
         "suite": "Pick two friendly faces and speak to them for a few seconds each. It turns a crowd into a conversation and makes ur delivery more natural."
+      },
+      "fr": {
+        "titre": "Lire la Salle",
+        "intro": "Les orateurs solides voient le public comme un retour. Les visages et les réactions t'indiquent quand ralentir, répéter ou passer à la suite, et les remarquer détourne l'attention de ta propre nervosité.",
+        "suite": "Choisis deux visages bienveillants et parle à chacun quelques secondes. Ça transforme une foule en conversation et rend ta façon de parler plus naturelle."
+      },
+      "it": {
+        "titre": "Leggere la Sala",
+        "intro": "Gli oratori forti usano il pubblico come riscontro. Volti e reazioni ti dicono quando rallentare, ripetere o andare avanti, e notarli ti distoglie dal tuo nervosismo.",
+        "suite": "Scegli due volti amichevoli e parla a ciascuno per qualche secondo. Così la folla diventa una conversazione e il tuo modo di parlare risulta più naturale."
+      },
+      "pl": {
+        "titre": "Czytanie sali",
+        "intro": "Mocni mówcy traktują publiczność jak informację zwrotną. Twarze i reakcje mówią ci, kiedy zwolnić, powtórzyć albo iść dalej, a ich obserwowanie odciąga twoją uwagę od własnych nerwów.",
+        "suite": "Wybierz dwie życzliwe twarze i przez kilka sekund mów do każdej z nich. Tłum zmienia się w rozmowę, a twój sposób mówienia staje się bardziej naturalny."
+      },
+      "pt-BR": {
+        "titre": "Ler a Plateia",
+        "intro": "Bons oradores tratam o público como um retorno. Rostos e reações indicam quando desacelerar, repetir ou seguir em frente, e perceber isso tira a atenção dos seus próprios nervos.",
+        "suite": "Escolha dois rostos amigáveis e fale com cada um por alguns segundos. Isso transforma uma multidão em uma conversa e deixa sua fala mais natural."
+      },
+      "ro": {
+        "titre": "Citirea sălii",
+        "intro": "Vorbitorii puternici văd publicul ca pe un feedback. Fețele și reacțiile îți spun când să încetinești, să repeți sau să treci mai departe, iar atenția la ele ți-o ia de la propria emoție.",
+        "suite": "Alege două fețe prietenoase și vorbește câteva secunde către fiecare. Mulțimea devine o conversație, iar felul tău de a vorbi sună mai natural."
+      },
+      "cs": {
+        "titre": "Čtení publika",
+        "intro": "Silní řečníci berou publikum jako zpětnou vazbu. Tváře a reakce ti řeknou, kdy zpomalit, zopakovat nebo pokračovat, a když si jich všímáš, nezbývá pozornost na vlastní nervozitu.",
+        "suite": "Vyber si dvě přátelské tváře a mluv k nim vždy pár vteřin. Z davu se stane rozhovor a tvůj projev působí přirozeněji."
+      },
+      "tr": {
+        "titre": "Ortamı Okumak",
+        "intro": "Güçlü konuşmacılar dinleyiciyi bir geri bildirim kaynağı sayar. Yüzler ve tepkiler ne zaman yavaşlaman, tekrar etmen ya da devam etmen gerektiğini söyler; bunları fark etmek dikkatini kendi heyecanından uzak tutar.",
+        "suite": "İki sıcak yüz seç ve her birine birkaç saniye konuş. Kalabalığı sohbete çevirir ve anlatımını daha doğal kılar."
+      },
+      "el": {
+        "titre": "Διάβασμα του Κοινού",
+        "intro": "Οι δυνατοί ομιλητές βλέπουν το κοινό ως ανατροφοδότηση. Τα πρόσωπα και οι αντιδράσεις λένε πότε να επιβραδύνεις, να επαναλάβεις ή να προχωρήσεις, και η προσοχή φεύγει από το δικό σου άγχος.",
+        "suite": "Διάλεξε δύο φιλικά πρόσωπα και μίλα σε καθένα για λίγα δευτερόλεπτα. Το πλήθος γίνεται συζήτηση και η παράδοσή σου πιο φυσική."
       }
     }
   ]

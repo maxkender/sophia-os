@@ -10,10 +10,26 @@
     "accroche": "What actually causes brain fog (its all in the brain)"
   },
   "titre": {
-    "en": "what actually causes brain fog"
+    "en": "what actually causes brain fog",
+    "fr": "ce qui cause vraiment le brouillard mental",
+    "it": "Cosa causa davvero il brain fog",
+    "pl": "Co naprawdę powoduje mgłę mózgową",
+    "pt-BR": "o que realmente causa a névoa mental",
+    "ro": "ce cauzează de fapt ceața mintală",
+    "cs": "co doopravdy způsobuje mozkovou mlhu",
+    "tr": "Beyin Sisine Gerçekte Ne Yol Açar",
+    "el": "Τι προκαλεί πραγματικά την εγκεφαλική ομίχλη"
   },
   "legendes": {
-    "en": "brain fog usually isn't mysterious. here are everyday habits that cloud thinking and how to clear it.\n\nsave this and try one of these today.\n\n#brainfog #focus #habits #productivity #studytok"
+    "en": "brain fog usually isn't mysterious. here are everyday habits that cloud thinking and how to clear it.\n\nsave this and try one of these today.\n\n#brainfog #focus #habits #productivity #studytok",
+    "fr": "Le brouillard mental n'a généralement rien de mystérieux. Voici des habitudes du quotidien qui embrouillent la pensée, et comment y voir plus clair.\n\nEnregistre ça et essaie l'un de ces conseils aujourd'hui.\n\n#brouillardmental #concentration #habitudes #productivité #studytok",
+    "it": "Il brain fog di solito non ha nulla di misterioso. Ecco le abitudini quotidiane che offuscano i pensieri e come schiarirli.\n\nSalvalo e prova una di queste idee oggi.\n\n#brainfog #concentrazione #abitudini #produttività #studytok",
+    "pl": "Mgła mózgowa zwykle nie jest tajemnicza. Oto codzienne nawyki, które zamulają myślenie, i sposoby, by to rozjaśnić.\n\nZapisz to i wypróbuj jedną z tych rzeczy dzisiaj.\n\n#mgłamózgowa #skupienie #nawyki #produktywnosc #studytok",
+    "pt-BR": "a névoa mental geralmente não tem mistério. veja os hábitos do dia a dia que embaçam o pensamento e como clarear.\n\nsalva esse post e testa uma dessas ideias hoje.\n\n#nevoamental #foco #habitos #produtividade #estudos",
+    "ro": "ceața mintală nu e de obicei un mister. uite obiceiuri de zi cu zi care îți încețoșează gândirea și cum o limpezești.\n\nsalvează postarea și încearcă una dintre ele azi.\n\n#ceațamintală #concentrare #obiceiuri #productivitate #studytok",
+    "cs": "mozková mlha většinou není záhada. tady jsou každodenní návyky, které zatemňují myšlení, a jak ho zase projasnit.\n\nulož si to a dnes zkus jednu z těchto věcí.\n\n#mozkovamlha #soustredeni #navyky #produktivita #studytok",
+    "tr": "Beyin sisi çoğu zaman gizemli değildir. İşte düşünceyi bulandıran gündelik alışkanlıklar ve onu nasıl dağıtacağın.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#beyinsisi #odaklanma #alışkanlıklar #verimlilik #studytok",
+    "el": "Η εγκεφαλική ομίχλη συνήθως δεν είναι μυστήριο. Να οι καθημερινές συνήθειες που θολώνουν τη σκέψη και πώς να τη ξεκαθαρίσεις.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#εγκεφαλικήομίχλη #συγκέντρωση #συνήθειες #παραγωγικότητα #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +52,70 @@
           "causes",
           "brain fog"
         ]
+      },
+      "fr": {
+        "lignes": [
+          "Ce qui cause",
+          "vraiment",
+          "le brouillard",
+          "mental"
+        ]
+      },
+      "it": {
+        "lignes": [
+          "Ciò che causa",
+          "davvero",
+          "il",
+          "brain fog"
+        ]
+      },
+      "pl": {
+        "lignes": [
+          "Co naprawdę",
+          "powoduje",
+          "mgłę",
+          "mózgową"
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          "O que causa",
+          "de verdade",
+          "a névoa",
+          "mental"
+        ]
+      },
+      "ro": {
+        "lignes": [
+          "Ce cauzează",
+          "de fapt",
+          "ceața",
+          "mintală"
+        ]
+      },
+      "cs": {
+        "lignes": [
+          "Co doopravdy",
+          "způsobuje",
+          "mozkovou",
+          "mlhu"
+        ]
+      },
+      "tr": {
+        "lignes": [
+          "Beyin sisine",
+          "gerçekte",
+          "ne yol",
+          "açar"
+        ]
+      },
+      "el": {
+        "lignes": [
+          "Τι προκαλεί",
+          "πραγματικά",
+          "την εγκεφαλική",
+          "ομίχλη"
+        ]
       }
     },
     {
@@ -52,7 +132,47 @@
         {
           "image": "images/source/w2-neurone.jpg"
         }
-      ]
+      ],
+      "fr": {
+        "titre": "Surcharge Mentale",
+        "intro": "Quand trop de tâches restent ouvertes en même temps, le cerveau continue de toutes les suivre. Cette charge de fond laisse moins de place à la seule chose que tu essaies de faire, et penser devient brumeux.",
+        "suite": "Note tout et ferme les onglets en trop. Sortir les tâches en suspens de ta tête libère l'attention tout de suite."
+      },
+      "it": {
+        "titre": "Sovraccarico Mentale",
+        "intro": "Quando troppi compiti restano aperti insieme, il cervello continua a tenerli tutti sotto controllo. Quel carico costante di fondo lascia meno spazio alla cosa che stai cercando di fare, e pensare comincia a sembrare confuso.",
+        "suite": "Scrivi tutto e chiudi le schede in più. Togliere dalla testa le questioni in sospeso libera subito l'attenzione."
+      },
+      "pl": {
+        "titre": "Przeciążenie umysłu",
+        "intro": "Gdy zbyt wiele zadań zostaje otwartych naraz, mózg wciąż śledzi je wszystkie. To stałe obciążenie w tle zostawia mniej miejsca na jedną rzecz, którą chcesz zrobić, i myślenie zaczyna przypominać mgłę.",
+        "suite": "Zapisz wszystko i zamknij zbędne karty. Wyrzucenie otwartych spraw z głowy od razu uwalnia uwagę."
+      },
+      "pt-BR": {
+        "titre": "Sobrecarga Mental",
+        "intro": "Quando tarefas demais ficam abertas ao mesmo tempo, o cérebro continua acompanhando todas elas. Essa carga constante de fundo deixa menos espaço para o que você quer fazer agora, e pensar começa a parecer nebuloso.",
+        "suite": "Anote tudo e feche as abas extras. Tirar as pendências da cabeça libera atenção na hora."
+      },
+      "ro": {
+        "titre": "Supraîncărcarea mentală",
+        "intro": "Când prea multe sarcini rămân deschise deodată, creierul le urmărește pe toate. Povara aceea de fundal lasă mai puțin loc pentru singurul lucru pe care încerci să-l faci, iar gândirea începe să se simtă încețoșată.",
+        "suite": "Notează tot și închide filele în plus. Dacă scoți din minte ce a rămas neterminat, atenția se eliberează pe loc."
+      },
+      "cs": {
+        "titre": "Mentální přetížení",
+        "intro": "Když zůstane otevřeno příliš mnoho úkolů najednou, mozek sleduje všechny. Tato neustálá zátěž na pozadí nechává méně místa pro jedinou věc, kterou chceš dělat, a myšlení se začne zamlžovat.",
+        "suite": "Všechno si zapiš a zavři zbytečné panely. Když dostaneš nedokončené věci z hlavy, uvolní se pozornost hned."
+      },
+      "tr": {
+        "titre": "Zihinsel Aşırı Yük",
+        "intro": "Aynı anda çok fazla iş açık kalınca beyin hepsini takip etmeyi sürdürür. Bu sürekli arka plan yükü, yapmaya çalıştığın tek şeye daha az yer bırakır ve düşünmek sisli gelmeye başlar.",
+        "suite": "Her şeyi yaz ve fazla sekmeleri kapat. Açık kalan işleri kafandan çıkarmak dikkati hemen serbest bırakır."
+      },
+      "el": {
+        "titre": "Νοητική Υπερφόρτωση",
+        "intro": "Όταν πολλές εργασίες μένουν ανοιχτές ταυτόχρονα, ο εγκέφαλος συνεχίζει να τις παρακολουθεί όλες. Αυτό το διαρκές φορτίο στο παρασκήνιο αφήνει λιγότερο χώρο για αυτό που προσπαθείς να κάνεις, και η σκέψη αρχίζει να θολώνει.",
+        "suite": "Γράψε τα πάντα κάτω και κλείσε τις επιπλέον καρτέλες. Όταν οι ανοιχτές εκκρεμότητες φεύγουν από το μυαλό σου, η προσοχή ελευθερώνεται αμέσως."
+      }
     },
     {
       "type": "point",
@@ -68,7 +188,47 @@
         {
           "image": "images/source/w2-coupes.jpg"
         }
-      ]
+      ],
+      "fr": {
+        "titre": "Dette de Sommeil",
+        "intro": "Un sommeil court ou irrégulier rend la concentration plus difficile le lendemain. L'attention décroche, les petites décisions semblent lourdes et les nouvelles informations s'ancrent moins bien.",
+        "suite": "Garde une heure de coucher et de lever régulière. C'est le moyen le plus simple de donner au cerveau ce qu'il lui faut."
+      },
+      "it": {
+        "titre": "Debito di Sonno",
+        "intro": "Dormire poco o in modo irregolare rende più difficile concentrarsi il giorno dopo. L'attenzione cala, le piccole decisioni sembrano pesanti e le informazioni nuove si fissano meno.",
+        "suite": "Mantieni orari regolari per andare a letto e svegliarti. È il modo più semplice per dare al cervello ciò che gli serve per pensare con chiarezza."
+      },
+      "pl": {
+        "titre": "Dług senny",
+        "intro": "Krótki lub nieregularny sen utrudnia koncentrację następnego dnia. Uwaga ucieka, drobne decyzje wydają się ciężkie, a nowe informacje gorzej zostają w głowie.",
+        "suite": "Trzymaj stałą porę kładzenia się i wstawania. To najprostszy sposób, by dać mózgowi to, czego potrzebuje do jasnego myślenia."
+      },
+      "pt-BR": {
+        "titre": "Dívida de Sono",
+        "intro": "Dormir pouco ou em horários irregulares dificulta a concentração no dia seguinte. A atenção escorrega, decisões pequenas parecem pesadas e informação nova não fixa tão bem.",
+        "suite": "Mantenha horários regulares para dormir e acordar. É a forma mais simples de dar ao cérebro o que ele precisa para pensar com clareza."
+      },
+      "ro": {
+        "titre": "Datoria de somn",
+        "intro": "Somnul scurt sau neregulat îngreunează concentrarea a doua zi. Atenția alunecă, deciziile mărunte par grele, iar informațiile noi se fixează mai prost.",
+        "suite": "Ține o oră fixă de culcare și de trezire. E cel mai simplu mod de a-i da creierului ce are nevoie ca să gândească limpede."
+      },
+      "cs": {
+        "titre": "Spánkový dluh",
+        "intro": "Krátký nebo nepravidelný spánek ztěžuje soustředění další den. Pozornost uniká, drobná rozhodnutí připadají těžká a nové informace se tolik neuchytí.",
+        "suite": "Choď spát a vstávej pravidelně. Je to nejjednodušší způsob, jak dát mozku, co potřebuje k jasnému myšlení."
+      },
+      "tr": {
+        "titre": "Uyku Borcu",
+        "intro": "Kısa ya da düzensiz uyku ertesi gün konsantrasyonu zorlaştırır. Dikkat kayar, küçük kararlar ağır gelir ve yeni bilgi eskisi kadar iyi kalmaz.",
+        "suite": "Yatış ve kalkış saatini sabit tut. Beyne net düşünmek için ihtiyacı olanı vermenin en basit yolu bu."
+      },
+      "el": {
+        "titre": "Χρέος Ύπνου",
+        "intro": "Ο λιγοστός ή ακανόνιστος ύπνος κάνει τη συγκέντρωση πιο δύσκολη την επόμενη μέρα. Η προσοχή χάνεται, οι μικρές αποφάσεις βαραίνουν και οι νέες πληροφορίες δεν μένουν το ίδιο καλά.",
+        "suite": "Κράτα σταθερή ώρα ύπνου και ξυπνήματος. Είναι ο πιο απλός τρόπος να δώσεις στον εγκέφαλο ό,τι χρειάζεται για να σκέφτεται καθαρά."
+      }
     },
     {
       "type": "sophia",
@@ -76,6 +236,46 @@
         "titre": "A Lesson a Day",
         "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
         "suite": "10 minutes a day, and my head feels clearer when I do it."
+      },
+      "fr": {
+        "titre": "Une Leçon par Jour",
+        "intro": "Sophia me donne une leçon par jour, écrite par de vrais professeurs, avec un petit quiz ensuite. Histoire, philosophie, science, géopolitique, littérature, économie.",
+        "suite": "10 minutes par jour, et j'ai la tête plus claire quand je le fais."
+      },
+      "it": {
+        "titre": "Una Lezione al Giorno",
+        "intro": "Su Sophia faccio una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. Storia, filosofia, scienza, geopolitica, letteratura, economia.",
+        "suite": "Dieci minuti al giorno, e quando li faccio la testa mi sembra più libera."
+      },
+      "pl": {
+        "titre": "Lekcja dziennie",
+        "intro": "Sophia daje mi jedną lekcję dziennie, napisaną przez prawdziwych profesorów, z małym quizem na końcu. Historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+        "suite": "10 minut dziennie i moja głowa jest jaśniejsza, gdy to robię."
+      },
+      "pt-BR": {
+        "titre": "Uma Lição por Dia",
+        "intro": "A Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho depois. história, filosofia, ciência, geopolítica, literatura, economia.",
+        "suite": "10 minutos por dia, e minha cabeça fica mais clara quando faço isso."
+      },
+      "ro": {
+        "titre": "O lecție pe zi",
+        "intro": "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic test după. istorie, filosofie, știință, geopolitică, literatură, economie.",
+        "suite": "10 minute pe zi, iar capul mi se pare mai limpede când o fac."
+      },
+      "cs": {
+        "titre": "Lekce denně",
+        "intro": "Sophia mi dává jednu lekci denně, napsanou skutečnými profesory, s malým kvízem na konci. Dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+        "suite": "Deset minut denně a když to udělám, mám v hlavě jasněji."
+      },
+      "tr": {
+        "titre": "Günde Bir Ders",
+        "intro": "Sophia bana günde bir ders veriyor; dersleri gerçek profesörler yazıyor ve sonunda küçük bir quiz var. Tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+        "suite": "Günde 10 dakika, bunu yapınca kafam daha berrak hissediyor."
+      },
+      "el": {
+        "titre": "Ένα Μάθημα την Ημέρα",
+        "intro": "Η Sophia μου δίνει ένα μάθημα την ημέρα, γραμμένο από πραγματικούς καθηγητές, με ένα μικρό κουίζ μετά. Ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+        "suite": "10 λεπτά την ημέρα, και το κεφάλι μου νιώθει πιο καθαρό όταν το κάνω."
       }
     },
     {
@@ -89,7 +289,47 @@
         {
           "image": "images/source/w2-cycle.jpg"
         }
-      ]
+      ],
+      "fr": {
+        "titre": "Changements Constants",
+        "intro": "Sauter d'une appli et d'un message à l'autre force le cerveau à recharger son contexte à chaque fois. Le coût s'accumule au fil de la journée, et l'après-midi, tout paraît embrumé.",
+        "suite": "Regroupe tes messages à des moments fixes et travaille par blocs sans interruption. Moins de changements laissent plus de temps clair."
+      },
+      "it": {
+        "titre": "Continui Cambi di Attività",
+        "intro": "Saltare da un'app all'altra e tra i messaggi costringe il cervello a ricaricare il contesto ogni volta. Il costo si accumula nel corso della giornata e nel pomeriggio sembra una nebbia.",
+        "suite": "Raggruppa i messaggi in orari fissi e lavora a blocchi senza interruzioni. Meno cambi lasciano più tempo lucido."
+      },
+      "pl": {
+        "titre": "Ciągłe przełączanie się",
+        "intro": "Skakanie między aplikacjami i wiadomościami zmusza mózg do ponownego ładowania kontekstu za każdym razem. Koszt rośnie przez cały dzień i po południu czuć go jak mgłę.",
+        "suite": "Zbieraj wiadomości na ustalone pory i pracuj w nieprzerwanych blokach. Mniej przełączeń zostawia więcej czystego czasu."
+      },
+      "pt-BR": {
+        "titre": "Troca Constante de Tarefa",
+        "intro": "Pular entre apps e mensagens obriga o cérebro a recarregar o contexto a cada vez. O custo se acumula ao longo do dia, e à tarde parece uma neblina.",
+        "suite": "Agrupe suas mensagens em horários fixos e trabalhe em blocos sem interrupção. Menos trocas deixam mais tempo de cabeça limpa."
+      },
+      "ro": {
+        "titre": "Comutarea continuă",
+        "intro": "Săritul între aplicații și mesaje obligă creierul să-și reîncarce contextul de fiecare dată. Costul se adună de-a lungul zilei, iar până după-amiază se simte ca o ceață.",
+        "suite": "Grupează mesajele la ore fixe și lucrează în blocuri neîntrerupte. Cu mai puține treceri rămâne mai mult timp limpede."
+      },
+      "cs": {
+        "titre": "Neustálé přepínání",
+        "intro": "Skákání mezi aplikacemi a zprávami nutí mozek pokaždé znovu načítat kontext. Cena se během dne sčítá a odpoledne se z toho stane závoj.",
+        "suite": "Zprávy si vyhraď na pevné časy a pracuj v nepřerušených blocích. Méně přepínání nechá víc čistého času."
+      },
+      "tr": {
+        "titre": "Sürekli Geçiş Yapmak",
+        "intro": "Uygulamalar ve mesajlar arasında zıplamak, beyni her seferinde bağlamını yeniden yüklemeye zorlar. Bedel gün boyunca birikir ve öğleden sonra bir pus gibi hissedilir.",
+        "suite": "Mesajlarını belirli saatlerde topla ve kesintisiz bloklar halinde çalış. Daha az geçiş, daha çok berrak zaman demek."
+      },
+      "el": {
+        "titre": "Συνεχής Εναλλαγή",
+        "intro": "Το πήγαινε-έλα ανάμεσα σε εφαρμογές και μηνύματα αναγκάζει τον εγκέφαλο να φορτώνει ξανά το πλαίσιό του κάθε φορά. Το κόστος μαζεύεται μέσα στη μέρα και ως το απόγευμα μοιάζει με πέπλο.",
+        "suite": "Μάζεψε τα μηνύματά σου σε συγκεκριμένες ώρες και δούλευε σε αδιάκοπα μπλοκ. Λιγότερες εναλλαγές αφήνουν περισσότερο καθαρό χρόνο."
+      }
     },
     {
       "type": "point",
@@ -97,6 +337,46 @@
         "titre": "Long Stretches Without Breaks",
         "intro": "Working for hours without a pause wears attention down. Short breaks let it recover so ur thinking stays sharp.",
         "suite": "Take five minutes away from the screen every hour. Stand up, look out of the window and let ur mind wander."
+      },
+      "fr": {
+        "titre": "Longues Périodes Sans Pause",
+        "intro": "Travailler des heures sans s'arrêter use l'attention. De courtes pauses lui permettent de récupérer, pour que ta pensée reste vive.",
+        "suite": "Éloigne-toi de l'écran cinq minutes chaque heure. Lève-toi, regarde par la fenêtre et laisse ton esprit vagabonder."
+      },
+      "it": {
+        "titre": "Troppe Ore senza Pause",
+        "intro": "Lavorare per ore senza fermarsi consuma l'attenzione. Le pause brevi le permettono di recuperare, così i pensieri restano nitidi.",
+        "suite": "Ogni ora fai cinque minuti lontano dallo schermo. Alzati, guarda fuori dalla finestra e lascia vagare la mente."
+      },
+      "pl": {
+        "titre": "Długie godziny bez przerw",
+        "intro": "Praca godzinami bez pauzy zużywa uwagę. Krótkie przerwy pozwalają jej się odbudować, więc myślenie pozostaje ostre.",
+        "suite": "Co godzinę odejdź na pięć minut od ekranu. Wstań, popatrz przez okno i pozwól myślom swobodnie płynąć."
+      },
+      "pt-BR": {
+        "titre": "Longos Períodos sem Pausa",
+        "intro": "Trabalhar por horas sem parar desgasta a atenção. Pausas curtas deixam que ela se recupere, e o pensamento continua afiado.",
+        "suite": "Fique cinco minutos longe da tela a cada hora. Levante, olhe pela janela e deixe a mente vagar."
+      },
+      "ro": {
+        "titre": "Ore lungi fără pauze",
+        "intro": "Dacă lucrezi ore întregi fără pauză, atenția se tocește. Pauzele scurte o lasă să se refacă, iar gândirea rămâne ascuțită.",
+        "suite": "Fă cinci minute de pauză departe de ecran în fiecare oră. Ridică-te, privește pe geam și lasă-ți mintea să hoinărească."
+      },
+      "cs": {
+        "titre": "Dlouhé úseky bez pauzy",
+        "intro": "Práce celé hodiny bez přestávky pozornost vyčerpává. Krátké pauzy jí dovolí se zotavit, takže tvé myšlení zůstane ostré.",
+        "suite": "Každou hodinu si dej pět minut od obrazovky. Postav se, podívej se z okna a nech myšlenky bloudit."
+      },
+      "tr": {
+        "titre": "Molasız Uzun Süreler",
+        "intro": "Saatlerce ara vermeden çalışmak dikkati yıpratır. Kısa molalar onu toparlar ve düşüncen keskin kalır.",
+        "suite": "Her saat ekrandan beş dakika uzaklaş. Ayağa kalk, pencereden dışarı bak ve zihnin dolaşsın."
+      },
+      "el": {
+        "titre": "Πολλή Ώρα Χωρίς Διαλείμματα",
+        "intro": "Η δουλειά για ώρες χωρίς παύση φθείρει την προσοχή. Τα σύντομα διαλείμματα της επιτρέπουν να ανακάμψει, ώστε η σκέψη σου να μένει καθαρή.",
+        "suite": "Κάθε ώρα απομακρύνσου πέντε λεπτά από την οθόνη. Σήκω, κοίτα έξω από το παράθυρο και άσε το μυαλό σου να περιπλανηθεί."
       }
     },
     {
@@ -105,6 +385,46 @@
         "titre": "Stress and Recovery",
         "intro": "Ongoing pressure makes it harder to think clearly. Building real recovery into the week, like time outside or time with friends, helps the mind reset.",
         "suite": "Plan one thing a day that isn't work or a screen. It is not a reward, it is part of keeping ur focus."
+      },
+      "fr": {
+        "titre": "Stress et Récupération",
+        "intro": "Une pression continue rend plus difficile de penser clairement. Prévoir une vraie récupération dans la semaine, comme du temps dehors ou avec des amis, aide l'esprit à se remettre à zéro.",
+        "suite": "Prévois chaque jour une chose qui n'est ni du travail ni un écran. Ce n'est pas une récompense, ça fait partie de ta concentration."
+      },
+      "it": {
+        "titre": "Stress e Recupero",
+        "intro": "Una pressione continua rende più difficile pensare con chiarezza. Inserire nella settimana un vero recupero, come stare all'aperto o con gli amici, aiuta la mente a ripartire.",
+        "suite": "Pianifica una cosa al giorno che non sia lavoro né schermo. Non è un premio, fa parte di ciò che mantiene la tua concentrazione."
+      },
+      "pl": {
+        "titre": "Stres i regeneracja",
+        "intro": "Ciągła presja utrudnia jasne myślenie. Wpisanie w tydzień prawdziwej regeneracji, na przykład czasu na dworze albo ze znajomymi, pomaga umysłowi się zresetować.",
+        "suite": "Zaplanuj jedną rzecz dziennie, która nie jest pracą ani ekranem. To nie nagroda, tylko część dbania o twoje skupienie."
+      },
+      "pt-BR": {
+        "titre": "Estresse e Recuperação",
+        "intro": "A pressão contínua dificulta pensar com clareza. Incluir recuperação de verdade na semana, como tempo ao ar livre ou com amigos, ajuda a mente a recomeçar.",
+        "suite": "Planeje uma coisa por dia que não seja trabalho nem tela. Não é um prêmio, é parte de manter seu foco."
+      },
+      "ro": {
+        "titre": "Stresul și refacerea",
+        "intro": "Presiunea continuă îngreunează gândirea limpede. O refacere reală în cursul săptămânii, cum ar fi timpul în aer liber sau cu prietenii, ajută mintea să se reseteze.",
+        "suite": "Planifică în fiecare zi un lucru care nu e muncă și nu e ecran. Nu e o recompensă, ci parte din păstrarea concentrării tale."
+      },
+      "cs": {
+        "titre": "Stres a zotavení",
+        "intro": "Dlouhodobý tlak ztěžuje jasné myšlení. Skutečné zotavení v týdnu, třeba čas venku nebo s přáteli, pomáhá mysli se vynulovat.",
+        "suite": "Naplánuj si na každý den jednu věc, která není práce ani obrazovka. Není to odměna, je to součást udržení soustředění."
+      },
+      "tr": {
+        "titre": "Stres ve Toparlanma",
+        "intro": "Süren baskı net düşünmeyi zorlaştırır. Haftaya gerçek bir toparlanma koymak, mesela dışarıda ya da arkadaşlarla vakit geçirmek, zihnin sıfırlanmasına yardımcı olur.",
+        "suite": "Günde iş ya da ekran olmayan bir şey planla. Bu bir ödül değil, odağını korumanın parçası."
+      },
+      "el": {
+        "titre": "Στρες και Ανάρρωση",
+        "intro": "Η διαρκής πίεση κάνει πιο δύσκολη τη καθαρή σκέψη. Αν χτίσεις πραγματική ανάπαυση μέσα στην εβδομάδα, όπως χρόνο έξω ή με φίλους, το μυαλό ξαναρχίζει από την αρχή.",
+        "suite": "Σχεδίασε κάτι κάθε μέρα που δεν είναι δουλειά ούτε οθόνη. Δεν είναι ανταμοιβή, είναι μέρος του να κρατάς τη συγκέντρωσή σου."
       }
     }
   ]

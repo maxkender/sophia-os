@@ -1,0 +1,725 @@
+{
+ "id": "cp-018",
+ "format": "remake",
+ "chiffresSerif": true,
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+  "vues": 98400,
+  "publie_le": "2026-12-11",
+  "accroche": "fun exercises to rediscover yourself part 2"
+ },
+ "titre": {
+  "en": "fun exercises to rediscover yourself part 2",
+  "hu": "szórakoztató gyakorlatok, hogy újra felfedezd önmagad – 2. rész",
+  "sr": "zabavne vežbe da ponovo otkriješ sebe – 2. deo",
+  "it": "esercizi divertenti per riscoprire te stessa – parte 2",
+  "pt-BR": "exercícios divertidos pra se redescobrir – parte 2",
+  "ro": "exerciții distractive ca să te redescoperi – partea 2",
+  "tr": "kendini yeniden keşfetmek için eğlenceli egzersizler – 2. bölüm"
+ },
+ "legendes": {
+  "en": "save this for a slow evening\n\n#journaling #selfdiscovery #selflove #journal #inspiration",
+  "hu": "mentsd el egy nyugodt estére\n\n#naplóírás #önismeret #önszeretet #napló #inspiráció",
+  "sr": "sačuvaj za neko mirno veče\n\n#dnevnik #samospoznaja #ljubavpremasebi #pisanje #inspiracija",
+  "it": "salvalo per una serata tranquilla\n\n#journaling #conoscersi #amorperséstessi #diario #ispirazione",
+  "pt-BR": "salva pra uma noite tranquila\n\n#journaling #autoconhecimento #amorproprio #diario #inspiracao",
+  "ro": "salvează-l pentru o seară liniștită\n\n#jurnal #autocunoastere #iubiredesine #journaling #inspiratie",
+  "tr": "sakin bir akşam için kaydet\n\n#günlük #kendinikeşfet #kendinisev #journaling #ilham"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/-7715406933695482642"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#0A0A0A",
+  "sous": "#0A0A0A"
+ },
+ "notes": "Preuve : « fun exercises to rediscover yourself part 2 » (98,4 k vues, publié le 11/12), en tête des posts prouvés depuis le 14/12 ; laissé le 14/12 puis refait le 16/12 (règle du 14/12 : on n'écarte rien). Son post rose (fond #FBF0F4), texte noir, chiffres en serif. Remake SANS IA de ses 6 slides : ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés. Ce qui ne pouvait pas rester : en 2, ses captures d'écran de reposts (autre appli) retirées, son carnet gardé ; en 3, ses deux images du film retirées, ses boîtes gardées (le bout de son titre posé sur leur bord effacé pixel par pixel, retouche `encre`) ; en 4, sa photo de carnet estompée sous le texte retirée (le texte la recouvrait) ; en 5, sa capture de page Wikipédia d'une artiste retirée, le titre du journal flouté ; en 6, sa photo d'autel rognée au bord de son titre (le titre recouvrait un serpent dessiné). Sa couverture gardée telle quelle (page de magazine en anglais, personne aux yeux cachés). Slide d'appli en 4 : Sophia sur SES boîtes (slide 3), « learn something new » ; Artura sur « Gray Weather, Grande Jatte » de Seurat (vers 1886–88, The Met 438015), « find art that feels like you ». Traduit à la main.",
+ "images": {
+  "images/source/7717977925915561238/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+   "slide": 1
+  },
+  "images/source/7717977925915561238/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+   "slide": 2
+  },
+  "images/source/7717977925915561238/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+   "slide": 3
+  },
+  "images/source/7717977925915561238/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+   "slide": 4
+  },
+  "images/source/7717977925915561238/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+   "slide": 5
+  },
+  "images/source/7717977925915561238/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7717977925915561238",
+   "slide": 6
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/seurat-grande-jatte-gris.jpg": {
+   "musee": "The Met",
+   "id": "438015",
+   "titre": "Gray Weather, Grande Jatte",
+   "artiste": "Georges Seurat",
+   "date": "ca. 1886–88",
+   "url": "https://www.metmuseum.org/art/collection/search/438015"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7717977925915561238/1.jpg",
+   "retouches": [
+    {
+     "type": "encre",
+     "box": [
+      350,
+      806,
+      210,
+      28
+     ],
+     "seuil": 160
+    }
+   ],
+   "efface": [
+    [
+     20,
+     575,
+     880,
+     210
+    ],
+    [
+     20,
+     785,
+     330,
+     65
+    ],
+    [
+     220,
+     783,
+     330,
+     27
+    ]
+   ],
+   "obstacles": [
+    [
+     365,
+     110,
+     595,
+     420
+    ],
+    [
+     340,
+     800,
+     740,
+     550
+    ]
+   ],
+   "bloc": {
+    "min": 0.6,
+    "x": 24.3,
+    "base": 656,
+    "titre": 103.6,
+    "pas": 101,
+    "sous": 52,
+    "pasSous": 52,
+    "xSous": 39,
+    "ecart": 74,
+    "bas": 860
+   },
+   "en": {
+    "titre": "fun exercises to\nrediscover yourself",
+    "sous": "part 2"
+   },
+   "hu": {
+    "titre": "szórakoztató gyakorlatok, hogy újra felfedezd önmagad",
+    "sous": "2. rész"
+   },
+   "sr": {
+    "titre": "zabavne vežbe da ponovo otkriješ sebe",
+    "sous": "2. deo"
+   },
+   "it": {
+    "titre": "esercizi divertenti per riscoprire te stessa",
+    "sous": "parte 2"
+   },
+   "pt-BR": {
+    "titre": "exercícios divertidos pra se redescobrir",
+    "sous": "parte 2"
+   },
+   "ro": {
+    "titre": "exerciții distractive ca să te redescoperi",
+    "sous": "partea 2"
+   },
+   "tr": {
+    "titre": "kendini yeniden keşfetmek için eğlenceli egzersizler",
+    "sous": "2. bölüm"
+   }
+  },
+  {
+   "image": "images/source/7717977925915561238/2.jpg",
+   "efface": [
+    [
+     30,
+     175,
+     1050,
+     760
+    ],
+    [
+     712,
+     935,
+     368,
+     330
+    ]
+   ],
+   "obstacles": [
+    [
+     245,
+     935,
+     470,
+     330
+    ]
+   ],
+   "bloc": {
+    "min": 0.6,
+    "x": 41.9,
+    "base": 232,
+    "titre": 69.9,
+    "pas": 68.4,
+    "sous": 60,
+    "pasSous": 60,
+    "xSous": 44.6,
+    "ecart": 63,
+    "bas": 930,
+    "droiteSous": 1045
+   },
+   "en": {
+    "titre": "go through your own social\nmedia (especially reposts)\nfrom the perspective of another\nperson and note down any\nobservations/assumptions\nabout yourself",
+    "sous": "example:\n-likes dogs\n-misses her ex\n-has a bad family situation"
+   },
+   "hu": {
+    "titre": "nézd át a saját közösségi médiádat (főleg a megosztásaidat) egy másik ember szemével, és írd le, milyen megfigyelései/feltételezései lennének rólad",
+    "sous": "például:\n-szereti a kutyákat\n-hiányzik neki az exe\n-nehéz a családi helyzete"
+   },
+   "sr": {
+    "titre": "prođi kroz svoje društvene mreže (naročito repostove) iz ugla neke druge osobe i zapiši sva zapažanja/pretpostavke o sebi",
+    "sous": "primer:\n-voli pse\n-nedostaje joj bivši\n-ima tešku porodičnu situaciju"
+   },
+   "it": {
+    "titre": "guarda i tuoi social (soprattutto i repost) dal punto di vista di un'altra persona e annota ogni osservazione/supposizione su di te",
+    "sous": "esempio:\n-ama i cani\n-le manca il suo ex\n-ha una situazione familiare difficile"
+   },
+   "pt-BR": {
+    "titre": "olhe suas próprias redes sociais (principalmente os reposts) do ponto de vista de outra pessoa e anote qualquer observação/suposição sobre você",
+    "sous": "exemplo:\n-gosta de cachorros\n-sente falta do ex\n-tem uma situação familiar difícil"
+   },
+   "ro": {
+    "titre": "parcurge-ți propriile rețele sociale (mai ales distribuirile) din perspectiva altcuiva și notează orice observații/presupuneri despre tine",
+    "sous": "exemplu:\n-iubește câinii\n-îi e dor de fostul\n-are o situație grea în familie"
+   },
+   "tr": {
+    "titre": "kendi sosyal medyana (özellikle yeniden paylaşımlarına) başka birinin gözünden bak ve kendin hakkındaki gözlemleri/varsayımları not al",
+    "sous": "örnek:\n-köpekleri seviyor\n-eski sevgilisini özlüyor\n-zor bir aile durumu var"
+   }
+  },
+  {
+   "image": "images/source/7717977925915561238/3.jpg",
+   "retouches": [
+    {
+     "type": "encre",
+     "box": [
+      618,
+      318,
+      56,
+      90
+     ],
+     "seuil": 110
+    }
+   ],
+   "efface": [
+    [
+     25,
+     140,
+     593,
+     790
+    ],
+    [
+     30,
+     930,
+     580,
+     355
+    ],
+    [
+     605,
+     750,
+     475,
+     535
+    ],
+    [
+     625,
+     700,
+     340,
+     45
+    ],
+    [
+     660,
+     215,
+     345,
+     28
+    ]
+   ],
+   "obstacles": [
+    [
+     672,
+     250,
+     413,
+     445
+    ]
+   ],
+   "bloc": {
+    "min": 0.6,
+    "x": 34.5,
+    "base": 213,
+    "titre": 92.3,
+    "pas": 86.5,
+    "sous": 52,
+    "pasSous": 51.7,
+    "xSous": 39.7,
+    "ecart": 65,
+    "bas": 930,
+    "droite": 680
+   },
+   "blocs": [
+    {
+     "min": 0.6,
+     "x": 669.8,
+     "base": 236,
+     "titre": 26.6,
+     "pas": 27,
+     "bas": 250,
+     "droite": 1060
+    }
+   ],
+   "en": {
+    "titre": "create a yearly\ntradition to\ncapture yourself",
+    "sous": "for example: every year,\nI create a box that\nsymbolises me and how\nI’ve changed in the past\nyear (I decorate it, add\nitems that symbolise me,\nand add it to my\ncollection) this idea is\nfrom the movie white\noleander",
+    "blocs": [
+     {
+      "titre": "example from my collection:"
+     }
+    ]
+   },
+   "hu": {
+    "titre": "teremts egy évenkénti hagyományt, ami megörökít téged",
+    "sous": "például: minden évben készítek egy dobozt, ami engem jelképez, és azt, hogyan változtam az elmúlt évben (feldíszítem, olyan tárgyakat teszek bele, amik engem jelképeznek, és hozzáteszem a gyűjteményemhez). az ötlet a fehér leander című filmből származik",
+    "blocs": [
+     {
+      "titre": "egy példa a gyűjteményemből:"
+     }
+    ]
+   },
+   "sr": {
+    "titre": "napravi godišnju tradiciju koja beleži tebe",
+    "sous": "na primer: svake godine napravim kutiju koja simbolizuje mene i kako sam se promenila prethodne godine (ukrasim je, dodam predmete koji me simbolizuju i dodam je u svoju kolekciju). ideja je iz filma beli oleandar",
+    "blocs": [
+     {
+      "titre": "primer iz moje kolekcije:"
+     }
+    ]
+   },
+   "it": {
+    "titre": "crea una tradizione annuale per catturare chi sei",
+    "sous": "per esempio: ogni anno creo una scatola che mi rappresenta e mostra come sono cambiata nell'ultimo anno (la decoro, aggiungo oggetti che mi rappresentano e la aggiungo alla mia collezione). l'idea viene dal film white oleander",
+    "blocs": [
+     {
+      "titre": "esempio dalla mia collezione:"
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "crie uma tradição anual pra registrar quem você é",
+    "sous": "por exemplo: todo ano eu crio uma caixa que me representa e mostra como eu mudei no último ano (eu decoro, coloco objetos que me representam e junto à minha coleção). essa ideia veio do filme deixe-me viver",
+    "blocs": [
+     {
+      "titre": "exemplo da minha coleção:"
+     }
+    ]
+   },
+   "ro": {
+    "titre": "creează o tradiție anuală care să te surprindă",
+    "sous": "de exemplu: în fiecare an fac o cutie care mă reprezintă și arată cum m-am schimbat în ultimul an (o decorez, pun obiecte care mă reprezintă și o adaug la colecția mea). ideea e din filmul white oleander",
+    "blocs": [
+     {
+      "titre": "exemplu din colecția mea:"
+     }
+    ]
+   },
+   "tr": {
+    "titre": "kendini yakalamak için her yıl tekrarlanan bir gelenek oluştur",
+    "sous": "örneğin: her yıl beni ve geçen yıl nasıl değiştiğimi simgeleyen bir kutu hazırlıyorum (süslüyorum, beni simgeleyen eşyalar koyuyorum ve koleksiyonuma ekliyorum). bu fikir beyaz zakkum filminden",
+    "blocs": [
+     {
+      "titre": "koleksiyonumdan bir örnek:"
+     }
+    ]
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7717977925915561238/3.jpg",
+     "box": [
+      672,
+      250,
+      408,
+      445
+     ],
+     "a": [
+      580,
+      110
+     ],
+     "echelle": 0.85
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/seurat-grande-jatte-gris.jpg",
+     "a": [
+      590,
+      110,
+      430,
+      360
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     120,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     110,
+     360,
+     400
+    ],
+    [
+     560,
+     90,
+     500,
+     420
+    ]
+   ],
+   "bloc": {
+    "min": 0.6,
+    "x": 34.5,
+    "base": 640,
+    "titre": 92.3,
+    "pas": 90,
+    "sous": 56,
+    "pasSous": 58,
+    "xSous": 39.7,
+    "ecart": 78,
+    "bas": 1280,
+    "droiteSous": 1045
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn something new",
+     "sous": "notice which topics you keep coming back to. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "find art that feels like you",
+     "sous": "notice which paintings you keep coming back to. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj valami újat",
+     "sous": "figyeld meg, mely témákhoz térsz vissza újra és újra. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "találd meg a hozzád illő művészetet",
+     "sous": "figyeld meg, mely festményekhez térsz vissza újra és újra. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "nauči nešto novo",
+     "sous": "primeti kojim temama se stalno vraćaš. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "pronađi umetnost koja liči na tebe",
+     "sous": "primeti kojim slikama se stalno vraćaš. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara qualcosa di nuovo",
+     "sous": "nota a quali argomenti torni sempre. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "trova l'arte che ti somiglia",
+     "sous": "nota a quali quadri torni sempre. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda algo novo",
+     "sous": "perceba a quais assuntos você sempre volta. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "encontre a arte que tem a sua cara",
+     "sous": "perceba a quais pinturas você sempre volta. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață ceva nou",
+     "sous": "observă la ce subiecte tot revii. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "găsește arta care ți se potrivește",
+     "sous": "observă la ce picturi tot revii. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "yeni bir şey öğren",
+     "sous": "hep geri döndüğün konuları fark et. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "sana benzeyen sanatı bul",
+     "sous": "hep geri döndüğün tabloları fark et. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7717977925915561238/4.jpg",
+   "efface": [
+    [
+     0,
+     90,
+     1080,
+     1010
+    ]
+   ],
+   "obstacles": [],
+   "bloc": {
+    "min": 0.6,
+    "x": 70.2,
+    "base": 475,
+    "titre": 111.4,
+    "pas": 109,
+    "sous": 68.7,
+    "pasSous": 68.7,
+    "xSous": 70.6,
+    "ecart": 84,
+    "bas": 1300,
+    "droiteSous": 1045
+   },
+   "en": {
+    "titre": "notes for your\nbiography",
+    "sous": "what are some events that\nshould definitely make it into\nyour biography? you could\ndedicate a whole journal to the\n(imaginary) person that will\nwrite your biography after\nyou pass"
+   },
+   "hu": {
+    "titre": "jegyzetek az életrajzodhoz",
+    "sous": "milyen eseményeknek kell mindenképp bekerülniük az életrajzodba? egy egész naplót szentelhetsz annak a (képzeletbeli) embernek, aki majd megírja az életrajzodat, ha már nem leszel"
+   },
+   "sr": {
+    "titre": "beleške za tvoju biografiju",
+    "sous": "koji događaji obavezno moraju da uđu u tvoju biografiju? možeš da posvetiš ceo dnevnik (zamišljenoj) osobi koja će napisati tvoju biografiju kad te više ne bude"
+   },
+   "it": {
+    "titre": "appunti per la tua biografia",
+    "sous": "quali eventi dovrebbero assolutamente finire nella tua biografia? potresti dedicare un intero diario alla persona (immaginaria) che scriverà la tua biografia dopo che non ci sarai più"
+   },
+   "pt-BR": {
+    "titre": "anotações pra sua biografia",
+    "sous": "quais acontecimentos precisam entrar na sua biografia? você pode dedicar um diário inteiro à pessoa (imaginária) que vai escrever sua biografia depois que você se for"
+   },
+   "ro": {
+    "titre": "notițe pentru biografia ta",
+    "sous": "ce evenimente ar trebui neapărat să intre în biografia ta? poți dedica un jurnal întreg persoanei (imaginare) care îți va scrie biografia după ce nu vei mai fi"
+   },
+   "tr": {
+    "titre": "biyografin için notlar",
+    "sous": "biyografine mutlaka girmesi gereken olaylar neler? biyografini sen gittikten sonra yazacak (hayali) kişiye bütün bir günlük ayırabilirsin"
+   }
+  },
+  {
+   "image": "images/source/7717977925915561238/5.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      505,
+      935,
+      230,
+      62
+     ],
+     "rayon": 6
+    }
+   ],
+   "efface": [
+    [
+     585,
+     60,
+     460,
+     820
+    ],
+    [
+     30,
+     415,
+     920,
+     515
+    ],
+    [
+     30,
+     930,
+     465,
+     100
+    ]
+   ],
+   "obstacles": [
+    [
+     500,
+     930,
+     545,
+     350
+    ]
+   ],
+   "bloc": {
+    "min": 0.6,
+    "x": 41.4,
+    "base": 487,
+    "titre": 101,
+    "pas": 101,
+    "sous": 60,
+    "pasSous": 60.2,
+    "xSous": 48.6,
+    "ecart": 82,
+    "bas": 1030,
+    "droiteSous": 1045
+   },
+   "en": {
+    "titre": "write a wikipedia\npage about yourself",
+    "sous": "pretend you are famous and\nwrite a profile about yourself\nfor wikipedia. include what\nyou do, like, are known for, your\npersona, looks, history, lines\nyou’ve said, etc"
+   },
+   "hu": {
+    "titre": "írj magadról egy wikipédia-oldalt",
+    "sous": "tegyél úgy, mintha híres lennél, és írj magadról egy wikipédia-szócikket. írd bele, mit csinálsz, mit szeretsz, miről vagy ismert, a személyiséged, a külsőd, a történeted, a híres mondataidat stb."
+   },
+   "sr": {
+    "titre": "napiši stranicu o sebi na vikipediji",
+    "sous": "zamisli da si poznata i napiši svoj profil za vikipediju. navedi čime se baviš, šta voliš, po čemu si poznata, svoju personu, izgled, istoriju, rečenice koje si izgovorila itd."
+   },
+   "it": {
+    "titre": "scrivi una pagina wikipedia su di te",
+    "sous": "fai finta di essere famosa e scrivi un profilo su di te per wikipedia. includi cosa fai, cosa ti piace, per cosa sei conosciuta, il tuo personaggio, il tuo aspetto, la tua storia, le frasi che hai detto, ecc."
+   },
+   "pt-BR": {
+    "titre": "escreva uma página da wikipédia sobre você",
+    "sous": "finja que você é famosa e escreva um perfil sobre você pra wikipédia. inclua o que você faz, gosta, pelo que é conhecida, sua persona, aparência, história, frases que você já disse etc"
+   },
+   "ro": {
+    "titre": "scrie o pagină de wikipedia despre tine",
+    "sous": "prefă-te că ești celebră și scrie un profil despre tine pentru wikipedia. include ce faci, ce îți place, pentru ce ești cunoscută, personajul tău, cum arăți, povestea ta, replici pe care le-ai spus etc."
+   },
+   "tr": {
+    "titre": "kendin hakkında bir vikipedi sayfası yaz",
+    "sous": "ünlü olduğunu hayal et ve vikipedi için kendin hakkında bir profil yaz. ne yaptığını, neyi sevdiğini, neyle tanındığını, karakterini, görünüşünü, geçmişini, söylediğin sözleri vb. ekle"
+   }
+  },
+  {
+   "image": "images/source/7717977925915561238/6.jpg",
+   "efface": [
+    [
+     30,
+     435,
+     515,
+     300
+    ],
+    [
+     540,
+     365,
+     165,
+     905
+    ]
+   ],
+   "obstacles": [
+    [
+     705,
+     365,
+     340,
+     905
+    ],
+    [
+     25,
+     885,
+     505,
+     380
+    ]
+   ],
+   "bloc": {
+    "min": 0.6,
+    "x": 38.2,
+    "base": 542,
+    "titre": 110.6,
+    "pas": 108,
+    "sous": 56.7,
+    "pasSous": 57,
+    "xSous": 46.7,
+    "ecart": 71,
+    "bas": 880,
+    "sousMin": 50
+   },
+   "en": {
+    "titre": "make an alter\nfor yourself",
+    "sous": "love and worship yourself"
+   },
+   "hu": {
+    "titre": "készíts oltárt magadnak",
+    "sous": "szeresd és tiszteld magad"
+   },
+   "sr": {
+    "titre": "napravi oltar za sebe",
+    "sous": "voli i obožavaj sebe"
+   },
+   "it": {
+    "titre": "crea un altare per te stessa",
+    "sous": "amati e venerati"
+   },
+   "pt-BR": {
+    "titre": "monte um altar pra você",
+    "sous": "se ame e se venere"
+   },
+   "ro": {
+    "titre": "fă-ți un altar pentru tine",
+    "sous": "iubește-te și venerează-te"
+   },
+   "tr": {
+    "titre": "kendine bir sunak yap",
+    "sous": "kendini sev ve yücelt"
+   }
+  }
+ ]
+}

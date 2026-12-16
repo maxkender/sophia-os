@@ -33,6 +33,7 @@ import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, Gi
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
+import { lireImportsManquants } from "@/features/bleo/api";
 import { listerReserveLabels } from "@/features/moteur/api";
 import { cn } from "@/lib/utils";
 
@@ -57,8 +58,8 @@ import { PanneauLabel } from "./PanneauLabel";
 import { PanneauSujets } from "./PanneauSujets";
 import type { SujetRecherche } from "./sujets";
 import {
-  type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, referencesParHandle,
-  sansApercu,
+  type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, filesTestParLabel, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition,
+  referencesParHandle, sansApercu,
 } from "./propositions";
 import { compterSources, lireSources, rangerSources, regleDeLaVue, REGLES_DEFAUT, sectionDuLabel, sourcesParHandle } from "./sources";
 import { couleurSection, PASTILLE_A_CREER, PASTILLE_PODZ } from "./teintes";
@@ -97,6 +98,9 @@ export function PageBible() {
   // 11/12 : les comptes modèles de tous les podz, même arrêtés : une proposition dit si son compte est déjà en référence.
   const modelesTous = useQuery({ queryKey: ["pods", "modeles-tous"], queryFn: lireModelesTousPodz, staleTime: 5 * 60_000 });
   const [vue, setVue] = React.useState<Vue>("a_importer");
+  // 16/12 (Max) : la file de test des imports de chaque label (`bleo_imports_manquants`), pour dire sous chaque label de
+  // l'onglet « Propositions » s'il faut importer ou pas. Lue seulement sur cet onglet ; hors de la clé « bible ».
+  const filesTest = useQuery({ queryKey: ["bible-files-test-imports"], queryFn: lireImportsManquants, staleTime: 5 * 60_000, enabled: estVuePropositions(vue) });
   const [recherche, setRecherche] = React.useState("");
   // 14/12 : la recherche (sujet des éclaireurs) dont on regarde les cartes dans « Propositions » ; rien : toutes.
   const [sujetVu, setSujetVu] = React.useState<SujetRecherche | null>(null);
@@ -186,7 +190,11 @@ export function PageBible() {
       enRoute.set(labelId, (enRoute.get(labelId) ?? 0) + 1);
     }
     const m = new Map<string, BesoinLabel>();
-    const ids = new Set([...(reserves.data ?? []).map((r) => r.label_id), ...sourcesActives.keys(), ...enRoute.keys()]);
+    // 16/12 : la file de test (absente tant qu'elle n'est pas lue, ou si elle n'a pas pu l'être : pas de conseil).
+    const fileDe = filesTest.data ? filesTestParLabel(filesTest.data) : null;
+    const ids = new Set([
+      ...(reserves.data ?? []).map((r) => r.label_id), ...sourcesActives.keys(), ...enRoute.keys(), ...(fileDe?.keys() ?? []), ...labelsCentPodz,
+    ]);
     const reserveDe = new Map((reserves.data ?? []).map((r) => [r.label_id, r]));
     for (const id of ids) {
       const r = reserveDe.get(id);
@@ -195,12 +203,14 @@ export function PageBible() {
         reserveJours: r?.reserve_jours ?? null,
         sources: donnees.data ? sourcesActives.get(id) ?? 0 : null,
         enRoute: enRoute.get(id) ?? 0,
+        fileTest: fileDe ? fileDe.get(id) ?? null : undefined,
+        centPodz: labelsCentPodz.has(id),
       });
     }
     return m;
     // carteDe / etapeDe se recalculent à chaque rendu : leurs vraies dépendances sont listées ici.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs]);
+  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs, filesTest.data]);
 
   // Les labels à podzer validés : jamais importés, rangés avec leurs comptes dans « Mise à jour hebdo » (catégorie Podz).
   const blocsPodz = toutes.filter(estPodzValide);

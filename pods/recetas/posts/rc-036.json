@@ -1,0 +1,397 @@
+{
+ "id": "rc-036",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7561019178010905864",
+  "vues": 289300,
+  "publie_le": "2025-10-14",
+  "accroche": "senin yargılaman önemli değil"
+ },
+ "titre": {
+  "es": "lo que importa es que yo quiero",
+  "en": "what matters is that i want it",
+  "hu": "az számít, hogy én akarom",
+  "sr": "bitno je da ja to želim",
+  "it": "conta che lo voglio io",
+  "ro": "contează că eu vreau",
+  "pt-BR": "o que importa é que eu quero"
+ },
+ "legendes": {
+  "es": "hazlo por ti 🤍\n\n#dieta #bajardepeso #motivacion #amorpropio #comidasaludable",
+  "en": "do it for you 🤍\n\n#weightloss #motivation #selflove #healthyeating #healthyhabits",
+  "hu": "magadért csináld 🤍\n\n#fogyas #motivacio #onszeretet #egeszseges #dieta",
+  "sr": "uradi to zbog sebe 🤍\n\n#mrsavljenje #motivacija #ljubavpremasebi #zdravahrana #dijeta",
+  "it": "fallo per te 🤍\n\n#dimagrire #motivazione #amorperse #mangiaresano #dieta",
+  "ro": "fă-o pentru tine 🤍\n\n#slabire #motivatie #iubiredesine #mancaresanatoasa #dieta",
+  "pt-BR": "faz por você 🤍\n\n#emagrecimento #motivacao #amorproprio #comidasaudavel #dieta"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7561019178010905864"
+ },
+ "notes": "Remake de son post à 289,3 k vues (@diyetteyz, 14/10/2025, 2 collages de quatre photos : la balance à 90,4 kg et ses plats d'avant, puis la balance à 50,5 kg et ses repas d'après), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. « senin yargılaman önemli değil » / « önemli olan benim istemem » : « tu juicio no importa » / « lo que importa es que yo quiero ». La marque de la balance floutée en doux. Slide Calyra AJOUTÉE à la fin (un bol de fruits de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7561019178010905864/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7561019178010905864",
+   "slide": 1
+  },
+  "images/source/7561019178010905864/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7561019178010905864",
+   "slide": 2
+  },
+  "images/banque/bol-frutas-variadas.jpg": {
+   "source": "banque",
+   "banque": "12b68e58-4519-461f-a78d-1a8777f54330"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7561019178010905864/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      120,
+      580,
+      200,
+      80
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      250,
+      891,
+      579,
+      66
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      250,
+      961,
+      579,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "tu juicio",
+    "t2": "no importa"
+   },
+   "en": {
+    "t1": "your judgment",
+    "t2": "doesn't matter"
+   },
+   "hu": {
+    "t1": "a te ítéleted",
+    "t2": "nem számít"
+   },
+   "sr": {
+    "t1": "tvoje mišljenje",
+    "t2": "nije bitno"
+   },
+   "it": {
+    "t1": "il tuo giudizio",
+    "t2": "non conta"
+   },
+   "ro": {
+    "t1": "judecata ta",
+    "t2": "nu contează"
+   },
+   "pt-BR": {
+    "t1": "o seu julgamento",
+    "t2": "não importa"
+   }
+  },
+  {
+   "image": "images/source/7561019178010905864/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      120,
+      610,
+      220,
+      80
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      319,
+      893,
+      441,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      319,
+      968,
+      441,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "lo que importa",
+    "t2": "es que yo quiero"
+   },
+   "en": {
+    "t1": "what matters",
+    "t2": "is that i want it"
+   },
+   "hu": {
+    "t1": "az számít,",
+    "t2": "hogy én akarom"
+   },
+   "sr": {
+    "t1": "bitno je",
+    "t2": "da ja to želim"
+   },
+   "it": {
+    "t1": "quello che conta",
+    "t2": "è che lo voglio io"
+   },
+   "ro": {
+    "t1": "contează",
+    "t2": "că eu vreau"
+   },
+   "pt-BR": {
+    "t1": "o que importa",
+    "t2": "é que eu quero"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/bol-frutas-variadas.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

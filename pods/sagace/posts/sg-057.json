@@ -24,7 +24,8 @@
   "bg": "Умения 10/10, които научаваш за 24 часа",
   "fi": "10/10 taidot, jotka opit 24 tunnissa",
   "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas",
-  "nl": "10/10 vaardigheden die je in 24 uur kunt leren"
+  "nl": "10/10 vaardigheden die je in 24 uur kunt leren",
+  "da": "10/10-færdigheder, man lærer på 24 timer"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui s'apprennent en 24 heures #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -48,7 +49,8 @@
   "bg": "Умения 10/10, които научаваш за 24 часа #учисвтикток #саморазвитие #умения",
   "fi": "10/10 taidot, jotka opit 24 tunnissa #opitiktokissa #itsensäkehittäminen #taidot",
   "lt": "10/10 įgūdžiai, kuriuos išmoksi per 24 valandas #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "10/10 vaardigheden die je in 24 uur kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10/10 vaardigheden die je in 24 uur kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10/10-færdigheder, man lærer på 24 timer #lærpåtiktok #selvudvikling #færdigheder"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -525,6 +527,28 @@
      },
      {
       "t": "24 UUR",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER,",
+      "cap": 122
+     },
+     {
+      "t": "MAN LÆRER",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "PÅ 24",
+      "cap": 150
+     },
+     {
+      "t": "TIMER",
       "couleur": "brun",
       "cap": 198
      }
@@ -1038,6 +1062,29 @@
     "sous": [
      "2 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "SPIL",
+     [
+      {
+       "t": "GUITAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0s9tJGRpGwI",
+     "titre": "Begynder guitar akkorder",
+     "chaine": "Pædagog Guitar",
+     "vues": "55 t. visninger",
+     "date": "9 år siden",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kXu52PqzzZyov_YcAqK85qP0ppExwrSd9vZTdCZAfoN5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timer at lære"
+    ]
    }
   },
   {
@@ -1547,6 +1594,29 @@
     "sous": [
      "30 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "BAG",
+     [
+      {
+       "t": "VAFLER SELV",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CXh6Rn5FnxQ",
+     "titre": "Sådan bager du nemme vafler | Micki Cheng | GoCook by Coop",
+     "chaine": "GoCook - 100% din ret",
+     "vues": "22 t. visninger",
+     "date": "8 år siden",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/hiWhfb4EpTqQ0vQD4KPo1HZnoXIprnkM6bVn6oBCmRClF6OJ4heSXsByJHw5ivnIJ_QDKn68zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
    }
   },
   {
@@ -2012,6 +2082,27 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "BLIV VED MED",
+     [
+      {
+       "t": "AT VÆRE NYSGERRIG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det, jeg åbner",
+      "i stedet for at scrolle."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2522,6 +2613,29 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "TEGN I",
+     [
+      {
+       "t": "PERSPEKTIV",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y41VbCfpVoE",
+     "titre": "Perspektivtegning",
+     "chaine": "iundervisning.dk",
+     "vues": "106 t. visninger",
+     "date": "15 år siden",
+     "duree": "26:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLGaw3_uwXYzwC5aDCTmtOqPqz6Xr87FIN04IAZzqw1Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
    }
   },
   {
@@ -3031,6 +3145,29 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "RUL",
+     [
+      {
+       "t": "SUSHI SELV",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ukzLCTzobTk",
+     "titre": "Sushi opskrift - Stor begynderguide til 7 populære ruller alle kan lave i eget hjem!",
+     "chaine": "Pandasiadk",
+     "vues": "71 t. visninger",
+     "date": "7 år siden",
+     "duree": "15:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkOmsvVl5A5hh79Iv7cy9fw0RLB7cOB9pdmfex-aveLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
    }
   },
   {
@@ -3539,6 +3676,29 @@
     },
     "sous": [
      "30 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "LAV",
+     [
+      {
+       "t": "TIRAMISU SELV",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nQN25ve_xUQ",
+     "titre": "Tiramisu - nem at lave, svær at holde sig fra!",
+     "chaine": "James' køkken",
+     "vues": "38 t. visninger",
+     "date": "2 år siden",
+     "duree": "8:17",
+     "avatar": "https://yt3.ggpht.com/ysk6wUs5Z1TiL5gsv8J_2a0fzpPL53NHKpp6ViM4FnEBiP6pQR8cpv_VK_3aqsJIRrp5UKmn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
     ]
    }
   }

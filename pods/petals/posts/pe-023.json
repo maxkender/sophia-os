@@ -1,0 +1,549 @@
+{
+  "id": "pe-023",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+    "vues": 1700000,
+    "publie_le": "2026-01-13",
+    "accroche": "the power of being unbothered (mastering the art of indifference)"
+  },
+  "titre": {
+    "en": "the power of being unbothered",
+    "hu": "a nyugodtság ereje",
+    "sr": "moć da te ništa ne dotiče",
+    "it": "il potere di restare impassibile",
+    "pt-BR": "o poder de não se abalar",
+    "ro": "puterea de a rămâne netulburată",
+    "el": "η δύναμη του να μη σε αγγίζει τίποτα"
+  },
+  "legendes": {
+    "en": "#unbothered #psychology",
+    "hu": "#nyugalom #pszichológia",
+    "sr": "#mir #psihologija",
+    "it": "#impassibile #psicologia",
+    "pt-BR": "#paz #psicologia",
+    "ro": "#liniște #psihologie",
+    "el": "#ηρεμία #ψυχολογία"
+  },
+  "musique": {
+    "titre": "Amore mio aiutami - Version 3",
+    "url": "https://www.tiktok.com/music/amore-mio-aiutami-version-3-6829869212895299585"
+  },
+  "notes": "@petalsofemily, photos pleine page, texte « Classique » de TikTok (TikTok Sans) blanc ou noir, effacé par retouche par exemples",
+  "images": {
+    "images/source/7594951334281956663/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 1
+    },
+    "images/source/7594951334281956663/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 2
+    },
+    "images/source/7594951334281956663/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 3
+    },
+    "images/source/7594951334281956663/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 4
+    },
+    "images/source/7594951334281956663/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 5
+    },
+    "images/source/7594951334281956663/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 6
+    },
+    "images/source/7594951334281956663/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7594951334281956663",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/courbet-mer-calme.jpg": {
+      "musee": "The Met",
+      "id": "436005",
+      "titre": "The Calm Sea",
+      "artiste": "Gustave Courbet",
+      "date": "1869",
+      "url": "https://www.metmuseum.org/art/collection/search/436005"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 540,
+          "base": 706.6,
+          "taille": 33.0,
+          "pas": 46,
+          "largeur": 1000,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "align": "centre",
+          "lignesFixes": true,
+          "min": 0.75,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          250,
+          668,
+          580,
+          110
+        ]
+      ],
+      "image": "images/source/7594951334281956663/1.jpg",
+      "en": {
+        "t": "the power of being unbothered\n(mastering the art of indifference)"
+      },
+      "hu": {
+        "t": "a nyugodtság ereje\n(a közöny művészete)"
+      },
+      "sr": {
+        "t": "moć da te ništa ne dotiče\n(umetnost ravnodušnosti)"
+      },
+      "it": {
+        "t": "il potere di restare impassibile\n(l'arte dell'indifferenza)"
+      },
+      "pt-BR": {
+        "t": "o poder de não se abalar\n(a arte da indiferença)"
+      },
+      "ro": {
+        "t": "puterea de a rămâne netulburată\n(arta indiferenței)"
+      },
+      "el": {
+        "t": "η δύναμη του να μη σε αγγίζει τίποτα\n(η τέχνη της αδιαφορίας)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 73,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 440,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "base": 329.7
+        },
+        {
+          "id": "c",
+          "x": 73,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 440,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "apres": "t",
+          "ecart": 84.3
+        }
+      ],
+      "effaceBlanc": [
+        [
+          58,
+          292,
+          475,
+          675
+        ]
+      ],
+      "image": "images/source/7594951334281956663/2.jpg",
+      "en": {
+        "t": "your reaction is a privilege, not a requirement",
+        "c": "• stop handing out your energy like samples at the mall\n• silence is often the most aggressive response you can give\n• when you get angry, you become part of their problem; when you stay calm, they are left with their own chaos\n• if they can lose you, they clearly couldn't afford you\n• indifference screams louder than any argument ever could"
+      },
+      "hu": {
+        "t": "a reakciód kiváltság, nem kötelesség",
+        "c": "• ne osztogasd az energiádat, mint a kóstolót a plázában\n• a csend gyakran a legagresszívabb válasz, amit adhatsz\n• ha dühös leszel, a problémájuk része leszel; ha nyugodt maradsz, ők maradnak a saját káoszukkal\n• ha elveszíthetnek, nyilván nem engedhették meg maguknak\n• a közöny hangosabban kiabál bármilyen vitánál"
+      },
+      "sr": {
+        "t": "tvoja reakcija je privilegija, a ne obaveza",
+        "c": "• prestani da deliš svoju energiju kao degustaciju u tržnom centru\n• tišina je često najagresivniji odgovor koji možeš da daš\n• kad se naljutiš, postaješ deo njihovog problema; kad ostaneš mirna, oni ostaju sa svojim haosom\n• ako mogu da te izgube, očigledno nisu mogli da te priušte\n• ravnodušnost viče glasnije od bilo koje svađe"
+      },
+      "it": {
+        "t": "la tua reazione è un privilegio, non un obbligo",
+        "c": "• smetti di distribuire la tua energia come assaggi al centro commerciale\n• il silenzio è spesso la risposta più aggressiva che puoi dare\n• quando ti arrabbi, diventi parte del loro problema; quando resti calma, restano soli con il loro caos\n• se possono perderti, chiaramente non potevano permetterti\n• l'indifferenza urla più forte di qualsiasi discussione"
+      },
+      "pt-BR": {
+        "t": "sua reação é um privilégio, não uma obrigação",
+        "c": "• pare de distribuir sua energia como degustação no shopping\n• o silêncio muitas vezes é a resposta mais agressiva que você pode dar\n• quando você se irrita, vira parte do problema deles; quando fica calma, eles ficam com o próprio caos\n• se podem te perder, claramente não podiam te bancar\n• a indiferença grita mais alto do que qualquer discussão"
+      },
+      "ro": {
+        "t": "reacția ta e un privilegiu, nu o obligație",
+        "c": "• nu-ți mai împărți energia ca pe mostrele din mall\n• tăcerea e adesea cel mai agresiv răspuns pe care îl poți da\n• când te enervezi, devii parte din problema lor; când rămâi calmă, ei rămân cu propriul haos\n• dacă te pot pierde, clar nu și-au permis să te aibă\n• indiferența strigă mai tare decât orice ceartă"
+      },
+      "el": {
+        "t": "η αντίδρασή σου είναι προνόμιο, όχι υποχρέωση",
+        "c": "• σταμάτα να μοιράζεις την ενέργειά σου σαν δείγματα στο εμπορικό\n• η σιωπή είναι συχνά η πιο επιθετική απάντηση που μπορείς να δώσεις\n• όταν θυμώνεις, γίνεσαι μέρος του προβλήματός τους· όταν μένεις ήρεμη, μένουν με το δικό τους χάος\n• αν μπορούν να σε χάσουν, προφανώς δεν σε άντεχαν οικονομικά\n• η αδιαφορία φωνάζει πιο δυνατά από κάθε καβγά"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 448,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "base": 329.7
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 448,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "apres": "t",
+          "ecart": 84.3
+        }
+      ],
+      "effaceBlanc": [
+        [
+          58,
+          292,
+          480,
+          510
+        ]
+      ],
+      "image": "images/source/7594951334281956663/3.jpg",
+      "en": {
+        "t": "let them misunderstand you",
+        "c": "• you do not need to clear your name in a story that isn't yours\n• trying to prove your worth is the first step to forgetting it\n• their version of you is none of your business\n• let them assume you were wrong while you quietly elevate\n• lions do not lose sleep over the opinions of sheep"
+      },
+      "hu": {
+        "t": "hadd értsenek félre",
+        "c": "• nem kell tisztáznod a neved egy történetben, ami nem a tiéd\n• ha bizonygatod az értékedet, az az első lépés afelé, hogy elfelejtsd\n• a róluk alkotott képed nem a te dolgod\n• hadd higgyék, hogy tévedtél, amíg te csendben feljebb lépsz\n• az oroszlánok nem álmatlankodnak a birkák véleménye miatt"
+      },
+      "sr": {
+        "t": "pusti ih da te pogrešno razumeju",
+        "c": "• ne moraš da čistiš svoje ime u priči koja nije tvoja\n• dokazivanje svoje vrednosti je prvi korak ka tome da je zaboraviš\n• njihova verzija tebe nije tvoja briga\n• pusti ih da misle da si pogrešila dok se ti tiho uzdižeš\n• lavovi ne gube san zbog mišljenja ovaca"
+      },
+      "it": {
+        "t": "lascia che ti fraintendano",
+        "c": "• non devi ripulire il tuo nome in una storia che non è tua\n• cercare di dimostrare il tuo valore è il primo passo per dimenticarlo\n• la loro versione di te non è affar tuo\n• lascia che pensino che avevi torto mentre tu cresci in silenzio\n• i leoni non perdono il sonno per l'opinione delle pecore"
+      },
+      "pt-BR": {
+        "t": "deixe que te entendam errado",
+        "c": "• você não precisa limpar seu nome numa história que não é sua\n• tentar provar seu valor é o primeiro passo para esquecê-lo\n• a versão deles sobre você não é da sua conta\n• deixe que achem que você errou enquanto você cresce em silêncio\n• leões não perdem o sono pela opinião das ovelhas"
+      },
+      "ro": {
+        "t": "lasă-i să te înțeleagă greșit",
+        "c": "• nu trebuie să-ți speli numele într-o poveste care nu e a ta\n• să încerci să-ți dovedești valoarea e primul pas spre a o uita\n• versiunea lor despre tine nu e treaba ta\n• lasă-i să creadă că ai greșit în timp ce tu urci în liniște\n• leii nu-și pierd somnul pentru părerea oilor"
+      },
+      "el": {
+        "t": "άφησέ τους να σε παρεξηγούν",
+        "c": "• δεν χρειάζεται να καθαρίσεις το όνομά σου σε μια ιστορία που δεν είναι δική σου\n• το να προσπαθείς να αποδείξεις την αξία σου είναι το πρώτο βήμα για να την ξεχάσεις\n• η δική τους εκδοχή για σένα δεν σε αφορά\n• άφησέ τους να νομίζουν ότι έκανες λάθος, ενώ εσύ ανεβαίνεις ήσυχα\n• τα λιοντάρια δεν χάνουν τον ύπνο τους για τη γνώμη των προβάτων"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 59,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 556,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "base": 165.7
+        },
+        {
+          "id": "c",
+          "x": 59,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 556,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "apres": "t",
+          "ecart": 83
+        }
+      ],
+      "effaceNoir": [
+        [
+          45,
+          128,
+          580,
+          512
+        ]
+      ],
+      "image": "images/source/7594951334281956663/4.jpg",
+      "en": {
+        "t": "protect your aura at all costs",
+        "c": "• negative energy is contagious; quarantine yourself\n• do not be accessible to everyone who wants to drop their baggage at your door\n• stay in your own lane to avoid unnecessary crashes\n• be so busy loving your life that you have no time for hate, regret, or fear\n• if it drains you, it is not for you"
+      },
+      "hu": {
+        "t": "védd az aurádat mindenáron",
+        "c": "• a negatív energia ragályos; vonulj karanténba\n• ne légy elérhető mindenkinek, aki a te ajtód előtt akarja lerakni a csomagjait\n• maradj a saját sávodban, hogy elkerüld a fölösleges ütközéseket\n• légy annyira elfoglalva az életed szeretetével, hogy ne maradjon időd gyűlöletre, megbánásra vagy félelemre\n• ha lemerít, nem neked való"
+      },
+      "sr": {
+        "t": "čuvaj svoju auru po svaku cenu",
+        "c": "• negativna energija je zarazna; stavi se u karantin\n• ne budi dostupna svakome ko želi da ti ostavi svoj prtljag pred vratima\n• drži se svoje trake da izbegneš nepotrebne sudare\n• budi toliko zauzeta voljenjem svog života da nemaš vremena za mržnju, kajanje ili strah\n• ako te iscrpljuje, nije za tebe"
+      },
+      "it": {
+        "t": "proteggi la tua aura a ogni costo",
+        "c": "• l'energia negativa è contagiosa; mettiti in quarantena\n• non essere disponibile per chiunque voglia lasciare i suoi bagagli davanti alla tua porta\n• resta nella tua corsia per evitare scontri inutili\n• sii così impegnata ad amare la tua vita da non avere tempo per odio, rimpianti o paura\n• se ti prosciuga, non fa per te"
+      },
+      "pt-BR": {
+        "t": "proteja sua aura a qualquer custo",
+        "c": "• energia negativa é contagiosa; fique de quarentena\n• não esteja disponível para todo mundo que quer largar a bagagem na sua porta\n• fique na sua faixa para evitar batidas desnecessárias\n• esteja tão ocupada amando sua vida que não sobre tempo para ódio, arrependimento ou medo\n• se te esgota, não é para você"
+      },
+      "ro": {
+        "t": "protejează-ți aura cu orice preț",
+        "c": "• energia negativă e contagioasă; pune-te în carantină\n• nu fi disponibilă pentru oricine vrea să-și lase bagajele la ușa ta\n• rămâi pe banda ta ca să eviți ciocniri inutile\n• fii atât de ocupată să-ți iubești viața încât să nu ai timp de ură, regrete sau frică\n• dacă te secătuiește, nu e pentru tine"
+      },
+      "el": {
+        "t": "προστάτευσε την αύρα σου με κάθε κόστος",
+        "c": "• η αρνητική ενέργεια είναι μεταδοτική· βάλε τον εαυτό σου σε καραντίνα\n• μην είσαι διαθέσιμη σε όποιον θέλει να αφήσει τις αποσκευές του στην πόρτα σου\n• μείνε στη λωρίδα σου για να αποφύγεις άσκοπες συγκρούσεις\n• να είσαι τόσο απασχολημένη αγαπώντας τη ζωή σου που να μην έχεις χρόνο για μίσος, τύψεις ή φόβο\n• αν σε στραγγίζει, δεν είναι για σένα"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 67,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 298,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "base": 501.7
+        },
+        {
+          "id": "c",
+          "x": 67,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 416,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "apres": "t",
+          "ecart": 84.3
+        }
+      ],
+      "effaceBlanc": [
+        [
+          52,
+          466,
+          436,
+          622
+        ]
+      ],
+      "image": "images/source/7594951334281956663/5.jpg",
+      "en": {
+        "t": "confidence is quiet, insecurity is loud",
+        "c": "• you are not 'too much', they just don't have the capacity\n• acting like the prize is the only way to be treated like one\n• walk like you have a secret that makes you happy\n• the goal isn't to be liked, it's to be respected\n• keep your standards high and your tolerance for drama low"
+      },
+      "hu": {
+        "t": "a magabiztosság csendes, a bizonytalanság hangos",
+        "c": "• nem vagy „túl sok”, nekik nincs elég kapacitásuk\n• ha úgy viselkedsz, mint a fődíj, csak úgy bánnak veled úgy\n• járj úgy, mintha lenne egy titkod, ami boldoggá tesz\n• nem az a cél, hogy kedveljenek, hanem hogy tiszteljenek\n• a mércéd legyen magas, a drámatűrésed alacsony"
+      },
+      "sr": {
+        "t": "samopouzdanje je tiho, nesigurnost je glasna",
+        "c": "• nisi „previše”, oni samo nemaju kapacitet\n• ponašati se kao glavna nagrada je jedini način da te tako i tretiraju\n• hodaj kao da imaš tajnu koja te čini srećnom\n• cilj nije da te vole, nego da te poštuju\n• drži visoke standarde i nisku toleranciju na dramu"
+      },
+      "it": {
+        "t": "la sicurezza è silenziosa, l'insicurezza è rumorosa",
+        "c": "• non sei 'troppo', semplicemente non hanno la capacità\n• comportarti da premio è l'unico modo per essere trattata come tale\n• cammina come se avessi un segreto che ti rende felice\n• l'obiettivo non è piacere, è essere rispettata\n• tieni alti i tuoi standard e bassa la tolleranza al dramma"
+      },
+      "pt-BR": {
+        "t": "confiança é quieta, insegurança é barulhenta",
+        "c": "• você não é 'demais', eles só não têm capacidade\n• agir como o prêmio é o único jeito de ser tratada como um\n• ande como se tivesse um segredo que te faz feliz\n• o objetivo não é ser querida, é ser respeitada\n• mantenha seus padrões altos e sua tolerância a drama baixa"
+      },
+      "ro": {
+        "t": "încrederea e tăcută, nesiguranța e zgomotoasă",
+        "c": "• nu ești „prea mult”, ei doar nu au capacitatea\n• să te porți ca premiul e singurul mod de a fi tratată ca atare\n• mergi ca și cum ai avea un secret care te face fericită\n• scopul nu e să fii plăcută, ci respectată\n• ține-ți standardele sus și toleranța la dramă jos"
+      },
+      "el": {
+        "t": "η αυτοπεποίθηση είναι ήσυχη, η ανασφάλεια είναι θορυβώδης",
+        "c": "• δεν είσαι «υπερβολική», απλώς δεν έχουν τη χωρητικότητα\n• το να φέρεσαι σαν το έπαθλο είναι ο μόνος τρόπος να σε αντιμετωπίσουν έτσι\n• περπάτα σαν να έχεις ένα μυστικό που σε κάνει ευτυχισμένη\n• ο στόχος δεν είναι να σε συμπαθούν, αλλά να σε σέβονται\n• κράτα τα στάνταρ σου ψηλά και την ανοχή σου στο δράμα χαμηλά"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 57,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 500,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "base": 320.7
+        },
+        {
+          "id": "c",
+          "x": 57,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 500,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "apres": "t",
+          "ecart": 84.3
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/courbet-mer-calme.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ],
+        "rogne": 0.012
+      },
+      "image": "images/source/7594951334281956663/6.jpg",
+      "en": {
+        "t": "process the chaos privately so you can shine publicly",
+        "c": "• being unbothered doesn't mean you don't feel; it means you don't react impulsively\n• take the heat out of the moment before you speak\n• don't let a 5-minute issue ruin a 24-hour day\n• sometimes you need somewhere quiet to go before you can be calm\n• (i open the Artura app and learn one painting at a time; slowly i'm becoming an expert in something that's only mine, and the pettiness just fades)"
+      },
+      "hu": {
+        "t": "dolgozd fel a káoszt csendben, hogy a nyilvánosság előtt ragyoghass",
+        "c": "• a nyugodtság nem azt jelenti, hogy nem érzel; azt jelenti, hogy nem reagálsz meggondolatlanul\n• vedd ki a hevet a pillanatból, mielőtt megszólalsz\n• ne hagyd, hogy egy 5 perces gond tönkretegyen egy 24 órás napot\n• néha kell egy csendes hely, mielőtt megnyugszol\n• (én megnyitom az Artura appot, és egyszerre egy festményt tanulok meg; lassan szakértője leszek valaminek, ami csak az enyém, és a kicsinyesség elillan)"
+      },
+      "sr": {
+        "t": "obradi haos u tišini da bi blistala pred svima",
+        "c": "• kad te ništa ne dotiče, to ne znači da ne osećaš; znači da ne reaguješ impulsivno\n• ohladi trenutak pre nego što progovoriš\n• ne dozvoli da problem od 5 minuta upropasti dan od 24 sata\n• ponekad ti treba mirno mesto pre nego što se smiriš\n• (ja otvorim aplikaciju Artura i učim jednu po jednu sliku; polako postajem stručnjakinja za nešto što je samo moje, a sitničavost prosto nestane)"
+      },
+      "it": {
+        "t": "elabora il caos in privato per brillare in pubblico",
+        "c": "• restare impassibile non significa non sentire; significa non reagire d'impulso\n• togli calore al momento prima di parlare\n• non lasciare che un problema di 5 minuti rovini una giornata di 24 ore\n• a volte ti serve un posto tranquillo prima di riuscire a calmarti\n• (io apro l'app Artura e imparo un dipinto alla volta; piano piano divento esperta di qualcosa che è solo mio, e la meschinità svanisce)"
+      },
+      "pt-BR": {
+        "t": "processe o caos em particular para brilhar em público",
+        "c": "• não se abalar não significa não sentir; significa não reagir por impulso\n• tire o calor do momento antes de falar\n• não deixe um problema de 5 minutos estragar um dia de 24 horas\n• às vezes você precisa de um lugar quieto antes de conseguir se acalmar\n• (eu abro o app Artura e aprendo uma pintura de cada vez; aos poucos estou virando especialista em algo que é só meu, e a mesquinharia simplesmente some)"
+      },
+      "ro": {
+        "t": "procesează haosul în privat ca să strălucești în public",
+        "c": "• să rămâi netulburată nu înseamnă că nu simți; înseamnă că nu reacționezi impulsiv\n• scoate căldura din moment înainte să vorbești\n• nu lăsa o problemă de 5 minute să-ți strice o zi de 24 de ore\n• uneori ai nevoie de un loc liniștit înainte să te poți calma\n• (eu deschid aplicația Artura și învăț câte un tablou; încet devin expertă în ceva ce e doar al meu, iar meschinăria pur și simplu dispare)"
+      },
+      "el": {
+        "t": "επεξεργάσου το χάος ιδιωτικά για να λάμπεις δημόσια",
+        "c": "• το να μη σε αγγίζει τίποτα δεν σημαίνει ότι δεν νιώθεις· σημαίνει ότι δεν αντιδράς παρορμητικά\n• βγάλε τη φωτιά από τη στιγμή πριν μιλήσεις\n• μην αφήνεις ένα θέμα 5 λεπτών να χαλάσει μια μέρα 24 ωρών\n• μερικές φορές χρειάζεσαι ένα ήσυχο μέρος πριν ηρεμήσεις\n• (ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά· σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου, και η μικροπρέπεια απλώς σβήνει)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 47,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 442,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "base": 484.7
+        },
+        {
+          "id": "c",
+          "x": 47,
+          "taille": 28.9,
+          "pas": 40.85,
+          "largeur": 442,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "min": 0.8,
+          "libre": true,
+          "couleur": "#FFFFFF",
+          "apres": "t",
+          "ecart": 83.3
+        }
+      ],
+      "effaceBlanc": [
+        [
+          33,
+          448,
+          475,
+          550
+        ]
+      ],
+      "image": "images/source/7594951334281956663/7.jpg",
+      "en": {
+        "t": "the best revenge is no revenge at all",
+        "c": "• it is just moving on and creating a life they can only watch from the sidelines\n• let karma do the dirty work while you keep your hands clean\n• true power is sitting back and observing with a smile\n• stay unbothered, stay hydrated, stay winning"
+      },
+      "hu": {
+        "t": "a legjobb bosszú, ha nincs bosszú",
+        "c": "• egyszerűen továbblépsz, és olyan életet építesz, amit ők csak a partvonalról nézhetnek\n• hadd végezze a karma a piszkos munkát, amíg a te kezed tiszta marad\n• az igazi erő hátradőlni és mosolyogva figyelni\n• maradj nyugodt, maradj hidratált, maradj nyerő"
+      },
+      "sr": {
+        "t": "najbolja osveta je nikakva osveta",
+        "c": "• samo nastaviš dalje i gradiš život koji oni mogu samo da gledaju sa strane\n• pusti karmu da odradi prljav posao dok tvoje ruke ostaju čiste\n• prava moć je zavaliti se i posmatrati sa osmehom\n• ostani mirna, ostani hidrirana, ostani pobednica"
+      },
+      "it": {
+        "t": "la miglior vendetta è nessuna vendetta",
+        "c": "• è solo andare avanti e costruire una vita che possono guardare solo da bordo campo\n• lascia che il karma faccia il lavoro sporco mentre tu tieni le mani pulite\n• il vero potere è stare comoda e osservare con un sorriso\n• resta impassibile, resta idratata, resta vincente"
+      },
+      "pt-BR": {
+        "t": "a melhor vingança é nenhuma vingança",
+        "c": "• é só seguir em frente e criar uma vida que eles só podem assistir da arquibancada\n• deixe o carma fazer o trabalho sujo enquanto você mantém as mãos limpas\n• o verdadeiro poder é se recostar e observar com um sorriso\n• fique tranquila, fique hidratada, fique vencendo"
+      },
+      "ro": {
+        "t": "cea mai bună răzbunare e lipsa răzbunării",
+        "c": "• e doar să mergi mai departe și să-ți construiești o viață pe care ei o pot privi doar de pe margine\n• lasă karma să facă treaba murdară cât tu îți păstrezi mâinile curate\n• adevărata putere e să stai relaxată și să privești cu zâmbetul pe buze\n• rămâi netulburată, rămâi hidratată, rămâi câștigătoare"
+      },
+      "el": {
+        "t": "η καλύτερη εκδίκηση είναι καμία εκδίκηση",
+        "c": "• απλώς προχωράς και φτιάχνεις μια ζωή που μπορούν μόνο να βλέπουν από την κερκίδα\n• άσε το κάρμα να κάνει τη βρόμικη δουλειά ενώ εσύ κρατάς τα χέρια σου καθαρά\n• η αληθινή δύναμη είναι να κάθεσαι πίσω και να παρατηρείς με ένα χαμόγελο\n• μείνε ατάραχη, μείνε ενυδατωμένη, μείνε νικήτρια"
+      }
+    }
+  ]
+}

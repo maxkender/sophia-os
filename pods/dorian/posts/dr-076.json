@@ -9,7 +9,19 @@
   "it": "5 idee filosofiche che non puoi più dimenticare",
   "pt-BR": "5 ideias da filosofia que você nunca mais esquece",
   "sv": "5 filosofiska idéer du aldrig kan glömma",
-  "tr": "öğrendikten sonra unutamayacağın 5 felsefi fikir"
+  "tr": "öğrendikten sonra unutamayacağın 5 felsefi fikir",
+  "bg": "5 философски идеи, които не можеш да забравиш",
+  "cs": "5 filozofických myšlenek, které už neodvidíš",
+  "el": "5 φιλοσοφικές ιδέες που δεν ξεβλέπεις",
+  "es-419": "5 ideas filosóficas que ya no puedes dejar de ver",
+  "fi": "5 filosofista ideaa, joita et voi enää olla näkemättä",
+  "fr": "5 idées philosophiques qu'on ne peut plus oublier",
+  "hr": "5 filozofskih ideja koje više ne možeš ne vidjeti",
+  "lt": "5 filosofijos idėjos, kurių nebegalėsi nematyti",
+  "lv": "5 filozofijas idejas, kuras vairs nevarēsi neredzēt",
+  "pl": "5 idei filozoficznych, których już nie odzobaczysz",
+  "sk": "5 filozofických myšlienok, ktoré už neodvidíš",
+  "sr": "5 filozofskih ideja koje više ne možeš da ne vidiš"
  },
  "legendes": {
   "en": "#philosophy #mindset #stoicism #lockedin",
@@ -19,7 +31,19 @@
   "it": "#filosofia #pensiero #cultura #crescitapersonale",
   "pt-BR": "#filosofia #reflexão #conhecimento #autodesenvolvimento",
   "sv": "#filosofi #tankar #kunskap #självutveckling",
-  "tr": "#felsefe #düşünce #bilgi #kişiselgelişim"
+  "tr": "#felsefe #düşünce #bilgi #kişiselgelişim",
+  "bg": "#философия #мислене #стоицизъм #знание",
+  "cs": "#filozofie #mindset #stoicismus #nika",
+  "el": "#φιλοσοφία #σκέψη #στωικισμός #γνώση",
+  "es-419": "#filosofía #mentalidad #estoicismo #lockedin",
+  "fi": "#filosofia #ajattelu #stoalaisuus #niche",
+  "fr": "#philosophie #mindset #stoïcisme #lockedin",
+  "hr": "#filozofija #razmišljanje #stoicizam #niša",
+  "lt": "#filosofija #mąstymas #stoicizmas #niša",
+  "lv": "#filozofija #domāšana #stoicisms #niša",
+  "pl": "#filozofia #myślenie #stoicyzm #nisza",
+  "sk": "#filozofia #mindset #stoicizmus #nika",
+  "sr": "#filozofija #razmišljanje #stoicizam #niša"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -68,6 +92,66 @@
     "titre": "öğrendikten sonra unutamayacağın 5 felsefi fikir",
     "image": "images/cerveau-11.jpg",
     "legende": "(dördüncü bölüm)"
+   },
+   "bg": {
+    "titre": "5 философски идеи, които не можеш да забравиш",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(част четвърта)"
+   },
+   "cs": {
+    "titre": "5 filozofických myšlenek, které už neodvidíš",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(část čtvrtá)"
+   },
+   "el": {
+    "titre": "5 φιλοσοφικές ιδέες που δεν ξεβλέπεις",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(μέρος τέταρτο)"
+   },
+   "es-419": {
+    "titre": "5 ideas filosóficas que ya no puedes dejar de ver",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(parte cuatro)"
+   },
+   "fi": {
+    "titre": "5 filosofista ideaa, joita et voi enää olla näkemättä",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(osa neljä)"
+   },
+   "fr": {
+    "titre": "5 idées philosophiques qu'on ne peut plus oublier",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(partie quatre)"
+   },
+   "hr": {
+    "titre": "5 filozofskih ideja koje više ne možeš ne vidjeti",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(četvrti dio)"
+   },
+   "lt": {
+    "titre": "5 filosofijos idėjos, kurių nebegalėsi nematyti",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(ketvirta dalis)"
+   },
+   "lv": {
+    "titre": "5 filozofijas idejas, kuras vairs nevarēsi neredzēt",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(ceturtā daļa)"
+   },
+   "pl": {
+    "titre": "5 idei filozoficznych, których już nie odzobaczysz",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(część czwarta)"
+   },
+   "sk": {
+    "titre": "5 filozofických myšlienok, ktoré už neodvidíš",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(štvrtá časť)"
+   },
+   "sr": {
+    "titre": "5 filozofskih ideja koje više ne možeš da ne vidiš",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(četvrti deo)"
    }
   },
   {
@@ -111,6 +195,66 @@
     "titre": "Ockham'ın usturası",
     "texte": "ockhamlı william, 14. yüzyıl: ihtiyacın olmayan varsayımları ekleme. iki açıklama da uyuyorsa, daha basit olandan başla",
     "image": "images/rasoir.jpg"
+   },
+   "bg": {
+    "titre": "Бръсначът на Окам",
+    "texte": "уилям от окам, xiv век: не добавяй предположения, които не ти трябват. когато две обяснения пасват, започни от по-простото",
+    "image": "images/rasoir.jpg"
+   },
+   "cs": {
+    "titre": "Occamova břitva",
+    "texte": "vilém z ockhamu, 14. století: nepřidávej předpoklady, které nepotřebuješ. když sedí dvě vysvětlení, začni tím jednodušším",
+    "image": "images/rasoir.jpg"
+   },
+   "el": {
+    "titre": "Το ξυράφι του Όκαμ",
+    "texte": "γουίλιαμ του όκαμ, 14ος αιώνας: μην προσθέτεις υποθέσεις που δεν χρειάζεσαι. όταν ταιριάζουν δύο εξηγήσεις, ξεκίνα από την απλούστερη",
+    "image": "images/rasoir.jpg"
+   },
+   "es-419": {
+    "titre": "La navaja de Ockham",
+    "texte": "guillermo de ockham, siglo xiv: no agregues suposiciones que no necesitas. si dos explicaciones encajan, empieza por la más simple",
+    "image": "images/rasoir.jpg"
+   },
+   "fi": {
+    "titre": "Occamin partaveitsi",
+    "texte": "william occamilainen, 1300-luku: älä lisää oletuksia, joita et tarvitse. kun kaksi selitystä sopii, aloita yksinkertaisemmasta",
+    "image": "images/rasoir.jpg"
+   },
+   "fr": {
+    "titre": "Le rasoir d'Ockham",
+    "texte": "guillaume d'ockham, xive siècle : n'ajoute pas d'hypothèses dont tu n'as pas besoin. quand deux explications collent, commence par la plus simple",
+    "image": "images/rasoir.jpg"
+   },
+   "hr": {
+    "titre": "Occamova britva",
+    "texte": "william od ockhama, 14. stoljeće: ne dodaji pretpostavke koje ti ne trebaju. kad dva objašnjenja pašu, kreni od jednostavnijeg",
+    "image": "images/rasoir.jpg"
+   },
+   "lt": {
+    "titre": "Okamo skustuvas",
+    "texte": "viljamas okamietis, xiv amžius: nepridėk prielaidų, kurių tau nereikia. kai tinka du paaiškinimai, pradėk nuo paprastesnio",
+    "image": "images/rasoir.jpg"
+   },
+   "lv": {
+    "titre": "Okama asmens",
+    "texte": "viljams no okamas, 14. gadsimts: nepievieno pieņēmumus, kas tev nav vajadzīgi. ja der divi skaidrojumi, sāc ar vienkāršāko",
+    "image": "images/rasoir.jpg"
+   },
+   "pl": {
+    "titre": "Brzytwa Ockhama",
+    "texte": "wilhelm ockham, xiv wiek: nie dodawaj założeń, których nie potrzebujesz. gdy pasują dwa wyjaśnienia, zacznij od prostszego",
+    "image": "images/rasoir.jpg"
+   },
+   "sk": {
+    "titre": "Occamova britva",
+    "texte": "viliam z ockhamu, 14. storočie: nepridávaj predpoklady, ktoré nepotrebuješ. keď sedia dve vysvetlenia, začni tým jednoduchším",
+    "image": "images/rasoir.jpg"
+   },
+   "sr": {
+    "titre": "Okamova oštrica",
+    "texte": "vilijam od okama, 14. vek: ne dodaji pretpostavke koje ti ne trebaju. kad dva objašnjenja odgovaraju, kreni od jednostavnijeg",
+    "image": "images/rasoir.jpg"
    }
   },
   {
@@ -153,6 +297,66 @@
    "tr": {
     "titre": "Olan ve olması gereken",
     "texte": "david hume, 1739: dünyanın nasıl olduğuna dair gerçekler, tek başına nasıl olması gerektiğini söylemez. her \"gerekir\"in içine bir değer sızar",
+    "image": "images/balance.jpg"
+   },
+   "bg": {
+    "titre": "Е и трябва",
+    "texte": "дейвид хюм, 1739: фактите за това какъв е светът не могат сами да ти кажат какъв трябва да бъде. всяко „трябва“ вкарва ценност",
+    "image": "images/balance.jpg"
+   },
+   "cs": {
+    "titre": "Je a má být",
+    "texte": "david hume, 1739: fakta o tom, jaký svět je, ti sama neřeknou, jaký by měl být. každé „mělo by“ do toho propašuje hodnotu",
+    "image": "images/balance.jpg"
+   },
+   "el": {
+    "titre": "Είναι και δέον",
+    "texte": "ντέιβιντ χιουμ, 1739: τα γεγονότα για το πώς είναι ο κόσμος δεν μπορούν μόνα τους να σου πουν πώς πρέπει να είναι. κάθε „πρέπει“ κρύβει μια αξία",
+    "image": "images/balance.jpg"
+   },
+   "es-419": {
+    "titre": "Ser y deber ser",
+    "texte": "david hume, 1739: los hechos sobre cómo es el mundo no te pueden decir, por sí solos, cómo debería ser. cada \"debería\" mete un valor a escondidas",
+    "image": "images/balance.jpg"
+   },
+   "fi": {
+    "titre": "On ja pitäisi",
+    "texte": "david hume, 1739: tosiasiat siitä, millainen maailma on, eivät yksin kerro, millainen sen pitäisi olla. jokainen ”pitäisi” salakuljettaa arvon",
+    "image": "images/balance.jpg"
+   },
+   "fr": {
+    "titre": "Être et devoir-être",
+    "texte": "david hume, 1739 : les faits sur ce qu'est le monde ne peuvent pas, à eux seuls, dire ce qu'il devrait être. chaque « il faut » glisse une valeur en douce",
+    "image": "images/balance.jpg"
+   },
+   "hr": {
+    "titre": "Jest i treba",
+    "texte": "david hume, 1739: činjenice o tome kakav svijet jest ne mogu ti same reći kakav bi trebao biti. svaki „treba“ prošverca neku vrijednost",
+    "image": "images/balance.jpg"
+   },
+   "lt": {
+    "titre": "Yra ir turi būti",
+    "texte": "deividas hjumas, 1739: faktai apie tai, koks pasaulis yra, patys nepasakys, koks jis turėtų būti. kiekvienas „turėtų“ įkiša vertybę",
+    "image": "images/balance.jpg"
+   },
+   "lv": {
+    "titre": "Ir un vajag",
+    "texte": "deivids hjūms, 1739: fakti par to, kāda pasaule ir, paši nevar pateikt, kādai tai vajadzētu būt. katrs „vajadzētu“ ienes vērtību",
+    "image": "images/balance.jpg"
+   },
+   "pl": {
+    "titre": "Jest i powinno",
+    "texte": "david hume, 1739: fakty o tym, jaki świat jest, same nie powiedzą ci, jaki powinien być. każde „powinno” przemyca jakąś wartość",
+    "image": "images/balance.jpg"
+   },
+   "sk": {
+    "titre": "Je a má byť",
+    "texte": "david hume, 1739: fakty o tom, aký svet je, ti samy nepovedia, aký by mal byť. každé „malo by“ prepašuje hodnotu",
+    "image": "images/balance.jpg"
+   },
+   "sr": {
+    "titre": "Jeste i treba",
+    "texte": "dejvid hjum, 1739: činjenice o tome kakav svet jeste ne mogu ti same reći kakav bi trebalo da bude. svako „treba“ prokrijumčari neku vrednost",
     "image": "images/balance.jpg"
    }
   },
@@ -198,6 +402,66 @@
     "titre": "Sophia'da günde bir ders",
     "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. her gün büyük bir fikir",
     "telephone": "quiz"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "това отварям вместо да скролвам: един урок, един куиз, готово. по една голяма идея, всеки ден",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. jedna velká myšlenka, každý den",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. μία μεγάλη ιδέα, κάθε μέρα",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. una gran idea, todos los días",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "tämän avaan scrollaamisen sijaan: yksi oppitunti, yksi visa, valmis. yksi iso idea joka ikinen päivä",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. une grande idée, chaque jour",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ovo otvaram umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. jedna velika ideja, svaki dan",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "tai atsidarau vietoj naršymo: viena pamoka, viena viktorina, ir viskas. viena didelė idėja kasdien",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "to atveru skrollēšanas vietā: viena nodarbība, viens tests, gatavs. viena liela ideja katru dienu",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "to otwieram zamiast scrollować: jedna lekcja, jeden quiz, koniec. jedna wielka idea, każdego dnia",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. jedna veľká myšlienka, každý deň",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ovo otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. jedna velika ideja, svaki dan",
+    "telephone": "quiz"
    }
   },
   {
@@ -241,6 +505,66 @@
     "titre": "Amor fati",
     "texte": "nietzsche'nin \"kader sevgisi\": olanlara sadece katlanmak değil, zor kısımlar dahil hiçbir şeyin farklı olmasını istememek",
     "image": "images/voilier-tempete.jpg"
+   },
+   "bg": {
+    "titre": "Amor fati",
+    "texte": "„любов към съдбата“ на ницше: не просто да търпиш случващото се, а да не искаш нищо да е различно, включително трудните части",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "cs": {
+    "titre": "Amor fati",
+    "texte": "nietzscheho „láska k osudu“: nejen snášet, co se děje, ale nechtít, aby cokoli bylo jinak, včetně těžkých chvil",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "el": {
+    "titre": "Amor fati",
+    "texte": "η „αγάπη για τη μοίρα“ του νίτσε: όχι απλώς να ανέχεσαι ό,τι συμβαίνει, αλλά να μη θέλεις τίποτα διαφορετικό, μαζί και τα δύσκολα",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "es-419": {
+    "titre": "Amor fati",
+    "texte": "el \"amor al destino\" de nietzsche: no solo aguantar lo que pasa, sino no querer que nada sea distinto, incluidas las partes difíciles",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "fi": {
+    "titre": "Amor fati",
+    "texte": "nietzschen ”kohtalon rakkaus”: ei vain sietää sitä mitä tapahtuu, vaan olla haluamatta mitään toisin, vaikeat hetket mukaan lukien",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "fr": {
+    "titre": "Amor fati",
+    "texte": "l'« amour du destin » de nietzsche : pas seulement supporter ce qui arrive, mais ne vouloir rien de différent, y compris les moments durs",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "hr": {
+    "titre": "Amor fati",
+    "texte": "nietzscheova „ljubav prema sudbini“: ne samo trpjeti ono što se događa, nego ne htjeti da išta bude drukčije, ni teški dijelovi",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "lt": {
+    "titre": "Amor fati",
+    "texte": "nyčės „meilė likimui“: ne tik pakęsti, kas vyksta, bet nenorėti, kad kas nors būtų kitaip, net ir sunkios dalys",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "lv": {
+    "titre": "Amor fati",
+    "texte": "nīčes „mīlestība pret likteni“: ne tikai paciest notiekošo, bet negribēt, lai kaut kas būtu citādi, arī grūtās daļas",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "pl": {
+    "titre": "Amor fati",
+    "texte": "„miłość losu” nietzschego: nie tylko znosić to, co się dzieje, ale nie chcieć, żeby cokolwiek było inaczej, łącznie z trudnymi chwilami",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "sk": {
+    "titre": "Amor fati",
+    "texte": "nietzscheho „láska k osudu“: nielen znášať, čo sa deje, ale nechcieť, aby čokoľvek bolo inak, vrátane ťažkých chvíľ",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "sr": {
+    "titre": "Amor fati",
+    "texte": "ničeova „ljubav prema sudbini“: ne samo trpeti ono što se dešava, nego ne želeti da išta bude drugačije, ni teški delovi",
+    "image": "images/voilier-tempete.jpg"
    }
   },
   {
@@ -283,6 +607,66 @@
    "tr": {
     "titre": "Harita bölge değildir",
     "texte": "alfred korzybski, 1931: bir şey hakkındaki fikrin asla o şeyin kendisi değildir. çoğu tartışma, kendi haritasını savunan iki kişidir",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "bg": {
+    "titre": "Картата не е територията",
+    "texte": "алфред коржибски, 1931: представата ти за нещо никога не е самото нещо. повечето спорове са двама души, които защитават картите си",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "cs": {
+    "titre": "Mapa není území",
+    "texte": "alfred korzybski, 1931: tvoje představa o něčem nikdy není ta věc sama. většina hádek jsou dva lidé, co brání své mapy",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "el": {
+    "titre": "Ο χάρτης δεν είναι το έδαφος",
+    "texte": "άλφρεντ κοζίμπσκι, 1931: η ιδέα σου για κάτι δεν είναι ποτέ το ίδιο το πράγμα. οι περισσότεροι καβγάδες είναι δύο άνθρωποι που υπερασπίζονται τους χάρτες τους",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "es-419": {
+    "titre": "El mapa no es el territorio",
+    "texte": "alfred korzybski, 1931: tu idea de algo nunca es la cosa misma. casi todas las discusiones son dos personas defendiendo sus mapas",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "fi": {
+    "titre": "Kartta ei ole maasto",
+    "texte": "alfred korzybski, 1931: käsityksesi jostakin ei ole koskaan itse asia. useimmat riidat ovat kaksi ihmistä puolustamassa karttojaan",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "fr": {
+    "titre": "La carte n'est pas le territoire",
+    "texte": "alfred korzybski, 1931 : l'idée que tu te fais d'une chose n'est jamais la chose elle-même. la plupart des disputes, c'est deux personnes qui défendent leurs cartes",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "hr": {
+    "titre": "Karta nije teritorij",
+    "texte": "alfred korzybski, 1931: tvoja predodžba o nečemu nikad nije sama stvar. većina svađa su dvoje ljudi koji brane svoje karte",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "lt": {
+    "titre": "Žemėlapis nėra teritorija",
+    "texte": "alfredas korzybskis, 1931: tavo įsivaizdavimas apie daiktą niekada nėra pats daiktas. dauguma ginčų yra du žmonės, ginantys savo žemėlapius",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "lv": {
+    "titre": "Karte nav teritorija",
+    "texte": "alfrēds koržibskis, 1931: tavs priekšstats par kaut ko nekad nav pati lieta. lielākā daļa strīdu ir divi cilvēki, kas aizstāv savas kartes",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "pl": {
+    "titre": "Mapa to nie terytorium",
+    "texte": "alfred korzybski, 1931: twoje wyobrażenie o czymś nigdy nie jest tą rzeczą. większość kłótni to dwoje ludzi broniących swoich map",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "sk": {
+    "titre": "Mapa nie je územie",
+    "texte": "alfred korzybski, 1931: tvoja predstava o niečom nikdy nie je tá vec sama. väčšina hádok sú dvaja ľudia, čo bránia svoje mapy",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "sr": {
+    "titre": "Mapa nije teritorija",
+    "texte": "alfred koržibski, 1931: tvoja predstava o nečemu nikad nije sama stvar. većina svađa su dvoje ljudi koji brane svoje mape",
     "image": "images/objets/globe-ancien.png"
    }
   }

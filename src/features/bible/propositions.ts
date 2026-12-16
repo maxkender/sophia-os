@@ -4,7 +4,7 @@
  * De là, un compte passe dans « À importer » ou directement dans « Prochain batch » (0766) : il devient un compte
  * de la Bible, sous la carte de son label, et suit le chemin comme les autres.
  */
-import { type CandidatSource, deciderCandidatSource, versCandidat } from "@/features/moteur/candidatsSources";
+import { type CandidatSource, deciderCandidatSource, versCandidat, vuesCourtes } from "@/features/moteur/candidatsSources";
 import { supabase } from "@/lib/supabase/client";
 
 import type { FicheStyle } from "./ficheStyle";
@@ -288,6 +288,18 @@ export function rangerParLabel(
     || b.priorite - a.priorite
     || b.propositions.length - a.propositions.length
     || a.nom.localeCompare(b.nom));
+}
+
+/** La ligne de chiffres d'une carte : slideshows, médiane, pic, posts à 100 k ou plus, abonnés. */
+export function ligneChiffres(p: Proposition): string {
+  const c = p.chiffres;
+  return [
+    c.slideshows != null ? `${c.slideshows} slideshow${c.slideshows > 1 ? "s" : ""}${c.posts != null ? ` sur ${c.posts} posts` : ""}` : null,
+    c.vuesMediane != null ? `méd. ${vuesCourtes(c.vuesMediane)}` : null,
+    c.vuesMax != null ? `pic ${vuesCourtes(c.vuesMax)}` : null,
+    c.posts100k ? `${c.posts100k} à 100 k ou plus` : null,
+    c.abonnes != null ? `${vuesCourtes(c.abonnes)} abonnés` : null,
+  ].filter(Boolean).join(" · ");
 }
 
 /**

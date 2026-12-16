@@ -73,6 +73,12 @@ export type Zone = {
   contour_couleur?: string;
   /** Épaisseur du contour, en tailles (0.14 par défaut). */
   contour_epais?: number;
+  /** Son étiquette : un cadre arrondi de cette couleur autour du texte, ajusté à sa largeur (son titre d'exercice en noir sur blanc). */
+  pastille?: string;
+  /** Marges de l'étiquette autour du texte (x, y), en pixels ([44, 30] par défaut). */
+  pastille_marge?: [number, number];
+  /** Rayon des coins de l'étiquette, en pixels (20 par défaut). */
+  pastille_rayon?: number;
   /** Un autre espacement des lettres que celui du type (en tailles). */
   espace?: number;
   /** Un autre interligne que celui du type (en tailles). */
@@ -493,6 +499,19 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;
     const base0 = (z.valign === "haut" ? y : y + (h - bloc) / 2) + r.taille * 0.74;
     const align = z.align ?? "centre";
+    if (z.pastille) {
+      const [mx, my] = z.pastille_marge ?? [44, 30];
+      const cap = ctx.measureText("H").actualBoundingBoxAscent;
+      const larg = Math.max(...r.lignes.map((ln) => ctx.measureText(ln).width));
+      const px = align === "centre" ? x + (l - larg) / 2 : align === "droite" ? x + l - larg : x;
+      const haut = base0 - cap - my, bas = base0 + (r.lignes.length - 1) * pasL + my;
+      ctx.save();
+      ctx.fillStyle = z.pastille;
+      ctx.beginPath();
+      ctx.roundRect(px - mx, haut, larg + 2 * mx, bas - haut, z.pastille_rayon ?? 20);
+      ctx.fill();
+      ctx.restore();
+    }
     for (const [i, ln] of r.lignes.entries()) {
       const w = ctx.measureText(ln).width;
       const lx = align === "centre" ? x + (l - w) / 2 : align === "droite" ? x + l - w : x;

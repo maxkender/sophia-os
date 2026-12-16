@@ -27,6 +27,8 @@ export const POLICE = {
   couverture: "RN TikTok Sans",
   appli: "RN TikTok Sans SemiBold",
   appliTexte: "RN TikTok Sans",
+  opensans: "RN Open Sans Bold",
+  archivo: "RN Archivo Black",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-800.ttf"), POLICE.gras);
@@ -35,3 +37,7 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-700.ttf"), POLICE.bold);
 GlobalFonts.registerFromPath(join(DOSSIER, "Arrondie-700.ttf"), POLICE.arrondie);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.couverture);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.appli);
+// @primal_eur (15/12) : ses classements en Open Sans Bold, sa couverture en Archivo Black
+// (OFL, polices/OFL-OpenSans-ArchivoBlack.txt).
+GlobalFonts.registerFromPath(join(DOSSIER, "OpenSans-700.ttf"), POLICE.opensans);
+GlobalFonts.registerFromPath(join(DOSSIER, "ArchivoBlack-400.ttf"), POLICE.archivo);

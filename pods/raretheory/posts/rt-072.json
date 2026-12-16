@@ -18,7 +18,11 @@
     "ro": "cum să-ți construiești o concentrare de neclintit",
     "cs": "jak si vybudovat nezdolné soustředění",
     "tr": "Sarsılmaz Odak Nasıl Kurulur",
-    "el": "Πώς να χτίσεις ακλόνητη εστίαση"
+    "el": "Πώς να χτίσεις ακλόνητη εστίαση",
+    "sv": "så bygger du upp ett orubbligt fokus",
+    "sr": "kako da izgradiš nepokolebljiv fokus",
+    "sk": "Ako si vybudovať nezlomné sústredenie",
+    "hu": "Hogyan építs rendíthetetlen fókuszt"
   },
   "legendes": {
     "en": "focus is a skill, not a gift. here's how to build it step by step.\n\nsave this and try one of these this week.\n\n#focus #concentration #habits #neuroscience #studytok",
@@ -29,7 +33,11 @@
     "ro": "concentrarea e o abilitate, nu un dar. uite cum o construiești pas cu pas.\n\nsalvează postarea și încearcă una dintre ele săptămâna asta.\n\n#concentrare #atenție #obiceiuri #neuroștiință #studytok",
     "cs": "soustředění je dovednost, ne dar. tady je, jak ho budovat krok za krokem.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#soustredeni #koncentrace #navyky #neurovedy #studytok",
     "tr": "Odak bir yetenek, bir armağan değil. İşte onu adım adım nasıl kuracağın.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#odak #konsantrasyon #alışkanlıklar #nörobilim #studytok",
-    "el": "Η εστίαση είναι δεξιότητα, όχι χάρισμα. Να πώς να τη χτίσεις βήμα βήμα.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#εστίαση #συγκέντρωση #συνήθειες #νευροεπιστήμη #studytok"
+    "el": "Η εστίαση είναι δεξιότητα, όχι χάρισμα. Να πώς να τη χτίσεις βήμα βήμα.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#εστίαση #συγκέντρωση #συνήθειες #νευροεπιστήμη #studytok",
+    "sv": "fokus är en färdighet, inte en gåva. här bygger du upp det steg för steg.\n\nspara det här och testa ett av tipsen den här veckan.\n\n#fokus #koncentration #vanor #neurovetenskap #studytok",
+    "sr": "fokus je veština, a ne dar. evo kako da ga gradiš korak po korak.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#fokus #koncentracija #navike #neuronauka #studytok",
+    "sk": "Sústredenie je zručnosť, nie dar. Takto si ho budeš budovať krok za krokom.\n\nUlož si to a tento týždeň skús jednu z týchto vecí.\n\n#sustredenie #koncentracia #navyky #neurovedy #studytok",
+    "hu": "A fókusz képesség, nem adottság. Így építheted fel lépésről lépésre.\n\nMentsd el, és ezen a héten próbálj ki egyet ezek közül.\n\n#fókusz #koncentráció #szokások #idegtudomány #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -116,6 +124,38 @@
           "ακλόνητη",
           "εστίαση"
         ]
+      },
+      "sv": {
+        "lignes": [
+          "Så bygger du",
+          "upp ett",
+          "orubbligt",
+          "Fokus"
+        ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako da",
+          "izgradiš",
+          "nepokolebljiv",
+          "fokus"
+        ]
+      },
+      "sk": {
+        "lignes": [
+          "Ako si",
+          "vybudovať",
+          "nezlomné",
+          "sústredenie"
+        ]
+      },
+      "hu": {
+        "lignes": [
+          "Hogyan",
+          "építs",
+          "rendíthetetlen",
+          "fókuszt"
+        ]
       }
     },
     {
@@ -172,6 +212,26 @@
         "titre": "Το Κύκλωμα Προσοχής",
         "intro": "Η εστίαση εξαρτάται από τον πρόσθιο προσαγώγιο φλοιό, μια περιοχή του εγκεφάλου που σε βοηθά να σχεδιάζεις και να παρακολουθείς εργασίες. Φιλτράρει τις πληροφορίες που αποσπούν ώστε να μένεις στον κύριο στόχο.",
         "suite": "Ενίσχυσέ το με συνειδητή εξάσκηση: αγνόησε επίτηδες τις ψηφιακές διακοπές. Αυτό χτίζει νοητική αντοχή, ώστε να μένεις περισσότερο σε απαιτητική δουλειά."
+      },
+      "sv": {
+        "titre": "Uppmärksamhetskretsen",
+        "intro": "Fokus beror på främre cingulära cortex, ett hjärnområde som hjälper dig att planera och övervaka uppgifter. Det filtrerar bort störande information så att du kan hålla dig till huvudmålet.",
+        "suite": "Stärk det med målmedveten träning: ignorera digitala avbrott med flit. Det bygger mental uthållighet, så att du orkar stanna längre vid krävande arbete."
+      },
+      "sr": {
+        "titre": "Krug Pažnje",
+        "intro": "Fokus zavisi od prednjeg cingularnog korteksa, dela mozga koji ti pomaže da planiraš i pratiš zadatke. On filtrira informacije koje odvlače pažnju da bi ostao na glavnom cilju.",
+        "suite": "Ojačaj ga namernom vežbom: svesno ignoriši digitalne prekide. Tako gradiš mentalnu otpornost, pa duže ostaješ na zahtevnom poslu."
+      },
+      "sk": {
+        "titre": "Okruh pozornosti",
+        "intro": "Sústredenie závisí od prednej cingulárnej kôry, oblasti mozgu, ktorá ti pomáha plánovať a sledovať úlohy. Filtruje rušivé informácie, aby ti zostal v hľadáčiku hlavný cieľ.",
+        "suite": "Posilni ju cieleným tréningom: digitálne vyrušenia úmyselne ignoruj. Buduje to mentálnu odolnosť, takže pri náročnej práci vydržíš dlhšie."
+      },
+      "hu": {
+        "titre": "A figyelem áramköre",
+        "intro": "A fókusz az elülső cinguláris kéregen múlik, egy olyan agyterületen, amely segít tervezni és követni a feladatokat. Kiszűri a zavaró információt, hogy a fő célnál maradhass.",
+        "suite": "Erősítsd tudatos gyakorlással: szándékosan hagyd figyelmen kívül a digitális megszakításokat. Ez mentális ellenálló képességet épít, így hosszabban maradhatsz egy megterhelő munkánál."
       }
     },
     {
@@ -220,6 +280,26 @@
         "titre": "Σταδιακή Εκπαίδευση Προσοχής",
         "intro": "Η προσοχή εκπαιδεύεται σαν μυς, με μικρά βήματα. Ξεκίνα με σύντομα μπλοκ αδιάσπαστης εστίασης και μάκρυνέ τα λίγο κάθε εβδομάδα.",
         "suite": "Ξεκίνα με δεκαπέντε λεπτά σε μία εργασία, με το κινητό σε άλλο δωμάτιο. Πρόσθεσε πέντε λεπτά κάθε εβδομάδα και δες πόση ώρα αντέχεις πριν εμφανιστεί η παρόρμηση να αλλάξεις."
+      },
+      "sv": {
+        "titre": "Träna uppmärksamheten stegvis",
+        "intro": "Uppmärksamhet tränas som en muskel, i små steg. Börja med korta block av odelat fokus och förläng dem lite varje vecka.",
+        "suite": "Börja med femton minuter på en uppgift, med telefonen i ett annat rum. Lägg till fem minuter varje vecka och märk hur länge du klarar dig innan lusten att byta dyker upp."
+      },
+      "sr": {
+        "titre": "Postepeno Treniranje Pažnje",
+        "intro": "Pažnja se trenira kao mišić, u malim koracima. Počni sa kratkim blokovima nepodeljenog fokusa i svake nedelje ih malo produži.",
+        "suite": "Počni sa petnaest minuta na jednom zadatku, telefon u drugoj sobi. Dodaj pet minuta svake nedelje i primeti koliko dugo izdržiš pre nego što se javi nagon da pređeš na drugo."
+      },
+      "sk": {
+        "titre": "Postupný tréning pozornosti",
+        "intro": "Pozornosť sa trénuje ako sval, po malých krokoch. Začni krátkymi blokmi nerozdeleného sústredenia a každý týždeň ich trochu predĺž.",
+        "suite": "Začni pätnástimi minútami pri jednej úlohe, telefón v inej miestnosti. Každý týždeň pridaj päť minút a všímaj si, ako dlho vydržíš, kým sa objaví chuť prepnúť."
+      },
+      "hu": {
+        "titre": "A figyelem fokozatos edzése",
+        "intro": "A figyelmet úgy edzed, mint az izmot, apró lépésekben. Kezdj rövid, megosztatlan fókuszblokkokkal, és hétről hétre hosszabbítsd őket egy kicsit.",
+        "suite": "Kezdj tizenöt perccel egyetlen feladaton, a telefont hagyd másik szobában. Hetente adj hozzá öt percet, és figyeld meg, meddig bírod, mielőtt megjelenik a késztetés a váltásra."
       }
     },
     {
@@ -268,6 +348,26 @@
         "titre": "Ένα Μάθημα Κάθε Βράδυ",
         "intro": "Δεν ψάχνω όλα αυτά από το μηδέν. Κάθε βράδυ κάνω ένα σύντομο μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
         "suite": "Τα γράφουν πραγματικοί καθηγητές, με ένα μικρό κουίζ μετά. Είναι δέκα λεπτά εστίασης που τα περιμένω."
+      },
+      "sv": {
+        "titre": "En lektion varje kväll",
+        "intro": "Jag pluggar inte in allt det här från grunden. Varje kväll gör jag en kort lektion på Sophia: historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "De är skrivna av riktiga professorer, med ett litet quiz efteråt. Det är tio minuters fokus som jag ser fram emot."
+      },
+      "sr": {
+        "titre": "Jedna Lekcija Noću",
+        "intro": "Ne istražujem sve ovo od nule. Svake večeri odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "Pišu ih pravi profesori, a posle ide mali kviz. To je deset minuta fokusa kojem se radujem."
+      },
+      "sk": {
+        "titre": "Jedna lekcia za noc",
+        "intro": "Toto všetko nevyhľadávam od nuly. Každú noc urobím jednu krátku lekciu v aplikácii Sophia: dejiny, filozofia, veda, geopolitika, literatúra, ekonómia.",
+        "suite": "Píšu ich skutoční profesori a nasleduje malý kvíz. Je to desať minút sústredenia, na ktoré sa teším."
+      },
+      "hu": {
+        "titre": "Egy lecke minden este",
+        "intro": "Nem mindezt magamtól kutatom ki. Minden este megcsinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+        "suite": "Igazi professzorok írják őket, utána egy kis kvíz jön. Tíz perc fókusz, amire előre örülök."
       }
     },
     {
@@ -299,8 +399,8 @@
       },
       "pt-BR": {
         "titre": "Construindo Hábitos Duradouros",
-        "intro": "Organizar o ambiente é essencial para a concentração profunda. Remover os gatilhos que puxam sua atenção diminui o esforço para continuar envolvido no que está fazendo.",
-        "suite": "A constância cria um ciclo de retorno que recompensa o cérebro pelo esforço sustentado. O foco é uma habilidade refinada com o tempo, ao escolher tarefas difíceis em vez de distrações fáceis."
+        "intro": "Organizar o ambiente é essencial para a concentração profunda. Remover os gatilhos que puxam sua atenção diminui o esforço para continuar envolvido.",
+        "suite": "A constância cria um ciclo de retorno que recompensa o cérebro pelo esforço sustentado. O foco é uma habilidade refinada com o tempo, ao escolher o difícil em vez da distração fácil."
       },
       "ro": {
         "titre": "Obiceiuri care durează",
@@ -321,6 +421,26 @@
         "titre": "Χτίζοντας Διαρκείς Συνήθειες",
         "intro": "Ο σχεδιασμός του περιβάλλοντος είναι απαραίτητος για βαθιά συγκέντρωση. Αν αφαιρέσεις ό,τι τραβά την προσοχή σου αλλού, θέλει λιγότερη προσπάθεια να μένεις στη δουλειά.",
         "suite": "Η συνέπεια δημιουργεί έναν κύκλο ανατροφοδότησης που ανταμείβει τον εγκέφαλο για την επίμονη προσπάθεια. Η εστίαση είναι δεξιότητα που τελειοποιείται με τον καιρό, όταν διαλέγεις τις δύσκολες εργασίες αντί για τις εύκολες αποσπάσεις."
+      },
+      "sv": {
+        "titre": "Bygga varaktiga vanor",
+        "intro": "Miljöutformning är avgörande för djup koncentration. Att ta bort de utlösare som drar bort din uppmärksamhet minskar ansträngningen som krävs för att hålla dig engagerad.",
+        "suite": "Konsekvens skapar en återkopplingsloop som belönar hjärnan för ihållande ansträngning. Fokus är en färdighet som slipas över tid genom att välja svåra uppgifter framför lätta distraktioner."
+      },
+      "sr": {
+        "titre": "Građenje Trajnih Navika",
+        "intro": "Uređenje okruženja ključno je za duboku koncentraciju. Uklanjanje okidača koji ti odvlače pažnju smanjuje napor potreban da ostaneš angažovan.",
+        "suite": "Doslednost stvara povratnu petlju koja nagrađuje mozak za dugotrajan napor. Fokus je veština koja se vremenom usavršava biranjem teških zadataka umesto lakih smetnji."
+      },
+      "sk": {
+        "titre": "Budovanie trvalých návykov",
+        "intro": "Dizajn prostredia je pre hlbokú koncentráciu kľúčový. Odstránenie podnetov, ktoré odvádzajú pozornosť, znižuje úsilie potrebné na to, aby pozornosť zostala pri úlohe.",
+        "suite": "Dôslednosť vytvára spätnú väzbu, ktorá odmeňuje mozog za trvalé úsilie. Sústredenie je zručnosť, ktorú čas brúsi, keď si vyberáš ťažké úlohy namiesto ľahkých rozptýlení."
+      },
+      "hu": {
+        "titre": "Tartós szokások építése",
+        "intro": "A mély koncentrációhoz elengedhetetlen a környezet kialakítása. Ha eltávolítod azokat az ingereket, amelyek elvonják a figyelmedet, kevesebb erőfeszítésbe kerül az elmélyülés.",
+        "suite": "A következetesség visszacsatolási kört hoz létre, amely jutalmazza az agyat a kitartó erőfeszítésért. A fókusz olyan képesség, amelyet idővel az csiszol, hogy a nehéz feladatokat választod a könnyű figyelemelvonások helyett."
       }
     },
     {
@@ -343,7 +463,7 @@
       "pl": {
         "titre": "Ochrona uwagi",
         "intro": "Każde powiadomienie to zaproszenie do przełączenia się. Wyciszenie tych, których nie potrzebujesz, chroni obwód uwagi przed przerywaniem go dziesiątki razy dziennie.",
-        "suite": "Wyłącz znaczki, wycisz grupowe czaty na czas bloków pracy i sprawdzaj wiadomości o stałych porach."
+        "suite": "Wyłącz znaczki, wycisz grupowe czaty na czas bloków pracy i sprawdzaj wiadomości tylko o stałych godzinach."
       },
       "pt-BR": {
         "titre": "Protegendo a Atenção",
@@ -357,7 +477,7 @@
       },
       "cs": {
         "titre": "Ochrana pozornosti",
-        "intro": "Každé oznámení je pozvánka k přepnutí. Když ztlumíš ta, která nepotřebuješ, okruh pozornosti nebude přerušován desítkykrát denně.",
+        "intro": "Každé oznámení je pozvánka k přepnutí. Když ztlumíš ta, která nepotřebuješ, okruh pozornosti nebude přerušován desítky krát denně.",
         "suite": "Vypni odznaky, během pracovních bloků ztlum skupinové chaty a zprávy kontroluj v pevných časech."
       },
       "tr": {
@@ -369,6 +489,26 @@
         "titre": "Προστασία της Προσοχής",
         "intro": "Κάθε ειδοποίηση είναι μια πρόσκληση να αλλάξεις. Αν σβήσεις όσες δεν χρειάζεσαι, το κύκλωμα προσοχής δεν διακόπτεται δεκάδες φορές την ημέρα.",
         "suite": "Κλείσε τα σήματα στις εφαρμογές, σίγασε τα γκρουπ στη διάρκεια της δουλειάς και έλεγχε τα μηνύματα σε σταθερές ώρες."
+      },
+      "sv": {
+        "titre": "Skydda uppmärksamheten",
+        "intro": "Varje avisering är en inbjudan att byta. Genom att tysta dem du inte behöver slipper uppmärksamhetskretsen avbrytas dussintals gånger om dagen.",
+        "suite": "Stäng av notisprickar, tysta gruppchattar under arbetsblock och kolla meddelanden vid fasta tider."
+      },
+      "sr": {
+        "titre": "Zaštita Pažnje",
+        "intro": "Svako obaveštenje je poziv da prebaciš pažnju. Utišavanje onih koja ti ne trebaju štiti krug pažnje od prekidanja desetine puta dnevno.",
+        "suite": "Isključi značke, utišaj grupne četove tokom radnih blokova i proveravaj poruke u zadato vreme."
+      },
+      "sk": {
+        "titre": "Ochrana pozornosti",
+        "intro": "Každé oznámenie je pozvánka na prepnutie. Vypnutie tých, ktoré nepotrebuješ, chráni okruh pozornosti pred prerušením desiatky ráz denne.",
+        "suite": "Vypni odznaky, počas pracovných blokov stíš skupinové chaty a správy kontroluj v stanovených časoch."
+      },
+      "hu": {
+        "titre": "A figyelem védelme",
+        "intro": "Minden értesítés meghívás a váltásra. Ha lenémítod azokat, amelyekre nincs szükséged, a figyelem áramköre nem szakad meg naponta több tucatszor.",
+        "suite": "Kapcsold ki az értesítési jelvényeket, némítsd a csoportos csevegéseket a munkablokkok alatt, és rögzített időpontokban nézd az üzeneteket."
       }
     },
     {
@@ -391,12 +531,12 @@
       "pl": {
         "titre": "Odpoczynek to trening",
         "intro": "Uwaga jest ograniczona i odbudowuje się podczas odpoczynku. Krótki spacer albo kilka minut ciszy między blokami wzmacnia następny blok.",
-        "suite": "Po każdym bloku skupienia odejdź od ekranów na pięć minut. Odpoczynek jest częścią treningu, nie przerwą w nim."
+        "suite": "Po każdym bloku skupienia odejdź od ekranów na pięć minut. Odpoczynek to część treningu, a nie przerwa od niego."
       },
       "pt-BR": {
         "titre": "Descansar é Treinar",
         "intro": "A atenção é limitada, e ela se recupera durante o descanso. Uma caminhada curta ou alguns minutos de silêncio entre os blocos deixam o próximo bloco mais forte.",
-        "suite": "Depois de cada bloco de foco, fique cinco minutos longe das telas. O descanso faz parte do treino, não é uma pausa dele."
+        "suite": "Depois de cada bloco de foco, fique cinco minutos longe das telas. O descanso é parte do treino, não uma pausa nele."
       },
       "ro": {
         "titre": "Odihna e antrenament",
@@ -417,6 +557,26 @@
         "titre": "Η Ξεκούραση Είναι Εκπαίδευση",
         "intro": "Η προσοχή είναι περιορισμένη και ανακτάται στην ξεκούραση. Ένας σύντομος περίπατος ή λίγα λεπτά ησυχίας ανάμεσα στα μπλοκ κάνουν το επόμενο πιο δυνατό.",
         "suite": "Μετά από κάθε μπλοκ εστίασης, μείνε μακριά από οθόνες για πέντε λεπτά. Η ξεκούραση είναι μέρος της εκπαίδευσης, όχι διάλειμμα από αυτήν."
+      },
+      "sv": {
+        "titre": "Vila är träning",
+        "intro": "Uppmärksamheten är begränsad och återhämtar sig under vila. En kort promenad eller några minuters stillhet mellan blocken gör nästa block starkare.",
+        "suite": "Efter varje fokusblock: gå bort från skärmar i fem minuter. Vila är en del av träningen, inte ett avbrott från den."
+      },
+      "sr": {
+        "titre": "Odmor Je Trening",
+        "intro": "Pažnja je ograničena i oporavlja se tokom odmora. Kratka šetnja ili nekoliko minuta tišine između blokova jača sledeći blok.",
+        "suite": "Posle svakog bloka fokusa odmakni se od ekrana pet minuta. Odmor je deo treninga, a ne pauza od njega."
+      },
+      "sk": {
+        "titre": "Odpočinok je tréning",
+        "intro": "Pozornosť je obmedzená a zotavuje sa počas odpočinku. Krátka prechádzka alebo pár minút ticha medzi blokmi spraví ďalší blok silnejším.",
+        "suite": "Po každom bloku sústredenia choď na päť minút preč od obrazoviek. Odpočinok je súčasť tréningu, nie pauza od neho."
+      },
+      "hu": {
+        "titre": "A pihenés is edzés",
+        "intro": "A figyelem korlátozott, és pihenés közben áll helyre. Egy rövid séta vagy néhány perc csend a blokkok között erősebbé teszi a következő blokkot.",
+        "suite": "Minden fókuszblokk után lépj el öt percre a képernyőktől. A pihenés az edzés része, nem szünet az edzésből."
       }
     }
   ]

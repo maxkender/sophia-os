@@ -18,7 +18,11 @@
     "ro": "cum să devii cel mai bun orator pe care îl cunoști",
     "cs": "jak se stát nejlepším řečníkem, kterého znáš",
     "tr": "Tanıdığın En İyi Hatip Nasıl Olunur",
-    "el": "Πώς να γίνεις ο καλύτερος ομιλητής που ξέρεις"
+    "el": "Πώς να γίνεις ο καλύτερος ομιλητής που ξέρεις",
+    "sv": "så blir du den bästa talaren du känner",
+    "sr": "kako da postaneš najbolji govornik kojeg znaš",
+    "sk": "Ako sa stať najlepším rečníkom, akého poznáš",
+    "hu": "Hogyan válj a legjobb előadóvá, akit ismersz"
   },
   "legendes": {
     "en": "good speakers aren't born, they practice. here's what the brain is doing and how to train it.\n\nsave this and try one of these this week.\n\n#publicspeaking #communication #neuroscience #confidence #studytok",
@@ -29,7 +33,11 @@
     "ro": "oratorii buni nu se nasc, ci se antrenează. uite ce face creierul și cum îl poți antrena.\n\nsalvează postarea și încearcă una dintre ele săptămâna asta.\n\n#vorbitinpublic #comunicare #neuroștiință #încredere #studytok",
     "cs": "dobří řečníci se nerodí, trénují. tady je, co dělá mozek a jak ho natrénovat.\n\nulož si to a tento týden zkus jednu z těchto věcí.\n\n#verejneprojevy #komunikace #neurovedy #sebevedomi #studytok",
     "tr": "İyi konuşmacılar doğuştan gelmez, çalışarak yetişir. İşte konuşurken beynin ne yaptığı ve onu nasıl eğitebileceğin.\n\nBunu kaydet ve bu hafta bunlardan birini dene.\n\n#hitabet #iletişim #nörobilim #özgüven #studytok",
-    "el": "Οι καλοί ομιλητές δεν γεννιούνται, εξασκούνται. Να τι κάνει ο εγκέφαλος και πώς να τον εκπαιδεύσεις.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#δημόσιοςλόγος #επικοινωνία #νευροεπιστήμη #αυτοπεποίθηση #studytok"
+    "el": "Οι καλοί ομιλητές δεν γεννιούνται, εξασκούνται. Να τι κάνει ο εγκέφαλος και πώς να τον εκπαιδεύσεις.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά αυτή την εβδομάδα.\n\n#δημόσιοςλόγος #επικοινωνία #νευροεπιστήμη #αυτοπεποίθηση #studytok",
+    "sv": "bra talare föds inte, de övar. här är vad hjärnan gör och hur du tränar den.\n\nspara det här och testa ett av tipsen den här veckan.\n\n#tala #kommunikation #neurovetenskap #självförtroende #studytok",
+    "sr": "dobri govornici se ne rađaju, oni vežbaju. evo šta mozak radi i kako da ga treniraš.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#javnogovorenje #komunikacija #neuronauka #samopouzdanje #studytok",
+    "sk": "Dobrí rečníci sa nerodia, trénujú. Takto funguje mozog a takto ho môžeš trénovať.\n\nUlož si to a tento týždeň skús jednu z týchto vecí.\n\n#verejnevystupovanie #komunikacia #neurovedy #sebavedomie #studytok",
+    "hu": "A jó szónokok nem születnek, hanem gyakorolnak. Ezt csinálja az agy beszéd közben, és így edzheted.\n\nMentsd el, és ezen a héten próbálj ki egyet ezek közül.\n\n#nyilvánosbeszéd #kommunikáció #idegtudomány #magabiztosság #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -116,6 +124,38 @@
           "ομιλητής",
           "που ξέρεις"
         ]
+      },
+      "sv": {
+        "lignes": [
+          "Så blir du",
+          "den bästa",
+          "talaren",
+          "du känner"
+        ]
+      },
+      "sr": {
+        "lignes": [
+          "Kako da postaneš",
+          "najbolji",
+          "govornik",
+          "kojeg znaš"
+        ]
+      },
+      "sk": {
+        "lignes": [
+          "Ako sa stať",
+          "najlepším",
+          "rečníkom",
+          "akého poznáš"
+        ]
+      },
+      "hu": {
+        "lignes": [
+          "Hogyan válj",
+          "a legjobb",
+          "előadóvá,",
+          "akit ismersz"
+        ]
       }
     },
     {
@@ -145,13 +185,13 @@
       },
       "pl": {
         "titre": "Zarządzanie obciążeniem poznawczym",
-        "intro": "Dobre mówienie wymaga funkcji wykonawczych: trzymasz pomysły w pamięci roboczej, układasz je po kolei i jednocześnie obserwujesz publiczność. Mózg potrafi żonglować tylko ograniczoną liczbą rzeczy naraz.",
+        "intro": "Dobre mówienie wymaga funkcji wykonawczych: trzymasz pomysły w pamięci roboczej, układasz je po kolei i jednocześnie obserwujesz publiczność. Mózg potrafi żonglować tylko ograniczoną liczbą rzeczy jednocześnie.",
         "suite": "Rozpisz wystąpienie na kartce, zanim zaczniesz mówić: trzy główne punkty i ich kolejność. Gdy struktura już stoi, nie musisz jej wymyślać na żywo, a przejścia między punktami wychodzą płynnie."
       },
       "pt-BR": {
         "titre": "Gerenciando a Carga Cognitiva",
         "intro": "Falar bem exige função executiva: você mantém as ideias na memória de trabalho, organiza tudo em ordem e ainda observa o público. O cérebro só consegue malabarizar uma certa quantidade de coisas ao mesmo tempo.",
-        "suite": "Desenhe sua fala no papel antes de falar: três pontos principais e a ordem deles. Com a estrutura pronta, você não precisa inventá-la ao vivo, e a passagem de um ponto a outro fica natural."
+        "suite": "Desenhe sua fala no papel antes de falar: três pontos principais e a ordem deles. Com a estrutura pronta, você não precisa inventá-la ao vivo, e passar de um ponto a outro fica fácil."
       },
       "ro": {
         "titre": "Gestionarea încărcării cognitive",
@@ -172,6 +212,26 @@
         "titre": "Διαχείριση Γνωστικού Φορτίου",
         "intro": "Για να μιλήσεις καλά χρειάζονται εκτελεστικές λειτουργίες: κρατάς τις ιδέες σου στην ενεργό μνήμη, τις βάζεις σε σειρά και παρακολουθείς ταυτόχρονα το κοινό. Ο εγκέφαλος μπορεί να χειριστεί μόνο ορισμένα πράγματα μαζί.",
         "suite": "Σχεδίασε την ομιλία σου σε χαρτί πριν μιλήσεις: τρία βασικά σημεία και η σειρά τους. Με έτοιμη δομή, δεν χρειάζεται να την επινοείς επί τόπου, και η μετάβαση από σημείο σε σημείο γίνεται ομαλά."
+      },
+      "sv": {
+        "titre": "Hantera kognitiv belastning",
+        "intro": "Att tala väl kräver exekutiva funktioner: du håller idéerna i arbetsminnet, ordnar dem och håller samtidigt ett öga på publiken. Hjärnan klarar bara så mycket på en gång.",
+        "suite": "Kartlägg ditt tal på papper innan du talar: tre huvudpunkter och deras ordning. När strukturen redan finns behöver du inte hitta på den live, och övergångarna mellan punkterna känns mjuka."
+      },
+      "sr": {
+        "titre": "Upravljanje Kognitivnim Opterećenjem",
+        "intro": "Dobro govorenje traži izvršne funkcije: držiš ideje u radnoj memoriji, slažeš ih redom i usput pratiš publiku. Mozak može da žonglira samo ograničenom količinom stvari odjednom.",
+        "suite": "Skiciraj govor na papiru pre nego što progovoriš: tri glavne tačke i njihov redosled. Kad je struktura već izgrađena, ne moraš da je izmišljaš uživo, a prelazi između tačaka teku glatko."
+      },
+      "sk": {
+        "titre": "Zvládanie kognitívnej záťaže",
+        "intro": "Dobré rečnenie si vyžaduje výkonné funkcie: v pracovnej pamäti držíš svoje myšlienky, radíš ich a súčasne sleduješ publikum. Mozog dokáže žonglovať len s obmedzeným počtom vecí naraz.",
+        "suite": "Prednes si pred vystúpením načrtni na papier: tri hlavné body a ich poradie. Keď je štruktúra hotová, nemusíš ju vymýšľať za pochodu a prechody medzi bodmi plynú hladko."
+      },
+      "hu": {
+        "titre": "A kognitív terhelés kezelése",
+        "intro": "A jó beszédhez végrehajtó funkciók kellenek: egyszerre tartod a munkamemóriádban az ötleteidet, rendezed őket, és közben a közönséget is figyeled. Az agy egyszerre csak ennyit tud kezelni.",
+        "suite": "Mielőtt megszólalsz, vázold fel papíron az előadást: három fő pont és a sorrendjük. Ha a szerkezet már kész, nem kell élőben kitalálnod, és a pontok közti átmenet is gördülékenyebb."
       }
     },
     {
@@ -206,7 +266,7 @@
       },
       "pt-BR": {
         "titre": "Fluência Verbal",
-        "intro": "Quem fala com fluência escolhe as palavras rápido e deixa as erradas de lado. Filtra as frases desajeitadas antes de falar, e por isso faz menos pausas e usa menos vícios de linguagem.",
+        "intro": "Quem fala com fluência escolhe as palavras rápido e deixa as erradas de lado. Filtra as frases desajeitadas antes de falar, e por isso para menos e usa menos vícios de fala.",
         "suite": "Pratique dizer as ideias em voz alta com tempo limitado: explique um assunto em um minuto, depois em trinta segundos. A repetição acelera o acesso às palavras e deixa a fala mais precisa."
       },
       "ro": {
@@ -228,6 +288,26 @@
         "titre": "Ευφράδεια Λόγου",
         "intro": "Οι άνθρωποι με ευφράδεια διαλέγουν γρήγορα τις λέξεις και αφήνουν στην άκρη τις λάθος. Φιλτράρουν τις αδέξιες διατυπώσεις πριν βγουν οι λέξεις, γι' αυτό κάνουν λιγότερες παύσεις και λιγότερα φατικά.",
         "suite": "Εξασκήσου να λες ιδέες δυνατά με χρονικό όριο: εξήγησε ένα θέμα σε ένα λεπτό και μετά σε τριάντα δευτερόλεπτα. Η επανάληψη χτίζει ταχύτερη πρόσβαση στις λέξεις και πιο καθαρή διατύπωση."
+      },
+      "sv": {
+        "titre": "Verbalt flyt",
+        "intro": "Flytande talare väljer ord snabbt och släpper de felaktiga. De sorterar bort klumpiga formuleringar innan orden kommer ut, och därför pausar de mindre och använder färre utfyllnadsord.",
+        "suite": "Öva på att säga idéer högt med tidsgräns: förklara ett ämne på en minut, sedan på trettio sekunder. Upprepning ger snabbare tillgång till orden och skarpare formuleringar."
+      },
+      "sr": {
+        "titre": "Verbalna Fluentnost",
+        "intro": "Tečni govornici brzo biraju reči i puštaju pogrešne. Nezgrapne formulacije filtriraju pre nego što izađu, zato manje zastajkuju i koriste manje uzrečica.",
+        "suite": "Vežbaj da ideje izgovaraš naglas uz vremensko ograničenje: objasni temu za jedan minut, pa za trideset sekundi. Ponavljanje ubrzava pristup rečima i izoštrava formulacije."
+      },
+      "sk": {
+        "titre": "Slovná plynulosť",
+        "intro": "Plynulí rečníci vyberajú slová rýchlo a nevhodné púšťajú z hlavy. Neobratné formulácie vyfiltrujú ešte skôr, než zaznejú, preto robia menej pauz a používajú menej vypĺňacích slov.",
+        "suite": "Nahlas si precvičuj vysvetľovanie myšlienok na čas: tému vysvetli za jednu minútu, potom za tridsať sekúnd. Opakovaním sa zrýchli prístup k slovám a formulácie sú presnejšie."
+      },
+      "hu": {
+        "titre": "Verbális folyékonyság",
+        "intro": "A folyékonyan beszélők gyorsan választanak szavakat, és el is engedik a rosszakat. Még azelőtt kiszűrik az esetlen megfogalmazásokat, hogy kimondanák őket, ezért kevesebbet akadnak el, és ritkábban használnak töltelékszavakat.",
+        "suite": "Gyakorold, hogy hangosan, időkorláttal mondod el az ötleteket: magyarázz el egy témát egy perc alatt, aztán harminc másodperc alatt. Az ismétlés gyorsabb szóelérést és pontosabb megfogalmazást ad."
       }
     },
     {
@@ -255,7 +335,7 @@
       "pt-BR": {
         "titre": "O Que Eu Faço Primeiro",
         "intro": "Antes de cair num buraco de pesquisa, faço a lição de 10 minutos na Sophia. Uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
-        "suite": "Cada uma é escrita por professores de verdade e termina com um quizinho. Também me dá assunto bom para conversar."
+        "suite": "Cada uma é escrita por professores de verdade e termina com um quizinho. Também me dá assunto de sobra para qualquer conversa."
       },
       "ro": {
         "titre": "Ce fac mai întâi",
@@ -276,6 +356,26 @@
         "titre": "Τι Κάνω Πρώτο",
         "intro": "Πριν χαθώ σε μια τρύπα του κουνελιού, κάνω το μάθημα των 10 λεπτών στη Sophia. Ένα σύντομο μάθημα την ημέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
         "suite": "Το καθένα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. Μου δίνει και πράγματα που αξίζει να πω."
+      },
+      "sv": {
+        "titre": "Det här gör jag först",
+        "intro": "Innan jag ger mig in i något kaninhål gör jag tiominuterslektionen på Sophia. En kort lektion om dagen: historia, filosofi, vetenskap, geopolitik, litteratur, ekonomi.",
+        "suite": "Varje lektion är skriven av riktiga professorer och avslutas med ett litet quiz. Den ger mig också saker som är värda att prata om."
+      },
+      "sr": {
+        "titre": "Šta Radim Prvo",
+        "intro": "Pre nego što počnem da lutam po internetu, odradim desetominutnu lekciju u aplikaciji Sophia. Jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+        "suite": "Svaku pišu pravi profesori i završava se malim kvizom. Dobijam i stvari o kojima vredi pričati."
+      },
+      "sk": {
+        "titre": "Čo robím ako prvé",
+        "intro": "Skôr než sa zahĺbim do ďalšej témy, urobím 10-minútovú lekciu v aplikácii Sophia. Jedna krátka lekcia denne: dejiny, filozofia, veda, geopolitika, literatúra, ekonómia.",
+        "suite": "Každú napísali skutoční profesori a končí malým kvízom. Dáva mi to aj veci, o ktorých sa oplatí rozprávať."
+      },
+      "hu": {
+        "titre": "Ezzel kezdem",
+        "intro": "Mielőtt belemerülnék egy témába, megcsinálom a 10 perces leckét a Sophia appban. Naponta egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+        "suite": "Mindegyiket igazi professzorok írják, és egy kis kvíz zárja. Arra is ad témákat, amikről érdemes beszélni."
       }
     },
     {
@@ -308,7 +408,7 @@
       "pt-BR": {
         "titre": "Limites sob Pressão",
         "intro": "Falar diante de pessoas aumenta o seu estado de alerta. Um pouco melhora o foco, mas demais dificulta achar as palavras. Perceber os sinais, como o coração acelerado, é o primeiro passo para acalmá-los.",
-        "suite": "Bons oradores se observam e se ajustam: falam mais devagar, respiram, fazem pausas. O objetivo é a clareza, e pequenos erros são normais numa fala ao vivo."
+        "suite": "Bons oradores se observam e se ajustam: falam mais devagar, respiram, fazem pausas. O objetivo é a clareza, e pequenos erros fazem parte de falar ao vivo."
       },
       "ro": {
         "titre": "Limitele performanței sub presiune",
@@ -317,7 +417,7 @@
       },
       "cs": {
         "titre": "Meze výkonu pod tlakem",
-        "intro": "Mluvit před lidmi zvyšuje tvou bdělost. Trochu pomáhá soustředění, ale příliš ztěžuje hledání slov. Všimnout si příznaků, třeba rychlého tepu, je první krok k jejich zklidnění.",
+        "intro": "Mluvit před lidmi zvyšuje tvou bdělost. Trochu pomáhá soustředění, ale příliš ztěžuje hledání slov. Všimnout si příznaků, třeba rychlého tepu, je první krok k tomu, jak je zklidnit.",
         "suite": "Dobří řečníci se sledují a upravují se: zpomalí, nadechnou se, odmlčí se. Cílem je srozumitelnost a malé chyby k mluvení naživo patří."
       },
       "tr": {
@@ -329,6 +429,26 @@
         "titre": "Όρια Απόδοσης Υπό Πίεση",
         "intro": "Όταν μιλάς μπροστά σε κόσμο, η εγρήγορσή σου ανεβαίνει. Λίγη βελτιώνει την προσοχή, αλλά η πολλή κάνει τις λέξεις πιο δύσκολες να βρεθούν. Το να προσέξεις τα σημάδια, όπως οι γρήγοροι χτύποι της καρδιάς, είναι το πρώτο βήμα για να τα ηρεμήσεις.",
         "suite": "Οι καλοί ομιλητές παρατηρούν τον εαυτό τους και προσαρμόζονται: πιο αργά, βαθιά αναπνοή, παύση. Στόχος είναι η σαφήνεια, και τα μικρά λάθη είναι φυσιολογικά στον ζωντανό λόγο."
+      },
+      "sv": {
+        "titre": "Gränser under press",
+        "intro": "Att tala inför folk höjer din vakenhet. Lite förbättrar fokus, men för mycket gör orden svårare att hitta. Att lägga märke till tecknen, som snabba hjärtslag, är första steget mot att lugna dem.",
+        "suite": "Bra talare iakttar sig själva och justerar: sänker tempot, andas, pausar. Målet är tydlighet, och små misstag hör till när man talar live."
+      },
+      "sr": {
+        "titre": "Granice Učinka Pod Pritiskom",
+        "intro": "Govor pred ljudima podiže tvoju budnost. Malo toga poboljšava fokus, ali previše otežava traženje reči. Prepoznavanje znakova, poput ubrzanog otkucaja srca, prvi je korak da ih smiriš.",
+        "suite": "Dobri govornici posmatraju sebe i prilagođavaju se: uspore, udahnu, zastanu. Cilj je jasnoća, a sitne greške su normalan deo govora uživo."
+      },
+      "sk": {
+        "titre": "Limity výkonu pod tlakom",
+        "intro": "Hovorenie pred ľuďmi zvyšuje tvoju bdelosť. Trochu zlepší sústredenie, ale priveľa sťažuje hľadanie slov. Všimnúť si signály, napríklad zrýchlený tep, je prvý krok k ich upokojeniu.",
+        "suite": "Dobrí rečníci sa sledujú a upravujú sa: spomalia, nadýchnu sa, odmlčia sa. Cieľom je jasnosť a drobné chyby patria k živému prejavu."
+      },
+      "hu": {
+        "titre": "A nyomás teljesítménykorlátai",
+        "intro": "Ha emberek előtt beszélsz, megnő az éberséged. Egy kevés javítja a fókuszt, de a túl sok megnehezíti a szavak megtalálását. A jelek felismerése, például a szapora szívverésé, az első lépés a megnyugváshoz.",
+        "suite": "A jó beszélők figyelik magukat, és igazítanak: lassítanak, lélegeznek, szünetet tartanak. A cél az érthetőség, a kisebb hibák pedig az élő beszéd természetes részei."
       }
     },
     {
@@ -356,7 +476,7 @@
       "pt-BR": {
         "titre": "Praticar em Voz Alta",
         "intro": "Ler o roteiro em silêncio não é treino. Dizer as palavras em voz alta exercita a boca, a memória e o tempo juntos, e mostra quais frases são difíceis de falar.",
-        "suite": "Grave a si mesmo uma vez por semana e escute depois. Procure pressa, vícios de linguagem e finais sem energia, e corrija uma coisa de cada vez."
+        "suite": "Grave sua voz uma vez por semana e ouça depois. Procure pressa, vícios de fala e finais sem energia, e corrija uma coisa por vez."
       },
       "ro": {
         "titre": "Exersează cu voce tare",
@@ -377,6 +497,26 @@
         "titre": "Εξάσκηση Φωναχτά",
         "intro": "Το να διαβάζεις ένα κείμενο σιωπηλά δεν είναι εξάσκηση. Όταν λες τις λέξεις φωναχτά, εκπαιδεύονται μαζί το στόμα, η μνήμη και ο ρυθμός, και φαίνεται ποιες προτάσεις είναι δύσκολες στη διατύπωση.",
         "suite": "Ηχογράφησε τον εαυτό σου μία φορά την εβδομάδα και άκουσέ τον. Πρόσεξε τη βιασύνη, τα φατικά και τα άτονα τελειώματα, και διόρθωνε ένα πράγμα τη φορά."
+      },
+      "sv": {
+        "titre": "Öva högt",
+        "intro": "Att läsa ett manus tyst är inte att öva. När du säger orden högt tränar du munnen, minnet och timingen på en gång, och ser vilka meningar som är svåra att säga.",
+        "suite": "Spela in dig själv en gång i veckan och lyssna efteråt. Titta efter hets, utfyllnadsord och platta avslut, och rätta en sak i taget."
+      },
+      "sr": {
+        "titre": "Vežbanje Naglas",
+        "intro": "Tiho čitanje teksta nije vežba. Izgovaranje reči naglas istovremeno trenira usta, pamćenje i tajming, a pokazuje ti i koje je rečenice teško izgovoriti.",
+        "suite": "Snimi sebe jednom nedeljno i poslušaj snimak. Traži žurbu, uzrečice i klonule krajeve rečenica, pa ispravljaj jednu stvar po jednu."
+      },
+      "sk": {
+        "titre": "Nácvik nahlas",
+        "intro": "Čítať text potichu nie je nácvik. Keď slová povieš nahlas, trénuješ ústa, pamäť aj načasovanie naraz a zistíš, ktoré vety sa ťažko vyslovujú.",
+        "suite": "Raz týždenne sa nahraj a počúvaj. Hľadaj ponáhľanie, vypĺňacie slová a plochý záver viet a opravuj vždy jednu vec."
+      },
+      "hu": {
+        "titre": "Gyakorlás hangosan",
+        "intro": "A szöveg néma olvasása még nem gyakorlás. Ha hangosan mondod ki a szavakat, a száj, az emlékezet és az időzítés együtt edződik, és kiderül, melyik mondatot nehéz kimondani.",
+        "suite": "Vedd fel magad hetente egyszer, és hallgasd vissza. Figyeld a kapkodást, a töltelékszavakat és a lelapuló mondatvégeket, és egyszerre csak egy dolgot javíts."
       }
     },
     {
@@ -413,7 +553,7 @@
       },
       "cs": {
         "titre": "Čtení publika",
-        "intro": "Silní řečníci berou publikum jako zpětnou vazbu. Tváře a reakce ti řeknou, kdy zpomalit, zopakovat nebo pokračovat, a když si jich všímáš, nezbývá pozornost na vlastní nervozitu.",
+        "intro": "Silní řečníci berou publikum jako zpětnou vazbu. Tváře a reakce ti řeknou, kdy zpomalit, zopakovat nebo pokračovat, a když si jich všímáš, nemyslíš tolik na vlastní nervozitu.",
         "suite": "Vyber si dvě přátelské tváře a mluv k nim vždy pár vteřin. Z davu se stane rozhovor a tvůj projev působí přirozeněji."
       },
       "tr": {
@@ -425,6 +565,26 @@
         "titre": "Διάβασμα του Κοινού",
         "intro": "Οι δυνατοί ομιλητές βλέπουν το κοινό ως ανατροφοδότηση. Τα πρόσωπα και οι αντιδράσεις λένε πότε να επιβραδύνεις, να επαναλάβεις ή να προχωρήσεις, και η προσοχή φεύγει από το δικό σου άγχος.",
         "suite": "Διάλεξε δύο φιλικά πρόσωπα και μίλα σε καθένα για λίγα δευτερόλεπτα. Το πλήθος γίνεται συζήτηση και η παράδοσή σου πιο φυσική."
+      },
+      "sv": {
+        "titre": "Läs av rummet",
+        "intro": "Starka talare ser publiken som återkoppling. Ansikten och reaktioner visar när du ska sakta ner, upprepa eller gå vidare, och när du märker dem hamnar fokus bort från din egen nervositet.",
+        "suite": "Välj ut två vänliga ansikten och tala till dem några sekunder var. Då blir en publik ett samtal, och ditt framträdande känns mer naturligt."
+      },
+      "sr": {
+        "titre": "Čitanje Publike",
+        "intro": "Jaki govornici koriste publiku kao povratnu informaciju. Lica i reakcije govore ti kada da usporiš, ponoviš ili pređeš dalje, a njihovo primećivanje odvlači pažnju od sopstvene treme.",
+        "suite": "Izaberi dva prijateljska lica i obraćaj im se po nekoliko sekundi. Gomila postaje razgovor, a tvoj nastup prirodniji."
+      },
+      "sk": {
+        "titre": "Čítanie publika",
+        "intro": "Silní rečníci berú publikum ako spätnú väzbu. Tváre a reakcie ti povedia, kedy spomaliť, zopakovať alebo ísť ďalej, a keď ich vnímaš, pozornosť nezostáva pri vlastnej tréme.",
+        "suite": "Vyber si dve priateľské tváre a hovor k nim niekoľko sekúnd. Dav sa zmení na rozhovor a tvoj prejav pôsobí prirodzenejšie."
+      },
+      "hu": {
+        "titre": "A közönség olvasása",
+        "intro": "Az erős előadók visszajelzésként kezelik a közönséget. Az arcok és a reakciók elárulják, mikor lassíts, ismételj vagy lépj tovább, és ha rájuk figyelsz, a figyelmed nem a saját idegességeden marad.",
+        "suite": "Válassz két barátságos arcot, és beszélj hozzájuk néhány másodpercig. Így a tömegből beszélgetés lesz, és természetesebb lesz az előadásmódod."
       }
     }
   ]

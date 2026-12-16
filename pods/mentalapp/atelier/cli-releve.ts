@@ -130,8 +130,9 @@ for (const i of items) {
       titre: i.musicMeta?.musicName ?? null,
       url: i.musicMeta?.musicId ? `https://www.tiktok.com/music/${slug(i.musicMeta.musicName ?? "son")}-${i.musicMeta.musicId}` : null,
     },
-    statut: avant?.statut ?? (liens.length < 2 ? "exclu" : "a_faire"),
-    ...(avant?.motif ? { motif: avant.motif } : liens.length < 2 ? { motif: "une seule slide : l'appli serait sur la couverture" } : {}),
+    // Un post d'une seule slide se refait aussi (ROUTINE.md, 14/12) : on lui ajoute la slide d'appli.
+    statut: avant?.statut ?? "a_faire",
+    ...(avant?.motif ? { motif: avant.motif } : {}),
     releve_le: maintenant,
   };
   if (avant) Object.assign(avant, post);

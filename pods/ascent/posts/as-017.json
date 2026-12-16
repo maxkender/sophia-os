@@ -1,0 +1,198 @@
+{
+ "id": "as-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7668046292123208990",
+  "vues": 10500,
+  "publie_le": "2026-07-29",
+  "accroche": "Load Bearing Subjects For Beginner Polymaths"
+ },
+ "titre": {
+  "en": "Load Bearing Subjects For Beginner Polymaths",
+  "hu": "Tartóoszlop-tárgyak kezdő polihisztoroknak",
+  "sr": "Noseći predmeti za početnike polimate",
+  "it": "Materie portanti per aspiranti polimati",
+  "pt-BR": "Matérias de base para polímatas iniciantes",
+  "el": "Θεμέλια μαθήματα για αρχάριους πολυμαθείς",
+  "ro": "Materii de rezistență pentru polimați"
+ },
+ "legendes": {
+  "en": "Here are some good subjects to subject maxx #philosophy #selfimprovement #polymath #darkacademia #learning",
+  "hu": "Néhány jó tárgy, amibe érdemes belevetni magad #filozófia #önfejlesztés #polihisztor #darkacademia #tanulás",
+  "sr": "Nekoliko dobrih predmeta za učenje #filozofija #samorazvoj #polimata #darkacademia #učenje",
+  "it": "Ecco alcune buone materie da approfondire #filosofia #crescitapersonale #polimata #darkacademia #imparare",
+  "pt-BR": "Algumas boas matérias para mergulhar #filosofia #autodesenvolvimento #polímata #darkacademia #aprender",
+  "el": "Μερικά καλά μαθήματα για να εμβαθύνεις #φιλοσοφία #αυτοβελτίωση #πολυμάθεια #darkacademia #μάθηση",
+  "ro": "Câteva materii bune în care să te adâncești #filozofie #dezvoltarepersonala #polimat #darkacademia #invatare"
+ },
+ "musique": {
+  "titre": "Whispers in Dust",
+  "url": "https://www.tiktok.com/music/whispers-in-dust-7645224897224788022"
+ },
+ "notes": "Remake de « Load Bearing Subjects For Beginner Polymaths » (10,5 k vues), 2 slides : sa couverture (livre ouvert, titre blanc Instrument Serif 150 px, « Polymaths » en italique crème, effacé par npm run fond ligne par ligne), puis sa page de papier gris scanné : six matières en Inter Display 34,1 px (le nom en SemiBold, « — » puis sa raison), interligne 54 px. La slide d’appli s’ajoute en 2e (au milieu : il n’a que deux slides), au même format, sur la page 2 de « How to Deduce Like REACHER » (le même papier scanné : tout son texte effacé, ramené à sa teinte grise, liseré blanc repris), SANS LOGO : Sophia « Learning a little every day », Artura « Art History ».",
+ "images": {
+  "images/source/7668046292123208990/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7668046292123208990",
+   "slide": 1
+  },
+  "images/source/7668046292123208990/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7668046292123208990",
+   "slide": 2
+  },
+  "images/source/7675871346252942623/2.jpg": {
+   "source": "sa slide (page scannée de son post « How to Deduce Like REACHER », 4,5 k vues ; tout son texte effacé, ramenée à la teinte grise de ce papier-ci)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7675871346252942623",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7668046292123208990/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      188,
+      430,
+      705,
+      145
+     ],
+     [
+      190,
+      574,
+      630,
+      145
+     ],
+     [
+      188,
+      718,
+      715,
+      145
+     ],
+     [
+      185,
+      862,
+      600,
+      165
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 197,
+    "y": 440,
+    "largeur": 850,
+    "taille": 150,
+    "tailleTitre": 150,
+    "pas": 0.96,
+    "pasTitre": 0.96,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "accent": "rgb(241,226,175)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## Load Bearing\nSubjects For\nBeginner\n*Polymaths*",
+   "hu": "## Tartóoszlop-\ntárgyak kezdő\n*polihisztoroknak*",
+   "sr": "## Noseći\npredmeti za\npočetnike\n*polimate*",
+   "it": "## Materie\nportanti per\naspiranti\n*polimati*",
+   "pt-BR": "## Matérias\nde base para\npolímatas\n*iniciantes*",
+   "el": "## Θεμέλια\nμαθήματα για\nαρχάριους\n*πολυμαθείς*",
+   "ro": "## Materii\nde rezistență\npentru\n*polimați*",
+   "fond": "images/fond/7668046292123208990/1.jpg"
+  },
+  {
+   "image": "images/source/7675871346252942623/2.jpg",
+   "efface": [
+    [
+     195,
+     240,
+     720,
+     760
+    ]
+   ],
+   "bord": 2,
+   "teinte": [
+    193,
+    181,
+    173
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 251,
+    "largeur": 613,
+    "taille": 34.1,
+    "tailleTitre": 34.1,
+    "pas": 1.584,
+    "pasTitre": 1.584,
+    "para": 51,
+    "ancre": "haut",
+    "couleur": "rgb(55,49,46)",
+    "couleurTitre": "rgb(55,49,46)",
+    "police": "papier",
+    "grasMoyen": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "**Art History** – ties history, religion and science together. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+    "hu": "**Művészettörténet** – összeköti a történelmet, a vallást és a tudományt. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+    "sr": "**Istorija umetnosti** – povezuje istoriju, religiju i nauku. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+    "it": "**Storia dell’arte** – unisce storia, religione e scienza. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "**História da arte** – une história, religião e ciência. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+    "el": "**Ιστορία της τέχνης** – δένει μαζί ιστορία, θρησκεία και επιστήμη. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "**Istoria artei** – leagă istoria, religia și știința. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+   },
+   "en": "**Learning a little every day** – short sessions keep all of these subjects moving. I use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+   "hu": "**Napi egy kis tanulás** – rövid alkalmakkal mindegyik téma halad. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "**Malo učenja svaki dan** – kratke sesije drže sve ove predmete u pokretu. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+   "it": "**Un po’ di studio ogni giorno** – brevi sessioni fanno avanzare tutte queste materie. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "**Um pouco de estudo todo dia** – sessões curtas fazem todas essas matérias avançarem. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+   "el": "**Λίγη μελέτη κάθε μέρα** – οι σύντομες συνεδρίες κρατούν όλα αυτά τα θέματα σε κίνηση. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "**Puțin studiu în fiecare zi** – sesiunile scurte țin toate aceste materii în mișcare. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+  },
+  {
+   "image": "images/source/7668046292123208990/2.jpg",
+   "efface": [
+    [
+     215,
+     230,
+     690,
+     980
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 251,
+    "largeur": 613,
+    "taille": 34.1,
+    "tailleTitre": 34.1,
+    "pas": 1.584,
+    "pasTitre": 1.584,
+    "para": 51,
+    "ancre": "haut",
+    "couleur": "rgb(55,49,46)",
+    "couleurTitre": "rgb(55,49,46)",
+    "police": "papier",
+    "grasMoyen": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "**Probability & Statistics** – the language of uncertainty, used everywhere\n\n**Logic & Argumentation** – separates signal from noise in any domain\n\n**Writing & Rhetoric** – clarifies your own thinking, not just communication\n\n**Basic Economics** – incentives explain most human behavior\n\n**History of Science** – shows how knowledge actually gets made\n\n**Psychology & Cognitive Bias** – understand the instrument you’re using to learn",
+   "hu": "**Valószínűség és statisztika** – a bizonytalanság nyelve, mindenhol használják\n\n**Logika és érvelés** – bármely területen elválasztja a jelet a zajtól\n\n**Írás és retorika** – a saját gondolkodásodat is tisztítja, nem csak a közlést\n\n**Közgazdaságtani alapok** – az ösztönzők magyarázzák az emberi viselkedés nagy részét\n\n**Tudománytörténet** – megmutatja, hogyan születik valójában a tudás\n\n**Pszichológia és kognitív torzítások** – ismerd meg az eszközt, amellyel tanulsz",
+   "sr": "**Verovatnoća i statistika** – jezik neizvesnosti, koristi se svuda\n\n**Logika i argumentacija** – odvaja signal od šuma u svakoj oblasti\n\n**Pisanje i retorika** – razbistrava tvoje mišljenje, ne samo komunikaciju\n\n**Osnove ekonomije** – podsticaji objašnjavaju većinu ljudskog ponašanja\n\n**Istorija nauke** – pokazuje kako znanje zaista nastaje\n\n**Psihologija i kognitivne pristrasnosti** – upoznaj instrument kojim učiš",
+   "it": "**Probabilità e statistica** – il linguaggio dell’incertezza, usato ovunque\n\n**Logica e argomentazione** – separa il segnale dal rumore in ogni campo\n\n**Scrittura e retorica** – chiarisce il tuo pensiero, non solo la comunicazione\n\n**Economia di base** – gli incentivi spiegano gran parte del comportamento umano\n\n**Storia della scienza** – mostra come nasce davvero la conoscenza\n\n**Psicologia e bias cognitivi** – conosci lo strumento che usi per imparare",
+   "pt-BR": "**Probabilidade e estatística** – a linguagem da incerteza, usada em todo lugar\n\n**Lógica e argumentação** – separa o sinal do ruído em qualquer área\n\n**Escrita e retórica** – clareia o seu próprio pensamento, não só a comunicação\n\n**Economia básica** – os incentivos explicam a maior parte do comportamento humano\n\n**História da ciência** – mostra como o conhecimento é realmente produzido\n\n**Psicologia e vieses cognitivos** – entenda o instrumento que você usa para aprender",
+   "el": "**Πιθανότητες και στατιστική** – η γλώσσα της αβεβαιότητας, χρησιμοποιείται παντού\n\n**Λογική και επιχειρηματολογία** – ξεχωρίζει το σήμα από τον θόρυβο σε κάθε πεδίο\n\n**Γραφή και ρητορική** – ξεκαθαρίζει τη δική σου σκέψη, όχι μόνο την επικοινωνία\n\n**Βασικά οικονομικά** – τα κίνητρα εξηγούν το μεγαλύτερο μέρος της ανθρώπινης συμπεριφοράς\n\n**Ιστορία της επιστήμης** – δείχνει πώς παράγεται στην πράξη η γνώση\n\n**Ψυχολογία και γνωστικές προκαταλήψεις** – κατάλαβε το όργανο με το οποίο μαθαίνεις",
+   "ro": "**Probabilități și statistică** – limbajul incertitudinii, folosit peste tot\n\n**Logică și argumentare** – separă semnalul de zgomot în orice domeniu\n\n**Scriere și retorică** – îți limpezește gândirea, nu doar comunicarea\n\n**Economie de bază** – stimulentele explică cea mai mare parte din comportamentul uman\n\n**Istoria științei** – arată cum se naște de fapt cunoașterea\n\n**Psihologie și distorsiuni cognitive** – înțelege instrumentul cu care înveți"
+  }
+ ]
+}

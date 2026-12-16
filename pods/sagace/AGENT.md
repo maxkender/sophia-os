@@ -66,8 +66,33 @@ rejette est validée toute seule 5 h après son dépôt.
   - Ses 3 vidéos (pourquoi tout est devenu moche, l'économie expliquée, la 2de Guerre mondiale) sont devenues 3 étapes à notre format : le sujet en titre et son petit avis en sous-titre (« Incroyable. Rien à redire. »). Sa slide « notea » est remplacée par Sophia, cta C, en 3e étape sur 4.
   - Livré en 11 langues. nl et ro n'ont pas de vidéo native sur l'architecture moderne.
   - **Prochain cta : A.**
-  - Les autres posts @thefeedfilter se refont pareil quand leurs sujets sont assez larges. Ceux à documentaires très précis (sorcellerie, Dante, Antarctique) ne se refont pas : hors de l'anglais, on ne trouve que des chaînes doublées.
+  - Les autres posts @thefeedfilter se refont pareil. Ceux à documentaires très précis se refont aussi, dans les seules langues à vidéos natives (voir 15/12).
 - **Chaînes à titres traduits (14/12)** : Bilim 101, Kalapacs, Principles by Ray Dalio. Un Peu Mieux / Ein Bisschen Besser et Der Kommandant (toutes langues) sont des doublages. Jamais aucune de ces chaînes.
+- **15/12 : précisions de ROUTINE (#3274), elles passent avant ce qui précède.**
+  - Tu n'écartes rien toi-même : reposts et posts « impossibles » (documentaires précis de @thefeedfilter compris) se refont, dans les langues où chaque sujet a une vraie vidéo native.
+  - Un post peut attendre seulement si le travail dépasse la journée. Il passe alors en premier le lendemain, jamais deux jours de suite.
+  - **16/12, en premier : le @thefeedfilter à 365,3 k** (idéologies politiques, les Troubles, l'Antarctique tropical), reporté le 15/12. L'Antarctique n'a que des chaînes doublées hors de l'anglais : chercher « Antarctique forêt / fossiles / climat passé » par langue sur des chaînes natives (ARTE, radio, télé publique, vulgarisateurs du pays).
+- **15/12, remakes** :
+  - sg-091 refait le repost @for.xylp à 372,7 k, cta A, 12 langues.
+  - sg-092 refait le repost Glow Up à 255,3 k, cta B, 6 langues.
+  - sg-093 refait le @thefeedfilter à 489,7 k, cta C, 5 langues (fr, en, it, es, pt-BR).
+  - Les reposts ont des vidéos différentes de sg-087 et sg-086.
+  - **Prochain cta : A.**
+- **15/12, rattrapages** : sg-075 → da, nl, et ; sg-056 → nl (il n'y a pas de vidéo da « palais de mémoire ») ; sg-004 → da. sg-001 (el, et, fi, lt, lv, sk) attend : il y a trop peu de vidéos natives en fi.
+- **16/12 : nouveau compte modèle @s_tier_escapes** (relevé dans sortie/veille/2026-12-16). Ses posts « S-Tier YouTube Videos You Should Watch (Instead Of Doomscrolling) » ont une couverture photo et 6 ou 7 cartes YouTube d'essais vidéo pointus, sans avis.
+  - On les refait comme @thefeedfilter : notre couverture, ses sujets dans son ordre, de vraies vidéos natives (jamais les siennes), un petit avis sous chaque carte, et Sophia au milieu (4e étape).
+  - Les sujets sont pointus, donc on les fait en fr et en d'abord, puis dans les autres langues seulement si chaque sujet a une vraie vidéo native.
+  - sg-094 a refait le @thefeedfilter à 365,3 k (cta A, fr, en, pl, pt-BR ; pas de vidéo native ailleurs sur l'Antarctique verte).
+  - sg-095 a refait le @s_tier_escapes à 473,3 k (cta B, fr, en).
+  - sg-096 a refait le @s_tier_escapes à 806,5 k (cta C, fr, en).
+  - **Prochain cta : A.**
+  - **17/12, en premier** : 2 remakes @s_tier_escapes (les suivants de la boîte, 18,4 k puis 111,4 k) et 2 rattrapages (sg-001 et sg-086), qui dépassaient la journée du 16/12.
+- **16/12, rattrapages** : sg-028 → da, sv ; sg-057 → da (et n'a pas de tiramisu natif) ; sg-082 → sr (pas de vidéo native Excel ni anglais en da ou sv).
+- **Bug corrigé le 16/12** : remplir.mjs laissait « undefined » au lieu des hashtags en da, sv, sr, pl, hu, hr et es-419.
+  - 14 posts ont été corrigés et leurs langues redéposées avec --complement : le guichet met à jour la même livraison.
+  - Avant de livrer, vérifie toujours : `grep -l undefined posts/*.json`.
+- **Chaînes à titres traduits (16/12)** : Novos Clássicos (pt-BR), The School of Life en français, Kirsche (tiramisu, toutes langues), Into the Ether (fr). MundosOlvidados, IL LATO POSITIVO, OLUMLU BAK, JASNA STRONA et Orbinéa / Modysee sont des doublages. Jamais aucune de ces chaînes.
+- **Chaînes à titres traduits ou doublées (15/12)** : Noisulli Fécond, Madame Intentionnelle, Estranha História, JouwWeb (nl), Sprouts (toutes langues), Philosophy Origins, Sadhguru Français. Le réseau Histoire et Mythologie (La Minute d'Histoire et Mythologie, Storia e Mitologia, Geschichte und Mythologie) est doublé. Jamais aucune de ces chaînes.
 
 ## Les règles d'un remake
 

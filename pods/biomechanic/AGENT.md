@@ -102,7 +102,7 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 - **`npm run boite` peut ne montrer aucun post à refaire alors que le guichet en compte encore** (le 09/12 : la boîte disait « 0 remake », `livrer` a refusé le full test avec `remakes_a_faire : 20 posts`). Ne te fie pas à la boîte : liste toi-même les posts du manifeste (`sources/manifeste.json`) dont aucun de nos posts n'est le **remake**.
 - **Un full test qui cite son post en `source` ne compte pas comme remake.** Seul compte un post déposé **sans `type_bleo`**, son lien en source (bm-021 Job, bm-022 Sleep, bm-023 Sports, bm-024 Morning, bm-025 Recovery). La même accroche que nos anciens full tests passe (« sleep tierlist… », « morning tierlist… »).
-- **Ses posts restant à refaire au 09/12**, du plus vu au moins vu : Job (2e version, 316 k), Job (1re version, 163 k), Longevity (97,7 k), Hobbies (83,7 k), puis ses posts sans accroche relevée (72,8 k « #food », 48,8 k « #job »…). Ses tier lists de compléments, de nicotine et de skincare ne se refont jamais chez nous (rien de médical) : si le guichet les compte, dis-le dans le compte rendu.
+- **Ses posts restant à refaire au 09/12**, du plus vu au moins vu : Job (2e version, 316 k), Job (1re version, 163 k), Longevity (97,7 k), Hobbies (83,7 k), puis ses posts sans accroche relevée (72,8 k « #food », 48,8 k « #job »…). Ses tier lists de compléments, de nicotine et de skincare se refont aussi (14/12, `pods/ROUTINE.md`) : les règles de `pods/CALYRA.md` s'appliquent item par item. Un item interdit (un médicament, « soigne », un dosage en `mg`) se remplace par un des nôtres (sommeil, musculation, alimentation…), et le post se refait quand même.
 - **Photos** : la recherche de la banque prend une à deux minutes par mot. Lance-les en fond, plusieurs mots à la suite, et écris les textes pendant ce temps. Introuvables le 09/12 : badminton, padel, compression, méditation, boisson énergisante sans marque (toutes montrent Monster ou Red Bull). Une photo gardée et livrée ne revient pas avant 14 jours : `sp-*`, `mo-*`, `rc-alcool`, `rc-glace`, `rc-sauna`, `rc-rouleau`, `rc-massage`, `rc-actif`, `rc-sieste` et `rx-*` (09/12) ne se reprennent pas avant le 23/12. **Vérifie qu’un nom est libre avant `--garder`** (`ls images/banque/<nom>.jpg`) : `--garder` écrase sans prévenir (le 09/12, trois photos de bmc-005 écrasées, restaurées).
 - **Couverture** : une ligne de plus de 1000 px est refusée. Raccourcis : « Tierlist Dimineață », « Toparlanma Tierlist ».
 
@@ -121,11 +121,12 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - bm-030 Posture, refait du collage « profil voûté / profil droit » de @evofaceprime (32,4 k) ;
   - bm-029 Bones, refait du collage « squelette faible / squelette fort » (241,9 k) ;
   - bm-031 Sleep Food, refait de la moitié « Deep Sleep Diet » d'un post de @katana_959 (81,6 k).
-- **On écarte** :
-  - les posts de testostérone et d'hormones de @katana_959 et @testo.cat (rien de médical) ;
-  - le « sapin de traits du visage » de @evofaceprime (136 k), du looksmaxxing qui n'est pas de la santé.
+- **Rien ne s'écarte (14/12, `pods/ROUTINE.md`, précisions du 14/12)** : les écarts des 11 au 13/12 sont annulés. Se refont, à leur rang dans la liste :
+  - les posts de testostérone et d'hormones de @katana_959 et @testo.cat ;
+  - le « sapin de traits du visage » de @evofaceprime (136 k) ;
+  - le #supplements de @thebiomechanic (186 k).
 
-  Dis-le dans le compte rendu.
+  Comme pour le reste, les règles de `pods/CALYRA.md` s'appliquent item par item. Un item interdit (un médicament, « soigne », un dosage en `mg`) se remplace par un des nôtres (sommeil, musculation, alimentation…), et le post se refait quand même. Le 14/12, @testo.cat est 3e et 4e de la liste (127 k, 50 k), et 115 de ses posts restent à refaire. Aucun n'a été refait depuis son ajout le 10/12.
 - **`livrer` refuse** :
   - le mot `mg` (dosage), même pour le calcium ou la caféine d'un aliment : écris « un tiers du calcium du jour », « autant qu'une tasse de thé vert » ;
   - `free` (« caffeine-free ») ;
@@ -153,13 +154,22 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - pièges de la banque : certaines photos sont floutées en partie (guitare, balcon) ou dessinées (manga), et les photos de salle de sport portent souvent des marques (RDX, Technogym, chaussures à bandes). Ouvre chaque photo gardée avant de rendre.
 
   Les photos `st-*` et `sm-*` ne reviennent pas avant le 28/12. `22087d09` et `348fc5cc` (07/12) ne reviennent pas avant le 21/12.
+- **Le 15/12** :
+  - livrés : bm-038 Looks (le sapin « ascend » de @evofaceprime, 139 k) et bm-039 Testosterone (« Testosteronemaxxing » de @katana_959, 158 k), les deux premiers de la boîte. Les pratiques du milieu (bone smashing, mewing) sont classées par les preuves, et les items à risque (lait cru, colostrum) sont remplacés.
+  - `atelier/cli-livrer.ts` ne bloque plus le mot `testosterone`. Il bloque toujours compléments, médicaments et dosages.
+  - `free` est refusé même dans « your best face is free » : écris « costs nothing ».
+  - Couvertures trop longues : « Looksmaxxing Tierlist » devient « Looks Tierlist », « Tesztoszteron Tierlist » devient « T-szint Tierlist », « Tierlista Testosterona » devient « Testosteron Tierlista ».
+  - Prochains de la liste : @testo.cat 127 k (« Things that cook your TESTOSTERONE tier list », chats détourés), @testo.cat 50 k, puis le #supplements de @thebiomechanic (187 k).
+  - Les photos `lk-*` et `ts-*` ne reviennent pas avant le 29/12.
+- **16/12** : bm-040 « Testosterone Tierlist » (remake @testo.cat 7707334788083879200, 126,6 k) et bm-041 « Morning Tierlist » (remake @testo.cat 7713648770767916321, 50,3 k), livrés en 7 langues. Les collages et comparaisons de chats de @testo.cat sont refaits au gabarit tier list de @thebiomechanic. Photos tc-* et mm-* (dont mm-escalier) bloquées jusqu'au 30/12. La banque n'a aucune photo propre de pompes ou squats : les recherches « stairs » renvoient surtout des scènes de Peaky Blinders et des célébrités, il faut les écarter. Prochains posts de la boîte : @thebiomechanic 187,5 k #supplements (7698756875038231830 ; les compléments sont remplacés par des habitudes à nous, sans rien sauter), puis @testo.cat 176,4 k (7698086361726733601), puis @evofaceprime 82,1 k et 127,5 k, puis @katana_959 44,3 k HGH.
 - **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail
 
-1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.
-2. **Puis ses familles d'accroches, en originaux** : d'abord « Morning Tierlist » (son 718 k : un footing du matin en A ou S), puis « Sports / Cardio Tierlist », « Job Tierlist » (un métier où l'on court ou marche beaucoup), « Recovery », « Sleep », « Longevity », « Hobbies Tierlist » (la course en S).
-3. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
+1. **Les remakes de la liste « Posts prouvés à refaire »** de `npm run boite`, dans son ordre, tous comptes modèles confondus (`pods/ROUTINE.md`, règle du 6/12 et précisions du 14/12). Tu ne sautes et n'écartes aucun post.
+2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : après les remakes du jour.
+3. **Puis ses familles d'accroches, en originaux** : d'abord « Morning Tierlist » (son 718 k : un footing du matin en A ou S), puis « Sports / Cardio Tierlist », « Job Tierlist » (un métier où l'on court ou marche beaucoup), « Recovery », « Sleep », « Longevity », « Hobbies Tierlist » (la course en S).
+4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles
 

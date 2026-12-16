@@ -14,7 +14,8 @@
     "sr": "šta anksioznost radi tvom telu a da ne primetiš",
     "it": "cosa fa l'ansia al tuo corpo senza che te ne accorga",
     "pt-BR": "o que a ansiedade faz com o seu corpo sem você perceber",
-    "ro": "ce îi face anxietatea corpului tău fără să observi"
+    "ro": "ce îi face anxietatea corpului tău fără să observi",
+    "tr": "kaygının sen fark etmeden vücuduna yaptıkları"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +24,8 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "Tattoo (Instrumental) - ShyBully",
@@ -128,6 +130,10 @@
       "ro": {
         "t": "ce îi face anxietatea corpului tău fără să observi",
         "s": "de la o fată anxioasă\nde doi ani"
+      },
+      "tr": {
+        "t": "kaygının sen fark etmeden vücuduna yaptıkları",
+        "s": "iki yıldır kaygılı\nolan bir kızdan"
       }
     },
     {
@@ -172,6 +178,10 @@
       "ro": {
         "t": "1.umerii lipiți de urechi",
         "c": "nici nu mai observi. anxietatea ți s-a instalat în umeri, și ei nu se mai relaxează."
+      },
+      "tr": {
+        "t": "1.kulaklarına\nyapışmış omuzlar",
+        "c": "artık fark etmiyorsun bile. kaygın omuzlarına yerleşti ve omuzların artık hiç gevşemiyor."
       }
     },
     {
@@ -216,6 +226,10 @@
       "ro": {
         "t": "2.să oftezi toată ziua",
         "c": "oftezi fără să știi de ce. nu mai respiri normal pentru că _anxietatea nu te lasă_."
+      },
+      "tr": {
+        "t": "2.gün boyu iç çekmek",
+        "c": "neden olduğunu bilmeden iç çekiyorsun. artık normal nefes almıyorsun çünkü _kaygı buna_\n_izin vermiyor_."
       }
     },
     {
@@ -260,6 +274,10 @@
       "ro": {
         "t": "3.să-ți rozi unghiile sau să-ți ciupești pielea",
         "c": "o faci fără să te gândești, când vorbești sau în fața unui ecran. mâinile tale eliberează _o tensiune legată de anxietate_."
+      },
+      "tr": {
+        "t": "3.tırnaklarını yemek ya da derini yolmak",
+        "c": "düşünmeden yapıyorsun, konuşurken ya da ekrana bakarken. ellerin _kaygıdan gelen bir gerginliği_ atıyor."
       }
     },
     {
@@ -304,6 +322,10 @@
       "ro": {
         "t": "4.să tresari la cel mai\nmic zgomot",
         "c": "o ușă trântită și inima îți sare. creierul tău urmărește totul, _tot timpul, pentru_\n_orice eventualitate_."
+      },
+      "tr": {
+        "t": "4.en ufak seste irkilmek",
+        "c": "bir kapı çarpıyor ve kalbin yerinden fırlıyor. beynin her şeyi izliyor, _her zaman, her_\n_ihtimale karşı_."
       }
     },
     {
@@ -354,6 +376,10 @@
       "ro": {
         "t": "5.să uiți ce ți s-a\nspus adineauri",
         "c": "mintea ta e atât de plină de gânduri anxioase încât _nu mai e loc pentru altceva_.\n\neu folosesc _aplicația Artura_ ca să ies din gândurile astea: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "tr": {
+        "t": "5.sana az önce\nsöyleneni unutmak",
+        "c": "kafan kaygılı düşüncelerle o kadar dolu ki _başka şeye yer kalmıyor_.\n\nben bu düşüncelerden çıkmak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı."
       }
     },
     {
@@ -398,6 +424,10 @@
       "ro": {
         "t": "6.o burtă care face ce vrea",
         "c": "balonare, crampe, dureri de burtă înainte să ieși. _burta ta reacționează la stres înaintea ta_."
+      },
+      "tr": {
+        "t": "6.kafasına göre takılan\nbir mide",
+        "c": "şişkinlik, kramplar, dışarı çıkmadan önce karın ağrısı. _miden strese senden önce tepki veriyor_."
       }
     },
     {
@@ -442,6 +472,10 @@
       "ro": {
         "t": "7.să te simți secătuită fără să fi făcut nimic",
         "c": "ai stat jos toată ziua și totuși ești epuizată. anxietatea _obosește cât un efort adevărat_."
+      },
+      "tr": {
+        "t": "7.hiçbir şey yapmadan tükenmiş hissetmek",
+        "c": "bütün gün oturdun ama yine de bitkinsin. kaygı _gerçek bir çaba kadar yorar_."
       }
     },
     {
@@ -486,6 +520,9 @@
       },
       "ro": {
         "c": "salvează ca să nu uiți :)\ndă follow <3"
+      },
+      "tr": {
+        "c": "unutmamak için kaydet :)\ntakip et <3"
       }
     }
   ]

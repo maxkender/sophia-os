@@ -44,6 +44,19 @@ describe("phase d'un slideshow", () => {
       .toEqual({ phase: "ecarte", erreur: "image impossible à nettoyer : Slide 3 impossible à nettoyer après 4 essais" });
     expect(phaseDuContenu(contenu({ import_statut: "failed", import_etape: "nettoyage", import_tentatives: 3, import_erreur: "fal 500" }))).toEqual({ phase: "nettoyage", erreur: "fal 500" });
     expect(phaseDuContenu(contenu({ import_statut: "failed", import_etape: "nettoyage", import_tentatives: 8, import_erreur: "fal 500" }))).toEqual({ phase: "abandon", erreur: "fal 500" });
+    expect(phaseDuContenu(contenu({ import_statut: "failed", import_etape: "ocr", import_tentatives: 8 }))).toEqual({ phase: "abandon", erreur: "échecs répétés" });
+  });
+
+  it("à 8 passages sur 8, la file ne le reprend plus : abandonné même s'il est encore « pending » ou « running »", () => {
+    // 15/12 : 606 TikToks remis en file le 11/12 avec le compteur à 8 restaient « Lecture ».
+    expect(phaseDuContenu(contenu({ import_statut: "pending", import_etape: "ocr", import_tentatives: 8 })))
+      .toEqual({ phase: "abandon", erreur: "8 passages sur 8, la file ne le reprend plus" });
+    expect(phaseDuContenu(contenu({ import_statut: "running", import_etape: "nettoyage", import_tentatives: 9, import_erreur: "fal 500" })))
+      .toEqual({ phase: "abandon", erreur: "fal 500" });
+    // en dessous, il est toujours repris
+    expect(phaseDuContenu(contenu({ import_statut: "pending", import_etape: "ocr", import_tentatives: 7 })).phase).toBe("lecture");
+    // fini avant le plafond : gardé, pas abandonné
+    expect(phaseDuContenu(contenu({ import_statut: "done", import_etape: "done", statut: "valide", import_tentatives: 8 })).phase).toBe("garde");
   });
 
   it("un post de la file : à récupérer, reporté, en récupération (bail expiré : bloqué), raté puis abandonné à 5", () => {
@@ -110,6 +123,28 @@ describe("le suivi d'une source", () => {
     const rate = suivreSource({ id: "s1", handle: "x", neuve: neuve({ releve: false, lanceeLe: null, echec: "Apify 402", essais: 2, enfilees: null }) }, { file: [], contenus: [], journal: [] }, MAINTENANT);
     expect(rate.releve.etat).toBe("rate");
     expect(rate.total).toBe(0);
+  });
+
+  it("des slideshows à 8 passages sur 8 sont finis (abandonnés) : pas d'alerte « rien n'a bougé », jamais « bloqués »", () => {
+    // @zihinfelsefesi le 15/12 : « 27 / 37 traités, Lecture 10, rien n'a bougé depuis 603 min ».
+    const sv = suivreSource({ id: "s1", handle: "zihinfelsefesi", neuve: neuve({ enfilees: 6, lanceeLe: min(700) }) }, {
+      file: [],
+      contenus: [
+        contenu({ id: "g1", source_url: url(1), import_statut: "done", import_etape: "done", statut: "valide" }),
+        contenu({ id: "e1", source_url: url(2), import_statut: "done", import_etape: "trop_court", statut: "rejete" }),
+        contenu({ id: "p1", source_url: url(3), import_statut: "pending", import_etape: "ocr", import_tentatives: 8 }),
+        contenu({ id: "p2", source_url: url(4), import_statut: "pending", import_etape: "ocr", import_tentatives: 8 }),
+        contenu({ id: "r1", source_url: url(5), import_statut: "running", import_etape: "ocr", import_tentatives: 8, import_lease_until: min(600) }),
+        contenu({ id: "g2", source_url: url(6), import_statut: "done", import_etape: "done", statut: "valide" }),
+      ],
+      journal: [journal({ at: min(603), etape: "fin", niveau: "ok" })],
+    }, MAINTENANT);
+    expect(sv.compte).toMatchObject({ garde: 2, ecarte: 1, abandon: 3, lecture: 0 });
+    expect(sv.finis).toBe(6);
+    expect(sv.enCours).toBe(0);
+    expect(sv.bloques).toBe(0);
+    expect(sv.enErreur).toBe(0);
+    expect(sv.immobileDepuis).toBeNull();
   });
 
   it("la prise d'un slideshow par le pipeline compte comme activité (bail de 8 minutes)", () => {

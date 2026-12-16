@@ -1,0 +1,433 @@
+{
+ "id": "bn-051",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7702878582774713608",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7702878582774713608",
+  "vues": 33300,
+  "publie_le": "2026-10-31",
+  "accroche": "8 HABITS TO LOCK IN"
+ },
+ "titre": {
+  "en": "7 habits to lock in",
+  "hu": "7 szokás, hogy fókuszban maradj",
+  "it": "7 abitudini per concentrarti davvero",
+  "de": "7 gewohnheiten, um dich voll zu fokussieren",
+  "el": "7 συνήθειες για να μπεις σε πλήρη συγκέντρωση",
+  "ro": "7 obiceiuri ca să intri în focus",
+  "tr": "tamamen odaklanmak için 7 alışkanlık",
+  "es-419": "7 hábitos para enfocarte de verdad",
+  "pl": "7 nawyków, by się w pełni skupić",
+  "sr": "7 navika da se potpuno fokusiraš"
+ },
+ "legendes": {
+  "en": "you're not lazy, you just have no structure #lockin #discipline #selfimprovement #tipsformen #focus",
+  "hu": "nem vagy lusta, csak nincs rendszered #lockin #discipline #selfimprovement #tipsformen #focus",
+  "it": "non sei pigro, ti manca solo una struttura #lockin #discipline #selfimprovement #tipsformen #focus",
+  "de": "du bist nicht faul, dir fehlt nur struktur #lockin #discipline #selfimprovement #tipsformen #focus",
+  "el": "δεν είσαι τεμπέλης, απλώς δεν έχεις δομή #lockin #discipline #selfimprovement #tipsformen #focus",
+  "ro": "nu ești leneș, doar nu ai structură #lockin #discipline #selfimprovement #tipsformen #focus",
+  "tr": "tembel değilsin, sadece bir düzenin yok #lockin #discipline #selfimprovement #tipsformen #focus",
+  "es-419": "no eres flojo, solo te falta estructura #lockin #discipline #selfimprovement #tipsformen #focus",
+  "pl": "nie jesteś leniwy, brakuje ci tylko struktury #lockin #discipline #selfimprovement #tipsformen #focus",
+  "sr": "nisi lenj, samo nemaš strukturu #lockin #discipline #selfimprovement #tipsformen #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7126258664486865669"
+ },
+ "notes": "Remake (0986, règle du 6/12) du post prouvé « 8 HABITS TO LOCK IN » de @built.not.born61 (33,3 k vues, 2026-10-31) : son accroche, ses habitudes, son son, notre gabarit (objets détourés Seedream) et nos mots. Ses habitudes 1 et 8 (même réveil, même coucher) sont réunies pour tenir en 9 slides (limite de l'atelier), d'où « 7 HABITS » ; son habitude « Eat the same clean meals » devient la slide Calyra en 3e (pods/CALYRA.md) ; « Say no to 90 % » devient « most things » (chiffre pas sûr). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-51.png",
+   "en": {
+    "titre": "7 HABITS\nTO LOCK IN."
+   },
+   "hu": {
+    "titre": "7 SZOKÁS,\nHOGY FÓKUSZBAN\nMARADJ."
+   },
+   "it": {
+    "titre": "7 ABITUDINI\nPER CONCENTRARTI\nDAVVERO."
+   },
+   "de": {
+    "titre": "7 GEWOHNHEITEN,\nUM DICH VOLL\nZU FOKUSSIEREN."
+   },
+   "el": {
+    "titre": "7 ΣΥΝΗΘΕΙΕΣ ΓΙΑ\nΝΑ ΜΠΕΙΣ ΣΕ\nΠΛΗΡΗ ΣΥΓΚΕΝΤΡΩΣΗ."
+   },
+   "ro": {
+    "titre": "7 OBICEIURI\nCA SĂ INTRI\nÎN FOCUS."
+   },
+   "tr": {
+    "titre": "TAMAMEN\nODAKLANMAK İÇİN\n7 ALIŞKANLIK."
+   },
+   "es-419": {
+    "titre": "7 HÁBITOS\nPARA ENFOCARTE\nDE VERDAD."
+   },
+   "pl": {
+    "titre": "7 NAWYKÓW,\nBY SIĘ W PEŁNI\nSKUPIĆ."
+   },
+   "sr": {
+    "titre": "7 NAVIKA\nDA SE POTPUNO\nFOKUSIRAŠ."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/reveil-noir.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "1. Same wake-up, same bedtime",
+    "texte": "No snooze. Same times every day, 7 to 9 hours of sleep. Your brain needs order."
+   },
+   "hu": {
+    "titre": "1. Ugyanakkor kelj és feküdj",
+    "texte": "Nincs szundi. Mindennap ugyanakkor, 7–9 óra alvás. Az agyadnak rend kell."
+   },
+   "it": {
+    "titre": "1. Stessa sveglia, stessa ora a letto",
+    "texte": "Niente snooze. Stessi orari ogni giorno, 7-9 ore di sonno. Il cervello ha bisogno di ordine."
+   },
+   "de": {
+    "titre": "1. Gleiche Weck- und Schlafzeit",
+    "texte": "Kein Snooze. Jeden Tag gleiche Zeiten, 7 bis 9 Stunden Schlaf. Dein Kopf braucht Ordnung."
+   },
+   "el": {
+    "titre": "1. Ίδια ώρα ξύπνημα και ύπνος",
+    "texte": "Χωρίς αναβολή. Ίδιες ώρες κάθε μέρα, 7 με 9 ώρες ύπνο. Το μυαλό σου θέλει τάξη."
+   },
+   "ro": {
+    "titre": "1. Aceeași oră de trezire și culcare",
+    "texte": "Fără amânare. Aceleași ore zilnic, 7–9 ore de somn. Creierul tău are nevoie de ordine."
+   },
+   "tr": {
+    "titre": "1. Aynı saatte kalk, aynı saatte yat",
+    "texte": "Erteleme yok. Her gün aynı saatler, 7-9 saat uyku. Beynin düzen ister."
+   },
+   "es-419": {
+    "titre": "1. Misma hora al despertar y dormir",
+    "texte": "Sin posponer. Mismos horarios cada día, 7 a 9 horas de sueño. Tu cerebro necesita orden."
+   },
+   "pl": {
+    "titre": "1. Stała pora pobudki i snu",
+    "texte": "Bez drzemki. Te same godziny codziennie, 7–9 godzin snu. Mózg potrzebuje porządku."
+   },
+   "sr": {
+    "titre": "1. Isto buđenje, isto spavanje",
+    "texte": "Bez odlaganja. Ista vremena svaki dan, 7 do 9 sati sna. Mozgu treba red."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ordinateur.png",
+   "mode": "objet",
+   "taille": 600,
+   "en": {
+    "titre": "2. 60 minutes of deep work",
+    "texte": "One task. No phone, no notifications, no music with lyrics. Pure focus."
+   },
+   "hu": {
+    "titre": "2. 60 perc mély munka",
+    "texte": "Egy feladat. Nincs telefon, nincs értesítés, nincs szöveges zene. Tiszta fókusz."
+   },
+   "it": {
+    "titre": "2. 60 minuti di lavoro profondo",
+    "texte": "Un compito. Niente telefono, niente notifiche, niente musica con parole. Concentrazione pura."
+   },
+   "de": {
+    "titre": "2. 60 Minuten Deep Work",
+    "texte": "Eine Aufgabe. Kein Handy, keine Benachrichtigungen, keine Musik mit Text. Reiner Fokus."
+   },
+   "el": {
+    "titre": "2. 60 λεπτά βαθιάς δουλειάς",
+    "texte": "Μία εργασία. Χωρίς κινητό, ειδοποιήσεις και μουσική με στίχους. Καθαρή συγκέντρωση."
+   },
+   "ro": {
+    "titre": "2. 60 de minute de muncă profundă",
+    "texte": "O singură sarcină. Fără telefon, fără notificări, fără muzică cu versuri. Focus pur."
+   },
+   "tr": {
+    "titre": "2. 60 dakika derin çalışma",
+    "texte": "Tek iş. Telefon yok, bildirim yok, sözlü müzik yok. Saf odak."
+   },
+   "es-419": {
+    "titre": "2. 60 minutos de trabajo profundo",
+    "texte": "Una tarea. Sin celular, sin notificaciones, sin música con letra. Enfoque puro."
+   },
+   "pl": {
+    "titre": "2. 60 minut głębokiej pracy",
+    "texte": "Jedno zadanie. Bez telefonu, powiadomień i muzyki ze słowami. Czysty fokus."
+   },
+   "sr": {
+    "titre": "2. 60 minuta dubokog rada",
+    "texte": "Jedan zadatak. Bez telefona, obaveštenja i muzike sa rečima. Čist fokus."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Eat the same clean meals",
+    "texte": "Eat to perform, not for pleasure. Snap your meals on the Calyra app and see what fuels you."
+   },
+   "hu": {
+    "titre": "3. Ugyanazokat a tiszta ételeket",
+    "texte": "A teljesítményért egyél, ne az élvezetért. Fotózd le az étkezéseidet a Calyra alkalmazásban, és lásd, mi ad energiát."
+   },
+   "it": {
+    "titre": "3. Mangia gli stessi pasti puliti",
+    "texte": "Mangia per rendere, non per piacere. Fotografa i pasti nell'app Calyra e guarda cosa ti dà energia."
+   },
+   "de": {
+    "titre": "3. Iss dieselben cleanen Mahlzeiten",
+    "texte": "Iss für Leistung, nicht aus Genuss. Fotografier deine Mahlzeiten in der Calyra-App und sieh, was dich antreibt."
+   },
+   "el": {
+    "titre": "3. Τρώγε τα ίδια καθαρά γεύματα",
+    "texte": "Φάε για απόδοση, όχι για ευχαρίστηση. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες τι σε τροφοδοτεί."
+   },
+   "ro": {
+    "titre": "3. Mănâncă aceleași mese curate",
+    "texte": "Mănâncă pentru performanță, nu din plăcere. Fotografiază-ți mesele în aplicația Calyra și vezi ce te alimentează."
+   },
+   "tr": {
+    "titre": "3. Hep aynı temiz öğünleri ye",
+    "texte": "Zevk için değil, performans için ye. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve seni neyin beslediğini gör."
+   },
+   "es-419": {
+    "titre": "3. Come las mismas comidas limpias",
+    "texte": "Come para rendir, no por gusto. Tómale foto a tus comidas en la app Calyra y mira qué te da energía."
+   },
+   "pl": {
+    "titre": "3. Jedz te same czyste posiłki",
+    "texte": "Jedz dla wydajności, nie dla przyjemności. Rób zdjęcia posiłków w aplikacji Calyra i zobacz, co cię napędza."
+   },
+   "sr": {
+    "titre": "3. Jedi iste čiste obroke",
+    "texte": "Jedi da bi funkcionisao, ne iz zadovoljstva. Slikaj obroke u aplikaciji Calyra i vidi šta te pokreće."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/haltere.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "4. Train like a beast",
+    "texte": "Lift, run, sweat. Daily. No negotiation."
+   },
+   "hu": {
+    "titre": "4. Eddz, mint egy vadállat",
+    "texte": "Súlyzó, futás, izzadás. Minden nap. Nincs alku."
+   },
+   "it": {
+    "titre": "4. Allenati come una bestia",
+    "texte": "Pesi, corsa, sudore. Ogni giorno. Senza trattative."
+   },
+   "de": {
+    "titre": "4. Trainier wie ein Biest",
+    "texte": "Heben, laufen, schwitzen. Jeden Tag. Ohne Verhandlung."
+   },
+   "el": {
+    "titre": "4. Προπονήσου σαν θηρίο",
+    "texte": "Βάρη, τρέξιμο, ιδρώτας. Κάθε μέρα. Χωρίς διαπραγμάτευση."
+   },
+   "ro": {
+    "titre": "4. Antrenează-te ca o fiară",
+    "texte": "Greutăți, alergare, transpirație. În fiecare zi. Fără negociere."
+   },
+   "tr": {
+    "titre": "4. Canavar gibi antrenman yap",
+    "texte": "Ağırlık, koşu, ter. Her gün. Pazarlık yok."
+   },
+   "es-419": {
+    "titre": "4. Entrena como bestia",
+    "texte": "Pesas, correr, sudar. Todos los días. Sin negociar."
+   },
+   "pl": {
+    "titre": "4. Trenuj jak bestia",
+    "texte": "Ciężary, bieganie, pot. Codziennie. Bez negocjacji."
+   },
+   "sr": {
+    "titre": "4. Treniraj kao zver",
+    "texte": "Tegovi, trčanje, znoj. Svaki dan. Bez pregovora."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/carnet.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "5. Plan tomorrow tonight",
+    "texte": "Write your 3 main tasks before you sleep. Wake up with a target."
+   },
+   "hu": {
+    "titre": "5. Este tervezd meg a holnapot",
+    "texte": "Lefekvés előtt írd le a 3 fő feladatodat. Célponttal ébredj."
+   },
+   "it": {
+    "titre": "5. Pianifica domani stasera",
+    "texte": "Scrivi i 3 compiti principali prima di dormire. Svegliati con un obiettivo."
+   },
+   "de": {
+    "titre": "5. Plan morgen schon heute Abend",
+    "texte": "Schreib vor dem Schlafen deine 3 wichtigsten Aufgaben auf. Wach mit einem Ziel auf."
+   },
+   "el": {
+    "titre": "5. Σχεδίασε το αύριο απόψε",
+    "texte": "Γράψε τις 3 βασικές δουλειές πριν κοιμηθείς. Ξύπνα με στόχο."
+   },
+   "ro": {
+    "titre": "5. Planifică mâine de azi-seară",
+    "texte": "Scrie-ți cele 3 sarcini principale înainte de culcare. Trezește-te cu o țintă."
+   },
+   "tr": {
+    "titre": "5. Yarını bu gece planla",
+    "texte": "Uyumadan önce 3 ana görevini yaz. Bir hedefle uyan."
+   },
+   "es-419": {
+    "titre": "5. Planea mañana esta noche",
+    "texte": "Escribe tus 3 tareas principales antes de dormir. Despierta con un objetivo."
+   },
+   "pl": {
+    "titre": "5. Zaplanuj jutro dziś wieczorem",
+    "texte": "Zapisz 3 główne zadania przed snem. Obudź się z celem."
+   },
+   "sr": {
+    "titre": "5. Isplaniraj sutra večeras",
+    "texte": "Zapiši 3 glavna zadatka pre spavanja. Probudi se sa ciljem."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/main-stop.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "6. Say no to most things",
+    "texte": "Parties, gossip, cheap dopamine. Cut most of it. Stay boring."
+   },
+   "hu": {
+    "titre": "6. Mondj nemet a legtöbbre",
+    "texte": "Bulik, pletyka, olcsó dopamin. A nagy részét vágd ki. Maradj unalmas."
+   },
+   "it": {
+    "titre": "6. Di' di no a quasi tutto",
+    "texte": "Feste, pettegolezzi, dopamina facile. Tagliane la maggior parte. Resta noioso."
+   },
+   "de": {
+    "titre": "6. Sag zu fast allem Nein",
+    "texte": "Partys, Klatsch, billiges Dopamin. Streich das meiste. Bleib langweilig."
+   },
+   "el": {
+    "titre": "6. Πες όχι στα περισσότερα",
+    "texte": "Πάρτι, κουτσομπολιό, φτηνή ντοπαμίνη. Κόψε τα περισσότερα. Μείνε βαρετός."
+   },
+   "ro": {
+    "titre": "6. Spune nu la aproape tot",
+    "texte": "Petreceri, bârfe, dopamină ieftină. Taie cea mai mare parte. Rămâi plictisitor."
+   },
+   "tr": {
+    "titre": "6. Çoğu şeye hayır de",
+    "texte": "Partiler, dedikodu, ucuz dopamin. Çoğunu kes. Sıkıcı kal."
+   },
+   "es-419": {
+    "titre": "6. Di que no a casi todo",
+    "texte": "Fiestas, chismes, dopamina barata. Corta la mayoría. Quédate aburrido."
+   },
+   "pl": {
+    "titre": "6. Odmawiaj prawie wszystkiemu",
+    "texte": "Imprezy, plotki, tania dopamina. Wytnij większość. Bądź nudny."
+   },
+   "sr": {
+    "titre": "6. Reci ne skoro svemu",
+    "texte": "Žurke, tračevi, jeftin dopamin. Iseci većinu. Ostani dosadan."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/fin-19.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "7. One hour of no input daily",
+    "texte": "No phone, no scroll, no noise. Just you and your thoughts. Journal or walk."
+   },
+   "hu": {
+    "titre": "7. Napi egy óra inger nélkül",
+    "texte": "Nincs telefon, nincs görgetés, nincs zaj. Csak te és a gondolataid. Írj naplót vagy sétálj."
+   },
+   "it": {
+    "titre": "7. Un'ora al giorno senza input",
+    "texte": "Niente telefono, niente scroll, niente rumore. Solo tu e i tuoi pensieri. Scrivi o cammina."
+   },
+   "de": {
+    "titre": "7. Täglich eine Stunde ohne Input",
+    "texte": "Kein Handy, kein Scrollen, kein Lärm. Nur du und deine Gedanken. Schreib Tagebuch oder geh spazieren."
+   },
+   "el": {
+    "titre": "7. Μία ώρα τη μέρα χωρίς ερεθίσματα",
+    "texte": "Χωρίς κινητό, σκρολ, θόρυβο. Μόνο εσύ και οι σκέψεις σου. Γράψε ή περπάτα."
+   },
+   "ro": {
+    "titre": "7. O oră pe zi fără stimuli",
+    "texte": "Fără telefon, fără scroll, fără zgomot. Doar tu și gândurile tale. Scrie sau plimbă-te."
+   },
+   "tr": {
+    "titre": "7. Günde bir saat uyaransız kal",
+    "texte": "Telefon yok, kaydırma yok, gürültü yok. Sadece sen ve düşüncelerin. Günlük yaz ya da yürü."
+   },
+   "es-419": {
+    "titre": "7. Una hora al día sin estímulos",
+    "texte": "Sin celular, sin scroll, sin ruido. Solo tú y tus pensamientos. Escribe o camina."
+   },
+   "pl": {
+    "titre": "7. Godzina dziennie bez bodźców",
+    "texte": "Bez telefonu, scrolla i hałasu. Tylko ty i twoje myśli. Pisz dziennik albo idź na spacer."
+   },
+   "sr": {
+    "titre": "7. Sat dnevno bez sadržaja",
+    "texte": "Bez telefona, skrolovanja i buke. Samo ti i tvoje misli. Piši dnevnik ili šetaj."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-3.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

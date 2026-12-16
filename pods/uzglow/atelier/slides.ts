@@ -12,7 +12,7 @@
 //     droite (« KIŞIN CİLT BARİYERİ ») : Inter 600 ;
 //   - `serifgras` : son titre à empattements gras (« HORMON , STRES — DÖNGÜSÜNDE », DM Serif Display) ;
 //   - `tiktok` : ses titres de partie droits (« BEYİN DOSTU BESLENME VE HİDRASYON », TikTok Sans
-//     Medium) ; `spartan` : son encadré gris (League Spartan 500) ; `tiktokgras` : le titre de l'article (TikTok Sans SemiBold) ; `tiktokbold` : ses collages « Aralık » (TikTok Sans Bold) ; `times` et
+//     Medium) ; `spartan` : son encadré gris (League Spartan 500) ; `tiktokgras` : le titre de l'article (TikTok Sans SemiBold) ; `tiktokbold` : ses collages « Aralık » (TikTok Sans Bold) ; `figtree`, `poppins5`, `poppins4`, `dejavugras`, `garamond`, `garamondgras`, `didone` : sa compilation « bu yaz için ; glowup » (uz-007) ; `italiana` (Italiana, les lettres qu'il n'a pas en Lexend), `montserrat`, `figtree8`, `figtree5`, `figtree4`, `lexend3`, `garamond4`, `lora6` : sa compilation « glowup » à 1,3 M (uz-008) ; `timesgras`, `barlow8`, `source7`, `arimo`, `intergras` : sa compilation à 1,1 M (uz-009) ; `times` et
 //     `arimogras` : la page d'article qu'elle cite (Tinos, Arimo Bold).
 // Une slide du post :
 //   - `image` : SA slide (images/source/<son post>/<n>.jpg), ou `blanc` (son blanc uni, pour la
@@ -48,11 +48,31 @@ GlobalFonts.registerFromPath(P("TikTokSans-Medium.ttf"), "UzTiktok");
 GlobalFonts.registerFromPath(P("LeagueSpartan-500.ttf"), "UzSpartan");
 GlobalFonts.registerFromPath(P("TikTokSans-SemiBold.ttf"), "UzTiktokGras");
 GlobalFonts.registerFromPath(P("TikTokSans-Bold.ttf"), "UzTiktokBold");
+GlobalFonts.registerFromPath(P("Figtree-700.ttf"), "UzFigtree");
+GlobalFonts.registerFromPath(P("Poppins-500.ttf"), "UzPoppins5");
+GlobalFonts.registerFromPath(P("Poppins-400.ttf"), "UzPoppins4");
+GlobalFonts.registerFromPath(P("DejaVuSerif-Bold.ttf"), "UzDejavuGras");
+GlobalFonts.registerFromPath(P("EBGaramond-500.ttf"), "UzGaramond");
+GlobalFonts.registerFromPath(P("EBGaramond-600.ttf"), "UzGaramondGras");
+GlobalFonts.registerFromPath(P("NotoSerifDisplay-Regular.ttf"), "UzDidone");
+GlobalFonts.registerFromPath(P("Italiana-400.ttf"), "UzItaliana");
+GlobalFonts.registerFromPath(P("Montserrat-Regular.ttf"), "UzMontserrat");
+GlobalFonts.registerFromPath(P("Figtree-800.ttf"), "UzFigtree8");
+GlobalFonts.registerFromPath(P("Figtree-500.ttf"), "UzFigtree5");
+GlobalFonts.registerFromPath(P("Figtree-Regular.ttf"), "UzFigtree4");
+GlobalFonts.registerFromPath(P("Lexend-300.ttf"), "UzLexend3");
+GlobalFonts.registerFromPath(P("EBGaramond-400.ttf"), "UzGaramond4");
+GlobalFonts.registerFromPath(P("Lora-600.ttf"), "UzLora6");
+GlobalFonts.registerFromPath(P("LiberationSerif-Bold.ttf"), "UzTimesGras");
+GlobalFonts.registerFromPath(P("BarlowCondensed-800.ttf"), "UzBarlow8");
+GlobalFonts.registerFromPath(P("SourceSans3-700.ttf"), "UzSource7");
+GlobalFonts.registerFromPath(P("Arimo-Regular.ttf"), "UzArimo");
+GlobalFonts.registerFromPath(P("Inter-Bold.ttf"), "UzInterGras");
 GlobalFonts.registerFromPath(P("Tinos-Regular.ttf"), "UzTimes");
 GlobalFonts.registerFromPath(P("Arimo-Bold.ttf"), "UzArimoGras");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
-const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", times: "UzTimes", arimogras: "UzArimoGras" } as const;
+const FAMILLES = { titre: "UzTitre", gras: "UzGras", affiche: "UzAffiche", serif: "UzSerif", etiquette: "UzEtiquette", serifgras: "UzSerifGras", tiktok: "UzTiktok", spartan: "UzSpartan", tiktokgras: "UzTiktokGras", tiktokbold: "UzTiktokBold", figtree: "UzFigtree", poppins5: "UzPoppins5", poppins4: "UzPoppins4", dejavugras: "UzDejavuGras", garamond: "UzGaramond", garamondgras: "UzGaramondGras", didone: "UzDidone", italiana: "UzItaliana, UzLexend3", montserrat: "UzMontserrat", figtree8: "UzFigtree8", figtree5: "UzFigtree5", figtree4: "UzFigtree4", lexend3: "UzLexend3", garamond4: "UzGaramond4", lora6: "UzLora6", timesgras: "UzTimesGras", barlow8: "UzBarlow8", source7: "UzSource7", arimo: "UzArimo", intergras: "UzInterGras", times: "UzTimes", arimogras: "UzArimoGras" } as const;
 const police = (p: keyof typeof FAMILLES, taille: number) => `${taille}px ${FAMILLES[p]}`;
 
 const NOIR = "#0A0A0A";
@@ -84,6 +104,15 @@ export type Bloc = {
   /** En capitales (dans la langue). */
   capitales?: boolean;
   couleur?: string;
+  /** Un contour sous la lettre (ses textes TikTok blancs cerclés de noir) : sa couleur et son épaisseur (px). */
+  /** Le retrait (px) des lignes de suite d'une puce « • », et des lignes qui commencent par une tabulation. */
+  retrait?: number;
+  /** Les passages entre « ** » écrits dans cette famille (son « **Malzemeler:** » gras), aligné à gauche. */
+  gras?: keyof typeof FAMILLES;
+  /** L'espacement des lettres (px, négatif pour serrer : son texte TikTok). */
+  espacement?: number;
+  contour?: string;
+  epaisseur?: number;
   textes: ParLangue;
 };
 /** Une photo de la banque de l'OS posée sur son blanc : le cadre [x, y, l, h] et le recadrage de la photo. */
@@ -141,7 +170,7 @@ function couper(ctx: SKRSContext2D, texte: string, largeur: number): string[] {
     let l = "";
     for (const m of par.split(/\s+/).filter(Boolean)) {
       const essai = l ? `${l} ${m}` : m;
-      if (l && ctx.measureText(essai).width > largeur) {
+      if (l && ctx.measureText(essai.replace(/\*\*/g, "")).width > largeur) {
         lignes.push(l);
         l = m;
       } else l = essai;
@@ -159,10 +188,30 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, precedent: { y: numbe
   const max = b.lignes ?? texte.split("\n").length;
   let taille = b.taille;
   let ls: string[] = [];
+  let dx: number[] = [];
+  // `retrait` : ses puces à retrait suspendu, les lignes de suite d'une puce (et celles qui commencent par une tabulation) décalées de `retrait` px.
+  const decoupe = () => {
+    if (!b.retrait) {
+      ls = couper(ctx, texte, b.largeur);
+      dx = ls.map(() => 0);
+      return;
+    }
+    ls = [];
+    dx = [];
+    for (const par of texte.split("\n")) {
+      const suite = par.startsWith("\t");
+      const puce = /^\s*•/.test(par);
+      couper(ctx, par, b.largeur - (suite ? b.retrait : 0)).forEach((l, k) => {
+        ls.push(l);
+        dx.push(suite || (puce && k > 0) ? b.retrait! : 0);
+      });
+    }
+  };
+  ctx.letterSpacing = `${b.espacement ?? 0}px`;
   for (; taille >= b.taille * 0.6; taille -= 0.5) {
     ctx.font = police(b.police, taille);
-    ls = couper(ctx, texte, b.largeur);
-    if (ls.length <= max && ls.every((l) => ctx.measureText(l).width <= b.largeur)) break;
+    decoupe();
+    if (ls.length <= max && ls.every((l, i) => ctx.measureText(l.replace(/\*\*/g, "")).width + dx[i] <= b.largeur)) break;
   }
   ctx.font = police(b.police, taille);
   const pas = taille * (b.interligne ?? 0.95);
@@ -187,7 +236,29 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, precedent: { y: numbe
         x += ctx.measureText(m).width + libre;
       }
     });
-  } else ls.forEach((l, i) => ctx.fillText(l, b.x, y0 + i * pas));
+  } else {
+    if (b.contour) {
+      ctx.strokeStyle = b.contour;
+      ctx.lineWidth = 2 * (b.epaisseur ?? 2);
+      ctx.lineJoin = "round";
+      ls.forEach((l, i) => ctx.strokeText(l, b.x + dx[i], y0 + i * pas));
+    }
+    if (b.gras) {
+      let enGras = false;
+      ls.forEach((l, i) => {
+        let x = b.x + dx[i];
+        l.split("**").forEach((part, k) => {
+          if (k > 0) enGras = !enGras;
+          if (!part) return;
+          ctx.font = police(enGras ? b.gras! : b.police, taille);
+          ctx.fillText(part, x, y0 + i * pas);
+          x += ctx.measureText(part).width;
+        });
+      });
+      ctx.font = police(b.police, taille);
+    } else ls.forEach((l, i) => ctx.fillText(l, b.x + dx[i], y0 + i * pas));
+  }
+  ctx.letterSpacing = "0px";
   return { y: y0 + (ls.length - 1) * pas, pas };
 }
 

@@ -1,0 +1,1730 @@
+{
+ "id": "mx-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+  "vues": 79000,
+  "publie_le": "2026-10-27",
+  "accroche": "HOW YOUR EYEBROWS CHANGE HOW DOMINANT YOU LOOK (A few millimetres decides it)"
+ },
+ "papier": "images/source/7701409932016389398/papier.jpg",
+ "titre": {
+  "en": "How your eyebrows change how dominant you look",
+  "hu": "Így változtatja a szemöldököd, mennyire hatsz dominánsnak",
+  "sr": "Kako obrve menjaju koliko dominantno izgledaš",
+  "it": "Come le sopracciglia cambiano quanto sembri dominante",
+  "pt-BR": "Como as sobrancelhas mudam o quanto você parece dominante",
+  "tr": "Kaşların ne kadar baskın göründüğünü nasıl değiştirir",
+  "de": "Wie deine Augenbrauen verändern, wie dominant du wirkst"
+ },
+ "legendes": {
+  "en": "A few millimetres decides it 🗿 #eyebrows #glowup #mensgrooming #selfimprovement #confidence",
+  "hu": "Pár milliméteren múlik 🗿 #szemoldok #glowup #ferfiapolas #onfejlesztes #magabiztossag",
+  "sr": "Odlučuje par milimetara 🗿 #obrve #glowup #muskanega #samorazvoj #samopouzdanje",
+  "it": "Decidono pochi millimetri 🗿 #sopracciglia #glowup #curauomo #crescitapersonale #sicurezza",
+  "pt-BR": "Poucos milímetros decidem 🗿 #sobrancelhas #glowup #cuidadosmasculinos #autocuidado #confianca",
+  "tr": "Birkaç milimetre karar verir 🗿 #kaşlar #glowup #erkekbakımı #kişiselgelişim #özgüven",
+  "de": "Ein paar Millimeter entscheiden 🗿 #augenbrauen #glowup #maennerpflege #selbstverbesserung #selbstbewusstsein"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7552533151877581590"
+ },
+ "notes": "Son post du 27/10 (79 k vues), 5 slides : couverture, BEFORE | AFTER, THE DOMINANCE DIAL, HOW TO FIX IT (5 points), fin. Son point 02 « Grow the gaps » (5% minoxidil, un médicament, avec un flacon et une boîte de marque) enfreint pods/CALYRA.md : il devient le point Calyra (« 02 / Feed your brows » : les sourcils sont des poils faits de protéines, la vraie capture de l'appli à la place des deux produits, SANS logo ni nom de l'appli) ; ses produits de marque effacés. Son @ de couverture effacé. ROUTINE.md du 14/12 : refait sans écarter.",
+ "images": {
+  "images/source/7701409932016389398/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+   "slide": 1
+  },
+  "images/source/7701409932016389398/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+   "slide": 2
+  },
+  "images/source/7701409932016389398/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+   "slide": 3
+  },
+  "images/source/7701409932016389398/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+   "slide": 4
+  },
+  "images/source/7701409932016389398/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+   "slide": 5
+  },
+  "images/source/7701409932016389398/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7701409932016389398",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701409932016389398/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      301,
+      238,
+      479,
+      107
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      92,
+      396,
+      895,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      180,
+      556,
+      723,
+      107
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      313,
+      715,
+      452,
+      107
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      125,
+      863,
+      828,
+      59
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      420,
+      913,
+      227,
+      23
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      22,
+      1670,
+      320,
+      40
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      50,
+      244,
+      980,
+      640
+     ],
+     "taille": 137,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 4,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      40,
+      869,
+      1000,
+      56
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW YOUR\n*EYEBROWS* CHANGE\nHOW DOMINANT\nYOU LOOK",
+    "s": "(A few millimetres decides it)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY VÁLTOZTATJA\nA *SZEMÖLDÖKÖD*,\nMENNYIRE HATSZ\nDOMINÁNSNAK",
+    "s": "(Pár milliméteren múlik)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO TVOJE\n*OBRVE* MENJAJU\nKOLIKO DOMINANTNO\nIZGLEDAŠ",
+    "s": "(Odlučuje par milimetara)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME LE TUE\n*SOPRACCIGLIA*\nCAMBIANO QUANTO\nSEMBRI DOMINANTE",
+    "s": "(Decidono pochi millimetri)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO SUAS\n*SOBRANCELHAS*\nMUDAM O QUANTO\nVOCÊ PARECE DOMINANTE",
+    "s": "(Poucos milímetros decidem)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*KAŞLARIN*\nNE KADAR BASKIN\nGÖRÜNDÜĞÜNÜ\nNASIL DEĞİŞTİRİR",
+    "s": "(Birkaç milimetre karar verir)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WIE DEINE\n*AUGENBRAUEN*\nVERÄNDERN, WIE\nDOMINANT DU WIRKST",
+    "s": "(Ein paar Millimeter entscheiden)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7701409932016389398/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      32,
+      384,
+      498,
+      152
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      550,
+      384,
+      470,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1528,
+      400,
+      58
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, ÉS MEGTUDOD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7701409932016389398/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      161,
+      250,
+      754,
+      108
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      435,
+      411,
+      212,
+      105
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      200,
+      564,
+      141,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      134,
+      648,
+      273,
+      46
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      35,
+      708,
+      470,
+      54
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      154,
+      835,
+      236,
+      60
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      168,
+      949,
+      228,
+      54
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      191,
+      1106,
+      137,
+      60
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      93,
+      1191,
+      355,
+      54
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      89,
+      1251,
+      364,
+      54
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      77,
+      1366,
+      921,
+      55
+     ]
+    },
+    {
+     "id": "e13",
+     "type": "efface",
+     "box": [
+      73,
+      1418,
+      930,
+      55
+     ]
+    },
+    {
+     "id": "e14",
+     "type": "efface",
+     "box": [
+      140,
+      1470,
+      798,
+      55
+     ]
+    },
+    {
+     "id": "e15",
+     "type": "efface",
+     "box": [
+      61,
+      1522,
+      955,
+      55
+     ]
+    },
+    {
+     "id": "e16",
+     "type": "efface",
+     "box": [
+      348,
+      1574,
+      382,
+      55
+     ]
+    },
+    {
+     "id": "e17",
+     "type": "efface",
+     "box": [
+      256,
+      1651,
+      500,
+      60
+     ]
+    },
+    {
+     "id": "e18",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      50,
+      256,
+      980,
+      320
+     ],
+     "taille": 137,
+     "espace": 0.045,
+     "pas": 1.175,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "a1",
+     "type": "sous",
+     "box": [
+      30,
+      572,
+      480,
+      70
+     ],
+     "taille": 54,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "d1",
+     "type": "corps",
+     "box": [
+      30,
+      654,
+      480,
+      123
+     ],
+     "taille": 46,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    },
+    {
+     "id": "a2",
+     "type": "sous",
+     "box": [
+      30,
+      843,
+      480,
+      70
+     ],
+     "taille": 54,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "d2",
+     "type": "corps",
+     "box": [
+      30,
+      955,
+      480,
+      63
+     ],
+     "taille": 46,
+     "pas": 1.3,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    },
+    {
+     "id": "a3",
+     "type": "sous",
+     "box": [
+      30,
+      1114,
+      480,
+      70
+     ],
+     "taille": 54,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "d3",
+     "type": "corps",
+     "box": [
+      30,
+      1197,
+      480,
+      123
+     ],
+     "taille": 46,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir",
+     "align": "centre"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      50,
+      1372,
+      980,
+      270
+     ],
+     "taille": 44,
+     "espace": 0.05,
+     "pas": 1.18,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      140,
+      1662,
+      710,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "THE *DOMINANCE*\nDIAL",
+    "a1": "Firm",
+    "d1": "Low and flat.\nCorrugator pulls down",
+    "a2": "Neutral",
+    "d2": "Mid height",
+    "a3": "Soft",
+    "d3": "High and arched.\nFrontalis pulls up",
+    "p": "*Androgens* shape the ridge beneath the brow, so ~low signals dominance~, and *high signals appeasement*. Your resting brow sends one of these signals all day.",
+    "f": "SLIDE TO SET YOURS",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A *DOMINANCIA*\nSKÁLA",
+    "a1": "Határozott",
+    "d1": "Alacsony és egyenes.\nA ráncolóizom lehúzza",
+    "a2": "Semleges",
+    "d2": "Középmagas",
+    "a3": "Lágy",
+    "d3": "Magas és íves.\nA homlokizom felhúzza",
+    "p": "Az *androgének* formálják a szemöldök alatti ívet, így ~az alacsony dominanciát~, a *magas engedékenységet* jelez. A nyugalmi szemöldököd egész nap küldi ezek egyikét.",
+    "f": "LAPOZZ, ÉS ÁLLÍTSD BE",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "SKALA\n*DOMINANTNOSTI*",
+    "a1": "Čvrste",
+    "d1": "Nisko i ravno.\nMišić mrštenja vuče dole",
+    "a2": "Neutralne",
+    "d2": "Srednja visina",
+    "a3": "Meke",
+    "d3": "Visoko i lučno.\nČeoni mišić vuče gore",
+    "p": "*Androgeni* oblikuju greben ispod obrve, pa ~nisko znači dominaciju~, a *visoko popuštanje*. Tvoja obrva u miru ceo dan šalje jedan od ovih signala.",
+    "f": "PREVUCI DA PODESIŠ SVOJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LA SCALA DELLA\n*DOMINANZA*",
+    "a1": "Decise",
+    "d1": "Basse e piatte.\nIl corrugatore tira giù",
+    "a2": "Neutre",
+    "d2": "Altezza media",
+    "a3": "Morbide",
+    "d3": "Alte e arcuate.\nIl frontale tira su",
+    "p": "Gli *androgeni* modellano l'arcata sotto il sopracciglio: ~basso segnala dominanza~, *alto segnala remissività*. Il tuo sopracciglio a riposo manda uno di questi segnali tutto il giorno.",
+    "f": "SCORRI PER SISTEMARE LE TUE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "A ESCALA DE\n*DOMINÂNCIA*",
+    "a1": "Firmes",
+    "d1": "Baixas e retas.\nO corrugador puxa",
+    "a2": "Neutras",
+    "d2": "Altura média",
+    "a3": "Suaves",
+    "d3": "Altas e arqueadas.\nO frontal ergue",
+    "p": "Os *andrógenos* moldam o osso sob a sobrancelha: ~baixa passa dominância~ e *alta passa submissão*. Sua sobrancelha em repouso manda um desses sinais o dia todo.",
+    "f": "ARRASTE PARA AJUSTAR AS SUAS",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "BASKINLIK\n*AYARI*",
+    "a1": "Sert",
+    "d1": "Alçak ve düz.\nÇatık kas aşağı çeker",
+    "a2": "Nötr",
+    "d2": "Orta yükseklik",
+    "a3": "Yumuşak",
+    "d3": "Yüksek ve kavisli.\nAlın kası yukarı çeker",
+    "p": "*Androjenler* kaşın altındaki çıkıntıyı şekillendirir: ~alçak kaş baskınlık~, *yüksek kaş uysallık* sinyali verir. Dinlenen kaşın bütün gün bu sinyallerden birini gönderir.",
+    "f": "KENDİNİ AYARLAMAK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DIE *DOMINANZ*-\nSKALA",
+    "a1": "Fest",
+    "d1": "Tief und flach.\nDer Runzler zieht runter",
+    "a2": "Neutral",
+    "d2": "Mittlere Höhe",
+    "a3": "Weich",
+    "d3": "Hoch und gebogen.\nDie Stirn zieht hoch",
+    "p": "*Androgene* formen den Wulst unter der Braue: ~tief signalisiert Dominanz~, *hoch signalisiert Nachgeben*. Deine Braue sendet in Ruhe den ganzen Tag eines dieser Signale.",
+    "f": "WISCH WEITER UND STELL DEINE EIN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7701409932016389398/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      212,
+      274,
+      654,
+      107
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      684,
+      1140
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "e_p1",
+     "type": "efface",
+     "box": [
+      645,
+      700,
+      140,
+      292
+     ]
+    },
+    {
+     "id": "e_p2",
+     "type": "efface",
+     "box": [
+      820,
+      848,
+      145,
+      280
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      280,
+      960,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.05,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      37,
+      450,
+      620,
+      62
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      70,
+      520,
+      600,
+      196
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      37,
+      718,
+      620,
+      62
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      70,
+      785,
+      590,
+      196
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      37,
+      990,
+      620,
+      62
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      70,
+      1035,
+      600,
+      148
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      37,
+      1195,
+      620,
+      62
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      70,
+      1260,
+      560,
+      148
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h5",
+     "type": "sous",
+     "box": [
+      37,
+      1420,
+      620,
+      62
+     ],
+     "taille": 47,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b5",
+     "type": "corps",
+     "box": [
+      70,
+      1485,
+      590,
+      100
+     ],
+     "taille": 37.5,
+     "pas": 1.28,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      690,
+      690,
+      320,
+      460
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "btn": "SAVE THIS AND START TODAY",
+    "h1": "01 / *Map and trim*",
+    "b1": "From the nostril edge: the inner eye corner is the start, the pupil the arch, the outer corner the tail. Brush up, trim to about 4 mm.",
+    "h2": "02 / *Feed your brows*",
+    "b2": "Brows are hair: protein first. I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "h3": "03 / *Tint*",
+    "b3": "Semi-permanent tint, 10 minutes, lasts 3-4 weeks. It raises the contrast around your eyes.",
+    "h4": "04 / *Stop lifting them*",
+    "b4": "Raising your brows to open your eyes widens the gap above them. Notice it and relax.",
+    "h5": "05 / *Tuck your chin*",
+    "b5": "Chin down 10°, eyes up. The brow sits closer to the eye on camera.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "h1": "01 / *Mérd ki és vágd*",
+    "b1": "Az orrcimpától: a belső szemzug a kezdet, a pupilla az ív, a külső szemzug a vége. Fésüld fel, vágd kb. 4 mm-re.",
+    "h2": "02 / *Tápláld*",
+    "b2": "A szemöldök szőr: fehérje kell. A Calyra alkalmazással fotózom le az ételeimet: megbecsüli a kalóriát és a makrókat.",
+    "h3": "03 / *Festés*",
+    "b3": "Félig tartós festék, 10 perc, 3-4 hétig tart. Növeli a kontrasztot a szemed körül.",
+    "h4": "04 / *Ne emeld*",
+    "b4": "Ha a szemed nyitásához emeled a szemöldököd, nő fölötte a rés. Vedd észre, és lazíts.",
+    "h5": "05 / *Húzd be az állad*",
+    "b5": "Áll 10°-kal le, tekintet fel. Kamerán közelebb ül a szemöldök.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "h1": "01 / *Izmeri i skrati*",
+    "b1": "Od ivice nozdrve: unutrašnji ugao oka je početak, zenica luk, spoljni ugao kraj. Očešljaj nagore, skrati na oko 4 mm.",
+    "h2": "02 / *Hrani obrve*",
+    "b2": "Obrve su dlake: prvo protein. Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "h3": "03 / *Farbanje*",
+    "b3": "Polutrajna boja, 10 minuta, traje 3-4 nedelje. Pojačava kontrast oko očiju.",
+    "h4": "04 / *Ne podiži ih*",
+    "b4": "Kad dižeš obrve da otvoriš oči, razmak iznad njih raste. Primeti to i opusti se.",
+    "h5": "05 / *Uvuci bradu*",
+    "b5": "Brada 10° dole, pogled gore. Na kameri obrva sedi bliže oku.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "COME *SISTEMARLE*",
+    "btn": "SALVALO E INIZIA OGGI",
+    "h1": "01 / *Misura e taglia*",
+    "b1": "Dal bordo della narice: l'angolo interno è l'inizio, la pupilla l'arco, l'angolo esterno la coda. Spazzola in su, taglia a 4 mm.",
+    "h2": "02 / *Nutri le sopracciglia*",
+    "b2": "Sono peli: prima le proteine. Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "h3": "03 / *Tinta*",
+    "b3": "Tinta semipermanente, 10 minuti, dura 3-4 settimane. Aumenta il contrasto intorno agli occhi.",
+    "h4": "04 / *Smetti di alzarle*",
+    "b4": "Alzare le sopracciglia per aprire gli occhi allarga lo spazio sopra. Notalo e rilassati.",
+    "h5": "05 / *Abbassa il mento*",
+    "b5": "Mento giù di 10°, occhi su. In foto il sopracciglio sta più vicino all'occhio.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "btn": "SALVE E COMECE HOJE",
+    "h1": "01 / *Marque e apare*",
+    "b1": "Da borda da narina: o canto interno é o início, a pupila o arco, o canto externo a ponta. Penteie para cima, corte a 4 mm.",
+    "h2": "02 / *Alimente-as*",
+    "b2": "São pelos: proteína primeiro. Fotografo minhas refeições no app Calyra: ele estima as calorias e os macros.",
+    "h3": "03 / *Tintura*",
+    "b3": "Tintura semipermanente, 10 minutos, dura 3-4 semanas. Aumenta o contraste ao redor dos olhos.",
+    "h4": "04 / *Pare de erguê-las*",
+    "b4": "Erguer as sobrancelhas para abrir os olhos aumenta o espaço acima deles. Perceba e relaxe.",
+    "h5": "05 / *Queixo para baixo*",
+    "b5": "Queixo 10° abaixo, olhos acima. Na foto a sobrancelha fica mais perto.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "h1": "01 / *Ölç ve kes*",
+    "b1": "Burun kanadından: iç göz köşesi başlangıç, gözbebeği kavis, dış köşe kuyruk. Yukarı tara, 4 mm'ye kes.",
+    "h2": "02 / *Kaşlarını besle*",
+    "b2": "Kaşlar kıldır: önce protein. Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "h3": "03 / *Boya*",
+    "b3": "Yarı kalıcı boya, 10 dakika, 3-4 hafta sürer. Gözlerinin çevresindeki kontrastı artırır.",
+    "h4": "04 / *Kaldırmayı bırak*",
+    "b4": "Gözlerini açmak için kaşlarını kaldırmak üstlerindeki boşluğu büyütür. Fark et ve gevşe.",
+    "h5": "05 / *Çeneni indir*",
+    "b5": "Çene 10° aşağı, gözler yukarı. Kamerada kaş göze daha yakın durur.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "SO *VERBESSERST* DU ES",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "h1": "01 / *Messen, trimmen*",
+    "b1": "Ab dem Nasenflügel: innerer Augenwinkel ist der Anfang, Pupille der Bogen, äußerer Winkel das Ende. Hochbürsten, auf 4 mm kürzen.",
+    "h2": "02 / *Füttere deine Brauen*",
+    "b2": "Brauen sind Haare: Protein zuerst. Ich fotografiere mein Essen in der Calyra-App: Sie schätzt Kalorien und Makros.",
+    "h3": "03 / *Färben*",
+    "b3": "Semipermanente Farbe, 10 Minuten, hält 3-4 Wochen. Sie erhöht den Kontrast um deine Augen.",
+    "h4": "04 / *Hör auf, sie zu heben*",
+    "b4": "Brauen heben, um die Augen zu öffnen, vergrößert den Abstand darüber. Bemerk es, entspann dich.",
+    "h5": "05 / *Kinn runter*",
+    "b5": "Kinn 10° runter, Blick hoch. Auf Fotos sitzt die Braue näher am Auge.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701409932016389398/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      127,
+      714,
+      792,
+      107
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      199,
+      873,
+      650,
+      107
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      180,
+      1174,
+      704,
+      54
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      262,
+      1244,
+      536,
+      54
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      403,
+      1421,
+      293,
+      56
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      134,
+      1517,
+      810,
+      68
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      439,
+      1613,
+      203,
+      56
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      720,
+      900,
+      330
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 2,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1180,
+      920,
+      140
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1427,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOUR BROWS TALK\nBEFORE YOU DO",
+    "r": "(SEND THIS TO YOUR FRIEND WITH BUSHY BROWS)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A SZEMÖLDÖKÖD\nELŐBB BESZÉL, MINT TE",
+    "r": "(KÜLDD EL A BOZONTOS SZEMÖLDÖKŰ BARÁTODNAK)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJE OBRVE PRIČAJU\nPRE TEBE",
+    "r": "(POŠALJI OVO DRUGU SA GUSTIM OBRVAMA)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "LE TUE SOPRACCIGLIA\nPARLANO PRIMA DI TE",
+    "r": "(MANDALO ALL'AMICO CON LE SOPRACCIGLIA FOLTE)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SUAS SOBRANCELHAS\nFALAM ANTES DE VOCÊ",
+    "r": "(MANDE PARA O AMIGO DE SOBRANCELHA GROSSA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "KAŞLARIN SENDEN\nÖNCE KONUŞUR",
+    "r": "(GÜR KAŞLI ARKADAŞINA GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEINE BRAUEN SPRECHEN\nVOR DIR",
+    "r": "(SCHICK DAS DEM FREUND MIT BUSCHIGEN BRAUEN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

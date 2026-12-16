@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet, phraseBesoin,
-  phraseReference, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, estEnManque, type FileTestLabel, filesTestParLabel,
+  filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, parSujet, phraseBesoin, phraseReference,
+  prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -187,5 +188,104 @@ describe("les propositions par label (11/12)", () => {
     expect(blocAutreIdees([bloc({ id: "c", nom: "divers", titre: " Autre " })])?.id).toBe("c");
     expect(blocAutreIdees([bloc({ id: "d", nom: "autre_idee", statut: "refuse" })])).toBeNull();
     expect(blocAutreIdees([])).toBeNull();
+  });
+});
+
+describe("chercher par label et voir le résultat d'une recherche (14/12)", () => {
+  const ps = [
+    proposition({ id: "a", handle: "fille.smart", labelId: "L1", labelNom: "smart_girl", sujetId: "s1" }),
+    proposition({ id: "b", handle: "etude", labelId: "L2", labelNom: "classic_study" }),
+    proposition({ id: "c", handle: "de.cote", labelId: "L2", labelNom: "classic_study", statut: "plus_tard", sujetId: "s1" }),
+    proposition({ id: "d", handle: "idee", sorte: "concept", labelId: null, labelNom: null, concept: "Un format neuf", sujetId: "s1" }),
+    proposition({ id: "e", handle: "beau", labelId: "L4", labelNom: "beau_smart_girl" }),
+  ];
+  const base = { statut: "a_decider" as const, recherche: "", section: "" as const };
+  const voit = (f: Partial<Parameters<typeof filtrerPropositions>[1]>) => filtrerPropositions(ps, { ...base, ...f }, sectionDe).map((p) => p.handle);
+
+  it("des labels cochés ne gardent que leurs cartes ; « concepts » les concepts nouveaux ; rien de coché : tout (16/12)", () => {
+    expect(voit({ labels: ["L2"] })).toEqual(["etude"]);
+    expect(voit({ labels: [CLE_CONCEPTS] })).toEqual(["idee"]);
+    expect(voit({ labels: ["L1", "L4", CLE_CONCEPTS] })).toEqual(["fille.smart", "idee", "beau"]);
+    expect(voit({ labels: [] })).toEqual(["fille.smart", "etude", "idee", "beau"]);
+    expect(voit({})).toEqual(["fille.smart", "etude", "idee", "beau"]);
+  });
+
+  it("les labels à choisir : par ordre alphabétique avec leur nombre de cartes, les concepts à la fin, le choisi gardé à 0", () => {
+    expect(labelsDesPropositions(filtrerPropositions(ps, base, sectionDe))).toEqual([
+      { cle: "L4", nom: "beau_smart_girl", n: 1 },
+      { cle: "L2", nom: "classic_study", n: 1 },
+      { cle: "L1", nom: "smart_girl", n: 1 },
+      { cle: CLE_CONCEPTS, nom: "Concepts nouveaux", n: 1 },
+    ]);
+    expect(labelsDesPropositions([], ["L3", CLE_CONCEPTS])).toEqual([{ cle: "L3", nom: "Label choisi", n: 0 }, { cle: CLE_CONCEPTS, nom: "Concepts nouveaux", n: 0 }]);
+  });
+
+  it("le résultat d'une recherche : ses cartes à décider et celles mises à plus tard, les autres filtres en plus", () => {
+    expect(voit({ sujetId: "s1" })).toEqual(["fille.smart", "de.cote", "idee"]);
+    expect(voit({ sujetId: "s1", labels: ["L2"] })).toEqual(["de.cote"]);
+    expect(rangerParLabel(ps, { ...base, sujetId: "s1" }, sectionDe, new Map()).map((g) => g.cle)).toEqual(["L2", "L1", CLE_CONCEPTS]); // à besoin égal, le label qui a le plus de cartes
+  });
+});
+
+describe("faut-il importer sur ce label ? (16/12)", () => {
+  // Les chiffres du 16/12 au matin (bleo_imports_manquants).
+  const file = (o: Partial<FileTestLabel>): FileTestLabel => ({
+    rythme: 18, jours: 3, imports: 20, importsFrais: 5, acceptes14j: 30, passagesTest: 2, fraisJours: 10, ...o,
+  });
+  const besoin = (o: Partial<BesoinLabel>): BesoinLabel => ({ demandeJour: 150, reserveJours: 4, sources: 6, enRoute: 0, fileTest: file({}), ...o });
+
+  it("psychologiefaits : 28 j de tests en attente, ses sources remplissent presque tout : pas besoin", () => {
+    const c = conseilImport(besoin({ fileTest: file({ rythme: 18, jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119 }) }));
+    expect(c?.verdict).toBe("pas_besoin");
+    expect(c?.titre).toBe("Pas besoin d'importer");
+    expect(c?.raison).toBe("Un nouvel import a peu de chance d'être testé à temps : 28 j de tests déjà en attente (261 imports), et ses sources en apportent déjà ~8,5 imports par jour pour 9 testables.");
+  });
+
+  it("des sources qui apportent plus que les places de test, ou des imports récents qui attendent 10 jours : pas besoin", () => {
+    // art_analyse : ~29 imports par jour pour 16 testables.
+    expect(conseilImport(besoin({ fileTest: file({ rythme: 32, jours: 5, importsFrais: 20, acceptes14j: 411 }) }))?.verdict).toBe("pas_besoin");
+    // psycho_alpha_male : 76 imports récents pour 8 tests par jour (19 j d'attente).
+    const c = conseilImport(besoin({ fileTest: file({ rythme: 8, jours: 9, imports: 147, importsFrais: 76, acceptes14j: 20 }) }));
+    expect(c?.verdict).toBe("pas_besoin");
+    expect(c?.raison).toContain("76 imports récents attendent déjà leur test (~19 j)");
+  });
+
+  it("des sources qui remplissent 70 % des places : pas urgent ; moins : à importer, « à sec » si rien n'attend", () => {
+    // smart_girl : ~16 imports par jour pour 18 testables (91 %).
+    const pu = conseilImport(besoin({ fileTest: file({ rythme: 36, jours: 6.8, imports: 133, importsFrais: 20, acceptes14j: 230 }) }));
+    expect(pu?.verdict).toBe("pas_urgent");
+    expect(pu?.raison).toBe("Ses sources remplissent déjà 91 % de ses places de test (~16 imports par jour pour 18 testables) ; 6,8 j de tests déjà en attente (133 imports). Seulement une très bonne source.");
+    // looksmaxxing_man : ~0,7 import par jour pour 5,5 testables.
+    const oui = conseilImport(besoin({ fileTest: file({ rythme: 11, jours: 8, imports: 55, importsFrais: 0, acceptes14j: 10 }) }));
+    expect(oui?.verdict).toBe("importer");
+    expect(oui?.raison).toBe("Ses sources ne remplissent que 13 % de ses places de test (~0,7 import par jour pour 5,5 testables) ; 8 j de tests déjà en attente (55 imports).");
+    const sec = conseilImport(besoin({ fileTest: file({ rythme: 22, jours: 0.6, imports: 4, importsFrais: 2, acceptes14j: 14 }) }));
+    expect(sec?.verdict).toBe("importer");
+    expect(sec?.raison).toMatch(/^Sa file de test est à sec : ses places de test partent ailleurs\. Ses sources n'en remplissent que 9 %/);
+  });
+
+  it("100 % podz, aucun compte, aucune place de test : pas d'import ; la file pas encore lue : pas de conseil", () => {
+    expect(conseilImport(besoin({ centPodz: true }))).toMatchObject({ verdict: "pas_besoin", titre: "Pas d'import" });
+    expect(conseilImport(besoin({ demandeJour: 0, fileTest: undefined }))).toMatchObject({ verdict: "pas_besoin", titre: "Pas besoin pour l'instant" });
+    expect(conseilImport(besoin({ demandeJour: 4, fileTest: null }))?.raison).toBe("Aucune place de test pour ses imports au dernier tirage : un import n'y serait pas testé.");
+    expect(conseilImport(besoin({ fileTest: undefined }))).toBeNull();
+    expect(conseilImport(null)).toBeNull();
+  });
+
+  it("« Labels en manque » : ceux à importer ; tant que la file n'est pas lue, réserve basse ou peu de sources", () => {
+    expect(estEnManque(besoin({ fileTest: file({ acceptes14j: 10 }) }))).toBe(true);
+    expect(estEnManque(besoin({ reserveJours: 0, fileTest: file({ jours: 28 }) }))).toBe(false);
+    expect(estEnManque(besoin({ reserveJours: 3, fileTest: undefined }))).toBe(true);
+    expect(estEnManque(besoin({ reserveJours: 20, fileTest: undefined }))).toBe(false);
+    expect(estEnManque(null)).toBe(false);
+  });
+
+  it("la file de test de chaque label, lue de bleo_imports_manquants", () => {
+    const m = filesTestParLabel({
+      import_frais_jours: 10, passages_test: 2,
+      labels: [{ label_id: "L1", rythme: 18, jours: 28.1, imports: 261, imports_frais: 84, acceptes_14j: 119 }],
+    });
+    expect(m.get("L1")).toEqual({ rythme: 18, jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119, passagesTest: 2, fraisJours: 10 });
+    expect(m.get("L2")).toBeUndefined();
   });
 });

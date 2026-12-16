@@ -1,0 +1,199 @@
+{
+ "post_id": "7710116343370091797",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people who",
+      "always have plans"
+     ],
+     "texte": "10/10 habits of people who [[always have plans]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. they text first."
+     ],
+     "texte": "1. they text [[first.]]"
+    },
+    "T1b": {
+     "en": [
+      "they’re the one who sends “who’s free",
+      "tonight?” at 4pm. someone always is."
+     ],
+     "texte": "they're the one who sends “who's free tonight?” at 4pm. someone always is."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. they send a time, not a “we",
+      "should”."
+     ],
+     "texte": "2. they send a [[time,]] not a “we should”."
+    },
+    "T2": {
+     "en": [
+      "“thursday, 7pm, hakata gensuke on russell",
+      "st.” no poll, no “when works for everyone”."
+     ],
+     "texte": "“thursday, 7pm, the ramen place on the corner.” no poll, no “when works for everyone”."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. they keep it easy."
+     ],
+     "texte": "3. they keep it [[easy.]]"
+    },
+    "T1b": {
+     "en": [
+      "a sunset walk along the yarra, a $5 coffee",
+      "and a lap of the tan. low effort means it",
+      "actually happens."
+     ],
+     "texte": "a sunset walk by the river, a cheap coffee and a lap of the park. low effort means it actually happens."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. they keep a list."
+     ],
+     "texte": "4. they keep a [[list.]]"
+    },
+    "T1b": {
+     "en": [
+      "a notes app list of every bar, gig and café",
+      "someone mentioned. “idk what to do” never",
+      "happens."
+     ],
+     "texte": "a notes app list of every bar, gig and café someone mentioned. “idk what to do” never happens."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. they go small and often."
+     ],
+     "texte": "5. they go [[small]] and often."
+    },
+    "T1b": {
+     "en": [
+      "tuesday trivia, a thursday walk, sunday",
+      "markets. small plans every week beat one big",
+      "trip a year."
+     ],
+     "texte": "tuesday trivia, a thursday walk, sunday markets. small plans every week beat one big trip a year."
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 940,
+      "taille": 50,
+      "texte": "be the friend with [[the plan.]]"
+     },
+     {
+      "t": "texte",
+      "x": 86,
+      "y": 270,
+      "l": 900,
+      "taille": 30,
+      "texte": "my ideas come from [[the Sophia app:]] 5 min of history or art a day, so i always have somewhere to suggest.",
+      "couleur": "#444444"
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 440,
+      "l": 460,
+      "h": 600,
+      "source": "sources/7710116343370091797_7.jpg",
+      "boite": [
+       150,
+       361,
+       470,
+       600
+      ]
+     },
+     {
+      "t": "image",
+      "x": 566,
+      "y": 440,
+      "l": 440,
+      "h": 600,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 84,
+      "y": 1080,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

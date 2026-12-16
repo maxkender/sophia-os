@@ -1,0 +1,254 @@
+{
+ "post_id": "7705201748050300180",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 280,
+      "l": 1900,
+      "taille": 96,
+      "texte": "10/10 Gewohnheiten, um unverschämt unvergesslich zu werden"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 808,
+      "l": 1612,
+      "h": 1560,
+      "source": "sources/7705201748050300180_1.jpg",
+      "boite": [
+       124,
+       808,
+       1612,
+       1560
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 2400,
+      "l": 1612,
+      "taille": 40,
+      "texte": "(Nischen-Edition)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1. book the trip",
+      "the same week"
+     ],
+     "texte": "1. buch die Reise noch in derselben Woche"
+    },
+    "T2": {
+     "en": [
+      "don’t wait for the perfect time"
+     ],
+     "texte": "wart nicht auf den perfekten Moment"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. dive in before you",
+      "check how cold it is"
+     ],
+     "texte": "2. spring rein, bevor du prüfst, wie kalt es ist"
+    },
+    "T2": {
+     "en": [
+      "everyone else follows"
+     ],
+     "texte": "alle anderen folgen"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask the old guy at the",
+      "bar for his best story"
+     ],
+     "texte": "3. frag den alten Mann an der Bar nach seiner besten Geschichte"
+    },
+    "T1b": {
+     "en": [
+      "he’s been waiting for someone to ask"
+     ],
+     "texte": "er wartet darauf, dass jemand fragt"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. get lost in a new",
+      "city on purpose"
+     ],
+     "texte": "4. verlauf dich absichtlich in einer neuen Stadt"
+    },
+    "T1b": {
+     "en": [
+      "no map, no plan"
+     ],
+     "texte": "keine Karte, kein Plan"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5. sing at karaoke",
+      "like no one’s there"
+     ],
+     "texte": "5. sing beim Karaoke, als wäre niemand da"
+    },
+    "T2": {
+     "en": [
+      "commit to it"
+     ],
+     "texte": "zieh es durch"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. dance first when",
+      "no one else will"
+     ],
+     "texte": "6. tanz als Erste, wenn sich keiner traut"
+    },
+    "T1b": {
+     "en": [
+      "they’ll talk about it for weeks"
+     ],
+     "texte": "sie reden wochenlang darüber"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. say yes before",
+      "you overthink it"
+     ],
+     "texte": "7. sag ja, bevor du es zerdenkst"
+    },
+    "T1b": {
+     "en": [
+      "the best nights start this way"
+     ],
+     "texte": "so fangen die besten Abende an"
+    },
+    "T2": {
+     "en": [
+      "send this to who you’d do it with"
+     ],
+     "texte": "schick das der Person, mit der du es machen würdest"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "sei die Person, an die man sich erinnert.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "jeden Tag etwas Neues: 5 Minuten in [[der Sophia-App.]] heute: wie der Urknall ablief",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "dr-119",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694718790709447956",
+  "vues": 21600,
+  "publie_le": "2026-10-09",
+  "accroche": "7 things you can do right now instead of scrolling TikTok"
+ },
+ "titre": {
+  "en": "7 things you can do right now instead of scrolling TikTok",
+  "es-419": "7 cosas para hacer ahora en vez de scrollear TikTok",
+  "sv": "7 saker du kan göra nu i stället för att scrolla TikTok",
+  "hu": "7 dolog, amit most csinálhatsz TikTok görgetés helyett",
+  "sk": "7 vecí, ktoré môžeš robiť hneď namiesto scrollovania TikToku"
+ },
+ "legendes": {
+  "en": "#selfimprovement #niche #lockedin #touchgrass",
+  "es-419": "#superación #nicho #lockedin #tocarpasto",
+  "sv": "#självutveckling #nisch #lockedin #touchgrass",
+  "hu": "#önfejlesztés #niche #lockedin #touchgrass",
+  "sk": "#sebarozvoj #nika #lockedin #touchgrass"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7533716202271623950"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 7 things you can do right now instead of scrolling TikTok », 21,6 k vues, 09/10) : ses sept idées réécrites (titre, texte noir) ; sa slide d'appli (3e, « Learn something new » avec Wondering) devient l'item Sophia au même endroit, téléphone « accueil », sans « link in bio » ni « free ». Images : tableaux du domaine public de la banque et Seedream sans visage (sa photo de Lucille Ball devient un combiné ancien). En, es-419, sv, hu, sk.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "7 things you can do right now instead of scrolling TikTok",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(touch grass)"
+   },
+   "es-419": {
+    "titre": "7 cosas para hacer ahora en vez de scrollear TikTok",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(sal a tocar pasto)"
+   },
+   "sv": {
+    "titre": "7 saker du kan göra nu i stället för att scrolla TikTok",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(gå ut och känn på gräset)"
+   },
+   "hu": {
+    "titre": "7 dolog, amit most csinálhatsz TikTok görgetés helyett",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(menj ki a fűre)"
+   },
+   "sk": {
+    "titre": "7 vecí, ktoré môžeš robiť hneď namiesto scrollovania TikToku",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(choď sa dotknúť trávy)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Take a walk",
+    "texte": "even a short one. the world is remarkably large for something you spend most of your day ignoring.",
+    "image": "images/chemin-campagne.jpg"
+   },
+   "es-419": {
+    "titre": "Sal a caminar",
+    "texte": "aunque sea poco. el mundo es increíblemente grande para algo que ignoras casi todo el día.",
+    "image": "images/chemin-campagne.jpg"
+   },
+   "sv": {
+    "titre": "Ta en promenad",
+    "texte": "även en kort. världen är otroligt stor för att vara något du ignorerar större delen av dagen.",
+    "image": "images/chemin-campagne.jpg"
+   },
+   "hu": {
+    "titre": "Menj el sétálni",
+    "texte": "akár csak egy rövidet. a világ elképesztően nagy ahhoz képest, hogy a napod nagy részében nem veszel róla tudomást.",
+    "image": "images/chemin-campagne.jpg"
+   },
+   "sk": {
+    "titre": "Choď na prechádzku",
+    "texte": "aj krátku. svet je neuveriteľne veľký na to, že ho väčšinu dňa ignoruješ.",
+    "image": "images/chemin-campagne.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Read a proper book",
+    "texte": "fiction, philosophy, history. give your brain something more interesting to think about than someone's outfit of the day.",
+    "image": "images/lectrice-fenetre.jpg"
+   },
+   "es-419": {
+    "titre": "Lee un libro de verdad",
+    "texte": "ficción, filosofía, historia. dale a tu cerebro algo más interesante en qué pensar que el outfit del día de alguien.",
+    "image": "images/lectrice-fenetre.jpg"
+   },
+   "sv": {
+    "titre": "Läs en riktig bok",
+    "texte": "skönlitteratur, filosofi, historia. ge hjärnan något mer intressant att tänka på än någons dagens outfit.",
+    "image": "images/lectrice-fenetre.jpg"
+   },
+   "hu": {
+    "titre": "Olvass egy rendes könyvet",
+    "texte": "regény, filozófia, történelem. adj az agyadnak valami érdekesebbet, mint valakinek a napi outfitje.",
+    "image": "images/lectrice-fenetre.jpg"
+   },
+   "sk": {
+    "titre": "Prečítaj si poriadnu knihu",
+    "texte": "beletria, filozofia, história. daj mozgu niečo zaujímavejšie na premýšľanie než niečí outfit dňa.",
+    "image": "images/lectrice-fenetre.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Learn something new",
+    "texte": "pick a subject you've always been curious about and explore it on sophia, in short lessons written by real professors.",
+    "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Aprende algo nuevo",
+    "texte": "elige un tema que siempre te dio curiosidad y explóralo en sophia, en lecciones cortas escritas por profesores de verdad.",
+    "telephone": "accueil"
+   },
+   "sv": {
+    "titre": "Lär dig något nytt",
+    "texte": "välj ett ämne du alltid varit nyfiken på och utforska det i sophia, i korta lektioner skrivna av riktiga professorer.",
+    "telephone": "accueil"
+   },
+   "hu": {
+    "titre": "Tanulj valami újat",
+    "texte": "válassz egy témát, ami mindig is érdekelt, és fedezd fel a sophiában, valódi professzorok írta rövid leckékben.",
+    "telephone": "accueil"
+   },
+   "sk": {
+    "titre": "Nauč sa niečo nové",
+    "texte": "vyber si tému, ktorá ťa vždy zaujímala, a preskúmaj ju v sophii, v krátkych lekciách od skutočných profesorov.",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Learn to cook something",
+    "texte": "you'd be surprised by the amount of people who can't make an omelette or boil spaghetti (hope you're not one of them)",
+    "image": "images/omelette-poele.jpg"
+   },
+   "es-419": {
+    "titre": "Aprende a cocinar algo",
+    "texte": "te sorprendería cuánta gente no sabe hacer un omelette ni hervir espagueti (ojalá no seas uno de ellos)",
+    "image": "images/omelette-poele.jpg"
+   },
+   "sv": {
+    "titre": "Lär dig laga något",
+    "texte": "du skulle bli förvånad över hur många som inte kan göra en omelett eller koka spagetti (hoppas du inte är en av dem)",
+    "image": "images/omelette-poele.jpg"
+   },
+   "hu": {
+    "titre": "Tanulj meg főzni valamit",
+    "texte": "meglepődnél, hány ember nem tud omlettet sütni vagy spagettit főzni (remélem, te nem tartozol közéjük)",
+    "image": "images/omelette-poele.jpg"
+   },
+   "sk": {
+    "titre": "Nauč sa niečo uvariť",
+    "texte": "prekvapilo by ťa, koľko ľudí nevie urobiť omeletu ani uvariť špagety (dúfam, že nie si jeden z nich)",
+    "image": "images/omelette-poele.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Write your thoughts down",
+    "texte": "your mind is an excellent place to have ideas. a terrible place to store every single one of them.",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "es-419": {
+    "titre": "Escribe lo que piensas",
+    "texte": "tu mente es un lugar excelente para tener ideas. y pésimo para guardarlas todas.",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "sv": {
+    "titre": "Skriv ner dina tankar",
+    "texte": "hjärnan är ett utmärkt ställe att få idéer på. och ett hemskt ställe att förvara varenda en av dem.",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "hu": {
+    "titre": "Írd le a gondolataidat",
+    "texte": "a fejed kiváló hely arra, hogy ötleteid legyenek. és borzalmas hely arra, hogy mindet ott tárold.",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "sk": {
+    "titre": "Zapisuj si myšlienky",
+    "texte": "hlava je skvelé miesto na nápady. a hrozné miesto na to, aby si si tam ukladal úplne všetky.",
+    "image": "images/femme-ecrivant.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Try something you're bad at",
+    "texte": "learn chess. draw a terrible portrait. attempt a language. it's good to be a beginner at something now and then.",
+    "image": "images/randonneur-montagne.jpg"
+   },
+   "es-419": {
+    "titre": "Prueba algo que se te da mal",
+    "texte": "aprende ajedrez. dibuja un retrato horrible. intenta un idioma. está bien ser principiante en algo de vez en cuando.",
+    "image": "images/randonneur-montagne.jpg"
+   },
+   "sv": {
+    "titre": "Testa något du är dålig på",
+    "texte": "lär dig schack. rita ett hemskt porträtt. ge dig på ett språk. det är bra att vara nybörjare på något ibland.",
+    "image": "images/randonneur-montagne.jpg"
+   },
+   "hu": {
+    "titre": "Próbálj ki valamit, amiben béna vagy",
+    "texte": "tanulj sakkozni. rajzolj egy szörnyű portrét. vágj bele egy nyelvbe. jó néha kezdőnek lenni valamiben.",
+    "image": "images/randonneur-montagne.jpg"
+   },
+   "sk": {
+    "titre": "Skús niečo, v čom si zlý",
+    "texte": "nauč sa šach. nakresli hrozný portrét. pusti sa do jazyka. je dobré byť niekedy v niečom začiatočník.",
+    "image": "images/randonneur-montagne.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Call someone you miss",
+    "texte": "don't try to think of everything they'll say and how you'll respond. just give them a call.",
+    "image": "images/telephone-vintage.jpg"
+   },
+   "es-419": {
+    "titre": "Llama a alguien que extrañas",
+    "texte": "no intentes pensar todo lo que te va a decir y cómo vas a responder. solo llámale.",
+    "image": "images/telephone-vintage.jpg"
+   },
+   "sv": {
+    "titre": "Ring någon du saknar",
+    "texte": "försök inte tänka ut allt de ska säga och vad du ska svara. ring bara.",
+    "image": "images/telephone-vintage.jpg"
+   },
+   "hu": {
+    "titre": "Hívj fel valakit, aki hiányzik",
+    "texte": "ne próbáld kitalálni, mit fog mondani és mit felelsz. csak hívd fel.",
+    "image": "images/telephone-vintage.jpg"
+   },
+   "sk": {
+    "titre": "Zavolaj niekomu, kto ti chýba",
+    "texte": "nesnaž sa vymyslieť všetko, čo povie a čo odpovieš. proste mu zavolaj.",
+    "image": "images/telephone-vintage.jpg"
+   }
+  }
+ ]
+}

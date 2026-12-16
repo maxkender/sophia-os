@@ -1,0 +1,899 @@
+{
+ "id": "as-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+  "vues": 4663,
+  "publie_le": "2026-08-05",
+  "accroche": "How to Build Your Personal Surface Lexicon"
+ },
+ "titre": {
+  "en": "How to Build Your Personal Surface Lexicon",
+  "hu": "Így építsd fel a saját felszíni szókincsed",
+  "sr": "Kako da izgradiš svoj lični leksikon",
+  "it": "Come costruire il tuo lessico personale",
+  "pt-BR": "Como montar seu léxico pessoal",
+  "el": "Πώς να χτίσεις το προσωπικό σου λεξικό",
+  "ro": "Cum să-ți construiești lexicul personal"
+ },
+ "legendes": {
+  "en": "How to build a personal surface lexicon #vocab #vocabulary #lexicon #polymath #darkacademiavibes",
+  "hu": "Így építsd fel a saját szókincsed #szókincs #szavak #lexikon #polihisztor #darkacademia",
+  "sr": "Kako da izgradiš lični leksikon #vokabular #reči #leksikon #polimata #darkacademia",
+  "it": "Come costruire il tuo lessico personale #vocabolario #parole #lessico #polimata #darkacademia",
+  "pt-BR": "Como montar seu léxico pessoal #vocabulário #palavras #léxico #polímata #darkacademia",
+  "el": "Πώς να χτίσεις το προσωπικό σου λεξικό #λεξιλόγιο #λέξεις #λεξικό #πολυμάθεια #darkacademia",
+  "ro": "Cum să-ți construiești lexicul personal #vocabular #cuvinte #lexic #polimat #darkacademia"
+ },
+ "musique": {
+  "titre": "Heartfelt",
+  "url": "https://www.tiktok.com/music/heartfelt-7330410890619963394"
+ },
+ "notes": "Remake de « How to Build Your Personal Surface Lexicon » (4,7 k vues), 7 slides : sa couverture (livres ouverts, titre blanc Instrument Serif 172 px, « Lexicon » en italique, effacé par npm run fond ligne par ligne), puis 6 pages de son papier froissé (la même page : son papier propre tiré de ses 6 slides par `pile` + `clair`, son reste effacé par `efface`), titres Instrument Serif 68,8 px corail, texte Inter Display 39,4 px (46 px sur « Cycle and Reuse », 42,9 px sur « The Formula »), puces et liste numérotée, son italique en Instrument (`italiqueSerif`). « YouTube » devient « Videos », « I use RemNote because it’s easy to organize them » devient « Pick one that lets you organize them » (autres applis refusées). La slide d’appli s’ajoute en 5e (après « 3. Notice in the Wild »), même mise en page, sur la page 6 d’Hemingway ramenée à sa teinte, avec le grain de son papier froissé (pris dans les bandes vides de sa page propre), SANS LOGO : Sophia « Ten Minutes a Day », Artura « The Language of Art ».",
+ "images": {
+  "images/source/7670690543512407327/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 1
+  },
+  "images/source/7670690543512407327/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 2
+  },
+  "images/source/7670690543512407327/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 3
+  },
+  "images/source/7670690543512407327/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 4
+  },
+  "images/source/7670690543512407327/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 5
+  },
+  "images/source/7670690543512407327/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 6
+  },
+  "images/source/7670690543512407327/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7670690543512407327",
+   "slide": 7
+  },
+  "images/source/7706437738253290765/6.jpg": {
+   "source": "sa slide (page crème de son post « Hemingway always quit writing mid-thought », 6,3 k vues ; tout son texte effacé, ramenée à la teinte de ce papier-ci, le grain de son papier froissé repris de ses pages)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7670690543512407327/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      238,
+      330,
+      405,
+      148
+     ],
+     [
+      238,
+      482,
+      608,
+      155
+     ],
+     [
+      238,
+      642,
+      500,
+      148
+     ],
+     [
+      240,
+      794,
+      430,
+      155
+     ],
+     [
+      228,
+      954,
+      485,
+      160
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 245,
+    "y": 340,
+    "largeur": 820,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.907,
+    "pasTitre": 0.907,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## How to\nBuild Your\nPersonal\nSurface\n*Lexicon*",
+   "hu": "## Így építsd\nfel a saját\nfelszíni\n*szókincsed*",
+   "sr": "## Kako da\nizgradiš svoj\nlični\n*leksikon*",
+   "it": "## Come\ncostruire il\ntuo lessico\n*personale*",
+   "pt-BR": "## Como\nmontar seu\nléxico\n*pessoal*",
+   "el": "## Πώς να\nχτίσεις το\nπροσωπικό\nσου *λεξικό*",
+   "ro": "## Cum să-ți\nconstruiești\nlexicul\n*personal*",
+   "fond": "images/fond/7670690543512407327/1.jpg"
+  },
+  {
+   "image": "images/source/7670690543512407327/2.jpg",
+   "fond": "images/fond/7670690543512407327/2.jpg",
+   "effacer": {
+    "pile": [
+     [
+      1,
+      0,
+      0,
+      1080,
+      1440
+     ]
+    ],
+    "clair": true
+   },
+   "efface": [
+    [
+     200,
+     240,
+     780,
+     980
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 399,
+    "largeur": 630,
+    "taille": 39.4,
+    "tailleTitre": 39.4,
+    "pas": 1.574,
+    "pasTitre": 1.574,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## 1. Curate Your List\n===\nBuild a list of high value words that fit your own personal interests and profession.\n• List the areas where you think, work or create in\n• Break those into concepts/ categories\n• Create word families with 10-30 words\n• Separate them by usefulness (Core, Advanced, Elegant)\n• Build the master lexicon:\n⁃ Topic → Concept → Words",
+   "hu": "## 1. Állítsd össze a listád\n===\nÉpíts listát értékes szavakból, amelyek illenek az érdeklődésedhez és a szakmádhoz.\n• Írd össze a területeket, ahol gondolkodsz, dolgozol vagy alkotsz\n• Bontsd őket fogalmakra/ kategóriákra\n• Készíts 10–30 szavas szócsaládokat\n• Válogasd szét őket hasznosság szerint (alap, haladó, elegáns)\n• Építsd fel a fő szókincsed:\n⁃ téma → fogalom → szavak",
+   "sr": "## 1. Sastavi svoju listu\n===\nNapravi listu vrednih reči koje odgovaraju tvojim interesovanjima i struci.\n• Zapiši oblasti u kojima razmišljaš, radiš ili stvaraš\n• Razloži ih na pojmove/ kategorije\n• Napravi porodice od 10–30 reči\n• Razvrstaj ih po korisnosti (osnovne, napredne, elegantne)\n• Izgradi glavni leksikon:\n⁃ tema → pojam → reči",
+   "it": "## 1. Cura la tua lista\n===\nCostruisci una lista di parole di valore adatte ai tuoi interessi e alla tua professione.\n• Elenca gli ambiti in cui pensi, lavori o crei\n• Suddividili in concetti/ categorie\n• Crea famiglie di 10-30 parole\n• Separale per utilità (base, avanzate, eleganti)\n• Costruisci il lessico principale:\n⁃ tema → concetto → parole",
+   "pt-BR": "## 1. Monte sua lista\n===\nMonte uma lista de palavras de valor que combinem com seus interesses e sua profissão.\n• Liste as áreas em que você pensa, trabalha ou cria\n• Divida-as em conceitos/ categorias\n• Crie famílias de 10 a 30 palavras\n• Separe-as por utilidade (básicas, avançadas, elegantes)\n• Monte o léxico principal:\n⁃ tema → conceito → palavras",
+   "el": "## 1. Φτιάξε τη λίστα σου\n===\nΦτιάξε μια λίστα με πολύτιμες λέξεις που ταιριάζουν στα ενδιαφέροντα και στη δουλειά σου.\n• Γράψε τους τομείς όπου σκέφτεσαι, δουλεύεις ή δημιουργείς\n• Χώρισέ τους σε έννοιες/ κατηγορίες\n• Φτιάξε οικογένειες 10–30 λέξεων\n• Ξεχώρισέ τες κατά χρησιμότητα (βασικές, προχωρημένες, κομψές)\n• Χτίσε το κεντρικό λεξικό:\n⁃ θέμα → έννοια → λέξεις",
+   "ro": "## 1. Alcătuiește-ți lista\n===\nFă o listă de cuvinte valoroase care se potrivesc cu interesele și profesia ta.\n• Notează domeniile în care gândești, lucrezi sau creezi\n• Împarte-le în concepte/ categorii\n• Creează familii de 10–30 de cuvinte\n• Separă-le după utilitate (de bază, avansate, elegante)\n• Construiește lexicul principal:\n⁃ temă → concept → cuvinte"
+  },
+  {
+   "image": "images/source/7670690543512407327/3.jpg",
+   "fond": "images/fond/7670690543512407327/3.jpg",
+   "effacer": {
+    "pile": [
+     [
+      1,
+      0,
+      0,
+      1080,
+      1440
+     ]
+    ],
+    "clair": true
+   },
+   "efface": [
+    [
+     200,
+     240,
+     780,
+     980
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 399,
+    "largeur": 630,
+    "taille": 39.4,
+    "tailleTitre": 39.4,
+    "pas": 1.574,
+    "pasTitre": 1.574,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## 2. Learn The Network\n===\nEvery word should become a part of your lexicon ‘web’. Like a connected graph. For each word, learn:\n• Definition\n• Etymology\n• Synonyms\n• Antonyms\n• Common collocations\n• Example sentence",
+   "hu": "## 2. Tanuld meg a hálót\n===\nMinden szó legyen a szókincsed „hálójának” része. Mint egy összefüggő gráf. Minden szónál tanuld meg:\n• a jelentését\n• az eredetét\n• a szinonimáit\n• az ellentéteit\n• a gyakori szókapcsolatait\n• egy példamondatot",
+   "sr": "## 2. Nauči mrežu\n===\nSvaka reč treba da postane deo „mreže” tvog leksikona. Kao povezan graf. Za svaku reč nauči:\n• značenje\n• poreklo\n• sinonime\n• antonime\n• česte spojeve reči\n• primer rečenice",
+   "it": "## 2. Impara la rete\n===\nOgni parola dovrebbe entrare nella ‘rete’ del tuo lessico. Come un grafo connesso. Per ogni parola impara:\n• definizione\n• etimologia\n• sinonimi\n• contrari\n• collocazioni comuni\n• frase d’esempio",
+   "pt-BR": "## 2. Aprenda a rede\n===\nCada palavra deve virar parte da ‘rede’ do seu léxico. Como um grafo conectado. Para cada palavra, aprenda:\n• definição\n• etimologia\n• sinônimos\n• antônimos\n• colocações comuns\n• frase de exemplo",
+   "el": "## 2. Μάθε το δίκτυο\n===\nΚάθε λέξη πρέπει να γίνει μέρος του «ιστού» του λεξικού σου. Σαν συνδεδεμένος γράφος. Για κάθε λέξη μάθε:\n• τον ορισμό\n• την ετυμολογία\n• τα συνώνυμα\n• τα αντώνυμα\n• τις συχνές συνάψεις\n• μια παραδειγματική πρόταση",
+   "ro": "## 2. Învață rețeaua\n===\nFiecare cuvânt trebuie să devină parte din „rețeaua” lexicului tău. Ca un graf conectat. Pentru fiecare cuvânt, învață:\n• definiția\n• etimologia\n• sinonimele\n• antonimele\n• colocațiile uzuale\n• o propoziție-exemplu"
+  },
+  {
+   "image": "images/source/7670690543512407327/4.jpg",
+   "fond": "images/fond/7670690543512407327/4.jpg",
+   "effacer": {
+    "pile": [
+     [
+      1,
+      0,
+      0,
+      1080,
+      1440
+     ]
+    ],
+    "clair": true
+   },
+   "efface": [
+    [
+     200,
+     240,
+     780,
+     980
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 399,
+    "largeur": 630,
+    "taille": 39.4,
+    "tailleTitre": 39.4,
+    "pas": 1.574,
+    "pasTitre": 1.574,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## 3. Notice in the Wild\n===\nOnce you’ve tagged words as important, the *frequency illusion* will take over — you will start to notice it more frequently. Looks for it in:\n• Books\n• Essays\n• Podcasts\n• Videos\n• Articles\n• Conversations",
+   "hu": "## 3. Vedd észre élesben\n===\nHa egyszer fontosnak jelöltél egy szót, beindul a *gyakorisági illúzió* — egyre többször veszed észre. Keresd:\n• könyvekben\n• esszékben\n• podcastokban\n• videókban\n• cikkekben\n• beszélgetésekben",
+   "sr": "## 3. Primeti ih u stvarnosti\n===\nKad neku reč označiš kao važnu, nastupa *iluzija učestalosti* — počinješ da je primećuješ sve češće. Traži je u:\n• knjigama\n• esejima\n• podkastima\n• videima\n• člancima\n• razgovorima",
+   "it": "## 3. Notale dal vivo\n===\nQuando avrai segnato delle parole come importanti, scatterà l’*illusione di frequenza* — inizierai a notarle sempre più spesso. Cercale in:\n• libri\n• saggi\n• podcast\n• video\n• articoli\n• conversazioni",
+   "pt-BR": "## 3. Repare no dia a dia\n===\nDepois que você marca palavras como importantes, entra em ação a *ilusão de frequência* — você começa a notá-las cada vez mais. Procure-as em:\n• livros\n• ensaios\n• podcasts\n• vídeos\n• artigos\n• conversas",
+   "el": "## 3. Πρόσεξέ τες στην πράξη\n===\nΜόλις σημειώσεις λέξεις ως σημαντικές, μπαίνει μπροστά η *ψευδαίσθηση συχνότητας* — αρχίζεις να τις προσέχεις όλο και πιο συχνά. Ψάξε τες σε:\n• βιβλία\n• δοκίμια\n• podcast\n• βίντεο\n• άρθρα\n• συζητήσεις",
+   "ro": "## 3. Observă-le în realitate\n===\nOdată ce ai marcat cuvintele ca importante, intră în joc *iluzia frecvenței* — începi să le observi tot mai des. Caută-le în:\n• cărți\n• eseuri\n• podcasturi\n• videoclipuri\n• articole\n• conversații"
+  },
+  {
+   "image": "images/source/7706437738253290765/6.jpg",
+   "efface": [
+    [
+     180,
+     240,
+     780,
+     820
+    ]
+   ],
+   "teinte": [
+    222,
+    204,
+    186
+   ],
+   "teinteBas": [
+    209,
+    190,
+    174
+   ],
+   "incruste": [
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      0,
+      1080,
+      250
+     ],
+     "vers": [
+      0,
+      0
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      1190,
+      1080,
+      170
+     ],
+     "vers": [
+      0,
+      250
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      0,
+      1080,
+      250
+     ],
+     "vers": [
+      0,
+      420
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      1190,
+      1080,
+      170
+     ],
+     "vers": [
+      0,
+      670
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      0,
+      1080,
+      250
+     ],
+     "vers": [
+      0,
+      840
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      1190,
+      1080,
+      170
+     ],
+     "vers": [
+      0,
+      1090
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      0,
+      1080,
+      70
+     ],
+     "vers": [
+      0,
+      1260
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/fond/7670690543512407327/2.jpg",
+     "zone": [
+      0,
+      1330,
+      1080,
+      110
+     ],
+     "vers": [
+      0,
+      1330
+     ],
+     "mode": "grain",
+     "rayon": 45
+    }
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 399,
+    "largeur": 630,
+    "taille": 39.4,
+    "tailleTitre": 39.4,
+    "pas": 1.574,
+    "pasTitre": 1.574,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## The Language of Art\n===\nArt has its own lexicon, and you learn it one painting at a time. I use the Artura app: one masterpiece a day and the story behind it, in a few minutes. Words you’ll pick up:\n• Chiaroscuro\n• Sfumato\n• Impasto",
+    "hu": "## A művészet nyelve\n===\nA művészetnek saját szókincse van, és festményről festményre tanulod meg. Én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt. Szavak, amelyeket megtanulsz:\n• chiaroscuro\n• sfumato\n• impasto",
+    "sr": "## Jezik umetnosti\n===\nUmetnost ima svoj leksikon i učiš ga sliku po sliku. Ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta. Reči koje ćeš naučiti:\n• kjaroskuro\n• sfumato\n• impasto",
+    "it": "## Il linguaggio dell’arte\n===\nL’arte ha un suo lessico, e lo impari un dipinto alla volta. Io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti. Parole che imparerai:\n• chiaroscuro\n• sfumato\n• impasto",
+    "pt-BR": "## A linguagem da arte\n===\nA arte tem seu próprio léxico, e você o aprende uma pintura por vez. Eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos. Palavras que você vai aprender:\n• claro-escuro\n• sfumato\n• empaste",
+    "el": "## Η γλώσσα της τέχνης\n===\nΗ τέχνη έχει το δικό της λεξικό, και το μαθαίνεις πίνακα με πίνακα. Χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά. Λέξεις που θα μάθεις:\n• κιαροσκούρο\n• σφουμάτο\n• ιμπάστο",
+    "ro": "## Limbajul artei\n===\nArta are propriul lexic, iar tu îl înveți tablou cu tablou. Eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute. Cuvinte pe care le vei învăța:\n• clarobscur\n• sfumato\n• impasto"
+   },
+   "en": "## Ten Minutes a Day\n===\nA lexicon grows with steady, daily input. I use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day. New fields bring new words:\n• Philosophy\n• History\n• Psychology",
+   "hu": "## Napi tíz perc\n===\nA szókincs egyenletes, napi bevitellel nő. Én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc. Az új területek új szavakat hoznak:\n• filozófia\n• történelem\n• pszichológia",
+   "sr": "## Deset minuta dnevno\n===\nLeksikon raste uz stalan, svakodnevni unos. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno. Nove oblasti donose nove reči:\n• filozofija\n• istorija\n• psihologija",
+   "it": "## Dieci minuti al giorno\n===\nUn lessico cresce con un apporto costante, ogni giorno. Io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno. Nuovi campi portano nuove parole:\n• filosofia\n• storia\n• psicologia",
+   "pt-BR": "## Dez minutos por dia\n===\nUm léxico cresce com contato constante, todo dia. Eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia. Novas áreas trazem novas palavras:\n• filosofia\n• história\n• psicologia",
+   "el": "## Δέκα λεπτά την ημέρα\n===\nΈνα λεξικό μεγαλώνει με σταθερή, καθημερινή τροφή. Χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα. Νέα πεδία φέρνουν νέες λέξεις:\n• φιλοσοφία\n• ιστορία\n• ψυχολογία",
+   "ro": "## Zece minute pe zi\n===\nUn lexic crește cu aport constant, zilnic. Eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi. Domeniile noi aduc cuvinte noi:\n• filozofie\n• istorie\n• psihologie"
+  },
+  {
+   "image": "images/source/7670690543512407327/5.jpg",
+   "fond": "images/fond/7670690543512407327/5.jpg",
+   "effacer": {
+    "pile": [
+     [
+      1,
+      0,
+      0,
+      1080,
+      1440
+     ]
+    ],
+    "clair": true
+   },
+   "efface": [
+    [
+     200,
+     240,
+     780,
+     980
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 399,
+    "largeur": 630,
+    "taille": 39.4,
+    "tailleTitre": 39.4,
+    "pas": 1.574,
+    "pasTitre": 1.574,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## 4. Active Recall\n===\nNothing beats a good flashcard app. Pick one that lets you organize them in a lexicon. But whatever you choose make an effort to:\n• Say the word aloud in conversation.\n• Use it in a journal entry or social media post.\n• Explain it to someone else.\nThe Feynman technique is useful here — teaching someone else will really solidify your knowledge.",
+   "hu": "## 4. Aktív felidézés\n===\nSemmi sem ér fel egy jó szókártya-alkalmazással. Válassz olyat, amelyben szókincsbe rendezheted őket. De bármit választasz, törekedj arra, hogy:\n• hangosan kimondd a szót beszélgetésben.\n• használd egy naplóbejegyzésben vagy posztban.\n• elmagyarázd valaki másnak.\nItt jól jön a Feynman-technika — ha mást tanítasz, az igazán megszilárdítja a tudásod.",
+   "sr": "## 4. Aktivno prisećanje\n===\nNišta ne može da zameni dobru aplikaciju sa karticama. Izaberi neku u kojoj možeš da ih složiš u leksikon. Ali šta god da izabereš, potrudi se da:\n• izgovoriš reč naglas u razgovoru.\n• je upotrebiš u dnevniku ili objavi.\n• je objasniš nekom drugom.\nTu pomaže Fajnmanova tehnika — kad učiš nekog drugog, znanje ti se zaista učvrsti.",
+   "it": "## 4. Richiamo attivo\n===\nNiente batte una buona app di flashcard. Scegline una che ti permetta di organizzarle in un lessico. Ma qualunque scegli, sforzati di:\n• dire la parola ad alta voce in una conversazione.\n• usarla in una pagina di diario o in un post.\n• spiegarla a qualcun altro.\nQui è utile la tecnica Feynman — insegnare a qualcun altro consolida davvero ciò che sai.",
+   "pt-BR": "## 4. Recordação ativa\n===\nNada supera um bom app de flashcards. Escolha um que deixe você organizá-las num léxico. Mas, seja qual for, faça o esforço de:\n• dizer a palavra em voz alta numa conversa.\n• usá-la num diário ou num post.\n• explicá-la para outra pessoa.\nA técnica de Feynman ajuda aqui — ensinar outra pessoa consolida de verdade o que você sabe.",
+   "el": "## 4. Ενεργή ανάκληση\n===\nΤίποτα δεν ξεπερνά μια καλή εφαρμογή με κάρτες. Διάλεξε μία που σου επιτρέπει να τις οργανώνεις σε λεξικό. Όποια κι αν διαλέξεις, προσπάθησε να:\n• πεις τη λέξη δυνατά σε μια κουβέντα.\n• τη χρησιμοποιήσεις σε ημερολόγιο ή ανάρτηση.\n• την εξηγήσεις σε κάποιον άλλον.\nΕδώ βοηθά η τεχνική Φάινμαν — όταν διδάσκεις κάποιον, η γνώση σου στερεώνεται πραγματικά.",
+   "ro": "## 4. Rechemare activă\n===\nNimic nu bate o aplicație bună de cartonașe. Alege una care te lasă să le organizezi într-un lexic. Dar orice ai alege, străduiește-te:\n• să spui cuvântul cu voce tare într-o conversație.\n• să-l folosești într-un jurnal sau o postare.\n• să i-l explici altcuiva.\nTehnica Feynman e utilă aici — când îl înveți pe altcineva, cunoștințele ți se consolidează cu adevărat."
+  },
+  {
+   "image": "images/source/7670690543512407327/6.jpg",
+   "fond": "images/fond/7670690543512407327/6.jpg",
+   "effacer": {
+    "pile": [
+     [
+      1,
+      0,
+      0,
+      1080,
+      1440
+     ]
+    ],
+    "clair": true
+   },
+   "efface": [
+    [
+     200,
+     240,
+     780,
+     980
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 405,
+    "largeur": 630,
+    "taille": 46,
+    "tailleTitre": 46,
+    "pas": 1.54,
+    "pasTitre": 1.54,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## 5. Cycle and Reuse\n===\nYour vocabulary will grow through repetition. Keep using spaced repetition to surface words you haven’t seen in a while, and try to use them repeatedly after.",
+   "hu": "## 5. Forgasd és használd újra\n===\nA szókincsed ismétléssel nő. Az időközönkénti ismétléssel hozd elő újra azokat a szavakat, amelyeket rég nem láttál, és próbáld meg utána újra meg újra használni őket.",
+   "sr": "## 5. Vrti i koristi ponovo\n===\nTvoj rečnik raste kroz ponavljanje. Ponavljanjem u razmacima vraćaj reči koje dugo nisi video i trudi se da ih posle toga koristiš iznova.",
+   "it": "## 5. Ripassa e riusa\n===\nIl tuo vocabolario cresce con la ripetizione. Usa la ripetizione dilazionata per far riemergere le parole che non vedi da un po’, e prova a usarle ancora e ancora.",
+   "pt-BR": "## 5. Gire e reutilize\n===\nSeu vocabulário cresce pela repetição. Use a repetição espaçada para trazer de volta palavras que você não vê há um tempo, e tente usá-las de novo e de novo.",
+   "el": "## 5. Ανακύκλωση και χρήση\n===\nΤο λεξιλόγιό σου μεγαλώνει με την επανάληψη. Με την επανάληψη σε διαστήματα φέρνεις πίσω λέξεις που έχεις καιρό να δεις, και προσπάθησε να τις χρησιμοποιείς ξανά και ξανά.",
+   "ro": "## 5. Rotește și refolosește\n===\nVocabularul tău crește prin repetiție. Folosește repetiția spațiată ca să readuci cuvintele pe care nu le-ai mai văzut de mult și încearcă să le folosești iar și iar."
+  },
+  {
+   "image": "images/source/7670690543512407327/7.jpg",
+   "fond": "images/fond/7670690543512407327/7.jpg",
+   "effacer": {
+    "pile": [
+     [
+      1,
+      0,
+      0,
+      1080,
+      1440
+     ]
+    ],
+    "clair": true
+   },
+   "efface": [
+    [
+     120,
+     240,
+     880,
+     960
+    ]
+   ],
+   "bloc": {
+    "x": 140,
+    "y": 262,
+    "largeur": 800,
+    "taille": 68.8,
+    "tailleTitre": 68.8,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(176,88,79)",
+    "couleurTitre": "rgb(176,88,79)",
+    "motSeul": true,
+    "limite": 400
+   },
+   "bloc2": {
+    "x": 140,
+    "y": 406,
+    "largeur": 880,
+    "taille": 37,
+    "tailleTitre": 37,
+    "pas": 1.2,
+    "pasTitre": 1.2,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(84,72,62)",
+    "couleurTitre": "rgb(84,72,62)",
+    "police": "papier",
+    "italiqueSerif": true,
+    "niveaux": [
+     {
+      "marque": "•",
+      "puce": "•",
+      "decalage": 0.61,
+      "retrait": 1.45
+     },
+     {
+      "marque": "⁃",
+      "puce": "",
+      "decalage": 0,
+      "retrait": 1.45
+     },
+     {
+      "marque": "№",
+      "numero": true,
+      "gras": true,
+      "decalage": 0.42,
+      "retrait": 1.56
+     }
+    ],
+    "motSeul": true,
+    "limite": 1400
+   },
+   "blocs": [
+    {
+     "x": 140,
+     "y": 544,
+     "largeur": 800,
+     "taille": 42.9,
+     "tailleTitre": 42.9,
+     "pas": 1.655,
+     "pasTitre": 1.655,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(84,72,62)",
+     "couleurTitre": "rgb(84,72,62)",
+     "police": "papier",
+     "italiqueSerif": true,
+     "niveaux": [
+      {
+       "marque": "•",
+       "puce": "•",
+       "decalage": 0.61,
+       "retrait": 1.45
+      },
+      {
+       "marque": "⁃",
+       "puce": "",
+       "decalage": 0,
+       "retrait": 1.45
+      },
+      {
+       "marque": "№",
+       "numero": true,
+       "gras": true,
+       "decalage": 0.42,
+       "retrait": 1.56
+      }
+     ],
+     "motSeul": true,
+     "limite": 1400
+    }
+   ],
+   "en": "## The Formula\n===\n*Discover → Connect → Notice → Retrieve → Repeat*\n===\nThis progression moves a word through four stages:\n№ 1. **Unknown** — You’ve never seen it.\n№ 2. **Passive** — You recognize it when you encounter it.\n№ 3. **Surface** — You can recall and use it naturally.\n№ 4. **Deep** — You understand its nuances, connotations, and stylistic power.",
+   "hu": "## A képlet\n===\n*Felfedezés → Kapcsolás → Észrevétel → Felidézés → Ismétlés*\n===\nEz a folyamat négy szakaszon viszi át a szót:\n№ 1. **Ismeretlen** — Még sosem láttad.\n№ 2. **Passzív** — Felismered, ha találkozol vele.\n№ 3. **Felszíni** — Fel tudod idézni, és természetesen használod.\n№ 4. **Mély** — Érted az árnyalatait, a mellékjelentéseit és a stílusbeli erejét.",
+   "sr": "## Formula\n===\n*Otkrij → Poveži → Primeti → Priseti se → Ponovi*\n===\nOvaj proces vodi reč kroz četiri faze:\n№ 1. **Nepoznata** — Nikad je nisi video.\n№ 2. **Pasivna** — Prepoznaješ je kad je sretneš.\n№ 3. **Površinska** — Možeš da je se setiš i prirodno je koristiš.\n№ 4. **Duboka** — Razumeš njene nijanse, konotacije i stilsku snagu.",
+   "it": "## La formula\n===\n*Scopri → Collega → Nota → Richiama → Ripeti*\n===\nQuesto percorso porta una parola attraverso quattro fasi:\n№ 1. **Sconosciuta** — Non l’hai mai vista.\n№ 2. **Passiva** — La riconosci quando la incontri.\n№ 3. **In superficie** — Sai richiamarla e usarla con naturalezza.\n№ 4. **Profonda** — Ne capisci sfumature, connotazioni e forza stilistica.",
+   "pt-BR": "## A fórmula\n===\n*Descobrir → Conectar → Notar → Recordar → Repetir*\n===\nEssa progressão leva uma palavra por quatro estágios:\n№ 1. **Desconhecida** — Você nunca a viu.\n№ 2. **Passiva** — Você a reconhece quando a encontra.\n№ 3. **Superficial** — Você consegue lembrá-la e usá-la com naturalidade.\n№ 4. **Profunda** — Você entende suas nuances, conotações e força de estilo.",
+   "el": "## Ο τύπος\n===\n*Βρες → Σύνδεσε → Πρόσεξε → Θυμήσου → Επανάλαβε*\n===\nΑυτή η πορεία περνά μια λέξη από τέσσερα στάδια:\n№ 1. **Άγνωστη** — Δεν την έχεις δει ποτέ.\n№ 2. **Παθητική** — Την αναγνωρίζεις όταν τη συναντάς.\n№ 3. **Επιφανειακή** — Μπορείς να την ανακαλέσεις και να τη χρησιμοποιήσεις φυσικά.\n№ 4. **Βαθιά** — Καταλαβαίνεις τις αποχρώσεις, τις συνδηλώσεις και τη δύναμη του ύφους της.",
+   "ro": "## Formula\n===\n*Descoperă → Leagă → Observă → Rechemă → Repetă*\n===\nAceastă progresie trece un cuvânt prin patru etape:\n№ 1. **Necunoscut** — Nu l-ai văzut niciodată.\n№ 2. **Pasiv** — Îl recunoști când îl întâlnești.\n№ 3. **De suprafață** — Ți-l poți aminti și îl folosești firesc.\n№ 4. **Profund** — Îi înțelegi nuanțele, conotațiile și forța stilistică."
+  }
+ ]
+}

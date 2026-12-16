@@ -15,7 +15,10 @@
   "es-419": "Cómo saber si alguien te quiere en secreto",
   "pl": "Jak poznać, że ktoś potajemnie cię lubi",
   "cs": "Jak poznat, že se někomu tajně líbíš",
-  "tr": "Birinin Gizlice Senden Hoşlanıp Hoşlanmadığını Nasıl Anlarsın"
+  "tr": "Birinin Gizlice Senden Hoşlanıp Hoşlanmadığını Nasıl Anlarsın",
+  "hu": "Hogyan tudd meg, hogy valaki titokban kedvel",
+  "sr": "Kako da znaš da li te neko krišom voli",
+  "el": "Πώς να καταλάβεις αν κάποιος σε γουστάρει κρυφά"
  },
  "legendes": {
   "en": "The first look after a laugh tells you everything.\n\n#psychology #crush #bodylanguage #relationships #socialskills",
@@ -26,7 +29,10 @@
   "es-419": "La primera mirada después de una risa lo dice todo.\n\n#psicologia #crush #lenguajecorporal #relaciones #habilidadessociales",
   "pl": "Pierwsze spojrzenie po śmiechu mówi wszystko.\n\n#psychologia #crush #mowaciala #relacje #umiejetnoscispoleczne",
   "cs": "První pohled po smíchu prozradí všechno.\n\n#psychologie #crush #recttela #vztahy #socialniskills",
-  "tr": "Bir kahkahadan sonraki ilk bakış her şeyi söyler.\n\n#psikoloji #crush #bedendili #iliskiler #sosyalbecerilar"
+  "tr": "Bir kahkahadan sonraki ilk bakış her şeyi söyler.\n\n#psikoloji #crush #bedendili #iliskiler #sosyalbecerilar",
+  "hu": "A nevetés utáni első pillantás mindent elárul.\n\n#pszichologia #crush #testbeszed #kapcsolatok #tarsasagikeszsegek",
+  "sr": "Prvi pogled posle smeha govori sve.\n\n#psihologija #crush #govortela #odnosi #socijalnevestine",
+  "el": "Το πρώτο βλέμμα μετά από ένα γέλιο τα λέει όλα.\n\n#ψυχολογία #crush #γλώσσατουσώματος #σχέσεις #κοινωνικεςδεξιοτητες"
  },
  "musique": {
   "titre": "original sound - user63604177032",
@@ -89,6 +95,15 @@
    },
    "tr": {
     "titre": "Birinin {Gizlice Senden Hoşlanıp} Hoşlanmadığını Nasıl Anlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan tudd meg, hogy valaki {titokban kedvel}"
+   },
+   "sr": {
+    "titre": "Kako da znaš da li te neko {krišom voli}"
+   },
+   "el": {
+    "titre": "Πώς να καταλάβεις αν κάποιος {σε γουστάρει κρυφά}"
    }
   },
   {
@@ -174,7 +189,7 @@
      "[Pozor. Jakmile to uvidíš, už to nepřestaneš vidět... a někdy to není ten, v koho jsi doufal.]"
     ]
    },
-   "hauteur": 500,
+   "hauteur": 300,
    "tr": {
     "surtitre": "UYARI",
     "titre": "KULLANMADAN ÖNCE BUNU OKU",
@@ -183,6 +198,36 @@
      "Neredeyse her arkadaş toplantısında yaşanıyor ve bunu yaptıklarının HİÇ farkında değiller.",
      "Çoğu insan bütün gece [yanlış şeye] bakıyor.",
      "[Dikkat. Bir kez görürsen bir daha görmemezlikten gelemezsin... ve bazen umduğun kişi olmaz.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Van egy kétmásodperces pillanat, ami elárulja, hogy valaki bele van-e zúgva rád... sokkal többet, mint bármilyen üzenet.",
+     "Szinte minden társasági összejövetelen megtörténik, és fogalmuk sincs, hogy csinálják.",
+     "A legtöbb ember végig a [rossz dolgot] nézi.",
+     "[Vigyázat. Ha egyszer meglátod, nem tudod elfelejteni... és néha nem az az, akire vágytál.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Postoji trenutak od dve sekunde koji ti kaže da li si nekome stalo... mnogo bolje od bilo koje poruke.",
+     "Dešava se u skoro svakom druženju u grupi, a oni NE ZNAJU da to rade.",
+     "Većina ljudi sve vreme gleda [pogrešnu stvar.]",
+     "[Oprez. Kad jednom vidiš, ne možeš da prestaneš da vidiš... a ponekad to nije onaj koga si se nadao.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Υπάρχει μια στιγμή δύο δευτερολέπτων που σου λέει αν κάποιος ενδιαφέρεται... πολύ περισσότερο από οποιοδήποτε μήνυμα.",
+     "Συμβαίνει σχεδόν σε κάθε παρέα, και δεν έχουν ΚΑΜΙΑ ιδέα ότι το κάνουν.",
+     "Οι περισσότεροι κοιτούν [το λάθος πράγμα] όλη την ώρα.",
+     "[Προσοχή. Μόλις το δεις, δεν μπορείς να μην το βλέπεις... και μερικές φορές δεν είναι αυτός που ήλπιζες.]"
     ]
    }
   },
@@ -296,6 +341,42 @@
      "{Birinin düşünmek için zamanı olan her şeyi sahte olabilir.}",
      "Gerçek ipucu {kontrol edilemeyecek} kadar hızlı olur..."
     ]
+   },
+   "hu": {
+    "titre": "HAGYD ABBA AZ {ÜZENETEIK} OLVASÁSÁT",
+    "avant": [
+     "Képernyőképet küldesz a beszélgetésről a barátaidnak.",
+     "Válaszidő, emojik, {„miért írt heyyt két y-nal.”}",
+     "Az üzenetek HAZUDHATNAK. Volt idejük minden szón elgondolkodni."
+    ],
+    "apres": [
+     "{Bármit, amin van ideje gondolkodni, meg lehet hamisítani.}",
+     "Az igazi jel túl gyorsan történik ahhoz, hogy {irányítani lehessen...}"
+    ]
+   },
+   "sr": {
+    "titre": "PRESTANI DA ČITAŠ NJIHOVE {PORUKE}",
+    "avant": [
+     "Šalješ snimak ekrana razgovora prijateljima.",
+     "Vreme odgovora, emodžiji, {„zašto je napisao heyy sa dva y.“}",
+     "Poruke MOGU DA LAŽU. Imali su sve vreme sveta da razmisle o svakoj reči."
+    ],
+    "apres": [
+     "{Sve o čemu neko ima vremena da razmišlja, može da se glumi.}",
+     "Pravi znak se dešava prebrzo da bi se {kontrolisao...}"
+    ]
+   },
+   "el": {
+    "titre": "ΣΤΑΜΑΤΑ ΝΑ ΔΙΑΒΑΖΕΙΣ ΤΑ {ΜΗΝΥΜΑΤΑ} ΤΟΥΣ",
+    "avant": [
+     "Στέλνεις screenshot της συνομιλίας στους φίλους σου.",
+     "Χρόνος απάντησης, emoji, {«γιατί έγραψε heyy με δύο y.»}",
+     "Τα μηνύματα μπορούν να ΨΕΥΤΟΥΝ. Είχαν όλο τον χρόνο να σκεφτούν κάθε λέξη."
+    ],
+    "apres": [
+     "{Ό,τι έχει κάποιος χρόνο να σκεφτεί, μπορεί να το προσποιηθεί.}",
+     "Το πραγματικό σημάδι συμβαίνει πολύ γρήγορα για να {ελεγχθεί...}"
+    ]
    }
   },
   {
@@ -408,6 +489,42 @@
      "{Gözleri önce SENİN üzerine düşüyorsa, o yüz sensin.}",
      "Tek bir bakış tek başına pek bir şey ifade etmez ama..."
     ]
+   },
+   "hu": {
+    "titre": "FIGYELD, {KIRE NÉZ}",
+    "avant": [
+     "Legközelebb, amikor az egész társaság nevet, ne azt nézd, aki a viccet mondta. Nézd a {SZEMEKET.}",
+     "Közvetlenül egy nevetés után szinte mindenki ELŐSZÖR EGY emberre pillant. Akihez a legközelebb érzi magát... vagy szeretne.",
+     "Ha valami vicces, meg akarjuk osztani. Így a szem azt az arcot keresi, akinek a reakciója tényleg {számít} neki."
+    ],
+    "apres": [
+     "{Ha a szemük ELŐSZÖR RAJTAD állapodik meg, te vagy az az arc.}",
+     "Egyetlen pillantás magában még nem sokat jelent, de..."
+    ]
+   },
+   "sr": {
+    "titre": "GLEDAJ KOGA {GLEDAJU}",
+    "avant": [
+     "Sledeći put kad se cela grupa smeje, ne gledaj onoga ko je ispričao šalu. Gledaj {OČI.}",
+     "Odmah posle smeha skoro svi prvo bace pogled na JEDNU osobu. Onu kojoj se osećaju najbliže... ili žele da budu.",
+     "Kad je nešto smešno, želimo da podelimo. Pa oči traže jedno lice čija im reakcija zaista {znači.}"
+    ],
+    "apres": [
+     "{Ako im pogled prvo padne na TEBE, ti si to lice.}",
+     "Jedan pogled sam po sebi ne znači mnogo, ali..."
+    ]
+   },
+   "el": {
+    "titre": "ΔΕΣ ΠΟΙΟΝ {ΚΟΙΤΑΝΕ}",
+    "avant": [
+     "Την επόμενη φορά που ολόκληρη η παρέα ξεκαρδίζεται, μην κοιτάς αυτόν που είπε το αστείο. Κοίτα τα {ΜΑΤΙΑ.}",
+     "Αμέσως μετά από ένα γέλιο σχεδόν όλοι ρίχνουν πρώτα μια ματιά σε ΕΝΑ άτομο. Αυτό με το οποίο νιώθουν πιο κοντά... ή θα ήθελαν.",
+     "Όταν κάτι είναι αστείο, θέλουμε να το μοιραστούμε. Έτσι τα μάτια ψάχνουν το πρόσωπο του οποίου η αντίδραση τούς {νοιάζει} πραγματικά."
+    ],
+    "apres": [
+     "{Αν τα μάτια τους πέσουν ΠΡΩΤΑ σε ΣΕΝΑ, είσαι εκείνο το πρόσωπο.}",
+     "Ένα βλέμμα από μόνο του δεν σημαίνει πολλά όμως..."
+    ]
    }
   },
   {
@@ -512,6 +629,39 @@
     "apres": [
      "{Bir kez tesadüftür. Her seferinde bir ipucudur.}"
     ]
+   },
+   "hu": {
+    "titre": "CSAK AKKOR SZÁMÍT, HA {VALAKI MÁS} VOLT VICCES",
+    "avant": [
+     "Ha te mondtad a viccet, mindenki rád néz. Ez nem jel, csak onnan jön a vicc.",
+     "Csak akkor számít, ha valaki MÁS nevettette meg mindenkit... és mégis a TE arcodat nézték meg először.",
+     "Egyszer lehet szerencse. Figyeld meg többször az este folyamán."
+    ],
+    "apres": [
+     "{Egyszer véletlen. Minden egyes alkalommal jel.}"
+    ]
+   },
+   "sr": {
+    "titre": "RAČUNA SE SAMO KAD JE {NEKO DRUGI} BIO SMEŠAN",
+    "avant": [
+     "Ako si ti ispričao šalu, svi gledaju u tebe. To nije znak, već samo odakle šala dolazi.",
+     "Računa se samo kad je NEKO DRUGI nasmejao sve... a oni su ipak prvo proverili TVOJE lice.",
+     "Jednom može biti sreća. Posmatraj to nekoliko puta tokom večeri."
+    ],
+    "apres": [
+     "{Jednom je slučajnost. Svaki put je znak.}"
+    ]
+   },
+   "el": {
+    "titre": "ΜΕΤΡΑΕΙ ΜΟΝΟ ΟΤΑΝ {ΚΑΠΟΙΟΣ ΑΛΛΟΣ} ΗΤΑΝ ΑΣΤΕΙΟΣ",
+    "avant": [
+     "Αν εσύ έκανες το αστείο, όλοι κοιτούν εσένα. Αυτό δεν είναι ένδειξη, είναι απλώς από πού ήρθε το αστείο.",
+     "Μετράει μόνο όταν ΚΑΠΟΙΟΣ ΑΛΛΟΣ έκανε όλους να γελάσουν... κι εκείνοι κοίταξαν πρώτα το ΔΙΚΟ ΣΟΥ πρόσωπο.",
+     "Μία φορά μπορεί να είναι τύχη. Παρακολούθησέ το αρκετές φορές μέσα στο βράδυ."
+    ],
+    "apres": [
+     "{Μία φορά είναι σύμπτωση. Κάθε φορά είναι ένδειξη.}"
+    ]
    }
   },
   {
@@ -613,6 +763,39 @@
     "apres": [
      "Her gün {Sophia'da} bir ders okuyorum. Meraklı insanlar akılda kalır.",
      "{Daha çok fark edenler daha çok fark edilir.}"
+    ]
+   },
+   "hu": {
+    "titre": "{VEDD ÉSZRE,} AMIT MÁSOK ELNÉZNEK",
+    "avant": [
+     "Az emberek olvasása készség, mint bármi más.",
+     "Minél többet tanulsz arról, hogyan működik az elme, annál több apróságot kezdesz észrevenni."
+    ],
+    "apres": [
+     "Minden nap elolvasok egy leckét a {Sophia} appon. A kíváncsi embereket könnyű megjegyezni.",
+     "{Aki többet észrevesz, azt többen veszik észre.}"
+    ]
+   },
+   "sr": {
+    "titre": "{PRIMETI} ONO ŠTO DRUGI PROPUŠTAJU",
+    "avant": [
+     "Čitanje ljudi je veština kao i svaka druga.",
+     "Što više učiš o tome kako umovi rade, to više sitnica počinješ da primećuješ."
+    ],
+    "apres": [
+     "Svaki dan pročitam po jednu lekciju na {Sophia.} Radoznale ljude je lako zapamtiti.",
+     "{Ko više primećuje, više se primećuje.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΠΡΟΣΕΞΕ} ΑΥΤΟ ΠΟΥ ΟΙ ΑΛΛΟΙ ΧΑΝΟΥΝ",
+    "avant": [
+     "Το να διαβάζεις ανθρώπους είναι δεξιότητα όπως κάθε άλλη.",
+     "Όσο περισσότερα μαθαίνεις για το πώς λειτουργούν τα μυαλά, τόσο περισσότερα μικρά πράγματα αρχίζεις να προσέχεις."
+    ],
+    "apres": [
+     "Κάθε μέρα διαβάζω ένα μάθημα στο {Sophia.} Οι περίεργοι άνθρωποι θυμούνται εύκολα.",
+     "{Όσοι προσέχουν περισσότερο, προσέχονται περισσότερο.}"
     ]
    }
   },
@@ -717,6 +900,39 @@
     "apres": [
      "{Mesajlar yalan söyleyebilir. Kahkahadan sonraki ilk bakış söyleyemez.}",
      "Çözemediğin o tek kişiyi düşün. Grup bir dahaki sefere güldüğünde gözlerinin nereye gittiğini izle... ve {SENİN} gözlerinin önce nereye gittiğini fark et."
+    ]
+   },
+   "hu": {
+    "titre": "HAGYD, HOGY {ELKAPJANAK} (MENTSD EL)",
+    "avant": [
+     "A szemük rajtad állapodik meg egy nevetés után. Tartsd egy másodpercig, kis mosoly... aztán nézz félre először.",
+     "Most tudják, hogy észrevetted. Az agyuk azt mondja: {„várj... ezt látta?”} és egész este téged figyelnek."
+    ],
+    "apres": [
+     "{Az üzenetek hazudhatnak. A nevetés utáni első pillantás nem.}",
+     "Gondolj arra az egy emberre, akit nem tudsz kiismerni. Legközelebb, amikor a társaság nevet, figyeld, hova néznek... és vedd észre, hova néz {A TE} szemed először."
+    ]
+   },
+   "sr": {
+    "titre": "DOZVOLI IM DA {TE UHVATE} (SAČUVAJ OVO)",
+    "avant": [
+     "Pogledi im padnu na tebe posle smeha. Zadrži sekundu, mali osmeh... pa prvi skloni pogled.",
+     "Sad znaju da si primetio. Mozak im kaže {„čekaj... da li je ovo video?“} i proveravaju te cele noći."
+    ],
+    "apres": [
+     "{Poruke mogu da lažu. Prvi pogled posle smeha ne može.}",
+     "Pomisli na osobu koju ne možeš da rastumačiš. Sledeći put kad se grupa nasmeje, gledaj kuda im idu oči... i primeti kuda idu {TVOJE} prvo."
+    ]
+   },
+   "el": {
+    "titre": "ΑΦΗΣΕ ΤΟΥΣ {ΝΑ ΣΕ ΠΙΑΣΟΥΝ} (ΚΡΑΤΑ ΤΟ)",
+    "avant": [
+     "Τα μάτια τους πέφτουν πάνω σου μετά από ένα γέλιο. Κράτα το για ένα δευτερόλεπτο, μικρό χαμόγελο... μετά κοίτα αλλού πρώτος.",
+     "Τώρα ξέρουν ότι το πρόσεξες. Ο εγκέφαλός τους λέει {«στάσου... το είδε αυτό;»} και σε ελέγχουν όλο το βράδυ."
+    ],
+    "apres": [
+     "{Τα μηνύματα μπορούν να ψεύδονται. Το πρώτο βλέμμα μετά από ένα γέλιο όχι.}",
+     "Σκέψου τον έναν άνθρωπο που δεν μπορείς να καταλάβεις. Την επόμενη φορά που θα γελάσει η παρέα, δες πού πάνε τα μάτια του... και πρόσεξε πού πάνε {ΤΑ ΔΙΚΑ ΣΟΥ} πρώτα."
     ]
    }
   }

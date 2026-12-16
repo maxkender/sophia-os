@@ -20,7 +20,8 @@
   "hu": "Készségek 10/10, amik többet érnek a diplomádnál",
   "pl": "Umiejętności 10/10, które dadzą ci więcej niż dyplom",
   "fi": "10/10-taidot, joista on enemmän hyötyä kuin tutkinnosta",
-  "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas"
+  "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas",
+  "sr": "Veštine 10/10 koje će ti koristiti više od diplome"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te serviront plus que ton diplôme #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -42,7 +43,8 @@
   "hu": "Készségek 10/10, amik többet érnek a diplomádnál #tanuljtiktokon #önfejlesztés #készségek",
   "pl": "Umiejętności 10/10, które dadzą ci więcej niż dyplom #uczsięnatiktoku #rozwójosobisty #umiejętności",
   "fi": "10/10-taidot, joista on enemmän hyötyä kuin tutkinnosta #opitiktokissa #itsensäkehittäminen #taidot",
-  "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas #mokykistiktoke #saviugda #įgūdžiai"
+  "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas #mokykistiktoke #saviugda #įgūdžiai",
+  "sr": "Veštine 10/10 koje će ti koristiti više od diplome #učinatiktoku #samorazvoj #veštine"
  },
  "musique": {
   "titre": "son original - psycho - psycho",
@@ -489,6 +491,28 @@
      },
      {
       "t": "DIPLOMAS",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE ĆE TI KORISTITI",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "VIŠE OD",
+      "cap": 150
+     },
+     {
+      "t": "DIPLOME",
       "cap": 198,
       "couleur": "brun"
      }
@@ -956,6 +980,29 @@
     "sous": [
      "2-3 val. mokymosi"
     ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "SAVLADAJ",
+       "couleur": "#2e8b57"
+      }
+     ],
+     "EXCEL"
+    ],
+    "video": {
+     "id": "cAsf1xy10K4",
+     "titre": "Excel za početnike - Osnovni kurs I/1",
+     "chaine": "Mirjana Vukšić",
+     "vues": "89 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "12:46",
+     "avatar": "https://yt3.ggpht.com/rIlUXBXEHgV8MwCpzKG7b0Xs3cotYTQGccqc-LQ9fyUYQIFJMPSovhD1mGFm3WvBlK4EheDlOA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
    }
   },
   {
@@ -1419,6 +1466,29 @@
     "sous": [
      "3 mėn. praktikos"
     ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "NAUČI",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ENGLESKI"
+    ],
+    "video": {
+     "id": "lbuIRw4ZEQE",
+     "titre": "Nauci Engleska Vremena Za Manje Od 10 MINUTA!",
+     "chaine": "Škola Poliglot",
+     "vues": "40 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/xzOGEDTqqGiTjT9PwEOBQsd4ar31Fez7ELOO2wgn52LtVI7ItlWKueEtB0FpOhN97yj0QEL6y_s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 meseca vežbe"
+    ]
    }
   },
   {
@@ -1842,6 +1912,27 @@
     },
     "sous": [
      "5 min per dieną"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "VIŠE",
+     [
+      {
+       "t": "OPŠTE KULTURE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
     ]
    }
   },
@@ -2306,6 +2397,29 @@
     "sous": [
      "1-2 val. mokymosi"
     ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "RAZGOVOR",
+       "couleur": "#d0a239"
+      }
+     ],
+     "ZA POSAO"
+    ],
+    "video": {
+     "id": "TOxwNdGtf3o",
+     "titre": "Najčešće postavljena pitanja na razgovoru za posao - zašto se postavljaju i kako odgovoriti na njih",
+     "chaine": "Poslovi Infostud",
+     "vues": "62 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "6:32",
+     "avatar": "https://yt3.ggpht.com/TgFcrFHcHeZqKrWoUQJBkwe94Mx32RS_LTsu0lEbVlKfumgw2csOcdrnQz2OcGrY7TMLqh3PIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 sata za učenje"
+    ]
    }
   },
   {
@@ -2769,6 +2883,29 @@
     "sous": [
      "1 val. mokymosi"
     ]
+   },
+   "sr": {
+    "titre": [
+     "UPRAVLJAJ",
+     [
+      {
+       "t": "SVOJIM VREMENOM",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OdppMqROAkI",
+     "titre": "Kako rasporediti vreme i stvoriti efikasan dnevni plan",
+     "chaine": "Ivan Kosogor",
+     "vues": "20 hilj. pregleda",
+     "date": "pre 3 meseca",
+     "duree": "11:38",
+     "avatar": "https://yt3.ggpht.com/9lSZeHClBupo-G5ruH1O6OH8MTAOzoeSPINiBa9O9txjiB4TFhWCoyKJGsXiu7tVLIolB2y8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
    }
   },
   {
@@ -3231,6 +3368,29 @@
     },
     "sous": [
      "kelių savaičių treniruotė"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "SIGURNA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "PREZENTACIJA"
+    ],
+    "video": {
+     "id": "yqrBKquhXKg",
+     "titre": "Kako kreirati dobru prezentaciju?",
+     "chaine": "Melisa Zilić",
+     "vues": "478 pregleda",
+     "date": "pre 5 godina",
+     "duree": "2:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koJ_Rx8LPAO2jrdvxCzOWLFQ15Ezv7z3RKbNjCVPGq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vežbanje nekoliko nedelja"
     ]
    }
   }

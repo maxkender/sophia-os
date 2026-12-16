@@ -1,0 +1,194 @@
+{
+ "id": "fa-156",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7702131603279039776",
+  "vues": 12100
+ },
+ "titre": {
+  "en": "10/10 Look Like A Genius In 10 Minutes"
+ },
+ "legendes": {
+  "en": "10/10 Look Like A Genius In 10 Minutes #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Rain On Concrete",
+  "url": "https://www.tiktok.com/music/rain-on-concrete-7676191753623488558"
+ },
+ "notes": "cta A, Sophia en 3e étape (pas d'étape LockedIn au milieu chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp (« 10/10 Look Like A Genius In 10 Minutes », 12,1 k vues, 29/10 ; leur slide de pub finale LockedIn retirée). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "LOOK LIKE",
+     "A GENIUS IN",
+     [
+      {
+       "t": "10 MINUTES",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "CALCULATE FAST",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DNCzcxZs_pc",
+     "titre": "How I learned to Calculate Extremely Fast",
+     "chaine": "Mike Shake",
+     "vues": "2.9M views",
+     "date": "6 years ago",
+     "duree": "5:18",
+     "avatar": "https://yt3.ggpht.com/hwvI1O8McRLvbbFfa_H2pz7tDjtps_xfVQcKe72O0Qqi8dPzliVJSoNcYeeFv6jpryIuqEeFFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 minutes. Multiply two 2-digit numbers in your head."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "EXPLAIN ANYTHING SIMPLY",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EMbZ72cCAzI",
+     "titre": "How to explain something complicated",
+     "chaine": "TED-Ed",
+     "vues": "690K views",
+     "date": "2 months ago",
+     "duree": "9:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "9 minutes. Explain one idea with one everyday example."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MEMORIZE A SPEECH",
+       "couleur": "#a0602a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "k8k_rNTDjJM",
+     "titre": "HOW TO MEMORIZE LINES INSTANTLY (SERIOUSLY)",
+     "chaine": "Nelson Dellis",
+     "vues": "3.2M views",
+     "date": "9 years ago",
+     "duree": "5:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nS0O7OXvAbyGxVeXbWLbajNRw78ziPM-PBhKkehHLzObo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "6 minutes. Write down the first letter of each word."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "READ FASTER",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kgyVU0gwIgY",
+     "titre": "How To Read Super Fast With Full Understanding",
+     "chaine": "Proactive Thinker",
+     "vues": "1.2M views",
+     "date": "10 years ago",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mU5tADiyzx_q1fXCfaIDhNMrpngCJmMWy5_evcgzjzCdw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 minutes. Read one page with a timer running."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "ESTIMATE ANYTHING",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0YzvupOX8Is",
+     "titre": "A clever way to estimate enormous numbers - Michael Mitchell",
+     "chaine": "TED-Ed",
+     "vues": "1.1M views",
+     "date": "14 years ago",
+     "duree": "4:15",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4 minutes. Guess one big number, then check it."
+    ]
+   }
+  }
+ ]
+}

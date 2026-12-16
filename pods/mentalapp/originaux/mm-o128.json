@@ -11,7 +11,9 @@
   "ro": "ce îți omoară concentrarea pe ascuns, clasament #concentrare #mentalmaxxing #tierlist #productivitate",
   "tr": "odağını sessizce öldürenler, sıralı #odak #mentalmaxxing #tierlist #verimlilik",
   "cs": "co ti potají zabíjí soustředění, seřazeno #soustredeni #mentalmaxxing #tierlist #produktivita",
-  "sk": "čo ti potajomky zabíja sústredenie, zoradené #sustredenie #mentalmaxxing #tierlist #produktivita"
+  "sk": "čo ti potajomky zabíja sústredenie, zoradené #sustredenie #mentalmaxxing #tierlist #produktivita",
+  "lt": "kas slapta žudo tavo dėmesį, surikiuota #demesys #mentalmaxxing #tierlist #produktyvumas",
+  "fi": "mikä salaa tappaa keskittymisesi, järjestyksessä #keskittyminen #mentalmaxxing #tierlist #tuottavuus"
  },
  "couverture": {
   "mise": "classique",
@@ -31,7 +33,9 @@
    "ro": "ce îți omoară",
    "tr": "odağını",
    "cs": "co ti potají",
-   "sk": "čo ti potajomky"
+   "sk": "čo ti potajomky",
+   "lt": "kas slapta",
+   "fi": "mikä salaa"
   },
   "gros": {
    "en": "killing",
@@ -40,7 +44,9 @@
    "ro": "pe ascuns",
    "tr": "sessizce",
    "cs": "zabíjí",
-   "sk": "zabíja"
+   "sk": "zabíja",
+   "lt": "žudo",
+   "fi": "tappaa"
   },
   "bas": {
    "en": "your focus",
@@ -49,7 +55,9 @@
    "ro": "concentrarea",
    "tr": "öldürenler",
    "cs": "soustředění",
-   "sk": "sústredenie"
+   "sk": "sústredenie",
+   "lt": "tavo dėmesį",
+   "fi": "keskittymisesi"
   },
   "edition": {
    "en": "silent killers edition",
@@ -58,7 +66,9 @@
    "ro": "ediția ucigașilor tăcuți",
    "tr": "sessiz katiller özel",
    "cs": "tiší zabijáci",
-   "sk": "tichí zabijaci"
+   "sk": "tichí zabijaci",
+   "lt": "tylieji žudikai",
+   "fi": "hiljaiset tappajat"
   },
   "par_langue": {
    "pl": {
@@ -132,6 +142,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "lt": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "fi": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -142,7 +176,9 @@
   "ro": "vinovat sau nu?",
   "tr": "suçlu mu değil mi?",
   "cs": "vinen, nebo ne?",
-  "sk": "vinný, alebo nie?"
+  "sk": "vinný, alebo nie?",
+  "lt": "kaltas ar ne?",
+  "fi": "syyllinen vai ei?"
  },
  "pied": {
   "en": "what killed your focus today?",
@@ -151,7 +187,9 @@
   "ro": "ce ți-a omorât focusul azi?",
   "tr": "bugün odağını ne öldürdü?",
   "cs": "co ti dnes zabilo soustředění?",
-  "sk": "čo ti dnes zabilo sústredenie?"
+  "sk": "čo ti dnes zabilo sústredenie?",
+  "lt": "kas šiandien nužudė tavo dėmesį?",
+  "fi": "mikä tappoi keskittymisesi tänään?"
  },
  "rangs": [
   {
@@ -165,7 +203,9 @@
     "ro": "focus de fier",
     "tr": "odak kalkanı",
     "cs": "odolné",
-    "sk": "odolné"
+    "sk": "odolné",
+    "lt": "atsparu",
+    "fi": "pitävä"
    },
    "cases": [
     {
@@ -183,7 +223,9 @@
       "ro": "un scop|clar",
       "tr": "tek net|hedef",
       "cs": "jeden jasný|cíl",
-      "sk": "jeden jasný|cieľ"
+      "sk": "jeden jasný|cieľ",
+      "lt": "vienas aiškus|tikslas",
+      "fi": "yksi selkeä|tavoite"
      }
     },
     {
@@ -201,7 +243,9 @@
       "ro": "8h de somn",
       "tr": "8 saat uyku",
       "cs": "8 h spánku",
-      "sk": "8 h spánku"
+      "sk": "8 h spánku",
+      "lt": "8 val. miego",
+      "fi": "8 h unta"
      }
     },
     {
@@ -222,7 +266,9 @@
       "ro": "telefonul în|altă cameră",
       "tr": "telefon|başka odada",
       "cs": "mobil v jiné|místnosti",
-      "sk": "mobil v inej|izbe"
+      "sk": "mobil v inej|izbe",
+      "lt": "telefonas kitame|kambaryje",
+      "fi": "puhelin toisessa|huoneessa"
      }
     }
    ]
@@ -238,7 +284,9 @@
     "ro": "inofensiv",
     "tr": "zararsız",
     "cs": "neškodné",
-    "sk": "neškodné"
+    "sk": "neškodné",
+    "lt": "nekenksminga",
+    "fi": "harmiton"
    },
    "cases": [
     {
@@ -256,7 +304,9 @@
       "ro": "birou|curat",
       "tr": "düzenli|masa",
       "cs": "uklizený|stůl",
-      "sk": "uprataný|stôl"
+      "sk": "uprataný|stôl",
+      "lt": "tvarkingas|stalas",
+      "fi": "siisti|pöytä"
      }
     },
     {
@@ -274,7 +324,9 @@
       "ro": "apă",
       "tr": "su",
       "cs": "voda",
-      "sk": "voda"
+      "sk": "voda",
+      "lt": "vanduo",
+      "fi": "vesi"
      }
     },
     {
@@ -292,7 +344,9 @@
       "ro": "liniște",
       "tr": "sessizlik",
       "cs": "ticho",
-      "sk": "ticho"
+      "sk": "ticho",
+      "lt": "tyla",
+      "fi": "hiljaisuus"
      }
     },
     {
@@ -310,7 +364,9 @@
       "ro": "lumina|zilei",
       "tr": "gün ışığı",
       "cs": "denní|světlo",
-      "sk": "denné|svetlo"
+      "sk": "denné|svetlo",
+      "lt": "dienos|šviesa",
+      "fi": "päivänvalo"
      }
     }
    ]
@@ -326,7 +382,9 @@
     "ro": "pierdere mică",
     "tr": "küçük sızıntı",
     "cs": "malý únik",
-    "sk": "malý únik"
+    "sk": "malý únik",
+    "lt": "mažas nuotėkis",
+    "fi": "pieni vuoto"
    },
    "cases": [
     {
@@ -344,7 +402,9 @@
       "ro": "muzică|cu versuri",
       "tr": "sözlü|müzik",
       "cs": "hudba|s textem",
-      "sk": "hudba|s textom"
+      "sk": "hudba|s textom",
+      "lt": "muzika|su žodžiais",
+      "fi": "musiikki|sanoilla"
      }
     },
     {
@@ -362,7 +422,9 @@
       "ro": "somnuri|lungi",
       "tr": "uzun|şekerlemeler",
       "cs": "dlouhé|šlofíky",
-      "sk": "dlhé|šlofíky"
+      "sk": "dlhé|šlofíky",
+      "lt": "ilgi|pogulio miegai",
+      "fi": "pitkät|päiväunet"
      }
     },
     {
@@ -380,7 +442,9 @@
       "ro": "a treia|cafea",
       "tr": "üçüncü kahve",
       "cs": "třetí káva",
-      "sk": "tretia káva"
+      "sk": "tretia káva",
+      "lt": "trečia kava",
+      "fi": "kolmas kahvi"
      }
     },
     {
@@ -398,7 +462,9 @@
       "ro": "ronțăit",
       "tr": "atıştırmak",
       "cs": "ujídání",
-      "sk": "maškrtenie"
+      "sk": "maškrtenie",
+      "lt": "užkandžiavimas",
+      "fi": "napostelu"
      }
     }
    ]
@@ -414,7 +480,9 @@
     "ro": "pierdere mare",
     "tr": "büyük sızıntı",
     "cs": "velký únik",
-    "sk": "veľký únik"
+    "sk": "veľký únik",
+    "lt": "didelis nuotėkis",
+    "fi": "iso vuoto"
    },
    "cases": [
     {
@@ -432,7 +500,9 @@
       "ro": "val|de zahăr",
       "tr": "şeker|patlaması",
       "cs": "cukrový|nával",
-      "sk": "cukrový|nával"
+      "sk": "cukrový|nával",
+      "lt": "cukraus|šuolis",
+      "fi": "sokeri-|piikki"
      }
     },
     {
@@ -450,7 +520,9 @@
       "ro": "shopping|online",
       "tr": "online|alışveriş",
       "cs": "online|nákupy",
-      "sk": "online|nákupy"
+      "sk": "online|nákupy",
+      "lt": "apsipirkimas|internetu",
+      "fi": "netti-|shoppailu"
      }
     },
     {
@@ -468,7 +540,9 @@
       "ro": "youtube|pe fundal",
       "tr": "arka planda|youtube",
       "cs": "youtube|na pozadí",
-      "sk": "youtube|v pozadí"
+      "sk": "youtube|v pozadí",
+      "lt": "youtube|fone",
+      "fi": "youtube|taustalla"
      }
     },
     {
@@ -486,7 +560,9 @@
       "ro": "notificări",
       "tr": "bildirimler",
       "cs": "notifikace",
-      "sk": "notifikácie"
+      "sk": "notifikácie",
+      "lt": "pranešimai",
+      "fi": "ilmoitukset"
      }
     }
    ]
@@ -502,7 +578,9 @@
     "ro": "focus pierdut",
     "tr": "odak gitti",
     "cs": "soustředění pryč",
-    "sk": "sústredenie preč"
+    "sk": "sústredenie preč",
+    "lt": "dėmesio nebėra",
+    "fi": "keskittyminen poissa"
    },
    "cases": [
     {
@@ -520,7 +598,9 @@
       "ro": "grupuri|de chat",
       "tr": "grup|sohbetleri",
       "cs": "skupinové|chaty",
-      "sk": "skupinové|chaty"
+      "sk": "skupinové|chaty",
+      "lt": "grupiniai|pokalbiai",
+      "fi": "ryhmächatit"
      }
     },
     {
@@ -538,7 +618,9 @@
       "ro": "„un” meci",
       "tr": "“tek” maç",
       "cs": "„jeden“|zápas",
-      "sk": "„jeden“|zápas"
+      "sk": "„jeden“|zápas",
+      "lt": "„vienos“|rungtynės",
+      "fi": "”yksi”|peli"
      }
     },
     {
@@ -556,7 +638,9 @@
       "ro": "nopți|pierdute",
       "tr": "geç yatmak",
       "cs": "ponocování",
-      "sk": "ponocovanie"
+      "sk": "ponocovanie",
+      "lt": "vėlyvos naktys",
+      "fi": "myöhäiset|illat"
      }
     },
     {
@@ -574,7 +658,9 @@
       "ro": "un serial|la muncă",
       "tr": "çalışırken|dizi",
       "cs": "seriál|při práci",
-      "sk": "seriál|pri práci"
+      "sk": "seriál|pri práci",
+      "lt": "serialas|dirbant",
+      "fi": "sarja|töiden aikana"
      }
     }
    ]
@@ -591,7 +677,9 @@
    "ro": "ucigaș de focus",
    "tr": "odak katili",
    "cs": "zabiják soustředění",
-   "sk": "zabijak sústredenia"
+   "sk": "zabijak sústredenia",
+   "lt": "dėmesio žudikas",
+   "fi": "keskittymisen tappaja"
   },
   "cases": [
    {
@@ -609,7 +697,9 @@
      "ro": "reels|la nesfârșit",
      "tr": "sonsuz reels",
      "cs": "nekonečné|reels",
-     "sk": "nekonečné|reels"
+     "sk": "nekonečné|reels",
+     "lt": "begaliniai|reels",
+     "fi": "loputtomat|reelsit"
     }
    },
    {
@@ -627,7 +717,9 @@
      "ro": "doomscrolling",
      "tr": "doomscrolling",
      "cs": "doomscrolling",
-     "sk": "doomscrolling"
+     "sk": "doomscrolling",
+     "lt": "doomscrolling",
+     "fi": "doomscrollaus"
     }
    },
    {
@@ -645,7 +737,9 @@
      "ro": "aplicații|de pariuri",
      "tr": "bahis|uygulamaları",
      "cs": "sázkové|aplikace",
-     "sk": "stávkové|aplikácie"
+     "sk": "stávkové|aplikácie",
+     "lt": "lažybų|programėlės",
+     "fi": "vedonlyönti-|sovellukset"
     }
    },
    {
@@ -663,7 +757,9 @@
      "ro": "varianta ta|(comentează)",
      "tr": "senin seçimin|(yorum yaz)",
      "cs": "tvoje volba|(komentář)",
-     "sk": "tvoja voľba|(komentár)"
+     "sk": "tvoja voľba|(komentár)",
+     "lt": "tavo variantas|(komentaras)",
+     "fi": "sinun valintasi|(kommentoi)"
     }
    }
   ]

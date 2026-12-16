@@ -14,7 +14,9 @@
   "it": "Esercizi per un corpo equilibrato: gambe, core, viso, schiena",
   "ro": "Exerciții pentru un corp echilibrat: picioare, core, față, spate",
   "pt-BR": "Exercícios para um corpo equilibrado: pernas, core, rosto, costas",
-  "tr": "Dengeli bir vücut için egzersizler: bacak, core, yüz, sırt"
+  "tr": "Dengeli bir vücut için egzersizler: bacak, core, yüz, sırt",
+  "fr": "Exercices pour un corps équilibré : jambes, abdos, visage, dos",
+  "sk": "Cviky pre vyvážené telo: nohy, brucho, tvár, chrbát"
  },
  "legendes": {
   "en": "Train both sides the same way. Save this routine 💪 #calisthenics #posture #mobility #stretching #workout",
@@ -23,7 +25,9 @@
   "it": "Allena entrambi i lati allo stesso modo. Salva la routine 💪 #calisthenics #postura #mobilita #stretching #allenamento",
   "ro": "Antrenează ambele părți la fel. Salvează rutina 💪 #calistenie #postura #mobilitate #stretching #antrenament",
   "pt-BR": "Treina os dois lados do mesmo jeito. Salva essa rotina 💪 #calistenia #postura #mobilidade #alongamento #treino",
-  "tr": "İki tarafı da aynı şekilde çalıştır. Bu rutini kaydet 💪 #kalistenik #duruş #mobilite #esneme #antrenman"
+  "tr": "İki tarafı da aynı şekilde çalıştır. Bu rutini kaydet 💪 #kalistenik #duruş #mobilite #esneme #antrenman",
+  "fr": "Travaille les deux côtés de la même façon. Garde cette routine 💪 #calisthenics #posture #mobilite #etirements #entrainement",
+  "sk": "Trénuj obe strany rovnako. Ulož si túto rutinu 💪 #kalistenika #drzanietela #mobilita #strecing #trening"
  },
  "musique": {
   "titre": "الصوت الأصلي",
@@ -420,6 +424,32 @@
     "pt": "Pelvik\neğim",
     "hh": "Kalça\nyüksekliği\nfarkı",
     "ll": "Bacak\nuzunluğu\nfarkı"
+   },
+   "fr": {
+    "l1": "Exercices pour un",
+    "l2": "corps équilibré",
+    "h1": "Asymétrique",
+    "h2": "Symétrique",
+    "fa": "Visage\nasymétrique",
+    "us": "Épaules\ninégales",
+    "sc": "Courbure\ndu dos",
+    "ua": "Abdos\ninégaux",
+    "pt": "Bascule\ndu bassin",
+    "hh": "Hanches\nà hauteur\ndifférente",
+    "ll": "Jambes\nde longueur\ndifférente"
+   },
+   "sk": {
+    "l1": "Cviky pre",
+    "l2": "vyvážené telo",
+    "h1": "Asymetrické",
+    "h2": "Symetrické",
+    "fa": "Asymetria\ntváre",
+    "us": "Nerovné\nramená",
+    "sc": "Zakrivenie\nchrbtice",
+    "ua": "Nerovné\nbrucho",
+    "pt": "Sklon\npanvy",
+    "hh": "Rozdielna\nvýška\nbokov",
+    "ll": "Rozdielna\ndĺžka\nnôh"
    }
   },
   {
@@ -588,6 +618,20 @@
     "e2": "Arka bacak esnemesi",
     "e3": "Ön bacak esnemesi",
     "e4": "Addüktör esnemesi"
+   },
+   "fr": {
+    "t": "Jambes",
+    "e1": "Étirement des fléchisseurs",
+    "e2": "Étirement des ischios",
+    "e3": "Étirement des quadriceps",
+    "e4": "Étirement des adducteurs"
+   },
+   "sk": {
+    "t": "Nohy",
+    "e1": "Strečing bedrových flexorov",
+    "e2": "Strečing zadných stehien",
+    "e3": "Strečing štvorhlavého svalu",
+    "e4": "Strečing priťahovačov"
    }
   },
   {
@@ -756,6 +800,20 @@
     "e2": "Bacak kaldırma",
     "e3": "Bisiklet crunch",
     "e4": "Rus twist"
+   },
+   "fr": {
+    "t": "Abdos",
+    "e1": "Planche",
+    "e2": "Relevés de jambes",
+    "e3": "Crunchs vélo",
+    "e4": "Russian twist"
+   },
+   "sk": {
+    "t": "Brucho",
+    "e1": "Plank",
+    "e2": "Zdvíhanie nôh",
+    "e3": "Bicyklové skracovačky",
+    "e4": "Ruský twist"
    }
   },
   {
@@ -1139,6 +1197,62 @@
      "voir_tout": "Tümü",
      "calcium": "Kalsiyum"
     }
+   },
+   "fr": {
+    "t1": "SUIS",
+    "t2": "TES REPAS",
+    "nom": "CALYRA",
+    "avec": "AVEC L'APPLI CALYRA",
+    "i1": "PHOTOGRAPHIE\nTON ASSIETTE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "JOURNAL\nDES REPAS",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
+   },
+   "sk": {
+    "t1": "SLEDUJ",
+    "t2": "SVOJE JEDLÁ",
+    "nom": "CALYRA",
+    "avec": "S APLIKÁCIOU CALYRA",
+    "i1": "ODFOŤ SI\nTANIER",
+    "i2": "KALÓRIE\nA MAKRÁ",
+    "i3": "DENNÍK\nJEDÁL",
+    "carte": {
+     "mois": "február 2026",
+     "jours": [
+      "PO",
+      "UT",
+      "ST",
+      "ŠT",
+      "PI",
+      "SO",
+      "NE"
+     ],
+     "calories": "Kalórie",
+     "proteines": "Bielkoviny",
+     "lipides": "Tuky",
+     "glucides": "Sacharidy",
+     "micronutriments": "Mikroživiny",
+     "voir_tout": "Všetko",
+     "calcium": "Vápnik"
+    }
    }
   },
   {
@@ -1307,6 +1421,20 @@
     "e2": "Boyun çevirme\n(sağa sola)",
     "e3": "Yanak esnemesi\n(şişir ve tut)",
     "e4": "Çene esnemesi\n(aç ve tut)"
+   },
+   "fr": {
+    "t": "Visage",
+    "e1": "Étirement du cou\n(vers le haut)",
+    "e2": "Rotation du cou\n(gauche-droite)",
+    "e3": "Étirement des joues\n(gonfler et tenir)",
+    "e4": "Étirement de la mâchoire\n(ouvrir et tenir)"
+   },
+   "sk": {
+    "t": "Tvár",
+    "e1": "Strečing krku\n(nahor)",
+    "e2": "Otáčanie krku\n(do strán)",
+    "e3": "Strečing líc\n(nafúknuť a držať)",
+    "e4": "Strečing čeľuste\n(otvoriť a držať)"
    }
   },
   {
@@ -1475,6 +1603,20 @@
     "e2": "Kedi-inek\n(omurga mobilitesi)",
     "e3": "Torasik rotasyon\n(üst sırt)",
     "e4": "Çapraz kanat kası\nesnemesi"
+   },
+   "fr": {
+    "t": "Dos",
+    "e1": "Posture de l'enfant\n(dorsaux)",
+    "e2": "Chat-vache\n(mobilité du dos)",
+    "e3": "Rotation thoracique\n(haut du dos)",
+    "e4": "Étirement croisé\ndes dorsaux"
+   },
+   "sk": {
+    "t": "Chrbát",
+    "e1": "Pozícia dieťaťa\n(široký chrbtový)",
+    "e2": "Mačka-krava\n(mobilita chrbtice)",
+    "e3": "Hrudná rotácia\n(horný chrbát)",
+    "e4": "Krížový strečing\nchrbtového svalu"
    }
   }
  ]

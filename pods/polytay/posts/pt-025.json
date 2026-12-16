@@ -12,7 +12,8 @@
   "de": "gewohnheiten von mädchen, die belesen klingen, ohne es zu versuchen",
   "sk": "zvyky dievčat, ktoré znejú sčítane bez námahy",
   "sv": "vanor hos tjejer som låter belästa utan att försöka",
-  "hu": "olvasott lányok szokásai, akik erőlködés nélkül tűnnek műveltnek"
+  "hu": "olvasott lányok szokásai, akik erőlködés nélkül tűnnek műveltnek",
+  "sr": "navike devojaka koje zvuče načitano bez truda"
  },
  "legendes": {
   "en": "it's not about reading more, it's about little habits. steal one this week <3 #girlblogger #booktok #wellread #learning #thatgirl",
@@ -26,7 +27,8 @@
   "de": "es geht nicht ums mehr lesen, sondern um kleine gewohnheiten. klau dir diese woche eine <3 #girlblogger #booktok #lesen #lernen #thatgirl",
   "sk": "nejde o to čítať viac, ale o malé zvyky. tento týždeň si jeden ukradni <3 #girlblogger #booktok #citanie #ucenie #thatgirl",
   "sv": "det handlar inte om att läsa mer, utan om små vanor. sno en den här veckan <3 #girlblogger #booktok #läsning #lärande #thatgirl",
-  "hu": "nem arról szól, hogy többet olvass, hanem apró szokásokról. lopj el egyet ezen a héten <3 #girlblogger #booktok #olvasás #tanulás #thatgirl"
+  "hu": "nem arról szól, hogy többet olvass, hanem apró szokásokról. lopj el egyet ezen a héten <3 #girlblogger #booktok #olvasás #tanulás #thatgirl",
+  "sr": "nije stvar u tome da čitaš više, nego u malim navikama. ukradi jednu ove nedelje <3 #girlblogger #booktok #nacitana #ucenje #thatgirl"
  },
  "musique": {
   "titre": "original sound",
@@ -104,6 +106,9 @@
    },
    "hu": {
     "titre": "olvasott lányok\nszokásai, akik\nerőlködés nélkül\ntűnnek műveltnek"
+   },
+   "sr": {
+    "titre": "navike devojaka\nkoje zvuče načitano\nbez truda"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Mindig van nála egy kis könyv. várótermek, vonatok, sorok: itt is, ott is tíz oldal.",
      "Így olvas el évente húsz könyvet anélkül, hogy valaha „időt találna” rá"
+    ]
+   },
+   "sr": {
+    "titre": "1. knjiga u torbi",
+    "paragraphes": [
+     "Uvek nosi malu knjigu. čekaonice, vozovi, redovi: deset strana tu i tamo.",
+     "Tako završi dvadeset knjiga godišnje a da nikad ne „nađe vremena”"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "A könyvesboltban három olyan klasszikus első oldalát olvassa el, amit még nem olvasott. azt veszi meg, amelyik nem engedi el.",
      "Száz nagy könyv kezdetét ismeri, és mindig olyat választ, amit tényleg végigolvas"
     ]
+   },
+   "sr": {
+    "titre": "2. prva strana u knjižari",
+    "paragraphes": [
+     "U knjižari pročita prvu stranu tri klasika koja nije čitala. kupi onaj koji je ne pušta.",
+     "Zna kako počinje sto velikih knjiga, i uvek izabere onu koju će stvarno završiti"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, irodalom, a végén egy kis kvízzel.",
      "Tíz perc, és a nagy nevek többé nem csak nevek"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija svake večeri",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. istorija, filozofija, književnost, sa malim kvizom posle.",
+     "Deset minuta, i velika imena prestaju da budu samo imena"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Minden sétán húsz percet hallgat egy könyvből, amit sosem ülne le elolvasni. történelem, életrajzok, klasszikusok.",
      "Tíz séta, egy könyv. a léptei szó szerint okosabbá teszik"
     ]
+   },
+   "sr": {
+    "titre": "4. audio knjige u šetnji",
+    "paragraphes": [
+     "U svakoj šetnji sluša dvadeset minuta knjige koju nikad ne bi sela da čita. istorija, biografije, klasici.",
+     "Deset šetnji, jedna knjiga. koraci je bukvalno čine pametnijom"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Megtanul három sort, amit szeret, egy versből, egy regényből, egy filozófustól, és pontosan tudja, ki mondta.",
      "Egy jól elhelyezett mondat, és mindenki azt hiszi, mindent olvasott"
     ]
+   },
+   "sr": {
+    "titre": "5. tri citata napamet",
+    "paragraphes": [
+     "Nauči tri rečenice koje voli, iz pesme, romana, od filozofa, i tačno zna ko ih je rekao.",
+     "Jedna rečenica u pravom trenutku, i ljudi misle da je sve pročitala"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

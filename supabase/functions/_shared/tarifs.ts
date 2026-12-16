@@ -39,6 +39,8 @@ export interface TarifContrat {
 
 export const TARIF_COMPTE_MIN = 5;
 export const TARIF_COMPTE_MAX = 20;
+/** 15/12 (Max) : les nouvelles recrues US sont à 30 $ par compte et par semaine (0867) : un tarif valide, pas « à vérifier ». */
+export const TARIF_COMPTE_US = 30;
 
 const MENSUEL = /\b(month|months|monthly|mois|monat|mes|mese)\b|30[- ]?days?/i;
 const PREMIERE = /\b(trial|first|1st|premi[eè]re|warm ?-?up)\b/i;
@@ -129,7 +131,7 @@ export function deduireTarif(jalonsBruts: JalonUpwork[], comptesActifs = 1): Tar
         raison += ` (les autres semaines valent ${[...new Set(autres)].join(", ")} $)`;
       }
     }
-    if (tarif < TARIF_COMPTE_MIN || tarif > TARIF_COMPTE_MAX) {
+    if ((tarif < TARIF_COMPTE_MIN || tarif > TARIF_COMPTE_MAX) && tarif !== TARIF_COMPTE_US) {
       return aVerifier(`${raison} : ${tarif} $ par compte, hors de ${TARIF_COMPTE_MIN} à ${TARIF_COMPTE_MAX} $`, j);
     }
     return { rythme: "hebdo", montant: arrondi(tarif * comptes), comptes, tarif_compte: tarif, periode_jours: 7, courant: vue(j), raison };

@@ -1,0 +1,518 @@
+{
+ "id": "as-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+  "vues": 3762,
+  "publie_le": "2026-10-18",
+  "accroche": "The How To Learn Everything Guide"
+ },
+ "titre": {
+  "en": "The How To Learn Everything Guide",
+  "hu": "Útmutató, hogyan tanulj meg mindent",
+  "sr": "Vodič kako da naučiš sve",
+  "it": "La guida per imparare tutto",
+  "pt-BR": "O guia para aprender tudo",
+  "el": "Ο οδηγός για να μάθεις τα πάντα",
+  "ro": "Ghidul cum să înveți orice"
+ },
+ "legendes": {
+  "en": "#polymath #darkacademia #selflearning #studytokaesthetic #selfimprovement",
+  "hu": "#polihisztor #darkacademia #önképzés #tanulás #önfejlesztés",
+  "sr": "#polimata #darkacademia #samoučenje #učenje #samorazvoj",
+  "it": "#polimata #darkacademia #autoapprendimento #studio #crescitapersonale",
+  "pt-BR": "#polímata #darkacademia #autodidata #estudos #autodesenvolvimento",
+  "el": "#πολυμάθεια #darkacademia #αυτομόρφωση #μάθηση #αυτοβελτίωση",
+  "ro": "#polimat #darkacademia #autodidact #invatare #dezvoltarepersonala"
+ },
+ "musique": {
+  "titre": "Glass Lake Requiem",
+  "url": "https://www.tiktok.com/music/glass-lake-requiem-7696571679534942234"
+ },
+ "notes": "Remake de « The How To Learn Everything Guide » (3,8 k vues), 6 slides : sa couverture (portrait peint, titre blanc Instrument Serif 172 px, « Everything » en italique, effacé par npm run fond ligne par ligne), puis 5 conseils sur son fond noir, gabarit « livre » : titre Instrument Serif 68,6 px au-dessus de son ornement rouge « ·—✳—· » (gardé à sa place), texte Crimson Text 34,8 px justifié dessous (ses minuscules en début de texte gardées). « use Anki or RemNote to use spaced repetition » devient « review them with spaced repetition » (autres applis refusées). La slide d’appli s’ajoute en 5e (après « Teach someone »), sur le fond noir de la slide 4 de « Rabbit Holes For Curious Minds » (tout son texte effacé), avec son ornement repris de sa slide 2, SANS LOGO : Sophia « Ten minutes a day », Artura « Feed your curiosity ».",
+ "images": {
+  "images/source/7697793225964227871/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 1
+  },
+  "images/source/7697793225964227871/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 2
+  },
+  "images/source/7697793225964227871/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 3
+  },
+  "images/source/7697793225964227871/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 4
+  },
+  "images/source/7697793225964227871/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 5
+  },
+  "images/source/7697793225964227871/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7697793225964227871",
+   "slide": 6
+  },
+  "images/source/7656205211509329183/4.jpg": {
+   "source": "sa slide (fond noir de son post « Rabbit Holes For Curious Minds », 20,1 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7656205211509329183",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7697793225964227871/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      205,
+      404,
+      525,
+      150
+     ],
+     [
+      205,
+      560,
+      510,
+      150
+     ],
+     [
+      198,
+      716,
+      700,
+      215
+     ],
+     [
+      205,
+      872,
+      420,
+      150
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 215,
+    "y": 414,
+    "largeur": 820,
+    "approche": -3,
+    "taille": 172,
+    "tailleTitre": 172,
+    "pas": 0.913,
+    "pasTitre": 0.913,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## The How\nTo Learn\n*Everything*\nGuide",
+   "hu": "## Útmutató,\nhogyan\ntanulj meg\n*mindent*",
+   "sr": "## Vodič\nkako da\nnaučiš\n*sve*",
+   "it": "## La guida\nper imparare\n*tutto*",
+   "pt-BR": "## O guia\npara aprender\n*tudo*",
+   "el": "## Ο οδηγός\nγια να μάθεις\n*τα πάντα*",
+   "ro": "## Ghidul\ncum să înveți\n*orice*",
+   "fond": "images/fond/7697793225964227871/1.jpg"
+  },
+  {
+   "image": "images/source/7697793225964227871/2.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     247
+    ],
+    [
+     220,
+     625,
+     650,
+     343
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 617,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Learn what to learn\n===\nthe best place to start in my opinion is by mapping out what you should learn and what you want to focus on. you can't learn everything (despite the cover slide's hook), so you should create a solid and well rounded foundation, and focus deep in an area you enjoy and feel most comfortable in",
+   "hu": "## Tudd, mit tanulj\n===\nszerintem a legjobb kiindulópont, ha feltérképezed, mit kellene megtanulnod, és mire akarsz fókuszálni. mindent nem tanulhatsz meg (a borító ígérete ellenére sem), ezért építs szilárd, sokoldalú alapot, és menj a mélyére egy olyan területnek, amelyet szeretsz, és amelyben a legjobban érzed magad",
+   "sr": "## Nauči šta da učiš\n===\npo mom mišljenju, najbolje je početi tako što ćeš mapirati šta treba da naučiš i na šta želiš da se fokusiraš. ne možeš naučiti sve (uprkos naslovu na naslovnoj slici), zato izgradi čvrst i svestran temelj, a u dubinu idi u oblasti koju voliš i u kojoj se osećaš najprijatnije",
+   "it": "## Impara cosa imparare\n===\nsecondo me il punto di partenza migliore è mappare cosa dovresti imparare e su cosa vuoi concentrarti. non puoi imparare tutto (nonostante il titolo della copertina), quindi costruisci una base solida e completa, e vai in profondità in un ambito che ti piace e in cui ti senti più a tuo agio",
+   "pt-BR": "## Aprenda o que aprender\n===\nna minha opinião, o melhor jeito de começar é mapear o que você deveria aprender e no que quer focar. você não consegue aprender tudo (apesar do título da capa), então crie uma base sólida e bem completa, e aprofunde numa área de que você gosta e em que se sente mais à vontade",
+   "el": "## Μάθε τι να μάθεις\n===\nκατά τη γνώμη μου, το καλύτερο σημείο εκκίνησης είναι να χαρτογραφήσεις τι πρέπει να μάθεις και σε τι θέλεις να εστιάσεις. δεν μπορείς να μάθεις τα πάντα (παρά τον τίτλο του εξωφύλλου), οπότε χτίσε μια γερή και σφαιρική βάση και εμβάθυνε σε έναν τομέα που σου αρέσει και όπου νιώθεις πιο άνετα",
+   "ro": "## Învață ce să înveți\n===\ndupă mine, cel mai bun punct de pornire e să-ți faci o hartă cu ce ar trebui să înveți și pe ce vrei să te concentrezi. nu poți învăța tot (în ciuda titlului de pe copertă), așa că construiește-ți o bază solidă și echilibrată și aprofundează un domeniu care îți place și în care te simți cel mai bine"
+  },
+  {
+   "image": "images/source/7697793225964227871/3.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     247
+    ],
+    [
+     220,
+     625,
+     650,
+     383
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 617,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Test yourself\n===\npulling an answer out of memory is one of the best supported techniques in learning science. rereading/highlighting don't do much, even though they may feel productive. turn the core ideas from what you learn into flashcards and review them with spaced repetition, which will schedule reviews just before you'd forget them.",
+   "hu": "## Kérdezd ki magad\n===\nha emlékezetből hívsz elő egy választ, az a tanulástudomány egyik legjobban alátámasztott módszere. az újraolvasás és a kiemelés nem sokat ér, még ha produktívnak is tűnik. a tanultak fő gondolataiból készíts szókártyákat, és ismételd őket időközönként, így mindig közvetlenül azelőtt veszed elő őket, hogy elfelejtenéd.",
+   "sr": "## Proveri sebe\n===\nizvlačenje odgovora iz pamćenja jedna je od najbolje potvrđenih tehnika u nauci o učenju. ponovno čitanje i podvlačenje ne pomažu mnogo, iako deluju produktivno. pretvori glavne ideje onoga što učiš u kartice i ponavljaj ih u razmacima, tako da ih ponoviš tačno pre nego što bi ih zaboravio.",
+   "it": "## Mettiti alla prova\n===\ntirare fuori una risposta dalla memoria è una delle tecniche più confermate dalla scienza dell’apprendimento. rileggere e sottolineare non servono granché, anche se sembrano produttivi. trasforma le idee chiave di ciò che studi in flashcard e ripassale con la ripetizione dilazionata, che programma i ripassi appena prima che tu le dimentichi.",
+   "pt-BR": "## Teste a si mesmo\n===\npuxar uma resposta da memória é uma das técnicas mais comprovadas pela ciência da aprendizagem. reler e grifar não adiantam muito, mesmo parecendo produtivos. transforme as ideias centrais do que você aprende em flashcards e revise com repetição espaçada, que agenda as revisões logo antes de você esquecer.",
+   "el": "## Εξέτασε τον εαυτό σου\n===\nτο να ανασύρεις μια απάντηση από τη μνήμη είναι από τις πιο τεκμηριωμένες τεχνικές της επιστήμης της μάθησης. το ξαναδιάβασμα και η υπογράμμιση δεν βοηθούν πολύ, ακόμα κι αν μοιάζουν παραγωγικά. κάνε τις βασικές ιδέες αυτού που μαθαίνεις κάρτες και επανάλαβέ τες σε αραιά διαστήματα, ώστε να τις ξαναδείς λίγο πριν τις ξεχάσεις.",
+   "ro": "## Testează-te\n===\nsă scoți un răspuns din memorie e una dintre cele mai bine confirmate tehnici din știința învățării. recititul și subliniatul nu ajută prea mult, chiar dacă par productive. transformă ideile de bază din ce înveți în cartonașe și repetă-le la intervale tot mai mari, chiar înainte să le uiți."
+  },
+  {
+   "image": "images/source/7697793225964227871/4.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     247
+    ],
+    [
+     220,
+     625,
+     650,
+     383
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 617,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Teach someone\n===\nuse the Feynman technique by teaching the idea to someone else or writing it out in plain words for a beginner. I find ELI5 (explain like I'm 5) is a good target to shoot for. If you can explain it such that a kid can understand it, you likely have a good grasp on the fundamentals. Explaining something to someone will also expose the gaps quickly",
+   "hu": "## Tanítsd meg valakinek\n===\nhasználd a Feynman-technikát: tanítsd meg az ötletet valakinek, vagy írd le egyszerű szavakkal egy kezdőnek. szerintem jó cél, ha egy ötévesnek is el tudod magyarázni. ha úgy tudod elmagyarázni, hogy egy gyerek is megértse, valószínűleg jól érted az alapokat. ha elmagyarázol valamit valakinek, a hiányosságaid is gyorsan kiderülnek",
+   "sr": "## Nauči nekog drugog\n===\nkoristi Fajnmanovu tehniku: nauči ideju nekog drugog ili je zapiši jednostavnim rečima za početnika. dobar cilj je da je objasniš kao detetu od pet godina. ako je možeš objasniti tako da je i dete razume, verovatno dobro vladaš osnovama. kad nekome nešto objašnjavaš, brzo ćeš videti i gde su ti rupe",
+   "it": "## Insegnalo a qualcuno\n===\nusa la tecnica Feynman: insegna l’idea a qualcun altro o scrivila con parole semplici per un principiante. trovo che spiegarla come a un bambino di 5 anni sia un buon obiettivo. se riesci a spiegarla in modo che la capisca un bambino, probabilmente hai capito bene le basi. spiegare qualcosa a qualcuno ti mostra anche in fretta le lacune",
+   "pt-BR": "## Ensine alguém\n===\nuse a técnica de Feynman: ensine a ideia para outra pessoa ou escreva com palavras simples para um iniciante. acho que explicar como para uma criança de 5 anos é uma boa meta. se você consegue explicar de um jeito que uma criança entenda, provavelmente domina o básico. explicar algo para alguém também revela rápido as suas lacunas",
+   "el": "## Δίδαξέ το σε κάποιον\n===\nχρησιμοποίησε την τεχνική Φάινμαν: δίδαξε την ιδέα σε κάποιον άλλον ή γράψ’ την με απλά λόγια για έναν αρχάριο. καλός στόχος είναι να την εξηγείς σαν σε παιδί πέντε χρονών. αν μπορείς να την εξηγήσεις έτσι ώστε να την καταλάβει ένα παιδί, μάλλον κατέχεις καλά τα βασικά. όταν εξηγείς κάτι σε κάποιον, βλέπεις γρήγορα και τα κενά σου",
+   "ro": "## Predă cuiva\n===\nfolosește tehnica Feynman: predă ideea altcuiva sau scrie-o în cuvinte simple pentru un începător. un țel bun e s-o explici ca unui copil de 5 ani. dacă o poți explica așa încât s-o înțeleagă un copil, probabil stăpânești bine bazele. când explici ceva cuiva, îți vezi repede și golurile"
+  },
+  {
+   "image": "images/source/7656205211509329183/4.jpg",
+   "efface": [
+    [
+     150,
+     420,
+     800,
+     700
+    ]
+   ],
+   "incruste": [
+    {
+     "image": "images/source/7697793225964227871/2.jpg",
+     "zone": [
+      222,
+      578,
+      165,
+      40
+     ],
+     "vers": [
+      222,
+      578
+     ],
+     "mode": "ecart"
+    }
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 430,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 617,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "## Feed your curiosity\n===\nyou remember what you care about. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "## Tápláld a kíváncsiságod\n===\narra emlékszel, ami érdekel. én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "## Hrani svoju radoznalost\n===\npamtiš ono do čega ti je stalo. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "## Nutri la tua curiosità\n===\nricordi ciò che ti appassiona. io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "## Alimente sua curiosidade\n===\nvocê lembra do que te interessa. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "## Τάισε την περιέργειά σου\n===\nθυμάσαι ό,τι σε ενδιαφέρει. χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "## Hrănește-ți curiozitatea\n===\nîți amintești ce te pasionează. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "## Ten minutes a day\n===\nsmall, regular sessions beat cramming. i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "## Napi tíz perc\n===\na rövid, rendszeres alkalmak többet érnek a magolásnál. én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "## Deset minuta dnevno\n===\nkratke, redovne sesije su bolje od bubanja. ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "## Dieci minuti al giorno\n===\nsessioni brevi e regolari battono lo studio matto. io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "## Dez minutos por dia\n===\nsessões curtas e regulares rendem mais que estudar tudo de uma vez. eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "## Δέκα λεπτά την ημέρα\n===\nλίγο και τακτικά είναι καλύτερο από το διάβασμα της τελευταίας στιγμής. χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "## Zece minute pe zi\n===\nsesiunile scurte și regulate bat tocitul pe ultima sută. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7697793225964227871/5.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     247
+    ],
+    [
+     220,
+     625,
+     650,
+     383
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 617,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Use it or lose it\n===\nuse what you learn as soon as possible. If you learned a new word today, try to sneak it into conversation whenever possible, even if it's slightly out of place. That will make the definition stick. build the new project, solve those types of problems, have a conversation in a new language, etc. knowledge you've used sticks better.",
+   "hu": "## Használd, vagy elveszíted\n===\nhasználd, amit tanulsz, amilyen hamar csak lehet. ha ma tanultál egy új szót, csempészd be a beszélgetésbe, amikor csak tudod, még ha kicsit oda nem illő is. így megragad a jelentése. építsd meg az új projektet, oldj meg ilyen típusú feladatokat, beszélgess az új nyelven, stb. a használt tudás jobban megmarad.",
+   "sr": "## Koristi ili gubiš\n===\nkoristi ono što naučiš što pre možeš. ako si danas naučio novu reč, ubaci je u razgovor kad god možeš, čak i ako malo štrči. tako će ti značenje ostati u glavi. napravi novi projekat, rešavaj takve zadatke, pričaj na novom jeziku, itd. znanje koje koristiš bolje se pamti.",
+   "it": "## Usalo o lo perdi\n===\nusa ciò che impari il prima possibile. se oggi hai imparato una parola nuova, infilala in una conversazione appena puoi, anche se è un po’ fuori luogo. così il significato ti resterà in testa. costruisci il nuovo progetto, risolvi quel tipo di problemi, fai una conversazione in una nuova lingua, ecc. la conoscenza che usi resta meglio.",
+   "pt-BR": "## Use ou perca\n===\nuse o que você aprende o quanto antes. se aprendeu uma palavra nova hoje, encaixe numa conversa sempre que puder, mesmo que fique um pouco fora de lugar. assim o significado gruda. construa o projeto novo, resolva esse tipo de problema, converse num idioma novo, etc. o conhecimento que você usa fica melhor.",
+   "el": "## Χρησιμοποίησέ το ή χάσ’ το\n===\nχρησιμοποίησε ό,τι μαθαίνεις όσο πιο γρήγορα γίνεται. αν έμαθες σήμερα μια καινούργια λέξη, βάλ’ τη σε μια κουβέντα όποτε μπορείς, ακόμα κι αν ταιριάζει λίγο στραβά. έτσι θα σου μείνει η σημασία της. φτιάξε το νέο πρότζεκτ, λύσε τέτοια προβλήματα, κάνε μια κουβέντα σε μια νέα γλώσσα κ.λπ. η γνώση που χρησιμοποιείς μένει καλύτερα.",
+   "ro": "## Folosește-l sau îl pierzi\n===\nfolosește ce înveți cât mai repede. dacă azi ai învățat un cuvânt nou, strecoară-l într-o conversație ori de câte ori poți, chiar dacă e puțin nelalocul lui. așa îți rămâne sensul în minte. construiește proiectul nou, rezolvă astfel de probleme, poartă o conversație într-o limbă nouă etc. cunoștințele pe care le folosești rămân mai bine."
+  },
+  {
+   "image": "images/source/7697793225964227871/6.jpg",
+   "efface": [
+    [
+     220,
+     330,
+     650,
+     247
+    ],
+    [
+     220,
+     625,
+     650,
+     303
+    ]
+   ],
+   "bloc": {
+    "x": 232,
+    "y": 330,
+    "bas": 545,
+    "largeur": 619,
+    "taille": 68.6,
+    "tailleTitre": 68.6,
+    "pas": 1.312,
+    "pasTitre": 1.312,
+    "para": 0,
+    "ancre": "bas",
+    "couleur": "rgb(242,242,243)",
+    "couleurTitre": "rgb(242,242,243)",
+    "police": "livre",
+    "titrePolice": "serif",
+    "justifie": true,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "bloc2": {
+    "x": 232,
+    "y": 666,
+    "largeur": 617,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(217,217,217)",
+    "couleurTitre": "rgb(217,217,217)",
+    "police": "livre",
+    "justifie": true,
+    "justifieMax": 3,
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "## Maintain your hardware\n===\naerobic exercise raises BDNF (Brain-derived neurotrophic factor) and is linked to better memory. Sleep is the most important and it's where your memories get consolidated. Eat well and stay hydrated — you don't need a special diet for the brain.",
+   "hu": "## Tartsd karban a hardvert\n===\naz aerob mozgás növeli a BDNF (agyi eredetű neurotrofikus faktor) szintjét, és jobb memóriával jár együtt. az alvás a legfontosabb, ilyenkor rögzülnek az emlékeid. étkezz jól és igyál eleget — nincs szükséged különleges diétára az agyad kedvéért.",
+   "sr": "## Održavaj svoj hardver\n===\naerobno vežbanje podiže BDNF (moždani neurotrofni faktor) i povezano je s boljim pamćenjem. san je najvažniji, tada se tvoja sećanja učvršćuju. hrani se dobro i pij dovoljno vode — ne treba ti posebna dijeta za mozak.",
+   "it": "## Cura il tuo hardware\n===\nl’esercizio aerobico aumenta il BDNF (fattore neurotrofico derivato dal cervello) ed è legato a una memoria migliore. il sonno è la cosa più importante: è lì che i ricordi si consolidano. mangia bene e bevi a sufficienza — non ti serve una dieta speciale per il cervello.",
+   "pt-BR": "## Cuide do seu hardware\n===\nexercício aeróbico aumenta o BDNF (fator neurotrófico derivado do cérebro) e está ligado a uma memória melhor. o sono é o mais importante: é nele que suas memórias se consolidam. coma bem e beba água — você não precisa de uma dieta especial para o cérebro.",
+   "el": "## Φρόντισε το υλικό σου\n===\nη αερόβια άσκηση αυξάνει τον BDNF (νευροτροφικό παράγοντα εγκεφαλικής προέλευσης) και συνδέεται με καλύτερη μνήμη. ο ύπνος είναι το πιο σημαντικό: τότε σταθεροποιούνται οι αναμνήσεις σου. τρώγε σωστά και πίνε νερό — δεν χρειάζεσαι ειδική δίαιτα για τον εγκέφαλο.",
+   "ro": "## Îngrijește-ți hardware-ul\n===\nexercițiile aerobice cresc BDNF (factorul neurotrofic derivat din creier) și sunt legate de o memorie mai bună. somnul e cel mai important: atunci ți se consolidează amintirile. mănâncă bine și hidratează-te — nu ai nevoie de o dietă specială pentru creier."
+  }
+ ]
+}

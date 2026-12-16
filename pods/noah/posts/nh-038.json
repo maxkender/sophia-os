@@ -1,0 +1,558 @@
+{
+ "id": "nh-038",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+  "vues": 11900,
+  "publie_le": "2026-10-19",
+  "accroche": "5 habits to fix your fried brain (neuroscience approved)"
+ },
+ "titre": {
+  "en": "5 habits to fix your fried brain (neuroscience approved)",
+  "hu": "5 szokás, ami rendbe hozza a kisült agyad (az idegtudomány szerint)",
+  "sr": "5 navika koje popravljaju tvoj spržen mozak (potvrđeno neuronaukom)",
+  "it": "5 abitudini per sistemare il tuo cervello fritto (validato dalla scienza)",
+  "ro": "5 obiceiuri care îți repară creierul prăjit (aprobat de neuroștiință)",
+  "pt-BR": "5 hábitos pra consertar seu cérebro fritado (aprovado pela neurociência)",
+  "tr": "yanmış beynini toparlayan 5 alışkanlık (nörobilim onaylı)"
+ },
+ "legendes": {
+  "en": "your brain isn't broken, it's tired. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az agyad nem romlott el, csak fáradt. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "mozak ti nije pokvaren, samo je umoran. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "il tuo cervello non è rotto, è stanco. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "creierul tău nu e stricat, e obosit. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "seu cérebro não está quebrado, está cansado. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "beynin bozuk değil, yorgun. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7697592502438873878"
+ },
+ "images": {
+  "images/source/7698448914667654413/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+   "slide": 1
+  },
+  "images/source/7698448914667654413/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+   "slide": 2
+  },
+  "images/source/7698448914667654413/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+   "slide": 3
+  },
+  "images/source/7698448914667654413/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+   "slide": 4
+  },
+  "images/source/7698448914667654413/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+   "slide": 5
+  },
+  "images/source/7698448914667654413/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7698448914667654413",
+   "slide": 6
+  },
+  "images/banque/tableau-homme-lit-livre.jpg": {
+   "source": "banque",
+   "banque": "2062d331-d8bc-4de1-bb85-ed24da999431"
+  },
+  "images/banque/homme-cafe-contrejour.jpg": {
+   "source": "banque",
+   "banque": "90fb2acb-110e-4f81-a5c2-2649f706583f"
+  },
+  "images/banque/tableau-vieil-homme-livre.jpg": {
+   "source": "banque",
+   "banque": "0bd5dc51-55d6-4328-8dfe-0ac180066e48"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 habits to fix your fried brain » (11,9 k vues, 19/10). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme endormi sur son livre, un tableau), slide 2 (un homme et son café à contre-jour), slide 4 (un vieil homme qui lit, un tableau) ; ses mains au tour de potier (slide 3) et les deux cyclistes au loin (slide 6) gardés. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7698448914667654413/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      584
+     ],
+     "src": "images/banque/tableau-homme-lit-livre.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1026,
+      500,
+      74
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 habits to fix your\n_fried brain_",
+    "p": "(neuroscience approved)"
+   },
+   "hu": {
+    "t": "5 szokás, ami rendbe hozza\na _kisült agyad_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "5 navika koje popravljaju\ntvoj _spržen mozak_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 abitudini per sistemare\nil tuo _cervello fritto_",
+    "p": "(validato dalla scienza)"
+   },
+   "ro": {
+    "t": "5 obiceiuri care îți repară\n_creierul prăjit_",
+    "p": "(aprobat de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos pra consertar\nseu _cérebro fritado_",
+    "p": "(aprovado pela neurociência)"
+   },
+   "tr": {
+    "t": "_yanmış beynini_ toparlayan\n5 alışkanlık",
+    "p": "(nörobilim onaylı)"
+   }
+  },
+  {
+   "image": "images/source/7698448914667654413/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      540,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      596,
+      488,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-cafe-contrejour.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. start the day _without a screen_",
+    "s": "30 minutes of nothing but light, water and _your own thoughts_",
+    "c": "your brain sets its pace for the day _in that first hour_"
+   },
+   "hu": {
+    "t": "1. kezdd a napot _képernyő nélkül_",
+    "s": "30 perc csak fény, víz és _a saját gondolataid_",
+    "c": "az agyad _az első órában_ állítja be a nap tempóját"
+   },
+   "sr": {
+    "t": "1. počni dan _bez ekrana_",
+    "s": "30 minuta samo svetla, vode i _tvojih misli_",
+    "c": "mozak u _tom prvom satu_ određuje ritam celog dana"
+   },
+   "it": {
+    "t": "1. inizia la giornata _senza schermi_",
+    "s": "30 minuti solo di luce, acqua e _i tuoi pensieri_",
+    "c": "il cervello decide il ritmo della giornata _nella prima ora_"
+   },
+   "ro": {
+    "t": "1. începe ziua _fără ecran_",
+    "s": "30 de minute doar lumină, apă și _gândurile tale_",
+    "c": "creierul își stabilește ritmul zilei _în prima oră_"
+   },
+   "pt-BR": {
+    "t": "1. comece o dia _sem tela_",
+    "s": "30 minutos só de luz, água e _seus próprios pensamentos_",
+    "c": "seu cérebro define o ritmo do dia _nessa primeira hora_"
+   },
+   "tr": {
+    "t": "1. güne _ekransız_ başla",
+    "s": "30 dakika sadece ışık, su ve _kendi düşüncelerin_",
+    "c": "beynin günün temposunu _o ilk saatte_ belirler"
+   }
+  },
+  {
+   "image": "images/source/7698448914667654413/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      592,
+      488,
+      450,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. do _one boring thing_ a day",
+    "s": "wash the dishes, fold laundry, walk with no headphones. _no input at all_",
+    "c": "boredom is how your brain _resets its baseline_"
+   },
+   "hu": {
+    "t": "2. csinálj _napi egy unalmas dolgot_",
+    "s": "mosogass, hajtogass ruhát, sétálj fülhallgató nélkül. _semmi inger_",
+    "c": "az unalom az, amivel az agyad _visszaáll alapra_"
+   },
+   "sr": {
+    "t": "2. radi _jednu dosadnu stvar_ dnevno",
+    "s": "operi sudove, složi veš, prošetaj bez slušalica. _nikakav sadržaj_",
+    "c": "dosada je način na koji mozak _resetuje svoju osnovu_"
+   },
+   "it": {
+    "t": "2. fai _una cosa noiosa_ al giorno",
+    "s": "lava i piatti, piega il bucato, cammina senza cuffie. _zero stimoli_",
+    "c": "la noia è il modo in cui il cervello _si resetta_"
+   },
+   "ro": {
+    "t": "2. fă _un lucru plictisitor_ pe zi",
+    "s": "spală vasele, împăturește rufele, plimbă-te fără căști. _niciun stimul_",
+    "c": "plictiseala e felul în care creierul _se resetează_"
+   },
+   "pt-BR": {
+    "t": "2. faça _uma coisa chata_ por dia",
+    "s": "lave a louça, dobre a roupa, caminhe sem fone. _nenhum estímulo_",
+    "c": "o tédio é o jeito do seu cérebro _voltar ao normal_"
+   },
+   "tr": {
+    "t": "2. günde _sıkıcı bir şey_ yap",
+    "s": "bulaşığı yıka, çamaşırı katla, kulaklıksız yürü. _hiçbir uyaran yok_",
+    "c": "can sıkıntısı, beyninin _kendini sıfırlama_ yoludur"
+   }
+  },
+  {
+   "image": "images/source/7698448914667654413/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      440,
+      250
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      250
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      602
+     ],
+     "src": "images/banque/tableau-vieil-homme-livre.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. read _on paper_ before bed",
+    "s": "10 pages, phone in another room",
+    "c": "paper doesn't refresh, so your brain can finally _slow down_"
+   },
+   "hu": {
+    "t": "3. olvass _papírról_ lefekvés előtt",
+    "s": "10 oldal, a telefon egy másik szobában",
+    "c": "a papír nem frissül, így az agyad végre _lelassulhat_"
+   },
+   "sr": {
+    "t": "3. čitaj _sa papira_ pre spavanja",
+    "s": "10 strana, telefon u drugoj sobi",
+    "c": "papir se ne osvežava, pa mozak konačno može _da uspori_"
+   },
+   "it": {
+    "t": "3. leggi _su carta_ prima di dormire",
+    "s": "10 pagine, telefono in un'altra stanza",
+    "c": "la carta non si aggiorna, così il cervello può finalmente _rallentare_"
+   },
+   "ro": {
+    "t": "3. citește _pe hârtie_ înainte de somn",
+    "s": "10 pagini, telefonul în altă cameră",
+    "c": "hârtia nu se reîmprospătează, așa că creierul poate în sfârșit _să încetinească_"
+   },
+   "pt-BR": {
+    "t": "3. leia _no papel_ antes de dormir",
+    "s": "10 páginas, celular em outro cômodo",
+    "c": "o papel não atualiza, então seu cérebro finalmente consegue _desacelerar_"
+   },
+   "tr": {
+    "t": "3. yatmadan önce _kâğıttan_ oku",
+    "s": "10 sayfa, telefon başka bir odada",
+    "c": "kâğıt yenilenmez, böylece beynin sonunda _yavaşlayabilir_"
+   }
+  },
+  {
+   "image": "images/source/7698448914667654413/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      488,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      488,
+      520,
+      640
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. cut your screen time _in half_",
+    "s": "your brain adapts to whatever you feed it most, and it _adapts back_ just as fast",
+    "c": "half of my old scroll time is now one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and my brain _feels like mine again_"
+   },
+   "hu": {
+    "t": "4. felezd meg a _képernyőidődet_",
+    "s": "az agyad ahhoz alkalmazkodik, amivel a legtöbbet eteted, és ugyanilyen gyorsan _vissza is áll_",
+    "c": "a régi görgetésem helyén most napi egy rövid lecke van a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és az agyam _újra a sajátomnak érződik_"
+   },
+   "sr": {
+    "t": "4. prepolovi _vreme pred ekranom_",
+    "s": "mozak se prilagođava onome čime ga najviše hraniš, i jednako brzo _se vraća_",
+    "c": "pola mog starog skrolovanja sada je jedna kratka lekcija dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i mozak mi je _opet moj_"
+   },
+   "it": {
+    "t": "4. dimezza il _tempo davanti allo schermo_",
+    "s": "il cervello si adatta a ciò di cui lo nutri di più, e _torna indietro_ altrettanto in fretta",
+    "c": "metà del mio vecchio scroll ora è una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e il mio cervello _è di nuovo mio_"
+   },
+   "ro": {
+    "t": "4. taie-ți _timpul pe ecran_ la jumătate",
+    "s": "creierul se adaptează la ce-i dai cel mai mult și _revine_ la fel de repede",
+    "c": "jumătate din vechiul meu scroll e acum o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și creierul meu _e iar al meu_"
+   },
+   "pt-BR": {
+    "t": "4. corte seu tempo de tela _pela metade_",
+    "s": "seu cérebro se adapta ao que você mais dá pra ele, e _volta ao normal_ tão rápido quanto",
+    "c": "metade do meu antigo scroll agora é uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e meu cérebro _parece meu de novo_"
+   },
+   "tr": {
+    "t": "4. ekran süreni _yarıya düşür_",
+    "s": "beynin, onu en çok neyle beslersen ona uyum sağlar ve aynı hızla _eski hâline döner_",
+    "c": "eskiden kaydırmaya giden zamanımın yarısı artık Sophia uygulamasında günde bir kısa ders: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve beynim _yeniden benimmiş gibi_"
+   }
+  },
+  {
+   "image": "images/source/7698448914667654413/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      300
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. get _sunlight_ every morning",
+    "s": "10 minutes outside sets your sleep, mood and focus for _the whole day_",
+    "c": "a fried brain is usually _a tired one_"
+   },
+   "hu": {
+    "t": "5. menj ki _napfényre_ minden reggel",
+    "s": "10 perc a szabadban beállítja az alvásodat, a hangulatodat és a fókuszodat _az egész napra_",
+    "c": "a kisült agy általában _fáradt agy_"
+   },
+   "sr": {
+    "t": "5. izađi na _sunce_ svako jutro",
+    "s": "10 minuta napolju podešava san, raspoloženje i fokus _za ceo dan_",
+    "c": "spržen mozak je obično _umoran mozak_"
+   },
+   "it": {
+    "t": "5. prendi _luce del sole_ ogni mattina",
+    "s": "10 minuti fuori regolano sonno, umore e concentrazione _per tutta la giornata_",
+    "c": "un cervello fritto di solito è _un cervello stanco_"
+   },
+   "ro": {
+    "t": "5. ieși la _soare_ în fiecare dimineață",
+    "s": "10 minute afară îți setează somnul, starea și concentrarea _pentru toată ziua_",
+    "c": "un creier prăjit e de obicei _un creier obosit_"
+   },
+   "pt-BR": {
+    "t": "5. pegue _sol_ toda manhã",
+    "s": "10 minutos lá fora regulam seu sono, humor e foco _pelo dia inteiro_",
+    "c": "um cérebro fritado geralmente é _um cérebro cansado_"
+   },
+   "tr": {
+    "t": "5. her sabah _güneş ışığı_ al",
+    "s": "dışarıda 10 dakika; uykunu, ruh hâlini ve odağını _bütün gün için_ ayarlar",
+    "c": "yanmış bir beyin genelde _yorgun bir beyindir_"
+   }
+  }
+ ]
+}

@@ -233,7 +233,11 @@ export function AdminReglagesPage() {
   const majClassement = (patch: Partial<Reglages["classement_comptes"]>) =>
     maj({ classement_comptes: { ...reglages.classement_comptes, ...patch } });
   const majModeles = (modeles: ModeleNudge[]) => maj({ nudges: { modeles } });
-  const cleaningSchema = schemaCleaning(reglages.nettoyage.provider_principal);
+  const kontextActif = reglages.nettoyage.kontext_rapide !== false;
+  const cleaningSchema = schemaCleaning(reglages.nettoyage.provider_principal, kontextActif);
+  // Le réglage `nettoyage` porte aussi d'autres clés (images obligatoires, Kontext) : on les garde.
+  const majNettoyage = (patch: Partial<Reglages["nettoyage"]>) =>
+    maj({ nettoyage: { ...reglages.nettoyage, ...patch } });
 
   return (
     <div className="space-y-4">
@@ -269,6 +273,20 @@ export function AdminReglagesPage() {
         <CardContent className="space-y-5">
           <SchemaPipeline action={cleaningSchema} />
 
+          <label className="flex items-start gap-2 text-sm">
+            <input
+              type="checkbox"
+              className="mt-1"
+              checked={kontextActif}
+              onChange={(e) => majNettoyage({ kontext_rapide: e.target.checked })}
+              data-testid="nettoyage-kontext"
+            />
+            <span>
+              <span className="font-medium">{t("reglages.nettoyageKontext")}</span>
+              <span className="mt-0.5 block text-xs text-muted-foreground">{t("reglages.nettoyageKontextAide")}</span>
+            </span>
+          </label>
+
           <section className="space-y-3">
             <h3 className="text-sm font-medium">{t("reglages.nettoyageOrdre")}</h3>
             <p className="text-xs text-muted-foreground">{t("reglages.nettoyageAide")}</p>
@@ -279,7 +297,7 @@ export function AdminReglagesPage() {
                   name="nettoyage-provider"
                   className="mt-1"
                   checked={reglages.nettoyage.provider_principal === "fal"}
-                  onChange={() => maj({ nettoyage: { provider_principal: "fal" } })}
+                  onChange={() => majNettoyage({ provider_principal: "fal" })}
                 />
                 <span>
                   <span className="font-medium">{t("reglages.nettoyageFalPremier")}</span>
@@ -294,7 +312,7 @@ export function AdminReglagesPage() {
                   name="nettoyage-provider"
                   className="mt-1"
                   checked={reglages.nettoyage.provider_principal === "replicate"}
-                  onChange={() => maj({ nettoyage: { provider_principal: "replicate" } })}
+                  onChange={() => majNettoyage({ provider_principal: "replicate" })}
                 />
                 <span>
                   <span className="font-medium">{t("reglages.nettoyageReplicatePremier")}</span>

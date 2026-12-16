@@ -1,0 +1,537 @@
+{
+ "id": "aw-050",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7666567720191675681",
+  "vues": 49300,
+  "publie_le": "2026-07-25",
+  "accroche": "foods that bloat you differently depending on when you eat them"
+ },
+ "titre": {
+  "en": "foods that feel different depending on when you eat them",
+  "fr": "des aliments qui passent différemment selon l'heure où tu les manges",
+  "de": "lebensmittel, die sich je nach uhrzeit anders anfühlen",
+  "it": "alimenti che si sentono diversi a seconda di quando li mangi",
+  "hu": "ételek, amik másképp hatnak attól függően, mikor eszed őket",
+  "ro": "alimente care se simt diferit în funcție de ora la care le mănânci",
+  "el": "τροφές που σε επηρεάζουν διαφορετικά ανάλογα με την ώρα"
+ },
+ "legendes": {
+  "en": "how food affects your bloating based on timing :3 #guthealth #debloat #wellness #healthyhabits #fyp",
+  "fr": "comment l'heure change ce que ton ventre ressent :3 #guthealth #debloat #wellness #healthyhabits #fyp",
+  "de": "wie die uhrzeit deinen bauch beeinflusst :3 #guthealth #debloat #wellness #healthyhabits #fyp",
+  "it": "come l'orario cambia la tua pancia :3 #guthealth #debloat #wellness #healthyhabits #fyp",
+  "hu": "hogyan hat az időzítés a hasadra :3 #guthealth #debloat #wellness #healthyhabits #fyp",
+  "ro": "cum îți schimbă ora burta :3 #guthealth #debloat #wellness #healthyhabits #fyp",
+  "el": "πώς η ώρα αλλάζει την κοιλιά σου :3 #guthealth #debloat #wellness #healthyhabits #fyp"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « how food affects your bloating based on timing » (49,3 k, 25/07, 1er de la liste ce jour ; couverture « foods that bloat you differently depending on when you eat them », 7 slides). Repris au format des notes d'Emma : desserts sucrés le soir, beaucoup de fibres avant de dormir, dîner lourd, FODMAP (ail, oignon, légumineuses), boissons gazeuses ; son point « dairy » (enzymes plus actives le jour) écarté, faute de preuve ; une assiette du soir plus légère devient la slide Calyra en 5e (V31). Titre adouci (« feel different ») : pas de promesse. Faits vérifiés : Poggiogalle et al., Metabolism 2018 (tolérance au glucose plus basse le soir) ; Rao et al., Am J Physiol 2001 (motricité colique réduite la nuit) ; Fujiwara et al., Am J Gastroenterol 2005 (dîner tardif et reflux) ; Monash University (FODMAP fermentés par le microbiote) ; gaz carbonique des boissons gazeuses. Photos : banque de l'OS, sans célébrité, ni visage, ni marque, jamais utilisées dans le label.",
+ "banque": {
+  "images/banque/x0-couv-a.jpg": "01808c3a-2026-4df2-8a5c-3ecd7d66d1cd",
+  "images/banque/x0-couv-b.jpg": "0404fe7b-74c6-4de2-a4b2-8320a26fff12",
+  "images/banque/x0-dessert.jpg": "3083903f-460e-4158-a1a2-7f5d60a37b51",
+  "images/banque/x0-avoine.jpg": "282b4c63-a4cd-4a78-83b5-566979de9ff5",
+  "images/banque/x0-diner.jpg": "8123ae59-b226-42dd-8902-069c6be5fb6d",
+  "images/banque/repas-50.jpg": "41800364-e997-4fd9-bf60-6ed8f9cea40e",
+  "images/banque/x0-ail.jpg": "339a0f7c-3972-4457-8eba-fd263a262091",
+  "images/banque/x0-verre.jpg": "082acb14-e6f0-48a0-a94e-162dd26941c2"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/x0-couv-a.jpg",
+    "images/banque/x0-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "foods that feel different depending on when you eat them",
+    "note": "(timing matters)"
+   },
+   "fr": {
+    "titre": "des aliments qui passent différemment selon l'heure où tu les manges",
+    "note": "(l'heure compte)"
+   },
+   "de": {
+    "titre": "lebensmittel, die sich je nach uhrzeit anders anfühlen",
+    "note": "(timing zählt)"
+   },
+   "it": {
+    "titre": "alimenti che si sentono diversi a seconda di quando li mangi",
+    "note": "(l'orario conta)"
+   },
+   "hu": {
+    "titre": "ételek, amik másképp hatnak attól függően, mikor eszed őket",
+    "note": "(az időzítés számít)"
+   },
+   "ro": {
+    "titre": "alimente care se simt diferit în funcție de ora la care le mănânci",
+    "note": "(ora contează)"
+   },
+   "el": {
+    "titre": "τροφές που σε επηρεάζουν διαφορετικά ανάλογα με την ώρα",
+    "note": "(η ώρα μετράει)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x0-dessert.jpg",
+   "en": {
+    "titre": "1. sugary desserts _late at night_",
+    "intro": "same treat, different time",
+    "paragraphes": [
+     "your body handles sugar less smoothly in the evening _than earlier in the day_",
+     "have it _after lunch instead_"
+    ],
+    "chute": "sweet treat, _better timing_"
+   },
+   "fr": {
+    "titre": "1. les desserts sucrés _tard le soir_",
+    "intro": "même douceur, autre heure",
+    "paragraphes": [
+     "ton corps gère le sucre moins bien le soir _que plus tôt dans la journée_",
+     "garde-le _pour après le déjeuner_"
+    ],
+    "chute": "petite douceur, _meilleure heure_"
+   },
+   "de": {
+    "titre": "1. süße desserts _spät am abend_",
+    "intro": "gleiche süßigkeit, andere uhrzeit",
+    "paragraphes": [
+     "dein körper verarbeitet zucker abends weniger gut _als früher am tag_",
+     "lieber _nach dem mittagessen_"
+    ],
+    "chute": "süßes, _besseres timing_"
+   },
+   "it": {
+    "titre": "1. dolci zuccherati _a tarda sera_",
+    "intro": "stesso dolce, orario diverso",
+    "paragraphes": [
+     "il corpo gestisce lo zucchero peggio la sera _che durante il giorno_",
+     "meglio _dopo pranzo_"
+    ],
+    "chute": "dolcetto, _orario migliore_"
+   },
+   "hu": {
+    "titre": "1. édes desszert _késő este_",
+    "intro": "ugyanaz a finomság, más időpont",
+    "paragraphes": [
+     "a tested este kevésbé jól kezeli a cukrot, _mint napközben_",
+     "edd inkább _ebéd után_"
+    ],
+    "chute": "édesség, _jobb időzítés_"
+   },
+   "ro": {
+    "titre": "1. deserturi dulci _seara târziu_",
+    "intro": "același desert, altă oră",
+    "paragraphes": [
+     "corpul procesează zahărul mai greu seara _decât mai devreme în zi_",
+     "mănâncă-l _după prânz_"
+    ],
+    "chute": "desert dulce, _oră mai bună_"
+   },
+   "el": {
+    "titre": "1. γλυκά _αργά το βράδυ_",
+    "intro": "ίδιο γλυκό, άλλη ώρα",
+    "paragraphes": [
+     "το σώμα διαχειρίζεται τη ζάχαρη λιγότερο καλά το βράδυ _απ' ό,τι νωρίτερα_",
+     "φάε το _μετά το μεσημεριανό_"
+    ],
+    "chute": "γλυκό, _καλύτερη ώρα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x0-avoine.jpg",
+   "en": {
+    "titre": "2. lots of fiber _right before bed_",
+    "intro": "great in the morning, heavy at night",
+    "paragraphes": [
+     "your gut moves more slowly while you sleep, _so a big fiber load sits longer_",
+     "spread your fiber _across the day_"
+    ],
+    "chute": "fiber early, _sleep easy_"
+   },
+   "fr": {
+    "titre": "2. plein de fibres _juste avant de dormir_",
+    "intro": "top le matin, lourd le soir",
+    "paragraphes": [
+     "ton intestin ralentit pendant le sommeil, _alors une grosse dose de fibres stagne_",
+     "répartis tes fibres _sur la journée_"
+    ],
+    "chute": "fibres tôt, _nuit tranquille_"
+   },
+   "de": {
+    "titre": "2. viele ballaststoffe _vor dem schlafen_",
+    "intro": "morgens super, abends schwer",
+    "paragraphes": [
+     "dein darm arbeitet im schlaf langsamer, _also bleiben viele ballaststoffe länger liegen_",
+     "verteil sie _über den tag_"
+    ],
+    "chute": "früh ballaststoffe, _ruhige nacht_"
+   },
+   "it": {
+    "titre": "2. tante fibre _prima di dormire_",
+    "intro": "ottime la mattina, pesanti la sera",
+    "paragraphes": [
+     "l'intestino rallenta mentre dormi, _quindi tante fibre restano lì più a lungo_",
+     "distribuiscile _durante il giorno_"
+    ],
+    "chute": "fibre presto, _notte tranquilla_"
+   },
+   "hu": {
+    "titre": "2. sok rost _közvetlenül lefekvés előtt_",
+    "intro": "reggel szuper, este nehéz",
+    "paragraphes": [
+     "alvás közben lassabban dolgozik a beled, _így a sok rost tovább marad bent_",
+     "oszd el _a nap folyamán_"
+    ],
+    "chute": "rost korán, _nyugodt éjszaka_"
+   },
+   "ro": {
+    "titre": "2. multe fibre _chiar înainte de somn_",
+    "intro": "super dimineața, grele seara",
+    "paragraphes": [
+     "intestinul lucrează mai lent în somn, _așa că multe fibre stau mai mult_",
+     "împarte-le _pe parcursul zilei_"
+    ],
+    "chute": "fibre devreme, _somn liniștit_"
+   },
+   "el": {
+    "titre": "2. πολλές φυτικές ίνες _πριν τον ύπνο_",
+    "intro": "τέλειες το πρωί, βαριές το βράδυ",
+    "paragraphes": [
+     "το έντερο κινείται πιο αργά στον ύπνο, _οπότε πολλές ίνες μένουν περισσότερο_",
+     "μοίρασέ τες _μέσα στη μέρα_"
+    ],
+    "chute": "ίνες νωρίς, _ήσυχος ύπνος_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x0-diner.jpg",
+   "en": {
+    "titre": "3. a heavy dinner _close to bedtime_",
+    "intro": "big plate, then straight to bed",
+    "paragraphes": [
+     "lying down soon after a big meal can bring _reflux and that full feeling_",
+     "leave 2 to 3 hours _before lying down_"
+    ],
+    "chute": "eat, wait, _then rest_"
+   },
+   "fr": {
+    "titre": "3. un dîner lourd _juste avant le lit_",
+    "intro": "grosse assiette, puis direct au lit",
+    "paragraphes": [
+     "s'allonger juste après un gros repas peut donner _des remontées acides et ce ventre trop plein_",
+     "laisse 2 à 3 h _avant de t'allonger_"
+    ],
+    "chute": "mange, attends, _puis repose-toi_"
+   },
+   "de": {
+    "titre": "3. schweres abendessen _vorm schlafen_",
+    "intro": "großer teller, dann direkt ins bett",
+    "paragraphes": [
+     "sich nach einem großen essen hinzulegen kann _sodbrennen und völlegefühl_ bringen",
+     "lass 2 bis 3 stunden _bis zum hinlegen_"
+    ],
+    "chute": "essen, warten, _dann ruhen_"
+   },
+   "it": {
+    "titre": "3. una cena pesante _prima di dormire_",
+    "intro": "piatto grande, poi subito a letto",
+    "paragraphes": [
+     "sdraiarsi subito dopo un pasto abbondante può dare _reflusso e quel senso di pienezza_",
+     "aspetta 2 o 3 ore _prima di sdraiarti_"
+    ],
+    "chute": "mangia, aspetta, _poi riposa_"
+   },
+   "hu": {
+    "titre": "3. nehéz vacsora _lefekvés előtt_",
+    "intro": "nagy tányér, aztán egyből ágy",
+    "paragraphes": [
+     "ha egy nagy étkezés után rögtön lefekszel, az _reflukszot és teltségérzetet_ okozhat",
+     "várj 2-3 órát _lefekvés előtt_"
+    ],
+    "chute": "egyél, várj, _aztán pihenj_"
+   },
+   "ro": {
+    "titre": "3. o cină grea _aproape de culcare_",
+    "intro": "farfurie mare, apoi direct în pat",
+    "paragraphes": [
+     "să te întinzi imediat după o masă mare poate aduce _reflux și senzația de prea plin_",
+     "lasă 2-3 ore _până te întinzi_"
+    ],
+    "chute": "mănâncă, așteaptă, _apoi odihnește-te_"
+   },
+   "el": {
+    "titre": "3. βαρύ δείπνο _λίγο πριν τον ύπνο_",
+    "intro": "μεγάλο πιάτο, μετά κατευθείαν κρεβάτι",
+    "paragraphes": [
+     "αν ξαπλώσεις αμέσως μετά από μεγάλο γεύμα μπορεί να νιώσεις _παλινδρόμηση και βάρος_",
+     "άφησε 2-3 ώρες _πριν ξαπλώσεις_"
+    ],
+    "chute": "φάε, περίμενε, _μετά ξεκουράσου_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-50.jpg",
+   "en": {
+    "titre": "4. a _lighter_ evening plate",
+    "intro": "rice, chicken, broccoli",
+    "paragraphes": [
+     "a normal-sized plate at night feels so much _easier on my stomach_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. une assiette du soir _plus légère_",
+    "intro": "riz, poulet, brocoli",
+    "paragraphes": [
+     "une assiette de taille normale le soir passe _tellement mieux_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. ein _leichterer_ teller am abend",
+    "intro": "reis, hähnchen, brokkoli",
+    "paragraphes": [
+     "ein normal großer teller am abend ist _viel angenehmer für meinen magen_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. un piatto serale _più leggero_",
+    "intro": "riso, pollo, broccoli",
+    "paragraphes": [
+     "un piatto di misura normale la sera è _molto più leggero per lo stomaco_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. _könnyebb_ esti tányér",
+    "intro": "rizs, csirke, brokkoli",
+    "paragraphes": [
+     "egy normál méretű esti tányér _sokkal kíméletesebb a gyomromnak_",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. o farfurie de seară _mai ușoară_",
+    "intro": "orez, pui, broccoli",
+    "paragraphes": [
+     "o porție normală seara e _mult mai blândă cu stomacul meu_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. ένα _πιο ελαφρύ_ βραδινό πιάτο",
+    "intro": "ρύζι, κοτόπουλο, μπρόκολο",
+    "paragraphes": [
+     "ένα κανονικό πιάτο το βράδυ είναι _πολύ πιο ήπιο για το στομάχι μου_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x0-ail.jpg",
+   "en": {
+    "titre": "5. onion, garlic and _beans_",
+    "intro": "high FODMAP foods",
+    "paragraphes": [
+     "your gut bacteria ferment them and _make gas_, whatever the time",
+     "if evenings are worse for you, _have them at lunch_"
+    ],
+    "chute": "same food, _better slot_"
+   },
+   "fr": {
+    "titre": "5. oignon, ail et _légumineuses_",
+    "intro": "des aliments riches en FODMAP",
+    "paragraphes": [
+     "les bactéries de ton intestin les fermentent et _font des gaz_, peu importe l'heure",
+     "si c'est pire le soir, _garde-les pour midi_"
+    ],
+    "chute": "même aliment, _meilleure heure_"
+   },
+   "de": {
+    "titre": "5. zwiebeln, knoblauch, _bohnen_",
+    "intro": "lebensmittel mit viel FODMAP",
+    "paragraphes": [
+     "deine darmbakterien vergären sie und _bilden gase_, egal zu welcher zeit",
+     "wenn es abends schlimmer ist, _iss sie mittags_"
+    ],
+    "chute": "gleiches essen, _bessere zeit_"
+   },
+   "it": {
+    "titre": "5. cipolla, aglio e _legumi_",
+    "intro": "alimenti ricchi di FODMAP",
+    "paragraphes": [
+     "i batteri dell'intestino li fermentano e _producono gas_, a qualsiasi ora",
+     "se la sera va peggio, _tienili per pranzo_"
+    ],
+    "chute": "stesso cibo, _orario migliore_"
+   },
+   "hu": {
+    "titre": "5. hagyma, fokhagyma, _bab_",
+    "intro": "magas FODMAP-tartalmú ételek",
+    "paragraphes": [
+     "a bélbaktériumok erjesztik őket, és _gáz keletkezik_, bármikor eszed",
+     "ha este rosszabb, _edd őket ebédre_"
+    ],
+    "chute": "ugyanaz az étel, _jobb időpont_"
+   },
+   "ro": {
+    "titre": "5. ceapă, usturoi și _fasole_",
+    "intro": "alimente bogate în FODMAP",
+    "paragraphes": [
+     "bacteriile intestinale le fermentează și _produc gaze_, indiferent de oră",
+     "dacă seara e mai rău, _păstrează-le pentru prânz_"
+    ],
+    "chute": "aceeași mâncare, _oră mai bună_"
+   },
+   "el": {
+    "titre": "5. κρεμμύδι, σκόρδο, _όσπρια_",
+    "intro": "τροφές πλούσιες σε FODMAP",
+    "paragraphes": [
+     "τα βακτήρια του εντέρου τα ζυμώνουν και _παράγουν αέρια_, όποια ώρα κι αν είναι",
+     "αν το βράδυ είναι χειρότερα, _φάε τα το μεσημέρι_"
+    ],
+    "chute": "ίδιο φαγητό, _καλύτερη ώρα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x0-verre.jpg",
+   "en": {
+    "titre": "6. fizzy drinks _before bed_",
+    "intro": "sparkling water included",
+    "paragraphes": [
+     "the bubbles are gas, _and it has to go somewhere_",
+     "still water _in the evening_"
+    ],
+    "chute": "still water, _calm belly_"
+   },
+   "fr": {
+    "titre": "6. les boissons gazeuses _avant le lit_",
+    "intro": "l'eau pétillante aussi",
+    "paragraphes": [
+     "les bulles, c'est du gaz, _et il doit bien sortir quelque part_",
+     "de l'eau plate _le soir_"
+    ],
+    "chute": "eau plate, _ventre calme_"
+   },
+   "de": {
+    "titre": "6. sprudel _vor dem schlafen_",
+    "intro": "mineralwasser mit kohlensäure auch",
+    "paragraphes": [
+     "die bläschen sind gas, _und das muss irgendwo hin_",
+     "stilles wasser _am abend_"
+    ],
+    "chute": "stilles wasser, _ruhiger bauch_"
+   },
+   "it": {
+    "titre": "6. bibite gassate _prima di dormire_",
+    "intro": "anche l'acqua frizzante",
+    "paragraphes": [
+     "le bollicine sono gas, _e da qualche parte devono uscire_",
+     "acqua naturale _la sera_"
+    ],
+    "chute": "acqua naturale, _pancia calma_"
+   },
+   "hu": {
+    "titre": "6. szénsavas italok _lefekvés előtt_",
+    "intro": "a szódavíz is",
+    "paragraphes": [
+     "a buborék gáz, _és valahol ki kell jönnie_",
+     "szénsavmentes víz _este_"
+    ],
+    "chute": "sima víz, _nyugodt has_"
+   },
+   "ro": {
+    "titre": "6. băuturi carbogazoase _înainte de somn_",
+    "intro": "inclusiv apa minerală",
+    "paragraphes": [
+     "bulele sunt gaz, _și trebuie să iasă pe undeva_",
+     "apă plată _seara_"
+    ],
+    "chute": "apă plată, _burtă calmă_"
+   },
+   "el": {
+    "titre": "6. ανθρακούχα _πριν τον ύπνο_",
+    "intro": "και το ανθρακούχο νερό",
+    "paragraphes": [
+     "οι φυσαλίδες είναι αέριο, _και κάπου πρέπει να βγει_",
+     "σκέτο νερό _το βράδυ_"
+    ],
+    "chute": "σκέτο νερό, _ήρεμη κοιλιά_"
+   }
+  }
+ ]
+}

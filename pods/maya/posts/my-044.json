@@ -1,0 +1,369 @@
+{
+ "id": "my-044",
+ "format": "photos",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7699846107769097494",
+  "vues": 5300,
+  "publie_le": "2026-10-23",
+  "accroche": "Oui oui ça doit être ça tqt"
+ },
+ "titre": {
+  "fr": "ma semaine type quand je veux des résultats à la salle",
+  "en": "my typical week when I want results at the gym",
+  "sr": "moja tipična nedelja kad želim rezultate u teretani",
+  "hu": "a tipikus hetem, amikor eredményeket akarok a teremben",
+  "it": "la mia settimana tipo quando voglio risultati in palestra",
+  "ro": "săptămâna mea tipică când vreau rezultate la sală",
+  "de": "meine typische Woche, wenn ich Ergebnisse im Gym will"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta semaine 🫶 #seancefessier #conseilsmuscu #gymgirl",
+  "en": "save it for your week 🫶 #gymgirl #gymtips #fitness",
+  "sr": "sačuvaj za svoju nedelju 🫶 #gymgirl #saveti #fitnes",
+  "hu": "mentsd el a hetedre 🫶 #gymgirl #edzestippek #fitnesz",
+  "it": "salvalo per la tua settimana 🫶 #gymgirl #consiglipalestra #fitness",
+  "ro": "salvează pentru săptămâna ta 🫶 #gymgirl #sfaturisala #fitness",
+  "de": "speicher es dir für deine Woche 🫶 #gymgirl #fitnesstipps #fitness"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (16/12) de son post prouvé du 23/10 (5,3 k vues, un journal en photos : séance, repas, pas, eau, appli de calories), dans la boîte des posts à refaire (palier 5 k) : son format (photos plein cadre au texte natif de TikTok), notre semaine type (séances, protéines, marche, eau, sommeil, régularité), nos photos neuves (Seedream, sans personne, marque ni texte lisible), la slide Calyra au milieu à la place de sa capture d’appli (carte et phrase neuves, sur une photo de repas). Aucun pas, aucune calorie. 7 langues traduites à la main.",
+ "images": {
+  "images/photos/journal-salle.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, an empty modern gym with warm light, a black bench and a rack of black dumbbells, cinematic, equipment plain and unbranded, nobody in the picture. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/journal-barre.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, close-up of a barbell with plain black rubber plates with no markings resting on a gym floor, moody light, nobody in the picture. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "gravure du disque floutée (16/12)"
+  },
+  "images/photos/journal-repas.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, overhead photo of a plate with grilled chicken, rice and sliced avocado on a wooden table, warm light, plain white plate, nothing written. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/journal-marche.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, overhead photo of white sneakers walking on an autumn city sidewalk with fallen leaves, only the feet visible, nothing written. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/journal-eau.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a plain transparent water bottle with no label on a gym bench next to a folded grey towel, soft light, nobody in the picture. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/journal-table.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, empty wooden table seen from above with warm soft light and a single folded plain linen napkin, nothing else on it, nothing written. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/journal-sommeil.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a cozy bed with beige linen sheets and a plain book on the nightstand, soft morning light, nobody in the picture. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "images/photos/journal-cahier.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a plain black notebook with a pen lying on a dark gym bench next to a plain water bottle, moody warm light, nothing written on the notebook. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "aucune"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/journal-salle.jpg",
+   "texte_y": 300,
+   "fr": {
+    "texte": "ma semaine type quand je veux des résultats à la salle :"
+   },
+   "en": {
+    "texte": "my typical week when I want results at the gym:"
+   },
+   "sr": {
+    "texte": "moja tipična nedelja kad želim rezultate u teretani:"
+   },
+   "hu": {
+    "texte": "a tipikus hetem, amikor eredményeket akarok a teremben:"
+   },
+   "it": {
+    "texte": "la mia settimana tipo quando voglio risultati in palestra:"
+   },
+   "ro": {
+    "texte": "săptămâna mea tipică când vreau rezultate la sală:"
+   },
+   "de": {
+    "texte": "meine typische Woche, wenn ich Ergebnisse im Gym will:"
+   }
+  },
+  {
+   "type": "photo",
+   "image": "images/photos/journal-barre.jpg",
+   "texte_y": 300,
+   "fr": {
+    "texte": "3 à 4 séances de muscu, toujours les mêmes exercices"
+   },
+   "en": {
+    "texte": "3 to 4 strength sessions, the same exercises"
+   },
+   "sr": {
+    "texte": "3 do 4 treninga snage, iste vežbe"
+   },
+   "hu": {
+    "texte": "heti 3-4 erősítő edzés, ugyanazok a gyakorlatok"
+   },
+   "it": {
+    "texte": "3-4 allenamenti di forza, sempre gli stessi esercizi"
+   },
+   "ro": {
+    "texte": "3-4 antrenamente de forță, aceleași exerciții"
+   },
+   "de": {
+    "texte": "3 bis 4 Krafteinheiten, immer dieselben Übungen"
+   }
+  },
+  {
+   "type": "photo",
+   "image": "images/photos/journal-repas.jpg",
+   "texte_y": 300,
+   "fr": {
+    "texte": "des protéines à chaque repas"
+   },
+   "en": {
+    "texte": "protein at every meal"
+   },
+   "sr": {
+    "texte": "proteini u svakom obroku"
+   },
+   "hu": {
+    "texte": "fehérje minden étkezésnél"
+   },
+   "it": {
+    "texte": "proteine a ogni pasto"
+   },
+   "ro": {
+    "texte": "proteine la fiecare masă"
+   },
+   "de": {
+    "texte": "Protein zu jeder Mahlzeit"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fond": "images/photos/journal-table.jpg",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Le petit plus qui m’aide : je prends mes repas en photo sur **l’appli Calyra** et je vois mes protéines et mes macros d’un coup d’œil.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "The little extra that helps me: I snap my meals on **the Calyra app** and see my protein and macros at a glance.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Mali dodatak koji mi pomaže: slikam obroke u **aplikaciji Calyra** i na prvi pogled vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A kis plusz, ami segít: lefotózom az étkezéseimet a **Calyra alkalmazásban**, és egy pillantással látom a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Il piccolo extra che mi aiuta: fotografo i pasti con l’**app Calyra** e vedo proteine e macro a colpo d’occhio.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Micul plus care mă ajută: îmi fotografiez mesele în **aplicația Calyra** și îmi văd dintr-o privire proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Das kleine Extra, das mir hilft: Ich fotografiere meine Mahlzeiten in der **Calyra-App** und sehe Protein und Makros auf einen Blick.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "photo",
+   "image": "images/photos/journal-marche.jpg",
+   "texte_y": 300,
+   "fr": {
+    "texte": "de la marche tous les jours"
+   },
+   "en": {
+    "texte": "walking every day"
+   },
+   "sr": {
+    "texte": "hodanje svaki dan"
+   },
+   "hu": {
+    "texte": "séta minden nap"
+   },
+   "it": {
+    "texte": "camminare ogni giorno"
+   },
+   "ro": {
+    "texte": "mers pe jos în fiecare zi"
+   },
+   "de": {
+    "texte": "jeden Tag zu Fuß unterwegs"
+   }
+  },
+  {
+   "type": "photo",
+   "image": "images/photos/journal-eau.jpg",
+   "texte_y": 300,
+   "fr": {
+    "texte": "beaucoup d’eau"
+   },
+   "en": {
+    "texte": "plenty of water"
+   },
+   "sr": {
+    "texte": "puno vode"
+   },
+   "hu": {
+    "texte": "sok víz"
+   },
+   "it": {
+    "texte": "tanta acqua"
+   },
+   "ro": {
+    "texte": "multă apă"
+   },
+   "de": {
+    "texte": "viel Wasser"
+   }
+  },
+  {
+   "type": "photo",
+   "image": "images/photos/journal-sommeil.jpg",
+   "texte_y": 300,
+   "fr": {
+    "texte": "un sommeil correct"
+   },
+   "en": {
+    "texte": "decent sleep"
+   },
+   "sr": {
+    "texte": "dovoljno sna"
+   },
+   "hu": {
+    "texte": "elég alvás"
+   },
+   "it": {
+    "texte": "un sonno decente"
+   },
+   "ro": {
+    "texte": "somn suficient"
+   },
+   "de": {
+    "texte": "ausreichend Schlaf"
+   }
+  },
+  {
+   "type": "photo",
+   "image": "images/photos/journal-cahier.jpg",
+   "texte_y": 1650,
+   "fr": {
+    "texte": "et surtout, de la régularité"
+   },
+   "en": {
+    "texte": "and above all, consistency"
+   },
+   "sr": {
+    "texte": "i pre svega, doslednost"
+   },
+   "hu": {
+    "texte": "és mindenekelőtt következetesség"
+   },
+   "it": {
+    "texte": "e soprattutto costanza"
+   },
+   "ro": {
+    "texte": "și mai ales constanță"
+   },
+   "de": {
+    "texte": "und vor allem Beständigkeit"
+   }
+  }
+ ]
+}

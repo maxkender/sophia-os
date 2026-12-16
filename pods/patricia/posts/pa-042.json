@@ -1,0 +1,1006 @@
+{
+ "id": "pa-042",
+ "format": "remake",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+  "vues": 37400,
+  "publie_le": "2026-10-21",
+  "accroche": "My top core exercises that ACTUALLY build my abs"
+ },
+ "titre": {
+  "fr": "Mes meilleurs exos de gainage qui dessinent VRAIMENT mes abdos",
+  "en": "My top core exercises that ACTUALLY build my abs",
+  "hu": "A legjobb törzsgyakorlataim, amik TÉNYLEG kihozzák a hasizmaimat",
+  "sr": "Moje najbolje vežbe za trup koje STVARNO grade trbušnjake",
+  "it": "I miei esercizi per il core che costruiscono DAVVERO gli addominali",
+  "ro": "Exercițiile mele de trunchi care CHIAR îmi construiesc abdomenul",
+  "pt-BR": "Meus melhores exercícios de core que REALMENTE constroem meu abdômen"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance abdos\n\n#abdos #gainage #muscu #gymgirl #pourtoi",
+  "en": "save for your next ab day\n\n#absworkout #abs #girlswholift #gymgirl #gymtok",
+  "hu": "mentsd el a következő hasedzésedre\n\n#hasizom #hasedzés #edzőterem #gymgirl #fyp",
+  "sr": "sačuvaj za sledeći trening stomaka\n\n#trbušnjaci #trening #teretana #gymgirl #fyp",
+  "it": "salvalo per il prossimo allenamento addominali\n\n#addominali #core #palestra #gymgirl #perte",
+  "ro": "salvează-l pentru următorul antrenament de abdomen\n\n#abdomen #abdominale #sala #gymgirl #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de abdômen\n\n#abdomen #abdominal #academia #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "Gong Bass",
+  "url": "https://www.tiktok.com/music/gong-bass-7666839333111793673"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « My top core exercises that ACTUALLY build my abs » (37 k vues, 3,6 % d’enregistrements, 21/10/2026). SANS IA : ses 6 premières slides au pixel près ; ses textes blancs de la couverture retirés par retouche FSR (npm run fond), ses étiquettes blanches et ses textes sur fond noir ou blanc effacés (`uni`) et réécrits dans les 7 langues (TikTok Sans comme le texte de TikTok, Albert Sans OFL pour ses légendes anatomiques) ; ses illustrations d’exercices et ses torses léopard gardés. Sa 7e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 4e, au milieu, sur fond noir comme ses pages : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7699134761545092366/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+   "slide": 1
+  },
+  "images/source/7699134761545092366/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+   "slide": 2
+  },
+  "images/source/7699134761545092366/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+   "slide": 3
+  },
+  "images/source/7699134761545092366/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+   "slide": 4
+  },
+  "images/source/7699134761545092366/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+   "slide": 5
+  },
+  "images/source/7699134761545092366/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7699134761545092366",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699134761545092366/1.jpg",
+   "retouche": "images/retouche/7699134761545092366/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      270,
+      530,
+      148,
+      56
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      558,
+      690,
+      74,
+      36
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      232,
+      774,
+      90,
+      44
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      170,
+      988,
+      104,
+      36
+     ],
+     "seuil": 215,
+     "dilate": 5
+    },
+    {
+     "zone": [
+      170,
+      1138,
+      790,
+      146
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "zones": [
+    {
+     "id": "u",
+     "type": "couverture",
+     "box": [
+      221,
+      532,
+      290,
+      50
+     ],
+     "taille": 33
+    },
+    {
+     "id": "l",
+     "type": "couverture",
+     "box": [
+      480,
+      686,
+      230,
+      46
+     ],
+     "taille": 32
+    },
+    {
+     "id": "d",
+     "type": "couverture",
+     "box": [
+      150,
+      772,
+      260,
+      46
+     ],
+     "taille": 32
+    },
+    {
+     "id": "o",
+     "type": "couverture",
+     "box": [
+      110,
+      982,
+      230,
+      46
+     ],
+     "taille": 32
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      110,
+      1130,
+      860,
+      160
+     ],
+     "taille": 60,
+     "pas": 1.23
+    }
+   ],
+   "fr": {
+    "u": "Haut",
+    "l": "Dorsaux",
+    "d": "Profonds",
+    "o": "Bas",
+    "q": "Mes meilleurs exos de gainage qui dessinent VRAIMENT mes abdos"
+   },
+   "en": {
+    "u": "Upper",
+    "l": "Lats",
+    "d": "Deep",
+    "o": "Lower",
+    "q": "My top core exercises that\nACTUALLY build my abs"
+   },
+   "hu": {
+    "u": "Felső",
+    "l": "Hát",
+    "d": "Mély",
+    "o": "Alsó",
+    "q": "A legjobb törzsgyakorlataim, amik TÉNYLEG kihozzák a hasizmaimat"
+   },
+   "sr": {
+    "u": "Gornji",
+    "l": "Leđni",
+    "d": "Duboki",
+    "o": "Donji",
+    "q": "Moje najbolje vežbe za trup koje STVARNO grade trbušnjake"
+   },
+   "it": {
+    "u": "Alti",
+    "l": "Dorsali",
+    "d": "Profondi",
+    "o": "Bassi",
+    "q": "I miei esercizi per il core che costruiscono DAVVERO gli addominali"
+   },
+   "ro": {
+    "u": "Superior",
+    "l": "Dorsali",
+    "d": "Profunzi",
+    "o": "Inferior",
+    "q": "Exercițiile mele de trunchi care CHIAR îmi construiesc abdomenul"
+   },
+   "pt-BR": {
+    "u": "Superior",
+    "l": "Dorsais",
+    "d": "Profundo",
+    "o": "Inferior",
+    "q": "Meus melhores exercícios de core que REALMENTE constroem meu abdômen"
+   }
+  },
+  {
+   "image": "images/source/7699134761545092366/2.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      148,
+      1132,
+      782,
+      128
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "e0",
+     "type": "masque",
+     "box": [
+      220,
+      446,
+      204,
+      108
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      120,
+      440,
+      330,
+      100
+     ],
+     "taille": 36,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.12,
+     "couleur": "#111111",
+     "align": "centre",
+     "efface": "aucun"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      110,
+      1160,
+      860,
+      84
+     ],
+     "taille": 60,
+     "police": "gras",
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      44,
+      30
+     ]
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      150,
+      1327,
+      780,
+      473
+     ],
+     "taille": 50,
+     "police": "gras",
+     "pas": 1.2,
+     "espace": -0.01,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "g0": "Grand droit\nde l'abdomen",
+    "n": "Sit-ups déclinés lestés",
+    "b": "super étirement, mais NE te précipite PAS sur les reps et maîtrise la technique pour ne pas le sentir dans le bas du dos"
+   },
+   "en": {
+    "g0": "Rectus\nAbdominis",
+    "n": "Decline weighted sit ups",
+    "b": "great stretch just DON'T rush\nthrough reps and get the form\ndown so you don't feel it in\nyour lower back"
+   },
+   "hu": {
+    "g0": "Egyenes\nhasizom",
+    "n": "Döntött felülés súllyal",
+    "b": "jó nyújtás, csak NE kapkodd el az ismétléseket, és tanuld meg a helyes formát, hogy ne a derekadban érezd"
+   },
+   "sr": {
+    "g0": "Pravi\ntrbušni",
+    "n": "Trbušnjaci s tegom na kosini",
+    "b": "odlično istezanje, samo NE žuri kroz ponavljanja i savladaj tehniku da ga ne osećaš u donjem delu leđa"
+   },
+   "it": {
+    "g0": "Retto\naddominale",
+    "n": "Sit-up in declino con peso",
+    "b": "ottimo allungamento, solo NON avere fretta con le ripetizioni e cura la tecnica, così non lo senti nella bassa schiena"
+   },
+   "ro": {
+    "g0": "Drept\nabdominal",
+    "n": "Abdomene declinate cu disc",
+    "b": "întindere super, doar NU te grăbi cu repetările și învață forma corectă ca să nu-l simți în zona lombară"
+   },
+   "pt-BR": {
+    "g0": "Reto\nabdominal",
+    "n": "Abdominal declinado com peso",
+    "b": "ótimo alongamento, só NÃO tenha pressa nas repetições e acerte a execução pra não sentir na lombar"
+   }
+  },
+  {
+   "image": "images/source/7699134761545092366/3.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      415,
+      1104,
+      249,
+      120
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "e0",
+     "type": "masque",
+     "box": [
+      560,
+      428,
+      425,
+      142
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      566,
+      426,
+      500,
+      148
+     ],
+     "taille": 36,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.12,
+     "couleur": "#111111",
+     "align": "gauche",
+     "efface": "aucun"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      110,
+      1128,
+      860,
+      84
+     ],
+     "taille": 60,
+     "police": "gras",
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      44,
+      30
+     ]
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      150,
+      1279,
+      780,
+      521
+     ],
+     "taille": 50,
+     "police": "gras",
+     "pas": 1.2,
+     "espace": -0.01,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "g0": "• Transverse de l'abdomen\n• Grand droit\n• Obliques",
+    "n": "Gainage",
+    "b": "peut aider à renforcer ta sangle et améliorer ta posture, ce qui rend ta taille plus dessinée et ton ventre plus plat"
+   },
+   "en": {
+    "g0": "• Transverse Abdominis\n• Rectus Abdominis\n• Obliques",
+    "n": "Plank",
+    "b": "can help tighten your core\nand improve posture,\nwhich makes your waist\nlook more defined and\nyour stomach flatter"
+   },
+   "hu": {
+    "g0": "• Haránt hasizom\n• Egyenes hasizom\n• Ferde hasizmok",
+    "n": "Plank",
+    "b": "segít feszesebbé tenni a törzsed és javítja a tartásod, így a derekad kidolgozottabb, a hasad laposabb lesz"
+   },
+   "sr": {
+    "g0": "• Poprečni trbušni\n• Pravi trbušni\n• Kosi trbušni",
+    "n": "Plank",
+    "b": "može da učvrsti tvoj trup i popravi držanje, pa struk izgleda izraženije, a stomak ravnije"
+   },
+   "it": {
+    "g0": "• Trasverso dell'addome\n• Retto addominale\n• Obliqui",
+    "n": "Plank",
+    "b": "può aiutarti a rassodare il core e migliorare la postura, così il punto vita sembra più definito e la pancia più piatta"
+   },
+   "ro": {
+    "g0": "• Transvers abdominal\n• Drept abdominal\n• Oblici",
+    "n": "Planșă",
+    "b": "te poate ajuta să-ți întărești trunchiul și să-ți îmbunătățești postura, așa că talia arată mai definită și abdomenul mai plat"
+   },
+   "pt-BR": {
+    "g0": "• Transverso do abdômen\n• Reto abdominal\n• Oblíquos",
+    "n": "Prancha",
+    "b": "pode ajudar a firmar o core e melhorar a postura, o que deixa sua cintura mais definida e a barriga mais chapada"
+   }
+  },
+  {
+   "fond": "#000000",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699134761545092366/4.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      313,
+      1114,
+      454,
+      122
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "e0",
+     "type": "masque",
+     "box": [
+      402,
+      494,
+      102,
+      80
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      280,
+      492,
+      226,
+      90
+     ],
+     "taille": 36,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.12,
+     "couleur": "#111111",
+     "align": "centre",
+     "efface": "aucun"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      110,
+      1139,
+      860,
+      84
+     ],
+     "taille": 60,
+     "police": "gras",
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      44,
+      30
+     ]
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      150,
+      1306,
+      780,
+      494
+     ],
+     "taille": 50,
+     "police": "gras",
+     "pas": 1.2,
+     "espace": -0.01,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "g0": "Tout le\ntronc",
+    "n": "Dragon flies",
+    "b": "Une tension de dingue sur tout le tronc et ça calme TOUT LE MONDE"
+   },
+   "en": {
+    "g0": "Entire\nCore",
+    "n": "Dragon flies",
+    "b": "Insane tension on entire core\nand these humble\nEVERYONE"
+   },
+   "hu": {
+    "g0": "Teljes\ntörzs",
+    "n": "Dragon flies",
+    "b": "Brutális feszülés az egész törzsön, és ez MINDENKIT helyre tesz"
+   },
+   "sr": {
+    "g0": "Ceo\ntrup",
+    "n": "Dragon flies",
+    "b": "Ludo opterećenje na celom trupu i ovo spusti SVAKOGA na zemlju"
+   },
+   "it": {
+    "g0": "Tutto il\ncore",
+    "n": "Dragon flies",
+    "b": "Tensione assurda su tutto il core e mettono in difficoltà TUTTI"
+   },
+   "ro": {
+    "g0": "Tot\ntrunchiul",
+    "n": "Dragon flies",
+    "b": "Tensiune nebună pe tot trunchiul și îi pun la punct pe TOȚI"
+   },
+   "pt-BR": {
+    "g0": "Core\ninteiro",
+    "n": "Dragon flies",
+    "b": "Tensão absurda no core inteiro e isso humilha TODO MUNDO"
+   }
+  },
+  {
+   "image": "images/source/7699134761545092366/5.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      226,
+      1228,
+      628,
+      115
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "e0",
+     "type": "masque",
+     "box": [
+      430,
+      838,
+      222,
+      40
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      410,
+      832,
+      266,
+      50
+     ],
+     "taille": 39,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.12,
+     "couleur": "#111111",
+     "align": "centre",
+     "efface": "aucun"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      110,
+      1249,
+      860,
+      84
+     ],
+     "taille": 60,
+     "police": "gras",
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      44,
+      30
+     ]
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      150,
+      1390,
+      780,
+      410
+     ],
+     "taille": 50,
+     "police": "gras",
+     "pas": 1.2,
+     "espace": -0.01,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "g0": "Tout le tronc",
+    "n": "Relevés de jambes suspendu",
+    "b": "Je le sens surtout dans le bas des abdos\nBonus : le faire sans les coudes et toucher la barre avec les pieds"
+   },
+   "en": {
+    "g0": "Entire Core",
+    "n": "Hanging Leg Raises",
+    "b": "Mainly feel this in my\nlower abs\nBonus doing it without your\nelbows and touching feet to\nbar"
+   },
+   "hu": {
+    "g0": "Teljes törzs",
+    "n": "Függő lábemelés",
+    "b": "Főleg az alsó hasamban érzem\nBónusz: könyök nélkül csinálni, és a lábbal megérinteni a rudat"
+   },
+   "sr": {
+    "g0": "Ceo trup",
+    "n": "Podizanje nogu u visu",
+    "b": "Najviše ga osećam u donjem delu stomaka\nBonus: radi ga bez laktova i dodirni šipku stopalima"
+   },
+   "it": {
+    "g0": "Tutto il core",
+    "n": "Leg raise in sospensione",
+    "b": "Lo sento soprattutto negli addominali bassi\nBonus: farlo senza gomiti e toccare la sbarra con i piedi"
+   },
+   "ro": {
+    "g0": "Tot trunchiul",
+    "n": "Ridicări de picioare atârnat",
+    "b": "Îl simt mai ales în abdomenul inferior\nBonus: fă-l fără coate și atinge bara cu picioarele"
+   },
+   "pt-BR": {
+    "g0": "Core inteiro",
+    "n": "Elevação de pernas suspensa",
+    "b": "Sinto mais no abdômen inferior\nBônus: fazer sem apoiar os cotovelos e encostar os pés na barra"
+   }
+  },
+  {
+   "image": "images/source/7699134761545092366/6.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      125,
+      1108,
+      829,
+      117
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "e0",
+     "type": "masque",
+     "box": [
+      518,
+      712,
+      226,
+      42
+     ],
+     "efface": "uni"
+    },
+    {
+     "id": "g0",
+     "type": "texte",
+     "box": [
+      480,
+      706,
+      300,
+      54
+     ],
+     "taille": 38,
+     "police": "albert",
+     "espace": 0,
+     "pas": 1.12,
+     "couleur": "#111111",
+     "align": "centre",
+     "efface": "aucun"
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      110,
+      1130,
+      860,
+      84
+     ],
+     "taille": 60,
+     "police": "gras",
+     "couleur": "#111111",
+     "efface": "aucun",
+     "pastille": "#FFFFFF",
+     "pastille_marge": [
+      44,
+      30
+     ]
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      150,
+      1275,
+      780,
+      525
+     ],
+     "taille": 50,
+     "police": "gras",
+     "pas": 1.2,
+     "espace": -0.01,
+     "couleur": "#FFFFFF",
+     "efface": "uni",
+     "valign": "haut"
+    }
+   ],
+   "fr": {
+    "g0": "Tout le tronc",
+    "n": "Crunchs poulieee (mon fav)",
+    "b": "facile d'augmenter la charge\nun des meilleurs pour vraiment faire pousser les abdos\nSi tu manques de stabilité, le crunch machine marche aussi bien"
+   },
+   "en": {
+    "g0": "Entire Core",
+    "n": "Cable crunchessss (my fav)",
+    "b": "easy to progressively overload\none of the best for actually\ngrowing abs\nIf you struggle with stability the\nmachine crunch is just as good"
+   },
+   "hu": {
+    "g0": "Teljes törzs",
+    "n": "Kábeles haspréseeek (kedvenc)",
+    "b": "könnyű fokozatosan növelni a terhelést\naz egyik legjobb a hasizom tényleges növelésére\nHa gond van a stabilitással, a gépes hasprés ugyanolyan jó"
+   },
+   "sr": {
+    "g0": "Ceo trup",
+    "n": "Kranč na sajliiii (omiljeni)",
+    "b": "lako je postepeno povećavati opterećenje\njedan od najboljih za stvarni rast trbušnjaka\nAko ti fali stabilnosti, kranč na mašini je jednako dobar"
+   },
+   "it": {
+    "g0": "Tutto il core",
+    "n": "Crunch al cavooo (il mio fav)",
+    "b": "facile da caricare in modo progressivo\nuno dei migliori per far crescere gli addominali\nSe fai fatica con la stabilità, il crunch alla macchina va benissimo"
+   },
+   "ro": {
+    "g0": "Tot trunchiul",
+    "n": "Crunch la cabluuu (preferat)",
+    "b": "ușor de crescut progresiv\nunul dintre cele mai bune pentru abdomen\nDacă ai probleme cu stabilitatea, crunch-ul la aparat e la fel de bun"
+   },
+   "pt-BR": {
+    "g0": "Core inteiro",
+    "n": "Abdominal na poliaa (meu fav)",
+    "b": "fácil de aumentar a carga\num dos melhores pra crescer o abdômen\nSe falta estabilidade, o abdominal na máquina é tão bom quanto"
+   }
+  }
+ ]
+}

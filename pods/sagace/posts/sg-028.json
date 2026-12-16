@@ -30,7 +30,9 @@
   "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш",
   "et": "10 oskust 10/10, mida saad kerimise asemel õppida",
   "lt": "10 įgūdžių 10/10, kurių gali išmokti vietoj naršymo",
-  "nl": "10/10 vaardigheden die je kunt leren in plaats van scrollen"
+  "nl": "10/10 vaardigheden die je kunt leren in plaats van scrollen",
+  "da": "10/10-færdigheder, du kan lære i stedet for at scrolle",
+  "sv": "10/10-färdigheter att lära sig i stället för att scrolla"
  },
  "legendes": {
   "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -54,7 +56,9 @@
   "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш #учисвтикток #саморазвитие #умения",
   "et": "10 oskust 10/10, mida saad kerimise asemel õppida #õpitiktokis #eneseareng #oskused",
   "lt": "10 įgūdžių 10/10, kurių gali išmokti vietoj naršymo #mokykistiktoke #saviugda #įgūdžiai",
-  "nl": "10/10 vaardigheden die je kunt leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10/10 vaardigheden die je kunt leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "da": "10/10-færdigheder, du kan lære i stedet for at scrolle #lærpåtiktok #selvudvikling #færdigheder",
+  "sv": "10/10-färdigheter att lära sig i stället för att scrolla #lärdigpåtiktok #självutveckling #färdigheter"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -543,6 +547,50 @@
      },
      {
       "t": "SCROLLEN",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER",
+      "cap": 110
+     },
+     {
+      "t": "AT LÆRE",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "I STEDET FOR",
+      "cap": 118
+     },
+     {
+      "t": "AT SCROLLE",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 110
+     },
+     {
+      "t": "ATT LÄRA SIG",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "I STÄLLET FÖR",
+      "cap": 118
+     },
+     {
+      "t": "ATT SCROLLA",
       "cap": 152,
       "couleur": "#f7b955"
      }
@@ -1056,6 +1104,52 @@
     "sous": [
      "10 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "PAK",
+     [
+      {
+       "t": "GAVER IND",
+       "couleur": "#c8302f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "avppHZUp5ZA",
+     "titre": "Sådan pakker vi din julegave ind",
+     "chaine": "HAUS FRAU",
+     "vues": "75 t. visninger",
+     "date": "12 år siden",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/nr6AEtIBGn6kUTyZScPwBfNZG_wE8r-hHpx1QziWYG90CyWWSrKktMwQ0GeP4UwnTmh0Fqm38NI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SLÅ IN",
+     [
+      {
+       "t": "PAKET",
+       "couleur": "#c8302f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sG4HPoCqbN8",
+     "titre": "SLÅ IN PAKET - enkel paketinslagning med snöre!",
+     "chaine": "Made by Runn",
+     "vues": "66 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6vn20EIBrOHv4FwLKDuHTOO-HNNT0JBJvQrxMn-oosQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
    }
   },
   {
@@ -1565,6 +1659,52 @@
     "sous": [
      "oefenen over meerdere dagen"
     ]
+   },
+   "da": {
+    "titre": [
+     "SYNG",
+     [
+      {
+       "t": "RIGTIGT",
+       "couleur": "#8a4fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PyMx-V2Z1XQ",
+     "titre": "Lær at synge - introduktion sangteknikker - online sangundervisning - del 1/3",
+     "chaine": "Musikundervisning.dk",
+     "vues": "35 t. visninger",
+     "date": "7 år siden",
+     "duree": "5:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lvyo3JQS7BW8R_sP_6X9oe7XJU0Uf6EIaz_6lWKRTx8C8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Øvelse over flere dage"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SJUNGA",
+     [
+      {
+       "t": "RÄTT",
+       "couleur": "#8a4fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J1gDRIHHF0o",
+     "titre": "🎤 LÄR DIG SJUNGA - TIPS FÖR BÄTTRE SÅNGRÖST",
+     "chaine": "PlayAlong Music",
+     "vues": "124 tn visningar",
+     "date": "för 13 år sedan",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCMljvhebsGS_tG_TWrJrFJI5Ar-xcRPGKfSrb3JRpYOo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Träning i flera dagar"
+    ]
    }
   },
   {
@@ -2030,6 +2170,48 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "da": {
+    "titre": [
+     "FORSTÅ",
+     [
+      {
+       "t": "HISTORIEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det, jeg åbner",
+      "i stedet for at scrolle."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTÅ",
+     [
+      {
+       "t": "HISTORIEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
     ]
    }
   },
@@ -2540,6 +2722,52 @@
     "sous": [
      "15 min om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "PUDS SKO",
+     [
+      {
+       "t": "RIGTIGT",
+       "couleur": "#7a4a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nqDtErIUCuc",
+     "titre": "Skopudsning",
+     "chaine": "Rune Michelsen",
+     "vues": "7,5 t. visninger",
+     "date": "13 år siden",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_niAZzp5YaykCU2Ne52ubZuUQ9Ac-Y2qnaXuOX19SU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "PUTSA SKOR",
+     [
+      {
+       "t": "RÄTT",
+       "couleur": "#7a4a2a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PeTD2-Epn9U",
+     "titre": "Tvätt och puts av skinnsko",
+     "chaine": "Davidsons Shoe Repair",
+     "vues": "50 tn visningar",
+     "date": "för 13 år sedan",
+     "duree": "8:19",
+     "avatar": "https://yt3.ggpht.com/EQpSpRyp3HgfcFLABYZjCQb9Z5lNNJEVNDTOdGpcAdNVwCy1SwhiuxtIzLiZ8TuoleGmtaaMoQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
    }
   },
   {
@@ -3049,6 +3277,52 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "da": {
+    "titre": [
+     "GOD",
+     [
+      {
+       "t": "BORDSKIK",
+       "couleur": "#c9a227"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3On2KptCJQo",
+     "titre": "Foredrag med Gitte Hornshøj: Takt og Tone - med plads til unoder",
+     "chaine": "Athenas Foredrag",
+     "vues": "4,6 t. visninger",
+     "date": "11 år siden",
+     "duree": "1:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nF7qcN2Q848Y-VIV3BiA5p7x_l7Rrdy6hJV6MOyRjHBQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GOTT",
+     [
+      {
+       "t": "BORDSSKICK",
+       "couleur": "#c9a227"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ww3IDh2t8b4",
+     "titre": "Vett-och-etikett - Etikettdoktorn visar: Hur man äter med kniv och gaffel",
+     "chaine": "Etikettdoktorn Mats Danielsson",
+     "vues": "49 tn visningar",
+     "date": "för 15 år sedan",
+     "duree": "1:21",
+     "avatar": "https://yt3.ggpht.com/_gMGoWzKAcewoQkUdQsIE8Es-tHI4CKQA6oUVf8_u4a5oKxJEhuharG-o9CVS8thRc4vaJ8Htg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
    }
   },
   {
@@ -3557,6 +3831,52 @@
     },
     "sous": [
      "30 min om te leren"
+    ]
+   },
+   "da": {
+    "titre": [
+     "KOG PASTA",
+     [
+      {
+       "t": "RIGTIGT",
+       "couleur": "#e3a52b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-mGyf8DJNy4",
+     "titre": "Sådan koger du den perfekte pasta - al dente | GoCook by Coop",
+     "chaine": "GoCook - 100% din ret",
+     "vues": "17 t. visninger",
+     "date": "12 år siden",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/hiWhfb4EpTqQ0vQD4KPo1HZnoXIprnkM6bVn6oBCmRClF6OJ4heSXsByJHw5ivnIJ_QDKn68zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min at lære"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "KOKA PASTA",
+     [
+      {
+       "t": "RÄTT",
+       "couleur": "#e3a52b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ACJYL8nP51c",
+     "titre": "Koka pasta",
+     "chaine": "Kungsholmens grundskola",
+     "vues": "18 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3S-O3ox7JwY43DWyCqd5KwMqNcsojkGHbfMvY4IaaIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
     ]
    }
   }

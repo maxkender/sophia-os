@@ -1,0 +1,724 @@
+{
+ "id": "tg-107",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7715576697369808161",
+  "vues": 66100,
+  "publie_le": "2026-12-04",
+  "accroche": "5 examples of c-ptsd reactions"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Examples Of C-PTSD Reactions », 66100 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 09d40bfe, sans logo ni « pro tip ») et la slide Artura (tableau a-lune).",
+ "titre": {
+  "en": "5 Examples Of C-PTSD Reactions",
+  "bg": "5 примера за реакции при C-PTSD",
+  "cs": "5 příkladů reakcí při C-PTSD",
+  "de": "5 Beispiele für Reaktionen bei komplexer PTBS",
+  "es-419": "5 ejemplos de reacciones del TEPT complejo",
+  "fr": "5 exemples de réactions au TSPT complexe",
+  "hu": "5 példa a komplex PTSD-reakciókra",
+  "it": "5 esempi di reazioni al C-PTSD",
+  "lv": "5 C-PTSD reakciju piemēri",
+  "pt-BR": "5 exemplos de reações ao TEPT complexo",
+  "sr": "5 primera reakcija na kompleksni PTSP",
+  "tr": "Kompleks TSSB tepkilerine 5 örnek"
+ },
+ "legendes": {
+  "en": "#cptsd #trauma #ptsd #hypervigilance #mentalhealth",
+  "bg": "#cptsd #травма #ptsd #хипербдителност #психичноздраве",
+  "cs": "#cptsd #trauma #ptsd #hypervigilance #duševnízdraví",
+  "de": "#kptbs #trauma #ptbs #hypervigilanz #psychischegesundheit",
+  "es-419": "#teptc #trauma #tept #hipervigilancia #saludmental",
+  "fr": "#tspc #trauma #tspt #hypervigilance #santementale",
+  "hu": "#cptsd #trauma #ptsd #hypervigilance #mentalhealth",
+  "it": "#cptsd #trauma #ptsd #ipervigilanza #salutementale",
+  "lv": "#cptsd #trauma #ptsd #hiperpaškontrole #garīgāveselība",
+  "pt-BR": "#cptsd #trauma #ptsd #hypervigilance #mentalhealth",
+  "sr": "#cptsd #trauma #ptsd #hypervigilance #mentalhealth",
+  "tr": "#cptsd #trauma #ptsd #hypervigilance #mentalhealth"
+ },
+ "banque": {
+  "images/banque/repas-107.jpg": "09d40bfe-f8a7-42c6-b013-a7f5f41cf416",
+  "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic107-0.jpg",
+   "en": {
+    "titre": "5 Examples Of C-PTSD Reactions"
+   },
+   "bg": {
+    "titre": "5 примера за реакции при C-PTSD"
+   },
+   "cs": {
+    "titre": "5 příkladů reakcí při C-PTSD"
+   },
+   "de": {
+    "titre": "5 Beispiele für Reaktionen bei komplexer PTBS"
+   },
+   "es-419": {
+    "titre": "5 ejemplos de reacciones del TEPT complejo"
+   },
+   "fr": {
+    "titre": "5 exemples de réactions au TSPT complexe"
+   },
+   "hu": {
+    "titre": "5 példa a komplex PTSD-reakciókra"
+   },
+   "it": {
+    "titre": "5 esempi di reazioni al C-PTSD"
+   },
+   "lv": {
+    "titre": "5 C-PTSD reakciju piemēri"
+   },
+   "pt-BR": {
+    "titre": "5 exemplos de reações ao TEPT complexo"
+   },
+   "sr": {
+    "titre": "5 primera reakcija na kompleksni PTSP"
+   },
+   "tr": {
+    "titre": "Kompleks TSSB tepkilerine 5 örnek"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic107-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional Flashbacks",
+    "accroche": "",
+    "colonne": [
+     "¶ Suddenly feeling overwhelmed without remembering the event.",
+     "Feeling terrified, ashamed or helpless over something small.",
+     "Feeling like a frightened child when someone raises their voice.",
+     "Feeling unsafe even when there is no danger."
+    ]
+   },
+   "bg": {
+    "nom": "Емоционални флашбеци",
+    "accroche": "",
+    "colonne": [
+     "¶ Внезапно усещане за претовареност, без да помниш събитието.",
+     "Страх, срам или безпомощност заради дреболия.",
+     "Чувстваш се като изплашено дете, щом някой повиши тон.",
+     "Усещаш се в опасност, дори да няма такава."
+    ]
+   },
+   "cs": {
+    "nom": "Emoční flashbacky",
+    "accroche": "",
+    "colonne": [
+     "¶ Najednou tě zaplaví pocit, aniž si vybavíš událost.",
+     "Strach, stud nebo bezmoc kvůli maličkosti.",
+     "Cítíš se jako vyděšené dítě, když někdo zvýší hlas.",
+     "Cítíš se v ohrožení, i když žádné není."
+    ]
+   },
+   "de": {
+    "nom": "Emotionale Flashbacks",
+    "accroche": "",
+    "colonne": [
+     "¶ Plötzlich überwältigt sein, ohne sich an das Ereignis zu erinnern.",
+     "Bei Kleinigkeiten Angst, Scham oder Hilflosigkeit spüren.",
+     "Sich wie ein verängstigtes Kind fühlen, wenn jemand laut wird.",
+     "Sich unsicher fühlen, obwohl keine Gefahr besteht."
+    ]
+   },
+   "es-419": {
+    "nom": "Flashbacks emocionales",
+    "accroche": "",
+    "colonne": [
+     "¶ Sentirte abrumado de repente sin recordar el suceso.",
+     "Sentir terror, vergüenza o impotencia por algo pequeño.",
+     "Sentirte como un niño asustado cuando alguien levanta la voz.",
+     "Sentirte inseguro aunque no haya peligro."
+    ]
+   },
+   "fr": {
+    "nom": "Les flashbacks émotionnels",
+    "accroche": "",
+    "colonne": [
+     "¶ Se sentir soudain submergé sans se souvenir de l'événement.",
+     "Se sentir terrifié, honteux ou impuissant pour un rien.",
+     "Se sentir comme un enfant effrayé quand quelqu'un hausse le ton.",
+     "Se sentir en danger alors qu'il n'y a pas de danger."
+    ]
+   },
+   "hu": {
+    "nom": "Érzelmi flashbackek",
+    "accroche": "",
+    "colonne": [
+     "¶ Hirtelen elönt az érzés, az eseményre emlékezés nélkül.",
+     "Rettegés vagy szégyen egy apróság miatt.",
+     "Megrémült gyereknek érzed magad, ha felemelik a hangot.",
+     "Veszély nélkül is veszélyben érzed magad."
+    ]
+   },
+   "it": {
+    "nom": "Flashback emotivi",
+    "accroche": "",
+    "colonne": [
+     "¶ Sentirsi all'improvviso sopraffatti senza ricordare l'evento.",
+     "Provare terrore, vergogna o impotenza per una piccolezza.",
+     "Sentirsi come un bambino spaventato quando qualcuno alza la voce.",
+     "Sentirsi in pericolo anche quando non c'è nessun pericolo."
+    ]
+   },
+   "lv": {
+    "nom": "Emocionāli atmiņu uzplaiksnījumi",
+    "accroche": "",
+    "colonne": [
+     "¶ Pēkšņi pārņem bezspēks, neatceroties notikumu.",
+     "Bailes, kauns vai bezpalīdzība sīkuma dēļ.",
+     "Jūties kā nobijies bērns, kad kāds pacel balsi.",
+     "Jūties nedroši, kaut briesmu nav."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Flashbacks emocionais",
+    "accroche": "",
+    "colonne": [
+     "¶ Sentir-se de repente sobrecarregado sem lembrar do evento.",
+     "Sentir terror, vergonha ou impotência por algo pequeno.",
+     "Sentir-se uma criança assustada quando alguém levanta a voz.",
+     "Sentir-se inseguro mesmo sem perigo."
+    ]
+   },
+   "sr": {
+    "nom": "Emocionalni flešbekovi",
+    "accroche": "",
+    "colonne": [
+     "¶ Iznenada te preplavi osećaj, bez sećanja na događaj.",
+     "Užas ili stid zbog sitnice.",
+     "Osećaš se kao uplašeno dete kad neko podigne glas.",
+     "Osećaš se nesigurno i bez opasnosti."
+    ]
+   },
+   "tr": {
+    "nom": "Duygusal geri dönüşler",
+    "accroche": "",
+    "colonne": [
+     "¶ Olayı hatırlamadan birden duygulara boğulmak.",
+     "Küçük bir şey için dehşet ya da utanç hissetmek.",
+     "Biri sesini yükseltince korkmuş bir çocuk gibi hissetmek.",
+     "Tehlike yokken bile güvende hissetmemek."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-107.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Your Body Keeps Track Too",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress can change appetite and make meals easy to forget.",
+     "Eating regularly can help your body feel steadier.",
+     "I check my meals with the calyra app, so i notice when i've gone too long without food."
+    ],
+    "chute": "Small routines can feel safe."
+   },
+   "bg": {
+    "nom": "И тялото следи",
+    "accroche": "",
+    "colonne": [
+     "¶ Стресът променя апетита и храненето лесно се забравя.",
+     "Редовната храна помага на тялото да е по-спокойно.",
+     "Гледам храната си в приложението calyra и забелязвам кога е минало много време без ядене."
+    ],
+    "chute": "Малките ритуали дават усещане за сигурност."
+   },
+   "cs": {
+    "nom": "I tělo si všímá",
+    "accroche": "",
+    "colonne": [
+     "¶ Stres může změnit chuť k jídlu a jídlo se snadno zapomene.",
+     "Pravidelné jídlo pomáhá tělu cítit se klidněji.",
+     "V aplikaci calyra se dívám na svá jídla a všimnu si, když jsem dlouho nejedl."
+    ],
+    "chute": "Malé rituály mohou působit bezpečně."
+   },
+   "de": {
+    "nom": "Auch dein Körper merkt es sich",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress kann den Appetit verändern und Mahlzeiten vergessen lassen.",
+     "Regelmäßig zu essen kann den Körper stabiler machen.",
+     "Ich schaue mit der calyra-app auf meine Mahlzeiten und merke, wenn ich zu lange gewartet habe."
+    ],
+    "chute": "Kleine Routinen können Sicherheit geben."
+   },
+   "es-419": {
+    "nom": "Tu cuerpo también lleva la cuenta",
+    "accroche": "",
+    "colonne": [
+     "¶ El estrés puede cambiar el apetito y hacer olvidar las comidas.",
+     "Comer con regularidad puede ayudar al cuerpo a sentirse más estable.",
+     "Reviso mis comidas con la app calyra, para notar cuándo llevo demasiado esperando."
+    ],
+    "chute": "Las rutinas pequeñas pueden dar seguridad."
+   },
+   "fr": {
+    "nom": "Ton corps garde aussi la trace",
+    "accroche": "",
+    "colonne": [
+     "¶ Le stress peut changer l'appétit et faire oublier les repas.",
+     "Manger régulièrement aide le corps à se sentir plus stable.",
+     "Je regarde mes repas avec l'appli calyra, pour voir quand j'ai attendu trop longtemps."
+    ],
+    "chute": "De petites routines peuvent rassurer."
+   },
+   "hu": {
+    "nom": "A tested is számon tartja",
+    "accroche": "",
+    "colonne": [
+     "¶ A stressz megváltoztathatja az étvágyat, könnyű elfelejteni enni.",
+     "A rendszeres evés segíthet a testednek megnyugodni.",
+     "A calyra alkalmazással nézem az étkezéseimet, észrevegyem, ha túl régen ettem."
+    ],
+    "chute": "A kis rutinok biztonságot adhatnak."
+   },
+   "it": {
+    "nom": "Anche il tuo corpo tiene il conto",
+    "accroche": "",
+    "colonne": [
+     "¶ Lo stress può cambiare l'appetito e far dimenticare i pasti.",
+     "Mangiare con regolarità può aiutare il corpo a sentirsi più stabile.",
+     "Guardo i miei pasti con l'app calyra, per accorgermi di quando ho aspettato troppo."
+    ],
+    "chute": "Piccole routine possono dare sicurezza."
+   },
+   "lv": {
+    "nom": "Arī ķermenis seko līdzi",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress var mainīt apetīti, un ēšana viegli aizmirstas.",
+     "Regulāra ēšana palīdz ķermenim justies mierīgāk.",
+     "Lietotnē calyra skatos savas maltītes un pamanu, kad ilgi neesmu ēdis."
+    ],
+    "chute": "Mazi ieradumi var radīt drošības sajūtu."
+   },
+   "pt-BR": {
+    "nom": "Seu corpo também registra",
+    "accroche": "",
+    "colonne": [
+     "¶ O estresse pode mudar o apetite e fazer você esquecer de comer.",
+     "Comer com regularidade ajuda o corpo a se sentir mais estável.",
+     "Olho minhas refeições com o app calyra, para notar quando passei muito tempo sem comer."
+    ],
+    "chute": "Pequenas rotinas podem trazer segurança."
+   },
+   "sr": {
+    "nom": "Telo takođe pamti",
+    "accroche": "",
+    "colonne": [
+     "¶ Stres može promeniti apetit i lako zaboraviš da jedeš.",
+     "Redovno jelo može pomoći telu da se smiri.",
+     "Gledam obroke aplikacijom calyra, da primetim kad prođe previše vremena bez hrane."
+    ],
+    "chute": "Male rutine daju sigurnost."
+   },
+   "tr": {
+    "nom": "Bedenin de kayıt tutar",
+    "accroche": "",
+    "colonne": [
+     "¶ Stres iştahı değiştirebilir, yemeyi unutmak kolaylaşır.",
+     "Düzenli yemek bedenin sakinleşmesine yardım edebilir.",
+     "Çok uzun süre yemediğimi fark etmek için öğünlerime calyra uygulamasıyla bakıyorum."
+    ],
+    "chute": "Küçük rutinler güven verebilir."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic107-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "People-Pleasing and Fear of Rejection",
+    "accroche": "",
+    "colonne": [
+     "¶ Trying to keep everyone happy to avoid conflict or criticism.",
+     "Saying yes when you want to say no.",
+     "Apologising even when you've done nothing wrong.",
+     "Being afraid to express your needs."
+    ]
+   },
+   "bg": {
+    "nom": "Угаждане и страх от отхвърляне",
+    "accroche": "",
+    "colonne": [
+     "¶ Опит да угодиш на всички, за да избегнеш конфликт.",
+     "Казваш „да“, когато искаш да кажеш „не“.",
+     "Извиняваш се, без да си виновен.",
+     "Страх да кажеш какво ти трябва."
+    ]
+   },
+   "cs": {
+    "nom": "Vyhovování a strach z odmítnutí",
+    "accroche": "",
+    "colonne": [
+     "¶ Snaha všechny potěšit, aby se předešlo konfliktu.",
+     "Říkáš ano, když chceš říct ne.",
+     "Omlouváš se, i když jsi nic neudělal.",
+     "Bojíš se říct, co potřebuješ."
+    ]
+   },
+   "de": {
+    "nom": "Gefallen wollen und Angst vor Ablehnung",
+    "accroche": "",
+    "colonne": [
+     "¶ Alle zufriedenstellen, um Streit oder Kritik zu vermeiden.",
+     "Ja sagen, obwohl man Nein meint.",
+     "Sich entschuldigen, ohne etwas falsch gemacht zu haben.",
+     "Angst, eigene Bedürfnisse zu äußern."
+    ]
+   },
+   "es-419": {
+    "nom": "Complacer a todos y miedo al rechazo",
+    "accroche": "",
+    "colonne": [
+     "¶ Intentar contentar a todos para evitar conflictos o críticas.",
+     "Decir que sí cuando quieres decir que no.",
+     "Pedir perdón sin haber hecho nada malo.",
+     "Tener miedo de expresar lo que necesitas."
+    ]
+   },
+   "fr": {
+    "nom": "Plaire à tout prix, peur du rejet",
+    "accroche": "",
+    "colonne": [
+     "¶ Vouloir contenter tout le monde pour éviter conflits et critiques.",
+     "Dire oui quand on veut dire non.",
+     "S'excuser alors qu'on n'a rien fait de mal.",
+     "Avoir peur d'exprimer ses besoins."
+    ]
+   },
+   "hu": {
+    "nom": "Megfelelési kényszer, elutasítástól félés",
+    "accroche": "",
+    "colonne": [
+     "¶ Mindenki elégedettségére törekvés a konfliktus elkerülésére.",
+     "Igent mondasz, pedig nemet akarsz.",
+     "Bocsánatot kérsz, pedig nem tettél semmit.",
+     "Félsz kimondani, mire van szükséged."
+    ]
+   },
+   "it": {
+    "nom": "Compiacere tutti e paura del rifiuto",
+    "accroche": "",
+    "colonne": [
+     "¶ Cercare di accontentare tutti per evitare conflitti o critiche.",
+     "Dire sì quando si vorrebbe dire no.",
+     "Scusarsi anche senza aver fatto nulla di male.",
+     "Avere paura di esprimere i propri bisogni."
+    ]
+   },
+   "lv": {
+    "nom": "Izpatikšana un atraidījuma bailes",
+    "accroche": "",
+    "colonne": [
+     "¶ Mēģinājums visus iepriecināt, lai izvairītos no konflikta.",
+     "Saki „jā”, kad gribi teikt „nē”.",
+     "Atvainojies, kad neko neesi nodarījis.",
+     "Baidies pateikt, kas tev vajadzīgs."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Agradar a todos e medo de rejeição",
+    "accroche": "",
+    "colonne": [
+     "¶ Tentar deixar todos felizes para evitar conflito ou crítica.",
+     "Dizer sim quando quer dizer não.",
+     "Pedir desculpas sem ter feito nada errado.",
+     "Ter medo de expressar suas necessidades."
+    ]
+   },
+   "sr": {
+    "nom": "Udovoljavanje i strah od odbacivanja",
+    "accroche": "",
+    "colonne": [
+     "¶ Trud da svi budu srećni, radi izbegavanja sukoba.",
+     "Kažeš da, a želiš da kažeš ne.",
+     "Izvinjavaš se iako nisi kriv.",
+     "Strah da kažeš šta ti treba."
+    ]
+   },
+   "tr": {
+    "nom": "Herkesi memnun etme, reddedilme korkusu",
+    "accroche": "",
+    "colonne": [
+     "¶ Çatışma ya da eleştiriden kaçmak için herkesi memnun etmeye çalışmak.",
+     "Hayır demek isterken evet demek.",
+     "Yanlış yapmadığın halde özür dilemek.",
+     "İhtiyaçlarını söylemekten korkmak."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lune.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Gentle Way to Feel Safe",
+    "accroche": "",
+    "colonne": [
+     "¶ Some people find it easier to feel through images than words.",
+     "Looking slowly at one painting can be a calm, low-pressure habit.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   },
+   "bg": {
+    "nom": "Нежен път към спокойствие",
+    "accroche": "",
+    "colonne": [
+     "¶ За някои е по-лесно да усетят чрез образи, отколкото чрез думи.",
+     "Бавното взиране в една картина е спокоен навик без натиск.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Jemná cesta k pocitu bezpečí",
+    "accroche": "",
+    "colonne": [
+     "¶ Některým je snazší cítit přes obrazy než slova.",
+     "Pomalé dívání na jeden obraz je klidný zvyk bez tlaku.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Ein sanfter Weg zu Sicherheit",
+    "accroche": "",
+    "colonne": [
+     "¶ Manche fühlen leichter über Bilder als über Worte.",
+     "Ein Gemälde langsam anzusehen kann eine ruhige Gewohnheit ohne Druck sein.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Una forma suave de sentirte a salvo",
+    "accroche": "",
+    "colonne": [
+     "¶ A algunas personas les resulta más fácil sentir con imágenes que con palabras.",
+     "Mirar un cuadro despacio puede ser un hábito tranquilo, sin presión.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Une façon douce de se sentir en sécurité",
+    "accroche": "",
+    "colonne": [
+     "¶ Certains ressentent plus facilement par les images que par les mots.",
+     "Regarder lentement un tableau peut devenir une habitude calme, sans pression.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Szelíd út a biztonságérzethez",
+    "accroche": "",
+    "colonne": [
+     "¶ Van, akinek képekkel könnyebb érezni, mint szavakkal.",
+     "Egy festmény lassú nézése nyugodt, nyomásmentes szokás.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Un modo dolce per sentirsi al sicuro",
+    "accroche": "",
+    "colonne": [
+     "¶ Per alcuni è più facile sentire attraverso le immagini che le parole.",
+     "Guardare un quadro lentamente può essere un'abitudine calma, senza pressione.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Maigs ceļš uz drošību",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažiem vieglāk just caur attēliem nekā vārdiem.",
+     "Lēna skatīšanās uz gleznu ir mierīgs ieradums bez spiediena.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Um jeito suave de se sentir seguro",
+    "accroche": "",
+    "colonne": [
+     "¶ Algumas pessoas sentem mais fácil por imagens do que por palavras.",
+     "Olhar um quadro devagar pode ser um hábito calmo e sem pressão.",
+     "_dica_: uso o artura, uma obra por dia com sua história, com zoom nos detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Nežan put do osećaja sigurnosti",
+    "accroche": "",
+    "colonne": [
+     "¶ Nekima je lakše da osete kroz slike nego kroz reči.",
+     "Polako gledanje jedne slike je mirna navika bez pritiska.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Güvende hissetmenin nazik yolu",
+    "accroche": "",
+    "colonne": [
+     "¶ Bazıları için görüntüyle hissetmek sözcüklerden kolaydır.",
+     "Bir tabloya yavaşça bakmak sakin, baskısız bir alışkanlık olabilir.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic107-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hypervigilance (Always on Guard)",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly watching for signs of danger, rejection or conflict.",
+     "Analysing someone's tone or expressions.",
+     "Feeling anxious when someone goes quiet.",
+     "Struggling to relax."
+    ],
+    "chute": "If this sounds familiar, a professional can help."
+   },
+   "bg": {
+    "nom": "Хипербдителност",
+    "accroche": "",
+    "colonne": [
+     "¶ Постоянно следене за опасност, отхвърляне или конфликт.",
+     "Анализиране на тона и мимиките на другите.",
+     "Тревога, когато някой замлъкне.",
+     "Трудно отпускане."
+    ],
+    "chute": "Ако ти звучи познато, специалист може да помогне."
+   },
+   "cs": {
+    "nom": "Hypervigilance",
+    "accroche": "",
+    "colonne": [
+     "¶ Neustálé hlídání známek nebezpečí, odmítnutí či konfliktu.",
+     "Rozebírání tónu a výrazu druhých.",
+     "Úzkost, když někdo ztichne.",
+     "Těžké uvolnění."
+    ],
+    "chute": "Pokud ti to zní povědomě, může pomoci odborník."
+   },
+   "de": {
+    "nom": "Hypervigilanz (immer auf der Hut)",
+    "accroche": "",
+    "colonne": [
+     "¶ Ständig auf Zeichen von Gefahr, Ablehnung oder Streit achten.",
+     "Tonfall und Mimik anderer analysieren.",
+     "Angst, wenn jemand plötzlich still wird.",
+     "Schwer entspannen können."
+    ],
+    "chute": "Wenn dir das bekannt vorkommt, kann eine Fachperson helfen."
+   },
+   "es-419": {
+    "nom": "Hipervigilancia (siempre alerta)",
+    "accroche": "",
+    "colonne": [
+     "¶ Vigilar siempre señales de peligro, rechazo o conflicto.",
+     "Analizar el tono o los gestos de los demás.",
+     "Sentir ansiedad cuando alguien se queda callado.",
+     "Costarte relajarte."
+    ],
+    "chute": "Si te suena familiar, un profesional puede ayudar."
+   },
+   "fr": {
+    "nom": "L'hypervigilance (toujours sur ses gardes)",
+    "accroche": "",
+    "colonne": [
+     "¶ Guetter sans cesse les signes de danger, de rejet ou de conflit.",
+     "Analyser le ton ou les expressions de l'autre.",
+     "Être anxieux quand quelqu'un se tait.",
+     "Avoir du mal à se détendre."
+    ],
+    "chute": "Si ça te parle, un professionnel peut aider."
+   },
+   "hu": {
+    "nom": "Éberség (mindig készenlétben)",
+    "accroche": "",
+    "colonne": [
+     "¶ Folyton veszélyt, elutasítást vagy konfliktust keresel.",
+     "Elemzed mások hangját és arckifejezését.",
+     "Szorongsz, ha valaki elcsendesedik.",
+     "Nehéz ellazulni."
+    ],
+    "chute": "Ha ismerős, segíthet egy szakember."
+   },
+   "it": {
+    "nom": "Ipervigilanza (sempre in guardia)",
+    "accroche": "",
+    "colonne": [
+     "¶ Cercare di continuo segni di pericolo, rifiuto o conflitto.",
+     "Analizzare il tono o le espressioni degli altri.",
+     "Sentirsi in ansia quando qualcuno tace all'improvviso.",
+     "Fare fatica a rilassarsi."
+    ],
+    "chute": "Se ti suona familiare, un professionista può aiutare."
+   },
+   "lv": {
+    "nom": "Pastāvīga modrība",
+    "accroche": "",
+    "colonne": [
+     "¶ Nemitīgi meklē briesmu, atraidījuma vai konflikta pazīmes.",
+     "Analizē cita toni un sejas izteiksmi.",
+     "Satrūcies, kad kāds apklust.",
+     "Grūti atslābināties."
+    ],
+    "chute": "Ja tas šķiet pazīstami, speciālists var palīdzēt."
+   },
+   "pt-BR": {
+    "nom": "Hipervigilância (sempre em alerta)",
+    "accroche": "",
+    "colonne": [
+     "¶ Vigiar o tempo todo sinais de perigo, rejeição ou conflito.",
+     "Analisar o tom ou a expressão dos outros.",
+     "Ficar ansioso quando alguém fica quieto.",
+     "Ter dificuldade de relaxar."
+    ],
+    "chute": "Se isso soa familiar, um profissional pode ajudar."
+   },
+   "sr": {
+    "nom": "Hiperbudnost (uvek na oprezu)",
+    "accroche": "",
+    "colonne": [
+     "¶ Stalno tražiš znake opasnosti, odbacivanja ili sukoba.",
+     "Analiziraš ton i izraz lica drugih.",
+     "Nelagoda kad neko utihne.",
+     "Teško je opustiti se."
+    ],
+    "chute": "Ako ti je poznato, može pomoći stručnjak."
+   },
+   "tr": {
+    "nom": "Aşırı teyakkuz (hep tetikte)",
+    "accroche": "",
+    "colonne": [
+     "¶ Sürekli tehlike, reddedilme ya da çatışma belirtisi aramak.",
+     "Birinin ses tonunu ve yüzünü çözümlemek.",
+     "Biri susunca kaygılanmak.",
+     "Rahatlamakta zorlanmak."
+    ],
+    "chute": "Tanıdık geliyorsa bir uzman yardımcı olabilir."
+   }
+  }
+ ]
+}

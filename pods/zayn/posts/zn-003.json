@@ -15,7 +15,8 @@
   "ro": "Greșit sau corect: exercițiul pentru fiecare mușchi",
   "pt-BR": "Errado ou certo: o exercício para cada músculo",
   "tr": "Yanlış mı doğru mu: her kas için egzersiz",
-  "sk": "Zle alebo správne: cvik na každý sval"
+  "sk": "Zle alebo správne: cvik na každý sval",
+  "fr": "Mauvais ou bon : l'exercice pour chaque muscle"
  },
  "legendes": {
   "en": "Train smarter, not longer 💪 save this for your next workout #homeworkout #fullbody #calisthenics #abs #training",
@@ -25,7 +26,8 @@
   "ro": "Antrenează-te mai inteligent, nu mai mult 💪 salvează-l pentru următorul antrenament #antrenamentacasa #fullbody #calistenie #abdomen #antrenament",
   "pt-BR": "Treine melhor, não mais 💪 salva pro próximo treino #treinoemcasa #corpointeiro #calistenia #abdomen #treino",
   "tr": "Daha uzun değil, daha akıllı çalış 💪 sonraki antrenman için kaydet #evdeantrenman #tümvücut #kalistenik #karın #antrenman",
-  "sk": "Trénuj múdrejšie, nie dlhšie 💪 ulož si to na ďalší tréning #domacitrening #celetelo #kalistenika #brucho #trening"
+  "sk": "Trénuj múdrejšie, nie dlhšie 💪 ulož si to na ďalší tréning #domacitrening #celetelo #kalistenika #brucho #trening",
+  "fr": "Entraîne-toi mieux, pas plus longtemps 💪 garde ça pour ta prochaine séance #muscumaison #fullbody #calisthenics #abdos #entrainement"
  },
  "musique": {
   "titre": "FUNK INFERNAL",
@@ -439,6 +441,13 @@
     "w1": "Správne",
     "n0": "Sed-ľahy",
     "n1": "Zdvíhanie nôh"
+   },
+   "fr": {
+    "t": "Abdos",
+    "w0": "Mauvais",
+    "w1": "Bon",
+    "n0": "Crunchs",
+    "n1": "Relevés de jambes"
    }
   },
   {
@@ -639,6 +648,13 @@
     "w1": "Správne",
     "n0": "Kliky",
     "n1": "Dipy na stoličke"
+   },
+   "fr": {
+    "t": "Bras",
+    "w0": "Mauvais",
+    "w1": "Bon",
+    "n0": "Pompes",
+    "n1": "Dips sur chaise"
    }
   },
   {
@@ -839,6 +855,13 @@
     "w1": "Správne",
     "n0": "Bočný plank",
     "n1": "Ruský twist"
+   },
+   "fr": {
+    "t": "Obliques",
+    "w0": "Mauvais",
+    "w1": "Bon",
+    "n0": "Gainage latéral",
+    "n1": "Russian twist"
    }
   },
   {
@@ -1246,6 +1269,34 @@
      "voir_tout": "Všetko",
      "calcium": "Vápnik"
     }
+   },
+   "fr": {
+    "t1": "SUIS",
+    "t2": "TES REPAS",
+    "nom": "CALYRA",
+    "avec": "AVEC L'APPLI CALYRA",
+    "i1": "PHOTOGRAPHIE\nTON ASSIETTE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "JOURNAL\nDES REPAS",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1424,6 +1475,13 @@
     "w1": "Správne",
     "n0": "Superman",
     "n1": "Ťahanie uteráka"
+   },
+   "fr": {
+    "t": "Dos",
+    "w0": "Mauvais",
+    "w1": "Bon",
+    "n0": "Superman",
+    "n1": "Tirage serviette"
    }
   },
   {
@@ -1635,6 +1693,13 @@
     "w1": "Správne",
     "n0": "Drepy",
     "n1": "Výpady"
+   },
+   "fr": {
+    "t": "Jambes",
+    "w0": "Mauvais",
+    "w1": "Bon",
+    "n0": "Squats",
+    "n1": "Fentes"
    }
   }
  ]

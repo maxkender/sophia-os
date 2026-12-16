@@ -231,3 +231,8 @@ Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche editio
 ### Notes de routine (14/12)
 - Rattrapage sur machine neuve : prends comme base (`posts/<id>.<base>.json`) une langue dont toutes les photos `sources/os_…` sont présentes, ou remplace les absentes par thème ; les scripts `apply`/`img` du 14/12 font ça (textes par clé `slide.T`, photo recadrée sur l'image entière).
 - Remake dont le compte modèle cite son appli sur la dernière slide sans slide d'appli (@detourdares, @trydetour) : la dernière slide est refaite en schéma, leur photo à gauche et la capture Sophia à droite, + l'App Store (modèle `posts/remakes-14-12.schema.py`). Lundi : veille légère `npm run sources -- --compte amayareading --max 15`.
+
+### Notes de routine (16/12)
+- @thaddeus.octo depuis le 08/12 (célébrités permises) : tout en schéma, ses photos d'origine recadrées (`image` + `boite`), sa couverture refaite sans son personnage dessiné ; paragraphes placés par `corps()` (plus de contrainte de lignes). Modèle `posts/remakes-16-12.schema.py`. La capture Sophia veut un cadre au ratio ≈ 0,83 (ex. 420 × 506), sinon elle est trop zoomée.
+- Une slide source à une autre taille (couverture @detourdares en 2160 × 2880) : le schéma se dessine dans ses coordonnées à elle (×2).
+- Erreur de stockage passagère (HTTP 520) au dépôt : relancer `npm run livrer` suffit.

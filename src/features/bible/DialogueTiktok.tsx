@@ -7,6 +7,7 @@
  * 14/12 (Max, « essaye ») : « Le profil » montre le module profil de TikTok (l'en-tête du compte et ses dernières
  * vidéos), à l'adresse que son embed.js charge, sans le script de TikTok dans l'OS. Pas pu être essayé d'ici
  * (TikTok fermé depuis l'environnement de dev) : vérifié en ligne.
+ * 15/12 : le lecteur (cadre + liste du profil et des posts) sert aussi au tri « Une par une » (TriUneParUne).
  */
 import * as React from "react";
 import { ExternalLink, ImageOff } from "lucide-react";
@@ -21,10 +22,94 @@ import type { Proposition } from "./propositions";
 /** Le module profil de TikTok pour un compte (en-tête et dernières vidéos). */
 const urlProfilTiktok = (handle: string) => `https://www.tiktok.com/embed/@${encodeURIComponent(handle.replace(/^@/, ""))}`;
 
+export type VueTiktok = number | "profil";
+
+/** Le cadre TikTok (le profil ou un post) d'une proposition. Un seul cadre monté à la fois. */
+export function CadreTiktok({ p, vue }: { p: Proposition; vue: VueTiktok }) {
+  const post = vue === "profil" ? undefined : p.exemples[vue];
+  if (vue === "profil") {
+    return (
+      <div className="flex min-h-0 flex-1 flex-col gap-2">
+        <p className="text-sm font-medium">Le profil</p>
+        <iframe
+          key={`profil-${p.handle}`}
+          title={`Profil de @${p.handle} sur TikTok`}
+          src={urlProfilTiktok(p.handle)}
+          className="mx-auto min-h-0 w-full max-w-[480px] flex-1 rounded-xl border bg-muted"
+          allow="encrypted-media; fullscreen; picture-in-picture"
+          allowFullScreen
+        />
+      </div>
+    );
+  }
+  if (!post) return <p className="text-sm text-stone-500">Aucun post d'exemple pour ce compte.</p>;
+  return (
+    <TikTokEmbed
+      key={post.url}
+      url={post.url}
+      titre={`Post ${vue + 1}${post.vues != null ? ` · ${vuesCourtes(post.vues)} vues` : ""}`}
+      videLabel="Pas de lien vers ce post."
+      chargementLabel="Chargement du lecteur…"
+      pleineHauteur
+    />
+  );
+}
+
+/** Le choix entre le profil et chacun des posts d'exemple. */
+export function ChoixTiktok({ p, vue, onVue }: { p: Proposition; vue: VueTiktok; onVue: (v: VueTiktok) => void }) {
+  const classe = (actif: boolean) => cn(
+    "w-full rounded-lg border p-1.5 text-left transition",
+    actif ? "border-stone-900 bg-stone-50 dark:border-white dark:bg-stone-800" : "border-stone-200 hover:bg-stone-50 dark:border-stone-700 dark:hover:bg-stone-800",
+  );
+  return (
+    <ul className="space-y-1.5" aria-label="Le profil et ses posts">
+      <li>
+        <button type="button" aria-pressed={vue === "profil"} onClick={() => onVue("profil")} className={cn(classe(vue === "profil"), "text-xs font-semibold")}>
+          Le profil
+          <span className="block text-[11px] font-normal text-stone-500">l'en-tête du compte et ses dernières vidéos</span>
+        </button>
+      </li>
+      {p.exemples.map((e, i) => (
+        <li key={e.url}>
+          <button type="button" aria-pressed={vue === i} onClick={() => onVue(i)} className={cn(classe(vue === i), "flex items-start gap-2")}>
+            {e.miniature ? (
+              <img src={e.miniature} alt="" loading="lazy" className="aspect-[9/16] w-10 shrink-0 rounded object-cover" />
+            ) : (
+              <span className="flex aspect-[9/16] w-10 shrink-0 items-center justify-center rounded bg-stone-100 text-stone-400 dark:bg-stone-800">
+                <ImageOff className="size-3" aria-hidden />
+              </span>
+            )}
+            <span className="min-w-0">
+              <span className="block text-xs font-semibold tabular-nums text-stone-900 dark:text-stone-100">
+                Post {i + 1}{e.vues != null && <> · {vuesCourtes(e.vues)} vues</>}
+              </span>
+              {e.accroche && <span className="line-clamp-2 text-[11px] leading-snug text-stone-600 dark:text-stone-300">{e.accroche}</span>}
+            </span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function LienCompteTiktok({ handle }: { handle: string }) {
+  return (
+    <a
+      href={`https://www.tiktok.com/@${handle}`}
+      target="_blank"
+      rel="noreferrer"
+      className="inline-flex items-center gap-1 text-xs text-stone-500 underline-offset-2 hover:underline"
+    >
+      <ExternalLink className="size-3" aria-hidden />
+      Le compte sur tiktok.com
+    </a>
+  );
+}
+
 export function DialogueTiktok({ p, indexInitial, chiffres, onFermer, pied }: {
   p: Proposition;
   /** Le post cliqué sur la carte, ou « profil ». */
-  indexInitial: number | "profil";
+  indexInitial: VueTiktok;
   /** La ligne de chiffres de la carte. */
   chiffres?: string;
   onFermer: () => void;
@@ -32,12 +117,9 @@ export function DialogueTiktok({ p, indexInitial, chiffres, onFermer, pied }: {
   pied?: React.ReactNode;
 }) {
   const posts = p.exemples;
-  const [vue, setVue] = React.useState<number | "profil">(
+  const [vue, setVue] = React.useState<VueTiktok>(
     indexInitial === "profil" || posts.length === 0 ? "profil" : Math.min(Math.max(indexInitial, 0), posts.length - 1),
   );
-  const index = vue === "profil" ? -1 : vue;
-  const post = vue === "profil" ? undefined : posts[vue];
-  const titre = post ? `Post ${index + 1}${post.vues != null ? ` · ${vuesCourtes(post.vues)} vues` : ""}` : "Post";
 
   return (
     <Dialog open onOpenChange={(o) => !o && onFermer()}>
@@ -49,87 +131,13 @@ export function DialogueTiktok({ p, indexInitial, chiffres, onFermer, pied }: {
         <DialogPanel className="pb-5">
           <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_240px]">
             <div className="flex h-[min(720px,70vh)] flex-col">
-              {vue === "profil" ? (
-                <div className="flex min-h-0 flex-1 flex-col gap-2">
-                  <p className="text-sm font-medium">Le profil</p>
-                  <iframe
-                    key="profil"
-                    title={`Profil de @${p.handle} sur TikTok`}
-                    src={urlProfilTiktok(p.handle)}
-                    className="mx-auto min-h-0 w-full max-w-[480px] flex-1 rounded-xl border bg-muted"
-                    allow="encrypted-media; fullscreen; picture-in-picture"
-                    allowFullScreen
-                  />
-                </div>
-              ) : post ? (
-                <TikTokEmbed
-                  key={post.url}
-                  url={post.url}
-                  titre={titre}
-                  videLabel="Pas de lien vers ce post."
-                  chargementLabel="Chargement du lecteur…"
-                  pleineHauteur
-                />
-              ) : (
-                <p className="text-sm text-stone-500">Aucun post d'exemple pour ce compte.</p>
-              )}
+              <CadreTiktok p={p} vue={vue} />
             </div>
-
             <div className="flex min-w-0 flex-col gap-3">
-              <ul className="space-y-1.5" aria-label="Le profil et ses posts">
-                <li>
-                  <button
-                    type="button"
-                    aria-pressed={vue === "profil"}
-                    onClick={() => setVue("profil")}
-                    className={cn(
-                      "w-full rounded-lg border p-1.5 text-left text-xs font-semibold transition",
-                      vue === "profil" ? "border-stone-900 bg-stone-50 dark:border-white dark:bg-stone-800" : "border-stone-200 hover:bg-stone-50 dark:border-stone-700 dark:hover:bg-stone-800",
-                    )}
-                  >
-                    Le profil
-                    <span className="block text-[11px] font-normal text-stone-500">l'en-tête du compte et ses dernières vidéos</span>
-                  </button>
-                </li>
-                {posts.map((e, i) => (
-                  <li key={e.url}>
-                    <button
-                      type="button"
-                      aria-pressed={i === index}
-                      onClick={() => setVue(i)}
-                      className={cn(
-                        "flex w-full items-start gap-2 rounded-lg border p-1.5 text-left transition",
-                        i === index ? "border-stone-900 bg-stone-50 dark:border-white dark:bg-stone-800" : "border-stone-200 hover:bg-stone-50 dark:border-stone-700 dark:hover:bg-stone-800",
-                      )}
-                    >
-                      {e.miniature ? (
-                        <img src={e.miniature} alt="" loading="lazy" className="aspect-[9/16] w-10 shrink-0 rounded object-cover" />
-                      ) : (
-                        <span className="flex aspect-[9/16] w-10 shrink-0 items-center justify-center rounded bg-stone-100 text-stone-400 dark:bg-stone-800">
-                          <ImageOff className="size-3" aria-hidden />
-                        </span>
-                      )}
-                      <span className="min-w-0">
-                        <span className="block text-xs font-semibold tabular-nums text-stone-900 dark:text-stone-100">
-                          Post {i + 1}{e.vues != null && <> · {vuesCourtes(e.vues)} vues</>}
-                        </span>
-                        {e.accroche && <span className="line-clamp-2 text-[11px] leading-snug text-stone-600 dark:text-stone-300">{e.accroche}</span>}
-                      </span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
+              <ChoixTiktok p={p} vue={vue} onVue={setVue} />
               {chiffres && <p className="text-[11px] leading-snug tabular-nums text-stone-600 dark:text-stone-300">{chiffres}</p>}
               {pied && <div className="flex flex-wrap gap-1">{pied}</div>}
-              <a
-                href={`https://www.tiktok.com/@${p.handle}`}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1 text-xs text-stone-500 underline-offset-2 hover:underline"
-              >
-                <ExternalLink className="size-3" aria-hidden />
-                Le compte sur tiktok.com
-              </a>
+              <LienCompteTiktok handle={p.handle} />
             </div>
           </div>
         </DialogPanel>

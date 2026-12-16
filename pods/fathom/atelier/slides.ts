@@ -44,8 +44,19 @@ export type ContenuEtape = {
   video?: Video;
   /** … ou la carte de l'appli de l'étape (`app` de la slide). */
   carte?: CarteAppli;
-  /** La ligne sous la carte, comme les siennes (« 2–3 hours to learn. », « reason clearly, argue well… »). */
-  sous?: string[];
+  /**
+   * La ligne sous la carte, comme les siennes (« 2–3 hours to learn. », « reason clearly, argue well… »).
+   * Une ligne peut mêler des couleurs (`[{ t, couleur }]`), comme ses légendes à mots jaunes.
+   */
+  sous?: LigneTitre[];
+  /** `sous` dans la police des titres (Anton), casse gardée, comme ses « it changes your face, energy and mood » (15/12). */
+  sousTitre?: boolean;
+  /**
+   * Le chiffre géant sous la carte, comme ses « 60 HOURS » rouges ou « 7 HOURS. » (16/12) :
+   * une entrée par ligne, `grandTailles` la hauteur de capitale maximale de chacune (300 par défaut).
+   */
+  grand?: LigneTitre[];
+  grandTailles?: number[];
   /**
    * Étape sans vidéo (02/12, décision d'Adrien) : quand ni vidéo native ni
    * vidéo anglaise sous-titrée ne convient. Le titre, `texte` (une ou deux
@@ -140,6 +151,61 @@ async function couverture(ctx: ReturnType<ReturnType<typeof createCanvas>["getCo
 const SOUS = { taille: 54, pas: 70, ecart: 74 };
 /** Le texte d'une étape sans vidéo, un peu plus grand que la ligne du temps. */
 const TEXTE_SANS_VIDEO = { taille: 60, pas: 80 };
+/** `sous` en Anton (`sousTitre`) : relevé sur ses légendes à mots jaunes. */
+const SOUS_TITRE = { taille: 74, pas: 92 };
+/** Le chiffre géant (`grand`) : 60 px sous la carte, 30 px entre ses lignes, 920 px de large au plus. */
+const GRAND = { ecart: 60, entre: 30, largeur: 920 };
+
+const texteLigne = (l: LigneTitre) => (typeof l === "string" ? l : l.map((m) => (typeof m === "string" ? m : m.t)).join(""));
+
+/** Lignes centrées qui gardent leur casse, chaque morceau dans sa couleur ; renvoie le bas de la dernière. */
+function lignesRiches(ctx: Ctx, lignes: LigneTitre[], o: { y: number; police: string; taille: number; pas: number; largeurMax: number }) {
+  ctx.save();
+  ctx.textAlign = "left";
+  ctx.textBaseline = "alphabetic";
+  let base = o.y;
+  for (const ligne of lignes) {
+    const ms = (typeof ligne === "string" ? [ligne] : ligne).map((m) => (typeof m === "string" ? { t: m } : m));
+    ctx.font = `${o.taille}px "${o.police}"`;
+    const l = ms.reduce((t, m) => t + ctx.measureText(m.t).width, 0);
+    const k = Math.min(1, o.largeurMax / l);
+    ctx.font = `${o.taille * k}px "${o.police}"`;
+    let x = (L - l * k) / 2;
+    for (const m of ms) {
+      ctx.fillStyle = (m as { couleur?: string }).couleur ?? COULEUR.texte;
+      ctx.fillText(m.t, x, base);
+      x += ctx.measureText(m.t).width;
+    }
+    base += o.pas;
+  }
+  ctx.restore();
+  return base - o.pas;
+}
+
+function hauteurGrand(ctx: Ctx, c: ContenuEtape): number {
+  if (!c.grand?.length) return 0;
+  return c.grand.reduce((t, l, i) => t + mesurerTitre(ctx, [l], { largeur: GRAND.largeur, capMax: c.grandTailles?.[i] ?? 300 }).cap, GRAND.ecart + (c.grand.length - 1) * GRAND.entre);
+}
+
+/** Le chiffre géant puis la ligne de dessous, à partir du bas de la carte. */
+function sousLaCarte(ctx: Ctx, c: ContenuEtape, bas: number) {
+  if (c.grand?.length) {
+    let y = bas + GRAND.ecart;
+    c.grand.forEach((l, i) => {
+      const r = titreGeant(ctx, [l], { y, largeur: GRAND.largeur, capMax: c.grandTailles?.[i] ?? 300 });
+      bas = r.bas;
+      y = r.bas + GRAND.entre;
+    });
+  }
+  if (!c.sous?.length) return;
+  const st = c.sousTitre ? SOUS_TITRE : SOUS;
+  const ecart = c.grand?.length ? 50 : SOUS.ecart;
+  if (!c.sousTitre && c.sous.every((l) => typeof l === "string")) {
+    lignesCentrees(ctx, c.sous as string[], { y: bas + ecart + 44, police: POLICE.sous, taille: SOUS.taille, pas: SOUS.pas, couleur: COULEUR.texte, largeurMax: 980 });
+    return;
+  }
+  lignesRiches(ctx, c.sous, { y: bas + ecart + 44 * (st.taille / SOUS.taille), police: c.sousTitre ? POLICE.titre : POLICE.sous, taille: st.taille, pas: st.pas, largeurMax: 980 });
+}
 
 /** Hauteur de la carte d'une appli : icône, nom, puis ses lignes de texte. */
 const hauteurCarteAppli = (c: CarteAppli) => 380 + 64 + 118 + 50 + c.texte.length * 72;
@@ -198,7 +264,7 @@ async function etape(ctx: Ctx, s: Slide, c: ContenuEtape) {
       return;
     }
     if (c.sansVideo) {
-      const lignes = [...(c.texte ?? []), ...(c.sous ?? [])];
+      const lignes = [...(c.texte ?? []), ...(c.sous ?? []).map(texteLigne)];
       lignesCentrees(ctx, lignes, { y: BANDEAU.carte + 200, police: POLICE.texte, taille: 58, pas: 80, couleur: COULEUR.texte, largeurMax: 960 });
       return;
     }
@@ -215,19 +281,19 @@ async function etape(ctx: Ctx, s: Slide, c: ContenuEtape) {
   // Ses « 10/10 Skills » laissent 82 px entre le titre et la carte.
   const ecart = c.carte ? 70 : c.sansVideo ? 90 : affiche ? 82 : 17;
   const hCarte = c.carte ? hauteurCarteAppli(c.carte) : c.sansVideo ? (c.texte?.length ?? 0) * TEXTE_SANS_VIDEO.pas : hauteurCarte;
-  const hSous = c.sous?.length ? SOUS.ecart + c.sous.length * SOUS.pas : 0;
+  const st = c.sousTitre ? SOUS_TITRE : SOUS;
+  const hSous = (c.sous?.length ? (c.grand?.length ? 50 : SOUS.ecart) + c.sous.length * st.pas : 0) + hauteurGrand(ctx, c);
   const y0 = Math.round((H - (hTitre + ecart + hCarte + hSous)) / 2 + 24);
   const bas = affiche ? titreParLignes(ctx, c, y0, true) : titreGeant(ctx, c.titre, { ...optTitre, y: y0 }).bas;
   const yCarte = bas + ecart;
   if (c.video) {
-    const bas = await carteYoutube(ctx, c.video, yCarte);
-    if (c.sous?.length) lignesCentrees(ctx, c.sous, { y: bas + SOUS.ecart + 44, police: POLICE.sous, taille: SOUS.taille, pas: SOUS.pas, couleur: COULEUR.texte, largeurMax: 980 });
+    sousLaCarte(ctx, c, await carteYoutube(ctx, c.video, yCarte));
     return;
   }
   if (c.sansVideo) {
     const t = c.texte ?? [];
     if (t.length) lignesCentrees(ctx, t, { y: yCarte + 44, police: POLICE.texte, taille: TEXTE_SANS_VIDEO.taille, pas: TEXTE_SANS_VIDEO.pas, couleur: COULEUR.texte, largeurMax: 980 });
-    if (c.sous?.length) lignesCentrees(ctx, c.sous, { y: yCarte + t.length * TEXTE_SANS_VIDEO.pas + SOUS.ecart + 44, police: POLICE.sous, taille: SOUS.taille, pas: SOUS.pas, couleur: COULEUR.texte, largeurMax: 980 });
+    if (c.sous?.length) lignesCentrees(ctx, c.sous.map(texteLigne), { y: yCarte + t.length * TEXTE_SANS_VIDEO.pas + SOUS.ecart + 44, police: POLICE.sous, taille: SOUS.taille, pas: SOUS.pas, couleur: COULEUR.texte, largeurMax: 980 });
     return;
   }
   if (!c.carte || !s.app) throw new Error("une étape montre une vidéo YouTube ou la carte de son appli (`app`)");

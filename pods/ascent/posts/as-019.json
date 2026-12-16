@@ -1,0 +1,587 @@
+{
+ "id": "as-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+  "vues": 8634,
+  "publie_le": "2026-08-17",
+  "accroche": "6 Marcus Aurelius Quotes to Carry Into The Week"
+ },
+ "titre": {
+  "en": "6 Marcus Aurelius Quotes to Carry Into The Week",
+  "hu": "6 idézet Marcus Aureliustól a hétre",
+  "sr": "6 citata Marka Aurelija za ovu nedelju",
+  "it": "6 citazioni di Marco Aurelio per la settimana",
+  "pt-BR": "6 frases de Marco Aurélio para a semana",
+  "el": "6 ρήσεις του Μάρκου Αυρήλιου για την εβδομάδα",
+  "ro": "6 citate din Marcus Aurelius pentru săptămână"
+ },
+ "legendes": {
+  "en": "#marcusaurelius #quotes #philosophy #knowledge #thinking",
+  "hu": "#marcusaurelius #idézetek #filozófia #tudás #gondolkodás",
+  "sr": "#markoaurelije #citati #filozofija #znanje #razmišljanje",
+  "it": "#marcoaurelio #citazioni #filosofia #conoscenza #pensiero",
+  "pt-BR": "#marcoaurelio #frases #filosofia #conhecimento #pensamento",
+  "el": "#μάρκοςαυρήλιος #ρήσεις #φιλοσοφία #γνώση #σκέψη",
+  "ro": "#marcusaurelius #citate #filozofie #cunoastere #gandire"
+ },
+ "musique": {
+  "titre": "Open",
+  "url": "https://www.tiktok.com/music/open-7657677538592294928"
+ },
+ "notes": "Remake de « 6 Marcus Aurelius Quotes to Carry Into The Week » (8,6 k vues), 7 slides : sa couverture (paysage peint, titre blanc Instrument Serif 150 px, effacé par npm run fond ligne par ligne), puis ses 6 pages de papier déchiré (la même page : son papier propre tiré de ses 6 slides par npm run fond, `pile` + `clair`, son attribution effacée par `efface`), la citation en Instrument Serif 41,6 px, l’attribution en League Spartan Bold 33 px (en grec Inter Display SemiBold). Les citations traduites à la main ; le titre du livre dans la langue (Elmélkedések, Samom sebi, Pensieri, Meditações, Τα εις εαυτόν, Gânduri către sine însuși). La slide d’appli s’ajoute en 5e (après sa 3e citation), même mise en page SANS guillemets (aucune fausse citation), sur la page 5 d’Hemingway recadrée, ramenée à sa teinte, avec le grain de son papier (ses fibres et ses plis, tirés de sa page propre : toutes ses pages sont ce même papier) et son bord déchiré repris de sa slide 2, SANS LOGO.",
+ "images": {
+  "images/source/7674789339485850911/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 1
+  },
+  "images/source/7674789339485850911/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 2
+  },
+  "images/source/7674789339485850911/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 3
+  },
+  "images/source/7674789339485850911/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 4
+  },
+  "images/source/7674789339485850911/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 5
+  },
+  "images/source/7674789339485850911/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 6
+  },
+  "images/source/7674789339485850911/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7674789339485850911",
+   "slide": 7
+  },
+  "images/source/7706437738253290765/5.jpg": {
+   "source": "sa slide (page crème de son post « Hemingway always quit writing mid-thought », 6,3 k vues ; tout son texte effacé, recadrée au format 1080 × 1350, ramenée à la teinte de ce papier-ci, le grain de son papier (fibres, plis) et son bord déchiré repris de sa slide 2)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7706437738253290765",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7674789339485850911/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      266,
+      364,
+      490,
+      145,
+      60
+     ],
+     [
+      262,
+      508,
+      450,
+      145,
+      60
+     ],
+     [
+      266,
+      652,
+      505,
+      145,
+      60
+     ],
+     [
+      266,
+      796,
+      550,
+      145
+     ],
+     [
+      264,
+      940,
+      515,
+      145
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 275,
+    "y": 372,
+    "largeur": 790,
+    "taille": 150,
+    "tailleTitre": 150,
+    "pas": 0.96,
+    "pasTitre": 0.96,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## 6 Marcus\nAurelius\nQuotes to\nCarry Into\nThe Week",
+   "hu": "## 6 idézet\nMarcus\nAureliustól\na hétre",
+   "sr": "## 6 citata\nMarka\nAurelija\nza ovu\nnedelju",
+   "it": "## 6 citazioni\ndi Marco\nAurelio per\nla settimana",
+   "pt-BR": "## 6 frases\nde Marco\nAurélio para\na semana",
+   "el": "## 6 ρήσεις\nτου Μάρκου\nΑυρήλιου\nγια την\nεβδομάδα",
+   "ro": "## 6 citate\ndin Marcus\nAurelius\npentru\nsăptămână",
+   "fond": "images/fond/7674789339485850911/1.jpg"
+  },
+  {
+   "image": "images/source/7674789339485850911/2.jpg",
+   "fond": "images/fond/7674789339485850911/2.jpg",
+   "effacer": {
+    "pile": [],
+    "clair": true,
+    "seuil_pile": 60,
+    "zones": [
+     [
+      95,
+      450,
+      820,
+      180
+     ],
+     [
+      95,
+      712,
+      560,
+      50
+     ]
+    ],
+    "seuil": 70,
+    "dilate": 3
+   },
+   "efface": [
+    [
+     80,
+     440,
+     900,
+     330
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "en": "## “At dawn, when you have trouble getting out of bed,\ntell yourself: I have to go to work—as a human\nbeing.”\n===\nMarcus Aurelius, Meditations, 5.1",
+   "hu": "## „Hajnalban, ha nehezen kelsz ki az ágyból,\nmondd magadnak: dolgozni megyek,\nemberként.”\n===\nMarcus Aurelius, Elmélkedések, 5.1",
+   "sr": "## „U zoru, kad ti je teško da ustaneš iz kreveta,\nreci sebi: idem na posao, kao čovek.”\n===\nMarko Aurelije, Samom sebi, 5.1",
+   "it": "## “All’alba, quando fai fatica ad alzarti dal letto,\ndi’ a te stesso: devo andare al lavoro, come\nessere umano.”\n===\nMarco Aurelio, Pensieri, 5.1",
+   "pt-BR": "## “Ao amanhecer, quando custar sair da cama,\ndiga a si mesmo: tenho de ir trabalhar,\ncomo ser humano.”\n===\nMarco Aurélio, Meditações, 5.1",
+   "el": "## «Την αυγή, όταν δυσκολεύεσαι να σηκωθείς,\nπες στον εαυτό σου: πηγαίνω να δουλέψω,\nως άνθρωπος.»\n===\nΜάρκος Αυρήλιος, Τα εις εαυτόν, 5.1",
+   "ro": "## „În zori, când îți vine greu să te dai jos din pat,\nspune-ți: mă duc la muncă, ca om.”\n===\nMarcus Aurelius, Gânduri către sine însuși, 5.1"
+  },
+  {
+   "image": "images/source/7674789339485850911/3.jpg",
+   "fond": "images/fond/7674789339485850911/3.jpg",
+   "effacer": {
+    "pile": [],
+    "clair": true
+   },
+   "efface": [
+    [
+     80,
+     440,
+     900,
+     330
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "en": "## “The impediment to action advances action.\nWhat stands in the way becomes the way.”\n===\nMarcus Aurelius, Meditations, 5.20",
+   "hu": "## „Ami a cselekvést akadályozza, előre is viszi.\nAmi az utadba áll, az lesz az út.”\n===\nMarcus Aurelius, Elmélkedések, 5.20",
+   "sr": "## „Prepreka delovanju pokreće delovanje.\nOno što ti stoji na putu postaje put.”\n===\nMarko Aurelije, Samom sebi, 5.20",
+   "it": "## “L’impedimento all’azione fa avanzare l’azione.\nCiò che ostacola il cammino diventa il cammino.”\n===\nMarco Aurelio, Pensieri, 5.20",
+   "pt-BR": "## “O impedimento à ação faz a ação avançar.\nO que está no caminho se torna o caminho.”\n===\nMarco Aurélio, Meditações, 5.20",
+   "el": "## «Το εμπόδιο στη δράση προωθεί τη δράση.\nΌ,τι στέκεται στον δρόμο γίνεται ο δρόμος.»\n===\nΜάρκος Αυρήλιος, Τα εις εαυτόν, 5.20",
+   "ro": "## „Piedica în calea acțiunii împinge acțiunea înainte.\nCe-ți stă în cale devine calea.”\n===\nMarcus Aurelius, Gânduri către sine însuși, 5.20"
+  },
+  {
+   "image": "images/source/7674789339485850911/4.jpg",
+   "fond": "images/fond/7674789339485850911/4.jpg",
+   "effacer": {
+    "pile": [],
+    "clair": true
+   },
+   "efface": [
+    [
+     80,
+     440,
+     900,
+     330
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "en": "## “You have power over your mind—not\noutside events. Realize this, and you will\nfind strength.”\n===\nMarcus Aurelius, Meditations, 12.36",
+   "hu": "## „Hatalmad van az elméd fölött, nem a külső\nesemények fölött. Ismerd fel ezt, és erőre\nlelsz.”\n===\nMarcus Aurelius, Elmélkedések, 12.36",
+   "sr": "## „Imaš moć nad svojim umom, ne nad\nspoljnim događajima. Shvati to i naći ćeš\nsnagu.”\n===\nMarko Aurelije, Samom sebi, 12.36",
+   "it": "## “Hai potere sulla tua mente, non sugli eventi\nesterni. Comprendilo e troverai la forza.”\n===\nMarco Aurelio, Pensieri, 12.36",
+   "pt-BR": "## “Você tem poder sobre a sua mente, não sobre\nos acontecimentos externos. Perceba isso e\nencontrará força.”\n===\nMarco Aurélio, Meditações, 12.36",
+   "el": "## «Έχεις εξουσία πάνω στο μυαλό σου, όχι στα\nεξωτερικά γεγονότα. Κατάλαβέ το και θα βρεις\nδύναμη.»\n===\nΜάρκος Αυρήλιος, Τα εις εαυτόν, 12.36",
+   "ro": "## „Ai putere asupra minții tale, nu asupra\nîntâmplărilor din afară. Înțelege asta și vei\ngăsi putere.”\n===\nMarcus Aurelius, Gânduri către sine însuși, 12.36"
+  },
+  {
+   "image": "images/source/7706437738253290765/5.jpg",
+   "efface": [
+    [
+     80,
+     380,
+     880,
+     700
+    ]
+   ],
+   "recadre": [
+    0,
+    45,
+    1080,
+    1350
+   ],
+   "teinte": [
+    235,
+    226,
+    215
+   ],
+   "incruste": [
+    {
+     "image": "images/fond/7674789339485850911/2.jpg",
+     "zone": [
+      0,
+      0,
+      1080,
+      1260
+     ],
+     "vers": [
+      0,
+      0
+     ],
+     "mode": "grain",
+     "rayon": 14
+    },
+    {
+     "image": "images/source/7674789339485850911/2.jpg",
+     "zone": [
+      0,
+      1240,
+      1080,
+      110
+     ],
+     "vers": [
+      0,
+      1240
+     ],
+     "mode": "copie"
+    }
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "app": true,
+   "artura": {
+    "en": "## Pair his words with the art of his world.\nI use the Artura app: one masterpiece a day\nand the story behind it, in a few minutes.\n===\nArt & philosophy",
+    "hu": "## Párosítsd a szavait a világa művészetével.\nÉn az Artura appot használom: napi egy remekmű\nés a mögötte álló történet, pár perc alatt.\n===\nMűvészet és filozófia",
+    "sr": "## Spoji njegove reči sa umetnošću njegovog sveta.\nJa koristim aplikaciju Artura: jedno remek-delo\ndnevno i priču iza njega, za par minuta.\n===\nUmetnost i filozofija",
+    "it": "## Abbina le sue parole all’arte del suo mondo.\nIo uso l’app Artura: un capolavoro al giorno\ne la storia che c’è dietro, in pochi minuti.\n===\nArte e filosofia",
+    "pt-BR": "## Junte as palavras dele à arte do mundo dele.\nEu uso o app Artura: uma obra-prima por dia\ne a história por trás dela, em poucos minutos.\n===\nArte e filosofia",
+    "el": "## Ταίριαξε τα λόγια του με την τέχνη\nτου κόσμου του. Χρησιμοποιώ την εφαρμογή\nArtura: ένα αριστούργημα την ημέρα\nκαι την ιστορία πίσω του, σε λίγα λεπτά.\n===\nΤέχνη και φιλοσοφία",
+    "ro": "## Pune-i cuvintele alături de arta lumii lui.\nEu folosesc aplicația Artura: o capodoperă pe zi\nși povestea din spatele ei, în câteva minute.\n===\nArtă și filozofie"
+   },
+   "en": "## Ten minutes a day is enough to keep learning.\nI use the Sophia app: short lessons written by\nteachers, a quiz after each one, ten minutes a day.\n===\nA daily habit",
+   "hu": "## Napi tíz perc elég, hogy folyamatosan tanulj.\nÉn a Sophia appot használom: tanárok által írt\nrövid leckék, mindegyik után egy kvíz, napi tíz perc.\n===\nNapi szokás",
+   "sr": "## Deset minuta dnevno je dovoljno da stalno učiš.\nJa koristim aplikaciju Sophia: kratke lekcije koje pišu\nprofesori, kviz posle svake, deset minuta dnevno.\n===\nDnevna navika",
+   "it": "## Dieci minuti al giorno bastano per continuare a imparare.\nIo uso l’app Sophia: brevi lezioni scritte da professori,\nun quiz dopo ognuna, dieci minuti al giorno.\n===\nUn’abitudine quotidiana",
+   "pt-BR": "## Dez minutos por dia bastam para continuar aprendendo.\nEu uso o app Sophia: aulas curtas escritas por professores,\num quiz depois de cada uma, dez minutos por dia.\n===\nUm hábito diário",
+   "el": "## Δέκα λεπτά την ημέρα φτάνουν.\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα\nμαθήματα γραμμένα από καθηγητές, ένα κουίζ\nμετά από καθένα, δέκα λεπτά την ημέρα.\n===\nΜια καθημερινή συνήθεια",
+   "ro": "## Zece minute pe zi sunt de ajuns ca să înveți mereu.\nEu folosesc aplicația Sophia: lecții scurte scrise de\nprofesori, un quiz după fiecare, zece minute pe zi.\n===\nUn obicei zilnic"
+  },
+  {
+   "image": "images/source/7674789339485850911/5.jpg",
+   "fond": "images/fond/7674789339485850911/5.jpg",
+   "effacer": {
+    "pile": [],
+    "clair": true
+   },
+   "efface": [
+    [
+     80,
+     440,
+     900,
+     330
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "en": "## “It is possible to live a good life even in the\nmidst of difficulties.”\n===\nMarcus Aurelius, Meditations, 4.49",
+   "hu": "## „A nehézségek közepette is lehet jó életet\nélni.”\n===\nMarcus Aurelius, Elmélkedések, 4.49",
+   "sr": "## „Moguće je živeti dobar život čak i usred\nteškoća.”\n===\nMarko Aurelije, Samom sebi, 4.49",
+   "it": "## “È possibile vivere una buona vita anche\nin mezzo alle difficoltà.”\n===\nMarco Aurelio, Pensieri, 4.49",
+   "pt-BR": "## “É possível viver uma boa vida mesmo\nem meio às dificuldades.”\n===\nMarco Aurélio, Meditações, 4.49",
+   "el": "## «Μπορείς να ζήσεις καλή ζωή ακόμα και\nμέσα στις δυσκολίες.»\n===\nΜάρκος Αυρήλιος, Τα εις εαυτόν, 4.49",
+   "ro": "## „Se poate trăi o viață bună chiar și\nîn mijlocul greutăților.”\n===\nMarcus Aurelius, Gânduri către sine însuși, 4.49"
+  },
+  {
+   "image": "images/source/7674789339485850911/6.jpg",
+   "fond": "images/fond/7674789339485850911/6.jpg",
+   "effacer": {
+    "pile": [],
+    "clair": true
+   },
+   "efface": [
+    [
+     80,
+     440,
+     900,
+     330
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "en": "## “If anyone can refute me—show me I’m\nmaking a mistake or looking at things from\nthe wrong perspective—I’ll gladly change.”\n===\nMarcus Aurelius, Meditations, 8.16",
+   "hu": "## „Ha valaki meg tud cáfolni, ha megmutatja,\nhogy tévedek vagy rossz szemszögből nézem\na dolgokat, szívesen változtatok.”\n===\nMarcus Aurelius, Elmélkedések, 8.16",
+   "sr": "## „Ako neko može da me opovrgne, da mi pokaže\nda grešim ili da stvari gledam iz pogrešnog\nugla, rado ću se promeniti.”\n===\nMarko Aurelije, Samom sebi, 8.16",
+   "it": "## “Se qualcuno può confutarmi, mostrarmi che\nsbaglio o che guardo le cose dalla prospettiva\nsbagliata, cambierò volentieri.”\n===\nMarco Aurelio, Pensieri, 8.16",
+   "pt-BR": "## “Se alguém puder me refutar, me mostrar que\nestou errado ou vendo as coisas pela perspectiva\nerrada, mudarei com prazer.”\n===\nMarco Aurélio, Meditações, 8.16",
+   "el": "## «Αν κάποιος μπορεί να με διαψεύσει, να μου δείξει\nότι κάνω λάθος ή ότι βλέπω τα πράγματα από\nλάθος οπτική, θα αλλάξω με χαρά.»\n===\nΜάρκος Αυρήλιος, Τα εις εαυτόν, 8.16",
+   "ro": "## „Dacă cineva mă poate contrazice, să-mi arate\ncă greșesc sau că privesc lucrurile dintr-o\nperspectivă greșită, mă voi schimba cu bucurie.”\n===\nMarcus Aurelius, Gânduri către sine însuși, 8.16"
+  },
+  {
+   "image": "images/source/7674789339485850911/7.jpg",
+   "fond": "images/fond/7674789339485850911/7.jpg",
+   "effacer": {
+    "pile": [],
+    "clair": true
+   },
+   "efface": [
+    [
+     80,
+     440,
+     900,
+     330
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 462,
+    "largeur": 800,
+    "taille": 41.6,
+    "tailleTitre": 41.6,
+    "pas": 1.394,
+    "pasTitre": 1.394,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "motSeul": true,
+    "limite": 700
+   },
+   "bloc2": {
+    "x": 109,
+    "y": 724,
+    "largeur": 860,
+    "taille": 33,
+    "tailleTitre": 33,
+    "pas": 1.3,
+    "pasTitre": 1.3,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(18,14,10)",
+    "couleurTitre": "rgb(18,14,10)",
+    "police": "spartan",
+    "motSeul": true,
+    "limite": 1250
+   },
+   "en": "## “You could leave life right now. Let that\ndetermine what you do and say and think.”\n===\nMarcus Aurelius, Meditations, 2.11",
+   "hu": "## „Most is itt hagyhatnád az életet. Ez határozza\nmeg, mit teszel, mondasz és gondolsz.”\n===\nMarcus Aurelius, Elmélkedések, 2.11",
+   "sr": "## „Mogao bi odmah da napustiš život. Neka to\nodredi šta radiš, govoriš i misliš.”\n===\nMarko Aurelije, Samom sebi, 2.11",
+   "it": "## “Potresti lasciare la vita in questo momento.\nLascia che questo decida ciò che fai, dici e pensi.”\n===\nMarco Aurelio, Pensieri, 2.11",
+   "pt-BR": "## “Você poderia deixar a vida agora mesmo.\nDeixe que isso determine o que você faz, diz e pensa.”\n===\nMarco Aurélio, Meditações, 2.11",
+   "el": "## «Θα μπορούσες να φύγεις από τη ζωή\nτώρα αμέσως. Ας καθορίζει αυτό ό,τι\nκάνεις, λες και σκέφτεσαι.»\n===\nΜάρκος Αυρήλιος, Τα εις εαυτόν, 2.11",
+   "ro": "## „Ai putea părăsi viața chiar acum. Lasă asta\nsă hotărască ce faci, ce spui și ce gândești.”\n===\nMarcus Aurelius, Gânduri către sine însuși, 2.11"
+  }
+ ]
+}

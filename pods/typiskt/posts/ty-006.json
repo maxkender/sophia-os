@@ -1,0 +1,485 @@
+{
+ "id": "ty-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+  "vues": 312700,
+  "publie_le": "2024-11-18",
+  "accroche": "5 TECKEN PÅ ATT DU HAR ADHD"
+ },
+ "titre": {
+  "sv": "5 tecken på att du har ADHD",
+  "en": "5 signs that you have ADHD",
+  "hu": "5 jel: nálad is lehet ADHD",
+  "tr": "5 i̇şaret: sende de olabi̇li̇r DEHB",
+  "sr": "5 znakova da imaš ADHD",
+  "it": "5 segnali che soffri di ADHD",
+  "pt-BR": "5 sinais de que você tem TDAH"
+ },
+ "legendes": {
+  "sv": "Någon som kan relatera? 😂 #adhd #adhdtiktok #adhdcheck #adhdsvenska",
+  "en": "Can anyone relate? 😂 #adhd #adhdtiktok #adhdcheck #fyp",
+  "hu": "Valaki más is így van ezzel? 😂 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Kendini bulan var mı? 😂 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li se neko pronalazi? 😂 #adhd #adhdcheck #fyp #srbija",
+  "it": "Qualcuno si rivede? 😂 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Alguém se identifica? 😂 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296627417131633441"
+ },
+ "notes": "Son post du 18/11/2024 (313 k), en 1080 × 1920 : couverture en capitales manuscrites (gardées au pixel près en sv ; réécrites en Fredoka penchée dans les autres langues, son « ADHD » gardé sauf tr « DEHB » et pt-BR « TDAH »), 5 points, son « @typisktadhd » bleu effacé. Sa slide bleu clair « Om du vill veta mer… hemsida » devient la slide Artura, comme ty-005 (même slide chez lui).",
+ "images": {
+  "images/source/7438627663100546336/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 1
+  },
+  "images/source/7438627663100546336/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 2
+  },
+  "images/source/7438627663100546336/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 3
+  },
+  "images/source/7438627663100546336/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 4
+  },
+  "images/source/7438627663100546336/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 5
+  },
+  "images/source/7438627663100546336/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 6
+  },
+  "images/source/7438627663100546336/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7438627663100546336",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7438627663100546336/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 102,
+     "pas": 148,
+     "couleur": "#6a969e",
+     "cx": 535,
+     "largeur": 900,
+     "base": 594,
+     "ancre": "bas",
+     "min": 300,
+     "max": 625,
+     "zone": [
+      100,
+      330,
+      880,
+      280
+     ],
+     "police": "main",
+     "garder": "5 TECKEN PÅ ATT\nDU HAR"
+    },
+    {
+     "id": "m",
+     "taille": 170,
+     "pas": 170,
+     "couleur": "#6a959c",
+     "cx": 540,
+     "largeur": 900,
+     "base": 795,
+     "ancre": "haut",
+     "min": 610,
+     "max": 840,
+     "zone": [
+      310,
+      632,
+      460,
+      178
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    }
+   ],
+   "sv": {
+    "t": "5 TECKEN PÅ ATT\nDU HAR",
+    "m": "ADHD"
+   },
+   "en": {
+    "t": "5 SIGNS THAT\nYOU HAVE",
+    "m": "ADHD"
+   },
+   "hu": {
+    "t": "5 JEL: NÁLAD\nIS LEHET",
+    "m": "ADHD"
+   },
+   "tr": {
+    "t": "5 İŞARET: SENDE\nDE OLABİLİR",
+    "m": "DEHB"
+   },
+   "sr": {
+    "t": "5 ZNAKOVA\nDA IMAŠ",
+    "m": "ADHD"
+   },
+   "it": {
+    "t": "5 SEGNALI CHE\nSOFFRI DI",
+    "m": "ADHD"
+   },
+   "pt-BR": {
+    "t": "5 SINAIS DE QUE\nVOCÊ TEM",
+    "m": "TDAH"
+   }
+  },
+  {
+   "image": "images/source/7438627663100546336/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 880,
+     "base": 369,
+     "ancre": "haut",
+     "min": 250,
+     "max": 715,
+     "zone": [
+      100,
+      305,
+      880,
+      380
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du hittar en ny hobby och köper allt som behövs, men tappar intresset efter 3 dagar."
+   },
+   "en": {
+    "t": "You find a new hobby and buy everything you need, but lose interest after 3 days."
+   },
+   "hu": {
+    "t": "Találsz egy új hobbit, megveszel hozzá mindent, aztán 3 nap múlva elveszted az érdeklődésed."
+   },
+   "tr": {
+    "t": "Yeni bir hobi buluyorsun, gereken her şeyi alıyorsun ama 3 gün sonra ilgini kaybediyorsun."
+   },
+   "sr": {
+    "t": "Nađeš novi hobi i kupiš sve što treba, ali posle 3 dana izgubiš interesovanje."
+   },
+   "it": {
+    "t": "Trovi un nuovo hobby e compri tutto il necessario, ma dopo 3 giorni perdi interesse."
+   },
+   "pt-BR": {
+    "t": "Você acha um hobby novo e compra tudo o que precisa, mas perde o interesse em 3 dias."
+   },
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7438627663100546336/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 880,
+     "base": 474,
+     "ancre": "haut",
+     "min": 250,
+     "max": 728,
+     "zone": [
+      100,
+      410,
+      880,
+      190
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du hatar när folk går eller pratar långsamt."
+   },
+   "en": {
+    "t": "You hate it when people walk or talk slowly."
+   },
+   "hu": {
+    "t": "Utálod, ha valaki lassan jár vagy beszél."
+   },
+   "tr": {
+    "t": "Yavaş yürüyen ya da konuşan insanlardan nefret ediyorsun."
+   },
+   "sr": {
+    "t": "Mrziš kad ljudi sporo hodaju ili pričaju."
+   },
+   "it": {
+    "t": "Odi quando la gente cammina o parla lentamente."
+   },
+   "pt-BR": {
+    "t": "Você odeia quando as pessoas andam ou falam devagar."
+   },
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7438627663100546336/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 880,
+     "base": 481,
+     "ancre": "haut",
+     "min": 250,
+     "max": 696,
+     "zone": [
+      100,
+      417,
+      880,
+      285
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du har 25 flikar öppna på datorn för att hålla koll på allt du gör."
+   },
+   "en": {
+    "t": "You have 25 tabs open on your computer to keep track of everything you do."
+   },
+   "hu": {
+    "t": "25 fül van nyitva a gépeden, hogy mindent nyomon kövess, amit csinálsz."
+   },
+   "tr": {
+    "t": "Yaptığın her şeyi takip etmek için bilgisayarında 25 sekme açık."
+   },
+   "sr": {
+    "t": "Imaš 25 otvorenih kartica na računaru da ti ništa ne promakne."
+   },
+   "it": {
+    "t": "Hai 25 schede aperte sul computer per tenere traccia di tutto quello che fai."
+   },
+   "pt-BR": {
+    "t": "Você tem 25 abas abertas no computador pra acompanhar tudo o que faz."
+   },
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7438627663100546336/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 96,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 900,
+     "base": 335,
+     "ancre": "haut",
+     "min": 250,
+     "max": 806,
+     "zone": [
+      80,
+      272,
+      920,
+      460
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Du får nya idéer klockan 23:00 på natten och börjar möblera om hela rummet eller blir inspirerad att börja träna."
+   },
+   "en": {
+    "t": "You get new ideas at 11 PM and start rearranging your whole room or suddenly feel inspired to start working out."
+   },
+   "hu": {
+    "t": "Este 11-kor új ötleteid támadnak, és elkezded átrendezni az egész szobát, vagy hirtelen edzeni akarsz."
+   },
+   "tr": {
+    "t": "Gece 23:00'te aklına yeni fikirler geliyor ve bütün odayı yeniden düzenlemeye ya da spora başlamak istiyorsun."
+   },
+   "sr": {
+    "t": "U 23:00 dobiješ nove ideje i počneš da preuređuješ celu sobu ili te uhvati inspiracija da počneš da treniraš."
+   },
+   "it": {
+    "t": "Alle 23:00 ti vengono nuove idee e inizi a risistemare tutta la stanza o ti viene voglia di allenarti."
+   },
+   "pt-BR": {
+    "t": "Às 23:00 você tem ideias novas e começa a mudar o quarto todo ou se inspira a começar a treinar."
+   },
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7438627663100546336/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 68.5,
+     "pas": 95,
+     "couleur": "#fdfbf5",
+     "cx": 540,
+     "largeur": 880,
+     "base": 351,
+     "ancre": "haut",
+     "min": 250,
+     "max": 674,
+     "zone": [
+      100,
+      287,
+      880,
+      365
+     ]
+    }
+   ],
+   "sv": {
+    "t": "När en kompis delar ett problem ger du alltid lösningar, även om de inte bad om det."
+   },
+   "en": {
+    "t": "When a friend shares a problem, you always give solutions, even if they didn't ask for them."
+   },
+   "hu": {
+    "t": "Ha egy barátod elmondja egy gondját, mindig megoldást adsz, még ha nem is kérte."
+   },
+   "tr": {
+    "t": "Bir arkadaşın derdini anlattığında hep çözüm sunuyorsun, istemese bile."
+   },
+   "sr": {
+    "t": "Kad ti drug ispriča problem, uvek mu daješ rešenja, čak i kad to nije tražio."
+   },
+   "it": {
+    "t": "Quando un amico ti racconta un problema, gli dai sempre soluzioni, anche se non te le ha chieste."
+   },
+   "pt-BR": {
+    "t": "Quando um amigo conta um problema, você sempre dá soluções, mesmo sem ele pedir."
+   },
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ]
+  },
+  {
+   "image": "images/source/7438627663100546336/7.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 494,
+     "ancre": "haut",
+     "min": 360,
+     "max": 720,
+     "zone": [
+      80,
+      388,
+      900,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 830,
+     "ancre": "haut",
+     "min": 740,
+     "max": 1136,
+     "zone": [
+      80,
+      768,
+      900,
+      280
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

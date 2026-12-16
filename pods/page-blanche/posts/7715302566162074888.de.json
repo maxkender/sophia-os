@@ -1,0 +1,363 @@
+{
+ "post_id": "7715302566162074888",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 99,
+      "l": 232,
+      "h": 233,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       140,
+       99,
+       232,
+       233
+      ]
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 94,
+      "l": 242,
+      "h": 243,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       419,
+       94,
+       242,
+       243
+      ]
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 99,
+      "l": 233,
+      "h": 234,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       707,
+       99,
+       233,
+       234
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 400,
+      "l": 960,
+      "taille": 56,
+      "texte": "wie du in 3 Monaten NICHT WIEDERZUERKENNEN bist",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 650,
+      "l": 960,
+      "taille": 30,
+      "texte": "(Uni-Edition)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 740,
+      "l": 540,
+      "h": 580,
+      "source": "sources/os_21b2bb54.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "lern, für dich einzustehen",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "stell Fragen in der Vorlesung, sprich mit deinen Profs, wenn du feststeckst, und hör auf, so zu tun, als würdest du etwas verstehen, nur um nicht dumm dazustehen. wenn du Hilfe brauchst, frag. wenn du anderer Meinung bist, erklär warum. dumm dastehen ist viel besser als dumm sein.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 962,
+      "l": 550,
+      "h": 344,
+      "source": "sources/7715302566162074888_2.jpg",
+      "boite": [
+       484,
+       962,
+       550,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "beweg dich regelmäßig",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "ein paar Mal die Woche Krafttraining, ein Sport oder mehr Laufen zwischen den Kursen. such dir etwas, das du auch durchziehst, wenn die Uni stressig wird. drei Monate Regelmäßigkeit bringen dir mehr als eine harte Woche und danach zwei Monate Sportpause.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_3.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "bring deinen Schlaf unter Kontrolle",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "du musst kein 5-Uhr-Mensch werden. hör nur auf, nach der Zeit, zu der du schlafen wolltest, noch 30 Minuten dranzuhängen. steh ungefähr zur gleichen Zeit auf und opfere keine ganze Nacht für etwas, das du früher hättest anfangen können. du merkst es zuerst an Laune, Fokus und Energie.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_4.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "hör auf, zu allem ja zu sagen",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "du musst nicht zu jeder Party, in jedes Gruppenprojekt oder jede Einladung annehmen, nur weil jemand gefragt hat. such dir aus, was du willst, und schütz die Zeit für Uni, Schlaf und dich selbst. sozial sein ist gut. für dich selbst nie verfügbar sein nicht.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 874,
+      "l": 550,
+      "h": 432,
+      "source": "sources/7715302566162074888_5.jpg",
+      "boite": [
+       484,
+       874,
+       550,
+       432
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "werd irgendwo zum bekannten Gesicht",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "geh zu denselben Treffen einer Hochschulgruppe, zu Campus-Events oder lern regelmäßig im selben Raum. du musst nicht die interessanteste Person im Raum sein. tauch einfach oft genug auf, dass man dich erkennt. Vertrautheit macht es viel leichter, ins Gespräch zu kommen.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_6.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 150,
+      "l": 920,
+      "taille": 56,
+      "texte": "lern über den Lehrplan hinaus",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 400,
+      "l": 520,
+      "taille": 31,
+      "texte": "du hast bestimmt eine Liste mit Dingen, die dich interessieren, für die du nie Zeit hast: Kunst, Geschichte, wie das Universum begann.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 591,
+      "l": 520,
+      "taille": 31,
+      "texte": "ich mache zwischen den Vorlesungen eine 5-Minuten-Lektion am Tag in [[der Sophia-App.]] heute: wie der Urknall ablief.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 782,
+      "l": 520,
+      "taille": 31,
+      "texte": "drei Monate so, und du hast in jedem Gespräch etwas zu sagen.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 610,
+      "y": 400,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 960,
+      "l": 380,
+      "h": 153,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

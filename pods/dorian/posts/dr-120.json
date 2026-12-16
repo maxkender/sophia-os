@@ -1,0 +1,200 @@
+{
+ "id": "dr-120",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7693684060786347284",
+  "vues": 21800,
+  "publie_le": "2026-10-06",
+  "accroche": "5 niche ways to get smarter without studying"
+ },
+ "titre": {
+  "en": "5 niche ways to get smarter without studying",
+  "hr": "5 nišnih načina da postaneš pametniji bez učenja",
+  "fi": "5 nicheä tapaa tulla fiksummaksi opiskelematta",
+  "lt": "5 nišiniai būdai protingėti nesimokant",
+  "lv": "5 nišas veidi, kā kļūt gudrākam bez mācīšanās"
+ },
+ "legendes": {
+  "en": "#niche #lockedin #selfimprovement #superintelligence",
+  "hr": "#niša #lockedin #samorazvoj #znanje",
+  "fi": "#niche #lockedin #itsensäkehittäminen #tieto",
+  "lt": "#niša #lockedin #saviugda #žinios",
+  "lv": "#niša #lockedin #pašattīstība #zināšanas"
+ },
+ "musique": {
+  "titre": "original sound - 𝕷𝖆𝖓𝖌𝖚𝕱𝖎𝖑𝖒𝖘",
+  "url": "https://www.tiktok.com/music/original-sound-7291278974100622112"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche ways to get smarter without studying », 21,8 k vues, 06/10) : ses cinq méthodes réécrites (titre, texte noir en paragraphes). Pas de slide d'appli chez lui : Sophia entre dans sa 3e méthode (« keep a stupid-things list » : chercher la réponse dans une leçon Sophia), téléphone « cours », pour garder cinq méthodes. Images Seedream sans visage ni tableau protégé. En, hr, fi, lt, lv.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche ways to get smarter without studying",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(save for later)"
+   },
+   "hr": {
+    "titre": "5 nišnih načina da postaneš pametniji bez učenja",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(spremi za kasnije)"
+   },
+   "fi": {
+    "titre": "5 nicheä tapaa tulla fiksummaksi opiskelematta",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(tallenna myöhemmäksi)"
+   },
+   "lt": {
+    "titre": "5 nišiniai būdai protingėti nesimokant",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(išsaugok vėlesniam)"
+   },
+   "lv": {
+    "titre": "5 nišas veidi, kā kļūt gudrākam bez mācīšanās",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(saglabā vēlākam)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "compare unrelated things",
+    "texte": "take something you're trying to understand and compare it to something completely different.\n\nwhy is debugging like detective work?\nwhy does a city behave like an ant colony?\n\nweird connections force your brain to look for hidden patterns instead of memorising facts.",
+    "image": "images/pomme-ampoule.jpg"
+   },
+   "hr": {
+    "titre": "uspoređuj nepovezane stvari",
+    "texte": "uzmi nešto što pokušavaš shvatiti i usporedi to s nečim potpuno drugačijim.\n\nzašto je debugiranje kao detektivski posao?\nzašto se grad ponaša kao mravinjak?\n\nčudne veze tjeraju mozak da traži skrivene obrasce umjesto da pamti činjenice.",
+    "image": "images/pomme-ampoule.jpg"
+   },
+   "fi": {
+    "titre": "vertaa toisiinsa liittymättömiä asioita",
+    "texte": "ota jokin, jota yrität ymmärtää, ja vertaa sitä johonkin täysin erilaiseen.\n\nmiksi debuggaus on kuin etsivän työtä?\nmiksi kaupunki toimii kuin muurahaiskeko?\n\noudot yhteydet pakottavat aivot etsimään piilossa olevia kaavoja faktojen opettelun sijaan.",
+    "image": "images/pomme-ampoule.jpg"
+   },
+   "lt": {
+    "titre": "lygink nesusijusius dalykus",
+    "texte": "paimk tai, ką bandai suprasti, ir palygink su kuo nors visai kitokiu.\n\nkodėl derinimas primena detektyvo darbą?\nkodėl miestas elgiasi kaip skruzdėlynas?\n\nkeisti ryšiai verčia smegenis ieškoti paslėptų dėsningumų, o ne kalti faktų.",
+    "image": "images/pomme-ampoule.jpg"
+   },
+   "lv": {
+    "titre": "salīdzini nesaistītas lietas",
+    "texte": "ņem to, ko mēģini saprast, un salīdzini ar kaut ko pavisam citu.\n\nkāpēc atkļūdošana ir kā detektīva darbs?\nkāpēc pilsēta uzvedas kā skudru pūznis?\n\ndīvaini savienojumi liek smadzenēm meklēt slēptas likumsakarības, nevis iekalt faktus.",
+    "image": "images/pomme-ampoule.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "make predictions before looking things up",
+    "texte": "guess your answer before you google it.\n\nwhat do you think will happen? why?\n\nthen check how close you were.\n\nyou're training your brain to think.",
+    "image": "images/boule-cristal.jpg"
+   },
+   "hr": {
+    "titre": "predviđaj prije nego što pogledaš",
+    "texte": "pogodi odgovor prije nego što ga guglaš.\n\nšto misliš da će se dogoditi? zašto?\n\nonda provjeri koliko si bio blizu.\n\ntreniraš mozak da razmišlja.",
+    "image": "images/boule-cristal.jpg"
+   },
+   "fi": {
+    "titre": "ennusta ennen kuin tarkistat",
+    "texte": "arvaa vastaus ennen kuin googlaat sen.\n\nmitä luulet tapahtuvan? miksi?\n\ntarkista sitten, kuinka lähelle osuit.\n\nopetat aivosi ajattelemaan.",
+    "image": "images/boule-cristal.jpg"
+   },
+   "lt": {
+    "titre": "spėk prieš pasitikrindamas",
+    "texte": "atspėk atsakymą prieš jį pagooglindamas.\n\nkas, tavo manymu, nutiks? kodėl?\n\ntada patikrink, kiek buvai arti.\n\ntreniruoji smegenis mąstyti.",
+    "image": "images/boule-cristal.jpg"
+   },
+   "lv": {
+    "titre": "prognozē, pirms pārbaudi",
+    "texte": "uzmini atbildi, pirms to iegoogle.\n\nkas, tavuprāt, notiks? kāpēc?\n\ntad pārbaudi, cik tuvu biji.\n\ntu trenē smadzenes domāt.",
+    "image": "images/boule-cristal.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "keep a \"stupid-things\" list",
+    "texte": "every time you hear something you don't fully understand, write it down.\n\nwe usually don't \"remember it later\".\n\nthen chase down the answer: i look mine up in a short lesson on sophia.",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "vodi popis „glupih stvari“",
+    "texte": "svaki put kad čuješ nešto što ne razumiješ do kraja, zapiši to.\n\nobično se „kasnije“ ne sjetimo.\n\nonda potraži odgovor: ja svoje tražim u kratkoj lekciji na sophiji.",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "pidä ”tyhmien asioiden” listaa",
+    "texte": "aina kun kuulet jotain, mitä et täysin ymmärrä, kirjoita se ylös.\n\nyleensä emme ”muista myöhemmin”.\n\netsi sitten vastaus: minä etsin omani lyhyestä oppitunnista sophiassa.",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "vesk „kvailų dalykų“ sąrašą",
+    "texte": "kaskart išgirdęs ką nors, ko iki galo nesupranti, užsirašyk.\n\npaprastai „vėliau“ neprisimename.\n\ntada susirask atsakymą: aš savo ieškau trumpoje pamokoje sophia.",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "ved „muļķīgo lietu“ sarakstu",
+    "texte": "katru reizi, kad dzirdi kaut ko, ko līdz galam nesaproti, pieraksti.\n\nparasti mēs „vēlāk“ neatceramies.\n\ntad sameklē atbildi: es savējās meklēju īsā nodarbībā sophia.",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "argue the opposite side",
+    "texte": "take something you strongly believe in.\n\nnow build the strongest possible argument against yourself.\n\nyou might discover you're wrong.\n\nor, even worse, that you don't know why you're right.",
+    "image": "images/roi-echecs.jpg"
+   },
+   "hr": {
+    "titre": "brani suprotnu stranu",
+    "texte": "uzmi nešto u što čvrsto vjeruješ.\n\nsad složi najjači mogući argument protiv sebe.\n\nmožda otkriješ da nisi u pravu.\n\nili, još gore, da ne znaš zašto si u pravu.",
+    "image": "images/roi-echecs.jpg"
+   },
+   "fi": {
+    "titre": "puolusta vastakkaista kantaa",
+    "texte": "ota jokin, mihin uskot vahvasti.\n\nrakenna nyt vahvin mahdollinen argumentti itseäsi vastaan.\n\nehkä huomaat olevasi väärässä.\n\ntai vielä pahempaa: ettet tiedä, miksi olet oikeassa.",
+    "image": "images/roi-echecs.jpg"
+   },
+   "lt": {
+    "titre": "gink priešingą pusę",
+    "texte": "paimk tai, kuo tvirtai tiki.\n\ndabar sukurk stipriausią įmanomą argumentą prieš save.\n\ngal atrasi, kad klysti.\n\no dar blogiau, kad nežinai, kodėl esi teisus.",
+    "image": "images/roi-echecs.jpg"
+   },
+   "lv": {
+    "titre": "aizstāvi pretējo pusi",
+    "texte": "ņem kaut ko, kam stingri tici.\n\ntagad uzbūvē spēcīgāko iespējamo argumentu pret sevi.\n\nvarbūt atklāsi, ka kļūdies.\n\nvai vēl ļaunāk, ka nezini, kāpēc tev ir taisnība.",
+    "image": "images/roi-echecs.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "question everything",
+    "texte": "when someone makes a confident claim, ask yourself:\n\n\"how do we know that's true?\"\n\nlook for the evidence and what might be missing.\n\nalso makes you harder to manipulate.",
+    "image": "images/loupe-documents.jpg"
+   },
+   "hr": {
+    "titre": "preispituj sve",
+    "texte": "kad netko nešto samouvjereno tvrdi, pitaj se:\n\n„kako znamo da je to istina?“\n\ntraži dokaze i ono što možda nedostaje.\n\nusput te je i teže izmanipulirati.",
+    "image": "images/loupe-documents.jpg"
+   },
+   "fi": {
+    "titre": "kyseenalaista kaikki",
+    "texte": "kun joku esittää varman väitteen, kysy itseltäsi:\n\n”mistä tiedämme, että se on totta?”\n\netsi todisteita ja sitä, mikä saattaa puuttua.\n\nlisäksi sinua on vaikeampi manipuloida.",
+    "image": "images/loupe-documents.jpg"
+   },
+   "lt": {
+    "titre": "abejok viskuo",
+    "texte": "kai kas nors užtikrintai ką nors teigia, paklausk savęs:\n\n„iš kur žinome, kad tai tiesa?“\n\nieškok įrodymų ir to, ko gali trūkti.\n\nbe to, tavimi sunkiau manipuliuoti.",
+    "image": "images/loupe-documents.jpg"
+   },
+   "lv": {
+    "titre": "apšaubi visu",
+    "texte": "kad kāds kaut ko pārliecināti apgalvo, pajautā sev:\n\n„no kurienes mēs zinām, ka tā ir taisnība?“\n\nmeklē pierādījumus un to, kas varētu trūkt.\n\nturklāt ar tevi kļūst grūtāk manipulēt.",
+    "image": "images/loupe-documents.jpg"
+   }
+  }
+ ]
+}

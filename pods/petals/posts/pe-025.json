@@ -1,0 +1,579 @@
+{
+  "id": "pe-025",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+    "vues": 359600,
+    "publie_le": "2026-09-01",
+    "accroche": "the art of not needing them back"
+  },
+  "titre": {
+    "en": "the art of not needing them back",
+    "hu": "a művészet, hogy ne legyen rájuk szükséged",
+    "sr": "umetnost da ti više nisu potrebni",
+    "it": "l'arte di non aver più bisogno di loro",
+    "pt-BR": "a arte de não precisar deles de volta",
+    "ro": "arta de a nu mai avea nevoie de ei",
+    "el": "η τέχνη του να μην τους χρειάζεσαι πίσω"
+  },
+  "legendes": {
+    "en": "#detachment #power",
+    "hu": "#elengedés #erő",
+    "sr": "#odvajanje #moć",
+    "it": "#distacco #potere",
+    "pt-BR": "#desapego #poder",
+    "ro": "#detașare #putere",
+    "el": "#αποστασιοποίηση #δύναμη"
+  },
+  "musique": {
+    "titre": "Plage Coquillage",
+    "url": "https://www.tiktok.com/music/plage-coquillage-7359401949991897861"
+  },
+  "notes": "@petalsofemily, illustrations pleine page, texte « Classique » de TikTok (TikTok Sans) blanc, effacé par retouche par exemples",
+  "images": {
+    "images/source/7680585153126714638/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 1
+    },
+    "images/source/7680585153126714638/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 2
+    },
+    "images/source/7680585153126714638/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 3
+    },
+    "images/source/7680585153126714638/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 4
+    },
+    "images/source/7680585153126714638/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 5
+    },
+    "images/source/7680585153126714638/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 6
+    },
+    "images/source/7680585153126714638/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7680585153126714638",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/courbet-ruisseau.jpg": {
+      "musee": "The Met",
+      "id": "436010",
+      "titre": "A Brook in the Forest",
+      "artiste": "Gustave Courbet",
+      "date": "ca. 1868–77",
+      "url": "https://www.metmuseum.org/art/collection/search/436010"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 67,
+          "base": 598.4,
+          "taille": 55.2,
+          "pas": 78.3,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 68,
+          "apres": "t",
+          "ecart": 98.1,
+          "taille": 33.0,
+          "pas": 48,
+          "largeur": 600,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          50,
+          545,
+          640,
+          300
+        ]
+      ],
+      "image": "images/source/7680585153126714638/1.jpg",
+      "en": {
+        "t": "the art of not needing them back",
+        "c": "(why detachment is the real power move)"
+      },
+      "hu": {
+        "t": "a művészet, hogy ne legyen rájuk szükséged",
+        "c": "(miért az elengedés az igazi erő)"
+      },
+      "sr": {
+        "t": "umetnost da ti više nisu potrebni",
+        "c": "(zašto je odvajanje pravi potez moći)"
+      },
+      "it": {
+        "t": "l'arte di non aver più bisogno di loro",
+        "c": "(perché il distacco è la vera mossa di potere)"
+      },
+      "pt-BR": {
+        "t": "a arte de não precisar deles de volta",
+        "c": "(por que o desapego é a verdadeira jogada de poder)"
+      },
+      "ro": {
+        "t": "arta de a nu mai avea nevoie de ei",
+        "c": "(de ce detașarea e adevărata mișcare de putere)"
+      },
+      "el": {
+        "t": "η τέχνη του να μην τους χρειάζεσαι πίσω",
+        "c": "(γιατί η αποστασιοποίηση είναι η πραγματική δύναμη)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 27,
+          "base": 475.2,
+          "taille": 55.0,
+          "pas": 78.3,
+          "largeur": 460,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 28,
+          "apres": "t",
+          "ecart": 101.2,
+          "taille": 33.0,
+          "pas": 47,
+          "largeur": 460,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          15,
+          420,
+          475,
+          615
+        ]
+      ],
+      "image": "images/source/7680585153126714638/2.jpg",
+      "en": {
+        "t": "1. silence is louder than chasing",
+        "c": "the moment you stop reaching out, something shifts. not in them — in you. you start hearing your own voice again instead of echoing theirs. that quiet? it's yours. protect it."
+      },
+      "hu": {
+        "t": "1. a csend hangosabb a hajszánál",
+        "c": "abban a pillanatban, hogy abbahagyod a keresésüket, valami megváltozik. nem bennük — benned. újra a saját hangodat hallod, nem az ő visszhangjukat. az a csend? a tiéd. vigyázz rá."
+      },
+      "sr": {
+        "t": "1. tišina je glasnija od jurenja",
+        "c": "onog trena kad prestaneš da se javljaš, nešto se pomeri. ne u njima — u tebi. ponovo čuješ svoj glas umesto da ponavljaš njihov. ta tišina? tvoja je. čuvaj je."
+      },
+      "it": {
+        "t": "1. il silenzio è più forte della rincorsa",
+        "c": "nel momento in cui smetti di cercarli, qualcosa cambia. non in loro — in te. ricominci a sentire la tua voce invece di fare eco alla loro. quella quiete? è tua. proteggila."
+      },
+      "pt-BR": {
+        "t": "1. o silêncio fala mais alto que correr atrás",
+        "c": "no momento em que você para de procurar, algo muda. não neles — em você. você volta a ouvir a sua própria voz em vez de ecoar a deles. esse silêncio? é seu. proteja."
+      },
+      "ro": {
+        "t": "1. tăcerea e mai puternică decât alergatul după ei",
+        "c": "din clipa în care nu-i mai cauți, ceva se schimbă. nu în ei — în tine. începi să-ți auzi iar propria voce în loc să le fii ecou. liniștea aceea? e a ta. protejeaz-o."
+      },
+      "el": {
+        "t": "1. η σιωπή είναι πιο δυνατή από το κυνήγι",
+        "c": "τη στιγμή που σταματάς να τους ψάχνεις, κάτι αλλάζει. όχι σε αυτούς — σε σένα. αρχίζεις να ακούς ξανά τη δική σου φωνή αντί να γίνεσαι η ηχώ τους. αυτή η ησυχία; είναι δική σου. προστάτευσέ τη."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 27,
+          "base": 500.2,
+          "taille": 55.0,
+          "pas": 78.3,
+          "largeur": 466,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 28,
+          "apres": "t",
+          "ecart": 99.2,
+          "taille": 33.0,
+          "pas": 47,
+          "largeur": 466,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          12,
+          445,
+          500,
+          565
+        ]
+      ],
+      "image": "images/source/7680585153126714638/3.jpg",
+      "en": {
+        "t": "2. detachment isn't cold, it's clarity",
+        "c": "people confuse pulling away with not caring. but you cared so much it almost cost you yourself. detachment is just choosing to keep what's left of you intact."
+      },
+      "hu": {
+        "t": "2. az elengedés nem hideg, hanem tiszta",
+        "c": "az emberek összekeverik a távolodást a közönnyel. de te annyira törődtél, hogy majdnem önmagadba került. az elengedés csak annyi, hogy megőrzöd, ami megmaradt belőled."
+      },
+      "sr": {
+        "t": "2. odvajanje nije hladnoća, to je jasnoća",
+        "c": "ljudi brkaju povlačenje sa ravnodušnošću. ali toliko ti je bilo stalo da te je skoro koštalo tebe same. odvajanje je samo izbor da sačuvaš ono što je ostalo od tebe."
+      },
+      "it": {
+        "t": "2. il distacco non è freddezza, è chiarezza",
+        "c": "la gente confonde allontanarsi con non tenerci. ma ci tenevi così tanto che ti è quasi costato te stessa. il distacco è solo scegliere di tenere intatto ciò che resta di te."
+      },
+      "pt-BR": {
+        "t": "2. desapego não é frieza, é clareza",
+        "c": "as pessoas confundem se afastar com não se importar. mas você se importou tanto que quase custou você mesma. desapego é só escolher manter inteiro o que sobrou de você."
+      },
+      "ro": {
+        "t": "2. detașarea nu e răceală, e claritate",
+        "c": "oamenii confundă retragerea cu nepăsarea. dar ți-a păsat atât de mult încât aproape te-a costat pe tine. detașarea e doar alegerea de a păstra întreg ce a rămas din tine."
+      },
+      "el": {
+        "t": "2. η απόσταση δεν είναι ψυχρότητα, είναι διαύγεια",
+        "c": "οι άλλοι μπερδεύουν την απομάκρυνση με την αδιαφορία. όμως νοιάστηκες τόσο που παραλίγο να σου κοστίσει τον εαυτό σου. αποστασιοποίηση είναι απλώς να κρατάς ακέραιο ό,τι έμεινε από σένα."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 27,
+          "base": 452.2,
+          "taille": 55.0,
+          "pas": 78.3,
+          "largeur": 508,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 28,
+          "apres": "t",
+          "ecart": 97.3,
+          "taille": 33.0,
+          "pas": 47,
+          "largeur": 508,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          12,
+          397,
+          545,
+          660
+        ]
+      ],
+      "image": "images/source/7680585153126714638/4.jpg",
+      "en": {
+        "t": "3. you don't need them to understand",
+        "c": "you'll exhaust yourself trying to make someone see what they did. some people only understand your side once they're standing where you stood. and by then, you won't be waiting around for the epiphany."
+      },
+      "hu": {
+        "t": "3. nem kell, hogy megértsék",
+        "c": "kimeríted magad, ha meg akarod értetni valakivel, mit tett. vannak, akik csak akkor értik meg a te oldaladat, amikor ott állnak, ahol te álltál. és addigra már nem fogsz a felismerésükre várni."
+      },
+      "sr": {
+        "t": "3. ne treba ti da oni razumeju",
+        "c": "iscrpećeš se pokušavajući da nekome pokažeš šta je uradio. neki ljudi tvoju stranu razumeju tek kad stanu tamo gde si ti stajala. a dotad ti više nećeš čekati njihovo prosvetljenje."
+      },
+      "it": {
+        "t": "3. non hai bisogno che capiscano",
+        "c": "ti sfinirai cercando di far vedere a qualcuno cosa ha fatto. certe persone capiscono la tua parte solo quando si trovano dove eri tu. e a quel punto non sarai lì ad aspettare la loro illuminazione."
+      },
+      "pt-BR": {
+        "t": "3. você não precisa que eles entendam",
+        "c": "você vai se esgotar tentando fazer alguém ver o que fez. algumas pessoas só entendem o seu lado quando estão onde você esteve. e até lá, você não vai estar esperando pela epifania."
+      },
+      "ro": {
+        "t": "3. nu ai nevoie să înțeleagă",
+        "c": "o să te epuizezi încercând să-l faci pe cineva să vadă ce a făcut. unii oameni îți înțeleg partea abia când ajung unde ai stat tu. iar până atunci, n-o să mai stai să le aștepți revelația."
+      },
+      "el": {
+        "t": "3. δεν χρειάζεται να καταλάβουν",
+        "c": "θα εξαντληθείς προσπαθώντας να κάνεις κάποιον να δει τι έκανε. κάποιοι καταλαβαίνουν τη δική σου πλευρά μόνο όταν βρεθούν εκεί που στάθηκες. και τότε, δεν θα περιμένεις πια τη συνειδητοποίησή τους."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 27,
+          "base": 475.2,
+          "taille": 55.0,
+          "pas": 78.3,
+          "largeur": 506,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 28,
+          "apres": "t",
+          "ecart": 99.25,
+          "taille": 33.0,
+          "pas": 47,
+          "largeur": 494,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          12,
+          420,
+          535,
+          610
+        ]
+      ],
+      "image": "images/source/7680585153126714638/5.jpg",
+      "en": {
+        "t": "4. stop rehearsing conversations that won't happen",
+        "c": "you've already said it a hundred times in your head. they're never going to hear it the way you need them to. let it go. the closure you keep writing for them was always meant for you."
+      },
+      "hu": {
+        "t": "4. ne gyakorolj olyan beszélgetéseket, amik sosem lesznek",
+        "c": "már százszor elmondtad a fejedben. sosem fogják úgy hallani, ahogy neked kellene. engedd el. a lezárás, amit nekik írogatsz, mindig is neked szólt."
+      },
+      "sr": {
+        "t": "4. prestani da vežbaš razgovore koji se neće desiti",
+        "c": "već si to rekla sto puta u svojoj glavi. nikad to neće čuti onako kako ti treba. pusti. zatvaranje koje im stalno pišeš oduvek je bilo namenjeno tebi."
+      },
+      "it": {
+        "t": "4. smetti di provare conversazioni che non avverranno",
+        "c": "l'hai già detto cento volte nella tua testa. non lo sentiranno mai come ne hai bisogno tu. lascia andare. la chiusura che continui a scrivere per loro è sempre stata per te."
+      },
+      "pt-BR": {
+        "t": "4. pare de ensaiar conversas que não vão acontecer",
+        "c": "você já disse isso cem vezes na sua cabeça. eles nunca vão ouvir do jeito que você precisa. deixe ir. o desfecho que você vive escrevendo para eles sempre foi para você."
+      },
+      "ro": {
+        "t": "4. nu mai repeta conversații care nu vor avea loc",
+        "c": "ai spus-o deja de o sută de ori în mintea ta. n-o vor auzi niciodată cum ai nevoie. las-o. încheierea pe care tot o scrii pentru ei a fost mereu pentru tine."
+      },
+      "el": {
+        "t": "4. σταμάτα να κάνεις πρόβα σε κουβέντες που δεν θα γίνουν",
+        "c": "το έχεις ήδη πει εκατό φορές στο μυαλό σου. δεν θα το ακούσουν ποτέ όπως το χρειάζεσαι. άφησέ το. το κλείσιμο που τους γράφεις ξανά και ξανά ήταν πάντα για σένα."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 27,
+          "base": 444.2,
+          "taille": 55.0,
+          "pas": 78.3,
+          "largeur": 520,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 28,
+          "apres": "t",
+          "ecart": 98,
+          "taille": 33.0,
+          "pas": 47,
+          "largeur": 520,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/courbet-ruisseau.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ],
+        "rogne": 0.02
+      },
+      "image": "images/source/7680585153126714638/6.jpg",
+      "en": {
+        "t": "5. feel it so it stops running you",
+        "c": "detachment doesn't mean going numb. it means sitting with the weight long enough that it loosens. i started giving my evenings to the Artura app, one painting at a time, and realized half the things i was holding onto weren't even mine to carry — slowly i'm becoming an expert in something that's only mine."
+      },
+      "hu": {
+        "t": "5. érezd át, hogy ne ő irányítson",
+        "c": "az elengedés nem eltompulást jelent. azt jelenti, hogy elég sokáig maradsz a súllyal ahhoz, hogy engedjen. elkezdtem az estéimet az Artura appnak adni, egyszerre egy festményt, és rájöttem, hogy a dolgok fele, amibe kapaszkodtam, nem is az enyém volt — lassan szakértője leszek valaminek, ami csak az enyém."
+      },
+      "sr": {
+        "t": "5. oseti to da bi prestalo da te vodi",
+        "c": "odvajanje ne znači otupeti. znači sedeti sa težinom dovoljno dugo da popusti. počela sam da večeri posvećujem aplikaciji Artura, jednu po jednu sliku, i shvatila da pola stvari koje sam nosila nisu ni bile moje — polako postajem stručnjakinja za nešto što je samo moje."
+      },
+      "it": {
+        "t": "5. sentilo così smette di comandarti",
+        "c": "il distacco non significa diventare insensibile. significa restare con il peso abbastanza a lungo da farlo allentare. ho iniziato a dedicare le sere all'app Artura, un dipinto alla volta, e ho capito che metà delle cose che stringevo non toccava nemmeno a me portarle — piano piano divento esperta di qualcosa che è solo mio."
+      },
+      "pt-BR": {
+        "t": "5. sinta para que isso pare de te comandar",
+        "c": "desapego não é ficar anestesiada. é ficar com o peso tempo suficiente para ele afrouxar. comecei a dar minhas noites ao app Artura, uma pintura de cada vez, e percebi que metade do que eu segurava nem era meu para carregar — aos poucos estou virando especialista em algo que é só meu."
+      },
+      "ro": {
+        "t": "5. simte-o ca să nu te mai conducă",
+        "c": "detașarea nu înseamnă să amorțești. înseamnă să stai cu greutatea destul de mult încât să slăbească. am început să-mi dau serile aplicației Artura, câte un tablou, și mi-am dat seama că jumătate din ce țineam nici nu era al meu de cărat — încet devin expertă în ceva ce e doar al meu."
+      },
+      "el": {
+        "t": "5. νιώσ' το για να σταματήσει να σε κυβερνά",
+        "c": "αποστασιοποίηση δεν σημαίνει να μουδιάσεις. σημαίνει να μένεις με το βάρος αρκετά ώστε να χαλαρώσει. άρχισα να δίνω τα βράδια μου στην εφαρμογή Artura, έναν πίνακα τη φορά, και κατάλαβα ότι τα μισά που κρατούσα δεν ήταν καν δικά μου — σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 27,
+          "base": 453.2,
+          "taille": 55.0,
+          "pas": 78.3,
+          "largeur": 455,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 28,
+          "apres": "t",
+          "ecart": 98.25,
+          "taille": 33.0,
+          "pas": 47,
+          "largeur": 455,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "seuilBlanc": 215,
+      "effaceBlanc": [
+        [
+          12,
+          398,
+          495,
+          650
+        ]
+      ],
+      "image": "images/source/7680585153126714638/7.jpg",
+      "en": {
+        "t": "6. become someone they can't reach",
+        "c": "not out of spite. out of peace. the version of you that doesn't check, doesn't wait, doesn't wonder — that's the most powerful one you'll ever be. build that version. and don't look back."
+      },
+      "hu": {
+        "t": "6. válj olyanná, akit nem érhetnek el",
+        "c": "nem dacból. békéből. az a változatod, aki nem ellenőriz, nem vár, nem töpreng — az a legerősebb, aki valaha lehetsz. építsd fel. és ne nézz vissza."
+      },
+      "sr": {
+        "t": "6. postani neko do koga ne mogu da dopru",
+        "c": "ne iz inata. iz mira. verzija tebe koja ne proverava, ne čeka, ne pita se — to je najmoćnija koja ćeš ikad biti. izgradi tu verziju. i ne osvrći se."
+      },
+      "it": {
+        "t": "6. diventa qualcuno che non possono raggiungere",
+        "c": "non per ripicca. per pace. la versione di te che non controlla, non aspetta, non si chiede — è la più potente che sarai mai. costruisci quella versione. e non voltarti indietro."
+      },
+      "pt-BR": {
+        "t": "6. vire alguém que eles não alcançam",
+        "c": "não por despeito. por paz. a versão de você que não confere, não espera, não fica pensando — é a mais poderosa que você vai ser. construa essa versão. e não olhe para trás."
+      },
+      "ro": {
+        "t": "6. devino cineva la care nu pot ajunge",
+        "c": "nu din ciudă. din liniște. versiunea ta care nu verifică, nu așteaptă, nu se întreabă — e cea mai puternică pe care o vei fi vreodată. construiește-o. și nu te uita înapoi."
+      },
+      "el": {
+        "t": "6. γίνε κάποια που δεν μπορούν να φτάσουν",
+        "c": "όχι από πείσμα. από γαλήνη. η εκδοχή σου που δεν ελέγχει, δεν περιμένει, δεν αναρωτιέται — είναι η πιο δυνατή που θα γίνεις ποτέ. χτίσε αυτή την εκδοχή. και μην κοιτάξεις πίσω."
+      }
+    }
+  ]
+}

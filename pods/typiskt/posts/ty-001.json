@@ -1,0 +1,457 @@
+{
+ "id": "ty-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+  "vues": 382800,
+  "publie_le": "2025-04-06",
+  "accroche": "5 småsaker som känns stora med ADHD"
+ },
+ "titre": {
+  "sv": "5 småsaker som känns stora med ADHD",
+  "en": "5 little things that feel huge with ADHD",
+  "hu": "5 apróság, ami óriásinak tűnik ADHD-val",
+  "tr": "DEHB ile kocaman gelen 5 küçük şey",
+  "sr": "5 sitnica koje deluju ogromno uz ADHD",
+  "it": "5 piccole cose che pesano troppo con ADHD",
+  "pt-BR": "5 coisinhas que pesam demais com TDAH"
+ },
+ "legendes": {
+  "sv": "Brukar du också tycka att småsaker känns väldigt jobbiga ibland? 🤔😔 #adhd #adhdcheck #adhdsvenska #fyp",
+  "en": "Do small things feel really hard for you sometimes too? 🤔😔 #adhd #adhdcheck #adhdtiktok #fyp",
+  "hu": "Neked is néha nagyon nehéznek tűnnek az apróságok? 🤔😔 #adhd #adhdcheck #fyp #magyar",
+  "tr": "Sana da bazen küçük şeyler çok zor geliyor mu? 🤔😔 #dehb #adhd #keşfet #fyp",
+  "sr": "Da li ti se i tebi ponekad sitnice čine jako teškim? 🤔😔 #adhd #adhdcheck #fyp #srbija",
+  "it": "Anche a te a volte le piccole cose sembrano pesantissime? 🤔😔 #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Você também acha as coisas pequenas muito difíceis às vezes? 🤔😔 #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "hotline bling",
+  "url": "https://www.tiktok.com/music/hotline-bling-7214235640157637381"
+ },
+ "notes": "Pilote (15/12). Son post le plus vu (383 k) : couverture, 5 points, sa slide bleue de pub (« Om du vill veta mer… », son site) devenue la slide Artura, à la même place : son titre souligné et ses mots bleu ciel, son garçon au pouce levé gardé, sa flèche vers sa bio et « Finns i vår bio! » effacés, le logo d'Artura à la place de la flèche. Son « ADHD » manuscrit gardé au pixel près en sv, en, sr, it ; réécrit en Fredoka penchée en hu (« ADHD-val »), tr (« DEHB ile ») et pt-BR (« TDAH »).",
+ "images": {
+  "images/source/7490121166485589270/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 1
+  },
+  "images/source/7490121166485589270/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 2
+  },
+  "images/source/7490121166485589270/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 3
+  },
+  "images/source/7490121166485589270/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 4
+  },
+  "images/source/7490121166485589270/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 5
+  },
+  "images/source/7490121166485589270/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 6
+  },
+  "images/source/7490121166485589270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7490121166485589270",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7490121166485589270/1.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 119,
+     "pas": 166,
+     "couleur": "#6b969e",
+     "cx": 548,
+     "largeur": 980,
+     "base": 393,
+     "ancre": "bas",
+     "min": 40,
+     "max": 440,
+     "zone": [
+      40,
+      110,
+      1000,
+      305
+     ]
+    },
+    {
+     "id": "m",
+     "police": "main",
+     "taille": 170,
+     "pas": 170,
+     "couleur": "#6b969e",
+     "cx": 548,
+     "largeur": 980,
+     "base": 627,
+     "ancre": "haut",
+     "min": 440,
+     "max": 720,
+     "zone": [
+      300,
+      462,
+      500,
+      186
+     ],
+     "garder": "ADHD"
+    }
+   ],
+   "sv": {
+    "t": "5 småsaker som känns stora med",
+    "m": "ADHD"
+   },
+   "en": {
+    "t": "5 little things that feel huge with",
+    "m": "ADHD"
+   },
+   "hu": {
+    "t": "5 apróság, ami óriásinak tűnik",
+    "m": "ADHD-val"
+   },
+   "tr": {
+    "t": "5 küçük şey kocaman gelir",
+    "m": "DEHB ile"
+   },
+   "sr": {
+    "t": "5 sitnica koje deluju ogromno uz",
+    "m": "ADHD"
+   },
+   "it": {
+    "t": "5 piccole cose che pesano troppo con",
+    "m": "ADHD"
+   },
+   "pt-BR": {
+    "t": "5 coisinhas que pesam demais com",
+    "m": "TDAH"
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/2.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 314,
+     "ancre": "haut",
+     "min": 150,
+     "max": 636,
+     "zone": [
+      40,
+      246,
+      1000,
+      290
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att svara på ett sms – känns som att skriva en uppsats ibland."
+   },
+   "en": {
+    "t": "Replying to a text – feels like writing an essay sometimes."
+   },
+   "hu": {
+    "t": "Válaszolni egy üzenetre – néha olyan, mint egy esszét írni."
+   },
+   "tr": {
+    "t": "Bir mesaja cevap vermek – bazen kompozisyon yazmak gibi gelir."
+   },
+   "sr": {
+    "t": "Odgovoriti na poruku – ponekad deluje kao da pišeš sastav."
+   },
+   "it": {
+    "t": "Rispondere a un messaggio – a volte sembra di scrivere un tema."
+   },
+   "pt-BR": {
+    "t": "Responder uma mensagem – às vezes parece escrever uma redação."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/3.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 850,
+     "base": 311,
+     "ancre": "haut",
+     "min": 150,
+     "max": 600,
+     "zone": [
+      40,
+      244,
+      1000,
+      301
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att börja plocka undan – men inte veta var man ska börja."
+   },
+   "en": {
+    "t": "Starting to tidy up – but not knowing where to start."
+   },
+   "hu": {
+    "t": "Nekiállni rendet rakni – de nem tudni, hol kezdd."
+   },
+   "tr": {
+    "t": "Ortalığı toplamaya başlamak – ama nereden başlayacağını bilmemek."
+   },
+   "sr": {
+    "t": "Početi da sređuješ – ali ne znati odakle da počneš."
+   },
+   "it": {
+    "t": "Iniziare a mettere in ordine – ma non sapere da dove cominciare."
+   },
+   "pt-BR": {
+    "t": "Começar a arrumar as coisas – mas não saber por onde começar."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/4.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 315,
+     "ancre": "haut",
+     "min": 150,
+     "max": 636,
+     "zone": [
+      40,
+      248,
+      1000,
+      301
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att behöva byta plan i sista sekund – kan kännas som att hela hjärnan kraschar."
+   },
+   "en": {
+    "t": "Having to change plans at the last second – can feel like your whole brain crashes."
+   },
+   "hu": {
+    "t": "Ha az utolsó pillanatban kell tervet változtatni – olyan, mintha az egész agyad lefagyna."
+   },
+   "tr": {
+    "t": "Son saniyede plan değiştirmek zorunda kalmak – bütün beynin çöküyormuş gibi gelebilir."
+   },
+   "sr": {
+    "t": "Morati da promeniš plan u poslednjoj sekundi – kao da ti se ceo mozak srušio."
+   },
+   "it": {
+    "t": "Dover cambiare programma all'ultimo secondo – può sembrare che il cervello vada in tilt."
+   },
+   "pt-BR": {
+    "t": "Ter que mudar de plano no último segundo – pode parecer que o cérebro inteiro travou."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/5.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 980,
+     "base": 312,
+     "ancre": "haut",
+     "min": 150,
+     "max": 770,
+     "zone": [
+      30,
+      248,
+      1020,
+      404
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Att boka en tid eller ringa ett samtal – kan ta dagar eller veckor, fast det tar två minuter att göra."
+   },
+   "en": {
+    "t": "Booking an appointment or making a call – can take days or weeks, even though it takes two minutes."
+   },
+   "hu": {
+    "t": "Időpontot foglalni vagy telefonálni – napokig vagy hetekig is eltarthat, pedig két perc az egész."
+   },
+   "tr": {
+    "t": "Randevu almak ya da bir telefon açmak – iki dakika sürse bile günler, haftalar alabilir."
+   },
+   "sr": {
+    "t": "Zakazati termin ili obaviti poziv – može da potraje danima ili nedeljama, iako traje dva minuta."
+   },
+   "it": {
+    "t": "Prendere un appuntamento o fare una telefonata – può richiedere giorni o settimane, anche se ci vogliono due minuti."
+   },
+   "pt-BR": {
+    "t": "Marcar uma consulta ou fazer uma ligação – pode levar dias ou semanas, mesmo levando dois minutos."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/6.jpg",
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 74,
+     "pas": 103,
+     "couleur": "#fefcf6",
+     "cx": 540,
+     "largeur": 1000,
+     "base": 290,
+     "ancre": "haut",
+     "min": 150,
+     "max": 636,
+     "zone": [
+      30,
+      222,
+      1020,
+      303
+     ]
+    }
+   ],
+   "sv": {
+    "t": "När någon sa någonting – och man behöver grubbla på det resten av dagen."
+   },
+   "en": {
+    "t": "When someone said something – and you have to overthink it for the rest of the day."
+   },
+   "hu": {
+    "t": "Amikor valaki mondott valamit – és a nap hátralévő részében azon rágódsz."
+   },
+   "tr": {
+    "t": "Biri bir şey söylediğinde – ve günün geri kalanında hep onu düşündüğünde."
+   },
+   "sr": {
+    "t": "Kad ti neko nešto kaže – a ti o tome razmišljaš do kraja dana."
+   },
+   "it": {
+    "t": "Quando qualcuno ha detto qualcosa – e ci rimugini per il resto della giornata."
+   },
+   "pt-BR": {
+    "t": "Quando alguém disse alguma coisa – e você fica remoendo isso pelo resto do dia."
+   }
+  },
+  {
+   "image": "images/source/7490121166485589270/7.jpg",
+   "app": true,
+   "effacer": [
+    [
+     300,
+     676,
+     540,
+     84
+    ],
+    [
+     118,
+     798,
+     190,
+     84
+    ]
+   ],
+   "logo": {
+    "x": 96,
+    "y": 880,
+    "taille": 210
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 109,
+     "pas": 130,
+     "couleur": "#f8fdfe",
+     "cx": 555,
+     "largeur": 1000,
+     "base": 263,
+     "ancre": "haut",
+     "min": 100,
+     "max": 330,
+     "souligne": [
+      4,
+      10
+     ],
+     "zone": [
+      50,
+      168,
+      1010,
+      118
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 76,
+     "pas": 105,
+     "couleur": "#f8fdfe",
+     "accent": "#3db3fe",
+     "cx": 551,
+     "largeur": 940,
+     "base": 412,
+     "ancre": "haut",
+     "min": 330,
+     "max": 800,
+     "zone": [
+      60,
+      340,
+      980,
+      300
+     ]
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte\nmig att minska min *ångest*.\nJag använder appen *Artura*:\nvarje dag en målning\noch dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített\ncsökkenteni a *szorongásomat*.\nAz *Artura* appot használom:\nminden nap egy festmény\nés a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte*\nmi ha aiutato a ridurre\nla mia *ansia*. Uso l'app *Artura*:\nogni giorno un dipinto\ne la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "id": "df-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fit.zone86/photo/7397700183087123718",
+  "vues": 182100,
+  "publie_le": "2024-07-31",
+  "accroche": "Reasons why you’re not losing weight"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@fit.zone86/photo/7397700183087123718",
+ "titre": {
+  "en": "Reasons why you’re not losing weight",
+  "sr": "Razlozi zašto ne mršaviš",
+  "hu": "Okok, amiért nem fogysz",
+  "it": "Motivi per cui non dimagrisci",
+  "pt-BR": "Por que você não está emagrecendo",
+  "ro": "Motive pentru care nu slăbești",
+  "el": "Λόγοι που δεν χάνεις βάρος"
+ },
+ "legendes": {
+  "en": "Here are some reasons why you’re not losing weight. #weightloss #lossfat #reasons #foryoupage #fypage #tiktok",
+  "sr": "Evo nekoliko razloga zašto ne mršaviš. #mršavljenje #gubitakmasti #razlozi #foryoupage #fypage #tiktok",
+  "hu": "Íme néhány ok, amiért nem fogysz. #fogyás #zsírégetés #okok #foryoupage #fypage #tiktok",
+  "it": "Ecco alcuni motivi per cui non dimagrisci. #dimagrire #perderegrasso #motivi #foryoupage #fypage #tiktok",
+  "pt-BR": "Aqui estão alguns motivos para você não estar emagrecendo. #emagrecer #perdergordura #motivos #foryoupage #fypage #tiktok",
+  "ro": "Iată câteva motive pentru care nu slăbești. #slabire #ardegrasimi #motive #foryoupage #fypage #tiktok",
+  "el": "Δες μερικούς λόγους που δεν χάνεις βάρος. #αδυνάτισμα #απώλειαλίπους #λόγοι #foryoupage #fypage #tiktok"
+ },
+ "musique": {
+  "titre": "Forever Young",
+  "url": "https://www.tiktok.com/music/forever-young-7367768334094387973"
+ },
+ "images": {
+  "images/source/7397700183087123718/1.jpg": {
+   "source": "sa slide 1 (son fond nu, vidé de son texte, pour la slide Calyra)",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7397700183087123718",
+   "slide": 1
+  },
+  "images/source/7397700183087123718/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@fit.zone86/photo/7397700183087123718",
+   "slide": 2
+  }
+ },
+ "notes": "Son « Reasons why you’re not losing weight » (@fit.zone86, 182,1 k vues, 31/07/2024), à 2 slides : refait le 15/12 (ROUTINE du 14/12 : rien ne s’écarte ; `livrer` accepte 3 slides quand les siennes sont 2). Ses 2 slides au pixel près, son texte retiré sans IA (FSR) et réécrit dans chaque langue à ses polices (Patrick Hand pour sa main, Allerta Stencil pour son « Losing weight » orange, Bangers pour ses légendes en capitales ; le grec en Didact Gothic / Open Sans / Roboto Condensed, que les siennes n’écrivent pas), aux tailles et places mesurées. Sa faute « eating out often than you cook » corrigée (« more than you cook »). Une slide ajoutée au milieu (la slide Calyra) : une 10e raison à sa liste, « Not tracking your carbs », les suivre une semaine pour voir un schéma, « I use the Calyra app. », sur sa slide 1 vidée de sa question et de son émoji (aplat de son fond blanc), avec la vraie carte calories et macros de l’appli, libellés traduits. Aucune promesse ni conseil médical. 7 langues traduites à la main (15/12).",
+ "slides": [
+  {
+   "image": "images/source/7397700183087123718/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      0,
+      525,
+      1060,
+      122
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       35,
+       535,
+       991,
+       108
+      ],
+      "police": "main",
+      "taille": 98.9,
+      "couleur": "#040404",
+      "texte": {
+       "en": "Why am I not losing weight?",
+       "sr": "Zašto ne mršavim?",
+       "hu": "Miért nem fogyok?",
+       "it": "Perché non dimagrisco?",
+       "pt-BR": "Por que não estou emagrecendo?",
+       "ro": "De ce nu slăbesc?",
+       "el": "Γιατί δεν χάνω βάρος;"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 1030
+     }
+    ]
+   },
+   "fond": "images/fond/7397700183087123718/1.jpg"
+  },
+  {
+   "image": "images/source/7397700183087123718/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      0,
+      525,
+      1060,
+      122
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 5,
+    "rects": [
+     [
+      470,
+      665,
+      110,
+      85
+     ]
+    ],
+    "vide": true
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       60,
+       230,
+       960,
+       150
+      ],
+      "police": "main",
+      "taille": 104,
+      "couleur": "#040404",
+      "texte": {
+       "en": "Not tracking your carbs",
+       "sr": "Ne pratiš ugljene hidrate",
+       "hu": "Nem követed a szénhidrátot",
+       "it": "Non tracci i carboidrati",
+       "pt-BR": "Não registrar seus carboidratos",
+       "ro": "Nu-ți notezi carbohidrații",
+       "el": "Δεν καταγράφεις τους υδατάνθρακες"
+      },
+      "largeur_max": 1000,
+      "vertical": "centre"
+     },
+     {
+      "zone": [
+       90,
+       420,
+       900,
+       150
+      ],
+      "police": "main",
+      "taille": 56,
+      "couleur": "#040404",
+      "texte": {
+       "en": "Track them for a week to spot a pattern.\nI use the Calyra app.",
+       "sr": "Prati ih nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+       "hu": "Kövesd egy hétig, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+       "it": "Tracciali per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+       "pt-BR": "Registre por uma semana para ver se há um padrão. Eu uso o app Calyra.",
+       "ro": "Notează-i o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+       "el": "Κατέγραψέ τους για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Χρησιμοποιώ την εφαρμογή Calyra."
+      },
+      "largeur_max": 900,
+      "pas": 1.25
+     }
+    ]
+   },
+   "calyra": {
+    "x": 160,
+    "y": 640,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7397700183087123718/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7397700183087123718/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      50,
+      45,
+      980,
+      170
+     ],
+     [
+      82,
+      195,
+      893,
+      176
+     ],
+     [
+      12,
+      635,
+      284,
+      98
+     ],
+     [
+      382,
+      623,
+      368,
+      100
+     ],
+     [
+      780,
+      623,
+      286,
+      99
+     ],
+     [
+      2,
+      905,
+      416,
+      101
+     ],
+     [
+      479,
+      905,
+      250,
+      101
+     ],
+     [
+      776,
+      905,
+      294,
+      99
+     ],
+     [
+      12,
+      1178,
+      354,
+      100
+     ],
+     [
+      409,
+      1178,
+      381,
+      100
+     ],
+     [
+      804,
+      1178,
+      251,
+      100
+     ]
+    ],
+    "seuil": 238,
+    "dilate": 5,
+    "aplat": [
+     [
+      30,
+      55,
+      1020,
+      315
+     ],
+     [
+      0,
+      630,
+      1080,
+      88
+     ],
+     [
+      0,
+      905,
+      1080,
+      50
+     ],
+     [
+      0,
+      1184,
+      1080,
+      80
+     ]
+    ]
+   },
+   "texte": {
+    "style": "blocs",
+    "blocs": [
+     {
+      "zone": [
+       53,
+       85,
+       974,
+       126
+      ],
+      "police": "main",
+      "taille": 116.4,
+      "couleur": "#040404",
+      "texte": {
+       "en": "Reasons why you’re not",
+       "sr": "Razlozi zašto ne",
+       "hu": "Okok, amiért nem",
+       "it": "Motivi per cui non stai",
+       "pt-BR": "Por que você não está",
+       "ro": "Motive pentru care nu",
+       "el": "Λόγοι που δεν"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 1040
+     },
+     {
+      "zone": [
+       100,
+       205,
+       857,
+       137
+      ],
+      "police": "pochoir",
+      "taille": 121.8,
+      "couleur": "#F8AE65",
+      "texte": {
+       "en": "Losing weight",
+       "sr": "Gubiš kilograme",
+       "hu": "Fogysz",
+       "it": "Dimagrendo",
+       "pt-BR": "Emagrecendo",
+       "ro": "Pierzi kilograme",
+       "el": "Χάνεις βάρος"
+      },
+      "align": "center",
+      "pas": 1.2,
+      "largeur_max": 1040
+     },
+     {
+      "zone": [
+       15,
+       645,
+       278,
+       117
+      ],
+      "police": "bd",
+      "taille": 36.5,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "NOT ACCOUNTING FOR COOKING OIL",
+       "sr": "NE RAČUNAŠ ULJE ZA KUVANJE",
+       "hu": "NEM SZÁMOLOD A FŐZŐOLAJAT",
+       "it": "NON CONTI L’OLIO DA CUCINA",
+       "pt-BR": "NÃO CONTAR O ÓLEO DE COZINHA",
+       "ro": "NU SOCOTEȘTI ULEIUL DE GĂTIT",
+       "el": "ΔΕΝ ΜΕΤΡΑΣ ΤΟ ΛΑΔΙ ΤΟΥ ΜΑΓΕΙΡΕΜΑΤΟΣ"
+      },
+      "align": "center",
+      "pas": 1.152,
+      "largeur_max": 340
+     },
+     {
+      "zone": [
+       385,
+       633,
+       362,
+       119
+      ],
+      "police": "bd",
+      "taille": 38.2,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "OVEREATING \"HEALTHY\" BUT HIGH FAT FOODS",
+       "sr": "PREJEDANJE „ZDRAVOM“ ALI MASNOM HRANOM",
+       "hu": "TÚL SOK „EGÉSZSÉGES”, DE ZSÍROS ÉTEL",
+       "it": "TROPPI CIBI «SANI» MA MOLTO GRASSI",
+       "pt-BR": "EXAGERAR EM COMIDAS “SAUDÁVEIS” MAS GORDUROSAS",
+       "ro": "PREA MULTE ALIMENTE „SĂNĂTOASE”, DAR GRASE",
+       "el": "ΥΠΕΡΒΟΛΗ ΣΕ «ΥΓΙΕΙΝΑ» ΑΛΛΑ ΛΙΠΑΡΑ ΦΑΓΗΤΑ"
+      },
+      "align": "center",
+      "pas": 1.1,
+      "largeur_max": 380
+     },
+     {
+      "zone": [
+       783,
+       633,
+       280,
+       118
+      ],
+      "police": "bd",
+      "taille": 37.2,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "EYE BALLING SERVING SIZES",
+       "sr": "PORCIJE ODOKA",
+       "hu": "SZEMMÉRTÉKES ADAGOK",
+       "it": "PORZIONI A OCCHIO",
+       "pt-BR": "PORÇÕES NO OLHÔMETRO",
+       "ro": "PORȚII DIN OCHI",
+       "el": "ΜΕΡΙΔΕΣ ΜΕ ΤΟ ΜΑΤΙ"
+      },
+      "align": "center",
+      "pas": 1.131,
+      "largeur_max": 280
+     },
+     {
+      "zone": [
+       5,
+       915,
+       410,
+       90
+      ],
+      "police": "bd",
+      "taille": 38.8,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "EATING BACK CALORIES BURNED FROM EXERCISE",
+       "sr": "PONOVO POJEDEŠ KALORIJE POTROŠENE NA TRENINGU",
+       "hu": "VISSZAESZED AZ EDZÉSSEL ÉGETETT KALÓRIÁT",
+       "it": "RIMANGI LE CALORIE BRUCIATE CON L’ALLENAMENTO",
+       "pt-BR": "COMER DE VOLTA AS CALORIAS GASTAS NO TREINO",
+       "ro": "MĂNÂNCI LA LOC CALORIILE ARSE LA SPORT",
+       "el": "ΤΡΩΣ ΞΑΝΑ ΤΙΣ ΘΕΡΜΙΔΕΣ ΠΟΥ ΚΑΙΣ ΣΤΗ ΓΥΜΝΑΣΤΙΚΗ"
+      },
+      "align": "center",
+      "pas": 1.081,
+      "largeur_max": 420
+     },
+     {
+      "zone": [
+       482,
+       915,
+       244,
+       90
+      ],
+      "police": "bd",
+      "taille": 39.1,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "YOU'RE BEING LESS ACTIVE",
+       "sr": "MANJE SI AKTIVNA",
+       "hu": "KEVÉSBÉ VAGY AKTÍV",
+       "it": "SEI MENO ATTIVA",
+       "pt-BR": "VOCÊ ESTÁ MENOS ATIVA",
+       "ro": "EȘTI MAI PUȚIN ACTIVĂ",
+       "el": "ΕΙΣΑΙ ΛΙΓΟΤΕΡΟ ΔΡΑΣΤΗΡΙΑ"
+      },
+      "align": "center",
+      "pas": 1.075,
+      "largeur_max": 320
+     },
+     {
+      "zone": [
+       779,
+       915,
+       288,
+       88
+      ],
+      "police": "bd",
+      "taille": 37.0,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "TOO MUCH TASTING OF YOUR KID'S FOOD",
+       "sr": "PREVIŠE PROBAŠ HRANU SVOG DETETA",
+       "hu": "TÚL SOKAT KÓSTOLSZ A GYEREKED ÉTELÉBŐL",
+       "it": "TROPPI ASSAGGI DEL CIBO DEI TUOI FIGLI",
+       "pt-BR": "BELISCAR DEMAIS A COMIDA DO SEU FILHO",
+       "ro": "GUȘTI PREA MULT DIN MÂNCAREA COPILULUI",
+       "el": "ΔΟΚΙΜΑΖΕΙΣ ΠΟΛΥ ΑΠΟ ΤΟ ΦΑΓΗΤΟ ΤΟΥ ΠΑΙΔΙΟΥ ΣΟΥ"
+      },
+      "align": "center",
+      "pas": 1.135,
+      "largeur_max": 290
+     },
+     {
+      "zone": [
+       15,
+       1188,
+       348,
+       128
+      ],
+      "police": "bd",
+      "taille": 37.7,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "NOT TRACKING YOUR LIQUID CALORIES",
+       "sr": "NE PRATIŠ KALORIJE IZ PIĆA",
+       "hu": "NEM KÖVETED AZ ITALOK KALÓRIÁIT",
+       "it": "NON CONTI LE CALORIE DELLE BEVANDE",
+       "pt-BR": "NÃO CONTAR AS CALORIAS DAS BEBIDAS",
+       "ro": "NU NUMERI CALORIILE DIN BĂUTURI",
+       "el": "ΔΕΝ ΜΕΤΡΑΣ ΤΙΣ ΘΕΡΜΙΔΕΣ ΑΠΟ ΤΑ ΡΟΦΗΜΑΤΑ"
+      },
+      "align": "center",
+      "pas": 1.113,
+      "largeur_max": 370
+     },
+     {
+      "zone": [
+       412,
+       1188,
+       375,
+       129
+      ],
+      "police": "bd",
+      "taille": 38.3,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "NOT ACCOUNTING FOR MILK IN TEA/COFFEE",
+       "sr": "NE RAČUNAŠ MLEKO U ČAJU/KAFI",
+       "hu": "NEM SZÁMOLOD A TEJET A TEÁBAN/KÁVÉBAN",
+       "it": "NON CONTI IL LATTE NEL TÈ/CAFFÈ",
+       "pt-BR": "NÃO CONTAR O LEITE NO CHÁ/CAFÉ",
+       "ro": "NU SOCOTEȘTI LAPTELE DIN CEAI/CAFEA",
+       "el": "ΔΕΝ ΜΕΤΡΑΣ ΤΟ ΓΑΛΑ ΣΤΟ ΤΣΑΪ/ΚΑΦΕ"
+      },
+      "align": "center",
+      "pas": 1.096,
+      "largeur_max": 380
+     },
+     {
+      "zone": [
+       807,
+       1188,
+       245,
+       129
+      ],
+      "police": "bd",
+      "taille": 38.3,
+      "couleur": "#0F0F0F",
+      "texte": {
+       "en": "EATING OUT MORE THAN YOU COOK",
+       "sr": "ČEŠĆE JEDEŠ NAPOLJU NEGO ŠTO KUVAŠ",
+       "hu": "TÖBBET ESZEL ÉTTEREMBEN, MINT OTTHON",
+       "it": "MANGI FUORI PIÙ SPESSO DI QUANTO CUCINI",
+       "pt-BR": "COMER FORA MAIS DO QUE COZINHAR",
+       "ro": "MĂNÂNCI ÎN ORAȘ MAI DES DECÂT GĂTEȘTI",
+       "el": "ΤΡΩΣ ΕΞΩ ΠΙΟ ΣΥΧΝΑ ΑΠ’ ΟΣΟ ΜΑΓΕΙΡΕΥΕΙΣ"
+      },
+      "align": "center",
+      "pas": 1.097,
+      "largeur_max": 270
+     }
+    ]
+   },
+   "fond": "images/fond/7397700183087123718/2.jpg"
+  }
+ ]
+}

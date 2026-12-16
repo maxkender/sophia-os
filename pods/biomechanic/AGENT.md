@@ -161,6 +161,7 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
   - Couvertures trop longues : « Looksmaxxing Tierlist » devient « Looks Tierlist », « Tesztoszteron Tierlist » devient « T-szint Tierlist », « Tierlista Testosterona » devient « Testosteron Tierlista ».
   - Prochains de la liste : @testo.cat 127 k (« Things that cook your TESTOSTERONE tier list », chats détourés), @testo.cat 50 k, puis le #supplements de @thebiomechanic (187 k).
   - Les photos `lk-*` et `ts-*` ne reviennent pas avant le 29/12.
+- **16/12** : bm-040 « Testosterone Tierlist » (remake @testo.cat 7707334788083879200, 126,6 k) et bm-041 « Morning Tierlist » (remake @testo.cat 7713648770767916321, 50,3 k), livrés en 7 langues. Les collages et comparaisons de chats de @testo.cat sont refaits au gabarit tier list de @thebiomechanic. Photos tc-* et mm-* (dont mm-escalier) bloquées jusqu'au 30/12. La banque n'a aucune photo propre de pompes ou squats : les recherches « stairs » renvoient surtout des scènes de Peaky Blinders et des célébrités, il faut les écarter. Prochains posts de la boîte : @thebiomechanic 187,5 k #supplements (7698756875038231830 ; les compléments sont remplacés par des habitudes à nous, sans rien sauter), puis @testo.cat 176,4 k (7698086361726733601), puis @evofaceprime 82,1 k et 127,5 k, puis @katana_959 44,3 k HGH.
 - **Les recherches de plusieurs mots ne trouvent souvent rien** (« glass of cola with ice », « swimmer in pool ») : cherche un ou deux mots (« soda », « swimming », « cookies »).
 
 ## L'ordre de travail

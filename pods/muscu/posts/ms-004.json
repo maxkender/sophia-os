@@ -10,13 +10,13 @@
  "type_bleo": "full_test",
  "remake_de": "https://www.tiktok.com/@muscusansmatos/photo/7538908148896206102",
  "titre": {
-  "fr": "Séance maison pour ton haut du corps",
-  "en": "Home workout for your upper body",
-  "sr": "Kućni trening za gornji deo tela",
-  "hu": "Otthoni felsőtest-edzés",
-  "it": "Allenamento a casa per la parte superiore",
-  "pt-BR": "Treino em casa para a parte superior",
-  "el": "Προπόνηση στο σπίτι για το άνω σώμα"
+  "fr": "Entraînement haut du corps à la maison",
+  "en": "Upper body workout at home",
+  "sr": "Trening gornjeg dela tela kod kuće",
+  "hu": "Felsőtest-edzés otthon",
+  "it": "Allenamento parte superiore a casa",
+  "pt-BR": "Treino de parte superior em casa",
+  "el": "Προπόνηση άνω σώματος στο σπίτι"
  },
  "legendes": {
   "fr": "Séance maison pour ton haut du corps 💪\n• Pompes : 12 reps\n• Pompes en V : 8 reps\n• Dips sur banc : 10 reps\n• Pompes diamant : 8 reps\n• Toucher d’épaule : 20 reps\n4 rounds, 45 s de repos entre chaque round.\n\n#musculation #hautducorps #homeworkout #sansmatériel #pompes",
@@ -73,7 +73,7 @@
    "slide": 8
   }
  },
- "notes": "NON LIVRÉ (12/12) : la pile (sa chambre reprise sur ses autres slides) rend sa fenêtre et son rideau, mais ses cheveux de la slide 4 passent sur les autres slides là où trop peu de slides découvrent le mur, des traces de « REPS » restent au-dessus de la tête et le bord gauche du rideau reste flou. À reprendre : exclure les figures de la pile, et un retrait plus fin près de la tête. Sa séance maison du haut du corps (2,1 M vues, 15/08/2025), 8 slides 9:16 : couverture et fin sur fond crème, les exercices dans sa chambre. Ses slides au pixel près, sans IA. Sur la chambre, son texte est repéré à ses couleurs (noir, corail, vert, leur ombre comprise) ; chaque pixel caché reprend sa chambre telle qu’elle apparaît sur ses autres slides de la même chambre (`pile` : son propre décor, au pixel près), la retouche FSR ne gardant que les pixels cachés partout ; sous « 10 REPS », seuls ses pixels de texte sont retirés pour garder ses cheveux (`garder`). Ses répétitions en « reps », comme les siennes, dans toutes les langues. La slide Calyra (5 sur 9) sur son fond crème (sa slide de fin vidée) : « LE MUSCLE SE CONSTRUIT AUSSI DANS L’ASSIETTE » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (11-12/12).",
+ "notes": "Sa séance maison du haut du corps (2,1 M vues, 15/08/2025), 8 slides 9:16 : couverture et fin sur fond crème, les exercices dans sa chambre. Ses slides au pixel près, sans IA. Sur la chambre, son texte est repéré à ses couleurs (noir, corail, vert et son ombre portée) ; chaque pixel caché reprend sa chambre telle qu’elle apparaît sur ses autres slides de la même chambre (`pile`, la tête de la slide 4 exclue) ; les pixels cachés sur toutes ses slides reprennent sa chambre juste au-dessus et au-dessous, colonne par colonne (`vertical` : son rideau et son mur sont verticaux) ; sous « 10 REPS », ses cheveux gardés (`garder`). Ses répétitions en « reps », comme les siennes, dans toutes les langues. La slide Calyra (5 sur 9) sur son fond crème (sa slide de fin vidée) : « LE MUSCLE SE CONSTRUIT AUSSI DANS L’ASSIETTE » / « J’UTILISE L’APPLI CALYRA », la vraie carte de l’appli. Aucune promesse, aucun chiffre de protéines. 7 langues traduites à la main (11-15/12).",
  "slides": [
   {
    "image": "images/source/7538908148896206102/1.jpg",
@@ -150,14 +150,14 @@
       30,
       1080,
       215,
-      "noir"
+      "noir+ombre"
      ],
      [
       0,
       280,
       1080,
       215,
-      "corail"
+      "corail+ombre"
      ]
     ],
     "seuil": 90,
@@ -169,7 +169,18 @@
      6,
      7,
      8
-    ]
+    ],
+    "vertical": "fondu",
+    "pile_exclure": {
+     "4": [
+      [
+       460,
+       400,
+       260,
+       200
+      ]
+     ]
+    }
    },
    "blocs": [
     {
@@ -215,14 +226,14 @@
       30,
       1080,
       215,
-      "noir"
+      "noir+ombre"
      ],
      [
       0,
       280,
       1080,
       215,
-      "corail"
+      "corail+ombre"
      ]
     ],
     "seuil": 90,
@@ -234,7 +245,18 @@
      6,
      7,
      8
-    ]
+    ],
+    "vertical": "fondu",
+    "pile_exclure": {
+     "4": [
+      [
+       460,
+       400,
+       260,
+       200
+      ]
+     ]
+    }
    },
    "blocs": [
     {
@@ -280,14 +302,14 @@
       30,
       1080,
       215,
-      "noir"
+      "noir+ombre"
      ],
      [
       0,
       280,
       1080,
       215,
-      "corail"
+      "corail+ombre"
      ]
     ],
     "seuil": 90,
@@ -303,11 +325,22 @@
     "garder": [
      [
       470,
-      420,
+      440,
       230,
-      110
+      90
      ]
-    ]
+    ],
+    "vertical": "fondu",
+    "pile_exclure": {
+     "4": [
+      [
+       460,
+       400,
+       260,
+       200
+      ]
+     ]
+    }
    },
    "blocs": [
     {
@@ -453,14 +486,14 @@
       30,
       1080,
       215,
-      "noir"
+      "noir+ombre"
      ],
      [
       0,
       280,
       1080,
       215,
-      "corail"
+      "corail+ombre"
      ]
     ],
     "seuil": 90,
@@ -472,7 +505,18 @@
      6,
      7,
      8
-    ]
+    ],
+    "vertical": "fondu",
+    "pile_exclure": {
+     "4": [
+      [
+       460,
+       400,
+       260,
+       200
+      ]
+     ]
+    }
    },
    "blocs": [
     {
@@ -518,14 +562,14 @@
       30,
       1080,
       215,
-      "noir"
+      "noir+ombre"
      ],
      [
       0,
       280,
       1080,
       215,
-      "corail"
+      "corail+ombre"
      ]
     ],
     "seuil": 90,
@@ -537,7 +581,18 @@
      6,
      7,
      8
-    ]
+    ],
+    "vertical": "fondu",
+    "pile_exclure": {
+     "4": [
+      [
+       460,
+       400,
+       260,
+       200
+      ]
+     ]
+    }
    },
    "blocs": [
     {
@@ -583,14 +638,14 @@
       60,
       1080,
       175,
-      "corail"
+      "corail+ombre"
      ],
      [
       0,
       290,
       1080,
       285,
-      "vert"
+      "vert+ombre"
      ]
     ],
     "seuil": 90,
@@ -602,7 +657,18 @@
      6,
      7,
      8
-    ]
+    ],
+    "vertical": "fondu",
+    "pile_exclure": {
+     "4": [
+      [
+       460,
+       400,
+       260,
+       200
+      ]
+     ]
+    }
    },
    "blocs": [
     {

@@ -53,7 +53,7 @@ export type Zone = {
   /** `aligne: "gauche"` : le retrait du texte depuis le bord gauche de la zone (la zone déborde un peu de ses lettres pour toutes les effacer). */
   retrait?: number;
   /** `pastille` : sa police quand ce n'est pas League Spartan (« glacial », « glacialFin ») : ses slides de texte en Glacial Indifference. */
-  police?: "glacial" | "glacialFin";
+  police?: "glacial" | "glacialFin" | "oswald";
   /** `pastille` : la couleur de son texte quand il n'est pas noir (sa ligne crème, « #FFF3B0 ») ; `efface` : un aplat de cette couleur (son rose Canva uni). */
   couleur?: string;
   /** `pastille` : notre texte seul, sans pastille dessous (sur un fond déjà effacé par une zone `efface`). */
@@ -209,6 +209,7 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
 const SANS_GLACIAL = new Set(["hu", "sr", "ro", "tr"]);
 function policeDe(z: Zone, langue: string): string {
   if (!z.police) return POLICE.gras;
+  if (z.police === "oswald") return POLICE.oswald;
   if (SANS_GLACIAL.has(langue)) return z.police === "glacialFin" ? POLICE.moyen : POLICE.gras;
   return POLICE[z.police];
 }

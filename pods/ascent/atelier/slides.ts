@@ -84,7 +84,7 @@ export type Bloc = {
   ombre?: boolean;
   /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
    *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter Display. */
-  police?: "livre" | "papier" | "cormorant";
+  police?: "livre" | "papier" | "cormorant" | "classique" | "tiktok" | "spartan";
   /** Son contour sombre autour des lettres (« words for the feelings », 13/12) : largeur et flou en multiples de la taille. */
   contour?: { couleur: string; largeur: number; flou: number };
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
@@ -103,6 +103,12 @@ export type Bloc = {
   capsTitre?: number;
   /** Son texte droit en Inter Display Medium (gabarit « papier »). */
   moyen?: boolean;
+  /** Son gras (« **…** ») en Inter Display Medium plutôt que SemiBold (« Load Bearing Subjects », 15/12). */
+  grasMoyen?: boolean;
+  /** Sa boîte TikTok derrière chaque ligne : `marge` (côtés), `haut` (au-dessus de la ligne de base), `bas`, `rayon`, en em. */
+  /** `police: "classique"` en Gelasio Medium (ses intertitres de la roadmap). */
+  classiqueMoyen?: boolean;
+  surligne?: { couleur: string; marge: number; haut: number; bas: number; rayon: number };
   /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
   capitales?: boolean;
   /** Ses listes à niveaux : une ligne qui commence par `marque` a sa puce (ou, `numero`, le mot suivant : « 1. »)
@@ -118,12 +124,19 @@ export type Slide = {
   bloc: Bloc;
   /** Son second bloc (sa définition sous son mot, 13/12) : le texte de la langue après « === ». */
   bloc2?: Bloc;
+  /** D'autres blocs encore, dans l'ordre : le texte coupé par « === » en autant de morceaux (15/12). */
+  blocs?: Bloc[];
+  /** Ses cartes pleines (sa boîte blanche de titre, 15/12), dessinées sur la photo avant le texte ; une
+   *  carte qui recouvre une de ses captures d'une autre appli la remplace par du texte (sans capture). */
+  cartes?: { x: number; y: number; l: number; h: number; couleur: string; rayon?: number }[];
   /** Sa slide sans son texte, écrite par `npm run fond` (sa couverture sur photo). */
   fond?: string;
   /** Son ornement pris d'une autre de SES slides du post (14/12 : « ·—✳—· » d'Hemingway sur la slide d'appli) :
    *  la pièce [x, y, l, h] de `image`, posée en `vers` [x, y] par multiplication (son encre sur ce papier-ci) ;
    *  `mode: "ecart"` sur son fond noir (son ornement clair) : l'écart à son noir ajouté. */
-  incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" }[];
+  incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" | "copie" | "grain"; rayon?: number }[];
+  /** Sa page recadrée [x, y, l, h] au format des autres slides du post. */
+  recadre?: Box;
   /** Son papier ramené à la teinte d'un autre de SES papiers (14/12 : la page rosée de REACHER au crème
    *  d'Hemingway) : chaque canal multiplié par cible / sa médiane. */
   teinte?: [number, number, number];
@@ -479,6 +492,12 @@ let cormorant = false;
 /** Dans un titre `capsTitre` (14/12 : « WORDS FOR *Intellectual* LONGING ») : ses mots droits en Inter Display, plus petits. */
 let capsTitre: number | undefined;
 let moyen = false;
+let grasMoyen = false;
+/** Le serif gras de sa boîte de titre TikTok (« 5 YouTube videos… », 15/12) : Gelasio Bold à chiffres alignés. */
+let classique = false;
+let tiktok = false;
+let classiqueMoyen = false;
+let spartan = false;
 let approcheTitre = 0;
 let approcheTexte = 0;
 function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
@@ -490,7 +509,11 @@ function regler(ctx: Ctx, m: { gras: boolean; italique: boolean }, titre: boolea
   ctx.letterSpacing = `${serifTitre(m, titre) ? approcheTitre : approcheTexte}px`;
 }
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
-  const droit = m.gras ? POLICE.papierGras : moyen ? POLICE.papierMoyen : POLICE.papier;
+  if (spartan) return `${taille}px "${grec ? POLICE.papierGras : POLICE.spartan}"`;
+  // Sa flèche « → » est fine (roadmap) : celle d'Inter Display, pas celle de TikTok Sans.
+  if (tiktok) return `${taille}px "${(m as { mot?: string }).mot === "→" ? POLICE.papier : m.gras ? POLICE.tiktokMoyen : POLICE.tiktok}"`;
+  if (classique) return `${taille}px "${grec ? POLICE.classiqueGrec : classiqueMoyen ? POLICE.classiqueMoyen : POLICE.classique}"`;
+  const droit = m.gras ? (grasMoyen ? POLICE.papierMoyen : POLICE.papierGras) : moyen ? POLICE.papierMoyen : POLICE.papier;
   if (titre && capsTitre && !m.italique) return `${taille * capsTitre}px "${droit}"`;
   if (cormorant) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.cormorant}"`;
   if (livre && !(titre && titreSerif)) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
@@ -591,7 +614,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const t = texte(s, langue, app);
   if (!t?.trim()) throw new Error(`${ou} : texte manquant`);
   grec = langue === "el";
-  const { data, l: W, h: H } = await fondPropre(s);
+  const { data: data0, l: W0, h: H0 } = await fondPropre(s);
+  // `recadre` [x, y, l, h] : sa page d'un autre format recadrée au format de ce post (15/12 : Hemingway 1440 → 1350).
+  const [rx, ry, W, H] = s.recadre ?? [0, 0, W0, H0];
+  let data = data0;
+  if (s.recadre) {
+    data = new Uint8ClampedArray(W * H * 4);
+    for (let y = 0; y < H; y++) data.set(data0.subarray(((y + ry) * W0 + rx) * 4, ((y + ry) * W0 + rx + W) * 4), y * W * 4);
+  }
   const c = createCanvas(W, H);
   const ctx = c.getContext("2d");
   const im = ctx.createImageData(W, H);
@@ -637,19 +667,62 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
       return v[Math.floor(v.length / 2)];
     });
     const bg = ctx.getImageData(inc.vers[0], inc.vers[1], l, h);
+    // `mode: "grain"` (Marcus Aurelius, 15/12) : seulement le grain de son papier (ses fibres, ses plis) :
+    // sa pièce moins sa moyenne locale (flou en boîte de `rayon` px, deux passes), ajouté à ce papier-ci.
+    let moy: Float32Array | undefined;
+    if (inc.mode === "grain") {
+      const r = inc.rayon ?? 12;
+      moy = new Float32Array(l * h * 3);
+      for (let c = 0; c < 3; c++) {
+        let a = new Float32Array(l * h);
+        for (let i = 0; i < l * h; i++) a[i] = pd[i * 4 + c];
+        for (let passe = 0; passe < 2; passe++) {
+          const t = new Float32Array(l * h);
+          for (let y = 0; y < h; y++) {
+            let acc = 0;
+            for (let x = -r; x <= r; x++) acc += a[y * l + Math.min(l - 1, Math.max(0, x))];
+            for (let x = 0; x < l; x++) {
+              t[y * l + x] = acc / (2 * r + 1);
+              acc += a[y * l + Math.min(l - 1, x + r + 1)] - a[y * l + Math.max(0, x - r)];
+            }
+          }
+          const u = new Float32Array(l * h);
+          for (let x = 0; x < l; x++) {
+            let acc = 0;
+            for (let y = -r; y <= r; y++) acc += t[Math.min(h - 1, Math.max(0, y)) * l + x];
+            for (let y = 0; y < h; y++) {
+              u[y * l + x] = acc / (2 * r + 1);
+              acc += t[Math.min(h - 1, y + r + 1) * l + x] - t[Math.max(0, y - r) * l + x];
+            }
+          }
+          a = u;
+        }
+        for (let i = 0; i < l * h; i++) moy[i * 3 + c] = a[i];
+      }
+    }
     for (let i = 0; i < l * h; i++)
       for (let c = 0; c < 3; c++)
         bg.data[i * 4 + c] =
-          inc.mode === "ecart"
+          inc.mode === "copie"
+            ? pd[i * 4 + c]
+            : inc.mode === "grain"
+            ? Math.max(0, Math.min(255, Math.round(bg.data[i * 4 + c] + pd[i * 4 + c] - moy![i * 3 + c])))
+            : inc.mode === "ecart"
             ? Math.max(0, Math.min(255, bg.data[i * 4 + c] + pd[i * 4 + c] - papierInc[c]))
             : Math.min(255, Math.round((bg.data[i * 4 + c] * Math.min(pd[i * 4 + c], papierInc[c])) / papierInc[c]));
     ctx.putImageData(bg, inc.vers[0], inc.vers[1]);
   }
-  // Un ou deux blocs (`bloc2` : son mot en haut, sa définition plus bas ; le texte après « === »).
-  const parts = s.bloc2 ? t.split(/\n\s*===\s*\n/) : [t];
-  if (s.bloc2 && parts.length !== 2) throw new Error(`${ou} : deux blocs (« === » entre les deux)`);
-  dessinerBloc(ctx, parts[0].trim(), s.bloc, H, ou);
-  if (s.bloc2) dessinerBloc(ctx, parts[1].trim(), s.bloc2, H, ou);
+  for (const k of s.cartes ?? []) {
+    ctx.fillStyle = k.couleur;
+    ctx.beginPath();
+    ctx.roundRect(k.x, k.y, k.l, k.h, k.rayon ?? 0);
+    ctx.fill();
+  }
+  // Un ou plusieurs blocs (`bloc2` : son mot en haut, sa définition plus bas ; `blocs` ensuite ; le texte coupé par « === »).
+  const liste = [s.bloc, ...(s.bloc2 ? [s.bloc2] : []), ...(s.blocs ?? [])];
+  const parts = liste.length > 1 ? t.split(/\n\s*===\s*\n/) : [t];
+  if (parts.length !== liste.length) throw new Error(`${ou} : ${liste.length} blocs (« === » entre eux), ${parts.length} morceaux`);
+  for (const [i, b] of liste.entries()) dessinerBloc(ctx, parts[i].trim(), b, H, ou);
   // SANS LOGO (Adrien, 10/12 : « sans montrer les logos ») : seule la phrase vraie nomme l'appli.
   return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 82)));
 }
@@ -670,6 +743,11 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
   cormorant = b.police === "cormorant";
   capsTitre = b.capsTitre;
   moyen = b.moyen ?? false;
+  grasMoyen = b.grasMoyen ?? false;
+  classique = b.police === "classique";
+  tiktok = b.police === "tiktok";
+  spartan = b.police === "spartan";
+  classiqueMoyen = b.classiqueMoyen ?? false;
   approcheTexte = b.approche ?? 0;
   approcheTitre = b.approcheTitre ?? b.approche ?? 0;
   const couleur = b.couleur ?? "rgb(236,232,226)";
@@ -704,6 +782,20 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
       throw new Error(`${ou} : le texte ne tient pas (de ${Math.round(haut)} à ${Math.round(basBloc)}, limite ${limite}), même réduit à 85 %`);
     }
     if (k < 0.995 && !b.ajuste) console.warn(`  ${ou} : texte réduit à ${Math.round(k * 100)} %`);
+    // Sa boîte de texte TikTok, une par ligne (« The modern polymaths roadmap », 15/12), sous toutes ses lignes.
+    if (b.surligne) {
+      const S = b.surligne;
+      // Un seul tracé pour toutes les lignes : deux boîtes translucides qui se touchent ne s'additionnent pas.
+      ctx.fillStyle = S.couleur;
+      ctx.beginPath();
+      for (const [i, li] of lignes.entries()) {
+        const w = largeurMots(ctx, li.mots, li.taille, li.titre);
+        const x0 = b.align === "centre" ? b.x + (b.largeur - w) / 2 : b.x + (li.retrait ?? 0);
+        const yb = haut + asc0 + pos[i];
+        ctx.roundRect(x0 - S.marge * li.taille, yb - S.haut * li.taille, w + 2 * S.marge * li.taille, (S.haut + S.bas) * li.taille, S.rayon * li.taille);
+      }
+      ctx.fill("nonzero");
+    }
     for (const [i, li] of lignes.entries()) {
       let x = b.x + (li.retrait ?? 0);
       if (b.align === "centre") x = b.x + (b.largeur - largeurMots(ctx, li.mots, li.taille, li.titre)) / 2;

@@ -1,0 +1,571 @@
+{
+ "id": "bn-053",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7702507116522687751",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7702507116522687751",
+  "vues": 21700,
+  "publie_le": "2026-10-30",
+  "accroche": "10 RULES FOR MEN"
+ },
+ "titre": {
+  "en": "10 rules for men",
+  "hu": "10 szabály férfiaknak",
+  "it": "10 regole per uomini",
+  "de": "10 regeln für männer",
+  "el": "10 κανόνες για άντρες",
+  "ro": "10 reguli pentru bărbați",
+  "tr": "erkekler için 10 kural",
+  "es-419": "10 reglas para hombres",
+  "pl": "10 zasad dla mężczyzn",
+  "sr": "10 pravila za muškarce"
+ },
+ "legendes": {
+  "en": "stick to these and gain respect #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "hu": "tartsd be ezeket, és tisztelni fognak #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "it": "segui queste e ti rispetteranno #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "de": "halt dich daran und gewinn respekt #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "el": "τήρησέ τους και κέρδισε σεβασμό #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "ro": "respectă-le și câștigi respect #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "tr": "bunlara uy ve saygı kazan #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "es-419": "síguelas y gana respeto #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "pl": "trzymaj się ich i zyskaj szacunek #menrules #masculinity #mindset #tipsformen #selfimprovement",
+  "sr": "drži se ovoga i steći ćeš poštovanje #menrules #masculinity #mindset #tipsformen #selfimprovement"
+ },
+ "musique": {
+  "titre": "Frank Saint - Slowed",
+  "url": "https://www.tiktok.com/music/frank-saint-slowed-7321707176782022657"
+ },
+ "notes": "Remake (0986, règle du 6/12) du post prouvé « 10 RULES FOR MEN » de @built.not.born61 (21,7 k vues, 2026-10-30) : son accroche et ses 10 règles, son son, notre gabarit (objets et hommes détourés Seedream à la place de ses symboles) et nos mots. Sa règle 3 « Build your body daily » devient la slide Calyra (pods/CALYRA.md). 12 slides : la limite de `npm run livrer` passe de 9 à 12 le 16/12 pour les posts à 10 points (ROUTINE.md, précisions du 14/12 : on monte l'atelier, on ne saute pas). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-53.png",
+   "en": {
+    "titre": "10 RULES\nFOR MEN."
+   },
+   "hu": {
+    "titre": "10 SZABÁLY\nFÉRFIAKNAK."
+   },
+   "it": {
+    "titre": "10 REGOLE\nPER UOMINI."
+   },
+   "de": {
+    "titre": "10 REGELN\nFÜR MÄNNER."
+   },
+   "el": {
+    "titre": "10 ΚΑΝΟΝΕΣ\nΓΙΑ ΑΝΤΡΕΣ."
+   },
+   "ro": {
+    "titre": "10 REGULI\nPENTRU BĂRBAȚI."
+   },
+   "tr": {
+    "titre": "ERKEKLER İÇİN\n10 KURAL."
+   },
+   "es-419": {
+    "titre": "10 REGLAS\nPARA HOMBRES."
+   },
+   "pl": {
+    "titre": "10 ZASAD\nDLA MĘŻCZYZN."
+   },
+   "sr": {
+    "titre": "10 PRAVILA\nZA MUŠKARCE."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/poignee-main.png",
+   "mode": "objet",
+   "taille": 480,
+   "en": {
+    "titre": "1. Keep your word",
+    "texte": "If you said it, do it. No excuses."
+   },
+   "hu": {
+    "titre": "1. Tartsd a szavad",
+    "texte": "Ha kimondtad, tedd meg. Nincs kifogás."
+   },
+   "it": {
+    "titre": "1. Mantieni la parola",
+    "texte": "Se l'hai detto, fallo. Niente scuse."
+   },
+   "de": {
+    "titre": "1. Halte dein Wort",
+    "texte": "Wenn du es gesagt hast, tu es. Keine Ausreden."
+   },
+   "el": {
+    "titre": "1. Κράτα τον λόγο σου",
+    "texte": "Αν το είπες, κάν' το. Χωρίς δικαιολογίες."
+   },
+   "ro": {
+    "titre": "1. Ține-ți cuvântul",
+    "texte": "Dacă ai spus-o, fă-o. Fără scuze."
+   },
+   "tr": {
+    "titre": "1. Sözünü tut",
+    "texte": "Söylediysen yap. Bahane yok."
+   },
+   "es-419": {
+    "titre": "1. Cumple tu palabra",
+    "texte": "Si lo dijiste, hazlo. Sin excusas."
+   },
+   "pl": {
+    "titre": "1. Dotrzymuj słowa",
+    "texte": "Jeśli coś powiedziałeś, zrób to. Bez wymówek."
+   },
+   "sr": {
+    "titre": "1. Drži svoju reč",
+    "texte": "Ako si rekao, uradi. Bez izgovora."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-droit.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "2. Never beg",
+    "texte": "Not for money, respect or love."
+   },
+   "hu": {
+    "titre": "2. Soha ne könyörögj",
+    "texte": "Se pénzért, se tiszteletért, se szerelemért."
+   },
+   "it": {
+    "titre": "2. Non implorare mai",
+    "texte": "Né per soldi, né per rispetto, né per amore."
+   },
+   "de": {
+    "titre": "2. Bettle nie",
+    "texte": "Nicht um Geld, Respekt oder Liebe."
+   },
+   "el": {
+    "titre": "2. Ποτέ μην παρακαλάς",
+    "texte": "Ούτε για χρήματα, ούτε για σεβασμό, ούτε για αγάπη."
+   },
+   "ro": {
+    "titre": "2. Nu cerși niciodată",
+    "texte": "Nici pentru bani, nici pentru respect, nici pentru iubire."
+   },
+   "tr": {
+    "titre": "2. Asla yalvarma",
+    "texte": "Ne para, ne saygı, ne de sevgi için."
+   },
+   "es-419": {
+    "titre": "2. Nunca ruegues",
+    "texte": "Ni por dinero, ni por respeto, ni por amor."
+   },
+   "pl": {
+    "titre": "2. Nigdy nie żebraj",
+    "texte": "Ani o pieniądze, ani o szacunek, ani o miłość."
+   },
+   "sr": {
+    "titre": "2. Nikad ne moli",
+    "texte": "Ni za novac, ni za poštovanje, ni za ljubav."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Build your body daily",
+    "texte": "Weak body, weak mind. Train, and snap your meals on the Calyra app to hit your protein."
+   },
+   "hu": {
+    "titre": "3. Építsd a tested naponta",
+    "texte": "Gyenge test, gyenge elme. Eddz, és fotózd le az étkezéseidet a Calyra alkalmazásban, hogy meglegyen a fehérjéd."
+   },
+   "it": {
+    "titre": "3. Costruisci il corpo ogni giorno",
+    "texte": "Corpo debole, mente debole. Allenati e fotografa i pasti nell'app Calyra per raggiungere le tue proteine."
+   },
+   "de": {
+    "titre": "3. Bau täglich an deinem Körper",
+    "texte": "Schwacher Körper, schwacher Kopf. Trainier und fotografier deine Mahlzeiten in der Calyra-App, um dein Protein zu erreichen."
+   },
+   "el": {
+    "titre": "3. Χτίζε το σώμα σου κάθε μέρα",
+    "texte": "Αδύναμο σώμα, αδύναμο μυαλό. Προπονήσου και φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra για την πρωτεΐνη σου."
+   },
+   "ro": {
+    "titre": "3. Construiește-ți corpul zilnic",
+    "texte": "Corp slab, minte slabă. Antrenează-te și fotografiază-ți mesele în aplicația Calyra ca să-ți atingi proteinele."
+   },
+   "tr": {
+    "titre": "3. Vücudunu her gün geliştir",
+    "texte": "Zayıf beden, zayıf zihin. Antrenman yap ve proteinini tamamlamak için öğünlerinin fotoğrafını Calyra uygulaması ile çek."
+   },
+   "es-419": {
+    "titre": "3. Construye tu cuerpo a diario",
+    "texte": "Cuerpo débil, mente débil. Entrena y tómale foto a tus comidas en la app Calyra para cumplir tu proteína."
+   },
+   "pl": {
+    "titre": "3. Buduj ciało codziennie",
+    "texte": "Słabe ciało, słaby umysł. Trenuj i rób zdjęcia posiłków w aplikacji Calyra, by dobić białko."
+   },
+   "sr": {
+    "titre": "3. Gradi telo svaki dan",
+    "texte": "Slabo telo, slab um. Treniraj i slikaj obroke u aplikaciji Calyra da uneseš proteine."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/portefeuille.png",
+   "mode": "objet",
+   "taille": 360,
+   "en": {
+    "titre": "4. Make your own money",
+    "texte": "No man is free without his own income."
+   },
+   "hu": {
+    "titre": "4. Keress saját pénzt",
+    "texte": "Saját jövedelem nélkül egy férfi sem szabad."
+   },
+   "it": {
+    "titre": "4. Guadagna i tuoi soldi",
+    "texte": "Nessun uomo è libero senza un reddito suo."
+   },
+   "de": {
+    "titre": "4. Verdien dein eigenes Geld",
+    "texte": "Ohne eigenes Einkommen ist kein Mann frei."
+   },
+   "el": {
+    "titre": "4. Βγάλε τα δικά σου λεφτά",
+    "texte": "Κανένας άντρας δεν είναι ελεύθερος χωρίς δικό του εισόδημα."
+   },
+   "ro": {
+    "titre": "4. Fă-ți banii tăi",
+    "texte": "Niciun bărbat nu e liber fără venitul lui."
+   },
+   "tr": {
+    "titre": "4. Kendi paranı kazan",
+    "texte": "Kendi geliri olmayan hiçbir erkek özgür değildir."
+   },
+   "es-419": {
+    "titre": "4. Gana tu propio dinero",
+    "texte": "Ningún hombre es libre sin su propio ingreso."
+   },
+   "pl": {
+    "titre": "4. Zarabiaj własne pieniądze",
+    "texte": "Żaden mężczyzna nie jest wolny bez własnego dochodu."
+   },
+   "sr": {
+    "titre": "4. Zarađuj svoj novac",
+    "texte": "Nijedan muškarac nije slobodan bez svog prihoda."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/souffle.png",
+   "mode": "objet",
+   "taille": 500,
+   "en": {
+    "titre": "5. Control your emotions",
+    "texte": "Don't suppress them. Feel them, but don't be led by them."
+   },
+   "hu": {
+    "titre": "5. Uralkodj az érzelmeiden",
+    "texte": "Ne fojtsd el őket. Érezd őket, de ne ők vezessenek."
+   },
+   "it": {
+    "titre": "5. Controlla le emozioni",
+    "texte": "Non soffocarle. Sentile, ma non farti guidare."
+   },
+   "de": {
+    "titre": "5. Kontrollier deine Gefühle",
+    "texte": "Unterdrück sie nicht. Fühl sie, aber lass dich nicht von ihnen führen."
+   },
+   "el": {
+    "titre": "5. Έλεγξε τα συναισθήματά σου",
+    "texte": "Μην τα καταπιέζεις. Νιώσ' τα, αλλά μην αφήνεις να σε οδηγούν."
+   },
+   "ro": {
+    "titre": "5. Controlează-ți emoțiile",
+    "texte": "Nu le înăbuși. Simte-le, dar nu te lăsa condus de ele."
+   },
+   "tr": {
+    "titre": "5. Duygularını kontrol et",
+    "texte": "Bastırma. Hisset ama onların seni yönetmesine izin verme."
+   },
+   "es-419": {
+    "titre": "5. Controla tus emociones",
+    "texte": "No las reprimas. Siéntelas, pero que no te manejen."
+   },
+   "pl": {
+    "titre": "5. Kontroluj emocje",
+    "texte": "Nie tłum ich. Czuj je, ale nie daj się im prowadzić."
+   },
+   "sr": {
+    "titre": "5. Kontroliši emocije",
+    "texte": "Ne potiskuj ih. Oseti ih, ali ne daj da te vode."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/chevaliere.png",
+   "mode": "objet",
+   "taille": 360,
+   "en": {
+    "titre": "6. Protect your name",
+    "texte": "Your reputation is your currency."
+   },
+   "hu": {
+    "titre": "6. Védd a neved",
+    "texte": "A hírneved a valutád."
+   },
+   "it": {
+    "titre": "6. Proteggi il tuo nome",
+    "texte": "La tua reputazione è la tua moneta."
+   },
+   "de": {
+    "titre": "6. Schütz deinen Namen",
+    "texte": "Dein Ruf ist deine Währung."
+   },
+   "el": {
+    "titre": "6. Προστάτευσε το όνομά σου",
+    "texte": "Η φήμη σου είναι το νόμισμά σου."
+   },
+   "ro": {
+    "titre": "6. Protejează-ți numele",
+    "texte": "Reputația e moneda ta."
+   },
+   "tr": {
+    "titre": "6. Adını koru",
+    "texte": "İtibarın senin para birimindir."
+   },
+   "es-419": {
+    "titre": "6. Protege tu nombre",
+    "texte": "Tu reputación es tu moneda."
+   },
+   "pl": {
+    "titre": "6. Chroń swoje imię",
+    "texte": "Twoja reputacja to twoja waluta."
+   },
+   "sr": {
+    "titre": "6. Čuvaj svoje ime",
+    "texte": "Tvoj ugled je tvoja valuta."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-silence.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "7. Speak less, do more",
+    "texte": "Let your results make the noise."
+   },
+   "hu": {
+    "titre": "7. Beszélj kevesebbet, tegyél többet",
+    "texte": "Hadd beszéljenek helyetted az eredményeid."
+   },
+   "it": {
+    "titre": "7. Parla meno, fai di più",
+    "texte": "Lascia che siano i risultati a fare rumore."
+   },
+   "de": {
+    "titre": "7. Red weniger, tu mehr",
+    "texte": "Lass deine Ergebnisse den Lärm machen."
+   },
+   "el": {
+    "titre": "7. Μίλα λιγότερο, κάνε περισσότερα",
+    "texte": "Άσε τα αποτελέσματα να κάνουν θόρυβο."
+   },
+   "ro": {
+    "titre": "7. Vorbește mai puțin, fă mai mult",
+    "texte": "Lasă rezultatele să facă zgomot."
+   },
+   "tr": {
+    "titre": "7. Az konuş, çok yap",
+    "texte": "Bırak sonuçların ses çıkarsın."
+   },
+   "es-419": {
+    "titre": "7. Habla menos, haz más",
+    "texte": "Deja que tus resultados hagan el ruido."
+   },
+   "pl": {
+    "titre": "7. Mów mniej, rób więcej",
+    "texte": "Niech hałas robią twoje wyniki."
+   },
+   "sr": {
+    "titre": "7. Pričaj manje, radi više",
+    "texte": "Neka rezultati prave buku."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/deux-hommes.png",
+   "mode": "objet",
+   "taille": 480,
+   "en": {
+    "titre": "8. Choose your circle",
+    "texte": "You become like the people you spend your time with."
+   },
+   "hu": {
+    "titre": "8. Válaszd meg a köröd",
+    "texte": "Olyanná válsz, mint akikkel az időd töltöd."
+   },
+   "it": {
+    "titre": "8. Scegli la tua cerchia",
+    "texte": "Diventi simile alle persone con cui passi il tempo."
+   },
+   "de": {
+    "titre": "8. Wähl deinen Kreis",
+    "texte": "Du wirst wie die Menschen, mit denen du Zeit verbringst."
+   },
+   "el": {
+    "titre": "8. Διάλεξε τον κύκλο σου",
+    "texte": "Γίνεσαι σαν τους ανθρώπους με τους οποίους περνάς τον χρόνο σου."
+   },
+   "ro": {
+    "titre": "8. Alege-ți anturajul",
+    "texte": "Devii ca oamenii cu care îți petreci timpul."
+   },
+   "tr": {
+    "titre": "8. Çevreni seç",
+    "texte": "Zaman geçirdiğin insanlara benzersin."
+   },
+   "es-419": {
+    "titre": "8. Elige tu círculo",
+    "texte": "Te vuelves como la gente con la que pasas tu tiempo."
+   },
+   "pl": {
+    "titre": "8. Wybieraj swoje otoczenie",
+    "texte": "Stajesz się jak ludzie, z którymi spędzasz czas."
+   },
+   "sr": {
+    "titre": "8. Biraj svoje društvo",
+    "texte": "Postaješ kao ljudi sa kojima provodiš vreme."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/livres-lunettes.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "9. Never stop learning",
+    "texte": "A man who stops learning stops growing."
+   },
+   "hu": {
+    "titre": "9. Soha ne hagyd abba a tanulást",
+    "texte": "Aki abbahagyja a tanulást, abbahagyja a fejlődést."
+   },
+   "it": {
+    "titre": "9. Non smettere mai di imparare",
+    "texte": "Un uomo che smette di imparare smette di crescere."
+   },
+   "de": {
+    "titre": "9. Hör nie auf zu lernen",
+    "texte": "Wer aufhört zu lernen, hört auf zu wachsen."
+   },
+   "el": {
+    "titre": "9. Μη σταματάς να μαθαίνεις",
+    "texte": "Όποιος σταματά να μαθαίνει σταματά να εξελίσσεται."
+   },
+   "ro": {
+    "titre": "9. Nu te opri din învățat",
+    "texte": "Un bărbat care nu mai învață nu mai crește."
+   },
+   "tr": {
+    "titre": "9. Öğrenmeyi asla bırakma",
+    "texte": "Öğrenmeyi bırakan adam gelişmeyi de bırakır."
+   },
+   "es-419": {
+    "titre": "9. Nunca dejes de aprender",
+    "texte": "Un hombre que deja de aprender deja de crecer."
+   },
+   "pl": {
+    "titre": "9. Nigdy nie przestawaj się uczyć",
+    "texte": "Kto przestaje się uczyć, przestaje się rozwijać."
+   },
+   "sr": {
+    "titre": "9. Nikad ne prestaj da učiš",
+    "texte": "Ko prestane da uči, prestaje da raste."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/homme-bras-croises.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "10. Take full responsibility",
+    "texte": "No blaming. No complaining. Own everything."
+   },
+   "hu": {
+    "titre": "10. Vállalj teljes felelősséget",
+    "texte": "Nincs hibáztatás. Nincs panasz. Vállalj mindent."
+   },
+   "it": {
+    "titre": "10. Prenditi ogni responsabilità",
+    "texte": "Niente colpe. Niente lamentele. Assumiti tutto."
+   },
+   "de": {
+    "titre": "10. Übernimm volle Verantwortung",
+    "texte": "Keine Schuldzuweisung. Kein Jammern. Steh zu allem."
+   },
+   "el": {
+    "titre": "10. Ανάλαβε πλήρη ευθύνη",
+    "texte": "Χωρίς κατηγορίες. Χωρίς παράπονα. Ανάλαβε τα πάντα."
+   },
+   "ro": {
+    "titre": "10. Asumă-ți totul",
+    "texte": "Fără să dai vina. Fără plângeri. Asumă-ți tot."
+   },
+   "tr": {
+    "titre": "10. Tüm sorumluluğu al",
+    "texte": "Suçlama yok. Şikâyet yok. Her şeyi sahiplen."
+   },
+   "es-419": {
+    "titre": "10. Asume toda la responsabilidad",
+    "texte": "Sin culpar. Sin quejarte. Hazte cargo de todo."
+   },
+   "pl": {
+    "titre": "10. Bierz pełną odpowiedzialność",
+    "texte": "Bez obwiniania. Bez narzekania. Bierz wszystko na siebie."
+   },
+   "sr": {
+    "titre": "10. Preuzmi punu odgovornost",
+    "texte": "Bez okrivljivanja. Bez žaljenja. Preuzmi sve."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-21.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

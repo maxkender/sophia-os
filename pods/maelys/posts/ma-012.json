@@ -14,7 +14,8 @@
     "sr": "laži koje ti priča tvoja anksioznost",
     "it": "le bugie che ti racconta la tua ansia",
     "pt-BR": "as mentiras que a sua ansiedade te conta",
-    "ro": "minciunile pe care ți le spune anxietatea"
+    "ro": "minciunile pe care ți le spune anxietatea",
+    "tr": "kaygının sana söylediği yalanlar"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +24,8 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "original sound",
@@ -118,6 +120,9 @@
       },
       "ro": {
         "t": "minciunile pe care ți le spune anxietatea"
+      },
+      "tr": {
+        "t": "kaygının sana\nsöylediği yalanlar"
       }
     },
     {
@@ -162,6 +167,10 @@
       "ro": {
         "t": "1.„trebuie să fiu sigură înainte să fac ceva”",
         "c": "nu vei fi niciodată sigură sută la sută. _să înaintezi puțin e deja mult_."
+      },
+      "tr": {
+        "t": "1.“harekete geçmeden önce emin olmalıyım”",
+        "c": "asla yüzde yüz emin olmayacaksın. _biraz ilerlemek bile çok şey_."
       }
     },
     {
@@ -206,6 +215,10 @@
       "ro": {
         "t": "2.„dacă mă odihnesc, rămân în urmă”",
         "c": "odihna nu e o greșeală. _ea te ține în picioare_."
+      },
+      "tr": {
+        "t": "2.“dinlenirsem\ngeride kalırım”",
+        "c": "dinlenmek bir suç değil. _seni ayakta tutan şey_ o."
       }
     },
     {
@@ -250,6 +263,10 @@
       "ro": {
         "t": "3.„au spus asta ca să\nmă rănească”",
         "c": "de cele mai multe ori, _nu era împotriva ta_."
+      },
+      "tr": {
+        "t": "3.“bunu beni kırmak\niçin söylediler”",
+        "c": "çoğu zaman _sana karşı değildi_."
       }
     },
     {
@@ -294,6 +311,10 @@
       "ro": {
         "t": "4.„sigur o să dau greș”",
         "c": "ai reușit deja lucruri pe care le credeai imposibile. _frica ta nu e o profeție_."
+      },
+      "tr": {
+        "t": "4.“kesin başaramayacağım”",
+        "c": "imkânsız sandığın şeyleri zaten başardın. _korkun bir kehanet değil_."
       }
     },
     {
@@ -344,6 +365,10 @@
       "ro": {
         "t": "5.„trebuie să țin totul\npentru mine”",
         "c": "când ții totul în tine, până la urmă se revarsă.\n\neu, ca să ies din capul meu, folosesc _aplicația Artura_: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "tr": {
+        "t": "5.“her şeyi\niçimde tutmalıyım”",
+        "c": "her şeyi içinde tutmak, er ya da geç\ntaşmakla biter.\n\nben kafamdan çıkmak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
       }
     },
     {
@@ -388,6 +413,10 @@
       "ro": {
         "t": "6.„toată lumea se descurcă mai bine ca mine”",
         "c": "compari ce trăiești pe dinăuntru _cu ce_\n_arată ceilalți_."
+      },
+      "tr": {
+        "t": "6.“herkes benden daha iyi idare ediyor”",
+        "c": "içinde yaşadıklarını _başkalarının sana gösterdikleriyle_ kıyaslıyorsun."
       }
     },
     {
@@ -432,6 +461,10 @@
       "ro": {
         "t": "7.„n-o să treacă niciodată”",
         "c": "chiar și cele mai grele zile _se termină până_\n_la urmă_."
+      },
+      "tr": {
+        "t": "7.“bu hiç geçmeyecek”",
+        "c": "en kötü günler bile _sonunda_\n_bitiyor_."
       }
     },
     {
@@ -476,6 +509,9 @@
       },
       "ro": {
         "c": "ține minte asta <3\nsalvează și dă follow"
+      },
+      "tr": {
+        "c": "bunu unutma <3\nkaydet ve takip et"
       }
     }
   ],

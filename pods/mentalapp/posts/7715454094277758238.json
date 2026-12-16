@@ -1,9 +1,24 @@
 {
  "source_id": "7715454094277758238",
- "format": "tier-list",
- "titre": "",
- "legendes": {},
- "app": null,
+ "format": "autre",
+ "titre": "31 dopamine hits, ranked",
+ "legendes": {
+  "en": "31 dopamine hits, ranked by effort and how real the dopamine is #dopamine #habits #selfdevelopment #mentalmaxxing",
+  "it": "31 scariche di dopamina, in classifica #dopamina #abitudini #crescitapersonale #mentalmaxxing",
+  "tr": "31 dopamin vuruşu, sıralı #dopamin #alışkanlıklar #kişiselgelişim #mentalmaxxing",
+  "pl": "31 strzałów dopaminy, ranking #dopamina #nawyki #rozwojosobisty #mentalmaxxing",
+  "hu": "31 dopaminlöket, rangsorolva #dopamin #szokások #önfejlesztés #mentalmaxxing"
+ },
+ "app": {
+  "position": 2,
+  "icone": [
+   843,
+   1108,
+   70,
+   70
+  ],
+  "legende": "app"
+ },
  "slides": [
   {
    "position": 1,
@@ -38,7 +53,7 @@
       986
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -122,7 +137,7 @@
       780
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -150,7 +165,7 @@
       864
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -178,7 +193,7 @@
       368
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -206,7 +221,7 @@
       434
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -234,7 +249,7 @@
       832
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -262,7 +277,240 @@
       617
      ],
      "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "c1",
+     "boite": [
+      67,
+      155,
+      943,
+      220
+     ],
+     "lignes": [
+      [
+       67,
+       155,
+       943,
+       116
+      ],
+      [
+       357,
+       285,
+       366,
+       90
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1d1d1d",
+     "fond": "#f4f1ea",
+     "libre": [
+      40,
+      1040
+     ],
+     "probable": "texte",
      "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "31 dopamine hits,",
+      "ranked"
+     ],
+     "textes": {
+      "en": [
+       "31 dopamine hits,",
+       "ranked"
+      ],
+      "it": [
+       "31 scariche di dopamina,",
+       "in classifica"
+      ],
+      "tr": [
+       "31 dopamin vuruşu,",
+       "sıralı"
+      ],
+      "pl": [
+       "31 strzałów dopaminy,",
+       "ranking"
+      ],
+      "hu": [
+       "31 dopaminlöket,",
+       "rangsorolva"
+      ]
+     }
+    },
+    {
+     "id": "c2",
+     "boite": [
+      97,
+      1066,
+      405,
+      57
+     ],
+     "lignes": [
+      [
+       97,
+       1066,
+       405,
+       57
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#c54c40",
+     "fond": "#f4f1ea",
+     "libre": [
+      40,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "fake dopamine"
+     ],
+     "textes": {
+      "en": [
+       "fake dopamine"
+      ],
+      "it": [
+       "dopamina finta"
+      ],
+      "tr": [
+       "sahte dopamin"
+      ],
+      "pl": [
+       "fałszywa dopamina"
+      ],
+      "hu": [
+       "hamis dopamin"
+      ]
+     }
+    },
+    {
+     "id": "c3",
+     "boite": [
+      579,
+      1063,
+      403,
+      48
+     ],
+     "lignes": [
+      [
+       579,
+       1063,
+       403,
+       48
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3077b5",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1040
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "earned dopamine"
+     ],
+     "textes": {
+      "en": [
+       "earned dopamine"
+      ],
+      "it": [
+       "dopamina guadagnata"
+      ],
+      "tr": [
+       "hak edilmiş dopamin"
+      ],
+      "pl": [
+       "zasłużona dopamina"
+      ],
+      "hu": [
+       "kiérdemelt dopamin"
+      ]
+     }
+    },
+    {
+     "id": "x2",
+     "boite": [
+      90,
+      1056,
+      900,
+      72
+     ],
+     "lignes": [
+      [
+       90,
+       1056,
+       900,
+       30
+      ],
+      [
+       90,
+       1086,
+       900,
+       30
+      ],
+      [
+       90,
+       1116,
+       900,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111111",
+     "fond": "#f4f1ea",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "x3",
+     "boite": [
+      440,
+      1292,
+      200,
+      72
+     ],
+     "lignes": [
+      [
+       440,
+       1292,
+       200,
+       30
+      ],
+      [
+       440,
+       1322,
+       200,
+       30
+      ],
+      [
+       440,
+       1352,
+       200,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111111",
+     "fond": "#f4f1ea",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
      "en": [],
      "textes": {}
     }
@@ -295,7 +543,7 @@
       1073
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -323,7 +571,7 @@
       331
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -351,7 +599,7 @@
       487
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -379,7 +627,7 @@
       758
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -407,7 +655,7 @@
       1073
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -435,7 +683,7 @@
       150
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -463,7 +711,7 @@
       870
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -491,7 +739,7 @@
       1073
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -631,7 +879,7 @@
       426
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -659,7 +907,7 @@
       896
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -687,7 +935,7 @@
       326
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -799,7 +1047,7 @@
       534
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -827,7 +1075,7 @@
       438
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -911,7 +1159,7 @@
       889
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1001,7 +1249,7 @@
       889
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1113,7 +1361,7 @@
       1073
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1147,7 +1395,7 @@
       398
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1175,7 +1423,7 @@
       287
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1265,7 +1513,7 @@
       895
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1293,7 +1541,7 @@
       755
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1433,7 +1681,7 @@
       213
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1461,7 +1709,7 @@
       948
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1573,7 +1821,7 @@
       534
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1657,7 +1905,7 @@
       534
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1685,7 +1933,7 @@
       734
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1713,7 +1961,7 @@
       384
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1803,7 +2051,7 @@
       534
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1837,7 +2085,7 @@
       825
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -1921,7 +2169,7 @@
       898
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2033,7 +2281,7 @@
       166
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2061,7 +2309,7 @@
       618
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2117,7 +2365,7 @@
       1073
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2201,7 +2449,7 @@
       434
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2369,7 +2617,7 @@
       474
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2425,7 +2673,7 @@
       534
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2481,7 +2729,7 @@
       616
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2509,7 +2757,7 @@
       743
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2565,7 +2813,7 @@
       925
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2593,7 +2841,7 @@
       810
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2649,7 +2897,7 @@
       395
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2761,7 +3009,7 @@
       679
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2817,7 +3065,7 @@
       806
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -2845,7 +3093,7 @@
       1073
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -2873,7 +3121,7 @@
       909
      ],
      "probable": "autre",
-     "action": "garder",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -2901,7 +3149,7 @@
       681
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -2929,7 +3177,7 @@
       864
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "effacer",
      "en": [],
      "textes": {}
     },
@@ -2985,7 +3233,7 @@
       425
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -3041,7 +3289,7 @@
       123
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -3069,7 +3317,7 @@
       534
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -3153,7 +3401,7 @@
       146
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -3181,7 +3429,7 @@
       874
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -3209,7 +3457,7 @@
       1073
      ],
      "probable": "texte",
-     "action": "traduire",
+     "action": "garder",
      "en": [],
      "textes": {}
     },
@@ -3237,12 +3485,2113 @@
       596
      ],
      "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "e0",
+     "boite": [
+      554,
+      253,
+      95,
+      24
+     ],
+     "lignes": [
+      [
+       554,
+       253,
+       95,
+       24
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#1f1d1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      548,
+      1018
+     ],
+     "probable": "texte",
      "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "↑ Hard"
+     ],
+     "textes": {
+      "en": [
+       "↑ Hard"
+      ],
+      "it": [
+       "↑ Difficile"
+      ],
+      "tr": [
+       "↑ Zor"
+      ],
+      "pl": [
+       "↑ Trudne"
+      ],
+      "hu": [
+       "↑ Nehéz"
+      ]
+     }
+    },
+    {
+     "id": "e1",
+     "boite": [
+      269,
+      366,
+      113,
+      21
+     ],
+     "lignes": [
+      [
+       269,
+       366,
+       113,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      424
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "day trading"
+     ],
+     "textes": {
+      "en": [
+       "day trading"
+      ],
+      "it": [
+       "day trading"
+      ],
+      "tr": [
+       "day trading"
+      ],
+      "pl": [
+       "day trading"
+      ],
+      "hu": [
+       "daytrading"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e2",
+     "boite": [
+      794,
+      366,
+      134,
+      16
+     ],
+     "lignes": [
+      [
+       794,
+       366,
+       134,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "an instrument"
+     ],
+     "textes": {
+      "en": [
+       "an instrument"
+      ],
+      "it": [
+       "uno strumento"
+      ],
+      "tr": [
+       "bir enstrüman"
+      ],
+      "pl": [
+       "instrument"
+      ],
+      "hu": [
+       "hangszer"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e3",
+     "boite": [
+      406,
+      433,
+      122,
+      21
+     ],
+     "lignes": [
+      [
+       406,
+       433,
+       122,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "pre-workout"
+     ],
+     "textes": {
+      "en": [
+       "pre-workout"
+      ],
+      "it": [
+       "pre-workout"
+      ],
+      "tr": [
+       "pre-workout"
+      ],
+      "pl": [
+       "przedtreningówka"
+      ],
+      "hu": [
+       "pre-workout"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e4",
+     "boite": [
+      744,
+      476,
+      102,
+      42
+     ],
+     "lignes": [
+      [
+       754,
+       476,
+       82,
+       16
+      ],
+      [
+       744,
+       493,
+       102,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      889
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "climbing",
+      "something"
+     ],
+     "textes": {
+      "en": [
+       "climbing",
+       "something"
+      ],
+      "it": [
+       "scalare",
+       "qualcosa"
+      ],
+      "tr": [
+       "bir yere",
+       "tırmanmak"
+      ],
+      "pl": [
+       "wspinaczka"
+      ],
+      "hu": [
+       "mászni",
+       "valamire"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e5",
+     "boite": [
+      863,
+      540,
+      139,
+      21
+     ],
+     "lignes": [
+      [
+       863,
+       540,
+       139,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      844,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "good workout"
+     ],
+     "textes": {
+      "en": [
+       "good workout"
+      ],
+      "it": [
+       "allenamento"
+      ],
+      "tr": [
+       "iyi antrenman"
+      ],
+      "pl": [
+       "dobry trening"
+      ],
+      "hu": [
+       "jó edzés"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e6",
+     "boite": [
+      322,
+      543,
+      85,
+      37
+     ],
+     "lignes": [
+      [
+       322,
+       543,
+       76,
+       24
+      ],
+      [
+       322,
+       568,
+       85,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1d1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      279,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "texting",
+      "in circles"
+     ],
+     "textes": {
+      "en": [
+       "texting",
+       "in circles"
+      ],
+      "it": [
+       "chat",
+       "infinite"
+      ],
+      "tr": [
+       "bitmeyen",
+       "mesajlaşma"
+      ],
+      "pl": [
+       "pisanie",
+       "w kółko"
+      ],
+      "hu": [
+       "körbe-körbe",
+       "üzengetés"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e7",
+     "boite": [
+      177,
+      569,
+      120,
+      21
+     ],
+     "lignes": [
+      [
+       177,
+       569,
+       120,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "casino chips"
+     ],
+     "textes": {
+      "en": [
+       "casino chips"
+      ],
+      "it": [
+       "fiches da casinò"
+      ],
+      "tr": [
+       "fişler"
+      ],
+      "pl": [
+       "żetony z kasyna"
+      ],
+      "hu": [
+       "kaszinózsetonok"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e8",
+     "boite": [
+      754,
+      608,
+      95,
+      37
+     ],
+     "lignes": [
+      [
+       763,
+       608,
+       77,
+       21
+      ],
+      [
+       754,
+       629,
+       95,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      720,
+      895
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "learning",
+      "smth new"
+     ],
+     "textes": {
+      "en": [
+       "learning",
+       "smth new"
+      ],
+      "it": [
+       "imparare",
+       "qualcosa"
+      ],
+      "tr": [
+       "yeni bir şey",
+       "öğrenmek"
+      ],
+      "pl": [
+       "nauka",
+       "nowości"
+      ],
+      "hu": [
+       "valami újat",
+       "tanulni"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e9",
+     "boite": [
+      641,
+      611,
+      98,
+      21
+     ],
+     "lignes": [
+      [
+       641,
+       611,
+       98,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      633,
+      895
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "swimming"
+     ],
+     "textes": {
+      "en": [
+       "swimming"
+      ],
+      "it": [
+       "nuoto"
+      ],
+      "tr": [
+       "yüzme"
+      ],
+      "pl": [
+       "pływanie"
+      ],
+      "hu": [
+       "úszás"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e10",
+     "boite": [
+      132,
+      679,
+      102,
+      16
+     ],
+     "lignes": [
+      [
+       132,
+       679,
+       102,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      329
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "loot boxes"
+     ],
+     "textes": {
+      "en": [
+       "loot boxes"
+      ],
+      "it": [
+       "loot boxes"
+      ],
+      "tr": [
+       "loot boxes"
+      ],
+      "pl": [
+       "loot boxes"
+      ],
+      "hu": [
+       "loot boxes"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e11",
+     "boite": [
+      874,
+      698,
+      130,
+      21
+     ],
+     "lignes": [
+      [
+       874,
+       698,
+       130,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      720,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "enough sleep"
+     ],
+     "textes": {
+      "en": [
+       "enough sleep"
+      ],
+      "it": [
+       "dormire abbastanza"
+      ],
+      "tr": [
+       "yeterli uyku"
+      ],
+      "pl": [
+       "wystarczająco snu"
+      ],
+      "hu": [
+       "elég alvás"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e12",
+     "boite": [
+      430,
+      705,
+      90,
+      16
+     ],
+     "lignes": [
+      [
+       430,
+       705,
+       90,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      414,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "fast food"
+     ],
+     "textes": {
+      "en": [
+       "fast food"
+      ],
+      "it": [
+       "fast food"
+      ],
+      "tr": [
+       "fast food"
+      ],
+      "pl": [
+       "fast food"
+      ],
+      "hu": [
+       "gyorskaja"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e13",
+     "boite": [
+      564,
+      720,
+      56,
+      11
+     ],
+     "lignes": [
+      [
+       564,
+       720,
+       56,
+       11
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "sauna"
+     ],
+     "textes": {
+      "en": [
+       "sauna"
+      ],
+      "it": [
+       "sauna"
+      ],
+      "tr": [
+       "sauna"
+      ],
+      "pl": [
+       "sauna"
+      ],
+      "hu": [
+       "szauna"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e14",
+     "boite": [
+      329,
+      722,
+      87,
+      37
+     ],
+     "lignes": [
+      [
+       329,
+       722,
+       87,
+       21
+      ],
+      [
+       352,
+       743,
+       41,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "checking",
+      "likes"
+     ],
+     "textes": {
+      "en": [
+       "checking",
+       "likes"
+      ],
+      "it": [
+       "controllare",
+       "i like"
+      ],
+      "tr": [
+       "beğenilere",
+       "bakmak"
+      ],
+      "pl": [
+       "lajki"
+      ],
+      "hu": [
+       "lájkok",
+       "nézegetése"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e15",
+     "boite": [
+      640,
+      723,
+      77,
+      21
+     ],
+     "lignes": [
+      [
+       640,
+       723,
+       77,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "cooking"
+     ],
+     "textes": {
+      "en": [
+       "cooking"
+      ],
+      "it": [
+       "cucinare"
+      ],
+      "tr": [
+       "yemek"
+      ],
+      "pl": [
+       "gotowanie"
+      ],
+      "hu": [
+       "főzés"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e16",
+     "boite": [
+      397,
+      862,
+      89,
+      42
+     ],
+     "lignes": [
+      [
+       413,
+       862,
+       57,
+       16
+      ],
+      [
+       397,
+       883,
+       89,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      251,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "online",
+      "shopping"
+     ],
+     "textes": {
+      "en": [
+       "online",
+       "shopping"
+      ],
+      "it": [
+       "shopping",
+       "online"
+      ],
+      "tr": [
+       "online",
+       "alışveriş"
+      ],
+      "pl": [
+       "zakupy",
+       "online"
+      ],
+      "hu": [
+       "online",
+       "vásárlás"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e17",
+     "boite": [
+      687,
+      862,
+      80,
+      37
+     ],
+     "lignes": [
+      [
+       687,
+       862,
+       80,
+       21
+      ],
+      [
+       693,
+       883,
+       68,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      646,
+      835
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "morning",
+      "routine"
+     ],
+     "textes": {
+      "en": [
+       "morning",
+       "routine"
+      ],
+      "it": [
+       "routine",
+       "del mattino"
+      ],
+      "tr": [
+       "sabah",
+       "rutini"
+      ],
+      "pl": [
+       "poranna",
+       "rutyna"
+      ],
+      "hu": [
+       "reggeli",
+       "rutin"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e18",
+     "boite": [
+      833,
+      889,
+      93,
+      21
+     ],
+     "lignes": [
+      [
+       833,
+       889,
+       93,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      646,
+      930
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "long walk"
+     ],
+     "textes": {
+      "en": [
+       "long walk"
+      ],
+      "it": [
+       "passeggiata"
+      ],
+      "tr": [
+       "uzun yürüyüş"
+      ],
+      "pl": [
+       "długi spacer"
+      ],
+      "hu": [
+       "hosszú séta"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e19",
+     "boite": [
+      74,
+      895,
+      76,
+      42
+     ],
+     "lignes": [
+      [
+       76,
+       895,
+       73,
+       16
+      ],
+      [
+       74,
+       916,
+       76,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      166
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "reels all",
+      "evening"
+     ],
+     "textes": {
+      "en": [
+       "reels all",
+       "evening"
+      ],
+      "it": [
+       "reel tutta",
+       "la sera"
+      ],
+      "tr": [
+       "akşam",
+       "reels"
+      ],
+      "pl": [
+       "rolki",
+       "wieczorem"
+      ],
+      "hu": [
+       "reelsek",
+       "egész este"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e20",
+     "boite": [
+      552,
+      948,
+      105,
+      16
+     ],
+     "lignes": [
+      [
+       552,
+       948,
+       105,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "cold water"
+     ],
+     "textes": {
+      "en": [
+       "cold water"
+      ],
+      "it": [
+       "acqua fredda"
+      ],
+      "tr": [
+       "soğuk su"
+      ],
+      "pl": [
+       "zimna woda"
+      ],
+      "hu": [
+       "hideg víz"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e21",
+     "boite": [
+      940,
+      950,
+      67,
+      16
+     ],
+     "lignes": [
+      [
+       940,
+       950,
+       67,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "sunrise"
+     ],
+     "textes": {
+      "en": [
+       "sunrise"
+      ],
+      "it": [
+       "alba"
+      ],
+      "tr": [
+       "gün doğumu"
+      ],
+      "pl": [
+       "wschód słońca"
+      ],
+      "hu": [
+       "napfelkelte"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e22",
+     "boite": [
+      165,
+      956,
+      89,
+      37
+     ],
+     "lignes": [
+      [
+       179,
+       956,
+       62,
+       21
+      ],
+      [
+       165,
+       979,
+       89,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201f1b",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      434
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "gossip",
+      "accounts"
+     ],
+     "textes": {
+      "en": [
+       "gossip",
+       "accounts"
+      ],
+      "it": [
+       "account",
+       "di gossip"
+      ],
+      "tr": [
+       "dedikodu",
+       "hesapları"
+      ],
+      "pl": [
+       "konta",
+       "plotkarskie"
+      ],
+      "hu": [
+       "pletyka-",
+       "oldalak"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e23",
+     "boite": [
+      428,
+      1024,
+      99,
+      37
+     ],
+     "lignes": [
+      [
+       428,
+       1024,
+       99,
+       16
+      ],
+      [
+       445,
+       1045,
+       65,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      394,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "series and",
+      "snacks"
+     ],
+     "textes": {
+      "en": [
+       "series and",
+       "snacks"
+      ],
+      "it": [
+       "serie tv",
+       "e snack"
+      ],
+      "tr": [
+       "dizi ve",
+       "atıştırmalık"
+      ],
+      "pl": [
+       "seriale",
+       "i przekąski"
+      ],
+      "hu": [
+       "sorozat",
+       "és nasi"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e24",
+     "boite": [
+      593,
+      1060,
+      122,
+      16
+     ],
+     "lignes": [
+      [
+       593,
+       1060,
+       122,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      743
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "fine weather"
+     ],
+     "textes": {
+      "en": [
+       "fine weather"
+      ],
+      "it": [
+       "bel tempo"
+      ],
+      "tr": [
+       "güzel hava"
+      ],
+      "pl": [
+       "ładna pogoda"
+      ],
+      "hu": [
+       "szép idő"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e25",
+     "boite": [
+      852,
+      1064,
+      82,
+      16
+     ],
+     "lignes": [
+      [
+       852,
+       1064,
+       82,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      828,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "0 noises"
+     ],
+     "textes": {
+      "en": [
+       "0 noises"
+      ],
+      "it": [
+       "0 rumori"
+      ],
+      "tr": [
+       "0 ses"
+      ],
+      "pl": [
+       "0 hałasu"
+      ],
+      "hu": [
+       "0 zaj"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e26",
+     "boite": [
+      736,
+      1079,
+      101,
+      16
+     ],
+     "lignes": [
+      [
+       736,
+       1079,
+       101,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      677,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "chill music"
+     ],
+     "textes": {
+      "en": [
+       "chill music"
+      ],
+      "it": [
+       "musica chill"
+      ],
+      "tr": [
+       "chill müzik"
+      ],
+      "pl": [
+       "muzyka chill"
+      ],
+      "hu": [
+       "chill zene"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e27",
+     "boite": [
+      301,
+      1103,
+      103,
+      16
+     ],
+     "lignes": [
+      [
+       301,
+       1103,
+       103,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "soft drinks"
+     ],
+     "textes": {
+      "en": [
+       "soft drinks"
+      ],
+      "it": [
+       "bibite gassate"
+      ],
+      "tr": [
+       "gazlı içecekler"
+      ],
+      "pl": [
+       "napoje gazowane"
+      ],
+      "hu": [
+       "üdítők"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e28",
+     "boite": [
+      552,
+      1170,
+      167,
+      42
+     ],
+     "lignes": [
+      [
+       552,
+       1170,
+       167,
+       21
+      ],
+      [
+       578,
+       1192,
+       114,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1014
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "morning coffee /",
+      "evening tea"
+     ],
+     "textes": {
+      "en": [
+       "morning coffee /",
+       "evening tea"
+      ],
+      "it": [
+       "caffè al mattino /",
+       "tè la sera"
+      ],
+      "tr": [
+       "sabah kahvesi /",
+       "akşam çayı"
+      ],
+      "pl": [
+       "poranna kawa /",
+       "wieczorna herbata"
+      ],
+      "hu": [
+       "reggeli kávé /",
+       "esti tea"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e29",
+     "boite": [
+      341,
+      1212,
+      94,
+      21
+     ],
+     "lignes": [
+      [
+       341,
+       1212,
+       94,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      178,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "sugar hits"
+     ],
+     "textes": {
+      "en": [
+       "sugar hits"
+      ],
+      "it": [
+       "picchi di zucchero"
+      ],
+      "tr": [
+       "şeker patlaması"
+      ],
+      "pl": [
+       "cukrowe strzały"
+      ],
+      "hu": [
+       "cukorlöket"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e30",
+     "boite": [
+      66,
+      1239,
+      140,
+      21
+     ],
+     "lignes": [
+      [
+       66,
+       1239,
+       140,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#201e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      66,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "doomscrolling"
+     ],
+     "textes": {
+      "en": [
+       "doomscrolling"
+      ],
+      "it": [
+       "doomscrolling"
+      ],
+      "tr": [
+       "doomscrolling"
+      ],
+      "pl": [
+       "doomscrolling"
+      ],
+      "hu": [
+       "doomscrolling"
+      ]
+     },
+     "taille": 21
+    },
+    {
+     "id": "e31",
+     "boite": [
+      554,
+      1271,
+      93,
+      29
+     ],
+     "lignes": [
+      [
+       554,
+       1271,
+       93,
+       29
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#1f1d1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      548,
+      1018
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "↓ Easy"
+     ],
+     "textes": {
+      "en": [
+       "↓ Easy"
+      ],
+      "it": [
+       "↓ Facile"
+      ],
+      "tr": [
+       "↓ Kolay"
+      ],
+      "pl": [
+       "↓ Łatwe"
+      ],
+      "hu": [
+       "↓ Könnyű"
+      ]
+     }
+    },
+    {
+     "id": "fd",
+     "boite": [
+      63,
+      740,
+      245,
+      29
+     ],
+     "lignes": [
+      [
+       63,
+       740,
+       245,
+       29
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#b1554b",
+     "fond": "#f4f1ea",
+     "libre": [
+      58,
+      532
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "← Fake dopamine"
+     ],
+     "textes": {
+      "en": [
+       "← Fake dopamine"
+      ],
+      "it": [
+       "← Dopamina finta"
+      ],
+      "tr": [
+       "← Sahte dopamin"
+      ],
+      "pl": [
+       "← Fałszywa dopamina"
+      ],
+      "hu": [
+       "← Hamis dopamin"
+      ]
+     }
+    },
+    {
+     "id": "ed",
+     "boite": [
+      740,
+      740,
+      277,
+      29
+     ],
+     "lignes": [
+      [
+       740,
+       740,
+       277,
+       29
+      ]
+     ],
+     "alignement": "droite",
+     "couleur": "#417aa7",
+     "fond": "#f4f1ea",
+     "libre": [
+      548,
+      1022
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "Earned dopamine →"
+     ],
+     "textes": {
+      "en": [
+       "Earned dopamine →"
+      ],
+      "it": [
+       "Dopamina guadagnata →"
+      ],
+      "tr": [
+       "Hak edilmiş dopamin →"
+      ],
+      "pl": [
+       "Zasłużona dopamina →"
+      ],
+      "hu": [
+       "Kiérdemelt dopamin →"
+      ]
+     }
+    },
+    {
+     "id": "k0",
+     "boite": [
+      61,
+      219,
+      148,
+      12
+     ],
+     "lignes": [
+      [
+       61,
+       219,
+       148,
+       12
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      58,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "HARD & POINTLESS"
+     ],
+     "textes": {
+      "en": [
+       "HARD & POINTLESS"
+      ],
+      "it": [
+       "DIFFICILE E INUTILE"
+      ],
+      "tr": [
+       "ZOR & GEREKSİZ"
+      ],
+      "pl": [
+       "TRUDNE I BEZ SENSU"
+      ],
+      "hu": [
+       "NEHÉZ & FELESLEGES"
+      ]
+     }
+    },
+    {
+     "id": "k1",
+     "boite": [
+      878,
+      219,
+      142,
+      12
+     ],
+     "lignes": [
+      [
+       878,
+       219,
+       142,
+       12
+      ]
+     ],
+     "alignement": "droite",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1022
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "HARD & WORTH IT"
+     ],
+     "textes": {
+      "en": [
+       "HARD & WORTH IT"
+      ],
+      "it": [
+       "DIFFICILE MA NE VALE"
+      ],
+      "tr": [
+       "ZOR & DEĞER"
+      ],
+      "pl": [
+       "TRUDNE, ALE WARTO"
+      ],
+      "hu": [
+       "NEHÉZ, DE MEGÉRI"
+      ]
+     }
+    },
+    {
+     "id": "k2",
+     "boite": [
+      61,
+      1323,
+      144,
+      12
+     ],
+     "lignes": [
+      [
+       61,
+       1323,
+       144,
+       12
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      58,
+      530
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "EASY & POINTLESS"
+     ],
+     "textes": {
+      "en": [
+       "EASY & POINTLESS"
+      ],
+      "it": [
+       "FACILE E INUTILE"
+      ],
+      "tr": [
+       "KOLAY & GEREKSİZ"
+      ],
+      "pl": [
+       "ŁATWE I BEZ SENSU"
+      ],
+      "hu": [
+       "KÖNNYŰ & FELESLEGES"
+      ]
+     }
+    },
+    {
+     "id": "k3",
+     "boite": [
+      882,
+      1323,
+      138,
+      12
+     ],
+     "lignes": [
+      [
+       882,
+       1323,
+       138,
+       12
+      ]
+     ],
+     "alignement": "droite",
+     "couleur": "#918e87",
+     "fond": "#f4f1ea",
+     "libre": [
+      550,
+      1022
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "EASY & WORTH IT"
+     ],
+     "textes": {
+      "en": [
+       "EASY & WORTH IT"
+      ],
+      "it": [
+       "FACILE E NE VALE"
+      ],
+      "tr": [
+       "KOLAY & DEĞER"
+      ],
+      "pl": [
+       "ŁATWE I WARTO"
+      ],
+      "hu": [
+       "KÖNNYŰ & MEGÉRI"
+      ]
+     }
+    },
+    {
+     "id": "ti",
+     "boite": [
+      54,
+      58,
+      455,
+      62
+     ],
+     "lignes": [
+      [
+       54,
+       58,
+       455,
+       62
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#1d1d1c",
+     "fond": "#f4f1ea",
+     "libre": [
+      46,
+      1030
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "Dopamine hits"
+     ],
+     "textes": {
+      "en": [
+       "Dopamine hits"
+      ],
+      "it": [
+       "Scariche di dopamina"
+      ],
+      "tr": [
+       "Dopamin vuruşları"
+      ],
+      "pl": [
+       "Strzały dopaminy"
+      ],
+      "hu": [
+       "Dopaminlöketek"
+      ]
+     }
+    },
+    {
+     "id": "st",
+     "boite": [
+      51,
+      134,
+      730,
+      25
+     ],
+     "lignes": [
+      [
+       51,
+       134,
+       730,
+       25
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#8f8c85",
+     "fond": "#f4f1ea",
+     "libre": [
+      46,
+      1030
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 300,
+     "en": [
+      "31 dopamine hits ranked by effort and how real the dopamine is"
+     ],
+     "textes": {
+      "en": [
+       "31 dopamine hits ranked by effort and how real the dopamine is"
+      ],
+      "it": [
+       "31 scariche di dopamina per fatica e quanto è vera la dopamina"
+      ],
+      "tr": [
+       "emeğe ve dopaminin ne kadar gerçek olduğuna göre 31 dopamin vuruşu"
+      ],
+      "pl": [
+       "31 strzałów dopaminy według wysiłku i tego, jak prawdziwa jest dopamina"
+      ],
+      "hu": [
+       "31 dopaminlöket erőfeszítés és valódiság szerint"
+      ]
+     }
+    },
+    {
+     "id": "app",
+     "boite": [
+      740,
+      1190,
+      280,
+      45
+     ],
+     "lignes": [
+      [
+       740,
+       1190,
+       280,
+       22
+      ],
+      [
+       740,
+       1213,
+       280,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f1e1a",
+     "fond": "#f4f1ea",
+     "libre": [
+      700,
+      1030
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "graisse": 400,
+     "en": [
+      "lock apps",
+      "during work"
+     ],
+     "textes": {},
+     "taille": 21
+    },
+    {
+     "id": "x1",
+     "boite": [
+      465,
+      1366,
+      150,
+      56
+     ],
+     "lignes": [
+      [
+       465,
+       1366,
+       150,
+       30
+      ],
+      [
+       465,
+       1396,
+       150,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111111",
+     "fond": "#f4f1ea",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
      "en": [],
      "textes": {}
     }
    ]
   }
  ],
- "notes": "source : https://www.tiktok.com/@usefixate/photo/7715454094277758238 · 93400 vues · « Which of these dopamine sources do you use? #selfdevelopment #selfimprovement #habits #tierlist »"
+ "notes": "16/12, graphique 2×2 de @usefixate « 31 dopamine hits » (95,2 k vues), outils/deux_axes.py : leur « f. lock apps during work » devient l'élément Sophia, leur logo effacé. Langues en, it, tr, pl, hu."
 }

@@ -13,15 +13,17 @@
  * 15/12 (Max) : « pouvoir choisir le label dans lequel faire le tri ». « Label à trier » en tête (le même filtre que
  * « Filtrer par label » de la page), les labels dans l'ordre de « Par label » avec leurs cartes à décider ; un label
  * fini propose le suivant.
+ * 16/12 (Max) : I : « Idées → Autre » ; P puis 1, 2… : « Podz à créer » dans l'application choisie (celle du label de
+ * la carte en 1). Comme Plus tard et Refuser, la carte suivante arrive aussitôt.
  */
 import * as React from "react";
-import { ArrowDown, ArrowRight, ArrowUp, BookMarked, PenLine, RotateCcw, SkipForward, Tag } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUp, BookMarked, Lightbulb, PenLine, RotateCcw, SkipForward, Sparkles, Tag } from "lucide-react";
 
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
 
 import { CadreTiktok, ChoixTiktok, LienCompteTiktok, type VueTiktok } from "./DialogueTiktok";
-import { ligneChiffres, phraseReference, type Proposition, RAISONS_REFUS, type ReferenceCompte } from "./propositions";
+import { appsDAbord, ligneChiffres, phraseReference, type Proposition, RAISONS_REFUS, type ReferenceCompte } from "./propositions";
 import type { ActionsProposition } from "./VuePropositions";
 
 const CLASSE = "inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border px-3 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50";
@@ -62,7 +64,7 @@ function ChoixLabel({ labels, label, total, onLabel }: { labels: LabelATrier[]; 
   );
 }
 
-export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, handlesBible, references, onQuitter }: {
+export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, handlesBible, references, appDe, onQuitter }: {
   /** Les cartes visibles, dans l'ordre de « Par label ». */
   ps: Proposition[];
   /** Les labels qu'on peut trier (dans l'ordre de « Par label »), le label choisi (« » : tous), et le choix. */
@@ -73,6 +75,8 @@ export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, han
   occupes: Set<string>;
   handlesBible: Set<string>;
   references?: ReadonlyMap<string, ReferenceCompte>;
+  /** L'application du label d'une carte (rien : concept nouveau), première dans « Podz à créer ». */
+  appDe?: (p: Proposition) => string | null;
   onQuitter: () => void;
 }) {
   const [faits, setFaits] = React.useState<Fait[]>([]);
@@ -82,9 +86,13 @@ export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, han
   const reste = ps.filter((p) => !vus.has(p.id));
   const c = reste[0] ?? null;
   const [vue, setVue] = React.useState<VueTiktok>("profil");
-  const [refus, setRefus] = React.useState(false);
+  // ← : le choix de la raison de refus en avant ; P : le choix de l'application de « Podz à créer ».
+  const [mode, setMode] = React.useState<"refus" | "podz" | null>(null);
+  const refus = mode === "refus";
   // Chaque carte s'ouvre sur son profil.
-  React.useEffect(() => { setVue("profil"); setRefus(false); }, [c?.id]);
+  React.useEffect(() => { setVue("profil"); setMode(null); }, [c?.id]);
+  const appsPodz = actions.onPodzACreer && actions.appsPodz ? appsDAbord(actions.appsPodz, c && appDe ? appDe(c) : null) : [];
+  const appCarte = c && appDe ? appDe(c) : null;
 
   const occupe = c ? occupes.has(c.id) : false;
   const noter = (id: string, sorte: Fait["sorte"]) => setFaits((f) => [...f, { id, sorte }]);
@@ -110,6 +118,18 @@ export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, han
       actions.onDecider(c, "refuse", raison);
     },
     passer: () => { if (c) noter(c.id, "passee"); },
+    idees: () => {
+      if (!c || occupe || !actions.onIdeesAutre) return;
+      noter(c.id, "decidee");
+      actions.onIdeesAutre(c);
+    },
+    podz: (section: string) => {
+      if (!c || occupe || !actions.onPodzACreer) return;
+      noter(c.id, "decidee");
+      actions.onPodzACreer(c, section);
+    },
+    mode,
+    appsPodz,
   };
   const ordresRef = React.useRef(ordres);
   ordresRef.current = ordres;
@@ -124,13 +144,18 @@ export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, han
       if (document.querySelector("[role='dialog']")) return;
       const o = ordresRef.current;
       const n = Number(e.key);
+      const chiffre = e.key.length === 1 && Number.isInteger(n) && n >= 1;
       if (e.key === "ArrowRight") o.importer();
       else if (e.key === "ArrowUp") o.batch();
       else if (e.key === "ArrowDown") o.tard();
-      else if (e.key === "ArrowLeft") setRefus(true);
-      else if (e.key === "Escape") setRefus(false);
+      else if (e.key === "ArrowLeft") setMode("refus");
+      else if (e.key === "Escape") setMode(null);
       else if (e.key === " ") o.passer();
-      else if (Number.isInteger(n) && n >= 1 && n <= RAISONS_REFUS.length) o.refuser(RAISONS_REFUS[n - 1].raison);
+      else if (e.key === "i" || e.key === "I") o.idees();
+      else if ((e.key === "p" || e.key === "P") && o.appsPodz.length > 0) setMode("podz");
+      // Après P, le chiffre choisit l'application ; sinon, la raison de refus.
+      else if (chiffre && o.mode === "podz") { if (n <= o.appsPodz.length) o.podz(o.appsPodz[n - 1].cle); }
+      else if (chiffre && n <= RAISONS_REFUS.length) o.refuser(RAISONS_REFUS[n - 1].raison);
       else return;
       e.preventDefault();
     };
@@ -186,7 +211,7 @@ export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, han
           {(decidees > 0 || passees > 0) && <> · {decidees} décidée{decidees > 1 ? "s" : ""}, {passees} passée{passees > 1 ? "s" : ""} ici</>}
         </p>
         <p className="text-[11px] text-stone-500">
-          Clavier : → À importer · ↑ Prochain batch · ↓ Plus tard · ← puis 1 à 6 Refuser · Espace Passer. Clique hors du cadre TikTok pour reprendre la main.
+          Clavier : → À importer · ↑ Prochain batch · ↓ Plus tard · ← puis 1 à 6 Refuser · I Idées → Autre · P puis 1, 2… Podz à créer · Espace Passer. Clique hors du cadre TikTok pour reprendre la main.
         </p>
       </div>
 
@@ -234,7 +259,37 @@ export function TriUneParUne({ ps, labels, label, onLabel, actions, occupes, han
             <button type="button" onClick={ordres.passer} className={cn(CLASSE, CLASSE_REPOS)}>
               <SkipForward className="size-4" aria-hidden />Passer <Touche>Espace</Touche>
             </button>
+            {actions.onIdeesAutre && (
+              <button type="button" disabled={occupe} onClick={ordres.idees} className={cn(CLASSE, CLASSE_REPOS)}>
+                <Lightbulb className="size-4" aria-hidden />Idées → Autre <Touche>I</Touche>
+              </button>
+            )}
+            {appsPodz.length > 0 && (
+              <button type="button" disabled={occupe} aria-pressed={mode === "podz"} onClick={() => setMode((m) => (m === "podz" ? null : "podz"))} className={cn(CLASSE, mode === "podz" ? "border-teal-600 bg-teal-50 text-teal-900 dark:bg-teal-950/40 dark:text-teal-100" : CLASSE_REPOS)}>
+                <Sparkles className="size-4" aria-hidden />Podz à créer <Touche>P</Touche>
+              </button>
+            )}
           </div>
+
+          {mode === "podz" && (
+            <div className="rounded-lg border border-teal-300 bg-teal-50/60 p-2 dark:border-teal-800 dark:bg-teal-950/30">
+              <p className="mb-1.5 text-xs font-medium text-teal-900 dark:text-teal-100">Podz à créer : dans quelle app ? (1 à {appsPodz.length}, Échap pour annuler)</p>
+              <div className="flex flex-wrap gap-1" role="group" aria-label={`Podz à créer pour @${c.handle}`}>
+                {appsPodz.map((a, i) => (
+                  <button
+                    key={a.cle}
+                    type="button"
+                    disabled={occupe}
+                    title={`Dans « À importer », ${a.libelle} → Label podz à créer.`}
+                    onClick={() => ordres.podz(a.cle)}
+                    className="inline-flex items-center gap-1 rounded-full border border-teal-300 bg-white px-2 py-0.5 text-[11px] font-medium text-teal-900 hover:bg-teal-50 disabled:opacity-50 dark:border-teal-800 dark:bg-stone-900 dark:text-teal-100"
+                  >
+                    <Touche>{i + 1}</Touche>{a.libelle}{a.cle === appCarte && " (son app)"}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
 
           <div className={cn("rounded-lg border p-2 transition", refus ? "border-rose-300 bg-rose-50/60 dark:border-rose-800 dark:bg-rose-950/30" : "border-stone-200 dark:border-stone-700")}>
             <p className="mb-1.5 text-xs font-medium text-rose-800 dark:text-rose-200">

@@ -309,6 +309,40 @@ describe("onglet « Propositions » : « Une par une » (15/12)", () => {
     expect(ouverte()).toBe("fit.un");
   });
 
+  it("16/12 : I envoie dans Idées → Autre ; P puis un chiffre dans « Podz à créer » de l'app (celle du label en 1) ; Échap annule", () => {
+    const apps = [{ cle: "sophia", libelle: "Sophia" }, { cle: "artura", libelle: "Artura" }, { cle: "calyra", libelle: "Calyra" }];
+    const plus: ActionsProposition = { ...actions, onIdeesAutre: vi.fn(), onPodzACreer: vi.fn(), appsPodz: apps };
+    const ps = [
+      proposition({ id: "a", handle: "alpha", score: 90, sorte: "label", labelId: "LC", labelNom: "dailyfit_calyra" }),
+      proposition({ id: "b", handle: "bravo", score: 80, sorte: "label", labelId: "LC", labelNom: "dailyfit_calyra" }),
+      proposition({ id: "c", handle: "charlie", score: 70, sorte: "label", labelId: "LC", labelNom: "dailyfit_calyra" }),
+    ];
+    rendre(ps, { actions: plus, sectionDe: () => "calyra" });
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+
+    fireEvent.keyDown(window, { key: "i" });
+    expect(plus.onIdeesAutre).toHaveBeenCalledWith(ps[0]);
+    expect(ouverte()).toBe("bravo");
+
+    fireEvent.keyDown(window, { key: "p" });
+    const choix = screen.getByRole("group", { name: "Podz à créer pour @bravo" });
+    expect(within(choix).getAllByRole("button").map((b) => b.textContent)).toEqual(["1Calyra (son app)", "2Sophia", "3Artura"]);
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(screen.queryByRole("group", { name: "Podz à créer pour @bravo" })).toBeNull();
+    // Sans P, le chiffre refuse : on rouvre le choix avant.
+    fireEvent.keyDown(window, { key: "p" });
+    fireEvent.keyDown(window, { key: "2" });
+    expect(plus.onPodzACreer).toHaveBeenCalledWith(ps[1], "sophia");
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    expect(ouverte()).toBe("charlie");
+
+    // Aux boutons aussi.
+    fireEvent.click(screen.getByRole("button", { name: /Podz à créer/ }));
+    fireEvent.click(within(screen.getByRole("group", { name: "Podz à créer pour @charlie" })).getByRole("button", { name: /Calyra/ }));
+    expect(plus.onPodzACreer).toHaveBeenCalledWith(ps[2], "calyra");
+    expect(screen.getByTestId("une-par-une")).toHaveTextContent("Toutes les cartes sont vues : 3 décidées ici.");
+  });
+
   it("le clavier ne décide rien quand une fenêtre est ouverte (choix du label) ou qu'on écrit dans un champ", () => {
     rendre(cartes.slice(0, 1));
     fireEvent.click(screen.getByRole("button", { name: "Une par une" }));

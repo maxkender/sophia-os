@@ -1,0 +1,643 @@
+{
+ "id": "ym-039",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+  "vues": 21600,
+  "publie_le": "2026-10-02",
+  "accroche": "New chocolate teacake calories"
+ },
+ "titre": {
+  "en": "New chocolate teacake calories",
+  "hu": "Az új csokis habkekszek kalóriái",
+  "sr": "Kalorije novih čokoladnih keksa s penom",
+  "it": "Le calorie delle nuove tortine al marshmallow",
+  "ro": "Caloriile noilor biscuiți cu bezea și ciocolată",
+  "pt-BR": "Calorias dos novos biscoitos de marshmallow",
+  "tr": "Yeni çikolatalı marşmelov bisküvilerin kalorisi"
+ },
+ "legendes": {
+  "en": "the new teacakes, from 92 to 140 kcal 🍫\n\n#lowcaloriesnacks #caloriedeficit #weightloss #snackideas #healthyhabits",
+  "hu": "az új habkekszek, 92 és 140 kcal között 🍫\n\n#alacsonykaloria #kaloriadeficit #fogyas #nasiotletek #egeszsegesszokasok",
+  "sr": "novi keksi s penom, od 92 do 140 kcal 🍫\n\n#niskokalorijsko #kalorijskideficit #mrsavljenje #grickalice #zdravenavike",
+  "it": "le nuove tortine, da 92 a 140 kcal 🍫\n\n#snackipocalorici #deficitcalorico #dimagrire #ideesnack #abitudinisane",
+  "ro": "noii biscuiți, între 92 și 140 kcal 🍫\n\n#gustarihipocalorice #deficitcaloric #slabire #ideigustari #obiceiurisanatoase",
+  "pt-BR": "os novos biscoitos, de 92 a 140 kcal 🍫\n\n#lanchesdebaixacaloria #deficitcalorico #emagrecimento #ideiasdelanche #habitossaudaveis",
+  "tr": "yeni bisküviler, 92 ile 140 kcal arası 🍫\n\n#düşükkalori #kaloriaçığı #zayıflama #atıştırmalık #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "Sugar",
+  "url": "https://www.tiktok.com/music/sugar-6917160771067578370"
+ },
+ "notes": "Post prouvé (règle du 9/12 : tous les posts, marques comprises) : « New M&S chocolate teacake calories » (21,6 k, 02/10/2026), ses 5 gâteaux. Remake SANS IA comme ym-022 : ses photos gardées et floutées (paquets et rayons de l'enseigne illisibles), ses pastilles repeintes à son rose, l'enseigne retirée du titre, chaque gâteau nommé sans marque, ses calories gardées. Slide Calyra en 4e (images/source/7588124463682604310/3.jpg).",
+ "images": {
+  "images/source/7692092264167853334/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+   "slide": 1
+  },
+  "images/source/7692092264167853334/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+   "slide": 2
+  },
+  "images/source/7692092264167853334/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+   "slide": 3
+  },
+  "images/source/7692092264167853334/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+   "slide": 4
+  },
+  "images/source/7692092264167853334/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+   "slide": 5
+  },
+  "images/source/7692092264167853334/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7692092264167853334",
+   "slide": 6
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7692092264167853334/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      60,
+      630,
+      960,
+      450
+     ],
+     "taille": 92,
+     "pas": 1.22,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "t": "New chocolate\nteacake\ncalories"
+   },
+   "hu": {
+    "t": "Az új csokis\nhabkekszek\nkalóriái"
+   },
+   "sr": {
+    "t": "Kalorije novih\nčokoladnih\nkeksa s penom"
+   },
+   "it": {
+    "t": "Le calorie delle\nnuove tortine al\nmarshmallow"
+   },
+   "ro": {
+    "t": "Caloriile noilor\nbiscuiți cu bezea\nși ciocolată"
+   },
+   "pt-BR": {
+    "t": "Calorias dos novos\nbiscoitos de\nmarshmallow"
+   },
+   "tr": {
+    "t": "Yeni çikolatalı\nmarşmelov\nbisküvilerin kalorisi"
+   }
+  },
+  {
+   "image": "images/source/7692092264167853334/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      335,
+      1000,
+      470,
+      135
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Cappuccino teacake\n130 kcal each"
+   },
+   "hu": {
+    "p": "Cappuccinós habkeksz\ndarabja 130 kcal"
+   },
+   "sr": {
+    "p": "Keks s penom od kapućina\n130 kcal po komadu"
+   },
+   "it": {
+    "p": "Tortina al marshmallow al cappuccino\n130 kcal l’uno"
+   },
+   "ro": {
+    "p": "Biscuit cu bezea de cappuccino\n130 kcal bucata"
+   },
+   "pt-BR": {
+    "p": "Biscoito de marshmallow de cappuccino\n130 kcal cada"
+   },
+   "tr": {
+    "p": "Kapuçinolu marşmelov bisküvi\ntanesi 130 kcal"
+   }
+  },
+  {
+   "image": "images/source/7692092264167853334/3.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      335,
+      1000,
+      470,
+      135
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Lemon gooey middle teacake\n140 kcal each"
+   },
+   "hu": {
+    "p": "Citromos töltött habkeksz\ndarabja 140 kcal"
+   },
+   "sr": {
+    "p": "Keks s penom i kremom od limuna\n140 kcal po komadu"
+   },
+   "it": {
+    "p": "Tortina al marshmallow al limone\n140 kcal l’uno"
+   },
+   "ro": {
+    "p": "Biscuit cu bezea și cremă de lămâie\n140 kcal bucata"
+   },
+   "pt-BR": {
+    "p": "Biscoito de marshmallow com limão\n140 kcal cada"
+   },
+   "tr": {
+    "p": "Limonlu dolgulu marşmelov bisküvi\ntanesi 140 kcal"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      120,
+      1048,
+      240
+     ],
+     "taille": 82,
+     "pas": 1.2,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I check\nmy snacks",
+    "b": "I snap my snack in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így ellenőrzöm a nasikat",
+    "b": "Lefotózom a nasit a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako proveravam grickalice",
+    "b": "Slikam grickalicu u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così controllo i miei snack",
+    "b": "Fotografo lo snack con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi verific gustările",
+    "b": "Îmi fotografiez gustarea în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim eu confiro meus lanchinhos",
+    "b": "Tiro foto do lanchinho no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Atıştırmalıklarımı böyle kontrol ediyorum",
+    "b": "Atıştırmalığımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7692092264167853334/4.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      335,
+      1000,
+      470,
+      135
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Salted caramel teacake\n137 kcal each"
+   },
+   "hu": {
+    "p": "Sós karamellás habkeksz\ndarabja 137 kcal"
+   },
+   "sr": {
+    "p": "Keks s penom i slanom karamelom\n137 kcal po komadu"
+   },
+   "it": {
+    "p": "Tortina al marshmallow al caramello salato\n137 kcal l’uno"
+   },
+   "ro": {
+    "p": "Biscuit cu bezea și caramel sărat\n137 kcal bucata"
+   },
+   "pt-BR": {
+    "p": "Biscoito de marshmallow com caramelo salgado\n137 kcal cada"
+   },
+   "tr": {
+    "p": "Tuzlu karamelli marşmelov bisküvi\ntanesi 137 kcal"
+   }
+  },
+  {
+   "image": "images/source/7692092264167853334/5.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      335,
+      1000,
+      470,
+      135
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Milk chocolate teacake\n133 kcal each"
+   },
+   "hu": {
+    "p": "Tejcsokis habkeksz\ndarabja 133 kcal"
+   },
+   "sr": {
+    "p": "Keks s penom i mlečnom čokoladom\n133 kcal po komadu"
+   },
+   "it": {
+    "p": "Tortina al marshmallow al cioccolato al latte\n133 kcal l’uno"
+   },
+   "ro": {
+    "p": "Biscuit cu bezea și ciocolată cu lapte\n133 kcal bucata"
+   },
+   "pt-BR": {
+    "p": "Biscoito de marshmallow ao leite\n133 kcal cada"
+   },
+   "tr": {
+    "p": "Sütlü çikolatalı marşmelov bisküvi\ntanesi 133 kcal"
+   }
+  },
+  {
+   "image": "images/source/7692092264167853334/6.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      1080,
+      1350
+     ]
+    },
+    {
+     "id": "p",
+     "type": "pastille",
+     "box": [
+      335,
+      1000,
+      470,
+      135
+     ],
+     "taille": 60,
+     "pas": 1.2,
+     "largeur": 960,
+     "rose": [
+      252,
+      181,
+      198
+     ],
+     "bloc": true
+    }
+   ],
+   "en": {
+    "p": "Coconut snowball\n92 kcal each"
+   },
+   "hu": {
+    "p": "Kókuszgolyó\ndarabja 92 kcal"
+   },
+   "sr": {
+    "p": "Kokos kuglica\n92 kcal po komadu"
+   },
+   "it": {
+    "p": "Pallina al cocco\n92 kcal l’uno"
+   },
+   "ro": {
+    "p": "Biluță cu cocos\n92 kcal bucata"
+   },
+   "pt-BR": {
+    "p": "Bolinha de coco\n92 kcal cada"
+   },
+   "tr": {
+    "p": "Hindistan cevizli top\ntanesi 92 kcal"
+   }
+  }
+ ]
+}

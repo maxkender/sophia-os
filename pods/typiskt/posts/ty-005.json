@@ -1,0 +1,637 @@
+{
+ "id": "ty-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@typisktadhd/photo/7435625435897072928",
+  "vues": 319300,
+  "publie_le": "2024-11-10",
+  "accroche": "ADHD vs ICKE-ADHD På skolan"
+ },
+ "titre": {
+  "sv": "ADHD vs icke-ADHD på skolan",
+  "en": "ADHD vs non-ADHD at school",
+  "hu": "ADHD vs nem ADHD az iskolában",
+  "tr": "DEHB vs DEHB'siz okulda",
+  "sr": "ADHD vs bez ADHD u školi",
+  "it": "ADHD vs non ADHD a scuola",
+  "pt-BR": "TDAH vs sem TDAH na escola"
+ },
+ "legendes": {
+  "sv": "Känner du också att enkla saker ibland känns som att bestiga ett berg? 🏔️ #adhd #adhdtiktok #adhdcheck #fyp",
+  "en": "Do simple things sometimes feel like climbing a mountain for you too? 🏔️ #adhd #adhdtiktok #adhdcheck #fyp",
+  "hu": "Neked is néha olyan az egyszerű dolog, mintha hegyet másznál? 🏔️ #adhd #adhdcheck #fyp #magyar",
+  "tr": "Sana da bazen basit şeyler dağa tırmanmak gibi geliyor mu? 🏔️ #dehb #adhd #keşfet #fyp",
+  "sr": "Da li i tebi ponekad jednostavne stvari deluju kao penjanje na planinu? 🏔️ #adhd #adhdcheck #fyp #srbija",
+  "it": "Anche a te a volte le cose semplici sembrano come scalare una montagna? 🏔️ #adhd #adhdcheck #perte #fyp",
+  "pt-BR": "Você também sente que coisas simples às vezes parecem escalar uma montanha? 🏔️ #tdah #adhd #fyp #paravoce"
+ },
+ "musique": {
+  "titre": "hotline bling",
+  "url": "https://www.tiktok.com/music/hotline-bling-7214235640157637381"
+ },
+ "notes": "Son post du 10/11/2024 (319 k), en 1080 × 1920 : couverture « ADHD vs ICKE-ADHD / På skolan » (ses mots manuscrits gardés au pixel près en sv ; « ADHD » et « VS » gardés partout sauf « DEHB » en tr et « TDAH » en pt-BR ; « ICKE-ADHD » réécrit en Fredoka penchée hors sv), puis 3 slides « ICKE-ADHD / ADHD » : ses pastilles (étiquettes réécrites dedans, sur leur bleu uni), ses deux pensées en colonnes, son « @typisktadhd » bleu effacé. Sa dernière slide bleu clair « Om du vill veta mer… kolla gärna in vår hemsida! » devient la slide Artura, à la même place : son titre souligné, ses mots en son bleu foncé (#024eaa), son garçon au pouce levé gardé, le logo d'Artura à sa gauche ; son site disparaît.",
+ "images": {
+  "images/source/7435625435897072928/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7435625435897072928",
+   "slide": 1
+  },
+  "images/source/7435625435897072928/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7435625435897072928",
+   "slide": 2
+  },
+  "images/source/7435625435897072928/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7435625435897072928",
+   "slide": 3
+  },
+  "images/source/7435625435897072928/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7435625435897072928",
+   "slide": 4
+  },
+  "images/source/7435625435897072928/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@typisktadhd/photo/7435625435897072928",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7435625435897072928/1.jpg",
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 146,
+     "pas": 146,
+     "couleur": "#6a959c",
+     "cx": 534,
+     "largeur": 700,
+     "base": 381,
+     "ancre": "haut",
+     "min": 240,
+     "max": 420,
+     "zone": [
+      330,
+      238,
+      410,
+      160
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "n",
+     "taille": 103,
+     "pas": 103,
+     "couleur": "#6a969e",
+     "cx": 549,
+     "largeur": 760,
+     "base": 636,
+     "ancre": "haut",
+     "min": 530,
+     "max": 670,
+     "zone": [
+      262,
+      528,
+      576,
+      124
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "s",
+     "taille": 104,
+     "pas": 110,
+     "couleur": "#6c969f",
+     "cx": 558,
+     "largeur": 900,
+     "base": 774,
+     "ancre": "haut",
+     "min": 640,
+     "max": 830,
+     "zone": [
+      290,
+      683,
+      540,
+      118
+     ],
+     "souligne": [
+      4,
+      11
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ADHD",
+    "n": "ICKE-ADHD",
+    "s": "På skolan"
+   },
+   "en": {
+    "a": "ADHD",
+    "n": "NON-ADHD",
+    "s": "At school"
+   },
+   "hu": {
+    "a": "ADHD",
+    "n": "NEM ADHD",
+    "s": "Az iskolában"
+   },
+   "tr": {
+    "a": "DEHB",
+    "n": "DEHB'SİZ",
+    "s": "Okulda"
+   },
+   "sr": {
+    "a": "ADHD",
+    "n": "BEZ ADHD",
+    "s": "U školi"
+   },
+   "it": {
+    "a": "ADHD",
+    "n": "NON ADHD",
+    "s": "A scuola"
+   },
+   "pt-BR": {
+    "a": "TDAH",
+    "n": "SEM TDAH",
+    "s": "Na escola"
+   }
+  },
+  {
+   "image": "images/source/7435625435897072928/2.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 58,
+     "pas": 58,
+     "couleur": "#121212",
+     "cx": 301,
+     "largeur": 320,
+     "base": 472,
+     "ancre": "haut",
+     "min": 400,
+     "max": 500,
+     "zone": [
+      150,
+      405,
+      330,
+      85
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 58,
+     "pas": 58,
+     "couleur": "#121212",
+     "cx": 779,
+     "largeur": 280,
+     "base": 476,
+     "ancre": "haut",
+     "min": 400,
+     "max": 500,
+     "zone": [
+      640,
+      405,
+      290,
+      85
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 57,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 303,
+     "largeur": 440,
+     "base": 629,
+     "ancre": "haut",
+     "min": 540,
+     "max": 728,
+     "zone": [
+      60,
+      568,
+      476,
+      158
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 57,
+     "pas": 80,
+     "couleur": "#fdfbf3",
+     "cx": 789,
+     "largeur": 440,
+     "base": 629,
+     "ancre": "haut",
+     "min": 540,
+     "max": 748,
+     "zone": [
+      556,
+      568,
+      470,
+      152
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Det är viktigt att göra läxorna nu!",
+    "r": "Äh, jag gör bara läxorna senare!"
+   },
+   "en": {
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "I'll do my homework now!",
+    "r": "Eh, I'll just do it later!"
+   },
+   "hu": {
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Most megírom a leckét!",
+    "r": "Á, majd később megírom!"
+   },
+   "tr": {
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Ödevlerimi şimdi yaparım!",
+    "r": "Ah, ödevleri sonra yaparım!"
+   },
+   "sr": {
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Domaći radim odmah!",
+    "r": "Ma, uradiću domaći kasnije!"
+   },
+   "it": {
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Faccio i compiti adesso!",
+    "r": "Boh, i compiti li faccio dopo!"
+   },
+   "pt-BR": {
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Vou fazer a lição agora!",
+    "r": "Ah, faço a lição depois!"
+   }
+  },
+  {
+   "image": "images/source/7435625435897072928/3.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 58,
+     "pas": 58,
+     "couleur": "#121212",
+     "cx": 301,
+     "largeur": 320,
+     "base": 472,
+     "ancre": "haut",
+     "min": 400,
+     "max": 500,
+     "zone": [
+      150,
+      405,
+      330,
+      85
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 58,
+     "pas": 58,
+     "couleur": "#121212",
+     "cx": 779,
+     "largeur": 280,
+     "base": 476,
+     "ancre": "haut",
+     "min": 400,
+     "max": 500,
+     "zone": [
+      640,
+      405,
+      290,
+      85
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 57,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 302,
+     "largeur": 400,
+     "base": 629,
+     "ancre": "haut",
+     "min": 540,
+     "max": 728,
+     "zone": [
+      60,
+      572,
+      476,
+      160
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 57,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 769,
+     "largeur": 440,
+     "base": 656,
+     "ancre": "haut",
+     "min": 540,
+     "max": 752,
+     "zone": [
+      550,
+      600,
+      476,
+      158
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Nu har jag hunnit mycket!",
+    "r": "Var ska jag ens börja?"
+   },
+   "en": {
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "I've already got a lot done!",
+    "r": "Where do I even start?"
+   },
+   "hu": {
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Már jó sokat haladtam!",
+    "r": "Hol is kezdjem egyáltalán?"
+   },
+   "tr": {
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Şimdiden çok iş bitirdim!",
+    "r": "Nereden başlasam ki?"
+   },
+   "sr": {
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Već je dosta toga gotovo!",
+    "r": "Odakle uopšte da počnem?"
+   },
+   "it": {
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Ho già fatto un sacco!",
+    "r": "Da dove comincio?"
+   },
+   "pt-BR": {
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Já adiantei bastante coisa!",
+    "r": "Por onde eu começo?"
+   }
+  },
+  {
+   "image": "images/source/7435625435897072928/4.jpg",
+   "effacer": [
+    [
+     118,
+     1530,
+     420,
+     92
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "a",
+     "taille": 58,
+     "pas": 58,
+     "couleur": "#121212",
+     "cx": 301,
+     "largeur": 320,
+     "base": 472,
+     "ancre": "haut",
+     "min": 400,
+     "max": 500,
+     "zone": [
+      150,
+      405,
+      330,
+      85
+     ],
+     "police": "main",
+     "garder": "ICKE-ADHD"
+    },
+    {
+     "id": "b",
+     "taille": 58,
+     "pas": 58,
+     "couleur": "#121212",
+     "cx": 779,
+     "largeur": 280,
+     "base": 476,
+     "ancre": "haut",
+     "min": 400,
+     "max": 500,
+     "zone": [
+      640,
+      405,
+      290,
+      85
+     ],
+     "police": "main",
+     "garder": "ADHD"
+    },
+    {
+     "id": "l",
+     "taille": 57,
+     "pas": 79,
+     "couleur": "#fdfbf3",
+     "cx": 308,
+     "largeur": 440,
+     "base": 627,
+     "ancre": "haut",
+     "min": 540,
+     "max": 728,
+     "zone": [
+      60,
+      570,
+      476,
+      160
+     ]
+    },
+    {
+     "id": "r",
+     "taille": 61,
+     "pas": 84,
+     "couleur": "#fdfbf3",
+     "cx": 766,
+     "largeur": 450,
+     "base": 651,
+     "ancre": "haut",
+     "min": 540,
+     "max": 752,
+     "zone": [
+      530,
+      590,
+      520,
+      160
+     ]
+    }
+   ],
+   "sv": {
+    "a": "ICKE-ADHD",
+    "b": "ADHD",
+    "l": "Jag har mycket tid att plugga!",
+    "r": "Var försvann all tid?"
+   },
+   "en": {
+    "a": "NON-ADHD",
+    "b": "ADHD",
+    "l": "So much time to study!",
+    "r": "Where did all the time go?"
+   },
+   "hu": {
+    "a": "NEM ADHD",
+    "b": "ADHD",
+    "l": "Rengeteg időm van tanulni!",
+    "r": "Hová tűnt az összes idő?"
+   },
+   "tr": {
+    "a": "DEHB'SİZ",
+    "b": "DEHB",
+    "l": "Ders için çok vaktim var!",
+    "r": "Bütün zaman nereye gitti?"
+   },
+   "sr": {
+    "a": "BEZ ADHD",
+    "b": "ADHD",
+    "l": "Imam vremena za učenje!",
+    "r": "Gde je nestalo sve vreme?"
+   },
+   "it": {
+    "a": "NON ADHD",
+    "b": "ADHD",
+    "l": "Ho tanto tempo per studiare!",
+    "r": "Dov'è finito tutto il tempo?"
+   },
+   "pt-BR": {
+    "a": "SEM TDAH",
+    "b": "TDAH",
+    "l": "Tenho tempo de sobra!",
+    "r": "Pra onde foi todo o tempo?"
+   }
+  },
+  {
+   "image": "images/source/7435625435897072928/5.jpg",
+   "app": true,
+   "logo": {
+    "x": 18,
+    "y": 1330,
+    "taille": 200
+   },
+   "blocs": [
+    {
+     "id": "t",
+     "taille": 126,
+     "pas": 170,
+     "couleur": "#f7fdfd",
+     "cx": 525,
+     "largeur": 900,
+     "base": 494,
+     "ancre": "haut",
+     "min": 360,
+     "max": 720,
+     "zone": [
+      80,
+      388,
+      900,
+      310
+     ],
+     "souligne": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "x",
+     "taille": 73,
+     "pas": 96,
+     "couleur": "#f8fdfe",
+     "cx": 523,
+     "largeur": 960,
+     "base": 830,
+     "ancre": "haut",
+     "min": 740,
+     "max": 1136,
+     "zone": [
+      80,
+      768,
+      900,
+      280
+     ],
+     "accent": "#024eaa"
+    }
+   ],
+   "sv": {
+    "t": "Det som hjälpte mig",
+    "x": "Att lära mig om *konst* hjälpte mig att minska min *ångest*. Jag använder appen *Artura*: varje dag en målning och dess historia."
+   },
+   "en": {
+    "t": "What helped me",
+    "x": "Learning about *art* helped me reduce my *anxiety*. I use the *Artura* app: one painting and its story a day."
+   },
+   "hu": {
+    "t": "Ami nekem segített",
+    "x": "A *művészetről* tanulni segített csökkenteni a *szorongásomat*. Az *Artura* appot használom: minden nap egy festmény és a története."
+   },
+   "tr": {
+    "t": "Bana iyi gelen şey",
+    "x": "*Sanat* hakkında öğrenmek *kaygımı* azaltmama yardımcı oldu. *Artura* uygulamasını kullanıyorum: her gün bir tablo ve hikâyesi."
+   },
+   "sr": {
+    "t": "Šta mi je pomoglo",
+    "x": "Učenje o *umetnosti* mi je pomoglo da smanjim *anksioznost*. Koristim aplikaciju *Artura*: jedna slika i njena priča svaki dan."
+   },
+   "it": {
+    "t": "Cosa mi ha aiutato",
+    "x": "Imparare a conoscere l'*arte* mi ha aiutato a ridurre la mia *ansia*. Uso l'app *Artura*: ogni giorno un dipinto e la sua storia."
+   },
+   "pt-BR": {
+    "t": "O que me ajudou",
+    "x": "Aprender sobre *arte* me ajudou a diminuir minha *ansiedade*. Uso o app *Artura*: uma pintura e a história dela por dia."
+   }
+  }
+ ]
+}

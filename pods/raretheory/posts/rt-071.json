@@ -1,0 +1,111 @@
+{
+  "id": "rt-071",
+  "format": "neuro",
+  "fond": "#800000",
+  "encre": "#FFFFFF",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7700841744694332702",
+    "vues": 95400,
+    "publie_le": "2026-10-27",
+    "accroche": "What actually causes brain fog (its all in the brain)"
+  },
+  "titre": {
+    "en": "what actually causes brain fog"
+  },
+  "legendes": {
+    "en": "brain fog usually isn't mysterious. here are everyday habits that cloud thinking and how to clear it.\n\nsave this and try one of these today.\n\n#brainfog #focus #habits #productivity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (95,4 k vues, 27/10, « What actually causes brain fog », fond rouge sombre, texte blanc) : même accroche, trois pages à la même place. Seuls items remplacés (AGENT.md : jamais de sujet médical) : ses pages sur l'inflammation, la glycémie et les hormones deviennent des causes de la vie courante (Mental Overload, Sleep Debt, Constant Switching), sans aucun terme ni conseil médical. Deux pages ajoutées (Long Stretches Without Breaks, Stress and Recovery) et la slide Sophia (4, cta C, LOGO).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/w2-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "What",
+          "actually",
+          "causes",
+          "brain fog"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Mental Overload",
+        "intro": "When too many tasks stay open at once, the brain keeps tracking all of them. That constant background load leaves less room for the one thing u are trying to do, and thinking starts to feel foggy.",
+        "suite": "Write everything down and close the extra tabs. Getting open loops out of ur head frees attention right away."
+      },
+      "photos": [
+        {
+          "image": "images/source/w2-irm.jpg"
+        },
+        {
+          "image": "images/source/w2-neurone.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Sleep Debt",
+        "intro": "Short or irregular sleep makes concentration harder the next day. Attention slips, small decisions feel heavy and new information doesn't stick as well.",
+        "suite": "Keep a regular bedtime and wake time. It is the simplest way to give the brain what it needs to think clearly."
+      },
+      "photos": [
+        {
+          "image": "images/source/w2-glyc.jpg"
+        },
+        {
+          "image": "images/source/w2-coupes.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "A Lesson a Day",
+        "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "10 minutes a day, and my head feels clearer when I do it."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Constant Switching",
+        "intro": "Jumping between apps and messages forces the brain to reload its context each time. The cost builds up through the day, and by the afternoon it feels like a haze.",
+        "suite": "Batch ur messages into set times and work in uninterrupted blocks. Fewer switches leave more clear time."
+      },
+      "photos": [
+        {
+          "image": "images/source/w2-cycle.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Long Stretches Without Breaks",
+        "intro": "Working for hours without a pause wears attention down. Short breaks let it recover so ur thinking stays sharp.",
+        "suite": "Take five minutes away from the screen every hour. Stand up, look out of the window and let ur mind wander."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Stress and Recovery",
+        "intro": "Ongoing pressure makes it harder to think clearly. Building real recovery into the week, like time outside or time with friends, helps the mind reset.",
+        "suite": "Plan one thing a day that isn't work or a screen. It is not a reward, it is part of keeping ur focus."
+      }
+    }
+  ]
+}

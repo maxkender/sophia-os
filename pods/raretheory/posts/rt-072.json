@@ -1,0 +1,103 @@
+{
+  "id": "rt-072",
+  "format": "neuro",
+  "fond": "#0047AB",
+  "encre": "#FFFFFF",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7710077722445335839",
+    "vues": 19400,
+    "publie_le": "2026-12-04",
+    "accroche": "How to build unbreakable focus (dont fall behind.)"
+  },
+  "titre": {
+    "en": "how to build unbreakable focus"
+  },
+  "legendes": {
+    "en": "focus is a skill, not a gift. here's how to build it step by step.\n\nsave this and try one of these this week.\n\n#focus #concentration #habits #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (19,4 k vues, 04/12, « How to build unbreakable focus », fond bleu, texte blanc) : même accroche, mêmes pages dans le même ordre (The Attention Circuit, page du milieu, Building Lasting Habits). Seul item remplacé (AGENT.md : jamais de substance ni de complément ; sa page « Nootropics » citait la caféine et un acide aminé) : elle devient « Training Attention Gradually », sans aucune substance. Deux pages ajoutées (Protecting Attention, Rest Is Training) et la slide Sophia (4, cta A, LOGO).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/w3-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to",
+          "build",
+          "unbreakable",
+          "focus"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "The Attention Circuit",
+        "intro": "Focus depends on the anterior cingulate cortex, a brain area that helps u plan and monitor tasks. It filters out distracting information so u can stay on the main goal.",
+        "suite": "Strengthen it with deliberate practice: ignore digital interruptions on purpose. This builds mental resilience, so u can stay on demanding work for longer."
+      },
+      "photos": [
+        {
+          "image": "images/source/w3-cerv.jpg"
+        },
+        {
+          "image": "images/source/w3-irm.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Training Attention Gradually",
+        "intro": "Attention is trained like a muscle, in small steps. Start with short blocks of undivided focus and lengthen them a little each week.",
+        "suite": "Begin with fifteen minutes on one task, phone in another room. Add five minutes each week and notice how long u can stay before the urge to switch appears."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "One Lesson a Night",
+        "intro": "I don't research all of this from scratch. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "They're written by actual professors, with a little quiz after. It is ten minutes of focus I look forward to."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Building Lasting Habits",
+        "intro": "Environmental design is essential for deep concentration. Removing the triggers that pull ur attention away lowers the effort it takes to stay engaged.",
+        "suite": "Consistency creates a feedback loop that rewards the brain for sustained effort. Focus is a skill refined over time by choosing hard tasks over easy distractions."
+      },
+      "photos": [
+        {
+          "image": "images/source/w3-carte.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Protecting Attention",
+        "intro": "Every notification is an invitation to switch. Muting the ones u don't need keeps the attention circuit from being interrupted dozens of times a day.",
+        "suite": "Turn off badges, silence group chats during work blocks and check messages at fixed times."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Rest Is Training",
+        "intro": "Attention is limited, and it recovers during rest. A short walk or a few minutes of quiet between blocks makes the next block stronger.",
+        "suite": "After each focus block, step away from screens for five minutes. Rest is part of the training, not a break from it."
+      }
+    }
+  ]
+}

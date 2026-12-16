@@ -135,6 +135,8 @@ export type Slide = {
    *  la pièce [x, y, l, h] de `image`, posée en `vers` [x, y] par multiplication (son encre sur ce papier-ci) ;
    *  `mode: "ecart"` sur son fond noir (son ornement clair) : l'écart à son noir ajouté. */
   incruste?: { image: string; zone: Box; vers: [number, number]; mode?: "ecart" | "copie" | "grain"; rayon?: number }[];
+  /** `efface` : son grain pris à la même abscisse (ses rayures verticales de scan restent continues). */
+  colonnes?: boolean | [number, number];
   /** Sa page recadrée [x, y, l, h] au format des autres slides du post. */
   recadre?: Box;
   /** Son papier ramené à la teinte d'un autre de SES papiers (14/12 : la page rosée de REACHER au crème
@@ -217,7 +219,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
   const src = await image(s.fond ?? s.image);
   const W = src.width;
   const H = src.height;
-  const cle = `${s.fond ?? s.image}|${JSON.stringify(s.efface)}|${s.papier ?? ""}`;
+  const cle = `${s.fond ?? s.image}|${JSON.stringify(s.efface)}|${s.papier ?? ""}|${JSON.stringify(s.colonnes ?? 0)}`;
   if (fonds.has(cle)) return { data: fonds.get(cle)!, l: W, h: H };
   const c = createCanvas(W, H);
   const ctx = c.getContext("2d");
@@ -441,7 +443,16 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
     const grain = [new Float32Array(bl * bh), new Float32Array(bl * bh), new Float32Array(bl * bh)];
     for (let ty = by - O; ty < by + bh; ty += S)
       for (let tx = bx - O; tx < bx + bl; tx += S) {
-        const [sx, sy] = proches[Math.floor(rnd() * proches.length)];
+        let [sx, sy] = proches[Math.floor(rnd() * proches.length)];
+        // `colonnes` (son papier gris scanné rayé de traits verticaux, 16/12) : le carreau pris à la même
+        // abscisse, plus haut ou plus bas, pour que ses rayures continuent au lieu de faire des blocs.
+        if (s.colonnes) {
+          const X = Math.min(gW - P, Math.max(0, tx));
+          const ok: number[] = [];
+          const [y0, y1] = Array.isArray(s.colonnes) ? s.colonnes : [0, gH];
+          for (let yy = Math.max(0, y0); yy <= Math.min(gH, y1) - P; yy += 4) if (gPlein(X, yy, P)) ok.push(yy);
+          if (ok.length) [sx, sy] = [X, ok[Math.floor(rnd() * ok.length)]];
+        }
         for (let v = 0; v < P; v++) {
           const y = ty + v;
           if (y < by || y >= by + bh) continue;

@@ -1,0 +1,1574 @@
+{
+ "id": "pa-034",
+ "format": "remake",
+ "qualite": 74,
+ "source": {
+  "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+  "vues": 576800,
+  "publie_le": "2026-10-28",
+  "accroche": "My routine for bigger glutes and a smaller waist"
+ },
+ "titre": {
+  "fr": "Ma routine pour des fessiers plus ronds et une taille plus fine",
+  "en": "My routine for bigger glutes and a smaller waist",
+  "hu": "A rutinom nagyobb fenékért és vékonyabb derékért",
+  "sr": "Moja rutina za veći gluteus i tanji struk",
+  "it": "La mia routine per glutei più grandi e un girovita più sottile",
+  "ro": "Rutina mea pentru fesieri mai mari și o talie mai subțire",
+  "pt-BR": "Minha rotina para um glúteo maior e uma cintura mais fina"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta semaine 🍑\n\n#routine #muscu #salledesport #gymgirl #pourtoi",
+  "en": "save it for your week 🍑\n\n#gymtok #girlswholift #gymtipsforbeginner #gymworkout #gymgirl",
+  "hu": "mentsd el a hetedre 🍑\n\n#edzésterv #edzőterem #gymgirl #fitness #fyp",
+  "sr": "sačuvaj za svoju nedelju 🍑\n\n#plantreninga #teretana #trening #fitnes #fyp",
+  "it": "salvala per la tua settimana 🍑\n\n#routine #palestra #allenamento #gymgirl #perte",
+  "ro": "salvează-o pentru săptămâna ta 🍑\n\n#rutina #sala #antrenament #gymgirl #pentrutine",
+  "pt-BR": "salva pra sua semana 🍑\n\n#rotina #academia #treino #gymgirl #fyp"
+ },
+ "musique": {
+  "titre": "Amnesia X No Hands",
+  "url": "https://www.tiktok.com/music/amnesia-x-no-hands-7620616287584045838"
+ },
+ "notes": "Remake de @gymbratzzzz (compte modèle) : « My routine for bigger glutes and a smaller waist (full week) » (577 k vues, 50 k enregistrements, 28/10/2026). SANS IA : ses 8 premières slides au pixel près, ses textes blancs retirés par retouche FSR (npm run fond) et réécrits dans les 7 langues (TikTok Sans, ombre) ; ses répétitions « 3x8-12 » écrites à part gardées telles quelles ; ses pictogrammes d’exercices et ses émojis gardés ; ses numéros du mercredi remis dans l’ordre ; les marques floutées. Sa 9e slide (la pub d’une autre appli) n’est pas reprise. Page Calyra ajoutée en 5e, au milieu de la semaine, dans son style sombre : assez de protéines, et l’appli Calyra estime les calories et les macros d’une photo de l’assiette ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7701533885665955086/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 1
+  },
+  "images/source/7701533885665955086/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 2
+  },
+  "images/source/7701533885665955086/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 3
+  },
+  "images/source/7701533885665955086/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 4
+  },
+  "images/source/7701533885665955086/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 5
+  },
+  "images/source/7701533885665955086/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 6
+  },
+  "images/source/7701533885665955086/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 7
+  },
+  "images/source/7701533885665955086/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@gymbratzzzz/photo/7701533885665955086",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701533885665955086/1.jpg",
+   "effacer": [
+    {
+     "zone": [
+      180,
+      880,
+      740,
+      145
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      85,
+      1158,
+      232,
+      60
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/1.jpg",
+   "zones": [
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      100,
+      868,
+      880,
+      170
+     ],
+     "taille": 60
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      40,
+      1152,
+      320,
+      66
+     ],
+     "taille": 40
+    }
+   ],
+   "fr": {
+    "q": "Ma routine pour des fessiers plus ronds et une taille plus fine",
+    "w": "(semaine complète)"
+   },
+   "en": {
+    "q": "My routine for bigger glutes and a smaller waist",
+    "w": "(full week)"
+   },
+   "hu": {
+    "q": "A rutinom nagyobb fenékért és vékonyabb derékért",
+    "w": "(teljes hét)"
+   },
+   "sr": {
+    "q": "Moja rutina za veći gluteus i tanji struk",
+    "w": "(cela nedelja)"
+   },
+   "it": {
+    "q": "La mia routine per glutei più grandi e un girovita più sottile",
+    "w": "(settimana completa)"
+   },
+   "ro": {
+    "q": "Rutina mea pentru fesieri mai mari și o talie mai subțire",
+    "w": "(toată săptămâna)"
+   },
+   "pt-BR": {
+    "q": "Minha rotina para um glúteo maior e uma cintura mais fina",
+    "w": "(semana completa)"
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/2.jpg",
+   "effacer": [
+    {
+     "zone": [
+      210,
+      190,
+      665,
+      85
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      275,
+      280,
+      530,
+      135
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      40,
+      697,
+      405,
+      78
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      55,
+      904,
+      415,
+      62
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      95,
+      1202,
+      395,
+      72
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      160,
+      1420,
+      322,
+      52
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      950,
+      390,
+      120,
+      140
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      90,
+      185,
+      900,
+      95
+     ],
+     "taille": 58
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      90,
+      275,
+      900,
+      145
+     ],
+     "taille": 47
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      44,
+      695,
+      420,
+      80
+     ],
+     "taille": 44,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      60,
+      902,
+      480,
+      64
+     ],
+     "taille": 44,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      100,
+      1200,
+      395,
+      76
+     ],
+     "taille": 44,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      165,
+      1418,
+      325,
+      54
+     ],
+     "taille": 44,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "LUNDI - Jour fessiers",
+    "w": "• 5 - 10 min d’échauffement\nétirements dynamiques",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Soulevé de terre roumain",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. kickback fessier"
+   },
+   "en": {
+    "t": "MONDAY - Glute Day",
+    "w": "• 5 - 10 min warm up\ndynamic stretches",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Romanian deadlift",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. glute kickback"
+   },
+   "hu": {
+    "t": "HÉTFŐ - Fenéknap",
+    "w": "• 5 - 10 perc bemelegítés\ndinamikus nyújtás",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Román felhúzás",
+    "i3": "3. fellépés 3x8-12",
+    "i4": "4. hátrarúgás"
+   },
+   "sr": {
+    "t": "PONEDELJAK - Dan za gluteus",
+    "w": "• 5 - 10 min zagrevanja\ndinamičko istezanje",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Rumunsko mrtvo dizanje",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. kickback za gluteus"
+   },
+   "it": {
+    "t": "LUNEDÌ - Glutei",
+    "w": "• 5 - 10 min di riscaldamento\nstretching dinamico",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Stacco rumeno",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. kickback glutei"
+   },
+   "ro": {
+    "t": "LUNI - Ziua de fesieri",
+    "w": "• 5 - 10 min de încălzire\nstretching dinamic",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Îndreptări românești",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. kickback fesieri"
+   },
+   "pt-BR": {
+    "t": "SEGUNDA - Dia de glúteo",
+    "w": "• 5 - 10 min de aquecimento\nalongamento dinâmico",
+    "i1": "1. hip thrust 3x6-12",
+    "i2": "2. Stiff",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. coice de glúteo"
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/3.jpg",
+   "effacer": [
+    {
+     "zone": [
+      165,
+      150,
+      745,
+      90
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      180,
+      240,
+      670,
+      120
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      240,
+      600,
+      422,
+      62
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      245,
+      806,
+      462,
+      48
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      275,
+      1010,
+      400,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      290,
+      1197,
+      428,
+      48
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      335,
+      1377,
+      362,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      145,
+      920,
+      100
+     ],
+     "taille": 56
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      80,
+      236,
+      920,
+      128
+     ],
+     "taille": 43
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      244,
+      598,
+      420,
+      64
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      248,
+      804,
+      470,
+      52
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      280,
+      1008,
+      400,
+      54
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      294,
+      1195,
+      520,
+      52
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i5",
+     "type": "couverture",
+     "box": [
+      338,
+      1375,
+      372,
+      54
+     ],
+     "taille": 36,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "MARDI - Haut du corps",
+    "w": "• 5 - 10 min d’échauffement\nétirements dynamiques à l’élastique",
+    "i1": "1. développé militaire 3x8-12",
+    "i2": "2. rowing haltère à un bras",
+    "i3": "3. développé machine",
+    "i4": "4. extension triceps poulie",
+    "i5": "5. curl biceps 3x8-12"
+   },
+   "en": {
+    "t": "TUESDAY - Upper Train Day",
+    "w": "• 5 - 10 min warm up\nresistance band dynamic stretches",
+    "i1": "1. military press 3x8-12",
+    "i2": "2. single-arm dumbbell row",
+    "i3": "3. machine chest press",
+    "i4": "4. triceps cable extension",
+    "i5": "5. biceps curl 3x8-12"
+   },
+   "hu": {
+    "t": "KEDD - Felsőtest",
+    "w": "• 5 - 10 perc bemelegítés\ndinamikus nyújtás gumiszalaggal",
+    "i1": "1. katonai nyomás 3x8-12",
+    "i2": "2. egykezes súlyzós evezés",
+    "i3": "3. gépi mellnyomás",
+    "i4": "4. tricepsz letolás kábelen",
+    "i5": "5. bicepsz hajlítás 3x8-12"
+   },
+   "sr": {
+    "t": "UTORAK - Gornji deo tela",
+    "w": "• 5 - 10 min zagrevanja\ndinamičko istezanje sa trakom",
+    "i1": "1. vojnički potisak 3x8-12",
+    "i2": "2. veslanje jednom rukom",
+    "i3": "3. potisak na mašini",
+    "i4": "4. triceps na sajli",
+    "i5": "5. biceps pregib 3x8-12"
+   },
+   "it": {
+    "t": "MARTEDÌ - Parte alta",
+    "w": "• 5 - 10 min di riscaldamento\nstretching dinamico con elastico",
+    "i1": "1. lento avanti 3x8-12",
+    "i2": "2. rematore con manubrio",
+    "i3": "3. chest press",
+    "i4": "4. tricipiti al cavo",
+    "i5": "5. curl bicipiti 3x8-12"
+   },
+   "ro": {
+    "t": "MARȚI - Partea de sus",
+    "w": "• 5 - 10 min de încălzire\nstretching dinamic cu banda",
+    "i1": "1. presă militară 3x8-12",
+    "i2": "2. ramat cu gantera",
+    "i3": "3. presă la aparat",
+    "i4": "4. extensii triceps la cablu",
+    "i5": "5. flexii biceps 3x8-12"
+   },
+   "pt-BR": {
+    "t": "TERÇA - Superiores",
+    "w": "• 5 - 10 min de aquecimento\nalongamento dinâmico com elástico",
+    "i1": "1. desenvolvimento 3x8-12",
+    "i2": "2. remada unilateral com halter",
+    "i3": "3. supino na máquina",
+    "i4": "4. tríceps na polia",
+    "i5": "5. rosca bíceps 3x8-12"
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/4.jpg",
+   "effacer": [
+    {
+     "zone": [
+      210,
+      150,
+      660,
+      90
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      300,
+      232,
+      480,
+      128
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      425,
+      592,
+      215,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      400,
+      762,
+      384,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      382,
+      906,
+      290,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      395,
+      1047,
+      265,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      335,
+      1176,
+      430,
+      42
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/4.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      268,
+      1468,
+      64,
+      84
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      728,
+      1468,
+      64,
+      84
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      145,
+      920,
+      100
+     ],
+     "taille": 56
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      80,
+      228,
+      920,
+      135
+     ],
+     "taille": 47
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      420,
+      588,
+      330,
+      52
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      400,
+      758,
+      384,
+      52
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      382,
+      902,
+      300,
+      50
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      395,
+      1043,
+      290,
+      50
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i5",
+     "type": "couverture",
+     "box": [
+      335,
+      1172,
+      480,
+      50
+     ],
+     "taille": 36,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "MERCREDI - Jour jambes",
+    "w": "• 5 - 10 min d’échauffement\nétirements dynamiques",
+    "i1": "1. presse à cuisses",
+    "i2": "2. fente bulgare",
+    "i3": "3. leg extension",
+    "i4": "4. leg curl allongé",
+    "i5": "5. mollets à la presse"
+   },
+   "en": {
+    "t": "WEDNESDAY - Leg Day",
+    "w": "• 5 - 10 min warm up\ndynamic stretches",
+    "i1": "1. leg press",
+    "i2": "2. Bulgarian split squat",
+    "i3": "3. leg extension",
+    "i4": "4. lying leg curl",
+    "i5": "5. calf raise on leg press"
+   },
+   "hu": {
+    "t": "SZERDA - Lábnap",
+    "w": "• 5 - 10 perc bemelegítés\ndinamikus nyújtás",
+    "i1": "1. lábtolás",
+    "i2": "2. bolgár guggolás",
+    "i3": "3. lábnyújtás",
+    "i4": "4. fekvő lábhajlítás",
+    "i5": "5. vádli a lábtoló gépen"
+   },
+   "sr": {
+    "t": "SREDA - Dan za noge",
+    "w": "• 5 - 10 min zagrevanja\ndinamičko istezanje",
+    "i1": "1. leg press",
+    "i2": "2. bugarski čučanj",
+    "i3": "3. ekstenzija nogu",
+    "i4": "4. ležeći pregib nogu",
+    "i5": "5. listovi na leg presi"
+   },
+   "it": {
+    "t": "MERCOLEDÌ - Gambe",
+    "w": "• 5 - 10 min di riscaldamento\nstretching dinamico",
+    "i1": "1. leg press",
+    "i2": "2. affondo bulgaro",
+    "i3": "3. leg extension",
+    "i4": "4. leg curl sdraiata",
+    "i5": "5. polpacci alla leg press"
+   },
+   "ro": {
+    "t": "MIERCURI - Ziua de picioare",
+    "w": "• 5 - 10 min de încălzire\nstretching dinamic",
+    "i1": "1. presa de picioare",
+    "i2": "2. fandare bulgărească",
+    "i3": "3. extensii de picioare",
+    "i4": "4. flexii culcat",
+    "i5": "5. gambe la presă"
+   },
+   "pt-BR": {
+    "t": "QUARTA - Dia de perna",
+    "w": "• 5 - 10 min de aquecimento\nalongamento dinâmico",
+    "i1": "1. leg press",
+    "i2": "2. agachamento búlgaro",
+    "i3": "3. cadeira extensora",
+    "i4": "4. mesa flexora",
+    "i5": "5. panturrilha no leg press"
+   }
+  },
+  {
+   "fond": "#0E0E0E",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      150
+     ],
+     "taille": 70,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      410,
+      860,
+      230
+     ],
+     "taille": 44,
+     "couleur": "#FFFFFF"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et pour qu’ils poussent : assez de protéines",
+    "c": "je prends mon assiette en photo dans l’appli Calyra, elle estime les calories et les macros",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And to make them grow: enough protein",
+    "c": "I snap my plate in the Calyra app and it estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És hogy nőjenek: elég fehérje",
+    "c": "lefotózom a tányérom a Calyra alkalmazásban, és megbecsüli a kalóriákat és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A da bi rasli: dovoljno proteina",
+    "c": "slikam tanjir u aplikaciji Calyra i ona proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E per farli crescere: abbastanza proteine",
+    "c": "fotografo il piatto con l’app Calyra e lei stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Iar ca să crească: destule proteine",
+    "c": "îmi fotografiez farfuria în aplicația Calyra și ea estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E pra eles crescerem: proteína suficiente",
+    "c": "tiro foto do prato no app Calyra e ele estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/5.jpg",
+   "effacer": [
+    {
+     "zone": [
+      250,
+      700,
+      585,
+      80
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      692,
+      960,
+      95
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "t": "JEUDI - Repos"
+   },
+   "en": {
+    "t": "THURSDAY - Rest Day"
+   },
+   "hu": {
+    "t": "CSÜTÖRTÖK - Pihenőnap"
+   },
+   "sr": {
+    "t": "ČETVRTAK - Dan odmora"
+   },
+   "it": {
+    "t": "GIOVEDÌ - Riposo"
+   },
+   "ro": {
+    "t": "JOI - Zi de odihnă"
+   },
+   "pt-BR": {
+    "t": "QUINTA - Descanso"
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/6.jpg",
+   "effacer": [
+    {
+     "zone": [
+      245,
+      215,
+      545,
+      90
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      288,
+      296,
+      477,
+      145
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      180,
+      680,
+      500,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      182,
+      860,
+      392,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      188,
+      1052,
+      362,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      188,
+      1250,
+      432,
+      44
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/6.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      20,
+      1650,
+      125,
+      115
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      210,
+      920,
+      100
+     ],
+     "taille": 58
+    },
+    {
+     "id": "w",
+     "type": "couverture",
+     "box": [
+      80,
+      292,
+      920,
+      150
+     ],
+     "taille": 47
+    },
+    {
+     "id": "i1",
+     "type": "couverture",
+     "box": [
+      180,
+      676,
+      510,
+      50
+     ],
+     "taille": 42,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      182,
+      856,
+      500,
+      50
+     ],
+     "taille": 42,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      188,
+      1048,
+      455,
+      52
+     ],
+     "taille": 42,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      188,
+      1246,
+      445,
+      50
+     ],
+     "taille": 42,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "VENDREDI - Jour fessiers",
+    "w": "• 5 - 10 min d’échauffement\nétirements dynamiques",
+    "i1": "1. hip thrust / pont fessier",
+    "i2": "2. Soulevé de terre roumain",
+    "i3": "3. step ups 3x8-12",
+    "i4": "4. Machine à abducteurs"
+   },
+   "en": {
+    "t": "FRIDAY - Glute Day",
+    "w": "• 5 - 10 min warm up\ndynamic stretches",
+    "i1": "1. hip thrust / glute bridge",
+    "i2": "2. Romanian deadlift",
+    "i3": "3. step ups 3x8-12",
+    "i4": "4. Hip abductor machine"
+   },
+   "hu": {
+    "t": "PÉNTEK - Fenéknap",
+    "w": "• 5 - 10 perc bemelegítés\ndinamikus nyújtás",
+    "i1": "1. hip thrust / csípőemelés",
+    "i2": "2. Román felhúzás",
+    "i3": "3. fellépés 3x8-12",
+    "i4": "4. Csípőtávolító gép"
+   },
+   "sr": {
+    "t": "PETAK - Dan za gluteus",
+    "w": "• 5 - 10 min zagrevanja\ndinamičko istezanje",
+    "i1": "1. hip thrust / glute most",
+    "i2": "2. Rumunsko mrtvo dizanje",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. Mašina za abduktore"
+   },
+   "it": {
+    "t": "VENERDÌ - Glutei",
+    "w": "• 5 - 10 min di riscaldamento\nstretching dinamico",
+    "i1": "1. hip thrust / ponte glutei",
+    "i2": "2. Stacco rumeno",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. Macchina abduttori"
+   },
+   "ro": {
+    "t": "VINERI - Ziua de fesieri",
+    "w": "• 5 - 10 min de încălzire\nstretching dinamic",
+    "i1": "1. hip thrust / pod fesier",
+    "i2": "2. Îndreptări românești",
+    "i3": "3. step up 3x8-12",
+    "i4": "4. Aparat de abductori"
+   },
+   "pt-BR": {
+    "t": "SEXTA - Dia de glúteo",
+    "w": "• 5 - 10 min de aquecimento\nalongamento dinâmico",
+    "i1": "1. elevação pélvica / ponte",
+    "i2": "2. Stiff",
+    "i3": "3. subida no banco 3x8-12",
+    "i4": "4. Cadeira abdutora"
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/7.jpg",
+   "effacer": [
+    {
+     "zone": [
+      255,
+      393,
+      590,
+      82
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      385,
+      960,
+      98
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "t": "SAMEDI - Repos"
+   },
+   "en": {
+    "t": "SATURDAY - Rest Day"
+   },
+   "hu": {
+    "t": "SZOMBAT - Pihenőnap"
+   },
+   "sr": {
+    "t": "SUBOTA - Dan odmora"
+   },
+   "it": {
+    "t": "SABATO - Riposo"
+   },
+   "ro": {
+    "t": "SÂMBĂTĂ - Zi de odihnă"
+   },
+   "pt-BR": {
+    "t": "SÁBADO - Descanso"
+   }
+  },
+  {
+   "image": "images/source/7701533885665955086/8.jpg",
+   "effacer": [
+    {
+     "zone": [
+      270,
+      208,
+      575,
+      145
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      305,
+      404,
+      545,
+      52
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      348,
+      452,
+      420,
+      112
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      368,
+      712,
+      504,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      366,
+      955,
+      546,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      358,
+      1258,
+      490,
+      46
+     ],
+     "seuil": 200,
+     "dilate": 7
+    },
+    {
+     "zone": [
+      360,
+      1514,
+      352,
+      50
+     ],
+     "seuil": 200,
+     "dilate": 7
+    }
+   ],
+   "retouche": "images/retouche/7701533885665955086/8.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      950,
+      110,
+      130,
+      80
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      935,
+      765,
+      90,
+      65
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      230,
+      200,
+      620,
+      160
+     ],
+     "taille": 56
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      305,
+      400,
+      620,
+      58
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "b",
+     "type": "couverture",
+     "box": [
+      348,
+      448,
+      560,
+      118
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i2",
+     "type": "couverture",
+     "box": [
+      370,
+      708,
+      540,
+      56
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i3",
+     "type": "couverture",
+     "box": [
+      366,
+      951,
+      564,
+      56
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i4",
+     "type": "couverture",
+     "box": [
+      360,
+      1254,
+      570,
+      54
+     ],
+     "taille": 36,
+     "align": "gauche"
+    },
+    {
+     "id": "i5",
+     "type": "couverture",
+     "box": [
+      360,
+      1510,
+      570,
+      56
+     ],
+     "taille": 36,
+     "align": "gauche"
+    }
+   ],
+   "fr": {
+    "t": "DIMANCHE - Cardio et abdos",
+    "a": "1. Tapis : 3 min de marche rapide -",
+    "b": "2 min de footing léger\nÀ répéter 10 fois",
+    "i2": "2. Crunch à la poulie 4x10-15 reps",
+    "i3": "3. Relevés de jambes 3x8-12 reps",
+    "i4": "4. Crunch inversé 3x12-15 reps",
+    "i5": "5. Gainage 2x45-60 s"
+   },
+   "en": {
+    "t": "SUNDAY - Cardio and abs day",
+    "a": "1. Treadmill: 3 min brisk walk -",
+    "b": "2 min light jog\nRepeat 10 times",
+    "i2": "2. Cable Crunch 4x10-15 reps",
+    "i3": "3. Hanging Leg Raises 3x8-12 reps",
+    "i4": "4. Reverse Crunch 3x12-15 reps",
+    "i5": "5. Plank 2x45-60 sec"
+   },
+   "hu": {
+    "t": "VASÁRNAP - Kardió és has",
+    "a": "1. Futópad: 3 perc gyors séta -",
+    "b": "2 perc könnyű kocogás\nIsmételd 10-szer",
+    "i2": "2. Kábeles hasprés 4x10-15 ism.",
+    "i3": "3. Függő lábemelés 3x8-12 ism.",
+    "i4": "4. Fordított hasprés 3x12-15 ism.",
+    "i5": "5. Plank 2x45-60 mp"
+   },
+   "sr": {
+    "t": "NEDELJA - Kardio i stomak",
+    "a": "1. Traka: 3 min brzog hoda -",
+    "b": "2 min laganog trčanja\nPonovi 10 puta",
+    "i2": "2. Krančevi na sajli 4x10-15 pon.",
+    "i3": "3. Podizanje nogu u visu 3x8-12 pon.",
+    "i4": "4. Obrnuti krančevi 3x12-15 pon.",
+    "i5": "5. Plank 2x45-60 s"
+   },
+   "it": {
+    "t": "DOMENICA - Cardio e addominali",
+    "a": "1. Tapis roulant: 3 min camminata veloce -",
+    "b": "2 min corsa leggera\nRipeti 10 volte",
+    "i2": "2. Crunch al cavo 4x10-15 rip.",
+    "i3": "3. Gambe alla sbarra 3x8-12 rip.",
+    "i4": "4. Crunch inverso 3x12-15 rip.",
+    "i5": "5. Plank 2x45-60 s"
+   },
+   "ro": {
+    "t": "DUMINICĂ - Cardio și abdomen",
+    "a": "1. Bandă: 3 min mers alert -",
+    "b": "2 min alergare ușoară\nRepetă de 10 ori",
+    "i2": "2. Crunch la cablu 4x10-15 rep.",
+    "i3": "3. Picioare la bară 3x8-12 rep.",
+    "i4": "4. Crunch invers 3x12-15 rep.",
+    "i5": "5. Planșă 2x45-60 s"
+   },
+   "pt-BR": {
+    "t": "DOMINGO - Cardio e abdômen",
+    "a": "1. Esteira: 3 min de caminhada rápida -",
+    "b": "2 min de trote leve\nRepita 10 vezes",
+    "i2": "2. Abdominal na polia 4x10-15 reps",
+    "i3": "3. Pernas na barra 3x8-12 reps",
+    "i4": "4. Abdominal invertido 3x12-15 reps",
+    "i5": "5. Prancha 2x45-60 s"
+   }
+  }
+ ]
+}

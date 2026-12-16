@@ -1,0 +1,220 @@
+{
+ "id": "fa-164",
+ "source": {
+  "url": "https://www.tiktok.com/@uselockedinapp/photo/7695548434505370913",
+  "vues": 1400000
+ },
+ "titre": {
+  "en": "10/10 Skills That Make You Look Like A Genius"
+ },
+ "legendes": {
+  "en": "10/10 Skills That Make You Look Like A Genius #learnontiktok #learning #skills"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7355503337506802438"
+ },
+ "notes": "cta A, Sophia en 3e étape (leur post, « 10/10 Skills That Make You Look Like A Genius », 1,4 M vues, 11/10, n'a ni étape LockedIn ni slide de pub). Remake (voie 2, sans type_bleo) d'un post prouvé de @uselockedinapp. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS THAT",
+     "MAKE YOU LOOK",
+     [
+      {
+       "t": "LIKE A GENIUS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SQUARE NUMBERS FAST",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "sous": [
+     "4 minutes. Try 96 squared."
+    ],
+    "video": {
+     "id": "BgcFDGOWANg",
+     "titre": "Square any 2 digit number in 3 seconds I Crazy Math Trick",
+     "chaine": "Brain Station",
+     "vues": "1.8M views",
+     "date": "1 year ago",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "READ BINARY",
+       "couleur": "#a0322a"
+      }
+     ]
+    ],
+    "sous": [
+     "5 minutes. Count from zero to seven."
+    ],
+    "video": {
+     "id": "LpuPe81bc2w",
+     "titre": "Binary Numbers and Base Systems as Fast as Possible",
+     "chaine": "Techquickie",
+     "vues": "2.4M views",
+     "date": "12 years ago",
+     "duree": "5:20",
+     "avatar": "https://yt3.ggpht.com/qbmTjtDFUcc76O6RxBX-uIsLfJL1v3_KwwySH8QiunsvyGeJTvOE1R938iDAQ6eAdNycDVIg3A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "KNOW A BIT OF EVERYTHING",
+       "couleur": "#b8862b"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MEMORIZE PLAYING CARDS",
+       "couleur": "#7a7a1e"
+      }
+     ]
+    ],
+    "sous": [
+     "13 minutes. Picture each card in a familiar room."
+    ],
+    "video": {
+     "id": "yevxvTbUa4s",
+     "titre": "How to Memorize a Deck of Cards (Fastest Way taught by Memory Champion)",
+     "chaine": "Ron White Memory Expert - Memory Training & Brain Training",
+     "vues": "291K views",
+     "date": "8 years ago",
+     "duree": "12:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nw8c0VMj8E_xfwYPZdw9reBaHZpBbS0D-bfnjVNKnfnQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "CALCULATE THE WEEKDAY",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "sous": [
+     "8 minutes. Try your own birthday."
+    ],
+    "video": {
+     "id": "714LTMNJy5M",
+     "titre": "How to Figure Out the Day of the Week For Any Date Ever",
+     "chaine": "Be Smart",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/vZZ2-IB7QjYxt-VQPzQyMVqxBQZVWaL-hYu1WsZLsMCtqH0ECwhCWfeMmMP-kPiQsNgES2nglA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "SOLVE A CUBE LAYER",
+       "couleur": "#3a7a2a"
+      }
+     ]
+    ],
+    "sous": [
+     "9 minutes. Match the white edge pieces first."
+    ],
+    "video": {
+     "id": "7Q74fw8NlV8",
+     "titre": "Solve the Rubik's Cube (First Layer)",
+     "chaine": "Chris Bandy",
+     "vues": "271K views",
+     "date": "11 years ago",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/JUJXPRfHvXYmpYko4MvbaGAQLDyHzLRDfLCRdRNOYX4oCPfotZDbSyIIaSOxZsj7sr4yCJgblA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     [
+      {
+       "t": "MULTIPLY BY 11 IN YOUR HEAD",
+       "couleur": "#1f5fa8"
+      }
+     ]
+    ],
+    "sous": [
+     "3 minutes. Try 43 times 11."
+    ],
+    "video": {
+     "id": "v4aeupzqvTw",
+     "titre": "How to Quickly Multiply Any Number by 11 I The Great Courses",
+     "chaine": "The Great Courses",
+     "vues": "87K views",
+     "date": "13 years ago",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/7zUePP6zt-caYXu1AUFc-RZOkdf91R1aAbkNZoViKBgr71HP0hq1BHV4-GlG0YrWFUmNHOQf4Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

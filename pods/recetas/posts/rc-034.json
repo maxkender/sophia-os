@@ -1,0 +1,731 @@
+{
+ "id": "rc-034",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+  "vues": 287600,
+  "publie_le": "2025-11-26",
+  "accroche": "40 kilo verirken neler yaptım sende yap"
+ },
+ "titre": {
+  "es": "lo que hice para bajar de peso",
+  "en": "what i did to lose weight",
+  "hu": "amit tettem, hogy lefogyjak",
+  "sr": "šta sam radila da smršam",
+  "it": "cosa ho fatto per dimagrire",
+  "ro": "ce am făcut ca să slăbesc",
+  "pt-BR": "o que eu fiz pra emagrecer"
+ },
+ "legendes": {
+  "es": "seis cambios que me ayudaron 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "six changes that helped me 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #healthyswaps",
+  "hu": "hat változás, ami segített 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "šest promena koje su mi pomogle 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "sei cambiamenti che mi hanno aiutata 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "șase schimbări care m-au ajutat 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "seis mudanças que me ajudaram 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183"
+ },
+ "notes": "Remake de son post à 287,6 k vues (@diyetteyz, 26/11/2025, 6 collages de quatre photos, sa phrase au centre), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent chacune de ses lignes. Sa couverture « 40 kilo verirken neler yaptım sende yap » (un chiffre de perte de poids) devient « lo que hice para bajar de peso, hazlo tú también ». Slide 5 : « ödemlerimi bunlarla yok ettim özellikle bitkisel karışım… » (le pot Form Natura contre l'œdème et le sucre) réécrite sans promesse : « tomaba mucha agua y, cuando me daban ganas de dulce, una cucharadita de mermelada me bastaba » ; les pots et la gourde floutés en doux. Slide 6 : « akşam yemeklerinde karbonhidrat almamaya çalıştım » adouci en « en la cena, algo ligero: proteína y verduras ». Slide Calyra AJOUTÉE à la fin (une assiette d'œufs et de salade de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7577023783366610183/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+   "slide": 1
+  },
+  "images/source/7577023783366610183/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+   "slide": 2
+  },
+  "images/source/7577023783366610183/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+   "slide": 3
+  },
+  "images/source/7577023783366610183/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+   "slide": 4
+  },
+  "images/source/7577023783366610183/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+   "slide": 5
+  },
+  "images/source/7577023783366610183/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+   "slide": 6
+  },
+  "images/banque/huevos-ensalada-plato.jpg": {
+   "source": "banque",
+   "banque": "284b8a5f-11d5-477e-8224-5ae354cde7cd"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7577023783366610183/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      435,
+      802,
+      210,
+      66
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      418,
+      892,
+      242,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      361,
+      975,
+      358,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      387,
+      1059,
+      304,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "lo que",
+    "t2": "hice para",
+    "t3": "bajar de peso,",
+    "t4": "hazlo tú también"
+   },
+   "en": {
+    "t1": "what",
+    "t2": "i did to",
+    "t3": "lose weight,",
+    "t4": "you can too"
+   },
+   "hu": {
+    "t1": "amit",
+    "t2": "tettem,",
+    "t3": "hogy lefogyjak,",
+    "t4": "te is meg tudod csinálni"
+   },
+   "sr": {
+    "t1": "šta",
+    "t2": "sam radila",
+    "t3": "da smršam,",
+    "t4": "možeš i ti"
+   },
+   "it": {
+    "t1": "cosa",
+    "t2": "ho fatto",
+    "t3": "per dimagrire,",
+    "t4": "puoi farcela anche tu"
+   },
+   "ro": {
+    "t1": "ce",
+    "t2": "am făcut",
+    "t3": "ca să slăbesc,",
+    "t4": "poți și tu"
+   },
+   "pt-BR": {
+    "t1": "o que",
+    "t2": "eu fiz",
+    "t3": "pra emagrecer,",
+    "t4": "faz também"
+   }
+  },
+  {
+   "image": "images/source/7577023783366610183/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      870,
+      140,
+      110,
+      90
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      302,
+      893,
+      474,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      300,
+      965,
+      480,
+      67
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "mis desayunos pasaron a tener",
+    "t2": "mucha más proteína"
+   },
+   "en": {
+    "t1": "my breakfasts became",
+    "t2": "much higher in protein"
+   },
+   "hu": {
+    "t1": "a reggelijeimben",
+    "t2": "sokkal több lett a fehérje"
+   },
+   "sr": {
+    "t1": "moji doručci su postali",
+    "t2": "mnogo bogatiji proteinima"
+   },
+   "it": {
+    "t1": "le mie colazioni sono diventate",
+    "t2": "molto più proteiche"
+   },
+   "ro": {
+    "t1": "micul dejun a devenit",
+    "t2": "mult mai bogat în proteine"
+   },
+   "pt-BR": {
+    "t1": "meus cafés da manhã ficaram",
+    "t2": "com muito mais proteína"
+   }
+  },
+  {
+   "image": "images/source/7577023783366610183/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      262,
+      928,
+      555,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "comí ensalada a montones"
+   },
+   "en": {
+    "t1": "i ate loads of salad"
+   },
+   "hu": {
+    "t1": "rengeteg salátát ettem"
+   },
+   "sr": {
+    "t1": "jela sam mnogo salate"
+   },
+   "it": {
+    "t1": "ho mangiato tantissima insalata"
+   },
+   "ro": {
+    "t1": "am mâncat salată din plin"
+   },
+   "pt-BR": {
+    "t1": "comi salada à vontade"
+   }
+  },
+  {
+   "image": "images/source/7577023783366610183/4.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      186,
+      886,
+      715,
+      75
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      267,
+      979,
+      544,
+      65
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "hice la versión sana",
+    "t2": "de todo lo que me gusta"
+   },
+   "en": {
+    "t1": "i made a healthy version",
+    "t2": "of everything i love"
+   },
+   "hu": {
+    "t1": "mindennek, amit szeretek,",
+    "t2": "elkészítettem az egészséges változatát"
+   },
+   "sr": {
+    "t1": "napravila sam zdravu verziju",
+    "t2": "svega što volim"
+   },
+   "it": {
+    "t1": "ho fatto la versione sana",
+    "t2": "di tutto ciò che amo"
+   },
+   "ro": {
+    "t1": "am făcut varianta sănătoasă",
+    "t2": "a tot ce iubesc"
+   },
+   "pt-BR": {
+    "t1": "fiz a versão saudável",
+    "t2": "de tudo que eu amo"
+   }
+  },
+  {
+   "image": "images/source/7577023783366610183/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      40,
+      520,
+      280,
+      280
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      690,
+      690,
+      160,
+      110
+     ],
+     "doux": 14
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      590,
+      1380,
+      240,
+      300
+     ],
+     "doux": 14
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      246,
+      818,
+      593,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      265,
+      891,
+      556,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      239,
+      964,
+      602,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      411,
+      1038,
+      257,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "tomaba mucha agua",
+    "t2": "y cuando me daban",
+    "t3": "ganas de dulce, una cucharadita",
+    "t4": "de mermelada me bastaba"
+   },
+   "en": {
+    "t1": "i drank plenty of water",
+    "t2": "and when i craved",
+    "t3": "something sweet, a teaspoon",
+    "t4": "of jam was enough"
+   },
+   "hu": {
+    "t1": "sok vizet ittam,",
+    "t2": "és ha édességre",
+    "t3": "vágytam, egy kiskanál",
+    "t4": "lekvár elég volt"
+   },
+   "sr": {
+    "t1": "pila sam mnogo vode",
+    "t2": "a kad bi mi se",
+    "t3": "jelo slatko, kašičica",
+    "t4": "džema bila je dovoljna"
+   },
+   "it": {
+    "t1": "bevevo tanta acqua",
+    "t2": "e quando avevo",
+    "t3": "voglia di dolce, un cucchiaino",
+    "t4": "di marmellata bastava"
+   },
+   "ro": {
+    "t1": "beam multă apă",
+    "t2": "și când pofteam",
+    "t3": "la dulce, o linguriță",
+    "t4": "de gem îmi ajungea"
+   },
+   "pt-BR": {
+    "t1": "eu bebia bastante água",
+    "t2": "e quando batia",
+    "t3": "vontade de doce, uma colherinha",
+    "t4": "de geleia bastava"
+   }
+  },
+  {
+   "image": "images/source/7577023783366610183/6.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      282,
+      855,
+      517,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      247,
+      928,
+      588,
+      64
+     ],
+     "taille": 36
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      435,
+      1007,
+      207,
+      64
+     ],
+     "taille": 36
+    }
+   ],
+   "es": {
+    "t1": "en la cena, algo ligero:",
+    "t2": "proteína y",
+    "t3": "verduras"
+   },
+   "en": {
+    "t1": "at dinner, something light:",
+    "t2": "protein and",
+    "t3": "veggies"
+   },
+   "hu": {
+    "t1": "vacsorára valami könnyűt:",
+    "t2": "fehérjét és",
+    "t3": "zöldséget"
+   },
+   "sr": {
+    "t1": "za večeru nešto lagano:",
+    "t2": "proteini i",
+    "t3": "povrće"
+   },
+   "it": {
+    "t1": "a cena qualcosa di leggero:",
+    "t2": "proteine e",
+    "t3": "verdure"
+   },
+   "ro": {
+    "t1": "la cină, ceva ușor:",
+    "t2": "proteine și",
+    "t3": "legume"
+   },
+   "pt-BR": {
+    "t1": "no jantar, algo leve:",
+    "t2": "proteína e",
+    "t3": "legumes"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/huevos-ensalada-plato.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

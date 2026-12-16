@@ -14,7 +14,8 @@
     "sr": "šta godine anksioznosti rade tvom telu",
     "it": "cosa fanno al tuo corpo anni di ansia",
     "pt-BR": "o que anos de ansiedade fazem com o seu corpo",
-    "ro": "ce le fac anii de anxietate corpului tău"
+    "ro": "ce le fac anii de anxietate corpului tău",
+    "tr": "yıllarca süren kaygının vücuduna yaptıkları"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #anxiete #pourtoi",
@@ -23,7 +24,8 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #anksioznost #fyp",
     "it": "forza <3\n\n#salutementale #ansia #perte",
     "pt-BR": "força <3\n\n#saudemental #ansiedade #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #anxietate #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #kaygı #keşfet"
   },
   "musique": {
     "titre": "original sound - 🌀",
@@ -123,6 +125,10 @@
       "ro": {
         "t": "ce le fac anii de anxietate corpului tău",
         "s": "de la o fată care\ntrăiește cu ea\nde mult timp"
+      },
+      "tr": {
+        "t": "yıllarca süren kaygının vücuduna yaptıkları",
+        "s": "uzun zamandır\nbununla yaşayan\nbir kızdan"
       }
     },
     {
@@ -167,6 +173,10 @@
       "ro": {
         "t": "1.umerii care nu se relaxează niciodată",
         "c": "mușchii tăi sunt în alertă de atâta timp încât _au uitat cum să se relaxeze_."
+      },
+      "tr": {
+        "t": "1.hiç gevşemeyen omuzlar",
+        "c": "kasların o kadar uzun zamandır alarmda ki _nasıl gevşeyeceklerini unutmuşlar_."
       }
     },
     {
@@ -211,6 +221,10 @@
       "ro": {
         "t": "2.stomacul strâns fără motiv",
         "c": "greață dimineața, balonare, nevoie urgentă înainte să ieși: _stomacul tău se stresează înaintea ta_."
+      },
+      "tr": {
+        "t": "2.sebepsiz yere düğümlenen mide",
+        "c": "sabah bulantıları, şişkinlik, çıkmadan önce ani tuvalet ihtiyacı: _miden senden önce stres yapıyor_."
       }
     },
     {
@@ -255,6 +269,10 @@
       "ro": {
         "t": "3.pielea ciupită,\nunghiile roase",
         "c": "nu e un obicei prost, e _corpul tău care încearcă să se calmeze_."
+      },
+      "tr": {
+        "t": "3.yolunan deri,\nyenen tırnaklar",
+        "c": "bu kötü bir alışkanlık değil, _vücudunun sakinleşmeye çalışması_."
       }
     },
     {
@@ -299,6 +317,10 @@
       "ro": {
         "t": "4.maxilarul încleștat\nla trezire",
         "c": "scrâșnești din dinți fără să știi, și se termină _cu o durere de cap_."
+      },
+      "tr": {
+        "t": "4.uyanınca\nkenetlenmiş çene",
+        "c": "farkında olmadan dişlerini sıkıyorsun ve sonu _baş ağrısıyla_ bitiyor."
       }
     },
     {
@@ -349,6 +371,10 @@
       "ro": {
         "t": "5.gândurile\nneliniștitoare non-stop",
         "c": "chiar și când totul e bine, mintea ta găsește _un nou motiv de îngrijorare_.\n\neu, ca să mă descarc, folosesc _aplicația Artura_: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat."
+      },
+      "tr": {
+        "t": "5.7/24 endişeli düşünceler",
+        "c": "her şey yolundayken bile kafan _endişelenmek için yeni bir sebep_ buluyor.\n\nben rahatlamak için _Artura uygulamasını_ kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende\nişe yaradı."
       }
     },
     {
@@ -393,6 +419,10 @@
       "ro": {
         "t": "6.să te simți mai bătrână decât ești",
         "c": "oboseală, dureri musculare, ceață în minte: corpul tău _nu are niciodată timp să-și revină_."
+      },
+      "tr": {
+        "t": "6.kendini yaşından\nyaşlı hissetmek",
+        "c": "yorgunluk, kas ağrıları, zihin bulanıklığı: vücudun _toparlanmaya hiç vakit bulamıyor_."
       }
     },
     {
@@ -437,6 +467,9 @@
       },
       "ro": {
         "c": "corpul tău nu exagerează, doar\na ținut totul în el prea mult timp.\nsalvează și dă follow <3"
+      },
+      "tr": {
+        "c": "vücudun abartmıyor, sadece\nher şeyi çok uzun süre içinde tuttu.\nkaydet ve takip et <3"
       }
     }
   ]

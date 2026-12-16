@@ -5,13 +5,45 @@
   "en": "Iceberg of renaissance soul hobbies",
   "it": "Iceberg degli hobby da spirito rinascimentale",
   "tr": "Rönesans ruhlu hobiler buzdağı",
-  "hu": "A reneszánsz lelkek hobbijainak jéghegye"
+  "hu": "A reneszánsz lelkek hobbijainak jéghegye",
+  "bg": "Айсбергът на ренесансовите хобита",
+  "cs": "Ledovec koníčků renesanční duše",
+  "de": "Eisberg der Renaissance-Hobbys",
+  "el": "Το παγόβουνο της αναγεννησιακής ψυχής",
+  "es-419": "Iceberg de hobbies de alma renacentista",
+  "fi": "Renessanssisielun harrastusten jäävuori",
+  "fr": "L'iceberg des hobbies d'âme de la Renaissance",
+  "hr": "Santa leda hobija renesansne duše",
+  "lt": "Renesanso sielos pomėgių ledkalnis",
+  "lv": "Renesanses dvēseles hobiju aisbergs",
+  "nl": "IJsberg van renaissance-ziel hobby's",
+  "pl": "Góra lodowa hobby duszy renesansu",
+  "pt-BR": "Iceberg de hobbies de alma renascentista",
+  "sk": "Ľadovec koníčkov renesančnej duše",
+  "sr": "Santa leda hobija renesansne duše",
+  "sv": "Isberget av renässanssjälens hobbyer"
  },
  "legendes": {
   "en": "#iceberg #hobbies #renaissance #lockedin #selfimprovement",
   "it": "#iceberg #hobby #curiosità #cultura",
   "tr": "#buzdağı #hobi #kendinigeliştir #bilgi",
-  "hu": "#jéghegy #hobbi #önfejlesztés #érdekességek"
+  "hu": "#jéghegy #hobbi #önfejlesztés #érdekességek",
+  "bg": "#айсберг #хобита #ренесанс #развитие",
+  "cs": "#ledovec #koníčky #renesance #seberozvoj",
+  "de": "#eisberg #hobbys #renaissance #selbstverbesserung",
+  "el": "#παγόβουνο #χόμπι #αναγέννηση #αυτοβελτίωση",
+  "es-419": "#iceberg #hobbies #renacimiento #superación",
+  "fi": "#jäävuori #harrastukset #renessanssi #itsensäkehittäminen",
+  "fr": "#iceberg #loisirs #renaissance #lockedin",
+  "hr": "#santaleda #hobiji #renesansa #samorazvoj",
+  "lt": "#ledkalnis #pomėgiai #renesansas #saviugda",
+  "lv": "#aisbergs #hobiji #renesanse #pašattīstība",
+  "nl": "#ijsberg #hobbys #renaissance #zelfontwikkeling",
+  "pl": "#góralodowa #hobby #renesans #rozwój",
+  "pt-BR": "#iceberg #hobbies #renascimento #autodesenvolvimento",
+  "sk": "#ľadovec #koníčky #renesancia #sebarozvoj",
+  "sr": "#santaleda #hobiji #renesansa #samorazvoj",
+  "sv": "#isberg #hobbyer #renässans #självutveckling"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -40,6 +72,86 @@
     "haut": "A reneszánsz lelkek",
     "bas": "hobbijainak jéghegye",
     "variante": 6
+   },
+   "bg": {
+    "haut": "Айсбергът на",
+    "bas": "ренесансовите хобита",
+    "variante": 0
+   },
+   "cs": {
+    "haut": "Ledovec koníčků",
+    "bas": "renesanční duše",
+    "variante": 1
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "Renaissance-Hobbys",
+    "variante": 2
+   },
+   "el": {
+    "haut": "Το παγόβουνο",
+    "bas": "της αναγεννησιακής ψυχής",
+    "variante": 3
+   },
+   "es-419": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de alma renacentista",
+    "variante": 0
+   },
+   "fi": {
+    "haut": "Renessanssisielun",
+    "bas": "harrastusten jäävuori",
+    "variante": 1
+   },
+   "fr": {
+    "haut": "L'iceberg des hobbies",
+    "bas": "d'âme de la Renaissance",
+    "variante": 2
+   },
+   "hr": {
+    "haut": "Santa leda hobija",
+    "bas": "renesansne duše",
+    "variante": 3
+   },
+   "lt": {
+    "haut": "Renesanso sielos",
+    "bas": "pomėgių ledkalnis",
+    "variante": 0
+   },
+   "lv": {
+    "haut": "Renesanses dvēseles",
+    "bas": "hobiju aisbergs",
+    "variante": 1
+   },
+   "nl": {
+    "haut": "IJsberg van",
+    "bas": "renaissance-ziel hobby's",
+    "variante": 2
+   },
+   "pl": {
+    "haut": "Góra lodowa hobby",
+    "bas": "duszy renesansu",
+    "variante": 3
+   },
+   "pt-BR": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de alma renascentista",
+    "variante": 0
+   },
+   "sk": {
+    "haut": "Ľadovec koníčkov",
+    "bas": "renesančnej duše",
+    "variante": 1
+   },
+   "sr": {
+    "haut": "Santa leda hobija",
+    "bas": "renesansne duše",
+    "variante": 2
+   },
+   "sv": {
+    "haut": "Isberget av",
+    "bas": "renässanssjälens hobbyer",
+    "variante": 3
    }
   },
   {
@@ -360,6 +472,1270 @@
      ]
     ],
     "question": "nem értesz egyet?"
+   },
+   "bg": {
+    "etages": [
+     [
+      {
+       "t": "лентова фотография",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "китара",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "кръстословици",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "дневник",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia всеки ден",
+       "image": "sophia"
+      },
+      {
+       "t": "пъзели",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "наблюдение на птици",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "дегустация на чай",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "флейта",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "цигулка",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "бонсай",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "навигация по звезди",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "четене на руни",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "лов на метеорити",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "модели на кораби",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "по малко от всичко",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "не си съгласен?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "film. fotografie",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "kytara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "křížovky",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "deník",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia každý den",
+       "image": "sophia"
+      },
+      {
+       "t": "puzzle",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "pozorování ptáků",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "ochutnávání čaje",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flétna",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "housle",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsaje",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navigace podle hvězd",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "čtení run",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "hledání meteoritů",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "modely lodí",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "trochu od všeho",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "analoge fotos",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitarre",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "kreuzworträtsel",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "tagebuch",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia jeden tag",
+       "image": "sophia"
+      },
+      {
+       "t": "puzzles",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "vögel beobachten",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "tee verkosten",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flöte",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "geige",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "sternnavigation",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "runen lesen",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteoriten suchen",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "schiffsmodelle",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "von allem etwas",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nicht einverstanden?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "φιλμ",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "κιθάρα",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "σταυρόλεξα",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "ημερολόγιο",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia κάθε μέρα",
+       "image": "sophia"
+      },
+      {
+       "t": "παζλ",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "παρατήρηση πουλιών",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "γευσιγνωσία τσαγιού",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "φλάουτο",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "βιολί",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "μπονσάι",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "πλοήγηση με αστέρια",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "ρούνοι",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "κυνήγι μετεωριτών",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "μακέτες πλοίων",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "λίγο απ' όλα",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "foto analógica",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "guitarra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "crucigramas",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "escribir un diario",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia a diario",
+       "image": "sophia"
+      },
+      {
+       "t": "rompecabezas",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "observar aves",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "catar té",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauta",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violín",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsái",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navegación estelar",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "leer runas",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "cazar meteoritos",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "barcos a escala",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "un poco de todo",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "¿no estás de acuerdo?"
+   },
+   "fi": {
+    "etages": [
+     [
+      {
+       "t": "filmikuvaus",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "kitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "ristikot",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "päiväkirja",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia joka päivä",
+       "image": "sophia"
+      },
+      {
+       "t": "palapelit",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "lintubongaus",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "teen maistelu",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "huilu",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "viulu",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "tähtinavigointi",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "riimujen luku",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteoriittijahti",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "laivamallit",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "vähän kaikkea",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "eri mieltä?"
+   },
+   "fr": {
+    "etages": [
+     [
+      {
+       "t": "photo argentique",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "guitare",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "mots croisés",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "journal intime",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia chaque jour",
+       "image": "sophia"
+      },
+      {
+       "t": "puzzles",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "observer les oiseaux",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "déguster du thé",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flûte",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violon",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsaï",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navigation aux étoiles",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "lire les runes",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "chasser les météorites",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "maquettes de bateaux",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "un peu de tout",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "pas d'accord ?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "analogna fotografija",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "križaljke",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dnevnik",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "slagalice",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "promatranje ptica",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "kušanje čaja",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauta",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violina",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "zvjezdana navigacija",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "čitanje runa",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "lov na meteorite",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "modeli brodova",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "malo svega",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "lt": {
+    "etages": [
+     [
+      {
+       "t": "juostinė fotografija",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "kryžiažodžiai",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dienoraštis",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia kasdien",
+       "image": "sophia"
+      },
+      {
+       "t": "dėlionės",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "paukščių stebėjimas",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "arbatos degustacija",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "fleita",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "smuikas",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "žvaigždžių navigacija",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "runų skaitymas",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteoritų paieška",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "laivų modeliai",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "visko po truputį",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nesutinki?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "filmu foto",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "ģitāra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "krustvārdu mīklas",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dienasgrāmata",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia katru dienu",
+       "image": "sophia"
+      },
+      {
+       "t": "puzles",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "putnu vērošana",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "tējas degustācija",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauta",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "vijole",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "zvaigžņu navigācija",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "rūnu lasīšana",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteorītu medības",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "kuģu modeļi",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "visu pa druskai",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "nl": {
+    "etages": [
+     [
+      {
+       "t": "analoge fotografie",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitaar",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "kruiswoordpuzzels",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dagboek",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia elke dag",
+       "image": "sophia"
+      },
+      {
+       "t": "legpuzzels",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "vogels kijken",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "thee proeven",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "fluit",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "viool",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navigeren op sterren",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "runen lezen",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteorieten zoeken",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "scheepsmodellen",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "van alles wat",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "niet mee eens?"
+   },
+   "pl": {
+    "etages": [
+     [
+      {
+       "t": "fotografia analogowa",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "krzyżówki",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dziennik",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia codziennie",
+       "image": "sophia"
+      },
+      {
+       "t": "puzzle",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "obserwacja ptaków",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "degustacja herbaty",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flet",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "skrzypce",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "nawigacja po gwiazdach",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "czytanie run",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "szukanie meteorytów",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "modele statków",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "wszystkiego po trochu",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nie zgadzasz się?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "foto analógica",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "violão",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "palavras cruzadas",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "diário",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "quebra-cabeça",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "observar pássaros",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "degustar chá",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauta",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violino",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navegação estelar",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "ler runas",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "caçar meteoritos",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "navios em miniatura",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "um pouco de tudo",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "film. fotografia",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "krížovky",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "denník",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia každý deň",
+       "image": "sophia"
+      },
+      {
+       "t": "puzzle",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "pozorovanie vtákov",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "ochutnávanie čaju",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauta",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "husle",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsaje",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navigácia podľa hviezd",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "čítanie rún",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "hľadanie meteoritov",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "modely lodí",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "trochu od všetkého",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "analogna fotografija",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "ukrštenice",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dnevnik",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "slagalice",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "posmatranje ptica",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "degustacija čaja",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauta",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violina",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "zvezdana navigacija",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "čitanje runa",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "lov na meteorite",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "modeli brodova",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "pomalo od svega",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "sv": {
+    "etages": [
+     [
+      {
+       "t": "analog foto",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitarr",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "korsord",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "dagbok",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia varje dag",
+       "image": "sophia"
+      },
+      {
+       "t": "pussel",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "fågelskådning",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "teprovning",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flöjt",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "fiol",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "stjärnnavigering",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "läsa runor",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteoritjakt",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "skeppsmodeller",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "lite av allt",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "håller inte med?"
    }
   }
  ],

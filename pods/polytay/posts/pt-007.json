@@ -18,7 +18,8 @@
   "de": "was in deine woche gehört, damit du immer etwas neues zu erzählen hast",
   "sk": "čo pridať do týždňa, aby si mala vždy o čom rozprávať",
   "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om",
-  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned"
+  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned",
+  "sr": "stvari koje treba da ubaciš u nedelju da uvek imaš nešto novo da ispričaš"
  },
  "legendes": {
   "en": "one small thing a day and you're never stuck for something to say. save the week <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
@@ -32,7 +33,8 @@
   "de": "eine kleine sache am tag und dir gehen nie die themen aus. speicher dir die woche <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
   "sk": "jedna malá vec denne a nikdy ti nedôjdu témy. ulož si týždeň <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
   "sv": "en liten sak om dagen och du står aldrig utan samtalsämne. spara veckan <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
-  "hu": "minden nap egy apró dolog, és soha nem akadsz el, ha beszélni kell. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl"
+  "hu": "minden nap egy apró dolog, és soha nem akadsz el, ha beszélni kell. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl",
+  "sr": "jedna mala stvar dnevno i nikad ne ostaješ bez reči. sačuvaj nedelju <3 #girlblogger #licnirazvoj #ucenje #studytok #thatgirl"
  },
  "musique": {
   "titre": "original sound",
@@ -110,6 +112,9 @@
    },
    "hu": {
     "titre": "dolgok, amiket a\nhetedbe tehetsz,\nhogy mindig legyen\nmiről beszélned"
+   },
+   "sr": {
+    "titre": "stvari koje treba da\nubaciš u nedelju da\nuvek imaš nešto\nnovo da ispričaš"
    }
   },
   {
@@ -206,6 +211,13 @@
     "paragraphes": [
      "Nézz utána egy festménynek és a történetének. monet majdnem harminc éven át újra és újra lefestette a tavirózsáit, a saját kertjében.",
      "Ez a legkönnyebb téma egy vacsoránál, és mindenkinek van róla véleménye"
+    ]
+   },
+   "sr": {
+    "titre": "1. ponedeljak: jedna slika",
+    "paragraphes": [
+     "Potraži jednu sliku i njenu priču. mone je skoro trideset godina iznova slikao svoje lokvanje, u sopstvenoj bašti.",
+     "To je najlakša tema za večeru, i svako ima mišljenje"
     ]
    }
   },
@@ -304,6 +316,13 @@
      "Válassz egy szót, amit sosem használnál, például a petrichort, az eső illatát a száraz földön. nézz utána, honnan ered.",
      "Mondd ki egyszer azon a héten. mindig megkérdezik, és máris van egy történeted"
     ]
+   },
+   "sr": {
+    "titre": "2. utorak: jedna nova reč",
+    "paragraphes": [
+     "Izaberi reč koju nikad ne bi upotrebila, kao petrikor, miris kiše na suvoj zemlji. saznaj odakle dolazi.",
+     "Izgovori je jednom te nedelje. ljudi uvek pitaju, i eto ti priče"
+    ]
    }
   },
   {
@@ -396,6 +415,13 @@
     "paragraphes": [
      "Aznap este görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól, a végén egy kis kvízzel.",
      "Csütörtök reggel mindig tudok valamit, amit kedden még nem"
+    ]
+   },
+   "sr": {
+    "titre": "3. sreda: jedna lekcija",
+    "paragraphes": [
+     "Te večeri uradim jednu kratku lekciju na Sophiji umesto skrolovanja. istorija, filozofija ili nauka, koju pišu pravi profesori, sa malim kvizom posle.",
+     "U četvrtak ujutru uvek znam nešto što u utorak nisam znala"
     ]
    }
   },
@@ -494,6 +520,13 @@
      "Főzz meg egy ételt, és olvass utána, honnan származik. azt mondják, a carbonara rómában született, közvetlenül a háború után.",
      "Az ételek történetei a legjobb beszélgetésindítók, és még vacsora is lesz belőle"
     ]
+   },
+   "sr": {
+    "titre": "4. četvrtak: recept sa pričom",
+    "paragraphes": [
+     "Skuvaj jedno jelo i pročitaj odakle dolazi. kažu da je karbonara nastala u rimu odmah posle rata.",
+     "Priče o hrani su najbolji početak razgovora, a dobiješ i večeru"
+    ]
    }
   },
   {
@@ -591,6 +624,13 @@
      "Kérdezz meg valakit olyasmiről, amit még sosem kérdeztél tőle. mi akart lenni tízévesen, vagy mi volt a legjobb, amit idén olvasott.",
      "Megtudsz valami újat, és úgy megy el, hogy lenyűgözőnek tart"
     ]
+   },
+   "sr": {
+    "titre": "5. petak: jedno pravo pitanje",
+    "paragraphes": [
+     "Postavi nekome pitanje koje mu nikad nisi postavila. šta je hteo da bude sa deset godina, ili najbolju stvar koju je pročitao ove godine.",
+     "Naučiš nešto novo, a on ode iz razgovora misleći da si fascinantna"
+    ]
    }
   },
   {
@@ -660,6 +700,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

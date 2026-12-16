@@ -1,0 +1,550 @@
+{
+ "id": "at-067",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7706924154473270561",
+  "vues": 19800,
+  "publie_le": "2026-11-11",
+  "accroche": "la fille qui court à 6h / version débutante"
+ },
+ "titre": {
+  "en": "the 6am running girl (beginner version)",
+  "fr": "la fille qui court à 6h (version débutante)",
+  "de": "das 6-uhr-läufermädchen (anfängerversion)",
+  "it": "la ragazza che corre alle 6 (versione principiante)",
+  "es-419": "la chica que corre a las 6 (versión principiante)",
+  "hu": "a lány, aki 6-kor fut (kezdő verzió)",
+  "ro": "fata care aleargă la 6 (varianta de începător)",
+  "tr": "sabah 6’da koşan kız (yeni başlayan versiyonu)",
+  "el": "το κορίτσι που τρέχει στις 6 (για αρχάριες)"
+ },
+ "legendes": {
+  "en": "#morningrun #running #6amrunner #beginnerrunner #runnergirl",
+  "fr": "#morningrun #running #courseapied #beginnerrunner #runnergirl",
+  "de": "#morgenlauf #running #laufen #girlswhorun #lauftipps",
+  "it": "#corsamattutina #running #corsa #girlswhorun #principiante",
+  "es-419": "#correrdemañana #running #correr #girlswhorun #principiante",
+  "hu": "#reggelifutás #running #futás #girlswhorun #kezdőfutó",
+  "ro": "#alergaredimineata #running #alergare #girlswhorun #incepator",
+  "tr": "#sabahkoşusu #running #koşu #girlswhorun #yenibaşlayan",
+  "el": "#πρωινότρέξιμο #running #τρέξιμο #girlswhorun #αρχάριοι"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « la fille qui court à 6h, version débutante » (@hannah.run5, 19,8 k, 11/11), 2e de la liste du 16/12, slides relevées avec Apify. Ses trois routines horodatées (réveil, eau citronnée, run-marche 20 min, étirements, douche, petit-déj protéiné, départ au boulot) refaites en do & don'ts de leur tube, un moment par slide ; sa page Pacewell retirée, aucune marque (les siennes : Garmin, Good Culture, Hoka, Adidas). Proche de at-048 (« 6am runs », un autre de ses posts) : refait quand même (règle du 14/12), avec d'autres moments et d'autres conseils. Carte Calyra au milieu des « Do » du petit-déj (slide 4), à côté de son cottage cheese ; « avant le boulot » ferme le post. Pas d'angle de placement (relevé du 16/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-matin.png",
+   "en": {
+    "titre": "the 6am running girl\n(beginner version)"
+   },
+   "fr": {
+    "titre": "la fille qui court à 6h\n(version débutante)"
+   },
+   "de": {
+    "titre": "das 6-uhr-läufermädchen\n(anfängerversion)"
+   },
+   "it": {
+    "titre": "la ragazza che corre alle 6\n(versione principiante)"
+   },
+   "es-419": {
+    "titre": "la chica que corre a las 6\n(versión principiante)"
+   },
+   "hu": {
+    "titre": "a lány, aki 6-kor fut\n(kezdő verzió)"
+   },
+   "ro": {
+    "titre": "fata care aleargă la 6\n(varianta de începător)"
+   },
+   "tr": {
+    "titre": "sabah 6’da koşan kız\n(yeni başlayan versiyonu)"
+   },
+   "el": {
+    "titre": "το κορίτσι που τρέχει στις 6\n(για αρχάριες)"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/reveil.png",
+    "images/objets/verre-eau.png",
+    "images/objets/banane.png"
+   ],
+   "dont": [
+    "images/objets/telephone.png",
+    "images/objets/masque.png"
+   ],
+   "en": {
+    "titre": "6:00 wake-up",
+    "do": [
+     "alarm away\nfrom the bed",
+     "a big glass\nof water",
+     "half a\nbanana"
+    ],
+    "dont": [
+     "scrolling\nin bed",
+     "snooze after\nsnooze"
+    ]
+   },
+   "fr": {
+    "titre": "6h00 : réveil",
+    "do": [
+     "réveil loin\ndu lit",
+     "un grand\nverre d’eau",
+     "une demi-\nbanane"
+    ],
+    "dont": [
+     "scroller\nau lit",
+     "snooze sur\nsnooze"
+    ]
+   },
+   "de": {
+    "titre": "6:00 aufstehen",
+    "do": [
+     "wecker weg\nvom bett",
+     "ein großes\nglas wasser",
+     "eine halbe\nbanane"
+    ],
+    "dont": [
+     "im bett\nscrollen",
+     "snooze nach\nsnooze"
+    ]
+   },
+   "it": {
+    "titre": "6:00 sveglia",
+    "do": [
+     "sveglia via\ndal letto",
+     "tanta acqua\nal risveglio",
+     "mezza\nbanana"
+    ],
+    "dont": [
+     "scrollare\nnel letto",
+     "snooze dopo\nsnooze"
+    ]
+   },
+   "es-419": {
+    "titre": "6:00 despertar",
+    "do": [
+     "alarma lejos\nde la cama",
+     "un vaso\ngrande de agua",
+     "medio\nplátano"
+    ],
+    "dont": [
+     "scrollear\nen la cama",
+     "snooze tras\nsnooze"
+    ]
+   },
+   "hu": {
+    "titre": "6:00 ébresztő",
+    "do": [
+     "ébresztő\nmessze",
+     "egy nagy\npohár víz",
+     "fél\nbanán"
+    ],
+    "dont": [
+     "görgetés\naz ágyban",
+     "szundi\nszundi után"
+    ]
+   },
+   "ro": {
+    "titre": "6:00 trezirea",
+    "do": [
+     "alarma departe\nde pat",
+     "un pahar\nmare de apă",
+     "o jumătate\nde banană"
+    ],
+    "dont": [
+     "scroll\nîn pat",
+     "amânare după\namânare"
+    ]
+   },
+   "tr": {
+    "titre": "06:00 uyanış",
+    "do": [
+     "alarm\nyataktan uzak",
+     "büyük bir\nbardak su",
+     "yarım\nmuz"
+    ],
+    "dont": [
+     "yatakta\nkaydırmak",
+     "ertele\nüstüne ertele"
+    ]
+   },
+   "el": {
+    "titre": "6:00 ξύπνημα",
+    "do": [
+     "ξυπνητήρι\nμακριά",
+     "ένα μεγάλο\nποτήρι νερό",
+     "μισή\nμπανάνα"
+    ],
+    "dont": [
+     "σκρολάρισμα\nστο κρεβάτι",
+     "αναβολή\nστην αναβολή"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/legging.png",
+    "images/objets/tortue.png",
+    "images/objets/maillot.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/tshirt-coton.png"
+   ],
+   "en": {
+    "titre": "the run",
+    "do": [
+     "kit on in\n5 minutes",
+     "20 min of\nrun-walk",
+     "a run club\nonce a week"
+    ],
+    "dont": [
+     "chasing\na time",
+     "cotton that\nstays wet"
+    ]
+   },
+   "fr": {
+    "titre": "la sortie",
+    "do": [
+     "en tenue en\n5 minutes",
+     "20 min\ncourse-marche",
+     "un run club\nune fois"
+    ],
+    "dont": [
+     "courir après\nun chrono",
+     "du coton\ntrempé"
+    ]
+   },
+   "de": {
+    "titre": "der lauf",
+    "do": [
+     "in 5 min\nangezogen",
+     "20 min\nlaufen-gehen",
+     "wöchentlich\nlauftreff"
+    ],
+    "dont": [
+     "einer zeit\nhinterherjagen",
+     "nasse\nbaumwolle"
+    ]
+   },
+   "it": {
+    "titre": "la corsa",
+    "do": [
+     "pronta in\n5 minuti",
+     "20 min corsa\ne camminata",
+     "un run club\na settimana"
+    ],
+    "dont": [
+     "inseguire\nun tempo",
+     "cotone che\nresta bagnato"
+    ]
+   },
+   "es-419": {
+    "titre": "la salida",
+    "do": [
+     "lista en\n5 minutos",
+     "20 min\ntrote-caminata",
+     "un run club\na la semana"
+    ],
+    "dont": [
+     "perseguir\nun tiempo",
+     "algodón que\nqueda mojado"
+    ]
+   },
+   "hu": {
+    "titre": "a futás",
+    "do": [
+     "5 perc alatt\nfelöltözve",
+     "20 perc\nfutás-séta",
+     "hetente\nfutóklub"
+    ],
+    "dont": [
+     "időt\nhajszolni",
+     "vizes\npamut"
+    ]
+   },
+   "ro": {
+    "titre": "alergarea",
+    "do": [
+     "gata în\n5 minute",
+     "20 min\nalergat-mers",
+     "un club\nsăptămânal"
+    ],
+    "dont": [
+     "să alergi\ndupă timp",
+     "bumbac\nude"
+    ]
+   },
+   "tr": {
+    "titre": "koşu",
+    "do": [
+     "5 dakikada\nhazır",
+     "20 dk\nkoş-yürü",
+     "haftada bir\nkoşu kulübü"
+    ],
+    "dont": [
+     "süre\nkovalamak",
+     "ıslak kalan\npamuk"
+    ]
+   },
+   "el": {
+    "titre": "το τρέξιμο",
+    "do": [
+     "έτοιμη σε\n5 λεπτά",
+     "20 λεπτά\nτρέξε-περπάτα",
+     "run club\nμια φορά"
+    ],
+    "dont": [
+     "κυνήγι\nχρόνου",
+     "βαμβάκι που\nμένει βρεγμένο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/yaourt.png",
+    "calyra",
+    "images/objets/fruits-rouges.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/bonbons.png"
+   ],
+   "en": {
+    "titre": "breakfast",
+    "do": [
+     "cottage cheese\nor yogurt",
+     "your macros in\nthe calyra app",
+     "fruit on\ntop"
+    ],
+    "dont": [
+     "skipping\nbreakfast",
+     "sugar on\nthe go"
+    ]
+   },
+   "fr": {
+    "titre": "le petit-déj",
+    "do": [
+     "cottage\nou yaourt",
+     "tes macros via\nl’appli calyra",
+     "des fruits\npar-dessus"
+    ],
+    "dont": [
+     "sauter le\npetit-déj",
+     "du sucre\nsur le pouce"
+    ]
+   },
+   "de": {
+    "titre": "das frühstück",
+    "do": [
+     "hüttenkäse\noder joghurt",
+     "makros in der\ncalyra-app",
+     "obst\ndazu"
+    ],
+    "dont": [
+     "frühstück\nauslassen",
+     "zucker\nunterwegs"
+    ]
+   },
+   "it": {
+    "titre": "la colazione",
+    "do": [
+     "ricotta\no yogurt",
+     "i tuoi macro\nnell’app calyra",
+     "frutta\nsopra"
+    ],
+    "dont": [
+     "saltare la\ncolazione",
+     "zuccheri\nal volo"
+    ]
+   },
+   "es-419": {
+    "titre": "el desayuno",
+    "do": [
+     "cottage\no yogur",
+     "tus macros en\nla app calyra",
+     "fruta\nencima"
+    ],
+    "dont": [
+     "saltarte el\ndesayuno",
+     "azúcar\nal paso"
+    ]
+   },
+   "hu": {
+    "titre": "a reggeli",
+    "do": [
+     "túró vagy\njoghurt",
+     "makrók a\ncalyra\nalkalmazásban",
+     "gyümölcs\na tetejére"
+    ],
+    "dont": [
+     "kihagyni\na reggelit",
+     "cukor\nmenet közben"
+    ]
+   },
+   "ro": {
+    "titre": "micul dejun",
+    "do": [
+     "brânză de vaci\nsau iaurt",
+     "macro-urile în\naplicația\ncalyra",
+     "fructe\ndeasupra"
+    ],
+    "dont": [
+     "fără\nmic dejun",
+     "zahăr\nîn grabă"
+    ]
+   },
+   "tr": {
+    "titre": "kahvaltı",
+    "do": [
+     "lor peyniri\nya da yoğurt",
+     "makrolar\ncalyra\nuygulamasında",
+     "üstüne\nmeyve"
+    ],
+    "dont": [
+     "kahvaltıyı\natlamak",
+     "ayaküstü\nşeker"
+    ]
+   },
+   "el": {
+    "titre": "το πρωινό",
+    "do": [
+     "cottage ή\nγιαούρτι",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "φρούτα\nαπό πάνω"
+    ],
+    "dont": [
+     "να μην\nτρως πρωινό",
+     "ζάχαρη\nστο πόδι"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tapis-yoga.png",
+    "images/objets/serviette.png",
+    "images/objets/sac-sport.png"
+   ],
+   "dont": [
+    "images/objets/montre.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "before work",
+    "do": [
+     "10 min of\nstretching",
+     "a quick\nshower",
+     "bag ready\nthe day before"
+    ],
+    "dont": [
+     "rushing out\nthe door",
+     "late\nnights"
+    ]
+   },
+   "fr": {
+    "titre": "avant le boulot",
+    "do": [
+     "10 min\nd’étirements",
+     "une douche\nrapide",
+     "sac prêt\nla veille"
+    ],
+    "dont": [
+     "partir en\ncourant",
+     "les soirées\ntardives"
+    ]
+   },
+   "de": {
+    "titre": "vor der arbeit",
+    "do": [
+     "10 min\ndehnen",
+     "schnell\nduschen",
+     "tasche am\nabend gepackt"
+    ],
+    "dont": [
+     "aus der tür\nhetzen",
+     "späte\nabende"
+    ]
+   },
+   "it": {
+    "titre": "prima del lavoro",
+    "do": [
+     "10 min di\nstretching",
+     "una doccia\nveloce",
+     "borsa pronta\nla sera prima"
+    ],
+    "dont": [
+     "uscire di\ncorsa",
+     "serate\nlunghe"
+    ]
+   },
+   "es-419": {
+    "titre": "antes del trabajo",
+    "do": [
+     "10 min de\nestiramiento",
+     "una ducha\nrápida",
+     "bolsa lista\nla noche antes"
+    ],
+    "dont": [
+     "salir\ncorriendo",
+     "noches\nlargas"
+    ]
+   },
+   "hu": {
+    "titre": "munka előtt",
+    "do": [
+     "10 perc\nnyújtás",
+     "egy gyors\nzuhany",
+     "táska előző\neste bepakolva"
+    ],
+    "dont": [
+     "rohanni\nki az ajtón",
+     "késő\nesték"
+    ]
+   },
+   "ro": {
+    "titre": "înainte de job",
+    "do": [
+     "10 min de\nstretching",
+     "un duș\nrapid",
+     "geanta gata\nde aseară"
+    ],
+    "dont": [
+     "să pleci\nîn grabă",
+     "nopți\ntârzii"
+    ]
+   },
+   "tr": {
+    "titre": "işten önce",
+    "do": [
+     "10 dk\nesneme",
+     "hızlı bir\nduş",
+     "çanta önceki\nakşamdan hazır"
+    ],
+    "dont": [
+     "kapıdan\nkoşarak çıkmak",
+     "geç\ngeceler"
+    ]
+   },
+   "el": {
+    "titre": "πριν τη δουλειά",
+    "do": [
+     "10 λεπτά\nδιατάσεις",
+     "ένα γρήγορο\nντους",
+     "τσάντα έτοιμη\nαπό το βράδυ"
+    ],
+    "dont": [
+     "να φεύγεις\nτρέχοντας",
+     "αργά\nβράδια"
+    ]
+   }
+  }
+ ]
+}

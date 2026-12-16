@@ -30,7 +30,17 @@
     "sr": "Slatke poruke pre nego što zaspi.",
     "pt-BR": "Mensagens fofas pra mandar antes dela dormir.",
     "sk": "Milé správy, ktoré jej pošleš pred spaním.",
-    "es": "Mensajes lindos para mandarle antes de dormir."
+    "es": "Mensajes lindos para mandarle antes de dormir.",
+    "de": "Süße Nachrichten für sie vor dem Schlafen.",
+    "cs": "Roztomilé zprávy, které jí pošleš před spaním.",
+    "lv": "Mīļas ziņas, ko nosūtīt viņai pirms miega.",
+    "pl": "Słodkie wiadomości dla niej przed snem.",
+    "hr": "Slatke poruke za nju prije spavanja.",
+    "lt": "Malonios žinutės jai prieš miegą.",
+    "fr": "Des messages mignons à lui envoyer avant de dormir.",
+    "fi": "Söpöjä viestejä hänelle ennen nukkumaanmenoa.",
+    "bg": "Мили съобщения, които да изпратиш преди да заспи.",
+    "sv": "Söta sms att skicka henne innan hon sover."
   },
   "legendes": {
     "en": "#texting #goodnight #relationshipgoals #adviceformen ",
@@ -41,7 +51,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -72,6 +92,36 @@
       },
       "es": {
         "titre": "MENSAJES LINDOS\nPARA MANDARLE\nANTES DE DORMIR."
+      },
+      "de": {
+        "titre": "SÜSSE NACHRICHTEN,\nBEVOR SIE\nSCHLAFEN GEHT."
+      },
+      "cs": {
+        "titre": "ROZTOMILÉ ZPRÁVY,\nKTERÉ JÍ POŠLEŠ\nPŘED SPANÍM."
+      },
+      "lv": {
+        "titre": "MĪĻAS ZIŅAS,\nKO NOSŪTĪT VIŅAI\nPIRMS MIEGA."
+      },
+      "pl": {
+        "titre": "SŁODKIE WIADOMOŚCI\nDLA NIEJ PRZED\nSNEM."
+      },
+      "hr": {
+        "titre": "SLATKE PORUKE\nZA NJU PRIJE\nSPAVANJA."
+      },
+      "lt": {
+        "titre": "MALONIOS ŽINUTĖS,\nKURIAS JAI SIŲSTI\nPRIEŠ MIEGĄ."
+      },
+      "fr": {
+        "titre": "DES MESSAGES\nMIGNONS À LUI\nENVOYER AVANT\nDE DORMIR."
+      },
+      "fi": {
+        "titre": "SÖPÖJÄ VIESTEJÄ\nHÄNELLE ENNEN\nNUKKUMAANMENOA."
+      },
+      "bg": {
+        "titre": "МИЛИ СЪОБЩЕНИЯ,\nКОИТО ДА ИЗПРАТИШ\nПРЕДИ ДА ЗАСПИ."
+      },
+      "sv": {
+        "titre": "SÖTA SMS ATT SKICKA\nHENNE INNAN\nHON SOVER."
       }
     },
     {
@@ -138,6 +188,76 @@
           "Corto. Cálido. Un poco juguetón.",
           "**De noche, menos es más.**"
         ]
+      },
+      "de": {
+        "titre": "„Schlaf gut, Strolch.“",
+        "paragraphes": [
+          "Kurz. Warm. Ein bisschen verspielt.",
+          "**Nachts ist weniger mehr.**"
+        ]
+      },
+      "cs": {
+        "titre": "„Dobrou noc, potvůrko.“",
+        "paragraphes": [
+          "Krátce. Vřele. Trochu hravě.",
+          "**V noci platí: méně je více.**"
+        ]
+      },
+      "lv": {
+        "titre": "„Saldu miegu, ķēmiņ.”",
+        "paragraphes": [
+          "Īsi. Silti. Mazliet rotaļīgi.",
+          "**Naktī mazāk ir vairāk.**"
+        ]
+      },
+      "pl": {
+        "titre": "„Śpij dobrze, łobuzie.”",
+        "paragraphes": [
+          "Krótko. Ciepło. Trochę żartobliwie.",
+          "**W nocy mniej znaczy więcej.**"
+        ]
+      },
+      "hr": {
+        "titre": "„Slatko spavaj, nevaljalice.”",
+        "paragraphes": [
+          "Kratko. Toplo. Malo razigrano.",
+          "**Noću je manje više.**"
+        ]
+      },
+      "lt": {
+        "titre": "„Saldžių sapnų, išdykėle.”",
+        "paragraphes": [
+          "Trumpai. Šiltai. Šiek tiek žaismingai.",
+          "**Naktį mažiau yra daugiau.**"
+        ]
+      },
+      "fr": {
+        "titre": "« Dors bien, petite peste. »",
+        "paragraphes": [
+          "Court. Chaleureux. Un peu taquin.",
+          "**La nuit, moins c'est plus.**"
+        ]
+      },
+      "fi": {
+        "titre": "”Nuku hyvin, vintiö.”",
+        "paragraphes": [
+          "Lyhyt. Lämmin. Hieman leikkisä.",
+          "**Yöllä vähemmän on enemmän.**"
+        ]
+      },
+      "bg": {
+        "titre": "„Спи спокойно, палавнице.”",
+        "paragraphes": [
+          "Кратко. Топло. Малко закачливо.",
+          "**Нощем по-малкото е повече.**"
+        ]
+      },
+      "sv": {
+        "titre": "”Sov gott, busfrö.”",
+        "paragraphes": [
+          "Kort. Varmt. Lite lekfullt.",
+          "**På natten är mindre mer.**"
+        ]
       }
     },
     {
@@ -194,6 +314,66 @@
         "titre": "“Hoy ha sido mejor contigo.”",
         "paragraphes": [
           "Solo si la has visto. Honesto, no una frase hecha."
+        ]
+      },
+      "de": {
+        "titre": "„Heute war mit dir besser.“",
+        "paragraphes": [
+          "Nur, wenn du sie gesehen hast.\nEhrlich, kein Spruch."
+        ]
+      },
+      "cs": {
+        "titre": "„S tebou byl dnešek lepší.“",
+        "paragraphes": [
+          "Jen když jsi ji viděl.\nUpřímně, ne hláška."
+        ]
+      },
+      "lv": {
+        "titre": "„Ar tevi šī diena bija labāka.”",
+        "paragraphes": [
+          "Tikai ja tu viņu redzēji.\nSirsnīgi, nevis frāze."
+        ]
+      },
+      "pl": {
+        "titre": "„Dzisiaj było lepiej z tobą.”",
+        "paragraphes": [
+          "Tylko jeśli ją widziałeś.\nSzczerze, nie jako tekst."
+        ]
+      },
+      "hr": {
+        "titre": "„Danas je uz tebe bilo bolje.”",
+        "paragraphes": [
+          "Samo ako si je vidio.\nIskreno, ne fora."
+        ]
+      },
+      "lt": {
+        "titre": "„Su tavimi šiandien buvo geriau.”",
+        "paragraphes": [
+          "Tik jei ją matei.\nSąžiningai, ne frazė."
+        ]
+      },
+      "fr": {
+        "titre": "« Aujourd'hui était mieux avec toi. »",
+        "paragraphes": [
+          "Seulement si tu l'as vue.\nSincère, pas une phrase toute faite."
+        ]
+      },
+      "fi": {
+        "titre": "”Tämä päivä oli parempi sinun kanssasi.”",
+        "paragraphes": [
+          "Vain jos näit hänet.\nRehellinen, ei latteus."
+        ]
+      },
+      "bg": {
+        "titre": "„Днес беше по-хубаво с теб.”",
+        "paragraphes": [
+          "Само ако си я видял.\nЧестно, не фраза."
+        ]
+      },
+      "sv": {
+        "titre": "”Idag var bättre med dig.”",
+        "paragraphes": [
+          "Bara om du träffade henne.\nÄrligt, inte en fras."
         ]
       }
     },
@@ -260,6 +440,76 @@
         "paragraphes": [
           "Te importa su vida, no solo su atención.",
           "**El interés atrae.**"
+        ]
+      },
+      "de": {
+        "titre": "„Erzähl mir von morgen.“",
+        "paragraphes": [
+          "Dir liegt ihr Leben am Herzen,\nnicht nur ihre Aufmerksamkeit.",
+          "**Interesse ist attraktiv.**"
+        ]
+      },
+      "cs": {
+        "titre": "„Řekni mi o zítřku.“",
+        "paragraphes": [
+          "Zajímá tě její život,\nne jen její pozornost.",
+          "**Zájem je přitažlivý.**"
+        ]
+      },
+      "lv": {
+        "titre": "„Pastāsti man par rītdienu.”",
+        "paragraphes": [
+          "Tev rūp viņas dzīve,\nnevis tikai viņas uzmanība.",
+          "**Interese ir pievilcīga.**"
+        ]
+      },
+      "pl": {
+        "titre": "„Opowiedz mi o jutrze.”",
+        "paragraphes": [
+          "Interesuje cię jej życie,\nnie tylko jej uwaga.",
+          "**Zainteresowanie jest atrakcyjne.**"
+        ]
+      },
+      "hr": {
+        "titre": "„Ispričaj mi o sutra.”",
+        "paragraphes": [
+          "Mariš za njezin život,\nne samo za njezinu pažnju.",
+          "**Zanimanje je privlačno.**"
+        ]
+      },
+      "lt": {
+        "titre": "„Papasakok man apie rytojų.”",
+        "paragraphes": [
+          "Tau rūpi jos gyvenimas,\nne tik jos dėmesys.",
+          "**Susidomėjimas patrauklus.**"
+        ]
+      },
+      "fr": {
+        "titre": "« Raconte-moi demain. »",
+        "paragraphes": [
+          "Sa vie t'intéresse,\npas seulement son attention.",
+          "**L'intérêt est attirant.**"
+        ]
+      },
+      "fi": {
+        "titre": "”Kerro minulle huomisesta.”",
+        "paragraphes": [
+          "Välität hänen elämästään,\net vain hänen huomiostaan.",
+          "**Kiinnostus on viehättävää.**"
+        ]
+      },
+      "bg": {
+        "titre": "„Разкажи ми за утре.”",
+        "paragraphes": [
+          "Грижиш се за живота ѝ,\nне само за вниманието ѝ.",
+          "**Интересът е привлекателен.**"
+        ]
+      },
+      "sv": {
+        "titre": "”Berätta om i morgon.”",
+        "paragraphes": [
+          "Du bryr dig om hennes liv,\ninte bara hennes uppmärksamhet.",
+          "**Intresse är attraktivt.**"
         ]
       }
     },
@@ -346,6 +596,96 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "„Sah das und dachte an dich.“",
+        "avant": [
+          "Van Gogh malte blühende Obstgärten\nin Arles, Frühling 1888.\nSchick ihr einen."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "„Viděl jsem tohle a myslel na tebe.“",
+        "avant": [
+          "Van Gogh namaloval kvetoucí sady\nv Arles, na jaře 1888.\nPošli jí jeden."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "„Redzēju šo un padomāju par tevi.”",
+        "avant": [
+          "Van Gogs gleznoja ziedošus augļu dārzus\nArlā 1888. gada pavasarī.\nNosūti viņai vienu."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "„Zobaczyłem to i pomyślałem o tobie.”",
+        "avant": [
+          "Van Gogh malował kwitnące sady\nw Arles, wiosną 1888.\nWyślij jej jeden."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "„Vidio sam ovo i pomislio na tebe.”",
+        "avant": [
+          "Van Gogh je slikao voćnjake u cvatu\nu Arlesu, proljeće 1888.\nPošalji joj jedan."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "„Pamačiau tai ir pagalvojau apie tave.”",
+        "avant": [
+          "Van Gogas tapė žydinčius sodus\nArlyje 1888 m. pavasarį.\nNusiųsk jai vieną."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "« J'ai vu ça et j'ai pensé à toi. »",
+        "avant": [
+          "Van Gogh a peint des vergers en fleurs\nà Arles, au printemps 1888.\nEnvoie-lui-en un."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "”Näin tämän ja ajattelin sinua.”",
+        "avant": [
+          "Van Gogh maalasi kukkivia hedelmätarhoja\nArlesissa keväällä 1888.\nLähetä hänelle yksi."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "„Видях това и се сетих за теб.”",
+        "avant": [
+          "Ван Гог рисувал цъфнали градини\nв Арл, пролетта на 1888 г.\nИзпрати ѝ една."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "”Såg det här och tänkte på dig.”",
+        "avant": [
+          "Van Gogh målade blommande fruktträdgårdar\ni Arles, våren 1888.\nSkicka henne en."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -411,6 +751,76 @@
         "paragraphes": [
           "Sin lluvia de emojis. Sin otra pregunta. Mándalo y suelta el móvil.",
           "**La calma atrae.**"
+        ]
+      },
+      "de": {
+        "titre": "„Gute Nacht. Denke an dich.“",
+        "paragraphes": [
+          "Kein Emoji-Sturm. Kein Nachhaken.\nSchick es ab und leg das Handy weg.",
+          "**Ruhe ist attraktiv.**"
+        ]
+      },
+      "cs": {
+        "titre": "„Dobrou. Myslím na tebe.“",
+        "paragraphes": [
+          "Žádná bouře emoji. Žádné doťukávání.\nPošli to a odlož telefon.",
+          "**Klid je přitažlivý.**"
+        ]
+      },
+      "lv": {
+        "titre": "„Ar labu nakti. Domāju par tevi.”",
+        "paragraphes": [
+          "Nekādas emocijzīmju vētras. Nekāda pēcjautājuma.\nNosūti un noliec telefonu.",
+          "**Miers ir pievilcīgs.**"
+        ]
+      },
+      "pl": {
+        "titre": "„Dobranoc. Myślę o tobie.”",
+        "paragraphes": [
+          "Bez burzy emoji. Bez dopytywania.\nWyślij i odłóż telefon.",
+          "**Spokój jest atrakcyjny.**"
+        ]
+      },
+      "hr": {
+        "titre": "„Laku noć. Mislim na tebe.”",
+        "paragraphes": [
+          "Bez oluje emotikona. Bez nadovezivanja.\nPošalji i odloži mobitel.",
+          "**Smirenost je privlačna.**"
+        ]
+      },
+      "lt": {
+        "titre": "„Labos nakties. Galvoju apie tave.”",
+        "paragraphes": [
+          "Jokios jaustukų audros. Jokio priminimo.\nIšsiųsk ir padėk telefoną.",
+          "**Ramybė patraukli.**"
+        ]
+      },
+      "fr": {
+        "titre": "« Bonne nuit. Je pense à toi. »",
+        "paragraphes": [
+          "Pas de tempête d'émojis. Pas de relance.\nEnvoie et pose le téléphone.",
+          "**Le calme est attirant.**"
+        ]
+      },
+      "fi": {
+        "titre": "”Hyvää yötä. Ajattelen sinua.”",
+        "paragraphes": [
+          "Ei emojimyrskyä. Ei perään kyselyä.\nLähetä se ja laita puhelin pois.",
+          "**Rauhallisuus on viehättävää.**"
+        ]
+      },
+      "bg": {
+        "titre": "„Лека нощ. Мисля за теб.”",
+        "paragraphes": [
+          "Без буря от емотикони. Без повторение.\nИзпрати и остави телефона.",
+          "**Спокойствието е привлекателно.**"
+        ]
+      },
+      "sv": {
+        "titre": "”God natt. Tänker på dig.”",
+        "paragraphes": [
+          "Ingen emojistorm. Ingen uppföljning.\nSkicka och lägg ifrån dig telefonen.",
+          "**Lugn är attraktivt.**"
         ]
       }
     },
@@ -478,6 +888,76 @@
           "Solo después de un día importante o difícil.",
           "**Apoyar también atrae.**"
         ]
+      },
+      "de": {
+        "titre": "„Stolz auf dich heute.“",
+        "paragraphes": [
+          "Nur nach einem großen oder harten Tag.",
+          "**Unterstützung ist auch attraktiv.**"
+        ]
+      },
+      "cs": {
+        "titre": "„Jsem na tebe dnes pyšný.“",
+        "paragraphes": [
+          "Jen po velkém nebo těžkém dni.",
+          "**Podpora je taky přitažlivá.**"
+        ]
+      },
+      "lv": {
+        "titre": "„Lepojos ar tevi šodien.”",
+        "paragraphes": [
+          "Tikai pēc lielas vai grūtas dienas.",
+          "**Atbalsts arī ir pievilcīgs.**"
+        ]
+      },
+      "pl": {
+        "titre": "„Jestem dziś z ciebie dumny.”",
+        "paragraphes": [
+          "Tylko po wielkim lub trudnym dniu.",
+          "**Wsparcie też jest atrakcyjne.**"
+        ]
+      },
+      "hr": {
+        "titre": "„Ponosan sam na tebe danas.”",
+        "paragraphes": [
+          "Samo nakon velikog ili teškog dana.",
+          "**Podrška je također privlačna.**"
+        ]
+      },
+      "lt": {
+        "titre": "„Didžiuojuosi tavimi šiandien.”",
+        "paragraphes": [
+          "Tik po didelės ar sunkios dienos.",
+          "**Parama taip pat patraukli.**"
+        ]
+      },
+      "fr": {
+        "titre": "« Fier de toi aujourd'hui. »",
+        "paragraphes": [
+          "Seulement après une grosse ou dure journée.",
+          "**Le soutien est attirant aussi.**"
+        ]
+      },
+      "fi": {
+        "titre": "”Olen ylpeä sinusta tänään.”",
+        "paragraphes": [
+          "Vain suuren tai raskaan päivän jälkeen.",
+          "**Tuki on myös viehättävää.**"
+        ]
+      },
+      "bg": {
+        "titre": "„Горд съм с теб днес.”",
+        "paragraphes": [
+          "Само след голям или труден ден.",
+          "**Подкрепата също е привлекателна.**"
+        ]
+      },
+      "sv": {
+        "titre": "”Stolt över dig idag.”",
+        "paragraphes": [
+          "Bara efter en stor eller tuff dag.",
+          "**Stöd är också attraktivt.**"
+        ]
       }
     },
     {
@@ -544,6 +1024,76 @@
           "Los mensajes de la noche no son para empezar conversaciones. Son para cerrarlas bien.",
           "**El último mensaje que lee es el que recuerda.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Nachrichten zur Nacht sind nicht zum Anfangen\neines Gesprächs da. Sie beenden es gut.",
+          "**Die letzte Nachricht, die sie liest,**\n**merkt sie sich.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Noční zprávy nejsou na zahájení\nrozhovoru. Jsou na jeho pěkné ukončení.",
+          "**Poslední zpráva, kterou čte,**\n**je ta, kterou si pamatuje.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Nakts ziņas nav sarunas sākšanai.\nTās ir, lai to labi beigtu.",
+          "**Pēdējā ziņa, ko viņa lasa,**\n**ir tā, ko viņa atceras.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Nocne wiadomości nie służą do zaczynania\nrozmów. Służą do ich dobrego kończenia.",
+          "**Ostatnia wiadomość, którą czyta,**\n**to ta, którą zapamięta.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Noćne poruke nisu za započinjanje\nrazgovora. Za to su da ga lijepo završe.",
+          "**Zadnja poruka koju pročita**\n**je ona koju pamti.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Nakties žinutės nėra pokalbiui pradėti.\nJos skirtos jį gražiai užbaigti.",
+          "**Paskutinė žinutė, kurią ji perskaito,**\n**yra ta, kurią prisimena.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Les messages du soir ne servent pas à lancer\nune conversation. Ils servent à bien la finir.",
+          "**Le dernier message qu'elle lit**\n**est celui dont elle se souvient.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Yöviestit eivät ole keskustelun aloittamiseen.\nNe ovat sen hyvään lopettamiseen.",
+          "**Viimeinen viesti, jonka hän lukee,**\n**on se, jonka hän muistaa.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Нощните съобщения не са за започване\nна разговор. Те са, за да го завършат добре.",
+          "**Последното съобщение, което чете,**\n**е това, което помни.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Nattsms är inte till för att starta\nsamtal. De är för att avsluta dem bra.",
+          "**Det sista sms:et hon läser**\n**är det hon minns.**"
+        ]
       }
     },
     {
@@ -591,6 +1141,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

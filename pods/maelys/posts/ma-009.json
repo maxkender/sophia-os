@@ -14,7 +14,8 @@
     "sr": "čudne navike koje su zapravo depresija",
     "it": "le abitudini strane che in realtà sono depressione",
     "pt-BR": "os hábitos estranhos que na verdade são depressão",
-    "ro": "obiceiurile ciudate care sunt de fapt depresie"
+    "ro": "obiceiurile ciudate care sunt de fapt depresie",
+    "tr": "aslında depresyon olan garip alışkanlıklar"
   },
   "legendes": {
     "fr": "courage <3\n\n#santementale #pourtoi",
@@ -23,7 +24,8 @@
     "sr": "drži se <3\n\n#mentalnozdravlje #fyp",
     "it": "forza <3\n\n#salutementale #perte",
     "pt-BR": "força <3\n\n#saudemental #fyp",
-    "ro": "curaj <3\n\n#sanatatemintala #fyp"
+    "ro": "curaj <3\n\n#sanatatemintala #fyp",
+    "tr": "güçlü kal <3\n\n#ruhsağlığı #keşfet"
   },
   "musique": {
     "titre": "Heart To Heart - Mac DeMarco",
@@ -128,6 +130,10 @@
       "ro": {
         "t": "obiceiurile ciudate care sunt de fapt depresie",
         "s": "de la o fată care\na trecut prin asta"
+      },
+      "tr": {
+        "t": "aslında depresyon olan garip alışkanlıklar",
+        "s": "bunu yaşamış\nbir kızdan"
       }
     },
     {
@@ -172,6 +178,10 @@
       "ro": {
         "t": "1.să porți aceeași pijama zile întregi",
         "c": "nu e lene. să te îmbraci e _o decizie în plus_ într-o zi deja grea."
+      },
+      "tr": {
+        "t": "1.aynı pijamayı\ngünlerce giymek",
+        "c": "bu tembellik değil. giyinmek, zaten ağır bir günde _bir karar daha_ demek."
       }
     },
     {
@@ -216,6 +226,10 @@
       "ro": {
         "t": "2.să dormi ca ziua să treacă mai repede",
         "c": "somnul e singurul moment în care _mintea te lasă în pace_."
+      },
+      "tr": {
+        "t": "2.gün çabuk geçsin\ndiye uyumak",
+        "c": "uyku, _kafanın seni rahat bıraktığı_ tek an."
       }
     },
     {
@@ -260,6 +274,10 @@
       "ro": {
         "t": "3.să le spui tuturor „sunt doar obosită”",
         "c": "e mai simplu decât să explici _ce simți_\n_cu adevărat_."
+      },
+      "tr": {
+        "t": "3.herkese “sadece yorgunum” demek",
+        "c": "_gerçekte ne hissettiğini_ anlatmaktan daha kolay."
       }
     },
     {
@@ -304,6 +322,10 @@
       "ro": {
         "t": "4.să lași vasele și rufele să se adune",
         "c": "fiecare treabă pare uriașă, așa că _totul așteaptă_, și vinovăția la fel."
+      },
+      "tr": {
+        "t": "4.bulaşıkların ve çamaşırların birikmesine\nizin vermek",
+        "c": "her iş gözüne dev gibi görünüyor, o yüzden _her şey bekliyor_, suçluluk da."
       }
     },
     {
@@ -354,6 +376,10 @@
       "ro": {
         "t": "5.să dai scroll ore întregi fără să te uiți la nimic",
         "c": "dai scroll doar ca _să nu te gândești_.\n\neu, ca să ies din capul meu, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și chiar _mă ajută_."
+      },
+      "tr": {
+        "t": "5.hiçbir şey izlemeden saatlerce kaydırmak",
+        "c": "sırf _düşünmemek için_ kaydırıyorsun.\n\nben kafamdan çıkmak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve _bana_\n_iyi geliyor_."
       }
     },
     {
@@ -398,6 +424,10 @@
       "ro": {
         "t": "6.să anulezi în\nultimul moment",
         "c": "voiai să mergi, dar în ziua aia _nu mai ai energia_ să te prefaci."
+      },
+      "tr": {
+        "t": "6.son anda\niptal etmek",
+        "c": "gitmek istiyordun ama o gün gelince _rol yapacak enerjin_ kalmıyor."
       }
     },
     {
@@ -442,6 +472,10 @@
       "ro": {
         "t": "7.să nu mai asculți muzica pe care o iubeai",
         "c": "chiar și ce îți făcea bine _pare departe_."
+      },
+      "tr": {
+        "t": "7.sevdiğin müziği\nartık dinlememek",
+        "c": "sana iyi gelen şeyler bile _çok uzak geliyor_."
       }
     },
     {
@@ -486,6 +520,9 @@
       },
       "ro": {
         "c": "salvează-l pentru zilele grele,\nși dă follow <3"
+      },
+      "tr": {
+        "c": "zor günler için kaydet\nve takip et <3"
       }
     }
   ],

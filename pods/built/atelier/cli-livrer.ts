@@ -57,7 +57,7 @@ if (post.slides[0]?.type !== "couverture") throw new Error(`${id} : la couvertur
 if (post.slides[post.slides.length - 1]?.type !== "fin") throw new Error(`${id} : « Follow for more » à la fin`);
 if (post.slides.slice(1, -1).some((s) => s.type !== "conseil")) throw new Error(`${id} : entre la couverture et la fin, seulement des conseils`);
 if (post.slides[app[0]].type !== "conseil") throw new Error(`${id} : la slide Calyra est un conseil`);
-if (post.slides.length < 5 || post.slides.length > 9) throw new Error(`${id} : 5 à 9 slides (trouvé ${post.slides.length})`);
+if (post.slides.length < 5 || post.slides.length > 12) throw new Error(`${id} : 5 à 12 slides (trouvé ${post.slides.length}) ; 12 pour un post à 10 points (16/12)`);
 const images = post.slides.map((s) => s.image);
 if (new Set(images).size !== images.length) throw new Error(`${id} : une image sert deux fois`);
 // pods/CALYRA.md : Calyra seulement sur sa slide, avec le mot « app » de la langue ; ni Atala, ni une

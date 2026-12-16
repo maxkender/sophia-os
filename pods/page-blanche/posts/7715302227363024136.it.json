@@ -1,0 +1,380 @@
+{
+ "post_id": "7715302227363024136",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 110,
+      "y": 80,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       170,
+       0,
+       200,
+       190
+      ]
+     },
+     {
+      "t": "image",
+      "x": 550,
+      "y": 80,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       700,
+       0,
+       240,
+       190
+      ]
+     },
+     {
+      "t": "image",
+      "x": 110,
+      "y": 520,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       40,
+       690,
+       290,
+       290
+      ]
+     },
+     {
+      "t": "image",
+      "x": 550,
+      "y": 520,
+      "l": 420,
+      "h": 420,
+      "source": "sources/7715302227363024136_1.jpg",
+      "boite": [
+       770,
+       690,
+       310,
+       310
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 990,
+      "l": 960,
+      "taille": 60,
+      "texte": "10/10 abitudini da rubare a Patrick Jane",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 1180,
+      "l": 960,
+      "taille": 32,
+      "texte": "(edizione genio)",
+      "align": "centre"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Fai attenzione ai dettagli",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Ricorda i nomi, le cose dette di sfuggita e i piccoli cambiamenti nel comportamento. Se un amico ti dice che si sta preparando per un colloquio importante, ricordati di chiedergli com'è andata. I miei amici si stupiscono ogni volta che tiro fuori qualcosa che hanno detto una volta sola mesi fa, haha.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 445,
+      "y": 801,
+      "l": 573,
+      "h": 495,
+      "source": "sources/7715302227363024136_2.jpg",
+      "boite": [
+       445,
+       801,
+       573,
+       495
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Pensa a più mosse di distanza",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Prima di decidere, chiediti come potrebbero reagire gli altri e dove possono portare quelle reazioni. Se stai trattando con qualcuno, per esempio, non pensare solo a cosa dirai tu.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 571,
+      "l": 970,
+      "taille": 33,
+      "texte": "Pensa a come risponderà, a cosa chiederà dopo e a come lo gestirai. Non è pensare troppo, se lo usi nel modo giusto.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 470,
+      "y": 901,
+      "l": 573,
+      "h": 409,
+      "source": "sources/7715302227363024136_3.jpg",
+      "boite": [
+       470,
+       901,
+       573,
+       409
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Osserva prima di parlare",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "La maggior parte delle persone è così presa da cosa dire che quasi non nota cosa succede intorno. Patrick Jane fa l'opposto: guarda le espressioni, il tono di voce, la postura e i piccoli schemi di comportamento.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 571,
+      "l": 970,
+      "taille": 33,
+      "texte": "Prendi l'abitudine di osservare prima di trarre conclusioni. Inizierai a notare cose che gli altri non vedono.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 536,
+      "y": 969,
+      "l": 507,
+      "h": 339,
+      "source": "sources/7715302227363024136_4.jpg",
+      "boite": [
+       536,
+       969,
+       507,
+       339
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Diventa ridicolmente curioso",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Quello che Patrick Jane sa di comportamento umano, psicologia e mille argomenti gli dà un vantaggio quasi ovunque. Esplora argomenti nuovi e impara cose solo perché ti affascinano.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 591,
+      "l": 500,
+      "taille": 33,
+      "texte": "Io: 5 minuti al giorno sull'[[app Sophia.]] Oggi: perché la porpora era il colore dei re.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 600,
+      "y": 571,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/it/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 55,
+      "y": 831,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Metti in dubbio le tue supposizioni",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "La tua prima lettura di una situazione non è per forza quella giusta. Se qualcuno è silenzioso, non vuol dire che ce l'abbia con te. Una persona sicura di sé non è per forza competente, e un'opinione popolare non è per forza vera.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 571,
+      "l": 970,
+      "taille": 33,
+      "texte": "Abituati a separare ciò che sai da ciò che semplicemente supponi.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 531,
+      "y": 901,
+      "l": 512,
+      "h": 407,
+      "source": "sources/7715302227363024136_6.jpg",
+      "boite": [
+       531,
+       901,
+       512,
+       407
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 200,
+      "l": 960,
+      "taille": 56,
+      "texte": "Fai domande migliori",
+      "align": "centre"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 360,
+      "l": 970,
+      "taille": 33,
+      "texte": "Non accontentarti della prima risposta. Fai domande di approfondimento che spingano le persone a spiegare il loro ragionamento. Invece di chiedere se un film è piaciuto, chiedi cosa è piaciuto davvero. Più le tue domande sono precise, più le conversazioni diventano interessanti.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 552,
+      "y": 888,
+      "l": 491,
+      "h": 382,
+      "source": "sources/7715302227363024136_7.jpg",
+      "boite": [
+       552,
+       888,
+       491,
+       382
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

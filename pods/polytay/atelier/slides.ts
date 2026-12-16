@@ -23,7 +23,7 @@ export const H = 1440;
 const ENCRE = "#111111";
 const ICONE_SOPHIA = "assets/sophia/icone.jpg";
 
-export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "fin";
+export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "point" | "etude" | "piste" | "fin";
 export type Cadrage = { x?: number; y?: number };
 /** Une photo d'élément : `format` paysage (4:3, par défaut), carre, portrait (3:4). */
 export type Photo = { image: string; format?: "paysage" | "carre" | "portrait"; cadrage?: Cadrage };
@@ -37,7 +37,7 @@ export type Slide = {
   titre?: { cx?: number; base?: number };
   /** « liste » : la mise en page des listes de 50 de @growing.diaries (couverture à une photo,
    * slide Sophia centrée sur son logo). Absent : le style @polytay. */
-  mise?: "liste" | "point";
+  mise?: "liste" | "point" | "piste";
   /** Une liste : des cases rondes devant chaque point (ses listes « 50 things… instead of scrolling »). */
   cases?: boolean;
   [langue: string]: unknown;
@@ -97,6 +97,7 @@ export function textesSlide(s: Slide, langue: string): string {
     const t = c as TexteListe;
     return [t.titre, ...t.points.map((p) => (p.s ? `${p.t} (${p.s})` : p.t))].join(" — ");
   }
+  if (s.type === "piste") return [(c as TexteElement).titre, ...(c as TexteElement).paragraphes].join(" — ");
   if (s.type === "etude") {
     const t = c as TexteEtude;
     return [t.titre, t.intro, ...t.paragraphes, t.source].join(" — ").replace(/_/g, "");
@@ -464,6 +465,74 @@ async function etude(ctx: Ctx, s: Slide, c: TexteEtude) {
   for (const [i, l] of sl.entries()) ctx.fillText(l, E.x, sb + i * E.source.pas);
 }
 
+// --- Ses « things i track that sound boring but quietly changed my life » (@growing.diaries,
+// relevé du 16/12) : une photo en bandeau sur toute la largeur, « 1. every book i finish »
+// en demi-gras, deux ou trois lignes courtes dessous. Sa capture d'appli à droite n'existe
+// pas chez nous : le texte prend toute la largeur. La couverture : une grande photo en haut,
+// le titre en demi-gras à gauche, une petite ligne grise. La slide Sophia : son logo à la
+// place de la photo, puis le même texte.
+
+const PISTE = { x: 70, largeur: 940, bandeau: 720, titre: { taille: 72, pas: 88, ecart: 115 }, texte: { taille: 44, pas: 62, ecart: 55, entre: 34, couleur: "#3a3a3a" }, fin: 1390, couv: { photo: 900, base: 1010, taille: 66, pas: 84, sous: 34 } } as const;
+
+async function piste(ctx: Ctx, s: Slide, c: TexteElement, sophia: boolean) {
+  const P = PISTE;
+  const photos = (s.photos ?? []) as Photo[];
+  if (sophia) {
+    if (photos.length) throw new Error("slide Sophia (piste) : pas de photo, son logo");
+    const lg = 300;
+    ctx.save();
+    rectArrondi(ctx, (L - lg) / 2, (P.bandeau - lg) / 2, lg, lg, lg * 0.2237);
+    ctx.clip();
+    ctx.drawImage(await image(ICONE_SOPHIA), (L - lg) / 2, (P.bandeau - lg) / 2, lg, lg);
+    ctx.restore();
+  } else {
+    if (photos.length !== 1) throw new Error(`piste « ${c.titre} » : une photo`);
+    remplir(ctx, await image(photos[0].image), 0, 0, L, P.bandeau, photos[0].cadrage);
+  }
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `${P.titre.taille}px "${POLICE.gras}"`;
+  const tl = couper(ctx, c.titre, P.largeur);
+  if (tl.length > 2) throw new Error(`piste « ${c.titre} » : le titre tient en deux lignes au plus`);
+  let y = P.bandeau + P.titre.ecart;
+  for (const l of tl) { ctx.fillText(l, P.x, y); y += P.titre.pas; }
+  y += P.texte.ecart - P.titre.pas + P.texte.taille;
+  ctx.fillStyle = P.texte.couleur;
+  ctx.font = `${P.texte.taille}px "${POLICE.texte}"`;
+  for (const p of c.paragraphes) {
+    for (const l of couper(ctx, p, P.largeur)) { ctx.fillText(l, P.x, y); y += P.texte.pas; }
+    y += P.texte.entre;
+  }
+  if (y - P.texte.entre - P.texte.pas > P.fin) throw new Error(`piste « ${c.titre} » : texte trop long`);
+}
+
+async function couverturePiste(ctx: Ctx, s: Slide, c: TexteCouverture) {
+  const P = PISTE;
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error("couverture (piste) : une photo");
+  remplir(ctx, await image(photos[0].image), 0, 0, L, P.couv.photo, photos[0].cadrage);
+  ctx.textAlign = "left";
+  ctx.fillStyle = ENCRE;
+  ctx.font = `${P.couv.taille}px "${POLICE.gras}"`;
+  const lignes = c.titre.split("\n");
+  if (lignes.length > 3) throw new Error("couverture (piste) : trois lignes au plus");
+  let y = P.couv.base;
+  for (const l of lignes) {
+    if (ctx.measureText(l).width > P.largeur) throw new Error(`couverture (piste) : « ${l} » déborde`);
+    ctx.fillText(l, P.x, y);
+    y += P.couv.pas;
+  }
+  if (c.sous) {
+    ctx.fillStyle = GRIS;
+    ctx.font = `${P.couv.sous}px "${POLICE.texte}"`;
+    const sl = couper(ctx, c.sous, P.largeur);
+    if (sl.length > 2) throw new Error("couverture (piste) : la ligne grise tient en deux lignes");
+    y += 10 - P.couv.pas + P.couv.sous + 30;
+    for (const l of sl) { ctx.fillText(l, P.x, y); y += 46; }
+  }
+  if (y > H - 40) throw new Error("couverture (piste) : trop bas");
+}
+
 // --- La couverture et la fin -------------------------------------------------------
 
 /** Ses mesures (« hobbies that make you / impossible to bore ») : la grande photo à
@@ -518,10 +587,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
-  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
+  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : s.mise === "point" ? couverturePoint(ctx, s, c as TexteCouverture) : s.mise === "piste" ? couverturePiste(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
   else if (s.type === "element") await element(ctx, s, c as TexteElement, false);
   else if (s.type === "point") await point(ctx, s, c as TextePoint);
   else if (s.type === "etude") await etude(ctx, s, c as TexteEtude);
+  else if (s.type === "piste") await piste(ctx, s, c as TexteElement, false);
+  else if (s.type === "sophia" && s.mise === "piste") await piste(ctx, s, c as TexteElement, true);
   else if (s.type === "sophia") await (s.mise === "liste" || s.mise === "point" ? sophiaListe(ctx, s, c as TexteElement) : element(ctx, s, c as TexteElement, true));
   else if (s.type === "liste") await liste(ctx, s, c as TexteListe);
   else if (s.type === "fin") fin(ctx, c as TexteFin);

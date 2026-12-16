@@ -1,0 +1,603 @@
+{
+ "id": "at-068",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7704698782667099425",
+  "vues": 24600,
+  "publie_le": "2026-11-05",
+  "accroche": "la tenue running / *d’automne*"
+ },
+ "titre": {
+  "en": "the cold-weather running outfit",
+  "fr": "la tenue running d’automne",
+  "de": "das lauf-outfit für den herbst",
+  "it": "l’outfit da corsa d’autunno",
+  "es-419": "el outfit de correr en otoño",
+  "hu": "az őszi futóruha",
+  "ro": "ținuta de alergat de toamnă",
+  "tr": "sonbahar koşu kıyafeti",
+  "el": "το φθινοπωρινό ντύσιμο για τρέξιμο"
+ },
+ "legendes": {
+  "en": "#running #runningoutfit #coldrun #girlswhorun #runningtips",
+  "fr": "#running #courseapied #runningtips #fallrun #conseil",
+  "de": "#laufen #laufoutfit #herbst #girlswhorun #lauftipps",
+  "it": "#corsa #outfitcorsa #autunno #girlswhorun #consiglirunning",
+  "es-419": "#correr #outfit #otoño #girlswhorun #tipsderunning",
+  "hu": "#futás #futóruha #ősz #girlswhorun #futótippek",
+  "ro": "#alergare #tinuta #toamna #girlswhorun #sfaturi",
+  "tr": "#koşu #koşukıyafeti #sonbahar #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #ντύσιμο #φθινόπωρο #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « la tenue running d'automne » (@hannah.run5, 24,6 k, 05/11), 1er de la liste du 16/12, slides relevées avec Apify le 09/12. Sa grille exacte : couverture, « à éviter » (9 : sweat coton, doudoune, jean, écharpe, bottes devenues baskets de ville, tout en noir le soir…), « à porter » (9 : haut thermique, coupe-vent, legging thermique, mérinos, gants, bandeau…), puis « au retour » (9, le logo de Calyra au milieu, à la place de sa page Pacewell) et « si tu cours le soir » (6, ses accessoires réfléchissants) pour que Calyra ne soit pas la dernière. Proche de at-049 (son « utile et inutile d'hiver ») : refait quand même (règle du 14/12). Le titre anglais dit « cold-weather » (posté en décembre). Aucune marque (les siennes : Nike, Salomon, The North Face, Ugg). Pas d'angle de placement (relevé du 16/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-hiver.png",
+   "en": {
+    "titre": "the cold-weather\n*running outfit*"
+   },
+   "fr": {
+    "titre": "la tenue running\n*d’automne*"
+   },
+   "de": {
+    "titre": "das lauf-outfit\n*für den herbst*"
+   },
+   "it": {
+    "titre": "l’outfit da corsa\n*d’autunno*"
+   },
+   "es-419": {
+    "titre": "el outfit de correr\n*en otoño*"
+   },
+   "hu": {
+    "titre": "az őszi\n*futóruha*"
+   },
+   "ro": {
+    "titre": "ținuta de alergat\n*de toamnă*"
+   },
+   "tr": {
+    "titre": "*sonbahar*\nkoşu kıyafeti"
+   },
+   "el": {
+    "titre": "το φθινοπωρινό\n*ντύσιμο για τρέξιμο*"
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/tshirt-coton.png",
+    "images/objets/doudoune.png",
+    "images/objets/jean.png",
+    "images/objets/echarpe.png",
+    "images/objets/baskets-plates.png",
+    "images/objets/parapluie.png",
+    "images/objets/vieilles-baskets.png",
+    "images/objets/tenue.png",
+    "images/objets/ecouteurs.png"
+   ],
+   "en": {
+    "titre": "*to avoid*",
+    "legendes": [
+     "a cotton\ntee",
+     "a puffer\njacket",
+     "jeans",
+     "a big\nscarf",
+     "fashion\nsneakers",
+     "an\numbrella",
+     "worn-out\nsoles",
+     "all black\nat night",
+     "both\nearbuds in"
+    ]
+   },
+   "fr": {
+    "titre": "*à éviter*",
+    "legendes": [
+     "le t-shirt\ncoton",
+     "la\ndoudoune",
+     "le jean",
+     "une grosse\nécharpe",
+     "des baskets\nde ville",
+     "un\nparapluie",
+     "des semelles\nusées",
+     "tout en noir\nle soir",
+     "deux\nécouteurs"
+    ]
+   },
+   "de": {
+    "titre": "*vermeiden*",
+    "legendes": [
+     "baumwoll-\nshirt",
+     "die\ndaunenjacke",
+     "die jeans",
+     "ein dicker\nschal",
+     "mode-\nsneaker",
+     "ein\nregenschirm",
+     "abgelaufene\nsohlen",
+     "nachts ganz\nin schwarz",
+     "beide\nkopfhörer"
+    ]
+   },
+   "it": {
+    "titre": "*da evitare*",
+    "legendes": [
+     "la maglia\nin cotone",
+     "il\npiumino",
+     "i jeans",
+     "una sciarpa\nenorme",
+     "sneakers\nda città",
+     "un\nombrello",
+     "suole\nconsumate",
+     "tutta nera\ndi sera",
+     "due\nauricolari"
+    ]
+   },
+   "es-419": {
+    "titre": "*evitar*",
+    "legendes": [
+     "la playera\nde algodón",
+     "la chamarra\nacolchada",
+     "los jeans",
+     "una bufanda\ngrande",
+     "tenis de\nmoda",
+     "un\nparaguas",
+     "suelas\ngastadas",
+     "toda de negro\nde noche",
+     "los dos\naudífonos"
+    ]
+   },
+   "hu": {
+    "titre": "*kerüld*",
+    "legendes": [
+     "pamutpóló",
+     "pufi\nkabát",
+     "a farmer",
+     "vastag\nsál",
+     "divat-\ncipő",
+     "egy\nesernyő",
+     "kopott\ntalp",
+     "csupa fekete\nsötétben",
+     "két\nfülhallgató"
+    ]
+   },
+   "ro": {
+    "titre": "*de evitat*",
+    "legendes": [
+     "tricoul din\nbumbac",
+     "geaca\nde puf",
+     "blugii",
+     "un fular\ngros",
+     "pantofi\nde oraș",
+     "o\numbrelă",
+     "tălpi\nuzate",
+     "tot negru\nseara",
+     "ambele\ncăști"
+    ]
+   },
+   "tr": {
+    "titre": "*kaçın*",
+    "legendes": [
+     "pamuklu\ntişört",
+     "şişme\nmont",
+     "kot\npantolon",
+     "kalın\natkı",
+     "şehir\nayakkabısı",
+     "şemsiye",
+     "eskimiş\ntaban",
+     "gece\nsimsiyah",
+     "iki\nkulaklık"
+    ]
+   },
+   "el": {
+    "titre": "*απόφυγε*",
+    "legendes": [
+     "βαμβακερό\nμπλουζάκι",
+     "το\nφουσκωτό",
+     "το τζιν",
+     "χοντρό\nκασκόλ",
+     "παπούτσια\nπόλης",
+     "ομπρέλα",
+     "φθαρμένες\nσόλες",
+     "όλα μαύρα\nτο βράδυ",
+     "δύο\nακουστικά"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/maillot.png",
+    "images/objets/coupe-vent.png",
+    "images/objets/legging.png",
+    "images/objets/chaussettes.png",
+    "images/objets/gants.png",
+    "images/objets/bandeau.png",
+    "images/objets/bonnet.png",
+    "images/objets/lunettes.png",
+    "images/objets/chaussures-trail.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "*to wear*",
+    "legendes": [
+     "a thermal\ntop",
+     "a light\nwindbreaker",
+     "thermal\nleggings",
+     "merino\nsocks",
+     "thin\ngloves",
+     "a\nheadband",
+     "a thin\nbeanie",
+     "sunglasses\nfor low sun",
+     "grippy\nsoles"
+    ]
+   },
+   "fr": {
+    "titre": "*à porter*",
+    "legendes": [
+     "un haut\nthermique",
+     "un coupe-vent\nléger",
+     "un legging\nthermique",
+     "chaussettes\nmérinos",
+     "des gants\nfins",
+     "un\nbandeau",
+     "un bonnet\nfin",
+     "lunettes\nsoleil bas",
+     "semelles\nqui tiennent"
+    ]
+   },
+   "de": {
+    "titre": "*anziehen*",
+    "legendes": [
+     "ein thermo-\nshirt",
+     "leichte\nwindjacke",
+     "thermo-\nleggings",
+     "merino-\nsocken",
+     "dünne\nhandschuhe",
+     "ein\nstirnband",
+     "eine dünne\nmütze",
+     "sonnenbrille",
+     "griffige\nsohlen"
+    ]
+   },
+   "it": {
+    "titre": "*da indossare*",
+    "legendes": [
+     "una maglia\ntermica",
+     "antivento\nleggero",
+     "leggings\ntermici",
+     "calze in\nmerino",
+     "guanti\nsottili",
+     "una\nfascia",
+     "un berretto\nleggero",
+     "occhiali\nda sole",
+     "suole\naderenti"
+    ]
+   },
+   "es-419": {
+    "titre": "*para usar*",
+    "legendes": [
+     "una playera\ntérmica",
+     "rompevientos\nligero",
+     "leggings\ntérmicos",
+     "calcetines\nde merino",
+     "guantes\ndelgados",
+     "una\nbanda",
+     "un gorro\ndelgado",
+     "lentes para\nel sol bajo",
+     "suelas con\nagarre"
+    ]
+   },
+   "hu": {
+    "titre": "*ezt vedd fel*",
+    "legendes": [
+     "termó\nfelső",
+     "könnyű\nszéldzseki",
+     "termó\nleggings",
+     "merinó\nzokni",
+     "vékony\nkesztyű",
+     "egy\nfejpánt",
+     "vékony\nsapka",
+     "napszemüveg",
+     "tapadó\ntalp"
+    ]
+   },
+   "ro": {
+    "titre": "*de purtat*",
+    "legendes": [
+     "un tricou\ntermic",
+     "geacă de\nvânt ușoară",
+     "colanți\ntermici",
+     "șosete\nmerinos",
+     "mănuși\nsubțiri",
+     "o\nbentiță",
+     "o căciulă\nsubțire",
+     "ochelari\nde soare",
+     "tălpi cu\naderență"
+    ]
+   },
+   "tr": {
+    "titre": "*giy*",
+    "legendes": [
+     "termal\nüst",
+     "ince\nrüzgarlık",
+     "termal\ntayt",
+     "merinos\nçorap",
+     "ince\neldiven",
+     "bir\nbant",
+     "ince\nbere",
+     "alçak güneşe\ngözlük",
+     "kaymaz\ntaban"
+    ]
+   },
+   "el": {
+    "titre": "*φόρα*",
+    "legendes": [
+     "ισοθερμική\nμπλούζα",
+     "ελαφρύ\nαντιανεμικό",
+     "ισοθερμικό\nκολάν",
+     "μάλλινες\nκάλτσες",
+     "λεπτά\nγάντια",
+     "μια\nκορδέλα",
+     "λεπτό\nσκουφάκι",
+     "γυαλιά για\nχαμηλό ήλιο",
+     "σόλες που\nκρατάνε"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/soupe.png",
+    "images/objets/the.png",
+    "calyra",
+    "images/objets/bouillotte.png",
+    "images/objets/rouleau.png",
+    "images/objets/bol-riz-poulet.png",
+    "images/objets/gourde.png",
+    "images/objets/serviette.png",
+    "images/objets/masque.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "*back home*",
+    "legendes": [
+     "a warm\nsoup",
+     "a hot\ndrink",
+     "your macros\nin the\ncalyra app",
+     "heat on\nyour legs",
+     "a gentle\nfoam roll",
+     "a real\nmeal",
+     "water, even\nin the cold",
+     "a warm\nshower",
+     "an early\nnight"
+    ]
+   },
+   "fr": {
+    "titre": "*au retour*",
+    "legendes": [
+     "une soupe\nchaude",
+     "une boisson\nchaude",
+     "tes macros\nvia l’appli\ncalyra",
+     "du chaud sur\nles jambes",
+     "un peu de\nrouleau",
+     "un vrai\nrepas",
+     "de l’eau,\nmême l’hiver",
+     "une douche\nchaude",
+     "te coucher\ntôt"
+    ]
+   },
+   "de": {
+    "titre": "*danach*",
+    "legendes": [
+     "eine warme\nsuppe",
+     "ein heißes\ngetränk",
+     "makros in der\ncalyra-app",
+     "wärme auf\ndie beine",
+     "sanft\nausrollen",
+     "ein richtiges\nessen",
+     "wasser, auch\nbei kälte",
+     "eine warme\ndusche",
+     "früh ins\nbett"
+    ]
+   },
+   "it": {
+    "titre": "*al rientro*",
+    "legendes": [
+     "una zuppa\ncalda",
+     "una bevanda\ncalda",
+     "i tuoi macro\nnell’app\ncalyra",
+     "caldo sulle\ngambe",
+     "un po’ di\nrullo",
+     "un vero\npasto",
+     "acqua anche\ncol freddo",
+     "una doccia\ncalda",
+     "a letto\npresto"
+    ]
+   },
+   "es-419": {
+    "titre": "*de vuelta*",
+    "legendes": [
+     "una sopa\ncaliente",
+     "una bebida\ncaliente",
+     "tus macros en\nla app calyra",
+     "calor en\nlas piernas",
+     "un poco de\nrodillo",
+     "una comida\nreal",
+     "agua aunque\nhaga frío",
+     "una ducha\ncaliente",
+     "dormir\ntemprano"
+    ]
+   },
+   "hu": {
+    "titre": "*hazaérve*",
+    "legendes": [
+     "meleg\nleves",
+     "forró\nital",
+     "makrók a\ncalyra\nalkalmazásban",
+     "meleg a\nlábakra",
+     "egy kis\nhenger",
+     "rendes\nétel",
+     "víz hidegben\nis",
+     "meleg\nzuhany",
+     "korai\nlefekvés"
+    ]
+   },
+   "ro": {
+    "titre": "*acasă*",
+    "legendes": [
+     "o supă\ncaldă",
+     "o băutură\ncaldă",
+     "macro-urile\nîn aplicația\ncalyra",
+     "căldură pe\npicioare",
+     "puțin\nrulou",
+     "o masă\nadevărată",
+     "apă și\npe frig",
+     "un duș\ncald",
+     "culcare\ndevreme"
+    ]
+   },
+   "tr": {
+    "titre": "*eve dönünce*",
+    "legendes": [
+     "sıcak\nçorba",
+     "sıcak\niçecek",
+     "makrolar\ncalyra\nuygulamasında",
+     "bacaklara\nsıcak",
+     "biraz\nrulo",
+     "gerçek\nbir öğün",
+     "soğukta\nbile su",
+     "sıcak\nduş",
+     "erken\nuyku"
+    ]
+   },
+   "el": {
+    "titre": "*στο σπίτι*",
+    "legendes": [
+     "ζεστή\nσούπα",
+     "ζεστό\nρόφημα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ζέστη στα\nπόδια",
+     "λίγο\nρολό",
+     "κανονικό\nγεύμα",
+     "νερό και\nστο κρύο",
+     "ζεστό\nντους",
+     "νωρίς\nγια ύπνο"
+    ]
+   }
+  },
+  {
+   "type": "grille",
+   "images": [
+    "images/objets/gilet.png",
+    "images/objets/frontale.png",
+    "images/objets/telephone.png",
+    "images/objets/casquette.png",
+    "images/objets/tortue.png",
+    "images/objets/cone.png"
+   ],
+   "bon": true,
+   "en": {
+    "titre": "*running at dusk*",
+    "legendes": [
+     "a reflective\nvest",
+     "a\nheadlamp",
+     "share your\nroute",
+     "a light\ncap",
+     "slow down\nin the dark",
+     "lit\nstreets"
+    ]
+   },
+   "fr": {
+    "titre": "*si tu cours le soir*",
+    "legendes": [
+     "un gilet\nréfléchissant",
+     "une\nfrontale",
+     "dire où\ntu cours",
+     "une casquette\nclaire",
+     "ralentir\ndans le noir",
+     "des rues\néclairées"
+    ]
+   },
+   "de": {
+    "titre": "*laufen am abend*",
+    "legendes": [
+     "eine warn-\nweste",
+     "eine\nstirnlampe",
+     "route teilen",
+     "eine helle\nkappe",
+     "langsamer\nim dunkeln",
+     "beleuchtete\nstraßen"
+    ]
+   },
+   "it": {
+    "titre": "*se corri di sera*",
+    "legendes": [
+     "un gilet\nriflettente",
+     "una\nfrontale",
+     "condividi il\npercorso",
+     "un cappellino\nchiaro",
+     "rallenta\nal buio",
+     "strade\nilluminate"
+    ]
+   },
+   "es-419": {
+    "titre": "*si corres de noche*",
+    "legendes": [
+     "un chaleco\nreflejante",
+     "una lámpara\nde cabeza",
+     "comparte tu\nruta",
+     "una gorra\nclara",
+     "más lento\nen lo oscuro",
+     "calles\niluminadas"
+    ]
+   },
+   "hu": {
+    "titre": "*esti futás*",
+    "legendes": [
+     "láthatósági\nmellény",
+     "egy\nfejlámpa",
+     "oszd meg\naz útvonalad",
+     "világos\nsapka",
+     "lassíts\na sötétben",
+     "kivilágított\nutcák"
+    ]
+   },
+   "ro": {
+    "titre": "*dacă alergi seara*",
+    "legendes": [
+     "o vestă\nreflectantă",
+     "o\nfrontală",
+     "spune pe\nunde alergi",
+     "o șapcă\ndeschisă",
+     "încet\npe întuneric",
+     "străzi\nluminate"
+    ]
+   },
+   "tr": {
+    "titre": "*akşam koşarsan*",
+    "legendes": [
+     "yansıtıcı\nyelek",
+     "kafa\nlambası",
+     "rotanı\npaylaş",
+     "açık renk\nşapka",
+     "karanlıkta\nyavaşla",
+     "aydınlık\nsokaklar"
+    ]
+   },
+   "el": {
+    "titre": "*αν τρέχεις βράδυ*",
+    "legendes": [
+     "ανακλαστικό\nγιλέκο",
+     "φακός\nκεφαλής",
+     "πες πού\nτρέχεις",
+     "ανοιχτόχρωμο\nκαπέλο",
+     "πιο αργά\nστο σκοτάδι",
+     "φωτισμένοι\nδρόμοι"
+    ]
+   }
+  }
+ ]
+}

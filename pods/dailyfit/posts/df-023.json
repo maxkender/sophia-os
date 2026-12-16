@@ -1,0 +1,422 @@
+{
+ "id": "df-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+  "vues": 26500,
+  "publie_le": "2026-04-12",
+  "accroche": "If You Don’t Poop Daily… Causes Bloating (part 2)"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+ "titre": {
+  "en": "If You Don’t Poop Daily… Causes Bloating (part 2)",
+  "sr": "Ako ne kakiš svaki dan… Izaziva nadutost (2. deo)",
+  "hu": "Ha nem kakilsz minden nap… Puffadást okoz (2. rész)",
+  "it": "Se non vai di corpo ogni giorno… Causa gonfiore (parte 2)",
+  "pt-BR": "Se você não faz cocô todo dia… Causa inchaço (parte 2)",
+  "ro": "Dacă nu faci caca zilnic… Provoacă balonare (partea 2)",
+  "el": "Αν δεν πας τουαλέτα κάθε μέρα… Προκαλεί φούσκωμα (μέρος 2)"
+ },
+ "legendes": {
+  "en": "Part 2: what happens when you don’t poop daily.\n\n#guthealth #bloating",
+  "sr": "2. deo: šta se dešava kad ne kakiš svaki dan.\n\n#zdravljecreva #nadutost",
+  "hu": "2. rész: mi történik, ha nem kakilsz minden nap.\n\n#bélegészség #puffadás",
+  "it": "Parte 2: cosa succede se non vai di corpo ogni giorno.\n\n#saluteintestinale #gonfiore",
+  "pt-BR": "Parte 2: o que acontece quando você não faz cocô todo dia.\n\n#saudeintestinal #inchaço",
+  "ro": "Partea 2: ce se întâmplă când nu faci caca zilnic.\n\n#sanatateintestinala #balonare",
+  "el": "Μέρος 2: τι γίνεται όταν δεν πας τουαλέτα κάθε μέρα.\n\n#υγείαεντέρου #φούσκωμα"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7627820665885789461/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+   "slide": 1
+  },
+  "images/source/7627820665885789461/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+   "slide": 2
+  },
+  "images/source/7627820665885789461/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+   "slide": 3
+  },
+  "images/source/7616670308858219796/1.jpg": {
+   "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+   "slide": 1
+  },
+  "images/source/7627820665885789461/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+   "slide": 4
+  },
+  "images/source/7627820665885789461/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7627820665885789461",
+   "slide": 5
+  }
+ },
+ "notes": "Son « If You Don’t Poop Daily… Causes Bloating (part 2) » (26,5 k vues, 12/04). Ses 5 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices (sa phrase en Open Sans). Un point ajouté au milieu (03, la slide Calyra, celui de df-001) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 03 et 04 renumérotés 04 et 05. Aucune promesse ni conseil médical. 7 langues traduites à la main (15/12).",
+ "slides": [
+  {
+   "image": "images/source/7627820665885789461/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      100,
+      120,
+      880,
+      400
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 133,
+    "bas": 585,
+    "titre": {
+     "en": "If You Don’t Poop Daily…",
+     "sr": "Ako ne kakiš svaki dan…",
+     "hu": "Ha nem kakilsz minden nap…",
+     "it": "Se non vai di corpo ogni giorno…",
+     "pt-BR": "Se você não faz cocô todo dia…",
+     "ro": "Dacă nu faci caca zilnic…",
+     "el": "Αν δεν πας τουαλέτα κάθε μέρα…"
+    },
+    "sous_titre": {
+     "en": "Causes Bloating (part 2)",
+     "sr": "Izaziva nadutost (2. deo)",
+     "hu": "Puffadást okoz (2. rész)",
+     "it": "Causa gonfiore (parte 2)",
+     "pt-BR": "Causa inchaço (parte 2)",
+     "ro": "Provoacă balonare (partea 2)",
+     "el": "Προκαλεί φούσκωμα (μέρος 2)"
+    },
+    "mise": {
+     "taille": 136,
+     "largeur": 860,
+     "pas": 0.92,
+     "taille_sous": 70,
+     "ecart_sous": 0.45,
+     "largeur_sous": 900,
+     "sous_une_ligne": true
+    }
+   },
+   "fond": "images/fond/7627820665885789461/1.jpg"
+  },
+  {
+   "image": "images/source/7627820665885789461/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      376
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 478,
+    "numero": "01",
+    "titre": {
+     "en": "More cramps & pressure",
+     "sr": "Više grčeva i pritiska",
+     "hu": "Több görcs és nyomás",
+     "it": "Più crampi e pressione",
+     "pt-BR": "Mais cólicas e pressão",
+     "ro": "Mai multe crampe și presiune",
+     "el": "Περισσότερες κράμπες και πίεση"
+    },
+    "phrase": {
+     "en": "Constipation = Discomfort",
+     "sr": "Zatvor = nelagodnost",
+     "hu": "Székrekedés = kellemetlenség",
+     "it": "Stitichezza = fastidio",
+     "pt-BR": "Prisão de ventre = desconforto",
+     "ro": "Constipație = disconfort",
+     "el": "Δυσκοιλιότητα = δυσφορία"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 860
+    }
+   },
+   "fond": "images/fond/7627820665885789461/2.jpg"
+  },
+  {
+   "image": "images/source/7627820665885789461/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      376
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 478,
+    "numero": "02",
+    "titre": {
+     "en": "Your mood drops",
+     "sr": "Raspoloženje ti pada",
+     "hu": "Romlik a hangulatod",
+     "it": "Il tuo umore cala",
+     "pt-BR": "Seu humor cai",
+     "ro": "Starea de spirit îți scade",
+     "el": "Πέφτει η διάθεση"
+    },
+    "phrase": {
+     "en": "Gut health affects serotonin",
+     "sr": "Zdravlje creva utiče na serotonin",
+     "hu": "A bélrendszer hat a szerotoninra",
+     "it": "La salute intestinale influisce sulla serotonina",
+     "pt-BR": "A saúde intestinal afeta a serotonina",
+     "ro": "Sănătatea intestinală influențează serotonina",
+     "el": "Η υγεία του εντέρου επηρεάζει τη σεροτονίνη"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 860
+    }
+   },
+   "fond": "images/fond/7627820665885789461/3.jpg"
+  },
+  {
+   "image": "images/source/7616670308858219796/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      120,
+      440,
+      840,
+      580
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7,
+    "vide": true
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 760,
+    "numero": "03",
+    "titre": {
+     "en": "Bloated after carb-heavy meals",
+     "sr": "Nadutost posle mnogo ugljenih hidrata",
+     "hu": "Puffadás szénhidrátdús étkezés után",
+     "it": "Gonfiore dopo pasti ricchi di carboidrati",
+     "pt-BR": "Inchaço depois de muito carboidrato",
+     "ro": "Balonare după mese bogate în carbohidrați",
+     "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 880
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 810,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7616670308858219796/1-vide.jpg"
+  },
+  {
+   "image": "images/source/7627820665885789461/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      453
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 555,
+    "numero": "04",
+    "titre": {
+     "en": "Weird appetite changes",
+     "sr": "Čudne promene apetita",
+     "hu": "Furcsa étvágyváltozások",
+     "it": "Strani cambi di appetito",
+     "pt-BR": "Mudanças estranhas no apetite",
+     "ro": "Schimbări ciudate de apetit",
+     "el": "Περίεργες αλλαγές στην όρεξη"
+    },
+    "phrase": {
+     "en": "Too full or sudden cravings",
+     "sr": "Previše sita ili iznenadne žudnje",
+     "hu": "Túl teli vagy hirtelen sóvárgás",
+     "it": "Troppo piena o voglie improvvise",
+     "pt-BR": "Cheia demais ou desejos repentinos",
+     "ro": "Prea sătulă sau pofte bruște",
+     "el": "Πολύ χορτάτη ή ξαφνικές λιγούρες"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 860
+    }
+   },
+   "fond": "images/fond/7627820665885789461/4.jpg"
+  },
+  {
+   "image": "images/source/7627820665885789461/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      96,
+      960,
+      438
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 540,
+    "numero": "05",
+    "titre": {
+     "en": "Hard, painful poop",
+     "sr": "Tvrda, bolna stolica",
+     "hu": "Kemény, fájdalmas széklet",
+     "it": "Feci dure e dolorose",
+     "pt-BR": "Cocô duro e dolorido",
+     "ro": "Scaun tare și dureros",
+     "el": "Σκληρά, επώδυνα κόπρανα"
+    },
+    "phrase": {
+     "en": "The longer it stays → the drier it gets",
+     "sr": "Što duže ostaje → to je suvlja",
+     "hu": "Minél tovább marad → annál szárazabb",
+     "it": "Più resta → più si secca",
+     "pt-BR": "Quanto mais fica → mais seca",
+     "ro": "Cu cât stă mai mult → cu atât se usucă",
+     "el": "Όσο περισσότερο μένουν → τόσο ξεραίνονται"
+    },
+    "mise": {
+     "titre_haut": 78,
+     "taille_titre": 81,
+     "pas_titre": 1.07,
+     "largeur_titre": 880,
+     "police": "sans",
+     "taille_phrase": 51,
+     "ecart_phrase": 72,
+     "pas_phrase": 70,
+     "largeur_phrase": 960
+    }
+   },
+   "fond": "images/fond/7627820665885789461/5.jpg"
+  }
+ ]
+}

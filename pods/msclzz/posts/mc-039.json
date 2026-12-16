@@ -14,7 +14,11 @@
   "pt-BR": "Como fazer as pessoas amarem conversar com você",
   "es-419": "Cómo hacer que a la gente le encante hablar contigo",
   "pl": "Jak sprawić, żeby ludzie uwielbiali z tobą rozmawiać",
-  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali"
+  "cs": "Jak zařídit, aby si s tebou lidé rádi povídali",
+  "tr": "İnsanların Seninle Konuşmayı Sevmesini Nasıl Sağlarsın",
+  "hu": "Hogyan szeressenek veled az emberek beszélgetni",
+  "sr": "Kako učiniti da ljudi vole da razgovaraju s tobom",
+  "el": "Πώς να κάνεις τους ανθρώπους να λατρεύουν να μιλούν μαζί σου"
  },
  "legendes": {
   "en": "People don't remember what you said. They remember how it felt to talk to you.\n\n#psychology #charisma #socialskills #communication #conversation",
@@ -24,7 +28,11 @@
   "pt-BR": "As pessoas não lembram o que você disse. Lembram como foi conversar com você.\n\n#psicologia #carisma #habilidadessociais #comunicacao #conversa",
   "es-419": "La gente no recuerda lo que dijiste. Recuerda cómo se sintió hablar contigo.\n\n#psicologia #carisma #habilidadessociales #comunicacion #conversacion",
   "pl": "Ludzie nie pamiętają, co powiedziałeś. Pamiętają, jak się czuli, rozmawiając z tobą.\n\n#psychologia #charyzma #umiejetnoscispoleczne #komunikacja #rozmowa",
-  "cs": "Lidé si nepamatují, co jsi řekl. Pamatují si, jaké bylo s tebou mluvit.\n\n#psychologie #charisma #socialniinteligence #komunikace #rozhovor"
+  "cs": "Lidé si nepamatují, co jsi řekl. Pamatují si, jaké bylo s tebou mluvit.\n\n#psychologie #charisma #socialniinteligence #komunikace #rozhovor",
+  "tr": "İnsanlar ne söylediğini hatırlamaz. Seninle konuşmanın nasıl hissettirdiğini hatırlar.\n\n#psikoloji #karizma #sosyalbecerilar #iletisim #sohbet",
+  "hu": "Az emberek nem emlékeznek, mit mondtál. Arra emlékeznek, milyen érzés volt veled beszélni.\n\n#pszichologia #karizma #tarsasagikeszsegek #kommunikacio #beszelgetes",
+  "sr": "Ljudi ne pamte šta si rekao. Pamte kako je bilo razgovarati s tobom.\n\n#psihologija #harizma #socijalnevestine #komunikacija #razgovor",
+  "el": "Οι άνθρωποι δεν θυμούνται τι είπες. Θυμούνται πώς ήταν να μιλούν μαζί σου.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #επικοινωνία #συζήτηση"
  },
  "musique": {
   "titre": "son original - Trendformusic",
@@ -88,6 +96,18 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby si s tebou lidé {rádi povídali}"
+   },
+   "tr": {
+    "titre": "İnsanların {Seninle Konuşmayı Sevmesini} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan szeressenek {veled az emberek beszélgetni}"
+   },
+   "sr": {
+    "titre": "Kako učiniti da ljudi {vole da razgovaraju s tobom}"
+   },
+   "el": {
+    "titre": "Πώς να κάνεις τους ανθρώπους να {λατρεύουν να μιλούν μαζί σου}"
    }
   },
   {
@@ -173,7 +193,47 @@
      "Žádný nevyžaduje, abys mluvil víc."
     ]
    },
-   "hauteur": 300
+   "hauteur": 300,
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "İnsanlar nadiren ne söylediğini hatırlar. Söylerken nasıl hissettiklerini hatırlar.",
+     "Tanıdığın en iyi sohbet edenler en komik olanlar değildir. Kendini [ilginç] hissettirenlerdir.",
+     "Dört küçük alışkanlık işin çoğunu yapar.",
+     "Hiçbiri daha fazla konuşmanı gerektirmez."
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Az emberek ritkán emlékeznek arra, mit mondtál. Arra emlékeznek, hogyan érezték magukat közben.",
+     "A legjobb beszélgetőpartnerek nem a legviccesebbek. Azok, akik mellett [érdekesnek] érzed magad.",
+     "Négy apró szokás megteszi a munka nagy részét.",
+     "Egyik sem kíván tőled több beszédet."
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Ljudi retko pamte šta si rekao. Pamte kako su se osećali dok su govorili.",
+     "Najbolji sagovornici koje poznaješ nisu najsmešniji. To su oni uz koje se osećaš [zanimljivo.]",
+     "Četiri male navike rade većinu posla.",
+     "Nijedna ne traži da govoriš više."
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Οι άνθρωποι σπάνια θυμούνται τι είπες. Θυμούνται πώς ένιωσαν καθώς το έλεγαν.",
+     "Οι καλύτεροι συνομιλητές που ξέρεις δεν είναι οι πιο αστείοι. Είναι αυτοί δίπλα στους οποίους νιώθεις [ενδιαφέρων.]",
+     "Τέσσερις μικρές συνήθειες κάνουν το μεγαλύτερο μέρος της δουλειάς.",
+     "Καμία δεν απαιτεί να μιλάς περισσότερο."
+    ]
+   }
   },
   {
    "type": "etape",
@@ -256,6 +316,46 @@
     ],
     "apres": [
      "{Pauza říká: opravdu jsem to vnímal.}"
+    ]
+   },
+   "tr": {
+    "titre": "{İKİ SANİYE} BEKLE",
+    "avant": [
+     "Konuşmayı bitirdiklerinde hemen araya girme. Kafandan iki saniye say.",
+     "Çoğu insan karşısındaki durur durmaz cevap verir. Bu, sadece sıranı beklediğini gösterir."
+    ],
+    "apres": [
+     "{Bir duraklama şunu söyler: bunu gerçekten içime aldım.}"
+    ]
+   },
+   "hu": {
+    "titre": "VÁRJ {KÉT MÁSODPERCET}",
+    "avant": [
+     "Amikor befejezik, ne vágj közbe. Számolj el a fejedben kettőig.",
+     "A legtöbben azonnal válaszolnak, amint a másik elhallgat. Ez azt üzeni, hogy csak a sorodra vártál."
+    ],
+    "apres": [
+     "{A szünet azt mondja: tényleg megértettem.}"
+    ]
+   },
+   "sr": {
+    "titre": "SAČEKAJ {DVE SEKUNDE}",
+    "avant": [
+     "Kad završe, nemoj odmah da upadaš. Izbroj do dva u glavi.",
+     "Većina odgovara čim druga osoba stane. To im govori da si samo čekao svoj red."
+    ],
+    "apres": [
+     "{Pauza kaže: zaista sam to čuo.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΕΡΙΜΕΝΕ {ΔΥΟ ΔΕΥΤΕΡΟΛΕΠΤΑ}",
+    "avant": [
+     "Όταν τελειώσουν, μην πηδήξεις αμέσως. Μέτρα δύο δευτερόλεπτα στο μυαλό σου.",
+     "Οι περισσότεροι απαντούν τη στιγμή που σταματά ο άλλος. Αυτό τους λέει ότι απλώς περίμενες τη σειρά σου."
+    ],
+    "apres": [
+     "{Μια παύση λέει: πραγματικά το άκουσα αυτό.}"
     ]
    }
   },
@@ -349,6 +449,50 @@
     "apres": [
      "{Lidé nepotřebují chytrou odpověď. Potřebují důkaz, že jsi je slyšel.}"
     ]
+   },
+   "tr": {
+    "titre": "{ONLARIN SÖZCÜKLERİNİ} KULLAN",
+    "avant": [
+     "“Tam bir kâbustu” diyorlar. “Zor olmuş” deme.",
+     "“Kâbus mu? Ne oldu?” de. Tam olarak onların sözcüğünü tekrarla.",
+     "Sıradaki söyleyeceğini değil, ONLARIN söylediğini dinlediğini gösterir."
+    ],
+    "apres": [
+     "{İnsanlar zekice bir cevap istemez. Onları duyduğunun kanıtını ister.}"
+    ]
+   },
+   "hu": {
+    "titre": "HASZNÁLD {AZ Ő SZAVAIKAT}",
+    "avant": [
+     "Azt mondják: „ez egy rémálom volt.” Ne azt mondd: „nehéznek hangzik.”",
+     "Mondd: „rémálom? mi történt?” Ismételd meg pontosan az ő szavukat.",
+     "Megmutatja, hogy azt hallgattad, amit ŐK mondtak, nem azt, amit te akartál mondani."
+    ],
+    "apres": [
+     "{Az emberek nem okos választ várnak. Bizonyítékot, hogy meghallottad őket.}"
+    ]
+   },
+   "sr": {
+    "titre": "KORISTI {NJIHOVE REČI}",
+    "avant": [
+     "Kažu: „bila je to potpuna noćna mora.“ Nemoj reći: „zvuči teško.“",
+     "Reci: „noćna mora? šta se desilo?“ Ponovi njihovu tačnu reč.",
+     "Pokazuje da si slušao ono što su ONI rekli, a ne ono što si hteo da kažeš sledeće."
+    ],
+    "apres": [
+     "{Ljudima ne treba pametan odgovor. Treba im dokaz da si ih čuo.}"
+    ]
+   },
+   "el": {
+    "titre": "ΧΡΗΣΙΜΟΠΟΙΗΣΕ {ΤΙΣ ΛΕΞΕΙΣ ΤΟΥΣ}",
+    "avant": [
+     "Λένε: «ήταν εφιάλτης.» Μην πεις: «ακούγεται δύσκολο.»",
+     "Πες: «εφιάλτης; τι έγινε;» Επανάλαβε ακριβώς τη λέξη τους.",
+     "Δείχνει ότι άκουσες αυτό που είπαν ΕΚΕΙΝΟΙ, όχι αυτό που ήθελες να πεις μετά."
+    ],
+    "apres": [
+     "{Οι άνθρωποι δεν χρειάζονται έξυπνη απάντηση. Χρειάζονται απόδειξη ότι τους άκουσες.}"
+    ]
    }
   },
   {
@@ -439,6 +583,50 @@
     "apres": [
      "Každý den se naučím jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
      "{Zvědaví lidé kladou lepší otázky.}"
+    ]
+   },
+   "tr": {
+    "titre": "{EKLEYECEK BİR ŞEYİN} OLSUN",
+    "avant": [
+     "Her şeye meraklı olduğunda dinlemek kolaylaşır.",
+     "Ne kadar çok bilirsen, sorular o kadar doğal gelir."
+    ],
+    "apres": [
+     "Her gün {Sophia'da} kısa bir ders öğreniyorum, böylece hep elimde bir tane oluyor.",
+     "{Meraklı insanlar daha iyi sorular sorar.}"
+    ]
+   },
+   "hu": {
+    "titre": "{LEGYEN MIT} HOZZÁTENNED",
+    "avant": [
+     "A hallgatás könnyebb, ha mindenre kíváncsi vagy.",
+     "Minél többet tudsz, annál természetesebben jönnek a kérdések."
+    ],
+    "apres": [
+     "Minden nap tanulok egy rövid leckét a {Sophia} appon, így mindig van kéznél egy.",
+     "{A kíváncsi emberek jobb kérdéseket tesznek fel.}"
+    ]
+   },
+   "sr": {
+    "titre": "{IMAJ NEŠTO} DA DODAŠ",
+    "avant": [
+     "Slušanje je lakše kad si radoznao za sve.",
+     "Što više znaš, pitanja dolaze prirodnije."
+    ],
+    "apres": [
+     "Svaki dan naučim po jednu kratku lekciju na {Sophia,} pa uvek imam jednu pri ruci.",
+     "{Radoznali ljudi postavljaju bolja pitanja.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΝΑ ΕΧΕΙΣ ΚΑΤΙ} ΝΑ ΠΡΟΣΘΕΣΕΙΣ",
+    "avant": [
+     "Η ακρόαση γίνεται πιο εύκολη όταν είσαι περίεργος για όλα.",
+     "Όσο περισσότερα ξέρεις, οι ερωτήσεις έρχονται πιο φυσικά."
+    ],
+    "apres": [
+     "Μαθαίνω κάθε μέρα ένα σύντομο μάθημα στο {Sophia,} ώστε να έχω πάντα ένα έτοιμο.",
+     "{Οι περίεργοι άνθρωποι κάνουν καλύτερες ερωτήσεις.}"
     ]
    }
   },
@@ -532,6 +720,50 @@
     "apres": [
      "{Fakta vyplní rozhovor. Pocity z něj udělají nezapomenutelný.}"
     ]
+   },
+   "tr": {
+    "titre": "{DUYGUYU} SOR",
+    "avant": [
+     "Gerçekler kolay. Nerede. Ne zaman. Ne kadar.",
+     "Duygular ise söylemek istedikleri şey. “Nasıl hissettirdi?” “Aklından neler geçti?”",
+     "Bir duygu sorusu beş gerçek sorusundan iyidir."
+    ],
+    "apres": [
+     "{Gerçekler sohbeti doldurur. Duygular onu akılda kalıcı yapar.}"
+    ]
+   },
+   "hu": {
+    "titre": "KÉRDEZD AZ {ÉRZÉST}",
+    "avant": [
+     "A tények könnyűek. Hol. Mikor. Mennyi ideig.",
+     "Az érzések azok, amiket mondani akartak. „Milyen volt?” „Mi járt a fejedben?”",
+     "Egy érzéskérdés többet ér öt tényszerű kérdésnél."
+    ],
+    "apres": [
+     "{A tények kitöltik a beszélgetést. Az érzések emlékezetessé teszik.}"
+    ]
+   },
+   "sr": {
+    "titre": "PITAJ ZA {OSEĆAJ}",
+    "avant": [
+     "Činjenice su lake. Gde. Kad. Koliko dugo.",
+     "Osećanja su ono što su želeli da kažu. „Kako je to bilo?“ „Šta ti je prolazilo kroz glavu?“",
+     "Jedno pitanje o osećanju vredi više od pet pitanja o činjenicama."
+    ],
+    "apres": [
+     "{Činjenice popunjavaju razgovor. Osećanja ga čine nezaboravnim.}"
+    ]
+   },
+   "el": {
+    "titre": "ΡΩΤΑ ΓΙΑ ΤΟ {ΣΥΝΑΙΣΘΗΜΑ}",
+    "avant": [
+     "Τα γεγονότα είναι εύκολα. Πού. Πότε. Πόσο.",
+     "Τα συναισθήματα είναι αυτό που ήθελαν να πουν. «Πώς ήταν αυτό;» «Τι σου πέρασε από το μυαλό;»",
+     "Μία ερώτηση για συναίσθημα αξίζει περισσότερο από πέντε για γεγονότα."
+    ],
+    "apres": [
+     "{Τα γεγονότα γεμίζουν μια συζήτηση. Τα συναισθήματα την κάνουν αξέχαστη.}"
+    ]
    }
   },
   {
@@ -616,6 +848,46 @@
     "apres": [
      "{Nikdo nezapomene na toho, kdo si pamatoval.}"
     ]
+   },
+   "tr": {
+    "titre": "{SONRA} TEKRAR AÇ",
+    "avant": [
+     "Onları bir sonraki görüşünde: “dur, kız kardeşinle o iş nasıl bitti?”",
+     "Küçük bir ayrıntıyı hatırlamak, onlara hatırlanmaya değer olduklarını söyler."
+    ],
+    "apres": [
+     "{Hatırlayanı kimse unutmaz.}"
+    ]
+   },
+   "hu": {
+    "titre": "HOZD VISSZA {KÉSŐBB}",
+    "avant": [
+     "Legközelebb, amikor látod őket: „várj, hogy végződött az a dolog a húgoddal?”",
+     "Egy apró részlet megjegyzése azt üzeni nekik, hogy érdemes volt megjegyezni őket."
+    ],
+    "apres": [
+     "{Senki sem felejti el azt, aki emlékezett.}"
+    ]
+   },
+   "sr": {
+    "titre": "VRATI SE NA TO {KASNIJE}",
+    "avant": [
+     "Sledeći put kad ih vidiš: „čekaj, kako se završilo ono sa tvojom sestrom?“",
+     "Pamćenje jednog sitnog detalja govori im da je vredelo upamtiti ih."
+    ],
+    "apres": [
+     "{Niko ne zaboravlja onoga ko se setio.}"
+    ]
+   },
+   "el": {
+    "titre": "ΞΑΝΑΦΕΡΕ ΤΟ {ΑΡΓΟΤΕΡΑ}",
+    "avant": [
+     "Την επόμενη φορά που θα τους δεις: «στάσου, πώς τελείωσε εκείνο με την αδερφή σου;»",
+     "Το να θυμάσαι μια μικρή λεπτομέρεια τους λέει ότι άξιζε να τους θυμηθείς."
+    ],
+    "apres": [
+     "{Κανείς δεν ξεχνά αυτόν που θυμήθηκε.}"
+    ]
    }
   },
   {
@@ -699,6 +971,46 @@
     ],
     "apres": [
      "{Skvělí společníci nemluví víc. Nechají druhého cítit víc.}"
+    ]
+   },
+   "tr": {
+    "titre": "{ALTTAKİ} KURAL (BUNU KAYDET)",
+    "avant": [
+     "İki saniye bekle. Onların sözcüklerini kullan. Duyguyu sor. Sonra tekrar aç.",
+     "Bir sonraki sohbetinde sadece birini dene."
+    ],
+    "apres": [
+     "{Harika sohbet edenler daha çok konuşmaz. Karşısındakine daha çok hissettirir.}"
+    ]
+   },
+   "hu": {
+    "titre": "A SZABÁLY {A FELSZÍN ALATT} (MENTSD EL)",
+    "avant": [
+     "Várj két másodpercet. Használd az ő szavaikat. Kérdezd az érzést. Hozd vissza később.",
+     "A következő beszélgetésben csak az egyiket próbáld ki."
+    ],
+    "apres": [
+     "{A nagyszerű beszélgetőpartnerek nem beszélnek többet. A másikkal éreztetnek többet.}"
+    ]
+   },
+   "sr": {
+    "titre": "PRAVILO {ISPOD SVEGA} (SAČUVAJ OVO)",
+    "avant": [
+     "Sačekaj dve sekunde. Koristi njihove reči. Pitaj za osećaj. Vrati se na to kasnije.",
+     "Probaj samo jedno u sledećem razgovoru."
+    ],
+    "apres": [
+     "{Sjajni sagovornici ne govore više. Daju drugom da oseti više.}"
+    ]
+   },
+   "el": {
+    "titre": "Ο ΚΑΝΟΝΑΣ {ΑΠΟ ΚΑΤΩ} (ΚΡΑΤΑ ΤΟ)",
+    "avant": [
+     "Περίμενε δύο δευτερόλεπτα. Χρησιμοποίησε τις λέξεις τους. Ρώτα για το συναίσθημα. Ξαναφέρε το αργότερα.",
+     "Δοκίμασε μόνο ένα στην επόμενη συζήτησή σου."
+    ],
+    "apres": [
+     "{Οι σπουδαίοι συνομιλητές δεν μιλούν περισσότερο. Κάνουν τον άλλον να νιώθει περισσότερο.}"
     ]
    }
   }

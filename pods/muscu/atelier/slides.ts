@@ -36,6 +36,10 @@ GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 // Sa deuxième police, celle des valeurs de ses tableaux (« 10 POMPES ») : Poppins (OFL), latin et latin étendu ; le grec en Inter.
 GlobalFonts.registerFromPath(P("Poppins-400-latin.ttf"), "PoppinsL");
+// Montserrat gras (OFL) : les titres et les séries de @trainmystyle ; Open Sans gras (OFL) pour
+// le grec, que Montserrat n'a pas.
+GlobalFonts.registerFromPath(P("Montserrat-Bold.ttf"), "MontserratB");
+GlobalFonts.registerFromPath(P("OpenSans-700.ttf"), "OpenSansB");
 GlobalFonts.registerFromPath(P("Poppins-400-latin-ext.ttf"), "PoppinsX");
 const policeValeur = (langue: string, taille: number) => (langue === "el" ? `${taille}px Carte` : `${taille}px PoppinsL, PoppinsX`);
 
@@ -79,7 +83,7 @@ export type Bloc = {
   /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
   ombre?: boolean;
   /** « texte » : sa police de texte (Poppins, ses étiquettes « Blanc de poulet ») au lieu d'Anton ; « inter » : ses listes en sans humaniste (son planning de la semaine). */
-  police?: "texte" | "inter";
+  police?: "texte" | "inter" | "montserrat";
   /** Interligne, en multiple de la taille ; 1,1 par défaut. */
   interligne?: number;
   /** En capitales (par défaut), comme ses titres ; false pour ses répétitions (« 3 x 10 », « 3 x 30 sec »). */
@@ -201,11 +205,11 @@ function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
   let taille = b.taille;
   let ls: Morceau[][] = [];
   for (; taille >= b.taille * 0.55; taille -= 1) {
-    ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
+    ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : b.police === "montserrat" ? `${taille}px MontserratB, OpenSansB` : police(langue, taille);
     ls = couper(ctx, ms, largeur);
     if (ls.length <= max && ls.every((l) => ctx.measureText(l.map((m) => m.t).join(" ")).width <= largeur)) break;
   }
-  ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : police(langue, taille);
+  ctx.font = b.police === "texte" ? policeValeur(langue, taille) : b.police === "inter" ? `${taille}px Carte` : b.police === "montserrat" ? `${taille}px MontserratB, OpenSansB` : police(langue, taille);
   if (b.ajuste && ls.length === 1) {
     const larg = () => ctx.measureText(ls[0].map((m) => m.t).join(" ")).width;
     while (larg() < b.ajuste && taille < b.taille * 1.25 && larg() < largeur) {

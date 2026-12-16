@@ -10,15 +10,19 @@ import {
   NOMS_PAR_LANGUE,
 } from "../../../supabase/functions/_shared/persona_donnees";
 import {
+  HANDLE_COURT,
+  HANDLE_MIN,
   HANDLE_VALIDE,
   estPropre,
   MOTS_QUOTIDIEN,
   MOTS_QUOTIDIEN_F,
   MOTS_QUOTIDIEN_H,
+  racineAvecNombre,
   squelette,
   tirerDiminutif,
   tirerHandle,
   tirerNombre,
+  tirerNombreCourt,
 } from "../../../supabase/functions/_shared/persona_handle";
 import { HANDLE_MAX, composerIdentite, racineHandle } from "../../../supabase/functions/_shared/persona_identite";
 import { LANGUES_CIBLES } from "./langues";
@@ -119,21 +123,24 @@ describe("le @", () => {
           const id = composerIdentite({ langue: code, genre, labelNom: label, racinesPrises: new Set(), nomsPris: new Set(), annee: 2026 }, hasard);
           expect(id.handle, `${code} ${label} ${id.handle}`).toMatch(HANDLE_VALIDE);
           expect(id.handle.length, id.handle).toBeLessThanOrEqual(HANDLE_MAX);
-          expect(id.handle.length, id.handle).toBeGreaterThanOrEqual(5);
+          expect(id.handle.length, id.handle).toBeGreaterThanOrEqual(HANDLE_MIN);
           expect(id.handle).not.toMatch(/\.\./);
         }
       }
     }
   });
 
-  it("n'a aucun nombre une fois sur deux ; sinon 1 ou 2 chiffres le plus souvent, presque jamais une année", () => {
+  // 16/12 : les @ courts étaient pris sur TikTok (0 sur 24 gardés à 5-6 caractères).
+  it("fait au moins 10 caractères, et sous 13 finit par 2 à 4 chiffres ; presque jamais une année", () => {
     const handles = ["fr", "de", "pl", "en"].flatMap((l, i) => tirer(1000, 30 + i, l).map((x) => x.handle));
-    const sansChiffre = part(handles, (h) => !/\d/.test(h));
-    expect(sansChiffre).toBeGreaterThan(0.4);
-    expect(sansChiffre).toBeLessThan(0.6);
-    const avec = handles.filter((h) => /\d/.test(h));
-    const courts = part(avec, (h) => /(^|\D)\d{1,2}(\D|$)/.test(h));
-    expect(courts).toBeGreaterThan(0.55);
+    for (const h of handles) {
+      expect(h.length, h).toBeGreaterThanOrEqual(HANDLE_MIN);
+      if (h.length < HANDLE_COURT) expect(h, h).toMatch(/(^|\D)\d{2,4}$/);
+    }
+    // Les longs gardent parfois un @ sans nombre, comme les vrais comptes.
+    const longs = handles.filter((h) => h.length >= HANDLE_COURT);
+    expect(part(longs, (h) => !/\d/.test(h))).toBeGreaterThan(0.08);
+    expect(part(handles, (h) => h.length < HANDLE_COURT)).toBeGreaterThan(0.3);
     expect(part(handles, (h) => /(19[89]\d|200\d|201[0-2])(\D|$)/.test(h))).toBeLessThan(0.02);
   });
 
@@ -212,6 +219,15 @@ describe("le @", () => {
     for (let i = 0; i < 500; i += 1) {
       const n = tirerNombre(hasard);
       if (n !== null) expect(n).toMatch(/^\d{1,6}$/);
+      expect(tirerNombreCourt(hasard)).toMatch(/^\d{2,4}$/);
+    }
+    // Le @ de secours : assez long, jamais trop, sans séparateur en fin de racine.
+    for (const racine of ["lea", "zoe.", "maximilianmariaschneiderova", "kim_"]) {
+      const h = racineAvecNombre(racine, hasard);
+      expect(h.length, h).toBeGreaterThanOrEqual(HANDLE_MIN);
+      expect(h.length, h).toBeLessThanOrEqual(HANDLE_MAX);
+      expect(h, h).toMatch(HANDLE_VALIDE);
+      expect(h, h).toMatch(/[a-z]\d+$/);
     }
   });
 

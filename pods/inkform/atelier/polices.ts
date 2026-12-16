@@ -61,6 +61,7 @@ export const POLICE = {
   noto: "IK Noto Sans",
   notoGras: "IK Noto Sans Bold",
   notoItalNoir: "IK Noto Sans Black Italic",
+  gelasio: "IK Gelasio Bold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -102,5 +103,6 @@ const fichiers: Record<string, string> = {
   [POLICE.noto]: "NotoSans-400.ttf",
   [POLICE.notoGras]: "NotoSans-700.ttf",
   [POLICE.notoItalNoir]: "NotoSans-900i.ttf",
+  [POLICE.gelasio]: "Gelasio-700.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

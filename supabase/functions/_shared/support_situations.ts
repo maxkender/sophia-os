@@ -46,7 +46,7 @@ export const TEXTES_SITUATIONS = {
   bon_avis: "If you end properly, yes.",
   nom_compte: "Keep the assigned name, it's a themed account.",
   /** 12/12 (audit) : TikTok refuse le @ donné (pris ou invalide) : la recrue en crée un proche et le donne sur son dashboard (ChangerHandle). */
-  handle_pris: "If TikTok won't accept the exact @ you were given (already taken or not allowed), add a few digits, create the account, then enter the @ you created on your dashboard, in the step \"Create your TikTok account\" (field \"The @ you created\", then Save). We'll find your account from there.",
+  handle_pris: "If TikTok won't accept the exact @ you were given (already taken or not allowed), add a few digits, create the account, then enter the @ you created on your dashboard, in the step \"Create your TikTok account\" (field \"The @ you created\", then Save). We'll find your account from there. If that step is gone, open your post on the dashboard and paste its link: when it says the post is not on your account, tap \"Yes, @… is my account\" just below.",
   annule: "Your account has been cancelled.",
   verification: "We're checking the situation.",
   assistant_boucle: "Thanks for telling us. The team is fixing the Help assistant; you'll get a message here once it's done.",

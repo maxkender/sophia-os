@@ -1,0 +1,537 @@
+{
+ "id": "aw-051",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7693650058343877921",
+  "vues": 20600,
+  "publie_le": "2026-10-06",
+  "accroche": "non food things that were also bloating me"
+ },
+ "titre": {
+  "en": "non food things that were also bloating me",
+  "fr": "ce qui me faisait gonfler et qui n'était pas la nourriture",
+  "de": "dinge, die mich aufgebläht haben und kein essen waren",
+  "it": "cose che mi gonfiavano e non erano il cibo",
+  "hu": "nem étel dolgok, amiktől szintén puffadtam",
+  "ro": "lucruri care mă balonau și nu erau mâncarea",
+  "el": "πράγματα που με φούσκωναν και δεν ήταν το φαγητό"
+ },
+ "legendes": {
+  "en": "been loving this new format fr #guthealth #debloat #wellness #healthyhabits #fyp",
+  "fr": "j'adore ce nouveau format #guthealth #debloat #wellness #healthyhabits #fyp",
+  "de": "ich liebe dieses neue format #guthealth #debloat #wellness #healthyhabits #fyp",
+  "it": "adoro questo nuovo formato #guthealth #debloat #wellness #healthyhabits #fyp",
+  "hu": "imádom ezt az új formátumot #guthealth #debloat #wellness #healthyhabits #fyp",
+  "ro": "ador formatul ăsta nou #guthealth #debloat #wellness #healthyhabits #fyp",
+  "el": "λατρεύω αυτό το νέο format #guthealth #debloat #wellness #healthyhabits #fyp"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « been loving this new format fr » (20,6 k, 06/10, 2e de la liste ce jour ; couverture « non food things that were also bloating me », 7 slides). Ses 5 causes reprises dans l'ordre avec ses tips (le cycle, manger trop vite, le stress, le manque de sommeil, rester assise) au format des notes d'Emma ; sa dernière slide (son ebook, « link in bio ») devient la slide Calyra en 5e (V31) sur le fait de manger devant un écran. Faits vérifiés : Wald et al., Gastroenterology 1981 (transit plus lent en phase lutéale, sous progestérone) ; Hasler, Gastroenterology 2011 (aérophagie) ; Konturek et al., J Physiol Pharmacol 2011 (stress et intestin) ; Spiegel et al., Ann Intern Med 2004 (sommeil, ghréline et leptine) ; Robinson et al., Am J Clin Nutr 2013 (repas distraits) ; Dainese et al., Am J Med 2004 (l'activité physique accélère l'évacuation des gaz). Photos : banque de l'OS, sans célébrité, ni visage, ni marque, jamais utilisées dans le label.",
+ "banque": {
+  "images/banque/x1-couv-a.jpg": "c4321bc1-bc65-4599-ad65-abac70969a80",
+  "images/banque/x1-couv-b.jpg": "0928afed-5dfe-44f8-807f-f077c61b43af",
+  "images/banque/x1-cycle.jpg": "00aacea3-80ed-4777-8103-5a9d52a56309",
+  "images/banque/x1-fourchette.jpg": "6060e896-3cf6-4d74-afb7-8b65e7739060",
+  "images/banque/x1-douche.jpg": "091b128b-487f-477a-b434-c78d51009bf4",
+  "images/banque/repas-51.jpg": "9e16f14b-88ba-4472-87c7-2392bdf50e48",
+  "images/banque/x1-sommeil.jpg": "0c70d654-16bf-4a4b-8498-f844e98ba0b8",
+  "images/banque/x1-marche.jpg": "001f9af2-5cf7-403c-9358-abd83a934a62"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/x1-couv-a.jpg",
+    "images/banque/x1-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "non food things that were also bloating me",
+    "note": "(might be you too)"
+   },
+   "fr": {
+    "titre": "ce qui me faisait gonfler et qui n'était pas la nourriture",
+    "note": "(peut-être toi aussi)"
+   },
+   "de": {
+    "titre": "dinge, die mich aufgebläht haben und kein essen waren",
+    "note": "(vielleicht auch bei dir)"
+   },
+   "it": {
+    "titre": "cose che mi gonfiavano e non erano il cibo",
+    "note": "(forse anche tu)"
+   },
+   "hu": {
+    "titre": "nem étel dolgok, amiktől szintén puffadtam",
+    "note": "(talán nálad is)"
+   },
+   "ro": {
+    "titre": "lucruri care mă balonau și nu erau mâncarea",
+    "note": "(poate și la tine)"
+   },
+   "el": {
+    "titre": "πράγματα που με φούσκωναν και δεν ήταν το φαγητό",
+    "note": "(ίσως και σε σένα)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x1-cycle.jpg",
+   "en": {
+    "titre": "1. your _cycle_",
+    "intro": "the week before your period",
+    "paragraphes": [
+     "progesterone rises, which can slow digestion _and bring gas and bloating_",
+     "tip: a little more _soluble fiber_ that week"
+    ],
+    "chute": "cozy week, _gentle food_"
+   },
+   "fr": {
+    "titre": "1. ton _cycle_",
+    "intro": "la semaine avant tes règles",
+    "paragraphes": [
+     "la progestérone monte, ce qui peut ralentir la digestion _et donner gaz et ballonnements_",
+     "tip : un peu plus de _fibres solubles_ cette semaine-là"
+    ],
+    "chute": "semaine cocooning, _repas doux_"
+   },
+   "de": {
+    "titre": "1. dein _zyklus_",
+    "intro": "die woche vor deiner periode",
+    "paragraphes": [
+     "das progesteron steigt, was die verdauung bremsen _und blähungen bringen kann_",
+     "tipp: etwas mehr _lösliche ballaststoffe_ in der woche"
+    ],
+    "chute": "kuschelwoche, _sanftes essen_"
+   },
+   "it": {
+    "titre": "1. il tuo _ciclo_",
+    "intro": "la settimana prima del ciclo",
+    "paragraphes": [
+     "il progesterone sale, e può rallentare la digestione _e dare gas e gonfiore_",
+     "tip: un po' più di _fibre solubili_ quella settimana"
+    ],
+    "chute": "settimana cozy, _cibo delicato_"
+   },
+   "hu": {
+    "titre": "1. a _ciklusod_",
+    "intro": "a menstruáció előtti héten",
+    "paragraphes": [
+     "emelkedik a progeszteron, ami lassíthatja az emésztést, _és gázt, puffadást okozhat_",
+     "tipp: kicsit több _oldható rost_ azon a héten"
+    ],
+    "chute": "kényelmes hét, _kíméletes étel_"
+   },
+   "ro": {
+    "titre": "1. _ciclul_ tău",
+    "intro": "săptămâna dinainte de menstruație",
+    "paragraphes": [
+     "progesteronul crește, ceea ce poate încetini digestia _și aduce gaze și balonare_",
+     "sfat: puțin mai multe _fibre solubile_ în săptămâna aceea"
+    ],
+    "chute": "săptămână cozy, _mâncare blândă_"
+   },
+   "el": {
+    "titre": "1. ο _κύκλος_ σου",
+    "intro": "την εβδομάδα πριν την περίοδο",
+    "paragraphes": [
+     "η προγεστερόνη ανεβαίνει και μπορεί να αργήσει την πέψη _και να φέρει αέρια και φούσκωμα_",
+     "tip: λίγο περισσότερες _διαλυτές ίνες_ εκείνη την εβδομάδα"
+    ],
+    "chute": "χουχουλιάρικη εβδομάδα, _ήπιο φαγητό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x1-fourchette.jpg",
+   "en": {
+    "titre": "2. eating _too fast_",
+    "intro": "finishing lunch in five minutes",
+    "paragraphes": [
+     "when you eat quickly you swallow more air _and chew less_",
+     "tip: put your fork down _between bites_"
+    ],
+    "chute": "slow bites, _calm belly_"
+   },
+   "fr": {
+    "titre": "2. manger _trop vite_",
+    "intro": "finir son déjeuner en cinq minutes",
+    "paragraphes": [
+     "quand tu manges vite, tu avales plus d'air _et tu mâches moins_",
+     "tip : pose ta fourchette _entre deux bouchées_"
+    ],
+    "chute": "bouchées lentes, _ventre calme_"
+   },
+   "de": {
+    "titre": "2. _zu schnell_ essen",
+    "intro": "mittagessen in fünf minuten",
+    "paragraphes": [
+     "wenn du schnell isst, schluckst du mehr luft _und kaust weniger_",
+     "tipp: leg die gabel _zwischen den bissen_ ab"
+    ],
+    "chute": "langsame bissen, _ruhiger bauch_"
+   },
+   "it": {
+    "titre": "2. mangiare _troppo in fretta_",
+    "intro": "finire il pranzo in cinque minuti",
+    "paragraphes": [
+     "quando mangi in fretta ingoi più aria _e mastichi meno_",
+     "tip: appoggia la forchetta _tra un boccone e l'altro_"
+    ],
+    "chute": "bocconi lenti, _pancia calma_"
+   },
+   "hu": {
+    "titre": "2. _túl gyors_ evés",
+    "intro": "öt perc alatt bedobott ebéd",
+    "paragraphes": [
+     "ha gyorsan eszel, több levegőt nyelsz _és kevesebbet rágsz_",
+     "tipp: tedd le a villát _két falat között_"
+    ],
+    "chute": "lassú falatok, _nyugodt has_"
+   },
+   "ro": {
+    "titre": "2. mâncatul _prea repede_",
+    "intro": "prânzul terminat în cinci minute",
+    "paragraphes": [
+     "când mănânci repede înghiți mai mult aer _și mesteci mai puțin_",
+     "sfat: lasă furculița jos _între îmbucături_"
+    ],
+    "chute": "îmbucături lente, _burtă calmă_"
+   },
+   "el": {
+    "titre": "2. φαγητό _πολύ γρήγορα_",
+    "intro": "μεσημεριανό σε πέντε λεπτά",
+    "paragraphes": [
+     "όταν τρως γρήγορα καταπίνεις περισσότερο αέρα _και μασάς λιγότερο_",
+     "tip: άφησε το πιρούνι _ανάμεσα στις μπουκιές_"
+    ],
+    "chute": "αργές μπουκιές, _ήρεμη κοιλιά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x1-douche.jpg",
+   "en": {
+    "titre": "3. _stress_",
+    "intro": "your gut feels it too",
+    "paragraphes": [
+     "stress can put digestion _on pause_ through the gut-brain connection",
+     "tip: five slow breaths _before eating_"
+    ],
+    "chute": "breathe first, _then eat_"
+   },
+   "fr": {
+    "titre": "3. le _stress_",
+    "intro": "ton ventre le sent aussi",
+    "paragraphes": [
+     "le stress peut mettre la digestion _sur pause_ via le lien intestin-cerveau",
+     "tip : cinq respirations lentes _avant de manger_"
+    ],
+    "chute": "respire d'abord, _mange ensuite_"
+   },
+   "de": {
+    "titre": "3. _stress_",
+    "intro": "dein bauch spürt ihn auch",
+    "paragraphes": [
+     "stress kann die verdauung über die darm-hirn-achse _auf pause setzen_",
+     "tipp: fünf langsame atemzüge _vor dem essen_"
+    ],
+    "chute": "erst atmen, _dann essen_"
+   },
+   "it": {
+    "titre": "3. lo _stress_",
+    "intro": "anche la pancia lo sente",
+    "paragraphes": [
+     "lo stress può mettere la digestione _in pausa_ attraverso l'asse intestino-cervello",
+     "tip: cinque respiri lenti _prima di mangiare_"
+    ],
+    "chute": "prima respira, _poi mangia_"
+   },
+   "hu": {
+    "titre": "3. _stressz_",
+    "intro": "a hasad is érzi",
+    "paragraphes": [
+     "a stressz a bél-agy kapcsolaton át _szünetre teheti_ az emésztést",
+     "tipp: öt lassú levegővétel _evés előtt_"
+    ],
+    "chute": "előbb lélegezz, _aztán egyél_"
+   },
+   "ro": {
+    "titre": "3. _stresul_",
+    "intro": "și burta îl simte",
+    "paragraphes": [
+     "stresul poate pune digestia _pe pauză_ prin legătura intestin-creier",
+     "sfat: cinci respirații lente _înainte de masă_"
+    ],
+    "chute": "respiră întâi, _apoi mănâncă_"
+   },
+   "el": {
+    "titre": "3. το _άγχος_",
+    "intro": "το νιώθει και η κοιλιά σου",
+    "paragraphes": [
+     "το άγχος μπορεί να βάλει την πέψη _σε παύση_ μέσω του άξονα εντέρου-εγκεφάλου",
+     "tip: πέντε αργές ανάσες _πριν φας_"
+    ],
+    "chute": "πρώτα ανάσα, _μετά φαγητό_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-51.jpg",
+   "en": {
+    "titre": "4. eating _in front of a screen_",
+    "intro": "laptop open, fork in hand",
+    "paragraphes": [
+     "distracted eating makes it easy _to eat more than you planned_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "4. manger _devant un écran_",
+    "intro": "ordi ouvert, fourchette à la main",
+    "paragraphes": [
+     "manger distraite, c'est facile _de manger plus que prévu_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "4. essen _vor dem bildschirm_",
+    "intro": "laptop offen, gabel in der hand",
+    "paragraphes": [
+     "wer abgelenkt isst, isst leicht _mehr als geplant_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "4. mangiare _davanti a uno schermo_",
+    "intro": "laptop aperto, forchetta in mano",
+    "paragraphes": [
+     "mangiando distratta è facile _mangiare più del previsto_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "4. evés _képernyő előtt_",
+    "intro": "nyitott laptop, villa a kézben",
+    "paragraphes": [
+     "figyelmetlen evésnél könnyű _többet enni a tervezettnél_",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "4. mâncatul _în fața ecranului_",
+    "intro": "laptopul deschis, furculița în mână",
+    "paragraphes": [
+     "când mănânci distrasă e ușor _să mănânci mai mult decât voiai_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "4. φαγητό _μπροστά σε οθόνη_",
+    "intro": "laptop ανοιχτό, πιρούνι στο χέρι",
+    "paragraphes": [
+     "όταν τρως αφηρημένα είναι εύκολο _να φας περισσότερο απ' όσο ήθελες_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x1-sommeil.jpg",
+   "en": {
+    "titre": "5. _poor sleep_",
+    "intro": "one bad night, a sensitive gut",
+    "paragraphes": [
+     "a short night can affect your digestion _and your hunger hormones_",
+     "tip: a regular bedtime and _no screens 30 min before_"
+    ],
+    "chute": "rest well, _digest well_"
+   },
+   "fr": {
+    "titre": "5. le _manque de sommeil_",
+    "intro": "une mauvaise nuit, un ventre sensible",
+    "paragraphes": [
+     "une nuit trop courte peut jouer sur ta digestion _et tes hormones de la faim_",
+     "tip : un coucher régulier et _pas d'écran 30 min avant_"
+    ],
+    "chute": "bien dormir, _bien digérer_"
+   },
+   "de": {
+    "titre": "5. _schlechter schlaf_",
+    "intro": "eine schlechte nacht, ein empfindlicher bauch",
+    "paragraphes": [
+     "eine kurze nacht kann deine verdauung _und deine hungerhormone_ beeinflussen",
+     "tipp: feste schlafenszeit und _30 min vorher kein bildschirm_"
+    ],
+    "chute": "gut schlafen, _gut verdauen_"
+   },
+   "it": {
+    "titre": "5. _dormire male_",
+    "intro": "una brutta notte, una pancia sensibile",
+    "paragraphes": [
+     "una notte corta può influire sulla digestione _e sugli ormoni della fame_",
+     "tip: orario fisso e _niente schermi 30 min prima_"
+    ],
+    "chute": "dormi bene, _digerisci bene_"
+   },
+   "hu": {
+    "titre": "5. _rossz alvás_",
+    "intro": "egy rossz éjszaka, érzékeny has",
+    "paragraphes": [
+     "egy rövid éjszaka hathat az emésztésedre _és az éhséghormonjaidra_",
+     "tipp: rendszeres lefekvés és _30 perc képernyő nélkül előtte_"
+    ],
+    "chute": "jó alvás, _jó emésztés_"
+   },
+   "ro": {
+    "titre": "5. _somnul prost_",
+    "intro": "o noapte proastă, o burtă sensibilă",
+    "paragraphes": [
+     "o noapte scurtă îți poate afecta digestia _și hormonii foamei_",
+     "sfat: oră fixă de culcare și _fără ecrane cu 30 min înainte_"
+    ],
+    "chute": "dormi bine, _digeri bine_"
+   },
+   "el": {
+    "titre": "5. ο _κακός ύπνος_",
+    "intro": "μια κακή νύχτα, μια ευαίσθητη κοιλιά",
+    "paragraphes": [
+     "μια σύντομη νύχτα μπορεί να επηρεάσει την πέψη _και τις ορμόνες της πείνας_",
+     "tip: σταθερή ώρα ύπνου και _χωρίς οθόνες 30 λεπτά πριν_"
+    ],
+    "chute": "καλός ύπνος, _καλή πέψη_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/x1-marche.jpg",
+   "en": {
+    "titre": "6. _sitting_ all day",
+    "intro": "lunch, then straight back to the chair",
+    "paragraphes": [
+     "moving helps gas travel _through your gut_ instead of getting stuck",
+     "tip: a 10 minute walk _after eating_"
+    ],
+    "chute": "short walk, _lighter belly_"
+   },
+   "fr": {
+    "titre": "6. rester _assise_ toute la journée",
+    "intro": "déjeuner, puis direct sur la chaise",
+    "paragraphes": [
+     "bouger aide les gaz à avancer _dans ton intestin_ au lieu de rester coincés",
+     "tip : 10 minutes de marche _après le repas_"
+    ],
+    "chute": "petite marche, _ventre léger_"
+   },
+   "de": {
+    "titre": "6. den ganzen tag _sitzen_",
+    "intro": "mittagessen, dann direkt zurück zum stuhl",
+    "paragraphes": [
+     "bewegung hilft gasen, _durch den darm_ zu wandern, statt festzustecken",
+     "tipp: 10 minuten spazieren _nach dem essen_"
+    ],
+    "chute": "kurzer spaziergang, _leichter bauch_"
+   },
+   "it": {
+    "titre": "6. stare _seduta_ tutto il giorno",
+    "intro": "pranzo, poi subito in sedia",
+    "paragraphes": [
+     "muoversi aiuta l'aria a scorrere _nell'intestino_ invece di restare bloccata",
+     "tip: 10 minuti di camminata _dopo mangiato_"
+    ],
+    "chute": "breve passeggiata, _pancia leggera_"
+   },
+   "hu": {
+    "titre": "6. egész nap _ülni_",
+    "intro": "ebéd, aztán vissza a székbe",
+    "paragraphes": [
+     "a mozgás segít, hogy a gáz _továbbhaladjon a beledben_, és ne rekedjen bent",
+     "tipp: 10 perc séta _evés után_"
+    ],
+    "chute": "rövid séta, _könnyebb has_"
+   },
+   "ro": {
+    "titre": "6. să stai _jos_ toată ziua",
+    "intro": "prânz, apoi direct pe scaun",
+    "paragraphes": [
+     "mișcarea ajută gazele să înainteze _prin intestin_ în loc să rămână blocate",
+     "sfat: 10 minute de mers _după masă_"
+    ],
+    "chute": "plimbare scurtă, _burtă ușoară_"
+   },
+   "el": {
+    "titre": "6. _καθιστή_ όλη μέρα",
+    "intro": "μεσημεριανό και κατευθείαν στην καρέκλα",
+    "paragraphes": [
+     "η κίνηση βοηθά τα αέρια να προχωρούν _μέσα στο έντερο_ αντί να εγκλωβίζονται",
+     "tip: 10 λεπτά περπάτημα _μετά το φαγητό_"
+    ],
+    "chute": "μικρή βόλτα, _πιο ελαφριά κοιλιά_"
+   }
+  }
+ ]
+}

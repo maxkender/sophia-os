@@ -14,7 +14,11 @@
   "pt-BR": "Como fazer qualquer pessoa gostar de você",
   "es-419": "Cómo caerle bien a cualquiera",
   "pl": "Jak sprawić, żeby każdy cię polubił",
-  "cs": "Jak zařídit, aby tě měl každý rád"
+  "cs": "Jak zařídit, aby tě měl každý rád",
+  "tr": "Herkesin Seni Sevmesini Nasıl Sağlarsın",
+  "hu": "Hogyan szeressen meg bárki",
+  "sr": "Kako učiniti da te svako zavoli",
+  "el": "Πώς να σε συμπαθήσει οποιοσδήποτε"
  },
  "legendes": {
   "en": "People like you more when you stop trying so hard to be liked.\n\n#psychology #charisma #socialskills #confidence #humanbehavior",
@@ -24,7 +28,11 @@
   "pt-BR": "As pessoas gostam mais de você quando você para de tentar tanto ser gostado.\n\n#psicologia #carisma #habilidadessociais #confianca #comportamentohumano",
   "es-419": "Le caes mejor a la gente cuando dejas de esforzarte tanto por caerle bien.\n\n#psicologia #carisma #habilidadessociales #confianza #comportamientohumano",
   "pl": "Ludzie lubią cię bardziej, gdy przestajesz tak bardzo starać się być lubianym.\n\n#psychologia #charyzma #umiejetnoscispoleczne #pewnoscsiebie #zachowanialudzkie",
-  "cs": "Lidé tě mají radši, když se přestaneš tolik snažit být oblíbený.\n\n#psychologie #charisma #socialniinteligence #sebevedomi #lidskechovani"
+  "cs": "Lidé tě mají radši, když se přestaneš tolik snažit být oblíbený.\n\n#psychologie #charisma #socialniinteligence #sebevedomi #lidskechovani",
+  "tr": "İnsanlar, sevilmek için bu kadar uğraşmayı bıraktığında seni daha çok sever.\n\n#psikoloji #karizma #sosyalbecerilar #ozguven #insandavranisi",
+  "hu": "Az emberek jobban kedvelnek, ha abbahagyod, hogy annyira igyekezz megkedveltetni magad.\n\n#pszichologia #karizma #tarsasagikeszsegek #onbizalom #emberiviselkedes",
+  "sr": "Ljudi te više vole kad prestaneš toliko da se trudiš da te vole.\n\n#psihologija #harizma #socijalnevestine #samopouzdanje #ljudskoponasanje",
+  "el": "Οι άνθρωποι σε συμπαθούν περισσότερο όταν σταματάς να προσπαθείς τόσο πολύ να σε συμπαθήσουν.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #αυτοπεποίθηση #ανθρώπινηςυμπεριφορά"
  },
  "musique": {
   "titre": "mafios_4 - super slowed - 77yolan",
@@ -88,6 +96,18 @@
    },
    "cs": {
     "titre": "Jak zařídit, aby tě {měl každý rád}"
+   },
+   "tr": {
+    "titre": "Herkesin {Seni Sevmesini} Nasıl Sağlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan {szeressen meg} bárki"
+   },
+   "sr": {
+    "titre": "Kako učiniti da te {svako zavoli}"
+   },
+   "el": {
+    "titre": "Πώς να σε {συμπαθήσει} οποιοσδήποτε"
    }
   },
   {
@@ -172,7 +192,48 @@
      "Lidé, které má každý rád, se nesnaží vyhrát místnost. S nimi je [snadné být.]",
      "Tohle dělají jinak."
     ]
-   }
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Çoğu insan etkileyici olarak sevilmeye çalışır.",
+     "Genellikle tam tersi işler.",
+     "Herkesin sevdiği insanlar odayı kazanmaya çalışmaz. Yanlarında [rahat edilir.]",
+     "İşte farklı yaptıkları şey."
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "A legtöbben úgy próbálnak megkedveltetni magukat, hogy lenyűgözők akarnak lenni.",
+     "Általában fordítva működik.",
+     "Azokat, akiket mindenki szeret, nem az érdekli, hogy megnyerjék a termet. Velük [könnyű lenni.]",
+     "Íme, mit csinálnak másképp."
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Većina pokušava da bude voljena tako što je impresivna.",
+     "Obično radi obrnuto.",
+     "Ljudi koje svi vole ne pokušavaju da osvoje sobu. Uz njih je [lako biti.]",
+     "Evo šta rade drugačije."
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Οι περισσότεροι προσπαθούν να τους αγαπήσουν εντυπωσιάζοντας.",
+     "Συνήθως δουλεύει αντίστροφα.",
+     "Οι άνθρωποι που αγαπά όλος ο κόσμος δεν προσπαθούν να κερδίσουν την αίθουσα. Είναι [εύκολοι στη συναναστροφή.]",
+     "Να τι κάνουν διαφορετικά."
+    ]
+   },
+   "hauteur": 300
   },
   {
    "type": "etape",
@@ -255,6 +316,46 @@
     ],
     "apres": [
      "{Nikdo neroztaje před někým, kdo s ním soutěží.}"
+    ]
+   },
+   "tr": {
+    "titre": "{ETKİLEMEK} NEDEN ZIT SONUÇ VERİR",
+    "avant": [
+     "Terfini, gezini, tanıdığın kişiyi anlatıyorsun. Hepsi doğru.",
+     "Ama her cümle seni onların biraz üstüne koyuyor. Açıklayamadan önce hissediyorlar."
+    ],
+    "apres": [
+     "{İnsanlar kendileriyle yarışan birine ısınmaz.}"
+    ]
+   },
+   "hu": {
+    "titre": "MIÉRT {ÜT VISSZA} A LENYŰGÖZÉS",
+    "avant": [
+     "Megemlíted az előléptetést, az utat, az embert, akit ismersz. Mind igaz.",
+     "De minden mondat egy kicsit föléjük helyez. Érzik, mielőtt meg tudnák magyarázni."
+    ],
+    "apres": [
+     "{Az emberek nem melegednek fel valakihez, aki versenyez velük.}"
+    ]
+   },
+   "sr": {
+    "titre": "ZAŠTO {IMPRESIONIRANJE} IDE UNAZAD",
+    "avant": [
+     "Pomeneš unapređenje, putovanje, osobu koju poznaješ. Sve tačno.",
+     "Ali svaka rečenica te stavlja malo iznad njih. Osete to pre nego što mogu da objasne."
+    ],
+    "apres": [
+     "{Ljudi se ne zagreju za nekoga ko se takmiči s njima.}"
+    ]
+   },
+   "el": {
+    "titre": "ΓΙΑΤΙ ΤΟ {ΝΑ ΕΝΤΥΠΩΣΙΑΖΕΙΣ} ΓΥΡΝΑ ΜΠΟΥΜΕΡΑΓΚ",
+    "avant": [
+     "Αναφέρεις την προαγωγή, το ταξίδι, τον άνθρωπο που ξέρεις. Όλα αληθινά.",
+     "Αλλά κάθε πρόταση σε βάζει λίγο πάνω από αυτούς. Το νιώθουν πριν μπορέσουν να το εξηγήσουν."
+    ],
+    "apres": [
+     "{Οι άνθρωποι δεν ζεσταίνονται με κάποιον που ανταγωνίζεται μαζί τους.}"
     ]
    }
   },
@@ -348,6 +449,50 @@
     "apres": [
      "{Konkrétní kompliment dokazuje, že jsi dával pozor.}"
     ]
+   },
+   "tr": {
+    "titre": "{SOMUT} BİR İLTİFAT ET",
+    "avant": [
+     "“Harika görünüyorsun” kayıp gider.",
+     "“O kadar iyi anlattın ki sonunda anladım” ise yerine ulaşır.",
+     "Bir seçimi, bir çabayı, bir ayrıntıyı övün. Bir etiketi değil."
+    ],
+    "apres": [
+     "{Somut bir iltifat, dikkat ettiğini kanıtlar.}"
+    ]
+   },
+   "hu": {
+    "titre": "MONDJ {KONKRÉT} DICSÉRETET",
+    "avant": [
+     "A „jól nézel ki” lecsúszik.",
+     "A „olyan jól elmagyaráztad, hogy végre értem” célba talál.",
+     "Dicsérj egy döntést, egy erőfeszítést, egy részletet. Ne címkét."
+    ],
+    "apres": [
+     "{A konkrét dicséret bizonyítja, hogy figyeltél.}"
+    ]
+   },
+   "sr": {
+    "titre": "DAJ {KONKRETAN} KOMPLIMENT",
+    "avant": [
+     "„Odlično izgledaš“ samo sklizne.",
+     "„Tako si dobro objasnio da sam konačno shvatio“ pogodi.",
+     "Pohvali izbor, trud, detalj. Ne etiketu."
+    ],
+    "apres": [
+     "{Konkretan kompliment dokazuje da si obraćao pažnju.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΕΣ ΕΝΑ {ΣΥΓΚΕΚΡΙΜΕΝΟ} ΚΟΜΠΛΙΜΕΝΤΟ",
+    "avant": [
+     "Το «είσαι υπέροχος» γλιστράει.",
+     "Το «τα εξήγησες τόσο καλά που επιτέλους κατάλαβα» πετυχαίνει.",
+     "Έπαινε μια επιλογή, μια προσπάθεια, μια λεπτομέρεια. Όχι μια ταμπέλα."
+    ],
+    "apres": [
+     "{Ένα συγκεκριμένο κομπλιμέντο αποδεικνύει ότι πρόσεχες.}"
+    ]
    }
   },
   {
@@ -431,6 +576,46 @@
     ],
     "apres": [
      "{S dokonalým člověkem se nikdo nesblíží. Sblíží se se skutečným.}"
+    ]
+   },
+   "tr": {
+    "titre": "{KÜÇÜK BİR KUSURU} GÖSTER",
+    "avant": [
+     "Küçük şeyi kabul et. “Bugün aynı sayfayı dört kez okudum.”",
+     "Kusursuz görünen biri uzak hissettirir. Küçük bir sürçme, seni kendilerini benzettikleri biri yapar."
+    ],
+    "apres": [
+     "{Kimse kusursuz biriyle bağ kurmaz. Gerçek biriyle kurar.}"
+    ]
+   },
+   "hu": {
+    "titre": "MUTASS {EGY KIS HIBÁT}",
+    "avant": [
+     "Valld be az apróságot. „Ma négyszer olvastam el ugyanazt az oldalt.”",
+     "Aki tökéletesnek tűnik, távolinak érződik. Egy apró botlástól olyasvalaki leszel, akivel azonosulhatnak."
+    ],
+    "apres": [
+     "{Senki sem kötődik egy hibátlan emberhez. Egy valódihoz kötődik.}"
+    ]
+   },
+   "sr": {
+    "titre": "POKAŽI {JEDNU MALU MANU}",
+    "avant": [
+     "Priznaj sitnicu. „Danas sam isti list pročitao četiri puta.“",
+     "Ko deluje savršeno, deluje daleko. Mali posrtaj te čini nekim s kim mogu da se poistovete."
+    ],
+    "apres": [
+     "{Niko se ne vezuje za savršenu osobu. Vezuje se za pravu.}"
+    ]
+   },
+   "el": {
+    "titre": "ΔΕΙΞΕ {ΕΝΑ ΜΙΚΡΟ ΕΛΛΑΤΤΩΜΑ}",
+    "avant": [
+     "Παραδέξου το μικρό πράγμα. «Σήμερα διάβασα την ίδια σελίδα τέσσερις φορές.»",
+     "Όποιος φαίνεται τέλειος, φαίνεται μακρινός. Μια μικρή γκάφα σε κάνει κάποιον με τον οποίο μπορούν να ταυτιστούν."
+    ],
+    "apres": [
+     "{Κανείς δεν δένεται με έναν άψογο άνθρωπο. Δένεται με έναν αληθινό.}"
     ]
    }
   },
@@ -522,6 +707,50 @@
     "apres": [
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Zajímaví lidé nemusí zapůsobit.}"
+    ]
+   },
+   "tr": {
+    "titre": "{YENİ BİR ŞEY} GETİR",
+    "avant": [
+     "Rahat bir arkadaşlık, hep ilginç bir şeyi olan ve asla ilgi odağına ihtiyaç duymayan biridir.",
+     "Bu, içine aldığın şeylerden gelir, sahnelediklerinden değil."
+    ],
+    "apres": [
+     "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
+     "{İlginç insanların etkilemeye ihtiyacı yoktur.}"
+    ]
+   },
+   "hu": {
+    "titre": "{HOZZ VALAMI} ÚJAT",
+    "avant": [
+     "A kellemes társaság az, akinek mindig van valami érdekes mondanivalója, és sosem igényli a reflektorfényt.",
+     "Ez abból jön, amit befogadsz, nem abból, amit eljátszol."
+    ],
+    "apres": [
+     "Minden reggel tíz perc a {Sophia} appon, és sosem fogynak ki a beszélgetéstémák.",
+     "{Az érdekes embereknek nem kell lenyűgözniük.}"
+    ]
+   },
+   "sr": {
+    "titre": "{DONESI NEŠTO} NOVO",
+    "avant": [
+     "Prijatno društvo je neko ko uvek ima nešto zanimljivo i nikad ne treba reflektore.",
+     "To dolazi od onoga što upijaš, a ne od onoga što izvodiš."
+    ],
+    "apres": [
+     "Deset minuta na {Sophia} svakog jutra, i nikad mi ne ponestane tema za razgovor.",
+     "{Zanimljivi ljudi ne moraju da impresioniraju.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΦΕΡΕ ΚΑΤΙ} ΚΑΙΝΟΥΡΓΙΟ",
+    "avant": [
+     "Η ευχάριστη παρέα είναι κάποιος που έχει πάντα κάτι ενδιαφέρον και δεν χρειάζεται ποτέ τα φώτα.",
+     "Αυτό προέρχεται από όσα απορροφάς, όχι από όσα παίζεις."
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
+     "{Οι ενδιαφέροντες άνθρωποι δεν χρειάζεται να εντυπωσιάζουν.}"
     ]
    }
   },
@@ -615,6 +844,50 @@
     "apres": [
      "{Lidé si pamatují toho, kdo je nechal mluvit.}"
     ]
+   },
+   "tr": {
+    "titre": "{HİKÂYEYİ} BİTİRMELERİNE İZİN VER",
+    "avant": [
+     "Zaten duyduğun bir hikâyenin yarısındalar. Yine de bitirmelerine izin ver.",
+     "Kendi versiyonunla araya girmek, onlarınkinin önemli olmadığını söyler.",
+     "Sonunda güzel bir kahkaha sana hiçbir şeye mal olmaz."
+    ],
+    "apres": [
+     "{İnsanlar sözü kendilerine bırakanı hatırlar.}"
+    ]
+   },
+   "hu": {
+    "titre": "HAGYD, HOGY BEFEJEZZÉK {A TÖRTÉNETET}",
+    "avant": [
+     "Egy olyan történet felénél járnak, amit már hallottál. Hagyd, hogy így is befejezzék.",
+     "Ha a saját változatoddal félbeszakítod, azt üzened, hogy az övék nem számított.",
+     "Egy jó nevetés a végén nem kerül semmibe."
+    ],
+    "apres": [
+     "{Az emberek arra emlékeznek, aki átadta nekik a szót.}"
+    ]
+   },
+   "sr": {
+    "titre": "DOZVOLI IM DA ZAVRŠE {PRIČU}",
+    "avant": [
+     "U pola su priče koju si već čuo. Pusti ih da je ipak završe.",
+     "Upadanje sa tvojom verzijom govori im da njihova nije bila važna.",
+     "Dobar smeh na kraju te ništa ne košta."
+    ],
+    "apres": [
+     "{Ljudi pamte ko im je dao reč.}"
+    ]
+   },
+   "el": {
+    "titre": "ΑΦΗΣΕ ΤΟΥΣ ΝΑ ΤΕΛΕΙΩΣΟΥΝ {ΤΗΝ ΙΣΤΟΡΙΑ}",
+    "avant": [
+     "Είναι στη μέση μιας ιστορίας που έχεις ήδη ακούσει. Άφησέ τους να την τελειώσουν παρ' όλα αυτά.",
+     "Το να διακόψεις με τη δική σου εκδοχή τους λέει ότι η δική τους δεν μετρούσε.",
+     "Ένα καλό γέλιο στο τέλος δεν σου κοστίζει τίποτα."
+    ],
+    "apres": [
+     "{Οι άνθρωποι θυμούνται αυτόν που τους άφησε να μιλήσουν.}"
+    ]
    }
   },
   {
@@ -698,6 +971,46 @@
     ],
     "apres": [
      "{Lidé tě mají rádi, když přestaneš chtít být oblíbený a začneš je nechávat cítit se příjemně.}"
+    ]
+   },
+   "tr": {
+    "titre": "{SESSİZ} KURAL (BUNU KAYDET)",
+    "avant": [
+     "Yarışmayı bırak. Somut bir şeyi öv. Küçük bir kusuru kabul et. Bitirmelerine izin ver.",
+     "Birini seç ve bugün dene."
+    ],
+    "apres": [
+     "{Sevilmeye çalışmayı bırakıp onları rahat ettirmeye başladığında insanlar seni sever.}"
+    ]
+   },
+   "hu": {
+    "titre": "A {CSENDES} SZABÁLY (MENTSD EL)",
+    "avant": [
+     "Hagyd abba a versengést. Dicsérj meg valami konkrétat. Valld be egy kis hibádat. Hagyd, hogy befejezzék.",
+     "Válassz egyet, és próbáld ki ma."
+    ],
+    "apres": [
+     "{Az emberek akkor kedvelnek, ha abbahagyod a megkedveltetést, és elkezded kényelembe helyezni őket.}"
+    ]
+   },
+   "sr": {
+    "titre": "{TIHO} PRAVILO (SAČUVAJ OVO)",
+    "avant": [
+     "Prestani da se takmičiš. Pohvali nešto konkretno. Priznaj malu manu. Pusti ih da završe.",
+     "Izaberi jedno i probaj danas."
+    ],
+    "apres": [
+     "{Ljudi te vole kad prestaneš da pokušavaš da te vole i počneš da im budeš prijatan.}"
+    ]
+   },
+   "el": {
+    "titre": "Ο {ΗΣΥΧΟΣ} ΚΑΝΟΝΑΣ (ΚΡΑΤΑ ΤΟ)",
+    "avant": [
+     "Σταμάτα να ανταγωνίζεσαι. Έπαινε κάτι συγκεκριμένο. Παραδέξου ένα μικρό ελάττωμα. Άφησέ τους να τελειώσουν.",
+     "Διάλεξε ένα και δοκίμασέ το σήμερα."
+    ],
+    "apres": [
+     "{Οι άνθρωποι σε συμπαθούν όταν σταματάς να προσπαθείς να σε συμπαθήσουν και αρχίζεις να τους κάνεις να νιώθουν άνετα.}"
     ]
    }
   }

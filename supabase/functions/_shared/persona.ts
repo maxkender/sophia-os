@@ -7,7 +7,9 @@ import {
   type Genre,
   type ThemeLabel,
 } from "./label_theme.ts";
+import { identiteLibreSurTiktok, type LirePage } from "./persona_dispo.ts";
 import { composerIdentite, racineHandle } from "./persona_identite.ts";
+import { lireProfilTiktok } from "./profil_tiktok.ts";
 
 export type { Genre, ThemeLabel };
 export { genreDuLabel, themeDuLabel, normaliserLabel };
@@ -123,15 +125,30 @@ export async function genererIdentite(
   langue: string,
   genre: Genre,
   labelNom?: string | null,
+  options: {
+    /** 16/12 : lire la page TikTok du @ avant de le donner (persona_dispo.ts). Faux quand le @ ne servira pas. */
+    verifierTiktok?: boolean;
+    lire?: LirePage;
+  } = {},
 ): Promise<{ handle: string; nom: string; bio: string }> {
   const pris = await identitesPrises(supabase);
-  return composerIdentite({
-    langue,
-    genre,
-    labelNom,
-    ...pris,
-    annee: new Date().getUTCFullYear(),
-  });
+  const annee = new Date().getUTCFullYear();
+  const tirer = (exclues: ReadonlySet<string>) =>
+    composerIdentite({
+      langue,
+      genre,
+      labelNom,
+      racinesPrises: exclues.size > 0 ? new Set([...pris.racinesPrises, ...exclues]) : pris.racinesPrises,
+      nomsPris: pris.nomsPris,
+      annee,
+    });
+  if (options.verifierTiktok === false) return tirer(new Set());
+  const lire: LirePage = options.lire ?? ((h) => lireProfilTiktok(h, 6_000));
+  const { identite, statut, lectures, pris: prisTiktok } = await identiteLibreSurTiktok(tirer, lire);
+  console.log(
+    `[persona] @${identite.handle} : ${statut} (${lectures} lecture(s) TikTok${prisTiktok.length ? `, déjà pris : ${prisTiktok.join(", ")}` : ""})`,
+  );
+  return identite;
 }
 
 /**
@@ -189,7 +206,10 @@ export async function appliquerIdentiteInstantanee(
   // Genre du label (colonne) > heuristique nom > genre source.
   const genre = labelGenre ?? genreDuLabel(labelNom) ?? genreSource;
 
-  const identite = await genererIdentite(supabase, compte.langue, genre, labelNom);
+  // Un @ déjà posé (saisi par le HM) reste : inutile de lire TikTok pour un @ qui ne servira pas.
+  const identite = await genererIdentite(supabase, compte.langue, genre, labelNom, {
+    verifierTiktok: !compte.handle_tiktok,
+  });
   // La photo vient de la banque de l'application que le compte promeut
   // vraiment (un compte Atala reçoit une photo Atala), jamais d'une autre.
   const avatar = await avatarPourCompte(supabase, {

@@ -72,6 +72,7 @@ export const POLICE = {
   serifEtroit: "FG Noto Serif Condensed ExtraBold",
   serifTexte: "FG Noto Serif SemiCondensed",
   sacramento: "FG Sacramento",
+  italiqueFin: "FG Source Serif 4 Italic Display",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -119,3 +120,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "PlayfairDisplay-Italic-700.ttf"), PO
 GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerif-Condensed-800.ttf"), POLICE.serifEtroit);
 GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerif-SemiCondensed-400.ttf"), POLICE.serifTexte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Sacramento-400.ttf"), POLICE.sacramento);
+GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-Italic-Display-450.ttf"), POLICE.italiqueFin);

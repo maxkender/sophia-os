@@ -45,7 +45,10 @@ for (const langue of langues) {
   for (const [i, t] of tuiles.entries()) {
     const x = 8 + (i % col) * (lv + 8);
     const y = 8 + Math.floor(i / col) * (hv + 40);
-    ctx.drawImage(await loadImage(t.f), x, y, lv, hv);
+    // Une photo en largeur (gabarit « photo ») garde ses proportions, centrée dans sa case.
+    const im = await loadImage(t.f);
+    const e = Math.min(lv / im.width, hv / im.height);
+    ctx.drawImage(im, x + (lv - im.width * e) / 2, y + (hv - im.height * e) / 2, im.width * e, im.height * e);
     ctx.fillStyle = "#ffd76a";
     ctx.font = "22px sans-serif";
     ctx.fillText(t.legende, x + 4, y + hv + 28);

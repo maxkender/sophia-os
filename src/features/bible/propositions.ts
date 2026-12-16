@@ -118,8 +118,11 @@ export const compterPropositions = (tous: Proposition[]): { toutes: number; a_de
  */
 export interface FiltrePropositions {
   statut: FiltreStatut; recherche: string; section: Section | "sans" | "";
-  /** 14/12 (Max) : un seul label (son id), ou `CLE_CONCEPTS` pour les concepts nouveaux ; vide ou absent : tous. */
-  label?: string;
+  /**
+   * 16/12 (Max) : les labels choisis (leurs ids, `CLE_CONCEPTS` pour les concepts nouveaux), cochés dans l'onglet ;
+   * vide ou absent : tous. (Le 14/12, un seul label à la fois.)
+   */
+  labels?: readonly string[];
   /**
    * 14/12 (Max) : le résultat d'une recherche (un sujet, libre ou donné) : ses cartes à décider et celles mises à plus
    * tard, ensemble ; vide ou absent : toutes les recherches.
@@ -139,15 +142,15 @@ export function filtrerPropositions(tous: Proposition[], filtre: FiltrePropositi
       ? p.sujetId === filtre.sujetId
       : filtre.statut === "toutes" || (filtre.statut === "plus_tard" ? p.statut === "plus_tard" : p.statut === "propose"))
     && (!filtre.section || sectionDeLa(p) === filtre.section)
-    && (!filtre.label || cleLabelDe(p) === filtre.label)
+    && (!filtre.labels?.length || filtre.labels.includes(cleLabelDe(p)))
     && (!q || p.handle.includes(q) || (p.labelNom ?? "").toLowerCase().includes(q) || (p.concept ?? "").toLowerCase().includes(q)));
 }
 
 /**
  * 14/12 (Max) : les labels qu'on peut choisir dans l'onglet, avec leur nombre de cartes, par ordre alphabétique ; les
- * concepts nouveaux à la fin. Le label choisi reste dans la liste même quand il n'a plus de carte.
+ * concepts nouveaux à la fin. Un label choisi reste dans la liste même quand il n'a plus de carte.
  */
-export function labelsDesPropositions(ps: readonly Proposition[], choisi = ""): { cle: string; nom: string; n: number }[] {
+export function labelsDesPropositions(ps: readonly Proposition[], choisis: readonly string[] = []): { cle: string; nom: string; n: number }[] {
   const m = new Map<string, { cle: string; nom: string; n: number }>();
   for (const p of ps) {
     const cle = cleLabelDe(p);
@@ -155,7 +158,9 @@ export function labelsDesPropositions(ps: readonly Proposition[], choisi = ""): 
     x.n += 1;
     m.set(cle, x);
   }
-  if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: choisi === CLE_CONCEPTS ? "Concepts nouveaux" : "Label choisi", n: 0 });
+  for (const choisi of choisis) {
+    if (choisi && !m.has(choisi)) m.set(choisi, { cle: choisi, nom: choisi === CLE_CONCEPTS ? "Concepts nouveaux" : "Label choisi", n: 0 });
+  }
   return [...m.values()].sort((a, b) =>
     (a.cle === CLE_CONCEPTS ? 1 : 0) - (b.cle === CLE_CONCEPTS ? 1 : 0) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
 }
@@ -221,6 +226,30 @@ export interface BesoinLabel {
   sources: number | null;
   /** Comptes de la Bible déjà en route vers ce label (« À importer » ou « Prochain batch »). */
   enRoute: number;
+  /**
+   * 16/12 (Max) : la file de test des imports du label (`bleo_imports_manquants`) ; `null` : aucune place de test pour
+   * lui au dernier tirage ; absente : pas encore lue.
+   */
+  fileTest?: FileTestLabel | null;
+  /** 16/12 : un label qui ne fait que du podz (`labels_100_podz`) : on n'y importe rien. */
+  centPodz?: boolean;
+}
+
+/** 16/12 (Max) : la file de test des imports d'un label, telle que la compte `bleo_imports_manquants()`. */
+export interface FileTestLabel {
+  /** Tests par jour au dernier tirage (le plus grand des tests posés et de la capacité du label). */
+  rythme: number;
+  /** Jours de tests déjà en attente, à ce rythme, sans les imports à venir. */
+  jours: number;
+  /** Imports qui attendent leur test (dans leur limite d'âge), dont les récents (moins de `fraisJours`). */
+  imports: number;
+  importsFrais: number;
+  /** Imports acceptés ces 14 derniers jours : ce que ses sources actuelles apportent. */
+  acceptes14j: number;
+  /** Tests par contenu (2). */
+  passagesTest: number;
+  /** Un import récent (moins de 10 jours) passe en tête de la file de test. */
+  fraisJours: number;
 }
 
 /**
@@ -244,6 +273,112 @@ export function manquesDuLabel(b: BesoinLabel | null | undefined): string[] {
   if (b.reserveJours !== null && b.reserveJours < 7) manques.push("réserve basse");
   if (b.sources !== null && b.sources + b.enRoute < 3) manques.push("peu de sources");
   return manques;
+}
+
+/**
+ * 16/12 (Max) : « pour chaque label une notice sur le besoin ou pas d'importer (genre sur psycho pas besoin carrément,
+ * y'a peu de chance qu'ils aient le temps d'être testés) ». Un import neuf doit passer 2 tests avant d'être reposté ;
+ * il passe en tête de la file de test pendant 10 jours, puis derrière les autres. Il ne sert donc que si le label a des
+ * places de test libres :
+ *  - pas besoin : ses sources actuelles apportent déjà autant d'imports qu'il peut en tester (ou plus), ses imports
+ *    récents attendent déjà 10 jours ou plus, ou 14 jours de tests attendent : un import de plus a peu de chance d'être
+ *    testé à temps ;
+ *  - pas urgent : ses sources remplissent déjà 70 % de ses places de test, ou ses imports récents attendent 5 jours ;
+ *  - à importer : le reste (ses places de test partent ailleurs).
+ * Un label 100 % podz n'importe rien ; un label sur lequel aucun compte ne publie, ou sans place de test, n'en a pas
+ * besoin pour l'instant.
+ */
+export type VerdictImport = "importer" | "pas_urgent" | "pas_besoin";
+
+export interface ConseilImport {
+  verdict: VerdictImport;
+  /** En deux mots : « À importer », « Pas urgent », « Pas besoin d'importer »… */
+  titre: string;
+  /** Pourquoi, en une phrase, avec les chiffres. */
+  raison: string;
+}
+
+/** Part des places de test que les sources actuelles remplissent, au-delà de laquelle importer ne sert plus. */
+export const CHARGE_PLEINE = 1;
+export const CHARGE_PAS_URGENTE = 0.7;
+/** Jours de tests en attente au-delà desquels un import de plus n'a plus sa chance. */
+export const FILE_LONGUE_JOURS = 14;
+
+const pluriel = (n: number, mot: string) => `${mot}${n > 1 ? "s" : ""}`;
+
+export function conseilImport(b: BesoinLabel | null | undefined): ConseilImport | null {
+  if (!b) return null;
+  if (b.centPodz) return { verdict: "pas_besoin", titre: "Pas d'import", raison: "Label 100 % podz : un compte n'y sert que de modèle au podz, rien ne s'importe." };
+  if (b.demandeJour <= 0) return { verdict: "pas_besoin", titre: "Pas besoin pour l'instant", raison: "Aucun compte ne publie sur ce label : un import n'y servirait à personne." };
+  const f = b.fileTest;
+  if (f === undefined) return null;
+  if (f === null || f.rythme <= 0) {
+    return { verdict: "pas_besoin", titre: "Pas besoin pour l'instant", raison: "Aucune place de test pour ses imports au dernier tirage : un import n'y serait pas testé." };
+  }
+  const parContenu = Math.max(f.passagesTest, 1);
+  const testables = f.rythme / parContenu;
+  const flux = f.acceptes14j / 14;
+  const charge = flux / testables;
+  const attenteFrais = (f.importsFrais * parContenu) / f.rythme;
+  const pct = `${Math.round(charge * 100)} %`;
+  const debit = `~${nombreFr(flux, flux < 10 ? 1 : 0)} import${flux >= 2 ? "s" : ""} par jour pour ${nombreFr(testables, 1)} testable${testables >= 2 ? "s" : ""}`;
+  const attente = f.jours < 1
+    ? "sa file de test est vide"
+    : `${nombreFr(f.jours, f.jours < 10 ? 1 : 0)} j de tests déjà en attente (${f.imports} ${pluriel(f.imports, "import")})`;
+
+  if (charge >= CHARGE_PLEINE || attenteFrais >= f.fraisJours || f.jours >= FILE_LONGUE_JOURS) {
+    const recents = attenteFrais >= f.fraisJours
+      ? `, ${f.importsFrais} ${pluriel(f.importsFrais, "import")} ${f.importsFrais > 1 ? "récents attendent" : "récent attend"} déjà leur test (~${nombreFr(attenteFrais, 0)} j)`
+      : "";
+    return {
+      verdict: "pas_besoin",
+      titre: "Pas besoin d'importer",
+      raison: `Un nouvel import a peu de chance d'être testé à temps : ${attente}${recents}, et ses sources en apportent déjà ${debit}.`,
+    };
+  }
+  if (charge >= CHARGE_PAS_URGENTE || attenteFrais >= f.fraisJours / 2) {
+    return {
+      verdict: "pas_urgent",
+      titre: "Pas urgent",
+      raison: `Ses sources remplissent déjà ${pct} de ses places de test (${debit}) ; ${attente}. Seulement une très bonne source.`,
+    };
+  }
+  return {
+    verdict: "importer",
+    titre: "À importer",
+    raison: f.jours < 1
+      ? `Sa file de test est à sec : ses places de test partent ailleurs. Ses sources n'en remplissent que ${pct} (${debit}).`
+      : `Ses sources ne remplissent que ${pct} de ses places de test (${debit}) ; ${attente}.`,
+  };
+}
+
+/**
+ * 16/12 (Max) : « Labels en manque » coche les labels où importer sert (conseil « À importer ») ; tant que la file de
+ * test n'est pas lue, ceux à réserve basse ou à peu de sources.
+ */
+export function estEnManque(b: BesoinLabel | null | undefined): boolean {
+  const c = conseilImport(b);
+  return c ? c.verdict === "importer" : manquesDuLabel(b).length > 0;
+}
+
+/** 16/12 : la file de test de chaque label (par id), à partir de `bleo_imports_manquants()`. */
+export function filesTestParLabel(r: {
+  import_frais_jours?: number; passages_test?: number;
+  labels: readonly { label_id: string; rythme: number; jours: number; imports: number; imports_frais: number; acceptes_14j: number }[];
+}): Map<string, FileTestLabel> {
+  const m = new Map<string, FileTestLabel>();
+  for (const l of r.labels) {
+    m.set(l.label_id, {
+      rythme: Number(l.rythme) || 0,
+      jours: Number(l.jours) || 0,
+      imports: Number(l.imports) || 0,
+      importsFrais: Number(l.imports_frais) || 0,
+      acceptes14j: Number(l.acceptes_14j) || 0,
+      passagesTest: r.passages_test ?? 2,
+      fraisJours: r.import_frais_jours ?? 10,
+    });
+  }
+  return m;
 }
 
 export interface GroupeLabel {

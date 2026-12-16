@@ -18,6 +18,10 @@
  * TikTok ni passer son captcha ; on décide du compte sans fermer.
  * 15/12 (Max) : « Une par une » (TriUneParUne) : les cartes s'ouvrent l'une après l'autre, profil TikTok ouvert, pour
  * trier vite, aux boutons ou au clavier.
+ * 16/12 (Max) : « pouvoir choisir plusieurs labels à la fois à avoir dans les vues (et un choix « labels en manque » qui
+ * présélectionne tous les labels en manque de contenu), trucs à cocher idéalement ». Les labels se cochent (ChoixLabels) ;
+ * « Labels en manque » coche ceux où importer sert. Sous chaque label, une notice dit s'il faut importer ou pas
+ * (`conseilImport` : ses places de test, ce que ses sources apportent déjà).
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -33,10 +37,11 @@ import { TriUneParUne } from "./TriUneParUne";
 import { aUneFiche } from "./ficheStyle";
 import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
+import { NoticeImport, PastilleImport } from "./PastilleImport";
 import {
-  type BesoinLabel, compterPropositions, filtrerPropositions, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions,
-  appsDAbord, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel,
-  rangerPropositions, type ReferenceCompte,
+  appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, filtrerPropositions, type GroupeLabel,
+  jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin,
+  phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte, type VerdictImport,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
 import type { SujetRecherche } from "./sujets";
@@ -317,6 +322,7 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
   const reste = nb - visibles.length;
   const manques = manquesDuLabel(g.besoin);
   const concepts = !g.labelId;
+  const conseil = concepts ? null : conseilImport(g.besoin);
   const libres = g.propositions.filter((p) => !occupes.has(p.id));
   const refuserTout = (raison: string) => {
     const quoi = concepts ? "concepts nouveaux" : `propositions de ${g.nom}`;
@@ -358,6 +364,7 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
       <p className="text-[11px] leading-snug tabular-nums text-stone-500" data-testid={`besoin-${g.cle}`}>
         {concepts ? "Des formats qu'on n'a pas encore : de quoi faire un label ou un podz, pas des sources à importer telles quelles." : phraseBesoin(g.besoin)}
       </p>
+      {conseil && <NoticeImport conseil={conseil} testId={`import-${g.cle}`} />}
       <div className="flex flex-wrap gap-3">
         {visibles.map(tuile)}
       </div>
@@ -408,7 +415,82 @@ function ResultatRecherche({ sujet, aDecider, onFermer }: { sujet: SujetRecherch
   );
 }
 
-const CLASSE_CHOIX = "h-7 rounded-full border border-stone-200 bg-white pl-7 pr-2 text-xs text-stone-700 outline-none focus:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200";
+/** Un label à cocher : sa clé (id, ou « concepts »), son nom, son application, ses cartes et son conseil d'import. */
+export interface LabelACocher {
+  cle: string; nom: string; app: string | null; n: number; conseil: ConseilImport | null;
+  /** Coché par « Labels en manque » : importer y sert (et il a des cartes). */
+  enManque: boolean;
+}
+
+const RANG_VERDICT: Record<VerdictImport, number> = { importer: 0, pas_urgent: 1, pas_besoin: 2 };
+
+/** Les labels à cocher : ceux où importer sert d'abord, puis pas urgent, pas besoin, inconnu ; les concepts à la fin. */
+function ordonnerLabelsACocher(ls: readonly LabelACocher[]): LabelACocher[] {
+  const rang = (l: LabelACocher) => (l.cle === CLE_CONCEPTS ? 9 : l.conseil ? RANG_VERDICT[l.conseil.verdict] : 3);
+  return [...ls].sort((a, b) => rang(a) - rang(b) || a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }));
+}
+
+const memesCles = (a: readonly string[], b: readonly string[]) => a.length === b.length && a.every((x) => b.includes(x));
+
+/**
+ * 16/12 (Max) : les labels se cochent, plusieurs à la fois ; rien de coché : tous. « Labels en manque » coche d'un coup
+ * ceux où importer sert ; « Tous les labels » décoche tout.
+ */
+function ChoixLabels({ labels, choisis, onChoix, onFermer }: {
+  labels: LabelACocher[]; choisis: readonly string[]; onChoix: (cles: string[]) => void; onFermer: () => void;
+}) {
+  const enManque = labels.filter((l) => l.enManque).map((l) => l.cle);
+  const basculer = (cle: string) => onChoix(choisis.includes(cle) ? choisis.filter((c) => c !== cle) : [...choisis, cle]);
+  return (
+    <div className="w-full space-y-2 border-t border-stone-100 pt-2.5 dark:border-stone-800" id="choix-labels" data-testid="choix-labels">
+      <div className="flex flex-wrap items-center gap-2">
+        <p className="mr-auto text-xs text-stone-500">
+          Coche les labels à voir dans les vues (Par label, Par jour, Une par une) ; rien de coché : tous.
+        </p>
+        <button
+          type="button"
+          onClick={() => onChoix(enManque)}
+          disabled={enManque.length === 0}
+          title="Les labels où importer sert : leurs places de test ne sont pas remplies par leurs sources"
+          className={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS)}
+        >
+          Labels en manque ({enManque.length})
+        </button>
+        <button type="button" onClick={() => onChoix([])} disabled={choisis.length === 0} className={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS)}>
+          Tous les labels
+        </button>
+        <button type="button" onClick={onFermer} className={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS)}>
+          <X className="size-3.5" aria-hidden />Fermer
+        </button>
+      </div>
+      <ul className="grid gap-x-4 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+        {labels.map((l) => (
+          <li key={l.cle}>
+            <label className={cn("flex cursor-pointer items-center gap-2 rounded-md px-1.5 py-1 text-xs hover:bg-stone-50 dark:hover:bg-stone-800", l.n === 0 && "opacity-60")}>
+              <input
+                type="checkbox"
+                checked={choisis.includes(l.cle)}
+                onChange={() => basculer(l.cle)}
+                className="size-3.5 shrink-0 accent-stone-900 dark:accent-white"
+              />
+              <span className="min-w-0 truncate font-medium text-stone-800 dark:text-stone-100">{l.nom}</span>
+              {l.app && <span className="shrink-0 text-[10px] text-stone-400">{l.app}</span>}
+              <span className="shrink-0 tabular-nums text-stone-400">({l.n})</span>
+              {l.conseil && <PastilleImport conseil={l.conseil} court className="ml-auto" />}
+            </label>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/** Ce que dit le bouton des labels : « Tous les labels », le nom du label coché, ou « 3 labels ». */
+function resumeChoix(labels: readonly LabelACocher[], choisis: readonly string[]): string {
+  if (choisis.length === 0) return "Tous les labels";
+  if (choisis.length === 1) return labels.find((l) => l.cle === choisis[0])?.nom ?? "1 label";
+  return `${choisis.length} labels`;
+}
 
 export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes, sujet, onFermerSujet }: {
   propositions: Proposition[];
@@ -430,16 +512,26 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const [rangement, setRangement] = React.useState<Rangement>("label");
   const [ouverts, setOuverts] = React.useState<Set<string>>(new Set());
   const [partie, setPartie] = React.useState<"comptes" | "twitter">("comptes");
-  const [label, setLabel] = React.useState("");
+  // 16/12 : les labels cochés (rien : tous), et la liste à cocher ouverte ou non.
+  const [choisis, setChoisis] = React.useState<string[]>([]);
+  const [choixOuvert, setChoixOuvert] = React.useState(false);
   const tweets = useQuery({ queryKey: CLE_TWEETS, queryFn: lireTweets });
   const n = compterPropositions(propositions);
   const sujetId = sujet?.id;
   // Le résultat d'une recherche se lit côté comptes TikTok.
   React.useEffect(() => { if (sujetId) setPartie("comptes"); }, [sujetId]);
-  const filtre = { statut, recherche, section, label, sujetId };
-  // Les labels à choisir : ceux des cartes que les autres filtres laissent voir.
-  const sansLabel = filtrerPropositions(propositions, { ...filtre, label: "" }, sectionDe);
-  const labelsAChoisir = labelsDesPropositions(sansLabel, label);
+  const filtre = { statut, recherche, section, labels: choisis, sujetId };
+  const appDe = (labelId: string | null) => (labelId ? SECTIONS.find((x) => x.cle === sectionDe(labelId))?.libelle ?? null : null);
+  // Les labels à cocher : ceux des cartes que les autres filtres laissent voir, et ceux cochés.
+  const sansLabel = filtrerPropositions(propositions, { ...filtre, labels: [] }, sectionDe);
+  const labelsACocher = ordonnerLabelsACocher(labelsDesPropositions(sansLabel, choisis).map((l) => {
+    const concepts = l.cle === CLE_CONCEPTS;
+    const b = concepts ? null : besoins?.get(l.cle) ?? null;
+    return { ...l, app: concepts ? null : appDe(l.cle), conseil: concepts ? null : conseilImport(b), enManque: !concepts && l.n > 0 && estEnManque(b) };
+  }));
+  const enManque = labelsACocher.filter((l) => l.enManque).map((l) => l.cle);
+  const surEnManque = enManque.length > 0 && memesCles(choisis, enManque);
+  const conseils = new Map(labelsACocher.filter((l) => l.conseil).map((l) => [l.cle, l.conseil as ConseilImport]));
   const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
   const groupes = rangement !== "jour" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
   const appDeCarte = (p: Proposition) => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : null);
@@ -449,7 +541,6 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
       actions={actions} occupe={occupes.has(p.id)} parLabel={rangement === "label"} app={appDeCarte(p)}
     />
   );
-  const appDe = (labelId: string | null) => (labelId ? SECTIONS.find((x) => x.cle === sectionDe(labelId))?.libelle ?? null : null);
   const basculer = (cle: string) => setOuverts((s) => { const x = new Set(s); if (x.has(cle)) x.delete(cle); else x.add(cle); return x; });
 
   const parties: { cle: typeof partie; libelle: string; n: number | null }[] = [
@@ -492,15 +583,32 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
           </p>
         )}
         <div className="flex flex-wrap items-center gap-2">
-          <label className="relative">
-            <Tag className="pointer-events-none absolute left-2.5 top-1/2 size-3.5 -translate-y-1/2 text-stone-400" aria-hidden />
-            <select value={label} onChange={(e) => setLabel(e.target.value)} aria-label="Filtrer par label" className={cn(CLASSE_CHOIX, label && "border-stone-900 font-medium text-stone-900 dark:border-white dark:text-white")}>
-              <option value="">Tous les labels</option>
-              {labelsAChoisir.map((l) => <option key={l.cle} value={l.cle}>{l.nom} ({l.n})</option>)}
-            </select>
-          </label>
+          <button
+            type="button"
+            aria-expanded={choixOuvert}
+            aria-controls="choix-labels"
+            aria-label={`Choisir les labels : ${resumeChoix(labelsACocher, choisis)}`}
+            onClick={() => setChoixOuvert((o) => !o)}
+            className={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS, "max-w-64", choisis.length > 0 && "border-stone-900 text-stone-900 dark:border-white dark:text-white")}
+            data-testid="bouton-labels"
+          >
+            <Tag className="size-3.5 shrink-0 text-stone-400" aria-hidden />
+            <span className="truncate">{resumeChoix(labelsACocher, choisis)}</span>
+            <ChevronDown className={cn("size-3.5 shrink-0 transition", choixOuvert && "rotate-180")} aria-hidden />
+          </button>
+          <button
+            type="button"
+            aria-pressed={surEnManque}
+            onClick={() => setChoisis(surEnManque ? [] : enManque)}
+            disabled={enManque.length === 0 && !surEnManque}
+            title="Coche les labels où importer sert : leurs places de test ne sont pas remplies par leurs sources"
+            className={cn(CLASSE_BOUTON, surEnManque ? "border-stone-900 bg-stone-900 text-white dark:border-white dark:bg-white dark:text-stone-900" : CLASSE_BOUTON_REPOS)}
+          >
+            Labels en manque ({enManque.length})
+          </button>
           <Segments nom="Ranger les propositions" choix={RANGEMENTS} valeur={rangement} onChoix={setRangement} />
         </div>
+        {choixOuvert && <ChoixLabels labels={labelsACocher} choisis={choisis} onChoix={setChoisis} onFermer={() => setChoixOuvert(false)} />}
       </div>
 
       {sujet && <ResultatRecherche sujet={sujet} aDecider={propositions.filter((p) => p.sujetId === sujet.id).length} onFermer={onFermerSujet} />}
@@ -508,9 +616,9 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
       {rangement === "une" ? (
         <TriUneParUne
           ps={groupes.flatMap((g) => g.propositions)}
-          labels={rangerParLabel(propositions, { ...filtre, label: "" }, sectionDe, besoins ?? new Map())
+          labels={rangerParLabel(propositions, { ...filtre, labels: [] }, sectionDe, besoins ?? new Map())
             .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}
-          label={label} onLabel={setLabel}
+          choisis={choisis} onChoisir={setChoisis} conseils={conseils}
           actions={actions} occupes={occupes} handlesBible={handlesBible} references={references} appDe={appDeCarte}
           onQuitter={() => setRangement("label")}
         />

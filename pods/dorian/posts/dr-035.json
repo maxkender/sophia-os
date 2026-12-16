@@ -16,7 +16,18 @@
   "sv": "10/10-färdigheter att lära sig om du lätt blir uttråkad",
   "tr": "çabuk sıkılıyorsan öğrenmen gereken 10/10 beceriler",
   "hu": "10/10 készség, amit tanulj meg, ha hamar unatkozol",
-  "sr": "10/10 veštine ako ti brzo dosadi"
+  "sr": "10/10 veštine ako ti brzo dosadi",
+  "bg": "10/10 умения, ако ти омръзва лесно",
+  "cs": "10/10 dovedností, když tě všechno rychle omrzí",
+  "el": "10/10 δεξιότητες αν βαριέσαι εύκολα",
+  "es-419": "10/10 habilidades si te aburres fácil",
+  "fi": "10/10 taitoa, jos kyllästyt helposti",
+  "fr": "10/10 compétences si tu t'ennuies vite",
+  "hr": "10/10 vještina ako ti brzo dosadi",
+  "lt": "10/10 įgūdžių, jei greitai nusibosta",
+  "lv": "10/10 prasmes, ja tev ātri apnīk",
+  "pl": "10/10 umiejętności, jeśli szybko się nudzisz",
+  "sk": "10/10 zručností, keď ťa všetko rýchlo omrzí"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -27,7 +38,18 @@
   "sv": "#färdigheter #hobbyer #lärande #självutveckling",
   "tr": "#beceri #hobi #öğrenmek #kişiselgelişim",
   "hu": "#készségek #hobbi #tanulás #önfejlesztés",
-  "sr": "#veštine #samorazvoj #učenje #hobiji"
+  "sr": "#veštine #samorazvoj #učenje #hobiji",
+  "bg": "#ниша #умения #развитие #учене",
+  "cs": "#nika #dovednosti #seberozvoj #učení",
+  "el": "#niche #δεξιότητες #αυτοβελτίωση #μάθηση",
+  "es-419": "#nicho #habilidades #superación #aprender",
+  "fi": "#niche #taidot #itsensäkehittäminen #oppiminen",
+  "fr": "#niche #compétences #développementpersonnel #apprendre",
+  "hr": "#niša #vještine #samorazvoj #učenje",
+  "lt": "#niša #įgūdžiai #saviugda #mokymasis",
+  "lv": "#niša #prasmes #pašattīstība #mācības",
+  "pl": "#nisza #umiejętności #rozwój #nauka",
+  "sk": "#nika #zručnosti #sebarozvoj #učenie"
  },
  "musique": {
   "titre": "QUANTUM (Slowed) - PHNKR & dnvn & Phonk King",
@@ -81,6 +103,61 @@
     "titre": "10/10 veštine ako ti brzo dosadi",
     "image": "images/cerveau-36.jpg",
     "legende": "(projekti za vikend)"
+   },
+   "bg": {
+    "titre": "10/10 умения, ако ти омръзва лесно",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(проекти за уикенда)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností, když tě všechno rychle omrzí",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(víkendové projekty)"
+   },
+   "el": {
+    "titre": "10/10 δεξιότητες αν βαριέσαι εύκολα",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(projects για το σαββατοκύριακο)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades si te aburres fácil",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(proyectos de fin de semana)"
+   },
+   "fi": {
+    "titre": "10/10 taitoa, jos kyllästyt helposti",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(viikonloppuprojekteja)"
+   },
+   "fr": {
+    "titre": "10/10 compétences si tu t'ennuies vite",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(projets du week-end)"
+   },
+   "hr": {
+    "titre": "10/10 vještina ako ti brzo dosadi",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(projekti za vikend)"
+   },
+   "lt": {
+    "titre": "10/10 įgūdžių, jei greitai nusibosta",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(savaitgalio projektai)"
+   },
+   "lv": {
+    "titre": "10/10 prasmes, ja tev ātri apnīk",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(nedēļas nogales projekti)"
+   },
+   "pl": {
+    "titre": "10/10 umiejętności, jeśli szybko się nudzisz",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(projekty na weekend)"
+   },
+   "sk": {
+    "titre": "10/10 zručností, keď ťa všetko rýchlo omrzí",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(víkendové projekty)"
    }
   },
   {
@@ -129,6 +206,61 @@
     "titre": "Spidkjubing",
     "texte": "nauči metod za početnike za jedan vikend: sedam koraka, par poteza. posle toga je svako rešavanje mala trka sa samim sobom",
     "image": "images/objets/cube.png"
+   },
+   "bg": {
+    "titre": "Спийдкюбинг",
+    "texte": "научи метода за начинаещи за един уикенд: седем стъпки, шепа ходове. после всяко нареждане е малко състезание със самия теб",
+    "image": "images/objets/cube.png"
+   },
+   "cs": {
+    "titre": "Speedcubing",
+    "texte": "nauč se metodu pro začátečníky za víkend: sedm kroků, pár tahů. pak je každé složení malý závod sám se sebou",
+    "image": "images/objets/cube.png"
+   },
+   "el": {
+    "titre": "Speedcubing",
+    "texte": "μάθε τη μέθοδο για αρχάριους σε ένα σαββατοκύριακο: επτά βήματα, λίγες κινήσεις. μετά κάθε λύση είναι ένας μικρός αγώνας με τον εαυτό σου",
+    "image": "images/objets/cube.png"
+   },
+   "es-419": {
+    "titre": "Speedcubing",
+    "texte": "aprende el método para principiantes en un fin de semana: siete pasos, un puñado de movimientos. después, cada armado es una pequeña carrera contra ti mismo",
+    "image": "images/objets/cube.png"
+   },
+   "fi": {
+    "titre": "Speedcubing",
+    "texte": "opettele aloittelijan menetelmä viikonlopussa: seitsemän vaihetta, kourallinen liikkeitä. sen jälkeen jokainen ratkaisu on pieni kilpailu itseäsi vastaan",
+    "image": "images/objets/cube.png"
+   },
+   "fr": {
+    "titre": "Le speedcubing",
+    "texte": "apprends la méthode débutant en un week-end : sept étapes, une poignée de mouvements. ensuite, chaque résolution est une petite course contre toi-même",
+    "image": "images/objets/cube.png"
+   },
+   "hr": {
+    "titre": "Speedcubing",
+    "texte": "nauči metodu za početnike za jedan vikend: sedam koraka, šaka poteza. nakon toga svako slaganje je mala utrka sa samim sobom",
+    "image": "images/objets/cube.png"
+   },
+   "lt": {
+    "titre": "Greitasis kubo dėliojimas",
+    "texte": "išmok pradedančiųjų metodą per savaitgalį: septyni žingsniai, sauja judesių. po to kiekvienas sudėliojimas yra mažos lenktynės su savimi",
+    "image": "images/objets/cube.png"
+   },
+   "lv": {
+    "titre": "Spīdkubings",
+    "texte": "iemācies iesācēju metodi vienā nedēļas nogalē: septiņi soļi, sauja gājienu. pēc tam katra salikšana ir mazas sacīkstes pašam ar sevi",
+    "image": "images/objets/cube.png"
+   },
+   "pl": {
+    "titre": "Speedcubing",
+    "texte": "naucz się metody dla początkujących w weekend: siedem kroków, garść ruchów. potem każde ułożenie to mały wyścig z samym sobą",
+    "image": "images/objets/cube.png"
+   },
+   "sk": {
+    "titre": "Speedcubing",
+    "texte": "nauč sa metódu pre začiatočníkov za víkend: sedem krokov, pár ťahov. potom je každé zloženie malé preteky so sebou samým",
+    "image": "images/objets/cube.png"
    }
   },
   {
@@ -176,6 +308,61 @@
    "sr": {
     "titre": "Origami",
     "texte": "jedan kvadrat papira, bez lepka, bez makaza. ždral se pravi za oko 15 minuta. u japanu se kaže da 1.000 ždralova ispunjava želju",
+    "image": "images/grue-origami.jpg"
+   },
+   "bg": {
+    "titre": "Оригами",
+    "texte": "едно квадратче хартия, без лепило, без ножица. жеравът отнема около 15 минути. в япония казват, че 1000 сгънати жерава изпълняват желание",
+    "image": "images/grue-origami.jpg"
+   },
+   "cs": {
+    "titre": "Origami",
+    "texte": "jeden čtverec papíru, žádné lepidlo, žádné nůžky. jeřáb zabere asi 15 minut. v japonsku se říká, že 1000 složených jeřábů splní přání",
+    "image": "images/grue-origami.jpg"
+   },
+   "el": {
+    "titre": "Οριγκάμι",
+    "texte": "ένα τετράγωνο χαρτί, χωρίς κόλλα, χωρίς ψαλίδι. ένας γερανός θέλει περίπου 15 λεπτά. στην ιαπωνία λένε ότι 1.000 γερανοί πραγματοποιούν μια ευχή",
+    "image": "images/grue-origami.jpg"
+   },
+   "es-419": {
+    "titre": "Origami",
+    "texte": "un cuadrado de papel, sin pegamento, sin tijeras. una grulla lleva unos 15 minutos. en japón se dice que doblar 1.000 cumple un deseo",
+    "image": "images/grue-origami.jpg"
+   },
+   "fi": {
+    "titre": "Origami",
+    "texte": "yksi neliö paperia, ei liimaa, ei saksia. kurki vie noin 15 minuuttia. japanissa sanotaan, että 1 000 taiteltua kurkea toteuttaa toiveen",
+    "image": "images/grue-origami.jpg"
+   },
+   "fr": {
+    "titre": "L'origami",
+    "texte": "un carré de papier, sans colle, sans ciseaux. une grue prend environ 15 minutes. au japon, on dit qu'en plier 1 000 exauce un vœu",
+    "image": "images/grue-origami.jpg"
+   },
+   "hr": {
+    "titre": "Origami",
+    "texte": "jedan kvadrat papira, bez ljepila, bez škara. ždral traje oko 15 minuta. u japanu se kaže da 1000 savijenih ždralova ispunja želju",
+    "image": "images/grue-origami.jpg"
+   },
+   "lt": {
+    "titre": "Origamis",
+    "texte": "vienas kvadratinis popieriaus lapas, be klijų, be žirklių. gervė užtrunka apie 15 minučių. japonijoje sakoma, kad 1000 gervių išpildo norą",
+    "image": "images/grue-origami.jpg"
+   },
+   "lv": {
+    "titre": "Origami",
+    "texte": "viens papīra kvadrāts, bez līmes, bez šķērēm. dzērve aizņem apmēram 15 minūtes. japānā saka, ka 1000 salocītu dzērvju piepilda vēlēšanos",
+    "image": "images/grue-origami.jpg"
+   },
+   "pl": {
+    "titre": "Origami",
+    "texte": "jeden kwadrat papieru, bez kleju, bez nożyczek. żuraw zajmuje około 15 minut. w japonii mówi się, że złożenie 1000 żurawi spełnia życzenie",
+    "image": "images/grue-origami.jpg"
+   },
+   "sk": {
+    "titre": "Origami",
+    "texte": "jeden štvorec papiera, žiadne lepidlo, žiadne nožnice. žeriav zaberie asi 15 minút. v japonsku sa hovorí, že 1000 poskladaných žeriavov splní želanie",
     "image": "images/grue-origami.jpg"
    }
   },
@@ -226,6 +413,61 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. svaki dan druga tema, pa nikad ne dosadi",
     "telephone": "quiz"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "това отварям вместо да скролвам: един урок, един куиз, готово. всеки ден различна тема, така че никога не омръзва",
+    "telephone": "quiz"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. každý den jiné téma, takže to nikdy neomrzí",
+    "telephone": "quiz"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. κάθε μέρα άλλο θέμα, οπότε δεν βαριέσαι ποτέ",
+    "telephone": "quiz"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. un tema distinto cada día, así nunca aburre",
+    "telephone": "quiz"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "tämän avaan scrollaamisen sijaan: yksi oppitunti, yksi visa, valmis. joka päivä eri aihe, joten se ei koskaan kyllästytä",
+    "telephone": "quiz"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. un sujet différent chaque jour, donc on ne s'en lasse jamais",
+    "telephone": "quiz"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ovo otvaram umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. svaki dan druga tema, pa nikad ne dosadi",
+    "telephone": "quiz"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "tai atsidarau vietoj naršymo: viena pamoka, viena viktorina, ir viskas. kasdien kita tema, tad niekada nenusibosta",
+    "telephone": "quiz"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "to atveru skrollēšanas vietā: viena nodarbība, viens tests, gatavs. katru dienu cita tēma, tāpēc nekad neapnīk",
+    "telephone": "quiz"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "to otwieram zamiast scrollować: jedna lekcja, jeden quiz, koniec. codziennie inny temat, więc nigdy się nie nudzi",
+    "telephone": "quiz"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. každý deň iná téma, takže to nikdy neomrzí",
+    "telephone": "quiz"
    }
   },
   {
@@ -274,6 +516,61 @@
     "titre": "Znakovna abeceda",
     "texte": "nauči abecedu prstima u svojoj zemlji: 26 oblika šake. za nedelju dana možeš gluvoj osobi da speluješ svoje ime",
     "image": "images/mains-signes.jpg"
+   },
+   "bg": {
+    "titre": "Дактилната азбука",
+    "texte": "научи жестовата азбука на твоята държава: по една форма на ръката за буква. седмица и можеш да кажеш името си на глух човек",
+    "image": "images/mains-signes.jpg"
+   },
+   "cs": {
+    "titre": "Prstová abeceda",
+    "texte": "nauč se prstovou abecedu znakového jazyka své země: jeden tvar ruky na písmeno. týden a hláskuješ své jméno neslyšícímu",
+    "image": "images/mains-signes.jpg"
+   },
+   "el": {
+    "titre": "Το δακτυλικό αλφάβητο",
+    "texte": "μάθε το δακτυλικό αλφάβητο της νοηματικής της χώρας σου: ένα σχήμα του χεριού για κάθε γράμμα. σε μια βδομάδα συλλαβίζεις το όνομά σου σε κωφό",
+    "image": "images/mains-signes.jpg"
+   },
+   "es-419": {
+    "titre": "El alfabeto dactilológico",
+    "texte": "aprende el alfabeto manual de la lengua de señas de tu país: una forma de mano por letra. en una semana deletreas tu nombre a una persona sorda",
+    "image": "images/mains-signes.jpg"
+   },
+   "fi": {
+    "titre": "Sormiaakkoset",
+    "texte": "opettele oman maasi viittomakielen sormiaakkoset: yksi käden muoto per kirjain. viikossa osaat tavata nimesi kuurolle",
+    "image": "images/mains-signes.jpg"
+   },
+   "fr": {
+    "titre": "L'alphabet dactylologique",
+    "texte": "apprends l'alphabet manuel de la langue des signes de ton pays : une forme de main par lettre. en une semaine, tu épelles ton prénom à une personne sourde",
+    "image": "images/mains-signes.jpg"
+   },
+   "hr": {
+    "titre": "Abeceda prstima",
+    "texte": "nauči abecedu prstima znakovnog jezika svoje zemlje: jedan oblik šake po slovu. tjedan dana i možeš sricati ime gluhoj osobi",
+    "image": "images/mains-signes.jpg"
+   },
+   "lt": {
+    "titre": "Pirštų abėcėlė",
+    "texte": "išmok savo šalies gestų kalbos pirštų abėcėlę: viena rankos forma kiekvienai raidei. per savaitę galėsi kurčiajam paraidžiui pasakyti savo vardą",
+    "image": "images/mains-signes.jpg"
+   },
+   "lv": {
+    "titre": "Pirkstu ābece",
+    "texte": "iemācies savas valsts zīmju valodas pirkstu ābeci: viena rokas forma katram burtam. nedēļā vari nedzirdīgam pateikt savu vārdu pa burtiem",
+    "image": "images/mains-signes.jpg"
+   },
+   "pl": {
+    "titre": "Alfabet palcowy",
+    "texte": "naucz się alfabetu palcowego języka migowego swojego kraju: jeden układ dłoni na literę. tydzień i przeliterujesz swoje imię osobie głuchej",
+    "image": "images/mains-signes.jpg"
+   },
+   "sk": {
+    "titre": "Prstová abeceda",
+    "texte": "nauč sa prstovú abecedu posunkového jazyka svojej krajiny: jeden tvar ruky na písmeno. týždeň a vyhláskuješ svoje meno nepočujúcemu",
+    "image": "images/mains-signes.jpg"
    }
   },
   {
@@ -321,6 +618,61 @@
    "sr": {
     "titre": "Kaligrafija",
     "texte": "flomaster sa četkicom i papir sa linijama. deset minuta sporih, pažljivih slova dnevno čudno smiruje, a i rukopis ti postaje lepši",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "bg": {
+    "titre": "Калиграфия",
+    "texte": "четка-писалка и листове с редове. по десет минути на ден бавни, внимателни букви странно успокояват, а и почеркът ти се подобрява",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "cs": {
+    "titre": "Kaligrafie",
+    "texte": "štětcové pero a linkovaný papír. deset minut denně pomalých, pečlivých písmen zvláštně uklidňuje a navíc se ti zlepší písmo",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "el": {
+    "titre": "Καλλιγραφία",
+    "texte": "ένα μαρκαδόρο-πινέλο και χαρτί με γραμμές. δέκα λεπτά τη μέρα αργά, προσεκτικά γράμματα σε ηρεμούν περίεργα, και βελτιώνεται και ο γραφικός σου χαρακτήρας",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "es-419": {
+    "titre": "Caligrafía",
+    "texte": "un plumón de punta pincel y hojas rayadas. diez minutos al día de letras lentas y cuidadas relajan de forma rara, y además mejora tu letra",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "fi": {
+    "titre": "Kalligrafia",
+    "texte": "sivellinkynä ja viivoitettua paperia. kymmenen minuuttia päivässä hitaita, huolellisia kirjaimia rauhoittaa oudosti, ja käsialasikin paranee",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "fr": {
+    "titre": "La calligraphie",
+    "texte": "un feutre pinceau et du papier ligné. dix minutes par jour de lettres lentes et appliquées, c'est bizarrement apaisant, et ton écriture s'améliore aussi",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "hr": {
+    "titre": "Kaligrafija",
+    "texte": "flomaster s vrhom kista i papir s crtama. deset minuta dnevno sporih, pažljivih slova čudno smiruje, a i rukopis ti se popravi",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "lt": {
+    "titre": "Kaligrafija",
+    "texte": "teptukinis rašiklis ir liniuotas popierius. dešimt minučių per dieną lėtų, kruopščių raidžių keistai ramina, o ir rašysena pagerėja",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "lv": {
+    "titre": "Kaligrāfija",
+    "texte": "otas flomāsters un līniju papīrs. desmit minūtes dienā lēnu, rūpīgu burtu dīvaini nomierina, un arī rokraksts uzlabojas",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "pl": {
+    "titre": "Kaligrafia",
+    "texte": "pisak pędzelkowy i papier w linie. dziesięć minut dziennie powolnych, starannych liter dziwnie uspokaja, a do tego poprawia się charakter pisma",
+    "image": "images/femme-ecrivant.jpg"
+   },
+   "sk": {
+    "titre": "Kaligrafia",
+    "texte": "štetcové pero a linajkový papier. desať minút denne pomalých, starostlivých písmen zvláštne upokojuje a navyše sa ti zlepší písmo",
     "image": "images/femme-ecrivant.jpg"
    }
   }

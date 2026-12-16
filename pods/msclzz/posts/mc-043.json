@@ -14,7 +14,11 @@
   "pt-BR": "Como saber se alguém gosta de você em segredo",
   "es-419": "Cómo saber si le gustas a alguien en secreto",
   "pl": "Jak rozpoznać, że ktoś potajemnie cię lubi",
-  "cs": "Jak poznat, jestli se někomu tajně líbíš"
+  "cs": "Jak poznat, jestli se někomu tajně líbíš",
+  "tr": "Birinin Gizlice Senden Hoşlanıp Hoşlanmadığını Nasıl Anlarsın",
+  "hu": "Hogyan tudd meg, hogy valaki titokban kedvel",
+  "sr": "Kako da znaš da li te neko krišom voli",
+  "el": "Πώς να καταλάβεις αν κάποιος σε γουστάρει κρυφά"
  },
  "legendes": {
   "en": "Texts can be planned. Feet can't.\n\n#psychology #crush #bodylanguage #socialskills #relationships",
@@ -24,7 +28,11 @@
   "pt-BR": "Mensagens podem ser planejadas. Pés não.\n\n#psicologia #crush #linguagemcorporal #habilidadessociais #relacionamentos",
   "es-419": "Los mensajes se pueden planear. Los pies no.\n\n#psicologia #crush #lenguajecorporal #habilidadessociales #relaciones",
   "pl": "Wiadomości można zaplanować. Stóp nie.\n\n#psychologia #crush #jezykciala #umiejetnoscispoleczne #relacje",
-  "cs": "Zprávy se dají naplánovat. Chodidla ne.\n\n#psychologie #crush #recitela #socialniinteligence #vztahy"
+  "cs": "Zprávy se dají naplánovat. Chodidla ne.\n\n#psychologie #crush #recitela #socialniinteligence #vztahy",
+  "tr": "Mesajlar planlanabilir. Ayaklar planlanamaz.\n\n#psikoloji #crush #bedendili #sosyalbecerilar #iliskiler",
+  "hu": "Az üzeneteket meg lehet tervezni. A lábakat nem.\n\n#pszichologia #crush #testbeszed #tarsasagikeszsegek #kapcsolatok",
+  "sr": "Poruke mogu da se isplaniraju. Noge ne.\n\n#psihologija #crush #govortela #socijalnevestine #odnosi",
+  "el": "Τα μηνύματα μπορούν να σχεδιαστούν. Τα πόδια όχι.\n\n#ψυχολογία #crush #γλώσσατουσώματος #κοινωνικεςδεξιοτητες #σχέσεις"
  },
  "musique": {
   "titre": "original sound - user63604177032",
@@ -84,6 +92,18 @@
    },
    "cs": {
     "titre": "Jak poznat, jestli se někomu {tajně líbíš}"
+   },
+   "tr": {
+    "titre": "Birinin {Gizlice Senden Hoşlanıp} Hoşlanmadığını Nasıl Anlarsın"
+   },
+   "hu": {
+    "titre": "Hogyan tudd meg, hogy valaki {titokban kedvel}"
+   },
+   "sr": {
+    "titre": "Kako da znaš da li te neko {krišom voli}"
+   },
+   "el": {
+    "titre": "Πώς να καταλάβεις αν κάποιος {σε γουστάρει κρυφά}"
    }
   },
   {
@@ -167,6 +187,46 @@
      "Ale některé signály se dají velmi těžko hrát a skoro nikoho nenapadne je skrývat.",
      "Tři z nich snadno odhalíš, když víš, kam se dívat.",
      "[Pozor. Nemusí to být ten, v koho jsi doufal.]"
+    ]
+   },
+   "tr": {
+    "surtitre": "UYARI",
+    "titre": "KULLANMADAN ÖNCE BUNU OKU",
+    "avant": [
+     "Hiçbir işaret tek başına bir söz değildir.",
+     "Ama bazı işaretleri taklit etmek çok zordur ve neredeyse kimse onları saklamayı düşünmez.",
+     "Bunlardan üçünü, nereye bakacağını bilince fark etmek kolaydır.",
+     "[Dikkat. Hep umduğun kişi olmayabilir.]"
+    ]
+   },
+   "hu": {
+    "surtitre": "FIGYELEM",
+    "titre": "OLVASD EL, MIELŐTT HASZNÁLOD",
+    "avant": [
+     "Egyetlen jel sem ígéret.",
+     "De néhány jelet nagyon nehéz megjátszani, és szinte senkinek sem jut eszébe elrejteni.",
+     "Három közülük könnyen felismerhető, ha tudod, hová nézz.",
+     "[Vigyázat. Nem mindig az, akire számítottál.]"
+    ]
+   },
+   "sr": {
+    "surtitre": "PAŽNJA",
+    "titre": "PROČITAJ OVO PRE NEGO ŠTO GA KORISTIŠ",
+    "avant": [
+     "Nijedan znak sam po sebi nije obećanje.",
+     "Ali neke znake je vrlo teško glumiti i skoro niko ne pomisli da ih sakrije.",
+     "Tri od njih je lako primetiti kad znaš gde da gledaš.",
+     "[Oprez. Nije uvek onaj kome si se nadao.]"
+    ]
+   },
+   "el": {
+    "surtitre": "ΠΡΟΣΟΧΗ",
+    "titre": "ΔΙΑΒΑΣΕ ΑΥΤΟ ΠΡΙΝ ΤΟ ΧΡΗΣΙΜΟΠΟΙΗΣΕΙΣ",
+    "avant": [
+     "Κανένα μεμονωμένο σημάδι δεν είναι υπόσχεση.",
+     "Αλλά κάποια σημάδια είναι πολύ δύσκολο να προσποιηθείς και σχεδόν κανείς δεν σκέφτεται να τα κρύψει.",
+     "Τρία από αυτά εντοπίζονται εύκολα όταν ξέρεις πού να κοιτάς.",
+     "[Προσοχή. Δεν είναι πάντα αυτός που ήλπιζες.]"
     ]
    }
   },
@@ -252,6 +312,46 @@
     "apres": [
      "{Když chodidla míří pořád na tebe, míří tam i pozornost.}"
     ]
+   },
+   "tr": {
+    "titre": "{AYAKLARINA} BAK",
+    "avant": [
+     "Bir grupta ayaklarının hangi yöne baktığına dikkat et. İnsanlar ayak uçlarını ve gövdelerini ilgilerini çeken şeye doğru çevirir.",
+     "Yüzü kontrol etmek kolaydır. Ayakları ise kimse düşünmez."
+    ],
+    "apres": [
+     "{Ayakları hâlâ sana bakıyorsa, dikkati de sana bakıyordur.}"
+    ]
+   },
+   "hu": {
+    "titre": "FIGYELD {A LÁBAIKAT}",
+    "avant": [
+     "Egy társaságban figyeld meg, merre mutat a lábuk. Az emberek a lábujjukat és a törzsüket afelé fordítják, ami érdekli őket.",
+     "Az arcot könnyű irányítani. A lábakra senki sem gondol."
+    ],
+    "apres": [
+     "{Ha a lábuk újra meg újra rád mutat, a figyelmük is.}"
+    ]
+   },
+   "sr": {
+    "titre": "GLEDAJ {NJIHOVA NOGE}",
+    "avant": [
+     "U grupi primeti kuda im noge pokazuju. Ljudi okreću prste i trup ka onome što ih zanima.",
+     "Lice je lako kontrolisati. O nogama niko ne razmišlja."
+    ],
+    "apres": [
+     "{Ako im noge stalno pokazuju na tebe, pokazuje i njihova pažnja.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΑΡΑΤΗΡΗΣΕ {ΤΑ ΠΟΔΙΑ ΤΟΥΣ}",
+    "avant": [
+     "Σε μια παρέα πρόσεξε προς τα πού δείχνουν τα πόδια τους. Οι άνθρωποι στρέφουν τα δάχτυλα και τον κορμό προς ό,τι τους ενδιαφέρει.",
+     "Το πρόσωπο ελέγχεται εύκολα. Τα πόδια είναι το τελευταίο πράγμα που σκέφτεται κανείς."
+    ],
+    "apres": [
+     "{Αν τα πόδια τους δείχνουν συνεχώς σε σένα, το ίδιο και η προσοχή τους.}"
+    ]
    }
   },
   {
@@ -335,6 +435,46 @@
     ],
     "apres": [
      "{Detaily o lidech, na kterých nám nezáleží, si neukládáme.}"
+    ]
+   },
+   "tr": {
+    "titre": "{NEYİ HATIRLADIKLARINA} DİKKAT ET",
+    "avant": [
+     "Haftalar sonra geçerken söylediğin bir şeyi anıyorlar. Küçücük bir ayrıntı.",
+     "En sevdiğin şarkı. Kuzeninin adı. Seni gerdiren şey."
+    ],
+    "apres": [
+     "{Umursamadığımız insanlar hakkındaki ayrıntıları saklamayız.}"
+    ]
+   },
+   "hu": {
+    "titre": "FIGYELD, {MIRE EMLÉKEZNEK}",
+    "avant": [
+     "Hetekkel később idéznek valamit, amit mellékesen mondtál. Egy apró részlet.",
+     "A kedvenc dalod. Az unokatestvéred neve. Amitől izgultál."
+    ],
+    "apres": [
+     "{Nem tároljuk el a részleteket azokról, akik nem számítanak.}"
+    ]
+   },
+   "sr": {
+    "titre": "PRIMETI {ŠTA PAMTE}",
+    "avant": [
+     "Nedeljama kasnije citiraju nešto što si usput rekao. Sićušan detalj.",
+     "Tvoja omiljena pesma. Ime tvog rođaka. Ono zbog čega si bio nervozan."
+    ],
+    "apres": [
+     "{Ne pamtimo detalje o ljudima do kojih nam nije stalo.}"
+    ]
+   },
+   "el": {
+    "titre": "ΠΡΟΣΕΞΕ {ΤΙ ΘΥΜΟΥΝΤΑΙ}",
+    "avant": [
+     "Εβδομάδες μετά παραθέτουν κάτι που είπες στο πέρασμα. Μια μικροσκοπική λεπτομέρεια.",
+     "Το αγαπημένο σου τραγούδι. Το όνομα του ξαδέλφου σου. Αυτό που σε αγχώνει."
+    ],
+    "apres": [
+     "{Δεν αποθηκεύουμε λεπτομέρειες για ανθρώπους που δεν μας νοιάζουν.}"
     ]
    }
   },
@@ -427,6 +567,50 @@
      "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
      "{Kdo si všímá víc, toho si všímají víc.}"
     ]
+   },
+   "tr": {
+    "titre": "{KÜÇÜK ŞEYLERİ} FARK ET",
+    "avant": [
+     "İnsanları okumak bir beceridir ve insanlar hakkında ne kadar bilirsen o kadar gelişir.",
+     "Zihinlerin nasıl çalıştığını ne kadar iyi anlarsan, o kadar çok küçük şey fark edersin."
+    ],
+    "apres": [
+     "Her sabah {Sophia'da} on dakika, ve konuşacak şey hiç bitmiyor.",
+     "{Daha çok fark edenler daha çok fark edilir.}"
+    ]
+   },
+   "hu": {
+    "titre": "{VEDD ÉSZRE} AZ APRÓSÁGOKAT",
+    "avant": [
+     "Az emberek olvasása készség, és együtt nő azzal, mennyit tudsz az emberekről.",
+     "Minél jobban érted, hogyan működik az elme, annál több apróságot veszel észre."
+    ],
+    "apres": [
+     "Minden reggel tíz perc a {Sophia} appon, és sosem fogynak ki a beszélgetéstémák.",
+     "{Aki többet észrevesz, azt többen veszik észre.}"
+    ]
+   },
+   "sr": {
+    "titre": "{PRIMEĆUJ} SITNICE",
+    "avant": [
+     "Čitanje ljudi je veština i raste s tim koliko znaš o ljudima.",
+     "Što bolje razumeš kako umovi rade, to više sitnica počinješ da primećuješ."
+    ],
+    "apres": [
+     "Deset minuta na {Sophia} svakog jutra, i nikad mi ne ponestane tema za razgovor.",
+     "{Ko više primećuje, više se primećuje.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΠΡΟΣΕΞΕ} ΤΑ ΜΙΚΡΑ",
+    "avant": [
+     "Το να διαβάζεις ανθρώπους είναι δεξιότητα και μεγαλώνει με όσα ξέρεις για τους ανθρώπους.",
+     "Όσο καλύτερα καταλαβαίνεις πώς λειτουργούν τα μυαλά, τόσο περισσότερα μικρά πράγματα προσέχεις."
+    ],
+    "apres": [
+     "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
+     "{Όσοι προσέχουν περισσότερο, προσέχονται περισσότερο.}"
+    ]
    }
   },
   {
@@ -510,6 +694,46 @@
     ],
     "apres": [
      "{Jeden důvod je náhoda. Řada důvodů je zájem.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BAHANELERİ} SAY",
+    "avant": [
+     "Birdenbire küçücük bir konuda fikrine “ihtiyaç duyuyorlar”. Yazmak için bir sebep buluyorlar. Olduğun yerlerde beliriyorlar.",
+     "Bahaneler, yörüngende kalmak için sadece bahanelerdir."
+    ],
+    "apres": [
+     "{Bir sebep tesadüftür. Bir sebepler örüntüsü ilgidir.}"
+    ]
+   },
+   "hu": {
+    "titre": "SZÁMOLD {AZ OKOKAT}",
+    "avant": [
+     "Hirtelen „szükségük van” a véleményedre valami apróságban. Okot találnak, hogy írjanak. Ott bukkannak fel, ahol te vagy.",
+     "Az okok csak ürügyek, hogy a pályádon maradjanak."
+    ],
+    "apres": [
+     "{Egy ok véletlen. Az okok mintázata érdeklődés.}"
+    ]
+   },
+   "sr": {
+    "titre": "BROJI {RAZLOGE}",
+    "avant": [
+     "Odjednom im „treba“ tvoje mišljenje o nečemu sitnom. Nađu razlog da ti pišu. Pojave se tamo gde si ti.",
+     "Razlozi su samo izgovori da ostanu u tvojoj orbiti."
+    ],
+    "apres": [
+     "{Jedan razlog je slučajnost. Obrazac razloga je interesovanje.}"
+    ]
+   },
+   "el": {
+    "titre": "ΜΕΤΡΑ {ΤΙΣ ΑΙΤΙΕΣ}",
+    "avant": [
+     "Ξαφνικά «χρειάζονται» τη γνώμη σου για κάτι ασήμαντο. Βρίσκουν αφορμή να γράψουν. Εμφανίζονται εκεί που είσαι.",
+     "Οι αφορμές είναι απλώς δικαιολογίες για να μένουν στην τροχιά σου."
+    ],
+    "apres": [
+     "{Μία αφορμή είναι σύμπτωση. Ένα μοτίβο αφορμών είναι ενδιαφέρον.}"
     ]
    }
   },
@@ -602,6 +826,50 @@
     ],
     "apres": [
      "{Příště ve skupině zkontroluj, kam míří její chodidla.}"
+    ]
+   },
+   "tr": {
+    "titre": "{BUNU KAYDET,} TAHMİN ETMEDEN ÖNCE",
+    "avant": [
+     "Ayaklar. Hafıza. Bahaneler.",
+     "Bir şeye karar vermeden önce üçüne de bak.",
+     "Çözemediğin o tek kişiyi düşün."
+    ],
+    "apres": [
+     "{Bir dahaki sefere bir grupta ayaklarının nereye baktığını kontrol et.}"
+    ]
+   },
+   "hu": {
+    "titre": "{MENTSD EL,} MIELŐTT TIPPELSZ",
+    "avant": [
+     "Lábak. Emlékezet. Okok.",
+     "Mindhármat figyeld, mielőtt bármit eldöntesz.",
+     "Gondolj arra az egy emberre, akit nem tudsz kiismerni."
+    ],
+    "apres": [
+     "{Legközelebb egy társaságban nézd meg, merre mutat a lába.}"
+    ]
+   },
+   "sr": {
+    "titre": "{SAČUVAJ OVO} PRE NEGO ŠTO POGAĐAŠ",
+    "avant": [
+     "Noge. Pamćenje. Razlozi.",
+     "Prati sva tri pre nego što bilo šta odlučiš.",
+     "Pomisli na jednu osobu koju ne možeš da rastumačiš."
+    ],
+    "apres": [
+     "{Sledeći put u grupi proveri kuda im pokazuju noge.}"
+    ]
+   },
+   "el": {
+    "titre": "{ΚΡΑΤΑ ΑΥΤΟ} ΠΡΙΝ ΜΑΝΤΕΨΕΙΣ",
+    "avant": [
+     "Πόδια. Μνήμη. Αφορμές.",
+     "Παρατήρησε και τα τρία πριν αποφασίσεις οτιδήποτε.",
+     "Σκέψου τον έναν άνθρωπο που δεν μπορείς να καταλάβεις."
+    ],
+    "apres": [
+     "{Την επόμενη φορά σε μια παρέα, δες προς τα πού δείχνουν τα πόδια του.}"
     ]
    }
   }

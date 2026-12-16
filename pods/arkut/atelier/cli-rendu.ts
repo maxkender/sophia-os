@@ -8,7 +8,7 @@
 import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { estSlideApp, H, L, languesCompletes, lirePost, RACINE, rendreSlide } from "./slides.ts";
+import { dims, estSlideApp, languesCompletes, lirePost, RACINE, rendreSlide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -16,6 +16,7 @@ if (!id) throw new Error("usage : npm run rendu -- <id> [--langues en]");
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 
 const post = lirePost(id);
+const { L, H } = dims(post);
 const langues = opt("--langues")?.split(",") ?? languesCompletes(post);
 if (!langues.length) throw new Error(`${id} : aucune langue complète (titre, légende et chaque slide)`);
 

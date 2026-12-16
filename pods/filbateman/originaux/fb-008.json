@@ -1,0 +1,257 @@
+{
+  "source_id": "fb-008",
+  "compte": "intellectuelathlete",
+  "source": {
+    "url": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+    "vues": 322000,
+    "publie_le": "2026-10-28",
+    "accroche": "video to watch instead of doomscrolling"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+  "titre": "videos to watch instead of doomscrolling #doomscrolling #selfimprovement #lockin #youtube #productivity",
+  "langue_source": "en",
+  "musique_titre": "Chevalier Melody",
+  "musique_url": "https://www.tiktok.com/music/chevalier-melody-7605666667079043862",
+  "inspirations": [],
+  "notes": "Remake d un post de @intellectuelathlete (322 k, 28/10, 5 slides), refait à son rang (ROUTINE du 14/12 : on n écarte rien soi-même). Son format : une couverture (une salle d opéra, son texte jaune) puis une vidéo YouTube par slide, une vignette avec son titre et sa chaîne, et la pub « on Krater » (une autre appli) sous chaque vignette. Sans IA : ses vignettes ne se reprennent pas (images d autres créateurs, captures de site, des visages connus barrés), chaque slide prend une photo de la banque sur le sujet de la vidéo (un globe, un chat qui dort, des guitares, un échiquier) ; le texte garde le titre exact et la chaîne de chaque vidéo. La pub Krater est retirée partout. Sa couverture : son texte jaune laissait ses contours sombres sur l opéra doré, donc sur l image propre une salle de théâtre de la banque (112be056) ; la référence garde sa slide. Doute signalé au compte rendu : sa première vidéo est un sujet d actualité politique (« The world is turning on Israel », Max Fisher), gardée car CALYRA.md ne l interdit pas. Slide 4, au milieu de sa liste : la slide Calyra (slide_app), sur une assiette steak, pommes de terre et brocoli de la banque (12f356d9), SANS logo ni capture ; « Tracked my macros! » est réécrit par l OS dans chaque langue avec l angle actif du label. Sur les références, la ligne « on Krater » est effacée.",
+  "images": {
+    "images/source/7701615912281066784/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+      "slide": 1
+    },
+    "images/source/7701615912281066784/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+      "slide": 2
+    },
+    "images/source/7701615912281066784/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+      "slide": 3
+    },
+    "images/source/7701615912281066784/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+      "slide": 4
+    },
+    "images/source/7701615912281066784/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@intellectuelathlete/photo/7701615912281066784",
+      "slide": 5
+    },
+    "images/banque/main-globe-peinture.jpg": {
+      "source": "banque",
+      "banque": "67c65287-781e-4234-8729-b719ffc8bb10"
+    },
+    "images/banque/chat-dort-lit.jpg": {
+      "source": "banque",
+      "banque": "62ec5418-cfcb-4bb7-a992-f2811b3c53d9"
+    },
+    "images/banque/guitares-mur.jpg": {
+      "source": "banque",
+      "banque": "096f6be5-e51c-4a2f-b1e2-007ecb7a4cd1"
+    },
+    "images/banque/echiquier-table.jpg": {
+      "source": "banque",
+      "banque": "0d83f6b4-8793-4b9f-9bb5-c10888290530"
+    },
+    "images/banque/assiette-steak-pommes-brocoli.jpg": {
+      "source": "banque",
+      "banque": "12f356d9-7ba9-4335-b20d-66dcf623c80e"
+    },
+    "images/banque/salle-theatre-plafond.jpg": {
+      "source": "banque",
+      "banque": "112be056-efaa-42d9-9fe0-a06735d26885"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7701615912281066784/1.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/salle-theatre-plafond.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "videos to watch instead of doomscrolling",
+      "legende_banque": "the dim interior of an old theatre with an ornate gilded ceiling and a chandelier",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-008/1.jpg",
+      "media_id": "abed3b19-dc48-4f28-9192-48872012bcfc"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7701615912281066784/2.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/main-globe-peinture.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pub-krater",
+          "type": "efface",
+          "box": [
+            0,
+            1590,
+            1080,
+            330
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "\"The world is turning on Israel\"\nMax Fisher",
+      "legende_banque": "a painted hand in an embroidered sleeve resting on an old golden globe",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-008/2.jpg",
+      "media_id": "44f15e9c-12f7-4e05-99f5-f8eacda45427"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7701615912281066784/3.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/chat-dort-lit.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pub-krater",
+          "type": "efface",
+          "box": [
+            0,
+            1590,
+            1080,
+            330
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "\"Sleep doesn't make sense.\"\nGanji",
+      "legende_banque": "a grey cat asleep on a white bed next to a blue patterned pillow",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-008/3.jpg",
+      "media_id": "efd06040-9b22-4f51-8307-e4968e1128aa"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/assiette-steak-pommes-brocoli.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a white plate with steak bites, roasted baby potatoes and broccolini on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-008/4.jpg",
+      "media_id": "117376c8-cb73-4b2e-bc8a-ae0cf5b66e94"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7701615912281066784/4.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/guitares-mur.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pub-krater",
+          "type": "efface",
+          "box": [
+            0,
+            1590,
+            1080,
+            330
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "\"Got any hobbies?\"\nLuda",
+      "legende_banque": "two acoustic guitars hanging side by side on a wall rack",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-008/5.jpg",
+      "media_id": "de0639ca-8a92-420f-bbb6-769320be4752"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7701615912281066784/5.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/echiquier-table.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "pub-krater",
+          "type": "efface",
+          "box": [
+            0,
+            1590,
+            1080,
+            330
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "\"I Analyzed Death Note Like a Chess Game\"\nRedPanda Chess",
+      "legende_banque": "a wooden chess board mid-game on a wooden table, a wristwatch at the top",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-008/6.jpg",
+      "media_id": "ec6a247f-9827-41c8-b61c-d115a34a2449"
+    }
+  ]
+}

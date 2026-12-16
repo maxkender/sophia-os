@@ -83,6 +83,7 @@ import { cleErreurSignalement, slideEstLivree, slideEstPropre } from "@/features
 import { referenceAffichee } from "@/features/moteur/referencePlacement";
 import { RegleTexte } from "@/features/regles/CartesRegles";
 import { ChecklistPremierPost } from "@/features/onboarding/ChecklistPremierPost";
+import { UtiliserHandleDuLien } from "@/features/onboarding/UtiliserHandleDuLien";
 import { PostVideoPoster } from "@/features/postsVideo/PostVideoPoster";
 import { localeDate } from "@/locales/localeDate";
 
@@ -1108,6 +1109,7 @@ export function PosterPostPage() {
                   {refusEdition && (
                     <p className="text-sm font-medium text-destructive" role="alert" data-testid="lien-refus">{messageRefus(refusEdition)}</p>
                   )}
+                  {refusEdition === "autre_handle" && <UtiliserHandleDuLien lien={nouveauLien} compteId={compteIdDuPost} />}
                   {majLien.isError && (
                     <p className="text-sm text-destructive">{messageErreurPublication(majLien.error, t)}</p>
                   )}
@@ -1170,7 +1172,10 @@ export function PosterPostPage() {
                   required
                 />
                 {refusSaisi ? (
-                  <p className="text-sm font-medium text-destructive" role="alert" data-testid="lien-refus">{messageRefus(refusSaisi)}</p>
+                  <>
+                    <p className="text-sm font-medium text-destructive" role="alert" data-testid="lien-refus">{messageRefus(refusSaisi)}</p>
+                    {refusSaisi === "autre_handle" && <UtiliserHandleDuLien lien={lienPublie} compteId={compteIdDuPost} />}
+                  </>
                 ) : (
                   <p className="text-xs text-muted-foreground">{t("posts.lienObligatoireAide")}</p>
                 )}

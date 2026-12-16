@@ -1,0 +1,605 @@
+{
+ "id": "bm-040",
+ "source": {
+  "url": "https://www.tiktok.com/@testo.cat/photo/7707334788083879200",
+  "vues": 126600,
+  "publie_le": "2026-11-12",
+  "accroche": "Things that cook your TESTOSTERONE tier list"
+ },
+ "titre": {
+  "en": "testosterone tierlist for optimal health",
+  "it": "tierlist del testosterone per la salute",
+  "hu": "tesztoszteron tierlist az egészségért",
+  "sr": "tierlista testosterona za zdravlje",
+  "ro": "tierlist testosteron pentru sănătate",
+  "de": "testosteron tierlist für deine gesundheit",
+  "tr": "sağlık için testosteron tier listesi"
+ },
+ "legendes": {
+  "en": "which one surprised you? 🐈 #menshealth #health #biohacking #gym #nutrition",
+  "it": "quale ti ha sorpreso? 🐈 #salute #biohacking #palestra #nutrizione #uomini",
+  "hu": "melyik lepett meg? 🐈 #férfiegészség #egészség #biohacking #edzés #táplálkozás",
+  "sr": "šta te je iznenadilo? 🐈 #muškozdravlje #zdravlje #biohacking #teretana #ishrana",
+  "ro": "ce te-a surprins? 🐈 #sănătate #biohacking #sală #nutriție #bărbați",
+  "de": "was hat dich überrascht? 🐈 #männergesundheit #gesundheit #biohacking #gym #ernährung",
+  "tr": "hangisi seni şaşırttı? 🐈 #erkeksağlığı #sağlık #biohacking #spor #beslenme"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 16/12 (pods/ROUTINE.md, précisions du 14/12 : on refait tout dans l'ordre de la boîte, hormones comprises) du post prouvé de @testo.cat 7707334788083879200 (126,6 k vues, 12/11, « Things that cook your TESTOSTERONE tier list »), refait au gabarit exact de @thebiomechanic en tier list F→S d'habitudes de vie sourcées, sans complément ni dosage. Sources : F régime éclair — Berryman et al. 2022 (soldats US, ~300 kcal/j, testostérone divisée par ~2) ; F moins de 5 h de sommeil — Leproult & Van Cauter, JAMA 2011 (−10 à 15 %) ; D ultra-transformés — Preston et al., Cell Metabolism 2025 (43 hommes, mêmes calories, ~1 kg de graisse en plus et testostérone plus basse) ; C fenêtre 13 h–21 h — Moro et al., J Transl Med 2016 (−20,7 %, force conservée) ; B soja — Reed et al., Reprod Toxicol 2021 (41 études, 1 753 hommes, pas d'effet) ; B sous-vêtements serrés — Mínguez-Alarcón et al., Hum Reprod 2018 (656 hommes, pas de différence de testostérone) ; A Calyra protéines à chaque repas — Morton et al., BJSM 2018 (~1,6 g/kg/j), chiffres estimés par l'app ; S perte de gras progressive — Corona et al., Eur J Endocrinol 2013 (méta-analyse, hausse proportionnelle à la perte).",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/soir.jpg",
+   "en": {
+    "lignes": [
+     "Testosterone Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Testosterone",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "T-szint Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Testosteron Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Testosteron",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Testosteron Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Testosteron Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-salade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Crash Dieting",
+    "paragraphes": [
+     "When US Marines ate around 300 calories a day for a week, their testosterone fell by almost half.",
+     "Big, fast deficits cost you hormones and muscle. A small deficit does the job."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Diete Drastiche",
+    "paragraphes": [
+     "Quando dei Marines americani hanno mangiato circa 300 calorie al giorno per una settimana, il loro testosterone è sceso quasi della metà.",
+     "Deficit grandi e rapidi costano ormoni e muscoli. Ne basta uno piccolo."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Villámdiéták",
+    "paragraphes": [
+     "Amikor amerikai tengerészgyalogosok egy hétig napi kb. 300 kalóriát ettek, a tesztoszteronjuk majdnem a felére esett.",
+     "A nagy, gyors deficit hormonokba és izomba kerül. Egy kicsi is megteszi."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Drastične Dijete",
+    "paragraphes": [
+     "Kada su američki marinci nedelju dana jeli oko 300 kalorija dnevno, testosteron im je pao skoro za polovinu.",
+     "Veliki, brzi deficiti koštaju hormone i mišiće. Mali deficit je dovoljan."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Dietele Drastice",
+    "paragraphes": [
+     "Când pușcași marini americani au mâncat cam 300 de calorii pe zi timp de o săptămână, testosteronul lor a scăzut aproape la jumătate.",
+     "Deficitele mari și rapide te costă hormoni și mușchi. Unul mic e de ajuns."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Crash-Diäten",
+    "paragraphes": [
+     "Als US-Marines eine Woche lang rund 300 Kalorien am Tag aßen, sank ihr Testosteron fast um die Hälfte.",
+     "Große, schnelle Defizite kosten Hormone und Muskeln. Ein kleines reicht."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Şok Diyetler",
+    "paragraphes": [
+     "ABD'li deniz piyadeleri bir hafta boyunca günde yaklaşık 300 kalori yediğinde testosteronları neredeyse yarı yarıya düştü.",
+     "Büyük ve hızlı açıklar hormon ve kas kaybettirir. Küçük bir açık yeterli."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-nuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "F",
+    "nom": "Under 5 Hours Of Sleep",
+    "paragraphes": [
+     "Healthy young men who slept under 5 hours a night for a week saw their daytime testosterone drop by 10 to 15 %.",
+     "No habit on this list makes up for a short night."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Meno di 5 Ore di Sonno",
+    "paragraphes": [
+     "Giovani uomini sani che hanno dormito meno di 5 ore a notte per una settimana hanno visto il testosterone diurno calare del 10-15 %.",
+     "Nessuna abitudine di questa lista rimedia a una notte corta."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "5 Óránál Kevesebb Alvás",
+    "paragraphes": [
+     "Egészséges fiatal férfiaknál, akik egy hétig éjjelente 5 óránál kevesebbet aludtak, 10-15 %-kal csökkent a nappali tesztoszteron.",
+     "A listán egyetlen szokás sem hozza helyre a rövid éjszakát."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Manje od 5 Sati Sna",
+    "paragraphes": [
+     "Zdravim mladim muškarcima koji su nedelju dana spavali manje od 5 sati noću dnevni testosteron je pao za 10 do 15 %.",
+     "Nijedna navika sa ove liste ne popravlja kratku noć."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Sub 5 Ore de Somn",
+    "paragraphes": [
+     "Bărbații tineri sănătoși care au dormit sub 5 ore pe noapte o săptămână au avut testosteronul din timpul zilei cu 10-15 % mai mic.",
+     "Niciun obicei de pe listă nu repară o noapte scurtă."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Unter 5 Stunden Schlaf",
+    "paragraphes": [
+     "Bei gesunden jungen Männern, die eine Woche lang unter 5 Stunden pro Nacht schliefen, sank das Testosteron tagsüber um 10 bis 15 %.",
+     "Keine Gewohnheit auf dieser Liste gleicht eine kurze Nacht aus."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "5 Saatten Az Uyku",
+    "paragraphes": [
+     "Bir hafta boyunca gecede 5 saatten az uyuyan sağlıklı genç erkeklerin gündüz testosteronu %10-15 düştü.",
+     "Bu listedeki hiçbir alışkanlık kısa bir geceyi telafi etmez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-frites.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Ultra-Processed Food",
+    "paragraphes": [
+     "In a 2025 study, 43 men ate the same calories from ultra-processed or minimally processed food for 3 weeks: the ultra-processed diet added about 1 kg more fat and lowered testosterone.",
+     "Same calories, different food, different result."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Cibo Ultra-Processato",
+    "paragraphes": [
+     "In uno studio del 2025, 43 uomini hanno mangiato le stesse calorie da cibo ultra-processato o poco lavorato per 3 settimane: la dieta ultra-processata ha aggiunto circa 1 kg di grasso in più e abbassato il testosterone.",
+     "Stesse calorie, cibo diverso, risultato diverso."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Ultrafeldolgozott Étel",
+    "paragraphes": [
+     "Egy 2025-ös vizsgálatban 43 férfi 3 hétig ugyanannyi kalóriát evett ultrafeldolgozott vagy alig feldolgozott ételből: az ultrafeldolgozott étrend kb. 1 kg-mal több zsírt hozott, és csökkentette a tesztoszteront.",
+     "Ugyanannyi kalória, más étel, más eredmény."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Ultra-Prerađena Hrana",
+    "paragraphes": [
+     "U studiji iz 2025, 43 muškarca su 3 nedelje jela iste kalorije iz ultra-prerađene ili malo prerađene hrane: ultra-prerađena ishrana je donela oko 1 kg više masnoće i snizila testosteron.",
+     "Iste kalorije, druga hrana, drugi rezultat."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Mâncare Ultraprocesată",
+    "paragraphes": [
+     "Într-un studiu din 2025, 43 de bărbați au mâncat aceleași calorii din alimente ultraprocesate sau puțin procesate timp de 3 săptămâni: dieta ultraprocesată a adus cam 1 kg de grăsime în plus și a scăzut testosteronul.",
+     "Aceleași calorii, altă mâncare, alt rezultat."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Ultraverarbeitetes Essen",
+    "paragraphes": [
+     "In einer Studie von 2025 aßen 43 Männer 3 Wochen lang dieselben Kalorien aus ultraverarbeiteten oder kaum verarbeiteten Lebensmitteln: Die ultraverarbeitete Kost brachte etwa 1 kg mehr Fett und senkte das Testosteron.",
+     "Gleiche Kalorien, anderes Essen, anderes Ergebnis."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Ultra İşlenmiş Gıda",
+    "paragraphes": [
+     "2025'teki bir çalışmada 43 erkek 3 hafta boyunca aynı kaloriyi ultra işlenmiş ya da az işlenmiş gıdadan aldı: ultra işlenmiş beslenme yaklaşık 1 kg daha fazla yağ ekledi ve testosteronu düşürdü.",
+     "Aynı kalori, farklı yemek, farklı sonuç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-horloge.jpg",
+   "cadrage": {
+    "y": 0.7
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Eating Only From 1 To 9 PM",
+    "paragraphes": [
+     "In a small study, lifters who ate only between 1 and 9 pm for 8 weeks lost some fat and kept their strength, but their testosterone fell by about a fifth.",
+     "Eating windows can help you eat less; just make sure you still eat enough."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Mangiare Solo dalle 13 alle 21",
+    "paragraphes": [
+     "In un piccolo studio, chi si allenava con i pesi e mangiava solo tra le 13 e le 21 per 8 settimane ha perso un po' di grasso e mantenuto la forza, ma il testosterone è sceso di circa un quinto.",
+     "Le finestre orarie possono aiutarti a mangiare meno; basta assicurarti di mangiare comunque abbastanza."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak 13 és 21 Óra Között Enni",
+    "paragraphes": [
+     "Egy kis vizsgálatban azok a súlyzós edzők, akik 8 hétig csak 13 és 21 óra között ettek, adtak le egy kis zsírt és megtartották az erejüket, de a tesztoszteronjuk kb. ötödével csökkent.",
+     "Az időablak segíthet kevesebbet enni, csak figyelj, hogy közben eleget egyél."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Jesti Samo od 13 do 21h",
+    "paragraphes": [
+     "U maloj studiji, oni koji dižu tegove i 8 nedelja su jeli samo između 13 i 21h izgubili su malo masnoće i zadržali snagu, ali im je testosteron pao za oko petinu.",
+     "Vremenski prozori mogu da pomognu da jedeš manje; samo se pobrini da i dalje jedeš dovoljno."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar între 13 și 21",
+    "paragraphes": [
+     "Într-un studiu mic, cei care ridicau greutăți și au mâncat doar între 13 și 21 timp de 8 săptămâni au pierdut puțină grăsime și și-au păstrat forța, dar testosteronul le-a scăzut cu aproximativ o cincime.",
+     "Ferestrele de timp te pot ajuta să mănânci mai puțin; doar asigură-te că mănânci totuși destul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Von 13 Bis 21 Uhr Essen",
+    "paragraphes": [
+     "In einer kleinen Studie verloren Kraftsportler, die 8 Wochen lang nur zwischen 13 und 21 Uhr aßen, etwas Fett und hielten ihre Kraft, aber ihr Testosteron sank um etwa ein Fünftel.",
+     "Zeitfenster können helfen, weniger zu essen; achte nur darauf, trotzdem genug zu essen."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece 13.00-21.00 Arası Yemek",
+    "paragraphes": [
+     "Küçük bir çalışmada 8 hafta boyunca sadece 13.00 ile 21.00 arasında yiyen ağırlık sporcuları biraz yağ verdi ve güçlerini korudu, ama testosteronları yaklaşık beşte bir düştü.",
+     "Zaman pencereleri daha az yemene yardım edebilir; sadece yine de yeterince yediğinden emin ol."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-tofu.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "B",
+    "nom": "Soy Foods",
+    "paragraphes": [
+     "A review of 41 studies with over 1,700 men found that soy foods had no effect on testosterone.",
+     "Tofu, edamame and soy milk are fine sources of protein."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Cibi di Soia",
+    "paragraphes": [
+     "Una revisione di 41 studi con oltre 1.700 uomini ha visto che i cibi di soia non hanno alcun effetto sul testosterone.",
+     "Tofu, edamame e latte di soia sono buone fonti di proteine."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Szójás Ételek",
+    "paragraphes": [
+     "41 vizsgálat, több mint 1700 férfi adatai alapján a szójás ételeknek nincs hatása a tesztoszteronra.",
+     "A tofu, az edamame és a szójaital jó fehérjeforrás."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Hrana od Soje",
+    "paragraphes": [
+     "Pregled 41 studije sa više od 1.700 muškaraca pokazao je da hrana od soje nema uticaja na testosteron.",
+     "Tofu, edamame i sojino mleko su dobri izvori proteina."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Alimente din Soia",
+    "paragraphes": [
+     "O analiză a 41 de studii cu peste 1.700 de bărbați a arătat că alimentele din soia nu au niciun efect asupra testosteronului.",
+     "Tofu, edamame și laptele de soia sunt surse bune de proteine."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Sojaprodukte",
+    "paragraphes": [
+     "Eine Auswertung von 41 Studien mit über 1.700 Männern fand, dass Soja keinen Einfluss auf das Testosteron hat.",
+     "Tofu, Edamame und Sojadrink sind gute Eiweißquellen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Soya Ürünleri",
+    "paragraphes": [
+     "1.700'den fazla erkeği kapsayan 41 çalışmanın derlemesi, soya ürünlerinin testosteron üzerinde hiçbir etkisi olmadığını buldu.",
+     "Tofu, edamame ve soya sütü iyi protein kaynaklarıdır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-linge.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Tight Underwear",
+    "paragraphes": [
+     "Briefs or boxers? In a study of 656 men, the type of underwear made no difference to testosterone levels.",
+     "Overhyped. Pick what's comfortable."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Biancheria Stretta",
+    "paragraphes": [
+     "Slip o boxer? In uno studio su 656 uomini, il tipo di biancheria non cambiava i livelli di testosterone.",
+     "Sopravvalutato. Scegli quello che è comodo."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Szűk Alsónemű",
+    "paragraphes": [
+     "Slip vagy boxer? Egy 656 férfival végzett vizsgálatban az alsónemű típusa nem befolyásolta a tesztoszteronszintet.",
+     "Túlhájpolt. Válaszd azt, ami kényelmes."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Uzak Donji Veš",
+    "paragraphes": [
+     "Slip ili bokserice? U studiji na 656 muškaraca, vrsta donjeg veša nije menjala nivo testosterona.",
+     "Precenjeno. Izaberi ono što je udobno."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Lenjerie Strâmtă",
+    "paragraphes": [
+     "Slipi sau boxeri? Într-un studiu pe 656 de bărbați, tipul de lenjerie nu a schimbat nivelul de testosteron.",
+     "Supraestimat. Alege ce e comod."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Enge Unterwäsche",
+    "paragraphes": [
+     "Slip oder Boxershorts? In einer Studie mit 656 Männern machte die Art der Unterwäsche keinen Unterschied beim Testosteron.",
+     "Überbewertet. Nimm, was bequem ist."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Dar İç Çamaşırı",
+    "paragraphes": [
+     "Slip mi boxer mı? 656 erkekle yapılan bir çalışmada iç çamaşırı türü testosteron düzeyini değiştirmedi.",
+     "Abartılmış. Rahat olanı seç."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/tc-repas.jpg",
+   "cadrage": {
+    "y": 0.0
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Protein At Every Meal",
+    "paragraphes": [
+     "When you cut calories, eating enough protein helps you keep your muscle, and around 1.6 g per kg of body weight a day covers most people who train.",
+     "I snap my plates with the Calyra app: it estimates the protein, so I can see when a meal gives me 40 g and when it barely gives me 15."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Proteine a Ogni Pasto",
+    "paragraphes": [
+     "Quando tagli le calorie, mangiare abbastanza proteine ti aiuta a mantenere i muscoli, e circa 1,6 g per kg di peso al giorno bastano alla maggior parte di chi si allena.",
+     "Fotografo i miei piatti con l'app Calyra: stima le proteine, così vedo quando un pasto me ne dà 40 g e quando appena 15."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérje Minden Étkezéshez",
+    "paragraphes": [
+     "Ha csökkented a kalóriát, az elég fehérje segít megtartani az izmaidat, és a legtöbb edzőnek napi kb. 1,6 g/testsúlykilogramm elég.",
+     "Lefotózom a tányérjaimat a Calyra alkalmazással: megbecsüli a fehérjét, így látom, mikor ad egy étkezés 40 g-ot, és mikor alig 15-öt."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Proteini u Svakom Obroku",
+    "paragraphes": [
+     "Kad smanjuješ kalorije, dovoljno proteina pomaže da zadržiš mišiće, a oko 1,6 g po kg telesne težine dnevno dovoljno je većini onih koji treniraju.",
+     "Slikam svoje tanjire aplikacijom Calyra: proceni proteine, pa vidim kada mi obrok daje 40 g, a kada jedva 15."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Proteine la Fiecare Masă",
+    "paragraphes": [
+     "Când reduci caloriile, destule proteine te ajută să-ți păstrezi mușchii, iar cam 1,6 g pe kg corp pe zi ajung pentru majoritatea celor care se antrenează.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează proteinele, așa văd când o masă îmi dă 40 g și când abia 15."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eiweiß Zu Jeder Mahlzeit",
+    "paragraphes": [
+     "Wenn du Kalorien sparst, hilft genug Eiweiß, deine Muskeln zu halten, und rund 1,6 g pro kg Körpergewicht am Tag reichen den meisten, die trainieren.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt das Eiweiß, so sehe ich, wann eine Mahlzeit 40 g bringt und wann kaum 15."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Öğünde Protein",
+    "paragraphes": [
+     "Kaloriyi azalttığında yeterli protein kaslarını korumana yardım eder; antrenman yapanların çoğuna günde kilogram başına yaklaşık 1,6 g yeter.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: proteini tahmin eder, böylece bir öğünün ne zaman 40 g, ne zaman ancak 15 g verdiğini görürüm."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tc-course.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Steady Fat Loss",
+    "paragraphes": [
+     "In men carrying extra weight, losing it through diet raised testosterone, and the more they lost, the bigger the rise.",
+     "Slow and steady: around half a kilo a week."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Perdita di Grasso Costante",
+    "paragraphes": [
+     "Negli uomini in sovrappeso, perdere peso con la dieta ha alzato il testosterone, e più chili perdevano, più saliva.",
+     "Piano e costante: circa mezzo chilo a settimana."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Egyenletes Zsírvesztés",
+    "paragraphes": [
+     "A túlsúlyos férfiaknál az étrenddel elért fogyás emelte a tesztoszteront, és minél többet fogytak, annál nagyobb volt az emelkedés.",
+     "Lassan és egyenletesen: kb. fél kiló hetente."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Postepen Gubitak Masnoće",
+    "paragraphes": [
+     "Kod muškaraca sa viškom kilograma, mršavljenje kroz ishranu podiglo je testosteron, i što su više izgubili, rast je bio veći.",
+     "Polako i stalno: oko pola kilograma nedeljno."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Slăbit Constant",
+    "paragraphes": [
+     "La bărbații cu kilograme în plus, slăbitul prin dietă a crescut testosteronul, iar cu cât au slăbit mai mult, cu atât creșterea a fost mai mare.",
+     "Încet și constant: cam o jumătate de kilogram pe săptămână."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Stetiger Fettabbau",
+    "paragraphes": [
+     "Bei Männern mit Übergewicht stieg das Testosteron beim Abnehmen durch Ernährung, und je mehr sie abnahmen, desto stärker der Anstieg.",
+     "Langsam und stetig: etwa ein halbes Kilo pro Woche."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "İstikrarlı Yağ Kaybı",
+    "paragraphes": [
+     "Fazla kilolu erkeklerde diyetle kilo vermek testosteronu yükseltti ve ne kadar çok verdilerse artış o kadar büyük oldu.",
+     "Yavaş ve istikrarlı: haftada yaklaşık yarım kilo."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/tc-salade.jpg": "9ccaf6ca-24a6-498f-8e60-26f37e6424be",
+  "images/banque/tc-nuit.jpg": "02ab8635-b5db-4e62-9227-33646ae7101a",
+  "images/banque/tc-frites.jpg": "f0dc1aa7-b699-4270-a2ad-d34eb19b7b1c",
+  "images/banque/tc-horloge.jpg": "0a556c27-a55e-4e11-ab1a-bafa3e16f66d",
+  "images/banque/tc-tofu.jpg": "3c2d1bdc-159f-4010-b314-f9330b29c6ec",
+  "images/banque/tc-linge.jpg": "32f7974f-99d9-46bc-8f8c-22e825e39f41",
+  "images/banque/tc-repas.jpg": "637cc12e-765b-4678-9d8d-a1ce463b7391",
+  "images/banque/tc-course.jpg": "0b7a634c-e646-469b-a747-9da6b047d217"
+ }
+}

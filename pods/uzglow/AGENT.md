@@ -195,9 +195,13 @@ sortie affichée.
    ajoutés à l'atelier. **uz-007** (« bu yaz için ; glowup », 2,1 M, 13
    slides) déposé le 14/12 : ses deux fiches de collation retirées, car
    `livrer` plafonne à 12 slides avec la slide Calyra. **uz-008** (« glowup »,
-   1,3 M, 11 slides) déposé le 15/12. Suivant : 1,1 M (7494317108915096839 :
-   la carte « Gün: 3 », une capture de tweet aux promesses médicales à
-   réécrire sans « soigne », des produits de marque). Les planches des 15 posts
+   1,3 M, 11 slides) déposé le 15/12. **uz-009** (1,1 M,
+   7494317108915096839) fait le 16/12 mais NON livré : son titre « glowup »
+   était déjà celui de uz-008 (même couverture) ; l'OS a refusé
+   (`accroche_existante`) et a écarté le post pour de bon. **Le titre d'un
+   remake doit être unique dans le label** : quand deux de ses posts ont la
+   même couverture, titre-le d'après son contenu, et vérifie avec
+   `npm run etat` avant de livrer. Suivant : 1,2 M (7313137752374021382). Les planches des 15 posts
    restants sont dans `sortie/veille/2026-12-14/` (`npm run veille -- --urls …`).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

@@ -4138,6 +4138,8 @@ export const en = {
     handleChange: {
       deja: "This @ is already taken on TikTok? Add a few digits, create the account, then enter the @ you created here:",
       champ: "The @ you created",
+      lienAutre: "TikTok didn't accept the @ we gave you and you created @{{handle}} instead?",
+      lienUtiliser: "Yes, @{{handle}} is my account",
       enregistrer: "Save",
       ok: "Saved: @{{handle}}.",
       introuvable: "We can't find @{{handle}} on TikTok. Check the spelling and try again.",

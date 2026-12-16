@@ -1,0 +1,530 @@
+{
+ "id": "aw-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+  "vues": 10400000,
+  "publie_le": "2026-05-23",
+  "accroche": "Use these filters for a glow up"
+ },
+ "titre": {
+  "en": "Use these filters for a glow up",
+  "tr": "Glow up için bu filtreleri kullan",
+  "hu": "Használd ezeket a filtereket a glow uphoz",
+  "pt-BR": "Use esses filtros pra dar um glow up",
+  "sr": "Koristi ove filtere za glow up",
+  "it": "Usa questi filtri per un glow up",
+  "pl": "Użyj tych filtrów do glow upu"
+ },
+ "legendes": {
+  "en": "Use these filters for a glow up #glowup #glowuptips #jawline #huntereyes #marlon",
+  "tr": "Glow up için bu filtreleri kullan #glowup #glowuptips #jawline #huntereyes #marlon",
+  "hu": "Használd ezeket a filtereket a glow uphoz #glowup #glowuptips #jawline #huntereyes #marlon",
+  "pt-BR": "Use esses filtros pra dar um glow up #glowup #glowuptips #jawline #huntereyes #marlon",
+  "sr": "Koristi ove filtere za glow up #glowup #glowuptips #jawline #huntereyes #marlon",
+  "it": "Usa questi filtri per un glow up #glowup #glowuptips #jawline #huntereyes #marlon",
+  "pl": "Użyj tych filtrów do glow upu #glowup #glowuptips #jawline #huntereyes #marlon"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/original-sound-7610249316754148103"
+ },
+ "notes": "Pilote (16/12). Son post le plus vu (10,4 M) : six slides « TITRE, sa carte de filtre TikTok = un visage », deux par slide sur son crème. Sa case de pub « DEPUFF AI, for natural debloating tips » (slide 3, sous « JUNK FOOD = ») devient la case Calyra à la même place : « THE CALYRA APP », « TO TRACK YOUR PROTEIN », une carte noire comme ses cartes de filtres (le logo de Calyra, « Calyra », une ligne grise), son « = » et son visage gardés ; son « (LINK IN BIO) » effacé. Ses cartes de filtres restent les siennes (leurs noms sont ceux à chercher sur TikTok) ; ses titres traduits.",
+ "images": {
+  "images/source/7643222675980258583/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+   "slide": 1
+  },
+  "images/source/7643222675980258583/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+   "slide": 2
+  },
+  "images/source/7643222675980258583/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+   "slide": 3
+  },
+  "images/source/7643222675980258583/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+   "slide": 4
+  },
+  "images/source/7643222675980258583/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+   "slide": 5
+  },
+  "images/source/7643222675980258583/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@awoogaworld/photo/7643222675980258583",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7643222675980258583/1.jpg",
+   "blocs": [
+    {
+     "id": "eyebrow",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 245,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      55
+     ]
+    },
+    {
+     "id": "hunter",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      55
+     ]
+    }
+   ],
+   "en": {
+    "eyebrow": "EYEBROW SLIT",
+    "hunter": "HUNTER EYES"
+   },
+   "tr": {
+    "eyebrow": "KAŞ KESİĞİ",
+    "hunter": "AVCI GÖZLER"
+   },
+   "hu": {
+    "eyebrow": "SZEMÖLDÖKVÁGÁS",
+    "hunter": "VADÁSZSZEMEK"
+   },
+   "pt-BR": {
+    "eyebrow": "CORTE NA SOBRANCELHA",
+    "hunter": "OLHAR DE CAÇADOR"
+   },
+   "sr": {
+    "eyebrow": "ZAREZ NA OBRVI",
+    "hunter": "LOVAČKE OČI"
+   },
+   "it": {
+    "eyebrow": "TAGLIO SOPRACCIGLIO",
+    "hunter": "OCCHI DA CACCIATORE"
+   },
+   "pl": {
+    "eyebrow": "NACIĘCIE BRWI",
+    "hunter": "OCZY ŁOWCY"
+   }
+  },
+  {
+   "image": "images/source/7643222675980258583/2.jpg",
+   "blocs": [
+    {
+     "id": "jaw",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 240,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      61
+     ]
+    },
+    {
+     "id": "blonde",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 253,
+     "largeur": 455,
+     "base": 939,
+     "ancre": "bas",
+     "min": 740,
+     "max": 954,
+     "zone": [
+      20,
+      889,
+      452,
+      55
+     ]
+    }
+   ],
+   "en": {
+    "jaw": "JAWLINE",
+    "blonde": "BLONDE HAIR"
+   },
+   "tr": {
+    "jaw": "ÇENE HATTI",
+    "blonde": "SARI SAÇ"
+   },
+   "hu": {
+    "jaw": "ÁLLKAPOCSVONAL",
+    "blonde": "SZŐKE HAJ"
+   },
+   "pt-BR": {
+    "jaw": "MANDÍBULA MARCADA",
+    "blonde": "CABELO LOIRO"
+   },
+   "sr": {
+    "jaw": "IZRAŽENA VILICA",
+    "blonde": "PLAVA KOSA"
+   },
+   "it": {
+    "jaw": "MASCELLA DEFINITA",
+    "blonde": "CAPELLI BIONDI"
+   },
+   "pl": {
+    "jaw": "LINIA ŻUCHWY",
+    "blonde": "BLOND WŁOSY"
+   }
+  },
+  {
+   "image": "images/source/7643222675980258583/3.jpg",
+   "app": true,
+   "effacer": [
+    [
+     8,
+     951,
+     474,
+     249
+    ]
+   ],
+   "blocs": [
+    {
+     "id": "junk",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 197,
+     "ancre": "bas",
+     "min": 150,
+     "max": 212,
+     "zone": [
+      70,
+      150,
+      356,
+      56
+     ]
+    },
+    {
+     "id": "app",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 910,
+     "ancre": "bas",
+     "min": 780,
+     "max": 925,
+     "zone": [
+      20,
+      864,
+      452,
+      54
+     ]
+    },
+    {
+     "id": "pour",
+     "taille": 30,
+     "pas": 36,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 450,
+     "base": 948,
+     "ancre": "haut",
+     "min": 924,
+     "max": 962,
+     "zone": [
+      14,
+      924,
+      462,
+      30
+     ]
+    }
+   ],
+   "carteNoire": {
+    "x": 16,
+    "y": 972,
+    "largeur": 453,
+    "hauteur": 168,
+    "ligne": {
+     "en": "Snap your plate: it estimates calories & macros",
+     "tr": "Tabağının fotoğrafı: kalori ve makro tahmini",
+     "hu": "Fotózd le a tányérod: kalória- és makróbecslés",
+     "pt-BR": "Foto do prato: estimativa de calorias e macros",
+     "sr": "Slikaj tanjir: procena kalorija i makroa",
+     "it": "Foto del piatto: stima di calorie e macro",
+     "pl": "Zdjęcie talerza: szacunek kalorii i makro"
+    }
+   },
+   "en": {
+    "junk": "JUNK FOOD",
+    "app": "THE CALYRA APP",
+    "pour": "TO TRACK YOUR PROTEIN"
+   },
+   "tr": {
+    "junk": "ABUR CUBUR",
+    "app": "CALYRA UYGULAMASI",
+    "pour": "PROTEİN TAKİBİ İÇİN"
+   },
+   "hu": {
+    "junk": "GYORSKAJA",
+    "app": "A CALYRA ALKALMAZÁS",
+    "pour": "A FEHÉRJE KÖVETÉSÉHEZ"
+   },
+   "pt-BR": {
+    "junk": "FAST FOOD",
+    "app": "O APP CALYRA",
+    "pour": "PARA CONTAR PROTEÍNA"
+   },
+   "sr": {
+    "junk": "BRZA HRANA",
+    "app": "APLIKACIJA CALYRA",
+    "pour": "ZA PRAĆENJE PROTEINA"
+   },
+   "it": {
+    "junk": "CIBO SPAZZATURA",
+    "app": "L’APP CALYRA",
+    "pour": "PER CONTARE LE PROTEINE"
+   },
+   "pl": {
+    "junk": "FAST FOOD",
+    "app": "APLIKACJA CALYRA",
+    "pour": "DO LICZENIA BIAŁKA"
+   }
+  },
+  {
+   "image": "images/source/7643222675980258583/4.jpg",
+   "blocs": [
+    {
+     "id": "teeth",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 242,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      55
+     ]
+    },
+    {
+     "id": "buzz",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 932,
+     "ancre": "bas",
+     "min": 740,
+     "max": 947,
+     "zone": [
+      20,
+      882,
+      452,
+      55
+     ]
+    }
+   ],
+   "en": {
+    "teeth": "WHITE TEETH",
+    "buzz": "BUZZ CUT"
+   },
+   "tr": {
+    "teeth": "BEYAZ DİŞLER",
+    "buzz": "ASKER TIRAŞI"
+   },
+   "hu": {
+    "teeth": "FEHÉR FOGAK",
+    "buzz": "GÉPI NYÍRÁS"
+   },
+   "pt-BR": {
+    "teeth": "DENTES BRANCOS",
+    "buzz": "CABELO RASPADO"
+   },
+   "sr": {
+    "teeth": "BELI ZUBI",
+    "buzz": "VOJNIČKA FRIZURA"
+   },
+   "it": {
+    "teeth": "DENTI BIANCHI",
+    "buzz": "TAGLIO MILITARE"
+   },
+   "pl": {
+    "teeth": "BIAŁE ZĘBY",
+    "buzz": "FRYZURA NA JEŻA"
+   }
+  },
+  {
+   "image": "images/source/7643222675980258583/5.jpg",
+   "blocs": [
+    {
+     "id": "tanned",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 242,
+     "largeur": 455,
+     "base": 258,
+     "ancre": "bas",
+     "min": 20,
+     "max": 273,
+     "zone": [
+      20,
+      208,
+      452,
+      55
+     ]
+    },
+    {
+     "id": "pale",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 938,
+     "ancre": "bas",
+     "min": 740,
+     "max": 953,
+     "zone": [
+      20,
+      888,
+      452,
+      55
+     ]
+    }
+   ],
+   "en": {
+    "tanned": "TANNED",
+    "pale": "PALE"
+   },
+   "tr": {
+    "tanned": "BRONZ TEN",
+    "pale": "AÇIK TEN"
+   },
+   "hu": {
+    "tanned": "BARNA BŐR",
+    "pale": "SÁPADT"
+   },
+   "pt-BR": {
+    "tanned": "BRONZEADO",
+    "pale": "PÁLIDO"
+   },
+   "sr": {
+    "tanned": "PREPLANULO",
+    "pale": "BLED"
+   },
+   "it": {
+    "tanned": "ABBRONZATO",
+    "pale": "PALLIDO"
+   },
+   "pl": {
+    "tanned": "OPALENIZNA",
+    "pale": "BLADA CERA"
+   }
+  },
+  {
+   "image": "images/source/7643222675980258583/6.jpg",
+   "blocs": [
+    {
+     "id": "eyetype",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 244,
+     "largeur": 455,
+     "base": 257,
+     "ancre": "bas",
+     "min": 20,
+     "max": 272,
+     "zone": [
+      20,
+      207,
+      452,
+      55
+     ]
+    },
+    {
+     "id": "liptype",
+     "taille": 54,
+     "pas": 64,
+     "couleur": "#000000",
+     "cx": 252,
+     "largeur": 455,
+     "base": 938,
+     "ancre": "bas",
+     "min": 740,
+     "max": 953,
+     "zone": [
+      20,
+      888,
+      452,
+      55
+     ]
+    }
+   ],
+   "en": {
+    "eyetype": "EYE TYPE",
+    "liptype": "LIP TYPE"
+   },
+   "tr": {
+    "eyetype": "GÖZ TİPİ",
+    "liptype": "DUDAK TİPİ"
+   },
+   "hu": {
+    "eyetype": "SZEMTÍPUS",
+    "liptype": "AJAKTÍPUS"
+   },
+   "pt-BR": {
+    "eyetype": "TIPO DE OLHO",
+    "liptype": "TIPO DE LÁBIO"
+   },
+   "sr": {
+    "eyetype": "TIP OČIJU",
+    "liptype": "TIP USANA"
+   },
+   "it": {
+    "eyetype": "TIPO DI OCCHI",
+    "liptype": "TIPO DI LABBRA"
+   },
+   "pl": {
+    "eyetype": "TYP OCZU",
+    "liptype": "TYP UST"
+   }
+  }
+ ]
+}

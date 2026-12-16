@@ -2890,7 +2890,7 @@ export const fr = {
       abonnes: "{{n}} abonnés",
       regles: {
         jeudi: "Check du jeudi : ses 4 premiers posts.",
-        premiere_semaine: "Première semaine : trop de posts morts du lundi au vendredi.",
+        premiere_semaine: "Compte nouveau (dès sa 1re semaine complète) : trop de posts morts, ou aucun bon post et une médiane bien sous celle du pays, du lundi au vendredi.",
         anciens: "Compte ancien : aucun bon post en 28 jours et une médiane bien sous celle du pays.",
         doubler: "Bonne semaine : assez de bons posts, presque aucun post manqué, et un seul compte.",
         absent: "Absent : trop de posts manqués ou sans lien du lundi au vendredi. À vérifier avec le HM : le poster a peut-être posté sans coller ses liens.",
@@ -4148,6 +4148,8 @@ export const fr = {
     handleChange: {
       deja: "This @ is already taken on TikTok? Add a few digits, create the account, then enter the @ you created here:",
       champ: "The @ you created",
+      lienAutre: "TikTok didn't accept the @ we gave you and you created @{{handle}} instead?",
+      lienUtiliser: "Yes, @{{handle}} is my account",
       enregistrer: "Save",
       ok: "Saved: @{{handle}}.",
       introuvable: "We can't find @{{handle}} on TikTok. Check the spelling and try again.",

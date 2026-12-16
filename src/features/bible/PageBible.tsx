@@ -44,7 +44,8 @@ import { DialogueImportPost } from "./DialogueImportPost";
 import { CLE_A_COCHER, lireACocher } from "./finApp";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
-  type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
+  type Blocage, blocageImport, blocPodzACreer, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, creerBlocPodzACreer,
+  detacherCarte, estPodzACreer, estPodzValide, estVueSource,
   estVuePropositions, etapeAvantImport, lancerBatch, LIBELLE_BADGE, LIBELLE_BLOCAGE, lireApplications, lireCartes, lireComptes, marquerPodz, mettreCorbeille, modifierCompte, nomCarte, rafraichirMiniatures, ranger,
   restaurerCompte, type Section, SECTIONS, supprimerDefinitivement, valeurDuLabel, validerCarte, validerPodz, type Vue, VUES,
 } from "./moodboard";
@@ -457,6 +458,15 @@ export function PageBible() {
         if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
       })
       : undefined,
+    // 16/12 : « Podz à créer » : d'un clic dans À importer, sous le bloc « Label podz à créer » de l'application choisie.
+    appsPodz: SECTIONS.filter((s) => s.applicationId).map((s) => ({ cle: s.cle, libelle: s.libelle })),
+    onPodzACreer: (p, section) => void surProposition(p, async () => {
+      const bloc = blocPodzACreer(toutes, section) ?? await creerBlocPodzACreer(section);
+      const r = await passerDansLaBible(p.id, "a_importer", bloc);
+      const app = SECTIONS.find((s) => s.cle === section)?.libelle ?? section;
+      setInfo(`@${p.handle} est dans « À importer », ${app} → ${nomCarte(bloc)}.`);
+      if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
+    }),
     onOuvrirLabel: setLabelOuvert,
     onDecider: (p, statut, raison) => void surProposition(p, async () => {
       await deciderProposition(p.id, statut, raison);
@@ -515,7 +525,10 @@ export function PageBible() {
     </>
   );
   /** Le menu « ⋯ » d'un label : tout ce qui n'est pas l'action du moment. */
-  const menuDuLabel = (carte: CarteLabel): (EntreeMenu | false | null)[] => [
+  // « Label podz à créer » (1115) n'a que « Fusionner » : ses comptes vont dans le label du podz une fois créé.
+  const menuDuLabel = (carte: CarteLabel): (EntreeMenu | false | null)[] => estPodzACreer(carte) ? [
+    { libelle: "Fusionner", icone: GitMerge, titre: "Verser ces comptes dans le label du podz, une fois créé. La fusion s'annule depuis le label qui les reçoit.", onClick: () => setBlocAFusionner(carte) },
+  ] : [
     { libelle: "Fusionner", icone: GitMerge, titre: "Verser tous les comptes de ce label dans un autre label. La fusion s'annule depuis le label qui les reçoit.", onClick: () => setBlocAFusionner(carte) },
     {
       libelle: carte.a_podzer ? "Plus à podzer" : "À podzer",
@@ -761,6 +774,9 @@ export function PageBible() {
                       </>
                     )}
                   >
+                    {cs.length === 0 && carte && estPodzACreer(carte) && (
+                      <p className="text-sm text-stone-400">Vide pour l'instant : « Podz à créer » sur une proposition y envoie le compte.</p>
+                    )}
                     {cs.map(({ compte, aussi }) => (
                       <TuileCompte
                         key={compte.id + (aussi ? "-aussi" : "")}

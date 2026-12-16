@@ -25,7 +25,7 @@
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, Tag, X } from "lucide-react";
+import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, Sparkles, Tag, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -39,9 +39,9 @@ import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import { NoticeImport, PastilleImport } from "./PastilleImport";
 import {
-  type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, filtrerPropositions, type GroupeLabel, jourCourtDe,
-  jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin, phraseReference,
-  type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte, type VerdictImport,
+  appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, filtrerPropositions, type GroupeLabel,
+  jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin,
+  phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte, type VerdictImport,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
 import type { SujetRecherche } from "./sujets";
@@ -56,6 +56,12 @@ export interface ActionsProposition {
   onIdeesAutre?: (p: Proposition) => void;
   /** 11/12 : ouvrir la fiche d'un label (son titre, ou « pour … » sur une carte). */
   onOuvrirLabel?: (labelId: string) => void;
+  /**
+   * 16/12 : « Podz à créer » : d'un clic dans À importer, bloc « Label podz à créer » de l'application choisie
+   * (`appsPodz` : les applications proposées ; absent : pas de bouton).
+   */
+  onPodzACreer?: (p: Proposition, section: string) => void;
+  appsPodz?: { cle: string; libelle: string }[];
 }
 
 /** Les propositions affichées : à décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
@@ -127,8 +133,30 @@ function MenuRefus({ nom, libelle, disabled, questionAutre, onRaison, aGauche }:
   );
 }
 
-function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }: {
+/** 16/12 : « Podz à créer », le choix de l'application (celle du label de la carte d'abord). */
+function MenuPodz({ p, apps, app, disabled, onChoisir }: {
+  p: Proposition; apps: { cle: string; libelle: string }[]; app: string | null; disabled?: boolean; onChoisir: (section: string) => void;
+}) {
+  if (disabled) return <Bouton icone={Sparkles} libelle="Podz à créer" disabled onClick={() => undefined} />;
+  return (
+    <MenuActions
+      nom={`Podz à créer : l'application de @${p.handle}`}
+      aGauche
+      declencheur={<><Sparkles className="size-3.5" aria-hidden />Podz à créer</>}
+      classeBouton={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS)}
+      entrees={appsDAbord(apps, app).map((a) => ({
+        libelle: a.cle === app ? `${a.libelle} (son app)` : a.libelle,
+        titre: `Dans « À importer », ${a.libelle} → Label podz à créer.`,
+        onClick: () => onChoisir(a.cle),
+      }))}
+    />
+  );
+}
+
+function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel, app }: {
   p: Proposition; dejaBible: boolean; actions: ActionsProposition; occupe: boolean;
+  /** L'application du label de la carte (rien : concept nouveau). */
+  app?: string | null;
   /** Ce que le compte est déjà chez nous (source de l'import, modèle d'un podz) ; rien : il n'y est pas. */
   reference?: ReferenceCompte;
   /** Rangée sous son label : le label va sans dire, le jour de dépôt se lit sur la carte. */
@@ -219,6 +247,9 @@ function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }
         <Bouton icone={ArrowRight} libelle="À importer" fort disabled={occupe} onClick={() => actions.onPasser(p, "a_importer")} />
         <Bouton icone={Rocket} libelle="Prochain batch" disabled={occupe} onClick={() => actions.onPasser(p, "prochain_batch")} />
         {actions.onIdeesAutre && <Bouton icone={Lightbulb} libelle="Idées → Autre" disabled={occupe} onClick={() => actions.onIdeesAutre?.(p)} />}
+        {actions.onPodzACreer && actions.appsPodz && actions.appsPodz.length > 0 && (
+          <MenuPodz p={p} apps={actions.appsPodz} app={app ?? null} disabled={occupe} onChoisir={(section) => actions.onPodzACreer?.(p, section)} />
+        )}
         {p.statut === "plus_tard"
           ? <Bouton icone={RotateCcw} libelle="Remettre à décider" disabled={occupe} onClick={() => actions.onDecider(p, "propose")} />
           : <Bouton icone={Clock} libelle="Plus tard" disabled={occupe} onClick={() => actions.onDecider(p, "plus_tard")} />}
@@ -503,10 +534,11 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const conseils = new Map(labelsACocher.filter((l) => l.conseil).map((l) => [l.cle, l.conseil as ConseilImport]));
   const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
   const groupes = rangement !== "jour" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
+  const appDeCarte = (p: Proposition) => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : null);
   const tuile = (p: Proposition) => (
     <TuileProposition
       key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} reference={references?.get(p.handle.trim().replace(/^@+/, "").toLowerCase())}
-      actions={actions} occupe={occupes.has(p.id)} parLabel={rangement === "label"}
+      actions={actions} occupe={occupes.has(p.id)} parLabel={rangement === "label"} app={appDeCarte(p)}
     />
   );
   const basculer = (cle: string) => setOuverts((s) => { const x = new Set(s); if (x.has(cle)) x.delete(cle); else x.add(cle); return x; });
@@ -587,7 +619,7 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
           labels={rangerParLabel(propositions, { ...filtre, labels: [] }, sectionDe, besoins ?? new Map())
             .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}
           choisis={choisis} onChoisir={setChoisis} conseils={conseils}
-          actions={actions} occupes={occupes} handlesBible={handlesBible} references={references}
+          actions={actions} occupes={occupes} handlesBible={handlesBible} references={references} appDe={appDeCarte}
           onQuitter={() => setRangement("label")}
         />
       ) : rangement === "label" ? (

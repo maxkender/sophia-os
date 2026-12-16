@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { HANDLE_VALIDE } from "../../../../supabase/functions/_shared/persona_handle";
+import { HANDLE_COURT, HANDLE_MIN, HANDLE_VALIDE } from "../../../../supabase/functions/_shared/persona_handle";
 import { genreDuLabel, NICHE_DEFAUT, NICHE_PAR_THEME, nicheDesLabels, nicheDuLabel, themeDuLabel, themeMotsDuLabel } from "../themeLabel";
 import { EXEMPLES_HANDLES, grouperLabelsParApplication, identiteDuNom } from "./groupesLabels";
 
@@ -90,10 +90,15 @@ describe("identité que le nom d'un label donne à ses comptes", () => {
     expect(nicheDesLabels(["white_bg", "museum_girl"])).toBe("art");
   });
 
-  it("montre des exemples de @ valides, dont la moitié sans nombre", () => {
+  // 16/12 : des exemples qui suivent la règle du tirage (10 caractères au moins, 2 à 4 chiffres à la fin sous 13).
+  it("montre des exemples de @ valides, comme le moteur en tire", () => {
     expect(EXEMPLES_HANDLES.length).toBeGreaterThanOrEqual(4);
-    for (const h of EXEMPLES_HANDLES) expect(h).toMatch(HANDLE_VALIDE);
-    expect(EXEMPLES_HANDLES.filter((h) => !/\d/.test(h)).length).toBeGreaterThanOrEqual(EXEMPLES_HANDLES.length / 2);
+    for (const h of EXEMPLES_HANDLES) {
+      expect(h).toMatch(HANDLE_VALIDE);
+      expect(h.length, h).toBeGreaterThanOrEqual(HANDLE_MIN);
+      if (h.length < HANDLE_COURT) expect(h, h).toMatch(/\d{2,4}$/);
+    }
+    expect(EXEMPLES_HANDLES.some((h) => !/\d/.test(h))).toBe(true);
   });
 });
 

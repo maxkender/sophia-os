@@ -1,0 +1,1301 @@
+{
+ "id": "ik-016",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+ "qualite": 80,
+ "source": {
+  "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+  "vues": 402400,
+  "publie_le": "2026-12-11",
+  "accroche": "Rahasia tampil awet muda"
+ },
+ "titre": {
+  "en": "the secret to looking young: 7 everyday habits",
+  "hu": "a fiatalos külső titka: 7 hétköznapi szokás",
+  "sr": "tajna mladolikog izgleda: 7 svakodnevnih navika",
+  "it": "il segreto per sembrare giovani: 7 abitudini quotidiane",
+  "ro": "secretul unui aspect tânăr: 7 obiceiuri de zi cu zi",
+  "pt-BR": "o segredo para parecer jovem: 7 hábitos do dia a dia",
+  "tr": "genç görünmenin sırrı: 7 günlük alışkanlık"
+ },
+ "legendes": {
+  "en": "sleep, gentle movement, what’s on your plate 🌿 small habits that add up. save it for later\n\n#selfcare #skincare #healthyhabits #wellness #glowup",
+  "hu": "alvás, kíméletes mozgás, ami a tányérodon van 🌿 apró szokások, amelyek összeadódnak. mentsd el későbbre\n\n#önmagadért #bőrápolás #egészségesszokások #wellness #glowup",
+  "sr": "san, blago kretanje, ono što je na tanjiru 🌿 male navike koje se sabiraju. sačuvaj za kasnije\n\n#negasebe #negakože #zdravenavike #wellness #glowup",
+  "it": "sonno, movimento leggero, cosa c’è nel piatto 🌿 piccole abitudini che si sommano. salvalo per dopo\n\n#selfcare #skincare #abitudinisane #benessere #glowup",
+  "ro": "somn, mișcare blândă, ce ai în farfurie 🌿 obiceiuri mici care se adună. salvează-l pentru mai târziu\n\n#selfcare #ingrijireapielii #obiceiurisanatoase #wellness #glowup",
+  "pt-BR": "sono, movimento leve, o que tem no seu prato 🌿 pequenos hábitos que somam. salva pra depois\n\n#autocuidado #skincare #habitossaudaveis #bemestar #glowup",
+  "tr": "uyku, hafif hareket, tabağındakiler 🌿 birikerek fark yaratan küçük alışkanlıklar. sonrası için kaydet\n\n#kendinebakım #ciltbakımı #sağlıklıalışkanlıklar #wellness #glowup"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7700509633631914772"
+ },
+ "notes": "Remake de son post du 11/12 (@health.archive, 402 k vues, en indonésien, 8 slides en 3:4 sur fond crème : « Rahasia tampil awet muda », 7 habitudes). Elle n'a pas de slide de pub : la slide Calyra est ajoutée en 6e, juste après sa slide nutrition (« 4. Pilih makanan antiradang ») et faite d'elle (son titre, son sous-titre, son paragraphe), sa tomate remplacée par la vraie capture de Calyra. Ses illustrations gardées au pixel ; ses textes effacés (fond uni) et réécrits en Gelasio Bold (son titre) et Noto Sans ; ses « sources » et « dans la tradition chinoise » gardés tels quels (rien de médical promis).",
+ "images": {
+  "images/source/7718184389938597121/1.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 1
+  },
+  "images/source/7718184389938597121/2.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 2
+  },
+  "images/source/7718184389938597121/3.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 3
+  },
+  "images/source/7718184389938597121/4.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 4
+  },
+  "images/source/7718184389938597121/5.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 5
+  },
+  "images/source/7718184389938597121/9.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 9
+  },
+  "images/source/7718184389938597121/6.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 6
+  },
+  "images/source/7718184389938597121/7.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 7
+  },
+  "images/source/7718184389938597121/8.jpg": {
+   "source": "@health.archive",
+   "url": "https://www.tiktok.com/@health.archive/photo/7718184389938597121",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7718184389938597121/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      38,
+      808,
+      167
+     ],
+     "ecrit": [
+      40,
+      47,
+      1000,
+      192
+     ],
+     "police": "gelasio",
+     "taille": 74.2,
+     "etroit": 1,
+     "pas": 1.254,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      195,
+      266,
+      688,
+      71
+     ],
+     "ecrit": [
+      40,
+      276,
+      1000,
+      74
+     ],
+     "police": "noto-gras",
+     "taille": 54.5,
+     "etroit": 0.963,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      213,
+      1090,
+      661,
+      80
+     ],
+     "ecrit": [
+      60,
+      1100,
+      960,
+      85
+     ],
+     "police": "noto",
+     "taille": 63.4,
+     "etroit": 0.965,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "Turns out, one of them is...",
+    "b": "1. Eat more"
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "Kiderült, az egyik...",
+    "b": "1. Egyél többet"
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "Ispostavilo se, jedna od njih je...",
+    "b": "1. Jedi više"
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "A quanto pare, uno di questi è...",
+    "b": "1. Mangiare di più"
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "Se pare că unul dintre ele e...",
+    "b": "1. Mănâncă mai mult"
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "Pelo visto, um deles é...",
+    "b": "1. Comer mais"
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "Meğer bunlardan biri...",
+    "b": "1. Daha çok yemek"
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      39,
+      808,
+      168
+     ],
+     "ecrit": [
+      40,
+      48,
+      1000,
+      193
+     ],
+     "police": "gelasio",
+     "taille": 74.2,
+     "etroit": 1,
+     "pas": 1.268,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      255,
+      268,
+      576,
+      72
+     ],
+     "ecrit": [
+      40,
+      278,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.964,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      65,
+      964,
+      908,
+      428
+     ],
+     "ecrit": [
+      74,
+      973,
+      936,
+      480
+     ],
+     "police": "noto",
+     "taille": 40.6,
+     "etroit": 0.975,
+     "pas": 1.306,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "1. Sleep more",
+    "p": "In Chinese tradition, 11 pm to 1 am is linked to nourishing your life essence, 1 to 3 am to the blood, and 3 to 5 am to vital energy (qi). Sources suggest sleeping before 11 pm, not staying up late on days off, and drinking a glass of warm salted water when you wake up to “wake up” your gut."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "1. Aludj többet",
+    "p": "A kínai hagyományban az este 11 és hajnali 1 közötti idő az életesszencia ápolásához kötődik, az 1 és 3 közötti a vérhez, a 3 és 5 közötti pedig az életenergiához (qi). A források azt javasolják, hogy feküdj le 11 előtt, szabadnapokon se virrassz, és ébredés után igyál egy pohár langyos sós vizet, hogy „felébreszd” a beleidet."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "1. Spavaj više",
+    "p": "U kineskoj tradiciji, vreme od 23 do 1 sat vezuje se za negovanje životne esencije, od 1 do 3 za krv, a od 3 do 5 za vitalnu energiju (qi). Izvori savetuju da ležeš pre 23 sata, da ne bdiš dugo ni slobodnim danima i da posle buđenja popiješ čašu mlake slane vode da „probudiš” creva."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "1. Dormi di più",
+    "p": "Nella tradizione cinese, le ore dalle 23 all’1 sono legate al nutrimento dell’essenza vitale, dall’1 alle 3 al sangue e dalle 3 alle 5 all’energia vitale (qi). Le fonti consigliano di dormire prima delle 23, di non fare tardi nei giorni liberi e di bere un bicchiere d’acqua tiepida e salata al risveglio per “svegliare” l’intestino."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "1. Dormi mai mult",
+    "p": "În tradiția chineză, intervalul 23–1 este legat de hrănirea esenței vitale, 1–3 de sânge, iar 3–5 de energia vitală (qi). Sursele recomandă să te culci înainte de ora 23, să nu stai târziu nici în zilele libere și să bei un pahar de apă caldă cu sare la trezire, ca să îți „trezești” intestinele."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "1. Durma mais",
+    "p": "Na tradição chinesa, das 23h à 1h é o horário ligado a nutrir a essência vital, da 1h às 3h ao sangue e das 3h às 5h à energia vital (qi). As fontes recomendam dormir antes das 23h, não ficar acordada até tarde nas folgas e beber um copo de água morna com sal ao acordar para “despertar” o intestino."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "1. Daha çok uyu",
+    "p": "Çin geleneğinde 23.00–01.00 arası yaşam özünü beslemeyle, 01.00–03.00 kanla, 03.00–05.00 ise yaşam enerjisiyle (qi) ilişkilendirilir. Kaynaklar 23.00’ten önce yatmayı, izin günlerinde de geç saatlere kalmamayı ve uyanınca bağırsakları “uyandırmak” için bir bardak ılık tuzlu su içmeyi öneriyor."
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      38,
+      808,
+      170
+     ],
+     "ecrit": [
+      40,
+      48,
+      1000,
+      196
+     ],
+     "police": "gelasio",
+     "taille": 75.3,
+     "etroit": 1,
+     "pas": 1.266,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      214,
+      270,
+      651,
+      72
+     ],
+     "ecrit": [
+      40,
+      280,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.95,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      65,
+      987,
+      925,
+      378
+     ],
+     "ecrit": [
+      74,
+      996,
+      936,
+      442
+     ],
+     "police": "noto",
+     "taille": 43.6,
+     "etroit": 0.916,
+     "pas": 1.255,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "2. Exercise in moderation",
+    "p": "No need to lift weights until you’re drenched in sweat. On days off, try Baduanjin and 30 minutes of standing meditation a day. In Chinese tradition, these exercises are believed to keep qi and blood flowing. Sources say smile lines may even look softer."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "2. Mozogj mértékkel",
+    "p": "Nem kell addig súlyt emelned, amíg csurom víz leszel. Szabadnapokon próbáld ki a Baduanjint és napi 30 perc álló meditációt. A kínai hagyomány szerint ezek a gyakorlatok segítik a qi és a vér áramlását. A források szerint a nevetőráncok is halványabbnak tűnhetnek."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "2. Vežbaj umereno",
+    "p": "Ne moraš da dižeš tegove dok ne budeš mokra od znoja. Slobodnim danima probaj Baduanjin i 30 minuta meditacije u stojećem položaju dnevno. U kineskoj tradiciji veruje se da ove vežbe podstiču protok qi energije i krvi. Izvori kažu da i bore od smeha mogu delovati blaže."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "2. Allenati con moderazione",
+    "p": "Non serve sollevare pesi fino a grondare di sudore. Nei giorni liberi prova il Baduanjin e 30 minuti di meditazione in piedi al giorno. Nella tradizione cinese si crede che questi esercizi favoriscano il flusso di qi e sangue. Secondo le fonti, anche le rughe del sorriso possono sembrare più leggere."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "2. Mișcare cu măsură",
+    "p": "Nu trebuie să ridici greutăți până te scalzi în transpirație. În zilele libere, încearcă Baduanjin și 30 de minute de meditație în picioare pe zi. În tradiția chineză se crede că aceste exerciții ajută circulația qi-ului și a sângelui. Sursele spun că și ridurile de la zâmbet pot părea mai șterse."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "2. Exercício na medida",
+    "p": "Não precisa levantar peso até ficar encharcada de suor. Nas folgas, experimente o Baduanjin e 30 minutos de meditação em pé por dia. Na tradição chinesa, acredita-se que esses exercícios ajudam o qi e o sangue a circular. As fontes dizem que até as linhas de expressão podem parecer mais suaves."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "2. Ölçülü egzersiz",
+    "p": "Terden sırılsıklam olana kadar ağırlık kaldırmana gerek yok. İzin günlerinde Baduanjin ve günde 30 dakika ayakta meditasyon dene. Çin geleneğinde bu egzersizlerin qi ve kan akışını desteklediğine inanılır. Kaynaklara göre gülme çizgileri bile daha belirsiz görünebilir."
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      39,
+      808,
+      169
+     ],
+     "ecrit": [
+      40,
+      49,
+      1000,
+      195
+     ],
+     "police": "gelasio",
+     "taille": 75.3,
+     "etroit": 1,
+     "pas": 1.253,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      127,
+      270,
+      826,
+      72
+     ],
+     "ecrit": [
+      40,
+      280,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.959,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      64,
+      969,
+      946,
+      422
+     ],
+     "ecrit": [
+      73,
+      978,
+      937,
+      473
+     ],
+     "police": "noto",
+     "taille": 41.6,
+     "etroit": 0.918,
+     "pas": 1.25,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "3. Foot soaks and flower tea",
+    "p": "In Chinese tradition, soaking your feet for 20 minutes in 40 °C mugwort tea is believed to reduce the body’s “dampness”. During the day, brew rose, mulberry and black goji. Sources link the anthocyanins and vitamin C in these teas to antioxidant effects, detox and less skin inflammation."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "3. Lábáztatás és virágtea",
+    "p": "A kínai hagyományban úgy tartják, hogy a 20 perces lábáztatás 40 °C-os ürömteában csökkenti a test „nedvességét”. Napközben főzz rózsából, eperfából és fekete gojiból teát. A források a teák antocianinjait és C-vitaminját antioxidáns hatással, méregtelenítéssel és kevesebb bőrgyulladással hozzák összefüggésbe."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "3. Kupka za stopala i čaj od cveća",
+    "p": "U kineskoj tradiciji veruje se da potapanje stopala 20 minuta u čaj od pelina na 40 °C smanjuje „vlagu” u telu. Tokom dana skuvaj čaj od ruže, duda i crnog godžija. Izvori povezuju antocijane i vitamin C iz ovih čajeva sa antioksidativnim dejstvom, detoksom i manje upala kože."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "3. Pediluvio e tè ai fiori",
+    "p": "Nella tradizione cinese si crede che immergere i piedi per 20 minuti in un infuso di artemisia a 40 °C riduca l’“umidità” del corpo. Durante il giorno, prepara un infuso di rosa, gelso e goji nero. Le fonti collegano gli antociani e la vitamina C di questi infusi a effetti antiossidanti, depurazione e meno infiammazione della pelle."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "3. Baie de picioare și ceai de flori",
+    "p": "În tradiția chineză se crede că o baie de picioare de 20 de minute într-un ceai de pelin la 40 °C reduce „umezeala” din corp. Ziua, fă-ți un ceai din trandafir, dud și goji negru. Sursele leagă antocianii și vitamina C din aceste ceaiuri de efecte antioxidante, detoxifiere și mai puțină inflamație a pielii."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "3. Escalda-pés e chá de flores",
+    "p": "Na tradição chinesa, acredita-se que deixar os pés de molho por 20 minutos em chá de artemísia a 40 °C reduz a “umidade” do corpo. Durante o dia, prepare chá de rosa, amora e goji preto. As fontes associam as antocianinas e a vitamina C desses chás a efeitos antioxidantes, detox e menos inflamação na pele."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "3. Ayak banyosu ve çiçek çayı",
+    "p": "Çin geleneğinde ayakları 20 dakika 40 °C pelin çayında bekletmenin vücuttaki “nemi” azalttığına inanılır. Gün içinde gül, dut ve siyah goji demle. Kaynaklar bu çaylardaki antosiyaninleri ve C vitaminini antioksidan etki, detoks ve daha az cilt iltihabıyla ilişkilendiriyor."
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      39,
+      808,
+      169
+     ],
+     "ecrit": [
+      40,
+      49,
+      1000,
+      195
+     ],
+     "police": "gelasio",
+     "taille": 75.3,
+     "etroit": 1,
+     "pas": 1.253,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      156,
+      269,
+      765,
+      72
+     ],
+     "ecrit": [
+      40,
+      279,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.953,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      65,
+      1012,
+      906,
+      322
+     ],
+     "ecrit": [
+      74,
+      1021,
+      936,
+      386
+     ],
+     "police": "noto",
+     "taille": 43.6,
+     "etroit": 0.923,
+     "pas": 1.249,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "4. Choose anti-inflammatory foods",
+    "p": "Tomatoes, broccoli, celery and bitter melon contain antioxidants and fiber that help digestion. For protein, choose prawns or sea fish. Pan-cook, steam or boil. To drink, try blueberry and celery juice."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "4. Válassz gyulladáscsökkentő ételeket",
+    "p": "A paradicsom, a brokkoli, a zeller és a keserűdinnye antioxidánsokat és rostot tartalmaz, amelyek segítik az emésztést. Fehérjének válassz garnélát vagy tengeri halat. Serpenyőben, párolva vagy főzve készítsd. Innivalónak próbálj áfonya- és zellerlevet."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "4. Biraj protivupalnu hranu",
+    "p": "Paradajz, brokoli, celer i gorka dinja sadrže antioksidanse i vlakna koji pomažu varenju. Za protein biraj krupne škampe ili morsku ribu. Peci u tiganju, kuvaj na pari ili u vodi. Za piće probaj sok od borovnice i celera."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "4. Scegli cibi antinfiammatori",
+    "p": "Pomodori, broccoli, sedano e melone amaro contengono antiossidanti e fibre che aiutano la digestione. Come proteine scegli gamberoni o pesce di mare. Cuoci in padella, al vapore o lessato. Da bere, prova un succo di mirtilli e sedano."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "4. Alege alimente antiinflamatoare",
+    "p": "Roșiile, broccoli, țelina și castravetele amar conțin antioxidanți și fibre care ajută digestia. Pentru proteine, alege creveți mari sau pește de mare. Gătește în tigaie, la abur sau fiert. De băut, încearcă suc de afine și țelină."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "4. Escolha alimentos anti-inflamatórios",
+    "p": "Tomate, brócolis, salsão e melão-de-são-caetano têm antioxidantes e fibras que ajudam a digestão. De proteína, escolha camarão grande ou peixe do mar. Faça na frigideira, no vapor ou cozido. Para beber, experimente suco de mirtilo com salsão."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "4. İltihap karşıtı besinler seç",
+    "p": "Domates, brokoli, kereviz sapı ve acı kavun, sindirime yardımcı olan antioksidan ve lif içerir. Protein için iri karides ya da deniz balığı seç. Tavada, buharda ya da haşlayarak pişir. İçecek olarak yaban mersini ve kereviz suyu dene."
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/9.jpg",
+   "zones": [
+    {
+     "id": "img",
+     "type": "efface",
+     "box": [
+      280,
+      414,
+      520,
+      486
+     ],
+     "lisse": true
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      404,
+      362,
+      273,
+      562
+     ]
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      39,
+      808,
+      169
+     ],
+     "ecrit": [
+      40,
+      49,
+      1000,
+      195
+     ],
+     "police": "gelasio",
+     "taille": 75.3,
+     "etroit": 1,
+     "pas": 1.253,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      156,
+      269,
+      765,
+      72
+     ],
+     "ecrit": [
+      40,
+      279,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.953,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      65,
+      1012,
+      906,
+      322
+     ],
+     "ecrit": [
+      74,
+      1021,
+      936,
+      386
+     ],
+     "police": "noto",
+     "taille": 43.6,
+     "etroit": 0.923,
+     "pas": 1.249,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "And look at your plate",
+    "p": "I use the Calyra app: one photo of my plate shows the calories, protein, carbs and fats, so I can see if my meals are balanced.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "És nézd meg a tányérod",
+    "p": "A Calyra alkalmazást használom: egy fotó a tányéromról megmutatja a kalóriát, a fehérjét, a szénhidrátot és a zsírt, így látom, kiegyensúlyozottak-e az étkezéseim.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "I pogledaj svoj tanjir",
+    "p": "Koristim aplikaciju Calyra: jedna fotografija mog tanjira pokaže kalorije, proteine, ugljene hidrate i masti, pa vidim da li su mi obroci uravnoteženi.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "E guarda il tuo piatto",
+    "p": "Uso l’app Calyra: una foto del mio piatto mostra calorie, proteine, carboidrati e grassi, così vedo se i miei pasti sono equilibrati.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "Și uită-te în farfurie",
+    "p": "Folosesc aplicația Calyra: o poză cu farfuria mea arată caloriile, proteinele, carbohidrații și grăsimile, așa că văd dacă mesele mele sunt echilibrate.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "E olhe para o seu prato",
+    "p": "Eu uso o app Calyra: uma foto do meu prato mostra as calorias, proteínas, carboidratos e gorduras, então vejo se minhas refeições estão equilibradas.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "Ve tabağına bak",
+    "p": "Calyra uygulamasını kullanıyorum: tabağımın tek bir fotoğrafı kaloriyi, proteini, karbonhidratı ve yağı gösteriyor, böylece öğünlerimin dengeli olup olmadığını görüyorum.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      39,
+      808,
+      170
+     ],
+     "ecrit": [
+      40,
+      49,
+      1000,
+      196
+     ],
+     "police": "gelasio",
+     "taille": 75.3,
+     "etroit": 1,
+     "pas": 1.266,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      173,
+      271,
+      735,
+      72
+     ],
+     "ecrit": [
+      40,
+      281,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.949,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      66,
+      1069,
+      899,
+      224
+     ],
+     "ecrit": [
+      75,
+      1078,
+      935,
+      278
+     ],
+     "police": "noto",
+     "taille": 43.6,
+     "etroit": 0.931,
+     "pas": 1.255,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "5. Face massage while you relax",
+    "p": "While watching a show, glide a gua sha tool from your chin toward the back of your ears. According to sources, three minutes of massage a day helps your jawline look more defined."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "5. Arcmasszázs pihenés közben",
+    "p": "Sorozatnézés közben húzd végig a gua sha eszközt az álladtól a füled mögé. A források szerint napi három perc masszázs segít, hogy az állkapcsod vonala határozottabbnak tűnjön."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "5. Masaža lica dok se odmaraš",
+    "p": "Dok gledaš seriju, prelazi gua sha alatkom od brade ka mestu iza ušiju. Prema izvorima, tri minuta masaže dnevno pomažu da linija vilice izgleda izraženije."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "5. Massaggio al viso mentre ti rilassi",
+    "p": "Mentre guardi una serie, passa lo strumento gua sha dal mento verso dietro le orecchie. Secondo le fonti, tre minuti di massaggio al giorno aiutano la linea della mandibola a sembrare più definita."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "5. Masaj facial în timp ce te relaxezi",
+    "p": "În timp ce te uiți la un serial, trece instrumentul gua sha de la bărbie spre spatele urechilor. Potrivit surselor, trei minute de masaj pe zi ajută linia maxilarului să pară mai conturată."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "5. Massagem facial relaxando",
+    "p": "Enquanto assiste a uma série, passe o gua sha do queixo em direção à parte de trás das orelhas. Segundo as fontes, três minutos de massagem por dia ajudam a linha da mandíbula a parecer mais marcada."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "5. Dinlenirken yüz masajı",
+    "p": "Dizi izlerken gua sha aletini çenenden kulaklarının arkasına doğru kaydır. Kaynaklara göre günde üç dakikalık masaj, çene hattının daha belirgin görünmesine yardımcı oluyor."
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      39,
+      808,
+      168
+     ],
+     "ecrit": [
+      40,
+      48,
+      1000,
+      193
+     ],
+     "police": "gelasio",
+     "taille": 74.2,
+     "etroit": 1,
+     "pas": 1.268,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      227,
+      269,
+      626,
+      71
+     ],
+     "ecrit": [
+      40,
+      279,
+      1000,
+      74
+     ],
+     "police": "noto-gras",
+     "taille": 54.5,
+     "etroit": 0.979,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      65,
+      964,
+      908,
+      428
+     ],
+     "ecrit": [
+      74,
+      973,
+      936,
+      480
+     ],
+     "police": "noto",
+     "taille": 40.6,
+     "etroit": 0.97,
+     "pas": 1.306,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "6. Sleep less on your side",
+    "p": "According to sources, scrolling on your phone while lying on your side can deepen smile lines. The suggested position is a 30–40° angle between your back and the mattress so your face isn’t pressed. Put a pillow between your knees to hold the position. A soft silk pillowcase is said to help reduce pressure marks on your face."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "6. Aludj kevesebbet oldalt fekve",
+    "p": "A források szerint az oldalt fekve telefonozás elmélyítheti a nevetőráncokat. A javasolt testhelyzet 30–40°-os szög a hátad és a matrac között, hogy az arcod ne nyomódjon. Tegyél párnát a térdeid közé, hogy megtartsd a helyzetet. A puha selyem párnahuzat a mondások szerint csökkenti a nyomásnyomokat az arcon."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "6. Manje spavaj na boku",
+    "p": "Prema izvorima, korišćenje telefona dok ležiš na boku može da produbi bore od smeha. Preporučeni položaj je ugao od 30–40° između leđa i dušeka, da lice ne bude pritisnuto. Stavi jastuk između kolena da zadržiš položaj. Kaže se da mekana svilena jastučnica pomaže da ostane manje tragova pritiska na licu."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "6. Dormi meno su un fianco",
+    "p": "Secondo le fonti, usare il telefono sdraiata su un fianco può accentuare le rughe del sorriso. La posizione consigliata forma un angolo di 30–40° tra la schiena e il materasso, così il viso non resta schiacciato. Metti un cuscino tra le ginocchia per mantenere la posizione. Una federa morbida in seta aiuterebbe a ridurre i segni di pressione sul viso."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "6. Dormi mai puțin pe o parte",
+    "p": "Potrivit surselor, să stai pe telefon întinsă pe o parte poate adânci ridurile de la zâmbet. Poziția recomandată formează un unghi de 30–40° între spate și saltea, ca fața să nu fie apăsată. Pune o pernă între genunchi ca să păstrezi poziția. Se spune că o față de pernă moale din mătase ajută la mai puține urme de apăsare pe față."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "6. Durma menos de lado",
+    "p": "Segundo as fontes, mexer no celular deitada de lado pode aprofundar as linhas de expressão. A posição indicada forma um ângulo de 30–40° entre as costas e o colchão, para o rosto não ficar pressionado. Coloque um travesseiro entre os joelhos para manter a posição. Dizem que uma fronha macia de seda ajuda a reduzir as marcas de pressão no rosto."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "6. Daha az yan yat",
+    "p": "Kaynaklara göre yan yatarak telefona bakmak gülme çizgilerini derinleştirebilir. Önerilen pozisyonda sırtınla yatak arasında 30–40° açı olur, böylece yüzün baskı altında kalmaz. Pozisyonu korumak için dizlerinin arasına yastık koy. Yumuşak ipek yastık kılıfının yüzdeki baskı izlerini azalttığı söyleniyor."
+   }
+  },
+  {
+   "image": "images/source/7718184389938597121/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      137,
+      38,
+      808,
+      170
+     ],
+     "ecrit": [
+      40,
+      48,
+      1000,
+      196
+     ],
+     "police": "gelasio",
+     "taille": 75.3,
+     "etroit": 1,
+     "pas": 1.266,
+     "couleur": "#A81C36",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      355,
+      270,
+      370,
+      72
+     ],
+     "ecrit": [
+      40,
+      280,
+      1000,
+      75
+     ],
+     "police": "noto-gras",
+     "taille": 55.4,
+     "etroit": 0.949,
+     "pas": 1.2,
+     "couleur": "#1C1910",
+     "align": "centre",
+     "vertical": "haut",
+     "fixe": true,
+     "min": 0.6,
+     "lisse": true
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      66,
+      1041,
+      949,
+      279
+     ],
+     "ecrit": [
+      75,
+      1050,
+      935,
+      334
+     ],
+     "police": "noto",
+     "taille": 43.6,
+     "etroit": 0.921,
+     "pas": 1.257,
+     "couleur": "#24221A",
+     "align": "gauche",
+     "vertical": "haut",
+     "fixe": false,
+     "min": 0.6,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "The secret to looking\nyoung",
+    "s": "7. Limit sugar",
+    "p": "Cut back on pastries, candied fruit, sweet milk tea and other sugary drinks. Sweet food may ease stress for a moment. Sources link eating it regularly to aging."
+   },
+   "hu": {
+    "t": "A fiatalos külső\ntitka",
+    "s": "7. Korlátozd a cukrot",
+    "p": "Egyél kevesebb süteményt, kandírozott gyümölcsöt, édes tejes teát és más cukros italt. Az édesség egy pillanatra oldhatja a stresszt. A források a rendszeres fogyasztását az öregedéssel hozzák összefüggésbe."
+   },
+   "sr": {
+    "t": "Tajna mladolikog\nizgleda",
+    "s": "7. Ograniči šećer",
+    "p": "Jedi manje kolača, ušećerenog voća, slatkog čaja s mlekom i drugih zaslađenih pića. Slatko može na trenutak da ublaži stres. Izvori povezuju redovno konzumiranje slatkog sa starenjem."
+   },
+   "it": {
+    "t": "Il segreto per sembrare\ngiovani",
+    "s": "7. Limita gli zuccheri",
+    "p": "Riduci dolcetti, frutta candita, tè al latte zuccherato e altre bevande zuccherate. I dolci possono calmare lo stress per un attimo. Le fonti collegano il loro consumo abituale all’invecchiamento."
+   },
+   "ro": {
+    "t": "Secretul unui aspect\ntânăr",
+    "s": "7. Limitează zahărul",
+    "p": "Mănâncă mai puține prăjiturele, fructe confiate, ceai dulce cu lapte și alte băuturi îndulcite. Dulciurile pot calma stresul pentru o clipă. Sursele leagă consumul lor obișnuit de îmbătrânire."
+   },
+   "pt-BR": {
+    "t": "O segredo para parecer\njovem",
+    "s": "7. Limite o açúcar",
+    "p": "Diminua bolinhos, frutas cristalizadas, chá com leite adoçado e outras bebidas açucaradas. O doce pode aliviar o estresse por um momento. As fontes associam o consumo frequente ao envelhecimento."
+   },
+   "tr": {
+    "t": "Genç görünmenin\nsırrı",
+    "s": "7. Şekeri azalt",
+    "p": "Küçük kekleri, şekerlenmiş meyveleri, şekerli sütlü çayı ve diğer şekerli içecekleri azalt. Tatlılar stresi bir anlığına hafifletebilir. Kaynaklar düzenli tüketimini yaşlanmayla ilişkilendiriyor."
+   }
+  }
+ ]
+}

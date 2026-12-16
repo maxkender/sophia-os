@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Signs Somebody Might Be Struggling With Depression », 62000 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 1f6a1afa, sans logo ni « pro tip ») et la slide Artura (tableau a-montagne).",
  "titre": {
-  "en": "5 Signs Somebody Might Be Struggling With Depression"
+  "en": "5 Signs Somebody Might Be Struggling With Depression",
+  "bg": "5 знака, че някой може да се бори с депресия",
+  "cs": "5 znaků, že někdo může bojovat s depresí",
+  "de": "5 Anzeichen, dass jemand mit Depression kämpft",
+  "es-419": "5 señales de que alguien podría estar luchando con la depresión",
+  "fr": "5 signes que quelqu'un traverse peut-être une dépression",
+  "hu": "5 jel, hogy valaki depresszióval küzdhet",
+  "it": "5 segnali che qualcuno potrebbe lottare con la depressione",
+  "lv": "5 pazīmes, ka kādam var būt depresija",
+  "pt-BR": "5 sinais de que alguém pode estar com depressão",
+  "sr": "5 znakova da neko možda ima depresiju",
+  "tr": "Birinin depresyonla mücadele ediyor olabileceğini gösteren 5 işaret"
  },
  "legendes": {
-  "en": "#depression #mentalhealth #signs #psychology #brain"
+  "en": "#depression #mentalhealth #signs #psychology #brain",
+  "bg": "#депресия #психичноздраве #знаци #психология #мозък",
+  "cs": "#deprese #duševnízdraví #znaky #psychologie #mozek",
+  "de": "#depression #psychischegesundheit #anzeichen #psychologie #gehirn",
+  "es-419": "#depresion #saludmental #señales #psicologia #cerebro",
+  "fr": "#depression #santementale #signes #psychologie #cerveau",
+  "hu": "#depression #mentalhealth #signs #psychology #brain",
+  "it": "#depressione #salutementale #segnali #psicologia #cervello",
+  "lv": "#depresija #garīgāveselība #pazīmes #psiholoģija #smadzenes",
+  "pt-BR": "#depression #mentalhealth #signs #psychology #brain",
+  "sr": "#depression #mentalhealth #signs #psychology #brain",
+  "tr": "#depression #mentalhealth #signs #psychology #brain"
  },
  "banque": {
   "images/banque/repas-108.jpg": "1f6a1afa-7c00-42cc-b22a-468c448ae99f",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic108-0.jpg",
    "en": {
     "titre": "5 Signs Somebody Might Be Struggling With Depression"
+   },
+   "bg": {
+    "titre": "5 знака, че някой може да се бори с депресия"
+   },
+   "cs": {
+    "titre": "5 znaků, že někdo může bojovat s depresí"
+   },
+   "de": {
+    "titre": "5 Anzeichen, dass jemand mit Depression kämpft"
+   },
+   "es-419": {
+    "titre": "5 señales de que alguien podría estar luchando con la depresión"
+   },
+   "fr": {
+    "titre": "5 signes que quelqu'un traverse peut-être une dépression"
+   },
+   "hu": {
+    "titre": "5 jel, hogy valaki depresszióval küzdhet"
+   },
+   "it": {
+    "titre": "5 segnali che qualcuno potrebbe lottare con la depressione"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka kādam var būt depresija"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que alguém pode estar com depressão"
+   },
+   "sr": {
+    "titre": "5 znakova da neko možda ima depresiju"
+   },
+   "tr": {
+    "titre": "Birinin depresyonla mücadele ediyor olabileceğini gösteren 5 işaret"
    }
   },
   {
@@ -43,6 +98,105 @@
      "They apologise for things that aren't their fault.",
      "They hesitate to ask for help because they don't want to bother anyone.",
      "They feel guilty when someone spends time on them."
+    ]
+   },
+   "bg": {
+    "nom": "Постоянно се чувстват като тежест",
+    "accroche": "",
+    "colonne": [
+     "Извиняват се за неща, които не са тяхна вина.",
+     "Колебаят се да поискат помощ, за да не пречат.",
+     "Чувстват вина, когато някой отделя време за тях."
+    ]
+   },
+   "cs": {
+    "nom": "Neustále se cítí jako přítěž",
+    "accroche": "",
+    "colonne": [
+     "Omlouvají se za věci, které nezavinili.",
+     "Váhají požádat o pomoc, aby neobtěžovali.",
+     "Cítí vinu, když jim někdo věnuje čas."
+    ]
+   },
+   "de": {
+    "nom": "Er fühlt sich ständig als Last",
+    "accroche": "",
+    "colonne": [
+     "Er entschuldigt sich für Dinge, die nicht seine Schuld sind.",
+     "Er zögert, um Hilfe zu bitten, um nicht zu stören.",
+     "Er fühlt sich schuldig, wenn jemand Zeit mit ihm verbringt."
+    ]
+   },
+   "es-419": {
+    "nom": "Siente todo el tiempo que es una carga",
+    "accroche": "",
+    "colonne": [
+     "Pide perdón por cosas que no son su culpa.",
+     "Duda en pedir ayuda para no molestar.",
+     "Se siente culpable cuando alguien le dedica tiempo."
+    ]
+   },
+   "fr": {
+    "nom": "Il a toujours l'impression d'être un poids",
+    "accroche": "",
+    "colonne": [
+     "Il s'excuse pour des choses qui ne sont pas de sa faute.",
+     "Il hésite à demander de l'aide pour ne pas déranger.",
+     "Il se sent coupable quand on lui consacre du temps."
+    ]
+   },
+   "hu": {
+    "nom": "Állandóan tehernek érzi magát",
+    "accroche": "",
+    "colonne": [
+     "Bocsánatot kér olyanért, ami nem az ő hibája.",
+     "Nem mer segítséget kérni, nem akar zavarni.",
+     "Bűntudata van, ha valaki foglalkozik vele."
+    ]
+   },
+   "it": {
+    "nom": "Si sente sempre un peso",
+    "accroche": "",
+    "colonne": [
+     "Si scusa per cose che non sono colpa sua.",
+     "Esita a chiedere aiuto per non disturbare.",
+     "Si sente in colpa quando qualcuno gli dedica tempo."
+    ]
+   },
+   "lv": {
+    "nom": "Pastāvīgi jūtas kā slogs",
+    "accroche": "",
+    "colonne": [
+     "Atvainojas par to, kas nav viņu vaina.",
+     "Vilcinās lūgt palīdzību, lai netraucētu.",
+     "Jūtas vainīgi, kad kāds viņiem velta laiku."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sente que é sempre um peso",
+    "accroche": "",
+    "colonne": [
+     "Pede desculpas por coisas que não são sua culpa.",
+     "Hesita em pedir ajuda para não incomodar.",
+     "Sente culpa quando alguém gasta tempo com ela."
+    ]
+   },
+   "sr": {
+    "nom": "Stalno osećaju da su teret",
+    "accroche": "",
+    "colonne": [
+     "Izvinjavaju se za stvari koje nisu njihova krivica.",
+     "Oklevaju da traže pomoć da ne bi smetali.",
+     "Osećaju krivicu kad neko troši vreme na njih."
+    ]
+   },
+   "tr": {
+    "nom": "Kendini sürekli yük hissediyor",
+    "accroche": "",
+    "colonne": [
+     "Kendi suçu olmayan şeyler için özür diler.",
+     "Rahatsız etmemek için yardım istemekten çekinir.",
+     "Biri onunla ilgilenince suçluluk duyar."
     ]
    }
   },
@@ -61,6 +215,116 @@
      "I look at my meals with the calyra app, and small improvements feel doable."
     ],
     "chute": "A change in how someone eats can be an early sign."
+   },
+   "bg": {
+    "nom": "Спират да се грижат за основното",
+    "accroche": "",
+    "colonne": [
+     "¶ Апетитът и навиците могат да се променят.",
+     "Храната става каквото е най-бързо.",
+     "Гледам храната си в приложението calyra и малките подобрения изглеждат възможни."
+    ],
+    "chute": "Промяната в храненето може да е ранен знак."
+   },
+   "cs": {
+    "nom": "Přestávají se starat o základy",
+    "accroche": "",
+    "colonne": [
+     "¶ Chuť k jídlu i rutina se mohou změnit.",
+     "Jídlo je to, co je nejrychlejší.",
+     "V aplikaci calyra se dívám na svá jídla a malá zlepšení působí zvládnutelně."
+    ],
+    "chute": "Změna ve stravování může být brzký signál."
+   },
+   "de": {
+    "nom": "Er vernachlässigt das Wichtigste",
+    "accroche": "",
+    "colonne": [
+     "¶ Appetit und Gewohnheiten können sich ändern.",
+     "Mahlzeiten werden zu dem, was am schnellsten geht.",
+     "Ich schaue mit der calyra-app auf meine Mahlzeiten, und kleine Verbesserungen wirken machbar."
+    ],
+    "chute": "Eine Veränderung beim Essen kann ein erstes Zeichen sein."
+   },
+   "es-419": {
+    "nom": "Descuida lo básico",
+    "accroche": "",
+    "colonne": [
+     "¶ El apetito y las rutinas pueden cambiar.",
+     "Las comidas pasan a ser lo más rápido.",
+     "Reviso mis comidas con la app calyra, y las pequeñas mejoras se sienten posibles."
+    ],
+    "chute": "Un cambio en cómo se come puede ser una primera señal."
+   },
+   "fr": {
+    "nom": "Il néglige l'essentiel",
+    "accroche": "",
+    "colonne": [
+     "¶ L'appétit et les habitudes peuvent changer.",
+     "Les repas deviennent ce qui est le plus rapide.",
+     "Je regarde mes repas avec l'appli calyra, et les petits progrès semblent possibles."
+    ],
+    "chute": "Un changement dans la façon de manger peut être un premier signe."
+   },
+   "hu": {
+    "nom": "Elhanyagolja az alapokat",
+    "accroche": "",
+    "colonne": [
+     "¶ Az étvágy és a rutinok megváltozhatnak.",
+     "Az étkezés az lesz, ami a leggyorsabb.",
+     "A calyra alkalmazással nézem az étkezéseimet, a kis javítások menni fognak."
+    ],
+    "chute": "Az evés változása korai jel lehet."
+   },
+   "it": {
+    "nom": "Trascura le basi",
+    "accroche": "",
+    "colonne": [
+     "¶ L'appetito e le abitudini possono cambiare.",
+     "I pasti diventano quello che c'è di più veloce.",
+     "Guardo i miei pasti con l'app calyra, e i piccoli miglioramenti sembrano fattibili."
+    ],
+    "chute": "Un cambiamento nel modo di mangiare può essere un primo segnale."
+   },
+   "lv": {
+    "nom": "Pārstāj rūpēties par pamatiem",
+    "accroche": "",
+    "colonne": [
+     "¶ Apetīte un ieradumi var mainīties.",
+     "Maltīte kļūst par to, kas ātrāk.",
+     "Lietotnē calyra skatos savas maltītes, un nelieli uzlabojumi šķiet iespējami."
+    ],
+    "chute": "Izmaiņas ēšanā var būt agrīna pazīme."
+   },
+   "pt-BR": {
+    "nom": "Deixa de cuidar do básico",
+    "accroche": "",
+    "colonne": [
+     "¶ O apetite e as rotinas podem mudar.",
+     "As refeições viram o que for mais rápido.",
+     "Olho minhas refeições com o app calyra, e pequenas melhorias parecem possíveis."
+    ],
+    "chute": "Mudar o jeito de comer pode ser um sinal precoce."
+   },
+   "sr": {
+    "nom": "Zapuštaju osnove",
+    "accroche": "",
+    "colonne": [
+     "¶ Apetit i rutine mogu da se promene.",
+     "Obroci postaju ono što je najbrže.",
+     "Gledam obroke aplikacijom calyra, i male promene deluju izvodljivo."
+    ],
+    "chute": "Promena u ishrani može biti rani znak."
+   },
+   "tr": {
+    "nom": "Temel ihtiyaçları ihmal ediyor",
+    "accroche": "",
+    "colonne": [
+     "¶ İştah ve rutinler değişebilir.",
+     "Öğünler en hızlı olan şeye dönüşür.",
+     "Öğünlerime calyra uygulamasıyla bakıyorum, küçük iyileştirmeler yapılabilir görünüyor."
+    ],
+    "chute": "Yeme biçimindeki değişiklik erken bir işaret olabilir."
    }
   },
   {
@@ -77,6 +341,105 @@
      "They don't look forward to weekends or plans.",
      "Hobbies that once made them happy feel like chores."
     ]
+   },
+   "bg": {
+    "nom": "Не се радват на обичаното",
+    "accroche": "",
+    "colonne": [
+     "Любимата музика вече не докосва.",
+     "Не очакват с нетърпение почивните дни.",
+     "Хобитата, които радваха, станаха задължение."
+    ]
+   },
+   "cs": {
+    "nom": "Netěší je, co měli rádi",
+    "accroche": "",
+    "colonne": [
+     "Oblíbená hudba už nechytí.",
+     "Netěší se na víkendy ani plány.",
+     "Koníčky, které těšily, jsou povinnost."
+    ]
+   },
+   "de": {
+    "nom": "Er freut sich nicht mehr auf das, was er liebte",
+    "accroche": "",
+    "colonne": [
+     "Seine Lieblingsmusik berührt ihn nicht mehr.",
+     "Er freut sich nicht auf Wochenenden oder Pläne.",
+     "Frühere Hobbys fühlen sich wie Pflichten an."
+    ]
+   },
+   "es-419": {
+    "nom": "Ya no se ilusiona con lo que amaba",
+    "accroche": "",
+    "colonne": [
+     "Su música favorita ya no se siente igual.",
+     "No espera con ganas los fines de semana ni los planes.",
+     "Los pasatiempos de antes parecen tareas."
+    ]
+   },
+   "fr": {
+    "nom": "Il ne s'enthousiasme plus pour ce qu'il aimait",
+    "accroche": "",
+    "colonne": [
+     "Sa musique préférée ne fait plus le même effet.",
+     "Il n'attend plus les week-ends ni les projets.",
+     "Ses loisirs d'avant ressemblent à des corvées."
+    ]
+   },
+   "hu": {
+    "nom": "Már nem lelkesedik azért, amit szeretett",
+    "accroche": "",
+    "colonne": [
+     "A kedvenc zenéje már nem ugyanaz.",
+     "Nem várja a hétvégét vagy a terveket.",
+     "A hobbik, amik örömet adtak, teherré váltak."
+    ]
+   },
+   "it": {
+    "nom": "Non si entusiasma più per ciò che amava",
+    "accroche": "",
+    "colonne": [
+     "La sua musica preferita non lo emoziona più.",
+     "Non aspetta più i weekend o i programmi.",
+     "I vecchi hobby sembrano doveri."
+    ]
+   },
+   "lv": {
+    "nom": "Vairs nepriecājas par mīlēto",
+    "accroche": "",
+    "colonne": [
+     "Mīļākā mūzika vairs neaizķer.",
+     "Negaida nedēļas nogales vai plānus.",
+     "Hobiji, kas iepriecināja, kļuvuši par pienākumu."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Perde o entusiasmo pelo que amava",
+    "accroche": "",
+    "colonne": [
+     "A música favorita não emociona mais.",
+     "Não espera mais o fim de semana nem planos.",
+     "Hobbies que davam alegria viram obrigação."
+    ]
+   },
+   "sr": {
+    "nom": "Gube oduševljenje za ono što su voleli",
+    "accroche": "",
+    "colonne": [
+     "Omiljena muzika više ne prija isto.",
+     "Ne raduju se vikendima ni planovima.",
+     "Hobiji koji su radovali postaju obaveza."
+    ]
+   },
+   "tr": {
+    "nom": "Sevdiği şeylere heyecanı kayboluyor",
+    "accroche": "",
+    "colonne": [
+     "Sevdiği müzik eskisi gibi dokunmuyor.",
+     "Hafta sonunu ya da planları beklemiyor.",
+     "Eskiden mutlu eden hobiler angarya oldu."
+    ]
    }
   },
   {
@@ -92,6 +455,105 @@
      "¶ Looking slowly at art can help you notice what still feels good.",
      "One painting, a few minutes, no pressure.",
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   },
+   "bg": {
+    "nom": "Малките радости пак се забелязват",
+    "accroche": "",
+    "colonne": [
+     "¶ Бавното гледане на изкуство помага да усетиш какво още е приятно.",
+     "Една картина, няколко минути, без натиск.",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за броени минути"
+    ]
+   },
+   "cs": {
+    "nom": "Zase vnímat drobné radosti",
+    "accroche": "",
+    "colonne": [
+     "¶ Pomalé dívání na umění pomáhá všimnout si, co ještě hřeje.",
+     "Jeden obraz, pár minut, bez tlaku.",
+     "_tip_: artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ]
+   },
+   "de": {
+    "nom": "Kleine Freuden wieder bemerken",
+    "accroche": "",
+    "colonne": [
+     "¶ Kunst langsam anzusehen hilft, zu bemerken, was noch guttut.",
+     "Ein Gemälde, ein paar Minuten, kein Druck.",
+     "_pro tipp_: artura gibt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ]
+   },
+   "es-419": {
+    "nom": "Volver a notar las pequeñas alegrías",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar arte despacio ayuda a notar lo que todavía sienta bien.",
+     "Un cuadro, unos minutos, sin presión.",
+     "_tip extra_: artura me da una pintura al día y su historia, en pocos minutos"
+    ]
+   },
+   "fr": {
+    "nom": "Remarquer de nouveau les petites joies",
+    "accroche": "",
+    "colonne": [
+     "¶ Regarder l'art lentement aide à voir ce qui fait encore du bien.",
+     "Un tableau, quelques minutes, sans pression.",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ]
+   },
+   "hu": {
+    "nom": "Újra észrevenni az apró örömöket",
+    "accroche": "",
+    "colonne": [
+     "¶ A művészet lassú nézése segít észrevenni, mi esik még jól.",
+     "Egy festmény, pár perc, nyomás nélkül.",
+     "_pro tip_: az artura alkalmazás napi egy festményt ad a mögötte álló történettel, pár perc alatt"
+    ]
+   },
+   "it": {
+    "nom": "Accorgersi di nuovo delle piccole gioie",
+    "accroche": "",
+    "colonne": [
+     "¶ Guardare l'arte lentamente aiuta a notare ciò che fa ancora bene.",
+     "Un quadro, pochi minuti, nessuna pressione.",
+     "_piccolo consiglio_: artura mi dà un quadro al giorno e la sua storia, in pochi minuti"
+    ]
+   },
+   "lv": {
+    "nom": "Atkal pamanīt sīkus priekus",
+    "accroche": "",
+    "colonne": [
+     "¶ Lēna mākslas skatīšanās palīdz pamanīt, kas vēl šķiet labs.",
+     "Viena glezna, dažas minūtes, bez spiediena.",
+     "_padoms_: artura katru dienu dod man vienu gleznu un stāstu aiz tās, dažās minūtēs"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Notar pequenas alegrias de novo",
+    "accroche": "",
+    "colonne": [
+     "¶ Olhar arte devagar ajuda a notar o que ainda faz bem.",
+     "Um quadro, poucos minutos, sem pressão.",
+     "_dica_: o artura me dá uma obra por dia e a história por trás dela, em poucos minutos"
+    ]
+   },
+   "sr": {
+    "nom": "Ponovo primetiti male radosti",
+    "accroche": "",
+    "colonne": [
+     "¶ Polako gledanje umetnosti pomaže da primetiš šta još prija.",
+     "Jedna slika, par minuta, bez pritiska.",
+     "_pro tip_: aplikacija artura mi daje jednu sliku dnevno i priču iza nje, za nekoliko minuta"
+    ]
+   },
+   "tr": {
+    "nom": "Küçük mutlulukları yeniden fark etmek",
+    "accroche": "",
+    "colonne": [
+     "¶ Sanata yavaşça bakmak hâlâ iyi gelen şeyi fark ettirir.",
+     "Bir tablo, birkaç dakika, baskı yok.",
+     "_ipucu_: artura bana her gün bir tablo ve arkasındaki hikayeyi, birkaç dakikada veriyor"
     ]
    }
   },
@@ -110,6 +572,116 @@
      "Days blend together."
     ],
     "chute": "These signs are not a diagnosis. If they worry you, talk to someone you trust or a professional."
+   },
+   "bg": {
+    "nom": "Усещат се отдалечени от живота си",
+    "accroche": "",
+    "colonne": [
+     "Минават деня почти автоматично.",
+     "Сякаш гледат живота си, вместо да го живеят.",
+     "Дните се сливат."
+    ],
+    "chute": "Тези знаци не са диагноза. Ако те тревожат, поговори с близък или със специалист."
+   },
+   "cs": {
+    "nom": "Cítí se odpojeni od vlastního života",
+    "accroche": "",
+    "colonne": [
+     "Dny procházejí téměř automaticky.",
+     "Připadá jim, že svůj život sledují, ne žijí.",
+     "Dny splývají."
+    ],
+    "chute": "Tyto znaky nejsou diagnóza. Pokud tě trápí, promluv si s blízkým nebo s odborníkem."
+   },
+   "de": {
+    "nom": "Er fühlt sich vom eigenen Leben abgeschnitten",
+    "accroche": "",
+    "colonne": [
+     "Er lebt den Tag fast automatisch durch.",
+     "Er fühlt sich, als würde er sein Leben ansehen statt leben.",
+     "Die Tage verschwimmen."
+    ],
+    "chute": "Diese Anzeichen sind keine Diagnose. Wenn sie dich beunruhigen, sprich mit jemandem, dem du vertraust, oder mit einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Se siente desconectado de su propia vida",
+    "accroche": "",
+    "colonne": [
+     "Pasa el día casi en automático.",
+     "Siente que mira su vida en vez de vivirla.",
+     "Los días se mezclan."
+    ],
+    "chute": "Estas señales no son un diagnóstico. Si te preocupan, habla con alguien de confianza o con un profesional."
+   },
+   "fr": {
+    "nom": "Il se sent déconnecté de sa propre vie",
+    "accroche": "",
+    "colonne": [
+     "Il traverse la journée presque en pilote automatique.",
+     "Il a l'impression de regarder sa vie plutôt que de la vivre.",
+     "Les jours se confondent."
+    ],
+    "chute": "Ces signes ne sont pas un diagnostic. S'ils t'inquiètent, parles-en à quelqu'un de confiance ou à un professionnel."
+   },
+   "hu": {
+    "nom": "Elszakadtnak érzi magát az életétől",
+    "accroche": "",
+    "colonne": [
+     "A napot szinte automatikusan éli át.",
+     "Úgy érzi, nézi az életét, nem éli.",
+     "A napok összefolynak."
+    ],
+    "chute": "Ezek a jelek nem diagnózis. Ha aggaszt, beszélj bizalmas emberrel vagy szakemberrel."
+   },
+   "it": {
+    "nom": "Si sente staccato dalla propria vita",
+    "accroche": "",
+    "colonne": [
+     "Attraversa la giornata quasi in automatico.",
+     "Sente di guardare la propria vita invece di viverla.",
+     "I giorni si confondono."
+    ],
+    "chute": "Questi segnali non sono una diagnosi. Se ti preoccupano, parlane con qualcuno di cui ti fidi o con un professionista."
+   },
+   "lv": {
+    "nom": "Jūtas atrauti no savas dzīves",
+    "accroche": "",
+    "colonne": [
+     "Dienu pavada gandrīz automātiski.",
+     "Šķiet, ka skatās savu dzīvi, nevis dzīvo.",
+     "Dienas saplūst."
+    ],
+    "chute": "Šīs pazīmes nav diagnoze. Ja tās uztrauc, runā ar tuvu cilvēku vai speciālistu."
+   },
+   "pt-BR": {
+    "nom": "Sente-se desconectado da própria vida",
+    "accroche": "",
+    "colonne": [
+     "Passa o dia quase no automático.",
+     "Sente que assiste à vida em vez de viver.",
+     "Os dias se misturam."
+    ],
+    "chute": "Esses sinais não são diagnóstico. Se preocuparem, fale com alguém de confiança ou um profissional."
+   },
+   "sr": {
+    "nom": "Osećaju se odvojeno od svog života",
+    "accroche": "",
+    "colonne": [
+     "Dan provode skoro automatski.",
+     "Osećaju da gledaju život umesto da ga žive.",
+     "Dani se stapaju."
+    ],
+    "chute": "Ovi znaci nisu dijagnoza. Ako brinu, razgovaraj sa bliskom osobom ili stručnjakom."
+   },
+   "tr": {
+    "nom": "Kendi hayatından kopuk hissediyor",
+    "accroche": "",
+    "colonne": [
+     "Günü neredeyse otomatik geçiriyor.",
+     "Hayatını yaşamak yerine izliyor gibi hissediyor.",
+     "Günler birbirine karışıyor."
+    ],
+    "chute": "Bu işaretler tanı değildir. Endişeleniyorsan güvendiğin biriyle ya da bir uzmanla konuş."
    }
   }
  ]

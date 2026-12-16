@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Common Traits Among Chronically Depressed People », 429000 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 0c94650c, sans logo ni « pro tip ») et la slide Artura (tableau a-jardin).",
  "titre": {
-  "en": "5 Common Traits Among Chronically Depressed People"
+  "en": "5 Common Traits Among Chronically Depressed People",
+  "bg": "5 общи черти при хронично депресирани хора",
+  "cs": "5 společných rysů chronicky depresivních lidí",
+  "de": "5 häufige Merkmale chronisch depressiver Menschen",
+  "es-419": "5 rasgos comunes en personas con depresión crónica",
+  "fr": "5 traits fréquents chez les personnes en dépression chronique",
+  "hu": "5 gyakori vonás krónikusan depressziós embereknél",
+  "it": "5 tratti comuni nelle persone cronicamente depresse",
+  "lv": "5 kopīgas pazīmes cilvēkiem ar ilgstošu depresiju",
+  "pt-BR": "5 traços comuns em pessoas com depressão crônica",
+  "sr": "5 čestih osobina hronično depresivnih ljudi",
+  "tr": "Kronik depresyondaki insanlarda 5 ortak özellik"
  },
  "legendes": {
-  "en": "#depression #mentalhealth #traits #psychology #brain"
+  "en": "#depression #mentalhealth #traits #psychology #brain",
+  "bg": "#депресия #психичноздраве #черти #психология #мозък",
+  "cs": "#deprese #duševnízdraví #rysy #psychologie #mozek",
+  "de": "#depression #psychischegesundheit #merkmale #psychologie #gehirn",
+  "es-419": "#depresion #saludmental #rasgos #psicologia #cerebro",
+  "fr": "#depression #santementale #traits #psychologie #cerveau",
+  "hu": "#depression #mentalhealth #traits #psychology #brain",
+  "it": "#depressione #salutementale #tratti #psicologia #cervello",
+  "lv": "#depresija #garīgāveselība #pazīmes #psiholoģija #smadzenes",
+  "pt-BR": "#depression #mentalhealth #traits #psychology #brain",
+  "sr": "#depression #mentalhealth #traits #psychology #brain",
+  "tr": "#depression #mentalhealth #traits #psychology #brain"
  },
  "banque": {
   "images/banque/repas-111.jpg": "0c94650c-4c51-4316-ad52-1439f4524526",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic111-0.jpg",
    "en": {
     "titre": "5 Common Traits Among Chronically Depressed People"
+   },
+   "bg": {
+    "titre": "5 общи черти при хронично депресирани хора"
+   },
+   "cs": {
+    "titre": "5 společných rysů chronicky depresivních lidí"
+   },
+   "de": {
+    "titre": "5 häufige Merkmale chronisch depressiver Menschen"
+   },
+   "es-419": {
+    "titre": "5 rasgos comunes en personas con depresión crónica"
+   },
+   "fr": {
+    "titre": "5 traits fréquents chez les personnes en dépression chronique"
+   },
+   "hu": {
+    "titre": "5 gyakori vonás krónikusan depressziós embereknél"
+   },
+   "it": {
+    "titre": "5 tratti comuni nelle persone cronicamente depresse"
+   },
+   "lv": {
+    "titre": "5 kopīgas pazīmes cilvēkiem ar ilgstošu depresiju"
+   },
+   "pt-BR": {
+    "titre": "5 traços comuns em pessoas com depressão crônica"
+   },
+   "sr": {
+    "titre": "5 čestih osobina hronično depresivnih ljudi"
+   },
+   "tr": {
+    "titre": "Kronik depresyondaki insanlarda 5 ortak özellik"
    }
   },
   {
@@ -43,6 +98,105 @@
      "¶ When sadness lasts long enough, it can start to feel normal.",
      "They may not remember what feeling okay is like.",
      "They stop asking 'Am I happy?' and ask 'How do I get through today?'"
+    ]
+   },
+   "bg": {
+    "nom": "Свикват да са нещастни",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато тъгата трае дълго, започва да изглежда нормална.",
+     "Може да не помнят какво е да си добре.",
+     "Питат „Как да изкарам деня?“ вместо „Щастлив ли съм?“."
+    ]
+   },
+   "cs": {
+    "nom": "Zvyknou si být nešťastní",
+    "accroche": "",
+    "colonne": [
+     "¶ Když smutek trvá dost dlouho, začne působit normálně.",
+     "Nemusí si pamatovat, jaké to je být v pořádku.",
+     "Ptají se „Jak přežít dnešek?“, ne „Jsem šťastný?“."
+    ]
+   },
+   "de": {
+    "nom": "Sie gewöhnen sich ans Unglücklichsein",
+    "accroche": "",
+    "colonne": [
+     "¶ Hält Traurigkeit lange an, kann sie sich normal anfühlen.",
+     "Sie wissen kaum noch, wie es ist, sich gut zu fühlen.",
+     "Sie fragen nicht mehr „Bin ich glücklich?“, sondern „Wie komme ich durch den Tag?“"
+    ]
+   },
+   "es-419": {
+    "nom": "Se acostumbran a estar mal",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuando la tristeza dura mucho, puede empezar a sentirse normal.",
+     "Ya no recuerdan cómo se siente estar bien.",
+     "Dejan de preguntar «¿soy feliz?» y preguntan «¿cómo llego al final del día?»"
+    ]
+   },
+   "fr": {
+    "nom": "Ils s'habituent à être malheureux",
+    "accroche": "",
+    "colonne": [
+     "¶ Quand la tristesse dure, elle peut finir par sembler normale.",
+     "Ils ne se rappellent plus ce que c'est d'aller bien.",
+     "Ils ne demandent plus « Suis-je heureux ? » mais « Comment tenir aujourd'hui ? »"
+    ]
+   },
+   "hu": {
+    "nom": "Megszokják, hogy boldogtalanok",
+    "accroche": "",
+    "colonne": [
+     "¶ Ha a szomorúság elég sokáig tart, normálisnak tűnhet.",
+     "Lehet, hogy nem emlékeznek, milyen jól lenni.",
+     "Nem azt kérdezik, boldogok-e, hanem hogy élik túl a napot."
+    ]
+   },
+   "it": {
+    "nom": "Si abituano a stare male",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando la tristezza dura a lungo, può iniziare a sembrare normale.",
+     "Non ricordano più cosa significa stare bene.",
+     "Non si chiedono più «Sono felice?» ma «Come arrivo a stasera?»"
+    ]
+   },
+   "lv": {
+    "nom": "Pierod būt nelaimīgi",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad skumjas ilgst ilgi, tās sāk šķist normālas.",
+     "Var neatcerēties, kā ir justies labi.",
+     "Jautā „Kā izdzīvot šo dienu?”, nevis „Vai esmu laimīgs?”."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Se acostumam a ser infelizes",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando a tristeza dura muito, pode começar a parecer normal.",
+     "Podem não lembrar como é se sentir bem.",
+     "Param de perguntar 'Estou feliz?' e perguntam 'Como passo o dia?'"
+    ]
+   },
+   "sr": {
+    "nom": "Navikavaju na nesreću",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad tuga traje dovoljno dugo, može početi da deluje normalno.",
+     "Možda se ne sećaju kako je biti dobro.",
+     "Ne pitaju 'Jesam li srećan?', već 'Kako da preživim dan?'"
+    ]
+   },
+   "tr": {
+    "nom": "Mutsuz olmaya alışırlar",
+    "accroche": "",
+    "colonne": [
+     "¶ Üzüntü yeterince uzun sürerse normal hissettirmeye başlayabilir.",
+     "İyi olmanın nasıl bir şey olduğunu hatırlamayabilirler.",
+     "'Mutlu muyum?' demeyi bırakıp 'Günü nasıl geçiririm?' derler."
     ]
    }
   },
@@ -61,6 +215,116 @@
      "I look at my meals with the calyra app, and small improvements feel doable."
     ],
     "chute": "Small, doable steps count."
+   },
+   "bg": {
+    "nom": "Спират да се грижат за основното",
+    "accroche": "",
+    "colonne": [
+     "¶ Готвенето и храненето може да са непосилни.",
+     "Храната става каквото е най-бързо.",
+     "Гледам храната си в приложението calyra и малките подобрения изглеждат възможни."
+    ],
+    "chute": "Малките стъпки също са важни."
+   },
+   "cs": {
+    "nom": "Přestávají se starat o základy",
+    "accroche": "",
+    "colonne": [
+     "¶ Vařit a dobře jíst může připadat jako příliš velká námaha.",
+     "Jídlo je to, co je nejrychlejší.",
+     "V aplikaci calyra se dívám na svá jídla a malá zlepšení působí zvládnutelně."
+    ],
+    "chute": "I malé kroky se počítají."
+   },
+   "de": {
+    "nom": "Sie vernachlässigen das Wichtigste",
+    "accroche": "",
+    "colonne": [
+     "¶ Kochen und gut essen kann zu anstrengend wirken.",
+     "Mahlzeiten werden zu dem, was am schnellsten geht.",
+     "Ich schaue mit der calyra-app auf meine Mahlzeiten, und kleine Verbesserungen wirken machbar."
+    ],
+    "chute": "Kleine, machbare Schritte zählen."
+   },
+   "es-419": {
+    "nom": "Descuidan lo básico",
+    "accroche": "",
+    "colonne": [
+     "¶ Cocinar y comer bien puede parecer demasiado esfuerzo.",
+     "Las comidas pasan a ser lo más rápido.",
+     "Reviso mis comidas con la app calyra, y las pequeñas mejoras se sienten posibles."
+    ],
+    "chute": "Los pasos pequeños cuentan."
+   },
+   "fr": {
+    "nom": "Ils négligent l'essentiel",
+    "accroche": "",
+    "colonne": [
+     "¶ Cuisiner et bien manger peut sembler trop d'efforts.",
+     "Les repas deviennent ce qui est le plus rapide.",
+     "Je regarde mes repas avec l'appli calyra, et les petits progrès semblent possibles."
+    ],
+    "chute": "Les petits pas comptent."
+   },
+   "hu": {
+    "nom": "Elhanyagolják az alapokat",
+    "accroche": "",
+    "colonne": [
+     "¶ A főzés és a jó étkezés túl nagy erőfeszítésnek tűnhet.",
+     "Az étkezés az lesz, ami a leggyorsabb.",
+     "A calyra alkalmazással nézem az étkezéseimet, a kis javítások menni fognak."
+    ],
+    "chute": "A kis, megvalósítható lépések is számítanak."
+   },
+   "it": {
+    "nom": "Trascurano le basi",
+    "accroche": "",
+    "colonne": [
+     "¶ Cucinare e mangiare bene può sembrare troppa fatica.",
+     "I pasti diventano quello che c'è di più veloce.",
+     "Guardo i miei pasti con l'app calyra, e i piccoli miglioramenti sembrano fattibili."
+    ],
+    "chute": "I piccoli passi contano."
+   },
+   "lv": {
+    "nom": "Pārstāj rūpēties par pamatiem",
+    "accroche": "",
+    "colonne": [
+     "¶ Gatavot un labi ēst var šķist par grūtu.",
+     "Maltīte kļūst par to, kas ātrāk.",
+     "Lietotnē calyra skatos savas maltītes, un nelieli uzlabojumi šķiet iespējami."
+    ],
+    "chute": "Arī mazi soļi ir svarīgi."
+   },
+   "pt-BR": {
+    "nom": "Deixam de cuidar do básico",
+    "accroche": "",
+    "colonne": [
+     "¶ Cozinhar e comer bem pode parecer esforço demais.",
+     "As refeições viram o que for mais rápido.",
+     "Olho minhas refeições com o app calyra, e pequenas melhorias parecem possíveis."
+    ],
+    "chute": "Passos pequenos e possíveis contam."
+   },
+   "sr": {
+    "nom": "Zapuštaju osnove",
+    "accroche": "",
+    "colonne": [
+     "¶ Kuvanje i zdrava ishrana mogu delovati kao prevelik napor.",
+     "Obroci postaju ono što je najbrže.",
+     "Gledam obroke aplikacijom calyra, i male promene deluju izvodljivo."
+    ],
+    "chute": "Mali, izvodljivi koraci se računaju."
+   },
+   "tr": {
+    "nom": "Temel ihtiyaçları ihmal ederler",
+    "accroche": "",
+    "colonne": [
+     "¶ Yemek yapmak ve iyi beslenmek fazla çaba gibi gelebilir.",
+     "Öğünler en hızlı olan şeye dönüşür.",
+     "Öğünlerime calyra uygulamasıyla bakıyorum, küçük iyileştirmeler yapılabilir görünüyor."
+    ],
+    "chute": "Küçük, yapılabilir adımlar sayılır."
    }
   },
   {
@@ -76,6 +340,105 @@
      "¶ They show up to work, reply to messages and even make people laugh.",
      "From the outside, life may look fine.",
      "Functioning isn't the same as feeling okay."
+    ]
+   },
+   "bg": {
+    "nom": "Справят се, затова никой не забелязва",
+    "accroche": "",
+    "colonne": [
+     "¶ Ходят на работа, отговарят на съобщения, дори разсмиват.",
+     "Отвън животът може да изглежда наред.",
+     "Да функционираш не е същото като да си добре."
+    ]
+   },
+   "cs": {
+    "nom": "Fungují, a proto si nikdo nevšimne",
+    "accroche": "",
+    "colonne": [
+     "¶ Chodí do práce, odpovídají na zprávy a dokážou i rozesmát.",
+     "Zvenku může život vypadat dobře.",
+     "Fungovat neznamená mít se dobře."
+    ]
+   },
+   "de": {
+    "nom": "Sie funktionieren so gut, dass es niemand merkt",
+    "accroche": "",
+    "colonne": [
+     "¶ Sie gehen zur Arbeit, antworten auf Nachrichten und bringen andere zum Lachen.",
+     "Von außen wirkt vielleicht alles gut.",
+     "Funktionieren heißt nicht, dass es einem gut geht."
+    ]
+   },
+   "es-419": {
+    "nom": "Funcionan tan bien que nadie lo nota",
+    "accroche": "",
+    "colonne": [
+     "¶ Van al trabajo, responden mensajes e incluso hacen reír.",
+     "Desde fuera, todo puede parecer bien.",
+     "Funcionar no es lo mismo que estar bien."
+    ]
+   },
+   "fr": {
+    "nom": "Ils fonctionnent assez bien pour que personne ne le remarque",
+    "accroche": "",
+    "colonne": [
+     "¶ Ils vont au travail, répondent aux messages et font même rire.",
+     "De l'extérieur, tout peut sembler aller.",
+     "Fonctionner, ce n'est pas aller bien."
+    ]
+   },
+   "hu": {
+    "nom": "Annyira működnek, hogy senki sem veszi észre",
+    "accroche": "",
+    "colonne": [
+     "¶ Dolgozni járnak, válaszolnak az üzenetekre, sőt megnevettetnek.",
+     "Kívülről az élet rendben lehet.",
+     "A működés nem ugyanaz, mint jól lenni."
+    ]
+   },
+   "it": {
+    "nom": "Funzionano abbastanza bene da non farsi notare",
+    "accroche": "",
+    "colonne": [
+     "¶ Vanno al lavoro, rispondono ai messaggi e fanno anche ridere.",
+     "Da fuori la vita può sembrare a posto.",
+     "Funzionare non significa stare bene."
+    ]
+   },
+   "lv": {
+    "nom": "Tiek galā, tāpēc neviens nepamana",
+    "accroche": "",
+    "colonne": [
+     "¶ Iet uz darbu, atbild uz ziņām un pat uzjautrina citus.",
+     "No malas dzīve var šķist kārtībā.",
+     "Tikt galā nenozīmē justies labi."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Funcionam bem o bastante para ninguém notar",
+    "accroche": "",
+    "colonne": [
+     "¶ Aparecem no trabalho, respondem mensagens e até fazem rir.",
+     "De fora, a vida pode parecer normal.",
+     "Funcionar não é o mesmo que estar bem."
+    ]
+   },
+   "sr": {
+    "nom": "Funkcionišu dovoljno da niko ne primeti",
+    "accroche": "",
+    "colonne": [
+     "¶ Dolaze na posao, odgovaraju na poruke, čak nasmeju druge.",
+     "Spolja život može izgledati u redu.",
+     "Funkcionisati nije isto što i biti dobro."
+    ]
+   },
+   "tr": {
+    "nom": "Kimsenin fark etmeyeceği kadar idare ederler",
+    "accroche": "",
+    "colonne": [
+     "¶ İşe gelirler, mesajlara yanıt verirler, hatta güldürürler.",
+     "Dışarıdan hayat iyi görünebilir.",
+     "İdare etmek, iyi olmakla aynı şey değildir."
     ]
    }
   },
@@ -93,6 +456,105 @@
      "No goal, just colours and a story.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ]
+   },
+   "bg": {
+    "nom": "Бавно гледане, малко облекчение",
+    "accroche": "",
+    "colonne": [
+     "¶ Няколко минути пред картина са нежна почивка.",
+     "Без цел, само цветове и история.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Pomalé dívání, malá úleva",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár minut u obrazu je jemná pauza.",
+     "Bez cíle, jen barvy a příběh.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Langsam schauen, kleine Erleichterung",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein paar Minuten ein Gemälde anzusehen kann eine sanfte Pause sein.",
+     "Kein Ziel, nur Farben und eine Geschichte.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Mirar despacio, un pequeño alivio",
+    "accroche": "",
+    "colonne": [
+     "¶ Mirar un cuadro unos minutos puede ser una pausa suave.",
+     "Sin meta, solo colores y una historia.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Regarder lentement, un petit répit",
+    "accroche": "",
+    "colonne": [
+     "¶ Regarder un tableau quelques minutes peut être une douce pause.",
+     "Pas de but, juste des couleurs et une histoire.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Lassú nézés, kis megkönnyebbülés",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár perc festménynézés gyengéd szünet lehet.",
+     "Cél nélkül, csak színek és egy történet.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Guardare piano, un piccolo sollievo",
+    "accroche": "",
+    "colonne": [
+     "¶ Guardare un quadro per qualche minuto può essere una pausa dolce.",
+     "Nessun obiettivo, solo colori e una storia.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Lēna skatīšanās, neliels atvieglojums",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažas minūtes pie gleznas ir maiga pauze.",
+     "Bez mērķa, tikai krāsas un stāsts.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Olhar devagar, pequeno alívio",
+    "accroche": "",
+    "colonne": [
+     "¶ Olhar um quadro por alguns minutos pode ser uma pausa gentil.",
+     "Sem meta, só cores e uma história.",
+     "_dica_: uso o artura, uma obra por dia com sua história, com zoom nos detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Sporo gledanje, malo olakšanje",
+    "accroche": "",
+    "colonne": [
+     "¶ Nekoliko minuta uz sliku može biti nežna pauza.",
+     "Bez cilja, samo boje i priča.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Yavaş bakmak, küçük rahatlama",
+    "accroche": "",
+    "colonne": [
+     "¶ Birkaç dakika bir tabloya bakmak nazik bir mola olabilir.",
+     "Hedefsiz, sadece renkler ve bir hikaye.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ]
    }
   },
   {
@@ -109,6 +571,105 @@
      "They keep going and postpone asking for help."
     ],
     "chute": "These traits are not a diagnosis. If they ring true, talk to someone you trust or a professional."
+   },
+   "bg": {
+    "nom": "Омаловажават собствената си болка",
+    "accroche": "",
+    "colonne": [
+     "Казват „не е чак толкова зле“, защото други са по-зле.",
+     "Продължават и отлагат да поискат помощ."
+    ],
+    "chute": "Тези черти не са диагноза. Ако ти звучат познато, поговори с близък или със специалист."
+   },
+   "cs": {
+    "nom": "Zlehčují vlastní bolest",
+    "accroche": "",
+    "colonne": [
+     "Říkají „není to tak zlé“, protože druzí to mají horší.",
+     "Jedou dál a odkládají žádost o pomoc."
+    ],
+    "chute": "Tyto rysy nejsou diagnóza. Pokud ti zní povědomě, promluv si s blízkým nebo s odborníkem."
+   },
+   "de": {
+    "nom": "Sie spielen ihren eigenen Schmerz herunter",
+    "accroche": "",
+    "colonne": [
+     "Sie sagen „so schlimm ist es nicht“, weil es anderen schlechter geht.",
+     "Sie machen weiter und schieben Hilfe auf."
+    ],
+    "chute": "Diese Merkmale sind keine Diagnose. Wenn sie passen, sprich mit jemandem, dem du vertraust, oder mit einer Fachperson."
+   },
+   "es-419": {
+    "nom": "Minimizan su propio dolor",
+    "accroche": "",
+    "colonne": [
+     "Dicen «no es para tanto» porque otros están peor.",
+     "Siguen adelante y posponen pedir ayuda."
+    ],
+    "chute": "Estos rasgos no son un diagnóstico. Si te reconoces, habla con alguien de confianza o con un profesional."
+   },
+   "fr": {
+    "nom": "Ils minimisent leur propre douleur",
+    "accroche": "",
+    "colonne": [
+     "Ils disent « ce n'est pas si grave » car d'autres vont plus mal.",
+     "Ils continuent et repoussent la demande d'aide."
+    ],
+    "chute": "Ces traits ne sont pas un diagnostic. S'ils te parlent, parles-en à quelqu'un de confiance ou à un professionnel."
+   },
+   "hu": {
+    "nom": "Elbagatellizálják a saját fájdalmukat",
+    "accroche": "",
+    "colonne": [
+     "Azt mondják: 'nem is olyan rossz', mert másoknak rosszabb.",
+     "Mennek tovább, és halogatják a segítségkérést."
+    ],
+    "chute": "Ezek a vonások nem diagnózis. Ha ismerősek, beszélj bizalmas emberrel vagy szakemberrel."
+   },
+   "it": {
+    "nom": "Minimizzano il proprio dolore",
+    "accroche": "",
+    "colonne": [
+     "Dicono «non è poi così grave» perché altri stanno peggio.",
+     "Vanno avanti e rimandano la richiesta d'aiuto."
+    ],
+    "chute": "Questi tratti non sono una diagnosi. Se ti somigliano, parlane con qualcuno di cui ti fidi o con un professionista."
+   },
+   "lv": {
+    "nom": "Noniecina savas sāpes",
+    "accroche": "",
+    "colonne": [
+     "Saka „nav jau tik slikti”, jo citiem ir ļaunāk.",
+     "Turpina un atliek palīdzības lūgšanu."
+    ],
+    "chute": "Šīs pazīmes nav diagnoze. Ja tās šķiet pazīstamas, runā ar tuvu cilvēku vai speciālistu."
+   },
+   "pt-BR": {
+    "nom": "Ficam bons em minimizar a própria dor",
+    "accroche": "",
+    "colonne": [
+     "Dizem 'não é tão ruim' porque outros estão pior.",
+     "Seguem em frente e adiam pedir ajuda."
+    ],
+    "chute": "Esses traços não são diagnóstico. Se fizerem sentido, fale com alguém de confiança ou um profissional."
+   },
+   "sr": {
+    "nom": "Umanjuju sopstveni bol",
+    "accroche": "",
+    "colonne": [
+     "Kažu 'nije tako loše' jer drugima je gore.",
+     "Nastavljaju i odlažu traženje pomoći."
+    ],
+    "chute": "Ove osobine nisu dijagnoza. Ako se prepoznaješ, razgovaraj sa bliskom osobom ili stručnjakom."
+   },
+   "tr": {
+    "nom": "Acılarını küçültmekte ustalaşırlar",
+    "accroche": "",
+    "colonne": [
+     "'O kadar kötü değil' derler, çünkü başkaları daha kötü durumda.",
+     "Devam ederler ve yardım istemeyi ertelerler."
+    ],
+    "chute": "Bu özellikler tanı değildir. Tanıdık geliyorsa güvendiğin biriyle ya da bir uzmanla konuş."
    }
   }
  ]

@@ -13,10 +13,32 @@
  },
  "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Examples of Emotional Dysregulation (common in ADHD) », 271900 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 18564130, sans logo ni « pro tip ») et la slide Artura (tableau a-foret).",
  "titre": {
-  "en": "5 Examples of Emotional Dysregulation (common in ADHD)"
+  "en": "5 Examples of Emotional Dysregulation (common in ADHD)",
+  "bg": "5 примера за емоционална дисрегулация (често при ADHD)",
+  "cs": "5 příkladů emoční dysregulace (časté u ADHD)",
+  "de": "5 Beispiele für emotionale Dysregulation (häufig bei ADHS)",
+  "es-419": "5 ejemplos de desregulación emocional (común en el TDAH)",
+  "fr": "5 exemples de dérégulation émotionnelle (fréquente dans le TDAH)",
+  "hu": "5 példa az érzelmi szabályozási zavarra (gyakori ADHD-nál)",
+  "it": "5 esempi di disregolazione emotiva (comune nell'ADHD)",
+  "lv": "5 emocionālās disregulācijas piemēri (bieži ADHD)",
+  "pt-BR": "5 exemplos de desregulação emocional (comum no TDAH)",
+  "sr": "5 primera emocionalne disregulacije (česta kod ADHD-a)",
+  "tr": "Duygusal düzensizliğe 5 örnek (DEHB'de yaygın)"
  },
  "legendes": {
-  "en": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth"
+  "en": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth",
+  "bg": "#adhd #емоционалнадисрегулация #чувствителносткъмотхвърляне #мозък #психичноздраве",
+  "cs": "#adhd #emočnídysregulace #citlivostnaodmítnutí #mozek #duševnízdraví",
+  "de": "#adhs #emotionaledysregulation #ablehnungssensibilitaet #gehirn #psychischegesundheit",
+  "es-419": "#tdah #desregulacionemocional #sensibilidadalrechazo #cerebro #saludmental",
+  "fr": "#tdah #deregulationemotionnelle #sensibiliteaurejet #cerveau #santementale",
+  "hu": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth",
+  "it": "#adhd #disregolazioneemotiva #sensibilitaalrifiuto #cervello #salutementale",
+  "lv": "#adhd #emocionāladisregulācija #atraidījumajutīgums #smadzenes #garīgāveselība",
+  "pt-BR": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth",
+  "sr": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth",
+  "tr": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth"
  },
  "banque": {
   "images/banque/repas-109.jpg": "18564130-841f-42f0-8f43-d7401568d775",
@@ -28,6 +50,39 @@
    "photo": "images/photos/ic109-0.jpg",
    "en": {
     "titre": "5 Examples of Emotional Dysregulation (common in ADHD)"
+   },
+   "bg": {
+    "titre": "5 примера за емоционална дисрегулация (често при ADHD)"
+   },
+   "cs": {
+    "titre": "5 příkladů emoční dysregulace (časté u ADHD)"
+   },
+   "de": {
+    "titre": "5 Beispiele für emotionale Dysregulation (häufig bei ADHS)"
+   },
+   "es-419": {
+    "titre": "5 ejemplos de desregulación emocional (común en el TDAH)"
+   },
+   "fr": {
+    "titre": "5 exemples de dérégulation émotionnelle (fréquente dans le TDAH)"
+   },
+   "hu": {
+    "titre": "5 példa az érzelmi szabályozási zavarra (gyakori ADHD-nál)"
+   },
+   "it": {
+    "titre": "5 esempi di disregolazione emotiva (comune nell'ADHD)"
+   },
+   "lv": {
+    "titre": "5 emocionālās disregulācijas piemēri (bieži ADHD)"
+   },
+   "pt-BR": {
+    "titre": "5 exemplos de desregulação emocional (comum no TDAH)"
+   },
+   "sr": {
+    "titre": "5 primera emocionalne disregulacije (česta kod ADHD-a)"
+   },
+   "tr": {
+    "titre": "Duygusal düzensizliğe 5 örnek (DEHB'de yaygın)"
    }
   },
   {
@@ -44,6 +99,105 @@
      "Becoming frustrated by small inconveniences.",
      "Going from calm to angry or distressed very quickly."
     ]
+   },
+   "bg": {
+    "nom": "Прекомерни емоционални реакции",
+    "accroche": "",
+    "colonne": [
+     "Силно разстройство заради нещо дребно за другите.",
+     "Раздразнение от малки неудобства.",
+     "Бърз преход от спокойствие към гняв."
+    ]
+   },
+   "cs": {
+    "nom": "Přehnané emoční reakce",
+    "accroche": "",
+    "colonne": [
+     "Silně rozrušení kvůli něčemu, co druzí berou jako drobnost.",
+     "Frustrace z malých nepříjemností.",
+     "Rychlý přechod od klidu k hněvu."
+    ]
+   },
+   "de": {
+    "nom": "Emotionale Überreaktionen",
+    "accroche": "",
+    "colonne": [
+     "Extrem aufgewühlt sein wegen etwas, das andere klein finden.",
+     "Wegen Kleinigkeiten frustriert werden.",
+     "Sehr schnell von ruhig zu wütend oder verzweifelt wechseln."
+    ]
+   },
+   "es-419": {
+    "nom": "Reacciones emocionales exageradas",
+    "accroche": "",
+    "colonne": [
+     "Alterarte mucho por algo que otros ven menor.",
+     "Frustrarte por pequeños contratiempos.",
+     "Pasar muy rápido de la calma al enojo o la angustia."
+    ]
+   },
+   "fr": {
+    "nom": "Les réactions émotionnelles excessives",
+    "accroche": "",
+    "colonne": [
+     "Être très bouleversé par ce que d'autres jugent mineur.",
+     "Être frustré par de petits contretemps.",
+     "Passer très vite du calme à la colère ou à la détresse."
+    ]
+   },
+   "hu": {
+    "nom": "Érzelmi túlreagálás",
+    "accroche": "",
+    "colonne": [
+     "Nagyon feldúl, amit mások aprónak látnak.",
+     "Kis bosszúságoktól frusztrálttá válsz.",
+     "Gyorsan lesz nyugodtból dühös vagy kétségbeesett."
+    ]
+   },
+   "it": {
+    "nom": "Reazioni emotive eccessive",
+    "accroche": "",
+    "colonne": [
+     "Essere molto scossi per qualcosa che altri trovano da poco.",
+     "Frustrarsi per piccoli contrattempi.",
+     "Passare in fretta dalla calma alla rabbia o all'angoscia."
+    ]
+   },
+   "lv": {
+    "nom": "Pārmērīgas emocionālas reakcijas",
+    "accroche": "",
+    "colonne": [
+     "Ļoti sarūgtinās par kaut ko, ko citi uzskata par sīkumu.",
+     "Sadusmojas par nelieliem sarežģījumiem.",
+     "Ātri no miera pāriet dusmās."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Reações emocionais exageradas",
+    "accroche": "",
+    "colonne": [
+     "Ficar muito chateado por algo que outros achariam pequeno.",
+     "Se frustrar com pequenos contratempos.",
+     "Passar de calmo a irritado ou aflito muito rápido."
+    ]
+   },
+   "sr": {
+    "nom": "Emocionalne burne reakcije",
+    "accroche": "",
+    "colonne": [
+     "Jako te uznemiri nešto što drugi smatraju sitnicom.",
+     "Sitne neprijatnosti te frustriraju.",
+     "Brzo preskačeš od mira do besa ili uznemirenosti."
+    ]
+   },
+   "tr": {
+    "nom": "Aşırı duygusal tepkiler",
+    "accroche": "",
+    "colonne": [
+     "Başkalarının küçük bulduğu şey için çok üzülmek.",
+     "Küçük aksilikler yüzünden sinirlenmek.",
+     "Çok hızlı sakinden öfkeli ya da sıkıntılı hale geçmek."
+    ]
    }
   },
   {
@@ -59,6 +213,105 @@
      "¶ When you haven't eaten, small things can feel much bigger.",
      "Steady meals can make emotions easier to manage.",
      "I check my meals with the calyra app, to make sure i've eaten before a hard day."
+    ]
+   },
+   "bg": {
+    "nom": "Гладът усилва всичко",
+    "accroche": "",
+    "colonne": [
+     "¶ Когато не си ял, малките неща изглеждат по-големи.",
+     "Редовната храна улеснява овладяването на емоциите.",
+     "Гледам храната си в приложението calyra, за да съм ял преди тежък ден."
+    ]
+   },
+   "cs": {
+    "nom": "Hlad všechno zesiluje",
+    "accroche": "",
+    "colonne": [
+     "¶ Když jsi nejedl, drobnosti působí mnohem větší.",
+     "Pravidelná jídla usnadňují zvládání emocí.",
+     "V aplikaci calyra se dívám na svá jídla, abych před těžkým dnem nejedl pozdě."
+    ]
+   },
+   "de": {
+    "nom": "Hunger macht alles lauter",
+    "accroche": "",
+    "colonne": [
+     "¶ Ohne Essen wirken kleine Dinge viel größer.",
+     "Regelmäßige Mahlzeiten helfen, Gefühle besser zu steuern.",
+     "Ich schaue mit der calyra-app auf meine Mahlzeiten, damit ich vor einem harten Tag gegessen habe."
+    ]
+   },
+   "es-419": {
+    "nom": "El hambre lo hace todo más fuerte",
+    "accroche": "",
+    "colonne": [
+     "¶ Si no has comido, las cosas pequeñas parecen mucho más grandes.",
+     "Comidas regulares ayudan a manejar mejor las emociones.",
+     "Reviso mis comidas con la app calyra, para asegurarme de haber comido antes de un día difícil."
+    ]
+   },
+   "fr": {
+    "nom": "La faim rend tout plus fort",
+    "accroche": "",
+    "colonne": [
+     "¶ Quand on n'a pas mangé, les petites choses paraissent bien plus grosses.",
+     "Des repas réguliers aident à mieux gérer ses émotions.",
+     "Je regarde mes repas avec l'appli calyra, pour être sûr d'avoir mangé avant une journée difficile."
+    ]
+   },
+   "hu": {
+    "nom": "Az éhség mindent hangosabbá tesz",
+    "accroche": "",
+    "colonne": [
+     "¶ Evés nélkül az apróságok sokkal nagyobbnak tűnnek.",
+     "A rendszeres étkezés segít az érzelmek kezelésében.",
+     "A calyra alkalmazással nézem az étkezéseimet, hogy egyek a nehéz nap előtt."
+    ]
+   },
+   "it": {
+    "nom": "La fame rende tutto più forte",
+    "accroche": "",
+    "colonne": [
+     "¶ Quando non hai mangiato, le piccole cose sembrano molto più grandi.",
+     "Pasti regolari aiutano a gestire meglio le emozioni.",
+     "Guardo i miei pasti con l'app calyra, per essere sicuro di aver mangiato prima di una giornata dura."
+    ]
+   },
+   "lv": {
+    "nom": "Izsalkums pastiprina visu",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad neesi ēdis, sīkumi šķiet daudz lielāki.",
+     "Regulāras maltītes palīdz tikt galā ar emocijām.",
+     "Lietotnē calyra skatos savas maltītes, lai pirms smagas dienas būtu paēdis."
+    ]
+   },
+   "pt-BR": {
+    "nom": "A fome deixa tudo mais alto",
+    "accroche": "",
+    "colonne": [
+     "¶ Sem ter comido, coisas pequenas parecem muito maiores.",
+     "Refeições regulares ajudam a lidar com as emoções.",
+     "Olho minhas refeições com o app calyra, para garantir que comi antes de um dia difícil."
+    ]
+   },
+   "sr": {
+    "nom": "Glad sve čini glasnijim",
+    "accroche": "",
+    "colonne": [
+     "¶ Kad ništa nisi pojeo, sitnice deluju mnogo veće.",
+     "Redovni obroci olakšavaju upravljanje emocijama.",
+     "Gledam obroke aplikacijom calyra, da obroke ne zaboravim pre teškog dana."
+    ]
+   },
+   "tr": {
+    "nom": "Açlık her şeyi daha gürültülü yapar",
+    "accroche": "",
+    "colonne": [
+     "¶ Yemediğinde küçük şeyler çok daha büyük görünür.",
+     "Düzenli öğünler duyguları yönetmeyi kolaylaştırır.",
+     "Zor bir günden önce yemiş olmak için öğünlerime calyra uygulamasıyla bakıyorum."
     ]
    }
   },
@@ -77,6 +330,116 @@
      "Reading a short or delayed text as a sign someone is upset.",
      "Constantly worrying that people dislike you."
     ]
+   },
+   "bg": {
+    "nom": "Чувствителност към отхвърляне",
+    "accroche": "",
+    "colonne": [
+     "¶ Силни реакции към усетено отхвърляне.",
+     "Дълбока болка от дребна критика.",
+     "Късо или забавено съобщение звучи като обида.",
+     "Постоянна тревога, че не те харесват."
+    ]
+   },
+   "cs": {
+    "nom": "Citlivost na odmítnutí",
+    "accroche": "",
+    "colonne": [
+     "¶ Silné reakce na vnímané odmítnutí.",
+     "Hluboce zranit může i drobná kritika.",
+     "Krátká nebo pozdní zpráva zní jako zloba.",
+     "Neustálé obavy, že tě lidé nemají rádi."
+    ]
+   },
+   "de": {
+    "nom": "Ablehnungssensibilität",
+    "accroche": "",
+    "colonne": [
+     "¶ Heftige Reaktionen auf empfundene Ablehnung.",
+     "Von kleiner Kritik tief verletzt sein.",
+     "Eine kurze oder späte Nachricht als Zeichen von Ärger deuten.",
+     "Ständig fürchten, dass andere einen nicht mögen."
+    ]
+   },
+   "es-419": {
+    "nom": "Sensibilidad al rechazo",
+    "accroche": "",
+    "colonne": [
+     "¶ Reacciones intensas a un rechazo percibido.",
+     "Sentirte muy herido por críticas pequeñas.",
+     "Ver en un mensaje corto o tardío una señal de enojo.",
+     "Preocuparte siempre de caerles mal a los demás."
+    ]
+   },
+   "fr": {
+    "nom": "La sensibilité au rejet",
+    "accroche": "",
+    "colonne": [
+     "¶ Des réactions intenses à un rejet perçu.",
+     "Être profondément blessé par de petites critiques.",
+     "Voir dans un message court ou tardif le signe que l'autre est fâché.",
+     "S'inquiéter sans cesse que les gens ne nous aiment pas."
+    ]
+   },
+   "hu": {
+    "nom": "Elutasításérzékenység",
+    "accroche": "",
+    "colonne": [
+     "¶ Heves reakciók a vélt elutasításra.",
+     "Egy apró kritika is mélyen megsért.",
+     "Egy rövid vagy késő üzenet haragnak tűnik.",
+     "Állandóan attól félsz, hogy nem kedvelnek."
+    ]
+   },
+   "it": {
+    "nom": "Sensibilità al rifiuto",
+    "accroche": "",
+    "colonne": [
+     "¶ Reazioni intense a un rifiuto percepito.",
+     "Sentirsi feriti nel profondo da piccole critiche.",
+     "Leggere un messaggio breve o in ritardo come segno di fastidio.",
+     "Temere di continuo di non piacere agli altri."
+    ]
+   },
+   "lv": {
+    "nom": "Jutība pret atraidījumu",
+    "accroche": "",
+    "colonne": [
+     "¶ Spēcīgas reakcijas uz šķietamu atraidījumu.",
+     "Dziļi sāp pat neliela kritika.",
+     "Īsa vai novēlota ziņa šķiet kā aizvainojums.",
+     "Nemitīgas bažas, ka tev nepatīk."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Sensibilidade à rejeição",
+    "accroche": "",
+    "colonne": [
+     "¶ Reações intensas a uma rejeição percebida.",
+     "Se magoar muito com críticas pequenas.",
+     "Ler uma mensagem curta ou atrasada como sinal de chateação.",
+     "Temer sempre que as pessoas não gostem de você."
+    ]
+   },
+   "sr": {
+    "nom": "Osetljivost na odbacivanje",
+    "accroche": "",
+    "colonne": [
+     "¶ Snažne reakcije na zamišljeno odbacivanje.",
+     "Duboko te zaboli sitna kritika.",
+     "Kratku ili kasnu poruku čitaš kao znak ljutnje.",
+     "Stalno strahuješ da te ljudi ne vole."
+    ]
+   },
+   "tr": {
+    "nom": "Reddedilme duyarlılığı",
+    "accroche": "",
+    "colonne": [
+     "¶ Algılanan reddedilmeye yoğun tepkiler.",
+     "Küçük eleştirilerden derinden incinmek.",
+     "Kısa ya da geç bir mesajı kızgınlık sanmak.",
+     "İnsanlar senden hoşlanmıyor diye sürekli endişelenmek."
+    ]
    }
   },
   {
@@ -92,6 +455,105 @@
      "¶ A few minutes with one painting can give emotions time to settle.",
      "Looking is slower than reacting, and that helps.",
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   },
+   "bg": {
+    "nom": "Пауза, преди да реагираш",
+    "accroche": "",
+    "colonne": [
+     "¶ Няколко минути с една картина дават време на емоциите да се уталожат.",
+     "Гледането е по-бавно от реакцията и това помага.",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ]
+   },
+   "cs": {
+    "nom": "Pauza před reakcí",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár minut s jedním obrazem dá emocím čas uklidnit se.",
+     "Dívání je pomalejší než reagování a to pomáhá.",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ]
+   },
+   "de": {
+    "nom": "Eine Pause, bevor du reagierst",
+    "accroche": "",
+    "colonne": [
+     "¶ Ein paar Minuten mit einem Gemälde geben Gefühlen Zeit, sich zu beruhigen.",
+     "Anschauen ist langsamer als Reagieren, und das hilft.",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ]
+   },
+   "es-419": {
+    "nom": "Una pausa antes de reaccionar",
+    "accroche": "",
+    "colonne": [
+     "¶ Unos minutos frente a un cuadro dan tiempo a que las emociones se calmen.",
+     "Mirar es más lento que reaccionar, y eso ayuda.",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ]
+   },
+   "fr": {
+    "nom": "Une pause avant de réagir",
+    "accroche": "",
+    "colonne": [
+     "¶ Quelques minutes devant un tableau laissent aux émotions le temps de retomber.",
+     "Regarder est plus lent que réagir, et ça aide.",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ]
+   },
+   "hu": {
+    "nom": "Szünet a reagálás előtt",
+    "accroche": "",
+    "colonne": [
+     "¶ Pár perc egy festménnyel időt ad az érzelmeknek.",
+     "A nézés lassabb a reagálásnál, és ez segít.",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ]
+   },
+   "it": {
+    "nom": "Una pausa prima di reagire",
+    "accroche": "",
+    "colonne": [
+     "¶ Pochi minuti con un quadro danno alle emozioni il tempo di calmarsi.",
+     "Guardare è più lento che reagire, e aiuta.",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ]
+   },
+   "lv": {
+    "nom": "Pauze pirms reakcijas",
+    "accroche": "",
+    "colonne": [
+     "¶ Dažas minūtes ar vienu gleznu dod emocijām laiku nomierināties.",
+     "Skatīšanās ir lēnāka par reaģēšanu, un tas palīdz.",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ]
+   },
+   "pt-BR": {
+    "nom": "Uma pausa antes de reagir",
+    "accroche": "",
+    "colonne": [
+     "¶ Alguns minutos com um quadro dão tempo para as emoções assentarem.",
+     "Olhar é mais lento que reagir, e isso ajuda.",
+     "_dica_: uso o artura, uma obra por dia com sua história, com zoom nos detalhes que você perderia"
+    ]
+   },
+   "sr": {
+    "nom": "Pauza pre reakcije",
+    "accroche": "",
+    "colonne": [
+     "¶ Par minuta uz jednu sliku daje emocijama vremena.",
+     "Gledanje je sporije od reagovanja, i to pomaže.",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ]
+   },
+   "tr": {
+    "nom": "Tepki vermeden önce bir mola",
+    "accroche": "",
+    "colonne": [
+     "¶ Bir tabloyla birkaç dakika duygulara yatışma zamanı verir.",
+     "Bakmak tepki vermekten yavaştır, bu yardımcı olur.",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
     ]
    }
   },
@@ -109,6 +571,116 @@
      "Replaying an upsetting interaction for hours or days.",
      "Feeling drained long after an argument.",
      "Struggling to move on from embarrassment."
+    ]
+   },
+   "bg": {
+    "nom": "Емоционален махмурлук",
+    "accroche": "",
+    "colonne": [
+     "¶ Трудно възстановяване след емоция.",
+     "Превъртане на неприятна среща с часове.",
+     "Изтощение дълго след спор.",
+     "Трудно забравяне на неудобство."
+    ]
+   },
+   "cs": {
+    "nom": "Emoční kocovina",
+    "accroche": "",
+    "colonne": [
+     "¶ Potíže s emočním zotavením.",
+     "Hodiny či dny přehrávání nepříjemného setkání.",
+     "Vyčerpání dlouho po hádce.",
+     "Těžko se přenáší stud."
+    ]
+   },
+   "de": {
+    "nom": "Emotionaler Kater",
+    "accroche": "",
+    "colonne": [
+     "¶ Es fällt schwer, sich emotional zu erholen.",
+     "Eine Auseinandersetzung stunden- oder tagelang durchspielen.",
+     "Sich lange nach einem Streit leer fühlen.",
+     "Peinlichkeit nur schwer loslassen können."
+    ]
+   },
+   "es-419": {
+    "nom": "La resaca emocional",
+    "accroche": "",
+    "colonne": [
+     "¶ Dificultad para recuperarte emocionalmente.",
+     "Repasar una situación desagradable durante horas o días.",
+     "Sentirte agotado mucho después de una discusión.",
+     "Costarte superar la vergüenza."
+    ]
+   },
+   "fr": {
+    "nom": "La gueule de bois émotionnelle",
+    "accroche": "",
+    "colonne": [
+     "¶ Difficulté à se remettre émotionnellement.",
+     "Ressasser une dispute pendant des heures ou des jours.",
+     "Se sentir vidé longtemps après une dispute.",
+     "Avoir du mal à tourner la page après une gêne."
+    ]
+   },
+   "hu": {
+    "nom": "Érzelmi másnaposság",
+    "accroche": "",
+    "colonne": [
+     "¶ Nehéz érzelmileg felépülni.",
+     "Órákig vagy napokig pörgetsz egy rossz beszélgetést.",
+     "Vita után sokáig kimerült vagy.",
+     "Nehéz túllépni a szégyenen."
+    ]
+   },
+   "it": {
+    "nom": "Il postumo emotivo",
+    "accroche": "",
+    "colonne": [
+     "¶ Difficoltà a riprendersi emotivamente.",
+     "Rivivere un'interazione spiacevole per ore o giorni.",
+     "Sentirsi svuotati a lungo dopo una discussione.",
+     "Fare fatica a superare l'imbarazzo."
+    ]
+   },
+   "lv": {
+    "nom": "Emocionālais paģiru stāvoklis",
+    "accroche": "",
+    "colonne": [
+     "¶ Grūti atgūties emocionāli.",
+     "Stundām vai dienām pārdomā nepatīkamu sarunu.",
+     "Nogurums ilgi pēc strīda.",
+     "Grūti pārvarēt kaunu."
+    ]
+   },
+   "pt-BR": {
+    "nom": "Ressacas emocionais",
+    "accroche": "",
+    "colonne": [
+     "¶ Dificuldade de se recuperar emocionalmente.",
+     "Remoer uma conversa ruim por horas ou dias.",
+     "Ficar esgotado muito depois de uma discussão.",
+     "Ter dificuldade de superar a vergonha."
+    ]
+   },
+   "sr": {
+    "nom": "Emocionalni mamurluk",
+    "accroche": "",
+    "colonne": [
+     "¶ Teško se emocionalno oporaviti.",
+     "Satima ili danima premotavaš neprijatan razgovor.",
+     "Dugo si iscrpljen posle svađe.",
+     "Teško je preboleti stid."
+    ]
+   },
+   "tr": {
+    "nom": "Duygusal akşamdan kalmalık",
+    "accroche": "",
+    "colonne": [
+     "¶ Duygusal olarak toparlanmakta zorluk.",
+     "Üzücü bir konuşmayı saatlerce ya da günlerce tekrar düşünmek.",
+     "Tartışmadan uzun süre sonra bile bitkin hissetmek.",
+     "Utancı atlatmakta zorlanmak."
     ]
    }
   }

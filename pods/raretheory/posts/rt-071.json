@@ -22,7 +22,8 @@
     "sv": "vad som egentligen orsakar hjärndimma",
     "sr": "šta zaista izaziva mentalnu maglu",
     "sk": "Čo vlastne spôsobuje mozgovú hmlu",
-    "hu": "Mi okozza valójában az agyködöt"
+    "hu": "Mi okozza valójában az agyködöt",
+    "de": "Was wirklich hinter Brain Fog steckt"
   },
   "legendes": {
     "en": "brain fog usually isn't mysterious. here are everyday habits that cloud thinking and how to clear it.\n\nsave this and try one of these today.\n\n#brainfog #focus #habits #productivity #studytok",
@@ -35,9 +36,10 @@
     "tr": "Beyin sisi çoğu zaman gizemli değildir. İşte düşünceyi bulandıran gündelik alışkanlıklar ve onu nasıl dağıtacağın.\n\nBunu kaydet ve bugün bunlardan birini dene.\n\n#beyinsisi #odaklanma #alışkanlıklar #verimlilik #studytok",
     "el": "Η εγκεφαλική ομίχλη συνήθως δεν είναι μυστήριο. Να οι καθημερινές συνήθειες που θολώνουν τη σκέψη και πώς να την ξεκαθαρίσεις.\n\nΚάνε αποθήκευση και δοκίμασε ένα από αυτά σήμερα.\n\n#εγκεφαλικήομίχλη #συγκέντρωση #συνήθειες #παραγωγικότητα #studytok",
     "sv": "hjärndimma är oftast inte mystisk. här är vardagsvanor som grumlar tänkandet och hur du klarnar upp det.\n\nspara det här och testa ett av tipsen i dag.\n\n#hjärndimma #fokus #vanor #produktivitet #studytok",
-    "sr": "mentalna magla obično nije misteriozna. evo svakodnevnih navika koje muće misli i kako da ih raščistiš.\n\nsačuvaj ovo i danas probaj jedno od ovoga.\n\n#mentalnamagla #fokus #navike #produktivnost #studytok",
+    "sr": "mentalna magla obično nije misteriozna. evo svakodnevnih navika koje zamagljuju misli i kako da ih raščistiš.\n\nsačuvaj ovo i danas probaj jedno od ovoga.\n\n#mentalnamagla #fokus #navike #produktivnost #studytok",
     "sk": "Mozgová hmla zvyčajne nie je záhadná. Tu sú každodenné návyky, ktoré zahmlievajú myslenie, a ako ho vyjasniť.\n\nUlož si to a dnes skús jednu z týchto vecí.\n\n#mozgovahmla #sustredenie #navyky #produktivita #studytok",
-    "hu": "Az agyköd általában nem rejtély. Íme a mindennapi szokások, amelyek elhomályosítják a gondolkodást, és így oszlathatod szét.\n\nMentsd el, és ma próbálj ki egyet ezek közül.\n\n#agyköd #fókusz #szokások #hatékonyság #studytok"
+    "hu": "Az agyköd általában nem rejtély. Íme a mindennapi szokások, amelyek elhomályosítják a gondolkodást, és így oszlathatod szét.\n\nMentsd el, és ma próbálj ki egyet ezek közül.\n\n#agyköd #fókusz #szokások #hatékonyság #studytok",
+    "de": "Brain Fog ist meistens kein Rätsel. Es sind Alltagsgewohnheiten, die das Denken vernebeln, und so lichtest du es.\n\nSpeicher dir das und probier heute eine dieser Methoden aus.\n\n#brainfog #fokus #gewohnheiten #produktivität #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -156,6 +158,14 @@
           "az",
           "agyködöt"
         ]
+      },
+      "de": {
+        "lignes": [
+          "Was wirklich",
+          "hinter dem",
+          "Brain Fog",
+          "steckt"
+        ]
       }
     },
     {
@@ -232,6 +242,11 @@
         "titre": "Mentális túlterhelés",
         "intro": "Ha egyszerre túl sok feladat marad nyitva, az agy mindegyiket nyomon követi. Ez az állandó háttérterhelés kevesebb helyet hagy annak az egynek, amin dolgozni próbálsz, és a gondolkodás ködössé válik.",
         "suite": "Írj le mindent, és zárd be a felesleges füleket. Ha a nyitott ügyek kikerülnek a fejedből, a figyelmed azonnal felszabadul."
+      },
+      "de": {
+        "titre": "Mentale Überlastung",
+        "intro": "Wenn zu viele Aufgaben offen bleiben, verfolgt das Gehirn sie alle weiter. Diese ständige Hintergrundlast lässt weniger Raum für das Eine, das du gerade tun willst, und das Denken fühlt sich neblig an.",
+        "suite": "Schreib alles auf und schließ die überflüssigen Tabs. Offene Schleifen aus dem Kopf zu holen, macht sofort Aufmerksamkeit frei."
       }
     },
     {
@@ -307,7 +322,12 @@
       "hu": {
         "titre": "Alváshiány",
         "intro": "A rövid vagy szabálytalan alvás másnap megnehezíti a koncentrálást. A figyelem elcsúszik, a kis döntések is nehéznek tűnnek, és az új információ kevésbé marad meg.",
-        "suite": "Tarts rendszeres lefekvési és ébredési időt. Ez a legegyszerűbb módja annak, hogy megadd az agynak, amire a tiszta gondolkodáshoz szüksége van."
+        "suite": "Tarts rendszeres lefekvési és ébredési időt. Ez a legegyszerűbb módja annak, hogy megadd az agynak azt, ami a tiszta gondolkodáshoz kell."
+      },
+      "de": {
+        "titre": "Schlafdefizit",
+        "intro": "Kurzer oder unregelmäßiger Schlaf erschwert am nächsten Tag die Konzentration. Die Aufmerksamkeit rutscht ab, kleine Entscheidungen wiegen schwer, und Neues bleibt schlechter hängen.",
+        "suite": "Halte feste Zeiten zum Schlafengehen und Aufstehen ein. Das ist der einfachste Weg, dem Gehirn zu geben, was es für klares Denken braucht."
       }
     },
     {
@@ -376,6 +396,11 @@
         "titre": "Egy lecke naponta",
         "intro": "A Sophia app naponta egy leckét ad nekem, igazi professzorok írják, utána egy kis kvíz jön. Történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
         "suite": "Napi 10 perc, és a fejem tisztább, ha megcsinálom."
+      },
+      "de": {
+        "titre": "Eine Lektion am Tag",
+        "intro": "Sophia gibt mir jeden Tag eine Lektion, geschrieben von echten Professoren, mit einem kleinen Quiz danach. Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "10 Minuten am Tag, und mein Kopf fühlt sich klarer an, wenn ich es mache."
       }
     },
     {
@@ -432,7 +457,7 @@
       },
       "sv": {
         "titre": "Ständiga växlingar",
-        "intro": "Att hoppa mellan appar och meddelanden tvingar hjärnan att ladda om sitt sammanhang varje gång. Kostnaden växer under dagen, och på eftermiddagen känns det som en dimma.",
+        "intro": "Att hoppa mellan appar och meddelanden tvingar hjärnan att ladda om sitt sammanhang varje gång. Kostnaden växer under dagen, och framåt eftermiddagen har det blivit som en dimma.",
         "suite": "Samla dina meddelanden till bestämda tider och arbeta i oavbrutna block. Färre växlingar ger mer klar tid."
       },
       "sr": {
@@ -449,6 +474,11 @@
         "titre": "Állandó váltogatás",
         "intro": "Az appok és üzenetek közti ugrálás miatt az agynak minden alkalommal újra be kell töltenie a kontextust. Ennek ára napközben összeadódik, és délutánra már ködként érződik.",
         "suite": "Gyűjtsd az üzeneteidet kijelölt időpontokra, és dolgozz megszakítás nélküli blokkokban. Kevesebb váltás több tiszta időt hagy."
+      },
+      "de": {
+        "titre": "Ständiges Wechseln",
+        "intro": "Das Springen zwischen Apps und Nachrichten zwingt das Gehirn, jedes Mal den Kontext neu zu laden. Die Kosten summieren sich über den Tag, bis es sich am Nachmittag wie Dunst anfühlt.",
+        "suite": "Bündle deine Nachrichten auf feste Zeiten und arbeite in ungestörten Blöcken. Weniger Wechsel lassen mehr klare Zeit."
       }
     },
     {
@@ -475,7 +505,7 @@
       },
       "pt-BR": {
         "titre": "Longos Períodos sem Pausa",
-        "intro": "Trabalhar por horas sem parar desgasta a atenção. Pausas curtas deixam que ela se recupere, e o pensamento continua afiado.",
+        "intro": "Trabalhar por horas sem parar desgasta a atenção. Pausas curtas deixam que ela se recupere, e o pensamento segue afiado e rápido.",
         "suite": "Fique cinco minutos longe da tela a cada hora. Levante, olhe pela janela e deixe a mente vagar."
       },
       "ro": {
@@ -517,6 +547,11 @@
         "titre": "Hosszú szünet nélküli szakaszok",
         "intro": "Ha órákig szünet nélkül dolgozol, a figyelem elkopik. A rövid szünetek segítenek helyreállni, így a gondolkodásod éles marad.",
         "suite": "Óránként tarts öt perc szünetet a képernyőtől. Állj fel, nézz ki az ablakon, és hagyd elkalandozni a gondolataidat."
+      },
+      "de": {
+        "titre": "Lange Phasen ohne Pausen",
+        "intro": "Stundenlanges Arbeiten ohne Pause nutzt die Aufmerksamkeit ab. Kurze Pausen lassen sie sich erholen, damit dein Denken scharf bleibt.",
+        "suite": "Geh jede Stunde fünf Minuten vom Bildschirm weg. Steh auf, schau aus dem Fenster und lass deine Gedanken schweifen."
       }
     },
     {
@@ -554,7 +589,7 @@
       "cs": {
         "titre": "Stres a zotavení",
         "intro": "Dlouhodobý tlak ztěžuje jasné myšlení. Skutečné zotavení v týdnu, třeba čas venku nebo s přáteli, pomáhá mysli vrátit se do základního nastavení.",
-        "suite": "Naplánuj si na každý den jednu věc, která není práce ani obrazovka. Není to odměna, je to součást udržení soustředění."
+        "suite": "Naplánuj si na každý den jednu věc, která není práce ani obrazovka. Není to odměna, patří to k soustředění."
       },
       "tr": {
         "titre": "Stres ve Toparlanma",
@@ -585,6 +620,11 @@
         "titre": "Stressz és regeneráció",
         "intro": "A tartós nyomás megnehezíti a tiszta gondolkodást. Ha valódi regenerációt építesz a hétbe, például a szabadban vagy a barátokkal töltött időt, az segít az elmének újraindulni.",
         "suite": "Tervezz be naponta egy dolgot, ami se nem munka, se nem képernyő. Nem jutalom, hanem része annak, hogy megőrizd a fókuszodat."
+      },
+      "de": {
+        "titre": "Stress und Erholung",
+        "intro": "Dauerhafter Druck macht klares Denken schwerer. Echte Erholung in die Woche einzubauen, etwa Zeit draußen oder mit Freunden, hilft dem Kopf, sich zurückzusetzen.",
+        "suite": "Plane täglich etwas ein, das weder Arbeit noch Bildschirm ist. Das ist keine Belohnung, sondern gehört zu deinem Fokus dazu."
       }
     }
   ]

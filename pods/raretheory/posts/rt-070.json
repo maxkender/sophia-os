@@ -22,7 +22,8 @@
     "sv": "så blir du den bästa talaren du känner",
     "sr": "kako da postaneš najbolji govornik kojeg znaš",
     "sk": "Ako sa stať najlepším rečníkom, akého poznáš",
-    "hu": "Hogyan válj a legjobb előadóvá, akit ismersz"
+    "hu": "Hogyan válj a legjobb előadóvá, akit ismersz",
+    "de": "Wie du der beste Redner wirst, den du kennst"
   },
   "legendes": {
     "en": "good speakers aren't born, they practice. here's what the brain is doing and how to train it.\n\nsave this and try one of these this week.\n\n#publicspeaking #communication #neuroscience #confidence #studytok",
@@ -37,7 +38,8 @@
     "sv": "bra talare föds inte, de övar. här är vad hjärnan gör och hur du tränar den.\n\nspara det här och testa ett av tipsen den här veckan.\n\n#tala #kommunikation #neurovetenskap #självförtroende #studytok",
     "sr": "dobri govornici se ne rađaju, oni vežbaju. evo šta mozak radi i kako da ga treniraš.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#javnogovorenje #komunikacija #neuronauka #samopouzdanje #studytok",
     "sk": "Dobrí rečníci sa nerodia, trénujú. Takto funguje mozog a takto ho môžeš trénovať.\n\nUlož si to a tento týždeň skús jednu z týchto vecí.\n\n#verejnevystupovanie #komunikacia #neurovedy #sebavedomie #studytok",
-    "hu": "A jó szónokok nem születnek, hanem gyakorolnak. Ezt csinálja az agy beszéd közben, és így edzheted.\n\nMentsd el, és ezen a héten próbálj ki egyet ezek közül.\n\n#nyilvánosbeszéd #kommunikáció #idegtudomány #magabiztosság #studytok"
+    "hu": "A jó szónokok nem születnek, hanem gyakorolnak. Ezt csinálja az agy beszéd közben, és így edzheted.\n\nMentsd el, és ezen a héten próbálj ki egyet ezek közül.\n\n#nyilvánosbeszéd #kommunikáció #idegtudomány #magabiztosság #studytok",
+    "de": "Gute Redner werden nicht geboren, sie üben. Das passiert dabei im Gehirn, und so trainierst du es.\n\nSpeicher dir das und probier diese Woche eine dieser Methoden aus.\n\n#redenhalten #kommunikation #neurowissenschaft #selbstbewusstsein #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -156,6 +158,14 @@
           "előadóvá,",
           "akit ismersz"
         ]
+      },
+      "de": {
+        "lignes": [
+          "Wie du der",
+          "beste",
+          "Redner wirst,",
+          "den du kennst"
+        ]
       }
     },
     {
@@ -220,7 +230,7 @@
       },
       "sr": {
         "titre": "Upravljanje Kognitivnim Opterećenjem",
-        "intro": "Dobro govorenje traži izvršne funkcije: držiš ideje u radnoj memoriji, slažeš ih redom i usput pratiš publiku. Mozak može da žonglira samo ograničenom količinom stvari odjednom.",
+        "intro": "Dobro govorenje traži izvršne funkcije: držiš ideje u radnoj memoriji, slažeš ih redom i usput pratiš publiku. Mozak može da žonglira samo ograničenim brojem stvari.",
         "suite": "Skiciraj govor na papiru pre nego što progovoriš: tri glavne tačke i njihov redosled. Kad je struktura već izgrađena, ne moraš da je izmišljaš uživo, a prelazi između tačaka teku glatko."
       },
       "sk": {
@@ -232,6 +242,11 @@
         "titre": "A kognitív terhelés kezelése",
         "intro": "A jó beszédhez végrehajtó funkciók kellenek: egyszerre tartod a munkamemóriádban az ötleteidet, rendezed őket, és közben a közönséget is figyeled. Az agy egyszerre csak ennyit tud kezelni.",
         "suite": "Mielőtt megszólalsz, vázold fel papíron az előadást: három fő pont és a sorrendjük. Ha a szerkezet már kész, nem kell élőben kitalálnod, és a pontok közti átmenet is gördülékenyebb."
+      },
+      "de": {
+        "titre": "Kognitive Last im Griff",
+        "intro": "Gut zu sprechen braucht exekutive Funktionen: Du hältst deine Ideen im Arbeitsgedächtnis, bringst sie in Reihenfolge und beobachtest dabei das Publikum. Das Gehirn kann nur begrenzt viel gleichzeitig jonglieren.",
+        "suite": "Skizziere deinen Vortrag vorab auf Papier: drei Hauptpunkte und ihre Reihenfolge. Steht die Struktur, musst du sie nicht live erfinden, und die Übergänge fühlen sich flüssig an."
       }
     },
     {
@@ -308,6 +323,11 @@
         "titre": "Verbális folyékonyság",
         "intro": "A folyékonyan beszélők gyorsan választanak szavakat, és el is engedik a rosszakat. Még azelőtt kiszűrik az esetlen megfogalmazásokat, hogy kimondanák őket, ezért kevesebbet akadnak el, és ritkábban használnak töltelékszavakat.",
         "suite": "Gyakorold, hogy hangosan, időkorláttal mondod el az ötleteket: magyarázz el egy témát egy perc alatt, aztán harminc másodperc alatt. Az ismétlés gyorsabb szóelérést és pontosabb megfogalmazást ad."
+      },
+      "de": {
+        "titre": "Wortflüssigkeit",
+        "intro": "Flüssige Redner finden Wörter schnell und lassen falsche los. Ungeschickte Formulierungen sortieren sie aus, bevor die Worte kommen, daher pausieren sie weniger und nutzen weniger Füllwörter.",
+        "suite": "Übe, Ideen laut und mit Zeitlimit auszusprechen: erkläre ein Thema in einer Minute, dann in dreißig Sekunden. Wiederholung beschleunigt den Zugriff auf Wörter und schärft die Formulierungen."
       }
     },
     {
@@ -376,6 +396,11 @@
         "titre": "Ezzel kezdem",
         "intro": "Mielőtt belemerülnék egy témába, megcsinálom a 10 perces leckét a Sophia appban. Naponta egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
         "suite": "Mindegyiket igazi professzorok írják, és egy kis kvíz zárja. Arra is ad témákat, amikről érdemes beszélni."
+      },
+      "de": {
+        "titre": "Was ich zuerst mache",
+        "intro": "Bevor ich mich in ein Thema verliere, mache ich die 10-Minuten-Lektion auf Sophia. Eine kurze Lektion am Tag: Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "Jede wird von echten Professoren geschrieben und endet mit einem kleinen Quiz. Außerdem gibt sie mir Dinge, über die es sich zu reden lohnt."
       }
     },
     {
@@ -417,7 +442,7 @@
       },
       "cs": {
         "titre": "Meze výkonu pod tlakem",
-        "intro": "Mluvit před lidmi zvyšuje tvou bdělost. Trochu pomáhá soustředění, ale příliš ztěžuje hledání slov. Všimnout si příznaků, třeba rychlého tepu, je první krok k tomu, jak je zklidnit.",
+        "intro": "Mluvit před lidmi zvyšuje tvou bdělost. Trochu pomáhá soustředění, ale příliš ztěžuje hledání slov. Když si příznaků všimneš, třeba rychlého tepu, můžeš je začít zklidňovat.",
         "suite": "Dobří řečníci se sledují a upravují se: zpomalí, nadechnou se, odmlčí se. Cílem je srozumitelnost a malé chyby k mluvení naživo patří."
       },
       "tr": {
@@ -449,6 +474,11 @@
         "titre": "A nyomás teljesítménykorlátai",
         "intro": "Ha emberek előtt beszélsz, megnő az éberséged. Egy kevés javítja a fókuszt, de a túl sok megnehezíti a szavak megtalálását. A jelek felismerése, például a szapora szívverésé, az első lépés a megnyugváshoz.",
         "suite": "A jó beszélők figyelik magukat, és igazítanak: lassítanak, lélegeznek, szünetet tartanak. A cél az érthetőség, a kisebb hibák pedig az élő beszéd természetes részei."
+      },
+      "de": {
+        "titre": "Leistungsgrenzen unter Druck",
+        "intro": "Vor Leuten zu sprechen erhöht deine Wachsamkeit. Ein wenig verbessert den Fokus, zu viel erschwert die Wortfindung. Anzeichen wie schnelles Herzklopfen zu bemerken, ist der erste Schritt, sie zu beruhigen.",
+        "suite": "Gute Redner beobachten sich selbst und steuern gegen: langsamer werden, atmen, pausieren. Ziel ist Klarheit, und kleine Fehler gehören beim Live-Sprechen dazu."
       }
     },
     {
@@ -501,7 +531,7 @@
       "sv": {
         "titre": "Öva högt",
         "intro": "Att läsa ett manus tyst är inte att öva. När du säger orden högt tränar du munnen, minnet och timingen på en gång, och ser vilka meningar som är svåra att säga.",
-        "suite": "Spela in dig själv en gång i veckan och lyssna efteråt. Titta efter hets, utfyllnadsord och platta avslut, och rätta en sak i taget."
+        "suite": "Spela in dig själv en gång i veckan och lyssna efteråt. Titta efter jäkt, utfyllnadsord och platta avslut, och rätta en sak åt gången."
       },
       "sr": {
         "titre": "Vežbanje Naglas",
@@ -517,6 +547,11 @@
         "titre": "Gyakorlás hangosan",
         "intro": "A szöveg néma olvasása még nem gyakorlás. Ha hangosan mondod ki a szavakat, a száj, az emlékezet és az időzítés együtt edződik, és kiderül, melyik mondatot nehéz kimondani.",
         "suite": "Vedd fel magad hetente egyszer, és hallgasd vissza. Figyeld a kapkodást, a töltelékszavakat és a lelapuló mondatvégeket, és egyszerre csak egy dolgot javíts."
+      },
+      "de": {
+        "titre": "Laut üben",
+        "intro": "Ein Skript stumm zu lesen ist kein Üben. Die Worte laut zu sagen trainiert Mund, Gedächtnis und Timing zugleich und zeigt dir, welche Sätze schwer auszusprechen sind.",
+        "suite": "Nimm dich einmal pro Woche auf und hör es dir an. Achte auf Hetzen, Füllwörter und flache Satzenden und korrigiere immer nur eine Sache."
       }
     },
     {
@@ -543,7 +578,7 @@
       },
       "pt-BR": {
         "titre": "Ler a Plateia",
-        "intro": "Bons oradores tratam o público como um retorno. Rostos e reações indicam quando desacelerar, repetir ou seguir em frente, e perceber isso tira a atenção dos seus próprios nervos.",
+        "intro": "Bons oradores tratam o público como um retorno. Rostos e reações indicam quando desacelerar, repetir ou seguir em frente, e notar isso tira a atenção do seu nervosismo.",
         "suite": "Escolha dois rostos amigáveis e fale com cada um por alguns segundos. Isso transforma uma multidão em uma conversa e deixa sua fala mais natural."
       },
       "ro": {
@@ -573,7 +608,7 @@
       },
       "sr": {
         "titre": "Čitanje Publike",
-        "intro": "Jaki govornici koriste publiku kao povratnu informaciju. Lica i reakcije govore ti kada da usporiš, ponoviš ili pređeš dalje, a njihovo primećivanje odvlači pažnju od sopstvene treme.",
+        "intro": "Jaki govornici koriste publiku kao povratnu informaciju. Lica i reakcije govore ti kada da usporiš, ponoviš ili pređeš dalje, a kad ih primećuješ, manje misliš na sopstvenu tremu.",
         "suite": "Izaberi dva prijateljska lica i obraćaj im se po nekoliko sekundi. Gomila postaje razgovor, a tvoj nastup prirodniji."
       },
       "sk": {
@@ -585,6 +620,11 @@
         "titre": "A közönség olvasása",
         "intro": "Az erős előadók visszajelzésként kezelik a közönséget. Az arcok és a reakciók elárulják, mikor lassíts, ismételj vagy lépj tovább, és ha rájuk figyelsz, a figyelmed nem a saját idegességeden marad.",
         "suite": "Válassz két barátságos arcot, és beszélj hozzájuk néhány másodpercig. Így a tömegből beszélgetés lesz, és természetesebb lesz az előadásmódod."
+      },
+      "de": {
+        "titre": "Den Raum lesen",
+        "intro": "Starke Redner nehmen das Publikum als Feedback. Gesichter und Reaktionen zeigen dir, wann du bremsen, wiederholen oder weitermachen solltest, und halten die Aufmerksamkeit fern von deiner Nervosität.",
+        "suite": "Such dir zwei freundliche Gesichter und sprich zu jedem ein paar Sekunden. So wird aus der Menge ein Gespräch, und dein Vortrag wirkt natürlicher."
       }
     }
   ]

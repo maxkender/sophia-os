@@ -22,7 +22,8 @@
     "sv": "så bygger du upp ett orubbligt fokus",
     "sr": "kako da izgradiš nepokolebljiv fokus",
     "sk": "Ako si vybudovať nezlomné sústredenie",
-    "hu": "Hogyan építs rendíthetetlen fókuszt"
+    "hu": "Hogyan építs rendíthetetlen fókuszt",
+    "de": "Wie du einen eisernen Fokus aufbaust"
   },
   "legendes": {
     "en": "focus is a skill, not a gift. here's how to build it step by step.\n\nsave this and try one of these this week.\n\n#focus #concentration #habits #neuroscience #studytok",
@@ -37,7 +38,8 @@
     "sv": "fokus är en färdighet, inte en gåva. här bygger du upp det steg för steg.\n\nspara det här och testa ett av tipsen den här veckan.\n\n#fokus #koncentration #vanor #neurovetenskap #studytok",
     "sr": "fokus je veština, a ne dar. evo kako da ga gradiš korak po korak.\n\nsačuvaj ovo i probaj jedno od ovoga ove nedelje.\n\n#fokus #koncentracija #navike #neuronauka #studytok",
     "sk": "Sústredenie je zručnosť, nie dar. Takto si ho budeš budovať krok za krokom.\n\nUlož si to a tento týždeň skús jednu z týchto vecí.\n\n#sustredenie #koncentracia #navyky #neurovedy #studytok",
-    "hu": "A fókusz képesség, nem adottság. Így építheted fel lépésről lépésre.\n\nMentsd el, és ezen a héten próbálj ki egyet ezek közül.\n\n#fókusz #koncentráció #szokások #idegtudomány #studytok"
+    "hu": "A fókusz képesség, nem adottság. Így építheted fel lépésről lépésre.\n\nMentsd el, és ezen a héten próbálj ki egyet ezek közül.\n\n#fókusz #koncentráció #szokások #idegtudomány #studytok",
+    "de": "Fokus ist eine Fähigkeit, keine Gabe. So baust du ihn Schritt für Schritt auf.\n\nSpeicher dir das und probier diese Woche eine dieser Methoden aus.\n\n#fokus #konzentration #gewohnheiten #neurowissenschaft #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -156,6 +158,14 @@
           "rendíthetetlen",
           "fókuszt"
         ]
+      },
+      "de": {
+        "lignes": [
+          "Wie du",
+          "einen eisernen",
+          "Fokus",
+          "aufbaust"
+        ]
       }
     },
     {
@@ -231,7 +241,12 @@
       "hu": {
         "titre": "A figyelem áramköre",
         "intro": "A fókusz az elülső cinguláris kéregen múlik, egy olyan agyterületen, amely segít tervezni és követni a feladatokat. Kiszűri a zavaró információt, hogy a fő célnál maradhass.",
-        "suite": "Erősítsd tudatos gyakorlással: szándékosan hagyd figyelmen kívül a digitális megszakításokat. Ez mentális ellenálló képességet épít, így hosszabban maradhatsz egy megterhelő munkánál."
+        "suite": "Erősítsd tudatos gyakorlással: szándékosan hagyd figyelmen kívül a digitális megszakításokat. Ez mentális ellenálló képességet épít, így hosszabb ideig bírod a megterhelő munkát."
+      },
+      "de": {
+        "titre": "Der Aufmerksamkeitskreis",
+        "intro": "Fokus hängt vom anterioren cingulären Kortex ab, einem Hirnareal, das dir beim Planen und Überwachen von Aufgaben hilft. Er filtert ablenkende Informationen heraus, damit du beim Hauptziel bleibst.",
+        "suite": "Stärke ihn durch gezieltes Training: Ignoriere digitale Unterbrechungen bewusst. Das baut mentale Widerstandskraft auf, sodass du länger bei anspruchsvoller Arbeit bleiben kannst."
       }
     },
     {
@@ -283,7 +298,7 @@
       },
       "sv": {
         "titre": "Träna uppmärksamheten stegvis",
-        "intro": "Uppmärksamhet tränas som en muskel, i små steg. Börja med korta block av odelat fokus och förläng dem lite varje vecka.",
+        "intro": "Uppmärksamhet tränas som en muskel, i små steg. Börja med korta block av odelat fokus och gör dem lite längre för varje vecka.",
         "suite": "Börja med femton minuter på en uppgift, med telefonen i ett annat rum. Lägg till fem minuter varje vecka och märk hur länge du klarar dig innan lusten att byta dyker upp."
       },
       "sr": {
@@ -300,6 +315,11 @@
         "titre": "A figyelem fokozatos edzése",
         "intro": "A figyelmet úgy edzed, mint az izmot, apró lépésekben. Kezdj rövid, megosztatlan fókuszblokkokkal, és hétről hétre hosszabbítsd őket egy kicsit.",
         "suite": "Kezdj tizenöt perccel egyetlen feladaton, a telefont hagyd másik szobában. Hetente adj hozzá öt percet, és figyeld meg, meddig bírod, mielőtt megjelenik a késztetés a váltásra."
+      },
+      "de": {
+        "titre": "Aufmerksamkeit schrittweise trainieren",
+        "intro": "Aufmerksamkeit wird wie ein Muskel trainiert, in kleinen Schritten. Beginne mit kurzen Blöcken ungeteilten Fokus und verlängere sie jede Woche ein wenig.",
+        "suite": "Starte mit fünfzehn Minuten an einer Aufgabe, Handy im anderen Zimmer. Füge jede Woche fünf Minuten hinzu und beobachte, wie lange du bleibst, bis der Drang zu wechseln kommt."
       }
     },
     {
@@ -368,6 +388,11 @@
         "titre": "Egy lecke minden este",
         "intro": "Nem mindezt magamtól kutatom ki. Minden este megcsinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
         "suite": "Igazi professzorok írják őket, utána egy kis kvíz jön. Tíz perc fókusz, amire előre örülök."
+      },
+      "de": {
+        "titre": "Eine Lektion pro Nacht",
+        "intro": "Ich recherchiere das alles nicht von Grund auf selbst. Jede Nacht mache ich eine kurze Lektion auf Sophia: Geschichte, Philosophie, Wissenschaft, Geopolitik, Literatur, Wirtschaft.",
+        "suite": "Sie werden von echten Professoren geschrieben, mit einem kleinen Quiz danach. Zehn Minuten Fokus, auf die ich mich freue."
       }
     },
     {
@@ -424,7 +449,7 @@
       },
       "sv": {
         "titre": "Bygga varaktiga vanor",
-        "intro": "Miljöutformning är avgörande för djup koncentration. Att ta bort de utlösare som drar bort din uppmärksamhet minskar ansträngningen som krävs för att hålla dig engagerad.",
+        "intro": "Miljöutformning är avgörande för djup koncentration. Att ta bort de utlösare som drar bort din uppmärksamhet minskar den ansträngning som krävs för att du ska hålla dig engagerad.",
         "suite": "Konsekvens skapar en återkopplingsloop som belönar hjärnan för ihållande ansträngning. Fokus är en färdighet som slipas över tid genom att välja svåra uppgifter framför lätta distraktioner."
       },
       "sr": {
@@ -439,8 +464,13 @@
       },
       "hu": {
         "titre": "Tartós szokások építése",
-        "intro": "A mély koncentrációhoz elengedhetetlen a környezet kialakítása. Ha eltávolítod azokat az ingereket, amelyek elvonják a figyelmedet, kevesebb erőfeszítésbe kerül az elmélyülés.",
-        "suite": "A következetesség visszacsatolási kört hoz létre, amely jutalmazza az agyat a kitartó erőfeszítésért. A fókusz olyan képesség, amelyet idővel az csiszol, hogy a nehéz feladatokat választod a könnyű figyelemelvonások helyett."
+        "intro": "A mély koncentrációhoz elengedhetetlen a környezet kialakítása. Ha eltávolítod azokat az ingereket, amelyek elvonják a figyelmedet, kevesebb erőfeszítés kell az elmélyüléshez.",
+        "suite": "A következetesség visszacsatolási kört hoz létre, amely jutalmazza az agyat a kitartó erőfeszítésért. A fókuszt idővel az csiszolja, hogy a nehéz feladatokat választod a könnyű figyelemelvonások helyett."
+      },
+      "de": {
+        "titre": "Dauerhafte Gewohnheiten aufbauen",
+        "intro": "Die Gestaltung der Umgebung ist entscheidend für tiefe Konzentration. Wenn du die Auslöser entfernst, die deine Aufmerksamkeit abziehen, kostet es weniger Mühe, dranzubleiben.",
+        "suite": "Beständigkeit erzeugt eine Rückkopplung, die das Gehirn für anhaltende Anstrengung belohnt. Fokus ist eine Fähigkeit, die sich verfeinert, wenn du schwere Aufgaben statt leichter Ablenkungen wählst."
       }
     },
     {
@@ -509,6 +539,11 @@
         "titre": "A figyelem védelme",
         "intro": "Minden értesítés meghívás a váltásra. Ha lenémítod azokat, amelyekre nincs szükséged, a figyelem áramköre nem szakad meg naponta több tucatszor.",
         "suite": "Kapcsold ki az értesítési jelvényeket, némítsd a csoportos csevegéseket a munkablokkok alatt, és rögzített időpontokban nézd az üzeneteket."
+      },
+      "de": {
+        "titre": "Aufmerksamkeit schützen",
+        "intro": "Jede Benachrichtigung ist eine Einladung zum Wechseln. Wer die unnötigen stummschaltet, schützt den Aufmerksamkeitskreis davor, dutzende Male am Tag unterbrochen zu werden.",
+        "suite": "Schalte Badges aus, stelle Gruppenchats in Arbeitsblöcken stumm und prüfe Nachrichten zu festen Zeiten."
       }
     },
     {
@@ -536,7 +571,7 @@
       "pt-BR": {
         "titre": "Descansar é Treinar",
         "intro": "A atenção é limitada, e ela se recupera durante o descanso. Uma caminhada curta ou alguns minutos de silêncio entre os blocos deixam o próximo bloco mais forte.",
-        "suite": "Depois de cada bloco de foco, fique cinco minutos longe das telas. O descanso é parte do treino, não uma pausa nele."
+        "suite": "Depois de cada bloco de foco, fique cinco minutos longe das telas. Descansar também é treinar."
       },
       "ro": {
         "titre": "Odihna e antrenament",
@@ -577,6 +612,11 @@
         "titre": "A pihenés is edzés",
         "intro": "A figyelem korlátozott, és pihenés közben áll helyre. Egy rövid séta vagy néhány perc csend a blokkok között erősebbé teszi a következő blokkot.",
         "suite": "Minden fókuszblokk után lépj el öt percre a képernyőktől. A pihenés az edzés része, nem szünet az edzésből."
+      },
+      "de": {
+        "titre": "Pause ist Training",
+        "intro": "Aufmerksamkeit ist begrenzt und erholt sich in Ruhephasen. Ein kurzer Spaziergang oder ein paar stille Minuten zwischen den Blöcken stärken den nächsten Block.",
+        "suite": "Geh nach jedem Fokusblock fünf Minuten weg von Bildschirmen. Erholung gehört zum Training, sie ist keine Pause davon."
       }
     }
   ]

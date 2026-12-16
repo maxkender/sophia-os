@@ -1,0 +1,363 @@
+{
+ "post_id": "7715302566162074888",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 140,
+      "y": 99,
+      "l": 232,
+      "h": 233,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       140,
+       99,
+       232,
+       233
+      ]
+     },
+     {
+      "t": "image",
+      "x": 419,
+      "y": 94,
+      "l": 242,
+      "h": 243,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       419,
+       94,
+       242,
+       243
+      ]
+     },
+     {
+      "t": "image",
+      "x": 707,
+      "y": 99,
+      "l": 233,
+      "h": 234,
+      "source": "sources/7715302566162074888_1.jpg",
+      "boite": [
+       707,
+       99,
+       233,
+       234
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 400,
+      "l": 960,
+      "taille": 56,
+      "texte": "como ficar IRRECONHECÍVEL em 3 meses",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 650,
+      "l": 960,
+      "taille": 30,
+      "texte": "(edição faculdade)",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 270,
+      "y": 740,
+      "l": 540,
+      "h": 580,
+      "source": "sources/os_21b2bb54.jpg"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "aprenda a se posicionar",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "faça perguntas na aula, fale com os professores quando travar e pare de fingir que entendeu só para não parecer burro. se precisar de ajuda, peça. se discordar, explique por quê. parecer burro é muito melhor do que ser.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 962,
+      "l": 550,
+      "h": 344,
+      "source": "sources/7715302566162074888_2.jpg",
+      "boite": [
+       484,
+       962,
+       550,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "mexa o corpo com constância",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "musculação algumas vezes por semana, um esporte ou mais caminhada entre as aulas. escolha algo que você consiga manter mesmo quando a faculdade apertar. três meses de constância fazem mais por você do que uma semana intensa seguida de dois meses fugindo do exercício.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_3.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "coloque o sono em ordem",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "você não precisa virar uma pessoa das 5 da manhã. só pare de acrescentar mais 30 minutos depois do horário em que disse que ia dormir. acorde mais ou menos no mesmo horário e não sacrifique uma noite inteira por algo que dava para começar antes. você vai sentir primeiro no humor, no foco e na energia.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_4.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "pare de dizer sim pra tudo",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "você não precisa ir a toda festa, entrar em todo trabalho em grupo ou aceitar todo convite só porque alguém chamou. escolha o que quer fazer e proteja o tempo que precisa para a faculdade, o sono e você. ser sociável é bom. estar sempre indisponível pra você mesmo, não.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 874,
+      "l": 550,
+      "h": 432,
+      "source": "sources/7715302566162074888_5.jpg",
+      "boite": [
+       484,
+       874,
+       550,
+       432
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 230,
+      "l": 920,
+      "taille": 56,
+      "texte": "vire um rosto conhecido em algum lugar",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 470,
+      "l": 970,
+      "taille": 33,
+      "texte": "vá às mesmas reuniões de um grupo, aos eventos do campus ou estude sempre num espaço compartilhado. você não precisa ser a pessoa mais interessante de cada sala. só apareça vezes suficientes para começarem a te reconhecer. a familiaridade deixa puxar conversa bem menos constrangedor.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 484,
+      "y": 963,
+      "l": 550,
+      "h": 343,
+      "source": "sources/7715302566162074888_6.jpg",
+      "boite": [
+       484,
+       963,
+       550,
+       343
+      ]
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 80,
+      "y": 150,
+      "l": 920,
+      "taille": 56,
+      "texte": "aprenda além da grade",
+      "align": "centre",
+      "interligne": 1.15
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 400,
+      "l": 520,
+      "taille": 31,
+      "texte": "você provavelmente tem uma lista de coisas que te deixam curioso, mas nunca tem tempo: arte, história, como o universo começou.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 591,
+      "l": 520,
+      "taille": 31,
+      "texte": "eu faço uma lição de 5 minutos por dia no [[app Sophia]] entre as aulas. hoje: por que o renascimento começou na itália.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 782,
+      "l": 520,
+      "taille": 31,
+      "texte": "três meses assim e você vai ter algo a dizer em qualquer conversa.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 610,
+      "y": 400,
+      "l": 420,
+      "h": 506,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 630,
+      "y": 960,
+      "l": 380,
+      "h": 153,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -15,7 +15,8 @@
   "ro": "Cum obții controlul corpului",
   "pt-BR": "Como ter domínio do corpo",
   "tr": "Vücut hakimiyeti nasıl kazanılır",
-  "sk": "Ako získať kontrolu nad telom"
+  "sk": "Ako získať kontrolu nad telom",
+  "fr": "Comment maîtriser son corps"
  },
  "legendes": {
   "en": "Tension, balance, flexibility, tendons: save this for your next session 🤸 #calisthenics #handstand #mobility #flexibility #bodyweight",
@@ -25,7 +26,8 @@
   "ro": "Tensiune, echilibru, flexibilitate, tendoane: salvează-l pentru următorul antrenament 🤸 #calistenie #standinmaini #mobilitate #flexibilitate #antrenament",
   "pt-BR": "Tensão, equilíbrio, flexibilidade, tendões: salva pro próximo treino 🤸 #calistenia #paradademao #mobilidade #flexibilidade #pesocorporal",
   "tr": "Gerginlik, denge, esneklik, tendonlar: sonraki antrenman için kaydet 🤸 #kalistenik #amuda #mobilite #esneklik #vucutagirligi",
-  "sk": "Napätie, rovnováha, flexibilita, šľachy: ulož si to na ďalší tréning 🤸 #kalistenika #stojnarukach #mobilita #flexibilita #vlastnavaha"
+  "sk": "Napätie, rovnováha, flexibilita, šľachy: ulož si to na ďalší tréning 🤸 #kalistenika #stojnarukach #mobilita #flexibilita #vlastnavaha",
+  "fr": "Gainage, équilibre, souplesse, tendons : garde ça pour ta prochaine séance 🤸 #calisthenics #equilibre #mobilite #souplesse #poidsducorps"
  },
  "musique": {
   "titre": "som original - Gym Infinity",
@@ -157,6 +159,10 @@
    "sk": {
     "t1": "Ako získať",
     "t2": "kontrolu nad telom"
+   },
+   "fr": {
+    "t1": "Comment maîtriser",
+    "t2": "son corps"
    }
   },
   {
@@ -457,6 +463,17 @@
     "s3": "3×10–30 s",
     "n4": "Plank",
     "s4": "3×30–60 s"
+   },
+   "fr": {
+    "t": "Gainage du corps",
+    "n1": "Hollow body",
+    "s1": "3×20–40 s",
+    "n2": "Arch body",
+    "s2": "3×20–40 s",
+    "n3": "L-sit",
+    "s3": "3×10–30 s",
+    "n4": "Planche",
+    "s4": "3×30–60 s"
    }
   },
   {
@@ -756,6 +773,17 @@
     "n3": "Pištoľový drep",
     "s3": "3×5–8 opak. / noha",
     "n4": "Stoj na rukách",
+    "s4": "3×20–60 s"
+   },
+   "fr": {
+    "t": "L'équilibre",
+    "n1": "Charnière sur une jambe",
+    "s1": "3×10–15 s / jambe",
+    "n2": "Corbeau",
+    "s2": "3×15–30 s",
+    "n3": "Squat pistol",
+    "s3": "3×5–8 rép. / jambe",
+    "n4": "Équilibre sur les mains",
     "s4": "3×20–60 s"
    }
   },
@@ -1164,6 +1192,34 @@
      "voir_tout": "Všetko",
      "calcium": "Vápnik"
     }
+   },
+   "fr": {
+    "t1": "SUIS",
+    "t2": "TES REPAS",
+    "nom": "CALYRA",
+    "avec": "AVEC L'APPLI CALYRA",
+    "i1": "PHOTOGRAPHIE\nTON ASSIETTE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "JOURNAL\nDES REPAS",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Tout voir",
+     "calcium": "Calcium"
+    }
    }
   },
   {
@@ -1474,6 +1530,17 @@
     "n3": "Kobra strečing",
     "s3": "3×30–60 s",
     "n4": "Strečing zadných stehien",
+    "s4": "3×30–60 s"
+   },
+   "fr": {
+    "t": "Souplesse",
+    "n1": "Étirement des fléchisseurs",
+    "s1": "3×30–60 s / côté",
+    "n2": "Étirement en écart",
+    "s2": "3×30–60 s",
+    "n3": "Étirement du cobra",
+    "s3": "3×30–60 s",
+    "n4": "Étirement des ischios",
     "s4": "3×30–60 s"
    }
   },
@@ -1806,6 +1873,18 @@
     "n4": "Výdrž na špičkách",
     "s4": "3×20–40 s",
     "u": "Izometrické výdrže pre tvoje šľachy"
+   },
+   "fr": {
+    "t": "Tendons",
+    "n1": "Chaise contre le mur",
+    "s1": "3×30–60 s",
+    "n2": "Gainage tenu",
+    "s2": "3×30–60 s",
+    "n3": "Squat profond tenu",
+    "s3": "3×30–60 s",
+    "n4": "Montée sur pointes tenue",
+    "s4": "3×20–40 s",
+    "u": "Des exercices isométriques pour tes tendons"
    }
   }
  ]

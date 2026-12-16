@@ -1,0 +1,611 @@
+{
+ "id": "as-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7640688429990169887",
+  "vues": 24000,
+  "publie_le": "2026-05-17",
+  "accroche": "5 YouTube videos for beginner polymaths"
+ },
+ "titre": {
+  "en": "5 videos for beginner polymaths",
+  "hu": "5 videó kezdő polihisztoroknak",
+  "sr": "5 videa za polimate početnike",
+  "it": "5 video per aspiranti polimati",
+  "pt-BR": "5 vídeos para polímatas iniciantes",
+  "el": "5 βίντεο για αρχάριους πολυμαθείς",
+  "ro": "5 videoclipuri pentru polimați începători"
+ },
+ "legendes": {
+  "en": "#polymath #curiosity #darkacademia #learnontiktok #selfimprovement",
+  "hu": "#polihisztor #kíváncsiság #darkacademia #tanulás #önfejlesztés",
+  "sr": "#polimata #radoznalost #darkacademia #učenje #samorazvoj",
+  "it": "#polimata #curiosità #darkacademia #imparare #crescitapersonale",
+  "pt-BR": "#polímata #curiosidade #darkacademia #aprender #autodesenvolvimento",
+  "el": "#πολυμάθεια #περιέργεια #darkacademia #μάθηση #αυτοβελτίωση",
+  "ro": "#polimat #curiozitate #darkacademia #invatare #dezvoltarepersonala"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7635653450499394334"
+ },
+ "notes": "Remake de « 5 YouTube videos for beginner polymaths » (24 k vues), 5 slides sur sa photo de bibliothèque : sa boîte de titre blanche TikTok (serif gras : Gelasio Bold à chiffres alignés, 57,3 px, en grec Noto Serif Display ExtraBold) refaite à sa place ; « YouTube » retiré du titre (autre appli refusée). Ses captures YouTube (autre appli, logos) sont remplacées à leur place exacte par des cartes sombres de sa couleur (rgb 15,15,15), SANS capture ni logo : une vignette en serif gras (le texte de sa miniature) puis le titre de la vidéo (gardé en anglais, comme un titre d’œuvre) et une ligne d’infos traduite. Ses 4 choix gardés : How to Become a Polymath (The Smart Way), Learning how to learn de Barbara Oakley (TEDx), la chaîne 3Blue1Brown (« the whole channel »), The Nature of Genius (Yale). La slide d’appli s’ajoute en 4e, au même format de carte, sur la photo de bibliothèque de la slide 6 de « 5 words to make you seem more intelligent than you are » (son texte déjà retiré par as-011), SANS LOGO.",
+ "images": {
+  "images/source/7640688429990169887/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7640688429990169887",
+   "slide": 1
+  },
+  "images/source/7640688429990169887/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7640688429990169887",
+   "slide": 2
+  },
+  "images/source/7640688429990169887/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7640688429990169887",
+   "slide": 3
+  },
+  "images/source/7640688429990169887/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7640688429990169887",
+   "slide": 4
+  },
+  "images/source/7640688429990169887/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7640688429990169887",
+   "slide": 5
+  },
+  "images/source/7594327438096616734/6.jpg": {
+   "source": "sa slide (photo de bibliothèque de son post « 5 words to make you seem more intelligent than you are », 17 k vues ; son texte retiré par npm run fond pour as-011)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7594327438096616734",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7640688429990169887/1.jpg",
+   "efface": [
+    [
+     200,
+     587,
+     688,
+     173
+    ]
+   ],
+   "cartes": [
+    {
+     "x": 200,
+     "y": 587,
+     "l": 688,
+     "h": 173,
+     "couleur": "rgb(255,255,255)",
+     "rayon": 14
+    }
+   ],
+   "bloc": {
+    "x": 215,
+    "y": 608,
+    "largeur": 658,
+    "taille": 57.3,
+    "tailleTitre": 57.3,
+    "pas": 1.38,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(0,0,0)",
+    "couleurTitre": "rgb(0,0,0)",
+    "motSeul": true,
+    "ajuste": true,
+    "limite": 755,
+    "police": "classique",
+    "align": "centre",
+    "bas": 759
+   },
+   "en": "5 videos for\nbeginner polymaths",
+   "hu": "5 videó kezdő\npolihisztoroknak",
+   "sr": "5 videa za\npolimate početnike",
+   "it": "5 video per\naspiranti polimati",
+   "pt-BR": "5 vídeos para\npolímatas iniciantes",
+   "el": "5 βίντεο για\nαρχάριους πολυμαθείς",
+   "ro": "5 videoclipuri pentru\npolimați începători"
+  },
+  {
+   "image": "images/source/7640688429990169887/2.jpg",
+   "efface": [
+    [
+     207,
+     576,
+     667,
+     194
+    ]
+   ],
+   "cartes": [
+    {
+     "x": 207,
+     "y": 576,
+     "l": 667,
+     "h": 194,
+     "couleur": "rgb(15,15,15)",
+     "rayon": 10
+    },
+    {
+     "x": 227,
+     "y": 596,
+     "l": 300,
+     "h": 154,
+     "couleur": "rgb(38,38,38)",
+     "rayon": 10
+    }
+   ],
+   "bloc": {
+    "x": 247,
+    "y": 596,
+    "largeur": 260,
+    "taille": 34,
+    "tailleTitre": 34,
+    "pas": 1.2,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "centre",
+    "couleur": "rgb(245,245,245)",
+    "couleurTitre": "rgb(245,245,245)",
+    "motSeul": true,
+    "ajuste": true,
+    "limite": 1340,
+    "bas": 750,
+    "align": "centre",
+    "police": "classique"
+   },
+   "blocs": [
+    {
+     "x": 548,
+     "y": 606,
+     "largeur": 306,
+     "taille": 27,
+     "tailleTitre": 27,
+     "pas": 1.25,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(241,241,241)",
+     "couleurTitre": "rgb(241,241,241)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier",
+     "moyen": true
+    },
+    {
+     "x": 548,
+     "y": 725,
+     "largeur": 306,
+     "taille": 23,
+     "tailleTitre": 23,
+     "pas": 1.3,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(170,170,170)",
+     "couleurTitre": "rgb(170,170,170)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier"
+    }
+   ],
+   "en": "a guide to\nmaster many skills\n===\nHow to Become a Polymath (The Smart Way)\n===\na 6-minute guide",
+   "hu": "útmutató sok\nkészség elsajátításához\n===\nHow to Become a Polymath (The Smart Way)\n===\n6 perces útmutató",
+   "sr": "vodič za\nsavladavanje\nmnogo veština\n===\nHow to Become a Polymath (The Smart Way)\n===\nvodič od 6 minuta",
+   "it": "una guida per\npadroneggiare\nmolte abilità\n===\nHow to Become a Polymath (The Smart Way)\n===\nuna guida di 6 minuti",
+   "pt-BR": "um guia para\ndominar muitas\nhabilidades\n===\nHow to Become a Polymath (The Smart Way)\n===\num guia de 6 minutos",
+   "el": "οδηγός για\nπολλές\nδεξιότητες\n===\nHow to Become a Polymath (The Smart Way)\n===\nοδηγός 6 λεπτών",
+   "ro": "un ghid ca să\nstăpânești multe\nabilități\n===\nHow to Become a Polymath (The Smart Way)\n===\nun ghid de 6 minute"
+  },
+  {
+   "image": "images/source/7640688429990169887/3.jpg",
+   "efface": [
+    [
+     207,
+     405,
+     667,
+     535
+    ]
+   ],
+   "cartes": [
+    {
+     "x": 207,
+     "y": 405,
+     "l": 667,
+     "h": 535,
+     "couleur": "rgb(15,15,15)",
+     "rayon": 10
+    },
+    {
+     "x": 207,
+     "y": 405,
+     "l": 667,
+     "h": 402,
+     "couleur": "rgb(38,38,38)",
+     "rayon": 10
+    }
+   ],
+   "bloc": {
+    "x": 227,
+    "y": 405,
+    "largeur": 627,
+    "taille": 64,
+    "tailleTitre": 64,
+    "pas": 1.2,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "centre",
+    "couleur": "rgb(245,245,245)",
+    "couleurTitre": "rgb(245,245,245)",
+    "motSeul": true,
+    "ajuste": true,
+    "limite": 1340,
+    "bas": 807,
+    "align": "centre",
+    "police": "classique"
+   },
+   "blocs": [
+    {
+     "x": 232,
+     "y": 836,
+     "largeur": 620,
+     "taille": 32,
+     "tailleTitre": 32,
+     "pas": 1.25,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(241,241,241)",
+     "couleurTitre": "rgb(241,241,241)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier",
+     "moyen": true
+    },
+    {
+     "x": 232,
+     "y": 915,
+     "largeur": 620,
+     "taille": 26,
+     "tailleTitre": 26,
+     "pas": 1.3,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(170,170,170)",
+     "couleurTitre": "rgb(170,170,170)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier"
+    }
+   ],
+   "en": "Learning\nhow to learn\n===\nLearning how to learn | Barbara Oakley\n===\na TEDx talk · 18 minutes",
+   "hu": "Tanulj meg\ntanulni\n===\nLearning how to learn | Barbara Oakley\n===\nTEDx-előadás · 18 perc",
+   "sr": "Nauči\nkako da učiš\n===\nLearning how to learn | Barbara Oakley\n===\nTEDx predavanje · 18 minuta",
+   "it": "Imparare\na imparare\n===\nLearning how to learn | Barbara Oakley\n===\nun talk TEDx · 18 minuti",
+   "pt-BR": "Aprender\na aprender\n===\nLearning how to learn | Barbara Oakley\n===\numa palestra TEDx · 18 minutos",
+   "el": "Μάθε\nνα μαθαίνεις\n===\nLearning how to learn | Barbara Oakley\n===\nομιλία TEDx · 18 λεπτά",
+   "ro": "Să înveți\ncum să înveți\n===\nLearning how to learn | Barbara Oakley\n===\no conferință TEDx · 18 minute"
+  },
+  {
+   "image": "images/source/7594327438096616734/6.jpg",
+   "fond": "images/fond/7594327438096616734/6.jpg",
+   "efface": [],
+   "cartes": [
+    {
+     "x": 207,
+     "y": 480,
+     "l": 667,
+     "h": 445,
+     "couleur": "rgb(15,15,15)",
+     "rayon": 10
+    },
+    {
+     "x": 227,
+     "y": 500,
+     "l": 627,
+     "h": 220,
+     "couleur": "rgb(38,38,38)",
+     "rayon": 10
+    }
+   ],
+   "bloc": {
+    "x": 247,
+    "y": 500,
+    "largeur": 587,
+    "taille": 58,
+    "tailleTitre": 58,
+    "pas": 1.2,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "centre",
+    "couleur": "rgb(245,245,245)",
+    "couleurTitre": "rgb(245,245,245)",
+    "motSeul": true,
+    "ajuste": true,
+    "limite": 1340,
+    "bas": 720,
+    "align": "centre",
+    "police": "classique"
+   },
+   "blocs": [
+    {
+     "x": 232,
+     "y": 750,
+     "largeur": 620,
+     "taille": 34,
+     "tailleTitre": 34,
+     "pas": 1.25,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(241,241,241)",
+     "couleurTitre": "rgb(241,241,241)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier",
+     "moyen": true
+    },
+    {
+     "x": 232,
+     "y": 805,
+     "largeur": 620,
+     "taille": 26,
+     "tailleTitre": 26,
+     "pas": 1.3,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(170,170,170)",
+     "couleurTitre": "rgb(170,170,170)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier"
+    }
+   ],
+   "app": true,
+   "artura": {
+    "en": "One masterpiece\na day\n===\nBetween videos\n===\nI use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "Napi egy\nremekmű\n===\nA videók között\n===\nÉn az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "Jedno remek-delo\ndnevno\n===\nIzmeđu videa\n===\nJa koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "Un capolavoro\nal giorno\n===\nTra un video e l’altro\n===\nIo uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "Uma obra-prima\npor dia\n===\nEntre um vídeo e outro\n===\nEu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "Ένα αριστούργημα\nτην ημέρα\n===\nΑνάμεσα στα βίντεο\n===\nΧρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "O capodoperă\npe zi\n===\nÎntre videoclipuri\n===\nEu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "Ten minutes\na day\n===\nBetween videos\n===\nI use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "Napi\ntíz perc\n===\nA videók között\n===\nÉn a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "Deset minuta\ndnevno\n===\nIzmeđu videa\n===\nJa koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "Dieci minuti\nal giorno\n===\nTra un video e l’altro\n===\nIo uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "Dez minutos\npor dia\n===\nEntre um vídeo e outro\n===\nEu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "Δέκα λεπτά\nτην ημέρα\n===\nΑνάμεσα στα βίντεο\n===\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "Zece minute\npe zi\n===\nÎntre videoclipuri\n===\nEu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7640688429990169887/4.jpg",
+   "efface": [
+    [
+     330,
+     328,
+     420,
+     77
+    ],
+    [
+     207,
+     475,
+     667,
+     397
+    ]
+   ],
+   "cartes": [
+    {
+     "x": 330,
+     "y": 328,
+     "l": 420,
+     "h": 77,
+     "couleur": "rgb(135,141,141)",
+     "rayon": 18
+    },
+    {
+     "x": 207,
+     "y": 475,
+     "l": 667,
+     "h": 397,
+     "couleur": "rgb(15,15,15)",
+     "rayon": 10
+    },
+    {
+     "x": 227,
+     "y": 490,
+     "l": 627,
+     "h": 180,
+     "couleur": "rgb(38,38,38)",
+     "rayon": 10
+    }
+   ],
+   "bloc": {
+    "x": 340,
+    "y": 346,
+    "largeur": 400,
+    "taille": 38,
+    "tailleTitre": 38,
+    "pas": 1.25,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(241,241,241)",
+    "couleurTitre": "rgb(241,241,241)",
+    "motSeul": true,
+    "ajuste": true,
+    "limite": 1340,
+    "police": "papier",
+    "moyen": true,
+    "align": "centre"
+   },
+   "blocs": [
+    {
+     "x": 247,
+     "y": 490,
+     "largeur": 587,
+     "taille": 52,
+     "tailleTitre": 52,
+     "pas": 1.2,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "centre",
+     "couleur": "rgb(245,245,245)",
+     "couleurTitre": "rgb(245,245,245)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "bas": 670,
+     "align": "centre",
+     "police": "classique"
+    },
+    {
+     "x": 232,
+     "y": 700,
+     "largeur": 620,
+     "taille": 40,
+     "tailleTitre": 40,
+     "pas": 1.25,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(241,241,241)",
+     "couleurTitre": "rgb(241,241,241)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier",
+     "moyen": true
+    },
+    {
+     "x": 232,
+     "y": 760,
+     "largeur": 620,
+     "taille": 26,
+     "tailleTitre": 26,
+     "pas": 1.3,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(170,170,170)",
+     "couleurTitre": "rgb(170,170,170)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier"
+    }
+   ],
+   "en": "the whole channel\n===\nAnimated Math\n===\n3Blue1Brown\n===\nGrant Sanderson’s videos on math and nearby fields like physics and computer science",
+   "hu": "az egész csatorna\n===\nAnimált matek\n===\n3Blue1Brown\n===\nGrant Sanderson videói a matekról és a rokon területekről, mint a fizika és az informatika",
+   "sr": "ceo kanal\n===\nAnimirana matematika\n===\n3Blue1Brown\n===\nvidei Granta Sandersona o matematici i srodnim oblastima kao što su fizika i računarstvo",
+   "it": "tutto il canale\n===\nMatematica animata\n===\n3Blue1Brown\n===\ni video di Grant Sanderson sulla matematica e su campi vicini come la fisica e l’informatica",
+   "pt-BR": "o canal inteiro\n===\nMatemática animada\n===\n3Blue1Brown\n===\nos vídeos de Grant Sanderson sobre matemática e áreas vizinhas como física e computação",
+   "el": "όλο το κανάλι\n===\nΜαθηματικά σε κίνηση\n===\n3Blue1Brown\n===\nτα βίντεο του Grant Sanderson για τα μαθηματικά και γειτονικά πεδία όπως η φυσική και η πληροφορική",
+   "ro": "tot canalul\n===\nMatematică animată\n===\n3Blue1Brown\n===\nvideoclipurile lui Grant Sanderson despre matematică și domenii vecine precum fizica și informatica"
+  },
+  {
+   "image": "images/source/7640688429990169887/5.jpg",
+   "efface": [
+    [
+     207,
+     388,
+     667,
+     574
+    ]
+   ],
+   "cartes": [
+    {
+     "x": 207,
+     "y": 388,
+     "l": 667,
+     "h": 574,
+     "couleur": "rgb(15,15,15)",
+     "rayon": 10
+    },
+    {
+     "x": 227,
+     "y": 408,
+     "l": 627,
+     "h": 370,
+     "couleur": "rgb(38,38,38)",
+     "rayon": 10
+    }
+   ],
+   "bloc": {
+    "x": 247,
+    "y": 408,
+    "largeur": 587,
+    "taille": 64,
+    "tailleTitre": 64,
+    "pas": 1.2,
+    "pasTitre": 1.25,
+    "para": 0,
+    "ancre": "centre",
+    "couleur": "rgb(245,245,245)",
+    "couleurTitre": "rgb(245,245,245)",
+    "motSeul": true,
+    "ajuste": true,
+    "limite": 1340,
+    "bas": 778,
+    "align": "centre",
+    "police": "classique"
+   },
+   "blocs": [
+    {
+     "x": 232,
+     "y": 805,
+     "largeur": 620,
+     "taille": 34,
+     "tailleTitre": 34,
+     "pas": 1.25,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(241,241,241)",
+     "couleurTitre": "rgb(241,241,241)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier",
+     "moyen": true
+    },
+    {
+     "x": 232,
+     "y": 868,
+     "largeur": 620,
+     "taille": 26,
+     "tailleTitre": 26,
+     "pas": 1.3,
+     "pasTitre": 1.25,
+     "para": 0,
+     "ancre": "haut",
+     "couleur": "rgb(170,170,170)",
+     "couleurTitre": "rgb(170,170,170)",
+     "motSeul": true,
+     "ajuste": true,
+     "limite": 1340,
+     "police": "papier"
+    }
+   ],
+   "en": "The Nature\nof Genius\n===\nThe Nature of Genius\n===\nYale lecture series · 43 videos",
+   "hu": "A zsenialitás\ntermészete\n===\nThe Nature of Genius\n===\nYale-előadássorozat · 43 videó",
+   "sr": "Priroda\ngenijalnosti\n===\nThe Nature of Genius\n===\nserija predavanja sa Jejla · 43 videa",
+   "it": "La natura\ndel genio\n===\nThe Nature of Genius\n===\nserie di lezioni di Yale · 43 video",
+   "pt-BR": "A natureza\ndo gênio\n===\nThe Nature of Genius\n===\nsérie de aulas de Yale · 43 vídeos",
+   "el": "Η φύση\nτης ιδιοφυΐας\n===\nThe Nature of Genius\n===\nσειρά διαλέξεων του Yale · 43 βίντεο",
+   "ro": "Natura\ngeniului\n===\nThe Nature of Genius\n===\nserie de cursuri de la Yale · 43 de videoclipuri"
+  }
+ ]
+}

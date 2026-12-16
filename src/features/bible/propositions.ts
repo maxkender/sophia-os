@@ -290,10 +290,6 @@ export function rangerParLabel(
     || a.nom.localeCompare(b.nom));
 }
 
-/**
- * 11/12 : refuser en un clic. Les raisons qui reviennent, en phrases entières : l'agent éclaireur les relit
- * (`raison_refus`) et en fait des règles. « Autre raison… » reste possible, en texte libre.
- */
 /** La ligne de chiffres d'une carte : slideshows, médiane, pic, posts à 100 k ou plus, abonnés. */
 export function ligneChiffres(p: Proposition): string {
   const c = p.chiffres;
@@ -306,6 +302,10 @@ export function ligneChiffres(p: Proposition): string {
   ].filter(Boolean).join(" · ");
 }
 
+/**
+ * 11/12 : refuser en un clic. Les raisons qui reviennent, en phrases entières : l'agent éclaireur les relit
+ * (`raison_refus`) et en fait des règles. « Autre raison… » reste possible, en texte libre.
+ */
 export const RAISONS_REFUS: readonly { libelle: string; raison: string }[] = [
   { libelle: "Ne colle pas à l'app", raison: "Ne colle pas à l'app du label : ses sujets ou son public ne mènent pas vers l'app." },
   { libelle: "Trop proche d'un compte qu'on a", raison: "Trop proche d'une source ou d'un compte qu'on a déjà : il n'apporte rien de nouveau." },

@@ -278,6 +278,37 @@ describe("onglet « Propositions » : « Une par une » (15/12)", () => {
     expect(ouverte()).toBe("alpha");
   });
 
+  it("15/12 : on choisit le label à trier ; un label fini propose le suivant", () => {
+    const L = (id: string, handle: string, labelId: string | null, labelNom: string | null, score: number) =>
+      proposition({ id, handle, score, sorte: labelId ? "label" : "concept", labelId, labelNom });
+    const ps = [
+      L("1", "fit.un", "L1", "dailyfit_calyra", 90),
+      L("2", "fit.deux", "L1", "dailyfit_calyra", 80),
+      L("3", "radiant.un", "L2", "radiant_calyra", 95),
+      L("4", "concept.un", null, null, 99),
+    ];
+    rendre(ps);
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    const choix = screen.getByRole("combobox", { name: "Label à trier" });
+    expect([...choix.querySelectorAll("option")].map((o) => o.textContent)).toEqual([
+      "Tous les labels (4)", "dailyfit_calyra · Sophia (2)", "radiant_calyra · Sophia (1)", "Concepts nouveaux (1)",
+    ]);
+    expect(ouverte()).toBe("fit.un");
+
+    fireEvent.change(choix, { target: { value: "L2" } });
+    expect(ouverte()).toBe("radiant.un");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("1 carte à voir");
+    // Le filtre de la page suit.
+    expect(screen.getByRole("combobox", { name: "Filtrer par label" })).toHaveValue("L2");
+
+    fireEvent.keyDown(window, { key: "4" });
+    expect(actions.onDecider).toHaveBeenCalledWith(ps[2], "refuse", RAISONS_REFUS[3].raison);
+    expect(screen.getByTestId("une-par-une")).toHaveTextContent("Toutes les cartes de ce label sont vues : 1 décidée ici.");
+    fireEvent.click(screen.getByRole("button", { name: "Label suivant : dailyfit_calyra (2)" }));
+    expect(screen.getByRole("combobox", { name: "Label à trier" })).toHaveValue("L1");
+    expect(ouverte()).toBe("fit.un");
+  });
+
   it("le clavier ne décide rien quand une fenêtre est ouverte (choix du label) ou qu'on écrit dans un champ", () => {
     rendre(cartes.slice(0, 1));
     fireEvent.click(screen.getByRole("button", { name: "Une par une" }));

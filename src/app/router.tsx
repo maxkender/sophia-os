@@ -100,6 +100,7 @@ import { PosterLierSlackPage } from "@/pages/poster/PosterLierSlackPage";
 import { PosterParrainerPage } from "@/pages/poster/PosterParrainerPage";
 import { PosterPaiementsPage } from "@/pages/poster/PosterPaiementsPage";
 import { PosterRetoursPage } from "@/pages/poster/PosterRetoursPage";
+import { PosterGigsPage } from "@/pages/poster/PosterGigsPage";
 import { PosterPostPage } from "@/pages/poster/PosterPostPage";
 import { PosterRelecturePage } from "@/pages/poster/PosterRelecturePage";
 import { NotFoundPage } from "@/pages/NotFoundPage";
@@ -258,6 +259,8 @@ export function AppRouter() {
             <Route path="/createur/parrainage" element={<PosterParrainerPage />} />
             <Route path="/createur/paiements" element={<PosterPaiementsPage />} />
             <Route path="/createur/retours" element={<PosterRetoursPage />} />
+            {/* 15/12 (1108, 1110, 1111) : questionnaire créateur et gigs vidéo. */}
+            <Route path="/createur/gigs" element={<PosterGigsPage />} />
             <Route path="/createur/relecture" element={<PosterRelecturePage />} />
             <Route path="/createur/contrat-papier" element={<Navigate to="/calendrier" replace />} />
             {/* Prompt 21, D3 : les anciennes pages Guide et FAQ renvoient vers le guide Notion. */}

@@ -16,7 +16,18 @@
   "pt-BR": "5 fatos da ciência que bugam seu cérebro",
   "sv": "5 vetenskapliga fakta som får hjärnan att krascha",
   "tr": "beynini yakacak 5 bilim gerçeği",
-  "sr": "5 naučnih činjenica koje ti stvarno lome mozak"
+  "sr": "5 naučnih činjenica koje ti stvarno lome mozak",
+  "bg": "5 научни факта, които наистина чупят мозъка",
+  "cs": "5 vědeckých faktů, ze kterých ti exploduje mozek",
+  "el": "5 επιστημονικά γεγονότα που σου σπάνε το μυαλό",
+  "es-419": "5 datos científicos que te rompen el cerebro",
+  "fi": "5 tiedefaktaa, jotka oikeasti rikkovat aivot",
+  "fr": "5 faits scientifiques qui cassent le cerveau",
+  "hr": "5 znanstvenih činjenica koje ti lome mozak",
+  "lt": "5 mokslo faktai, kurie tikrai sulaužo smegenis",
+  "lv": "5 zinātnes fakti, kas tiešām salauž smadzenes",
+  "pl": "5 faktów naukowych, które łamią mózg",
+  "sk": "5 vedeckých faktov, z ktorých ti exploduje mozog"
  },
  "legendes": {
   "en": "#science #physics #math #smarttok",
@@ -27,7 +38,18 @@
   "pt-BR": "#ciência #física #matemática #curiosidades",
   "sv": "#vetenskap #fysik #matte #kunskap",
   "tr": "#bilim #fizik #matematik #bilgi",
-  "sr": "#nauka #fizika #matematika #zanimljivosti"
+  "sr": "#nauka #fizika #matematika #zanimljivosti",
+  "bg": "#наука #физика #математика #знание",
+  "cs": "#věda #fyzika #matematika #nika",
+  "el": "#επιστήμη #φυσική #μαθηματικά #γνώση",
+  "es-419": "#ciencia #física #matemáticas #nicho",
+  "fi": "#tiede #fysiikka #matematiikka #niche",
+  "fr": "#science #physique #maths #niche",
+  "hr": "#znanost #fizika #matematika #niša",
+  "lt": "#mokslas #fizika #matematika #niša",
+  "lv": "#zinātne #fizika #matemātika #niša",
+  "pl": "#nauka #fizyka #matematyka #nisza",
+  "sk": "#veda #fyzika #matematika #nika"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -81,6 +103,61 @@
     "titre": "5 naučnih činjenica koje ti stvarno lome mozak",
     "image": "images/cerveau-38.jpg",
     "legende": "(proveri ih)"
+   },
+   "bg": {
+    "titre": "5 научни факта, които наистина чупят мозъка",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(провери ги)"
+   },
+   "cs": {
+    "titre": "5 vědeckých faktů, ze kterých ti exploduje mozek",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(ověř si je)"
+   },
+   "el": {
+    "titre": "5 επιστημονικά γεγονότα που σου σπάνε το μυαλό",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(ψάξ' τα)"
+   },
+   "es-419": {
+    "titre": "5 datos científicos que te rompen el cerebro",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(búscalos)"
+   },
+   "fi": {
+    "titre": "5 tiedefaktaa, jotka oikeasti rikkovat aivot",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(tarkista ne)"
+   },
+   "fr": {
+    "titre": "5 faits scientifiques qui cassent le cerveau",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(vérifie-les)"
+   },
+   "hr": {
+    "titre": "5 znanstvenih činjenica koje ti lome mozak",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(provjeri ih)"
+   },
+   "lt": {
+    "titre": "5 mokslo faktai, kurie tikrai sulaužo smegenis",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(pasitikrink)"
+   },
+   "lv": {
+    "titre": "5 zinātnes fakti, kas tiešām salauž smadzenes",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(pārbaudi tos)"
+   },
+   "pl": {
+    "titre": "5 faktów naukowych, które łamią mózg",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(sprawdź je)"
+   },
+   "sk": {
+    "titre": "5 vedeckých faktov, z ktorých ti exploduje mozog",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(over si ich)"
    }
   },
   {
@@ -138,6 +215,72 @@
     "difficulte": "26/50",
     "texte": "postoji više mogućih partija šaha nego atoma u vidljivom svemiru. klod šenon je procenio jedinicu sa 120 nula, naspram otprilike jedinice sa 80 nula za atome",
     "image": "images/echecs-nuit.jpg"
+   },
+   "bg": {
+    "titre": "Повече шахматни партии от атоми",
+    "difficulte": "26/50",
+    "texte": "възможните шахматни партии са повече от атомите в наблюдаемата вселена. клод шанън ги оценява на 1 със 120 нули, срещу около 1 с 80 нули за атомите",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "cs": {
+    "titre": "Víc šachových partií než atomů",
+    "difficulte": "26/50",
+    "texte": "možných šachových partií je víc než atomů v pozorovatelném vesmíru. claude shannon je odhadl na 1 a 120 nul, atomů je zhruba 1 a 80 nul",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "el": {
+    "titre": "Περισσότερες παρτίδες σκάκι από άτομα",
+    "difficulte": "26/50",
+    "texte": "οι πιθανές παρτίδες σκάκι είναι περισσότερες από τα άτομα του παρατηρήσιμου σύμπαντος. ο κλοντ σάνον τις υπολόγισε σε 1 με 120 μηδενικά, ενώ τα άτομα είναι περίπου 1 με 80",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "es-419": {
+    "titre": "Más partidas de ajedrez que átomos",
+    "difficulte": "26/50",
+    "texte": "hay más partidas de ajedrez posibles que átomos en el universo observable. claude shannon las estimó en un 1 seguido de 120 ceros, contra un 1 seguido de unos 80 ceros para los átomos",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "fi": {
+    "titre": "Enemmän shakkipelejä kuin atomeja",
+    "difficulte": "26/50",
+    "texte": "mahdollisia shakkipelejä on enemmän kuin atomeja havaittavassa maailmankaikkeudessa. claude shannon arvioi ne ykköseksi ja 120 nollaksi, atomeja on noin ykkönen ja 80 nollaa",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "fr": {
+    "titre": "Plus de parties d'échecs que d'atomes",
+    "difficulte": "26/50",
+    "texte": "il y a plus de parties d'échecs possibles que d'atomes dans l'univers observable. claude shannon les estimait à un 1 suivi de 120 zéros, contre environ un 1 suivi de 80 zéros pour les atomes",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "hr": {
+    "titre": "Više šahovskih partija nego atoma",
+    "difficulte": "26/50",
+    "texte": "mogućih šahovskih partija ima više nego atoma u vidljivom svemiru. claude shannon procijenio ih je na 1 sa 120 nula, a atoma ima otprilike 1 s 80 nula",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "lt": {
+    "titre": "Daugiau šachmatų partijų nei atomų",
+    "difficulte": "26/50",
+    "texte": "galimų šachmatų partijų yra daugiau nei atomų stebimoje visatoje. claude'as shannonas jas įvertino kaip 1 su 120 nulių, o atomų yra apie 1 su 80 nulių",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "lv": {
+    "titre": "Vairāk šaha partiju nekā atomu",
+    "difficulte": "26/50",
+    "texte": "iespējamo šaha partiju ir vairāk nekā atomu novērojamajā visumā. klods šenons tās novērtēja kā 1 ar 120 nullēm, bet atomu ir aptuveni 1 ar 80 nullēm",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "pl": {
+    "titre": "Więcej partii szachów niż atomów",
+    "difficulte": "26/50",
+    "texte": "możliwych partii szachów jest więcej niż atomów w obserwowalnym wszechświecie. claude shannon szacował je na 1 i 120 zer, a atomów jest około 1 i 80 zer",
+    "image": "images/echecs-nuit.jpg"
+   },
+   "sk": {
+    "titre": "Viac šachových partií než atómov",
+    "difficulte": "26/50",
+    "texte": "možných šachových partií je viac než atómov v pozorovateľnom vesmíre. claude shannon ich odhadol na 1 a 120 núl, atómov je zhruba 1 a 80 núl",
+    "image": "images/echecs-nuit.jpg"
    }
   },
   {
@@ -194,6 +337,72 @@
     "titre": "Paradoks rođendana",
     "difficulte": "30/50",
     "texte": "stavi 23 osobe u sobu i šansa da dve imaju isti rođendan je veća od 50 %. sa 70 osoba je 99,9 %",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "bg": {
+    "titre": "Парадоксът на рождените дни",
+    "difficulte": "30/50",
+    "texte": "събери 23 души в стая и шансът двама да имат един и същ рожден ден е над 50%. при 70 души е 99,9%",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "cs": {
+    "titre": "Narozeninový paradox",
+    "difficulte": "30/50",
+    "texte": "dej do místnosti 23 lidí a je víc než 50% šance, že dva mají narozeniny ve stejný den. při 70 lidech je to 99,9 %",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "el": {
+    "titre": "Το παράδοξο των γενεθλίων",
+    "difficulte": "30/50",
+    "texte": "βάλε 23 άτομα σε ένα δωμάτιο και η πιθανότητα δύο να έχουν γενέθλια την ίδια μέρα ξεπερνά το 50%. με 70 άτομα είναι 99,9%",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "es-419": {
+    "titre": "La paradoja del cumpleaños",
+    "difficulte": "30/50",
+    "texte": "junta a 23 personas en un cuarto y hay más de 50% de probabilidad de que dos cumplan años el mismo día. con 70 personas es 99,9%",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "fi": {
+    "titre": "Syntymäpäiväparadoksi",
+    "difficulte": "30/50",
+    "texte": "laita 23 ihmistä samaan huoneeseen, niin yli 50 %:n todennäköisyydellä kahdella on sama syntymäpäivä. 70 ihmisellä se on 99,9 %",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "fr": {
+    "titre": "Le paradoxe des anniversaires",
+    "difficulte": "30/50",
+    "texte": "mets 23 personnes dans une pièce et il y a plus de 50 % de chances que deux aient le même anniversaire. avec 70 personnes, c'est 99,9 %",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "hr": {
+    "titre": "Paradoks rođendana",
+    "difficulte": "30/50",
+    "texte": "stavi 23 osobe u sobu i šansa da dvoje imaju rođendan isti dan veća je od 50%. sa 70 ljudi to je 99,9%",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "lt": {
+    "titre": "Gimtadienių paradoksas",
+    "difficulte": "30/50",
+    "texte": "sudėk 23 žmones į kambarį, ir tikimybė, kad dviejų gimtadienis tą pačią dieną, viršija 50 %. su 70 žmonių ji yra 99,9 %",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "lv": {
+    "titre": "Dzimšanas dienu paradokss",
+    "difficulte": "30/50",
+    "texte": "ieliec istabā 23 cilvēkus, un iespēja, ka diviem ir viena dzimšanas diena, ir virs 50 %. ar 70 cilvēkiem tā ir 99,9 %",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "pl": {
+    "titre": "Paradoks urodzin",
+    "difficulte": "30/50",
+    "texte": "wsadź 23 osoby do pokoju, a szansa, że dwie mają urodziny tego samego dnia, przekracza 50%. przy 70 osobach to 99,9%",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "sk": {
+    "titre": "Narodeninový paradox",
+    "difficulte": "30/50",
+    "texte": "daj do miestnosti 23 ľudí a je viac než 50 % šanca, že dvaja majú narodeniny v rovnaký deň. pri 70 ľuďoch je to 99,9 %",
     "image": "images/gateau-bougies.jpg"
    }
   },
@@ -253,6 +462,72 @@
     "difficulte": "4/50",
     "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. nauka objašnjena tako da konačno klikne",
     "telephone": "accueil"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "difficulte": "4/50",
+    "texte": "това отварям вместо да скролвам: един урок, един куиз, готово. наука, обяснена така, че най-сетне да я схванеш",
+    "telephone": "accueil"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "difficulte": "4/50",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. věda vysvětlená tak, že to konečně docvakne",
+    "telephone": "accueil"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "difficulte": "4/50",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. επιστήμη εξηγημένη ώστε επιτέλους να την πιάνεις",
+    "telephone": "accueil"
+   },
+   "es-419": {
+    "titre": "Una lección al día en Sophia",
+    "difficulte": "4/50",
+    "texte": "lo que abro en vez de scrollear: una lección, un quiz, listo. ciencia explicada para que por fin te haga clic",
+    "telephone": "accueil"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "difficulte": "4/50",
+    "texte": "tämän avaan scrollaamisen sijaan: yksi oppitunti, yksi visa, valmis. tiedettä niin selitettynä, että se vihdoin aukeaa",
+    "telephone": "accueil"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "difficulte": "4/50",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. la science expliquée pour que ça fasse enfin tilt",
+    "telephone": "accueil"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "ovo otvaram umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. znanost objašnjena tako da ti napokon sjedne",
+    "telephone": "accueil"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "difficulte": "4/50",
+    "texte": "tai atsidarau vietoj naršymo: viena pamoka, viena viktorina, ir viskas. mokslas paaiškintas taip, kad pagaliau suprastum",
+    "telephone": "accueil"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "difficulte": "4/50",
+    "texte": "to atveru skrollēšanas vietā: viena nodarbība, viens tests, gatavs. zinātne izskaidrota tā, lai beidzot saprastu",
+    "telephone": "accueil"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "difficulte": "4/50",
+    "texte": "to otwieram zamiast scrollować: jedna lekcja, jeden quiz, koniec. nauka wytłumaczona tak, że w końcu łapiesz",
+    "telephone": "accueil"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "difficulte": "4/50",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. veda vysvetlená tak, že to konečne docvakne",
+    "telephone": "accueil"
    }
   },
   {
@@ -309,6 +584,72 @@
     "titre": "0,999… = 1",
     "difficulte": "36/50",
     "texte": "0,999… sa beskonačno devetki je tačno jednako 1. ne skoro: jednako. između dva različita broja uvek postoji treći. ovde ne postoji",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "bg": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… с безкрайно много деветки е точно равно на 1. не почти: равно. между две различни числа винаги има трето. тук няма",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "cs": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… s nekonečně devítkami se přesně rovná 1. ne skoro: rovná. mezi dvěma různými čísly je vždycky třetí. tady žádné není",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "el": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "το 0,999… με άπειρα εννιάρια είναι ακριβώς ίσο με 1. όχι σχεδόν: ίσο. ανάμεσα σε δύο διαφορετικούς αριθμούς υπάρχει πάντα τρίτος. εδώ δεν υπάρχει",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "es-419": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… con nueves infinitos es exactamente igual a 1. no casi: igual. entre dos números distintos siempre hay un tercero. aquí no hay ninguno",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "fi": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… äärettömillä yhdeksiköillä on täsmälleen 1. ei melkein: yhtä suuri. kahden eri luvun välissä on aina kolmas. tässä ei ole",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "fr": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… avec des 9 à l'infini est exactement égal à 1. pas presque : égal. entre deux nombres différents, il y en a toujours un troisième. ici, aucun",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "hr": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… s beskonačno devetki točno je jednako 1. ne skoro: jednako. između dva različita broja uvijek postoji treći. ovdje ga nema",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "lt": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… su begale devynetų yra lygiai 1. ne beveik: lygu. tarp dviejų skirtingų skaičių visada yra trečias. čia jo nėra",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "lv": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… ar bezgalīgi daudziem deviņniekiem ir tieši 1. nevis gandrīz: vienāds. starp diviem dažādiem skaitļiem vienmēr ir trešais. te tāda nav",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "pl": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… z nieskończenie wieloma dziewiątkami to dokładnie 1. nie prawie: równe. między dwiema różnymi liczbami zawsze jest trzecia. tu jej nie ma",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "sk": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… s nekonečne deviatkami sa presne rovná 1. nie skoro: rovná. medzi dvoma rôznymi číslami je vždy tretie. tu žiadne nie je",
     "image": "images/escalier-spirale.jpg"
    }
   },
@@ -367,6 +708,72 @@
     "difficulte": "40/50",
     "texte": "da je atom veličine stadiona, njegovo jezgro bi bilo kliker na centru terena. sve ostalo je skoro potpuno prazan prostor",
     "image": "images/stade-nuit.jpg"
+   },
+   "bg": {
+    "titre": "Атомите са почти празни",
+    "difficulte": "40/50",
+    "texte": "ако атомът беше колкото стадион, ядрото му щеше да е топче в центъра на терена. останалото е почти изцяло празно пространство",
+    "image": "images/stade-nuit.jpg"
+   },
+   "cs": {
+    "titre": "Atomy jsou skoro prázdné",
+    "difficulte": "40/50",
+    "texte": "kdyby byl atom velký jako stadion, jeho jádro by byla kulička na středovém bodě. zbytek je skoro celý prázdný prostor",
+    "image": "images/stade-nuit.jpg"
+   },
+   "el": {
+    "titre": "Τα άτομα είναι σχεδόν άδεια",
+    "difficulte": "40/50",
+    "texte": "αν ένα άτομο ήταν όσο ένα γήπεδο, ο πυρήνας του θα ήταν ένας βόλος στη σέντρα. τα υπόλοιπα είναι σχεδόν εντελώς κενός χώρος",
+    "image": "images/stade-nuit.jpg"
+   },
+   "es-419": {
+    "titre": "Los átomos están casi vacíos",
+    "difficulte": "40/50",
+    "texte": "si un átomo fuera del tamaño de un estadio, su núcleo sería una canica en el centro de la cancha. lo demás es casi todo espacio vacío",
+    "image": "images/stade-nuit.jpg"
+   },
+   "fi": {
+    "titre": "Atomit ovat lähes tyhjiä",
+    "difficulte": "40/50",
+    "texte": "jos atomi olisi stadionin kokoinen, sen ydin olisi marmorikuula keskipisteessä. loput on lähes kokonaan tyhjää",
+    "image": "images/stade-nuit.jpg"
+   },
+   "fr": {
+    "titre": "Les atomes sont presque vides",
+    "difficulte": "40/50",
+    "texte": "si un atome faisait la taille d'un stade, son noyau serait une bille posée au rond central. le reste est presque entièrement vide",
+    "image": "images/stade-nuit.jpg"
+   },
+   "hr": {
+    "titre": "Atomi su gotovo prazni",
+    "difficulte": "40/50",
+    "texte": "da je atom velik kao stadion, jezgra bi mu bila kliker na centru terena. ostalo je gotovo potpuno prazan prostor",
+    "image": "images/stade-nuit.jpg"
+   },
+   "lt": {
+    "titre": "Atomai beveik tušti",
+    "difficulte": "40/50",
+    "texte": "jei atomas būtų stadiono dydžio, jo branduolys būtų rutuliukas aikštės centre. visa kita beveik vien tuštuma",
+    "image": "images/stade-nuit.jpg"
+   },
+   "lv": {
+    "titre": "Atomi ir gandrīz tukši",
+    "difficulte": "40/50",
+    "texte": "ja atoms būtu stadiona lielumā, tā kodols būtu bumbiņa laukuma centrā. pārējais ir gandrīz pilnīgi tukša telpa",
+    "image": "images/stade-nuit.jpg"
+   },
+   "pl": {
+    "titre": "Atomy są prawie puste",
+    "difficulte": "40/50",
+    "texte": "gdyby atom był wielkości stadionu, jego jądro byłoby kulką na środku boiska. reszta to prawie wyłącznie pusta przestrzeń",
+    "image": "images/stade-nuit.jpg"
+   },
+   "sk": {
+    "titre": "Atómy sú takmer prázdne",
+    "difficulte": "40/50",
+    "texte": "keby bol atóm veľký ako štadión, jeho jadro by bola guľôčka na stredovom bode. zvyšok je takmer celý prázdny priestor",
+    "image": "images/stade-nuit.jpg"
    }
   },
   {
@@ -423,6 +830,72 @@
     "titre": "Kvantno tunelovanje",
     "difficulte": "46/50",
     "texte": "čestice ponekad prođu kroz prepreke koje ne bi smele da pređu. sunce zavisi od toga: bez tunelovanja, njegovo jezgro bi bilo previše hladno za fuziju",
+    "image": "images/soleil-surface.jpg"
+   },
+   "bg": {
+    "titre": "Квантов тунелен ефект",
+    "difficulte": "46/50",
+    "texte": "частиците понякога минават през бариери, които не би трябвало да преминат. слънцето разчита на това: без тунелния ефект ядрото му би било твърде студено за синтез",
+    "image": "images/soleil-surface.jpg"
+   },
+   "cs": {
+    "titre": "Kvantové tunelování",
+    "difficulte": "46/50",
+    "texte": "částice někdy projdou bariérou, kterou by projít neměly. slunce na tom závisí: bez tunelování by jeho jádro bylo na fúzi moc studené",
+    "image": "images/soleil-surface.jpg"
+   },
+   "el": {
+    "titre": "Κβαντική σήραγγα",
+    "difficulte": "46/50",
+    "texte": "τα σωματίδια μερικές φορές περνούν από φράγματα που δεν θα έπρεπε να περνούν. ο ήλιος βασίζεται σε αυτό: χωρίς το φαινόμενο σήραγγας ο πυρήνας του θα ήταν πολύ κρύος για σύντηξη",
+    "image": "images/soleil-surface.jpg"
+   },
+   "es-419": {
+    "titre": "Efecto túnel cuántico",
+    "difficulte": "46/50",
+    "texte": "a veces las partículas atraviesan barreras que no deberían poder cruzar. el sol depende de eso: sin el efecto túnel, su núcleo estaría demasiado frío para la fusión",
+    "image": "images/soleil-surface.jpg"
+   },
+   "fi": {
+    "titre": "Kvanttitunneloituminen",
+    "difficulte": "46/50",
+    "texte": "hiukkaset pääsevät joskus esteiden läpi, joiden läpi niiden ei pitäisi päästä. aurinko tarvitsee sitä: ilman tunneloitumista sen ydin olisi liian kylmä fuusioon",
+    "image": "images/soleil-surface.jpg"
+   },
+   "fr": {
+    "titre": "L'effet tunnel",
+    "difficulte": "46/50",
+    "texte": "des particules traversent parfois des barrières qu'elles ne devraient pas pouvoir franchir. le soleil en dépend : sans effet tunnel, son cœur serait trop froid pour la fusion",
+    "image": "images/soleil-surface.jpg"
+   },
+   "hr": {
+    "titre": "Kvantno tuneliranje",
+    "difficulte": "46/50",
+    "texte": "čestice ponekad prođu kroz prepreke koje ne bi smjele moći prijeći. sunce o tome ovisi: bez tuneliranja njegova bi jezgra bila prehladna za fuziju",
+    "image": "images/soleil-surface.jpg"
+   },
+   "lt": {
+    "titre": "Kvantinis tuneliavimas",
+    "difficulte": "46/50",
+    "texte": "dalelės kartais pereina per barjerus, kurių neturėtų įveikti. saulė nuo to priklauso: be tuneliavimo jos branduolys būtų per šaltas sintezei",
+    "image": "images/soleil-surface.jpg"
+   },
+   "lv": {
+    "titre": "Kvantu tunelēšana",
+    "difficulte": "46/50",
+    "texte": "daļiņas dažreiz iziet cauri barjerām, kurām tām nevajadzētu tikt cauri. saule no tā atkarīga: bez tunelēšanas tās kodols būtu par aukstu sintēzei",
+    "image": "images/soleil-surface.jpg"
+   },
+   "pl": {
+    "titre": "Tunelowanie kwantowe",
+    "difficulte": "46/50",
+    "texte": "cząstki czasem przechodzą przez bariery, których nie powinny pokonać. słońce od tego zależy: bez tunelowania jego jądro byłoby za zimne na fuzję",
+    "image": "images/soleil-surface.jpg"
+   },
+   "sk": {
+    "titre": "Kvantové tunelovanie",
+    "difficulte": "46/50",
+    "texte": "častice niekedy prejdú bariérou, ktorou by prejsť nemali. slnko od toho závisí: bez tunelovania by jeho jadro bolo na fúziu príliš studené",
     "image": "images/soleil-surface.jpg"
    }
   }

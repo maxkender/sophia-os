@@ -12,7 +12,8 @@
   "de": "was mich klüger gemacht hat, ohne mich anzustrengen",
   "sk": "veci, vďaka ktorým som bez námahy rozhľadenejšia",
   "sv": "saker som gjorde mig smartare utan att jag försökte",
-  "hu": "dolgok, amiktől okosabb lettem, erőlködés nélkül"
+  "hu": "dolgok, amiktől okosabb lettem, erőlködés nélkül",
+  "sr": "stvari koje su me učinile pametnijom bez truda"
  },
  "legendes": {
   "en": "none of these feel like studying, that's the point. save it <3 #girlblogger #selfimprovement #learning #booktok #thatgirl",
@@ -26,7 +27,8 @@
   "de": "nichts davon fühlt sich nach lernen an, genau darum geht's. speicher es dir <3 #girlblogger #selbstverbesserung #lernen #booktok #thatgirl",
   "sk": "nič z toho nepôsobí ako učenie, a o to ide. ulož si to <3 #girlblogger #osobnyrozvoj #ucenie #booktok #thatgirl",
   "sv": "inget av det här känns som att plugga, det är hela poängen. spara den <3 #girlblogger #självutveckling #lärande #booktok #thatgirl",
-  "hu": "ezek egyike sem érződik tanulásnak, és pont ez a lényeg. mentsd el <3 #girlblogger #önfejlesztés #tanulás #booktok #thatgirl"
+  "hu": "ezek egyike sem érződik tanulásnak, és pont ez a lényeg. mentsd el <3 #girlblogger #önfejlesztés #tanulás #booktok #thatgirl",
+  "sr": "ništa od ovoga ne liči na učenje, i u tome je poenta. sačuvaj <3 #girlblogger #licnirazvoj #ucenje #booktok #thatgirl"
  },
  "musique": {
   "titre": "life is moving",
@@ -104,6 +106,9 @@
    },
    "hu": {
     "titre": "dolgok, amiktől\nokosabb lettem,\nerőlködés nélkül"
+   },
+   "sr": {
+    "titre": "stvari koje su me\nučinile pametnijom\nbez truda"
    }
   },
   {
@@ -200,6 +205,13 @@
     "paragraphes": [
      "Ha tiszta az ég, megkeresek egy csillagot vagy bolygót, és utánanézek a nevének. a vénusz a legfényesebb a hold után.",
      "Egy perc, és az ég olyan lesz, mint egy térkép, amit el tudok olvasni"
+    ]
+   },
+   "sr": {
+    "titre": "1. gledanje u nebo noću",
+    "paragraphes": [
+     "Kad god je nebo vedro, pronađem jednu zvezdu ili planetu i potražim njeno ime. venera je najsjajnija stvar gore posle meseca.",
+     "Traje minut, a nebo sada izgleda kao mapa koju umem da čitam"
     ]
    }
   },
@@ -298,6 +310,13 @@
      "Esténként kötök, közben egy történelmi podcast szól a fülemben. a kezem el van foglalva, így tényleg figyelek.",
      "Egy sál és egy egész évszázad később mindenre emlékszem"
     ]
+   },
+   "sr": {
+    "titre": "2. pletenje uz podkast",
+    "paragraphes": [
+     "Uveče pletem sa podkastom o istoriji u ušima. ruke su mi zauzete, pa zaista slušam.",
+     "Jedan šal i ceo vek kasnije, sećam se svega"
+    ]
    }
   },
   {
@@ -390,6 +409,13 @@
     "paragraphes": [
      "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. munka előtt csinálom a matchám mellett.",
      "Sosem érződik tanulásnak, és gyorsabban összeadódik, mint bármi más"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija dnevno",
+    "paragraphes": [
+     "Jedna lekcija dnevno na Sophiji, na primer zašto sanjamo, sa malim kvizom posle. radim je uz matču pre posla.",
+     "Nikad ne liči na učenje, a sabira se brže od bilo čega"
     ]
    }
   },
@@ -488,6 +514,13 @@
      "Minden nap más úton megyek haza, és észreveszem, amit sosem láttam: egy régi ajtót, egy évszámot a falon, egy furcsa fát.",
      "Az agyam felébred a robotpilóta-napokon, és a város folyton tanít valamit"
     ]
+   },
+   "sr": {
+    "titre": "4. drugi put do kuće",
+    "paragraphes": [
+     "Svaki dan idem kući drugim putem i primećujem ono što nikad nisam videla: stara vrata, datum na zidu, čudno drvo.",
+     "Mozak se budi u danima na autopilotu, a grad me stalno nečemu uči"
+    ]
    }
   },
   {
@@ -585,6 +618,13 @@
      "Abbahagytam a jegyzetek gépelését, és elkezdtem kézzel írni őket, lassan, a saját szavaimmal.",
      "Ha leírod, megérted, és hetekig veled marad"
     ]
+   },
+   "sr": {
+    "titre": "5. beleške rukom",
+    "paragraphes": [
+     "Prestala sam da kucam beleške i počela da ih pišem rukom, polako, svojim rečima.",
+     "Kad nešto zapišeš, razumeš ga, i ostaje s tobom nedeljama"
+    ]
    }
   },
   {
@@ -654,6 +694,12 @@
     "lignes": [
      "köszönöm, hogy megnézted",
      "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
     ]
    }
   }

@@ -13,7 +13,14 @@ const DOSSIER = join(import.meta.dirname, "..", "polices");
 
 export const POLICE = {
   texte: "MA Arimo",
+  /** Ses textes incrustés sur photo (l'éditeur de TikTok) : TikTok Sans demi-gras (SIL OFL 1.1, polices/OFL-TikTokSans.txt). */
+  tiktok: "MA TikTok Sans",
+  /** Ses captures de notes (le texte d'un téléphone) : Inter (SIL OFL 1.1, polices/OFL-Inter.txt), au plus près de la police système. */
+  notes: "MA Inter",
+  "notes-italique": "MA Inter Italique",
+  "notes-gras": "MA Inter Gras",
 } as const;
+export type NomPolice = keyof typeof POLICE;
 
 /**
  * Sa compression horizontale (Arial Narrow ≈ 0,81 × Arial), mesurée en
@@ -23,3 +30,7 @@ export const POLICE = {
 export const ETROIT = { titre: 0.8195, texte: 0.808 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Regular.ttf"), POLICE.texte);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-600.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Regular.ttf"), POLICE.notes);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Italic.ttf"), POLICE["notes-italique"]);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-SemiBold.ttf"), POLICE["notes-gras"]);

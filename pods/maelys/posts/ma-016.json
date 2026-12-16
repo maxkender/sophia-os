@@ -1,0 +1,801 @@
+{
+  "id": "ma-016",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+    "vues": 104600,
+    "publie_le": "2026-12-10",
+    "accroche": "mes habitudes chelou qui ont changé ma santé mentale"
+  },
+  "titre": {
+    "fr": "mes habitudes chelou qui ont changé ma santé mentale",
+    "en": "my weird habits that changed my mental health",
+    "hu": "a fura szokásaim, amik megváltoztatták a mentális egészségemet",
+    "sr": "moje čudne navike koje su promenile moje mentalno zdravlje",
+    "it": "le mie abitudini strane che hanno cambiato la mia salute mentale",
+    "pt-BR": "meus hábitos estranhos que mudaram minha saúde mental",
+    "ro": "obiceiurile mele ciudate care mi-au schimbat sănătatea mintală",
+    "tr": "ruh sağlığımı değiştiren garip alışkanlıklarım",
+    "pl": "moje dziwne nawyki, które zmieniły moje zdrowie psychiczne",
+    "el": "οι περίεργες συνήθειές μου που άλλαξαν την ψυχική μου υγεία",
+    "sk": "moje zvláštne zvyky, ktoré zmenili moje duševné zdravie",
+    "de": "meine komischen gewohnheiten, die meine mentale gesundheit verändert haben",
+    "cs": "moje divné zvyky, které změnily moje duševní zdraví",
+    "es-419": "mis hábitos raros que cambiaron mi salud mental"
+  },
+  "legendes": {
+    "fr": "#santementale #pourtoi",
+    "en": "#mentalhealth #fyp",
+    "hu": "#mentálisegészség #fyp",
+    "sr": "#mentalnozdravlje #fyp",
+    "it": "#salutementale #perte",
+    "pt-BR": "#saudemental #fyp",
+    "ro": "#sanatatemintala #fyp",
+    "tr": "#ruhsağlığı #keşfet",
+    "pl": "#zdrowiepsychiczne #dlaciebie",
+    "el": "#ψυχικήυγεία #fyp",
+    "sk": "#dusevnezdravie #fyp",
+    "de": "#mentalegesundheit #fyp",
+    "cs": "#dusevnizdravi #fyp",
+    "es-419": "#saludmental #parati"
+  },
+  "musique": {
+    "titre": "Original Sound",
+    "url": "https://www.tiktok.com/music/original-sound-7571574423778560786"
+  },
+  "notes": "Son post du 10/12 (104,6 k vues, 3,6 % d'enregistrements), le premier de la liste « Posts prouvés à refaire » : ses 8 photos en largeur (4:3) à texte blanc incrusté, un format neuf (gabarit « photo », 15/12). Chaque photo est la sienne, à sa taille : `npm run effacer` en retire ses textes par reconstruction FSR (OpenCV, sans IA), et nos textes sont posés à leur place en TikTok Sans demi-gras (sa police de l'éditeur TikTok), à ses tailles mesurées (42,5 à 56,3 px, compression 0,96), au même milieu. Sa slide 3, une capture de notes (fond noir uni), est repeinte de son noir et réécrite en Inter. Effacés aussi, sans IA : « Aesop » sur un flacon (slide 2), les icônes d'applis du dock de la tablette (slide 4), le logo Apple de l'ordinateur (slide 6). Sa slide 6 citait Delesta (icône violette en haut à droite) : elle devient la slide Artura, son texte gardé (« mes angoisses, doutes, pensées anxieuses etc.. pour moins overthink, j’utilise l’app … ») ; « je m’oblige à les écrire » et « ça me fait du bien », faux pour Artura, deviennent sa phrase vraie ; le logo d'Artura à la place de son icône. L'affiche d'une célébrité (slide 7, au mur) reste : permise hors de la slide d'appli (ROUTINE, 08/12).",
+  "images": {
+    "images/source/7717701108818283809/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 1
+    },
+    "images/source/7717701108818283809/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 2
+    },
+    "images/source/7717701108818283809/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 3
+    },
+    "images/source/7717701108818283809/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 4
+    },
+    "images/source/7717701108818283809/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 5
+    },
+    "images/source/7717701108818283809/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 6
+    },
+    "images/source/7717701108818283809/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 7
+    },
+    "images/source/7717701108818283809/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@maelys.nrr/photo/7717701108818283809",
+      "slide": 8
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7717701108818283809/1.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/1.jpg",
+      "effacer": {
+        "textes": [
+          [
+            90,
+            580,
+            685,
+            790
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 56.3,
+          "pas": 70.1,
+          "etroit": 0.96,
+          "largeur": 680,
+          "aligne": "centre",
+          "x": 384,
+          "cy": 684.5,
+          "ombre": true
+        }
+      ],
+      "fr": {
+        "t": "mes habitudes chelou\nqui ont changé\nma santé mentale"
+      },
+      "en": {
+        "t": "my weird habits that changed my mental health"
+      },
+      "hu": {
+        "t": "a fura szokásaim, amik megváltoztatták a mentális egészségemet"
+      },
+      "sr": {
+        "t": "moje čudne navike koje su promenile moje mentalno zdravlje"
+      },
+      "it": {
+        "t": "le mie abitudini strane che hanno cambiato la mia salute mentale"
+      },
+      "pt-BR": {
+        "t": "meus hábitos estranhos que mudaram minha saúde mental"
+      },
+      "ro": {
+        "t": "obiceiurile mele ciudate care mi-au schimbat sănătatea mintală"
+      },
+      "tr": {
+        "t": "ruh sağlığımı değiştiren garip alışkanlıklarım"
+      },
+      "pl": {
+        "t": "moje dziwne nawyki, które zmieniły moje zdrowie psychiczne"
+      },
+      "el": {
+        "t": "οι περίεργες συνήθειές μου που άλλαξαν την ψυχική μου υγεία"
+      },
+      "sk": {
+        "t": "moje zvláštne zvyky, ktoré zmenili moje duševné zdravie"
+      },
+      "de": {
+        "t": "meine komischen gewohnheiten, die meine mentale gesundheit verändert haben"
+      },
+      "cs": {
+        "t": "moje divné zvyky, které změnily moje duševní zdraví"
+      },
+      "es-419": {
+        "t": "mis hábitos raros que cambiaron mi salud mental"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/2.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/2.jpg",
+      "effacer": {
+        "textes": [
+          [
+            80,
+            580,
+            870,
+            785
+          ]
+        ],
+        "marques": [
+          [
+            675,
+            194,
+            748,
+            240
+          ],
+          [
+            675,
+            240,
+            738,
+            274
+          ],
+          [
+            818,
+            255,
+            862,
+            283
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 52,
+          "pas": 64.7,
+          "etroit": 0.96,
+          "largeur": 840,
+          "aligne": "centre",
+          "x": 465,
+          "cy": 678,
+          "ombre": true
+        }
+      ],
+      "fr": {
+        "t": "j’ai mis mon téléphone en noir\net blanc, il est devenu tellement\nmoche que je l’utilise moins"
+      },
+      "en": {
+        "t": "i switched my phone to black and white, it got so ugly that i use it less"
+      },
+      "hu": {
+        "t": "fekete-fehérre állítottam a telefonom, annyira csúnya lett, hogy kevesebbet használom"
+      },
+      "sr": {
+        "t": "prebacila sam telefon na crno-belo, postao je toliko ružan da ga manje koristim"
+      },
+      "it": {
+        "t": "ho messo il telefono in bianco e nero, è diventato così brutto che lo uso meno"
+      },
+      "pt-BR": {
+        "t": "coloquei meu celular em preto e branco, ficou tão feio que eu uso menos"
+      },
+      "ro": {
+        "t": "mi-am pus telefonul alb-negru, a devenit atât de urât încât îl folosesc mai puțin"
+      },
+      "tr": {
+        "t": "telefonumu siyah beyaza aldım, o kadar çirkin oldu ki artık daha az kullanıyorum"
+      },
+      "pl": {
+        "t": "ustawiłam telefon na czarno-biały, zrobił się tak brzydki, że używam go mniej"
+      },
+      "el": {
+        "t": "έβαλα το κινητό μου σε ασπρόμαυρο, έγινε τόσο άσχημο που το χρησιμοποιώ λιγότερο"
+      },
+      "sk": {
+        "t": "prepla som si mobil na čiernobiely, je taký škaredý, že ho používam menej"
+      },
+      "de": {
+        "t": "ich hab mein handy auf schwarz-weiß gestellt, es ist so hässlich geworden, dass ich es weniger benutze"
+      },
+      "cs": {
+        "t": "přepnula jsem si mobil na černobílý, je tak ošklivý, že ho používám míň"
+      },
+      "es-419": {
+        "t": "puse mi celular en blanco y negro, se volvió tan feo que lo uso menos"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/3.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/3.jpg",
+      "effacer": {
+        "uni": true,
+        "textes": [
+          [
+            60,
+            215,
+            1100,
+            495
+          ]
+        ],
+        "blocs": [
+          [
+            560,
+            425,
+            595,
+            495
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "a",
+          "police": "notes-gras",
+          "taille": 41.9,
+          "pas": 69.3,
+          "largeur": 1016,
+          "aligne": "gauche",
+          "x": 77,
+          "base": 260,
+          "couleur": "#D5D5D5"
+        },
+        {
+          "type": "incruste",
+          "id": "b",
+          "police": "notes-italique",
+          "taille": 41.2,
+          "pas": 69.3,
+          "largeur": 1016,
+          "aligne": "gauche",
+          "x": 77,
+          "couleur": "#D5D5D5"
+        },
+        {
+          "type": "incruste",
+          "id": "c",
+          "police": "notes",
+          "taille": 41.2,
+          "pas": 69.3,
+          "largeur": 1016,
+          "aligne": "gauche",
+          "x": 77,
+          "couleur": "#D5D5D5"
+        }
+      ],
+      "fr": {
+        "a": "je garde une note qui s’appelle",
+        "b": "« les choses gentilles qu’on m’a dites »",
+        "c": "quand j’ai une baisse de confiance, de doute.. je la relis et ça me fait du bien"
+      },
+      "en": {
+        "a": "i keep a note called",
+        "b": "“nice things people have told me”",
+        "c": "when my confidence drops or i’m full of doubt.. i reread it and it makes me feel better"
+      },
+      "hu": {
+        "a": "van egy jegyzetem, aminek a címe",
+        "b": "„kedves dolgok, amiket mondtak nekem”",
+        "c": "amikor elbizonytalanodom, kételkedem.. újraolvasom, és jót tesz nekem"
+      },
+      "sr": {
+        "a": "imam belešku koja se zove",
+        "b": "„lepe stvari koje su mi rekli”",
+        "c": "kad mi padne samopouzdanje, kad sumnjam u sebe.. pročitam je ponovo i bude mi bolje"
+      },
+      "it": {
+        "a": "ho una nota che si chiama",
+        "b": "« le cose gentili che mi hanno detto »",
+        "c": "quando ho un calo di autostima, di dubbi.. la rileggo e mi fa bene"
+      },
+      "pt-BR": {
+        "a": "eu tenho uma nota chamada",
+        "b": "“as coisas gentis que me disseram”",
+        "c": "quando bate uma insegurança, uma dúvida.. eu releio e me faz bem"
+      },
+      "ro": {
+        "a": "am o notiță care se numește",
+        "b": "„lucrurile frumoase pe care mi le-au spus”",
+        "c": "când îmi scade încrederea, când am îndoieli.. o recitesc și îmi face bine"
+      },
+      "tr": {
+        "a": "adı şu olan bir notum var:",
+        "b": "“bana söylenen güzel şeyler”",
+        "c": "özgüvenim düştüğünde, şüpheye düştüğümde.. onu tekrar okuyorum ve bana iyi geliyor"
+      },
+      "pl": {
+        "a": "mam notatkę, która nazywa się",
+        "b": "„miłe rzeczy, które ktoś mi powiedział”",
+        "c": "kiedy spada mi pewność siebie, kiedy wątpię.. czytam ją jeszcze raz i od razu mi lepiej"
+      },
+      "el": {
+        "a": "κρατάω μια σημείωση που λέγεται",
+        "b": "«τα ωραία πράγματα που μου έχουν πει»",
+        "c": "όταν πέφτει η αυτοπεποίθησή μου, όταν έχω αμφιβολίες.. την ξαναδιαβάζω και μου κάνει καλό"
+      },
+      "sk": {
+        "a": "mám poznámku, ktorá sa volá",
+        "b": "„milé veci, ktoré mi niekto povedal“",
+        "c": "keď mi klesne sebavedomie, keď pochybujem.. prečítam si ju znova a hneď mi je lepšie"
+      },
+      "de": {
+        "a": "ich hab eine notiz, die heißt",
+        "b": "„nette dinge, die man mir gesagt hat“",
+        "c": "wenn mein selbstvertrauen sinkt, wenn ich zweifle.. lese ich sie nochmal und es tut mir gut"
+      },
+      "cs": {
+        "a": "mám poznámku, která se jmenuje",
+        "b": "„hezké věci, které mi kdo řekl“",
+        "c": "když mi klesne sebevědomí, když pochybuju.. přečtu si ji znovu a udělá mi to dobře"
+      },
+      "es-419": {
+        "a": "tengo una nota que se llama",
+        "b": "“las cosas lindas que me han dicho”",
+        "c": "cuando bajo de confianza o tengo dudas.. la releo y me hace bien"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/4.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/4.jpg",
+      "effacer": {
+        "textes": [
+          [
+            65,
+            655,
+            980,
+            862
+          ]
+        ],
+        "blocs": [
+          [
+            950,
+            40,
+            1200,
+            98
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 52.5,
+          "pas": 65.4,
+          "etroit": 0.96,
+          "largeur": 940,
+          "aligne": "centre",
+          "x": 522,
+          "cy": 752.5,
+          "ombre": true
+        }
+      ],
+      "fr": {
+        "t": "j’apprends à être plus souvent seule,\nj’aime de plus en plus ma propre\ncompagnie et je gagne en confiance"
+      },
+      "en": {
+        "t": "i’m learning to be alone more often, i enjoy my own company more and more and i’m gaining confidence"
+      },
+      "hu": {
+        "t": "tanulok gyakrabban egyedül lenni, egyre jobban élvezem a saját társaságomat, és magabiztosabb leszek"
+      },
+      "sr": {
+        "t": "učim da budem češće sama, sve više volim svoje društvo i dobijam na samopouzdanju"
+      },
+      "it": {
+        "t": "sto imparando a stare più spesso da sola, mi piace sempre di più la mia compagnia e acquisto fiducia in me"
+      },
+      "pt-BR": {
+        "t": "tô aprendendo a ficar mais sozinha, gosto cada vez mais da minha própria companhia e tô ganhando confiança"
+      },
+      "ro": {
+        "t": "învăț să fiu mai des singură, îmi place tot mai mult propria companie și câștig încredere"
+      },
+      "tr": {
+        "t": "daha sık yalnız kalmayı öğreniyorum, kendi arkadaşlığımdan giderek daha çok hoşlanıyorum ve özgüven kazanıyorum"
+      },
+      "pl": {
+        "t": "uczę się częściej być sama, coraz bardziej lubię własne towarzystwo i nabieram pewności siebie"
+      },
+      "el": {
+        "t": "μαθαίνω να είμαι πιο συχνά μόνη, μου αρέσει όλο και περισσότερο η παρέα μου και κερδίζω αυτοπεποίθηση"
+      },
+      "sk": {
+        "t": "učím sa byť častejšie sama, čoraz viac si užívam vlastnú spoločnosť a získavam sebavedomie"
+      },
+      "de": {
+        "t": "ich lerne, öfter allein zu sein, ich mag meine eigene gesellschaft immer mehr und werde selbstbewusster"
+      },
+      "cs": {
+        "t": "učím se být častěji sama, čím dál víc si užívám vlastní společnost a získávám sebevědomí"
+      },
+      "es-419": {
+        "t": "estoy aprendiendo a estar más seguido sola, cada vez disfruto más de mi propia compañía y gano confianza"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/5.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/5.jpg",
+      "effacer": {
+        "textes": [
+          [
+            85,
+            35,
+            1035,
+            228
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 48,
+          "pas": 59.8,
+          "etroit": 0.96,
+          "largeur": 960,
+          "aligne": "centre",
+          "x": 558,
+          "cy": 125.3,
+          "ombre": true
+        }
+      ],
+      "fr": {
+        "t": "tous les jours je marche 10 minutes sans\nécouteurs, souvent c’est là où je réfléchis\nmieux et je me pose"
+      },
+      "en": {
+        "t": "every day i walk 10 minutes without headphones, that’s often when i think best and slow down"
+      },
+      "hu": {
+        "t": "minden nap sétálok 10 percet fülhallgató nélkül, gyakran ilyenkor gondolkodom a legjobban és nyugszom meg"
+      },
+      "sr": {
+        "t": "svaki dan šetam 10 minuta bez slušalica, tada često najbolje razmišljam i smirim se"
+      },
+      "it": {
+        "t": "ogni giorno cammino 10 minuti senza cuffie, spesso è lì che rifletto meglio e mi fermo un attimo"
+      },
+      "pt-BR": {
+        "t": "todo dia eu caminho 10 minutos sem fone, muitas vezes é aí que eu penso melhor e desacelero"
+      },
+      "ro": {
+        "t": "în fiecare zi merg 10 minute pe jos fără căști, de multe ori atunci gândesc cel mai bine și mă liniștesc"
+      },
+      "tr": {
+        "t": "her gün kulaklıksız 10 dakika yürüyorum, çoğu zaman en iyi o zaman düşünüyor ve sakinleşiyorum"
+      },
+      "pl": {
+        "t": "codziennie chodzę 10 minut bez słuchawek, często właśnie wtedy najlepiej mi się myśli i się wyciszam"
+      },
+      "el": {
+        "t": "κάθε μέρα περπατάω 10 λεπτά χωρίς ακουστικά, συχνά τότε σκέφτομαι καλύτερα και ηρεμώ"
+      },
+      "sk": {
+        "t": "každý deň chodím 10 minút bez slúchadiel, často vtedy najlepšie premýšľam a upokojím sa"
+      },
+      "de": {
+        "t": "jeden tag gehe ich 10 minuten ohne kopfhörer spazieren, oft denke ich da am besten nach und komme runter"
+      },
+      "cs": {
+        "t": "každý den chodím 10 minut bez sluchátek, často tehdy nejlíp přemýšlím a zklidním se"
+      },
+      "es-419": {
+        "t": "todos los días camino 10 minutos sin audífonos, muchas veces ahí es cuando mejor pienso y me calmo"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/6.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/6.jpg",
+      "effacer": {
+        "textes": [
+          [
+            50,
+            490,
+            855,
+            812
+          ]
+        ],
+        "blocs": [
+          [
+            748,
+            106,
+            905,
+            263
+          ],
+          [
+            585,
+            418,
+            630,
+            466
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 42.5,
+          "pas": 52.9,
+          "etroit": 0.96,
+          "largeur": 800,
+          "aligne": "centre",
+          "x": 453,
+          "cy": 650.5,
+          "ombre": true
+        },
+        {
+          "type": "logo",
+          "taille": 143,
+          "x": 755,
+          "y": 113
+        }
+      ],
+      "app": true,
+      "fr": {
+        "t": "mes angoisses, doutes, pensées\nanxieuses etc..\npour moins overthink, j’utilise\nl’app Artura : elle a été créée pour réduire l’anxiété en apprenant l’art, un tableau à la fois. et ça a marché pour moi"
+      },
+      "sien": {
+        "t": "mes angoisses, doutes, pensées\nanxieuses etc..\nje m’oblige à les écrire, ça m’aide à aller\nmieux pour moins overthink, j’utilise\nl’app delesta pour ça et ça me fait du\nbien"
+      },
+      "en": {
+        "t": "my worries, doubts, anxious thoughts etc..\nto overthink less, i use the Artura app: it was created to reduce anxiety by learning about art, one painting at a time. and it worked for me"
+      },
+      "hu": {
+        "t": "a szorongásaim, kételyeim, aggódó gondolataim stb..\nhogy kevesebbet agyaljak, az Artura appot használom: azért hozták létre, hogy a művészet megismerésével csökkentse a szorongást, egyszerre egy festménnyel. és nekem bevált"
+      },
+      "sr": {
+        "t": "moje strepnje, sumnje, anksiozne misli itd..\nda bih manje premišljala, koristim aplikaciju Artura: napravljena je da smanji anksioznost kroz učenje o umetnosti, sliku po sliku. i kod mene je upalilo"
+      },
+      "it": {
+        "t": "le mie ansie, i dubbi, i pensieri ansiosi ecc..\nper rimuginare meno, uso l’app Artura: è stata creata per ridurre l’ansia imparando l’arte, un quadro alla volta. e con me ha funzionato"
+      },
+      "pt-BR": {
+        "t": "minhas angústias, dúvidas, pensamentos ansiosos etc..\npra parar de pensar demais, uso o app Artura: ele foi criado pra reduzir a ansiedade aprendendo sobre arte, um quadro de cada vez. e funcionou pra mim"
+      },
+      "ro": {
+        "t": "angoasele, îndoielile, gândurile mele anxioase etc..\nca să analizez mai puțin, folosesc aplicația Artura: a fost creată ca să reducă anxietatea prin învățarea artei, câte un tablou pe rând. și la mine a funcționat"
+      },
+      "tr": {
+        "t": "endişelerim, şüphelerim, kaygılı düşüncelerim vs..\ndaha az kafa yormak için Artura uygulamasını kullanıyorum: sanatı öğrenerek kaygıyı azaltmak için yaratıldı, her seferinde bir tablo. ve bende işe yaradı"
+      },
+      "pl": {
+        "t": "moje lęki, wątpliwości, niespokojne myśli itd..\nżeby mniej się zadręczać, używam aplikacji Artura: powstała, żeby zmniejszać lęk dzięki nauce o sztuce, obraz po obrazie. i u mnie zadziałało"
+      },
+      "el": {
+        "t": "οι ανησυχίες μου, οι αμφιβολίες, οι αγχώδεις σκέψεις κλπ..\nγια να υπεραναλύω λιγότερο, χρησιμοποιώ την εφαρμογή Artura: δημιουργήθηκε για να μειώνει το άγχος μαθαίνοντας για την τέχνη, έναν πίνακα τη φορά. και σε μένα έπιασε"
+      },
+      "sk": {
+        "t": "moje úzkosti, pochybnosti, ustarané myšlienky atď..\naby som menej premýšľala, používam aplikáciu Artura: vznikla na to, aby znižovala úzkosť cez učenie o umení, jeden obraz po druhom. a u mňa to zabralo"
+      },
+      "de": {
+        "t": "meine ängste, zweifel, ängstlichen gedanken usw..\num weniger zu overthinken, nutze ich die app Artura: sie wurde entwickelt, um angst durch das kennenlernen von kunst zu reduzieren, ein gemälde nach dem anderen. und bei mir hat’s funktioniert"
+      },
+      "cs": {
+        "t": "moje úzkosti, pochybnosti, úzkostné myšlenky atd..\nabych míň přemýšlela, používám aplikaci Artura: vznikla, aby snižovala úzkost díky poznávání umění, jeden obraz po druhém. a mně to fungovalo"
+      },
+      "es-419": {
+        "t": "mis angustias, dudas, pensamientos ansiosos etc..\npara sobrepensar menos, uso la app Artura: fue creada para reducir la ansiedad aprendiendo sobre arte, una pintura a la vez. y a mí me funcionó"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/7.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/7.jpg",
+      "effacer": {
+        "textes": [
+          [
+            90,
+            373,
+            930,
+            620
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 49,
+          "pas": 61,
+          "etroit": 0.96,
+          "largeur": 900,
+          "aligne": "centre",
+          "x": 512,
+          "cy": 496.6,
+          "ombre": true
+        }
+      ],
+      "fr": {
+        "t": "je ne touche pas mon téléphone 30\nminutes avant de dormir et j’allume\nque des lumières chaudes :\nambiance calme = meilleur sommeil"
+      },
+      "en": {
+        "t": "i don’t touch my phone 30 minutes before bed and i only turn on warm lights:\ncalm vibe = better sleep"
+      },
+      "hu": {
+        "t": "lefekvés előtt 30 percig nem nyúlok a telefonomhoz, és csak meleg fényeket kapcsolok fel:\nnyugodt hangulat = jobb alvás"
+      },
+      "sr": {
+        "t": "30 minuta pred spavanje ne diram telefon i palim samo topla svetla:\nmirna atmosfera = bolji san"
+      },
+      "it": {
+        "t": "non tocco il telefono 30 minuti prima di dormire e accendo solo luci calde:\natmosfera calma = sonno migliore"
+      },
+      "pt-BR": {
+        "t": "não mexo no celular 30 minutos antes de dormir e só acendo luzes quentes:\nclima calmo = sono melhor"
+      },
+      "ro": {
+        "t": "nu mă ating de telefon cu 30 de minute înainte de culcare și aprind doar lumini calde:\natmosferă calmă = somn mai bun"
+      },
+      "tr": {
+        "t": "uyumadan 30 dakika önce telefonuma dokunmuyorum ve sadece sıcak ışıkları yakıyorum:\nsakin ortam = daha iyi uyku"
+      },
+      "pl": {
+        "t": "30 minut przed snem nie dotykam telefonu i włączam tylko ciepłe światła:\nspokojny klimat = lepszy sen"
+      },
+      "el": {
+        "t": "δεν πιάνω το κινητό 30 λεπτά πριν τον ύπνο και ανάβω μόνο ζεστά φώτα:\nήρεμη ατμόσφαιρα = καλύτερος ύπνος"
+      },
+      "sk": {
+        "t": "30 minút pred spaním sa nedotknem mobilu a zapínam len teplé svetlá:\npokojná atmosféra = lepší spánok"
+      },
+      "de": {
+        "t": "30 minuten vor dem schlafen fass ich mein handy nicht an und mach nur warmes licht an:\nruhige stimmung = besserer schlaf"
+      },
+      "cs": {
+        "t": "30 minut před spaním nesahám na mobil a rozsvěcím jen teplá světla:\nklidná atmosféra = lepší spánek"
+      },
+      "es-419": {
+        "t": "no toco mi celular 30 minutos antes de dormir y solo prendo luces cálidas:\nambiente tranquilo = mejor sueño"
+      }
+    },
+    {
+      "image": "images/source/7717701108818283809/8.jpg",
+      "gabarit": "photo",
+      "fond": "images/propre/7717701108818283809/8.jpg",
+      "effacer": {
+        "textes": [
+          [
+            130,
+            655,
+            770,
+            790
+          ]
+        ]
+      },
+      "x": 0,
+      "centre": 0,
+      "largeur": 0,
+      "elements": [
+        {
+          "type": "incruste",
+          "id": "t",
+          "police": "tiktok",
+          "taille": 48.3,
+          "pas": 60.1,
+          "etroit": 0.96,
+          "largeur": 800,
+          "aligne": "centre",
+          "x": 450,
+          "cy": 716.4,
+          "ombre": true
+        }
+      ],
+      "fr": {
+        "t": "pique moi une habitude :)\nenregistre et abonne-toi <3"
+      },
+      "en": {
+        "t": "steal a habit from me :)\nsave and follow <3"
+      },
+      "hu": {
+        "t": "lopj el tőlem egy szokást :)\nmentsd el és kövess <3"
+      },
+      "sr": {
+        "t": "ukradi mi jednu naviku :)\nsačuvaj i zaprati <3"
+      },
+      "it": {
+        "t": "rubami un’abitudine :)\nsalva e seguimi <3"
+      },
+      "pt-BR": {
+        "t": "rouba um hábito meu :)\nsalva e me segue <3"
+      },
+      "ro": {
+        "t": "fură-mi un obicei :)\nsalvează și urmărește-mă <3"
+      },
+      "tr": {
+        "t": "benden bir alışkanlık kap :)\nkaydet ve takip et <3"
+      },
+      "pl": {
+        "t": "podkradnij mi jakiś nawyk :)\nzapisz i obserwuj <3"
+      },
+      "el": {
+        "t": "κλέψε μου μια συνήθεια :)\nαποθήκευσέ το και κάνε follow <3"
+      },
+      "sk": {
+        "t": "ukradni mi jeden zvyk :)\nulož si to a sleduj ma <3"
+      },
+      "de": {
+        "t": "klau dir eine gewohnheit :)\nspeichern und folgen <3"
+      },
+      "cs": {
+        "t": "ukradni mi jeden zvyk :)\nulož si to a sleduj mě <3"
+      },
+      "es-419": {
+        "t": "róbame un hábito :)\nguárdalo y sígueme <3"
+      }
+    }
+  ]
+}

@@ -425,6 +425,11 @@ export function rangerParLabel(
     || a.nom.localeCompare(b.nom));
 }
 
+/** 16/12 : les applications pour « Podz à créer », celle du label de la carte d'abord. */
+export function appsDAbord<T extends { cle: string }>(apps: readonly T[], app: string | null | undefined): T[] {
+  return [...apps.filter((a) => a.cle === app), ...apps.filter((a) => a.cle !== app)];
+}
+
 /** La ligne de chiffres d'une carte : slideshows, médiane, pic, posts à 100 k ou plus, abonnés. */
 export function ligneChiffres(p: Proposition): string {
   const c = p.chiffres;

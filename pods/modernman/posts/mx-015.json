@@ -1,0 +1,1847 @@
+{
+ "id": "mx-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+  "vues": 40800,
+  "publie_le": "2026-11-16",
+  "accroche": "HOW TO ACTUALLY FADE ACNE SCARS (and why they stay)"
+ },
+ "papier": "images/source/7708833618478632215/papier.jpg",
+ "titre": {
+  "en": "How to actually fade acne scars",
+  "hu": "Így halványítsd tényleg a pattanáshegeket",
+  "sr": "Kako stvarno da izbledite ožiljke od akni",
+  "it": "Come schiarire davvero le cicatrici da acne",
+  "pt-BR": "Como clarear de verdade as cicatrizes de acne",
+  "tr": "Akne izleri gerçekten nasıl soldurulur",
+  "de": "So verblassen Aknenarben wirklich"
+ },
+ "legendes": {
+  "en": "Sun, turnover and collagen 🗿 #acnescars #skincare #mensgrooming #glowup #selfimprovement",
+  "hu": "Nap, megújulás és kollagén 🗿 #pattanasheg #borapolas #ferfiapolas #glowup #onfejlesztes",
+  "sr": "Sunce, obnova i kolagen 🗿 #oziljciodakni #negakoze #muskanega #glowup #samorazvoj",
+  "it": "Sole, ricambio e collagene 🗿 #cicatriciacne #skincare #curauomo #glowup #crescitapersonale",
+  "pt-BR": "Sol, renovação e colágeno 🗿 #cicatrizesdeacne #skincare #cuidadosmasculinos #glowup #autocuidado",
+  "tr": "Güneş, yenilenme ve kolajen 🗿 #akneizi #ciltbakımı #erkekbakımı #glowup #kişiselgelişim",
+  "de": "Sonne, Erneuerung und Kollagen 🗿 #aknenarben #hautpflege #maennerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7702521616739814164"
+ },
+ "notes": "Son post du 16/11 (40,8 k vues), 5 slides : couverture, BEFORE | AFTER, TWO TYPES OF ACNE SCAR, HOW TO FIX IT (3 points), fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« FEED YOUR SKIN », la vraie capture de l'appli à droite, SANS logo ni nom de l'appli ; sa slide 4 dit « SLIDE FOR YOUR PLATE »). Les étiquettes de marque du tube de SPF et du flacon de rétinol floutées. Son @ de couverture retouché. Rétinol et derma roller sont des soins cosmétiques (pas des médicaments) : gardés, comme le veut ROUTINE.md du 14/12 ; « See a doctor » gardé.",
+ "images": {
+  "images/source/7708833618478632215/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+   "slide": 1
+  },
+  "images/source/7708833618478632215/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+   "slide": 2
+  },
+  "images/source/7708833618478632215/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+   "slide": 3
+  },
+  "images/source/7708833618478632215/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+   "slide": 4
+  },
+  "images/source/7708833618478632215/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+   "slide": 5
+  },
+  "images/source/7708833618478632215/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708833618478632215",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708833618478632215/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      161,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      194,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      339,
+      241,
+      402,
+      122
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      123,
+      424,
+      830,
+      122
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      210,
+      607,
+      657,
+      123
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      253,
+      758,
+      556,
+      58
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      378,
+      1796,
+      326,
+      40
+     ],
+     "efface": [
+      0,
+      50
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      247,
+      960,
+      520
+     ],
+     "taille": 157,
+     "espace": 0.05,
+     "pas": 1.166,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      40,
+      764,
+      1000,
+      56
+     ],
+     "taille": 47,
+     "espace": 0.07,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nACTUALLY FADE\n*ACNE SCARS*",
+    "s": "(and why they stay)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY HALVÁNYÍTSD\nTÉNYLEG A\n*PATTANÁSHEGEKET*",
+    "s": "(és miért maradnak meg)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO STVARNO\nDA IZBLEDIŠ\n*OŽILJKE OD AKNI*",
+    "s": "(i zašto ostaju)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SCHIARIRE\nDAVVERO LE\n*CICATRICI DA ACNE*",
+    "s": "(e perché restano)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO CLAREAR\nDE VERDADE AS\n*CICATRIZES*",
+    "s": "(de acne, e por que elas ficam)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*AKNE İZLERİ*\nGERÇEKTEN NASIL\nSOLDURULUR",
+    "s": "(ve neden geçmezler)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO VERBLASSEN\n*AKNENARBEN*\nWIRKLICH",
+    "s": "(und warum sie bleiben)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708833618478632215/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      161,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      194,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      32,
+      384,
+      498,
+      152
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      550,
+      384,
+      470,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      280,
+      1528,
+      400,
+      58
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE FOR WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ: ITT A MIÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ ZAŠTO",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "DESLIZE E ENTENDA",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCHE FÜR DAS WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708833618478632215/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      161,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      194,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      206,
+      277,
+      665,
+      107
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      281,
+      435,
+      516,
+      108
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      178,
+      1057,
+      802,
+      51
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      93,
+      1121,
+      887,
+      44
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      237,
+      1168,
+      613,
+      37
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      132,
+      1315,
+      815,
+      60
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      93,
+      1373,
+      892,
+      63
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      118,
+      1433,
+      843,
+      62
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      343,
+      1495,
+      393,
+      51
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      187,
+      1640,
+      573,
+      60
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      283,
+      960,
+      300
+     ],
+     "taille": 136,
+     "espace": 0.045,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "l1",
+     "type": "intertitre",
+     "box": [
+      40,
+      1063,
+      480,
+      60
+     ],
+     "taille": 53.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "rouge"
+    },
+    {
+     "id": "l2",
+     "type": "intertitre",
+     "box": [
+      560,
+      1063,
+      480,
+      60
+     ],
+     "taille": 53.5,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "rouge"
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "box": [
+      80,
+      1127,
+      400,
+      100
+     ],
+     "taille": 33.5,
+     "pas": 1.4,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "box": [
+      600,
+      1127,
+      400,
+      100
+     ],
+     "taille": 33.5,
+     "pas": 1.4,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "grisfonce"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      95,
+      1321,
+      890,
+      250
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.255,
+     "lignes": 4,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1648,
+      692,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.025,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "TWO TYPES OF\n*ACNE SCAR*",
+    "l1": "PITTED",
+    "l2": "FLAT MARKS",
+    "c1": "Lost collagen leaves a dent",
+    "c2": "Leftover pigment that fades",
+    "p": "Scars are lost *collagen* plus leftover *pigment*, and you can ~rebuild both~. Painful lumps? *See a doctor*.",
+    "f": "SLIDE, FIX 2 IS THE KEY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "KÉTFÉLE\n*PATTANÁSHEG*",
+    "l1": "BEMÉLYEDT",
+    "l2": "LAPOS FOLTOK",
+    "c1": "Az elveszett kollagén gödröt hagy",
+    "c2": "Megmaradt pigment, ami halványul",
+    "p": "A heg elveszett *kollagén* és maradék *pigment*, és ~mindkettő pótolható~. Fájó csomók? *Menj orvoshoz*.",
+    "f": "LAPOZZ, A 2. A KULCS",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "DVE VRSTE\n*OŽILJAKA OD AKNI*",
+    "l1": "UDUBLJENI",
+    "l2": "RAVNE FLEKE",
+    "c1": "Izgubljeni kolagen ostavlja udubljenje",
+    "c2": "Zaostali pigment koji bledi",
+    "p": "Ožiljci su izgubljeni *kolagen* i zaostali *pigment*, a ~oba možeš obnoviti~. Bolne kvržice? *Idi kod lekara*.",
+    "f": "PREVUCI, KORAK 2 JE KLJUČ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "DUE TIPI DI\n*CICATRICI DA ACNE*",
+    "l1": "INCAVATE",
+    "l2": "MACCHIE PIATTE",
+    "c1": "Il collagene perso lascia un solco",
+    "c2": "Pigmento residuo che sbiadisce",
+    "p": "Le cicatrici sono *collagene* perso più *pigmento* residuo, e ~puoi ricostruire entrambi~. Noduli dolorosi? *Vai da un medico*.",
+    "f": "SCORRI, IL 2 È LA CHIAVE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "DOIS TIPOS DE\n*CICATRIZ DE ACNE*",
+    "l1": "AFUNDADAS",
+    "l2": "MANCHAS PLANAS",
+    "c1": "O colágeno perdido deixa um buraco",
+    "c2": "Pigmento que sobrou e vai clareando",
+    "p": "Cicatrizes são *colágeno* perdido mais *pigmento* que sobrou, e dá para ~reconstruir os dois~. Caroços doloridos? *Procure um médico*.",
+    "f": "DESLIZE, O 2 É A CHAVE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "İKİ TÜR\n*AKNE İZİ*",
+    "l1": "ÇUKUR",
+    "l2": "DÜZ LEKELER",
+    "c1": "Kaybolan kolajen çukur bırakır",
+    "c2": "Zamanla solan artık pigment",
+    "p": "İzler kaybolan *kolajen* ve artık *pigmenttir*, ve ~ikisini de yeniden kurabilirsin~. Ağrılı şişlikler mi? *Doktora git*.",
+    "f": "KAYDIR, 2 NUMARA ANAHTAR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ZWEI ARTEN VON\n*AKNENARBEN*",
+    "l1": "EINGESUNKEN",
+    "l2": "FLACHE MALE",
+    "c1": "Verlorenes Kollagen hinterlässt eine Delle",
+    "c2": "Restpigment, das verblasst",
+    "p": "Narben sind verlorenes *Kollagen* plus *Restpigment*, und ~du kannst beides aufbauen~. Knoten, die schmerzen? *Geh zum Arzt*.",
+    "f": "WISCHE, FIX 2 ZÄHLT",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708833618478632215/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      161,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      194,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      205,
+      270,
+      665,
+      115
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      55,
+      491,
+      541,
+      65
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      56,
+      563,
+      498,
+      39
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      55,
+      613,
+      593,
+      47
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      54,
+      663,
+      583,
+      47
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      55,
+      851,
+      524,
+      66
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      56,
+      923,
+      569,
+      47
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      54,
+      972,
+      622,
+      48
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      54,
+      1023,
+      513,
+      39
+     ]
+    },
+    {
+     "id": "e11",
+     "type": "efface",
+     "box": [
+      55,
+      1211,
+      476,
+      65
+     ]
+    },
+    {
+     "id": "e12",
+     "type": "efface",
+     "box": [
+      53,
+      1283,
+      621,
+      47
+     ]
+    },
+    {
+     "id": "e13",
+     "type": "efface",
+     "box": [
+      53,
+      1333,
+      626,
+      47
+     ]
+    },
+    {
+     "id": "e14",
+     "type": "efface",
+     "box": [
+      55,
+      1383,
+      368,
+      39
+     ]
+    },
+    {
+     "id": "e15",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      281,
+      960,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "fl1",
+     "type": "flou",
+     "box": [
+      826,
+      458,
+      80,
+      250
+     ]
+    },
+    {
+     "id": "fl2",
+     "type": "flou",
+     "box": [
+      830,
+      990,
+      104,
+      130
+     ]
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      63,
+      497,
+      660,
+      64
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      62,
+      569,
+      615,
+      153
+     ],
+     "taille": 37.5,
+     "pas": 1.333,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      63,
+      857,
+      660,
+      64
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      62,
+      929,
+      615,
+      153
+     ],
+     "taille": 37.5,
+     "pas": 1.333,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      63,
+      1217,
+      660,
+      64
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      62,
+      1289,
+      615,
+      153
+     ],
+     "taille": 37.5,
+     "pas": 1.333,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "h1": "01 / *Tinted SPF daily*",
+    "b1": "UV darkens marks and slows\nhealing. A tinted SPF blocks it and\nevens the tone while skin repairs.",
+    "h2": "02 / *Retinol at night*",
+    "b2": "Retinol speeds cell turnover and signals new collagen, so marks fade and the texture smooths out.",
+    "h3": "03 / *Derma rolling*",
+    "b3": "A 0.25mm roller used lightly once a\nweek triggers collagen repair. Never\nroll over active acne.",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "h1": "01 / *Színezett SPF naponta*",
+    "b1": "Az UV sötétíti a foltokat és lassítja a gyógyulást. A színezett SPF kiszűri, és kiegyenlíti a tónust.",
+    "h2": "02 / *Retinol este*",
+    "b2": "A retinol gyorsítja a sejtmegújulást és új kollagént indít, így a foltok halványulnak, a bőr kisimul.",
+    "h3": "03 / *Dermaroller*",
+    "b3": "Egy 0,25 mm-es roller hetente egyszer, finoman, beindítja a kollagén javítását. Aktív pattanáson soha.",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "h1": "01 / *Tonirani SPF svaki dan*",
+    "b1": "UV potamni fleke i usporava zarastanje. Tonirani SPF ga blokira i ujednačava ten dok se koža obnavlja.",
+    "h2": "02 / *Retinol uveče*",
+    "b2": "Retinol ubrzava obnovu ćelija i podstiče novi kolagen, pa fleke blede, a tekstura se izravnava.",
+    "h3": "03 / *Derma roler*",
+    "b3": "Roler od 0,25 mm, nežno jednom nedeljno, pokreće obnovu kolagena. Nikad preko aktivnih akni.",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLE*",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "h1": "01 / *SPF colorato*",
+    "b1": "Gli UV scuriscono i segni e rallentano la guarigione. Un SPF colorato ogni giorno li blocca e uniforma il tono.",
+    "h2": "02 / *Retinolo la sera*",
+    "b2": "Il retinolo accelera il ricambio cellulare e stimola nuovo collagene: i segni sbiadiscono, la grana si leviga.",
+    "h3": "03 / *Dermaroller*",
+    "b3": "Un roller da 0,25 mm, leggero, una volta a settimana avvia la riparazione del collagene. Mai sull'acne attiva.",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "h1": "01 / *FPS com cor todo dia*",
+    "b1": "O UV escurece as marcas e atrasa a cicatrização. Um FPS com cor bloqueia e uniformiza o tom.",
+    "h2": "02 / *Retinol à noite*",
+    "b2": "O retinol acelera a renovação celular e estimula colágeno novo: as marcas clareiam e a textura alisa.",
+    "h3": "03 / *Dermaroller*",
+    "b3": "Um roller de 0,25 mm, de leve, uma vez por semana ativa o reparo do colágeno. Nunca sobre acne ativa.",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "h1": "01 / *Her gün renkli SPF*",
+    "b1": "UV lekeleri koyulaştırır ve iyileşmeyi yavaşlatır. Renkli SPF onu engeller ve cilt onarılırken tonu eşitler.",
+    "h2": "02 / *Gece retinol*",
+    "b2": "Retinol hücre yenilenmesini hızlandırır ve yeni kolajeni tetikler; lekeler solar, doku pürüzsüzleşir.",
+    "h3": "03 / *Derma roller*",
+    "b3": "0,25 mm'lik roller, haftada bir hafifçe, kolajen onarımını başlatır. Aktif sivilcenin üzerinde asla.",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *PACKST* DU ES AN",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "h1": "01 / *Getönter LSF täglich*",
+    "b1": "UV dunkelt Male nach und bremst die Heilung. Ein getönter LSF blockt es und gleicht den Ton aus.",
+    "h2": "02 / *Retinol am Abend*",
+    "b2": "Retinol beschleunigt die Zellerneuerung und regt neues Kollagen an: Male verblassen, die Haut wird glatter.",
+    "h3": "03 / *Dermaroller*",
+    "b3": "Ein 0,25-mm-Roller, sanft einmal pro Woche, startet die Kollagenreparatur. Nie über aktive Akne.",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7708833618478632215/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      281,
+      960,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.045,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      63,
+      497,
+      565,
+      64
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      62,
+      569,
+      550,
+      203
+     ],
+     "taille": 37.5,
+     "pas": 1.333,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      63,
+      857,
+      565,
+      64
+     ],
+     "taille": 50,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      62,
+      929,
+      560,
+      303
+     ],
+     "taille": 37.5,
+     "pas": 1.333,
+     "lignes": 6,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      660,
+      450,
+      420,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7708833618478632215/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "FEED YOUR *SKIN*",
+    "h1": "01 / *Protein every meal*",
+    "b1": "Collagen is built from protein. Spread it across your meals, not just dinner.",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "TÁPLÁLD A *BŐRÖD*",
+    "h1": "01 / *Mindig fehérje*",
+    "b1": "A kollagén fehérjéből épül. Oszd el az étkezéseid között, ne csak vacsorára.",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "HRANI SVOJU *KOŽU*",
+    "h1": "01 / *Uvek protein*",
+    "b1": "Kolagen se gradi od proteina. Rasporedi ga kroz obroke, ne samo uz večeru.",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "NUTRI LA TUA *PELLE*",
+    "h1": "01 / *Sempre proteine*",
+    "b1": "Il collagene si costruisce con le proteine. Distribuiscile nei pasti, non solo a cena.",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "ALIMENTE SUA *PELE*",
+    "h1": "01 / *Sempre proteína*",
+    "b1": "O colágeno é feito de proteína. Divida entre as refeições, não só no jantar.",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "CİLDİNİ *BESLE*",
+    "h1": "01 / *Her öğünde protein*",
+    "b1": "Kolajen proteinden yapılır. Sadece akşam yemeğine değil, tüm öğünlere yay.",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "NÄHRE DEINE *HAUT*",
+    "h1": "01 / *Immer Eiweiß*",
+    "b1": "Kollagen wird aus Eiweiß gebaut. Verteile es über deine Mahlzeiten, nicht nur abends.",
+    "h2": "02 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708833618478632215/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      91,
+      161,
+      877,
+      32
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      88,
+      194,
+      152,
+      32
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      265,
+      549,
+      534,
+      107
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      165,
+      708,
+      733,
+      107
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      198,
+      867,
+      667,
+      119
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      214,
+      1026,
+      631,
+      107
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      247,
+      1242,
+      568,
+      54
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      403,
+      1421,
+      293,
+      56
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      134,
+      1517,
+      810,
+      68
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      439,
+      1613,
+      203,
+      56
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      555,
+      960,
+      640
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      80,
+      1248,
+      920,
+      110
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1427,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "IT'S NOT THE\nSCARS. IT'S YOUR\nSUN, TURNOVER\nAND COLLAGEN",
+    "r": "(SAVE THIS FOR LATER)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "NEM A HEGEK.\nHANEM A NAP, A\nMEGÚJULÁS ÉS A\nKOLLAGÉN",
+    "r": "(MENTSD EL KÉSŐBBRE)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "NISU OŽILJCI.\nNEGO SUNCE,\nOBNOVA ĆELIJA\nI KOLAGEN",
+    "r": "(SAČUVAJ ZA KASNIJE)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "NON SONO LE\nCICATRICI. È IL\nSOLE, IL RICAMBIO\nE IL COLLAGENE",
+    "r": "(SALVALO PER DOPO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "NÃO SÃO AS\nCICATRIZES. É O\nSOL, A RENOVAÇÃO\nE O COLÁGENO",
+    "r": "(SALVE PARA DEPOIS)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "SORUN İZLER\nDEĞİL. GÜNEŞ,\nHÜCRE YENİLENMESİ\nVE KOLAJEN",
+    "r": "(SONRASI İÇİN KAYDET)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ES SIND NICHT\nDIE NARBEN. ES IST\nSONNE, ERNEUERUNG\nUND KOLLAGEN",
+    "r": "(SPEICHERE ES FÜR SPÄTER)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

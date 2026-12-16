@@ -1,0 +1,593 @@
+{
+ "id": "ps-041",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7635948783548861718",
+  "vues": 23100,
+  "publie_le": "2026-05-04",
+  "accroche": "things to start collecting"
+ },
+ "titre": {
+  "en": "things to start collecting",
+  "hu": "dolgok, amiket érdemes gyűjteni",
+  "sr": "stvari koje možeš da počneš da skupljaš",
+  "it": "cose da iniziare a collezionare",
+  "ro": "lucruri pe care să începi să le colecționezi",
+  "pt-BR": "coisas para começar a colecionar",
+  "tr": "biriktirmeye başlayabileceğin şeyler"
+ },
+ "legendes": {
+  "en": "what do you collect?\n\n#collecting #collections #slowliving",
+  "hu": "te mit gyűjtesz?\n\n#gyűjtés #gyűjtemény #lassúélet",
+  "sr": "šta ti skupljaš?\n\n#skupljanje #kolekcija #sporiživot",
+  "it": "tu cosa collezioni?\n\n#collezionare #collezione #slowliving",
+  "ro": "tu ce colecționezi?\n\n#colectionare #colectie #slowliving",
+  "pt-BR": "o que você coleciona?\n\n#colecionar #colecao #slowliving",
+  "tr": "sen ne biriktiriyorsun?\n\n#koleksiyon #biriktirmek #yavaşyaşam"
+ },
+ "musique": {
+  "titre": "som original (sa musique)",
+  "url": "https://www.tiktok.com/music/som-original-7598031709590457108"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7560793699752348950/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7570296051882593558/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 3
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  },
+  "images/source/7560793699752348950/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 4
+  },
+  "images/source/7570296051882593558/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 4
+  }
+ },
+ "notes": "Remake d'un post prouvé de @helidoe (second compte modèle du label) : « things to start collecting » (23,1 k vues, 4/5/2026). Son accroche, sa structure (une idée par slide, une phrase en minuscules) et son nombre de slides ; SANS IA. Ses photos (une par slide, son texte dessus, des marques et des visages) ne se nettoient pas sans IA : chaque idée est posée sur les fonds propres du podz (ses slides de @psychlab0, son texte effacé par `npm run fond`), une photo par slide comme chez elle. Ses idées ; « mini perfumes » (des flacons de marque) devient la slide Sophia (collectionner ce qu'on apprend), au milieu, 5e sur 9. Ses vieux livres du 2/10 et du 13/10, son salon baroque, sa rue sous la pluie (enseignes floutées). Aucune autre appli ni marque citée, aucun chiffre en Cormorant, aucune célébrité.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "things to start\ncollecting"
+   },
+   "hu": {
+    "c": "dolgok, amiket\nérdemes gyűjteni"
+   },
+   "sr": {
+    "c": "stvari koje možeš\nda počneš da skupljaš"
+   },
+   "it": {
+    "c": "cose da iniziare\na collezionare"
+   },
+   "ro": {
+    "c": "lucruri pe care\nsă începi să le colecționezi"
+   },
+   "pt-BR": {
+    "c": "coisas para começar\na colecionar"
+   },
+   "tr": {
+    "c": "biriktirmeye\nbaşlayabileceğin şeyler"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "unique mugs"
+   },
+   "hu": {
+    "d": "különleges bögrék"
+   },
+   "sr": {
+    "d": "neobične šolje"
+   },
+   "it": {
+    "d": "tazze originali"
+   },
+   "ro": {
+    "d": "căni deosebite"
+   },
+   "pt-BR": {
+    "d": "canecas diferentes"
+   },
+   "tr": {
+    "d": "sıra dışı kupalar"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "birthday cards"
+   },
+   "hu": {
+    "d": "születésnapi képeslapok"
+   },
+   "sr": {
+    "d": "rođendanske čestitke"
+   },
+   "it": {
+    "d": "biglietti di compleanno"
+   },
+   "ro": {
+    "d": "felicitări de ziua ta"
+   },
+   "pt-BR": {
+    "d": "cartões de aniversário"
+   },
+   "tr": {
+    "d": "doğum günü kartları"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "pressed flowers"
+   },
+   "hu": {
+    "d": "préselt virágok"
+   },
+   "sr": {
+    "d": "presovano cveće"
+   },
+   "it": {
+    "d": "fiori pressati"
+   },
+   "ro": {
+    "d": "flori presate"
+   },
+   "pt-BR": {
+    "d": "flores prensadas"
+   },
+   "tr": {
+    "d": "kurutulmuş çiçekler"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "things you learn, one lesson a day",
+    "d": "I use the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "amit megtanulsz, napi egy lecke",
+    "d": "A Sophia alkalmazást használom: tanárok által írt rövid leckék (történelem, filozófia, tudomány), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "ono što naučiš, jedna lekcija dnevno",
+    "d": "Koristim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "le cose che impari, una lezione al giorno",
+    "d": "Uso l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "ce înveți, câte o lecție pe zi",
+    "d": "Folosesc aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "o que você aprende, uma lição por dia",
+    "d": "Eu uso o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "öğrendiğin şeyler, günde bir ders",
+    "d": "Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/3.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "little trinkets from different countries"
+   },
+   "hu": {
+    "d": "apró emléktárgyak különböző országokból"
+   },
+   "sr": {
+    "d": "sitni suveniri iz raznih zemalja"
+   },
+   "it": {
+    "d": "piccoli ninnoli da paesi diversi"
+   },
+   "ro": {
+    "d": "mici suveniruri din țări diferite"
+   },
+   "pt-BR": {
+    "d": "lembrancinhas de países diferentes"
+   },
+   "tr": {
+    "d": "farklı ülkelerden küçük hatıralar"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      725,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "matchboxes"
+   },
+   "hu": {
+    "d": "gyufásdobozok"
+   },
+   "sr": {
+    "d": "kutije šibica"
+   },
+   "it": {
+    "d": "scatole di fiammiferi"
+   },
+   "ro": {
+    "d": "cutii de chibrituri"
+   },
+   "pt-BR": {
+    "d": "caixas de fósforo"
+   },
+   "tr": {
+    "d": "kibrit kutuları"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      560,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "your dreams, written down every morning"
+   },
+   "hu": {
+    "d": "az álmaid, minden reggel leírva"
+   },
+   "sr": {
+    "d": "tvoji snovi, zapisani svakog jutra"
+   },
+   "it": {
+    "d": "i tuoi sogni, scritti ogni mattina"
+   },
+   "ro": {
+    "d": "visele tale, notate în fiecare dimineață"
+   },
+   "pt-BR": {
+    "d": "seus sonhos, anotados toda manhã"
+   },
+   "tr": {
+    "d": "her sabah yazıya geçirilmiş rüyaların"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/4.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      690,
+      840,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "d": "sugar and salt packets"
+   },
+   "hu": {
+    "d": "cukros és sós tasakok"
+   },
+   "sr": {
+    "d": "kesice šećera i soli"
+   },
+   "it": {
+    "d": "bustine di zucchero e sale"
+   },
+   "ro": {
+    "d": "plicuri de zahăr și sare"
+   },
+   "pt-BR": {
+    "d": "sachês de açúcar e sal"
+   },
+   "tr": {
+    "d": "şeker ve tuz paketleri"
+   }
+  }
+ ]
+}

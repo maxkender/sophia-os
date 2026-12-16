@@ -1,0 +1,254 @@
+{
+ "post_id": "7705201748050300180",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 280,
+      "l": 1900,
+      "taille": 96,
+      "texte": "10/10 hábitos para volverte descaradamente inolvidable"
+     },
+     {
+      "t": "image",
+      "x": 124,
+      "y": 808,
+      "l": 1612,
+      "h": 1560,
+      "source": "sources/7705201748050300180_1.jpg",
+      "boite": [
+       124,
+       808,
+       1612,
+       1560
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 124,
+      "y": 2400,
+      "l": 1612,
+      "taille": 40,
+      "texte": "(edición nicho)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1. book the trip",
+      "the same week"
+     ],
+     "texte": "1. reserva el viaje esa misma semana"
+    },
+    "T2": {
+     "en": [
+      "don’t wait for the perfect time"
+     ],
+     "texte": "no esperes el momento perfecto"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. dive in before you",
+      "check how cold it is"
+     ],
+     "texte": "2. tírate antes de comprobar lo fría que está"
+    },
+    "T2": {
+     "en": [
+      "everyone else follows"
+     ],
+     "texte": "los demás te siguen"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. ask the old guy at the",
+      "bar for his best story"
+     ],
+     "texte": "3. pídele al señor mayor del bar su mejor historia"
+    },
+    "T1b": {
+     "en": [
+      "he’s been waiting for someone to ask"
+     ],
+     "texte": "lleva tiempo esperando que alguien se la pida"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. get lost in a new",
+      "city on purpose"
+     ],
+     "texte": "4. piérdete a propósito en una ciudad nueva"
+    },
+    "T1b": {
+     "en": [
+      "no map, no plan"
+     ],
+     "texte": "sin mapa, sin plan"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5. sing at karaoke",
+      "like no one’s there"
+     ],
+     "texte": "5. canta en el karaoke como si no hubiera nadie"
+    },
+    "T2": {
+     "en": [
+      "commit to it"
+     ],
+     "texte": "a tope"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. dance first when",
+      "no one else will"
+     ],
+     "texte": "6. baila primero cuando nadie se atreve"
+    },
+    "T1b": {
+     "en": [
+      "they’ll talk about it for weeks"
+     ],
+     "texte": "hablarán de ello durante semanas"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "8": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "7. say yes before",
+      "you overthink it"
+     ],
+     "texte": "7. di que sí antes de pensarlo demasiado"
+    },
+    "T1b": {
+     "en": [
+      "the best nights start this way"
+     ],
+     "texte": "las mejores noches empiezan así"
+    },
+    "T2": {
+     "en": [
+      "send this to who you’d do it with"
+     ],
+     "texte": "manda esto a quien lo harías"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "9": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#fdfdfd",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 60,
+      "y": 70,
+      "l": 960,
+      "taille": 56,
+      "texte": "sé la persona que recuerdan.",
+      "align": "centre"
+     },
+     {
+      "t": "image",
+      "x": 290,
+      "y": 250,
+      "l": 500,
+      "h": 603,
+      "source": "assets/sophia/es/accueil.jpg",
+      "boite": [
+       0,
+       120,
+       739,
+       890
+      ]
+     },
+     {
+      "t": "image",
+      "x": 330,
+      "y": 890,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 90,
+      "y": 1100,
+      "l": 900,
+      "taille": 34,
+      "texte": "una cosa nueva al día: 5 min en [[la app Sophia.]] hoy: por qué el cielo es azul",
+      "align": "centre"
+     }
+    ]
+   }
+  }
+ }
+}

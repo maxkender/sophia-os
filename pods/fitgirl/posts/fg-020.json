@@ -1,0 +1,3894 @@
+{
+ "id": "fg-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+  "vues": 29200,
+  "publie_le": "2026-10-08",
+  "accroche": "Why doesn't my glute get rounder even though I train hard? · the upper glute and 4 exercises"
+ },
+ "titre": {
+  "en": "why doesn't my glute get rounder even though i train hard?",
+  "hu": "miért nem lesz kerekebb a fenekem, pedig keményen edzek?",
+  "sr": "zašto mi se zadnjica ne zaobljava iako jako treniram?",
+  "it": "perché il mio gluteo non diventa rotondo anche se mi alleno duro?",
+  "ro": "de ce fesierii mei nu se rotunjesc deși mă antrenez din greu?",
+  "pt-BR": "por que meu glúteo não fica redondo mesmo treinando pesado?",
+  "tr": "kalçam neden yuvarlaklaşmıyor, bu kadar sıkı çalışsam da?"
+ },
+ "legendes": {
+  "en": "the upper glute is the missing piece 🤍 save it for your next glute day\n\n#gluteworkout #upperglute #gymgirl #workoutplan #gymtok",
+  "hu": "a felső farizom a hiányzó darab 🤍 mentsd el a következő fenéknapra\n\n#fenékedzés #farizom #fitness #edzésterv #fitlány",
+  "sr": "gornji gluteus je deo koji nedostaje 🤍 sačuvaj za sledeći trening\n\n#treningzaguzu #gluteus #fitness #planteninga #fitgirl",
+  "it": "il gluteo alto è il pezzo mancante 🤍 salvalo per il prossimo giorno glutei\n\n#allenamentoglutei #glutei #fitness #schedaallenamento #gymgirl",
+  "ro": "fesierul de sus e piesa care lipsește 🤍 salvează pentru următoarea zi de fesieri\n\n#antrenamentfesieri #fesieri #fitness #planantrenament #gymgirl",
+  "pt-BR": "o glúteo superior é a peça que falta 🤍 salva pro próximo treino de glúteo\n\n#treinodegluteo #gluteos #fitness #treino #treinofeminino",
+  "tr": "eksik parça üst kalça 🤍 bir sonraki kalça günün için kaydet\n\n#kalçaantrenmanı #kalça #fitness #antrenmanplanı #gymgirl"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/son-7660328127243012872"
+ },
+ "notes": "Son post « Why doesn't my glute get rounder even though I train hard? » (29 k vues) : sa couverture photo, la carte du haut du fessier et quatre fiches d'exercice. Ses slides en 4:5 mises en 9:16 sans IA (`npm run reprendre -- 7694357465353178399 --etendre`, sa couverture photo avec `--remplir 1`, qui sort du cadre l'élastique à marque ; le reste de la marque sur la gourde flouté). Sa phrase de couverture effacée rangée par rangée sur son tapis rayé (`lisse: \"rangees\"`, ajouté au moteur) et réécrite en Source Serif 4 italique 400 (OFL) ; ses fiches relevées par couleur (noir, rose, vert, accent dans la ligne), réécrites en Oswald et Inter. Sa slide Gymeo (sa dernière) devient la slide Calyra en 4e sur 7 : sa question traduite, ses paragraphes réécrits sur la protéine (le témoignage « I use the Calyra app »), la vraie capture à la place de ses deux téléphones, ses six cases sur les repas, son logo retiré.",
+ "images": {
+  "images/siennes/7694357465353178399/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 1
+  },
+  "images/siennes/7694357465353178399/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 2
+  },
+  "images/siennes/7694357465353178399/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 3
+  },
+  "images/siennes/7694357465353178399/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 7
+  },
+  "images/siennes/7694357465353178399/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 4
+  },
+  "images/siennes/7694357465353178399/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 5
+  },
+  "images/siennes/7694357465353178399/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7694357465353178399",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7694357465353178399/1.jpg",
+   "zones": [
+    {
+     "id": "rangees_a",
+     "type": "efface",
+     "lisse": "rangees",
+     "box": [
+      60,
+      515,
+      976,
+      635
+     ]
+    },
+    {
+     "id": "rangees_b",
+     "type": "efface",
+     "lisse": "rangees",
+     "box": [
+      130,
+      1150,
+      870,
+      90
+     ]
+    },
+    {
+     "id": "rangees_c",
+     "type": "efface",
+     "lisse": "rangees",
+     "box": [
+      130,
+      1240,
+      820,
+      78
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "doux": 9,
+     "box": [
+      0,
+      1540,
+      74,
+      210
+     ]
+    },
+    {
+     "id": "q0",
+     "type": "texte",
+     "police": "italiqueFin",
+     "policeAccent": "italiqueFin",
+     "accent": "#B6375F",
+     "couleur": "#141213",
+     "etire": 0.75,
+     "lignes": 1,
+     "taille": 188.2,
+     "tailles": {
+      "en": 184.0,
+      "hu": 188.2,
+      "sr": 188.2,
+      "it": 188.2,
+      "ro": 181.9,
+      "pt-BR": 178.2,
+      "tr": 169.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      477,
+      960,
+      187
+     ],
+     "masque": "#141213",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "q1",
+     "type": "texte",
+     "police": "italiqueFin",
+     "policeAccent": "italiqueFin",
+     "accent": "#B6375F",
+     "couleur": "#141213",
+     "etire": 0.75,
+     "lignes": 1,
+     "taille": 188.2,
+     "tailles": {
+      "en": 184.0,
+      "hu": 188.2,
+      "sr": 188.2,
+      "it": 188.2,
+      "ro": 181.9,
+      "pt-BR": 178.2,
+      "tr": 169.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      643,
+      960,
+      187
+     ],
+     "masque": "#141213",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "texte",
+     "police": "italiqueFin",
+     "policeAccent": "italiqueFin",
+     "accent": "#B6375F",
+     "couleur": "#141213",
+     "etire": 0.75,
+     "lignes": 1,
+     "taille": 188.2,
+     "tailles": {
+      "en": 184.0,
+      "hu": 188.2,
+      "sr": 188.2,
+      "it": 188.2,
+      "ro": 181.9,
+      "pt-BR": 178.2,
+      "tr": 169.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      793,
+      960,
+      187
+     ],
+     "masque": "#141213",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "texte",
+     "police": "italiqueFin",
+     "policeAccent": "italiqueFin",
+     "accent": "#B6375F",
+     "couleur": "#141213",
+     "etire": 0.75,
+     "lignes": 1,
+     "taille": 188.2,
+     "tailles": {
+      "en": 184.0,
+      "hu": 188.2,
+      "sr": 188.2,
+      "it": 188.2,
+      "ro": 181.9,
+      "pt-BR": 178.2,
+      "tr": 169.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      955,
+      960,
+      187
+     ],
+     "masque": "#141213",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "id": "q4",
+     "type": "texte",
+     "police": "italiqueFin",
+     "policeAccent": "italiqueFin",
+     "accent": "#B6375F",
+     "couleur": "#141213",
+     "etire": 0.75,
+     "lignes": 1,
+     "taille": 188.2,
+     "tailles": {
+      "en": 184.0,
+      "hu": 188.2,
+      "sr": 188.2,
+      "it": 188.2,
+      "ro": 181.9,
+      "pt-BR": 178.2,
+      "tr": 169.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      1123,
+      960,
+      187
+     ],
+     "masque": "#141213",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    }
+   ],
+   "en": {
+    "q0": "*“*Why doesn’t my",
+    "q1": "glute",
+    "q2": "*get rounder*",
+    "q3": "even though",
+    "q4": "I train hard?*”*"
+   },
+   "hu": {
+    "q0": "*„*Miért nem lesz",
+    "q1": "a fenekem",
+    "q2": "*kerekebb,*",
+    "q3": "pedig keményen",
+    "q4": "edzek?*”*"
+   },
+   "sr": {
+    "q0": "*„*Zašto mi se",
+    "q1": "zadnjica ne",
+    "q2": "*zaobljava*",
+    "q3": "iako jako",
+    "q4": "treniram?*”*"
+   },
+   "it": {
+    "q0": "*“*Perché il mio",
+    "q1": "gluteo non",
+    "q2": "*diventa rotondo*",
+    "q3": "anche se mi",
+    "q4": "alleno duro?*”*"
+   },
+   "ro": {
+    "q0": "*„*De ce fesierii",
+    "q1": "mei nu se",
+    "q2": "*rotunjesc*",
+    "q3": "deși mă antrenez",
+    "q4": "din greu?*”*"
+   },
+   "pt-BR": {
+    "q0": "*“*Por que meu",
+    "q1": "glúteo não",
+    "q2": "*fica redondo*",
+    "q3": "mesmo eu",
+    "q4": "treinando duro?*”*"
+   },
+   "tr": {
+    "q0": "*“*Kalçam neden",
+    "q1": "bir türlü",
+    "q2": "*yuvarlaklaşmıyor,*",
+    "q3": "bu kadar sıkı",
+    "q4": "çalışsam da?*”*"
+   }
+  },
+  {
+   "image": "images/siennes/7694357465353178399/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#D14768",
+     "lignes": 1,
+     "taille": 87.1,
+     "tailles": {
+      "en": 87.1,
+      "hu": 87.1,
+      "sr": 87.1,
+      "it": 87.1,
+      "ro": 87.1,
+      "pt-BR": 87.1,
+      "tr": 87.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      100,
+      314,
+      880,
+      87
+     ],
+     "etire": 0.949,
+     "lisse": true,
+     "efface": [
+      232,
+      321,
+      617,
+      90
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#191817",
+     "lignes": 2,
+     "taille": 86.4,
+     "tailles": {
+      "en": 86.4,
+      "hu": 86.4,
+      "sr": 86.4,
+      "it": 86.4,
+      "ro": 86.4,
+      "pt-BR": 86.4,
+      "tr": 86.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 0.974,
+     "box": [
+      100,
+      420,
+      880,
+      172
+     ],
+     "etire": 0.951,
+     "lisse": true,
+     "efface": [
+      180,
+      410,
+      722,
+      174
+     ]
+    },
+    {
+     "id": "av",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#CA4867",
+     "lignes": 1,
+     "taille": 45.2,
+     "tailles": {
+      "en": 45.2,
+      "hu": 45.2,
+      "sr": 45.2,
+      "it": 45.2,
+      "ro": 45.2,
+      "pt-BR": 45.2,
+      "tr": 45.2
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      556,
+      758,
+      464,
+      46
+     ],
+     "lisse": true,
+     "efface": [
+      548,
+      758,
+      166,
+      54
+     ]
+    },
+    {
+     "id": "av2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#171614",
+     "lignes": 2,
+     "taille": 39.9,
+     "tailles": {
+      "en": 39.9,
+      "hu": 39.9,
+      "sr": 39.9,
+      "it": 39.9,
+      "ro": 39.9,
+      "pt-BR": 39.9,
+      "tr": 39.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.079,
+     "box": [
+      555,
+      820,
+      465,
+      84
+     ],
+     "etire": 0.968,
+     "lisse": true,
+     "efface": [
+      547,
+      811,
+      315,
+      93
+     ]
+    },
+    {
+     "id": "av3",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#13100D",
+     "lignes": 2,
+     "taille": 30.4,
+     "tailles": {
+      "en": 30.4,
+      "hu": 30.4,
+      "sr": 30.4,
+      "it": 30.4,
+      "ro": 30.4,
+      "pt-BR": 30.4,
+      "tr": 30.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.253,
+     "box": [
+      555,
+      922,
+      465,
+      70
+     ],
+     "etire": 0.904,
+     "lisse": true,
+     "efface": [
+      547,
+      913,
+      298,
+      83
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "ap",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#84AA98",
+     "lignes": 1,
+     "taille": 45.1,
+     "tailles": {
+      "en": 45.1,
+      "hu": 45.1,
+      "sr": 45.1,
+      "it": 45.1,
+      "ro": 45.1,
+      "pt-BR": 45.1,
+      "tr": 45.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      554,
+      1187,
+      466,
+      46
+     ],
+     "lisse": true,
+     "efface": [
+      546,
+      1188,
+      142,
+      53
+     ]
+    },
+    {
+     "id": "ap2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#181715",
+     "lignes": 2,
+     "taille": 39.3,
+     "tailles": {
+      "en": 39.3,
+      "hu": 39.3,
+      "sr": 39.3,
+      "it": 39.3,
+      "ro": 39.3,
+      "pt-BR": 39.3,
+      "tr": 39.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.095,
+     "box": [
+      555,
+      1249,
+      465,
+      84
+     ],
+     "lisse": true,
+     "efface": [
+      547,
+      1240,
+      289,
+      92
+     ]
+    },
+    {
+     "id": "ap3",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#100E0A",
+     "lignes": 2,
+     "taille": 29.8,
+     "tailles": {
+      "en": 29.8,
+      "hu": 29.8,
+      "sr": 29.8,
+      "it": 29.8,
+      "ro": 29.8,
+      "pt-BR": 29.8,
+      "tr": 29.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.235,
+     "box": [
+      555,
+      1352,
+      465,
+      68
+     ],
+     "etire": 0.902,
+     "lisse": true,
+     "efface": [
+      547,
+      1343,
+      357,
+      81
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#CF4767",
+     "lignes": 1,
+     "taille": 55.6,
+     "tailles": {
+      "en": 55.6,
+      "hu": 55.6,
+      "sr": 55.6,
+      "it": 51.0,
+      "ro": 55.6,
+      "pt-BR": 55.6,
+      "tr": 49.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      302,
+      1503,
+      152,
+      56
+     ],
+     "lisse": true,
+     "efface": [
+      307,
+      1506,
+      98,
+      61
+     ]
+    },
+    {
+     "id": "cle2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0F0302",
+     "lignes": 3,
+     "taille": 31.6,
+     "tailles": {
+      "en": 31.6,
+      "hu": 31.6,
+      "sr": 31.6,
+      "it": 31.6,
+      "ro": 31.6,
+      "pt-BR": 31.6,
+      "tr": 31.6
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.165,
+     "box": [
+      507,
+      1489,
+      483,
+      107
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.9,
+     "lisse": true,
+     "efface": [
+      499,
+      1480,
+      382,
+      120
+     ],
+     "trait": 0.008
+    }
+   ],
+   "en": {
+    "t1": "THE UPPER GLUTE",
+    "t2": "IS WHAT GIVES IT ITS\nROUNDED SHAPE",
+    "av": "BEFORE:",
+    "av2": "WITHOUT TRAINING\nTHE UPPER GLUTE",
+    "av3": "The top looks flat and\nwith no projection.",
+    "ap": "AFTER:",
+    "ap2": "TRAINING\nTHE UPPER GLUTE",
+    "ap3": "The top looks full, rounded\nand with projection.",
+    "cle": "KEY",
+    "cle2": "If you only train hip thrusts\nand squats, you're working\n*the lower part more.*"
+   },
+   "hu": {
+    "t1": "A FELSŐ FARIZOM",
+    "t2": "ADJA NEKI A\nKEREK ALAKOT",
+    "av": "ELŐTTE:",
+    "av2": "A FELSŐ FARIZOM\nEDZÉSE NÉLKÜL",
+    "av3": "A felső rész lapos,\nnem emelkedik ki.",
+    "ap": "UTÁNA:",
+    "ap2": "A FELSŐ FARIZOM\nEDZÉSÉVEL",
+    "ap3": "A felső rész telt, kerek,\nés kiemelkedik.",
+    "cle": "KULCS",
+    "cle2": "Ha csak csípőemelést\nés guggolást edzel,\n*az alsó rész dolgozik.*"
+   },
+   "sr": {
+    "t1": "GORNJI GLUTEUS",
+    "t2": "JE ONO ŠTO DAJE\nOKRUGAO OBLIK",
+    "av": "PRE:",
+    "av2": "BEZ TRENINGA\nGORNJEG GLUTEUSA",
+    "av3": "Gornji deo je ravan\ni bez ispupčenja.",
+    "ap": "POSLE:",
+    "ap2": "UZ TRENING\nGORNJEG GLUTEUSA",
+    "ap3": "Gornji deo je pun, okrugao\ni ispupčen.",
+    "cle": "KLJUČ",
+    "cle2": "Ako radiš samo hip thrust\ni čučnjeve, više radiš\n*donji deo.*"
+   },
+   "it": {
+    "t1": "IL GLUTEO SUPERIORE",
+    "t2": "È QUELLO CHE DÀ\nLA FORMA ROTONDA",
+    "av": "PRIMA:",
+    "av2": "SENZA ALLENARE\nIL GLUTEO ALTO",
+    "av3": "La parte alta è piatta\ne senza proiezione.",
+    "ap": "DOPO:",
+    "ap2": "ALLENANDO\nIL GLUTEO ALTO",
+    "ap3": "La parte alta è piena, rotonda\ne con proiezione.",
+    "cle": "CHIAVE",
+    "cle2": "Se alleni solo hip thrust\ne squat, lavori di più\n*la parte bassa.*"
+   },
+   "ro": {
+    "t1": "FESIERUL SUPERIOR",
+    "t2": "ESTE CEL CARE DĂ\nFORMA ROTUNDĂ",
+    "av": "ÎNAINTE:",
+    "av2": "FĂRĂ SĂ LUCREZI\nFESIERUL DE SUS",
+    "av3": "Partea de sus pare plată\nși fără proiecție.",
+    "ap": "DUPĂ:",
+    "ap2": "LUCRÂND\nFESIERUL DE SUS",
+    "ap3": "Partea de sus pare plină, rotundă\nși cu proiecție.",
+    "cle": "CHEIE",
+    "cle2": "Dacă faci doar hip thrust\nși genuflexiuni, lucrezi mai mult\n*partea de jos.*"
+   },
+   "pt-BR": {
+    "t1": "O GLÚTEO SUPERIOR",
+    "t2": "DEIXA O BUMBUM\nREDONDO",
+    "av": "ANTES:",
+    "av2": "SEM TREINAR\nO GLÚTEO SUPERIOR",
+    "av3": "A parte de cima fica reta\ne sem projeção.",
+    "ap": "DEPOIS:",
+    "ap2": "TREINANDO\nO GLÚTEO SUPERIOR",
+    "ap3": "A parte de cima fica cheia,\nredonda e com projeção.",
+    "cle": "CHAVE",
+    "cle2": "Se você só treina hip thrust\ne agachamento, trabalha mais\n*a parte de baixo.*"
+   },
+   "tr": {
+    "t1": "ÜST KALÇA",
+    "t2": "YUVARLAK\nFORMU O KATAR",
+    "av": "ÖNCE:",
+    "av2": "ÜST KALÇAYI\nÇALIŞTIRMADAN",
+    "av3": "Üst kısım düz görünür\nve çıkıntısı yoktur.",
+    "ap": "SONRA:",
+    "ap2": "ÜST KALÇAYI\nÇALIŞTIRARAK",
+    "ap3": "Üst kısım dolgun, yuvarlak\nve çıkıntılı görünür.",
+    "cle": "ÖNEMLİ",
+    "cle2": "Sadece hip thrust ve squat\nyapıyorsan daha çok\n*alt kısmı çalıştırırsın.*"
+   }
+  },
+  {
+   "image": "images/siennes/7694357465353178399/3.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#DA416C",
+     "lignes": 1,
+     "taille": 138.1,
+     "tailles": {
+      "en": 138.1,
+      "hu": 138.1,
+      "sr": 138.1,
+      "it": 138.1,
+      "ro": 138.1,
+      "pt-BR": 138.1,
+      "tr": 138.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      309,
+      960,
+      138
+     ],
+     "etire": 0.7,
+     "lisse": true,
+     "efface": [
+      131,
+      324,
+      843,
+      132
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C23373",
+     "lignes": 1,
+     "taille": 37.3,
+     "tailles": {
+      "en": 37.3,
+      "hu": 37.3,
+      "sr": 37.3,
+      "it": 37.3,
+      "ro": 37.3,
+      "pt-BR": 37.3,
+      "tr": 37.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      180,
+      520,
+      256,
+      38
+     ],
+     "etire": 0.849,
+     "lisse": true,
+     "efface": [
+      172,
+      519,
+      143,
+      47
+     ]
+    },
+    {
+     "id": "c1v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#131615",
+     "lignes": 2,
+     "taille": 25.4,
+     "tailles": {
+      "en": 25.4,
+      "hu": 25.4,
+      "sr": 25.4,
+      "it": 25.4,
+      "ro": 25.4,
+      "pt-BR": 25.4,
+      "tr": 25.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.272,
+     "box": [
+      181,
+      575,
+      255,
+      60
+     ],
+     "etire": 0.899,
+     "lisse": true,
+     "efface": [
+      173,
+      565,
+      179,
+      69
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C2416C",
+     "lignes": 1,
+     "taille": 35.7,
+     "tailles": {
+      "en": 35.7,
+      "hu": 35.7,
+      "sr": 35.7,
+      "it": 35.7,
+      "ro": 35.7,
+      "pt-BR": 35.7,
+      "tr": 35.7
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      180,
+      690,
+      256,
+      36
+     ],
+     "etire": 0.888,
+     "lisse": true,
+     "efface": [
+      172,
+      689,
+      184,
+      46
+     ]
+    },
+    {
+     "id": "c2v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#121514",
+     "lignes": 1,
+     "taille": 27.8,
+     "tailles": {
+      "en": 27.8,
+      "hu": 27.8,
+      "sr": 27.8,
+      "it": 27.8,
+      "ro": 27.8,
+      "pt-BR": 27.8,
+      "tr": 27.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      181,
+      737,
+      255,
+      29
+     ],
+     "etire": 0.908,
+     "lisse": true,
+     "efface": [
+      173,
+      737,
+      165,
+      43
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C2386E",
+     "lignes": 1,
+     "taille": 36.9,
+     "tailles": {
+      "en": 36.9,
+      "hu": 36.9,
+      "sr": 36.9,
+      "it": 36.9,
+      "ro": 36.9,
+      "pt-BR": 36.9,
+      "tr": 36.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      180,
+      840,
+      256,
+      38
+     ],
+     "etire": 0.89,
+     "lisse": true,
+     "efface": [
+      172,
+      839,
+      235,
+      47
+     ]
+    },
+    {
+     "id": "c3v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#111514",
+     "lignes": 1,
+     "taille": 28.1,
+     "tailles": {
+      "en": 28.1,
+      "hu": 28.1,
+      "sr": 28.1,
+      "it": 28.1,
+      "ro": 28.1,
+      "pt-BR": 28.1,
+      "tr": 28.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      183,
+      884,
+      253,
+      29
+     ],
+     "etire": 0.869,
+     "lisse": true,
+     "efface": [
+      175,
+      884,
+      153,
+      43
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pk",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 31.7,
+     "tailles": {
+      "en": 31.7,
+      "hu": 31.7,
+      "sr": 31.7,
+      "it": 31.7,
+      "ro": 31.7,
+      "pt-BR": 31.7,
+      "tr": 31.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      168,
+      970,
+      142,
+      32
+     ],
+     "masque": "#FFF1F6",
+     "efface": [
+      214,
+      971,
+      54,
+      38
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#171A18",
+     "lignes": 4,
+     "taille": 21.8,
+     "tailles": {
+      "en": 21.8,
+      "hu": 21.8,
+      "sr": 21.8,
+      "it": 21.8,
+      "ro": 21.8,
+      "pt-BR": 19.5,
+      "tr": 21.8
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.365,
+     "box": [
+      130,
+      1032,
+      308,
+      113
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.956,
+     "lisse": true,
+     "efface": [
+      122,
+      1023,
+      288,
+      127
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pt",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 30.5,
+     "tailles": {
+      "en": 30.5,
+      "hu": 30.5,
+      "sr": 30.5,
+      "it": 30.5,
+      "ro": 30.5,
+      "pt-BR": 30.5,
+      "tr": 30.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      168,
+      1178,
+      142,
+      31
+     ],
+     "fond": "#79B498",
+     "efface": [
+      218,
+      1179,
+      44,
+      35
+     ]
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#222522",
+     "lignes": 7,
+     "taille": 20.4,
+     "tailles": {
+      "en": 20.4,
+      "hu": 20.4,
+      "sr": 20.4,
+      "it": 20.4,
+      "ro": 20.4,
+      "pt-BR": 20.4,
+      "tr": 20.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.346,
+     "box": [
+      132,
+      1233,
+      306,
+      187
+     ],
+     "policeAccent": "sans",
+     "accent": "#7DBB98",
+     "etire": 0.921,
+     "lisse": true,
+     "efface": [
+      124,
+      1224,
+      313,
+      197
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#C12B6F",
+     "lignes": 1,
+     "taille": 36.9,
+     "tailles": {
+      "en": 36.9,
+      "hu": 36.9,
+      "sr": 36.9,
+      "it": 36.9,
+      "ro": 36.9,
+      "pt-BR": 36.9,
+      "tr": 36.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      262,
+      1454,
+      578,
+      38
+     ],
+     "etire": 0.867,
+     "lisse": true,
+     "efface": [
+      254,
+      1453,
+      230,
+      47
+     ]
+    },
+    {
+     "id": "pq2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#2E2F2B",
+     "lignes": 4,
+     "taille": 19.4,
+     "tailles": {
+      "en": 19.4,
+      "hu": 19.4,
+      "sr": 19.4,
+      "it": 19.4,
+      "ro": 19.4,
+      "pt-BR": 19.4,
+      "tr": 19.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.395,
+     "box": [
+      265,
+      1506,
+      580,
+      102
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.95,
+     "lisse": true,
+     "efface": [
+      257,
+      1497,
+      548,
+      113
+     ],
+     "trait": 0.008
+    }
+   ],
+   "en": {
+    "titre": "DIAGONAL KICKBACK",
+    "c1": "EXERCISE:",
+    "c1v": "Diagonal cable\nkickback",
+    "c2": "SETS & REPS:",
+    "c2v": "3×15 per leg",
+    "c3": "TARGET MUSCLE:",
+    "c3v": "Upper glute",
+    "pk": "KEY",
+    "cle": "Take your leg back and out,\nnot just straight back —\n*that diagonal is what fires*\n*the upper part of the glute.*",
+    "pt": "TIP",
+    "astuce": "Keep constant tension\nthrough the whole range,\nwithout letting the weight drop\nor using momentum.\n*The range doesn't need to be big;*\n*what matters is feeling the*\n*muscle work the entire time.*",
+    "pq": "WHY DIAGONAL?",
+    "pq2": "The diagonal direction (back and out) lines the hip up better\nwith the upper glute fibers.\n*This recruits the upper glute more than a straight*\n*backward extension.*"
+   },
+   "hu": {
+    "titre": "ÁTLÓS KICKBACK",
+    "c1": "GYAKORLAT:",
+    "c1v": "Átlós kábeles\nhátrarúgás",
+    "c2": "SOROZATOK:",
+    "c2v": "3×15 lábanként",
+    "c3": "CÉLIZOM:",
+    "c3v": "Felső farizom",
+    "pk": "KULCS",
+    "cle": "Vidd a lábad hátra és oldalra,\nne csak egyenesen hátra —\n*ez az átló dolgoztatja*\n*a farizom felső részét.*",
+    "pt": "TIPP",
+    "astuce": "Tartsd folyamatosan a\nfeszülést az egész úton,\nne hagyd leesni a súlyt,\nés ne lendíts.\n*Nem kell nagy mozgás:*\n*az számít, hogy végig*\n*érezd az izmot.*",
+    "pq": "MIÉRT ÁTLÓSAN?",
+    "pq2": "Az átlós irány (hátra és oldalra) jobban egy vonalba\nhozza a csípőt a felső farizomrostokkal.\n*Így jobban dolgozik a felső farizom, mint egy*\n*egyenes hátranyújtásnál.*"
+   },
+   "sr": {
+    "titre": "DIJAGONALNI KICKBACK",
+    "c1": "VEŽBA:",
+    "c1v": "Dijagonalni kickback\nna sajli",
+    "c2": "SERIJE:",
+    "c2v": "3×15 po nozi",
+    "c3": "CILJNI MIŠIĆ:",
+    "c3v": "Gornji gluteus",
+    "pk": "KLJUČ",
+    "cle": "Vodi nogu nazad i u stranu,\nne samo pravo nazad —\n*ta dijagonala aktivira*\n*gornji deo gluteusa.*",
+    "pt": "SAVET",
+    "astuce": "Drži stalnu napetost\nkroz ceo pokret,\nne puštaj da teg padne\ni ne koristi zamah.\n*Pokret ne mora biti velik;*\n*važno je da osećaš*\n*mišić sve vreme.*",
+    "pq": "ZAŠTO DIJAGONALNO?",
+    "pq2": "Dijagonalni pravac (nazad i u stranu) bolje poravnava\nkuk sa vlaknima gornjeg gluteusa.\n*Tako gornji gluteus radi više nego pri*\n*pravoj ekstenziji unazad.*"
+   },
+   "it": {
+    "titre": "KICKBACK DIAGONALE",
+    "c1": "ESERCIZIO:",
+    "c1v": "Kickback diagonale\nal cavo",
+    "c2": "SERIE:",
+    "c2v": "3×15 per gamba",
+    "c3": "MUSCOLO TARGET:",
+    "c3v": "Gluteo superiore",
+    "pk": "CHIAVE",
+    "cle": "Porta la gamba indietro e fuori,\nnon solo dritta indietro —\n*è la diagonale ad attivare*\n*la parte alta del gluteo.*",
+    "pt": "DRITTA",
+    "astuce": "Mantieni la tensione\nper tutto il movimento,\nsenza far cadere il peso\nné usare lo slancio.\n*Non serve un movimento ampio;*\n*conta sentire il muscolo*\n*lavorare tutto il tempo.*",
+    "pq": "PERCHÉ IN DIAGONALE?",
+    "pq2": "La direzione diagonale (indietro e fuori) allinea meglio\nl’anca con le fibre del gluteo superiore.\n*Così il gluteo superiore lavora più che in una*\n*estensione dritta all’indietro.*"
+   },
+   "ro": {
+    "titre": "KICKBACK DIAGONAL",
+    "c1": "EXERCIȚIU:",
+    "c1v": "Kickback diagonal\nla cablu",
+    "c2": "SERII:",
+    "c2v": "3×15 pe picior",
+    "c3": "MUȘCHI ȚINTĂ:",
+    "c3v": "Fesierul superior",
+    "pk": "CHEIE",
+    "cle": "Du piciorul înapoi și lateral,\nnu doar drept înapoi —\n*diagonala asta activează*\n*partea de sus a fesierului.*",
+    "pt": "SFAT",
+    "astuce": "Păstrează tensiunea\npe toată mișcarea,\nfără să lași greutatea să cadă\nsau să iei avânt.\n*Mișcarea nu trebuie să fie mare;*\n*contează să simți mușchiul*\n*lucrând tot timpul.*",
+    "pq": "DE CE ÎN DIAGONALĂ?",
+    "pq2": "Direcția diagonală (înapoi și lateral) aliniază mai bine\nșoldul cu fibrele fesierului superior.\n*Așa lucrează fesierul superior mai mult decât la o*\n*extensie dreaptă înapoi.*"
+   },
+   "pt-BR": {
+    "titre": "COICE DIAGONAL",
+    "c1": "EXERCÍCIO:",
+    "c1v": "Coice diagonal\nno cabo",
+    "c2": "SÉRIES:",
+    "c2v": "3×15 por perna",
+    "c3": "MÚSCULO-ALVO:",
+    "c3v": "Glúteo superior",
+    "pk": "CHAVE",
+    "cle": "Leve a perna para trás e para fora,\nnão só reto para trás —\n*é essa diagonal que ativa*\n*a parte de cima do glúteo.*",
+    "pt": "DICA",
+    "astuce": "Mantenha a tensão\nem todo o movimento,\nsem deixar o peso cair\nnem usar impulso.\n*Não precisa de amplitude grande;*\n*o que importa é sentir o*\n*músculo trabalhar o tempo todo.*",
+    "pq": "POR QUE NA DIAGONAL?",
+    "pq2": "A direção diagonal (para trás e para fora) alinha melhor\no quadril com as fibras do glúteo superior.\n*Isso recruta mais o glúteo superior do que uma*\n*extensão reta para trás.*"
+   },
+   "tr": {
+    "titre": "ÇAPRAZ KICKBACK",
+    "c1": "EGZERSİZ:",
+    "c1v": "Çapraz kablo\nkickback",
+    "c2": "SET VE TEKRAR:",
+    "c2v": "Bacak başı 3×15",
+    "c3": "HEDEF KAS:",
+    "c3v": "Üst kalça",
+    "pk": "ÖNEMLİ",
+    "cle": "Bacağını sadece geriye değil,\ngeriye ve yana götür —\n*bu çapraz açı kalçanın*\n*üst kısmını çalıştırır.*",
+    "pt": "İPUCU",
+    "astuce": "Hareket boyunca\ngerginliği koru,\nağırlığı düşürme\nve hız kullanma.\n*Hareketin büyük olması gerekmez;*\n*önemli olan kası*\n*sürekli hissetmek.*",
+    "pq": "NEDEN ÇAPRAZ?",
+    "pq2": "Çapraz yön (geriye ve yana) kalçayı üst kalça\nlifleriyle daha iyi hizalar.\n*Bu, üst kalçayı düz bir geriye uzatmadan*\n*daha fazla çalıştırır.*"
+   }
+  },
+  {
+   "image": "images/siennes/7694357465353178399/7.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#D04269",
+     "lignes": 1,
+     "taille": 106.0,
+     "tailles": {
+      "en": 106.0,
+      "hu": 106.0,
+      "sr": 106.0,
+      "it": 106.0,
+      "ro": 106.0,
+      "pt-BR": 106.0,
+      "tr": 106.0
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      69,
+      323,
+      571,
+      106
+     ],
+     "etire": 0.768,
+     "lisse": true,
+     "efface": [
+      61,
+      333,
+      570,
+      105
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "italiqueFin",
+     "couleur": "#C53962",
+     "lignes": 1,
+     "taille": 128.2,
+     "tailles": {
+      "en": 128.2,
+      "hu": 115.8,
+      "sr": 128.2,
+      "it": 128.2,
+      "ro": 108.2,
+      "pt-BR": 128.2,
+      "tr": 128.2
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      68,
+      411,
+      572,
+      128
+     ],
+     "etire": 1.1,
+     "lisse": true,
+     "efface": [
+      60,
+      441,
+      443,
+      107
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#C5325C",
+     "lignes": 1,
+     "taille": 96.5,
+     "tailles": {
+      "en": 96.5,
+      "hu": 96.5,
+      "sr": 96.5,
+      "it": 83.8,
+      "ro": 96.5,
+      "pt-BR": 83.1,
+      "tr": 77.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      68,
+      542,
+      572,
+      97
+     ],
+     "etire": 0.842,
+     "lisse": true,
+     "efface": [
+      60,
+      550,
+      478,
+      98
+     ]
+    },
+    {
+     "id": "t4",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#BE355D",
+     "lignes": 1,
+     "taille": 62.4,
+     "tailles": {
+      "en": 62.4,
+      "hu": 62.4,
+      "sr": 62.4,
+      "it": 62.4,
+      "ro": 62.4,
+      "pt-BR": 62.4,
+      "tr": 62.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      69,
+      646,
+      571,
+      63
+     ],
+     "etire": 0.754,
+     "lisse": true,
+     "efface": [
+      61,
+      649,
+      581,
+      69
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#181716",
+     "lignes": 5,
+     "taille": 22.5,
+     "tailles": {
+      "en": 22.5,
+      "hu": 22.5,
+      "sr": 22.1,
+      "it": 22.5,
+      "ro": 22.5,
+      "pt-BR": 21.8,
+      "tr": 21.0
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.279,
+     "box": [
+      69,
+      767,
+      571,
+      140
+     ],
+     "policeAccent": "serifTexte",
+     "accent": "#E0346E",
+     "lisse": true,
+     "efface": [
+      61,
+      758,
+      575,
+      154
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#181818",
+     "lignes": 4,
+     "taille": 22.5,
+     "tailles": {
+      "en": 22.5,
+      "hu": 22.2,
+      "sr": 22.5,
+      "it": 22.5,
+      "ro": 22.5,
+      "pt-BR": 22.5,
+      "tr": 22.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.285,
+     "box": [
+      69,
+      929,
+      571,
+      111
+     ],
+     "policeAccent": "serifTexte",
+     "accent": "#E0346E",
+     "lisse": true,
+     "efface": [
+      61,
+      920,
+      554,
+      125
+     ]
+    },
+    {
+     "id": "telephones",
+     "type": "efface",
+     "lisse": true,
+     "box": [
+      646,
+      336,
+      390,
+      626
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      690,
+      342,
+      304,
+      612
+     ]
+    },
+    {
+     "id": "k0t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#BE436A",
+     "lignes": 1,
+     "taille": 25.0,
+     "tailles": {
+      "en": 25.0,
+      "hu": 25.0,
+      "sr": 25.0,
+      "it": 25.0,
+      "ro": 25.0,
+      "pt-BR": 25.0,
+      "tr": 25.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      78,
+      1168,
+      284,
+      26
+     ],
+     "lisse": true,
+     "efface": [
+      140,
+      1165,
+      162,
+      37
+     ]
+    },
+    {
+     "id": "k0d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#222120",
+     "lignes": 3,
+     "taille": 20.0,
+     "tailles": {
+      "en": 20.0,
+      "hu": 20.0,
+      "sr": 20.0,
+      "it": 20.0,
+      "ro": 20.0,
+      "pt-BR": 20.0,
+      "tr": 20.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.225,
+     "box": [
+      78,
+      1210,
+      284,
+      71
+     ],
+     "etire": 0.943,
+     "lisse": true,
+     "efface": [
+      92,
+      1201,
+      261,
+      85
+     ]
+    },
+    {
+     "id": "k1t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#698C75",
+     "lignes": 2,
+     "taille": 24.7,
+     "tailles": {
+      "en": 24.7,
+      "hu": 24.7,
+      "sr": 24.7,
+      "it": 24.7,
+      "ro": 24.7,
+      "pt-BR": 24.7,
+      "tr": 24.7
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.053,
+     "box": [
+      400,
+      1172,
+      280,
+      52
+     ],
+     "etire": 1.05,
+     "lisse": true,
+     "efface": [
+      459,
+      1165,
+      166,
+      59
+     ]
+    },
+    {
+     "id": "k1d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#1F1E1C",
+     "lignes": 3,
+     "taille": 19.9,
+     "tailles": {
+      "en": 19.9,
+      "hu": 19.9,
+      "sr": 19.9,
+      "it": 19.9,
+      "ro": 19.9,
+      "pt-BR": 19.9,
+      "tr": 19.9
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.189,
+     "box": [
+      400,
+      1233,
+      280,
+      68
+     ],
+     "etire": 0.933,
+     "lisse": true,
+     "efface": [
+      433,
+      1224,
+      220,
+      60
+     ]
+    },
+    {
+     "id": "k2t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#BF446A",
+     "lignes": 1,
+     "taille": 25.0,
+     "tailles": {
+      "en": 25.0,
+      "hu": 25.0,
+      "sr": 25.0,
+      "it": 25.0,
+      "ro": 25.0,
+      "pt-BR": 25.0,
+      "tr": 25.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      717,
+      1168,
+      285,
+      26
+     ],
+     "etire": 1.03,
+     "lisse": true,
+     "efface": [
+      749,
+      1165,
+      224,
+      37
+     ]
+    },
+    {
+     "id": "k2d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#222120",
+     "lignes": 3,
+     "taille": 20.0,
+     "tailles": {
+      "en": 20.0,
+      "hu": 20.0,
+      "sr": 20.0,
+      "it": 20.0,
+      "ro": 20.0,
+      "pt-BR": 20.0,
+      "tr": 20.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.24,
+     "box": [
+      717,
+      1210,
+      285,
+      71
+     ],
+     "etire": 0.949,
+     "lisse": true,
+     "efface": [
+      733,
+      1201,
+      261,
+      81
+     ]
+    },
+    {
+     "id": "k3t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#678D73",
+     "lignes": 1,
+     "taille": 25.3,
+     "tailles": {
+      "en": 25.3,
+      "hu": 25.3,
+      "sr": 25.3,
+      "it": 25.3,
+      "ro": 25.3,
+      "pt-BR": 25.3,
+      "tr": 25.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      78,
+      1417,
+      284,
+      26
+     ],
+     "lisse": true,
+     "efface": [
+      118,
+      1415,
+      205,
+      35
+     ]
+    },
+    {
+     "id": "k3d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#242322",
+     "lignes": 3,
+     "taille": 19.6,
+     "tailles": {
+      "en": 19.6,
+      "hu": 19.6,
+      "sr": 19.6,
+      "it": 19.6,
+      "ro": 19.6,
+      "pt-BR": 19.6,
+      "tr": 19.6
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.263,
+     "box": [
+      78,
+      1457,
+      284,
+      71
+     ],
+     "etire": 0.916,
+     "lisse": true,
+     "efface": [
+      91,
+      1448,
+      260,
+      81
+     ]
+    },
+    {
+     "id": "k4t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#BD486A",
+     "lignes": 1,
+     "taille": 25.0,
+     "tailles": {
+      "en": 25.0,
+      "hu": 25.0,
+      "sr": 25.0,
+      "it": 25.0,
+      "ro": 25.0,
+      "pt-BR": 25.0,
+      "tr": 25.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      400,
+      1416,
+      280,
+      26
+     ],
+     "lisse": true,
+     "efface": [
+      422,
+      1414,
+      235,
+      35
+     ]
+    },
+    {
+     "id": "k4d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#222020",
+     "lignes": 3,
+     "taille": 20.0,
+     "tailles": {
+      "en": 20.0,
+      "hu": 20.0,
+      "sr": 20.0,
+      "it": 20.0,
+      "ro": 20.0,
+      "pt-BR": 20.0,
+      "tr": 20.0
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.256,
+     "box": [
+      400,
+      1457,
+      280,
+      72
+     ],
+     "etire": 0.943,
+     "lisse": true,
+     "efface": [
+      414,
+      1448,
+      253,
+      86
+     ]
+    },
+    {
+     "id": "k5t",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#BB4267",
+     "lignes": 1,
+     "taille": 25.0,
+     "tailles": {
+      "en": 25.0,
+      "hu": 25.0,
+      "sr": 25.0,
+      "it": 25.0,
+      "ro": 25.0,
+      "pt-BR": 25.0,
+      "tr": 25.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      717,
+      1419,
+      285,
+      26
+     ],
+     "etire": 0.966,
+     "lisse": true,
+     "efface": [
+      779,
+      1416,
+      165,
+      37
+     ]
+    },
+    {
+     "id": "k5d",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#222120",
+     "lignes": 3,
+     "taille": 19.6,
+     "tailles": {
+      "en": 19.6,
+      "hu": 19.6,
+      "sr": 19.6,
+      "it": 19.6,
+      "ro": 19.6,
+      "pt-BR": 19.6,
+      "tr": 19.6
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.276,
+     "box": [
+      717,
+      1458,
+      285,
+      71
+     ],
+     "etire": 0.956,
+     "lisse": true,
+     "efface": [
+      748,
+      1449,
+      227,
+      81
+     ]
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "fond": "#FDF8F4",
+     "box": [
+      364,
+      1550,
+      356,
+      80
+     ]
+    },
+    {
+     "id": "bas_t",
+     "type": "texte",
+     "police": "serifTexte",
+     "couleur": "#D6336B",
+     "lignes": 1,
+     "taille": 36.1,
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      140,
+      1568,
+      800,
+      36
+     ],
+     "masque": "#D6336B",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "tailles": {
+      "en": 36.1,
+      "hu": 36.1,
+      "sr": 36.1,
+      "it": 36.1,
+      "ro": 36.1,
+      "pt-BR": 36.1,
+      "tr": 36.1
+     }
+    }
+   ],
+   "en": {
+    "t1": "WHY DOESN'T MY",
+    "t2": "GLUTE",
+    "t3": "GET ROUNDER",
+    "t4": "EVEN THOUGH I TRAIN HARD?",
+    "p1": "I know how frustrating it is to train hard, stay consistent,\nand *still not see your glute getting rounder and lifted.*\nI spent years there too. Until I realized I was training\nwell, but *not eating enough protein for the muscle*\n*to actually grow.*",
+    "p2": "That’s why I use the *Calyra* app: a photo of my plate\nand I see calories, protein and macros. So instead of\nguessing, I know I ate enough to *keep progressing*\n*on the upper glute.*",
+    "k0t": "PHOTO OF MY PLATE",
+    "k0d": "One photo and I see\nthe calories of\nmy whole plate.",
+    "k1t": "PROTEIN\nEVERY DAY",
+    "k1d": "So I know if I ate\nenough to build muscle.",
+    "k2t": "MACROS AT A GLANCE",
+    "k2d": "Protein, carbs and fat\nfor every meal,\nwithout counting.",
+    "k3t": "ALL MY MEALS",
+    "k3d": "My whole day in\none place, meal\nby meal.",
+    "k4t": "MEAL HISTORY",
+    "k4d": "What I ate, day by day,\nso I see what\nactually works.",
+    "k5t": "DAILY CALORIES",
+    "k5d": "My total for the day,\nupdated with\nevery meal.",
+    "bas_t": "Train hard. Eat enough.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "MIÉRT NEM LESZ",
+    "t2": "KEREKEBB",
+    "t3": "A FENEKEM,",
+    "t4": "PEDIG SOKAT EDZEK?",
+    "p1": "Tudom, milyen frusztráló keményen edzeni, kitartani,\nés *mégsem látni, hogy kerekebb és feszesebb a fenekem.*\nÉn is évekig ott tartottam. Amíg rá nem jöttem, hogy jól\nedzek, csak *nem eszem elég fehérjét ahhoz, hogy*\n*az izom tényleg nőjön.*",
+    "p2": "Ezért használom a *Calyra* alkalmazást: egy fotó a\ntányéromról, és látom a kalóriát, a fehérjét és a makrókat.\nÍgy nem találgatok, hanem tudom, hogy eleget ettem,\n*hogy a felső farizmom tovább fejlődjön.*",
+    "k0t": "FOTÓ A TÁNYÉROMRÓL",
+    "k0d": "Egy fotó, és látom\naz egész tányérom\nkalóriáját.",
+    "k1t": "FEHÉRJE\nMINDEN NAP",
+    "k1d": "Tudom, ettem-e eleget\naz izomépítéshez.",
+    "k2t": "MAKRÓK EGY PILLANTÁSRA",
+    "k2d": "Fehérje, szénhidrát és zsír\nminden étkezésnél,\nszámolás nélkül.",
+    "k3t": "MINDEN ÉTKEZÉSEM",
+    "k3d": "Az egész napom\negy helyen,\nétkezésenként.",
+    "k4t": "ÉTKEZÉSI ELŐZMÉNYEK",
+    "k4d": "Mit ettem, napról napra,\nígy látom, mi\nműködik igazán.",
+    "k5t": "NAPI KALÓRIA",
+    "k5d": "A napi összeg,\nminden étkezéssel\nfrissül.",
+    "bas_t": "Eddz keményen. Egyél eleget.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "ZAŠTO SE MOJ",
+    "t2": "GLUTEUS",
+    "t3": "NE ZAOBLJUJE",
+    "t4": "IAKO NAPORNO TRENIRAM?",
+    "p1": "Znam koliko je frustrirajuće trenirati jako, biti dosledna\ni *i dalje ne videti da je zadnjica oblija i podignutija.*\nI ja sam godinama bila tu. Dok nisam shvatila da treniram\ndobro, ali *ne jedem dovoljno proteina da bi mišić*\n*zaista rastao.*",
+    "p2": "Zato koristim aplikaciju *Calyra*: slikam tanjir i vidim\nkalorije, proteine i makroe. Umesto da nagađam,\nznam da sam pojela dovoljno da *gornji gluteus*\n*nastavi da napreduje.*",
+    "k0t": "SLIKA TANJIRA",
+    "k0d": "Jedna slika i vidim\nkalorije celog\ntanjira.",
+    "k1t": "PROTEINI\nSVAKI DAN",
+    "k1d": "Znam da li sam pojela\ndovoljno za mišiće.",
+    "k2t": "MAKROI NA PRVI POGLED",
+    "k2d": "Proteini, ugljeni hidrati\ni masti za svaki obrok,\nbez računanja.",
+    "k3t": "SVI MOJI OBROCI",
+    "k3d": "Ceo moj dan\nna jednom mestu,\nobrok po obrok.",
+    "k4t": "ISTORIJA OBROKA",
+    "k4d": "Šta sam jela, dan po dan,\npa vidim šta\nzaista deluje.",
+    "k5t": "DNEVNE KALORIJE",
+    "k5d": "Moj dnevni zbir,\nažuriran sa\nsvakim obrokom.",
+    "bas_t": "Treniraj jako. Jedi dovoljno.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "PERCHÉ IL MIO",
+    "t2": "GLUTEO",
+    "t3": "NON SI ARROTONDA",
+    "t4": "ANCHE SE MI ALLENO DURO?",
+    "p1": "So quanto è frustrante allenarsi duro, essere costanti\ne *non vedere il gluteo più rotondo e sollevato.*\nCi sono passata anch’io per anni. Finché ho capito che mi\nallenavo bene, ma *non mangiavo abbastanza proteine*\n*perché il muscolo crescesse davvero.*",
+    "p2": "Per questo uso l’app *Calyra*: una foto del piatto e vedo\ncalorie, proteine e macro. Così, invece di indovinare,\nso di aver mangiato abbastanza per *continuare a far*\n*progredire il gluteo alto.*",
+    "k0t": "FOTO DEL PIATTO",
+    "k0d": "Una foto e vedo\nle calorie di\ntutto il piatto.",
+    "k1t": "PROTEINE\nOGNI GIORNO",
+    "k1d": "So se ho mangiato\nabbastanza per i muscoli.",
+    "k2t": "MACRO A COLPO D’OCCHIO",
+    "k2d": "Proteine, carboidrati e grassi\ndi ogni pasto,\nsenza contare.",
+    "k3t": "TUTTI I MIEI PASTI",
+    "k3d": "Tutta la giornata\nin un posto,\npasto per pasto.",
+    "k4t": "STORICO DEI PASTI",
+    "k4d": "Cosa ho mangiato, giorno\nper giorno, per vedere\ncosa funziona davvero.",
+    "k5t": "CALORIE DEL GIORNO",
+    "k5d": "Il totale del giorno,\naggiornato a\nogni pasto.",
+    "bas_t": "Allenati duro. Mangia abbastanza.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "DE CE NU MI SE",
+    "t2": "ROTUNJESC",
+    "t3": "FESIERII",
+    "t4": "DEȘI TRAG DIN GREU?",
+    "p1": "Știu cât de frustrant e să te antrenezi din greu, constant,\nși *tot să nu vezi fesierii mai rotunzi și mai ridicați.*\nȘi eu am fost acolo ani de zile. Până am înțeles că mă\nantrenam bine, dar *nu mâncam destule proteine*\n*ca mușchiul să crească cu adevărat.*",
+    "p2": "De aceea folosesc aplicația *Calyra*: o poză cu farfuria\nși văd caloriile, proteinele și macro-urile. Așa că nu mai\nghicesc: știu că am mâncat destul ca *fesierul de sus*\n*să progreseze în continuare.*",
+    "k0t": "POZA FARFURIEI",
+    "k0d": "O poză și văd\ncaloriile întregii\nfarfurii.",
+    "k1t": "PROTEINE\nÎN FIECARE ZI",
+    "k1d": "Știu dacă am mâncat\ndestul pentru mușchi.",
+    "k2t": "MACRO DINTR-O PRIVIRE",
+    "k2d": "Proteine, carbohidrați și grăsimi\nla fiecare masă,\nfără calcule.",
+    "k3t": "TOATE MESELE MELE",
+    "k3d": "Toată ziua mea\nîntr-un loc,\nmasă cu masă.",
+    "k4t": "ISTORICUL MESELOR",
+    "k4d": "Ce am mâncat, zi de zi,\nca să văd ce\nfuncționează cu adevărat.",
+    "k5t": "CALORIILE ZILEI",
+    "k5d": "Totalul zilei,\nactualizat la\nfiecare masă.",
+    "bas_t": "Antrenează-te din greu. Mănâncă destul.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "POR QUE MEU",
+    "t2": "BUMBUM",
+    "t3": "NUNCA ARREDONDA",
+    "t4": "MESMO TREINANDO PESADO?",
+    "p1": "Sei como é frustrante treinar pesado, ser constante\ne *mesmo assim não ver o glúteo mais redondo e empinado.*\nEu também passei anos assim. Até perceber que treinava\nbem, mas *não comia proteína suficiente para o*\n*músculo crescer de verdade.*",
+    "p2": "Por isso eu uso o app *Calyra*: uma foto do prato e vejo\ncalorias, proteína e macros. Então, em vez de chutar,\nsei que comi o suficiente para *continuar evoluindo*\n*o glúteo superior.*",
+    "k0t": "FOTO DO PRATO",
+    "k0d": "Uma foto e vejo\nas calorias do\nprato inteiro.",
+    "k1t": "PROTEÍNA\nTODO DIA",
+    "k1d": "Sei se comi o suficiente\npara ganhar músculo.",
+    "k2t": "MACROS NUM OLHAR",
+    "k2d": "Proteína, carboidrato e gordura\nde cada refeição,\nsem contar.",
+    "k3t": "TODAS AS REFEIÇÕES",
+    "k3d": "Meu dia inteiro\nnum lugar só,\nrefeição a refeição.",
+    "k4t": "HISTÓRICO DE REFEIÇÕES",
+    "k4d": "O que comi, dia a dia,\npara ver o que\nfunciona de verdade.",
+    "k5t": "CALORIAS DO DIA",
+    "k5d": "Meu total do dia,\natualizado a\ncada refeição.",
+    "bas_t": "Treine pesado. Coma o suficiente.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "NEDEN",
+    "t2": "POPOM",
+    "t3": "YUVARLAK OLMUYOR,",
+    "t4": "SIKI ANTRENMANA RAĞMEN?",
+    "p1": "Sıkı çalışıp istikrarlı olup yine de *kalçanın daha*\n*yuvarlak ve kalkık olmadığını görmek* ne kadar sinir bozucu.\nBen de yıllarca oradaydım. Ta ki iyi çalıştığımı ama\n*kasın gerçekten büyümesi için yeterince protein*\n*yemediğimi* fark edene kadar.",
+    "p2": "Bu yüzden *Calyra* uygulamasını kullanıyorum: tabağımın\nfotoğrafıyla kaloriyi, proteini ve makroları görüyorum.\nTahmin etmek yerine, *üst kalçamın gelişmeye devam*\n*etmesi için* yeterince yediğimi biliyorum.",
+    "k0t": "TABAK FOTOĞRAFI",
+    "k0d": "Bir fotoğrafla\ntabağımın tüm\nkalorisini görürüm.",
+    "k1t": "HER GÜN\nPROTEİN",
+    "k1d": "Kas için yeterince\nyedim mi, biliyorum.",
+    "k2t": "BİR BAKIŞTA MAKROLAR",
+    "k2d": "Her öğünün protein,\nkarbonhidrat ve yağı,\nhesap yapmadan.",
+    "k3t": "TÜM ÖĞÜNLERİM",
+    "k3d": "Bütün günüm\ntek bir yerde,\nöğün öğün.",
+    "k4t": "ÖĞÜN GEÇMİŞİ",
+    "k4d": "Gün gün ne yediğim;\ngerçekten neyin işe\nyaradığını görürüm.",
+    "k5t": "GÜNLÜK KALORİ",
+    "k5d": "Günlük toplamım,\nher öğünle\ngüncellenir.",
+    "bas_t": "Sıkı çalış. Yeterince ye.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7694357465353178399/4.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#C93C62",
+     "lignes": 1,
+     "taille": 109.4,
+     "tailles": {
+      "en": 109.4,
+      "hu": 109.4,
+      "sr": 109.4,
+      "it": 109.4,
+      "ro": 109.4,
+      "pt-BR": 109.4,
+      "tr": 109.4
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      316,
+      960,
+      109
+     ],
+     "etire": 0.712,
+     "lisse": true,
+     "efface": [
+      137,
+      327,
+      811,
+      109
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#B94361",
+     "lignes": 1,
+     "taille": 36.1,
+     "tailles": {
+      "en": 36.1,
+      "hu": 36.1,
+      "sr": 36.1,
+      "it": 36.1,
+      "ro": 36.1,
+      "pt-BR": 36.1,
+      "tr": 36.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      90,
+      1043,
+      280,
+      37
+     ],
+     "etire": 0.879,
+     "lisse": true,
+     "efface": [
+      162,
+      1042,
+      135,
+      46
+     ]
+    },
+    {
+     "id": "c0v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#262623",
+     "lignes": 1,
+     "taille": 25.5,
+     "tailles": {
+      "en": 25.5,
+      "hu": 25.5,
+      "sr": 25.5,
+      "it": 25.5,
+      "ro": 25.5,
+      "pt-BR": 25.5,
+      "tr": 25.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      90,
+      1089,
+      280,
+      26
+     ],
+     "etire": 0.917,
+     "lisse": true,
+     "efface": [
+      125,
+      1088,
+      212,
+      41
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#B94262",
+     "lignes": 1,
+     "taille": 35.7,
+     "tailles": {
+      "en": 35.7,
+      "hu": 35.7,
+      "sr": 35.7,
+      "it": 35.7,
+      "ro": 35.7,
+      "pt-BR": 35.7,
+      "tr": 35.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      404,
+      1043,
+      272,
+      36
+     ],
+     "etire": 0.906,
+     "lisse": true,
+     "efface": [
+      451,
+      1042,
+      179,
+      46
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#BB4161",
+     "lignes": 1,
+     "taille": 35.7,
+     "tailles": {
+      "en": 35.7,
+      "hu": 35.7,
+      "sr": 35.7,
+      "it": 35.7,
+      "ro": 35.7,
+      "pt-BR": 35.7,
+      "tr": 35.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      708,
+      1043,
+      284,
+      36
+     ],
+     "etire": 0.9,
+     "lisse": true,
+     "efface": [
+      740,
+      1042,
+      222,
+      46
+     ]
+    },
+    {
+     "id": "c2v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#252521",
+     "lignes": 2,
+     "taille": 25.8,
+     "tailles": {
+      "en": 25.8,
+      "hu": 25.8,
+      "sr": 25.8,
+      "it": 25.8,
+      "ro": 25.8,
+      "pt-BR": 25.8,
+      "tr": 25.8
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.246,
+     "box": [
+      708,
+      1094,
+      284,
+      60
+     ],
+     "etire": 0.888,
+     "lisse": true,
+     "efface": [
+      759,
+      1086,
+      192,
+      73
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pk",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 34.1,
+     "tailles": {
+      "en": 34.1,
+      "hu": 34.1,
+      "sr": 34.1,
+      "it": 32.2,
+      "ro": 34.1,
+      "pt-BR": 34.1,
+      "tr": 31.3
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      212,
+      1215,
+      94,
+      35
+     ],
+     "masque": "#FFF2F6",
+     "efface": [
+      228,
+      1216,
+      61,
+      40
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#282623",
+     "lignes": 3,
+     "taille": 24.5,
+     "tailles": {
+      "en": 24.5,
+      "hu": 24.5,
+      "sr": 24.5,
+      "it": 24.5,
+      "ro": 24.5,
+      "pt-BR": 24.5,
+      "tr": 24.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.227,
+     "box": [
+      348,
+      1203,
+      642,
+      86
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.926,
+     "lisse": true,
+     "efface": [
+      340,
+      1193,
+      567,
+      101
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pt",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 45.1,
+     "tailles": {
+      "en": 45.1,
+      "hu": 45.1,
+      "sr": 39.0,
+      "it": 33.2,
+      "ro": 45.1,
+      "pt-BR": 45.1,
+      "tr": 36.7
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      212,
+      1333,
+      94,
+      46
+     ],
+     "masque": "#FFF2F6",
+     "efface": [
+      232,
+      1336,
+      86,
+      49
+     ]
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#31302C",
+     "lignes": 2,
+     "taille": 24.9,
+     "tailles": {
+      "en": 24.9,
+      "hu": 24.9,
+      "sr": 24.9,
+      "it": 24.9,
+      "ro": 24.9,
+      "pt-BR": 24.9,
+      "tr": 24.9
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.223,
+     "box": [
+      350,
+      1340,
+      640,
+      57
+     ],
+     "policeAccent": "sans",
+     "accent": "#7DBB98",
+     "etire": 0.892,
+     "lisse": true,
+     "efface": [
+      342,
+      1331,
+      612,
+      71
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#629477",
+     "lignes": 1,
+     "taille": 42.4,
+     "tailles": {
+      "en": 42.4,
+      "hu": 42.4,
+      "sr": 42.4,
+      "it": 42.4,
+      "ro": 42.4,
+      "pt-BR": 42.4,
+      "tr": 42.4
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      272,
+      1447,
+      558,
+      43
+     ],
+     "etire": 0.858,
+     "lisse": true,
+     "efface": [
+      264,
+      1447,
+      515,
+      52
+     ]
+    },
+    {
+     "id": "pq2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#292822",
+     "lignes": 3,
+     "taille": 25.5,
+     "tailles": {
+      "en": 25.5,
+      "hu": 25.5,
+      "sr": 25.5,
+      "it": 25.5,
+      "ro": 25.5,
+      "pt-BR": 24.2,
+      "tr": 25.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.198,
+     "box": [
+      272,
+      1508,
+      563,
+      88
+     ],
+     "policeAccent": "sans",
+     "accent": "#7DBB98",
+     "etire": 0.843,
+     "lisse": true,
+     "efface": [
+      264,
+      1499,
+      558,
+      97
+     ],
+     "trait": 0.008
+    }
+   ],
+   "en": {
+    "titre": "LEANING HIP ABDUCTION",
+    "c0": "EXERCISE",
+    "c0v": "Leaning abductor",
+    "c1": "SETS & REPS",
+    "c2": "TARGET MUSCLE",
+    "c2v": "Upper glute and\ngluteus medius",
+    "pk": "KEY",
+    "cle": "Lean your torso forward and keep your pelvis stable\nthrough the whole movement — *that lean shifts*\n*the emphasis to the upper part of the glute.*",
+    "pt": "TIP",
+    "astuce": "Open with control, no momentum. *Pause for one second*\nat the top, at the point of greatest opening.",
+    "pq": "WHY LEANING AND NOT UPRIGHT?",
+    "pq2": "Leaning forward changes the hip's working angle,\n*adding stimulus to the upper glute* that the upright\nversion can't reach."
+   },
+   "hu": {
+    "titre": "DÖNTÖTT CSÍPŐTÁVOLÍTÁS",
+    "c0": "GYAKORLAT",
+    "c0v": "Döntött abduktorgép",
+    "c1": "SOROZATOK",
+    "c2": "CÉLIZOM",
+    "c2v": "Felső farizom és\ngluteus medius",
+    "pk": "KULCS",
+    "cle": "Döntsd előre a törzsed, és tartsd stabilan a medencéd\naz egész mozgás alatt — *a dőlés a hangsúlyt*\n*a farizom felső részére viszi.*",
+    "pt": "TIPP",
+    "astuce": "Kontrolláltan nyiss, lendület nélkül. *Tarts egy*\n*másodperc szünetet* a legnagyobb nyitásnál.",
+    "pq": "MIÉRT DÖNTVE, ÉS NEM EGYENESEN?",
+    "pq2": "Az előredőlés megváltoztatja a csípő munkaszögét,\n*így a felső farizom is ingert kap,* amit az egyenes\nváltozat nem ér el."
+   },
+   "sr": {
+    "titre": "ABDUKCIJA KUKA U NAGIBU",
+    "c0": "VEŽBA",
+    "c0v": "Abduktor u nagibu",
+    "c1": "SERIJE",
+    "c2": "CILJNI MIŠIĆ",
+    "c2v": "Gornji gluteus i\ngluteus medius",
+    "pk": "KLJUČ",
+    "cle": "Nagni trup napred i drži karlicu stabilnom\ntokom celog pokreta — *taj nagib prebacuje*\n*naglasak na gornji deo gluteusa.*",
+    "pt": "SAVET",
+    "astuce": "Otvaraj kontrolisano, bez zamaha. *Zadrži jednu sekundu*\nna vrhu, u tački najvećeg otvaranja.",
+    "pq": "ZAŠTO U NAGIBU, A NE USPRAVNO?",
+    "pq2": "Nagib napred menja radni ugao kuka\n*i dodaje stimulus gornjem gluteusu,* koji uspravna\nverzija ne dostiže."
+   },
+   "it": {
+    "titre": "ABDUZIONE INCLINATA",
+    "c0": "ESERCIZIO",
+    "c0v": "Abductor inclinato",
+    "c1": "SERIE",
+    "c2": "MUSCOLO TARGET",
+    "c2v": "Gluteo superiore e\ngluteus medius",
+    "pk": "CHIAVE",
+    "cle": "Inclina il busto in avanti e tieni il bacino stabile\nper tutto il movimento — *l’inclinazione sposta*\n*l’enfasi sulla parte alta del gluteo.*",
+    "pt": "DRITTA",
+    "astuce": "Apri con controllo, senza slancio. *Fermati un secondo*\nin alto, nel punto di massima apertura.",
+    "pq": "PERCHÉ INCLINATA E NON DRITTA?",
+    "pq2": "Inclinarsi in avanti cambia l’angolo di lavoro dell’anca,\n*dando stimolo al gluteo superiore,* che la versione\ndritta non raggiunge."
+   },
+   "ro": {
+    "titre": "ABDUCȚIE ÎNCLINATĂ",
+    "c0": "EXERCIȚIU",
+    "c0v": "Abductor înclinat",
+    "c1": "SERII",
+    "c2": "MUȘCHI ȚINTĂ",
+    "c2v": "Fesier superior și\ngluteus medius",
+    "pk": "CHEIE",
+    "cle": "Înclină trunchiul înainte și ține bazinul stabil\npe toată mișcarea — *înclinarea mută*\n*accentul pe partea de sus a fesierului.*",
+    "pt": "SFAT",
+    "astuce": "Deschide controlat, fără avânt. *Ține o secundă*\nsus, în punctul de deschidere maximă.",
+    "pq": "DE CE ÎNCLINAT ȘI NU DREPT?",
+    "pq2": "Înclinarea înainte schimbă unghiul de lucru al șoldului,\n*stimulând fesierul superior,* lucru pe care varianta\ndreaptă nu îl atinge."
+   },
+   "pt-BR": {
+    "titre": "ABDUÇÃO INCLINADA",
+    "c0": "EXERCÍCIO",
+    "c0v": "Abdutora inclinada",
+    "c1": "SÉRIES",
+    "c2": "MÚSCULO-ALVO",
+    "c2v": "Glúteo superior e\ngluteus medius",
+    "pk": "CHAVE",
+    "cle": "Incline o tronco para frente e mantenha a pelve estável\ndurante todo o movimento — *essa inclinação leva*\n*a ênfase para a parte de cima do glúteo.*",
+    "pt": "DICA",
+    "astuce": "Abra com controle, sem impulso. *Pause um segundo*\nno alto, no ponto de maior abertura.",
+    "pq": "POR QUE INCLINADA E NÃO RETA?",
+    "pq2": "Inclinar para frente muda o ângulo de trabalho do quadril,\n*estimulando o glúteo superior,* algo que a versão\nreta não alcança."
+   },
+   "tr": {
+    "titre": "EĞİLEREK ABDÜKSİYON",
+    "c0": "EGZERSİZ",
+    "c0v": "Eğilerek abduktör",
+    "c1": "SET VE TEKRAR",
+    "c2": "HEDEF KAS",
+    "c2v": "Üst kalça ve\ngluteus medius",
+    "pk": "ÖNEMLİ",
+    "cle": "Gövdeni öne eğ ve leğenini hareket boyunca\nsabit tut — *bu eğim yükü kalçanın*\n*üst kısmına kaydırır.*",
+    "pt": "İPUCU",
+    "astuce": "Kontrollü aç, hız kullanma. *En geniş açıldığın*\n*noktada bir saniye bekle.*",
+    "pq": "NEDEN DİK DEĞİL DE EĞİK?",
+    "pq2": "Öne eğilmek kalçanın çalışma açısını değiştirir\n*ve üst kalçaya ek uyarı verir;* dik versiyon\nbuna ulaşamaz."
+   }
+  },
+  {
+   "image": "images/siennes/7694357465353178399/5.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#D1365D",
+     "lignes": 1,
+     "taille": 103.0,
+     "tailles": {
+      "en": 96.8,
+      "hu": 103.0,
+      "sr": 103.0,
+      "it": 103.0,
+      "ro": 103.0,
+      "pt-BR": 103.0,
+      "tr": 103.0
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      50,
+      324,
+      980,
+      103
+     ],
+     "etire": 0.7,
+     "lisse": true,
+     "efface": [
+      52,
+      335,
+      978,
+      114
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C33C5E",
+     "lignes": 1,
+     "taille": 37.3,
+     "tailles": {
+      "en": 37.3,
+      "hu": 37.3,
+      "sr": 37.3,
+      "it": 37.3,
+      "ro": 37.3,
+      "pt-BR": 37.3,
+      "tr": 37.3
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      176,
+      505,
+      256,
+      38
+     ],
+     "etire": 0.815,
+     "lisse": true,
+     "efface": [
+      168,
+      504,
+      138,
+      47
+     ]
+    },
+    {
+     "id": "c1v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#25221D",
+     "lignes": 3,
+     "taille": 26.3,
+     "tailles": {
+      "en": 26.3,
+      "hu": 26.3,
+      "sr": 26.3,
+      "it": 26.3,
+      "ro": 26.3,
+      "pt-BR": 26.3,
+      "tr": 26.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.184,
+     "box": [
+      176,
+      557,
+      256,
+      90
+     ],
+     "etire": 0.908,
+     "lisse": true,
+     "efface": [
+      168,
+      548,
+      226,
+      99
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C23B5E",
+     "lignes": 1,
+     "taille": 38.1,
+     "tailles": {
+      "en": 38.1,
+      "hu": 38.1,
+      "sr": 38.1,
+      "it": 38.1,
+      "ro": 38.1,
+      "pt-BR": 38.1,
+      "tr": 38.1
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      176,
+      691,
+      256,
+      39
+     ],
+     "etire": 0.823,
+     "lisse": true,
+     "efface": [
+      168,
+      690,
+      182,
+      48
+     ]
+    },
+    {
+     "id": "c2v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#211F1B",
+     "lignes": 1,
+     "taille": 26.8,
+     "tailles": {
+      "en": 26.8,
+      "hu": 26.8,
+      "sr": 26.8,
+      "it": 26.8,
+      "ro": 26.8,
+      "pt-BR": 26.8,
+      "tr": 26.8
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      176,
+      737,
+      256,
+      28
+     ],
+     "etire": 0.934,
+     "lisse": true,
+     "efface": [
+      168,
+      737,
+      178,
+      42
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#C03A5C",
+     "lignes": 1,
+     "taille": 36.9,
+     "tailles": {
+      "en": 36.9,
+      "hu": 36.9,
+      "sr": 36.9,
+      "it": 36.9,
+      "ro": 36.9,
+      "pt-BR": 36.9,
+      "tr": 36.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      176,
+      839,
+      256,
+      38
+     ],
+     "etire": 0.849,
+     "lisse": true,
+     "efface": [
+      168,
+      838,
+      225,
+      47
+     ]
+    },
+    {
+     "id": "c3v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#23201B",
+     "lignes": 2,
+     "taille": 27.1,
+     "tailles": {
+      "en": 27.1,
+      "hu": 27.1,
+      "sr": 27.1,
+      "it": 27.1,
+      "ro": 27.1,
+      "pt-BR": 27.1,
+      "tr": 27.1
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.135,
+     "box": [
+      176,
+      891,
+      256,
+      60
+     ],
+     "etire": 0.857,
+     "lisse": true,
+     "efface": [
+      168,
+      883,
+      199,
+      72
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pk",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 30.5,
+     "tailles": {
+      "en": 30.5,
+      "hu": 30.5,
+      "sr": 30.5,
+      "it": 30.5,
+      "ro": 30.5,
+      "pt-BR": 30.5,
+      "tr": 30.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      162,
+      983,
+      138,
+      31
+     ],
+     "masque": "#FFEEF3",
+     "efface": [
+      208,
+      983,
+      53,
+      37
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#322F2A",
+     "lignes": 7,
+     "taille": 20.4,
+     "tailles": {
+      "en": 20.4,
+      "hu": 20.4,
+      "sr": 20.4,
+      "it": 20.4,
+      "ro": 20.4,
+      "pt-BR": 20.4,
+      "tr": 20.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.298,
+     "box": [
+      124,
+      1034,
+      310,
+      181
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.939,
+     "lisse": true,
+     "efface": [
+      116,
+      1025,
+      303,
+      194
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pt",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 30.5,
+     "tailles": {
+      "en": 30.5,
+      "hu": 30.5,
+      "sr": 30.5,
+      "it": 30.5,
+      "ro": 30.5,
+      "pt-BR": 30.5,
+      "tr": 30.5
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      162,
+      1239,
+      138,
+      31
+     ],
+     "fond": "#E65F7D",
+     "efface": [
+      213,
+      1242,
+      38,
+      31
+     ]
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#383530",
+     "lignes": 5,
+     "taille": 17.3,
+     "tailles": {
+      "en": 17.3,
+      "hu": 17.3,
+      "sr": 17.3,
+      "it": 17.3,
+      "ro": 17.3,
+      "pt-BR": 17.1,
+      "tr": 17.3
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.521,
+     "box": [
+      124,
+      1291,
+      310,
+      125
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 1.088,
+     "lisse": true,
+     "efface": [
+      116,
+      1280,
+      306,
+      140
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#5E8A71",
+     "lignes": 1,
+     "taille": 36.9,
+     "tailles": {
+      "en": 36.7,
+      "hu": 36.9,
+      "sr": 36.9,
+      "it": 36.9,
+      "ro": 36.9,
+      "pt-BR": 36.9,
+      "tr": 36.9
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      257,
+      1465,
+      599,
+      38
+     ],
+     "etire": 0.782,
+     "lisse": true,
+     "efface": [
+      249,
+      1464,
+      615,
+      47
+     ]
+    },
+    {
+     "id": "pq2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#303029",
+     "lignes": 3,
+     "taille": 21.4,
+     "tailles": {
+      "en": 21.4,
+      "hu": 21.4,
+      "sr": 21.4,
+      "it": 21.3,
+      "ro": 21.4,
+      "pt-BR": 20.7,
+      "tr": 21.4
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.382,
+     "box": [
+      258,
+      1516,
+      594,
+      82
+     ],
+     "etire": 0.924,
+     "lisse": true,
+     "efface": [
+      250,
+      1507,
+      558,
+      97
+     ],
+     "trait": 0.008
+    }
+   ],
+   "en": {
+    "titre": "LEANING BULGARIAN SPLIT SQUATS",
+    "c1": "EXERCISE:",
+    "c1v": "Leaning Bulgarian\nsplit squats on the\nSmith machine",
+    "c2": "SETS & REPS:",
+    "c2v": "3 × 10 per leg",
+    "c3": "TARGET MUSCLE:",
+    "c3v": "Upper glute and\nquads",
+    "pk": "KEY",
+    "cle": "Keep the bar steady behind\nyour head while you lean your\ntorso forward and take a longer\nstride than usual — *that shifts*\n*the emphasis from the quads*\n*to the glute, especially the*\n*upper part.*",
+    "pt": "TIP",
+    "astuce": "Drive through your heel on the\nway up, not the ball of your foot.\n*If you feel the front leg working*\n*more, bring your back foot a*\n*little closer to your body.*",
+    "pq": "WHY DOES THIS VARIATION MAKE THE DIFFERENCE?",
+    "pq2": "Combining the torso lean with a long stride increases hip\nextension and glute stretch, firing the upper part far more\nthan a traditional Bulgarian split squat."
+   },
+   "hu": {
+    "titre": "DÖNTÖTT BOLGÁR GUGGOLÁS",
+    "c1": "GYAKORLAT:",
+    "c1v": "Döntött bolgár\nguggolás a Smith-\ngépen",
+    "c2": "SOROZATOK:",
+    "c2v": "3 × 10 lábanként",
+    "c3": "CÉLIZOM:",
+    "c3v": "Felső farizom és\ncombfeszítő",
+    "pk": "KULCS",
+    "cle": "Tartsd stabilan a rudat\na fejed mögött, dőlj előre\na törzseddel, és lépj a\nszokásosnál nagyobbat — *így*\n*a hangsúly a combról a*\n*farizomra kerül, főleg a*\n*felső részére.*",
+    "pt": "TIPP",
+    "astuce": "Felfelé a sarkadon át\nnyomj, ne a talpad elején.\n*Ha az első lábad dolgozik*\n*jobban, hozd a hátsó lábad*\n*kicsit közelebb.*",
+    "pq": "MIÉRT SZÁMÍT EZ A VÁLTOZAT?",
+    "pq2": "A törzsdöntés és a hosszú lépés együtt növeli a csípőnyújtást\nés a farizom nyúlását, így a felső rész sokkal jobban\ndolgozik, mint egy hagyományos bolgár guggolásnál."
+   },
+   "sr": {
+    "titre": "BUGARSKI ČUČANJ U NAGIBU",
+    "c1": "VEŽBA:",
+    "c1v": "Bugarski čučanj\nu nagibu na\nSmit mašini",
+    "c2": "SERIJE:",
+    "c2v": "3 × 10 po nozi",
+    "c3": "CILJNI MIŠIĆ:",
+    "c3v": "Gornji gluteus i\nkvadricepsi",
+    "pk": "KLJUČ",
+    "cle": "Drži šipku mirno iza\nglave dok naginješ trup\nnapred i praviš duži\nkorak nego inače — *tako*\n*se naglasak sa kvadricepsa*\n*prebacuje na gluteus, naročito*\n*na gornji deo.*",
+    "pt": "SAVET",
+    "astuce": "Guraj kroz petu na putu\ngore, ne kroz prednji deo stopala.\n*Ako više radi prednja noga,*\n*primakni zadnje stopalo*\n*malo bliže telu.*",
+    "pq": "ZAŠTO OVA VARIJANTA PRAVI RAZLIKU?",
+    "pq2": "Nagib trupa i dug korak zajedno povećavaju ekstenziju kuka\ni istezanje gluteusa, pa gornji deo radi mnogo više\nnego kod klasičnog bugarskog čučnja."
+   },
+   "it": {
+    "titre": "AFFONDI BULGARI INCLINATI",
+    "c1": "ESERCIZIO:",
+    "c1v": "Affondi bulgari\ninclinati al\nmultipower",
+    "c2": "SERIE:",
+    "c2v": "3 × 10 per gamba",
+    "c3": "MUSCOLO TARGET:",
+    "c3v": "Gluteo superiore e\nquadricipiti",
+    "pk": "CHIAVE",
+    "cle": "Tieni il bilanciere fermo\ndietro la testa mentre inclini\nil busto e fai un passo\npiù lungo del solito — *così*\n*l’enfasi passa dai quadricipiti*\n*al gluteo, soprattutto alla*\n*parte alta.*",
+    "pt": "DRITTA",
+    "astuce": "Spingi col tallone in salita,\nnon con l’avampiede.\n*Se senti lavorare di più la*\n*gamba avanti, avvicina un po’*\n*il piede dietro.*",
+    "pq": "PERCHÉ QUESTA VARIANTE FA LA DIFFERENZA?",
+    "pq2": "Busto inclinato e passo lungo aumentano l’estensione dell’anca\ne l’allungamento del gluteo: la parte alta lavora molto più\nche in un affondo bulgaro tradizionale."
+   },
+   "ro": {
+    "titre": "FANDĂRI BULGĂREȘTI ÎNCLINATE",
+    "c1": "EXERCIȚIU:",
+    "c1v": "Fandări bulgărești\nînclinate la\naparatul Smith",
+    "c2": "SERII:",
+    "c2v": "3 × 10 pe picior",
+    "c3": "MUȘCHI ȚINTĂ:",
+    "c3v": "Fesier superior și\ncvadricepși",
+    "pk": "CHEIE",
+    "cle": "Ține bara stabilă în\nspatele capului, înclină\ntrunchiul și fă un pas\nmai lung ca de obicei — *așa*\n*accentul trece de pe cvadricepși*\n*pe fesieri, mai ales pe*\n*partea de sus.*",
+    "pt": "SFAT",
+    "astuce": "Împinge prin călcâi la urcare,\nnu prin vârful piciorului.\n*Dacă simți că lucrează mai*\n*mult piciorul din față, adu*\n*piciorul din spate mai aproape.*",
+    "pq": "DE CE CONTEAZĂ ACEASTĂ VARIANTĂ?",
+    "pq2": "Înclinarea trunchiului și pasul lung cresc extensia șoldului\nși întinderea fesierului: partea de sus lucrează mult mai mult\ndecât la o fandare bulgărească clasică."
+   },
+   "pt-BR": {
+    "titre": "BÚLGARO INCLINADO",
+    "c1": "EXERCÍCIO:",
+    "c1v": "Búlgaro inclinado\nno aparelho\nSmith",
+    "c2": "SÉRIES:",
+    "c2v": "3 × 10 por perna",
+    "c3": "MÚSCULO-ALVO:",
+    "c3v": "Glúteo superior e\nquadríceps",
+    "pk": "CHAVE",
+    "cle": "Mantenha a barra firme\natrás da cabeça enquanto\ninclina o tronco e dá um\npasso maior que o normal — *isso*\n*tira a ênfase do quadríceps*\n*e leva para o glúteo, sobretudo*\n*a parte de cima.*",
+    "pt": "DICA",
+    "astuce": "Empurre pelo calcanhar na subida,\nnão pela ponta do pé.\n*Se sentir a perna da frente*\n*trabalhando mais, traga o pé*\n*de trás um pouco mais perto.*",
+    "pq": "POR QUE ESSA VARIAÇÃO FAZ DIFERENÇA?",
+    "pq2": "A inclinação do tronco com a passada longa aumenta a extensão\ndo quadril e o alongamento do glúteo: a parte de cima trabalha\nmuito mais do que num búlgaro tradicional."
+   },
+   "tr": {
+    "titre": "EĞİK BULGAR SPLIT SQUAT",
+    "c1": "EGZERSİZ:",
+    "c1v": "Smith makinede\neğik bulgar\nsplit squat",
+    "c2": "SET VE TEKRAR:",
+    "c2v": "Bacak başı 3 × 10",
+    "c3": "HEDEF KAS:",
+    "c3v": "Üst kalça ve\nön bacak",
+    "pk": "ÖNEMLİ",
+    "cle": "Gövdeni öne eğerken barı\nbaşının arkasında sabit tut\nve normalden daha uzun\nbir adım at — *böylece yük*\n*ön bacaktan kalçaya,*\n*özellikle üst kısmına*\n*kayar.*",
+    "pt": "İPUCU",
+    "astuce": "Yukarı çıkarken ayağının\nönünden değil, topuğundan it.\n*Ön bacağın daha çok*\n*çalışıyorsa arka ayağını*\n*biraz daha yaklaştır.*",
+    "pq": "BU VARYASYON NEDEN FARK YARATIR?",
+    "pq2": "Gövde eğimi ve uzun adım birlikte kalça ekstansiyonunu\nve kalça gerilmesini artırır; üst kısım klasik bulgar\nsplit squat'a göre çok daha fazla çalışır."
+   }
+  },
+  {
+   "image": "images/siennes/7694357465353178399/6.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#CC3759",
+     "lignes": 1,
+     "taille": 140.0,
+     "tailles": {
+      "en": 140.0,
+      "hu": 140.0,
+      "sr": 139.3,
+      "it": 123.2,
+      "ro": 107.4,
+      "pt-BR": 105.8,
+      "tr": 106.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      70,
+      333,
+      940,
+      140
+     ],
+     "etire": 0.853,
+     "lisse": true,
+     "efface": [
+      75,
+      350,
+      939,
+      131
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#B63C5B",
+     "lignes": 1,
+     "taille": 38.6,
+     "tailles": {
+      "en": 38.6,
+      "hu": 38.6,
+      "sr": 38.6,
+      "it": 38.6,
+      "ro": 38.6,
+      "pt-BR": 38.6,
+      "tr": 38.6
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      60,
+      675,
+      154,
+      39
+     ],
+     "etire": 0.817,
+     "lisse": true,
+     "efface": [
+      69,
+      675,
+      134,
+      48
+     ]
+    },
+    {
+     "id": "c0v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0D0C0A",
+     "lignes": 2,
+     "taille": 26.5,
+     "tailles": {
+      "en": 26.5,
+      "hu": 23.5,
+      "sr": 26.5,
+      "it": 26.5,
+      "ro": 26.5,
+      "pt-BR": 26.5,
+      "tr": 25.4
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.239,
+     "box": [
+      60,
+      743,
+      154,
+      61
+     ],
+     "etire": 0.861,
+     "lisse": true,
+     "efface": [
+      79,
+      734,
+      118,
+      74
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#B33E5B",
+     "lignes": 1,
+     "taille": 38.1,
+     "tailles": {
+      "en": 38.1,
+      "hu": 38.1,
+      "sr": 38.1,
+      "it": 38.1,
+      "ro": 38.1,
+      "pt-BR": 38.1,
+      "tr": 36.9
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      238,
+      676,
+      164,
+      39
+     ],
+     "etire": 0.74,
+     "lisse": true,
+     "efface": [
+      242,
+      675,
+      158,
+      48
+     ]
+    },
+    {
+     "id": "c1v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0D0A",
+     "lignes": 2,
+     "taille": 25.8,
+     "tailles": {
+      "en": 25.8,
+      "hu": 25.8,
+      "sr": 25.8,
+      "it": 25.8,
+      "ro": 25.8,
+      "pt-BR": 25.8,
+      "tr": 25.8
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.247,
+     "box": [
+      238,
+      743,
+      164,
+      60
+     ],
+     "etire": 0.894,
+     "lisse": true,
+     "efface": [
+      276,
+      735,
+      90,
+      73
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#B13F5B",
+     "lignes": 1,
+     "taille": 38.1,
+     "tailles": {
+      "en": 35.0,
+      "hu": 38.1,
+      "sr": 38.1,
+      "it": 31.6,
+      "ro": 38.1,
+      "pt-BR": 36.1,
+      "tr": 38.1
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      428,
+      676,
+      158,
+      39
+     ],
+     "etire": 0.7,
+     "lisse": true,
+     "efface": [
+      424,
+      675,
+      166,
+      48
+     ]
+    },
+    {
+     "id": "c2v",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0F0D0A",
+     "lignes": 2,
+     "taille": 27.1,
+     "tailles": {
+      "en": 27.1,
+      "hu": 27.1,
+      "sr": 27.1,
+      "it": 27.1,
+      "ro": 26.1,
+      "pt-BR": 25.4,
+      "tr": 27.1
+     },
+     "align": "centre",
+     "vertical": "haut",
+     "pas": 1.209,
+     "box": [
+      428,
+      742,
+      158,
+      62
+     ],
+     "etire": 0.841,
+     "lisse": true,
+     "efface": [
+      435,
+      734,
+      145,
+      74
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pk",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 37.8,
+     "tailles": {
+      "en": 37.8,
+      "hu": 37.8,
+      "sr": 37.8,
+      "it": 37.8,
+      "ro": 37.8,
+      "pt-BR": 37.8,
+      "tr": 37.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      186,
+      897,
+      124,
+      38
+     ],
+     "masque": "#FFF2F5",
+     "efface": [
+      209,
+      899,
+      63,
+      43
+     ]
+    },
+    {
+     "id": "cle",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#151411",
+     "lignes": 5,
+     "taille": 23.5,
+     "tailles": {
+      "en": 23.5,
+      "hu": 23.5,
+      "sr": 23.5,
+      "it": 23.5,
+      "ro": 22.9,
+      "pt-BR": 21.5,
+      "tr": 23.5
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.295,
+     "box": [
+      86,
+      970,
+      426,
+      147
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.958,
+     "lisse": true,
+     "efface": [
+      78,
+      961,
+      425,
+      160
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pt",
+     "type": "texte",
+     "police": "oswald",
+     "couleur": "#FFFFFF",
+     "lignes": 1,
+     "taille": 37.8,
+     "tailles": {
+      "en": 37.8,
+      "hu": 37.8,
+      "sr": 37.8,
+      "it": 37.8,
+      "ro": 37.8,
+      "pt-BR": 37.8,
+      "tr": 37.8
+     },
+     "align": "centre",
+     "vertical": "bas",
+     "box": [
+      186,
+      1172,
+      124,
+      38
+     ],
+     "fond": "#D0385A",
+     "efface": [
+      218,
+      1176,
+      51,
+      39
+     ]
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#161512",
+     "lignes": 3,
+     "taille": 24.2,
+     "tailles": {
+      "en": 24.2,
+      "hu": 24.2,
+      "sr": 24.2,
+      "it": 22.9,
+      "ro": 23.1,
+      "pt-BR": 24.2,
+      "tr": 24.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.222,
+     "box": [
+      86,
+      1243,
+      426,
+      85
+     ],
+     "policeAccent": "sans",
+     "accent": "#E0346E",
+     "etire": 0.928,
+     "lisse": true,
+     "efface": [
+      78,
+      1234,
+      421,
+      99
+     ],
+     "trait": 0.008
+    },
+    {
+     "id": "pq",
+     "type": "texte",
+     "police": "oswaldGras",
+     "couleur": "#639175",
+     "lignes": 1,
+     "taille": 47.6,
+     "tailles": {
+      "en": 47.6,
+      "hu": 47.6,
+      "sr": 47.6,
+      "it": 47.6,
+      "ro": 47.6,
+      "pt-BR": 47.6,
+      "tr": 47.6
+     },
+     "align": "gauche",
+     "vertical": "bas",
+     "box": [
+      274,
+      1371,
+      526,
+      48
+     ],
+     "etire": 0.848,
+     "lisse": true,
+     "efface": [
+      266,
+      1372,
+      314,
+      56
+     ]
+    },
+    {
+     "id": "pq2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#13130D",
+     "lignes": 5,
+     "taille": 24.5,
+     "tailles": {
+      "en": 24.5,
+      "hu": 23.4,
+      "sr": 24.5,
+      "it": 24.0,
+      "ro": 24.5,
+      "pt-BR": 21.2,
+      "tr": 23.2
+     },
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.215,
+     "box": [
+      279,
+      1434,
+      521,
+      145
+     ],
+     "policeAccent": "sans",
+     "accent": "#7DBB98",
+     "etire": 0.919,
+     "lisse": true,
+     "efface": [
+      271,
+      1425,
+      509,
+      159
+     ],
+     "trait": 0.008
+    }
+   ],
+   "en": {
+    "titre": "HIGH-BOX STEP-UP",
+    "c0": "EXERCISE",
+    "c0v": "High-box\nstep-up",
+    "c1": "SETS & REPS",
+    "c1v": "3 × 10\nper leg",
+    "c2": "TARGET MUSCLE",
+    "c2v": "Upper glute\nand quads",
+    "pk": "KEY",
+    "cle": "Drive through the heel of the stepping\nleg and focus on squeezing the glute\nat the top of the movement —\n*that fires the upper part of the*\n*glute more.*",
+    "pt": "TIP",
+    "astuce": "Step up under control, no momentum,\nand lower slowly to keep the tension.\n*Don't push off with the bottom leg.*",
+    "pq": "WHY A HIGH BOX?",
+    "pq2": "A high box increases the range of motion,\nwhich allows more hip extension and *fires*\n*the upper glute far more.* The wider the range,\nthe greater the stimulus on the upper part\nof the glute."
+   },
+   "hu": {
+    "titre": "MAGAS FELLÉPÉS",
+    "c0": "GYAKORLAT",
+    "c0v": "Magas dobozos\nfellépés",
+    "c1": "SOROZATOK",
+    "c1v": "3 × 10\nlábanként",
+    "c2": "CÉLIZOM",
+    "c2v": "Felső farizom\nés comb",
+    "pk": "KULCS",
+    "cle": "Nyomj a fellépő láb sarkán át,\nés a mozgás tetején\nszorítsd meg a farizmod —\n*így a farizom felső része*\n*jobban dolgozik.*",
+    "pt": "TIPP",
+    "astuce": "Kontrolláltan lépj fel, lendület nélkül,\nés lassan ereszkedj, tartsd a feszülést.\n*Ne az alsó lábaddal rugaszkodj el.*",
+    "pq": "MIÉRT MAGAS DOBOZ?",
+    "pq2": "A magas doboz növeli a mozgásterjedelmet,\nígy több a csípőnyújtás, és *sokkal jobban*\n*dolgozik a felső farizom.* Minél nagyobb a mozgás,\nannál erősebb az inger a farizom\nfelső részén."
+   },
+   "sr": {
+    "titre": "STEP-UP NA KUTIJU",
+    "c0": "VEŽBA",
+    "c0v": "Step-up na\nvisoku kutiju",
+    "c1": "SERIJE",
+    "c1v": "3 × 10\npo nozi",
+    "c2": "CILJNI MIŠIĆ",
+    "c2v": "Gornji gluteus\ni kvadricepsi",
+    "pk": "KLJUČ",
+    "cle": "Guraj kroz petu noge koja se penje\ni na vrhu pokreta stegni\ngluteus —\n*tako gornji deo gluteusa*\n*radi više.*",
+    "pt": "SAVET",
+    "astuce": "Penji se kontrolisano, bez zamaha,\ni spuštaj se polako da zadržiš napetost.\n*Ne odguruj se donjom nogom.*",
+    "pq": "ZAŠTO VISOKA KUTIJA?",
+    "pq2": "Visoka kutija povećava opseg pokreta,\npa ima više ekstenzije kuka i *gornji gluteus*\n*radi mnogo više.* Što je veći opseg,\nveći je stimulus na gornjem delu\ngluteusa."
+   },
+   "it": {
+    "titre": "STEP-UP SU BOX ALTO",
+    "c0": "ESERCIZIO",
+    "c0v": "Step-up su\nbox alto",
+    "c1": "SERIE",
+    "c1v": "3 × 10\nper gamba",
+    "c2": "MUSCOLO TARGET",
+    "c2v": "Gluteo alto\ne quadricipiti",
+    "pk": "CHIAVE",
+    "cle": "Spingi col tallone della gamba che sale\ne stringi il gluteo in cima\nal movimento —\n*così lavora di più la parte*\n*alta del gluteo.*",
+    "pt": "DRITTA",
+    "astuce": "Sali con controllo, senza slancio,\ne scendi piano per mantenere la tensione.\n*Non spingerti con la gamba di sotto.*",
+    "pq": "PERCHÉ UN BOX ALTO?",
+    "pq2": "Un box alto aumenta l’ampiezza del movimento,\nconsente più estensione dell’anca e *attiva*\n*molto di più il gluteo alto.* Più ampio il movimento,\nmaggiore lo stimolo sulla parte alta\ndel gluteo."
+   },
+   "ro": {
+    "titre": "URCARE PE CUTIE ÎNALTĂ",
+    "c0": "EXERCIȚIU",
+    "c0v": "Urcare pe\ncutie înaltă",
+    "c1": "SERII",
+    "c1v": "3 × 10\npe picior",
+    "c2": "MUȘCHI ȚINTĂ",
+    "c2v": "Fesier superior\nși cvadricepși",
+    "pk": "CHEIE",
+    "cle": "Împinge prin călcâiul piciorului care urcă\nși strânge fesierul în vârful\nmișcării —\n*așa lucrează mai mult partea*\n*de sus a fesierului.*",
+    "pt": "SFAT",
+    "astuce": "Urcă controlat, fără avânt,\nși coboară încet ca să păstrezi tensiunea.\n*Nu te împinge cu piciorul de jos.*",
+    "pq": "DE CE O CUTIE ÎNALTĂ?",
+    "pq2": "O cutie înaltă mărește amplitudinea mișcării,\npermite mai multă extensie de șold și *activează*\n*mult mai mult fesierul de sus.* Cu cât mișcarea\ne mai amplă, cu atât stimulul pe partea de sus\na fesierului e mai mare."
+   },
+   "pt-BR": {
+    "titre": "SUBIDA NO CAIXOTE ALTO",
+    "c0": "EXERCÍCIO",
+    "c0v": "Subida no\ncaixote alto",
+    "c1": "SÉRIES",
+    "c1v": "3 × 10\npor perna",
+    "c2": "MÚSCULO-ALVO",
+    "c2v": "Glúteo superior\ne quadríceps",
+    "pk": "CHAVE",
+    "cle": "Empurre pelo calcanhar da perna que sobe\ne contraia o glúteo no alto\ndo movimento —\n*isso ativa mais a parte*\n*de cima do glúteo.*",
+    "pt": "DICA",
+    "astuce": "Suba com controle, sem impulso,\ne desça devagar para manter a tensão.\n*Não dê impulso com a perna de baixo.*",
+    "pq": "POR QUE UM CAIXOTE ALTO?",
+    "pq2": "Um caixote alto aumenta a amplitude do movimento,\npermite mais extensão de quadril e *ativa*\n*muito mais o glúteo superior.* Quanto maior a amplitude,\nmaior o estímulo na parte de cima\ndo glúteo."
+   },
+   "tr": {
+    "titre": "YÜKSEK KUTUYA STEP-UP",
+    "c0": "EGZERSİZ",
+    "c0v": "Yüksek kutuya\nstep-up",
+    "c1": "SET VE TEKRAR",
+    "c1v": "Bacak başı\n3 × 10",
+    "c2": "HEDEF KAS",
+    "c2v": "Üst kalça\nve ön bacak",
+    "pk": "ÖNEMLİ",
+    "cle": "Basan bacağın topuğundan it\nve hareketin en üstünde\nkalçanı sık —\n*böylece kalçanın üst kısmı*\n*daha çok çalışır.*",
+    "pt": "İPUCU",
+    "astuce": "Kontrollü çık, hız kullanma,\ngerginliği korumak için yavaş in.\n*Alttaki bacakla itme.*",
+    "pq": "NEDEN YÜKSEK KUTU?",
+    "pq2": "Yüksek kutu hareket açıklığını artırır,\ndaha fazla kalça ekstansiyonu sağlar ve *üst kalçayı*\n*çok daha fazla çalıştırır.* Açıklık ne kadar büyükse,\nkalçanın üst kısmındaki uyarı\no kadar güçlü olur."
+   }
+  }
+ ]
+}

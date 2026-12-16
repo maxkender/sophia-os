@@ -1,0 +1,116 @@
+{
+ "id": "tg-110",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7718376040816594215",
+  "vues": 16300,
+  "publie_le": "2026-12-12",
+  "accroche": "5 things you shouldn't do around someone with ptsd"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Things You Shouldn't Do Around Someone With PTSD », 16300 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 4fb6a825, sans logo ni « pro tip ») et la slide Artura (tableau a-riviere).",
+ "titre": {
+  "en": "5 Things You Shouldn't Do Around Someone With PTSD"
+ },
+ "legendes": {
+  "en": "#ptsd #trauma #support #mentalhealth #psychology"
+ },
+ "banque": {
+  "images/banque/repas-110.jpg": "4fb6a825-8366-4c53-8a81-058355696966",
+  "images/banque/a-riviere.jpg": "09180745-9f10-42a7-b420-fc6a7294aefc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic110-0.jpg",
+   "en": {
+    "titre": "5 Things You Shouldn't Do Around Someone With PTSD"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic110-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Don't Sneak Up on Them or Startle Them",
+    "accroche": "",
+    "colonne": [
+     "¶ Sudden movements and unexpected contact can trigger intense fear.",
+     "Don't approach them from behind.",
+     "Don't slam doors or shout suddenly."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-110.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Do Share a Meal, Without Comments",
+    "accroche": "",
+    "colonne": [
+     "¶ A shared meal can feel safe when no one comments on what or how much they eat.",
+     "Offer food without pressure.",
+     "I look at my own plate with the calyra app, so i never need to comment on someone else's."
+    ],
+    "chute": "Care can be as simple as a quiet meal together."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic110-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Don't Pressure Them to Talk About What Happened",
+    "accroche": "",
+    "colonne": [
+     "Don't repeatedly ask what happened.",
+     "Don't demand details about their trauma.",
+     "Let them choose when and whether they talk."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-riviere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Do Offer a Calm Activity Together",
+    "accroche": "",
+    "colonne": [
+     "¶ Quiet, low-pressure things help: a walk, a museum, a painting.",
+     "Sit with a painting and say nothing at all.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic110-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Don't Dismiss or Make Fun of Their Triggers",
+    "accroche": "",
+    "colonne": [
+     "Don't laugh at their fears.",
+     "Don't tell them they should be over it by now.",
+     "What seems small to you may feel frightening to them."
+    ],
+    "chute": "Patience and warmth help more than advice."
+   }
+  }
+ ]
+}

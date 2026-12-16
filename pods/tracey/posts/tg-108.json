@@ -1,0 +1,116 @@
+{
+ "id": "tg-108",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7717053466211781921",
+  "vues": 62000,
+  "publie_le": "2026-12-08",
+  "accroche": "5 signs somebody might be struggling with depression"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Signs Somebody Might Be Struggling With Depression », 62000 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 1f6a1afa, sans logo ni « pro tip ») et la slide Artura (tableau a-montagne).",
+ "titre": {
+  "en": "5 Signs Somebody Might Be Struggling With Depression"
+ },
+ "legendes": {
+  "en": "#depression #mentalhealth #signs #psychology #brain"
+ },
+ "banque": {
+  "images/banque/repas-108.jpg": "1f6a1afa-7c00-42cc-b22a-468c448ae99f",
+  "images/banque/a-montagne.jpg": "0bf8db12-e5c7-45ff-99ed-70eed4686002"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic108-0.jpg",
+   "en": {
+    "titre": "5 Signs Somebody Might Be Struggling With Depression"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic108-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They constantly feel like a burden",
+    "accroche": "",
+    "colonne": [
+     "They apologise for things that aren't their fault.",
+     "They hesitate to ask for help because they don't want to bother anyone.",
+     "They feel guilty when someone spends time on them."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-108.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They stop looking after the basics",
+    "accroche": "",
+    "colonne": [
+     "¶ Appetite and routines can change.",
+     "Meals become whatever is quickest.",
+     "I look at my meals with the calyra app, and small improvements feel doable."
+    ],
+    "chute": "A change in how someone eats can be an early sign."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic108-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They stop getting excited about things they loved",
+    "accroche": "",
+    "colonne": [
+     "Their favourite music doesn't hit the same.",
+     "They don't look forward to weekends or plans.",
+     "Hobbies that once made them happy feel like chores."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-montagne.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Noticing Small Joys Again",
+    "accroche": "",
+    "colonne": [
+     "¶ Looking slowly at art can help you notice what still feels good.",
+     "One painting, a few minutes, no pressure.",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic108-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They feel disconnected from their own life",
+    "accroche": "",
+    "colonne": [
+     "They go through the day almost automatically.",
+     "They feel like they're watching their life instead of living it.",
+     "Days blend together."
+    ],
+    "chute": "These signs are not a diagnosis. If they worry you, talk to someone you trust or a professional."
+   }
+  }
+ ]
+}

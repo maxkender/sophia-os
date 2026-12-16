@@ -1,0 +1,115 @@
+{
+ "id": "tg-111",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7700729464619093280",
+  "vues": 429000,
+  "publie_le": "2026-10-25",
+  "accroche": "5 common traits among chronically depressed people"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Common Traits Among Chronically Depressed People », 429000 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 0c94650c, sans logo ni « pro tip ») et la slide Artura (tableau a-jardin).",
+ "titre": {
+  "en": "5 Common Traits Among Chronically Depressed People"
+ },
+ "legendes": {
+  "en": "#depression #mentalhealth #traits #psychology #brain"
+ },
+ "banque": {
+  "images/banque/repas-111.jpg": "0c94650c-4c51-4316-ad52-1439f4524526",
+  "images/banque/a-jardin.jpg": "d9b107b4-270b-451d-8362-df9963909ad8"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic111-0.jpg",
+   "en": {
+    "titre": "5 Common Traits Among Chronically Depressed People"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic111-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They get used to feeling unhappy",
+    "accroche": "",
+    "colonne": [
+     "¶ When sadness lasts long enough, it can start to feel normal.",
+     "They may not remember what feeling okay is like.",
+     "They stop asking 'Am I happy?' and ask 'How do I get through today?'"
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-111.jpg",
+   "cadrage": {
+    "y": 0.25
+   },
+   "en": {
+    "nom": "They stop looking after the basics",
+    "accroche": "",
+    "colonne": [
+     "¶ Cooking and eating well can feel like too much effort.",
+     "Meals become whatever is quickest.",
+     "I look at my meals with the calyra app, and small improvements feel doable."
+    ],
+    "chute": "Small, doable steps count."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic111-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They function well enough that nobody notices",
+    "accroche": "",
+    "colonne": [
+     "¶ They show up to work, reply to messages and even make people laugh.",
+     "From the outside, life may look fine.",
+     "Functioning isn't the same as feeling okay."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Slow Looking, Small Relief",
+    "accroche": "",
+    "colonne": [
+     "¶ Looking at a painting for a few minutes can be a gentle break.",
+     "No goal, just colours and a story.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic111-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "They become good at minimising their own pain",
+    "accroche": "",
+    "colonne": [
+     "They say 'it's not that bad' because others have it worse.",
+     "They keep going and postpone asking for help."
+    ],
+    "chute": "These traits are not a diagnosis. If they ring true, talk to someone you trust or a professional."
+   }
+  }
+ ]
+}

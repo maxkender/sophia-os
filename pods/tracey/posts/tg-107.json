@@ -1,0 +1,119 @@
+{
+ "id": "tg-107",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7715576697369808161",
+  "vues": 66100,
+  "publie_le": "2026-12-04",
+  "accroche": "5 examples of c-ptsd reactions"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Examples Of C-PTSD Reactions », 66100 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 09d40bfe, sans logo ni « pro tip ») et la slide Artura (tableau a-lune).",
+ "titre": {
+  "en": "5 Examples Of C-PTSD Reactions"
+ },
+ "legendes": {
+  "en": "#cptsd #trauma #ptsd #hypervigilance #mentalhealth"
+ },
+ "banque": {
+  "images/banque/repas-107.jpg": "09d40bfe-f8a7-42c6-b013-a7f5f41cf416",
+  "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic107-0.jpg",
+   "en": {
+    "titre": "5 Examples Of C-PTSD Reactions"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic107-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional Flashbacks",
+    "accroche": "",
+    "colonne": [
+     "¶ Suddenly feeling overwhelmed without remembering the event.",
+     "Feeling terrified, ashamed or helpless over something small.",
+     "Feeling like a frightened child when someone raises their voice.",
+     "Feeling unsafe even when there is no danger."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-107.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Your Body Keeps Track Too",
+    "accroche": "",
+    "colonne": [
+     "¶ Stress can change appetite and make meals easy to forget.",
+     "Eating regularly can help your body feel steadier.",
+     "I check my meals with the calyra app, so i notice when i've gone too long without food."
+    ],
+    "chute": "Small routines can feel safe."
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic107-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "People-Pleasing and Fear of Rejection",
+    "accroche": "",
+    "colonne": [
+     "¶ Trying to keep everyone happy to avoid conflict or criticism.",
+     "Saying yes when you want to say no.",
+     "Apologising even when you've done nothing wrong.",
+     "Being afraid to express your needs."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lune.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Gentle Way to Feel Safe",
+    "accroche": "",
+    "colonne": [
+     "¶ Some people find it easier to feel through images than words.",
+     "Looking slowly at one painting can be a calm, low-pressure habit.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic107-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hypervigilance (Always on Guard)",
+    "accroche": "",
+    "colonne": [
+     "¶ Constantly watching for signs of danger, rejection or conflict.",
+     "Analysing someone's tone or expressions.",
+     "Feeling anxious when someone goes quiet.",
+     "Struggling to relax."
+    ],
+    "chute": "If this sounds familiar, a professional can help."
+   }
+  }
+ ]
+}

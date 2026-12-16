@@ -1,0 +1,116 @@
+{
+ "id": "tg-109",
+ "gabarit": "carte",
+ "source": {
+  "url": "https://www.tiktok.com/@thementalhealthmouse/photo/7707681895915539744",
+  "vues": 271900,
+  "publie_le": "2026-11-13",
+  "accroche": "5 examples of emotional dysregulation (common in adhd)"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @thementalhealthmouse (2e compte modèle, règle du 14/12) : « 5 Examples of Emotional Dysregulation (common in ADHD) », 271900 vues. Gabarit « carte » (illustration à plat, titre gras, puces) ; ses illustrations remplacées par les nôtres, son logo jamais repris ; deux de ses items remplacés par la slide Calyra (repas 18564130, sans logo ni « pro tip ») et la slide Artura (tableau a-foret).",
+ "titre": {
+  "en": "5 Examples of Emotional Dysregulation (common in ADHD)"
+ },
+ "legendes": {
+  "en": "#adhd #emotionaldysregulation #rejectionsensitivity #brain #mentalhealth"
+ },
+ "banque": {
+  "images/banque/repas-109.jpg": "18564130-841f-42f0-8f43-d7401568d775",
+  "images/banque/a-foret.jpg": "337afc88-335f-48a2-83dc-ee85f921302b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/ic109-0.jpg",
+   "en": {
+    "titre": "5 Examples of Emotional Dysregulation (common in ADHD)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic109-1.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional Overreactions",
+    "accroche": "",
+    "colonne": [
+     "Feeling extremely upset over something others might consider minor.",
+     "Becoming frustrated by small inconveniences.",
+     "Going from calm to angry or distressed very quickly."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-109.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Hunger Makes Everything Louder",
+    "accroche": "",
+    "colonne": [
+     "¶ When you haven't eaten, small things can feel much bigger.",
+     "Steady meals can make emotions easier to manage.",
+     "I check my meals with the calyra app, to make sure i've eaten before a hard day."
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic109-3.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Rejection Sensitivity",
+    "accroche": "",
+    "colonne": [
+     "¶ Intense reactions to perceived rejection.",
+     "Feeling deeply hurt by small criticisms.",
+     "Reading a short or delayed text as a sign someone is upset.",
+     "Constantly worrying that people dislike you."
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-foret.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "A Pause Before You React",
+    "accroche": "",
+    "colonne": [
+     "¶ A few minutes with one painting can give emotions time to settle.",
+     "Looking is slower than reacting, and that helps.",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ]
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ic109-5.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "Emotional Hangovers",
+    "accroche": "",
+    "colonne": [
+     "¶ Difficulty recovering emotionally.",
+     "Replaying an upsetting interaction for hours or days.",
+     "Feeling drained long after an argument.",
+     "Struggling to move on from embarrassment."
+    ]
+   }
+  }
+ ]
+}

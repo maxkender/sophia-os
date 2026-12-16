@@ -3,7 +3,7 @@ import { fireEvent, render, screen, waitFor, within } from "@testing-library/rea
 import type * as React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import { type Proposition, RAISONS_REFUS } from "./propositions";
+import { type BesoinLabel, type FileTestLabel, type Proposition, RAISONS_REFUS } from "./propositions";
 import type { SujetRecherche } from "./sujets";
 import type { TweetVeille } from "./tweets";
 
@@ -136,16 +136,63 @@ describe("onglet « Propositions » : chercher par label, résultat d'une recher
     agent: "eclaireur-3", prisLe: "2026-12-14T15:40:00Z", faitLe: "2026-12-14T16:10:00Z", compteRendu: "5 cartes.", creeLe: "2026-12-14T15:30:00Z", depenseUsd: 3.03, cartes: 6,
   };
 
-  it("le choix d'un label ne montre que ses cartes, avec le nombre de cartes de chaque label", () => {
+  it("16/12 : les labels se cochent, plusieurs à la fois, avec le nombre de cartes de chaque label ; rien de coché : tous", () => {
     rendre(ps);
-    const choix = screen.getByRole("combobox", { name: "Filtrer par label" });
-    expect([...choix.querySelectorAll("option")].map((o) => o.textContent)).toEqual(["Tous les labels", "dailyfit_calyra (2)", "radiant_calyra (1)", "Concepts nouveaux (1)"]);
-    fireEvent.change(choix, { target: { value: "L1" } });
+    fireEvent.click(screen.getByRole("button", { name: "Choisir les labels : Tous les labels" }));
+    const liste = screen.getByTestId("choix-labels");
+    expect(within(liste).getAllByRole("checkbox").map((c) => c.closest("label")?.textContent)).toEqual([
+      "dailyfit_calyraSophia(2)", "radiant_calyraSophia(1)", "Concepts nouveaux(1)",
+    ]);
+    fireEvent.click(within(liste).getByRole("checkbox", { name: /dailyfit_calyra/ }));
     expect(affichees()).toEqual(["autre.compte", "minuto.desalud"]);
-    fireEvent.change(choix, { target: { value: "concepts" } });
+    expect(screen.getByRole("button", { name: "Choisir les labels : dailyfit_calyra" })).toHaveAttribute("aria-expanded", "true");
+    fireEvent.click(within(liste).getByRole("checkbox", { name: /Concepts nouveaux/ }));
+    expect(affichees()).toEqual(["autre.compte", "minuto.desalud", "noxstrip"]);
+    expect(screen.getByRole("button", { name: "Choisir les labels : 2 labels" })).toBeInTheDocument();
+    fireEvent.click(within(liste).getByRole("checkbox", { name: /dailyfit_calyra/ }));
     expect(affichees()).toEqual(["noxstrip"]);
-    fireEvent.change(choix, { target: { value: "" } });
+    fireEvent.click(within(liste).getByRole("button", { name: "Tous les labels" }));
     expect(affichees()).toHaveLength(4);
+    expect(within(liste).getAllByRole("checkbox").every((c) => !(c as HTMLInputElement).checked)).toBe(true);
+    fireEvent.click(within(liste).getByRole("button", { name: "Fermer" }));
+    expect(screen.queryByTestId("choix-labels")).not.toBeInTheDocument();
+  });
+
+  it("16/12 : « Labels en manque » coche les labels où importer sert ; sous chaque label, s'il faut importer ou pas", () => {
+    const file = (o: Partial<FileTestLabel>): FileTestLabel => ({ rythme: 18, jours: 3, imports: 20, importsFrais: 2, acceptes14j: 10, passagesTest: 2, fraisJours: 10, ...o });
+    const besoin = (o: Partial<BesoinLabel>): BesoinLabel => ({ demandeJour: 100, reserveJours: 2, sources: 4, enRoute: 0, fileTest: file({}), ...o });
+    const avecTrois = [...ps, proposition({ id: "f", handle: "psycho.compte", score: 70, ...enLabel("L3", "psychologiefaits") })];
+    const besoins = new Map<string, BesoinLabel>([
+      ["L1", besoin({})],
+      ["L2", besoin({ centPodz: true })],
+      ["L3", besoin({ reserveJours: 9, fileTest: file({ jours: 28.1, imports: 261, importsFrais: 84, acceptes14j: 119 }) })],
+    ]);
+    rendre(avecTrois, { besoins });
+    expect(screen.getByTestId("import-L3")).toHaveTextContent("Pas besoin d'importer");
+    expect(screen.getByTestId("import-L3")).toHaveTextContent("Un nouvel import a peu de chance d'être testé à temps : 28 j de tests déjà en attente (261 imports)");
+    expect(screen.getByTestId("import-L1")).toHaveTextContent(/^À importer/);
+    expect(screen.getByTestId("import-L2")).toHaveTextContent("Pas d'import");
+    expect(screen.queryByTestId("import-concepts")).not.toBeInTheDocument();
+
+    const enManque = screen.getByRole("button", { name: "Labels en manque (1)" });
+    fireEvent.click(enManque);
+    expect(enManque).toHaveAttribute("aria-pressed", "true");
+    expect(affichees()).toEqual(["autre.compte", "minuto.desalud"]);
+    // La liste à cocher le montre aussi, les labels où importer sert en tête.
+    fireEvent.click(screen.getByRole("button", { name: "Choisir les labels : dailyfit_calyra" }));
+    const liste = screen.getByTestId("choix-labels");
+    expect(within(liste).getAllByRole("checkbox").map((c) => [c.closest("label")?.querySelector("span")?.textContent, (c as HTMLInputElement).checked])).toEqual([
+      ["dailyfit_calyra", true], ["psychologiefaits", false], ["radiant_calyra", false], ["Concepts nouveaux", false],
+    ]);
+    expect(within(liste).getByRole("checkbox", { name: /psychologiefaits/ }).closest("label")).toHaveTextContent("pas besoin");
+    // Un label de plus à la main, puis « Labels en manque » rend la sélection d'origine ; recliqué, il décoche tout.
+    fireEvent.click(within(liste).getByRole("checkbox", { name: /psychologiefaits/ }));
+    expect(affichees()).toEqual(["autre.compte", "minuto.desalud", "psycho.compte"]);
+    expect(enManque).toHaveAttribute("aria-pressed", "false");
+    fireEvent.click(within(liste).getByRole("button", { name: "Labels en manque (1)" }));
+    expect(affichees()).toEqual(["autre.compte", "minuto.desalud"]);
+    fireEvent.click(enManque);
+    expect(affichees()).toHaveLength(5);
   });
 
   it("le résultat d'une recherche : ses cartes (plus tard comprises), celles déjà décidées, et « Revenir »", async () => {
@@ -298,8 +345,8 @@ describe("onglet « Propositions » : « Une par une » (15/12)", () => {
     fireEvent.change(choix, { target: { value: "L2" } });
     expect(ouverte()).toBe("radiant.un");
     expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("1 carte à voir");
-    // Le filtre de la page suit.
-    expect(screen.getByRole("combobox", { name: "Filtrer par label" })).toHaveValue("L2");
+    // Le choix de la page suit.
+    expect(screen.getByRole("button", { name: "Choisir les labels : radiant_calyra" })).toBeInTheDocument();
 
     fireEvent.keyDown(window, { key: "4" });
     expect(actions.onDecider).toHaveBeenCalledWith(ps[2], "refuse", RAISONS_REFUS[3].raison);
@@ -309,10 +356,34 @@ describe("onglet « Propositions » : « Une par une » (15/12)", () => {
     expect(ouverte()).toBe("fit.un");
   });
 
+  it("16/12 : plusieurs labels cochés sur la page : « Label à trier » le dit ; la carte dit le conseil d'import de son label", () => {
+    const L = (id: string, handle: string, labelId: string, labelNom: string, score: number) =>
+      proposition({ id, handle, score, sorte: "label", labelId, labelNom });
+    const ps = [L("1", "fit.un", "L1", "dailyfit_calyra", 90), L("2", "radiant.un", "L2", "radiant_calyra", 95), L("3", "autre.un", "L3", "autre_label", 99)];
+    const besoins = new Map<string, BesoinLabel>([["L2", { demandeJour: 0, reserveJours: null, sources: 2, enRoute: 0 }]]);
+    rendre(ps, { besoins });
+    fireEvent.click(screen.getByRole("button", { name: "Choisir les labels : Tous les labels" }));
+    const liste = screen.getByTestId("choix-labels");
+    fireEvent.click(within(liste).getByRole("checkbox", { name: /dailyfit_calyra/ }));
+    fireEvent.click(within(liste).getByRole("checkbox", { name: /radiant_calyra/ }));
+    fireEvent.click(within(liste).getByRole("button", { name: "Fermer" }));
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    expect(screen.getByRole("combobox", { name: "Label à trier" })).toHaveValue("__plusieurs__");
+    expect(screen.getByRole("option", { name: "Les 2 labels cochés (2)" })).toBeInTheDocument();
+    expect(ouverte()).toBe("radiant.un");
+    expect(screen.getByTestId("une-par-une-import")).toHaveTextContent("Pas besoin pour l'instant");
+    fireEvent.keyDown(window, { key: " " });
+    expect(ouverte()).toBe("fit.un");
+    expect(screen.queryByTestId("une-par-une-import")).not.toBeInTheDocument();
+    fireEvent.keyDown(window, { key: " " });
+    expect(screen.getByTestId("une-par-une")).toHaveTextContent("Toutes les cartes de ces labels sont vues");
+    expect(screen.getByRole("button", { name: "Label suivant : autre_label (1)" })).toBeInTheDocument();
+  });
+
   it("le clavier ne décide rien quand une fenêtre est ouverte (choix du label) ou qu'on écrit dans un champ", () => {
     rendre(cartes.slice(0, 1));
     fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
-    fireEvent.keyDown(screen.getByRole("combobox", { name: "Filtrer par label" }), { key: "ArrowDown" });
+    fireEvent.keyDown(screen.getByRole("combobox", { name: "Label à trier" }), { key: "ArrowDown" });
     expect(actions.onDecider).not.toHaveBeenCalled();
     const fenetre = document.createElement("div");
     fenetre.setAttribute("role", "dialog");

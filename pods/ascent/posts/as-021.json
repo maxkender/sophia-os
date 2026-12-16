@@ -1,0 +1,450 @@
+{
+ "id": "as-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+  "vues": 4832,
+  "publie_le": "2026-08-12",
+  "accroche": "Books for Becoming harder to manipulate..."
+ },
+ "titre": {
+  "en": "Books for Becoming harder to manipulate...",
+  "hu": "Könyvek, hogy nehezebb legyen manipulálni...",
+  "sr": "Knjige da bi te bilo teže izmanipulisati...",
+  "it": "Libri per diventare più difficili da manipolare...",
+  "pt-BR": "Livros para ficar mais difícil de manipular...",
+  "el": "Βιβλία για να γίνεις πιο δύσκολος στη χειραγώγηση...",
+  "ro": "Cărți ca să devii mai greu de manipulat..."
+ },
+ "legendes": {
+  "en": "MANIPULATION BECOMES EASIER WHEN YOU DON'T SEE IT HAPPENING #robertgreene #lawsofhumanature #darkacademia #polymath",
+  "hu": "A MANIPULÁCIÓ KÖNNYEBB, HA NEM LÁTOD, HOGY TÖRTÉNIK #robertgreene #lawsofhumannature #darkacademia #polihisztor",
+  "sr": "MANIPULACIJA JE LAKŠA KAD NE VIDIŠ DA SE DEŠAVA #robertgreene #lawsofhumannature #darkacademia #polimata",
+  "it": "LA MANIPOLAZIONE È PIÙ FACILE QUANDO NON LA VEDI ACCADERE #robertgreene #lawsofhumannature #darkacademia #polimata",
+  "pt-BR": "A MANIPULAÇÃO FICA MAIS FÁCIL QUANDO VOCÊ NÃO PERCEBE QUE ELA ESTÁ ACONTECENDO #robertgreene #lawsofhumannature #darkacademia #polímata",
+  "el": "Η ΧΕΙΡΑΓΩΓΗΣΗ ΓΙΝΕΤΑΙ ΠΙΟ ΕΥΚΟΛΗ ΟΤΑΝ ΔΕΝ ΤΗ ΒΛΕΠΕΙΣ ΝΑ ΣΥΜΒΑΙΝΕΙ #robertgreene #lawsofhumannature #darkacademia #πολυμάθεια",
+  "ro": "MANIPULAREA DEVINE MAI UȘOARĂ CÂND NU O VEZI CUM SE PETRECE #robertgreene #lawsofhumannature #darkacademia #polimat"
+ },
+ "musique": {
+  "titre": "monet's garden",
+  "url": "https://www.tiktok.com/music/monet-s-garden-7477649528892868625"
+ },
+ "notes": "Remake de « Books for Becoming harder to manipulate... » (4,8 k vues), 6 slides : sa couverture (échiquier, titre blanc Instrument Serif 150 px, « manipulate... » en italique, effacé par npm run fond ligne par ligne), puis 5 pages de papier gris scanné avec ses couvertures de livres de Robert Greene gardées telles quelles (ses pixels), son texte en Crimson Text 35,1 px, interligne 44 px, ses puces « » » et « → ». La slide d’appli s’ajoute en 4e (après sa 3e page), au même format sans couverture de livre, sur la page 2 de « Load Bearing Subjects » (le même papier gris : tout son texte effacé), SANS LOGO. Légende traduite, les hashtags de titres d’œuvre gardés.",
+ "images": {
+  "images/source/7673284032792202526/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+   "slide": 1
+  },
+  "images/source/7673284032792202526/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+   "slide": 2
+  },
+  "images/source/7673284032792202526/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+   "slide": 3
+  },
+  "images/source/7673284032792202526/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+   "slide": 4
+  },
+  "images/source/7673284032792202526/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+   "slide": 5
+  },
+  "images/source/7673284032792202526/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7673284032792202526",
+   "slide": 6
+  },
+  "images/source/7668046292123208990/2.jpg": {
+   "source": "sa slide (le même papier gris scanné, de son post « Load Bearing Subjects For Beginner Polymaths », 10,5 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7668046292123208990",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7673284032792202526/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      160,
+      428,
+      510,
+      150
+     ],
+     [
+      160,
+      572,
+      540,
+      150
+     ],
+     [
+      160,
+      716,
+      525,
+      150
+     ],
+     [
+      160,
+      862,
+      755,
+      165
+     ]
+    ],
+    "seuil": 110,
+    "dilate": 3,
+    "local": true
+   },
+   "bloc": {
+    "x": 171,
+    "y": 436,
+    "largeur": 880,
+    "taille": 150,
+    "tailleTitre": 150,
+    "pas": 0.96,
+    "pasTitre": 0.96,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,248,244)",
+    "couleurTitre": "rgb(250,248,244)",
+    "ajuste": true,
+    "ombre": true,
+    "motSeul": true
+   },
+   "en": "## Books for\nBecoming\nharder to\n*manipulate...*",
+   "hu": "## Könyvek,\nhogy nehezebb\nlegyen\n*manipulálni...*",
+   "sr": "## Knjige da\nbi te bilo\nteže\n*izmanipulisati...*",
+   "it": "## Libri per\ndiventare\npiù difficili da\n*manipolare...*",
+   "pt-BR": "## Livros para\nficar mais\ndifícil de\n*manipular...*",
+   "el": "## Βιβλία για\nνα γίνεις\nπιο δύσκολος στη\n*χειραγώγηση...*",
+   "ro": "## Cărți ca să\ndevii mai greu\nde\n*manipulat...*",
+   "fond": "images/fond/7673284032792202526/1.jpg"
+  },
+  {
+   "image": "images/source/7673284032792202526/2.jpg",
+   "efface": [
+    [
+     195,
+     770,
+     720,
+     460
+    ]
+   ],
+   "colonnes": [
+    720,
+    1439
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 788,
+    "largeur": 660,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(66,58,54)",
+    "couleurTitre": "rgb(66,58,54)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "»",
+      "puce": "»",
+      "decalage": 0.34,
+      "retrait": 0.94
+     },
+     {
+      "marque": "→",
+      "puce": "→",
+      "decalage": 0.11,
+      "retrait": 1.25
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "The easiest person to manipulate is someone\nwho doesn't understand human behavior.\nLearn to recognize:\n» emotional reactions\n» ego\n» insecurity\n» hidden motives\n\nLook beneath what people say.",
+   "hu": "Azt a legkönnyebb manipulálni, aki nem érti\naz emberi viselkedést.\nTanuld meg felismerni:\n» az érzelmi reakciókat\n» az egót\n» a bizonytalanságot\n» a rejtett indítékokat\n\nNézz a szavak mögé.",
+   "sr": "Najlakše je manipulisati onim ko ne razume\nljudsko ponašanje.\nNauči da prepoznaš:\n» emotivne reakcije\n» ego\n» nesigurnost\n» skrivene motive\n\nGledaj ispod onoga što ljudi kažu.",
+   "it": "La persona più facile da manipolare è chi\nnon capisce il comportamento umano.\nImpara a riconoscere:\n» le reazioni emotive\n» l’ego\n» l’insicurezza\n» i motivi nascosti\n\nGuarda oltre ciò che le persone dicono.",
+   "pt-BR": "A pessoa mais fácil de manipular é quem\nnão entende o comportamento humano.\nAprenda a reconhecer:\n» reações emocionais\n» ego\n» insegurança\n» motivos ocultos\n\nOlhe por trás do que as pessoas dizem.",
+   "el": "Πιο εύκολα χειραγωγείται όποιος δεν\nκαταλαβαίνει την ανθρώπινη συμπεριφορά.\nΜάθε να αναγνωρίζεις:\n» τις συναισθηματικές αντιδράσεις\n» τον εγωισμό\n» την ανασφάλεια\n» τα κρυφά κίνητρα\n\nΚοίτα πίσω από όσα λένε οι άνθρωποι.",
+   "ro": "Cel mai ușor de manipulat e cel care\nnu înțelege comportamentul uman.\nÎnvață să recunoști:\n» reacțiile emoționale\n» ego-ul\n» nesiguranța\n» motivele ascunse\n\nPrivește dincolo de ce spun oamenii."
+  },
+  {
+   "image": "images/source/7673284032792202526/3.jpg",
+   "efface": [
+    [
+     195,
+     770,
+     720,
+     460
+    ]
+   ],
+   "colonnes": [
+    720,
+    1439
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 788,
+    "largeur": 660,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(66,58,54)",
+    "couleurTitre": "rgb(66,58,54)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "»",
+      "puce": "»",
+      "decalage": 0.34,
+      "retrait": 0.94
+     },
+     {
+      "marque": "→",
+      "puce": "→",
+      "decalage": 0.11,
+      "retrait": 1.25
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "Manipulators exploit people who don't\nunderstand the dynamics of power.\nLearn to recognize:\n→ hidden agendas\n→ status games\n→ social leverage\n→ attempts to control perception\n\nSee the power dynamic before you become part of it.",
+   "hu": "A manipulátorok azokat használják ki, akik nem\nértik a hatalom működését.\nTanuld meg felismerni:\n→ a rejtett szándékokat\n→ a státuszjátszmákat\n→ a társas befolyást\n→ az észlelés irányítására tett kísérleteket\n\nLásd a hatalmi játszmát, mielőtt a része leszel.",
+   "sr": "Manipulatori iskorišćavaju ljude koji ne\nrazumeju dinamiku moći.\nNauči da prepoznaš:\n→ skrivene namere\n→ igre statusa\n→ društveni uticaj\n→ pokušaje da se kontroliše percepcija\n\nUoči dinamiku moći pre nego što postaneš njen deo.",
+   "it": "I manipolatori sfruttano chi non capisce\nle dinamiche del potere.\nImpara a riconoscere:\n→ i secondi fini\n→ i giochi di status\n→ le leve sociali\n→ i tentativi di controllare la percezione\n\nVedi la dinamica di potere prima di farne parte.",
+   "pt-BR": "Manipuladores exploram quem não entende\na dinâmica do poder.\nAprenda a reconhecer:\n→ intenções ocultas\n→ jogos de status\n→ influência social\n→ tentativas de controlar a percepção\n\nVeja a dinâmica de poder antes de fazer parte dela.",
+   "el": "Οι χειριστικοί εκμεταλλεύονται όσους δεν\nκαταλαβαίνουν πώς λειτουργεί η εξουσία.\nΜάθε να αναγνωρίζεις:\n→ κρυφές επιδιώξεις\n→ παιχνίδια κύρους\n→ κοινωνική μόχλευση\n→ απόπειρες ελέγχου της αντίληψης\n\nΔες το παιχνίδι εξουσίας πριν γίνεις μέρος του.",
+   "ro": "Manipulatorii îi exploatează pe cei care nu\nînțeleg dinamica puterii.\nÎnvață să recunoști:\n→ intențiile ascunse\n→ jocurile de statut\n→ pârghiile sociale\n→ încercările de a controla percepția\n\nVezi jocul puterii înainte să devii parte din el."
+  },
+  {
+   "image": "images/source/7668046292123208990/2.jpg",
+   "efface": [
+    [
+     195,
+     220,
+     720,
+     1000
+    ]
+   ],
+   "colonnes": true,
+   "bloc": {
+    "x": 212,
+    "y": 788,
+    "largeur": 660,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(66,58,54)",
+    "couleurTitre": "rgb(66,58,54)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "»",
+      "puce": "»",
+      "decalage": 0.34,
+      "retrait": 0.94
+     },
+     {
+      "marque": "→",
+      "puce": "→",
+      "decalage": 0.11,
+      "retrait": 1.25
+     }
+    ],
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "Great art has always been used to persuade.\nLearn to recognize:\n→ propaganda\n→ patronage\n→ symbols of status\n\nI use the Artura app: one masterpiece a day and the story behind it, in a few minutes.",
+    "hu": "A nagy művészetet mindig is meggyőzésre használták.\nTanuld meg felismerni:\n→ a propagandát\n→ a mecénásokat\n→ a rang jelképeit\n\nÉn az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt.",
+    "sr": "Velika umetnost se oduvek koristila za ubeđivanje.\nNauči da prepoznaš:\n→ propagandu\n→ mecene\n→ simbole statusa\n\nJa koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta.",
+    "it": "La grande arte è sempre servita a persuadere.\nImpara a riconoscere:\n→ la propaganda\n→ il mecenatismo\n→ i simboli di status\n\nIo uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti.",
+    "pt-BR": "A grande arte sempre foi usada para persuadir.\nAprenda a reconhecer:\n→ propaganda\n→ mecenato\n→ símbolos de status\n\nEu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos.",
+    "el": "Η μεγάλη τέχνη πάντα\nχρησιμοποιούνταν για να πείσει.\nΜάθε να αναγνωρίζεις:\n→ την προπαγάνδα\n→ τους χορηγούς\n→ τα σύμβολα κύρους\n\nΧρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά.",
+    "ro": "Marea artă a fost mereu folosită ca să convingă.\nÎnvață să recunoști:\n→ propaganda\n→ mecenatul\n→ simbolurile de statut\n\nEu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute."
+   },
+   "en": "The hardest person to fool is someone\nwho keeps learning.\nLearn every day:\n→ psychology\n→ history\n→ philosophy\n\nI use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day.",
+   "hu": "Azt a legnehezebb becsapni, aki\nfolyamatosan tanul.\nTanulj minden nap:\n→ pszichológiát\n→ történelmet\n→ filozófiát\n\nÉn a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc.",
+   "sr": "Najteže je prevariti onoga ko\nstalno uči.\nUči svaki dan:\n→ psihologiju\n→ istoriju\n→ filozofiju\n\nJa koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno.",
+   "it": "La persona più difficile da ingannare è chi\ncontinua a imparare.\nImpara ogni giorno:\n→ psicologia\n→ storia\n→ filosofia\n\nIo uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno.",
+   "pt-BR": "A pessoa mais difícil de enganar é quem\ncontinua aprendendo.\nAprenda todo dia:\n→ psicologia\n→ história\n→ filosofia\n\nEu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia.",
+   "el": "Πιο δύσκολα ξεγελιέται όποιος\nσυνεχίζει να μαθαίνει.\nΜάθαινε κάθε μέρα:\n→ ψυχολογία\n→ ιστορία\n→ φιλοσοφία\n\nΧρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα.",
+   "ro": "Cel mai greu de păcălit e cel care\ncontinuă să învețe.\nÎnvață în fiecare zi:\n→ psihologie\n→ istorie\n→ filozofie\n\nEu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi."
+  },
+  {
+   "image": "images/source/7673284032792202526/4.jpg",
+   "efface": [
+    [
+     195,
+     770,
+     720,
+     460
+    ]
+   ],
+   "colonnes": [
+    720,
+    1439
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 788,
+    "largeur": 660,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(66,58,54)",
+    "couleurTitre": "rgb(66,58,54)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "»",
+      "puce": "»",
+      "decalage": 0.34,
+      "retrait": 0.94
+     },
+     {
+      "marque": "→",
+      "puce": "→",
+      "decalage": 0.11,
+      "retrait": 1.25
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "Persuasion becomes less powerful when you\nrecognize the tactics behind it.\nLearn to recognize:\n→ charm\n→ flattery\n→ emotional hooks\n→ manufactured attraction\n\nDon't confuse influence with intention.",
+   "hu": "A meggyőzés veszít az erejéből, ha felismered\na mögötte álló taktikákat.\nTanuld meg felismerni:\n→ a bájt\n→ a hízelgést\n→ az érzelmi horgokat\n→ a mesterségesen keltett vonzalmat\n\nNe keverd össze a befolyást a szándékkal.",
+   "sr": "Ubeđivanje gubi snagu kad prepoznaš\ntaktike iza njega.\nNauči da prepoznaš:\n→ šarm\n→ laskanje\n→ emotivne udice\n→ veštački izazvanu privlačnost\n\nNe mešaj uticaj sa namerom.",
+   "it": "La persuasione perde forza quando riconosci\nle tattiche che ci sono dietro.\nImpara a riconoscere:\n→ il fascino\n→ l’adulazione\n→ gli agganci emotivi\n→ l’attrazione costruita ad arte\n\nNon confondere l’influenza con l’intenzione.",
+   "pt-BR": "A persuasão perde força quando você\nreconhece as táticas por trás dela.\nAprenda a reconhecer:\n→ charme\n→ bajulação\n→ ganchos emocionais\n→ atração fabricada\n\nNão confunda influência com intenção.",
+   "el": "Η πειθώ χάνει τη δύναμή της όταν αναγνωρίζεις\nτις τακτικές πίσω της.\nΜάθε να αναγνωρίζεις:\n→ τη γοητεία\n→ την κολακεία\n→ τα συναισθηματικά αγκίστρια\n→ την κατασκευασμένη έλξη\n\nΜη μπερδεύεις την επιρροή με την πρόθεση.",
+   "ro": "Persuasiunea pierde din putere când\nrecunoști tacticile din spatele ei.\nÎnvață să recunoști:\n→ farmecul\n→ lingușirea\n→ cârligele emoționale\n→ atracția fabricată\n\nNu confunda influența cu intenția."
+  },
+  {
+   "image": "images/source/7673284032792202526/5.jpg",
+   "efface": [
+    [
+     195,
+     770,
+     720,
+     460
+    ]
+   ],
+   "colonnes": [
+    720,
+    1439
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 788,
+    "largeur": 660,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(66,58,54)",
+    "couleurTitre": "rgb(66,58,54)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "»",
+      "puce": "»",
+      "decalage": 0.34,
+      "retrait": 0.94
+     },
+     {
+      "marque": "→",
+      "puce": "→",
+      "decalage": 0.11,
+      "retrait": 1.25
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "Manipulation often works because you react\ninstead of thinking ahead.\nLearn to recognize:\n→ psychological pressure\n→ escalation\n→ baiting\n→ strategic positioning\n\nStop reacting. Start anticipating.",
+   "hu": "A manipuláció gyakran azért működik, mert reagálsz,\nahelyett hogy előre gondolkodnál.\nTanuld meg felismerni:\n→ a lelki nyomást\n→ az eszkalációt\n→ a provokálást\n→ a stratégiai helyezkedést\n\nNe reagálj. Lépj előre.",
+   "sr": "Manipulacija često uspeva jer reaguješ\numesto da razmišljaš unapred.\nNauči da prepoznaš:\n→ psihološki pritisak\n→ eskalaciju\n→ provociranje\n→ strateško pozicioniranje\n\nPrestani da reaguješ. Počni da predviđaš.",
+   "it": "La manipolazione spesso funziona perché reagisci\ninvece di pensare in anticipo.\nImpara a riconoscere:\n→ la pressione psicologica\n→ l’escalation\n→ le provocazioni\n→ il posizionamento strategico\n\nSmetti di reagire. Inizia ad anticipare.",
+   "pt-BR": "A manipulação muitas vezes funciona porque você\nreage em vez de pensar à frente.\nAprenda a reconhecer:\n→ pressão psicológica\n→ escalada\n→ provocação\n→ posicionamento estratégico\n\nPare de reagir. Comece a antecipar.",
+   "el": "Η χειραγώγηση συχνά πετυχαίνει επειδή αντιδράς\nαντί να σκέφτεσαι μπροστά.\nΜάθε να αναγνωρίζεις:\n→ την ψυχολογική πίεση\n→ την κλιμάκωση\n→ το δόλωμα\n→ τη στρατηγική τοποθέτηση\n\nΣταμάτα να αντιδράς. Άρχισε να προβλέπεις.",
+   "ro": "Manipularea merge adesea pentru că reacționezi\nîn loc să gândești dinainte.\nÎnvață să recunoști:\n→ presiunea psihologică\n→ escaladarea\n→ provocările\n→ poziționarea strategică\n\nNu mai reacționa. Începe să anticipezi."
+  },
+  {
+   "image": "images/source/7673284032792202526/6.jpg",
+   "efface": [
+    [
+     195,
+     770,
+     720,
+     460
+    ]
+   ],
+   "colonnes": [
+    720,
+    1439
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 788,
+    "largeur": 660,
+    "taille": 35.1,
+    "tailleTitre": 35.1,
+    "pas": 1.2536,
+    "pasTitre": 1.2536,
+    "para": 44,
+    "ancre": "haut",
+    "couleur": "rgb(66,58,54)",
+    "couleurTitre": "rgb(66,58,54)",
+    "police": "livre",
+    "motSeul": true,
+    "niveaux": [
+     {
+      "marque": "»",
+      "puce": "»",
+      "decalage": 0.34,
+      "retrait": 0.94
+     },
+     {
+      "marque": "→",
+      "puce": "→",
+      "decalage": 0.11,
+      "retrait": 1.25
+     }
+    ],
+    "limite": 1400
+   },
+   "en": "The easiest person to manipulate is someone\nwho can't control themselves.\nBuild:\n→ discipline\n→ emotional control\n→ patience\n→ independent judgment\n\nSelf-mastery is the foundation of resistance.",
+   "hu": "Azt a legkönnyebb manipulálni, aki nem tud\nuralkodni magán.\nÉpítsd:\n→ a fegyelmet\n→ az érzelmi kontrollt\n→ a türelmet\n→ az önálló ítélőképességet\n\nAz önuralom az ellenállás alapja.",
+   "sr": "Najlakše je manipulisati onim ko ne ume\nda kontroliše sebe.\nIzgradi:\n→ disciplinu\n→ kontrolu emocija\n→ strpljenje\n→ nezavisno rasuđivanje\n\nSamokontrola je temelj otpora.",
+   "it": "La persona più facile da manipolare è chi\nnon sa controllarsi.\nCostruisci:\n→ disciplina\n→ controllo emotivo\n→ pazienza\n→ giudizio indipendente\n\nIl dominio di sé è la base della resistenza.",
+   "pt-BR": "A pessoa mais fácil de manipular é quem\nnão consegue se controlar.\nConstrua:\n→ disciplina\n→ controle emocional\n→ paciência\n→ julgamento independente\n\nO autodomínio é a base da resistência.",
+   "el": "Πιο εύκολα χειραγωγείται όποιος δεν μπορεί\nνα ελέγξει τον εαυτό του.\nΧτίσε:\n→ πειθαρχία\n→ συναισθηματικό έλεγχο\n→ υπομονή\n→ ανεξάρτητη κρίση\n\nΗ αυτοκυριαρχία είναι το θεμέλιο της αντίστασης.",
+   "ro": "Cel mai ușor de manipulat e cel care\nnu se poate controla.\nConstruiește:\n→ disciplina\n→ controlul emoțional\n→ răbdarea\n→ judecata independentă\n\nStăpânirea de sine e temelia rezistenței."
+  }
+ ]
+}

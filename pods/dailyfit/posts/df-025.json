@@ -1,0 +1,422 @@
+{
+  "id": "df-025",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+    "vues": 22600,
+    "publie_le": "2026-04-07",
+    "accroche": "If You Don’t Poop Daily… Causes Bloating (part 1)"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+  "titre": {
+    "en": "If You Don’t Poop Daily… Causes Bloating (part 1)",
+    "sr": "Ako ne kakiš svaki dan… Izaziva nadutost (1. deo)",
+    "hu": "Ha nem kakilsz minden nap… Puffadást okoz (1. rész)",
+    "it": "Se non vai di corpo ogni giorno… Causa gonfiore (parte 1)",
+    "pt-BR": "Se você não faz cocô todo dia… Causa inchaço (parte 1)",
+    "ro": "Dacă nu faci caca zilnic… Provoacă balonare (partea 1)",
+    "el": "Αν δεν πας τουαλέτα κάθε μέρα… Προκαλεί φούσκωμα (μέρος 1)"
+  },
+  "legendes": {
+    "en": "Not pooping daily? Your gut might be struggling more than you think…\n\n#guthealth #bloating",
+    "sr": "Ne kakiš svaki dan? Tvoja creva se možda muče više nego što misliš…\n\n#zdravljecreva #nadutost",
+    "hu": "Nem kakilsz minden nap? Lehet, hogy a beled jobban küzd, mint gondolnád…\n\n#bélegészség #puffadás",
+    "it": "Non vai di corpo ogni giorno? Il tuo intestino potrebbe faticare più di quanto pensi…\n\n#saluteintestinale #gonfiore",
+    "pt-BR": "Não faz cocô todo dia? Seu intestino pode estar sofrendo mais do que você imagina…\n\n#saudeintestinal #inchaço",
+    "ro": "Nu faci caca zilnic? Intestinul tău s-ar putea chinui mai mult decât crezi…\n\n#sanatateintestinala #balonare",
+    "el": "Δεν πας τουαλέτα κάθε μέρα; Το έντερό σου ίσως δυσκολεύεται περισσότερο απ’ όσο νομίζεις…\n\n#υγείαεντέρου #φούσκωμα"
+  },
+  "musique": {
+    "titre": "Little Things - Adrián Berenguer",
+    "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+  },
+  "images": {
+    "images/source/7626014508485446932/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+      "slide": 1
+    },
+    "images/source/7626014508485446932/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+      "slide": 2
+    },
+    "images/source/7626014508485446932/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+      "slide": 3
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7626014508485446932/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+      "slide": 4
+    },
+    "images/source/7626014508485446932/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7626014508485446932",
+      "slide": 5
+    }
+  },
+  "notes": "Son « If You Don’t Poop Daily… Causes Bloating (part 1) » (22,6 k vues, 07/04). Ses 5 slides au pixel près, son texte retiré sans IA (FSR) et réécrit à ses polices (sa phrase en Open Sans). Un point ajouté au milieu (03, la slide Calyra, celui de df-001) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 03 et 04 renumérotés 04 et 05. Son point « Toxins hang around longer » gardé tel quel (aucune règle de CALYRA.md ne l’interdit ; ROUTINE du 14/12 : rien ne s’écarte). Aucune promesse ni conseil médical. 7 langues traduites à la main (16/12).",
+  "slides": [
+    {
+      "image": "images/source/7626014508485446932/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            100,
+            120,
+            880,
+            385
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 133,
+        "bas": 505,
+        "titre": {
+          "en": "If You Don’t Poop Daily…",
+          "sr": "Ako ne kakiš svaki dan…",
+          "hu": "Ha nem kakilsz minden nap…",
+          "it": "Se non vai di corpo ogni giorno…",
+          "pt-BR": "Se você não faz cocô todo dia…",
+          "ro": "Dacă nu faci caca zilnic…",
+          "el": "Αν δεν πας τουαλέτα κάθε μέρα…"
+        },
+        "sous_titre": {
+          "en": "Causes Bloating (part 1)",
+          "sr": "Izaziva nadutost (1. deo)",
+          "hu": "Puffadást okoz (1. rész)",
+          "it": "Causa gonfiore (parte 1)",
+          "pt-BR": "Causa inchaço (parte 1)",
+          "ro": "Provoacă balonare (partea 1)",
+          "el": "Προκαλεί φούσκωμα (μέρος 1)"
+        },
+        "mise": {
+          "taille": 136,
+          "largeur": 860,
+          "pas": 0.92,
+          "taille_sous": 70,
+          "ecart_sous": 0.45,
+          "largeur_sous": 900,
+          "sous_une_ligne": true
+        }
+      },
+      "fond": "images/fond/7626014508485446932/1.jpg"
+    },
+    {
+      "image": "images/source/7626014508485446932/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            401
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 503,
+        "numero": "01",
+        "titre": {
+          "en": "Bloating gets worse",
+          "sr": "Nadutost se pogoršava",
+          "hu": "Rosszabb lesz a puffadás",
+          "it": "Il gonfiore peggiora",
+          "pt-BR": "O inchaço piora",
+          "ro": "Balonarea se agravează",
+          "el": "Το φούσκωμα χειροτερεύει"
+        },
+        "phrase": {
+          "en": "Waste sits longer → gas builds up",
+          "sr": "Otpad duže stoji → nakupljaju se gasovi",
+          "hu": "A salak tovább marad → gyűlik a gáz",
+          "it": "Le scorie restano di più → si accumula gas",
+          "pt-BR": "Os resíduos ficam mais tempo → os gases se acumulam",
+          "ro": "Reziduurile stau mai mult → se adună gaze",
+          "el": "Τα άχρηστα μένουν περισσότερο → μαζεύονται αέρια"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 51,
+          "ecart_phrase": 72,
+          "pas_phrase": 70,
+          "largeur_phrase": 960
+        }
+      },
+      "fond": "images/fond/7626014508485446932/2.jpg"
+    },
+    {
+      "image": "images/source/7626014508485446932/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            392
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 494,
+        "numero": "02",
+        "titre": {
+          "en": "Toxins hang around longer",
+          "sr": "Toksini se duže zadržavaju",
+          "hu": "Tovább maradnak a méreganyagok",
+          "it": "Le tossine restano più a lungo",
+          "pt-BR": "As toxinas ficam mais tempo",
+          "ro": "Toxinele rămân mai mult",
+          "el": "Οι τοξίνες μένουν περισσότερο"
+        },
+        "phrase": {
+          "en": "Your body reabsorbs unwanted waste",
+          "sr": "Telo ponovo upija nepoželjan otpad",
+          "hu": "A szervezeted visszaszívja a salakot",
+          "it": "Il corpo riassorbe scorie indesiderate",
+          "pt-BR": "Seu corpo reabsorve resíduos indesejados",
+          "ro": "Corpul reabsoarbe reziduuri nedorite",
+          "el": "Ο οργανισμός ξαναπορροφά ανεπιθύμητα άχρηστα"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 51,
+          "ecart_phrase": 72,
+          "pas_phrase": 70,
+          "largeur_phrase": 960
+        }
+      },
+      "fond": "images/fond/7626014508485446932/3.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 760,
+        "numero": "03",
+        "titre": {
+          "en": "Bloated after carb-heavy meals",
+          "sr": "Nadutost posle mnogo ugljenih hidrata",
+          "hu": "Puffadás szénhidrátdús étkezés után",
+          "it": "Gonfiore dopo pasti ricchi di carboidrati",
+          "pt-BR": "Inchaço depois de muito carboidrato",
+          "ro": "Balonare după mese bogate în carbohidrați",
+          "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 51,
+          "ecart_phrase": 72,
+          "pas_phrase": 70,
+          "largeur_phrase": 880
+        }
+      },
+      "calyra": {
+        "x": 160,
+        "y": 810,
+        "largeur": 760,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7626014508485446932/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            468
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 570,
+        "numero": "04",
+        "titre": {
+          "en": "You feel heavy & slow",
+          "sr": "Osećaš se teško i tromo",
+          "hu": "Nehéznek és lassúnak érzed magad",
+          "it": "Ti senti pesante e lenta",
+          "pt-BR": "Você se sente pesada e lenta",
+          "ro": "Te simți grea și lentă",
+          "el": "Νιώθεις βαριά και αργή"
+        },
+        "phrase": {
+          "en": "Digestion is backed up",
+          "sr": "Varenje je zakočeno",
+          "hu": "Torlódik az emésztés",
+          "it": "La digestione è bloccata",
+          "pt-BR": "A digestão fica travada",
+          "ro": "Digestia e blocată",
+          "el": "Η πέψη έχει μπλοκάρει"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 51,
+          "ecart_phrase": 72,
+          "pas_phrase": 70,
+          "largeur_phrase": 860
+        }
+      },
+      "fond": "images/fond/7626014508485446932/4.jpg"
+    },
+    {
+      "image": "images/source/7626014508485446932/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            443
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 545,
+        "numero": "05",
+        "titre": {
+          "en": "Low energy all day",
+          "sr": "Malo energije ceo dan",
+          "hu": "Egész nap kevés energia",
+          "it": "Poca energia tutto il giorno",
+          "pt-BR": "Pouca energia o dia todo",
+          "ro": "Energie scăzută toată ziua",
+          "el": "Χαμηλή ενέργεια όλη μέρα"
+        },
+        "phrase": {
+          "en": "Nutrients aren’t absorbed properly",
+          "sr": "Hranljive materije se ne upijaju kako treba",
+          "hu": "A tápanyagok nem szívódnak fel rendesen",
+          "it": "I nutrienti non vengono assorbiti bene",
+          "pt-BR": "Os nutrientes não são bem absorvidos",
+          "ro": "Nutrienții nu se absorb cum trebuie",
+          "el": "Τα θρεπτικά συστατικά δεν απορροφώνται σωστά"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 51,
+          "ecart_phrase": 72,
+          "pas_phrase": 70,
+          "largeur_phrase": 960
+        }
+      },
+      "fond": "images/fond/7626014508485446932/5.jpg"
+    }
+  ]
+}

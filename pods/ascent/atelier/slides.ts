@@ -108,12 +108,14 @@ export type Bloc = {
   /** Sa boîte TikTok derrière chaque ligne : `marge` (côtés), `haut` (au-dessus de la ligne de base), `bas`, `rayon`, en em. */
   /** `police: "classique"` en Gelasio Medium (ses intertitres de la roadmap). */
   classiqueMoyen?: boolean;
+  /** Son italique (« *frequency illusion* ») en Instrument Serif italique dans un texte « papier ». */
+  italiqueSerif?: boolean;
   surligne?: { couleur: string; marge: number; haut: number; bas: number; rayon: number };
   /** Son texte (pas ses titres) en capitales au rendu (14/12 : ses définitions) ; le texte du post garde sa casse. */
   capitales?: boolean;
   /** Ses listes à niveaux : une ligne qui commence par `marque` a sa puce (ou, `numero`, le mot suivant : « 1. »)
    *  à `decalage` em du bord, son texte à `retrait` em. */
-  niveaux?: { marque: string; puce?: string; numero?: boolean; decalage: number; retrait: number }[];
+  niveaux?: { marque: string; puce?: string; numero?: boolean; gras?: boolean; decalage: number; retrait: number }[];
 };
 export type Slide = {
   image: string;
@@ -142,6 +144,7 @@ export type Slide = {
   /** Son papier ramené à la teinte d'un autre de SES papiers (14/12 : la page rosée de REACHER au crème
    *  d'Hemingway) : chaque canal multiplié par cible / sa médiane. */
   teinte?: [number, number, number];
+  teinteBas?: [number, number, number];
   /** Son liseré blanc de scan (REACHER, 1 px) : les `bord` px du tour repris de la rangée juste à l'intérieur. */
   bord?: number;
   /** La slide d'appli : Sophia dans la langue (`en`…), Artura dans `artura`. */
@@ -492,7 +495,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; italique: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string; xPuce?: number; finLigne?: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean; etiquette?: string; xPuce?: number; etiquetteGras?: boolean; finLigne?: boolean };
 
 // Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
 let grec = false;
@@ -509,6 +512,7 @@ let classique = false;
 let tiktok = false;
 let classiqueMoyen = false;
 let spartan = false;
+let italiqueSerif = false;
 let approcheTitre = 0;
 let approcheTexte = 0;
 function serifTitre(m: { italique: boolean }, titre: boolean): boolean {
@@ -532,6 +536,9 @@ function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: 
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
     return `${taille}px "${nom}"`;
   }
+  // `italiqueSerif` (lexique, 16/12) : son italique au milieu du texte Inter est en Instrument Serif italique, un peu plus grand ; sa flèche reste en Inter.
+  if (papier && italiqueSerif && (m as { mot?: string }).mot === "→") return `${taille}px "${POLICE.livre}"`;
+  if (papier && italiqueSerif && m.italique && (m as { mot?: string }).mot !== "→") return `${taille * 1.12}px "${grec ? POLICE.titreGrecItalique : POLICE.titreItalique}"`;
   if (papier) return `${taille}px "${droit}"`;
   return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
 }
@@ -588,6 +595,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       const ms = puce ? ms0.slice(numero ? 2 : 1) : ms0;
       const retrait = niv ? niv.retrait * taille : puce ? (bloc.retraitPuce ?? 1.2) * taille : 0;
       const xPuce = niv ? niv.decalage * taille : undefined;
+      const etiquetteGras = !!niv?.gras;
       const largeur = bloc.largeur - retrait;
       const coupees: Mot[][] = [];
       let cur: Mot[] = [];
@@ -610,7 +618,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       }
       for (const [ci, c] of coupees.entries()) {
         if (largeurMots(ctx, c, taille, titre) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined, xPuce, finLigne: ci === coupees.length - 1 });
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0, etiquette: ci === 0 ? etiquette : undefined, xPuce, etiquetteGras, finLigne: ci === coupees.length - 1 });
       }
     }
   }
@@ -657,7 +665,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
       return v[Math.floor(v.length / 2)];
     });
     const gain = s.teinte.map((t, c) => t / med[c]);
-    for (let i = 0; i < d.length; i += 4) for (let c = 0; c < 3; c++) d[i + c] = Math.min(255, Math.round(d[i + c] * gain[c]));
+    // `teinteBas` : sa page qui s'assombrit vers le bas (lexique, 16/12), la cible glisse de `teinte` à `teinteBas`.
+    const gainBas = (s.teinteBas ?? s.teinte).map((t, c) => t / med[c]);
+    for (let i = 0; i < d.length; i += 4) {
+      const f = Math.floor(i / 4 / W) / (H - 1);
+      for (let c = 0; c < 3; c++) d[i + c] = Math.min(255, Math.round(d[i + c] * (gain[c] * (1 - f) + gainBas[c] * f)));
+    }
   }
   ctx.putImageData(im, 0, 0);
   for (const inc of s.incruste ?? []) {
@@ -758,6 +771,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
   classique = b.police === "classique";
   tiktok = b.police === "tiktok";
   spartan = b.police === "spartan";
+  italiqueSerif = b.italiqueSerif ?? false;
   classiqueMoyen = b.classiqueMoyen ?? false;
   approcheTexte = b.approche ?? 0;
   approcheTitre = b.approcheTitre ?? b.approche ?? 0;
@@ -813,7 +827,7 @@ function dessinerBloc(ctx: Ctx, t: string, b: Bloc, H: number, ou: string): void
       const y = haut + asc0 + pos[i];
       const coul = li.titre ? (b.couleurTitre ?? couleur) : couleur;
       if (li.puce) {
-        ctx.font = fonte({ gras: false, italique: false }, false, li.taille);
+        ctx.font = fonte({ gras: !!li.etiquetteGras, italique: false }, false, li.taille);
         ctx.fillStyle = coul;
         ctx.fillText(li.etiquette ?? b.puce ?? "·", b.x + (li.xPuce ?? (b.decalagePuce ?? 0.25) * li.taille), y);
       }

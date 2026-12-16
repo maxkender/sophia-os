@@ -1,0 +1,184 @@
+{
+  "id": "ak-023",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+    "vues": 149800,
+    "publie_le": "2026-11-03",
+    "accroche": "can't rush greatness"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+  "titre": {
+    "en": "can’t rush greatness",
+    "sr": "veličina se ne požuruje",
+    "hu": "a nagyságot nem lehet siettetni",
+    "it": "la grandezza non si affretta",
+    "pt-BR": "não dá pra apressar a grandeza",
+    "ro": "măreția nu se grăbește",
+    "el": "το μεγαλείο δεν βιάζεται"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #tennis #lamborghini",
+    "sr": "#niche #targetaudience #moodboard #tennis #lamborghini",
+    "hu": "#niche #targetaudience #moodboard #tennis #lamborghini",
+    "it": "#niche #targetaudience #moodboard #tennis #lamborghini",
+    "pt-BR": "#niche #targetaudience #moodboard #tennis #lamborghini",
+    "ro": "#niche #targetaudience #moodboard #tennis #lamborghini",
+    "el": "#niche #targetaudience #moodboard #tennis #lamborghini"
+  },
+  "musique": {
+    "titre": "Free - Mood II Swing Extended Vocal Mix",
+    "url": "https://www.tiktok.com/music/free-mood-ii-swing-extended-vocal-mix-6705027472863266818"
+  },
+  "images": {
+    "images/source/7703732200159595789/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 1
+    },
+    "images/source/7703732200159595789/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 2
+    },
+    "images/source/7703732200159595789/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 3
+    },
+    "images/source/7703732200159595789/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 4
+    },
+    "images/source/7703732200159595789/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 5
+    },
+    "images/source/7703732200159595789/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 6
+    },
+    "images/source/7703732200159595789/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 7
+    },
+    "images/source/7703732200159595789/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7703732200159595789",
+      "slide": 8
+    },
+    "images/tableaux/blakelock-waterfall-moonlight.jpg": {
+      "source": "A Waterfall, Moonlight, Ralph Albert Blakelock (by 1886), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/10183"
+    }
+  },
+  "notes": "Remake de son post à 150 k vues (03/11), ses 8 slides au pixel près. Sa carte tamponnée (slide 5, « CAN'T RUSH GREATNESS » en grotesque très étroite à l'encre usée, entre deux filets) : couverte d'un aplat blanc entre ses filets et réécrite en Fira Sans Extra Condensed Black, son encre usée refaite par un grain fixe (`usure`, sans IA). Son sous-titre (slide 1, Succession) retiré et réécrit. Sa slide 4 (l'arrière d'une limousine) devient la slide Artura : « A Waterfall, Moonlight » de Blakelock (le Met, domaine public). Federer en 6 (célébrité permise).",
+  "slides": [
+    {
+      "image": "images/source/7703732200159595789/1.jpg",
+      "effacer": {
+        "zone": [
+          205,
+          1275,
+          675,
+          45
+        ],
+        "seuil": 190,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 33,
+        "y": 1310,
+        "textes": {
+          "en": "Sometimes, when you lose you're a winner.",
+          "sr": "Ponekad, kad izgubiš, ti si pobednik.",
+          "hu": "Néha, amikor veszítesz, te vagy a győztes.",
+          "it": "A volte, quando perdi, sei un vincitore.",
+          "pt-BR": "Às vezes, quando você perde, você é um vencedor.",
+          "ro": "Uneori, când pierzi, ești un câștigător.",
+          "el": "Μερικές φορές, όταν χάνεις, είσαι νικητής."
+        }
+      },
+      "fond": "images/fond/7703732200159595789/1.jpg"
+    },
+    {
+      "image": "images/source/7703732200159595789/2.jpg"
+    },
+    {
+      "image": "images/source/7703732200159595789/3.jpg"
+    },
+    {
+      "image": "images/source/7703732200159595789/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/blakelock-waterfall-moonlight.jpg",
+        "cadre": [
+          0.5,
+          0.55,
+          0.88
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Slow and steady: one painting a day on Artura.",
+          "sr": "Polako ali sigurno: jedna slika dnevno na Arturi.",
+          "hu": "Lassan, de biztosan: napi egy festmény az Arturán.",
+          "it": "Piano piano: un quadro al giorno su Artura.",
+          "pt-BR": "Devagar e sempre: uma pintura por dia no Artura.",
+          "ro": "Încet, dar sigur: un tablou pe zi pe Artura.",
+          "el": "Σιγά σιγά: ένας πίνακας την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7703732200159595789/5.jpg",
+      "aplat": {
+        "couleur": "#fdfcfc",
+        "zone": [
+          0,
+          577,
+          1080,
+          768
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "FiraEtroite",
+        "couleur": "#0f3057",
+        "alignement": "centre",
+        "taille": 245,
+        "hauteur": 1.15,
+        "etroit": 0.82,
+        "largeur": 1000,
+        "interligne": 1.22,
+        "capitales": true,
+        "usure": 0.95,
+        "textes": {
+          "en": "Can't rush\ngreatness",
+          "sr": "Veličina\nne žuri",
+          "hu": "A nagyság\nnem siet",
+          "it": "La grandezza\nnon ha fretta",
+          "pt-BR": "Grandeza\nnão tem pressa",
+          "ro": "Măreția\nnu se grăbește",
+          "el": "Το μεγαλείο\nδεν βιάζεται"
+        }
+      }
+    },
+    {
+      "image": "images/source/7703732200159595789/6.jpg"
+    },
+    {
+      "image": "images/source/7703732200159595789/7.jpg"
+    },
+    {
+      "image": "images/source/7703732200159595789/8.jpg"
+    }
+  ]
+}

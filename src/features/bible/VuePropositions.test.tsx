@@ -3,7 +3,7 @@ import { fireEvent, render, screen, waitFor, within } from "@testing-library/rea
 import type * as React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import type { Proposition } from "./propositions";
+import { type Proposition, RAISONS_REFUS } from "./propositions";
 import type { SujetRecherche } from "./sujets";
 import type { TweetVeille } from "./tweets";
 
@@ -214,5 +214,113 @@ describe("onglet « Propositions » : le TikTok sur place (14/12)", () => {
     fireEvent.click(within(dialogue).getByRole("button", { name: /Plus tard/ }));
     expect(actions.onDecider).toHaveBeenCalledWith(p, "plus_tard");
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+  });
+});
+
+describe("onglet « Propositions » : « Une par une » (15/12)", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    tw.lireTweets.mockResolvedValue([]);
+  });
+  const ex = (h: string, n: number) => ({ url: `https://www.tiktok.com/@${h}/photo/76000000000000000${n}`, vues: 10000 * n, accroche: `post ${n}` });
+  const cartes = [
+    proposition({ id: "a", handle: "alpha", score: 90, exemples: [ex("alpha", 1)] }),
+    proposition({ id: "b", handle: "bravo", score: 80 }),
+    proposition({ id: "c", handle: "charlie", score: 70 }),
+    proposition({ id: "d", handle: "delta", score: 60 }),
+  ];
+  const ouverte = () => screen.getByTestId("une-par-une").getAttribute("data-proposition-ouverte");
+
+  it("les cartes s'ouvrent l'une après l'autre, profil TikTok ouvert ; on décide au clavier et la suivante arrive", () => {
+    const vue = rendre(cartes);
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    expect(ouverte()).toBe("alpha");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("4 cartes à voir");
+    expect(screen.getByTitle("Profil de @alpha sur TikTok")).toHaveAttribute("src", "https://www.tiktok.com/embed/@alpha");
+    expect(screen.getByTestId("une-par-une").querySelectorAll("iframe")).toHaveLength(1);
+
+    // Un post d'exemple à un clic, puis la carte suivante rouvre sur son profil.
+    fireEvent.click(screen.getByRole("button", { name: /Post 1/ }));
+    expect(screen.getByTestId("une-par-une").querySelector("iframe")).toHaveAttribute("src", "https://www.tiktok.com/embed/v2/760000000000000001");
+
+    fireEvent.keyDown(window, { key: "ArrowDown" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[0], "plus_tard");
+    expect(ouverte()).toBe("bravo");
+    expect(screen.getByTitle("Profil de @bravo sur TikTok")).toBeInTheDocument();
+
+    fireEvent.keyDown(window, { key: "2" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[1], "refuse", RAISONS_REFUS[1].raison);
+    expect(ouverte()).toBe("charlie");
+
+    // → : la fenêtre du label s'ouvre (côté page) ; la carte reste jusqu'à ce qu'elle quitte la liste.
+    fireEvent.keyDown(window, { key: "ArrowRight" });
+    expect(actions.onPasser).toHaveBeenCalledWith(cartes[2], "a_importer");
+    expect(ouverte()).toBe("charlie");
+    vue.rerender(
+      <QueryClientProvider client={new QueryClient()}>
+        <VuePropositions propositions={[cartes[3]]} recherche="" section="" sectionDe={() => "sophia"} handlesBible={new Set()} actions={actions} occupes={new Set()} />
+      </QueryClientProvider>,
+    );
+    expect(ouverte()).toBe("delta");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("1 carte à voir · 3 décidées, 0 passée ici");
+  });
+
+  it("Passer garde la carte à décider ; à la fin, « Revoir les cartes passées » ; les boutons font pareil", () => {
+    rendre(cartes.slice(0, 2));
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    fireEvent.keyDown(window, { key: " " });
+    expect(ouverte()).toBe("bravo");
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    fireEvent.click(within(screen.getByRole("group", { name: "Refuser @bravo" })).getByRole("button", { name: /Images pas réutilisables/ }));
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[1], "refuse", RAISONS_REFUS[2].raison);
+    expect(screen.getByTestId("une-par-une")).toHaveTextContent("Toutes les cartes sont vues : 1 décidée ici, 1 passée (toujours à décider).");
+    fireEvent.click(screen.getByRole("button", { name: /Revoir les cartes passées/ }));
+    expect(ouverte()).toBe("alpha");
+  });
+
+  it("15/12 : on choisit le label à trier ; un label fini propose le suivant", () => {
+    const L = (id: string, handle: string, labelId: string | null, labelNom: string | null, score: number) =>
+      proposition({ id, handle, score, sorte: labelId ? "label" : "concept", labelId, labelNom });
+    const ps = [
+      L("1", "fit.un", "L1", "dailyfit_calyra", 90),
+      L("2", "fit.deux", "L1", "dailyfit_calyra", 80),
+      L("3", "radiant.un", "L2", "radiant_calyra", 95),
+      L("4", "concept.un", null, null, 99),
+    ];
+    rendre(ps);
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    const choix = screen.getByRole("combobox", { name: "Label à trier" });
+    expect([...choix.querySelectorAll("option")].map((o) => o.textContent)).toEqual([
+      "Tous les labels (4)", "dailyfit_calyra · Sophia (2)", "radiant_calyra · Sophia (1)", "Concepts nouveaux (1)",
+    ]);
+    expect(ouverte()).toBe("fit.un");
+
+    fireEvent.change(choix, { target: { value: "L2" } });
+    expect(ouverte()).toBe("radiant.un");
+    expect(screen.getByTestId("une-par-une-compte")).toHaveTextContent("1 carte à voir");
+    // Le filtre de la page suit.
+    expect(screen.getByRole("combobox", { name: "Filtrer par label" })).toHaveValue("L2");
+
+    fireEvent.keyDown(window, { key: "4" });
+    expect(actions.onDecider).toHaveBeenCalledWith(ps[2], "refuse", RAISONS_REFUS[3].raison);
+    expect(screen.getByTestId("une-par-une")).toHaveTextContent("Toutes les cartes de ce label sont vues : 1 décidée ici.");
+    fireEvent.click(screen.getByRole("button", { name: "Label suivant : dailyfit_calyra (2)" }));
+    expect(screen.getByRole("combobox", { name: "Label à trier" })).toHaveValue("L1");
+    expect(ouverte()).toBe("fit.un");
+  });
+
+  it("le clavier ne décide rien quand une fenêtre est ouverte (choix du label) ou qu'on écrit dans un champ", () => {
+    rendre(cartes.slice(0, 1));
+    fireEvent.click(screen.getByRole("button", { name: "Une par une" }));
+    fireEvent.keyDown(screen.getByRole("combobox", { name: "Filtrer par label" }), { key: "ArrowDown" });
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    const fenetre = document.createElement("div");
+    fenetre.setAttribute("role", "dialog");
+    document.body.appendChild(fenetre);
+    fireEvent.keyDown(window, { key: "1" });
+    expect(actions.onDecider).not.toHaveBeenCalled();
+    fenetre.remove();
+    fireEvent.keyDown(window, { key: "1" });
+    expect(actions.onDecider).toHaveBeenCalledWith(cartes[0], "refuse", RAISONS_REFUS[0].raison);
   });
 });

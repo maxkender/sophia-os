@@ -1,0 +1,188 @@
+{
+  "id": "ak-022",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+    "vues": 179900,
+    "publie_le": "2026-11-09",
+    "accroche": "you create you"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+  "titre": {
+    "en": "you create you",
+    "sr": "ti stvaraš sebe",
+    "hu": "te teremted önmagad",
+    "it": "tu crei te stesso",
+    "pt-BR": "você cria você",
+    "ro": "tu te creezi pe tine",
+    "el": "εσύ δημιουργείς τον εαυτό σου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #nyc #ferrari #paris",
+    "sr": "#niche #targetaudience #nyc #ferrari #paris",
+    "hu": "#niche #targetaudience #nyc #ferrari #paris",
+    "it": "#niche #targetaudience #nyc #ferrari #paris",
+    "pt-BR": "#niche #targetaudience #nyc #ferrari #paris",
+    "ro": "#niche #targetaudience #nyc #ferrari #paris",
+    "el": "#niche #targetaudience #nyc #ferrari #paris"
+  },
+  "musique": {
+    "titre": "Before The Flood - Ankhoï Remix",
+    "url": "https://www.tiktok.com/music/before-the-flood-ankhoi-remix-7221708068177790977"
+  },
+  "images": {
+    "images/source/7706016684162682125/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 1
+    },
+    "images/source/7706016684162682125/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 2
+    },
+    "images/source/7706016684162682125/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 3
+    },
+    "images/source/7706016684162682125/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 4
+    },
+    "images/source/7706016684162682125/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 5
+    },
+    "images/source/7706016684162682125/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 6
+    },
+    "images/source/7706016684162682125/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 7
+    },
+    "images/source/7706016684162682125/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7706016684162682125",
+      "slide": 8
+    },
+    "images/tableaux/daubigny-portejoie-seine.jpg": {
+      "source": "Portejoie on the Seine, Charles-François Daubigny (1858 or 1868), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/436088"
+    }
+  },
+  "notes": "Remake de son post à 180 k vues (09/11), ses 8 slides au pixel près. Sa couverture (« YOU CREATE YOU » peint en noir sur une toile bleue) : son lettrage retiré sans IA par recopie de motifs de sa propre toile (`npm run fond`, méthode « texture » : INPAINT_SHIFTMAP d'OpenCV, aucun modèle appris), puis réécrit en Mynerve capitales noires épaissies dans chaque langue. Son sous-titre (slide 5) retiré et réécrit. Sa slide 3 (un loft vide sur la ville) devient la slide Artura : « Portejoie on the Seine » de Daubigny (le Met, domaine public) avec « Creating my eye, one painting a day on Artura. ». Attendait depuis le 12/12.",
+  "slides": [
+    {
+      "image": "images/source/7706016684162682125/1.jpg",
+      "effacer": {
+        "zone": [
+          200,
+          610,
+          680,
+          760
+        ],
+        "seuil": 95,
+        "dilate": 8,
+        "sombre": true,
+        "methode": "texture"
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Mynerve",
+        "couleur": "#151515",
+        "alignement": "centre",
+        "taille": 190,
+        "epais": 16,
+        "largeur": 820,
+        "interligne": 0.98,
+        "capitales": true,
+        "textes": {
+          "en": "You\ncreate\nyou",
+          "sr": "Ti\nstvaraš\nsebe",
+          "hu": "Te\nteremted\nönmagad",
+          "it": "Tu\ncrei\nte stesso",
+          "pt-BR": "Você\ncria\nvocê",
+          "ro": "Tu\nte creezi\npe tine",
+          "el": "Εσύ\nφτιάχνεις\nεσένα"
+        }
+      },
+      "fond": "images/fond/7706016684162682125/1.jpg"
+    },
+    {
+      "image": "images/source/7706016684162682125/2.jpg"
+    },
+    {
+      "image": "images/source/7706016684162682125/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/daubigny-portejoie-seine.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.7
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Creating my eye, one painting a day on Artura.",
+          "sr": "Stvaram svoje oko, jedna slika dnevno na Arturi.",
+          "hu": "Formálom a szemem, napi egy festmény az Arturán.",
+          "it": "Mi creo l'occhio, un quadro al giorno su Artura.",
+          "pt-BR": "Criando meu olhar, uma pintura por dia no Artura.",
+          "ro": "Îmi formez ochiul, un tablou pe zi pe Artura.",
+          "el": "Χτίζω το μάτι μου, έναν πίνακα την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7706016684162682125/4.jpg"
+    },
+    {
+      "image": "images/source/7706016684162682125/5.jpg",
+      "effacer": {
+        "zone": [
+          325,
+          1205,
+          445,
+          95
+        ],
+        "seuil": 222,
+        "dilate": 4,
+        "methode": "texture"
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 31,
+        "y": 1286,
+        "x": 550,
+        "textes": {
+          "en": "I can't waste any more time\ndoing things I don't want to do.",
+          "sr": "Ne mogu više da gubim vreme\nradeći stvari koje ne želim.",
+          "hu": "Nem pazarolhatok több időt\narra, amit nem akarok csinálni.",
+          "it": "Non posso più perdere tempo\na fare cose che non voglio fare.",
+          "pt-BR": "Não posso mais perder tempo\nfazendo o que eu não quero.",
+          "ro": "Nu mai pot pierde timpul\nfăcând lucruri pe care nu le vreau.",
+          "el": "Δεν μπορώ να χάνω άλλο χρόνο\nκάνοντας ό,τι δεν θέλω."
+        }
+      },
+      "fond": "images/fond/7706016684162682125/5.jpg"
+    },
+    {
+      "image": "images/source/7706016684162682125/6.jpg"
+    },
+    {
+      "image": "images/source/7706016684162682125/7.jpg"
+    },
+    {
+      "image": "images/source/7706016684162682125/8.jpg"
+    }
+  ]
+}

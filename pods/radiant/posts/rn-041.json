@@ -1,0 +1,2304 @@
+{
+ "id": "rn-041",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+  "vues": 380300,
+  "publie_le": "2026-11-18",
+  "accroche": "CHEESE TIER LIST"
+ },
+ "titre": {
+  "en": "cheese tier list",
+  "hu": "sajt rangsor",
+  "sr": "rang lista sireva",
+  "it": "classifica dei formaggi",
+  "ro": "topul brânzeturilor",
+  "pt-BR": "ranking de queijos",
+  "tr": "peynir sıralaması"
+ },
+ "legendes": {
+  "en": "cheese tier list 🧀 #health #cheese #nutrition #fyp",
+  "hu": "sajt rangsor 🧀 #egészség #sajt #táplálkozás #fyp",
+  "sr": "rang lista sireva 🧀 #zdravlje #sir #ishrana #fyp",
+  "it": "classifica dei formaggi 🧀 #salute #formaggio #nutrizione #fyp",
+  "ro": "topul brânzeturilor 🧀 #sanatate #branza #nutritie #fyp",
+  "pt-BR": "ranking de queijos 🧀 #saude #queijo #nutricao #fyp",
+  "tr": "peynir sıralaması 🧀 #sağlık #peynir #beslenme #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614"
+ },
+ "notes": "Remake du classement de fromages de @primal_eur (380,3 k vues, 18/11, posts prouvés de l'OS) : une couverture, puis un fromage par slide (son rang, son nom, un paragraphe) au-dessus de sa photo détourée. SANS IA : ses slides au pixel près ; ses textes effacés (fond blanc refait depuis ses bords) et réécrits en Open Sans Bold et Archivo Black (OFL), dans nos mots, sans ses allégations exagérées, dans les 7 langues ; les marques des emballages (Great Value, Kraft, Sargento, Galbani, Mehadrin, Yancey's Fancy, DeLallo, la laiterie du pecorino) sous un flou doux. Ses rangs sont gardés. La page Calyra à la fin.",
+ "images": {
+  "images/source/7709541844606094614/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 1
+  },
+  "images/source/7709541844606094614/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 2
+  },
+  "images/source/7709541844606094614/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 3
+  },
+  "images/source/7709541844606094614/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 4
+  },
+  "images/source/7709541844606094614/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 5
+  },
+  "images/source/7709541844606094614/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 6
+  },
+  "images/source/7709541844606094614/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 7
+  },
+  "images/source/7709541844606094614/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 8
+  },
+  "images/source/7709541844606094614/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 9
+  },
+  "images/source/7709541844606094614/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 10
+  },
+  "images/source/7709541844606094614/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 11
+  },
+  "images/source/7709541844606094614/12.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 12
+  },
+  "images/source/7709541844606094614/13.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 13
+  },
+  "images/source/7709541844606094614/14.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 14
+  },
+  "images/source/7709541844606094614/15.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@primal_eur/photo/7709541844606094614",
+   "slide": 15
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7709541844606094614/1.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      100,
+      236,
+      880,
+      440
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "a",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      40,
+      253,
+      1000,
+      140
+     ],
+     "taille": 122.4235294117647,
+     "pas": 1.0,
+     "fonte": "archivo",
+     "espace": 0,
+     "etire": 1.29,
+     "espaceMot": -0.15,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "b",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      40,
+      419,
+      1000,
+      140
+     ],
+     "taille": 121.0,
+     "pas": 1.0,
+     "fonte": "archivo",
+     "espace": 0,
+     "etire": 1.29,
+     "espaceMot": -0.15,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "c",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      60,
+      602,
+      960,
+      80
+     ],
+     "taille": 58.696000000000005,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      692,
+      776,
+      186,
+      146
+     ],
+     "doux": 16
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      840,
+      712,
+      125,
+      52
+     ],
+     "doux": 10
+    },
+    {
+     "id": "fd3",
+     "type": "flou",
+     "box": [
+      116,
+      1243,
+      126,
+      50
+     ],
+     "doux": 10
+    },
+    {
+     "id": "fd4",
+     "type": "flou",
+     "box": [
+      878,
+      1160,
+      44,
+      72
+     ],
+     "doux": 14
+    }
+   ],
+   "en": {
+    "a": "CHEESE",
+    "b": "TIER LIST",
+    "c": "Ranked for Health"
+   },
+   "hu": {
+    "a": "SAJT",
+    "b": "RANGSOR",
+    "c": "Az egészség szerint"
+   },
+   "sr": {
+    "a": "RANG-LISTA",
+    "b": "SIREVA",
+    "c": "Po zdravlju"
+   },
+   "it": {
+    "a": "CLASSIFICA",
+    "b": "FORMAGGI",
+    "c": "In base alla salute"
+   },
+   "ro": {
+    "a": "TOP",
+    "b": "BRÂNZETURI",
+    "c": "După sănătate"
+   },
+   "pt-BR": {
+    "a": "RANKING",
+    "b": "DE QUEIJOS",
+    "c": "Pela saúde"
+   },
+   "tr": {
+    "a": "PEYNİR",
+    "b": "SIRALAMASI",
+    "c": "Sağlığa göre"
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/2.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      259,
+      1040,
+      700
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      273,
+      1020,
+      180
+     ],
+     "taille": 172.28048244091025,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      494,
+      1020,
+      138
+     ],
+     "taille": 110.40322580645162,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      135,
+      708,
+      877,
+      296
+     ],
+     "taille": 42.59154929577465,
+     "pas": 1.4791666666666667,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      418,
+      1160,
+      135,
+      78
+     ],
+     "doux": 16
+    }
+   ],
+   "en": {
+    "t": "F TIER",
+    "n": "American Singles",
+    "p": "Barely real cheese: a processed product of cheese, whey and milk proteins, melted with emulsifying salts, colorings and sodium phosphate into neat slices."
+   },
+   "hu": {
+    "t": "F SZINT",
+    "n": "Ömlesztett sajtszeletek",
+    "p": "Alig igazi sajt: sajtból, savóból és tejfehérjéből álló ömlesztett termék, amelyet emulgeáló sókkal, színezékekkel és nátrium-foszfáttal olvasztanak szép szeletekké."
+   },
+   "sr": {
+    "t": "F NIVO",
+    "n": "Topljeni sir u listićima",
+    "p": "Jedva da je pravi sir: prerađeni proizvod od sira, surutke i mlečnih proteina, istopljen sa solima za emulgovanje, bojama i natrijum-fosfatom u uredne listiće."
+   },
+   "it": {
+    "t": "FASCIA F",
+    "n": "Formaggio fuso a fette",
+    "p": "Formaggio quasi per finta: un prodotto fuso di formaggio, siero e proteine del latte, sciolti con sali di fusione, coloranti e fosfato di sodio in fette perfette."
+   },
+   "ro": {
+    "t": "NIVEL F",
+    "n": "Felii de brânză topită",
+    "p": "Abia dacă e brânză adevărată: un produs procesat din brânză, zer și proteine din lapte, topite cu săruri de topire, coloranți și fosfat de sodiu în felii perfecte."
+   },
+   "pt-BR": {
+    "t": "NÍVEL F",
+    "n": "Queijo processado fatiado",
+    "p": "Mal chega a ser queijo: um produto processado de queijo, soro e proteínas do leite, derretidos com sais emulsificantes, corantes e fosfato de sódio em fatias certinhas."
+   },
+   "tr": {
+    "t": "F SINIFI",
+    "n": "Dilim eritme peynir",
+    "p": "Neredeyse gerçek peynir değil: peynir, peynir altı suyu ve süt proteinlerinden yapılan, eritme tuzları, renklendiriciler ve sodyum fosfatla eritilip düzgün dilimlere dönüştürülen işlenmiş bir ürün."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/3.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      282,
+      1040,
+      736
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      296,
+      1020,
+      180
+     ],
+     "taille": 172.28029498420202,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      522,
+      1020,
+      151
+     ],
+     "taille": 120.99239717195557,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      124,
+      725,
+      831,
+      330
+     ],
+     "taille": 41.26760563380282,
+     "pas": 1.4199999999999997,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      448,
+      1243,
+      176,
+      70
+     ],
+     "doux": 14
+    }
+   ],
+   "en": {
+    "t": "F TIER",
+    "n": "Bagged Cheese",
+    "p": "To stop the shreds from clumping in the bag, factories coat every strand in cellulose powder, made from wood pulp, and add natamycin, a mold inhibitor. Grate a block yourself instead."
+   },
+   "hu": {
+    "t": "F SZINT",
+    "n": "Zacskós reszelt sajt",
+    "p": "Hogy a reszelt sajt ne csomósodjon a zacskóban, a gyárak minden szálat fapépből készült cellulózporral vonnak be, és natamicint, penészgátlót adnak hozzá. Inkább reszeld le magad egy darabból."
+   },
+   "sr": {
+    "t": "F NIVO",
+    "n": "Rendani sir iz kesice",
+    "p": "Da se rendani sir ne bi grudvao u kesici, fabrike svaku nit oblažu celuloznim prahom od drvne pulpe i dodaju natamicin, sredstvo protiv buđi. Bolje sam izrendaj komad sira."
+   },
+   "it": {
+    "t": "FASCIA F",
+    "n": "Grattugiato in busta",
+    "p": "Per non farlo appiccicare nella busta, le fabbriche ricoprono ogni filo di polvere di cellulosa, ricavata dalla pasta di legno, e aggiungono natamicina, un antimuffa. Meglio grattugiare un pezzo da te."
+   },
+   "ro": {
+    "t": "NIVEL F",
+    "n": "Brânză rasă la pungă",
+    "p": "Ca să nu se lipească în pungă, fabricile acoperă fiecare fir cu pudră de celuloză, făcută din pastă de lemn, și adaugă natamicină, un agent antimucegai. Mai bine razi singur o bucată."
+   },
+   "pt-BR": {
+    "t": "NÍVEL F",
+    "n": "Queijo ralado de pacote",
+    "p": "Para o queijo não empelotar no pacote, as fábricas cobrem cada fio com pó de celulose, feito de polpa de madeira, e adicionam natamicina, um antimofo. Melhor ralar um pedaço você mesmo."
+   },
+   "tr": {
+    "t": "F SINIFI",
+    "n": "Paket rendelenmiş peynir",
+    "p": "Rendeler pakette topaklanmasın diye fabrikalar her teli odun hamurundan yapılan selüloz tozuyla kaplar ve bir küf önleyici olan natamisin ekler. Bir kalıbı kendin rendelemen daha iyi."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/4.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      242,
+      1040,
+      685
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      256,
+      1020,
+      180
+     ],
+     "taille": 172.28048244091025,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      482,
+      1020,
+      151
+     ],
+     "taille": 120.99239717195557,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      103,
+      632,
+      919,
+      326
+     ],
+     "taille": 34.50704225352113,
+     "pas": 1.42,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      350,
+      1150,
+      380,
+      140
+     ],
+     "doux": 16
+    }
+   ],
+   "en": {
+    "t": "D TIER",
+    "n": "String Cheese",
+    "p": "Part-skim, low-moisture mozzarella from pasteurized milk, heated and mechanically stretched until it peels into strings. It is handy and high in protein, but the heat and processing leave a rubbery, bland cheese with little of what makes real cheese interesting. Fine as a snack, nothing more."
+   },
+   "hu": {
+    "t": "D SZINT",
+    "n": "Pálcikasajt",
+    "p": "Pasztőrözött tejből készült félzsíros, alacsony nedvességtartalmú mozzarella, amelyet addig hevítenek és gépiesen nyújtanak, amíg szálakra nem húzható. Praktikus és sok benne a fehérje, de a hő és a feldolgozás gumis, ízetlen sajtot hagy, kevés abból, ami egy igazi sajtot érdekessé tesz. Nasinak jó, másra nem."
+   },
+   "sr": {
+    "t": "D NIVO",
+    "n": "Sir u štapićima",
+    "p": "Polumasna mocarela sa malo vlage od pasterizovanog mleka, zagrevana i mašinski rastezana dok se ne cepa na niti. Praktična je i bogata proteinima, ali toplota i prerada ostavljaju gumast, bljutav sir, sa malo onoga što pravi sir čini zanimljivim. Dobra za grickanje, ništa više."
+   },
+   "it": {
+    "t": "FASCIA D",
+    "n": "Bastoncini di formaggio",
+    "p": "Mozzarella parzialmente scremata e a bassa umidità, da latte pastorizzato, scaldata e tirata a macchina finché non si sfila in fili. È pratica e ricca di proteine, ma calore e lavorazione lasciano un formaggio gommoso e insapore, con poco di ciò che rende interessante un vero formaggio. Va bene come snack, niente di più."
+   },
+   "ro": {
+    "t": "NIVEL D",
+    "n": "Batoane de brânză",
+    "p": "Mozzarella semidegresată, cu umiditate scăzută, din lapte pasteurizat, încălzită și întinsă mecanic până se desface în fire. E practică și bogată în proteine, dar căldura și procesarea lasă o brânză cauciucoasă și fadă, cu puțin din ce face interesantă o brânză adevărată. Bună ca gustare, nimic mai mult."
+   },
+   "pt-BR": {
+    "t": "NÍVEL D",
+    "n": "Palitos de queijo",
+    "p": "Muçarela semidesnatada e com pouca umidade, de leite pasteurizado, aquecida e esticada a máquina até se desfiar em tiras. É prática e rica em proteína, mas o calor e o processamento deixam um queijo borrachudo e sem graça, com pouco do que torna um queijo de verdade interessante. Serve de lanche, nada mais."
+   },
+   "tr": {
+    "t": "D SINIFI",
+    "n": "Çubuk peynir",
+    "p": "Pastörize sütten yapılan, yarım yağlı ve nemi düşük mozzarella; iplik iplik ayrılana kadar ısıtılıp makineyle çekilir. Pratik ve proteini yüksek ama ısı ve işleme, gerçek bir peyniri ilginç kılan şeylerden pek az kalan, lastiğimsi ve tatsız bir peynir bırakır. Atıştırmalık olarak iyi, o kadar."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/5.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      323,
+      1040,
+      654
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      337,
+      1020,
+      180
+     ],
+     "taille": 172.28029498420202,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      545,
+      1020,
+      89
+     ],
+     "taille": 71.59244356543681,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      58,
+      670,
+      986,
+      339
+     ],
+     "taille": 35.774647887323944,
+     "pas": 1.42,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      360,
+      1212,
+      324,
+      142
+     ],
+     "doux": 16
+    }
+   ],
+   "en": {
+    "t": "D TIER",
+    "n": "Commercial Mozzarella",
+    "p": "Made fast with added acid instead of a slow bacterial fermentation, then packed in brine and eaten fresh. Because it is never aged, most of the lactose is still there, and its whey proteins stay trapped in the moisture. Mild, watery and quick to spoil, it is a long way from a real buffalo mozzarella."
+   },
+   "hu": {
+    "t": "D SZINT",
+    "n": "Bolti mozzarella",
+    "p": "Lassú bakteriális erjesztés helyett hozzáadott savval, gyorsan készül, majd sós lébe csomagolják és frissen eszik. Mivel sosem érlelik, a laktóz nagy része benne marad, a savófehérjék pedig a nedvességben rekednek. Enyhe, vizes és hamar romlik: messze van egy igazi bivalymozzarellától."
+   },
+   "sr": {
+    "t": "D NIVO",
+    "n": "Industrijska mocarela",
+    "p": "Pravi se brzo, uz dodatu kiselinu umesto sporog bakterijskog vrenja, pa se pakuje u salamuru i jede sveža. Pošto nikad ne zri, veći deo laktoze ostaje u njoj, a proteini surutke ostaju zarobljeni u vlazi. Blaga, vodenasta i brzo se kvari: daleko od prave bivolje mocarele."
+   },
+   "it": {
+    "t": "FASCIA D",
+    "n": "Mozzarella industriale",
+    "p": "Fatta in fretta con acido aggiunto invece di una lenta fermentazione batterica, poi confezionata in salamoia e mangiata fresca. Non essendo mai stagionata, resta quasi tutto il lattosio e le proteine del siero restano intrappolate nell'acqua. Delicata, acquosa e deperibile: lontanissima da una vera mozzarella di bufala."
+   },
+   "ro": {
+    "t": "NIVEL D",
+    "n": "Mozzarella industrială",
+    "p": "Făcută repede, cu acid adăugat în loc de o fermentare bacteriană lentă, apoi ambalată în saramură și mâncată proaspătă. Fiindcă nu e maturată niciodată, păstrează mare parte din lactoză, iar proteinele din zer rămân prinse în apă. Fină, apoasă și se strică repede: departe de o mozzarella adevărată de bivoliță."
+   },
+   "pt-BR": {
+    "t": "NÍVEL D",
+    "n": "Muçarela industrial",
+    "p": "Feita às pressas com ácido adicionado em vez de uma fermentação bacteriana lenta, depois embalada em salmoura e comida fresca. Como nunca é maturada, quase toda a lactose continua lá, e as proteínas do soro ficam presas na umidade. Suave, aguada e estraga rápido: bem longe de uma muçarela de búfala de verdade."
+   },
+   "tr": {
+    "t": "D SINIFI",
+    "n": "Market mozzarellası",
+    "p": "Yavaş bakteriyel fermantasyon yerine eklenen asitle hızla yapılır, sonra salamuraya konup taze yenir. Hiç olgunlaştırılmadığı için laktozun çoğu içinde kalır ve peynir altı suyu proteinleri nemin içinde hapsolur. Hafif, sulu ve çabuk bozulur: gerçek bir manda mozzarellasından çok uzak."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/6.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      334,
+      1040,
+      637
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      349,
+      1020,
+      180
+     ],
+     "taille": 172.34541454377026,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      556,
+      1020,
+      82
+     ],
+     "taille": 65.78206703602834,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      122,
+      687,
+      840,
+      312
+     ],
+     "taille": 32.816901408450704,
+     "pas": 1.4200000000000002,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      355,
+      1110,
+      400,
+      195
+     ],
+     "doux": 16
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      382,
+      1300,
+      356,
+      125
+     ],
+     "doux": 12
+    }
+   ],
+   "en": {
+    "t": "C TIER",
+    "n": "Conventional Cottage Cheese",
+    "p": "High in protein and low in fat, which is why so many people eat it. But many supermarket tubs add gums, modified starches and thickeners to fake a creamy texture, and high-heat processing flattens the taste. Look for one with only milk, cream, cultures and salt."
+   },
+   "hu": {
+    "t": "C SZINT",
+    "n": "Bolti cottage cheese",
+    "p": "Sok benne a fehérje és kevés a zsír, ezért eszik olyan sokan. De sok bolti doboz gumit, módosított keményítőt és sűrítőket kap, hogy krémesnek tűnjön, a magas hőfokú feldolgozás pedig ellaposítja az ízét. Olyat keress, amiben csak tej, tejszín, kultúra és só van."
+   },
+   "sr": {
+    "t": "C NIVO",
+    "n": "Kupovni cottage sir",
+    "p": "Bogat proteinima i sa malo masti, zato ga toliko ljudi jede. Ali mnoge kutije iz supermarketa dobijaju gume, modifikovani skrob i zgušnjivače da bi delovale kremasto, a prerada na visokoj temperaturi mu oduzima ukus. Traži onaj koji ima samo mleko, pavlaku, kulture i so."
+   },
+   "it": {
+    "t": "FASCIA C",
+    "n": "Fiocchi di latte industriali",
+    "p": "Ricchi di proteine e poveri di grassi, per questo piacciono a tanti. Ma molte confezioni del supermercato aggiungono gomme, amidi modificati e addensanti per sembrare cremose, e la lavorazione ad alte temperature appiattisce il sapore. Cerca quelli con solo latte, panna, fermenti e sale."
+   },
+   "ro": {
+    "t": "NIVEL C",
+    "n": "Brânză cottage din comerț",
+    "p": "Bogată în proteine și săracă în grăsimi, de aceea o mănâncă atâția oameni. Dar multe caserole din supermarket au gume, amidon modificat și îngroșători ca să pară cremoase, iar procesarea la temperaturi mari îi aplatizează gustul. Caută una doar cu lapte, smântână, culturi și sare."
+   },
+   "pt-BR": {
+    "t": "NÍVEL C",
+    "n": "Queijo cottage comum",
+    "p": "Rico em proteína e pobre em gordura, por isso tanta gente come. Mas muitos potes do mercado levam gomas, amidos modificados e espessantes para parecer cremosos, e o processamento em alta temperatura achata o sabor. Procure um só com leite, creme, fermentos e sal."
+   },
+   "tr": {
+    "t": "C SINIFI",
+    "n": "Market cottage peyniri",
+    "p": "Proteini yüksek, yağı düşük, bu yüzden çok kişi yiyor. Ama birçok market kutusuna kremsi görünsün diye gam, modifiye nişasta ve kıvam arttırıcılar eklenir, yüksek ısıda işleme de tadını düzleştirir. İçinde yalnızca süt, krema, kültür ve tuz olanı ara."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/7.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      340,
+      1040,
+      688
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      355,
+      1020,
+      180
+     ],
+     "taille": 172.34541454377026,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      582,
+      1020,
+      152
+     ],
+     "taille": 122.09203839638623,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      100,
+      729,
+      898,
+      314
+     ],
+     "taille": 34.7887323943662,
+     "pas": 1.42,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    }
+   ],
+   "en": {
+    "t": "C TIER",
+    "n": "Cheddar Cheese",
+    "p": "Mass-produced from pasteurized milk and aged only briefly to firm up, so much of the lactose remains and it lacks the depth of a long-aged cheddar. Many commercial blocks are also dyed orange with annatto. A cheddar aged 12 months or more is a far better pick."
+   },
+   "hu": {
+    "t": "C SZINT",
+    "n": "Cheddar sajt",
+    "p": "Pasztőrözött tejből, tömegesen készül, és csak rövid ideig érlelik, hogy megszilárduljon, így a laktóz nagy része megmarad, és hiányzik belőle egy sokáig érlelt cheddar mélysége. Sok bolti tömböt annattóval színeznek narancssárgára. Egy legalább 12 hónapig érlelt cheddar sokkal jobb választás."
+   },
+   "sr": {
+    "t": "C NIVO",
+    "n": "Čedar sir",
+    "p": "Pravi se masovno od pasterizovanog mleka i zri samo kratko da se stegne, pa veći deo laktoze ostaje, a nedostaje mu dubina dugo zrelog čedra. Mnogi kupovni blokovi su i obojeni u narandžasto anatoom. Čedar koji je zreo 12 meseci ili duže je mnogo bolji izbor."
+   },
+   "it": {
+    "t": "FASCIA C",
+    "n": "Cheddar",
+    "p": "Prodotto in massa da latte pastorizzato e stagionato poco, giusto per rassodarsi: resta gran parte del lattosio e manca la profondità di un cheddar stagionato a lungo. Molti blocchi industriali sono anche colorati di arancione con annatto. Un cheddar di 12 mesi o più è una scelta molto migliore."
+   },
+   "ro": {
+    "t": "NIVEL C",
+    "n": "Brânză cheddar",
+    "p": "Produs în masă din lapte pasteurizat și maturat doar puțin, cât să se întărească, așa că păstrează mare parte din lactoză și îi lipsește profunzimea unui cheddar maturat mult. Multe calupuri din comerț sunt și colorate în portocaliu cu annatto. Un cheddar maturat 12 luni sau mai mult e o alegere mult mai bună."
+   },
+   "pt-BR": {
+    "t": "NÍVEL C",
+    "n": "Queijo cheddar",
+    "p": "Produzido em massa com leite pasteurizado e maturado só um pouco para firmar, então guarda boa parte da lactose e não tem a profundidade de um cheddar bem maturado. Muitos blocos industriais ainda são tingidos de laranja com urucum. Um cheddar de 12 meses ou mais é uma escolha bem melhor."
+   },
+   "tr": {
+    "t": "C SINIFI",
+    "n": "Cheddar peyniri",
+    "p": "Pastörize sütten seri üretilir ve sadece sertleşecek kadar kısa olgunlaştırılır, bu yüzden laktozun çoğu kalır ve uzun olgunlaşmış bir cheddarın derinliği yoktur. Birçok fabrika kalıbı ayrıca annatto ile turuncuya boyanır. 12 ay ya da daha uzun olgunlaşmış bir cheddar çok daha iyi bir seçim."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/8.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      334,
+      1040,
+      680
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      349,
+      1020,
+      180
+     ],
+     "taille": 172.34541454377026,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      562,
+      1020,
+      108
+     ],
+     "taille": 86.44226273959795,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      122,
+      714,
+      850,
+      331
+     ],
+     "taille": 33.183098591549296,
+     "pas": 1.4947368421052631,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      398,
+      1168,
+      304,
+      165
+     ],
+     "doux": 12
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      240,
+      1485,
+      160,
+      80
+     ],
+     "doux": 8
+    }
+   ],
+   "en": {
+    "t": "C TIER",
+    "n": "Supermarket Gouda",
+    "p": "Made from pasteurized cow's milk and aged for only a few weeks to keep it mild and rubbery. That is far too short to build the flavor, firmness and vitamin K2 of a traditional Dutch wheel aged for a year or more. Look for an aged gouda instead."
+   },
+   "hu": {
+    "t": "C SZINT",
+    "n": "Bolti gouda",
+    "p": "Pasztőrözött tehéntejből készül, és csak néhány hétig érlelik, hogy enyhe és gumiszerű maradjon. Ez túl kevés ahhoz, hogy kialakuljon egy egy évig vagy tovább érlelt hagyományos holland sajt íze, tömörsége és K2-vitaminja. Inkább érlelt goudát keress."
+   },
+   "sr": {
+    "t": "C NIVO",
+    "n": "Gauda iz supermarketa",
+    "p": "Pravi se od pasterizovanog kravljeg mleka i zri samo nekoliko nedelja da ostane blag i gumast. To je premalo da razvije ukus, čvrstinu i vitamin K2 tradicionalnog holandskog sira koji zri godinu dana ili duže. Bolje uzmi zrelu gaudu."
+   },
+   "it": {
+    "t": "FASCIA C",
+    "n": "Gouda del supermercato",
+    "p": "Fatto con latte vaccino pastorizzato e stagionato solo poche settimane per restare dolce e gommoso. Troppo poco per sviluppare il sapore, la consistenza e la vitamina K2 di una forma olandese tradizionale stagionata un anno o più. Meglio un gouda stagionato."
+   },
+   "ro": {
+    "t": "NIVEL C",
+    "n": "Gouda de supermarket",
+    "p": "Făcut din lapte de vacă pasteurizat și maturat doar câteva săptămâni, ca să rămână fin și elastic. Mult prea puțin ca să capete gustul, fermitatea și vitamina K2 ale unei roți olandeze tradiționale maturate un an sau mai mult. Alege mai bine un gouda maturat."
+   },
+   "pt-BR": {
+    "t": "NÍVEL C",
+    "n": "Gouda de supermercado",
+    "p": "Feito com leite de vaca pasteurizado e maturado por poucas semanas para ficar suave e borrachudo. Pouco demais para ganhar o sabor, a firmeza e a vitamina K2 de uma roda holandesa tradicional maturada por um ano ou mais. Prefira um gouda maturado."
+   },
+   "tr": {
+    "t": "C SINIFI",
+    "n": "Market gouda peyniri",
+    "p": "Pastörize inek sütünden yapılır ve yumuşak, lastiğimsi kalsın diye yalnızca birkaç hafta olgunlaştırılır. Bu, bir yıl ya da daha uzun olgunlaşan geleneksel bir Hollanda tekerinin lezzetini, sıkılığını ve K2 vitaminini kazanmasına yetmez. Onun yerine olgun bir gouda seç."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/9.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      183,
+      1040,
+      739
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      197,
+      1020,
+      180
+     ],
+     "taille": 172.28029498420202,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      421,
+      1020,
+      150
+     ],
+     "taille": 120.0431700517722,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      79,
+      594,
+      932,
+      366
+     ],
+     "taille": 39.43661971830986,
+     "pas": 1.42,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    }
+   ],
+   "en": {
+    "t": "B TIER",
+    "n": "Traditional Brie",
+    "p": "A soft cheese ripened under a white mold rind. Its short aging leaves some residual lactose, but the ripening develops rich minerals and fat-soluble vitamins, and a traditional brie is made from milk, cultures, rennet and salt, with nothing industrial added."
+   },
+   "hu": {
+    "t": "B SZINT",
+    "n": "Hagyományos brie",
+    "p": "Fehér penészes kéreg alatt érő lágy sajt. A rövid érlelés után maradhat benne némi laktóz, de az érés során ásványi anyagokban és zsírban oldódó vitaminokban gazdag lesz, a hagyományos brie pedig tejből, kultúrából, oltóból és sóból készül, ipari adalék nélkül."
+   },
+   "sr": {
+    "t": "B NIVO",
+    "n": "Tradicionalni bri",
+    "p": "Mek sir koji zri ispod bele kore od buđi. Kratko zrenje ostavlja malo laktoze, ali zrenje razvija minerale i vitamine rastvorljive u mastima, a tradicionalni bri se pravi od mleka, kultura, sirišta i soli, bez ičeg industrijskog."
+   },
+   "it": {
+    "t": "FASCIA B",
+    "n": "Brie tradizionale",
+    "p": "Un formaggio a pasta molle che matura sotto una crosta di muffa bianca. La breve stagionatura lascia un po' di lattosio, ma la maturazione sviluppa minerali e vitamine liposolubili, e il brie tradizionale si fa con latte, fermenti, caglio e sale, senza nulla di industriale."
+   },
+   "ro": {
+    "t": "NIVEL B",
+    "n": "Brie tradițional",
+    "p": "O brânză moale care se maturează sub o coajă de mucegai alb. Maturarea scurtă lasă puțină lactoză, dar maturarea aduce minerale și vitamine liposolubile, iar brie-ul tradițional se face din lapte, culturi, cheag și sare, fără nimic industrial."
+   },
+   "pt-BR": {
+    "t": "NÍVEL B",
+    "n": "Brie tradicional",
+    "p": "Um queijo macio que matura sob uma casca de mofo branco. A maturação curta deixa um pouco de lactose, mas desenvolve minerais e vitaminas lipossolúveis, e o brie tradicional é feito com leite, fermentos, coalho e sal, sem nada industrial."
+   },
+   "tr": {
+    "t": "B SINIFI",
+    "n": "Geleneksel brie",
+    "p": "Beyaz küflü bir kabuğun altında olgunlaşan yumuşak bir peynir. Kısa olgunlaşma biraz laktoz bırakır ama mineraller ve yağda çözünen vitaminler kazandırır; geleneksel brie süt, kültür, maya ve tuzla yapılır, endüstriyel hiçbir şey eklenmez."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/10.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      275,
+      1040,
+      777
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      289,
+      1020,
+      180
+     ],
+     "taille": 172.28029498420202,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      515,
+      1020,
+      152
+     ],
+     "taille": 122.09203839638623,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      81,
+      707,
+      940,
+      377
+     ],
+     "taille": 33.45070422535211,
+     "pas": 1.4947368421052631,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    }
+   ],
+   "en": {
+    "t": "B TIER",
+    "n": "Blue Cheese",
+    "p": "Inoculated with Penicillium roqueforti, which grows the blue veins and breaks down fats and proteins as the cheese ripens. That is where its sharp taste comes from, along with calcium and vitamin K2. It stays in B tier because it is very salty and the softer kinds keep more moisture: a little goes a long way."
+   },
+   "hu": {
+    "t": "B SZINT",
+    "n": "Kéksajt",
+    "p": "Penicillium roquefortival oltják be, amely kialakítja a kék erezetet, és érés közben lebontja a zsírokat és a fehérjéket. Ettől olyan karakteres az íze, és kalciumot meg K2-vitamint is ad. Azért marad B szinten, mert nagyon sós, és a lágyabb fajták több nedvességet tartanak meg: kevés is elég belőle."
+   },
+   "sr": {
+    "t": "B NIVO",
+    "n": "Plavi sir",
+    "p": "Zasejan je buđi Penicillium roqueforti, koja stvara plave žilice i tokom zrenja razlaže masti i proteine. Odatle njegov oštar ukus, uz kalcijum i vitamin K2. Ostaje na B nivou jer je veoma slan, a mekše vrste zadržavaju više vlage: dovoljno je malo."
+   },
+   "it": {
+    "t": "FASCIA B",
+    "n": "Formaggio erborinato",
+    "p": "Inoculato con Penicillium roqueforti, che crea le venature blu e scompone grassi e proteine durante la maturazione. Da qui il suo gusto deciso, insieme a calcio e vitamina K2. Resta in fascia B perché è molto salato e le varietà più morbide trattengono più umidità: ne basta poco."
+   },
+   "ro": {
+    "t": "NIVEL B",
+    "n": "Brânză cu mucegai",
+    "p": "Însămânțată cu Penicillium roqueforti, care formează venele albastre și descompune grăsimile și proteinele în timpul maturării. De aici gustul ei intens, plus calciu și vitamina K2. Rămâne la nivelul B pentru că e foarte sărată, iar soiurile mai moi păstrează mai multă umiditate: ajunge puțină."
+   },
+   "pt-BR": {
+    "t": "NÍVEL B",
+    "n": "Queijo azul",
+    "p": "Inoculado com Penicillium roqueforti, que forma os veios azuis e quebra gorduras e proteínas durante a maturação. Daí vem o sabor forte, junto com cálcio e vitamina K2. Fica no nível B porque é muito salgado e os tipos mais macios guardam mais umidade: um pouco já basta."
+   },
+   "tr": {
+    "t": "B SINIFI",
+    "n": "Mavi küflü peynir",
+    "p": "Mavi damarları oluşturan ve olgunlaşırken yağları ve proteinleri parçalayan Penicillium roqueforti ile aşılanır. Keskin tadı buradan gelir, kalsiyum ve K2 vitamini de cabası. B sınıfında kalır çünkü çok tuzludur ve yumuşak türleri daha fazla nem tutar: azı yeter."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/11.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      240,
+      1040,
+      722
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      254,
+      1020,
+      180
+     ],
+     "taille": 172.28029498420202,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      480,
+      1020,
+      152
+     ],
+     "taille": 122.06331152680644,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      71,
+      666,
+      967,
+      324
+     ],
+     "taille": 35.37537064492217,
+     "pas": 1.4190664036817882,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      738,
+      1048,
+      86,
+      86
+     ],
+     "doux": 8
+    }
+   ],
+   "en": {
+    "t": "A TIER",
+    "n": "Le Gruyère AOP",
+    "p": "Aged 6 to 18 months or more, which breaks down nearly all the lactose and builds up vitamin K2. Made in western Switzerland under strict AOP rules, from raw milk heated only gently, with no additives and no preservatives. Nutty, firm and easy to digest for most people."
+   },
+   "hu": {
+    "t": "A SZINT",
+    "n": "Le Gruyère AOP",
+    "p": "6–18 hónapig vagy tovább érlelik, ez szinte az összes laktózt lebontja, és K2-vitamint halmoz fel. Nyugat-Svájcban, szigorú AOP-szabályok szerint készül, csak enyhén hevített nyers tejből, adalékanyagok és tartósítószerek nélkül. Diós, tömör, és a legtöbb ember könnyen megemészti."
+   },
+   "sr": {
+    "t": "A NIVO",
+    "n": "Le Gruyère AOP",
+    "p": "Zri od 6 do 18 meseci ili duže, pa se skoro sva laktoza razgradi, a nakupi se vitamin K2. Pravi se u zapadnoj Švajcarskoj po strogim AOP pravilima, od sirovog mleka koje se samo blago zagreva, bez aditiva i konzervansa. Ukusa lešnika, čvrst i lako svarljiv za većinu ljudi."
+   },
+   "it": {
+    "t": "FASCIA A",
+    "n": "Le Gruyère AOP",
+    "p": "Stagionato da 6 a 18 mesi e oltre: il lattosio si scompone quasi del tutto e si accumula vitamina K2. Prodotto nella Svizzera occidentale secondo rigide regole AOP, con latte crudo appena riscaldato, senza additivi né conservanti. Sapore di nocciola, pasta compatta e facile da digerire per quasi tutti."
+   },
+   "ro": {
+    "t": "NIVEL A",
+    "n": "Le Gruyère AOP",
+    "p": "Maturat între 6 și 18 luni sau mai mult, ceea ce descompune aproape toată lactoza și acumulează vitamina K2. Făcut în vestul Elveției după reguli AOP stricte, din lapte crud încălzit doar ușor, fără aditivi și fără conservanți. Cu gust de nucă, ferm și ușor de digerat pentru cei mai mulți."
+   },
+   "pt-BR": {
+    "t": "NÍVEL A",
+    "n": "Le Gruyère AOP",
+    "p": "Maturado de 6 a 18 meses ou mais, o que quebra quase toda a lactose e acumula vitamina K2. Feito no oeste da Suíça sob regras AOP rígidas, com leite cru aquecido só de leve, sem aditivos e sem conservantes. Sabor de nozes, firme e fácil de digerir para a maioria das pessoas."
+   },
+   "tr": {
+    "t": "A SINIFI",
+    "n": "Le Gruyère AOP",
+    "p": "6 ila 18 ay ya da daha uzun olgunlaştırılır; bu, laktozun neredeyse tamamını parçalar ve K2 vitamini biriktirir. Batı İsviçre'de katı AOP kurallarıyla, hafifçe ısıtılan çiğ sütten, katkı maddesi ve koruyucu olmadan yapılır. Fındıksı, sıkı ve çoğu kişi için kolay sindirilir."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/12.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      289,
+      1040,
+      688
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      303,
+      1020,
+      180
+     ],
+     "taille": 172.28029498420202,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      515,
+      1020,
+      103
+     ],
+     "taille": 83.10468421703126,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      83,
+      647,
+      909,
+      338
+     ],
+     "taille": 36.837387964148526,
+     "pas": 1.4876190476190476,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      786,
+      1180,
+      104,
+      85
+     ],
+     "doux": 10
+    }
+   ],
+   "en": {
+    "t": "A TIER",
+    "n": "Parmigiano Reggiano",
+    "p": "Aged at least 12 months and often two years, which leaves almost no lactose in it. The long aging breaks down its proteins into easy-to-absorb amino acids, and it is rich in protein and calcium. Made only with milk, salt and rennet, under some of the strictest rules in Europe."
+   },
+   "hu": {
+    "t": "A SZINT",
+    "n": "Parmigiano Reggiano",
+    "p": "Legalább 12, gyakran 24 hónapig érlelik, így szinte laktózmentes. A hosszú érlelés könnyen felszívódó aminosavakra bontja a fehérjéit, és gazdag fehérjében és kalciumban. Csak tejből, sóból és oltóból készül, Európa egyik legszigorúbb szabályozása szerint."
+   },
+   "sr": {
+    "t": "A NIVO",
+    "n": "Parmigiano Reggiano",
+    "p": "Zri najmanje 12 meseci, često dve godine, pa je gotovo bez laktoze. Dugo zrenje razlaže njegove proteine na aminokiseline koje se lako upijaju, a bogat je proteinima i kalcijumom. Pravi se samo od mleka, soli i sirišta, po nekim od najstrožih pravila u Evropi."
+   },
+   "it": {
+    "t": "FASCIA A",
+    "n": "Parmigiano Reggiano",
+    "p": "Stagionato almeno 12 mesi e spesso due anni, quindi quasi senza lattosio. La lunga stagionatura scompone le proteine in aminoacidi facili da assorbire, ed è ricco di proteine e calcio. Fatto solo con latte, sale e caglio, secondo alcune delle regole più severe d'Europa."
+   },
+   "ro": {
+    "t": "NIVEL A",
+    "n": "Parmigiano Reggiano",
+    "p": "Maturat cel puțin 12 luni și adesea doi ani, așa că e aproape fără lactoză. Maturarea lungă îi descompune proteinele în aminoacizi ușor de absorbit, și e bogat în proteine și calciu. Făcut doar din lapte, sare și cheag, după unele dintre cele mai stricte reguli din Europa."
+   },
+   "pt-BR": {
+    "t": "NÍVEL A",
+    "n": "Parmigiano Reggiano",
+    "p": "Maturado por pelo menos 12 meses e muitas vezes dois anos, o que o deixa quase sem lactose. A longa maturação quebra as proteínas em aminoácidos fáceis de absorver, e ele é rico em proteína e cálcio. Feito só com leite, sal e coalho, sob algumas das regras mais rígidas da Europa."
+   },
+   "tr": {
+    "t": "A SINIFI",
+    "n": "Parmigiano Reggiano",
+    "p": "En az 12 ay, çoğu zaman iki yıl olgunlaştırılır, bu yüzden neredeyse laktozsuzdur. Uzun olgunlaşma proteinlerini kolay emilen amino asitlere ayırır; protein ve kalsiyum açısından zengindir. Avrupa'nın en katı kurallarından bazılarıyla, yalnızca süt, tuz ve mayayla yapılır."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/13.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      309,
+      1040,
+      726
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      324,
+      1020,
+      180
+     ],
+     "taille": 172.34541454377026,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      544,
+      1020,
+      131
+     ],
+     "taille": 105.29610014443908,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      72,
+      713,
+      918,
+      340
+     ],
+     "taille": 45.598591549295776,
+     "pas": 1.42,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    },
+    {
+     "id": "fd1",
+     "type": "flou",
+     "box": [
+      220,
+      1240,
+      190,
+      38
+     ],
+     "doux": 8
+    },
+    {
+     "id": "fd2",
+     "type": "flou",
+     "box": [
+      145,
+      1285,
+      340,
+      45
+     ],
+     "doux": 6
+    }
+   ],
+   "en": {
+    "t": "S TIER",
+    "n": "Pecorino Romano",
+    "p": "Made from sheep's milk and aged for months, with no shortcuts. The long aging breaks down nearly all the lactose and the proteins, and builds vitamin K2. Sharp, salty and rich in protein: a little grated is enough."
+   },
+   "hu": {
+    "t": "S SZINT",
+    "n": "Pecorino Romano",
+    "p": "Juhtejből készül, és hónapokig érlelik, rövidítés nélkül. A hosszú érlelés szinte az összes laktózt és a fehérjéket is lebontja, és K2-vitamint halmoz fel. Csípős, sós és gazdag fehérjében: egy kevés reszelve is elég."
+   },
+   "sr": {
+    "t": "S NIVO",
+    "n": "Pecorino Romano",
+    "p": "Pravi se od ovčjeg mleka i zri mesecima, bez prečica. Dugo zrenje razgradi skoro svu laktozu i proteine i stvara vitamin K2. Oštar, slan i bogat proteinima: dovoljno je malo izrendanog."
+   },
+   "it": {
+    "t": "FASCIA S",
+    "n": "Pecorino Romano",
+    "p": "Fatto con latte di pecora e stagionato per mesi, senza scorciatoie. La lunga stagionatura scompone quasi tutto il lattosio e le proteine e accumula vitamina K2. Piccante, sapido e ricco di proteine: ne basta un po' grattugiato."
+   },
+   "ro": {
+    "t": "NIVEL S",
+    "n": "Pecorino Romano",
+    "p": "Făcută din lapte de oaie și maturată luni de zile, fără scurtături. Maturarea lungă descompune aproape toată lactoza și proteinele și acumulează vitamina K2. Picantă, sărată și bogată în proteine: ajunge puțină rasă."
+   },
+   "pt-BR": {
+    "t": "NÍVEL S",
+    "n": "Pecorino Romano",
+    "p": "Feito com leite de ovelha e maturado por meses, sem atalhos. A longa maturação quebra quase toda a lactose e as proteínas e acumula vitamina K2. Picante, salgado e rico em proteína: um pouco ralado já basta."
+   },
+   "tr": {
+    "t": "S SINIFI",
+    "n": "Pecorino Romano",
+    "p": "Koyun sütünden yapılır ve kestirmeden aylarca olgunlaştırılır. Uzun olgunlaşma laktozun ve proteinlerin neredeyse tamamını parçalar, K2 vitamini biriktirir. Keskin, tuzlu ve proteini bol: biraz rendesi yeter."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/14.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      290,
+      1040,
+      799
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      305,
+      1020,
+      180
+     ],
+     "taille": 172.3130196960674,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      531,
+      1020,
+      151
+     ],
+     "taille": 120.99239717195557,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      99,
+      739,
+      887,
+      382
+     ],
+     "taille": 40.49295774647888,
+     "pas": 1.4817391304347824,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    }
+   ],
+   "en": {
+    "t": "S TIER",
+    "n": "Manchego",
+    "p": "Spanish cheese made from the milk of Manchega sheep, aged from a few months up to two years. The long maturation leaves very little lactose and gives a firm, nutty cheese packed with calcium and protein."
+   },
+   "hu": {
+    "t": "S SZINT",
+    "n": "Manchego",
+    "p": "Spanyol sajt manchegai juhok tejéből, amelyet néhány hónaptól két évig érlelnek. A hosszú érlelés után nagyon kevés laktóz marad benne, és tömör, diós ízű sajt lesz belőle, tele kalciummal és fehérjével."
+   },
+   "sr": {
+    "t": "S NIVO",
+    "n": "Manchego",
+    "p": "Španski sir od mleka ovaca rase mančega, koji zri od nekoliko meseci do dve godine. Dugo zrenje ostavlja vrlo malo laktoze i daje čvrst sir ukusa lešnika, pun kalcijuma i proteina."
+   },
+   "it": {
+    "t": "FASCIA S",
+    "n": "Manchego",
+    "p": "Formaggio spagnolo fatto con il latte delle pecore manchegas, stagionato da pochi mesi fino a due anni. La lunga maturazione lascia pochissimo lattosio e dà un formaggio compatto, dal sapore di nocciola, ricco di calcio e proteine."
+   },
+   "ro": {
+    "t": "NIVEL S",
+    "n": "Manchego",
+    "p": "Brânză spaniolă din laptele oilor manchega, maturată de la câteva luni până la doi ani. Maturarea lungă lasă foarte puțină lactoză și dă o brânză fermă, cu gust de nucă, plină de calciu și proteine."
+   },
+   "pt-BR": {
+    "t": "NÍVEL S",
+    "n": "Manchego",
+    "p": "Queijo espanhol feito com leite de ovelhas manchegas, maturado de alguns meses até dois anos. A longa maturação deixa pouquíssima lactose e dá um queijo firme, com sabor de nozes, cheio de cálcio e proteína."
+   },
+   "tr": {
+    "t": "S SINIFI",
+    "n": "Manchego",
+    "p": "Manchega koyunlarının sütünden yapılan, birkaç aydan iki yıla kadar olgunlaştırılan İspanyol peyniri. Uzun olgunlaşma çok az laktoz bırakır ve kalsiyum ve protein dolu, sıkı, fındıksı bir peynir verir."
+   }
+  },
+  {
+   "image": "images/source/7709541844606094614/15.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      20,
+      273,
+      1040,
+      818
+     ],
+     "efface": "fond"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      288,
+      1020,
+      180
+     ],
+     "taille": 172.34541454377026,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      30,
+      514,
+      1020,
+      152
+     ],
+     "taille": 122.06656528366642,
+     "pas": 1.0,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "lignes": 1
+    },
+    {
+     "id": "p",
+     "type": "phrase",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      47,
+      704,
+      947,
+      424
+     ],
+     "taille": 37.10627400768246,
+     "pas": 1.4876190476190476,
+     "fonte": "opensans",
+     "espace": 0,
+     "couleur": "#000000",
+     "align": "gauche",
+     "remplir": true,
+     "lignes": 9
+    }
+   ],
+   "en": {
+    "t": "S+ TIER",
+    "n": "Casu Marzu",
+    "p": "A Sardinian sheep's milk cheese left to ripen further with live cheese-fly larvae, which break down its fats and proteins into a soft, pungent cream. It is eaten as is, larvae included, and is so extreme that its sale is restricted. The rarest and wildest cheese there is."
+   },
+   "hu": {
+    "t": "S+ SZINT",
+    "n": "Casu Marzu",
+    "p": "Szardíniai juhsajt, amelyet élő sajtlégy-lárvák érlelnek tovább: lebontják a zsírokat és a fehérjéket, és lágy, átható szagú krémmé alakítják. Úgy eszik, ahogy van, lárvákkal együtt, és annyira extrém, hogy az árusítása korlátozott. A világ legritkább és legvadabb sajtja."
+   },
+   "sr": {
+    "t": "S+ NIVO",
+    "n": "Casu Marzu",
+    "p": "Sardinijski ovčji sir koji dalje zriju žive larve sirne muve: razlažu masti i proteine i pretvaraju ga u mekanu kremu oštrog mirisa. Jede se takav kakav jeste, sa larvama, i toliko je ekstreman da mu je prodaja ograničena. Najređi i najluđi sir na svetu."
+   },
+   "it": {
+    "t": "FASCIA S+",
+    "n": "Casu Marzu",
+    "p": "Formaggio sardo di latte di pecora lasciato maturare ancora con larve vive della mosca del formaggio, che ne scompongono grassi e proteine in una crema morbida e pungente. Si mangia così, larve comprese, ed è così estremo che la sua vendita è limitata. Il formaggio più raro e selvaggio che ci sia."
+   },
+   "ro": {
+    "t": "NIVEL S+",
+    "n": "Casu Marzu",
+    "p": "Brânză sardă din lapte de oaie lăsată să se matureze mai departe cu larve vii ale muștei brânzei, care îi descompun grăsimile și proteinele într-o cremă moale și înțepătoare. Se mănâncă așa, cu larve cu tot, și e atât de extremă încât vânzarea ei e restricționată. Cea mai rară și mai sălbatică brânză care există."
+   },
+   "pt-BR": {
+    "t": "NÍVEL S+",
+    "n": "Casu Marzu",
+    "p": "Um queijo sardo de leite de ovelha que continua maturando com larvas vivas da mosca-do-queijo, que quebram gorduras e proteínas num creme macio e pungente. É comido assim mesmo, com larvas e tudo, e é tão extremo que sua venda é restrita. O queijo mais raro e selvagem que existe."
+   },
+   "tr": {
+    "t": "S+ SINIFI",
+    "n": "Casu Marzu",
+    "p": "Canlı peynir sineği larvalarıyla olgunlaşmaya bırakılan bir Sardinya koyun peyniri; larvalar yağları ve proteinleri yumuşak, keskin kokulu bir kremaya dönüştürür. Olduğu gibi, larvalarıyla birlikte yenir ve o kadar uçtur ki satışı kısıtlıdır. Var olan en nadir ve en vahşi peynir."
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ],
+ "qualite": 70
+}

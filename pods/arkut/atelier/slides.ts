@@ -34,17 +34,28 @@ export const L = 1080;
 export const H = 1920;
 /** Sa photo en 4:3, au milieu du fond blanc. */
 export const BANDE = { x: 0, y: 555, l: 1080, h: 810 } as const;
+/** Ses slides en paysage (@futureunreleased, 16:9) : 1920 × 1080, sa photo plein cadre. */
+export const PAYSAGE = { L: 1920, H: 1080, BANDE: { x: 0, y: 0, l: 1920, h: 1080 } } as const;
+/** Les dimensions d'un post : 9:16 avec sa bande 4:3 (par défaut), ou paysage 16:9. */
+export const dims = (post: { cadre?: "9:16" | "16:9" }) =>
+  post.cadre === "16:9" ? PAYSAGE : ({ L, H, BANDE } as const);
 
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Mynerve-Regular.ttf"), "Mynerve");
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Arimo-Regular.ttf"), "Arimo");
 // Ses sous-titres gras (« Life is this. ») et sa carte grasse en dégradé (« INSPIRED BY THE FEAR… ») : Inter (SIL OFL 1.1).
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Inter-Bold.otf"), "InterGras");
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Inter-ExtraBold.otf"), "InterTresGras");
+// Sa carte tamponnée en grotesque très étroite (« CAN'T RUSH GREATNESS ») : Fira Sans Extra Condensed Black (SIL OFL 1.1).
+GlobalFonts.registerFromPath(join(RACINE, "polices", "FiraSansExtraCondensed-Black.ttf"), "FiraEtroite");
 
 export type Texte = {
   style: "carte" | "sous-titre" | "libre";
   /** « libre » : police, couleur (#fff par défaut), alignement, x (gauche, ou centre si « centre »), largeur, interligne (× taille), etroit (échelle horizontale), capitales ; y = ligne de base de la 1re ligne, ou le bloc centré dans la bande sans y. */
-  police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras";
+  police?: "Arimo" | "Mynerve" | "InterGras" | "InterTresGras" | "FiraEtroite";
+  /** « libre » : l'encre usée d'un tampon (0 à 1) : bords granuleux et trous, sur un bruit fixe (sans IA). */
+  usure?: number;
+  /** « libre » : étire les lettres en hauteur (1 = normal). */
+  hauteur?: number;
   /** Une police en italique (son sous-titre « start over. »). */
   italique?: boolean;
   /** « libre » : l'épaisseur d'un contour de la même couleur (px), pour son feutre épais (« Everything I want… »). */
@@ -84,6 +95,8 @@ export type Source = { source: string; url?: string; slide?: number; met?: strin
 export type Post = {
   id: string;
   format: "remake";
+  /** « 16:9 » : ses slides sont en paysage (@futureunreleased) ; 9:16 par défaut. */
+  cadre?: "9:16" | "16:9";
   source: { url: string; vues: number; publie_le?: string; accroche: string };
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
@@ -126,7 +139,9 @@ function lignes(ctx: SKRSContext2D, texte: string, largeur: number): string[] {
 }
 
 /** Une slide rendue dans une langue : JPEG 1080 × 1920, sans métadonnées. */
-export async function rendreSlide(_post: Post, s: Slide, langue: string): Promise<Buffer> {
+export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  // En paysage, L, H et BANDE sont ceux du 16:9 dans tout le rendu.
+  const { L, H, BANDE } = dims(post);
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
@@ -179,6 +194,10 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
     ctx.textBaseline = "alphabetic";
     if (t.style === "libre") {
       const e = t.etroit ?? 1;
+      const v = t.hauteur ?? 1;
+      // Avec `usure`, le texte est d'abord posé sur un calque, puis usé, puis collé.
+      const calque = t.usure ? createCanvas(L, H) : null;
+      const cx = calque ? calque.getContext("2d") : ctx;
       ctx.fillStyle = t.couleur ?? "#ffffff";
       const brut = t.capitales ? texte.toLocaleUpperCase(langue === "el" ? "el" : langue.slice(0, 2)) : texte;
       // Une langue plus longue que la sienne : la taille baisse jusqu'à tenir dans la bande (88 % de sa hauteur).
@@ -188,7 +207,8 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
         ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
         ls = lignes(ctx, brut, (t.largeur ?? 900) / e);
         const tropLarge = ls.some((l) => ctx.measureText(l).width > (t.largeur ?? 900) / e);
-        if ((ls.length * taille * (t.interligne ?? 1.25) <= BANDE.h * 0.88 && !tropLarge) || taille < 20) break;
+        // La hauteur réelle du bloc compte l'étirement vertical (`hauteur`) et la marge des accents.
+        if ((ls.length * taille * (t.interligne ?? 1.25) * v + taille * 0.25 <= BANDE.h * 0.88 && !tropLarge) || taille < 20) break;
         taille *= 0.96;
       }
       const pas = taille * (t.interligne ?? 1.25);
@@ -200,9 +220,14 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
         ctx.fillStyle = g;
       }
       const centre = t.alignement === "centre";
-      ctx.textAlign = centre ? "center" : "left";
-      ctx.save();
-      ctx.scale(e, 1);
+      cx.font = ctx.font;
+      cx.fillStyle = ctx.fillStyle;
+      cx.textBaseline = "alphabetic";
+      cx.textAlign = centre ? "center" : "left";
+      cx.save();
+      cx.translate(0, haut);
+      cx.scale(e, v);
+      cx.translate(0, -haut);
       const x0 = (t.x ?? (centre ? L / 2 : 60)) / e;
       const large = (t.largeur ?? 900) / e;
       ls.forEach((ligne, i) => {
@@ -212,18 +237,49 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
           const plein = mots.reduce((s, m) => s + ctx.measureText(m).width, 0);
           const blanc = (large - plein) / (mots.length - 1);
           let x = x0;
-          for (const m of mots) (ctx.fillText(m, x, haut + i * pas), (x += ctx.measureText(m).width + blanc));
+          for (const m of mots) (cx.fillText(m, x, haut + (i * pas) / v), (x += ctx.measureText(m).width + blanc));
         } else {
           if (t.epais) {
-            ctx.lineWidth = t.epais / e;
-            ctx.lineJoin = "round";
-            ctx.strokeStyle = ctx.fillStyle;
-            ctx.strokeText(ligne, x0, haut + i * pas);
+            cx.lineWidth = t.epais / e;
+            cx.lineJoin = "round";
+            cx.strokeStyle = cx.fillStyle;
+            cx.strokeText(ligne, x0, haut + (i * pas) / v);
           }
-          ctx.fillText(ligne, x0, haut + i * pas);
+          cx.fillText(ligne, x0, haut + (i * pas) / v);
         }
       });
-      ctx.restore();
+      cx.restore();
+      if (calque && t.usure) {
+        // L'encre usée : le calque adouci, puis seuillé sur un bruit fixe (grain fin + taches),
+        // ce qui ronge les bords et ouvre des trous comme un tampon.
+        const doux = createCanvas(L, H);
+        const dctx = doux.getContext("2d");
+        dctx.filter = "blur(2.5px)";
+        dctx.drawImage(calque, 0, 0);
+        const img = dctx.getImageData(0, 0, L, H);
+        const d = img.data;
+        const h = (x: number, y: number) => {
+          let n = (x * 374761393 + y * 668265263) ^ 0x5bd1e995;
+          n = Math.imul(n ^ (n >>> 13), 1274126177);
+          return ((n ^ (n >>> 16)) >>> 0) / 4294967295;
+        };
+        const tache = (x: number, y: number, p: number) => {
+          const gx = Math.floor(x / p), gy = Math.floor(y / p), fx = x / p - gx, fy = y / p - gy;
+          const a = h(gx, gy), b = h(gx + 1, gy), c = h(gx, gy + 1), dd = h(gx + 1, gy + 1);
+          return (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + dd * fx) * fy;
+        };
+        const u = t.usure;
+        for (let y = 0; y < H; y++) {
+          for (let x = 0; x < L; x++) {
+            const k = (y * L + x) * 4 + 3;
+            if (!d[k]) continue;
+            const bruit = 0.55 * (h(x, y) - 0.5) + 0.45 * (tache(x, y, 18) - 0.5) + 0.6 * Math.max(0, tache(x, y, 90) - 0.72);
+            d[k] = d[k] / 255 - u * bruit > 0.5 ? 255 : 0;
+          }
+        }
+        dctx.putImageData(img, 0, 0);
+        ctx.drawImage(doux, 0, 0);
+      }
     } else if (t.style === "carte") {
       const taille = t.taille ?? 92;
       ctx.font = `${taille}px Mynerve`;
@@ -238,8 +294,10 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
       ctx.shadowColor = "rgba(0,0,0,0.55)";
       ctx.shadowBlur = 6;
       ctx.shadowOffsetY = 1;
-      const ls = lignes(ctx, texte, 900);
-      const base = t.y ?? 1322;
+      // La largeur d'une ligne de sous-titre : 900 px en 9:16, 1600 px en paysage.
+      const ls = lignes(ctx, texte, BANDE.l === 1080 ? 900 : 1600);
+      // Par défaut, en bas de sa photo : 1322 en 9:16, à 50 px du bas en paysage.
+      const base = t.y ?? BANDE.y + BANDE.h - (BANDE.h === 810 ? 43 : 50);
       // `x` : le centre de son sous-titre quand il n'est pas au milieu (« I am more. »).
       ls.forEach((ligne, i) => ctx.fillText(ligne, t.x ?? L / 2, base - (ls.length - 1 - i) * taille * 1.25));
       ctx.shadowColor = "transparent";

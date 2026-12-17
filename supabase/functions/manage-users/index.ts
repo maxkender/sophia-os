@@ -57,6 +57,7 @@ import { lireTout } from "../_shared/lots.ts";
 import { ID_SOPHIA, type PartsApplications } from "../_shared/multi_app.ts";
 import { appliquerIdentiteInstantanee } from "../_shared/persona.ts";
 import { cibleComptePapier, motDePasseComptePapier } from "../_shared/papier_cm_compte.ts";
+import { applicationImposeeParMarche } from "../_shared/application_par_marche.ts";
 import {
   creationPosteurCoupee,
   estRoleManager,
@@ -1535,6 +1536,18 @@ async function choisirApplicationPourCompte(
   const rien = { application: args.defaut, parts: null };
 
   try {
+    // 17/12 (Max) : un marché réservé à une application (Corée → Sophia seule) passe avant tout le reste.
+    const imposee = applicationImposeeParMarche(
+      await lireValeurReglage(supabase, "application_par_marche"),
+      args.langue,
+      args.pays,
+    );
+    if (imposee) {
+      const { data: app } = await supabase.from("applications").select("id").eq("slug", imposee).maybeSingle();
+      const row = app?.id ? await applicationParId(supabase, app.id as string) : null;
+      if (row) return { application: row, parts: partsPourApplication(row.slug, SLUG_SOPHIA) };
+    }
+
     if (!(await choixApplicationAutoActif(supabase))) return rien;
 
     // 26/11 (Max) : jamais une application gelée ou coupée (même définition que le contrôle du lundi, 0859) :

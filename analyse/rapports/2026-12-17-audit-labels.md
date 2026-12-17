@@ -73,6 +73,7 @@
   - king.sokas : 14,4 % sur 326 posts, au niveau d'alpha_male ;
   - scaling.7 : 5,2 % ; aesthetico7647 : 4,8 % ; celonstudio : 3,2 % ; supermaxing : 1,4 % ;
   - rockyjune00, masonmffvbf, ascendmotionx et stonemag.co : 0 sur 154 posts à eux quatre.
+  - Nuance (voir le complément) : chez rockyjune00 et stonemag.co, ces posts sont des reposts de vieux gagnants usés, pas de nouveaux contenus.
 - **Sources alpha_male** :
   - daily.geez : 28,6 % ; fremrag : 26,1 % ; infinitydream7 : 19,2 % ; destiny77337 : 17,9 % ; millyjhino : 17,1 % ;
   - selfsculpt_ : 2,6 % ; motiondreambig : 2,5 % ; disiplin.you : 0 sur 47.
@@ -222,7 +223,8 @@
 1. **alpha_male et yellow : transfert à sens unique, par étapes** (Max décide ; moteur, ops).
    - **a. Tout de suite, sans toucher aux comptes qui ont un public :**
      - Passer les 27 comptes yellow qui n'ont encore aucun post mûr (créés depuis le 10/11) sur alpha_male ou psycho_alpha_male, selon la langue, par `compte_deplacer` (journal, annulable). psycho_alpha_male prend ceux des langues où alpha_male a le moins de stock.
-     - Mettre en pause les sources yellow à 0 % ou presque : rockyjune00, masonmffvbf, ascendmotionx, stonemag.co, supermaxing. Garder king.sokas.
+     - Donner aussi le label alpha_male aux 10 contenus yellow qui ont fait 10 k dans les 7 derniers jours (liste au complément), cette semaine, tant qu'ils sont frais.
+     - Sources (corrigé l'après-midi, voir le complément) : garder king.sokas et aesthetico7647 ; mettre en pause masonmffvbf, celonstudio et stonemag.co ; ascendmotionx après le verdict de ses 13 contenus en test. rockyjune00, rockyjune11, supermaxing, klevr.mind, rileyscsinspo et _thecharismacode n'importent plus rien (dernier import entre le 19/08 et le 11/11) : rien à faire.
    - **b. Le 22/12, lire l'A/B weird_alpha (P78).** S'il gagne :
      - ajouter alpha_male à la moitié des comptes yellow qui postent (environ 20, tirés au sort par langue et classement, comme P78) ;
      - relire deux semaines plus tard.
@@ -262,6 +264,73 @@
 6. **Calyra « fille » et podz du 1er/2/12 : verdict le 24/12** (analyste).
    - Calyra « fille » : avec environ 100 posts mûrs chacun et la référence corrigée.
    - Podz : aucun palier de plus avant un premier post à 10 k (P86).
+
+## Complément de l'après-midi : que garder des sources yellow ?
+
+Question : les sources yellow, y a-t-il du bon à garder ? C'est quand même du contenu.
+
+- **Mettre une source en pause n'efface rien.** Ses contenus restent en base et continuent d'être servis. Seuls ses nouveaux posts cessent d'être importés.
+- **Le bon, ce sont 10 contenus, pas les sources.**
+  - Les 13 sources yellow ont 90 contenus qui ont déjà fait au moins un 10 k.
+  - 10 en ont fait un dans les 7 derniers jours :
+
+    | Contenu | Source | Posts | Langues | Posts à 10 k | Dernier 10 k | Meilleur post (vues) |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | 7f0c74b3 | king.sokas | 40 | 22 | 12 | 15/12 | 122 000 |
+    | c4f63f64 | king.sokas | 33 | 20 | 5 | 15/12 | 25 000 |
+    | b2c52d8c | king.sokas | 39 | 19 | 13 | 13/12 | 65 900 |
+    | b95d65d1 | king.sokas | 11 | 10 | 1 | 12/12 | 24 800 |
+    | a8d9132e | king.sokas | 17 | 15 | 2 | 12/12 | 14 500 |
+    | efd130cd | king.sokas | 40 | 24 | 9 | 10/12 | 118 300 |
+    | 59159efa | aesthetico7647 | 23 | 16 | 2 | 12/12 | 79 500 |
+    | 006e901e | aesthetico7647 | 34 | 19 | 4 | 10/12 | 27 000 |
+    | a135380c | scaling.7 | 16 | 15 | 1 | 14/12 | 40 200 |
+    | 2ce6e2f4 | scaling.7 | 28 | 16 | 3 | 14/12 | 31 000 |
+
+  - Ils ont été postés dans 10 à 24 des 27 langues d'alpha_male.
+  - Yellow n'a aucun compte dans 5 de ces langues : et, ja, nl, ru et sl. Ces 10 contenus n'y ont presque jamais été postés : cela fait environ 41 langues neuves, qu'on ne leur ouvre qu'en leur donnant aussi le label alpha_male.
+  - Gain attendu : de l'ordre de 6 à 12 posts à 10 k, une seule fois, à condition de le faire cette semaine (voir la règle de fraîcheur ci-dessous).
+- **Un gagnant ne vaut que tant que son 10 k est frais** (toute la flotte, imports, posts du 24/11 au 14/12) :
+
+  | Dernier 10 k du contenu | Langue neuve | Langue déjà postée |
+  | --- | --- | --- |
+  | moins de 7 jours | 30,7 % (3 046 posts) | 12,4 % (1 324) |
+  | 7 à 14 jours | 14,8 % (399) | 5,1 % (273) |
+  | 14 à 30 jours | 6,8 % (338) | 2,9 % (276) |
+  | plus de 30 jours | 4,0 % (353) | 0,8 % (241) |
+
+  - En comparaison, les 3 premiers posts d'un import (son test) font 10,9 % (5 867 posts), et un non-gagnant resservi 2,7 % (2 103 posts).
+  - C'est la loi de P82 (podz), vérifiée ici sur les imports.
+- **L'ancien or de yellow est usé.**
+  - Les 7 anciennes sources (stonemag.co, rockyjune00, rockyjune11, supermaxing, klevr.mind, _thecharismacode, rileyscsinspo) ont 70 gagnants.
+  - Ils ont été très bons en septembre et octobre : stonemag.co faisait 18,5 % de 10 k sur ses reposts avant le 24/11, avec un record à 683 500 vues.
+  - Leur dernier 10 k date du 28/10 au 26/11. Selon la source, chacun a été posté en moyenne 13 à 27 fois, dans 10 à 17 langues.
+  - Depuis le 24/11 : 1 post à 10 k sur 140 reposts. Les garder en rotation ne sert à rien.
+- **Les nouveaux posts des sources ne valent presque rien.**
+  - Depuis le 30/11, 320 imports de sources yellow ont été refusés :
+    - 194 hors sujet pour Sophia (pertinence sous 50) ;
+    - 93 dans le sujet, mais trop faibles chez la source (1 000 à 2 000 vues, ELO sous le seuil de 63) ;
+    - 33 qui ne sont pas des slideshows (moins de 3 slides).
+  - Une source donne son meilleur au premier lot, quand on importe ses posts les plus vus :
+    - king.sokas : 52 000 vues en moyenne chez la source au premier lot (8 gagnants sur 21 postés), 9 000 au deuxième (1 sur 33), 2 000 au troisième (92 refusés sur 92) ;
+    - stonemag.co : 133 000 au premier lot, 6 600 depuis novembre (5 refusés sur 5).
+- **Verdict par source :**
+
+  | Source | Contenus frais | Nouveaux posts | Proposition |
+  | --- | --- | --- | --- |
+  | king.sokas | 6 | 92 refusés sur 92 le 7/12 | garder : c'est le modèle du label (`attendu`) ; sur alpha_male à l'étape c |
+  | aesthetico7647 | 2 | 49 refusés sur 51 le 30/11 | garder pour l'instant |
+  | scaling.7 | 2 | essai jugé « ne tient pas » le 14/12 | rien à faire |
+  | ascendmotionx | 0 (0 sur 43 posts) | 13 contenus encore en test | attendre leur verdict, puis pause s'il n'y a rien |
+  | masonmffvbf | 0 (0 sur 36 posts) | 43 refusés sur 48 | pause |
+  | celonstudio | 0 (3 usés) | 71 refusés sur 100 | pause |
+  | stonemag.co | 0 (12 usés) | 5 refusés sur 5 depuis novembre | pause |
+  | rockyjune00, rockyjune11, supermaxing, klevr.mind, rileyscsinspo, _thecharismacode | 0 (58 usés) | plus aucun import depuis le 19/08 à 11/11 selon la source | rien à faire |
+
+- **Le vrai gaspillage, c'est de resservir les vieux gagnants** (P122, nouvelle).
+  - Sur toute la flotte, du 24/11 au 14/12 : 1 208 reposts d'imports dont le dernier 10 k date de plus de 14 jours, à 3,9 % de 10 k, contre 10,9 % pour un test d'import.
+  - Dans yellow, c'est faute de mieux : il n'a plus d'import à tester (0,1 jour de tests en stock). Le transfert vers alpha_male règle cela pour ses comptes.
+  - Proposition (moteur, à chiffrer à blanc avec P82 et P118) : dans la valeur, compter l'âge du dernier 10 k, et préférer un test d'import ou un gagnant frais à un gagnant dont le dernier 10 k a plus de 14 jours.
 
 ## Suivi des pistes précédentes
 

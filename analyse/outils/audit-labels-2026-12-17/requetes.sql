@@ -116,3 +116,65 @@ select c.handle_tiktok, c.langue, c.classement::text,
 from anciens a join comptes c on c.id = a.compte_id left join rec r on r.compte_id = c.id
 where c.is_active
 order by r.med desc nulls last;
+
+-- (7) Complément : sources yellow. Par source, gagnants (au moins un 10 k), gagnants frais (10 k dans
+--     les 7 derniers jours), langues et posts moyens des gagnants, et reposts depuis le 24/11.
+with y as (select id from labels where nom = 'alpha_male_yellow'),
+src as (select cr.id, cr.handle_tiktok from comptes_reference cr
+        join compte_reference_labels x on x.compte_reference_id = cr.id where x.label_id in (select id from y)),
+c as (
+  select s.handle_tiktok, ct.id,
+         count(pa.*) filter (where pa.statut::text = 'publie') posts,
+         count(distinct pa.langue) filter (where pa.statut::text = 'publie') langues,
+         count(*) filter (where pa.vues >= 10000) n10k,
+         max(pa.publie_at) filter (where pa.vues >= 10000) dernier_10k,
+         count(*) filter (where pa.publie_at >= '2026-11-24' and pa.publie_at < now() - interval '3 days' and pa.vues is not null) posts_depuis,
+         count(*) filter (where pa.publie_at >= '2026-11-24' and pa.vues >= 10000) n10k_depuis
+  from src s join contenus ct on ct.compte_reference_id = s.id
+  left join passages pa on pa.contenu_id = ct.id and not coalesce(pa.est_rappel, false)
+  group by 1, 2)
+select handle_tiktok,
+       count(*) filter (where n10k > 0) gagnants,
+       count(*) filter (where dernier_10k >= now() - interval '7 days') frais_7j,
+       count(*) filter (where dernier_10k < now() - interval '7 days') uses,
+       round(avg(langues) filter (where n10k > 0), 1) langues_moy,
+       round(avg(posts) filter (where n10k > 0), 1) posts_moy,
+       sum(posts_depuis) filter (where n10k > 0) reposts_depuis_24_11,
+       sum(n10k_depuis) filter (where n10k > 0) n10k_depuis_24_11,
+       max(dernier_10k)::date dernier_10k
+from c group by 1 order by gagnants desc;
+
+-- (8) Complément : toute la flotte, imports. Reposts d'un gagnant selon l'âge de son dernier 10 k
+--     et selon que la langue est neuve pour ce contenu (P122). Posts du 24/11 à J-3, sans rappels.
+with p as (
+  select pa.contenu_id, pa.vues, pa.publie_at, pa.langue,
+         row_number() over (partition by pa.contenu_id, pa.langue order by pa.publie_at) rang_langue
+  from passages pa join contenus ct on ct.id = pa.contenu_id
+  where pa.statut::text = 'publie' and not coalesce(pa.est_rappel, false) and ct.source_url is not null),
+q as (
+  select p.*,
+         (select max(p2.publie_at) from p p2
+           where p2.contenu_id = p.contenu_id and p2.vues >= 10000 and p2.publie_at < p.publie_at) dernier_10k
+  from p
+  where p.vues is not null and p.publie_at >= '2026-11-24' and p.publie_at < now() - interval '3 days')
+select case when rang_langue = 1 then 'langue neuve' else 'langue deja postee' end langue,
+       case when publie_at - dernier_10k < interval '7 days' then '1 moins de 7 j'
+            when publie_at - dernier_10k < interval '14 days' then '2 7-14 j'
+            when publie_at - dernier_10k < interval '30 days' then '3 14-30 j' else '4 plus de 30 j' end age_dernier_10k,
+       count(*) posts, round(100 * avg((vues >= 10000)::int), 1) pct10k
+from q where dernier_10k is not null
+group by 1, 2 order by 1, 2;
+
+-- (9) Complément : motifs de refus des imports yellow depuis le 30/11.
+with y as (select id from labels where nom = 'alpha_male_yellow')
+select cr.handle_tiktok,
+       case when coalesce(ct.pertinence_raison, '') ilike '%slide% seulement%' or coalesce(ct.import_erreur, '') ilike '%slide%'
+              then 'format (moins de 3 slides)'
+            when ct.pertinence_score < 50 then 'pertinence sous 50'
+            else 'ELO sous le seuil (peu de vues chez la source)' end motif,
+       count(*) n, percentile_cont(0.5) within group (order by ct.vues_source)::int vues_source_med
+from contenus ct
+join comptes_reference cr on cr.id = ct.compte_reference_id
+join compte_reference_labels x on x.compte_reference_id = cr.id and x.label_id in (select id from y)
+where ct.created_at >= '2026-11-30' and ct.statut::text = 'rejete'
+group by 1, 2 order by 1, 3 desc;

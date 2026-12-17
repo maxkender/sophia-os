@@ -49,7 +49,10 @@ const COULEUR: Record<StatutFilleul, string> = {
 /** 09/12 (Max) : le bonus passe de 10 $ à 5 $ ; les amis invités avant le 9 décembre gardent 10 $. */
 export const AVANT_9_DECEMBRE = "Friends you invited before December 9 still earn you $10.";
 
-/** 9/11 : « How it works », toujours visible (le texte de Max, mot pour mot). */
+/** 17/12 (Max) : le bonus vient du réglage (bonus.parrainage_montant, rendu par mon_parrainage) ; 10 $ par défaut. */
+export const BONUS_DEFAUT = 10;
+
+/** 9/11 : « How it works », toujours visible (le texte de Max, mot pour mot ; le montant suit le réglage). */
 export const COMMENT_CA_MARCHE = [
   "Your friend doesn't need Upwork or any freelancing account: they apply directly with the link we email them.",
   "Same job as yours: 2 posts a day, 7 days a week, warm-up first, start on a Monday, ongoing week after week.",
@@ -70,12 +73,15 @@ export const AMI_RUUL = "Your friend doesn't need any freelancing account: they 
 /** 03/12 (Max) : un parrain payé par Mellow (chaque lundi) : le bonus part avec son paiement Mellow. */
 export const BONUS_MELLOW = "Your $5 bonus is added to your Mellow payment the Monday after your friend completes their first full week of posts. Nothing to do.";
 
-export function commentCaMarche(ruul: boolean, mellow = false): string[] {
-  if (!ruul && !mellow) return COMMENT_CA_MARCHE;
-  return COMMENT_CA_MARCHE.map((l) =>
+export function commentCaMarche(ruul: boolean, mellow = false, montant: number = BONUS_DEFAUT): string[] {
+  const lignes = !ruul && !mellow ? COMMENT_CA_MARCHE : COMMENT_CA_MARCHE.map((l) =>
     l.startsWith("Your $5 bonus is paid on Upwork") ? (mellow ? BONUS_MELLOW : BONUS_RUUL)
     : l.startsWith("Your friend doesn't need Upwork") ? AMI_RUUL
     : l);
+  // 17/12 : le montant du réglage ; la ligne « avant le 9 décembre, 10 $ » n'a plus de sens dès que le bonus est à 10 $ ou plus.
+  return lignes
+    .filter((l) => !(l === AVANT_9_DECEMBRE && montant >= 10))
+    .map((l) => l.replace("Your $5 bonus", `Your $${montant} bonus`));
 }
 
 /** 1130 : le statut d'un ami parrainé par Upwork, vu par le parrain. */
@@ -159,6 +165,8 @@ export interface PropsBlocParrainer {
   mellow?: boolean;
   /** 1130 : le parrainage via Upwork (absent tant qu'il n'est pas ouvert à ce posteur). */
   upwork?: PropsUpwork;
+  /** 1131 : le bonus du parrain (réglage bonus.parrainage_montant). */
+  bonus?: number;
 }
 
 /**
@@ -166,7 +174,7 @@ export interface PropsBlocParrainer {
  * Sophia (site vik-studios-creators.com, expéditeur noreply@sophia-culture.com) dans la langue du pays de l'ami ; 10 amis par
  * mois au plus ; l'accord de l'ami est obligatoire.
  */
-export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false, mellow = false, upwork }: PropsBlocParrainer) {
+export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false, mellow = false, upwork, bonus = BONUS_DEFAUT }: PropsBlocParrainer) {
   // 1130 : « Does your friend have Upwork? » ; rien de choisi au départ quand l'option existe.
   const [aUpwork, setAUpwork] = React.useState<boolean | null>(upwork ? null : false);
   const [email, setEmail] = React.useState("");
@@ -206,7 +214,7 @@ export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false, m
           <div>
             <h2 className="text-base font-semibold">Refer a friend</h2>
             <p className="text-sm text-muted-foreground">
-              Know someone who'd like this job? Add them here. You get a <b>$5 bonus</b> once they complete their first full week of posts.
+              Know someone who'd like this job? Add them here. You get a <b>${bonus} bonus</b> once they complete their first full week of posts.
             </p>
           </div>
         </div>
@@ -214,7 +222,7 @@ export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false, m
         <div className="rounded-lg border bg-muted/40 p-3 text-sm" data-testid="parrainer-comment">
           <h3 className="mb-1 font-semibold">How it works</h3>
           <ul className="list-disc space-y-1 pl-5">
-            {commentCaMarche(ruul, mellow).map((l) => <li key={l}>{l}</li>)}
+            {commentCaMarche(ruul, mellow, bonus).map((l) => <li key={l}>{l}</li>)}
           </ul>
         </div>
 

@@ -34,6 +34,8 @@ class Monde {
   tarifs: Record<string, number> = { TR: 7, DE: 14, BR: 7 };
   profils = new Map<string, ProfilUpwork>();
   contratsExistants = new Set<string>();
+  /** 1131 : contrats Vik créés après une offre faite à la main par le HM. */
+  contratsVik = new Set<string>();
   messages = new Map<string, { texte: string; at: string }[]>();
   statutInvitation = new Map<string, string>();
   etatsOffres = new Map<string, string>();
@@ -100,6 +102,7 @@ class Monde {
         this.lignes.get(l.referral_id)!.recrue_id = `posteur-${l.freelancer_id}`;
         return true;
       },
+      contratAmi: async (l) => this.contratsVik.has(l.freelancer_id!),
       maj: async (l, patch: Patch) => {
         this.majAppels++;
         Object.assign(this.lignes.get(l.referral_id)!, patch);
@@ -111,7 +114,8 @@ class Monde {
 
   async passage(quand: string, o: { simulation?: boolean; reglage?: Partial<ReglageParrainageUpwork> } = {}) {
     const c: ConfigPassage = {
-      reglage: { ...REGLAGE_DEFAUT, actif: true, simulation: false, ...o.reglage },
+      // Les parcours ci-dessous testent l'offre par l'API (offre_auto) ; le mode par défaut (offre à la main) a son test.
+      reglage: { ...REGLAGE_DEFAUT, actif: true, simulation: false, offre_auto: true, ...o.reglage },
       simulation: o.simulation ?? false,
       maintenant: new Date(quand),
       equipe: "org-vik",
@@ -126,7 +130,7 @@ class Monde {
   }
 }
 
-Deno.test("e2e 1, Upwork seul (TR) : invitation, « Evet! », offre standard 7 $, acceptée, reliée au posteur ; bonus 20 $ ; aucun email", async () => {
+Deno.test("e2e 1, Upwork seul (TR) : invitation, « Evet! », offre standard 7 $, acceptée, reliée au posteur ; bonus 10 $ ; aucun email", async () => {
   const m = new Monde();
   m.profils.set("~01aa11bb22cc33dd44", { id: "fl-zelia", nid: "zelia01", nom: "Zelia K.", prenom: "Zelia", pays: "TR" });
   m.ajouter("r1", { prenom: "Zelia", pays: "TR", cle: "~01aa11bb22cc33dd44" });
@@ -302,4 +306,30 @@ Deno.test("simulation : le plan est rendu, rien n'est écrit ni envoyé", async 
   assertEquals(m.etape("s"), "a_verifier");
   assertEquals(m.envois.length, 0);
   assertEquals(m.majAppels, 0);
+});
+
+Deno.test("1131, mode par défaut : « yes » → offre à faire à la main (rien n'est envoyé par l'API) ; contrat Vik → accepté ; sinon expiré à J+10", async () => {
+  const m = new Monde();
+  m.profils.set("~01aa11bb22cc33dd44", { id: "fl-ilan", nom: null, prenom: "Ilan", pays: "TR" });
+  m.profils.set("~01bb11bb22cc33dd44", { id: "fl-oda", nom: null, prenom: "Oda", pays: "TR" });
+  m.ajouter("i", { prenom: "Ilan", pays: "TR", cle: "~01aa11bb22cc33dd44" });
+  m.ajouter("o", { prenom: "Oda", pays: "TR", cle: "~01bb11bb22cc33dd44" });
+  const manuel = { reglage: { offre_auto: false } };
+  await m.passage("2026-12-17T09:00:00Z", manuel);
+  m.statutInvitation.set("i", "Accepted");
+  m.statutInvitation.set("o", "Accepted");
+  const b = await m.passage("2026-12-17T10:00:00Z", manuel);
+  assertEquals([m.etape("i"), m.etape("o")], ["offre_a_faire", "offre_a_faire"]);
+  assertEquals(b.offres, 2);
+  assertEquals(m.lignes.get("i")!.tarif, 7);
+  assertEquals(m.lignes.get("i")!.cohorte_lundi, "2026-12-21");
+  // Aucune offre par l'API : seulement les deux invitations.
+  assertEquals(m.envois.map((e) => e.type), ["invitation", "invitation"]);
+  // Le HM a fait l'offre d'Ilan, qui l'a acceptée : le contrat apparaît.
+  m.contratsVik.add("fl-ilan");
+  await m.passage("2026-12-19T10:00:00Z", manuel);
+  assertEquals([m.etape("i"), m.etape("o")], ["accepte", "offre_a_faire"]);
+  await m.passage("2026-12-27T10:00:00Z", manuel);
+  assertEquals(m.etape("o"), "expire");
+  assertEquals(m.lignes.get("o")!.raison, "sans_reponse");
 });

@@ -35,6 +35,12 @@ export interface ReglageParrainageUpwork {
   bonus: number;
   /** L'email « côté Upwork c'est bon » (Upwork + email) : préparé, envoyé seulement si true (et hors simulation). */
   email_actif: boolean;
+  /**
+   * 1131 : l'offre part-elle par l'API ? false (défaut) : l'API Upwork n'a pas de mutation « offre » côté client
+   * (createContractProposal est une opération du freelancer) : l'offre est faite à la main par le HM sur upwork.com
+   * (offre directe, sans annonce) ; l'OS la met dans la liste « offres à faire » et voit l'acceptation au contrat.
+   */
+  offre_auto: boolean;
   /** Posteurs (uuid) qui voient le bouton même éteint (tests). */
   testeurs: string[];
 }
@@ -49,6 +55,7 @@ export const REGLAGE_DEFAUT: ReglageParrainageUpwork = {
   max_par_mois: 10,
   bonus: 10,
   email_actif: false,
+  offre_auto: false,
   testeurs: [],
 };
 
@@ -72,6 +79,8 @@ export function lireReglage(valeur: unknown): ReglageParrainageUpwork {
     max_par_mois: entier(v.max_par_mois, REGLAGE_DEFAUT.max_par_mois, 0, 100),
     bonus: entier(v.bonus, REGLAGE_DEFAUT.bonus, 0, 100),
     email_actif: v.email_actif === true,
+    // Seul un « true » explicite fait partir l'offre par l'API (non vérifiée en live, voir 1131).
+    offre_auto: v.offre_auto === true,
     testeurs: liste(v.testeurs, []),
   };
 }

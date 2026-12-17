@@ -2,6 +2,8 @@
 
 *17 décembre 2026, vers 12 h. Analyste, lecture seule de la base de prod. Rien n'est appliqué.*
 
+*Mise à jour de fin de journée : le plan de fusion est validé (yellow fermé, podz 4 et 9 arrêtés). Le script est prêt, essayé sur une copie locale, et attend le go : voir « Complément de fin de journée » en bas.*
+
 **Données.**
 - Dernier relevé de vues : 17/12 à 1 h 59 (heure de Paris). Posts mûrs sans vues : 1,5 %. Âge médian du relevé : 56 h.
 - Fenêtre : posts publiés du 24/11 au 14/12, mûrs (plus de 3 jours), sans les rappels. « 10 derniers jours » = publiés du 4 au 14/12.
@@ -441,6 +443,63 @@ D'accord sur le fond. Concrètement (Max décide ; moteur, ops) :
   - au niveau d'alpha_male (8,6 à 9,4 %), cela fait +29 à +34 posts à 10 k par semaine ;
   - plus si une partie va sur psycho_alpha_male.
 - **L'A/B weird_alpha du 22/12 (P78)** n'est plus un préalable pour yellow : alpha_male est devant dans 16 langues sur 18. Il reste utile pour weird_alpha.
+
+## Complément de fin de journée : le plan validé, prêt à appliquer
+
+Plan validé le 17/12 en fin d'après-midi, avec un changement : **les deux podz s'arrêtent**, le 4 (yellow) et le 9 (alpha_male). Le podz 9 fait 2,9 % de posts à 10 k sur 14 jours, presque tout en récolte de vieux contenus, contre 10,5 à 17 % pour les imports d'alpha_male. Rien n'est appliqué : le script attend le go.
+
+### Ce que fait le script
+
+Brouillon : `analyse/outils/audit-labels-2026-12-17/brouillon_1120_fermer_alpha_yellow.sql` (une seule transaction ; il s'arrête sans rien faire si une vérification échoue).
+
+1. **27 contenus passent sur alpha_male, avec leurs familles BLEO** :
+   - les 10 gagnants frais des imports yellow ;
+   - le dernier gagnant du podz 4 (`73692491`, 10 k le 9/12) ;
+   - les 3 imports de king.sokas pas encore jugés ;
+   - et 13 variantes écrites par le podz 4 sur les mêmes accroches, qui suivent leur famille.
+   - Une famille rejoint celle d'alpha_male qui a la même accroche (`ce4de436` → `c18907c2`, qui devient gagnante).
+2. **Les 38 refusés à reprendre** (P123) passent sur alpha_male et repartent dans la file d'import, pour une nouvelle note avec l'angle d'aujourd'hui. Coût : une dizaine de dollars au plus.
+3. **Podz 4 et 9 fermés** (guichet et validation automatique). Leurs deux routines du matin (6 h 27 et 7 h 17) sont à couper à part.
+4. **Les 67 comptes actifs de yellow** :
+   - ceux qui ont un post de plus de 3 jours vont sur alpha_male (41 ou 42 selon l'heure) ;
+   - les autres sur psycho_alpha_male (25 ou 26) ;
+   - chaque déplacement est journalisé et annulable.
+5. **yellow fermé pour Sophia**, aussi pour les nouveaux comptes.
+6. **Sources** : king.sokas, stonemag.co et aesthetico7647 importent désormais dans alpha_male. Les 10 autres sources yellow sont éteintes (scaling.7 comprise, plus 6 anciennes qui n'importent plus rien).
+
+### Ce qu'on a appris en l'écrivant
+
+- **Rebrancher une source emmène tous ses anciens contenus.**
+  - Un déclencheur (`compte_reference_labels_propager`) recopie les labels d'une source sur tous ses contenus.
+  - Pour les 3 sources, environ 110 vieux contenus valides (dont 12 gagnants usés de stonemag.co) et 200 refusés passeraient sur alpha_male.
+  - Le script coupe ce déclencheur le temps du geste : seuls les nouveaux posts iront sur alpha_male.
+  - Attention ensuite : changer les labels de ces 3 sources depuis la page Sources relancerait la recopie.
+- **yellow était « ouvert de force »** (`labels_ouverts_app`), et l'ouverture forcée l'emporte sur la fermeture. Le fermer, c'est aussi l'en retirer.
+- **Pas besoin de toucher à la description d'alpha_male** (je l'avais proposé) :
+  - le juge des imports lit l'angle du label, qui couvre déjà le style de king.sokas ;
+  - les éclaireurs prennent comme modèles les sources actives du label, et king.sokas en fera partie.
+- **Arrêter les reposts des vieux contenus du podz 9 n'a pas d'interrupteur** : la fermeture des familles est recalculée chaque nuit. Il faut la règle P118, à part, à blanc d'abord. En attendant, fermer le podz arrête seulement les nouveaux contenus.
+- **Déplacer un compte coûte 2,1 s** (calcul qui prépare le tirage). 66 comptes, ce serait plus de 2 minutes dans une même transaction. Le script coupe ce calcul pendant la boucle et le fait une seule fois à la fin.
+- **Des « 18 en test » de king.sokas et scaling.7, il n'en reste que 3** (king.sokas) : les autres ont été jugés depuis. Les 3 partent sur alpha_male.
+
+### Essai
+
+Sur une copie locale des lignes touchées (3 335 contenus, 2 316 familles, 140 comptes ; fonctions et déclencheurs copiés de la prod) :
+
+- la migration passe, et une deuxième passe ne change rien ;
+- la migration suivie du script de retour (`brouillon_1120_retour.sql`) rend l'état d'avant, sauf le journal des 66 déplacements annulés.
+
+### Après le go
+
+1. Appliquer la migration, hors créneaux de nuit.
+2. Couper les 2 routines du matin des podz 4 et 9.
+3. PR avec la migration, la pause des 2 podz dans `pods/rythme.json` et le tableau du chef des podz.
+4. Vérifier que les 38 réimports passent, que les comptes ont bougé et que yellow est fermé.
+
+**Comment on saura** :
+- part de 10 k des anciens comptes yellow à 7 et 14 jours (attendu : de 3,6 % vers 8 à 9 %) ;
+- imports gardés par semaine d'alpha_male (au moins 100, P111) ;
+- % à 10 k en test des 38 repris.
 
 ## Suivi des pistes précédentes
 

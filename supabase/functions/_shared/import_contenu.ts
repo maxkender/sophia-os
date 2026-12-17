@@ -49,6 +49,7 @@ import {
 import {
   decisionStickerImport,
   estLogoRepete,
+  issueStickerEnTrop,
   motifRejetSticker,
   positionSlidePromo,
   sansLignesPub,
@@ -1574,6 +1575,18 @@ export function slideLogoAComparer<T extends { position: number; sticker_pub?: b
 }
 
 /**
+ * Une vraie slide promo est déjà prise dans le post (17/12) : une slide `sticker_pub` autre que celle-ci, ou la
+ * dernière slide retirée au cochage (« remplacer » : elle faisait la pub). Les logos répétés n'en sont pas.
+ */
+export function promoDejaPrise(
+  contenu: { fin_app_choix?: string | null },
+  slide: { position: number },
+  slides: ReadonlyArray<{ position: number; sticker_pub?: boolean }>,
+): boolean {
+  return contenu.fin_app_choix === "remplacer" || slides.some((s) => s.sticker_pub && s.position !== slide.position);
+}
+
+/**
  * Le même logo vu sur une deuxième slide (17/12) : les deux slides passent en logo répété, et les lignes qui
  * renvoyaient au logo sortent de leur texte. La slide d'avant cesse d'être la slide promo : le placement ne réécrit
  * pas une carte du post.
@@ -1625,19 +1638,26 @@ async function lireSlideImport(
   const cas = casStickerImport(contenu, slide, slides);
   const decision = decisionStickerImport({ sticker: lecture.sticker, forme: lecture.forme, ...cas });
   if (decision === "rejeter") {
-    // 17/12 : le même petit logo, au même endroit, qu'une slide d'avant n'est pas une deuxième slide promo.
-    const reference = !cas.couverture && (lecture.forme ?? "sticker") === "sticker"
-      ? slideLogoAComparer(slide, slides)
-      : undefined;
+    // 17/12 : le même petit logo, au même endroit, qu'une slide d'avant n'est pas une deuxième slide promo ; et
+    // quand les seules pubs d'avant sont des logos répétés, celle-ci devient la slide promo (`issueStickerEnTrop`).
+    const forme = lecture.forme ?? "sticker";
+    const reference = !cas.couverture && forme === "sticker" ? slideLogoAComparer(slide, slides) : undefined;
     const comparaison = reference
       ? await comparerLogosPub(reference.reference_url ?? reference.raw_url, slide.raw_url)
       : null;
-    if (reference && comparaison && estLogoRepete(comparaison)) {
+    const issue = issueStickerEnTrop({
+      couverture: cas.couverture,
+      reference: reference ? (reference.logo_repete ? "logo_repete" : "promo") : null,
+      logoRepete: comparaison ? estLogoRepete(comparaison) : null,
+      promoPrise: promoDejaPrise(contenu, slide, slides),
+    });
+    if (issue === "logo_repete" && reference && comparaison) {
       return {
         texte: await ocrFrame(slide.raw_url),
         logoRepete: { reference: reference.position, lignesPub: comparaison.lignesPub },
       };
     }
+    if (issue === "promo") return { texte: await ocrFrame(slide.raw_url), stickerPub: true, forme };
     return { refus: motifRejetSticker(slide.position, cas.couverture ? "couverture" : "deux") };
   }
   if (decision === "retirer") return { retirer: true };

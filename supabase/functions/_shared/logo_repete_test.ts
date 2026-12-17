@@ -5,8 +5,14 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import { lireComparaisonLogo } from "./gemini.ts";
-import { casStickerImport, marquerLogoRepete, type SlideBrut, slideLogoAComparer } from "./import_contenu.ts";
-import { estLogoRepete, memeEndroit, sansLignesPub } from "./nettoyage_stickers.ts";
+import {
+  casStickerImport,
+  marquerLogoRepete,
+  promoDejaPrise,
+  type SlideBrut,
+  slideLogoAComparer,
+} from "./import_contenu.ts";
+import { estLogoRepete, issueStickerEnTrop, memeEndroit, sansLignesPub } from "./nettoyage_stickers.ts";
 
 // Le logo Proust sous chaque mot (slides 2 à 4) et l'encart MyVocab de @vocabmistress, en fractions de l'image.
 const proust2 = { x0: 0.44, y0: 0.71, x1: 0.56, y1: 0.81 };
@@ -118,4 +124,28 @@ Deno.test("marquer un logo répété : les deux slides le deviennent, la promo d
   });
   // La couverture ne bouge pas.
   assertEquals(slides[0].texte_original, "words to expand your vocabulary");
+});
+
+Deno.test("sticker en trop : logo répété, slide promo de fin (MyVocab), ou rejet comme avant", () => {
+  const base = { couverture: false, reference: "logo_repete" as const, logoRepete: true, promoPrise: false };
+  // Le même logo au même endroit.
+  assertEquals(issueStickerEnTrop(base), "logo_repete");
+  // La carte MyVocab de fin, après quatre logos répétés : c'est elle, la slide promo.
+  assertEquals(issueStickerEnTrop({ ...base, logoRepete: false }), "promo");
+  // Un écran d'appli après des logos répétés (pas de comparaison) : la slide promo aussi.
+  assertEquals(issueStickerEnTrop({ ...base, reference: null, logoRepete: null }), "promo");
+  // Comparaison sans réponse : on ne prend pas le risque d'en faire la promo.
+  assertEquals(issueStickerEnTrop({ ...base, logoRepete: null }), "rejeter");
+  // Une vraie slide promo déjà prise (le logo Proust qui descend d'une slide à l'autre) : rejet, comme avant.
+  assertEquals(issueStickerEnTrop({ ...base, reference: "promo", logoRepete: false, promoPrise: true }), "rejeter");
+  // La couverture : toujours un rejet.
+  assertEquals(issueStickerEnTrop({ ...base, couverture: true }), "rejeter");
+});
+
+Deno.test("slide promo déjà prise : une slide sticker_pub ou la dernière retirée au cochage ; pas un logo répété", () => {
+  const slides = [{ position: 1 }, { position: 2, logo_repete: true }, { position: 3, logo_repete: true }, { position: 6 }];
+  assertEquals(promoDejaPrise({}, { position: 6 }, slides), false);
+  assertEquals(promoDejaPrise({}, { position: 6 }, [...slides, { position: 4, sticker_pub: true }]), true);
+  assertEquals(promoDejaPrise({}, { position: 4 }, [{ position: 4, sticker_pub: true }]), false);
+  assertEquals(promoDejaPrise({ fin_app_choix: "remplacer" }, { position: 6 }, slides), true);
 });

@@ -136,6 +136,29 @@ export function estLogoRepete(c: { memeLogo: boolean; boite1: BoiteLogo; boite2:
     memeEndroit(c.boite1, c.boite2);
 }
 
+/**
+ * Un sticker pub qui ferait une deuxième slide promo (17/12) :
+ *   - `logo_repete` : le même petit logo, au même endroit, qu'une slide d'avant : effacé partout ;
+ *   - `promo` : les seules pubs d'avant sont des logos répétés (aucune n'est la slide promo) et celle-ci n'en est
+ *     pas un : c'est ELLE la slide promo. Son sticker est effacé, son texte reste, le placement y met l'appli
+ *     (17/12 au soir, Max : « retire juste les stickers de la page de fin », la carte MyVocab de @vocabmistress) ;
+ *   - `rejeter` : la règle d'avant (couverture, vraie deuxième slide promo, ou comparaison sans réponse).
+ */
+export function issueStickerEnTrop(args: {
+  couverture: boolean;
+  /** La slide d'avant à laquelle on a comparé le logo : un logo répété, la slide promo, ou aucune. */
+  reference: "logo_repete" | "promo" | null;
+  /** Verdict de la comparaison (`estLogoRepete`) ; null : pas de comparaison ou pas de réponse lisible. */
+  logoRepete: boolean | null;
+  /** Une vraie slide promo est déjà prise : une slide `sticker_pub`, ou la dernière retirée au cochage. */
+  promoPrise: boolean;
+}): "logo_repete" | "promo" | "rejeter" {
+  if (args.couverture) return "rejeter";
+  if (args.logoRepete === true) return "logo_repete";
+  if (args.promoPrise) return "rejeter";
+  return args.reference === null || args.logoRepete === false ? "promo" : "rejeter";
+}
+
 const normaliserLigne = (l: string) =>
   l.normalize("NFKC").toLowerCase().replace(/[\s\u00a0]+/g, " ").replace(/^[\s"'«»“”]+|[\s"'«»“”:.!…→-]+$/g, "").trim();
 

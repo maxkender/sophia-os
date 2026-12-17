@@ -4,6 +4,8 @@ export const en = {
     ruulOnboarding: {
       titre: "Before you start",
       avant: "Finish before Sunday {{dimanche}}, midnight (Paris time), to start on Monday {{date}}.",
+      // 17/12 (1128) : liste d'attente sans date.
+      attente: "You're on our waiting list. You don't need to do anything for now. We'll message you before your start date.",
       identite: "Your first and last name, exactly as on your ID",
       prenom: "First name",
       nom: "Last name",

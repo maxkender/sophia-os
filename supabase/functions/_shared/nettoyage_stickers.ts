@@ -70,7 +70,8 @@ export type FormePubImport = "slide" | "sticker" | "ecran";
  *   - `effacer` : un sticker collé sur une slide du post : il est effacé, la photo reste ;
  *   - `remplacer` : l'écran de l'appli prend presque toute l'image : une autre photo la remplace.
  * Rejet : une pub sur la couverture (elle porte l'accroche), ou une deuxième slide promo
- * gardée (son texte cite l'appli : le placement n'en réécrit qu'une).
+ * gardée (son texte cite l'appli : le placement n'en réécrit qu'une). Sauf, depuis le 17/12, le même
+ * petit logo au même endroit que sur une slide d'avant (`estLogoRepete`) : il est effacé partout.
  */
 export function decisionStickerImport(args: {
   sticker: "pub" | "contenu" | null;
@@ -89,6 +90,70 @@ export function decisionStickerImport(args: {
   if (forme === "slide" && !args.slidePubBanque) return "retirer";
   if (args.dejaUne) return "rejeter";
   return forme === "sticker" ? "effacer" : "remplacer";
+}
+
+/** Une boîte sur l'image, en fractions 0..1 (origine en haut à gauche). */
+export interface BoiteLogo {
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+
+/**
+ * Le même logo au même endroit (17/12, Max : « change la règle mais spécifiquement quand même logo au même
+ * endroit ») : des sources comme @proustapp ou @vocabmistress collent le logo de leur appli sous CHAQUE carte du
+ * post. Ce n'est pas une deuxième slide promo dont le texte cite l'appli : c'est une marque répétée, à effacer
+ * partout. Seuils :
+ *   - `ecartCentreMax` : les centres des deux logos à moins de 6 % de l'image l'un de l'autre, en largeur comme
+ *     en hauteur ;
+ *   - `rapportTailleMin` : chaque côté d'un logo vaut au moins 60 % du même côté de l'autre ;
+ *   - `aireMax` : chaque logo couvre au plus 15 % de l'image (un petit logo, pas un écran d'appli).
+ */
+export const LOGO_REPETE = { ecartCentreMax: 0.06, rapportTailleMin: 0.6, aireMax: 0.15 } as const;
+
+const aireBoite = (b: BoiteLogo) => Math.max(0, b.x1 - b.x0) * Math.max(0, b.y1 - b.y0);
+
+/** Deux boîtes de même taille, au même endroit (`LOGO_REPETE`). */
+export function memeEndroit(a: BoiteLogo, b: BoiteLogo): boolean {
+  const la = a.x1 - a.x0, ha = a.y1 - a.y0, lb = b.x1 - b.x0, hb = b.y1 - b.y0;
+  if (la <= 0 || ha <= 0 || lb <= 0 || hb <= 0) return false;
+  const proches = Math.abs((a.x0 + a.x1) / 2 - (b.x0 + b.x1) / 2) <= LOGO_REPETE.ecartCentreMax &&
+    Math.abs((a.y0 + a.y1) / 2 - (b.y0 + b.y1) / 2) <= LOGO_REPETE.ecartCentreMax;
+  const memeTaille = Math.min(la, lb) / Math.max(la, lb) >= LOGO_REPETE.rapportTailleMin &&
+    Math.min(ha, hb) / Math.max(ha, hb) >= LOGO_REPETE.rapportTailleMin;
+  return proches && memeTaille;
+}
+
+/**
+ * Deux slides portent le même petit logo d'appli au même endroit : la deuxième n'est pas une deuxième slide promo,
+ * le logo est effacé sur les deux (`logo_repete` sur la slide).
+ */
+export function estLogoRepete(c: { memeLogo: boolean; boite1: BoiteLogo; boite2: BoiteLogo }): boolean {
+  return c.memeLogo &&
+    aireBoite(c.boite1) <= LOGO_REPETE.aireMax &&
+    aireBoite(c.boite2) <= LOGO_REPETE.aireMax &&
+    memeEndroit(c.boite1, c.boite2);
+}
+
+const normaliserLigne = (l: string) =>
+  l.normalize("NFKC").toLowerCase().replace(/[\s\u00a0]+/g, " ").replace(/^[\s"'«»“”]+|[\s"'«»“”:.!…→-]+$/g, "").trim();
+
+/**
+ * Le texte d'une slide sans les lignes de la pub (« find more words here: », le nom de l'appli sous son icône) : le
+ * logo est effacé, ces lignes ne renverraient plus à rien. Une ligne part si elle est égale à une ligne de la pub,
+ * à la casse, aux espaces et à la ponctuation de bout près.
+ */
+export function sansLignesPub(texte: string, lignesPub: readonly string[]): string {
+  const pub = new Set(
+    lignesPub.flatMap((l) => l.split("\n")).map(normaliserLigne).filter((l) => l.length > 0),
+  );
+  if (pub.size === 0) return texte;
+  return texte
+    .split("\n")
+    .filter((l) => !pub.has(normaliserLigne(l)))
+    .join("\n")
+    .trim();
 }
 
 /** Motif écrit sur le TikTok rejeté pour sticker (`import_erreur`). */

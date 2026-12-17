@@ -1,0 +1,579 @@
+{
+ "id": "nh-042",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+  "vues": 11200,
+  "publie_le": "2026-10-13",
+  "accroche": "5 more habits to become smart again (neuroscience approved)"
+ },
+ "titre": {
+  "en": "5 more habits to become smart again (neuroscience approved)",
+  "hu": "még 5 szokás, hogy újra okos legyél (az idegtudomány szerint)",
+  "sr": "još 5 navika da ponovo postaneš pametan (potvrđeno neuronaukom)",
+  "it": "altre 5 abitudini per tornare intelligente (validato dalla scienza)",
+  "ro": "încă 5 obiceiuri ca să devii iar deștept (aprobat de neuroștiință)",
+  "pt-BR": "mais 5 hábitos pra ficar inteligente de novo (aprovado pela neurociência)",
+  "tr": "yeniden zeki olmak için 5 alışkanlık daha (nörobilim onaylı)"
+ },
+ "legendes": {
+  "en": "being smart is a habit. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "az okosság szokás kérdése. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "biti pametan je navika. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "essere intelligenti è un'abitudine. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "să fii deștept e un obicei. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "ser inteligente é um hábito. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "zeki olmak bir alışkanlıktır. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814"
+ },
+ "images": {
+  "images/source/7696113915209452814/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+   "slide": 1
+  },
+  "images/source/7696113915209452814/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+   "slide": 2
+  },
+  "images/source/7696113915209452814/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+   "slide": 3
+  },
+  "images/source/7696113915209452814/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+   "slide": 4
+  },
+  "images/source/7696113915209452814/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+   "slide": 5
+  },
+  "images/source/7696113915209452814/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7696113915209452814",
+   "slide": 6
+  },
+  "images/banque/homme-metro-sombre.jpg": {
+   "source": "banque",
+   "banque": "1fa4704d-faa9-437b-8b4d-84b47cea9d87"
+  },
+  "images/banque/main-ecrit-carnet.jpg": {
+   "source": "banque",
+   "banque": "045f1f7b-5048-46a6-acea-687e59742792"
+  },
+  "images/banque/homme-chemin-foret.jpg": {
+   "source": "banque",
+   "banque": "08a2703e-f78b-4887-9bf5-d09347089b10"
+  },
+  "images/banque/homme-guitare-cadre.jpg": {
+   "source": "banque",
+   "banque": "01ab08c9-546a-468a-a3ac-48ea71a6485a"
+  },
+  "images/banque/homme-course-foret.jpg": {
+   "source": "banque",
+   "banque": "0d84b899-157e-482b-aadd-274abd74b6f4"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 more habits to become smart again » (11,2 k vues, 13/10). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes remplacées par la banque, recadrées : couverture (un homme dans le métro, ses gobelets de marque partis avec), slide 2 (une main qui écrit), slide 3 (un homme qui marche en forêt), slide 4 (un homme à la guitare), slide 6 (un homme qui court en forêt). Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, 10 minutes par jour). Sa musique n'est pas relevée : le lien de son post.",
+ "slides": [
+  {
+   "image": "images/source/7696113915209452814/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      566
+     ],
+     "src": "images/banque/homme-metro-sombre.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      340,
+      1000,
+      500,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 more habits to become\n_smart again_",
+    "p": "(neuroscience approved)"
+   },
+   "hu": {
+    "t": "még 5 szokás, hogy\n_újra okos legyél_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "još 5 navika da\n_ponovo postaneš pametan_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "altre 5 abitudini per tornare\n_intelligente_",
+    "p": "(validato dalla scienza)"
+   },
+   "ro": {
+    "t": "încă 5 obiceiuri ca să devii\n_iar deștept_",
+    "p": "(aprobat de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "mais 5 hábitos pra ficar\n_inteligente de novo_",
+    "p": "(aprovado pela neurociência)"
+   },
+   "tr": {
+    "t": "_yeniden zeki olmak_ için\n5 alışkanlık daha",
+    "p": "(nörobilim onaylı)"
+   }
+  },
+  {
+   "image": "images/source/7696113915209452814/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      566,
+      590
+     ],
+     "src": "images/banque/main-ecrit-carnet.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. write things down _by hand_",
+    "s": "typing is fast, which is exactly the problem. writing slowly forces your brain to _pick what matters_",
+    "c": "you remember what you write so much better than _what you type_"
+   },
+   "hu": {
+    "t": "1. írd le a dolgokat _kézzel_",
+    "s": "a gépelés gyors, és pont ez a baj. a lassú írás rákényszeríti az agyad, hogy _kiválassza, mi számít_",
+    "c": "sokkal jobban emlékszel arra, amit leírsz, mint _amit begépelsz_"
+   },
+   "sr": {
+    "t": "1. zapisuj stvari _rukom_",
+    "s": "kucanje je brzo, i baš u tome je problem. sporo pisanje tera mozak da _izabere šta je bitno_",
+    "c": "mnogo bolje pamtiš ono što napišeš nego _ono što otkucaš_"
+   },
+   "it": {
+    "t": "1. scrivi le cose _a mano_",
+    "s": "digitare è veloce, ed è proprio questo il problema. scrivere lentamente costringe il cervello a _scegliere cosa conta_",
+    "c": "ricordi molto meglio ciò che scrivi a mano rispetto a _ciò che digiti_"
+   },
+   "ro": {
+    "t": "1. scrie lucrurile _de mână_",
+    "s": "tastatul e rapid, și exact asta e problema. scrisul lent îți obligă creierul _să aleagă ce contează_",
+    "c": "îți amintești mult mai bine ce scrii decât _ce tastezi_"
+   },
+   "pt-BR": {
+    "t": "1. anote as coisas _à mão_",
+    "s": "digitar é rápido, e esse é exatamente o problema. escrever devagar obriga seu cérebro a _escolher o que importa_",
+    "c": "você lembra muito melhor do que escreve do que _do que digita_"
+   },
+   "tr": {
+    "t": "1. her şeyi _elle_ yaz",
+    "s": "klavyede yazmak hızlıdır, sorun da tam olarak bu. yavaş yazmak beynini _neyin önemli olduğunu seçmeye_ zorlar",
+    "c": "elle yazdığını, _klavyede yazdığından_ çok daha iyi hatırlarsın"
+   }
+  },
+  {
+   "image": "images/source/7696113915209452814/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      488,
+      566,
+      332
+     ],
+     "src": "images/banque/homme-chemin-foret.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      618,
+      488,
+      420,
+      320
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. go on walks with _no headphones_",
+    "s": "no podcast, no music, just your own thoughts for 20 minutes",
+    "c": "that's when your brain finally connects the things _you learned_ that week"
+   },
+   "hu": {
+    "t": "2. sétálj _fülhallgató nélkül_",
+    "s": "se podcast, se zene, csak a saját gondolataid 20 percig",
+    "c": "ilyenkor köti össze végre az agyad azokat a dolgokat, _amiket a héten tanultál_"
+   },
+   "sr": {
+    "t": "2. šetaj _bez slušalica_",
+    "s": "bez podkasta, bez muzike, samo tvoje misli 20 minuta",
+    "c": "tada mozak konačno poveže stvari _koje si naučio_ te nedelje"
+   },
+   "it": {
+    "t": "2. cammina _senza cuffie_",
+    "s": "niente podcast, niente musica, solo i tuoi pensieri per 20 minuti",
+    "c": "è lì che il cervello collega finalmente le cose _che hai imparato_ in settimana"
+   },
+   "ro": {
+    "t": "2. plimbă-te _fără căști_",
+    "s": "fără podcast, fără muzică, doar gândurile tale timp de 20 de minute",
+    "c": "atunci își leagă creierul în sfârșit lucrurile _pe care le-ai învățat_ în săptămâna aia"
+   },
+   "pt-BR": {
+    "t": "2. caminhe _sem fone_",
+    "s": "sem podcast, sem música, só seus próprios pensamentos por 20 minutos",
+    "c": "é aí que seu cérebro finalmente conecta as coisas _que você aprendeu_ na semana"
+   },
+   "tr": {
+    "t": "2. _kulaklıksız_ yürüyüşe çık",
+    "s": "podcast yok, müzik yok, 20 dakika sadece kendi düşüncelerin",
+    "c": "beynin o hafta _öğrendiklerini_ ancak o zaman birbirine bağlar"
+   }
+  },
+  {
+   "image": "images/source/7696113915209452814/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      440
+     ],
+     "src": "images/banque/homme-guitare-cadre.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. learn something _for no reason_",
+    "s": "a language, chess, an instrument. not for a certificate, not for content",
+    "c": "being bad at something new is how your brain _stays flexible_"
+   },
+   "hu": {
+    "t": "3. tanulj valamit _ok nélkül_",
+    "s": "egy nyelvet, sakkot, egy hangszert. nem bizonyítványért, nem tartalomért",
+    "c": "ha valami újban rossz vagy, attól _marad rugalmas_ az agyad"
+   },
+   "sr": {
+    "t": "3. nauči nešto _bez razloga_",
+    "s": "jezik, šah, instrument. ne zbog diplome, ne zbog sadržaja",
+    "c": "kad si loš u nečem novom, mozak tako _ostaje fleksibilan_"
+   },
+   "it": {
+    "t": "3. impara qualcosa _senza motivo_",
+    "s": "una lingua, gli scacchi, uno strumento. non per un attestato, non per i contenuti",
+    "c": "essere scarso in qualcosa di nuovo è il modo in cui il cervello _resta flessibile_"
+   },
+   "ro": {
+    "t": "3. învață ceva _fără motiv_",
+    "s": "o limbă, șah, un instrument. nu pentru o diplomă, nu pentru conținut",
+    "c": "să fii slab la ceva nou e felul în care creierul _rămâne flexibil_"
+   },
+   "pt-BR": {
+    "t": "3. aprenda algo _sem motivo_",
+    "s": "um idioma, xadrez, um instrumento. não por um certificado, não pra postar",
+    "c": "ser ruim em algo novo é como seu cérebro _continua flexível_"
+   },
+   "tr": {
+    "t": "3. _sebepsiz yere_ bir şey öğren",
+    "s": "bir dil, satranç, bir enstrüman. sertifika için değil, içerik için değil",
+    "c": "yeni bir şeyde kötü olmak, beyninin _esnek kalma_ yoludur"
+   }
+  },
+  {
+   "image": "images/source/7696113915209452814/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      170
+     ],
+     "vertical": "haut"
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      412,
+      1030,
+      140
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      560,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      560,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. stop feeding your brain _15 second\nvideos_",
+    "s": "your brain adapts to whatever you give it most. give it clips all day and it _stops tolerating_ anything longer",
+    "c": "i swapped part of my scroll for one short lesson a day on the Sophia app: written by teachers, with a quiz after each one\n\nten minutes, and i can finally _sit through a whole book_ again"
+   },
+   "hu": {
+    "t": "4. ne etesd az agyad _15 másodperces videókkal_",
+    "s": "az agyad ahhoz alkalmazkodik, amit a legtöbbet kap. ha egész nap klipeket kap, _nem bír ki_ semmi hosszabbat",
+    "c": "a görgetésem egy részét lecseréltem napi egy rövid leckére a Sophia alkalmazásban: tanárok írják, mindegyik után egy kvíz\n\ntíz perc, és végre újra _végig tudok olvasni egy könyvet_"
+   },
+   "sr": {
+    "t": "4. ne hrani mozak _videima od 15 sekundi_",
+    "s": "mozak se prilagođava onome što mu najviše daješ. daj mu klipove ceo dan i _prestaće da podnosi_ bilo šta duže",
+    "c": "deo skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, i konačno opet mogu _da pročitam celu knjigu_"
+   },
+   "it": {
+    "t": "4. smetti di nutrire il cervello con _video da 15 secondi_",
+    "s": "il cervello si adatta a ciò che gli dai di più. dagli clip tutto il giorno e _smetterà di sopportare_ qualsiasi cosa più lunga",
+    "c": "ho sostituito un po' di scroll con una lezione breve al giorno sull'app Sophia: scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, e finalmente riesco di nuovo _a finire un libro intero_"
+   },
+   "ro": {
+    "t": "4. nu-ți mai hrăni creierul cu _clipuri de 15 secunde_",
+    "s": "creierul se adaptează la ce-i dai cel mai mult. dă-i clipuri toată ziua și _nu mai suportă_ nimic mai lung",
+    "c": "am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: scrise de profesori, cu un quiz după fiecare\n\nzece minute, și în sfârșit pot din nou _să citesc o carte întreagă_"
+   },
+   "pt-BR": {
+    "t": "4. pare de alimentar seu cérebro com _vídeos de 15 segundos_",
+    "s": "seu cérebro se adapta ao que você mais dá pra ele. dê clipes o dia todo e ele _para de tolerar_ qualquer coisa mais longa",
+    "c": "troquei parte do meu scroll por uma lição curta por dia no app Sophia: escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e finalmente consigo _ler um livro inteiro_ de novo"
+   },
+   "tr": {
+    "t": "4. beynini _15 saniyelik videolarla_ besleme",
+    "s": "beynin, ona en çok ne verirsen ona uyum sağlar. bütün gün klip verirsen daha uzun hiçbir şeye _katlanamaz olur_",
+    "c": "kaydırmamın bir kısmını Sophia uygulamasında günde bir kısa dersle değiştirdim: öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika ve sonunda yeniden _bütün bir kitabı bitirebiliyorum_"
+   }
+  },
+  {
+   "image": "images/source/7696113915209452814/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      436,
+      320
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      410
+     ],
+     "src": "images/banque/homme-course-foret.jpg"
+    }
+   ],
+   "en": {
+    "t": "5. move your body _every day_",
+    "s": "a 20 minute walk does more for your focus than _another coffee_",
+    "c": "exercise literally grows the part of your brain that _handles memory_"
+   },
+   "hu": {
+    "t": "5. mozogj _minden nap_",
+    "s": "egy 20 perces séta többet tesz a fókuszodért, mint _még egy kávé_",
+    "c": "a mozgás szó szerint megnöveli az agyad azon részét, amely _a memóriáért felel_"
+   },
+   "sr": {
+    "t": "5. pokreni telo _svaki dan_",
+    "s": "šetnja od 20 minuta više pomaže fokusu nego _još jedna kafa_",
+    "c": "vežbanje bukvalno uvećava deo mozga koji _upravlja pamćenjem_"
+   },
+   "it": {
+    "t": "5. muovi il corpo _ogni giorno_",
+    "s": "una camminata di 20 minuti fa più per la concentrazione di _un altro caffè_",
+    "c": "l'esercizio fa letteralmente crescere la parte del cervello che _gestisce la memoria_"
+   },
+   "ro": {
+    "t": "5. mișcă-te _în fiecare zi_",
+    "s": "o plimbare de 20 de minute face mai mult pentru concentrare decât _încă o cafea_",
+    "c": "mișcarea crește literalmente partea din creier care _se ocupă de memorie_"
+   },
+   "pt-BR": {
+    "t": "5. mexa o corpo _todo dia_",
+    "s": "uma caminhada de 20 minutos faz mais pelo seu foco do que _mais um café_",
+    "c": "exercício literalmente faz crescer a parte do cérebro que _cuida da memória_"
+   },
+   "tr": {
+    "t": "5. vücudunu _her gün_ hareket ettir",
+    "s": "20 dakikalık bir yürüyüş odağın için _bir kahve daha_ içmekten fazlasını yapar",
+    "c": "egzersiz, beyninin _hafızadan sorumlu_ kısmını kelimenin tam anlamıyla büyütür"
+   }
+  }
+ ]
+}

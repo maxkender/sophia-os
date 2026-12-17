@@ -1,0 +1,498 @@
+{
+  "id": "pe-027",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+    "vues": 774300,
+    "publie_le": "2026-04-13",
+    "accroche": "I stopped chasing and everything changed"
+  },
+  "titre": {
+    "en": "i stopped chasing and everything changed",
+    "hu": "abbahagytam a hajszát, és minden megváltozott",
+    "sr": "prestala sam da jurim i sve se promenilo",
+    "it": "ho smesso di rincorrere e tutto è cambiato",
+    "pt-BR": "parei de correr atrás e tudo mudou",
+    "ro": "am încetat să alerg și totul s-a schimbat",
+    "el": "σταμάτησα να κυνηγάω και όλα άλλαξαν"
+  },
+  "legendes": {
+    "en": "#detachment #attraction #tips",
+    "hu": "#elengedés #vonzalom #tippek",
+    "sr": "#odvajanje #privlačnost #saveti",
+    "it": "#distacco #attrazione #consigli",
+    "pt-BR": "#desapego #atração #dicas",
+    "ro": "#detașare #atracție #sfaturi",
+    "el": "#απόσταση #έλξη #συμβουλές"
+  },
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7594833019112737556"
+  },
+  "notes": "@petalsofemily, photos pleine page (988 × 1336 rognées au 3:4), texte « Classique » de TikTok blanc, effacé par retouche par exemples",
+  "images": {
+    "images/source/7628260493165186318/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+      "slide": 1
+    },
+    "images/source/7628260493165186318/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+      "slide": 2
+    },
+    "images/source/7628260493165186318/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+      "slide": 3
+    },
+    "images/source/7628260493165186318/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+      "slide": 4
+    },
+    "images/source/7628260493165186318/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+      "slide": 5
+    },
+    "images/source/7628260493165186318/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7628260493165186318",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/friedrich-lune.jpg": {
+      "musee": "The Met",
+      "id": "438417",
+      "titre": "Two Men Contemplating the Moon",
+      "artiste": "Caspar David Friedrich",
+      "date": "ca. 1825–30",
+      "url": "https://www.metmuseum.org/art/collection/search/438417"
+    }
+  },
+  "slides": [
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 41,
+          "base": 373.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 870,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 41,
+          "apres": "t",
+          "ecart": 87.4,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 870,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          28,
+          332,
+          880,
+          190
+        ]
+      ],
+      "image": "images/source/7628260493165186318/1.jpg",
+      "en": {
+        "t": "i stopped chasing and everything changed",
+        "c": "here's what helped me finally detach from things that were slowly draining me."
+      },
+      "hu": {
+        "t": "abbahagytam a hajszát, és minden megváltozott",
+        "c": "ez segített végre elengedni azt, ami lassan lemerített."
+      },
+      "sr": {
+        "t": "prestala sam da jurim i sve se promenilo",
+        "c": "evo šta mi je pomoglo da se konačno odvojim od stvari koje su me polako crpele."
+      },
+      "it": {
+        "t": "ho smesso di rincorrere e tutto è cambiato",
+        "c": "ecco cosa mi ha aiutata finalmente a staccarmi da ciò che mi prosciugava piano piano."
+      },
+      "pt-BR": {
+        "t": "parei de correr atrás e tudo mudou",
+        "c": "foi isso que me ajudou a finalmente me desapegar do que estava me esgotando aos poucos."
+      },
+      "ro": {
+        "t": "am încetat să alerg după ei și totul s-a schimbat",
+        "c": "iată ce m-a ajutat în sfârșit să mă detașez de lucrurile care mă secătuiau încet."
+      },
+      "el": {
+        "t": "σταμάτησα να κυνηγάω και όλα άλλαξαν",
+        "c": "να τι με βοήθησε επιτέλους να απομακρυνθώ από όσα με στράγγιζαν σιγά σιγά."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 373.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 918,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 40,
+          "apres": "t",
+          "ecart": 87.4,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 918,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          26,
+          332,
+          945,
+          365
+        ]
+      ],
+      "image": "images/source/7628260493165186318/2.jpg",
+      "en": {
+        "t": "stop explaining yourself to people who already decided",
+        "c": "you don't owe everyone a breakdown of why you did what you did. some people aren't listening to understand. they're listening to judge. the moment you realize that, you stop wasting your words. detachment isn't being cold. it's knowing where your energy actually deserves to go."
+      },
+      "hu": {
+        "t": "ne magyarázkodj azoknak, akik már döntöttek",
+        "c": "nem tartozol mindenkinek részletes indoklással arról, miért tetted, amit tettél. vannak, akik nem azért figyelnek, hogy megértsenek. azért figyelnek, hogy ítélkezzenek. amint ezt felismered, nem pazarolod többé a szavaidat. az elengedés nem hidegség. hanem tudni, hová érdemes valójában menned az energiádnak."
+      },
+      "sr": {
+        "t": "prestani da se objašnjavaš ljudima koji su već odlučili",
+        "c": "ne duguješ svima detaljno objašnjenje zašto si uradila ono što si uradila. neki ljudi ne slušaju da bi razumeli. slušaju da bi sudili. čim to shvatiš, prestaneš da trošiš reči. odvajanje nije hladnoća. to je znati gde tvoja energija zaista zaslužuje da ide."
+      },
+      "it": {
+        "t": "smetti di giustificarti con chi ha già deciso",
+        "c": "non devi a tutti una spiegazione dettagliata del perché hai fatto ciò che hai fatto. alcune persone non ascoltano per capire. ascoltano per giudicare. quando te ne rendi conto, smetti di sprecare parole. il distacco non è freddezza. è sapere dove la tua energia merita davvero di andare."
+      },
+      "pt-BR": {
+        "t": "pare de se explicar para quem já decidiu",
+        "c": "você não deve a todo mundo uma explicação detalhada de por que fez o que fez. tem gente que não escuta para entender. escuta para julgar. no momento em que você percebe isso, para de gastar suas palavras. desapego não é frieza. é saber para onde a sua energia merece ir de verdade."
+      },
+      "ro": {
+        "t": "nu te mai justifica în fața celor care au decis deja",
+        "c": "nu le datorezi tuturor o explicație detaliată despre de ce ai făcut ce ai făcut. unii oameni nu ascultă ca să înțeleagă. ascultă ca să judece. din clipa în care îți dai seama, nu-ți mai irosești cuvintele. detașarea nu e răceală. e să știi unde merită cu adevărat să meargă energia ta."
+      },
+      "el": {
+        "t": "σταμάτα να εξηγείσαι σε όσους έχουν ήδη αποφασίσει",
+        "c": "δεν χρωστάς σε όλους μια αναλυτική εξήγηση για το γιατί έκανες ό,τι έκανες. κάποιοι δεν ακούνε για να καταλάβουν. ακούνε για να κρίνουν. τη στιγμή που το καταλαβαίνεις, σταματάς να σπαταλάς τα λόγια σου. η απόσταση δεν είναι ψυχρότητα. είναι να ξέρεις πού αξίζει πραγματικά να πηγαίνει η ενέργειά σου."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 23,
+          "base": 373.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 935,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 23,
+          "apres": "t",
+          "ecart": 87.4,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 935,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          10,
+          332,
+          965,
+          315
+        ]
+      ],
+      "image": "images/source/7628260493165186318/3.jpg",
+      "en": {
+        "t": "letting go of outcomes you can't control",
+        "c": "not everything you want is supposed to work out the way you planned. a relationship. a job. something you gave everything to. you can do your part perfectly and it still doesn't land. that's not failure. that's just life being honest with you. once you stop gripping so hard, you start breathing again."
+      },
+      "hu": {
+        "t": "elengedni, amit nem tudsz irányítani",
+        "c": "nem minden fog úgy alakulni, ahogy eltervezted. egy kapcsolat. egy munka. valami, amibe mindent beleadtál. tökéletesen megteheted a részed, és mégsem jön be. ez nem kudarc. ez csak az élet, ami őszinte veled. amint nem szorítod ennyire, újra lélegezni kezdesz."
+      },
+      "sr": {
+        "t": "pustiti ishode koje ne možeš da kontrolišeš",
+        "c": "nije sve što želiš suđeno da ispadne kako si planirala. veza. posao. nešto čemu si dala sve. možeš savršeno da uradiš svoj deo i opet ne uspe. to nije neuspeh. to je samo život koji je iskren prema tebi. čim prestaneš toliko da stežeš, ponovo počneš da dišeš."
+      },
+      "it": {
+        "t": "lasciar andare i risultati che non puoi controllare",
+        "c": "non tutto ciò che vuoi è destinato ad andare come avevi previsto. una relazione. un lavoro. qualcosa a cui hai dato tutto. puoi fare la tua parte alla perfezione e comunque non funzionare. non è un fallimento. è solo la vita che è sincera con te. quando smetti di stringere così forte, ricominci a respirare."
+      },
+      "pt-BR": {
+        "t": "soltar resultados que você não controla",
+        "c": "nem tudo o que você quer vai dar certo do jeito que planejou. um relacionamento. um emprego. algo a que você deu tudo. você pode fazer a sua parte perfeitamente e ainda assim não dar certo. isso não é fracasso. é só a vida sendo honesta com você. quando você para de apertar tanto, volta a respirar."
+      },
+      "ro": {
+        "t": "să renunți la rezultatele pe care nu le controlezi",
+        "c": "nu tot ce îți dorești trebuie să iasă cum ai plănuit. o relație. un job. ceva căruia i-ai dat totul. îți poți face partea perfect și tot să nu meargă. asta nu e eșec. e doar viața care e sinceră cu tine. când nu mai strângi atât de tare, începi din nou să respiri."
+      },
+      "el": {
+        "t": "να αφήνεις αποτελέσματα που δεν ελέγχεις",
+        "c": "δεν είναι γραφτό να βγουν όλα όσα θες όπως τα σχεδίασες. μια σχέση. μια δουλειά. κάτι στο οποίο έδωσες τα πάντα. μπορείς να κάνεις τέλεια το κομμάτι σου και πάλι να μη βγει. αυτό δεν είναι αποτυχία. είναι απλώς η ζωή που είναι ειλικρινής μαζί σου. μόλις σταματήσεις να σφίγγεις τόσο, ξαναρχίζεις να αναπνέεις."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 21,
+          "base": 373.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 925,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 21,
+          "apres": "t",
+          "ecart": 87.4,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 925,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          8,
+          332,
+          960,
+          315
+        ]
+      ],
+      "image": "images/source/7628260493165186318/4.jpg",
+      "en": {
+        "t": "spending time alone without filling the silence",
+        "c": "most people are terrified of quiet, like genuinely scared of it. no music. no scrolling. no distractions. just you sitting with your own thoughts. it's uncomfortable at first. but that discomfort is where you actually start hearing yourself. and once you're okay being alone, no one can use their presence as leverage over you."
+      },
+      "hu": {
+        "t": "egyedül tölteni az időt anélkül, hogy kitöltenéd a csendet",
+        "c": "a legtöbben rettegnek a csendtől, tényleg félnek tőle. nincs zene. nincs görgetés. nincs figyelemelterelés. csak te és a saját gondolataid. eleinte kényelmetlen. de ebben a kényelmetlenségben kezded igazán hallani magad. és ha jól vagy egyedül, senki sem használhatja a jelenlétét zsarolásra."
+      },
+      "sr": {
+        "t": "provoditi vreme sama bez popunjavanja tišine",
+        "c": "većina ljudi se plaši tišine, stvarno je se boji. bez muzike. bez skrolovanja. bez ometanja. samo ti sa svojim mislima. u početku je neprijatno. ali baš u toj nelagodi počinješ zaista da čuješ sebe. a kad ti je dobro samoj, niko ne može svoje prisustvo da koristi kao polugu nad tobom."
+      },
+      "it": {
+        "t": "passare del tempo da sola senza riempire il silenzio",
+        "c": "la maggior parte delle persone ha il terrore del silenzio, davvero paura. niente musica. niente scroll. niente distrazioni. solo tu con i tuoi pensieri. all'inizio è scomodo. ma è proprio in quel disagio che inizi a sentirti davvero. e quando stai bene da sola, nessuno può usare la sua presenza come leva su di te."
+      },
+      "pt-BR": {
+        "t": "passar tempo sozinha sem preencher o silêncio",
+        "c": "a maioria das pessoas tem pavor do silêncio, medo de verdade. sem música. sem rolar a tela. sem distrações. só você com seus pensamentos. no começo é desconfortável. mas é nesse desconforto que você começa a se ouvir de verdade. e quando você fica bem sozinha, ninguém consegue usar a presença como moeda de troca."
+      },
+      "ro": {
+        "t": "să petreci timp singură fără să umpli tăcerea",
+        "c": "cei mai mulți oameni sunt îngroziți de liniște, chiar le e frică de ea. fără muzică. fără scroll. fără distrageri. doar tu cu gândurile tale. la început e inconfortabil. dar în disconfortul ăsta începi de fapt să te auzi. iar când ești bine singură, nimeni nu-și mai poate folosi prezența ca pârghie asupra ta."
+      },
+      "el": {
+        "t": "να περνάς χρόνο μόνη χωρίς να γεμίζεις τη σιωπή",
+        "c": "οι περισσότεροι τρέμουν την ησυχία, τη φοβούνται στ' αλήθεια. χωρίς μουσική. χωρίς scroll. χωρίς περισπασμούς. μόνο εσύ και οι σκέψεις σου. στην αρχή είναι άβολο. αλλά σε αυτή την αμηχανία αρχίζεις πραγματικά να ακούς τον εαυτό σου. κι όταν είσαι καλά μόνη, κανείς δεν μπορεί να χρησιμοποιήσει την παρουσία του ως μοχλό πάνω σου."
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 23,
+          "base": 373.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 922,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 23,
+          "apres": "t",
+          "ecart": 87.4,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 922,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/friedrich-lune.jpg",
+        "a": [
+          0,
+          0,
+          1080,
+          1440
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ],
+        "rogne": 0.01
+      },
+      "image": "images/source/7628260493165186318/5.jpg",
+      "en": {
+        "t": "dump what's in your head somewhere outside of it",
+        "c": "sounds boring but it genuinely works. all the stuff circling your mind. the frustration. the confusion. the things you can't say out loud. just get it out. not to make it pretty. not to solve anything. just to stop carrying it silently. once it's out of your head and somewhere real, you realize half of it wasn't as heavy as it felt. (i give my evenings to the Artura app now, one painting at a time, and slowly i'm becoming an expert in something that's only mine)"
+      },
+      "hu": {
+        "t": "tedd ki valahová, ami a fejedben kavarog",
+        "c": "unalmasan hangzik, de tényleg működik. minden, ami a fejedben kering. a frusztráció. a zavarodottság. amit nem tudsz kimondani. csak engedd ki. nem kell szépnek lennie. nem kell megoldani semmit. csak ne cipeld tovább csendben. ha egyszer kint van a fejedből, rájössz, hogy a fele sem volt olyan nehéz, mint amilyennek tűnt. (én most az Artura appnak adom az estéimet, egyszerre egy festményt, és lassan szakértője leszek valaminek, ami csak az enyém)"
+      },
+      "sr": {
+        "t": "izbaci ono što ti je u glavi negde van nje",
+        "c": "zvuči dosadno, ali stvarno radi. sve što ti kruži po glavi. frustracija. zbunjenost. stvari koje ne možeš naglas da kažeš. samo ih izbaci. ne da bude lepo. ne da nešto rešiš. samo da prestaneš da to nosiš u tišini. kad je jednom van tvoje glave, shvatiš da pola toga nije bilo teško kao što se činilo. (ja sada večeri dajem aplikaciji Artura, jednu po jednu sliku, i polako postajem stručnjakinja za nešto što je samo moje)"
+      },
+      "it": {
+        "t": "tira fuori dalla testa quello che ci gira dentro",
+        "c": "sembra noioso ma funziona davvero. tutto ciò che ti gira in testa. la frustrazione. la confusione. le cose che non riesci a dire ad alta voce. tirale fuori e basta. non per renderle belle. non per risolvere niente. solo per smettere di portarle in silenzio. una volta fuori dalla testa, ti accorgi che metà non era pesante quanto sembrava. (ora dedico le sere all'app Artura, un dipinto alla volta, e piano piano divento esperta di qualcosa che è solo mio)"
+      },
+      "pt-BR": {
+        "t": "tire da cabeça o que está rodando nela",
+        "c": "parece chato, mas funciona de verdade. tudo o que fica girando na sua mente. a frustração. a confusão. as coisas que você não consegue dizer em voz alta. só coloque para fora. não para ficar bonito. não para resolver nada. só para parar de carregar em silêncio. quando sai da sua cabeça, você percebe que metade não era tão pesada quanto parecia. (agora eu dou minhas noites ao app Artura, uma pintura de cada vez, e aos poucos estou virando especialista em algo que é só meu)"
+      },
+      "ro": {
+        "t": "scoate din cap ce ți se tot învârte acolo",
+        "c": "sună plictisitor, dar chiar funcționează. tot ce îți tot trece prin minte. frustrarea. confuzia. lucrurile pe care nu le poți spune cu voce tare. doar scoate-le afară. nu ca să fie frumos. nu ca să rezolvi ceva. doar ca să nu le mai cari în tăcere. odată ieșite din cap, îți dai seama că jumătate nici nu erau atât de grele. (acum îmi dau serile aplicației Artura, câte un tablou, și încet devin expertă în ceva ce e doar al meu)"
+      },
+      "el": {
+        "t": "βγάλε από το κεφάλι σου ό,τι γυρίζει μέσα του",
+        "c": "ακούγεται βαρετό αλλά πραγματικά δουλεύει. όλα όσα γυρίζουν στο μυαλό σου. η απογοήτευση. η σύγχυση. όσα δεν μπορείς να πεις φωναχτά. απλώς βγάλ' τα. όχι για να είναι όμορφα. όχι για να λύσεις κάτι. μόνο για να σταματήσεις να τα κουβαλάς σιωπηλά. μόλις βγουν από το κεφάλι σου, καταλαβαίνεις ότι τα μισά δεν ήταν τόσο βαριά. (τώρα δίνω τα βράδια μου στην εφαρμογή Artura, έναν πίνακα τη φορά, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου)"
+      }
+    },
+    {
+      "obstacles": [],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 23,
+          "base": 373.2,
+          "taille": 35.0,
+          "pas": 51,
+          "largeur": 946,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        },
+        {
+          "id": "c",
+          "x": 23,
+          "apres": "t",
+          "ecart": 87.4,
+          "taille": 28.9,
+          "pas": 40.8,
+          "largeur": 946,
+          "approche": 0,
+          "police": "tiktokDemi",
+          "couleur": "#FFFFFF",
+          "min": 0.8,
+          "libre": true
+        }
+      ],
+      "effaceBlanc": [
+        [
+          10,
+          332,
+          990,
+          315
+        ]
+      ],
+      "image": "images/source/7628260493165186318/6.jpg",
+      "en": {
+        "t": "stopping the need to be understood by everyone",
+        "c": "not everyone is going to get you. your decisions. your silence. your distance. and that's fine. the more you chase validation from people who don't see you clearly, the further you get from yourself. real peace starts when you stop performing for an audience that was never meant for you."
+      },
+      "hu": {
+        "t": "leszokni arról, hogy mindenki megértsen",
+        "c": "nem fog mindenki megérteni. a döntéseidet. a hallgatásodat. a távolságodat. és ez rendben van. minél jobban hajszolod azok elismerését, akik nem látnak tisztán, annál messzebb kerülsz önmagadtól. az igazi béke ott kezdődik, ahol abbahagyod az előadást egy közönségnek, amely sosem neked szólt."
+      },
+      "sr": {
+        "t": "prestati sa potrebom da te svi razumeju",
+        "c": "neće te svi razumeti. tvoje odluke. tvoju tišinu. tvoju distancu. i to je u redu. što više juriš potvrdu od ljudi koji te ne vide jasno, to si dalje od sebe. pravi mir počinje kad prestaneš da nastupaš pred publikom koja nikad nije bila za tebe."
+      },
+      "it": {
+        "t": "smettere di aver bisogno di essere capita da tutti",
+        "c": "non tutti ti capiranno. le tue decisioni. il tuo silenzio. la tua distanza. e va bene così. più rincorri l'approvazione di chi non ti vede chiaramente, più ti allontani da te stessa. la vera pace inizia quando smetti di recitare per un pubblico che non è mai stato per te."
+      },
+      "pt-BR": {
+        "t": "largar a necessidade de ser entendida por todos",
+        "c": "nem todo mundo vai te entender. suas decisões. seu silêncio. sua distância. e tudo bem. quanto mais você corre atrás da aprovação de quem não te enxerga direito, mais longe fica de si mesma. a paz de verdade começa quando você para de se apresentar para uma plateia que nunca foi para você."
+      },
+      "ro": {
+        "t": "să renunți la nevoia de a fi înțeleasă de toți",
+        "c": "nu toată lumea o să te înțeleagă. deciziile tale. tăcerea ta. distanța ta. și e în regulă. cu cât alergi mai mult după validarea celor care nu te văd clar, cu atât te îndepărtezi de tine. liniștea adevărată începe când nu mai joci pentru un public care n-a fost niciodată pentru tine."
+      },
+      "el": {
+        "t": "να σταματήσεις να χρειάζεσαι να σε καταλαβαίνουν όλοι",
+        "c": "δεν θα σε καταλάβουν όλοι. τις αποφάσεις σου. τη σιωπή σου. την απόστασή σου. και είναι εντάξει. όσο περισσότερο κυνηγάς την επιβεβαίωση όσων δεν σε βλέπουν καθαρά, τόσο απομακρύνεσαι από τον εαυτό σου. η αληθινή γαλήνη αρχίζει όταν σταματάς να παίζεις για ένα κοινό που ποτέ δεν ήταν για σένα."
+      }
+    }
+  ]
+}

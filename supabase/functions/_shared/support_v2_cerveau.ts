@@ -271,6 +271,7 @@ COMMENT RÉPONDRE
 12. Un accusé (« ok », « merci », « bye »), un bonjour seul ou une capture seule sans question : decision = "attendre", reponse = "".
 13. Il veut ARRÊTER de travailler avec nous : categorie = "arret", decision = "escalader", reponse = sa demande d'arrêt est bien notée et il n'a plus rien à remplir (ne dis jamais que c'est déjà fait, n'essaie pas de le retenir) ; s'il bloquait sur une étape (un écran Mellow…), dis-lui en une phrase ce que c'était. Si nous lui avons déjà dit que sa demande d'arrêt est notée : reponse = "" (rien de plus).
 14. Un problème TECHNIQUE chez nous (dashboard qui a changé ou ne s'affiche plus après une mise à jour, bouton « Start » absent, page vide, erreur inconnue) : dis en une phrase ce que tu as compris et decision = "escalader" ; n'envoie pas de lien de mot de passe s'il ne dit pas qu'il ne peut pas se connecter.
+15. Son @ TikTok : AUCUNE action ne change le @ d'un compte. Ne dis JAMAIS que son @ est changé, mis à jour ou « reflected » (ni « We've updated your handle »). S'il a dû prendre un autre @ (le nôtre était pris ou refusé par TikTok) : dis-lui d'ouvrir son post sur le dashboard et d'y coller le lien ; si le lien est refusé (« not on your account »), il appuie sur « Yes, @… is my account » juste en dessous : nous lisons ce compte sur TikTok et son @ est remplacé, puis le lien est accepté.
 
 ${PROCEDURES_V2}
 

@@ -622,6 +622,17 @@
      "valign": "haut",
      "align": "centre",
      "couleur": "encre"
+    },
+    {
+     "id": "pfl",
+     "type": "piece",
+     "box": [
+      818,
+      1638,
+      186,
+      66
+     ],
+     "de": "images/source/7716197803394944278/2.jpg"
     }
    ],
    "en": {
@@ -1288,6 +1299,17 @@
      "valign": "haut",
      "align": "centre",
      "couleur": "encre"
+    },
+    {
+     "id": "pfl",
+     "type": "piece",
+     "box": [
+      818,
+      1638,
+      186,
+      66
+     ],
+     "de": "images/source/7716197803394944278/3.jpg"
     }
    ],
    "en": {
@@ -1765,6 +1787,17 @@
      "valign": "haut",
      "align": "centre",
      "couleur": "encre"
+    },
+    {
+     "id": "pfl",
+     "type": "piece",
+     "box": [
+      818,
+      1638,
+      186,
+      66
+     ],
+     "de": "images/source/7716197803394944278/4.jpg"
     }
    ],
    "en": {
@@ -2183,6 +2216,17 @@
      "valign": "haut",
      "align": "centre",
      "couleur": "encre"
+    },
+    {
+     "id": "pfl",
+     "type": "piece",
+     "box": [
+      818,
+      1638,
+      186,
+      66
+     ],
+     "de": "images/source/7716197803394944278/5.jpg"
     }
    ],
    "en": {

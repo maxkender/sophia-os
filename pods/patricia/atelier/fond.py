@@ -1,7 +1,7 @@
 """Usage : npm run fond -- <pa-NNN> [--rapide]
 
 Retire SES textes d'une slide, SANS IA (comme les podz 62 à 66) : pour chaque slide du
-post qui a `effacer` (une liste de { "zone": [x, y, l, h], "seuil": 200, "dilate": 7 }
+post qui a `effacer` (une liste de { "zone": [x, y, l, h], "seuil": 200, "dilate": 7, "contour": false }
 sur 1080 × 1920), un masque des pixels clairs de son texte dans chaque zone, élargi de
 `dilate` px (son ombre de texte TikTok avec), puis la reconstruction FSR d'OpenCV
 (cv2.xphoto.inpaint, INPAINT_FSR_BEST : du traitement du signal, aucun modèle appris)
@@ -34,6 +34,10 @@ for i, s in enumerate(post["slides"], start=1):
         x, y, l, h = e["zone"]
         m = np.zeros(gris.shape, np.uint8)
         m[y : y + h, x : x + l] = (gris[y : y + h, x : x + l] >= e.get("seuil", 200)).astype(np.uint8) * 255
+        if e.get("contour"):
+            # Son texte détouré : seulement le blanc qui touche son contour noir (pas les clairs du dessin).
+            noir = cv2.dilate((gris <= 40).astype(np.uint8) * 255, np.ones((13, 13), np.uint8))
+            m = np.minimum(m, noir)
         d = e.get("dilate", 7)
         m = cv2.dilate(m, np.ones((2 * d + 1, 2 * d + 1), np.uint8))
         masque = np.maximum(masque, m)

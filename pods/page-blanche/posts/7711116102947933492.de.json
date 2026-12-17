@@ -1,0 +1,269 @@
+{
+ "post_id": "7711116102947933492",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 900,
+      "taille": 64,
+      "texte": "5 seltsame Eigenschaften hochintelligenter Menschen",
+      "interligne": 1.12
+     },
+     {
+      "t": "image",
+      "x": 86,
+      "y": 405,
+      "l": 886,
+      "h": 554,
+      "source": "sources/7711116102947933492_1.jpg",
+      "boite": [
+       86,
+       405,
+       886,
+       554
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 560,
+      "y": 990,
+      "l": 416,
+      "taille": 32,
+      "texte": "(kopier sie)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "sie wissen, wie dumm sie sind",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "Je mehr du lernst, desto mehr merkst du, was du alles nicht weißt. Du entdeckst Lücken in deinem Wissen, von denen du nichts ahntest. Ein seltsamer Kreislauf: Klüger werden macht dir deine eigene Dummheit bewusster.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 922,
+      "l": 578,
+      "h": 349,
+      "source": "sources/7711116102947933492_2.jpg",
+      "boite": [
+       443,
+       922,
+       578,
+       349
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "sie lassen Ideen zu, die sie ablehnen",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Sie verwerfen eine Idee nicht automatisch, nur weil sie ihrer Meinung widerspricht. Sie können ihre Sicht beiseitelegen und das Gegenargument durchspielen, um zu sehen, ob man etwas daraus lernen kann. Sich zu irren ist nicht gerade lebensgefährlich.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 940,
+      "l": 578,
+      "h": 348,
+      "source": "sources/7711116102947933492_3.jpg",
+      "boite": [
+       443,
+       940,
+       578,
+       348
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "sie reden laut mit sich selbst",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Manchmal ist der einfachste Weg, Gedanken zu ordnen, sie aus dem Kopf zu holen. Sie erklären ein Problem einem imaginären Publikum, diskutieren beide Seiten einer Entscheidung oder sprechen sich durch eine schwierige Aufgabe. Quasi kostenlose Meetings mit sich selbst.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 492,
+      "y": 941,
+      "l": 529,
+      "h": 347,
+      "source": "sources/7711116102947933492_4.jpg",
+      "boite": [
+       492,
+       941,
+       529,
+       347
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "sie brauchen länger für eine Meinung",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "Sie legen sich nicht sofort fest. Sie wägen Erklärungen ab, suchen fehlende Infos und überlegen, was ihre Meinung ändern könnte. Manchmal ist „Ich hab mich noch nicht entschieden“ ein Zeichen, dass jemand gründlich nachdenkt.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 501,
+      "y": 948,
+      "l": 529,
+      "h": 344,
+      "source": "sources/7711116102947933492_5.jpg",
+      "boite": [
+       501,
+       948,
+       529,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 200,
+      "l": 960,
+      "taille": 62,
+      "texte": "sie lernen in Mikrodosen"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 470,
+      "taille": 31,
+      "texte": "Sie lernen nicht 3 Stunden am Stück und lassen es dann. Sie teilen das Lernen in kleine Häppchen über den Tag.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 470,
+      "taille": 31,
+      "texte": "Bei mir ist es eine 5-Minuten-Lektion in [[der Sophia-App]] zwischen den Vorlesungen. Heute: wie der Urknall ablief.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 380,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/de/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 960,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

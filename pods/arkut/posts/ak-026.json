@@ -1,0 +1,220 @@
+{
+  "id": "ak-026",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+    "vues": 138300,
+    "publie_le": "2026-10-24",
+    "accroche": "living well is the best revenge"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+  "titre": {
+    "en": "living well is the best revenge",
+    "sr": "dobro živeti je najbolja osveta",
+    "hu": "a jó élet a legjobb bosszú",
+    "it": "vivere bene è la migliore vendetta",
+    "pt-BR": "viver bem é a melhor vingança",
+    "ro": "a trăi bine e cea mai bună răzbunare",
+    "el": "το να ζεις καλά είναι η καλύτερη εκδίκηση"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #alone #ferrari #moodboard",
+    "sr": "#niche #targetaudience #alone #ferrari #moodboard",
+    "hu": "#niche #targetaudience #alone #ferrari #moodboard",
+    "it": "#niche #targetaudience #alone #ferrari #moodboard",
+    "pt-BR": "#niche #targetaudience #alone #ferrari #moodboard",
+    "ro": "#niche #targetaudience #alone #ferrari #moodboard",
+    "el": "#niche #targetaudience #alone #ferrari #moodboard"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7693230342051842838"
+  },
+  "images": {
+    "images/source/7700272727399107854/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 1
+    },
+    "images/source/7700272727399107854/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 2
+    },
+    "images/source/7700272727399107854/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 3
+    },
+    "images/source/7700272727399107854/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 4
+    },
+    "images/source/7700272727399107854/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 5
+    },
+    "images/source/7700272727399107854/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 6
+    },
+    "images/source/7700272727399107854/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 7
+    },
+    "images/source/7700272727399107854/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7700272727399107854",
+      "slide": 8
+    },
+    "images/tableaux/boudin-beach-sunset.jpg": {
+      "source": "On the Beach, Sunset, Eugène Boudin (1865), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/438551"
+    }
+  },
+  "notes": "Remake de son post à 138 k vues (24/10), ses 8 slides au pixel près. Son sous-titre (slide 1, Al Pacino, célébrité permise) retiré sans IA (npm run fond) et réécrit. Sa carte blanche (slide 5, grotesque étroite noire justifiée) : couverte d'un aplat blanc et réécrite en Arimo étroite justifiée. Sa slide 4 (une poche de jean à la marque) devient la slide Artura : « On the Beach, Sunset » de Boudin (le Met, domaine public) avec « Quietly living well: one painting a day on Artura. ». Les noms sur la table de mixage (slide 8) floutés.",
+  "slides": [
+    {
+      "image": "images/source/7700272727399107854/1.jpg",
+      "effacer": {
+        "zone": [
+          300,
+          1245,
+          590,
+          80
+        ],
+        "seuil": 140,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 33,
+        "y": 1300,
+        "textes": {
+          "en": "Living well is the best revenge.",
+          "sr": "Dobro živeti je najbolja osveta.",
+          "hu": "A jó élet a legjobb bosszú.",
+          "it": "Vivere bene è la migliore vendetta.",
+          "pt-BR": "Viver bem é a melhor vingança.",
+          "ro": "A trăi bine e cea mai bună răzbunare.",
+          "el": "Το να ζεις καλά είναι η καλύτερη εκδίκηση."
+        }
+      },
+      "fond": "images/fond/7700272727399107854/1.jpg"
+    },
+    {
+      "image": "images/source/7700272727399107854/2.jpg"
+    },
+    {
+      "image": "images/source/7700272727399107854/3.jpg"
+    },
+    {
+      "image": "images/source/7700272727399107854/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/boudin-beach-sunset.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.7
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Quietly living well: one painting a day on Artura.",
+          "sr": "Tiho živim dobro: jedna slika dnevno na Arturi.",
+          "hu": "Csendben élek jól: napi egy festmény az Arturán.",
+          "it": "Vivere bene in silenzio: un quadro al giorno su Artura.",
+          "pt-BR": "Vivendo bem em silêncio: uma pintura por dia no Artura.",
+          "ro": "Trăiesc bine, în liniște: un tablou pe zi pe Artura.",
+          "el": "Ζω καλά, αθόρυβα: ένας πίνακας την ημέρα στο Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7700272727399107854/5.jpg",
+      "aplat": {
+        "couleur": "#fefefe",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#000000",
+        "x": 79,
+        "taille": 200,
+        "etroit": 0.52,
+        "largeur": 921,
+        "interligne": 1.05,
+        "alignement": "justifie",
+        "textes": {
+          "en": "life is better when nobody knows what you are doing",
+          "sr": "život je lepši kad niko ne zna šta radiš",
+          "hu": "jobb az élet, ha senki sem tudja, mit csinálsz",
+          "it": "la vita è più bella quando nessuno sa cosa stai facendo",
+          "pt-BR": "a vida é melhor quando ninguém sabe o que você está fazendo",
+          "ro": "viața e mai bună când nimeni nu știe ce faci",
+          "el": "η ζωή είναι καλύτερη όταν κανείς δεν ξέρει τι κάνεις"
+        }
+      }
+    },
+    {
+      "image": "images/source/7700272727399107854/6.jpg"
+    },
+    {
+      "image": "images/source/7700272727399107854/7.jpg"
+    },
+    {
+      "image": "images/source/7700272727399107854/8.jpg",
+      "flous": [
+        [
+          620,
+          1055,
+          115,
+          45
+        ],
+        [
+          620,
+          1055,
+          115,
+          45
+        ],
+        [
+          620,
+          1055,
+          115,
+          45
+        ],
+        [
+          222,
+          862,
+          64,
+          28
+        ],
+        [
+          222,
+          862,
+          64,
+          28
+        ],
+        [
+          222,
+          862,
+          64,
+          28
+        ]
+      ]
+    }
+  ]
+}

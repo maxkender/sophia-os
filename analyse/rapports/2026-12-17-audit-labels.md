@@ -503,6 +503,15 @@ Sur une copie locale des lignes touchées (3 335 contenus, 2 316 familles, 140 c
 4. **Les 38 réimports** sont passés en 4 minutes (17 h 10 à 17 h 14) :
    - 24 sont gardés à la note (pertinence d'environ 70) et continuent (nettoyage, ELO) ;
    - 14 sont de nouveau refusés (pertinence d'environ 22 : sujets trop loin de la culture générale pour Sophia) : king.sokas 7 sur 19, millyjhino 3 sur 3, fremrag 2 sur 4, daily.geez 1 sur 11, stonemag.co 1 sur 1.
+5. **Migration 1121 (règle P118 pour les podz fermés)**, appliquée à 17 h 40, vérifiée après coup (le code des 2 fonctions est exactement celui testé sur une copie) :
+   - un contenu jugé d'un podz fermé qui n'a jamais fait 10 k n'est plus servi : ni au tirage, ni en remplaçant. Les contenus à 10 k restent, ceux encore à juger finissent leurs tests ;
+   - interrupteur `reglages.bleo.valeur.podz_fermes_sans_10k_exclus` ; retour arrière : `docs/sql/1121_retour_arriere.sql` ;
+   - 1 536 contenus sortis de 17 podz fermés (podz 9 : 620, ses 39 contenus à 10 k restent ; podz 4 : 557 ; remakes_louaannee : 3).
+6. **Tirage du 18/12 relancé** à 17 h 40 (run `d3c1d56b`, 2 min 08), comme le 15/12 : le plan de 14 h (run `c75cae45`) avait été tiré avant 1120 et est marqué « remplacé par le tirage du soir ».
+   - Même taille : 2 156 créneaux, 2 vides ; 211 places réservées aux chauds (209 avant) ; 24 livraisons rattachées avant le tirage.
+   - Contenus sortis par 1121 au plan : 12 → 0 (podz 9 : 4 → 0, podz 4 : 7 → 0, louaannee : 1 → 0).
+   - Les 44 anciens comptes yellow qui postent demain (88 créneaux) : contenus yellow 47 → 0, contenus du podz 4 11 → 0, contenus de leurs labels 22 → 72 ; les 16 autres sont des récoltes de psycho_alpha_male sur des comptes alpha_male (même tribu). Les 22 autres comptes n'ont aucun créneau demain, dans les deux plans (2 en chauffe, 20 sans chauffe).
+   - Les remplaçants marchent avec la règle : 120 candidats essayés sur 12 comptes alpha_male, aucun contenu sorti.
 
 **Comment on saura** :
 - part de 10 k des anciens comptes yellow à 7 et 14 jours (attendu : de 3,6 % vers 8 à 9 %) ;

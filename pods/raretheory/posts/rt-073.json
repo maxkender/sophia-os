@@ -1,0 +1,111 @@
+{
+  "id": "rt-073",
+  "format": "neuro",
+  "fond": "#17542F",
+  "encre": "#FFFFFF",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7719679191314156831",
+    "vues": 15500,
+    "publie_le": "2026-12-16",
+    "accroche": "How to Remain Calm During Confrontation"
+  },
+  "titre": {
+    "en": "how to remain calm during confrontation"
+  },
+  "legendes": {
+    "en": "staying calm in an argument is a skill. here's what the brain does and how to practice it.\n\nsave this and try one of these this week.\n\n#calm #communication #psychology #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (15,5 k vues, 16/12, « How to Remain Calm During Confrontation », fond vert foncé) : même accroche, mêmes trois pages dans le même ordre (Cognitive Reappraisal, Selective Attention, Behavioral Inhibition), réécrites ; deux pages ajoutées (Naming the Feeling, Using Silence) et la slide Sophia (4, cta B, LOGO). Format neuro. Aucun conseil médical.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v1-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to",
+          "remain calm",
+          "during",
+          "confrontation"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Cognitive Reappraisal",
+        "intro": "Reappraisal means changing how u read a situation so ur reaction changes too. In an argument, u can treat a sharp tone as a sign that the other person is stressed, which calms the brain's alarm response.",
+        "suite": "Notice the early signs of tension, like a tight chest or fast breathing. Then ask: what else could this tone mean? A neutral reading makes the moment a puzzle instead of a threat."
+      },
+      "photos": [
+        {
+          "image": "images/source/v1-cortex.jpg"
+        },
+        {
+          "image": "images/source/v1-schema.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Selective Attention",
+        "intro": "Selective attention is the ability to stay on what matters while filtering out the rest. In heated talks, the brain tends to lock onto hostile cues and miss the actual point being made.",
+        "suite": "Practice picking out the core claim in a provocative sentence and answering only that. Ignoring the insults keeps the thinking part of the brain involved."
+      },
+      "photos": [
+        {
+          "image": "images/source/v1-irm-a.jpg"
+        },
+        {
+          "image": "images/source/v1-irm-b.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "What I Do First",
+        "intro": "Before I go down a rabbit hole, I do the 10-minute lesson on Sophia. One short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "Each one is written by actual professors and ends with a little quiz. It also gives me things worth talking about."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Behavioral Inhibition",
+        "intro": "Behavioral inhibition is the ability to hold back an impulse. When u're challenged, it lets u pause before speaking and gives u a short window to think clearly.",
+        "suite": "Treat silence as a strength, not a weakness. Waiting a few seconds before u reply lets the first emotional surge fade, so ur answer is chosen instead of reflexive."
+      },
+      "photos": [
+        {
+          "image": "images/source/v1-circuit.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Naming the Feeling",
+        "intro": "Putting a feeling into words, even silently, tends to turn it down. Saying 'I'm getting angry' engages language areas of the brain and takes some intensity out of the emotion.",
+        "suite": "Try it in the moment: name what u feel in one word, then continue. It takes two seconds and keeps u in control of the conversation."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Using Silence",
+        "intro": "A pause is not losing. It gives u time to breathe out slowly, which signals the body to settle, and it shows the other person that u are not rushed into reacting.",
+        "suite": "Take one slow breath before answering anything heated. Keep ur voice lower and slower than theirs, and the whole exchange often follows ur pace."
+      }
+    }
+  ]
+}

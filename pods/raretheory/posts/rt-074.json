@@ -1,0 +1,108 @@
+{
+  "id": "rt-074",
+  "format": "neuro",
+  "fond": "#050A8C",
+  "encre": "#FFFFFF",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7699445993762213150",
+    "vues": 83700,
+    "publie_le": "2026-10-22",
+    "accroche": "Can you train yourself to think faster"
+  },
+  "titre": {
+    "en": "can you train yourself to think faster"
+  },
+  "legendes": {
+    "en": "thinking faster isn't one skill, it's several. here's what actually speeds the brain up and what doesn't.\n\nsave this and try one of these this week.\n\n#thinkfaster #focus #learning #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (83,7 k vues, 22/10, « high iq post » : « Can you train yourself to think faster », fond bleu) : même accroche, mêmes pages (What Does Thinking Faster Mean, Why Experts Think So Fast), réécrites ; la page « Can Nootropics Make You Think Faster? » (médicaments) est remplacée par « Specific Practice, Specific Gains » ; trois pages ajoutées et la slide Sophia (4, cta C, LOGO). Format neuro. Aucun médicament cité.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v2-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "Can you train",
+          "yourself",
+          "to think",
+          "faster"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "What Does Thinking Faster Mean?",
+        "intro": "Thinking speed isn't one ability. It mixes processing speed, working memory, attention, reaction time, pattern recognition and decision-making. Someone can be quick in one of these and average in another.",
+        "suite": "Pick the part u actually want to improve: recalling facts, reacting fast, or deciding under pressure. Each one is trained in a different way."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-cerveau.jpg"
+        },
+        {
+          "image": "images/source/v2-courbe.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Why Experts Think So Fast",
+        "intro": "A chess grandmaster isn't checking every move at superhuman speed. Years of play let them recognize meaningful positions almost at once, thanks to a huge library of stored patterns.",
+        "suite": "The catch: practice makes u much better at the task itself, but the gains rarely carry over to unrelated skills."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-irm.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "A Lesson a Day",
+        "intro": "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "10 minutes a day, and my head feels clearer when I do it."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Specific Practice, Specific Gains",
+        "intro": "No single trick turns processing speed up for everything. The reliable route is slow and boring: repeat one kind of task until the brain handles it automatically.",
+        "suite": "Choose one skill, practice it in short sessions, and track ur time. Improvement shows up in that skill first."
+      },
+      "photos": [
+        {
+          "image": "images/source/v2-synapse.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Cutting Mental Clutter",
+        "intro": "A busy mind is a slow mind. Open tabs, notifications and half-finished tasks compete for working memory, so even simple decisions take longer.",
+        "suite": "Close what u're not using, write down loose tasks, and work on one thing at a time. Thinking feels faster when there is less to juggle."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Speed Through Repetition",
+        "intro": "Spaced practice builds pattern libraries faster than cramming. Coming back to a topic after a day or two forces the brain to retrieve it, which strengthens the connection.",
+        "suite": "Review in short rounds spread over several days. Quick retrieval is what makes an expert look fast."
+      }
+    }
+  ]
+}

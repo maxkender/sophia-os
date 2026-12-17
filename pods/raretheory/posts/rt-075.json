@@ -1,0 +1,103 @@
+{
+  "id": "rt-075",
+  "format": "neuro",
+  "fond": "#FFFFF0",
+  "encre": "#000000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704963048049495326",
+    "vues": 43800,
+    "publie_le": "2026-11-10",
+    "accroche": "How to overcome a dopamine crash"
+  },
+  "titre": {
+    "en": "how to overcome a dopamine crash"
+  },
+  "legendes": {
+    "en": "that flat, tired feeling after a lot of stimulation is real. here's how to reset gently.\n\nsave this and try one of these this week.\n\n#dopamine #focus #habits #neuroscience #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé de @bdnf.milly (43,8 k vues, 10/11, « How to overcome a dopamine crash », fond crème) : même accroche, mêmes trois pages dans le même ordre (Understanding Dopamine Depletion, Stabilizing Neural Homeostasis, Realistic Recovery Expectations), réécrites en langage courant ; deux pages ajoutées et la slide Sophia (4, cta A, LOGO). Format neuro. Aucun conseil médical.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/v3-tete.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to",
+          "overcome",
+          "a dopamine",
+          "crash"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Understanding the Crash",
+        "intro": "A dopamine crash is the flat, tired and unmotivated feeling that often follows hours of intense stimulation, like endless scrolling or binge sessions. The brain's reward system seems to turn down after a big spike.",
+        "suite": "Spotting it early helps. Cutting back on fast, high-novelty input lets the reward system settle and makes calm tasks feel doable again."
+      },
+      "photos": [
+        {
+          "image": "images/source/v3-irm.jpg"
+        },
+        {
+          "image": "images/source/v3-coupe.jpg"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Settling the System",
+        "intro": "Calming the body helps calm the reward loop. Slow breathing, a light walk or simply less screen time all lower the arousal that keeps u chasing the next hit.",
+        "suite": "Keep ur sleep and light exposure steady: dopamine and the body clock are closely linked, and a regular rhythm supports a steady baseline."
+      },
+      "photos": [
+        {
+          "image": "images/source/v3-struct.jpg"
+        }
+      ]
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "One Lesson a Night",
+        "intro": "I don't research all of this from scratch. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "They're written by actual professors, with a little quiz after. It is ten minutes of focus I look forward to."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Realistic Recovery",
+        "intro": "Recovery is gradual. The urge to fix a low mood with more stimulation feels natural, but it tends to extend the crash instead of ending it.",
+        "suite": "Expect a few slow days and let them be slow. Steady routines beat quick fixes, and performance usually returns as the baseline stabilizes."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Lowering the Volume",
+        "intro": "Right after a crash, pick quieter inputs: a book, music without lyrics, a tidy desk. Fewer sharp stimuli give attention room to come back.",
+        "suite": "Set one screen-free block a day, then extend it. Small changes are easier to keep than a full detox."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "Rebuilding a Baseline",
+        "intro": "Small repeated wins rebuild motivation better than big bursts. Finishing a tiny task gives the brain a clear, honest signal of progress.",
+        "suite": "Start with a five-minute task, then take a short break. Stack a few of these a day and the effort starts to feel normal again."
+      }
+    }
+  ]
+}

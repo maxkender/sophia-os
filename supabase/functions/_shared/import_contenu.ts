@@ -19,6 +19,7 @@ import {
 } from "./deck_langue.ts";
 import {
   cleanImage,
+  comparerLogosPub,
   effacerStickerPub,
   genererHashtagsSlideshow,
   integrateSophia,
@@ -45,7 +46,14 @@ import {
   slidesEpuisees,
   tentativesSlide,
 } from "./nettoyage_file.ts";
-import { decisionStickerImport, motifRejetSticker, positionSlidePromo, sansSlidesRetirees } from "./nettoyage_stickers.ts";
+import {
+  decisionStickerImport,
+  estLogoRepete,
+  motifRejetSticker,
+  positionSlidePromo,
+  sansLignesPub,
+  sansSlidesRetirees,
+} from "./nettoyage_stickers.ts";
 import { chargerImagesObligatoires } from "./images_obligatoires.ts";
 import {
   CHOIX_REPERAGE,
@@ -176,6 +184,12 @@ export interface SlideBrut {
    * banque) : l'image est remplacée par une autre photo. Absente (lu avant) : remplacée, comme avant.
    */
   forme_pub?: "slide" | "sticker" | "ecran";
+  /**
+   * 17/12 : le même petit logo d'appli, au même endroit, sur plusieurs slides du post (`estLogoRepete`). Ce n'est
+   * pas une slide promo : le logo est effacé, le placement ne s'y pose pas, et les lignes qui renvoyaient au logo
+   * sont sorties de son texte.
+   */
+  logo_repete?: boolean;
   /** Son sticker est effacé : `raw_url` est l'image sans sticker, l'originale reste dans `reference_url`. */
   sticker_efface?: boolean;
 }
@@ -1529,7 +1543,7 @@ async function reglesStickers(supabase: Supabase): Promise<{ actif: boolean }> {
 export function casStickerImport(
   contenu: { fin_app_choix?: string | null },
   slide: { position: number },
-  slides: ReadonlyArray<{ position: number; sticker_pub?: boolean }>,
+  slides: ReadonlyArray<{ position: number; sticker_pub?: boolean; logo_repete?: boolean }>,
 ): { couverture: boolean; dejaUne: boolean; slidePubBanque: boolean } {
   const premiere = Math.min(...slides.map((s) => s.position));
   const slidePub = contenu.fin_app_choix === "remplacer_pub";
@@ -1537,9 +1551,50 @@ export function casStickerImport(
   return {
     couverture: slide.position === premiere,
     dejaUne: !slidePub &&
-      (derniereRetiree || slides.some((s) => s.sticker_pub && s.position !== slide.position)),
+      (derniereRetiree ||
+        slides.some((s) => (s.sticker_pub || s.logo_repete) && s.position !== slide.position)),
     slidePubBanque: slidePub,
   };
+}
+
+/**
+ * La slide d'avant à laquelle comparer un sticker collé qui ferait une deuxième slide promo (17/12) : la première
+ * slide déjà marquée logo répété, sinon la slide promo à sticker collé. Aucune (la promo est un écran d'appli, ou
+ * la dernière slide a été retirée au cochage) : `undefined`, la règle d'avant s'applique.
+ */
+export function slideLogoAComparer<T extends { position: number; sticker_pub?: boolean; logo_repete?: boolean; forme_pub?: string }>(
+  slide: { position: number },
+  slides: readonly T[],
+): T | undefined {
+  const autres = slides
+    .filter((s) => s.position !== slide.position)
+    .sort((a, b) => a.position - b.position);
+  return autres.find((s) => s.logo_repete) ??
+    autres.find((s) => s.sticker_pub && (s.forme_pub ?? "sticker") === "sticker");
+}
+
+/**
+ * Le même logo vu sur une deuxième slide (17/12) : les deux slides passent en logo répété, et les lignes qui
+ * renvoyaient au logo sortent de leur texte. La slide d'avant cesse d'être la slide promo : le placement ne réécrit
+ * pas une carte du post.
+ */
+export function marquerLogoRepete(
+  slides: SlideBrut[],
+  slide: SlideBrut,
+  reference: number,
+  texte: string,
+  lignesPub: readonly string[],
+): void {
+  slide.texte_original = sansLignesPub(texte, lignesPub);
+  slide.logo_repete = true;
+  slide.forme_pub = "sticker";
+  delete slide.sticker_pub;
+  const ref = slides.find((s) => s.position === reference);
+  if (!ref) return;
+  ref.logo_repete = true;
+  ref.forme_pub = "sticker";
+  delete ref.sticker_pub;
+  if (typeof ref.texte_original === "string") ref.texte_original = sansLignesPub(ref.texte_original, lignesPub);
 }
 
 /**
@@ -1560,6 +1615,7 @@ async function lireSlideImport(
   slides: SlideBrut[],
 ): Promise<
   | { texte: string; stickerPub: boolean; forme?: "slide" | "sticker" | "ecran" }
+  | { texte: string; logoRepete: { reference: number; lignesPub: string[] } }
   | { refus: string }
   | { retirer: true }
 > {
@@ -1568,7 +1624,22 @@ async function lireSlideImport(
   const lecture = await ocrSlideImport(slide.raw_url);
   const cas = casStickerImport(contenu, slide, slides);
   const decision = decisionStickerImport({ sticker: lecture.sticker, forme: lecture.forme, ...cas });
-  if (decision === "rejeter") return { refus: motifRejetSticker(slide.position, cas.couverture ? "couverture" : "deux") };
+  if (decision === "rejeter") {
+    // 17/12 : le même petit logo, au même endroit, qu'une slide d'avant n'est pas une deuxième slide promo.
+    const reference = !cas.couverture && (lecture.forme ?? "sticker") === "sticker"
+      ? slideLogoAComparer(slide, slides)
+      : undefined;
+    const comparaison = reference
+      ? await comparerLogosPub(reference.reference_url ?? reference.raw_url, slide.raw_url)
+      : null;
+    if (reference && comparaison && estLogoRepete(comparaison)) {
+      return {
+        texte: await ocrFrame(slide.raw_url),
+        logoRepete: { reference: reference.position, lignesPub: comparaison.lignesPub },
+      };
+    }
+    return { refus: motifRejetSticker(slide.position, cas.couverture ? "couverture" : "deux") };
+  }
   if (decision === "retirer") return { retirer: true };
   if (decision === "garder") return { texte: lecture.texte, stickerPub: false };
   // L'OCR d'import ne rend pas le texte d'une slide pub : on le relit.
@@ -1728,6 +1799,10 @@ async function executerPasImport(
         if ("refus" in lecture) return await rejeterSticker(supabase, contenu.id, lecture.refus);
         if ("retirer" in lecture) {
           retirees.add(slide.position);
+          continue;
+        }
+        if ("logoRepete" in lecture) {
+          marquerLogoRepete(slides, slide, lecture.logoRepete.reference, lecture.texte, lecture.logoRepete.lignesPub);
           continue;
         }
         slide.texte_original = lecture.texte;
@@ -2009,14 +2084,23 @@ async function executerPasImport(
       const aEffacerVision = new Set<number>(
         reperageFait(contenu.fin_app_vision) ? (contenu.fin_app_vision.a_effacer ?? []) : [],
       );
+      // 17/12 : un logo répété (même logo, même endroit sur plusieurs slides) est effacé comme un sticker collé.
       const promos = slides.filter((s) =>
-        !s.media_id && !s.sticker_efface && (s.sticker_pub || aEffacerVision.has(s.position))
+        !s.media_id && !s.sticker_efface && (s.sticker_pub || s.logo_repete || aEffacerVision.has(s.position))
       );
       for (const slide of promos) {
         const rapport: NettoyageSlideRapport = {
           position: slide.position,
           ok: false,
-          lignes: [`slide #${slide.position} · ${slide.sticker_pub ? `slide promo (${slide.forme_pub ?? "sticker pub"})` : "appli vue par la vision"}`],
+          lignes: [
+            `slide #${slide.position} · ${
+              slide.sticker_pub
+                ? `slide promo (${slide.forme_pub ?? "sticker pub"})`
+                : slide.logo_repete
+                ? "logo répété (même logo, même endroit)"
+                : "appli vue par la vision"
+            }`,
+          ],
         };
         // 14/12 (1101) : la slide de la banque prend la place de la slide pub : son image ne sert qu'aux decks sans
         // banque. Une autre photo d'abord (pas d'effacement payé pour elle) ; aucune : on efface, comme avant.
@@ -2053,8 +2137,9 @@ async function executerPasImport(
           // Effacement raté : une autre photo, ci-dessous.
         }
         // Une slide où seule la vision a vu une appli n'est jamais une raison d'écarter le post : sans autre photo,
-        // elle passe au nettoyage habituel, comme avant.
-        const promo = Boolean(slide.sticker_pub);
+        // elle passe au nettoyage habituel, comme avant. Un logo répété qu'on ne sait ni effacer ni remplacer, si :
+        // le logo du concurrent resterait sur la slide.
+        const promo = Boolean(slide.sticker_pub || slide.logo_repete);
         if (imagesOrigine) {
           if (!promo) continue;
           return await rejeterSticker(supabase, contenu.id, motifRejetSticker(slide.position, "image_sujet"));

@@ -1,14 +1,14 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 
-import { BlocParrainer, COMMENT_CA_MARCHE, LIEN_OBLIGATOIRE, type PropsUpwork } from "./BlocParrainer";
+import { AVANT_9_DECEMBRE, BlocParrainer, commentCaMarche, LIEN_OBLIGATOIRE, type PropsUpwork } from "./BlocParrainer";
 
 describe("9/11 : Refer a friend", () => {
   it("« How it works » toujours visible, même sans ami invité", () => {
     render(<BlocParrainer pays={[]} filleuls={[]} ceMois={0} envoyer={async () => ({ attente: false })} />);
     const bloc = screen.getByTestId("parrainer-comment");
     expect(bloc).toHaveTextContent("How it works");
-    for (const l of COMMENT_CA_MARCHE) expect(bloc).toHaveTextContent(l);
+    for (const l of commentCaMarche(false)) expect(bloc).toHaveTextContent(l);
     expect(bloc).toHaveTextContent("invited → applied → accepted → started → bonus paid");
     expect(screen.queryByText(/12 posts/)).toBeNull();
   });
@@ -84,5 +84,25 @@ describe("1130 : Refer a friend, l'ami a-t-il Upwork ?", () => {
     render(<BlocParrainer pays={paysEmail} filleuls={[]} ceMois={0} envoyer={vi.fn()} upwork={upwork(vi.fn())} />);
     fireEvent.click(screen.getByLabelText("Yes, they have Upwork"));
     expect(screen.getByTestId("bloc-parrainer").textContent ?? "").not.toMatch(/\b(bot|ai|automatic(ally)?)\b/i);
+  });
+});
+
+describe("17/12 : le bonus vient du réglage (bonus.parrainage_montant)", () => {
+  it("en tête et dans « How it works » : 10 $ par défaut, plus de 5 $ ni de ligne « avant le 9 décembre »", () => {
+    render(<BlocParrainer pays={[]} filleuls={[]} ceMois={0} envoyer={async () => ({ attente: false })} />);
+    const bloc = screen.getByTestId("bloc-parrainer");
+    expect(bloc).toHaveTextContent("You get a $10 bonus once they complete their first full week of posts.");
+    expect(bloc).toHaveTextContent("Your $10 bonus is paid on Upwork");
+    expect(bloc.textContent).not.toContain("$5");
+    expect(bloc).not.toHaveTextContent(AVANT_9_DECEMBRE);
+  });
+
+  it("le montant suit le réglage (Mellow, Ruul compris)", () => {
+    render(<BlocParrainer pays={[]} filleuls={[]} ceMois={0} bonus={12} mellow envoyer={async () => ({ attente: false })} />);
+    expect(screen.getByTestId("bloc-parrainer")).toHaveTextContent("You get a $12 bonus");
+    expect(commentCaMarche(false, true, 12).join(" ")).toContain("Your $12 bonus is added to your Mellow payment");
+    expect(commentCaMarche(true, false, 12).join(" ")).toContain("Your $12 bonus is added to your next Ruul payment");
+    // Un bonus sous 10 $ garde la ligne des amis invités avant le 9 décembre.
+    expect(commentCaMarche(false, false, 5)).toContain(AVANT_9_DECEMBRE);
   });
 });

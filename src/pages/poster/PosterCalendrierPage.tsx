@@ -62,7 +62,7 @@ import { calendrierWarmup, lundiApres, premierJourPosts } from "@/features/moteu
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
-import { useParrainageActif } from "@/features/bonus/parrainageActif";
+import { useBonusParrainage, useParrainageActif } from "@/features/bonus/parrainageActif";
 import { ChecklistRuul } from "@/features/ruul/ChecklistRuul";
 import { lireMonEmailRuul, lireMonOnboardingRuul } from "@/features/ruul/api";
 
@@ -258,6 +258,7 @@ export function PosterCalendrierPage() {
   const { t, i18n } = useTranslation();
   const { user } = useAuth();
   const parrainage = useParrainageActif();
+  const bonusParrainage = useBonusParrainage();
   const jour = aujourdhui();
   // Page laissée ouverte la nuit (Olena, 29/10) : sans le jour dans la clé ni
   // rechargement au retour sur l'onglet, « Today » gardait la liste de la
@@ -630,7 +631,7 @@ export function PosterCalendrierPage() {
             </div>
             <div className="min-w-0 flex-1 space-y-1">
               <p className="text-sm font-semibold">{t("referral.dashTitre")}</p>
-              <p className="text-sm text-muted-foreground">{t("referral.dashCorps")}</p>
+              <p className="text-sm text-muted-foreground">{t("referral.dashCorps", { montant: bonusParrainage, total: bonusParrainage * 10 })}</p>
               <p className="text-xs font-medium text-primary">{t("referral.dashLien")}</p>
             </div>
           </div>

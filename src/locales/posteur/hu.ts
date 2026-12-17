@@ -281,7 +281,7 @@ const hu: Record<string, string> = {
   "posts.texteSlide": "A képre írandó szöveg",
   "posts.title": "Posztok",
   "recreationPosteur.texte": "A @{{ancien}} fiókodat lecseréltük erre: @{{nouveau}} ({{le}}). Hozd létre a @{{nouveau}} fiókot a TikTokon, és indítsd el a bemelegítést vasárnap éjfél előtt: a posztjaid ekkor folytatódnak: {{lundi}}.",
-  "referral.dashCorps": "Ajánlj valakit, aki alkotó lenne. Ha végigcsinálja az első posztolós hetét, 5 $-t kapsz. 10 ember = 50 $.",
+  "referral.dashCorps": "Ajánlj valakit, aki alkotó lenne. Ha végigcsinálja az első posztolós hetét, {{montant}} $-t kapsz. 10 ember = {{total}} $.",
   "referral.dashLien": "Ajánlás megnyitása →",
   "referral.dashTitre": "Alkotó ajánlása",
   "retour.aideComparer": "Lapozd végig mindkettőt, diáról diára. A visszajelzés a következő oldalon van.",

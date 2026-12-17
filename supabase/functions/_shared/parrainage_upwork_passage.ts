@@ -29,7 +29,7 @@ import {
 
 export type Etape =
   | "a_verifier" | "attente_pays" | "a_inviter" | "invite" | "relance" | "oui" | "attente_plafond"
-  | "offre_envoyee" | "accepte" | "expire" | "refuse";
+  | "offre_a_faire" | "offre_envoyee" | "accepte" | "expire" | "refuse";
 
 export const ETAPES_FINALES: readonly Etape[] = ["expire", "refuse"];
 
@@ -48,6 +48,8 @@ export interface LigneParrainage {
   offre_id: string | null;
   invite_at: string | null;
   relance_at: string | null;
+  /** 1131 : quand l'offre a été demandée (offre à faire à la main) ou envoyée. */
+  offre_at?: string | null;
   recrue_id?: string | null;
   /** L'email de l'ami s'il a été donné avec le lien (Upwork + email). */
   email?: string | null;
@@ -119,6 +121,8 @@ export interface PortParrainage {
   etatOffre(offre: string): Promise<string | null>;
   /** L'ami est devenu posteur (contrat relié à un profil) : le parrainage est relié (parrainage_relier). */
   rattacher(ligne: LigneParrainage): Promise<boolean>;
+  /** 1131 : un contrat Vik existe pour ce freelancer (l'offre faite à la main a été acceptée). */
+  contratAmi(ligne: LigneParrainage): Promise<boolean>;
   maj(ligne: LigneParrainage, patch: Patch): Promise<void>;
 }
 
@@ -300,6 +304,14 @@ export async function passageParrainage(port: PortParrainage, lignes: LigneParra
         }
         const tarif = await port.tarif(l.pays);
         if (!tarif) return void await noter(l, { erreur: `tarif de la zone inconnu pour ${l.pays}` }, "sans_tarif");
+        if (!r.offre_auto) {
+          // 1131 : offre à faire à la main par le HM (offre directe sur upwork.com, aucune annonce nécessaire).
+          const offre = offreStandard({ pays: l.pays, nomPays: c.nomPays(l.pays), tarif, maintenant: c.maintenant, titreAnnonce: null });
+          offresSemaine.set(l.pays, (offresSemaine.get(l.pays) ?? 0) + 1);
+          bilan.offres++;
+          return void await noter(l, { etape: "offre_a_faire", tarif, cohorte_lundi: offre.debut, offre_at: iso, erreur: null }, "offre_a_faire",
+            `${offre.titre} : ${offre.jalons.map((j) => `${j.description} ${j.montant} $`).join(", ")}, début ${offre.debut}`);
+        }
         // L'offre part sur l'annonce de l'invitation (sinon celle du pays), avec son titre.
         const annonce = await port.annonce(l.pays);
         const job = l.job_id ?? annonce?.job_id ?? null;
@@ -316,6 +328,13 @@ export async function passageParrainage(port: PortParrainage, lignes: LigneParra
         bilan.offres++;
         await noter(l, { etape: "offre_envoyee", offre_id: env.valeur, tarif, cohorte_lundi: offre.debut, offre_at: iso, erreur: null }, "offre",
           `${offre.jalons.map((j) => `${j.description} ${j.montant} $`).join(", ")}, début ${offre.debut}`);
+        return;
+      }
+      case "offre_a_faire": {
+        if (c.simulation) return;
+        if (await port.contratAmi(l)) return void await noter(l, { etape: "accepte", accepte_at: iso, erreur: null }, "offre_acceptee");
+        const depuis = l.offre_at ? (c.maintenant.getTime() - Date.parse(l.offre_at)) / 86_400_000 : 0;
+        if (depuis >= r.relance_jours + r.expire_jours) return void await noter(l, { etape: "expire", raison: "sans_reponse", fin_at: iso }, "expire");
         return;
       }
       case "offre_envoyee": {

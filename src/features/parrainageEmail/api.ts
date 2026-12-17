@@ -5,6 +5,8 @@ import type { LignePaysParrainage } from "./PaysParrainage";
 
 export interface MonParrainage {
   actif: boolean;
+  /** 1131 : le bonus du parrain (réglage bonus.parrainage_montant) ; absent avant la migration. */
+  bonus?: number;
   ce_mois: number;
   pays: { code: string; ouvert: boolean }[];
   filleuls: (Omit<Filleul, "statut"> & { statut: StatutFilleul })[];

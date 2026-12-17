@@ -333,7 +333,7 @@ const ko: Record<string, string> = {
   "posts.texteSlide": "사진에 넣을 텍스트",
   "posts.title": "포스트",
   "recreationPosteur.texte": "내 계정 @{{ancien}}이(가) {{le}}에 @{{nouveau}}(으)로 바뀌었어요. TikTok에서 @{{nouveau}}을(를) 만들고 일요일 자정 전에 워밍업을 시작하세요: 포스트는 {{lundi}}에 다시 시작돼요.",
-  "referral.dashCorps": "크리에이터가 될 사람을 추천하세요. 그 사람이 첫 주 포스팅을 마치면 $5를 받아요. 10명 = $50.",
+  "referral.dashCorps": "크리에이터가 될 사람을 추천하세요. 그 사람이 첫 주 포스팅을 마치면 ${{montant}}를 받아요. 10명 = ${{total}}.",
   "referral.dashLien": "추천 열기 →",
   "referral.dashTitre": "크리에이터 추천",
   "retour.aideComparer": "두 개를 슬라이드별로 넘겨 보세요. 피드백은 다음 페이지에 있어요.",

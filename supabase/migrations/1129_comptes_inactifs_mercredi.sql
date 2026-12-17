@@ -200,7 +200,7 @@ begin
                       where k3.regle = k.regle and k3.exclu is null and k3.premier_jour is not null group by 1) k3),
                  'cohorte_lundi', (select jsonb_object_agg(d, n) from (
                      select coalesce(k4.cohorte_lundi::text, 'aucun') d, count(*) n from ci_cand k4
-                      where k4.regle = k.regle and k4.exclu is null group by 1) k4))
+                      where k4.regle = k.regle and k4.exclu is null group by 1) k4)) as x
           from ci_cand k where k.regle is not null and k.exclu is null group by k.regle) r),
     'exclus', (select jsonb_object_agg(exclu, n) from (select exclu, count(*) n from ci_cand where exclu is not null group by 1) e),
     -- créneaux du dernier plan (tirage fini sans erreur) pour le lendemain, sur ces comptes

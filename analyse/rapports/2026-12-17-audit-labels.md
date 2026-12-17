@@ -224,7 +224,7 @@
    - **a. Tout de suite, sans toucher aux comptes qui ont un public :**
      - Passer les 27 comptes yellow qui n'ont encore aucun post mûr (créés depuis le 10/11) sur alpha_male ou psycho_alpha_male, selon la langue, par `compte_deplacer` (journal, annulable). psycho_alpha_male prend ceux des langues où alpha_male a le moins de stock.
      - Donner aussi le label alpha_male aux 10 contenus yellow qui ont fait 10 k dans les 7 derniers jours (liste au complément), cette semaine, tant qu'ils sont frais.
-     - Sources (corrigé l'après-midi, voir le complément) : garder king.sokas et aesthetico7647 ; mettre en pause masonmffvbf, celonstudio et stonemag.co ; ascendmotionx après le verdict de ses 13 contenus en test. rockyjune00, rockyjune11, supermaxing, klevr.mind, rileyscsinspo et _thecharismacode n'importent plus rien (dernier import entre le 19/08 et le 11/11) : rien à faire.
+     - Sources (corrigé le soir, voir le complément du soir § 3) : king.sokas, stonemag.co et aesthetico7647 passent sur alpha_male ; pause pour masonmffvbf, celonstudio et ascendmotionx. rockyjune00, rockyjune11, supermaxing, klevr.mind, rileyscsinspo et _thecharismacode n'importent plus rien (dernier import entre le 19/08 et le 11/11) : rien à faire.
    - **b. Le 22/12, lire l'A/B weird_alpha (P78).** S'il gagne :
      - ajouter alpha_male à la moitié des comptes yellow qui postent (environ 20, tirés au sort par langue et classement, comme P78) ;
      - relire deux semaines plus tard.
@@ -307,10 +307,8 @@ Question : les sources yellow, y a-t-il du bon à garder ? C'est quand même du 
   - Leur dernier 10 k date du 28/10 au 26/11. Selon la source, chacun a été posté en moyenne 13 à 27 fois, dans 10 à 17 langues.
   - Depuis le 24/11 : 1 post à 10 k sur 140 reposts. Les garder en rotation ne sert à rien.
 - **Les nouveaux posts des sources ne valent presque rien.**
-  - Depuis le 30/11, 320 imports de sources yellow ont été refusés :
-    - 194 hors sujet pour Sophia (pertinence sous 50) ;
-    - 93 dans le sujet, mais trop faibles chez la source (1 000 à 2 000 vues, ELO sous le seuil de 63) ;
-    - 33 qui ne sont pas des slideshows (moins de 3 slides).
+  - Depuis le 30/11, 320 imports de sources yellow ont été refusés.
+  - **Corrigé le soir** : le partage « 194 hors sujet, 93 trop faibles, 33 pas des slideshows » était faux, la pertinence ne refuse pas seule. Le bon décompte est au complément du soir, § 1.
   - Une source donne son meilleur au premier lot, quand on importe ses posts les plus vus :
     - king.sokas : 52 000 vues en moyenne chez la source au premier lot (8 gagnants sur 21 postés), 9 000 au deuxième (1 sur 33), 2 000 au troisième (92 refusés sur 92) ;
     - stonemag.co : 133 000 au premier lot, 6 600 depuis novembre (5 refusés sur 5).
@@ -324,13 +322,125 @@ Question : les sources yellow, y a-t-il du bon à garder ? C'est quand même du 
   | ascendmotionx | 0 (0 sur 43 posts) | 13 contenus encore en test | attendre leur verdict, puis pause s'il n'y a rien |
   | masonmffvbf | 0 (0 sur 36 posts) | 43 refusés sur 48 | pause |
   | celonstudio | 0 (3 usés) | 71 refusés sur 100 | pause |
-  | stonemag.co | 0 (12 usés) | 5 refusés sur 5 depuis novembre | pause |
+  | stonemag.co | 0 (12 usés) | 5 refusés sur 5 depuis novembre | garder (corrigé le soir : son contenu fait 27,8 % quand il a 40 k vues chez la source) |
   | rockyjune00, rockyjune11, supermaxing, klevr.mind, rileyscsinspo, _thecharismacode | 0 (58 usés) | plus aucun import depuis le 19/08 à 11/11 selon la source | rien à faire |
 
 - **Le vrai gaspillage, c'est de resservir les vieux gagnants** (P122, nouvelle).
   - Sur toute la flotte, du 24/11 au 14/12 : 1 208 reposts d'imports dont le dernier 10 k date de plus de 14 jours, à 3,9 % de 10 k, contre 10,9 % pour un test d'import.
   - Dans yellow, c'est faute de mieux : il n'a plus d'import à tester (0,1 jour de tests en stock). Le transfert vers alpha_male règle cela pour ses comptes.
   - Proposition (moteur, à chiffrer à blanc avec P82 et P118) : dans la valeur, compter l'âge du dernier 10 k, et préférer un test d'import ou un gagnant frais à un gagnant dont le dernier 10 k a plus de 14 jours.
+
+## Complément du soir : refus d'import revus, alpha_male_film, fusion des 3 labels
+
+### 1. Les refus d'import des sources yellow, revus de près
+
+- **Ce que fait la note d'import** (`import_contenu.ts`, réglages `scoring`) :
+  - note = (0,5 × 50 + base) ÷ 1,5, refus sous 63 ;
+  - base = 45 % de piste de la source + 55 % × (70 % de vues chez la source + 30 % de pertinence Sophia) ;
+  - au-delà de 40 000 vues chez la source, l'import est forcé ;
+  - la pertinence ne refuse donc jamais seule. Recalculée avec cette formule, la note retombe au centième près sur celle en base.
+- **Les 320 refus depuis le 30/11, recomptés :**
+  - 33 ne sont pas des slideshows (1 ou 2 images) ;
+  - 127 ont trop peu de vues chez la source : même avec une pertinence de 100, ils restaient sous 63 ;
+  - 160 ont basculé à cause de la pertinence, dont 146 notés avant le changement d'angle du 7/12 (ci-dessous).
+- **king.sokas, lot par lot** (les lots vont des posts les plus vus aux moins vus) :
+
+  | Lot | Posts | Gardés | Vues chez la source (médiane) | Âge du post à l'import | Refus : pas un slideshow | Refus : trop peu de vues | Refus : pertinence |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | 24/11 | 30 | 23 | 39 600 | 49 jours | 1 | 0 | 6 |
+  | 4/12 | 100 | 42 | 7 700 | 79 jours | 3 | 0 | 55 (pertinence moyenne 24) |
+  | 7/12, 5 h 50 | 92 | 0 | 1 500 | 87 jours | 18 | 55 | 19 (3 500 vues en médiane) |
+
+  - Le lot du 7/12 n'est pas « trop frais » : ce sont de vieux posts qui n'ont pas pris chez la source. Ses refus sont presque tous justes (73 sur 92 pour les vues ou le format).
+- **La pertinence était mal réglée avant le 7/12 vers 16 h.**
+  - Jusque-là, le juge ne lisait pas l'angle du label (commit b4bb5cf4d du 7/12). Sur les imports des sources alpha du 23/11 au 7/12, il notait en moyenne 36, avec 72 % des contenus sous 50 et 57 % gardés (669 contenus).
+  - Depuis : 79 de moyenne, 11 % sous 50 et 79 % gardés (434 contenus).
+  - Les lots de king.sokas du 4/12 et du 7/12 ont été jugés avant le changement.
+- **Dans les labels alpha, la pertinence ne prédit pas les vues, c'est même l'inverse** (imports gardés, posts du 1/10 à J-3) :
+
+  | Pertinence | Contenus | Posts | Posts à 10 k | Dont source à 20 k vues et plus |
+  | --- | --- | --- | --- | --- |
+  | moins de 30 | 296 | 1 817 | 16,4 % | 17,6 % |
+  | 30 à 49 | 355 | 1 704 | 11,0 % | 13,5 % |
+  | 50 à 69 | 198 | 1 057 | 10,4 % | 10,3 % |
+  | 70 et plus | 593 | 2 753 | 8,3 % | 10,9 % |
+
+  - Elle sert à juger si Sophia se place bien dans le post, ce qui compte pour la conversion. On ne peut pas mesurer ici l'effet sur les essais ; sur les vues, elle ne sert à rien dans ces labels.
+- **Ce qu'on peut reprendre :**
+  - Refusés avant le 7/12 qui passeraient avec la pertinence moyenne d'aujourd'hui (79) : 153 dans les sources yellow et 96 dans les sources alpha_male.
+  - Mais ce sont les vues chez la source qui font le résultat :
+
+    | Source | Moins de 10 k vues chez la source | 10 à 40 k | 40 k et plus |
+    | --- | --- | --- | --- |
+    | king.sokas | 0 sur 33 tests | 6,5 % (3 gagnants sur 21 contenus) | 18,9 % (6 sur 14) |
+    | millyjhino | 3,2 % (7 sur 113) | 7,1 % (20 sur 124) | 20,2 % (19 sur 78) |
+    | stonemag.co | 6,7 % (1 sur 7) | 12,5 % (1 sur 6) | 27,8 % (10 sur 12) |
+
+  - Ne valent la peine que les refusés d'au moins 10 k vues chez la source, venant de sources fortes, à 14 % de posts à 10 k ou plus chez nous depuis le 1/10 (fremrag 29,5 %, daily.geez 24,6 %, stonemag.co 16,4 %, millyjhino 16,3 %, king.sokas 14,3 %) : 38 contenus (king.sokas 19, daily.geez 11, fremrag 4, millyjhino 3, stonemag.co 1). On peut en attendre environ 7 % de 10 k en test, et à peu près un gagnant sur sept.
+  - daily.geez ne tient qu'à un contenu (1 gagnant sur 9) : ses 11 sont un pari.
+  - Restent dehors, sous 14 % chez nous : jco.mindset 6 (8,1 %), trusttheprocces1 5 (1,8 %), aesthetico7647 4 (6,4 %), masonmffvbf 3 (0 sur 36 posts), et 1 chacun pour selfsculpt_, _thecharismacode et scaling.7.
+  - celonstudio en a 62 (22 400 vues en médiane), mais son contenu fait 3,1 % chez nous (131 posts) : à laisser.
+
+### 2. alpha_male_film
+
+- **Ce que c'est** : 65 contenus de @dqnuproject, plus 1 autre. Ce sont des maximes de motivation en 5 slides (« Charisma isn't about being the loudest person in the room… »), postées de fin juillet au 18/10.
+- **Résultats** : 15 posts à 10 k sur 738 mesurés (2,0 %), médiane autour de 1 000 vues.
+
+  | Mois | Posts | Posts à 10 k | Tests (3 premiers posts) |
+  | --- | --- | --- | --- |
+  | août | 234 | 3,8 % | 5,3 % |
+  | septembre | 297 | 0,7 % | 2,6 % |
+  | octobre | 205 | 2,0 % | 0 % |
+
+- **Les meilleurs** : 13 contenus ont fait un 10 k, dont 2 seulement deux fois. Les 5 qui ont dépassé 19 000 vues :
+
+  | Contenu | Accroche | Meilleur post | Posts à 10 k | Langues | Dernier 10 k |
+  | --- | --- | --- | --- | --- | --- |
+  | 2003a9ac (rejeté depuis) | A great social life isn't built through luck… | 54 800 | 2 | 7 | 15/10 |
+  | 4e7e58ad | People don't remember the loudest person in the room… | 44 100 | 1 | 14 | 10/08 |
+  | 7f2ef08d | Charisma isn't about being the loudest person in the room… | 28 500 | 1 | 8 | 07/08 |
+  | bd9f1859 | (sans titre) | 22 100 | 1 | 12 | 28/08 |
+  | 801701a9 | Most hobbies entertain you. These hobbies make you smarter… | 19 000 | 1 | 11 | 14/10 |
+
+- **Pas de retour après repos.**
+  - Il reste des langues à ces contenus (8 en moyenne sur 27), mais leur dernier 10 k date de 2 à 4 mois.
+  - Sur toute la flotte, un vieux gagnant (dernier 10 k à plus de 30 jours) reposté après 30 jours de pause fait 6,2 % de 10 k dans une langue neuve (65 posts), contre 7,0 % sans pause (685 posts).
+- **Et ça ne colle pas à la ligne d'alpha_male**, qui exclut les « maximes de motivation » (`labels.attendu`).
+- **Verdict** : rien d'important à garder. Au plus les 5 meilleurs, pour un tour de tests dans des langues neuves, avec environ 5 à 6 % de 10 k à en attendre.
+
+### 3. Fusionner les 3 labels en ne gardant que le meilleur de yellow et de film
+
+D'accord sur le fond. Concrètement (Max décide ; moteur, ops) :
+
+- **Comptes** :
+  - Les 67 comptes actifs de yellow le quittent.
+  - Les quelque 40 qui postent vont sur alpha_male.
+  - Les 27 sans post mûr vont sur psycho_alpha_male (23 jours de tests en stock, indice × 3,1), ou sur alpha_male dans les langues où psycho_alpha_male est déjà servi.
+  - Film n'a plus de compte.
+- **Contenus portés sur alpha_male** :
+  - yellow : les 10 gagnants frais, plus les 18 contenus encore en test de king.sokas (15) et scaling.7 (3) ;
+  - les 38 refusés à reprendre (§ 1), après une nouvelle note avec la pertinence d'aujourd'hui ;
+  - film : rien, ou ses 5 meilleurs.
+- **Ce qui reste derrière** (en base, plus servi) : les 80 gagnants usés de yellow, ses non-gagnants jugés, les tests de celonstudio et d'ascendmotionx (0 sur 43), et les 61 autres contenus de film.
+- **Sources** :
+  - king.sokas, stonemag.co et aesthetico7647 passent sur alpha_male ; aesthetico7647 en sursis (6,4 % chez nous depuis le 1/10, mais 2 gagnants frais) : pause si son prochain lot ne donne rien ;
+  - pause pour masonmffvbf, celonstudio et ascendmotionx ;
+  - les 6 anciennes ne font plus rien.
+- **Podz** : arrêter le podz yellow (pod 4), qui ne livre plus depuis le 9/12. Le podz alpha_male (pod 9) continue.
+- **Puis** fermer yellow (`labels_fermes_app`) ; film l'est déjà.
+- **Outil** :
+  - `label_fusionner` (1075) ne convient pas : il refuse un label qui a un podz (alpha_male a le pod 9, yellow le pod 4), et il déplace tout le stock.
+  - `podz_fusionner` déplace tout, lui aussi.
+  - Il faut une variante partielle : déplacer les comptes (`compte_deplacer`, journalisé et annulable), ajouter alpha_male à une liste de contenus avec leurs familles BLEO, rebrancher les sources choisies, puis fermer. À faire tourner à blanc d'abord.
+- **Condition sur le stock** :
+  - alpha_male fusionné, ce serait environ 145 comptes, sur 28 imports à tester (1,7 jour).
+  - Le départ des 27 jeunes comptes vers psycho_alpha_male et la pertinence corrigée (79 % d'imports gardés contre 57 %) doivent suffire, à vérifier.
+  - Comment on saura : imports gardés par semaine d'alpha_male (au moins 100, P111), r14 et part de 10 k dans la tenue.
+- **Gain attendu** :
+  - les comptes yellow postent environ 84 posts par jour à 3,6 % de 10 k ;
+  - au niveau d'alpha_male (8,6 à 9,4 %), cela fait +29 à +34 posts à 10 k par semaine ;
+  - plus si une partie va sur psycho_alpha_male.
+- **L'A/B weird_alpha du 22/12 (P78)** n'est plus un préalable pour yellow : alpha_male est devant dans 16 langues sur 18. Il reste utile pour weird_alpha.
 
 ## Suivi des pistes précédentes
 

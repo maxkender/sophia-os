@@ -165,7 +165,7 @@ select case when rang_langue = 1 then 'langue neuve' else 'langue deja postee' e
 from q where dernier_10k is not null
 group by 1, 2 order by 1, 2;
 
--- (9) Complément : motifs de refus des imports yellow depuis le 30/11.
+-- (9) [FAUX, voir (10) : la pertinence ne refuse pas seule] Complément : motifs de refus des imports yellow depuis le 30/11.
 with y as (select id from labels where nom = 'alpha_male_yellow')
 select cr.handle_tiktok,
        case when coalesce(ct.pertinence_raison, '') ilike '%slide% seulement%' or coalesce(ct.import_erreur, '') ilike '%slide%'
@@ -178,3 +178,81 @@ join comptes_reference cr on cr.id = ct.compte_reference_id
 join compte_reference_labels x on x.compte_reference_id = cr.id and x.label_id in (select id from y)
 where ct.created_at >= '2026-11-30' and ct.statut::text = 'rejete'
 group by 1, 2 order by 1, 3 desc;
+
+-- (10) Complément du soir : refus d'import des sources yellow depuis le 30/11, recomptés avec la note
+--      (import_contenu.ts, réglages scoring : seuil 63, piste 45 %, vues 70 %, pertinence 30 %, prior 50).
+--      « trop peu de vues » = sous 63 même avec une pertinence de 100.
+--      Lots du 30/11 au 10/12 additionnés : 320 refus = 33 pas des slideshows + 127 trop peu de vues + 160 pertinence
+--      (146 notés avant l'angle du 7/12 16 h 01, d'après contenu_pertinences.created_at).
+--      Remplace le partage de la requête (9), qui classait « hors sujet » toute pertinence sous 50 : c'était faux.
+with y as (select id from labels where nom = 'alpha_male_yellow'),
+c as (
+  select cr.handle_tiktok, ct.created_at::date lot, ct.statut::text statut, ct.vues_source,
+         coalesce(ct.pertinence_score, 0)::numeric p, ct.import_etape, coalesce(ct.import_erreur, '') err,
+         (ct.import_elo_rapport ->> 'elo')::numeric elo,
+         (ct.import_elo_rapport -> 'lignes' -> 0 ->> 'pisteSource')::numeric piste,
+         ((ln(1 + coalesce(ct.vues_source, 0)) ^ 1.3) / (ln(80001) ^ 1.3) * 100)::numeric vs,
+         to_timestamp(floor((substring(ct.source_url from '/(?:video|photo)/([0-9]{15,})'))::numeric / 4294967296)) poste_le,
+         ct.created_at
+  from contenus ct
+  join comptes_reference cr on cr.id = ct.compte_reference_id
+  join compte_reference_labels x on x.compte_reference_id = cr.id and x.label_id in (select id from y)
+  where ct.created_at >= '2026-11-20'),
+d as (select *, (25 + case when piste is null then 30 + 0.7 * vs else 0.45 * piste + 0.55 * (30 + 0.7 * vs) end) / 1.5 elo_si_pert_100 from c)
+select handle_tiktok, lot, count(*) n, count(*) filter (where statut = 'valide') gardes,
+       count(*) filter (where import_etape = 'trop_court' or err ilike '%slide%') pas_un_slideshow,
+       count(*) filter (where statut = 'rejete' and not (import_etape = 'trop_court' or err ilike '%slide%') and elo_si_pert_100 < 63) trop_peu_de_vues,
+       count(*) filter (where statut = 'rejete' and not (import_etape = 'trop_court' or err ilike '%slide%') and elo_si_pert_100 >= 63) pertinence,
+       percentile_cont(0.5) within group (order by vues_source)::int vues_med,
+       round(percentile_cont(0.5) within group (order by extract(epoch from created_at - poste_le) / 86400)::numeric) age_med_jours
+from d group by 1, 2 order by 2, 1;
+
+-- (11) Complément du soir : pertinence et vues dans les labels alpha (imports gardés, posts du 1/10 à J-3).
+with base as (
+  select ct.id, coalesce(ct.pertinence_score, 0) p, ct.vues_source, pa.vues
+  from contenus ct
+  join contenu_labels xl on xl.contenu_id = ct.id
+  join labels l on l.id = xl.label_id and l.nom in ('alpha_male', 'alpha_male_yellow', 'alpha_male_film')
+  join passages pa on pa.contenu_id = ct.id
+  where ct.source_url is not null and ct.statut::text = 'valide'
+    and pa.statut::text = 'publie' and pa.vues is not null and not coalesce(pa.est_rappel, false)
+    and pa.publie_at >= '2026-10-01' and pa.publie_at < now() - interval '3 days')
+select case when p < 30 then '1 moins de 30' when p < 50 then '2 30-49' when p < 70 then '3 50-69' else '4 70 et +' end pertinence,
+       count(distinct id) contenus, count(*) posts, round(100 * avg((vues >= 10000)::int), 1) pct10k,
+       round(100 * avg((vues >= 10000)::int) filter (where vues_source >= 20000), 1) pct10k_source_20k_plus
+from base group by 1 order by 1;
+
+-- (12) Complément du soir : refusés avant le 7/12 (avant l'angle) qui passeraient à la pertinence
+--      moyenne d'aujourd'hui (79), par source, avec la part d'au moins 10 k vues chez la source.
+with al as (select id, nom from labels where nom in ('alpha_male', 'alpha_male_yellow')),
+c as (
+  select distinct on (ct.id) ct.id, al.nom label, cr.handle_tiktok, ct.vues_source,
+         (ct.import_elo_rapport -> 'lignes' -> 0 ->> 'pisteSource')::numeric piste,
+         ((ln(1 + coalesce(ct.vues_source, 0)) ^ 1.3) / (ln(80001) ^ 1.3) * 100)::numeric vs
+  from contenus ct
+  join comptes_reference cr on cr.id = ct.compte_reference_id
+  join compte_reference_labels x on x.compte_reference_id = cr.id
+  join al on al.id = x.label_id
+  where ct.statut::text = 'rejete' and ct.created_at < '2026-12-07 16:01+00' and ct.source_url is not null
+    and (ct.import_elo_rapport ->> 'elo') is not null
+    and coalesce(ct.import_etape, '') <> 'trop_court' and coalesce(ct.import_erreur, '') not ilike '%slide%'),
+d as (select *, (25 + case when piste is null then 0.3 * 79 + 0.7 * vs else 0.45 * piste + 0.55 * (0.3 * 79 + 0.7 * vs) end) / 1.5 elo_p79 from c)
+select label, handle_tiktok, count(*) recuperables,
+       count(*) filter (where vues_source >= 10000) vues_10k_plus,
+       percentile_cont(0.5) within group (order by vues_source)::int vues_med
+from d where elo_p79 >= 63 group by 1, 2 order by 1, 3 desc;
+
+-- (13) Complément du soir : force des sources chez nous (posts du 1/10 à J-3, sans rappels).
+--      « Source forte » = 14 % de posts à 10 k ou plus. Regarder aussi contenus_gagnants : daily.geez tient à un contenu.
+with src as (select id, handle_tiktok from comptes_reference where handle_tiktok in
+  ('millyjhino','daily.geez','selfsculpt_','fremrag','jco.mindset','trusttheprocces1','sztukaatrakcji',
+   'king.sokas','celonstudio','masonmffvbf','stonemag.co','aesthetico7647','_thecharismacode','klevr.mind','scaling.7'))
+select s.handle_tiktok, count(distinct ct.id) contenus, count(*) posts,
+       round(100 * avg((pa.vues >= 10000)::int), 1) pct10k,
+       count(distinct ct.id) filter (where pa.vues >= 10000) contenus_gagnants
+from src s
+join contenus ct on ct.compte_reference_id = s.id
+join passages pa on pa.contenu_id = ct.id
+where pa.statut::text = 'publie' and pa.vues is not null and not coalesce(pa.est_rappel, false)
+  and pa.publie_at >= '2026-10-01' and pa.publie_at < now() - interval '3 days'
+group by 1 order by 4 desc;

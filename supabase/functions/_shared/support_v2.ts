@@ -30,6 +30,7 @@ import {
   interlocuteurProbable,
   masquerSensible,
   rattacherConversation,
+  sansSignature,
   similarite,
   typeMessage,
 } from "./support_v2_regles.ts";
@@ -779,7 +780,11 @@ export async function repondreV2(db: Db, m: MessageV2, deps: DepsOn = {}): Promi
       canal: m.canal, public: m.slack?.public ?? false, poster: m.poster, conversation: conv.conversation, e164: m.e164 ?? null,
       actions: deps.actions, actionsPermises: permises, generer: deps.generer, repondreCaptureSeule: m.canal === "whatsapp" || m.canal === "slack",
     });
-    const { resultat: r, issue } = await agirV2(pensee, { poster: m.poster, demande, executer: deps.executer, simulation: false, generer: deps.generer });
+    const { resultat: r0, issue } = await agirV2(pensee, { poster: m.poster, demande, executer: deps.executer, simulation: false, generer: deps.generer });
+    // 17/12 (audit) : une réponse vide (rien que la signature) ne part jamais : passation à Max.
+    const r: ResultatV2 = r0.envoyer && !sansSignature(r0.reponse ?? "")
+      ? { ...r0, action: null, reponse: textePassation(r0.langue), niveau: "max" as const, escalade: true, raisons: [...r0.raisons, "réponse vide"] }
+      : r0;
     const texte = r.envoyer && r.reponse ? signer(r.reponse, r.langue) : null;
     const envoi = texte ? await envoyer(db, m, r, texte, demande, deps) : r.attendre ? "rien (on attend la question)" : "rien";
     const maintenant = new Date().toISOString();

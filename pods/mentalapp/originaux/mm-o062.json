@@ -19,7 +19,8 @@
   "hr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "cs": "dopaminové dávky, od skutečných po levné #dopamin #mentalmaxxing #tierlist #seberozvoj",
   "lt": "dopamino dozės, nuo tikrų iki pigių #dopaminas #mentalmaxxing #tierlist #savitobulejimas",
-  "fi": "dopamiiniannokset, aidoista halpoihin #dopamiini #mentalmaxxing #tierlist #itsensakehittaminen"
+  "fi": "dopamiiniannokset, aidoista halpoihin #dopamiini #mentalmaxxing #tierlist #itsensakehittaminen",
+  "el": "δόσεις ντοπαμίνης, από αληθινές σε φτηνές #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση"
  },
  "couverture": {
   "image": {
@@ -46,7 +47,8 @@
    "hr": "tier lista:",
    "cs": "tier list:",
    "lt": "tier list:",
-   "fi": "tier list:"
+   "fi": "tier list:",
+   "el": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -63,7 +65,8 @@
    "hr": "Dopamin",
    "cs": "Dopaminové",
    "lt": "Dopamino",
-   "fi": "Dopamiini-"
+   "fi": "Dopamiini-",
+   "el": "Δόσεις"
   },
   "bas": {
    "en": "hits",
@@ -80,7 +83,8 @@
    "hr": "udari",
    "cs": "dávky",
    "lt": "dozės",
-   "fi": "annokset"
+   "fi": "annokset",
+   "el": "ντοπαμίνης"
   },
   "par_langue": {
    "ro": {
@@ -154,6 +158,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "el": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -172,7 +188,8 @@
   "hr": "dokaži da griješim",
   "cs": "dokaž, že nemám pravdu",
   "lt": "įrodyk, kad klystu",
-  "fi": "todista, että olen väärässä"
+  "fi": "todista, että olen väärässä",
+  "el": "απόδειξέ μου ότι κάνω λάθος"
  },
  "pied": {
   "en": "which one is your daily hit?",
@@ -189,7 +206,8 @@
   "hr": "koji je tvoj dnevni udar?",
   "cs": "která je tvoje denní dávka?",
   "lt": "kokia tavo kasdienė dozė?",
-  "fi": "mikä on sinun päivittäinen annoksesi?"
+  "fi": "mikä on sinun päivittäinen annoksesi?",
+  "el": "ποια είναι η καθημερινή σου δόση;"
  },
  "rangs": [
   {
@@ -211,7 +229,8 @@
     "hr": "zarađeno, traje",
     "cs": "zasloužené, vydrží",
     "lt": "užsitarnauta, ilgam",
-    "fi": "ansaittu, kestää"
+    "fi": "ansaittu, kestää",
+    "el": "κερδισμένο, κρατάει"
    },
    "cases": [
     {
@@ -240,7 +259,8 @@
       "hr": "težak|trening",
       "cs": "tvrdý|trénink",
       "lt": "sunki|treniruotė",
-      "fi": "kova|treeni"
+      "fi": "kova|treeni",
+      "el": "σκληρή|προπόνηση"
      }
     },
     {
@@ -266,7 +286,8 @@
       "hr": "ostvaren|cilj",
       "cs": "splněný|cíl",
       "lt": "pasiektas|tikslas",
-      "fi": "saavutettu|tavoite"
+      "fi": "saavutettu|tavoite",
+      "el": "στόχος|που πέτυχες"
      }
     },
     {
@@ -292,7 +313,8 @@
       "hr": "učenje|vještine",
       "cs": "učit se|dovednost",
       "lt": "mokytis|įgūdžio",
-      "fi": "taidon|opettelu"
+      "fi": "taidon|opettelu",
+      "el": "να μαθαίνεις|μια δεξιότητα"
      }
     }
    ]
@@ -316,7 +338,8 @@
     "hr": "jako",
     "cs": "silné",
     "lt": "stipru",
-    "fi": "vahva"
+    "fi": "vahva",
+    "el": "δυνατό"
    },
    "cases": [
     {
@@ -342,7 +365,8 @@
       "hr": "sunce",
       "cs": "sluneční|světlo",
       "lt": "saulės|šviesa",
-      "fi": "aurinko"
+      "fi": "aurinko",
+      "el": "ηλιακό|φως"
      }
     },
     {
@@ -368,7 +392,8 @@
       "hr": "duga šetnja",
       "cs": "dlouhá|procházka",
       "lt": "ilgas|pasivaikščiojimas",
-      "fi": "pitkä|kävely"
+      "fi": "pitkä|kävely",
+      "el": "μεγάλη|βόλτα"
      }
     },
     {
@@ -394,7 +419,8 @@
       "hr": "meditacija",
       "cs": "meditace",
       "lt": "meditacija",
-      "fi": "meditaatio"
+      "fi": "meditaatio",
+      "el": "διαλογισμός"
      }
     },
     {
@@ -420,7 +446,8 @@
       "hr": "dobra knjiga",
       "cs": "dobrá kniha",
       "lt": "gera knyga",
-      "fi": "hyvä kirja"
+      "fi": "hyvä kirja",
+      "el": "καλό βιβλίο"
      }
     }
    ]
@@ -444,7 +471,8 @@
     "hr": "solidno",
     "cs": "solidní",
     "lt": "solidu",
-    "fi": "hyvä"
+    "fi": "hyvä",
+    "el": "σταθερό"
    },
    "cases": [
     {
@@ -470,7 +498,8 @@
       "hr": "glazba",
       "cs": "hudba",
       "lt": "muzika",
-      "fi": "musiikki"
+      "fi": "musiikki",
+      "el": "μουσική"
      }
     },
     {
@@ -496,7 +525,8 @@
       "hr": "dobar|doručak",
       "cs": "dobrá|snídaně",
       "lt": "geri|pusryčiai",
-      "fi": "hyvä|aamiainen"
+      "fi": "hyvä|aamiainen",
+      "el": "καλό|πρωινό"
      }
     },
     {
@@ -522,7 +552,8 @@
       "hr": "šah",
       "cs": "šachy",
       "lt": "šachmatai",
-      "fi": "shakki"
+      "fi": "shakki",
+      "el": "σκάκι"
      }
     },
     {
@@ -548,7 +579,8 @@
       "hr": "drijemež",
       "cs": "šlofík",
       "lt": "pogulis",
-      "fi": "päiväunet"
+      "fi": "päiväunet",
+      "el": "υπνάκος"
      }
     }
    ]
@@ -572,7 +604,8 @@
     "hr": "na posudbu",
     "cs": "vypůjčené",
     "lt": "pasiskolinta",
-    "fi": "lainattu"
+    "fi": "lainattu",
+    "el": "δανεικό"
    },
    "cases": [
     {
@@ -598,7 +631,8 @@
       "hr": "espresso",
       "cs": "espresso",
       "lt": "espresas",
-      "fi": "espresso"
+      "fi": "espresso",
+      "el": "εσπρέσο"
      }
     },
     {
@@ -624,7 +658,8 @@
       "hr": "serija",
       "cs": "seriál",
       "lt": "serialas",
-      "fi": "sarja"
+      "fi": "sarja",
+      "el": "μια σειρά"
      }
     },
     {
@@ -650,7 +685,8 @@
       "hr": "šoping",
       "cs": "nakupování",
       "lt": "apsipirkimas",
-      "fi": "shoppailu"
+      "fi": "shoppailu",
+      "el": "ψώνια"
      }
     },
     {
@@ -676,7 +712,8 @@
       "hr": "stare playliste",
       "cs": "staré|playlisty",
       "lt": "seni|grojaraščiai",
-      "fi": "vanhat|soittolistat"
+      "fi": "vanhat|soittolistat",
+      "el": "παλιές|playlist"
      }
     }
    ]
@@ -700,7 +737,8 @@
     "hr": "jeftino",
     "cs": "levné",
     "lt": "pigu",
-    "fi": "halpa"
+    "fi": "halpa",
+    "el": "φτηνό"
    },
    "cases": [
     {
@@ -726,7 +764,8 @@
       "hr": "brza hrana",
       "cs": "fast food",
       "lt": "greitas maistas",
-      "fi": "pikaruoka"
+      "fi": "pikaruoka",
+      "el": "fast food"
      }
     },
     {
@@ -752,7 +791,8 @@
       "hr": "gaming|maratoni",
       "cs": "herní|maratony",
       "lt": "žaidimų|maratonai",
-      "fi": "pelimaratonit"
+      "fi": "pelimaratonit",
+      "el": "gaming|μαραθώνιοι"
      }
     },
     {
@@ -778,7 +818,8 @@
       "hr": "provjera|lajkova",
       "cs": "kontrola|lajků",
       "lt": "patiktukų|tikrinimas",
-      "fi": "tykkäysten|tarkistus"
+      "fi": "tykkäysten|tarkistus",
+      "el": "τσεκάρισμα|των likes"
      }
     },
     {
@@ -804,7 +845,8 @@
       "hr": "autoplay",
       "cs": "autoplay",
       "lt": "autoplay",
-      "fi": "autoplay"
+      "fi": "autoplay",
+      "el": "autoplay"
      }
     }
    ]
@@ -829,7 +871,8 @@
    "hr": "crpi te",
    "cs": "vysává tě",
    "lt": "išsunkia",
-   "fi": "tyhjentää"
+   "fi": "tyhjentää",
+   "el": "σε στραγγίζει"
   },
   "cases": [
    {
@@ -855,7 +898,8 @@
      "hr": "beskrajni reelsi",
      "cs": "nekonečné|reels",
      "lt": "begaliniai|reels",
-     "fi": "loputtomat|reelsit"
+     "fi": "loputtomat|reelsit",
+     "el": "ατελείωτα|reels"
     }
    },
    {
@@ -881,7 +925,8 @@
      "hr": "kladionice",
      "cs": "sázkové|aplikace",
      "lt": "lažybų|programėlės",
-     "fi": "vedonlyönti-|sovellukset"
+     "fi": "vedonlyönti-|sovellukset",
+     "el": "εφαρμογές|στοιχημάτων"
     }
    },
    {
@@ -907,7 +952,8 @@
      "hr": "skrolanje u 3h",
      "cs": "scrollování|ve 3 ráno",
      "lt": "naršymas|3 nakties",
-     "fi": "selaus|klo 3 yöllä"
+     "fi": "selaus|klo 3 yöllä",
+     "el": "σκρολ|στις 3 π.μ."
     }
    },
    {
@@ -933,7 +979,8 @@
      "hr": "tvoj izbor|(komentar)",
      "cs": "tvoje volba|(komentář)",
      "lt": "tavo variantas|(komentaras)",
-     "fi": "sinun valintasi|(kommentoi)"
+     "fi": "sinun valintasi|(kommentoi)",
+     "el": "η επιλογή σου|(σχόλιο)"
     }
    }
   ]

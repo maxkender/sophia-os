@@ -173,6 +173,13 @@ sortie affichée.
    (Fira Sans Extra Condensed Black, SIL OFL 1.1), `hauteur` (étirement
    vertical), `usure` (encre usée, grain fixe), `interligne` 1,2 au moins pour
    les accents.
+   Faits le 16/12 : **ak-024** « know ur worth », **ak-025** « don't follow
+   crowds » (son tweet en carte), **ak-026** « living well is the best
+   revenge ».
+   Sa carte sur mur en capitales à empattements justifiées en bloc :
+   `police: "SerifGras"` (Liberation Serif Bold, SIL OFL 1.1),
+   `alignement: "justifie"`, `justifierTout: true` ; une ligne forcée trop
+   large fait baisser la taille.
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
    Un sous-titre en italique : `italique: true`.
    Son feutre épais : `epais` (contour de la même couleur) sur `libre` ; un

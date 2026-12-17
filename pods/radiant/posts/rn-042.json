@@ -1,0 +1,1451 @@
+{
+ "id": "rn-042",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+  "vues": 135200,
+  "publie_le": "2026-11-25",
+  "accroche": "healthy snacks idea"
+ },
+ "titre": {
+  "en": "healthy snack ideas",
+  "hu": "egészséges nasi ötletek",
+  "sr": "ideje za zdrave grickalice",
+  "it": "idee spuntini sani",
+  "ro": "idei de gustări sănătoase",
+  "pt-BR": "ideias de lanches saudáveis",
+  "tr": "sağlıklı atıştırmalık fikirleri"
+ },
+ "legendes": {
+  "en": "#healthysnacks #healthyfoodinspo #cleaneating #cravings",
+  "hu": "#egészségesnasi #ételinspiráció #tisztaétkezés #nassolás",
+  "sr": "#zdravegrickalice #inspiracijazahranu #čistaishrana #žudnja",
+  "it": "#spuntinisani #ispirazionecibo #mangiaresano #vogliedidolce",
+  "ro": "#gustarisanatoase #inspiratiemancare #mancatcurat #pofte",
+  "pt-BR": "#lanchessaudaveis #inspiracaodecomida #alimentacaolimpa #vontades",
+  "tr": "#sağlıklıatıştırmalık #yemekilhamı #temizbeslenme #canıçekti"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537"
+ },
+ "notes": "Remake de sa liste « healthy snacks idea » (135,2 k vues, 25/11, posts prouvés de l'OS) : une couverture en trois photos (légumes, son ventre perlé de gouttes sous son titre blanc, une salle de sport), puis six en-cas sur fond blanc : une phrase et leurs ingrédients en vignettes légendées. SANS IA : ses slides au pixel près ; la photo de son ventre remplacée par une photo de la banque de l'OS (des vagues la nuit), comme ses photos d'elle sur les couvertures des autres comptes ; ses textes effacés par retouche et réécrits en Figtree / TikTok Sans dans les 7 langues. La page Calyra à la fin.",
+ "images": {
+  "images/source/7711929202697653537/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 1
+  },
+  "images/source/7711929202697653537/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 2
+  },
+  "images/source/7711929202697653537/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 3
+  },
+  "images/source/7711929202697653537/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 4
+  },
+  "images/source/7711929202697653537/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 5
+  },
+  "images/source/7711929202697653537/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 6
+  },
+  "images/source/7711929202697653537/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "slide": 7
+  },
+  "images/banque/vagues-nuit.jpg": {
+   "source": "banque",
+   "banque": "b24ab523-0658-46a0-894a-ca1b20ea08bb"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7711929202697653537/1.jpg",
+   "zones": [
+    {
+     "id": "photo2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      640
+     ],
+     "src": "images/banque/vagues-nuit.jpg"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      0,
+      1918,
+      1,
+      1
+     ],
+     "ecrire": [
+      433,
+      855,
+      600,
+      260
+     ],
+     "align": "gauche",
+     "taille": 55,
+     "pas": 1.3,
+     "trait": 0.035
+    }
+   ],
+   "en": {
+    "couv": "healthy\nsnack\nideas"
+   },
+   "hu": {
+    "couv": "egészséges\nnasi\nötletek"
+   },
+   "sr": {
+    "couv": "ideje za\nzdrave\ngrickalice"
+   },
+   "it": {
+    "couv": "idee\nspuntini\nsani"
+   },
+   "ro": {
+    "couv": "idei de\ngustări\nsănătoase"
+   },
+   "pt-BR": {
+    "couv": "ideias de\nlanches\nsaudáveis"
+   },
+   "tr": {
+    "couv": "sağlıklı\natıştırmalık\nfikirleri"
+   }
+  },
+  {
+   "image": "images/source/7711929202697653537/2.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      157,
+      1138,
+      781,
+      146
+     ],
+     "ecrire": [
+      87,
+      1149,
+      920,
+      140
+     ],
+     "taille": 58,
+     "pas": 1.14,
+     "graisse": 700,
+     "efface": "plein",
+     "trait": 0.03
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      139,
+      1524,
+      155,
+      47
+     ],
+     "ecrire": [
+      66,
+      1526,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      423,
+      1515,
+      250,
+      56
+     ],
+     "ecrire": [
+      398,
+      1526,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      816,
+      1522,
+      123,
+      54
+     ],
+     "ecrire": [
+      727,
+      1526,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      151,
+      1809,
+      126,
+      50
+     ],
+     "ecrire": [
+      64,
+      1810,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      424,
+      1802,
+      250,
+      58
+     ],
+     "ecrire": [
+      399,
+      1810,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      766,
+      1799,
+      223,
+      90
+     ],
+     "ecrire": [
+      727,
+      1810,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    }
+   ],
+   "en": {
+    "s": "Roasted carrots on toast with\npesto and goat cheese.",
+    "e1": "carrots",
+    "e2": "red peppers",
+    "e3": "pesto",
+    "e4": "bread",
+    "e5": "goat cheese",
+    "e6": "red pepper\nflakes"
+   },
+   "hu": {
+    "s": "Sült répa pirítóson pestóval\nés kecskesajttal.",
+    "e1": "répa",
+    "e2": "pirospaprika",
+    "e3": "pesto",
+    "e4": "kenyér",
+    "e5": "kecskesajt",
+    "e6": "chili-\npehely"
+   },
+   "sr": {
+    "s": "Pečena šargarepa na tostu\nsa pestom i kozjim sirom.",
+    "e1": "šargarepa",
+    "e2": "crvena paprika",
+    "e3": "pesto",
+    "e4": "hleb",
+    "e5": "kozji sir",
+    "e6": "ljuspice\nčilija"
+   },
+   "it": {
+    "s": "Carote arrosto su pane tostato\ncon pesto e formaggio di capra.",
+    "e1": "carote",
+    "e2": "peperoni rossi",
+    "e3": "pesto",
+    "e4": "pane",
+    "e5": "formaggio\ndi capra",
+    "e6": "peperoncino\nin fiocchi"
+   },
+   "ro": {
+    "s": "Morcovi copți pe pâine prăjită\ncu pesto și brânză de capră.",
+    "e1": "morcovi",
+    "e2": "ardei roșii",
+    "e3": "pesto",
+    "e4": "pâine",
+    "e5": "brânză\nde capră",
+    "e6": "fulgi\nde chili"
+   },
+   "pt-BR": {
+    "s": "Cenoura assada na torrada\ncom pesto e queijo de cabra.",
+    "e1": "cenouras",
+    "e2": "pimentões",
+    "e3": "pesto",
+    "e4": "pão",
+    "e5": "queijo\nde cabra",
+    "e6": "pimenta\ncalabresa"
+   },
+   "tr": {
+    "s": "Pestolu ve keçi peynirli\nfırın havuçlu tost.",
+    "e1": "havuç",
+    "e2": "kırmızı biber",
+    "e3": "pesto",
+    "e4": "ekmek",
+    "e5": "keçi peyniri",
+    "e6": "pul biber"
+   }
+  },
+  {
+   "image": "images/source/7711929202697653537/3.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      93,
+      1165,
+      907,
+      79
+     ],
+     "ecrire": [
+      86,
+      1176,
+      920,
+      74
+     ],
+     "taille": 58,
+     "graisse": 700,
+     "efface": "plein",
+     "trait": 0.03
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      146,
+      1540,
+      107,
+      48
+     ],
+     "ecrire": [
+      49,
+      1547,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      488,
+      1545,
+      105,
+      43
+     ],
+     "ecrire": [
+      390,
+      1547,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      807,
+      1536,
+      155,
+      52
+     ],
+     "ecrire": [
+      734,
+      1547,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      82,
+      1816,
+      249,
+      60
+     ],
+     "ecrire": [
+      56,
+      1827,
+      300,
+      91
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      498,
+      1816,
+      89,
+      52
+     ],
+     "ecrire": [
+      392,
+      1827,
+      300,
+      91
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      793,
+      1825,
+      159,
+      51
+     ],
+     "ecrire": [
+      722,
+      1827,
+      300,
+      82
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    }
+   ],
+   "en": {
+    "s": "Tuna and corn lettuce wraps.",
+    "e1": "tuna",
+    "e2": "corn",
+    "e3": "lettuce",
+    "e4": "mayonnaise",
+    "e5": "salt",
+    "e6": "pepper"
+   },
+   "hu": {
+    "s": "Tonhalas-kukoricás salátatekercs.",
+    "e1": "tonhal",
+    "e2": "kukorica",
+    "e3": "saláta",
+    "e4": "majonéz",
+    "e5": "só",
+    "e6": "bors"
+   },
+   "sr": {
+    "s": "Tunjevina i kukuruz u listu salate.",
+    "e1": "tunjevina",
+    "e2": "kukuruz",
+    "e3": "zelena salata",
+    "e4": "majonez",
+    "e5": "so",
+    "e6": "biber"
+   },
+   "it": {
+    "s": "Involtini di lattuga con tonno e mais.",
+    "e1": "tonno",
+    "e2": "mais",
+    "e3": "lattuga",
+    "e4": "maionese",
+    "e5": "sale",
+    "e6": "pepe"
+   },
+   "ro": {
+    "s": "Rulouri de salată cu ton și porumb.",
+    "e1": "ton",
+    "e2": "porumb",
+    "e3": "salată verde",
+    "e4": "maioneză",
+    "e5": "sare",
+    "e6": "piper"
+   },
+   "pt-BR": {
+    "s": "Wraps de alface com atum e milho.",
+    "e1": "atum",
+    "e2": "milho",
+    "e3": "alface",
+    "e4": "maionese",
+    "e5": "sal",
+    "e6": "pimenta"
+   },
+   "tr": {
+    "s": "Ton balıklı ve mısırlı marul dürümü.",
+    "e1": "ton balığı",
+    "e2": "mısır",
+    "e3": "marul",
+    "e4": "mayonez",
+    "e5": "tuz",
+    "e6": "karabiber"
+   }
+  },
+  {
+   "image": "images/source/7711929202697653537/4.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      71,
+      1132,
+      954,
+      131
+     ],
+     "ecrire": [
+      88,
+      1143,
+      920,
+      140
+     ],
+     "taille": 58,
+     "pas": 1.14,
+     "graisse": 700,
+     "efface": "plein",
+     "trait": 0.03
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      66,
+      1537,
+      278,
+      58
+     ],
+     "ecrire": [
+      55,
+      1545,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      407,
+      1534,
+      281,
+      51
+     ],
+     "ecrire": [
+      397,
+      1545,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      755,
+      1534,
+      274,
+      89
+     ],
+     "ecrire": [
+      742,
+      1545,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      468,
+      1817,
+      161,
+      79
+     ],
+     "ecrire": [
+      398,
+      1828,
+      300,
+      90
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    }
+   ],
+   "en": {
+    "s": "Mini peppers filled with cream\ncheese and sesame seeds.",
+    "e1": "mini peppers",
+    "e2": "cream cheese",
+    "e3": "black sesame\nseeds",
+    "e4": "sesame\nseeds"
+   },
+   "hu": {
+    "s": "Mini paprika krémsajttal\nés szezámmaggal töltve.",
+    "e1": "mini paprika",
+    "e2": "krémsajt",
+    "e3": "fekete\nszezámmag",
+    "e4": "szezám-\nmag"
+   },
+   "sr": {
+    "s": "Mini paprike punjene krem\nsirom i susamom.",
+    "e1": "mini paprike",
+    "e2": "krem sir",
+    "e3": "crni\nsusam",
+    "e4": "susam"
+   },
+   "it": {
+    "s": "Mini peperoni ripieni di formaggio\nspalmabile e semi di sesamo.",
+    "e1": "mini peperoni",
+    "e2": "formaggio\nspalmabile",
+    "e3": "sesamo\nnero",
+    "e4": "semi di\nsesamo"
+   },
+   "ro": {
+    "s": "Ardei mini umpluți cu cremă\nde brânză și susan.",
+    "e1": "ardei mini",
+    "e2": "cremă\nde brânză",
+    "e3": "susan\nnegru",
+    "e4": "susan"
+   },
+   "pt-BR": {
+    "s": "Minipimentões recheados com cream\ncheese e gergelim.",
+    "e1": "minipimentões",
+    "e2": "cream cheese",
+    "e3": "gergelim\npreto",
+    "e4": "gergelim"
+   },
+   "tr": {
+    "s": "Krem peynir ve susamla\ndoldurulmuş mini biberler.",
+    "e1": "mini biber",
+    "e2": "krem peynir",
+    "e3": "siyah\nsusam",
+    "e4": "susam"
+   }
+  },
+  {
+   "image": "images/source/7711929202697653537/5.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      67,
+      1136,
+      954,
+      144
+     ],
+     "ecrire": [
+      84,
+      1147,
+      920,
+      140
+     ],
+     "taille": 58,
+     "pas": 1.14,
+     "graisse": 700,
+     "efface": "plein",
+     "trait": 0.03
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      135,
+      1544,
+      159,
+      54
+     ],
+     "ecrire": [
+      64,
+      1546,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      473,
+      1546,
+      155,
+      91
+     ],
+     "ecrire": [
+      400,
+      1546,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      781,
+      1535,
+      212,
+      95
+     ],
+     "ecrire": [
+      737,
+      1546,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      452,
+      1824,
+      175,
+      58
+     ],
+     "ecrire": [
+      389,
+      1835,
+      300,
+      83
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    }
+   ],
+   "en": {
+    "s": "Banana with peanut butter, dark\nchocolate and crushed peanuts.",
+    "e1": "banana",
+    "e2": "peanut\nbutter",
+    "e3": "dark\nchocolate",
+    "e4": "peanuts"
+   },
+   "hu": {
+    "s": "Banán mogyoróvajjal, étcsokival\nés tört földimogyoróval.",
+    "e1": "banán",
+    "e2": "mogyoró-\nvaj",
+    "e3": "étcsoki",
+    "e4": "földi-\nmogyoró"
+   },
+   "sr": {
+    "s": "Banana sa puterom od kikirikija,\ncrnom čokoladom i kikirikijem.",
+    "e1": "banana",
+    "e2": "puter od\nkikirikija",
+    "e3": "crna\nčokolada",
+    "e4": "kikiriki"
+   },
+   "it": {
+    "s": "Banana con burro di arachidi,\ncioccolato fondente e arachidi tritate.",
+    "e1": "banana",
+    "e2": "burro di\narachidi",
+    "e3": "cioccolato\nfondente",
+    "e4": "arachidi"
+   },
+   "ro": {
+    "s": "Banană cu unt de arahide, ciocolată\nneagră și arahide tocate.",
+    "e1": "banană",
+    "e2": "unt de\narahide",
+    "e3": "ciocolată\nneagră",
+    "e4": "arahide"
+   },
+   "pt-BR": {
+    "s": "Banana com pasta de amendoim,\nchocolate amargo e amendoim picado.",
+    "e1": "banana",
+    "e2": "pasta de\namendoim",
+    "e3": "chocolate\namargo",
+    "e4": "amendoim"
+   },
+   "tr": {
+    "s": "Fıstık ezmeli, bitter çikolatalı\nve kırık fıstıklı muz.",
+    "e1": "muz",
+    "e2": "fıstık\nezmesi",
+    "e3": "bitter\nçikolata",
+    "e4": "yer fıstığı"
+   }
+  },
+  {
+   "image": "images/source/7711929202697653537/6.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      141,
+      1139,
+      805,
+      139
+     ],
+     "ecrire": [
+      83,
+      1150,
+      920,
+      140
+     ],
+     "taille": 58,
+     "pas": 1.14,
+     "graisse": 700,
+     "efface": "plein",
+     "trait": 0.03
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      140,
+      1537,
+      125,
+      52
+     ],
+     "ecrire": [
+      52,
+      1547,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      483,
+      1536,
+      146,
+      97
+     ],
+     "ecrire": [
+      406,
+      1547,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      824,
+      1537,
+      154,
+      52
+     ],
+     "ecrire": [
+      751,
+      1547,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      327,
+      1829,
+      134,
+      61
+     ],
+     "ecrire": [
+      244,
+      1840,
+      300,
+      78
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      682,
+      1829,
+      87,
+      52
+     ],
+     "ecrire": [
+      575,
+      1840,
+      300,
+      78
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    }
+   ],
+   "en": {
+    "s": "Toast with Greek yogurt and\ncaramelized banana.",
+    "e1": "bread",
+    "e2": "Greek\nyogurt",
+    "e3": "banana",
+    "e4": "honey",
+    "e5": "salt"
+   },
+   "hu": {
+    "s": "Pirítós görög joghurttal\nés karamellizált banánnal.",
+    "e1": "kenyér",
+    "e2": "görög\njoghurt",
+    "e3": "banán",
+    "e4": "méz",
+    "e5": "só"
+   },
+   "sr": {
+    "s": "Tost sa grčkim jogurtom\ni karamelizovanom bananom.",
+    "e1": "hleb",
+    "e2": "grčki\njogurt",
+    "e3": "banana",
+    "e4": "med",
+    "e5": "so"
+   },
+   "it": {
+    "s": "Pane tostato con yogurt greco\ne banana caramellata.",
+    "e1": "pane",
+    "e2": "yogurt\ngreco",
+    "e3": "banana",
+    "e4": "miele",
+    "e5": "sale"
+   },
+   "ro": {
+    "s": "Pâine prăjită cu iaurt grecesc\nși banană caramelizată.",
+    "e1": "pâine",
+    "e2": "iaurt\ngrecesc",
+    "e3": "banană",
+    "e4": "miere",
+    "e5": "sare"
+   },
+   "pt-BR": {
+    "s": "Torrada com iogurte grego\ne banana caramelizada.",
+    "e1": "pão",
+    "e2": "iogurte\ngrego",
+    "e3": "banana",
+    "e4": "mel",
+    "e5": "sal"
+   },
+   "tr": {
+    "s": "Süzme yoğurtlu ve karamelize\nmuzlu tost.",
+    "e1": "ekmek",
+    "e2": "süzme\nyoğurt",
+    "e3": "muz",
+    "e4": "bal",
+    "e5": "tuz"
+   }
+  },
+  {
+   "image": "images/source/7711929202697653537/7.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      71,
+      1242,
+      951,
+      68
+     ],
+     "ecrire": [
+      86,
+      1253,
+      920,
+      74
+     ],
+     "taille": 58,
+     "graisse": 700,
+     "efface": "plein",
+     "trait": 0.03
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      132,
+      1547,
+      180,
+      52
+     ],
+     "ecrire": [
+      72,
+      1558,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      490,
+      1547,
+      129,
+      52
+     ],
+     "ecrire": [
+      404,
+      1558,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      768,
+      1547,
+      235,
+      59
+     ],
+     "ecrire": [
+      735,
+      1558,
+      300,
+      95
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      284,
+      1830,
+      136,
+      51
+     ],
+     "ecrire": [
+      202,
+      1841,
+      300,
+      77
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      658,
+      1830,
+      153,
+      58
+     ],
+     "ecrire": [
+      584,
+      1841,
+      300,
+      77
+     ],
+     "taille": 41.5,
+     "pas": 0.95,
+     "graisse": 700,
+     "trait": 0.012
+    }
+   ],
+   "en": {
+    "s": "Sardines on toast with fresh herbs.",
+    "e1": "sardines",
+    "e2": "bread",
+    "e3": "mayonnaise",
+    "e4": "chives",
+    "e5": "parsley"
+   },
+   "hu": {
+    "s": "Szardíniás pirítós friss zöldfűszerekkel.",
+    "e1": "szardínia",
+    "e2": "kenyér",
+    "e3": "majonéz",
+    "e4": "metélő-\nhagyma",
+    "e5": "petrezselyem"
+   },
+   "sr": {
+    "s": "Tost sa sardinama i svežim biljem.",
+    "e1": "sardine",
+    "e2": "hleb",
+    "e3": "majonez",
+    "e4": "vlasac",
+    "e5": "peršun"
+   },
+   "it": {
+    "s": "Crostini di sardine con erbe fresche.",
+    "e1": "sardine",
+    "e2": "pane",
+    "e3": "maionese",
+    "e4": "erba\ncipollina",
+    "e5": "prezzemolo"
+   },
+   "ro": {
+    "s": "Pâine prăjită cu sardine și verdeață.",
+    "e1": "sardine",
+    "e2": "pâine",
+    "e3": "maioneză",
+    "e4": "arpagic",
+    "e5": "pătrunjel"
+   },
+   "pt-BR": {
+    "s": "Torradas de sardinha com ervas frescas.",
+    "e1": "sardinhas",
+    "e2": "pão",
+    "e3": "maionese",
+    "e4": "cebolinha",
+    "e5": "salsinha"
+   },
+   "tr": {
+    "s": "Taze yeşillikli sardalyalı tost.",
+    "e1": "sardalya",
+    "e2": "ekmek",
+    "e3": "mayonez",
+    "e4": "frenk\nsoğanı",
+    "e5": "maydanoz"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

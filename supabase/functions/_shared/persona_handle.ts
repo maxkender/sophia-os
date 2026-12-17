@@ -13,6 +13,12 @@
  *  4. le NOMBRE : aucun dans la moitié des @, sinon 1 ou 2 chiffres le plus
  *     souvent, presque jamais une année.
  * Jamais le thème du label : un vrai @ ne parle d'aucun sujet.
+ *
+ * 16/12 : les @ courts étaient presque tous pris sur TikTok (seuls 19 % des
+ * recrues des comptes créés depuis le 08/12 ont pu garder le @ donné). Un @
+ * fait désormais au moins 10 caractères, et sous 13 caractères il finit par 2
+ * à 4 chiffres. `persona_dispo.ts` lit ensuite sa page TikTok avant de le
+ * donner.
  */
 import type { Genre } from "./label_theme.ts";
 
@@ -20,7 +26,14 @@ type Hasard = () => number;
 
 /** TikTok refuse un @ de plus de 24 caractères. */
 export const HANDLE_MAX = 24;
-const HANDLE_MIN = 5;
+/**
+ * 16/12 : jamais moins de 10 caractères. Sur les @ déclarés par les recrues
+ * (`handles_proposes`), aucun @ de 5 ou 6 caractères n'a pu être gardé (0 sur
+ * 24 : tous pris sur TikTok), un sur quatre à 7-9 caractères.
+ */
+export const HANDLE_MIN = 10;
+/** 16/12 : sous cette longueur, un @ finit toujours par 2 à 4 chiffres (un nouveau compte en a presque toujours). */
+export const HANDLE_COURT = 13;
 
 /** Un @ que l'OS accepte (`handle_tiktok.ts`) : lettres, chiffres, points, tirets bas ; ni point au début ni à la fin. */
 export const HANDLE_VALIDE = /^[a-z0-9_][a-z0-9._]*[a-z0-9_]$/;
@@ -296,12 +309,38 @@ export function tirerNombre(hasard: Hasard = Math.random): string | null {
   return String(Math.floor(hasard() * 9) + 1);
 }
 
-/** Un @ pour ces pièces, en quatre tirages. Peut déjà être pris : c'est à l'appelant de vérifier dans la base. */
+/**
+ * 16/12 : le nombre d'un @ court (moins de `HANDLE_COURT` caractères), qui le
+ * rend libre sur TikTok : 2 chiffres ~40 %, 3 ~40 %, 4 ~20 % (presque jamais
+ * une année de naissance).
+ */
+export function tirerNombreCourt(hasard: Hasard = Math.random): string {
+  const chiffres = tirerPondere<number>([[40, 2], [40, 3], [20, 4]], hasard);
+  for (let essai = 0; essai < 10; essai += 1) {
+    const n = String(Math.floor(hasard() * 10 ** chiffres)).padStart(chiffres, "0");
+    if (chiffres === 4 && Number(n) >= 1985 && Number(n) <= 2012 && hasard() < 0.9) continue;
+    return n;
+  }
+  return String(Math.floor(hasard() * 900) + 100);
+}
+
+/**
+ * La racine suivie d'un nombre, assez longue (`HANDLE_MIN`) et pas trop
+ * (`HANDLE_MAX`) : le @ de secours quand rien d'autre ne passe.
+ */
+export function racineAvecNombre(racine: string, hasard: Hasard = Math.random): string {
+  const propre = racine.replace(/[._]+$/, "");
+  let nombre = String(Math.floor(hasard() * 9000) + 1000);
+  while (propre.length + nombre.length < HANDLE_MIN) nombre += String(Math.floor(hasard() * 10));
+  return `${propre.slice(0, HANDLE_MAX - nombre.length)}${nombre}`;
+}
+
+/** Un @ pour ces pièces, en quatre tirages. Peut déjà être pris : c'est à l'appelant de vérifier (base, puis TikTok). */
 export function tirerHandle(p: PiecesHandle, hasard: Hasard = Math.random): { handle: string; graine: Graine } {
-  for (let essai = 0; essai < 40; essai += 1) {
+  for (let essai = 0; essai < 60; essai += 1) {
     const { graine, morceaux } = tirerGraine(p, hasard);
     let m = morceaux.map((x) => x.toLowerCase().replace(/[^a-z0-9]/g, "")).filter(Boolean);
-    const nombre = tirerNombre(hasard);
+    let nombre = tirerNombre(hasard);
     let n = tirerPondere<number>([[40, 0], [35, 1], [18, 2], [7, 3]], hasard);
     // Un prénom, un nom ou un mot nu (« chloe ») est pris depuis longtemps sur
     // TikTok, et reviendrait chez nous à chaque tirage : au moins une déformation.
@@ -310,20 +349,25 @@ export function tirerHandle(p: PiecesHandle, hasard: Hasard = Math.random): { ha
     for (let k = 0; k < n; k += 1) m = deformer(m, p, hasard);
     // La déformation n'a rien changé (rien à couper, rien à remplacer) : on retire.
     if (!nombre && m.length === 1 && m[0] === nu && graine !== "syllabes") continue;
-    let handle = assembler(m, hasard);
+    const base = assembler(m, hasard);
+    // 16/12 : un @ court est pris sur TikTok. Sous 13 caractères, il finit
+    // toujours par 2 à 4 chiffres ; au-dessus, le nombre reste au hasard.
+    const court = base.length + (nombre?.length ?? 0) < HANDLE_COURT;
+    if (court && (!nombre || nombre.length < 2 || nombre.length > 4)) nombre = tirerNombreCourt(hasard);
+    let handle = base;
     if (nombre) {
-      // Le nombre après le premier morceau (« emma04.mrtn ») une fois sur dix, sinon à la fin.
-      if (m.length > 1 && hasard() < 0.1) {
-        handle = `${m[0]}${nombre}${handle.slice(m[0]!.length)}`;
+      // Le nombre après le premier morceau (« emma04.mrtn ») une fois sur dix, sinon à la fin ; toujours à la fin d'un @ court.
+      if (!court && m.length > 1 && hasard() < 0.1) {
+        handle = `${m[0]}${nombre}${base.slice(m[0]!.length)}`;
       } else {
-        handle = `${handle}${hasard() < 0.1 ? "_" : ""}${nombre}`;
+        handle = `${base}${!court && hasard() < 0.1 ? "_" : ""}${nombre}`;
       }
     }
-    if (hasard() < 0.04 && !handle.endsWith("_")) handle += "_";
+    if (!court && hasard() < 0.04 && !handle.endsWith("_")) handle += "_";
     handle = handle.replace(/\.{2,}/g, ".").replace(/^\.+|\.+$/g, "");
     if (handle.length >= HANDLE_MIN && handle.length <= HANDLE_MAX && HANDLE_VALIDE.test(handle) && estPropre(handle)) {
       return { handle, graine };
     }
   }
-  return { handle: `${p.prenom.slice(0, HANDLE_MAX - 4)}${Math.floor(hasard() * 900) + 100}`, graine: "prenom" };
+  return { handle: racineAvecNombre(`${p.prenom}.${p.nomFamille}`, hasard), graine: "prenom_nom" };
 }

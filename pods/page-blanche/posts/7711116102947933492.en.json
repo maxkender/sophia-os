@@ -1,0 +1,269 @@
+{
+ "post_id": "7711116102947933492",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 84,
+      "y": 180,
+      "l": 900,
+      "taille": 64,
+      "texte": "5 weird traits of hyperintelligent people",
+      "interligne": 1.12
+     },
+     {
+      "t": "image",
+      "x": 86,
+      "y": 405,
+      "l": 886,
+      "h": 554,
+      "source": "sources/7711116102947933492_1.jpg",
+      "boite": [
+       86,
+       405,
+       886,
+       554
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 560,
+      "y": 990,
+      "l": 416,
+      "taille": 32,
+      "texte": "(copy them)",
+      "align": "droite"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "they know how stupid they are",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "The more you learn, the more you realise how much you don't know. You start noticing gaps in your knowledge you didn't even know existed. It's a strange cycle where becoming smarter makes you more aware of your own stupidity.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 922,
+      "l": 578,
+      "h": 349,
+      "source": "sources/7711116102947933492_2.jpg",
+      "boite": [
+       443,
+       922,
+       578,
+       349
+      ]
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "entertain ideas they strongly disagree with",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "They don't automatically dismiss an idea because it goes against what they believe. They can put their opinions aside and explore an opposing argument just to see if there's something worth learning. Being wrong isn't exactly a life-threatening event.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 443,
+      "y": 940,
+      "l": 578,
+      "h": 348,
+      "source": "sources/7711116102947933492_3.jpg",
+      "boite": [
+       443,
+       940,
+       578,
+       348
+      ]
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "talk to themselves out loud",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 322,
+      "l": 560,
+      "taille": 33,
+      "texte": "Sometimes the easiest way to organise your thoughts is to get them out of your head. They might explain a problem to an imaginary audience, argue both sides of a decision, or talk themselves through a hard task. Basically, free office meetings with yourself.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 492,
+      "y": 941,
+      "l": 529,
+      "h": 347,
+      "source": "sources/7711116102947933492_4.jpg",
+      "boite": [
+       492,
+       941,
+       529,
+       347
+      ]
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 180,
+      "l": 960,
+      "taille": 62,
+      "texte": "take longer to form an opinion",
+      "interligne": 1.12
+     },
+     {
+      "t": "texte",
+      "x": 56,
+      "y": 394,
+      "l": 560,
+      "taille": 33,
+      "texte": "They don't always rush to pick a side. They consider different explanations, look for missing information, and think about what might change their minds. Sometimes \"I haven't made up my mind yet\" is a sign that someone is thinking carefully.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 501,
+      "y": 948,
+      "l": 529,
+      "h": 344,
+      "source": "sources/7711116102947933492_5.jpg",
+      "boite": [
+       501,
+       948,
+       529,
+       344
+      ]
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {
+    "X": "sophia_capture"
+   },
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 200,
+      "l": 960,
+      "taille": 62,
+      "texte": "learn in microdoses"
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 380,
+      "l": 470,
+      "taille": 31,
+      "texte": "They don't just study for 3 hours and call it a day. They break learning into small chunks spread through the day.",
+      "interligne": 1.3
+     },
+     {
+      "t": "texte",
+      "x": 55,
+      "y": 700,
+      "l": 470,
+      "taille": 31,
+      "texte": "Mine is a 5-minute lesson on [[the Sophia app]] between classes. Today: why the Renaissance started in Italy.",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 380,
+      "l": 440,
+      "h": 530,
+      "source": "assets/sophia/en/lecon.jpg",
+      "boite": [
+       0,
+       150,
+       924,
+       1113
+      ]
+     },
+     {
+      "t": "image",
+      "x": 570,
+      "y": 960,
+      "l": 420,
+      "h": 170,
+      "source": "assets/sophia/appstore.jpg"
+     }
+    ]
+   }
+  }
+ }
+}

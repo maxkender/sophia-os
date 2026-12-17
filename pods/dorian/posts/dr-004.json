@@ -16,7 +16,18 @@
   "sv": "Isberget av särbegåvade hobbyer",
   "nl": "IJsberg van hoogbegaafde hobby's",
   "hu": "A tehetséges gyerekek hobbijainak jéghegye",
-  "sr": "Ledeni breg hobija čudo od deteta"
+  "sr": "Ledeni breg hobija čudo od deteta",
+  "bg": "Айсбергът на хобитата на умното дете",
+  "cs": "Ledovec koníčků nadaného dítěte",
+  "el": "Το παγόβουνο του χαρισματικού παιδιού",
+  "es-419": "Iceberg de hobbies de niño superdotado",
+  "fi": "Lahjakkaan lapsen harrastusten jäävuori",
+  "fr": "L'iceberg des hobbies d'enfant surdoué",
+  "hr": "Santa leda hobija nadarenog djeteta",
+  "lt": "Gabaus vaiko pomėgių ledkalnis",
+  "lv": "Apdāvināta bērna hobiju aisbergs",
+  "pl": "Góra lodowa hobby zdolnego dziecka",
+  "sk": "Ľadovec koníčkov nadaného dieťaťa"
  },
  "legendes": {
   "en": "#iceberg #hobbies #giftedkid #lockedin #selfimprovement",
@@ -27,7 +38,18 @@
   "sv": "#isberg #hobbyer #särbegåvad #självutveckling",
   "nl": "#ijsberg #hobbys #hoogbegaafd #zelfontwikkeling",
   "hu": "#jéghegy #hobbi #tehetséges #önfejlesztés",
-  "sr": "#hobi #čudooddeteta #znanje #samorazvoj"
+  "sr": "#hobi #čudooddeteta #znanje #samorazvoj",
+  "bg": "#айсберг #хобита #умнодете #развитие",
+  "cs": "#ledovec #koníčky #nadanédítě #seberozvoj",
+  "el": "#παγόβουνο #χόμπι #χαρισματικόπαιδί #αυτοβελτίωση",
+  "es-419": "#iceberg #hobbies #superdotado #superación",
+  "fi": "#jäävuori #harrastukset #lahjakaslapsi #itsensäkehittäminen",
+  "fr": "#iceberg #loisirs #enfantsurdoué #lockedin",
+  "hr": "#santaleda #hobiji #nadarenodijete #samorazvoj",
+  "lt": "#ledkalnis #pomėgiai #gabusvaikas #saviugda",
+  "lv": "#aisbergs #hobiji #apdāvinātsbērns #pašattīstība",
+  "pl": "#góralodowa #hobby #zdolnedziecko #rozwój",
+  "sk": "#ľadovec #koníčky #nadanédieťa #sebarozvoj"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -74,6 +96,61 @@
     "haut": "Ledeni breg hobija",
     "bas": "čudo od deteta",
     "variante": 4
+   },
+   "bg": {
+    "haut": "Айсбергът на",
+    "bas": "хобитата на умното дете",
+    "variante": 0
+   },
+   "cs": {
+    "haut": "Ledovec koníčků",
+    "bas": "nadaného dítěte",
+    "variante": 1
+   },
+   "el": {
+    "haut": "Το παγόβουνο",
+    "bas": "του χαρισματικού παιδιού",
+    "variante": 2
+   },
+   "es-419": {
+    "haut": "Iceberg de hobbies",
+    "bas": "de niño superdotado",
+    "variante": 3
+   },
+   "fi": {
+    "haut": "Lahjakkaan lapsen",
+    "bas": "harrastusten jäävuori",
+    "variante": 0
+   },
+   "fr": {
+    "haut": "L'iceberg des hobbies",
+    "bas": "d'enfant surdoué",
+    "variante": 1
+   },
+   "hr": {
+    "haut": "Santa leda hobija",
+    "bas": "nadarenog djeteta",
+    "variante": 2
+   },
+   "lt": {
+    "haut": "Gabaus vaiko",
+    "bas": "pomėgių ledkalnis",
+    "variante": 3
+   },
+   "lv": {
+    "haut": "Apdāvināta bērna",
+    "bas": "hobiju aisbergs",
+    "variante": 0
+   },
+   "pl": {
+    "haut": "Góra lodowa hobby",
+    "bas": "zdolnego dziecka",
+    "variante": 1
+   },
+   "sk": {
+    "haut": "Ľadovec koníčkov",
+    "bas": "nadaného dieťaťa",
+    "variante": 2
    }
   },
   {
@@ -789,6 +866,875 @@
      ]
     ],
     "question": "ne slažeš se?"
+   },
+   "bg": {
+    "etages": [
+     [
+      {
+       "t": "книги",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "скициране",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "пиано",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "документални филми",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "шах",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "дебатен клуб",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia всеки ден",
+       "image": "sophia"
+      },
+      {
+       "t": "гръцка митология",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "код",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "астрономия",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "латински",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "поезия",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "средновековна история",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "философия в 3 сутринта",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "енциклопедии",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "незавършени проекти",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "не си съгласен?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "čtení knih",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "skicování",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "klavír",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumenty",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "šachy",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "debatní klub",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia každý den",
+       "image": "sophia"
+      },
+      {
+       "t": "řecké mýty",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programování",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "latina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "psaní básní",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "středověké dějiny",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozofie ve 3 ráno",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "encyklopedie",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "nedokončené projekty",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "βιβλία",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "σκίτσο",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "πιάνο",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "ντοκιμαντέρ",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "σκάκι",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "όμιλος ρητορικής",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia κάθε μέρα",
+       "image": "sophia"
+      },
+      {
+       "t": "ελληνική μυθολογία",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "κώδικας",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "αστρονομία",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "λατινικά",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "ποίηση",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "μεσαιωνική ιστορία",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "φιλοσοφία στις 3 π.μ.",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "εγκυκλοπαίδειες",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "ημιτελή έργα",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "leer libros",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "dibujar",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "documentales",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "ajedrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "club de debate",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia a diario",
+       "image": "sophia"
+      },
+      {
+       "t": "mitología griega",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programar",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomía",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "aprender latín",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "escribir poesía",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "historia medieval",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filosofía a las 3am",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "leer enciclopedias",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "proyectos sin terminar",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "¿no estás de acuerdo?"
+   },
+   "fi": {
+    "etages": [
+     [
+      {
+       "t": "kirjojen luku",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "luonnostelu",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokkarit",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "shakki",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "väittelykerho",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia joka päivä",
+       "image": "sophia"
+      },
+      {
+       "t": "kreikan myytit",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "koodaus",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "tähtitiede",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "latina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "runojen kirjoitus",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "keskiajan historia",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filosofiaa klo 3 yöllä",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "tietosanakirjat",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "keskeneräiset projektit",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "eri mieltä?"
+   },
+   "fr": {
+    "etages": [
+     [
+      {
+       "t": "lire des livres",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "dessiner",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "documentaires",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "échecs",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "club de débat",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia chaque jour",
+       "image": "sophia"
+      },
+      {
+       "t": "mythologie grecque",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "coder",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "apprendre le latin",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "écrire des poèmes",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "histoire médiévale",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "philo à 3h du matin",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "lire des encyclopédies",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "projets inachevés",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "pas d'accord ?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "čitanje knjiga",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumentarci",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "debatni klub",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "grčka mitologija",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programiranje",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "latinski",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "pisanje poezije",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "srednjovjekovna povijest",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozofija u 3 ujutro",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "enciklopedije",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "nedovršeni projekti",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "lt": {
+    "etages": [
+     [
+      {
+       "t": "knygos",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "eskizai",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "pianinas",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumentika",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "šachmatai",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "debatų klubas",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia kasdien",
+       "image": "sophia"
+      },
+      {
+       "t": "graikų mitai",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "kodas",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "lotynų kalba",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "eilėraščiai",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "viduramžių istorija",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filosofija 3 val. nakties",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "enciklopedijos",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "nebaigti projektai",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nesutinki?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "grāmatas",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "skicēšana",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "klavieres",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumentālās filmas",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "šahs",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "debašu klubs",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia katru dienu",
+       "image": "sophia"
+      },
+      {
+       "t": "grieķu mīti",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "kods",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "latīņu valoda",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "dzeja",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "viduslaiku vēsture",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozofija 3 naktī",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "enciklopēdijas",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "nepabeigti projekti",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pl": {
+    "etages": [
+     [
+      {
+       "t": "czytanie książek",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "szkicowanie",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "pianino",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumenty",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "szachy",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klub debat",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia codziennie",
+       "image": "sophia"
+      },
+      {
+       "t": "mitologia grecka",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programowanie",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "nauka łaciny",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "pisanie wierszy",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "historia średniowiecza",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozofia o 3 w nocy",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "encyklopedie",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "niedokończone projekty",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nie zgadzasz się?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "čítanie kníh",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "skicovanie",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "klavír",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumenty",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "šach",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "debatný klub",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia každý deň",
+       "image": "sophia"
+      },
+      {
+       "t": "grécke mýty",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programovanie",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronómia",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "latinčina",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "písanie básní",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "stredoveké dejiny",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozofia o 3 ráno",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "encyklopédie",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "nedokončené projekty",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
    }
   }
  ]

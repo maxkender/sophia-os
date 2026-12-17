@@ -1,0 +1,999 @@
+{
+ "id": "rc-037",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+  "vues": 260800,
+  "publie_le": "2025-10-31",
+  "accroche": "10 günde göbek eriten yöntemler"
+ },
+ "titre": {
+  "es": "hábitos de 10 días para sentirme más ligera",
+  "en": "10-day habits to feel lighter",
+  "hu": "10 napos szokások, hogy könnyebbnek érezzem magam",
+  "sr": "navike od 10 dana da se osećam lakše",
+  "it": "abitudini di 10 giorni per sentirmi più leggera",
+  "ro": "obiceiuri de 10 zile ca să mă simt mai ușoară",
+  "pt-BR": "hábitos de 10 dias pra me sentir mais leve"
+ },
+ "legendes": {
+  "es": "guárdalo y empieza mañana 🤍\n\n#dieta #comidasaludable #habitossaludables #recetassanas #bajardepeso",
+  "en": "save it and start tomorrow 🤍\n\n#healthyeating #healthyhabits #mealideas #weightloss #wellness",
+  "hu": "mentsd el, és kezdd holnap 🤍\n\n#dieta #egeszseges #szokasok #etelotletek #fogyas",
+  "sr": "sačuvaj i počni sutra 🤍\n\n#dijeta #zdravahrana #zdravenavike #idejezaobrok #mrsavljenje",
+  "it": "salvalo e inizia domani 🤍\n\n#dieta #mangiaresano #abitudinisane #ideepasti #dimagrire",
+  "ro": "salvează-l și începe mâine 🤍\n\n#dieta #mancaresanatoasa #obiceiurisanatoase #ideidemancare #slabire",
+  "pt-BR": "salva e começa amanhã 🤍\n\n#dieta #comidasaudavel #habitossaudaveis #ideiasderefeicao #emagrecimento"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314"
+ },
+ "notes": "Remake de son post à 260,8 k vues (@diyetteyz, 31/10/2025, 7 collages de quatre photos, un conseil par slide), SANS IA : ses photos au pixel près, ses lignes en étiquettes blanches de TikTok qui couvrent chacune la sienne. Ses promesses (« 10 günde göbek eriten » : faire fondre le ventre en 10 jours ; « sindirimi hızlandırır ve ödemi atar » ; « gece yağ yakımını destekler » ; « göbekte kortizol yağı » ; « Düz karın ») réécrites sans promesse chiffrée ni médicale (règles de pods/CALYRA.md) : des habitudes de 10 jours pour se sentir plus légère. Aucune marque lisible. Slide Calyra AJOUTÉE à la fin (un bol de riz et poulet de la banque, la vraie capture, libellés traduits). Musique : pas relevée, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7567046182472535314/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 1
+  },
+  "images/source/7567046182472535314/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 2
+  },
+  "images/source/7567046182472535314/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 3
+  },
+  "images/source/7567046182472535314/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 4
+  },
+  "images/source/7567046182472535314/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 5
+  },
+  "images/source/7567046182472535314/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 6
+  },
+  "images/source/7567046182472535314/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+   "slide": 7
+  },
+  "images/banque/pollo-arroz-bol.jpg": {
+   "source": "banque",
+   "banque": "09e4a672-8e91-497d-b237-d7dc5c24d5c2"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7567046182472535314/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      276,
+      887,
+      529,
+      71
+     ],
+     "taille": 40
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      273,
+      968,
+      534,
+      64
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "t1": "hábitos de 10 días",
+    "t2": "para sentirme más ligera"
+   },
+   "en": {
+    "t1": "10-day habits",
+    "t2": "to feel lighter"
+   },
+   "hu": {
+    "t1": "10 napos szokások,",
+    "t2": "hogy könnyebbnek érezzem magam"
+   },
+   "sr": {
+    "t1": "navike od 10 dana",
+    "t2": "da se osećam lakše"
+   },
+   "it": {
+    "t1": "abitudini di 10 giorni",
+    "t2": "per sentirmi più leggera"
+   },
+   "ro": {
+    "t1": "obiceiuri de 10 zile",
+    "t2": "ca să mă simt mai ușoară"
+   },
+   "pt-BR": {
+    "t1": "hábitos de 10 dias",
+    "t2": "pra me sentir mais leve"
+   }
+  },
+  {
+   "image": "images/source/7567046182472535314/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      313,
+      794,
+      455,
+      66
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      174,
+      861,
+      732,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      158,
+      930,
+      762,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      219,
+      999,
+      643,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      367,
+      1067,
+      344,
+      60
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "Buen comienzo",
+    "t2": "Por la mañana, en ayunas, 1 vaso",
+    "t3": "de agua tibia con limón + agua con gas.",
+    "t4": "Me ayuda a empezar el día",
+    "t5": "hidratada."
+   },
+   "en": {
+    "t1": "A good start",
+    "t2": "In the morning, on an empty stomach, 1 glass",
+    "t3": "of warm lemon water + sparkling water.",
+    "t4": "It helps me start the day",
+    "t5": "hydrated."
+   },
+   "hu": {
+    "t1": "Jó kezdés",
+    "t2": "Reggel éhgyomorra 1 pohár",
+    "t3": "langyos citromos víz + szódavíz.",
+    "t4": "Segít hidratáltan",
+    "t5": "kezdeni a napot."
+   },
+   "sr": {
+    "t1": "Dobar početak",
+    "t2": "Ujutru na prazan stomak 1 čaša",
+    "t3": "mlake vode sa limunom + kisela voda.",
+    "t4": "Pomaže mi da dan počnem",
+    "t5": "hidrirana."
+   },
+   "it": {
+    "t1": "Un buon inizio",
+    "t2": "Al mattino a digiuno, 1 bicchiere",
+    "t3": "d'acqua tiepida e limone + acqua frizzante.",
+    "t4": "Mi aiuta a iniziare la giornata",
+    "t5": "idratata."
+   },
+   "ro": {
+    "t1": "Un început bun",
+    "t2": "Dimineața, pe stomacul gol, 1 pahar",
+    "t3": "de apă călduță cu lămâie + apă minerală.",
+    "t4": "Mă ajută să încep ziua",
+    "t5": "hidratată."
+   },
+   "pt-BR": {
+    "t1": "Um bom começo",
+    "t2": "De manhã, em jejum, 1 copo",
+    "t3": "de água morna com limão + água com gás.",
+    "t4": "Me ajuda a começar o dia",
+    "t5": "hidratada."
+   }
+  },
+  {
+   "image": "images/source/7567046182472535314/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      296,
+      722,
+      486,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      324,
+      794,
+      430,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      315,
+      861,
+      450,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      279,
+      932,
+      521,
+      63
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      261,
+      999,
+      558,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t6",
+     "type": "etiquette",
+     "box": [
+      146,
+      1070,
+      791,
+      61
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t7",
+     "type": "etiquette",
+     "box": [
+      297,
+      1137,
+      484,
+      60
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "Menos azúcar y harina",
+    "t2": "Durante 10 días:",
+    "t3": "Nada de pan blanco",
+    "t4": "Nada de dulces ni ultraprocesados",
+    "t5": "Muchas verduras + proteína",
+    "t6": "(lo refinado no te sacia",
+    "t7": "¡y te deja con más hambre!)"
+   },
+   "en": {
+    "t1": "Less sugar and flour",
+    "t2": "For 10 days:",
+    "t3": "No white bread",
+    "t4": "No sweets or ultra-processed food",
+    "t5": "Lots of veggies + protein",
+    "t6": "(refined carbs don't fill you up",
+    "t7": "and leave you hungrier!)"
+   },
+   "hu": {
+    "t1": "Kevesebb cukor és liszt",
+    "t2": "10 napon át:",
+    "t3": "Semmi fehér kenyér",
+    "t4": "Semmi édesség és feldolgozott étel",
+    "t5": "Sok zöldség + fehérje",
+    "t6": "(a finomított szénhidrát nem laktat,",
+    "t7": "és még éhesebb leszel tőle!)"
+   },
+   "sr": {
+    "t1": "Manje šećera i brašna",
+    "t2": "10 dana:",
+    "t3": "Bez belog hleba",
+    "t4": "Bez slatkiša i prerađene hrane",
+    "t5": "Mnogo povrća + proteina",
+    "t6": "(rafinisano ne zasićuje",
+    "t7": "i ostavlja te gladnijom!)"
+   },
+   "it": {
+    "t1": "Meno zucchero e farina",
+    "t2": "Per 10 giorni:",
+    "t3": "Niente pane bianco",
+    "t4": "Niente dolci né ultraprocessati",
+    "t5": "Tante verdure + proteine",
+    "t6": "(i raffinati non saziano",
+    "t7": "e ti lasciano più fame!)"
+   },
+   "ro": {
+    "t1": "Mai puțin zahăr și făină",
+    "t2": "Timp de 10 zile:",
+    "t3": "Fără pâine albă",
+    "t4": "Fără dulciuri și ultraprocesate",
+    "t5": "Multe legume + proteine",
+    "t6": "(rafinatele nu te satură",
+    "t7": "și îți lasă mai multă foame!)"
+   },
+   "pt-BR": {
+    "t1": "Menos açúcar e farinha",
+    "t2": "Por 10 dias:",
+    "t3": "Nada de pão branco",
+    "t4": "Nada de doces nem ultraprocessados",
+    "t5": "Muitos legumes + proteína",
+    "t6": "(o refinado não sacia",
+    "t7": "e te deixa com mais fome!)"
+   }
+  },
+  {
+   "image": "images/source/7567046182472535314/4.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      230,
+      826,
+      620,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      154,
+      898,
+      768,
+      62
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      197,
+      964,
+      684,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      94,
+      1036,
+      890,
+      63
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "30 minutos de movimiento al día",
+    "t2": "Caminar, plancha, abdominales: ¡da igual!",
+    "t3": "Lo importante es moverse cada día.",
+    "t4": "Con músculos que trabajan, te sientes más firme."
+   },
+   "en": {
+    "t1": "30 minutes of movement a day",
+    "t2": "Walking, plank, crunches: anything works!",
+    "t3": "What matters is moving every day.",
+    "t4": "Working muscles help you feel firmer."
+   },
+   "hu": {
+    "t1": "Napi 30 perc mozgás",
+    "t2": "Séta, plank, felülés: mindegy!",
+    "t3": "Az a lényeg, hogy minden nap mozogj.",
+    "t4": "A dolgozó izmoktól feszesebbnek érzed magad."
+   },
+   "sr": {
+    "t1": "30 minuta kretanja dnevno",
+    "t2": "Šetnja, plank, trbušnjaci: svejedno!",
+    "t3": "Bitno je kretati se svaki dan.",
+    "t4": "Uz mišiće koji rade osećaš se čvršće."
+   },
+   "it": {
+    "t1": "30 minuti di movimento al giorno",
+    "t2": "Camminata, plank, addominali: va bene tutto!",
+    "t3": "L'importante è muoversi ogni giorno.",
+    "t4": "Con i muscoli al lavoro ti senti più tonica."
+   },
+   "ro": {
+    "t1": "30 de minute de mișcare pe zi",
+    "t2": "Mers, plank, abdomene: orice merge!",
+    "t3": "Important e să te miști zilnic.",
+    "t4": "Cu mușchii la lucru te simți mai fermă."
+   },
+   "pt-BR": {
+    "t1": "30 minutos de movimento por dia",
+    "t2": "Caminhada, prancha, abdominais: tanto faz!",
+    "t3": "O importante é se mexer todo dia.",
+    "t4": "Com os músculos trabalhando, você se sente mais firme."
+   }
+  },
+  {
+   "image": "images/source/7567046182472535314/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      305,
+      791,
+      469,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      303,
+      861,
+      473,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      216,
+      932,
+      647,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      246,
+      1001,
+      585,
+      62
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      30,
+      1070,
+      1020,
+      63
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "Cena ligera",
+    "t2": "Después de las 19:00:",
+    "t3": "Yogur + canela + chía o",
+    "t4": "un plato de verduras con aceite de oliva",
+    "t5": "(cae ligero y duermes mejor)"
+   },
+   "en": {
+    "t1": "Light dinner",
+    "t2": "After 7 pm:",
+    "t3": "Yogurt + cinnamon + chia or",
+    "t4": "a plate of veggies with olive oil",
+    "t5": "(it's light and you sleep better)"
+   },
+   "hu": {
+    "t1": "Könnyű vacsora",
+    "t2": "19:00 után:",
+    "t3": "Joghurt + fahéj + chia vagy",
+    "t4": "egy tál zöldség olívaolajjal",
+    "t5": "(könnyű, és jobban alszol)"
+   },
+   "sr": {
+    "t1": "Lagana večera",
+    "t2": "Posle 19:00:",
+    "t3": "Jogurt + cimet + čija ili",
+    "t4": "tanjir povrća sa maslinovim uljem",
+    "t5": "(lagano je i bolje spavaš)"
+   },
+   "it": {
+    "t1": "Cena leggera",
+    "t2": "Dopo le 19:",
+    "t3": "Yogurt + cannella + chia o",
+    "t4": "un piatto di verdure con olio d'oliva",
+    "t5": "(è leggero e dormi meglio)"
+   },
+   "ro": {
+    "t1": "Cină ușoară",
+    "t2": "După ora 19:",
+    "t3": "Iaurt + scorțișoară + chia sau",
+    "t4": "o farfurie de legume cu ulei de măsline",
+    "t5": "(e ușor și dormi mai bine)"
+   },
+   "pt-BR": {
+    "t1": "Jantar leve",
+    "t2": "Depois das 19h:",
+    "t3": "Iogurte + canela + chia ou",
+    "t4": "um prato de legumes com azeite",
+    "t5": "(é leve e você dorme melhor)"
+   }
+  },
+  {
+   "image": "images/source/7567046182472535314/6.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      386,
+      826,
+      308,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      290,
+      898,
+      499,
+      61
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      275,
+      964,
+      530,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      117,
+      1036,
+      842,
+      62
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "Sueño y agua",
+    "t2": "A la cama antes de las 23:00.",
+    "t3": "• 2,5 litros de agua al día.",
+    "t4": "Dormir poco = más antojos y más cansancio"
+   },
+   "en": {
+    "t1": "Sleep & water",
+    "t2": "In bed by 11 pm at the latest.",
+    "t3": "• 2.5 liters of water a day.",
+    "t4": "Too little sleep = more cravings, more tiredness"
+   },
+   "hu": {
+    "t1": "Alvás és víz",
+    "t2": "Legkésőbb 23:00-kor ágyban.",
+    "t3": "• Napi 2,5 liter víz.",
+    "t4": "Kevés alvás = több nassolás, több fáradtság"
+   },
+   "sr": {
+    "t1": "San i voda",
+    "t2": "U krevet najkasnije u 23:00.",
+    "t3": "• 2,5 litra vode dnevno.",
+    "t4": "Malo sna = više žudnje i više umora"
+   },
+   "it": {
+    "t1": "Sonno e acqua",
+    "t2": "A letto entro le 23.",
+    "t3": "• 2,5 litri d'acqua al giorno.",
+    "t4": "Poco sonno = più voglie e più stanchezza"
+   },
+   "ro": {
+    "t1": "Somn și apă",
+    "t2": "În pat cel târziu la 23:00.",
+    "t3": "• 2,5 litri de apă pe zi.",
+    "t4": "Somn puțin = mai multe pofte, mai multă oboseală"
+   },
+   "pt-BR": {
+    "t1": "Sono e água",
+    "t2": "Na cama até as 23h, no máximo.",
+    "t3": "• 2,5 litros de água por dia.",
+    "t4": "Pouco sono = mais vontades e mais cansaço"
+   }
+  },
+  {
+   "image": "images/source/7567046182472535314/7.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      214,
+      794,
+      649,
+      63
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      324,
+      863,
+      429,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      390,
+      930,
+      300,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      132,
+      1001,
+      813,
+      60
+     ],
+     "taille": 32
+    },
+    {
+     "id": "t5",
+     "type": "etiquette",
+     "box": [
+      123,
+      1070,
+      830,
+      61
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "t1": "Constancia para un cambio de verdad",
+    "t2": "Durante 10 días:",
+    "t3": "Sin azúcar",
+    "t4": "Moverte cada día, beber agua",
+    "t5": "Resultado: más energía y te sientes mejor"
+   },
+   "en": {
+    "t1": "Consistency for real change",
+    "t2": "For 10 days:",
+    "t3": "No sugar",
+    "t4": "Move every day, drink water",
+    "t5": "Result: more energy and you feel better"
+   },
+   "hu": {
+    "t1": "Kitartás az igazi változásért",
+    "t2": "10 napon át:",
+    "t3": "Cukor nélkül",
+    "t4": "Mozogj minden nap, igyál vizet",
+    "t5": "Eredmény: több energia, jobb közérzet"
+   },
+   "sr": {
+    "t1": "Upornost za pravu promenu",
+    "t2": "10 dana:",
+    "t3": "Bez šećera",
+    "t4": "Kreći se svaki dan, pij vodu",
+    "t5": "Rezultat: više energije i osećaš se bolje"
+   },
+   "it": {
+    "t1": "Costanza per un vero cambiamento",
+    "t2": "Per 10 giorni:",
+    "t3": "Niente zucchero",
+    "t4": "Muoviti ogni giorno, bevi acqua",
+    "t5": "Risultato: più energia e ti senti meglio"
+   },
+   "ro": {
+    "t1": "Constanță pentru o schimbare reală",
+    "t2": "Timp de 10 zile:",
+    "t3": "Fără zahăr",
+    "t4": "Mișcă-te zilnic, bea apă",
+    "t5": "Rezultat: mai multă energie, te simți mai bine"
+   },
+   "pt-BR": {
+    "t1": "Constância pra uma mudança de verdade",
+    "t2": "Por 10 dias:",
+    "t3": "Sem açúcar",
+    "t4": "Se mexa todo dia, beba água",
+    "t5": "Resultado: mais energia e você se sente melhor"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/pollo-arroz-bol.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

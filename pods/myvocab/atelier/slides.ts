@@ -31,6 +31,18 @@
 // son icône, le nom et le sous-titre de la fiche dans la langue sur ses
 // lignes, son bouton « Open » gardé.
 //
+// Son format « Instead of saying… » (17/12) : ses cartes (la blanche, celle
+// de couleur) grandissent avec leur texte. Elles sont effacées avec ses
+// textes, puis redessinées (`cartes` : rectangle arrondi à ses coins, sa
+// couleur mesurée), leur haut et leur bas calés sur la dernière ligne de base
+// d'un bloc, aux écarts mesurés chez elle : une phrase traduite qui prend une
+// ligne de plus pousse sa carte, et tout ce qui suit (`suit`). Sa couverture
+// sur papier quadrillé : `recopier` repeint une zone avec SES pixels pris
+// `dy` plus haut ou plus bas (un multiple du pas de son quadrillage), rien
+// n'est inventé. `garder` : les langues où SA slide part telle quelle (en
+// anglais, ses textes sont les nôtres : ils restent écrits dans le post, pour
+// les contrôles et la note de pertinence).
+//
 // Un bloc garde sa première ligne de base (`ancre: "haut"`) ou sa dernière
 // (`ancre: "bas"`). Un texte qui sort de ses bornes (`min`, `max`) est réduit,
 // jusqu'à 80 % ; au-delà, le rendu s'arrête : raccourcis-le.
@@ -78,11 +90,13 @@ export type Bloc = {
   /** Le bloc suit le bloc `suit` (son id) : sa première ligne de base tombe `ecart` px sous la dernière de celui-ci, comme chez elle (une définition qui prend une ligne de plus pousse la citation). */
   suit?: string;
   ecart?: number;
+  /** Un bloc qui suit : chaque ligne de plus que la première le remonte de `remonte` px (sa phrase de deux lignes commence plus haut). */
+  remonte?: number;
   /** Bornes du texte écrit : le haut de la première ligne ≥ `min`, le bas de la dernière ≤ `max`. */
   min: number;
   max: number;
-  /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre. */
-  zone: Box;
+  /** La zone de SON texte, effacée (repeinte de son fond) avant d'écrire le nôtre ; sans zone : déjà effacée (`effacer` ou `recopier` de la slide). */
+  zone?: Box;
 };
 /**
  * Sa carte blanche de l'App Store, refaite pour Bovary : l'icône (cadre), le
@@ -122,11 +136,30 @@ export type Slide = {
   evite?: Box[];
   /** D'autres zones à elle, effacées de la même façon (son icône, le nom de son appli sur sa carte). */
   effacer?: Box[];
-  /** La slide Bovary : une vraie capture de l'appli dans la langue, à la place de la sienne. */
-  capture?: Capture;
+  /** La slide Bovary : une vraie capture de l'appli dans la langue, à la place de la sienne ; ses pubs à deux téléphones : une par téléphone. */
+  capture?: Capture | Capture[];
   /** La slide Bovary : sa carte de l'App Store, refaite pour Bovary. */
   magasin?: Magasin;
+  /** Son format « Instead of saying… » : ses cartes, redessinées sous nos textes (voir plus haut). */
+  cartes?: Carte[];
+  /** Sa couverture quadrillée : zones repeintes de SES pixels pris `dy` px plus loin (avant tout effacement). */
+  recopier?: { zone: Box; dy: number }[];
+  /** Les langues où SA slide part telle quelle (ses textes sont déjà ceux de la langue). */
+  garder?: string[];
   [langue: string]: unknown;
+};
+/**
+ * Une de ses cartes, redessinée : sa marge `x`, sa largeur `l`, le rayon de
+ * ses coins, sa couleur ; son haut fixe (px) ou calé `ecart` px sous la
+ * dernière ligne de base du bloc `bloc` ; son bas calé de même.
+ */
+export type Carte = {
+  x: number;
+  l: number;
+  rayon: number;
+  couleur: string;
+  haut: number | { bloc: string; ecart: number };
+  bas: { bloc: string; ecart: number };
 };
 /** D'où vient chaque image : sa slide (son post, sa slide), ou une capture de Bovary (sa fiche App Store). */
 export type Provenance = { source: string; url?: string; slide?: number; capture?: string };
@@ -169,6 +202,8 @@ export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
 export const estSlideApp = (s: Slide) => s.app === true;
+/** Les captures de Bovary d'une slide (une par téléphone). */
+export const capturesSlide = (s: Slide): Capture[] => (s.capture ? (Array.isArray(s.capture) ? s.capture : [s.capture]) : []);
 const ids = (s: Slide) => s.blocs.map((b) => b.id);
 /** Les textes d'une slide dans une langue, sans les marques de gras et de soulignement. */
 export function textesSlide(s: Slide, langue: string): string {
@@ -327,7 +362,7 @@ function placer(ctx: SKRSContext2D, s: Slide, b: Bloc, langue: string, idPost: s
       continue; // un mot plus large que la ligne : on essaie plus petit
     }
     const n = lignes.length;
-    const base0 = apres !== undefined ? apres + (b.ecart ?? 0) * k : (b.ancre ?? "haut") === "haut" ? b.base : b.base - (n - 1) * pas;
+    const base0 = apres !== undefined ? apres + (b.ecart ?? 0) * k - (n - 1) * (b.remonte ?? 0) * k : (b.ancre ?? "haut") === "haut" ? b.base : b.base - (n - 1) * pas;
     const { asc: ASC, desc: DESC } = METRIQUES[b.police];
     const haut = base0 - ASC * taille;
     const bas = base0 + (n - 1) * pas + DESC * taille;
@@ -428,14 +463,24 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
   ctx.fillStyle = CREME;
   ctx.fillRect(0, 0, L, sienne.height);
   ctx.drawImage(sienne, 0, 0);
+  if (s.garder?.includes(langue)) {
+    if (s.app) throw new Error(`${post.id} : la slide Bovary ne se garde jamais telle quelle`);
+    return retirerMetadonnees(c.toBuffer("image/jpeg", qualite));
+  }
+  // Sa couverture quadrillée : ses propres pixels, pris plus loin sur SON quadrillage.
+  const copies = (s.recopier ?? []).map(({ zone: [x, y, l, h], dy }) => {
+    if (y + dy < 0 || y + dy + h > sienne.height) throw new Error(`${post.id} : recopier [${x}, ${y}, ${l}, ${h}] de ${dy} px sort de sa slide`);
+    return { x, y, d: ctx.getImageData(x, y + dy, l, h) };
+  });
+  for (const k of copies) ctx.putImageData(k.d, k.x, k.y);
   // D'abord tout effacer (sur SA slide intacte), puis poser et écrire.
-  const zones = [...(s.effacer ?? []), ...s.blocs.map((b) => b.zone)];
+  const zones = [...(s.effacer ?? []), ...s.blocs.flatMap((b) => (b.zone ? [b.zone] : []))];
   const couleurs = zones.map((z) => fondAutour(ctx, z));
   zones.forEach((z, i) => {
     ctx.fillStyle = couleurs[i];
     ctx.fillRect(z[0], z[1], z[2], z[3]);
   });
-  if (s.capture) await poserCapture(ctx, s.capture, langue);
+  for (const k of capturesSlide(s)) await poserCapture(ctx, k, langue);
   const derniere = new Map<string, number>();
   const places: { b: Bloc; p: ReturnType<typeof placer> }[] = [];
   for (const b of s.blocs) {
@@ -443,6 +488,25 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
     const p = placer(ctx, s, b, langue, post.id, b.suit ? derniere.get(b.suit) : undefined);
     places.push({ b, p });
     derniere.set(b.id, p.base0 + (p.lignes.length - 1) * p.pas);
+  }
+  // Ses cartes, sous nos textes, calées sur leurs dernières lignes de base.
+  if (s.cartes?.length) {
+    if (s.centrer) throw new Error(`${post.id} : des cartes sur une slide centrée`);
+    const ligne = (r: { bloc: string; ecart: number }) => {
+      const v = derniere.get(r.bloc);
+      if (v === undefined) throw new Error(`${post.id} : carte calée sur le bloc inconnu « ${r.bloc} »`);
+      return v + r.ecart;
+    };
+    for (const k of s.cartes) {
+      const haut = typeof k.haut === "number" ? k.haut : ligne(k.haut);
+      const bas = ligne(k.bas);
+      if (bas - haut < 2 * k.rayon) throw new Error(`${post.id} : carte trop basse (${haut} → ${bas})`);
+      ctx.save();
+      ctx.fillStyle = k.couleur;
+      rectArrondi(ctx, k.x, haut, k.l, bas - haut, k.rayon);
+      ctx.fill();
+      ctx.restore();
+    }
   }
   // Ses slides de mots : le groupe recentré de la moitié des lignes gagnées ou perdues.
   let decalage = 0;

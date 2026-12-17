@@ -30,7 +30,7 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { appelPod, LANGUE_SOURCE, LANGUES, languesDuLabel, POD } from "./api.ts";
 import { metadonneesRestantes } from "./metadonnees.ts";
-import { estSlideApp, FICHE, fichierCapture, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
+import { capturesSlide, estSlideApp, FICHE, fichierCapture, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -72,8 +72,8 @@ const sansNom = langues.filter((l) => !/Bovary/.test(textesSlide(sApp, l)));
 if (sansNom.length) throw new Error(`${id} : la slide Bovary nomme Bovary, comme sa pub nomme son appli (${sansNom.join(", ")})`);
 const sansFiche = langues.filter((l) => !FICHE[l]);
 if (sansFiche.length) throw new Error(`${id} : pas de fiche App Store de Bovary en ${sansFiche.join(", ")} (FICHE de slides.ts)`);
-if (sApp.capture) {
-  const manque = langues.filter((l) => !existsSync(join(RACINE, fichierCapture(l, sApp.capture!.ecran))));
+for (const k of capturesSlide(sApp)) {
+  const manque = langues.filter((l) => !existsSync(join(RACINE, fichierCapture(l, k.ecran))));
   if (manque.length) throw new Error(`${id} : capture de Bovary manquante en ${manque.join(", ")} (assets/bovary/captures/)`);
 }
 

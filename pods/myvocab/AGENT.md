@@ -206,11 +206,24 @@ plus long, avant de livrer.
 2. **Ses posts**, tous, dans l'ordre de la boîte (Adrien, 09/12 : on refait
    tout ce que la boîte donne) : fait, **mv-001** « 5 words to test how
    strong your vocabulary really is » (920 k, `7694611752939523359`, 16/12,
-   le pilote). Suivants : « Words that make you sound INTELLIGENT » (374 k,
-   `7708659348636962079`, sa pub « Search “…” on the App Store for more! »),
-   le même format (294 k, `7709034872899194143`), « Words that make you sound
-   instantly SMARTER » (106 k, `7713239300430712095`), puis la liste de
-   `npm run boite`. Un post sans pub : ajoute la slide Bovary en dernière
+   le pilote) ; le 17/12, son format « Instead of saying… » : **mv-002**
+   (376 k, `7708659348636962079`), **mv-003** (296 k), **mv-004** (205 k),
+   gabarit vert ; **mv-005** (106 k), **mv-006** (66 k), gabarit lavande, pub
+   à deux téléphones (le second reçoit `05_widget`). Suivants : `npm run
+   boite` (le 90 k `7707579281190309150` est une TROISIÈME variante : titre
+   en sans-serif gras, carte blanche « INSTEAD », carte vert pâle, phrase
+   soutenue en Cormorant vert, 6 slides et pub en sans-serif : son gabarit
+   reste à monter ; le 41 k `7713982396160347405` est au gabarit lavande).
+
+   **Son format « Instead of saying… » se fait avec `node atelier/cli-dire.ts
+   mv-NNN`** : tu écris `posts/mv-NNN.textes.json` (comme mv-002 à mv-006 :
+   `gabarit` « vert » ou « lavande », sa couverture, ses trois paires par
+   langue, sa pub, ses téléphones) et l'outil écrit `posts/mv-NNN.json`, ses
+   mesures du 17/12 comprises (en-tête de `cli-dire.ts`). En anglais, ses
+   slides 1 à 4 partent telles quelles (`garder`) ; ailleurs, ses cartes sont
+   redessinées et grandissent avec leur texte. Couverture : une ligne
+   noire de plus que chez elle se voit tout de suite (garde deux lignes, au
+   plus trois en hongrois). Un post sans pub : ajoute la slide Bovary en dernière
    avec le texte d'une de ses pubs. Jamais deux fois le même post. Seuls ses
    diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses

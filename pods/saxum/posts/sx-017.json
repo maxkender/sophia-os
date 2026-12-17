@@ -1,0 +1,660 @@
+{
+  "id": "sx-017",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+    "vues": 418000,
+    "publie_le": "2025-12-19",
+    "accroche": "Underrated improving spots"
+  },
+  "remake_de": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+  "titre": "underrated improving spots 🧼 #cleanboy #menskincare #glowuptips #skincaretips #mensessentials",
+  "musique": {
+    "titre": "الصوت الأصلي",
+    "url": "https://www.tiktok.com/music/-7443503780403972896"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Deuxième remake de @sharp_skincare, son 2e post le plus vu, « Underrated improving spots » (418 k vues, 19/12/2025), avec le gabarit de atelier/gabarits (variante : sa photo en haut à gauche, son paragraphe sur fond noir en haut à droite, deux photos en bas, son titre au milieu). Ses photos propres sont gardées : celle du haut au-dessus du titre, celles du bas recadrées sous le titre, une répétée en diagonale. Le texte reprend son titre et son paragraphe. Toutes ses étapes sont gardées. Ses planches d'exercices (texte) et son pot de Vaseline (marque) ne sont pas repris : seules ses photos de visages le sont. « Under Eyes / a little cleanup or gel » est en fait sa slide sourcils : elle devient « Eyebrows », sur ses croquis de sourcils déjà nettoyés de sx-016 (son schéma est couvert de texte). « caffeine serum » devient « an eye serum ». La slide de l'appli est en 5e : sa grille de repas, le téléphone de Calyra en bas à droite, le texte sans appli.",
+  "images": {
+    "images/source/7585679417750457614/1.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 1
+    },
+    "images/source/7585679417750457614/2.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 2
+    },
+    "images/source/7585679417750457614/3.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 3
+    },
+    "images/source/7585679417750457614/4.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 4
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7585679417750457614/5.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 5
+    },
+    "images/source/7585679417750457614/6.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 6
+    },
+    "images/source/7585679417750457614/7.jpg": {
+      "source": "sharp_skincare",
+      "url": "https://www.tiktok.com/@sharp_skincare/photo/7585679417750457614",
+      "slide": 7
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7585679417750457614/1.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            38.87,
+            0
+          ],
+          "echelle": 0.8542
+        },
+        {
+          "id": "tr-haut",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            579.37,
+            0
+          ],
+          "echelle": 0.8542
+        },
+        {
+          "id": "bl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            32.49,
+            808
+          ],
+          "echelle": 0.8778
+        },
+        {
+          "id": "br-bas",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            572.99,
+            808
+          ],
+          "echelle": 0.8778
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7585679417750457614/cellule-cuisine.jpg"
+        },
+        {
+          "id": "tr-propre",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7585679417750457614/cellule-blond.jpg"
+        }
+      ],
+      "texte": "Underrated\nimproving spots",
+      "reference": "images/source/7585679417750457614/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men: a muscular man eating at a kitchen counter, a blond man in close-up, a man lying shirtless, a toned forearm with a watch",
+        "media_id": "ac988300-0e7f-4f5c-bfc4-7fe363eccc13"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/1.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/2.jpg",
+      "zones": [
+        {
+          "id": "tl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            61.75,
+            890
+          ],
+          "echelle": 0.7639
+        },
+        {
+          "id": "tr-zoom",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            120,
+            960
+          ],
+          "echelle": 0.62
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Neck & Jaw\n→ massaging your neck & jawline daily to define your profile\ndo this with a gua sha or your knuckles to reduce retention and reveal a sharper angle",
+      "reference": "images/source/7585679417750457614/2.jpg",
+      "banque": {
+        "legende": "four photo grid: the side profile of a young man with a sharp jawline",
+        "media_id": "3e70c4f0-9b87-4f5a-8c23-99411773f7a8"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/2.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/3.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7582965739796122894/cellule-sourcil-1.jpg"
+        },
+        {
+          "id": "tr",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7582965739796122894/cellule-sourcil-2.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Eyebrows\na little cleanup or gel makes a huge difference in framing your face and elevating your look",
+      "reference": "images/source/7585679417750457614/3.jpg",
+      "banque": {
+        "legende": "four photo grid: hand-drawn sketches of a groomed eyebrow on cream and white paper",
+        "media_id": "0fd60ba0-042a-4996-aa4a-5df2f0813b55"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/3.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/4.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            10.76,
+            0
+          ],
+          "echelle": 0.9583
+        },
+        {
+          "id": "tr-bas",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            555.01,
+            760
+          ],
+          "echelle": 0.9444
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "White Smile\n→ maintaining a consistent white smile\nuse a whitening toothpaste and floss daily to make your teeth look brighter and your face cleaner",
+      "reference": "images/source/7585679417750457614/4.jpg",
+      "banque": {
+        "legende": "four photo grid: young men with bright white smiles, close-ups of teeth",
+        "media_id": "eba3e854-0626-4323-ac36-5213fbcd7df1"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/4.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          610,
+          1000,
+          400,
+          650
+        ],
+        "rotation": 3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "1a7bb8ae-8d4f-4489-8345-39304945d42a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/5.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/5.jpg",
+      "zones": [
+        {
+          "id": "tl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            18.99,
+            772
+          ],
+          "echelle": 0.9278
+        },
+        {
+          "id": "tr-bas",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            559.49,
+            772
+          ],
+          "echelle": 0.9278
+        },
+        {
+          "id": "tl-propre",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7585679417750457614/cellule-levres.jpg"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Clean Lips\n→ how to get perfectly clean lips\nexfoliate gently once a week and use a moisturizing balm to avoid a cracked appearance",
+      "reference": "images/source/7585679417750457614/5.jpg",
+      "banque": {
+        "legende": "four photo grid: young men with curly hair and smooth lips in warm light",
+        "media_id": "62c6a50a-04bd-4ea7-8d90-09078bbc1a3a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/6.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/6.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            10.76,
+            0
+          ],
+          "echelle": 0.9583
+        },
+        {
+          "id": "tr-bas",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            20.13,
+            775
+          ],
+          "echelle": 0.9236
+        },
+        {
+          "id": "bl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            560.63,
+            775
+          ],
+          "echelle": 0.9236
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Under Eyes\n→ focusing on your under eyes to look well-rested\napply a cold compress or an eye serum every morning to minimize puffiness and darkness",
+      "reference": "images/source/7585679417750457614/6.jpg",
+      "banque": {
+        "legende": "four photo grid: young men with fresh well-rested eyes, one wearing under-eye patches",
+        "media_id": "c4cbe05a-b985-4a6b-95cd-e41ee49a207d"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/7.jpg"
+    },
+    {
+      "image": "images/source/7585679417750457614/7.jpg",
+      "zones": [
+        {
+          "id": "tl-haut",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            10.76,
+            0
+          ],
+          "echelle": 0.9583
+        },
+        {
+          "id": "tr-bas",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            14.51,
+            760
+          ],
+          "echelle": 0.9444
+        },
+        {
+          "id": "bl-bas",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            555.01,
+            760
+          ],
+          "echelle": 0.9444
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Hands & Nails\n→ taking care of your hands & nails regularly\nmoisturize them before bed and keep your nails neat, it shows attention to detail",
+      "reference": "images/source/7585679417750457614/7.jpg",
+      "banque": {
+        "legende": "four photo grid: well-groomed hands with neat nails and a silver bracelet",
+        "media_id": "e0f9ed5c-7b8f-49e4-8e6b-763f6cfc2e86"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-017/8.jpg"
+    }
+  ]
+}

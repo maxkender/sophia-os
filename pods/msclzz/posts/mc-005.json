@@ -18,7 +18,8 @@
   "tr": "Herkesin Sana Bağlanmasını Nasıl Sağlarsın",
   "hu": "Hogyan ragaszkodjon hozzád bárki",
   "sr": "Kako učiniti da se svako veže za tebe",
-  "el": "Πώς να κάνεις οποιονδήποτε να δεθεί μαζί σου"
+  "el": "Πώς να κάνεις οποιονδήποτε να δεθεί μαζί σου",
+  "sk": "Ako docieliť, aby sa k tebe ktokoľvek pripútal"
  },
  "legendes": {
   "en": "Nobody gets attached to a compliment.\n\n#psychology #socialskills #friendship #relationships #connection",
@@ -32,7 +33,8 @@
   "tr": "Kimse bir iltifata bağlanmaz.\n\n#psikoloji #sosyalbecerilar #arkadaslik #iliskiler #baglanti",
   "hu": "Senki sem ragaszkodik egy bókhoz.\n\n#pszichologia #tarsasagikeszsegek #baratsag #kapcsolatok #kotodes",
   "sr": "Niko se ne vezuje za kompliment.\n\n#psihologija #socijalnevestine #prijateljstvo #odnosi #povezanost",
-  "el": "Κανείς δεν δένεται με ένα κομπλιμέντο.\n\n#ψυχολογία #κοινωνικεςδεξιοτητες #φιλία #σχέσεις #σύνδεση"
+  "el": "Κανείς δεν δένεται με ένα κομπλιμέντο.\n\n#ψυχολογία #κοινωνικεςδεξιοτητες #φιλία #σχέσεις #σύνδεση",
+  "sk": "K komplimentu sa nikto nepripúta.\n\n#psychologia #socialnezrucnosti #priatelstvo #vztahy #prepojenie"
  },
  "musique": {
   "titre": "original sound - Georgie",
@@ -104,6 +106,9 @@
    },
    "el": {
     "titre": "Πώς να κάνεις οποιονδήποτε να {δεθεί μαζί σου}"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby sa k tebe {ktokoľvek pripútal}"
    }
   },
   {
@@ -229,7 +234,17 @@
      "[Είναι μία πρόταση. Ακούγεται σαν τίποτα... ακριβώς γι' αυτό κανείς δεν το βλέπει να έρχεται.]"
     ]
    },
-   "hauteur": 300
+   "hauteur": 300,
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Niekto, koho si spoznal pred pár týždňami, ti začne písať PRVÝ... schováva veci „pre teba“... správa sa, akoby ste sa poznali odjakživa.",
+     "Ani raz si mu nespravil kompliment.",
+     "Bude mať len pocit, že [má] byť pri tebe... a nebude vedieť, odkiaľ sa to vzalo.",
+     "[Je to jedna veta. Znie ako nič... práve preto to nikto nevidí prichádzať.]"
+    ]
+   }
   },
   {
    "type": "etape",
@@ -389,6 +404,19 @@
     "apres": [
      "{Ένα κομπλιμέντο είναι δώρο, και τα δώρα ξεχνιούνται.}",
      "Αυτό που κρατά πραγματικά τους ανθρώπους είναι πολύ πιο {απλό...}"
+    ]
+   },
+   "sk": {
+    "titre": "KOMPLIMENTY {NIKOHO NEUDRŽIA}",
+    "avant": [
+     "Snažíš sa priblížiť tým, že ho vychvaľuješ.",
+     "{„si taký vtipný.“ „doslova si najlepší.“}",
+     "Päť sekúnd je to príjemné... potom je to PREČ.",
+     "Kompliment je o tom, ako ho vidíš ty. Nedáva mu jediný dôvod zostať."
+    ],
+    "apres": [
+     "{Kompliment je darček a darčeky sa zabúdajú.}",
+     "To, čo ľudí naozaj drží, je oveľa {jednoduchšie...}"
     ]
    }
   },
@@ -550,6 +578,19 @@
      "{Ένα κομπλιμέντο του λέει ποιος είναι.}",
      "{Ένας ρόλος του λέει πού ΑΝΗΚΕΙ... μαζί σου.}"
     ]
+   },
+   "sk": {
+    "titre": "DAJ IM {ROLU}",
+    "avant": [
+     "Nehovor im, čo SÚ. Povedz im, čo sú PRE TEBA.",
+     "{„dobre, ty máš na starosti hudbu. navždy. nikto iný sa jej nedotkne.“}",
+     "{„oficiálne si môj človek na jedlo, nejem nikde bez toho, aby som sa ťa spýtal.“}",
+     "Sleduj, čo sa stane. Budúci týždeň ti pošle pieseň, ktorú nikto nechcel. Robí svoju {PRÁCU.}"
+    ],
+    "apres": [
+     "{Kompliment im povie, kým sú.}",
+     "{Rola im povie, kam PATRIA... s tebou.}"
+    ]
    }
   },
   {
@@ -684,6 +725,17 @@
     "apres": [
      "Δέκα λεπτά στο {Sophia} κάθε πρωί, και δεν μου τελειώνουν ποτέ τα θέματα συζήτησης.",
      "{Τώρα είσαι ο άνθρωπος του «το ήξερες;».}"
+    ]
+   },
+   "sk": {
+    "titre": "{PREVEZMI ROLU} AJ TY",
+    "avant": [
+     "Roly fungujú oboma smermi.",
+     "Buď priateľ, ktorý vždy príde so zvláštnym faktom alebo s príbehom, ktorý nikto nepočul."
+    ],
+    "apres": [
+     "Desať minút na {Sophia} každé ráno a nikdy mi nedôjdu témy na rozhovor.",
+     "{Teraz si ich človek „vedel si?“.}"
     ]
    }
   },
@@ -834,6 +886,18 @@
     "apres": [
      "{Ο σωστός ρόλος είναι ένα κομπλιμέντο που μπορούν να αποδεικνύουν συνεχώς.}"
     ]
+   },
+   "sk": {
+    "titre": "NECH JE TO {ICH VEC,} NIKDY NIE SLUŽBA",
+    "avant": [
+     "„ty si môj IT človek, oprav mi notebook“ nie je rola. To je neplatený zamestnanec... a cítia to.",
+     "Rola musí byť niečo, na čo sú HRDÍ. Ich vkus, humor, názor.",
+     "Keď to odovzdajú, reaguj, akoby na tom záležalo.",
+     "{„nie, táto pieseň je fakt šialená... vidíš, preto je to tvoja práca.“}"
+    ],
+    "apres": [
+     "{Správna rola je kompliment, ktorý môžu neustále dokazovať.}"
+    ]
    }
   },
   {
@@ -982,6 +1046,18 @@
     "apres": [
      "{Οι άνθρωποι που δεν αφήνεις ποτέ είναι αυτοί με τους οποίους έχεις ΡΟΛΟ.}",
      "Έχεις κάποιον που θες να κρατήσεις; Δώσ' του μια δουλειά που μόνο {αυτός} μπορεί να κάνει."
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO} NA NESKÔR",
+    "avant": [
+     "Vyber, v čom sú dobrí, a urob z toho ich prácu v tvojom živote.",
+     "{„odteraz máš na starosti hudbu ty. nikto iný sa jej nedotkne.“}",
+     "Nech je to niečo, na čo sú hrdí, nikdy povinnosť. Keď to odovzdajú, pochváľ."
+    ],
+    "apres": [
+     "{Ľudia, ktorých nikdy nepustíš, sú tí, s ktorými máš ROLU.}",
+     "Máš niekoho, koho chceš udržať pri sebe? Daj mu prácu, ktorú dokáže len {on.}"
     ]
    }
   }

@@ -17,6 +17,8 @@
  * cochés ») et choisir un label ici n'en garde qu'un. La carte dit aussi le conseil d'import de son label.
  * 16/12 (Max) : I : « Idées → Autre » ; P puis 1, 2… : « Podz à créer » dans l'application choisie (celle du label de
  * la carte en 1). Comme Plus tard et Refuser, la carte suivante arrive aussitôt.
+ * 17/12 (Max) : sert aussi au carré « Recherche spéciale » (ses seules trouvailles) ; le bouton de sortie y dit
+ * « Retour au carré » (`libelleQuitter`).
  */
 import * as React from "react";
 import { ArrowDown, ArrowRight, ArrowUp, BookMarked, Lightbulb, PenLine, RotateCcw, SkipForward, Sparkles, Tag } from "lucide-react";
@@ -77,7 +79,7 @@ function ChoixLabel({ labels, choisis, total, onChoisir }: {
   );
 }
 
-export function TriUneParUne({ ps, labels, choisis, onChoisir, conseils, actions, occupes, handlesBible, references, appDe, onQuitter }: {
+export function TriUneParUne({ ps, labels, choisis, onChoisir, conseils, actions, occupes, handlesBible, references, appDe, onQuitter, libelleQuitter = "Retour par label" }: {
   /** Les cartes visibles, dans l'ordre de « Par label ». */
   ps: Proposition[];
   /** Les labels qu'on peut trier (dans l'ordre de « Par label »), les labels cochés (aucun : tous), et le choix. */
@@ -93,6 +95,8 @@ export function TriUneParUne({ ps, labels, choisis, onChoisir, conseils, actions
   /** L'application du label d'une carte (rien : concept nouveau), première dans « Podz à créer ». */
   appDe?: (p: Proposition) => string | null;
   onQuitter: () => void;
+  /** Le texte du bouton de sortie, quand toutes les cartes sont vues. */
+  libelleQuitter?: string;
 }) {
   const [faits, setFaits] = React.useState<Fait[]>([]);
   // Les cartes envoyées vers « À importer » ou le prochain batch : elles comptent une fois sorties de la liste.
@@ -209,7 +213,7 @@ export function TriUneParUne({ ps, labels, choisis, onChoisir, conseils, actions
               <RotateCcw className="size-4" aria-hidden />Revoir les cartes passées
             </button>
           )}
-          <button type="button" onClick={onQuitter} className={cn(CLASSE, CLASSE_REPOS)}>Retour par label</button>
+          <button type="button" onClick={onQuitter} className={cn(CLASSE, CLASSE_REPOS)}>{libelleQuitter}</button>
         </div>
       </section>
     );

@@ -22,10 +22,12 @@
  * présélectionne tous les labels en manque de contenu), trucs à cocher idéalement ». Les labels se cochent (ChoixLabels) ;
  * « Labels en manque » coche ceux où importer sert. Sous chaque label, une notice dit s'il faut importer ou pas
  * (`conseilImport` : ses places de test, ce que ses sources apportent déjà).
+ * 17/12 (Max) : « possibilité de trier les Recherche spéciale en une par une ». « Trier une par une » dans le carré
+ * ouvre le tri une par une sur ses seules trouvailles, dans l'ordre du carré (sujet par sujet) ; « Retour au carré ».
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, Sparkles, Tag, X } from "lucide-react";
+import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Layers, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, Sparkles, Tag, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -39,7 +41,7 @@ import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import { NoticeImport, PastilleImport } from "./PastilleImport";
 import {
-  appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, filtrerPropositions, type GroupeLabel,
+  appsDAbord, type BesoinLabel, CLE_CONCEPTS, type ConseilImport, compterPropositions, conseilImport, estEnManque, estRechercheSpeciale, filtrerPropositions, type GroupeLabel,
   jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, ligneChiffres, lireCartesDecideesDuSujet, manquesDuLabel, parSujet, phraseBesoin,
   phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte, type VerdictImport,
 } from "./propositions";
@@ -492,6 +494,39 @@ function resumeChoix(labels: readonly LabelACocher[], choisis: readonly string[]
   return `${choisis.length} labels`;
 }
 
+/** Les trouvailles des recherches spéciales dans l'ordre du carré : sujet par sujet. */
+const ordreSpeciale = (ps: Proposition[]): Proposition[] => parSujet(ps).sujets.flatMap((s) => s.propositions);
+
+/** 17/12 (Max) : les trouvailles des recherches spéciales, dans un carré tout en haut, rangées par sujet. */
+function RechercheSpeciale({ ps, tuile, onTrier }: { ps: Proposition[]; tuile: (p: Proposition) => React.ReactNode; onTrier: () => void }) {
+  if (ps.length === 0) return null;
+  const { sujets } = parSujet(ps);
+  return (
+    <section className="space-y-3 rounded-xl border-2 border-amber-300 bg-amber-50/70 p-4 dark:border-amber-800 dark:bg-amber-950/20" data-testid="recherche-speciale">
+      <h2 className="flex flex-wrap items-baseline gap-2.5">
+        <span className="text-base font-semibold tracking-tight text-stone-900 dark:text-white">Recherche spéciale</span>
+        <span className="text-xs tabular-nums text-stone-500">· {ps.length} trouvaille{ps.length > 1 ? "s" : ""} à décider</span>
+        <button
+          type="button"
+          onClick={onTrier}
+          title="Les trouvailles du carré l'une après l'autre, profil TikTok ouvert, décision au clavier ou aux boutons"
+          className={cn(CLASSE_BOUTON, "ml-auto self-center border-stone-900 bg-stone-900 text-white hover:bg-stone-800 dark:border-white dark:bg-white dark:text-stone-900")}
+        >
+          <Layers className="size-3.5" aria-hidden />Trier une par une
+        </button>
+      </h2>
+      {sujets.map((s) => (
+        <div key={s.id} className="space-y-2" data-cadre-speciale={s.id}>
+          <h3 className="text-[13px] font-semibold text-stone-800 dark:text-stone-100">
+            {s.sujet} <span className="text-xs font-normal tabular-nums text-stone-500">· {s.propositions.length}</span>
+          </h3>
+          <div className="flex flex-wrap gap-3">{s.propositions.map(tuile)}</div>
+        </div>
+      ))}
+    </section>
+  );
+}
+
 export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes, sujet, onFermerSujet }: {
   propositions: Proposition[];
   /** À décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
@@ -515,6 +550,8 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   // 16/12 : les labels cochés (rien : tous), et la liste à cocher ouverte ou non.
   const [choisis, setChoisis] = React.useState<string[]>([]);
   const [choixOuvert, setChoixOuvert] = React.useState(false);
+  // 17/12 (Max) : le tri une par une des seules trouvailles de la Recherche spéciale.
+  const [triSpeciale, setTriSpeciale] = React.useState(false);
   const tweets = useQuery({ queryKey: CLE_TWEETS, queryFn: lireTweets });
   const n = compterPropositions(propositions);
   const sujetId = sujet?.id;
@@ -532,8 +569,14 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
   const enManque = labelsACocher.filter((l) => l.enManque).map((l) => l.cle);
   const surEnManque = enManque.length > 0 && memesCles(choisis, enManque);
   const conseils = new Map(labelsACocher.filter((l) => l.conseil).map((l) => [l.cle, l.conseil as ConseilImport]));
-  const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
-  const groupes = rangement !== "jour" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
+  // 17/12 (Max) : les trouvailles des recherches spéciales vont dans leur carré, tout en haut, et pas une 2e fois dessous.
+  const voitSpeciale = mise === "a_decider" && !sujet;
+  const speciales = voitSpeciale ? filtrerPropositions(propositions, filtre, sectionDe).filter(estRechercheSpeciale) : [];
+  const idsSpeciales = new Set(speciales.map((p) => p.id));
+  const enTriSpeciale = triSpeciale && voitSpeciale;
+  const restantes = idsSpeciales.size > 0 && rangement !== "une" ? propositions.filter((p) => !idsSpeciales.has(p.id)) : propositions;
+  const jours = rangement === "jour" ? rangerPropositions(restantes, filtre, sectionDe) : [];
+  const groupes = rangement !== "jour" ? rangerParLabel(restantes, filtre, sectionDe, besoins ?? new Map()) : [];
   const appDeCarte = (p: Proposition) => (p.sorte === "label" && p.labelId ? sectionDe(p.labelId) : null);
   const tuile = (p: Proposition) => (
     <TuileProposition
@@ -606,15 +649,37 @@ export function VuePropositions({ propositions, mise = "a_decider", recherche, s
           >
             Labels en manque ({enManque.length})
           </button>
-          <Segments nom="Ranger les propositions" choix={RANGEMENTS} valeur={rangement} onChoix={setRangement} />
+          <Segments nom="Ranger les propositions" choix={RANGEMENTS} valeur={rangement} onChoix={(r) => { setTriSpeciale(false); setRangement(r); }} />
         </div>
         {choixOuvert && <ChoixLabels labels={labelsACocher} choisis={choisis} onChoix={setChoisis} onFermer={() => setChoixOuvert(false)} />}
       </div>
 
       {sujet && <ResultatRecherche sujet={sujet} aDecider={propositions.filter((p) => p.sujetId === sujet.id).length} onFermer={onFermerSujet} />}
 
-      {rangement === "une" ? (
+      {voitSpeciale && rangement !== "une" && !enTriSpeciale && <RechercheSpeciale ps={speciales} tuile={tuile} onTrier={() => setTriSpeciale(true)} />}
+
+      {enTriSpeciale ? (
+        <div className="space-y-2" data-testid="tri-speciale">
+          <div className="flex flex-wrap items-center gap-2.5 rounded-xl border-2 border-amber-300 bg-amber-50/70 px-4 py-2.5 dark:border-amber-800 dark:bg-amber-950/20">
+            <span className="text-base font-semibold tracking-tight text-stone-900 dark:text-white">Recherche spéciale</span>
+            <span className="text-xs tabular-nums text-stone-500">· une par une · {speciales.length} trouvaille{speciales.length > 1 ? "s" : ""} à décider</span>
+            <button type="button" onClick={() => setTriSpeciale(false)} className={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS, "ml-auto")}>
+              <X className="size-3.5" aria-hidden />Retour au carré
+            </button>
+          </div>
+          <TriUneParUne
+            key="speciale"
+            ps={ordreSpeciale(speciales)}
+            labels={rangerParLabel(propositions.filter(estRechercheSpeciale), { ...filtre, labels: [] }, sectionDe, besoins ?? new Map())
+              .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}
+            choisis={choisis} onChoisir={setChoisis} conseils={conseils}
+            actions={actions} occupes={occupes} handlesBible={handlesBible} references={references} appDe={appDeCarte}
+            onQuitter={() => setTriSpeciale(false)} libelleQuitter="Retour au carré"
+          />
+        </div>
+      ) : rangement === "une" ? (
         <TriUneParUne
+          key="toutes"
           ps={groupes.flatMap((g) => g.propositions)}
           labels={rangerParLabel(propositions, { ...filtre, labels: [] }, sectionDe, besoins ?? new Map())
             .map((g) => ({ cle: g.cle, nom: g.nom, app: appDe(g.labelId), n: g.propositions.length }))}

@@ -13,7 +13,8 @@
   "it": "Consigli 10/10 per il tuo glow up",
   "pt-BR": "Dicas 10/10 para arrasar no seu glow up",
   "tr": "Mükemmel bir glow up için 10/10 ipuçları",
-  "es": "Consejos 10/10 para tu glow up"
+  "es": "Consejos 10/10 para tu glow up",
+  "pl": "10/10 rad na udany glow up"
  },
  "legendes": {
   "fr": "10/10 conseils pour réussir ton glow up #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -22,7 +23,8 @@
   "it": "Consigli 10/10 per il tuo glow up #imparacontiktok #crescitapersonale #skills",
   "pt-BR": "Dicas 10/10 para arrasar no seu glow up #aprendanotiktok #desenvolvimentopessoal #habilidades",
   "tr": "Mükemmel bir glow up için 10/10 ipuçları #tiktoktaöğren #kişiselgelişim #beceriler",
-  "es": "Consejos 10/10 para tu glow up #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "Consejos 10/10 para tu glow up #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "10/10 rad na udany glow up #uczsięnatiktoku #rozwójosobisty #umiejętności"
  },
  "musique": {
   "titre": "оригинальный звук",
@@ -181,6 +183,28 @@
      },
      {
       "t": "PERFECTO",
+      "cap": 152,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "RADY",
+      "cap": 111
+     },
+     {
+      "t": "NA UDANY",
+      "cap": 139,
+      "couleur": "brun"
+     },
+     {
+      "t": "TWÓJ",
+      "cap": 118
+     },
+     {
+      "t": "GLOW UP",
       "cap": 152,
       "couleur": "brun"
      }
@@ -349,6 +373,29 @@
     "sous": [
      "15 min para aprender"
     ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "CZYSTA CERA",
+       "couleur": "#d98a5f"
+      }
+     ],
+     "BEZ PRYSZCZY"
+    ],
+    "video": {
+     "id": "R-nt7HrOZZI",
+     "titre": "Trądzik? Sprawdź jak się go pozbyć raz na zawsze!",
+     "chaine": "Okiem Chemika",
+     "vues": "35 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "26:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mmvWod7mSn18RkpzgyD6DAHbomy-WHs2uD22u8NOgvON4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
    }
   },
   {
@@ -513,6 +560,29 @@
     "sous": [
      "30 min para aprender"
     ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "URÓŚĆ",
+       "couleur": "#2f7fbf"
+      }
+     ],
+     "WYŻSZY"
+    ],
+    "video": {
+     "id": "vfgUz2A1VIg",
+     "titre": "Jak Zwiększyć Swój WZROST?",
+     "chaine": "STALOWY SZOK",
+     "vues": "108 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/ID9e6Xv_GUgVi8_IC_aNXlzmpdqktuEAdGtnvz9zZ8uk-1aVFmqC153hLH5qtQ_VL1kbDDLH9A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
    }
   },
   {
@@ -663,6 +733,27 @@
     },
     "sous": [
      "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "TRENUJ",
+     [
+      {
+       "t": "SWÓJ UMYSŁ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ucz się czegoś nowego",
+      "każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
     ]
    }
   },
@@ -828,6 +919,29 @@
     "sous": [
      "10 min para aprender"
     ]
+   },
+   "pl": {
+    "titre": [
+     "CAŁY DZIEŃ",
+     [
+      {
+       "t": "ŁADNIE PACHNIEĆ",
+       "couleur": "#9b59b6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XytMIS1BTA0",
+     "titre": "Zacznij w Końcu Dobrze Pachnieć",
+     "chaine": "szmeci.",
+     "vues": "97 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "11:30",
+     "avatar": "https://yt3.ggpht.com/HGKISNN9Pj71pV5LSY5ZcKMgURnetW5S4kGyN8I2W6FQfSr2h8TP-BRvdxwhJWphoLV2ugntSSE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
    }
   },
   {
@@ -991,6 +1105,29 @@
     },
     "sous": [
      "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "DOBRZE",
+       "couleur": "#1fa3a3"
+      }
+     ],
+     "SIĘ MYĆ"
+    ],
+    "video": {
+     "id": "NAN7PiP7yqw",
+     "titre": "8 Błędów Które Popełniamy Każdego Dnia Biorąc Prysznic",
+     "chaine": "Projekt Natura",
+     "vues": "9,3 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kDRqZeoGJGy8FKlvzrwm1JmSW-oZcKUEaue24ng82ceg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
     ]
    }
   }

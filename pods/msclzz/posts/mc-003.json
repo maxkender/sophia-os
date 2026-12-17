@@ -18,7 +18,8 @@
   "tr": "Herkesin Seni Sevmesini Nasıl Sağlarsın",
   "hu": "Hogyan szeressen meg bárki",
   "sr": "Kako učiniti da te svako zavoli",
-  "el": "Πώς να σε συμπαθήσει οποιοσδήποτε"
+  "el": "Πώς να σε συμπαθήσει οποιοσδήποτε",
+  "sk": "Ako docieliť, aby ťa mal rád ktokoľvek"
  },
  "legendes": {
   "en": "People love who they help.\n\n#psychology #charisma #socialskills #persuasion #humanbehavior",
@@ -32,7 +33,8 @@
   "tr": "İnsanlar yardım ettikleri kişiyi sever.\n\n#psikoloji #karizma #sosyalbecerilar #ikna #insandavranisi",
   "hu": "Az emberek azt szeretik, akinek segítenek.\n\n#pszichologia #karizma #tarsasagikeszsegek #meggyozes #emberiviselkedes",
   "sr": "Ljudi vole one kojima pomažu.\n\n#psihologija #harizma #socijalnevestine #ubedjivanje #ljudskoponasanje",
-  "el": "Οι άνθρωποι αγαπούν αυτούς που βοηθούν.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #πειθώ #ανθρώπινηςυμπεριφορά"
+  "el": "Οι άνθρωποι αγαπούν αυτούς που βοηθούν.\n\n#ψυχολογία #χάρισμα #κοινωνικεςδεξιοτητες #πειθώ #ανθρώπινηςυμπεριφορά",
+  "sk": "Ľudia majú radi tých, ktorým pomáhajú.\n\n#psychologia #charizma #socialnezrucnosti #presviedcanie #ludskespravanie"
  },
  "musique": {
   "titre": "mafios_4 - super slowed - 77yolan",
@@ -104,6 +106,9 @@
    },
    "el": {
     "titre": "Πώς να σε {συμπαθήσει} οποιοσδήποτε"
+   },
+   "sk": {
+    "titre": "Ako docieliť, aby ťa {mal rád} ktokoľvek"
    }
   },
   {
@@ -215,6 +220,15 @@
      "Σχεδόν όσα σου έμαθαν για το πώς να σε συμπαθούν οι άνθρωποι είναι [ανάποδα.]",
      "Αυτό δουλεύει κάνοντας ακριβώς αυτό που [φαίνεται λάθος] και [μελετάται από τη δεκαετία του '60.]",
      "[Δοκίμασέ το στον έναν άνθρωπο που νόμιζες ότι δεν θα κερδίσεις ποτέ.]"
+    ]
+   },
+   "sk": {
+    "surtitre": "UPOZORNENIE",
+    "titre": "PREČÍTAJ SI TO, KÝM TO POUŽIJEŠ",
+    "avant": [
+     "Takmer všetko, čo ťa naučili o tom, ako si získať sympatie, je [naopak.]",
+     "Funguje to tak, že robíš presne to, čo [pôsobí zle,] a [skúma sa to od 60. rokov.]",
+     "[Použi to na tom jedinom človeku, o ktorom si myslel, že ho nikdy nezískaš.]"
     ]
    }
   },
@@ -351,6 +365,17 @@
     "apres": [
      "{Το να κάνεις χάρες στους ανθρώπους δεν τους κάνει να σε συμπαθούν.}",
      "Αυτό που πραγματικά δουλεύει θα {ακούγεται λάθος.}"
+    ]
+   },
+   "sk": {
+    "titre": "PREČO {BYŤ MILÝ} NEFUNGUJE",
+    "avant": [
+     "Keď chceš, aby ťa niekto mal rád, stále {robíš veci pre neho.}",
+     "{Sotva to niečo zmení.} Niekedy sa to {vráti ako bumerang,} lebo sa teraz cíti, že ti {dlhuje,} a to je nepríjemné."
+    ],
+    "apres": [
+     "{Robiť ľuďom láskavosti nespôsobí, že ťa budú mať radi.}",
+     "To, čo naozaj funguje, bude {znieť zle.}"
     ]
    }
   },
@@ -525,6 +550,20 @@
      "{Το να σε βοηθήσει κάποιος κάνει περισσότερα από όσα θα μπορούσες ποτέ να κάνεις εσύ γι' αυτόν.}",
      "Αν όμως ζητήσεις {λάθος πράγμα,} γυρίζει άσχημα μπούμερανγκ."
     ]
+   },
+   "sk": {
+    "titre": "POŽIADAJ HO O {SLUŽBU}",
+    "avant": [
+     "V práci je niekto, kto sa správa, akoby {ani neexistoval.}",
+     "Nepodlizuj sa mu.",
+     "Choď a spýtaj sa: „ty sa {vyznáš v Exceli,} však, ukážeš mi toto rýchlo?“",
+     "Pomáha ti {dve minúty.}"
+    ],
+    "apres": [
+     "Pozoruj, ako ťa na druhý deň {pozdraví prvý.}",
+     "{Keď ti niekto pomôže, urobí to viac, ako by si pre neho mohol urobiť ty.}",
+     "Ak však požiadaš o {nesprávnu vec,} tvrdo sa to obráti proti tebe."
+    ]
    }
   },
   {
@@ -673,6 +712,18 @@
      "«Είσαι καλός σε αυτά, μπορείς να δεις γρήγορα την λεζάντα μου;»",
      "{Δεν ζητάς βοήθεια. Του δίνεις την ευκαιρία να νιώσει χρήσιμος.}"
     ]
+   },
+   "sk": {
+    "titre": "ALE {NECH JE TO MALÉ}",
+    "avant": [
+     "Požiadaj niekoho, aby ti pomohol s sťahovaním, a si len {príťaž.}",
+     "Prosba musí byť {malá} a týkať sa niečoho, v čom je {dobrý,} aby sa vďaka súhlasu {cítil múdro.}"
+    ],
+    "apres": [
+     "„Ty sa vyznáš v káve, ktoré zrná mám kúpiť?“",
+     "„Si v tom dobrý, pozrieš mi rýchlo popis?“",
+     "{Nežiadaš o pomoc. Dávaš mu šancu cítiť sa užitočne.}"
+    ]
    }
   },
   {
@@ -807,6 +858,17 @@
     "apres": [
      "Κάθε μέρα διαβάζω ένα μάθημα στο {Sophia.} Οι περίεργοι άνθρωποι θυμούνται εύκολα.",
      "{Τώρα το αίτημα μοιάζει με ενδιαφέρον, όχι με χάρη.}"
+    ]
+   },
+   "sk": {
+    "titre": "{BUĎ ZVEDAVÝ} NA JEHO SVET",
+    "avant": [
+     "Najlepšie malé prosby vychádzajú z toho, že vieš niečo o tom, čo miluje.",
+     "Jeho práca. Jeho koníček. Zvláštna vec, ktorá ho baví. Jedna dobrá otázka a rozžiari sa."
+    ],
+    "apres": [
+     "Každý deň si prečítam jednu lekciu na {Sophia.} Zvedaví ľudia sa ľahko zapamätajú.",
+     "{Teraz prosba pôsobí ako záujem, nie ako láskavosť.}"
     ]
    }
   },
@@ -943,6 +1005,17 @@
     "apres": [
      "{Οι άνθρωποι δεν αγαπούν αυτόν που τους βοήθησε. Αγαπούν αυτόν που βοήθησαν.}",
      "Σκέψου εκείνον που σου ζητά πάντα {μικροπράγματα.} Προσέχεις πόσο τον {συμπαθείς;}"
+    ]
+   },
+   "sk": {
+    "titre": "{ULOŽ SI TO} NA NESKÔR",
+    "avant": [
+     "Keď budeš nabudúce chcieť niekoho na svoju stranu, požiadaj o {malú vec, v ktorej je dobrý,} potom len {poďakuj} a nechaj to tak.",
+     "Pomáhať niekomu, koho nemáš rád, nedáva tvojmu mozgu {zmysel,} a tak to opraví rozhodnutím, že ho {musíš mať rád.}"
+    ],
+    "apres": [
+     "{Ľudia nemajú radi toho, kto im pomohol. Majú radi toho, komu pomohli.}",
+     "Pomysli na človeka, ktorý ťa vždy žiada o {drobnosti.} Všimol si, ako veľmi ho {máš rád?}"
     ]
    }
   }

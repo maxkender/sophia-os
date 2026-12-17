@@ -114,7 +114,7 @@ export type Slide = {
   /** Sa photo sans ses textes (images/propre/<son post>/<n>.jpg, `npm run effacer`). */
   fond?: string;
   /** Ce que `npm run effacer` retire : `textes`, ses lignes blanches dans ces boîtes [x0, y0, x1, y1] ; `blocs`, des boîtes entières (icône, logo d'une marque) ; `uni` : un fond uni (une capture), repeint de sa couleur. */
-  effacer?: { textes?: [number, number, number, number][]; marques?: [number, number, number, number][]; blocs?: [number, number, number, number][]; uni?: boolean; meilleur?: boolean };
+  effacer?: { textes?: [number, number, number, number][]; marques?: [number, number, number, number][]; claires?: [number, number, number, number][]; blanc?: [number, number, number, number][]; blocs?: [number, number, number, number][]; uni?: boolean; meilleur?: boolean };
   [langue: string]: unknown;
 };
 export type Provenance = { source: string; url: string; slide: number };
@@ -348,7 +348,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
 /** Les lignes d'un texte incrusté, placées : x de chaque ligne et ligne de base de la première. */
 /** Un bloc plus long que le sien remonte (ou descend) pour rester à 30 px des bords de sa photo. */
 let HAUTEUR_PHOTO = Infinity;
-function hautBas(base0: number, n: number, e: { taille: number; pas: number }): number {
+function hautBas(base0: number, n: number, e: { taille: number; pas: number; haut_min?: number }): number {
+  // Sous le logo : le bloc descend d'abord ; s'il n'a plus la place en bas, il sera réduit (placerIncrustes).
+  if (e.haut_min != null && base0 - 0.75 * e.taille < e.haut_min) base0 = e.haut_min + 0.75 * e.taille;
   const haut = base0 - 0.75 * e.taille;
   const bas = base0 + (n - 1) * e.pas + 0.25 * e.taille;
   if (bas > HAUTEUR_PHOTO - 30) base0 -= bas - (HAUTEUR_PHOTO - 30);
@@ -368,7 +370,8 @@ export function placerIncrustes(ctx: SKRSContext2D, s: Slide, langue: string, ha
       for (let k = 1; k >= 0.795; k -= 0.025) {
         e = { ...e0, taille: e0.taille * k, pas: e0.pas * k };
         const essai = placerIncrustes(ctx, { ...s, elements: [{ ...e, haut_min: undefined }] }, langue, hauteur)[0];
-        if (essai.base0 - 0.75 * e.taille >= e0.haut_min) break;
+        const descendu = hautBas(essai.base0, essai.lignes.length, e);
+        if (descendu - 0.75 * e.taille >= e0.haut_min - 0.5) break;
       }
     const texte = t[e.id];
     if (!texte) throw new Error(`${langue} : texte « ${e.id} » manquant`);

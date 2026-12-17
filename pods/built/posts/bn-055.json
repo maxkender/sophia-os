@@ -1,0 +1,295 @@
+{
+ "id": "bn-055",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@basarc.fr/photo/7703084047391673633",
+ "source": {
+  "url": "https://www.tiktok.com/@basarc.fr/photo/7703084047391673633",
+  "vues": 18900,
+  "publie_le": "2026-11-01",
+  "accroche": "Les habitudes bizarres qui te rendent beau."
+ },
+ "titre": {
+  "en": "weird habits that make you more attractive",
+  "hu": "fura szokások, amik vonzóbbá tesznek",
+  "it": "abitudini strane che ti rendono più attraente",
+  "de": "seltsame gewohnheiten, die dich attraktiver machen",
+  "el": "περίεργες συνήθειες που σε κάνουν πιο ελκυστικό",
+  "ro": "obiceiuri ciudate care te fac mai atrăgător",
+  "tr": "seni daha çekici yapan tuhaf alışkanlıklar",
+  "es-419": "hábitos raros que te hacen más atractivo",
+  "pl": "dziwne nawyki, które czynią cię atrakcyjniejszym",
+  "sr": "čudne navike koje te čine privlačnijim"
+ },
+ "legendes": {
+  "en": "which one will you try first? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "hu": "melyiket próbálod ki elsőként? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "it": "quale proverai per prima? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "de": "was probierst du zuerst? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "el": "ποια θα δοκιμάσεις πρώτη; #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "ro": "pe care îl încerci primul? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "tr": "önce hangisini deneyeceksin? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "es-419": "¿cuál vas a probar primero? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "pl": "który wypróbujesz najpierw? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle",
+  "sr": "koju ćeš prvu da probaš? #glowupformen #mensgrooming #selfimprovement #tipsformen #menstyle"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7662600782261635871"
+ },
+ "notes": "Remake (0986, règle du 6/12) du post prouvé « Les habitudes bizarres qui te rendent beau. » de @basarc.fr (18,9 k vues, 2026-11-01), en anglais d'abord dans notre gabarit : ses 3 habitudes (carnet, lunettes, parfum), son son, nos images (Seedream, aucune marque, aucun visage réel) et nos mots ; sans ses prix ni son « 10x plus beau » (pas sûr). La slide Calyra s'ajoute en 3e (pods/CALYRA.md). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-55.png",
+   "en": {
+    "titre": "WEIRD HABITS THAT\nMAKE YOU MORE\nATTRACTIVE."
+   },
+   "hu": {
+    "titre": "FURA SZOKÁSOK,\nAMIK VONZÓBBÁ\nTESZNEK."
+   },
+   "it": {
+    "titre": "ABITUDINI STRANE\nCHE TI RENDONO\nPIÙ ATTRAENTE."
+   },
+   "de": {
+    "titre": "SELTSAME GEWOHNHEITEN,\nDIE DICH ATTRAKTIVER\nMACHEN."
+   },
+   "el": {
+    "titre": "ΠΕΡΙΕΡΓΕΣ ΣΥΝΗΘΕΙΕΣ\nΠΟΥ ΣΕ ΚΑΝΟΥΝ\nΠΙΟ ΕΛΚΥΣΤΙΚΟ."
+   },
+   "ro": {
+    "titre": "OBICEIURI CIUDATE\nCARE TE FAC MAI\nATRĂGĂTOR."
+   },
+   "tr": {
+    "titre": "SENİ DAHA\nÇEKİCİ YAPAN\nTUHAF ALIŞKANLIKLAR."
+   },
+   "es-419": {
+    "titre": "HÁBITOS RAROS\nQUE TE HACEN\nMÁS ATRACTIVO."
+   },
+   "pl": {
+    "titre": "DZIWNE NAWYKI,\nKTÓRE CZYNIĄ CIĘ\nATRAKCYJNIEJSZYM."
+   },
+   "sr": {
+    "titre": "ČUDNE NAVIKE\nKOJE TE ČINE\nPRIVLAČNIJIM."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/carnet.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "1. Keep a notebook",
+    "texte": "Charisma makes you more attractive. Write down the best thing of your day, so you always have a story to tell."
+   },
+   "hu": {
+    "titre": "1. Vezess jegyzetfüzetet",
+    "texte": "A karizma vonzóbbá tesz. Írd le a napod legjobb pillanatát, hogy mindig legyen mit mesélned."
+   },
+   "it": {
+    "titre": "1. Tieni un taccuino",
+    "texte": "Il carisma ti rende più attraente. Scrivi la cosa migliore della giornata, così hai sempre una storia da raccontare."
+   },
+   "de": {
+    "titre": "1. Führ ein Notizbuch",
+    "texte": "Charisma macht dich attraktiver. Schreib das Beste deines Tages auf, dann hast du immer eine Geschichte zu erzählen."
+   },
+   "el": {
+    "titre": "1. Κράτα ένα σημειωματάριο",
+    "texte": "Το χάρισμα σε κάνει πιο ελκυστικό. Γράψε το καλύτερο της μέρας σου, για να έχεις πάντα μια ιστορία να πεις."
+   },
+   "ro": {
+    "titre": "1. Ține un carnețel",
+    "texte": "Carisma te face mai atrăgător. Notează cel mai tare lucru din ziua ta, ca să ai mereu o poveste de spus."
+   },
+   "tr": {
+    "titre": "1. Bir defter tut",
+    "texte": "Karizma seni daha çekici yapar. Günün en iyi anını yaz, böylece her zaman anlatacak bir hikâyen olur."
+   },
+   "es-419": {
+    "titre": "1. Lleva una libreta",
+    "texte": "El carisma te hace más atractivo. Anota lo mejor de tu día y siempre tendrás una historia que contar."
+   },
+   "pl": {
+    "titre": "1. Prowadź notes",
+    "texte": "Charyzma czyni cię atrakcyjniejszym. Zapisuj najlepszą rzecz dnia, żeby zawsze mieć historię do opowiedzenia."
+   },
+   "sr": {
+    "titre": "1. Vodi beležnicu",
+    "texte": "Harizma te čini privlačnijim. Zapiši najbolju stvar iz dana, da uvek imaš priču za ispričati."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/lunettes-noires.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "2. Find your glasses",
+    "texte": "The right frames can turn the weak points of your face into strong ones. Pick a shape that balances it."
+   },
+   "hu": {
+    "titre": "2. Találd meg a szemüveged",
+    "texte": "A jó keret az arcod gyenge pontjait erőssé teheti. Válassz olyan formát, ami kiegyensúlyozza."
+   },
+   "it": {
+    "titre": "2. Trova i tuoi occhiali",
+    "texte": "La montatura giusta trasforma i punti deboli del viso in punti forti. Scegli una forma che lo bilanci."
+   },
+   "de": {
+    "titre": "2. Finde deine Brille",
+    "texte": "Die richtige Fassung macht Schwächen deines Gesichts zu Stärken. Wähl eine Form, die es ausgleicht."
+   },
+   "el": {
+    "titre": "2. Βρες τα γυαλιά σου",
+    "texte": "Ο σωστός σκελετός κάνει τα αδύναμα σημεία του προσώπου σου δυνατά. Διάλεξε σχήμα που το ισορροπεί."
+   },
+   "ro": {
+    "titre": "2. Găsește-ți ochelarii",
+    "texte": "Rama potrivită transformă punctele slabe ale feței în puncte forte. Alege o formă care o echilibrează."
+   },
+   "tr": {
+    "titre": "2. Gözlüğünü bul",
+    "texte": "Doğru çerçeve yüzünün zayıf noktalarını güçlü yanlara çevirir. Yüzünü dengeleyen bir şekil seç."
+   },
+   "es-419": {
+    "titre": "2. Encuentra tus lentes",
+    "texte": "El armazón correcto convierte los puntos débiles de tu cara en fuertes. Elige una forma que la equilibre."
+   },
+   "pl": {
+    "titre": "2. Znajdź swoje okulary",
+    "texte": "Dobre oprawki zamienią słabe punkty twarzy w mocne. Wybierz kształt, który ją równoważy."
+   },
+   "sr": {
+    "titre": "2. Pronađi svoje naočare",
+    "texte": "Pravi okvir pretvara slabe tačke lica u jake. Izaberi oblik koji ga uravnotežuje."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Snap your plate",
+    "texte": "A leaner face changes everything. Snap your meals on the Calyra app and see what you really eat."
+   },
+   "hu": {
+    "titre": "3. Fotózd le a tányérod",
+    "texte": "A szálkásabb arc mindent megváltoztat. Fotózd le az étkezéseidet a Calyra alkalmazásban, és lásd, mit eszel valójában."
+   },
+   "it": {
+    "titre": "3. Fotografa il piatto",
+    "texte": "Un viso più asciutto cambia tutto. Fotografa i pasti nell'app Calyra e scopri cosa mangi davvero."
+   },
+   "de": {
+    "titre": "3. Fotografier deinen Teller",
+    "texte": "Ein schmaleres Gesicht verändert alles. Fotografier deine Mahlzeiten in der Calyra-App und sieh, was du wirklich isst."
+   },
+   "el": {
+    "titre": "3. Φωτογράφισε το πιάτο σου",
+    "texte": "Ένα πιο λεπτό πρόσωπο αλλάζει τα πάντα. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες τι τρως στ' αλήθεια."
+   },
+   "ro": {
+    "titre": "3. Fotografiază-ți farfuria",
+    "texte": "O față mai suplă schimbă totul. Fotografiază-ți mesele în aplicația Calyra și vezi ce mănânci de fapt."
+   },
+   "tr": {
+    "titre": "3. Tabağının fotoğrafını çek",
+    "texte": "Daha ince bir yüz her şeyi değiştirir. Öğünlerinin fotoğrafını Calyra uygulaması ile çek ve gerçekte ne yediğini gör."
+   },
+   "es-419": {
+    "titre": "3. Tómale foto a tu plato",
+    "texte": "Una cara más definida lo cambia todo. Tómale foto a tus comidas en la app Calyra y mira qué comes de verdad."
+   },
+   "pl": {
+    "titre": "3. Fotografuj talerz",
+    "texte": "Szczuplejsza twarz zmienia wszystko. Rób zdjęcia posiłków w aplikacji Calyra i zobacz, co naprawdę jesz."
+   },
+   "sr": {
+    "titre": "3. Slikaj svoj tanjir",
+    "texte": "Suvlje lice menja sve. Slikaj obroke u aplikaciji Calyra i vidi šta zaista jedeš."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/flacon.png",
+   "mode": "objet",
+   "taille": 320,
+   "en": {
+    "titre": "4. Wear a signature scent",
+    "texte": "Some people become attractive through their scent alone. Find one fragrance and make it yours."
+   },
+   "hu": {
+    "titre": "4. Legyen saját illatod",
+    "texte": "Van, aki pusztán az illata miatt lesz vonzó. Találj egy illatot, és tedd a sajátoddá."
+   },
+   "it": {
+    "titre": "4. Abbi un profumo firma",
+    "texte": "Alcune persone diventano attraenti solo per il loro profumo. Trova una fragranza e falla tua."
+   },
+   "de": {
+    "titre": "4. Hab einen Signaturduft",
+    "texte": "Manche werden allein durch ihren Duft attraktiv. Finde einen Duft und mach ihn zu deinem."
+   },
+   "el": {
+    "titre": "4. Βρες το άρωμά σου",
+    "texte": "Κάποιοι γίνονται ελκυστικοί μόνο από το άρωμά τους. Βρες ένα άρωμα και κάν' το δικό σου."
+   },
+   "ro": {
+    "titre": "4. Ai un parfum semnătură",
+    "texte": "Unii devin atrăgători doar prin miros. Găsește un parfum și fă-l al tău."
+   },
+   "tr": {
+    "titre": "4. İmza bir kokun olsun",
+    "texte": "Bazı insanlar sadece kokusuyla çekici olur. Bir koku bul ve onu senin yap."
+   },
+   "es-419": {
+    "titre": "4. Ten un aroma propio",
+    "texte": "Hay gente que se vuelve atractiva solo por su olor. Encuentra una fragancia y hazla tuya."
+   },
+   "pl": {
+    "titre": "4. Miej swój zapach",
+    "texte": "Niektórzy stają się atrakcyjni samym zapachem. Znajdź jeden zapach i uczyń go swoim."
+   },
+   "sr": {
+    "titre": "4. Imaj svoj miris",
+    "texte": "Neki ljudi postanu privlačni samo zbog mirisa. Pronađi jedan parfem i neka bude tvoj."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-23.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

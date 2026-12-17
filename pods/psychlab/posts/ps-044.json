@@ -1,0 +1,610 @@
+{
+ "id": "ps-044",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@helidoe/photo/7595360951004564758",
+  "vues": 24500,
+  "publie_le": "2026-01-14",
+  "accroche": "my favourite movies, but i kinda have really basic taste"
+ },
+ "titre": {
+  "en": "my favourite movies (i have really basic taste)",
+  "hu": "a kedvenc filmjeim (elég alap az ízlésem)",
+  "sr": "moji omiljeni filmovi (imam baš osnovni ukus)",
+  "it": "i miei film preferiti (ho gusti molto basic)",
+  "ro": "filmele mele preferate (am un gust cam banal)",
+  "pt-BR": "meus filmes favoritos (meu gosto é bem básico)",
+  "tr": "en sevdiğim filmler (zevkim epey sıradan)"
+ },
+ "legendes": {
+  "en": "since some of you asked, which one is yours?\n\n#myfavoritemovies #movies #filmtok",
+  "hu": "mivel páran kérdeztétek: nektek melyik a kedvencetek?\n\n#kedvencfilmjeim #filmek #filmtok",
+  "sr": "pošto ste pitali: koji je vaš omiljeni?\n\n#omiljenifilmovi #filmovi #filmtok",
+  "it": "visto che me l'avete chiesto: il vostro qual è?\n\n#filmpreferiti #film #filmtok",
+  "ro": "fiindcă m-ați întrebat: care e preferatul vostru?\n\n#filmelepreferate #filme #filmtok",
+  "pt-BR": "já que vocês perguntaram: qual é o de vocês?\n\n#filmesfavoritos #filmes #filmtok",
+  "tr": "soranlar olduğu için: sizinki hangisi?\n\n#sevdiğimfilmler #filmler #filmtok"
+ },
+ "musique": {
+  "titre": "Sylvester Stallone (sa musique)",
+  "url": "https://www.tiktok.com/music/sylvester-stallone-7529703707232258838"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7560793699752348950/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7560793699752348950/4.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide (@psychlab0)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Remake de son post du 14/1/2026 (24,5 k vues, « my favourite movies but i kinda have really basic taste »), de la liste des posts prouvés. Ses images de films (acteurs, scènes) ne sont pas reprises : chaque film est cité en texte seulement, son titre original (en anglais dans toutes les langues) et une phrase vraie, sans révélation, comme ps-024. Six de ses neuf films, sans les années (chiffres en Cormorant) ; Scarface, Kill Bill et Wake Up Dead Man laissés (violence, et le dernier trop récent pour une phrase sûre). Slide Sophia au milieu (5e sur 8). SANS IA : sa couverture du 13/10, ses vieux livres du 2/10 et du 13/10, son salon baroque. Aucun acteur nommé.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "my favourite movies\n(i have really basic taste)"
+   },
+   "hu": {
+    "c": "a kedvenc filmjeim\n(elég alap az ízlésem)"
+   },
+   "sr": {
+    "c": "moji omiljeni filmovi\n(imam baš osnovni ukus)"
+   },
+   "it": {
+    "c": "i miei film preferiti\n(ho gusti molto basic)"
+   },
+   "ro": {
+    "c": "filmele mele preferate\n(am un gust cam banal)"
+   },
+   "pt-BR": {
+    "c": "meus filmes favoritos\n(meu gosto é bem básico)"
+   },
+   "tr": {
+    "c": "en sevdiğim filmler\n(zevkim epey sıradan)"
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      550,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      710,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Interstellar",
+    "d": "A former pilot leaves his children to cross a wormhole and look for a new home for humanity."
+   },
+   "hu": {
+    "t": "Interstellar",
+    "d": "Egy volt pilóta hátrahagyja a gyerekeit, hogy egy féregjáraton át új otthont keressen az emberiségnek."
+   },
+   "sr": {
+    "t": "Interstellar",
+    "d": "Bivši pilot ostavlja svoju decu da bi kroz crvotočinu potražio novi dom za čovečanstvo."
+   },
+   "it": {
+    "t": "Interstellar",
+    "d": "Un ex pilota lascia i suoi figli per attraversare un wormhole e cercare una nuova casa per l'umanità."
+   },
+   "ro": {
+    "t": "Interstellar",
+    "d": "Un fost pilot își lasă copiii ca să treacă printr-o gaură de vierme și să caute un nou cămin pentru omenire."
+   },
+   "pt-BR": {
+    "t": "Interstellar",
+    "d": "Um ex-piloto deixa os filhos para atravessar um buraco de minhoca em busca de um novo lar para a humanidade."
+   },
+   "tr": {
+    "t": "Interstellar",
+    "d": "Eski bir pilot, insanlığa yeni bir yuva bulmak için çocuklarını geride bırakıp bir solucan deliğinden geçer."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Pretty Woman",
+    "d": "A rich businessman pays a woman to spend a week with him in Los Angeles, and both of them slowly change."
+   },
+   "hu": {
+    "t": "Pretty Woman",
+    "d": "Egy gazdag üzletember fizet egy nőnek, hogy töltsön vele egy hetet Los Angelesben, és lassan mindketten megváltoznak."
+   },
+   "sr": {
+    "t": "Pretty Woman",
+    "d": "Bogati biznismen plaća ženu da provede nedelju dana s njim u Los Anđelesu, a oboje se polako menjaju."
+   },
+   "it": {
+    "t": "Pretty Woman",
+    "d": "Un ricco uomo d'affari paga una donna per passare una settimana con lui a Los Angeles, e piano piano cambiano entrambi."
+   },
+   "ro": {
+    "t": "Pretty Woman",
+    "d": "Un om de afaceri bogat plătește o femeie să petreacă o săptămână cu el în Los Angeles, iar amândoi se schimbă încet."
+   },
+   "pt-BR": {
+    "t": "Pretty Woman",
+    "d": "Um empresário rico paga uma mulher para passar uma semana com ele em Los Angeles, e os dois mudam aos poucos."
+   },
+   "tr": {
+    "t": "Pretty Woman",
+    "d": "Zengin bir iş adamı, Los Angeles'ta bir haftayı onunla geçirmesi için bir kadına para öder ve ikisi de yavaş yavaş değişir."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Twilight",
+    "d": "A teenage girl moves to a rainy little town and falls for a classmate who is hiding a secret."
+   },
+   "hu": {
+    "t": "Twilight",
+    "d": "Egy kamaszlány egy esős kisvárosba költözik, és beleszeret egy osztálytársába, aki titkot rejteget."
+   },
+   "sr": {
+    "t": "Twilight",
+    "d": "Tinejdžerka se seli u kišni gradić i zaljubljuje se u druga iz razreda koji krije tajnu."
+   },
+   "it": {
+    "t": "Twilight",
+    "d": "Un'adolescente si trasferisce in una cittadina piovosa e si innamora di un compagno di classe che nasconde un segreto."
+   },
+   "ro": {
+    "t": "Twilight",
+    "d": "O adolescentă se mută într-un orășel ploios și se îndrăgostește de un coleg care ascunde un secret."
+   },
+   "pt-BR": {
+    "t": "Twilight",
+    "d": "Uma adolescente se muda para uma cidadezinha chuvosa e se apaixona por um colega que esconde um segredo."
+   },
+   "tr": {
+    "t": "Twilight",
+    "d": "Genç bir kız yağmurlu küçük bir kasabaya taşınır ve bir sır saklayan sınıf arkadaşına âşık olur."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      525,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "the stories behind the classics",
+    "d": "With the Sophia app: short lessons written by teachers (history, philosophy, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "a klasszikusok mögötti történetek",
+    "d": "A Sophia alkalmazással: tanárok által írt rövid leckék (történelem, filozófia, irodalom), mindegyik után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "priče iza klasika",
+    "d": "Uz aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, književnost), sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "le storie dietro i classici",
+    "d": "Con l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, letteratura), con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "poveștile din spatele clasicilor",
+    "d": "Cu aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, literatură), cu un test scurt după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "as histórias por trás dos clássicos",
+    "d": "Com o app Sophia: aulas curtas escritas por professores (história, filosofia, literatura), com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "klasiklerin arkasındaki hikâyeler",
+    "d": "Sophia uygulamasıyla: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, edebiyat) ve her birinin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      520,
+      880,
+      720
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      550,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      710,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Black Swan",
+    "d": "A ballerina wins the lead role in Swan Lake and slowly loses her grip under the pressure."
+   },
+   "hu": {
+    "t": "Black Swan",
+    "d": "Egy balerina megkapja A hattyúk tava főszerepét, és a nyomás alatt lassan elveszíti az uralmat önmaga felett."
+   },
+   "sr": {
+    "t": "Black Swan",
+    "d": "Balerina dobija glavnu ulogu u Labudovom jezeru i pod pritiskom polako gubi kontrolu nad sobom."
+   },
+   "it": {
+    "t": "Black Swan",
+    "d": "Una ballerina ottiene il ruolo principale nel Lago dei cigni e, sotto la pressione, perde piano piano il controllo."
+   },
+   "ro": {
+    "t": "Black Swan",
+    "d": "O balerină primește rolul principal în Lacul lebedelor și, sub presiune, își pierde treptat controlul."
+   },
+   "pt-BR": {
+    "t": "Black Swan",
+    "d": "Uma bailarina consegue o papel principal em O Lago dos Cisnes e, sob a pressão, vai perdendo o controle."
+   },
+   "tr": {
+    "t": "Black Swan",
+    "d": "Bir balerin Kuğu Gölü'nde başrolü kapar ve baskı altında yavaş yavaş kontrolünü kaybeder."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Carrie",
+    "d": "A shy, bullied teenager discovers she can move things with her mind in the weeks before her prom."
+   },
+   "hu": {
+    "t": "Carrie",
+    "d": "Egy félénk, csúfolt kamaszlány a szalagavató előtti hetekben rájön, hogy a gondolataival tárgyakat tud mozgatni."
+   },
+   "sr": {
+    "t": "Carrie",
+    "d": "Stidljiva tinejdžerka koju zadirkuju otkriva, nedeljama pred maturu, da umom može da pomera predmete."
+   },
+   "it": {
+    "t": "Carrie",
+    "d": "Un'adolescente timida e presa in giro scopre, nelle settimane prima del ballo di fine anno, di poter muovere gli oggetti con la mente."
+   },
+   "ro": {
+    "t": "Carrie",
+    "d": "O adolescentă timidă, batjocorită de colegi, descoperă în săptămânile dinaintea balului că poate mișca obiecte cu mintea."
+   },
+   "pt-BR": {
+    "t": "Carrie",
+    "d": "Uma adolescente tímida, alvo de provocações, descobre nas semanas antes do baile que consegue mover objetos com a mente."
+   },
+   "tr": {
+    "t": "Carrie",
+    "d": "Utangaç ve zorbalığa uğrayan bir genç kız, mezuniyet balosundan önceki haftalarda nesneleri zihniyle hareket ettirebildiğini keşfeder."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      715,
+      880,
+      130
+     ],
+     "taille": 68
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      130,
+      875,
+      820,
+      400
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alice steps through a mirror back into Wonderland to help a friend, and has to face Time himself."
+   },
+   "hu": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alice egy tükrön át visszatér Csodaországba, hogy segítsen egy barátjának, és magával az Idővel kell szembenéznie."
+   },
+   "sr": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alisa kroz ogledalo ponovo ulazi u Zemlju čuda da pomogne prijatelju i mora da se suoči sa samim Vremenom."
+   },
+   "it": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alice attraversa uno specchio e torna nel Paese delle Meraviglie per aiutare un amico, e deve affrontare il Tempo in persona."
+   },
+   "ro": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alice trece printr-o oglindă înapoi în Țara Minunilor ca să ajute un prieten și trebuie să-l înfrunte pe însuși Timpul."
+   },
+   "pt-BR": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alice atravessa um espelho e volta ao País das Maravilhas para ajudar um amigo, e precisa enfrentar o próprio Tempo."
+   },
+   "tr": {
+    "t": "Alice Through the Looking Glass",
+    "d": "Alice bir aynadan geçip bir arkadaşına yardım etmek için Harikalar Diyarı'na döner ve Zaman'ın ta kendisiyle yüzleşmek zorunda kalır."
+   }
+  }
+ ]
+}

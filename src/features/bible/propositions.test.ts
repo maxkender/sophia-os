@@ -4,7 +4,7 @@ import {
   estRechercheSpeciale,
   type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, conseilImport, conseilPodz, estEnManque, type FileTestLabel, filesTestParLabel,
   clePodzACreer, cleLabelDe, filtrerPropositions, jourCourtDe, jourDe, jourEnLettres, labelsDesPropositions, manquesDuLabel, nomPodzACreer, parSujet,
-  phraseBesoin, phraseReference, PODZ_A_SEC_JOURS, PODZ_RESERVE_JOURS, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel,
+  phraseBesoin, phrasePassage, phraseReference, PODZ_A_SEC_JOURS, PODZ_RESERVE_JOURS, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel,
   rangerPropositions, referencesParHandle, type ReservePodz, sectionDeClePodz, sectionPodzDe,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
@@ -391,5 +391,17 @@ describe("estRechercheSpeciale (17/12)", () => {
     expect(estRechercheSpeciale({ sujetId: "a", sujetNom: "ADHD (Artura) — voisins des meilleures sources adhd" })).toBe(true);
     expect(estRechercheSpeciale({ sujetId: "b", sujetNom: "Sources pour le label History (history)" })).toBe(false);
     expect(estRechercheSpeciale({ sujetId: null, sujetNom: null })).toBe(false);
+  });
+});
+
+describe("18/12 : le passage du rangeur en une phrase", () => {
+  const passage = { fin: "2026-12-18T08:52:00Z", cartes: 0, aImporter: 0, prochainBatch: 0, plusTard: 0, compteRendu: null };
+  it("dit ce qu'il a rangé, où, et quand (heure de Paris)", () => {
+    expect(phrasePassage({ ...passage, cartes: 5, aImporter: 2, prochainBatch: 1, plusTard: 2 }))
+      .toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : 5 cartes rangées — 2 dans À importer, 1 en Prochain batch, 2 en Plus tard.");
+    expect(phrasePassage({ ...passage, cartes: 1, plusTard: 1 })).toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : 1 carte rangée — 1 en Plus tard.");
+  });
+  it("rien de rangé : il le dit", () => {
+    expect(phrasePassage(passage)).toBe("Rangement auto du vendredi 18 décembre à 9 h 52 : aucune carte rangée.");
   });
 });
